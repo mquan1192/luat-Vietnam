@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:31.968315867+00:00
 - Đăng trên: [Công báo số 725 + 726 ngày 04/09/2019](https://congbao.chinhphu.vn/cong-bao/725-726-29567.htm)
 - Bản gốc `2019_725 + 726_13-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_725 + 726_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/29568/2019_725---726_13-VBHN-VPQH.doc`, sha256 `e0ba40572a1ff27c667fe16b0e4a304a662e9c4761f6a6106cd311bc39bdb34d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

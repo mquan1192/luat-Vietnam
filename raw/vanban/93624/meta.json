@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93624",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93624&classid=1",
+  "fetched_at": "2026-12-13T09:00:47.778614912Z",
+  "page_sha256": "433523bb72274b135851c0e7df43e0eb3db7d1034944704a1ba3fdc3d4062fd9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "09/2003/QH11",
+    "Trích yếu": "LUẬT THUẾ THU NHẬP DOANH NGHIỆP"
+  },
+  "files": [
+    {
+      "name": "97867_l9qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97867_l9qh.doc",
+      "path": "raw/vanban/93624/97867_l9qh.doc",
+      "sha256": "d92837ad92f436c83f9e1059cfa08f7858a93defebff677979f5b2bd4e749a0e",
+      "bytes": 107520,
+      "content_type": "application/msword"
+    }
+  ]
+}

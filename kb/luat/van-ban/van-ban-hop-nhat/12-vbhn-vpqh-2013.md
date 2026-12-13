@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:46.406288665+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-7180.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 467 + 468 ngày 09/08/2013](https://congbao.chinhphu.vn/cong-bao/467-468-7176.htm)
 - Bản gốc `2013_467 + 468-12_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7180/2013_467---468-12_VBHN-VPQH.pdf`, sha256 `35f97399ab3da6321fc307f29a403bb1cda1dba5f9e5d12797968ce7f40e6af5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

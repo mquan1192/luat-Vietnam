@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13657",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13657&classid=1",
+  "fetched_at": "2026-12-13T09:00:01.934162838Z",
+  "page_sha256": "59ded19cb918339fd1324866b21e0dfd8d362d0748e3bce90971f57ef26a7c75",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "28/2004/QH11",
+    "Trích yếu": "Luật Điện lực"
+  },
+  "files": [
+    {
+      "name": "14056_l28qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14056_l28qh.rtf",
+      "path": "raw/vanban/13657/14056_l28qh.rtf",
+      "sha256": "c6e5da44deb9115b8c35a142ad8269f179acef2129d1d36ad5c2b27d42d1035f",
+      "bytes": 566675,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70797",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797&classid=1",
+  "fetched_at": "2026-12-13T08:57:03.829959118Z",
+  "page_sha256": "40b1100780d63ac8e3a6b31d452ac2502e5af34d754817b232fe453021540b47",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "13/2008/QH12",
+    "Trích yếu": "Luật Thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "72836_l13qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72836_l13qh.doc",
+      "path": "raw/vanban/70797/72836_l13qh.doc",
+      "sha256": "18de21f2fdb5896b40b0b9c079ba8a26537e78143018b4fa4ce6dcf2087c7ec5",
+      "bytes": 109568,
+      "content_type": "application/msword"
+    }
+  ]
+}

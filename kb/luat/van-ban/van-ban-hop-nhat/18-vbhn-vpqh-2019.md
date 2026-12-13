@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:19.462677265+00:00
 - Đăng trên: [Công báo số 735 + 736 ngày 05/09/2019](https://congbao.chinhphu.vn/cong-bao/735-736-29585.htm)
 - Bản gốc `2019_735 + 736_18-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_735 + 736_18-VBHN-VPQH.doc`: lưu tại `raw/congbao/29589/2019_735---736_18-VBHN-VPQH.doc`, sha256 `18dbf73c4c0d88e0da670fa091052745fa1e085788085e176d6dc48e5257d577`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "202612",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202612&classid=1",
+  "fetched_at": "2026-12-13T08:54:32.212468924Z",
+  "page_sha256": "bff5a148192c86968c8b49784b94892ae84f25e711f715431a41c309fb723f51",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "71/2020/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS)"
+  },
+  "files": [
+    {
+      "name": "71.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/02/71.signed.pdf",
+      "path": "raw/vanban/202612/71.signed.pdf",
+      "sha256": "11cb6ddee37d7ba0efe17b672accda1dde26b097301d23700066b29acc6bad95",
+      "bytes": 371806,
+      "content_type": "application/pdf"
+    }
+  ]
+}

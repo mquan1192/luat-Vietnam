@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55580",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55580&classid=1",
+  "fetched_at": "2026-12-13T08:57:42.543450254Z",
+  "page_sha256": "51c31789ceaab6d184f7aafb11ec8d86212f1e6682a16f87846e542ab95d1d93",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "80/2006/QH11",
+    "Trích yếu": "LUẬT CHUYỂN GIAO CÔNG NGHỆ"
+  },
+  "files": [
+    {
+      "name": "57420_l80qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/57420_l80qh.doc",
+      "path": "raw/vanban/55580/57420_l80qh.doc",
+      "sha256": "477cb290d10b900ab31ed10f9d441169b28c31f0eea3187cc694015fd10746f7",
+      "bytes": 174080,
+      "content_type": "application/msword"
+    }
+  ]
+}

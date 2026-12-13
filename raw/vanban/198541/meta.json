@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198541",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198541&classid=1",
+  "fetched_at": "2026-12-13T08:54:45.018350829Z",
+  "page_sha256": "d2e96d309351163dbd50841a931983b6d45c33958c48e73c0f0ea7a542bbad66",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "54/2019/QH14",
+    "Trích yếu": "Luật Chứng khoán"
+  },
+  "files": [
+    {
+      "name": "54.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/54.signed.pdf",
+      "path": "raw/vanban/198541/54.signed.pdf",
+      "sha256": "ab61112793d0b09aee980543ec1003049fe23c794a5fff5e2475e9104b7b7a99",
+      "bytes": 5830586,
+      "content_type": "application/pdf"
+    }
+  ]
+}

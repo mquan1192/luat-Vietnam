@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:56.697333168+00:00
 - Đăng trên: [Công báo số 611 + 612 ngày 01/04/2025](https://congbao.chinhphu.vn/cong-bao/611-612-44616.htm)
 - Bản gốc `2025_611 + 612_47-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_611 + 612_47-VBHN-VPQH.doc`: lưu tại `raw/congbao/44621/2025_611---612_47-VBHN-VPQH.doc`, sha256 `5fdcec9f6455491d4c058b8875255590503c88ea2fe025a48a8c9d5daba4ccb4`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

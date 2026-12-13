@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:19.402135973+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-1468.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 49 + 50 ngày 09/01/2014](https://congbao.chinhphu.vn/cong-bao/49-50-1458.htm)
 - Bản gốc `2014_49 + 50-27_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1468/2014_49---50-27_VBHN-VPQH.pdf`, sha256 `ec8290f0f5165107afe29e95bc95108075d54ef8dfd025247d7e973bb450e9de`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

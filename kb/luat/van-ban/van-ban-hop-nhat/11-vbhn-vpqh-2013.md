@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:49.544419666+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-7113.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 463 + 464 ngày 08/08/2013](https://congbao.chinhphu.vn/cong-bao/463-464-7109.htm)
 - Bản gốc `2013_463 + 464-11_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7113/2013_463---464-11_VBHN-VPQH.pdf`, sha256 `c0c156902d063cbe0ad08fe0ed92596ade5ea5ee2c6c2f1169c62c46fefa79fb`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

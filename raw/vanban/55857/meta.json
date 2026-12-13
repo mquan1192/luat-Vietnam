@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55857&classid=1",
+  "fetched_at": "2026-12-13T08:58:37.247248926Z",
+  "page_sha256": "dfeff8f70925bf8d8f7f9ce84cfbb533826442202588b87f62761ed66195c2d7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "58/2005/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT KHIẾU NẠI, TỐ CÁO"
+  },
+  "files": [
+    {
+      "name": "57756_l58qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/57756_l58qh.doc",
+      "path": "raw/vanban/55857/57756_l58qh.doc",
+      "sha256": "0501fe54070baa15a9afc243b7d8feb7c11bbebacc211481e6d1f0c9c35a77f3",
+      "bytes": 70656,
+      "content_type": "application/msword"
+    }
+  ]
+}

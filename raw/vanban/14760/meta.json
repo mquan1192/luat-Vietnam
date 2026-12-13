@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14760",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14760&classid=1",
+  "fetched_at": "2026-12-13T08:59:35.507966906Z",
+  "page_sha256": "cb46ac4350b995f243e3af1c11e75a43c09b79a8c78d322578e535494f150642",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "35/2005/QH11",
+    "Trích yếu": "Luật Đường sắt"
+  },
+  "files": [
+    {
+      "name": "15219_l35qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15219_l35qh.rtf",
+      "path": "raw/vanban/14760/15219_l35qh.rtf",
+      "sha256": "9e16fe15d3dbaf8cc3b8ab7822171cff660cec1a178934943cff051acc20ac92",
+      "bytes": 294283,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
 - Đăng trên: [Công báo số 1311 + 1312 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1311-1312-46085.htm)
 - Bản gốc `2025_1311 + 1312_126-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1311 + 1312_126-VBHN-VPQH.doc`: lưu tại `raw/congbao/46086/2025_1311---1312_126-VBHN-VPQH.doc`, sha256 `dc590ad2cc1a25189e5a5c02b6ff8e283d57cc85868257d4d2cec1c5feac78b2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

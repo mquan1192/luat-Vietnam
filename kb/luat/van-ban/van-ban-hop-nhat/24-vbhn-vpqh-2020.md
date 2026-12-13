@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:53.983602518+00:00
 - Đăng trên: [Công báo số 1097 + 1098 ngày 22/11/2020](https://congbao.chinhphu.vn/cong-bao/1097-1098-32458.htm)
 - Bản gốc `2020_1097 + 1098_24-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1097 + 1098_24-VBHN-VPQH.doc`: lưu tại `raw/congbao/32460/2020_1097---1098_24-VBHN-VPQH.doc`, sha256 `0f209c92d6a5e6d76a4ee5754e85f77f7b1595c725cf91a24d867fe9efb5a5a6`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

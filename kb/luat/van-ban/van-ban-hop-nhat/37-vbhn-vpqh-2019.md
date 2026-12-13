@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:30.145653016+00:00
 - Đăng trên: [Công báo số 337 + 338 ngày 02/04/2020](https://congbao.chinhphu.vn/cong-bao/337-338-31013.htm)
 - Bản gốc `2020_337 + 338_37-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_337 + 338_37-VBHN-VPQH.doc`: lưu tại `raw/congbao/31014/2020_337---338_37-VBHN-VPQH.doc`, sha256 `3bfd10ac3731633ea54973efb78bb4fc245ede000c0792041915c0b51c6d8c96`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

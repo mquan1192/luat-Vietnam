@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93623",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93623&classid=1",
+  "fetched_at": "2026-12-13T09:00:53.677440225Z",
+  "page_sha256": "7408d2a2ffed93e41e5a2fd364e323e288b89d455de7a9c3ddb2a6fd5f232e27",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "07/2003/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ GIÁ TRỊ GIA TĂNG"
+  },
+  "files": [
+    {
+      "name": "97866_l7qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97866_l7qh.doc",
+      "path": "raw/vanban/93623/97866_l7qh.doc",
+      "sha256": "f0f9011b55ea07c03f469f22b16328d26528b544a5cde6331b18d478189e3552",
+      "bytes": 64512,
+      "content_type": "application/msword"
+    }
+  ]
+}

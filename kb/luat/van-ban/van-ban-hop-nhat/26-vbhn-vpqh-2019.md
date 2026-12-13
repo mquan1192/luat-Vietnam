@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:57.153241985+00:00
 - Đăng trên: [Công báo số 313 + 314 ngày 28/03/2020](https://congbao.chinhphu.vn/cong-bao/313-314-30923.htm)
 - Bản gốc `2020_313 + 314_26-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_313 + 314_26-VBHN-VPQH.doc`: lưu tại `raw/congbao/30926/2020_313---314_26-VBHN-VPQH.doc`, sha256 `a8523e56759c1556c91ff5326bccde4ae7d56f8d2820d056d67ccb366b979302`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

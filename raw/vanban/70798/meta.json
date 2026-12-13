@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70798&classid=1",
+  "fetched_at": "2026-12-13T08:57:11.400117662Z",
+  "page_sha256": "806ff48cb460ba19cc10a073b8964afe5e9d0db3c73277ad79f201d008b21830",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "09/2008/QH12",
+    "Trích yếu": "Luật Quản lý, sử dụng tài sản nhà nước"
+  },
+  "files": [
+    {
+      "name": "72837_l9qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72837_l9qh.doc",
+      "path": "raw/vanban/70798/72837_l9qh.doc",
+      "sha256": "c8151ac9ec3c7a8af107e3dc0e75460a3090d3758931768af899e92c64a6e2d8",
+      "bytes": 133120,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "31755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=31755&classid=1",
+  "fetched_at": "2026-12-13T09:00:14.382530539Z",
+  "page_sha256": "f89595378082961c4dcf1d3d43ab2b5d479f5e02333d4390dd88835ada68126b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "22/2004/QH11",
+    "Trích yếu": "Luật Thanh tra"
+  },
+  "files": [
+    {
+      "name": "33054_l22qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/33054_l22qh.doc",
+      "path": "raw/vanban/31755/33054_l22qh.doc",
+      "sha256": "5ee736da53c8186cbe37aa0db36f38f5a1f20a2d2edbe499cdb784f8af4f1eda",
+      "bytes": 187904,
+      "content_type": "application/msword"
+    }
+  ]
+}

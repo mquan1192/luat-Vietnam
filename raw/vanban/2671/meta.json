@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2671",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2671&classid=1",
+  "fetched_at": "2026-12-13T09:03:10.371947998Z",
+  "page_sha256": "d82c8336b65d60e3e75537b5751094f39b4f1385682f6090db648890773de680",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/1995",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "44/L/CTN",
+    "Trích yếu": "Bộ luật Dân sự"
+  },
+  "files": [
+    {
+      "name": "2671_l44qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2671_l44qh.rtf",
+      "path": "raw/vanban/2671/2671_l44qh.rtf",
+      "sha256": "496b67075f6a982de952dcf7f086f4aa16c3d0b1162a14232841321240cb7663",
+      "bytes": 939660,
+      "content_type": "text/rtf"
+    }
+  ]
+}

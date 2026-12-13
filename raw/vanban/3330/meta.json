@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3330",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3330&classid=1",
+  "fetched_at": "2026-12-13T09:02:35.835758978Z",
+  "page_sha256": "9caf8c338d120d125fd9d2b8f71ec27e4060433ed4bfcbece2c1693c9fca7f83",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1997",
+    "Số, ký hiệu": "06/1997/QHX",
+    "Trích yếu": "Luật Ngân hàng Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3330_l6qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3330_l6qh.rtf",
+      "path": "raw/vanban/3330/3330_l6qh.rtf",
+      "sha256": "f160d5a6b17144f866b970620576ca6a8c5ce17b60781a01931d27cbc790a189",
+      "bytes": 120380,
+      "content_type": "text/rtf"
+    }
+  ]
+}

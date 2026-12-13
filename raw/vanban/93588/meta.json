@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93588",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93588&classid=1",
+  "fetched_at": "2026-12-13T09:00:54.984355164Z",
+  "page_sha256": "0906be272c686b0279353f0208a4f900412bcabd2ffd35472b12404d56d8d2bc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "06/2003/QH11",
+    "Trích yếu": "LUẬT BIÊN GIỚI QUỐC GIA"
+  },
+  "files": [
+    {
+      "name": "97807_l6qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97807_l6qh.doc",
+      "path": "raw/vanban/93588/97807_l6qh.doc",
+      "sha256": "b834734b2eab7bcb4f78c3706d02c7843a0a562a1e6d014f5575b32e4490f52d",
+      "bytes": 84480,
+      "content_type": "application/msword"
+    }
+  ]
+}

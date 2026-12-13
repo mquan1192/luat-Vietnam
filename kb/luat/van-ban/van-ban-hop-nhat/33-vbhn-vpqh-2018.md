@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:02:39.754615492+00:00
 - Đăng trên: [Công báo số 103 + 104 ngày 28/01/2019](https://congbao.chinhphu.vn/cong-bao/103-104-28182.htm)
 - Bản gốc `2019_103 + 104_33-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_103 + 104_33-VBHN-VPQH.doc`: lưu tại `raw/congbao/28187/2019_103---104_33-VBHN-VPQH.doc`, sha256 `f847b7ec842d6bd4d4dfaeab5d8978bfb48023b5d4aa49b883a563cb0183ec7c`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 

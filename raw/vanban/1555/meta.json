@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1555&classid=1",
+  "fetched_at": "2026-12-13T09:04:12.267134477Z",
+  "page_sha256": "e3780425b2a8a12cfa27b7d2d61d31b323cb20922cb32ca682eee998e2128f30",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/1992",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "01/L/CTN",
+    "Trích yếu": "Luật Tổ chức Chính phủ"
+  },
+  "files": [
+    {
+      "name": "1555_l1qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1555_l1qh.rtf",
+      "path": "raw/vanban/1555/1555_l1qh.rtf",
+      "sha256": "643d246835fece907f93c4d619251d83a343523c631d43b46eec69acf207cbe0",
+      "bytes": 76124,
+      "content_type": "text/rtf"
+    }
+  ]
+}

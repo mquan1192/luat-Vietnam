@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206099",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206099&classid=1",
+  "fetched_at": "2026-12-13T08:55:27.098025075Z",
+  "page_sha256": "d10ea72ac4e9c9747a255a32765c633107ccc83f5464db30ed828ffb0727efd6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "30/2018/QH14",
+    "Trích yếu": "Luật Đặc xá"
+  },
+  "files": [
+    {
+      "name": "30.2018.qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/30.2018.qh14..pdf",
+      "path": "raw/vanban/206099/30.2018.qh14..pdf",
+      "sha256": "948b2e39d108fbaa35129023be44d7514de5d98bb3b042b4c600513e4519fec7",
+      "bytes": 465096,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:00.375301946+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-11945.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 723 + 724 ngày 31/07/2014](https://congbao.chinhphu.vn/cong-bao/723-724-11939.htm)
 - Bản gốc `2014_723 + 724-01_VBHN-VPQH.pdf`: lưu tại `raw/congbao/11945/2014_723---724-01_VBHN-VPQH.pdf`, sha256 `8355315f879e7a927f13550f541e8c971e9252b67492aacacd8c831039dc08e8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

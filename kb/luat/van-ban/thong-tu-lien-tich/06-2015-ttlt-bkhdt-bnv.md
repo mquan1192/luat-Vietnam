@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:36:16.599050493+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-06-2015-ttlt-bkhdt-bnv-16779.htm> (tải lúc 13/12/2026 12:36 (giờ VN))
 - Đăng trên: [Công báo số 993 + 994 ngày 20/09/2015](https://congbao.chinhphu.vn/cong-bao/993-994-16773.htm)
 - Bản gốc `2015_993 + 994-06_2015_TTLT-BKHĐT-BNV.pdf`: lưu tại `raw/congbao/16779/2015_993---994-06_2015_TTLT-BKHĐT-BNV.pdf`, sha256 `bdcc191efe3984a65d451d154edc213e517fac627078c97aa78099aabcc8419d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

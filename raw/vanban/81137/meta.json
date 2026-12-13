@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81137&classid=1",
+  "fetched_at": "2026-12-13T08:56:49.490370136Z",
+  "page_sha256": "3a892049d7dc4531cbd106ae41e90f94d241c6e9a4a4b7a214421e7626f9498c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "20/2008/QH12",
+    "Trích yếu": "LUẬT ĐA DẠNG SINH HỌC"
+  },
+  "files": [
+    {
+      "name": "83556_l20qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83556_l20qh.doc",
+      "path": "raw/vanban/81137/83556_l20qh.doc",
+      "sha256": "3c26982051718346475da165cd3b7077f5dbf5fe5fae26f4fec3b433d9f4353e",
+      "bytes": 270336,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5175",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5175&classid=1",
+  "fetched_at": "2026-12-13T09:02:22.793056016Z",
+  "page_sha256": "65664841222cd0c3f69ef7637ded5c2b22b6093f9461a5f0bf533d1aa360f6fb",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/1998",
+    "Người ký": "Nông Đức mạnh",
+    "Số, ký hiệu": "04/1998/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật thuế xuất khẩu, thuế nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "5193_l4qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5193_l4qh.rtf",
+      "path": "raw/vanban/5175/5193_l4qh.rtf",
+      "sha256": "4fc859785b6dc5b538fcd87608f3d0bd3767962d93669257259fe72f95e9e8a1",
+      "bytes": 399837,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2666&classid=1",
+  "fetched_at": "2026-12-13T09:03:11.824143796Z",
+  "page_sha256": "4e653c90afa9ecbaa3d499e1a133702bf1734d407552672b92a31e7ebddd7be9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/1995",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "43/L/CTN",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Thuế Tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "2666_l43qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2666_l43qh.rtf",
+      "path": "raw/vanban/2666/2666_l43qh.rtf",
+      "sha256": "6209befb6d61e747d1f96ac4a54e16bc5cda9e0942bfc39cf8cc2000a6fe24c3",
+      "bytes": 24012,
+      "content_type": "text/rtf"
+    }
+  ]
+}

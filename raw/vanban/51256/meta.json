@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51256",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51256&classid=1",
+  "fetched_at": "2026-12-13T08:57:24.066783369Z",
+  "page_sha256": "830efac2946b7eeae846e9c502ff5cdf01614bc98dc45893d8badd77191ca7d9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "02/2007/QH12",
+    "Trích yếu": "LUẬT PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
+  },
+  "files": [
+    {
+      "name": "52935_l2qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52935_l2qh.doc",
+      "path": "raw/vanban/51256/52935_l2qh.doc",
+      "sha256": "1bd42cb072b50e5db4ffba722746936b78738e5b4c49b8dad6521d1d396e1d5c",
+      "bytes": 114176,
+      "content_type": "application/msword"
+    }
+  ]
+}

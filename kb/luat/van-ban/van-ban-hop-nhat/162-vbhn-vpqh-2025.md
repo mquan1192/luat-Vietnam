@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:42:49.232529066+00:00
 - Đăng trên: [Công báo số 1683 + 1684 ngày 14/12/2025](https://congbao.chinhphu.vn/cong-bao/1683-1684-46742.htm)
 - Bản gốc `2025_1683 + 1684_162-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1683 + 1684_162-VBHN-VPQH.doc`: lưu tại `raw/congbao/46748/2025_1683---1684_162-VBHN-VPQH.doc`, sha256 `922db1c4d0a84644ec95fface714033f98404b91f5939ac8dc067c8a0fda11a7`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

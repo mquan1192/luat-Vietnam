@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70837&classid=1",
+  "fetched_at": "2026-12-13T08:57:09.586158277Z",
+  "page_sha256": "6df2147718a27d0d757d78f11e83273c80b676940ac9e288e5b826329efa4991",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "10/2008/QH12",
+    "Trích yếu": "Luật Sửa đổi, bổ sung một số điều của Luật dầu khí"
+  },
+  "files": [
+    {
+      "name": "72876_l10qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72876_l10qh.doc",
+      "path": "raw/vanban/70837/72876_l10qh.doc",
+      "sha256": "641c1bf0c79154cae3063eeb4c821d7d15d816ec245d34e44d2564c6ce756d17",
+      "bytes": 71168,
+      "content_type": "application/msword"
+    }
+  ]
+}

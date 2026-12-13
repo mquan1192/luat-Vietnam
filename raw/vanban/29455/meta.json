@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29455",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29455&classid=1",
+  "fetched_at": "2026-12-13T08:59:04.382370725Z",
+  "page_sha256": "3696a9e4861f9060b15e74131db2dada32d36a5f990baa65b450922c16abfd2a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "49/2005/QH11",
+    "Trích yếu": "Luật Các công cụ chuyển nhượng"
+  },
+  "files": [
+    {
+      "name": "30454_l49qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30454_l49qh.doc",
+      "path": "raw/vanban/29455/30454_l49qh.doc",
+      "sha256": "341705e04a7aff9372cb4aba602c80af7aaf26efd4140ab63ca033af0c8e4c16",
+      "bytes": 174080,
+      "content_type": "application/msword"
+    }
+  ]
+}

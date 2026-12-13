@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214553",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214553&classid=1",
+  "fetched_at": "2026-12-13T08:53:57.617903417Z",
+  "page_sha256": "e01a7473565d771c40f1c6689408647789569d5c8c6631f714572eae0da8005d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "16/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "72/2025/QH15",
+    "Trích yếu": "Luật Tổ chức chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "2025_807-808_72-2025-qh15..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/2025_807-808_72-2025-qh15..pdf",
+      "path": "raw/vanban/214553/2025_807-808_72-2025-qh15..pdf",
+      "sha256": "da82939331f3a38f00d8ce9073e223586222b6ff02ac651f9b1e3b62319f84bf",
+      "bytes": 526795,
+      "content_type": "application/pdf"
+    }
+  ]
+}

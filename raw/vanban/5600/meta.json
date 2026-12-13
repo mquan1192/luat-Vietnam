@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5600",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5600&classid=1",
+  "fetched_at": "2026-12-13T09:02:06.443021322Z",
+  "page_sha256": "c8edab1b3e628f2d56cbc77424c19932c90a9a0f1414e4ff94b44da4d1393a42",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "11/1998/QH10",
+    "Trích yếu": "Luật Thương mại"
+  },
+  "files": [
+    {
+      "name": "5623_l11qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5623_l11qh.rtf",
+      "path": "raw/vanban/5600/5623_l11qh.rtf",
+      "sha256": "243a2462e5bd64f7311e1f6cddf93da70280a3343748a47ddc498d37bdb6a089",
+      "bytes": 236997,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204944",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204944&classid=1",
+  "fetched_at": "2026-12-13T08:54:20.846938983Z",
+  "page_sha256": "f13e772946e02f0cee1b947bf136ac26c5d55e42c3f8e50d67bff6676dd33832",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2021",
+    "Ngày hiệu lực": "01/12/2021",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "02/2021/QH15",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "02.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/02.pdf",
+      "path": "raw/vanban/204944/02.pdf",
+      "sha256": "776ba6dae76ea179e792f76468775132f5cc100f57385c444b4532253b9e6c05",
+      "bytes": 322637,
+      "content_type": "application/pdf"
+    }
+  ]
+}

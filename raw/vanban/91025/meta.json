@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91025",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91025&classid=1",
+  "fetched_at": "2026-12-13T08:56:17.422087666Z",
+  "page_sha256": "cf469a171cf2a60f5a842b956caa2b263534bd3c9d95c7eb8c0aca862ab57746",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "31/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT ĐIỆN ẢNH"
+  },
+  "files": [
+    {
+      "name": "94507_l31qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94507_l31qh.doc",
+      "path": "raw/vanban/91025/94507_l31qh.doc",
+      "sha256": "9690626bff37fb60e154403b4f38bb1b2e9253ed9968539d928161583b6ac1f6",
+      "bytes": 54272,
+      "content_type": "application/msword"
+    }
+  ]
+}

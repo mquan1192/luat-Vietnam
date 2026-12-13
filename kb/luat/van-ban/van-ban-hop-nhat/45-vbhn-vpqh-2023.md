@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:52:24.825942911+00:00
 - Đăng trên: [Công báo số 407 + 408 ngày 12/03/2024](https://congbao.chinhphu.vn/cong-bao/407-408-41417.htm)
 - Bản gốc `2024_407 + 408_45-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_407 + 408_45-VBHN-VPQH.doc`: lưu tại `raw/congbao/41420/2024_407---408_45-VBHN-VPQH.doc`, sha256 `2be5ffd2fc721535d0018d2aaec46f9bedc7b2e8d3ce54e5fb23333d20773e29`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81144",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81144&classid=1",
+  "fetched_at": "2026-12-13T08:56:29.699460308Z",
+  "page_sha256": "356bfb06f79a0f84c50bcc3fd626453915fd3467bbed9933fd513964193aedc9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "27/2008/QH12",
+    "Trích yếu": "LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT"
+  },
+  "files": [
+    {
+      "name": "83563_l27qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83563_l27qh.doc",
+      "path": "raw/vanban/81144/83563_l27qh.doc",
+      "sha256": "3aaeb82c0afe9fe4b021e10efd89a1cc69247d9de19e458b1685714fdf69e6e2",
+      "bytes": 88576,
+      "content_type": "application/msword"
+    }
+  ]
+}

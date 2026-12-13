@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29395",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29395&classid=1",
+  "fetched_at": "2026-12-13T08:58:14.716075664Z",
+  "page_sha256": "233729279a3916b46edfd01e12a934a96df257acd3cfe2d8d00b5224d295cc5b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "64/2006/QH11",
+    "Trích yếu": "Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS)"
+  },
+  "files": [
+    {
+      "name": "30394_l64qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30394_l64qh.doc",
+      "path": "raw/vanban/29395/30394_l64qh.doc",
+      "sha256": "29098bd5ecc887fa2561b4a79e032d15253aa7b4f855d3e81018ba67b45cedb7",
+      "bytes": 125440,
+      "content_type": "application/msword"
+    }
+  ]
+}

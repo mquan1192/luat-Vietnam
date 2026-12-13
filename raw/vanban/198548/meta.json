@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198548",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198548&classid=1",
+  "fetched_at": "2026-12-13T08:54:57.106296034Z",
+  "page_sha256": "7908d66f140b4af914b61d667331dcc85b142915244f989afe5a020aeb3750d0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "49/2019/QH14",
+    "Trích yếu": "Luật xuất cảnh, nhập cảnh của công dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "49.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/49.signed.pdf",
+      "path": "raw/vanban/198548/49.signed.pdf",
+      "sha256": "231bf755f7d95bcbb5ba6bccc6ab88e35a4ccb33247603fd22d07ef2a00382e5",
+      "bytes": 1901587,
+      "content_type": "application/pdf"
+    }
+  ]
+}

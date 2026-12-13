@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29735",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29735&classid=1",
+  "fetched_at": "2026-12-13T08:57:53.062715198Z",
+  "page_sha256": "ed32c9d831fd4dce69f12f576b336fe5959a0b4ac8ff747b8b8c4195f0710600",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "75/2006/QH11",
+    "Trích yếu": "Luật hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác"
+  },
+  "files": [
+    {
+      "name": "30754_l75qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30754_l75qh.doc",
+      "path": "raw/vanban/29735/30754_l75qh.doc",
+      "sha256": "6f673bfb2e2b22f1a7efc7e96f0add7c74bb27e158c9fd049d5ac45cb756712b",
+      "bytes": 111616,
+      "content_type": "application/msword"
+    }
+  ]
+}

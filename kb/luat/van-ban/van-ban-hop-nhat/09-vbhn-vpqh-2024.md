@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:44.569644153+00:00
 - Đăng trên: [Công báo số 1153 + 1154 ngày 27/10/2024](https://congbao.chinhphu.vn/cong-bao/1153-1154-42932.htm)
 - Bản gốc `2024_1153 + 1154_09-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1153 + 1154_09-VBHN-VPQH.doc`: lưu tại `raw/congbao/42933/2024_1153---1154_09-VBHN-VPQH.doc`, sha256 `c4960f432bfefb6eaa9092d29463b66f9115b54004d602ca9311e0b47e6a21ae`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

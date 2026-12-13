@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81140&classid=1",
+  "fetched_at": "2026-12-13T08:56:38.818225850Z",
+  "page_sha256": "701a244f12be239d11acd8d7f510e7cdbc1f0834811c8a60180d94b33d05e4eb",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "23/2008/QH12",
+    "Trích yếu": "LUẬT GIAO THÔNG ĐƯỜNG BỘ"
+  },
+  "files": [
+    {
+      "name": "83559_l23qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83559_l23qh.doc",
+      "path": "raw/vanban/81140/83559_l23qh.doc",
+      "sha256": "c62456bbc4eef10f7d4bbfde533cf8f42e44ee3582139398dcebd4a1d117eb46",
+      "bytes": 329728,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:37.871068598+00:00
 - Đăng trên: [Công báo số 693 + 694 ngày 20/09/2017](https://congbao.chinhphu.vn/cong-bao/693-694-24631.htm)
 - Bản gốc `2017_693 + 694_04-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2017_693 + 694_04-VBHN-VPQH.doc`: lưu tại `raw/congbao/24636/2017_693---694_04-VBHN-VPQH.doc`, sha256 `06f5b2ca26054f3d4b4d8e825d74017d2b1138708226c2327d39a8ea4ebbc03e`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

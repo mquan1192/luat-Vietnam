@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29555&classid=1",
+  "fetched_at": "2026-12-13T08:58:35.120927864Z",
+  "page_sha256": "0594559a210172931e626806429d1013b5be47d059de07c5a9a6d7accceacc94",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "59/2005/QH11",
+    "Trích yếu": "Luật Đầu tư"
+  },
+  "files": [
+    {
+      "name": "31594_l59qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31594_l59qh.doc",
+      "path": "raw/vanban/29555/31594_l59qh.doc",
+      "sha256": "e11c59642d1de6d4e00d05509c66c20ac17ca695399971f559022d0c0e03eac5",
+      "bytes": 193536,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91024",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91024&classid=1",
+  "fetched_at": "2026-12-13T08:56:15.507458183Z",
+  "page_sha256": "80b0734637739ae00efb355ef74dffed9bc08c4226b5c6df313109d8df7046b1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "32/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT DI SẢN VĂN HÓA"
+  },
+  "files": [
+    {
+      "name": "94506_l32qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94506_l32qh.doc",
+      "path": "raw/vanban/91024/94506_l32qh.doc",
+      "sha256": "ec7dc39ed20bb16204eb8591bb5101b1e7ee55942ee8282b6b9f4cfa9449b4f6",
+      "bytes": 97792,
+      "content_type": "application/msword"
+    }
+  ]
+}

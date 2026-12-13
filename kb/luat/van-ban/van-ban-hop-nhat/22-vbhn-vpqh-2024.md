@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:01.337759104+00:00
 - Đăng trên: [Công báo số 1177 + 1178 ngày 30/10/2024](https://congbao.chinhphu.vn/cong-bao/1177-1178-42962.htm)
 - Bản gốc `2024_1177 + 1178_22-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1177 + 1178_22-VBHN-VPQH.doc`: lưu tại `raw/congbao/42963/2024_1177---1178_22-VBHN-VPQH.doc`, sha256 `1ee08cc230c0f8180f7d3a864bd40df87416d2777cc7041cc1c7029d7f073e50`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

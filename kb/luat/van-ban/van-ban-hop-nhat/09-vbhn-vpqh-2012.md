@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:07:08.565547041+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-17538.htm> (tải lúc 13/12/2026 13:07 (giờ VN))
 - Đăng trên: [Công báo số 779 + 780 ngày 30/12/2012](https://congbao.chinhphu.vn/cong-bao/779-780-17535.htm)
 - Bản gốc `2012_779 + 780-09_VBHN-VPQH.pdf`: lưu tại `raw/congbao/17538/2012_779---780-09_VBHN-VPQH.pdf`, sha256 `9c12fe805f135005a33f627fa86994f97f7bad3dabfc5b62d122ff52f39bb4d2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

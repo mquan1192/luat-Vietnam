@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80178",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80178&classid=1",
+  "fetched_at": "2026-12-13T09:00:32.971202964Z",
+  "page_sha256": "7cb73f64084b112a56bb08f37314d25a8d2232157a7cd6f4f222f8497db01c98",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "14/2003/QH11",
+    "Trích yếu": "Luật Doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "82521_l14qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82521_l14qh.doc",
+      "path": "raw/vanban/80178/82521_l14qh.doc",
+      "sha256": "f157d456e698f735d70204a693a4eaa0b9307642eee3774e8428147488bedeba",
+      "bytes": 361472,
+      "content_type": "application/msword"
+    }
+  ]
+}

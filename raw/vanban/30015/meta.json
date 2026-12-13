@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30015&classid=1",
+  "fetched_at": "2026-12-13T08:58:43.701081531Z",
+  "page_sha256": "17090ba2a00ca9cf43fc660d906ad502bece5ae288736e2edd44a717921516bf",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "50/2005/QH11",
+    "Trích yếu": "Luật Sở hữu trí tuệ"
+  },
+  "files": [
+    {
+      "name": "31054_l50qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31054_l50qh.doc",
+      "path": "raw/vanban/30015/31054_l50qh.doc",
+      "sha256": "b57216e7c728e2d5c6874dfc325594d521ae26f6da370a8d253e80ccd3693158",
+      "bytes": 511488,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9569",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9569&classid=1",
+  "fetched_at": "2026-12-13T09:01:33.897497584Z",
+  "page_sha256": "fc4fbc23a58f8b98610339540672d21a6313da5c2b18012798c2155ca7d32be2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2001",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "26/2001/QH10",
+    "Trích yếu": "Luật Giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "9730_l26qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9730_l26qh.rtf",
+      "path": "raw/vanban/9569/9730_l26qh.rtf",
+      "sha256": "f037411a31e0eed209bcb01d6657a22f7d9716580689b12298d7c017884bfb8a",
+      "bytes": 392779,
+      "content_type": "text/rtf"
+    }
+  ]
+}

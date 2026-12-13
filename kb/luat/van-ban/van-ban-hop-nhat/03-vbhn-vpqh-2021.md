@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
 - Đăng trên: [Công báo số 611 + 612 ngày 22/07/2022](https://congbao.chinhphu.vn/cong-bao/611-612-37549.htm)
 - Bản gốc `2022_611 + 612_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_611 + 612_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/37552/2022_611---612_03-VBHN-VPQH.doc`, sha256 `9fbac179ea539c0042e387c418bfd1d8e096706ec854891b27138caec51b6e40`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

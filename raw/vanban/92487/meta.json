@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92487",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92487&classid=1",
+  "fetched_at": "2026-12-13T08:55:51.156934767Z",
+  "page_sha256": "a2815b51477d03c4d11ce42b2de19fa6d29611c0d982457ee4e964c4547b3284",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "45/2009/QH12",
+    "Trích yếu": "LUẬT THUẾ TÀI NGUYÊN"
+  },
+  "files": [
+    {
+      "name": "96321_l45qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96321_l45qh.doc",
+      "path": "raw/vanban/92487/96321_l45qh.doc",
+      "sha256": "b2a62deacfe9fade5511f6812441c02fa6e24cd1a3a280fd17aedc9e877cc577",
+      "bytes": 96768,
+      "content_type": "application/msword"
+    }
+  ]
+}

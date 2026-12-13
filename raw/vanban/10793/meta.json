@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10793",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10793&classid=1",
+  "fetched_at": "2026-12-13T09:01:09.699260552Z",
+  "page_sha256": "c4ebdf9b56e60f1a94fb7849db4bf82e50959a12491a2a831ac69530977f0335",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2002",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "35/2002-QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Bộ Luật Lao động"
+  },
+  "files": [
+    {
+      "name": "11013_luat35qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11013_luat35qh.rtf",
+      "path": "raw/vanban/10793/11013_luat35qh.rtf",
+      "sha256": "05e507a826cbc4012b0d577c78f9cc5187963b48b068f75635c35cd7121d82f6",
+      "bytes": 1083884,
+      "content_type": "text/rtf"
+    }
+  ]
+}

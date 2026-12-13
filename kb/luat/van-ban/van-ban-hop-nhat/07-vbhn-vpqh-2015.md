@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:13.370011942+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-18895.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 151 + 152 ngày 02/02/2016](https://congbao.chinhphu.vn/cong-bao/151-152-18892.htm)
 - Bản gốc `07_VBHN-VPQH(13487).pdf`: lưu tại `raw/congbao/18895/07_VBHN-VPQH-13487-.pdf`, sha256 `abb8c78c25adfd519b27dcc0b377bf522ae39be21aed1de9de5903efc4866a12`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

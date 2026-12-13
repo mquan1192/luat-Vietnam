@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:43.089784780+00:00
 - Đăng trên: [Công báo số 469 + 470 ngày 25/03/2021](https://congbao.chinhphu.vn/cong-bao/469-470-33440.htm)
 - Bản gốc `2021_469 + 470_29-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_469 + 470_29-VBHN-VPQH.doc`: lưu tại `raw/congbao/33445/2021_469---470_29-VBHN-VPQH.doc`, sha256 `461bb5980ed15f05063c148b462cac6e2a86c2d324f40c421150c047ee0a3ea8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

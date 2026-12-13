@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8076",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8076&classid=1",
+  "fetched_at": "2026-12-13T09:42:43.072551067Z",
+  "page_sha256": "e127f5eeb81378fcf324f7c11fdd0c2af2f3bb1950f0d8fd1944c57e0335e175",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2000",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "20/2000/QH10",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Bộ luật tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "8166_l20qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8166_l20qh.rtf",
+      "path": "raw/vanban/8076/8166_l20qh.rtf",
+      "sha256": "0559e62ada37f5f011928ac75c0408ad262725fd50db26d9708409184a57f30c",
+      "bytes": 54905,
+      "content_type": "text/rtf"
+    }
+  ]
+}

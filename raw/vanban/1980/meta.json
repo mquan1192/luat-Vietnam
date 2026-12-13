@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1980",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1980&classid=1",
+  "fetched_at": "2026-12-13T09:03:48.672507331Z",
+  "page_sha256": "fe8c696b700f95ce00682a4fff7db2b5aa13b78559d189d2a4e5076c21ded398",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/07/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "17/L/CTN",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Thuế Xuất khẩu, thuế Nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "1980_l17qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1980_l17qh.rtf",
+      "path": "raw/vanban/1980/1980_l17qh.rtf",
+      "sha256": "5e2b8f7a8ed2c0ff5315a5daf92e7864e82e4961ec586387ead8be885ebcf2ba",
+      "bytes": 14010,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30056",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30056&classid=1",
+  "fetched_at": "2026-12-13T08:58:09.606354972Z",
+  "page_sha256": "3312948173c9d51ada7ccdb74299fc7c1481a5e6a0afaa3caa8d306eaaed4d28",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "66/2006/QH11",
+    "Trích yếu": "Luật Hàng không dân dụng Việt Nam"
+  },
+  "files": [
+    {
+      "name": "31095_l66qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31095_l66qh.doc",
+      "path": "raw/vanban/30056/31095_l66qh.doc",
+      "sha256": "34a70abaad0f791366580003de5bf31189c8557c7de058a80989e63f049d27b6",
+      "bytes": 418816,
+      "content_type": "application/msword"
+    }
+  ]
+}

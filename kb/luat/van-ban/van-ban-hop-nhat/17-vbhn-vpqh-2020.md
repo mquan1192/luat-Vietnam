@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:16.204217164+00:00
 - Đăng trên: [Công báo số 1069 + 1070 ngày 13/11/2020](https://congbao.chinhphu.vn/cong-bao/1069-1070-32400.htm)
 - Bản gốc `2020_1069 + 1070_17-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1069 + 1070_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/32404/2020_1069---1070_17-VBHN-VPQH.doc`, sha256 `96e1fb0c94ad0cbe92e589e25354ec41d1395745bf02bae26b1794f0aa600c74`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:32.303032438+00:00
 - Đăng trên: [Công báo số 1061 + 1062 ngày 12/11/2020](https://congbao.chinhphu.vn/cong-bao/1061-1062-32385.htm)
 - Bản gốc `2020_1061 + 1062_10-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1061 + 1062_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/32388/2020_1061---1062_10-VBHN-VPQH.doc`, sha256 `74efaecf565453dd7e6584a73bd935bf5b677d491b742fd6f7a918e13ce7d63d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

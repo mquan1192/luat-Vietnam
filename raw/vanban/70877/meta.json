@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70877",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70877&classid=1",
+  "fetched_at": "2026-12-13T08:56:59.667789530Z",
+  "page_sha256": "41119d46bc800957038c38e43de73c17151438f15df8bf772a927e4e9a16abf2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "16/2008/QH12",
+    "Trích yếu": "Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống ma túy"
+  },
+  "files": [
+    {
+      "name": "72916_l16qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72916_l16qh.doc",
+      "path": "raw/vanban/70877/72916_l16qh.doc",
+      "sha256": "ab0a53c37c43e2830a9f58b90f65fd879a41d5cbd081ce0da292e51b86bae725",
+      "bytes": 80896,
+      "content_type": "application/msword"
+    }
+  ]
+}

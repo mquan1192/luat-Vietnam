@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:53.406370815+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-7076.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 457 + 458 ngày 06/08/2013](https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm)
 - Bản gốc `2013_457 + 458-08_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7076/2013_457---458-08_VBHN-VPQH.pdf`, sha256 `f35cf0253cedf82d934e24303ede0a5e6af36b954e87e00be146995c55fb2055`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80277",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80277&classid=1",
+  "fetched_at": "2026-12-13T09:02:17.138578389Z",
+  "page_sha256": "af903900f31e5e027c1f05e82526e5b2f6dcb3242367c2adc4d02e172c8f8b09",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "09/1998/QH10",
+    "Trích yếu": "Luật Khiếu nại, tố cáo"
+  },
+  "files": [
+    {
+      "name": "82616_l9qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82616_l9qh.doc",
+      "path": "raw/vanban/80277/82616_l9qh.doc",
+      "sha256": "d6a3534af9e211a70963fd7c93c2a160d6669a01b074dfc205504dba41c18d45",
+      "bytes": 204800,
+      "content_type": "application/msword"
+    }
+  ]
+}

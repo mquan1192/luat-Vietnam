@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:56:02.317014116+00:00
 - Đăng trên: [Công báo số 363 + 364 ngày 13/02/2023](https://congbao.chinhphu.vn/cong-bao/363-364-38787.htm)
 - Bản gốc `2023_363 + 364_16-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_363 + 364_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/38788/2023_363---364_16-VBHN-VPQH.doc`, sha256 `e70d8bd334739ab6baa9edfcb085662fee1b39fa7667826f328b8036ea68fa80`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
 - Đăng trên: [Công báo số 563 + 564 ngày 19/03/2025](https://congbao.chinhphu.vn/cong-bao/563-564-44501.htm)
 - Bản gốc `2025_563 + 564_41-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_563 + 564_41-VBHN-VPQH.doc`: lưu tại `raw/congbao/44502/2025_563---564_41-VBHN-VPQH.doc`, sha256 `fbd9bbcbd282b7d3bed76a1cd0b2ecd245995a473304da034d4c6e64b596562f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

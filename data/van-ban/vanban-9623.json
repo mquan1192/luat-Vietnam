@@ -1,0 +1,29 @@
+{
+  "id": "vanban-9623",
+  "so_ky_hieu": "29/2001/QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2001-06-29",
+  "trich_yeu": "Luật hải quan",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9623&classid=1",
+    "fetched_at": "2026-12-13T09:01:29.597475521Z",
+    "page_sha256": "cffb139cb7b23aec87f6814f67a436aa82ffd85b1896e87b22c55b46a45a22c1",
+    "files": [
+      {
+        "name": "9784_luat29qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9784_luat29qh.rtf",
+        "path": "raw/vanban/9623/9784_luat29qh.rtf",
+        "sha256": "9d71efee1780d23e89046f2055be931817dbc525eaf351a7bfca4b7053b4d60a",
+        "bytes": 460637,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/29-2001-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

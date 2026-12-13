@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3327",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3327&classid=1",
+  "fetched_at": "2026-12-13T09:02:33.549875585Z",
+  "page_sha256": "b54fb40b6fab86224df460f552ceb096f3d8b32a797047b3b4c9170c5cbd4fab",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1997",
+    "Số, ký hiệu": "07/1997/QHX",
+    "Trích yếu": "Luật các tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "3327_l7qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3327_l7qh.rtf",
+      "path": "raw/vanban/3327/3327_l7qh.rtf",
+      "sha256": "33860b948647bb557987f5a39a9091c108140c3075164573432e74015e61cf8c",
+      "bytes": 246952,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29403",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29403&classid=1",
+  "fetched_at": "2026-12-13T08:58:41.614950909Z",
+  "page_sha256": "9b75b3ddea3805ba622e32c63866966a010cf1ebe359f66216df8241dcc8998e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "52/2005/QH11",
+    "Trích yếu": "Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "31614_l52qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31614_l52qh.doc",
+      "path": "raw/vanban/29403/31614_l52qh.doc",
+      "sha256": "6b22cf506dd256ceb49e04133336f2b0b6aa04fbed4ad2f936c88bb48bf07dd4",
+      "bytes": 380928,
+      "content_type": "application/msword"
+    }
+  ]
+}

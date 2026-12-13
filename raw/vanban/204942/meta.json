@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204942",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204942&classid=1",
+  "fetched_at": "2026-12-13T08:54:22.757960517Z",
+  "page_sha256": "525bcdb33a288da4443aa78616b68c93c0284a7920db5c4fec7e464bd1b76972",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "01/2021/QH15",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều và Phụ lục Danh mục chỉ tiêu thống kê quốc gia của Luật Thống kê"
+  },
+  "files": [
+    {
+      "name": "01luat.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/01luat.pdf",
+      "path": "raw/vanban/204942/01luat.pdf",
+      "sha256": "aeab587778087af4f164d539c20e4dbc9cee5c0ef3e777a49555e6b34e1a75e6",
+      "bytes": 367818,
+      "content_type": "application/pdf"
+    }
+  ]
+}

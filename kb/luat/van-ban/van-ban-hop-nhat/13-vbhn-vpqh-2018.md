@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
 - Đăng trên: [Công báo số 837 + 838 ngày 06/08/2018](https://congbao.chinhphu.vn/cong-bao/837-838-27024.htm)
 - Bản gốc `2018_837 + 838_13-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_837 + 838_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/27026/2018_837---838_13-VBHN-VPQH.doc`, sha256 `c4586833d053f168355f3987cc89266f0bd0a1f9227df3fb0b8ca8a0743cb9cf`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

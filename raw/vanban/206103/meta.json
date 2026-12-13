@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206103&classid=1",
+  "fetched_at": "2026-12-13T08:55:15.899780991Z",
+  "page_sha256": "1d05570da3ca478188f18573229f4b165de9864224f5a14e5878eb3ed0d442b1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "35/2018/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch"
+  },
+  "files": [
+    {
+      "name": "35.2018.qh14.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/35.2018.qh14.pdf",
+      "path": "raw/vanban/206103/35.2018.qh14.pdf",
+      "sha256": "2802d3978f4005ba6bba019bed67b3ad166b356d21b6e386113da35b81d6d0cf",
+      "bytes": 1166759,
+      "content_type": "application/pdf"
+    }
+  ]
+}

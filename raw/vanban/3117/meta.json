@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3117",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3117&classid=1",
+  "fetched_at": "2026-12-13T09:02:55.926575482Z",
+  "page_sha256": "1912a6f61774277be0c44caa4f5dfc93b974cbccde3b13bafba4c41cd20b4b80",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/1996",
+    "Số, ký hiệu": "01/1996/QHIX",
+    "Trích yếu": "Luật đầu tư nước ngoài tại Việt Nam - Quốc hội khóa IX, kỳ họp thứ 10"
+  },
+  "files": [
+    {
+      "name": "3117_l1qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3117_l1qh.rtf",
+      "path": "raw/vanban/3117/3117_l1qh.rtf",
+      "sha256": "12b84a281b41d6a6eedd26f87f8c084c9ada6ef427c00c99da475482d6da8300",
+      "bytes": 92018,
+      "content_type": "text/rtf"
+    }
+  ]
+}

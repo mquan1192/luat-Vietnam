@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3328",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3328&classid=1",
+  "fetched_at": "2026-12-13T09:02:52.360025175Z",
+  "page_sha256": "410f0d792ef0ae4c2035c8088af861b0d590917ae491f93be545f7c77a416169",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Số, ký hiệu": "01/1997/QHIX",
+    "Trích yếu": "Luật ban hành văn bản quy phạm pháp luật - Quốc hội khóa IX, kỳ họp thứ 10"
+  },
+  "files": [
+    {
+      "name": "3328_l1qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3328_l1qh.rtf",
+      "path": "raw/vanban/3328/3328_l1qh.rtf",
+      "sha256": "ca062b8e7cfc6d5e31a109c61e05712944ee67f69abc5d2a0340b34170c4316d",
+      "bytes": 149192,
+      "content_type": "text/rtf"
+    }
+  ]
+}

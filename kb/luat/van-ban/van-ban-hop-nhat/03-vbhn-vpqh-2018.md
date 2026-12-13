@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:30.997628175+00:00
 - Đăng trên: [Công báo số 825 + 826 ngày 03/08/2018](https://congbao.chinhphu.vn/cong-bao/825-826-26992.htm)
 - Bản gốc `2018_825 + 826_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_825 + 826_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/26994/2018_825---826_03-VBHN-VPQH.doc`, sha256 `89158160ddf3aa5344f7e242a7858d09ef85188e27c7ad25f367b4ae6b649b48`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

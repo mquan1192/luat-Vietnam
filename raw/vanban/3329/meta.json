@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3329",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3329&classid=1",
+  "fetched_at": "2026-12-13T09:02:48.741072284Z",
+  "page_sha256": "f96c7dfeea51018ab465e7050e0a857404d1224b06e730b7149ecc6eba3543bc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Số, ký hiệu": "02/1997/QHIX",
+    "Trích yếu": "Luật hợp tác xã - Quốc hội khóa IX, kỳ họp thứ 9"
+  },
+  "files": [
+    {
+      "name": "3329_l2qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3329_l2qh.rtf",
+      "path": "raw/vanban/3329/3329_l2qh.rtf",
+      "sha256": "7daa7b962e173cffbfc58e59a0ee45032e1ac6afe991afc60d415f1d53eafea7",
+      "bytes": 95920,
+      "content_type": "text/rtf"
+    }
+  ]
+}

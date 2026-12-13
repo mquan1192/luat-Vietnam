@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:07:05.407329247+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-17553.htm> (tải lúc 13/12/2026 13:07 (giờ VN))
 - Đăng trên: [Công báo số 781 + 782 ngày 30/12/2012](https://congbao.chinhphu.vn/cong-bao/781-782-17547.htm)
 - Bản gốc `2012_781 + 782-10_VBHN-VPQH.pdf`: lưu tại `raw/congbao/17553/2012_781---782-10_VBHN-VPQH.pdf`, sha256 `0cc366388f2ac3d0231838e1b2e3a72d5b858f286f2a5c8d751b898e36cad21d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

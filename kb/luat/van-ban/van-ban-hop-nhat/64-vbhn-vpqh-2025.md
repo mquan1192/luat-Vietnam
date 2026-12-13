@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:15.599629431+00:00
 - Đăng trên: [Công báo số 1095 + 1096 ngày 30/08/2025](https://congbao.chinhphu.vn/cong-bao/1095-1096-45850.htm)
 - Bản gốc `2025_1095 + 1096_64-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1095 + 1096_64-VBHN-VPQH.doc`: lưu tại `raw/congbao/45853/2025_1095---1096_64-VBHN-VPQH.doc`, sha256 `242e71d2ca76795c41b53156353ad11ca7612517160b12a7c591f75ddec8470e`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

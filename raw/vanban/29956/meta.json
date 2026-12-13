@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29956",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29956&classid=1",
+  "fetched_at": "2026-12-13T09:00:16.791227844Z",
+  "page_sha256": "59bd40faf25d2ba869f8357f0586ed255b52b0067008f4800f929744be827de1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "21/2004/QH11",
+    "Trích yếu": "Luật Phá sản"
+  },
+  "files": [
+    {
+      "name": "30975_l21qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30975_l21qh.doc",
+      "path": "raw/vanban/29956/30975_l21qh.doc",
+      "sha256": "abfbf77430e0ce9ada16ea8aa315ef09e102d5b88d8a15bac6f8d133b510d69d",
+      "bytes": 209920,
+      "content_type": "application/msword"
+    }
+  ]
+}

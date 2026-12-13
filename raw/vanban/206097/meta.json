@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206097",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206097&classid=1",
+  "fetched_at": "2026-12-13T08:55:24.982572294Z",
+  "page_sha256": "66063f70020134dfd143aac86c76286ad64e4878437398b730350ffb487e006c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "31/2018/QH14",
+    "Trích yếu": "Luật trồng trọt"
+  },
+  "files": [
+    {
+      "name": "31.2018.qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/31.2018.qh14..pdf",
+      "path": "raw/vanban/206097/31.2018.qh14..pdf",
+      "sha256": "63c39cb82ef5e3da556900ed1a3a606686b6fc64a5dcb50d9562811a3f5670c4",
+      "bytes": 960154,
+      "content_type": "application/pdf"
+    }
+  ]
+}

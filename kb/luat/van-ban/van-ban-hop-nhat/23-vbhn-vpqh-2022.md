@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:55:17.674803817+00:00
 - Đăng trên: [Công báo số 575 + 576 ngày 06/03/2023](https://congbao.chinhphu.vn/cong-bao/575-576-39012.htm)
 - Bản gốc `2023_575 + 576_23-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_575 + 576_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/39014/2023_575---576_23-VBHN-VPQH.doc`, sha256 `0d9eff816d5d163e62e0e306e695c26df287b60bce972b01a617bcb18b8bfce3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

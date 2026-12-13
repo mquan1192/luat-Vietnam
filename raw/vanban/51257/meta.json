@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51257",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51257&classid=1",
+  "fetched_at": "2026-12-13T08:57:21.804241007Z",
+  "page_sha256": "1835af1c67e1ed6ad8f8973486cf206e2a50d39cf77f68e0e635351a12797ed8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "03/2007/QH12",
+    "Trích yếu": "LUẬT PHÒNG, CHỐNG BỆNH TRUYỀN NHIỄM"
+  },
+  "files": [
+    {
+      "name": "52936_l3qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52936_l3qh.doc",
+      "path": "raw/vanban/51257/52936_l3qh.doc",
+      "sha256": "57a11f03129f125852d4d0492b30f9042d5e39acb9a9ccc588ca9ec448562ed5",
+      "bytes": 319488,
+      "content_type": "application/msword"
+    }
+  ]
+}

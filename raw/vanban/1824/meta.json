@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1824",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1824&classid=1",
+  "fetched_at": "2026-12-13T09:03:47.255317083Z",
+  "page_sha256": "e6c7c298187d9a0fb92948dddeb3e965555e8320314e391c318ef4de2ca5ade7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/07/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "18/L/CTN",
+    "Trích yếu": "Luật Dầu khí"
+  },
+  "files": [
+    {
+      "name": "1824_l18qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1824_l18qh.rtf",
+      "path": "raw/vanban/1824/1824_l18qh.rtf",
+      "sha256": "7fd075309443936dd5d70029045e3755dad427750ebc7da86962700bd47d7394",
+      "bytes": 57674,
+      "content_type": "text/rtf"
+    }
+  ]
+}

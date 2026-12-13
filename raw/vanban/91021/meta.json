@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91021",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91021&classid=1",
+  "fetched_at": "2026-12-13T08:56:09.327321982Z",
+  "page_sha256": "72ef913835c7490b8fe3fcae2743e415338a697acca74c07e7fc9d37d4e953df",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "35/2009/QH12",
+    "Trích yếu": "LUẬT TRÁCH NHIỆM BỒI THƯỜNG CỦA NHÀ NƯỚC"
+  },
+  "files": [
+    {
+      "name": "94501_l35qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94501_l35qh.doc",
+      "path": "raw/vanban/91021/94501_l35qh.doc",
+      "sha256": "35c48bda4bea38e354260a0f9509a06b72ba1d8c9f68fc212fd47b4b3fc02938",
+      "bytes": 191488,
+      "content_type": "application/msword"
+    }
+  ]
+}

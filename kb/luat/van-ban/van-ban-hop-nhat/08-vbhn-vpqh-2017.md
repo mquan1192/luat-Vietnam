@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:12.979204337+00:00
 - Đăng trên: [Công báo số 351 + 352 ngày 07/02/2018](https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm)
 - Bản gốc `2018_351 + 352_08-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_351 + 352_08-VBHN-VPQH.doc`: lưu tại `raw/congbao/25809/2018_351---352_08-VBHN-VPQH.doc`, sha256 `843e2a832b2b48be93c04e912aa3cd73117b57e6279a86b2c00a8fa5d048eb31`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

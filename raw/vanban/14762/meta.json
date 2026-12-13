@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14762&classid=1",
+  "fetched_at": "2026-12-13T08:59:10.128168030Z",
+  "page_sha256": "766abdc8dd0574fd595681e59b965b69ef0f637b649168522536671cb67551e7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "46/2005/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật khoáng sản"
+  },
+  "files": [
+    {
+      "name": "15221_l46qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15221_l46qh.rtf",
+      "path": "raw/vanban/14762/15221_l46qh.rtf",
+      "sha256": "91e4a323694570013e81cd8b88f9935ecc6b3551effc84ad38555c4311d84139",
+      "bytes": 83474,
+      "content_type": "text/rtf"
+    }
+  ]
+}

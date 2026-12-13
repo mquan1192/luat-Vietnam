@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13661",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13661&classid=1",
+  "fetched_at": "2026-12-13T08:59:51.342482953Z",
+  "page_sha256": "6c945682ad358f5f071b50430efc1c66c5cbe9b87d9d44c6b342cf86b34da091",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "32/2004/QH11",
+    "Trích yếu": "Luật An ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "14060_l32qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14060_l32qh.rtf",
+      "path": "raw/vanban/13661/14060_l32qh.rtf",
+      "sha256": "b0bad0e931e4ffb1fbb83ec90c277194ae2e8f66f55a41a4b445521915d42ec2",
+      "bytes": 84562,
+      "content_type": "text/rtf"
+    }
+  ]
+}

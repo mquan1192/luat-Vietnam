@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80046",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80046&classid=1",
+  "fetched_at": "2026-12-13T08:57:33.027576236Z",
+  "page_sha256": "c82d98029c071b4be398a6390531e82871a7a2e38d6027d0095346385a88d52d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "84/2007/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung Điều 73 của Bộ luật Lao động"
+  },
+  "files": [
+    {
+      "name": "82405_l84qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82405_l84qh.doc",
+      "path": "raw/vanban/80046/82405_l84qh.doc",
+      "sha256": "6e1faa9f9f552441ade0b48742b05e718dc3c1a9192d1b2d74a5dcda402d0528",
+      "bytes": 38912,
+      "content_type": "application/msword"
+    }
+  ]
+}

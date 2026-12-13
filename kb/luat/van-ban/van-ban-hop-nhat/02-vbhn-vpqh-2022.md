@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:56:37.449378663+00:00
 - Đăng trên: [Công báo số 933 + 934 ngày 22/12/2022](https://congbao.chinhphu.vn/cong-bao/933-934-38332.htm)
 - Bản gốc `2022_933 + 934_02-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_933 + 934_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/38333/2022_933---934_02-VBHN-VPQH.doc`, sha256 `a4432162d7be5d2537c3cb65e1d8b61ad8570b4f64735269591ddff20646f905`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

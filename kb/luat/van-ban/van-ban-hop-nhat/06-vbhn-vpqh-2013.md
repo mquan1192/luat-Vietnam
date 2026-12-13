@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:54.405915936+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-7097.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 461 + 462 ngày 07/08/2013](https://congbao.chinhphu.vn/cong-bao/461-462-7095.htm)
 - Bản gốc `2013_461 + 462-06_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7097/2013_461---462-06_VBHN-VPQH.pdf`, sha256 `46c5b982087d615d3646f30488828fce376fe37153a8ab5201b47bc210885563`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

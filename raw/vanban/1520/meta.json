@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1520",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1520&classid=1",
+  "fetched_at": "2026-12-13T09:04:10.453017955Z",
+  "page_sha256": "39e7c3ab4bc9f198a9debb41fb080f64f1d62dcc0afc616a4f9b3c57c0f90027",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/1992",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "02/L/CTN",
+    "Trích yếu": "Luật Tổ chức Toà án nhân dân"
+  },
+  "files": [
+    {
+      "name": "1520_l2qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1520_l2qh.rtf",
+      "path": "raw/vanban/1520/1520_l2qh.rtf",
+      "sha256": "b4d459fd12405e9cbd5101144108e967e504fb06a2459c658a4caf0d40b7c160",
+      "bytes": 54248,
+      "content_type": "text/rtf"
+    }
+  ]
+}

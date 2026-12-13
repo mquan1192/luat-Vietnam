@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:10.876133677+00:00
 - Đăng trên: [Công báo số 1073 + 1074 ngày 14/11/2020](https://congbao.chinhphu.vn/cong-bao/1073-1074-32409.htm)
 - Bản gốc `2020_1073 + 1074_18-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1073 + 1074_18-VBHN-VPQH.doc`: lưu tại `raw/congbao/32411/2020_1073---1074_18-VBHN-VPQH.doc`, sha256 `984a536fa14c1b5c427cef549164a5e909145af48bcd63d944bcf5cc3cab88da`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

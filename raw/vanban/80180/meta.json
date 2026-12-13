@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80180",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80180&classid=1",
+  "fetched_at": "2026-12-13T09:01:41.299381242Z",
+  "page_sha256": "0bc237c0a365ea19d79ed05153894a923dcbbf0073cb8c23222f1c0680d40e07",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2000",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "23/2000/QH10",
+    "Trích yếu": "Luật Phòng, Chống ma túy"
+  },
+  "files": [
+    {
+      "name": "82523_l23qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82523_l23qh.doc",
+      "path": "raw/vanban/80180/82523_l23qh.doc",
+      "sha256": "d3c9ebb1ef98d6a8aea18bd65b734fb3b4e250c96519824df9083ad62425e0e9",
+      "bytes": 135680,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198545",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198545&classid=1",
+  "fetched_at": "2026-12-13T08:54:51.665940169Z",
+  "page_sha256": "30f7ee03f039f74140c3ad36892df3b6cf19a7cc025e8d9da4b92e1469bc53a7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "51/2019/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "51.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/51.signed.pdf",
+      "path": "raw/vanban/198545/51.signed.pdf",
+      "sha256": "0ca9cd3e3fb7bd5f06633dffd3a7e56cf924265cc0a685b8214cad9dd6b572eb",
+      "bytes": 561900,
+      "content_type": "application/pdf"
+    }
+  ]
+}

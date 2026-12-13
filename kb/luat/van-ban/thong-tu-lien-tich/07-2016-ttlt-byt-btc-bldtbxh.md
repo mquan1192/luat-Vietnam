@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:35:58.637713708+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2016-ttlt-byt-btc-bldtbxh-19536.htm> (tải lúc 13/12/2026 12:35 (giờ VN))
 - Đăng trên: [Công báo số 313 + 314 ngày 05/05/2016](https://congbao.chinhphu.vn/cong-bao/313-314-19534.htm)
 - Bản gốc `07_2016_TTLT-BYT-BTC-BLĐTBXH(14048).pdf`: lưu tại `raw/congbao/19536/07_2016_TTLT-BYT-BTC-BLĐTBXH-14048-.pdf`, sha256 `9128e5a21c94fba65748ad5031254af851443824c1260a0d2ebd52ffdda0f9cb`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

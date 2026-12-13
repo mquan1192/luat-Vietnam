@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:50:18.595368789+00:00
 - Đăng trên: [Công báo số 495 + 496 ngày 16/03/2025](https://congbao.chinhphu.vn/cong-bao/495-496-44391.htm)
 - Bản gốc `2025_495 + 496_05-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_495 + 496_05-VBHN-VPQH.doc`: lưu tại `raw/congbao/44392/2025_495---496_05-VBHN-VPQH.doc`, sha256 `c3ee3a9ae2d3051140f0b944dda283cb06177efc8d78a65281039afb79438d57`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81138",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81138&classid=1",
+  "fetched_at": "2026-12-13T08:56:47.846300875Z",
+  "page_sha256": "c70a341a07feee1e44be5f1c5645f20a291dc60594538d05a82f190f3460a297",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "21/2008/QH12",
+    "Trích yếu": "LUẬT CÔNG NGHỆ CAO"
+  },
+  "files": [
+    {
+      "name": "83557_l21qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83557_l21qh.doc",
+      "path": "raw/vanban/81138/83557_l21qh.doc",
+      "sha256": "017b10bf980c91573780f1af5b689170b1b4ad8b4b70725002bebd3e19b72774",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    }
+  ]
+}

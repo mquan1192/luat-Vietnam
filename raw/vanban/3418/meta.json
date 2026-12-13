@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3418",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3418&classid=1",
+  "fetched_at": "2026-12-13T09:02:41.842236046Z",
+  "page_sha256": "af7a55db5bfd3f4265e96b6e3be9166ac02e442eb9a23fb94bb4fd433534adc7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "57/CTN",
+    "Trích yếu": "Luật thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "3418_l57qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3418_l57qh.rtf",
+      "path": "raw/vanban/3418/3418_l57qh.rtf",
+      "sha256": "1b1356ff7f62aa368137adb34ddadfc9613e140b4e68b891324d22590643e691",
+      "bytes": 61276,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
 - Đăng trên: [Công báo số 1083 + 1084 ngày 23/08/2025](https://congbao.chinhphu.vn/cong-bao/1083-1084-45817.htm)
 - Bản gốc `2025_1083 + 1084_54-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1083 + 1084_54-VBHN-VPQH.doc`: lưu tại `raw/congbao/45821/2025_1083---1084_54-VBHN-VPQH.doc`, sha256 `cad046b2333e29f317a25d89dbf60a5236baaa0e595326681fd90c3a214cf75a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

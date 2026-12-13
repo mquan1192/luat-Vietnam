@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51259&classid=1",
+  "fetched_at": "2026-12-13T08:57:17.815062311Z",
+  "page_sha256": "808ea2c289354c5345e3e1e26cc434a114b0c48862536727e8dc8ae31d3ddebc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "05/2007/QH12",
+    "Trích yếu": "LUẬT CHẤT LƯỢNG SẢN PHẨM, HÀNG HOÁ"
+  },
+  "files": [
+    {
+      "name": "97732_l5qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/97732_l5qh.doc",
+      "path": "raw/vanban/51259/97732_l5qh.doc",
+      "sha256": "015c8781a24171f6c7758d98d17e6a7dac4820616287528d5d924a34576adcc0",
+      "bytes": 226816,
+      "content_type": "application/msword"
+    }
+  ]
+}

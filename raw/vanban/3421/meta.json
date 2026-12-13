@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3421",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3421&classid=1",
+  "fetched_at": "2026-12-13T09:02:40.274126088Z",
+  "page_sha256": "2a8e28c9e79cabd40bcbe1ecf192c63ddf8e133acc90465a7b0113f889946e07",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "58/CTN",
+    "Trích yếu": "Luật Thương mại"
+  },
+  "files": [
+    {
+      "name": "3421_l58qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3421_l58qh.rtf",
+      "path": "raw/vanban/3421/3421_l58qh.rtf",
+      "sha256": "a906554bf07974e1340579eed0b58a4de9f11f8b63d91493bca4f518d8c47bd8",
+      "bytes": 211693,
+      "content_type": "text/rtf"
+    }
+  ]
+}

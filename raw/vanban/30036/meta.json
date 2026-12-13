@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30036",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30036&classid=1",
+  "fetched_at": "2026-12-13T08:57:48.821883140Z",
+  "page_sha256": "ce9e743cf6c762c25a7e6d94816b67521883191dd7bd4970330a25fc1d581583",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "77/2006/QH11",
+    "Trích yếu": "Luật Thể dục, Thể thao"
+  },
+  "files": [
+    {
+      "name": "31075_l77qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31075_l77qh.doc",
+      "path": "raw/vanban/30036/31075_l77qh.doc",
+      "sha256": "f80221851ac38d2e57e47b37b4cec24d36a1f933077e15bf37cd67ab93a614c2",
+      "bytes": 160768,
+      "content_type": "application/msword"
+    }
+  ]
+}

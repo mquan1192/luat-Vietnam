@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29435",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29435&classid=1",
+  "fetched_at": "2026-12-13T09:00:07.765243075Z",
+  "page_sha256": "6b7fda1a25df5946985c9ee86598bfb742ec2bb3ec5ad9446e5f882b9960e838",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "25/2004/QH11",
+    "Trích yếu": "Luật Bảo vệ, chăm sóc và giáo dục trẻ em"
+  },
+  "files": [
+    {
+      "name": "30435_l25qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30435_l25qh.doc",
+      "path": "raw/vanban/29435/30435_l25qh.doc",
+      "sha256": "137d305ff865f8287570793ccdb4e339d11c703a7392c6799412e64dbc36e442",
+      "bytes": 131072,
+      "content_type": "application/msword"
+    }
+  ]
+}

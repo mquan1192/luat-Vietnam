@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "4960",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=4960&classid=1",
+  "fetched_at": "2026-12-13T09:02:00.143137136Z",
+  "page_sha256": "828e22b0f2d5828a8bb67c60d7c2639552c82be4ae1b26c8a0061a1ffab2ce9e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/1999",
+    "Người ký": "Nông Duc Manh",
+    "Số, ký hiệu": "14/1999/QH10",
+    "Trích yếu": "Luật mặt trận tổ quốc việt nam"
+  },
+  "files": [
+    {
+      "name": "4970_l14qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/4970_l14qh.rtf",
+      "path": "raw/vanban/4960/4970_l14qh.rtf",
+      "sha256": "c446a891c13a8d1d1134f9af54ba206e61c06f8ce556c89e9f3f0b37c26bd6e5",
+      "bytes": 43253,
+      "content_type": "text/rtf"
+    }
+  ]
+}

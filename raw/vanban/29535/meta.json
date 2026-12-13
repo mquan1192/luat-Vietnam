@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29535",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29535&classid=1",
+  "fetched_at": "2026-12-13T08:58:31.292544260Z",
+  "page_sha256": "cb13213fa090b81901e7c48020302ccb63f6c1b18c7d27f4d1cc25c6737a5459",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "61/2005/QH11",
+    "Trích yếu": "Luật Đấu thầu"
+  },
+  "files": [
+    {
+      "name": "30554_l61qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30554_l61qh.doc",
+      "path": "raw/vanban/29535/30554_l61qh.doc",
+      "sha256": "274ceb5487bab3b32993c2ff5c6eaf43ba3036bca434c3e733673c56fbb55b17",
+      "bytes": 212480,
+      "content_type": "application/msword"
+    }
+  ]
+}

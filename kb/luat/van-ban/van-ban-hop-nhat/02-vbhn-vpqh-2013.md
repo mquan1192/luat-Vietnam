@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:07:00.408809872+00:00
 - Đăng trên: [Công báo số 199 + 200 ngày 19/04/2013](https://congbao.chinhphu.vn/cong-bao/199-200-4066.htm)
 - Bản gốc `2013_199 + 200-02_VBHN-VPQH.pdf`: lưu tại `raw/congbao/4073/2013_199---200-02_VBHN-VPQH.pdf`, sha256 `6701a391986007ed637c523ebde3c52938ab38f1942101e964aa197bc4fb2d16`
 - Bản gốc `2013_201 + 202-02_VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:58.550172402+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-6961.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 441 + 442 ngày 29/07/2013](https://congbao.chinhphu.vn/cong-bao/441-442-6960.htm)
 - Bản gốc `2013_441 + 442-03_VBHN-VPQH.pdf`: lưu tại `raw/congbao/6961/2013_441---442-03_VBHN-VPQH.pdf`, sha256 `e518022cad992a9c353d37508e4e873fa3bcb5201d065958bc21835646be4cbe`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

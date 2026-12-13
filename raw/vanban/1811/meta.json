@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1811",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1811&classid=1",
+  "fetched_at": "2026-12-13T09:03:36.862669134Z",
+  "page_sha256": "ad756fbc6c148f2c15e6c109fe7eea14e6b3e6089f296790eae6149eb6c291dd",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "23/L/CTN",
+    "Trích yếu": "Luật Thuế Sử dụng Đất Nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "1811_l23qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1811_l23qh.rtf",
+      "path": "raw/vanban/1811/1811_l23qh.rtf",
+      "sha256": "358c3e9c6a921252b77aaee64c4e8e45e02182458497a72be48083834a5b78bc",
+      "bytes": 56242,
+      "content_type": "text/rtf"
+    }
+  ]
+}

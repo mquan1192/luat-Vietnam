@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91023",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91023&classid=1",
+  "fetched_at": "2026-12-13T08:56:13.179223055Z",
+  "page_sha256": "950f45fabfeb52d4b9c99e224d8c32b70c21b954e7d1ff2bcae6319598a14daa",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "33/2009/QH12",
+    "Trích yếu": "LUẬT CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI"
+  },
+  "files": [
+    {
+      "name": "94505_l33qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94505_l33qh.doc",
+      "path": "raw/vanban/91023/94505_l33qh.doc",
+      "sha256": "538ac1e0a5e1db68a3dccd141f68ea046275fa821deef5ad51b253ebfa0a3fd5",
+      "bytes": 122880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91022&classid=1",
+  "fetched_at": "2026-12-13T08:56:11.155043846Z",
+  "page_sha256": "bbb9e34a69de351a17123920434d3cb8b7253fe06bc2ee71a2e4ea5f9e63327c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "34/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG ĐIỀU 126 CỦA LUẬT NHÀ Ở VÀ ĐIỀU 121 CỦA LUẬT ĐẤT ĐAI"
+  },
+  "files": [
+    {
+      "name": "94504_l34qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94504_l34qh.doc",
+      "path": "raw/vanban/91022/94504_l34qh.doc",
+      "sha256": "a9970ef73db57bfbfa2c5e977129b0af1982a38b8f520db30191d6f6dca685b4",
+      "bytes": 36864,
+      "content_type": "application/msword"
+    }
+  ]
+}

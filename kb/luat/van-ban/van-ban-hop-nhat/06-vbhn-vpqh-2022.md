@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:56:24.124655647+00:00
 - Đăng trên: [Công báo số 943 + 944 ngày 23/12/2022](https://congbao.chinhphu.vn/cong-bao/943-944-38346.htm)
 - Bản gốc `2022_943 + 944_06-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_943 + 944_06-VBHN-VPQH.doc`: lưu tại `raw/congbao/38349/2022_943---944_06-VBHN-VPQH.doc`, sha256 `a189fd909d8bb03fac0c62f6617ac145af53a4436d5e8bd3a5a2332cc4b20cab`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

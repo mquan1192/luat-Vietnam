@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29595",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29595&classid=1",
+  "fetched_at": "2026-12-13T08:57:44.874970004Z",
+  "page_sha256": "103451ce876999289012d3b88fac3f467005fe610f90c960708411d2e452f6a4",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "79/2006/QH11",
+    "Trích yếu": "Luật Đê điều"
+  },
+  "files": [
+    {
+      "name": "30614_l79qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30614_l79qh.doc",
+      "path": "raw/vanban/29595/30614_l79qh.doc",
+      "sha256": "6f423797042755a082444ca9749ba2b2226d2ef2632b788400429b1a58fa0125",
+      "bytes": 151552,
+      "content_type": "application/msword"
+    }
+  ]
+}
