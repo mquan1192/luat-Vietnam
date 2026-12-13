@@ -85,7 +85,11 @@ pub fn asset_v() -> &'static str {
     static V: std::sync::OnceLock<String> = std::sync::OnceLock::new();
     V.get_or_init(|| {
         let mut h: u64 = 0xcbf29ce484222325;
-        for b in super::STYLE_CSS.bytes().chain(super::APP_JS.bytes()) {
+        for b in super::STYLE_CSS
+            .bytes()
+            .chain(super::APP_JS.bytes())
+            .chain(super::LOGO_SVG.bytes())
+        {
             h = (h ^ b as u64).wrapping_mul(0x100000001b3);
         }
         format!("{:08x}", h as u32)
@@ -130,12 +134,13 @@ pub fn layout(app: &App, p: Page) -> String {
 <title>{title} | Tra cứu luật</title>
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/svg+xml" href="{b}/static/logo.svg?v={v}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
 <script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
-<a class="brand" href="{b}/"><span class="an" aria-hidden="true">{ICON_CAN}</span>Tra cứu luật</a>
+<a class="brand" href="{b}/"><img class="logo" src="{b}/static/logo.svg?v={v}" alt="" width="40" height="40">Tra cứu luật</a>
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
 {search}
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>

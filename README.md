@@ -118,6 +118,7 @@ cargo build --release
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
 - Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
+- Logo động `src/web/logo.svg` (ấn son, cán cân tự cân bằng) phát ở `/static/logo.svg`: dùng cho thanh đầu trang, favicon và thẻ dẫn trên trang nhà; nhúng bằng thẻ ảnh là chạy, tự đứng yên khi máy bật "giảm chuyển động".
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
 
 ## Phát hành và cài trên máy nhà

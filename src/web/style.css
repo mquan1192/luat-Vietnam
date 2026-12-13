@@ -53,6 +53,8 @@ h2.sec{margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink);fo
 .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
 .an{display:grid;place-items:center;width:36px;height:36px;border:2.5px solid var(--pri);border-radius:5px;outline:1px solid var(--pri);outline-offset:-6px;color:var(--pri);font:800 11px/1 var(--serif);transform:rotate(-6deg);transition:transform var(--t2) var(--snap)}
 .brand:hover .an{transform:rotate(0)}
+.brand .logo{width:40px;height:40px;filter:drop-shadow(0 4px 8px rgb(110 10 18/.35));transition:transform var(--t2) var(--snap)}
+.brand:hover .logo{transform:rotate(-4deg) scale(1.06)}
 .top nav{display:flex;gap:22px;font-weight:500}
 .top nav a{position:relative;color:var(--ink);text-decoration:none;padding:10px 0;white-space:nowrap}
 .top nav a::after{content:"";position:absolute;inset:auto 0 4px;height:2px;background:var(--pri);transform:scaleX(0);transform-origin:left;transition:transform var(--t2) var(--snap)}

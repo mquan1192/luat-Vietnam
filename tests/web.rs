@@ -90,6 +90,7 @@ fn search_and_render() {
         .search
         .search("thời hạn sử dụng đất", None, None, 0, 10)
         .unwrap();
+    assert!(html::home(&app).contains(r#"<img class="logo" src="/luat/static/logo.svg?v="#));
     // Trang chủ: sáu mục tổng quan dựng từ danh mục.
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
     let page = html::home_at(&app, today);
