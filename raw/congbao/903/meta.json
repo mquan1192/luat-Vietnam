@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2012-tt-btnmt-903.htm",
+  "fetched_at": "2026-12-13T15:37:40.546061424Z",
+  "page_sha256": "a3f206e983baabd37121ee361d611bf79605a3989bbf34d453a55a572ba51515",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2012",
+    "Ngày hiệu lực": "03/02/2013",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "21/2012/TT-BTNMT",
+    "Trích yếu": "quy định viêc bảo đảm chất lượng và kiểm soát chất lượng trong quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-895.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_37 + 38-21_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiqN8ntd7Ay8MPL1Fknv4FYJHGeXm-fveWXqJBG5XtLv0IfXK-7m-mU3Svzvlp_0c&file_name=2013_37+%2b+38-21_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/903/2013_37---38-21_2012_TT-BTNMT.pdf",
+      "sha256": "739ef64cbea1bdfdd02fe621cf3700c58da5e2243e743d58c311df0b03498b22",
+      "bytes": 450103,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20600",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-bca-20600.htm",
+  "fetched_at": "2026-12-13T14:29:41.811812574Z",
+  "page_sha256": "086f36027b4132bd436bf25df533a88281ee24203d9b957484c42c4a688fdaf3",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/07/2016",
+    "Ngày hiệu lực": "27/07/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "04/VBHN-BCA",
+    "Trích yếu": "hợp nhất Nghị định quy định Cờ truyền thống, Công an hiệu, cấp hiệu, phù hiệu và trang phục của lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-20598.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2016-08-19",
+  "files": [
+    {
+      "name": "04_VBHN-BCA(15135).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1sjxz54htVHHOysp_GjZikc8P90FCiZaPuXHUXkNalMOcJZcABl4C9fGWURWiCBa&file_name=04_VBHN-BCA(15135).pdf",
+      "path": "raw/congbao/20600/04_VBHN-BCA-15135-.pdf",
+      "sha256": "aa9969179d01f582388ac7c893f3eababc84262e5499710d80d5ec934c741b86",
+      "bytes": 701716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

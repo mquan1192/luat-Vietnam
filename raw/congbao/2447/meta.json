@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2447",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-156-2013-nd-cp-2447.htm",
+  "fetched_at": "2026-12-13T14:00:09.595171918Z",
+  "page_sha256": "f348c50180d9b4797cd87d3d23651957cc60e43a1e69c231b498f1e5e512bd5a",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "26/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "156/2013/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-9567.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2013-11-27",
+  "files": [
+    {
+      "name": "2013_821 + 822-156_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10DejjSMUMZUnOEx_rFu1iIqE3TMmF62GMaxcxRgWneOA-KZLLTMu1TknIuJ0DIU&file_name=2013_821+%2b+822-156_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2447/2013_821---822-156_2013_NĐ-CP.pdf",
+      "sha256": "e6152192792d537a061859b1dc089f22a74ac515f269370e0c0bc261682185f3",
+      "bytes": 348459,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

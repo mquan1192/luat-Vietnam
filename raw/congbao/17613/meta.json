@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17613",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2015-nd-cp-17613.htm",
+  "fetched_at": "2026-12-13T14:37:19.460039203Z",
+  "page_sha256": "080bf266782779ce1256c57f464127af0ab973b1da5e068e1cef678b2c4fa1bd",
+  "attrs": {
+    "Công báo": "1041+1042",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/09/2015",
+    "Ngày hiệu lực": "25/09/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "83/2015/NĐ-CP",
+    "Trích yếu": "quy định về đầu tư ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10411042-17612.htm",
+  "cong_bao_title": "Công báo số 1041+1042 ngày 2015-10-12",
+  "files": [
+    {
+      "name": "2015_1041+1042-83_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1tyicCUVz4vjJbp2cdvw0iGnOhebTL_dMJ4H9hhamuQBEztw4QzdZcPNNZjsSo8tlw8qddr2zCZIxtsLkpFKNw~~&file_name=2015_1041%2b1042-83_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17613/2015_1041-1042-83_2015_NĐ-CP.pdf",
+      "sha256": "f7f2d718f280d8739f362240a05329e24255d7d21d10c143683655e0ed7f1267",
+      "bytes": 491212,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

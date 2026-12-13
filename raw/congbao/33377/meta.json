@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33377",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-14-2021-nd-cp-33377.htm",
+  "fetched_at": "2026-12-13T13:20:21.483308175Z",
+  "page_sha256": "3ccd906cd10ac6f1d7ef8db73d55fb391ed11af2ed2df780e4aff8241d11062d",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/03/2021",
+    "Ngày hiệu lực": "20/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "14/2021/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-33376.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2021-03-12",
+  "files": [
+    {
+      "name": "2021_445 + 446_14-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFza6CmaIK5ZqEXgnHBhZCVj7ah4FJEGC8CG0oNGIpCm1chafsGvJdt2879fh1vkfX1NHzC_8dJxU5xBkm4doYg~~&file_name=2021_445+%2b+446_14-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_445 + 446_14-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFza6CmaIK5ZqEXgnHBhZCaTwTHVH6s80cMxOp-u5gea0JxVxpebou1wzz41vvkRxX9ZUJFIPpaP84KcAFLjQXQ~~&file_name=2021_445+%2b+446_14-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33377/2021_445---446_14-2021-NĐ-CP.doc",
+      "sha256": "b9d278225b963991b26d6f70947a6c2d09e2a0b34a3ad8845ad1acf86d7e81d7",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

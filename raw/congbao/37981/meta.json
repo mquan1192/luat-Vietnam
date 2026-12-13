@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37981",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2022-nd-cp-37981.htm",
+  "fetched_at": "2026-12-13T13:08:25.956946317Z",
+  "page_sha256": "90bd370b85573f8b447ba324a8817fa5a60cc73f89f6907edf76275fecebf532",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "71/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 06/2016/NĐ-CP ngày 18 tháng 01 năm 2016 của Chính phủ về quản lý, cung cấp và sử dụng dịch vụ phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_71-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHayG168SIT8Nn897iFmJPta3_rnZcviUtwIRR52SKSUKbmp--zextm3AXXlexkOZ4SlrVfP5rahBjOYmppyDiQ~~&file_name=2022_751+%2b+752_71-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_751 + 752_71-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHayG168SIT8Nn897iFmJPoHpKrRW05uHsD1GVUykk8pA9iSWFQpthjK8Ul6bh2QVi-89zEaZPi4UQTlLFc6XfA~~&file_name=2022_751+%2b+752_71-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37981/2022_751---752_71-2022-NĐ-CP.doc",
+      "sha256": "1b8a62d749757f63b87bc55fe74a0a115b03eaca043cc4a4f891b9ae23c9ef1d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21642",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-188-2016-tt-btc-21642.htm",
+  "fetched_at": "2026-12-13T15:10:55.926978664Z",
+  "page_sha256": "7dafe40f42db335a187bf18513f67c860a4759a1183b6bcd8f69683fc361cbb5",
+  "attrs": {
+    "Công báo": "1279+1280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "188/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sát hạch lái xe; lệ phí cấp bằng, chứng chỉ hoạt động trên các phương tiện và lệ phí đăng ký, cấp biển xe máy chuyên dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12791280-21640.htm",
+  "cong_bao_title": "Công báo số 1279+1280 ngày 2016-12-30",
+  "files": [
+    {
+      "name": "188_2016_TT-BTC(16148).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRns7sJttTHD4O8_iSjzagdqn13jeAwaBg9bQJrfH8YC2fUOFms0ul06CuqZ9nXO5h&file_name=188_2016_TT-BTC(16148).pdf",
+      "path": "raw/congbao/21642/188_2016_TT-BTC-16148-.pdf",
+      "sha256": "cda9dd3f3c485e4c008a67958dd5c13910a54f93555b3940b44304a6cf2e9be0",
+      "bytes": 324866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

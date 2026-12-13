@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9275",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2011-tt-btc-9275.htm",
+  "fetched_at": "2026-12-13T15:35:48.565709872Z",
+  "page_sha256": "92c48314836fb5b83239aa63fda82595f870857a73ae4de645179cbad3c75db2",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "182/2011/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí giám định tư pháp trong lĩnh vực pháp y tâm thần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-13785.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2011-12-29",
+  "files": [
+    {
+      "name": "2011_655 + 656-182_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcYmzrhFFxUmoOYNLwU8kgfs6cdJ_ygr2S8z2iXgRZMI7O-5jlDNjTNrSWIbrWt5BS53amLAD4PsGDGvGs49mQ~~&file_name=2011_655+%2b+656-182_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9275/2011_655---656-182_2011_TT-BTC.pdf",
+      "sha256": "c178e667855a06763ec540c4700994d50de288a1ea299850a15510551d869423",
+      "bytes": 226300,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29135",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2019-nd-cp-29135.htm",
+  "fetched_at": "2026-12-13T13:34:10.168987387Z",
+  "page_sha256": "84aac5fde72103c0b523776858df3f98a68503ab9b0c84100547e3ab4acd371a",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/06/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "54/2019/NĐ-CP",
+    "Trích yếu": "quy định về kinh doanh dịch vụ karaoke, dịch vụ vũ trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-29134.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2019-06-30",
+  "files": [
+    {
+      "name": "2019_515 + 516_54-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlLwW4zQpaN-jeIuPyUgPdDAP-XUArZmnU16oa3rjDrwVSkK5j7xBkkJNCbetIuA5N_QEWe1Pm-lmMoqH5KNn1g~~&file_name=2019_515+%2b+516_54-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_515 + 516_54-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlLwW4zQpaN-jeIuPyUgPdOLR8gCwW-J-z17hBYJIOIfnIdXCsDz4n75vhy1KVvJyI2D94xoPWT05gVrTbEDBRQ~~&file_name=2019_515+%2b+516_54-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29135/2019_515---516_54-2019-NĐ-CP.doc",
+      "sha256": "c830f3f74fe20f55c9bc6a34cada63d4acd7eaf77d26405e22a86dee03349968",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

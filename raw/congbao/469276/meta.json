@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469276",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2026-nd-cp-469276.htm",
+  "fetched_at": "2026-12-13T12:20:18.648884992Z",
+  "page_sha256": "253cce2198e74dc30066662d777d62df18e5bb00e305fbd332f629cd807082e1",
+  "attrs": {
+    "Công báo": "218",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "15/05/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "106/2026/NĐ-CP",
+    "Trích yếu": "Quy định về đầu tư xây dựng, quản lý khai thác cảng cạn"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/218-47136.htm",
+  "cong_bao_title": "Công báo số 218 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_218_106/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4duDoZVsmoQDiCK1HMEEp6xXQG2_vu9xT4U4at0HyhRNctvJOD5BdTyNWC5LfoWk4A~~&file_name=2026_218_106%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469276/2026_218_106-2026-NĐ-CP.docx",
+      "sha256": "1dc622fc2536927f3e0338028233f6d5ad90bde366362c06e0c8f43b5f048c5c",
+      "bytes": 75291,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_218_106/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4XGW3RAxZNqjyLEPZuyAfn7e3hXc3Ax61Oy2SeFFAEuzFy4156oT8VmcCjD2o8x-sw~~&file_name=2026_218_106%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

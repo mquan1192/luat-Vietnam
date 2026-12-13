@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26149",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-38-2018-nd-cp-26149.htm",
+  "fetched_at": "2026-12-13T13:44:46.521547926Z",
+  "page_sha256": "ab3dac9242f5232e15112508c42b816151bb2674e092609ab3726308b80c0b77",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/03/2018",
+    "Ngày hiệu lực": "11/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về đầu tư cho doanh nghiệp nhỏ và vừa khởi nghiệp sáng tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-26148.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_475 + 476_38-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHvDPbHjx6b0Ust4d7yuus9cWtCrgTlHVHMXNSWUYclTvGqBgCwbrt-ZKxzXk4h15eY1JJye8R-2cfIKX8wg4LA~~&file_name=2018_475+%2b+476_38-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_475 + 476_38-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHvDPbHjx6b0Ust4d7yuus55Y7PnsEg3RUPYQ6inmqEUH47CTKuU9dp_Sy-Vf1qNn1JJTreWZQ90RFRr1AsOpRw~~&file_name=2018_475+%2b+476_38-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26149/2018_475---476_38-2018-NĐ-CP.doc",
+      "sha256": "976de468a79c6b40d69bf1b5607c41d36940f9628e273a786b2ddd983e1cada6",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

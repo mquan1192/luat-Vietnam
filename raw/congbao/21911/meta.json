@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-bct-21911.htm",
+  "fetched_at": "2026-12-13T14:49:22.525828502Z",
+  "page_sha256": "5e045ba8c9f5921176014c40ca1a2ff933c39891c6dc06ac1a87d591047243b2",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2016",
+    "Ngày hiệu lực": "20/01/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "27/2016/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số văn bản quy phạm pháp luật quy định về điều kiện đầu tư kinh doanh trong một số lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-21906.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2017-01-16",
+  "files": [
+    {
+      "name": "27_2016_TT-BCT(16425).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH3b5jYIm-TXVMsNhvdn6uuYoo--XUiXs8TbrcYG4ZL32dIpczFhKlizTn_Tb-WtZ&file_name=27_2016_TT-BCT(16425).pdf",
+      "path": "raw/congbao/21911/27_2016_TT-BCT-16425-.pdf",
+      "sha256": "c6fd00798ce2a98fac7cf0f6c075990fcd3f7de249ca8adf47bc8d766906777d",
+      "bytes": 339009,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

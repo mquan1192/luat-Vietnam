@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12735",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-47-2014-qd-ttg-12735.htm",
+  "fetched_at": "2026-12-13T13:57:47.004661837Z",
+  "page_sha256": "6f0fc3f333fd360532a5fc29b4449ca8a0f270744b8dc0a56a1dbcc41f304d32",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/08/2014",
+    "Ngày hiệu lực": "15/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý hoạt động của cảng cạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-12734.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2014-09-11",
+  "files": [
+    {
+      "name": "2014_847 + 848-47_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRazZIyPpx6TzuQ-2OMMv0lOAUAAI4eANEwKIOZdNI234wjoWijrGT7e-lHQxbIMdj&file_name=2014_847+%2b+848-47_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12735/2014_847---848-47_2014_QĐ-TTg.pdf",
+      "sha256": "0b6987177eff7ef35ad3983c0087c2402364442f22b9f48ccca6aa0341cab8eb",
+      "bytes": 446183,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

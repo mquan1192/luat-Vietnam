@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468752",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-09-2026-nd-cp-468752.htm",
+  "fetched_at": "2026-12-13T12:25:09.815457814Z",
+  "page_sha256": "d0e1e8bdaa2783a3fb45146b5ffbcf767193e83326fbb311773651a32df41285",
+  "attrs": {
+    "Công báo": "59",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/01/2026",
+    "Ngày hiệu lực": "10/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "09/2026/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-46957.htm",
+  "cong_bao_title": "Công báo số 59 ngày 2026-01-27",
+  "files": [
+    {
+      "name": "2026_59_09/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrenq8AL3bUjCGZPFwRaWdl5vHgzqLANWrWau7QMuagLtQ3NO6CjABmWtEyQ4K9g7&file_name=2026_59_09%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468752/2026_59_09-2026-NĐ-CP.docx",
+      "sha256": "d326e60d5b8551affb675de48d6bbebd9c07a5962629d40b2d3055ec88b0edd4",
+      "bytes": 42339,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_59_09/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTj5XKlLuglBAlIfNAjHR58jhECNBAN9svGscts4RwvlAdOvcMmyypr6vrTrfbXDW&file_name=2026_59_09%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

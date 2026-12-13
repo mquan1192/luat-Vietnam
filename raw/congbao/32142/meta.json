@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32142",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2020-nd-cp-32142.htm",
+  "fetched_at": "2026-12-13T13:24:06.845438232Z",
+  "page_sha256": "9cf5a92bbe7d65d94dc14130c3ac4cbd546f3d882839c5b542a2e58c987784d3",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/09/2020",
+    "Ngày hiệu lực": "29/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "115/2020/NĐ-CP",
+    "Trích yếu": "quy định về tuyển dụng, sử dụng và quản lý viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-32140.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2020-10-06",
+  "files": [
+    {
+      "name": "2020_935 + 936_115-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5_qbyOKphaBbygJCrOajC5HsGujDsfvBnuHou8_jqQdY-MGTp2xpj7zt_HHlppBmybIbTUKBL0PJXSwmFKLiQ~~&file_name=2020_935+%2b+936_115-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_935 + 936_115-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5_qbyOKphaBbygJCrOajFtI_9PEdK0wHq_BuI_8NDAthz-rWJiRB_d_geMyNQVjBM84UUrSbM__ztn_hlQGtA~~&file_name=2020_935+%2b+936_115-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32142/2020_935---936_115-2020-NĐ-CP.doc",
+      "sha256": "7813e1d35a6ce53915ce4c2365b169979e588d4fb69fcf778e6f5eef11503835",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

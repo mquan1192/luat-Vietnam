@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19851",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2016-tt-bqp-19851.htm",
+  "fetched_at": "2026-12-13T14:43:13.065497470Z",
+  "page_sha256": "689b79a577e9c35a6e665fffaea91015017678ec9993de7ddfb70f0de6154eeb",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2016",
+    "Ngày hiệu lực": "25/07/2016",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "77/2016/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng đang hưởng lương hoặc phụ cấp quân hàm từ ngân sách nhà nước trong các cơ quan, đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-19847.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2016-06-23",
+  "files": [
+    {
+      "name": "77_2016_TT-BQP(14320).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KZB29I3R3qRdrOJ_L9FwmXnD3J90Ow-I6T_Ao4-6kA338vVlCX-N_Eb5CBDwlEA&file_name=77_2016_TT-BQP(14320).pdf",
+      "path": "raw/congbao/19851/77_2016_TT-BQP-14320-.pdf",
+      "sha256": "0a0cad09d2d5b4bd62ed09d0f831e3019d7ef15db76eb79e51d2a3e287993051",
+      "bytes": 8084939,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

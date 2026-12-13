@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33554",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2021-nd-cp-33554.htm",
+  "fetched_at": "2026-12-13T13:18:25.907289970Z",
+  "page_sha256": "534ab13eca2dbf1704e683cd797f91aebc2ad9319d33bb56950bb0c7d247537f",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 89/2014/NĐ-CP ngày 29 tháng 9 năm 2014 của Chính phủ quy định về xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-33552.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2021-04-11",
+  "files": [
+    {
+      "name": "2021_523 + 524_40-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh_1SzuBVvCrMHhG9hhLtlN2511YYTXQ92I2X4vcLjWbWPHzCCaWXS4f4ZmgblXrGovkYtHJoMaKPoM7imMdp-Q~~&file_name=2021_523+%2b+524_40-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_523 + 524_40-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh_1SzuBVvCrMHhG9hhLtlMBy4JDVUL1QPsBpFNMi2YgXAPnH8dny0iwAOUX4wgX3jPOX6_-v0bQxc0NATMtJ2g~~&file_name=2021_523+%2b+524_40-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33554/2021_523---524_40-2021-NĐ-CP.doc",
+      "sha256": "51b0e8b176516d413cdaf8375a8fb2e332ec47b92ac988f93d6bf3c77404aa04",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

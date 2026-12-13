@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6836",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-nq-cp-6836.htm",
+  "fetched_at": "2026-12-13T15:27:50.885752379Z",
+  "page_sha256": "d45f8a29037b6fda4f7ef1157e632f2764adb9340ea395431e34e58825b023ed",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2010",
+    "Ngày hiệu lực": "27/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "71/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-6833.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2011-01-11",
+  "files": [
+    {
+      "name": "2011_33 + 34-71_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLKjovkLr1HhjqKjCnC13Vjh_b-gUaJhsuByHaLyUzH4OZA5QeCV06UmcIllbzKoV&file_name=2011_33+%2b+34-71_NQ-CP.pdf",
+      "path": "raw/congbao/6836/2011_33---34-71_NQ-CP.pdf",
+      "sha256": "845c9a98108ec41706bd59c359e5e79ec3903c5eb8d16341c2d39c00bde58ccc",
+      "bytes": 445658,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

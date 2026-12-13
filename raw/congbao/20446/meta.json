@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20446",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2016-tt-bxd-20446.htm",
+  "fetched_at": "2026-12-13T14:35:43.072179683Z",
+  "page_sha256": "3f4160ce42ab938de8ec74a4f5cf28001eaf9202b45937a2b7c8424f3cb72cdc",
+  "attrs": {
+    "Công báo": "813 + 814 , 815 + 816",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "ĐỖ ĐỨC DUY",
+    "Số, ký hiệu": "19/2016/TT-BXD",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung của Luật Nhà ở và Nghị định số 99/2015/NĐ-CP ngày 20 tháng 10 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-20441.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "19_2016_TT-BXD(14996).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8hr9Q4XYGCphKZk8UB_lgh98OBN2zfpaz1yB98J0VBm_oCSwgnTVEhwIYEzP1RFN&file_name=19_2016_TT-BXD(14996).pdf",
+      "path": "raw/congbao/20446/19_2016_TT-BXD-14996-.pdf",
+      "sha256": "7b09910d9505bc6b056493129e632e482b4e0e7382cf7c9e70fa3017b55bab44",
+      "bytes": 1159535,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "19_2016_TT-BXD(14998).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8hr9Q4XYGCphKZk8UB_lgjuLzDMj8duJOj_HLHKEd6NMKs2EdpV5Cvc9pRif-VD1&file_name=19_2016_TT-BXD(14998).pdf",
+      "path": "raw/congbao/20446/19_2016_TT-BXD-14998-.pdf",
+      "sha256": "dc3aa3ae0435e6fbe4ee114251066672f6ce341281ec37699b7d37f7d8480459",
+      "bytes": 505519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

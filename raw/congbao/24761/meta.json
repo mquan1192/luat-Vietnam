@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24761",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2017-nd-cp-24761.htm",
+  "fetched_at": "2026-12-13T13:51:34.193821143Z",
+  "page_sha256": "1fa4ab9802265e43eed18fd55218cecae370daa0ab2726e4f783b24e6b51f3f3",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2017",
+    "Ngày hiệu lực": "20/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "108/2017/NĐ-CP",
+    "Trích yếu": "về quản lý phân bón."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-24760.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2017-10-01",
+  "files": [
+    {
+      "name": "2017_727 + 728_108-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYUVB72DnW9oBMQ8SHayFOMkmcBlRCPyQSglAtXgB7WCmtfeUV-aaw6XRQenjB3YS6SAfnUK-B5TAIJrs2h_N_Q~~&file_name=2017_727+%2b+728_108-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_727 + 728_108-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYUVB72DnW9oBMQ8SHayFOF6c-GIA_NROqYZn2NZNdse3DFVTSP6SY1CZxkUrRaNHQaaWpMA5gprpcj6lqBQeBQ~~&file_name=2017_727+%2b+728_108-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24761/2017_727---728_108-2017-NĐ-CP.doc",
+      "sha256": "d6377f022450757609193ab8ce869b7bbb275ed17fe106e892a133f131b1be93",
+      "bytes": 1949696,
+      "content_type": "application/msword"
+    }
+  ]
+}

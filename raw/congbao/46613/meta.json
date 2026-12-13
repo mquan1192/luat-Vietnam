@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46613",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-295-2025-nd-cp-46613.htm",
+  "fetched_at": "2026-12-13T12:28:50.661065121Z",
+  "page_sha256": "2b9009668ab7e8fa377608b81d08313cd753ff9215802e78b0675f4985b3bb1c",
+  "attrs": {
+    "Công báo": "1625 + 1626",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "295/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật Viễn thông về hoạt động viễn thông công ích và cơ chế tài chính thực hiện hoạt động viễn thông công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1625-1626-46612.htm",
+  "cong_bao_title": "Công báo số 1625 + 1626 ngày 2025-11-28",
+  "files": [
+    {
+      "name": "2025_1625 + 1626_295-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGa4O8jSIvgDShJHX6ESjIQdeZu3WPY_wzVNEkjMhO0OFK0j4nlV1jsNnwfkQg3O5kzboEON-JzmRINnjQLXAg~~&file_name=2025_1625+%2b+1626_295-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1625 + 1626_295-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGa4O8jSIvgDShJHX6ESjBbzjLkYN6NiSGTUVgNoS9YaYLST4pCYthUOwS25vW8gkdER38YB-KDaDJnmUQP-7w~~&file_name=2025_1625+%2b+1626_295-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46613/2025_1625---1626_295-2025-NĐ-CP.doc",
+      "sha256": "8c2cb2da978ad715153a82929ddcba4a27e11a92d737d81c86b7d8231704da3b",
+      "bytes": 565248,
+      "content_type": "application/msword"
+    }
+  ]
+}

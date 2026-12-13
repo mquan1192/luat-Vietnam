@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25484",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2017-nd-cp-25484.htm",
+  "fetched_at": "2026-12-13T13:46:46.535199875Z",
+  "page_sha256": "fbaee189f55a6dddbc367ab6b6bf8599a8ecac27259cf7796d35732ba121ed34",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2017",
+    "Ngày hiệu lực": "20/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "163/2017/NĐ-CP",
+    "Trích yếu": "quy định về kinh doanh dịch vụ logistics."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-25482.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2018-01-18",
+  "files": [
+    {
+      "name": "2018_85 + 86_163-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8_MLaDQAq-qH99e5OL0CU0rMlSlmKSCBpgJ9Gx5gU_9aZ1U5aP4IVfbYZXt7Cp-hTLODpvndCsLMjTeKJn93eg~~&file_name=2018_85+%2b+86_163-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_85 + 86_163-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8_MLaDQAq-qH99e5OL0CU0XPNuoK-K8b-htZgjp4YWp8q3v_RMidBFUvKiVBXF86zY_vn5vsNm7lhRQ-lXFK5w~~&file_name=2018_85+%2b+86_163-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25484/2018_85---86_163-2017-NĐ-CP.doc",
+      "sha256": "c18a4b58d9c139b5306a6517f79217c854b2e873f3bb383c0a2bd1a9eabe1db1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

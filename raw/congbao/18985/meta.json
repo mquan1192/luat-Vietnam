@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-bca-18985.htm",
+  "fetched_at": "2026-12-13T15:02:00.873210917Z",
+  "page_sha256": "82279bb4be7dbf3b3a0d1b1978848e91c77562eab7be5164df3ed5d8259e5691",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2016",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "01/2016/TT-BCA",
+    "Trích yếu": "quy định nhiệm vụ, quyền hạn, hình thức, nội dung tuần tra, kiểm soát giao thông đường bộ của Cảnh sát giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-18983.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2016-02-10",
+  "files": [
+    {
+      "name": "01_2016_TT-BCA(13556).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcDqfqBqYwJ6DopPK-pJPt0jF7Mr_e7uaOlWxt2Vk0pa3c_tfpyh5cKi-0fcXpdHF&file_name=01_2016_TT-BCA(13556).pdf",
+      "path": "raw/congbao/18985/01_2016_TT-BCA-13556-.pdf",
+      "sha256": "ef7644703498a5dfdc200db83521b11e47e52ba87a6307832df72748f98c46df",
+      "bytes": 9124596,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

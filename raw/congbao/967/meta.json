@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "967",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2010-nd-cp-967.htm",
+  "fetched_at": "2026-12-13T15:01:43.857409725Z",
+  "page_sha256": "54abb3194ed01ee580c6d2c457f3d0f2421b0c5b29fd8c297ca2978d82797b6e",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/07/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2010/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh và trật tự, an toàn xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-73_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYaProKIwI38a5h6sRE7CwMxZ3QNlLH7UK4pW6a8qdctjFoj8_zZGxsge4LAIYSQ4&file_name=2010_430+%2b+431-73_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/967/2010_430---431-73_2010_NĐ-CP.pdf",
+      "sha256": "1069f54b5efb28f911b2a4f0a36080b46b58969cb11604649d0222d69c2ae2e1",
+      "bytes": 424705,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

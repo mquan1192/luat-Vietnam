@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27217",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2018-nd-cp-27217.htm",
+  "fetched_at": "2026-12-13T13:40:57.652555369Z",
+  "page_sha256": "8c614cb184f16faa8cdc014780e826f74849a0ae99205e6e2b5f6e2ac11d7dc4",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "111/2018/NĐ-CP",
+    "Trích yếu": "quy định về ngày thành lập, ngày truyền thống, ngày hưởng ứng của các bộ, ngành, địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-27214.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2018-09-09",
+  "files": [
+    {
+      "name": "2018_903 + 904_111-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DQDI1g7rybF81EubXCNZOGs4sUh1XjrFIh8qOPxSXCjpJGlc_NZWJVee43DRz9QqIz2IteTFa1n0JxgvlKlfA~~&file_name=2018_903+%2b+904_111-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_903 + 904_111-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DQDI1g7rybF81EubXCNZDlp3eZEJy1QaPhajTXWkFKhwl_VBSZeHedu6zvBUFkPCtcWoQOBVax1mccpDmfFXw~~&file_name=2018_903+%2b+904_111-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27217/2018_903---904_111-2018-NĐ-CP.doc",
+      "sha256": "10a55a0b023e644d27e1ee3e27916ff706cd1bc98df4f33e348feaa8e3a006de",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

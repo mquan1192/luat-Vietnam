@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21148",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2016-nd-cp-21148.htm",
+  "fetched_at": "2026-12-13T14:04:43.088677237Z",
+  "page_sha256": "9b076d9405d2cced6b47e8abad3a4b424e0c027ad262b9781d47e33a60f0d6d2",
+  "attrs": {
+    "Công báo": "1139+1140",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/10/2016",
+    "Ngày hiệu lực": "20/12/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "141/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật thuế xuất khẩu, thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11391140-21145.htm",
+  "cong_bao_title": "Công báo số 1139+1140 ngày 2016-10-24",
+  "files": [
+    {
+      "name": "141_2016_NĐ-CP(15680).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhGYHD-7cuIokVurcZi1_3V-LvaBMivT0-smNt-4W744-ay4qbgmy_1E3RUICg2uf&file_name=141_2016_N%c4%90-CP(15680).pdf",
+      "path": "raw/congbao/21148/141_2016_NĐ-CP-15680-.pdf",
+      "sha256": "10e47c375f3e283af2dcbaa70323487b11d5d8ef229e4c9103dcce71b9ee1c20",
+      "bytes": 773408,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

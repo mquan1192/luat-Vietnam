@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33660",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2021-nd-cp-33660.htm",
+  "fetched_at": "2026-12-13T13:18:01.270923540Z",
+  "page_sha256": "bc5d96f6b5433d980f459485abfb81b0ba2e56e8be38fdd0bcaa833886689503",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/04/2021",
+    "Ngày hiệu lực": "19/04/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "52/2021/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân và tiền thuê đất trong năm 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_52-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg0OYmvvi8DSFQWOemUJ34K_E07-uXvk0Vya9c_hBAAC402A8vybr4l43WM1YBj6w0fhABh9Gq8mwJFz5-oRMCQ~~&file_name=2021_567+%2b+568_52-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_567 + 568_52-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg0OYmvvi8DSFQWOemUJ34MjyZRFk_26jmsX_6eyg5pFw9No6icX_2HSV7vHgG6DSgf9kwQ7gCHUjdJKQkWVzhA~~&file_name=2021_567+%2b+568_52-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33660/2021_567---568_52-2021-NĐ-CP.doc",
+      "sha256": "366e86192b5616a7da501d8c048ad16379c26b97030ff448ed5e874d31ac7957",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

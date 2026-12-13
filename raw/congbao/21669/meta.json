@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21669",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-281-2016-tt-btc-21669.htm",
+  "fetched_at": "2026-12-13T15:08:53.403624994Z",
+  "page_sha256": "2263ccf203885aa45bf9c792ac4222db17f0f64f86fc2a383db4b65a2be82a1d",
+  "attrs": {
+    "Công báo": "1285+1286",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "281/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng thông tin trong cơ sở dữ liệu hộ tịch, phí xác nhận có quốc tịch Việt Nam, phí xác nhận là người gốc Việt Nam, lệ phí quốc tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12851286-21663.htm",
+  "cong_bao_title": "Công báo số 1285+1286 ngày 2016-12-31",
+  "files": [
+    {
+      "name": "281_2016_TT-BTC(16171).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIIsb8E38GXs9piHQ9qgl5UmaDSaNxFKsE94tEhp3h5YNbwBwI4xF-WtsNFfp3R7k&file_name=281_2016_TT-BTC(16171).pdf",
+      "path": "raw/congbao/21669/281_2016_TT-BTC-16171-.pdf",
+      "sha256": "bc43bcd8e47992ae7c0c66c480c6a9d193bb19a71e0aae4902f65b690c64a8ac",
+      "bytes": 287644,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

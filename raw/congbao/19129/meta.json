@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-btc-19129.htm",
+  "fetched_at": "2026-12-13T14:21:25.062427202Z",
+  "page_sha256": "60293e939d719c09048bd292b3226502dc324e879d009519b01d2f56523a9a11",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2016",
+    "Ngày hiệu lực": "27/02/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "05/2016/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số hàng hóa môi trường trong APEC thuộc nhóm 84.19 và 84.21 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-19127.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2016-02-29",
+  "files": [
+    {
+      "name": "05_2016_TT-BTC(13675).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ12cPPiWYq6ZUztzOaC_pFXSbBjDThkg0fRhEhp8BlPwls2zCAidSz5O9ZhTPjDf&file_name=05_2016_TT-BTC(13675).pdf",
+      "path": "raw/congbao/19129/05_2016_TT-BTC-13675-.pdf",
+      "sha256": "f9d72fadc37719e918b4ef1b6871c3c21dae349c33438b13eb728515f16ddc9b",
+      "bytes": 356401,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

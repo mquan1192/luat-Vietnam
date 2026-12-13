@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468868",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2026-nd-cp-468868.htm",
+  "fetched_at": "2026-12-13T12:23:47.647347451Z",
+  "page_sha256": "40ac903b9ae1a1e31a9002b7eade1e330c272a1c6a87e24200e60d59aa264959",
+  "attrs": {
+    "Công báo": "91",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "45/2026/NĐ-CP",
+    "Trích yếu": "Quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-46989.htm",
+  "cong_bao_title": "Công báo số 91 ngày 2026-02-09",
+  "files": [
+    {
+      "name": "2026_91_45/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtGUkdCF3ZsRUFnGPYPXypCtoktyCzcaMtEYYijwRVbqkNl42sJOw7vgAUEyaXyCv&file_name=2026_91_45%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468868/2026_91_45-2026-NĐ-CP.docx",
+      "sha256": "204cf324129dc1848e1d5ff6dfbf0a93495602234202191c55243cbd6acc44ae",
+      "bytes": 137525,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_91_45/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwEfeV6-es_9N1O2OkYJRHjuKD64-dKjvnVxPxWT4wDVBVsYr4cYbZArRX55X8Z_qd&file_name=2026_91_45%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

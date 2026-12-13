@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28031",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2019-nd-cp-28031.htm",
+  "fetched_at": "2026-12-13T13:37:18.594171174Z",
+  "page_sha256": "4005bfac5868e8416868d749b44bc8e57524660cf6ec9a96b8f5a592cb61ba74",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/01/2019",
+    "Ngày hiệu lực": "16/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2019/NĐ-CP",
+    "Trích yếu": "về phòng thủ dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-28029.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2019-01-16",
+  "files": [
+    {
+      "name": "2019_57 + 58_02-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHghK4cCLyMPA0SL6UjvBLKSkHBDzxYBLrwiCYr2kWWz6eMNxOE1Vw1VcIySLJy_7&file_name=2019_57+%2b+58_02-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_57 + 58_02-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHghK4cCLyMPA0SL6UjvBLHCfwodKoA_HAssol7MlUZSilUnOYYX1G8_cnNLoe4Ug&file_name=2019_57+%2b+58_02-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28031/2019_57---58_02-2019-NĐ-CP.doc",
+      "sha256": "492f5bde12a2eae1cae950c978df5edab3b9d271d93a6951fe34cde3ce39483c",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

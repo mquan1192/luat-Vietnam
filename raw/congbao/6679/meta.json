@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6679",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2014-nd-cp-6679.htm",
+  "fetched_at": "2026-12-13T14:24:28.610676340Z",
+  "page_sha256": "529e37208404f8e74513bbe1b5b5d904c17ffbfca23694ea2b4c499292db2636",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2014",
+    "Ngày hiệu lực": "15/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-14094.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2014-10-14",
+  "files": [
+    {
+      "name": "2014_935 + 936-91_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2raWNDmwQ0c0raC7IOxNJYcDOgswOmCZxjU3vfBUTN1_udBUwvBsef3IosT3wHY&file_name=2014_935+%2b+936-91_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6679/2014_935---936-91_2014_NĐ-CP.pdf",
+      "sha256": "96b887151f88b7937ef13d86b45e9dbbc21ea675e5c71b24655ca0892ad75dde",
+      "bytes": 341658,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

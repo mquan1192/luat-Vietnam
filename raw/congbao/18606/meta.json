@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18606",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-135-2015-nd-cp-18606.htm",
+  "fetched_at": "2026-12-13T14:32:23.033237973Z",
+  "page_sha256": "ac883193dedb65d28d98b6bed4190388efbb4bfd48442291e90ccb7012c56788",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "135/2015/NĐ-CP",
+    "Trích yếu": "quy định về đầu tư gián tiếp ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-18604.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2016-01-14",
+  "files": [
+    {
+      "name": "135_2015_NĐ-CP(13236).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYPbm5QiYMs0EOnNrONfnyahQG00VYXGR618y8sl_w3db3o64WlUiNfQFXu3SMnMl&file_name=135_2015_N%c4%90-CP(13236).pdf",
+      "path": "raw/congbao/18606/135_2015_NĐ-CP-13236-.pdf",
+      "sha256": "854e0f4f0a8035a020566d973bd61d91d442b1365afb4b2364d12e6f7ccd7d94",
+      "bytes": 501225,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

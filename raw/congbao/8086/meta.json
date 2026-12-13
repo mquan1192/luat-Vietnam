@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2014-tt-btc-8086.htm",
+  "fetched_at": "2026-12-13T15:13:31.798925832Z",
+  "page_sha256": "87aa3a7b7cc3e81f5f74992c6ad4a98686ecde4984313e2324a1bfed49eaad0b",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "09/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí bán đấu giá cổ phần và các loại chứng khoán theo quy định của Luật chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-8084.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2014-03-31",
+  "files": [
+    {
+      "name": "2014_405 + 406-09_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaJlQAoXY-avkUGaRdjmIDKkan7ZAfNGQpRHyn61BvjspBOcEAYTdpXFl73JAq1w3&file_name=2014_405+%2b+406-09_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8086/2014_405---406-09_2014_TT-BTC.pdf",
+      "sha256": "731677472871c10a17f5b0153866baae58ae1d789666fbc67bc28e544ce06175",
+      "bytes": 303624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

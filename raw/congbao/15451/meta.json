@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15451",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-bgddt-15451.htm",
+  "fetched_at": "2026-12-13T15:30:39.112885484Z",
+  "page_sha256": "305bc2ef736341b4e8b17fc6eb1afd520fb93d8ed874d418efa46951765c8317",
+  "attrs": {
+    "Công báo": "1153+1154",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "40/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Nông nghiệp; Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11531154-15450.htm",
+  "cong_bao_title": "Công báo số 1153+1154 ngày 2014-12-27",
+  "files": [
+    {
+      "name": "2014_1153 + 1154-40_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvazhUI0IEoQDinaGoH1emO4V7B7y50UHFWZr6hS1oxmUH9fEfpfGFlUCvLgaqwjyLUG1orWRSTzPflvC3LzB8w~~&file_name=2014_1153+%2b+1154-40_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15451/2014_1153---1154-40_2014_TT-BGDĐT.pdf",
+      "sha256": "e40c7e4b488a6899f838cbe92dba64325611f4cc9a9bc16410dc64beb14c44ca",
+      "bytes": 911864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

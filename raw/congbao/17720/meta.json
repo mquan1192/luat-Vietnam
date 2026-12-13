@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17720",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-89-2015-nd-cp-17720.htm",
+  "fetched_at": "2026-12-13T14:01:48.651400551Z",
+  "page_sha256": "a668bb77069cee8d88a62e7c9b96fcb34db5656c18b106aa894e6e2768d70f77",
+  "attrs": {
+    "Công báo": "1055+1056",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/10/2015",
+    "Ngày hiệu lực": "25/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10551056-17719.htm",
+  "cong_bao_title": "Công báo số 1055+1056 ngày 2015-10-20",
+  "files": [
+    {
+      "name": "2015_1055+1056-89_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVeh2dX5gUsNIq-G8jjdskLrO3knGRuRz0MRCHRXL7T7yOr7FtGt4ou5RCIgFbgHtDoeKm92AovSeC4JBCeSR-A~~&file_name=2015_1055%2b1056-89_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17720/2015_1055-1056-89_2015_NĐ-CP.pdf",
+      "sha256": "f95477ce12c0777b803621121d5362b427be485c324ae5b28ff51408bed64ed3",
+      "bytes": 305784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

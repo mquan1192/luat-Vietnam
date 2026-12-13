@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46649",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-296-2025-nd-cp-46649.htm",
+  "fetched_at": "2026-12-13T12:28:46.259218958Z",
+  "page_sha256": "60272cc20e4142a8fb47a2173751d428cc4a022fb43647348d164dc060b5b8de",
+  "attrs": {
+    "Công báo": "1639 + 1640",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "296/2025/NĐ-CP",
+    "Trích yếu": "quy định về cưỡng chế thi hành quyết định xử phạt vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1639-1640-46648.htm",
+  "cong_bao_title": "Công báo số 1639 + 1640 ngày 2025-12-02",
+  "files": [
+    {
+      "name": "2025_1639 + 1640_296-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qckQVcUyKgS_ZAxJViqysBubyrMvCsBe-FLAQzspJFqz2O38DDlkD4hNvxpDWYT5Cv7vOiOhO-dbD8hTXUKTw~~&file_name=2025_1639+%2b+1640_296-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1639 + 1640_296-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qckQVcUyKgS_ZAxJViqyh-_LPukaDYS9Gech0UAOBuSUXh4eKrpRCMOs2aW8u4OYJ4rFf-9DQZ3zVpW_hr3oQ~~&file_name=2025_1639+%2b+1640_296-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46649/2025_1639---1640_296-2025-NĐ-CP.doc",
+      "sha256": "ce17fb6ced19782bf266dfe9f54bf88d73983d89d6482ae65d382adaf858a7f2",
+      "bytes": 678912,
+      "content_type": "application/msword"
+    }
+  ]
+}

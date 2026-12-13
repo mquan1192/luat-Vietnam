@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20124",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2016-nd-cp-20124.htm",
+  "fetched_at": "2026-12-13T14:26:14.177735783Z",
+  "page_sha256": "5142648c58eac9b82419d5bcea35869759f0c13baf74d966c681e55d49f58a11",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "68/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện kinh doanh hàng miễn thuế, kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-20119.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "68_2016_NĐ-CP(14615).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6spSM-C500iNIwtkySKYLCQ9gvJXedwnKWSAm470QSMm_pB36Cp77Wn-WHIR7-XG&file_name=68_2016_N%c4%90-CP(14615).pdf",
+      "path": "raw/congbao/20124/68_2016_NĐ-CP-14615-.pdf",
+      "sha256": "52bdd2cb17504df88fe34f0559124d9b938f5f445524fc6ad384215eb2117002",
+      "bytes": 462294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

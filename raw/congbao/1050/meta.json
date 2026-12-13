@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1050",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2010-nd-cp-1050.htm",
+  "fetched_at": "2026-12-13T15:00:04.535158433Z",
+  "page_sha256": "1582d119ba0da1beed8230297c5d3fedcc97e4fbcbc4160053030c4d689f1867",
+  "attrs": {
+    "Công báo": "432 + 433",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/07/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "76/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 11 Nghị định số 06/2009/NĐ-CP ngày 22 tháng 01 năm 2009 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực sản xuất, kinh doanh rượu và thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/432-433-1034.htm",
+  "cong_bao_title": "Công báo số 432 + 433 ngày 2010-07-27",
+  "files": [
+    {
+      "name": "2010_432 + 433-76_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvyssKoq0SaO41-busA01q0My-1hUMcgaM3Y5WTZ8Kq0cBWWOgXiWtKTQAqgBT_xB&file_name=2010_432+%2b+433-76_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1050/2010_432---433-76_2010_NĐ-CP.pdf",
+      "sha256": "ebda198a580d64bc4ead2accc9a35a5055eb6072ca0968fa318b710982b8565b",
+      "bytes": 289385,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

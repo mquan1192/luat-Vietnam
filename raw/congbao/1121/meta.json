@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1121",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2010-nd-cp-1121.htm",
+  "fetched_at": "2026-12-13T14:36:16.445856632Z",
+  "page_sha256": "56a318edb36ac2d5ee2616c18e71c83b9ea46e61c741f6a925e556c0bbc542d0",
+  "attrs": {
+    "Công báo": "434 + 435",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/07/2010",
+    "Ngày hiệu lực": "08/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2010/NĐ-CP",
+    "Trích yếu": "về an ninh hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/434-435-1116.htm",
+  "cong_bao_title": "Công báo số 434 + 435 ngày 2010-07-29",
+  "files": [
+    {
+      "name": "2010_434 + 435-81_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxZUBKLEGoLTxwwaMo1EwTdUWS4GYEg9L03A1GW663IphtStQREvSfwCr9crPAuyd&file_name=2010_434+%2b+435-81_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1121/2010_434---435-81_2010_NĐ-CP.pdf",
+      "sha256": "fb3d3a4962cb86924b7c1d74c42caf3acdb55e366f51fa1a956a9921ff727818",
+      "bytes": 378290,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

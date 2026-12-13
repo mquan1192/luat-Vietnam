@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36535",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2022-nd-cp-36535.htm",
+  "fetched_at": "2026-12-13T13:11:47.129961012Z",
+  "page_sha256": "6472c9e4e80003d7d317b1902d649e0b457e5b8edf23a497c7d42615f8b8fe57",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2022",
+    "Ngày hiệu lực": "06/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "03/2022/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-36534.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2022-01-21",
+  "files": [
+    {
+      "name": "2022_119 + 120_03-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyth_x_EeYR0ITVdgtE2bjg9PJh3vOCuVwlove3scpmoX7VTZXUdcy2jzybbZU-asDjAE4yFfRRAhbYddE3y_IQ~~&file_name=2022_119+%2b+120_03-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_119 + 120_03-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyth_x_EeYR0ITVdgtE2bjtp9D-0AIKkowzqpO6KANqOwZyzkE5Yo4cFX6dgOX9-VrB2dRfBWgM3zxL0A76kAvA~~&file_name=2022_119+%2b+120_03-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36535/2022_119---120_03-2022-NĐ-CP.doc",
+      "sha256": "307e2642d260ee63e2cd6958d5acdce42ea980f528203f78f5def096a900c85f",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

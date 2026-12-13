@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10587",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2014-nd-cp-10587.htm",
+  "fetched_at": "2026-12-13T14:29:48.421322693Z",
+  "page_sha256": "861b76cf463e700dc831324f27c88db8bad28eccfdcce1dd7a2a2432da3148c9",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "20/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 18/2012/NĐ-CP ngày 13 tháng 3 năm 2012 của Chính phủ về Quỹ bảo trì đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-10582.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2014-06-11",
+  "files": [
+    {
+      "name": "2014_577 + 578-56_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGzhIa5GlN2M8mzTmTQhPW0l3oAnI8cKB-BUMFr-qm2MTiqA2GGogPygMwnaAKF56&file_name=2014_577+%2b+578-56_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10587/2014_577---578-56_2014_NĐ-CP.pdf",
+      "sha256": "5e4cca82f155093da8f9778bccc2bb11412e284e49ce9ca9f41e009355024466",
+      "bytes": 309226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

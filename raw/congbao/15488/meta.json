@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15488",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-bng-15488.htm",
+  "fetched_at": "2026-12-13T15:26:17.937504272Z",
+  "page_sha256": "7bc1b425fa94037900d10a54e47c2b381ea76711e5356bf17bd5f17d657ed08b",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "15/05/2012",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "01/2012/TT-BNG",
+    "Trích yếu": "hướng dẫn thực hiện một số quy định của Nghị định số 111/2011/NĐ-CP ngày 05/12/2011 của Chính phủ về chứng nhận lãnh sự, hợp pháp hóa lãnh sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-15486.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2012-04-10",
+  "files": [
+    {
+      "name": "2012_307 + 308-01_2012_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCcIXM2AfDfbW0Q7DlFWrMLgoJxnBCrbyrUTX00zt188QjjPYfzN9-kGIVJ7vm_1qu-aAdKUnB6PvfGAYOOhMqw~~&file_name=2012_307+%2b+308-01_2012_TT-BNG.pdf",
+      "path": "raw/congbao/15488/2012_307---308-01_2012_TT-BNG.pdf",
+      "sha256": "c6ba5fdc0778693ca8891cde45ee4e23806af3a68f662b71e27e453415d93793",
+      "bytes": 431492,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

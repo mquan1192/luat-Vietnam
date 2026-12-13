@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-bxd-10734.htm",
+  "fetched_at": "2026-12-13T14:49:09.316862318Z",
+  "page_sha256": "6a472bcc1a3fd7b54a0877e40658369544f3e0c2ea643459531de36eaaab971a",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2015",
+    "Ngày hiệu lực": "19/05/2015",
+    "Người ký": "CAO LẠI QUANG",
+    "Số, ký hiệu": "04/2015/TT-BXD",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Nghị định số 80/2014/NĐ-CP ngày 06/8/2014 của Chính phủ về thoát nước và xử lý nước thải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-10727.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2015-05-03",
+  "files": [
+    {
+      "name": "2015_535 + 536-04_2015_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_OXg7Gp_HbIQ9dehcpEAKlUmw-UOmv6KEsv4S1k8tjSnKAyIESjGtVQj5QHgL9FR&file_name=2015_535+%2b+536-04_2015_TT-BXD.pdf",
+      "path": "raw/congbao/10734/2015_535---536-04_2015_TT-BXD.pdf",
+      "sha256": "e579eeaaf37ee007ba9bdb68394145f95b8f44c22bcfa12abf23bf64e496faca",
+      "bytes": 414805,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

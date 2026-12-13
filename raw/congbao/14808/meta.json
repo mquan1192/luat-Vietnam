@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14808",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-104-2014-nd-cp-14808.htm",
+  "fetched_at": "2026-12-13T14:46:54.232987182Z",
+  "page_sha256": "d691de2dede02c4ade1661766b3d775b48c1b267d13b24da449c87250190ce39",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "29/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "104/2014/NĐ-CP",
+    "Trích yếu": "quy định về khung giá đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-14807.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2014-11-28",
+  "files": [
+    {
+      "name": "2014_1011+1012-104_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-pPYKzrD6FF6v6A4bXkxvL8qu-ZBrksVQfESfWPAPimraLeA2QKCzJfUzc1xR2YENLgknqHhXa4AEhdihsvVoQ~~&file_name=2014_1011%2b1012-104_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/14808/2014_1011-1012-104_2014_NĐ-CP.pdf",
+      "sha256": "2ccede09cfcae0c3ed2bf923d9c5cb7f642264056896c62862b1b84b401e9e0b",
+      "bytes": 446770,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

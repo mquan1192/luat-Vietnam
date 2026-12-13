@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7838",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-14-2011-nd-cp-7838.htm",
+  "fetched_at": "2026-12-13T15:31:43.089296957Z",
+  "page_sha256": "54e2cf85c1c168952abc4bbd16efd067c484a8ad7bc62b482f6995484b756d09",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/02/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2011/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện đăng ký và hoạt động của đại lý làm thủ tục hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-14_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREHIbzPI17OnZmJvLRTsBcVpsiXAURSKUb512tNLSsVhieFpSYrcjqGUlMexQcBFo&file_name=2011_109+%2b+110-14_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7838/2011_109---110-14_2011_NĐ-CP.pdf",
+      "sha256": "5b99c5876361435ad683bba6a93ab4ecfaa4d3600f5bc59049e6f23d12cdd79c",
+      "bytes": 286836,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

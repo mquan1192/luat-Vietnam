@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13226",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1951-qd-ttg-13226.htm",
+  "fetched_at": "2026-12-13T15:33:12.914892085Z",
+  "page_sha256": "3bb065e6e58eac924cbcef53b624fd3da4753e08a7a71bf2aa25baca03cef0df",
+  "attrs": {
+    "Công báo": "587 + 588",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/11/2011",
+    "Ngày hiệu lực": "02/11/2011",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "1951/QĐ-TTg",
+    "Trích yếu": "về phát triển giáo dục, đào tạo và dạy nghề các tỉnh Tây Nguyên và các huyện miền núi của các tỉnh giáp Tây Nguyên giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-13219.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2011-11-15",
+  "files": [
+    {
+      "name": "2011_587 + 588-1951_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZxFiPr4hHGwZOgfa8W0C2t1P41NcmXdAFxM5J03ratk5rMTw-cnIA8XMeM00yzAL&file_name=2011_587+%2b+588-1951_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13226/2011_587---588-1951_QĐ-TTg.pdf",
+      "sha256": "248c5b9e7e8fa6fbdffedfc5400d85f1c519c8ad7b856442dfeeee1f64efe6c1",
+      "bytes": 313160,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

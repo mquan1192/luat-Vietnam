@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4401",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2014-nd-cp-4401.htm",
+  "fetched_at": "2026-12-13T14:50:30.310446529Z",
+  "page_sha256": "2d9c5c21b3be421c192b79ec79c8a525adbaba5fcf0c715a46529a1734606ea1",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/06/2014",
+    "Ngày hiệu lực": "07/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/2014/NĐ-CP",
+    "Trích yếu": "quy định về xét tặng danh hiệu \"Nghệ nhân nhân dân\", \"Nghệ nhân ưu tú\" trong lĩnh vực di sản văn hóa phi vật thể."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-11415.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2014-07-08",
+  "files": [
+    {
+      "name": "2014_651 + 652-62_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3D5-wWSovhg9SNp_J7SuY98Y6_lGyzxeFA7wR0Sm-hueBh6_K-IKXpAeuEu2LfpW&file_name=2014_651+%2b+652-62_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4401/2014_651---652-62_2014_NĐ-CP.pdf",
+      "sha256": "113bc690d8f11af669499d1aecded757c0796391e7a62d01c6c6a1d0c9334c6b",
+      "bytes": 466343,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

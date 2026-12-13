@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7086",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-nq-cp-7086.htm",
+  "fetched_at": "2026-12-13T15:02:41.961336486Z",
+  "page_sha256": "8833ae3f4303fa43d535074dcb2215aecc1aeac8826bb34a3d1c8b6b06ccf150",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/03/2014",
+    "Ngày hiệu lực": "06/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/NQ-CP",
+    "Trích yếu": "về một số giải pháp đẩy mạnh cổ phần hóa, thoái vốn nhà nước tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-7078.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2014-03-20",
+  "files": [
+    {
+      "name": "2014_339 + 340-15_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRajJvbXFgv-B2Wd1QhVgAiUT7lQ6U63jei6HneQTzz3GXwAUEWwbr8i7l9GvFu8J6&file_name=2014_339+%2b+340-15_NQ-CP.pdf",
+      "path": "raw/congbao/7086/2014_339---340-15_NQ-CP.pdf",
+      "sha256": "a1acd62472dfbc1890008fd8a23ccbb102f483d3639583064fa1b51e54b2be16",
+      "bytes": 290251,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

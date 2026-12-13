@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2016-tt-btc-19301.htm",
+  "fetched_at": "2026-12-13T14:55:07.424449277Z",
+  "page_sha256": "97ba4036e4b3dfef17a47135836037185d63330ba0aaac003ef2293f010800f6",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/03/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "45/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km l064 + 730 quốc lộ 1, tỉnh Quảng Ngãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-19299.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2016-03-30",
+  "files": [
+    {
+      "name": "45_2016_TT-BTC(13845).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLjoZPXGPz8R9-nXgEIHCQCTuu8Y-tlaAQGS98qhbT1AdIzoXk1RDMWBTg2jizKXj&file_name=45_2016_TT-BTC(13845).pdf",
+      "path": "raw/congbao/19301/45_2016_TT-BTC-13845-.pdf",
+      "sha256": "277100c4151f8da33453949213445160c8110058c088428553475ffe154796e4",
+      "bytes": 300441,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

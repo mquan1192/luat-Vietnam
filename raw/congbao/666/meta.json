@@ -1,0 +1,77 @@
+{
+  "source": "congbao",
+  "id": "666",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-162-2013-tt-btc-666.htm",
+  "fetched_at": "2026-12-13T14:10:44.416888726Z",
+  "page_sha256": "612bdc46cd3e76584acc3419a5e0ea49ba467e8c68944c04f2794fca178e31f9",
+  "attrs": {
+    "Công báo": "07 + 08 , 09 + 10 , 11 + 12 , 13 + 14 , 15 + 16 , 17 + 18 , 19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "162/2013/TT-BTC",
+    "Trích yếu": "về việc ban hành Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Thương mại tự do Việt Nam - Chi Lê giai đoạn 2014 -2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-662.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2014-01-03",
+  "files": [
+    {
+      "name": "2014_07 + 08-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRla8liZIu0luKZdpV1SwJIUVDYUmfoEzIlyZ4hILjCLeL4FDR7JQSihkIIU3bhfK5&file_name=2014_07+%2b+08-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_07---08-162_2013_TT-BTC.pdf",
+      "sha256": "a015843fa3c6c786fb5031f95d51e72358a813d9adafd88bba587c6f3b40132f",
+      "bytes": 1754304,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_09 + 10-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX95v78NRGbnCz_V6wHzqaXFm4SXlP0rnb6D2CrP4VwUGRuqq5d6Ic_yeScJFTYKw&file_name=2014_09+%2b+10-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_09---10-162_2013_TT-BTC.pdf",
+      "sha256": "09fa230052dc9c7a430cfe23fa08a62acedd529ef6b3f3038eadfdc52f9247f8",
+      "bytes": 1683970,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_11 + 12-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaqvV44LvgVilwpM6F2rwJfVsNvw4E3A3yAao1-DFBWOKxS9eiuGY9ZdcOQ3DoaNU&file_name=2014_11+%2b+12-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_11---12-162_2013_TT-BTC.pdf",
+      "sha256": "8d0b10cd523576dcf324fdd33bd75e9d936121c8f86665e1aa2a57ad02bb5a1a",
+      "bytes": 1690042,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_13 + 14-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRskJHo_X58KDUCMujLxZTmVN3d2MgEJWHQjBsE2OHLRFcaHL2ZTfq2iLmWDNGmN0Z&file_name=2014_13+%2b+14-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_13---14-162_2013_TT-BTC.pdf",
+      "sha256": "1b955ea86f25b621f4fcfc9127b0b3441e7ef8090fe45b3cb1ea8286b8f5583e",
+      "bytes": 1859115,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_15 + 16-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7rcpnsQ07-oyWQPFPFAlZhCTiPIFFL6dNZWRfaT13KrkFjkzxpbrNjH5iDfLrmQ6&file_name=2014_15+%2b+16-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_15---16-162_2013_TT-BTC.pdf",
+      "sha256": "843475d53cd0c7b438e78c6186f9ad0cf0ea57e152cb358a019328549551545a",
+      "bytes": 1720982,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_17 + 18-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXsT4fbUMYEtX8u6asiM7DQhwfsJxJySVFOtCsdg2G7528_cz4upYILyI1F1tA-cu&file_name=2014_17+%2b+18-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_17---18-162_2013_TT-BTC.pdf",
+      "sha256": "85271f752d33d0a06a92aeb881fe8ad18988fb6b47fb58d83cb468820b383cd6",
+      "bytes": 1743256,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_19 + 20-162_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJf_TjO8oHrneRmsyHXw6bwaDT_Vj99xMiZb3OY5m-gd1FboHOgdZikcf8vt68vQa&file_name=2014_19+%2b+20-162_2013_TT-BTC.pdf",
+      "path": "raw/congbao/666/2014_19---20-162_2013_TT-BTC.pdf",
+      "sha256": "90eb5a1b97ac82863883ad6c234bc68791d7f51003af3ff4a18ee1c823ee349a",
+      "bytes": 1669217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

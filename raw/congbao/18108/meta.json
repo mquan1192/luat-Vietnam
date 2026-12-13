@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18108",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2015-nd-cp-18108.htm",
+  "fetched_at": "2026-12-13T14:33:58.385816693Z",
+  "page_sha256": "f93c02fd21af3c1ca375aabb5cd38c8e05731843feb49e1267715edcddc49f66",
+  "attrs": {
+    "Công báo": "1157+1158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "123/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Hộ tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-18106.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2015-11-30",
+  "files": [
+    {
+      "name": "123_2015_NĐ-CP(12714).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhg_XfyS5B6iAQ2F9QbdmzM2xzkmiW3bgoIyilQLWcnJ2SjKureyIzZynVNMBxSKa&file_name=123_2015_N%c4%90-CP(12714).pdf",
+      "path": "raw/congbao/18108/123_2015_NĐ-CP-12714-.pdf",
+      "sha256": "b39a37a54e3aec6431ed5c24dbd1f28275599bbd35c6d8478191d1bec24b7376",
+      "bytes": 467971,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

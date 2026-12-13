@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5074",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2014-nd-cp-5074.htm",
+  "fetched_at": "2026-12-13T14:52:45.207586111Z",
+  "page_sha256": "7ac692dbd292e28e112fdf19449fd7fde5e100a20082e4fae30483fc6d396864",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/04/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/2014/NĐ-CP",
+    "Trích yếu": "quy định về thẩm quyền, thủ tục xác lập quyền sở hữu của Nhà nước về tài sản và quản lý, xử lý tài sản được xác lập quyền sở hữu của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-9261.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2014-04-25",
+  "files": [
+    {
+      "name": "2014_459 + 460-29_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx9r5GeREqM5gqCTXlSOqRgFgaqa_Zju38IhD3xOaQZCjI5fdGZUMGYfW590RdKV3&file_name=2014_459+%2b+460-29_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5074/2014_459---460-29_2014_NĐ-CP.pdf",
+      "sha256": "77be2224571b6c936c026d51763856289f252a2ce5925b529e47a4485ff563ee",
+      "bytes": 492569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21543",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-251-2016-tt-btc-21543.htm",
+  "fetched_at": "2026-12-13T15:09:37.353135216Z",
+  "page_sha256": "cc27eac9cd88414422501b7500daaa4e2817cd7ee253cc9a3b34fc5e576df870",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "251/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xử lý vụ việc cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "251_2016_TT-BTC(16047).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvb1gq3Z5cKcDHtjhEwD3g3YQtiIWmfMHV2bjUgPFiB9o6uehThgQh82tM3Tbja3d&file_name=251_2016_TT-BTC(16047).pdf",
+      "path": "raw/congbao/21543/251_2016_TT-BTC-16047-.pdf",
+      "sha256": "e04f5f5cf764bc8b7c3948d773fc6f32429799c83eba18c88027be3d5a950d61",
+      "bytes": 290847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

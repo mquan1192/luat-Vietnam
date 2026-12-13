@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21583",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-305-2016-tt-btc-21583.htm",
+  "fetched_at": "2026-12-13T15:08:18.331480922Z",
+  "page_sha256": "bcb8790c0897e3dba13cf59ce1e0992fa1b73de919cc7badfc8e4cc2f75e6c0b",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "305/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "305_2016_TT-BTC(16087).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc13Fw2K3M33JhebJsLhfHdHwneaZlrrU3PO24sF_KTJSs3aVwzRKhhtkEfeWAutT&file_name=305_2016_TT-BTC(16087).pdf",
+      "path": "raw/congbao/21583/305_2016_TT-BTC-16087-.pdf",
+      "sha256": "6d505e13387e54d4eaf997744261534370ff9579bced3b1499460e0181f57cac",
+      "bytes": 275243,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

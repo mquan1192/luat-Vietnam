@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30341",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2019-nd-cp-30341.htm",
+  "fetched_at": "2026-12-13T13:30:37.664311744Z",
+  "page_sha256": "0e225c20d4816d1f44aa8453648cce49332c0a871bd041d30a14eb1834c1874d",
+  "attrs": {
+    "Công báo": "21 + 22 , 23 + 24",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "100/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-30340.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2020-01-08",
+  "files": [
+    {
+      "name": "2020_21 + 22_100-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqMIJ7MnFPAWvMzxLAunykLNroScy8fFN-MSRMiaKVnnRebwyqD1kQ1NHrQgysG6hBeuaoDOwiWfHktQjDchB7w~~&file_name=2020_21+%2b+22_100-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_21 + 22_100-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqMIJ7MnFPAWvMzxLAunykBwAHpuc22eAk6yXeI-6p-cy_3GAAQcbKZkpL9sOdVk8Fy0MH9ivxCOmyYSVK7XnVw~~&file_name=2020_21+%2b+22_100-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30341/2020_21---22_100-2019-NĐ-CP.doc",
+      "sha256": "5a6675b60139a87f9aad12413e67270cba20527ef216bd489ad216f7efddd310",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_23 + 24_100-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqMIJ7MnFPAWvMzxLAunykBr826PgUnUvPKzXENXlD86A7fg6b9kNXqY3B6ngLE4ROpZqgL-coKUH4xSgeoYt4A~~&file_name=2020_23+%2b+24_100-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_23 + 24_100-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqMIJ7MnFPAWvMzxLAunykHK6sTXXuCmQLDTt6lqD0rpcS7PlsNSlAVGfq-UdKC10SwlQQ_Aiblcso0WZDYMZJA~~&file_name=2020_23+%2b+24_100-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30341/2020_23---24_100-2019-NĐ-CP.doc",
+      "sha256": "a9bc37bf65de9eceadab6d186df9f14f2d77b38c9e8035bd746eff7632565d4d",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

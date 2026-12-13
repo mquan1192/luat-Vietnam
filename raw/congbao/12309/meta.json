@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12309",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-78-2011-nd-cp-12309.htm",
+  "fetched_at": "2026-12-13T15:27:31.072991039Z",
+  "page_sha256": "c766775072cf8df9132191ce29fc156389a0fb0b1561b0c9140d1aa898c49565",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/09/2011",
+    "Ngày hiệu lực": "20/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2011/NĐ-CP",
+    "Trích yếu": "quy định việc phối hợp giữa Bộ Công an với Bộ Quốc phòng trong tổ chức thực hiện công tác phòng cháy và chữa cháy đối với cơ sở quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-78_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFOJyOhVqUBHkRDjM5UVw21UXYLLNs8Tp_-PmAxMgAvPwe5WekXmXdNaSMwojslGy&file_name=2011_501%2b+502-78_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12309/2011_501--502-78_2011_NĐ-CP.pdf",
+      "sha256": "d0076231c153b7a7385ce85ea1ff060bbb60ef9f09f467e11fcfaab2f802a23b",
+      "bytes": 262560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

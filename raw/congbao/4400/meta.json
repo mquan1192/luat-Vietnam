@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4400",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-89-2014-nd-cp-4400.htm",
+  "fetched_at": "2026-12-13T14:47:57.139894901Z",
+  "page_sha256": "de9e823a1c2865475eb24ad9656a83039e6e8e93118b4e319a3ecbf2d780da91",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/09/2014",
+    "Ngày hiệu lực": "15/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/2014/NĐ-CP",
+    "Trích yếu": "quy định về xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-14094.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2014-10-14",
+  "files": [
+    {
+      "name": "2014_935 + 936-89_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwYbBEa02ub_yXq_zSX7wjNwmWUfs4w4xVupzByk7XfHgQ-enxFqn_x7ziNrGnqZF&file_name=2014_935+%2b+936-89_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4400/2014_935---936-89_2014_NĐ-CP.pdf",
+      "sha256": "bd4f387408d7d8f1b647bee8effee64d88f5f407042136aa1e73487f135f296c",
+      "bytes": 628278,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

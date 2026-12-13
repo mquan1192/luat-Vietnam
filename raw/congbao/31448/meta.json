@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31448",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2020-nd-cp-31448.htm",
+  "fetched_at": "2026-12-13T13:27:21.655883122Z",
+  "page_sha256": "14021ac701502c9869b97ece5d1379dc0bdd844e847a4d00b095136417e413b3",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/06/2020",
+    "Ngày hiệu lực": "20/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "62/2020/NĐ-CP",
+    "Trích yếu": "về vị trí việc làm và biên chế công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-31447.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2020-06-11",
+  "files": [
+    {
+      "name": "2020_637 + 638_62-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21REbHYypW1JyHZ08nEM5MCgraQS4RD-nm-toNkHu9J8Iby4tL5_N8seK0RLjfd74a66cefx7CC6AFGNTwRiRg~~&file_name=2020_637+%2b+638_62-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_637 + 638_62-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21REbHYypW1JyHZ08nEM5AqWR60ibMzfW0yXHMDM8pd060Tnfw43Q16F64KchwYZMA4aPu4dhh917GE5xiTX7g~~&file_name=2020_637+%2b+638_62-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31448/2020_637---638_62-2020-NĐ-CP.doc",
+      "sha256": "5bf320f5009511af20f5921848ac4532eb24b07edaeafda94158d8df73d75b22",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

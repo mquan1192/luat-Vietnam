@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30726",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-19-2020-nd-cp-30726.htm",
+  "fetched_at": "2026-12-13T13:29:36.871057919Z",
+  "page_sha256": "583bd22e81f1bed4280b3b72a9b2d3ea620637bc75e6fdfd7621b12112f02e68",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/02/2020",
+    "Ngày hiệu lực": "31/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2020/NĐ-CP",
+    "Trích yếu": "kiểm tra, xử lý kỷ luật trong thi hành pháp luật về xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-30725.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2020-02-25",
+  "files": [
+    {
+      "name": "2020_239 + 240_19-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2a-_LsLC8qLN6N0YPc42dr9BBrTsQWc2jDo6aQF8ZkafD2f3t1LoTUu6zoBd_NzhBwJZgw-XjhxegSMS-VtuA~~&file_name=2020_239+%2b+240_19-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_239 + 240_19-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2a-_LsLC8qLN6N0YPc42RbbJOfn8KyPdp24YLvwoXmE0nUO-qdrNNu_8EPi-bX52yJ7uV2KWQDoHL-6ChKTMA~~&file_name=2020_239+%2b+240_19-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30726/2020_239---240_19-2020-NĐ-CP.doc",
+      "sha256": "36387ec6f8bcff669915fde12ef05a8cd650294171b0cfb7f8dbc268bbfa4fd6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

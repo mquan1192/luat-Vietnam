@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-234-2026-nd-cp-469905.htm",
+  "fetched_at": "2026-12-13T12:14:24.545882775Z",
+  "page_sha256": "10dbbfaadc6bf066968af82f83e55d22e4866e9b081931eb1fb65ff9191e9d6f",
+  "attrs": {
+    "Công báo": "389",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "234/2026/NĐ-CP",
+    "Trích yếu": "Quy định về xử lý kỷ luật viên chức"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-47309.htm",
+  "cong_bao_title": "Công báo số 389 ngày 2026-07-13",
+  "files": [
+    {
+      "name": "2026_389_234/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3Ysxxc4LpgAcJxNs5I3bfU24OTkvttm7m6f2YNCuZfmZ1kHUasvwBlCyCjkXITykcyQ~~&file_name=2026_389_234%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469905/2026_389_234-2026-NĐ-CP.docx",
+      "sha256": "2b35100b74d17b9aa64c6ce987f27e7b8a6ca46ff4d1be27b0a2dd7ec93fc2d4",
+      "bytes": 66905,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_389_234/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YgmjZerE9qBf2duEnFLl222W9IisFyy7Bt32sYwaSdwiX6ZBf4BN6oMQpU9QABeiIA~~&file_name=2026_389_234%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

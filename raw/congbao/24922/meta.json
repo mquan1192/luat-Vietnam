@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24922",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2017-nd-cp-24922.htm",
+  "fetched_at": "2026-12-13T13:51:10.573259821Z",
+  "page_sha256": "30e7459365613074b4f92cfce9f42fecaa4e3f605c42c7deaa7aa4548bb6e0e4",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/10/2017",
+    "Ngày hiệu lực": "17/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/2017/NĐ-CP",
+    "Trích yếu": "quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-24920.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2017-10-26",
+  "files": [
+    {
+      "name": "2017_797 + 798_116-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXd86_WA1aniORZ843DTPgPFSqy38eGz-wdHHRm2lxeuaO8Fh1yZRPoWc2CYqW7qoFQUfQtY2VqLaYPgyhh8lgA~~&file_name=2017_797+%2b+798_116-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_797 + 798_116-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXd86_WA1aniORZ843DTPgH53HSMe3lRgMVWS-GC8Nf9yWe1j8hNvXo-iKKVeYEz9Jq52xwWMRcV_WAAJOc-C1A~~&file_name=2017_797+%2b+798_116-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24922/2017_797---798_116-2017-NĐ-CP.doc",
+      "sha256": "d3a6a7c691ed5e1a582d794f969c94322f7d3ab574752f72d7ffbd4956621372",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

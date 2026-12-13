@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23712",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-btttt-23712.htm",
+  "fetched_at": "2026-12-13T14:24:49.801191062Z",
+  "page_sha256": "47423b773284bd4676e0eadc5f14babef6aec4dc7a0278b54351c51b3e4f9c75",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "03/2017/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-23708.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2017-05-24",
+  "files": [
+    {
+      "name": "2017_367 + 368_03-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUsm6LmiBxuIMnQjP7yToTA0PY7pmEhdWbwkBrHpZQYKLAd3A0hZx32wNqIaC4GbddJofiL6tlHjf6MwukA3AMw~~&file_name=2017_367+%2b+368_03-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_367 + 368_03-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUsm6LmiBxuIMnQjP7yToTJkJMgJsM2lOA9gkx1bJnUAqNgmiVgevSYC04zCzXGqXbIjWv_OEIZblnltbIdWi1w~~&file_name=2017_367+%2b+368_03-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/23712/2017_367---368_03-2017-TT-BTTTT.doc",
+      "sha256": "2fbffb3cbfa1597def0ef014803d081c8bad7228781c573de7a281c601581fa8",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

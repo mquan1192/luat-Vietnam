@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7708",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-190-qd-ttg-7708.htm",
+  "fetched_at": "2026-12-13T15:02:48.795206909Z",
+  "page_sha256": "84bef5a8782a986030f90bf9de4b40f3872c4c4cb22899906dd4581396542442",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/01/2011",
+    "Ngày hiệu lực": "29/01/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "190/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Dầu khí Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-190_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk6stbS9YoMilaHAsEEzMsatMh0OBsnpbQCPHHtkAWEzdE45QWD9Mdc7_MhFcFV7D&file_name=2011_99+%2b+100-190_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7708/2011_99---100-190_QĐ-TTg.pdf",
+      "sha256": "fec7ecec57c29add0f64da9964049784e64325fa2ecab0a71c995862df6dd9c8",
+      "bytes": 554665,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

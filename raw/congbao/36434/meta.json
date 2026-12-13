@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36434",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-130-2021-nd-cp-36434.htm",
+  "fetched_at": "2026-12-13T13:13:42.780240475Z",
+  "page_sha256": "b2884c54c6cacb28a8cd9f177e249d708eb29b87ab4465506776811f9f568d24",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "130/2021/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bảo trợ, trợ giúp xã hội và trẻ em."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-36433.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_57 + 58_130-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbTZY585IeIYcKFoRwY3sZr_lTvAkwuSETxAOEzVMb612LKOBsPlMUPVT-pwY-_nhX7r-Qo71NKC3Hzn9y8lJRg~~&file_name=2022_57+%2b+58_130-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_57 + 58_130-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbTZY585IeIYcKFoRwY3sZgGx6DovlRRIcArhJ-mMRwoJCfFo2CHANRpjfbgiqfahB2Rr8GJ78aGprAcBVWRl4Q~~&file_name=2022_57+%2b+58_130-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36434/2022_57---58_130-2021-NĐ-CP.doc",
+      "sha256": "a0629455476f8515fafedefaf9937d6fd2fc569ca09ad983a5431ff5ba800f30",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

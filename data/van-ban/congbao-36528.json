@@ -1,0 +1,32 @@
+{
+  "id": "congbao-36528",
+  "so_ky_hieu": "148/2021/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2021-12-31",
+  "ngay_hieu_luc": "2022-04-01",
+  "trich_yeu": "về quản lý, sử dụng nguồn thu từ chuyển đổi sở hữu doanh nghiệp, đơn vị sự nghiệp công lập, nguồn thu từ chuyển nhượng vốn nhà nước và chênh lệch vốn chủ sở hữu lớn hơn vốn điều lệ tại doanh nghiệp.",
+  "nguoi_ky": "LÊ MINH KHÁI",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-148-2021-nd-cp-36528.htm",
+    "fetched_at": "2026-12-13T13:12:30.376749235Z",
+    "page_sha256": "613813c74c9c61ed955f820191991686dcc199bb7080b0fe8658483044f78967",
+    "cong_bao": "Công báo số 115 + 116 ngày 2022-01-20",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-36527.htm",
+    "files": [
+      {
+        "name": "2022_115 + 116_148-2021-NĐ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8ywzL42V6uaZ68JOes_3VY1PNf2fl5xJo4GdusEWqcjEg-r2GzWHmD8mZh0NDE9nxNnSmHs-7Li8NovWxMU4A~~&file_name=2022_115+%2b+116_148-2021-N%c4%90-CP.pdf"
+      },
+      {
+        "name": "2022_115 + 116_148-2021-NĐ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8ywzL42V6uaZ68JOes_3RQv8lgJ0ygmfY7a3sojGsd99OwqDOlqgFWf-tFqICqWaedHnJkjA5DW9ZCS3u-KKQ~~&file_name=2022_115+%2b+116_148-2021-N%c4%90-CP.doc"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/148-2021-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6470",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2013-nd-cp-6470.htm",
+  "fetched_at": "2026-12-13T15:03:34.065774115Z",
+  "page_sha256": "359de2108df571cb64d9e1eba584cda810720decf61c9cce9ba5053fab15e6d1",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "143/2013/NĐ-CP",
+    "Trích yếu": "quy định về bồi hoàn học bổng và chi phí đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-9146.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2013-11-10",
+  "files": [
+    {
+      "name": "2013_775 + 776-143_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxJc_nztlUxgCN_2hqFyEKsXiCaRn6ze8T3LyKGMikA7gjXWRBvho5Ju8d_hcdH4w&file_name=2013_775+%2b+776-143_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6470/2013_775---776-143_2013_NĐ-CP.pdf",
+      "sha256": "4f53f749f8749e634c2b6a740aa82816bc4e5143fc95b78fd18cde54409b465f",
+      "bytes": 330481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

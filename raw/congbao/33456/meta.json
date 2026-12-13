@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33456",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2021-nd-cp-33456.htm",
+  "fetched_at": "2026-12-13T13:20:04.850180801Z",
+  "page_sha256": "2ad5ba1ab2bd271042f625bff12405e97295762942952f5da05e4fa94afcb335",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/03/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/2021/NĐ-CP",
+    "Trích yếu": "quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-33455.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2021-03-27",
+  "files": [
+    {
+      "name": "2021_475 + 476_20-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo8ND-Qsygyuw_kHKcruc1iRfvUTwddOKj_rxxLNWmmf2318aWKuWHjv1aHnZ9mCmb7AXkvvLQxuCjTEora3YcA~~&file_name=2021_475+%2b+476_20-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_475 + 476_20-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo8ND-Qsygyuw_kHKcruc1jwWB3JenSk-SlJj2OG7ftToscUVe6Rv7sUUvaKvm0uTFRL8Csm_RqoWZmWra4LEEA~~&file_name=2021_475+%2b+476_20-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33456/2021_475---476_20-2021-NĐ-CP.doc",
+      "sha256": "af0b01ce0aa6a495343333e75880e13acd23471a98bb9d23036cd5013a9a61eb",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    }
+  ]
+}

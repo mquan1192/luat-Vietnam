@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1081",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-42-2012-nd-cp-1081.htm",
+  "fetched_at": "2026-12-13T14:41:41.582895170Z",
+  "page_sha256": "d6f548d7ede2d24ad97d620fec0d977512d051f1df8170d8236ce4f77b545c46",
+  "attrs": {
+    "Công báo": "371 + 372",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2012/NĐ-CP",
+    "Trích yếu": "về quản lý, sử dụng đất trồng lúa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/371-372-15882.htm",
+  "cong_bao_title": "Công báo số 371 + 372 ngày 2012-05-21",
+  "files": [
+    {
+      "name": "2012_371 + 372-42_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEKMTu5oT-0hJuvX6gqzFRr0Ke3S9uJZZyXtJLuHYmg26iFvh8RUAwIT9QC7C63L&file_name=2012_371+%2b+372-42_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1081/2012_371---372-42_2012_NĐ-CP.pdf",
+      "sha256": "08d6f489e27b600829900886977d1a28db6dad1825ff6122516d2fbabbad4dfc",
+      "bytes": 259711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

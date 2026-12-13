@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9948",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-112-2014-nd-cp-9948.htm",
+  "fetched_at": "2026-12-13T14:46:09.767467009Z",
+  "page_sha256": "13f3373bd4a48171b0f0614b6034756ea5a323b786706beca3fde45226004f26",
+  "attrs": {
+    "Công báo": "1031+1032",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "112/2014/NĐ-CP",
+    "Trích yếu": "quy định về quản lý cửa khẩu biên giới đất liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10311032-14891.htm",
+  "cong_bao_title": "Công báo số 1031+1032 ngày 2014-12-05",
+  "files": [
+    {
+      "name": "2014_1031+1032-112_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnbmcDNHUIRSV2xNm3t8aNzxATsvUK-i6947fuKa_LSUZ6FZIhDPcka1g1CNS-NytjWeZxgrDTQBA_bsdtSd7Cg~~&file_name=2014_1031%2b1032-112_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9948/2014_1031-1032-112_2014_NĐ-CP.pdf",
+      "sha256": "bebe91230a73fdc03af31706ce8c5a6abc95389518bac63351903b03c2854639",
+      "bytes": 398758,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

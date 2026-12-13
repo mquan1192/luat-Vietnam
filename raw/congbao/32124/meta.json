@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32124",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-112-2020-nd-cp-32124.htm",
+  "fetched_at": "2026-12-13T13:24:09.047600562Z",
+  "page_sha256": "dcd5e6c8067fb2893ce2f6fe26f86e57b05284413645c855afe64097134dce62",
+  "attrs": {
+    "Công báo": "923 + 924",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/09/2020",
+    "Ngày hiệu lực": "20/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "112/2020/NĐ-CP",
+    "Trích yếu": "về xử lý kỷ luật cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/923-924-32123.htm",
+  "cong_bao_title": "Công báo số 923 + 924 ngày 2020-10-01",
+  "files": [
+    {
+      "name": "2020_923 + 924_112-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9gv_DDTij35JOXcSosHd6AB4JQH9INBqvTQoluy3Cwzf9YBU2zMgT9jjJsxZ1nnEh2UWuVYdg97JZ900kBkDsg~~&file_name=2020_923+%2b+924_112-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_923 + 924_112-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9gv_DDTij35JOXcSosHd6D3JlsMVkFNApBaJhwRwF39bNWvHSj8D-zmgb3ktoYyesy3cgq3WwUfm3z2dW3EYog~~&file_name=2020_923+%2b+924_112-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32124/2020_923---924_112-2020-NĐ-CP.doc",
+      "sha256": "59535a526e6caf9fecaa194876e80a382c9ee284492490ef4f432ed8947326c6",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

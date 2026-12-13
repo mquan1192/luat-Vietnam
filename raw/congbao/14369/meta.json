@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14369",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2012-ttlt-btc-btp-14369.htm",
+  "fetched_at": "2026-12-13T15:35:39.774381996Z",
+  "page_sha256": "4d81ee63b561faa21c1969f33dc0ee5d1dcbc3318ba32bfc89edb78904fdd639",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "15/03/2012",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH - VŨ THỊ MAI",
+    "Số, ký hiệu": "08/2012/TTLT-BTC-BTP",
+    "Trích yếu": "hướng dẫn về mức thu, chế độ thu, nộp, quản lý và sử dụng phí công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-14365.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2012-02-10",
+  "files": [
+    {
+      "name": "2012_155 + 156-08_2012_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrS110D6FeZpzwUeG0u4nM-krAtaj2kQ0nANMhnHFP67TNw7O4AsrIgSGW1m2J9ty8aZ5FpharylOEXY0FPTYPg~~&file_name=2012_155+%2b+156-08_2012_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/14369/2012_155---156-08_2012_TTLT-BTC-BTP.pdf",
+      "sha256": "82b53b35a322d4774f538f176b58ea58b8a133ce8f38bb78bd88c84a9ba98ca5",
+      "bytes": 251447,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

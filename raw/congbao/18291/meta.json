@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18291",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-2015-qh13-18291.htm",
+  "fetched_at": "2026-12-13T14:45:49.795075385Z",
+  "page_sha256": "7c22537a6adf15d4edfb2a818486119804c714ebd747054f2393f707dbc99b11",
+  "attrs": {
+    "Công báo": "1215+1216",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2015",
+    "Ngày hiệu lực": "27/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "112/2015/QH13",
+    "Trích yếu": "về tăng cường quản lý đất đai có nguồn gốc từ nông trường, lâm trường quốc doanh do các công ty nông nghiệp, công ty lâm nghiệp, ban quản lý rừng và các tổ chức, hộ gia đình, cá nhân khác sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12151216-18287.htm",
+  "cong_bao_title": "Công báo số 1215+1216 ngày 2015-12-22",
+  "files": [
+    {
+      "name": "112_2015_QH13(12869).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw-OJNiH8kkls-B2cts7SI9GcUxRoCzqJP1NzjrpE9OdRHNFLoeqsl0sVAEh2r1NN&file_name=112_2015_QH13(12869).pdf",
+      "path": "raw/congbao/18291/112_2015_QH13-12869-.pdf",
+      "sha256": "9fd8b206c394267a303c2009d5116b4ac61dabe54e7238411b44e894215c4706",
+      "bytes": 3508837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

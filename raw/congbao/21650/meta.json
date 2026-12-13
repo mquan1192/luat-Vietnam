@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21650",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-223-2016-tt-btc-21650.htm",
+  "fetched_at": "2026-12-13T15:10:00.338114728Z",
+  "page_sha256": "e5e64063ceaaf03c45cad5def08baa0aba241c0ed1254dffcb08c65e2925f6cb",
+  "attrs": {
+    "Công báo": "1279+1280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "223/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định tiêu chuẩn, điều kiện hành nghề trong lĩnh vực thừa phát lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12791280-21640.htm",
+  "cong_bao_title": "Công báo số 1279+1280 ngày 2016-12-30",
+  "files": [
+    {
+      "name": "223_2016_TT-BTC(16155).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDb6Jlhi0SloyqJfhEFZo0oiv2tVIqrxwg9blJMr4tw-rmQEVCHHk4aZsZnd9YF1z&file_name=223_2016_TT-BTC(16155).pdf",
+      "path": "raw/congbao/21650/223_2016_TT-BTC-16155-.pdf",
+      "sha256": "7bbb3d9145753a1ca028d019c742d0ae9520b48e11288882a72075ae3e123b47",
+      "bytes": 295837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

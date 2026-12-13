@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9382",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2014-tt-btc-9382.htm",
+  "fetched_at": "2026-12-13T15:07:36.932473170Z",
+  "page_sha256": "d2f7c422d6a98fa372057277727d030750ba6eaa734a2fbf082c134f058dea94",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2014",
+    "Ngày hiệu lực": "15/05/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "38/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 89/2013/NĐ-CP ngày 06 tháng 8 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật giá về thẩm định giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-9376.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2014-05-03",
+  "files": [
+    {
+      "name": "2014_473 + 474-38_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTrtyi-gneYgQKkdkm3yFk2YJtWgV0pXzOdVFz05a_FeaxKp6PZFikomRKZ-aSauN&file_name=2014_473+%2b+474-38_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9382/2014_473---474-38_2014_TT-BTC.pdf",
+      "sha256": "6fe5af9f398d4c3e112f81f34d311350625f05733b1b6769b75b77d2a36347cf",
+      "bytes": 622892,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

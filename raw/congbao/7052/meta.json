@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7052",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2013-nd-cp-7052.htm",
+  "fetched_at": "2026-12-13T13:54:10.133111748Z",
+  "page_sha256": "e364d7225b9d89945d53012fee967ae35484cb74751ade92cae838deb4e9d807",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "82/2013/NĐ-CP",
+    "Trích yếu": "ban hành các danh mục chất ma túy và tiền chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-7047.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2013-08-05",
+  "files": [
+    {
+      "name": "2013_455 + 456-82_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3QNyza1biMbdC4vMoXKPuqWc-1X6-L8tsDSVs8COkF8xusz7Upv35ancsj9zT5sK&file_name=2013_455+%2b+456-82_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7052/2013_455---456-82_2013_NĐ-CP.pdf",
+      "sha256": "433d1b341d8456377e580baaa5400d52bc046e9b9ad2faaf759af69575ff2841",
+      "bytes": 533652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

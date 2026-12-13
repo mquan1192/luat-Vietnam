@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26370",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2018-nd-cp-26370.htm",
+  "fetched_at": "2026-12-13T13:43:32.001393464Z",
+  "page_sha256": "75eaa0e0fa0f5cb215ca16f4ac6dcf9c8a454b5ecd2d9b0a92b8ac17f6b6e123",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/05/2018",
+    "Ngày hiệu lực": "19/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/2018/NĐ-CP",
+    "Trích yếu": "về đầu tư theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-26368.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2018-05-18",
+  "files": [
+    {
+      "name": "2018_585 + 586_63-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXjTwgRmZUmhwKOD2Ik7p9pKxJAjyXDCXgo28SEcwjlluG7lA--Swa74rgRjcHRmK6_P9CMt872flXxK0p9drg~~&file_name=2018_585+%2b+586_63-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_585 + 586_63-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXjTwgRmZUmhwKOD2Ik7pzCHL4is7diI_T9qcGeVVsWaLS_i6qDm44eIopi-w1NjzQbIG_MgYQ9K_M0P4cfpFA~~&file_name=2018_585+%2b+586_63-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26370/2018_585---586_63-2018-NĐ-CP.doc",
+      "sha256": "7002faed0eb7b0cfa3337c03f0a03da878d1b6d19f5b2e560ac4ca37418cef63",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

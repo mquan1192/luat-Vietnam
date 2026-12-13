@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14107",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-qd-btc-14107.htm",
+  "fetched_at": "2026-12-13T15:28:02.040618163Z",
+  "page_sha256": "07e33f4b9c409f1deef427c46f436051090198c5d2b8b47a184f26251503d41e",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/01/2012",
+    "Ngày hiệu lực": "03/01/2012",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "02/QĐ-BTC",
+    "Trích yếu": "Về việc đính chính Thông tư số 152/2011/TT-BTC ngày 11/11/2011 của Bộ Tài chính hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-14096.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2012-01-23",
+  "files": [
+    {
+      "name": "2012_111 + 112-02_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa5M9ngGzy_ZukeanyIwA0I_xN9qPJDDgTxm_PuNLxbf_BWkTt76zE-1z-ZuksDtT&file_name=2012_111+%2b+112-02_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/14107/2012_111---112-02_QĐ-BTC.pdf",
+      "sha256": "67226931b3d2124970982186855dcfb86737553cbb3830c8a9da57292c04c152",
+      "bytes": 249438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

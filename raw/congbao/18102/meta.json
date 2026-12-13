@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18102",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2015-nd-cp-18102.htm",
+  "fetched_at": "2026-12-13T14:03:07.681181133Z",
+  "page_sha256": "bad670fd4e373cd238d9c792583ea5faffc74174966701397e5a71a6b4c832ed",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "122/2015/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc ở doanh nghiệp, liên hiệp hợp tác xã, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các cơ quan, tổ chức có sử dụng lao động theo hợp đồng lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-18095.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2015-11-29",
+  "files": [
+    {
+      "name": "122_2015_NĐ-CP(12707).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx6zewWY-Sfv7BBi5Q6o2NbRZ9AfF_3PI5KdIUOGRIWqJBt0tGg-hU9C5fJy-oDwd&file_name=122_2015_N%c4%90-CP(12707).pdf",
+      "path": "raw/congbao/18102/122_2015_NĐ-CP-12707-.pdf",
+      "sha256": "7252a9b3d7a33ce350e8fd71959f30614c74b8ce7766cf28d6cc04c36396c645",
+      "bytes": 320927,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

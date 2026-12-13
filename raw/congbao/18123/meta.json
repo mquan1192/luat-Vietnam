@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2015-nd-cp-18123.htm",
+  "fetched_at": "2026-12-13T14:05:16.592600416Z",
+  "page_sha256": "901d9775a6882718cba261c2173ed19686aa179a0b75ed168f4ba22ad4a1e0fe",
+  "attrs": {
+    "Công báo": "1163+1164",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "27/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "118/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11631164-18122.htm",
+  "cong_bao_title": "Công báo số 1163+1164 ngày 2015-12-03",
+  "files": [
+    {
+      "name": "118_2015_NĐ-CP(12725).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZU6xi_7QO7IY3K5fQftceEVv3kNBa8-2RaQZenY2ukI7bM5ShXAwvMxPf5e0d1X4&file_name=118_2015_N%c4%90-CP(12725).pdf",
+      "path": "raw/congbao/18123/118_2015_NĐ-CP-12725-.pdf",
+      "sha256": "8cd82373fc2dd1fb9c4bb3ee6bb634f458ba86b9022c21c80b39fabce733f738",
+      "bytes": 779793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

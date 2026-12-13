@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10564",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2014-tt-btc-10564.htm",
+  "fetched_at": "2026-12-13T15:13:23.002386883Z",
+  "page_sha256": "8efc61897c30944157d33492b40a0296fea4503b216a2701cfa5cff3044fe8df",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "62/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí cầu Đồng Nai, Quốc lộ 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-10559.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2014-06-10",
+  "files": [
+    {
+      "name": "2014_575 + 576-62_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWKF5i0R-KKAkyrhZL5IhMG1KVIACxoo8yLhFesXylrho7Jy8TBlM8NrpJ4PwvQkK&file_name=2014_575+%2b+576-62_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10564/2014_575---576-62_2014_TT-BTC.pdf",
+      "sha256": "f02d3be35dbbc901f2ccd086598e0df58b07dd4ca14146f3c8447ba2d8971f28",
+      "bytes": 325294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

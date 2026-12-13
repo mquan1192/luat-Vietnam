@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5291",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2010-nd-cp-5291.htm",
+  "fetched_at": "2026-12-13T15:27:54.541430080Z",
+  "page_sha256": "9df8e80619ff166c8d88a04fe53f5fa6e7ab3d8835648a600198ea900179b037",
+  "attrs": {
+    "Công báo": "702 + 703",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/10/2010",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "107/2010/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/702-703-5289.htm",
+  "cong_bao_title": "Công báo số 702 + 703 ngày 2010-11-29",
+  "files": [
+    {
+      "name": "2010_702 + 703-107_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxGCq13pADceMoB7WzEX8V0Mv-S30FOgoI0j81Qi9v2s7cJs5bJxUofl1TR0Rzy7&file_name=2010_702+%2b+703-107_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5291/2010_702---703-107_2010_NĐ-CP.pdf",
+      "sha256": "3fb47a8c7c791546c7065f83e3af731e7856bafba3d2b61e758af438e016b0b3",
+      "bytes": 279562,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1179",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2011-nd-cp-1179.htm",
+  "fetched_at": "2026-12-13T15:00:24.532192488Z",
+  "page_sha256": "030f11fbd7349be85e93187c03d6c5d1d1fb360e7f13e812b88e65af644cc792",
+  "attrs": {
+    "Công báo": "541+ 542",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "93/2011/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính về thuốc, mỹ phẩm và trang thiết bị y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-12891.htm",
+  "cong_bao_title": "Công báo số 541+ 542 ngày 2011-10-29",
+  "files": [
+    {
+      "name": "2011_541+ 542-93_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR46ucsVI3gM9MkoReP1yDrRcfLLZM9jWsysXRcsSR6FhI_Q3dN1FynyEFs3M19SdO&file_name=2011_541%2b+542-93_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1179/2011_541--542-93_2011_NĐ-CP.pdf",
+      "sha256": "577e0649067e1aaf19355ab2089c945ca1af4cfb86511c0baa7f89a44e33b343",
+      "bytes": 660654,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

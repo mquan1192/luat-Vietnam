@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17847",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2015-tt-btp-17847.htm",
+  "fetched_at": "2026-12-13T15:03:05.794006333Z",
+  "page_sha256": "f7d5b6256c95d2b1c37072bc351d65f135be9dfb824a9b16d70e6f5223a5c7b9",
+  "attrs": {
+    "Công báo": "1075+1076",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2015",
+    "Ngày hiệu lực": "27/11/2015",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "14/2015/TT-BTP",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10751076-17841.htm",
+  "cong_bao_title": "Công báo số 1075+1076 ngày 2015-10-30",
+  "files": [
+    {
+      "name": "2015_1075+1076-14_2015_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh3uBWbOcGytfsfIQnX87F5HpQzAto50laLGY5YAwY4Cxy2pyrUTXF7VbjxdHOEpDVZldz1QmWWlL_kiYxdFdGw~~&file_name=2015_1075%2b1076-14_2015_TT-BTP.pdf",
+      "path": "raw/congbao/17847/2015_1075-1076-14_2015_TT-BTP.pdf",
+      "sha256": "ffddd434f65540b7e86a04cb880f2183d3807432f0dc997845c26b217ad68ce4",
+      "bytes": 928854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

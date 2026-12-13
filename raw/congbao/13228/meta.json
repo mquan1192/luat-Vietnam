@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13228",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2011-nd-cp-13228.htm",
+  "fetched_at": "2026-12-13T15:26:41.098016998Z",
+  "page_sha256": "4483fb94c94429ac809bc6acf76eed224c7da2b7ef5686011cf4e085501d809b",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/11/2011",
+    "Ngày hiệu lực": "20/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "101/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Nghị quyết số 08/2011/QH13 của Quốc hội về ban hành bổ sung một số giải pháp về thuế nhằm tháo gỡ khó khăn cho doanh nghiệp và cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-13227.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2011-11-17",
+  "files": [
+    {
+      "name": "2011_589 + 590-101_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrsBprvl-LwXz1_AbGifZcvwUCjoc-_iAlfrne6y6oN1s2YGQ7VDw0X4rExPnK219Isq-h2tS_DlWNp1fapX2_w~~&file_name=2011_589+%2b+590-101_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13228/2011_589---590-101_2011_NĐ-CP.pdf",
+      "sha256": "f445f9308c84db4060336061fc734652eee5551d7d918957bd989338642d6d35",
+      "bytes": 232530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

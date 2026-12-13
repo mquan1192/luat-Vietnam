@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28410",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-12-2019-nd-cp-28410.htm",
+  "fetched_at": "2026-12-13T13:36:51.596818398Z",
+  "page_sha256": "53de99f791080a62f47a223f0465dff1e0274cd0256a7f64b4759482b01e717d",
+  "attrs": {
+    "Công báo": "209 + 210",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/02/2019",
+    "Ngày hiệu lực": "20/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/2019/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Chính phủ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-28409.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2019-02-21",
+  "files": [
+    {
+      "name": "2019_209 + 210_12-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvzJxbcnSCtvJBqy-brwLc-fxst4-U_c2VufniJjtniz4ylbSJSBlX23thJbBEEIEjC_bfinsTq1URPyx2et7Jg~~&file_name=2019_209+%2b+210_12-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_209 + 210_12-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvzJxbcnSCtvJBqy-brwLcwcKyBuNeGgQDoe8T2zX6rIehVSRJfRQe9ohkJaMAYUdZan_X7dzGNl8S5Jwia55AA~~&file_name=2019_209+%2b+210_12-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28410/2019_209---210_12-2019-NĐ-CP.doc",
+      "sha256": "976ea108ccb2aac2208608f6888c5f89e3feba66ea4a7ff8d05ced64a50bbe9d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

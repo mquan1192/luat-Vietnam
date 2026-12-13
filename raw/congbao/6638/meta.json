@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6638",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-btc-6638.htm",
+  "fetched_at": "2026-12-13T15:26:00.612936298Z",
+  "page_sha256": "135e5effb4a0325188011ab990e0dcdfc29e6a12a7599db2ccc414544f24e39a",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2012",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "05/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 26/2009/NĐ-CP ngày 16 tháng 3 năm 2009 và Nghị định số 113/2011/NĐ-CP ngày 08 tháng 12 năm 2011 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 26/2009/NĐ-CP ngày 16 tháng 3 năm 2009 quy định chi tiết thi hành một sô điều của Luật thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-14365.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2012-02-10",
+  "files": [
+    {
+      "name": "2012_155 + 156-05_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBsm9_r95N8onO6OYCED3V5vnM3eXeDq152LRA2HWpuWxy5RvcwLhnXjd3-6FC5rX&file_name=2012_155+%2b+156-05_2012_TT-BTC.pdf",
+      "path": "raw/congbao/6638/2012_155---156-05_2012_TT-BTC.pdf",
+      "sha256": "14c6c940aa28e5d83531f06f6e1712dc71cddd284cbafdbb9e2d69ef15b19ab7",
+      "bytes": 351584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

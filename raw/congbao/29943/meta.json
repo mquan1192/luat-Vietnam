@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29943",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2019-nd-cp-29943.htm",
+  "fetched_at": "2026-12-13T13:31:32.153320460Z",
+  "page_sha256": "bde4c56537e640aa17e5b7c2d1037af56f6db6682400be74092ec50422460d92",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "83/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 94/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ quy định về thành lập và quản lý Quỹ phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-29942.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2019-11-19",
+  "files": [
+    {
+      "name": "2019_903 + 904_83-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhKoMjHtj0ad8_tej3sHNlxuUGkerX-yb83A94ct4hwk3Lm1Sjhn9RsFMPkzyawe9FxdRehNlM4uIZi8xYAOJeQ~~&file_name=2019_903+%2b+904_83-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_903 + 904_83-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhKoMjHtj0ad8_tej3sHNlye0Rh92i6vjYR5f7I6BGSh1iAMY3nVt5n62A4RZBUlisOnhvMc0G9bQMfceUBoJYQ~~&file_name=2019_903+%2b+904_83-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29943/2019_903---904_83-2019-NĐ-CP.doc",
+      "sha256": "040174101c52d1323d89c0a557e9a930ced898bbe3959cd22c82d7ed0be11896",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

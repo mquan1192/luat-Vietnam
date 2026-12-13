@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2290",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2012-nd-cp-2290.htm",
+  "fetched_at": "2026-12-13T14:58:42.736241811Z",
+  "page_sha256": "62682e247b90f02e668ab9d69324e215530aae3fb2adcc11a680f7eb0af5edd3",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/09/2012",
+    "Ngày hiệu lực": "01/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "66/2012/NĐ-CP",
+    "Trích yếu": "quy định việc xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-16706.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2012-09-18",
+  "files": [
+    {
+      "name": "2012_595 + 596-66_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoZ0Ds95_Vs4rer5scZjFN_6xPb3tCXEuA5FpxNu6RgagUhVMTHgKLwIxO9fFSdEJ&file_name=2012_595+%2b+596-66_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2290/2012_595---596-66_2012_NĐ-CP.pdf",
+      "sha256": "a96484f53479c19fa76bd0918f801ef05f601f8a5eb6c3812239d7f96c87753c",
+      "bytes": 440140,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

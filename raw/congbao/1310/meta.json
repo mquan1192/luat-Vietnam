@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1310",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-09-2013-nd-cp-1310.htm",
+  "fetched_at": "2026-12-13T15:19:00.612470244Z",
+  "page_sha256": "5efe18993bdebccdf59f8ff820c24b7207555f66eb0ff86ca11a8eea3fab3ba6",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/01/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật phòng, chống mua bán người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-09_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd0ewOqzIEl5-QfHPcD__hR-kLDjVAJEenKGdjuKXf8wZnCmu6UR_Z89QnKygnBsO&file_name=2013_51+%2b+52-09_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1310/2013_51---52-09_2013_NĐ-CP.pdf",
+      "sha256": "600ccdd37828d287df62fcd0497ec23cad9ac179b44e635695a8e6c7d289b5f8",
+      "bytes": 291792,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "122",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2012-tt-bldtbxh-122.htm",
+  "fetched_at": "2026-12-13T15:24:33.581973926Z",
+  "page_sha256": "63cc31efdf8962eed6bd99e1e9ea5ccff8ed461208d29c38e9695f2638520473",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2012",
+    "Ngày hiệu lực": "26/12/2012",
+    "Người ký": "NGUYỄN TRỌNG ĐÀM",
+    "Số, ký hiệu": "26/2012/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 28/2012/NĐ-CP ngày 10 tháng 4 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật người khuyết tật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-26_2012_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3khHemJ6GwtENLFlYQNDaQvqaESB7rj7qNC7pQnWlEemTs-RS8QI17UTfLRLX8dT&file_name=2013_03+%2b+04-26_2012_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/122/2013_03---04-26_2012_TT-BLĐTBXH.pdf",
+      "sha256": "72c0fca1bcac880e0bf32ac933d10dc5b53a740c57d9bc57d5aa9e88b6c44c27",
+      "bytes": 314801,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

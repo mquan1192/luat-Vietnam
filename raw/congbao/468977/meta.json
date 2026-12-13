@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468977",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2026-nd-cp-468977.htm",
+  "fetched_at": "2026-12-13T12:22:32.171074013Z",
+  "page_sha256": "a3aadc17c64d1eba636310e1ed33d99a0b9cbbd800719e2567f891e5b8eeccd0",
+  "attrs": {
+    "Công báo": "135",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/02/2026",
+    "Ngày hiệu lực": "13/02/2026",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "60/2026/NĐ-CP",
+    "Trích yếu": "Quy định về tổ hợp công nghiệp an ninh quốc gia"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-47034.htm",
+  "cong_bao_title": "Công báo số 135 ngày 2026-02-28",
+  "files": [
+    {
+      "name": "2026_135_60/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyhuUzO0WlLU9dCmN0xFtkL5mMSHCgGYblsuLnEDjP1BR0yd0Wvmkj149xMb4-qNJFp1NS0lGt3HlG3fzJxJchg~~&file_name=2026_135_60%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468977/2026_135_60-2026-NĐ-CP.docx",
+      "sha256": "d47772a8cbb34fc4a37b1379eee99845a12f6d120a43d58eb8a655e38e988fc6",
+      "bytes": 68164,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_135_60/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyhuUzO0WlLU9dCmN0xFtkFwrBCt7JzQm_qbzf7ccS8B0bEZCzBEUrtdzgfEKTUYkzXyNKyphtwY01AHcljiSxw~~&file_name=2026_135_60%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

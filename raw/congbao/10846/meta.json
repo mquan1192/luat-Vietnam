@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10846",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-33-2011-nd-cp-10846.htm",
+  "fetched_at": "2026-12-13T15:21:38.190873451Z",
+  "page_sha256": "939e990ebf11020f0813af25ae8c8e6b8e2841a09e7bd316c8c062d3b75d8c87",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/05/2011",
+    "Ngày hiệu lực": "30/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 34/2010/NĐ-CP ngày 02 tháng 4 năm 2010 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-10845.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2011-06-05",
+  "files": [
+    {
+      "name": "2011_351 + 352-33_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_7MHo-irzR-Jl6VuMD8hKf8d7WCZBRj-1m63nFe0l71aMmjpopAmA2p7uRBNn6Hg&file_name=2011_351+%2b+352-33_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10846/2011_351---352-33_2011_NĐ-CP.pdf",
+      "sha256": "17f1fe728138f90fbd254f1df8a5711df4f56b833d864280030ebaa7e658de55",
+      "bytes": 276522,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

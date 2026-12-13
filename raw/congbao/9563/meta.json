@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9563",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2011-nd-cp-9563.htm",
+  "fetched_at": "2026-12-13T15:00:22.379154628Z",
+  "page_sha256": "a34af40ad59d39d417baef51197b4f46be0027da28abfcd1d09c36a30c143798",
+  "attrs": {
+    "Công báo": "571+ 572",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-12985.htm",
+  "cong_bao_title": "Công báo số 571+ 572 ngày 2011-11-05",
+  "files": [
+    {
+      "name": "2011_571+ 572-96_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_D0FkvrOfhlY5ujzQXYNp9fAUdYa5LimS8OyOXLeBk9tMC0pbKPTPq9TeYMsLROo&file_name=2011_571%2b+572-96_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9563/2011_571--572-96_2011_NĐ-CP.pdf",
+      "sha256": "31d1af8a9f46aa63e85aff643d1c018efc20c4282297540f390cfa9f01bf6d0f",
+      "bytes": 682651,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

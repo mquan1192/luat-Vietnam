@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-16-2014-ttlt-btp-btnmt-nhnn-11288.htm",
+  "fetched_at": "2026-12-13T15:38:27.984959958Z",
+  "page_sha256": "71298bfe69f218122744ddd3a621b43c50eadcd16c40bb0ee68d6be182e00fb6",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/06/2014",
+    "Ngày hiệu lực": "22/07/2014",
+    "Người ký": "ĐINH TRUNG TỤNG - NGUYỄN MẠNH HIỂN - ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "16/2014/TTLT-BTP-BTNMT-NHNN",
+    "Trích yếu": "hướng dẫn một số vấn đề về xử lý tài sản bảo đảm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-11287.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2014-07-03",
+  "files": [
+    {
+      "name": "2014_639 + 640-16_2014_TTLT-BTP-BTNMT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdfkF4gnl83h9v4chfgIToya8_Xh0gX5YjPWQrwXTmbtojXul6IjRUTtwRMGPIgZo4eAWMIvER5P45dSN9HFKaw~~&file_name=2014_639+%2b+640-16_2014_TTLT-BTP-BTNMT-NHNN.pdf",
+      "path": "raw/congbao/11288/2014_639---640-16_2014_TTLT-BTP-BTNMT-NHNN.pdf",
+      "sha256": "ad9154731c04617df805a64cdc38476cc5651071dd400f10782b8f27403136ed",
+      "bytes": 451624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

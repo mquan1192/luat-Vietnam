@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-byt-8934.htm",
+  "fetched_at": "2026-12-13T15:17:38.251037003Z",
+  "page_sha256": "eb42827242d277e3330497640263bbd2d769a9a8d80b47a78a869e2f69489881",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "31/2013/TT-BYT",
+    "Trích yếu": "quy định về quan trắc tác động môi trường từ hoạt động khám bệnh, chữa bệnh của bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-8929.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2013-11-04",
+  "files": [
+    {
+      "name": "2013_723 + 724-31_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwex4uVJt7rT0EFNPNHZVWfoAlMFZBuEmoz9SzHopYxq9wpGLZwY-UMFZmfZM9doc&file_name=2013_723+%2b+724-31_2013_TT-BYT.pdf",
+      "path": "raw/congbao/8934/2013_723---724-31_2013_TT-BYT.pdf",
+      "sha256": "172556ee7c96091eb4889b7ceb0a7ac93adeb25330034eace14d27b47bc9ec11",
+      "bytes": 694086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

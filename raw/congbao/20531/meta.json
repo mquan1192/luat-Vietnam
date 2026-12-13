@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20531",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2016-nd-cp-20531.htm",
+  "fetched_at": "2026-12-13T13:27:58.261594182Z",
+  "page_sha256": "dcd3b18387a90566eab66bee75f48fc09fbe86f3b1ba62866c14d21000f62f9a",
+  "attrs": {
+    "Công báo": "845 + 846",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "100/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-20530.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2016-08-07",
+  "files": [
+    {
+      "name": "100_2016_NĐ-CP(15061).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw1RF68s8LFeV2KmcF0NE0QmsfRpckf4Ww3EEcXvP2hDuNBI8PqMjG0fcE0hUpD7k&file_name=100_2016_N%c4%90-CP(15061).pdf",
+      "path": "raw/congbao/20531/100_2016_NĐ-CP-15061-.pdf",
+      "sha256": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384",
+      "bytes": 343303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

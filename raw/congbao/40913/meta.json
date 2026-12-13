@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40913",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2023-nd-cp-40913.htm",
+  "fetched_at": "2026-12-13T12:56:52.341199137Z",
+  "page_sha256": "4976aed81f453231d9cf5dab0b1a277eca9746f875b88147912327c95f697f91",
+  "attrs": {
+    "Công báo": "69 + 70 , 71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "94/2023/NĐ-CP",
+    "Trích yếu": "quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 110/2023/QH15 ngày 29 tháng 11 năm 2023 của Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-40912.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2024-01-15",
+  "files": [
+    {
+      "name": "2024_69 + 70_94-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvBxTniq7XETa0rg3bjMg8LrfeC6LigTkb1jrPu1ZawUicpofPPArZwPZQk_W5Y159eXtMCZfN2HPbSxD4xOWQA~~&file_name=2024_69+%2b+70_94-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_69 + 70_94-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvBxTniq7XETa0rg3bjMg8OPT15U22V9JJvADjtD69sIHG7F49a8ja9B93r9eT_UaDToNs-H5Iw4bcBYUuLLKgw~~&file_name=2024_69+%2b+70_94-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40913/2024_69---70_94-2023-NĐ-CP.doc",
+      "sha256": "d5165cbda2cd42c1d2abe2977de6ffcef09d2a87ad8f81445a1451dd182209f3",
+      "bytes": 1916928,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_71 + 72_94-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvBxTniq7XETa0rg3bjMg8AIQJ59b5RXrM8mHsourZ7_3tueZoCZfsjZfhWshUyhH_doVXBQEqABd_bLJrxDqOA~~&file_name=2024_71+%2b+72_94-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_71 + 72_94-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvBxTniq7XETa0rg3bjMg8Bks-EdLHZKUilwFa2RTiw3t25_j0szWNyWa80VjHCW3M26I6FJKVmz7-R8mcYtUkw~~&file_name=2024_71+%2b+72_94-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40913/2024_71---72_94-2023-NĐ-CP.doc",
+      "sha256": "9a564124c68a924442d39079a9638f231cbecc025d2b9e59daafffca1c69e479",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

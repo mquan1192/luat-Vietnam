@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22704",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2017-nd-cp-22704.htm",
+  "fetched_at": "2026-12-13T13:51:42.965995551Z",
+  "page_sha256": "3a9f2ad78c7d222d8299143528a6cc4b83cb5731997c7e340d64f0bcdec6ead0",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/04/2017",
+    "Ngày hiệu lực": "01/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "43/2017/NĐ-CP",
+    "Trích yếu": "về nhãn hàng hóa"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-22703.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2017-04-27",
+  "files": [
+    {
+      "name": "43_2017_NĐ-CP(17292).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO4jeDc435aY-EWFGVR7UTiIqQbKFAbTAMpCyo8vqUWkjuC071_OtU32TUa7TJhr_&file_name=43_2017_N%c4%90-CP(17292).pdf",
+      "path": "raw/congbao/22704/43_2017_NĐ-CP-17292-.pdf",
+      "sha256": "d5771b9da7a7f898b7eeef23a21966c85a49c57572e9c71788f24b7f04f0cbdb",
+      "bytes": 489992,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27055",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2018-nd-cp-27055.htm",
+  "fetched_at": "2026-12-13T13:41:15.924536824Z",
+  "page_sha256": "470e4f8227598186fea1d85ce7f331341610b6c0fa56867f46230038b53a0dab",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "103/2018/NĐ-CP",
+    "Trích yếu": "quy định một số cơ chế đặc thù về đầu tư, tài chính, ngân sách và phân cấp quản lý đối với thành phố Cần Thơ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-27054.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2018-08-16",
+  "files": [
+    {
+      "name": "2018_855 + 856_103-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfKJpDGKzuPcOGccEsIWV9WzmJ6ug9Yzf6jPIISyAv56gLz5PIhVLqejbsr0T5XT0APkS-0GJxgGxcBnyMj3FQ~~&file_name=2018_855+%2b+856_103-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_855 + 856_103-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfKJpDGKzuPcOGccEsIWV6-0wZ7fnUWeREUsogw4DxrZMLc5-ofBlA6V9MzKJ-FPUv7_EzSS9scUI9si-7BWyg~~&file_name=2018_855+%2b+856_103-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27055/2018_855---856_103-2018-NĐ-CP.doc",
+      "sha256": "e1a8bdfa2591773f622f0d827eab6258d58bd7d9a5b92f9837f3d7c146761e6b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

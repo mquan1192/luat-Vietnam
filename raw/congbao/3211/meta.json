@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3211",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2012-nd-cp-3211.htm",
+  "fetched_at": "2026-12-13T14:40:28.414067858Z",
+  "page_sha256": "642c65cb376f0bec6b42909f463639c992a5f0d4dcc51b8ddcc27201cd50db2c",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/09/2012",
+    "Ngày hiệu lực": "15/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2012/NĐ-CP",
+    "Trích yếu": "quy định về hợp tác, đầu tư của nước ngoài trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-16885.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2012-10-10",
+  "files": [
+    {
+      "name": "2012_623 + 624-73_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZZc0dJr69UBSSS0GGtUPirWXb5TEq0NL0Gqh8bUqjkkD9dGUJJj58NvFSI7Q5aLE&file_name=2012_623+%2b+624-73_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3211/2012_623---624-73_2012_NĐ-CP.pdf",
+      "sha256": "738b21f6e98d9d3fb9d8105d48ba79daaeb46432cba47092c7288c72de6f557f",
+      "bytes": 511185,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17619",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2015-nd-cp-17619.htm",
+  "fetched_at": "2026-12-13T14:37:17.259009063Z",
+  "page_sha256": "7162ba22bd8d336813cd4a141e77db70935ec3f587335d799016ec6602679b0a",
+  "attrs": {
+    "Công báo": "1043+1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2015",
+    "Ngày hiệu lực": "20/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "84/2015/NĐ-CP",
+    "Trích yếu": "về giám sát và đánh giá đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10431044-17618.htm",
+  "cong_bao_title": "Công báo số 1043+1044 ngày 2015-10-14",
+  "files": [
+    {
+      "name": "2015_1043+1044-84_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD1rEkxmIcBG5xjOc5uZEYxvuQQ78YqflqK5bUTlSptpCYDlMaxN1Sz85Xv94pxEx0eO0e4PYqbLNHBlqrA1Arw~~&file_name=2015_1043%2b1044-84_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17619/2015_1043-1044-84_2015_NĐ-CP.pdf",
+      "sha256": "c3ccd74356e97c6c277ddce6ff50b3b3b9fe49b9e6cc27a62ffcd3f26d2a6d57",
+      "bytes": 624660,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

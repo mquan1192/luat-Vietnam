@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "147",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-btc-147.htm",
+  "fetched_at": "2026-12-13T15:36:08.417673077Z",
+  "page_sha256": "e830a06a7f363ebda1f05204a528e52fe5a6e9b11e00d2983e1731405d7c1af2",
+  "attrs": {
+    "Công báo": "173 + 174 , 175 + 176 , 177 + 178 , 179 + 180 , 181 + 182",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2011",
+    "Ngày hiệu lực": "28/02/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "28/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Luật Quản lý thuế, hướng dẫn thi hành Nghị định số 85/2007/NĐ-CP ngày 25/5/2007 và Nghị định số 106/2010/NĐ-CP ngày 28/10/2010 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-8941.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2011-04-06",
+  "files": [
+    {
+      "name": "2011_173 + 174-28_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD76MR0aK2-YZXhOILlEGlQrujE0SIUfEkSY38G0tE35NBv7cMRfXPLsZrKY3D1oT&file_name=2011_173+%2b+174-28_2011_TT-BTC.pdf",
+      "path": "raw/congbao/147/2011_173---174-28_2011_TT-BTC.pdf",
+      "sha256": "5670082912486ff210604168ba9608eae96128195596265a0b1b0e7f5f160a1b",
+      "bytes": 2224096,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_175 + 176-28_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLdiuqt1LO84AubHCV2VmF9_prijApqve9k6hFVOkCxPORq33ArtwlBCYksyfuoh2&file_name=2011_175+%2b+176-28_2011_TT-BTC.pdf",
+      "path": "raw/congbao/147/2011_175---176-28_2011_TT-BTC.pdf",
+      "sha256": "948a5056bf9e2f71a1652065f863390ca94915909ebfde6d3cc27989323f3f27",
+      "bytes": 1988771,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_177 + 178-28_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgwLa9abzDttlpg_BH1ngajRGlnZxoBQcyip7zzClhDIhcRzj2LdQnydYMX7iPFhB&file_name=2011_177+%2b+178-28_2011_TT-BTC.pdf",
+      "path": "raw/congbao/147/2011_177---178-28_2011_TT-BTC.pdf",
+      "sha256": "598d631305109c35228771159cc65ee539589674cec77ad668c67e13e0c0855e",
+      "bytes": 1930265,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_179 + 180-28_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsxwPxYPJBikezC4N6BeomZGlnU-IhyMywLzVYQ5OZYOqQOIwkGjyvn8WOA38yQJO&file_name=2011_179+%2b+180-28_2011_TT-BTC.pdf",
+      "path": "raw/congbao/147/2011_179---180-28_2011_TT-BTC.pdf",
+      "sha256": "8513dc65a465cd466a3a115caec7e71ae92e1eeceb7f6762ef33cf2b98def24c",
+      "bytes": 1925737,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_181 + 182-28_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4w465lzXIPwr54Wfo0GnozJGvkLuZCd2wHSoYIOCM2MluOSMzHjQoThzCL2iStfD&file_name=2011_181+%2b+182-28_2011_TT-BTC.pdf",
+      "path": "raw/congbao/147/2011_181---182-28_2011_TT-BTC.pdf",
+      "sha256": "380412ce5723fea8d224426ba3fc39656409f647dca482ded26cf203d7014944",
+      "bytes": 3170088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

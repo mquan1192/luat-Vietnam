@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11404",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-44-2015-nd-cp-11404.htm",
+  "fetched_at": "2026-12-13T14:40:55.638425662Z",
+  "page_sha256": "1b637e1cbb9d752b4fd5189b9ae42dd028f6e98e13e9007706cf41903c611b98",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/05/2015",
+    "Ngày hiệu lực": "30/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số nội dung về quy hoạch xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-11403.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2015-05-22",
+  "files": [
+    {
+      "name": "2015_559 + 560-44_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQMqUeq2KUqrSJ8jPw5HJIsR8GZYwbpy3qruIEJNz63rIzwRtK9Fq6SgJtTvUZh2b&file_name=2015_559+%2b+560-44_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11404/2015_559---560-44_2015_NĐ-CP.pdf",
+      "sha256": "9fa593c378d48117746ed62d2e8be3d61c79fe0cd44a73e24627e48bcec2ad6e",
+      "bytes": 505663,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

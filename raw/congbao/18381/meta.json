@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18381",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2015-tt-btnmt-18381.htm",
+  "fetched_at": "2026-12-13T14:42:26.168273755Z",
+  "page_sha256": "c05941bd2422af4dec3d539a2736774eba97fb528a77b35d299defd0c656f359",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "50/2015/TT-BTNMT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-18379.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2015-12-27",
+  "files": [
+    {
+      "name": "50_2015_TT-BTNMT(12948).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0K1YlRppXz63JbGRYcV-G1KUvwdVdhdPGHHegQDYnDjzi-2-dPXCWRKgxVwdrkkV&file_name=50_2015_TT-BTNMT(12948).pdf",
+      "path": "raw/congbao/18381/50_2015_TT-BTNMT-12948-.pdf",
+      "sha256": "28d4d9bb75eec1ede2b754958b7f74dc43ce1657e407a1ec475d4d0a7bf146e2",
+      "bytes": 671083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

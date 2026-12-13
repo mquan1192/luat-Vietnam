@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30830",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2020-nd-cp-30830.htm",
+  "fetched_at": "2026-12-13T13:29:20.824347559Z",
+  "page_sha256": "64520f60e160b4a6453c3aba21c7cf654792f7d931a89ed1b2de139ac99dbd6a",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/02/2020",
+    "Ngày hiệu lực": "20/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-30829.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2020-03-10",
+  "files": [
+    {
+      "name": "2020_273 + 274_25-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfhWKE_D9ZAFZ3PEMw9jAv7CUS69tmb2m_egtA9up86oL3jU5DqyG8CmQuL-AGv-H3ovHZKRDE4yQsH1sFS3Ug~~&file_name=2020_273+%2b+274_25-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_273 + 274_25-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfhWKE_D9ZAFZ3PEMw9jAiJa9uKRLRcpz_lOGjQDtAw676ewvy_5ZugrycurtICFx2maK9sLsikfH19sQ6NHnA~~&file_name=2020_273+%2b+274_25-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30830/2020_273---274_25-2020-NĐ-CP.doc",
+      "sha256": "04005ef93846be4f5415ac030a153d57c324e798653849256ea28ca27f00e5cf",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "50",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2012-nd-cp-50.htm",
+  "fetched_at": "2026-12-13T15:24:37.984264316Z",
+  "page_sha256": "122d98679302ba32591e9585e8c8892b53ad7772cf52fc8e7f2bcfd7aea6f10e",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/04/2012",
+    "Ngày hiệu lực": "25/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2012/NĐ-CP",
+    "Trích yếu": "quy định về xử lý kỷ luật viên chức và trách nhiệm bồi thường, hoàn trả của viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-15689.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2012-04-23",
+  "files": [
+    {
+      "name": "2012_343 + 344-27_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrK9VxSX4Weqx89f9k4de2Kr2NkgNJCgC2BC26JHfmEJzVf-EfDjPaILO2It-yNNs&file_name=2012_343+%2b+344-27_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/50/2012_343---344-27_2012_NĐ-CP.pdf",
+      "sha256": "fbd6dd0f80d80563a777da6e377e4a50de8bb11133ce444aa0be13f83fd28cc8",
+      "bytes": 337078,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21332",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-btc-21332.htm",
+  "fetched_at": "2026-12-13T14:24:22.002375208Z",
+  "page_sha256": "5f7b804743fd43a7e6f16470c4d188c9fd8592cb3b9e1705c6b3fa4099979998",
+  "attrs": {
+    "Công báo": "1197+1198",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "17/VBHN-BTC",
+    "Trích yếu": "hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số điều Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11971198-21331.htm",
+  "cong_bao_title": "Công báo số 1197+1198 ngày 2016-11-22",
+  "files": [
+    {
+      "name": "17_VBHN-BTC(15851).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7DXD27kWsPatw15TTdTxQtpfjiSNDi48vI97g1xkPtpg-pLCXHwCPt9tCsj5xPsR&file_name=17_VBHN-BTC(15851).pdf",
+      "path": "raw/congbao/21332/17_VBHN-BTC-15851-.pdf",
+      "sha256": "a371055cdc2922a11410bb746940fce75719341e7737cc575f6bc2ec66117b13",
+      "bytes": 582006,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34911",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2021-nd-cp-34911.htm",
+  "fetched_at": "2026-12-13T13:15:35.318448849Z",
+  "page_sha256": "c6c41207f165452092dce7e15b9eb1a3632618551d55868d26b70f0a173a15d0",
+  "attrs": {
+    "Công báo": "1031 + 1032",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/12/2021",
+    "Ngày hiệu lực": "21/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "106/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều Luật Biên phòng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1031-1032-34908.htm",
+  "cong_bao_title": "Công báo số 1031 + 1032 ngày 2021-12-12",
+  "files": [
+    {
+      "name": "2021_1031 + 1032_106-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkDcyRVbjt_dCh6XZ8PeL65yQjUu7yP6vC-2JowxnGZs6-wTp-ohxXqOCib9-Q3UjdPUqQqJ0wfLHMvDwyOTksA~~&file_name=2021_1031+%2b+1032_106-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1031 + 1032_106-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkDcyRVbjt_dCh6XZ8PeL6-rgvN91jnvL96s0ap4HC6KnqRZ9fB1EvTb5fNGYQc9cWiyxaSqhK6pmuTDkuKa85g~~&file_name=2021_1031+%2b+1032_106-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34911/2021_1031---1032_106-2021-NĐ-CP.doc",
+      "sha256": "a5cfa7f1358a35e2727420f30ca4195a18d61c9f958a666eb03a8ebe5843f914",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28852",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-32-2019-nd-cp-28852.htm",
+  "fetched_at": "2026-12-13T13:35:58.300417752Z",
+  "page_sha256": "3c44246ccba2e08807883b72af78549b12aaf239fb070264189741fd26177534",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/04/2019",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "32/2019/NĐ-CP",
+    "Trích yếu": "quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-28851.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2019-04-25",
+  "files": [
+    {
+      "name": "2019_397 + 398_32-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtRkqRFcS01Lih0Dp5p5cRMNpLVKMZQRX2X9SATwxLFyrEjuxH-tAQmzS8VQE1NA1Jceonda0qiFbwkocYvoxUQ~~&file_name=2019_397+%2b+398_32-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_397 + 398_32-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtRkqRFcS01Lih0Dp5p5cRJ5-0XsWy18qkXEQg7ICl1adiPoCUNiza_D1MYZARIYVOyfCDxKej5oK_hmIem63-Q~~&file_name=2019_397+%2b+398_32-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28852/2019_397---398_32-2019-NĐ-CP.doc",
+      "sha256": "d10a9c5dedf43c43ef6b27d50410cff9703dfadf8a3a13b74cb0f164dfe24beb",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

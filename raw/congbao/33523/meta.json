@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33523",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2021-nd-cp-33523.htm",
+  "fetched_at": "2026-12-13T13:19:40.012091694Z",
+  "page_sha256": "a2ede4a14e25199b1814c5cc95e228183f7661642d1a2fdd2e7b992d213c4cf2",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/2021/NĐ-CP",
+    "Trích yếu": "về quản lý giống cây trồng lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-33522.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2021-04-07",
+  "files": [
+    {
+      "name": "2021_509 + 510_27-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Lti7yorlJw-bQ_7MyQppJoaYS0zcIokV4Ih5Lez9NTzj2JSAb-9lO-1z8_DgFGqO2e4uS-K_r_bfRtfOJa6Ug~~&file_name=2021_509+%2b+510_27-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_509 + 510_27-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Lti7yorlJw-bQ_7MyQppFQTkYjqg-1N95mmcFTwsqN6B9baE9-obId4vBfBheu59wsm8kTltpmJbpy9MMITeg~~&file_name=2021_509+%2b+510_27-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33523/2021_509---510_27-2021-NĐ-CP.doc",
+      "sha256": "184f856928bf37aa763b44b0a0384d088b9d7df3c9c2ee12ac344c7ef6a9cf10",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

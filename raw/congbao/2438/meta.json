@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2438",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-02-2012-ubtvqh13-2438.htm",
+  "fetched_at": "2026-12-13T14:49:07.100430782Z",
+  "page_sha256": "360d4e2ad64e6d64cf6cebd66a0a515cceb5a1a0c02efce2e251fa86ec5161a1",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "28/03/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "02/2012/UBTVQH13",
+    "Trích yếu": "Chi phí giám định, định giá; chi phí cho người làm chứng, người phiên dịch trong tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-15918.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2012-05-26",
+  "files": [
+    {
+      "name": "2012_375 + 376-02_2012_UBTVQH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1X7EDmDFWaLYSJQUjFNmydBZviiUN_udX6DV9zxPWr7DS9xUAGA6RQ1hZGclOu5jU92dvLIwShNaeNC3GrPPmg~~&file_name=2012_375+%2b+376-02_2012_UBTVQH13.pdf",
+      "path": "raw/congbao/2438/2012_375---376-02_2012_UBTVQH13.pdf",
+      "sha256": "614f56cc3d666598743b2ff3cbdb66b679691e92cb2cbfa547c976cd79e300c8",
+      "bytes": 320207,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

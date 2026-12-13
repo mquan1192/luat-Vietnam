@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32010",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2020-nd-cp-32010.htm",
+  "fetched_at": "2026-12-13T13:24:48.613654968Z",
+  "page_sha256": "9235bbf49c593f1c23843721e2738a5b383978a5cc78b89178925b92290d43b3",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/09/2020",
+    "Ngày hiệu lực": "30/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "102/2020/NĐ-CP",
+    "Trích yếu": "quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-32009.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2020-09-15",
+  "files": [
+    {
+      "name": "2020_873 + 874_102-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnoweOGkSVibmY-aJKY4dkqPXsKI021nlVnOaLe0jcg3k_wZlgbCfj5ZvmRLcQhcHV22Emp-1vWckqUsyoZOng~~&file_name=2020_873+%2b+874_102-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_873 + 874_102-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnoweOGkSVibmY-aJKY4dmzc_k2SSTCNelGjro2m1ALfgLeFrng4EGbnFTUdY6mns1yeavwg0-hfgPBU9xI0bw~~&file_name=2020_873+%2b+874_102-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32010/2020_873---874_102-2020-NĐ-CP.doc",
+      "sha256": "0f2ca71032f47ebcd4e2eb7149fc9856b8740e52bc329cb87c9c42c70bc38ff1",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

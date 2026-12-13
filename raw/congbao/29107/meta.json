@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29107",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107.htm",
+  "fetched_at": "2026-12-13T13:34:16.773188210Z",
+  "page_sha256": "5b7ee384c2182e0fa2cb21b28db9edf42f5dd9cf3295cb4ba31c9bc39952b013",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/06/2019",
+    "Ngày hiệu lực": "01/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "51/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-29106.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2019-06-25",
+  "files": [
+    {
+      "name": "2019_507 + 508_51-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2Rmbh1RnR_LufeWxhePBLpZsqf4IpvntLdGSsw4FxuTd6e0d3zuAfZnq-YKWMIqMvv9drjr3VfD4IrzuPPkIg~~&file_name=2019_507+%2b+508_51-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_507 + 508_51-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2Rmbh1RnR_LufeWxhePBImtQoX0pD7aPofxysGjHGBy37hRE4PfnmULhevAicIwAkHtihU-26NQjOc9ileGRQ~~&file_name=2019_507+%2b+508_51-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29107/2019_507---508_51-2019-NĐ-CP.doc",
+      "sha256": "61e7f6fc9c561857277c1f82918cfdef3fdf275ee295cf7aeb17a77f4ceef684",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

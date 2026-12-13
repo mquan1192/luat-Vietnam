@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31423",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2020-nd-cp-31423.htm",
+  "fetched_at": "2026-12-13T13:27:35.105865158Z",
+  "page_sha256": "50e78f0e4c6cba52870c7ff79f00d212a8272edde3e1f7b10b9883570c319c13",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/05/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/2020/NĐ-CP",
+    "Trích yếu": "quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-31422.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2020-06-04",
+  "files": [
+    {
+      "name": "2020_607 + 608_58-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuRghxfRRPNhR3qwvg1MwCWMLtQ1knUY2LZEYaX_lbzYzccipuR23WFVz8mblX88xr-LsaRykdifqWsHMb9fyw~~&file_name=2020_607+%2b+608_58-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_607 + 608_58-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuRghxfRRPNhR3qwvg1MwBt3-lVpI7qN_Pfv19ltJm173Gh4cBjNmdMySFhsP-i2Oq7mUWmRflNHCgN5Cga0TQ~~&file_name=2020_607+%2b+608_58-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31423/2020_607---608_58-2020-NĐ-CP.doc",
+      "sha256": "1e2858cd52be5ab9b0425c03c061d78716af53474cd065ddfd8cd7a3e1ad5699",
+      "bytes": 759808,
+      "content_type": "application/msword"
+    }
+  ]
+}

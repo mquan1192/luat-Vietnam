@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bvhttdl-11004.htm",
+  "fetched_at": "2026-12-13T15:00:15.731935912Z",
+  "page_sha256": "b66a786398fa40183e0b16d012f8900fc70b36959553ebeb593a9a3afd2e6bd6",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "10/2013/TT-BVHTTDL",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thực hiện một số điều của Luật quảng cáo và Nghị định số 181/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-11000.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1009 + 1010-10_2013_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqnl1epBKaEqdnwq5B-uQcdWjDf-ceso6vQvJb8ktjcEldfJKwl0VghHrttqkO2pkmJYoH8as6zbeGGdWSesJBw~~&file_name=2013_1009+%2b+1010-10_2013_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/11004/2013_1009---1010-10_2013_TT-BVHTTDL.pdf",
+      "sha256": "a613a29a00ebe9281176a1bc4356618c5fa36736d56bf27d704b7cefe56c0860",
+      "bytes": 489473,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

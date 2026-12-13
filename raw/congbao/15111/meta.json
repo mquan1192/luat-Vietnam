@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-btc-15111.htm",
+  "fetched_at": "2026-12-13T15:33:17.313385838Z",
+  "page_sha256": "963f82ad4cf9303e568997c906fe79d343082ad44599ec83f0b314118c4b2cd5",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "13/2012/TT-BTC",
+    "Trích yếu": "quy định về bảo hiểm bắt buộc bảo hiểm nghề nghiệp, bảo hiểm trách nhiệm dân sự và bảo hiểm trách nhiệm bồi thường thiệt hại về môi trường đối với tổ chức, cá nhân tiến hành công việc bức xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-15108.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2012-03-09",
+  "files": [
+    {
+      "name": "2012_247 + 248-13_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgTSRoKxui8wtZr07PVp6YRUrXYtF9bph0iVT5nax5Kn3T8wYLEfu2I1zEncBn-hlLPZgafiqWwkUU9wkmRAIGw~~&file_name=2012_247+%2b+248-13_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15111/2012_247---248-13_2012_TT-BTC.pdf",
+      "sha256": "bc7155079650fda8faf4063d0aa8e97cf3e1cf6792a411c2ff7432311880a6f6",
+      "bytes": 471204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

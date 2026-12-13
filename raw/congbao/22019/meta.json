@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-242-2016-tt-btc-22019.htm",
+  "fetched_at": "2026-12-13T14:03:16.476672514Z",
+  "page_sha256": "786cf0cd0cab272212cdd574df7133bfcef75dc416a0a377a81a3f6d7c0e167f",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "242/2016/TT-BTC",
+    "Trích yếu": "quy định giá dịch vụ trong lĩnh vực chứng khoán áp dụng tại các tổ chức kinh doanh chứng khoán, ngân hàng thương mại tham gia vào thị trường chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-22015.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2017-01-24",
+  "files": [
+    {
+      "name": "242_2016_TT-BTC(16545).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdY3t16FF_RCgcsTF_14_FbK-LKJWAYcCVXfBVmKeBTcbR4g_3gCITzbb962R8vDF&file_name=242_2016_TT-BTC(16545).pdf",
+      "path": "raw/congbao/22019/242_2016_TT-BTC-16545-.pdf",
+      "sha256": "a28387863a481d874d761fd1ce2031d2d6973f848677182ece1b415b28ec85f8",
+      "bytes": 312863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

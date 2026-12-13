@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2023-nd-cp-39715.htm",
+  "fetched_at": "2026-12-13T12:58:51.220542834Z",
+  "page_sha256": "658acd56f7ed8b155cb7915c6279af750f49d96bed01c9870bd58cc6b1b6a2f8",
+  "attrs": {
+    "Công báo": "823 + 824 , 825 + 826",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "46/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-39714.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2023-07-15",
+  "files": [
+    {
+      "name": "2023_823 + 824_46-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbkBAmCadpHc5rKUZCeROvE-REKiyvw18JBN5wFFsEXj4wG60pruvSw22Y0riJcU4wMAgzpa0mi4TW1ArarVblQ~~&file_name=2023_823+%2b+824_46-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_823 + 824_46-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbkBAmCadpHc5rKUZCeROvOGVPj1zPDyltq4uWcCpGNVdSJfsjh9f4ZftbVj4H3EwEu2wqUwTnHbwznoU6wHtig~~&file_name=2023_823+%2b+824_46-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39715/2023_823---824_46-2023-NĐ-CP.doc",
+      "sha256": "1f1d80f82c529c79b2e59d212f3804246c9e86040849d80c08ef3a186a696d8f",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_825 + 826_46-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbkBAmCadpHc5rKUZCeROvH9wIdfD0_fy-rtnN2N0HGOzE4k6NpQsMsrIipE8xqNpiyTUmV3RIdx1dnz2l5U_uQ~~&file_name=2023_825+%2b+826_46-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_825 + 826_46-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbkBAmCadpHc5rKUZCeROvJIrmtgwOAxPEUm9JhR2FTo8obYl59Lsm-pZAi39rVcxJ74qDwndktNPkQhm2Tyrtg~~&file_name=2023_825+%2b+826_46-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39715/2023_825---826_46-2023-NĐ-CP.doc",
+      "sha256": "fbaa4856f5267f42a725d7937d4f1ed03ba0af529415a1a2b21e86c309ef0627",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

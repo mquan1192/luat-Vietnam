@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43908",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2025-nd-cp-43908.htm",
+  "fetched_at": "2026-12-13T12:44:48.556045069Z",
+  "page_sha256": "58205b9f5bfc4bcdfa64d4ae090667e14a3765c3a7502d48ff49e2d4e26d6744",
+  "attrs": {
+    "Công báo": "191 + 192 , 193 + 194",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/01/2025",
+    "Ngày hiệu lực": "09/01/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "08/2025/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/191-192-43906.htm",
+  "cong_bao_title": "Công báo số 191 + 192 ngày 2025-01-29",
+  "files": [
+    {
+      "name": "2025_191 + 192_08-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mKcF1Jn-oV7i6UCC283FAoU2k0Ni4xsnu4YYqoaSpC-Hfsf4F4RD87SOvgDGSKdBGtpQCpzZOojsr4dptthHg~~&file_name=2025_191+%2b+192_08-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_191 + 192_08-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mKcF1Jn-oV7i6UCC283FAwivhiQB4ENq1NCkZdbwFE7HtfUk0EA96kJ6TKN8Iw5a6Y-E-FufeoqV-F-9kLsrw~~&file_name=2025_191+%2b+192_08-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/43908/2025_191---192_08-2025-NĐ-CP.doc",
+      "sha256": "fca701a0804279fb17b3d2f0f4c1acba01d60f9972e6cd0e0e09528e603b3e5a",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_193 + 194_08-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mKcF1Jn-oV7i6UCC283FEnHyL5datJV6H48VcqlAf30cOWA2vSAF7TWD3Ow1-bIA50gMeYZwAd5xlR5tXkiQg~~&file_name=2025_193+%2b+194_08-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_193 + 194_08-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mKcF1Jn-oV7i6UCC283FP71QVWSkupqvgbE3gK2PxFNviAUAT9Y2okEt-J8Xrw1JQli5Tr3jfgWnBvDeabvPQ~~&file_name=2025_193+%2b+194_08-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/43908/2025_193---194_08-2025-NĐ-CP.doc",
+      "sha256": "17d1af6ed160bfd16bb794f6ecfd332f40d8d0f6e0fb1b1fdbb3c8d43081e693",
+      "bytes": 1507328,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36540",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2022-nd-cp-36540.htm",
+  "fetched_at": "2026-12-13T13:11:44.934278402Z",
+  "page_sha256": "e73b7ae438118f71ea12de70992805cf31c0243f6d11e7a652e59ee9b8bc54b5",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2022",
+    "Ngày hiệu lực": "06/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "04/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các nghị định về xử phạt vi phạm hành chính trong lĩnh vực đất đai; tài nguyên nước và khoáng sản; khí tượng thủy văn; đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-36539.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2022-01-21",
+  "files": [
+    {
+      "name": "2022_121 + 122_04-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pidPKJCk4h_RpMT68MHWl4KTSEpWI3ueVOa9JUPdwZWwCZ0dg3yrEUb3XtvwEeWz63WtomSZQkZHBXi3qyqLw~~&file_name=2022_121+%2b+122_04-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_121 + 122_04-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pidPKJCk4h_RpMT68MHWuDMdIxRaawHmj9Fww4B57XYifZfAulDo9D2ChcD5YDp221UrdmOT4DQZsx7gDH_uA~~&file_name=2022_121+%2b+122_04-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36540/2022_121---122_04-2022-NĐ-CP.doc",
+      "sha256": "94d39a7fa2d3851e720371293f5633abddd216b5748f73f66cf8b91fc114e131",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

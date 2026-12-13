@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33848",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2021-nd-cp-33848.htm",
+  "fetched_at": "2026-12-13T13:17:33.014259704Z",
+  "page_sha256": "cee1b80e13e5428faeb3dee0f5aba386ba02f355517176084c42b65f098a0053",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/06/2021",
+    "Ngày hiệu lực": "06/08/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "59/2021/NĐ-CP",
+    "Trích yếu": "quy định một số nội dung đặc thù về cơ chế quản lý tài chính, đánh giá hiệu quả hoạt động đối với Sở Giao dịch chứng khoán Việt Nam, Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-33847.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2021-06-27",
+  "files": [
+    {
+      "name": "2021_649 + 650_59-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIUmJJ0OUi0pERBYHl-Nuqcql9m8LlU2Z90wGtnbhTziN-ck2uStuHlOX7_C27pmwzK1X6QD71IAqk1vknjWlg~~&file_name=2021_649+%2b+650_59-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_649 + 650_59-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIUmJJ0OUi0pERBYHl-NujysbV07-to_NY3EKv1nAUIKEHCNx5urzIsyca1Elw5OhhCyJ5PQ3Ad-uiHe0dHUBg~~&file_name=2021_649+%2b+650_59-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33848/2021_649---650_59-2021-NĐ-CP.doc",
+      "sha256": "b2d0eebbe3bdcf5a29035d80926c057895a792b334c2b48ef925c77a083f8527",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

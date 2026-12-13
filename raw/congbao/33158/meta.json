@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33158",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-06-2021-nd-cp-33158.htm",
+  "fetched_at": "2026-12-13T13:20:44.737208386Z",
+  "page_sha256": "a38a6eb0b2825d0ea1f7b8fec91e9c7bb06fb678c55b7ea4f7dff926f02f1b15",
+  "attrs": {
+    "Công báo": "291 + 292 , 293 + 294",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/01/2021",
+    "Ngày hiệu lực": "26/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "06/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-33157.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2021-02-11",
+  "files": [
+    {
+      "name": "2021_291 + 292_06-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROttW9pfrYzVcj4ksGHXB4a8ypzRcRJb5ksWcwI5XmYWUDOiDBkIe2NfKFMfxCthl9DEqNMh9Y_0kBfSLTqKe8A~~&file_name=2021_291+%2b+292_06-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_291 + 292_06-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROttW9pfrYzVcj4ksGHXB4bHMeql2Nb8LgxBg0ktv2lHpXFAuJ8KiWJlJ3Mxy9HH6VLJJc2NFN4l_7fXhLclW0Q~~&file_name=2021_291+%2b+292_06-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33158/2021_291---292_06-2021-NĐ-CP.doc",
+      "sha256": "22d097846197cf414dd1c31c95c4b2b5f1a44c1aabee44d51754c1fb05323c2c",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_293 + 294_06-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROttW9pfrYzVcj4ksGHXB4feNUsQ3VuypeYg-U50w-LrGJrPXHf9tK6EF8-_9UH8eKUaVcP04HAUkgd4-qDCXuQ~~&file_name=2021_293+%2b+294_06-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_293 + 294_06-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROttW9pfrYzVcj4ksGHXB4evZk4ec7zA2FvP3FQUX4b8sWfSZNxMrC8aXAjJSptTH4KiPy4iocVoTrEN7pmz7mw~~&file_name=2021_293+%2b+294_06-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33158/2021_293---294_06-2021-NĐ-CP.doc",
+      "sha256": "5b00c10cd463eceb3bbc4dac6c3ef14b6d4c0178ccce6443b765f4cc82aecc17",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

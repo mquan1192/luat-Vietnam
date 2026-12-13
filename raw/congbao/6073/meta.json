@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6073",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2013-tt-btttt-6073.htm",
+  "fetched_at": "2026-12-13T15:29:18.384171482Z",
+  "page_sha256": "b17a6e2bf6cbf9b049a2e5b872b131429669b0c092c4275446019b500c2dd66a",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "13/2013/TT-BTTTT",
+    "Trích yếu": "về Quy hoạch phân kênh tần số cho nghiệp vụ cố định và di động mặt đất băng tần (30 - 30 000)MHz."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-6071.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2013-07-08",
+  "files": [
+    {
+      "name": "2013_397 + 398-13_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRGUqd111m6V8FHJQPpgG1Q_7WS6fZVqpt9oHPtzEfzrHF66DAx03fxfvUdxtL5-y2woBZsZ3bsDTPe2OcOUYUg~~&file_name=2013_397+%2b+398-13_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/6073/2013_397---398-13_2013_TT-BTTTT.pdf",
+      "sha256": "a7a6446e743e7aa41dbcc88caa75d53e9b0fe170f88ff6f7766411d2b9192c5d",
+      "bytes": 31274883,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

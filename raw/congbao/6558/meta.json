@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-202-2014-tt-btc-6558.htm",
+  "fetched_at": "2026-12-13T15:20:02.621723646Z",
+  "page_sha256": "fd853d6ee6db3e973728f06213518765af9e0fc1874032c62134cb49a50237f1",
+  "attrs": {
+    "Công báo": "271 + 272 , 273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "05/02/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "202/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn phương pháp lập và trình bày Báo cáo tài chính hợp nhất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-6547.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2015-02-24",
+  "files": [
+    {
+      "name": "2015_271 + 272-202_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ03j9i2S8BNRm8iUXiyt9viiCYH1vAWutIzHScC4X5Zahh2oBDaWN9j7AD44vpsre9sRg7ncVUiX68j9uf0NzA~~&file_name=2015_271+%2b+272-202_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6558/2015_271---272-202_2014_TT-BTC.pdf",
+      "sha256": "43e7b561b14f38a6a009b095515d77f4c19165e02b875611e36d8dac4554d3fa",
+      "bytes": 1186381,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_273 + 274-202_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ03j9i2S8BNRm8iUXiyt9iOsN4ji9VaZwfFvJBB2WS-HMPaw3gJ1HtRorzwQuBzd96J26Le980P9xP2jrRYF9A~~&file_name=2015_273+%2b+274-202_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6558/2015_273---274-202_2014_TT-BTC.pdf",
+      "sha256": "ffd24df9f25c27c1d0a46dfbe24e049c4ede6b791f999b392adca82f4567e255",
+      "bytes": 649236,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

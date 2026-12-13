@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32872",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-153-2020-nd-cp-32872.htm",
+  "fetched_at": "2026-12-13T13:21:54.050189607Z",
+  "page_sha256": "7e5635f9adddedfaf8bfdfb6865eb1ae555b5208bfaabea559725d73cc8c4837",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "153/2020/NĐ-CP",
+    "Trích yếu": "quy định về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ tại thị trường trong nước và chào bán trái phiếu doanh nghiệp ra thị trường quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-32871.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2021-01-12",
+  "files": [
+    {
+      "name": "2021_41 + 42_153-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_LDrNC0weepjNe_4q7PAcVL7BoYlc3D_RvEIogVOgOfjcXkHIQjM-qt8jd1mOfsVbXlXrhNBhSD6zoCrjw5WQ~~&file_name=2021_41+%2b+42_153-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_41 + 42_153-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_LDrNC0weepjNe_4q7PAa9ny5wRsetNITG1wre0Epc7xayjG_MzxYC_tiQX01c6svB8FXi1w5TYn8Mqy7jb_w~~&file_name=2021_41+%2b+42_153-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32872/2021_41---42_153-2020-NĐ-CP.doc",
+      "sha256": "1b4220866128063addadd89900ea2ab848bd0530daed03481861b81bbcbc1896",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

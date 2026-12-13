@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19912",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2016-nd-cp-19912.htm",
+  "fetched_at": "2026-12-13T14:28:48.985573510Z",
+  "page_sha256": "177c8d49a2bdac749cd4f1ba4cc9ac4dbdca2b69dedaf4ab3484c9abef976f23",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết việc cấp phép cho tổ chức, cá nhân nước ngoài tiến hành nghiên cứu khoa học trong vùng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-19907.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2016-06-30",
+  "files": [
+    {
+      "name": "41_2016_NĐ-CP(14388).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9jEtmEe7Db_XLle7G_w0RHRiNvNxe2ScmPDQT4xsudG6KIGxjM1mOeaNvCS_obLi&file_name=41_2016_N%c4%90-CP(14388).pdf",
+      "path": "raw/congbao/19912/41_2016_NĐ-CP-14388-.pdf",
+      "sha256": "3ed2070dc989ad62e622aada23de0177ad293bb90d83e61f728e9dbe8c51db2b",
+      "bytes": 506304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

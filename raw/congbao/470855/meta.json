@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470855",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-393-2026-nd-cp-470855.htm",
+  "fetched_at": "2026-12-13T12:07:30.144037278Z",
+  "page_sha256": "82eadb9043b6c68bad4dcb147652fbc9cea1382a4027397df47f6df73c285ccd",
+  "attrs": {
+    "Công báo": "567",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/10/2026",
+    "Ngày hiệu lực": "05/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "393/2026/NĐ-CP",
+    "Trích yếu": "Quy định về người lao động nước ngoài làm việc tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-47584.htm",
+  "cong_bao_title": "Công báo số 567 ngày 2026-10-30",
+  "files": [
+    {
+      "name": "2026_567_393/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwLNhwv2b1bgUXBBYmoZIjb_xDB9xQ6hTSPLdge7fasm30ZLrJhogHg1o0Xa0h34tnhZrz_eKkdPcE8vTSyl9RaQ~~&file_name=2026_567_393%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470855/2026_567_393-2026-NĐ-CP.docx",
+      "sha256": "c3a8dc0b01ac3d9f810b4b36599a12738521f3e056360ab5c7f83752c985c6a1",
+      "bytes": 166470,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_567_393/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwLNhwv2b1bgUXBBYmoZIjbxLt4zXfBuwYbPoAomAlKZoHHXaMU1I1x0XAcYaLg1RzLt2mgQRYOxvW-L0l-szRKg~~&file_name=2026_567_393%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

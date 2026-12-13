@@ -63,12 +63,17 @@ pub fn ocr_pdf(pdf: &Path, dpi: u32) -> Result<String> {
         .filter(|p| p.extension().is_some_and(|x| x == "png"))
         .collect();
     imgs.sort();
-    let mut text = String::new();
-    for img in &imgs {
+    // Nhận dạng song song theo số nhân CPU (mỗi tesseract một luồng); ghép lại đúng thứ tự trang.
+    let workers = std::thread::available_parallelism()
+        .map(|n| n.get())
+        .unwrap_or(1)
+        .min(imgs.len().max(1));
+    let one = |img: &PathBuf| -> Result<String> {
         let out = Command::new("tesseract")
             .arg(img)
             .arg("stdout")
             .args(["-l", "vie", "--psm", "6"])
+            .env("OMP_THREAD_LIMIT", "1")
             .output()
             .context("không chạy được tesseract (cài tesseract-ocr, tesseract-ocr-vie)")?;
         if !out.status.success() {
@@ -77,7 +82,31 @@ pub fn ocr_pdf(pdf: &Path, dpi: u32) -> Result<String> {
                 String::from_utf8_lossy(&out.stderr).trim()
             );
         }
-        text.push_str(&String::from_utf8_lossy(&out.stdout));
+        Ok(String::from_utf8_lossy(&out.stdout).into_owned())
+    };
+    let mut pages_text: Vec<Option<Result<String>>> = (0..imgs.len()).map(|_| None).collect();
+    std::thread::scope(|sc| {
+        let handles: Vec<_> = (0..workers)
+            .map(|w| {
+                let imgs = &imgs;
+                let one = &one;
+                sc.spawn(move || {
+                    (w..imgs.len())
+                        .step_by(workers)
+                        .map(|i| (i, one(&imgs[i])))
+                        .collect::<Vec<_>>()
+                })
+            })
+            .collect();
+        for h in handles {
+            for (i, r) in h.join().expect("luồng OCR lỗi") {
+                pages_text[i] = Some(r);
+            }
+        }
+    });
+    let mut text = String::new();
+    for r in pages_text.into_iter().flatten() {
+        text.push_str(&r?);
         text.push_str("\n\n");
     }
     let _ = std::fs::remove_dir_all(&tmp);

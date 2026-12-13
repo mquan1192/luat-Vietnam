@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-160-2014-tt-bqp-15089.htm",
+  "fetched_at": "2026-12-13T15:03:17.170504580Z",
+  "page_sha256": "bf6d92830886b8700b62ef68e6a3b28051267825e4732e21840d080272535fa6",
+  "attrs": {
+    "Công báo": "1067+1068",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2014",
+    "Ngày hiệu lực": "24/01/2015",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "160/2014/TT-BQP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi đua, khen thưởng trong Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10671068-15084.htm",
+  "cong_bao_title": "Công báo số 1067+1068 ngày 2014-12-19",
+  "files": [
+    {
+      "name": "2014_1067+1068-160_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUxAfhByJU2UlMeqsutCVFkRnlskQzhnCgrvLsMJCtovL839l45yElR4fu_5NDSN5L-U1mQzhax6a0FNOy5w-_A~~&file_name=2014_1067%2b1068-160_2014_TT-BQP.pdf",
+      "path": "raw/congbao/15089/2014_1067-1068-160_2014_TT-BQP.pdf",
+      "sha256": "e334a1f3b71695323ec4841ede8b026ed838eb352ccc1c0c6a4609706e733684",
+      "bytes": 653818,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

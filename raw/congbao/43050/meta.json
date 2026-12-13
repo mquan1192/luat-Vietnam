@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43050",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2024-nd-cp-43050.htm",
+  "fetched_at": "2026-12-13T12:48:22.501087426Z",
+  "page_sha256": "e763f307dafc9c6998091a21dd70c6ffaeed297f3048d0253ecea81f546d5e83",
+  "attrs": {
+    "Công báo": "1233 + 1234",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/10/2024",
+    "Ngày hiệu lực": "25/10/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "140/2024/NĐ-CP",
+    "Trích yếu": "quy định về thanh lý rừng trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1233-1234-43048.htm",
+  "cong_bao_title": "Công báo số 1233 + 1234 ngày 2024-11-08",
+  "files": [
+    {
+      "name": "2024_1233 + 1234_140-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTuuojESEp-OtTviZssXMx4EFU1qLL6ALdmQdNg4GuY94C0eO-eI4Ojisi3ARjN1CtCh-JlQ7jKN9rUfvL_Snow~~&file_name=2024_1233+%2b+1234_140-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1233 + 1234_140-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTuuojESEp-OtTviZssXMx2QR-qGRtPBGIg8qbmxPYu2d6yBbzVraAEvuBzdOe3Fr5L_rHbcSw4ZacjMMFuXJ4Q~~&file_name=2024_1233+%2b+1234_140-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43050/2024_1233---1234_140-2024-NĐ-CP.doc",
+      "sha256": "7879fd31b8947627e43a328091895debbac8638339df83ebe41eaa88a2a396a5",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

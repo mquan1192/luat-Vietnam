@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2016-tt-btc-20566.htm",
+  "fetched_at": "2026-12-13T14:54:58.452568530Z",
+  "page_sha256": "d19f272e4ec9351781b323591cd5c65e95184e37ad5eb0729277605076e54945",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2016",
+    "Ngày hiệu lực": "03/09/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "121/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km2123+250 quốc lộ 1, tỉnh Sóc Trăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-20563.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2016-08-14",
+  "files": [
+    {
+      "name": "121_2016_TT-BTC(15114).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YboLuVQoD8aGsLGRVQLgGXc7QzirxbgfdJh7xYEw4cVFy_VmY5AhIFI4Qt-lBX5&file_name=121_2016_TT-BTC(15114).pdf",
+      "path": "raw/congbao/20566/121_2016_TT-BTC-15114-.pdf",
+      "sha256": "d386e82a231b0da8872290d97520fc642a1dd473119474a09c593beb7a164bc6",
+      "bytes": 300046,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

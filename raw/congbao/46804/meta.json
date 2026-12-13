@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46804",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-318-2025-nd-cp-46804.htm",
+  "fetched_at": "2026-12-13T12:27:46.330209207Z",
+  "page_sha256": "b8bcee027bf230c899507379c80926bb653c9c1f4f3e7e639aae7e39b1c115a1",
+  "attrs": {
+    "Công báo": "1717 + 1718",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "318/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Việc làm về đăng ký lao động và hệ thống thông tin thị trường lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1717-1718-46803.htm",
+  "cong_bao_title": "Công báo số 1717 + 1718 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1717 + 1718_318-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptY1HLeBwHHDFyeTZnkFYW6R2lUG101XM0STeNmvzvMm6yjGLhH8L_LZBt4L9jwFOtgKE1EmkauVIyDOSxc7nQ~~&file_name=2025_1717+%2b+1718_318-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1717 + 1718_318-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptY1HLeBwHHDFyeTZnkFYd1ABBM5BSSkfyPaWp2GAWTCQ-BBFjasqOaXwMGOSBHPfHnD0vgmJN5IUM-nhJDOOA~~&file_name=2025_1717+%2b+1718_318-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46804/2025_1717---1718_318-2025-NĐ-CP.doc",
+      "sha256": "2b91b035eb10cc5834f05d649ab19ecbb5d47be3ec6cf59b107687d3724c9d45",
+      "bytes": 603136,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27809",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-157-2018-nd-cp-27809.htm",
+  "fetched_at": "2026-12-13T13:38:26.837469038Z",
+  "page_sha256": "bdbb11b5e39e69c56c094bccc9308945ff04ff677ac6c3a564c6534426607f14",
+  "attrs": {
+    "Công báo": "1137 + 1138",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "157/2018/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc theo hợp đồng lao động"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1137-1138-27801.htm",
+  "cong_bao_title": "Công báo số 1137 + 1138 ngày 2018-12-23",
+  "files": [
+    {
+      "name": "2018_1137 + 1138_157-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBFJf3zeNILn5igHSbuALEq5uZ0xIDNckgI3so7Jhh59vtStFA2IB7cWCEaWSUqbTmzKNixDN2HHnGjafLYjwgA~~&file_name=2018_1137+%2b+1138_157-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1137 + 1138_157-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBFJf3zeNILn5igHSbuALEmmKv_zpBths8DeiuREBeJCJnHcdu6cPSV-rv0hGDSPg_QYH2Tus8GyeIuCkutifbQ~~&file_name=2018_1137+%2b+1138_157-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27809/2018_1137---1138_157-2018-NĐ-CP.doc",
+      "sha256": "dc5c2eb1b9b8aa3000244c31447d803711efaee4d418196928aa6c9797e4dd9d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

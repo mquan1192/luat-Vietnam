@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20724",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2016-nd-cp-20724.htm",
+  "fetched_at": "2026-12-13T14:22:59.092052865Z",
+  "page_sha256": "45976d22f5beb32b25c4050014f4908fa43d0d4f4f300a16bcbcc2aafa94a5e4",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/08/2016",
+    "Ngày hiệu lực": "10/10/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "119/2016/NĐ-CP",
+    "Trích yếu": "về một số chính sách quản lý, bảo vệ và phát triển bền vững rừng ven biển ứng phó với biến đổi khí hậu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-20722.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2016-09-07",
+  "files": [
+    {
+      "name": "119_2016_NĐ-CP(15244).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslAeWY3cD36TN4t9cVmprrxuJS7E8kAlXoziEYOHIKRwgG-P_gzbGotbUNpnHxBK&file_name=119_2016_N%c4%90-CP(15244).pdf",
+      "path": "raw/congbao/20724/119_2016_NĐ-CP-15244-.pdf",
+      "sha256": "b69ce09c290ff71a5d284ef1aab3eef8d9b9839e3d649831df3654c9205c34cb",
+      "bytes": 327705,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30583",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2020-nd-cp-30583.htm",
+  "fetched_at": "2026-12-13T13:29:54.396990116Z",
+  "page_sha256": "9186d6e47740146b54519b5d09c1d36cb10b2d2a0b0a26be8a68f2f2814415c7",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/01/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "13/2020/NĐ-CP",
+    "Trích yếu": "hướng dẫn chi tiết Luật Chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-30581.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2020-02-02",
+  "files": [
+    {
+      "name": "2020_167 + 168_13-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mH5EyB0TJ2uAeVzBtdCmHV2XZnVTFEG_M5gpeKUav6pnFBMF1XOlr0mI3LVI6JcmXdzDqMwo1LXf79kWryApQ~~&file_name=2020_167+%2b+168_13-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_167 + 168_13-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mH5EyB0TJ2uAeVzBtdCmO9LhYXR4iwsE6pMGoz0OkOcVEUkYaMrZNOnthp-Rh32Njj2bDfEOQ0ecWPMuFFfbA~~&file_name=2020_167+%2b+168_13-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30583/2020_167---168_13-2020-NĐ-CP.doc",
+      "sha256": "dce63c87f4eed347b92716d4c20d1bc86170f33d1356d14180c34087a2099fe9",
+      "bytes": 1409024,
+      "content_type": "application/msword"
+    }
+  ]
+}

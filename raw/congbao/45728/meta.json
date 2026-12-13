@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45728",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-213-2025-nd-cp-45728.htm",
+  "fetched_at": "2026-12-13T12:34:42.033139066Z",
+  "page_sha256": "9e85e2ff2a5604686895dbbfa5fc14a756a7fe40fc6d811ef127575b663cc07e",
+  "attrs": {
+    "Công báo": "1051 +1052",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/07/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "213/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Quản lý, bảo vệ công trình quốc phòng và khu quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-45727.htm",
+  "cong_bao_title": "Công báo số 1051 +1052 ngày 2025-08-10",
+  "files": [
+    {
+      "name": "2025_1051 +1052_213-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk60u-kxX71GQWHLidfKKlmUNDDvQHIRtfIpnEtlb3__soU7eRAs6EZDlDbFOOUE9_bvTs7QzBbrvmKupaLeIqg~~&file_name=2025_1051+%2b1052_213-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1051 +1052_213-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk60u-kxX71GQWHLidfKKlvmlPRpDPuRQnVIxTDUNNkqJkwHR_PX5xb_j-kyEYHypL0vi3H6knUkspZy0R3rA1g~~&file_name=2025_1051+%2b1052_213-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45728/2025_1051--1052_213-2025-NĐ-CP.doc",
+      "sha256": "9217cded6229aaf94d30a9a3b517d6ae8212d154833392e7e51ead95373e092f",
+      "bytes": 236032,
+      "content_type": "application/msword"
+    }
+  ]
+}

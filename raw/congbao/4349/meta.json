@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4349",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-4349.htm",
+  "fetched_at": "2026-12-13T15:07:03.655887710Z",
+  "page_sha256": "51cddcaf6dd6aa9ee790e8472479224f1015d2d1c7cce995e45e5d53afd51883",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "27/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-4342.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2014-02-08",
+  "files": [
+    {
+      "name": "2014_179 + 180-09_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyO7ImDdYCqu7szc4VGpRbFejjUIK8Ir2aEhccO2H26qonXVtWRx3TrFkKBzWagJJ&file_name=2014_179+%2b+180-09_NQ-CP.pdf",
+      "path": "raw/congbao/4349/2014_179---180-09_NQ-CP.pdf",
+      "sha256": "f753e1f5d3dc164665c1e809ead534ee96675963c510c22c94ef5b61dd26b07a",
+      "bytes": 319061,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

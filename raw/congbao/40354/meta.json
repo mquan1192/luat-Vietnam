@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40354",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2023-nd-cp-40354.htm",
+  "fetched_at": "2026-12-13T12:57:38.888682973Z",
+  "page_sha256": "ae77f50f2ec86f819c6a0eaeaf9c394294952f26c1683050af11d36a4f3bd8e2",
+  "attrs": {
+    "Công báo": "1133 + 1134",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/11/2023",
+    "Ngày hiệu lực": "25/12/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "76/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1133-1134-40353.htm",
+  "cong_bao_title": "Công báo số 1133 + 1134 ngày 2023-11-18",
+  "files": [
+    {
+      "name": "2023_1133 + 1134_76-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHWWbhl_FiDgvpsReTVURxaQo5r3D_HnTA_NeX3gQ9yCFTCxUxDm4jHCpdSPTbiUvmS3QL_rPOmeQagmVKPK4w~~&file_name=2023_1133+%2b+1134_76-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1133 + 1134_76-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHWWbhl_FiDgvpsReTVUR9o9DdIdPrFTkMuoQikzBZ7itY-uDGfIKfHJSLDu8DD4Rj0JN7LihgSv2Ya7A9-5fw~~&file_name=2023_1133+%2b+1134_76-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40354/2023_1133---1134_76-2023-NĐ-CP.doc",
+      "sha256": "ac76b126c22b36d31f4f569829e6616f0fd97b57c3d849602781929dc8f62d3c",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

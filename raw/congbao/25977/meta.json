@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25977",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2018-nd-cp-25977.htm",
+  "fetched_at": "2026-12-13T13:45:17.975610548Z",
+  "page_sha256": "e20c89f17ddbb8262f7cf64d41d7cf462783aae9599edf340abff910bf3acd1e",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/02/2018",
+    "Ngày hiệu lực": "15/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/2018/NĐ-CP",
+    "Trích yếu": "quy định về bảo hiểm cháy, nổ bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-25975.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2018-03-06",
+  "files": [
+    {
+      "name": "2018_423 + 424_23-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuWiS1UVqa3G1761j1Zlx1-sC1DfslvvMXG1xOY9BkERZikhPAIOFfV-5qj9zwgt-8FAy02jTSVnLH1iUakZrRA~~&file_name=2018_423+%2b+424_23-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_423 + 424_23-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuWiS1UVqa3G1761j1Zlx176eiAaRqKEBECI_ulGitECszjPhRmzAkoOOcM64Rrk-TJQJ3Wxo2YeCHMMZZoUxMw~~&file_name=2018_423+%2b+424_23-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25977/2018_423---424_23-2018-NĐ-CP.doc",
+      "sha256": "7c90beb0c289e6a7dcbbd261d3e5d4851bbf423f56586934a75a2a91f8c4f3b9",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

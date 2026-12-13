@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18474",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-ubdt-18474.htm",
+  "fetched_at": "2026-12-13T15:03:01.342285763Z",
+  "page_sha256": "9a8ea63810be67f988ab8daa4756093f2ffc71ffe2d8456770db93aecbbac01f",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2015",
+    "Ngày hiệu lực": "15/01/2016",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "02/2015/TT-UBDT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong hệ thống Cơ quan công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-18473.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2016-01-01",
+  "files": [
+    {
+      "name": "02_2015_TT-UBDT(13113).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-vEvuXa79Bp6YaPs_WcVR7imc0C6z6DC07H2QzqE_urQtz_GhYilrJ3vVEavL1Jv&file_name=02_2015_TT-UBDT(13113).pdf",
+      "path": "raw/congbao/18474/02_2015_TT-UBDT-13113-.pdf",
+      "sha256": "d217bf21c68a65dcb7b8ba411377d2c1fe2801edf3d36825d662542a9c794760",
+      "bytes": 742804,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

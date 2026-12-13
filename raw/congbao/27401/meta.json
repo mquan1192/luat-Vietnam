@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27401",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-133-2018-nd-cp-27401.htm",
+  "fetched_at": "2026-12-13T13:40:05.482583264Z",
+  "page_sha256": "e827cf7c37e8ca5ef1871fbad2b408a7c222d05a50df2cfb8a5b39c87ee1105e",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "133/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 90/2014/NĐ-CP ngày 29 tháng 9 năm 2014 của Chính phủ về “Giải thưởng Hồ Chí Minh”, “Giải thưởng Nhà nước” về văn học, nghệ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-27399.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2018-10-14",
+  "files": [
+    {
+      "name": "2018_973 + 974_133-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBtzo_fwYKuGEoM4y9rcZxqat3MLrk6XAPhJcwzp5G7JKzBWku7Nif8g2o4TUu3lcn_9nW-ZuWMTpO1aQWPdQlA~~&file_name=2018_973+%2b+974_133-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_973 + 974_133-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBtzo_fwYKuGEoM4y9rcZxgRNxz9ZUew5xk5xOKrMS0qI2LgoEqWaQQetTSPRTwUQKIltew3r-Us7k8jUCovO8Q~~&file_name=2018_973+%2b+974_133-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27401/2018_973---974_133-2018-NĐ-CP.doc",
+      "sha256": "85e49c1699010363c1c822038da0b2ca56dfc5575720e1337aa8231316b0c812",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

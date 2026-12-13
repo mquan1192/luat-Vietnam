@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30361",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2019-nd-cp-30361.htm",
+  "fetched_at": "2026-12-13T13:30:44.821778841Z",
+  "page_sha256": "b07f2043d85b050c6f24c3a4799e6d89cd9695b182bfa82f1973a477b38cc940",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "98/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các nghị định thuộc lĩnh vực hạ tầng kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-30360.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_27 + 28_98-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4WWZAWDW3HZYpmkVf9fYhaPE_i3NXTrFoNJANzi5oNiTkQMGNHg6f-ut_rTQpLg82U4VAoIgzjQBhwomDDUsg~~&file_name=2020_27+%2b+28_98-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_27 + 28_98-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4WWZAWDW3HZYpmkVf9fYua8DG0YenQptaWFPZRHgtlLOw28JWDqDvJf55_ehDJ6qBfZLKg_ZzX80HKvdyShkA~~&file_name=2020_27+%2b+28_98-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30361/2020_27---28_98-2019-NĐ-CP.doc",
+      "sha256": "bccf08e8a916769f54921a6aa7beda981d8583a1d3c4af1674e599827a517464",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

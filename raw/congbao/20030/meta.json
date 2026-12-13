@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20030",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2016-tt-btc-20030.htm",
+  "fetched_at": "2026-12-13T14:34:58.069183772Z",
+  "page_sha256": "093350c786bf416eecf57e7645df1c5a8f98ad70da4229b3e7506c84fd087e03",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "83/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện ưu đãi đầu tư theo quy định của Luật đầu tư và Nghị định số 118/2015/NĐ-CP ngày 12/11/2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-20024.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2016-07-13",
+  "files": [
+    {
+      "name": "83_2016_TT-BTC(14498).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ5eqCTmXUqh3JSpDV1cpuQDFmCNG563tckgOdQ-98zeWYzfBad5wa3zpvC9jwK-i&file_name=83_2016_TT-BTC(14498).pdf",
+      "path": "raw/congbao/20030/83_2016_TT-BTC-14498-.pdf",
+      "sha256": "57ae42ead2bb9b3ea5b38e7f3104f77d36ebbbaddb026da55c9d39cb2324700e",
+      "bytes": 375805,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

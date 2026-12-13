@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20092",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2016-nd-cp-20092.htm",
+  "fetched_at": "2026-12-13T14:26:25.099814289Z",
+  "page_sha256": "6ee0b336f1ae03c0a2f3b5ad0349e5879fe839c0159cddce5bd3591b41bc1071",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "70/2016/NĐ-CP",
+    "Trích yếu": "về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "70_2016_NĐ-CP(14587).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfp4LHq_KOdCBSerzLsLK0tGCb6CbXg-f45zNc8yZC6Pe0HHztg-erQYiZZJe4l6m&file_name=70_2016_N%c4%90-CP(14587).pdf",
+      "path": "raw/congbao/20092/70_2016_NĐ-CP-14587-.pdf",
+      "sha256": "6d09f442ec6ae65ddc2895cb59883823a3332b9f5e7bd04e3ebbcc4fa1ac2aba",
+      "bytes": 404136,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

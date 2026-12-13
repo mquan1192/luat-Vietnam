@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31108",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-44-2020-nd-cp-31108.htm",
+  "fetched_at": "2026-12-13T13:28:29.031937746Z",
+  "page_sha256": "0347117f0ef29d78558774688d78fec9e0f832e0696f891de8610d44460112c2",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "44/2020/NĐ-CP",
+    "Trích yếu": "quy định về cưỡng chế thi hành án đối với pháp nhân thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-31106.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2020-04-19",
+  "files": [
+    {
+      "name": "2020_385 + 386_44-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8C6MpnXUbGFK34SFsbg_53F_9dcxd0yEqLGl9vPEwPUkHYZdvbvSBYLyeq2t38CHk_fd18iM7EdvuqFTOKJA7A~~&file_name=2020_385+%2b+386_44-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_385 + 386_44-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8C6MpnXUbGFK34SFsbg_59bd5aoES0imtOoxDl_UX5_5pTW6gytFtHiCH6uXlQ99-dGOrYEBg7OkbSEwwQOyIA~~&file_name=2020_385+%2b+386_44-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31108/2020_385---386_44-2020-NĐ-CP.doc",
+      "sha256": "2f1097a09f1ce6ff15c30c3a386a236da3edd658557224854c76723af012defb",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

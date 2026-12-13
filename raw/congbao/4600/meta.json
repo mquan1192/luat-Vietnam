@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4600",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2013-nd-cp-4600.htm",
+  "fetched_at": "2026-12-13T15:16:44.419044745Z",
+  "page_sha256": "c28c6f16d5648f6d4256ef95a040a556b03bd23768aa4d6d6d50f7aef9ce44ae",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/04/2013",
+    "Ngày hiệu lực": "10/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 138/2007/NĐ-CP ngày 28 tháng 8 năm 2007 về tổ chức và hoạt động của Quỹ đầu tư phát triển địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-4588.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2013-05-03",
+  "files": [
+    {
+      "name": "2013_229 + 230-37_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYE0O1OY125R6mMpPJrKJs0HQInNizuaBrEyB9-FPLyTkvNUVXk-HaXCkolokmzK1&file_name=2013_229+%2b+230-37_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4600/2013_229---230-37_2013_NĐ-CP.pdf",
+      "sha256": "e8b4d46875fc15f62e7d6df9fe02719efa6b111a6c27676086a093152e70e817",
+      "bytes": 282486,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

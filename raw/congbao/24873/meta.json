@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24873",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-112-2017-nd-cp-24873.htm",
+  "fetched_at": "2026-12-13T13:51:26.136752654Z",
+  "page_sha256": "8f42673aede1660a80e44f2eb040dcc93585721c81eb2cf15201ae453bde53f4",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "112/2017/NĐ-CP",
+    "Trích yếu": "quy định về chế độ, chính sách đối với thanh niên xung phong cơ sở ở miền Nam tham gia kháng chiến giai đoạn 1965 - 1975."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-24872.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2017-10-18",
+  "files": [
+    {
+      "name": "2017_781 + 782_112-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDglDk3rjo-dTnI5t7b6tLcgZ_eEodznqG2_nwnX3vIIf4e2EVb8LKRe-1QDQhOtDbnDHUGDDiAOU05c8wMjucQ~~&file_name=2017_781+%2b+782_112-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_781 + 782_112-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDglDk3rjo-dTnI5t7b6tLfZXTbX5MA756kbzqzkGV4RyY5yWsvKLmzIpUaLZZhxCiI-_qyurV4B3BJnmuymxVw~~&file_name=2017_781+%2b+782_112-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24873/2017_781---782_112-2017-NĐ-CP.doc",
+      "sha256": "add2603b82e2d56390ef2a463e4cc185f0b79980ae4f67d0e05fecd34c941a7d",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

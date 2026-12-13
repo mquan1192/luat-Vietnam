@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27246",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2018-nd-cp-27246.htm",
+  "fetched_at": "2026-12-13T13:40:44.691828404Z",
+  "page_sha256": "259ce584ed7d9146804cfc7e4ae80ba27d52736429fa7243eb27b0f25c092c59",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "25/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 55/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về chính sách tín dụng phục vụ phát triển nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_116-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhfEtit-fNllad5slq0pWQUEooR81m_kmushQJOxWyMHICboVYSwVIA94NtWqEtUa4t7g_tYp0cJN7RgpMDqpNw~~&file_name=2018_911+%2b+912_116-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_911 + 912_116-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhfEtit-fNllad5slq0pWQSto1DNNg4oOoVhBqafU1F94Fx886ri1Uf1cTcN9ZIiQS8INErIaAhS3x23OPPOYqQ~~&file_name=2018_911+%2b+912_116-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27246/2018_911---912_116-2018-NĐ-CP.doc",
+      "sha256": "af9a2368a43559c062588d6a6850e12b6590d155eaf5b09a2a0282f4d1d9e085",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

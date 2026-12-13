@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-349-2016-tt-btc-22321.htm",
+  "fetched_at": "2026-12-13T14:58:31.973526293Z",
+  "page_sha256": "1707ad5fedc37cbcaa77c3b6890cf3a1efee6e5221ede42af78a74d0a943700a",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "14/02/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "349/2016/TT-BTC",
+    "Trích yếu": "quy định về thanh toán, quyết toán nguồn vốn đầu tư từ ngân sách nhà nước thực hiện các Chương trình mục tiêu quốc gia giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-22310.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2017-02-28",
+  "files": [
+    {
+      "name": "349_2016_TT-BTC(16834).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZmbMtGFqhOACm68lKJrXNJpSx6KhtcbveOBCEpiagDuFhYHorZrl09WzzRvIBmpg&file_name=349_2016_TT-BTC(16834).pdf",
+      "path": "raw/congbao/22321/349_2016_TT-BTC-16834-.pdf",
+      "sha256": "1791fb3ffa3e5def1424e9e4848981b5ae768d38898d9c2c7851b3dbcfaec02b",
+      "bytes": 540276,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

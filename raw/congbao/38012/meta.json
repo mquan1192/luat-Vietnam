@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38012",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2022-nd-cp-38012.htm",
+  "fetched_at": "2026-12-13T13:08:23.722226071Z",
+  "page_sha256": "69c045217a578b559da6287f5f8c42214b62209dea9c7fdea52b93e1aac39a24",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/10/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "72/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 60/2014/NĐ-CP ngày 19 tháng 6 năm 2014 của Chính phủ quy định về hoạt động in và Nghị định số 25/2018/NĐ-CP ngày 28 tháng 02 năm 2018 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 60/2014/NĐ-CP ngày 19 tháng 6 năm 2014 của Chính phủ quy định về hoạt động in."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-38011.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2022-10-16",
+  "files": [
+    {
+      "name": "2022_775 + 776_72-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1CBqPdUkhBxxZR8oj2N3gRdnO3DtzyJUwyPSBobwtEGxBslZePK1YmQuwPKN_r2uGDsf9ymNQQt1sVJd4tPkhQ~~&file_name=2022_775+%2b+776_72-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_775 + 776_72-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1CBqPdUkhBxxZR8oj2N3gfFvGVrdqMVb4HN29l6I9sYMNhbfRjLW9MVCDKiaZuBFkS5XGXiatUV8RkaltlcnRg~~&file_name=2022_775+%2b+776_72-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38012/2022_775---776_72-2022-NĐ-CP.doc",
+      "sha256": "b27facd49bda800fe4ec60815a92c6d277ba1967758e3dcb07a33344bac45049",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

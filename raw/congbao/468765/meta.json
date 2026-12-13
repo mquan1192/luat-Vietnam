@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468765",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2026-nd-cp-468765.htm",
+  "fetched_at": "2026-12-13T12:24:53.202560282Z",
+  "page_sha256": "12f7e89be174b12e8497a97d46665222abc9c46ac5f86850d7e408bacc802a75",
+  "attrs": {
+    "Công báo": "61",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/01/2026",
+    "Ngày hiệu lực": "15/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "18/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số nghị định để cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Tư pháp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-46959.htm",
+  "cong_bao_title": "Công báo số 61 ngày 2026-01-28",
+  "files": [
+    {
+      "name": "2026_61_18/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKNUzNGK5RdkuICu0nAjODqATpwnbeGkF_af0Bf7aEZ6YiwnQls9yej9up-G_4J_8&file_name=2026_61_18%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468765/2026_61_18-2026-NĐ-CP.docx",
+      "sha256": "5bb2873f55619438cd0fb0d0e455c941b39c00e584354c2f4bc1ae636af4ed44",
+      "bytes": 95900,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_61_18/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwUE-jfxgxIWNxz5uAtufmf_cskhLL7l9VsKOMFmdqnkgNghV4J8EThT6rrjsWY5so&file_name=2026_61_18%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

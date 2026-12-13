@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17800",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2015-tt-btc-17800.htm",
+  "fetched_at": "2026-12-13T15:00:18.172979051Z",
+  "page_sha256": "8fd52b5f4da48b55ded33efcdb8a80f946f6a68b558604dc2c96361e0b0d5133",
+  "attrs": {
+    "Công báo": "1063+1064",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2015",
+    "Ngày hiệu lực": "20/11/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "152/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế tài nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10631064-17794.htm",
+  "cong_bao_title": "Công báo số 1063+1064 ngày 2015-10-26",
+  "files": [
+    {
+      "name": "2015_1063+1064-152_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR97tBbW2ykCwFjvT_ml4fnbyGXajTB8-ml4GCVZFzkffQmPpatnpXzZ93cSrvnd3taU_5dEotETxXaF135Rxb9w~~&file_name=2015_1063%2b1064-152_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17800/2015_1063-1064-152_2015_TT-BTC.pdf",
+      "sha256": "7ab906f0464fc81e62637f369f913872ba8f9b73d9be73bae994c9187af6cf9a",
+      "bytes": 387416,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-nq-cp-13.htm",
+  "fetched_at": "2026-12-13T15:22:02.688613026Z",
+  "page_sha256": "7ee6d36df4d2e8c8fcb43e3174fc8fc7ea91001bb96c69b2998b69549d27d746",
+  "attrs": {
+    "Công báo": "731+ 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/12/2010",
+    "Ngày hiệu lực": "10/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-6272.htm",
+  "cong_bao_title": "Công báo số 731+ 732 ngày 2010-12-24",
+  "files": [
+    {
+      "name": "2010_731+ 732-50_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_LqhJRPo4ND4A3f6tIzJzcuWbSQ25NFC9A2QbQu_WcGZILevGOLvA2H6K8eUzaOt&file_name=2010_731%2b+732-50_NQ-CP.pdf",
+      "path": "raw/congbao/13/2010_731--732-50_NQ-CP.pdf",
+      "sha256": "2731a6e6112ace60a56de0082574efca22a7923ed5589c2c641390696c91f5c2",
+      "bytes": 351803,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

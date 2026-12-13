@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470799",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-384-2026-nd-cp-470799.htm",
+  "fetched_at": "2026-12-13T12:07:54.664988111Z",
+  "page_sha256": "cdded6c395512b175553ee46eec66007bfb34bccb5ab188ea5ef1392e2cf525a",
+  "attrs": {
+    "Công báo": "559",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "384/2026/NĐ-CP",
+    "Trích yếu": "Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-47562.htm",
+  "cong_bao_title": "Công báo số 559 ngày 2026-10-22",
+  "files": [
+    {
+      "name": "2026_559_384/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzK7UcxLEJQ5l44D423ksd1yTKrlXqsslPdjheYgM9dE7PDueCjPwuazNii9nsONFGZw~~&file_name=2026_559_384%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470799/2026_559_384-2026-NĐ-CP.docx",
+      "sha256": "4e8b0d280386fc66ce6bf07e40ff9f2f79aa8b72003f467c89f1fd9a119ab22b",
+      "bytes": 61198,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_559_384/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzK8mpZojDm6NcFopqJax00dhBdi9Y5dSQCIUN_SzrIykPCNVnhmsa-JjYvBfMrfxWnQ~~&file_name=2026_559_384%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

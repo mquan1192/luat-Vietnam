@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27485",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2018-nd-cp-27485.htm",
+  "fetched_at": "2026-12-13T13:27:37.348979862Z",
+  "page_sha256": "3393e837b4d72e1f5f55aee9b59dcc2ecd00bbdbe32654dc78e99a5658de3a35",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "143/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết Luật bảo hiểm xã hội và Luật an toàn, vệ sinh lao động về bảo hiểm xã hội bắt buộc đối với người lao động là công dân nước ngoài làm việc tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-27484.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2018-10-29",
+  "files": [
+    {
+      "name": "2018_1009 + 1010_143-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWL2PnqXAMv7HnkK_-TQdsxgIy1sPK6259Pvd6ejVNEfzaAIhh1e8UzJeGKVVMwP2cVNNhkF9VYkCaWoA1NwVmQ~~&file_name=2018_1009+%2b+1010_143-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1009 + 1010_143-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWL2PnqXAMv7HnkK_-TQds3nCYvqKJAQyfZypReQSy8SpR_7kDa5SVHTRrr9D_BetAJBAJxFhNn-mdXJaCGVZwA~~&file_name=2018_1009+%2b+1010_143-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27485/2018_1009---1010_143-2018-NĐ-CP.doc",
+      "sha256": "be5eebbbc6ebc29ebf1c8f5bd148bcea97e8c746e5e7790014c18c30c17f614e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

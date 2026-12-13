@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17978",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-153-2015-tt-btc-17978.htm",
+  "fetched_at": "2026-12-13T14:55:41.354115312Z",
+  "page_sha256": "af643240cd5416e8c4b39bb394d20d5800317351f03d43f51d886b78d59c68e2",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "153/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ tại 02 trạm thu phí trên Quốc lộ 5."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-17972.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2015-11-20",
+  "files": [
+    {
+      "name": "153_2015_TT-BTC(12612).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaHvCyJp8mXObnEEMm8-lYV2lzkG2-8roxCfzwA5-v4flidx80wtOUSYguWwpmdlM&file_name=153_2015_TT-BTC(12612).pdf",
+      "path": "raw/congbao/17978/153_2015_TT-BTC-12612-.pdf",
+      "sha256": "a000a0866104024a3bf6d3035936b222a912f93e7f36030892ca828822b62353",
+      "bytes": 319874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

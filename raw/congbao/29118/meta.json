@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29118",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2019-nd-cp-29118.htm",
+  "fetched_at": "2026-12-13T13:34:12.524945432Z",
+  "page_sha256": "90d982c48d03621836206d140a8866de4c4b5f26abdbd344a189c6d949e437ae",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/06/2019",
+    "Ngày hiệu lực": "17/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "53/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết việc lập, thẩm định, phê duyệt và điều chỉnh quy hoạch thủy lợi; đê điều; phòng, chống lũ của tuyến sông có đê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-29117.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2019-06-27",
+  "files": [
+    {
+      "name": "2019_511 + 512_53-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGCL2X6L_Pj4-RUNiv6yUEIAjnD8mRaEn5JR1q9HH3GIj4CuvO77e-2fM1AFPGRbz3SKJnkQRxq8Li3VcV6zWzA~~&file_name=2019_511+%2b+512_53-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_511 + 512_53-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGCL2X6L_Pj4-RUNiv6yUEFwsUKqibSm6eMWk8tXOmd2b61rPYX0mgklgcVYP9pOXXz6Zfmu9Ehr_lommgbTW1w~~&file_name=2019_511+%2b+512_53-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29118/2019_511---512_53-2019-NĐ-CP.doc",
+      "sha256": "a6a9689c6cb136d8e49f910576964105e58f9ce753eeb347ef6a8b00328d18dc",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

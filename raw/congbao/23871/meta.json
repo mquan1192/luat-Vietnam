@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23871",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2017-nd-cp-23871.htm",
+  "fetched_at": "2026-12-13T13:55:45.786639817Z",
+  "page_sha256": "696da1cccae983b0602d551646e5964e35b477958b7e755049df0b426b3e119c",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "05/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/2017/NĐ-CP",
+    "Trích yếu": "quy định một số cơ chế, chính sách tài chính ngân sách đặc thù đối với Thủ đô Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-23870.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2017-06-03",
+  "files": [
+    {
+      "name": "2017_415 + 416_63-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXLs6B_gIO237GikAvM7HwH4phxBxXwNgKl0rxRRUOl8UG4u7UaHd1jlDQsiCBM2UlVQIuW0FBYJDmATdRhTm2w~~&file_name=2017_415+%2b+416_63-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_415 + 416_63-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxflIyxy_9IgrkMTOrP-0QOx2W4i72AzxA5W-e6CkOsOkN8jlE8eR6a4Hy7-Jc619SZh7HVGZ0_4m6GrqjZQcA~~&file_name=2017_415+%2b+416_63-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23871/2017_415---416_63-2017-NĐ-CP.doc",
+      "sha256": "7a6272ca36facd5921906961ed5af4623ed32ccc7d9482afdab82e4385d953a7",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

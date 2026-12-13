@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40132",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2023-nd-cp-40132.htm",
+  "fetched_at": "2026-12-13T12:57:49.850179762Z",
+  "page_sha256": "c22a05f7477a50e1ab962fca77224d3b58c18891a6c999566220c93c61c19809",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2023",
+    "Ngày hiệu lực": "20/09/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "71/2023/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 112/2020/NĐ-CP ngày 18 tháng 9 năm 2020 về xử lý kỷ luật cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-40130.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2023-10-02",
+  "files": [
+    {
+      "name": "2023_1033 + 1034_71-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf8dZQpWRE6-3UyAY8TQtmfqPlP27VE1Xh2MyzjCfPK2S8Z79acYM8-L3vkOptA-vbavwDnnu3_CdDapa6eJBNg~~&file_name=2023_1033+%2b+1034_71-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1033 + 1034_71-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf8dZQpWRE6-3UyAY8TQtmTQeMoUYDHi1SY7z8GdANfdpJ_HfnF_UTFkPTWeuM6sdCJAb2r0wOlHHgM19X7zm4A~~&file_name=2023_1033+%2b+1034_71-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40132/2023_1033---1034_71-2023-NĐ-CP.doc",
+      "sha256": "aef69559c9ca24d2976206e8ac04515a6068d98482c3d908cd946ee263df9275",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

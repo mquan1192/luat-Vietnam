@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27451",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-139-2018-nd-cp-27451.htm",
+  "fetched_at": "2026-12-13T13:39:45.987193646Z",
+  "page_sha256": "c0240188f9356d77f98a141f724806362f83226afbfe688e3e08df6c3be7f28f",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "139/2018/NĐ-CP",
+    "Trích yếu": "quy định về kinh doanh dịch vụ kiểm định xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_139-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-pD9DBhmvgaJfqQd-xshScIVvWn05Do2wCqOgXGUmwKNuqqMvpdJkGSSgstpdXwCJctN7bLyNGXLvl7h_seC-Q~~&file_name=2018_1005+%2b+1006_139-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_139-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-pD9DBhmvgaJfqQd-xshSdqf42UvJtqm_3DHJCR3MeGDSFgnpgu_sD9_v0AKm835nQaww2nlFKOWgueYYp75bw~~&file_name=2018_1005+%2b+1006_139-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27451/2018_1005---1006_139-2018-NĐ-CP.doc",
+      "sha256": "4d73c4e4132925fa1c10346be319aa5c9ca8ed699c54b6ea55308b9084dbe536",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -2,28 +2,54 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 1.275 văn bản: **0 lỗi**, 52 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 5.175 văn bản: **0 lỗi**, 130 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
-| Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 0 |
+| Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 19 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 4 |
+| Số điều nhảy cóc | Cảnh báo | 41 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 13 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 13 |
-| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 16 |
-| Chưa có toàn văn | Cảnh báo | 0 |
+| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 50 |
+| Chưa có toàn văn | Cảnh báo | 12 |
+
+## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
+
+- [236/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/236-2025-nd-cp.md) (congbao-46114): THIẾU PHẦN: nguồn chia văn bản thành 3 file, mới có 2 file trên máy; nội dung dưới đây chưa đủ (chạy `luat bo-sung-pdf`). Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. (đã chấp nhận: Phần Công báo số 1325 + 1326 trả HTTP 500 ở cả bản .doc và .pdf khi tải ngày 13/12/2026; thử lại bằng `luat bo-sung-pdf`, có file thì xóa dòng này.)
 
 ## Số điều nhảy cóc
 
 - [16/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-vpqh-2013.md) (congbao-1032): thiếu Điều 62–63, thiếu Điều 80
+- [51/2015/TT-BTC](../kb/luat/van-ban/thong-tu/51-2015-tt-btc.md) (congbao-11193): thiếu Điều 15
+- [18/2014/TT-BCT](../kb/luat/van-ban/thong-tu/18-2014-tt-bct.md) (congbao-11383): thiếu Điều 4, thiếu Điều 6, thiếu Điều 8, thiếu Điều 11, thiếu Điều 14, thiếu Điều 16
+- [98/2011/NĐ-CP](../kb/luat/van-ban/nghi-dinh/98-2011-nd-cp.md) (congbao-1573): thiếu Điều 2, thiếu Điều 6
+- [147/2013/NĐ-CP](../kb/luat/van-ban/nghi-dinh/147-2013-nd-cp.md) (congbao-1704): thiếu Điều 28
+- [83/2015/NĐ-CP](../kb/luat/van-ban/nghi-dinh/83-2015-nd-cp.md) (congbao-17613): thiếu Điều 17
+- [14/2016/TT-BTC](../kb/luat/van-ban/thong-tu/14-2016-tt-btc.md) (congbao-19113): thiếu Điều 5
 - [102/2016/QH13](../kb/luat/van-ban/luat/102-2016-qh13.md) (congbao-19611): thiếu Điều 5, thiếu Điều 102
 - [103/2016/QH13](../kb/luat/van-ban/luat/103-2016-qh13.md) (congbao-19612): thiếu Điều 13
+- [10/VBHN-BTC](../kb/luat/van-ban/van-ban-hop-nhat/10-vbhn-btc-2016.md) (congbao-20400): thiếu Điều 23
+- [97/2016/TT-BTC](../kb/luat/van-ban/thong-tu/97-2016-tt-btc.md) (congbao-20555): thiếu Điều 3–4
+- [169/2016/TT-BTC](../kb/luat/van-ban/thong-tu/169-2016-tt-btc.md) (congbao-21527): thiếu Điều 2
+- [307/2016/TT-BTC](../kb/luat/van-ban/thong-tu/307-2016-tt-btc.md) (congbao-21671): thiếu Điều 4
+- [65/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/65-2020-nd-cp.md) (congbao-31485): thiếu Điều 20
+- [125/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/125-2020-nd-cp.md) (congbao-32305): thiếu Điều 29
+- [126/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/126-2020-nd-cp.md) (congbao-32310): thiếu Điều 21
+- [148/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/148-2020-nd-cp.md) (congbao-32748): thiếu Điều 2
+- [03/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/03-2022-nd-cp.md) (congbao-36535): thiếu Điều 38
+- [04/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/04-2022-nd-cp.md) (congbao-36540): thiếu Điều 3–4
+- [07/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/07-2022-nd-cp.md) (congbao-36624): thiếu Điều 4
 - [27/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/27-vbhn-vpqh-2023.md) (congbao-40485): thiếu Điều 76
 - [30/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-vpqh-2024.md) (congbao-42972): thiếu Điều 3
+- [213/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/213-2025-nd-cp.md) (congbao-45728): thiếu Điều 15
+- [41/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/41-2026-nd-cp.md) (congbao-468858): thiếu Điều 6
+- [43/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/43-2026-nd-cp.md) (congbao-468876): thiếu Điều 30
 - [111/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/111-vbhn-vpqh-2026.md) (congbao-469594): thiếu Điều 5
+- [208/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/208-2026-nd-cp.md) (congbao-469770): thiếu Điều 12–13, thiếu Điều 44
 - [56/2010/QH12](../kb/luat/van-ban/luat/56-2010-qh12.md) (congbao-53): thiếu Điều 53
+- [66/2013/QĐ-TTg](../kb/luat/van-ban/quyet-dinh/66-2013-qd-ttg.md) (congbao-9531): thiếu Điều 5
 - [.](../kb/luat/van-ban/hien-phap/-2013.md) (vanban-171264): thiếu Điều 3–4
 - [45/2019/QH14](../kb/luat/van-ban/luat/45-2019-qh14.md) (vanban-198540): thiếu Điều 49
 - [54/2019/QH14](../kb/luat/van-ban/luat/54-2019-qh14.md) (vanban-198541): thiếu Điều 3–4, thiếu Điều 25, thiếu Điều 36, thiếu Điều 89, thiếu Điều 101, thiếu Điều 114
@@ -40,6 +66,15 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 ## Không bắt đầu từ Điều 1
 
 - [03/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2016.md) (congbao-19602): điều đầu tiên là Điều 4
+- [03/VBHN-BCT](../kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-bct-2016.md) (congbao-19969): điều đầu tiên là Điều 5
+- [03/VBHN-BCA](../kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-bca-2016.md) (congbao-20599): điều đầu tiên là Điều 5
+- [16/VBHN-BTC](../kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-btc-2016.md) (congbao-21253): điều đầu tiên là Điều 3
+- [26/2019/NĐ-CP](../kb/luat/van-ban/nghi-dinh/26-2019-nd-cp.md) (congbao-28727): điều đầu tiên là Điều 6
+- [02/2024/NĐ-CP](../kb/luat/van-ban/nghi-dinh/02-2024-nd-cp.md) (congbao-41039): điều đầu tiên là Điều 4
+- [132/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/132-2025-nd-cp.md) (congbao-45068): điều đầu tiên là Điều 3
+- [186/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/186-2025-nd-cp.md) (congbao-45548): điều đầu tiên là Điều 18
+- [325/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/325-2025-nd-cp.md) (congbao-46867): điều đầu tiên là Điều 2
+- [1605/TTg-KGVX](../kb/luat/van-ban/khac/1605-ttg-kgvx-2013.md) (congbao-8680): điều đầu tiên là Điều 4
 - [53/2019/QH14](../kb/luat/van-ban/luat/53-2019-qh14.md) (vanban-198549): điều đầu tiên là Điều 3
 - [48/2019/QH14](../kb/luat/van-ban/luat/48-2019-qh14.md) (vanban-198550): điều đầu tiên là Điều 2
 - [67/2020/QH14](../kb/luat/van-ban/luat/67-2020-qh14.md) (vanban-202608): điều đầu tiên là Điều 2
@@ -62,8 +97,25 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
 ## File nguồn chỉ có trang bìa / lệnh công bố
 
+- [12/CT-TTg](../kb/luat/van-ban/chi-thi/12-ct-ttg-2014.md) (congbao-10595): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [79/CP-KGVX](../kb/luat/van-ban/dinh-chinh/79-cp-kgvx-2011.md) (congbao-11146): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [230/CP-KGVX](../kb/luat/van-ban/cong-van/230-cp-kgvx-2015.md) (congbao-11849): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [20/CT-TTg](../kb/luat/van-ban/chi-thi/20-ct-ttg-2014.md) (congbao-12243): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [27/CT-TTg](../kb/luat/van-ban/chi-thi/27-ct-ttg-2014.md) (congbao-12578): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [32/CT-TTg](../kb/luat/van-ban/chi-thi/32-ct-ttg-2014.md) (congbao-14565): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [08/NQ-CP](../kb/luat/van-ban/nghi-quyet/08-nq-cp-2012.md) (congbao-15398): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [20/CT-TTg](../kb/luat/van-ban/chi-thi/20-ct-ttg-2015.md) (congbao-15647): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [24/CT-TTg](../kb/luat/van-ban/chi-thi/24-ct-ttg-2015.md) (congbao-16721): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [30/CT-TTg](../kb/luat/van-ban/chi-thi/30-ct-ttg-2015.md) (congbao-18163): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [10/NQ-CP](../kb/luat/van-ban/nghi-quyet/10-nq-cp-2016.md) (congbao-19048): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [86/CP-NC](../kb/luat/van-ban/cong-van/86-cp-nc-2016.md) (congbao-19355): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [11/CT-TTg](../kb/luat/van-ban/chi-thi/11-ct-ttg-2016.md) (congbao-19406): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [16/CT-TTg](../kb/luat/van-ban/chi-thi/16-ct-ttg-2016.md) (congbao-19660): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [64/2016/TT-BQP](../kb/luat/van-ban/thong-tu/64-2016-tt-bqp.md) (congbao-19720): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [10/2016/L-CTN](../kb/luat/van-ban/lenh/10-2016-l-ctn.md) (congbao-19933): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [144/2016/QH13](../kb/luat/van-ban/nghi-quyet/144-2016-qh13.md) (congbao-19934): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [54/NQ-CP](../kb/luat/van-ban/nghi-quyet/54-nq-cp-2016.md) (congbao-19998): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [28/2016/QH14](../kb/luat/van-ban/nghi-quyet/28-2016-qh14.md) (congbao-21522): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [24/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/24-vbhn-vpqh-2018.md) (congbao-28156): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [26/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/26-vbhn-vpqh-2018.md) (congbao-28157): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [30/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-vpqh-2018.md) (congbao-28160): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
@@ -77,4 +129,36 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [45/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/45-vbhn-vpqh-2018.md) (congbao-28203): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [47/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/47-vbhn-vpqh-2018.md) (congbao-28204): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [53/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/53-vbhn-vpqh-2018.md) (congbao-28209): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [09/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/09-2021-nd-cp.md) (congbao-33226): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [98/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/98-2021-nd-cp.md) (congbao-34803): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [122/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/122-2021-nd-cp.md) (congbao-36412): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [142/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/142-2021-nd-cp.md) (congbao-36488): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [135/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/135-2021-nd-cp.md) (congbao-36493): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [143/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/143-2021-nd-cp.md) (congbao-36494): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [19/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/19-2022-nd-cp.md) (congbao-36837): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [37/CT-TTg](../kb/luat/van-ban/chi-thi/37-ct-ttg-2014.md) (congbao-3701): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [1346/BCA-C61](../kb/luat/van-ban/dinh-chinh/1346-bca-c61-2013.md) (congbao-4072): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [739/BCT-CNN](../kb/luat/van-ban/cong-van/739-bct-cnn-2014.md) (congbao-4353): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [327/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/327-2025-nd-cp.md) (congbao-46868): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [54/2013/NĐ-CP](../kb/luat/van-ban/nghi-dinh/54-2013-nd-cp.md) (congbao-5464): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [15/CT-TTg](../kb/luat/van-ban/chi-thi/15-ct-ttg-2013.md) (congbao-6504): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [269/CĐ-TTg](../kb/luat/van-ban/cong-dien/269-cd-ttg-2015.md) (congbao-6897): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [16/CT-TTg](../kb/luat/van-ban/chi-thi/16-ct-ttg-2013.md) (congbao-7179): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [06/CT-TTg](../kb/luat/van-ban/chi-thi/06-ct-ttg-2014.md) (congbao-8062): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [51/2012/NĐ-CP](../kb/luat/van-ban/nghi-dinh/51-2012-nd-cp.md) (congbao-8174): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [09/CT-TTg](../kb/luat/van-ban/chi-thi/09-ct-ttg-2014.md) (congbao-9547): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+
+## Chưa có toàn văn
+
+- [85/2014/NĐ-CP](../kb/luat/van-ban/nghi-dinh/85-2014-nd-cp.md) (congbao-13095): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [105/2016/TTLT-BQP-BCA-BLĐTBXH](../kb/luat/van-ban/thong-tu-lien-tich/105-2016-ttlt-bqp-bca-bldtbxh.md) (congbao-21358): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [39/2019/NĐ-CP](../kb/luat/van-ban/nghi-dinh/39-2019-nd-cp.md) (congbao-28964): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [64/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/64-2020-nd-cp.md) (congbao-31495): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [148/2021/NĐ-CP](../kb/luat/van-ban/nghi-dinh/148-2021-nd-cp.md) (congbao-36528): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [204/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/204-2025-nd-cp.md) (congbao-45614): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [228/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/228-2025-nd-cp.md) (congbao-45973): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [243/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/243-2025-nd-cp.md) (congbao-46228): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [286/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/286-2025-nd-cp.md) (congbao-46545): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [63/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/63-2026-nd-cp.md) (congbao-469037): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [262/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/262-2026-nd-cp.md) (congbao-469923): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [85/2011/TT-BNNPTNT](../kb/luat/van-ban/thong-tu/85-2011-tt-bnnptnt.md) (congbao-6820): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).

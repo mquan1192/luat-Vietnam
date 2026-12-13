@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28954",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-38-2019-nd-cp-28954.htm",
+  "fetched_at": "2026-12-13T13:35:35.850669125Z",
+  "page_sha256": "93f9f87eff4879a8167085ce9b03c8ed711870d406f2d9e1052733bb5c3364be",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2019/NĐ-CP",
+    "Trích yếu": "quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực lượng vũ trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-28953.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2019-05-20",
+  "files": [
+    {
+      "name": "2019_445 + 446_38-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDND57Eh_kHhQrihnsKG3_dPq_ZXnq-ol5axPCRUV-cyLCFSfFnHotLTT5pvGjYDiaEUw5uQ2sQoeLwhuLb1SjQ~~&file_name=2019_445+%2b+446_38-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_445 + 446_38-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDND57Eh_kHhQrihnsKG3_XBKmip-2AdAnLknEr-R4iTjG8jM7Sy9nHiIS73jImLXkeWYhzLl13T7YUrlfPXkbQ~~&file_name=2019_445+%2b+446_38-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28954/2019_445---446_38-2019-NĐ-CP.doc",
+      "sha256": "c1ddf87b2696ae8723b1352b9f3cf76250495a44e9bacbaf30e519bb26e868ea",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

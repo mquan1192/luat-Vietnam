@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34939",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2021-nd-cp-34939.htm",
+  "fetched_at": "2026-12-13T13:15:24.698336106Z",
+  "page_sha256": "9af4767696e215b32a3d4720e28791f04cf712cc2eebaecd71901aa26c271754",
+  "attrs": {
+    "Công báo": "1045 + 1046",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "109/2021/NĐ-CP",
+    "Trích yếu": "quy định cơ sở y tế đủ điều kiện xác định tình trạng nghiện ma túy và hồ sơ, trình tự, thủ tục xác định tình trạng nghiện ma túy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1045-1046-34937.htm",
+  "cong_bao_title": "Công báo số 1045 + 1046 ngày 2021-12-20",
+  "files": [
+    {
+      "name": "2021_1045 + 1046_109-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANUm9ZOCSpK_mUkJKN017KXSxxDI70Pmm-dalC0_F_shiRP2WgqSL3PDCE9BGNOOOjAhSP_-Qmf6TCT4a3w2Rw~~&file_name=2021_1045+%2b+1046_109-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1045 + 1046_109-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANUm9ZOCSpK_mUkJKN017CTlSHoy9m2AJif5aXFykGD0phuN6hzSxn-LaWrhWfv4MIt6xUUCvv9QZmXKiBQvYA~~&file_name=2021_1045+%2b+1046_109-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34939/2021_1045---1046_109-2021-NĐ-CP.doc",
+      "sha256": "533a9ef2228e73ab82d445c9463b0d3b1e2bdc9ad157492708b18e5413c8d2b3",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

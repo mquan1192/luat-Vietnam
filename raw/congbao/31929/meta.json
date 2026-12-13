@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31929",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2020-nd-cp-31929.htm",
+  "fetched_at": "2026-12-13T13:25:15.928413861Z",
+  "page_sha256": "3d12ccc03fbb662553226c6d4862ad0b54a223f884ec9f93aa7abbaf2680de34",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/08/2020",
+    "Ngày hiệu lực": "05/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "93/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Thư viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-31928.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2020-08-29",
+  "files": [
+    {
+      "name": "2020_841 + 842_93-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv4y9fNzM_T3tx3EiUgGGIL3-OHS_gA1AUVfJvxU6Acize2TLTCqd6tF8riCvd2I7ZgB91-TGHrJyjKH6_W23pw~~&file_name=2020_841+%2b+842_93-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_841 + 842_93-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv4y9fNzM_T3tx3EiUgGGIAalbHT4hoiFmeqlV9CmJov4n1WEYsS0u_mLzizE60_k_7-x79HiurNgNst3t_fdLg~~&file_name=2020_841+%2b+842_93-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31929/2020_841---842_93-2020-NĐ-CP.doc",
+      "sha256": "e70f1fab317cc94a9b9fb54cf3f94a4a0218700560c2917b23d17c251d243556",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469841",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-221-2026-nd-cp-469841.htm",
+  "fetched_at": "2026-12-13T12:15:10.087375436Z",
+  "page_sha256": "b8f795b6ca315b8dde5773d26f1ca294e4353c21bb92bf71b87cb1897d49dc8f",
+  "attrs": {
+    "Công báo": "369",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "221/2026/NĐ-CP",
+    "Trích yếu": "Về Nhà chức trách hàng không Việt Nam và quản lý an toàn hàng không"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-47290.htm",
+  "cong_bao_title": "Công báo số 369 ngày 2026-07-04",
+  "files": [
+    {
+      "name": "2026_369_221/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw36v2DNNqye_uxVRx7ZiKNKoDXzSFiLEigVGdJhb58if33E4MR91FtTwdlTWs4V2_nWcSsg1v3cXyr3YBpC4ZsA~~&file_name=2026_369_221%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469841/2026_369_221-2026-NĐ-CP.docx",
+      "sha256": "23d465ae35be195901722b24042ac23ae94c25a04ba7d693e6a27095ff8a740a",
+      "bytes": 2420965,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_369_221/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw36v2DNNqye_uxVRx7ZiKNCOS2jyRgkC4OQ6uxNdNN9NKPXhCAdfjNP7XiSX74eCwOd79ZJZ3miSJkbOR8qFbEw~~&file_name=2026_369_221%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46572",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-290-2025-nd-cp-46572.htm",
+  "fetched_at": "2026-12-13T12:29:00.787933924Z",
+  "page_sha256": "c707041276240304bbb0a0ceb398335a7bc306010c0984c4f91ed0b9a1e9ed60",
+  "attrs": {
+    "Công báo": "1595 + 1596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/11/2025",
+    "Ngày hiệu lực": "25/12/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "290/2025/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1595-1596-46571.htm",
+  "cong_bao_title": "Công báo số 1595 + 1596 ngày 2025-11-20",
+  "files": [
+    {
+      "name": "2025_1595 + 1596_290-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwb3aI8F6a6RMV9mZ7kpNMRXxtQTc42tFrIApcPfh6BiZrAq5BGW1h0hbpvX3s9Dxa69sYjZ31O6PIuO0V0UCUw~~&file_name=2025_1595+%2b+1596_290-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1595 + 1596_290-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwb3aI8F6a6RMV9mZ7kpNMXoiic17q2Ew43uqIaudB4RWhUFan885l68aAHqSLZ2ijW0mHn4PEEi2j6rTN_72Ew~~&file_name=2025_1595+%2b+1596_290-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46572/2025_1595---1596_290-2025-NĐ-CP.doc",
+      "sha256": "3b5bd3f423da0a47ce015f9dda85e0243750ad19f82e608e8a8f2440a97b7484",
+      "bytes": 796160,
+      "content_type": "application/msword"
+    }
+  ]
+}

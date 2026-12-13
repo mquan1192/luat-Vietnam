@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32923",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-150-2020-nd-cp-32923.htm",
+  "fetched_at": "2026-12-13T13:22:10.635171902Z",
+  "page_sha256": "19035cea1ff5029bdf5bca9fdadfd6b3ec332d5080e73dcde707fa01f294384a",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "150/2020/NĐ-CP",
+    "Trích yếu": "về chuyển đơn vị sự nghiệp công lập thành công ty cổ phần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-32922.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2021-01-19",
+  "files": [
+    {
+      "name": "2021_75 + 76_150-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2YNsLMCSpCZwrob7I5s8tmLXyzMfmB88M2dQLDWMoV0zt5_fvL_dhO3TLBKF1SHcSsg55hdR2W1F02tifSJuQ~~&file_name=2021_75+%2b+76_150-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_75 + 76_150-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2YNsLMCSpCZwrob7I5s8kqXWYJ0Nyt-K-FMAL5blpyZEPdW-F13P4HwfxDckZtXEWdwqBkePfZzp9YNJnyhtQ~~&file_name=2021_75+%2b+76_150-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32923/2021_75---76_150-2020-NĐ-CP.doc",
+      "sha256": "66a20aa94c6c3c3cf4b4272f4fac6d5cacb03269b727e8922f6423d308bb61e4",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

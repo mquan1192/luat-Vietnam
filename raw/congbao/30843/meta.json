@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30843",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2020-nd-cp-30843.htm",
+  "fetched_at": "2026-12-13T13:29:11.402133746Z",
+  "page_sha256": "e75386d3a474370c8f794ffb6139f984be581ffe6d48fa49ec9cd673b5ba9c01",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/03/2020",
+    "Ngày hiệu lực": "03/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi Điều 3 Nghị định số 26/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-30841.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2020-03-12",
+  "files": [
+    {
+      "name": "2020_277 + 278_29-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP_ZQyHLMVyzxwnOtpzgKwZoUPb12eVpi4TC6r1Ua_K6ZRliDulwBDNvBU9o0EANYnfQHPOWnBJp0gyYKw3bNyw~~&file_name=2020_277+%2b+278_29-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_277 + 278_29-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP_ZQyHLMVyzxwnOtpzgKwRJYMggZVEPpOM8SNDKc_ZUJzN0I6BGZq5z8f_oFiqH1dleyqv_bA9FsoLRXozusdA~~&file_name=2020_277+%2b+278_29-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30843/2020_277---278_29-2020-NĐ-CP.doc",
+      "sha256": "86d9cdbb97e16483295ff9616e15e44cbc014a78c795e117348993ad0ea67844",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

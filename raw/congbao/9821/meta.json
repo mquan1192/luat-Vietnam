@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9821",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2014-tt-btc-9821.htm",
+  "fetched_at": "2026-12-13T15:13:25.199584095Z",
+  "page_sha256": "3a896cdde0cb2b0f1e84eb4a6e7fd5bb4e6b1527b30e4c88aaccfbfeec497c25",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2014",
+    "Ngày hiệu lực": "10/06/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "52/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định, lệ phí cấp giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-9812.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2014-05-18",
+  "files": [
+    {
+      "name": "2014_505 + 506-52_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIyh5ii5j2y0hz9KF5uArCn2A1Z9ywZHCuJO7g_XCVY7K9UGgTFItH8OYl4iXNqVZ&file_name=2014_505+%2b+506-52_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9821/2014_505---506-52_2014_TT-BTC.pdf",
+      "sha256": "c99a74af4c4c8bb8cf1423e76a15f5ea3c9c9e0f060d06b46d95e901bc36906f",
+      "bytes": 329402,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

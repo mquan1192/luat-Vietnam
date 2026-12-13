@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10199",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2014-nd-cp-10199.htm",
+  "fetched_at": "2026-12-13T14:47:19.372045516Z",
+  "page_sha256": "3622d0307cefd72de76dab0d44229572d8591d89eabe1e5ea09540d924de5976",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/2014/NĐ-CP",
+    "Trích yếu": "quy định việc sử dụng, trọng dụng cá nhân hoạt động khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10198.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2014-05-27",
+  "files": [
+    {
+      "name": "2014_531 + 532-40_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ0g4T8eadrXu_jiUWaZ7yQXK0ai_w0jOVtg0YRAZcWTGZxgRzKlpyMa4xAzER-d6&file_name=2014_531+%2b+532-40_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10199/2014_531---532-40_2014_NĐ-CP.pdf",
+      "sha256": "fc5e2c30b75c693197c5deb419b5136acfa7f3d5ee4d04df9ccea6aaefd7484c",
+      "bytes": 439400,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

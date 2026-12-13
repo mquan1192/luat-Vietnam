@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27343",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2018-nd-cp-27343.htm",
+  "fetched_at": "2026-12-13T13:40:20.878402402Z",
+  "page_sha256": "fbc9f69f00c78ed3d5f4f3bbb2686e5111a4b83eae23860ed59a36b630babf74",
+  "attrs": {
+    "Công báo": "947 + 948",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2018",
+    "Ngày hiệu lực": "05/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "126/2018/NĐ-CP",
+    "Trích yếu": "quy định về thành lập và hoạt động của cơ sở văn hóa nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/947-948-27342.htm",
+  "cong_bao_title": "Công báo số 947 + 948 ngày 2018-10-02",
+  "files": [
+    {
+      "name": "2018_947 + 948_126-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywQvLs8qDRFMSJR-S3ujXri1BXk7nwFnaRGmN3HEqvoNOFxItyWIFc82IQ8CqZV4Nrs9CNki9yk0vDZH09VDRw~~&file_name=2018_947+%2b+948_126-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_947 + 948_126-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywQvLs8qDRFMSJR-S3ujXi40eLc2habOH23hgFLiD-xCyRT65gLI41mKYruY79cfQvFAvnQBgUfpPGMXjzLTcQ~~&file_name=2018_947+%2b+948_126-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27343/2018_947---948_126-2018-NĐ-CP.doc",
+      "sha256": "dfc56980905b58431ff70f6f933e4e31de1f91d8d28962604500caf04f01d4c6",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

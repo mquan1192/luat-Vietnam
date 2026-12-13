@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7590",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-180-qd-ttg-7590.htm",
+  "fetched_at": "2026-12-13T14:30:10.738216761Z",
+  "page_sha256": "53a83c5e33c2d0b223f43e019dac4cd55efc136155652cb336c748dd6ec28e8a",
+  "attrs": {
+    "Công báo": "93 + 94",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "28/01/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "180/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Bưu chính Viễn thông Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-7587.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2011-02-11",
+  "files": [
+    {
+      "name": "2011_93 + 94-180_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRooADll_sDOQ95sT9X5I5sIyPopryt6uNlL3WNuTRt9ievvd5-l50LcnCcr1V2zek&file_name=2011_93+%2b+94-180_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7590/2011_93---94-180_QĐ-TTg.pdf",
+      "sha256": "8646b77bec41dd7649bb3903bfe4f8fc62827a31eef3aa03faead5ddb5c591ce",
+      "bytes": 1794763,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

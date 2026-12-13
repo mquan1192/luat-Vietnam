@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17267",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-78-2015-nd-cp-17267.htm",
+  "fetched_at": "2026-12-13T14:37:39.688677244Z",
+  "page_sha256": "6f5d095de95eb69725c24a15327909e0d83335bd393a05cf4b8d086b7c07c9c5",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2015/NĐ-CP",
+    "Trích yếu": "về đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-17266.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1009+1010-78_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoo2ju2LnhM9zon9G_RLOnCyAurlDs6w-U6oS7cbt9H7tdfncaKRkNKPzNPZBEZFoApJ8ML6duT7tOPmosrPZ5w~~&file_name=2015_1009%2b1010-78_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17267/2015_1009-1010-78_2015_NĐ-CP.pdf",
+      "sha256": "fc76b13472f35825f8a944d098f1761b59574e018758d29a972742c30e4e975d",
+      "bytes": 715711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

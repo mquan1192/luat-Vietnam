@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39725",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2023-nd-cp-39725.htm",
+  "fetched_at": "2026-12-13T12:58:47.272812454Z",
+  "page_sha256": "c284d6abd178ed2abd2f7438fcbb7a1021b1dda7f6498d7fdd950c69bfd3a1c3",
+  "attrs": {
+    "Công báo": "829 + 830 , 831 + 832",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "45/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-39724.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2023-07-17",
+  "files": [
+    {
+      "name": "2023_829 + 830_45-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk2CsKzAvNGWHodzfxaWrIkzYqpedbXdb8d3GA5Zk9brBc2Fum7HlHtEIS-s0GEUyA5Z9XOfJVKr1YuALGfF_tw~~&file_name=2023_829+%2b+830_45-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_829 + 830_45-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk2CsKzAvNGWHodzfxaWrIpKDacmjwR0kI1VavpSIHFncCV8tk9UpoVKkiEhoVMtr_ep1bNwag7QFswyGKEDEUA~~&file_name=2023_829+%2b+830_45-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39725/2023_829---830_45-2023-NĐ-CP.doc",
+      "sha256": "fad6cdaee5d67b8bb91a39a38f5187541234bba645a1440de8b91b5dec46e4e2",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_831 + 832_45-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk2CsKzAvNGWHodzfxaWrIuxsnJwSlvRzZTyY4qTCrs_CK4lnJtLKqjmvXZMMbyuS3BRhoJUYEnNcirPxiNi3LQ~~&file_name=2023_831+%2b+832_45-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_831 + 832_45-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk2CsKzAvNGWHodzfxaWrImzwR_3K6GBBskV9TT-skItxpl3CT5V8EdZIvv3BG_Ed-EqmR2ZK3MSSuQ0QtDlogQ~~&file_name=2023_831+%2b+832_45-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39725/2023_831---832_45-2023-NĐ-CP.doc",
+      "sha256": "ebfc98a82fc91c8b8ee1f5e6283329c812ec7c67a270e1077ce14a4c1f12a742",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

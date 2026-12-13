@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2432",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2013-nd-cp-2432.htm",
+  "fetched_at": "2026-12-13T15:07:45.727836731Z",
+  "page_sha256": "ff3a4d8b3c196f617d4d992f6bf8075f9c924993f3fc9c24ea12835565bcb410",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "85/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Luật giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-7176.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2013-08-09",
+  "files": [
+    {
+      "name": "2013_467 + 468-85_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWnMr0GU3j3a-kbhER1msgfImWlaHqYNToUGIsUH5DtcSlFkUgPHdtuppXqQgasBr&file_name=2013_467+%2b+468-85_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2432/2013_467---468-85_2013_NĐ-CP.pdf",
+      "sha256": "ceb4f57e2acd2c84926853a92201c4367827aac645f16676e6604c0e608570bd",
+      "bytes": 471067,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

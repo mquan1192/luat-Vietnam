@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14854",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-nq-cp-14854.htm",
+  "fetched_at": "2026-12-13T14:40:04.219848403Z",
+  "page_sha256": "df55797abcfbd2cdbb6434b0b151f5db637007701ef2b9d979b28be302da6081",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/07/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-14842.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2015-07-15",
+  "files": [
+    {
+      "name": "2015_829 + 830-51_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAlSZwLK_SHviw7fyO1c6i8hEsCPR8iMqgBC1bkYENxzUyJ7MrCqQIfyXLxqlFEN&file_name=2015_829+%2b+830-51_NQ-CP.pdf",
+      "path": "raw/congbao/14854/2015_829---830-51_NQ-CP.pdf",
+      "sha256": "0aa598d81f292897b8a79cbd86181269199d96f03ca976859ad0eb355c4089b6",
+      "bytes": 356771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

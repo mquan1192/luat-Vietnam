@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5128",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2015-nd-cp-5128.htm",
+  "fetched_at": "2026-12-13T14:44:57.669145084Z",
+  "page_sha256": "42a6e17e4a5250eeabc25747bfe30f03fc77c9cd35a5388687fd32f3826fb381",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/01/2015",
+    "Ngày hiệu lực": "25/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2015/NĐ-CP",
+    "Trích yếu": "về thực hiện dân chủ trong hoạt động của cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-5123.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2015-01-25",
+  "files": [
+    {
+      "name": "2015_153 + 154-04_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx26l9QHs0tW5Y5Lb4XQU8eegzCOdKjeqohnl2tCaQBZrqPDZ4uCoy8BPmaDsriLm&file_name=2015_153+%2b+154-04_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5128/2015_153---154-04_2015_NĐ-CP.pdf",
+      "sha256": "0a75f6e603916e2a5c804aa21e403aedaa215c1f52cf773b6359d3bb776a3b28",
+      "bytes": 347689,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

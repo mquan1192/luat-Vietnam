@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2015-tt-btc-10004.htm",
+  "fetched_at": "2026-12-13T14:56:20.497631371Z",
+  "page_sha256": "6c1934dd069dad6fc2e48aa2863c6122fff843ede4a84d5e0fd41eae9c2c83d3",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2015",
+    "Ngày hiệu lực": "03/05/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "33/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Hoàng Mai, Quốc lộ 1, tỉnh Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-10002.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2015-04-20",
+  "files": [
+    {
+      "name": "2015_507 + 508-33_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUGorF65yV1jFFpUgMEQmXWdFxJwd3hC56QYJ-JJ9Y53pdsL7RxiXMm7C1oOlqW5b&file_name=2015_507+%2b+508-33_2015_TT-BTC.pdf",
+      "path": "raw/congbao/10004/2015_507---508-33_2015_TT-BTC.pdf",
+      "sha256": "096d16dc6cc02c0961c25cccca07d78fe2d757234307a3f277ab82ac0ec9cb40",
+      "bytes": 297776,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

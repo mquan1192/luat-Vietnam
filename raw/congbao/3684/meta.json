@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3684",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2012-tt-btc-3684.htm",
+  "fetched_at": "2026-12-13T15:35:22.174485686Z",
+  "page_sha256": "0f1dc0d41e6fb28ccfa65b410c26d6664e14582c2eb0ee739023eef6577f5a35",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2012",
+    "Ngày hiệu lực": "20/07/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "93/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí giám định y khoa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-16127.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2012-06-24",
+  "files": [
+    {
+      "name": "2012_401 + 402-93_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY8rXx5E1ETVY9NIuCi79IlbsNkENByMKcp-4WYmEvVJvCoLU3oe6oyq5xYr5INPn&file_name=2012_401+%2b+402-93_2012_TT-BTC.pdf",
+      "path": "raw/congbao/3684/2012_401---402-93_2012_TT-BTC.pdf",
+      "sha256": "d6fe0dd97150242d1108d17439240c95a34fcfdc80fa5d1f59b9160e0ee53462",
+      "bytes": 276937,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

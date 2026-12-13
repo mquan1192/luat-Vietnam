@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21711",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-275-2016-tt-btc-21711.htm",
+  "fetched_at": "2026-12-13T15:08:44.520385513Z",
+  "page_sha256": "350fbe8fb8cb21e5a8a8601755fa0404e3859fe868e1f58143fcd3f94a978503",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "275/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng tài liệu lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "275_2016_TT-BTC(16205).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFYEmOhR0uRWPtLtMfJk_gS64JU4j_oLqdHoQFpj2GWdIgESbnNAa0HY764QtWcqY&file_name=275_2016_TT-BTC(16205).pdf",
+      "path": "raw/congbao/21711/275_2016_TT-BTC-16205-.pdf",
+      "sha256": "79358bb9cb2c13ecc07c7fe6a63e71275e66c0083bbc6d985010a65f7f50d906",
+      "bytes": 2103455,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

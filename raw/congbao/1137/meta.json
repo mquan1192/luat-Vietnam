@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1137",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2010-nd-cp-1137.htm",
+  "fetched_at": "2026-12-13T15:37:59.549432802Z",
+  "page_sha256": "c525d4821df9e64a69ca5c4e09dcc34fe4981a5de8370c13457c37a924211c2c",
+  "attrs": {
+    "Công báo": "436 + 437",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2010",
+    "Ngày hiệu lực": "31/08/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "82/2010/NĐ-CP",
+    "Trích yếu": "quy định việc dạy và học tiếng nói, chữ viết của dân tộc thiểu số trong các cơ sở giáo dục phổ thông và trung tâm giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/436-437-1135.htm",
+  "cong_bao_title": "Công báo số 436 + 437 ngày 2010-07-30",
+  "files": [
+    {
+      "name": "2010_436 + 437-82_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJe5u9nJSiB9X3Noa6cntMecXnp6KcOqZOKDDkIUp9c9EpwjRzdmrmW570N4NviAS&file_name=2010_436+%2b+437-82_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1137/2010_436---437-82_2010_NĐ-CP.pdf",
+      "sha256": "ae5b64f3124c63fd2a5ccf594406be8fabf55cb986f5dcb410eb16a636855ef5",
+      "bytes": 314146,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

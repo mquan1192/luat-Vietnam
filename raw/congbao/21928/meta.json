@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21928",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-219-2016-tt-btc-21928.htm",
+  "fetched_at": "2026-12-13T15:09:53.746200558Z",
+  "page_sha256": "f453741e524e25807420c216eec0c3a608d18a605454f5e18ff8bb789275ea3f",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "219/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực xuất cảnh, nhập cảnh, quá cảnh, cư trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-21927.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2017-01-18",
+  "files": [
+    {
+      "name": "219_2016_TT-BTC(16449).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5yrnR5FAS9BCjZ26Q5OTqHfH4zlAX_I3lyQlNOiLHisCQlhXnh1OzHeuWqheb4BW&file_name=219_2016_TT-BTC(16449).pdf",
+      "path": "raw/congbao/21928/219_2016_TT-BTC-16449-.pdf",
+      "sha256": "fd877bcf3ccb7bbf8c39f623b77ae6dd9f65abf7e9d37d0c36d0614669559597",
+      "bytes": 317364,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

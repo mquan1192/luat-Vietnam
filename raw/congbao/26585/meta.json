@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26585",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2018-nd-cp-26585.htm",
+  "fetched_at": "2026-12-13T13:42:42.376993118Z",
+  "page_sha256": "9fedf9070825fa3049ad1921dfa64a65c87a110b3ec91f674d07746b8e199240",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/05/2018",
+    "Ngày hiệu lực": "10/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "83/2018/NĐ-CP",
+    "Trích yếu": "về khuyến nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-26584.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2018-06-08",
+  "files": [
+    {
+      "name": "2018_685 + 686_83-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3J0oQ9kg3YeDfl5oOaQ-oJKxRaXQOhNy_mzorXC-a6ZhelJITSApeffHrblIA1Ve5kZ-xg_qebD5vRzkchki1A~~&file_name=2018_685+%2b+686_83-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_685 + 686_83-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3J0oQ9kg3YeDfl5oOaQ-oIPmAMVY75EOKEwl0XPNlU9ifyuPOEYkL6uLWaR0ZhA0lgjAd3Z9o3mhASdqqWXX_w~~&file_name=2018_685+%2b+686_83-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26585/2018_685---686_83-2018-NĐ-CP.doc",
+      "sha256": "69f8e523ee71490d00bf743530a8848b94cc1e080303dc956f28505c725b067c",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

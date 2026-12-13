@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4115",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-217-2013-tt-btc-4115.htm",
+  "fetched_at": "2026-12-13T15:37:53.798855446Z",
+  "page_sha256": "da472b68090091df8553b76a06ce5a281f648680fd99f39b01d7c7f4f356beb5",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "217/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-4106.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2014-01-31",
+  "files": [
+    {
+      "name": "2014_161 + 162-217_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR361DzEbv9Ipf_qO0HctyCPMeg_r4z3w6k3F66JLDeaCwl81tMzy73PskBb56JmO8PLJ76u3bKHnyhfMVxJ8ZuQ~~&file_name=2014_161+%2b+162-217_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4115/2014_161---162-217_2013_TT-BTC.pdf",
+      "sha256": "be4796dbef4d307f2c4c26b92e9b98466c3c8da3fc8f219899ef085e8440ed5e",
+      "bytes": 360754,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

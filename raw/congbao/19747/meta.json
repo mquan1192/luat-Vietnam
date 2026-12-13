@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19747",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2016-nd-cp-19747.htm",
+  "fetched_at": "2026-12-13T14:28:06.455899995Z",
+  "page_sha256": "2c80846583da1c14baf4550dbf066104e9137c3e20eac0b2cd450076ccdd73af",
+  "attrs": {
+    "Công báo": "375 + 376 , 377 + 378",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/05/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/2016/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-19746.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2016-06-07",
+  "files": [
+    {
+      "name": "46_2016_NĐ-CP(14251).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZPUZVYfZF9mT_TuBj0LVGo4qsgs4TCEc2aneuGB-NQEl-iepyaoKiOn952O1xNrB&file_name=46_2016_N%c4%90-CP(14251).pdf",
+      "path": "raw/congbao/19747/46_2016_NĐ-CP-14251-.pdf",
+      "sha256": "050cb3ae5e3bf360d355e67aba5d8d01e6ca7d56e88fa1c2e63cf45aff632985",
+      "bytes": 1221628,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "46_2016_NĐ-CP(14253).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZPUZVYfZF9mT_TuBj0LVGrUA8IcKlregIU3pZDD9-gfy95fswrqjVNw4PR1E6wpr&file_name=46_2016_N%c4%90-CP(14253).pdf",
+      "path": "raw/congbao/19747/46_2016_NĐ-CP-14253-.pdf",
+      "sha256": "07af224ee26f178c558321a869afff1590f2210a8bed09401a16837353e56af9",
+      "bytes": 432440,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

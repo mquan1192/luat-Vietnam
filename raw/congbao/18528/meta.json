@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18528",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2015-tt-bqp-18528.htm",
+  "fetched_at": "2026-12-13T14:42:19.208855418Z",
+  "page_sha256": "1bbad90be06ba1d3adb9385a4e78a3ea84dae41dc3071e5f1f3bf1b0035b679a",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "139/2015/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 28/2015/NĐ-CP ngày 12 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Việc làm về bảo hiểm thất nghiệp trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-18526.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2016-01-06",
+  "files": [
+    {
+      "name": "139_2015_TT-BQP(13150).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn23TQIlf282MsCMhLv32oBNihllOEHen5G_dQ24rbKtDArRDK7CTvNoSOU-JQlUI&file_name=139_2015_TT-BQP(13150).pdf",
+      "path": "raw/congbao/18528/139_2015_TT-BQP-13150-.pdf",
+      "sha256": "c4efc561228b7a8324e115406fef26d6c33bc096d42196ce7e0f289c52b5a96b",
+      "bytes": 336824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24300",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2017-nd-cp-24300.htm",
+  "fetched_at": "2026-12-13T13:53:59.034919969Z",
+  "page_sha256": "2ff012535462d9f9d0fb58f9ad0237a9fc501103b625940aeb870b1f008dbd86",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/07/2017",
+    "Ngày hiệu lực": "04/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "83/2017/NĐ-CP",
+    "Trích yếu": "quy định về công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-24299.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2017-07-30",
+  "files": [
+    {
+      "name": "2017_527 + 528_83-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAfsyA59TsZjYUsioIooBDiqMVudL70U2UonL8Da9j_hezzW8o3fVJgjv3rrpNd8ygbF4JtqaAa1-Of9CJBUrzw~~&file_name=2017_527+%2b+528_83-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_527 + 528_83-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAfsyA59TsZjYUsioIooBDn6ncM6gCmz4gwUok-Mz39gtttwDxxZ5tBBQsjPkcrvgJ6yZHpL2Sr029vLnyXLASw~~&file_name=2017_527+%2b+528_83-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24300/2017_527---528_83-2017-NĐ-CP.doc",
+      "sha256": "9b6bfb3537dfeb695ac0faac9fed4d5d619a88f9711d2f1e39171a1554d04f86",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

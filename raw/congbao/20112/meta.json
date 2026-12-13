@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2016-tt-bnnptnt-20112.htm",
+  "fetched_at": "2026-12-13T15:33:10.720975817Z",
+  "page_sha256": "7a05b1ffada86889307664551e26ad4d7ad8fd983761c6f847847a923611a0da",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "20/2016/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư: 38/2007/TT-BNNPTNT, 78/2011/TTBNNPTNT, 25/2011/TT-BNNPTNT, 47/2012/TT-BNNPTNT, 80/2011/TT-BNNPTNT, 99/2006/TT-BNN"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-20110.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "20_2016_TT-BNNPTNT(14611).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKGA0y1vA8mXdMavN5T3qCkB1f4-Y7ChknsoMyWUHsx3iDEOYBQDW4SVRbvIukfa&file_name=20_2016_TT-BNNPTNT(14611).pdf",
+      "path": "raw/congbao/20112/20_2016_TT-BNNPTNT-14611-.pdf",
+      "sha256": "a54953ffaceedd383dccc302628aae071f27d53c57aa304991b32f39b843692a",
+      "bytes": 393910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

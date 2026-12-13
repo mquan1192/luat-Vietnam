@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4485",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2011-nd-cp-4485.htm",
+  "fetched_at": "2026-12-13T15:17:04.363725962Z",
+  "page_sha256": "981d4da15f486a6db3d8f92d4055bdf0a2757884ac193972906b6544218e94ed",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "41/2011/NĐ-CP",
+    "Trích yếu": "quy định chế độ, chính sách đối với người làm công tác cơ yếu nghỉ hưu, chuyển ngành, thôi việc, hy sinh, từ trần hoặc chuyển sang làm công tác khác trong tổ chức cơ yếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-11112.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2011-06-22",
+  "files": [
+    {
+      "name": "2011_375 + 376-41_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY5AylfpxLrTBF65DuaobI1oozZhWRVKjPuABqS_H3VDe9kg6d85LWGMdwAJotwrM&file_name=2011_375+%2b+376-41_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4485/2011_375---376-41_2011_NĐ-CP.pdf",
+      "sha256": "5853e341120a9913df3a33a65d62b24e72a6d9779d4566f07e332464d1081ebd",
+      "bytes": 308579,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9888",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-52-2012-nd-cp-9888.htm",
+  "fetched_at": "2026-12-13T15:01:41.826114244Z",
+  "page_sha256": "f80f66502fe65a32810a837573ad64f3da1eabf18abd8156c6f43dc6bea3254c",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "14/06/2012",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "52/2012/NĐ-CP",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-16158.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2012-06-28",
+  "files": [
+    {
+      "name": "2012_405 + 406-52_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYu9ogePKwW2oV_FI19LFC7N773zZNIhQRB5uvcCdcDoyBixrgM6cbt-jxwxtGIK0&file_name=2012_405+%2b+406-52_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9888/2012_405---406-52_2012_NĐ-CP.pdf",
+      "sha256": "a9be17465ad15e7c2099e0a0edda811b3e04e065fc180cff7f660e4bc7c90edb",
+      "bytes": 357467,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5542",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-btttt-5542.htm",
+  "fetched_at": "2026-12-13T14:25:42.025357442Z",
+  "page_sha256": "1c3ded905411ac35cdfa502ec937088b9836d6f8f446107ccb6df3a842b1c09b",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "12/2013/TT-BTTTT",
+    "Trích yếu": "hướng dẫn cấp phép kinh doanh dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-12_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROj0YJIaqDspBIyWPnwrRkMWN4embVsrKPnw4P7Ff4PyV9MT3EzMm55yNwNO_tZ0ddT2ankW3nzlGjst-sjbanA~~&file_name=2013_299+%2b+300-12_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/5542/2013_299---300-12_2013_TT-BTTTT.pdf",
+      "sha256": "2435f3ddcd11cfbdc1e974c88f66c6501bac824dc9845b0156561663d40e09c2",
+      "bytes": 586222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26343",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2018-nd-cp-26343.htm",
+  "fetched_at": "2026-12-13T13:43:55.204930471Z",
+  "page_sha256": "a7e52d4362441b7fe8ca2df19f37a474472df9ed2768a638b67e98acef117444",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/04/2018",
+    "Ngày hiệu lực": "05/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 08/2015/NĐ-CP ngày 21 tháng 01 năm 2015 của Chính phủ quy định chi tiết và biện pháp thi hành Luật hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-26342.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2018-05-12",
+  "files": [
+    {
+      "name": "2018_555 + 556_59-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReehNmCJKPi-cQXVdSISTdo18I7-0ef5qSq9dSah5_Jcr12lCLSRujd7szoW_Z-bgEMg24204prK3ZnqBgxZOgQ~~&file_name=2018_555+%2b+556_59-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_555 + 556_59-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReehNmCJKPi-cQXVdSISTdqMw4E3gUDjtiC8wazBNJZZClU2ZeC2YhGKkmezjs-b9pOjTNGfnOCPZbrmwANolPA~~&file_name=2018_555+%2b+556_59-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26343/2018_555---556_59-2018-NĐ-CP.doc",
+      "sha256": "bee2d8cc8a1547a425019d6a8e73cb0dcf2623e145eaa245d6b7af7aba4c4da3",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

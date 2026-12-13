@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27324",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2018-nd-cp-27324.htm",
+  "fetched_at": "2026-12-13T13:40:28.987211289Z",
+  "page_sha256": "f169b2a21c237b05d547dcd1d853311602ade43e47705301228ef870778107e9",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/09/2018",
+    "Ngày hiệu lực": "05/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "122/2018/NĐ-CP",
+    "Trích yếu": "quy định về xét tặng danh hiệu “Gia đình văn hóa”; “Thôn văn hóa”, “Làng văn hóa”, “Ấp văn hóa”, “Bản văn hóa”, “Tổ dân phố văn hóa”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-27323.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2018-09-28",
+  "files": [
+    {
+      "name": "2018_939 + 940_122-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF6fgJCbQWFjmuqrcHXeqECEYkSKxoVh2LQ5eurJrjA-qjKYt4e8Myavd3C-OzeytcuICWR8ssyYBntqJDjFctw~~&file_name=2018_939+%2b+940_122-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_939 + 940_122-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF6fgJCbQWFjmuqrcHXeqEN5OxfGT-pfhG6PKqPJfBrOGiC5Ku1CJ_-G0U23S4YdqXbGUZUOJIeP1GJxtH_Kn8Q~~&file_name=2018_939+%2b+940_122-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27324/2018_939---940_122-2018-NĐ-CP.doc",
+      "sha256": "ca1fb0383c7ed75dd4b00cc7d247a1dcb1c065e723ae12d70b2ee2f52447a3ac",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

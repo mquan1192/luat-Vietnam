@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42840",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2024-nd-cp-42840.htm",
+  "fetched_at": "2026-12-13T12:49:32.768019002Z",
+  "page_sha256": "8eba5eb116e1393f23587e3654df94614ea4850a7fe83d738c342031388137ef",
+  "attrs": {
+    "Công báo": "1113 + 1114",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2024",
+    "Ngày hiệu lực": "15/11/2024",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "118/2024/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Thi hành án hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1113-1114-42839.htm",
+  "cong_bao_title": "Công báo số 1113 + 1114 ngày 2024-10-16",
+  "files": [
+    {
+      "name": "2024_1113 + 1114_118-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReFSW7E_zW8qtfikB0G3TvUY6ZVmvdiDmOkPIAcywr7TdBvJXZF98KlFak8TR-HiqQECrWeWMUJ3PQ2grTDPOyg~~&file_name=2024_1113+%2b+1114_118-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1113 + 1114_118-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReFSW7E_zW8qtfikB0G3TvScdO6C6ffxnFurJS0rG7Tc-P0NG44U1H5je0k_rFtSCO9KqYNfg3WDZORpgjbhlwg~~&file_name=2024_1113+%2b+1114_118-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42840/2024_1113---1114_118-2024-NĐ-CP.doc",
+      "sha256": "e53b607ce3c87bd5c19238dd85d018bd6082d483d3b94ad89474aa81f7b4803b",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

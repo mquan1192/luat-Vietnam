@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46776",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-314-2025-nd-cp-46776.htm",
+  "fetched_at": "2026-12-13T12:27:57.333264821Z",
+  "page_sha256": "979236c528d3413de0294e8125e85d71039a727597da661f6881ac9c6f8894db",
+  "attrs": {
+    "Công báo": "1701 + 1702",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2025",
+    "Ngày hiệu lực": "08/12/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "314/2025/NĐ-CP",
+    "Trích yếu": "ban hành Quy chế làm việc mẫu của Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1701-1702-46775.htm",
+  "cong_bao_title": "Công báo số 1701 + 1702 ngày 2025-12-21",
+  "files": [
+    {
+      "name": "2025_1701 + 1702_314-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7t-WfGDMoc32P7lBn7Cms7TK7RFZLr7EQEsjzqggzUv212No3gqXOyatZc2j9iF_zzS9K7efimIgJYhH9NNpIw~~&file_name=2025_1701+%2b+1702_314-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1701 + 1702_314-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7t-WfGDMoc32P7lBn7Cms2d6fvbxSTcrOd6rbnxj0v5KtMDAit3gA5uHnO43kXL_Y45uVj66nqMrSp3lQF_D2A~~&file_name=2025_1701+%2b+1702_314-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46776/2025_1701---1702_314-2025-NĐ-CP.doc",
+      "sha256": "8430e82b3cf767f2990e5d6b0dafd16b37b8c9e8daa63cbbfc3a4664433e92a1",
+      "bytes": 358912,
+      "content_type": "application/msword"
+    }
+  ]
+}

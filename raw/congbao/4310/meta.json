@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4310",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2011-tt-btc-4310.htm",
+  "fetched_at": "2026-12-13T15:32:31.048950206Z",
+  "page_sha256": "922632bf753f78f0bad127feaf1fd1c6127e2719cd1649837faa935d9dc8ddbd",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "124/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-12365.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2011-09-21",
+  "files": [
+    {
+      "name": "2011_507 + 508-124_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRZrTsTGtWzNDJuRjIxiDebA2l-a5Yg_pELlsPhRg9-51mUND9kNLEWbHotDxep6R&file_name=2011_507+%2b+508-124_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4310/2011_507---508-124_2011_TT-BTC.pdf",
+      "sha256": "e0f977b613b50ea0d5a32b71ef8cfd9cf06d604d27ddee50204d752d7fbe82fa",
+      "bytes": 221905,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

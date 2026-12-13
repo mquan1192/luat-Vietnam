@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27946",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-166-2018-nd-cp-27946.htm",
+  "fetched_at": "2026-12-13T13:38:03.860116019Z",
+  "page_sha256": "ad0a2898bd33fa1026558a4c00d5da1ffda07ed92c5503646b10a4b2d177e4aa",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "166/2018/NĐ-CP",
+    "Trích yếu": "quy định thẩm quyền, trình tự, thủ tục lập, thẩm định, phê duyệt quy hoạch, dự án bảo quản, tu bổ, phục hồi di tích lịch sử - văn hóa, danh lam thắng cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-27945.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_13 + 14_166-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Y7Hy86gIpi_MnaTDZ_ekcLTA2s4KtcMqbfj8KNiTKmqI2uGdmRvPQ-7f3CI4hSzEmBVC1lMeaGIASBR8pCxkw~~&file_name=2019_13+%2b+14_166-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_13 + 14_166-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Y7Hy86gIpi_MnaTDZ_ekRZnU9Q0iFFsiaARqCaZRvtgFsOQTkYkds_Cs98RX8cCtxnvNifL2mUPcCxpgsCszw~~&file_name=2019_13+%2b+14_166-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27946/2019_13---14_166-2018-NĐ-CP.doc",
+      "sha256": "de8fd1eb854992c1d573a7cded4f566bbd007ea4d6f078b250565904994dfb07",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

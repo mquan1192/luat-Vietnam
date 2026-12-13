@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2018-nd-cp-25789.htm",
+  "fetched_at": "2026-12-13T13:46:00.401590143Z",
+  "page_sha256": "c782e564f7f5ff64537b0b8d7a3c92ec02a3bb0e4d6f64723ce967bf09c6f3de",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "13/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Luật tiếp cận thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-25787.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2018-02-06",
+  "files": [
+    {
+      "name": "2018_343 + 344_13-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgX8_W593LTKLC-xSoxdPpnhCxEmj3hl60IRrhdgkLM36XKmTKxnJ1Ze5bURMAm6lXf2QjJRrHsVOGzvxW5VIqw~~&file_name=2018_343+%2b+344_13-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_343 + 344_13-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgX8_W593LTKLC-xSoxdPpm5qaZ07UXYusI874DvezToDCcrE7R54TjlQQc-qw1KrwJ6roWQXDS1jcGvSo__z_g~~&file_name=2018_343+%2b+344_13-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25789/2018_343---344_13-2018-NĐ-CP.doc",
+      "sha256": "36b5945e8e2e33b3f98bb5813047277173bd5787e6a2eec85eadaae215c7a04e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

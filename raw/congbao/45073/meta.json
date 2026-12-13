@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45073",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-127-2025-nd-cp-45073.htm",
+  "fetched_at": "2026-12-13T12:39:23.969941135Z",
+  "page_sha256": "621e2f2560bed35dee3930ad4bfe8bd4ccd70854aa4f3e07c9a7d66ca36ed7c8",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "127/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân cấp thẩm quyền quản lý nhà nước trong lĩnh vực quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-45070.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_779 + 780_127-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRee1uhD_Vf-XTmWZ1WQXRr4oMN-68v8dyoeA-lKWuhA7CLDUanXMH6qNLFg1DkU8N5GjvB9ycJ1-mUW7wjhjhhA~~&file_name=2025_779+%2b+780_127-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_779 + 780_127-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRee1uhD_Vf-XTmWZ1WQXRr2EytxqaATCsoD8H-RqRZpJ8rwd6igj0FVID57DfeC5zdiLryflSS6LjTZfyGM13IQ~~&file_name=2025_779+%2b+780_127-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45073/2025_779---780_127-2025-NĐ-CP.doc",
+      "sha256": "57df03db5abd731fe61580dca857e4c6a4d2267b46928f4119eefbbaef9ee7ed",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

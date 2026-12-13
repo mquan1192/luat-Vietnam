@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5809",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-339-qd-ttg-5809.htm",
+  "fetched_at": "2026-12-13T14:54:14.241495363Z",
+  "page_sha256": "2ecc8bff786c39c8dff353bd45192ad1a445ccb1dd74df65115988ead65fcc0b",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/03/2011",
+    "Ngày hiệu lực": "07/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "339/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên - Tổng công ty Lương thực miền Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-8435.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2011-03-23",
+  "files": [
+    {
+      "name": "2011_153 + 154-339_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-6NNYSU4nqEbDITBi7A0A7f88quViWHxUBckVshNiBTrwSMXsLjAsWsgi9KmQgZi&file_name=2011_153+%2b+154-339_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5809/2011_153---154-339_QĐ-TTg.pdf",
+      "sha256": "60c4df84e3bc1fe2bba3b3b52d7ef10c4d09ed73e3e80e32009650b1f073275c",
+      "bytes": 541828,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

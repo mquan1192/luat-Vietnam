@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20772",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2016-qd-ttg-20772.htm",
+  "fetched_at": "2026-12-13T13:56:03.540919378Z",
+  "page_sha256": "013143c652401ac2b3ad557b35571550e2dd59d78c72a2d42d546eb19b25b067",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/08/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/2016/QĐ-TTg",
+    "Trích yếu": "quy định thủ tục điện tử đối với tàu thuyền vào, rời cảng biển, cảng thủy nội địa, cảng dầu khí ngoài khơi thông qua Cơ chế một cửa quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-20761.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2016-09-09",
+  "files": [
+    {
+      "name": "34_2016_QĐ-TTg(15265).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoI4iNlEN7nln9CPTfK77q8aivwpLMVGiIkAy20pcRhhEIYSZW66iEqwkZdAhCJRl&file_name=34_2016_Q%c4%90-TTg(15265).pdf",
+      "path": "raw/congbao/20772/34_2016_QĐ-TTg-15265-.pdf",
+      "sha256": "56696d9f099af12f7d71b331acce3b1a1fb4e25f93fb49f1c24ac507714b4e48",
+      "bytes": 599776,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

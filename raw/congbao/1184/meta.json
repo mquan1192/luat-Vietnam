@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1184",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2013-nd-cp-1184.htm",
+  "fetched_at": "2026-12-13T14:59:57.891854624Z",
+  "page_sha256": "fab010ba9ece9f4c2338b78a32d3f2322a3e2c20cdab8013c7df9261a69b7581",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính đối với hành vi sản xuất, buôn bán hàng giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-1175.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2013-01-25",
+  "files": [
+    {
+      "name": "2013_47 + 48-08_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRocAovWsOj-zCoRqubW2Ekj976ucpgoCDTcqkR7_2YwnqE6ZSsc_PfBg0ktnZ57wS&file_name=2013_47+%2b+48-08_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1184/2013_47---48-08_2013_NĐ-CP.pdf",
+      "sha256": "a6a2d101f2ee00a29f09a049069925186a339b9c5e6025b25b1972469f4dcdfe",
+      "bytes": 308929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

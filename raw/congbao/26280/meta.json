@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26280",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2018-nd-cp-26280.htm",
+  "fetched_at": "2026-12-13T13:44:10.901325114Z",
+  "page_sha256": "8e5ee9a4c0b88c0e003189f4799200aabf8fa60319d9802364ba3bcb43855a3d",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/04/2018",
+    "Ngày hiệu lực": "01/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "52/2018/NĐ-CP",
+    "Trích yếu": "về phát triển ngành nghề nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-26279.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2018-04-26",
+  "files": [
+    {
+      "name": "2018_527 + 528_52-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRapLbalCSrwFstUMLk2JGWTSfJ9vSs8cExq6ru7yjBKwY6pi5eTG6cdecfdKYtfwxkKolFyey2f6QvM6HuKJ4vA~~&file_name=2018_527+%2b+528_52-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_527 + 528_52-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRapLbalCSrwFstUMLk2JGWeETOJC7NcZMzkGZOHnuwSRqiuDeYcdxqL7aZuJEAb2vCIHWWjHWEEwo_XMJiZA9_g~~&file_name=2018_527+%2b+528_52-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26280/2018_527---528_52-2018-NĐ-CP.doc",
+      "sha256": "3f5def49ed62734d5a7862582fed98c808a9571abc89d53eb7b69f881883bb2a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2018-nd-cp-26056.htm",
+  "fetched_at": "2026-12-13T13:45:03.018790305Z",
+  "page_sha256": "924f784a320d27a346ce0c55da101fdd1f293f1ac4c7195d1550810ab86a5b6e",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/03/2018",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "28/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-26055.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2018-03-17",
+  "files": [
+    {
+      "name": "2018_443 + 444_28-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDzjg7gJ06fV8noBeac39c1cTE1DCtpQCh7G3vb-F88WdYHXxCPr48AbAWlE8q_Z6sH5aeJcMOGjTMKeCcO8fA~~&file_name=2018_443+%2b+444_28-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_443 + 444_28-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDzjg7gJ06fV8noBeac39aJQI0IaVBwcwfQNVTuFC4x1z_1E8bc4iVUHgjDUoboZMVmpZZuBm93VbOSy13CyUw~~&file_name=2018_443+%2b+444_28-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26056/2018_443---444_28-2018-NĐ-CP.doc",
+      "sha256": "2ae726e1ebadf7afd0c9c52e31dc3f633076e4bb89512260c1d715030c6643d3",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

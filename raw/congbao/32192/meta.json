@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32192",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2020-nd-cp-32192.htm",
+  "fetched_at": "2026-12-13T13:23:57.008525779Z",
+  "page_sha256": "bfc98b2e08aa1720364a5c0cf5d4524b78eed06692e2418d30acf99d5e8294b4",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/10/2020",
+    "Ngày hiệu lực": "02/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "118/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 69/2010/NĐ-CP ngày 21 tháng 6 năm 2010 của Chính phủ về an toàn sinh học đối với sinh vật biến đổi gen, mẫu vật di truyền và sản phẩm của sinh vật biến đổi gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-32191.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2020-10-15",
+  "files": [
+    {
+      "name": "2020_955 + 956_118-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj21oeJLbwRyKAeTDtdJuxiMh3Bq8d2wX7Pb0sUguPl0yg1rnmnwzFO9rsvtbvlA8pxgiQojXDSTSIOdUBGKMKg~~&file_name=2020_955+%2b+956_118-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_955 + 956_118-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj21oeJLbwRyKAeTDtdJuxlkfiuM5CiK0azNRJE4d5_YDdCW1E7S-IYFpIKy1e4DlJC1uzCrRgb4-mh4znxcATw~~&file_name=2020_955+%2b+956_118-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32192/2020_955---956_118-2020-NĐ-CP.doc",
+      "sha256": "bec9dbdedc5ab914949a947bd8804027d6e2e7d581d64b64704880987b2b507e",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

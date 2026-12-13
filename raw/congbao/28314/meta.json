@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28314",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2019-nd-cp-28314.htm",
+  "fetched_at": "2026-12-13T13:37:00.507244511Z",
+  "page_sha256": "302ba5d1ad77c6d87bca9e5039d871986898d87c1e59e48774f131d70b0a7551",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/01/2019",
+    "Ngày hiệu lực": "11/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2019/NĐ-CP",
+    "Trích yếu": "quy định một số chế độ đối với thành viên cơ quan Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-28313.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2019-02-10",
+  "files": [
+    {
+      "name": "2019_165 + 166_08-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRODzT27up7dO3vcwEQBd_sxL-r196T2ow6ItDABmf19IpbmGX2uLLVf1RjYTsOM1GUYYNv9muTQU9-QmK6CfdRw~~&file_name=2019_165+%2b+166_08-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_165 + 166_08-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRODzT27up7dO3vcwEQBd_sw7Cd1W5TJosHrsVVIaBviO_0ep3JpcFZIQAetsnCnVkhb69oymkKldZB24NmZHIew~~&file_name=2019_165+%2b+166_08-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28314/2019_165---166_08-2019-NĐ-CP.doc",
+      "sha256": "4c698eef4ffd38c110d9889ca2369e486f94f224d07537a9dbad03288c2cd180",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

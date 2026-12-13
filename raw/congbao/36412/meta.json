@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36412",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2021-nd-cp-36412.htm",
+  "fetched_at": "2026-12-13T13:14:04.012311566Z",
+  "page_sha256": "69600199754836609fbed4dd9f3daa4dc630a14a8440e493ac01c65a37110c27",
+  "attrs": {
+    "Công báo": "45 + 46",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "122/2021/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/45-46-36411.htm",
+  "cong_bao_title": "Công báo số 45 + 46 ngày 2022-01-10",
+  "files": [
+    {
+      "name": "2022_45 + 46_122-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVdokYvHCHxxaT7jp6cpM3IjxvR4hBlri1avMUufUHBHFXkOzQF1b3q5CkjaWVk-grqvSNn4YLF1z7ipH_rMkA~~&file_name=2022_45+%2b+46_122-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_45 + 46_122-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVdokYvHCHxxaT7jp6cpMzirU5KSnATFVV_7QZbct7MweR5PBDfEnYjQZtjaRfIghmPEEWMGMcc6ccam7KimiA~~&file_name=2022_45+%2b+46_122-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36412/2022_45---46_122-2021-NĐ-CP.doc",
+      "sha256": "29127d5ffd19a43439ceae53c089bde87388e513aff3ab8e1becc87c9bf235b1",
+      "bytes": 6946816,
+      "content_type": "application/msword"
+    }
+  ]
+}

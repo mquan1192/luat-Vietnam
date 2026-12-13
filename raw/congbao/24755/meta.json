@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24755",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2017-nd-cp-24755.htm",
+  "fetched_at": "2026-12-13T13:51:54.029781972Z",
+  "page_sha256": "40db53677bcd5989c98275b25be0f6bac4488f25923583f6f979e350d2f7348a",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/09/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "107/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 193/2013/NĐ-CP ngày 21 tháng 11 năm 2013 của Chính phủ quy định chi tiết một số điều của Luật Hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-24754.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_725 + 726_107-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWK5Q_XYHih-2v_6BSpOHXT-h9DOT9OOtnLD-1y9p5CDd_tdLh21sKrJG4nSpG1RQQXVLGzSX_65DXdKWu-b2pw~~&file_name=2017_725+%2b+726_107-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_725 + 726_107-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWK5Q_XYHih-2v_6BSpOHXdTBhB4MTM38Pdp-z4adjqTjTmRU_6eugYmxOzhnXbWyqUDE49aHc4ESSiOTYhaLXw~~&file_name=2017_725+%2b+726_107-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24755/2017_725---726_107-2017-NĐ-CP.doc",
+      "sha256": "496c4c75293dc529445ed2c409d75cbf8812376a51a02e015900df8cb1b91caf",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27432",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2018-nd-cp-27432.htm",
+  "fetched_at": "2026-12-13T13:39:48.186415251Z",
+  "page_sha256": "ee8f9ffebea5b3c91f09b573e08172bc42584ceccff76d0e70c07d76828e91ed",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "08/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "140/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung các Nghị định liên quan đến điều kiện đầu tư kinh doanh và thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-27431.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2018-10-20",
+  "files": [
+    {
+      "name": "2018_991 + 992_140-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8vZfDUgguo-cGcFE-K-5zWXmbHOqApkOm8mytNSljNEPu2iyrKoBCuJ305A1vLpLkwZ1FcdXrcmvbAiyE-J2IQ~~&file_name=2018_991+%2b+992_140-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_991 + 992_140-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8vZfDUgguo-cGcFE-K-5zWcwxSbuE96lyiklDRLZyTx-0YKt5OlTtBPzJB8coglmHpkS08hcxYxrx3eVwXMVrQ~~&file_name=2018_991+%2b+992_140-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27432/2018_991---992_140-2018-NĐ-CP.doc",
+      "sha256": "c249e6b56aa5cf72d4a5d85782467c86688c9c1161dd020da5ff67d395045618",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

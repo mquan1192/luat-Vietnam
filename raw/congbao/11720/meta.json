@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2014-tt-btc-11720.htm",
+  "fetched_at": "2026-12-13T14:51:19.166488445Z",
+  "page_sha256": "993c8e2cf0efe0a5a8c33a6b9945d8b50e89dc8c26686fc9d328287e69daa876",
+  "attrs": {
+    "Công báo": "689 + 690",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2014",
+    "Ngày hiệu lực": "11/08/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "84/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/689-690-11713.htm",
+  "cong_bao_title": "Công báo số 689 + 690 ngày 2014-07-18",
+  "files": [
+    {
+      "name": "2014_689 + 690-84_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZUJDErMlrgXk6dFPuNt9R9jb3KHxvIdIFiat55IaP7fPHGvucRDBqNn0pak1vAlY&file_name=2014_689+%2b+690-84_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11720/2014_689---690-84_2014_TT-BTC.pdf",
+      "sha256": "29d306a708da35850286b854cc293e694bff38761057173eec0945c48e3c04ee",
+      "bytes": 1255323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

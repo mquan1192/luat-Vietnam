@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19781",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2016-nd-cp-19781.htm",
+  "fetched_at": "2026-12-13T14:28:58.023397014Z",
+  "page_sha256": "baac4bf1d80fe3d70f57e0cd05e0e6461dbcff730944a5477eca72492b23f01d",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-19779.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2016-06-14",
+  "files": [
+    {
+      "name": "35_2016_NĐ-CP(14267).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIHuKKLS8FCwHNx8fwt2EFVXTflaxIJw73mxS2EUkp6ZDlNl7tTGnv2JPGByLur2o&file_name=35_2016_N%c4%90-CP(14267).pdf",
+      "path": "raw/congbao/19781/35_2016_NĐ-CP-14267-.pdf",
+      "sha256": "0241273d53951662e128ca5383c063df57d965e478b159e00d6c1e0c1abe27c0",
+      "bytes": 543445,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

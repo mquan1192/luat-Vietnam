@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-65-2012-nd-cp-12.htm",
+  "fetched_at": "2026-12-13T14:36:01.008526372Z",
+  "page_sha256": "517bd0fee25e1f7c55508d2193a0634ebff07fbdf1312bd08cea4d3397c8362e",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/09/2012",
+    "Ngày hiệu lực": "10/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 136/2007/NĐ-CP ngày 17 tháng 8 năm 2007 về xuất cảnh, nhập cảnh của công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-16706.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2012-09-18",
+  "files": [
+    {
+      "name": "2012_595 + 596-65_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREB6bs_b6aXsRL7goRPs3v2vNGUZnEk2dm_x6YkOxcdUqikGu9y8XxMlxxYuqaU_E&file_name=2012_595+%2b+596-65_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12/2012_595---596-65_2012_NĐ-CP.pdf",
+      "sha256": "f6bb4d38e6aaf5f756a71526c9444a973946e39a571a8403dd11d28ce77365a8",
+      "bytes": 247932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

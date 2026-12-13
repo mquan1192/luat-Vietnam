@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4851",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2011-nd-cp-4851.htm",
+  "fetched_at": "2026-12-13T15:16:10.860001843Z",
+  "page_sha256": "2bc04dc6b9ea67c1d0476fd4b28b29db914455d7af5d71a16e46a91f3e3809c8",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/09/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "82/2011/NĐ-CP",
+    "Trích yếu": "quy định về thi hành án tử hình bằng hình thức tiêm thuốc độc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-82_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_BpRiz-TtZtbhhpzx25hRHCDp12qdJ8bCPWMhEcJUKVTESOZ55TxVF24dc1gzUOV&file_name=2011_509+%2b+510-82_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4851/2011_509---510-82_2011_NĐ-CP.pdf",
+      "sha256": "e73e28f702458e899e4499c9f9d22f1c6ce490b17ba18262cc12f7627ce319a8",
+      "bytes": 280904,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

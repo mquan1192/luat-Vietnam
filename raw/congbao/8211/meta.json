@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm",
+  "fetched_at": "2026-12-13T15:20:45.970163039Z",
+  "page_sha256": "c1710b4aeb21e268d3416a572c3ed542f02d26a6c912d18e0678bbe7e9348bb8",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "23/2013/TT-BKHCN",
+    "Trích yếu": "quy định về đo lường đối với phương tiện đo nhóm 2."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-8849.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2013-11-03",
+  "files": [
+    {
+      "name": "2013_719 + 720-23_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaWPWbDH5GBK9T_42OowgmsP7yB8MxqPOzQWW4coKVvKXTf5kIHjNzWASm22BG-Hir6q5T5ksRJx_RMrS5qNESg~~&file_name=2013_719+%2b+720-23_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/8211/2013_719---720-23_2013_TT-BKHCN.pdf",
+      "sha256": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+      "bytes": 569170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

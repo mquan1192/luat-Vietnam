@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16992",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2015-nd-cp-16992.htm",
+  "fetched_at": "2026-12-13T14:37:50.888000668Z",
+  "page_sha256": "8e71772a611734eb0cf1bb05595f7064619dcf2358417a029b40e08724167bf7",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2015/NĐ-CP",
+    "Trích yếu": "về kế hoạch đầu tư công trung hạn và hàng năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-16991.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2015-09-23",
+  "files": [
+    {
+      "name": "2015_999 + 1000-77_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRecopVIXGYrxqt1EzzSV5IEF0CwCn6jEyxEyaouiwyMtq5zejeb-rwG0rDlFzLJAwz-2sFXd_rcf5hoUDm5AVjQ~~&file_name=2015_999+%2b+1000-77_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/16992/2015_999---1000-77_2015_NĐ-CP.pdf",
+      "sha256": "862b0fbccda31bf3297e956dc9bccbbcdb9b42834eebcfeeaec4a06d5af5f36b",
+      "bytes": 642940,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

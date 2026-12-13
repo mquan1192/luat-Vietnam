@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "625",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2013-nd-cp-625.htm",
+  "fetched_at": "2026-12-13T14:36:53.107504329Z",
+  "page_sha256": "fa4a063963b32a379fc93263725adc7ff1ab937e32123fced65182285e5490ae",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "61/2013/NĐ-CP",
+    "Trích yếu": "về việc ban hành Quy chế giám sát tài chính và đánh giá hiệu quả hoạt động và công khai thông tin tài chính đối với doanh nghiệp do Nhà nước làm chủ sở hữu và doanh nghiệp có vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-6049.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2013-07-05",
+  "files": [
+    {
+      "name": "2013_391 + 392-61_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTnWCLNgD40GWL0Ce1y2D5p5GFmaGawOV5Qm9GLY9j62uQiyf5Mq9eoNx4Ybllmk&file_name=2013_391+%2b+392-61_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/625/2013_391---392-61_2013_NĐ-CP.pdf",
+      "sha256": "be6ed1e61547e4794c78911f884eb8367f8b360c7a34522e13e511ca804b306e",
+      "bytes": 474511,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470466",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2026-nd-cp-470466.htm",
+  "fetched_at": "2026-12-13T12:08:56.544295407Z",
+  "page_sha256": "aeb50b1d92764e7be0ba84c3158bcf7f8c6669bbf4d597f50797d62503931e31",
+  "attrs": {
+    "Công báo": "522",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/09/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "356/2026/NĐ-CP",
+    "Trích yếu": "Bãi bỏ một số nghị định của Chính phủ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/522-47475.htm",
+  "cong_bao_title": "Công báo số 522 ngày 2026-09-24",
+  "files": [
+    {
+      "name": "2026_522_356/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZhrg6rrp6uDEScztKBeyaCDrBl2a2otqN4UJ22682WOWjJwge0djAta5unpWZ9IoS8ZQw9kiy-Z0HtxIrTjJ1g~~&file_name=2026_522_356%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470466/2026_522_356-2026-NĐ-CP.docx",
+      "sha256": "d9b8e54f5870ea3f8d0b6d66e1b8c18d995341a36e56534c9523c5468ea8295a",
+      "bytes": 50363,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_522_356/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZhrg6rrp6uDEScztKBeyaLS1rwW4sQSD4Aaob0oPDYpPfX7-FNbi5-fFMtPbpg1oVNIGh-sHOHlr1QfWsPwOyQ~~&file_name=2026_522_356%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

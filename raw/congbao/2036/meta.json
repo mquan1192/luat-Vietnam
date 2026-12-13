@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2036",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2010-nd-cp-2036.htm",
+  "fetched_at": "2026-12-13T15:26:55.717066861Z",
+  "page_sha256": "fabe3958efe53d0077d75927b84ba07a3486a8a9daaaae2e4f7a5ca90544dd0a",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/08/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "88/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật Sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-2032.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2010-08-25",
+  "files": [
+    {
+      "name": "2010_503 + 504-88_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG4aeU9Bg3u0gxFB9yAzzfwrvFrC2My6cj8PURdsZ03yhSVa6ulrSaYT16H18RV0e&file_name=2010_503+%2b+504-88_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2036/2010_503---504-88_2010_NĐ-CP.pdf",
+      "sha256": "8f9ab945e3ce9e0e7ee1325b96c22b8944cb3ed2ece0a84c6dbcb1398e1b49c1",
+      "bytes": 410037,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

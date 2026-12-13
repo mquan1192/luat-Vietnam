@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36458",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2022-nd-cp-36458.htm",
+  "fetched_at": "2026-12-13T13:12:28.203702050Z",
+  "page_sha256": "a6949a38e9103e152bd219c7d4e18b642518ae87186ab0397d9ab221370b41f5",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2022",
+    "Ngày hiệu lực": "04/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "01/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 65/2018/NĐ-CP ngày 12 tháng 5 năm 2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-36457.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2022-01-16",
+  "files": [
+    {
+      "name": "2022_69 + 70_01-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROyZ3AsdSslyixfJMop4Wkqa5PI3sT-3Wz5qd4DYQjsAQwIXi8Zu5UVbmk-bo2z56&file_name=2022_69+%2b+70_01-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_69 + 70_01-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROyZ3AsdSslyixfJMop4WkkxbjHisr51H2KHjUx8-e96oa5UyzvRzA2cAbkulc3lh&file_name=2022_69+%2b+70_01-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36458/2022_69---70_01-2022-NĐ-CP.doc",
+      "sha256": "d76703d261aae6e63de425d38e75872c16dbecea0c601c9e09a76fffdde66e04",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

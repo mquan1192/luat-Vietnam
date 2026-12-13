@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8513",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2012-nd-cp-8513.htm",
+  "fetched_at": "2026-12-13T14:38:15.415155573Z",
+  "page_sha256": "a53d650b48ff4d9c209c6e9f9def6fc32238d8823c3048964d92346298b64db6",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/10/2012",
+    "Ngày hiệu lực": "20/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "88/2012/NĐ-CP",
+    "Trích yếu": "quy định về hoạt động thông tin, báo chí của báo chí nước ngoài, cơ quan đại diện nước ngoài, tổ chức nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-17046.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2012-11-04",
+  "files": [
+    {
+      "name": "2012_645 + 646-88_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg4JE4Z3TX390DLNkYUUj_Pj2LJSkuJ147f2fGkqCIXHC8r507RaEdMzZJ-F9pkui&file_name=2012_645+%2b+646-88_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8513/2012_645---646-88_2012_NĐ-CP.pdf",
+      "sha256": "bcd67bd6d0c08c513ed83adc5a5bb9dab88f698e66a385eed0fc6949cb5f23b2",
+      "bytes": 306639,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

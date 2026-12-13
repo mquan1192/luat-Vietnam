@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45798",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-219-2025-nd-cp-45798.htm",
+  "fetched_at": "2026-12-13T12:34:21.569303417Z",
+  "page_sha256": "6123c870dc0405522f993758493e51b3dc505f2076c81e1a5c8efa77294afdbb",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/08/2025",
+    "Ngày hiệu lực": "07/08/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "219/2025/NĐ-CP",
+    "Trích yếu": "quy định về người lao động nước ngoài làm việc tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-45797.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2025-08-20",
+  "files": [
+    {
+      "name": "2025_1073 + 1074_219-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4MdTelXSx8i_hqotrI4WbJ1Mtyc092lSsGNXO4XuLx-DMY8V8aRyanL-XBPmvKRNUkvitn9W4ITVkkX84_uqYg~~&file_name=2025_1073+%2b+1074_219-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1073 + 1074_219-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4MdTelXSx8i_hqotrI4WbDtIdt38R6FHMx2T4qUWFKPTHOylBHE-k097wBY1MdIg9hDuIOhUf99qq9b42GhVFQ~~&file_name=2025_1073+%2b+1074_219-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45798/2025_1073---1074_219-2025-NĐ-CP.doc",
+      "sha256": "887a35934921f6a011c4fe2efe7008f1dd581e2faf39003cbe7104874f0a9abf",
+      "bytes": 406528,
+      "content_type": "application/msword"
+    }
+  ]
+}

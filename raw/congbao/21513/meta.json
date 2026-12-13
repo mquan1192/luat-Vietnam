@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-205-2016-tt-btc-21513.htm",
+  "fetched_at": "2026-12-13T15:10:35.545676827Z",
+  "page_sha256": "066288bf57b4ba9bff3165a5fa749e4c91d268454d041a3312e899d1b4e07793",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "205/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Phụ nữ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "205_2016_TT-BTC(16031).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBuc-zTCyV6QVKfcEAZt7o2v5OV3wi-bfWJpZxb3utGMfip6B9u964Iab7y_mfWmq&file_name=205_2016_TT-BTC(16031).pdf",
+      "path": "raw/congbao/21513/205_2016_TT-BTC-16031-.pdf",
+      "sha256": "0ca16fb3e9450ac7f63e33fe46fd3f368dd9d1f8f9e054ae79e2141311929270",
+      "bytes": 280905,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

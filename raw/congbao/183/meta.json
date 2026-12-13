@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "183",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2012-qh13-183.htm",
+  "fetched_at": "2026-12-13T15:06:35.007379681Z",
+  "page_sha256": "e305ab7f2be8f7d44ee9c65c1ad693644c8255f17a6e82e73ed81f71c3907ff4",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2012",
+    "Ngày hiệu lực": "10/11/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "32/2012/QH13",
+    "Trích yếu": "về dự toán ngân sách Nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-32_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF0ytnDbasBzD8IpFmXfQPwqa9NJNunctuxQccEGcfftLBk5S8SWb6KoxNGbDuY94&file_name=2012_753+%2b+754-32_2012_QH13.pdf",
+      "path": "raw/congbao/183/2012_753---754-32_2012_QH13.pdf",
+      "sha256": "e1f01580cdb8c7212657c333e09a46ef5894f5dfbe714f38e3adbab4505f16d1",
+      "bytes": 266814,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

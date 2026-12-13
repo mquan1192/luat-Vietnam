@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4124",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-204-2013-nd-cp-4124.htm",
+  "fetched_at": "2026-12-13T14:58:18.718973215Z",
+  "page_sha256": "61efa16aa5f5344f3d9968e476d5c7e9554e88766c4af0c90503330ed8b8ff28",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "05/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "204/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành Nghị quyết của Quốc hội về một số giải pháp thực hiện ngân sách nhà nước năm 2013, 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-10645.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2013-12-19",
+  "files": [
+    {
+      "name": "2013_911 + 912-204_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfHIJcjPmOcQrHjjpJ4cfUNxXl5Y8hv5jFfWaSfk2wVKdmqyGvNJBIQK8G3FmR4xs&file_name=2013_911+%2b+912-204_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4124/2013_911---912-204_2013_NĐ-CP.pdf",
+      "sha256": "db75e6a483326233134c0134eda2cc43160cbfc424f4954eedd3514eaff14012",
+      "bytes": 342225,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

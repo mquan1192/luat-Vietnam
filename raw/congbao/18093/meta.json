@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18093",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-2015-qh13-18093.htm",
+  "fetched_at": "2026-12-13T14:36:36.134387463Z",
+  "page_sha256": "d7fcdd114c4bb7580b54416476ab36ec1072257884dd60f53a2085c69daca3cb",
+  "attrs": {
+    "Công báo": "1153+1154",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2015",
+    "Ngày hiệu lực": "10/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "98/2015/QH13",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11531154-18084.htm",
+  "cong_bao_title": "Công báo số 1153+1154 ngày 2015-11-28",
+  "files": [
+    {
+      "name": "98_2015_QH13(12697).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRub9oVNxx8HcbjmuNPzcgwKXU5j_DJlReMRgmkT6nQcJJfL8Kbuq-DsCnnxN7zXjj&file_name=98_2015_QH13(12697).pdf",
+      "path": "raw/congbao/18093/98_2015_QH13-12697-.pdf",
+      "sha256": "f5d8fd2962a68dbeb525bbd7f62d9889a1933f2079acb5f9bc9f14dd3bf55ac0",
+      "bytes": 5038146,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

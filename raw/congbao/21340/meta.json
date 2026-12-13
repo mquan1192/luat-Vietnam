@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21340",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2016-nd-cp-21340.htm",
+  "fetched_at": "2026-12-13T14:04:03.083277025Z",
+  "page_sha256": "2f9d8e881aadf984a371179bb9637afa7338a84ff61c88179abeee1e3ee02e82",
+  "attrs": {
+    "Công báo": "1199+1200",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/10/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "142/2016/NĐ-CP",
+    "Trích yếu": "về ngăn chặn xung đột thông tin trên mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11991200-21339.htm",
+  "cong_bao_title": "Công báo số 1199+1200 ngày 2016-11-23",
+  "files": [
+    {
+      "name": "142_2016_NĐ-CP(15854).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWAtuiuU1ILoe9NbbBqyJymsFGtZgEbCoLtEvPq0NCdLgwvXntD0glGPPG7Z-_dMq&file_name=142_2016_N%c4%90-CP(15854).pdf",
+      "path": "raw/congbao/21340/142_2016_NĐ-CP-15854-.pdf",
+      "sha256": "831f4def340f30b988a6f39fb4061f8b6c2e8596054f4a6e6db08db12814b291",
+      "bytes": 413067,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

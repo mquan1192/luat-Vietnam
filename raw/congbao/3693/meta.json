@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3693",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-188-2014-tt-btc-3693.htm",
+  "fetched_at": "2026-12-13T14:48:55.893385655Z",
+  "page_sha256": "6e3c7706a98cd2ba4fd685e2f778a347af051a9615aa7debce79238e9b3260dc",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2014",
+    "Ngày hiệu lực": "25/01/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "188/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghi định số 84/2014/NĐ-CP ngày 08 tháng 9 năm 2014 của Chính phủ quy đinh chi tiết một số điều của Luật Thực hành tiết kiệm, chống lãng phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-3678.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2015-01-12",
+  "files": [
+    {
+      "name": "2015_47 + 48-188_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRujTnZmpk5yvkVJjo4_1bPjIeQHE_q0IVnjM8IkuQmNET39YDOkXXsLLc54qSzRgD&file_name=2015_47+%2b+48-188_2014_TT-BTC.pdf",
+      "path": "raw/congbao/3693/2015_47---48-188_2014_TT-BTC.pdf",
+      "sha256": "d72f55724d594a2e5bb8dde3129418685df280e44f3c7035d623b106bbeb2ed1",
+      "bytes": 660632,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

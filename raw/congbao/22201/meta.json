@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22201",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-282-2016-tt-btc-22201.htm",
+  "fetched_at": "2026-12-13T14:54:36.447708038Z",
+  "page_sha256": "8932af7d6382eab1a805f75d106f4dc835a5336beb9f3884205b9dae5bd75762",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "282/2016/TT-BTC",
+    "Trích yếu": "quy định khung giá dịch vụ kiểm nghiệm thuốc dùng cho thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-22200.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2017-02-09",
+  "files": [
+    {
+      "name": "282_2016_TT-BTC(16737).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdB8SSGxlly0c2_2s2Y22PBWwPwCORHRbax23qutz5kwTyh30o37lkgGAQ3Blqwv8&file_name=282_2016_TT-BTC(16737).pdf",
+      "path": "raw/congbao/22201/282_2016_TT-BTC-16737-.pdf",
+      "sha256": "7ddf1e0a05664b50c344d7a42c1dc830b3ecf6ae4ae6d72c71e50fc042e205a1",
+      "bytes": 2302309,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

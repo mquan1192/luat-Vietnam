@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16774",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2015-nd-cp-16774.htm",
+  "fetched_at": "2026-12-13T14:38:12.414853709Z",
+  "page_sha256": "4cab1af4e108073f8c1de1b9a7db96ce60bffc9d670e7326ae200b022f7418cc",
+  "attrs": {
+    "Công báo": "993 + 994",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/09/2015",
+    "Ngày hiệu lực": "22/10/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "72/2015/NĐ-CP",
+    "Trích yếu": "về quản lý hoạt động thông tin đối ngoại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-16773.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2015-09-20",
+  "files": [
+    {
+      "name": "2015_993 + 994-72_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxKsT-3okE57GEiMcsZcFRc2G5pzB87jCltMpzm6VmZRMWd4Qqv1D9lpGlGrMgwBL&file_name=2015_993+%2b+994-72_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/16774/2015_993---994-72_2015_NĐ-CP.pdf",
+      "sha256": "7baf69f78c0e8dcf3bd4db71de0a88c4f3478ce16758f95c22b61d36a5e1422a",
+      "bytes": 347847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

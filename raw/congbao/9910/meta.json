@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9910",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-173-2013-nd-cp-9910.htm",
+  "fetched_at": "2026-12-13T14:39:01.044822810Z",
+  "page_sha256": "73529871025e0ba085b7047778002174342e792b506882689eb9b35c9fd5c80f",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "173/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn, đo đạc và bản đồ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-9908.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2013-12-03",
+  "files": [
+    {
+      "name": "2013_851 + 852-173_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuFf4uGzUVTezDTc-vDp2z1lfLe6FOOcixIup2vb-NVqZaVZ70mEVhIBFNAKIUwNx&file_name=2013_851+%2b+852-173_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9910/2013_851---852-173_2013_NĐ-CP.pdf",
+      "sha256": "211e81d03da1296d5245a1e0a775e83015ed34acdbf47b9cc2f927abd50f4b28",
+      "bytes": 376025,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

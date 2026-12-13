@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470211",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-304-2026-nd-cp-470211.htm",
+  "fetched_at": "2026-12-13T12:11:07.900044208Z",
+  "page_sha256": "ff9e21f2687048c3a79bb1c1fe727c7ec7fc31f08c925131554f14556f04ce88",
+  "attrs": {
+    "Công báo": "469",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "304/2026/NĐ-CP",
+    "Trích yếu": "Huy động tiềm lực khoa học và công nghệ, kỹ thuật phục vụ hoạt động của Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-47401.htm",
+  "cong_bao_title": "Công báo số 469 ngày 2026-08-13",
+  "files": [
+    {
+      "name": "2026_469_304/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3H79ZzmZhyvEebElL4Bx0peXICH_-JrNfKgTaa0sbTOQ7su09crzRqxlqzbODTmDyCimKbo-0xoxAwga-NaPPQ~~&file_name=2026_469_304%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470211/2026_469_304-2026-NĐ-CP.docx",
+      "sha256": "f31e1cd3f19fb58756854e0a4f42c88c2126df734724a619443411534e5b33bb",
+      "bytes": 59924,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_469_304/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3H79ZzmZhyvEebElL4Bx0qtz6wZnBy1amkfduLRh7IAE4E5k1WbEJesUcql6M4glSw2BhRTnfI4zZEsUbMuN7w~~&file_name=2026_469_304%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

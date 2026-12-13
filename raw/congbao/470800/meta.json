@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470800",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-385-2026-nd-cp-470800.htm",
+  "fetched_at": "2026-12-13T12:07:52.470368936Z",
+  "page_sha256": "4caf548a22688704327f53e7491190e28c45a0e86a528e7a84e127f5a0f409cb",
+  "attrs": {
+    "Công báo": "559",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "10/10/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "385/2026/NĐ-CP",
+    "Trích yếu": "Về kiểm soát thủ tục hành chính"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-47562.htm",
+  "cong_bao_title": "Công báo số 559 ngày 2026-10-22",
+  "files": [
+    {
+      "name": "2026_559_385/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzKxPQFxDo6SGyMnJCPXqER3DhAIsflzhQUuFGZX8xIgrAAmy5Fb2eiC4mGTVCZxKSfg~~&file_name=2026_559_385%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470800/2026_559_385-2026-NĐ-CP.docx",
+      "sha256": "8ebc2011c70d9f5478cff7a30add1f030ea1fc8fff0a6d68460150aef424be8e",
+      "bytes": 84309,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_559_385/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzK_4yLjfwCF29EjmgAC89kx5JvCtOy6zHMbAd663lU-3NVcetmAL-yFES_4-Y1pCSow~~&file_name=2026_559_385%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

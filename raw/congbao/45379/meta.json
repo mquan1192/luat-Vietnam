@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45379",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm",
+  "fetched_at": "2026-12-13T12:36:38.870769026Z",
+  "page_sha256": "a0dff2f9655e47c13baf91f978af87a906d69fed780399a787320ef3841b0d25",
+  "attrs": {
+    "Công báo": "899 + 900 , 901 + 902",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "181/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-45377.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2025-07-16",
+  "files": [
+    {
+      "name": "2025_899 + 900_181-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-nY6TJUzJmwYz_BNLzHaVVQ7iWJHouyF3xvHaWM7TiYpBkw8dlijM69ef2Oiu9Q8dwTQBv4OlfIdEr4kDu0dQ~~&file_name=2025_899+%2b+900_181-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_899 + 900_181-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-nY6TJUzJmwYz_BNLzHaYbFPYVkiqj5-Oh3re6A_wd2hzSwMQX_iXb4HYiYI0qpbsT6We19BbLoicMGFybnUw~~&file_name=2025_899+%2b+900_181-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45379/2025_899---900_181-2025-NĐ-CP.doc",
+      "sha256": "358ea5a5a443412c61f1d2d3c4e6e342ff472cda3de49405de483f8c127fbf05",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_901 + 902_181-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-nY6TJUzJmwYz_BNLzHaSi54ovKYrCIcnVQP-IuTo_0F9L-0V48TmRZNveKtyhGEIqENF4C8oEDAf0ekVYxHQ~~&file_name=2025_901+%2b+902_181-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_901 + 902_181-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-nY6TJUzJmwYz_BNLzHabq9hKZB0XFFlt7VXDxyzXxPBXA9N3sFIoeyIGs8R5bRWlQOl_6lv25Hwdy1oy6HZA~~&file_name=2025_901+%2b+902_181-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45379/2025_901---902_181-2025-NĐ-CP.doc",
+      "sha256": "e86306702fd37a277517af6b81503259eaa195a4d9dc290aa8d932647e8b4443",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

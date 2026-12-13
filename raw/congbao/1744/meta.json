@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1744",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-199-2013-tt-btc-1744.htm",
+  "fetched_at": "2026-12-13T15:14:32.445741194Z",
+  "page_sha256": "3c07fe91974466aa6194a544ed3cb4109a579c6dbfb49e1fde405d8f835e231a",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "199/2013/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1731.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_71 + 72-199_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtG57vDsHMunMROuDZjHwZLQMJNsb457_W6EcUlvkU3nCihTNz5TGwFkl6Zk0kSdv&file_name=2014_71+%2b+72-199_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1744/2014_71---72-199_2013_TT-BTC.pdf",
+      "sha256": "87f6821df8861c5a558c098dc9fff57e100a82ffb328b07bdb61cc4104c4fa5b",
+      "bytes": 608375,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

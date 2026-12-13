@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468927",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2026-nd-cp-468927.htm",
+  "fetched_at": "2026-12-13T12:23:23.807305469Z",
+  "page_sha256": "a0d2661d7b50da0c10bb2d55db5314468023b70e07def867c14be9693e39746d",
+  "attrs": {
+    "Công báo": "116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "05/02/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "53/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/116-47015.htm",
+  "cong_bao_title": "Công báo số 116 ngày 2026-02-20",
+  "files": [
+    {
+      "name": "2026_116_53/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwIP8CZ4yalFFDqAp76bpAjBH2h50kqFMelVg94LW3eEhiqryUilCwdq97Y1tAYyVH&file_name=2026_116_53%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468927/2026_116_53-2026-NĐ-CP.docx",
+      "sha256": "c82bc5d0b4962e5d246a9cea7fa64a7ba7af42b4db3889da039ee5e828a99281",
+      "bytes": 83467,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_116_53/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwNXB2PWvJwBM6FPbNvCbpHWaPIiJAFK5pBeIgKjGh-lBpLU9XW7BzVxg6PYz0mpwmrIsUl5h8K1kc0Ob_P1Q_QQ~~&file_name=2026_116_53%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

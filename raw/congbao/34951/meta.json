@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34951",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2021-nd-cp-34951.htm",
+  "fetched_at": "2026-12-13T13:15:21.218698672Z",
+  "page_sha256": "13c859fec7c3494b681b02cbb26009bd95aabb3deb808ab540f2edfe965ed761",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/12/2021",
+    "Ngày hiệu lực": "15/12/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "110/2021/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-34950.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2021-12-22",
+  "files": [
+    {
+      "name": "2021_1051 + 1052_110-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREVSeJLjGBxJLpfEINUrVPBVUnRvwHElv91ROeZ5kINUYCJETOintXCvzb9f-d3WqiQPPtS3NjcD79tKX1Vxikg~~&file_name=2021_1051+%2b+1052_110-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1051 + 1052_110-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREVSeJLjGBxJLpfEINUrVPGOikv3Pc-RDGMk1jnruzeDaF0G4YgsHt0INtsDRu2iPt-xSWRr7wDxOIXOhidWgvg~~&file_name=2021_1051+%2b+1052_110-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34951/2021_1051---1052_110-2021-NĐ-CP.doc",
+      "sha256": "22fd877b9033e22b7148a6a4b6a0e5f0cbe0203d420f28f66b6f0e98fa9d9c5c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

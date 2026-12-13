@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29759",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2019-nd-cp-29759.htm",
+  "fetched_at": "2026-12-13T13:32:23.550434792Z",
+  "page_sha256": "febc52f64f4cc0c1a740cb38116dc78af4205be73d1f154dce3560ca891f21d0",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/09/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/2019/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-29758.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2019-10-08",
+  "files": [
+    {
+      "name": "2019_817 + 818_75-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ25yriEcIZUwc2W2qz2RwAi5B-LEPlVhHwSUSBxro9qbzErvouIh_GSII7AC1V0eHhl2GYIRBVBuHecGeoaSiQ~~&file_name=2019_817+%2b+818_75-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_817 + 818_75-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ25yriEcIZUwc2W2qz2RwCilkcf4WJiKLcl9i-Auy7Krxc9OObUL0Ryl7WLSQsyPJCPO5cEnyBx18pq-rPUWjA~~&file_name=2019_817+%2b+818_75-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29759/2019_817---818_75-2019-NĐ-CP.doc",
+      "sha256": "b42896ba96b6fe47e600e3b5b5f5e7e2d8e9d970a181f1b3451d06fe026e12fb",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

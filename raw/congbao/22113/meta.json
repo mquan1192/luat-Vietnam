@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22113",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2017-nd-cp-22113.htm",
+  "fetched_at": "2026-12-13T14:00:59.157139350Z",
+  "page_sha256": "01b0ba5e7348e19d650592c388b81827487b798782d144b67bbcc9e2ecddee60",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/01/2017",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/2017/NĐ-CP",
+    "Trích yếu": "về kinh doanh casino."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-22112.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "03_2017_NĐ-CP(16659).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQN7GPy2iHdPtCsFDzGwKvt4i259zVFJE9DqD7o2YGN-PMIXnWWdRoCFFG4zb1pV&file_name=03_2017_N%c4%90-CP(16659).pdf",
+      "path": "raw/congbao/22113/03_2017_NĐ-CP-16659-.pdf",
+      "sha256": "6157e03cf8cc3b1a05830b31c2d5ac4244b5f8b0950f16e30bb8030e68a44eb3",
+      "bytes": 651813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

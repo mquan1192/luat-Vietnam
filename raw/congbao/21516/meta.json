@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21516",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-229-2016-tt-btc-21516.htm",
+  "fetched_at": "2026-12-13T15:09:43.955424115Z",
+  "page_sha256": "bb84270d04474bd103cef2e9eb60d214f9d11cc510d32eaef0b99d498098818d",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "229/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý lệ phí đăng ký, cấp biển phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "229_2016_TT-BTC(16034).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRftIJX0BRhD4sZe-E2VdRd3ZbbgQ_yDApKQOE3q5kIkHzTJru66s4V-lvfHghQ20o&file_name=229_2016_TT-BTC(16034).pdf",
+      "path": "raw/congbao/21516/229_2016_TT-BTC-16034-.pdf",
+      "sha256": "828badce87f68ac6fa1253245bb7fcd77bcdd78577a36f8e2e8501aa68bc746b",
+      "bytes": 315412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

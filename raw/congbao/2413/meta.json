@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2413",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2012-nd-cp-2413.htm",
+  "fetched_at": "2026-12-13T14:04:56.870981722Z",
+  "page_sha256": "8fdcc4ef317a69e196fc395e561bf57f032b8e0fdd4831338356791ef8f01d65",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/02/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2012/NĐ-CP",
+    "Trích yếu": "ban hành Quy chế làm việc của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-14618.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2012-02-29",
+  "files": [
+    {
+      "name": "2012_177 + 178-08_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7X29mIZVvqcv9MZYN45CWc1yq4Z8OUh_jQJg5IcxFfH7M2jP8IcugNGDwmmJ-X1&file_name=2012_177+%2b+178-08_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2413/2012_177---178-08_2012_NĐ-CP.pdf",
+      "sha256": "442c8091b9a275b92ee123a4dbf40d726572aa19cc451846e7f9cf77f0e254e2",
+      "bytes": 433507,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

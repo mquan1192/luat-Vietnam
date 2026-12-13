@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27597",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-152-2018-nd-cp-27597.htm",
+  "fetched_at": "2026-12-13T13:39:16.839635241Z",
+  "page_sha256": "7ad543df75d580969964e17b0b1fbd510608e8c0aa13f5e39ee746a959cba4ab",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/11/2018",
+    "Ngày hiệu lực": "24/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "152/2018/NĐ-CP",
+    "Trích yếu": "quy định một số chế độ đối với huấn luyện viên, vận động viên thể thao trong thời gian tập trung tập huấn, thi đấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-27593.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2018-11-15",
+  "files": [
+    {
+      "name": "2018_1035 + 1036_152-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaZ6MCSQZIDqDhhOabh0Lg-t6ET-NSBcnbz2S67FlHOEEhZABRVP53N6Yn-UnxxMp9Fv_qs7fWjdanPdg-QK3BA~~&file_name=2018_1035+%2b+1036_152-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1035 + 1036_152-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaZ6MCSQZIDqDhhOabh0Lg7xSzuKfDEMDLnI1f0S-REdMJPFqaf2JmBz7Kxn-GDsuUf9aOIGbMhkxCmV5xnWK4Q~~&file_name=2018_1035+%2b+1036_152-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27597/2018_1035---1036_152-2018-NĐ-CP.doc",
+      "sha256": "accd3ef31be4c335e16d7c8d2649133cb666f0ecf563ca848b067b1a914e78c8",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

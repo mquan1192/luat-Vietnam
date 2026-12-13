@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2462",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-btttt-2462.htm",
+  "fetched_at": "2026-12-13T15:29:33.552759203Z",
+  "page_sha256": "aa528002a92f5e408591a96adbefee30e6b30fe8729b268c558de3b821a7f31e",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "04/2013/TT-BTTTT",
+    "Trích yếu": "quy hoạch sử dụng kênh tần số phát thanh FM đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-2449.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2013-02-22",
+  "files": [
+    {
+      "name": "2013_125 + 126-04_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrhvuL4AdpSa6Qqdi0YepfyZ3oriNEZG0pdvjzh1FUGku886tk0xkhX6p_STzn4Q4&file_name=2013_125+%2b+126-04_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2462/2013_125---126-04_2013_TT-BTTTT.pdf",
+      "sha256": "15e674bea3e2bf22ce3eb546427c4917c2f0b945e7abb01d97bb21e17b4fca60",
+      "bytes": 448517,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

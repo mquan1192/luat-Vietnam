@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7191",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2013-nd-cp-7191.htm",
+  "fetched_at": "2026-12-13T14:32:05.573322381Z",
+  "page_sha256": "f8bb3db3c56556b8c5334f2e0ca4bf58245d15b33b7d128d31e420e08619a1ec",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/07/2013",
+    "Ngày hiệu lực": "14/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "87/2013/NĐ-CP",
+    "Trích yếu": "quy định chế độ, chính sách đối với gia đình, thân nhân hạ sĩ quan, chiến sĩ đang phục vụ có thời hạn trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-7188.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2013-08-11",
+  "files": [
+    {
+      "name": "2013_471 + 472-87_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGE8oB6wftpeDZEv0EjK3fVSbvXSJZYlWVs3HZPldbGGV_0ZvX2zBBv5zNclqXAcc&file_name=2013_471+%2b+472-87_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7191/2013_471---472-87_2013_NĐ-CP.pdf",
+      "sha256": "9188bae1dec9119d0638c0db7d18024c9124f427adeccdef9abf38e170beadf1",
+      "bytes": 323277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

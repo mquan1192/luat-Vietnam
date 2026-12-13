@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29240",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2019-nd-cp-29240.htm",
+  "fetched_at": "2026-12-13T13:07:15.489197468Z",
+  "page_sha256": "b7dbe96d8c955b78cf02f5482b253bdc917c1597de281cada44a234e0580f638",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/07/2019",
+    "Ngày hiệu lực": "28/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "61/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Cảnh sát biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-29239.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2019-07-16",
+  "files": [
+    {
+      "name": "2019_557 + 558_61-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLTlDyPy2c5CXuC1e43CpaWrtj51lwCKY1cRNOvrMpLg0lYRbAr0Fl92MBoV_hKG-KCMw-9FDWlpgRIOtTcbCuw~~&file_name=2019_557+%2b+558_61-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_557 + 558_61-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLTlDyPy2c5CXuC1e43CpaYrqa1RseKqGsUdqoKAoxBzql6RDfnBK90HO-vhmG7G6jsJE_oWkSQGGERZsGdjgig~~&file_name=2019_557+%2b+558_61-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29240/2019_557---558_61-2019-NĐ-CP.doc",
+      "sha256": "38cf29480a478c3ffbf3e6a57ddacc3bec6dab461a5a8d4680e91b498804cce1",
+      "bytes": 4882432,
+      "content_type": "application/msword"
+    }
+  ]
+}

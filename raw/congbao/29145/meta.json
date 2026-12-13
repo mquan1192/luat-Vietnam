@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29145",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2019-nd-cp-29145.htm",
+  "fetched_at": "2026-12-13T13:34:07.967828504Z",
+  "page_sha256": "f2cff597a69ba039242eaaa7f970ba4c3b5e76f6d6aa1344fc7407fb98bcc97a",
+  "attrs": {
+    "Công báo": "517 + 518",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/06/2019",
+    "Ngày hiệu lực": "16/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "55/2019/NĐ-CP",
+    "Trích yếu": "về hỗ trợ pháp lý cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/517-518-29144.htm",
+  "cong_bao_title": "Công báo số 517 + 518 ngày 2019-07-01",
+  "files": [
+    {
+      "name": "2019_517 + 518_55-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJnW2VtHKbwaiR9i-rkH2zkzwOv2waJJjPea7KdG9ZZSRz_ZJr3lK5oC19o3X1b4jaYeJMJhB4JqybXn0EyXkNg~~&file_name=2019_517+%2b+518_55-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_517 + 518_55-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJnW2VtHKbwaiR9i-rkH2zvOGMtj2SQ-1IMOWqljQ46OBA8-901OFC_lbGRa3X1cX4HblosJO-4ZR_3PF8YcxZQ~~&file_name=2019_517+%2b+518_55-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29145/2019_517---518_55-2019-NĐ-CP.doc",
+      "sha256": "371889a7e0becf4280cb0c5f30aa1860b8d775d42aadd92d241ed930434ca980",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

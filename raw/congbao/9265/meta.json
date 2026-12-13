@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9265",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2014-nd-cp-9265.htm",
+  "fetched_at": "2026-12-13T14:02:26.397442915Z",
+  "page_sha256": "1951c2ee02371beb6e64bf37cfdbb10b46bc76b4e194cd3322b7ceb1f8e85836",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/04/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "30/2014/NĐ-CP",
+    "Trích yếu": "về điều kiện kinh doanh vận tải biển và dịch vụ hỗ trợ vận tải biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-9261.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2014-04-25",
+  "files": [
+    {
+      "name": "2014_459 + 460-30_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKFCkdGjgklCdqkYAW5Y8Vxov6DWdB58nBBc0vAGSn_U2JMns4Dxfnlvm-ls3c-x9&file_name=2014_459+%2b+460-30_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9265/2014_459---460-30_2014_NĐ-CP.pdf",
+      "sha256": "df9ddfa68f6c7622ecbdf445a998df655462a72ca46f4a8e94cb6bb86b64afa2",
+      "bytes": 342243,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

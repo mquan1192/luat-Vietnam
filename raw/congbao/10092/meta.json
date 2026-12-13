@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10092",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2013-tt-bct-10092.htm",
+  "fetched_at": "2026-12-13T15:04:20.784003480Z",
+  "page_sha256": "df899f2696fd6052a9aee5596187365087acbff383e3d39e394525940d8d8857",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "25/12/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "30/2013/TT-BCT",
+    "Trích yếu": "quy định điều kiện, trình tự ngừng, giảm mức cung cấp điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-10091.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2013-12-06",
+  "files": [
+    {
+      "name": "2013_869 + 870-30_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMl9T0YRjpWIGRfvxjKmV9Fl9T5HKpYockgDjy-Hp3xLtGGwzDdy417tCQBBQMDWTHZ2B8P_xSNxdKZs6Ca0ZbA~~&file_name=2013_869+%2b+870-30_2013_TT-BCT.pdf",
+      "path": "raw/congbao/10092/2013_869---870-30_2013_TT-BCT.pdf",
+      "sha256": "095ce65a40ad3d8ca24a69d61e757a85c961cb1ad50611430883763e288b216a",
+      "bytes": 454484,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

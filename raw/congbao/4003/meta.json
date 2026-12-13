@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2011-nd-cp-4003.htm",
+  "fetched_at": "2026-12-13T15:00:26.734274821Z",
+  "page_sha256": "c3ab8b59211fa159a7366f328c2e8d4c347fb63089cecb6646eb20aa512d002f",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "92/2011/NĐ-CP",
+    "Trích yếu": "về việc quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-12906.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2011-10-30",
+  "files": [
+    {
+      "name": "2011_543 + 544-92_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbOkarFSKHsK9PZ8GRaBuJ8zgtuwBbU3jwl2zfdQdGcrGZZ0__2y3nsEz-UsF6OeX&file_name=2011_543+%2b+544-92_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4003/2011_543---544-92_2011_NĐ-CP.pdf",
+      "sha256": "5cebb893e3af332e7246e5f152788f2a4e6abef9a8fb66004cb4607331634882",
+      "bytes": 429957,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

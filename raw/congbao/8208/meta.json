@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8208",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-186-2013-nd-cp-8208.htm",
+  "fetched_at": "2026-12-13T12:35:42.732167263Z",
+  "page_sha256": "eb924ea3f156f9a870fb02435fea0384bdd1928c880f13a98f47a7c556bbb837",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "186/2013/NĐ-CP",
+    "Trích yếu": "về Đại học quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-10064.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2013-12-05",
+  "files": [
+    {
+      "name": "2013_863 + 864-186_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgrZObXn58_YKdJDuvS6xDBOJN6uJHjAGEfkRowdic0aFq3NqeodiYFeyg4MGnSxc&file_name=2013_863+%2b+864-186_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8208/2013_863---864-186_2013_NĐ-CP.pdf",
+      "sha256": "c94d278033a4af2cb913b07fc3176265967c9cd7e79b5f631ac60cee6b6a0abe",
+      "bytes": 350466,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9170",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2011-nd-cp-9170.htm",
+  "fetched_at": "2026-12-13T15:02:56.937121430Z",
+  "page_sha256": "fc7c0e6cdb8158865fdf3b5913cecefb03377415904f854883202519243eea8f",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/10/2011",
+    "Ngày hiệu lực": "17/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về bảo vệ, chăm sóc và giáo dục trẻ em."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-12967.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2011-11-04",
+  "files": [
+    {
+      "name": "2011_565 + 566-91_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdWONbUGewGGL7uSRQmYj1QoxUES-hAS1AIgy2Xp1THKvR55OvwN5R5DBBksJx0SW&file_name=2011_565+%2b+566-91_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9170/2011_565---566-91_2011_NĐ-CP.pdf",
+      "sha256": "4d8023061aeb60a5e181eefa857a310d4fcaa5fe54beb79f1c13a83e997b2bff",
+      "bytes": 420158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

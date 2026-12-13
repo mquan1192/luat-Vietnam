@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "9920",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2013-nd-cp-9920.htm",
+  "fetched_at": "2026-12-13T13:57:04.716909503Z",
+  "page_sha256": "03847fa3ee3e3af3d0f5b4baf090539df0ba3a61a78e3bacc1ba5a73be2ec304",
+  "attrs": {
+    "Công báo": "853 + 854 , 855 + 856",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/11/2013",
+    "Ngày hiệu lực": "13/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "174/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, công nghệ thông tin và tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-9914.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2013-12-03",
+  "files": [
+    {
+      "name": "2013_853 + 854-174_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMhfUNW8ELA_-pAfCQiv0X8x04ZPJYQmPF4HfMPaO8B9iAeA0DKpQFQT52pWOe7N4&file_name=2013_853+%2b+854-174_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9920/2013_853---854-174_2013_NĐ-CP.pdf",
+      "sha256": "2e6a5707983df795141638bee45124f68aa621168f71bccc6de87cd8af51b227",
+      "bytes": 840585,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_855 + 856-174_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9RoFxOsQjyM3VsFtgFo7cH5xsi4H3fGpU6MZOAYhmn2fvz21zA1tdiwS7uufm2NZ&file_name=2013_855+%2b+856-174_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9920/2013_855---856-174_2013_NĐ-CP.pdf",
+      "sha256": "b33c9774b3a9e54124b758909aaed0b2cc7e1227774da3cd4a3097cf9160d44f",
+      "bytes": 403437,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

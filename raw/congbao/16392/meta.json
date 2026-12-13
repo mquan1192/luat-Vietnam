@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16392",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2012-nd-cp-16392.htm",
+  "fetched_at": "2026-12-13T15:22:28.913873104Z",
+  "page_sha256": "a814b624d9320e7113a72a1c729f64936bc70a288c9fdc7bbc75bc02296dd24b",
+  "attrs": {
+    "Công báo": "461 + 462",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/07/2012",
+    "Ngày hiệu lực": "05/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2012/NĐ-CP",
+    "Trích yếu": "quy định trách nhiệm của Bộ, ngành, Ủy ban nhân dân các cấp trong việc bảo đảm cho các cấp Hội Liên hiệp Phụ nữ Việt Nam tham gia quản lý nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-16390.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2012-07-29",
+  "files": [
+    {
+      "name": "2012_461 + 462-56_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnApAAL9rClrcpHG5YrSLAttOtvwX3gSY8JEjJRyZ3pq53su_GJhBdCgf1E41YQuv&file_name=2012_461+%2b+462-56_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/16392/2012_461---462-56_2012_NĐ-CP.pdf",
+      "sha256": "d45850b8b680d849506fd3208a83bc6ff6a3749ac391f415fb6a48fcbffea3c1",
+      "bytes": 229683,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

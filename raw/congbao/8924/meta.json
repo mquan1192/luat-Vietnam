@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8924",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2011-nd-cp-8924.htm",
+  "fetched_at": "2026-12-13T13:59:47.577246960Z",
+  "page_sha256": "80bf8e0aeaedc10fce8a6d2f96b34a3433a89287c477f90d0091776b3d5fdcc9",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-8907.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2011-04-05",
+  "files": [
+    {
+      "name": "2011_171 + 172-20_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzqkDtXBLaKfQPmkKLpoIOWDzafo1z8M2VLxT2K1BGbl0pUBmuVpNHQQ-9FiwZmX6&file_name=2011_171+%2b+172-20_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8924/2011_171---172-20_2011_NĐ-CP.pdf",
+      "sha256": "aa78bb5dcd398ef9be5a84f6d6383fb3acf801f210e985d6dc4c52379d6081f2",
+      "bytes": 265008,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

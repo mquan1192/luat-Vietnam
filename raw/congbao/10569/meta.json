@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-btp-10569.htm",
+  "fetched_at": "2026-12-13T15:31:29.899182617Z",
+  "page_sha256": "00f44f33161d09989d6b95f8f1d869502b3535eef8261167776d3b8e66fead7c",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2014",
+    "Ngày hiệu lực": "05/07/2014",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "15/2014/TT-BTP",
+    "Trích yếu": "hướng dẫn tìm gia đình thay thế ở nước ngoài cho trẻ em khuyết tật, trẻ em mắc bệnh hiểm nghèo, trẻ em từ 5 tuổi trở lên, hai trẻ em trở lên là anh chị em ruột cần tìm gia đình thay thế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-10559.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2014-06-10",
+  "files": [
+    {
+      "name": "2014_575 + 576-15_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoOkk1GbH6VFLfYj-WDHMz5ysSp3hwLSDkvOQNm2E35OsPk7P8iDwFFuYDsRo_rLc&file_name=2014_575+%2b+576-15_2014_TT-BTP.pdf",
+      "path": "raw/congbao/10569/2014_575---576-15_2014_TT-BTP.pdf",
+      "sha256": "6c1568676469cb773e9d20b4e7a34e3e0b16be2e517809b74ceabf9ae185969a",
+      "bytes": 383784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

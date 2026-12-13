@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8530",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2013-nd-cp-8530.htm",
+  "fetched_at": "2026-12-13T15:05:40.862976865Z",
+  "page_sha256": "ac1a2206d1cdbba0e984cce85ee3309b3813186551633d1dcf7de8ea2479699f",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/10/2013",
+    "Ngày hiệu lực": "18/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "115/2013/NĐ-CP",
+    "Trích yếu": "quy định về quản lý, bảo quản tang vật, phương tiện vi phạm hành chính bị tạm giữ, tịch thu theo thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-8529.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2013-10-19",
+  "files": [
+    {
+      "name": "2013_665 + 666-115_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRluX_FLSCcqKIIXccbdx5At4f1hGHPZwJc8g4t5VrEGDfcvc2c8t0NTTRh27Lbjg8&file_name=2013_665+%2b+666-115_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8530/2013_665---666-115_2013_NĐ-CP.pdf",
+      "sha256": "ed08086603d876f3058d7d539fa25373f6dc680f19f201fe49cdfc372e45baf0",
+      "bytes": 394758,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

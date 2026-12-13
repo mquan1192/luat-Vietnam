@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2011-tt-btc-4114.htm",
+  "fetched_at": "2026-12-13T15:37:55.993221241Z",
+  "page_sha256": "78f241705ed15a784254966c5a299979bca5fe1d0a5136e7aa1a23ad370fd791",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2011",
+    "Ngày hiệu lực": "10/05/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "37/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Nghị định số 85/2010/NĐ-CP ngày 02 tháng 8 năm 2010 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-9301.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2011-04-22",
+  "files": [
+    {
+      "name": "2011_217 + 218-37_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnci1c2Twh3681QUv6ceFt-U1ekwaT6BeYANE3R0sewhkTPtfRMPAb9om85_bMjFi&file_name=2011_217+%2b+218-37_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4114/2011_217---218-37_2011_TT-BTC.pdf",
+      "sha256": "d9aa3273731e6ff7c9ea487d0dbc183689e04583539f52516b95eb9611683ddf",
+      "bytes": 450306,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

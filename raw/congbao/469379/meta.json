@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469379",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2026-nd-cp-469379.htm",
+  "fetched_at": "2026-12-13T12:19:25.205292544Z",
+  "page_sha256": "33e786e657cf9449f5e3a210c01baba42e8be0e1ac1e9a5b476460479851a23a",
+  "attrs": {
+    "Công báo": "252",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2026",
+    "Ngày hiệu lực": "03/04/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "118/2026/NĐ-CP",
+    "Trích yếu": "Về cho vay của ngân sách trung ương cho chính phủ nước ngoài"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/252-47170.htm",
+  "cong_bao_title": "Công báo số 252 ngày 2026-04-27",
+  "files": [
+    {
+      "name": "2026_252_118/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwEoRXYtkdX_P1Q6B3lbtd-97JixEnPfHEzwe8a7B3TpNDv-kPzNDi9yj0F3dsgEs6i4McddsxMgtAdx3LIQNASg~~&file_name=2026_252_118%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469379/2026_252_118-2026-NĐ-CP.docx",
+      "sha256": "b94c2bf4e8aa0cb13fb210e2acadc04f17ea796bfd019465621b627c20ab00ef",
+      "bytes": 78943,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_252_118/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwEoRXYtkdX_P1Q6B3lbtd--AvvB0SYhiNp5E1esnsE4o2ly19est8t5gjOmNTxgj0ee2hgaB6rOrbDj1A0LfU1Q~~&file_name=2026_252_118%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

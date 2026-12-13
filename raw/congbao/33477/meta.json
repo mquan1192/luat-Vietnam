@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33477",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2021-nd-cp-33477.htm",
+  "fetched_at": "2026-12-13T13:20:02.470373168Z",
+  "page_sha256": "035363dc0e5ef3e5bccc248d57de8bbcaef47dac5c3c7b6409a58b8d09f72ced",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/2021/NĐ-CP",
+    "Trích yếu": "quy định thi hành Bộ luật Dân sự về bảo đảm thực hiện nghĩa vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-33482.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2021-03-31",
+  "files": [
+    {
+      "name": "2021_487 + 488_21-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkVrthEpJwjdpSdEpER_PHkSyEsRMrCnGKdzgXwnYmud_23IAHKgI6LU8plkgHQ0HFO3wf5QsGWi6xQ0i2DjnDA~~&file_name=2021_487+%2b+488_21-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33477/2021_487---488_21-2021-NĐ-CP.doc",
+      "sha256": "4a05e7cfa42b934c16f3d1b7665c11d2a8f690b473086bdbe3abd4caa0d88589",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_487 + 488_21-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkVrthEpJwjdpSdEpER_PHj5C4BTM7rUzct02dkmt2DMqlS6IKHXwClveBznOM1ZDC-1y4ElJpK_oYpy-ge4seg~~&file_name=2021_487+%2b+488_21-2021-N%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25491",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2018-nd-cp-25491.htm",
+  "fetched_at": "2026-12-13T13:46:26.509836750Z",
+  "page_sha256": "4b24154f9c382e40ef7defed9cdcd1a38a11c89e598ce4966ca9f434de6f0bef",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2018",
+    "Ngày hiệu lực": "04/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/2018/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-25489.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_91 + 92_03-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8BsK4UARzIJ9rowgxOGWVyDWmViMljSU_DNnu91Z97tZukKDklfsRTyT_eTLAjmG&file_name=2018_91+%2b+92_03-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_91 + 92_03-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8BsK4UARzIJ9rowgxOGWVyCLxFQQfsPJPedPOTch5PMvQMuzsLJi2sb3SvQvIuHu&file_name=2018_91+%2b+92_03-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25491/2018_91---92_03-2018-NĐ-CP.doc",
+      "sha256": "247bdd58ae426ef952ea5fdbb7a6dc7cc1fe440b72f32e6dbeee767fc32d927d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

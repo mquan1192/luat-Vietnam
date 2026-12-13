@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1831",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2010-nd-cp-1831.htm",
+  "fetched_at": "2026-12-13T14:39:17.080429820Z",
+  "page_sha256": "9a73471b17822133b40011e92ef0bcc7b81ddc2bc993e87adabaa11667be82be",
+  "attrs": {
+    "Công báo": "526 + 527",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/08/2010",
+    "Ngày hiệu lực": "10/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/2010/NĐ-CP",
+    "Trích yếu": "quy định chính sách đối với người lao động dôi dư khi sắp xếp lại công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/526-527-2307.htm",
+  "cong_bao_title": "Công báo số 526 + 527 ngày 2010-09-03",
+  "files": [
+    {
+      "name": "2010_526 + 527-91_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkP9ydnGXKpcalG8tldPskr8f44YpihIPktt_RVVmb1izmvgk_pSce_GOu84iw4Ah&file_name=2010_526+%2b+527-91_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1831/2010_526---527-91_2010_NĐ-CP.pdf",
+      "sha256": "c7880287663ca339080bb986cd04f81a4b895632ed912e4bf651c2bb3c144008",
+      "bytes": 334181,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

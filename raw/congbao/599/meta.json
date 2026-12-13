@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "599",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2013-nd-cp-599.htm",
+  "fetched_at": "2026-12-13T14:57:20.542059474Z",
+  "page_sha256": "40d5ae7b0e8273072de44e1be194010a588d8757e7ea0000836c0303be866601",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/08/2013",
+    "Ngày hiệu lực": "13/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "92/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều có hiệu lực từ ngày 01 tháng 7 năm 2013 của Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp và Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-7396.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2013-08-24",
+  "files": [
+    {
+      "name": "2013_495 + 496-92_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJZtd5q02bDOBNHe2u-_e_LK4GWyhompPGCXu5ecug-8f0568GOYnj3EfMEDuiZHd&file_name=2013_495+%2b+496-92_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/599/2013_495---496-92_2013_NĐ-CP.pdf",
+      "sha256": "50f88683617ddbeecae5fd092e4c6106810a7948a37d21aeb7e797c22d62c5a9",
+      "bytes": 361605,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

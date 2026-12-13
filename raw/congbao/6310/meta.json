@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6310",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm",
+  "fetched_at": "2026-12-13T14:38:58.852162676Z",
+  "page_sha256": "6d8f28b2c60af6f7a546ce05afb877f9c8de33d7b73eaf83185fe50b8c86bc87",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "31/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "176/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-10153.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2013-12-06",
+  "files": [
+    {
+      "name": "2013_871 + 872-176_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHGhT6VVzUzatF9VNZVXAtocMN1xB3tsZD5afYlwOIbYAb1agaRtp_9lomvWdsNXn&file_name=2013_871+%2b+872-176_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6310/2013_871---872-176_2013_NĐ-CP.pdf",
+      "sha256": "da49baa899e6834773ca492c2d444668aa8ccd88704cd87ec3db5d2bb5a3a299",
+      "bytes": 888667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

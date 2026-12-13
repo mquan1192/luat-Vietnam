@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29410",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2019-nd-cp-29410.htm",
+  "fetched_at": "2026-12-13T13:32:40.478534966Z",
+  "page_sha256": "216776d5cf33d4719ffd7f9f0b3728a2c49e54578fcc868b6b719884f6d8d003",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/08/2019",
+    "Ngày hiệu lực": "01/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "68/2019/NĐ-CP",
+    "Trích yếu": "về quản lý chi phí đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-29409.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2019-08-18",
+  "files": [
+    {
+      "name": "2019_623 + 624_68-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzULpn3keNAEG28HSboEILYRIdcGLbJa4cGyVXAur9e9KI6KLUUdYrN-Mp28hBhlEp-m4bUq9GTKtBe6nYsW4ZQ~~&file_name=2019_623+%2b+624_68-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_623 + 624_68-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzULpn3keNAEG28HSboEILRS4Y0l-btqFRUL_0bVmvlg6xwdnDcV0_Kgsu5vOY3Yuk96LnOAHfIQMgjr_JUvB9w~~&file_name=2019_623+%2b+624_68-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29410/2019_623---624_68-2019-NĐ-CP.doc",
+      "sha256": "429b06c84112ba7770bf97be93df748bcc547164ca4f1ec28bbb5aaa5c3614a8",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

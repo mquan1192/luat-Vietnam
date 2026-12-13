@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46311",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-255-2025-nd-cp-46311.htm",
+  "fetched_at": "2026-12-13T12:31:04.463923401Z",
+  "page_sha256": "d50a162545c7128d940c72590b374d79465f4ee575ccdc25f51e8e66dc30cadc",
+  "attrs": {
+    "Công báo": "1437 + 1438",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/09/2025",
+    "Ngày hiệu lực": "15/11/2021",
+    "Người ký": "LÊ THÀNH LONG - Mai Văn Chính",
+    "Số, ký hiệu": "255/2025/NĐ-CP",
+    "Trích yếu": "xác định các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1437-1438-46309.htm",
+  "cong_bao_title": "Công báo số 1437 + 1438 ngày 2025-10-11",
+  "files": [
+    {
+      "name": "2025_1437 + 1438_255-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2YBur83tAQluO66WjrqC87p-k-sEZXZbSgXEYDT-FXz37h1eFK1FKptzrn45NHWOjW4i599_CyH-k4Sz8Dd6uw~~&file_name=2025_1437+%2b+1438_255-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1437 + 1438_255-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2YBur83tAQluO66WjrqC83dhW18wyzBvLo1e7Nw2ZRvoVa-r9xVJac4O4cMKXcc-y9eVSokqseHHF5SE0XR2Ww~~&file_name=2025_1437+%2b+1438_255-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46311/2025_1437---1438_255-2025-NĐ-CP.doc",
+      "sha256": "475eef35cc91ae78358b38737c5fb5d6af43ad1e393379670d1e0719cede5912",
+      "bytes": 3214336,
+      "content_type": "application/msword"
+    }
+  ]
+}

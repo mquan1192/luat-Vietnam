@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3835",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2014-nd-cp-3835.htm",
+  "fetched_at": "2026-12-13T14:43:15.684839400Z",
+  "page_sha256": "587e2460fd7b78b828da28a42221caeb73d71cfb5c627f388cefee1a9549451e",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2014",
+    "Ngày hiệu lực": "31/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "117/2014/NĐ-CP",
+    "Trích yếu": "quy định về Y tế xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-15122.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2014-12-21",
+  "files": [
+    {
+      "name": "2014_1073+1074-117_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe6tns9J7FIlXEZQqmkmq_5ECU6ZzXNrdAhEFfPoJWUXSkop4QvLtvxylgUs3PfuyLMkkshLbmFHrkoqjloG53w~~&file_name=2014_1073%2b1074-117_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3835/2014_1073-1074-117_2014_NĐ-CP.pdf",
+      "sha256": "e4bf9f1c40e8d9c18f12216301bba70385e5c8ec6c759db016c35df14d537d15",
+      "bytes": 301171,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

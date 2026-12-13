@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21283",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-156-2016-tt-btc-21283.htm",
+  "fetched_at": "2026-12-13T15:11:54.959091937Z",
+  "page_sha256": "cd346093e441c82c217b82dcddf43965b0a27d4b41d8194cf353148ca86db7a6",
+  "attrs": {
+    "Công báo": "1179+1180",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "156/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy chứng nhận đăng ký hoạt động bán hàng đa cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11791180-21277.htm",
+  "cong_bao_title": "Công báo số 1179+1180 ngày 2016-11-16",
+  "files": [
+    {
+      "name": "156_2016_TT-BTC(15805).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3oPFUXC3pJqhVZuOOyTMIi-zAUVSa6eAvikzd15AZhRl32CypC-mXTOmZURhGRq&file_name=156_2016_TT-BTC(15805).pdf",
+      "path": "raw/congbao/21283/156_2016_TT-BTC-15805-.pdf",
+      "sha256": "7b106c152a071ec9221c4b7eb0ec2e3f8de8511b6fd97fa20138893313e1097c",
+      "bytes": 280014,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

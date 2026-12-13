@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24846",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2017-nd-cp-24846.htm",
+  "fetched_at": "2026-12-13T13:51:27.570988311Z",
+  "page_sha256": "091fd279bb6e11999c2385ba164400f5e9b633bf3294a56fbc9a6feb9cf41a7d",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "111/2017/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức đào tạo thực hành trong đào tạo khối ngành sức khỏe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-24844.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2017-10-14",
+  "files": [
+    {
+      "name": "2017_769 + 770_111-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-BVj6H9sjx0AUTRIOM0Qg1sOYoAYI7OIeTMdmLLznajLMz1mNstRtemSLtjdcMagVuv228byC-cwCHTjQW_WA~~&file_name=2017_769+%2b+770_111-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_769 + 770_111-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-BVj6H9sjx0AUTRIOM0QrdYOyk5e5pIAaEtfzki8UdDDVCnHiX1ArM_pgDlHjv8ORzqs-GUOXu_2tuJlzeVqg~~&file_name=2017_769+%2b+770_111-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24846/2017_769---770_111-2017-NĐ-CP.doc",
+      "sha256": "1f0b9362f7c7920f1734053fa9c453b0f1d75eb2b963be6b061c215d689d51dd",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

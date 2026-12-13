@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7653",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-22-2015-nd-cp-7653.htm",
+  "fetched_at": "2026-12-13T14:42:41.523430354Z",
+  "page_sha256": "a1123c07e35a1c522076370bcabe885fe92d22add137e074bbc3400f6c7ccff0",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/02/2015",
+    "Ngày hiệu lực": "06/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Phá sản về Quản tài viên và hành nghề quản lý, thanh lý tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-7648.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2015-03-14",
+  "files": [
+    {
+      "name": "2015_353 + 354-22_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREEMjbS1c7Tl-GhS_u05E91ryodTKM2Dc6QzElT3Wgn0JsBpw8lFOhP3jOl5Ge_qv&file_name=2015_353+%2b+354-22_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7653/2015_353---354-22_2015_NĐ-CP.pdf",
+      "sha256": "298d0cec48bb93ab3d8b0e074d67f08b8d49b70a1d9dbd89cc6399513659b9de",
+      "bytes": 483361,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

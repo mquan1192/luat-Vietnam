@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1845",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2011-nd-cp-1845.htm",
+  "fetched_at": "2026-12-13T13:58:20.541799035Z",
+  "page_sha256": "b1168450e42e2c560180f882445f62c3e2a666100f2548085afd774c808be81b",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/08/2011",
+    "Ngày hiệu lực": "20/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2011/NĐ-CP",
+    "Trích yếu": "về tín dụng đầu tư và tín dụng xuất khẩu của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-75_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4ip0pjWVhuDCmg-s02U7ksWT1yP5bjnHrkqzToTuo53Kd2JFwrtoixbxCoyp-aQB&file_name=2011_495+%2b+496-75_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1845/2011_495---496-75_2011_NĐ-CP.pdf",
+      "sha256": "185ad7ba7ee6db866a04711eec46b0d7c931c53bf0f4e0c0c96f011fe996ba9b",
+      "bytes": 323715,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

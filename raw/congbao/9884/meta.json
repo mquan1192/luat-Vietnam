@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9884",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2013-nd-cp-9884.htm",
+  "fetched_at": "2026-12-13T14:23:23.277031911Z",
+  "page_sha256": "ff98b50985bd65fc6df3766a4e5e132b241a27526ffd84fd798465d3e3143c2a",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "31/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "163/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực hóa chất, phân bón và vật liệu nổ công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-9882.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_841 + 842-163_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSGP9E7mFVWM3fRikXH3Ztkyc22xakrrNrW8wi5CCu_ywFjUqGjfUnFszU3h4HIh2&file_name=2013_841+%2b+842-163_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9884/2013_841---842-163_2013_NĐ-CP.pdf",
+      "sha256": "b3b3d8d50609e928c279738fe37fec21cedaf33bf3d68fda8a5a083e6be8fe48",
+      "bytes": 508257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

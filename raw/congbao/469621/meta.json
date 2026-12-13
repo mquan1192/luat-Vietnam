@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469621",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2026-nd-cp-469621.htm",
+  "fetched_at": "2026-12-13T12:17:14.701531861Z",
+  "page_sha256": "066d72ff89bf8ba33f718ae8f0b50b922bd85bc5c730be66794ef7e11cd736d2",
+  "attrs": {
+    "Công báo": "311",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày hiệu lực": "15/07/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "180/2026/NĐ-CP",
+    "Trích yếu": "Quy định về dịch vụ hấp thụ và lưu giữ các-bon của rừng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-47230.htm",
+  "cong_bao_title": "Công báo số 311 ngày 2026-06-06",
+  "files": [
+    {
+      "name": "2026_311_180/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwE0e12fBo_Ezgj6cGvumK-T80GNBEBp5_nG6M5VuwUWt_iUeWPbDcLLhTyX9zUrd4uXmVMISFUbceIhphN_poLQ~~&file_name=2026_311_180%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469621/2026_311_180-2026-NĐ-CP.docx",
+      "sha256": "1c1a9537d47af9740cb928929d03cabfe1097f2ee9280dcace34c8a250c64940",
+      "bytes": 248016,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_311_180/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwE0e12fBo_Ezgj6cGvumK-UZMkjx_SDixgZrUhwy7KSyEnlG2CNDE2NHz82C0D0OoxmiGngWJVkPtkJyW5VoSLg~~&file_name=2026_311_180%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

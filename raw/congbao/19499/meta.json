@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2016-tt-btc-19499.htm",
+  "fetched_at": "2026-12-13T15:12:16.955361757Z",
+  "page_sha256": "ce1b814b2a4dc0f5356a2142dee4a9f14a7a7d0e3b19773ce155a4983c95df8e",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2016",
+    "Ngày hiệu lực": "16/05/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "59/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý sử dụng phí, lệ phí áp dụng tại cảng, bến thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-19483.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2016-04-25",
+  "files": [
+    {
+      "name": "59_2016_TT-BTC(14010).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNQvX4MRcm8Yik8hpsyn2M_9RDH1rehxf3wb0GizhzQgED0id8mzD4bLJLvZ7e-66&file_name=59_2016_TT-BTC(14010).pdf",
+      "path": "raw/congbao/19499/59_2016_TT-BTC-14010-.pdf",
+      "sha256": "95abbbc48415bf5d8f348fa61d90d83d030dce3ba71f44233d5d7eec26b3d0f4",
+      "bytes": 315185,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

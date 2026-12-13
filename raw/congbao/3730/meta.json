@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3730",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2014-nd-cp-3730.htm",
+  "fetched_at": "2026-12-13T14:25:25.032049559Z",
+  "page_sha256": "23a32d9cfe3a5f69bbee94ed9b0518dbf6ed569e9d455a2307503726c8caba24",
+  "attrs": {
+    "Công báo": "747 + 748",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/07/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "76/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/747-748-12230.htm",
+  "cong_bao_title": "Công báo số 747 + 748 ngày 2014-08-11",
+  "files": [
+    {
+      "name": "2014_747 + 748-76_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-mn1kRdwBf2G1fO22d5xKK4mS6l6tXnNWvrNLfZcZ1hWG75Ee-hcpVWu_JRUyzqz&file_name=2014_747+%2b+748-76_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3730/2014_747---748-76_2014_NĐ-CP.pdf",
+      "sha256": "807bfc9674240ad16b22e67d705024c1fc706cd7c5eae5f34ade688c1e882331",
+      "bytes": 413563,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22541",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2017-nd-cp-22541.htm",
+  "fetched_at": "2026-12-13T13:54:01.236003907Z",
+  "page_sha256": "1a27969a5972ec1a453b2a5e78a66dac4e0b8c6f2d90a12b9b39831a272e64d4",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/03/2017",
+    "Ngày hiệu lực": "05/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2017/NĐ-CP",
+    "Trích yếu": "quy định tổ chức, hoạt động ứng phó sự cố, thiên tai và tìm kiếm cứu nạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-22539.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2017-04-01",
+  "files": [
+    {
+      "name": "30_2017_NĐ-CP(17054).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSL121at2rNGwewR_C6OnXzqEaPp2FfcDJ5tiNZ470xaVFGPH8sUmVQKiAM9aMubE&file_name=30_2017_N%c4%90-CP(17054).pdf",
+      "path": "raw/congbao/22541/30_2017_NĐ-CP-17054-.pdf",
+      "sha256": "81b0d1a1fa3a7c211e17f81bbea432cd847c2a4d2575c813f161fe0e857f5706",
+      "bytes": 542842,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

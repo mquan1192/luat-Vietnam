@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2016-tt-nhnn-22207.htm",
+  "fetched_at": "2026-12-13T14:25:57.461844408Z",
+  "page_sha256": "05d3c351f6f782c2e87ff719e57d8593c57457ebb91ff901ace10af7123247cc",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "37/2016/TT-NHNN",
+    "Trích yếu": "quy định về việc quản lý, vận hành và sử dụng Hệ thống Thanh toán điện tử liên ngân hàng Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-22205.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2017-02-10",
+  "files": [
+    {
+      "name": "37_2016_TT-NHNN(16744).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrvCzjK0-BMD0Za9Qxk9_DR15P7d2Ob7hhrYR2SaFJrW6xyCGI20j04e50zwxx06q&file_name=37_2016_TT-NHNN(16744).pdf",
+      "path": "raw/congbao/22207/37_2016_TT-NHNN-16744-.pdf",
+      "sha256": "86b3374cce494b319b141410a4bcb436ea3dc6b0be3fe70a8fd8a726c316ada4",
+      "bytes": 1459385,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

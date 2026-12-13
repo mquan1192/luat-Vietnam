@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27141",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2018-nd-cp-27141.htm",
+  "fetched_at": "2026-12-13T13:41:08.074913481Z",
+  "page_sha256": "4e5cc43649609f95d97a32709d3658e54dd2829743966486ef1f59be0eed8be2",
+  "attrs": {
+    "Công báo": "887 + 888",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/08/2018",
+    "Ngày hiệu lực": "01/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "107/2018/NĐ-CP",
+    "Trích yếu": "về kinh doanh xuất khẩu gạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/887-888-27140.htm",
+  "cong_bao_title": "Công báo số 887 + 888 ngày 2018-08-29",
+  "files": [
+    {
+      "name": "2018_887 + 888_107-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbPI5ep0XglLZEqZp89b4RQrjHAYWt0Wjw49GhLN7RWuVpWKtxH3aIRbVa3vzz8wGAPn8-OOg-koaEPCw6Pc3HQ~~&file_name=2018_887+%2b+888_107-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_887 + 888_107-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbPI5ep0XglLZEqZp89b4Rc6Bh6VqB08WGjEL1LjB7h5maQGnIBBfKJK428_O9R1yJqQL84RJEV_Xodx3aAfWVw~~&file_name=2018_887+%2b+888_107-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27141/2018_887---888_107-2018-NĐ-CP.doc",
+      "sha256": "fe31893e2f89479a14d065efbd87f4ce8fcff1640e282ed957863bc91aa04de3",
+      "bytes": 758272,
+      "content_type": "application/msword"
+    }
+  ]
+}

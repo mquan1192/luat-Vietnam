@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468866",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2026-nd-cp-468866.htm",
+  "fetched_at": "2026-12-13T12:23:54.250098734Z",
+  "page_sha256": "1ab9e2a8583287fdbcd2e010c3e1f313280a998ccab500b6b01a83744f097045",
+  "attrs": {
+    "Công báo": "91",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/01/2026",
+    "Ngày hiệu lực": "25/01/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "40/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Thủy lợi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-46989.htm",
+  "cong_bao_title": "Công báo số 91 ngày 2026-02-09",
+  "files": [
+    {
+      "name": "2026_91_40/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDsKNrFK-Rj-_sFslbj9AXuQaAMl488E-wG230IUDPFFJQI-UUnVNOgwVT1broCBL&file_name=2026_91_40%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468866/2026_91_40-2026-NĐ-CP.docx",
+      "sha256": "4fd286356dd8a70c3b6732cc267532474f242b8e16342d0f23ed91f194a80fec",
+      "bytes": 92573,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_91_40/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRidESdp6bPxRY7RhaBOEN9iRmXkd4tBEWGRSjg8VN8pvUcJ7-eIzfjpiIrutJkT-&file_name=2026_91_40%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

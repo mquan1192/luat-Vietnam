@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "948",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-127-2013-nd-cp-948.htm",
+  "fetched_at": "2026-12-13T14:28:27.752733933Z",
+  "page_sha256": "1a218cbe4eb8516fea9e647f362d57a448c6f864af0fb2499b06b4cf5c7ae83b",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "127/2013/NĐ-CP",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-8808.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2013-10-29",
+  "files": [
+    {
+      "name": "2013_709 + 710-127_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2LWe-J8KRAT1E48RnO-rmBlDUoWpymDdlsB1f3HgzEIwnKkSUAujeUYSjgv3RCm&file_name=2013_709+%2b+710-127_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/948/2013_709---710-127_2013_NĐ-CP.pdf",
+      "sha256": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271",
+      "bytes": 696166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

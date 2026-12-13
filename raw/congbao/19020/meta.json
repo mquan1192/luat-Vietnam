@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-58-2015-ttlt-byt-btnmt-19020.htm",
+  "fetched_at": "2026-12-13T15:37:08.531599618Z",
+  "page_sha256": "e5997a6c26009bdf5724b7a21e4aa671cf3b9c4d899e547ea317ad3e9b5431aa",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN - NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "58/2015/TTLT-BYT-BTNMT",
+    "Trích yếu": "quy định về quản lý chất thải y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-19016.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2016-02-12",
+  "files": [
+    {
+      "name": "58_2015_TTLT-BYT-BTNMT(13587).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFeW7SKWbeL8XDMf-heqMj4jXhG3-1fBtC9xLJicNjiPq2QtW5rdcjO4EFZhvxudR9nRoqtwma3u-YYv22SmsA~~&file_name=58_2015_TTLT-BYT-BTNMT(13587).pdf",
+      "path": "raw/congbao/19020/58_2015_TTLT-BYT-BTNMT-13587-.pdf",
+      "sha256": "b6f1230d45c90d06bc50ecd4c73888065da090910cf2f6196a9f7129bf809c2c",
+      "bytes": 579170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

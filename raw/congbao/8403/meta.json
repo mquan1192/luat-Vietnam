@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8403",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-131-2013-tt-btc-8403.htm",
+  "fetched_at": "2026-12-13T15:34:01.594596919Z",
+  "page_sha256": "e1ffc4424a0ef749d5fc18cdfba8ebcaac077fafc1bbac7f6743941724dd04c3",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2013",
+    "Ngày hiệu lực": "05/11/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "131/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí qua phà Đại Ngãi (thuộc Cụm phà Vàm Cống)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-8398.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2013-10-06",
+  "files": [
+    {
+      "name": "2013_639 + 640-131_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPz-lBKnKEP1ZtU422MFRkqb_ZeOykXPNpqenEyR3FFGWU7YC6vSNSKTykpmivpC6&file_name=2013_639+%2b+640-131_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8403/2013_639---640-131_2013_TT-BTC.pdf",
+      "sha256": "ada585b3f52c70f31c0bd239b8706faa12bf7463337ffe9b7a02b58a1fd0ec7b",
+      "bytes": 325340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "598",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2011-nd-cp-598.htm",
+  "fetched_at": "2026-12-13T14:57:58.348335244Z",
+  "page_sha256": "b7c3a706d8920d995ab5244e33d8347d784c83e1abaa3b1e408df4b782e9bf66",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "121/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 123/2008/NĐ-CP ngày 08 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-13934.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2012-01-06",
+  "files": [
+    {
+      "name": "2012_55 + 56-121_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZPEt2TYfr406RNCJyFdIGieBQw38HTnu5ygxm_vuYIbs6wTiRuxZchl8YKUhWnr&file_name=2012_55+%2b+56-121_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/598/2012_55---56-121_2011_NĐ-CP.pdf",
+      "sha256": "fff8d716ba86746d34b17c4ade34a3071c0e30bb5c2963e3019ae3243ca6027b",
+      "bytes": 274744,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18101",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2015-nd-cp-18101.htm",
+  "fetched_at": "2026-12-13T14:29:18.971100211Z",
+  "page_sha256": "861bbd14bdef3d831c6570e2a97716a8d653c3602c5cc10b30ec6aecb5d17ac9",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "115/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-18095.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2015-11-29",
+  "files": [
+    {
+      "name": "115_2015_NĐ-CP(12706).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmbV5clL0bh-oUfeykax2Ml3gHRFTiVrFzrLy0TcjQlGSzwn4_jIRPrNedAY0beSi&file_name=115_2015_N%c4%90-CP(12706).pdf",
+      "path": "raw/congbao/18101/115_2015_NĐ-CP-12706-.pdf",
+      "sha256": "6d3d4dc684c8df3b1b869d09f34e632a73c967715898b1faf89bd65e20263519",
+      "bytes": 522386,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

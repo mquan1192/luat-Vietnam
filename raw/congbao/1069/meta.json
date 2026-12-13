@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1069",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-71-2010-qd-ttg-1069.htm",
+  "fetched_at": "2026-12-13T14:42:05.795099819Z",
+  "page_sha256": "c66f97f9c160613ce8ee419afec7fb7f143ec10176308514ad33d2cbffc50dc8",
+  "attrs": {
+    "Công báo": "686 + 687",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/11/2010",
+    "Ngày hiệu lực": "15/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "71/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế thí điểm đầu tư theo hình thức đối tác công - tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/686-687-4995.htm",
+  "cong_bao_title": "Công báo số 686 + 687 ngày 2010-11-21",
+  "files": [
+    {
+      "name": "2010_686 + 687-71_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmXhIQ5QKPRdjd05vAUZNWHBcGH37h0oAvLv34vwa_aXR6UhhnqpIFs7ePSKa0Bg8&file_name=2010_686+%2b+687-71_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1069/2010_686---687-71_2010_QĐ-TTg.pdf",
+      "sha256": "0ed7d9b4707dfa06a4a4a003fb101f7311aa264773c438f055f73257a2435272",
+      "bytes": 378355,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

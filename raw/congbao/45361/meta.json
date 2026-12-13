@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45361",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-170-2025-nd-cp-45361.htm",
+  "fetched_at": "2026-12-13T12:37:08.059110579Z",
+  "page_sha256": "a25737aa74ef2e84cc98e06431debbe54cf3e3a15882265660cfa320f2d28696",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "170/2025/NĐ-CP",
+    "Trích yếu": "quy định về tuyển dụng, sử dụng và quản lý công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-45360.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2025-07-15",
+  "files": [
+    {
+      "name": "2025_891 + 892_170-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYuSEbflEcpxeDhubIoRaLnHV1Qw-9xk3FmgfJvGbpZG-eKeqzL_Y2P3kfQ7mkg2EFkjfVgoMCuW_2tqfOZMOGA~~&file_name=2025_891+%2b+892_170-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_891 + 892_170-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYuSEbflEcpxeDhubIoRaLm_a6SGgNwqBNAzce0JdLvX4XlK0TQanzEUi82yUsLeETCJN9iDRIQ8sB2n1jIVS1w~~&file_name=2025_891+%2b+892_170-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45361/2025_891---892_170-2025-NĐ-CP.doc",
+      "sha256": "b2faba1e1712b275bab37acf9b10c10b3deef7438f2ca9614fc6ea257981e883",
+      "bytes": 485888,
+      "content_type": "application/msword"
+    }
+  ]
+}

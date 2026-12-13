@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4717",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2012-nd-cp-4717.htm",
+  "fetched_at": "2026-12-13T15:24:44.575876695Z",
+  "page_sha256": "dacb72ba9e7282857650461e52e12e02cd44f25f5d22a3ddc1cbaec6fcd70ef4",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/04/2012",
+    "Ngày hiệu lực": "20/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "26/2012/NĐ-CP",
+    "Trích yếu": "quy định trình tự, thủ tục, thẩm quyền và kinh phí phục vụ việc tiếp nhận, thu gom, phân loại, bảo quản, thanh lý, tiêu hủy vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-15544.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2012-04-16",
+  "files": [
+    {
+      "name": "2012_327 + 328-26_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Ir6NNDuQWoUZgzxVtKnWREwgi6JlzGtQri9-G-7Db9HRD-VI4vQjysFqb5kfon7&file_name=2012_327+%2b+328-26_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4717/2012_327---328-26_2012_NĐ-CP.pdf",
+      "sha256": "a5601334bfdeeaa98f408974451ab348cfc4bf60f88185bde8fa67143ac4b9af",
+      "bytes": 268807,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

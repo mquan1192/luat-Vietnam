@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24887",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2017-nd-cp-24887.htm",
+  "fetched_at": "2026-12-13T13:51:20.373182094Z",
+  "page_sha256": "1d23ae41eb47406aea394866508e8bafac8088cb5a1164b8e6ea4a9517e1a4a7",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/10/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "114/2017/NĐ-CP",
+    "Trích yếu": "quy định về Đồn biên phòng thuộc vùng sâu, vùng xa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-24886.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2017-10-20",
+  "files": [
+    {
+      "name": "2017_787 + 788_114-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpeQPJU_Y7QvAk9PZoPMCmGT3SxX2fVzPpDfWXac5_MTv907vs8ob8a-teK6FbeWZ1KK5PvS4MIQSBAPRIKnGg~~&file_name=2017_787+%2b+788_114-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_787 + 788_114-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpeQPJU_Y7QvAk9PZoPMCtbxANdVrb0fiylvx9h7PdteBc51brRH7vE1BhBtwVbJuRkGczQP6mjMVfJg_ICq1w~~&file_name=2017_787+%2b+788_114-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24887/2017_787---788_114-2017-NĐ-CP.doc",
+      "sha256": "7e8a94ee25c88d7e86d520611ff6e9294ed5236f8f6c0204f7c6c38d46421112",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

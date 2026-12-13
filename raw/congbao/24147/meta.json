@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24147",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-78-2017-nd-cp-24147.htm",
+  "fetched_at": "2026-12-13T13:54:26.155731287Z",
+  "page_sha256": "6a7451f33a1dfa3af2ff8ac656c5608566d1179c2eb82ca0e0c52575d0d88b0b",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/07/2017",
+    "Ngày hiệu lực": "20/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "78/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 120/2007/NĐ-CP ngày 23 tháng 7 năm 2007 của Chính phủ hướng dẫn thi hành một số điều của Luật thanh niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_78-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudNRQ-ZnBKGDTgK6UlwqhJ9u8z-cCOifjsmX8rb7DHiY5V6AYVlDApo2H1GwM1K0J-WbtGjerbUcFXAsIq7hEA~~&file_name=2017_495+%2b+496_78-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_495 + 496_78-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudNRQ-ZnBKGDTgK6UlwqhFjggc7mupNr9ZAskPE8erhg2_fGXdCBoQ_a40sIbZBmoRM1Q2ilsljdkwTSV1Ltdg~~&file_name=2017_495+%2b+496_78-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24147/2017_495---496_78-2017-NĐ-CP.doc",
+      "sha256": "7c7fdce32fbf113e596b434899bf038ec981819d900872d43d68371272ff7701",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

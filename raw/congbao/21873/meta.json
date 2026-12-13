@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21873",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-234-2016-tt-btc-21873.htm",
+  "fetched_at": "2026-12-13T14:03:20.847086704Z",
+  "page_sha256": "df252822f0f4ffae9aeeef0ffa4b914b1098c145c098f84c50d1ba38c565d23d",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "234/2016/TT-BTC",
+    "Trích yếu": "quy định về giá dịch vụ kiểm định an toàn kỹ thuật và chất lượng tàu biển, công trình biển; sản phẩm công nghiệp lắp đặt trên tàu biển, công trình biển; đánh giá, chứng nhận hệ thống quản lý an toàn và phê duyệt, kiểm tra, đánh giá, chứng nhận lao động hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-21872.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2017-01-14",
+  "files": [
+    {
+      "name": "234_2016_TT-BTC(16351).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQA0s5QVK9ftHQTKr-l6PmmcDdtlGrPXcZDk53mVSTdjxRHwAUPAVoiOGe8GImZaW&file_name=234_2016_TT-BTC(16351).pdf",
+      "path": "raw/congbao/21873/234_2016_TT-BTC-16351-.pdf",
+      "sha256": "02042a7ac66c1e1168c95a33f5bc49ee9f50f3658c5571305e31f48790c018a5",
+      "bytes": 1037755,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

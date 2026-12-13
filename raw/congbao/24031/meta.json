@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24031",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2017-nd-cp-24031.htm",
+  "fetched_at": "2026-12-13T13:54:57.269040140Z",
+  "page_sha256": "58e4fe91f4f9d5c0a7a3eedfc62638dee491e93d1ef57ac5f65d0e029a43a3d8",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "73/2017/NĐ-CP",
+    "Trích yếu": "về thu thập, quản lý, khai thác và sử dụng thông tin, dữ liệu tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-24030.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2017-06-28",
+  "files": [
+    {
+      "name": "2017_469 + 470_73-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDNCnP3g4X46u3dLRdLV0VjISh80r1h_TEB2fcjDYK_M2dDVbH5wTR4vgETivTWqs8kIa1GAOu9Z80fAgGnLFzw~~&file_name=2017_469+%2b+470_73-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_469 + 470_73-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDNCnP3g4X46u3dLRdLV0VhnImD9nZbt4ua0kUa8vnAKWk5MOY1KEVneqEa3TINjY4-0nRjGWPBuyQCO4R2FzMg~~&file_name=2017_469+%2b+470_73-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24031/2017_469---470_73-2017-NĐ-CP.doc",
+      "sha256": "572ffbd749dd90c14be583732fd1e839bfc694123cea8451c26715a664035acc",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

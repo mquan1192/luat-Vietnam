@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5206",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-145-2013-nd-cp-5206.htm",
+  "fetched_at": "2026-12-13T13:53:28.367940079Z",
+  "page_sha256": "2f7f16122e90121584129e1ffea74030611912fcbd86c6e9c50d6023025405f5",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/10/2013",
+    "Ngày hiệu lực": "16/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "145/2013/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức ngày kỷ niệm; nghi thức trao tặng, đón nhận hình thức khen thưởng, danh hiệu thi đua; nghi lễ đối ngoại và đón, tiếp khách nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-9180.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_783 + 784-145_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9qxjgOfs286afE52LQcdUBKb2ol-M-sbDp_4KxodC6fcs7vW-uBBpixHynx_kxMB&file_name=2013_783+%2b+784-145_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5206/2013_783---784-145_2013_NĐ-CP.pdf",
+      "sha256": "221a6dd8e47d06b5b595c33f6790029929f0bb1f1d1ff7f5e3620bd07a087236",
+      "bytes": 656538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

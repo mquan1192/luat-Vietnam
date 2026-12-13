@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24293",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2017-nd-cp-24293.htm",
+  "fetched_at": "2026-12-13T13:54:12.301974920Z",
+  "page_sha256": "8f1a35cbc6b034413852207981f1573cd08a1e87efa54bd26903bcb1066b0ab8",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "82/2017/NĐ-CP",
+    "Trích yếu": "quy định về phương pháp tính, mức thu tiền cấp quyền khai thác tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-24291.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2017-07-29",
+  "files": [
+    {
+      "name": "2017_525 + 526_82-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQH0RjBn2PHyV5LE9-LLjaIBav_JfRtaWsPSkThwhWbwZclAV_yMJEMISQEdudImSXd7Ndutarvkw8jU-z9gqwg~~&file_name=2017_525+%2b+526_82-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_525 + 526_82-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQH0RjBn2PHyV5LE9-LLjaJvkb5Gl5esiz9ZXnrH1LLfm0rXcLMdO6HZ-GwMydhES8cyqPGaGkSMFiRhJKldEbg~~&file_name=2017_525+%2b+526_82-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24293/2017_525---526_82-2017-NĐ-CP.doc",
+      "sha256": "031998f0923d550a59af9238ed7670ccb1b7301e5502fd36241f7c8c358bd885",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

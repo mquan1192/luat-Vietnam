@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21535",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-202-2016-tt-btc-21535.htm",
+  "fetched_at": "2026-12-13T15:10:31.132559500Z",
+  "page_sha256": "bef311ce709d95caa3e1d84c2436f41a4286e61eb0e876c574b54f6b74e96554",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "202/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "202_2016_TT-BTC(16043).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHvlmzK0N3_N1mPRa7Uug7nWg1otyhUzLk_LboSrWYi0-4ormrVJbk-BcB8WBxFUA&file_name=202_2016_TT-BTC(16043).pdf",
+      "path": "raw/congbao/21535/202_2016_TT-BTC-16043-.pdf",
+      "sha256": "e57bf8d5dd2c138704a0abc738734e75c00deee58d49deb61c9c6d2c20b64cc5",
+      "bytes": 297291,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

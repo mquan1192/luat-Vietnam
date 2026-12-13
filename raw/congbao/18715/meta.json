@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-18715.htm",
+  "fetched_at": "2026-12-13T14:36:34.369874888Z",
+  "page_sha256": "73f29b8869cadfcf208f9b5a770b97ed6c687d68effe7f0a6e12b456038e4ca2",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/01/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "về những nhiệm vụ, giải pháp chủ yếu chỉ đạo điều hành thực hiện kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-18707.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2016-01-22",
+  "files": [
+    {
+      "name": "01_NQ-CP(13333).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbkI6GXT0zlh16Jo7LvX1Ttjmk99NVP5il9VdwBqxZrAlCMJY_oiSoTTGEoyYpZL_&file_name=01_NQ-CP(13333).pdf",
+      "path": "raw/congbao/18715/01_NQ-CP-13333-.pdf",
+      "sha256": "f5e3b92f9871d1428549a97faf61fa19e48253012dce3211e41dcb95c63661cd",
+      "bytes": 935995,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

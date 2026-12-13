@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11197",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2015-tt-btc-11197.htm",
+  "fetched_at": "2026-12-13T15:12:50.008022491Z",
+  "page_sha256": "82a0ab6489cacb87f5d09aadf935b451901ec25fa78f57a77c8f24792c36e808",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2015",
+    "Ngày hiệu lực": "08/06/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "54/2015/TT-BTC",
+    "Trích yếu": "quy định thu phí sát hạch bổ nhiệm công chứng viên; lệ phí cấp thẻ công chứng viên, cấp giấy đăng ký hoạt động Văn phòng công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-11184.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2015-05-14",
+  "files": [
+    {
+      "name": "2015_547 + 548-54_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjsPkH4kUcL9v4zGAaq8m4zUS_SF3BQx1xbsqArrzsWMkhSXDGIqZ0hyaozCah9tN&file_name=2015_547+%2b+548-54_2015_TT-BTC.pdf",
+      "path": "raw/congbao/11197/2015_547---548-54_2015_TT-BTC.pdf",
+      "sha256": "e47e09bd76f5f7a9bb0b35b18c6681205031003748e11f8fec88f5f885b5f556",
+      "bytes": 291949,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

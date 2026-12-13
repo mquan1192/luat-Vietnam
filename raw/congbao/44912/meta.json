@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "44912",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2025-nd-cp-44912.htm",
+  "fetched_at": "2026-12-13T12:40:26.137993536Z",
+  "page_sha256": "8f15605b107b0f4a124f23f05245f75b30454c78d871210a9aaf3775fc66e244",
+  "attrs": {
+    "Công báo": "717 + 718 , 719 + 720",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "105/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-44911.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2025-05-31",
+  "files": [
+    {
+      "name": "2025_717 + 718_105-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiOm4f5qgLJuGcUyV89Lh_VuyjKY2kuHdmvudUg8CMamyHbij0xVnxeC0lIjPRlu9WCwtnuvwri2no7OtU1GahQ~~&file_name=2025_717+%2b+718_105-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_717 + 718_105-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiOm4f5qgLJuGcUyV89Lh_XNxiqKyASjYZH5GZqVCULSUGQgezv7VjXHxCARFX0y5S_9aWp4AtiaAHvsoRzd5aQ~~&file_name=2025_717+%2b+718_105-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44912/2025_717---718_105-2025-NĐ-CP.doc",
+      "sha256": "71b03829bd03e5ee6cd2e5a4fcde9df5bc45366cedba1d99cb38f64fc0690f68",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_719 + 720_105-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiOm4f5qgLJuGcUyV89Lh_dML8YbEW0SgDgzSnZcqiysSIUWvJtjJyBoJnnswYFB5KeL-7ZgoT7UaTDZhoK4Tww~~&file_name=2025_719+%2b+720_105-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_719 + 720_105-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiOm4f5qgLJuGcUyV89Lh_Wlr24tAjJINdPWCeleivcWWW1ZlSmuWM2ssa2uxjDMlEpcCyv04_aGbjRbtQ-mssQ~~&file_name=2025_719+%2b+720_105-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44912/2025_719---720_105-2025-NĐ-CP.doc",
+      "sha256": "6d045c2fe0bf812b84d6dd789370f4da512ea72f04206f8874b9f5a414a09d8d",
+      "bytes": 2270208,
+      "content_type": "application/msword"
+    }
+  ]
+}

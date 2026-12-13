@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30403",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2020-nd-cp-30403.htm",
+  "fetched_at": "2026-12-13T13:30:28.716552650Z",
+  "page_sha256": "ff077bd50670f308d836e8080360f2c0e1384ec2cf21b9d08fdc164e0f1ed1e3",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/01/2020",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 68 Nghị định số 36/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ về quản lý trang thiết bị y tế đã được sửa đổi, bổ sung tại Nghị định số 169/2018/NĐ-CP ngày 31 tháng 12 năm 2018 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 36/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ về quản lý trang thiết bị y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-30402.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2020-01-15",
+  "files": [
+    {
+      "name": "2020_39 + 40_03-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnByamWMhjJ3r2CjvhpiZ-5EFY5ImXGRFkKMXcw5K-GqDN7Th2PGx4qj4ydlYZ4I&file_name=2020_39+%2b+40_03-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_39 + 40_03-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnByamWMhjJ3r2CjvhpiZy4wsEQt2B_AAjcipDmK1zfxkRKFG8zxM0iE9_QVYISz&file_name=2020_39+%2b+40_03-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30403/2020_39---40_03-2020-NĐ-CP.doc",
+      "sha256": "23915eceb21e1f2e205c7718f5e4830f044d3dbd05c138e0af871a83712be8e2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

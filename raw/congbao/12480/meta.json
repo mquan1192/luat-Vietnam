@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2014-tt-btc-12480.htm",
+  "fetched_at": "2026-12-13T14:57:56.151900017Z",
+  "page_sha256": "f9d103b1f6a97ba819cca68c43210b71129f387cce0173e5da6098083f5e0aff",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "103/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-12477.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2014-08-26",
+  "files": [
+    {
+      "name": "2014_785 + 786-103_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG7cA5V2K5ridx2kYiqzJKHh0k57NElt2sUCdJNiWp1N6EkZfbM4LZehKaqgT-fUqt8Okc0Z4v6lJNLC17TNwEA~~&file_name=2014_785+%2b+786-103_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12480/2014_785---786-103_2014_TT-BTC.pdf",
+      "sha256": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+      "bytes": 548584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

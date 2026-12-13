@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2011-nd-cp-8123.htm",
+  "fetched_at": "2026-12-13T15:31:34.292294379Z",
+  "page_sha256": "ed0baba10b75a544770f3c8679395c79cacc248e95faec20f93a70126c5ae11a",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2011/NĐ-CP",
+    "Trích yếu": "về việc sửa đổi, bổ sung Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 của Chính phủ về kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-16_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYwluL5IfcKjqOv-ZoQO62LlnPwaZdKUS2hf0e6Mg1ywNnCLG5ONm5gyhTxHBXADD&file_name=2011_115+%2b+116-16_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8123/2011_115---116-16_2011_NĐ-CP.pdf",
+      "sha256": "c4b15f409db92da9829d356a470f8182be7baee9ffaa6c72161e84f6e9234001",
+      "bytes": 262793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

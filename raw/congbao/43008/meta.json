@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43008",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-133-2024-nd-cp-43008.htm",
+  "fetched_at": "2026-12-13T12:48:41.987948667Z",
+  "page_sha256": "b3bf01c455c29079abbe8ed22901988d8bb2a984a14db800d218578ee7b9b77f",
+  "attrs": {
+    "Công báo": "1217 + 1218",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/10/2024",
+    "Ngày hiệu lực": "01/11/2024",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "133/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều, phụ lục của Nghị định số 58/2021/NĐ-CP ngày 10 tháng 6 năm 2021 của Chính phủ quy định về hoạt động cung ứng dịch vụ thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1217-1218-43007.htm",
+  "cong_bao_title": "Công báo số 1217 + 1218 ngày 2024-11-03",
+  "files": [
+    {
+      "name": "2024_1217 + 1218_133-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1y0-lBbEXP_FicHNT72JQ50AdoxStW0UuAZZy7b9Q4a52buMEZ1QfO7WvU0KRTbL6jmm2SfReWRklCIrlx8qmA~~&file_name=2024_1217+%2b+1218_133-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1217 + 1218_133-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1y0-lBbEXP_FicHNT72JQ8dvTpMES5l_uN2zztyLLkri9hqfQDxRTSE3ZXObdphzty-5LwwcxA3e8qrQPagxtA~~&file_name=2024_1217+%2b+1218_133-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43008/2024_1217---1218_133-2024-NĐ-CP.doc",
+      "sha256": "392e45f712754069265f39d29043ec15ca2dcd3e6fa538b0b67277ced3c6a77b",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

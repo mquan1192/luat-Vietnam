@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3679",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2011-nd-cp-3679.htm",
+  "fetched_at": "2026-12-13T14:31:52.334981506Z",
+  "page_sha256": "104c4fba60476b99de4f6ef9f5eabb7b6e6275efba3999aa1a20dd6d0109fd4f",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "120/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung thủ tục hành chính tại một số Nghị định của Chính phủ quy định chi tiết Luật Thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-13913.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2012-01-05",
+  "files": [
+    {
+      "name": "2012_53 + 54-120_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9EIjNBNKuU040kYdBhRUVvfR8CFW5Ww05t8IUSzbB1wVga49N89b9-QpHkH3bml9&file_name=2012_53+%2b+54-120_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3679/2012_53---54-120_2011_NĐ-CP.pdf",
+      "sha256": "4878d4fabce20a04275d20b77b2f54d751b1db10fdbd841ab7cb5c830c57df08",
+      "bytes": 217733,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

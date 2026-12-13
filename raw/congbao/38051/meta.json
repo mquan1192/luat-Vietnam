@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38051",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2022-nd-cp-38051.htm",
+  "fetched_at": "2026-12-13T13:08:19.336844432Z",
+  "page_sha256": "26f71c325cee8b417dd427f88ff13199bbeb348dacf238ea2b9a55140d8ea3d9",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/10/2022",
+    "Ngày hiệu lực": "13/10/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "80/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 35/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều của Luật Thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-38050.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2022-10-25",
+  "files": [
+    {
+      "name": "2022_795 + 796_80-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXFV47XtliubiPVJsAovo4mwKsw9OQCRIJZ5VtCQLxIgAhXYgS7Q9EGPOdNL4_1sJ4hEt5akipp_XKdkKKkR90Q~~&file_name=2022_795+%2b+796_80-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_795 + 796_80-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXFV47XtliubiPVJsAovo4hL2yNSfvP0jDydvZEBeYqyhDcO8RtkKehOORhRt8PNEFCyCMv3mg0vvuchlvtFpQQ~~&file_name=2022_795+%2b+796_80-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38051/2022_795---796_80-2022-NĐ-CP.doc",
+      "sha256": "8567624eefde7c7f7e4d83267ce70d2d0766aca3405d3c57bdc86f6ec8a1e0af",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

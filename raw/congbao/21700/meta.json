@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21700",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-197-2016-tt-btc-21700.htm",
+  "fetched_at": "2026-12-13T15:10:47.062662138Z",
+  "page_sha256": "8bb38580ca014cc403ece0aba45a6beab792863c9c8a6c3bcfb3bcd404d4ae1b",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "197/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng thông tin, dữ liệu khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "197_2016_TT-BTC(16197).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtAa9VdOHExM-40mbayAAXlrNdsC00OPXAd_9JADBW4pvlx-Qn3pfKefY_u7uZiCt&file_name=197_2016_TT-BTC(16197).pdf",
+      "path": "raw/congbao/21700/197_2016_TT-BTC-16197-.pdf",
+      "sha256": "a986d15719a3653b29b4d3f01e3d8f3737396a5634182dcb55a83b009325c22f",
+      "bytes": 473179,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25116",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-128-2017-nd-cp-25116.htm",
+  "fetched_at": "2026-12-13T13:50:11.231730644Z",
+  "page_sha256": "920fb726b30bb06e57a383782ad07d44a8b27d32210d46257395cb9179e99c50",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "128/2017/NĐ-CP",
+    "Trích yếu": "quy định chế độ báo cáo về điều tra hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-25115.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_879 + 880_128-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyAWdlaUlbPCRTMDtGf5Lp_dopZB88fZ03admecxlKagT-SaN5530nCiBM-x04D63uBCyGI8ohoLfbMVpAyCj9Q~~&file_name=2017_879+%2b+880_128-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_879 + 880_128-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyAWdlaUlbPCRTMDtGf5Lp7Txz47bdN6DrzcfOisbMPibwrIlqz8xNemBmL3b53jTXJTZs42Nas4S-C9MX0iKgw~~&file_name=2017_879+%2b+880_128-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25116/2017_879---880_128-2017-NĐ-CP.doc",
+      "sha256": "c31352bb730bee4df95e0b938be85dfc321404e87b45cbd121d2f9c8b95d099e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

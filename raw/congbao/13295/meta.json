@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13295",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-btttt-13295.htm",
+  "fetched_at": "2026-12-13T15:29:40.648713660Z",
+  "page_sha256": "c1872ec481b1f7fca2d60e7119241f0902d7b6d8c75662d3dbfc49d85b11396a",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "30/2011/TT-BTTTT",
+    "Trích yếu": "quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-30_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFVI_yhU7mZKYuo2eEbDHpw2YpAew3GQ4BenBMQyQUUrOKTFN5fYT0NNrlULyaT_QOhmcMISjNAuXQxY1qVJj-w~~&file_name=2011_595+%2b+596-30_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/13295/2011_595---596-30_2011_TT-BTTTT.pdf",
+      "sha256": "3e92a54e16368b8e1c85971ff1138b347c607b1f40a6e5ebf24743b535069832",
+      "bytes": 750104,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

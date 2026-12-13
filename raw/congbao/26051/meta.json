@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26051",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2018-nd-cp-26051.htm",
+  "fetched_at": "2026-12-13T13:45:11.584208652Z",
+  "page_sha256": "dedf72c774151ad3171554c5fd23746af312ad45d707ccbd2d02fd7c839686e3",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/02/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 60/2014/NĐ-CP ngày 19 tháng 6 năm 2014 của Chính phủ quy định về hoạt động in."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-26050.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2018-03-16",
+  "files": [
+    {
+      "name": "2018_439 + 440_25-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ol0xmMbvKlZT5o88Sn7qbZgoylS6JmFzcl0ao3VdjZ6udWNe1WJWK11KUeJqX5KlcjGDyRyr_Pz7Zh54SzPfA~~&file_name=2018_439+%2b+440_25-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_439 + 440_25-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ol0xmMbvKlZT5o88Sn7qSmJXaufqFQQaDRt2cF7r19A-Tqor9O4POJR8_cYWkvpwjhQS0_XRxtb9FFycij5qg~~&file_name=2018_439+%2b+440_25-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26051/2018_439---440_25-2018-NĐ-CP.doc",
+      "sha256": "c15db173790860d53eab87bc020dc267dfa9ae9bfec6b8dfba56577eedff7334",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

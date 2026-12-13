@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7315",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2011-nd-cp-7315.htm",
+  "fetched_at": "2026-12-13T15:32:06.889830416Z",
+  "page_sha256": "5b2c2ebd0b2301a6d1c5154adc23b4f2fea9085bfed1ef25ab1031fbeba54cf9",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2011/NĐ-CP",
+    "Trích yếu": "thực hiện bãi bỏ việc sử dụng các khu phân lũ, làm chậm lũ thuộc hệ thống sông Hồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-04_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRYZfyGsAGLR6STD8EX7qKmAjMbGoh2i9enWKe-_1kXkDKVPX-9lssi_hFalqA7yL&file_name=2011_71+%2b+72-04_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7315/2011_71---72-04_2011_NĐ-CP.pdf",
+      "sha256": "e478387124df94f0f99b5ab06c48489f9214ff7acaefd6c0308d81d5576255fa",
+      "bytes": 284369,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7659",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2015-nd-cp-7659.htm",
+  "fetched_at": "2026-12-13T13:25:50.340271378Z",
+  "page_sha256": "dba61a7c2e514992783778abbab6745e9d95c4266b7d994b89209a54aac2025f",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/02/2015",
+    "Ngày hiệu lực": "10/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2015/NĐ-CP",
+    "Trích yếu": "về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-7657.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2015-03-16",
+  "files": [
+    {
+      "name": "2015_357 + 358-23_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr35UWk5GlDywRtBHyH_lwf8WgsZ2fJdgasnT0wNjms7qCSCxSso199g55TLvLBEd&file_name=2015_357+%2b+358-23_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7659/2015_357---358-23_2015_NĐ-CP.pdf",
+      "sha256": "d97a819f289211a14e155a7e36972fd077d347b502fab5574f99b7c246964cd7",
+      "bytes": 502814,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

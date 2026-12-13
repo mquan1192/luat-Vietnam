@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "729",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-06-2011-nd-cp-729.htm",
+  "fetched_at": "2026-12-13T15:04:09.784277730Z",
+  "page_sha256": "c739a497c3aafdb32c81957a1fe5b738b326c1e198b2c8ecb1d7b4c9a800407b",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "06/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người cao tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-06_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX_12guZyLpvmwJhtplrdv6Lv9kNOcfnqAMrLSttyT3H6ww1lOo95P5BKnVz_EAM&file_name=2011_71+%2b+72-06_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/729/2011_71---72-06_2011_NĐ-CP.pdf",
+      "sha256": "9f835630a1254df757ac64986a014a761d3c1cba15ad812a2ccade4e50580be5",
+      "bytes": 308120,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31030",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-36-2020-nd-cp-31030.htm",
+  "fetched_at": "2026-12-13T13:28:55.302706291Z",
+  "page_sha256": "e2d64abd47d54eba84e193ed70ec597a251a70829931fbe6ab89771fd0fdaf1f",
+  "attrs": {
+    "Công báo": "347 + 348 , 349 + 350",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/03/2020",
+    "Ngày hiệu lực": "10/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "36/2020/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước và khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-31029.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2020-04-05",
+  "files": [
+    {
+      "name": "2020_347 + 348_36-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf3Thlx2afFCrYrT8lOps16jYYHaiMiloYvfM9c4NyEnilIXY-3AkRdEzViD3unJKh12AEjxhecgb554bwwhO-w~~&file_name=2020_347+%2b+348_36-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_347 + 348_36-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf3Thlx2afFCrYrT8lOps1xHgsuzMMujMQPvzzrxFzAoh3OlLuGaQ9gS1Qqe0M4MntpII4ySyKq1hz9pLd4vEow~~&file_name=2020_347+%2b+348_36-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31030/2020_347---348_36-2020-NĐ-CP.doc",
+      "sha256": "36194ba62be5f1818bbde24bf29a45182a6186488ff4c16b40d57cd948f26030",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_349 + 350_36-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf3Thlx2afFCrYrT8lOps197DhfCVNO9vTz5mSLrkAHtOpZ_LrKvwi1YJvU0kfv7VAKQ6Gdc6BsgsLSj15fuSww~~&file_name=2020_349+%2b+350_36-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_349 + 350_36-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf3Thlx2afFCrYrT8lOps10YK_bbFXw_a4aC3KLZwCs45vsDNT1jdNR-iaGSezuCjD-8uJUP2icJAr8aQdaJfLA~~&file_name=2020_349+%2b+350_36-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31030/2020_349---350_36-2020-NĐ-CP.doc",
+      "sha256": "71d87444b9a469a1a02ecafffa89dc80726d7b2f97cbaf4dd02643bd1ccf7d47",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

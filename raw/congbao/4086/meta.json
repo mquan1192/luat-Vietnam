@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4086",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2014-nd-cp-4086.htm",
+  "fetched_at": "2026-12-13T14:39:29.578826480Z",
+  "page_sha256": "967da6a7cb7067ab70f68219f5e85634d76438ee1a68a228683f70c52a630721",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Bộ luật lao động về việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-4085.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2014-02-01",
+  "files": [
+    {
+      "name": "2014_163 + 164-03_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnHUOMYrrV2wE2DWb4209TvQbeYjCdh9gS6HFhWv6Cvtx6F8kowNOK6xCkj2h7iAx&file_name=2014_163+%2b+164-03_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4086/2014_163---164-03_2014_NĐ-CP.pdf",
+      "sha256": "8960b367e73939e6816f75e801e5fe338a22e907e55b2e9aa5b16bb85188e39c",
+      "bytes": 308031,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

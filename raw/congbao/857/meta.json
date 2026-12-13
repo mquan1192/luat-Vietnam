@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "857",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-btnmt-857.htm",
+  "fetched_at": "2026-12-13T15:37:42.747348917Z",
+  "page_sha256": "b4f0c9e1af93c027c313c18fa34fc4dfc9cc4d585a84b101a32e21ea34eb6252",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2012",
+    "Ngày hiệu lực": "25/06/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "04/2012/TT-BTNMT",
+    "Trích yếu": "quy định tiêu chí xác định cơ sở gây ô nhiễm môi trường, gây ô nhiễm môi trường nghiêm trọng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-15886.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2012-05-23",
+  "files": [
+    {
+      "name": "2012_373 + 374-04_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROk5Fik5Hw4lJfbE7gG1SSKuNIOp6uxclXbE4lrxSJWSHCrWjneeQ0xFLesVf0jlRgYsmvEfo7JNi6PJParhruA~~&file_name=2012_373+%2b+374-04_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/857/2012_373---374-04_2012_TT-BTNMT.pdf",
+      "sha256": "4322a2abba5e088356b2409c4235fd8a7fe39ee1d469571cac021f12af4ecf9c",
+      "bytes": 407355,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

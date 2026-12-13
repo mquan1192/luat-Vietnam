@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8805",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-128-2013-nd-cp-8805.htm",
+  "fetched_at": "2026-12-13T14:00:46.066172270Z",
+  "page_sha256": "8de0f4f574b66c6121f921d4cfa89b5cde73e99efaa1579bffdbe6cc8f86ab34",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "12/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "128/2013/NĐ-CP",
+    "Trích yếu": "về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-8799.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2013-10-28",
+  "files": [
+    {
+      "name": "2013_707 + 708-128_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlU5AOfMz_s3-MK_kn6jwupBXm6YnWwW-Rxb_LUZno4PJWlp0rBGA9RqM0wfqmuFp&file_name=2013_707+%2b+708-128_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8805/2013_707---708-128_2013_NĐ-CP.pdf",
+      "sha256": "f233d82ca6af77a76d3ea3839c895f01f862034b78214b7ace13c3f3240a3607",
+      "bytes": 507851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21443",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-159-2016-nd-cp-21443.htm",
+  "fetched_at": "2026-12-13T14:02:28.598555354Z",
+  "page_sha256": "86c286bc01f5cb4820c53494b259888629477337a9201d1a9c3d30d2eefb4ed4",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/11/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "159/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành một số điều của Luật thanh tra về tổ chức và hoạt động của Ban thanh tra nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "159_2016_NĐ-CP(15966).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkY_OU1MVpCGFcxVgSN28coW1Ta9rVwUaFI-avSwYN51BSWxMNdA3-7lad00S-En_&file_name=159_2016_N%c4%90-CP(15966).pdf",
+      "path": "raw/congbao/21443/159_2016_NĐ-CP-15966-.pdf",
+      "sha256": "08728b8ef4d2c63aac40324909d7571a6e55b1921a5205cbb6d0781048dfc57c",
+      "bytes": 394382,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

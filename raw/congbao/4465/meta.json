@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4465",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-bkhcn-4465.htm",
+  "fetched_at": "2026-12-13T15:38:10.057212250Z",
+  "page_sha256": "b5ff06e32278795c9d9e0793736c77edbb43dfc2d7c7be162c64f9915c686343",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "22/04/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "08/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn nội dung và phương thức hoạt động của các tổ chức tư vấn chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-4462.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2013-04-24",
+  "files": [
+    {
+      "name": "2013_213 + 214-08_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREUzk2PbpGiCt2e81Djj8mIKwo1wT2CHuNTdSW21aoAplaUtOA4AvcJaegIDS36vNStt-Lb5lgl221tJ97nAI2g~~&file_name=2013_213+%2b+214-08_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4465/2013_213---214-08_2013_TT-BKHCN.pdf",
+      "sha256": "97c6d7810854141eeee5a9fce2415de1a17f6cba9916f9a4097bc6c76bf0de9a",
+      "bytes": 232318,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

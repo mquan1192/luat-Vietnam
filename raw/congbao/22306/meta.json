@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22306",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2016-tt-byt-22306.htm",
+  "fetched_at": "2026-12-13T15:07:47.920397062Z",
+  "page_sha256": "535035ad26404505b4b080ab2d1413936b4c1685936ae2f41c6c4826b46034ab",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "48/2016/TT-BYT",
+    "Trích yếu": "quy định chế độ làm việc của tổ chức giám định pháp y công lập thuộc ngành y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-22296.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2017-02-27",
+  "files": [
+    {
+      "name": "48_2016_TT-BYT(16827).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYQlgT7Qj0PqWr4QBoFIgumwNog7K_lzZgi6vIEM1UYo6Sy4_xB8znBXMzU6nNwG2&file_name=48_2016_TT-BYT(16827).pdf",
+      "path": "raw/congbao/22306/48_2016_TT-BYT-16827-.pdf",
+      "sha256": "e3edd8b4c9a96fceca4d46fadc88646bc1904a0beaf512d864b2209c3c0d2f14",
+      "bytes": 300266,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

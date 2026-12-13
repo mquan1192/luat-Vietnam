@@ -1,0 +1,49 @@
+{
+  "source": "congbao",
+  "id": "36529",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2022-nd-cp-36529.htm",
+  "fetched_at": "2026-12-13T13:11:49.338159518Z",
+  "page_sha256": "6e220e32a6f8d2670fecc16d5b0d8152ede21eebc2e74a76d0ccb6b3d5776357",
+  "attrs": {
+    "Công báo": "115 + 116 , 117 + 118",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2022",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "02/2022/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Kinh doanh bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-36527.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2022-01-20",
+  "files": [
+    {
+      "name": "2022_115 + 116_02-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUtwlYE2A4q79l2UFdCGAZ7ab8YeOvTyPwQ6WeR6C9iCPMJanog5wdMIqqPUsONRTWGHQAVPjp8lyvGZst2hVzA~~&file_name=2022_115+%2b+116_02-2022-N%c4%90-CP.pdf",
+      "path": "raw/congbao/36529/2022_115---116_02-2022-NĐ-CP.pdf",
+      "sha256": "0f554145afc7fee373d5f1d5ef197d7769166005ec0d890974ebf54ad7d436fc",
+      "bytes": 1180346,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2022_115 + 116_02-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUtwlYE2A4q79l2UFdCGAZ6vgcTF2XCZ8Cz_-v3VeHi70hrCe1XFtv64e2yEUjoGwYUM3FOw70n_1frAV8J7aLg~~&file_name=2022_115+%2b+116_02-2022-N%c4%90-CP.doc"
+    },
+    {
+      "name": "2022_117 + 118_02-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUtwlYE2A4q79l2UFdCGAZ4h5nJcXl58_qtihkCZCSyGh-gnUGZJ5_pczJ4mPYpQs4JNhBV996PZy20Dgd9O4Qg~~&file_name=2022_117+%2b+118_02-2022-N%c4%90-CP.pdf",
+      "path": "raw/congbao/36529/2022_117---118_02-2022-NĐ-CP.pdf",
+      "sha256": "29f3a62b30d2e0fddafde1ea61701e33f21a8a7b11836ff25f82a4bc847ae0e9",
+      "bytes": 777816,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2022_117 + 118_02-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUtwlYE2A4q79l2UFdCGAZ4Zu3vxTpymU-HDccKaH3FBO2x24JAM_Z2tUrEhshe2aXLIL7vqwUUeZK2kqiQi1tA~~&file_name=2022_117+%2b+118_02-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36529/2022_117---118_02-2022-NĐ-CP.doc",
+      "sha256": "b36829a1eece09840133a11e1f52e0d9cd54891a3283e6324d5ccbcce7974137",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

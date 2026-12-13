@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34863",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2021-nd-cp-34863.htm",
+  "fetched_at": "2026-12-13T13:15:42.085390090Z",
+  "page_sha256": "fa54fb6b84b6dfa9e8ef807348eabc355948d66ace2514d745e52df338d66438",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/11/2021",
+    "Ngày hiệu lực": "01/12/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "103/2021/NĐ-CP",
+    "Trích yếu": "quy định mức thu lệ phí trước bạ đối với ô tô, rơ moóc hoặc sơ mi rơ moóc được kéo bởi ô tô và các loại xe tương tự xe ô tô sản xuất, lắp ráp trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_103-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhjkE563KQTjhyLW-bS0iJoM7CK_2hqGE5ZXCoslxWSk__8AG18aGonksSWj-7YLJKQ7ze-uCCkGaU8p2prPSQw~~&file_name=2021_1021+%2b+1022_103-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_103-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhjkE563KQTjhyLW-bS0iJngj_KFwYdlGQ0Xm5aXlin9QSa2BEl4BvqF35lNHf3Lc43E1R6thMKBp4lSGJkKiCg~~&file_name=2021_1021+%2b+1022_103-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34863/2021_1021---1022_103-2021-NĐ-CP.doc",
+      "sha256": "731f25a7d9a0209bae938e456114c418517b4c1f6563fd4cac9846e1b42aa2d2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

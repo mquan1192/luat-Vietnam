@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21930",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-259-2016-tt-btc-21930.htm",
+  "fetched_at": "2026-12-13T15:09:10.949304090Z",
+  "page_sha256": "3653d21c01de8bcd6c4b67d26483d47379391472d552aaa1a39519c5a5c7d626",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "259/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xác minh giấy tờ tài liệu, lệ phí cấp Giấy phép hoạt động đưa người lao động đi làm việc có thời hạn ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-21927.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2017-01-18",
+  "files": [
+    {
+      "name": "259_2016_TT-BTC(16450).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfCzbOSAM9_PLhIvvazWJAkCeTz0GhtJhw2oijNMNSkibz9G5pE3FRGBm9nsGTQ6&file_name=259_2016_TT-BTC(16450).pdf",
+      "path": "raw/congbao/21930/259_2016_TT-BTC-16450-.pdf",
+      "sha256": "a7a8072d4804bae694710636cf4a24718dbf805292c713dc939f9e768305cf8f",
+      "bytes": 292797,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

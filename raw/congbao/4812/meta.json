@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4812",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bgddt-4812.htm",
+  "fetched_at": "2026-12-13T15:30:45.567396210Z",
+  "page_sha256": "778266fcd39d777f7a9cd5138509bd1022ca1859db8fb2a21a2df55b0bfbb258",
+  "attrs": {
+    "Công báo": "209 + 210",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2014",
+    "Ngày hiệu lực": "16/03/2014",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "01/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-4811.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2014-02-18",
+  "files": [
+    {
+      "name": "2014_209 + 210-01_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2MMMioNAGTroQwvdrrB-pd4-aioJv4tQoHMpEt97GOlErCAxLecaZmu9gJ1kMaNH1N8Eoh-Vbqs8v1ZHzhM2zA~~&file_name=2014_209+%2b+210-01_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4812/2014_209---210-01_2014_TT-BGDĐT.pdf",
+      "sha256": "ea49c4a38c99924803cb6ad3917b5ec09ee975ca3a592758bd64f71c048e1e71",
+      "bytes": 587470,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

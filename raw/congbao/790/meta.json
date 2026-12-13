@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "790",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2013-nd-cp-790.htm",
+  "fetched_at": "2026-12-13T14:32:45.572506763Z",
+  "page_sha256": "5c347b138fa21362558bd6d735e72946312a5c45c34dcd55bc7a39d7ad4177d1",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2013",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Nghi quyết số 49/2010/QH12 ngày 19 tháng 6 năm 2010 cùa Quốc hội về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-788.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2013-01-19",
+  "files": [
+    {
+      "name": "2013_29 + 30-03_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8PVfENj1HazQfIc75yODcER_p1P44-yONILyvwBPk2GM34kzHfxGmhy-yMEX-SP6&file_name=2013_29+%2b+30-03_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/790/2013_29---30-03_2013_NĐ-CP.pdf",
+      "sha256": "d7a3c864120ac72f42f59ac29c2ac8572456501f8cad8f2d067df753e42b087f",
+      "bytes": 292985,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

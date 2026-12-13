@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2013-nd-cp-4850.htm",
+  "fetched_at": "2026-12-13T15:16:18.545280414Z",
+  "page_sha256": "9ba2c9ed1014cb539e8641fa5307b251daa0b5ba3c31038b4687f6a77ec54830",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Bộ luật lao động về tranh chấp lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-4843.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2013-05-24",
+  "files": [
+    {
+      "name": "2013_283 + 284-46_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh6B6soX3Be2p-p7VOPD49huaARpk8m_uqgbbe3rj8XO08HLu_qAXxD9GEjP8sxNP&file_name=2013_283+%2b+284-46_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4850/2013_283---284-46_2013_NĐ-CP.pdf",
+      "sha256": "95a6dbbaed2f8ecf829f0c98fc8c7c0074f02cc3f18d96b65dd273b44a8b1225",
+      "bytes": 250668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

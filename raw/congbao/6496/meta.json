@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6496",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-85-2010-qd-ttg-6496.htm",
+  "fetched_at": "2026-12-13T14:23:16.684448298Z",
+  "page_sha256": "b0d5ae3136d67778827b062218ac25aa97db4618a9b964f4967157151f0e16f2",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2010",
+    "Ngày hiệu lực": "08/02/2011",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "85/2010/QĐ-TTg",
+    "Trích yếu": "ban hành một số chính sách hỗ trợ học sinh bán trú và trường phổ thông dân tộc bán trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-6519.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2011-01-04",
+  "files": [
+    {
+      "name": "2011_11 + 12-85_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNiSvrP5_lGkGcxG4qRAfUdk9bSl6b12UsFn1Ron1YuvcwcOa30Umjho5HFqtFQ1v&file_name=2011_11+%2b+12-85_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6496/2011_11---12-85_2010_QĐ-TTg.pdf",
+      "sha256": "e4e8b73a3508016c8fa9e88aa599e85e275eaf43c3581ea8850beb7e2076732b",
+      "bytes": 277394,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-141-2013-tt-btc-9234.htm",
+  "fetched_at": "2026-12-13T15:07:14.616783758Z",
+  "page_sha256": "3e43d5f2e4e36f2b24e3c517257ba2965bfbc090461d3a53eb02df2e6a938d74",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/10/2013",
+    "Ngày hiệu lực": "30/11/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "141/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 92/2013/NĐ-CP ngày 13 tháng 8 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều có hiệu lực từ ngày 01 tháng 7 năm 2013 của Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp và Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-141_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMGhwN8waDg2AQ4Q4eBLekYMjh1FVXXpduo0UF55WGcPAQRMHFso9nv0gwzvWXAipfzrw4TLQ7bDbAzv4QbjNkw~~&file_name=2013_773+%2b+774-141_2013_TT-BTC.pdf",
+      "path": "raw/congbao/9234/2013_773---774-141_2013_TT-BTC.pdf",
+      "sha256": "743e5e8332a4c6d26ed6e1fb4cc1b91ab92ec40afa4c0ccf81a48de7abef827f",
+      "bytes": 420840,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

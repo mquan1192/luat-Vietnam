@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33582",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2021-nd-cp-33582.htm",
+  "fetched_at": "2026-12-13T13:18:04.921845445Z",
+  "page_sha256": "78aa7d5952df76a187c654460fbd458a00b41ec3a88b8764669a29f5ce681fa0",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/04/2021",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "51/2021/NĐ-CP",
+    "Trích yếu": "về quản lý khoáng sản tại các khu vực dự trữ khoáng sản quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-33580.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2021-04-14",
+  "files": [
+    {
+      "name": "2021_539 + 540_51-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGuXde9XI7KrG915PVSfOjuUQw4C45DZ8fYbH_Wv8mMV28wpBqCVFmiapqZCwfe7N_XxvEtuhMv4O7iR2tIJYJA~~&file_name=2021_539+%2b+540_51-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_539 + 540_51-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGuXde9XI7KrG915PVSfOjqFISKCJO79PaJY94Dp7VP2F9ODq58_M025D8hp-HU37TSNfcTL_dG2FxxifLgN1aw~~&file_name=2021_539+%2b+540_51-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33582/2021_539---540_51-2021-NĐ-CP.doc",
+      "sha256": "541dfd75cb971c57ecc63dffc5b0ef35218f3ac1d6c2136ba3450b5954ea3dac",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

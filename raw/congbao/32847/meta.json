@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32847",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-151-2020-nd-cp-32847.htm",
+  "fetched_at": "2026-12-13T13:22:08.281083590Z",
+  "page_sha256": "18b470b27ba235f88b858463776a30a3e348e945b41a454048ba10490751b8dc",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "30/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "151/2020/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Chính phủ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_151-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSvujCoDfLRoCYQFxaBikwy6uj_Yv9WhJB6ZV-iFY_fCbipXwmzww546TW387veZ_nsyHm1r67SQkgMKAtaZuRg~~&file_name=2021_33+%2b+34_151-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_33 + 34_151-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSvujCoDfLRoCYQFxaBikw4tYtZO0-iltq2J6B59nSj58TygQTC48BcLLUSw2Ky8ltTNowOsdjz559MfLCgX5FA~~&file_name=2021_33+%2b+34_151-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32847/2021_33---34_151-2020-NĐ-CP.doc",
+      "sha256": "bcd26d1c18863b4b580a33a30a046aabea06901b9e034e912228e1bfd13075dc",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

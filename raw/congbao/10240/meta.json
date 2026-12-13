@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10240",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-191-2013-nd-cp-10240.htm",
+  "fetched_at": "2026-12-13T14:59:10.008192306Z",
+  "page_sha256": "90cd578c39cf09a4c78c50ae938ae36b1314a19593f508a9859ac807ca419f21",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "10/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "191/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về tài chính công đoàn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-191_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWM_Fbw0YuRepc-3x2Z1qcN8hWRIOne_mB6nWGzb7O66vrQ1w0m2DgknaB-qLj0cvGHiXSXjVe72q-BVWGZbIXQ~~&file_name=2013_881+%2b+882-191_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10240/2013_881---882-191_2013_NĐ-CP.pdf",
+      "sha256": "977b50b349ba1998dde086e7fea49704f38f7d781b508bcfafa266dc38e3e123",
+      "bytes": 339850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

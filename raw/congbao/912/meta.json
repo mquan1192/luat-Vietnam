@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "912",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-212-2013-nd-cp-912.htm",
+  "fetched_at": "2026-12-13T14:57:33.735158190Z",
+  "page_sha256": "828aba1414adff10b619e3ad78fb346ceb0336654f63fea9fef6908a86fe05bb",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "212/2013/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-909.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2014-01-04",
+  "files": [
+    {
+      "name": "2014_21 + 22-212_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ahQ8AykV5P4my1wv9XfXyAglTCxF312r--Ezbu9zlzXD1CZtrz5fFLQKRYsn_BH&file_name=2014_21+%2b+22-212_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/912/2014_21---22-212_2013_NĐ-CP.pdf",
+      "sha256": "7650bfacb04c654a336ef05230301614f184c8f31c349e3a432fdb097a84c400",
+      "bytes": 735273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "754",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2012-nd-cp-754.htm",
+  "fetched_at": "2026-12-13T15:24:46.995031845Z",
+  "page_sha256": "37ffb61eded346907a07f235392624709c37c6ff00b54d3430050d6c4fc6390f",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2012",
+    "Ngày hiệu lực": "25/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/2012/NĐ-CP",
+    "Trích yếu": "về quản lý hoạt động kinh doanh vàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-15544.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2012-04-16",
+  "files": [
+    {
+      "name": "2012_327 + 328-24_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCQho8Ur5ZZNVG8E4osnxWIvh2-0ZZhmy58I1bZlHGZixN2PC8d2esnt3cdsJrWxc&file_name=2012_327+%2b+328-24_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/754/2012_327---328-24_2012_NĐ-CP.pdf",
+      "sha256": "acb7713b9c0ca41a691016b3fa207c9814ba728273e0a23d8d9366d8504bf35e",
+      "bytes": 263461,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

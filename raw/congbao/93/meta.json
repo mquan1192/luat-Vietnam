@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "93",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1912-qd-ttg-93.htm",
+  "fetched_at": "2026-12-13T15:32:48.697329677Z",
+  "page_sha256": "d838987092d5ece9e2fccf9d10a0ed4a9232f61c7acb441c9febaf61a22430a3",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "20/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1912/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án quy hoạch xây dựng Làng Thanh niên lập nghiệp giai đoạn 2013 -2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-1912_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCINx-_Wz8m9Nx0gnSkeGHRDurAS5n7hysQNnejAB7eoxkPuiNJ5zRDnKI2u7X4cd&file_name=2013_01%2b02-1912_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/93/2013_01-02-1912_QĐ-TTg.pdf",
+      "sha256": "e566232db6787dc7b906a8962dcfc0744098ce0bfc1017c5f00d99424dba7112",
+      "bytes": 273450,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

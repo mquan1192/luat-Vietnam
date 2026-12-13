@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17657",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-nq-cp-17657.htm",
+  "fetched_at": "2026-12-13T14:50:50.975412654Z",
+  "page_sha256": "a29baaac44fce20b09f319959ef13985201f97faa39df9519e4d3b2bc73e6cf2",
+  "attrs": {
+    "Công báo": "1053+1054",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/10/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "72/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10531054-17647.htm",
+  "cong_bao_title": "Công báo số 1053+1054 ngày 2015-10-19",
+  "files": [
+    {
+      "name": "2015_1053+1054-72_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ8U7NH3P3C0NmY2DxEpS-JigFiwEOefeYL_57PhivpOmLkJMYm9LF3_zyjPg_Lhu&file_name=2015_1053%2b1054-72_NQ-CP.pdf",
+      "path": "raw/congbao/17657/2015_1053-1054-72_NQ-CP.pdf",
+      "sha256": "c181e7dd3bcd09ca46d8a19518d1d6b4ca761d12668284c7b1babb4c7b19a32f",
+      "bytes": 669726,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2011-nd-cp-9033.htm",
+  "fetched_at": "2026-12-13T15:31:13.246611510Z",
+  "page_sha256": "7b0c43594ffe7a56003dc99ff49005c874bc245babf28cc55007a98a4c8d1efd",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/04/2011",
+    "Ngày hiệu lực": "19/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2011/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-9030.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2011-04-16",
+  "files": [
+    {
+      "name": "2011_201 + 202-23_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAj4O-6aRH4fjflLzhOoXegDXKJwvm4GG5vLbFbuTAvz2QPHeCP5ru1CoBXn2Rlfh&file_name=2011_201+%2b+202-23_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9033/2011_201---202-23_2011_NĐ-CP.pdf",
+      "sha256": "ccf46d59f8f9c1ca8a102790124851733a69265fc5dd116b21fdff8366396689",
+      "bytes": 271134,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36387",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2021-nd-cp-36387.htm",
+  "fetched_at": "2026-12-13T13:15:04.318227144Z",
+  "page_sha256": "c3088cbba11d9b4c86ed63776f20d0ea03135092b713e3fa395d010ed8011d6d",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "117/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-36386.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2022-01-03",
+  "files": [
+    {
+      "name": "2022_09 + 10_117-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJc6mDTVZKtsHX9SQG9-F0iDWU4-NzEymzAqVVAJ70UBzTAqilV8uck0a3GUA2Wf5MCCudwwMhFJTOKsqk05eCA~~&file_name=2022_09+%2b+10_117-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_09 + 10_117-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJc6mDTVZKtsHX9SQG9-F0iG65mXOBIdcjuyMeUPLb4fU_E5BfpbkrDD1ZU2wJ-h-sVgkmcLTbe1FNAzDMiqiVw~~&file_name=2022_09+%2b+10_117-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36387/2022_09---10_117-2021-NĐ-CP.doc",
+      "sha256": "a227fabd2ab6cf4c8865be95646216bb30ed820f14992693479394ffd1f160ab",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

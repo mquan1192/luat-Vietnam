@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-2015-qh13-15230.htm",
+  "fetched_at": "2026-12-13T14:32:29.629880216Z",
+  "page_sha256": "54e71635e4066964ec63a5ed1dba6711a577ca35ca4ad8c1192c82c382c29aad",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/06/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "93/2015/QH13",
+    "Trích yếu": "về việc thực hiện chính sách hưởng bảo hiểm xã hội một lần đối với người lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-15228.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2015-07-24",
+  "files": [
+    {
+      "name": "2015_859 + 860-93_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGAFwYKxIHRFP31iZRAh9zflByuMsPW4_SNdLQ81AZT7Ncc-pBVTvaXE-DApSr1xJ&file_name=2015_859+%2b+860-93_2015_QH13.pdf",
+      "path": "raw/congbao/15230/2015_859---860-93_2015_QH13.pdf",
+      "sha256": "086a40bacaa6a87986e100a5a46540800b36b8b8cf3fda128cb2c33343ac94dd",
+      "bytes": 1240007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

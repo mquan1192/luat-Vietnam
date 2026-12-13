@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26580",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2018-nd-cp-26580.htm",
+  "fetched_at": "2026-12-13T13:42:45.630886253Z",
+  "page_sha256": "b15f554a5ecec08c3f801e52a5a31a721cb26df580508fb8c6f8ebe57a0a301b",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/05/2018",
+    "Ngày hiệu lực": "10/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "82/2018/NĐ-CP",
+    "Trích yếu": "quy định về quản lý khu công nghiệp và khu kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-26579.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2018-06-07",
+  "files": [
+    {
+      "name": "2018_683 + 684_82-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHprCUdHZ1t6IxlBbbMyus0JQwTvP5HcPqbS9oC-fhD_aaT0X3Qm2QY9uD8CWL3FSoCmNV8xI0IqODd1kfORh3A~~&file_name=2018_683+%2b+684_82-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_683 + 684_82-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHprCUdHZ1t6IxlBbbMyusw2TDTD4GYNX0eby6u75uCX4pWnU_Gr0iS2VycDRrSlAd-3x8J-aOyS42okNiEaf9w~~&file_name=2018_683+%2b+684_82-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26580/2018_683---684_82-2018-NĐ-CP.doc",
+      "sha256": "e2ef686d4e993b2f16ad182743a7b67ba2af4357d16c0ba44debca2238f6fb5c",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

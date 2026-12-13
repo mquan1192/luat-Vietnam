@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2013-tt-btc-4022.htm",
+  "fetched_at": "2026-12-13T15:31:40.889233507Z",
+  "page_sha256": "865bf25f106dd3610ab59f51fb32179648051688bfd6ae460995691be5ec6f43",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "29/2013/TT-BTC",
+    "Trích yếu": "quy định việc quản lý, sử dụng số tiền thu được từ phí cho vay lại và phí bảo lãnh được trích tại Bộ Tài chính giai đoạn 2012 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-4017.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2013-04-15",
+  "files": [
+    {
+      "name": "2013_193 + 194-29_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROdNFAaYhgACITk9T1mcphWt2cZ8oHQMFwfk3O0LQsiLrP45_iaOCrfabxdukB8dc&file_name=2013_193+%2b+194-29_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4022/2013_193---194-29_2013_TT-BTC.pdf",
+      "sha256": "453eabb14de90d80a3c32c5af4409fe2c2ef39acc879c0e1e40c0f6b1fe1af82",
+      "bytes": 243632,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469178",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2026-nd-cp-469178.htm",
+  "fetched_at": "2026-12-13T12:20:49.564150527Z",
+  "page_sha256": "5fc3fdee616637d6ee1c73329a3dbd802a326ffa309418670e0d42d16c9a19de",
+  "attrs": {
+    "Công báo": "188",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "10/05/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "85/2026/NĐ-CP",
+    "Trích yếu": "Về bảo hiểm hưu trí bổ sung"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/188-47104.htm",
+  "cong_bao_title": "Công báo số 188 ngày 2026-04-08",
+  "files": [
+    {
+      "name": "2026_188_85/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwkZu6rnPHwP-uuEzktpSurmmib-rdLC96s7kqZS2u3ULGG4sYmzbLOGG7MiytFPklPMFrQ7mMnMD7zfQgfGDTdQ~~&file_name=2026_188_85%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469178/2026_188_85-2026-NĐ-CP.docx",
+      "sha256": "a8f839b09b6258f36127dcb36ee4241684592a457e8c51ec0a21f9bcc49b109b",
+      "bytes": 151846,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_188_85/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwkZu6rnPHwP-uuEzktpSurnvsroFux0EgfXywkvt_N9UIVOPalbx5J8BfNNC0O_s5k6Z2CFhfXT1fnC5wwrhUAg~~&file_name=2026_188_85%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

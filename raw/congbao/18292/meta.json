@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18292",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2015-nd-cp-18292.htm",
+  "fetched_at": "2026-12-13T14:33:50.439013108Z",
+  "page_sha256": "8d0ab7989253dc8b249085f2289dc1e569300ac8422870aa4d114d7c7a078a70",
+  "attrs": {
+    "Công báo": "1215+1216",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/12/2015",
+    "Ngày hiệu lực": "26/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "125/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về quản lý hoạt động bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12151216-18287.htm",
+  "cong_bao_title": "Công báo số 1215+1216 ngày 2015-12-22",
+  "files": [
+    {
+      "name": "125_2015_NĐ-CP(12870).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu-9ZeFe0pYf331-CGesODL89E7SL83XNXJeK34OTZ1-p_Fu_g6do4nCJ9WRhciBJ&file_name=125_2015_N%c4%90-CP(12870).pdf",
+      "path": "raw/congbao/18292/125_2015_NĐ-CP-12870-.pdf",
+      "sha256": "c185830f9535961e12f7debbf9d3c23cb7af89cca4cfb490c9453af72f3addef",
+      "bytes": 428771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

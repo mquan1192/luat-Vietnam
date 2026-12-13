@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34534",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2021-nd-cp-34534.htm",
+  "fetched_at": "2026-12-13T13:16:31.750683164Z",
+  "page_sha256": "b4a589ea45813010b79b6508d1b3e8f74d16a42e272a0dcb6598a4216fd8a0c0",
+  "attrs": {
+    "Công báo": "845 + 846",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/09/2021",
+    "Ngày hiệu lực": "01/12/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "86/2021/NĐ-CP",
+    "Trích yếu": "quy định việc công dân Việt Nam ra nước ngoài học tập, giảng dạy, nghiên cứu khoa học và trao đổi học thuật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-34533.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2021-10-07",
+  "files": [
+    {
+      "name": "2021_845 + 846_86-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRY9yJeHKDr8KtJixkCJdr3wQ1bEfw7abXiAJHbPctSVu_i8uZYg0QTIXl4IRYZBBYBIyAd0UBot28kzLKEwgbg~~&file_name=2021_845+%2b+846_86-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_845 + 846_86-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRY9yJeHKDr8KtJixkCJdr2DAhDuqIYmqlCwNgfmiSOdiUW6nHvG08u-b3WGiOU04t19-EqHYIj4nPTWJyeFV6w~~&file_name=2021_845+%2b+846_86-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34534/2021_845---846_86-2021-NĐ-CP.doc",
+      "sha256": "17811a629be9c03992a6379e54579464a11ad42983a33feb061437c4e2d023b4",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33931",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2021-nd-cp-33931.htm",
+  "fetched_at": "2026-12-13T13:17:30.813282919Z",
+  "page_sha256": "d1b778812da5b2afd31fc7f9243d8231a32eadffcacc8dcac28450a745d91e76",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "60/2021/NĐ-CP",
+    "Trích yếu": "quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-33930.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2021-07-01",
+  "files": [
+    {
+      "name": "2021_653 + 654_60-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnt4xMZiWZKS2mUJ_abMSUgShw8Qc5e7C1pvlfpRY6ehROrr8eCq1ip577LlQSbE1ALK2BnLpldhClXMtiSiKtQ~~&file_name=2021_653+%2b+654_60-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_653 + 654_60-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnt4xMZiWZKS2mUJ_abMSUloGJiRzye8HgYfcVLM1gIVM9ZWwZjvNgybs_JumLNhBXVZPykCgbwsTlzoO4hD0bw~~&file_name=2021_653+%2b+654_60-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33931/2021_653---654_60-2021-NĐ-CP.doc",
+      "sha256": "ec16e305d5cdb33f83427a8e173b938a2c54dbb4e235da6811c90d7bcb0f26cd",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2261",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2012-qd-ttg-2261.htm",
+  "fetched_at": "2026-12-13T15:28:48.393001180Z",
+  "page_sha256": "b57692c8eda0ef343f60f270a5b6d863f26325d9c26c1cb22bafa13c20f03d59",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/06/2012",
+    "Ngày hiệu lực": "20/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/2012/QĐ-TTg",
+    "Trích yếu": "về chính sách đầu tư phát triển rừng đặc dụng giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-16060.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2012-06-14",
+  "files": [
+    {
+      "name": "2012_391 + 392-24_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbCglqPsXZgz0oDFcabccjO9j2DXk7irHp0s-y0mtDAe7HI02gCtRH0CVuxTqUWyU&file_name=2012_391+%2b+392-24_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2261/2012_391---392-24_2012_QĐ-TTg.pdf",
+      "sha256": "2a8ab1dd6f6e62f70adbf186dbd20c9b0339dc58df65fdfd0e7755f575ee3bd0",
+      "bytes": 280556,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

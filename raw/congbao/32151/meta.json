@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32151",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2020-nd-cp-32151.htm",
+  "fetched_at": "2026-12-13T13:24:03.077114358Z",
+  "page_sha256": "23d09310b869c3669460d201eb89a28e5dffb13e338694d6483def3ba999da94",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/09/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/2020/NĐ-CP",
+    "Trích yếu": "quy định về chính sách hỗ trợ tiền đóng học phí, chi phí sinh hoạt đối với sinh viên sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-32149.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2020-10-07",
+  "files": [
+    {
+      "name": "2020_937 + 938_116-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzZXlJXEgCh6lSi-MCn8DGX_rTJjBBAEowJyXlkulTeXpbYJhTYJMmQx6ZozPX_VK9kVtLrMbsIGInea0vw7uQ~~&file_name=2020_937+%2b+938_116-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32151/2020_937---938_116-2020-NĐ-CP.doc",
+      "sha256": "999ee148e3f218fd058a4892d4ba3b6a8261a509950186c3ae7ee49764a007f9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_937 + 938_116-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzZXlJXEgCh6lSi-MCn8DP0HpBtTwo2xSl-F6dZCK8X1bxRLP8lhowjsUeanxCg7YoUcnxQRl7OKAV6709RLQg~~&file_name=2020_937+%2b+938_116-2020-N%c4%90-CP.pdf"
+    }
+  ]
+}

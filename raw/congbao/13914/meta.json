@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13914",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2011-nd-cp-13914.htm",
+  "fetched_at": "2026-12-13T15:25:56.237499609Z",
+  "page_sha256": "f9270fadc1561ef34cc37fbbf9b076eb5887a139a12fb006a9c55e832edd2fde",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "119/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung thủ tục hành chính tại Nghị định số 116/2005/NĐ-CP ngày 15 tháng 9 năm 2005 của Chính phủ quy định chi tiết thi hành một số điều của Luật Cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-13913.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2012-01-05",
+  "files": [
+    {
+      "name": "2012_53 + 54-119_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFN-Otrr4XbYEo0W6OK7ztq_fnVGnZIsg_w-zoiGHZ5ti8WM_Q7h1dtUn6tF9NGMD&file_name=2012_53+%2b+54-119_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13914/2012_53---54-119_2011_NĐ-CP.pdf",
+      "sha256": "f306acdd19071bac75c38bba795d5f7257cb6eaf7d3c2b9395018add545278dc",
+      "bytes": 212368,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

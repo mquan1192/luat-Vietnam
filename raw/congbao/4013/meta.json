@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4013",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2013-qd-ttg-4013.htm",
+  "fetched_at": "2026-12-13T14:43:57.986177675Z",
+  "page_sha256": "67f2337b70786f058b3a35e03543f44c8650f91ff91290aae42d642489bc7015",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "15/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "18/2013/QĐ-TTg",
+    "Trích yếu": "về cải tạo, phục hồi môi trường và ký quỹ cải tạo, phục hồi môi trường đối với hoạt động khai thác khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-4010.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2013-04-12",
+  "files": [
+    {
+      "name": "2013_189 + 190-18_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0zU-uBNbVB1-zjDRnKo6ih993yzGtVSBm1GxZtFd4YjRZMeHv2ILnSeQH17JKH7K&file_name=2013_189+%2b+190-18_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4013/2013_189---190-18_2013_QĐ-TTg.pdf",
+      "sha256": "3e069cfcd84f7b4de99ac661f2cb8a1296cf9ed0d78a21dfedb595b65e7c201e",
+      "bytes": 348314,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

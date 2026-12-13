@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9182",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-146-2013-nd-cp-9182.htm",
+  "fetched_at": "2026-12-13T15:02:50.352456646Z",
+  "page_sha256": "0ecfd16aedf498f2bd1e647fff734def5994530aea33b2f1b321e5ca8bb868fd",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "146/2013/NĐ-CP",
+    "Trích yếu": "về việc công bố tuyến hàng hải và phân luồng giao thông trong lãnh hải Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-9180.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_783 + 784-146_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM3F7WJ3GBBWoZOv8zkEV8cs2tFgi85nqNTDuo0_O_jlUo4i6euGNfk8Jy8XEa8dW&file_name=2013_783+%2b+784-146_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9182/2013_783---784-146_2013_NĐ-CP.pdf",
+      "sha256": "e74428fe6ad714aed01d673cc52811ddb15bebb5a49bcf611ad6c3f25434af82",
+      "bytes": 384682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

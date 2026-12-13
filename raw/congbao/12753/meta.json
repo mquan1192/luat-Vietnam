@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12753",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-nq-cp-12753.htm",
+  "fetched_at": "2026-12-13T14:46:18.059192686Z",
+  "page_sha256": "420fcb9aa28ec041cdc18738901e165829891e703f337511134a0ea68f291ff1",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/06/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-12749.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2015-06-16",
+  "files": [
+    {
+      "name": "2015_597 + 598-40_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReaaEYDXbnVYckJtGE7gEl3kRgtRPytFiUrO0RR9CRXg2VRbbffZ21apdqilZou5s&file_name=2015_597+%2b+598-40_NQ-CP.pdf",
+      "path": "raw/congbao/12753/2015_597---598-40_NQ-CP.pdf",
+      "sha256": "3172c24a5c9840c23d67ccb154e784a16ed41eb69ff53336907965ea66359945",
+      "bytes": 688168,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

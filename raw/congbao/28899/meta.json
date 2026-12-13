@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28899",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2019-nd-cp-28899.htm",
+  "fetched_at": "2026-12-13T13:26:19.593186494Z",
+  "page_sha256": "4ee30cec1fab5d31623b8a51fb7b9478bc28b3d2d81dfbdf3f55e4aabd4d65e8",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/04/2019",
+    "Ngày hiệu lực": "25/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định về cán bộ, công chức cấp xã và người hoạt động không chuyên trách ở cấp xã, ở thôn, tổ dân phố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-28898.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2019-05-03",
+  "files": [
+    {
+      "name": "2019_417 + 418_34-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7SDPml-4YRcuhaDWaQuwDfLTztc6pGmCcmiNrFgpVWGaQYlhbQMGhbWzUYEj-3MbzbwOJpNDcWc0XfaXV-bUiQ~~&file_name=2019_417+%2b+418_34-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_417 + 418_34-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7SDPml-4YRcuhaDWaQuwDcI4hF5yYFCyDViT8jvOwt2v0rusg5hSZWptsoMttez4-T6bLD0SpNkXkSh3ZkENkg~~&file_name=2019_417+%2b+418_34-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28899/2019_417---418_34-2019-NĐ-CP.doc",
+      "sha256": "a63e695511a6a5a3a6e6260c9579332011a735c81a891a4ea6ea187b6ffdf626",
+      "bytes": 675840,
+      "content_type": "application/msword"
+    }
+  ]
+}

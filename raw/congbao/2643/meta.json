@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2643",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-89-2012-nd-cp-2643.htm",
+  "fetched_at": "2026-12-13T13:56:55.919382250Z",
+  "page_sha256": "f03d8b7804cd9e426075b74bbc73d96fb5eca931e5e47d6b7891f18d98220a39",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2012",
+    "Ngày hiệu lực": "10/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 79/2006/NĐ-CP ngày 09 tháng 8 năm 2006 của Chính phủ quy định chi tiết thi hành một số điều của Luật dược."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-17080.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2012-11-09",
+  "files": [
+    {
+      "name": "2012_649 + 650-89_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCdVKbkBPZeIvMe4R6bv9Fcjd88VqRIaRXMWST_CdEEChq6o2kMJt2SY58f3OkJ2h&file_name=2012_649+%2b+650-89_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2643/2012_649---650-89_2012_NĐ-CP.pdf",
+      "sha256": "339f7270bbd9fd607038de37fc97334ef14fb2de8a41f845eafcc2e39a9bb6ea",
+      "bytes": 243931,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

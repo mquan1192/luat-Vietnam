@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2025-nd-cp-45072.htm",
+  "fetched_at": "2026-12-13T12:39:26.167822732Z",
+  "page_sha256": "fb0d381c69e606f852dbbf445bbef01d115b7df7dacba96c026ec7a63c055250",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "125/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-45070.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_779 + 780_125-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFqD-bZJ99rhNj7uA029QxbJafzZ6Ap29xflLi8JW7YP6mGXddn_8H1wiJsKtMe1hS2ID_KvPGa4QP0a2nwUWQ~~&file_name=2025_779+%2b+780_125-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_779 + 780_125-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFqD-bZJ99rhNj7uA029QxYngMmAkDKZ0ktMcQKTH63G-4VXhkfsd1T7aJJISnZF5luCD1dWxYIVmatM6EX9xw~~&file_name=2025_779+%2b+780_125-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45072/2025_779---780_125-2025-NĐ-CP.doc",
+      "sha256": "5025654f35cdef67cc4981d6dccdbbc728f196303526762883cd7580196b32a7",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42499",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2024-nd-cp-42499.htm",
+  "fetched_at": "2026-12-13T12:50:51.377372484Z",
+  "page_sha256": "cf212c6e6e5db1d0e89a2c02a5dfc4f9d55a75e22f47b57503586e876441a0d3",
+  "attrs": {
+    "Công báo": "945 + 946 , 947 + 948",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/07/2024",
+    "Ngày hiệu lực": "01/08/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "103/2024/NĐ-CP",
+    "Trích yếu": "quy định về tiền sử dụng đất, tiền thuê đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-42498.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2024-08-16",
+  "files": [
+    {
+      "name": "2024_945 + 946_103-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGczbwa4KDZJFnNpYiDAAqKj_h85B80OJk4IpZOeA0hYFIsIPalqb4vDQEedxAoiZfJERURlsGPmOFovTUy3JsQ~~&file_name=2024_945+%2b+946_103-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_945 + 946_103-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGczbwa4KDZJFnNpYiDAAqLT0WkyIPqxGhoKzV6bvphXtW-bHJt3Vl6oqaJF6qMofabYtdXuwbZ72MOdDjQXQ1A~~&file_name=2024_945+%2b+946_103-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42499/2024_945---946_103-2024-NĐ-CP.doc",
+      "sha256": "d1a8589866efb58411d52d80ae38a66a4e8299ddb838479d4c7a768b9ccdad72",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_947 + 948_103-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGczbwa4KDZJFnNpYiDAAqO71u43SZpvIs1D_S5QcBsPyx-cvhiHwLNubHr4pN44zn0CYEpUtgGfh-KmcyalF0Q~~&file_name=2024_947+%2b+948_103-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_947 + 948_103-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGczbwa4KDZJFnNpYiDAAqPjLfjEx5MwphxfYOQHw3LM-YTcfviRqV7lJYjMXnSNMxgi6iBxoKhjbMRm1oGsrPA~~&file_name=2024_947+%2b+948_103-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42499/2024_947---948_103-2024-NĐ-CP.doc",
+      "sha256": "934495f2f41d874cb4e2ef1f05dcfe8b3033cee6e87d37fc5f57990e7fc9207e",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

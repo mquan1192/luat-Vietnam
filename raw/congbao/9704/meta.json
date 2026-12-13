@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9704",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-33-2015-nd-cp-9704.htm",
+  "fetched_at": "2026-12-13T14:41:50.370636443Z",
+  "page_sha256": "24ac7a5242005123dd14cb48ce4b3183b91ff711b800eed45b85fa34f6bc4258",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/03/2015",
+    "Ngày hiệu lực": "15/05/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/2015/NĐ-CP",
+    "Trích yếu": "quy định việc thực hiện kết luận thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-9703.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2015-04-10",
+  "files": [
+    {
+      "name": "2015_469 + 470-33_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYXTPJhadqAz4_bFZGnuZbEKhEo5Bfb4cn41OBkR1TDpkMWtcBca6IYZ7UXe0GFSr&file_name=2015_469+%2b+470-33_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9704/2015_469---470-33_2015_NĐ-CP.pdf",
+      "sha256": "6818fe55d3b9829692acab27b1d20690b30e347d898ba152922e6e837b76aa36",
+      "bytes": 384264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

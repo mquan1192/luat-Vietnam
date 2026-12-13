@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-btc-22532.htm",
+  "fetched_at": "2026-12-13T14:41:02.252270909Z",
+  "page_sha256": "0328d19674295fa17dc950c74922e14fe94b06cae6b0a4a96b263d187b0913f8",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2017",
+    "Ngày hiệu lực": "01/05/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "23/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 11/2016/TT-BTC ngày 19 tháng 01 năm 2016 hướng dẫn một số điều của Nghị định số 42/2015/NĐ-CP ngày 05 tháng 5 năm 2015 của Chính phủ về chứng khoán phái sinh và thị trường chứng khoán phái sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-22528.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2017-03-31",
+  "files": [
+    {
+      "name": "23_2017_TT-BTC(17046).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPQFRaGjw2T06r9QtxUx3kSVnXvNBguwnKOa5Pdhtt67S60Y34pIS8gzuDrVlRypR&file_name=23_2017_TT-BTC(17046).pdf",
+      "path": "raw/congbao/22532/23_2017_TT-BTC-17046-.pdf",
+      "sha256": "88cd9b939442de0eea05e09b94f2141cab6ba68e3ccc44287b0861662144d90c",
+      "bytes": 370001,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

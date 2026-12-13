@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5465",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2013-nd-cp-5465.htm",
+  "fetched_at": "2026-12-13T13:58:57.772337046Z",
+  "page_sha256": "3d5f89e3a5bb004a4a6af9f5982946f4a5ef14f5c1aaa41ca4f4a4eabc36cc5e",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Khoản 3 Điều 54 của Bộ luật Lao động về việc cấp phép hoạt động cho thuê lại lao động, việc ký quỹ và Danh mục công việc được thực hiện cho thuê lại lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-5463.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2013-06-01",
+  "files": [
+    {
+      "name": "2013_293 + 294-55_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcUZoimQtGUD7au8ILtldUO5HY3ofCock77OcSpyEoD7XKKIIuFmxgcb-VswjbFc&file_name=2013_293+%2b+294-55_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5465/2013_293---294-55_2013_NĐ-CP.pdf",
+      "sha256": "caf97e131ba14d40e2b817f89cd96c17f6b743fe4b7077d13bb2292525c481f2",
+      "bytes": 318145,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

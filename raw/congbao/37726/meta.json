@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37726",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2022-nd-cp-37726.htm",
+  "fetched_at": "2026-12-13T13:09:05.436979427Z",
+  "page_sha256": "5b0f2cedb1483f19a7c4552c90519a235ce1b14c0fbe420290e69865feaeeee4",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/08/2022",
+    "Ngày hiệu lực": "10/10/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "55/2022/NĐ-CP",
+    "Trích yếu": "quy định Cơ sở dữ liệu quốc gia về công tác tiếp công dân, xử lý đơn, giải quyết khiếu nại, tố cáo, kiến nghị, phản ánh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-37723.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2022-09-01",
+  "files": [
+    {
+      "name": "2022_707 + 708_55-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQEhFGyspPBzvgyOP1E82YSzWCAMAPu8LWrxYTQ0PN9seAdpw9I5MEixKUtoueZWjQAsV5Bt7I4Uit8NC7YGQbg~~&file_name=2022_707+%2b+708_55-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_707 + 708_55-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQEhFGyspPBzvgyOP1E82YRauxZI4N9Oj9L34TX8xu5QSXVI0k-MEBEc_coo9cEa1i7OqFAmpizacnrA4Z9cxKg~~&file_name=2022_707+%2b+708_55-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37726/2022_707---708_55-2022-NĐ-CP.doc",
+      "sha256": "9cce15e7202aca3ced445f40c9657406dad0296f344986e374c565734fef32de",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

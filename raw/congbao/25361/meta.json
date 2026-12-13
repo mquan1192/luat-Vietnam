@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25361",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2017-nd-cp-25361.htm",
+  "fetched_at": "2026-12-13T13:49:29.765461842Z",
+  "page_sha256": "234c9a25108f443a17e4a15aac9963a593aba76a3a3415ea2661c2e41a123e82",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "25/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "147/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 151/2013/NĐ-CP ngày 01 tháng 11 năm 2013 của Chính phủ về chức năng, nhiệm vụ và cơ chế hoạt động của Tổng công ty Đầu tư và Kinh doanh vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-25360.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2018-01-01",
+  "files": [
+    {
+      "name": "2018_01 + 02_147-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcDVFMpBUXCm74VpRQc3X7DG3lu90Jq0-uvE9x5-Vf01GcQXRdNWFQs2XiGjOz5TNNL4Rpqmodix_tIz9ytcHZQ~~&file_name=2018_01+%2b+02_147-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_01 + 02_147-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcDVFMpBUXCm74VpRQc3X7P47ZYhehmj6RyQM-h6ivSro-iVHkVWgrBGxQm9KBRqoE-t3aAEUSMg1iWNJ1J38jQ~~&file_name=2018_01+%2b+02_147-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25361/2018_01---02_147-2017-NĐ-CP.doc",
+      "sha256": "792ec7c073e5f5d0e9893704c4c724c0a05625ef37c87c97cde23bbf42291e6a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37200",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2022-nd-cp-37200.htm",
+  "fetched_at": "2026-12-13T13:10:07.475258735Z",
+  "page_sha256": "148d4b7a5dfe2e33dfc62b8344bd31b1d34379b9b8cfd756dd501cdf44b7aaff",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/05/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "30/2022/NĐ-CP",
+    "Trích yếu": "quy định mô hình quản lý khu du lịch quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-37199.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2022-05-30",
+  "files": [
+    {
+      "name": "2022_387 + 388_30-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlvnJB-SzNCivRM3gNzSxN6BV5WqtbWkdShh8YuZ32zgoHbqg6YfDUomWtGhDSyQSH8onwP59hSSOowapRNZ2Tg~~&file_name=2022_387+%2b+388_30-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_387 + 388_30-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlvnJB-SzNCivRM3gNzSxN1_c4kClbm0QdewUOpaHYI4ubgtrqCF6Lq2qbd2hBCNMvyuStcfoL0u5QlVFxGE38A~~&file_name=2022_387+%2b+388_30-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37200/2022_387---388_30-2022-NĐ-CP.doc",
+      "sha256": "1fea660e7d65dad95191dd88535dc909d41bcdfa89a64bb088ab924a6c289e8c",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

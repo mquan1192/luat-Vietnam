@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22385",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-19-2017-nd-cp-22385.htm",
+  "fetched_at": "2026-12-13T13:59:56.381906004Z",
+  "page_sha256": "b8ba518663c5fc42718f26624eb15bf113805f14e3148903c0ed361062200122",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/02/2017",
+    "Ngày hiệu lực": "15/04/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2017/NĐ-CP",
+    "Trích yếu": "quy định chế độ tiền lương của công nhân quốc phòng và chế độ phụ cấp thâm niên đối với viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-22380.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2017-03-10",
+  "files": [
+    {
+      "name": "19_2017_NĐ-CP(16904).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQgNHmfEtW7QArV0RMWk1MoaFYWbwTOJgVs1b8gi7FpVvWTEvaJqiH5i9DzVX_O7M&file_name=19_2017_N%c4%90-CP(16904).pdf",
+      "path": "raw/congbao/22385/19_2017_NĐ-CP-16904-.pdf",
+      "sha256": "981ac56db0d16eb4f68a62750df57790454a9e29c4c5deaf178a6aa36312146e",
+      "bytes": 327975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

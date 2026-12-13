@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12081",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2015-qd-ttg-12081.htm",
+  "fetched_at": "2026-12-13T14:43:01.776558252Z",
+  "page_sha256": "f4051035c8a935b3ae28beb84b73815bfd0fdea4c0b557bc0b878155a45f775e",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/05/2015",
+    "Ngày hiệu lực": "15/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2015/QĐ-TTg",
+    "Trích yếu": "quy định về thu hồi, xử lý sản phẩm thải bỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-12079.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2015-06-05",
+  "files": [
+    {
+      "name": "2015_585 + 586-16_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQsL4c_8ZBjgJ3tEeAsbY0WqNCj4oE4wLoeLrx_FRKa_pxO_f9pRBMRU97QMHehsl&file_name=2015_585+%2b+586-16_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12081/2015_585---586-16_2015_QĐ-TTg.pdf",
+      "sha256": "121a7a5fe2869e9ebe7959faafe0ff8d11ae6e96c1decd0b926fa40b27be2839",
+      "bytes": 331216,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

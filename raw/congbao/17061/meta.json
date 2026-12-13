@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2015-tt-btc-17061.htm",
+  "fetched_at": "2026-12-13T14:56:05.048302819Z",
+  "page_sha256": "f76d3b420c5c8e45b3090116bf1132d8b439fb6d605b57420d80193fa31aaa3a",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2015",
+    "Ngày hiệu lực": "04/10/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "124/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km1747, đường Hồ Chí Minh, tỉnh Đắk Lắk."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-17054.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2015-09-26",
+  "files": [
+    {
+      "name": "2015_1005+1006-124_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTZ3k8agM5R251G4fwAUPdnlNquMdkzdY-YoNqcEF2W6YNPT9dku6oM04u1mrMg9sJGX68BMAn4k8FsCuFy6kvg~~&file_name=2015_1005%2b1006-124_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17061/2015_1005-1006-124_2015_TT-BTC.pdf",
+      "sha256": "99e53d6d0c18aad38b2f1dec461cbb889c44ebc4fcce2373597f80437d55764c",
+      "bytes": 3042554,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

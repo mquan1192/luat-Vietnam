@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21653",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-227-2016-tt-btc-21653.htm",
+  "fetched_at": "2026-12-13T15:09:19.791299297Z",
+  "page_sha256": "0704281f24c68af97383d3fa9d253895e9520c0227bcc8262780866aa4792570",
+  "attrs": {
+    "Công báo": "1279+1280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "227/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí kiểm định phương tiện phòng cháy, chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12791280-21640.htm",
+  "cong_bao_title": "Công báo số 1279+1280 ngày 2016-12-30",
+  "files": [
+    {
+      "name": "227_2016_TT-BTC(16157).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR41H3Q06T7ApWvFdaHq8_HjWw9aZ3AzHAIFRRF7ovjiROazaRQogWFcSNHFEJxdqT&file_name=227_2016_TT-BTC(16157).pdf",
+      "path": "raw/congbao/21653/227_2016_TT-BTC-16157-.pdf",
+      "sha256": "08305ccde714ae13bb62214e273601e4f4429e823b78a6f2ed30245f5050d7c1",
+      "bytes": 315811,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14889",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2014-tt-btc-14889.htm",
+  "fetched_at": "2026-12-13T14:56:24.893330250Z",
+  "page_sha256": "7eb893514089a36120ac1b8464ae52f6dd017e4076efcd32e0e4c21c369623df",
+  "attrs": {
+    "Công báo": "1029+1030",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "172/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Đệ, tỉnh Thái Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10291030-14887.htm",
+  "cong_bao_title": "Công báo số 1029+1030 ngày 2014-12-04",
+  "files": [
+    {
+      "name": "2014_1029+1030-172_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadotimbC53h_SpFC7s5XczBcOf1KCakk3MntHk-8UrRrerQ-4k2mZqINUabNgrnkCKRTBVR2T7jImcVElp4mkA~~&file_name=2014_1029%2b1030-172_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14889/2014_1029-1030-172_2014_TT-BTC.pdf",
+      "sha256": "2249eca9bd238fb7b6f38c8c77ec69141f2028a8a51a3a6d37664df121aaf926",
+      "bytes": 343582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

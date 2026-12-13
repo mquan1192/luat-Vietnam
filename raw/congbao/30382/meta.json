@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30382",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2020-nd-cp-30382.htm",
+  "fetched_at": "2026-12-13T13:30:25.064152629Z",
+  "page_sha256": "9357cbb3ee1bc856d44558ce6ee4dfc84ec3ff473bed366f98ffaf1b210d9b0e",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/01/2020",
+    "Ngày hiệu lực": "03/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "05/2020/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Chính phủ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-30378.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2020-01-14",
+  "files": [
+    {
+      "name": "2020_35 + 36_05-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRllA7YoUSj6_IrVO-szdlf5QHRdvfTPXyeTlmTidPnUoa6n2-w5h0qjoBEZvKadNT&file_name=2020_35+%2b+36_05-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_35 + 36_05-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRllA7YoUSj6_IrVO-szdlf5Mt-pF-v3a5lH9pgdI_dFSD_JA6IzSrPwUsFVC6uD0O&file_name=2020_35+%2b+36_05-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30382/2020_35---36_05-2020-NĐ-CP.doc",
+      "sha256": "0d206be47bb76acaf0b177eacc4f181815e883b07adb8910ec2677e8f056c08e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-byt-3802.htm",
+  "fetched_at": "2026-12-13T15:23:20.340640583Z",
+  "page_sha256": "6bcc2d65e56992eb9bdf04ce111a484b8601feac3c94694e0b67bbc350cdf489",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "01/2014/TT-BYT",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, tổ chức và hoạt động của Khoa Y, dược cổ truyền trong bệnh viện nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3792.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2014-01-29",
+  "files": [
+    {
+      "name": "2014_157 + 158-01_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU0PRZjpaXaipUp40JS8b4YpyRLQwKAHtfM4NA3RUSBX8xORyIUXHcjiH76XkURFh&file_name=2014_157+%2b+158-01_2014_TT-BYT.pdf",
+      "path": "raw/congbao/3802/2014_157---158-01_2014_TT-BYT.pdf",
+      "sha256": "15492d12f9020dd8af4e5f8fcdddfd1e1a24bcf052f8e6de472962c39dcc8afc",
+      "bytes": 317415,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

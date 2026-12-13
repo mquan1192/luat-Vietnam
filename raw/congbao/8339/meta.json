@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-127-2013-tt-btc-8339.htm",
+  "fetched_at": "2026-12-13T15:34:03.753993944Z",
+  "page_sha256": "0c483edc5af5bbce3940f15a5c76e441c1a25fd0c445adf39a6df5b6fa6f57a7",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "127/2013/TT-BTC",
+    "Trích yếu": "Quy định chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy đăng ký và biển số phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-8329.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2013-09-30",
+  "files": [
+    {
+      "name": "2013_627 + 628-127_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm9OwGuYAZIrXvsTKkW8RLGY3be943qjwZOp6sloTW2nv_cpucZLdjsE2Ug0rdnZj&file_name=2013_627+%2b+628-127_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8339/2013_627---628-127_2013_TT-BTC.pdf",
+      "sha256": "5379c39b13c05fbd3768de8003ded84628b9b64c1313bd88ebdadf60b484da86",
+      "bytes": 382569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

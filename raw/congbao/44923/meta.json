@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44923",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2025-nd-cp-44923.htm",
+  "fetched_at": "2026-12-13T12:40:17.471248609Z",
+  "page_sha256": "650ab8204c1c69b93d07290beddaedd6dfd5cc354ff737059fbf38bdc2aba791",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2025",
+    "Ngày hiệu lực": "10/07/2025",
+    "Người ký": "Mai Văn Chính",
+    "Số, ký hiệu": "110/2025/NĐ-CP",
+    "Trích yếu": "quy định Cơ sở dữ liệu về phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-44922.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2025-06-02",
+  "files": [
+    {
+      "name": "2025_723 + 724_110-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRozhiLB7-DifPm6Im4kr3UIxgpLG3G-upiTksf3yXllhao6oThO5Hu6anekEH74vCYgIltYsWOL6OTwGE2SB8sA~~&file_name=2025_723+%2b+724_110-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_723 + 724_110-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRozhiLB7-DifPm6Im4kr3UBMC8__7hukip_wanAMEmDYggD0CPkjp7-PG_BgrD1CzGKYiWFr_xuZoMzqz_KSzUw~~&file_name=2025_723+%2b+724_110-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44923/2025_723---724_110-2025-NĐ-CP.doc",
+      "sha256": "bc98e887bdf3d293502d8a5eb622f9366aef9f61d17ab5d56d0f46eda5dc38ab",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

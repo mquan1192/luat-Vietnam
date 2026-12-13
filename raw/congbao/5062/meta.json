@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5062",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2014-nd-cp-5062.htm",
+  "fetched_at": "2026-12-13T13:58:09.002716286Z",
+  "page_sha256": "c80e9137ccf74c3ab246715124592ae7dc26a71a59fc20524274aa3f31de7794",
+  "attrs": {
+    "Công báo": "631 + 632",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/06/2014",
+    "Ngày hiệu lực": "05/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/2014/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-11245.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2014-06-30",
+  "files": [
+    {
+      "name": "2014_631 + 632-58_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1cjroY6qmnGpgUvvDJBP1unaQFLkMFtrN7C9ZeCbnHZe8khBQuG9bYUjCYtSs5GO&file_name=2014_631+%2b+632-58_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5062/2014_631---632-58_2014_NĐ-CP.pdf",
+      "sha256": "693ac30a590520ac4a67d22569b112e59e8b79f597b1de107fac41a4efcf291a",
+      "bytes": 402501,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

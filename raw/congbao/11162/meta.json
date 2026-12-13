@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11162",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-nq-cp-11162.htm",
+  "fetched_at": "2026-12-13T14:47:25.938199738Z",
+  "page_sha256": "6a10472d438f6daf7f9b3c185e06fcaf8949c6eb3a67c1de91f3b6e3b0142ea6",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/04/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-11148.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2015-05-10",
+  "files": [
+    {
+      "name": "2015_543 + 544-33_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5-ztoE-Kc6FWSremzrTOVAeY9QJhEdldbMj4p10ysw0nJ-PlDoHGmPeeHy4geNHW&file_name=2015_543+%2b+544-33_NQ-CP.pdf",
+      "path": "raw/congbao/11162/2015_543---544-33_NQ-CP.pdf",
+      "sha256": "03b2f089be3568731279e56b62e97e09f8f884c8023c36a53d9d4103eec48460",
+      "bytes": 688676,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

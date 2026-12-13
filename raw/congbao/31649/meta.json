@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31649",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2020-nd-cp-31649.htm",
+  "fetched_at": "2026-12-13T13:25:54.724384532Z",
+  "page_sha256": "0732320c2b6eb60c5a67554df8e4ef4a401ad0e265df22912c3a6ae7dbda345a",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "81/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 163/2018/NĐ-CP ngày 04 tháng 12 năm 2018 quy định về phát hành trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_81-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFAuf2bYcoZyGbFs3j43sRTFmjN2HLKa_JXURBw1x2wEgxr4RuDHfPCKGRy0q1xMBfV3rzPK52OWe9hkZNfFEFw~~&file_name=2020_707+%2b+708_81-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_707 + 708_81-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFAuf2bYcoZyGbFs3j43sRR7RvmCbsqjw82Dl-lQwCtaBOZBnUcoAEQoyVvqFQFiKrR8o0K1ojSCVfFjApmC_Qw~~&file_name=2020_707+%2b+708_81-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31649/2020_707---708_81-2020-NĐ-CP.doc",
+      "sha256": "e3e7dbf08bd6b702f432fa15786d65f649ee5b2b7c0aa65c6e91901ca204dc84",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

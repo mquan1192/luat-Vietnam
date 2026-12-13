@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2012-tt-bgddt-16798.htm",
+  "fetched_at": "2026-12-13T15:30:34.008214160Z",
+  "page_sha256": "65e3cd0cda5049bd312cf89d3d4092b963e0140f801a91bc447daf54bfc956e4",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2012",
+    "Ngày hiệu lực": "25/10/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "29/2012/TT-BGDĐT",
+    "Trích yếu": "quy định về tài trợ cho các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-16795.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2012-09-26",
+  "files": [
+    {
+      "name": "2012_603 + 604-29_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpKkJBTdZ7qFZvdtQBF3tPo06ex53eEk_nLTHEJkFPnXj27sbJsnOS_zTQ8Tti15mpC1oKttboE52rzdsA6KUvg~~&file_name=2012_603+%2b+604-29_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16798/2012_603---604-29_2012_TT-BGDĐT.pdf",
+      "sha256": "ac0cbf541b11d4c75fd0290a94009a43162840788bfd1c4e9d03d7801edc06d4",
+      "bytes": 253407,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

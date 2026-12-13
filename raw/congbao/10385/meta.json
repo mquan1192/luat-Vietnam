@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10385",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-193-2013-nd-cp-10385.htm",
+  "fetched_at": "2026-12-13T14:59:06.240129511Z",
+  "page_sha256": "bc681b11c917c30965e0958f7b7a84739af1a30939d911d7f69ddd333b4d1a4e",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "27/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "193/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-10928.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2013-12-27",
+  "files": [
+    {
+      "name": "2013_989 + 990-193_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoH7Bk0e9-vwdOBzhFKDv-IZmzcswyLr3BmmV9cY05WVU9kG0EL7UvbaE2_KrLbuk0DtB2FDH4JoZgiz2Yj9ANg~~&file_name=2013_989+%2b+990-193_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10385/2013_989---990-193_2013_NĐ-CP.pdf",
+      "sha256": "6725d3cb426f5e497b1e728fac79f06f045b63d72aa15868e327befc6ee30364",
+      "bytes": 466095,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

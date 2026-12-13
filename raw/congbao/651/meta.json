@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "651",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2012-nd-cp-651.htm",
+  "fetched_at": "2026-12-13T14:29:50.611931867Z",
+  "page_sha256": "3c69d650c3eaa842296a49e10e9873049f2d2419765b7901ab738945349c98d4",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/03/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "18/2012/NĐ-CP",
+    "Trích yếu": "quỹ bảo trì đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-15164.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2012-03-26",
+  "files": [
+    {
+      "name": "2012_273 + 274-18_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYlXM-3X_HX5KNOAEfOXdrAxW1_Jvocb4gRIngvqoZgO5vtZ_E-2uSEt0ktLK3EDY&file_name=2012_273+%2b+274-18_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/651/2012_273---274-18_2012_NĐ-CP.pdf",
+      "sha256": "c89e9bbbc0f574a38bc0c8c421fc9ca358b10e6c0778106b88c85283819f5ed4",
+      "bytes": 234603,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

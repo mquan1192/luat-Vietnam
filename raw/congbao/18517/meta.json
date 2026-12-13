@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18517",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-131-2015-nd-cp-18517.htm",
+  "fetched_at": "2026-12-13T14:32:43.371601162Z",
+  "page_sha256": "c0503a923196fc5e9dcc42230b87ac570d6110b5dca8fe2467a954f27cf20acd",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "131/2015/NĐ-CP",
+    "Trích yếu": "hướng dẫn về dự án quan trọng quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-18516.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2016-01-05",
+  "files": [
+    {
+      "name": "131_2015_NĐ-CP(13141).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ6ynObKg5M75EmvrvvFeCHf7zkDD-W6RR13y4SlMOg_LLAfWcTC2pkhKT4pzDzL1&file_name=131_2015_N%c4%90-CP(13141).pdf",
+      "path": "raw/congbao/18517/131_2015_NĐ-CP-13141-.pdf",
+      "sha256": "129f893a84f1bdc3d78cc09b45ab4137b91299df2703b16177768f0e54ed07ea",
+      "bytes": 439287,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

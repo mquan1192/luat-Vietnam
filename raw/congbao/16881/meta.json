@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16881",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2015-qd-ttg-16881.htm",
+  "fetched_at": "2026-12-13T15:00:47.075978296Z",
+  "page_sha256": "3ca5132802e0520edf2b80280e92ee507b538f20d32ad5b5c719df34daf371a3",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/09/2015",
+    "Ngày hiệu lực": "15/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "38/2015/QĐ-TTg",
+    "Trích yếu": "thí điểm triển khai thanh tra chuyên ngành an toàn thực phẩm tại quận, huyện, thị xã và phường, xã, thị trấn của thành phố Hà Nội và Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-16879.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2015-09-21",
+  "files": [
+    {
+      "name": "2015_995 + 996-38_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMQ2EV4D4NJbfI_VjUkUGA4_OxdE72Jr2tzzQR2NXrIiQaFPv0nzrc7agIEBxtYBxzOuB6SctOd0ecNImWay5Ww~~&file_name=2015_995+%2b+996-38_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16881/2015_995---996-38_2015_QĐ-TTg.pdf",
+      "sha256": "145d744e5feed55bffb19daddd88aa3bc674d95ecc7229f0d084a6fe661ea58e",
+      "bytes": 331376,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

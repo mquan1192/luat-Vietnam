@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12545",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2014-tt-bgtvt-12545.htm",
+  "fetched_at": "2026-12-13T15:33:15.119310634Z",
+  "page_sha256": "7ac1d8fe030a0f782f5fa6b90219d95695a92f3b302c2d0b66c29032243e2595",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "32/2014/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về quản lý, vận hành khai thác đường giao thông nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-12539.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2014-08-30",
+  "files": [
+    {
+      "name": "2014_793 + 794-32_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ZfW6jCPL0kzp8eqOKr15rIzo2dlU2F3cJ6oFNTO1WQUmn4247niauIfaczgzLFK42BeNKUcyR5ryuyXpZ2-wg~~&file_name=2014_793+%2b+794-32_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/12545/2014_793---794-32_2014_TT-BGTVT.pdf",
+      "sha256": "ed1fc9637753e87e887c499d94b08eb5812dfba09b1dc0fff746661820d2ad93",
+      "bytes": 469418,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

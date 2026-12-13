@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27688",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-158-2018-nd-cp-27688.htm",
+  "fetched_at": "2026-12-13T13:38:24.664002191Z",
+  "page_sha256": "08106c599d028d898db683cefc3d2f513c2e22f8bbd5359b02e8b888c498661c",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/11/2018",
+    "Ngày hiệu lực": "10/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "158/2018/NĐ-CP",
+    "Trích yếu": "quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-27687.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2018-12-04",
+  "files": [
+    {
+      "name": "2018_1077 + 1078_158-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTF-cjA8WWCY4aadJzuUUUVip1QJ4XvKzfHBp0AOB2voyotxLosu9mePnec5_TCDUNYWPfI5HCUcUGipZqYNjEw~~&file_name=2018_1077+%2b+1078_158-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1077 + 1078_158-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTF-cjA8WWCY4aadJzuUUUUDde5t0E4o7d7-5TvFkYtrBfFNjHQd_POqzqZTRuUPzTYkPYgCGluPe5NNLxvHIDQ~~&file_name=2018_1077+%2b+1078_158-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27688/2018_1077---1078_158-2018-NĐ-CP.doc",
+      "sha256": "f9cf06dc99037665f2dcaa1a884cc71363a1124d4d754ece48b47dffced2f27c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

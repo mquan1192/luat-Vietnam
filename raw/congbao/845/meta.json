@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "845",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2011-nd-cp-845.htm",
+  "fetched_at": "2026-12-13T14:00:57.016755587Z",
+  "page_sha256": "8dfda82c96544fdb126d26b83287ca8457621e10ade6805dfe7c0fc125a26852",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/02/2011",
+    "Ngày hiệu lực": "05/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/2011/NĐ-CP",
+    "Trích yếu": "về cấp và quản lý bảo lãnh chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-15_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjSHuIHK4Nw9UdWdYxNuMTLpiIQboivVIw0OZoLK2thVwBp1-E11ynAiFRQAcZEMP&file_name=2011_109+%2b+110-15_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/845/2011_109---110-15_2011_NĐ-CP.pdf",
+      "sha256": "5a0a4e7ffe610040b12776f74a8a44e23122dd67c4cfda44ca92de1f6be07f35",
+      "bytes": 369430,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

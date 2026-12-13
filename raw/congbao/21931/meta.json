@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21931",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-265-2016-tt-btc-21931.htm",
+  "fetched_at": "2026-12-13T15:08:33.524494400Z",
+  "page_sha256": "8e0f9210929a3430c2e8f508b84757e4af21268f85b061fa42257aa018a35b8d",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "265/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy phép sử dụng tần số vô tuyến điện và phí sử dụng tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-21927.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2017-01-18",
+  "files": [
+    {
+      "name": "265_2016_TT-BTC(16451).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwVBFqpnM8VFvvlT8eH23xoeXKAWYtBHml9aHc2sKDv5q83WOsi-PgQStZEf9_rsW&file_name=265_2016_TT-BTC(16451).pdf",
+      "path": "raw/congbao/21931/265_2016_TT-BTC-16451-.pdf",
+      "sha256": "426c8d21aedc3deb5f230c08754418ae082b7d671a081ae3a04c78f06b72f62f",
+      "bytes": 434908,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15452",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2014-tt-bqp-15452.htm",
+  "fetched_at": "2026-12-13T15:18:35.770102269Z",
+  "page_sha256": "951ef074213e51f219f8e790911d5c570333799920d9b96736d86cf781594818",
+  "attrs": {
+    "Công báo": "1153+1154",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "26/01/2015",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "169/2014/TT-BQP",
+    "Trích yếu": "hướng dẫn công tác theo dõi tình hình thi hành pháp luật thuộc phạm vi quản lý nhà nước của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11531154-15450.htm",
+  "cong_bao_title": "Công báo số 1153+1154 ngày 2014-12-27",
+  "files": [
+    {
+      "name": "2014_1153 + 1154-169_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8B-B6r9xeWli2D5n7uPZ7g58U0EO81pnoI8hP7_A3F8Iy1UFVd7V0rETC7YADN3M_Ga0AwlGJxG8sUsH0ZMmyw~~&file_name=2014_1153+%2b+1154-169_2014_TT-BQP.pdf",
+      "path": "raw/congbao/15452/2014_1153---1154-169_2014_TT-BQP.pdf",
+      "sha256": "e356fead358f9df5c307b1e34811bffff741707a600f6363e6eade3e7fc30947",
+      "bytes": 460287,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

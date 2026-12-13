@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36432",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-129-2021-nd-cp-36432.htm",
+  "fetched_at": "2026-12-13T13:13:45.418106556Z",
+  "page_sha256": "8db199fd3f1ee194e38721d4415c1d6ef2d7a2191b7b28a324226a7715d10442",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "129/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực du lịch; thể thao; quyền tác giả, quyền liên quan; văn hóa và quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-36429.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2022-01-14",
+  "files": [
+    {
+      "name": "2022_55 + 56_129-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkMLgjB60wS4KpYkV4zy1WBuL93y08KvWj6GRmg738uwjxOLZBX54KShcQieNglkyIprTKJ9Mq48pEtNw-N7GsA~~&file_name=2022_55+%2b+56_129-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_55 + 56_129-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkMLgjB60wS4KpYkV4zy1WIteMVKV2yOnZHFe5X1pHxLNhDSA7ZT9lCanKgrmvALanptX17nkOGBbywUJTfH7Hg~~&file_name=2022_55+%2b+56_129-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36432/2022_55---56_129-2021-NĐ-CP.doc",
+      "sha256": "4f68bb62c144a4dd6d4ec50b9fe0befeee60f92a56b9ecffd6eec18931e37bef",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

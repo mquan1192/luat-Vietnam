@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "601",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-209-2013-nd-cp-601.htm",
+  "fetched_at": "2026-12-13T14:00:29.410617155Z",
+  "page_sha256": "4c1547bf4c5547d5694437d753541729cca9bf9bdfe7cdbb1424c56e83d0206d",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "209/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều Luật thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-596.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2014-01-01",
+  "files": [
+    {
+      "name": "2014_03 + 04-209_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkqU5sgXemp0BxhBeF2M5hNCevB5ZUFQN-whTTJ-6mLhIJbC2kuOWvvonszklWa52&file_name=2014_03+%2b+04-209_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/601/2014_03---04-209_2013_NĐ-CP.pdf",
+      "sha256": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513",
+      "bytes": 434824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

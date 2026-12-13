@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31016",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2020-nd-cp-31016.htm",
+  "fetched_at": "2026-12-13T13:28:59.770616708Z",
+  "page_sha256": "94c33af36ae0dd211a04f21173d74ddc49ace873585a4f343dd51a4aa8106c5c",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-31015.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2020-04-03",
+  "files": [
+    {
+      "name": "2020_339 + 340_35-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2OEIcqJXz3K0VLRPBS2Mb2S9oRymWlWqGgUK2l5DPLYkF4jK5hYpgbCLGfXwx4cPkUVOLnfaFQW2kGUHj3AVMw~~&file_name=2020_339+%2b+340_35-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_339 + 340_35-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2OEIcqJXz3K0VLRPBS2Mbzn-ZxD451e-1pAVYrXFR3vmyWcgioxG9m44lR8Kcd3Wfik11S4dLl6gqUkO53MzYA~~&file_name=2020_339+%2b+340_35-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31016/2020_339---340_35-2020-NĐ-CP.doc",
+      "sha256": "a8816d97728a0449b4790ad413b4cf48b9ee68f020e68e681339b4c62288dca1",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

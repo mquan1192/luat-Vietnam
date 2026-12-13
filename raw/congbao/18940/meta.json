@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18940",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2015-tt-btp-18940.htm",
+  "fetched_at": "2026-12-13T14:42:39.446239571Z",
+  "page_sha256": "48db7989880ada8e90a9a4d15381542561edfb8441989167604579ddc46c9901",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "20/2015/TT-BTP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-18937.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2016-02-05",
+  "files": [
+    {
+      "name": "20_2015_TT-BTP(13524).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRew2mD90ZeENJ6olnXwZT_dg1ix98OmuR07Z_sQr69yQ4Y-0nV_epyIzSm6Uww3Y-&file_name=20_2015_TT-BTP(13524).pdf",
+      "path": "raw/congbao/18940/20_2015_TT-BTP-13524-.pdf",
+      "sha256": "695bba756afe852ad8a3de559fb90e67c999121fc42a68351debf4b85750def3",
+      "bytes": 341469,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

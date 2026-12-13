@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9998",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-25-nq-cp-9998.htm",
+  "fetched_at": "2026-12-13T14:46:47.631026457Z",
+  "page_sha256": "c4ec40b118b45f164379793d852d7a1255329b5997ccdb2306edc34fe7dd646e",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/04/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "25/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-9990.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2015-04-19",
+  "files": [
+    {
+      "name": "2015_505 + 506-25_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGpGYjg0UmTmP9SHkpxcy3spFG0QKl026zACxX4MpATdfxMt3WuVI-dxdi1vgFJTk&file_name=2015_505+%2b+506-25_NQ-CP.pdf",
+      "path": "raw/congbao/9998/2015_505---506-25_NQ-CP.pdf",
+      "sha256": "a8d35145eebca0d01279af6306bb63d068500c9f1ec29b9a61fb62fe7f6605b2",
+      "bytes": 334478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

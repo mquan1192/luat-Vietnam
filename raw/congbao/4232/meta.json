@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4232",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2014-nd-cp-4232.htm",
+  "fetched_at": "2026-12-13T14:34:00.580509875Z",
+  "page_sha256": "897443515999dd2b3d0befc261f8bcc4dc82d58c14e9b26500e398bae55ae3bf",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "126/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Hôn nhân và gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-4229.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2015-01-18",
+  "files": [
+    {
+      "name": "2015_71 + 72-126_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2XWGuvKecqEoTS2XvkBgEnOayeYtSQvHRXUhis8j4zab9VLdJwY2q65jl-qddX1V&file_name=2015_71+%2b+72-126_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4232/2015_71---72-126_2014_NĐ-CP.pdf",
+      "sha256": "67fae392ed674f6e0bb7e3923d955fd1e30dd72d4dd4eb6e8c5e6c11ceb1bf3e",
+      "bytes": 531452,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

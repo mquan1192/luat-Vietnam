@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9559",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2012-nd-cp-9559.htm",
+  "fetched_at": "2026-12-13T15:01:56.510998383Z",
+  "page_sha256": "a070427aa7fe52b2fc3c4148122574317b03d3197523850a11aa96c99dad51a6",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/03/2012",
+    "Ngày hiệu lực": "30/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2012/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-15151.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2012-03-22",
+  "files": [
+    {
+      "name": "2012_271 + 272-16_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP4R1koffgqHQwW_0ZuuJz8E8hOuFqyDKCGJV5O6sAihIs-j6kL73BX_arQDBlC_B&file_name=2012_271+%2b+272-16_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9559/2012_271---272-16_2012_NĐ-CP.pdf",
+      "sha256": "4d10d3b16eac79809fe3d2f89e6666bc49c4a5b19a5a7fedb53a69604295e456",
+      "bytes": 473527,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

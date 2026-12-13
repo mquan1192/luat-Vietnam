@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42985",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2024-nd-cp-42985.htm",
+  "fetched_at": "2026-12-13T12:49:19.122769092Z",
+  "page_sha256": "4360d97a48e645da1f296c2af70ed6351df5b555555976a399719d55b0fcabb3",
+  "attrs": {
+    "Công báo": "1193 + 1194 , 1195 + 1196",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/10/2024",
+    "Ngày hiệu lực": "20/11/2024",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "124/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 86/2018/NĐ-CP ngày 06 tháng 6 năm 2018 của Chính phủ quy định về hợp tác, đầu tư của nước ngoài trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1193-1194-42984.htm",
+  "cong_bao_title": "Công báo số 1193 + 1194 ngày 2024-10-31",
+  "files": [
+    {
+      "name": "2024_1193 + 1194_124-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWCFQSASKhR4loRn98GPdng7Y81tFMhpUUsUJpmuCcK7vBgytYByva_Vi8FsQ61NHKXw6eE18k7LaqeD348ayA~~&file_name=2024_1193+%2b+1194_124-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1193 + 1194_124-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWCFQSASKhR4loRn98GPdjJrFY4q-AQ_uBmalEqp6VhdDCZ5ubsPm-rWBkawgv_UegpuK_raTUvkF1QVXLmBYg~~&file_name=2024_1193+%2b+1194_124-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42985/2024_1193---1194_124-2024-NĐ-CP.doc",
+      "sha256": "668c71ab2c9d7a57cc576c66fa837d7fc5459f177fe7b8222b84fad0b39cdfbf",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1195 + 1196_124-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWCFQSASKhR4loRn98GPdgaeh7HVlP3LD7ud75T2yr7EdZwqXs1pjgHBAKbJqk8ZkZUIukl3uo-SOHw437O0vA~~&file_name=2024_1195+%2b+1196_124-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1195 + 1196_124-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWCFQSASKhR4loRn98GPdpF-4EhChQIs-T6TAqvN0wARvblymDMWnJgxbq3my7oD936XosqIvW5kpZR5gM9CNw~~&file_name=2024_1195+%2b+1196_124-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42985/2024_1195---1196_124-2024-NĐ-CP.doc",
+      "sha256": "5cf7c2f16176609ee607803c2bfd2c92a1ea23925112b82fbe958245978837c0",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

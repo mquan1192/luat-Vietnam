@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39711",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-44-2023-nd-cp-39711.htm",
+  "fetched_at": "2026-12-13T12:58:54.928234452Z",
+  "page_sha256": "a8fbe2acf80038f6815e21315df8bd7e2c7ee408e5b9f999db10ae1db00ab6cd",
+  "attrs": {
+    "Công báo": "819 + 820 , 821 + 822",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "44/2023/NĐ-CP",
+    "Trích yếu": "quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 101/2023/QH15 ngày 24 tháng 6 năm 2023 của Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-39709.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2023-07-14",
+  "files": [
+    {
+      "name": "2023_819 + 820_44-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREYIi6_dIu9fNYEGB6EcwtxxFQVULBRVALXtHoYPPhJN9_YPZNeH_Vvl_F0QwAtP4WANOiUsPiet6brUJ-f5UPw~~&file_name=2023_819+%2b+820_44-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_819 + 820_44-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREYIi6_dIu9fNYEGB6Ecwt56JK3UEL6og9lIX-PfVWlNYcxM9NR3j1c06gKhjxH8iTF29b8r5Ur9aXYZeNTLDMA~~&file_name=2023_819+%2b+820_44-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39711/2023_819---820_44-2023-NĐ-CP.doc",
+      "sha256": "80e2f100775863ea406ae38dd89c2ad7fc3fe56d3057824d2d7cef003263195d",
+      "bytes": 1409024,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_821 + 822_44-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREYIi6_dIu9fNYEGB6EcwtxwmQvrj7FXExRxojPhGqmtEICt3NUrXsJrc91EbK1MPrHEFcPzRl9FEHcGCzvb_qA~~&file_name=2023_821+%2b+822_44-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_821 + 822_44-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREYIi6_dIu9fNYEGB6Ecwt3t0sVS7I8FqXuAPB83Q82wa6dQEMv_h7lgRw4WxRmc1zQ62EA7OGX4rDjVUexyidg~~&file_name=2023_821+%2b+822_44-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39711/2023_821---822_44-2023-NĐ-CP.doc",
+      "sha256": "bb20de5a3de65670fc7ec32b134df19bc85a8e3fcc2cd5c51f513740a716021e",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

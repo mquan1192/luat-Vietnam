@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469963",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-264-2026-nd-cp-469963.htm",
+  "fetched_at": "2026-12-13T12:12:46.561771334Z",
+  "page_sha256": "dee04c73ce24c98477bc882f27c703b0aba3578ebc9ec5d55c84373040bbb197",
+  "attrs": {
+    "Công báo": "399",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "264/2026/NĐ-CP",
+    "Trích yếu": "Về bảo đảm chuyến bay chuyên cơ, chuyên khoang"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-47320.htm",
+  "cong_bao_title": "Công báo số 399 ngày 2026-07-15",
+  "files": [
+    {
+      "name": "2026_399_264/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTVl8xkhrqJF29SFZitxLuw_JAqINVwjG032_C1tegSf6npOdyckPBFFMWGPLjL8NsXQbFpR7dlaFCz89M5yODQ~~&file_name=2026_399_264%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469963/2026_399_264-2026-NĐ-CP.docx",
+      "sha256": "92fd7f2803bec59f93c08c0f0d8cca1ff2402f5aa84c6db1d40c7b79df5f3976",
+      "bytes": 80550,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_399_264/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTVl8xkhrqJF29SFZitxLu6qRxaybwhL59Pyn5284lzIv0aQ4qkIrrc3V6NSV0AfwVOA2HWGsrYwc7_9I1ViUrA~~&file_name=2026_399_264%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

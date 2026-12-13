@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27696",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-156-2018-nd-cp-27696.htm",
+  "fetched_at": "2026-12-13T13:38:30.036951108Z",
+  "page_sha256": "1f1747ac74cf0f5dd85b5b0c2c34cde2deb5b4ceac28077b01e4a941d487896a",
+  "attrs": {
+    "Công báo": "1079 + 1080 , 1081 + 1082",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "156/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1079-1080-27695.htm",
+  "cong_bao_title": "Công báo số 1079 + 1080 ngày 2018-12-05",
+  "files": [
+    {
+      "name": "2018_1079 + 1080_156-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfs8YxLBiTjPBT0NC-9qPzpmr4EQYdRZWxZllU4udpl5F220hTayfUqZfi2lsdZr-EZOe2qImi9jlcmQ5Q2BkgQ~~&file_name=2018_1079+%2b+1080_156-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1079 + 1080_156-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfs8YxLBiTjPBT0NC-9qPzrF1-d10vYzKNpcoJ0BKO_kA4K7S3Wskl679n0-rGmGksHp69wbkgOXxvlzur2c47w~~&file_name=2018_1079+%2b+1080_156-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27696/2018_1079---1080_156-2018-NĐ-CP.doc",
+      "sha256": "44de9a1b21b130075e42d105000ac3d1994c1902d04a14af061f13efebc78fc5",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_1081 + 1082_156-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfs8YxLBiTjPBT0NC-9qPzj7sTd4a0XUpya4JC-K6Qj2X3O7CZfVywV_PQnEM8dI9cHFG-59MG_uqHIvjjjJhkQ~~&file_name=2018_1081+%2b+1082_156-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1081 + 1082_156-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfs8YxLBiTjPBT0NC-9qPzkJ096bIpUVDPCgrcMr6F4-iDdhNL1H5zv0G2eVkWMeDZkCDLx_CVXH7TUSyUIq1iQ~~&file_name=2018_1081+%2b+1082_156-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27696/2018_1081---1082_156-2018-NĐ-CP.doc",
+      "sha256": "c2a4bf86a2391e6b3c82e416a79daa27ffeffac69e9fb66d7fc4c4c470b4aea7",
+      "bytes": 2473984,
+      "content_type": "application/msword"
+    }
+  ]
+}

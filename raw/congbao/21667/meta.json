@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21667",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-272-2016-tt-btc-21667.htm",
+  "fetched_at": "2026-12-13T15:08:57.747656184Z",
+  "page_sha256": "c697ec9297ea5e65c2df54d51bad418867df61ded6ea3c1cc421f584ddce5636",
+  "attrs": {
+    "Công báo": "1285+1286",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "272/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12851286-21663.htm",
+  "cong_bao_title": "Công báo số 1285+1286 ngày 2016-12-31",
+  "files": [
+    {
+      "name": "272_2016_TT-BTC(16169).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP7SpVLPYHWjmMcjV0_kdNE-Vn3qMLPRlGjke6g6yUGWto3kQKBL2w9W3UMyGb19d&file_name=272_2016_TT-BTC(16169).pdf",
+      "path": "raw/congbao/21667/272_2016_TT-BTC-16169-.pdf",
+      "sha256": "e23169b0fa6c325a5df6c4da9a1a7f6eb6d5a25513a15bcb3f52eca7f44b8173",
+      "bytes": 322149,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

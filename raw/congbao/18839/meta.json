@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18839",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2015-tt-bvhttdl-18839.htm",
+  "fetched_at": "2026-12-13T14:47:34.758360614Z",
+  "page_sha256": "d4a623b94c2105f6fd2480c8e3b4277cbae7183ac4a35dd3dc5caa0f6ae3286c",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2015",
+    "Ngày hiệu lực": "05/02/2016",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "15/2015/TT-BVHTTDL",
+    "Trích yếu": "quy định về tổ chức lễ hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-18835.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2016-01-29",
+  "files": [
+    {
+      "name": "15_2015_TT-BVHTTDL(13429).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtyNEy_00SfNB_mSvu_iWPode20df_qw8V_1pdDjutIXlvfYRuwy3UvIeq8PtsxkM&file_name=15_2015_TT-BVHTTDL(13429).pdf",
+      "path": "raw/congbao/18839/15_2015_TT-BVHTTDL-13429-.pdf",
+      "sha256": "06e04dd623fbf1a7610ce47fbb362bf3ae97f9609ae4769297e7ae9ba210245d",
+      "bytes": 354369,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

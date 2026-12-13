@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12312",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2011-nd-cp-12312.htm",
+  "fetched_at": "2026-12-13T15:27:28.879653631Z",
+  "page_sha256": "4b867ee8926063077453c9be6b5fad31124e8be6b597fdf4340a4f74f12d672a",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/09/2011",
+    "Ngày hiệu lực": "22/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 36/2008/NĐ-CP ngày 28 tháng 3 năm 2008 của Chính phủ về quản lý tàu bay không người lái và các phương tiện bay siêu nhẹ và Nghị định số 58/2010/NĐ-CP ngày 01 tháng 6 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-79_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRF--0xWrlcIVxWfbLhUQ1yD0gx5ldOo1enb8fMyLLqiPt0w-vQcGpjAcaQJg8aX&file_name=2011_501%2b+502-79_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12312/2011_501--502-79_2011_NĐ-CP.pdf",
+      "sha256": "667d6c42d4d75826f40b9f69c749991311a22e47a86d8a2d8dde788a62f09d72",
+      "bytes": 261974,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

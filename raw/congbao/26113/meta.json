@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26113",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2018-nd-cp-26113.htm",
+  "fetched_at": "2026-12-13T13:44:57.566304750Z",
+  "page_sha256": "6db2ec0ee1e03f463e6d36c7dea8c561929506e24a7e36858050b2f6f30f83be",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/03/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết việc thành lập và hoạt động của Hội đồng định giá tài sản; trình tự, thủ tục định giá tài sản trong tố tụng hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-26112.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2018-03-23",
+  "files": [
+    {
+      "name": "2018_467 + 468_30-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJV3aHlFgPY9vtqlRho_bXU2ieJGeCEuADuH0AryuTLfDA2q9Mq_FvmkvfeTb8Som86X4E1-xpEo2C2y-7jIqZQ~~&file_name=2018_467+%2b+468_30-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_467 + 468_30-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJV3aHlFgPY9vtqlRho_bXfTZwmi0dHWV6h00oesdNwJ8aQE9VTdbFOkaP2tX9XjTvzqxl-Cn69o8731Yt8HObA~~&file_name=2018_467+%2b+468_30-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26113/2018_467---468_30-2018-NĐ-CP.doc",
+      "sha256": "549d5d4fcfb2758beb0705fc3a4ccfcd964c457a1d4ef1a78bf4fa3d79000767",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21668",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-279-2016-tt-btc-21668.htm",
+  "fetched_at": "2026-12-13T15:08:55.581671132Z",
+  "page_sha256": "b36196266ae247fc6fd4678c5cac66c03af34814e9fdc9137abb6c843862e44f",
+  "attrs": {
+    "Công báo": "1285+1286",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "279/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong công tác an toàn vệ sinh thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12851286-21663.htm",
+  "cong_bao_title": "Công báo số 1285+1286 ngày 2016-12-31",
+  "files": [
+    {
+      "name": "279_2016_TT-BTC(16170).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-W1BgnHdm-hlahuJXpp2JJF71P8Kqvxladilb3hWnboMQ7vVgeX_UFNgbzs2TiG&file_name=279_2016_TT-BTC(16170).pdf",
+      "path": "raw/congbao/21668/279_2016_TT-BTC-16170-.pdf",
+      "sha256": "7c04bda846c18c02e4a80bc58263c9b78dd71d5f244d4ff19e1699f44477304e",
+      "bytes": 292377,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40684",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2023-nd-cp-40684.htm",
+  "fetched_at": "2026-12-13T12:57:12.620605946Z",
+  "page_sha256": "ead7ec679b94fdb8e7906d5ff954f5625cb41bce10e9db1d709463f7c4351d76",
+  "attrs": {
+    "Công báo": "1327 + 1328",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/12/2023",
+    "Ngày hiệu lực": "07/12/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "85/2023/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 115/2020/NĐ-CP ngày 25 tháng 9 năm 2020 về tuyển dụng, sử dụng và quản lý viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1327-1328-40683.htm",
+  "cong_bao_title": "Công báo số 1327 + 1328 ngày 2023-12-22",
+  "files": [
+    {
+      "name": "2023_1327 + 1328_85-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj208eK_NJYD0odTE4uJ1woQfsQwdhLuwJr1jw-E8XZsQz660HUakXvezay5clQSSo1PqnkoEparY6FMV1M7HaQ~~&file_name=2023_1327+%2b+1328_85-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1327 + 1328_85-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj208eK_NJYD0odTE4uJ1woTQhjeMcIBySnDrqQK2IpqnZp7jXvpKydcHRgKolmTRg3wVGWl3ichKAJeuwOGVNA~~&file_name=2023_1327+%2b+1328_85-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40684/2023_1327---1328_85-2023-NĐ-CP.doc",
+      "sha256": "bb1fac5240c2fc1d7353440dc77e6dc87e2da68aa18a651bd4f337710d524bc3",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

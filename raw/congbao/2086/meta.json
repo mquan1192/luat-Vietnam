@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-btnmt-2086.htm",
+  "fetched_at": "2026-12-13T15:37:31.782348084Z",
+  "page_sha256": "49a61e7f47a76a3f427e5b1d43d2c71ec1e0bb75431f5eb1363d13436af38ccd",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2013",
+    "Ngày hiệu lực": "01/04/2013",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "01/2013/TT-BTNMT",
+    "Trích yếu": "quy định về phế liệu được phép nhập khẩu để làm nguyên liệu sản xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2079.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2013-02-14",
+  "files": [
+    {
+      "name": "2013_105 + 106-01_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD_I3xrU320TyzsnzVL9iudYEo9WuECYyWjYF9-muXd6Qlg1UAuhk96joqMFPp7n5&file_name=2013_105+%2b+106-01_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/2086/2013_105---106-01_2013_TT-BTNMT.pdf",
+      "sha256": "ad90fbc5ff3517856419d1a5568e1750c036ba116e5ed606949805cadd403ac4",
+      "bytes": 446131,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

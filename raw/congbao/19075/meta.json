@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19075",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-btttt-19075.htm",
+  "fetched_at": "2026-12-13T15:15:39.906288665Z",
+  "page_sha256": "4b8532cb33e0afeabf75808c5a3ed8819d7ced35ed1b6a2b20b174fdcc3ee2eb",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "18/03/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "03/2016/TT-BTTTT",
+    "Trích yếu": "quy định về tiếp công dân, xử lý và giải quyết đơn khiếu nại, đơn tố cáo, đơn kiến nghị, phản ánh của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-19071.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2016-02-23",
+  "files": [
+    {
+      "name": "03_2016_TT-BTTTT(13637).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-da6k5ZzQsoje1zOLxmihkZEYdt4L1WeXQxMJE0Eo3rRrFJD1aescumPk1OwtIfd&file_name=03_2016_TT-BTTTT(13637).pdf",
+      "path": "raw/congbao/19075/03_2016_TT-BTTTT-13637-.pdf",
+      "sha256": "695d73f55b61901ba3c174da1716c6132f6cbc2ac08601e1387945c338f17bd6",
+      "bytes": 384642,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

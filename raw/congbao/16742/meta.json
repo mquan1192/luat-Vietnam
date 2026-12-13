@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16742",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-62-nq-cp-16742.htm",
+  "fetched_at": "2026-12-13T14:49:55.483072946Z",
+  "page_sha256": "15d988db4e5c33d0062f1958d685523839d60b62e0550dd886473312c8a97b69",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/09/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-16739.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2015-09-18",
+  "files": [
+    {
+      "name": "2015_989 + 990-62_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-RTFFatBKXojFLPdWgpzBykdblCBJVtt3pcaq0uAMp3_0uAYvJAOG70LECKWkuC_&file_name=2015_989+%2b+990-62_NQ-CP.pdf",
+      "path": "raw/congbao/16742/2015_989---990-62_NQ-CP.pdf",
+      "sha256": "e8f41efc57bca77676d12a163cbdc9346c0f713ca1f4a131a6e31463514591d5",
+      "bytes": 723292,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

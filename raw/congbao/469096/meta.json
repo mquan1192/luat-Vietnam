@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469096",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2026-nd-cp-469096.htm",
+  "fetched_at": "2026-12-13T12:21:18.367208145Z",
+  "page_sha256": "babc785dfeeba08be89109d477821feaf2d97a31cd6421194fc3c989240c94f0",
+  "attrs": {
+    "Công báo": "163",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/03/2026",
+    "Ngày hiệu lực": "14/03/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "74/2026/NĐ-CP",
+    "Trích yếu": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-47078.htm",
+  "cong_bao_title": "Công báo số 163 ngày 2026-03-30",
+  "files": [
+    {
+      "name": "2026_163_74/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwIdwUoc4E4JQZZYAlQBaKT3k7vuGdFFTy7C_QlPMutmpUqYnuXWLpQZIumFHP2poa&file_name=2026_163_74%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469096/2026_163_74-2026-NĐ-CP.docx",
+      "sha256": "770b943aa1a56008a130280308934f820621311df50e8168401303816b587cb4",
+      "bytes": 162768,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_163_74/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQZaNSQ-cQ90_1Ln01_xhb0-g__WSKxwmx18Ye7tRXjy3KCs4voFI4NXTMrwYYUtr&file_name=2026_163_74%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

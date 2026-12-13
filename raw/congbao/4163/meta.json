@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4163",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-89-2013-nd-cp-4163.htm",
+  "fetched_at": "2026-12-13T15:07:32.525684053Z",
+  "page_sha256": "c6a0494fe767de520a7bfab6a9235a81315e7364b96c630ea07333d90af74420",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/08/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật giá về thẩm định giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-7261.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2013-08-18",
+  "files": [
+    {
+      "name": "2013_485 + 486-89_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYe2S7cQGeP-Nt9xWBk3AcqJQNjxIzWp3p5w3qkSoPfMVwE2SxW1g_a0lQ9elvPPq&file_name=2013_485+%2b+486-89_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4163/2013_485---486-89_2013_NĐ-CP.pdf",
+      "sha256": "bb35058d00aee83ac82c22a309bc4d79c064b5bfec12537f3dfeca142e16f78c",
+      "bytes": 480342,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

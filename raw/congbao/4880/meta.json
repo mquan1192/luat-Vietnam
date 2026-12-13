@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4880",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-btc-4880.htm",
+  "fetched_at": "2026-12-13T15:13:29.617353153Z",
+  "page_sha256": "d4597fc8fe4dd0630d0d2d7f394641595045f1ab5c43149e54771a6bce00249e",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2014",
+    "Ngày hiệu lực": "10/03/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "13/2014/TT-BTC",
+    "Trích yếu": "quy định thủ tục hải quan đối với hàng hóa gia công với thương nhân nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-4871.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2014-02-19",
+  "files": [
+    {
+      "name": "2014_211 + 212-13_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxc9Cm91EgW_SHIqeTqtKviS9T9KUWzUA-DfR2s6gOxArciAS44EdXTzGsrHgzeHr&file_name=2014_211+%2b+212-13_2014_TT-BTC.pdf",
+      "path": "raw/congbao/4880/2014_211---212-13_2014_TT-BTC.pdf",
+      "sha256": "8f26f6a581fa112226711ad33cd2a7249f5584ab5f8801d169c37de0069b6334",
+      "bytes": 841587,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

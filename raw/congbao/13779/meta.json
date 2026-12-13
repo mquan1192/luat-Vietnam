@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13779",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2011-tt-btc-13779.htm",
+  "fetched_at": "2026-12-13T15:36:49.458611645Z",
+  "page_sha256": "0973a61da3fc6c49e99224f75763c5de125cdb7e8e94a4bf4ed45e94b12c44c8",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "177/2011/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-13768.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2011-12-29",
+  "files": [
+    {
+      "name": "2011_653 + 654-177_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPa9noaQ6w1_1Wq20v7PLtK7erZZXqJuQI6DsRPfo1Dogq5R0w5qUl4fbYCWDDQseWmQk9Let612JJ_8VgvNMOQ~~&file_name=2011_653+%2b+654-177_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13779/2011_653---654-177_2011_TT-BTC.pdf",
+      "sha256": "14e02805ad20f0df53013bcc4bec100b0cecd363b1e479e026a98deff8731be5",
+      "bytes": 475833,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32577",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-139-2020-nd-cp-32577.htm",
+  "fetched_at": "2026-12-13T13:22:44.166335911Z",
+  "page_sha256": "ddf798f5b02b6bdbba06a6e6b32b884373e83ead3c550eabc72316b728badcc9",
+  "attrs": {
+    "Công báo": "1141 + 1142",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "139/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 13/2014/NĐ-CP ngày 25 tháng 02 năm 2014 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Giáo dục quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1141-1142-32576.htm",
+  "cong_bao_title": "Công báo số 1141 + 1142 ngày 2020-12-12",
+  "files": [
+    {
+      "name": "2020_1141 + 1142_139-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkRNtTUINeizLUmpYah3Sat4kyk1mpfe6Mr-R_LLe5R5mFqywckt_2YnbAWh7ffWfteVpa8k3Pv4pf1GOzelqrA~~&file_name=2020_1141+%2b+1142_139-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1141 + 1142_139-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkRNtTUINeizLUmpYah3SagAabd87wZC1isDBIotfVDME5KlweHUKstpHxJVL8zE0sa1hU7NML4X5pGlPFNu_8Q~~&file_name=2020_1141+%2b+1142_139-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32577/2020_1141---1142_139-2020-NĐ-CP.doc",
+      "sha256": "70dcc576b15d33a14f664523fc8bf75ceaf8c957cb8e6a289c9ccfcaf9d99011",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

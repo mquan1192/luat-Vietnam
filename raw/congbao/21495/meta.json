@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21495",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-208-2016-tt-btc-21495.htm",
+  "fetched_at": "2026-12-13T15:10:22.348566031Z",
+  "page_sha256": "d8e48ca1319fcbeef1444645e0c0d8bc3f44eb837fa304752112095fb27b7248",
+  "attrs": {
+    "Công báo": "1235+1236",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "208/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí tên miền quốc gia “.vn” và địa chỉ Internet (IP) của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12351236-21489.htm",
+  "cong_bao_title": "Công báo số 1235+1236 ngày 2016-12-16",
+  "files": [
+    {
+      "name": "208_2016_TT-BTC(16019).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA216TVOyjZbJoVdlSG2Ki6K1WPVR1RUgYgc0lXCVxKA0P6QuGDb0P5ekWkNZYlkI&file_name=208_2016_TT-BTC(16019).pdf",
+      "path": "raw/congbao/21495/208_2016_TT-BTC-16019-.pdf",
+      "sha256": "02169784e52fda068292c7819790a6be6a021dcc63422772b04ba15d946f9591",
+      "bytes": 331522,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

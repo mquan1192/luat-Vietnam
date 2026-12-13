@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10586",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2014-nd-cp-10586.htm",
+  "fetched_at": "2026-12-13T14:50:53.183077630Z",
+  "page_sha256": "df83facc1bd3b5b9efcb161a3b67f77b6d3a1f4c319553c5d29be7680d4a926c",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "20/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2014/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-10582.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2014-06-11",
+  "files": [
+    {
+      "name": "2014_577 + 578-55_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX9b1ujkHknhbc-gfDtC14hayh3UvkFqh1BpJr0V7oT4_NCdgcE0ydjfv3cbWwv2L&file_name=2014_577+%2b+578-55_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10586/2014_577---578-55_2014_NĐ-CP.pdf",
+      "sha256": "672e7bdfd25b3399737e0960c69ae51c3e4b07387bcf32c2738a508a3932ef6b",
+      "bytes": 333890,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

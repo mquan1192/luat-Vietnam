@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "225",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-222-2012-tt-btc-225.htm",
+  "fetched_at": "2026-12-13T15:36:45.057149011Z",
+  "page_sha256": "069328f422eef0f04d50aa29186c0d0a8dc2aba97595d8a5d9790f7a171f2990",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "222/2012/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-162.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2013-01-06",
+  "files": [
+    {
+      "name": "2013_05 + 06-222_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROTnTs2s2Cc2aZEu6W_NJICKqipzaYS7nbxq7vz1Y-JjWqhscXyIuNJ_QOqyWUz5a&file_name=2013_05+%2b+06-222_2012_TT-BTC.pdf",
+      "path": "raw/congbao/225/2013_05---06-222_2012_TT-BTC.pdf",
+      "sha256": "bf9b402ccae05551615fa18348298fbb85cc3011eee43bd60e4d74d890972cd8",
+      "bytes": 532042,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

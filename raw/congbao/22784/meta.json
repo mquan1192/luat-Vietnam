@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22784",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2017-nd-cp-22784.htm",
+  "fetched_at": "2026-12-13T13:57:23.600294820Z",
+  "page_sha256": "33bf9222eac944005e1bc956e097d0fdfd85a417cf3b096bf09ee11a6cf86124",
+  "attrs": {
+    "Công báo": "313 + 314",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/04/2017",
+    "Ngày hiệu lực": "05/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết lập kế hoạch tài chính 05 năm và kế hoạch tài chính - ngân sách nhà nước 03 năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/313-314-22778.htm",
+  "cong_bao_title": "Công báo số 313 + 314 ngày 2017-05-05",
+  "files": [
+    {
+      "name": "45_2017_NĐ-CP(17357).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7NpOSP65zB-TFQwNjLD-dJBPkMRgfhYGrj5pPIuU-EkSDj6xyGENbTfYggaMU-qc&file_name=45_2017_N%c4%90-CP(17357).pdf",
+      "path": "raw/congbao/22784/45_2017_NĐ-CP-17357-.pdf",
+      "sha256": "38af68aaf9eaa2232c9ef955de38d20ba8f03d1a30b7b9be4275985c488aaa34",
+      "bytes": 437639,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

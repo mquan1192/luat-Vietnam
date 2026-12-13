@@ -1,0 +1,32 @@
+{
+  "id": "congbao-28964",
+  "so_ky_hieu": "39/2019/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2019-05-10",
+  "ngay_hieu_luc": "2019-07-01",
+  "trich_yeu": "về tổ chức và hoạt động của Quỹ Phát triển doanh nghiệp nhỏ và vừa.",
+  "nguoi_ky": "NGUYỄN XUÂN PHÚC",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-39-2019-nd-cp-28964.htm",
+    "fetched_at": "2026-12-13T13:34:51.603993071Z",
+    "page_sha256": "acd93f8c419c1e359c2339a470a4e8d086404f79c8e9c706e3e2f549ae7b789a",
+    "cong_bao": "Công báo số 447 + 448 ngày 2019-05-22",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-28963.htm",
+    "files": [
+      {
+        "name": "2019_447 + 448_39-2019-NĐ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzDtOHQzfI2FqX57NS2lTGz-1iMrXFM9XeUY7ySqeuJ1mOvcxlDQ10Ii0imM3gJ7aJzOZslFcJeeqpcD80V1arA~~&file_name=2019_447+%2b+448_39-2019-N%c4%90-CP.pdf"
+      },
+      {
+        "name": "2019_447 + 448_39-2019-NĐ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzDtOHQzfI2FqX57NS2lTG089I5FDx-IG7bDF3SkTq_CHwmMw9DDUZYj_y-WB-UL3Oy9taejnjpwLavCHBddeXg~~&file_name=2019_447+%2b+448_39-2019-N%c4%90-CP.doc"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/39-2019-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

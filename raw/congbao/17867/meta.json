@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17867",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2015-nd-cp-17867.htm",
+  "fetched_at": "2026-12-13T14:35:52.235434224Z",
+  "page_sha256": "ac4ec0f26afb4247459e37741c8bb4117cddec3b0254ab19ffff7599dee589f1",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/10/2015",
+    "Ngày hiệu lực": "05/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "105/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Pháp lệnh Cảnh sát môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-17865.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2015-11-04",
+  "files": [
+    {
+      "name": "2015_1081+1082-105_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-l9cUglSHp3vZFoXAikqy7HL6C4JGZFYr1pNlbFJN1aNGrL3-bzQPwk70cr4EsK_jCpGdmGQSWh-EivhYB91GQ~~&file_name=2015_1081%2b1082-105_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17867/2015_1081-1082-105_2015_NĐ-CP.pdf",
+      "sha256": "718e3665ab43fa1a188e831a369a9ee40a28ee8e8a0bf6c9674a336a21a6e48e",
+      "bytes": 366875,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

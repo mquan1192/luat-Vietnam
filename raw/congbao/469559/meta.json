@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469559",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-167-2026-nd-cp-469559.htm",
+  "fetched_at": "2026-12-13T12:18:01.099211339Z",
+  "page_sha256": "d4b8c9f152ddb07539da0d52daa8f6c29ca4463ef190e4f1667df4ce57c13ab8",
+  "attrs": {
+    "Công báo": "294",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "167/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Dẫn độ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/294-47213.htm",
+  "cong_bao_title": "Công báo số 294 ngày 2026-05-31",
+  "files": [
+    {
+      "name": "2026_294_167/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWswITNqhysV-kN_jwuLTKBcqJ9fFLVbuuSLZ8F-I6auDXXl59pLcXcIoJiCbVzYUO8g~~&file_name=2026_294_167%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469559/2026_294_167-2026-NĐ-CP.docx",
+      "sha256": "c6762fbafbf4d591985cff052ca3c93aa8cfc3409c3607684e1e20a402830931",
+      "bytes": 67229,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_294_167/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWs06rmJIhwzKPSzqiWhrjyzNKYpn8dS4jRS2SW-qAp_93Q4z0xJuHMphkAf8A59kNEQ~~&file_name=2026_294_167%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

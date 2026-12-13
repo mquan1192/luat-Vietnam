@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28598",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2019-nd-cp-28598.htm",
+  "fetched_at": "2026-12-13T13:36:21.928316328Z",
+  "page_sha256": "d7d8874d461b56745642712b464a4e7d2ee5549607b1bee57fd06dddd76b7b33",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/03/2019",
+    "Ngày hiệu lực": "25/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 19/2011/NĐ-CP ngày 21 tháng 3 năm 2011 của Chính phủ quy định chi tiết thi hành một số điều của Luật nuôi con nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_301 + 302_24-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsyisaE1NweJ34iQY5UmPaih0Fu4Zx4ioJ-2era1wc0ZZZ_VyON2Y9tkcm50rcuTK99kBLat_9CH6yhWSWoL7YQ~~&file_name=2019_301+%2b+302_24-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_301 + 302_24-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsyisaE1NweJ34iQY5UmPajy3iovUL1EEANW_aEa7txi_Rk5QV1zMHDEj5VfyQogOaQugjPuk9j8fGGjc9rfQ_A~~&file_name=2019_301+%2b+302_24-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28598/2019_301---302_24-2019-NĐ-CP.doc",
+      "sha256": "cb828d9d4fb0d920c52e32691a85f2eeab322038edfa7c19e380096f979c807c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

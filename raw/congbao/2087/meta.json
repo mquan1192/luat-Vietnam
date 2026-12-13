@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2087",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2012-nd-cp-2087.htm",
+  "fetched_at": "2026-12-13T15:21:40.342916078Z",
+  "page_sha256": "b72e92e2f80bbfe83db21c15ce465a96ffe60a00b605171447a3083fada3cfba",
+  "attrs": {
+    "Công báo": "615 + 616",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/09/2012",
+    "Ngày hiệu lực": "15/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2012/NĐ-CP",
+    "Trích yếu": "quy định thẩm quyền, trình tự, thủ tục lập, phê duyệt quy hoạch, dự án bảo quản, tu bổ, phục hồi di tích lịch sử - văn hóa, danh lam thắng cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-16817.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2012-09-30",
+  "files": [
+    {
+      "name": "2012_615 + 616-70_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUZScPIgNGPrdleXbR1cKE8oTrNG3I_pdqc5M1gMwoBn-tuIxEReCADX8eabBF_9t&file_name=2012_615+%2b+616-70_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2087/2012_615---616-70_2012_NĐ-CP.pdf",
+      "sha256": "2ac214d6d1e35e62304ddce3336236e743bb6cb2bbc003e735bd733d14f04523",
+      "bytes": 306227,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

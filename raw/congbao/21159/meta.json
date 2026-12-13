@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21159",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-21159.htm",
+  "fetched_at": "2026-12-13T15:02:37.721488226Z",
+  "page_sha256": "5bd75d0bd218cd933fe2572a4ea6a69bd0a28541ca0aea876d6f03ebfb78bbbf",
+  "attrs": {
+    "Công báo": "1141+1142",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11411142-21149.htm",
+  "cong_bao_title": "Công báo số 1141+1142 ngày 2016-10-27",
+  "files": [
+    {
+      "name": "89_NQ-CP(15686).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiNjxyXTLrilEo6ilRXiIZ8MVIwYtLXkPrBVnsqjNAQ9DBhyMgCQHfoo3Js0ZbJpM&file_name=89_NQ-CP(15686).pdf",
+      "path": "raw/congbao/21159/89_NQ-CP-15686-.pdf",
+      "sha256": "0a3d9b12e4635e615d8ac9cb9f5c54b0fb955c6469a7a096d0c0c3ba09ef1f8a",
+      "bytes": 381544,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

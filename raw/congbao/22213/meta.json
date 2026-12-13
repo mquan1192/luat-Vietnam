@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2016-tt-bgddt-22213.htm",
+  "fetched_at": "2026-12-13T15:19:08.789819951Z",
+  "page_sha256": "105a63a763e43158ca79850a6a2355a43d42326b4e7bb9f21bd7d41fc8d65898",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "28/2016/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Chương trình giáo dục mầm non ban hành kèm theo Thông tư số 17/2009/TT-BGDĐT ngày 25 tháng 7 năm 2009 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-22211.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2017-02-11",
+  "files": [
+    {
+      "name": "28_2016_TT-BGDĐT(16747).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6CGUu7ta72Hz9xdz7LUjlmnY9YaIpmm9zwY7ed8vvPXvWkQzu-S0JZI1JNUiYos8&file_name=28_2016_TT-BGD%c4%90T(16747).pdf",
+      "path": "raw/congbao/22213/28_2016_TT-BGDĐT-16747-.pdf",
+      "sha256": "79a4d0d993e52de6aa962408839d4936014f4689ee961e9d5bad9d90bd3902b0",
+      "bytes": 445247,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

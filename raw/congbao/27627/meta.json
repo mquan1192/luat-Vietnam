@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27627",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-154-2018-nd-cp-27627.htm",
+  "fetched_at": "2026-12-13T13:38:38.571299457Z",
+  "page_sha256": "034780e91bb8993ee4bc2581c52dbba0ff84a8d5cb09c78c7ea75c6b7632209b",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/11/2018",
+    "Ngày hiệu lực": "09/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "154/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số quy định về điều kiện đầu tư, kinh doanh trong lĩnh vực quản lý nhà nước của Bộ Khoa học và Công nghệ và một số quy định về kiểm tra chuyên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-27626.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2018-11-24",
+  "files": [
+    {
+      "name": "2018_1053 + 1054_154-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ9A4GNHqsyHoIy37zvXfepqiaxRynXfrcCicWKwv_OgcnVVQdats-eg191a6cuWwlT6C3nn1URo9VRoxIlSmTw~~&file_name=2018_1053+%2b+1054_154-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1053 + 1054_154-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ9A4GNHqsyHoIy37zvXfekumlWinlay_PEvt72VtKM0xas_1McZbjbPgH8TKFmiWipqlZPDYdZN5vmYERo3WqA~~&file_name=2018_1053+%2b+1054_154-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27627/2018_1053---1054_154-2018-NĐ-CP.doc",
+      "sha256": "ad18f7aaf74c9471d0b94e86d5f1a57643c72f6c3dce5f84bbeda481089e3df5",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

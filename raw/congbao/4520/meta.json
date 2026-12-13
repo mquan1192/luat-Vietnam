@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2013-tt-btc-4520.htm",
+  "fetched_at": "2026-12-13T15:34:28.965709279Z",
+  "page_sha256": "c4e6140d36ca82e56981b2c96a772068f33b1164d1aaeca4441cbcd52f098a2a",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "42/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý lệ phí trong lĩnh vực hoạt động trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-42_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3xHzmRToH1ZFEf3keXI98Yl_wCE_COSf3sYAmnFn4_m-o-_7I1Q7QFn1DHw1ZwOv&file_name=2013_223+%2b+224-42_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4520/2013_223---224-42_2013_TT-BTC.pdf",
+      "sha256": "2c895a7fb203eabba762ec2d69dc25f9191561bdf36faadd50193e72f4984073",
+      "bytes": 233853,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

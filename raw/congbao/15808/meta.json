@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15808",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-50-2012-ttlt-btc-btnmt-15808.htm",
+  "fetched_at": "2026-12-13T15:31:22.005040437Z",
+  "page_sha256": "6a3d147de459629fae0824479aea19ef354df26bbb7f06268585c4d24c0a4a45",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/03/2012",
+    "Ngày hiệu lực": "20/05/2012",
+    "Người ký": "BÙI CÁCH TUYẾN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "50/2012/TTLT-BTC-BTNMT",
+    "Trích yếu": "hướng dẫn cơ chế tài chính và mức kinh phí lập báo cáo đánh giá môi trường chiến lược."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-15806.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2012-05-04",
+  "files": [
+    {
+      "name": "2012_359 + 360-50_2012_TTLT-BTC-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8D3rIXt5W6LeRMhWLjFc9ZKnBnwtyjLY59_jr7dnE611CZPfI0qXwCngkwAmPNmsi-CEf4XwRsFz_ixb6TdvmA~~&file_name=2012_359+%2b+360-50_2012_TTLT-BTC-BTNMT.pdf",
+      "path": "raw/congbao/15808/2012_359---360-50_2012_TTLT-BTC-BTNMT.pdf",
+      "sha256": "585682b970f2bb5ab7ee76e52a9a483fb80b1d40fccfb4323093f06ee987fd59",
+      "bytes": 295682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

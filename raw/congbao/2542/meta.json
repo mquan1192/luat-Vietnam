@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2542",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2013-nd-cp-2542.htm",
+  "fetched_at": "2026-12-13T15:14:17.117157364Z",
+  "page_sha256": "0402bb79680549598b72684ea261fde3279fa6c2238341a99083baa24751cfe6",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "72/2013/NĐ-CP",
+    "Trích yếu": "quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-6964.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2013-07-31",
+  "files": [
+    {
+      "name": "2013_443+ 444-72_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaRtmOTBMf7v0Vg1HKqgKBqZGKROAvHoobErBw-Dq1NzgRgEr70r3GK1iekdxc_Hg&file_name=2013_443%2b+444-72_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2542/2013_443--444-72_2013_NĐ-CP.pdf",
+      "sha256": "fbc93c449bb4468254725be3dc7ce3ae8f0c481984a3d982cf1ce664e3e7c9c5",
+      "bytes": 535489,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

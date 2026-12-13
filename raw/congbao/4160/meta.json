@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4160",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-129-2013-nd-cp-4160.htm",
+  "fetched_at": "2026-12-13T14:24:33.009085056Z",
+  "page_sha256": "69f360027119b01821d3d8a649b7966a53ba612af304ea4bc52c21a040cc48e9",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "129/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính về thuế và cưỡng chế thi hành quyết định hành chính thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-8808.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2013-10-29",
+  "files": [
+    {
+      "name": "2013_709 + 710-129_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq7dbP1ADrjoN411WQAssK0ILGkljYYG0Prj2PBKTIzXh7cDJpEja0RImXPb7VA0F&file_name=2013_709+%2b+710-129_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4160/2013_709---710-129_2013_NĐ-CP.pdf",
+      "sha256": "abe2310d3c1dd993667820aa4ebbbefb9e41e1a37d7f51e916ed02d8d22a4d1a",
+      "bytes": 555071,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

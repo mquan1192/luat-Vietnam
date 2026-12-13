@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20135",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-20135.htm",
+  "fetched_at": "2026-12-13T14:35:28.773171098Z",
+  "page_sha256": "9904ef01b6d5cc7f4b3ac43ac8902afae44fd6fc1d783a96ba1788ffac642e18",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/07/2016",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-20126.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "59_NQ-CP(14623).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4IsZQqgk3yNToweQA6bJra-ihchSERdM3e4UpZtDeTStYxz8PlO0Oxxvm9GHOZfT&file_name=59_NQ-CP(14623).pdf",
+      "path": "raw/congbao/20135/59_NQ-CP-14623-.pdf",
+      "sha256": "216e8b34605c27e9fe731ea702f7bd237161f72c4228e060307acc18ab17fa1d",
+      "bytes": 378843,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

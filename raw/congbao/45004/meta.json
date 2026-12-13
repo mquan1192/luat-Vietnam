@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45004",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2025-nd-cp-45004.htm",
+  "fetched_at": "2026-12-13T12:39:54.237003488Z",
+  "page_sha256": "f745cb887ac14f4a973834b11de71777d8ce167cc08636d157efcbd21224bc9d",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/06/2025",
+    "Ngày hiệu lực": "25/07/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "116/2025/NĐ-CP",
+    "Trích yếu": "quy định về chính sách hỗ trợ khắc phục dịch bệnh động vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-45002.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2025-06-17",
+  "files": [
+    {
+      "name": "2025_755 + 756_116-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8RzkBkB3PfGxs0ICvddR5HO8twHeAMQYb4Sjl-0ClJZ-xk1pl_crWOATRkO-lPFI2xkVKbYLZlOZoztn5F3rw~~&file_name=2025_755+%2b+756_116-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_755 + 756_116-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8RzkBkB3PfGxs0ICvddR4uGi2ebtJenIguQbDPvw9i6JqaNH-7NsGoxzIIIl0YAz1vuPjN2DwyYyGr52FbwBA~~&file_name=2025_755+%2b+756_116-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45004/2025_755---756_116-2025-NĐ-CP.doc",
+      "sha256": "d9a5b764780602ce917c852050c4d224a69bd78be25a31505064a65200dd5ec7",
+      "bytes": 311296,
+      "content_type": "application/msword"
+    }
+  ]
+}

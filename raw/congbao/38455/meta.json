@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38455",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2022-nd-cp-38455.htm",
+  "fetched_at": "2026-12-13T13:06:39.556303991Z",
+  "page_sha256": "5568e10d7706ff8a57c4d5255e3c3efa6df42342dff4eeb24b98f4d87f975a29",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "109/2022/NĐ-CP",
+    "Trích yếu": "quy định về hoạt động khoa học và công nghệ trong cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-38454.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2023-01-14",
+  "files": [
+    {
+      "name": "2023_17 + 18_109-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8UY-dXlTw9LWUNfSIpHrBu-yQtz9URtH-9rj9LZiNAoXm12abW3yPu7vzdkyNJ5eYDV1LthrVevyInKfmz1wnQ~~&file_name=2023_17+%2b+18_109-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_17 + 18_109-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8UY-dXlTw9LWUNfSIpHrBv7OceAK_EHnHS5mH20bOVysARYz8csBdexuQPqYQO_OnIibQEuATiWpXepte6buuA~~&file_name=2023_17+%2b+18_109-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38455/2023_17---18_109-2022-NĐ-CP.doc",
+      "sha256": "256e78b16a900c32c4147083a4c474902288252f17467b7c5d8959ae526482ed",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44520",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2025-nd-cp-44520.htm",
+  "fetched_at": "2026-12-13T12:43:39.983331401Z",
+  "page_sha256": "9ab4244ae41ca7fc54f22110b8b31dabb496e77443f96beedc1c7f07dd6be0f6",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/02/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "35/2025/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-44519.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2025-03-20",
+  "files": [
+    {
+      "name": "2025_581 + 582_35-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRui6p75ofLmUmvSsCg6QlGQkCRkEJz5XAoTVPhjnQtKJNCE6fCjcC3jZ0iqe4mgqTK37SReb8lnFMSfCtp1ZH7w~~&file_name=2025_581+%2b+582_35-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_581 + 582_35-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREpEQjnRR1ny9lK_BZ05uni1SYI_u2xvR6Q3mKHi2tG0afTb7i2_-zeD66bwQ8xwr7eVunbmr0YrCvFbc9LN0QA~~&file_name=2025_581+%2b+582_35-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44520/2025_581---582_35-2025-NĐ-CP.doc",
+      "sha256": "f423b432532a5e1e99356f8ddcb21791b74ea72c977854cbd2bf6ee7869d40b6",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

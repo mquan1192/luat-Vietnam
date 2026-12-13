@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37871",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2022-nd-cp-37871.htm",
+  "fetched_at": "2026-12-13T13:08:45.795028800Z",
+  "page_sha256": "9f82f07300774a061cfa9e1171d061e683e916a3a0286047c4db234543f9820b",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2022",
+    "Ngày hiệu lực": "12/09/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "62/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Lao động -Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-37869.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2022-09-22",
+  "files": [
+    {
+      "name": "2022_731 + 732_62-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7XPyY938s5irC0MtIKe3P4pwQriJkb9zJSujDYvWAGx5mD5DvVGfSh6N4_yTTjFvYO61N8BiWhwWFHpL9kzEw~~&file_name=2022_731+%2b+732_62-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_731 + 732_62-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7XPyY938s5irC0MtIKe3K6RtnHbrFHrzJbTH8_xd-ctWZeJoCw8XlP7RzdjZbAqWc-Jm9fTjSQAI047PBtlBg~~&file_name=2022_731+%2b+732_62-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37871/2022_731---732_62-2022-NĐ-CP.doc",
+      "sha256": "00e5bae261a557fbe4a612a224599a6351f90b5bf1cfcddf54aea83cb78f296c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

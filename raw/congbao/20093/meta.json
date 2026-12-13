@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20093",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2016-tt-btc-20093.htm",
+  "fetched_at": "2026-12-13T15:25:15.270053559Z",
+  "page_sha256": "9585f0a9862afb0e20d0f10cdd66e947d7f2ae2e1b9cd84bd5366c3bdbb8a321",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2016",
+    "Ngày hiệu lực": "20/07/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "79/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện thẩm định tài chính các chương trình, dự án vay lại từ nguồn vốn vay nước ngoài của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "79_2016_TT-BTC(14591).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFGtmXWaV262izy_dwZPs4uJpyrkGXMdhCZAKzF-_bf_V2Ohw7mD1tFqEPjmcmbvq&file_name=79_2016_TT-BTC(14591).pdf",
+      "path": "raw/congbao/20093/79_2016_TT-BTC-14591-.pdf",
+      "sha256": "c8950d6afbea2fc786804dae412d8863d430fc505ae9f0fcda115b43823bcc2e",
+      "bytes": 418874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

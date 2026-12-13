@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20525",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-btc-20525.htm",
+  "fetched_at": "2026-12-13T14:27:59.838116375Z",
+  "page_sha256": "64cb92340f7591a6802fb89b8acf2314b8018a52ad8032b30fbe1bae9044868b",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "11/VBHN-BTC",
+    "Trích yếu": "hợp nhất Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý giá, phí, lệ phí, hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-20521.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2016-08-06",
+  "files": [
+    {
+      "name": "11_VBHN-BTC(15072).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaieu4a_VIZlze06ikJM9q_Fkwb5wX2nMbyzpMxZVLKjcIdRmZjBpqqlBEDNvHj0F&file_name=11_VBHN-BTC(15072).pdf",
+      "path": "raw/congbao/20525/11_VBHN-BTC-15072-.pdf",
+      "sha256": "9c7652346fa29056856f695b0aeb56007fa502307fc488004e55cbf5ba4525ba",
+      "bytes": 901081,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

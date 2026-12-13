@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21191",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-144-2016-tt-btc-21191.htm",
+  "fetched_at": "2026-12-13T15:12:03.795495192Z",
+  "page_sha256": "8efe85f109c35143349dbabe5b4001ef00c0cda2d0415fd46a68aa3b439aeff7",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "144/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Hải dương học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-21182.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2016-11-05",
+  "files": [
+    {
+      "name": "144_2016_TT-BTC(15721).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Amg8rtQi8GiIH3oIeW2qi6fWKe0I0m8jGjwKhqI_22gMhwi3O6kaU_fbRNdxg6E&file_name=144_2016_TT-BTC(15721).pdf",
+      "path": "raw/congbao/21191/144_2016_TT-BTC-15721-.pdf",
+      "sha256": "25bf388937cf5a35650d2170956bcd3612a1dac1d8ce8d3ce38777570081441d",
+      "bytes": 296275,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

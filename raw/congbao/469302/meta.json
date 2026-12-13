@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469302",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2026-nd-cp-469302.htm",
+  "fetched_at": "2026-12-13T12:19:36.209318867Z",
+  "page_sha256": "40fdf9220d926cd9a316b86c41ba6f2623096922a4a35efe0051b452c2a4f46b",
+  "attrs": {
+    "Công báo": "233",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2026",
+    "Ngày hiệu lực": "03/04/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "122/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết về việc xử lý vướng mắc của dự án BOT giao thông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-47152.htm",
+  "cong_bao_title": "Công báo số 233 ngày 2026-04-20",
+  "files": [
+    {
+      "name": "2026_233_122/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwAQpK8KkAAqNygpEwxzCFsLpsui7KqeaojpQGf4iGTLnqCPPfDk60YtsjpDn-apOXQ~~&file_name=2026_233_122%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469302/2026_233_122-2026-NĐ-CP.docx",
+      "sha256": "132a210a46a19449ff038c2f947d2d354866962f29175c3e800653b002a67dff",
+      "bytes": 64951,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_233_122/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwKEPQKmu6Rr0BSAIBVbjQJBc8gAWWV3iPgpVbJh9bedOXo8TxnkZCDuMFb-uqJWxlw~~&file_name=2026_233_122%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

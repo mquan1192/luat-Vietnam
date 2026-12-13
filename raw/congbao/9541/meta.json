@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9541",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-200-2013-nd-cp-9541.htm",
+  "fetched_at": "2026-12-13T14:58:29.712897344Z",
+  "page_sha256": "d38e7f836d7a8cad53b372419b1e47a4e60d1b7715dc9386d290045dcd7b1516",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/11/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "200/2013/NĐ-CP",
+    "Trích yếu": "q uy định chi tiết Điều 11 Luật công đoàn về quyền, trách nhiệm của công đoàn trong việc tham gia quản lý nhà nước, quản lý kinh tế - xã hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-10603.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2013-12-14",
+  "files": [
+    {
+      "name": "2013_901 + 902-200_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4iW7MVDL_IVxleZRlDoI64MwI32ILw-s0MGV7nGBRrnwXuIOg5CLxnWTiWzoSWcl&file_name=2013_901+%2b+902-200_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9541/2013_901---902-200_2013_NĐ-CP.pdf",
+      "sha256": "dc5c784eca7b4af23fefd53f151e5496ab2bd702cf73f04d798ef357517004a8",
+      "bytes": 363970,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

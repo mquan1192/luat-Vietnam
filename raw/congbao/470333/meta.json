@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470333",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-328-2026-nd-cp-470333.htm",
+  "fetched_at": "2026-12-13T12:10:03.980759833Z",
+  "page_sha256": "1931ea13b2e73dad4dd94f3fcbc57514529a089cb56df5662bb9dffc40afd312",
+  "attrs": {
+    "Công báo": "497",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/08/2026",
+    "Ngày hiệu lực": "05/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "328/2026/NĐ-CP",
+    "Trích yếu": "Quy định phòng, chống tin giả, tin sai sự thật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-47436.htm",
+  "cong_bao_title": "Công báo số 497 ngày 2026-09-03",
+  "files": [
+    {
+      "name": "2026_497_328/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw-YztulYbS1N3szri8sx47vqjLmpAQBow346NMJUvoCt3w5d4ZfHKwjnw5YcRqs4IZw-hm0A0u1-YZa1uUwvxog~~&file_name=2026_497_328%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470333/2026_497_328-2026-NĐ-CP.docx",
+      "sha256": "271bf48d6765520ade55812ed41ebfb39d0e2ae550c9630a3150047671e77715",
+      "bytes": 69321,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_497_328/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw-YztulYbS1N3szri8sx47o9uuHFOZ8PWZyAKoP9InvkXgh5PiQrAnkul5uwH3UhS4YaODNIP95Cg0OnnNBtW0w~~&file_name=2026_497_328%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

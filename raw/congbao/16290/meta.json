@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16290",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2012-tt-bct-16290.htm",
+  "fetched_at": "2026-12-13T15:38:47.783813389Z",
+  "page_sha256": "0700d8c929c645b737d5e2899b061de2c8a1aabc4eee9934fe2d9e7ca4bc65c7",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "18/2012/TT-BCT",
+    "Trích yếu": "quy định Giám sát thị trường phát điện cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-16276.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2012-07-14",
+  "files": [
+    {
+      "name": "2012_429 + 430-18_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7CdjIH6t9sTzkEQQVikokAc59ndjDw37qHIwdXyn9PL7BsKrQbU2F33CzyBG9LgEQnTNhGhK1Xw7yjvJ-6UryA~~&file_name=2012_429+%2b+430-18_2012_TT-BCT.pdf",
+      "path": "raw/congbao/16290/2012_429---430-18_2012_TT-BCT.pdf",
+      "sha256": "9744c145d02131dc824a58a32980ad2d6c558d047d18265a9d768294d2b2bfac",
+      "bytes": 397922,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

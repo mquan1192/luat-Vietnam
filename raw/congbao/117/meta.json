@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "117",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2012-nd-cp-117.htm",
+  "fetched_at": "2026-12-13T14:34:55.861864772Z",
+  "page_sha256": "9622f3ed480dd35f2cbed6bf984857b257d91c3140bd966a29a2181dc29280ac",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/2012/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật người khuyết tật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-15689.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2012-04-23",
+  "files": [
+    {
+      "name": "2012_343 + 344-28_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQ1VTJR-JhR25lIN7Xsffvpok9SOLKkGXgiR2TWV4J4bdPGOxS77YzX9GNryB5uQ&file_name=2012_343+%2b+344-28_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/117/2012_343---344-28_2012_NĐ-CP.pdf",
+      "sha256": "efbd7f6d59d2c9eea37f11344cbbc8b079c7d909d3137d1fe4ef34a2b51be854",
+      "bytes": 339643,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

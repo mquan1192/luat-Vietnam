@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-btttt-18022.htm",
+  "fetched_at": "2026-12-13T14:59:35.707486071Z",
+  "page_sha256": "93e9391c2b47ab0eccefbd95c0342a5d6968d426d77e1f43d7a2e68c8a5e4cc9",
+  "attrs": {
+    "Công báo": "1139+1140",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "31/2015/TT-BTTTT",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 187/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ đối với hoạt động xuất, nhập khẩu sản phẩm công nghệ thông tin đã qua sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11391140-18016.htm",
+  "cong_bao_title": "Công báo số 1139+1140 ngày 2015-11-23",
+  "files": [
+    {
+      "name": "31_2015_TT-BTTTT(12646).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHLxFS2LIUIeWh0B4jTpQUfoaWHbg1MBwZGPJC0w6wy2R17sqNlaspBZeG8t-JWEs&file_name=31_2015_TT-BTTTT(12646).pdf",
+      "path": "raw/congbao/18022/31_2015_TT-BTTTT-12646-.pdf",
+      "sha256": "ad33dece0ab64d0569f99c4e898ad05e5f44a3029fc5ea6996eed80c57d35c58",
+      "bytes": 449091,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

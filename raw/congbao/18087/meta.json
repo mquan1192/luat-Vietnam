@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-173-2015-tt-btc-18087.htm",
+  "fetched_at": "2026-12-13T14:55:32.590960189Z",
+  "page_sha256": "911df749091df62052cc3f11487bbf048f9778e6dfa55df895a9da3762be5b52",
+  "attrs": {
+    "Công báo": "1153+1154",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "173/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Thành Hải quốc lộ 1, tỉnh Ninh Thuận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11531154-18084.htm",
+  "cong_bao_title": "Công báo số 1153+1154 ngày 2015-11-28",
+  "files": [
+    {
+      "name": "173_2015_TT-BTC(12701).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfDZf7Lsd2q2EMv8YmOrzWkHqAqWUz0KrjMxDeKgiwnT9eTefQGbwkj95RFpKYFQm&file_name=173_2015_TT-BTC(12701).pdf",
+      "path": "raw/congbao/18087/173_2015_TT-BTC-12701-.pdf",
+      "sha256": "32356803741000fa9216b3e1e13d1e57a4df3f546452f4c232c08a86d4879075",
+      "bytes": 303691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

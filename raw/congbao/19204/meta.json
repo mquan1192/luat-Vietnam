@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2016-tt-btc-19204.htm",
+  "fetched_at": "2026-12-13T14:55:13.989547372Z",
+  "page_sha256": "231990478447773b299ea7d7b482edf5f26512ba2642cebe0ae38aa6d0f89ab2",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2016",
+    "Ngày hiệu lực": "09/04/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "30/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km1999+300 quốc lộ 1, tỉnh Tiền Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-19197.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2016-03-15",
+  "files": [
+    {
+      "name": "30_2016_TT-BTC(13743).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMua6MwYXQIf0JHAZDfNkAj08jejdw6r2kVq614lw36MryWUej8GYjoZCcheSYJ92&file_name=30_2016_TT-BTC(13743).pdf",
+      "path": "raw/congbao/19204/30_2016_TT-BTC-13743-.pdf",
+      "sha256": "426eec30e464c81e395d84eed109865e537b886df0f4cf30fe3c463ac502c5f7",
+      "bytes": 296104,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

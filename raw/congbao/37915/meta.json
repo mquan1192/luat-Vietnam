@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37915",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2022-nd-cp-37915.htm",
+  "fetched_at": "2026-12-13T12:43:21.830728699Z",
+  "page_sha256": "6d18dba3b241f45c1f770ccb7d348f0111d80769a18a49747e2641184521637c",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "66/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-37914.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2022-10-01",
+  "files": [
+    {
+      "name": "2022_737 + 738_66-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbaFbm8Sqj5jUzxH_Mo4T2NPsB0ClVL4dCmDgiC69Sl_LpPh2LAa6ddqByfnWbulk49Hd9786MJ6CHY3u_PAww~~&file_name=2022_737+%2b+738_66-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_737 + 738_66-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbaFbm8Sqj5jUzxH_Mo4Tz4xxnuPpX60GmPbpIFSD8iA5Ix9SiL8bVu3b7pqoRdZEMP9P2Qa0uQmtcsS-5mXTw~~&file_name=2022_737+%2b+738_66-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37915/2022_737---738_66-2022-NĐ-CP.doc",
+      "sha256": "799c4b3e47107e3d4ddd50fb3235f3e5fec595dbfd55cea1c2028bcc555de9f4",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

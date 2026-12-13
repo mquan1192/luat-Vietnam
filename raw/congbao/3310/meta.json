@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3310",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2010-nd-cp-3310.htm",
+  "fetched_at": "2026-12-13T15:32:21.373681380Z",
+  "page_sha256": "77d5e57ab0854a6bf89ffc000dd5459cc77286d31ab8b2e79fbcfb8f159c993b",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "20/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "122/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 103/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-6998.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2011-01-18",
+  "files": [
+    {
+      "name": "2011_59 + 60-122_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA7EA-JmBWUM4bw8cwr42rUPSWIB0B5rPamxPHicVs59NMjMQEIRjcxjFSVJO_Np3&file_name=2011_59+%2b+60-122_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3310/2011_59---60-122_2010_NĐ-CP.pdf",
+      "sha256": "0c4c28b0e3221ea99bef44ec134f254011ef61052b110b6f34694c6ce375f75b",
+      "bytes": 286884,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

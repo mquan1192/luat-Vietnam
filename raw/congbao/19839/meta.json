@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19839",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2016-nd-cp-19839.htm",
+  "fetched_at": "2026-12-13T14:22:43.771996466Z",
+  "page_sha256": "cce18f3b45b999c10d52e0c5433d269764a13cb4ec61c5814634223807cd95f1",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "52/2016/NĐ-CP",
+    "Trích yếu": "quy định tiền lương, thù lao, tiền thưởng đối với người quản lý công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-19832.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2016-06-22",
+  "files": [
+    {
+      "name": "52_2016_NĐ-CP(14306).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoeWc50ZmWRth_oYHEpuF57SLCVwFVTUFXNTMzBr4A50OYlgfoK3TLXlynhoqG3_x&file_name=52_2016_N%c4%90-CP(14306).pdf",
+      "path": "raw/congbao/19839/52_2016_NĐ-CP-14306-.pdf",
+      "sha256": "2a17d2e0d0829e5e5d954afff25a61c5c62764b6f37c4a55cb8ce2811b46d094",
+      "bytes": 394346,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

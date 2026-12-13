@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38456",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-131-2022-nd-cp-38456.htm",
+  "fetched_at": "2026-12-13T13:01:41.445512615Z",
+  "page_sha256": "64499faf17f3e7bef3b8e0d5f6a0a5b601ccedf678e4fb0817cadc54facf277f",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "131/2022/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Điện ảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-38454.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2023-01-14",
+  "files": [
+    {
+      "name": "2023_17 + 18_131-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3VVULSF9TNeeWYXazEOz0xktJqJ1YBO1N7oIq2nu1dnytXZT4uIexZSm4qum77vibxbGpVTQxU72X67l8QEkGA~~&file_name=2023_17+%2b+18_131-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_17 + 18_131-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3VVULSF9TNeeWYXazEOz06wfIPZeH_I-qnJE1l3RvgG7tMhc_DhE1X1-EBh--0BRSWVz24R6-SK2-R2t9e6rBw~~&file_name=2023_17+%2b+18_131-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38456/2023_17---18_131-2022-NĐ-CP.doc",
+      "sha256": "4f8e96002563800066d8acc64eac8d3b971646b1230e62c5218c1c755504946b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "649",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2013-nd-cp-649.htm",
+  "fetched_at": "2026-12-13T15:06:37.211438026Z",
+  "page_sha256": "17942da913e57d2b4e92c5e1f6d8356689b17f58e91eea211153d1000e968824",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/09/2013",
+    "Ngày hiệu lực": "20/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "100/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-7898.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2013-09-14",
+  "files": [
+    {
+      "name": "2013_567 + 568-100_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROi1sjDuzLlbq7JzAM9q8g827b0mk5euknkKDXVVuH4QHD90szfTLDWUEQBITnxvL&file_name=2013_567+%2b+568-100_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/649/2013_567---568-100_2013_NĐ-CP.pdf",
+      "sha256": "1e1a40edffbc4db4e725ec9fb60944b73b53b9e37f7e6a0ff2dcbe397483ca41",
+      "bytes": 351297,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

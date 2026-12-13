@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11620",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2014-tt-btc-11620.htm",
+  "fetched_at": "2026-12-13T14:51:45.087046710Z",
+  "page_sha256": "8e3158e029f4072f642a71e1f27f84523d55e3eeb3c72b0b679e69dc8f6ac9d5",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "76/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 45/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ quy định về thu tiền sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-11614.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2014-07-15",
+  "files": [
+    {
+      "name": "2014_675 + 676-76_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqNXhTcJgDMl9f2fxeybP50zw-Lk0GexKuIWW9S9LG7rSuDK5MDT7we9IWUs3d1iv&file_name=2014_675+%2b+676-76_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11620/2014_675---676-76_2014_TT-BTC.pdf",
+      "sha256": "a400548ce4c755e82a3a96fd0e716006565851ad71f18b254232f7238e239413",
+      "bytes": 546336,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

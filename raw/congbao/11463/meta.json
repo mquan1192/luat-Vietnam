@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11463",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2014-tt-btc-11463.htm",
+  "fetched_at": "2026-12-13T14:22:33.526366496Z",
+  "page_sha256": "e8f0d0dbba37f26b4528712f4e878b1ca8b8a59d7aa2c0fca0eb74ae1b921f1f",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2014",
+    "Ngày hiệu lực": "07/08/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "80/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 111/2012/TT-BTC ngày 04/7/2012 của Bộ Tài chính ban hành Danh mục hàng hóa và thuế suất thuế nhập khẩu để áp dụng hạn ngạch thuế quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-11462.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2014-07-11",
+  "files": [
+    {
+      "name": "2014_659 + 660-80_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR049TAy7VOwwbVMI6GjL6cvUv97taQmXPg542sDO6QhDH8PUDfni3CZTDXV2_B3Oe&file_name=2014_659+%2b+660-80_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11463/2014_659---660-80_2014_TT-BTC.pdf",
+      "sha256": "ba950824066211a2e80c1b035a8c8e1ea4cdd1472d93ea6e6aed7c4fa8054ebb",
+      "bytes": 313559,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

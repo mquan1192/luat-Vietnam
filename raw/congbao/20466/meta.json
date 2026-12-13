@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20466",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-nhnn-20466.htm",
+  "fetched_at": "2026-12-13T14:32:25.228863758Z",
+  "page_sha256": "6d224b1fa8f7773c662faf754976af26f7bd0ca53d7679c72b99f32d76f4df47",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "13/08/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "10/2016/TT-NHNN",
+    "Trích yếu": "hướng dẫn một số nội dung quy định tại Nghị định số 135/2015/NĐ-CP ngày 31 tháng 12 năm 2015 của Chính phủ quy định về đầu tư gián tiếp ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-20465.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "10_2016_TT-NHNN(15022).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrqndvg8H4Lx7UkhaCRJjUotA1Xh4YNvWcWCzEVEVo0ZTWnAGPE-EO9z-JEsvkQ0U&file_name=10_2016_TT-NHNN(15022).pdf",
+      "path": "raw/congbao/20466/10_2016_TT-NHNN-15022-.pdf",
+      "sha256": "8a167f1ea838ed7bdc5512a84deb035714774c5deb9f2ce578fc526d094268c5",
+      "bytes": 981848,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

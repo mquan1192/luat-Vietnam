@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20497",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2016-nd-cp-20497.htm",
+  "fetched_at": "2026-12-13T13:56:16.818826487Z",
+  "page_sha256": "975007a1b5d57174dae2c706e16b875766c44af73eadf5056cc464cce5f22b5a",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/07/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/2016/NĐ-CP",
+    "Trích yếu": "quy định chính sách hỗ trợ học sinh và trường phổ thông ở xã, thôn đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-20494.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2016-08-05",
+  "files": [
+    {
+      "name": "116_2016_NĐ-CP(15040).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTXh4rOxtPJHRrsWHqg33KE011EfVJP8CJpl-xdxLHUuZ3J3Wp42ad4wx3-bY47Wy&file_name=116_2016_N%c4%90-CP(15040).pdf",
+      "path": "raw/congbao/20497/116_2016_NĐ-CP-15040-.pdf",
+      "sha256": "e67452fe6fb0f8637be8ab45fdc2bbdffc5790e941299e2adcff96eb8c10926f",
+      "bytes": 350701,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

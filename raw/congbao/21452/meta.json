@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21452",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-247-2016-tt-btc-21452.htm",
+  "fetched_at": "2026-12-13T15:09:49.324870429Z",
+  "page_sha256": "08c257707b660ebce0d1bf9af1294462dd3f3bcdd8bf7a86142578aaa81ce72f",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "247/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý sử dụng phí nhượng quyền khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "247_2016_TT-BTC(15973).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI-gOFuEQI6SEvyq5P_7p4qrUIApqceN4mSfB6Rf1Up6e2LPP1HJsKiGRlU2i-24e&file_name=247_2016_TT-BTC(15973).pdf",
+      "path": "raw/congbao/21452/247_2016_TT-BTC-15973-.pdf",
+      "sha256": "de274729e4e8a7e9ef35bba796908e0e7ce42c0178bb1aa67550054066c7b3c6",
+      "bytes": 278950,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

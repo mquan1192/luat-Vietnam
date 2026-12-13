@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32316",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-128-2020-nd-cp-32316.htm",
+  "fetched_at": "2026-12-13T13:23:19.574169902Z",
+  "page_sha256": "b5fa5188309182eed0fd0b53efdd824f617ddaf665fb923f75ece7c09b5ce533",
+  "attrs": {
+    "Công báo": "1027 + 1028",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/10/2020",
+    "Ngày hiệu lực": "10/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "128/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1027-1028-32315.htm",
+  "cong_bao_title": "Công báo số 1027 + 1028 ngày 2020-11-04",
+  "files": [
+    {
+      "name": "2020_1027 + 1028_128-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBh28l-dnOANd-BgrxDFeVpF9-6xjz9di_Y41GL4TBdSXvXHm-PUvvBh5msBc8NGnQdz7hIE6Sb0fCn9J2VU7gQ~~&file_name=2020_1027+%2b+1028_128-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1027 + 1028_128-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBh28l-dnOANd-BgrxDFeVna9pImvMrmHXims4EHB8xKli2wP_eIeFnVARD_iB_Ai-IGPHshZhgEB3GhSOTwtuQ~~&file_name=2020_1027+%2b+1028_128-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32316/2020_1027---1028_128-2020-NĐ-CP.doc",
+      "sha256": "717fde29273ee16c2d3fa19c9d01156cf2b5d28ac4050854e0260c770701bba2",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

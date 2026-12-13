@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "137",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2010-nd-cp-137.htm",
+  "fetched_at": "2026-12-13T14:51:35.605788059Z",
+  "page_sha256": "29123ef0618b6354f6b5be8b3468de22ba6658408ef0d37eab23d8ee00efee3c",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "121/2010/NĐ-CP",
+    "Trích yếu": "về sửa đổi, bổ sung một số điều của Nghị định số 142/2005/NĐ-CP ngày 14 tháng 11 năm 2005 của Chính phủ về thu tiền thuê đất, thuê mặt nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-6977.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2011-01-15",
+  "files": [
+    {
+      "name": "2011_55 + 56-121_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlK_zJYTWvoqS4FXkaW25qJuJTAnKUQXx5PcWDe_KryJl-qQXnwDUNTdeqmxH4nV8&file_name=2011_55+%2b+56-121_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/137/2011_55---56-121_2010_NĐ-CP.pdf",
+      "sha256": "420a60b76c2399799dcae65442a91d425eea922f4ff132f3db5cef2e3e58b6d0",
+      "bytes": 309729,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

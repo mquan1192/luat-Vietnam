@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6468",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-bgddt-6468.htm",
+  "fetched_at": "2026-12-13T14:04:21.163223241Z",
+  "page_sha256": "338018593a2b823d1f918d134592e83d77b4a76f4c8caa90791ca6e709bd8914",
+  "attrs": {
+    "Công báo": "265 + 266",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2015",
+    "Ngày hiệu lực": "02/03/2015",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "01/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ trường cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/265-266-6466.htm",
+  "cong_bao_title": "Công báo số 265 + 266 ngày 2015-02-21",
+  "files": [
+    {
+      "name": "2015_265 + 266-01_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaZVW6j5X7bpkJ0lRgYLcES5NTzjdx5sTnsNAoqurT846kAfRXnsPuE7tD_Ye4IX66t9JVQFt33wrciWW_vVW9g~~&file_name=2015_265+%2b+266-01_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6468/2015_265---266-01_2015_TT-BGDĐT.pdf",
+      "sha256": "6d800e52f6e53892254c3d00fac6137933c42d16e6f3fe369a868449280a5ebc",
+      "bytes": 630089,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

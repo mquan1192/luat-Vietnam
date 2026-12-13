@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19969",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bct-19969.htm",
+  "fetched_at": "2026-12-13T15:20:19.611846923Z",
+  "page_sha256": "fbf029ff7e95d78eb840dca0ee796784c57e0be370019127877fa5778836646b",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "03/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư quy định chi tiết một số điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-19968.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2016-07-07",
+  "files": [
+    {
+      "name": "03_VBHN-BCT(14447).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtZJCC3O3HhOou4SKNoTlB9I7X6tcwrzlHXpoUneRHl3FuahNZVs84wUC6axVaGz&file_name=03_VBHN-BCT(14447).pdf",
+      "path": "raw/congbao/19969/03_VBHN-BCT-14447-.pdf",
+      "sha256": "f34324c866fd62699a340514767eaadfc855d321f28d4f4199d24168413109ad",
+      "bytes": 398422,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

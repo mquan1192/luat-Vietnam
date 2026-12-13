@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18011",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2015-tt-bct-18011.htm",
+  "fetched_at": "2026-12-13T14:41:26.943026626Z",
+  "page_sha256": "19102d4c7720b496887d75bffd8966dfef98428f544184a6ddc511e070f1dc78",
+  "attrs": {
+    "Công báo": "1137+1138",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "35/2015/TT-BCT",
+    "Trích yếu": "quy định về bảo vệ môi trường ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11371138-18008.htm",
+  "cong_bao_title": "Công báo số 1137+1138 ngày 2015-11-22",
+  "files": [
+    {
+      "name": "35_2015_TT-BCT(12638).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_4s02AOTLT2e-L91NGNbu8P9BxPg002T6A7HDkIRqPNtwEST643VUSmdH-TWho1b&file_name=35_2015_TT-BCT(12638).pdf",
+      "path": "raw/congbao/18011/35_2015_TT-BCT-12638-.pdf",
+      "sha256": "4dfd5242aab2fe0daabeb36eaf89c5f2ab5aa805725fd72524db850f4948eb2f",
+      "bytes": 497675,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13563",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-57-2015-nd-cp-13563.htm",
+  "fetched_at": "2026-12-13T14:39:53.117805145Z",
+  "page_sha256": "2b75c21a3d9127ead086c318859de998f74d6958f4984682db11fd74c691b89c",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 152/2013/NĐ-CP ngày 04 tháng 11 năm 2013 của Chính phủ quy định về quản lý phương tiện cơ giới do người nước ngoài đưa vào Việt Nam du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-13562.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2015-06-27",
+  "files": [
+    {
+      "name": "2015_627 + 628-57_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8rq3O9I-fGsWmyxc6bjCYzsZBQE3x6Ao4oVfz5q2MKb05RETLsSYDnjLHvLu4ui&file_name=2015_627+%2b+628-57_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13563/2015_627---628-57_2015_NĐ-CP.pdf",
+      "sha256": "b2d20e138c79314d2d71c856146b55058b1e6b33b8fc596e1bc3d541a2dac719",
+      "bytes": 276538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

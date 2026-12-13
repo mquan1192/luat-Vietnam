@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "650",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2013-nd-cp-650.htm",
+  "fetched_at": "2026-12-13T13:35:56.778222678Z",
+  "page_sha256": "7f56c1141488dd3a395132a1ccdf7ffc921f67c874a19621f4729883b9c83f0d",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/2013/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-1403.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_57 + 58-10_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTE_BQyNIbl1K-v6naa4y4f5ve-IJa-0-MZD2Q2cm3OSOPmvIOPRBj5FF5OEIofKm&file_name=2013_57+%2b+58-10_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/650/2013_57---58-10_2013_NĐ-CP.pdf",
+      "sha256": "258cc86d96607e378d1de2d28fae19129f3a95b5db49b9cad9f65bc7f4078114",
+      "bytes": 395690,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3603",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-78-2012-nd-cp-3603.htm",
+  "fetched_at": "2026-12-13T15:21:07.739389377Z",
+  "page_sha256": "0fe7981c9f03f65798e2ec92d4a5a6ef39c479390be26ba6d5dbb3a9bf8c6529",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Nghị định số 30/2007/NĐ-CP ngày 01 tháng 3 năm 2007 của Chính phủ về kinh doanh xổ số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-16926.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2012-10-18",
+  "files": [
+    {
+      "name": "2012_629 + 630-78_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTI8CfaOnOQ3gugk4vkeakPT5lgiXUG9DUa0AZgQS6XZBMYMiOhUPy8dQ7kM5yU2R&file_name=2012_629+%2b+630-78_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3603/2012_629---630-78_2012_NĐ-CP.pdf",
+      "sha256": "eb82c87e47cd6f3139a647b499413f9030939bf94294af28976e78da300f9470",
+      "bytes": 223172,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

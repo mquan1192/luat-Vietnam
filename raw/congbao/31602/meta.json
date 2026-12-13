@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31602",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2020-nd-cp-31602.htm",
+  "fetched_at": "2026-12-13T13:26:08.594483662Z",
+  "page_sha256": "b66542675a0324b0125283a3a600e753ab58eaa852c5840972b5c152b89c0be2",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "76/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết đối tượng, trình tự, thủ tục, thẩm quyền cấp, thu hồi, hủy giá trị sử dụng giấy thông hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-31596.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_671 + 672_76-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrOvKpMS8n-ZK_U2AQ3qjADtDTl2mdL9oT-CDVNM0WjILgnliuxz5JJiM7H4Bno_D-wxY3ebfV4etmVL0fW2F1w~~&file_name=2020_671+%2b+672_76-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_671 + 672_76-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrOvKpMS8n-ZK_U2AQ3qjAN8VtrBULtnRRKFuC010tU1Gc_NrxAG-Xg12WfPKSAHecQN2hCwXl97JqRTEx7uHZQ~~&file_name=2020_671+%2b+672_76-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31602/2020_671---672_76-2020-NĐ-CP.doc",
+      "sha256": "dfd44117f7cecc25def08239e00976f11f6f072942d12e98f52e9f589357bc16",
+      "bytes": 609792,
+      "content_type": "application/msword"
+    }
+  ]
+}

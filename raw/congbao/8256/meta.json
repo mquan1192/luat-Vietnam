@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8256",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-bgddt-8256.htm",
+  "fetched_at": "2026-12-13T14:04:27.702742129Z",
+  "page_sha256": "9dfdda509e33787c86b677834cbaf225dc6851ceed4299ca6b0727b8fe08ee2d",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2011",
+    "Ngày hiệu lực": "03/04/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "08/2011/TT-BGDĐT",
+    "Trích yếu": "quy định điều kiện, hồ sơ, quy trình mở ngành đào tạo, đình chỉ tuyển sinh, thu hồi quyết định mở ngành đào tạo trình độ đại học, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-8246.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2011-03-08",
+  "files": [
+    {
+      "name": "2011_117 + 118-08_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR95tASTVqAqJCQ74m6YmgsOvb7gVhWfIfahA5g-iWYglfXhTlTkEClSxRtuDTYXk3ZVGrcCDTvKOJMNAdfqzf7g~~&file_name=2011_117+%2b+118-08_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8256/2011_117---118-08_2011_TT-BGDĐT.pdf",
+      "sha256": "8a94b34445930da7ef0f0e3c57e6215b072ee533e86f1635f5aba113d35a2cc8",
+      "bytes": 432240,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

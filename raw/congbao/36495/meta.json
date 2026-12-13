@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36495",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-144-2021-nd-cp-36495.htm",
+  "fetched_at": "2026-12-13T13:13:08.042449023Z",
+  "page_sha256": "d523a321cf23524e7bc676bde95e9bec6bf5ce1500522f71d94488ae03f9e6bd",
+  "attrs": {
+    "Công báo": "93 + 94 , 95 + 96",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "144/2021/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-36492.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2022-01-18",
+  "files": [
+    {
+      "name": "2022_93 + 94_144-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHe-6vcu_S27MjWe0tiqfM01AN5RoVF3K3PbqRBUuSZvS-ltAAE76ZatZLP8XIQ6hNpe5wa13r5BBcCh_OkEWQQ~~&file_name=2022_93+%2b+94_144-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36495/2022_93---94_144-2021-NĐ-CP.doc",
+      "sha256": "e0234a2bbc991f25728ccd3ec5ccc8f9c486edc60283589eedeb3956943828b5",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_93 + 94_144-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHe-6vcu_S27MjWe0tiqfMwhII6Cp3Nqdou-3R9orH8xJgNwqTW_HSqCwFY7MO9VBspyivexTUmEM_A2di9ysMQ~~&file_name=2022_93+%2b+94_144-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_95 + 96_144-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHe-6vcu_S27MjWe0tiqfMy7u7GBPRQ2cierf3XvRnipcAaFOcQrG-LWyBN1QgQ8KiewLQwo7PQWZdoediESJzw~~&file_name=2022_95+%2b+96_144-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_95 + 96_144-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHe-6vcu_S27MjWe0tiqfMzJsEilNJBr_2tXux0vw450XhNKb4ybmob9kXAhIFo3D0UD_6VGnG8X4fh1PUgcY5A~~&file_name=2022_95+%2b+96_144-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36495/2022_95---96_144-2021-NĐ-CP.doc",
+      "sha256": "fe2e25098ba145546bc0f2fe21b69580515898fd98328084c64435c12f908329",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

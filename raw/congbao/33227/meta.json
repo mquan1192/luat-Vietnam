@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33227",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-11-2021-nd-cp-33227.htm",
+  "fetched_at": "2026-12-13T13:20:32.251985875Z",
+  "page_sha256": "c76cd6ef7ecad953b96dadd2585820f0757090e82d691445da43fe043ea3cf6e",
+  "attrs": {
+    "Công báo": "321 + 322",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/02/2021",
+    "Ngày hiệu lực": "30/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2021/NĐ-CP",
+    "Trích yếu": "quy định việc giao các khu vực biển nhất định cho tổ chức, cá nhân khai thác, sử dụng tài nguyên biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/321-322-33225.htm",
+  "cong_bao_title": "Công báo số 321 + 322 ngày 2021-02-26",
+  "files": [
+    {
+      "name": "2021_321 + 322_11-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpSrYT7xlppp38nTchQskUmSt8WM5eqWjI65xwOhjE_mJoqPS9h-2YIy5u1PsvX0zC4I87oNbXD7JoX9WfT2hVA~~&file_name=2021_321+%2b+322_11-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_321 + 322_11-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpSrYT7xlppp38nTchQskUnnV8d0XgydtneKJySl4gy5cuqgI5B_LLBYC092qHE8WImM7klzwMofAXfAiqW278g~~&file_name=2021_321+%2b+322_11-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33227/2021_321---322_11-2021-NĐ-CP.doc",
+      "sha256": "d698179649ead5e7713470b9305c586c37c91c2099654129605c99a22cb20291",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "22673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-342-2016-tt-btc-22673.htm",
+  "fetched_at": "2026-12-13T14:02:10.694237259Z",
+  "page_sha256": "7d5920a8e61df997ea877eedf7e8530212c524bcf5ae58faaa1618be4d16dd0d",
+  "attrs": {
+    "Công báo": "279 + 280 , 281 + 282 , 283 + 284",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "13/02/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "342/2016/TT-BTC",
+    "Trích yếu": "quy định chi tiết và hướn dẫn thi hành một số điều của Nghị định số 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-22672.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2017-04-19",
+  "files": [
+    {
+      "name": "342_2016_TT-BTC(17265).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBehMw-32yWokPNml4hcGrK0BsD89pviOyMnDU-hDvb0jDbxlubdukZtlGdlHFoO8&file_name=342_2016_TT-BTC(17265).pdf",
+      "path": "raw/congbao/22673/342_2016_TT-BTC-17265-.pdf",
+      "sha256": "2bf6dbb31d6a4f1960ed687d6819eb44f8c4627815b64babf949678333033986",
+      "bytes": 931427,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "342_2016_TT-BTC(17267).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBehMw-32yWokPNml4hcGrC06pM3095i7kCQCoOaTOITbSyXsHJ8loYuN9jdmy3B4&file_name=342_2016_TT-BTC(17267).pdf",
+      "path": "raw/congbao/22673/342_2016_TT-BTC-17267-.pdf",
+      "sha256": "c04e0d7f65ffe64ec168a676534596c1aff3fca3b2e1f75766cee56ae8a7cb4b",
+      "bytes": 1951026,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "342_2016_TT-BTC(17269).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBehMw-32yWokPNml4hcGrMIZGP1Nbsz26QV4fZiveGrlHW061tB1NL5VUFFO1DGh&file_name=342_2016_TT-BTC(17269).pdf",
+      "path": "raw/congbao/22673/342_2016_TT-BTC-17269-.pdf",
+      "sha256": "02f12a8e6a9214adecba0b2adef728cfc23ca372f544b9e7937252c73de24ef6",
+      "bytes": 1463405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

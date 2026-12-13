@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469549",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-160-2026-nd-cp-469549.htm",
+  "fetched_at": "2026-12-13T12:18:13.621952591Z",
+  "page_sha256": "076418dc81d845dd87a9e8e1f6ee5b7907d971a27ff4b1d033b1c9f29a8ebc62",
+  "attrs": {
+    "Công báo": "293",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "160/2026/NĐ-CP",
+    "Trích yếu": "Quy định cơ sở dữ liệu về thi hành án hình sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-47212.htm",
+  "cong_bao_title": "Công báo số 293 ngày 2026-05-31",
+  "files": [
+    {
+      "name": "2026_293_160/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWs6Tv2P7ETiu9rnzvZ7KhPR8QvUE3cgNpWcDjhusjfWY7xuVhv2IMVAxHZl1OUIuxiw~~&file_name=2026_293_160%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469549/2026_293_160-2026-NĐ-CP.docx",
+      "sha256": "35067567836ffe5b81a5c9ad5d2786afcb6c122fc38c5f653b4b3c2023a85484",
+      "bytes": 140617,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_293_160/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWsx7ROT2nfq30JoHY8M2j3K2fZVmVEzCMvy4ZqBrSIKAWocnxXJti--z0vpj_1M3oSA~~&file_name=2026_293_160%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10068",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2011-nd-cp-10068.htm",
+  "fetched_at": "2026-12-13T14:26:27.301051848Z",
+  "page_sha256": "53a786ea708571487b52e8d2b11c65e0b4bd1a09d2f67de5aa269e40f23d1e8c",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 11 Nghị định số 173/2007/NĐ-CP ngày 28 tháng 11 năm 2007 của Chính phủ về tổ chức và hoạt động của hoa tiêu hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-11299.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2011-07-03",
+  "files": [
+    {
+      "name": "2011_393 + 394-49_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdiEioNTLh_-DINcpcqS_3v-3gFHTeM1J-iK2Gz45yE6mdLeR2h8ejeKw5_BCfIrg&file_name=2011_393+%2b+394-49_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10068/2011_393---394-49_2011_NĐ-CP.pdf",
+      "sha256": "20d2aa58cf24dcd0353afa0eb620ca51532b13d07292a4dce26b881b9211f981",
+      "bytes": 288935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

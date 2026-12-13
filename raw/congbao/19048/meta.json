@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19048",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-10-nq-cp-19048.htm",
+  "fetched_at": "2026-12-13T14:58:20.911406274Z",
+  "page_sha256": "229309c91fd64cd91e85032a457276d925aa5b98d4c18cf9a89408c0884548ee",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/02/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-19043.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2016-02-17",
+  "files": [
+    {
+      "name": "10_NQ-CP(13608).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjXXq-0fNRkncMWY3aomQJZskrbt_ywUOnGnYJZKUQgp057H-DxRxy4JI1y6JnTo5&file_name=10_NQ-CP(13608).pdf",
+      "path": "raw/congbao/19048/10_NQ-CP-13608-.pdf",
+      "sha256": "ca18a76465ec1b658baa930957cda561e35a91db4dedeaa55c1f2a58a5f14244",
+      "bytes": 648483,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

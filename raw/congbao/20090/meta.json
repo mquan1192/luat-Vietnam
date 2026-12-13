@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2016-tt-btc-20090.htm",
+  "fetched_at": "2026-12-13T14:43:08.378521667Z",
+  "page_sha256": "644373582ba0fa6b73953647f13e223e9fb0fb2b760f7546f764db79afd4e557",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "103/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện điều chỉnh mức lương cơ sở theo Nghị định số 47/2016/NĐ-CP ngày 26/5/2016 của Chính phủ, điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc theo Nghị định số 55/2016/NĐ-CP ngày 15/6/2016 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "103_2016_TT-BTC(14592).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjnfsn3DvUW8s7mOAx8Lze5TVkEgHBCVgojbYdkNcS7gtDFYllJ9Pb4cCmnD8HKs2&file_name=103_2016_TT-BTC(14592).pdf",
+      "path": "raw/congbao/20090/103_2016_TT-BTC-14592-.pdf",
+      "sha256": "ea28126f937500771ef0811d37cf428e03b27b8220da880e72f95792b4081459",
+      "bytes": 1811631,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

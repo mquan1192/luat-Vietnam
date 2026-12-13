@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2013-tt-btc-7901.htm",
+  "fetched_at": "2026-12-13T15:34:10.355873531Z",
+  "page_sha256": "6cb32913323b5cb89df60fab84ea113c7a87513e9fbf3ad0a8a2aeea4abe06cb",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "121/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp và dán nhãn kiểm soát băng, đĩa hình có chương trình; phí thẩm định chương trình trên băng, đĩa, phần mềm và trên vật liệu khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-7898.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2013-09-14",
+  "files": [
+    {
+      "name": "2013_567 + 568-121_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnLQaldLOHG7LBxLxLyAkrU9azN5NftQj40oIR8ZcRwGryr2oCWztcO44DOXMSweR&file_name=2013_567+%2b+568-121_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7901/2013_567---568-121_2013_TT-BTC.pdf",
+      "sha256": "7d91fa07881f154809602d68a56374cdfc51a485245117ee41c67d94c9a98574",
+      "bytes": 358014,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

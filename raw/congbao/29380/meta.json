@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29380",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2019-nd-cp-29380.htm",
+  "fetched_at": "2026-12-13T13:32:46.876843260Z",
+  "page_sha256": "720a905f031bbc860642d84b71b2b92c29d644e151ebce5aa51c1d2edbe4192a",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/07/2019",
+    "Ngày hiệu lực": "15/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/2019/NĐ-CP",
+    "Trích yếu": "quy định về phương pháp tính, mức thu tiền cấp quyền khai thác khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-29379.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2019-08-12",
+  "files": [
+    {
+      "name": "2019_619 + 620_67-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS5d1Myt97sGh51iDYXtHo3naL9eZgQ6IaW9t2Ug72yOrH-FGg2soUy94jXTJKGW2R5pI0mTNamtu0xMgMKxJmg~~&file_name=2019_619+%2b+620_67-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_619 + 620_67-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS5d1Myt97sGh51iDYXtHo2sN5xF9-WUcyu0h3bxmdBIJz2BbVMfJMKTcCi-1NCFJCl1UBcF5U54Bj7E50coYsQ~~&file_name=2019_619+%2b+620_67-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29380/2019_619---620_67-2019-NĐ-CP.doc",
+      "sha256": "f7345703974e865720bdf5ab96119e8aecd75a69a07352d167317675af89e784",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

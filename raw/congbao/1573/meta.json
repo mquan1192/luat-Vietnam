@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1573",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2011-nd-cp-1573.htm",
+  "fetched_at": "2026-12-13T14:28:59.986230204Z",
+  "page_sha256": "e1ae6f3d5a89d5a136dd59b58ee8773d4d8c73f1518459671ea0ddc171efb4ca",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "98/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định về nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-13065.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2011-11-06",
+  "files": [
+    {
+      "name": "2011_573 + 574-98_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReRAtsyjv262k9KHdLks1Vf0BYXaBZvv0OztGXzcCq6Edo6_yuAQEoF2z4SjBo86_&file_name=2011_573+%2b+574-98_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1573/2011_573---574-98_2011_NĐ-CP.pdf",
+      "sha256": "1bd27df43bd1d32d063f1ae391347b59bd70e6d02a834750ce6b5dcec5a52635",
+      "bytes": 348040,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

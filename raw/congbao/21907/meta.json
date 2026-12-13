@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2016-tt-btc-21907.htm",
+  "fetched_at": "2026-12-13T15:10:39.955401218Z",
+  "page_sha256": "a6e4b275f98f1dc6a28f0021ed7597cd7353f07af8503b320aa3f570fb0dd87e",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "182/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan di tích lịch sử Dinh Độc Lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-21906.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2017-01-16",
+  "files": [
+    {
+      "name": "182_2016_TT-BTC(16427).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9lJWWKUOIBke5mdebVDeI9024wiA3zcYrZoMTO37DuWgTFwxWabnOT_RbnoAheRJ&file_name=182_2016_TT-BTC(16427).pdf",
+      "path": "raw/congbao/21907/182_2016_TT-BTC-16427-.pdf",
+      "sha256": "f977562f56749443847375c71c176c89749e69f1ac492ff26b1664aa03ad3ac6",
+      "bytes": 638149,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

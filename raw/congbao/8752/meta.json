@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8752",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2015-nd-cp-8752.htm",
+  "fetched_at": "2026-12-13T14:42:07.973618663Z",
+  "page_sha256": "7cc145186ae93131a3bf129dd357c6a3011aa676fef55c8b79c5a6d1c27ed2cd",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-8750.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2015-04-01",
+  "files": [
+    {
+      "name": "2015_397 + 398-29_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Gre0XldSRu-EgWJUUyEjQj7SvxWJBZzjtBJ3hjcX_laPWrO4HUYTozgeVKBbvQZ&file_name=2015_397+%2b+398-29_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8752/2015_397---398-29_2015_NĐ-CP.pdf",
+      "sha256": "13c3b414cc3ea4d449805a2ca58334949d0b733cbc9d760668097345c61f2d8e",
+      "bytes": 420350,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

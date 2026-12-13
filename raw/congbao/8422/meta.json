@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8422",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2012-nd-cp-8422.htm",
+  "fetched_at": "2026-12-13T13:52:30.951024396Z",
+  "page_sha256": "ba617b94c2a77958847976decd052bfff76615070f9c034f94cda99d1cf29c1c",
+  "attrs": {
+    "Công báo": "149 + 150",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định về đăng ký giao dịch bảo đảm, trợ giúp pháp lý, luật sư, tư vấn pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-14345.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2012-02-03",
+  "files": [
+    {
+      "name": "2012_149 + 150-05_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8EDM1JIQVooHQPsAh8ChhRzJGn8RonFVyyeFft06EnNRzb-5neJCfn4A0F41uGqN&file_name=2012_149+%2b+150-05_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8422/2012_149---150-05_2012_NĐ-CP.pdf",
+      "sha256": "99629287543125336cf1e7e4a8fe1371462a60e9e47d9a29c7e19f27fe304a1b",
+      "bytes": 267529,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

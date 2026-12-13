@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43729",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2024-nd-cp-43729.htm",
+  "fetched_at": "2026-12-13T12:46:05.101326446Z",
+  "page_sha256": "8920150c9a76191c0ed2fd673d650cdf5e7443c4e9aea012e5347971e2d70657",
+  "attrs": {
+    "Công báo": "71 + 72 , 73 + 74",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/12/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "165/2024/NĐ-CP",
+    "Trích yếu": "quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-43728.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2025-01-15",
+  "files": [
+    {
+      "name": "2025_71 + 72_165-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosE0JnhI5X3wQZbMCNmEHqWKAIccOVHFFoCSaVMb8kATOZIyRXgAYQSYE0r8VuchonBnYx_DicVb3uiKb3h4KQ~~&file_name=2025_71+%2b+72_165-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_71 + 72_165-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosE0JnhI5X3wQZbMCNmEHsdDD9RlqG6E53pD4h-UUeWHHEacdjPhkFMLNEnQkHJ6__SJpxfBJNXq85-rlpsmnw~~&file_name=2025_71+%2b+72_165-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43729/2025_71---72_165-2024-NĐ-CP.doc",
+      "sha256": "17f062d2a79fadb4fa24765a1107d223ba1bed5997b18cceefb4786c65ea98c4",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_73 + 74_165-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosE0JnhI5X3wQZbMCNmEHo68pinafuEzlMlr_ZG0X2q2MKGaMGSLa5F7a7ef_heEAxe9vbaIKAHYejHgUXTvlw~~&file_name=2025_73+%2b+74_165-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_73 + 74_165-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosE0JnhI5X3wQZbMCNmEHlq0Wvz8QztRo4KqFo5mBDx-lq6Wq5M-zgWuNwbk2Z_qby84kEBOyUemjcUIq82TSw~~&file_name=2025_73+%2b+74_165-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43729/2025_73---74_165-2024-NĐ-CP.doc",
+      "sha256": "b9f96bd862808e0ea32f074f337c95f4ba000665df1d080dd87cd658ce14e89f",
+      "bytes": 3145728,
+      "content_type": "application/msword"
+    }
+  ]
+}

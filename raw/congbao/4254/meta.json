@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4254",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2014-nd-cp-4254.htm",
+  "fetched_at": "2026-12-13T14:50:36.341782445Z",
+  "page_sha256": "e59c24ee2eeb01fb781ff901bdd41c2a05824cc415e01e4c11b023ba6f52bc03",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/06/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2014/NĐ-CP",
+    "Trích yếu": "quy định về hoạt động in."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-11367.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2014-07-04",
+  "files": [
+    {
+      "name": "2014_641 + 642-60_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRglpaxOI3UxkMQW6QfCFID1hWmrQojEfrTL6NudNZuFU22P-lXxRC50U7iWOfed2x&file_name=2014_641+%2b+642-60_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4254/2014_641---642-60_2014_NĐ-CP.pdf",
+      "sha256": "19efc31a3671dbfe8e6ed2c3c27087eec4fa70baa8127c48e4a3d17709074298",
+      "bytes": 443792,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

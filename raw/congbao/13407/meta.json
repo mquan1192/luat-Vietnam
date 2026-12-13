@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13407",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2011-tt-bct-13407.htm",
+  "fetched_at": "2026-12-13T15:27:46.525202054Z",
+  "page_sha256": "32af02c720885c1ff99fa73f4ef6199f386c834df71d6636c32b3b1a30975193",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "39/2011/TT-BCT",
+    "Trích yếu": "quy định về đào tạo, cấp chứng chỉ quản lý năng lượng và kiểm toán viên năng lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-13398.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2011-12-01",
+  "files": [
+    {
+      "name": "2011_609 + 610-39_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD3xlGuPl_a_7dqNfToaeKrDCqGz5pec-a3yRGJfayW5L5Q1Z6NropBqSeSrRKnIIz9mp5097f5rFW6F533zSeg~~&file_name=2011_609+%2b+610-39_2011_TT-BCT.pdf",
+      "path": "raw/congbao/13407/2011_609---610-39_2011_TT-BCT.pdf",
+      "sha256": "76f240395613c0e910c9cc242fe46e52aa4bf9fe673c6afae7a398a8207c40bd",
+      "bytes": 286752,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

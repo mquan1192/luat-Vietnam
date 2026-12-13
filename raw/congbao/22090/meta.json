@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22090",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-48-qd-ttg-22090.htm",
+  "fetched_at": "2026-12-13T14:35:37.383556605Z",
+  "page_sha256": "53830c564c933edf48f310372fe55afed3f950ed2e9ce91c2465e75a24d7f61d",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/01/2017",
+    "Ngày hiệu lực": "13/01/2017",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "48/QĐ-TTg",
+    "Trích yếu": "về mức lãi suất cho vay ưu đãi của các tổ chức tín dụng do Nhà nước chỉ định theo quy định tại Nghị định số 100/2015/NĐ-CP ngày 20 tháng 10 năm 2015 của Chính phủ về phát triển và quản lý nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "48_QĐ-TTg(16638).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDTS397opmgaUfXK_fFKLcnaZvzhBdSM-tMv2ypOzk0ZP9bXAQAAsxjAXAo2tULjQ&file_name=48_Q%c4%90-TTg(16638).pdf",
+      "path": "raw/congbao/22090/48_QĐ-TTg-16638-.pdf",
+      "sha256": "edc55ecc3feebda3e7c48106dd6c8f6e1468906a199a21a5641110fe30601c92",
+      "bytes": 301044,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

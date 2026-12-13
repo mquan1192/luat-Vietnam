@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6868",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-bct-6868.htm",
+  "fetched_at": "2026-12-13T14:59:26.883815254Z",
+  "page_sha256": "f17e57b43d62ba3112d2cfc4ca59d8704700097acfe4b7d29f083346598c6b96",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2015",
+    "Ngày hiệu lực": "12/02/2015",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2015/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2015 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Cộng hòa Dân chủ Nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-6860.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2015-03-05",
+  "files": [
+    {
+      "name": "2015_295 + 296-02_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVll2eFf0Et8JvtYMnrmRUyhgPOOd9Vy_qNWL2KgxyRl_BwXAdg2edrsfO0Vy-aXw&file_name=2015_295+%2b+296-02_2015_TT-BCT.pdf",
+      "path": "raw/congbao/6868/2015_295---296-02_2015_TT-BCT.pdf",
+      "sha256": "3d4cfba348a319d5e7e348a078abf7548ed30f30a5504d69fffe69ecad9435f9",
+      "bytes": 307400,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

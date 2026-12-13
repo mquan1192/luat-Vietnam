@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42379",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2024-nd-cp-42379.htm",
+  "fetched_at": "2026-12-13T12:51:28.701204867Z",
+  "page_sha256": "92e725ffd94dc321639d43dcb92a899a03c869387511e9612297450b3089b747",
+  "attrs": {
+    "Công báo": "889 + 890 , 891 + 892",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/07/2024",
+    "Ngày hiệu lực": "18/07/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "91/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 156/2018/NĐ-CP ngày 16 tháng 11 năm 2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/889-890-42378.htm",
+  "cong_bao_title": "Công báo số 889 + 890 ngày 2024-08-03",
+  "files": [
+    {
+      "name": "2024_889 + 890_91-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudjfwxhF74_yiOcU8wdGMKZZWMq9lCadCBoYqS56QWOZ-oIbjScxkn8b7EI37lQ5qRUIznef1Uxe_nxC6XT4lA~~&file_name=2024_889+%2b+890_91-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_889 + 890_91-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudjfwxhF74_yiOcU8wdGMAWX1Cbg-f3B83-qA6xEtBKXLUC3MLIAPAru5HCk_HOWubW6RRc8UxLcxtSCIIY3KQ~~&file_name=2024_889+%2b+890_91-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42379/2024_889---890_91-2024-NĐ-CP.doc",
+      "sha256": "dc3e381df28d6552357b11b7cd6b597346c06ace8bc41e2e726b9b1bbd690645",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_891 + 892_91-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudjfwxhF74_yiOcU8wdGMFAEf01iQLwZDZiy-uctcQmprq97WioQZpDV9dCw36e7NwLOKXEwT2WOdEdPoqIP_Q~~&file_name=2024_891+%2b+892_91-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_891 + 892_91-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudjfwxhF74_yiOcU8wdGMHSwiy19njkV-By9U8BaT76G7aKVnAzcXenSFN-rV2QnnAa2SoTjr6u2hS5-qftmKw~~&file_name=2024_891+%2b+892_91-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42379/2024_891---892_91-2024-NĐ-CP.doc",
+      "sha256": "7d9eaa5dab1c76bdf08a9e0d631cd12c3248dfc2656a55dcadf2920d4be81ac8",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    }
+  ]
+}

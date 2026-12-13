@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25874",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-167-2017-nd-cp-25874.htm",
+  "fetched_at": "2026-12-13T13:46:35.305314707Z",
+  "page_sha256": "3969342b651116c39da23cfb4ef6dc678e26157fdc9e0c982577f569f2f02ed6",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "167/2017/NĐ-CP",
+    "Trích yếu": "quy định việc sắp xếp lại, xử lý tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-25873.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2018-02-18",
+  "files": [
+    {
+      "name": "2018_383 + 384_167-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr5R8stV0dpxmcn5lfBJT1U4VP2sPfpQqbXclc5wFh9bdVlApNP4qHu5iQu0P5dfsuqQWr-RXDuZZljgVZhI_1Q~~&file_name=2018_383+%2b+384_167-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_383 + 384_167-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr5R8stV0dpxmcn5lfBJT1agEAOOBMIdivJMXmLLQ3evqeNAsKc5XrHwFDRtRzYLzptUbGUDmWxTyIBe1t0zEHA~~&file_name=2018_383+%2b+384_167-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25874/2018_383---384_167-2017-NĐ-CP.doc",
+      "sha256": "a557b09fa872e33e4e500d008534c025a0ad9f7e1c7f3f13ff9edd6819d3eea4",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

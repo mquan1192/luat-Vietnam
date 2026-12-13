@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469236",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2026-nd-cp-469236.htm",
+  "fetched_at": "2026-12-13T12:20:42.960501111Z",
+  "page_sha256": "b83ccdae7a11f0656a2afc41fb6dafac1309c8942d08ac8cadd36485269c0c11",
+  "attrs": {
+    "Công báo": "207",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/03/2026",
+    "Ngày hiệu lực": "15/05/2026",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "88/2026/NĐ-CP",
+    "Trích yếu": "Quy định quản lý dữ liệu giáo dục và đào tạo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-47125.htm",
+  "cong_bao_title": "Công báo số 207 ngày 2026-04-12",
+  "files": [
+    {
+      "name": "2026_207_88/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyU2ma_InPfOE8zBBdt54GnfaTtsDzseFI9vOCJkNZ8YpOFDaS4LLxGf8yLN06d3Ub4BPFgA_QWf73NjE-mo0AA~~&file_name=2026_207_88%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469236/2026_207_88-2026-NĐ-CP.docx",
+      "sha256": "4d972edcac85057e552c89bd43faa609fccc70399d2358f9074fdd3daaf09162",
+      "bytes": 60922,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_207_88/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyU2ma_InPfOE8zBBdt54GjVMcioOAjmv27MaKPg47TmXXxQA3RjABaPA6-vrV7OWL_GimUhqQE6hFqglXloOOA~~&file_name=2026_207_88%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

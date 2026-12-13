@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42825",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2024-nd-cp-42825.htm",
+  "fetched_at": "2026-12-13T12:49:34.990245487Z",
+  "page_sha256": "c9d8a0722b968f445e741896ba0a4540fa2dea96e4b4b216d4f6c66d735e3ebb",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2024",
+    "Ngày hiệu lực": "15/11/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "120/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 102/2020/NĐ-CP ngày 01 tháng 9 năm 2020 của Chính phủ quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-42823.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2024-10-11",
+  "files": [
+    {
+      "name": "2024_1107 + 1108_120-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qg4vEYkTAsPcC2okx082vUvo2RE_1JP9mp2sCwqoQEeubs0vbn4-nzDZOJbC4CzYcCjmZLzQ0D2xvkdpJvSnQ~~&file_name=2024_1107+%2b+1108_120-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1107 + 1108_120-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qg4vEYkTAsPcC2okx082pm9ksEsQo67aGlIO4CnGYGuzueZ4seCtcj2EU5AVv50BANq1XXw5TtalTAcBWoi3Q~~&file_name=2024_1107+%2b+1108_120-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42825/2024_1107---1108_120-2024-NĐ-CP.doc",
+      "sha256": "550d1c77b5e8ffc11c602a3b351d3d2838c17dfe46a5c9b5b6c892f54dc40267",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23847",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2017-tt-bgtvt-23847.htm",
+  "fetched_at": "2026-12-13T14:26:29.504889925Z",
+  "page_sha256": "e0ad5bd3a18dc851397025c1538f2f2312d09aa27d8434666dc63c6477410aff",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "14/2017/TT-BGTVT",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 70/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-23846.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2017-05-31",
+  "files": [
+    {
+      "name": "2017_391 + 392_14-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXabMYYo7S2R8yCZTypnj7KqSlU7EkPvcbO9LqUK0ocrBO8jVNRYINhqbILTAyGom-Mnglv_66JKTJD3oyjWJdg~~&file_name=2017_391+%2b+392_14-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_391 + 392_14-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXabMYYo7S2R8yCZTypnj7OzTyW0KkW2nwLUeriSpL9YTqrmeP8sl43hszCsIZ_tTEW9yrG4OFzK-1sw3idDM1Q~~&file_name=2017_391+%2b+392_14-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/23847/2017_391---392_14-2017-TT-BGTVT.doc",
+      "sha256": "060c466449402d44f988bdaded2321c039d1f108d12e575b397ac7559a09b4c2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

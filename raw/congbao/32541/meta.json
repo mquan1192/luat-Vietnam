@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32541",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-136-2020-nd-cp-32541.htm",
+  "fetched_at": "2026-12-13T13:22:55.822660700Z",
+  "page_sha256": "5d5bf9794791b12e8f9404f5ada3ef00eaee38156e60fea5fc81aa778184a5ee",
+  "attrs": {
+    "Công báo": "1125 + 1126 , 1127 + 1128",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/11/2020",
+    "Ngày hiệu lực": "10/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "136/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1125-1126-32540.htm",
+  "cong_bao_title": "Công báo số 1125 + 1126 ngày 2020-12-07",
+  "files": [
+    {
+      "name": "2020_1125 + 1126_136-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_V-cQRmROzGc8D8ZnabeSEEobyPVDoGdKRvy1mQ1Jeb4UuMiLkO4p3pT7-j8dW1wcR_Q6T2MteyRJQo2BGiqQ~~&file_name=2020_1125+%2b+1126_136-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1125 + 1126_136-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_V-cQRmROzGc8D8ZnabecYa4FZfXq2gQC4ZSbjXAkvyDlAvynbbeMaUQqvRpaIdvt4bOuRjpuc8AWrFGgXcTg~~&file_name=2020_1125+%2b+1126_136-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32541/2020_1125---1126_136-2020-NĐ-CP.doc",
+      "sha256": "08f7dc00c706eda11dddd56f96ae2c019ee2c3e864bf3d2d28dee3318b082700",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1127 + 1128_136-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_V-cQRmROzGc8D8Znabee8Vo-oifWKPFJGya82uaSHTJwAqyEMhFHhrXADEiB92psro8RIdHeEMT8SUOxvHLA~~&file_name=2020_1127+%2b+1128_136-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1127 + 1128_136-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_V-cQRmROzGc8D8ZnabebzvN-7okTRylLHmok-w_A49orvki5ogM2ooIUp454DCIJvZ_JS3QhBOd44ufLywXQ~~&file_name=2020_1127+%2b+1128_136-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32541/2020_1127---1128_136-2020-NĐ-CP.doc",
+      "sha256": "e7585b643f83f0595b45e17fa29559eb8b48fed84e6baa3be6d6901fc32c84f7",
+      "bytes": 7716864,
+      "content_type": "application/msword"
+    }
+  ]
+}

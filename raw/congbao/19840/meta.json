@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19840",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2016-nd-cp-19840.htm",
+  "fetched_at": "2026-12-13T14:27:33.924262430Z",
+  "page_sha256": "b26b6cec0dafbb97bb247412424277d139ac8a854b2eb4c7354d88a4161beedf",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "53/2016/NĐ-CP",
+    "Trích yếu": "quy định về lao động, tiền lương, thù lao, tiền thưởng đối với công ty có cổ phần, vốn góp chi phối của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-19832.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2016-06-22",
+  "files": [
+    {
+      "name": "53_2016_NĐ-CP(14307).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe33htRkq_OPRTSywrl1f4deTiIK6LjZsVeKbk1X_8_OKEVqs8_zw-GKOcch87bEe&file_name=53_2016_N%c4%90-CP(14307).pdf",
+      "path": "raw/congbao/19840/53_2016_NĐ-CP-14307-.pdf",
+      "sha256": "1eb22f86f0d97d96ad9f30b689998e59794643b29c33aa0c7c013fbc00ff00df",
+      "bytes": 324523,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

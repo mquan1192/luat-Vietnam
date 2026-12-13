@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7825",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2013-nd-cp-7825.htm",
+  "fetched_at": "2026-12-13T15:06:41.611308333Z",
+  "page_sha256": "75e2231815271c1c14c52f75e4c5be02bccdb0b3166c4d29285871b43431223a",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "99/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-7824.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2013-09-13",
+  "files": [
+    {
+      "name": "2013_565 + 566-99_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0XZIW96-jVD7PTFWkccuvgi8nJ0UI4zfChG2W4HfM5FkEJ-tFNIbPQverY_aGEJl&file_name=2013_565+%2b+566-99_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7825/2013_565---566-99_2013_NĐ-CP.pdf",
+      "sha256": "11d337661ec2eb456cd898b2108678e2b473571b6cd1b10084d8946b37a9cb9a",
+      "bytes": 539180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

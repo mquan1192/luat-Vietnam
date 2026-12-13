@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12546",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2014-tt-nhnn-12546.htm",
+  "fetched_at": "2026-12-13T14:50:07.405699481Z",
+  "page_sha256": "05d755f023836277e10bf466427ad1668d0f80842567dc35c76f521adcaa1500",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2014",
+    "Ngày hiệu lực": "25/08/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "22/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện chính sách tín dụng theo Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-12539.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2014-08-30",
+  "files": [
+    {
+      "name": "2014_793 + 794-22_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiTPd5ZnXUVMZF2GHpnIqgXY6lX-mQoLv9_zPkPnlB3TrbQkUPJYP32dhPeDNh-GJ3DNTfOguPV8Jdw9yDKaegg~~&file_name=2014_793+%2b+794-22_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/12546/2014_793---794-22_2014_TT-NHNN.pdf",
+      "sha256": "67ad3ffe16dea20096478ee0b517099daddcf5f8f99a141ccad3228b37eae396",
+      "bytes": 723481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18081",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-168-2015-tt-btc-18081.htm",
+  "fetched_at": "2026-12-13T14:55:34.756139260Z",
+  "page_sha256": "ffb1b39c15f15934f880ceddb4e5a6ca1d78f135c6d67b48ca52d9260be69e7c",
+  "attrs": {
+    "Công báo": "1151+1152",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "168/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tam Kỳ, quốc lộ 1, tỉnh Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11511152-18076.htm",
+  "cong_bao_title": "Công báo số 1151+1152 ngày 2015-11-27",
+  "files": [
+    {
+      "name": "168_2015_TT-BTC(12694).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Vz5Mlh1V0aTBBZRAy_CJsYzloxTJjJwCxhNYIljSNsFqVo-bkWFssMPBdZA5rkv&file_name=168_2015_TT-BTC(12694).pdf",
+      "path": "raw/congbao/18081/168_2015_TT-BTC-12694-.pdf",
+      "sha256": "ce72cb136bfda7325749b3e8d81f8130d27ec4339ab1fd6d88759ff38efb472c",
+      "bytes": 634747,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

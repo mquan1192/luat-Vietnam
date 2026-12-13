@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21425",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-21425.htm",
+  "fetched_at": "2026-12-13T14:04:54.675007274Z",
+  "page_sha256": "81b71d06e53fe34f87a78836b0b3b2c6ba9b49cf51775b6166869ce70e6d4e21",
+  "attrs": {
+    "Công báo": "1221+1222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/11/2016",
+    "Ngày hiệu lực": "29/11/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "về việc phân công cho Thủ tướng Chính phủ thay mặt Chính phủ thực hiện một số công việc về điều ước quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12211222-21424.htm",
+  "cong_bao_title": "Công báo số 1221+1222 ngày 2016-12-03",
+  "files": [
+    {
+      "name": "101_NQ-CP(15956).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2JHWPlFCdjnSkTIfua1IF01LWTRuGc6KXwizAeqIGqOsWAUADR_jMwWWxTpvshGY&file_name=101_NQ-CP(15956).pdf",
+      "path": "raw/congbao/21425/101_NQ-CP-15956-.pdf",
+      "sha256": "4208e206189ee64f7f6dd5ad8989dec3072c521dee4d9f911d209dff2d8d26ee",
+      "bytes": 269515,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

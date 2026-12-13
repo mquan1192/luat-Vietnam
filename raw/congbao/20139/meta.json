@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20139",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2016-nd-cp-20139.htm",
+  "fetched_at": "2026-12-13T14:25:55.261105706Z",
+  "page_sha256": "c558fb2dfc925abf33ecec697894c360e81fa929277787434dddbaeebe3c0978",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "80/2016/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 101/2012/NĐ-CP ngày 22 tháng 11 năm 2012 của Chính phủ về thanh toán không dùng tiền mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-20126.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "80_2016_NĐ-CP(14621).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSmzxr0S3xMAPYi3zr11WtDC7PQqgiUEWa3m6zZGo5suFhlWuQeo7dAzwY2_jVff&file_name=80_2016_N%c4%90-CP(14621).pdf",
+      "path": "raw/congbao/20139/80_2016_NĐ-CP-14621-.pdf",
+      "sha256": "54aa8043a667530786c1cbbed596032ca5434983813aed924226fbc4dd99af86",
+      "bytes": 291764,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

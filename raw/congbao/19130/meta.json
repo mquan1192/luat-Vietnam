@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19130",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-btc-19130.htm",
+  "fetched_at": "2026-12-13T14:41:04.488673639Z",
+  "page_sha256": "2134618b67fcce993825441ea17ff4e49c8db6e53be6fed62e677e021838edb2",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/01/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "11/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 42/2015/NĐ-CP ngày 05 tháng 5 năm 2015 của Chính phủ về chứng khoán phái sinh và thị trường chứng khoán phái sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-19127.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2016-02-29",
+  "files": [
+    {
+      "name": "11_2016_TT-BTC(13676).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUaHsVTLgglNLu0CeyfgoHbeLDVG070OltfyCa83hqm3qBsi4owDJf1eISmNhr3cn&file_name=11_2016_TT-BTC(13676).pdf",
+      "path": "raw/congbao/19130/11_2016_TT-BTC-13676-.pdf",
+      "sha256": "7041f3a3c4a7ab005f1f9ac3f6cf29c13a1a37840c39c8b7706468bc468e04fd",
+      "bytes": 21943007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

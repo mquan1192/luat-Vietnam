@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470328",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-329-2026-nd-cp-470328.htm",
+  "fetched_at": "2026-12-13T12:10:10.586191392Z",
+  "page_sha256": "9cacd9929d0be0cf6fbe6699933cae812345d148638acfea874dc60df833d3db",
+  "attrs": {
+    "Công báo": "497",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/08/2026",
+    "Ngày hiệu lực": "19/08/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "329/2026/NĐ-CP",
+    "Trích yếu": "Quy định về lực lượng bảo vệ an ninh mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-47436.htm",
+  "cong_bao_title": "Công báo số 497 ngày 2026-09-03",
+  "files": [
+    {
+      "name": "2026_497_329/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ_IFqF1rjRmmeGnmewQnZ2A10hQeXIJC3uUGZOLcdyKtX6dpLbbBKRZ0N5_sz9IRed3KEStvEO4vvNzq1XhpLA~~&file_name=2026_497_329%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470328/2026_497_329-2026-NĐ-CP.docx",
+      "sha256": "efcdc2617cec1f120943cbf42923e1ac6f038b8cd04803f854b1d297b64b9654",
+      "bytes": 74765,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_497_329/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ_IFqF1rjRmmeGnmewQnZxFqerpp_U0kHTRsiz2Es5MvdJlBn-hIc-rlNgnKuN0EdVF5RMTkhurdJ3UBAb7UdA~~&file_name=2026_497_329%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

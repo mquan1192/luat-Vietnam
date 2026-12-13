@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-287-2016-tt-btc-21715.htm",
+  "fetched_at": "2026-12-13T15:08:13.727976249Z",
+  "page_sha256": "052d8e4b1cd1ca95f2172f9137b5355663ab8991e44f2e3a73c9b479717c725f",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "287/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-21713.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2017-01-05",
+  "files": [
+    {
+      "name": "287_2016_TT-BTC(16209).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ4GBMR3CHnxybeYu4p2B_M531dGr_cVC90i2bTb4BGjBpr71HeMeAhAP64skEBQ4&file_name=287_2016_TT-BTC(16209).pdf",
+      "path": "raw/congbao/21715/287_2016_TT-BTC-16209-.pdf",
+      "sha256": "676d6c8b97e195a4d19dd2a9240de14f0a838666989d02d80750993b6c0e802d",
+      "bytes": 368690,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

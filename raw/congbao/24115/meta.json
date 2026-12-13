@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24115",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2017-nd-cp-24115.htm",
+  "fetched_at": "2026-12-13T13:54:30.581964857Z",
+  "page_sha256": "ba3820e7f66c99893a2bc63c1ff4264c391a06abf8e505ee1ae1c9b3a46e3bbf",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "76/2017/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-24113.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2017-07-15",
+  "files": [
+    {
+      "name": "2017_493 + 494_76-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-uSaFoNqGSG7qF4EPxjKnF-KTzk8HuHEJkCBjFa_mOltSYi196253eCY0ShLRneMfMhBC_gVoqy63lkXnAmJUg~~&file_name=2017_493+%2b+494_76-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_493 + 494_76-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-uSaFoNqGSG7qF4EPxjKnPzw8u3GyG_-b4v_W9ZJxLG2ZbgMuvorkTa4C8MRpE_cTQ5fT1S6rI25mMkEMaHBOQ~~&file_name=2017_493+%2b+494_76-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24115/2017_493---494_76-2017-NĐ-CP.doc",
+      "sha256": "32d931e558065a6e5b6fd2430c8487ce9691431de5c0d3e0f222a2afeeb15ff0",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

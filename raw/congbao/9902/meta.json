@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-bct-9902.htm",
+  "fetched_at": "2026-12-13T15:33:21.258748144Z",
+  "page_sha256": "20c15d5938698b12716a5fc98c8b298cc036ca71d3da1da6c8c39017d0960e23",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "19/2011/TT-BCT",
+    "Trích yếu": "quy định về các mẫu biên bản, quyết định sử dụng trong hoạt động kiểm tra, xử phạt vi phạm hành chính của cơ quan Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-10957.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2011-06-14",
+  "files": [
+    {
+      "name": "2011_365 + 366-19_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0UQWGcdWxsox-RtoldnERErKoi2Lj4jPg5zNYMLdnf3vvGsnAxZ28DcFKibwpk8X&file_name=2011_365+%2b+366-19_2011_TT-BCT.pdf",
+      "path": "raw/congbao/9902/2011_365---366-19_2011_TT-BCT.pdf",
+      "sha256": "7d691c6079df5743baa8761a2e386f414a11f7916fd028ffc961911d02e801b2",
+      "bytes": 25792466,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

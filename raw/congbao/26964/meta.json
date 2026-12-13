@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26964",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2018-nd-cp-26964.htm",
+  "fetched_at": "2026-12-13T13:41:30.369353743Z",
+  "page_sha256": "fe103993d4d76102238e01c44768bea09907fb46e3ca6a2cb97900dba7c098f7",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/07/2018",
+    "Ngày hiệu lực": "27/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "99/2018/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-26963.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2018-07-28",
+  "files": [
+    {
+      "name": "2018_811 + 812_99-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZHPv5dDqloOqvQKFgEx4jrM0o7svteh79mJ5btQ1vBPwsfr8QyTYTTVEVSKyS1IybtxX848OQNmH-ACygfbHkg~~&file_name=2018_811+%2b+812_99-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_811 + 812_99-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZHPv5dDqloOqvQKFgEx4jk-6wTBIx81zF5WoZmaW-nx4cm8bDUjRDM7S8D0d-QAXDZBb9tIX4K1YqQeDzDgH8g~~&file_name=2018_811+%2b+812_99-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26964/2018_811---812_99-2018-NĐ-CP.doc",
+      "sha256": "b439bb34ea32b6e63f9c7286301be70545979a091d691359913f1a28375c1169",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

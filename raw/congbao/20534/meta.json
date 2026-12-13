@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20534",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2016-tt-btc-20534.htm",
+  "fetched_at": "2026-12-13T15:38:16.663444037Z",
+  "page_sha256": "7b2c93a5ea03d862cb5340dc1d7b3d168f0a616c67fe77b6d5baae701d7bd259",
+  "attrs": {
+    "Công báo": "845 + 846",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "100/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với nguồn vốn vay JICA cho hợp phần phát triển nguồn nhân lực và hợp phần dự án nghiên cứu thuộc Dự án Nâng cấp Trường Đại học Cần Thơ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-20530.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2016-08-07",
+  "files": [
+    {
+      "name": "100_2016_TT-BTC(15062).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkNEPa8h02n2rJqL6vRGEdONv7-snhNTD6-XM0CNDbjvc3Hrm08YGO6bI-DRYGbU2&file_name=100_2016_TT-BTC(15062).pdf",
+      "path": "raw/congbao/20534/100_2016_TT-BTC-15062-.pdf",
+      "sha256": "1c6f996a36999677974fa1c1bf7da85f4474cfcfb1d9005ba61bd04a40f3706e",
+      "bytes": 10348635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9584",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-161-2013-nd-cp-9584.htm",
+  "fetched_at": "2026-12-13T14:01:55.207506340Z",
+  "page_sha256": "b5abf5d52fd19411107e23650375aa67f4a1d8c2293157feb1dfec7d5378eadc",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "161/2013/NĐ-CP",
+    "Trích yếu": "về đăng ký và mua, bán, đóng mới tàu biên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-9580.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2013-11-27",
+  "files": [
+    {
+      "name": "2013_823 + 824-161_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpwO4HCiak9nFEyPPm9JbA2j71ieG9G_fL6Z5TguCgHWQHtFgGIfzc4b2laEp6KoE&file_name=2013_823+%2b+824-161_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9584/2013_823---824-161_2013_NĐ-CP.pdf",
+      "sha256": "2a16d02c30a9e0935f676b627852c605b6b6d222e20f56caf4002028ed0ef68c",
+      "bytes": 665198,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

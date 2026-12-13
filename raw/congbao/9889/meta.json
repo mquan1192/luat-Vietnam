@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9889",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-167-2013-nd-cp-9889.htm",
+  "fetched_at": "2026-12-13T15:01:39.463564957Z",
+  "page_sha256": "62b94b6e3412de752c1b5fabe4bc112d462c56d04919c9b198cb7a41e3ce8693",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "28/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "167/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy và chữa cháy; phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-9886.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_843 + 844-167_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBlW6WbGUvk2-GWnaVbPu9CJ2vxuR_4iyCtSsMZ9u_2eNnmGoZSrCPxakbn1dY_-q&file_name=2013_843+%2b+844-167_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9889/2013_843---844-167_2013_NĐ-CP.pdf",
+      "sha256": "a5aedbc24f52261f1135b16b7da985e8c01c0bd02b20e394d4b730b68ca825d2",
+      "bytes": 660863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

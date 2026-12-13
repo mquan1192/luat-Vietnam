@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21446",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-194-2016-tt-btc-21446.htm",
+  "fetched_at": "2026-12-13T15:11:13.728201189Z",
+  "page_sha256": "05f5bf9b24420def43b675a148ed82c4c8ce65d30d8fd08bf4894503e2395110",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "194/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp phí hải quan và lệ phí ra, vào cảng hàng không, sân bay đối với chuyến bay của nước ngoài đến các Cảng hàng không Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "194_2016_TT-BTC(15969).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsRkbi91kVxhwE-VjzJrxV6TlWw2fhXt-7yinv453iTiatDEAJBupwvUiiVQewz1R&file_name=194_2016_TT-BTC(15969).pdf",
+      "path": "raw/congbao/21446/194_2016_TT-BTC-15969-.pdf",
+      "sha256": "99bc56270930c101061e08d95832016a5cd606525496528dee3e8f12e5b733de",
+      "bytes": 276860,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

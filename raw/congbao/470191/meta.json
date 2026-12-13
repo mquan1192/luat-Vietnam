@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470191",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-299-2026-nd-cp-470191.htm",
+  "fetched_at": "2026-12-13T12:11:22.055825908Z",
+  "page_sha256": "281473ec17bf53502355c429177db50ed00e879d41af675aa3d027a9853e019d",
+  "attrs": {
+    "Công báo": "466",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2026",
+    "Ngày hiệu lực": "28/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "299/2026/NĐ-CP",
+    "Trích yếu": "Quy định tổ chức đơn vị sự nghiệp công lập"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/466-47397.htm",
+  "cong_bao_title": "Công báo số 466 ngày 2026-08-09",
+  "files": [
+    {
+      "name": "2026_466_299/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZ9RmUdcsUjEfFEMvIWr7E3cvFgp7Mozn6uqSkewgGtYN3oW-S7RSSYS0Oof3H2CQdtoWnyWKciMJDOAK8Ilv7Q~~&file_name=2026_466_299%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470191/2026_466_299-2026-NĐ-CP.docx",
+      "sha256": "a8a8771d7d26dad2e4ab39585e2dcac0870037ee2c4ab8caee022e170ceabe2a",
+      "bytes": 75218,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_466_299/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZ9RmUdcsUjEfFEMvIWr7Ezoh4tIPmPeSezUdpJUB8WyupqHLlrJckejWCJ9D7JhKzrDr0fFM0Yx2nqYT_u1MZw~~&file_name=2026_466_299%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

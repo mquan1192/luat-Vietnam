@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11248",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2014-tt-btc-11248.htm",
+  "fetched_at": "2026-12-13T15:00:42.378754594Z",
+  "page_sha256": "93d55cc1491baf8b7a30b2f6c0b5a1be13cbb56fc51be4aaf3fa8fe9bda86ae3",
+  "attrs": {
+    "Công báo": "631 + 632",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2014",
+    "Ngày hiệu lực": "14/06/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "56/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-11245.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2014-06-30",
+  "files": [
+    {
+      "name": "2014_631 + 632-56_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6y0Rb0z612LpCojPE4FZJs3u0Ply1lB0tdcmh6FFWPti38doL-mNl1I-QY3evDbD&file_name=2014_631+%2b+632-56_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11248/2014_631---632-56_2014_TT-BTC.pdf",
+      "sha256": "4f9e0c4c41b61ba1bb9a30a8cccc98254534dcba21bf3a11b9f4806dff736305",
+      "bytes": 721578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

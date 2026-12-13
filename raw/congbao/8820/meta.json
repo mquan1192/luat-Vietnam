@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8820",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-131-2013-nd-cp-8820.htm",
+  "fetched_at": "2026-12-13T13:59:04.366007444Z",
+  "page_sha256": "1e62c0b9e87e2d3ace69ff44468e5b15babac67c9f5f8b5b2b6c8aa8428c2e8d",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "131/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-8817.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2013-10-31",
+  "files": [
+    {
+      "name": "2013_713 + 714-131_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB7NncrxRZbaWHvkI8_d-_q3jURhEjIkKSt471VzNEZszMQmovWJPIvkCvvgLc7gh&file_name=2013_713+%2b+714-131_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8820/2013_713---714-131_2013_NĐ-CP.pdf",
+      "sha256": "741ace4d47057adbd74f46aeeda242fae49c8eee68df4e4a7af8b3cef24c734e",
+      "bytes": 442759,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

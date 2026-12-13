@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469906",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-235-2026-nd-cp-469906.htm",
+  "fetched_at": "2026-12-13T12:14:22.346201167Z",
+  "page_sha256": "38c07b6489f5c72a76adcb8ca4b15e94ef9d3fc71906b75cb99704ef5d3d870b",
+  "attrs": {
+    "Công báo": "389",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "235/2026/NĐ-CP",
+    "Trích yếu": "Về hợp đồng thực hiện công việc trong đơn vị sự nghiệp công lập"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-47309.htm",
+  "cong_bao_title": "Công báo số 389 ngày 2026-07-13",
+  "files": [
+    {
+      "name": "2026_389_235/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YsMI3Pi8vrzh-We4RAgZ-nlzzFdqAWJRz5YICx8Z_VbWfPSwYYTI90nik43h_lKfpA~~&file_name=2026_389_235%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469906/2026_389_235-2026-NĐ-CP.docx",
+      "sha256": "e8d5396979a1dacab5f9284c83946e0cd9cb6065aadca76dc00d5f8c4d77df62",
+      "bytes": 61550,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_389_235/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YsTzNiorpWLqwinQUl8CFtemkBvd7Q8pOASsRf92hScKxtLte3cU_n5AxpgJyO5_pw~~&file_name=2026_389_235%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

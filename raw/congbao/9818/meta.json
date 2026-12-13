@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9818",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2014-tt-btc-9818.htm",
+  "fetched_at": "2026-12-13T15:13:27.394939393Z",
+  "page_sha256": "47aa1bd6ce576e6308236e77edd64ffb41d2c4f6639bb3da68041f4adc874612",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "50/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí giám định tư pháp trong lĩnh vực kỹ thuật hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-9812.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2014-05-18",
+  "files": [
+    {
+      "name": "2014_505 + 506-50_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMd7VuU24wbCILfbqLQg9WjZxBL5Pd2cSTOAwkLE9sO2oQvOB1riKhVg3s20di9bF&file_name=2014_505+%2b+506-50_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9818/2014_505---506-50_2014_TT-BTC.pdf",
+      "sha256": "35b2195dd0ab487b7931c3535b22b3606238eafe56dc63301643c35a5fe313b4",
+      "bytes": 308171,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37238",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2022-nd-cp-37238.htm",
+  "fetched_at": "2026-12-13T13:09:55.371297817Z",
+  "page_sha256": "0b7fd153d5ef577eec11bfda7125b6bfaebbb38ea9552aceae347d37eaa8e1fe",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/05/2022",
+    "Ngày hiệu lực": "15/07/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "35/2022/NĐ-CP",
+    "Trích yếu": "quy định về quản lý khu công nghiệp và khu kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-37237.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2022-06-10",
+  "files": [
+    {
+      "name": "2022_397 + 398_35-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRASgmd0szPHQ9l6L3-cIyAEsR20K4FyR2Dzk0XT-m7iDIn9M2A8upFyddkgK2QUstIPH56kyg8hBIl8ov9bs99w~~&file_name=2022_397+%2b+398_35-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_397 + 398_35-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRASgmd0szPHQ9l6L3-cIyABCcJ7auxGQ_iOK_TvTv4Id7mChki0YM1UAhoNMK4HZ3iNThi7VpL3z0fv3N0j8iFA~~&file_name=2022_397+%2b+398_35-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37238/2022_397---398_35-2022-NĐ-CP.doc",
+      "sha256": "02c199208f03c5a51245303d49474750c3319acd68d2d80382ef3b5b302cd87c",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

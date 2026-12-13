@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45001",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2025-nd-cp-45001.htm",
+  "fetched_at": "2026-12-13T12:40:00.838290940Z",
+  "page_sha256": "e2d59fac85ed3a23260f2e87af1123f3a6215d59f1d12be0a977d26d72a6e069",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/06/2025",
+    "Ngày hiệu lực": "20/07/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "115/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Viễn thông về quản lý kho số viễn thông, tài nguyên Internet; việc bồi thường khi nhà nước thu hồi mã, số viễn thông, tài nguyên Internet; đấu giá quyền sử dụng mã, số viễn thông, tên miền quốc gia Việt Nam \".vn\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-45000.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2025-06-16",
+  "files": [
+    {
+      "name": "2025_753 + 754_115-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpeecS3nQajIUxCDA1V4yBOgyzP6iqx2yOr4o0RjwU0Q786EN8DYl-VxYpwVn8_G7XwlFxahC2SHRmGHxbr2Rw~~&file_name=2025_753+%2b+754_115-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_753 + 754_115-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpeecS3nQajIUxCDA1V4yLDWjVJ1eid3_G5PUflTTjgw6xoldNprUZqMyg63-X82wztk41DhBBhcj1F3Ooaocg~~&file_name=2025_753+%2b+754_115-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45001/2025_753---754_115-2025-NĐ-CP.doc",
+      "sha256": "9202495a8f634767c9a18ef72dc4f6253aeba2890cee59526fd1161def09c78c",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

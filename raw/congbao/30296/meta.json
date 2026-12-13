@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30296",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2019-nd-cp-30296.htm",
+  "fetched_at": "2026-12-13T13:30:51.108875687Z",
+  "page_sha256": "f2602f89a51f179af43e1f9de00fc9df5041846481878554e919836b56725553",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "97/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 30/2018/NĐ-CP ngày 07 tháng 3 năm 2018 của Chính phủ quy định chi tiết việc thành lập và hoạt động của Hội đồng định giá tài sản; trình tự, thủ tục định giá tài sản trong tố tụng hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-30295.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2020-01-01",
+  "files": [
+    {
+      "name": "2020_01 + 02_97-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKdTSms_cqZdtGbUMaG10Guqu7KgvWibe7X5RAYPqrCRcMfnfEH8PULXOEybqwb-bBaLy0imWxe4Vx6zhE1YFEA~~&file_name=2020_01+%2b+02_97-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_01 + 02_97-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKdTSms_cqZdtGbUMaG10Gs9N52f24eZy4vvi4NRDqwTemoIkYww6gWG8eML2KzjUTU_jz2ogCSVU4MsEBxMIYw~~&file_name=2020_01+%2b+02_97-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30296/2020_01---02_97-2019-NĐ-CP.doc",
+      "sha256": "f2b7611b68b6c6797f5571319864d52d4c4564893b66f1fb2e95b2aa8d2d43e7",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

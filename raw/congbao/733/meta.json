@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-226-2012-tt-btc-733.htm",
+  "fetched_at": "2026-12-13T15:34:46.818206997Z",
+  "page_sha256": "41869ef9cac6067f7b466631823e25750e2dd19df360d121d85c905b7c7f4d62",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "226/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí tham quan Bảo tàng Dân tộc học Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-226_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67iQbKZ2GeRkBt-0VyjmRP0_6xjhEeadTWO9N82rPzl6HrgUrBziTo8gJA2aGDQR&file_name=2013_21+%2b+22-226_2012_TT-BTC.pdf",
+      "path": "raw/congbao/733/2013_21---22-226_2012_TT-BTC.pdf",
+      "sha256": "54af825920936d924ae78a478acc133860dc8ae439460829701cba280ff3b3b0",
+      "bytes": 224893,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

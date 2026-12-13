@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45104",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-155-2025-nd-cp-45104.htm",
+  "fetched_at": "2026-12-13T12:37:48.489926604Z",
+  "page_sha256": "f38a4c51d13af23ad361491bd2411bdee7ff6b2287c0bcc97d7350938df00435",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "155/2025/NĐ-CP",
+    "Trích yếu": "quy định tiêu chuẩn, định mức sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-45102.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_799 + 800_155-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjt2QHCl-leA2fT-o3hgiINjKX6BC3wKzonIRA_a-ZNVvBaZ8FNOt2DxSw-ICMrs3K_-Oxx6n9mOJFEfBTT06xw~~&file_name=2025_799+%2b+800_155-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_799 + 800_155-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjt2QHCl-leA2fT-o3hgiINgSO89Y1MpF2MBT9z0aDTYW8YBCtpbyltOoaEMVv54WZ9S9HojCa25nzAvb1yyCUg~~&file_name=2025_799+%2b+800_155-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45104/2025_799---800_155-2025-NĐ-CP.doc",
+      "sha256": "0669418c1e728c0e18de78e7b2e2b4f9bdd788f976a39947facd68d726581674",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "610",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2013-nd-cp-610.htm",
+  "fetched_at": "2026-12-13T14:36:48.221806641Z",
+  "page_sha256": "7b1880281f842afd148524180727d99b9512c6b9cfd0b858268f64b185d6a785",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/08/2013",
+    "Ngày hiệu lực": "10/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "95/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội và đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-7609.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2013-09-06",
+  "files": [
+    {
+      "name": "2013_525 + 526-95_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXrFBYnMsCrk9L7Nn7Bj58tKalKs-cK9Enqod5U44UOS_QzTlYvIGyNFnvSJA94c8&file_name=2013_525+%2b+526-95_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/610/2013_525---526-95_2013_NĐ-CP.pdf",
+      "sha256": "610827905d65c6a17352b5bbfef6e04197fe96f7d6baa84951371d9edea1f515",
+      "bytes": 561405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

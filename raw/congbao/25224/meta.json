@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25224",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2017-nd-cp-25224.htm",
+  "fetched_at": "2026-12-13T13:49:45.785162691Z",
+  "page_sha256": "7b8b8e67d0e8ecca8dce29a425ea3634eb38e28b8eebecb0c60dee1ee751eb36",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/12/2017",
+    "Ngày hiệu lực": "25/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "141/2017/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc theo hợp đồng lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-25222.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2017-12-16",
+  "files": [
+    {
+      "name": "2017_939 + 940_141-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTlzzV6xcx5dismj79Gl7Rcypn8mQIHM-TSqZmTJ7SGaIhbRITZOKpQ0FeY-3zq_WtlNtVvbed5nxvsGzfBiYFg~~&file_name=2017_939+%2b+940_141-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_939 + 940_141-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTlzzV6xcx5dismj79Gl7RRXWLn-5BRGR8ebavvDzNWxM3br9bQS_7QNbR5AJH8cLWzPvPYKmNpMMn00c43gUUw~~&file_name=2017_939+%2b+940_141-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25224/2017_939---940_141-2017-NĐ-CP.doc",
+      "sha256": "06e6d390c43dec71ebb600549eebfe48cd875576258117f5b6f191182894d109",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

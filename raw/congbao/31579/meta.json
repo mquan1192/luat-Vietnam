@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31579",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2020-nd-cp-31579.htm",
+  "fetched_at": "2026-12-13T13:07:10.776287358Z",
+  "page_sha256": "128f6c9078659bd5062172d1a07e84f3daf6139d0005fbc8fb856666c5aa5bec",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "15/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "72/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Dân quân tự vệ về tổ chức xây dựng lực lượng và chế độ, chính sách đối với Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-31573.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2020-07-10",
+  "files": [
+    {
+      "name": "2020_667 + 668_72-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSS6curmEMC6tfG1BIlHr8EVOQvemFYVmKu8BStaPrBpFhjH4PTjokbFV5bxwFVUyBIW0546x_w-H_6ZiSW-BXw~~&file_name=2020_667+%2b+668_72-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_667 + 668_72-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSS6curmEMC6tfG1BIlHr8JAZQKD3263mhouLtxXEVX4CejTBrZsTrs80CAgRzWTMkGpeSUN0X3AnwGQeZBgKug~~&file_name=2020_667+%2b+668_72-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31579/2020_667---668_72-2020-NĐ-CP.doc",
+      "sha256": "10f48339a61a321dc850bc527652d8348bbd8fa7820435641cf20a2be57d0a16",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

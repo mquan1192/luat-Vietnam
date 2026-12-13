@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1615",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2012-ttlt-byt-bnv-btc-1615.htm",
+  "fetched_at": "2026-12-13T15:29:12.597740229Z",
+  "page_sha256": "248bdeda7c2c40d4196916419e80f233ab2429ce4fdeadb09ce0ae159a7c197b",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "05/03/2012",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN DUY THĂNG - NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "02/2012/TTLT-BYT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 56/2011/NĐ-CP ngày 04 tháng 7 năm 2011 của Chính phủ quy định chế độ phụ cấp ưu đãi theo nghề đối với công chức, viên chức công tác tại các cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-14387.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2012-02-16",
+  "files": [
+    {
+      "name": "2012_161 + 162-02_2012_TTLT-BYT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsm7xa23k9OykBqR_ZNZk8TzHp7-6xS68_eooMOWOjondmYEnRqcBsq04O9suNsJq-jU8bsWocPCNZDr4_-dzw~~&file_name=2012_161+%2b+162-02_2012_TTLT-BYT-BNV-BTC.pdf",
+      "path": "raw/congbao/1615/2012_161---162-02_2012_TTLT-BYT-BNV-BTC.pdf",
+      "sha256": "1eff43191862d81829d8c73d284e3c0467b9d98cfcca9f55c8af1dcc9d0fccec",
+      "bytes": 504083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

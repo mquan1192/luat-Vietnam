@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "35006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2021-nd-cp-35006.htm",
+  "fetched_at": "2026-12-13T13:15:14.616818357Z",
+  "page_sha256": "df7c6c38b55db44cae6de55255c4b1c8467b1d20ec58112880abb1045ae5cfb5",
+  "attrs": {
+    "Công báo": "1069 + 1070",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/12/2021",
+    "Ngày hiệu lực": "14/12/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "113/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 120/2017/NĐ-CP ngày 06 tháng 11 năm 2017 của Chính phủ quy định chi tiết một số điều của Luật Thi hành tạm giữ, tạm giam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1069-1070-35005.htm",
+  "cong_bao_title": "Công báo số 1069 + 1070 ngày 2021-12-27",
+  "files": [
+    {
+      "name": "2021_1069 + 1070_113-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNsqsntbveHbKiz-Ah4-oFeZsWcLJ5I_DnnS-jKS2kOBx7eOhfdVMJ562Oo9kx-5VBzuB8NnfVFGXko1Ocj5dBA~~&file_name=2021_1069+%2b+1070_113-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1069 + 1070_113-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNsqsntbveHbKiz-Ah4-oFS9DApvx9iKpNXHFfb3rmAAkQYp-jfBvItMXRTvNSgzZmipmR4y9vGzSt5s4FqyDfw~~&file_name=2021_1069+%2b+1070_113-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/35006/2021_1069---1070_113-2021-NĐ-CP.doc",
+      "sha256": "fe51b84fe2f0c9eb252b6657e91fbdda3250c455ae081b816c1de36498d3e4fd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

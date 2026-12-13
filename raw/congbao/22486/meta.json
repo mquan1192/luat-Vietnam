@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22486",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2017-nd-cp-22486.htm",
+  "fetched_at": "2026-12-13T13:59:13.166195032Z",
+  "page_sha256": "fd1c43ffc85718e93eab5a2e01e6810aea5c371b8730c373d53d9e79a3fce520",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/03/2017",
+    "Ngày hiệu lực": "14/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-22483.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2017-03-26",
+  "files": [
+    {
+      "name": "26_2017_NĐ-CP(17004).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoBp3gbvFW4VWQ91jAKravAx0jwr3vHQFPm7GtWfofue7btF8fPyunQMVarVT7Ryy&file_name=26_2017_N%c4%90-CP(17004).pdf",
+      "path": "raw/congbao/22486/26_2017_NĐ-CP-17004-.pdf",
+      "sha256": "839c2f705f1e579e304c6af8c6dbddf34b93455748f681c9de6ce6885753bac1",
+      "bytes": 392153,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

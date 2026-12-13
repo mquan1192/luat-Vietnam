@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15168",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2012-tt-btc-15168.htm",
+  "fetched_at": "2026-12-13T15:26:42.557074137Z",
+  "page_sha256": "3c0a8c18b76d6f265aa2c89ea08eba1007b9d902190418e4fb7edb4ebe93c775",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2012",
+    "Ngày hiệu lực": "26/04/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "42/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 04/2012/QĐ-TTg ngày 19 tháng 01 năm 2012 của Thủ tướng Chính phủ về việc gia hạn nộp thuế thêm 03 tháng đối với số thuế thu nhập doanh nghiệp phải nộp quý I, quý II năm 2011 của doanh nghiệp nhỏ và vừa, doanh nghiệp sử dụng nhiều lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-15164.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2012-03-26",
+  "files": [
+    {
+      "name": "2012_273 + 274-42_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRevrQ37U9jyx-tR33TIAJ51EckYoVxnoeV13pb20gH5Q0V4Vjh-V18FZLzjBlzrR9TCuI46HhRPM6SDlTim4czA~~&file_name=2012_273+%2b+274-42_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15168/2012_273---274-42_2012_TT-BTC.pdf",
+      "sha256": "9980bacb33920a540fe125cb5edf3294d54511c0fa654a2ed7097811775f1be3",
+      "bytes": 216627,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

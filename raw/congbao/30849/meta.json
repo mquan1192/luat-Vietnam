@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30849",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2020-nd-cp-30849.htm",
+  "fetched_at": "2026-12-13T13:29:14.222148595Z",
+  "page_sha256": "1c46bffa4a203b038547ea648c4469e20a78035993b1a3cdf823e8383f039f64",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/03/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "28/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-30848.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2020-03-14",
+  "files": [
+    {
+      "name": "2020_279 + 280_28-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpHyXbi0cQgPogD8M5Rvfz3f8tn2XFawpLTwVYawXWMZ5icUwquTw7b7Fww-n8bpzkYnrHaNA-opINX6lj8Cybw~~&file_name=2020_279+%2b+280_28-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_279 + 280_28-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpHyXbi0cQgPogD8M5Rvfz8sKOGw66uYVB7FaBnwRtXh2S28co8NKZACz7beTK8TDVedqgBxfuugzkQDb-sApxw~~&file_name=2020_279+%2b+280_28-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30849/2020_279---280_28-2020-NĐ-CP.doc",
+      "sha256": "763816c447196e129f15092287bf872f6dd02dd7f74febe2e48c29355e926242",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1699",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2013-nd-cp-1699.htm",
+  "fetched_at": "2026-12-13T14:28:21.160383818Z",
+  "page_sha256": "18babccbef778fe8cf288e74b20771ad18bac00846684e23d6d09a6c3b42d5fe",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "66/2013/NĐ-CP",
+    "Trích yếu": "quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực lượng vũ trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-6275.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2013-07-11",
+  "files": [
+    {
+      "name": "2013_401 + 402-66_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5xCrinzMUnacYCrpnm6vGvqLYtnmR-uODbQLsTCtMDesmMnlLd9SCz2jbwtfFrrA&file_name=2013_401+%2b+402-66_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1699/2013_401---402-66_2013_NĐ-CP.pdf",
+      "sha256": "c47a262d24e539b9ca6f4b61471c2fc593370e400f341332382a7132f52d8c8d",
+      "bytes": 325315,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

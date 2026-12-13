@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14895",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2014-tt-nhnn-14895.htm",
+  "fetched_at": "2026-12-13T14:59:44.494034820Z",
+  "page_sha256": "f744b1bc6886b60236dd91d055e3cef6308484f63d9e151483d28c1924421d3a",
+  "attrs": {
+    "Công báo": "1031+1032",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "25/11/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "32/2014/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 11/2013/TT-NHNN ngày 15 tháng 5 năm 2013 của Ngân hàng Nhà nước Việt Nam quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10311032-14891.htm",
+  "cong_bao_title": "Công báo số 1031+1032 ngày 2014-12-05",
+  "files": [
+    {
+      "name": "2014_1031+1032-32_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7a2JAH4BYu4_8KAYJKco8JegOpSIQvfBQI3sYs07mgbxBoxJb0GAWwx4hrysaouNbPMtsaRWF74C8NKfMipChg~~&file_name=2014_1031%2b1032-32_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14895/2014_1031-1032-32_2014_TT-NHNN.pdf",
+      "sha256": "a047f60b8ef3860596f5578b76cc428d8479d0c5ebb1d638a875a2bbcf5f7594",
+      "bytes": 913500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

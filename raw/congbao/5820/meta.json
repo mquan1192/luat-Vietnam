@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2014-ttlt-bkhdt-btc-5820.htm",
+  "fetched_at": "2026-12-13T15:18:02.462509737Z",
+  "page_sha256": "c6e6c5c3631d4d512ab9f841de38f42381784f6ac7f429c3ca28eb04797efc0c",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "28/03/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP - ĐÀO QUANG THU",
+    "Số, ký hiệu": "02/2014/TTLT-BKHĐT-BTC",
+    "Trích yếu": "hướng dẫn lồng ghép các nguồn vốn thực hiện Chương trình hỗ trợ giảm nghèo nhanh và bền vững trên địa bàn các huyện nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-5815.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2014-03-04",
+  "files": [
+    {
+      "name": "2014_251 + 252-02_2014_TTLT-BKHĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMpx45fp8zAdaQB1RPkpQXdEEiPwFeV8HEpgpyRLrG7mdHOSkh9Fr9nbJaFp9zFVmTRrnM493DudN3VksLq4aog~~&file_name=2014_251+%2b+252-02_2014_TTLT-BKH%c4%90T-BTC.pdf",
+      "path": "raw/congbao/5820/2014_251---252-02_2014_TTLT-BKHĐT-BTC.pdf",
+      "sha256": "cd2af46e014ff189f382522cebe480c736a5a586b7285615db4d6c3d9b5bd482",
+      "bytes": 449131,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

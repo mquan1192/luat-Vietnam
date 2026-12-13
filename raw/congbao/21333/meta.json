@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21333",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-btc-21333.htm",
+  "fetched_at": "2026-12-13T14:44:22.369037123Z",
+  "page_sha256": "9bc87f93bf26bd001f0f6e5f4f48ec30852e20fb6858a87c8a2365fbe47f898e",
+  "attrs": {
+    "Công báo": "1197+1198",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "19/VBHN-BTC",
+    "Trích yếu": "hợp nhất Nghị định quy định chi tiết thi hành một số điều của Luật quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11971198-21331.htm",
+  "cong_bao_title": "Công báo số 1197+1198 ngày 2016-11-22",
+  "files": [
+    {
+      "name": "19_VBHN-BTC(15852).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCZDh8Uch2mdr79uzeOLvmYAhzQTbPyAHNv87Lu5b5y8kMsFEmq2yWdUiiJfnDhvG&file_name=19_VBHN-BTC(15852).pdf",
+      "path": "raw/congbao/21333/19_VBHN-BTC-15852-.pdf",
+      "sha256": "239059cb13698a363b61f17bba913cf1e5734872e31909396549b840f3ecbcb2",
+      "bytes": 1057631,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

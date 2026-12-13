@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469243",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243.htm",
+  "fetched_at": "2026-12-13T12:20:38.564111563Z",
+  "page_sha256": "b37227c430852f76c4b9b3c48058c359b36cff0b2b76c3d88d1f7eef2cee0614",
+  "attrs": {
+    "Công báo": "213",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/03/2026",
+    "Ngày hiệu lực": "15/05/2026",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "90/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-47131.htm",
+  "cong_bao_title": "Công báo số 213 ngày 2026-04-15",
+  "files": [
+    {
+      "name": "2026_213_90/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpBIv5F3D3Cgq5zJzUy4DfkEujTjFSy89SFDe6yzKwfHn_k0hKzURdfkIwrk894_E3cgeCLKOtSxKHeFnHJLlKA~~&file_name=2026_213_90%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469243/2026_213_90-2026-NĐ-CP.docx",
+      "sha256": "1d36bfa6e25cd4f36066d59cbe5e1badb8586a94395d860f54f028242aeeb69f",
+      "bytes": 163452,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_213_90/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpBIv5F3D3Cgq5zJzUy4DfqLyblq3RJ9A3r8veGHzI8h3HsQ2iNwWSsVy7O8XloDYE1AC6pyi6ALMI1jFCLcTKw~~&file_name=2026_213_90%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

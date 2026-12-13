@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10793",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2014-tt-btc-10793.htm",
+  "fetched_at": "2026-12-13T15:13:14.167039375Z",
+  "page_sha256": "603c7419418bb530918da94952fe44d2bebe92b00cc6caef78349c043ebea8f7",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/05/2014",
+    "Ngày hiệu lực": "10/07/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "67/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực chứng khoán áp dụng tại Ủy ban Chứng khoán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-10789.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2014-06-19",
+  "files": [
+    {
+      "name": "2014_599 + 600-67_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9duhHpUGQ6KhI6cbckwzOkVWZUr8eOGxwA9p0Y9KNZIIeItz9BPvFj5Lb9CyR3c8&file_name=2014_599+%2b+600-67_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10793/2014_599---600-67_2014_TT-BTC.pdf",
+      "sha256": "8a0c5e3376ea75c0b9d574ac8c65f2b291cb68d961a5d1a85e22d109ab4136a9",
+      "bytes": 350123,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

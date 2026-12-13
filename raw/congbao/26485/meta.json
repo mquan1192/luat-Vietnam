@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26485",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2018-nd-cp-26485.htm",
+  "fetched_at": "2026-12-13T13:43:16.557399830Z",
+  "page_sha256": "0db314c85cce52be8121698f981e7f15a9c314cc6d1a56fb1d293e3f970c9f03",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "74/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 132/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết thi hành một số điều Luật chất lượng sản phẩm, hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-26484.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2018-05-29",
+  "files": [
+    {
+      "name": "2018_641 + 642_74-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdgKh7WwvLCG-e_83og_23MBRJBGBG8DLV-RrA90S2HzKu-zgkrNJw9ZJQ1x1SkQezb7vQIBJ-IFjC70oltghrA~~&file_name=2018_641+%2b+642_74-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_641 + 642_74-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdgKh7WwvLCG-e_83og_23LHqcdwRgK6BYIgyKRNpzw_Os9qA_Lx42wFB9vpQdRm-YHo8CsMc2ixEBZZHh_uHyQ~~&file_name=2018_641+%2b+642_74-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26485/2018_641---642_74-2018-NĐ-CP.doc",
+      "sha256": "5f358943d098a6bdf1568b1017e31b80a10504e882a18e630c158e5130c3e41a",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

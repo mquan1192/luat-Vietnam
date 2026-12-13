@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "20596",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2016-nd-cp-20596.htm",
+  "fetched_at": "2026-12-13T14:24:07.727137706Z",
+  "page_sha256": "05356d21c688fe88619680830bb1080a451ddedd62c66c67b4f1fa0e922b0498",
+  "attrs": {
+    "Công báo": "869 + 870 , 871 + 872 , 873 + 874",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "97/2016/NĐ-CP",
+    "Trích yếu": "quy định nội dung chỉ tiêu thống kê thuộc hệ thống chỉ tiêu thống kê quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-20595.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2016-08-19",
+  "files": [
+    {
+      "name": "97_2016_NĐ-CP(15122).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dnr9WEm_SDQ6o4eQ9_mg3tJLTFel9u7yJqLPHYhUFuCuXfnMWvhVi-qmyoYgRNC&file_name=97_2016_N%c4%90-CP(15122).pdf",
+      "path": "raw/congbao/20596/97_2016_NĐ-CP-15122-.pdf",
+      "sha256": "9c187d8643b6fd13d46c242cac76f8bb060dffe74b28c3f0660cc96d175449b6",
+      "bytes": 1105814,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "97_2016_NĐ-CP(15137).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dnr9WEm_SDQ6o4eQ9_mg69ZbCS7jZvC71PZC6_cW4-l3nwbFt4F0Tg47ymCHrkl&file_name=97_2016_N%c4%90-CP(15137).pdf",
+      "path": "raw/congbao/20596/97_2016_NĐ-CP-15137-.pdf",
+      "sha256": "ceb4fe9b4da21b9ce19910b684ee7c17bb4eb527a06008505c0eaf1e9068f098",
+      "bytes": 1219831,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "97_2016_NĐ-CP(15129).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dnr9WEm_SDQ6o4eQ9_mgy-Xl3AONDPih9KOaB17Uf871Ys5fkX07gQCBq25yEpL&file_name=97_2016_N%c4%90-CP(15129).pdf",
+      "path": "raw/congbao/20596/97_2016_NĐ-CP-15129-.pdf",
+      "sha256": "409395a6b1d2373e4aeee2a1225b2a33767a294c3aa136b31b04d32bdd0348c2",
+      "bytes": 477273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

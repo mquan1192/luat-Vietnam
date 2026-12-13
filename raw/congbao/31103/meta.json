@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31103",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2020-nd-cp-31103.htm",
+  "fetched_at": "2026-12-13T13:28:42.171130309Z",
+  "page_sha256": "0ee6987bcf3e009bde1656a9536ab43363bf7ead88e47d044949798155e8d85f",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/04/2020",
+    "Ngày hiệu lực": "06/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Đầu tư công"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-31102.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2020-04-18",
+  "files": [
+    {
+      "name": "2020_379 + 380_40-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnGHMj_-wq0udX3u8ryxLYq_EFA8DuzPs_lE6L8xDJBfRlg-v6TxM4dOFIWalumjFlkDtwHkZeApyA-lKr4zTxA~~&file_name=2020_379+%2b+380_40-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_379 + 380_40-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnGHMj_-wq0udX3u8ryxLYszYVyMyWXvRnaHbmBKBOgiYNFMD-IlRMlyrmWfWImSFGE7vOpHCKOj4kW0_1YmLHg~~&file_name=2020_379+%2b+380_40-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31103/2020_379---380_40-2020-NĐ-CP.doc",
+      "sha256": "307c011729db0b335791e03c21add7aa0baeef27b7c3a8709974becd40194461",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

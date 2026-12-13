@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45544",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-189-2025-nd-cp-45544.htm",
+  "fetched_at": "2026-12-13T12:36:26.788017087Z",
+  "page_sha256": "e6dba434754df8fdce1a26522f1541aed66a74992596ca1c549fb5f1da935a1a",
+  "attrs": {
+    "Công báo": "959 + 960",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "189/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết Luật Xử lý vi phạm hành chính về thẩm quyền xử phạt vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/959-960-45539.htm",
+  "cong_bao_title": "Công báo số 959 + 960 ngày 2025-07-22",
+  "files": [
+    {
+      "name": "2025_959 + 960_189-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqtgmhnmgoORvu1xWIg57NVkEO8QAtqHjTdWRuyUIcoCEufY3o1qPUh2ppWkTl3SKxtX_DYcGj92_bdb809WcfQ~~&file_name=2025_959+%2b+960_189-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45544/2025_959---960_189-2025-NĐ-CP.doc",
+      "sha256": "35c1907c0295f1eddf2a9eb9deabd04825ef52e33082b22dcf1681600196304f",
+      "bytes": 602112,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_959 + 960_189-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqtgmhnmgoORvu1xWIg57Nc6FcudJPqlFWFFcc6pxvmf5h2w2lCuzbH6uQewj0aBA1Ug6tQdzzC5WduZmslzYFw~~&file_name=2025_959+%2b+960_189-2025-N%c4%90-CP.pdf"
+    }
+  ]
+}

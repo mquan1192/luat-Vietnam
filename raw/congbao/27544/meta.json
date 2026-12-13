@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27544",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-148-2018-nd-cp-27544.htm",
+  "fetched_at": "2026-12-13T13:39:27.552751663Z",
+  "page_sha256": "d715fa9ad631558f602180d90f32cf21e19370cac60b1de42ea9911b6ee174c5",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2018",
+    "Ngày hiệu lực": "15/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "148/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 05/2015/NĐ-CP ngày 12 tháng 01 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số nội dung của Bộ luật lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-27542.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2018-11-04",
+  "files": [
+    {
+      "name": "2018_1023 + 1024_148-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe57o1P3e9vgETMrjPRsmK3zt4nHgjog5Kt3STzjyIE-lYjZpHaBMiLP9npmKnf_Xh0yzyvXbcEznR_cWjSVdPg~~&file_name=2018_1023+%2b+1024_148-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1023 + 1024_148-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe57o1P3e9vgETMrjPRsmK815RVKQaVkCTA0bJcXzIKi3oy9D5wV88vRPxFtSy2vUywpW_d-Xuz_rTvm-ujeH3A~~&file_name=2018_1023+%2b+1024_148-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27544/2018_1023---1024_148-2018-NĐ-CP.doc",
+      "sha256": "f2dc939eda1adef317449451900444d87e1c3cf515a85d819469d7b14276a0b8",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

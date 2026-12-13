@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33581",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-50-2021-nd-cp-33581.htm",
+  "fetched_at": "2026-12-13T13:18:07.086443557Z",
+  "page_sha256": "b459a6b27bc4b212c15958dccab0e275529948288e8ca9b08e892400cbfe37d9",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/04/2021",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "50/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP ngày 22 tháng 4 năm 2015 của Chính phủ quy định chi tiết về hợp đồng xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-33580.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2021-04-14",
+  "files": [
+    {
+      "name": "2021_539 + 540_50-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYdnt70TUB0Oicyc0AF529dBI0xiSReGtCXjYbU47q0IR9VK0krYGuwIJWF4-JUxLXqoBkvYwdKmdUsZxsL3ZQ~~&file_name=2021_539+%2b+540_50-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_539 + 540_50-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYdnt70TUB0Oicyc0AF522vlgbanXeTXnpqISOChKhBP0-tA7gUCd3MspDTVivaKkKEYS9_B7p-m6ySNlEfTAw~~&file_name=2021_539+%2b+540_50-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33581/2021_539---540_50-2021-NĐ-CP.doc",
+      "sha256": "614cce358a2c8fa9f179c8c6cc8054831ba6d7092142367a9079def07a785889",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

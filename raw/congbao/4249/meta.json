@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4249",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2015-nd-cp-4249.htm",
+  "fetched_at": "2026-12-13T14:26:16.299787840Z",
+  "page_sha256": "db37f6b09e38bdb60c8fdc19be2f5140b6d55e1abc8fd2e5c62f46d7820bd742",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/01/2015",
+    "Ngày hiệu lực": "16/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết phạm vi địa bàn hoạt động hải quan; trách nhiệm phối hợp trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-4246.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2015-01-19",
+  "files": [
+    {
+      "name": "2015_75 + 76-01_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkXwyWFhNd26S65006kVmuRh0ZRP7rrAU7wm8peqOpM2ggMHkxNAMk42_WtXzka4G&file_name=2015_75+%2b+76-01_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4249/2015_75---76-01_2015_NĐ-CP.pdf",
+      "sha256": "9ace3df1208fd19511e549c69090e1070e8c871306cff57005c5786edcef3d40",
+      "bytes": 517110,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9156",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2014-nd-cp-9156.htm",
+  "fetched_at": "2026-12-13T14:52:41.516046511Z",
+  "page_sha256": "c3a6e890d5db80efcaae97263afca0c3a1ae39e734732353401301c0c1714c2b",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/04/2014",
+    "Ngày hiệu lực": "30/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/2014/NĐ-CP",
+    "Trích yếu": "điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-9155.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2014-04-23",
+  "files": [
+    {
+      "name": "2014_455 + 456-28_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1KNwTVSPpFsmKaa-tJqtlLx13w2yebpMXPYkcRjRWWOuq9SDAF4mivztmrKVWLus&file_name=2014_455+%2b+456-28_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9156/2014_455---456-28_2014_NĐ-CP.pdf",
+      "sha256": "0ccc9d33d106c9ce48ac1de814c57b82890db46fb76b90afed39386fd752370c",
+      "bytes": 742921,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

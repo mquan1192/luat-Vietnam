@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31578",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2020-nd-cp-31578.htm",
+  "fetched_at": "2026-12-13T13:26:23.971514115Z",
+  "page_sha256": "f1547e4f215b6176c7dc8690ce4f71aa82e9690bb8e47c226c94e196122bfc89",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "18/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "71/2020/NĐ-CP",
+    "Trích yếu": "quy định lộ trình thực hiện nâng trình độ chuẩn được đào tạo của giáo viên mầm non, tiểu học, trung học cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-31573.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2020-07-10",
+  "files": [
+    {
+      "name": "2020_667 + 668_71-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMpYSYBuO4cOQ54WmKf1sGS2FM98eslDTE1cuYoEQuYEKO-kBcAJ3CqaRnZ_lmICnWDp6RhIuVbiKUxRq7jvbJA~~&file_name=2020_667+%2b+668_71-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_667 + 668_71-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMpYSYBuO4cOQ54WmKf1sGco8xbh5-rvzKuGAP2DrwPK8G5OftUEjcTgGaxTPFwJcLn6rmO2ffxlDfEnSKi261g~~&file_name=2020_667+%2b+668_71-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31578/2020_667---668_71-2020-NĐ-CP.doc",
+      "sha256": "05b3dd7d62953b5e7b314cc3e5b3b4c56ce9dfd6f021f56e0efba1b561184264",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

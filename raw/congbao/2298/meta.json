@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2298",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2011-nd-cp-2298.htm",
+  "fetched_at": "2026-12-13T15:27:15.905566491Z",
+  "page_sha256": "1afe3ef6925a0ef53a584da231817c5f3dd844dd8c5e9feb176a74e5f3f247f9",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2011",
+    "Ngày hiệu lực": "10/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "85/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 100/2006/NĐ-CP ngày 21 tháng 9 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Dân sự, Luật Sở hưu trí tuệ về quyền tác giả và quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-12600.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2011-09-26",
+  "files": [
+    {
+      "name": "2011_511 + 512-85_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbBzCvPRqx5pRJZR1r2q0NfT1vnVbHDw4dHV5WGgmH1d55yijRp8lIAxmsF1jWDO6&file_name=2011_511+%2b+512-85_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2298/2011_511---512-85_2011_NĐ-CP.pdf",
+      "sha256": "4f20dca30dd5a6d0a8dd23fe0cb3a0ae54eafbdf31881fea1f696ea1265de123",
+      "bytes": 255050,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

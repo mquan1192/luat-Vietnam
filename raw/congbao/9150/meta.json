@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9150",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2013-nd-cp-9150.htm",
+  "fetched_at": "2026-12-13T13:58:04.664933884Z",
+  "page_sha256": "24a6a97280a2a80ec7c3ac4dc6876b80c9ca1d3a67dd37f15c0b0aca0d9c20a2",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "142/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước và khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-9146.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2013-11-10",
+  "files": [
+    {
+      "name": "2013_775 + 776-142_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxJz1rdP7lbfWu_FeXBxpqlcPzPDs_OXPGs3gynMpVC3GoGFDGStgrqoJ-gEDEohQ&file_name=2013_775+%2b+776-142_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9150/2013_775---776-142_2013_NĐ-CP.pdf",
+      "sha256": "d352bee82fa9c7185d8a03e35add87624afacf39503f902a5a1d0e030aec5f52",
+      "bytes": 610340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

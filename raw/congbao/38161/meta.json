@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38161",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2022-nd-cp-38161.htm",
+  "fetched_at": "2026-12-13T13:07:52.596528337Z",
+  "page_sha256": "b0b899dca2199824c49807172570623320b605cd5d298ac93493f0935a84a502",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/11/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "93/2022/NĐ-CP",
+    "Trích yếu": "về quản lý, bảo đảm an ninh, trật tự tại cửa khẩu đường hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-38159.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2022-11-17",
+  "files": [
+    {
+      "name": "2022_843 + 844_93-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbT4DmEHZRUOOfo3p27sEkWtl3Zzh6bb_V2W-zTre91Y3Qd8VGrAtxkyYAM_a37e6Z323DIL7imQ2xNXPcTe-CQ~~&file_name=2022_843+%2b+844_93-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_843 + 844_93-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbT4DmEHZRUOOfo3p27sEkTaUqjpvAFOJbXZ9AFtIfSyv0pHiHHHhdT6isnrJ7IAYMELydDhda1XPzJA8fMPPfA~~&file_name=2022_843+%2b+844_93-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38161/2022_843---844_93-2022-NĐ-CP.doc",
+      "sha256": "1d53268b71a4fe64661abc98254b01b27cff6db930a0b3c2fc3273fb6c0960f0",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26471",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-65-2018-nd-cp-26471.htm",
+  "fetched_at": "2026-12-13T13:43:27.560241783Z",
+  "page_sha256": "c185e3042d704575d8b3cd69b4ff88caf1ac051c2d67d7d44e678907bf1254ea",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "65/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-26470.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2018-05-28",
+  "files": [
+    {
+      "name": "2018_637 + 638_65-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCi9dDQMd-C1w65fs_pUofb4cBq-jHqg3jVZJmMj3yohUbhfPEboXZgEngfWrc9p0VQcxfB5UEb-cnAvTyjoqPg~~&file_name=2018_637+%2b+638_65-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26471/2018_637---638_65-2018-NĐ-CP.doc",
+      "sha256": "c2bcf87cb5717eb98b4ae4633e0fc53de9454a006ac7e86e64f6de8e6a095ac7",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_637 + 638_65-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCi9dDQMd-C1w65fs_pUofaXrSqQdEsbItqFyWW8TjEGxGImN7hTSEZ8cBiDfN7Yevv0fG0Kw7DfChthVycbyxQ~~&file_name=2018_637+%2b+638_65-2018-N%c4%90-CP.pdf"
+    }
+  ]
+}

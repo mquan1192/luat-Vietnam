@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16549",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2012-tt-btc-16549.htm",
+  "fetched_at": "2026-12-13T15:35:13.285140485Z",
+  "page_sha256": "79d512587be929908271ee826a6d64d2da2bed723615380f0c16c6ed826e4ca2",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "126/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý sử dụng phí tham quan tại các Vườn quốc gia: Bạch Mã, Cúc Phương, Ba Vì, Tam Đảo, Yokdon và Cát Tiên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-126_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCxUqFSFQJFwthfayFlKkY3hFgn0tuI-VoEvXwpn2x6o37rXRvziFiGJGfUwdBMCLqp38VM3_-DCUCkAPF_rqpw~~&file_name=2012_509+%2b+510-126_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16549/2012_509---510-126_2012_TT-BTC.pdf",
+      "sha256": "6d1c0c2718710b66ad75e21f4fe917da5e9b1d74b0c8dbf899df3581cfb57344",
+      "bytes": 223248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

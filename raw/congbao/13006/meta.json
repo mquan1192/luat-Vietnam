@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2011-nd-cp-13006.htm",
+  "fetched_at": "2026-12-13T14:30:41.034119734Z",
+  "page_sha256": "c1188a39e36fcdbe15db5d808a484ce83ccd2a36a8bc34ce4c28eebe8641241f",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "118/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung thủ tục hành chính trong lĩnh vực kinh doanh xăng dầu và khí dầu mỏ hóa lỏng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-13913.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2012-01-05",
+  "files": [
+    {
+      "name": "2012_53 + 54-118_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmYSR532BLXcPY3IMcP3pUiZ2DYnvodP8z5UF9CfwyTk9Cxfhqd6fet7h2gukDEZy&file_name=2012_53+%2b+54-118_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13006/2012_53---54-118_2011_NĐ-CP.pdf",
+      "sha256": "dd3bb0c22ba498f721dd17d377bdcc0f53905d192b3f085a138c328cf81c2dd1",
+      "bytes": 237075,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

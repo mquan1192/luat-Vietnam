@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25007",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2017-nd-cp-25007.htm",
+  "fetched_at": "2026-12-13T13:50:59.994014385Z",
+  "page_sha256": "07ba0a1df4e089095cc529c9200abb98f26ac37a9c72adb6edcce2ffe42be147",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "121/2017/NĐ-CP",
+    "Trích yếu": "quy định xây dựng, quản lý, sử dụng cơ sở dữ liệu về thi hành tạm giữ, tạm giam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-25005.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2017-11-16",
+  "files": [
+    {
+      "name": "2017_829 + 830_121-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9BREH7jVOB3xu9FXvgLyxRNZj4F8xX5-HW4Zpyiwg8er0tmGkKtmW7ileXvXdbnHQVPg1l5RzydBNsiuCMKjpg~~&file_name=2017_829+%2b+830_121-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_829 + 830_121-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9BREH7jVOB3xu9FXvgLyxemcSXE0XAv2wcJSnBoburs__DBOCebnLIBqpkXCcjyWA_gjqxSwL8GTiAW1HCMpkw~~&file_name=2017_829+%2b+830_121-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25007/2017_829---830_121-2017-NĐ-CP.doc",
+      "sha256": "413e57b463be80995fb0c21739dd05bd8407e7a62e6e7d5cb3b0f965558d60fe",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

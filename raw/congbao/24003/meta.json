@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2017-nd-cp-24003.htm",
+  "fetched_at": "2026-12-13T13:55:01.679889533Z",
+  "page_sha256": "001ac24aeb67692289b4e653af67b082948996ba43514336c2b03f49687b454a",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "71/2017/NĐ-CP",
+    "Trích yếu": "hướng dẫn về quản trị công ty áp dụng đối với công ty đại chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_71-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRigMMR0YFauDoTRxOUhxO_Zh9fpEr8A5Ck5B8gqdXObe0rKVZsKesXM7cwNiHM4DXQQFCPvMAimyMTiw9Dnru5g~~&file_name=2017_457+%2b+458_71-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_457 + 458_71-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRigMMR0YFauDoTRxOUhxO_XujeAifgLeFBPNjbfJysi6LkMsa_2FxLImiX5n9cEHsZO5HRWT5K3AHJF0A64l6gg~~&file_name=2017_457+%2b+458_71-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24003/2017_457---458_71-2017-NĐ-CP.doc",
+      "sha256": "6e1d238d901078fb5ac96823ead72127642d49eb1c082a3b6d26a9991ee88265",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

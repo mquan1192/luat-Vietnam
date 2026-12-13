@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6882",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2015-nd-cp-6882.htm",
+  "fetched_at": "2026-12-13T14:43:50.267471349Z",
+  "page_sha256": "146fe4e27c4324aee038f78b27484df19fdbe7fce59c9aff01d17ca5fe19af7e",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/02/2015",
+    "Ngày hiệu lực": "15/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/2015/NĐ-CP",
+    "Trích yếu": "quy định về nhuận bút, thù lao đối với tác phẩm điện ảnh, mỹ thuật, nhiếp ảnh, sân khấu và các loại hình nghệ thuật biểu diễn khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-6879.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2015-03-09",
+  "files": [
+    {
+      "name": "2015_299 + 300-21_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzhSKRfka2vP3g2U8nhqvjBymwHQ8slIidEJ-4obCaJM4Q6i2Sts7Ncv--xCdHyb&file_name=2015_299+%2b+300-21_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6882/2015_299---300-21_2015_NĐ-CP.pdf",
+      "sha256": "f2abbd0eda9313db43a950570dfe727fd3d842fa2dfba171764c6e167c6b3b27",
+      "bytes": 470146,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

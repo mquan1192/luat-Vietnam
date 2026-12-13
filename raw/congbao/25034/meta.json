@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25034",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2017-nd-cp-25034.htm",
+  "fetched_at": "2026-12-13T13:50:18.743484403Z",
+  "page_sha256": "27540b1cb26c8186961739ace4276157c825bb9ce42516c0a1ebdfea7d7eacb8",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "124/2017/NĐ-CP",
+    "Trích yếu": "quy định về đầu tư ra nước ngoài trong hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-25032.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2017-11-24",
+  "files": [
+    {
+      "name": "2017_843 + 844_124-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGjj8A6SAmKfZngkinMzUZ92pdIqpPMAFDhzlhi95_ItmUdiuYtyC8V_bM6ezXbdpfsn2FhwoG6B3H-ofdyxcAw~~&file_name=2017_843+%2b+844_124-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_843 + 844_124-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGjj8A6SAmKfZngkinMzUZxj3Kz8Zsakk3tnQ8xSiP4xDeyGsZZKUl6u7_yJe6WtZYwQT_AXvqWJnrAhOdI3aJw~~&file_name=2017_843+%2b+844_124-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25034/2017_843---844_124-2017-NĐ-CP.doc",
+      "sha256": "37505f4238b5c6bb889bb71982ae0f05ae47e2faf48d56a12f8176a93f349c5c",
+      "bytes": 736768,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2012-ttlt-bnv-btc-7499.htm",
+  "fetched_at": "2026-12-13T15:25:04.239750907Z",
+  "page_sha256": "eb7906bd98e43f98ec19189fa07e4a92bc80b2001cda0899977c1fcb5bbf5d98",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/05/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ - NGUYỄN THÁI BÌNH",
+    "Số, ký hiệu": "01/2012/TTLT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức lương tối thiểu chung từ ngày 01 tháng 5 năm 2012 đối với cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội và đơn vị sự nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-16045.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2012-06-12",
+  "files": [
+    {
+      "name": "2012_389 + 390-01_2012_TTLT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Cffe_OiyTwrbTr03-1e0Ifgo1i9ZL_aMm6ic5hMLPZbXypKBEy3hYDZ_kXS55g4GtKYBvYA8APb9JrKbP4Scw~~&file_name=2012_389+%2b+390-01_2012_TTLT-BNV-BTC.pdf",
+      "path": "raw/congbao/7499/2012_389---390-01_2012_TTLT-BNV-BTC.pdf",
+      "sha256": "ba44c777a8de0f9adcd4d614d03f58b612f51a2f3b7b7bca79b83bcd62385032",
+      "bytes": 239016,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3460",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2010-nd-cp-3460.htm",
+  "fetched_at": "2026-12-13T15:36:27.069159684Z",
+  "page_sha256": "fca01e970e8fdfb228546b0738560268473d2a593eedcf2b2f0b611153fd7a2e",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "101/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Phòng, chống bệnh truyền nhiễm về áp dụng biện pháp cách ly y tế, cưỡng chế cách ly y tế và chống dịch đặc thù trong thời gian có dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2010-10-14",
+  "files": [
+    {
+      "name": "2010_589 + 590-101_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsRmAPJgwe7jO-1TYHBdr3g3fClLn6X0Uks5aEfldYURFuOBtzv1PCvzJmhI68iXA&file_name=2010_589+%2b+590-101_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3460/2010_589---590-101_2010_NĐ-CP.pdf",
+      "sha256": "7a054b2afc740677c48aac89f9ab6754da95551e1e8bfab219235e84724e18f5",
+      "bytes": 340679,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

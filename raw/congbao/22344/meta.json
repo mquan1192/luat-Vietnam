@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22344",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-btc-22344.htm",
+  "fetched_at": "2026-12-13T14:30:19.556374748Z",
+  "page_sha256": "d60bcaf05ddec2f96fd5ac5a0652d109c73d1584190736db97bda4fb1c77a5e5",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "10/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 234/2012/TT-BTC ngày 28 tháng 12 năm 2012 của Bộ trưởng Bộ Tài chính hướng dẫn quản lý giao dịch trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-22335.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2017-03-01",
+  "files": [
+    {
+      "name": "10_2017_TT-BTC(16867).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGXCfgurDfJFq2tQx2FBJvvH1eYOrRfU0fu130eMbfew5fVbnrsWpwDbZMIhHNm5&file_name=10_2017_TT-BTC(16867).pdf",
+      "path": "raw/congbao/22344/10_2017_TT-BTC-16867-.pdf",
+      "sha256": "5dbf9787a4f104d028f213b03a9e9ddbad23cb5107a8bcaaefd2213d48dbd685",
+      "bytes": 557475,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28480",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2019-nd-cp-28480.htm",
+  "fetched_at": "2026-12-13T13:36:33.365557030Z",
+  "page_sha256": "98fbeecb9f54da4bb7f8c3baa7006ef7a66b64d63e9e126aeef700d6c9526887",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/02/2019",
+    "Ngày hiệu lực": "20/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-28479.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2019-03-01",
+  "files": [
+    {
+      "name": "2019_239 + 240_15-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRymM3VGNN0ezfQ-oArLVx5UvhOoAnqSDzuw26MujyBoqI_nti0OlDFQv-UkCJE3iJPP2XiS_gnbr0u8ZZkuZBDQ~~&file_name=2019_239+%2b+240_15-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_239 + 240_15-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRymM3VGNN0ezfQ-oArLVx5dsd8qGEwAum6M4Q3lmtXW_WlY-D6eQD-Fv4pzmM_nEHgLzSR3DXXty03zVurT9TIw~~&file_name=2019_239+%2b+240_15-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28480/2019_239---240_15-2019-NĐ-CP.doc",
+      "sha256": "fcb04acdb41585c43d0b31d9af5adf47d77a373336a1a78f1c0ab91e355a41c5",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

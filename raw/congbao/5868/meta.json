@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5868",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-36-2013-qd-ttg-5868.htm",
+  "fetched_at": "2026-12-13T14:23:12.295201314Z",
+  "page_sha256": "1b0b8a7ae85ed63f751c1407a13c40ed8abeb213b75eb40428f41c2b2047058f",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/06/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "36/2013/QĐ-TTg",
+    "Trích yếu": "chính sách hỗ trợ gạo cho học sinh tại các trường ở khu vực có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-5866.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2013-06-30",
+  "files": [
+    {
+      "name": "2013_367 + 368-36_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR290gbMUsxeQh6NOLv1Xhgt7q6lbzxJW9Xj2a-_eRjdgVBpV1NkizueQEvgGc5M8y&file_name=2013_367+%2b+368-36_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5868/2013_367---368-36_2013_QĐ-TTg.pdf",
+      "sha256": "0bb2c1816578cb8e49a71a3a61b20543ea0ff7257a376c621be3d6c1d0bc0f98",
+      "bytes": 321459,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

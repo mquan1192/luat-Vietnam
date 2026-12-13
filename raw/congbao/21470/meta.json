@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21470",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-103-nq-cp-21470.htm",
+  "fetched_at": "2026-12-13T14:46:49.783924973Z",
+  "page_sha256": "1030e0ab62fde637df11bbf0721b4fd07b95d49c96963918f26385ac40382e1b",
+  "attrs": {
+    "Công báo": "1231+1232",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/12/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "103/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12311232-21468.htm",
+  "cong_bao_title": "Công báo số 1231+1232 ngày 2016-12-12",
+  "files": [
+    {
+      "name": "103_NQ-CP(15993).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaF-9uJp-3LNfZ_9jTHnw3zqH8SVKZBXjO4vi9mBDeNkb8AbBKnH4b7LmmJ9LN95Y&file_name=103_NQ-CP(15993).pdf",
+      "path": "raw/congbao/21470/103_NQ-CP-15993-.pdf",
+      "sha256": "f2af05eb318e1decd8a1256cc50a44e665a5eda1d7009cbde0545e9b3b29fa0a",
+      "bytes": 347813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

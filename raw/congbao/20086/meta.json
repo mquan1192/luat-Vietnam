@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2016-ttlt-bca-bqp-20086.htm",
+  "fetched_at": "2026-12-13T14:52:12.924507416Z",
+  "page_sha256": "a9351d407e54d28ca24a21363cb35f29d3d558dcfb0b775998d52fdef07cd372",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "24/06/2016",
+    "Ngày hiệu lực": "08/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG BÙI VĂN NAM - TRUNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "03/2016/TTLT-BCA-BQP",
+    "Trích yếu": "hướng dẫn việc nhập cảnh, xuất cảnh, cư trú của người nước ngoài và kiểm tra, kiểm soát, giám sát phương tiện vận tải hàng hóa nước ngoài vào, ra khu kinh tế cửa khẩu và cảng biển thuộc khu kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "03_2016_TTLT-BCA-BQP(14589).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3xvLt0CsFEi1KeorTaykZCQdqkx20eQ2a2J56AoTxvHpTXkDJZs6LLWwkI7ddtfh&file_name=03_2016_TTLT-BCA-BQP(14589).pdf",
+      "path": "raw/congbao/20086/03_2016_TTLT-BCA-BQP-14589-.pdf",
+      "sha256": "0e0605770fee542ea625807a47e3a3bc4a213ff4f4c3434f6d77f60447ecebae",
+      "bytes": 6521560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

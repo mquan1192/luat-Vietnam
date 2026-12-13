@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31600",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2020-nd-cp-31600.htm",
+  "fetched_at": "2026-12-13T13:26:12.956048050Z",
+  "page_sha256": "e4ad1c7b87e7da7c57f1d2d41b2ffb6797de3ff4bf3cad21a001c15b45fe429d",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2020",
+    "Ngày hiệu lực": "15/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "74/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 121/2016/NĐ-CP ngày 24 tháng 8 năm 2016 của Chính phủ thực hiện thí điểm quản lý lao động, tiền lương đối với Tập đoàn Viễn thông Quân đội giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-31596.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_671 + 672_74-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrHXf-HISFuc0qW3ShPKce0ahDTouTH0lju6q2vKFOMJEUONLgZ-Qlfc1VwnnwuKvvzJz-V6kJYi7LGzudHKclg~~&file_name=2020_671+%2b+672_74-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_671 + 672_74-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrHXf-HISFuc0qW3ShPKce_gotCNYht-0OTSKx2wCpeNn-kivg8xCSFCzrLHDV6d3o6klC317xgiZIsgAvKZ4Ww~~&file_name=2020_671+%2b+672_74-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31600/2020_671---672_74-2020-NĐ-CP.doc",
+      "sha256": "19cf442ea550d74fec9a0e838eeaf1087a5bafc7eb86006b43dd97934287e60d",
+      "bytes": 473600,
+      "content_type": "application/msword"
+    }
+  ]
+}

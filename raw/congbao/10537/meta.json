@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2015-tt-nhnn-10537.htm",
+  "fetched_at": "2026-12-13T14:53:00.926056763Z",
+  "page_sha256": "b65bdb20531916e878a96aae7d1382d87e45427f5e85b22062e0a05560996d81",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2015",
+    "Ngày hiệu lực": "07/05/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "03/2015/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 26/2014/NĐ-CP ngày 07 tháng 4 năm 2014 của Chính phủ về tổ chức và hoạt động của Thanh tra, giám sát ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10533.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2015-04-29",
+  "files": [
+    {
+      "name": "2015_529 + 530-03_2015_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMK7HuNWORVvXBd0UhzGM7dySDLKKW8z0OUrXZN308ndQX_K1V_iEJNPrBF6-bnLbkEYAMACpoMStGDbOo_vfbw~~&file_name=2015_529+%2b+530-03_2015_TT-NHNN.pdf",
+      "path": "raw/congbao/10537/2015_529---530-03_2015_TT-NHNN.pdf",
+      "sha256": "5632f00edc8cbcd61dbe48f888b15a25419093de16a82d7d624089f5931fd9b2",
+      "bytes": 385877,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

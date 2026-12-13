@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31580",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2020-nd-cp-31580.htm",
+  "fetched_at": "2026-12-13T13:26:17.393982742Z",
+  "page_sha256": "c856dae59042066d983836c3245aa412af4b98233b4ff79b413dbaf2cf941856",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "73/2020/NĐ-CP",
+    "Trích yếu": "quy định việc kiểm soát xuất nhập cảnh đối với người đi trên phương tiện quốc phòng, an ninh ra, vào lãnh thổ Việt Nam để thực hiện nhiệm vụ quốc phòng, an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-31573.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2020-07-10",
+  "files": [
+    {
+      "name": "2020_667 + 668_73-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkeYBV6mpR4WbXt5jn4n91i6SvLytYg1ynZ9pS4IL8FhgisHCOZy5wcfufEZHmj9slsU-J5s7DfA7zP4l_2z9-g~~&file_name=2020_667+%2b+668_73-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_667 + 668_73-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkeYBV6mpR4WbXt5jn4n91u7EuAizNAK0jDfaQp1jnNQ5gC2-xjwCdeGv7BahKLhLaBBMj_rJ3xIZdsJwTm6azA~~&file_name=2020_667+%2b+668_73-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31580/2020_667---668_73-2020-NĐ-CP.doc",
+      "sha256": "e13474d65c92affcc16cb32b2bd2e1359d35658f464f4c30527fd98cec39d858",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

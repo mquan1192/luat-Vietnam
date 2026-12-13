@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22119",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-329-2016-tt-btc-22119.htm",
+  "fetched_at": "2026-12-13T14:25:48.664293756Z",
+  "page_sha256": "dc1e8bb170ed477b5bbcd152bb90745877076efaf2071e927cf7bf093d1442eb",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "329/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 119/2015/NĐ-CP ngày 13 tháng 11 năm 2015 của Chính phủ quy định bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-22117.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2017-01-31",
+  "files": [
+    {
+      "name": "329_2016_TT-BTC(16657).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_rhjXtqVxO1UxPNqusUba5WneQKELa36_WFzASPQjJPvXCb-JNIEMtXLqjLj0u_D&file_name=329_2016_TT-BTC(16657).pdf",
+      "path": "raw/congbao/22119/329_2016_TT-BTC-16657-.pdf",
+      "sha256": "8a6cbb62a0eed30aa8ca42f9d739e1d22e2c77e68930b079d39529bd62e60203",
+      "bytes": 1487601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

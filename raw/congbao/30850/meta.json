@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-31-2020-nd-cp-30850.htm",
+  "fetched_at": "2026-12-13T13:29:05.618160830Z",
+  "page_sha256": "dc1f211d8ef070fecde47c7be72dfaa243f64c4f737c669bce17bd2e3ce19f19",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "01/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 115/2013/NĐ-CP ngày 03 tháng 10 năm 2013 của Chính phủ quy định về quản lý, bảo quản tang vật, phương tiện vi phạm hành chính bị tạm giữ, tịch thu theo thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-30848.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2020-03-14",
+  "files": [
+    {
+      "name": "2020_279 + 280_31-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9C9EziFqPxVSmy8c6vPZJydii9ccWpzKTFGU9mU8oSW2eP5QFVWbxFmxww7H8b0oAQnVP0FzidKj1hX_iDfkAg~~&file_name=2020_279+%2b+280_31-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_279 + 280_31-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9C9EziFqPxVSmy8c6vPZJ2pjAddwsAtiHvdS8wiK2ing1fXiyxZCBEz19cE7ClTxum7aeDtHmI9JI3h23S0BQw~~&file_name=2020_279+%2b+280_31-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30850/2020_279---280_31-2020-NĐ-CP.doc",
+      "sha256": "c457347e836fa19c698a19c57963b649555ffd84df4311290e05bb46e8302178",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

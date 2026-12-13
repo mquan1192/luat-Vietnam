@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46218",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-242-2025-nd-cp-46218.htm",
+  "fetched_at": "2026-12-13T12:32:14.216198083Z",
+  "page_sha256": "1e85d28d22359e57e6ce214871a88e1cc366f67dd10ec19b1e3bd6e352e7dd4a",
+  "attrs": {
+    "Công báo": "1387 + 1388 , 1389 + 1390",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/09/2025",
+    "Ngày hiệu lực": "10/09/2025",
+    "Người ký": "NGUYỄN TẤN DŨNG - BÙI THANH SƠN",
+    "Số, ký hiệu": "242/2025/NĐ-CP",
+    "Trích yếu": "về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1387-1388-46217.htm",
+  "cong_bao_title": "Công báo số 1387 + 1388 ngày 2025-09-24",
+  "files": [
+    {
+      "name": "2025_1387 + 1388_242-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkBRF7-OHUboFdzAF8ZjIBF7zwJHdt5e77ZG4k6HCL4J7HUwas45g4mmPXwL88ZE-xhd8Ek1IsM9glTuCjf-KQ~~&file_name=2025_1387+%2b+1388_242-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1387 + 1388_242-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkBRF7-OHUboFdzAF8ZjIOV207K6LPlsUJQ42hpyUAJmi-QNsAqSFou_4ozUMtq5SXIggXHhfpSkwqPTrPY7ow~~&file_name=2025_1387+%2b+1388_242-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46218/2025_1387---1388_242-2025-NĐ-CP.doc",
+      "sha256": "5e9b9d8084902771a711b48ab39a9e12c04682c52ffae01f928858ffd9eb8de2",
+      "bytes": 1028608,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1389 + 1390_242-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkBRF7-OHUboFdzAF8ZjIK2o1RhbVE3j_T8Xlu0kWafoyvTs8gBRNXzB7F_4iudCxxBf_D9SGP16gbQ3Klx_RA~~&file_name=2025_1389+%2b+1390_242-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1389 + 1390_242-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkBRF7-OHUboFdzAF8ZjILSyZs8fGL4g2SKXgCUebiuBpZ94EnlCZtmAW1Efk9yOJ9DhP1FVwexxgEjCsfXBog~~&file_name=2025_1389+%2b+1390_242-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46218/2025_1389---1390_242-2025-NĐ-CP.doc",
+      "sha256": "7d7ca0c408e274a3245830cb585f94a7ee67d5c6a07d8248186c5a9e19917ff9",
+      "bytes": 695808,
+      "content_type": "application/msword"
+    }
+  ]
+}

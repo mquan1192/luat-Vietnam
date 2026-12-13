@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31814",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2020-nd-cp-31814.htm",
+  "fetched_at": "2026-12-13T13:25:29.416441368Z",
+  "page_sha256": "a60537159e3cc7cb165e4bf064ad4530abf530a37086da84783bb1226fd887fe",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "87/2020/NĐ-CP",
+    "Trích yếu": "quy định về Cơ sở dữ liệu hộ tịch điện tử, đăng ký hộ tịch trực tuyến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-31813.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2020-08-12",
+  "files": [
+    {
+      "name": "2020_823 + 824_87-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTH8A6gytKzPUTdCN43P4gG6m8JZIJT5A05H3EmwNPVds0eg_2DQJkKcf6KYuq2n8BitRvsnUCA-VM8b_OQnhw~~&file_name=2020_823+%2b+824_87-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_823 + 824_87-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTH8A6gytKzPUTdCN43P4upaZqByRF-NGwG7wklBI6jS9dfTzVHRxcQkYp-2DKC3sNUsyuF7TL3NiZT-STzPUg~~&file_name=2020_823+%2b+824_87-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31814/2020_823---824_87-2020-NĐ-CP.doc",
+      "sha256": "48f9b35eebdb4d3302d738f1d357335e3a2752cd2bbf10f0628deec0f303f984",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8441",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-340-qd-ttg-8441.htm",
+  "fetched_at": "2026-12-13T15:05:23.203302044Z",
+  "page_sha256": "6d1149fcb80c0e484433ec5d400e2370f0a1063d5e94263b9785b676eb9f2c6a",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/03/2011",
+    "Ngày hiệu lực": "07/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "340/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-8435.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2011-03-23",
+  "files": [
+    {
+      "name": "2011_153 + 154-340_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjIIVcdU7ChIoQJu3a2IB1DyYvv0wjuu8ae4q4RPNYeXyNuGCvFD2uv7wXAZGNUO4&file_name=2011_153+%2b+154-340_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8441/2011_153---154-340_QĐ-TTg.pdf",
+      "sha256": "1e051745d29d61eeb3b21e18d0e52338e4c50342b5aff051d00df5535f1ed481",
+      "bytes": 1753165,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

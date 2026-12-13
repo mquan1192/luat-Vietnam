@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2895",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-bgddt-2895.htm",
+  "fetched_at": "2026-12-13T15:24:42.383957626Z",
+  "page_sha256": "c4859b1f18aea2ed35022b6937e2014c583cd0b00d26b17435574e1a714e2aad",
+  "attrs": {
+    "Công báo": "141 + 142",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/02/2013",
+    "Ngày hiệu lực": "06/04/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "04/2013/TT-BGDĐT",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số điều của Quy chế thi tốt nghiệp Trung học phổ thông ban hành kèm theo Thông tư số 10/2012/TTBGDĐT ngày 06 tháng 3 năm 2012 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/141-142-2886.htm",
+  "cong_bao_title": "Công báo số 141 + 142 ngày 2013-03-10",
+  "files": [
+    {
+      "name": "2013_141 + 142-04_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCrdvxEv6WV7IM9w7iUYLfheT3RGpy86ULDU8nU_QI_snNRML1da9iXsdIy_A3huy8xmKxpdBezwb3mH94vRKsA~~&file_name=2013_141+%2b+142-04_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2895/2013_141---142-04_2013_TT-BGDĐT.pdf",
+      "sha256": "702259584a73025068caad05ed5ebaca6bc6d96af46fcb8a4640bb34e7590cbd",
+      "bytes": 235120,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

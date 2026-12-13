@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4468",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2011-nd-cp-4468.htm",
+  "fetched_at": "2026-12-13T15:15:44.316132665Z",
+  "page_sha256": "b573cf99ebbd4c9da3f24b11d9bcad8ba4e8dbab2746468c55232a0e160aefef",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/07/2011",
+    "Ngày hiệu lực": "25/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2011/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-11476.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2011-07-14",
+  "files": [
+    {
+      "name": "2011_403 + 404-55_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPfRS_g_laxIl4AANm6xhJDjm4vo0V0yu-OPUMebPVymbSs6NaJqL-wmtvrk0hOc0&file_name=2011_403+%2b+404-55_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4468/2011_403---404-55_2011_NĐ-CP.pdf",
+      "sha256": "ae467406c59e63215cf630b88645f69b0d7b881f11a8eedf40cab46ad7df009b",
+      "bytes": 362126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

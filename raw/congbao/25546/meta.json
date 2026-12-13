@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25546",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2018-nd-cp-25546.htm",
+  "fetched_at": "2026-12-13T13:46:12.501028025Z",
+  "page_sha256": "b9617203b1f585b791645bc7dd56a562f4b2b2545189969b51feee05df5b8676",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/01/2018",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi một số Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-25545.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_155 + 156_08-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs3W0W9vYUk5msLsSqFN3xncuZ6hfNfUsDH8Erb4M662Gi_HAeoMxHKn3QjUmdevqDVc3MlFttq3FuBaFmNTK6A~~&file_name=2018_155+%2b+156_08-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_155 + 156_08-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs3W0W9vYUk5msLsSqFN3xlIFmNPr8jeSqTE8JeK0HL8MuqjYYf8p5o-L1hjtQEAbSivA4zuANxIEufk6luLD7Q~~&file_name=2018_155+%2b+156_08-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25546/2018_155---156_08-2018-NĐ-CP.doc",
+      "sha256": "4b4ff480026f32c7f2d4c23f9b22105d78802ea5c38d442315e95e7a90264d96",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

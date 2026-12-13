@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40305",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2023-nd-cp-40305.htm",
+  "fetched_at": "2026-12-13T12:57:45.446310888Z",
+  "page_sha256": "b51c93a8d3c2d24f15008b5309e0dc1fc6fefd91f146924afc00f1245f880366",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "29/09/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "73/2023/NĐ-CP",
+    "Trích yếu": "quy định về khuyến khích, bảo vệ cán bộ năng động, sáng tạo, dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-40304.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2023-11-09",
+  "files": [
+    {
+      "name": "2023_1109 + 1110_73-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzpSyF2LvymQCpJ4fnB2RjrZbQnRqCY6VIJTNCyidgVNK5i5XVzJnV6edK4WbSAKK2wz_fP6LjMRKiQHHaAT9HQ~~&file_name=2023_1109+%2b+1110_73-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1109 + 1110_73-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzpSyF2LvymQCpJ4fnB2Rjl3VtuwHoZq6fHhDUTko8tq7yAl_K-PK01WPWUe1kajVFbmPBxe5LQy9jdmRCIETUA~~&file_name=2023_1109+%2b+1110_73-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40305/2023_1109---1110_73-2023-NĐ-CP.doc",
+      "sha256": "e2e18656a5988466fece3de142306dc17279fca262216d0e3160401f87abeb2e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

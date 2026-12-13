@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25498",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2018-nd-cp-25498.htm",
+  "fetched_at": "2026-12-13T13:46:30.905383268Z",
+  "page_sha256": "59297f2946dc83727a7989b81a48da3c31e6d61475ea3a736f5e4c71c8d7a415",
+  "attrs": {
+    "Công báo": "93 + 94",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/01/2018",
+    "Ngày hiệu lực": "03/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2018/NĐ-CP",
+    "Trích yếu": "điều lệ tổ chức và hoạt động của Tổng công ty Lương thực miền Bắc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-25497.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_93 + 94_01-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8dwtD4DRZ-43y4aYAcCQ06AZLKjKZ9N2886BYkq2UH-VYnKarhVXQvQW-3Daxz5J&file_name=2018_93+%2b+94_01-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_93 + 94_01-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8dwtD4DRZ-43y4aYAcCQ037IRHsDxO5OAKKdTPDS4t51vRFyN_R9f3rCyv_Pqu9x&file_name=2018_93+%2b+94_01-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25498/2018_93---94_01-2018-NĐ-CP.doc",
+      "sha256": "0b042841d09c682b0fa11fee73d0380546d676f3b9ec5bcc4c108891fd7a4059",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33567",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2021-nd-cp-33567.htm",
+  "fetched_at": "2026-12-13T13:18:11.486886434Z",
+  "page_sha256": "f0b9ef045bb321bb75f5141af50b41080362b1338d0a6564b9a3b8ce9c114100",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "01/06/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/2021/NĐ-CP",
+    "Trích yếu": "về chế độ quản lý tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-33566.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2021-04-13",
+  "files": [
+    {
+      "name": "2021_529 + 530_46-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrM0G8CR84CaxEDpKjF8qOM2U4aYzF4e8iSXw_z3Z5-4UtxHZdlQCSIqX00RyIr__ZO4JO2pW9_f9KAIV_ASLA~~&file_name=2021_529+%2b+530_46-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_529 + 530_46-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrM0G8CR84CaxEDpKjF8qOOi7_DWe3ugP-xxSTVcDxKSVK8UU1x0Fwr8-3ROcXIrYRxHpprbAO8pMusYU3u3KQ~~&file_name=2021_529+%2b+530_46-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33567/2021_529---530_46-2021-NĐ-CP.doc",
+      "sha256": "ed05c6143faa5714c19f96d01eda46959c8eafea6b4b86664e345572685dab11",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

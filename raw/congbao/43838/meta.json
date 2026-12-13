@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43838",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2025-nd-cp-43838.htm",
+  "fetched_at": "2026-12-13T12:45:03.293208786Z",
+  "page_sha256": "d4f735fe09b4f4c333d349a38c5e7d3e1ad701b47949dc7e3e3f9ed935553915",
+  "attrs": {
+    "Công báo": "155 + 156 , 157 + 158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2025",
+    "Ngày hiệu lực": "06/01/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "05/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-43837.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2025-01-24",
+  "files": [
+    {
+      "name": "2025_155 + 156_05-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl1QrQyZp7_-arz22Unv-iNgw3lZaCzkMPfc9E7hVZhGp1MCADZlSaHGdgr-61cfF9OUwRnVIoie1IfCCaG2L8g~~&file_name=2025_155+%2b+156_05-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_155 + 156_05-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl1QrQyZp7_-arz22Unv-iBDhp_UemTPVC_0F-IluySIDhbHXn2qPQvYzjfrPtcgtX26lUHy-7E8WHYWU266beQ~~&file_name=2025_155+%2b+156_05-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/43838/2025_155---156_05-2025-NĐ-CP.doc",
+      "sha256": "ba9e2f6198213128cc901a063f40a0a64edbed45cf41f64059c1bb3d36231873",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_157 + 158_05-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl1QrQyZp7_-arz22Unv-iA0Y2opWxTHBEGuCI-7JLzrYzFmgbUrYMfMl1zAWTLCC3CQW8y_c_XMt5kqO07VTkg~~&file_name=2025_157+%2b+158_05-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_157 + 158_05-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl1QrQyZp7_-arz22Unv-iGtHFwl51Qhjirp22pMFnrUQSO5jJOz-Xxvakbd8pjGc-2wIh0OENV5jN9PQd7QZ-w~~&file_name=2025_157+%2b+158_05-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/43838/2025_157---158_05-2025-NĐ-CP.doc",
+      "sha256": "9e648058274d99835cd6e29680fe78834d89fb2d53b09bfc355233ebf1c011f6",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    }
+  ]
+}

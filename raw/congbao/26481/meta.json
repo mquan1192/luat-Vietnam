@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26481",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2018-nd-cp-26481.htm",
+  "fetched_at": "2026-12-13T13:43:23.160421090Z",
+  "page_sha256": "22497de0f9a45d488b4351d7f07ca74a3d40e74cb6026d319a01fa06a6233d75",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-26480.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2018-05-28",
+  "files": [
+    {
+      "name": "2018_639 + 640_67-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYHA_8E14-evT3WkeycQ0q_EXRufQ1mR-cNHIKgQVLv8IJXLxEGuSxxBg6KHcXp-yJ0_UmwSOTRgws5-XRCZbbw~~&file_name=2018_639+%2b+640_67-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_639 + 640_67-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYHA_8E14-evT3WkeycQ0q7wiYjLzZR5Y8AZnG_3MloyF4kLH9L28-trlyV0eqouZ3qk9-pbTWh_OJ9XKs5nRSw~~&file_name=2018_639+%2b+640_67-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26481/2018_639---640_67-2018-NĐ-CP.doc",
+      "sha256": "4c72887dc77746d9df1f7d9a15b6cc0d8a8603f4a9d7832e83f2b1b50aa425a9",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

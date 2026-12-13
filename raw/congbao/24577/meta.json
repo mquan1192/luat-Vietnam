@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24577",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2017-nd-cp-24577.htm",
+  "fetched_at": "2026-12-13T13:52:35.342230546Z",
+  "page_sha256": "fc58462a9e4b7b1c5ffd70d7d91cf82dcb46d6901426ad68f9f4015fb75f60bf",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/09/2017",
+    "Ngày hiệu lực": "21/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "101/2017/NĐ-CP",
+    "Trích yếu": "về đào tạo, bồi dưỡng cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-24576.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2017-09-10",
+  "files": [
+    {
+      "name": "2017_675 + 676_101-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqLS1e0avK_qgQw9gSMI2twcnYBLHvdgUHz0vtrCgpI4aNchZPVAnDDxZPhBnAbfVkrt2i2n4yYLEvcLPz7xldQ~~&file_name=2017_675+%2b+676_101-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_675 + 676_101-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqLS1e0avK_qgQw9gSMI2t_ChxyVzPLvCh7Zj2AC_4T1kbzTiUFIq4RMdw45FRv-q-YuYw3lQ1evlnV6vsE8trw~~&file_name=2017_675+%2b+676_101-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24577/2017_675---676_101-2017-NĐ-CP.doc",
+      "sha256": "fa3d208d9c440046213afe235ebbca7c3c5ab7a02b7d01a0762f0c5ccc0d9acb",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

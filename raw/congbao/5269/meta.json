@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5269",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-bct-5269.htm",
+  "fetched_at": "2026-12-13T15:25:53.999302935Z",
+  "page_sha256": "be6f9ef57f5c995759eb33e642e39e6bf041882449d114e7f5dfca7150a8e170",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/01/2015",
+    "Ngày hiệu lực": "27/02/2015",
+    "Người ký": "ĐỖ THẮNG HẢI",
+    "Số, ký hiệu": "01/2015/TT-BCT",
+    "Trích yếu": "quy định thủ tục đăng ký dấu nghiệp vụ của thương nhân kinh doanh dịch vụ giám định thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-5267.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2015-02-02",
+  "files": [
+    {
+      "name": "2015_179 + 180-01_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb0PtW8C0-wSjsCdqpw-3B-pAJ-RvoOfO7OA0C78-fjz3Am3Ty75BkC7sjSHtJsEI&file_name=2015_179+%2b+180-01_2015_TT-BCT.pdf",
+      "path": "raw/congbao/5269/2015_179---180-01_2015_TT-BCT.pdf",
+      "sha256": "df9f330898ef6dc64ac61792f128b59473ce6aff51b7d2cf0a903893ddd1f16f",
+      "bytes": 302682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

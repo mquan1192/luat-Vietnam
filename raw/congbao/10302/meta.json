@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2014-tt-btp-10302.htm",
+  "fetched_at": "2026-12-13T15:18:38.203820942Z",
+  "page_sha256": "c9350440a609f9647b54bd2cf2c90044875756767602c8a4167e864f31f3b1ea",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "14/2014/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 59/2012/NĐ-CP ngày 23 tháng 7 năm 2012 của Chính phủ về theo dõi tình hình thi hành pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-10298.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2014-06-02",
+  "files": [
+    {
+      "name": "2014_557 + 558-14_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRspqRQm65yCjZ5DytgnG8_P5BTInWYwK1rkuSb5zwVWI_opT1h4Wq5xRkzc8yie6P&file_name=2014_557+%2b+558-14_2014_TT-BTP.pdf",
+      "path": "raw/congbao/10302/2014_557---558-14_2014_TT-BTP.pdf",
+      "sha256": "390a39a247874c4294bfecfa6a91c5e2645eca5bd0258ce2f119621335d1d259",
+      "bytes": 416034,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

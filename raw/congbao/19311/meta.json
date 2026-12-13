@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19311",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-11-2016-ubtvqh13-19311.htm",
+  "fetched_at": "2026-12-13T14:03:42.829538616Z",
+  "page_sha256": "aeff6000068454654519fecaaff8d8a5d70044577d19c901cdbdf160440a568b",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "08/03/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "11/2016/UBTVQH13",
+    "Trích yếu": "Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-19310.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2016-03-31",
+  "files": [
+    {
+      "name": "11_2016_UBTVQH13(13857).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS5hDQajEqvZ92Mchys_B3BuP_xSxybm1WrLfUYHeo-vWyqHbolJE2FbT6FOUOArS&file_name=11_2016_UBTVQH13(13857).pdf",
+      "path": "raw/congbao/19311/11_2016_UBTVQH13-13857-.pdf",
+      "sha256": "9e3944a3f734151f1b99f285c353969b3c5698106f4d31baa5c4ab223bcd0763",
+      "bytes": 9754148,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10510",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-bkhcn-10510.htm",
+  "fetched_at": "2026-12-13T14:49:18.123337896Z",
+  "page_sha256": "49628e118421fffde6e15b1c3d14ca14fcf31607092d652d2c2e2a0409a80fc9",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/03/2015",
+    "Ngày hiệu lực": "20/04/2015",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "02/2015/TT-BKHCN",
+    "Trích yếu": "quy định việc đánh giá và thẩm định kết quả thực hiện nhiệm vụ khoa học và công nghệ không sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-10508.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2015-04-24",
+  "files": [
+    {
+      "name": "2015_523 + 524-02_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXHpjFstjxGIl-tzhKRaTKUeRPrUM95UkwlxdA85GZrQP000aTqxnCkGKp7PSv0dtWhH0eR5L_gT62oXK0Yirdg~~&file_name=2015_523+%2b+524-02_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/10510/2015_523---524-02_2015_TT-BKHCN.pdf",
+      "sha256": "50d2bc19b7826764a720bec0bb3368f5280cd9bb6feb44811e40d726a70fcbf0",
+      "bytes": 664198,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

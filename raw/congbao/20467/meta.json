@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20467",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2016-nd-cp-20467.htm",
+  "fetched_at": "2026-12-13T14:23:26.881766506Z",
+  "page_sha256": "f1adee64ed849470eaeecddfe22327f98db3fd7bfb64d2de034d1feb371edb1e",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "114/2016/NĐ-CP",
+    "Trích yếu": "quy định lệ phí đăng ký nuôi con nuôi, lệ phí cấp giấy phép hoạt động của tổ chức con nuôi nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-20465.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "114_2016_NĐ-CP(15018).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzzR-3jEir7VMUclQnrrvd-VdyHhgUspeOAkJ8KGbiSyS0DDp7NJWkDRQ3AsuJlFJ&file_name=114_2016_N%c4%90-CP(15018).pdf",
+      "path": "raw/congbao/20467/114_2016_NĐ-CP-15018-.pdf",
+      "sha256": "e503737ba62744c149c3f340137faec283146a886757b4f4ca16a7e70aaebde1",
+      "bytes": 337636,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

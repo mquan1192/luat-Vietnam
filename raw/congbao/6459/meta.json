@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6459",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-btc-6459.htm",
+  "fetched_at": "2026-12-13T14:56:49.040655369Z",
+  "page_sha256": "294b4f8868792abf292621ad842321d95790d161e3fb2da671ed38c0a7464d01",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/01/2015",
+    "Ngày hiệu lực": "17/03/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "09/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn giao dịch tài chính của doanh nghiệp theo quy định tại Điều 6 Nghị định số 222/2013/NĐ- CP ngày 31/12/2013 của Chính phủ về thanh toán bằng tiền mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-6454.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2015-02-20",
+  "files": [
+    {
+      "name": "2015_263 + 264-09_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ_tfCYBToVtysA6yKc7ENUdfAtMyKJblkbedo9PZZGsQ5YmQwpKy2loEA-05lEpj&file_name=2015_263+%2b+264-09_2015_TT-BTC.pdf",
+      "path": "raw/congbao/6459/2015_263---264-09_2015_TT-BTC.pdf",
+      "sha256": "83ff2b045874542bb618b450f460dd9571098a40e8a6c9a529b4babadd8b1770",
+      "bytes": 279584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

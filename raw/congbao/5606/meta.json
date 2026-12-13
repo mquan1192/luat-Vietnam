@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5606",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-byt-5606.htm",
+  "fetched_at": "2026-12-13T15:37:18.561052310Z",
+  "page_sha256": "59c609c502a54400a5868c4d854e7ac5788a96d53f29207aae0f0a360cf94f64",
+  "attrs": {
+    "Công báo": "617 + 618",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "41/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/617-618-13504.htm",
+  "cong_bao_title": "Công báo số 617 + 618 ngày 2011-12-10",
+  "files": [
+    {
+      "name": "2011_617 + 618-41_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSpk4rcyfUcVNtl7O13DOO-b3pLwo8GFInqs7ezkwoCTYL6mqUkijuAdvs8dHgJdp&file_name=2011_617+%2b+618-41_2011_TT-BYT.pdf",
+      "path": "raw/congbao/5606/2011_617---618-41_2011_TT-BYT.pdf",
+      "sha256": "aa669ce594c70f82c977c792038bb4c68cf7c0f32ef30a9794bb1eb1c8e1e0fd",
+      "bytes": 867889,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

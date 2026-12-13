@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21170",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2016-qd-ttg-21170.htm",
+  "fetched_at": "2026-12-13T15:29:49.468430719Z",
+  "page_sha256": "81705e3567d52d6c859c10f72560c09d96a6de5432f461a0bc8ac9be9bea114e",
+  "attrs": {
+    "Công báo": "1143+1144",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/10/2016",
+    "Ngày hiệu lực": "16/12/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2016/QĐ-TTg",
+    "Trích yếu": "về việc tiếp nhận hồ sơ, trả kết quả giải quyết thủ tục hành chính qua dịch vụ bưu chính công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11431144-21160.htm",
+  "cong_bao_title": "Công báo số 1143+1144 ngày 2016-10-31",
+  "files": [
+    {
+      "name": "45_2016_QĐ-TTg(15690).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp8xL-jABY3zHH9vzR_-Ns0XVyHDBwU5x0e4_siWxED3si6_IDyJwELeeZEMgAI8K&file_name=45_2016_Q%c4%90-TTg(15690).pdf",
+      "path": "raw/congbao/21170/45_2016_QĐ-TTg-15690-.pdf",
+      "sha256": "a64b9ef387617bed4a69ea434063b443331360c1f1015c142a8f95f61ad9331c",
+      "bytes": 351519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

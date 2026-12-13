@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14745",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2014-nd-cp-14745.htm",
+  "fetched_at": "2026-12-13T14:47:06.304196706Z",
+  "page_sha256": "2f5682bc3741c52469f841484538ec26720d5085311c30aa144c66495befe6e0",
+  "attrs": {
+    "Công báo": "1001+1002",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/11/2014",
+    "Ngày hiệu lực": "25/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "102/2014/NĐ-CP",
+    "Trích yếu": "về xử phạt vi phạm hành chính trong lĩnh vực đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10011002-14744.htm",
+  "cong_bao_title": "Công báo số 1001+1002 ngày 2014-11-26",
+  "files": [
+    {
+      "name": "2014_1001+1002-102_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzNmh99otUnz-E0ETtFesUxNVSgjE-wruE92LMYK96OS912hZumfqSgqVQOjHTl6XPHycMQiDJhM3ivZdCYtiug~~&file_name=2014_1001%2b1002-102_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/14745/2014_1001-1002-102_2014_NĐ-CP.pdf",
+      "sha256": "56ff2dacef72399621254c7ad5aa0c1a78b3b158108485ac824123aef8ed5be9",
+      "bytes": 426419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

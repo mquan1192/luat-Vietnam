@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6906",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2013-nd-cp-6906.htm",
+  "fetched_at": "2026-12-13T15:14:08.317009358Z",
+  "page_sha256": "afd82a21d46143bed1c4692e8bfbb0ca6f72015a8d6d5407bd534373f03ca819",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi Nghị định số 27/2011/ NĐ-CP ngày 09 tháng 4 năm 2011 của Chính phủ về cung cấp, khai thác, xử lý, sử dụng thông tin về hành khách trước khi nhập cảnh Việt Nam qua đường hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-6902.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2013-07-27",
+  "files": [
+    {
+      "name": "2013_437 + 438-75_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGswlSmi2qBbL1oA4HpRIs4DOxUjBBaFqEQkva70ohrdTZAmchZr0CmKvy4ekLj7e&file_name=2013_437+%2b+438-75_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6906/2013_437---438-75_2013_NĐ-CP.pdf",
+      "sha256": "0d30510d9fee57312082035d157e19545326b9339f1df3f49ed5d28f1b15764b",
+      "bytes": 314918,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28994",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2019-nd-cp-28994.htm",
+  "fetched_at": "2026-12-13T13:34:39.848484949Z",
+  "page_sha256": "2980369f8830e320a0dce70df3d1dbe7e34a2cca95ef987c93ddca1978a345fb",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/05/2019",
+    "Ngày hiệu lực": "17/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "43/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 26/2014/NĐ-CP ngày 07 tháng 4 năm 2014 của Chính phủ về tổ chức và hoạt động của Thanh tra, giám sát ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-28992.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2019-05-27",
+  "files": [
+    {
+      "name": "2019_455 + 456_43-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRONSDK3OvbrWkvEGBfwVSmVL6jo0oi-dpgAeF1IVbzhMdNtqmEj9H1NHYyU9QdGLa1IzYODyMOZYkv5jlgW_h5A~~&file_name=2019_455+%2b+456_43-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_455 + 456_43-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRONSDK3OvbrWkvEGBfwVSmR6qaBLiNAZIKwa_k65Ugm86ydBo2xauzLGVet4Qm_FjDWlaDYgfmZiqNFetsfH_mg~~&file_name=2019_455+%2b+456_43-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28994/2019_455---456_43-2019-NĐ-CP.doc",
+      "sha256": "132abc880077098b19db71e32fdb889a41d82c27be35d148a6b3cef6d94b558a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

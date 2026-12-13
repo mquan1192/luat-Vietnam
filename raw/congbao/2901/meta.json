@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2901",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-49-2012-qd-ttg-2901.htm",
+  "fetched_at": "2026-12-13T14:01:03.611012174Z",
+  "page_sha256": "c23f4aba81eba4763572f7c2e44e0ce97566e2e5ce3c4bf321a3d7d4957d93df",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/11/2012",
+    "Ngày hiệu lực": "30/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/2012/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung Điều 3 của Quyết định số 142/2009/QĐ-TTg của Thủ tướng Chính phủ về cơ chế, chính sách hỗ trợ giống cây trồng, vật nuôi, thủy sản để khôi phục sản xuất vùng bị thiệt hại do thiên tai, dịch bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-49_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7NsqhXk2C9IWqiL_Xbwhr_3f5YnUnO4TRc0phgzf0HpMm5C2Ir6vdgexom_5sHmjGyF1-1L42y8uEQvNsygTqw~~&file_name=2012_657+%2b+658-49_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2901/2012_657---658-49_2012_QĐ-TTg.pdf",
+      "sha256": "adfe5479d22190a7dba93e665aae7b59c87917f9bf695c60c1617f903df67efe",
+      "bytes": 115744,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

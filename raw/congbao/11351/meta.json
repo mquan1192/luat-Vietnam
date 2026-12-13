@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11351",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2011-tt-btc-11351.htm",
+  "fetched_at": "2026-12-13T15:28:06.283804636Z",
+  "page_sha256": "44eccf57adc3987088485cc0420b68d97c86475f54b285ec8f245f35a5672037",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "152/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế Bảo vệ môi trương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-13520.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2011-12-12",
+  "files": [
+    {
+      "name": "2011_619 + 620-152_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdV_VsYi8zbTXToZOsxIx8NMeF4Nvxhjr2-_HZKMqbAnLRp4p3SjYdwaDjXcyWFyUuIXKG4G_qFPPVx_P82gyoQ~~&file_name=2011_619+%2b+620-152_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11351/2011_619---620-152_2011_TT-BTC.pdf",
+      "sha256": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff",
+      "bytes": 317522,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

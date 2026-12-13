@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9916",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2011-nd-cp-9916.htm",
+  "fetched_at": "2026-12-13T15:01:03.491452868Z",
+  "page_sha256": "602aed4198f2285671512b8bd6237873934df9cae368af270512df441e73c111",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "83/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-12600.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2011-09-26",
+  "files": [
+    {
+      "name": "2011_511 + 512-83_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-ouPo074oCvJUYjZPjVz2i-V4nLe7oCf5ATidEab4c3ICG7_40O6-Roi5MVPmhy6&file_name=2011_511+%2b+512-83_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9916/2011_511---512-83_2011_NĐ-CP.pdf",
+      "sha256": "40f9b153f1fac64673ab1dd192acc1cc121261f0d74170536309d4b3bbaf88a0",
+      "bytes": 557726,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

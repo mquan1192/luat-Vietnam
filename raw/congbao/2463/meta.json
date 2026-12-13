@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2463",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2010-nd-cp-2463.htm",
+  "fetched_at": "2026-12-13T15:33:35.027079370Z",
+  "page_sha256": "4501b94d4161a15f37aaee6a960ad04425b1bf3add8d397eda874c79578ca98e",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/11/2010",
+    "Ngày hiệu lực": "10/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "111/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-5422.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2010-12-04",
+  "files": [
+    {
+      "name": "2010_713 + 714-111_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwx2I9Ry7C8ncdFHhx21WA-kGaHox_I_NoaifEslrb8YTaS1Vgbp0NCoj7plEfdzp&file_name=2010_713+%2b+714-111_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2463/2010_713---714-111_2010_NĐ-CP.pdf",
+      "sha256": "e38cd3b4f34c2cb924496dfd7fae276cf08ba6035cdeafe5795e88e093ecd222",
+      "bytes": 321510,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9906",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2013-tt-bct-9906.htm",
+  "fetched_at": "2026-12-13T15:13:49.183134766Z",
+  "page_sha256": "9be83c1368dc7ac2fe1fa49541ade75349a44e60a490f8d21355503021691dc9",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "27/2013/TT-BCT",
+    "Trích yếu": "quy định về Kiểm tra hoạt động điện lực và sử dụng điện, giải quyết tranh chấp hợp đồng mua bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-9904.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2013-12-02",
+  "files": [
+    {
+      "name": "2013_849 + 850-27_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREcFiaGmV1j6JyS8ZqZM8FPbT6fUPIim8fLFisQLYUkn-MXMxhbgGzF1v0ZFnKryo&file_name=2013_849+%2b+850-27_2013_TT-BCT.pdf",
+      "path": "raw/congbao/9906/2013_849---850-27_2013_TT-BCT.pdf",
+      "sha256": "a15f233b28707665a78eb5c3e93eeaccbeb24284cff0efde294c4966bddbcd6f",
+      "bytes": 695604,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

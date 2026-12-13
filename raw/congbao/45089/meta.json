@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45089",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2025-nd-cp-45089.htm",
+  "fetched_at": "2026-12-13T12:38:45.113448785Z",
+  "page_sha256": "cf7067a4d14aece056ca23eb4751d507c5303b6b0f0a6c8ad051751e4329777e",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "140/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-45088.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_787 + 788_140-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoKhFcCoD8f2vWqpmOd4jIxMdfF3sb34CFPinYBblS_supKJNeZrzOvY23Zw4uaxSBo3DJHXMzAdWPAFHjOVnbw~~&file_name=2025_787+%2b+788_140-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_787 + 788_140-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoKhFcCoD8f2vWqpmOd4jI0q32vz15iBVyB5O540hB5Uvj7qN0DJzo1-BFP88lVYLQyo9AZYO2ipKlPWQcyaUIw~~&file_name=2025_787+%2b+788_140-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45089/2025_787---788_140-2025-NĐ-CP.doc",
+      "sha256": "653d14be80fffd65270d26600d560975180150cd0ff9585e41f07434d2aa5e85",
+      "bytes": 376832,
+      "content_type": "application/msword"
+    }
+  ]
+}

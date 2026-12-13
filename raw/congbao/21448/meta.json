@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-199-2016-tt-btc-21448.htm",
+  "fetched_at": "2026-12-13T15:11:09.408222116Z",
+  "page_sha256": "b87d3aaa8a61f7b9ef9a77fedcd24ed82a8e0a240c8c7a388873ec229159581b",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "199/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý lệ phí cấp giấy chứng nhận bảo đảm chất lượng, an toàn kỹ thuật đối với máy, thiết bị, phương tiện giao thông vận tải có yêu cầu nghiêm ngặt về an toàn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "199_2016_TT-BTC(15971).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHsWekZGYMj-2fxMyz19oz47Z4VO4FoBBBW-NL_vcv86vCe3My8q8YK6DmCEoGFha&file_name=199_2016_TT-BTC(15971).pdf",
+      "path": "raw/congbao/21448/199_2016_TT-BTC-15971-.pdf",
+      "sha256": "2a0aa119b9eb8dfe57d51a6cf17d6b68fe2273a6551844df9d0119c227cacdd1",
+      "bytes": 288048,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

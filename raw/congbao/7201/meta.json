@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7201",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2013-nd-cp-7201.htm",
+  "fetched_at": "2026-12-13T15:07:39.123741506Z",
+  "page_sha256": "66b927184a912dcbda4cd7af4234ee2b331dd27139663df96ff700a2581d12b5",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/08/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "88/2013/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-7198.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2013-08-12",
+  "files": [
+    {
+      "name": "2013_473 + 474-88_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDnCDaiKc3ST7SW1JRf_HtLK4Y4ostUbGS0d4lJgn56xY7o87L9O5SQTYuL_IjbyA&file_name=2013_473+%2b+474-88_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7201/2013_473---474-88_2013_NĐ-CP.pdf",
+      "sha256": "ede875c70eebdd0d8420aa3f25071b62e0f59f444b8e8a2f670d22b396ee0268",
+      "bytes": 335868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

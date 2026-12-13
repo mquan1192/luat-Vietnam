@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "41584",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-33-2024-nd-cp-41584.htm",
+  "fetched_at": "2026-12-13T12:55:13.818199565Z",
+  "page_sha256": "d903e3e2b90417e13d5def9920e8839accb1b4e9d402cf3de6f66129f7c1f143",
+  "attrs": {
+    "Công báo": "499 + 500 , 501 + 502",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/03/2024",
+    "Ngày hiệu lực": "19/05/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "33/2024/NĐ-CP",
+    "Trích yếu": "quy định việc thực hiện Công ước Cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-41583.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2024-04-12",
+  "files": [
+    {
+      "name": "2024_499 + 500_33-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcd9UP7x1TboJn8t0uqEW-oY_Jxy4hA5ZTs7HHc4Novk4FcqTxQ0SD7V_dfaCQbZ7ns8v13M05GPGHhfLCU7WlQ~~&file_name=2024_499+%2b+500_33-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_499 + 500_33-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcd9UP7x1TboJn8t0uqEW-thgTxFDnQWmXbLPpkOcWAFyTCCuiZokTlioiGfO00LYBy48YQwbtpFsQUEIjJFeYg~~&file_name=2024_499+%2b+500_33-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/41584/2024_499---500_33-2024-NĐ-CP.doc",
+      "sha256": "0406ed1bb40d80a77a6b22183dccbb47864584d3642ef5569f4a12318a02bbc3",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_501 + 502_33-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcd9UP7x1TboJn8t0uqEW-k1VSbvFvrols-exjKKzCz6OlGi21kqFPq_DfL_-DKO5JFyDgsQsT8_WqBUVYLLmIQ~~&file_name=2024_501+%2b+502_33-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_501 + 502_33-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcd9UP7x1TboJn8t0uqEW-sAn31nTGmFWBmUOqBxMTsMrT1D-zfGrO0LSXw9_mUDekD2QoqWmabZJSwUTcLZsQA~~&file_name=2024_501+%2b+502_33-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/41584/2024_501---502_33-2024-NĐ-CP.doc",
+      "sha256": "516a8a11a8d08b2eadb5c436cc8a9b7fb4a10b0ce7f6444b032929e7b2234e39",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

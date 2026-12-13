@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9017",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-474-qd-ttg-9017.htm",
+  "fetched_at": "2026-12-13T15:01:14.610421337Z",
+  "page_sha256": "a09ae9c7ecb777b17a1875598ac0af5f3d6e3bd79a4b5ead1b66207908363ba9",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "31/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "474/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Đường sắt Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-9008.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2011-04-15",
+  "files": [
+    {
+      "name": "2011_197 + 198-474_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCFFnzvmcWnxJuRTT37BF1yNEK6LhE0NDs0iRN_msrcOk8MS_e18zRFxICBbAsf1k&file_name=2011_197+%2b+198-474_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9017/2011_197---198-474_QĐ-TTg.pdf",
+      "sha256": "6531728d3f490ee8f17927432f934dd8cf6bc6ccb355247d698d23e23b8c3444",
+      "bytes": 1810972,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

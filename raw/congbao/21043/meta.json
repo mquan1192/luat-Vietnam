@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21043",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-138-2016-nd-cp-21043.htm",
+  "fetched_at": "2026-12-13T14:04:52.469671501Z",
+  "page_sha256": "c4291bccd9d9175a115e358a28e1c8ddb9a1db0c330331ccee5ee6df33fb2a42",
+  "attrs": {
+    "Công báo": "1097+1098",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2016",
+    "Ngày hiệu lực": "01/10/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "138/2016/NĐ-CP",
+    "Trích yếu": "ban hành Quy chế làm việc của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10971098-21041.htm",
+  "cong_bao_title": "Công báo số 1097+1098 ngày 2016-10-10",
+  "files": [
+    {
+      "name": "138_2016_NĐ-CP(15573).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjwRleByIrIXKpVTEko0VoigJJ1h6HsxEiGTzopVC5Abs8g5Yt5yb2gJCyoWgiMMW&file_name=138_2016_N%c4%90-CP(15573).pdf",
+      "path": "raw/congbao/21043/138_2016_NĐ-CP-15573-.pdf",
+      "sha256": "98c53ce66a891a965215f39a47fac03c5e2c396b6235183b426abda38575a9d7",
+      "bytes": 900763,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

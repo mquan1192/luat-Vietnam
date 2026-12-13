@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24940",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2017-nd-cp-24940.htm",
+  "fetched_at": "2026-12-13T13:51:06.171302521Z",
+  "page_sha256": "7dbbb26e6bf463bba13dfc719d62a57f6eb0179b2377eed04530e2e170b64ced",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/10/2017",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "118/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-24939.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2017-11-01",
+  "files": [
+    {
+      "name": "2017_807 + 808_118-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xYe5vLRx5xkOYo5s74IFKznrMmdL8J4UuGEdxnh3HGs0Hta-mPAv9dvdgnDRKBAz2Niea5uXH0QNJSfhg61DA~~&file_name=2017_807+%2b+808_118-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_807 + 808_118-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xYe5vLRx5xkOYo5s74IFPYumSCdtG7lujaq1Y9C1-nYX_7M-LxMGHm6V1xsTVQJSWQrm-yw59_5Yetz-PFEzQ~~&file_name=2017_807+%2b+808_118-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24940/2017_807---808_118-2017-NĐ-CP.doc",
+      "sha256": "9d35330b833fb117f8bfa191841e9350c874570da30868f87938e4d8e0963e08",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

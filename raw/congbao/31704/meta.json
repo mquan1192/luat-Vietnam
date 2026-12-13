@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31704",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2020-nd-cp-31704.htm",
+  "fetched_at": "2026-12-13T13:25:40.369018727Z",
+  "page_sha256": "a1e7196de563a286ebee619da486a00016454153f69fab36400e7166ec4b3b5c",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "83/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 156/2018/NĐ-CP ngày 16 tháng 11 năm 2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-31703.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2020-07-30",
+  "files": [
+    {
+      "name": "2020_729 + 730_83-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSitM5VXiOT096cdh1uElMR6EhGyNlreIB4H1fR8CJeuZNz0Ygo-_JDreSiOqkGfNwvZUUCHvrEjt1lbHUyHJfQ~~&file_name=2020_729+%2b+730_83-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_729 + 730_83-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSitM5VXiOT096cdh1uElMXF870ZUh8QGpavidFEdLTRVzb8ZSIqZ_qBwkvc5hh65bafQHd3iQuVN3Gn_nPd_XA~~&file_name=2020_729+%2b+730_83-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31704/2020_729---730_83-2020-NĐ-CP.doc",
+      "sha256": "aca5479e672ed300be4dddf716b00fe4c19b1c80b9f831245bec206d86347f4e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

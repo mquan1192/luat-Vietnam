@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11821",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-95-2014-tt-bqp-11821.htm",
+  "fetched_at": "2026-12-13T15:05:27.605079239Z",
+  "page_sha256": "381b268b9e93ea4e6c5275f90d862d6c37b56f7cf3bc4321634e5b59a132f7e0",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2014",
+    "Ngày hiệu lực": "25/08/2014",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "95/2014/TT-BQP",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 120/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực quốc phòng, cơ yếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-11811.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2014-07-24",
+  "files": [
+    {
+      "name": "2014_707 + 708-95_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNNDk1N_HYoOHwZPvB4ViTj5UTA6HYnRO5GrzoToISHjmTe2Me--zoViEBAGRXoQc&file_name=2014_707+%2b+708-95_2014_TT-BQP.pdf",
+      "path": "raw/congbao/11821/2014_707---708-95_2014_TT-BQP.pdf",
+      "sha256": "1edc8f727e6657f2bdea91dace33ee65538686b894cc1c8c9c88813657d19aaf",
+      "bytes": 352052,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

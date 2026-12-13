@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27025",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2018-nd-cp-27025.htm",
+  "fetched_at": "2026-12-13T13:42:33.613057650Z",
+  "page_sha256": "8180746f96d7681cd7527ed1f777e58b6e0944192fc8e138f76a2d9f7815340f",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "88/2018/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-27024.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2018-08-06",
+  "files": [
+    {
+      "name": "2018_837 + 838_88-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROlNLUvst5qbIIJ6iU33ch7jMY_0vbDvVST705jrXSQWY6vte-bsIyLvOIZMGb5p8aayy3lk8jTj94no9uU0QKg~~&file_name=2018_837+%2b+838_88-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_837 + 838_88-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROlNLUvst5qbIIJ6iU33ch2I5hp9mcGhL0xFs4wpZEcUtXaJUWjQfypbcNIv6afxzj-JFowzhFqjyoe_tZh0G9g~~&file_name=2018_837+%2b+838_88-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27025/2018_837---838_88-2018-NĐ-CP.doc",
+      "sha256": "b7a7bb44e05aeb32abf6b4277687765c0c825685b541426b0dcf736a1a674659",
+      "bytes": 545792,
+      "content_type": "application/msword"
+    }
+  ]
+}

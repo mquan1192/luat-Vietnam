@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20116",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2016-nd-cp-20116.htm",
+  "fetched_at": "2026-12-13T14:26:22.893000151Z",
+  "page_sha256": "ebf41a76c86764391594a1e52ac553d4413fcb3f5be20a10cd5e8f31b9e4c689",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện sản xuất, kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-20110.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "67_2016_NĐ-CP(14609).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2r9QF4owmcMZY5cKpBUbVFRbk-zs1xOc6CtahF3h24s6IFeoD2_lpeEIUGdHRklT&file_name=67_2016_N%c4%90-CP(14609).pdf",
+      "path": "raw/congbao/20116/67_2016_NĐ-CP-14609-.pdf",
+      "sha256": "8b543fdedeb3acffb44d58958dfaa9984992ac4f10bdc2317dc799f7d38794d2",
+      "bytes": 333431,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

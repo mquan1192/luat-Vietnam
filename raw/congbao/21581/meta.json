@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21581",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-289-2016-tt-btc-21581.htm",
+  "fetched_at": "2026-12-13T15:08:22.596262620Z",
+  "page_sha256": "9fd87d50f81b84c6cdc88d79ac5fb28bab9658725060a8cce7eb9ed2e026aae3",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "289/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực điện ảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "289_2016_TT-BTC(16085).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5UHRm7oyehFSrGx7aioy8AxtVdZ1tTDIdZQ8qZlKUnPqG_NxseBgTATr28EOryT7&file_name=289_2016_TT-BTC(16085).pdf",
+      "path": "raw/congbao/21581/289_2016_TT-BTC-16085-.pdf",
+      "sha256": "ac641a3a6f99ca884e2aabd3e899215230e5d06e4bd97233de9485b49459525b",
+      "bytes": 305007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

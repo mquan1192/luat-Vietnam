@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10716",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2015-tt-btc-10716.htm",
+  "fetched_at": "2026-12-13T14:56:16.052952760Z",
+  "page_sha256": "ebd7ddff10bfbea2c95bb415bdc961fdc07cd9f3f4bab57419849929d55435a3",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/04/2015",
+    "Ngày hiệu lực": "23/05/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "46/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định kinh doanh thương mại cá tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-10714.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2015-05-01",
+  "files": [
+    {
+      "name": "2015_533 + 534-46_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQAe1urnGKpj22fz8Hvp6U0YjoIIznIhrbbcxBONOif9CrGMapkU2WX-O408qSAtE&file_name=2015_533+%2b+534-46_2015_TT-BTC.pdf",
+      "path": "raw/congbao/10716/2015_533---534-46_2015_TT-BTC.pdf",
+      "sha256": "fe1e97336ec06bbeefe0eb6461c9181f4211fb43685e754591adc8adf3b540df",
+      "bytes": 301336,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

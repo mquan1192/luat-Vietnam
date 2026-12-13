@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2383",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2010-nd-cp-2383.htm",
+  "fetched_at": "2026-12-13T15:37:04.850628382Z",
+  "page_sha256": "5acd66117d125c2109de31a29f6672de44f105f82e320eaa9c9e416a5474e060",
+  "attrs": {
+    "Công báo": "540 + 541",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/08/2010",
+    "Ngày hiệu lực": "22/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "93/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi một số điều của Nghị định số 24/2010/NĐ-CP ngày 15 tháng 3 năm 2010 của Chính phủ quy định về tuyển dụng, sử dụng và quản lý công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/540-541-2382.htm",
+  "cong_bao_title": "Công báo số 540 + 541 ngày 2010-09-12",
+  "files": [
+    {
+      "name": "2010_540 + 541-93_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIeQPan_RoccDMzm3NcBLJ2OctOI7MfEMcbyEKpuoJzwZom3e4hDQfTDxd3aJpvEy&file_name=2010_540+%2b+541-93_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2383/2010_540---541-93_2010_NĐ-CP.pdf",
+      "sha256": "2ae212118a1ca6735d82368530662916f98b560dee61f74e8c6c908483722355",
+      "bytes": 272828,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

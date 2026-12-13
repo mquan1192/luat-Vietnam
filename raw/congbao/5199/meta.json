@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5199",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2015-nd-cp-5199.htm",
+  "fetched_at": "2026-12-13T14:44:38.905115191Z",
+  "page_sha256": "1c4935a507539540fd0f9aac987cbe553b62339360bc316f817c7f8c4026ceb5",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/01/2015",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số nội dung của Bộ luật Lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-5193.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2015-01-30",
+  "files": [
+    {
+      "name": "2015_171 + 172-05_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA9FHzv4280BgRLohCbO5wIS-V4JRt5zNDDAHVYo1ICipzlcdmv6BrghnUfnwrYii&file_name=2015_171+%2b+172-05_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5199/2015_171---172-05_2015_NĐ-CP.pdf",
+      "sha256": "c7009d1a1341eec6171d8cd0cbd053a0669e01308301207142d65e35412dbb95",
+      "bytes": 450223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

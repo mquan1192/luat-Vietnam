@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469314",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2026-nd-cp-469314.htm",
+  "fetched_at": "2026-12-13T12:19:59.943226828Z",
+  "page_sha256": "5b5c4fac3a09fbd05673f782fe3f79980bb2f33acf65dc59bbc9d6dee645647b",
+  "attrs": {
+    "Công báo": "234",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "03/04/2026",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "103/2026/NĐ-CP",
+    "Trích yếu": "Quy định về đầu tư ra nước ngoài"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/234-47151.htm",
+  "cong_bao_title": "Công báo số 234 ngày 2026-04-20",
+  "files": [
+    {
+      "name": "2026_234_103/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwJnbZY9f9P7omjBgaRRWDFsyGjtbVGm1HE6Mpdyr8hCKiba9mWH1o-gK_qq-X5Hg6g~~&file_name=2026_234_103%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469314/2026_234_103-2026-NĐ-CP.docx",
+      "sha256": "22540d98cf2b11e872b51c09ee7e4adb9cadb880b39a63806b13d11fb17b9fda",
+      "bytes": 88359,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_234_103/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwMAZdzZ9rSVENzpDqPJYA0q03BiIr5PuyRoHztaEx3CN7Wm62-aV3VL3NJ6WqehSWg~~&file_name=2026_234_103%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

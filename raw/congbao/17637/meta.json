@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17637",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-122-2015-tt-btc-17637.htm",
+  "fetched_at": "2026-12-13T14:56:02.848115156Z",
+  "page_sha256": "608b4e5392b2d77afa0203fe96aa51c8bc3b8db387a2c1c1b50d4bad46ca6e2c",
+  "attrs": {
+    "Công báo": "1047+1048",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2015",
+    "Ngày hiệu lực": "04/10/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "122/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km42+730 Quốc lộ 6."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10471048-17636.htm",
+  "cong_bao_title": "Công báo số 1047+1048 ngày 2015-10-17",
+  "files": [
+    {
+      "name": "2015_1047+1048-122_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXrXjFtU7Gb9-yju8dLijyX0lgbH7Ws5tzA3DdunwwOzLNWHq7zaCk-u2noGRD2GHOY5ofryvbcbNumpW4aH_nw~~&file_name=2015_1047%2b1048-122_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17637/2015_1047-1048-122_2015_TT-BTC.pdf",
+      "sha256": "ca3748bdb140e81bd0f931fa7c71ef303572722147467452f31307a7fee0e235",
+      "bytes": 289275,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

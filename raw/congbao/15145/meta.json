@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15145",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2012-tt-btc-15145.htm",
+  "fetched_at": "2026-12-13T15:35:33.176185710Z",
+  "page_sha256": "c626f880042b603ab0258fd210ffc302a81aea8cde2a60b65db6a1ee8cf70106",
+  "attrs": {
+    "Công báo": "269 + 270",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "33/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý sử dụng lệ phí trong lĩnh vực xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/269-270-15141.htm",
+  "cong_bao_title": "Công báo số 269 + 270 ngày 2012-03-20",
+  "files": [
+    {
+      "name": "2012_269 + 270-33_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtghhA3D8r8hrOj9EkYLTWa0qB5dm4lvTbYI7MdkIXsSo2UzuNLT6awgsU9AJicvWYEDGSLf13B78jkQt4Dpa6g~~&file_name=2012_269+%2b+270-33_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15145/2012_269---270-33_2012_TT-BTC.pdf",
+      "sha256": "c84902927d44d9fa75f2bf5dbc38c9a5cfbfdbd1551df1881c787ea544a669e0",
+      "bytes": 232573,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

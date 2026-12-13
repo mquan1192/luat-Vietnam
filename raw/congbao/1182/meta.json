@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1182",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2011-nd-cp-1182.htm",
+  "fetched_at": "2026-12-13T15:05:25.451641199Z",
+  "page_sha256": "748b593082050c0aed539b007aba9d2f4c87270437154a41a8bcb5e9b78c4e1a",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về thức ăn chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-08_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQeDn2N3kEFy611r5Udv1Xcn8bKtmnAjktOpzwmdd2cjIoaf5ebWuPNk1MOyqAYog&file_name=2011_83+%2b+84-08_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1182/2011_83---84-08_2011_NĐ-CP.pdf",
+      "sha256": "b0f6a58e9553c48f28fd48382a47da338595bebdde7b327186d1de63c3a2a5b6",
+      "bytes": 447601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

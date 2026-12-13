@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32952",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-159-2020-nd-cp-32952.htm",
+  "fetched_at": "2026-12-13T13:21:40.905228957Z",
+  "page_sha256": "cd091b2e43389b37bd2b1af0334efcb1974872414c5273dcf160f8b5e61c7ea2",
+  "attrs": {
+    "Công báo": "93 + 94",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "31/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "159/2020/NĐ-CP",
+    "Trích yếu": "về quản lý người giữ chức danh, chức vụ và người đại diện phần vốn nhà nước tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-32951.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2021-01-20",
+  "files": [
+    {
+      "name": "2021_93 + 94_159-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvq9y7qea1XIwUmsMMB7hc4LP1y594G9Uj3tNi4a7QLkDz6ztaiSW66vWpgxWs8Zp7n12a5Nquw2s0idia6dFA~~&file_name=2021_93+%2b+94_159-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_93 + 94_159-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvq9y7qea1XIwUmsMMB7hXIlaxhaW53l8YeLmq7zLVs8cgttH4aoAU1-vWDdjLOG0Ua2_IP_C-3dPHsMSMLwsg~~&file_name=2021_93+%2b+94_159-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32952/2021_93---94_159-2020-NĐ-CP.doc",
+      "sha256": "7cf99ac2bbf7649533ba6d39b29748de9ef716790f305e1d564c94bc180052b1",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

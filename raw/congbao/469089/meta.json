@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469089",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2026-nd-cp-469089.htm",
+  "fetched_at": "2026-12-13T12:21:28.038711239Z",
+  "page_sha256": "bda3e7b357d463b00f8fd1fed8b62cd91385923aca4dcbd487a88e826602c99c",
+  "attrs": {
+    "Công báo": "160",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/03/2026",
+    "Ngày hiệu lực": "09/03/2026",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "70/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Quy hoạch"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/160-47074.htm",
+  "cong_bao_title": "Công báo số 160 ngày 2026-03-26",
+  "files": [
+    {
+      "name": "2026_160_70/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwwKtCcTW4GW0WXgfarZR_r4cfxY7PVzxRsYQ0DJiAYnpNVROnFT4lLKRp9uhkX5f-FeUaRymHED_4p5korC44Sw~~&file_name=2026_160_70%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469089/2026_160_70-2026-NĐ-CP.docx",
+      "sha256": "ade818f6bae356a89863c114e59c74da63acc391b78d9b344aaf4265a44bab65",
+      "bytes": 227417,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_160_70/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwwKtCcTW4GW0WXgfarZR_r53y3CySZs-sx9HxgikJUAOjJ0K3ekvkvn3WaKtHsahVIAtrh9PF8HapHUl3N43yCg~~&file_name=2026_160_70%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

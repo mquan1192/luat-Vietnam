@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469862",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-237-2026-nd-cp-469862.htm",
+  "fetched_at": "2026-12-13T12:14:47.038847664Z",
+  "page_sha256": "5a84b00446fbab6224e67f9d8d0a99dbc79898b993bc8012d8ce1d8f647dba28",
+  "attrs": {
+    "Công báo": "376",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "237/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Báo chí"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/376-47296.htm",
+  "cong_bao_title": "Công báo số 376 ngày 2026-07-08",
+  "files": [
+    {
+      "name": "2026_376_237/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAl4X1f-1qE95nKQ99_CJjYyCNc_fS5jJY14Z6lu2MEtH9ZLKqYltI7gjZa1KcwThlsR0uLBVcxo1jhTqLXUhw~~&file_name=2026_376_237%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469862/2026_376_237-2026-NĐ-CP.docx",
+      "sha256": "20f1a246f2093291cc5a472153a84a18c188bb54d465a6435e9fc5c1c9c059b7",
+      "bytes": 101145,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_376_237/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAl4X1f-1qE95nKQ99_CJqgpfn9j3oLf-6LTtp7Lrf2hga5BuE7TC8NESuGMyqasi4i8KUzwuY3Yin_ShCgZ9g~~&file_name=2026_376_237%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

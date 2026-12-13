@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5493",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2012-nd-cp-5493.htm",
+  "fetched_at": "2026-12-13T15:21:49.408865744Z",
+  "page_sha256": "c663bf03ef50c70271dc969caabe259aba6893573aa1fcfd9e01d792e47be79b",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "01/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 85/2009/NĐ-CP ngày 15 tháng 10 năm 2009 của Chính phủ hướng dẫn thi hành Luật đấu thầu và lựa chọn nhà thầu xây dựng theo Luật Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-16782.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2012-09-24",
+  "files": [
+    {
+      "name": "2012_601 + 602-68_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPYoArHGGw2wfDLKP_Bz4XveeihUglqK-A9XfrjFveB0X2u6In6Om5JMTPch1Uzwt&file_name=2012_601+%2b+602-68_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5493/2012_601---602-68_2012_NĐ-CP.pdf",
+      "sha256": "e15ddca5fce81b4cc4dd5cc6537530525ea998372fdeeea37d45e008a885682c",
+      "bytes": 238964,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

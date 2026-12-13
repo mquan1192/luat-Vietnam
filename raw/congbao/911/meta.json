@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "911",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-418-qd-ttg-911.htm",
+  "fetched_at": "2026-12-13T14:57:35.935774947Z",
+  "page_sha256": "841549a61d868377e93c1bbc05165859eb83ba0d421357405e7eff47e2fbb33a",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/03/2011",
+    "Ngày hiệu lực": "21/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "418/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-8874.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2011-04-02",
+  "files": [
+    {
+      "name": "2011_167 + 168-418_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJGH12xfe9WiVJ__jIgftdOX5CGFpXYLjvXUgQUqmsuq41g8a64DZH80kzSjhpzEK&file_name=2011_167+%2b+168-418_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/911/2011_167---168-418_QĐ-TTg.pdf",
+      "sha256": "027f3df10ec38e50d66475b313e0be5b1b6ce258edce7a46695a54e66061dbb2",
+      "bytes": 1789425,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

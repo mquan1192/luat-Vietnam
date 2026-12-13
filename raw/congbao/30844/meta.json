@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30844",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-32-2020-nd-cp-30844.htm",
+  "fetched_at": "2026-12-13T13:29:07.816373575Z",
+  "page_sha256": "178d44dd4bf58a7efc868704f94ccecb2983483e9f8603d046d5d58da9feaf1c",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "32/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 59/2012/NĐ-CP ngày 23 tháng 7 năm 2012 của Chính phủ về theo dõi tình hình thi hành pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-30841.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2020-03-12",
+  "files": [
+    {
+      "name": "2020_277 + 278_32-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2GgDDAixvMLGmm7pzhCGNKgKGylM796mHhSuEfeDysiTquwEeq2Vi8Mb8x_9ckQ6AIU41fEHQI6hZ8a73wXprw~~&file_name=2020_277+%2b+278_32-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_277 + 278_32-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2GgDDAixvMLGmm7pzhCGNKPAEyU9hLkerthJyTGwCYsDsNJY7RVNegSKkB0UuC7-1itlH0VMwmWF2jMTkj9uuA~~&file_name=2020_277+%2b+278_32-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30844/2020_277---278_32-2020-NĐ-CP.doc",
+      "sha256": "cebba690c62afdd253bcdb61ffd0f33df7180c23c7c9665f9ab059bd07020ee8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

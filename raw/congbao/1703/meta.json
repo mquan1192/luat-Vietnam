@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-06-2013-ttlt-ubdt-btc-1703.htm",
+  "fetched_at": "2026-12-13T15:14:52.285790214Z",
+  "page_sha256": "7558bb783c95e0313e1cd1991600fd1155c03b78ce83d20ae222c45577a3fdc0",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "10/02/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP - SƠN PHƯỚC HOAN",
+    "Số, ký hiệu": "06/2013/TTLT-UBDT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 33/2013/QĐ-TTg ngày 04/6/2013 của Thủ tướng Chính phủ về việc tiếp tục thực hiện Chính sách hỗ trợ di dân thực hiện định canh định cư cho đồng bào dân tộc thiểu số đến năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-1689.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_67 + 68-06_2013_TTLT-UBDT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY3wFdn1UX7Wzrhw3JqOTmqQTMTQkB6C0vK9x4NeMM6oK9cJQFJbwR9Onw0Qg-Y_UBYykAE4qLxQBfeh751mkSQ~~&file_name=2014_67+%2b+68-06_2013_TTLT-UBDT-BTC.pdf",
+      "path": "raw/congbao/1703/2014_67---68-06_2013_TTLT-UBDT-BTC.pdf",
+      "sha256": "37612463b1e53f42556be6a0c331d57ab373ff2a2ff9fb365a9e58215c4d7a65",
+      "bytes": 338089,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20137",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-20137.htm",
+  "fetched_at": "2026-12-13T14:31:01.336193696Z",
+  "page_sha256": "47b7f21fbf1e2dd8afbe18e002938241088e5bc5c8dae66bbe78c49366f31b34",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/NQ-CP",
+    "Trích yếu": "về những nhiệm vụ, giải pháp chủ yếu đẩy nhanh tiến độ thực hiện và giải ngân kế hoạch vốn đầu tư công năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-20126.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "60_NQ-CP(14624).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMpn1kIHJUAhg_O9py8Ml3jmL8rRx31v1A3GsV26lpPIUq-_rSTjq5rGgAxSzIhgA&file_name=60_NQ-CP(14624).pdf",
+      "path": "raw/congbao/20137/60_NQ-CP-14624-.pdf",
+      "sha256": "4770d538e781c754ff013ef18272ebc9188434115b234f4bf80384a566e2201e",
+      "bytes": 325627,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

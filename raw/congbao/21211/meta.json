@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-154-2016-tt-bqp-21211.htm",
+  "fetched_at": "2026-12-13T14:44:40.410496367Z",
+  "page_sha256": "738aab1114c4dcd4371b471a77800cdf733925e8bd5436f463bf6574033ac0e4",
+  "attrs": {
+    "Công báo": "1159+1160",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2016",
+    "Ngày hiệu lực": "28/12/2016",
+    "Người ký": "TRUNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "154/2016/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện chính sách đối với người lao động dôi dư khi sắp xếp lại công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11591160-21206.htm",
+  "cong_bao_title": "Công báo số 1159+1160 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "154_2016_TT-BQP(15735).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwdmmpoHhNqXgzyggQuVz4i_42xXcQb1ioWCKQtzw-ainzZiHNPBq4sSDifc5VTns&file_name=154_2016_TT-BQP(15735).pdf",
+      "path": "raw/congbao/21211/154_2016_TT-BQP-15735-.pdf",
+      "sha256": "1b0c54741e185b91ff37dff9e76ef36901f40818ea1cd419a01deeea14f4a9f1",
+      "bytes": 25578115,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

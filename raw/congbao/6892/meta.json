@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6892",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2013-nd-cp-6892.htm",
+  "fetched_at": "2026-12-13T14:42:46.318852821Z",
+  "page_sha256": "3079ec4f05abcb6730b708b867050e0a3fd5d0df6582af8621d687b219e1b449",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/09/2013",
+    "Ngày hiệu lực": "20/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "101/2013/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-7908.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2013-09-16",
+  "files": [
+    {
+      "name": "2013_569 + 570-101_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZDTXZ9DhYuL_iKIgVs4EFlcSNmgq12fy03KJif60mZAJj0XiQd1mLsHFs5o3PATX&file_name=2013_569+%2b+570-101_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6892/2013_569---570-101_2013_NĐ-CP.pdf",
+      "sha256": "a6a69c27300b5cb366cd67697e5030568333febd433eb18f8c4d9c88347d62fd",
+      "bytes": 494659,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20010",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-36-2016-nd-cp-20010.htm",
+  "fetched_at": "2026-12-13T14:28:32.146328025Z",
+  "page_sha256": "1e297971cf94eefe8874527e4bcd64fd2433cc40f3161152320c0d3b8ee9e086",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "36/2016/NĐ-CP",
+    "Trích yếu": "về quản lý trang thiết bị y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-20009.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "36_2016_NĐ-CP(14463).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2A_f0poc9aHvl4rAKi7WzWDQjtzFl4_J8TmKaCb7r21fozUElyIa1GW3IEp_xM93&file_name=36_2016_N%c4%90-CP(14463).pdf",
+      "path": "raw/congbao/20010/36_2016_NĐ-CP-14463-.pdf",
+      "sha256": "f9465db22fe4a7940948da531715a89bf0465a481db8707e83653e6939634770",
+      "bytes": 843953,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

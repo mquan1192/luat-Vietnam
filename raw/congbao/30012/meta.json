@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30012",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2019-nd-cp-30012.htm",
+  "fetched_at": "2026-12-13T13:31:04.754777802Z",
+  "page_sha256": "f326c23ab91e9faaf9e63be4f4dfe8f80b5120e3c34f630948aa305cdaa73ed9",
+  "attrs": {
+    "Công báo": "925 + 926",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/11/2019",
+    "Ngày hiệu lực": "06/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "92/2019/NĐ-CP",
+    "Trích yếu": "biểu thuế nhập khẩu ưu đãi đặc biệt để thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2019 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/925-926-30011.htm",
+  "cong_bao_title": "Công báo số 925 + 926 ngày 2019-12-04",
+  "files": [
+    {
+      "name": "2019_925 + 926_92-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3W1k3bmVTZLUfdtuYPiZSBJw5V7VPIJpJ-caESxbaZ1Ld41UtoAIWnnfE4njkjw5P1towOlw5lkZtuwXVVxwsg~~&file_name=2019_925+%2b+926_92-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_925 + 926_92-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3W1k3bmVTZLUfdtuYPiZSIrKf6nu9LvKgbmAKz4BTRUo8Bf-K7YMgbaIGklkuq2KCGOHYQDB_4yPFTnsCuAWGQ~~&file_name=2019_925+%2b+926_92-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30012/2019_925---926_92-2019-NĐ-CP.doc",
+      "sha256": "7625dd52dbc2533356cccca9ef5295c918d308ea8b184154687869fcadea0545",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-187-2016-tt-btc-21492.htm",
+  "fetched_at": "2026-12-13T15:11:07.861817121Z",
+  "page_sha256": "0bfbf332c3d68cbfaef8376ea5f9a86cf49501a12769125e12ffeb3164d21e46",
+  "attrs": {
+    "Công báo": "1235+1236",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "187/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí khai thác và sử dụng dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12351236-21489.htm",
+  "cong_bao_title": "Công báo số 1235+1236 ngày 2016-12-16",
+  "files": [
+    {
+      "name": "187_2016_TT-BTC(16017).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlWwDCiiwsHnN1agnQko7gUTrnM0BsRJXzBIya9HK7mc-si3M_Wr03U3HaUH2r0pQ&file_name=187_2016_TT-BTC(16017).pdf",
+      "path": "raw/congbao/21492/187_2016_TT-BTC-16017-.pdf",
+      "sha256": "8859d6067c1ee4eec061a632c8b9b3b6b354dfab23fdc7e4ffdb9c91d6fe916b",
+      "bytes": 374624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

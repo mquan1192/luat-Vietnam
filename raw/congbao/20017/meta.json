@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20017",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2016-nd-cp-20017.htm",
+  "fetched_at": "2026-12-13T14:26:59.973406012Z",
+  "page_sha256": "225828633167fce4e678eea8e1b0db76d7ffbe34a67d7ed8e0f940099221a2fe",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/2016/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết về kinh doanh sản phẩm, dịch vụ mật mã dân sự và xuất khẩu, nhập khẩu sản phẩm mật mã dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-20015.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "58_2016_NĐ-CP(14487).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRII5c3zzi3yxt4HDodLFmq1Gy8q9KtZ5sM4XtTe3SzQ5hg7XB5ZvkFGcS2LazQDTU&file_name=58_2016_N%c4%90-CP(14487).pdf",
+      "path": "raw/congbao/20017/58_2016_NĐ-CP-14487-.pdf",
+      "sha256": "3fcafc26a8bae906648696693b10cd7c83b15cb0539639bf37ee39b27c9d4b2a",
+      "bytes": 478645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

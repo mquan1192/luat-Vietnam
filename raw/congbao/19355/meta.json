@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19355",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-86-cp-nc-19355.htm",
+  "fetched_at": "2026-12-13T14:38:21.962908875Z",
+  "page_sha256": "f2ba6de0f01ee7482f2aec4c73f1ea2eece420b7e094689113c1547fbaf48202",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "28/03/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "86/CP-NC",
+    "Trích yếu": "về việc đính chính Nghị định số 71/2015/NĐ-CP ngày 03/9/2015 của Chính phủ về quản lý hoạt động của người, phương tiện trong khu vực biên giới biển nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-19333.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2016-04-04",
+  "files": [
+    {
+      "name": "86_CP-NC(13893).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI81oeoy_B7ruuN_cBA9GnoH-FeFGAd3naZSfZ-q0jDl-XeUyazEMrQ-dH5BwIMT7&file_name=86_CP-NC(13893).pdf",
+      "path": "raw/congbao/19355/86_CP-NC-13893-.pdf",
+      "sha256": "bdfcfefde9aa53e9ca53c2abaf98acb87e07910dd9f1556f5989b37a89e441f2",
+      "bytes": 274454,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

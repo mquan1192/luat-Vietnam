@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469672",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-191-2026-nd-cp-469672.htm",
+  "fetched_at": "2026-12-13T12:16:17.953876825Z",
+  "page_sha256": "85b771904c913c3a3fb1c3eec8ee1c5d528adbb7dacc4f3d4a764b2fd4048cbe",
+  "attrs": {
+    "Công báo": "327",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "29/05/2026",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "191/2026/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế làm việc của Chính phủ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-47247.htm",
+  "cong_bao_title": "Công báo số 327 ngày 2026-06-14",
+  "files": [
+    {
+      "name": "2026_327_191/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwp-zdPsOYaITKy-qthC_BkD64OPRjbPExO28iYG_sfScuk8VVwflQpPC2iq8swGx3hVyGu7mLQhuKZpDNq1upcA~~&file_name=2026_327_191%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469672/2026_327_191-2026-NĐ-CP.docx",
+      "sha256": "56a0ce4e71c237ebe7987c99e1ab933cd5c5b4c7b98674fa01f5eff64b8c22fc",
+      "bytes": 99214,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_327_191/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwp-zdPsOYaITKy-qthC_BkJy7ca0USC4c4kXTVxvaN_-JLx0dNmtdcenezNj-0GLlsH2qiNwJwsqRsQwRYVv1ug~~&file_name=2026_327_191%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

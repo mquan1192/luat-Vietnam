@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5942",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2012-nd-cp-5942.htm",
+  "fetched_at": "2026-12-13T15:22:14.981324971Z",
+  "page_sha256": "ba592a5cc1023eb963966f49d5eea7673820910905bde94afbef4479107955d7",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/08/2012",
+    "Ngày hiệu lực": "10/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/2012/NĐ-CP",
+    "Trích yếu": "quy định căn cứ xác định nạn nhân bị mua bán và bảo vệ an toàn cho nạn nhân, người thân thích của họ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-16606.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2012-08-27",
+  "files": [
+    {
+      "name": "2012_571 + 572-62_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3RO906uSDHhzaxFaST7v_RxO2fBEmooowtLyzoH4NZH-JiMoCPt6EzlHpdzGJy9Z&file_name=2012_571+%2b+572-62_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5942/2012_571---572-62_2012_NĐ-CP.pdf",
+      "sha256": "d2a6fd7aa832240cf77ac5c1596c27e4bf0e924218f9b1d98748684797d81d2e",
+      "bytes": 253713,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

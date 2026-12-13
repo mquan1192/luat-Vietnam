@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32387",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-131-2020-nd-cp-32387.htm",
+  "fetched_at": "2026-12-13T13:23:09.708512748Z",
+  "page_sha256": "755b5bac129c2b0a873f0d7bc74d13bed3abfb7cde102a5a40f3eaa461c1ac96",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "131/2020/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-32385.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1061 + 1062_131-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1fd-z_okIM0VztWLZaDkh7o3HHQZLYuQPapZo6zEMISF8H1_gtrgI1VtJoyW5asgVRwA3s2piRs__eVPDYWNtw~~&file_name=2020_1061+%2b+1062_131-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1061 + 1062_131-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1fd-z_okIM0VztWLZaDkh2tGlw71Hvem05uV5SRRQATC-yzsQZgjLLkVlXslMeXXHsLpMPCy5eBrjm6XOVSoSQ~~&file_name=2020_1061+%2b+1062_131-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32387/2020_1061---1062_131-2020-NĐ-CP.doc",
+      "sha256": "5c2bdf51df8d80f1b2b267388cfc979eab4b727ae8810af8864d0bafe71b3bf3",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

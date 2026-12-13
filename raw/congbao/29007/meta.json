@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29007",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2019-nd-cp-29007.htm",
+  "fetched_at": "2026-12-13T13:34:35.557344515Z",
+  "page_sha256": "29ad590441a7bee4bd963edaa4e4c785a1c81a1c807728a48afc64625710c915",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2019",
+    "Ngày hiệu lực": "01/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-29006.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2019-05-31",
+  "files": [
+    {
+      "name": "2019_459 + 460_45-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAmSmwkKBMGCDMTS71jEyZtPPL3i4W4XuuXSYiseMkrBFfrwY5k__yQLFAQTsxRk1uyjblrdtPHCge-Xm33yf7w~~&file_name=2019_459+%2b+460_45-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_459 + 460_45-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAmSmwkKBMGCDMTS71jEyZuzeYV-98lV4Z2TB4H09Db7HXfDKhlHwgDciaCv00Qq8kfX8YQuABSzabFlYJ347rw~~&file_name=2019_459+%2b+460_45-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29007/2019_459---460_45-2019-NĐ-CP.doc",
+      "sha256": "35c2903732a2b1af2d27ea7b80e3783c46e3e22d3044f22126a3bf30c812f040",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

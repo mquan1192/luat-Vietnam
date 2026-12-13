@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20542",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2016-nd-cp-20542.htm",
+  "fetched_at": "2026-12-13T14:23:03.483511725Z",
+  "page_sha256": "5d30076a0acd9a41e51afb1834375fa7b0b12a4db9ac52cddd355101db432e9c",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/07/2016",
+    "Ngày hiệu lực": "15/09/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/2016/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm 2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-20541.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2016-08-09",
+  "files": [
+    {
+      "name": "117_2016_NĐ-CP(15074).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvcbSqappK22NfufpdUQERe90fmD667VKRNx_Z9T7EewtpJrT9-1VzSIE4HuI5Xiu&file_name=117_2016_N%c4%90-CP(15074).pdf",
+      "path": "raw/congbao/20542/117_2016_NĐ-CP-15074-.pdf",
+      "sha256": "5e41d3acf68e5ccfa69730da65ac7a1a87dc735930d6efbe96fd7e4f8085882a",
+      "bytes": 293927,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

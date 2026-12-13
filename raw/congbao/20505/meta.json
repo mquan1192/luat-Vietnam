@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-bkhdt-20505.htm",
+  "fetched_at": "2026-12-13T14:34:22.583163338Z",
+  "page_sha256": "763f2c8846b130200d8f701d4c33b4b74c9756c2645ee9cd82a93bdcc1c4855f",
+  "attrs": {
+    "Công báo": "839 + 840",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "20/09/2016",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "06/2016/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 15/2015/NĐ-CP ngày 14 tháng 02 năm 2015 của Chính phủ về đầu tư theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/839-840-20504.htm",
+  "cong_bao_title": "Công báo số 839 + 840 ngày 2016-08-05",
+  "files": [
+    {
+      "name": "06_2016_TT-BKHĐT(15050).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjoRgfMyaCpaWQjAKjOFypE_4XyWQkBzURNCI1tMfIRe_SNZuC3VLMabp4tRCbY1P&file_name=06_2016_TT-BKH%c4%90T(15050).pdf",
+      "path": "raw/congbao/20505/06_2016_TT-BKHĐT-15050-.pdf",
+      "sha256": "f1dda705c6fb861442f848fd28f398374fb2a492eb7f4295b1049320b200af9f",
+      "bytes": 495250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

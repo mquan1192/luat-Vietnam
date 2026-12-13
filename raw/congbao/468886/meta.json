@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468886",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2026-nd-cp-468886.htm",
+  "fetched_at": "2026-12-13T12:23:40.099840355Z",
+  "page_sha256": "2a9fb6c6bc5ec2ed390c48954955ea859be27fb52e30192603a400d18659f2dc",
+  "attrs": {
+    "Công báo": "101",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/01/2026",
+    "Ngày hiệu lực": "26/01/2026",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "46/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-46999.htm",
+  "cong_bao_title": "Công báo số 101 ngày 2026-02-11",
+  "files": [
+    {
+      "name": "2026_101_46/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwo5F0wDP-BcKsPsnDfTYVjnalwPmm30s4sIi1fCMfG7cOu-2Nv-HQqN1Tz6Bi-2iB&file_name=2026_101_46%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468886/2026_101_46-2026-NĐ-CP.docx",
+      "sha256": "de25d466542968e06f326cd8af1340785845dca03b670559b3e79a50ab52c1eb",
+      "bytes": 225231,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_101_46/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTapQAL7bOlNg19uePJSX8Q-5s76RA4T8qUA2jeq9ISHL8kZuGE-ppka7VV4T-wKDHj0aNEEZCFuhuw3sJxhE4g~~&file_name=2026_101_46%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

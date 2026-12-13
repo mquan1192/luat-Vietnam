@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7091",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-48-2011-nd-cp-7091.htm",
+  "fetched_at": "2026-12-13T15:07:12.413344313Z",
+  "page_sha256": "0594e5b3be161e19de3842d74ea460f336ccffd231b3e468abf6666e3b5124db",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-11299.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2011-07-03",
+  "files": [
+    {
+      "name": "2011_393 + 394-48_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuaEGN6jPiOMEc70rEcIGFLbJxQ3qoQocAPMd6J_aeG99AV8mj4lfTiHQ69S5i4HG&file_name=2011_393+%2b+394-48_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7091/2011_393---394-48_2011_NĐ-CP.pdf",
+      "sha256": "76201ca0d7106744a12bc627e351890add7a1d860adcb7d2eea4ca634b401cc1",
+      "bytes": 474680,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

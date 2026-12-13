@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32028",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2020-nd-cp-32028.htm",
+  "fetched_at": "2026-12-13T13:24:44.257731776Z",
+  "page_sha256": "e3509002459e5582bfff06c5953b3e0e2b9b20ce01e42a62eb09076b6449bad1",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/09/2020",
+    "Ngày hiệu lực": "04/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "103/2020/NĐ-CP",
+    "Trích yếu": "quy định về chứng nhận chủng loại gạo thơm xuất khẩu sang Liên minh châu Âu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-32027.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2020-09-19",
+  "files": [
+    {
+      "name": "2020_881 + 882_103-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgxi5kQP02-7xYzrN8Wm1ANgECjNczylwLtUIk8KM8wjLejqMsMW6qIv26BGDy8fKikNn1bBuMyRxCLuY8QLciQ~~&file_name=2020_881+%2b+882_103-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_881 + 882_103-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRinO11nj0_hCNoGD8UX3zYfu4wEwLQ5kGIPS7KdWd2q5zJn2DFjdaju57Nunnj5xWOp0l-kx3lEUqVEb_o0KMRQ~~&file_name=2020_881+%2b+882_103-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32028/2020_881---882_103-2020-NĐ-CP.doc",
+      "sha256": "7128f9456d53002b2444e0d84b7cae321f8c0e639b9bbe15983ee2b8422d69ca",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

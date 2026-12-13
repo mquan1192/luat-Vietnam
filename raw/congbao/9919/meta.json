@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9919",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2011-nd-cp-9919.htm",
+  "fetched_at": "2026-12-13T15:01:07.977011803Z",
+  "page_sha256": "89d5fad9eee6143050ed12be14b7c1b15b3b0c95230120979c047f5611f979a6",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-11316.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2011-07-08",
+  "files": [
+    {
+      "name": "2011_397 + 398-51_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDZ0EldwnLVDkeD784L3RJVGRcxGZWOd_KtVDPG1IPCJVwc88Y9pUApoOYXbsbcxy&file_name=2011_397+%2b+398-51_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9919/2011_397---398-51_2011_NĐ-CP.pdf",
+      "sha256": "0e4aa6a5c18b641d101a03d522e496f37a7522e3a336938219d4977f8235c959",
+      "bytes": 467421,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

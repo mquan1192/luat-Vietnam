@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8383",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2011-nd-cp-8383.htm",
+  "fetched_at": "2026-12-13T15:06:01.839699036Z",
+  "page_sha256": "46181c9a6a5f7c6ab1b0ceec78b7e20e6bb99af020494c6c334a7c3ba9cc274b",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "84/2011/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-12503.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2011-10-01",
+  "files": [
+    {
+      "name": "2011_515 + 516-84_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdemyQALEKuHKvtXBR3Zsz4jxxdOZuN0lRf4VRTdhFqaOGstX5nFsg9SwjeQmUK0K&file_name=2011_515+%2b+516-84_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8383/2011_515---516-84_2011_NĐ-CP.pdf",
+      "sha256": "fcd416b3a36939183f038e8cb3696413ff7843de36f8edb65aea14c369ecfcf9",
+      "bytes": 325611,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

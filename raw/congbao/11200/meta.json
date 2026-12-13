@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11200",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-575-qd-ttg-11200.htm",
+  "fetched_at": "2026-12-13T14:57:41.823641047Z",
+  "page_sha256": "1d0a4c1627e1f49d4d9dd7598e95a8292835e5479f8fc0baf29326fa71947f69",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/05/2015",
+    "Ngày hiệu lực": "04/05/2015",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "575/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Quy hoạch tổng thể khu và vùng nông nghiệp ứng dụng công nghệ cao đến năm 2020, định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-11184.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2015-05-14",
+  "files": [
+    {
+      "name": "2015_547 + 548-575_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4EKjBIvvn0t2uPQZpvJx-sd1Os1A4FT3EYMOrTCSD_-zD6zDk__qFthxfW0x9Nqt&file_name=2015_547+%2b+548-575_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11200/2015_547---548-575_QĐ-TTg.pdf",
+      "sha256": "5963d712a349753d6d65b91e98e2ae5d17653c0b26a741c268fa0c11678582f1",
+      "bytes": 388947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

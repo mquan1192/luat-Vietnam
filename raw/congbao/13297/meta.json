@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13297",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-btttt-13297.htm",
+  "fetched_at": "2026-12-13T15:29:37.904662412Z",
+  "page_sha256": "f7811a11e84de69146b20dc030ceb275efb2bf4361f3513318f7df7f10254855",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "31/2011/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông bắt buộc phải công bố hợp quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-31_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv99x4_qIn28MoQq4zTyrC4mgTnIUvsvw4VqH6DyP2IIABh1IOG4Cdtn8w_tKzjWf6MOszKfjY1zGQviz11X07w~~&file_name=2011_595+%2b+596-31_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/13297/2011_595---596-31_2011_TT-BTTTT.pdf",
+      "sha256": "258a426773f7b95959dd79f795f28a2663eec61e127a56872c5bbf7a2f9c7d29",
+      "bytes": 226560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

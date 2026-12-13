@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2081",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2012-qd-ttg-2081.htm",
+  "fetched_at": "2026-12-13T14:34:34.094137981Z",
+  "page_sha256": "3f77858b3e8e3ebe93c57ce1e19ae700968633d2d287acebcca3eabd18de3e49",
+  "attrs": {
+    "Công báo": "371 + 372",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/2012/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế quản lý và sử dụng Quỹ hỗ trợ sắp xếp và phát triển doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/371-372-15882.htm",
+  "cong_bao_title": "Công báo số 371 + 372 ngày 2012-05-21",
+  "files": [
+    {
+      "name": "2012_371 + 372-21_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMSJfzgEk-32V4jEi-EgQo7nTF3fBxL3IPpZZA5-jsZt3dKEDTHlUU6XlYuxTZiLF&file_name=2012_371+%2b+372-21_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2081/2012_371---372-21_2012_QĐ-TTg.pdf",
+      "sha256": "d04c401f17b4e25d9aaec22d876379ad5bb3385fe8e131ffdd273683a2db2f39",
+      "bytes": 556572,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

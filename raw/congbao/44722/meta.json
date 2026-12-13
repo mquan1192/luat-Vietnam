@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44722",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2025-nd-cp-44722.htm",
+  "fetched_at": "2026-12-13T12:41:24.478339228Z",
+  "page_sha256": "39d23fef835eb1c72b37c9870e98c1279f7d4ef1c026ec3e0f50d4a27a87596c",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/04/2025",
+    "Ngày hiệu lực": "04/04/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "84/2025/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-44721.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2025-04-21",
+  "files": [
+    {
+      "name": "2025_657 + 658_84-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRap7uXquKX1rsXGzKkvffZJF6VeglRaOo3BODbdVJ3zg7Ok7RQCpRG4kfqPB3MdCn7DnngYg1XD-AfhtPp62XMw~~&file_name=2025_657+%2b+658_84-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_657 + 658_84-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRap7uXquKX1rsXGzKkvffZAxbiR3MTtyA4VWMqJa2duBaPqkf3D7uJWfeG8lK7cup2qxZOKou63InIHiIRufQGA~~&file_name=2025_657+%2b+658_84-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44722/2025_657---658_84-2025-NĐ-CP.doc",
+      "sha256": "fa565a76e422f9800bfb23873201191a77f7e20ed50482c9e5d14bc93731805d",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

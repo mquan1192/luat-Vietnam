@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25299",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2017-nd-cp-25299.htm",
+  "fetched_at": "2026-12-13T13:49:41.253447224Z",
+  "page_sha256": "cd6a55e21285c5446f270675d7e5ebf315538e016ce044c9b82a89038a39cffd",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "143/2017/NĐ-CP",
+    "Trích yếu": "quy định bảo vệ công trình hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-25298.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2017-12-23",
+  "files": [
+    {
+      "name": "2017_1043 + 1044_143-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qnCTHR0wYz3-4iQ1gMhBOfkvhW4LMwKbj3Bc4w9J0aaUs12g51zlP0W8uMANja-yy5KPN1l3dQdmNL-tnKOWA~~&file_name=2017_1043+%2b+1044_143-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_1043 + 1044_143-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qnCTHR0wYz3-4iQ1gMhBFNLwKT229RgHUbxDORSUATar7in83V_nAuKUNlvJtiIrqygz6zIk4LiKhGcfjmoFg~~&file_name=2017_1043+%2b+1044_143-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25299/2017_1043---1044_143-2017-NĐ-CP.doc",
+      "sha256": "305f86afc69d8eced365d2c9cbff68b83b68bdad1aff0033dd55c1d0f1f50dd1",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

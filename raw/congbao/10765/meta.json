@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2014-tt-btc-10765.htm",
+  "fetched_at": "2026-12-13T15:13:16.411234591Z",
+  "page_sha256": "1c58f090d8d16ff321288ae11c18febf1c6ffa817948c75d0847648bd0d06c47",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2014",
+    "Ngày hiệu lực": "10/07/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "66/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp Giấy phép thành lập Văn phòng đại diện của doanh nghiệp quảng cáo nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-10762.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2014-06-18",
+  "files": [
+    {
+      "name": "2014_597 + 598-66_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsKW2VSHEK8NiQ_d8Wk9aV7oF7fVRQd8IJNcGL7tbvN5gZDw3YVWgISL3m40Qz3tL&file_name=2014_597+%2b+598-66_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10765/2014_597---598-66_2014_TT-BTC.pdf",
+      "sha256": "6001cffbe8ddc6f1361ea627070905e0294ca6bc5328fbe827715fd4943401cb",
+      "bytes": 360143,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

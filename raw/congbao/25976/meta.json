@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25976",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-22-2018-nd-cp-25976.htm",
+  "fetched_at": "2026-12-13T13:45:20.219529114Z",
+  "page_sha256": "296de3ea7dbf38a7dc81a56b20857498cc3ee7c563ecac0cfa73489ebd19f039",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/02/2018",
+    "Ngày hiệu lực": "10/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "22/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật sở hữu trí tuệ năm 2005 và Luật sửa đổi, bổ sung một số điều của Luật sở hữu trí tuệ năm 2009 về quyền tác giả, quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-25975.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2018-03-06",
+  "files": [
+    {
+      "name": "2018_423 + 424_22-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrASILluK5idUk-lCaVps178WS85-kat0fFXhjLmGhaJZcXqc_Lp-6YfY_Siv6Tf_9siFwdydz1Il7q70QiumyA~~&file_name=2018_423+%2b+424_22-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_423 + 424_22-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrASILluK5idUk-lCaVps10WJF2eiDStmaBarFtzvVc9lGKZmHvqUEIBeSLXbyfVZgo8fc_I5bsD5b79HtKbotw~~&file_name=2018_423+%2b+424_22-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25976/2018_423---424_22-2018-NĐ-CP.doc",
+      "sha256": "68ebed6945a9f15c1cfb7596cc46a090c7971525d78938ede3a5f0f5e496c19c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

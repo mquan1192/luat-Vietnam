@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18864",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-06-2016-nd-cp-18864.htm",
+  "fetched_at": "2026-12-13T14:31:54.534118006Z",
+  "page_sha256": "003b072458efc8667e830c5eaccb56b772e3038f897cc887a50d939e2a95e68d",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/01/2016",
+    "Ngày hiệu lực": "15/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "06/2016/NĐ-CP",
+    "Trích yếu": "quản lý, cung cấp và sử dụng dịch vụ phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-18860.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2016-01-31",
+  "files": [
+    {
+      "name": "06_2016_NĐ-CP(13454).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwnsnMPajEo12vHqug_F0jnFKkms4tQPhTO0kg5LlC94ai5I6crnMjkHsAI9RZFQK&file_name=06_2016_N%c4%90-CP(13454).pdf",
+      "path": "raw/congbao/18864/06_2016_NĐ-CP-13454-.pdf",
+      "sha256": "b1f6b8d36bcef9a3e61152867b197aa67a2edf0692110ce8c55b9fc419823e3d",
+      "bytes": 504650,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

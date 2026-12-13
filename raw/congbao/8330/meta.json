@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8330",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-39-2011-nd-cp-8330.htm",
+  "fetched_at": "2026-12-13T15:06:21.832960616Z",
+  "page_sha256": "037c0f076987829ddb3654bd3848a241e22b88a434ddfd9696f7b2d17b0fa60a",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/05/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "39/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 185/2004/NĐ-CP ngày 04 tháng 11 năm 2004 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-10868.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2011-06-09",
+  "files": [
+    {
+      "name": "2011_361 + 362-39_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvzkMKawQuRiKb6quzK0zFiqTehUN1abPuidQHKzbsXknY34cU9AHtwMWK8UPPOM&file_name=2011_361+%2b+362-39_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8330/2011_361---362-39_2011_NĐ-CP.pdf",
+      "sha256": "bc9456f2ac199077ab0470aaaf93af54f44ebf22e7470eb344ecaae957cc8f55",
+      "bytes": 307069,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2015-tt-btc-11193.htm",
+  "fetched_at": "2026-12-13T14:58:09.348816357Z",
+  "page_sha256": "558725dc39230c6f1705400e360b89256d05b3c6780362cec335b057700ea2f5",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/04/2015",
+    "Ngày hiệu lực": "02/06/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "51/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về xử lý tài chính khi sắp xếp, đổi mới và phát triển, nâng cao hiệu quả hoạt động của công ty nông, lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-11184.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2015-05-14",
+  "files": [
+    {
+      "name": "2015_547 + 548-51_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBWk_MYhKAuxMBBXtQR3WZX5THbGib994r9Dp6Otfpcca6laYH4iRg6PRngqM96h&file_name=2015_547+%2b+548-51_2015_TT-BTC.pdf",
+      "path": "raw/congbao/11193/2015_547---548-51_2015_TT-BTC.pdf",
+      "sha256": "3c711522f0d280d80cb537384112124e5b4be8a060434c521491a9cf237f2ce4",
+      "bytes": 8415505,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

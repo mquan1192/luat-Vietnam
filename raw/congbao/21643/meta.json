@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2016-tt-btc-21643.htm",
+  "fetched_at": "2026-12-13T15:10:53.735209939Z",
+  "page_sha256": "0a022ba306e78bdff865eec450a6e8772e61af201e00031501d4951d7977e4f6",
+  "attrs": {
+    "Công báo": "1279+1280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "195/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định báo cáo đánh giá tác động môi trường, đề án bảo vệ môi trường chi tiết do cơ quan trung ương thực hiện thẩm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12791280-21640.htm",
+  "cong_bao_title": "Công báo số 1279+1280 ngày 2016-12-30",
+  "files": [
+    {
+      "name": "195_2016_TT-BTC(16149).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRySHeEz2DPJI3OfjBOsQ2XQKmYMceKYAqagzo5jd3lN0EW-HMJXjOU4vejW9hPUbi&file_name=195_2016_TT-BTC(16149).pdf",
+      "path": "raw/congbao/21643/195_2016_TT-BTC-16149-.pdf",
+      "sha256": "196682c8a8d80b2c0ed6ca0a758ec57a21eadcb03a37b68e19ffa5d3cc47dde3",
+      "bytes": 315059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18603",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-18603.htm",
+  "fetched_at": "2026-12-13T14:47:23.879329991Z",
+  "page_sha256": "0fb03eb60142981328cea99987b137a98ec91ee6f41ee3c62bf897bc41e68b13",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 12 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-18595.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2016-01-14",
+  "files": [
+    {
+      "name": "89_NQ-CP(13232).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdmnfT8631BqjLv6AP9VgH-HTOHco5MnL1cGkIg6ASHhD8IpqVPT7YfqWPE4F3CDt&file_name=89_NQ-CP(13232).pdf",
+      "path": "raw/congbao/18603/89_NQ-CP-13232-.pdf",
+      "sha256": "2fc038bc2ffc5239289086f925c3db7f13865e9b6ab4ca3ec8fd5eb569ef1804",
+      "bytes": 338274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

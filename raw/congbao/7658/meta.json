@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7658",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2012-nd-cp-7658.htm",
+  "fetched_at": "2026-12-13T14:42:37.164534428Z",
+  "page_sha256": "fb5399cdec7fccbce1c760a738bfb075e8b57cca03d6e8831db49301e7a98d6f",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/01/2012",
+    "Ngày hiệu lực": "05/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 5 của Nghị định số 79/2007/NĐ-CP ngày 18 tháng 5 năm 2007 của Chính phủ về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-14333.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2012-02-01",
+  "files": [
+    {
+      "name": "2012_147 + 148-04_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM3KA9JpqnFN6hmCUxXRyWdE38_JOpCBdn8tHL7UYFjsENL1c_AwEZY4cI-n8Xo80&file_name=2012_147+%2b+148-04_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7658/2012_147---148-04_2012_NĐ-CP.pdf",
+      "sha256": "b0714857e6e862e3e9aec2394f962a93bf2ced64108584fd313304f1fae7c35a",
+      "bytes": 211174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

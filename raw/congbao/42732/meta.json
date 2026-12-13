@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42732",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2024-nd-cp-42732.htm",
+  "fetched_at": "2026-12-13T12:50:29.774820546Z",
+  "page_sha256": "a521cbf40620d5bfbd635287a220d67d29a69a1df1afa9fde328b826f2d229d0",
+  "attrs": {
+    "Công báo": "1057 + 1058",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/09/2024",
+    "Ngày hiệu lực": "01/11/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "111/2024/NĐ-CP",
+    "Trích yếu": "quy định về hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-42731.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2024-09-23",
+  "files": [
+    {
+      "name": "2024_1057 + 1058_111-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4OYW02hFdMvH0QHN1LR_8R4KgaN-1yq4AKDO3L1f3yOUGyaIQi9d335CHKA3VPEiWlE4CM-JxpYuM78oXqzEVA~~&file_name=2024_1057+%2b+1058_111-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1057 + 1058_111-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4OYW02hFdMvH0QHN1LR_8ae2xYhuTv3sgwjvGO86lG90VF3J7XD43iHNa2rsC9OSR4yhCoYUH_kCzMzYlHN0Vg~~&file_name=2024_1057+%2b+1058_111-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42732/2024_1057---1058_111-2024-NĐ-CP.doc",
+      "sha256": "68ddddf93a02c18c27f8b03aaf375d06891bb505d1e9e62cce3034152630c61e",
+      "bytes": 196608,
+      "content_type": "application/msword"
+    }
+  ]
+}

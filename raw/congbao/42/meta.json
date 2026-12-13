@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "42",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-39-2012-nd-cp-42.htm",
+  "fetched_at": "2026-12-13T13:53:32.798837543Z",
+  "page_sha256": "5df0fa478924aa73d52902c5d9745286dcd393a332a10ce6e4730776cb7834d0",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/04/2012",
+    "Ngày hiệu lực": "20/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "39/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 42/2010/NĐ-CP ngày 15 tháng 4 năm 2010 của Chính phủ quy định chi tiết thi hành một số điều của Luật thi đua, khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-15853.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2012-05-16",
+  "files": [
+    {
+      "name": "2012_367 + 368-39_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKjsm8Hj-h7p5m88VaeGisWj7nbIsWJCUoWWIqNpFlD3IUVk2hsSk1Cswbcao_1YV&file_name=2012_367+%2b+368-39_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/42/2012_367---368-39_2012_NĐ-CP.pdf",
+      "sha256": "b9ab4ae262d624ab06820dbaa1a6bd8e201c37aec1f373d033afc74bfa599144",
+      "bytes": 535426,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

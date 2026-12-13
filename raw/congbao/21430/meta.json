@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21430",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2016-tt-btc-21430.htm",
+  "fetched_at": "2026-12-13T15:11:18.126848460Z",
+  "page_sha256": "0578d55908b5b899d3149c2eb65fbab970cf56b28d2113b877fd3c0e881efe8d",
+  "attrs": {
+    "Công báo": "1221+1222",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "186/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hồ sơ cấp giấy chứng nhận an toàn sinh học biến đổi gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12211222-21424.htm",
+  "cong_bao_title": "Công báo số 1221+1222 ngày 2016-12-03",
+  "files": [
+    {
+      "name": "186_2016_TT-BTC(15954).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROTXzroB_DolN-DQJll9bYP5clVlWVpSra-zGvE_VCUDZGzyICl83RlW79slm2tQL&file_name=186_2016_TT-BTC(15954).pdf",
+      "path": "raw/congbao/21430/186_2016_TT-BTC-15954-.pdf",
+      "sha256": "83920f84383c7753b0949fd46c104f8499a63803c23a168c68c17f2ba4dc9436",
+      "bytes": 276187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20786",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-2800-vbhn-btp-20786.htm",
+  "fetched_at": "2026-12-13T14:27:10.933830521Z",
+  "page_sha256": "fbf9aa0b91504a6fa1dc698fd8b79a092821a3ab779e897bbc63f31ede424a09",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "19/08/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "2800/VBHN-BTP",
+    "Trích yếu": "hợp nhất Nghị định quy định chế độ áp dụng biện pháp xử lý hành chính giáo dục tại xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-20779.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2016-09-12",
+  "files": [
+    {
+      "name": "2800_VBHN-BTP(15283).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzdTUk24688I1L2njtADWjOuvBUhx0McrnYntBJXR7C3ZvE3M9AB0vyVJZHsiLIPd&file_name=2800_VBHN-BTP(15283).pdf",
+      "path": "raw/congbao/20786/2800_VBHN-BTP-15283-.pdf",
+      "sha256": "891760b078a32b2efa918494e401f355f9741c4412939f19c41359090741711e",
+      "bytes": 28330472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

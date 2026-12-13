@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7279",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-57-2011-nd-cp-7279.htm",
+  "fetched_at": "2026-12-13T15:23:54.280258634Z",
+  "page_sha256": "6adbf934e9850552a61828fdd29c478e159821d76b5e16f3d2eed65ee1fb1663",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/2011/NĐ-CP",
+    "Trích yếu": "về chế độ phụ cấp công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-57_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7OPVcMKT1Egvq5ADBSIOIhIj1qTXvuF9VHvJ2e20IsZeZ__hbsGptwlklGaccs02&file_name=2011_407+%2b+408-57_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7279/2011_407---408-57_2011_NĐ-CP.pdf",
+      "sha256": "87ca13a4600f2973453574b985a061f5c29fb5cc06c0f094c7b3fa6c2abd83ed",
+      "bytes": 304510,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

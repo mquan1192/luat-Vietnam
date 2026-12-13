@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14149",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-bct-14149.htm",
+  "fetched_at": "2026-12-13T15:29:56.099866534Z",
+  "page_sha256": "98adb620a9bec51c9b74cea8029541ae51c29dfef8b97f1408b01502f9a7fc2a",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "10/02/2012",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "43/2011/TT-BCT",
+    "Trích yếu": "quy định chi tiết thi hành công tác thi đua, khen thưởng trong ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-14144.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2012-01-25",
+  "files": [
+    {
+      "name": "2012_115 + 116-43_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3XYIBhMbumBrXNEIleizeAcSGfcxocIogjot3_XLzHHC5olDzuJcEebbJL7akc2N0KK5r2fSNkmr47_-FbV1Fg~~&file_name=2012_115+%2b+116-43_2011_TT-BCT.pdf",
+      "path": "raw/congbao/14149/2012_115---116-43_2011_TT-BCT.pdf",
+      "sha256": "a1ad09860ce919464f1acfd95366eabbde93d80680cfc8c117e10b448ad65e19",
+      "bytes": 506667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

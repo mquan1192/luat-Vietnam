@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16003",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-15-ct-ttg-16003.htm",
+  "fetched_at": "2026-12-13T15:30:05.429975176Z",
+  "page_sha256": "f8cea79bd5e93eae7a31340de034b63122af22c9b505cb11eb6247d3c9b237bf",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "22/05/2012",
+    "Ngày hiệu lực": "22/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/CT-TTg",
+    "Trích yếu": "về việc tăng cường sử dụng văn bản điện tử trong hoạt động của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-15989.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2012-06-01",
+  "files": [
+    {
+      "name": "2012_381 + 382-15_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREA_SappqH0gg7KQQAMQzS9NgQN7IoTl6q1YSgTURifLduzOdhKJEY-xSN5SlpZW4&file_name=2012_381+%2b+382-15_CT-TTg.pdf",
+      "path": "raw/congbao/16003/2012_381---382-15_CT-TTg.pdf",
+      "sha256": "28688bf07455e3a12a6dc28eb5d087ac52b64054488a87d0466c164892ea5e97",
+      "bytes": 241610,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

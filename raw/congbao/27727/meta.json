@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27727",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-161-2018-nd-cp-27727.htm",
+  "fetched_at": "2026-12-13T13:38:17.900142268Z",
+  "page_sha256": "ac53f28d982803e2f3cab131f171781b110a73f8f18b5324bd0c5ea8bbfe60a4",
+  "attrs": {
+    "Công báo": "1099 + 1100",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "161/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định về tuyển dụng công chức, viên chức, nâng ngạch công chức, thăng hạng viên chức và thực hiện chế độ hợp đồng một số loại công việc trong cơ quan hành chính nhà nước, đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1099-1100-27725.htm",
+  "cong_bao_title": "Công báo số 1099 + 1100 ngày 2018-12-11",
+  "files": [
+    {
+      "name": "2018_1099 + 1100_161-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVrELARdGTR2w8ag6OEUuzd7vcNGmPpJ7NAw4dQDqCg3VFAzLzBAbXbWwDSQBCPJ8JIuAbLSc31b6an8UMUv4bQ~~&file_name=2018_1099+%2b+1100_161-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1099 + 1100_161-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVrELARdGTR2w8ag6OEUuzVJRM6XiGRQ_9p15YFPJ_AAHouO8u_z805HB6GQ_wX1L1wiNrVJieUFQhgKyEPEo2A~~&file_name=2018_1099+%2b+1100_161-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27727/2018_1099---1100_161-2018-NĐ-CP.doc",
+      "sha256": "75bc01ab2b324d2570dd6a045065b10fc14ccaca2133d3f4103924599ba8e003",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

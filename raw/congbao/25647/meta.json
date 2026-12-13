@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25647",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-07-2018-nd-cp-25647.htm",
+  "fetched_at": "2026-12-13T13:46:18.425643998Z",
+  "page_sha256": "05850a07bb936b8eedeb31f60e79fc7bbaecc9af24c80e35644f6a3662cb514d",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/01/2018",
+    "Ngày hiệu lực": "10/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2018/NĐ-CP",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Tập đoàn Dầu khí Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-25646.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_229 + 230_07-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRARzDfMmSkAb9jDPw6tiyPUGGQpFm3yeYjUbgS0tY5bs_J0tKzVnZYVlSIjv_j88M8mbQzx75c9_pJkgyZMqB3g~~&file_name=2018_229+%2b+230_07-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_229 + 230_07-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRARzDfMmSkAb9jDPw6tiyPb1O8uuCO-ZLPv0jneO0OLOQCh8fohjisPGbUukLQC4wukHcfv5JsbRGlh8WTwvRsw~~&file_name=2018_229+%2b+230_07-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25647/2018_229---230_07-2018-NĐ-CP.doc",
+      "sha256": "b03e62cdb54e1f4325e4f0fe794c004b764d5eb0b49fb4ba598c8074b31c5240",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

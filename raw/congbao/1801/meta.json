@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-btc-1801.htm",
+  "fetched_at": "2026-12-13T15:25:43.628525130Z",
+  "page_sha256": "ed9c03e16a28c188ca83f9791a4bec2db4b4c113a9937da5ee2db6422d20d164",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2012",
+    "Ngày hiệu lực": "11/01/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "06/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng, hướng dẫn thi hành Nghị định số 123/2008/NĐ-CP ngày 08/12/2008 và Nghị định số 121/2011/NĐ-CP ngày 27/12/2011 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-15164.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2012-03-26",
+  "files": [
+    {
+      "name": "2012_273 + 274-06_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvJmD3AHtJ2pCoMD0oFyh_DiiG7Zk2pFgD4OlYcvx7THzE3uYKYda716AVVdnf3aQ&file_name=2012_273+%2b+274-06_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1801/2012_273---274-06_2012_TT-BTC.pdf",
+      "sha256": "2bdede12ca3dd028d7a606ad20620a1cdf2e1e6d9542c07e276911f2d1dbf578",
+      "bytes": 627354,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

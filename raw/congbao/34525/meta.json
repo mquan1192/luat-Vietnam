@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34525",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2021-nd-cp-34525.htm",
+  "fetched_at": "2026-12-13T13:16:33.893913031Z",
+  "page_sha256": "431db417d6289bf69f0855601434a6c99bc53d62831b5e00bd4bc4c873b442b0",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/09/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "85/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 52/2013/NĐ-CP ngày 16 tháng 5 năm 2013 của Chính phủ về thương mại điện tử"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-34523.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2021-10-05",
+  "files": [
+    {
+      "name": "2021_843 + 844_85-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UdU1lftX8Xge1fMhYP8MpM9vmPWULxiMpliGd1X-7BD9LcdpWPFMw10HiJvjh5ZOF9U5Zk36zp7rYx_M3etsg~~&file_name=2021_843+%2b+844_85-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_843 + 844_85-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UdU1lftX8Xge1fMhYP8Mo4DC7qAZcXR5_GbDsbkSrwqoGccBMvI_ZahN4eJg8NGjIhYAP3SYuYd50ZbjhnjnA~~&file_name=2021_843+%2b+844_85-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34525/2021_843---844_85-2021-NĐ-CP.doc",
+      "sha256": "28cb226fd54af9ea11f50271f739a094f76d769d8ae442f4fbcc7c271362ec9b",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

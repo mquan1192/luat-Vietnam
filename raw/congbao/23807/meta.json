@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23807",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2017-nd-cp-23807.htm",
+  "fetched_at": "2026-12-13T13:55:56.981271320Z",
+  "page_sha256": "ab6967be176442fa9d8fc32ca62f8dd02056aab504624767bd4d5aa391870862",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2017",
+    "Ngày hiệu lực": "17/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học và Công nghệ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-23806.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_383 + 384_60-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRig6kEwEMn0Y4mtZ4LNkqQXPDH1wJ9E9FjfP6TTimvOp8m1k82kMxEJkuZ7M5SaPdpXGVdKqv0ekrVGnvkKeBsQ~~&file_name=2017_383+%2b+384_60-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_383 + 384_60-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRig6kEwEMn0Y4mtZ4LNkqQa5TPDlF4gTYAPEeYTyIQQwUxub0RumEFWz7wdQfTcnezEtqlqgTMAA5fhYHSCE9Sg~~&file_name=2017_383+%2b+384_60-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23807/2017_383---384_60-2017-NĐ-CP.doc",
+      "sha256": "2c33b79725c2de0bb6a250fedc9db7493ea6fb505570ea54655b165f40d71154",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

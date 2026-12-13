@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45704",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-209-2025-nd-cp-45704.htm",
+  "fetched_at": "2026-12-13T12:34:47.865647236Z",
+  "page_sha256": "b5d02ffc6889aff50a608a9b9eec3455265feb709384ea10c9396f39d28219a5",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/07/2025",
+    "Ngày hiệu lực": "21/07/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "209/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của 11 Nghị định của Chính phủ thuộc lĩnh vực quản lý nhà nước của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-45703.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2025-08-06",
+  "files": [
+    {
+      "name": "2025_1043 + 1044_209-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-zur1QWUFsJic32hqIkLBMRg1QFgcXIg9lp2SKFt7RxiVVplLcEk02NqdUHQo3v-FOKJi3yIGuJkgNh4-lExw~~&file_name=2025_1043+%2b+1044_209-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1043 + 1044_209-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-zur1QWUFsJic32hqIkLEbqku0O4BCHiPscO_-r_Clg6tqQ7VwU97rOFwuRw8cOHbf3hsQpRo0F9uGvoCmEkQ~~&file_name=2025_1043+%2b+1044_209-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45704/2025_1043---1044_209-2025-NĐ-CP.doc",
+      "sha256": "189142b3be1f4c4e917e1618e606099482423e606e9865a8bc72903a30720fa6",
+      "bytes": 127488,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31702",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2020-nd-cp-31702.htm",
+  "fetched_at": "2026-12-13T13:25:42.583660253Z",
+  "page_sha256": "9ccfb51c898f79ec5a19bb57b1acb0ad117a8a17bca315b087e8684b9a69f5c7",
+  "attrs": {
+    "Công báo": "727 + 728 , 729 + 730",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "82/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bổ trợ tư pháp; hành chính tư pháp; hôn nhân và gia đình; thi hành án dân sự; phá sản doanh nghiệp, hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-31701.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2020-07-30",
+  "files": [
+    {
+      "name": "2020_727 + 728_82-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7hsmnvFApE5-4KIV2HY1F9JPXNlv4Y0-oBmjci-SMuHOnqAwie9xNa280MGZjyjjuA6zHRZ0c2oK_DYzUtZ9w~~&file_name=2020_727+%2b+728_82-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_727 + 728_82-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7hsmnvFApE5-4KIV2HY1GhCRtm0_Vb7E4B64N8APZm0GlidO-n3MS8ggIPzaQBH3ytwYLenhQSHp9ev3nxT3Q~~&file_name=2020_727+%2b+728_82-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31702/2020_727---728_82-2020-NĐ-CP.doc",
+      "sha256": "cae4d436db77467e1e0d7ffe5aa061d7e715ec34fccfaf1474a85d27109cca82",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_729 + 730_82-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7hsmnvFApE5-4KIV2HY1C5ILhmsadokEHTkuMxUaek3n5pzWHAPQ4kO4dtLS2DkdL6gj_LSSaxI3tqrqHVHqA~~&file_name=2020_729+%2b+730_82-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_729 + 730_82-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7hsmnvFApE5-4KIV2HY1PBXn1mgz2R0gHVLfn7u6yyEmq2fLhqmqk2OhjDzgGDduETNanc37prEkJ1UF0-pJw~~&file_name=2020_729+%2b+730_82-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31702/2020_729---730_82-2020-NĐ-CP.doc",
+      "sha256": "7eb6cf67d507b0e234df3cc5864a52daf593681773e680a37c6df415156a09f1",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

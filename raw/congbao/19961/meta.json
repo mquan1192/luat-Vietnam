@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19961",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-bca-19961.htm",
+  "fetched_at": "2026-12-13T14:30:54.454698645Z",
+  "page_sha256": "7c009f27788b121846a33564fa64e9fb824b2671756bd1d164bbf7b7515ec95d",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "24/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "02/VBHN-BCA",
+    "Trích yếu": "hợp nhất Nghị định quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-19957.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2016-07-06",
+  "files": [
+    {
+      "name": "02_VBHN-BCA(14444).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-WD4S7v5KZudTghFJVISapvu-sxLN5my8H0fb759AS_COltu_uVWbKfKIlpTIwd2&file_name=02_VBHN-BCA(14444).pdf",
+      "path": "raw/congbao/19961/02_VBHN-BCA-14444-.pdf",
+      "sha256": "efdfe3c3ab10ba00084f27f77e7e4cd4359283972aec27b1406cb1efae42058d",
+      "bytes": 15898572,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26753",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2018-nd-cp-26753.htm",
+  "fetched_at": "2026-12-13T13:42:35.818899386Z",
+  "page_sha256": "7d6f11ebc5fcca7eb74f37e5b066f50e4578443ee08baf91f94e87a766d8e60d",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/06/2018",
+    "Ngày hiệu lực": "01/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "86/2018/NĐ-CP",
+    "Trích yếu": "quy định về hợp tác, đầu tư của nước ngoài trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-26752.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2018-06-24",
+  "files": [
+    {
+      "name": "2018_735 + 736_86-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDMMsnFLyzf208d9Quzp88KOCgQrF4SWzXF6YLH-AJOpxGGcvdKl9OT_s3KAp3PsgZIgCqSIdlZ922DG0euXb4w~~&file_name=2018_735+%2b+736_86-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_735 + 736_86-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDMMsnFLyzf208d9Quzp88BnHvDMTxLZ6UM6bA_QwKs6NWTB-uB0aSrlxPKCLzn-Ri9KPXKmwMCOkDIPOV48_sw~~&file_name=2018_735+%2b+736_86-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26753/2018_735---736_86-2018-NĐ-CP.doc",
+      "sha256": "3a7215a1de782b8cd0979ffcbb5a54c55213443cee8abaefaeaa3f45ce37a10c",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-204-2016-tt-btc-21512.htm",
+  "fetched_at": "2026-12-13T15:10:37.734268776Z",
+  "page_sha256": "0b88108707273b031d7893ac9bb26ef9ba9c27ae2991cfe9ad0ffbab9920fb25",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "204/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Yersin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "204_2016_TT-BTC(16030).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3PIobU2Xcmf7I-IfD9ztWSJdud1S572ClEEURlyPUOJCSHliM1LmT8Pjcc6S2ykg&file_name=204_2016_TT-BTC(16030).pdf",
+      "path": "raw/congbao/21512/204_2016_TT-BTC-16030-.pdf",
+      "sha256": "0281866d503471cfa25712edec4e4ac4f1a53a909d1de546c142db874e2bf5ab",
+      "bytes": 280504,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

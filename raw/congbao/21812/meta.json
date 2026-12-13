@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21812",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-230-2016-tt-btc-21812.htm",
+  "fetched_at": "2026-12-13T15:09:13.160785584Z",
+  "page_sha256": "4fc2bd456e635a9ab3f250b8f3c4da45907e5f80fd980516920f59679e8e8523",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "230/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng kiểm an toàn kỹ thuật tàu cá, kiểm định trang thiết bị nghề cá; phí thẩm định xác nhận nguồn gốc nguyên liệu thủy sản; lệ phí cấp giấy phép khai thác, hoạt động thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-21808.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2017-01-11",
+  "files": [
+    {
+      "name": "230_2016_TT-BTC(16292).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzwAEfSdCMoKOI7592pbMCM-iHSryWB7UTd8t1SZkTunddxr39_uV-A88bf0CKGSN&file_name=230_2016_TT-BTC(16292).pdf",
+      "path": "raw/congbao/21812/230_2016_TT-BTC-16292-.pdf",
+      "sha256": "121dc5eb53037bd51150370d2d91b8485ee56e9fb80f80fc72445bb146c9c8af",
+      "bytes": 2481947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

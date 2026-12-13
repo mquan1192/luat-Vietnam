@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "950",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-83-2013-nd-cp-950.htm",
+  "fetched_at": "2026-12-13T14:04:40.978835504Z",
+  "page_sha256": "0deec462dcfcd8c2ecc07b8c72ca6ef1c71f8fc9eb1aee4c8cdcc0e8e3f70428",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "83/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-7047.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2013-08-05",
+  "files": [
+    {
+      "name": "2013_455 + 456-83_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJwpNMxZQdCtGREumkXN3xei7fW13w2Faly-qrK_-0EdAVPb0Y6lMlw2Pdg-n8bHu&file_name=2013_455+%2b+456-83_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/950/2013_455---456-83_2013_NĐ-CP.pdf",
+      "sha256": "ef6894e988d30296b5200ef1e70ccb5818f1e7d274f2c6fed40968dba9841ac0",
+      "bytes": 645497,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

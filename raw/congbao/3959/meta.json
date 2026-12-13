@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3959",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-btc-3959.htm",
+  "fetched_at": "2026-12-13T15:34:37.563337066Z",
+  "page_sha256": "108af5a3a34070969e8e401f01d82e6b936a89d21c3f588141e0272174ede137",
+  "attrs": {
+    "Công báo": "181+ 182",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "23/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sát hạch lái xe cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-3947.htm",
+  "cong_bao_title": "Công báo số 181+ 182 ngày 2013-04-01",
+  "files": [
+    {
+      "name": "2013_181+ 182-23_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKgixjo-kzEBSlWI4ouNjb89J04Q7DnXFK63wZI-zOiZ8Ojz1oxhXSyqYuUf7xib5&file_name=2013_181%2b+182-23_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3959/2013_181--182-23_2013_TT-BTC.pdf",
+      "sha256": "88b89170feedc6eef40c857aa5dfdfd0d4dd091666f5f7c65a7a5da13c350e4e",
+      "bytes": 243754,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

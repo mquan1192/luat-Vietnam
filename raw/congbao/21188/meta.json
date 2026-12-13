@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21188",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2016-tt-btc-21188.htm",
+  "fetched_at": "2026-12-13T15:12:08.154991334Z",
+  "page_sha256": "65654e4b776b2515db8bde362d107d992439dc279c1f8acdbc8208bab677371c",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "142/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-21182.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2016-11-05",
+  "files": [
+    {
+      "name": "142_2016_TT-BTC(15719).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW50yRkBSDKi2oORHQbLehOJUeKPIElXuWFzvZ4-iIwli4CBx92SSd5Tqfussij8m&file_name=142_2016_TT-BTC(15719).pdf",
+      "path": "raw/congbao/21188/142_2016_TT-BTC-15719-.pdf",
+      "sha256": "e6fde477c2410e9a434145ed04abf6df4b305bf1e5ea585f2c9c9fc4f74c16c6",
+      "bytes": 281639,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

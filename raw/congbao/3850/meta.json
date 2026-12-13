@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-196-2013-nd-cp-3850.htm",
+  "fetched_at": "2026-12-13T14:58:57.679360287Z",
+  "page_sha256": "255d6307b69ad665beeebba78a14cc20fd3a612aa1fc9a86fef92488d4d9a72c",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "196/2013/NĐ-CP",
+    "Trích yếu": "quy định thành lập và hoạt động của Trung tâm dịch vụ việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3847.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2014-01-30",
+  "files": [
+    {
+      "name": "2014_159 + 160-196_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFm3A8svrw0SweX2L6X1Yq2V1H_ki3liFWRj19mHvcEGsYit48t7ZwhJm2BdLvIKZ&file_name=2014_159+%2b+160-196_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3850/2014_159---160-196_2013_NĐ-CP.pdf",
+      "sha256": "a3877ec7b1544367b8f2be6f30d8dba6e89f1d0c0b9e1873768d09aed9ef4d6e",
+      "bytes": 313847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

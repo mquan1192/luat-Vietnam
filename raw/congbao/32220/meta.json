@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32220",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2020-nd-cp-32220.htm",
+  "fetched_at": "2026-12-13T13:23:45.418005503Z",
+  "page_sha256": "f14d3a24a756d1d50176dc81139c9335336105b9f894464c4ebba1bc0f93ea90",
+  "attrs": {
+    "Công báo": "965 + 966",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "120/2020/NĐ-CP",
+    "Trích yếu": "quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/965-966-32219.htm",
+  "cong_bao_title": "Công báo số 965 + 966 ngày 2020-10-19",
+  "files": [
+    {
+      "name": "2020_965 + 966_120-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcQxb0G62iTXlgwp9YR0ORf6PLI8zCtspznnKjCK8x4p1X4Att84f-rLDLlrDkw-0lmViw669C2I-Salaesbo_w~~&file_name=2020_965+%2b+966_120-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_965 + 966_120-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcQxb0G62iTXlgwp9YR0ORWmTvS7ThlQbRR0pn2LRADAypP-J9Wp-afMKv4SjAe6gbhPXscs10HlZ75dA0TeHxA~~&file_name=2020_965+%2b+966_120-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32220/2020_965---966_120-2020-NĐ-CP.doc",
+      "sha256": "56368de9cfbd4fc18045a29bb975853d62ab05e333f6228bfdbe4885d1932d29",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

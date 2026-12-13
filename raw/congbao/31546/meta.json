@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31546",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2020-nd-cp-31546.htm",
+  "fetched_at": "2026-12-13T13:26:35.032500682Z",
+  "page_sha256": "040e0196ff2397059daf17456543d478c7d422d88bf2f8680a8fc6c25b756f31",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/06/2020",
+    "Ngày hiệu lực": "24/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "68/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung khoản 3 Điều 8 Nghị định số 20/2017/NĐ-CP ngày 24 tháng 02 năm 2017 của Chính phủ quy định về quản lý thuế đối với doanh nghiệp có giao dịch liên kết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-31545.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2020-07-01",
+  "files": [
+    {
+      "name": "2020_659 + 660_68-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSt5Ie8WrY3lJ9PGJHlO5PO-606bZr40gRs7KJghBr2Ix-RBzIqGzqhB_6zTrvmsRlrlzccFRWBK66GQTWFPmMQ~~&file_name=2020_659+%2b+660_68-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_659 + 660_68-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSt5Ie8WrY3lJ9PGJHlO5PFnjt6kKIq4IM91n0PIMD71bUPjoo7llR_VIEENITlFNltd4GtfMBtzDFOEaY9-GCA~~&file_name=2020_659+%2b+660_68-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31546/2020_659---660_68-2020-NĐ-CP.doc",
+      "sha256": "eb787c447c2e4ef7c57cdfb66ca65a5551438fa3722991f7d02a8fb09ddc356f",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

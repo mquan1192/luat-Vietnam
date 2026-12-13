@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38393",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2022-nd-cp-38393.htm",
+  "fetched_at": "2026-12-13T13:06:56.063501126Z",
+  "page_sha256": "40b98564ac01e65343789d1510246bfe03220eaf1b6611c8bc50a43b9a6b9dc1",
+  "attrs": {
+    "Công báo": "965 + 966",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/12/2022",
+    "Ngày hiệu lực": "15/01/2023",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "105/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/965-966-38391.htm",
+  "cong_bao_title": "Công báo số 965 + 966 ngày 2022-12-31",
+  "files": [
+    {
+      "name": "2022_965 + 966_105-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xa38DOf1LnbV7y-8LEbFWMPVhY7wCQ5T0OTn08HW5CbhdlRQDfu01P3uMeFa70VrGjm7enVOXEmNxFl-l2FRw~~&file_name=2022_965+%2b+966_105-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_965 + 966_105-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xa38DOf1LnbV7y-8LEbFX56VzRpEfQRAn1yQTMEcArnFDY4iQRMTziXZuThc8dnDnC5Unv-CGhH1a_cufE6Ew~~&file_name=2022_965+%2b+966_105-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38393/2022_965---966_105-2022-NĐ-CP.doc",
+      "sha256": "d9f021514cbf375c3a3c7f8fb6fa30dff9a85f987ae3c5eb6f0717d73b3b021f",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

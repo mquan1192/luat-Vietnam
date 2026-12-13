@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "188",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-1792-ct-ttg-188.htm",
+  "fetched_at": "2026-12-13T15:27:39.890373568Z",
+  "page_sha256": "c3792be61f0fe56d4f06de3487e73ba7f5c29abb061e520ef869039722ae8fc2",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "15/10/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1792/CT-TTg",
+    "Trích yếu": "về tăng cường quản lý đầu tư từ vốn ngân sách nhà nước và vốn trái phiếu Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-13065.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2011-11-06",
+  "files": [
+    {
+      "name": "2011_573 + 574-1792_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc_rFIVcWgwfn8pb_LpS5vkqMKfOy-uaKPdhYYAg1xqP8Gokf3uP73rohfEyTceM4&file_name=2011_573+%2b+574-1792_CT-TTg.pdf",
+      "path": "raw/congbao/188/2011_573---574-1792_CT-TTg.pdf",
+      "sha256": "834414b326c069ef0eaa6169daae28222c387b703ad4ccd0a3b830a37e58fd55",
+      "bytes": 258244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

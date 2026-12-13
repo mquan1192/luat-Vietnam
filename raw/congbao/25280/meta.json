@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25280",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2017-nd-cp-25280.htm",
+  "fetched_at": "2026-12-13T13:49:43.626209706Z",
+  "page_sha256": "880182f1d9980504d196b085af09d5cea62d121002b5244070ed3d7cf8eefd1d",
+  "attrs": {
+    "Công báo": "1037 + 1038",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "142/2017/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1037-1038-25279.htm",
+  "cong_bao_title": "Công báo số 1037 + 1038 ngày 2017-12-20",
+  "files": [
+    {
+      "name": "2017_1037 + 1038_142-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREQkqL2nPuq9mv73WY_dKyHv6HRLxFvAR5YskEWGEKQMJ0egpyDC7Ykw-6z1dsZsW8uEelMBCL57sSH_re-5hrw~~&file_name=2017_1037+%2b+1038_142-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_1037 + 1038_142-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREQkqL2nPuq9mv73WY_dKyPF1kY5aSniKt-9VW3mEkPxjLhYEijLB_AtYRN_BCyydVe8dkfgUShNOWGTtySMImQ~~&file_name=2017_1037+%2b+1038_142-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25280/2017_1037---1038_142-2017-NĐ-CP.doc",
+      "sha256": "5fd3bf3875baede4a370e8d100d1edda03d64bd53c64650df3ab67410ca7a5c9",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

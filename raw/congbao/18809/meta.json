@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-212-2015-tt-btc-18809.htm",
+  "fetched_at": "2026-12-13T14:57:11.467294444Z",
+  "page_sha256": "2f6a1a50fa7f9870c5f1bab2260056cdb09c229f8bf9282bfaceef5f85bc2520",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "14/02/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "212/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn chính sách thuế thu nhập doanh nghiệp đối với hoạt động bảo vệ môi trường quy định tại Nghị định số 19/2015/NĐ-CP ngày 14/02/2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-18800.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2016-01-27",
+  "files": [
+    {
+      "name": "212_2015_TT-BTC(13401).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8OCw4RBD31cAx4vvX21nMf8bLHnNN5sPFISaXTExpAn3zzth2cVY3ITp0BkTdpqS&file_name=212_2015_TT-BTC(13401).pdf",
+      "path": "raw/congbao/18809/212_2015_TT-BTC-13401-.pdf",
+      "sha256": "f91a75b3527652f1837dbe359017fe66cc52004b44eb35432aece10494850a04",
+      "bytes": 319781,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

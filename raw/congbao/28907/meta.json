@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28907",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2019-nd-cp-28907.htm",
+  "fetched_at": "2026-12-13T13:35:46.214861320Z",
+  "page_sha256": "b4411ac57e5c64efdbab557da380556ed9071365aaddf3016a99e4cb88a6c0c0",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/04/2019",
+    "Ngày hiệu lực": "10/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-28906.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2019-05-05",
+  "files": [
+    {
+      "name": "2019_419 + 420_35-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPrT2MmJipHgqLIvDte8w1bqWJ9Twi26E-gKno8jUvR3PFrI-ggv84SIvD16wGQ1OjG4Tw2jTd5_eGH9J9KyoOw~~&file_name=2019_419+%2b+420_35-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_419 + 420_35-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPrT2MmJipHgqLIvDte8w1RGsl_O7drPBP4zwqFaLt7cqMPvNS5cS928cAuTRzfnel4sWiXDqkbRiYZJtbaTyxA~~&file_name=2019_419+%2b+420_35-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28907/2019_419---420_35-2019-NĐ-CP.doc",
+      "sha256": "29803ab083e85e89ff93b68b6b42353505edf39762bc6c6b9071381670cb0224",
+      "bytes": 943104,
+      "content_type": "application/msword"
+    }
+  ]
+}

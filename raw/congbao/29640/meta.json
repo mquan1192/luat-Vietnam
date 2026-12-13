@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29640",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2019-nd-cp-29640.htm",
+  "fetched_at": "2026-12-13T13:32:30.661952419Z",
+  "page_sha256": "e3a1164a0c4806832633c9d827bfe9dabf541d9d069e9b715b89d91f73c81ac4",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/08/2019",
+    "Ngày hiệu lực": "15/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "71/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực hóa chất và vật liệu nổ công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-29639.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2019-09-14",
+  "files": [
+    {
+      "name": "2019_757 + 758_71-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuxObkKfMh-y-UAd3-JGsiQISUEkehqwEH-FP1oR9niKCgWtXbrI0vRdxW_jcu40-63quunufag7A6w42pv241A~~&file_name=2019_757+%2b+758_71-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_757 + 758_71-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuxObkKfMh-y-UAd3-JGsieoCENgPuWUsJk9Eis5y0DOId-T85TOQKivcmRMYSOgfgc8UbvdXapq9wUPV_KW_Zg~~&file_name=2019_757+%2b+758_71-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29640/2019_757---758_71-2019-NĐ-CP.doc",
+      "sha256": "a12816b4e539547dda99c38aac331c7a939d3ce0fad21debf2cb170214cb3c3f",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

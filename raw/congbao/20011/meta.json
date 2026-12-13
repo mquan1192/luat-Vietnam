@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20011",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2016-nd-cp-20011.htm",
+  "fetched_at": "2026-12-13T14:27:06.532047934Z",
+  "page_sha256": "19b15be34934372ae720ea49931fb1e6598e4ce5c47c662311057e7353d011dd",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "62/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện hoạt động giám định tư pháp xây dựng và thí nghiệm chuyên ngành xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-20009.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "62_2016_NĐ-CP(14464).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD2hrqlyZTq_nIdEXRi7d4tCXUEVhIQALd7OlItDX_sohTtKyScr5YblhAiCxT2Cx&file_name=62_2016_N%c4%90-CP(14464).pdf",
+      "path": "raw/congbao/20011/62_2016_NĐ-CP-14464-.pdf",
+      "sha256": "a0354f7a716b3614545001311e0f21fcaa75612b60e9a133d335796598360070",
+      "bytes": 706686,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

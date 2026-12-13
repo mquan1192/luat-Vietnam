@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7163",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2011-nd-cp-7163.htm",
+  "fetched_at": "2026-12-13T15:27:19.572353669Z",
+  "page_sha256": "db07c52edd8a9c6277fb3924a27475a0e1ecdf25e8fb92ed134518e44a76fa22",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/09/2011",
+    "Ngày hiệu lực": "16/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2011/NĐ-CP",
+    "Trích yếu": "quy định các biện pháp bảo đảm tái hòa nhập cộng đồng đối với người chấp hành xong án phạt tù."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-12600.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2011-09-26",
+  "files": [
+    {
+      "name": "2011_511 + 512-80_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZMJK_AWnlAk3tykhmpGyRabrzH9u68r3W-AlgjRtzaq4T-GH8SU1U6oT8HWJC1T&file_name=2011_511+%2b+512-80_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7163/2011_511---512-80_2011_NĐ-CP.pdf",
+      "sha256": "e529d7d3c4872fc4bad953f25293c3968048d4af74c5b2aed1dcf252a6249392",
+      "bytes": 309978,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

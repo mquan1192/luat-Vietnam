@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6889",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2015-nd-cp-6889.htm",
+  "fetched_at": "2026-12-13T14:28:18.950193355Z",
+  "page_sha256": "638afd38065af12b17ff36bce0dbe3ff33ff98a7b764fb58ef93511e9e3d4723",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/02/2015",
+    "Ngày hiệu lực": "06/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/2015/NĐ-CP",
+    "Trích yếu": "quy định tiền lương tăng thêm đối với cán bộ, công chức, viên chức và người hưởng lương trong lực lượng vũ trang có hệ số lương từ 2,34 trở xuống."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-6885.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2015-03-07",
+  "files": [
+    {
+      "name": "2015_297 + 298-17_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROY36p_gsTUFDdPZ1tZ3Y56rrVylzodkNd8u5s8A7ZlUKfuXTICVIXN9cAgAgm2hv&file_name=2015_297+%2b+298-17_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6889/2015_297---298-17_2015_NĐ-CP.pdf",
+      "sha256": "ff3b8fd97b2f47d3c5690bc391f7e5e381b67c3203affd1c6fa5195f91c2c87e",
+      "bytes": 310491,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36786",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2022-nd-cp-36786.htm",
+  "fetched_at": "2026-12-13T13:10:54.582480727Z",
+  "page_sha256": "67dbb67eefb4c14e674ed19e0f7258a76cc1232a99dfa890e99148b561b3201c",
+  "attrs": {
+    "Công báo": "231 + 232 , 233 + 234",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/01/2022",
+    "Ngày hiệu lực": "31/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "17/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực hóa chất và vật liệu nổ công nghiệp; điện lực, an toàn đập thủy điện, sử dụng năng lượng tiết kiệm và hiệu quả; hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng; hoạt động dầu khí, kinh doanh xăng dầu và khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-36785.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2022-02-15",
+  "files": [
+    {
+      "name": "2022_231 + 232_17-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3taLAk7Xu9OT-UNyiHZF6RC0RUSU4_aHx7pHb2X9PvV4Mq6bcyAv5UXmWzlq3EGXzOfEix8CYohf2zRR-iSMg~~&file_name=2022_231+%2b+232_17-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_231 + 232_17-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3taLAk7Xu9OT-UNyiHZF6B7UH21T-zLGcOE14PCDfC6H6Dn6ZrsvuxkhUCb7Aas1bVpRmPgv3H_O5N4DbZ1gw~~&file_name=2022_231+%2b+232_17-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36786/2022_231---232_17-2022-NĐ-CP.doc",
+      "sha256": "b387800744cc03fca0eda218c17eb8de4774563798c5937aed068ef5c0e9e436",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_233 + 234_17-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3taLAk7Xu9OT-UNyiHZFwVfHCLidsCfJdiFZKMwLRgk7a_6RUOHZbi6ovLnDCSh1w_NBN0qk-AS7CmEDpW0RA~~&file_name=2022_233+%2b+234_17-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_233 + 234_17-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3taLAk7Xu9OT-UNyiHZF1g2VU0RmtuERTm-DMNT0Ai5zm8MXoK08bMDjXQafNReEZtCFreJC4uYXldnrmEy7Q~~&file_name=2022_233+%2b+234_17-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36786/2022_233---234_17-2022-NĐ-CP.doc",
+      "sha256": "5e7bc0b4afe9c47190f47b8482764fab139c127e84b2390a4975e6740cb302d5",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

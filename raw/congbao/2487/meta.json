@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2487",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2010-nd-cp-2487.htm",
+  "fetched_at": "2026-12-13T14:24:00.414957401Z",
+  "page_sha256": "7f7c42bc074bb551d33f251a0839c9a99812371675eefb29e66d53578788befe",
+  "attrs": {
+    "Công báo": "556 + 557",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/08/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "92/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật Phòng, chống bệnh truyền nhiễm về bảo đảm an toàn sinh học tại phòng xét nghiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/556-557-2486.htm",
+  "cong_bao_title": "Công báo số 556 + 557 ngày 2010-09-16",
+  "files": [
+    {
+      "name": "2010_556 + 557-92_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKj0oH1Sg8x19OVh73iP6klBYiLLJ8_moSnWpmRMpmv2Cz2LU1KcwEqjp1miIg_xp&file_name=2010_556+%2b+557-92_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2487/2010_556---557-92_2010_NĐ-CP.pdf",
+      "sha256": "5890be4eecbd77f6f774ab190a7ec13f5da1c64d9ec11aca182cde03c1d4d2a4",
+      "bytes": 323973,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

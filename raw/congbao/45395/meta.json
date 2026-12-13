@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45395",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2025-nd-cp-45395.htm",
+  "fetched_at": "2026-12-13T12:36:52.420352405Z",
+  "page_sha256": "f3bc0fac84b88114096f66a55d0a38b0ea931eb80095ec0e2db78e3ccd2862dc",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "165/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-45393.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2025-07-17",
+  "files": [
+    {
+      "name": "2025_909 + 910_165-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbS0hXEVJOP1EWzOHqw6Q-ynd3vJ4JM0ft4nYYZIH92lZqLocmYnCtJZDGFBHWhvwe9ogaeRAZ4FLkVvw8uhAg~~&file_name=2025_909+%2b+910_165-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_909 + 910_165-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbS0hXEVJOP1EWzOHqw6Q96Xq5ax4IB6GdvSAdVeCP9TJfsYajGhJ_4pFgxQDn8NGw4IflocIGwbbntSR3rY0A~~&file_name=2025_909+%2b+910_165-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45395/2025_909---910_165-2025-NĐ-CP.doc",
+      "sha256": "6de641431298e9081d85d7c9f7f93698bcfa690a7a19f30e08eaec7328181d37",
+      "bytes": 1119744,
+      "content_type": "application/msword"
+    }
+  ]
+}

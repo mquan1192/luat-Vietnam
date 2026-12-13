@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40001",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2023-nd-cp-40001.htm",
+  "fetched_at": "2026-12-13T12:58:30.675835446Z",
+  "page_sha256": "1c918bb1577ee6ea79886147c3c02cc51edfb2e18b07519251eff9760946c7fc",
+  "attrs": {
+    "Công báo": "959 + 960",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/08/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "59/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Thực hiện dân chủ ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/959-960-39999.htm",
+  "cong_bao_title": "Công báo số 959 + 960 ngày 2023-08-27",
+  "files": [
+    {
+      "name": "2023_959 + 960_59-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTdBv7Z50GLqhx5tMvw7CQkohSgOk9Mx7O0eiTL02e2CwFdm2BwzGYMtYR5xww2Td6oDJZQR3eVs_5GRRl2EVIw~~&file_name=2023_959+%2b+960_59-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_959 + 960_59-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTdBv7Z50GLqhx5tMvw7CQoW-M57-Ovxz7mHxy29MrCuSVqgT0-U_6nnUlbth8AYpGAuRieulkCiYyTNQh8-TEA~~&file_name=2023_959+%2b+960_59-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40001/2023_959---960_59-2023-NĐ-CP.doc",
+      "sha256": "3b125cbe717156fafb4587aa9ecd9d6d5f647903e949c2ab85dd858945c2880e",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20952",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2016-qd-ttg-20952.htm",
+  "fetched_at": "2026-12-13T14:37:59.682121856Z",
+  "page_sha256": "586a4fbcdf04f29b73cc1573048b6ba47bf46bf794f97f1237dfa75e821262ac",
+  "attrs": {
+    "Công báo": "1017+1018",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/09/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "38/2016/QĐ-TTg",
+    "Trích yếu": "về việc ban hành một số chính sách bảo vệ, phát triển rừng và đầu tư hỗ trợ kết cấu hạ tầng, giao nhiệm vụ công ích đối với các công ty nông, lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10171018-20948.htm",
+  "cong_bao_title": "Công báo số 1017+1018 ngày 2016-09-29",
+  "files": [
+    {
+      "name": "38_2016_QĐ-TTg(15456).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7pwSueGd7BfR22Al6Zw3MiDDF-TVDldnUS4WXF1lGuNv6qReCw3knZKL2qD-Bm5&file_name=38_2016_Q%c4%90-TTg(15456).pdf",
+      "path": "raw/congbao/20952/38_2016_QĐ-TTg-15456-.pdf",
+      "sha256": "e41a24a4de44583a66963a507a82c91ff4211383e8c65f4aa56da1d77728b0e4",
+      "bytes": 443126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

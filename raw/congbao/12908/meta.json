@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12908",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2011-nd-cp-12908.htm",
+  "fetched_at": "2026-12-13T15:26:57.938708242Z",
+  "page_sha256": "ea4cb48a42e94ea77bd039b60017e0c5a7df87ee729aa248b7ebe96536275f82",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/10/2011",
+    "Ngày hiệu lực": "20/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "95/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 202/2004/NĐ-CP ngày 10 tháng 12 năm 2004 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-12906.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2011-10-30",
+  "files": [
+    {
+      "name": "2011_543 + 544-95_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS8fefENL9jCkLATxWeC_M1ipEgx182ZAJz95O4VIuNY3ETc6aNLqAOZEz3bZrDRM&file_name=2011_543+%2b+544-95_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12908/2011_543---544-95_2011_NĐ-CP.pdf",
+      "sha256": "40a33f231099afa2d65619fe25c7df2d70766c6b09aa2e3a53e748a37e768c69",
+      "bytes": 224157,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

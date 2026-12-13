@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "9922",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-179-2013-nd-cp-9922.htm",
+  "fetched_at": "2026-12-13T14:02:55.523248124Z",
+  "page_sha256": "b8c7997a2bddfe4c8dad83b3d2611a03d559b6e9a787c4deaeaeb64e584c9be1",
+  "attrs": {
+    "Công báo": "857 + 858 , 859 + 860",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "30/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "179/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-9921.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2013-12-04",
+  "files": [
+    {
+      "name": "2013_857 + 858-179_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrsZmiRsUh7FX2H1VEiztUsSFxHuT65siCMyNFhgzbQGFY-gCv1I33koMI_oAamZb&file_name=2013_857+%2b+858-179_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9922/2013_857---858-179_2013_NĐ-CP.pdf",
+      "sha256": "722eafe06a2a81712d40eaad09ea939fe7fa97b36431cb5b8ec37c55b5276bd9",
+      "bytes": 727801,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_859 + 860-179_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE7lwtaVIDeXHDIliCgZgzpSPXzxHKFqePIRsvoRr5GpEvSJDsCzQ-7e7Z4_ZvQLe&file_name=2013_859+%2b+860-179_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9922/2013_859---860-179_2013_NĐ-CP.pdf",
+      "sha256": "3f2c527d4dc2f3f5de56b91af26918b9f5a02cb578d302bd0b3b2ef7f209ee15",
+      "bytes": 869593,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

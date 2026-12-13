@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3212",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-nq-cp-3212.htm",
+  "fetched_at": "2026-12-13T14:31:39.085931013Z",
+  "page_sha256": "f5b4b657e84284c84ef1a55fc4067d5d49e36c8d9df69c306917377e413bbb05",
+  "attrs": {
+    "Công báo": "693 + 694",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/07/2014",
+    "Ngày hiệu lực": "08/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/693-694-11780.htm",
+  "cong_bao_title": "Công báo số 693 + 694 ngày 2014-07-19",
+  "files": [
+    {
+      "name": "2014_693 + 694-47_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9AqNI8A7F9hJCb2oF7CrPKcgE-eJ0-hWIygxA11JlS16bhEkCUOhyWT2ssbqWTad&file_name=2014_693+%2b+694-47_NQ-CP.pdf",
+      "path": "raw/congbao/3212/2014_693---694-47_NQ-CP.pdf",
+      "sha256": "0f055c319600117dde280fdfb0274c0d0f5792439985c61d4db471a599482262",
+      "bytes": 405303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-btc-22250.htm",
+  "fetched_at": "2026-12-13T14:04:45.292756933Z",
+  "page_sha256": "0c742725e4f85320f75b5b7d857069be60f48475f844440370a563f4eb6073fd",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2017",
+    "Ngày hiệu lực": "22/02/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "02/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý kinh phí sự nghiệp bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-22246.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2017-02-19",
+  "files": [
+    {
+      "name": "02_2017_TT-BTC(16783).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgAffhBuUuCDxnDg3lWIKE4G_Ri4Sv4a1Ku87H7sTZWqVvTaCIe7NnwT8c8PUlfCA&file_name=02_2017_TT-BTC(16783).pdf",
+      "path": "raw/congbao/22250/02_2017_TT-BTC-16783-.pdf",
+      "sha256": "2e765ad8d525170c9a993c863047d2ab53cb8c68e76169d5130137a71f3ee928",
+      "bytes": 472144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

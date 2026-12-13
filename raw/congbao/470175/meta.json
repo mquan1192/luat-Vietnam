@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470175",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-294-2026-nd-cp-470175.htm",
+  "fetched_at": "2026-12-13T12:11:34.924629715Z",
+  "page_sha256": "76469b15d7373fd3b64c0e0dac57ae9db0fdc4d0de5f8c0372e250d18533b7db",
+  "attrs": {
+    "Công báo": "463",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "23/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "294/2026/NĐ-CP",
+    "Trích yếu": "Về tổ hợp tác"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-47394.htm",
+  "cong_bao_title": "Công báo số 463 ngày 2026-08-08",
+  "files": [
+    {
+      "name": "2026_463_294/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyH3_hq5kWDHyNabEJYRy00tU9p2OSRQ9kCUy8JcQaSxMf5iHQqxrFSIQfT3OLNQj59dz08MK4kLwbHVsDrTr5Q~~&file_name=2026_463_294%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470175/2026_463_294-2026-NĐ-CP.docx",
+      "sha256": "f9540efbcf373d7d1d63874f86b6bd4155494626896346910bd790f80ade9553",
+      "bytes": 104333,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_463_294/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyH3_hq5kWDHyNabEJYRy0809ERDcJ6eJK6vl0N0DK0Ixcmrh-w-yND34hwbSV3y8nU-ANqEY7WvItbbrKWPPmg~~&file_name=2026_463_294%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

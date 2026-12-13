@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19998",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-nq-cp-19998.htm",
+  "fetched_at": "2026-12-13T15:31:11.020171724Z",
+  "page_sha256": "93316df51aafc1de37f58f89551b140cfbd588853fd9cf753f5e1c4fabdea8e4",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "54/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 6 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-19990.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2016-07-10",
+  "files": [
+    {
+      "name": "54_NQ-CP(14473).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRds3_pNNvfvxNah7J45pW6wI7RAo8BMr7vziba8YdRFK5FF3Omlvm73W1na6GDB31&file_name=54_NQ-CP(14473).pdf",
+      "path": "raw/congbao/19998/54_NQ-CP-14473-.pdf",
+      "sha256": "acaddc6c43f79dadda0cdf80eb26ac91a8d33dc7199ff70bd8a4310261d5faea",
+      "bytes": 669116,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

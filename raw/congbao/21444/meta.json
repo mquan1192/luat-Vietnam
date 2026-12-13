@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21444",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-160-2016-nd-cp-21444.htm",
+  "fetched_at": "2026-12-13T14:02:24.209146438Z",
+  "page_sha256": "ef161289034af65f5febe0342d89558ebf3fcb9aee96cf251da951b3ed89acd5",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/11/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "160/2016/NĐ-CP",
+    "Trích yếu": "về điều kiện kinh doanh vận tải biển, kinh doanh dịch vụ đại lý tàu biển và dịch vụ lai dắt tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "160_2016_NĐ-CP(15967).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0U2xgmUJ5wMLVh11i0NLtkRVSmQguhhCUjdHzEN2rtxXV6KUZxLmnHrxSAceK7qZ&file_name=160_2016_N%c4%90-CP(15967).pdf",
+      "path": "raw/congbao/21444/160_2016_NĐ-CP-15967-.pdf",
+      "sha256": "86f4170b7aa11822847972f0bd95210dc47d494917c0b1b421f86ec42f627538",
+      "bytes": 333702,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

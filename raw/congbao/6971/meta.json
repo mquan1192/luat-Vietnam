@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6971",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2011-nd-cp-6971.htm",
+  "fetched_at": "2026-12-13T15:14:01.723188455Z",
+  "page_sha256": "9f30664063bc85936c2ccc808c50c3bddc7ccbc42e35593d672a7e3d8ea7d830",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/08/2011",
+    "Ngày hiệu lực": "30/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 37/2007/NĐ-CP ngày 09 tháng 3 năm 2007 của Chính phủ về minh bạch tài sản, thu nhập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-11967.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2011-08-18",
+  "files": [
+    {
+      "name": "2011_457 + 458-68_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4dn1-iaDiQ5ECoPjcsqr4GoTo5EpUxPoRN9OxZRWLCiO93RntwU8Y4WwkOhqZ9I&file_name=2011_457+%2b+458-68_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6971/2011_457---458-68_2011_NĐ-CP.pdf",
+      "sha256": "07486c1d67e14fd6268fcf3277a1b1c2a4eac4028348eaa2e9ec53f5fe325ab8",
+      "bytes": 373500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

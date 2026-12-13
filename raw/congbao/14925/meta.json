@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14925",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2014-nd-cp-14925.htm",
+  "fetched_at": "2026-12-13T14:46:06.994740529Z",
+  "page_sha256": "e782fed06634d2ac4e60634894f09bf39b0200f96d6b9141ec9321c8b119ce5f",
+  "attrs": {
+    "Công báo": "1039+1040",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "114/2014/NĐ-CP",
+    "Trích yếu": "quy định về đối tượng, điều kiện được phép nhập khẩu, phá dỡ tàu biển đã qua sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10391040-14924.htm",
+  "cong_bao_title": "Công báo số 1039+1040 ngày 2014-12-09",
+  "files": [
+    {
+      "name": "2014_1039+1040-114_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVcrklnFcVTh6UBWtSbTOn-a2pfQ3xmXbsWKgfK7tly4QDBUOGB3DbP9EIue70c5B9L0ERhjU03TlCpXb-yIisg~~&file_name=2014_1039%2b1040-114_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/14925/2014_1039-1040-114_2014_NĐ-CP.pdf",
+      "sha256": "b03d3dfe2ca787b98fe62dc1bf1e0e3525695df1560c7a280f2f8f586b04daeb",
+      "bytes": 403945,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

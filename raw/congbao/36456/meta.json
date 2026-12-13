@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36456",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2021-nd-cp-36456.htm",
+  "fetched_at": "2026-12-13T13:13:18.620481918Z",
+  "page_sha256": "0863382f89de974742f49de9bd0471e7dc408ab13bce9af797b0c94bc358bc7a",
+  "attrs": {
+    "Công báo": "67 + 68 , 69 + 70",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "140/2021/NĐ-CP",
+    "Trích yếu": "quy định chế độ áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng và cơ sở giáo dục bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-36455.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2022-01-16",
+  "files": [
+    {
+      "name": "2022_67 + 68_140-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl5uDzkLyPT57ztXGRMrMi_vMCMo1hlLMtTKLL0dDVwbpARyJxYqcR62I3osYkDhMPog-Rq_f7fQnlZtokgWoxw~~&file_name=2022_67+%2b+68_140-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_67 + 68_140-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl5uDzkLyPT57ztXGRMrMi9nkf9WY9c1HZvgrzNpNSzq-i4UxHkGBdsH8CIq3pVqgfKdMIO9TdD-X4a0IN9DI0A~~&file_name=2022_67+%2b+68_140-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36456/2022_67---68_140-2021-NĐ-CP.doc",
+      "sha256": "ee882867b8c0666869cac667a6330ac5d4c1ae6231ea382d1b3faeda8c32508f",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_69 + 70_140-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl5uDzkLyPT57ztXGRMrMi8eXsd5MNbIFTdtPDlvkzzDrPoAzDC8oHBJVBXreP_OZ7yaN18AHItiaTScTABd9bA~~&file_name=2022_69+%2b+70_140-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_69 + 70_140-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl5uDzkLyPT57ztXGRMrMixpCXu3bX9iAdIjw4kL1Nx6aB6C7rh8we27ydhySktQK8as5jtEAWj_YRljE-Z8hVQ~~&file_name=2022_69+%2b+70_140-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36456/2022_69---70_140-2021-NĐ-CP.doc",
+      "sha256": "fd285ae3115a2e875661f5c4bcb0bcfbe97b95481783136cbc9a4b0aabb9820f",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

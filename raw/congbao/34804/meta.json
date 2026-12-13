@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34804",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2021-nd-cp-34804.htm",
+  "fetched_at": "2026-12-13T13:15:48.600240115Z",
+  "page_sha256": "f2778c52e908f73c7f4364cc18bfa110c0818b670d76f9ced0a0e3a249277913",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "100/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 95/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-34801.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2021-11-22",
+  "files": [
+    {
+      "name": "2021_983 + 984_100-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ9cm7JDFldAndMB1KdKN5EtFmmbUy_CWXkfFtwJK7LPe3V69-aqAZ6JPLzYiMgKYh8Tk3e2j9U1XWQhrTAH4HQ~~&file_name=2021_983+%2b+984_100-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_983 + 984_100-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ9cm7JDFldAndMB1KdKN5OZEnfVQMGXgXH9gC-u0grYplou-NA7hplM66MxoDO9fCOruHOtlyvzfVwei4vf8iA~~&file_name=2021_983+%2b+984_100-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34804/2021_983---984_100-2021-NĐ-CP.doc",
+      "sha256": "869058ac70c62a0a3b753ee82e6dcf59e12f49558be4d235ceb937a1e87757a1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

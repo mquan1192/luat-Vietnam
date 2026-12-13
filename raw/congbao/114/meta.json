@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-bgddt-114.htm",
+  "fetched_at": "2026-12-13T14:04:25.510235655Z",
+  "page_sha256": "ddeedf5515365426c64e0a2426cf64d52bbb23ef4784e91fe3699a3f2d842776",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2011",
+    "Ngày hiệu lực": "20/11/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "43/2011/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 14/2009/TT-BGDĐT ngày 28 tháng 5 năm 2009 ban hành Điều lệ trường cao đẳng và Quyết định số 06/2008/QĐ-BGDĐT ngày 13 tháng 02 năm 2008 quy định đào tạo liên thông trình độ cao đẳng, đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-43_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCUtUvi0DOCj9XhILw3Hk_f4Yn3iN_Z09NOdix29HM2lj4b_1SKLwnRWX77ca8xk3NakJ6cxQxVQfDGSrIigxDA~~&file_name=2011_529+%2b+530-43_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/114/2011_529---530-43_2011_TT-BGDĐT.pdf",
+      "sha256": "1579e10e29801004f76f8cc5d883ff63cc8bbf97f85df537f80a2535b7b88cd8",
+      "bytes": 261064,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

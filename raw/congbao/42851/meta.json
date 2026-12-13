@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42851",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2024-nd-cp-42851.htm",
+  "fetched_at": "2026-12-13T12:49:26.931118891Z",
+  "page_sha256": "3f0de39ab52bba31814696abf70d919631ab2922697e17ac11ba8eb95325f83e",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/10/2024",
+    "Ngày hiệu lực": "04/10/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "123/2024/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-42849.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2024-10-18",
+  "files": [
+    {
+      "name": "2024_1115 + 1116_123-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7dCIPhJK9Ul8Ii6pVsyGRNUFBzHxaz5dP50BmiIVYXLopG0_zzyUg-4LliRKNflvNcHfNgDuMmG75TGVOhE8w~~&file_name=2024_1115+%2b+1116_123-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1115 + 1116_123-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7dCIPhJK9Ul8Ii6pVsyGeNduzMpaDSsS6WW4xG1yFRwA2OqTsuMsP_O5FaX8t3pF_VlA3_26GDSo0D32IRQYQ~~&file_name=2024_1115+%2b+1116_123-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42851/2024_1115---1116_123-2024-NĐ-CP.doc",
+      "sha256": "710e1d06b1a09d8f55c64000ff9b235c23edafa05d8326f3e7ac231e8b3a5e91",
+      "bytes": 278528,
+      "content_type": "application/msword"
+    }
+  ]
+}

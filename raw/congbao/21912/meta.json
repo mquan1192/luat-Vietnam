@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21912",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2016-tt-bct-21912.htm",
+  "fetched_at": "2026-12-13T14:59:18.810281345Z",
+  "page_sha256": "efe799f008e0102d2bc8ba4ee5a25951919a141b74c6cad5f51e1f21590360e1",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2016",
+    "Ngày hiệu lực": "18/01/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "28/2016/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2016 và năm 2017 với thuế suất thuế nhập khẩu ưu đãi đặc biệt 0% đối với hàng hóa có xuất xứ từ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-21906.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2017-01-16",
+  "files": [
+    {
+      "name": "28_2016_TT-BCT(16426).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROFvnrCZSa2KqyAT_KO39Cuzw6PiMo7-kV013xeR-8xn1kxnKQHQoEJ2DkDOJ_cn1&file_name=28_2016_TT-BCT(16426).pdf",
+      "path": "raw/congbao/21912/28_2016_TT-BCT-16426-.pdf",
+      "sha256": "0d2373bf17d45a25119f0e68e4831d0a38c15cf8ab773d12706e66ca10c3ebd3",
+      "bytes": 305852,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

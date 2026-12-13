@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24921",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2017-nd-cp-24921.htm",
+  "fetched_at": "2026-12-13T13:51:14.082021694Z",
+  "page_sha256": "329e168635e453ed09ebe30a7594790fce03964371b41e198980e763f0f732aa",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "115/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết trình tự, thủ tục, mức tiền pháp nhân thương mại phải nộp để bảo đảm thi hành án; việc tạm giữ, hoàn trả, nộp ngân sách nhà nước số tiền đã nộp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-24920.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2017-10-26",
+  "files": [
+    {
+      "name": "2017_797 + 798_115-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4if6FoKbg5fFRdYOckb_9kobAwOaT2rkvn0ZZy8xoM4RUy4SzQxyFwT3wBdGtmfOiygBpWw1zSbDqTwP4PoGSg~~&file_name=2017_797+%2b+798_115-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_797 + 798_115-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4if6FoKbg5fFRdYOckb_9jct9NAWjjJ3FPpQ2iMPOQrbsRnb1RzZMyNeRSuWNUVehfzlcBM-VQwiKYfOOZRzNw~~&file_name=2017_797+%2b+798_115-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24921/2017_797---798_115-2017-NĐ-CP.doc",
+      "sha256": "b7006196c6a7b8f9f4bb640b356d297b166ff757066316b9211e282bd4f2bd38",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

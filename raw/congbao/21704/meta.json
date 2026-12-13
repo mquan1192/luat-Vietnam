@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21704",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-212-2016-tt-btc-21704.htm",
+  "fetched_at": "2026-12-13T15:09:55.972833291Z",
+  "page_sha256": "435ab7923dc5b7fabe07a16c6b41a2b995adec5f52b1e40a54a8365235e95821",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "212/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy phép kinh doanh karaoke, vũ trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "212_2016_TT-BTC(16200).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRczX26thJCfNxe-b3dpzDcPpDnBMczhXQ_dIuy2sweK35Ri_Mln7dyFv_YkEmwUrv&file_name=212_2016_TT-BTC(16200).pdf",
+      "path": "raw/congbao/21704/212_2016_TT-BTC-16200-.pdf",
+      "sha256": "42b26e6d91f2f419624200a20daace718e15294ee552a506eb91388dee5283fd",
+      "bytes": 333437,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

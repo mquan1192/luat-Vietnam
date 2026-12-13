@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9568",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-154-2013-nd-cp-9568.htm",
+  "fetched_at": "2026-12-13T15:02:24.689895118Z",
+  "page_sha256": "f03e7bb4bb5b4af4183ff1a0645b259688e7609049d401ce5d2439e6aa5aa268",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "154/2013/NĐ-CP",
+    "Trích yếu": "quy định về khu công nghệ thông tin tập trung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-9567.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2013-11-27",
+  "files": [
+    {
+      "name": "2013_821 + 822-154_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjN5pfVwuKRRUVx4iOfGT30oX2g2ejA3dQtxcZQVzc7mAuimiNApXKFWHJa77RcEo&file_name=2013_821+%2b+822-154_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9568/2013_821---822-154_2013_NĐ-CP.pdf",
+      "sha256": "1e748016c37506ca8236ba5d1416d4109c6bc07a2f8166a236fa564b876bc9b1",
+      "bytes": 435686,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

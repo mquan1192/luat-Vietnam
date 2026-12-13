@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2013-nd-cp-8789.htm",
+  "fetched_at": "2026-12-13T15:04:58.549350437Z",
+  "page_sha256": "8f31b74d416a381e1311cf333273eb5126bd68352ff5829ff9ff323123baca33",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/10/2013",
+    "Ngày hiệu lực": "11/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "122/2013/NĐ-CP",
+    "Trích yếu": "quy định về tạm ngừng lưu thông, phong tỏa, niêm phong, tạm giữ và xử lý đối với tiền, tài sản liên quan đến khủng bố, tài trợ khủng bố; xác lập danh sách tổ chức, cá nhân liên quan đến khủng bố, tài trợ khủng bố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-8788.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2013-10-28",
+  "files": [
+    {
+      "name": "2013_705 + 706-122_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDldiKpWPISXRyqjfBFGl1ZMM7sVht2qhk6aczLPJYCJyqopbHxQNRw_J2y_NUZxi&file_name=2013_705+%2b+706-122_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8789/2013_705---706-122_2013_NĐ-CP.pdf",
+      "sha256": "d24e3b2f4bb641026362feda587085a04c5a26ad2c7d94d0aa560873006df930",
+      "bytes": 396273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2264",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2012-qd-ttg-2264.htm",
+  "fetched_at": "2026-12-13T14:03:50.157190479Z",
+  "page_sha256": "c7bf6bdae316c592b10cc2ad7ffd3fe31c0e8757e8c0a551464b1461b6d18b1b",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "30/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2012/QĐ-TTg",
+    "Trích yếu": "ban hành một số chính sách tăng cường công tác bảo vệ rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-14545.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2012-02-21",
+  "files": [
+    {
+      "name": "2012_165 + 166-07_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7jv5ClyaJR3bHI0oaOFBH2LgzS3b5Eo0mzV-YBHc7HlQWptaR5gMvkes0RCC58Db&file_name=2012_165+%2b+166-07_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2264/2012_165---166-07_2012_QĐ-TTg.pdf",
+      "sha256": "453fecbfb8452f4d43adcca68e59f4796e70d3c7f69f110f4cf47a4735637575",
+      "bytes": 255125,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

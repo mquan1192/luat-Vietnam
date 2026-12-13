@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45046",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2025-nd-cp-45046.htm",
+  "fetched_at": "2026-12-13T12:39:45.428094686Z",
+  "page_sha256": "18c40524d6e0792a8989d3d7421d79b6f007d5f050761703b9626affbb870060",
+  "attrs": {
+    "Công báo": "769 + 770 , 771 + 772",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/06/2025",
+    "Ngày hiệu lực": "01/08/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "119/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-45044.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2025-06-23",
+  "files": [
+    {
+      "name": "2025_769 + 770_119-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFta2ykRys-6BsK-lLhaVfWr0v3XwdK0tds9twd5ndDz_LcolzlMCcSRxI9SEWe4ljeHFVMmRmhduIib9L6JhnQ~~&file_name=2025_769+%2b+770_119-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_769 + 770_119-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFta2ykRys-6BsK-lLhaVfQsBxDw_0VaBKW5T9A94RToonQBKF_NBy-XOu31pV69zdqcrhoxhhyzSre6N-MNLig~~&file_name=2025_769+%2b+770_119-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45046/2025_769---770_119-2025-NĐ-CP.doc",
+      "sha256": "bb9ac27c14eb73d28303a49b86e083bf227f6908b36cea4cd645a553d9c3b359",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_771 + 772_119-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFta2ykRys-6BsK-lLhaVfQB_gzYrVinikawIdKxMtn_SAkdaDAfZV_XEsIJTzh36JzKgQRuAkWKLKEUoDIZJKw~~&file_name=2025_771+%2b+772_119-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_771 + 772_119-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFta2ykRys-6BsK-lLhaVfX9fDBj6rLHJ4RuJLaACXIMS0BfZAqh2mwSlm6-UCUfnFjkVlqa_agJhU0J0nWmLaQ~~&file_name=2025_771+%2b+772_119-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45046/2025_771---772_119-2025-NĐ-CP.doc",
+      "sha256": "e8c60f86fe39b01b249a7304963b83fdb36a44bfc9baf023497d09f30aa386bb",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

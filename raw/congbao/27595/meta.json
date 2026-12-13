@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27595",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-150-2018-nd-cp-27595.htm",
+  "fetched_at": "2026-12-13T13:39:21.470704511Z",
+  "page_sha256": "b68fa691ef702da98136f1caa4f3746d89ce0e71f61bffb832919f75c1e2513b",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/11/2018",
+    "Ngày hiệu lực": "24/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "150/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi một số Nghị định liên quan đến điều kiện đầu tư kinh doanh và thủ tục hành chính trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-27593.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2018-11-15",
+  "files": [
+    {
+      "name": "2018_1035 + 1036_150-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLgG8czXnfJeAPl4bLeQ7jPmi51mohWmrAchLgTrn11Tlh2KaTRCZ-_MrGphRSZD-r4nvvT9PnmoFv74OkXdIZQ~~&file_name=2018_1035+%2b+1036_150-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1035 + 1036_150-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLgG8czXnfJeAPl4bLeQ7jMeQ-hyoyRxA2vN4x8bOSjTXXvY1ep-_j8YCeeLuZ1shEDm99JoRSnzAZMozqhxA5g~~&file_name=2018_1035+%2b+1036_150-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27595/2018_1035---1036_150-2018-NĐ-CP.doc",
+      "sha256": "f6e294970a4c992cf39158c8f740498108af40419b9a0437d070837aa7691565",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

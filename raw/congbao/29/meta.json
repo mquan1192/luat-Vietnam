@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "29",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2012-nd-cp-29.htm",
+  "fetched_at": "2026-12-13T15:20:32.019974753Z",
+  "page_sha256": "c2f2785be2ea14aa7c91a5541283e7c6102009ccfe40924edac999434f2b77d1",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "90/2012/NĐ-CP",
+    "Trích yếu": "về tổ chức và hoạt động thanh tra ngành Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-90_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROuMe4rFE6IhRMl5wuA6cEDz5B1fd9ZfZywjX96K0AbIC-2OhOwFR5DD-CRi4cqW1&file_name=2012_657+%2b+658-90_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/29/2012_657---658-90_2012_NĐ-CP.pdf",
+      "sha256": "e598bf5383a39bd8d4acf9ac8ac581af07aeebc3569ad6b21febe133e5246388",
+      "bytes": 274467,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8051",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-138-2013-nd-cp-8051.htm",
+  "fetched_at": "2026-12-13T14:37:48.733833847Z",
+  "page_sha256": "0f9576fd93e4b6d12f02c9f65755cd6dcbf41ecc4e30780cbb5609cbb19fd304",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "138/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-8849.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2013-11-03",
+  "files": [
+    {
+      "name": "2013_719 + 720-138_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzKjV-79uM0r-3GFWEIhZ2RPY9t_ZIb1PcaQyS5TQgP7r5Gqa_ty2rnruSCgjXKZD&file_name=2013_719+%2b+720-138_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8051/2013_719---720-138_2013_NĐ-CP.pdf",
+      "sha256": "75c3022619fd81d97ff3dad7939725421ac9aa0420c87447d8935d8340dc2546",
+      "bytes": 437358,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

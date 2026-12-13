@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2940",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-178-2014-tt-btc-2940.htm",
+  "fetched_at": "2026-12-13T15:15:05.447350501Z",
+  "page_sha256": "6ee471755cca6512adef4f0926093cbe4eb7fbbe0d79c023638f7f7f7796f5c3",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "09/01/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "178/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về tài chính khi thực hiện đấu thầu, đặt hàng, giao kế hoạch đối với các đơn vị làm nhiệm vụ quản lý khai thác công trình thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-2933.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2015-01-06",
+  "files": [
+    {
+      "name": "2015_23 + 24-178_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnMK8emLAhSJtt4osIuF4sW1_dILhnViGWSRdJ56dYDnfpY4cGhurd083R-SLWzsa&file_name=2015_23+%2b+24-178_2014_TT-BTC.pdf",
+      "path": "raw/congbao/2940/2015_23---24-178_2014_TT-BTC.pdf",
+      "sha256": "723b2d67855dd40ff7c9c4bf3a9afbf47925cc01035f27e56f21921271cce1a2",
+      "bytes": 458572,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

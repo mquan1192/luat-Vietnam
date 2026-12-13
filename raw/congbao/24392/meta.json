@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24392",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2017-nd-cp-24392.htm",
+  "fetched_at": "2026-12-13T13:53:34.997926192Z",
+  "page_sha256": "b9e60d94956bac7d613b9e5e1560691e2e71690bb911f863d04fceea2c0c80d8",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "90/2017/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-24391.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2017-08-11",
+  "files": [
+    {
+      "name": "2017_579 + 580_90-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0INl34Q5pvdjjVIY9ETmPniAwmCL3byDQWbHDBfZWWT1BSwKVMQXb0dQpql4sWHLwrOy5VOKMmR7XHaw6mVFg~~&file_name=2017_579+%2b+580_90-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_579 + 580_90-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0INl34Q5pvdjjVIY9ETmOk4uLTS3Lf4SnKCf-ouii7dqlVrEMsMyII3rufB7UBbT5Rz5aGCTxYCoB7dPf6Fpw~~&file_name=2017_579+%2b+580_90-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24392/2017_579---580_90-2017-NĐ-CP.doc",
+      "sha256": "bcce52245b95b1f4983eb004710725699f37c158e552a2b174eebc2221ee1029",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

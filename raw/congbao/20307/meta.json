@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20307",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2016-nd-cp-20307.htm",
+  "fetched_at": "2026-12-13T14:25:17.300653935Z",
+  "page_sha256": "739dff3495ff5d977c15264f50b8d5a4e785accdeb6853b41f53b4d000f40ab1",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện kinh doanh dịch vụ đào tạo, bồi dưỡng kiến thức chuyên môn, nghiệp vụ quản lý vận hành nhà chung cư, kiến thức hành nghề môi giới bất động sản, điều hành sàn giao dịch bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-20300.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2016-07-27",
+  "files": [
+    {
+      "name": "79_2016_NĐ-CP(14891).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRveYT5F9APri1wqNYm3LF3pvQ8GxFbZxCTPgUCEII0LunNA3NzFgAd-9h94iPXlbQ&file_name=79_2016_N%c4%90-CP(14891).pdf",
+      "path": "raw/congbao/20307/79_2016_NĐ-CP-14891-.pdf",
+      "sha256": "d970c0fdd2a1c75861caae782e4bbb078afd496d11470e7c73e31d60cf56d33e",
+      "bytes": 298184,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22593",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-vpcp-22593.htm",
+  "fetched_at": "2026-12-13T14:29:06.212899726Z",
+  "page_sha256": "c3f40b973a76312c5ab86b91604ba4680b9945f25d6d08086f0eb432cd51abf8",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2017",
+    "Ngày hiệu lực": "15/05/2017",
+    "Người ký": "MAI TIẾN DŨNG",
+    "Số, ký hiệu": "01/2017/TT-VPCP",
+    "Trích yếu": "hướng dẫn thực hiện quy định về Công báo tại Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-22592.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2017-04-09",
+  "files": [
+    {
+      "name": "01_2017_TT-VPCP(17110).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpDzOeyqJp8dUfcmT0c7oW6gr048ZSDU77QHAhiJEeFrcftXodYWvfzoMpIpBMAO8&file_name=01_2017_TT-VPCP(17110).pdf",
+      "path": "raw/congbao/22593/01_2017_TT-VPCP-17110-.pdf",
+      "sha256": "388020c363ff1063c79d3123e8f07080f30e9e95918462b194eae0fda4101c8b",
+      "bytes": 1734244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

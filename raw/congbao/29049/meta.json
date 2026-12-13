@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29049",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-48-2019-nd-cp-29049.htm",
+  "fetched_at": "2026-12-13T13:34:24.741450630Z",
+  "page_sha256": "df5854114f9ba6511a69a5b90d123943d605361c174c20f3bc0043ba27c7d5db",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/06/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "48/2019/NĐ-CP",
+    "Trích yếu": "quy định về quản lý hoạt động của phương tiện phục vụ vui chơi, giải trí dưới nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-29047.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2019-06-11",
+  "files": [
+    {
+      "name": "2019_475 + 476_48-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcY9b8n6voghtGil6JU89ecr23h2b7OBwNdDpOX2gAP1M0hVFYiGyquvbv1uUp_5CfRYXf2SXiu35BJZLdLW-xQ~~&file_name=2019_475+%2b+476_48-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_475 + 476_48-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcY9b8n6voghtGil6JU89eUul42LQhl8ghc-HUXiKG1XXQw41IUeHT5xyPUCgL7uueuRkcKcKvWdSxivWRo67nQ~~&file_name=2019_475+%2b+476_48-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29049/2019_475---476_48-2019-NĐ-CP.doc",
+      "sha256": "02e1a07899c06a64e540432aed409cb8ab51766b7e4202368ff5e21aa47f6740",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

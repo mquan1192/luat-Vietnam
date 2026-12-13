@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46528",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-284-2025-nd-cp-46528.htm",
+  "fetched_at": "2026-12-13T12:29:49.136257288Z",
+  "page_sha256": "d5ef6c3c40b03f30e2d6b18d7dd0aba46f4c7b372651cf20ad57353ba63d7c11",
+  "attrs": {
+    "Công báo": "1563 + 1564",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "06/11/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "284/2025/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức và hoạt động của Thanh tra quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1563-1564-46526.htm",
+  "cong_bao_title": "Công báo số 1563 + 1564 ngày 2025-11-16",
+  "files": [
+    {
+      "name": "2025_1563 + 1564_284-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPVY4iWSqJTY1hJqpZKhojTmPix0TojIq7iKngmbVD7_PSS3oNLiUxP1_QUIuL6Ep0MTVE6IdG3N61C4XR_9eGg~~&file_name=2025_1563+%2b+1564_284-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1563 + 1564_284-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPVY4iWSqJTY1hJqpZKhojWKipG2n0IeWM0iGZ6oSkcqcO71h5vX53N1G_7jAPbmmhKYVQHMfueT2wVmMxsCCVA~~&file_name=2025_1563+%2b+1564_284-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46528/2025_1563---1564_284-2025-NĐ-CP.doc",
+      "sha256": "ca9ae450cf6a69d415d21a3b5ce4661608fd59fe653beb7fc086ab9d1c3961ff",
+      "bytes": 510464,
+      "content_type": "application/msword"
+    }
+  ]
+}

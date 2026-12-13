@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2026-nd-cp-468796.htm",
+  "fetched_at": "2026-12-13T12:24:34.218472695Z",
+  "page_sha256": "525019ffe1591ce1e1b572a7bdb6cb90820c9d42a08bd605203c6e321fef0fbe",
+  "attrs": {
+    "Công báo": "77",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2026",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "24/2026/NĐ-CP",
+    "Trích yếu": "Quy định các danh mục hoá chất thuộc phạm vi điều chỉnh của Luật Hoá chất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-46975.htm",
+  "cong_bao_title": "Công báo số 77 ngày 2026-02-01",
+  "files": [
+    {
+      "name": "2026_77_24/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpGSIAdXmveHIay9MD_CiNW3Mso8yYecSo8mYT0Kzj9PU2ARB6Iuy4DXxlM8Xynx3&file_name=2026_77_24%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468796/2026_77_24-2026-NĐ-CP.docx",
+      "sha256": "d63d27dced6e96937db13d5fa30448532dcce6939fe12f23059f083b3df60dee",
+      "bytes": 274331,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_77_24/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHTI_bJu7fJGwPGSJJCn4xj_wjaaySdxs-xIcD0s47dW3WpRmxYpFllMe4ENHZdiq&file_name=2026_77_24%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3046",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2014-nd-cp-3046.htm",
+  "fetched_at": "2026-12-13T14:45:40.995596691Z",
+  "page_sha256": "952961938efbbad3e529c18c3695bdf44103840a53349b68a721c761ed2c0bd5",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2014",
+    "Ngày hiệu lực": "27/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "122/2014/NĐ-CP",
+    "Trích yếu": "về tổ chức và hoạt động của Thanh tra y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-3041.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2015-01-09",
+  "files": [
+    {
+      "name": "2015_37 + 38-122_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5f_Aa0i7T-3hJkzEEuJQ1ahcONIWgV1QU_ojJPq1b3BlebmfrEN-dS1PBW_G-WC3&file_name=2015_37+%2b+38-122_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3046/2015_37---38-122_2014_NĐ-CP.pdf",
+      "sha256": "4fb7ce75a8557a936ce99e3ed2c8a9114eb176c24f6fdc26131f3c8ce668e5d9",
+      "bytes": 404761,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

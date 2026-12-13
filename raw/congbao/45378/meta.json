@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45378",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2025-nd-cp-45378.htm",
+  "fetched_at": "2026-12-13T12:36:41.448220107Z",
+  "page_sha256": "738b62bafa113589c9f7c85818018438c3ddec2bd4ae09f9ff152734cf1a69e8",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "180/2025/NĐ-CP",
+    "Trích yếu": "về cơ chế, chính sách hợp tác công tư trong lĩnh vực phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-45377.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2025-07-16",
+  "files": [
+    {
+      "name": "2025_899 + 900_180-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ovipBC4oOdtR6z0BHq9_ajasqejuquUcnjYsFI-71mxuQDllv8RPA_SLJTJRAK0PkHkmY6YaaHkKI0ijPa7FQ~~&file_name=2025_899+%2b+900_180-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_899 + 900_180-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ovipBC4oOdtR6z0BHq9_ZSMCzX4ha6hRAGbiv3gTPirZqAY-RhqIxrbZw8KF8zONe71LYFk3rwDRYuiphzYWg~~&file_name=2025_899+%2b+900_180-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45378/2025_899---900_180-2025-NĐ-CP.doc",
+      "sha256": "59ee8f8e356aea9b215f9eb011141c739aad9bee37e103d5906b7e69440ee5e9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

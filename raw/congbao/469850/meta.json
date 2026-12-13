@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-223-2026-nd-cp-469850.htm",
+  "fetched_at": "2026-12-13T12:15:03.875325619Z",
+  "page_sha256": "38510a3d3f554cf5a0cb90cd74fd3a62eb05df9098db745659b6f195e772a290",
+  "attrs": {
+    "Công báo": "372",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "223/2026/NĐ-CP",
+    "Trích yếu": "về tàu bay và khai thác tàu bay"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/372-47293.htm",
+  "cong_bao_title": "Công báo số 372 ngày 2026-07-07",
+  "files": [
+    {
+      "name": "2026_372_223/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwwsk0ix2yvYC9Nka4222A0OE29wOrDqX2G5eBlvdPB6vrFkbIKQdj4Vr0IFtXYTeDwMABXs8yMT6Zj5gCsPq-JA~~&file_name=2026_372_223%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469850/2026_372_223-2026-NĐ-CP.docx",
+      "sha256": "14c31ec9ac3edc417fc02d87ae8ed65be19dfe2cf7ae161dd8b84c52516098c9",
+      "bytes": 422317,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_372_223/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwwsk0ix2yvYC9Nka4222A0F2fyqZFnu3SF3C983FEXjh8AhNUP57u8OgR_ehheWqI6Da4jpAJqnNyOjjEhhlgcw~~&file_name=2026_372_223%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

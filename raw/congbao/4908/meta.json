@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4908",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2012-nd-cp-4908.htm",
+  "fetched_at": "2026-12-13T15:22:56.958543927Z",
+  "page_sha256": "9fa76231bfa24c100e60a857edd520cf9be09547900a31f129f295e525e1117d",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "10/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "53/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định về lĩnh vực thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-16218.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2012-07-03",
+  "files": [
+    {
+      "name": "2012_413 + 414-53_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7nGDsHwC_TdWJvljG_jyNXLP-CeYJSTQDVjorUVwB2kySYDpcMC4K5wHz1Bn76U_&file_name=2012_413+%2b+414-53_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4908/2012_413---414-53_2012_NĐ-CP.pdf",
+      "sha256": "69375e3179827a571d9238bf3a88d642260226f3b128d06c97021d25eb2c3126",
+      "bytes": 618553,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

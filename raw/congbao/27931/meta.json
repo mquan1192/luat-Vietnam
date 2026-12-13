@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27931",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-164-2018-nd-cp-27931.htm",
+  "fetched_at": "2026-12-13T13:38:11.337440980Z",
+  "page_sha256": "42255f1e5f2fa1b9368f2f737e9ba2b562d3888eb4a465b7e2c935cdaeed6ce8",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "164/2018/NĐ-CP",
+    "Trích yếu": "về kết hợp quốc phòng với kinh tế - xã hội và kinh tế - xã hội với quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-27930.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2019-01-03",
+  "files": [
+    {
+      "name": "2019_11 + 12_164-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfIo1RV9oM7w004-lsxpunnsBRVaB0L0LkeS9TU3Bzy6pCJAqJMW4eHcl7JLNFHlz7hKbTHWadk-kG71AQOxMyw~~&file_name=2019_11+%2b+12_164-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_11 + 12_164-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfIo1RV9oM7w004-lsxpunjAqb05il_9aqbZ2Ct2E6XfqDdhjuKSClTSozx9wC3H_5g8-jculmtKJ2WwSMaOEag~~&file_name=2019_11+%2b+12_164-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27931/2019_11---12_164-2018-NĐ-CP.doc",
+      "sha256": "6514f957aa7ed10b078b0a32a7c2b2cb369e51c9da6e430496907a012a191a93",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

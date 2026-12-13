@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20023",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-65-2016-nd-cp-20023.htm",
+  "fetched_at": "2026-12-13T14:26:40.719378503Z",
+  "page_sha256": "e5da67dc8b267a41ee31d02c11ec7e930554af0799017d0403a00596c708c560",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "65/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện kinh doanh dịch vụ đào tạo lái xe ô tô và dịch vụ sát hạch lái xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-20020.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "65_2016_NĐ-CP(14493).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX0441bgWA18NmifLXHBHac6X0GriHxjWVVIIu1jlkidyCMgRjvtI3dlgyhkjnH5h&file_name=65_2016_N%c4%90-CP(14493).pdf",
+      "path": "raw/congbao/20023/65_2016_NĐ-CP-14493-.pdf",
+      "sha256": "b99ac1ebb708a6fc0fa91ee548f86403f4bc253b6af17ce73e567af513d4f87f",
+      "bytes": 1020121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

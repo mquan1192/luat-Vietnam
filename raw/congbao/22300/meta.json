@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22300",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2017-nd-cp-22300.htm",
+  "fetched_at": "2026-12-13T14:00:02.978690054Z",
+  "page_sha256": "3441993fe8eec8b1f7953954fa9b7d22ddcc719657856aba57d0e4c4f1411425",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/02/2017",
+    "Ngày hiệu lực": "17/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-22296.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2017-02-27",
+  "files": [
+    {
+      "name": "17_2017_NĐ-CP(16823).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzTBgwccig9Eri8oAK8rGa6pFwHiFCKZgZlSWSvWL8b6-Wk8wo2UtomOVTqFewfzH&file_name=17_2017_N%c4%90-CP(16823).pdf",
+      "path": "raw/congbao/22300/17_2017_NĐ-CP-16823-.pdf",
+      "sha256": "29fab30adafe2381fc81b85d443fc25b4c816a8971eef62e295f9bbc920a296b",
+      "bytes": 360412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

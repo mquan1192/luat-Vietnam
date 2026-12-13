@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31714",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2020-nd-cp-31714.htm",
+  "fetched_at": "2026-12-13T13:25:38.167039223Z",
+  "page_sha256": "2aaa5eeb727b9a4181afce84e4be7e946c1c9996bb7d377c4b4f1395df122512",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "84/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-31713.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2020-07-31",
+  "files": [
+    {
+      "name": "2020_731 + 732_84-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRshcGX1E0jIchAu8HLLdUNYMOKLRSqbvMo-p_bldgXk7OyLftk19yU0cawHf0Iw2fdFNl0i98YVvrZHdCbc3sqA~~&file_name=2020_731+%2b+732_84-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_731 + 732_84-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRshcGX1E0jIchAu8HLLdUNRlsjLPGnvHOsVJFEh78sCbXtL_dRsMsH6z94T_5Gt7dipjYOvKn3uBmOFP4mF-egA~~&file_name=2020_731+%2b+732_84-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31714/2020_731---732_84-2020-NĐ-CP.doc",
+      "sha256": "f859bbf795702c50eb602090156c9c5f341c66c1b52895be9f39b307f0609add",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

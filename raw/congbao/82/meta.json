@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "82",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2012-nd-cp-82.htm",
+  "fetched_at": "2026-12-13T14:38:54.447885768Z",
+  "page_sha256": "707d2d9e5ef6e9fbba51b276e096fe54dada47cd1dad001b808f26d318cf0236",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "107/2012/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-107_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRe7KGjZQSBxQHViYMDqimv2dZ_R9yLiPJ4-o2eeQ6V6w2xvZGJ3qSKwULj9qzyT&file_name=2013_01%2b02-107_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/82/2013_01-02-107_2012_NĐ-CP.pdf",
+      "sha256": "c1c691563fcfae6c7af8ce35245d594d8e09739dea7ad1d94a4a2f5efd814728",
+      "bytes": 258827,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

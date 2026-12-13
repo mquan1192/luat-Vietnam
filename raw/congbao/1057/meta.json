@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1057",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-nq-cp-1057.htm",
+  "fetched_at": "2026-12-13T15:19:23.415697384Z",
+  "page_sha256": "cf52ba9d134e43308d20d0e8c876d5891b2af38dd1df301e39d10bdd0d4d908c",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2010",
+    "Ngày hiệu lực": "27/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-6845.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2011-01-12",
+  "files": [
+    {
+      "name": "2011_49 + 50-70_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg5FXGdedpn1UzaWwqxymJtee_EZCZf7ELDdDqt3Ui8WQwE-eYBqA-vmnCOS7ctLM&file_name=2011_49+%2b+50-70_NQ-CP.pdf",
+      "path": "raw/congbao/1057/2011_49---50-70_NQ-CP.pdf",
+      "sha256": "e7dd4e7bf4a77125b693d60c78c63e347dad4979b4e213f094ad0925ce7bd977",
+      "bytes": 502601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

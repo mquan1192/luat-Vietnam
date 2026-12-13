@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5205",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-bkhcn-5205.htm",
+  "fetched_at": "2026-12-13T15:25:08.631434737Z",
+  "page_sha256": "daaba115a52fdca300172185e685c4d116e918fd667fce50445c65631a443d48",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "18/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn thi hành một số quy định của Điều lệ Sáng kiến được ban hành theo Nghị định số 13/2012/NĐ-CP ngày 02 tháng 3 năm 2012 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-7759.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2013-09-11",
+  "files": [
+    {
+      "name": "2013_561 + 562-18_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSi0c_wRrmxyDYxiKVZnxa0yBgdonKjoG2lU9TLnzSacJbaoPkzWTSY7Az82ToKRQ_1Ji1gGKRAGhGA-jTc29qA~~&file_name=2013_561+%2b+562-18_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/5205/2013_561---562-18_2013_TT-BKHCN.pdf",
+      "sha256": "7922a800b9cf902a79d0d29708194a2b5c68f45a0f8f28c899459fdbf5df92bd",
+      "bytes": 558365,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

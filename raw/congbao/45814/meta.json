@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45814",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-222-2025-nd-cp-45814.htm",
+  "fetched_at": "2026-12-13T12:34:16.652787059Z",
+  "page_sha256": "cadcb4d5f68f00a2823671430cee8f3162f46b033bf6494ebafdcd9283360656",
+  "attrs": {
+    "Công báo": "1081 +1082",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/08/2025",
+    "Ngày hiệu lực": "25/09/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "222/2025/NĐ-CP",
+    "Trích yếu": "quy định việc dạy và học bằng tiếng nước ngoài trong cơ sở giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1081-1082-45813.htm",
+  "cong_bao_title": "Công báo số 1081 +1082 ngày 2025-08-22",
+  "files": [
+    {
+      "name": "2025_1081 +1082_222-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR04kFDQEYSlg2MFiJgYXHfGkCF3dE0ouZXCiK1BlsqEAqV5Ymmz_pwTUyqxRo5Ev2629OR805uynBRKQ3kw-y8w~~&file_name=2025_1081+%2b1082_222-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1081 +1082_222-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR04kFDQEYSlg2MFiJgYXHfI6HFAPcnfb4KSKOBNHcdBlGGHkIsx3Fpy54G9930TxRp4wVrARKxOtUdsmaUqWTjA~~&file_name=2025_1081+%2b1082_222-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45814/2025_1081--1082_222-2025-NĐ-CP.doc",
+      "sha256": "d07ca9ed7ae3412b9efe91b4656d3629be402639b4c5fa9b0c23a3bf84849261",
+      "bytes": 309248,
+      "content_type": "application/msword"
+    }
+  ]
+}

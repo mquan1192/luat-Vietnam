@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-143-2016-tt-btc-21189.htm",
+  "fetched_at": "2026-12-13T15:12:05.956291999Z",
+  "page_sha256": "c44fc207c02f4e88752a2c445390554c60d0a99abe8466b6076795a5b2005918",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "143/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép thành lập Văn phòng đại diện của tổ chức xúc tiến thương mại nước ngoài, thương nhân nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-21182.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2016-11-05",
+  "files": [
+    {
+      "name": "143_2016_TT-BTC(15720).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRigudZxuXKwUjOAOfZAk_GsevnU6q7ymHp408ltmypulDS-_VoGUSMpZHqPhlSkNW&file_name=143_2016_TT-BTC(15720).pdf",
+      "path": "raw/congbao/21189/143_2016_TT-BTC-15720-.pdf",
+      "sha256": "62a2fd20675f3691096bc6068900d704bcadf3620c471d4fd636ce725fc9ef30",
+      "bytes": 290821,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

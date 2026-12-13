@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38392",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-104-2022-nd-cp-38392.htm",
+  "fetched_at": "2026-12-13T13:07:02.704775039Z",
+  "page_sha256": "9a23c6f716ea1b772ef08d1383e65c56f7b0cbb49a3bb0090b5a7ffa7e7dc1ab",
+  "attrs": {
+    "Công báo": "965 + 966",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "104/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các nghị định liên quan đến việc nộp, xuất trình sổ hộ khẩu, sổ tạm trú giấy khi thực hiện thủ tục hành chính, cung cấp dịch vụ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/965-966-38391.htm",
+  "cong_bao_title": "Công báo số 965 + 966 ngày 2022-12-31",
+  "files": [
+    {
+      "name": "2022_965 + 966_104-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUqBmfgsZ0uWcJSWcQjStBxv6XWs_jEpmBysCRZZmDGVgBSVtB8B_KrrLb-QIfAu-Kkqb1mDlaGmDSksSnljOQ~~&file_name=2022_965+%2b+966_104-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_965 + 966_104-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUqBmfgsZ0uWcJSWcQjStBTzLGSN2tVeDwAk7qr5d2Ck_ujQTjZ5I5newLWsfWUBtxTd1xknlaJIw8bRq0tI2w~~&file_name=2022_965+%2b+966_104-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38392/2022_965---966_104-2022-NĐ-CP.doc",
+      "sha256": "45390dbe91d250c4e1b7b90d71b5cf8fdc88ab5cbd6a977876893108c7c0768a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

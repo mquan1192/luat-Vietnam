@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10337",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2014-nd-cp-10337.htm",
+  "fetched_at": "2026-12-13T14:51:04.953515347Z",
+  "page_sha256": "b986450ab38b5a949a0237a01012e81afbd9ed40ab7f8a8ee63b11c6c3f7e473",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2014/NĐ-CP",
+    "Trích yếu": "quy định việc giao các khu vực biển nhất định cho tổ chức, cá nhân khai thác, sử dụng tài nguyên biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-10336.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2014-06-06",
+  "files": [
+    {
+      "name": "2014_565 + 566-51_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9qKqMUvNQN_ef_Xw32W2aLOHAaJOutMGMS2w_y8Smji-l1ANUkKVoSVDDE_2WTRE&file_name=2014_565+%2b+566-51_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10337/2014_565---566-51_2014_NĐ-CP.pdf",
+      "sha256": "3738b36aa5d5c7486750c27eeecb274dc64d2b2f40c745bc0d13fedf3c6916f7",
+      "bytes": 708841,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21381",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-165-2016-tt-btc-21381.htm",
+  "fetched_at": "2026-12-13T15:11:39.553581072Z",
+  "page_sha256": "440e84a97e3da80517f9afef615ae6798ccea55896e192a60b92c1eb16589c7a",
+  "attrs": {
+    "Công báo": "1209+1210",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "165/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp Giấy phép thành lập Văn phòng đại diện của doanh nghiệp quảng cáo nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12091210-21370.htm",
+  "cong_bao_title": "Công báo số 1209+1210 ngày 2016-11-27",
+  "files": [
+    {
+      "name": "165_2016_TT-BTC(15915).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfGAcZ5Ben-7O_GjMusKiKIXz1YGMa_M2e4yT8mMYBQ3JPchyK2rFJWMVLyamL-S7&file_name=165_2016_TT-BTC(15915).pdf",
+      "path": "raw/congbao/21381/165_2016_TT-BTC-15915-.pdf",
+      "sha256": "347996603b8b114a37a97319634eaa9f4298bf073a022ec062a67e3be578fead",
+      "bytes": 327121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

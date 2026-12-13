@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11323",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2011-qd-ttg-11323.htm",
+  "fetched_at": "2026-12-13T15:29:42.898676982Z",
+  "page_sha256": "66c838ce95688dfcef07b6d40936bb037c31dd03ef480053d60402f44d7b7e6c",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/2011/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Viễn thông trực thuộc Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-11322.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2011-07-10",
+  "files": [
+    {
+      "name": "2011_399 + 400-35_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbbtRIqB6K9BQDz7zsgPMrS6ju2medRCrXOc9ABLm7fbjoliSB7Ai0NYoim5ZOBJk&file_name=2011_399+%2b+400-35_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11323/2011_399---400-35_2011_QĐ-TTg.pdf",
+      "sha256": "ea6545ed8aae6c8fd63bb8759f3249012d2e3989b56e7acd52aec47dae438e39",
+      "bytes": 311513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

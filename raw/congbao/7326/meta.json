@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bxd-7326.htm",
+  "fetched_at": "2026-12-13T15:38:30.184840561Z",
+  "page_sha256": "0989d1343286d0d5c3b8c6beaf95b1306c7f94ac4c64d332d5e038d6a6878043",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2013",
+    "Ngày hiệu lực": "09/09/2013",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "10/2013/TT-BXD",
+    "Trích yếu": "quy định chi tiết một số nội dung về quản lý chất lượng công trình xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-7322.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2013-08-19",
+  "files": [
+    {
+      "name": "2013_487 + 488-10_2013_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1G9_4_28rB_dbpuQSFs81Om1kjn9tbjtCzfDxIUwdnO9DyYM-gciULIXYex0p4GX&file_name=2013_487+%2b+488-10_2013_TT-BXD.pdf",
+      "path": "raw/congbao/7326/2013_487---488-10_2013_TT-BXD.pdf",
+      "sha256": "7111e687c8c1787a6c35c2d9924783e84d0ff96ab7a1c6f35d79304b03c00326",
+      "bytes": 1039857,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

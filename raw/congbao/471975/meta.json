@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "471975",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-415-2026-nd-cp-471975.htm",
+  "fetched_at": "2026-12-13T12:06:40.976520065Z",
+  "page_sha256": "ff27146cf742434fd13e3e30fb51419cfb3e37e9873539ef5da00517d85a8b99",
+  "attrs": {
+    "Công báo": "591",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/11/2026",
+    "Ngày hiệu lực": "05/01/2027",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "415/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-47618.htm",
+  "cong_bao_title": "Công báo số 591 ngày 2026-11-30",
+  "files": [
+    {
+      "name": "2026_591_415/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQGb8W2Q0sxlVlXCV8tXOYefuBxCd85tej_EOOPYSioUswrjvMqMkH8ws4IKciAwXLM_Ek5j7r9Urx3-swTVxog~~&file_name=2026_591_415%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/471975/2026_591_415-2026-NĐ-CP.docx",
+      "sha256": "225d880a48fb5ffafea7611b122f658033cfdcd32708e019dd48dd394fb553bf",
+      "bytes": 106531,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_591_415/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQGb8W2Q0sxlVlXCV8tXOYSPaUA8iAHcJvlkhYLYTOiHNOp6twH9px0gxZERCHejCUHSOT6SKjGxijoRsrDaRpA~~&file_name=2026_591_415%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-196-2016-tt-btc-21644.htm",
+  "fetched_at": "2026-12-13T15:10:51.470701973Z",
+  "page_sha256": "5bd9b0961568241596a7aa35e0fd37915e648b823faf11dfe0861ed24152d4be",
+  "attrs": {
+    "Công báo": "1279+1280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "196/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng thông tin dữ liệu đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12791280-21640.htm",
+  "cong_bao_title": "Công báo số 1279+1280 ngày 2016-12-30",
+  "files": [
+    {
+      "name": "196_2016_TT-BTC(16150).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuZbE96wY_rvV3ceV3KmUHTGVTNd6p9sH4uuUSM9SlQQQAbR0YzfICVyrhGQHbHPZ&file_name=196_2016_TT-BTC(16150).pdf",
+      "path": "raw/congbao/21644/196_2016_TT-BTC-16150-.pdf",
+      "sha256": "4831dbd7db5f5d73fba0ed3e769d4074d91fb99c493a6cd2f0e62cbb3fc857d3",
+      "bytes": 351184,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

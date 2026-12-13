@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30708",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2020-nd-cp-30708.htm",
+  "fetched_at": "2026-12-13T13:29:42.908934830Z",
+  "page_sha256": "1e80688306b06b564e607fc3f82554ff17eb2199ce3bb29893af5bbe1cfd9283",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/02/2020",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/2020/NĐ-CP",
+    "Trích yếu": "xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-30707.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2020-02-21",
+  "files": [
+    {
+      "name": "2020_231 + 232_18-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-eTNMdsSor_s80eBRwQwAT0A87tpXF52RxR4FGAKkz66DKDMAsP8Ef-vecChRC39e4BYdW8MbKo5PIerylSVDA~~&file_name=2020_231+%2b+232_18-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_231 + 232_18-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-eTNMdsSor_s80eBRwQwAYa6TMIEhhVBYGLZCQTEvFZ8Xx0XiJF1EzGq26ckw5roAY3W61Cq0fxG17JBVbqSXQ~~&file_name=2020_231+%2b+232_18-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30708/2020_231---232_18-2020-NĐ-CP.doc",
+      "sha256": "1d38bfaadea4f2ba36bf7be3118a3389d67dd14fe085d5fa44658abac59f1ce3",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

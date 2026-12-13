@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4721",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2013-nd-cp-4721.htm",
+  "fetched_at": "2026-12-13T14:22:45.971678108Z",
+  "page_sha256": "4ad78a3e04c5f93e0d6aede61ac3fa0d82b7e2de6c3b7337de9ef0cb2597ee7e",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Bộ luật Lao động về tiền lương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-4901.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2013-05-27",
+  "files": [
+    {
+      "name": "2013_287 + 288-49_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXZe3m45HxhRdyARYubM5FmKEL6HMIEHnqPaya48Bw1otl6bvf8s4XU_Oto87bu-j&file_name=2013_287+%2b+288-49_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4721/2013_287---288-49_2013_NĐ-CP.pdf",
+      "sha256": "ce692fd4ccaa9c00098f46da8611ffcdc1fb2fd2d351f5d7b410b3dc627293ab",
+      "bytes": 254070,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

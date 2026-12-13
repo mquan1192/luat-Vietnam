@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6886",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2015-nd-cp-6886.htm",
+  "fetched_at": "2026-12-13T13:57:36.745585860Z",
+  "page_sha256": "6a070618f5a92541dc0751ee08693c85fbb63bd7b3c9fcfe4f3e8ce57b46705b",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/02/2015",
+    "Ngày hiệu lực": "06/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2015/NĐ-CP",
+    "Trích yếu": "quy định cơ chế tự chủ của đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-6885.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2015-03-07",
+  "files": [
+    {
+      "name": "2015_297 + 298-16_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHd_bst4l3P6UtCtcQCGhZXpMIDuPvnJp1cwm0YSGWd74hCo8SXW3yMMT_XHx18L9&file_name=2015_297+%2b+298-16_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6886/2015_297---298-16_2015_NĐ-CP.pdf",
+      "sha256": "2af979d85aa946978ea9d2be7b1cbbbdb23bd544e52dc6f8ab8d546d66070366",
+      "bytes": 419195,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

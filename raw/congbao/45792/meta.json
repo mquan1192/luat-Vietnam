@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45792",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-217-2025-nd-cp-45792.htm",
+  "fetched_at": "2026-12-13T12:34:23.771087952Z",
+  "page_sha256": "f50c408b11fe7545250186653c1210e167ff9fb4d7f28cdad8205871e1efb42c",
+  "attrs": {
+    "Công báo": "1071 +1072",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/08/2025",
+    "Ngày hiệu lực": "05/08/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "217/2025/NĐ-CP",
+    "Trích yếu": "về hoạt động kiểm tra chuyên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1071-1072-45790.htm",
+  "cong_bao_title": "Công báo số 1071 +1072 ngày 2025-08-19",
+  "files": [
+    {
+      "name": "2025_1071 +1072_217-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WJI5JwUXTMuRx08D-4Xc5jQktHvKphyg6OdBmOXFboTL8KsJf8GruFwypg12eLOM89iF-PqQ6YzmY-Ecqkq0w~~&file_name=2025_1071+%2b1072_217-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1071 +1072_217-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WJI5JwUXTMuRx08D-4Xc26Rh1wV92s-KNu98ZTnsYk3sUhjInbvKfBhOR4nCwwY9Tv71VQrlljnPFZgmMRNig~~&file_name=2025_1071+%2b1072_217-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45792/2025_1071--1072_217-2025-NĐ-CP.doc",
+      "sha256": "da371e378e31c32dfdf39eb4163c0fff2c00e0ba2c0ac19fae8de19a3f02d5be",
+      "bytes": 131072,
+      "content_type": "application/msword"
+    }
+  ]
+}

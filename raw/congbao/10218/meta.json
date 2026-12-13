@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10218",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-190-2013-nd-cp-10218.htm",
+  "fetched_at": "2026-12-13T14:59:12.208712022Z",
+  "page_sha256": "d943a33ca630b86b7297af3b22de808e7dbc586f0b87be2d2c0e3746399850f6",
+  "attrs": {
+    "Công báo": "889 + 890",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "05/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "190/2013/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tập đoàn Hóa chất Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/889-890-10217.htm",
+  "cong_bao_title": "Công báo số 889 + 890 ngày 2013-12-10",
+  "files": [
+    {
+      "name": "2013_889 + 890-190_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9oM3T3x5T7mQcpukesZ4ZYJ3bx8ikkOoBvwNcoaxezoEZhnrnSMhrK6yvjVRqcH_yzDjUNbSndiQHpkimA1hMg~~&file_name=2013_889+%2b+890-190_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10218/2013_889---890-190_2013_NĐ-CP.pdf",
+      "sha256": "53a9ac0407e37ffa051f7706ffdd2307b622750574efe94003f2fc78109cc043",
+      "bytes": 855210,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

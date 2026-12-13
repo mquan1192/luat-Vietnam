@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "5841",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2014-tt-bct-5841.htm",
+  "fetched_at": "2026-12-13T14:53:59.585766551Z",
+  "page_sha256": "597e43f8fdbffe8ceb286415de74752b3de9f94ac22165e1a35a5ba138d8df59",
+  "attrs": {
+    "Công báo": "207 + 208 , 209 + 210 , 211 + 212",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2014",
+    "Ngày hiệu lực": "28/01/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "50/2014/TT-BCT",
+    "Trích yếu": "quy định về quản lý nhiệm vụ khoa học và công nghệ của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-5831.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2015-02-11",
+  "files": [
+    {
+      "name": "2015_207 + 208-50_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzye68wYI50YuiagtMKnn1oHwrb2qMfn8lJ5JKNB1ow--LLqEkyLRuZosNYy2-4og&file_name=2015_207+%2b+208-50_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5841/2015_207---208-50_2014_TT-BCT.pdf",
+      "sha256": "9a528b261d80e8f63d21a80580afdf9e63eb600737270c9e5908ddbe43f054c6",
+      "bytes": 1234522,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_209 + 210-50_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRffX_etkvIEG2ew-p-V8_A9-nQ60TcMPBBu9Q29i83AQUfMi6sEHZQ3G3hXgyNeAS&file_name=2015_209+%2b+210-50_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5841/2015_209---210-50_2014_TT-BCT.pdf",
+      "sha256": "5532e86b65c70e5d2abc68f6a36b9a2ccddb6d6921cbd215730138d81675979a",
+      "bytes": 1246320,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_211 + 212-50_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRffX_etkvIEG2ew-p-V8_AwOiT0jGLb-WSm8cpCsGGnY09LdXeO5dv4tdnAxHf-fM&file_name=2015_211+%2b+212-50_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5841/2015_211---212-50_2014_TT-BCT.pdf",
+      "sha256": "715136b2c5150a9160e534fe0f71514f381f3af12635eae82dc153d475866cf6",
+      "bytes": 655601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

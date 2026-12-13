@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2014-nd-cp-5072.htm",
+  "fetched_at": "2026-12-13T14:49:04.946429587Z",
+  "page_sha256": "5f3c7cc99c2d826999acac1d5b5e25323493eb6550bf8ecb40ca85342aa63bcf",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Pháp lệnh chi phí giám định, định giá; chi phí cho người làm chứng, người phiên dịch trong tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-12495.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2014-08-27",
+  "files": [
+    {
+      "name": "2014_787 + 788-81_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPkqxOUcztugCb2mFdyD9AzXnNsq-oB5PXhED-RNXmyZ3UheS84_c8FkvB0o3F8k4&file_name=2014_787+%2b+788-81_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5072/2014_787---788-81_2014_NĐ-CP.pdf",
+      "sha256": "f991c9b535d535cd4d564ee403357e8c12a016c3102857c70e2d80ca5482ab10",
+      "bytes": 349943,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

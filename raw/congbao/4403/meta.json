@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4403",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-65-2013-nd-cp-4403.htm",
+  "fetched_at": "2026-12-13T14:44:17.790351974Z",
+  "page_sha256": "3ff4576ddda4f8cd90e83d2b1bbfce6a5bcc0b42af3e90f6db5f0af888162cec",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật Sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-6275.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2013-07-11",
+  "files": [
+    {
+      "name": "2013_401 + 402-65_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXXbOeIzRYA25vV8TEphKeZBP4vB_L-zR9A0bKUzNcxqDBZTNukulfaqQQCgjT7EO&file_name=2013_401+%2b+402-65_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4403/2013_401---402-65_2013_NĐ-CP.pdf",
+      "sha256": "a2b526852e762c7e3967326f66d5ac2b578e3519b1a62651053c6bb0015ad03b",
+      "bytes": 487591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

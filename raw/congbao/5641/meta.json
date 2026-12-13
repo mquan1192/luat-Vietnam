@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5641",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bgtvt-5641.htm",
+  "fetched_at": "2026-12-13T15:24:55.585159400Z",
+  "page_sha256": "fd0bcd66c3be7e371bb745ad996ce7478ff35abf291f6cdb1e8d4a3600787404",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "10/2013/TT-BGTVT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 21/2012/NĐ-CP ngày 21 tháng 3 năm 2012 của Chính phủ về quản lý cảng biển và luồng hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-5639.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2013-06-08",
+  "files": [
+    {
+      "name": "2013_305 + 306-10_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS1awlpwCqptTkoxEin0lh8FWtr8Bx32Hmnt0qfq0McNqGfygG0n9YPAMKdyMlAaNborkLEWXNAVHUyqjXtVXMA~~&file_name=2013_305+%2b+306-10_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5641/2013_305---306-10_2013_TT-BGTVT.pdf",
+      "sha256": "511c4b62d23c57e4189587890539d70fe66446bf55a7fee005a1e518dcbf8da2",
+      "bytes": 403337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

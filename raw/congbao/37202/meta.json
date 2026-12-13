@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37202",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-32-2022-nd-cp-37202.htm",
+  "fetched_at": "2026-12-13T13:10:03.056087303Z",
+  "page_sha256": "5a1d2e8f02b5a96d453c03b1a3e95aa1b571968ac688a97ca783ed25525e54b4",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2022",
+    "Ngày hiệu lực": "21/05/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "32/2022/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế tiêu thụ đặc biệt đối với ô tô sản xuất hoặc lắp ráp trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-37199.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2022-05-30",
+  "files": [
+    {
+      "name": "2022_387 + 388_32-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR48KeT8DudcNMSuwSpeyQL7yAk0RmsHN6bOCBIsqZp9KLi0Gct0srGsGNQosI0Jje6rl69IwWEMbMO8qKj7t2tw~~&file_name=2022_387+%2b+388_32-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_387 + 388_32-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR48KeT8DudcNMSuwSpeyQLxEBIh779M0wOGyKv2kLM6VYrG6dF4oCauI0ekAg967tcpxkCIG6omo_DYBgm4N41Q~~&file_name=2022_387+%2b+388_32-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37202/2022_387---388_32-2022-NĐ-CP.doc",
+      "sha256": "f94109197ba50c95818e6002e7f9fbb02c8a21c544d48ea0ec0edbc4016d2054",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

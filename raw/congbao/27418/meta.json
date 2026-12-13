@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27418",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-137-2018-nd-cp-27418.htm",
+  "fetched_at": "2026-12-13T13:39:54.789538661Z",
+  "page_sha256": "103e91c7a52e394d000c7c5e8255dc8eeda2e3cba3bc3a9015066cc5dda02624",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "25/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "137/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 123/2013/NĐ-CP ngày 14 tháng 10 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-27416.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2018-10-17",
+  "files": [
+    {
+      "name": "2018_983 + 984_137-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnrXH7cXK7KY8HYMPxcLgL00nBDM4dcQeWbUPAnR7iGOkitar4X9POixX9cRpNzgydXQeK3OqaO5k6FPnbxRhNA~~&file_name=2018_983+%2b+984_137-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_983 + 984_137-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnrXH7cXK7KY8HYMPxcLgLzOcajGT37tjd0qeqpaoGydc2uJmnS5K1tHfwACi1_54BHuOez5B8TQbhtg6HTx3Hw~~&file_name=2018_983+%2b+984_137-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27418/2018_983---984_137-2018-NĐ-CP.doc",
+      "sha256": "a4851a07722e251d94f98463d9de536ea30f232ce1ae0cb60928cad11fde147f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

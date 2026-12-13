@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27598",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-153-2018-nd-cp-27598.htm",
+  "fetched_at": "2026-12-13T13:38:40.756907032Z",
+  "page_sha256": "c7b64c1afffd44c0523b97c91d00a7fe081d1eb7c1628cc14dd4662af4feefbb",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/11/2018",
+    "Ngày hiệu lực": "24/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "153/2018/NĐ-CP",
+    "Trích yếu": "quy định chính sách điều chỉnh lương hưu đối với lao động nữ bắt đầu hưởng lương hưu trong giai đoạn từ năm 2018 đến năm 2021 có thời gian đóng bảo hiểm xã hội từ đủ 20 năm đến 29 năm 6 tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-27593.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2018-11-15",
+  "files": [
+    {
+      "name": "2018_1035 + 1036_153-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReMTKi6-d5qRgtoDEi5eB_2yHG6FZdmBYJ6CzdzIggHZIqxGqC9Ps45xWqacLwfskqH-eh-HX4YsW-Aig3pPJqA~~&file_name=2018_1035+%2b+1036_153-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1035 + 1036_153-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReMTKi6-d5qRgtoDEi5eB_4-fXt4bnzDtJP4RSfwgyq90-YcGJzn852OLCNePTKf9IvLEDz85qa5vy25PB3T8FA~~&file_name=2018_1035+%2b+1036_153-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27598/2018_1035---1036_153-2018-NĐ-CP.doc",
+      "sha256": "ae8787ba5ecdc6a1faa0f9938417b6299b8dccd115f4e57542d806484ea6de03",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

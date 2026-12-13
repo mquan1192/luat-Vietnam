@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1616",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2011-nd-cp-1616.htm",
+  "fetched_at": "2026-12-13T15:29:08.196749601Z",
+  "page_sha256": "6094c26f7cb34ca5468b1e634310c997983b4058b0f18ef8456650c1656b287d",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/07/2011",
+    "Ngày hiệu lực": "19/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2011/NĐ-CP",
+    "Trích yếu": "quy định chế độ phụ cấp ưu đãi theo nghề đối với công chức, viên chức công tác tại các cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-11476.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2011-07-14",
+  "files": [
+    {
+      "name": "2011_403 + 404-56_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi3_PFfrRZHe6nDBM6HSXRlbJwvuIiE1ni78jSmHB1pWKtaPbhKx6fGe-_OPl_t2e&file_name=2011_403+%2b+404-56_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1616/2011_403---404-56_2011_NĐ-CP.pdf",
+      "sha256": "0ac03d256c47303957cbf32d1cab74c40b3939849e5472f3575eb87be095048d",
+      "bytes": 297244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

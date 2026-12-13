@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7959",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2014-nd-cp-7959.htm",
+  "fetched_at": "2026-12-13T14:01:05.760711990Z",
+  "page_sha256": "b766bdfd972da26f8940a7ff972e97ee57318c923ef5762df7a238abf1fe1584",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-10325.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2014-06-04",
+  "files": [
+    {
+      "name": "2014_561 + 562-43_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLZHfYKObmi8cOQGosZU2LvqWS1k8oZTk2Z-6h7WCPHrInpI3K8EoKRiKka64Hh6t&file_name=2014_561+%2b+562-43_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7959/2014_561---562-43_2014_NĐ-CP.pdf",
+      "sha256": "9b921e79fdc192f5f5eaaafc7e77b455a85478c0a1a73266eb95e442294ac61f",
+      "bytes": 1441543,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

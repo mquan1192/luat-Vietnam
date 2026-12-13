@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4559",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-128-2014-nd-cp-4559.htm",
+  "fetched_at": "2026-12-13T14:45:16.005926678Z",
+  "page_sha256": "4c7f5f4f2af006751b17dd7c4a6fefa3db66ec556cf834c0e216b14398507e86",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "128/2014/NĐ-CP",
+    "Trích yếu": "về bán, giao và chuyển giao doanh nghiệp 100% vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-4557.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2015-01-21",
+  "files": [
+    {
+      "name": "2015_107 + 108-128_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJQvaNWG_LjH3hIDGaa7yAMfj70KxWgA0kb_VHZ_QsfkkbJOmB1ENjnU11hCHu4z&file_name=2015_107+%2b+108-128_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4559/2015_107---108-128_2014_NĐ-CP.pdf",
+      "sha256": "8ff1764f969466fdcf5f7693d440bbd887835a1e1bbe0d9a1fb63b023ce23774",
+      "bytes": 518022,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

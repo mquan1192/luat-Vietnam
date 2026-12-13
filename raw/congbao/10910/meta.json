@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10910",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2015-nd-cp-10910.htm",
+  "fetched_at": "2026-12-13T14:41:30.568648723Z",
+  "page_sha256": "624a47740cc459f52c7a4db0ab9a8935dcdaedbdb0965bbe865a39d443ed14f2",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/04/2015",
+    "Ngày hiệu lực": "15/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về hợp đồng xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-10909.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2015-05-06",
+  "files": [
+    {
+      "name": "2015_539 + 540-37_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQdNfDllxG_tqaTI3c1ah25QeK2kk3clDo96AbGAhM7nMofFtTo8hEAOYcKbFJcSt&file_name=2015_539+%2b+540-37_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10910/2015_539---540-37_2015_NĐ-CP.pdf",
+      "sha256": "f403db654636748e4db080632381c9a0f7d6a34f0807ce2ff61b7558098a93da",
+      "bytes": 576431,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

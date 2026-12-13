@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7055",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2013-nd-cp-7055.htm",
+  "fetched_at": "2026-12-13T15:07:19.481028890Z",
+  "page_sha256": "57c682452715d57665685f57f8cbb3b972359ab9ff1479f3f0ec4ffb57702272",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/2013/NĐ-CP",
+    "Trích yếu": "quy định về tố cáo và giải quyết tố cáo trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-7429.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2013-08-21",
+  "files": [
+    {
+      "name": "2013_489 + 490-91_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmxf3dNEgohFWbWA1-ClUeHS5LW4ktIDC4xsPFmmJhhGZ7YxGyNxvLDr4ReA5_IXs&file_name=2013_489+%2b+490-91_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7055/2013_489---490-91_2013_NĐ-CP.pdf",
+      "sha256": "bfce9fdee83f8c6d0c241379ff1efc0b67a3b1f4b533c54957fbb5044798dd57",
+      "bytes": 381392,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

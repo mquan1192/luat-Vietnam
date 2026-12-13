@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28030",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2019-nd-cp-28030.htm",
+  "fetched_at": "2026-12-13T13:37:20.783430429Z",
+  "page_sha256": "e30f14f5a650f80cfb6a8214888ef9783b71944aed0feafe97bd64da725498be",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/01/2019",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2019/NĐ-CP",
+    "Trích yếu": "về Kiểm lâm và Lực lượng chuyên trách bảo vệ rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-28029.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2019-01-16",
+  "files": [
+    {
+      "name": "2019_57 + 58_01-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6aGEIsbwIS_PIk-do8Ac3ASM3IxRX25hb262HX5_7EU4N8gTNcfZlm4aPpWtvDlF&file_name=2019_57+%2b+58_01-2019-N%c4%90-CP.pdf",
+      "path": "raw/congbao/28030/2019_57---58_01-2019-NĐ-CP.pdf",
+      "sha256": "8c29f0d1cdfb9056ccf6b9db9462721ee8d7e82ac64b3930c632105e8bff00b8",
+      "bytes": 5585365,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2019_57 + 58_01-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6aGEIsbwIS_PIk-do8Ac3P_RqzIk0DCgr5kVrdFZxKgBGi3G_zCepDFlHOUo4BsO&file_name=2019_57+%2b+58_01-2019-N%c4%90-CP.doc"
+    }
+  ]
+}

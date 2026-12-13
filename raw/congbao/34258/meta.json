@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34258",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2021-nd-cp-34258.htm",
+  "fetched_at": "2026-12-13T13:16:42.698360218Z",
+  "page_sha256": "bc78456ab54a734c011d43d130f78a6849e5800e192b737ccde2cef517e7d164",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/08/2021",
+    "Ngày hiệu lực": "02/10/2015",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "81/2021/NĐ-CP",
+    "Trích yếu": "quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-34257.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2021-09-10",
+  "files": [
+    {
+      "name": "2021_751 + 752_81-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2p2uLTm-Oyb68zZowGi7i6nMLIgrDrkMTkV31irfVA58V1ei4jqwgIsxxJzmJslGjcyOtnfRas2WkjB8zh4lVQ~~&file_name=2021_751+%2b+752_81-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_751 + 752_81-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2p2uLTm-Oyb68zZowGi7i47YxZbDl24uwTBF7teJF32IQs4JS-GfnU9D_l7v-cxcBGhaHqjKL6Vl5vqcmEieiQ~~&file_name=2021_751+%2b+752_81-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34258/2021_751---752_81-2021-NĐ-CP.doc",
+      "sha256": "61f17ed886696d80dc9f2a83417a307cd21789d9a5b831c2c559b04961ffb701",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

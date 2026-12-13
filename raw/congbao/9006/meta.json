@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9006",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-469-qd-ttg-9006.htm",
+  "fetched_at": "2026-12-13T14:52:43.002735171Z",
+  "page_sha256": "ad822f04e3750ab1cda449dc2e114279a603a2ae6cdca566565d20dff8a33cb6",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/03/2011",
+    "Ngày hiệu lực": "30/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "469/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-9003.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2011-04-14",
+  "files": [
+    {
+      "name": "2011_195 + 196-469_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR90ycCz-1dtDM9vZqAF1JmT1sr2uT4kJJnf5I1lYTSaq-2SSjL4dQqBtaioFo9dhW&file_name=2011_195+%2b+196-469_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9006/2011_195---196-469_QĐ-TTg.pdf",
+      "sha256": "c30b0147ab87bd39cb25f633d96969d78d19d51ef36bb08a36c6987d22a10a63",
+      "bytes": 581117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

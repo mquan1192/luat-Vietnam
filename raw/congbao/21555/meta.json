@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21555",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-217-2016-tt-btc-21555.htm",
+  "fetched_at": "2026-12-13T15:10:17.932453114Z",
+  "page_sha256": "dbe73fabc25e9e3e754316978d22da0c924b437ae3bfbd64ef613a865ea770fa",
+  "attrs": {
+    "Công báo": "1241+1242",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "217/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xác minh giấy tờ, tài liệu theo yêu cầu của cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12411242-21553.htm",
+  "cong_bao_title": "Công báo số 1241+1242 ngày 2016-12-19",
+  "files": [
+    {
+      "name": "217_2016_TT-BTC(16057).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvcmbwU3szh-kPBg74QFjmbROG-QA-Cmm2mRXK-lFMTypBh8dXb1jLv5ke79LmSUJ&file_name=217_2016_TT-BTC(16057).pdf",
+      "path": "raw/congbao/21555/217_2016_TT-BTC-16057-.pdf",
+      "sha256": "22254cc531952dc81b3d93fbf2fcb0e2b259662ed4ff699903d35a921ab18ac7",
+      "bytes": 270507,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

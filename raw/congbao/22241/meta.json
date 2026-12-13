@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "22241",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2016-nd-cp-22241.htm",
+  "fetched_at": "2026-12-13T14:23:33.668325277Z",
+  "page_sha256": "bc0e5b3b69211c68660c964f5dbe03a564a76c5b9e567d4969e7a563643246b2",
+  "attrs": {
+    "Công báo": "143 + 144 , 145 + 146",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "109/2016/NĐ-CP",
+    "Trích yếu": "quy định cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-22240.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2017-02-17",
+  "files": [
+    {
+      "name": "109_2016_NĐ-CP(16774).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoX4Jxk68JeyW9q7YqsTn91mXvMD1OYCmTpiYMysDbucHr7MNgCpvHFBoHrTeWm9&file_name=109_2016_N%c4%90-CP(16774).pdf",
+      "path": "raw/congbao/22241/109_2016_NĐ-CP-16774-.pdf",
+      "sha256": "10110b3e85a33c5955dc5371df1f863171ef617c5d5104369e86daa0fa769313",
+      "bytes": 1209679,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "109_2016_NĐ-CP(16776).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoX4Jxk68JeyW9q7YqsTn2x2nOMjGMuEMMYpFuDXVTIkNRjFN_I1g6gpv52Kv1mg&file_name=109_2016_N%c4%90-CP(16776).pdf",
+      "path": "raw/congbao/22241/109_2016_NĐ-CP-16776-.pdf",
+      "sha256": "c7f56da3e5d19e08d3287f433914ebaa551d10d0eecc01ed3173315edd128423",
+      "bytes": 454716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

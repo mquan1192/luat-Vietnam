@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bxd-19520.htm",
+  "fetched_at": "2026-12-13T15:18:26.983107036Z",
+  "page_sha256": "ba5758135ead4576a8b60d9ea960e0f7719e84a11cdf78fa005026739660c895",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "03/2016/TT-BXD",
+    "Trích yếu": "quy định về phân cấp công trình xây dựng và hướng dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "03_2016_TT-BXD(14045).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxsNZl_TUuL8XRMhYFf8Gl_Goqega0i4ZZe4HxgJ5GccuLKhUtyO1dVmlErmv4_ty&file_name=03_2016_TT-BXD(14045).pdf",
+      "path": "raw/congbao/19520/03_2016_TT-BXD-14045-.pdf",
+      "sha256": "a756cb979e8192aa1729564162ce052accca02f7d8398b4da6813d9f798d4ed4",
+      "bytes": 730386,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

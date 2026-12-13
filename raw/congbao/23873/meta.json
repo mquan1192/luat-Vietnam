@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23873",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2017-nd-cp-23873.htm",
+  "fetched_at": "2026-12-13T13:55:35.419809309Z",
+  "page_sha256": "16b93ed77bdbfa66c6d5612b6b2330bdfca0e33c087d68ab3bde6cf99e32e11b",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "05/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "66/2017/NĐ-CP",
+    "Trích yếu": "quy định điều kiện kinh doanh thiết bị, phần mềm ngụy trang dùng để ghi âm, ghi hình, định vị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-23870.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2017-06-03",
+  "files": [
+    {
+      "name": "2017_415 + 416_66-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJ35yb3A1DxVp2VzgyVrKpEGZOnpGm4lWHTNEvaKw2QwQhvKt8iN6WxiehaU2m49QvaHH6rsBoLpVmOwnTkgRw~~&file_name=2017_415+%2b+416_66-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_415 + 416_66-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJ35yb3A1DxVp2VzgyVrKuvxorxsBq0NIc4DIk44rPS049dyUFN3V5b48WYwPzwRMY9Yk-_DQwGEN5V2-rPJRg~~&file_name=2017_415+%2b+416_66-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23873/2017_415---416_66-2017-NĐ-CP.doc",
+      "sha256": "998fe9c2d695653bb6854b3d48c4c8d1ccf3691edb7ae1d1e9f801c049eb7e74",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

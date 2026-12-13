@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31454",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2020-nd-cp-31454.htm",
+  "fetched_at": "2026-12-13T13:27:27.301211551Z",
+  "page_sha256": "c58383636c01409fa5135559ca5228f67221f0f10eeb28e02351f82878f00d93",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/05/2020",
+    "Ngày hiệu lực": "29/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Danh mục các chất ma túy và tiền chất ban hành kèm theo Nghị định số 73/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định các danh mục chất ma túy và tiền chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-31453.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2020-06-08",
+  "files": [
+    {
+      "name": "2020_635 + 636_60-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-wRFvi4R7xpgQM3NahD-rivbGERxs2U5mhTxhl0Uj2d0wG3lDURX0VkBIFBEOd1c3XBTTA3nuvMU5AM1ZHFHA~~&file_name=2020_635+%2b+636_60-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_635 + 636_60-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-wRFvi4R7xpgQM3NahD-ns-83eaVNT6jBUr6JF-_gtG7SoZYNDuzIlc-Gn5Ga0-La5GezLthP4ool707t2Aqw~~&file_name=2020_635+%2b+636_60-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31454/2020_635---636_60-2020-NĐ-CP.doc",
+      "sha256": "236005ef69e08d99528595b18598fcd3c34ab2131a95feab4846b650d28d2050",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

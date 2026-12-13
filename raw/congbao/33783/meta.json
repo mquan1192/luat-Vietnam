@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33783",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2021-nd-cp-33783.htm",
+  "fetched_at": "2026-12-13T13:17:45.245132692Z",
+  "page_sha256": "d3bdc5d670c957960435f2ea5816e27ee0a885294ad45751b39e94f33edd88bb",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/05/2021",
+    "Ngày hiệu lực": "21/05/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "54/2021/NĐ-CP",
+    "Trích yếu": "quy định về đánh giá sơ bộ tác động môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-33782.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2021-06-05",
+  "files": [
+    {
+      "name": "2021_627 + 628_54-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCJngHU05-AHWJz8s55oobVRTLI6obh37gE6fvKvWsg0u2Ud6FeijMlMKcPrDnolfy6op4grZyugb4_YIkUTicg~~&file_name=2021_627+%2b+628_54-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_627 + 628_54-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCJngHU05-AHWJz8s55oobQbDB1mqJNPX5yF6gDIWNwf2TYYgwWsVOAjO9V3KaNI3qITzS0LfcDpz7hZM8g5NSg~~&file_name=2021_627+%2b+628_54-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33783/2021_627---628_54-2021-NĐ-CP.doc",
+      "sha256": "005960c9032624148f4ed1dfa9f648978196531c72f7d26d9293ad86ba448072",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

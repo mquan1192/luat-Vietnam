@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1070",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2012-nd-cp-1070.htm",
+  "fetched_at": "2026-12-13T15:22:23.049503469Z",
+  "page_sha256": "59332d761f346d80c3ed7a10bafb3810db9c08b21294c1233f1093e66c4542dd",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/07/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "59/2012/NĐ-CP",
+    "Trích yếu": "về theo dõi tình hình thi hành pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-16400.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2012-08-01",
+  "files": [
+    {
+      "name": "2012_469 + 470-59_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZa4vOLhAYHNmAz1PJVE7Ez1hD7S2a7W8A2lHO2_XSnOJSW5qzV6787XOf0Kp17-H&file_name=2012_469+%2b+470-59_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1070/2012_469---470-59_2012_NĐ-CP.pdf",
+      "sha256": "62b490966e82e4c3523da95a1111ec554f76a58a35d1e071dc1aab40e2d8912b",
+      "bytes": 259640,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36880",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2021-nd-cp-36880.htm",
+  "fetched_at": "2026-12-13T13:16:47.138950867Z",
+  "page_sha256": "0ca77dfe7156529eed4954c7928d70f58c2bee3538f9339c9d112f3aa468f240",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "79/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 97/2018/NĐ-CP ngày 30 tháng 6 năm 2018 về cho vay lại vốn vay ODA, vay ưu đãi nước ngoài của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-36879.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2021-08-26",
+  "files": [
+    {
+      "name": "2021_725 + 726_79-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7CqM959gUKlXj7tP_B-yfC6pqA-Xyl_69gie5YK3i0aC_ViK_YtiioUTzIK13Zu8gF-kDcyOOVFBMIlAMUDDxg~~&file_name=2021_725+%2b+726_79-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_725 + 726_79-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7CqM959gUKlXj7tP_B-yfCiVacM_63S4ePxnp29OTiXqHyi-JM9lXGiboi1hgFrzt2AwCk7T5ydhwz3dQBjGEw~~&file_name=2021_725+%2b+726_79-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36880/2021_725---726_79-2021-NĐ-CP.doc",
+      "sha256": "9fcf271aef9eabca43fa40afe1165ee1e500027c70f0857bdccf5c73dd27971a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

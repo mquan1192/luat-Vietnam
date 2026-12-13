@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33563",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2021-nd-cp-33563.htm",
+  "fetched_at": "2026-12-13T13:18:19.197476766Z",
+  "page_sha256": "4c75e7fe716b62d624b57862042a829851ddc54be54b86cbc473ba5dd5fa3c9e",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "01/06/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "43/2021/NĐ-CP",
+    "Trích yếu": "quy định Cơ sở dữ liệu quốc gia về Bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-33560.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2021-04-12",
+  "files": [
+    {
+      "name": "2021_527 + 528_43-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCTCYG148ev5UAKq0b1jHcwHsS8OXsSgrBdiEN0tLnHl9jfzFGvm3G15YaElPGop8rFJeiQhuhZlE6_lBR_Md3w~~&file_name=2021_527+%2b+528_43-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_527 + 528_43-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCTCYG148ev5UAKq0b1jHcx2hj-GJ-7nQAdcnVTjIyNfL_c0nRlZKk29AaKxXmxIVyX3b7VnB5IjYIPkcvmlqtg~~&file_name=2021_527+%2b+528_43-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33563/2021_527---528_43-2021-NĐ-CP.doc",
+      "sha256": "dbcf016673e919749bb141dcbc788ce653d9f3b066b973059403120c8c665df0",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-131-2016-tt-btc-20783.htm",
+  "fetched_at": "2026-12-13T14:54:51.887332544Z",
+  "page_sha256": "a2ee964e9de62ae9408cbb89b4eb6fb64f59146ed5b1c210e7e00a5207d0d0a1",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2016",
+    "Ngày hiệu lực": "01/10/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "131/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Bàn Thạch (tại Km1298+150) quốc lộ 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-20779.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2016-09-12",
+  "files": [
+    {
+      "name": "131_2016_TT-BTC(15279).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNduRIWLLaAYMyaKfvQzuixcxfzlJtVfdihJ5ac_BVIK_fXT87dJq6nl2G4umfsQG&file_name=131_2016_TT-BTC(15279).pdf",
+      "path": "raw/congbao/20783/131_2016_TT-BTC-15279-.pdf",
+      "sha256": "a2238cc0b186ed85ccb99e2421f2a157aaa188e767e8fcdfcadde1499832c7c4",
+      "bytes": 299032,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

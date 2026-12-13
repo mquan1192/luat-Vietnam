@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2011-tt-btc-8481.htm",
+  "fetched_at": "2026-12-13T15:32:39.498031665Z",
+  "page_sha256": "8bb28d4beeeaf735e1f2c81e9b5b4a8c766937423c61e38dfe82a97e3ba8c5cc",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "84/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn một số chính sách tài chính khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn theo Nghị định số 61/2010/ NĐ-CP ngày 04/6/2010 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-11316.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2011-07-08",
+  "files": [
+    {
+      "name": "2011_397 + 398-84_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFCIUn4s5kvFvIkkrlbGf7oHSdmUrUxDIj7IAC6X9O1-Lr60975wIK9LjljQHS4gS&file_name=2011_397+%2b+398-84_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8481/2011_397---398-84_2011_TT-BTC.pdf",
+      "sha256": "639400697942babe162bacc0adb70acead1b7b75748b5952c4958b9ddcecc5c8",
+      "bytes": 345707,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5800",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2013-nd-cp-5800.htm",
+  "fetched_at": "2026-12-13T15:05:04.614260039Z",
+  "page_sha256": "585709a69e35ebaf83b4175a6ec9fece09401a0e399be1f7b7bd52bdbe109189",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/10/2013",
+    "Ngày hiệu lực": "30/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "121/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong hoạt động xây dựng; kinh doanh bất động sản; khai thác, sản xuất, kinh doanh vật liệu xây dựng; quản lý công trình hạ tầng kỹ thuật; quản lý phát triển nhà và công sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-8788.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2013-10-28",
+  "files": [
+    {
+      "name": "2013_705 + 706-121_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-UdA1uzzIc0Dti32eRcko2qtT_m0cKX9d5rTnw4gbCRYaCb8iDSOcAIc1l-T6NnL&file_name=2013_705+%2b+706-121_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5800/2013_705---706-121_2013_NĐ-CP.pdf",
+      "sha256": "f186450fe8c9615440efc9ca7b42c6f37b9f248956cc3070427d70c5dd7f87e7",
+      "bytes": 645793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

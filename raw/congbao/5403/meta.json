@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5403",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-11-2011-nd-cp-5403.htm",
+  "fetched_at": "2026-12-13T14:27:20.415243340Z",
+  "page_sha256": "2130ed5634f9a38a39b9253c8f0f6ef16de5a192ca5c83189f27a665913c6647",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 159/2006/NĐ-CP ngày 28 tháng 12 năm 2006 của Chính phủ về việc thực hiện chế độ hưu trí đối với quân nhân trực tiếp tham gia kháng chiến chống Mỹ cứu nước từ ngày 30 tháng 4 năm 1975 trở về trước có 20 năm trở lên phục vụ quân đội đã phục viên,"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-11_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OEE3Df_lsHVBujiBV9j54LddX8n8cA4qabMckI15zs3UponIC92Mv8QOQICuFan&file_name=2011_99+%2b+100-11_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5403/2011_99---100-11_2011_NĐ-CP.pdf",
+      "sha256": "b2bfa9fc06bffb497209ec0d8cd12f9cdfccb34f525ad83a42a220d0d8e47c02",
+      "bytes": 276752,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

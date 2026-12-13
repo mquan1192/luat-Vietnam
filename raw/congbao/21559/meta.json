@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21559",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-221-2016-tt-btc-21559.htm",
+  "fetched_at": "2026-12-13T15:10:13.530913721Z",
+  "page_sha256": "43525c769a871a15aeb58e382d80337843fbc86a5f3e5908b10a5a626407c8be",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "221/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định tiêu chuẩn, điều kiện hành nghề đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "221_2016_TT-BTC(16061).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp_8YG4R8RCJaDkYIKEwBdocA5HNbaTXn5M5Uef6QyZ9OMYx_Dj95AT2t3VJ7-Hma&file_name=221_2016_TT-BTC(16061).pdf",
+      "path": "raw/congbao/21559/221_2016_TT-BTC-16061-.pdf",
+      "sha256": "789cd4879c561d4670323bd3e849dc9943f7023a3d72858e975d0006ca358352",
+      "bytes": 275774,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

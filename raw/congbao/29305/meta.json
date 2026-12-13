@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29305",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2019-nd-cp-29305.htm",
+  "fetched_at": "2026-12-13T13:32:55.059665132Z",
+  "page_sha256": "a079bfe25d5b365416d25f050094545b35afbe30c7c23a30ae515b897ace2993",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/2019/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-29304.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2019-07-28",
+  "files": [
+    {
+      "name": "2019_603 + 604_63-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzPSVlrnjhB-TfmyGNV6X2uqu-TtGMc3B5oLZx7nuJTdVrs2l6e3vbx-HHDo2aPicpJnn0sdSchAGd1G2Leoxiw~~&file_name=2019_603+%2b+604_63-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_603 + 604_63-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzPSVlrnjhB-TfmyGNV6X2tfNRf1nUFBJrZtM2PfjNWPra4MsMy-n8NFpyllLJPR-7zKiSZFI2E1aYvYZoY-tCQ~~&file_name=2019_603+%2b+604_63-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29305/2019_603---604_63-2019-NĐ-CP.doc",
+      "sha256": "2cbf56ec97c898a4e0099ac34f41bc565df5801ff2a7280ca6e6ce5ce1f75604",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

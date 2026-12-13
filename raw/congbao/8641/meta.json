@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8641",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2013-nd-cp-8641.htm",
+  "fetched_at": "2026-12-13T14:47:10.528008984Z",
+  "page_sha256": "b5ea7cfb52ff1c97b8f639d0e101b2d4b7cb21fb41bc8c34664fe22b1b6c3800",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/10/2013",
+    "Ngày hiệu lực": "22/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "120/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực quốc phòng, cơ yếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-8636.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2013-10-22",
+  "files": [
+    {
+      "name": "2013_671 + 672-120_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbrSSUK43NHKlFa9tGC0UtflIezTSHe0_j5_ElSecicTkcNvjlW5CypLjjTHLRoDn&file_name=2013_671+%2b+672-120_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8641/2013_671---672-120_2013_NĐ-CP.pdf",
+      "sha256": "268afca747493f0b2426c0c7fb261940555d046b21329fd593af2df6aed69b65",
+      "bytes": 499342,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

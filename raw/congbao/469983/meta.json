@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469983",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-248-2026-nd-cp-469983.htm",
+  "fetched_at": "2026-12-13T12:13:01.670495040Z",
+  "page_sha256": "fa09b473378a09e742b4a122e93df2fc375330a265f6ba82e189b29c3704d0d3",
+  "attrs": {
+    "Công báo": "407",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "248/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Thương mại điện tử"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-47330.htm",
+  "cong_bao_title": "Công báo số 407 ngày 2026-07-18",
+  "files": [
+    {
+      "name": "2026_407_248/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6KVHTMKeYzRapStAwH3MHi0RBamD1VWCd-q-VdLHEUCRcnase5X-QdumkWD_9ziEGw~~&file_name=2026_407_248%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469983/2026_407_248-2026-NĐ-CP.docx",
+      "sha256": "7b9fb5accb581974888b7d2b8ef8805cd26d07a6d855d661ede3e56746a48bb7",
+      "bytes": 206643,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_407_248/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6N3IEUY2LmqMshUwXDZFcvpa4nXTtkUYF_Xvb8-t85Mcg6_E88DAlkJR5TqRIC9dog~~&file_name=2026_407_248%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

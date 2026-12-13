@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469993",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-259-2026-nd-cp-469993.htm",
+  "fetched_at": "2026-12-13T12:12:52.984648489Z",
+  "page_sha256": "f986662c44f6af199bf3e6535a198fa4c11f4f33cd5571bf8976e71df8d5410e",
+  "attrs": {
+    "Công báo": "411",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "259/2026/NĐ-CP",
+    "Trích yếu": "Quy định về tuyển dụng, sử dụng và quản lý viên chức"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-47334.htm",
+  "cong_bao_title": "Công báo số 411 ngày 2026-07-18",
+  "files": [
+    {
+      "name": "2026_411_259/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6Nz4he-TR0nVfG8vLLllE1L3j4rtcNmG9mMnnAXmFcrOrBLiv7qXqOdTOR5QjkkGiQ~~&file_name=2026_411_259%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469993/2026_411_259-2026-NĐ-CP.docx",
+      "sha256": "af1258df16326f9b51a75d36b90f3de7baa7ec97d65080ac8188a6c6b17d1ce6",
+      "bytes": 166404,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_411_259/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6FKVSr_czLc8VVJLb81LXSTL5svq8o_lwgtESJwUqp7Iqn1FSzRu4Z0ZmQ4SWGEtfA~~&file_name=2026_411_259%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

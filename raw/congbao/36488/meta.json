@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36488",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2021-nd-cp-36488.htm",
+  "fetched_at": "2026-12-13T13:13:16.293963481Z",
+  "page_sha256": "494523de854531d142e2e3e763cca12faf69f88ec30172d2a746b532f858082b",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "142/2021/NĐ-CP",
+    "Trích yếu": "quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-36487.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2022-01-18",
+  "files": [
+    {
+      "name": "2022_91 + 92_142-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP52xOInQomQTaGCrTfJLrc_nxDO_PgPeCnoYiZVcGY_hdxwQkL5spkc2Iehzw7Xtn9ktSRKOo_cpzlAGtdPDTA~~&file_name=2022_91+%2b+92_142-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_91 + 92_142-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP52xOInQomQTaGCrTfJLrRk8dSW56Zm3hT54rOxoOCdmNGdm9xoYtQwd1NYVwE7_rbtJXCoGdlNpt7vHmcdgZg~~&file_name=2022_91+%2b+92_142-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36488/2022_91---92_142-2021-NĐ-CP.doc",
+      "sha256": "a0d8c6f4c06ef5f583170143c9b007246feb39456898f566dcdd1cc817bb64be",
+      "bytes": 3555328,
+      "content_type": "application/msword"
+    }
+  ]
+}
