@@ -23,236 +23,540 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/03-1998-qh.md",
-  "so_dieu": 0,
+  "so_dieu": 44,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "LuËt",
-        "KhuyÕn khÝch ®Çu t trong níc",
-        "(söa ®æi)",
-        "§Ó huy ®éng vµ sö dông cã hiÖu qu¶ mäi nguån vèn, tµi nguyªn, lao ®éng vµ c¸c tiÒm n¨ng kh¸c cña ®Êt níc nh»m gãp phÇn ph¸t triÓn kinh tÕ - x· héi, v× sù nghiÖp d©n giµu níc m¹nh, x· héi c«ng b»ng, v¨n minh;",
-        "C¨n cø vµo HiÕn ph¸p níc Céng hßa x· héi chñ nghÜa ViÖt Nam n¨m 1992;",
-        "LuËt nµy quy ®Þnh vÒ khuyÕn khÝch ®Çu t trong níc.",
-        "Ch¬ng I",
-        "Nh÷ng quy ®Þnh chung",
-        "§iÒu 1",
-        "Nhµ níc b¶o hé, khuyÕn khÝch, ®èi xö b×nh ®¼ng vµ t¹o ®iÒu kiÖn thuËn lîi cho c¸c tæ chøc, c¸ nh©n ®Çu t vµo c¸c lÜnh vùc kinh tÕ - x· héi trªn l·nh thæ ViÖt Nam theo ph¸p luËt ViÖt Nam.",
-        "§iÒu 2",
-        "Trong LuËt nµy, c¸c tõ ng÷ díi ®©y ®îc hiÓu nh sau:",
-        "1. \"§Çu t trong níc\" lµ viÖc sö dông vèn ®Ó s¶n xuÊt, kinh doanh t¹i ViÖt Nam cña tæ chøc, c¸ nh©n quy ®Þnh t¹i §iÒu 5 cña LuËt nµy.",
-        "2. \"Nhµ ®Çu t\" lµ tæ chøc, c¸ nh©n sö dông vèn ®Ó thùc hiÖn ®Çu t quy ®Þnh t¹i §iÒu 4 cña LuËt nµy.",
-        "3. \"Hîp ®ång x©y dùng - kinh doanh - chuyÓn giao\" (BOT) lµ v¨n b¶n ký kÕt gi÷a c¬ quan nhµ níc cã thÈm quyÒn vµ nhµ ®Çu t ®Ó x©y dùng, kinh doanh c«ng tr×nh kÕt cÊu h¹ tÇng trong mét thêi h¹n nhÊt ®Þnh do hai bªn tháa thuËn; hÕt thêi h¹n, nhµ ®Çu t chuyÓn giao kh«ng båi hoµn c«ng tr×nh ®ã cho Nhµ níc.",
-        "4. \"Hîp ®ång x©y dùng - chuyÓn giao - kinh doanh\" (BTO) lµ v¨n b¶n ký kÕt gi÷a c¬ quan nhµ níc cã thÈm quyÒn vµ nhµ ®Çu t ®Ó x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng; sau khi x©y dùng xong, nhµ ®Çu t chuyÓn giao c«ng tr×nh ®ã cho Nhµ níc. C¬ quan nhµ níc cã thÈm quyÒn ký kÕt hîp ®ång dµnh cho nhµ ®Çu t quyÒn kinh doanh c«ng tr×nh ®ã trong mét thêi h¹n nhÊt ®Þnh do hai bªn tháa thuËn.",
-        "5. \"Hîp ®ång x©y dùng - chuyÓn giao\" (BT) lµ v¨n b¶n ký kÕt gi÷a c¬ quan nhµ níc cã thÈm quyÒn vµ nhµ ®Çu t ®Ó x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng; sau khi x©y dùng xong, nhµ ®Çu t chuyÓn giao c«ng tr×nh ®ã cho Nhµ níc. C¬ quan nhµ níc cã thÈm quyÒn ký kÕt hîp ®ång t¹o ®iÒu kiÖn cho nhµ ®Çu t thùc hiÖn dù ¸n kh¸c ®Ó thu håi vèn ®Çu t vµ cã lîi nhuËn.",
-        "6. \"Ngêi ViÖt Nam ®Þnh c ë níc ngoµi\" lµ c«ng d©n ViÖt Nam vµ ngêi gèc ViÖt Nam c tró, lµm ¨n, sinh sèng l©u dµi ë níc ngoµi.",
-        "7. \"Ngêi níc ngoµi thêng tró ë ViÖt Nam\" lµ c«ng d©n níc ngoµi vµ ngêi kh«ng quèc tÞch c tró, lµm ¨n, sinh sèng l©u dµi ë ViÖt Nam.",
-        "8. \"§Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n\" lµ ®Þa bµn vïng d©n téc thiÓu sè; miÒn nói; vïng cã kÕt cÊu h¹ tÇng cha ph¸t triÓn; vïng cã ®iÒu kiÖn tù nhiªn kh«ng thuËn lîi.",
-        "9. \"§Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n\" lµ ®Þa bµn vïng d©n téc thiÓu sè ë miÒn nói cao; h¶i ®¶o; vïng cã kÕt cÊu h¹ tÇng yÕu kÐm; vïng cã ®iÒu kiÖn tù nhiªn rÊt kh«ng thuËn lîi.",
-        "§iÒu 3",
-        "Nhµ ®Çu t ®îc sö dông vèn b»ng tiÒn, tµi s¶n sau ®©y ®Ó ®Çu t t¹i ViÖt Nam:",
-        "1. TiÒn ViÖt Nam, tiÒn níc ngoµi;",
-        "2. Vµng, chøng kho¸n chuyÓn nhîng ®îc;",
-        "3. Nhµ xëng, c«ng tr×nh x©y dùng, thiÕt bÞ, m¸y mãc, c¸c ph¬ng tiÖn s¶n xuÊt, kinh doanh kh¸c;",
-        "4. Gi¸ trÞ quyÒn sö dông ®Êt theo quy ®Þnh cña ph¸p luËt vÒ ®Êt ®ai;",
-        "5. Gi¸ trÞ quyÒn së h÷u trÝ tuÖ, bÝ quyÕt kü thuËt, quy tr×nh c«ng nghÖ;",
-        "6. C¸c tµi s¶n hîp ph¸p kh¸c.",
-        "§iÒu 4",
-        "Ph¹m vi ®iÒu chØnh cña LuËt nµy bao gåm c¸c ho¹t ®éng ®Çu t sau ®©y:",
-        "1. §Çu t thµnh lËp c¬ së s¶n xuÊt, kinh doanh thuéc c¸c thµnh phÇn kinh tÕ;",
-        "2. §Çu t x©y dùng d©y chuyÒn s¶n xuÊt, më réng quy m«, ®æi míi c«ng nghÖ, c¶i thiÖn m«i trêng sinh th¸i, di chuyÓn c¬ së s¶n xuÊt ra khái ®« thÞ, n©ng cao n¨ng lùc s¶n xuÊt, kinh doanh, chuyÓn dÞch c¬ cÊu s¶n xuÊt, ®a d¹ng hãa ngµnh nghÒ, s¶n phÈm;",
-        "3. Mua cæ phÇn cña c¸c doanh nghiÖp, gãp vèn vµo c¸c doanh nghiÖp thuéc c¸c thµnh phÇn kinh tÕ;",
-        "4. §Çu t theo h×nh thøc hîp ®ång x©y dùng - kinh doanh - chuyÓn giao; ®Çu t theo h×nh thøc hîp ®ång x©y dùng - chuyÓn giao - kinh doanh; ®Çu t theo h×nh thøc hîp ®ång x©y dùng - chuyÓn giao.",
-        "§iÒu 5",
-        "1. §èi tîng ¸p dông cña LuËt nµy bao gåm:",
-        "a) Nhµ ®Çu t lµ tæ chøc, c¸ nh©n ViÖt Nam;",
-        "b) Nhµ ®Çu t lµ ngêi ViÖt Nam ®Þnh c ë níc ngoµi;",
-        "c) Nhµ ®Çu t lµ ngêi níc ngoµi thêng tró ë ViÖt Nam.",
-        "2. Thñ tíng ChÝnh phñ quyÕt ®Þnh nh÷ng trêng hîp cô thÓ cho phÐp nhµ ®Çu t lµ ngêi níc ngoµi gãp vèn, mua cæ phÇn cña doanh nghiÖp ViÖt Nam víi møc kh«ng qu¸ 30% vèn ®iÒu lÖ cña doanh nghiÖp.",
-        "Ch¬ng II",
-        "B¶o ®¶m vµ hç trî ®Çu t",
-        "§iÒu 6",
-        "1. Nhµ níc c«ng nhËn vµ b¶o hé quyÒn së h÷u tµi s¶n, vèn ®Çu t, thu nhËp, c¸c quyÒn vµ lîi Ých hîp ph¸p kh¸c cña nhµ ®Çu t.",
-        "2. Tµi s¶n vµ vèn ®Çu t hîp ph¸p cña nhµ ®Çu t kh«ng bÞ quèc h÷u hãa, kh«ng bÞ tÞch thu b»ng biÖn ph¸p hµnh chÝnh.",
-        "Trong trêng hîp thËt cÇn thiÕt v× lý do quèc phßng, an ninh vµ v× lîi Ých quèc gia, Nhµ níc quyÕt ®Þnh trng mua hoÆc trng dông tµi s¶n cña nhµ ®Çu t, th× nhµ ®Çu t ®îc thanh to¸n hoÆc båi thêng theo thêi gi¸ thÞ trêng t¹i thêi ®iÓm c«ng bè quyÕt ®Þnh trng mua hoÆc trng dông vµ ®îc t¹o ®iÒu kiÖn thuËn lîi ®Ó ®Çu t vµo lÜnh vùc, ®Þa bµn thÝch hîp.",
-        "3. Trong trêng hîp do thay ®æi quy ®Þnh cña ph¸p luËt mµ lµm thiÖt h¹i ®Õn lîi Ých cña nhµ ®Çu t, th× Nhµ níc cho phÐp nhµ ®Çu t ®îc tiÕp tôc hëng c¸c u ®·i ®· quy ®Þnh cho thêi gian cßn l¹i hoÆc Nhµ níc gi¶i quyÕt tháa ®¸ng quyÒn lîi cho nhµ ®Çu t.",
-        "§iÒu 7",
-        "Nhµ níc thùc hiÖn c¸c biÖn ph¸p sau ®©y nh»m t¹o ®iÒu kiÖn cho nhµ ®Çu t cã mÆt b»ng hoÆc më réng mÆt b»ng s¶n xuÊt, kinh doanh:",
-        "1. Giao ®Êt hoÆc cho thuª ®Êt theo quy ®Þnh cña ph¸p luËt vÒ ®Êt ®ai vµ ph¸p luËt vÒ d©n sù;",
-        "2. C«ng bè c«ng khai quy ho¹ch sö dông ®Êt ®· ®îc duyÖt vµ quü ®Êt cha sö dông, ®Êt ®ang cã nhu cÇu giao vµ cho thuª cña tõng ®Þa ph¬ng;",
-        "3. ChÝnh phñ tr×nh Uû ban thêng vô Quèc héi quy ®Þnh cô thÓ nh÷ng trêng hîp nhµ ®Çu t ®îc quyÒn chuyÓn ®æi, quyÒn chuyÓn nhîng, quyÒn cho thuª l¹i, quyÒn thÕ chÊp, quyÒn thõa kÕ ®èi víi ®Êt ®îc giao vµ ®Êt thuª.",
-        "§iÒu 8",
-        "Nhµ níc hç trî vµ t¹o ®iÒu kiÖn thuËn lîi vÒ kÕt cÊu h¹ tÇng cho nhµ ®Çu t nh sau:",
-        "1. X©y dùng c¸c khu c«ng nghiÖp víi quy m« võa vµ nhá ë c¸c ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n, ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®Ó nhµ ®Çu t sö dông lµm mÆt b»ng s¶n xuÊt, kinh doanh víi c¸c ®iÒu kiÖn u ®·i;",
-        "2. X©y dùng c¸c c«ng tr×nh h¹ tÇng ngoµi hµng rµo khu c«ng nghiÖp, khu chÕ xuÊt ®Ó t¹o thuËn lîi cho ho¹t ®éng ®Çu t, ho¹t ®éng s¶n xuÊt, kinh doanh;",
-        "3. KhuyÕn khÝch vµ t¹o ®iÒu kiÖn thuËn lîi cho nhµ ®Çu t thµnh lËp c¬ së s¶n xuÊt, kinh doanh t¹i khu c«ng nghiÖp, khu chÕ xuÊt, ®Æc khu kinh tÕ.",
-        "§iÒu 9",
-        "Nhµ níc gãp vèn vµo c¸c c¬ së s¶n xuÊt, kinh doanh thuéc c¸c thµnh phÇn kinh tÕ ®ãng t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n, ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· h«i ®Æc biÖt khã kh¨n th«ng qua c¸c doanh nghiÖp nhµ níc, c¸c tæ chøc tÝn dông cña Nhµ níc.",
-        "§iÒu 10",
-        "Nhµ níc lËp vµ khuyÕn khÝch lËp c¸c Quü hç trî ®Çu t, Quü hç trî xuÊt khÈu tõ nguån ng©n s¸ch nhµ níc, tõ nguån gãp cña c¸c tæ chøc tÝn dông, c¸c doanh nghiÖp, c¸c tæ chøc, c¸ nh©n trong níc vµ ngoµi níc. Quü hç trî ®Çu t cho vay ®Çu t trung h¹n vµ dµi h¹n víi l·i suÊt u ®·i, trî cÊp mét phÇn l·i suÊt cho c¸c dù ¸n ®Çu t ®îc u ®·i, b¶o l·nh tÝn dông ®Çu t. Quü hç trî xuÊt khÈu cÊp tÝn dông víi l·i suÊt u ®·i nh»m hç trî cho doanh nghiÖp ph¸t triÓn s¶n xuÊt hµng xuÊt khÈu, kinh doanh hµng xuÊt khÈu, më réng thÞ trêng xuÊt khÈu vµ b¶o l·nh tÝn dông xuÊt khÈu.",
-        "Ho¹t ®éng cña Quü hç trî ®Çu t, Quü hç trî xuÊt khÈu thùc hiÖn theo LuËt c¸c tæ chøc tÝn dông.",
-        "§iÒu 11",
-        "1. Nhµ níc khuyÕn khÝch viÖc phæ biÕn vµ chuyÓn giao c«ng nghÖ; t¹o ®iÒu kiÖn cho nhµ ®Çu t ®îc sö dông víi møc phÝ u ®·i c¸c c«ng nghÖ t¹o ra tõ nguån ng©n s¸ch nhµ níc.",
-        "2. Nhµ níc lËp Quü hç trî ph¸t triÓn khoa häc vµ c«ng nghÖ tõ nguån ng©n s¸ch nhµ níc, tõ nguån gãp cña c¸c tæ chøc tÝn dông, c¸c doanh nghiÖp, c¸c tæ chøc, c¸ nh©n trong níc vµ ngoµi níc nh»m hç trî cho c¸c nhµ ®Çu t vay víi c¸c ®iÒu kiÖn thuËn lîi, l·i suÊt u ®·i ®Ó nghiªn cøu, ¸p dông tiÕn bé kü thuËt, c«ng nghÖ, chuyÓn giao c«ng nghÖ, ®æi míi c«ng nghÖ.",
-        "Quy chÕ tæ chøc vµ ho¹t ®éng cña Quü hç trî ph¸t triÓn khoa häc vµ c«ng nghÖ do ChÝnh phñ quy ®Þnh.",
-        "§iÒu 12",
-        "Nhµ níc khuyÕn khÝch c¸c ho¹t ®éng hç trî ®Çu t sau ®©y:",
-        "1. T vÊn vÒ ph¸p lý, ®Çu t, kinh doanh vµ qu¶n trÞ doanh nghiÖp;",
-        "2. §µo t¹o nghÒ, c¸n bé kü thuËt; båi dìng n©ng cao kiÕn thøc chuyªn m«n vµ qu¶n lý kinh tÕ;",
-        "3. Cung cÊp th«ng tin vÒ thÞ trêng, khoa häc - kü thuËt, c«ng nghÖ; b¶o hé quyÒn së h÷u trÝ tuÖ vµ chuyÓn giao c«ng nghÖ;",
-        "4. TiÕp thÞ, xóc tiÕn th¬ng m¹i;",
-        "5. Thµnh lËp c¸c hiÖp héi ngµnh nghÒ s¶n xuÊt, kinh doanh, c¸c hiÖp héi xuÊt khÈu.",
-        "§iÒu 13",
-        "Dù ¸n ®Çu t cña c¸c nhµ ®Çu t thuéc ®èi tîng quy ®Þnh t¹i §iÒu 5 cña LuËt nµy ®îc ¸p dông cïng mét møc gi¸ ®èi víi hµng hãa, dÞch vô do Nhµ níc ®Þnh gi¸, chÞu cïng møc thuÕ, ®îc hëng cïng møc u ®·i ®Çu t.",
-        "§iÒu 14",
-        "Trong trêng hîp chuyªn gia, lao ®éng kü thuËt trong níc cha ®¸p øng ®îc yªu cÇu vÒ chuyªn m«n vµ nghiÖp vô, nhµ ®Çu t ®îc thuª chuyªn gia, lao ®éng kü thuËt lµ ngêi níc ngoµi, ngêi ViÖt Nam ®Þnh c ë níc ngoµi, ngêi níc ngoµi thêng tró ë ViÖt Nam theo nhu cÇu s¶n xuÊt, kinh doanh.",
-        "Chuyªn gia, lao ®éng kü thuËt lµ ngêi níc ngoµi, ngêi ViÖt Nam ®Þnh c ë níc ngoµi, ngêi níc ngoµi thêng tró ë ViÖt Nam lµm viÖc cho c¬ së s¶n xuÊt, kinh doanh trong níc ®îc chuyÓn ra níc ngoµi phÇn thu nhËp sau khi nép thuÕ thu nhËp theo quy ®Þnh cña ph¸p luËt ViÖt Nam.",
-        "Ch¬ng III",
-        "¦u ®·i ®Çu t",
-        "§iÒu 15",
-        "Dù ¸n ®Çu t vµo c¸c lÜnh vùc sau ®©y ®îc u ®·i:",
-        "1. Trång rõng, khoanh nu«i t¸i sinh rõng; trång c©y l©u n¨m trªn ®Êt hoang hãa, ®åi, nói träc; khai hoang; lµm muèi; nu«i trång thñy s¶n ë vïng níc cha ®îc khai th¸c;",
-        "2. X©y dùng kÕt cÊu h¹ tÇng, ph¸t triÓn vËn t¶i c«ng céng; ph¸t triÓn sù nghiÖp gi¸o dôc, ®µo t¹o, y tÕ, v¨n hãa d©n téc;",
-        "3. S¶n xuÊt, kinh doanh hµng xuÊt khÈu;",
-        "4. §¸nh b¾t h¶i s¶n ë vïng biÓn xa bê; chÕ biÕn n«ng s¶n, l©m s¶n, thñy s¶n; dÞch vô kü thuËt trùc tiÕp phôc vô s¶n xuÊt n«ng nghiÖp, l©m nghiÖp, ng nghiÖp;",
-        "5. Nghiªn cøu, ph¸t triÓn khoa häc, c«ng nghÖ, dÞch vô khoa häc, c«ng nghÖ; t vÊn vÒ ph¸p lý, ®Çu t, kinh doanh, qu¶n trÞ doanh nghiÖp; b¶o hé quyÒn së h÷u trÝ tuÖ vµ chuyÓn giao c«ng nghÖ; d¹y nghÒ, ®µo t¹o c¸n bé kü thuËt, båi dìng vµ n©ng cao kiÕn thøc qu¶n lý kinh doanh;",
-        "6. §Çu t x©y dùng d©y chuyÒn s¶n xuÊt, më réng quy m«, ®æi míi c«ng nghÖ; c¶i thiÖn sinh th¸i vµ m«i trêng, vÖ sinh ®« thÞ; di chuyÓn c¬ së s¶n xuÊt ra khái ®« thÞ; ®a d¹ng hãa ngµnh nghÒ, s¶n phÈm; ®Çu t vµo ngµnh nghÒ sö dông nhiÒu lao ®éng trong níc, tríc hÕt lµ lao ®éng t¹i ®Þa bµn ®Çu t;",
-        "7. Nh÷ng ngµnh, nghÒ cÇn u tiªn trong tõng thêi kú ph¸t triÓn kinh tÕ - x· héi.",
-        "§iÒu 16",
-        "Dù ¸n ®Çu t t¹i c¸c ®Þa bµn sau ®©y ®îc u ®·i:",
-        "1. §Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n;",
-        "2. §Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n.",
-        "§iÒu 17",
-        "1. Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ®îc gi¶m 50% tiÒn sö dông ®Êt trong trêng hîp ®îc giao ®Êt ph¶i tr¶ tiÒn sö dông ®Êt.",
-        "2. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc gi¶m 75% tiÒn sö dông ®Êt trong trêng hîp ®îc giao ®Êt ph¶i tr¶ tiÒn sö dông ®Êt.",
-        "3. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n hoÆc cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc miÔn tiÒn sö dông ®Êt trong trêng hîp ®îc giao ®Êt ph¶i tr¶ tiÒn sö dông ®Êt.",
-        "§iÒu 18",
-        "1. Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ®îc miÔn tiÒn thuª ®Êt tõ ba n¨m ®Õn s¸u n¨m, kÓ tõ khi ký hîp ®ång thuª ®Êt.",
-        "2. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn kinh tÕ - x· héi khã kh¨n ®îc miÔn tiÒn thuª ®Êt tõ b¶y n¨m ®Õn mêi n¨m, kÓ tõ khi ký hîp ®ång thuª ®Êt.",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn kinh tÕ - x· héi khã kh¨n ®îc miÔn tiÒn thuª ®Êt tõ mêi mét n¨m ®Õn mêi l¨m n¨m, kÓ tõ khi ký hîp ®ång thuª ®Êt.",
-        "3. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc miÔn tiÒn thuª ®Êt tõ mêi mét n¨m ®Õn mêi l¨m n¨m, kÓ tõ khi ký hîp ®ång thuª ®Êt.",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc miÔn tiÒn thuª ®Êt trong suèt thêi gian thùc hiÖn dù ¸n.",
-        "§iÒu 19",
-        "1. Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i kho¶n 1 §iÒu 15 cña LuËt nµy ®îc miÔn thuÕ sö dông ®Êt trong trêng hîp ®îc giao ®Êt.",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i kho¶n 2 §iÒu 15 cña LuËt nµy ®îc gi¶m 50% thuÕ sö dông ®Êt tõ b¶y n¨m ®Õn mêi n¨m, kÓ tõ khi ®îc giao ®Êt.",
-        "2. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc miÔn thuÕ sö dông ®Êt tõ b¶y n¨m ®Õn mêi n¨m, kÓ tõ khi ®îc giao ®Êt.",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t vµo lÜnh vùc quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc miÔn thuÕ sö dông ®Êt tõ mêi mét n¨m ®Õn mêi l¨m n¨m, kÓ tõ khi ®îc giao ®Êt.",
-        "3. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc miÔn thuÕ sö dông ®Êt tõ mêi mét n¨m ®Õn mêi l¨m n¨m, kÓ tõ khi ®îc giao ®Êt.",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc miÔn thuÕ sö dông ®Êt trong suèt thêi gian thùc hiÖn dù ¸n.",
-        "§iÒu 20",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 vµ §iÒu 16 cña LuËt nµy ®îc hëng thuÕ suÊt thuÕ thu nhËp doanh nghiÖp nh sau:",
-        "1. §Çu t vµo lÜnh vùc quy ®Þnh t¹i §iÒu 15 cña LuËt nµy hoÆc ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc hëng thuÕ suÊt 25%;",
-        "2. §Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n hoÆc ®Çu t vµo lÜnh vùc quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc hëng thuÕ suÊt 20%;",
-        "3. §Çu t vµo lÜnh vùc quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc hëng thuÕ suÊt 15%.",
-        "§iÒu 21",
-        "1. Nhµ ®Çu t cã dù ¸n thµnh lËp c¬ së s¶n xuÊt, kinh doanh thuéc lÜnh vùc quy ®Þnh t¹i §iÒu 15 cña LuËt nµy ®îc miÔn thuÕ, gi¶m thuÕ thu nhËp doanh nghiÖp theo quy ®Þnh t¹i ®iÓm b kho¶n 1 §iÒu 17 cña LuËt thuÕ thu nhËp doanh nghiÖp.",
-        "2. Nhµ ®Çu t cã dù ¸n thµnh lËp c¬ së s¶n xuÊt, kinh doanh ë ®Þa bµn quy ®Þnh t¹i §iÒu 16 cña LuËt nµy hoÆc ®Çu t theo h×nh thøc hîp ®ång x©y dùng - kinh doanh - chuyÓn giao hoÆc hîp ®ång x©y dùng - chuyÓn giao - kinh doanh ®îc miÔn thuÕ, gi¶m thuÕ thu nhËp doanh nghiÖp víi møc u ®·i cao nhÊt quy ®Þnh t¹i ®iÓm b kho¶n 1 §iÒu 17 cña LuËt thuÕ thu nhËp doanh nghiÖp.",
-        "§iÒu 22",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i kho¶n 6 §iÒu 15 cña LuËt nµy ngoµi u ®·i vÒ miÔn thuÕ, gi¶m thuÕ thu nhËp doanh nghiÖp quy ®Þnh t¹i §iÒu 18 cña LuËt thuÕ thu nhËp doanh nghiÖp cßn ®îc hëng u ®·i bæ sung nh sau:",
-        "1. §îc gi¶m 50% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép trong hai n¨m tiÕp theo cho phÇn thu nhËp t¨ng thªm do ®Çu t nµy mang l¹i;",
-        "2. §îc miÔn thªm hai n¨m thuÕ thu nhËp doanh nghiÖp vµ gi¶m 50% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép trong ba n¨m tiÕp theo cho phÇn thu nhËp t¨ng thªm do ®Çu t nµy mang l¹i ®èi víi c¬ së s¶n xuÊt, kinh doanh ®ãng t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n;",
-        "3. §îc miÔn thªm ba n¨m thuÕ thu nhËp doanh nghiÖp vµ gi¶m 50% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép trong n¨m n¨m tiÕp theo cho phÇn thu nhËp t¨ng thªm do ®Çu t nµy mang l¹i ®èi víi c¬ së s¶n xuÊt, kinh doanh ®ãng t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n.",
-        "§iÒu 23",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 hoÆc §iÒu 16 cña LuËt nµy kh«ng ph¶i nép thuÕ thu nhËp bæ sung quy ®Þnh t¹i kho¶n 1 §iÒu 10 cña LuËt thuÕ thu nhËp doanh nghiÖp.",
-        "§iÒu 24",
-        "1. Nhµ ®Çu t lµ c¸ nh©n ®îc miÔn thuÕ thu nhËp cho phÇn thu nhËp cã ®îc do gãp vèn, mua cæ phÇn cña doanh nghiÖp trong thêi h¹n n¨m n¨m kÓ tõ khi nhµ ®Çu t cã nghÜa vô nép thuÕ theo quy ®Þnh cña ph¸p luËt vÒ thuÕ thu nhËp ®èi víi c¸ nh©n.",
-        "2. Nhµ ®Çu t lµ c¸ nh©n ®îc miÔn thuÕ thu nhËp cho phÇn thu nhËp cã ®îc do gãp vèn, mua cæ phÇn cña doanh nghiÖp ë ®Þa bµn quy ®Þnh t¹i §iÒu 16 cña LuËt nµy trong thêi h¹n mêi n¨m, kÓ tõ khi nhµ ®Çu t cã nghÜa vô nép thuÕ theo quy ®Þnh cña ph¸p luËt vÒ thuÕ thu nhËp ®èi víi c¸ nh©n.",
-        "3. Nhµ ®Çu t gãp vèn b»ng quyÒn së h÷u trÝ tuÖ, bÝ quyÕt kü thuËt, quy tr×nh c«ng nghÖ ®îc miÔn thuÕ thu nhËp cã ®îc tõ phÇn gãp vèn nµy.",
-        "§iÒu 25",
-        "Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 hoÆc §iÒu 16 cña LuËt nµy ®îc miÔn thuÕ nhËp khÈu ®èi víi hµng hãa sau ®©y mµ trong níc cha s¶n xuÊt ®îc hoÆc s¶n xuÊt cha ®¸p øng ®îc yªu cÇu:",
-        "1. ThiÕt bÞ, m¸y mãc, ph¬ng tiÖn vËn t¶i chuyªn dïng n»m trong d©y chuyÒn c«ng nghÖ ®Ó t¹o tµi s¶n cè ®Þnh cña doanh nghiÖp hoÆc më réng quy m« ®Çu t, ®æi míi c«ng nghÖ;",
-        "2. Ph¬ng tiÖn vËn chuyÓn dïng ®Ó ®a ®ãn c«ng nh©n.",
-        "§iÒu 26",
-        "Ngoµi c¸c u ®·i vÒ thuÕ thu nhËp doanh nghiÖp quy ®Þnh t¹i LuËt nµy, nhµ ®Çu t s¶n xuÊt, kinh doanh hµng xuÊt khÈu, cßn ®îc hëng thªm u ®·i vÒ thuÕ thu nhËp doanh nghiÖp nh sau:",
-        "1. §îc gi¶m 50% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép cho phÇn thu nhËp cã ®îc do xuÊt khÈu trong n¨m tµi chÝnh ®èi víi nhµ ®Çu t xuÊt khÈu lÇn ®Çu tiªn, xuÊt khÈu mÆt hµng míi, xuÊt khÈu hµng hãa ra thÞ trêng míi;",
-        "2. §îc gi¶m 50% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép cho phÇn thu nhËp t¨ng thªm do xuÊt khÈu trong n¨m tµi chÝnh ®èi víi nhµ ®Çu t cã doanh thu xuÊt khÈu n¨m sau cao h¬n n¨m tríc;",
-        "3. §îc gi¶m 20% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép cho phÇn thu nhËp cã ®îc do xuÊt khÈu trong n¨m tµi chÝnh ®èi víi nhµ ®Çu t cã doanh thu xuÊt khÈu ®¹t tû lÖ trªn 50% tæng doanh thu hoÆc cã thÞ trêng xuÊt khÈu æn ®Þnh trong ba n¨m liªn tôc;",
-        "4. Nhµ ®Çu t s¶n xuÊt, kinh doanh hµng xuÊt khÈu ®îc hëng u ®·i thuÕ thu nhËp doanh nghiÖp quy ®Þnh t¹i c¸c kho¶n 1, 2 hoÆc 3 §iÒu nµy, nÕu thùc hiÖn dù ¸n ®Çu t ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ-x· héi khã kh¨n ®îc gi¶m thªm 25% sè thuÕ thu nhËp doanh nghiÖp ph¶i nép cho phÇn thu nhËp cã ®îc do xuÊt khÈu trong n¨m tµi chÝnh; nÕu thùc hiÖn dù ¸n ®Çu t ë ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n th× ®îc miÔn sè thuÕ thu nhËp doanh nghiÖp ph¶i nép cho phÇn thu nhËp cã ®îc do xuÊt khÈu trong n¨m tµi chÝnh.",
-        "§iÒu 27",
-        "Khi chuyÓn thu nhËp ra níc ngoµi, nhµ ®Çu t lµ ngêi ViÖt Nam ®Þnh c ë níc ngoµi, ngêi níc ngoµi thêng tró ë ViÖt Nam, ngêi níc ngoµi gãp vèn, mua cæ phÇn theo quy ®Þnh cña LuËt nµy nép mét kho¶n thuÕ b»ng 5% sè thu nhËp chuyÓn ra níc ngoµi.",
-        "§iÒu 28",
-        "1. Nhµ ®Çu t cã dù ¸n ®Çu t quy ®Þnh t¹i §iÒu 15 hoÆc §iÒu 16 cña LuËt nµy ®îc Quü hç trî ®Çu t cña Nhµ níc xem xÐt cho vay tÝn dông trung h¹n vµ dµi h¹n hoÆc trî cÊp mét phÇn l·i suÊt cho c¸c kho¶n vay tõ c¸c tæ chøc tÝn dông.",
-        "2. Nhµ ®Çu t cã dù ¸n ®Çu t di chuyÓn c¬ së s¶n xuÊt ra khái ®« thÞ, c¶i thiÖn sinh th¸i, m«i trêng, vÖ sinh ®« thÞ ®îc Quü hç trî ®Çu t xem xÐt cho vay tÝn dông trung h¹n vµ dµi h¹n víi l·i suÊt u ®·i ®¸p øng ®Õn 70% sè vèn ®Çu t.",
-        "3. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n ®îc Quü hç trî ®Çu t cña Nhµ níc u tiªn xem xÐt cho vay tÝn dông trung h¹n vµ dµi h¹n víi l·i suÊt u ®·i ®¸p øng ®Õn 50% sè vèn ®Çu t hoÆc ®îc Quü nµy xem xÐt b¶o l·nh ®Õn 70% kho¶n tiÒn vay ®Ó ®Çu t.",
-        "4. Nhµ ®Çu t cã dù ¸n ®Çu t t¹i ®Þa bµn cã ®iÒu kiÖn kinh tÕ - x· héi ®Æc biÖt khã kh¨n ®îc Quü hç trî ®Çu t cña Nhµ níc u tiªn xem xÐt cho vay tÝn dông trung h¹n vµ dµi h¹n víi l·i suÊt u ®·i ®¸p øng ®Õn 70% sè vèn ®Çu t hoÆc ®îc Quü nµy xem xÐt b¶o l·nh ®Õn 80% kho¶n tiÒn vay ®Ó ®Çu t.",
-        "5. Nhµ ®Çu t cã dù ¸n s¶n xuÊt, kinh doanh hµng xuÊt khÈu, ngoµi c¸c u ®·i vÒ tÝn dông ®Çu t quy ®Þnh t¹i c¸c kho¶n 1 vµ 2 cña §iÒu nµy cßn ®îc Quü hç trî xuÊt khÈu xem xÐt cho vay tÝn dông xuÊt khÈu víi l·i suÊt u ®·i ®¸p øng ®Õn 80% kho¶n tÝn dông xuÊt khÈu c¨n cø vµo hîp ®ång xuÊt khÈu ®· ®îc ký kÕt hoÆc ®îc Quü nµy xem xÐt b¶o l·nh ®Õn 80% kho¶n tÝn dông xuÊt khÈu.",
-        "§iÒu 29",
-        "C¨n cø vµo quy ho¹ch, ®Þnh híng ph¸t triÓn kinh tÕ - x· héi cña ®Êt níc trong tõng thêi kú, ChÝnh phñ quy ®Þnh danh môc ngµnh, nghÒ cña tõng lÜnh vùc u ®·i ®Çu t; danh môc ®Þa bµn u ®·i ®Çu t; tiªu chuÈn vÒ tr×nh ®é c«ng nghÖ; quy m« sö dông lao ®éng ®Ó ®îc hëng u ®·i ®Çu t; c¸c møc u ®·i ®Çu t cô thÓ quy ®Þnh t¹i Ch¬ng III cña LuËt nµy.",
-        "Ch¬ng IV",
-        "QuyÒn vµ nghÜa vô cña nhµ ®Çu t",
-        "§iÒu 30",
-        "Nhµ ®Çu t cã quyÒn sau ®©y:",
-        "1. Lùa chän ngµnh, nghÒ vµ ®Þa bµn ®Çu t trªn l·nh thæ ViÖt Nam;",
-        "2. Lùa chän h×nh thøc ®Çu t; ®îc thay ®æi hoÆc chuyÓn nhîng dù ¸n ®Çu t theo quy ®Þnh cña ph¸p luËt;",
-        "3. §¨ng ký c¸c h×nh thøc u ®·i vµ møc hëng c¸c u ®·i phï hîp víi quy ®Þnh cña LuËt nµy;",
-        "4. Tù quyÕt ®Þnh trong ho¹t ®éng ®Çu t vµ s¶n xuÊt, kinh doanh ®· ®¨ng ký;",
-        "5. Thuª lao ®éng kh«ng h¹n chÕ vÒ sè lîng; tr¶ tiÒn c«ng trªn c¬ së tho¶ thuËn víi ngêi lao ®éng phï hîp víi quy ®Þnh cña ph¸p luËt vÒ lao ®éng;",
-        "6. XuÊt khÈu, nhËp khÈu trùc tiÕp s¶n phÈm ®· ®¨ng ký, trõ mÆt hµng cÊm xuÊt khÈu, nhËp khÈu hoÆc h¹n chÕ xuÊt khÈu, nhËp khÈu;",
-        "7. XuÊt c¶nh, nhËp c¶nh ®Ó thùc hiÖn dù ¸n ®Çu t;",
-        "8. KhiÕu n¹i, tè c¸o hoÆc khëi kiÖn víi c¬ quan nhµ níc cã thÈm quyÒn vÒ c¸c hµnh vi vi ph¹m ph¸p luËt cña c¬ quan, c¸n bé, c«ng chøc nhµ níc theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 31",
-        "Nhµ ®Çu t cã nghÜa vô sau ®©y:",
-        "1. S¶n xuÊt, kinh doanh theo ®óng ®¨ng ký, thùc hiÖn ®Çy ®ñ c¸c quy ®Þnh cña ph¸p luËt vÒ kÕ to¸n, thèng kª; chÞu tr¸ch nhiÖm tríc ph¸p luËt vÒ tÝnh trung thùc, chÝnh x¸c cña viÖc ®¨ng ký c¸c h×nh thøc u ®·i vµ møc hëng u ®·i;",
-        "2. Nép thuÕ vµ thùc hiÖn c¸c nghÜa vô tµi chÝnh kh¸c theo quy ®Þnh cña ph¸p luËt;",
-        "3. Tu©n thñ c¸c quy ®Þnh cña ph¸p luËt vÒ quèc phßng, an ninh, trËt tù, an toµn x· héi;",
-        "4. Tu©n thñ c¸c quy ®Þnh cña ph¸p luËt vÒ tæ chøc chÝnh trÞ, tæ chøc chÝnh trÞ - x· héi t¹i doanh nghiÖp, t¹o ®iÒu kiÖn thuËn lîi cho c¸c tæ chøc ®ã ho¹t ®éng;",
-        "5. Thùc hiÖn ®Çy ®ñ c¸c nghÜa vô theo quy ®Þnh cña ph¸p luËt vÒ lao ®éng;",
-        "6. Tu©n thñ c¸c quy ®Þnh cña ph¸p luËt vÒ b¶o vÖ m«i trêng, b¶o vÖ di tÝch lÞch sö, v¨n hãa, danh lam th¾ng c¶nh.",
-        "§iÒu 32",
-        "Trong trêng hîp cã sù thay ®æi nhµ ®Çu t trong thêi h¹n ®îc hëng u ®·i mµ nhµ ®Çu t míi vÉn tiÕp tôc thùc hiÖn dù ¸n ®Çu t ®ã, th× nhµ ®Çu t míi ®îc hëng c¸c u ®·i vµ cã tr¸ch nhiÖm thùc hiÖn ®óng c¸c nghÜa vô ®Ó ®îc hëng u ®·i cña dù ¸n ®Çu t ®· ®¨ng ký trong thêi h¹n cßn l¹i.",
-        "§iÒu 33",
-        "Trong trêng hîp nhµ ®Çu t ®ang thùc hiÖn dù ¸n ®Çu t kh«ng cßn ®ñ ®iÒu kiÖn ®Ó tiÕp tôc hëng u ®·i theo quy ®Þnh cña LuËt nµy, th× c¬ quan nhµ níc cã thÈm quyÒn quyÕt ®Þnh u ®·i ®Çu t xem xÐt ®iÒu chØnh tõng phÇn hoÆc hñy bá toµn bé c¸c u ®·i ®· ®îc chÊp thuËn.",
-        "§iÒu 34",
-        "Nhµ ®Çu t lµ ngêi ViÖt Nam ®Þnh c ë níc ngoµi, ngêi níc ngoµi gãp vèn, mua cæ phÇn theo quy ®Þnh cña LuËt nµy ®îc chuyÓn ra níc ngoµi:",
-        "1. Thu nhËp cã ®îc trong qu¸ tr×nh s¶n xuÊt, kinh doanh, thu nhËp do t¸i ®Çu t, thu nhËp cã ®îc do mua cæ phÇn;",
-        "2. TiÒn gèc vµ l·i cña c¸c kho¶n vay tõ níc ngoµi trong qu¸ tr×nh ho¹t ®éng s¶n xuÊt, kinh doanh;",
-        "3. Vèn ®Çu t;",
-        "4. C¸c kho¶n tiÒn vµ tµi s¶n kh¸c thuéc quyÒn së h÷u hîp ph¸p.",
-        "Ch¬ng V",
-        "Qu¶n lý nhµ níc vÒ khuyÕn khÝch ®Çu t",
-        "trong níc",
-        "§iÒu 35",
-        "ChÝnh phñ thèng nhÊt qu¶n lý nhµ níc vÒ ®Çu t vµ khuyÕn khÝch ®Çu t trong ph¹m vi c¶ níc. ChÝnh phñ ban hµnh quy ®Þnh vÒ tr×nh tù, thñ tôc, thÈm quyÒn cÊp u ®·i ®Çu t cho c¸c dù ¸n ®Çu t theo LuËt nµy.",
-        "§iÒu 36",
-        "Bé KÕ ho¹ch vµ §Çu t thùc hiÖn chøc n¨ng qu¶n lý nhµ níc vÒ khuyÕn khÝch ®Çu t trong níc, cã c¸c nhiÖm vô vµ quyÒn h¹n sau ®©y:",
-        "1. Chñ tr× vµ phèi hîp víi c¸c bé, ngµnh cã liªn quan x©y dùng, bæ sung, thay ®æi, tr×nh ChÝnh phñ quyÕt ®Þnh cô thÓ c¸c danh môc u ®·i ®Çu t quy ®Þnh t¹i §iÒu 29 cña LuËt nµy;",
-        "2. Phæ biÕn, híng dÉn, theo dâi, kiÓm tra viÖc thùc hiÖn c¸c biÖn ph¸p hç trî vµ chÕ ®é u ®·i ®Çu t;",
-        "3. CÊp hoÆc tõ chèi cÊp GiÊy chøng nhËn u ®·i ®Çu t cho c¸c doanh nghiÖp ®· ®îc thµnh lËp theo quyÕt ®Þnh cña Thñ tíng ChÝnh phñ; cho c¸c doanh nghiÖp ®· ®îc thµnh lËp theo quyÕt ®Þnh cña Bé trëng ®îc Thñ tíng ChÝnh phñ ñy quyÒn trong thêi h¹n kh«ng qu¸ ba m¬i ngµy, kÓ tõ ngµy nhËn ®¬n ®¨ng ký u ®·i; kiÕn nghÞ víi Thñ tíng ChÝnh phñ vÒ c¸c biÖn ph¸p u ®·i ®Çu t ®èi víi doanh nghiÖp do Thñ tíng ChÝnh phñ quyÕt ®Þnh thµnh lËp míi; thèng nhÊt ý kiÕn vÒ c¸c biÖn ph¸p u ®·i ®Çu t víi Bé trëng ®îc Thñ tíng ChÝnh phñ ñy quyÒn quyÕt ®Þnh thµnh lËp doanh nghiÖp míi. C¸c biÖn ph¸p u ®·i ®Çu t ®îc ghi ®ång thêi vµo GiÊy chøng nhËn ®¨ng ký kinh doanh.",
-        "§iÒu 37",
-        "Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc trung ¬ng cã c¸c nhiÖm vô vµ quyÒn h¹n sau ®©y:",
-        "1. Thùc hiÖn chøc n¨ng qu¶n lý nhµ níc vÒ khuyÕn khÝch ®Çu t trong níc t¹i ®Þa ph¬ng theo quy ®Þnh cña ph¸p luËt;",
-        "2. CÊp hoÆc tõ chèi cÊp GiÊy chøng nhËn u ®·i ®Çu t cho c¬ së s¶n xuÊt, kinh doanh ®· thµnh lËp trong thêi h¹n kh«ng qu¸ ba m¬i ngµy, kÓ tõ ngµy nhËn ®¬n ®¨ng ký u ®·i ®Çu t; quyÕt ®Þnh c¸c biÖn ph¸p u ®·i ®Çu t cho c¸c c¬ së s¶n xuÊt, kinh doanh thµnh lËp míi. C¸c biÖn ph¸p u ®·i ®Çu t ®îc ghi ®ång thêi vµo GiÊy chøng nhËn ®¨ng ký kinh doanh.",
-        "§iÒu 38",
-        "ViÖc thanh tra ho¹t ®éng cña c¬ së s¶n xuÊt, kinh doanh ®îc quy ®Þnh nh sau:",
-        "1. ViÖc thanh tra ho¹t ®éng cña c¬ së s¶n xuÊt, kinh doanh ph¶i ®îc thùc hiÖn ®óng chøc n¨ng, ®óng thÈm quyÒn vµ tu©n thñ quy ®Þnh cña ph¸p luËt.",
-        "ViÖc thanh tra vÒ kinh tÕ - tµi chÝnh ®îc thùc hiÖn kh«ng qu¸ mét lÇn trong mét n¨m ®èi víi mét doanh nghiÖp. Thêi h¹n thanh tra tèi ®a kh«ng qu¸ ba m¬i ngµy, trong trêng hîp ®Æc biÖt thêi h¹n thanh tra ®îc gia h¹n theo quyÕt ®Þnh cña c¬ quan cÊp trªn cã thÈm quyÒn, nhng kh«ng ®îc qu¸ ba m¬i ngµy.",
-        "ViÖc thanh tra bÊt thêng vµ thanh tra chuyªn ngµnh chØ thùc hiÖn khi cã c¨n cø cho r»ng c¬ së s¶n xuÊt, kinh doanh vi ph¹m ph¸p luËt;",
-        "2. Khi tiÕn hµnh thanh tra ph¶i cã quyÕt ®Þnh cña ngêi cã thÈm quyÒn; khi kÕt thóc thanh tra ph¶i cã biªn b¶n kÕt luËn thanh tra; ngêi chñ tr× ®oµn thanh tra chÞu tr¸ch nhiÖm vÒ biªn b¶n vµ kÕt luËn thanh tra;",
-        "3. Ngêi ra quyÕt ®Þnh thùc hiÖn viÖc thanh tra kh«ng ®óng ph¸p luËt hoÆc lîi dông thanh tra ®Ó vô lîi, s¸ch nhiÔu, g©y phiÒn hµ cho ho¹t ®éng cña c¬ së s¶n xuÊt, kinh doanh th× tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö lý kû luËt hoÆc bÞ truy cøu tr¸ch nhiÖm h×nh sù; nÕu g©y thiÖt h¹i th× ph¶i båi thêng cho nhµ ®Çu t theo quy ®Þnh cña ph¸p luËt.",
-        "Ch¬ng VI",
-        "Khen thëng vµ Xö lý vi ph¹m",
-        "§iÒu 39",
-        "Nhµ ®Çu t cã thµnh tÝch trong ho¹t ®éng s¶n xuÊt, kinh doanh, gãp phÇn thóc ®Èy s¶n xuÊt, c¶i thiÖn ®êi sèng nh©n d©n th× ®îc khen thëng theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 40",
-        "Nhµ ®Çu t cã hµnh vi vi ph¹m c¸c quy ®Þnh cña LuËt nµy, trong trêng hîp g©y thiÖt h¹i th× ph¶i båi thêng thiÖt h¹i, hoµn tr¶ c¸c kho¶n u ®·i ®· ®îc hëng vµ tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö ph¹t vi ph¹m hµnh chÝnh hoÆc bÞ truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 41",
-        "Ngêi lîi dông chøc vô, quyÒn h¹n c¶n trë viÖc ®Çu t, cho hëng u ®·i ®Çu t kh«ng ®óng víi quy ®Þnh, cã hµnh vi s¸ch nhiÔu, g©y phiÒn hµ ®èi víi nhµ ®Çu t hoÆc vi ph¹m c¸c quy ®Þnh kh¸c cña LuËt nµy, th× tuú theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö lý kû luËt hoÆc bÞ truy cøu tr¸ch nhiÖm h×nh sù; nÕu g©y thiÖt h¹i th× ph¶i båi thêng theo quy ®Þnh cña ph¸p luËt.",
-        "Ch¬ng VII",
-        "§iÒu kho¶n thi hµnh",
-        "§iÒu 42",
-        "1. Nhµ ®Çu t ®ang ®îc hëng u ®·i theo LuËt khuyÕn khÝch ®Çu t trong níc ngµy 22 th¸ng 6 n¨m 1994 vÉn ®îc tiÕp tôc hëng c¸c u ®·i ®Çu t cho ®Õn hÕt thêi gian cßn l¹i theo GiÊy chøng nhËn u ®·i ®Çu t ®· ®îc cÊp.",
-        "2. C¸c u ®·i bæ sung vÒ miÔn, gi¶m thuÕ sö dông ®Êt, tiÒn thuª ®Êt, c¸c u ®·i vÒ thuÕ thu nhËp doanh nghiÖp, c¸c u ®·i vÒ miÔn thuÕ nhËp khÈu, vÒ tÝn dông ®Çu t, tÝn dông xuÊt khÈu, b¶o l·nh tÝn dông ®Çu t, b¶o l·nh tÝn dông xuÊt khÈu quy ®Þnh t¹i LuËt nµy ®èi víi nhµ ®Çu t cã GiÊy chøng nhËn u ®·i ®Çu t ®îc cÊp tríc ngµy LuËt nµy cã hiÖu lùc thi hµnh, th× ®îc ®iÒu chØnh ®Ó ¸p dông cho kho¶ng thêi gian u ®·i cßn l¹i;",
-        "3. C¬ së s¶n xuÊt, kinh doanh ®ang ho¹t ®éng trong lÜnh vùc quy ®Þnh t¹i §iÒu 15 hoÆc ë ®Þa bµn quy ®Þnh t¹i §iÒu 16 ®îc hëng u ®·i theo quy ®Þnh cña LuËt nµy, kÓ tõ khi LuËt nµy cã hiÖu lùc.",
-        "4. Nhµ níc kh«ng hoµn tr¶ c¸c kho¶n thuÕ vµ c¸c nghÜa vô tµi chÝnh kh¸c mµ nhµ ®Çu t ®· thùc hiÖn trong thêi gian tríc khi LuËt nµy cã hiÖu lùc.",
-        "§iÒu 43",
-        "LuËt nµy cã hiÖu lùc thi hµnh kÓ tõ ngµy 01 th¸ng 01 n¨m 1999.",
-        "LuËt nµy thay thÕ LuËt khuyÕn khÝch ®Çu t trong níc ®· ®îc Quèc héi kho¸ IX, kú häp thø 5 th«ng qua ngµy 22 th¸ng 6 n¨m 1994.",
-        "Nh÷ng quy ®Þnh tríc ®©y tr¸i víi LuËt nµy ®Òu b·i bá.",
-        "§iÒu 44",
-        "ChÝnh phñ quy ®Þnh chi tiÕt vµ híng dÉn thi hµnh LuËt nµy.",
-        "LuËt nµy ®· ®îc Quèc héi níc Céng hßa x· héi chñ nghÜa ViÖt Nam khãa X, kú häp thø 3 th«ng qua ngµy 20 th¸ng 5 n¨m 1998."
+        "Luật",
+        "Khuyến khích đầu tư trong nước",
+        "(sửa đổi)",
+        "Để huy động và sử dụng có hiệu quả mọi nguồn vốn, tài nguyên, lao động và các tiềm năng khác của đất nước nhằm góp phần phát triển kinh tế - xã hội, vì sự nghiệp dân giàu nước mạnh, xã hội công bằng, văn minh;",
+        "Căn cứ vào Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Luật này quy định về khuyến khích đầu tư trong nước."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nhà nước bảo hộ, khuyến khích, đối xử bình đẳng và tạo điều kiện thuận lợi cho các tổ chức, cá nhân đầu tư vào các lĩnh vực kinh tế - xã hội trên lãnh thổ Việt Nam theo pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. \"Đầu tư trong nước\" là việc sử dụng vốn để sản xuất, kinh doanh tại Việt Nam của tổ chức, cá nhân quy định tại Điều 5 của Luật này.",
+        "2. \"Nhà đầu tư\" là tổ chức, cá nhân sử dụng vốn để thực hiện đầu tư quy định tại Điều 4 của Luật này.",
+        "3. \"Hợp đồng xây dựng - kinh doanh - chuyển giao\" (BOT) là văn bản ký kết giữa cơ quan nhà nước có thẩm quyền và nhà đầu tư để xây dựng, kinh doanh công trình kết cấu hạ tầng trong một thời hạn nhất định do hai bên thỏa thuận; hết thời hạn, nhà đầu tư chuyển giao không bồi hoàn công trình đó cho Nhà nước.",
+        "4. \"Hợp đồng xây dựng - chuyển giao - kinh doanh\" (BTO) là văn bản ký kết giữa cơ quan nhà nước có thẩm quyền và nhà đầu tư để xây dựng công trình kết cấu hạ tầng; sau khi xây dựng xong, nhà đầu tư chuyển giao công trình đó cho Nhà nước. Cơ quan nhà nước có thẩm quyền ký kết hợp đồng dành cho nhà đầu tư quyền kinh doanh công trình đó trong một thời hạn nhất định do hai bên thỏa thuận.",
+        "5. \"Hợp đồng xây dựng - chuyển giao\" (BT) là văn bản ký kết giữa cơ quan nhà nước có thẩm quyền và nhà đầu tư để xây dựng công trình kết cấu hạ tầng; sau khi xây dựng xong, nhà đầu tư chuyển giao công trình đó cho Nhà nước. Cơ quan nhà nước có thẩm quyền ký kết hợp đồng tạo điều kiện cho nhà đầu tư thực hiện dự án khác để thu hồi vốn đầu tư và có lợi nhuận.",
+        "6. \"Người Việt Nam định cư ở nước ngoài\" là công dân Việt Nam và người gốc Việt Nam cư trú, làm ăn, sinh sống lâu dài ở nước ngoài.",
+        "7. \"Người nước ngoài thường trú ở Việt Nam\" là công dân nước ngoài và người không quốc tịch cư trú, làm ăn, sinh sống lâu dài ở Việt Nam.",
+        "8. \"Địa bàn có điều kiện kinh tế - xã hội khó khăn\" là địa bàn vùng dân tộc thiểu số; miền núi; vùng có kết cấu hạ tầng chưa phát triển; vùng có điều kiện tự nhiên không thuận lợi.",
+        "9. \"Địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn\" là địa bàn vùng dân tộc thiểu số ở miền núi cao; hải đảo; vùng có kết cấu hạ tầng yếu kém; vùng có điều kiện tự nhiên rất không thuận lợi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nhà đầu tư được sử dụng vốn bằng tiền, tài sản sau đây để đầu tư tại Việt Nam:",
+        "1. Tiền Việt Nam, tiền nước ngoài;",
+        "2. Vàng, chứng khoán chuyển nhượng được;",
+        "3. Nhà xưởng, công trình xây dựng, thiết bị, máy móc, các phương tiện sản xuất, kinh doanh khác;",
+        "4. Giá trị quyền sử dụng đất theo quy định của pháp luật về đất đai;",
+        "5. Giá trị quyền sở hữu trí tuệ, bí quyết kỹ thuật, quy trình công nghệ;",
+        "6. Các tài sản hợp pháp khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Phạm vi điều chỉnh của Luật này bao gồm các hoạt động đầu tư sau đây:",
+        "1. Đầu tư thành lập cơ sở sản xuất, kinh doanh thuộc các thành phần kinh tế;",
+        "2. Đầu tư xây dựng dây chuyền sản xuất, mở rộng quy mô, đổi mới công nghệ, cải thiện môi trường sinh thái, di chuyển cơ sở sản xuất ra khỏi đô thị, nâng cao năng lực sản xuất, kinh doanh, chuyển dịch cơ cấu sản xuất, đa dạng hóa ngành nghề, sản phẩm;",
+        "3. Mua cổ phần của các doanh nghiệp, góp vốn vào các doanh nghiệp thuộc các thành phần kinh tế;",
+        "4. Đầu tư theo hình thức hợp đồng xây dựng - kinh doanh - chuyển giao; đầu tư theo hình thức hợp đồng xây dựng - chuyển giao - kinh doanh; đầu tư theo hình thức hợp đồng xây dựng - chuyển giao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Đối tượng áp dụng của Luật này bao gồm:",
+        "a) Nhà đầu tư là tổ chức, cá nhân Việt Nam;",
+        "b) Nhà đầu tư là người Việt Nam định cư ở nước ngoài;",
+        "c) Nhà đầu tư là người nước ngoài thường trú ở Việt Nam.",
+        "2. Thủ tướng Chính phủ quyết định những trường hợp cụ thể cho phép nhà đầu tư là người nước ngoài góp vốn, mua cổ phần của doanh nghiệp Việt Nam với mức không quá 30% vốn điều lệ của doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "Bảo đảm và hỗ trợ đầu tư"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Nhà nước công nhận và bảo hộ quyền sở hữu tài sản, vốn đầu tư, thu nhập, các quyền và lợi ích hợp pháp khác của nhà đầu tư.",
+        "2. Tài sản và vốn đầu tư hợp pháp của nhà đầu tư không bị quốc hữu hóa, không bị tịch thu bằng biện pháp hành chính.",
+        "Trong trường hợp thật cần thiết vì lý do quốc phòng, an ninh và vì lợi ích quốc gia, Nhà nước quyết định trưng mua hoặc trưng dụng tài sản của nhà đầu tư, thì nhà đầu tư được thanh toán hoặc bồi thường theo thời giá thị trường tại thời điểm công bố quyết định trưng mua hoặc trưng dụng và được tạo điều kiện thuận lợi để đầu tư vào lĩnh vực, địa bàn thích hợp.",
+        "3. Trong trường hợp do thay đổi quy định của pháp luật mà làm thiệt hại đến lợi ích của nhà đầu tư, thì Nhà nước cho phép nhà đầu tư được tiếp tục hưởng các ưu đãi đã quy định cho thời gian còn lại hoặc Nhà nước giải quyết thỏa đáng quyền lợi cho nhà đầu tư."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà nước thực hiện các biện pháp sau đây nhằm tạo điều kiện cho nhà đầu tư có mặt bằng hoặc mở rộng mặt bằng sản xuất, kinh doanh:",
+        "1. Giao đất hoặc cho thuê đất theo quy định của pháp luật về đất đai và pháp luật về dân sự;",
+        "2. Công bố công khai quy hoạch sử dụng đất đã được duyệt và quỹ đất chưa sử dụng, đất đang có nhu cầu giao và cho thuê của từng địa phương;",
+        "3. Chính phủ trình Uỷ ban thường vụ Quốc hội quy định cụ thể những trường hợp nhà đầu tư được quyền chuyển đổi, quyền chuyển nhượng, quyền cho thuê lại, quyền thế chấp, quyền thừa kế đối với đất được giao và đất thuê."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà nước hỗ trợ và tạo điều kiện thuận lợi về kết cấu hạ tầng cho nhà đầu tư như sau:",
+        "1. Xây dựng các khu công nghiệp với quy mô vừa và nhỏ ở các địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn để nhà đầu tư sử dụng làm mặt bằng sản xuất, kinh doanh với các điều kiện ưu đãi;",
+        "2. Xây dựng các công trình hạ tầng ngoài hàng rào khu công nghiệp, khu chế xuất để tạo thuận lợi cho hoạt động đầu tư, hoạt động sản xuất, kinh doanh;",
+        "3. Khuyến khích và tạo điều kiện thuận lợi cho nhà đầu tư thành lập cơ sở sản xuất, kinh doanh tại khu công nghiệp, khu chế xuất, đặc khu kinh tế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà nước góp vốn vào các cơ sở sản xuất, kinh doanh thuộc các thành phần kinh tế đóng tại địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hôi đặc biệt khó khăn thông qua các doanh nghiệp nhà nước, các tổ chức tín dụng của Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà nước lập và khuyến khích lập các Quỹ hỗ trợ đầu tư, Quỹ hỗ trợ xuất khẩu từ nguồn ngân sách nhà nước, từ nguồn góp của các tổ chức tín dụng, các doanh nghiệp, các tổ chức, cá nhân trong nước và ngoài nước. Quỹ hỗ trợ đầu tư cho vay đầu tư trung hạn và dài hạn với lãi suất ưu đãi, trợ cấp một phần lãi suất cho các dự án đầu tư được ưu đãi, bảo lãnh tín dụng đầu tư. Quỹ hỗ trợ xuất khẩu cấp tín dụng với lãi suất ưu đãi nhằm hỗ trợ cho doanh nghiệp phát triển sản xuất hàng xuất khẩu, kinh doanh hàng xuất khẩu, mở rộng thị trường xuất khẩu và bảo lãnh tín dụng xuất khẩu.",
+        "Hoạt động của Quỹ hỗ trợ đầu tư, Quỹ hỗ trợ xuất khẩu thực hiện theo Luật các tổ chức tín dụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Nhà nước khuyến khích việc phổ biến và chuyển giao công nghệ; tạo điều kiện cho nhà đầu tư được sử dụng với mức phí ưu đãi các công nghệ tạo ra từ nguồn ngân sách nhà nước.",
+        "2. Nhà nước lập Quỹ hỗ trợ phát triển khoa học và công nghệ từ nguồn ngân sách nhà nước, từ nguồn góp của các tổ chức tín dụng, các doanh nghiệp, các tổ chức, cá nhân trong nước và ngoài nước nhằm hỗ trợ cho các nhà đầu tư vay với các điều kiện thuận lợi, lãi suất ưu đãi để nghiên cứu, áp dụng tiến bộ kỹ thuật, công nghệ, chuyển giao công nghệ, đổi mới công nghệ.",
+        "Quy chế tổ chức và hoạt động của Quỹ hỗ trợ phát triển khoa học và công nghệ do Chính phủ quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà nước khuyến khích các hoạt động hỗ trợ đầu tư sau đây:",
+        "1. Tư vấn về pháp lý, đầu tư, kinh doanh và quản trị doanh nghiệp;",
+        "2. Đào tạo nghề, cán bộ kỹ thuật; bồi dưỡng nâng cao kiến thức chuyên môn và quản lý kinh tế;",
+        "3. Cung cấp thông tin về thị trường, khoa học - kỹ thuật, công nghệ; bảo hộ quyền sở hữu trí tuệ và chuyển giao công nghệ;",
+        "4. Tiếp thị, xúc tiến thương mại;",
+        "5. Thành lập các hiệp hội ngành nghề sản xuất, kinh doanh, các hiệp hội xuất khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Dự án đầu tư của các nhà đầu tư thuộc đối tượng quy định tại Điều 5 của Luật này được áp dụng cùng một mức giá đối với hàng hóa, dịch vụ do Nhà nước định giá, chịu cùng mức thuế, được hưởng cùng mức ưu đãi đầu tư."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Trong trường hợp chuyên gia, lao động kỹ thuật trong nước chưa đáp ứng được yêu cầu về chuyên môn và nghiệp vụ, nhà đầu tư được thuê chuyên gia, lao động kỹ thuật là người nước ngoài, người Việt Nam định cư ở nước ngoài, người nước ngoài thường trú ở Việt Nam theo nhu cầu sản xuất, kinh doanh.",
+        "Chuyên gia, lao động kỹ thuật là người nước ngoài, người Việt Nam định cư ở nước ngoài, người nước ngoài thường trú ở Việt Nam làm việc cho cơ sở sản xuất, kinh doanh trong nước được chuyển ra nước ngoài phần thu nhập sau khi nộp thuế thu nhập theo quy định của pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "Ưu đãi đầu tư"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Dự án đầu tư vào các lĩnh vực sau đây được ưu đãi:",
+        "1. Trồng rừng, khoanh nuôi tái sinh rừng; trồng cây lâu năm trên đất hoang hóa, đồi, núi trọc; khai hoang; làm muối; nuôi trồng thủy sản ở vùng nước chưa được khai thác;",
+        "2. Xây dựng kết cấu hạ tầng, phát triển vận tải công cộng; phát triển sự nghiệp giáo dục, đào tạo, y tế, văn hóa dân tộc;",
+        "3. Sản xuất, kinh doanh hàng xuất khẩu;",
+        "4. Đánh bắt hải sản ở vùng biển xa bờ; chế biến nông sản, lâm sản, thủy sản; dịch vụ kỹ thuật trực tiếp phục vụ sản xuất nông nghiệp, lâm nghiệp, ngư nghiệp;",
+        "5. Nghiên cứu, phát triển khoa học, công nghệ, dịch vụ khoa học, công nghệ; tư vấn về pháp lý, đầu tư, kinh doanh, quản trị doanh nghiệp; bảo hộ quyền sở hữu trí tuệ và chuyển giao công nghệ; dạy nghề, đào tạo cán bộ kỹ thuật, bồi dưỡng và nâng cao kiến thức quản lý kinh doanh;",
+        "6. Đầu tư xây dựng dây chuyền sản xuất, mở rộng quy mô, đổi mới công nghệ; cải thiện sinh thái và môi trường, vệ sinh đô thị; di chuyển cơ sở sản xuất ra khỏi đô thị; đa dạng hóa ngành nghề, sản phẩm; đầu tư vào ngành nghề sử dụng nhiều lao động trong nước, trước hết là lao động tại địa bàn đầu tư;",
+        "7. Những ngành, nghề cần ưu tiên trong từng thời kỳ phát triển kinh tế - xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Dự án đầu tư tại các địa bàn sau đây được ưu đãi:",
+        "1. Địa bàn có điều kiện kinh tế - xã hội khó khăn;",
+        "2. Địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư có dự án đầu tư quy định tại Điều 15 của Luật này được giảm 50% tiền sử dụng đất trong trường hợp được giao đất phải trả tiền sử dụng đất.",
+        "2. Nhà đầu tư có dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội khó khăn được giảm 75% tiền sử dụng đất trong trường hợp được giao đất phải trả tiền sử dụng đất.",
+        "3. Nhà đầu tư có dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc có dự án đầu tư quy định tại Điều 15 của Luật này ở địa bàn có điều kiện kinh tế - xã hội khó khăn được miễn tiền sử dụng đất trong trường hợp được giao đất phải trả tiền sử dụng đất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư có dự án đầu tư quy định tại Điều 15 của Luật này được miễn tiền thuê đất từ ba năm đến sáu năm, kể từ khi ký hợp đồng thuê đất.",
+        "2. Nhà đầu tư có dự án đầu tư tại địa bàn kinh tế - xã hội khó khăn được miễn tiền thuê đất từ bảy năm đến mười năm, kể từ khi ký hợp đồng thuê đất.",
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 của Luật này ở địa bàn kinh tế - xã hội khó khăn được miễn tiền thuê đất từ mười một năm đến mười lăm năm, kể từ khi ký hợp đồng thuê đất.",
+        "3. Nhà đầu tư có dự án đầu tư tại địa bàn kinh tế - xã hội đặc biệt khó khăn được miễn tiền thuê đất từ mười một năm đến mười lăm năm, kể từ khi ký hợp đồng thuê đất.",
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 của Luật này ở địa bàn kinh tế - xã hội đặc biệt khó khăn được miễn tiền thuê đất trong suốt thời gian thực hiện dự án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư có dự án đầu tư quy định tại khoản 1 Điều 15 của Luật này được miễn thuế sử dụng đất trong trường hợp được giao đất.",
+        "Nhà đầu tư có dự án đầu tư quy định tại khoản 2 Điều 15 của Luật này được giảm 50% thuế sử dụng đất từ bảy năm đến mười năm, kể từ khi được giao đất.",
+        "2. Nhà đầu tư có dự án đầu tư tại ưđịa bàn có điều kiện kinh tế - xã hội khó khăn được miễn thuế sử dụng đất từ bảy năm đến mười năm, kể từ khi được giao đất.",
+        "Nhà đầu tư có dự án đầu tư vào lĩnh vực quy định tại Điều 15 của Luật này ở ưđịa bàn có điều kiện kinh tế - xã hội khó khăn được miễn thuế sử dụng đất từ mười một năm đến mười lăm năm, kể từ khi được giao đất.",
+        "3. Nhà đầu tư có dự án đầu tư tại ưđịa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được miễn thuế sử dụng đất từ mười một năm đến mười lăm năm, kể từ khi được giao đất.",
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 của Luật này ở ưđịa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được miễn thuế sử dụng đất trong suốt thời gian thực hiện dự án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 và Điều 16 của Luật này được hưởng thuế suất thuế thu nhập doanh nghiệp như sau:",
+        "1. Đầu tư vào lĩnh vực quy định tại Điều 15 của Luật này hoặc đầu tư tại địa bàn có điều kiện kinh tế - xã hội khó khăn được hưởng thuế suất 25%;",
+        "2. Đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc đầu tư vào lĩnh vực quy định tại Điều 15 của Luật này ở địa bàn có điều kiện kinh tế - xã hội khó khăn được hưởng thuế suất 20%;",
+        "3. Đầu tư vào lĩnh vực quy định tại Điều 15 của Luật này ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được hưởng thuế suất 15%."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư có dự án thành lập cơ sở sản xuất, kinh doanh thuộc lĩnh vực quy định tại Điều 15 của Luật này được miễn thuế, giảm thuế thu nhập doanh nghiệp theo quy định tại điểm b khoản 1 Điều 17 của Luật thuế thu nhập doanh nghiệp.",
+        "2. Nhà đầu tư có dự án thành lập cơ sở sản xuất, kinh doanh ở địa bàn quy định tại Điều 16 của Luật này hoặc đầu tư theo hình thức hợp đồng xây dựng - kinh doanh - chuyển giao hoặc hợp đồng xây dựng - chuyển giao - kinh doanh được miễn thuế, giảm thuế thu nhập doanh nghiệp với mức ưu đãi cao nhất quy định tại điểm b khoản 1 Điều 17 của Luật thuế thu nhập doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nhà đầu tư có dự án đầu tư quy định tại khoản 6 Điều 15 của Luật này ngoài ưu đãi về miễn thuế, giảm thuế thu nhập doanh nghiệp quy định tại Điều 18 của Luật thuế thu nhập doanh nghiệp còn được hưởng ưu đãi bổ sung như sau:",
+        "1. Được giảm 50% số thuế thu nhập doanh nghiệp phải nộp trong hai năm tiếp theo cho phần thu nhập tăng thêm do đầu tư này mang lại;",
+        "2. Được miễn thêm hai năm thuế thu nhập doanh nghiệp và giảm 50% số thuế thu nhập doanh nghiệp phải nộp trong ba năm tiếp theo cho phần thu nhập tăng thêm do đầu tư này mang lại đối với cơ sở sản xuất, kinh doanh đóng tại địa bàn có điều kiện kinh tế - xã hội khó khăn;",
+        "3. Được miễn thêm ba năm thuế thu nhập doanh nghiệp và giảm 50% số thuế thu nhập doanh nghiệp phải nộp trong năm năm tiếp theo cho phần thu nhập tăng thêm do đầu tư này mang lại đối với cơ sở sản xuất, kinh doanh đóng tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 hoặc Điều 16 của Luật này không phải nộp thuế thu nhập bổ sung quy định tại khoản 1 Điều 10 của Luật thuế thu nhập doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư là cá nhân được miễn thuế thu nhập cho phần thu nhập có được do góp vốn, mua cổ phần của doanh nghiệp trong thời hạn năm năm kể từ khi nhà đầu tư có nghĩa vụ nộp thuế theo quy định của pháp luật về thuế thu nhập đối với cá nhân.",
+        "2. Nhà đầu tư là cá nhân được miễn thuế thu nhập cho phần thu nhập có được do góp vốn, mua cổ phần của doanh nghiệp ở địa bàn quy định tại Điều 16 của Luật này trong thời hạn mười năm, kể từ khi nhà đầu tư có nghĩa vụ nộp thuế theo quy định của pháp luật về thuế thu nhập đối với cá nhân.",
+        "3. Nhà đầu tư góp vốn bằng quyền sở hữu trí tuệ, bí quyết kỹ thuật, quy trình công nghệ được miễn thuế thu nhập có được từ phần góp vốn này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nhà đầu tư có dự án đầu tư quy định tại Điều 15 hoặc Điều 16 của Luật này được miễn thuế nhập khẩu đối với hàng hóa sau đây mà trong nước chưa sản xuất được hoặc sản xuất chưa đáp ứng được yêu cầu:",
+        "1. Thiết bị, máy móc, phương tiện vận tải chuyên dùng nằm trong dây chuyền công nghệ để tạo tài sản cố định của doanh nghiệp hoặc mở rộng quy mô đầu tư, đổi mới công nghệ;",
+        "2. Phương tiện vận chuyển dùng để đưa đón công nhân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Ngoài các ưu đãi về thuế thu nhập doanh nghiệp quy định tại Luật này, nhà đầu tư sản xuất, kinh doanh hàng xuất khẩu, còn được hưởng thêm ưu đãi về thuế thu nhập doanh nghiệp như sau:",
+        "1. Được giảm 50% số thuế thu nhập doanh nghiệp phải nộp cho phần thu nhập có được do xuất khẩu trong năm tài chính đối với nhà đầu tư xuất khẩu lần đầu tiên, xuất khẩu mặt hàng mới, xuất khẩu hàng hóa ra thị trường mới;",
+        "2. Được giảm 50% số thuế thu nhập doanh nghiệp phải nộp cho phần thu nhập tăng thêm do xuất khẩu trong năm tài chính đối với nhà đầu tư có doanh thu xuất khẩu năm sau cao hơn năm trước;",
+        "3. Được giảm 20% số thuế thu nhập doanh nghiệp phải nộp cho phần thu nhập có được do xuất khẩu trong năm tài chính đối với nhà đầu tư có doanh thu xuất khẩu đạt tỷ lệ trên 50% tổng doanh thu hoặc có thị trường xuất khẩu ổn định trong ba năm liên tục;",
+        "4. Nhà đầu tư sản xuất, kinh doanh hàng xuất khẩu được hưởng ưu đãi thuế thu nhập doanh nghiệp quy định tại các khoản 1, 2 hoặc 3 Điều này, nếu thực hiện dự án đầu tư ở địa bàn có điều kiện kinh tế-xã hội khó khăn được giảm thêm 25% số thuế thu nhập doanh nghiệp phải nộp cho phần thu nhập có được do xuất khẩu trong năm tài chính; nếu thực hiện dự án đầu tư ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn thì được miễn số thuế thu nhập doanh nghiệp phải nộp cho phần thu nhập có được do xuất khẩu trong năm tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Khi chuyển thu nhập ra nước ngoài, nhà đầu tư là người Việt Nam định cư ở nước ngoài, người nước ngoài thường trú ở Việt Nam, người nước ngoài góp vốn, mua cổ phần theo quy định của Luật này nộp một khoản thuế bằng 5% số thu nhập chuyển ra nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Nhà đầu tư có dự án đầu tư quy định tại Điều 15 hoặc Điều 16 của Luật này được Quỹ hỗ trợ đầu tư của Nhà nước xem xét cho vay tín dụng trung hạn và dài hạn hoặc trợ cấp một phần lãi suất cho các khoản vay từ các tổ chức tín dụng.",
+        "2. Nhà đầu tư có dự án đầu tư di chuyển cơ sở sản xuất ra khỏi đô thị, cải thiện sinh thái, môi trường, vệ sinh đô thị được Quỹ hỗ trợ đầu tư xem xét cho vay tín dụng trung hạn và dài hạn với lãi suất ưu đãi đáp ứng đến 70% số vốn đầu tư.",
+        "3. Nhà đầu tư có dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội khó khăn được Quỹ hỗ trợ đầu tư của Nhà nước ưu tiên xem xét cho vay tín dụng trung hạn và dài hạn với lãi suất ưu đãi đáp ứng đến 50% số vốn đầu tư hoặc được Quỹ này xem xét bảo lãnh đến 70% khoản tiền vay để đầu tư.",
+        "4. Nhà đầu tư có dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được Quỹ hỗ trợ đầu tư của Nhà nước ưu tiên xem xét cho vay tín dụng trung hạn và dài hạn với lãi suất ưu đãi đáp ứng đến 70% số vốn đầu tư hoặc được Quỹ này xem xét bảo lãnh đến 80% khoản tiền vay để đầu tư.",
+        "5. Nhà đầu tư có dự án sản xuất, kinh doanh hàng xuất khẩu, ngoài các ưu đãi về tín dụng đầu tư quy định tại các khoản 1 và 2 của Điều này còn được Quỹ hỗ trợ xuất khẩu xem xét cho vay tín dụng xuất khẩu với lãi suất ưu đãi đáp ứng đến 80% khoản tín dụng xuất khẩu căn cứ vào hợp đồng xuất khẩu đã được ký kết hoặc được Quỹ này xem xét bảo lãnh đến 80% khoản tín dụng xuất khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Căn cứ vào quy hoạch, định hướng phát triển kinh tế - xã hội của đất nước trong từng thời kỳ, Chính phủ quy định danh mục ngành, nghề của từng lĩnh vực ưu đãi đầu tư; danh mục địa bàn ưu đãi đầu tư; tiêu chuẩn về trình độ công nghệ; quy mô sử dụng lao động để được hưởng ưu đãi đầu tư; các mức ưu đãi đầu tư cụ thể quy định tại Chương III của Luật này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "Quyền và nghĩa vụ của nhà đầu tư"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nhà đầu tư có quyền sau đây:",
+        "1. Lựa chọn ngành, nghề và địa bàn đầu tư trên lãnh thổ Việt Nam;",
+        "2. Lựa chọn hình thức đầu tư; được thay đổi hoặc chuyển nhượng dự án đầu tư theo quy định của pháp luật;",
+        "3. Đăng ký các hình thức ưu đãi và mức hưởng các ưu đãi phù hợp với quy định của Luật này;",
+        "4. Tự quyết định trong hoạt động đầu tư và sản xuất, kinh doanh đã đăng ký;",
+        "5. Thuê lao động không hạn chế về số lượng; trả tiền công trên cơ sở thoả thuận với người lao động phù hợp với quy định của pháp luật về lao động;",
+        "6. Xuất khẩu, nhập khẩu trực tiếp sản phẩm đã đăng ký, trừ mặt hàng cấm xuất khẩu, nhập khẩu hoặc hạn chế xuất khẩu, nhập khẩu;",
+        "7. Xuất cảnh, nhập cảnh để thực hiện dự án đầu tư;",
+        "8. Khiếu nại, tố cáo hoặc khởi kiện với cơ quan nhà nước có thẩm quyền về các hành vi vi phạm pháp luật của cơ quan, cán bộ, công chức nhà nước theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nhà đầu tư có nghĩa vụ sau đây:",
+        "1. Sản xuất, kinh doanh theo đúng đăng ký, thực hiện đầy đủ các quy định của pháp luật về kế toán, thống kê; chịu trách nhiệm trước pháp luật về tính trung thực, chính xác của việc đăng ký các hình thức ưu đãi và mức hưởng ưu đãi;",
+        "2. Nộp thuế và thực hiện các nghĩa vụ tài chính khác theo quy định của pháp luật;",
+        "3. Tuân thủ các quy định của pháp luật về quốc phòng, an ninh, trật tự, an toàn xã hội;",
+        "4. Tuân thủ các quy định của pháp luật về tổ chức chính trị, tổ chức chính trị - xã hội tại doanh nghiệp, tạo điều kiện thuận lợi cho các tổ chức đó hoạt động;",
+        "5. Thực hiện đầy đủ các nghĩa vụ theo quy định của pháp luật về lao động;",
+        "6. Tuân thủ các quy định của pháp luật về bảo vệ môi trường, bảo vệ di tích lịch sử, văn hóa, danh lam thắng cảnh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Trong trường hợp có sự thay đổi nhà đầu tư trong thời hạn được hưởng ưu đãi mà nhà đầu tư mới vẫn tiếp tục thực hiện dự án đầu tư đó, thì nhà đầu tư mới được hưởng các ưu đãi và có trách nhiệm thực hiện đúng các nghĩa vụ để được hưởng ưu đãi của dự án đầu tư đã đăng ký trong thời hạn còn lại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Trong trường hợp nhà đầu tư đang thực hiện dự án đầu tư không còn đủ điều kiện để tiếp tục hưởng ưu đãi theo quy định của Luật này, thì cơ quan nhà nước có thẩm quyền quyết định ưu đãi đầu tư xem xét điều chỉnh từng phần hoặc hủy bỏ toàn bộ các ưu đãi đã được chấp thuận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nhà đầu tư là người Việt Nam định cư ở nước ngoài, người nước ngoài góp vốn, mua cổ phần theo quy định của Luật này được chuyển ra nước ngoài:",
+        "1. Thu nhập có được trong quá trình sản xuất, kinh doanh, thu nhập do tái đầu tư, thu nhập có được do mua cổ phần;",
+        "2. Tiền gốc và lãi của các khoản vay từ nước ngoài trong quá trình hoạt động sản xuất, kinh doanh;",
+        "3. Vốn đầu tư;",
+        "4. Các khoản tiền và tài sản khác thuộc quyền sở hữu hợp pháp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "noi_dung": [
+        "Quản lý nhà nước về khuyến khích đầu tư",
+        "trong nước"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Chính phủ thống nhất quản lý nhà nước về đầu tư và khuyến khích đầu tư trong phạm vi cả nước. Chính phủ ban hành quy định về trình tự, thủ tục, thẩm quyền cấp ưu đãi đầu tư cho các dự án đầu tư theo Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Bộ Kế hoạch và Đầu tư thực hiện chức năng quản lý nhà nước về khuyến khích đầu tư trong nước, có các nhiệm vụ và quyền hạn sau đây:",
+        "1. Chủ trì và phối hợp với các bộ, ngành có liên quan xây dựng, bổ sung, thay đổi, trình Chính phủ quyết định cụ thể các danh mục ưu đãi đầu tư quy định tại Điều 29 của Luật này;",
+        "2. Phổ biến, hướng dẫn, theo dõi, kiểm tra việc thực hiện các biện pháp hỗ trợ và chế độ ưu đãi đầu tư;",
+        "3. Cấp hoặc từ chối cấp Giấy chứng nhận ưu đãi đầu tư cho các doanh nghiệp đã được thành lập theo quyết định của Thủ tướng Chính phủ; cho các doanh nghiệp đã được thành lập theo quyết định của Bộ trưởng được Thủ tướng Chính phủ ủy quyền trong thời hạn không quá ba mươi ngày, kể từ ngày nhận đơn đăng ký ưu đãi; kiến nghị với Thủ tướng Chính phủ về các biện pháp ưu đãi đầu tư đối với doanh nghiệp do Thủ tướng Chính phủ quyết định thành lập mới; thống nhất ý kiến về các biện pháp ưu đãi đầu tư với Bộ trưởng được Thủ tướng Chính phủ ủy quyền quyết định thành lập doanh nghiệp mới. Các biện pháp ưu đãi đầu tư được ghi đồng thời vào Giấy chứng nhận đăng ký kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương có các nhiệm vụ và quyền hạn sau đây:",
+        "1. Thực hiện chức năng quản lý nhà nước về khuyến khích đầu tư trong nước tại địa phương theo quy định của pháp luật;",
+        "2. Cấp hoặc từ chối cấp Giấy chứng nhận ưu đãi đầu tư cho cơ sở sản xuất, kinh doanh đã thành lập trong thời hạn không quá ba mươi ngày, kể từ ngày nhận đơn đăng ký ưu đãi đầu tư; quyết định các biện pháp ưu đãi đầu tư cho các cơ sở sản xuất, kinh doanh thành lập mới. Các biện pháp ưu đãi đầu tư được ghi đồng thời vào Giấy chứng nhận đăng ký kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Việc thanh tra hoạt động của cơ sở sản xuất, kinh doanh được quy định như sau:",
+        "1. Việc thanh tra hoạt động của cơ sở sản xuất, kinh doanh phải được thực hiện đúng chức năng, đúng thẩm quyền và tuân thủ quy định của pháp luật.",
+        "Việc thanh tra về kinh tế - tài chính được thực hiện không quá một lần trong một năm đối với một doanh nghiệp. Thời hạn thanh tra tối đa không quá ba mươi ngày, trong trường hợp đặc biệt thời hạn thanh tra được gia hạn theo quyết định của cơ quan cấp trên có thẩm quyền, nhưng không được quá ba mươi ngày.",
+        "Việc thanh tra bất thường và thanh tra chuyên ngành chỉ thực hiện khi có căn cứ cho rằng cơ sở sản xuất, kinh doanh vi phạm pháp luật;",
+        "2. Khi tiến hành thanh tra phải có quyết định của người có thẩm quyền; khi kết thúc thanh tra phải có biên bản kết luận thanh tra; người chủ trì đoàn thanh tra chịu trách nhiệm về biên bản và kết luận thanh tra;",
+        "3. Người ra quyết định thực hiện việc thanh tra không đúng pháp luật hoặc lợi dụng thanh tra để vụ lợi, sách nhiễu, gây phiền hà cho hoạt động của cơ sở sản xuất, kinh doanh thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường cho nhà đầu tư theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "noi_dung": [
+        "Khen thưởng và Xử lý vi phạm"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Nhà đầu tư có thành tích trong hoạt động sản xuất, kinh doanh, góp phần thúc đẩy sản xuất, cải thiện đời sống nhân dân thì được khen thưởng theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Nhà đầu tư có hành vi vi phạm các quy định của Luật này, trong trường hợp gây thiệt hại thì phải bồi thường thiệt hại, hoàn trả các khoản ưu đãi đã được hưởng và tùy theo tính chất, mức độ vi phạm mà bị xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Người lợi dụng chức vụ, quyền hạn cản trở việc đầu tư, cho hưởng ưu đãi đầu tư không đúng với quy định, có hành vi sách nhiễu, gây phiền hà đối với nhà đầu tư hoặc vi phạm các quy định khác của Luật này, thì tuỳ theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Nhà đầu tư đang được hưởng ưu đãi theo Luật khuyến khích đầu tư trong nước ngày 22 tháng 6 năm 1994 vẫn được tiếp tục hưởng các ưu đãi đầu tư cho đến hết thời gian còn lại theo Giấy chứng nhận ưu đãi đầu tư đã được cấp.",
+        "2. Các ưu đãi bổ sung về miễn, giảm thuế sử dụng đất, tiền thuê đất, các ưu đãi về thuế thu nhập doanh nghiệp, các ưu đãi về miễn thuế nhập khẩu, về tín dụng đầu tư, tín dụng xuất khẩu, bảo lãnh tín dụng đầu tư, bảo lãnh tín dụng xuất khẩu quy định tại Luật này đối với nhà đầu tư có Giấy chứng nhận ưu đãi đầu tư được cấp trước ngày Luật này có hiệu lực thi hành, thì được điều chỉnh để áp dụng cho khoảng thời gian ưu đãi còn lại;",
+        "3. Cơ sở sản xuất, kinh doanh đang hoạt động trong lĩnh vực quy định tại Điều 15 hoặc ở địa bàn quy định tại Điều 16 được hưởng ưu đãi theo quy định của Luật này, kể từ khi Luật này có hiệu lực.",
+        "4. Nhà nước không hoàn trả các khoản thuế và các nghĩa vụ tài chính khác mà nhà đầu tư đã thực hiện trong thời gian trước khi Luật này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Luật này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 1999.",
+        "Luật này thay thế Luật khuyến khích đầu tư trong nước đã được Quốc hội khoá IX, kỳ họp thứ 5 thông qua ngày 22 tháng 6 năm 1994.",
+        "Những quy định trước đây trái với Luật này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Luật này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa X, kỳ họp thứ 3 thông qua ngày 20 tháng 5 năm 1998."
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
 }

@@ -80,8 +80,6 @@ fetched_at: 2026-12-13T06:06:24.401186153+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 14:54:09 +07:00 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -109,8 +107,6 @@ Căn cứ vào Bộ luật tố tụng hình sự;
 Căn cứ vào Luật phòng, chống tham nhũng;
 
 Pháp lệnh này sửa đổi Điều 9 của Pháp lệnh tổ chức điều tra hình sự.” Pháp lệnh số 09/2009/UBTVQH12 sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự có căn cứ ban hành như sau:
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -150,7 +146,7 @@ Căn cứ Bộ luật tố tụng hình sự số 19/2003/QH11;
 
 Căn cứ Nghị quyết số 27/2008/NQ-QH12 về Chương trình xây dựng luật, pháp lệnh năm 2009 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII (2007-2011);
 
-Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự.” CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
+Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự.”
 
 ##### Điều 3. Nhiệm vụ của Cơ quan điều tra
 
@@ -182,7 +178,7 @@ _25/VBHN-VPQH · Chương I_
 
 Viện kiểm sát kiểm sát việc tuân theo pháp luật trong hoạt động điều tra nhằm bảo đảm hoạt động điều tra của Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, các cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra tuân thủ các quy định của Bộ luật tố tụng hình sự và Pháp lệnh này.
 
-Viện kiểm sát phải phát hiện kịp thời và yêu cầu Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, cơ quan khác của Công an CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra khắc phục vi phạm pháp luật trong hoạt động điều tra; cấp, thu hồi giấy chứng nhận người bào chữa đối với những vụ án do Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển và cơ quan khác của Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra thụ lý điều tra.
+Viện kiểm sát phải phát hiện kịp thời và yêu cầu Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra khắc phục vi phạm pháp luật trong hoạt động điều tra; cấp, thu hồi giấy chứng nhận người bào chữa đối với những vụ án do Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển và cơ quan khác của Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra thụ lý điều tra.
 
 Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển và cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra phải thực hiện những yêu cầu, quyết định của Viện kiểm sát theo quy định của Bộ luật tố tụng hình sự.
 
@@ -202,7 +198,7 @@ có trách nhiệm thực hiện yêu cầu và tạo điều kiện để Cơ q
 
 _25/VBHN-VPQH · Chương I_
 
-Cơ quan nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận, đại biểu dân cử có quyền giám sát hoạt động điều tra của Cơ CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra, Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên, Thủ trưởng, Phó Thủ trưởng cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra.
+Cơ quan nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận, đại biểu dân cử có quyền giám sát hoạt động điều tra của Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra, Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên, Thủ trưởng, Phó Thủ trưởng cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra.
 
 Trong trường hợp phát hiện có hành vi trái pháp luật trong hoạt động điều tra thì cơ quan nhà nước, đại biểu dân cử có quyền yêu cầu, Ủy ban Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận có quyền kiến nghị với cơ quan có thẩm quyền xem xét, giải quyết theo quy định của Bộ luật tố tụng hình sự. Trong phạm vi trách nhiệm của mình, Cơ quan điều tra, Bộ đội biên phòng, Hải quan, Kiểm lâm, lực lượng Cảnh sát biển, cơ quan khác của Công an nhân dân, Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra phải xem xét, giải quyết và thông báo kết quả giải quyết cho cơ quan, người đã yêu cầu hoặc kiến nghị biết.
 
@@ -218,7 +214,7 @@ _25/VBHN-VPQH · Chương II_
 
 3. Tổ chức của Cơ quan Cảnh sát điều tra Công an cấp huyện gồm có Đội Cảnh sát điều tra tội phạm về trật tự xã hội, Đội Cảnh sát điều tra tội phạm về trật Điều này được sửa đổi, bổ sung theo quy định tại Điều 1 của Pháp lệnh số 30/2006/PL-UBTVQH11 ngày 15 tháng 12 năm 2006 của Ủy ban thường vụ Quốc hội sửa đổi Điều 9 của Pháp lệnh tổ chức điều tra hình sự, có hiệu lực kể từ ngày 01 tháng 01 năm 2007.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 tự quản lý kinh tế và chức vụ, Đội Cảnh sát điều tra tội phạm về ma túy và bộ máy giúp việc Cơ quan Cảnh sát điều tra.
+tự quản lý kinh tế và chức vụ, Đội Cảnh sát điều tra tội phạm về ma túy và bộ máy giúp việc Cơ quan Cảnh sát điều tra.
 
 4. Căn cứ vào quy định tại khoản 3 Điều này và tình hình thực tế của mỗi huyện, Bộ trưởng Bộ Công an quyết định cụ thể số đội của Cơ quan Cảnh sát điều tra Công an huyện đó.
 
@@ -248,7 +244,7 @@ _25/VBHN-VPQH · Chương II_
 
 2. Cơ quan An ninh điều tra Bộ Công an điều tra các vụ án hình sự về những tội phạm đặc biệt nghiêm trọng, phức tạp thuộc thẩm quyền điều tra của Cơ quan An ninh điều tra Công an cấp tỉnh quy định tại khoản 1 Điều này nhưng xét thấy cần trực tiếp điều tra.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 Mục B TỔ CHỨC VÀ THẨM QUYỀN ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
+Mục B TỔ CHỨC VÀ THẨM QUYỀN ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
 
 ##### Điều 13. Tổ chức của Cơ quan điều tra hình sự trong Quân đội nhân dân
 
@@ -281,8 +277,6 @@ _25/VBHN-VPQH · Chương II_
 2. Cơ quan điều tra hình sự quân khu và tương đương điều tra các vụ án hình sự về các tội phạm quy định tại khoản 1 Điều này khi các tội phạm đó thuộc thẩm quyền xét xử của Tòa án quân sự quân khu và tương đương hoặc các tội phạm thuộc thẩm quyền điều tra của Cơ quan điều tra hình sự khu vực nhưng xét thấy cần trực tiếp điều tra.
 
 3. Cơ quan điều tra hình sự Bộ Quốc phòng điều tra các vụ án hình sự về những tội phạm đặc biệt nghiêm trọng, phức tạp thuộc thẩm quyền điều tra của Cơ quan điều tra hình sự quân khu và tương đương nhưng xét thấy cần trực tiếp điều tra.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ##### Điều 16. Thẩm quyền điều tra của Cơ quan An ninh điều tra trong Quân đội nhân dân
 
@@ -318,8 +312,6 @@ _25/VBHN-VPQH · Chương III_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 09/2009/UBTVQH12 ngày 27 tháng 02 năm 2009 của Ủy ban thường vụ Quốc hội sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự, có hiệu lực kể từ ngày 01 tháng 6 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 1. Bộ đội biên phòng khi thực hiện nhiệm vụ trong lĩnh vực quản lý của mình mà phát hiện tội phạm quy định tại Chương XI và các điều 119, 120, 153, 154, 172, 180, 181, 188, 192, 193, 194, 195, 196, 230, 232, 236, 263, 264, 273, 274 và 275 của Bộ luật hình sự xảy ra trong khu vực biên giới trên đất liền, bờ biển, hải đảo và trên các vùng biển do Bộ đội biên phòng quản lý thì những người quy định tại khoản 2 Điều này có quyền:
 
 a) Đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lai lịch người phạm tội rõ ràng thì ra quyết định khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, trưng cầu giám định khi cần thiết, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định của Bộ luật tố tụng hình sự, kết thúc điều tra và chuyển hồ sơ vụ án cho Viện kiểm sát có thẩm quyền trong thời hạn hai mươi ngày, kể từ ngày ra quyết định khởi tố vụ án;
@@ -334,7 +326,7 @@ Cục trưởng Cục phòng, chống tội phạm ma túy Bộ đội biên ph�
 
 Chỉ huy trưởng Bộ đội biên phòng tỉnh, thành phố trực thuộc Trung ương, Trưởng đồn biên phòng có quyền hạn quy định tại khoản 1 Điều này đối với các tội phạm quy định tại Chương XI và các điều 119, 120, 153, 154, 172, 180, 181, 188, 192, 193, 194, 195, 196, 230, 232, 236, 263, 264, 273, 274 và 275 của Bộ luật hình sự.
 
-3. Cục trưởng Cục trinh sát biên phòng, Cục trưởng Cục phòng, chống tội phạm ma túy Bộ đội biên phòng, Chỉ huy trưởng Bộ đội biên phòng tỉnh, thành CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 phố trực thuộc Trung ương, Trưởng đồn biên phòng trực tiếp tổ chức và chỉ đạo các hoạt động điều tra theo thẩm quyền, quyết định phân công hoặc thay đổi cấp phó trong việc điều tra vụ án hình sự, kiểm tra các hoạt động điều tra, quyết định thay đổi hoặc hủy bỏ các quyết định không có căn cứ và trái pháp luật của cấp phó, giải quyết tố cáo theo quy định của Bộ luật tố tụng hình sự.
+3. Cục trưởng Cục trinh sát biên phòng, Cục trưởng Cục phòng, chống tội phạm ma túy Bộ đội biên phòng, Chỉ huy trưởng Bộ đội biên phòng tỉnh, thành phố trực thuộc Trung ương, Trưởng đồn biên phòng trực tiếp tổ chức và chỉ đạo các hoạt động điều tra theo thẩm quyền, quyết định phân công hoặc thay đổi cấp phó trong việc điều tra vụ án hình sự, kiểm tra các hoạt động điều tra, quyết định thay đổi hoặc hủy bỏ các quyết định không có căn cứ và trái pháp luật của cấp phó, giải quyết tố cáo theo quy định của Bộ luật tố tụng hình sự.
 
 Khi Cục trưởng Cục trinh sát biên phòng, Cục trưởng Cục phòng, chống tội phạm ma túy Bộ đội biên phòng, Chỉ huy trưởng Bộ đội biên phòng tỉnh, thành phố trực thuộc Trung ương, Trưởng đồn biên phòng vắng mặt thì một cấp phó được ủy nhiệm thực hiện các quyền hạn của cấp trưởng quy định tại khoản này và phải chịu trách nhiệm trước cấp trưởng về nhiệm vụ được giao.
 
@@ -350,7 +342,7 @@ _25/VBHN-VPQH · Chương III_
 
 a) Đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lai lịch người phạm tội rõ ràng thì ra quyết định khởi tố vụ án, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, khám người, khám nơi oa trữ trong khu vực kiểm soát của Hải quan, trưng cầu giám định khi cần thiết, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định của Bộ luật tố tụng hình sự, kết thúc điều tra và chuyển hồ sơ vụ án cho Viện kiểm sát có thẩm quyền trong thời hạn hai mươi ngày, kể từ ngày ra quyết định khởi tố vụ án;
 
-b) Đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp thì ra quyết định khởi tố vụ án, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, khám người, khám nơi oa trữ trong khu vực kiểm soát của Hải quan, chuyển hồ CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 sơ vụ án cho Cơ quan điều tra có thẩm quyền trong thời hạn bảy ngày, kể từ ngày ra quyết định khởi tố vụ án.
+b) Đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp thì ra quyết định khởi tố vụ án, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, khám người, khám nơi oa trữ trong khu vực kiểm soát của Hải quan, chuyển hồ sơ vụ án cho Cơ quan điều tra có thẩm quyền trong thời hạn bảy ngày, kể từ ngày ra quyết định khởi tố vụ án.
 
 2. Cục trưởng Cục điều tra chống buôn lậu, Cục trưởng Cục kiểm tra sau thông quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương, Chi cục trưởng Chi cục Hải quan cửa khẩu trực tiếp tổ chức và chỉ đạo các hoạt động điều tra, quyết định phân công hoặc thay đổi cấp phó trong việc điều tra vụ án hình sự, kiểm tra các hoạt động điều tra, quyết định thay đổi hoặc hủy bỏ các quyết định không có căn cứ và trái pháp luật của cấp phó, giải quyết tố cáo theo quy định của Bộ luật tố tụng hình sự.
 
@@ -367,8 +359,6 @@ _25/VBHN-VPQH · Chương III_
 1. Cơ quan Kiểm lâm khi thực hiện nhiệm vụ trong lĩnh vực quản lý của mình mà phát hiện tội phạm quy định tại các điều 175, 189, 190, 191, 240 và 272 của Bộ luật hình sự thì Cục trưởng Cục Kiểm lâm, Chi cục trưởng Chi cục Kiểm lâm, Hạt trưởng Hạt Kiểm lâm, Hạt trưởng Hạt phúc kiểm lâm sản có quyền:
 
 a) Đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lai lịch người phạm tội rõ ràng thì ra quyết định khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, trưng cầu giám định khi cần thiết, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định của Bộ luật tố tụng hình sự, kết thúc điều tra và chuyển hồ sơ vụ án cho Viện kiểm sát có thẩm quyền trong thời hạn hai mươi ngày, kể từ ngày ra quyết định khởi tố vụ án;
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 b) Đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp thì ra quyết định khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, chuyển hồ sơ vụ án cho Cơ quan điều tra có thẩm quyền trong thời hạn bảy ngày, kể từ ngày ra quyết định khởi tố vụ án.
 
@@ -388,7 +378,7 @@ _25/VBHN-VPQH · Chương III_
 
 a) Đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lai lịch người phạm tội rõ ràng thì ra quyết định khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, trưng cầu giám định khi cần thiết, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định của Bộ luật tố Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Pháp lệnh số 09/2009/UBTVQH12 ngày 27 tháng 02 năm 2009 của Ủy ban thường vụ Quốc hội sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự, có hiệu lực kể từ ngày 01 tháng 6 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 tụng hình sự, kết thúc điều tra và chuyển hồ sơ vụ án cho Viện kiểm sát có thẩm quyền trong thời hạn hai mươi ngày, kể từ ngày ra quyết định khởi tố vụ án;
+tụng hình sự, kết thúc điều tra và chuyển hồ sơ vụ án cho Viện kiểm sát có thẩm quyền trong thời hạn hai mươi ngày, kể từ ngày ra quyết định khởi tố vụ án;
 
 b) Đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp thì ra quyết định khởi tố vụ án, tiến hành khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu liên quan trực tiếp đến vụ án, chuyển hồ sơ vụ án cho Cơ quan điều tra có thẩm quyền trong thời hạn bảy ngày, kể từ ngày ra quyết định khởi tố vụ án;
 
@@ -404,7 +394,7 @@ Khi Cục trưởng, Chỉ huy trưởng Vùng, Trưởng phòng phòng, chống
 
 4. Khi được phân công điều tra vụ án hình sự, Phó Cục trưởng, Phó Chỉ huy trưởng Vùng, Phó Trưởng phòng phòng, chống tội phạm ma túy, Phó Cụm trưởng Cụm đặc nhiệm phòng, chống tội phạm ma túy, Phó Hải đoàn trưởng, Phó Hải đội trưởng và Phó Đội trưởng Cảnh sát biển có quyền áp dụng các biện pháp điều tra quy định tại khoản 1 Điều này.
 
-5. Cục trưởng, Phó Cục trưởng, Chỉ huy trưởng Vùng, Phó Chỉ huy trưởng Vùng, Trưởng phòng, Phó Trưởng phòng phòng, chống tội phạm ma túy, Cụm trưởng, Phó Cụm trưởng Cụm đặc nhiệm phòng, chống tội phạm ma túy, Hải đoàn trưởng, Phó Hải đoàn trưởng, Hải đội trưởng, Phó Hải đội trưởng, Đội trưởng và CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 Phó Đội trưởng Cảnh sát biển phải chịu trách nhiệm trước pháp luật về những hành vi và quyết định của mình.
+5. Cục trưởng, Phó Cục trưởng, Chỉ huy trưởng Vùng, Phó Chỉ huy trưởng Vùng, Trưởng phòng, Phó Trưởng phòng phòng, chống tội phạm ma túy, Cụm trưởng, Phó Cụm trưởng Cụm đặc nhiệm phòng, chống tội phạm ma túy, Hải đoàn trưởng, Phó Hải đoàn trưởng, Hải đội trưởng, Phó Hải đội trưởng, Đội trưởng và Phó Đội trưởng Cảnh sát biển phải chịu trách nhiệm trước pháp luật về những hành vi và quyết định của mình.
 
 ##### Điều 23. Quyền hạn điều tra của các cơ quan khác của lực lượng Cảnh sát trong Công an nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra5
 
@@ -416,7 +406,7 @@ _25/VBHN-VPQH · Chương III_
 
 Khi Cục trưởng, Trưởng phòng, Giám thị trại tạm giam, Giám thị trại giam vắng mặt thì một cấp phó được ủy nhiệm thực hiện các quyền hạn của cấp trưởng Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Pháp lệnh số 09/2009/UBTVQH12 ngày 27 tháng 02 năm 2009 của Ủy ban thường vụ Quốc hội sửa đổi, bổ sung một số điều của Pháp lệnh tổ chức điều tra hình sự, có hiệu lực kể từ ngày 01 tháng 6 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 quy định tại khoản này và phải chịu trách nhiệm trước cấp trưởng về nhiệm vụ được giao.
+quy định tại khoản này và phải chịu trách nhiệm trước cấp trưởng về nhiệm vụ được giao.
 
 3. Khi được phân công điều tra vụ án hình sự, Phó Cục trưởng, Phó Trưởng phòng, Phó Giám thị trại tạm giam, Phó Giám thị trại giam có quyền áp dụng các biện pháp điều tra quy định tại khoản 1 Điều này.
 
@@ -439,8 +429,6 @@ Khi Cục trưởng, Trưởng phòng An ninh ở Công an cấp tỉnh vắng m
 3. Khi được phân công điều tra vụ án hình sự, Phó Cục trưởng, Phó Trưởng phòng An ninh ở Công an cấp tỉnh có quyền áp dụng các biện pháp điều tra quy định tại khoản 1 Điều này.
 
 4. Cục trưởng, Phó Cục trưởng, Trưởng phòng, Phó Trưởng phòng An ninh ở Công an cấp tỉnh phải chịu trách nhiệm trước pháp luật về những hành vi và quyết định của mình.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ##### Điều 25. Quyền hạn điều tra của các cơ quan khác trong Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra
 
@@ -465,8 +453,6 @@ _25/VBHN-VPQH · Chương IV_
 Các yêu cầu bằng văn bản của Cơ quan điều tra phải được cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra nghiêm chỉnh thực hiện.
 
 2. Đối với sự việc có dấu hiệu phạm tội mà chưa xác định rõ thẩm quyền điều tra thì Cơ quan điều tra nào phát hiện trước phải áp dụng ngay các biện pháp điều tra theo quy định của Bộ luật tố tụng hình sự; khi đã xác định được thẩm quyền điều tra thì chuyển vụ án cho Cơ quan điều tra có thẩm quyền theo quy định của Bộ luật tố tụng hình sự.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 3. Cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra, sau khi khởi tố vụ án, áp dụng biện pháp ngăn chặn theo thẩm quyền phải gửi ngay các quyết định đó cho Viện kiểm sát và thông báo cho Cơ quan điều tra có thẩm quyền biết.
 
@@ -502,7 +488,7 @@ _25/VBHN-VPQH · Chương V_
 
 _25/VBHN-VPQH · Chương V_
 
-1. Công dân Việt Nam trung thành với Tổ quốc và Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có phẩm chất đạo đức tốt, liêm khiết và trung thực, có trình độ đại học an ninh, đại học cảnh sát hoặc đại học luật, có chứng chỉ nghiệp vụ CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 điều tra, có thời gian làm công tác thực tiễn theo quy định của Pháp lệnh này, có sức khỏe bảo đảm hoàn thành nhiệm vụ được giao thì có thể được bổ nhiệm làm Điều tra viên.
+1. Công dân Việt Nam trung thành với Tổ quốc và Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có phẩm chất đạo đức tốt, liêm khiết và trung thực, có trình độ đại học an ninh, đại học cảnh sát hoặc đại học luật, có chứng chỉ nghiệp vụ điều tra, có thời gian làm công tác thực tiễn theo quy định của Pháp lệnh này, có sức khỏe bảo đảm hoàn thành nhiệm vụ được giao thì có thể được bổ nhiệm làm Điều tra viên.
 
 Trong trường hợp do nhu cầu cán bộ, người có trình độ đại học các ngành khác có đủ các tiêu chuẩn nói trên và có chứng chỉ nghiệp vụ điều tra thì cũng có thể được bổ nhiệm làm Điều tra viên.
 
@@ -518,7 +504,7 @@ c) Người có đủ tiêu chuẩn quy định tại khoản 1 Điều này và
 
 Trong trường hợp do nhu cầu cán bộ, người có đủ tiêu chuẩn quy định tại khoản 1 Điều này và đã có thời gian làm công tác pháp luật từ mười bốn năm trở lên, có khả năng nghiên cứu, tổng hợp đề xuất biện pháp phòng, chống tội phạm, có khả năng điều tra các vụ án thuộc loại tội phạm rất nghiêm trọng, đặc biệt nghiêm trọng, phức tạp, có khả năng hướng dẫn các hoạt động điều tra của Điều tra viên sơ cấp, Điều tra viên trung cấp thì có thể được bổ nhiệm làm Điều tra viên cao cấp.
 
-3. Trong trường hợp đặc biệt, người được cơ quan, tổ chức có thẩm quyền điều động đến công tác tại Cơ quan điều tra, tuy chưa có chứng chỉ nghiệp vụ điều tra, chưa đủ thời gian quy định tại điểm b hoặc điểm c khoản 2 Điều này, nhưng có đủ các tiêu chuẩn khác được quy định tại khoản 1, điểm b hoặc điểm c khoản 2 Điều CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 này thì cũng có thể được bổ nhiệm làm Điều tra viên trung cấp hoặc Điều tra viên cao cấp.
+3. Trong trường hợp đặc biệt, người được cơ quan, tổ chức có thẩm quyền điều động đến công tác tại Cơ quan điều tra, tuy chưa có chứng chỉ nghiệp vụ điều tra, chưa đủ thời gian quy định tại điểm b hoặc điểm c khoản 2 Điều này, nhưng có đủ các tiêu chuẩn khác được quy định tại khoản 1, điểm b hoặc điểm c khoản 2 Điều này thì cũng có thể được bổ nhiệm làm Điều tra viên trung cấp hoặc Điều tra viên cao cấp.
 
 4. Nhiệm kỳ của Điều tra viên là năm năm kể từ ngày được bổ nhiệm.
 
@@ -547,8 +533,6 @@ Viện trưởng Viện kiểm sát nhân dân tối cao chỉ định một Ph�
 _25/VBHN-VPQH · Chương V_
 
 Hội đồng tuyển chọn Điều tra viên có những nhiệm vụ, quyền hạn sau đây:
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 1. Tuyển chọn người đủ tiêu chuẩn làm Điều tra viên theo đề nghị của cơ quan về công tác tổ chức - cán bộ để Chủ tịch Hội đồng đề nghị Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Viện trưởng Viện kiểm sát nhân dân tối cao bổ nhiệm;
 
@@ -588,8 +572,6 @@ a) Vi phạm trong công tác điều tra vụ án hình sự;
 
 b) Vi phạm quy định tại Điều 33 của Pháp lệnh này;
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 c) Bị kỷ luật bằng hình thức cách chức chức vụ quản lý đang đảm nhiệm theo quy định của pháp luật về cán bộ, công chức;
 
 d) Vi phạm về phẩm chất đạo đức;
@@ -628,13 +610,11 @@ Việc lập dự toán, quản lý, cấp, sử dụng và quyết toán kinh p
 
 2. Nhà nước ưu tiên đầu tư phát triển công nghệ thông tin và các phương tiện khác để bảo đảm cho các Cơ quan điều tra thực hiện tốt chức năng, nhiệm vụ của mình.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 ### Chương VII. ĐIỀU KHOẢN THI HÀNH6 Nghị quyết số 727/2004/NQ-UBTVQH11 ngày 20 tháng 8 năm 2004 về việc thi hành Pháp lệnh tổ chức điều tra hình sự quy định như sau:
 
 “Điều 1 Pháp lệnh tổ chức điều tra hình sự được Ủy ban thường vụ Quốc hội thông qua ngày 20 tháng 8 năm 2004, có hiệu lực thi hành từ ngày 01 tháng 10 năm 2004.
 
-Điều 2 Các vụ án hình sự đã được các Cơ quan điều tra trong Công an nhân dân, Quân đội nhân dân và Viện kiểm sát nhân dân tối cao thụ lý điều tra theo thẩm quyền trước ngày 01 tháng 10 năm 2004, nhưng theo Pháp lệnh tổ chức điều tra hình sự năm 2004 không thuộc thẩm quyền điều tra của các cơ quan này nếu chưa kết thúc điều tra thì được tiếp tục điều tra cho đến khi kết thúc điều tra và chuyển hồ sơ cho Viện kiểm sát cùng cấp giải quyết.
+Điều 2. Các vụ án hình sự đã được các Cơ quan điều tra trong Công an nhân dân, Quân đội nhân dân và Viện kiểm sát nhân dân tối cao thụ lý điều tra theo thẩm quyền trước ngày 01 tháng 10 năm 2004, nhưng theo Pháp lệnh tổ chức điều tra hình sự năm 2004 không thuộc thẩm quyền điều tra của các cơ quan này nếu chưa kết thúc điều tra thì được tiếp tục điều tra cho đến khi kết thúc điều tra và chuyển hồ sơ cho Viện kiểm sát cùng cấp giải quyết.
 
 Điều 3
 
@@ -650,8 +630,6 @@ CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 3. Từ ngày Pháp lệnh tổ chức điều tra hình sự năm 2004 có hiệu lực đến trước ngày 01 tháng 10 năm 2009, tiêu chuẩn về thời gian công tác pháp luật để xem xét, bổ nhiệm làm Điều tra viên sơ cấp là từ ba năm trở lên.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 Điều 38. Điều khoản thi hành
 
 Pháp lệnh này thay thế Pháp lệnh tổ chức điều tra hình sự ngày 04 tháng 4 năm 1989.
@@ -666,7 +644,7 @@ XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 18 tháng 12 năm 2013 CHỦ NHIỆM Nguyễn Hạnh Phúc
 
-Điều 5 Chính phủ, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện và hướng dẫn thi hành Nghị quyết này.”
+Điều 5. Chính phủ, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện và hướng dẫn thi hành Nghị quyết này.”
 
 Điều 2 và Điều 3 của Pháp lệnh số 30/2006/PL-UBTVQH11 sửa đổi Điều 9 của
 

@@ -83,7 +83,7 @@ fn re() -> &'static Re {
         muc: Regex::new(r"^Mục\s+(\d+)\b\.?\s*(.*)$").unwrap(),
         phan: Regex::new(r"^(?i:phần\s+thứ)\s+(\S+)\s*\.?\s*(.*)$").unwrap(),
         phu_luc: Regex::new(r"^(?:Phụ lục|PHỤ LỤC)(?:\s+([IVXLC0-9]+[a-z]?))?\s*$").unwrap(),
-        cuoi: Regex::new(r"^(?:Hiến pháp|Bộ luật|Luật|Pháp lệnh|Nghị quyết|Lệnh) này (?:đã )?được .{0,200}thông qua").unwrap(),
+        cuoi: Regex::new(r"^(?:Hiến pháp|Bộ luật|Luật|Pháp lệnh|Nghị quyết|Lệnh) này (?:đã )?được (?:.{0,200}thông qua|Quốc hội)").unwrap(),
     })
 }
 
@@ -125,6 +125,39 @@ fn plausible_next(last: Option<u32>, so: &str) -> bool {
     }
 }
 
+fn closes_quote(line: &str, last: Option<u32>, r: &Re) -> bool {
+    if r.cuoi.is_match(line) {
+        return true;
+    }
+    let Some(c) = r.dieu.captures(line) else {
+        return false;
+    };
+    let next = matches!((last, leading_int(&c[1])), (Some(l), Some(n)) if n == l + 1);
+    let rest = c.get(2).map_or("", |m| m.as_str()).to_lowercase();
+    next && [
+        "hiệu lực",
+        "chuyển tiếp",
+        "quy định chi tiết",
+        "tổ chức thực hiện",
+        "trách nhiệm thi hành",
+    ]
+    .iter()
+    .any(|k| rest.contains(k))
+}
+
+/// Văn bản hợp nhất bản PDF: số chú thích viết lên trên dính vào số điều ("Điều 43." = Điều 4,
+/// chú thích 3). Chỉ nhận khi bỏ 1–2 chữ số cuối thì đúng điều kế tiếp.
+fn footnote_fix(last: Option<u32>, so: &str) -> Option<String> {
+    let l = last?;
+    if !so.chars().all(|c| c.is_ascii_digit()) {
+        return None;
+    }
+    (1..=2).find_map(|k| {
+        let head = so.get(..so.len().checked_sub(k)?)?;
+        (head.parse::<u32>().ok()? == l + 1).then(|| head.to_string())
+    })
+}
+
 pub fn split(blocks: &[Block]) -> Vec<Node> {
     let r = re();
     let mut nodes: Vec<Node> = vec![Node::new(Kind::MoDau, "", "", "")];
@@ -149,6 +182,13 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
             Block::Para(p) => p.clone(),
             Block::Row(cells) => {
                 expect_title = false;
+                // Câu kết "Luật này được ... thông qua" đôi khi nằm trong bảng chữ ký.
+                let joined = cells.join(" ");
+                if !ended && r.cuoi.is_match(joined.trim()) {
+                    ended = true;
+                    quote_depth = 0;
+                    nodes.push(Node::new(Kind::Cuoi, "", "", ""));
+                }
                 nodes
                     .last_mut()
                     .unwrap()
@@ -157,6 +197,12 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
                 continue;
             }
         };
+        // Nguồn đôi khi mất dấu ” đóng (nhất là trong bảng của bản PDF), làm cả phần sau bị coi là
+        // đoạn trích. Câu kết "Luật này được ... thông qua" và điều kế tiếp nói về hiệu lực, chuyển
+        // tiếp, quy định chi tiết thì chắc chắn ở cấp văn bản: đóng hết ngoặc đang mở.
+        if quote_depth > 0 && !line.starts_with('“') && closes_quote(&line, last_dieu, r) {
+            quote_depth = 0;
+        }
         let at_top = quote_depth <= 0;
         quote_depth = (quote_depth + quote_delta(&line)).max(0);
 
@@ -229,12 +275,15 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
             expect_title = true;
             continue;
         }
-        if let Some(c) = r
-            .dieu
-            .captures(&line)
-            .filter(|c| plausible_next(last_dieu, &c[1]))
-        {
-            last_dieu = leading_int(&c[1]);
+        if let Some((c, so)) = r.dieu.captures(&line).and_then(|c| {
+            let so = c[1].to_string();
+            if plausible_next(last_dieu, &so) {
+                Some((c, so))
+            } else {
+                footnote_fix(last_dieu, &so).map(|s| (c, s))
+            }
+        }) {
+            last_dieu = leading_int(&so);
             let rest = c.get(2).map_or("", |m| m.as_str().trim());
             // Điều không có tiêu đề (hay gặp ở Quyết định): câu dài kết thúc bằng dấu câu là nội dung.
             let sentence = rest.ends_with('.') || rest.ends_with(':') || rest.ends_with(';');
@@ -244,7 +293,7 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
             } else {
                 (rest, None)
             };
-            let mut n = Node::new(Kind::Dieu, &c[1], title, &ctx(&phan, &chuong, &muc));
+            let mut n = Node::new(Kind::Dieu, &so, title, &ctx(&phan, &chuong, &muc));
             if let Some(b) = body {
                 n.noi_dung.push(b.to_string());
             }

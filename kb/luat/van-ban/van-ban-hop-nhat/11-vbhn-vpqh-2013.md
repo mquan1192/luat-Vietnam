@@ -133,7 +133,9 @@ fetched_at: 2026-12-13T06:06:49.544419666+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:58:38 +07:00 CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc LUẬT Hải quan Luật hải quan số 29/2001/QH10 ngày 29 tháng 6 năm 2001 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2002, được sửa đổi, bổ sung bởi:
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc LUẬT Hải quan Luật hải quan số 29/2001/QH10 ngày 29 tháng 6 năm 2001 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2002, được sửa đổi, bổ sung bởi:
 
 Luật số 42/2005/QH11 ngày 14 tháng 6 năm 2005 của Quốc hội sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
@@ -161,7 +163,7 @@ Luật này quy định quản lý nhà nước về hải quan đối với hà
 
 Luật này sửa đổi, bổ sung một số điều của Luật hải quan đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 29 tháng 6 năm 2001.” Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 tổ chức, cá nhân trong nước và nước ngoài trong lãnh thổ hải quan; về tổ chức và hoạt động của Hải quan.
+tổ chức, cá nhân trong nước và nước ngoài trong lãnh thổ hải quan; về tổ chức và hoạt động của Hải quan.
 
 ##### Điều 3. Đối tượng áp dụng
 
@@ -199,8 +201,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 9. Giám sát hải quan là biện pháp nghiệp vụ do cơ quan hải quan áp dụng để bảo đảm sự nguyên trạng của hàng hóa, phương tiện vận tải đang thuộc đối tượng quản lý hải quan.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 10. Kiểm soát hải quan là các biện pháp tuần tra, điều tra hoặc biện pháp nghiệp vụ khác do cơ quan hải quan áp dụng để phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới và các hành vi khác vi phạm pháp luật hải quan.
 
 11. Thông quan là việc cơ quan hải quan quyết định hàng hóa được xuất khẩu, nhập khẩu, phương tiện vận tải được xuất cảnh, nhập cảnh.
@@ -231,7 +231,7 @@ _11/VBHN-VPQH · Chương I_
 
 2. Đối với những trường hợp mà Luật này, các văn bản pháp luật khác của Việt Nam, điều ước quốc tế mà Cộng hòa xã hội chủ nghĩaViệt Nam ký kết hoặc tham gia Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 chưa có quy định thì có thể áp dụng tập quán và thông lệ quốc tế về hải quan, nếu việc áp dụng tập quán và thông lệ quốc tế đó không trái với những nguyên tắc cơ bản của pháp luật Việt Nam.
+chưa có quy định thì có thể áp dụng tập quán và thông lệ quốc tế về hải quan, nếu việc áp dụng tập quán và thông lệ quốc tế đó không trái với những nguyên tắc cơ bản của pháp luật Việt Nam.
 
 ##### Điều 5a. Hoạt động hợp tác quốc tế của Hải quan4
 
@@ -269,7 +269,7 @@ _11/VBHN-VPQH · Chương I_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 pháp quản lý hải quan hiện đại; khuyến khích tổ chức, cá nhân có hoạt động xuất khẩu, nhập khẩu tham gia xây dựng, thực hiện giao dịch điện tử và thủ tục hải quan điện tử.
+pháp quản lý hải quan hiện đại; khuyến khích tổ chức, cá nhân có hoạt động xuất khẩu, nhập khẩu tham gia xây dựng, thực hiện giao dịch điện tử và thủ tục hải quan điện tử.
 
 2. Chính phủ quy định cụ thể về hệ thống tiêu chuẩn kỹ thuật trao đổi số liệu điện tử, giá trị pháp lý của chứng từ điện tử phù hợp với quy định của pháp luật về giao dịch điện tử; trách nhiệm, quyền hạn của cơ quan hải quan các cấp, cơ quan nhà nước hữu quan, tổ chức, cá nhân hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh trong việc thực hiện thủ tục hải quan điện tử; các biện pháp khuyến khích quy định tại khoản 1 Điều này.
 
@@ -302,8 +302,6 @@ Hải quan Việt Nam có nhiệm vụ thực hiện kiểm tra, giám sát hàn
 tổ chức thực hiện pháp luật về thuế đối với hàng hóa xuất khẩu, nhập khẩu; thống kê hàng hóa xuất khẩu, nhập khẩu; kiến nghị chủ trương, biện pháp quản lý nhà nước về hải quan đối với hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh, quá cảnh và chính sách thuế đối với hàng hóa xuất khẩu, nhập khẩu.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 12. Nguyên tắc tổ chức và hoạt động của Hải quan
 
@@ -351,8 +349,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 �
 
 Khoản này được bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 1. Hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh phải được làm thủ tục hải quan, chịu sự kiểm tra, giám sát hải quan, vận chuyển đúng tuyến đường, qua cửa khẩu theo quy định của pháp luật.
 
 1a. 9 Kiểm tra hải quan được thực hiện trên cơ sở phân tích thông tin, đánh giá việc chấp hành pháp luật của chủ hàng, mức độ rủi ro về vi phạm pháp luật hải quan để bảo đảm quản lý nhà nước về hải quan và không gây khó khăn cho hoạt động xuất khẩu, nhập khẩu.
@@ -391,8 +387,6 @@ Khoản này được bổ sung theo quy định tại khoản 8 Điều 1 của
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ##### Điều 17. Địa điểm làm thủ tục hải quan11
 
 _11/VBHN-VPQH · Chương III > Mục 1_
@@ -424,8 +418,6 @@ Người khai hải quan phải khai và nộp tờ khai hải quan đối với
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 6. Phương tiện vận tải đường hàng không xuất cảnh, nhập cảnh được thực hiện ngay khi phương tiện vận tải đến cửa khẩu và trước khi tổ chức vận tải chấm dứt việc làm thủ tục nhận hàng hóa xuất khẩu, hành khách xuất cảnh;
 
@@ -462,8 +454,6 @@ _11/VBHN-VPQH · Chương III > Mục 1_
 3. Người khai hải quan được sử dụng hình thức khai điện tử.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 21. Đại lý làm thủ tục hải quan
 
@@ -507,8 +497,6 @@ _11/VBHN-VPQH · Chương III > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 a) Được cơ quan hải quan cung cấp thông tin liên quan đến việc khai hải quan đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh và hướng dẫn làm thủ tục hải quan;
 
 b) Xem trước hàng hóa, lấy mẫu hàng hóa dưới sự giám sát của công chức hải quan trước khi khai hải quan để bảo đảm việc khai hải quan được chính xác;
@@ -545,8 +533,6 @@ _11/VBHN-VPQH · Chương III > Mục 1_
 
 1. Trong phạm vi địa bàn hoạt động hải quan, cơ quan hải quan chịu trách nhiệm kiểm tra hàng hóa xuất khẩu, nhập khẩu, phương tiện vận tải xuất cảnh, nhập cảnh.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 2. Trường hợp theo quy định của pháp luật phải kiểm tra chuyên ngành về chất lượng, y tế, văn hóa, kiểm dịch động vật, thực vật đối với hàng hóa, phương tiện vận tải thì cơ quan nhà nước có thẩm quyền kiểm tra chuyên ngành thực hiện.
 
 3. Chi cục trưởng Hải quan cửa khẩu chủ trì phối hợp các cơ quan nhà nước có thẩm quyền kiểm tra chuyên ngành tại cửa khẩu để bảo đảm thông quan nhanh chóng hàng hóa, phương tiện vận tải.
@@ -573,7 +559,7 @@ b) Chưa nộp, nộp chưa đủ số tiền thuế phải nộp trong thời h
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 Số thuế chính thức phải nộp được xác định sau khi có kết quả xác định giá, giám định, phân tích, phân loại.
+Số thuế chính thức phải nộp được xác định sau khi có kết quả xác định giá, giám định, phân tích, phân loại.
 
 5. Hàng hóa xuất khẩu, nhập khẩu phục vụ yêu cầu khẩn cấp được thông quan theo quy định tại Điều 35 của Luật này.
 
@@ -613,8 +599,6 @@ Khi làm thủ tục hải quan, công chức hải quan có nhiệm vụ và qu
 
 Khoản này được bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 4. Lấy mẫu hàng hóa với sự có mặt của người khai hải quan để cơ quan hải quan phân tích hoặc trưng cầu giám định phục vụ kiểm tra hàng hóa; sử dụng kết quả phân tích, kết quả giám định để xác định đúng mã số và chất lượng hàng hóa;
 
 5. Yêu cầu người khai hải quan cung cấp thông tin, chứng từ liên quan đến hàng hóa, phương tiện vận tải để xác định đúng mã số, trị giá của hàng hóa phục vụ việc thu thuế và các khoản thu khác theo quy định của pháp luật;
@@ -647,7 +631,7 @@ _11/VBHN-VPQH · Chương III > Mục 2_
 
 1. Căn cứ để quyết định hình thức kiểm tra thực tế hàng hóa xuất khẩu, nhập khẩu là quá trình chấp hành pháp luật của chủ hàng; chính sách quản lý hàng hóa Điều này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 xuất khẩu, nhập khẩu của Nhà nước; tính chất, chủng loại, nguồn gốc hàng hóa xuất khẩu, nhập khẩu; hồ sơ hải quan và các thông tin khác có liên quan đến hàng hóa xuất khẩu, nhập khẩu.
+xuất khẩu, nhập khẩu của Nhà nước; tính chất, chủng loại, nguồn gốc hàng hóa xuất khẩu, nhập khẩu; hồ sơ hải quan và các thông tin khác có liên quan đến hàng hóa xuất khẩu, nhập khẩu.
 
 2. 20 Thủ trưởng cơ quan hải quan nơi tiếp nhận và xử lý hồ sơ hải quan quyết định hình thức kiểm tra thực tế hàng hóa xuất khẩu, nhập khẩu và thay đổi hình thức kiểm tra được quy định tại Điều 30 của Luật này.
 
@@ -672,8 +656,6 @@ c) Hàng hóa nhập khẩu là máy móc, thiết bị tạo tài sản cố đ
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 5. Việc kiểm tra thực tế hàng hóa do công chức hải quan kiểm tra trực tiếp hoặc kiểm tra bằng máy móc, thiết bị kỹ thuật, các biện pháp nghiệp vụ khác với sự có mặt của người khai hải quan hoặc người đại diện hợp pháp của họ sau khi đăng ký hồ sơ hải quan và hàng hóa đã được đưa đến địa điểm kiểm tra.
 
@@ -715,8 +697,6 @@ a) Có dấu hiệu gian lận thuế, gian lận thương mại, vi phạm quy 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 b) Đối với các trường hợp không thuộc quy định tại điểm a khoản 2 Điều này thì căn cứ vào kết quả phân tích thông tin từ cơ sở dữ liệu, từ trinh sát hải quan, từ các cơ quan, tổ chức, cá nhân, Hải quan nước ngoài để quyết định kiểm tra sau thông quan.
 
 3. Trong thời hạn 5 năm, kể từ ngày đăng ký tờ khai hải quan đối với hàng hóa xuất khẩu, nhập khẩu đã được thông quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương được quyền ra quyết định kiểm tra sau thông quan. Trong trường hợp cần thiết, Tổng cục trưởng Tổng cục Hải quan ra quyết định kiểm tra sau thông quan.
@@ -750,8 +730,6 @@ d) Hàng hóa khác theo quy định của pháp luật.
 _11/VBHN-VPQH · Chương III > Mục 2_
 
 1. Hàng hóa là quà biếu, tặng phải được làm thủ tục hải quan; nếu thuộc danh mục hàng hóa xuất khẩu, nhập khẩu có điều kiện thì phải thực hiện theo quy định của pháp luật về hàng hóa xuất khẩu, nhập khẩu có điều kiện.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 2. Nghiêm cấm việc biếu, tặng hàng hóa thuộc danh mục hàng hóa cấm xuất khẩu, cấm nhập khẩu.
 
@@ -799,8 +777,6 @@ _11/VBHN-VPQH · Chương III > Mục 2_
 
 Hàng hóa bán cho người làm việc và hành khách trên phương tiện vận tải xuất cảnh, quá cảnh phải làm thủ tục hải quan như đối với hàng hóa xuất khẩu.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ##### Điều 39. Hàng hóa xuất khẩu, nhập khẩu bằng phương thức thương mại điện tử
 
 _11/VBHN-VPQH · Chương III > Mục 2_
@@ -843,7 +819,7 @@ _11/VBHN-VPQH · Chương III > Mục 2_
 
 Hàng hóa quá cảnh, chuyển cửa khẩu phải được vận chuyển đúng tuyến đường, qua cửa khẩu quy định, đúng thời hạn và phải chịu sự giám sát hải quan.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 Bộ Giao thông vận tải quy định tuyến đường vận chuyển hàng hóa quá cảnh;
+Bộ Giao thông vận tải quy định tuyến đường vận chuyển hàng hóa quá cảnh;
 
 Tổng cục Hải quan quy định tuyến đường vận chuyển hàng hóa chuyển cửa khẩu.
 
@@ -880,8 +856,6 @@ Không thừa nhận việc chủ hàng hóa từ bỏ đối với hàng hóa c
 3. Trong trường hợp cơ quan hải quan có căn cứ để xác định hàng hóa bị từ bỏ, thất lạc, nhầm lẫn là hàng hóa buôn lậu thì hàng hóa đó bị xử lý như đối với hàng hóa buôn lậu.
 
 4. Hàng hóa nhập khẩu quá 90 ngày, kể từ ngày hàng hóa tới cửa khẩu dỡ hàng mà không có người đến nhận thì cơ quan hải quan thông báo công khai trên phương tiện thông tin đại chúng. Trong thời hạn 180 ngày, kể từ ngày thông báo, nếu chủ hàng hóa đến nhận thì được làm thủ tục nhập khẩu và phải nộp tiền phạt, các chi phí phát sinh do việc chậm làm thủ tục hải quan; nếu không có người đến nhận thì hàng hóa được xử lý theo quy định của pháp luật.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 #### Mục 3. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ
 
@@ -923,8 +897,6 @@ Tổng cục trưởng Tổng cục Hải quan quyết định thành lập, ch�
 
 Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương quyết định thành lập, chấm dứt hoạt động kho bảo thuế.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 #### Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI
 
 ##### Điều 50. Địa điểm làm thủ tục hải quan đối với phương tiện vận tải xuất cảnh, nhập cảnh
@@ -953,7 +925,7 @@ Phương tiện vận tải Việt Nam xuất cảnh chịu sự giám sát hả
 
 _11/VBHN-VPQH · Chương III > Mục 4_
 
-1. Khi làm thủ tục hải quan đối với phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh, chủ phương tiện vận tải hoặc người điều khiển phương tiện vận tải phải khai hải quan; nộp, xuất trình các chứng từ vận tải để làm thủ tục hải quan; cung cấp các thông tin, chứng từ về hàng hóa xuất khẩu, nhập khẩu, vật dụng trên CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 phương tiện vận tải. Thời hạn khai hải quan được thực hiện theo quy định tại các khoản 5, 6 và 7 Điều 18 của Luật này.
+1. Khi làm thủ tục hải quan đối với phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh, chủ phương tiện vận tải hoặc người điều khiển phương tiện vận tải phải khai hải quan; nộp, xuất trình các chứng từ vận tải để làm thủ tục hải quan; cung cấp các thông tin, chứng từ về hàng hóa xuất khẩu, nhập khẩu, vật dụng trên phương tiện vận tải. Thời hạn khai hải quan được thực hiện theo quy định tại các khoản 5, 6 và 7 Điều 18 của Luật này.
 
 2. Việc kiểm tra hồ sơ hải quan, kiểm tra thực tế phương tiện vận tải của công chức hải quan được thực hiện theo quy định tại điểm c và điểm d khoản 2 Điều 19,
 
@@ -988,8 +960,6 @@ Phương tiện vận tải quân sự, phương tiện vận tải khác đư�
 _11/VBHN-VPQH · Chương III > Mục 4_
 
 Người đứng đầu cảng vụ sân bay, cảng biển, ga đường sắt liên vận quốc tế có trách nhiệm thông báo trước với Chi cục trưởng Hải quan cửa khẩu về thời gian đến và đi, địa điểm đỗ, thời gian xếp, dỡ hàng hóa lên, xuống tàu biển, tàu bay, tàu hỏa liên vận quốc tế.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 #### Mục 5. TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
 
@@ -1029,8 +999,6 @@ Chế độ ưu đãi, miễn trừ quy định tại Luật này bao gồm ưu 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ##### Điều 61. Miễn khai, miễn kiểm tra hải quan
 
 _11/VBHN-VPQH · Chương III > Mục 6_
@@ -1065,7 +1033,7 @@ Trong trường hợp hàng hóa, phương tiện vận tải chưa đưa ra kh�
 
 2. Ngoài phạm vi địa bàn hoạt động hải quan, cơ quan hải quan có trách nhiệm phối hợp với các cơ quan nhà nước hữu quan thực hiện các biện pháp phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 Trong trường hợp hàng hóa, phương tiện vận tải đã đưa ra ngoài phạm vi địa bàn hoạt động hải quan mà cơ quan nhà nước hữu quan có căn cứ cho rằng có hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới thì theo thẩm quyền, cơ quan đó thực hiện việc kiểm tra, xử lý theo quy định của pháp luật.
+Trong trường hợp hàng hóa, phương tiện vận tải đã đưa ra ngoài phạm vi địa bàn hoạt động hải quan mà cơ quan nhà nước hữu quan có căn cứ cho rằng có hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới thì theo thẩm quyền, cơ quan đó thực hiện việc kiểm tra, xử lý theo quy định của pháp luật.
 
 3. Ủy ban nhân dân các cấp chỉ đạo phối hợp hoạt động của cơ quan hải quan và các cơ quan nhà nước hữu quan khác tại địa phương trong việc thực hiện nhiệm vụ phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới.
 
@@ -1090,8 +1058,6 @@ _11/VBHN-VPQH · Chương IV_
 _11/VBHN-VPQH · Chương IV_
 
 1. Trong trường hợp có căn cứ cho rằng có hành vi cất giấu hàng hóa buôn lậu, vận chuyển trái phép hàng hóa qua biên giới thì Chi cục trưởng Hải quan cửa khẩu, Chi cục trưởng Hải quan địa điểm làm thủ tục hải quan ngoài cửa khẩu, Đội trưởng Đội kiểm soát hải quan được quyết định khám người, khám phương tiện vận tải, nơi cất giấu hàng hóa, tạm giữ người, phương tiện vận tải, hàng hóa theo quy định của pháp luật xử lý vi phạm hành chính.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 2. Khi phát hiện có hành vi vi phạm pháp luật hải quan đến mức phải truy cứu trách nhiệm hình sự thì cơ quan hải quan, công chức hải quan có thẩm quyền do pháp luật tố tụng hình sự quy định được khởi tố vụ án, khởi tố bị can, thực hiện các hoạt động điều tra. Việc khởi tố vụ án, khởi tố bị can, thực hiện các hoạt động điều tra phải theo đúng quy định của pháp luật tố tụng hình sự.
 
@@ -1124,8 +1090,6 @@ _11/VBHN-VPQH · Chương V_
 _11/VBHN-VPQH · Chương V_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 1. Tổng cục Hải quan tổ chức thực hiện thống nhất việc thu thuế và các khoản thu khác đối với hàng hóa xuất khẩu, nhập khẩu; việc áp dụng các biện pháp để bảo đảm thu đúng, thu đủ thuế và các khoản thu khác theo quy định của pháp luật.
 
@@ -1161,7 +1125,7 @@ Việc xác định thuế suất đối với hàng hóa xuất khẩu, nhập 
 
 Trong trường hợp không chấp nhận kết quả phân loại của người khai hải quan, cơ quan hải quan có quyền yêu cầu người đó cung cấp các tài liệu liên quan đến hàng hóa xuất khẩu, nhập khẩu; lấy mẫu hàng hóa xuất khẩu, nhập khẩu với sự chứng kiến của người khai hải quan để phân tích, phân loại và xác định lại thuế suất đối với hàng Điều này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 hóa xuất khẩu, nhập khẩu đó; nếu người khai hải quan không đồng ý với kết quả phân tích, phân loại của cơ quan hải quan thì có quyền khiếu nại. Việc khiếu nại, giải quyết khiếu nại được thực hiện theo quy định của pháp luật.
+hóa xuất khẩu, nhập khẩu đó; nếu người khai hải quan không đồng ý với kết quả phân tích, phân loại của cơ quan hải quan thì có quyền khiếu nại. Việc khiếu nại, giải quyết khiếu nại được thực hiện theo quy định của pháp luật.
 
 2. Chính phủ quy định cụ thể việc phân loại hàng hóa xuất khẩu, nhập khẩu.
 
@@ -1205,8 +1169,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 24 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 42/2005/QH11 sửa đổi, bổ sung một số điều của Luật hải quan, có hiệu lực kể từ ngày 01 tháng 01 năm 2006.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 4. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức thực hiện pháp luật hải quan tại địa phương.
 
 ##### Điều 75. Quyền khiếu nại, tố cáo, khởi kiện
@@ -1239,7 +1201,7 @@ _11/VBHN-VPQH · Chương VI_
 
 _11/VBHN-VPQH · Chương VII_
 
-1. Cơ quan, tổ chức, cá nhân có thành tích trong việc thực hiện pháp luật hải quan; người có công tố giác, phát hiện hoặc giúp cơ quan hải quan trong việc đấu CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 tranh chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới, hành vi khác vi phạm pháp luật hải quan thì được khen thưởng theo quy định của pháp luật.
+1. Cơ quan, tổ chức, cá nhân có thành tích trong việc thực hiện pháp luật hải quan; người có công tố giác, phát hiện hoặc giúp cơ quan hải quan trong việc đấu tranh chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới, hành vi khác vi phạm pháp luật hải quan thì được khen thưởng theo quy định của pháp luật.
 
 2. Cơ quan hải quan, công chức hải quan hoàn thành tốt nhiệm vụ thì được khen thưởng theo quy định của pháp luật.
 
@@ -1273,9 +1235,7 @@ _11/VBHN-VPQH · Chương VIII_
 
 “Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2006.
 
-Điều 3 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.”
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+Điều 3. Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.”
 
 2. Không kiểm tra sau thông quan đối với hàng hóa đã thông quan trước ngày Luật này có hiệu lực.
 

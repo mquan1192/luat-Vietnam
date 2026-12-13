@@ -36,35 +36,70 @@ fetched_at: 2026-12-13T06:07:15.408984517+00:00
   - Điều 1
   - Điều 2. Đối tượng hưởng chế độ ưu đãi quy định tại Pháp lệnh này bao gồm:
   - Điều 3
+  - Điều 4
   - Điều 5
   - Điều 6
+  - Điều 7
   - Điều 8. Nghiêm cấm các hành vi sau đây:
 - **Chương II. ĐIỀU KIỆN, TIÊU CHUẨN VÀ CÁC CHẾ ĐỘ ƯU ĐÃI**
 - **Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TRƯỚC NGÀY 01 THÁNG 01 NĂM 1945**
+  - Điều 9
 - **Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945 ĐẾN TRƯỚC TỔNG KHỞI NGHĨA 19 THÁNG TÁM NĂM 1945**
+  - Điều 10
 - **Mục 3. LIỆT SĨ**
   - Điều 11
   - Điều 12
   - Điều 13
   - Điều 14
 - **Mục 4. BÀ MẸ VIỆT NAM ANH HÙNG**
+  - Điều 15
 - **Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN, ANH HÙNG LAO ĐỘNG TRONG THỜI KỲ KHÁNG CHIẾN11**
   - Điều 16
+  - Điều 17. Các chế độ ưu đãi đối với Anh hùng Lực lượng vũ trang nhân dân, Anh hùng
+  - Điều 18
 - **Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH NHƯ THƯƠNG BINH**
+  - Điều 19
+  - Điều 20
+  - Điều 21
+  - Điều 22
 - **Mục 7. BỆNH BINH**
+  - Điều 23
+  - Điều 24
+  - Điều 25
 - **Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM CHẤT ĐỘC HÓA HỌC**
+  - Điều 26
+  - Điều 27
 - **Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC HOẠT ĐỘNG KHÁNG CHIẾN BỊ ĐỊCH BẮT TÙ, ĐÀY**
+  - Điều 28
+  - Điều 29
 - **Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC, BẢO VỆ TỔ QUỐC VÀ LÀM NGHĨA VỤ QUỐC TẾ**
+  - Điều 30. Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc và làm nghĩa vụ quốc tế được hưởng các chế độ ưu đãi quy định tại Điều 31 của Pháp lệnh này là người tham gia kháng chiến được Nhà nước tặng Huân chương kháng chiến,
+  - Điều 31
 - **Mục 11. NGƯỜI CÓ CÔNG GIÚP ĐỠ CÁCH MẠNG**
+  - Điều 32
+  - Điều 33
 - **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG**
+  - Điều 34
+  - Điều 35
+  - Điều 36
+  - Điều 37
+  - Điều 38
+  - Điều 39
+  - Điều 40
+  - Điều 41
 - **Chương IV. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM**
+  - Điều 42
+  - Điều 43
+  - Điều 44
+  - Điều 45
 - **Chương V. ĐIỀU KHOẢN THI HÀNH28**
+  - Điều 46. Pháp lệnh này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2005.
+  - Điều 47
+  - Điều 48
 
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 15.09.2015 09:46:05 +07:00 CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 QUỐC HỘI VĂN PHÒNG QUỐC HỘI
 
@@ -94,7 +129,7 @@ Pháp lệnh này sửa đổi, bổ sung một số điều của Pháp lệnh 
 
 Căn cứ Nghị quyết số 07/2011/QH13 ngày 06 tháng 8 năm 2011 của Quốc hội khóa XIII về Chương trình xây dựng luật, pháp lệnh năm 2012 và điều chỉnh chương trình xây dựng luật, pháp lệnh năm 2011;
 
-Ủy ban thường vụ Quốc hội ban hành Pháp lệnh Sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng số 26/2005/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng số 35/2007/PL-UBTVQH11.” CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+Ủy ban thường vụ Quốc hội ban hành Pháp lệnh Sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng số 26/2005/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng số 35/2007/PL-UBTVQH11.”
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -146,9 +181,11 @@ _01/VBHN-VPQH · Chương I_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 4
 
-Điều 43. Người có công với cách mạng và thân nhân được Nhà nước, xã hội quan tâm chăm sóc, giúp đỡ và tùy từng đối tượng được hưởng các chế độ ưu đãi sau đây:
+_01/VBHN-VPQH · Chương I_
+
+Người có công với cách mạng và thân nhân được Nhà nước, xã hội quan tâm chăm sóc, giúp đỡ và tùy từng đối tượng được hưởng các chế độ ưu đãi sau đây:
 
 1. Trợ cấp hàng tháng, phụ cấp hàng tháng, trợ cấp một lần;
 
@@ -182,9 +219,11 @@ _01/VBHN-VPQH · Chương I_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 7
 
-Điều 74. Chế độ ưu đãi đối với người có công với cách mạng và thân nhân được thực hiện theo nguyên tắc sau đây:
+_01/VBHN-VPQH · Chương I_
+
+Chế độ ưu đãi đối với người có công với cách mạng và thân nhân được thực hiện theo nguyên tắc sau đây:
 
 1. Người có công với cách mạng thuộc hai đối tượng quy định tại khoản 1
 
@@ -214,13 +253,13 @@ _01/VBHN-VPQH · Chương I_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 ### Chương II. ĐIỀU KIỆN, TIÊU CHUẨN VÀ CÁC CHẾ ĐỘ ƯU ĐÃI
 
 #### Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TRƯỚC NGÀY 01 THÁNG 01 NĂM 1945
 
-Điều 95.
+##### Điều 9
+
+_01/VBHN-VPQH · Chương II > Mục 1_
 
 1. Người hoạt động cách mạng trước ngày 01 tháng 01 năm 1945 là người được cơ quan, tổ chức có thẩm quyền công nhận đã tham gia tổ chức cách mạng trước ngày 01 tháng 01 năm 1945.
 
@@ -244,7 +283,7 @@ c) Cha đẻ, mẹ đẻ; vợ hoặc chồng; con dưới 18 tuổi hoặc từ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Trường hợp cha đẻ, mẹ đẻ, vợ hoặc chồng sống cô đơn không nơi nương tựa, con mồ côi cả cha mẹ dưới 18 tuổi hoặc từ đủ 18 tuổi trở lên nếu còn tiếp tục đi học hoặc bị khuyết tật nặng, khuyết tật đặc biệt nặng được hưởng thêm trợ cấp tiền tuất nuôi dưỡng hàng tháng;
+Trường hợp cha đẻ, mẹ đẻ, vợ hoặc chồng sống cô đơn không nơi nương tựa, con mồ côi cả cha mẹ dưới 18 tuổi hoặc từ đủ 18 tuổi trở lên nếu còn tiếp tục đi học hoặc bị khuyết tật nặng, khuyết tật đặc biệt nặng được hưởng thêm trợ cấp tiền tuất nuôi dưỡng hàng tháng;
 
 d) Cha đẻ, mẹ đẻ; vợ hoặc chồng; con từ đủ 6 tuổi đến dưới 18 tuổi hoặc từ đủ 18 tuổi trở lên nếu còn tiếp tục đi học hoặc bị khuyết tật nặng, khuyết tật đặc biệt nặng được Nhà nước mua bảo hiểm y tế.
 
@@ -254,7 +293,9 @@ d) Cha đẻ, mẹ đẻ; vợ hoặc chồng; con từ đủ 6 tuổi đến d�
 
 #### Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945 ĐẾN TRƯỚC TỔNG KHỞI NGHĨA 19 THÁNG TÁM NĂM 1945
 
-Điều 106.
+##### Điều 10
+
+_01/VBHN-VPQH · Chương II > Mục 2_
 
 1. Người hoạt động cách mạng từ ngày 01 tháng 01 năm 1945 đến ngày khởi nghĩa tháng Tám năm 1945 là người được cơ quan, tổ chức có thẩm quyền công nhận đứng đầu một tổ chức quần chúng cách mạng cấp xã hoặc thoát ly hoạt động cách mạng kể từ ngày 01 tháng 01 năm 1945 đến ngày khởi nghĩa tháng
 
@@ -271,8 +312,6 @@ c) Cấp tiền mua báo Nhân dân; được tạo điều kiện tham gia sinh
 d) Hỗ trợ cải thiện nhà ở căn cứ vào công lao và hoàn cảnh của từng người, khả năng của Nhà nước và địa phương.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 3. Các chế độ ưu đãi khi người hoạt động cách mạng từ ngày 01 tháng 01 năm 1945 đến ngày khởi nghĩa tháng Tám năm 1945 chết bao gồm:
 
@@ -302,7 +341,7 @@ _01/VBHN-VPQH · Chương II > Mục 3_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 được Nhà nước truy tặng Bằng "Tổ quốc ghi công" thuộc một trong các trường hợp sau đây:
+được Nhà nước truy tặng Bằng "Tổ quốc ghi công" thuộc một trong các trường hợp sau đây:
 
 a) Chiến đấu hoặc trực tiếp phục vụ chiến đấu;
 
@@ -336,7 +375,7 @@ _01/VBHN-VPQH · Chương II > Mục 3_
 
 2.8 Chính phủ quy định việc thông tin, tìm kiếm, quy tập, xác định danh tính, quản lý, chăm sóc, giữ gìn, thăm viếng và di chuyển phần mộ liệt sĩ; xây dựng, Khoản này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 quản lý nghĩa trang, đài tưởng niệm, đền thờ, bia ghi tên liệt sĩ; thông báo cho Ủy ban nhân dân và gia đình liệt sĩ biết về phần mộ liệt sĩ.
+quản lý nghĩa trang, đài tưởng niệm, đền thờ, bia ghi tên liệt sĩ; thông báo cho Ủy ban nhân dân và gia đình liệt sĩ biết về phần mộ liệt sĩ.
 
 ##### Điều 13
 
@@ -374,8 +413,6 @@ d) Liệt sĩ không còn thân nhân thuộc diện hưởng trợ cấp tiền
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 đ) Thân nhân liệt sĩ được Nhà nước mua bảo hiểm y tế; được ưu tiên giao hoặc thuê đất, mặt nước, mặt nước biển, vay vốn ưu đãi để sản xuất, miễn hoặc giảm thuế theo quy định của pháp luật; được hỗ trợ về nhà ở quy định tại khoản 4 Điều 4 của Pháp lệnh này;
 
 e) Cha đẻ, mẹ đẻ; người có công nuôi dưỡng khi liệt sĩ còn nhỏ; vợ hoặc chồng; con liệt sĩ bị khuyết tật nặng, khuyết tật đặc biệt nặng được điều dưỡng phục hồi sức khỏe hai năm một lần.
@@ -388,7 +425,9 @@ h) Con liệt sĩ được hưởng chế độ ưu tiên, hỗ trợ quy địn
 
 #### Mục 4. BÀ MẸ VIỆT NAM ANH HÙNG
 
-Điều 1510.
+##### Điều 15
+
+_01/VBHN-VPQH · Chương II > Mục 4_
 
 1. Các chế độ ưu đãi đối với Bà mẹ Việt Nam anh hùng bao gồm:
 
@@ -406,8 +445,6 @@ d) Điều dưỡng phục hồi sức khỏe hàng năm;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 #### Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN, ANH HÙNG LAO ĐỘNG TRONG THỜI KỲ KHÁNG CHIẾN11
 
 ##### Điều 16
@@ -420,9 +457,9 @@ Anh hùng Lực lượng vũ trang nhân dân, Anh hùng Lao động trong thờ
 
 2. Người được Nhà nước tuyên dương Anh hùng Lao động trong thời kỳ kháng chiến13 vì có thành tích đặc biệt xuất sắc trong lao động, sản xuất phục vụ kháng chiến.
 
-Điều 1714.
+##### Điều 17. Các chế độ ưu đãi đối với Anh hùng Lực lượng vũ trang nhân dân, Anh hùng
 
-Các chế độ ưu đãi đối với Anh hùng Lực lượng vũ trang nhân dân, Anh hùng
+_01/VBHN-VPQH · Chương II > Mục 5_
 
 Lao động trong thời kỳ kháng chiến bao gồm:
 
@@ -442,9 +479,9 @@ Cụm từ “Anh hùng Lao động” được thay thế bởi cụm từ “A
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 18
 
-Điều 1815.
+_01/VBHN-VPQH · Chương II > Mục 5_
 
 1. Anh hùng Lực lượng vũ trang nhân dân, Anh hùng Lao động trong thời kỳ kháng chiến chết trước ngày 01 tháng 01 năm 1995 thì thân nhân được hưởng trợ cấp một lần.
 
@@ -454,7 +491,9 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 #### Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH NHƯ THƯƠNG BINH
 
-Điều 1916.
+##### Điều 19
+
+_01/VBHN-VPQH · Chương II > Mục 6_
 
 1. Thương binh là quân nhân, công an nhân dân bị thương làm suy giảm khả năng lao động từ 21% trở lên, được cơ quan, đơn vị có thẩm quyền cấp “Giấy chứng nhận thương binh” và “Huy hiệu thương binh” thuộc một trong các trường hợp sau đây:
 
@@ -472,8 +511,6 @@ d) Đấu tranh chống tội phạm;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 e) Làm nhiệm vụ quốc phòng, an ninh ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn;
 
 g) Khi đang trực tiếp làm nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ do cơ quan có thẩm quyền giao;
@@ -488,7 +525,9 @@ h) Trực tiếp làm nhiệm vụ huấn luyện chiến đấu hoặc diễn t
 
 5. Thương binh có vết thương đặc biệt tái phát được khám và giám định lại tỷ lệ suy giảm khả năng lao động theo quy định của Chính phủ.
 
-Điều 2017.
+##### Điều 20
+
+_01/VBHN-VPQH · Chương II > Mục 6_
 
 Các chế độ ưu đãi đối với thương binh bao gồm:
 
@@ -504,9 +543,9 @@ Các chế độ ưu đãi đối với thương binh bao gồm:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 21
 
-Điều 2118.
+_01/VBHN-VPQH · Chương II > Mục 6_
 
 1. Thương binh suy giảm khả năng lao động từ 81% trở lên sống ở gia đình được trợ cấp người phục vụ.
 
@@ -526,17 +565,19 @@ b) Cha đẻ, mẹ đẻ; vợ hoặc chồng từ đủ 60 tuổi trở lên đ
 
 Điều 4 của Pháp lệnh này.
 
-Điều 22.
+##### Điều 22
+
+_01/VBHN-VPQH · Chương II > Mục 6_
 
 Cơ sở sản xuất, kinh doanh dành riêng cho thương binh, bệnh binh được Nhà nước hỗ trợ cơ sở vật chất ban đầu, bao gồm nhà xưởng, trường, lớp, trang bị, thiết bị, được miễn hoặc giảm thuế, vay vốn ưu đãi theo quy định của pháp luật.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 #### Mục 7. BỆNH BINH
 
-Điều 2319.
+##### Điều 23
+
+_01/VBHN-VPQH · Chương II > Mục 7_
 
 1. Bệnh binh là quân nhân, công an nhân dân mắc bệnh làm suy giảm khả năng lao động từ 61% trở lên khi xuất ngũ về gia đình được cơ quan, đơn vị có thẩm quyền cấp "Giấy chứng nhận bệnh binh" thuộc một trong các trường hợp sau đây:
 
@@ -558,7 +599,9 @@ g) Khi đang làm nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ do c
 
 3. Bệnh binh là quân nhân, công an nhân dân mắc bệnh khi thực hiện nhiệm vụ thuộc một trong các trường hợp quy định tại các điểm a, b và đ khoản 1 Điều này đã xuất ngũ về gia đình, nay bị rối loạn tâm thần có liên quan đến bệnh cũ làm suy giảm khả năng lao động từ 61% trở lên.
 
-Điều 2420.
+##### Điều 24
+
+_01/VBHN-VPQH · Chương II > Mục 7_
 
 Các chế độ ưu đãi đối với bệnh binh bao gồm:
 
@@ -568,15 +611,15 @@ Các chế độ ưu đãi đối với bệnh binh bao gồm:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 2. Bảo hiểm y tế; cấp phương tiện trợ giúp, dụng cụ chỉnh hình căn cứ vào tình trạng bệnh tật của từng người và khả năng của Nhà nước;
 
 3. Điều dưỡng phục hồi sức khỏe hai năm một lần; trường hợp bệnh binh suy giảm khả năng lao động từ 81% trở lên được điều dưỡng phục hồi sức khỏe hàng năm;
 
 4. Ưu tiên giao hoặc thuê đất, mặt nước, mặt nước biển, vay vốn ưu đãi để sản xuất, miễn hoặc giảm thuế theo quy định của pháp luật; được hỗ trợ về nhà ở quy định tại khoản 4 Điều 4 của Pháp lệnh này.
 
-Điều 2521.
+##### Điều 25
+
+_01/VBHN-VPQH · Chương II > Mục 7_
 
 1. Bệnh binh suy giảm khả năng lao động từ 81% trở lên sống ở gia đình được trợ cấp người phục vụ.
 
@@ -598,11 +641,11 @@ b) Cha đẻ, mẹ đẻ; vợ hoặc chồng từ đủ 60 tuổi trở lên đ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 #### Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM CHẤT ĐỘC HÓA HỌC
 
-Điều 2622.
+##### Điều 26
+
+_01/VBHN-VPQH · Chương II > Mục 8_
 
 1. Người hoạt động kháng chiến bị nhiễm chất độc hóa học là người được cơ quan có thẩm quyền công nhận đã tham gia công tác, chiến đấu, phục vụ chiến đấu từ tháng 8 năm 1961 đến ngày 30 tháng 4 năm 1975 tại các vùng mà quân đội Mỹ sử dụng chất độc hóa học và do nhiễm chất độc hóa học dẫn đến một trong các trường hợp sau đây:
 
@@ -626,8 +669,6 @@ b) Điều dưỡng phục hồi sức khỏe hai năm một lần; trường h�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 c) Người suy giảm khả năng lao động từ 81% trở lên được hưởng phụ cấp hàng tháng, nếu sống ở gia đình được trợ cấp người phục vụ.
 
 Người phục vụ người hoạt động kháng chiến bị nhiễm chất độc hóa học quy định tại điểm này được Nhà nước mua bảo hiểm y tế;
@@ -646,15 +687,15 @@ b) Bệnh binh thuộc trường hợp quy định tại điểm b hoặc điể
 
 c) Bệnh binh mắc thêm bệnh quy định tại điểm a khoản 1 Điều này do nhiễm chất độc hóa học và thuộc trường hợp quy định tại điểm b hoặc điểm c khoản 1 Điều này được chọn hưởng chế độ trợ cấp hàng tháng theo quy định tại điểm a hoặc điểm b khoản này.
 
-Điều 2723.
+##### Điều 27
+
+_01/VBHN-VPQH · Chương II > Mục 8_
 
 1. Các chế độ ưu đãi đối với thân nhân của người hoạt động kháng chiến bị nhiễm chất độc hóa học bao gồm:
 
 a) Con đẻ bị dị dạng, dị tật do hậu quả của chất độc hóa học không tự lực được trong sinh hoạt hoặc suy giảm khả năng tự lực trong sinh hoạt được hưởng trợ cấp hàng tháng; được Nhà nước mua bảo hiểm y tế, cấp phương tiện trợ giúp, dụng cụ chỉnh hình cần thiết căn cứ vào tình trạng dị dạng, dị tật;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 b) Cha đẻ, mẹ đẻ; vợ hoặc chồng; con từ đủ 6 tuổi đến dưới 18 tuổi hoặc từ đủ 18 tuổi trở lên nếu còn tiếp tục đi học hoặc bị khuyết tật nặng, khuyết tật đặc biệt nặng của người hoạt động kháng chiến bị nhiễm chất độc hóa học suy giảm khả năng lao động từ 61% trở lên được Nhà nước mua bảo hiểm y tế;
 
@@ -664,11 +705,15 @@ c) Con được hưởng chế độ ưu tiên, hỗ trợ quy định tại kho
 
 #### Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC HOẠT ĐỘNG KHÁNG CHIẾN BỊ ĐỊCH BẮT TÙ, ĐÀY
 
-Điều 28.
+##### Điều 28
+
+_01/VBHN-VPQH · Chương II > Mục 9_
 
 Người hoạt động cách mạng hoặc hoạt động kháng chiến bị địch bắt tù, đày là người được cơ quan, tổ chức, đơn vị có thẩm quyền công nhận trong thời gian bị tù, đày không khai báo có hại cho cách mạng, cho kháng chiến, không làm tay sai cho địch.
 
-Điều 2924.
+##### Điều 29
+
+_01/VBHN-VPQH · Chương II > Mục 9_
 
 1. Các chế độ ưu đãi đối với người hoạt động cách mạng hoặc hoạt động kháng chiến bị địch bắt tù, đày bao gồm:
 
@@ -684,17 +729,17 @@ c) Bảo hiểm y tế; điều dưỡng phục hồi sức khỏe hai năm mộ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 #### Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC, BẢO VỆ TỔ QUỐC VÀ LÀM NGHĨA VỤ QUỐC TẾ
 
-Điều 30.
+##### Điều 30. Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc và làm nghĩa vụ quốc tế được hưởng các chế độ ưu đãi quy định tại Điều 31 của Pháp lệnh này là người tham gia kháng chiến được Nhà nước tặng Huân chương kháng chiến,
 
-Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc và làm nghĩa vụ quốc tế được hưởng các chế độ ưu đãi quy định tại Điều 31 của Pháp lệnh này là người tham gia kháng chiến được Nhà nước tặng Huân chương kháng chiến,
+_01/VBHN-VPQH · Chương II > Mục 10_
 
 Huy chương kháng chiến.
 
-Điều 31.
+##### Điều 31
+
+_01/VBHN-VPQH · Chương II > Mục 10_
 
 Các chế độ ưu đãi đối với người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc và làm nghĩa vụ quốc tế bao gồm:
 
@@ -706,7 +751,9 @@ Các chế độ ưu đãi đối với người hoạt động kháng chiến g
 
 #### Mục 11. NGƯỜI CÓ CÔNG GIÚP ĐỠ CÁCH MẠNG
 
-Điều 32.
+##### Điều 32
+
+_01/VBHN-VPQH · Chương II > Mục 11_
 
 Người có công giúp đỡ cách mạng là người đã có thành tích giúp đỡ cách mạng trong lúc khó khăn, nguy hiểm, bao gồm:
 
@@ -718,11 +765,11 @@ Người có công giúp đỡ cách mạng là người đã có thành tích g
 
 4. Người trong gia đình được tặng Huân chương kháng chiến hoặc Huy chương kháng chiến.
 
-Điều 33.
+##### Điều 33
+
+_01/VBHN-VPQH · Chương II > Mục 11_
 
 1. Người có công giúp đỡ cách mạng được tặng Kỷ niệm chương "Tổ quốc ghi công" hoặc Bằng "Có công với nước" và người có công giúp đỡ cách mạng trong gia đình được tặng Kỷ niệm chương "Tổ quốc ghi công" hoặc Bằng "Có công với nước" được hưởng trợ cấp hàng tháng và các chế độ ưu đãi khác như đối với thân nhân liệt sĩ quy định tại Pháp lệnh này.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 2. Người có công giúp đỡ cách mạng được tặng Huân chương kháng chiến và người có công giúp đỡ cách mạng trong gia đình được tặng Huân chương kháng chiến được hưởng trợ cấp hàng tháng; Nhà nước mua bảo hiểm y tế; khi chết thì người tổ chức mai táng được hưởng một khoản trợ cấp và mai táng phí.
 
@@ -736,7 +783,9 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 ### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG
 
-Điều 34.
+##### Điều 34
+
+_01/VBHN-VPQH · Chương III_
 
 1. Chính phủ thống nhất quản lý nhà nước về ưu đãi người có công với cách mạng.
 
@@ -751,8 +800,6 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 Bộ Lao động - Thương binh và Xã hội trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm sau đây:
 
 Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực từ ngày 01 tháng 9 năm 2012.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 1. Xây dựng và trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy phạm pháp luật về người có công với cách mạng;
 
@@ -774,33 +821,43 @@ quy định về công tác quản lý các công trình ghi công liệt sĩ;
 
 9. Thực hiện công tác thống kê về người có công với cách mạng.
 
-Điều 3526.
+##### Điều 35
+
+_01/VBHN-VPQH · Chương III_
 
 1. Bộ Quốc phòng chỉ đạo công tác xác minh, cung cấp thông tin, tổ chức tìm kiếm, quy tập hài cốt liệt sĩ trong và ngoài nước; ban hành theo thẩm quyền và tổ chức thực hiện chính sách, chế độ của Pháp lệnh này.
 
 2. Bộ Công an ban hành theo thẩm quyền và tổ chức thực hiện chính sách, chế độ ưu đãi người có công với cách mạng do Bộ Công an trực tiếp quản lý theo quy định của Pháp lệnh này.
 
-Điều 36.
+##### Điều 36
+
+_01/VBHN-VPQH · Chương III_
 
 Bộ Tài chính bảo đảm ngân sách, hướng dẫn, kiểm tra việc sử dụng ngân sách thực hiện chế độ ưu đãi người có công với cách mạng; hướng dẫn, chỉ đạo, tổ chức thực hiện việc miễn, giảm thuế đối với người có công với cách mạng và hỗ trợ cơ sở vật chất, nguồn vốn cho các cơ sở sản xuất, kinh doanh, trường, lớp dạy nghề cho thương binh, bệnh binh.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 37
 
-Điều 37.
+_01/VBHN-VPQH · Chương III_
 
 Bộ Xây dựng hướng dẫn thực hiện chế độ ưu đãi về hỗ trợ cải thiện nhà ở đối với người có công với cách mạng theo quy định của Pháp lệnh này phù hợp với khả năng của Nhà nước và địa phương.
 
-Điều 38.
+##### Điều 38
+
+_01/VBHN-VPQH · Chương III_
 
 Bộ Tài nguyên và Môi trường hướng dẫn thực hiện chế độ ưu đãi đối với người sử dụng đất là người có công với cách mạng; đất dành riêng cho các công trình ghi công liệt sĩ, các cơ sở sản xuất, kinh doanh của thương binh, bệnh binh, cơ sở nuôi dưỡng, điều dưỡng, chỉnh hình, phục hồi chức năng cho thương binh, bệnh binh và những người có công với cách mạng khác.
 
-Điều 39.
+##### Điều 39
+
+_01/VBHN-VPQH · Chương III_
 
 Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn thực hiện chế độ ưu tiên, ưu đãi trong sản xuất, kinh doanh nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp bằng các hình thức ưu tiên giúp đỡ về giống, vật nuôi, cây trồng, thủy lợi phí, chế biến nông sản, lâm sản, áp dụng khoa học - công nghệ trong sản xuất; ưu đãi trong khuyến nông, khuyến lâm, khuyến ngư, khuyến diêm và phát triển ngành nghề ở nông thôn đối với người có công với cách mạng.
 
-Điều 4027.
+##### Điều 40
+
+_01/VBHN-VPQH · Chương III_
 
 Bộ Y tế có trách nhiệm sau đây:
 
@@ -808,23 +865,27 @@ Bộ Y tế có trách nhiệm sau đây:
 
 2. Tổ chức khám, giám định đối với thương binh, bệnh binh, người hoạt động kháng chiến bị nhiễm chất độc hóa học và con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học bị dị dạng, dị tật.
 
-Điều 41.
+##### Điều 41
+
+_01/VBHN-VPQH · Chương III_
 
 Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội hướng dẫn thực hiện chế độ ưu tiên, ưu đãi đối với người có công với cách mạng và con của họ theo học tại các cơ sở giáo dục và đào tạo, cơ sở dạy nghề thuộc hệ thống giáo dục quốc dân.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Pháp lệnh số 04/2012/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng, có hiệu lực kể từ ngày 01 tháng 9 năm 2012.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 ### Chương IV. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM
 
-Điều 42.
+##### Điều 42
+
+_01/VBHN-VPQH · Chương IV_
 
 1. Tổ chức, cá nhân có quyền khiếu nại; cá nhân có quyền tố cáo hành vi vi phạm quy định của Pháp lệnh này theo quy định của pháp luật.
 
 2. Cơ quan, tổ chức, cá nhân có thẩm quyền có trách nhiệm giải quyết khiếu nại, tố cáo và xử lý vi phạm chính sách, chế độ ưu đãi người có công với cách mạng theo quy định của pháp luật.
 
-Điều 43.
+##### Điều 43
+
+_01/VBHN-VPQH · Chương IV_
 
 1. Người giả mạo giấy tờ để được hưởng chế độ ưu đãi người có công với cách mạng thì bị đình chỉ hưởng chế độ ưu đãi và phải hoàn trả số tiền đã nhận; tùy theo tính chất, mức độ vi phạm mà bị xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự.
 
@@ -836,11 +897,11 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 5. Người lợi dụng chính sách ưu đãi người có công với cách mạng để vi phạm pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự.
 
-Điều 44.
+##### Điều 44
+
+_01/VBHN-VPQH · Chương IV_
 
 1. Người có công với cách mạng đang hưởng chế độ ưu đãi mà phạm tội không thuộc các tội xâm phạm an ninh quốc gia, bị phạt tù có thời hạn nhưng không được hưởng án treo thì trong thời gian chấp hành hình phạt tù bị tạm đình chỉ hưởng chế độ ưu đãi.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 2. Người có công với cách mạng đang hưởng chế độ ưu đãi mà phạm tội xâm phạm an ninh quốc gia hoặc phạm tội khác bị phạt tù chung thân thì vĩnh viễn bị đình chỉ hưởng chế độ ưu đãi, kể từ ngày bản án có hiệu lực pháp luật.
 
@@ -848,7 +909,11 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 4. Người có công với cách mạng đang hưởng chế độ ưu đãi mà mất tích thì bị tạm đình chỉ hưởng chế độ ưu đãi.
 
-Điều 45. Việc quyết định đình chỉ, tạm đình chỉ hưởng chế độ ưu đãi, quyết định hoàn trả số tiền đã nhận quy định tại Điều 43 và Điều 44 của Pháp lệnh này được thực hiện theo quy định của Chính phủ.
+##### Điều 45
+
+_01/VBHN-VPQH · Chương IV_
+
+Việc quyết định đình chỉ, tạm đình chỉ hưởng chế độ ưu đãi, quyết định hoàn trả số tiền đã nhận quy định tại Điều 43 và Điều 44 của Pháp lệnh này được thực hiện theo quy định của Chính phủ.
 
 ### Chương V. ĐIỀU KHOẢN THI HÀNH28
 
@@ -874,17 +939,21 @@ Người đang hưởng trợ cấp hàng tháng theo mức suy giảm khả nă
 
 Trường hợp người đã được chuyển sang hưởng trợ cấp của người suy giảm khả năng lao động từ 41% đến 60% mà có yêu cầu thì có thể được giám định lại và được hưởng trợ cấp tương ứng với mức độ suy giảm khả năng lao động theo kết quả giám định;
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 46. Pháp lệnh này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2005.
 
-Điều 46. Pháp lệnh này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2005.
+_01/VBHN-VPQH · Chương V_
 
 Pháp lệnh này thay thế Pháp lệnh Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng ngày 29 tháng 8 năm 1994; Pháp lệnh Sửa đổi Điều 21 của Pháp lệnh Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng ngày 14 tháng 2 năm 2000; Pháp lệnh Sửa đổi Điều 22 và Điều 23 của Pháp lệnh Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng ngày 04 tháng 10 năm 2002.
 
-Điều 47.
+##### Điều 47
+
+_01/VBHN-VPQH · Chương V_
 
 Chế độ ưu đãi theo quy định của Pháp lệnh này được áp dụng đối với người có công với cách mạng đang hưởng chế độ trước ngày Pháp lệnh này có hiệu lực và những người được tiếp tục xem xét công nhận sau ngày Pháp lệnh có hiệu lực.
 
-Điều 48.
+##### Điều 48
+
+_01/VBHN-VPQH · Chương V_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 

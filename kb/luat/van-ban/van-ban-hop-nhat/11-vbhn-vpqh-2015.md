@@ -113,8 +113,6 @@ fetched_at: 2026-12-13T06:05:09.493541567+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.02.2016 09:29:40 +07:00 CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -153,7 +151,7 @@ Luật phí và lệ phí số 97/2015/QH13 có căn cứ ban hành như sau:
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật phí và lệ phí.” CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
+Quốc hội ban hành Luật phí và lệ phí.”
 
 2. Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Luật này thì áp dụng quy định của điều ước quốc tế đó.
 
@@ -187,8 +185,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 9. Kiểm toán báo cáo tài chính là việc kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam kiểm tra, đưa ra ý kiến về tính trung thực và hợp lý trên các khía cạnh trọng yếu của báo cáo tài chính của đơn vị được kiểm toán theo quy định của chuẩn mực kiểm toán.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 10. Kiểm toán tuân thủ là việc kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam kiểm tra, đưa ra ý kiến về việc tuân thủ pháp luật, quy chế, quy định mà đơn vị được kiểm toán phải thực hiện.
 
 11. Kiểm toán hoạt động là việc kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam kiểm tra, đưa ra ý kiến về tính kinh tế, hiệu lực và hiệu quả hoạt động của một bộ phận hoặc toàn bộ đơn vị được kiểm toán.
@@ -214,8 +210,6 @@ _11/VBHN-VPQH · Chương I_
 _11/VBHN-VPQH · Chương I_
 
 1. Báo cáo kiểm toán về báo cáo tài chính đánh giá tính trung thực và hợp lý của báo cáo tài chính, phù hợp với chuẩn mực kế toán, chế độ kế toán do cơ quan, tổ chức có thẩm quyền ban hành.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 2. Báo cáo kiểm toán tuân thủ đánh giá việc tuân thủ pháp luật, quy chế, quy định trong quản lý, sử dụng tiền, tài sản và các nguồn lực khác của đơn vị được kiểm toán.
 
@@ -250,8 +244,6 @@ _11/VBHN-VPQH · Chương I_
 2. Hợp đồng kiểm toán báo cáo tài chính hàng năm của doanh nghiệp, tổ chức bắt buộc phải kiểm toán báo cáo tài chính phải được giao kết chậm nhất là ba mươi ngày trước ngày kết thúc kỳ kế toán năm.
 
 3. Doanh nghiệp, tổ chức bắt buộc phải kiểm toán khi nộp báo cáo tài chính cho cơ quan nhà nước có thẩm quyền và khi công khai báo cáo tài chính phải có báo cáo kiểm toán đính kèm; trường hợp cơ quan nhà nước khi nhận báo cáo tài chính của doanh nghiệp, tổ chức bắt buộc phải kiểm toán mà không có báo cáo kiểm toán đính kèm thì có trách nhiệm thông báo với cơ quan nhà nước có thẩm quyền để xử lý theo quy định của pháp luật.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 ##### Điều 10. Khuyến khích kiểm toán
 
@@ -297,8 +289,6 @@ m) Hợp tác quốc tế về kiểm toán độc lập.
 
 3. Bộ, cơ quan ngang bộ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Tài chính thực hiện quản lý nhà nước về hoạt động kiểm toán độc lập.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 4. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm quản lý nhà nước về hoạt động kiểm toán độc lập tại địa phương.
 
 ##### Điều 12. Tổ chức nghề nghiệp về kiểm toán
@@ -335,8 +325,6 @@ i) Thông đồng, móc nối với đơn vị được kiểm toán để làm 
 
 k) Giả mạo, khai man hồ sơ kiểm toán;
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 l) Thuê, mượn chứng chỉ kiểm toán viên và Giấy chứng nhận đăng ký hành nghề kiểm toán để thực hiện hoạt động nghề nghiệp;
 
 m) Cung cấp dịch vụ kiểm toán khi không đủ điều kiện theo quy định của Luật này;
@@ -371,7 +359,7 @@ g) Đe dọa, trả thù, ép buộc thành viên tham gia cuộc kiểm toán n
 
 h) Hành vi khác theo quy định của pháp luật.
 
-4. Nghiêm cấm tổ chức, cá nhân can thiệp trái pháp luật và cản trở hoạt động nghề nghiệp của kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam; lợi dụng chức vụ, quyền hạn vi CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016 phạm quy định về cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán, Giấy chứng nhận đăng ký hành nghề kiểm toán, kiểm tra, kiểm soát chất lượng dịch vụ kiểm toán, xử lý kỷ luật và xử lý vi phạm hành chính trong hoạt động kiểm toán độc lập.
+4. Nghiêm cấm tổ chức, cá nhân can thiệp trái pháp luật và cản trở hoạt động nghề nghiệp của kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam; lợi dụng chức vụ, quyền hạn vi phạm quy định về cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán, Giấy chứng nhận đăng ký hành nghề kiểm toán, kiểm tra, kiểm soát chất lượng dịch vụ kiểm toán, xử lý kỷ luật và xử lý vi phạm hành chính trong hoạt động kiểm toán độc lập.
 
 ### Chương II. KIỂM TOÁN VIÊN VÀ KIỂM TOÁN VIÊN HÀNH NGHỀ
 
@@ -410,8 +398,6 @@ c) Tham gia đầy đủ chương trình cập nhật kiến thức.
 4. Giấy chứng nhận đăng ký hành nghề kiểm toán chỉ có giá trị khi người được cấp có hợp đồng lao động làm toàn bộ thời gian cho một doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam.
 
 Khoản này được bãi bỏ theo quy định tại điểm đ khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 ##### Điều 16. Những người không được đăng ký hành nghề kiểm toán
 
@@ -455,8 +441,6 @@ Khi hành nghề tại doanh nghiệp kiểm toán, chi nhánh doanh nghiệp ki
 
 2. Không can thiệp vào hoạt động của khách hàng, đơn vị được kiểm toán trong quá trình thực hiện kiểm toán;
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 3. Từ chối thực hiện kiểm toán cho khách hàng, đơn vị được kiểm toán nếu xét thấy không bảo đảm tính độc lập, không đủ năng lực chuyên môn, không đủ điều kiện theo quy định của pháp luật;
 
 4. Từ chối thực hiện kiểm toán trong trường hợp khách hàng, đơn vị được kiểm toán có yêu cầu trái với đạo đức nghề nghiệp, yêu cầu về chuyên môn, nghiệp vụ hoặc trái với quy định của pháp luật;
@@ -492,8 +476,6 @@ Kiểm toán viên hành nghề không được thực hiện kiểm toán trong
 5. Là người đang thực hiện hoặc đã thực hiện trong năm trước liền kề công việc ghi sổ kế toán, lập báo cáo tài chính hoặc thực hiện kiểm toán nội bộ cho đơn vị được kiểm toán;
 
 6. Là người đang thực hiện hoặc đã thực hiện trong năm trước liền kề dịch vụ khác với các dịch vụ quy định tại khoản 5 Điều này có ảnh hưởng đến tính độc lập của kiểm toán viên hành nghề theo quy định của chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán;
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 7. Có bố, mẹ, vợ, chồng, con, anh, chị, em ruột là người có lợi ích tài chính trực tiếp hoặc gián tiếp đáng kể trong đơn vị được kiểm toán theo quy định của chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán hoặc là người giữ chức vụ quản lý, điều hành, thành viên ban kiểm soát, kế toán trưởng của đơn vị được kiểm toán;
 
@@ -533,8 +515,6 @@ c) Người đại diện theo pháp luật, Giám đốc hoặc Tổng Giám đ
 
 d) Bảo đảm vốn pháp định theo quy định của Chính phủ;
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 đ) Phần vốn góp của thành viên là tổ chức không được vượt quá mức do Chính phủ quy định. Người đại diện của thành viên là tổ chức phải là kiểm toán viên hành nghề.
 
 2. Công ty hợp danh khi đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán phải có đủ các điều kiện sau đây:
@@ -566,8 +546,6 @@ d) Doanh nghiệp kiểm toán nước ngoài phải có văn bản gửi Bộ T
 đ) Doanh nghiệp kiểm toán nước ngoài phải bảo đảm duy trì vốn không thấp hơn mức vốn pháp định theo quy định của Chính phủ.
 
 5. Trong thời hạn sáu tháng, kể từ ngày đăng ký kinh doanh dịch vụ kiểm toán mà doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam không được cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán thì phải làm thủ tục xóa ngành nghề kinh doanh dịch vụ kiểm toán.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 ##### Điều 22. Hồ sơ đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán
 
@@ -612,8 +590,6 @@ c) Chia, tách, sáp nhập, hợp nhất, chuyển đổi hình thức sở h�
 2. Hồ sơ đề nghị cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán gồm có:
 
 a) Đơn đề nghị cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán;
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 b) Bản gốc Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán đã được cấp, trừ trường hợp không còn bản gốc;
 
@@ -661,8 +637,6 @@ c) Có sai phạm nghiêm trọng về chuyên môn hoặc vi phạm chuẩn m�
 
 Điều này được bãi bỏ theo quy định tại điểm đ khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam bị thu hồi Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán khi thuộc một trong các trường hợp sau đây:
 
 a) Kê khai không đúng thực tế hoặc gian lận, giả mạo hồ sơ đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán;
@@ -699,7 +673,7 @@ d) Đặt cơ sở kinh doanh dịch vụ kiểm toán ở nước ngoài;
 
 đ) Tham gia tổ chức kiểm toán quốc tế, tổ chức nghề nghiệp về kiểm toán;
 
-e) Yêu cầu đơn vị được kiểm toán cung cấp đầy đủ, kịp thời thông tin, tài liệu cần thiết và giải trình các vấn đề có liên quan đến nội dung kiểm toán; yêu cầu kiểm kê tài sản, đối chiếu công nợ của đơn vị được kiểm toán có liên quan đến nội CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016 dung kiểm toán; kiểm tra toàn bộ hồ sơ, tài liệu có liên quan đến hoạt động kinh tế, tài chính của đơn vị được kiểm toán ở trong và ngoài đơn vị trong quá trình thực hiện kiểm toán;
+e) Yêu cầu đơn vị được kiểm toán cung cấp đầy đủ, kịp thời thông tin, tài liệu cần thiết và giải trình các vấn đề có liên quan đến nội dung kiểm toán; yêu cầu kiểm kê tài sản, đối chiếu công nợ của đơn vị được kiểm toán có liên quan đến nội dung kiểm toán; kiểm tra toàn bộ hồ sơ, tài liệu có liên quan đến hoạt động kinh tế, tài chính của đơn vị được kiểm toán ở trong và ngoài đơn vị trong quá trình thực hiện kiểm toán;
 
 g) Kiểm tra, xác nhận các thông tin kinh tế, tài chính có liên quan đến đơn vị được kiểm toán ở trong và ngoài đơn vị trong quá trình thực hiện kiểm toán;
 
@@ -735,8 +709,6 @@ _11/VBHN-VPQH · Chương III_
 
 11. Chịu trách nhiệm trước pháp luật, trước khách hàng về kết quả kiểm toán theo hợp đồng kiểm toán đã giao kết.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 12. Chịu trách nhiệm với người sử dụng kết quả kiểm toán khi người sử dụng kết quả kiểm toán:
 
 a) Có lợi ích liên quan trực tiếp đến kết quả kiểm toán của đơn vị được kiểm toán tại ngày ký báo cáo kiểm toán;
@@ -766,8 +738,6 @@ b) Đang thực hiện hoặc đã thực hiện trong năm trước liền kề
 c) Thành viên tham gia cuộc kiểm toán, người quản lý, điều hành của doanh nghiệp kiểm toán là thành viên, cổ đông sáng lập hoặc mua cổ phần, góp vốn vào đơn vị được kiểm toán hoặc có quan hệ kinh tế, tài chính khác với đơn vị được kiểm toán theo quy định của chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán;
 
 d) Người có trách nhiệm quản lý, điều hành của doanh nghiệp kiểm toán có bố, mẹ, vợ, chồng, con, anh, chị, em ruột là thành viên, cổ đông sáng lập hoặc mua cổ phần, góp vốn và có ảnh hưởng đáng kể đối với đơn vị được kiểm toán hoặc là người có trách nhiệm quản lý, điều hành, thành viên ban kiểm soát hoặc kế toán trưởng của đơn vị được kiểm toán;
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 đ) Người có trách nhiệm quản lý, điều hành, thành viên ban kiểm soát hoặc kế toán trưởng của đơn vị được kiểm toán đồng thời là người góp vốn và có ảnh hưởng đáng kể đối với doanh nghiệp kiểm toán;
 
@@ -799,8 +769,6 @@ _11/VBHN-VPQH · Chương III_
 
 1. Điều kiện để chi nhánh của doanh nghiệp kiểm toán được kinh doanh dịch vụ kiểm toán:
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 a) Doanh nghiệp kiểm toán có đủ điều kiện kinh doanh dịch vụ kiểm toán theo quy định tại Điều 21 của Luật này;
 
 b) Chi nhánh có ít nhất hai kiểm toán viên hành nghề, trong đó có Giám đốc chi nhánh. Hai kiểm toán viên hành nghề không được đồng thời là kiểm toán viên đăng ký hành nghề tại trụ sở chính hoặc chi nhánh khác của doanh nghiệp kiểm toán.
@@ -830,8 +798,6 @@ _11/VBHN-VPQH · Chương III_
 3. Doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam tạm ngừng kinh doanh dịch vụ kiểm toán mà chưa hoàn thành hợp đồng kiểm toán đã ký với khách hàng thì phải thỏa thuận với khách hàng về việc thực hiện hợp đồng đó.
 
 4. Khi hoạt động trở lại, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam phải bảo đảm điều kiện theo quy định của pháp luật và phải thông báo bằng văn bản cho Bộ Tài chính chậm nhất là mười ngày trước ngày hoạt động trở lại.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 ##### Điều 34. Chấm dứt kinh doanh dịch vụ kiểm toán
 
@@ -885,8 +851,6 @@ Doanh nghiệp kiểm toán nước ngoài thực hiện hoạt động kiểm t
 
 3. Cung cấp dịch vụ kiểm toán qua biên giới theo quy định của Chính phủ.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 ### Chương VI. ĐƠN VỊ ĐƯỢC KIỂM TOÁN
 
 ##### Điều 37. Đơn vị được kiểm toán
@@ -923,8 +887,6 @@ _11/VBHN-VPQH · Chương VI_
 
 1. Lựa chọn doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam và kiểm toán viên hành nghề có đủ điều kiện hành nghề theo quy định của pháp luật để giao kết hợp đồng kiểm toán, trừ trường hợp pháp luật có quy định khác.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Yêu cầu doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam cung cấp thông tin trong hồ sơ đăng ký hành nghề kiểm toán và thông tin về kiểm toán viên hành nghề và doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam thực hiện kiểm toán.
 
 3. Từ chối cung cấp thông tin, tài liệu không liên quan đến nội dung kiểm toán.
@@ -954,8 +916,6 @@ _11/VBHN-VPQH · Chương VI_
 5. Xem xét đề nghị của doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam về tồn tại, sai sót trong báo cáo tài chính và trong việc tuân thủ pháp luật để có biện pháp khắc phục kịp thời.
 
 6. Thông báo kịp thời, đầy đủ các vi phạm pháp luật và vi phạm hợp đồng kiểm toán trong hoạt động kiểm toán của kiểm toán viên hành nghề và doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam cho cơ quan nhà nước có thẩm quyền.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 7. Thanh toán phí dịch vụ kiểm toán theo thỏa thuận trong hợp đồng.
 
@@ -995,8 +955,6 @@ g) Dịch vụ liên quan khác về tài chính, kế toán, thuế theo quy đ
 
 3. Doanh nghiệp đã được cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán theo quy định của Luật này được thực hiện dịch vụ kế toán theo quy định của pháp luật về kế toán mà không phải đăng ký.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 4. Khi thực hiện dịch vụ quy định tại khoản 1 và khoản 2 Điều này, doanh nghiệp kiểm toán phải có đủ điều kiện theo quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
 ##### Điều 41. Nhận dịch vụ kiểm toán
@@ -1028,8 +986,6 @@ c) Quyền, nghĩa vụ và trách nhiệm của các bên;
 d) Hình thức báo cáo kiểm toán và các hình thức khác thể hiện kết quả kiểm toán như thư quản lý và báo cáo khác;
 
 đ) Phí dịch vụ kiểm toán và chi phí khác do các bên thỏa thuận.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 ##### Điều 43. Nghĩa vụ bảo mật
 
@@ -1077,8 +1033,6 @@ b) Thực hiện kiểm toán;
 
 c) Kết thúc kiểm toán, lập báo cáo kiểm toán và xử lý sau kiểm toán.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Kiểm toán viên hành nghề, doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam thực hiện các bước của quy trình kiểm toán theo chuẩn mực kiểm toán.
 
 #### Mục 2. BÁO CÁO KIỂM TOÁN
@@ -1121,8 +1075,6 @@ _11/VBHN-VPQH · Chương V > Mục 2_
 
 1. Căn cứ vào kết quả kiểm toán, kiểm toán viên hành nghề và doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam phải đưa ra ý kiến về báo cáo tài chính và các nội dung khác đã được kiểm toán theo quy định của chuẩn mực kiểm toán.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Bộ Tài chính quy định nội dung không được ngoại trừ trong báo cáo kiểm toán phù hợp với chuẩn mực kiểm toán.
 
 3. Cơ quan quản lý nhà nước có thẩm quyền, đại diện chủ sở hữu đối với đơn vị được kiểm toán có quyền yêu cầu doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam và đơn vị được kiểm toán giải trình về các nội dung ngoại trừ trong báo cáo kiểm toán.
@@ -1158,8 +1110,6 @@ _11/VBHN-VPQH · Chương V > Mục 3_
 Việc bảo quản, lưu trữ , sử dụng và tiêu hủy hồ sơ, tài liệu về dịch vụ liên quan quy định tại điểm b khoản 1 Điều 40 của Luật này được thực hiện theo quy định tại
 
 Điều 49 và Điều 50 của Luật này.
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 #### Mục 4. KIỂM SOÁT CHẤT LƯỢNG DỊCH VỤ KIỂM TOÁN
 
@@ -1199,8 +1149,6 @@ _11/VBHN-VPQH · Chương VI_
 
 1. Doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng phải được cơ quan có thẩm quyền chấp thuận.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Bộ Tài chính quy định tiêu chuẩn, điều kiện lựa chọn, thủ tục xem xét, chấp thuận và các trường hợp đình chỉ hoặc hủy bỏ tư cách doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam và kiểm toán viên hành nghề được thực hiện kiểm toán báo cáo tài chính của các đơn vị có lợi ích công chúng, trừ trường hợp pháp luật có quy định khác.
 
 ##### Điều 55. Công khai thông tin của doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam, kiểm toán viên hành nghề được chấp thuận kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng
@@ -1239,8 +1187,6 @@ _11/VBHN-VPQH · Chương VI_
 
 1. Doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam không được bố trí kiểm toán viên hành nghề thực hiện kiểm toán cho một đơn vị có lợi ích công chúng trong năm năm tài chính liên tục.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 2. Kiểm toán viên hành nghề đã thực hiện kiểm toán cho đơn vị có lợi ích công chúng chỉ được giữ vị trí quản lý, điều hành, thành viên ban kiểm soát, kế toán trưởng của đơn vị có lợi ích công chúng đó sau mười hai tháng, kể từ ngày kết thúc cuộc kiểm toán.
 
 ### Chương VII. XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT TRANH CHẤP
@@ -1274,8 +1220,6 @@ Các hành vi vi phạm pháp luật về kiểm toán độc lập gồm có:
 11. Cố tình xác nhận báo cáo tài chính có gian lận, sai sót hoặc thông đồng, móc nối để làm sai lệch tài liệu kế toán, hồ sơ kiểm toán và cung cấp thông tin, số liệu báo cáo sai sự thật;
 
 12. Vi phạm quy định về lập, thu thập, phân loại, sử dụng, bảo quản, lưu trữ hồ sơ kiểm toán và hồ sơ tài liệu về các dịch vụ khác có liên quan;
-
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
 
 13. Kê khai không đúng thực tế để được cấp Giấy chứng nhận đăng ký hành nghề kiểm toán và Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán;
 
@@ -1321,8 +1265,6 @@ b) Trường hợp hòa giải không thành thì các bên tranh chấp có quy
 
 2. Thời hiệu khởi kiện yêu cầu giải quyết tranh chấp về kiểm toán độc lập là ba năm, kể từ ngày ký báo cáo kiểm toán.
 
-CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
-
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH4
 
 ##### Điều 62. Điều khoản chuyển tiếp
@@ -1363,7 +1305,7 @@ Chính phủ quy định cụ thể cơ quan có thẩm quyền quy định giá
 
 Điều 25. Quy định chi tiết
 
-Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 155 + 156/Ngày 03-02-2016
+Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.”
 
 3. Doanh nghiệp kiểm toán trách nhiệm hữu hạn một thành viên có vốn đầu tư nước ngoài được thành lập và hoạt động theo quy định của pháp luật trước ngày Luật này có hiệu lực được phép hoạt động theo hình thức công ty trách nhiệm hữu hạn một thành viên đến hết thời hạn của Giấy chứng nhận đầu tư hoặc Giấy phép đầu tư.
 

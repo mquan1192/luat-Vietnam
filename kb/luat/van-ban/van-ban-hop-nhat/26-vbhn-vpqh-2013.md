@@ -99,7 +99,9 @@ fetched_at: 2026-12-13T06:06:21.526585589+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 15:02:13 +07:00 CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT
 
@@ -137,7 +139,7 @@ Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật điện ảnh số 62/2006/QH11.” CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật điện ảnh số 62/2006/QH11.”
 
 ##### Điều 4. Giải thích từ ngữ
 
@@ -175,8 +177,6 @@ Băng phim, đĩa phim là sản phẩm của phim vi-đi-ô hoặc được in 
 
 11. Cơ sở dịch vụ sản xuất phim là cơ sở điện ảnh cung cấp phương tiện, trang bị, thiết bị kỹ thuật, bối cảnh và nhân lực cho việc sản xuất phim.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 12. Chủ sở hữu phim là tổ chức, cá nhân đầu tư tài chính để sản xuất phim, mua quyền sở hữu phim; được cho, tặng hoặc thừa kế quyền sở hữu phim và các hình thức khác theo quy định của pháp luật.
 
 ##### Điều 5. Chính sách của Nhà nước về phát triển điện ảnh
@@ -212,8 +212,6 @@ c) Hỗ trợ cho các hoạt động khác để phát triển điện ảnh.
 2. Quỹ hỗ trợ phát triển điện ảnh bao gồm nguồn hỗ trợ từ ngân sách nhà nước, tài trợ của tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài.
 
 Chính phủ quy định cụ thể việc thành lập và hoạt động của Quỹ hỗ trợ phát triển điện ảnh.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ##### Điều 7. Bảo hộ quyền tác giả, quyền sở hữu tác phẩm
 
@@ -258,8 +256,6 @@ Việc khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo tron
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ##### Điều 11. Những hành vi bị cấm trong hoạt động điện ảnh
 
@@ -307,7 +303,7 @@ _26/VBHN-VPQH · Chương II_
 
 1. Tổ chức, cá nhân Việt Nam thường trú tại Việt Nam có quyền thành lập và quản lý doanh nghiệp sản xuất phim, doanh nghiệp phát hành phim và doanh nghiệp phổ biến phim tại Việt Nam theo quy định của Luật này và Luật doanh nghiệp.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 2.4 Tổ chức, cá nhân nước ngoài, người Việt Nam định cư ở nước ngoài được quyền hợp tác đầu tư với doanh nghiệp sản xuất phim, doanh nghiệp phát hành phim và doanh nghiệp phổ biến phim của Việt Nam dưới hình thức hợp đồng hợp tác kinh doanh hoặc thành lập doanh nghiệp liên doanh.
+2.4 Tổ chức, cá nhân nước ngoài, người Việt Nam định cư ở nước ngoài được quyền hợp tác đầu tư với doanh nghiệp sản xuất phim, doanh nghiệp phát hành phim và doanh nghiệp phổ biến phim của Việt Nam dưới hình thức hợp đồng hợp tác kinh doanh hoặc thành lập doanh nghiệp liên doanh.
 
 Đối với hình thức đầu tư thành lập liên doanh thì phần vốn góp của nhà đầu tư nước ngoài không vượt quá 51% vốn pháp định.
 
@@ -341,7 +337,7 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 Trong thời hạn ba mươi ngày, kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Văn hóa, Thể thao và Du lịch8 có trách nhiệm cấp giấy chứng nhận; trường hợp không cấp giấy chứng nhận phải có văn bản nêu rõ lý do.
+Trong thời hạn ba mươi ngày, kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Văn hóa, Thể thao và Du lịch8 có trách nhiệm cấp giấy chứng nhận; trường hợp không cấp giấy chứng nhận phải có văn bản nêu rõ lý do.
 
 ##### Điều 15. Tiêu chuẩn và điều kiện làm Giám đốc hoặc Tổng giám đốc doanh nghiệp điện ảnh
 
@@ -373,7 +369,7 @@ _26/VBHN-VPQH · Chương II_
 
 Khoản này được bãi bỏ theo quy định tại khoản 3 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 hợp nhất, sáp nhập, chuyển đổi, giải thể, phá sản của doanh nghiệp điện ảnh phải phối hợp với cơ quan quản lý nhà nước có thẩm quyền về điện ảnh để giải quyết những nội dung có liên quan và thông báo với cơ quan quản lý nhà nước có thẩm quyền về điện ảnh kết quả việc giải quyết của mình trong thời hạn bảy ngày làm việc, kể từ ngày có quyết định.
+hợp nhất, sáp nhập, chuyển đổi, giải thể, phá sản của doanh nghiệp điện ảnh phải phối hợp với cơ quan quản lý nhà nước có thẩm quyền về điện ảnh để giải quyết những nội dung có liên quan và thông báo với cơ quan quản lý nhà nước có thẩm quyền về điện ảnh kết quả việc giải quyết của mình trong thời hạn bảy ngày làm việc, kể từ ngày có quyết định.
 
 ### Chương III. SẢN XUẤT PHIM
 
@@ -408,8 +404,6 @@ _26/VBHN-VPQH · Chương III_
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 7. Chịu trách nhiệm trước pháp luật về nội dung phim.
 
@@ -457,8 +451,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 2. Hồ sơ đề nghị cấp giấy phép của doanh nghiệp sản xuất phim, doanh nghiệp dịch vụ sản xuất phim bao gồm:
 
 a) Đơn đề nghị cấp giấy phép;
@@ -494,8 +486,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ### Chương IV. PHÁT HÀNH PHIM
 
@@ -537,8 +527,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 ##### Điều 30. Xuất khẩu phim, nhập khẩu phim
 
 _26/VBHN-VPQH · Chương IV_
@@ -572,8 +560,6 @@ b) Phim nhập khẩu phải có bản quyền hợp pháp và không vi phạm 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ##### Điều 31. Hộ gia đình in sang, nhân bản, bán, cho thuê phim
 
@@ -615,8 +601,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 ##### Điều 34. Chiếu phim lưu động
 
 _26/VBHN-VPQH · Chương V_
@@ -651,8 +635,6 @@ _26/VBHN-VPQH · Chương V_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 2. Hồ sơ đề nghị cấp giấy phép phổ biến phim bao gồm:
 
 a) Đơn đề nghị cấp giấy phép;
@@ -682,8 +664,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 2. Bộ Văn hóa, Thể thao và Du lịch29 có quyền thu hồi giấy phép phổ biến phim, quyết định phát sóng phim truyền hình; tạm đình chỉ, đình chỉ việc phổ biến phim vi phạm quy định tại Điều 11 của Luật này.
 
@@ -721,7 +701,7 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Khoản này được bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 2.33 Việc quảng cáo về phim được quy định như sau:
+2.33 Việc quảng cáo về phim được quy định như sau:
 
 a) Doanh nghiệp sản xuất phim, đài truyền hình, đài phát thanh - truyền hình được giới thiệu những thông tin liên quan đến bộ phim trong quá trình chuẩn bị và sản xuất;
 
@@ -751,8 +731,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 đ) Tổ chức, cá nhân Việt Nam, tổ chức, cá nhân nước ngoài chỉ được chiếu giới thiệu phim nước ngoài tại Việt Nam sau khi được Bộ Văn hóa, Thể thao và Du lịch37 chấp thuận.
 
 2. Việc tham gia liên hoan phim, hội chợ phim quốc tế và tổ chức những ngày phim Việt Nam ở nước ngoài được quy định như sau:
@@ -776,8 +754,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ##### Điều 42. Tổ chức liên hoan phim truyền hình
 
@@ -810,8 +786,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 4. Văn phòng đại diện của cơ sở điện ảnh nước ngoài tại Việt Nam được giới thiệu về hoạt động điện ảnh của cơ sở mình theo quy định của pháp luật Việt Nam.
 
@@ -847,8 +821,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 ##### Điều 46. Lưu trữ phim
 
 _26/VBHN-VPQH · Chương VI_
@@ -881,7 +853,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 được làm dịch vụ lưu trữ phim cho các cơ sở điện ảnh; được bán, cho thuê, phổ biến phim lưu trữ dịch vụ đã có giấy phép phổ biến theo sự thỏa thuận của chủ sở hữu phim; được in sang, nhân bản để bán, cho thuê, phổ biến phim lưu chiểu khi có sự chấp thuận của cơ quan quản lý nhà nước có thẩm quyền về điện ảnh.
+được làm dịch vụ lưu trữ phim cho các cơ sở điện ảnh; được bán, cho thuê, phổ biến phim lưu trữ dịch vụ đã có giấy phép phổ biến theo sự thỏa thuận của chủ sở hữu phim; được in sang, nhân bản để bán, cho thuê, phổ biến phim lưu chiểu khi có sự chấp thuận của cơ quan quản lý nhà nước có thẩm quyền về điện ảnh.
 
 Việc quản lý và sử dụng nguồn thu thực hiện theo quy định của Bộ Văn hóa, Thể thao và Du lịch52 và Bộ Tài chính.
 
@@ -915,8 +887,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm t�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
-
 3. Hợp tác, liên doanh sản xuất phim, cung cấp dịch vụ sản xuất phim cho tổ chức, cá nhân nước ngoài không có giấy phép của Bộ Văn hóa, Thể thao và Du lịch54 hoặc thực hiện không đúng nội dung quy định trong giấy phép.
 
 4. Vi phạm quy định về ký kết và thực hiện hợp đồng giữa Giám đốc hoặc Tổng giám đốc doanh nghiệp sản xuất phim với chủ đầu tư hoặc với biên kịch, đạo diễn và các thành viên khác trong đoàn làm phim.
@@ -948,8 +918,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 21 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 6. Xuất khẩu băng phim, đĩa phim không dán nhãn kiểm soát của Bộ Văn hóa, Thể thao và Du lịch59.
 
@@ -987,7 +955,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 22 
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014 chủng loại cho cơ sở lưu trữ phim trong thời hạn sáu tháng, kể từ ngày phim được cấp giấy phép phổ biến của cơ quan quản lý nhà nước có thẩm quyền về điện ảnh.
+chủng loại cho cơ sở lưu trữ phim trong thời hạn sáu tháng, kể từ ngày phim được cấp giấy phép phổ biến của cơ quan quản lý nhà nước có thẩm quyền về điện ảnh.
 
 3. Cơ quan nhận lưu chiểu không nộp bản lưu chiểu cho cơ sở lưu trữ trong thời hạn mười hai tháng, kể từ ngày phim được cấp giấy phép phổ biến của cơ quan quản lý nhà nước có thẩm quyền về điện ảnh.
 
@@ -1010,8 +978,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay thế bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại Điều 2 của Luật số 31/2009/QH12 sửa đổi, bổ sung một số điều của Luật điện ảnh, có hiệu lực kể từ ngày 01 tháng 10 năm 2009.
-
-CÔNG BÁO/Số 45 + 46/Ngày 08-01-2014
 
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH66
 
@@ -1048,8 +1014,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

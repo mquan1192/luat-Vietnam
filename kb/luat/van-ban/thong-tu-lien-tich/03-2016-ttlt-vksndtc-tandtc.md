@@ -77,8 +77,6 @@ fetched_at: 2026-12-13T05:34:46.213900049+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 14.10.2016 16:18:18 +07:00 CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
-
 VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO TÒA ÁN NHÂN DÂN TỐI CAO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -117,7 +115,7 @@ Phó Chánh án, Phó Viện trưởng ký quyết định kháng nghị phải 
 
 _03/2016/TTLT-VKSNDTC-TANDTC · Chương I_
 
-Sau khi nhận được quyết định khởi tố vụ án và tài liệu, chứng cứ chứng minh hành vi phạm tội do Tòa án gửi theo quy định tại khoản 1 Điều 321 Luật TTHC, CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 Viện kiểm sát gửi quyết định khởi tố vụ án và tài liệu, chứng cứ đến Cơ quan điều tra có thẩm quyền để tiến hành điều tra và thông báo cho Tòa án biết. Trường hợp quyết định khởi tố vụ án hình sự của Tòa án không có căn cứ thì Viện kiểm sát kháng nghị lên Tòa án trên một cấp.
+Sau khi nhận được quyết định khởi tố vụ án và tài liệu, chứng cứ chứng minh hành vi phạm tội do Tòa án gửi theo quy định tại khoản 1 Điều 321 Luật TTHC, Viện kiểm sát gửi quyết định khởi tố vụ án và tài liệu, chứng cứ đến Cơ quan điều tra có thẩm quyền để tiến hành điều tra và thông báo cho Tòa án biết. Trường hợp quyết định khởi tố vụ án hình sự của Tòa án không có căn cứ thì Viện kiểm sát kháng nghị lên Tòa án trên một cấp.
 
 Việc điều tra vụ án hình sự hoặc giải quyết kháng nghị của Viện kiểm sát được thực hiện theo quy định của Bộ luật tố tụng hình sự và quy định khác của pháp luật có liên quan.
 
@@ -139,7 +137,7 @@ Trường hợp Chánh án Tòa án nhân dân tối cao, Viện trưởng Việ
 
 4. Đối với phiên họp xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao theo thủ tục đặc biệt, việc chuyển hồ sơ vụ án cho Viện kiểm sát được thực hiện theo quy định tại Điều 288, khoản 2 Điều 294 Luật TTHC.
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 Trường hợp có yêu cầu của Ủy ban thường vụ Quốc hội, kiến nghị của Ủy ban tư pháp của Quốc hội hoặc đề nghị của Chánh án Tòa án nhân dân tối cao về việc xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì Tòa án nhân dân tối cao gửi cho Viện kiểm sát nhân dân tối cao bản sao văn bản yêu cầu, kiến nghị hoặc đề nghị đó cùng hồ sơ vụ án trong thời hạn 05 ngày kể từ ngày nhận được yêu cầu, kiến nghị hoặc đề nghị.
+Trường hợp có yêu cầu của Ủy ban thường vụ Quốc hội, kiến nghị của Ủy ban tư pháp của Quốc hội hoặc đề nghị của Chánh án Tòa án nhân dân tối cao về việc xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì Tòa án nhân dân tối cao gửi cho Viện kiểm sát nhân dân tối cao bản sao văn bản yêu cầu, kiến nghị hoặc đề nghị đó cùng hồ sơ vụ án trong thời hạn 05 ngày kể từ ngày nhận được yêu cầu, kiến nghị hoặc đề nghị.
 
 5. Trường hợp Viện kiểm sát đã nhận được hồ sơ để xem xét kháng nghị theo thủ tục phúc thẩm, giám đốc thẩm, tái thẩm, xem xét kiến nghị theo thủ tục đặc biệt thì Tòa án không phải chuyển hồ sơ cho Viện kiểm sát đó để tham gia phiên tòa, phiên họp mà chỉ gửi quyết định đưa vụ án ra xét xử, quyết định mở phiên họp cho Viện kiểm sát theo quy định của Luật TTHC và Thông tư liên tịch này.
 
@@ -163,7 +161,7 @@ a) Tòa án nhân dân cấp cao, Viện kiểm sát nhân dân cấp cao có v�
 
 Trong thời hạn 07 ngày làm việc kể từ ngày nhận được văn bản yêu cầu chuyển hồ sơ, Tòa án chuyển hồ sơ vụ án cho Tòa án, Viện kiểm sát có văn bản yêu cầu.
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 Trong thời hạn 06 tháng kể từ ngày nhận được hồ sơ hoặc trong trường hợp thời hạn kháng nghị theo thủ tục giám đốc thẩm, tái thẩm còn lại không quá 06 tháng thì ngay sau khi hết thời hạn kháng nghị quy định tại Điều 263 hoặc Điều 284 Luật TTHC, Tòa án, Viện kiểm sát phải trả hồ sơ cho Tòa án đã chuyển hồ sơ cho mình.
+Trong thời hạn 06 tháng kể từ ngày nhận được hồ sơ hoặc trong trường hợp thời hạn kháng nghị theo thủ tục giám đốc thẩm, tái thẩm còn lại không quá 06 tháng thì ngay sau khi hết thời hạn kháng nghị quy định tại Điều 263 hoặc Điều 284 Luật TTHC, Tòa án, Viện kiểm sát phải trả hồ sơ cho Tòa án đã chuyển hồ sơ cho mình.
 
 b) Trường hợp Viện trưởng Viện kiểm sát nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân cấp cao kháng nghị giám đốc thẩm hoặc kháng nghị tái thẩm thì Viện kiểm sát chuyển ngay hồ sơ vụ án cùng quyết định kháng nghị cho Tòa án có thẩm quyền giám đốc thẩm hoặc tái thẩm theo quy định tại khoản 3 Điều 264 hoặc
 
@@ -181,7 +179,7 @@ Trong thời hạn được hướng dẫn tại điểm b khoản này, Viện 
 
 b2) Trường hợp Viện kiểm sát là cơ quan nhận hồ sơ trước nhưng trong thời hạn được hướng dẫn tại điểm b khoản này mà Viện kiểm sát không kháng nghị, nếu Tòa án vẫn tiếp tục có yêu cầu chuyển hồ sơ thì Viện kiểm sát chuyển hồ sơ cho Tòa án đã có yêu cầu và thông báo ngay cho Tòa án đã chuyển hồ sơ cho mình biết; nếu Tòa án đã có yêu cầu không tiếp tục yêu cầu chuyển hồ sơ thì Viện kiểm sát trả lại hồ sơ cho Tòa án đã chuyển hồ sơ ban đầu.
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 Trong thời hạn được hướng dẫn tại điểm b khoản này, Tòa án có yêu cầu đã nhận được hồ sơ nhưng không kháng nghị thì Tòa án chuyển hồ sơ vụ án cho Tòa án đã chuyển hồ sơ ban đầu.
+Trong thời hạn được hướng dẫn tại điểm b khoản này, Tòa án có yêu cầu đã nhận được hồ sơ nhưng không kháng nghị thì Tòa án chuyển hồ sơ vụ án cho Tòa án đã chuyển hồ sơ ban đầu.
 
 c) Trường hợp Tòa án đang quản lý hồ sơ nhận được yêu cầu của Tòa án hoặc Viện kiểm sát trước mà không có quyết định hoãn thi hành án hoặc yêu cầu hoãn thi hành án, nếu trong thời hạn 07 ngày kể từ ngày nhận được yêu cầu, hồ sơ chưa được chuyển cho cơ quan đó, thì Tòa án chuyển hồ sơ cho Tòa án hoặc Viện kiểm sát đã ra quyết định hoãn thi hành án hoặc đã có yêu cầu hoãn thi hành án và thông báo cho cơ quan không được chuyển hồ sơ biết;
 
@@ -207,8 +205,6 @@ Trong thời hạn 06 tháng kể từ ngày nhận được hồ sơ, Tòa án 
 
 2. Trường hợp Viện trưởng Viện kiểm sát nhân dân tối cao kiến nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì Viện kiểm sát nhân dân tối cao chuyển ngay hồ sơ vụ án cùng với kiến nghị cho Tòa án nhân dân tối cao; đồng thời thông báo cho Tòa án đã chuyển hồ sơ biết.
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
-
 ##### Điều 7. Phương thức chuyển hồ sơ
 
 _03/2016/TTLT-VKSNDTC-TANDTC · Chương II_
@@ -232,8 +228,6 @@ Viện kiểm sát Trước khi mở phiên tòa, phiên họp nếu hồ sơ v�
 _03/2016/TTLT-VKSNDTC-TANDTC · Chương II_
 
 Tài liệu, chứng cứ do Viện kiểm sát thu thập theo quy định tại khoản 6 Điều 84 và khoản 2 Điều 259 Luật TTHC được thông báo cho đương sự theo khoản 5 Điều 84 Luật TTHC, được chuyển cho Tòa án để đưa vào hồ sơ vụ việc dân sự và bảo quản tại Tòa án theo quy định tại khoản 1 Điều 94 Luật TTHC.
-
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
 
 ##### Điều 10. Gửi quyết định, văn bản thông báo về việc chuyển vụ án cho Tòa án có thẩm quyền
 
@@ -277,7 +271,7 @@ Thời hạn tối đa của việc tạm ngừng phiên tòa là không quá 30
 
 _03/2016/TTLT-VKSNDTC-TANDTC · Chương II_
 
-1. Tòa án cấp sơ thẩm gửi ngay văn bản thông báo cho Viện kiểm sát cùng cấp về việc kháng cáo theo quy định tại khoản 1 Điều 210 Luật TTHC. Việc gửi văn CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 bản thông báo về việc kháng cáo cho Viện kiểm sát cùng cấp được thực hiện theo từng vụ án. Trường hợp trong một vụ án có nhiều người kháng cáo thì Tòa án có thể thông báo trong một văn bản về việc kháng cáo của những người kháng cáo trong vụ án đó.
+1. Tòa án cấp sơ thẩm gửi ngay văn bản thông báo cho Viện kiểm sát cùng cấp về việc kháng cáo theo quy định tại khoản 1 Điều 210 Luật TTHC. Việc gửi văn bản thông báo về việc kháng cáo cho Viện kiểm sát cùng cấp được thực hiện theo từng vụ án. Trường hợp trong một vụ án có nhiều người kháng cáo thì Tòa án có thể thông báo trong một văn bản về việc kháng cáo của những người kháng cáo trong vụ án đó.
 
 2. Trước khi mở phiên tòa mà người kháng cáo thay đổi, bổ sung, rút kháng cáo thì Tòa án cấp phúc thẩm gửi ngay văn bản thông báo cho Viện kiểm sát cùng cấp về việc thay đổi, bổ sung, rút kháng cáo theo quy định tại khoản 4 Điều 218 Luật TTHC. Trường hợp trong một vụ án có nhiều người thay đổi, bổ sung, rút kháng cáo thì Tòa án có thể thông báo trong một văn bản về việc thay đổi, bổ sung, rút kháng cáo của những người kháng cáo trong vụ án đó.
 
@@ -306,8 +300,6 @@ _03/2016/TTLT-VKSNDTC-TANDTC · Chương II_
 Văn bản thay đổi, bổ sung quyết định kháng nghị giám đốc thẩm, tái thẩm của Viện trưởng Viện kiểm sát quy định tại khoản 1 Điều 265, Điều 286 Luật TTHC được gửi ngay cho Tòa án có thẩm quyền giám đốc thẩm, tái thẩm.
 
 2. Tòa án có thẩm quyền giám đốc thẩm, tái thẩm gửi văn bản thông báo cho Viện kiểm sát về thời gian mở phiên tòa giám đốc thẩm, tái thẩm; trường hợp hoãn phiên tòa thì thông báo thời gian mở lại phiên tòa giám đốc thẩm, tái thẩm sau khi hoãn. Việc thông báo được thực hiện chậm nhất là 07 ngày trước ngày mở phiên tòa.
-
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
 
 ##### Điều 18. Gửi quyết định buộc thi hành bản án, quyết định của Tòa án
 
@@ -345,8 +337,6 @@ d) Yêu cầu đương sự bổ sung nội dung đơn và tài liệu kèm theo
 
 e) Yêu cầu Tòa án, cơ quan khác, tổ chức, cá nhân cung cấp hồ sơ, tài liệu về việc giải quyết khiếu nại, tố cáo theo Điều 343 Luật TTHC và khoản 3 Điều 31 Thông tư liên tịch này;
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
-
 g) Yêu cầu Ủy ban nhân dân cấp xã nơi người tham gia tố tụng cư trú, cơ quan, tổ chức nơi người tham gia tố tụng làm việc thực hiện việc cấp, tống đạt hoặc thông báo văn bản tố tụng theo khoản 3 Điều 101 Luật TTHC;
 
 h) Kiến nghị Ủy ban nhân dân cấp xã nơi người chưa thành niên, người mất năng lực hành vi dân sự, người bị hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi cư trú cử người giám hộ đứng ra khởi kiện vụ án hành chính để bảo vệ quyền, lợi ích hợp pháp cho người đó, nếu họ không có người khởi kiện theo khoản 3 Điều 25 Luật TTHC;
@@ -373,7 +363,7 @@ _03/2016/TTLT-VKSNDTC-TANDTC · Chương III_
 
 2. Trước khi mở phiên tòa, Kiểm sát viên gửi văn bản yêu cầu Tòa án xác minh, thu thập chứng cứ cho Tòa án đang giải quyết vụ án hành chính. Văn bản yêu cầu phải nêu rõ chứng cứ cần xác minh, thu thập, lý do cần xác minh, thu thập chứng cứ đó. Tòa án gửi cho Kiểm sát viên bản sao tài liệu, chứng cứ ngay sau khi Tòa án thu thập được. Nếu tại phiên tòa, Tòa án mới nhận được tài liệu, chứng cứ đó thì Tòa án công bố tài liệu, chứng cứ theo quy định tại điểm c khoản 1 Điều 182 Luật TTHC.
 
-Trường hợp việc xác minh, thu thập chứng cứ theo yêu cầu của Kiểm sát viên là không thể thực hiện được hoặc Tòa án xét thấy không cần thiết thì chậm nhất là CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 đến ngày hết thời hạn mở phiên tòa theo quyết định đưa vụ án ra xét xử được quy định tại Điều 149 hoặc khoản 3 Điều 221 Luật TTHC, Tòa án thông báo cho Kiểm sát viên bằng văn bản và nêu rõ lý do.
+Trường hợp việc xác minh, thu thập chứng cứ theo yêu cầu của Kiểm sát viên là không thể thực hiện được hoặc Tòa án xét thấy không cần thiết thì chậm nhất là đến ngày hết thời hạn mở phiên tòa theo quyết định đưa vụ án ra xét xử được quy định tại Điều 149 hoặc khoản 3 Điều 221 Luật TTHC, Tòa án thông báo cho Kiểm sát viên bằng văn bản và nêu rõ lý do.
 
 3. Tại phiên tòa, Kiểm sát viên yêu cầu Tòa án xác minh, thu thập chứng cứ phải nêu rõ chứng cứ cần xác minh, thu thập, lý do cần xác minh, thu thập chứng cứ đó. Căn cứ quy định tại điểm c khoản 1 Điều 187 Luật TTHC, Hội đồng xét xử quyết định chấp nhận hoặc không chấp nhận yêu cầu của Kiểm sát viên. Trường hợp Hội đồng xét xử không chấp nhận yêu cầu của Kiểm sát viên thì phải nêu rõ lý do, Kiểm sát viên tiếp tục tham gia phiên tòa. Yêu cầu Tòa án xác minh, thu thập chứng cứ của Kiểm sát viên tại phiên tòa và việc Hội đồng xét xử chấp nhận hoặc không chấp nhận yêu cầu của Kiểm sát viên phải được ghi vào biên bản phiên tòa.
 
@@ -396,8 +386,6 @@ _03/2016/TTLT-VKSNDTC-TANDTC · Chương IV_
 2. Đối với vụ án khiếu kiện về danh sách cử tri, Viện kiểm sát gửi cho Tòa án quyết định phân công Kiểm sát viên tham gia phiên tòa ngay sau khi nhận được văn bản thông báo của Tòa án về việc thụ lý vụ án theo quy định tại Điều 201 Luật TTHC.
 
 3. Đối với phiên họp xem xét, giải quyết khiếu nại, kiến nghị về việc trả lại đơn khởi kiện, phiên họp phúc thẩm đối với quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị, phiên họp xét kháng cáo quá hạn, xét lý do chậm nộp biên lai thu tiền tạm ứng án phí phúc thẩm, Viện kiểm sát gửi cho Tòa án quyết định phân công Kiểm sát viên tham gia phiên họp ngay sau khi nhận được thông báo của Tòa án về thời gian mở phiên họp.
-
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
 
 4. Trường hợp vụ án phức tạp hoặc xét thấy cần thiết thì Viện trưởng Viện kiểm sát có thể phân công Kiểm sát viên dự khuyết.
 
@@ -431,8 +419,6 @@ a) Tính có căn cứ và hợp pháp của khiếu nại;
 
 b) Việc tuân theo pháp luật của người tiến hành tố tụng trong việc trả lại đơn khởi kiện;
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
-
 c) Tính có căn cứ và hợp pháp của việc trả lại đơn khởi kiện; quan điểm của Viện kiểm sát về việc giữ nguyên việc trả lại đơn khởi kiện hoặc nhận lại đơn khởi kiện.
 
 2. Tại phiên họp xem xét, giải quyết kiến nghị của Viện kiểm sát, Kiểm sát viên trình bày, phát biểu về các vấn đề sau đây:
@@ -465,7 +451,7 @@ c2) Đánh giá, nhận định về tài liệu, chứng cứ trong hồ sơ v�
 
 c3) Nêu rõ căn cứ pháp luật được áp dụng để giải quyết vụ án; đề nghị Tòa án kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật liên quan đến việc giải quyết vụ án hành chính có dấu hiệu trái với Hiến pháp, luật, văn bản quy phạm pháp luật của cơ quan nhà nước cấp trên (nếu có);
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 c4) Nêu rõ quan điểm về các vấn đề Hội đồng xét xử phải quyết định quy định tại khoản 3 Điều 191, khoản 2 Điều 193 Luật TTHC; về việc chấp nhận hoặc không chấp nhận đề nghị của người khởi kiện, người bị kiện, yêu cầu độc lập, đề nghị của người có quyền lợi, nghĩa vụ liên quan.
+c4) Nêu rõ quan điểm về các vấn đề Hội đồng xét xử phải quyết định quy định tại khoản 3 Điều 191, khoản 2 Điều 193 Luật TTHC; về việc chấp nhận hoặc không chấp nhận đề nghị của người khởi kiện, người bị kiện, yêu cầu độc lập, đề nghị của người có quyền lợi, nghĩa vụ liên quan.
 
 2. Văn bản phát biểu ý kiến của Kiểm sát viên phải có chữ ký của Kiểm sát viên tham gia phiên tòa.
 
@@ -500,8 +486,6 @@ c) Quan điểm về việc giải quyết đối với bản án, quyết đị
 3. Trường hợp vừa có kháng cáo của đương sự, vừa có kháng nghị của Viện trưởng Viện kiểm sát thì Kiểm sát viên trình bày, phát biểu những vấn đề sau đây:
 
 a) Về kháng cáo của đương sự theo hướng dẫn tại điểm a khoản 2 Điều này;
-
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
 
 b) Về kháng nghị của Viện trưởng Viện kiểm sát theo hướng dẫn tại điểm a khoản 1 Điều này;
 
@@ -541,8 +525,6 @@ _03/2016/TTLT-VKSNDTC-TANDTC · Chương V_
 
 1. Viện kiểm sát yêu cầu Tòa án cùng cấp và Tòa án cấp dưới ra văn bản giải quyết khiếu nại, tố cáo theo quy định tại Chương XXI Luật TTHC khi thuộc một trong những trường hợp sau đây:
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016
-
 a) Viện kiểm sát nhận được đơn khiếu nại, tố cáo về việc Tòa án, người có thẩm quyền giải quyết khiếu nại, tố cáo không ra văn bản giải quyết khiếu nại, tố cáo trong thời hạn quy định;
 
 b) Viện kiểm sát có căn cứ xác định việc Tòa án, người có thẩm quyền giải quyết khiếu nại, tố cáo không ra văn bản giải quyết khiếu nại, tố cáo trong thời hạn quy định.
@@ -569,7 +551,7 @@ c) Đã có quyết định giải quyết khiếu nại lần hai nhưng ngư�
 
 d) Khi Viện kiểm sát cần xem xét hồ sơ, tài liệu để quyết định việc kiến nghị.
 
-CÔNG BÁO/Số 1099 + 1100/Ngày 12-10-2016 Trong thời hạn 07 ngày kể từ ngày nhận được yêu cầu của Viện kiểm sát trong trường hợp theo hướng dẫn tại các điểm a, b, c và d khoản này, Tòa án gửi hồ sơ, tài liệu về việc giải quyết khiếu nại, tố cáo cho Viện kiểm sát có yêu cầu.
+Trong thời hạn 07 ngày kể từ ngày nhận được yêu cầu của Viện kiểm sát trong trường hợp theo hướng dẫn tại các điểm a, b, c và d khoản này, Tòa án gửi hồ sơ, tài liệu về việc giải quyết khiếu nại, tố cáo cho Viện kiểm sát có yêu cầu.
 
 ##### Điều 32. Quyền kiến nghị của Viện kiểm sát đối với Tòa án
 

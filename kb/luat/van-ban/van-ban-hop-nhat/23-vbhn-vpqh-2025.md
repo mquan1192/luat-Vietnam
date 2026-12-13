@@ -102,6 +102,101 @@ fetched_at: 2026-12-13T05:49:03.707385858+00:00
   - Điều 57. Sử dụng tài sản công tại đơn vị sự nghiệp công lập vào mục đích cho thuê
   - Điều 58. Sử dụng tài sản công tại đơn vị sự nghiệp công lập vào mục đích liên doanh, liên kết
   - Điều 59. Thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản công tại đơn vị sự nghiệp công lập
+  - Điều 60. Bảo dưỡng, sửa chữa tài sản công tại đơn vị sự nghiệp công lập
+  - Điều 61. Khấu hao và hao mòn tài sản cố định tại đơn vị sự nghiệp công lập
+  - Điều 62. Xử lý tài sản công tại đơn vị sự nghiệp công lập
+  - Điều 63. Xử lý tài sản công trong trường hợp chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập
+- **Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN**
+  - Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
+  - Điều 65. Quản lý, sử dụng tài sản đặc biệt, tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân
+  - Điều 66. Quản lý, sử dụng tài sản phục vụ công tác quản lý tại đơn vị lực lượng vũ trang nhân dân
+- **Mục 6. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC**
+  - Điều 67. Quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam
+  - Điều 68. Quản lý, sử dụng tài sản công tại Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội
+  - Điều 69. Quản lý, sử dụng tài sản công tại tổ chức chính trị xã hội - nghề nghiệp
+  - Điều 70. Quản lý, sử dụng tài sản công tại tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội
+- **Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC**
+  - Điều 71. Tài sản công tại cơ quan dự trữ nhà nước
+  - Điều 72. Quản lý, sử dụng tài sản công phục vụ hoạt động của cơ quan dự trữ nhà nước
+  - Điều 73. Quản lý, sử dụng hàng hóa, vật tư thuộc Danh mục hàng dự trữ quốc gia
+- **Chương IV. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG**
+  - Điều 74. Quản lý, sử dụng tài sản kết cấu hạ tầng
+  - Điều 75. Đối tượng được giao quản lý tài sản kết cấu hạ tầng
+  - Điều 76. Quyền và nghĩa vụ của đối tượng được giao quản lý tài sản kết cấu hạ tầng
+  - Điều 77. Tài sản kết cấu hạ tầng giao cho đối tượng quản lý
+- **Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI, BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG**
+  - Điều 78. Hồ sơ, thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản kết cấu hạ tầng
+  - Điều 79. Bảo trì tài sản kết cấu hạ tầng
+- **Mục 3. KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG**
+  - Điều 80. Phương thức khai thác tài sản kết cấu hạ tầng
+  - Điều 81. Đối tượng được giao quản lý tài sản kết cấu hạ tầng trực tiếp tổ chức khai thác tài sản
+  - Điều 82. Chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng
+  - Điều 83. Cho thuê quyền khai thác tài sản kết cấu hạ tầng
+  - Điều 84. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng
+  - Điều 85. Quản lý, sử dụng số tiền thu được từ khai thác tài sản kết cấu hạ tầng
+  - Điều 86. Sử dụng đất gắn với kết cấu hạ tầng
+- **Mục 4. XỬ LÝ TÀI SẢN KẾT CẤU HẠ TẦNG**
+  - Điều 87. Hình thức xử lý tài sản kết cấu hạ tầng
+  - Điều 88. Thu hồi tài sản kết cấu hạ tầng
+  - Điều 89. Điều chuyển tài sản kết cấu hạ tầng
+  - Điều 89a. Chuyển giao tài sản kết cấu hạ tầng về địa phương quản lý, xử lý
+  - Điều 90. Bán tài sản kết cấu hạ tầng
+  - Điều 91. Sử dụng tài sản kết cấu hạ tầng để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao
+  - Điều 92. Thanh lý tài sản kết cấu hạ tầng
+  - Điều 93. Xử lý tài sản kết cấu hạ tầng trong trường hợp bị mất, bị hủy hoại
+  - Điều 94. Quản lý, sử dụng số tiền thu được từ xử lý tài sản kết cấu hạ tầng
+- **Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ**
+  - Điều 95. Đầu tư xây dựng, quản lý, khai thác tài sản kết cấu hạ tầng theo hình thức đối tác công tư
+  - Điều 96. Chuyển giao tài sản được hình thành thông qua quá trình thực hiện dự án theo hình thức đối tác công tư cho Nhà nước
+- **Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI DOANH NGHIỆP**
+  - Điều 97. Tài sản công tại doanh nghiệp
+  - Điều 98. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý và đã được tính thành phần vốn nhà nước tại doanh nghiệp
+  - Điều 99. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp
+- **Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC, TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN**
+- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC**
+  - Điều 100. Tài sản của dự án sử dụng vốn nhà nước
+  - Điều 101. Hình thành tài sản của dự án
+  - Điều 102. Sử dụng tài sản phục vụ hoạt động của dự án
+  - Điều 103. Xử lý tài sản phục vụ hoạt động của dự án
+  - Điều 104. Xử lý tài sản là kết quả của dự án
+  - Điều 105. Quản lý, sử dụng tài sản được hình thành thông qua việc triển khai thực hiện nhiệm vụ khoa học và công nghệ sử dụng vốn nhà nước
+- **Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN**
+  - Điều 106. Tài sản được xác lập quyền sở hữu toàn dân
+  - Điều 107. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân
+  - Điều 108. Bảo quản tài sản được xác lập quyền sở hữu toàn dân
+  - Điều 109. Hình thức xử lý tài sản được xác lập quyền sở hữu toàn dân
+  - Điều 110. Trình tự, thủ tục xử lý tài sản được xác lập quyền sở hữu toàn dân
+  - Điều 111. Tổ chức xử lý tài sản được xác lập quyền sở hữu toàn dân
+  - Điều 112. Quản lý số tiền thu được từ việc xử lý tài sản được xác lập quyền sở hữu toàn dân
+- **Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN**
+- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI**
+  - Điều 113. Quản lý, sử dụng, khai thác nguồn lực tài chính từ đất đai
+  - Điều 114. Khai thác nguồn lực tài chính từ đất đai
+  - Điều 115. Thu tiền sử dụng đất, tiền thuê đất, thuê mặt nước
+  - Điều 116. Thu thuế, phí, lệ phí liên quan đến đất đai
+  - Điều 117. Sử dụng giá trị quyền sử dụng đất để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao
+  - Điều 118. Khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng
+- **Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN**
+  - Điều 119. Tài nguyên
+  - Điều 120. Quản lý, sử dụng, khai thác nguồn lực tài chính từ tài nguyên
+  - Điều 121. Khai thác nguồn lực tài chính từ tài nguyên
+  - Điều 122. Thu tiền cấp quyền khai thác tài nguyên, thu tiền sử dụng tài nguyên, tiền thuê tài nguyên
+  - Điều 123. Thu thuế tài nguyên, phí, lệ phí trong quản lý, sử dụng, khai thác tài nguyên
+  - Điều 124. Quản lý, sử dụng các khoản thu từ khai thác tài nguyên
+- **Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG**
+  - Điều 125. Hệ thống thông tin về tài sản công
+  - Điều 126. Trách nhiệm xây dựng Hệ thống thông tin về tài sản công
+  - Điều 127. Cơ sở dữ liệu quốc gia về tài sản công
+  - Điều 128. Quản lý, khai thác Cơ sở dữ liệu quốc gia về tài sản công
+  - Điều 129. Sử dụng thông tin về tài sản công
+- **Chương IX. DỊCH VỤ VỀ TÀI SẢN CÔNG**
+  - Điều 130. Nội dung dịch vụ về tài sản công
+  - Điều 131. Cung cấp dịch vụ về tài sản công
+  - Điều 132. Sử dụng dịch vụ về tài sản công
+- **Chương X. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 133. Hiệu lực thi hành
+  - Điều 134. Quy định chuyển tiếp
 
 ## Toàn văn
 
@@ -1332,4 +1427,1239 @@ h) Trường hợp khác theo quy định của pháp luật.
 
 4. Đơn vị sự nghiệp công lập được giao quản lý, sử dụng tài sản công có trách nhiệm kiểm kê tài sản vào cuối kỳ kế toán năm và kiểm kê theo quyết định kiểm kê, đánh giá lại tài sản công của Thủ tướng Chính phủ, xác định tài sản thừa, thiếu và nguyên nhân để xử lý theo quy định của pháp luật; thực hiện báo cáo tình hình quản lý, sử dụng tài sản công.
 
-(Xem tiếp Công báo số 541 + 542)
+##### Điều 60. Bảo dưỡng, sửa chữa tài sản công tại đơn vị sự nghiệp công lập
+
+_23/VBHN-VPQH · Chương III > Mục 4_
+
+1. Việc bảo dưỡng, sửa chữa tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại khoản 1 và khoản 3 Điều 39 của Luật này.
+
+2. Kinh phí bảo dưỡng, sửa chữa tài sản công tại đơn vị sự nghiệp công lập do đơn vị tự bảo đảm bằng nguồn kinh phí được phép sử dụng; đối với tài sản công chỉ được sử dụng vào mục đích kinh doanh, cho thuê, liên doanh, liên kết thì thực hiện theo quy định tại điểm g khoản 2 Điều 55 của Luật này.
+
+##### Điều 61. Khấu hao và hao mòn tài sản cố định tại đơn vị sự nghiệp công lập
+
+_23/VBHN-VPQH · Chương III > Mục 4_
+
+1. Tài sản cố định tại đơn vị sự nghiệp công lập được tính hao mòn, trừ các trường hợp quy định tại khoản 2 Điều này.
+
+2. Việc trích khấu hao tài sản cố định tại đơn vị sự nghiệp công lập được thực hiện trong các trường hợp sau đây:
+
+a) Tài sản cố định tại đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, trừ trường hợp giá dịch vụ sự nghiệp công theo quy định của pháp luật không bao gồm chi phí khấu hao;
+
+b) Tài sản cố định tại đơn vị sự nghiệp công lập thuộc đối tượng phải kết cấu chi phí khấu hao tài sản cố định vào giá dịch vụ theo quy định của pháp luật;
+
+c) Tài sản cố định của đơn vị sự nghiệp công lập không thuộc phạm vi quy định tại điểm a và điểm b khoản này được sử dụng vào hoạt động kinh doanh, cho thuê, liên doanh, liên kết theo quy định của pháp luật.
+
+3. Chi phí khấu hao tài sản cố định phải được phân bổ cho từng hoạt động sự nghiệp, hoạt động kinh doanh, cho thuê, liên doanh, liên kết để hạch toán vào chi phí của từng hoạt động tương ứng và giá thành sản phẩm, dịch vụ.
+
+4. Số tiền trích khấu hao tài sản cố định được dùng để trả nợ các khoản vốn vay, vốn huy động để đầu tư, mua sắm tài sản cố định (nếu có). Số tiền còn lại được bổ sung vào Quỹ phát triển hoạt động sự nghiệp; trường hợp đơn vị không có Quỹ phát triển hoạt động sự nghiệp thì quản lý, sử dụng theo cơ chế tài chính áp dụng đối với đơn vị đó.
+
+##### Điều 62. Xử lý tài sản công tại đơn vị sự nghiệp công lập
+
+_23/VBHN-VPQH · Chương III > Mục 4_
+
+1. Hình thức xử lý tài sản công tại đơn vị sự nghiệp công lập bao gồm:
+
+a) Hình thức xử lý quy định tại Điều 40 của Luật này;
+
+b) Xử lý tài sản công trong trường hợp chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập.
+
+2. Việc xử lý tài sản công tại đơn vị sự nghiệp công lập theo hình thức quy định tại Điều 40 của Luật này được thực hiện theo quy định tại các điều 41, 42, 43, 44, 45, 46 và 47 của Luật này.
+
+Việc xử lý tài sản công trong trường hợp chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập được thực hiện theo quy định tại Điều 63 của Luật này.
+
+3. Số tiền thu được từ việc xử lý tài sản công, sau khi trừ đi chi phí có liên quan, trả nợ vốn vay, vốn huy động (nếu có) và thực hiện nghĩa vụ tài chính với Nhà nước, phần còn lại đơn vị sự nghiệp công lập được sử dụng để bổ sung quỹ phát triển hoạt động sự nghiệp; trường hợp đơn vị sự nghiệp công lập do Nhà nước bảo đảm toàn bộ chi thường xuyên thì nộp vào ngân sách nhà nước.
+
+Số tiền thu được từ chuyển nhượng quyền sử dụng đất, sau khi trừ đi chi phí có liên quan, được xử lý như sau:
+
+a) Nộp ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước. Trường hợp đơn vị sự nghiệp công lập có dự án đầu tư xây dựng, mua sắm, cải tạo, nâng cấp cơ sở hoạt động sự nghiệp thì được ưu tiên bố trí trong kế hoạch đầu tư công và ưu tiên bố trí dự toán chi ngân sách nhà nước;
+
+b) Bổ sung quỹ phát triển hoạt động sự nghiệp trong trường hợp quyền sử dụng đất có nguồn gốc nhận chuyển nhượng hoặc thuê đất trả tiền thuê đất một lần cho cả thời gian thuê mà số tiền đã trả không có nguồn gốc từ ngân sách nhà nước.
+
+##### Điều 63. Xử lý tài sản công trong trường hợp chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập
+
+_23/VBHN-VPQH · Chương III > Mục 4_
+
+1. Khi có quyết định của cơ quan nhà nước có thẩm quyền chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập thành doanh nghiệp, việc xử lý tài sản công tại đơn vị sự nghiệp công lập được thực hiện như sau:
+
+a) Tổ chức kiểm kê, phân loại tài sản đang quản lý, sử dụng;
+
+b) Xử lý đối với tài sản thừa, thiếu, tài sản không có nhu cầu sử dụng, tài sản chờ thanh lý theo chế độ quy định;
+
+c) Xác định giá trị tài sản để tính vào giá trị đơn vị sự nghiệp công lập được chuyển đổi;
+
+d) Quyết định giao tài sản công của đơn vị sự nghiệp công lập cho doanh nghiệp sau khi chuyển đổi;
+
+đ) Bàn giao tài sản cho doanh nghiệp được chuyển đổi từ đơn vị sự nghiệp công lập;
+
+e) Sau khi nhận bàn giao, doanh nghiệp được chuyển đổi từ đơn vị sự nghiệp công lập phải hoàn thành hồ sơ về tài sản, đất đai và gửi đến cơ quan có thẩm quyền để thực hiện chuyển quyền quản lý, sử dụng tài sản từ đơn vị sự nghiệp công lập sang doanh nghiệp; thực hiện thủ tục hành chính và nghĩa vụ tài chính theo quy định của pháp luật về đất đai và pháp luật có liên quan.
+
+2. Chính phủ quy định chi tiết Điều này.
+
+#### Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN
+
+##### Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
+
+_23/VBHN-VPQH · Chương III > Mục 5_
+
+Tài sản công tại đơn vị lực lượng vũ trang nhân dân là tài sản Nhà nước giao cho Bộ Quốc phòng, Bộ Công an quản lý, sử dụng phục vụ nhiệm vụ quốc phòng, an ninh và nhiệm vụ khác do Nhà nước giao, bao gồm:
+
+1. Tài sản đặc biệt:
+
+a) Vũ khí, khí tài, vật liệu nổ, công cụ hỗ trợ đặc biệt; phương tiện đặc chủng, phương tiện kỹ thuật nghiệp vụ;
+
+b) Đất và công trình gắn liền với đất, bao gồm: công trình chiến đấu, công trình phòng thủ chiến lược; công trình nghiệp vụ an ninh; công trình nghiên cứu, chế tạo, sản xuất, sửa chữa, thử nghiệm vũ khí, khí tài quan trọng và công cụ hỗ trợ đặc biệt.
+
+2. Tài sản chuyên dùng:
+
+a) Đất, nhà và tài sản khác gắn liền với đất thuộc doanh trại, trụ sở đóng quân, kho tàng, học viện, trường đào tạo nghiệp vụ quốc phòng, an ninh, trường bắn, thao trường, bãi tập, cơ sở giam giữ của lực lượng vũ trang nhân dân;
+
+b) Phương tiện vận tải chuyên dùng quốc phòng, an ninh;
+
+c) Công cụ hỗ trợ khác ngoài công cụ hỗ trợ đặc biệt; tài sản khác có cấu tạo đặc biệt phục vụ công tác, chiến đấu của lực lượng vũ trang nhân dân.
+
+3. Tài sản phục vụ công tác quản lý là tài sản sử dụng trong công tác, huấn luyện, nghiệp vụ, học tập của đơn vị lực lượng vũ trang nhân dân:
+
+a) Đất, nhà và tài sản khác gắn liền với đất thuộc nhà trường, trừ học viện, trường đào tạo nghiệp vụ quốc phòng, an ninh; cơ sở khám bệnh, chữa bệnh, nhà an dưỡng, nhà điều dưỡng; nhà khách, nhà công vụ; nhà thi đấu, nhà tập luyện thể dục, thể thao và cơ sở khác không thuộc khuôn viên doanh trại, trụ sở đóng quân của lực lượng vũ trang nhân dân;
+
+b) Xe ô tô chỉ huy, xe ô tô phục vụ công tác chung, các loại phương tiện vận tải khác;
+
+c) Máy móc, thiết bị;
+
+d) Tài sản khác.
+
+##### Điều 65. Quản lý, sử dụng tài sản đặc biệt, tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân
+
+_23/VBHN-VPQH · Chương III > Mục 5_
+
+1. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an có trách nhiệm:
+
+a) Xây dựng, trình Thủ tướng Chính phủ ban hành danh mục cụ thể tài sản đặc biệt, tiêu chuẩn, định mức sử dụng tài sản đặc biệt;
+
+b) Ban hành danh mục cụ thể tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân;
+
+c) Ban hành quy chế xây dựng công trình chiến đấu, công trình phòng thủ chiến lược, công trình nghiệp vụ an ninh, công trình nghiên cứu, chế tạo, sản xuất, sửa chữa, thử nghiệm vũ khí, khí tài quan trọng và công cụ hỗ trợ đặc biệt;
+
+d) Quy định hệ thống sổ và mẫu biểu theo dõi tài sản đặc biệt;
+
+đ) Trình Thủ tướng Chính phủ quyết định phương thức mua sắm, hình thức bán tài sản đặc biệt.
+
+2. Việc hình thành, quản lý, sử dụng, xử lý tài sản đặc biệt, tài sản chuyên dùng được thực hiện theo quy định sau đây:
+
+a) Việc hình thành, sử dụng tài sản đặc biệt, tài sản chuyên dùng phải phù hợp với biên chế tài sản, bảo đảm an toàn, bí mật;
+
+b) Việc đầu tư xây dựng công trình chiến đấu, công trình nghiệp vụ, an ninh phải bảo đảm bí mật nhà nước; thực hiện giám sát an ninh theo quy định;
+
+c) Hồ sơ và báo cáo về tài sản đặc biệt được quản lý, lưu trữ theo quy định của pháp luật về bảo vệ bí mật nhà nước;
+
+d) Không được sử dụng tài sản đặc biệt, tài sản chuyên dùng vào mục đích kinh doanh, cho thuê, liên doanh, liên kết và hình thức kinh doanh khác, trừ trường hợp sử dụng đất quốc phòng, an ninh kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế, sử dụng công trình lưỡng dụng theo quy định của pháp luật về đất đai, pháp luật về quản lý, bảo vệ công trình quốc phòng và khu quân sự;
+
+đ) Việc xử lý tài sản đặc biệt, tài sản chuyên dùng chỉ được thực hiện sau khi tài sản đó được loại ra khỏi biên chế tài sản; phế liệu thu hồi từ việc thanh lý tài sản là vũ khí, vật liệu nổ, công cụ hỗ trợ đặc biệt được thực hiện theo quy định của pháp luật về quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ;
+
+e) Thủ tướng Chính phủ quyết định điều chuyển tài sản đặc biệt, trừ trường hợp điều chuyển giữa các đơn vị thuộc phạm vi quản lý của Bộ Quốc phòng, Bộ Công an;
+
+g) Trước khi sử dụng tài sản đặc biệt, tài sản chuyên dùng, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định đưa tài sản công vào biên chế tài sản; khi không còn sử dụng tài sản đặc biệt, tài sản chuyên dùng, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định thực hiện loại khỏi biên chế tài sản.
+
+3. Các nội dung về hình thành, quản lý, sử dụng, xử lý tài sản đặc biệt, tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân không được quy định tại khoản 2 Điều này được áp dụng quy định có liên quan tại Mục 3 Chương này; đối với đơn vị sự nghiệp công lập thuộc lực lượng vũ trang nhân dân thì được áp dụng quy định có liên quan tại Mục 4 Chương này. Việc sử dụng đất quốc phòng, an ninh kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế được thực hiện theo quy định của pháp luật về đất đai; việc hình thành, quản lý, sử dụng công trình lưỡng dụng phải tuân thủ quy định của pháp luật về quản lý, bảo vệ công trình quốc phòng và khu quân sự.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 66. Quản lý, sử dụng tài sản phục vụ công tác quản lý tại đơn vị lực lượng vũ trang nhân dân
+
+_23/VBHN-VPQH · Chương III > Mục 5_
+
+1. Việc hình thành, quản lý, sử dụng, xử lý tài sản phục vụ công tác quản lý tại đơn vị lực lượng vũ trang nhân dân được thực hiện theo quy định tại Mục 3 Chương này; việc hình thành, quản lý, sử dụng, xử lý tài sản phục vụ công tác quản lý tại đơn vị sự nghiệp công lập thuộc lực lượng vũ trang nhân dân được thực hiện theo quy định tại Mục 4 Chương này. Việc sử dụng đất quốc phòng, an ninh kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế được thực hiện theo quy định của pháp luật về đất đai; việc hình thành, quản lý, sử dụng công trình lưỡng dụng phải tuân thủ quy định của pháp luật về quản lý, bảo vệ công trình quốc phòng và khu quân sự.
+
+2. Trước khi sử dụng tài sản phục vụ công tác quản lý, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định đưa vào biên chế tài sản; khi không còn sử dụng tài sản phục vụ công tác quản lý, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định loại khỏi biên chế tài sản.
+
+#### Mục 6. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC
+
+##### Điều 67. Quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam
+
+_23/VBHN-VPQH · Chương III > Mục 6_
+
+1. Tài sản tại cơ quan Đảng Cộng sản Việt Nam bao gồm:
+
+a) Tài sản được Nhà nước giao bằng hiện vật và tài sản được đầu tư xây dựng, mua sắm từ ngân sách nhà nước;
+
+b) Tài sản đã có quyết định của cơ quan nhà nước có thẩm quyền chuyển giao quyền sở hữu; tài sản được hình thành từ đảng phí và nguồn thu khác của Đảng.
+
+2. Việc quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam thực hiện theo nguyên tắc quản lý, sử dụng tài sản công quy định tại Luật này và Điều lệ Đảng Cộng sản Việt Nam.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 68. Quản lý, sử dụng tài sản công tại Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội
+
+_23/VBHN-VPQH · Chương III > Mục 6_
+
+1. Nhà nước giao tài sản bằng hiện vật, giao ngân sách nhà nước để Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội đầu tư xây dựng, mua sắm, thuê tài sản, khoán kinh phí sử dụng tài sản phù hợp với chức năng, nhiệm vụ, tiêu chuẩn, định mức, chế độ quản lý, sử dụng tài sản công.
+
+2. Việc hình thành, quản lý, sử dụng, xử lý tài sản công quy định tại khoản 1 Điều này thực hiện theo quy định tại Mục 3 Chương này; đối với tài sản công tại đơn vị sự nghiệp công lập thuộc Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội thực hiện theo quy định tại Mục 4 Chương này.
+
+##### Điều 69. Quản lý, sử dụng tài sản công tại tổ chức chính trị xã hội - nghề nghiệp
+
+_23/VBHN-VPQH · Chương III > Mục 6_
+
+1. Tài sản là trụ sở làm việc, cơ sở hoạt động sự nghiệp tại tổ chức chính trị xã hội - nghề nghiệp được Nhà nước giao hoặc được hình thành từ ngân sách nhà nước là tài sản công.
+
+Tài sản khác mà Nhà nước giao cho tổ chức chính trị xã hội - nghề nghiệp sử dụng thuộc sở hữu của tổ chức; việc quản lý, sử dụng và xử lý tài sản này được thực hiện theo quy định của pháp luật về dân sự, pháp luật có liên quan và Điều lệ của tổ chức.
+
+2. Tổ chức chính trị xã hội - nghề nghiệp có trách nhiệm quản lý, sử dụng, xử lý tài sản công theo quy định tại Mục 3 Chương này; bảo vệ tài sản công theo quy định của pháp luật và thực hiện việc bảo dưỡng, sửa chữa tài sản công bằng kinh phí của tổ chức.
+
+Tổ chức chính trị xã hội - nghề nghiệp sử dụng tài sản công được giao vào mục đích kinh doanh, cho thuê, liên doanh, liên kết phải tuân thủ các quy định sau đây:
+
+a) Lập đề án sử dụng tài sản công vào mục đích kinh doanh, cho thuê, liên doanh, liên kết để báo cáo cơ quan, người có thẩm quyền quyết định;
+
+b) Được cơ quan, người có thẩm quyền theo phân cấp của Chính phủ phê duyệt đề án;
+
+c) Sử dụng tài sản đúng mục đích đầu tư xây dựng, mua sắm; không làm ảnh hưởng đến việc thực hiện chức năng, nhiệm vụ theo Điều lệ của tổ chức;
+
+d) Không làm mất quyền sở hữu tài sản công; bảo toàn và phát triển vốn, tài sản Nhà nước giao;
+
+đ) Phát huy công suất và hiệu quả sử dụng tài sản;
+
+e) Tính đủ và nộp toàn bộ số tiền khấu hao tài sản cố định vào ngân sách nhà nước, thực hiện đầy đủ nghĩa vụ về thuế, phí, lệ phí và nghĩa vụ tài chính khác với Nhà nước theo quy định của pháp luật;
+
+g) Thực hiện theo cơ chế thị trường và tuân thủ quy định của pháp luật có liên quan.
+
+3. Việc sử dụng tài sản công vào mục đích kinh doanh, cho thuê, liên doanh, liên kết thực hiện theo quy định áp dụng đối với đơn vị sự nghiệp công lập quy định tại Mục 4 Chương này.
+
+Số tiền thu được từ việc sử dụng tài sản công vào mục đích kinh doanh, cho thuê, liên doanh, liên kết phải được hạch toán riêng và kế toán đầy đủ theo quy định của pháp luật về kế toán và được quản lý, sử dụng như sau:
+
+a) Chi trả các chi phí có liên quan;
+
+b) Trả nợ vốn vay, vốn huy động (nếu có);
+
+c) Thực hiện nghĩa vụ tài chính với Nhà nước;
+
+d) Phần còn lại được quản lý, sử dụng theo quy định của Chính phủ.
+
+##### Điều 70. Quản lý, sử dụng tài sản công tại tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội
+
+_23/VBHN-VPQH · Chương III > Mục 6_
+
+1. Tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội tự bảo đảm tài sản để phục vụ hoạt động.
+
+2. Tài sản là trụ sở làm việc, cơ sở hoạt động sự nghiệp tại tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội đã được Nhà nước giao hoặc đã được hình thành từ ngân sách nhà nước là tài sản công. Tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội có trách nhiệm quản lý, sử dụng, xử lý tài sản công theo quy định tại Mục 3 Chương này; bảo vệ tài sản được giao theo quy định của pháp luật và thực hiện việc bảo dưỡng, sửa chữa tài sản bằng kinh phí của tổ chức.
+
+Việc sử dụng tài sản công được giao vào mục đích kinh doanh, cho thuê, liên doanh, liên kết và quản lý, sử dụng số tiền thu được thực hiện theo quy định tại khoản 2 và khoản 3 Điều 69 của Luật này.
+
+3. Việc quản lý, sử dụng đối với tài sản không thuộc trường hợp quy định tại khoản 2 Điều này được thực hiện theo quy định của pháp luật về dân sự, pháp luật có liên quan và Điều lệ của tổ chức.
+
+#### Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC
+
+##### Điều 71. Tài sản công tại cơ quan dự trữ nhà nước
+
+_23/VBHN-VPQH · Chương III > Mục 7_
+
+1. Tài sản công phục vụ hoạt động của cơ quan dự trữ nhà nước bao gồm:
+
+a) Tài sản công phục vụ công tác quản lý của cơ quan dự trữ nhà nước;
+
+b) Hệ thống kho dự trữ quốc gia.
+
+2. Hàng hóa, vật tư thuộc Danh mục hàng dự trữ quốc gia.
+
+##### Điều 72. Quản lý, sử dụng tài sản công phục vụ hoạt động của cơ quan dự trữ nhà nước
+
+_23/VBHN-VPQH · Chương III > Mục 7_
+
+1. Việc quản lý, sử dụng tài sản công phục vụ công tác quản lý của cơ quan dự trữ nhà nước được thực hiện theo quy định tại Mục 3 Chương này.
+
+2. Việc quản lý, sử dụng hệ thống kho dự trữ quốc gia được thực hiện theo quy định tại Mục 3 Chương này, pháp luật về dự trữ quốc gia và quy định sau đây:
+
+a) Cơ quan dự trữ nhà nước sử dụng kho để bảo quản tài sản công đã có quyết định thu hồi hoặc đã có quyết định xác lập quyền sở hữu toàn dân trong thời gian chờ xử lý theo nhiệm vụ do cơ quan nhà nước có thẩm quyền giao;
+
+b) Cơ quan dự trữ nhà nước được khai thác kho khi chưa sử dụng hết công suất. Việc khai thác kho phải bảo đảm phù hợp với công năng, không làm ảnh hưởng tới bí mật, an toàn dự trữ quốc gia, việc thực hiện chức năng, nhiệm vụ được giao và phải được cơ quan, người có thẩm quyền cho phép.
+
+Số tiền thu được từ việc khai thác, sau khi trừ đi các chi phí có liên quan, phần còn lại được nộp toàn bộ vào ngân sách nhà nước.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 73. Quản lý, sử dụng hàng hóa, vật tư thuộc Danh mục hàng dự trữ quốc gia
+
+_23/VBHN-VPQH · Chương III > Mục 7_
+
+Việc quản lý, sử dụng hàng hóa, vật tư thuộc Danh mục hàng dự trữ quốc gia được thực hiện theo quy định của pháp luật về dự trữ quốc gia.
+
+### Chương IV. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG
+
+#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG
+
+##### Điều 74. Quản lý, sử dụng tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Việc quản lý, sử dụng tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý được thực hiện theo quy định tại Luật này và pháp luật có liên quan.
+
+2. Việc quản lý, sử dụng tài sản kết cấu hạ tầng đã tính thành phần vốn nhà nước tại doanh nghiệp được thực hiện theo quy định của pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp và pháp luật có liên quan.
+
+##### Điều 75. Đối tượng được giao quản lý tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Cơ quan nhà nước.
+
+2. Đơn vị lực lượng vũ trang nhân dân.
+
+3. Đơn vị sự nghiệp công lập.
+
+4. Doanh nghiệp.
+
+5. Đối tượng khác theo quy định của pháp luật có liên quan.
+
+##### Điều 76. Quyền và nghĩa vụ của đối tượng được giao quản lý tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Đối tượng được giao quản lý tài sản kết cấu hạ tầng có các quyền sau đây:
+
+a) Quyết định biện pháp bảo vệ, khai thác tài sản kết cấu hạ tầng được giao quản lý theo quy định tại Luật này và pháp luật có liên quan;
+
+b) Được Nhà nước bảo vệ quyền, lợi ích hợp pháp;
+
+c) Khiếu nại, khởi kiện theo quy định của pháp luật;
+
+d) Quyền khác theo quy định của pháp luật.
+
+2. Đối tượng được giao quản lý tài sản kết cấu hạ tầng có các nghĩa vụ sau đây:
+
+a) Lập, quản lý hồ sơ; hạch toán tài sản kết cấu hạ tầng theo quy định của Luật này và pháp luật về kế toán;
+
+b) Thực hiện chế độ báo cáo và công khai về tài sản kết cấu hạ tầng theo quy định của Luật này;
+
+c) Thực hiện biện pháp duy trì, phát triển, bảo vệ tài sản kết cấu hạ tầng theo chế độ quy định;
+
+d) Thực hiện nghĩa vụ tài chính trong khai thác tài sản kết cấu hạ tầng theo quy định của pháp luật;
+
+đ) Bàn giao lại tài sản kết cấu hạ tầng khi Nhà nước có quyết định thu hồi;
+
+e) Nghĩa vụ khác theo quy định của pháp luật.
+
+3. Người đứng đầu cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, doanh nghiệp, đối tượng khác quy định tại Điều 75 của Luật này có quyền và nghĩa vụ sau đây:
+
+a) Tổ chức thực hiện quản lý, sử dụng, khai thác tài sản được Nhà nước giao quản lý;
+
+b) Giám sát, kiểm tra việc quản lý, sử dụng tài sản được giao quản lý;
+
+c) Xử lý theo thẩm quyền hoặc trình cơ quan, người có thẩm quyền xử lý các hành vi vi phạm pháp luật về quản lý, sử dụng tài sản kết cấu hạ tầng;
+
+d) Chấp hành quy định của Luật này và quy định khác của pháp luật có liên quan, bảo đảm sử dụng tài sản đúng mục đích, chế độ, tiết kiệm, hiệu quả;
+
+đ) Giải quyết khiếu nại, tố cáo theo thẩm quyền và chịu trách nhiệm giải trình theo quy định của pháp luật;
+
+e) Quyền và nghĩa vụ khác theo quy định của pháp luật.
+
+##### Điều 77. Tài sản kết cấu hạ tầng giao cho đối tượng quản lý
+
+_23/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Tài sản kết cấu hạ tầng hiện có chưa giao cho đối tượng quản lý.
+
+2. Tài sản kết cấu hạ tầng được đầu tư xây dựng mới.
+
+3. Tài sản kết cấu hạ tầng bị thu hồi theo quy định tại Điều 88 của Luật này.
+
+4. Tài sản kết cấu hạ tầng được xác lập quyền sở hữu toàn dân theo quy định tại Mục 2 Chương VI của Luật này.
+
+5. Tài sản kết cấu hạ tầng khác theo quy định của pháp luật.
+
+#### Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI, BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG
+
+##### Điều 78. Hồ sơ, thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Hồ sơ về tài sản kết cấu hạ tầng bao gồm:
+
+a) Hồ sơ liên quan đến việc hình thành, biến động tài sản kết cấu hạ tầng;
+
+b) Báo cáo tình hình quản lý, sử dụng và báo cáo khác về tài sản kết cấu hạ tầng;
+
+c) Dữ liệu về tài sản kết cấu hạ tầng trong Cơ sở dữ liệu quốc gia về tài sản công.
+
+2. Việc thống kê, kế toán, kiểm kê tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về kế toán, pháp luật về thống kê và pháp luật có liên quan. Đối tượng được giao quản lý tài sản kết cấu hạ tầng thực hiện báo cáo tình hình quản lý, sử dụng tài sản theo quy định của Luật này.
+
+3. Tài sản kết cấu hạ tầng là tài sản cố định được tính hao mòn, trích khấu hao theo quy định của pháp luật.
+
+4. Việc đánh giá lại giá trị tài sản kết cấu hạ tầng được thực hiện trong các trường hợp sau đây:
+
+a) Kiểm kê, đánh giá lại tài sản theo quyết định của cơ quan, người có thẩm quyền;
+
+b) Nâng cấp, mở rộng tài sản theo dự án được cơ quan, người có thẩm quyền phê duyệt;
+
+c) Giao, kiểm kê, điều chuyển mà tài sản chưa được hạch toán trên sổ kế toán;
+
+d) Bán, thanh lý tài sản;
+
+đ) Tài sản bị hư hỏng nghiêm trọng do thiên tai, hoả hoạn hoặc nguyên nhân khác;
+
+e) Trường hợp khác theo quy định của pháp luật.
+
+5. Việc đánh giá lại giá trị tài sản kết cấu hạ tầng được thực hiện theo quy định của Luật này, pháp luật về kế toán và pháp luật có liên quan.
+
+##### Điều 79. Bảo trì tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Tài sản kết cấu hạ tầng phải được bảo trì theo tiêu chuẩn, định mức và quy trình kỹ thuật bảo trì nhằm duy trì tình trạng kỹ thuật của tài sản kết cấu hạ tầng, bảo đảm hoạt động bình thường và an toàn khi sử dụng.
+
+2. Các hình thức bảo trì tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật có liên quan.
+
+3. Định kỳ hằng năm, đối tượng được giao quản lý tài sản kết cấu hạ tầng có trách nhiệm công bố công khai danh mục và kế hoạch bảo trì tài sản kết cấu hạ tầng thuộc phạm vi quản lý.
+
+4. Tổ chức, cá nhân có nhu cầu và năng lực được đăng ký tham gia thực hiện việc bảo trì tài sản kết cấu hạ tầng. Việc lựa chọn tổ chức, cá nhân để bảo trì tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đấu thầu, trừ trường hợp Nhà nước đặt hàng, giao kế hoạch hoặc giao việc bảo trì cho nhà thầu thi công theo quy định của pháp luật.
+
+5. Tổ chức, cá nhân nhận chuyển nhượng quyền thu phí, thuê quyền khai thác, nhận chuyển nhượng có thời hạn tài sản kết cấu hạ tầng có trách nhiệm bảo trì tài sản kết cấu hạ tầng theo quy định của pháp luật và theo hợp đồng ký kết.
+
+6. Nguồn kinh phí bảo trì tài sản kết cấu hạ tầng bao gồm kinh phí từ ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước, nguồn kinh phí khác theo quy định của pháp luật.
+
+#### Mục 3. KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG
+
+##### Điều 80. Phương thức khai thác tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Việc khai thác tài sản kết cấu hạ tầng được thực hiện theo các phương thức sau đây:
+
+a) Đối tượng được giao quản lý tài sản kết cấu hạ tầng trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng;
+
+b) Chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng;
+
+c) Cho thuê quyền khai thác tài sản kết cấu hạ tầng;
+
+d) Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng;
+
+đ) Phương thức khác theo quy định của pháp luật.
+
+2. Căn cứ vào yêu cầu phát triển kinh tế - xã hội, yêu cầu quản lý, khả năng khai thác, đặc thù của từng loại tài sản kết cấu hạ tầng và phương thức quy định tại khoản 1 Điều này, đối tượng được giao quản lý tài sản kết cấu hạ tầng lập Đề án khai thác tài sản kết cấu hạ tầng để trình cơ quan, người có thẩm quyền phê duyệt. Đối với tài sản kết cấu hạ tầng phục vụ mục đích công cộng mà không phát sinh nguồn thu từ khai thác tài sản và các trường hợp khác theo quy định của Chính phủ thì không phải lập Đề án khai thác tài sản kết cấu hạ tầng.
+
+3. Việc tổ chức khai thác tài sản kết cấu hạ tầng được thực hiện theo quy định tại các điều 81, 82, 83 và 84 của Luật này.
+
+4. Việc khai thác tài sản kết cấu hạ tầng theo phương thức quy định tại các điểm b, c, d và đ khoản 1 Điều này phải được lập thành hợp đồng. Trường hợp căn cứ xác định giá trị hợp đồng có biến động lớn theo quy định của Chính phủ thì các bên ký kết hợp đồng thực hiện điều chỉnh hợp đồng.
+
+Sau khi hết thời hạn khai thác theo hợp đồng, tổ chức, cá nhân nhận chuyển nhượng quyền thu phí, thuê quyền khai thác, nhận chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng có trách nhiệm bàn giao lại tài sản cho đối tượng được giao quản lý, bảo đảm điều kiện kỹ thuật vận hành tài sản bình thường phù hợp với yêu cầu của hợp đồng ký kết.
+
+##### Điều 81. Đối tượng được giao quản lý tài sản kết cấu hạ tầng trực tiếp tổ chức khai thác tài sản
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Đối tượng được giao quản lý tài sản kết cấu hạ tầng được trực tiếp tổ chức khai thác tài sản trong các trường hợp sau đây:
+
+a) Tài sản kết cấu hạ tầng có liên quan đến quốc phòng, an ninh quốc gia do Thủ tướng Chính phủ quyết định theo đề nghị của cơ quan chủ quản quản lý tài sản kết cấu hạ tầng và cơ quan có liên quan;
+
+b) Trường hợp khác theo quy định của Chính phủ.
+
+2. Đối tượng được giao quản lý tài sản kết cấu hạ tầng có trách nhiệm cung cấp dịch vụ liên quan đến tài sản kết cấu hạ tầng, các dịch vụ hỗ trợ kèm theo và tổ chức quản lý vận hành tài sản kết cấu hạ tầng.
+
+3. Nguồn thu từ khai thác tài sản kết cấu hạ tầng bao gồm: phí, lệ phí theo quy định của pháp luật về phí và lệ phí; tiền thu từ giá dịch vụ sử dụng tài sản kết cấu hạ tầng và khoản thu khác liên quan đến việc cung cấp dịch vụ theo quy định của pháp luật.
+
+##### Điều 82. Chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng là việc Nhà nước chuyển giao quyền thu phí sử dụng tài sản kết cấu hạ tầng cho tổ chức, cá nhân thực hiện trong một thời hạn nhất định theo hợp đồng để nhận một khoản tiền tương ứng.
+
+Tổ chức, cá nhân nhận chuyển nhượng có quyền thu phí sử dụng tài sản kết cấu hạ tầng và khoản thu khác liên quan đến việc cung cấp dịch vụ theo quy định của pháp luật.
+
+2. Việc chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng được áp dụng đối với tài sản kết cấu hạ tầng được thu phí theo quy định của pháp luật về phí và lệ phí và không thuộc tài sản kết cấu hạ tầng hiện có đã được cơ quan nhà nước có thẩm quyền phê duyệt dự án đầu tư nâng cấp, mở rộng quy định tại khoản 2 Điều 84 của Luật này.
+
+3. Việc chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đấu giá tài sản.
+
+4. Thời hạn chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng được xác định cụ thể cho từng hợp đồng.
+
+##### Điều 83. Cho thuê quyền khai thác tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Cho thuê quyền khai thác tài sản kết cấu hạ tầng là việc Nhà nước chuyển giao có thời hạn quyền khai thác tài sản kết cấu hạ tầng cho tổ chức, cá nhân theo hợp đồng để nhận một khoản tiền tương ứng.
+
+Tổ chức, cá nhân thuê quyền khai thác được thu tiền theo giá dịch vụ sử dụng tài sản kết cấu hạ tầng và khoản thu khác liên quan đến việc cung cấp dịch vụ theo quy định của pháp luật.
+
+2. Việc cho thuê quyền khai thác tài sản kết cấu hạ tầng được áp dụng đối với tài sản hiện có và không thuộc tài sản được quy định tại khoản 2 Điều 82 và khoản 2 Điều 84 của Luật này.
+
+3. Việc cho thuê quyền khai thác tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đấu giá tài sản.
+
+4. Thời hạn cho thuê quyền khai thác tài sản kết cấu hạ tầng được xác định cụ thể cho từng hợp đồng.
+
+##### Điều 84. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng là việc Nhà nước chuyển giao trong một thời gian nhất định quyền khai thác tài sản kết cấu hạ tầng gắn với việc đầu tư nâng cấp, mở rộng tài sản theo hợp đồng để nhận một khoản tiền tương ứng.
+
+Tổ chức, cá nhân nhận chuyển nhượng có trách nhiệm đầu tư nâng cấp, mở rộng tài sản theo dự án được cơ quan, người có thẩm quyền phê duyệt; được thu phí, giá dịch vụ sử dụng tài sản kết cấu hạ tầng và khoản thu khác liên quan đến việc cung cấp dịch vụ theo quy định của pháp luật.
+
+2. Việc chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng áp dụng đối với tài sản kết cấu hạ tầng hiện có đã được cơ quan nhà nước có thẩm quyền phê duyệt dự án đầu tư nâng cấp, mở rộng.
+
+3. Việc chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đấu giá tài sản.
+
+4. Thời hạn chuyển nhượng quyền khai thác tài sản kết cấu hạ tầng được xác định cụ thể cho từng hợp đồng.
+
+##### Điều 85. Quản lý, sử dụng số tiền thu được từ khai thác tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Số tiền thu được từ khai thác tài sản kết cấu hạ tầng là phí, lệ phí được quản lý, sử dụng theo quy định của pháp luật về phí và lệ phí.
+
+2. Số tiền thu được từ khai thác tài sản kết cấu hạ tầng không thuộc quy định tại khoản 1 Điều này được quản lý, sử dụng như sau:
+
+a) Trường hợp đối tượng được giao quản lý tài sản là cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân, số tiền thu được từ việc khai thác tài sản được nộp vào tài khoản tạm giữ tại Kho bạc Nhà nước, sau khi trừ đi các chi phí có liên quan đến việc khai thác tài sản, phần còn lại được nộp toàn bộ vào ngân sách nhà nước;
+
+b) Trường hợp đối tượng được giao quản lý tài sản là đơn vị sự nghiệp công lập, số tiền thu được từ việc khai thác tài sản theo phương thức quy định tại Điều 81 của Luật này được quản lý, sử dụng theo quy định tại khoản 5 Điều 55 của Luật này; số tiền thu được từ việc khai thác tài sản theo phương thức quy định tại các điều 82, 83 và 84 của Luật này được quản lý, sử dụng theo quy định tại điểm a khoản này;
+
+c) Trường hợp đối tượng được giao quản lý tài sản là doanh nghiệp, số tiền thu được từ việc khai thác tài sản được quản lý, sử dụng theo quy định tại điểm d khoản 1 Điều 99 của Luật này.
+
+3. Nguồn thu từ khai thác tài sản kết cấu hạ tầng, sau khi nộp vào ngân sách nhà nước được ưu tiên bố trí vốn trong kế hoạch đầu tư công và ưu tiên bố trí dự toán chi ngân sách nhà nước để đầu tư xây dựng kết cấu hạ tầng.
+
+##### Điều 86. Sử dụng đất gắn với kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 3_
+
+1. Hình thức sử dụng đất, chế độ sử dụng đất, quyền và nghĩa vụ của người sử dụng đất đối với đất gắn với kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đất đai.
+
+2. (được bãi bỏ)
+
+#### Mục 4. XỬ LÝ TÀI SẢN KẾT CẤU HẠ TẦNG
+
+##### Điều 87. Hình thức xử lý tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Thu hồi.
+
+2. Điều chuyển.
+
+2a. Chuyển giao về địa phương quản lý, xử lý.
+
+3. Bán.
+
+4. Sử dụng tài sản kết cấu hạ tầng để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao.
+
+5. Thanh lý.
+
+6. Xử lý trong trường hợp bị mất, bị hủy hoại.
+
+7. Hình thức khác theo quy định của pháp luật.
+
+##### Điều 88. Thu hồi tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Tài sản kết cấu hạ tầng bị thu hồi trong các trường hợp sau đây:
+
+a) Khi có sự thay đổi về quy hoạch, phân cấp quản lý;
+
+b) Tài sản được giao không đúng đối tượng, sử dụng sai mục đích; cho mượn tài sản;
+
+c) Bán, cho thuê, tặng cho, thế chấp, góp vốn, liên doanh, liên kết không đúng quy định;
+
+d) Tài sản đã được giao nhưng không còn nhu cầu sử dụng hoặc việc khai thác không hiệu quả;
+
+đ) Trường hợp khác theo quy định của pháp luật.
+
+2. Cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này có trách nhiệm:
+
+a) Tổ chức tiếp nhận tài sản thu hồi theo quyết định của cơ quan, người có thẩm quyền; thực hiện hoặc ủy quyền cho đối tượng có tài sản thu hồi thực hiện việc bảo quản, bảo vệ, bảo dưỡng, sửa chữa tài sản trong thời gian chờ xử lý;
+
+b) Lập phương án xử lý, khai thác tài sản thu hồi trình cơ quan, người có thẩm quyền phê duyệt; tổ chức thực hiện xử lý, khai thác tài sản theo phương án được cơ quan, người có thẩm quyền phê duyệt.
+
+3. Tài sản kết cấu hạ tầng bị thu hồi được xử lý theo các hình thức sau đây:
+
+a) Giao đối tượng quản lý quy định tại Điều 75 của Luật này;
+
+b) Điều chuyển theo quy định tại Điều 89 của Luật này;
+
+c) Bán theo quy định tại Điều 90 của Luật này.
+
+4. Trường hợp tài sản kết cấu hạ tầng bị thu hồi đang giao cho tổ chức, cá nhân khai thác theo hình thức quy định tại các điểm b, c, d và đ khoản 1 Điều 80 của Luật này thì việc giải quyết quyền, nghĩa vụ của các bên có liên quan thực hiện theo quy định của hợp đồng đã ký kết và quy định của pháp luật có liên quan.
+
+##### Điều 89. Điều chuyển tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Việc điều chuyển tài sản kết cấu hạ tầng được thực hiện giữa các đối tượng được giao quản lý tài sản kết cấu hạ tầng trong các trường hợp sau đây:
+
+a) Khi có sự thay đổi về cơ quan quản lý, phân cấp quản lý;
+
+b) Tài sản đã được giao nhưng không còn nhu cầu sử dụng hoặc việc khai thác không hiệu quả;
+
+c) Trường hợp khác theo quy định của pháp luật.
+
+2. Đối tượng có tài sản điều chuyển chủ trì, phối hợp với đối tượng được tiếp nhận tài sản thực hiện việc bàn giao, tiếp nhận tài sản. Đối tượng được tiếp nhận tài sản có trách nhiệm thanh toán các chi phí hợp lý có liên quan đến việc bàn giao, tiếp nhận tài sản theo quy định. Không thực hiện thanh toán giá trị tài sản trong trường hợp điều chuyển tài sản kết cấu hạ tầng.
+
+##### Điều 89a. Chuyển giao tài sản kết cấu hạ tầng về địa phương quản lý, xử lý
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Việc chuyển giao tài sản kết cấu hạ tầng về địa phương quản lý, xử lý được áp dụng đối với tài sản mà đối tượng được giao quản lý tài sản kết cấu hạ tầng không còn nhu cầu sử dụng.
+
+2. Việc chuyển giao và quản lý, xử lý tài sản sau khi chuyển giao về địa phương được thực hiện theo quy định của Chính phủ.
+
+##### Điều 90. Bán tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Tài sản kết cấu hạ tầng được bán trong các trường hợp sau đây:
+
+a) Tài sản bị thu hồi theo quy định tại Điều 88 của Luật này;
+
+b) Chuyển mục đích sử dụng đất gắn với chuyển đổi công năng sử dụng tài sản kết cấu hạ tầng theo quy hoạch được cơ quan, người có thẩm quyền phê duyệt;
+
+c) Trường hợp khác theo quy định của pháp luật.
+
+2. Việc bán tài sản kết cấu hạ tầng được thực hiện theo quy định của pháp luật về đấu giá tài sản.
+
+3. Cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này hoặc đối tượng có tài sản bán có trách nhiệm tổ chức bán tài sản theo quy định của pháp luật.
+
+##### Điều 91. Sử dụng tài sản kết cấu hạ tầng để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+Việc sử dụng tài sản kết cấu hạ tầng để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao được thực hiện theo quy định tại Điều 44 của Luật này.
+
+##### Điều 92. Thanh lý tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Tài sản kết cấu hạ tầng được thanh lý trong các trường hợp sau đây:
+
+a) Tài sản kết cấu hạ tầng bị hư hỏng mà không thể sửa chữa được hoặc việc sửa chữa không có hiệu quả;
+
+b) Phá dỡ tài sản kết cấu hạ tầng cũ để đầu tư xây dựng tài sản kết cấu hạ tầng mới theo dự án được cơ quan, người có thẩm quyền phê duyệt;
+
+c) Cơ quan nhà nước có thẩm quyền điều chỉnh quy hoạch làm cho một phần hoặc toàn bộ tài sản kết cấu hạ tầng không sử dụng được theo công năng của tài sản;
+
+d) Trường hợp khác theo quy định của pháp luật.
+
+2. Tài sản kết cấu hạ tầng được thanh lý theo hình thức phá dỡ, hủy bỏ. Vật liệu, vật tư thu hồi từ phá dỡ, hủy bỏ tài sản được xử lý như sau:
+
+a) Giao đối tượng có tài sản thanh lý để tiếp tục quản lý, sử dụng;
+
+b) Điều chuyển;
+
+c) Bán.
+
+3. Căn cứ quyết định của cơ quan, người có thẩm quyền, đối tượng có tài sản thanh lý có trách nhiệm:
+
+a) Tổ chức phá dỡ, hủy bỏ tài sản theo quy định của pháp luật;
+
+b) Lập phương án, báo cáo cơ quan, người có thẩm quyền quyết định xử lý vật liệu, vật tư thu hồi theo hình thức quy định tại khoản 2 Điều này;
+
+c) Tổ chức bàn giao, bán vật liệu, vật tư thu hồi theo quy định tại Điều 89 và Điều 90 của Luật này.
+
+##### Điều 93. Xử lý tài sản kết cấu hạ tầng trong trường hợp bị mất, bị hủy hoại
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Trường hợp tài sản kết cấu hạ tầng bị mất, bị hủy hoại do thiên tai, hỏa hoạn hoặc nguyên nhân khác, đối tượng được giao quản lý tài sản kết cấu hạ tầng có trách nhiệm:
+
+a) Báo cáo cơ quan, người có thẩm quyền về việc tài sản bị mất, bị hủy hoại và trách nhiệm của tổ chức, cá nhân có liên quan;
+
+b) Thực hiện ghi giảm tài sản và xử lý trách nhiệm của tổ chức, cá nhân có liên quan theo quyết định của cơ quan, người có thẩm quyền.
+
+2. Trường hợp tài sản kết cấu hạ tầng bị mất, bị hủy hoại được doanh nghiệp bảo hiểm hoặc tổ chức, cá nhân có liên quan bồi thường thiệt hại thì việc sử dụng số tiền bồi thường để đầu tư xây dựng kết cấu hạ tầng thay thế được thực hiện theo quy định của Luật này và pháp luật có liên quan.
+
+##### Điều 94. Quản lý, sử dụng số tiền thu được từ xử lý tài sản kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương IV > Mục 4_
+
+1. Số tiền thu được từ việc xử lý tài sản kết cấu hạ tầng được nộp vào tài khoản tạm giữ tại Kho bạc Nhà nước, sau khi trừ đi chi phí có liên quan đến việc xử lý tài sản, phần còn lại được nộp toàn bộ vào ngân sách nhà nước.
+
+2. Chi phí có liên quan đến việc xử lý tài sản kết cấu hạ tầng phải được lập dự toán và được cơ quan nhà nước có thẩm quyền phê duyệt. Chi phí có liên quan đến việc xử lý tài sản bao gồm:
+
+a) Chi phí kiểm kê, đo vẽ;
+
+b) Chi phí di dời, phá dỡ, hủy bỏ;
+
+c) Chi phí định giá và thẩm định giá;
+
+d) Chi phí tổ chức bán;
+
+đ) Chi phí hợp lý khác có liên quan.
+
+#### Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ
+
+##### Điều 95. Đầu tư xây dựng, quản lý, khai thác tài sản kết cấu hạ tầng theo hình thức đối tác công tư
+
+_23/VBHN-VPQH · Chương IV > Mục 5_
+
+1. Việc đầu tư xây dựng tài sản kết cấu hạ tầng theo hình thức đối tác công tư được thực hiện theo quy định của pháp luật về đầu tư, pháp luật về xây dựng, pháp luật về đấu thầu và pháp luật có liên quan. Nhà nước khuyến khích tổ chức, cá nhân tham gia đầu tư xây dựng, khai thác tài sản kết cấu hạ tầng.
+
+2. Trường hợp sử dụng tài sản kết cấu hạ tầng hiện có để tham gia dự án thì phải được cơ quan, người có thẩm quyền quyết định theo quy định của pháp luật.
+
+3. Đối tượng đang được giao quản lý tài sản kết cấu hạ tầng có trách nhiệm theo dõi, báo cáo phần tài sản kết cấu hạ tầng được sử dụng để tham gia dự án trong quá trình giao cho nhà đầu tư thực hiện dự án.
+
+4. Nhà đầu tư được quản lý, sử dụng, khai thác phần tài sản thuộc về nhà đầu tư trong thời hạn theo thỏa thuận trong hợp đồng để thu hồi vốn. Nhà đầu tư có trách nhiệm bảo trì tài sản trong thời hạn hợp đồng dự án để duy trì hoạt động bình thường của tài sản kết cấu hạ tầng. Trường hợp căn cứ xác định giá trị hợp đồng có biến động lớn theo quy định của Chính phủ thì các bên ký kết hợp đồng thực hiện điều chỉnh hợp đồng.
+
+5. Tài sản kết cấu hạ tầng được đầu tư theo hình thức đối tác công tư phải được kiểm toán ngay khi kết thúc đầu tư đưa vào khai thác và định kỳ kiểm tra trong quá trình đầu tư, khai thác.
+
+##### Điều 96. Chuyển giao tài sản được hình thành thông qua quá trình thực hiện dự án theo hình thức đối tác công tư cho Nhà nước
+
+_23/VBHN-VPQH · Chương IV > Mục 5_
+
+1. Nhà đầu tư có trách nhiệm chuyển giao quyền sở hữu, quyền sử dụng, quyền khai thác phần tài sản được hình thành thông qua quá trình thực hiện dự án cho Nhà nước theo hợp đồng dự án, bảo đảm điều kiện kỹ thuật vận hành công trình bình thường, phù hợp với các yêu cầu của hợp đồng dự án.
+
+2. Cơ quan nhà nước có thẩm quyền tổ chức giám định chất lượng, tình trạng tài sản theo thỏa thuận tại hợp đồng dự án, lập danh mục tài sản chuyển giao, xác định các hư hại (nếu có) và yêu cầu nhà đầu tư thực hiện việc sửa chữa, bảo trì tài sản.
+
+Nhà đầu tư phải bảo đảm tài sản chuyển giao không được sử dụng để bảo đảm thực hiện nghĩa vụ tài chính hoặc nghĩa vụ khác của nhà đầu tư phát sinh trước thời điểm chuyển giao, trừ trường hợp hợp đồng dự án có quy định khác.
+
+3. Xử lý tài sản chuyển giao:
+
+a) Đối với phần tài sản do Nhà nước chuyển giao cho nhà đầu tư, cơ quan nhà nước có thẩm quyền báo cáo cơ quan, người có thẩm quyền quyết định giao cho đối tượng quản lý theo quy định của Luật này;
+
+b) Đối với phần tài sản do nhà đầu tư đầu tư, cơ quan nhà nước có thẩm quyền làm thủ tục xác lập quyền sở hữu toàn dân theo quy định tại Mục 2 Chương VI của Luật này.
+
+Cơ quan nhà nước có thẩm quyền tổ chức quản lý, vận hành tài sản theo chức năng, thẩm quyền trong thời gian chưa giao đối tượng quản lý;
+
+c) Trường hợp chuyển giao tài sản theo hợp đồng nhưng sau đó nhà đầu tư được quyền kinh doanh hoặc được quyền cung cấp dịch vụ trên cơ sở vận hành, khai thác tài sản đó trong một thời gian nhất định theo hợp đồng thì việc quản lý, khai thác tài sản được thực hiện theo quy định tại các khoản 3, 4 và 5 Điều 95 của Luật này.
+
+### Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI DOANH NGHIỆP
+
+##### Điều 97. Tài sản công tại doanh nghiệp
+
+_23/VBHN-VPQH · Chương V_
+
+1. Tài sản công do Nhà nước giao cho doanh nghiệp quản lý và đã được tính thành phần vốn nhà nước tại doanh nghiệp.
+
+2. Tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp.
+
+##### Điều 98. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý và đã được tính thành phần vốn nhà nước tại doanh nghiệp
+
+_23/VBHN-VPQH · Chương V_
+
+1. Việc quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý và đã được tính thành phần vốn nhà nước tại doanh nghiệp được thực hiện theo quy định của Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp và pháp luật có liên quan. Không phải thực hiện sắp xếp lại nhà, đất theo quy định của pháp luật về quản lý, sử dụng tài sản công.
+
+2. Việc trang bị, sử dụng xe ô tô phục vụ công tác cho các chức danh lãnh đạo tại doanh nghiệp nhà nước được thực hiện theo tiêu chuẩn, định mức do Chính phủ quy định.
+
+##### Điều 99. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp
+
+_23/VBHN-VPQH · Chương V_
+
+1. Việc quản lý, sử dụng, khai thác, xử lý tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp được thực hiện theo quy định sau đây:
+
+a) Doanh nghiệp có trách nhiệm quản lý, sử dụng tài sản được giao đúng mục đích, công năng sử dụng của tài sản; không được sử dụng tài sản để bảo đảm thực hiện nghĩa vụ dân sự, góp vốn hoặc chuyển giao quyền sở hữu cho tổ chức, cá nhân khác;
+
+b) Kinh phí sửa chữa, bảo trì tài sản do doanh nghiệp bảo đảm, trừ trường hợp pháp luật có quy định khác;
+
+c) Doanh nghiệp có trách nhiệm hạch toán, tính hao mòn tài sản được giao theo quy định của pháp luật và quyết định của cơ quan, người có thẩm quyền khi giao tài sản;
+
+d) Số tiền thu được từ khai thác tài sản công được sử dụng để chi trả các chi phí có liên quan, trả nợ vốn vay, vốn huy động (nếu có), thực hiện nghĩa vụ tài chính với Nhà nước theo quy định của pháp luật, phần còn lại được nộp toàn bộ vào ngân sách nhà nước;
+
+đ) Số tiền thu được từ xử lý tài sản công được sử dụng để chi trả các chi phí có liên quan, trả nợ vốn vay, vốn huy động (nếu có), phần còn lại được nộp toàn bộ vào ngân sách nhà nước.
+
+2. Các nội dung về hình thành, quản lý, sử dụng, xử lý tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp không được quy định tại khoản 1 Điều này được áp dụng theo các quy định có liên quan tại Mục 5 Chương III, Chương IV, Mục 1 Chương VI, Chương VII của Luật này và quy định khác của pháp luật có liên quan. Không phải thực hiện sắp xếp lại nhà, đất theo quy định của pháp luật về quản lý, sử dụng tài sản công.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+### Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC, TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN
+
+#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC
+
+##### Điều 100. Tài sản của dự án sử dụng vốn nhà nước
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Tài sản phục vụ hoạt động của dự án.
+
+2. Tài sản là kết quả của dự án.
+
+##### Điều 101. Hình thành tài sản của dự án
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Hình thành tài sản phục vụ hoạt động của dự án:
+
+a) Nhà nước giao tài sản bằng hiện vật hoặc cho phép sử dụng nguồn kinh phí của dự án để đầu tư xây dựng, mua sắm, thuê tài sản phục vụ hoạt động của từng dự án;
+
+b) Việc hình thành tài sản thực hiện theo nguyên tắc quy định tại khoản 2 Điều 28 của Luật này. Việc giao tài sản, đầu tư xây dựng, mua sắm, thuê tài sản, khoán kinh phí sử dụng tài sản phục vụ hoạt động của dự án thực hiện theo quy định tại các điều 29, 30, 31, 32 và 33 của Luật này và văn kiện dự án (nếu có).
+
+2. Hình thành tài sản là kết quả của dự án:
+
+a) Sử dụng nguồn vốn của dự án để đầu tư xây dựng, mua sắm tài sản;
+
+b) Việc hình thành tài sản thực hiện theo quy định của Luật này, quy định của pháp luật có liên quan và văn kiện dự án (nếu có).
+
+##### Điều 102. Sử dụng tài sản phục vụ hoạt động của dự án
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+Việc sử dụng tài sản phục vụ hoạt động của dự án được thực hiện theo mục tiêu của dự án, quy định tại Mục 3 Chương III của Luật này và pháp luật có liên quan.
+
+##### Điều 103. Xử lý tài sản phục vụ hoạt động của dự án
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Khi có tài sản cần xử lý, ban quản lý dự án có trách nhiệm:
+
+a) Kiểm kê tài sản, báo cáo cơ quan quản lý cấp trên để tổng hợp, báo cáo cơ quan chủ quản dự án, gửi cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này;
+
+b) Thực hiện bảo quản tài sản trong thời gian chờ xử lý.
+
+2. Cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này có trách nhiệm lập phương án xử lý tài sản theo hình thức quy định tại khoản 3 Điều này, trình cơ quan, người có thẩm quyền phê duyệt.
+
+3. Hình thức xử lý tài sản bao gồm:
+
+a) Giao cơ quan, tổ chức, đơn vị quản lý, sử dụng;
+
+b) Điều chuyển;
+
+c) Bán;
+
+d) Thanh lý;
+
+đ) Tiêu hủy;
+
+e) Xử lý tài sản trong trường hợp bị mất, bị hủy hoại;
+
+g) Hình thức khác theo quy định của pháp luật.
+
+4. Căn cứ phương án được cơ quan, người có thẩm quyền phê duyệt, cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này hoặc ban quản lý dự án tổ chức bàn giao tài sản, điều chuyển, bán, thanh lý, tiêu hủy tài sản, xử lý tài sản trong trường hợp bị mất, bị hủy hoại theo quy định tại các điều 29, 42, 43, 45, 46 và 47 của Luật này.
+
+5. Việc quản lý, sử dụng số tiền thu được từ xử lý tài sản phục vụ hoạt động của dự án trong trường hợp ban quản lý dự án được tổ chức và hoạt động theo mô hình đơn vị sự nghiệp công lập được thực hiện theo quy định tại khoản 3 Điều 62 của Luật này; trường hợp ban quản lý dự án được tổ chức và hoạt động theo mô hình khác được thực hiện theo quy định tại khoản 1 và khoản 2 Điều 48 của Luật này.
+
+##### Điều 104. Xử lý tài sản là kết quả của dự án
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Sau khi hoàn thành việc đầu tư xây dựng, mua sắm, ban quản lý dự án có trách nhiệm bàn giao tài sản cho đối tượng thụ hưởng được xác định trong dự án để đưa vào khai thác, sử dụng.
+
+Trường hợp dự án không xác định cụ thể đối tượng thụ hưởng tài sản, việc xử lý tài sản sau khi dự án kết thúc được thực hiện theo các hình thức sau đây:
+
+a) Điều chuyển;
+
+b) Bán;
+
+c) Thanh lý;
+
+d) Giao doanh nghiệp quản lý, sử dụng;
+
+đ) Hình thức khác theo quy định của pháp luật.
+
+2. Việc điều chuyển, bán, thanh lý tài sản được thực hiện theo quy định tại các điều 42, 43 và 45 của Luật này. Việc giao tài sản cho doanh nghiệp quản lý, sử dụng được thực hiện theo quy định tại Luật này, pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp và pháp luật có liên quan.
+
+##### Điều 105. Quản lý, sử dụng tài sản được hình thành thông qua việc triển khai thực hiện nhiệm vụ khoa học và công nghệ sử dụng vốn nhà nước
+
+_23/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Tài sản được hình thành thông qua việc triển khai thực hiện nhiệm vụ khoa học và công nghệ sử dụng vốn nhà nước bao gồm:
+
+a) Tài sản được trang bị để triển khai thực hiện nhiệm vụ khoa học và công nghệ;
+
+b) Tài sản là kết quả của việc triển khai thực hiện nhiệm vụ khoa học và công nghệ.
+
+2. Việc trang bị tài sản để triển khai nhiệm vụ khoa học và công nghệ phải phù hợp với nhiệm vụ được giao, dự toán được cơ quan, người có thẩm quyền phê duyệt. Tài sản phải được sử dụng đúng mục đích, tiết kiệm, được hạch toán, báo cáo, bảo dưỡng, sửa chữa, xử lý kịp thời theo quy định của pháp luật.
+
+3. Việc xử lý tài sản được trang bị để triển khai nhiệm vụ khoa học và công nghệ được thực hiện theo thứ tự ưu tiên như sau:
+
+a) Giao hoặc bán cho tổ chức chủ trì thực hiện nhiệm vụ để phát huy kết quả của nhiệm vụ hoặc sử dụng tài sản để thương mại hóa kết quả nghiên cứu khoa học và phát triển công nghệ;
+
+b) Trường hợp tổ chức chủ trì thực hiện nhiệm vụ không nhận hoặc không mua thì được xử lý theo một trong các hình thức: điều chuyển, bán, thanh lý, tiêu hủy. Việc điều chuyển, bán, thanh lý, tiêu hủy được thực hiện theo quy định tại các điều 42, 43, 45 và 46 của Luật này.
+
+4. Việc xử lý tài sản là kết quả của việc triển khai thực hiện nhiệm vụ khoa học và công nghệ được thực hiện theo thứ tự ưu tiên như sau:
+
+a) Giao quyền sử dụng hoặc quyền sở hữu cho tổ chức chủ trì thực hiện nhiệm vụ để phát huy kết quả của nhiệm vụ hoặc sử dụng tài sản để thương mại hóa kết quả nghiên cứu khoa học và phát triển công nghệ, trừ trường hợp kết quả nhiệm vụ khoa học và công nghệ là sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, giống cây trồng thì việc giao quyền được thực hiện theo quy định của Luật Sở hữu trí tuệ;
+
+b) Giao quyền sử dụng hoặc quyền sở hữu cho tổ chức, cá nhân khác theo quy định của pháp luật trong trường hợp tổ chức chủ trì thực hiện nhiệm vụ không có nhu cầu hoặc không có khả năng thực hiện thương mại hóa kết quả nghiên cứu khoa học và phát triển công nghệ.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+#### Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN
+
+##### Điều 106. Tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Tài sản bị tịch thu theo quy định của pháp luật bao gồm:
+
+a) Tang vật, phương tiện vi phạm hành chính bị tịch thu;
+
+b) Vật chứng vụ án, tài sản khác bị tịch thu theo quy định của pháp luật về hình sự, pháp luật về tố tụng hình sự.
+
+2. Tài sản vô chủ, tài sản không xác định được chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy, tài sản không có người nhận thừa kế, tài sản của quỹ xã hội, tài sản của quỹ từ thiện bị giải thể nhưng không có quỹ khác có cùng mục đích hoạt động nhận tài sản chuyển giao hoặc bị giải thể do hoạt động vi phạm điều cấm của luật, trái đạo đức xã hội và tài sản khác thuộc về Nhà nước theo quy định của Bộ luật Dân sự; hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan theo quy định của pháp luật về hải quan.
+
+3. Tài sản do các chủ sở hữu tự nguyện chuyển giao quyền sở hữu cho Nhà nước bao gồm: tài sản do tổ chức, cá nhân trong nước và nước ngoài hiến, biếu, tặng cho, đóng góp, viện trợ, tài trợ và hình thức chuyển giao quyền sở hữu khác cho Nhà nước Việt Nam.
+
+4. Tài sản do doanh nghiệp có vốn đầu tư nước ngoài chuyển giao không bồi hoàn cho Nhà nước Việt Nam theo cam kết sau khi kết thúc thời hạn hoạt động.
+
+5. Tài sản được đầu tư theo hình thức đối tác công tư được chuyển giao cho Nhà nước Việt Nam theo hợp đồng dự án.
+
+##### Điều 107. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Việc xác lập quyền sở hữu toàn dân đối với tài sản quy định tại điểm a khoản 1 Điều 106 của Luật này được thực hiện thông qua quyết định tịch thu của người có thẩm quyền theo quy định của pháp luật về xử lý vi phạm hành chính.
+
+2. Việc xác lập quyền sở hữu toàn dân đối với tài sản quy định tại điểm b khoản 1 Điều 106 của Luật này được thực hiện thông qua quyết định tịch thu của người có thẩm quyền theo quy định của pháp luật về hình sự, pháp luật về tố tụng hình sự và pháp luật về thi hành án dân sự.
+
+3. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân đối với tài sản quy định tại các khoản 2, 3, 4 và 5 Điều 106 của Luật này được thực hiện theo phân cấp của Chính phủ.
+
+##### Điều 108. Bảo quản tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Đơn vị chủ trì quản lý tài sản có trách nhiệm bảo quản tài sản trong thời gian chờ xử lý, trừ tài sản được quy định tại khoản 2 Điều này.
+
+Trường hợp đơn vị chủ trì quản lý tài sản không có kho bãi để bảo quản tài sản hoặc tài sản là máy móc, thiết bị đã cố định, khó tháo dỡ thì chuyển giao cho cơ quan dự trữ nhà nước hoặc ủy quyền, ký hợp đồng thuê với cơ quan, tổ chức có đủ điều kiện về cơ sở vật chất, kho bãi để bảo quản. Việc chuyển giao, ủy quyền, thuê bảo quản tài sản được thực hiện theo quy định của pháp luật.
+
+2. Tài sản sau đây phải chuyển giao cho cơ quan quản lý chuyên ngành để bảo quản:
+
+a) Bảo vật quốc gia, cổ vật và vật khác có giá trị lịch sử, văn hoá;
+
+b) Vũ khí, vật liệu nổ, công cụ hỗ trợ, phương tiện kỹ thuật nghiệp vụ, phương tiện đặc chủng và tài sản khác liên quan đến quốc phòng, an ninh;
+
+c) Tiền Việt Nam, ngoại tệ, giấy tờ có giá, vàng, bạc, đá quý, kim loại quý;
+
+d) Lâm sản quý hiếm không được sử dụng vào mục đích thương mại;
+
+đ) Tài sản khác có yêu cầu quản lý đặc biệt theo quy định của pháp luật.
+
+Bộ Tài chính chủ trì, phối hợp với Bộ, cơ quan có liên quan công bố danh sách cụ thể các cơ quan quản lý chuyên ngành quy định tại khoản này.
+
+3. Việc bàn giao tài sản cho cơ quan quản lý chuyên ngành quy định tại khoản 2 Điều này để bảo quản phải lập thành biên bản.
+
+4. Cơ quan quản lý chuyên ngành có trách nhiệm tiếp nhận tài sản chuyển giao, thực hiện việc bảo quản tài sản theo đúng quy định của pháp luật.
+
+##### Điều 109. Hình thức xử lý tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Giao cơ quan quản lý chuyên ngành để quản lý, xử lý theo quy định của pháp luật liên quan đối với vũ khí, vật liệu nổ, công cụ hỗ trợ, phương tiện kỹ thuật nghiệp vụ, phương tiện đặc chủng, tài sản khác liên quan đến quốc phòng, an ninh; bảo vật quốc gia, cổ vật và vật khác có giá trị lịch sử, văn hoá; hàng lâm sản quý hiếm và tài sản khác có yêu cầu quản lý đặc biệt theo quy định của pháp luật.
+
+2. Giao hoặc điều chuyển cho cơ quan, tổ chức, đơn vị quản lý, sử dụng đối với tài sản được sử dụng làm trụ sở làm việc, cơ sở hoạt động sự nghiệp; phương tiện vận tải, máy móc, thiết bị.
+
+3. Giao hoặc điều chuyển cho đối tượng được giao quản lý đối với tài sản kết cấu hạ tầng.
+
+4. Nộp vào ngân sách nhà nước đối với:
+
+a) Tiền Việt Nam;
+
+b) Ngoại tệ.
+
+5. Tiêu hủy đối với tài sản không còn giá trị sử dụng hoặc buộc phải tiêu hủy theo quy định của pháp luật.
+
+6. Thực hiện bán đối với tài sản không thuộc phạm vi quy định tại khoản 1, điểm a khoản 4 và khoản 5 Điều này, tài sản quy định tại khoản 2 và khoản 3 Điều này nhưng không áp dụng hình thức giao, điều chuyển, hình thức xử lý khác.
+
+Việc bán tài sản được xác lập quyền sở hữu toàn dân được thực hiện theo quy định của pháp luật về đấu giá tài sản; riêng tài sản sau đây được áp dụng hình thức bán trực tiếp:
+
+a) Hàng hóa, vật phẩm dễ bị hư hỏng;
+
+b) Tài sản có giá trị nhỏ theo quy định của Chính phủ;
+
+c) Ngoại tệ, trừ trường hợp pháp luật về ngoại hối có quy định khác.
+
+7. Hình thức xử lý khác theo quy định của pháp luật.
+
+##### Điều 110. Trình tự, thủ tục xử lý tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Trình tự, thủ tục xử lý tài sản được xác lập quyền sở hữu toàn dân được quy định như sau:
+
+a) Lập phương án xử lý tài sản;
+
+b) Phê duyệt phương án xử lý tài sản;
+
+c) Tổ chức thực hiện phương án xử lý tài sản.
+
+2. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 111. Tổ chức xử lý tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Đối với tài sản có quyết định giao cho cơ quan quản lý chuyên ngành để quản lý, xử lý, đơn vị chủ trì quản lý tài sản tổ chức bàn giao tài sản cho cơ quan quản lý chuyên ngành theo quyết định của cơ quan, người có thẩm quyền.
+
+Sau khi tiếp nhận tài sản, cơ quan quản lý chuyên ngành thực hiện việc quản lý, xử lý tài sản được tiếp nhận theo quy định của pháp luật có liên quan.
+
+2. Đối với tài sản có quyết định giao cho cơ quan, tổ chức, đơn vị sử dụng, đơn vị chủ trì quản lý tài sản tổ chức bàn giao tài sản cho cơ quan, tổ chức, đơn vị sử dụng theo quyết định của cơ quan, người có thẩm quyền.
+
+Cơ quan, tổ chức, đơn vị sử dụng tài sản thực hiện hạch toán tăng tài sản và quản lý, sử dụng tài sản theo quy định của Luật này và pháp luật có liên quan.
+
+3. Đối với tài sản kết cấu hạ tầng có quyết định giao cho đối tượng quản lý, đơn vị chủ trì quản lý tài sản tổ chức bàn giao tài sản kết cấu hạ tầng cho đối tượng quản lý.
+
+Đối tượng được giao quản lý tài sản thực hiện hạch toán tăng tài sản và quản lý, sử dụng, khai thác tài sản theo quy định của Luật này và pháp luật có liên quan.
+
+4. Đối với tài sản là tiền Việt Nam, ngoại tệ, Kho bạc Nhà nước thực hiện nộp ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước.
+
+5. Đối với tài sản có quyết định tiêu hủy, đơn vị chủ trì quản lý tài sản phối hợp với các cơ quan có chức năng thực hiện tiêu hủy theo quy định của pháp luật. Hình thức tiêu hủy thực hiện theo quy định tại khoản 2 Điều 46 của Luật này.
+
+6. Đối với tài sản có quyết định bán, cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công quy định tại các khoản 1, 2 và 3 Điều 19 của Luật này hoặc đơn vị chủ trì quản lý tài sản tổ chức bán tài sản theo quy định của Luật này và pháp luật có liên quan.
+
+##### Điều 112. Quản lý số tiền thu được từ việc xử lý tài sản được xác lập quyền sở hữu toàn dân
+
+_23/VBHN-VPQH · Chương VI > Mục 2_
+
+Số tiền thu được từ việc xử lý tài sản được xác lập quyền sở hữu toàn dân được nộp vào tài khoản tạm giữ tại Kho bạc Nhà nước, sau khi trừ đi các chi phí có liên quan, phần còn lại được nộp toàn bộ vào ngân sách nhà nước.
+
+### Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN
+
+#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI
+
+##### Điều 113. Quản lý, sử dụng, khai thác nguồn lực tài chính từ đất đai
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Đất đai phải được thống kê, kiểm kê, ghi chép, theo dõi theo quy định của pháp luật.
+
+2. Cơ quan, tổ chức, đơn vị được Nhà nước giao đất, cho thuê đất phải hạch toán giá trị quyền sử dụng đất. Trường hợp được Nhà nước giao đất không thu tiền sử dụng đất, cho thuê đất mà được miễn tiền thuê đất thì phải xác định giá trị quyền sử dụng đất để hạch toán vào giá trị tài sản của cơ quan, tổ chức, đơn vị theo quy định của Chính phủ.
+
+3. Nguồn lực tài chính từ đất đai phải được khai thác hợp lý, căn cứ vào quy hoạch, kế hoạch sử dụng đất, theo cơ chế thị trường. Việc quản lý, sử dụng các khoản thu từ khai thác nguồn lực tài chính từ đất đai được thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về đất đai, pháp luật về phí và lệ phí và pháp luật có liên quan.
+
+4. Trường hợp đất, tài sản gắn liền với đất là tài sản công thuộc các trường hợp thu hồi đất theo quy định của Luật Đất đai thì việc thu hồi và xử lý đất, tài sản gắn liền với đất sau khi thu hồi được thực hiện theo quy định của pháp luật về đất đai.
+
+5. Đối với đất, tài sản gắn liền với đất sau khi thực hiện điều chuyển, chuyển giao theo quy định của pháp luật về quản lý, sử dụng tài sản công thì được đăng ký biến động về đất đai theo quy định của pháp luật về đất đai.
+
+##### Điều 114. Khai thác nguồn lực tài chính từ đất đai
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Thu tiền sử dụng đất.
+
+2. Thu tiền thuê đất, thuê mặt nước.
+
+3. Thu thuế, phí, lệ phí liên quan đến đất đai.
+
+4. Sử dụng giá trị quyền sử dụng đất để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao.
+
+5. Khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng.
+
+6. Khai thác nguồn lực tài chính khác từ đất đai theo quy định của pháp luật.
+
+##### Điều 115. Thu tiền sử dụng đất, tiền thuê đất, thuê mặt nước
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+Việc thu tiền sử dụng đất, tiền thuê đất, thuê mặt nước được thực hiện theo quy định của pháp luật về đất đai và pháp luật có liên quan.
+
+##### Điều 116. Thu thuế, phí, lệ phí liên quan đến đất đai
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+Việc thu thuế sử dụng đất, thuế thu nhập từ chuyển quyền sử dụng đất, phí, lệ phí trước bạ đất và các loại thuế, phí, lệ phí khác liên quan đến đất đai thực hiện theo quy định của pháp luật về thuế, pháp luật về phí và lệ phí.
+
+##### Điều 117. Sử dụng giá trị quyền sử dụng đất để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+Việc sử dụng giá trị quyền sử dụng đất để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao phải tuân thủ quy định tại các khoản 1, 2, 3, 4 và 5 Điều 44 của Luật này và các quy định sau đây:
+
+1. Quỹ đất để thanh toán cho nhà đầu tư phù hợp với quy hoạch, kế hoạch sử dụng đất được cơ quan nhà nước có thẩm quyền phê duyệt và được áp dụng hình thức giao đất có thu tiền sử dụng đất hoặc cho thuê đất trả tiền thuê đất một lần cho cả thời gian thuê. Đối tượng, trình tự, thủ tục giao đất, cho thuê đất được thực hiện theo quy định của pháp luật về đất đai;
+
+2. Giá trị quyền sử dụng đất được sử dụng để thanh toán dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao được xác định theo giá thị trường tại thời điểm thanh toán theo quy định về thu tiền sử dụng đất, thu tiền thuê đất.
+
+##### Điều 118. Khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng
+
+_23/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng là việc Nhà nước áp dụng cơ chế thu hồi đất vùng phụ cận của đất phục vụ dự án đầu tư xây dựng công trình kết cấu hạ tầng theo quy định của pháp luật về đất đai nhằm tạo quỹ đất để tạo vốn phát triển kết cấu hạ tầng.
+
+2. Việc khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng phải được lập thành đề án. Thẩm quyền phê duyệt đề án khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng thực hiện theo quy định như sau:
+
+a) Thủ tướng Chính phủ phê duyệt đối với đề án khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng thuộc trung ương quản lý;
+
+b) Ủy ban nhân dân cấp tỉnh phê duyệt đối với đề án khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng thuộc địa phương quản lý.
+
+3. Việc khai thác quỹ đất để tạo vốn phát triển kết cấu hạ tầng được áp dụng theo hình thức giao đất có thu tiền sử dụng đất hoặc thuê đất trả tiền thuê đất một lần cho cả thời gian thuê theo quy định của pháp luật về đất đai.
+
+4. Số tiền thu được từ khai thác quỹ đất, sau khi trừ đi các chi phí có liên quan, phần còn lại được nộp toàn bộ vào ngân sách nhà nước và được bố trí trong kế hoạch đầu tư công và dự toán chi ngân sách nhà nước để thực hiện dự án đầu tư được cơ quan, người có thẩm quyền tại khoản 2 Điều này phê duyệt theo quy định của pháp luật về đầu tư công, pháp luật về ngân sách nhà nước và pháp luật có liên quan.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+#### Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN
+
+##### Điều 119. Tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+Tài nguyên quy định tại Mục này bao gồm:
+
+1. Tài nguyên nước;
+
+2. Tài nguyên rừng;
+
+3. Khoáng sản;
+
+4. Nguồn lợi ở vùng biển, vùng trời;
+
+5. Kho số viễn thông, kho số khác phục vụ quản lý nhà nước, tài nguyên Internet Việt Nam, phổ tần số vô tuyến điện, quỹ đạo vệ tinh;
+
+6. Tài nguyên khác.
+
+##### Điều 120. Quản lý, sử dụng, khai thác nguồn lực tài chính từ tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Tài nguyên phải được giao cho cơ quan nhà nước quản lý, được thống kê, kiểm kê, ghi chép, theo dõi theo quy định của Luật này và pháp luật có liên quan.
+
+2. Nguồn lực tài chính từ tài nguyên phải được khai thác hợp lý, căn cứ vào quy hoạch, kế hoạch và theo cơ chế thị trường.
+
+3. Các nội dung khác về quản lý, sử dụng, khai thác nguồn lực tài chính từ tài nguyên thực hiện theo quy định của pháp luật về tài nguyên và pháp luật có liên quan.
+
+##### Điều 121. Khai thác nguồn lực tài chính từ tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Thu tiền cấp quyền khai thác tài nguyên, thu tiền sử dụng tài nguyên, tiền thuê tài nguyên.
+
+2. Thu thuế tài nguyên.
+
+3. Thu phí, lệ phí trong quản lý, sử dụng, khai thác tài nguyên.
+
+4. Khai thác nguồn lực tài chính khác từ tài nguyên theo quy định của pháp luật.
+
+##### Điều 122. Thu tiền cấp quyền khai thác tài nguyên, thu tiền sử dụng tài nguyên, tiền thuê tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Việc thu tiền cấp quyền khai thác tài nguyên, thu tiền sử dụng tài nguyên, tiền thuê tài nguyên được thực hiện theo quy định của các luật về tài nguyên.
+
+2. Mức thu, phương thức thu tiền cấp quyền khai thác tài nguyên, tiền sử dụng tài nguyên, tiền thuê tài nguyên thực hiện theo quy định của Chính phủ.
+
+##### Điều 123. Thu thuế tài nguyên, phí, lệ phí trong quản lý, sử dụng, khai thác tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+Việc thu thuế tài nguyên, phí bay qua vùng trời Việt Nam, phí bảo vệ nguồn lợi thủy sản, phí tham quan danh lam thắng cảnh, phí khai thác, sử dụng nguồn nước, phí khai thác, sử dụng tài liệu, dữ liệu về tài nguyên và các loại thuế, phí, lệ phí khác liên quan đến tài nguyên thực hiện theo quy định của pháp luật về thuế, pháp luật về phí và lệ phí.
+
+##### Điều 124. Quản lý, sử dụng các khoản thu từ khai thác tài nguyên
+
+_23/VBHN-VPQH · Chương VII > Mục 2_
+
+Việc quản lý, sử dụng các khoản thu từ khai thác tài nguyên được thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về phí và lệ phí và pháp luật có liên quan.
+
+### Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG
+
+##### Điều 125. Hệ thống thông tin về tài sản công
+
+_23/VBHN-VPQH · Chương VIII_
+
+1. Hạ tầng kỹ thuật công nghệ thông tin tài sản công.
+
+2. Hệ thống phần mềm hệ điều hành, phần mềm hệ thống và phần mềm ứng dụng.
+
+3. Cơ sở dữ liệu quốc gia về tài sản công.
+
+4. Hệ thống giao dịch điện tử về tài sản công.
+
+##### Điều 126. Trách nhiệm xây dựng Hệ thống thông tin về tài sản công
+
+_23/VBHN-VPQH · Chương VIII_
+
+1. Nhà nước ưu tiên đầu tư vốn, thiết bị kỹ thuật, phương tiện hiện đại, công nghệ tiên tiến để xây dựng, vận hành, duy trì Hệ thống thông tin về tài sản công bảo đảm hiệu quả quản lý tài sản công; khuyến khích tổ chức, cá nhân tham gia phát triển công nghệ và phương tiện kỹ thuật tiên tiến để bảo đảm áp dụng phương pháp quản lý tài sản công hiện đại.
+
+2. Bộ Tài chính có trách nhiệm tổ chức xây dựng, quản lý, vận hành, khai thác Hệ thống thông tin về tài sản công thuộc phạm vi quản lý.
+
+3. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm thực hiện đầu tư về cơ sở hạ tầng, công nghệ thông tin, đào tạo nguồn lực để quản lý, vận hành Hệ thống thông tin về tài sản công thuộc trách nhiệm quản lý của Bộ, cơ quan trung ương, địa phương.
+
+##### Điều 127. Cơ sở dữ liệu quốc gia về tài sản công
+
+_23/VBHN-VPQH · Chương VIII_
+
+1. Cơ sở dữ liệu quốc gia về tài sản công được xây dựng thống nhất trong phạm vi cả nước; có chức năng tổng hợp số lượng, giá trị, cơ cấu phân bổ toàn bộ tài sản công của quốc gia.
+
+2. Cơ sở dữ liệu quốc gia về tài sản công bao gồm:
+
+a) Cơ sở dữ liệu về tài sản công tại cơ quan, tổ chức, đơn vị;
+
+b) Cơ sở dữ liệu về tài sản kết cấu hạ tầng;
+
+c) Cơ sở dữ liệu về tài sản công tại doanh nghiệp;
+
+d) Cơ sở dữ liệu về tài sản được xác lập quyền sở hữu toàn dân;
+
+đ) Cơ sở dữ liệu về đất đai;
+
+e) Cơ sở dữ liệu về tài nguyên.
+
+3. Cơ sở dữ liệu về các loại tài sản công do các Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh xây dựng được kết nối vào Cơ sở dữ liệu quốc gia về tài sản công.
+
+4. Bộ trưởng Bộ Tài chính có trách nhiệm:
+
+a) Hướng dẫn việc trao đổi thông tin về tài sản công do các Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh xây dựng để kết nối vào Cơ sở dữ liệu quốc gia về tài sản công;
+
+b) Quy định nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu về tài sản công để kết nối vào Cơ sở dữ liệu quốc gia về tài sản công;
+
+c) Trực tiếp xây dựng cơ sở dữ liệu quy định tại các điểm a, b và c khoản 2 Điều này.
+
+5. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm:
+
+a) Cập nhật dữ liệu các loại tài sản công quy định tại khoản 2 Điều này vào Cơ sở dữ liệu quốc gia về tài sản công;
+
+b) Trực tiếp xây dựng cơ sở dữ liệu quy định tại các điểm d, đ và e khoản 2 Điều này, bảo đảm kết nối với Cơ sở dữ liệu quốc gia về tài sản công.
+
+##### Điều 128. Quản lý, khai thác Cơ sở dữ liệu quốc gia về tài sản công
+
+_23/VBHN-VPQH · Chương VIII_
+
+1. Thông tin trong Cơ sở dữ liệu quốc gia về tài sản công được cơ quan, người có thẩm quyền cung cấp có giá trị pháp lý như thông tin trong hồ sơ giấy.
+
+2. Cơ sở dữ liệu quốc gia về tài sản công phải được bảo đảm an ninh, an toàn chặt chẽ; nghiêm cấm mọi hành vi truy cập trái phép, phá hoại, làm sai lệch thông tin trong Cơ sở dữ liệu quốc gia về tài sản công.
+
+3. Tổ chức, cá nhân có nhu cầu về thông tin, dữ liệu tài sản công được khai thác, sử dụng theo quy định của pháp luật.
+
+##### Điều 129. Sử dụng thông tin về tài sản công
+
+_23/VBHN-VPQH · Chương VIII_
+
+Thông tin lưu giữ trong Cơ sở dữ liệu quốc gia về tài sản công được sử dụng để:
+
+1. Thực hiện báo cáo tình hình quản lý, sử dụng tài sản công theo quy định của pháp luật hoặc yêu cầu của cơ quan nhà nước có thẩm quyền;
+
+2. Làm căn cứ để lập dự toán, xét duyệt quyết toán, quyết định, kiểm tra, kiểm toán, thanh tra, giám sát việc giao đầu tư xây dựng, mua sắm, thuê, khoán kinh phí sử dụng tài sản công, nâng cấp, cải tạo, sửa chữa, khai thác, xử lý tài sản công;
+
+3. Phục vụ mục đích khác theo quyết định của cơ quan, người có thẩm quyền.
+
+### Chương IX. DỊCH VỤ VỀ TÀI SẢN CÔNG
+
+##### Điều 130. Nội dung dịch vụ về tài sản công
+
+_23/VBHN-VPQH · Chương IX_
+
+1. Cung cấp thông tin, dữ liệu về tài sản công.
+
+2. Dịch vụ lựa chọn nhà thầu, nhà đầu tư liên quan đến quản lý, sử dụng tài sản công.
+
+3. Định giá, thẩm định giá tài sản công.
+
+4. Dịch vụ cho thuê, bán, chuyển nhượng, thanh lý, tiêu hủy tài sản công.
+
+5. Tư vấn về tài sản công.
+
+6. Dịch vụ khác về tài sản công.
+
+##### Điều 131. Cung cấp dịch vụ về tài sản công
+
+_23/VBHN-VPQH · Chương IX_
+
+1. Tổ chức, cá nhân được cung cấp dịch vụ về tài sản công khi đáp ứng điều kiện theo quy định của pháp luật chuyên ngành (nếu có).
+
+2. Việc cung cấp dịch vụ về tài sản công được thực hiện theo quy định của pháp luật có liên quan.
+
+##### Điều 132. Sử dụng dịch vụ về tài sản công
+
+_23/VBHN-VPQH · Chương IX_
+
+1. Cơ quan, tổ chức, đơn vị và đối tượng khác khi thực hiện đầu tư xây dựng, mua sắm, thuê, bảo trì, bảo dưỡng, góp vốn, cho thuê, liên doanh, liên kết, bán, chuyển nhượng, thanh lý, tiêu hủy tài sản công và các hoạt động khác trong quản lý, sử dụng tài sản công được thuê tổ chức, cá nhân quy định tại Điều 131 của Luật này cung cấp dịch vụ về tài sản công.
+
+2. Tổ chức, cá nhân có nhu cầu về thông tin, dữ liệu tài sản công được đề nghị cơ quan quản lý cơ sở dữ liệu cung cấp và thanh toán chi phí theo quy định của pháp luật.
+
+### Chương X. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 133. Hiệu lực thi hành
+
+_23/VBHN-VPQH · Chương X_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2018.
+
+2. Luật Quản lý, sử dụng tài sản nhà nước số 09/2008/QH12 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.
+
+3. Tài sản nhà nước được quy định tại các văn bản quy phạm pháp luật ban hành trước ngày Luật này có hiệu lực thi hành là tài sản công.
+
+##### Điều 134. Quy định chuyển tiếp
+
+_23/VBHN-VPQH · Chương X_
+
+Căn cứ quy định tại Luật này, Chính phủ quy định xử lý chuyển tiếp việc sắp xếp lại tài sản công tại cơ quan, tổ chức, đơn vị; xử lý tài sản công; sử dụng tài sản công vào mục đích kinh doanh, cho thuê, liên doanh, liên kết; khai thác tài sản kết cấu hạ tầng theo hợp đồng và các nội dung khác trong quản lý, sử dụng tài sản công bảo đảm các nguyên tắc quy định tại Luật này kể từ ngày Luật này có hiệu lực thi hành.
+
+| VĂN PHÒNG QUỐC HỘI Số: 23/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
+|---|---|

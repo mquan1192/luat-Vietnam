@@ -100,8 +100,6 @@ fetched_at: 2026-12-13T06:06:55.410795254+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:54:15 +07:00 CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc PHÁP LỆNH Ngoại hối Pháp lệnh ngoại hối số 28/2005/PL-UBTVQH11 ngày 13 tháng 12 năm 2005 của Ủy ban thường vụ Quốc hội, có hiệu lực kể từ ngày 01 tháng 6 năm 2006, được sửa đổi, bổ sung bởi:
@@ -128,7 +126,7 @@ Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều c�
 
 Căn cứ Nghị quyết số 07/2011/QH13 của Quốc hội về Chương trình xây dựng luật, pháp lệnh năm 2012 và điều chỉnh chương trình xây dựng luật, pháp lệnh năm 2011;
 
-Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối số 28/2005/PL-UBTVQH11.” CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
+Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối số 28/2005/PL-UBTVQH11.”
 
 ##### Điều 2. Đối tượng áp dụng
 
@@ -170,8 +168,6 @@ a) Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài được thàn
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 b) Tổ chức kinh tế không phải là tổ chức tín dụng được thành lập, hoạt động kinh doanh tại Việt Nam (sau đây gọi là tổ chức kinh tế);
 
 c) Cơ quan nhà nước, đơn vị lực lượng vũ trang, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, quỹ xã hội, quỹ từ thiện của Việt Nam hoạt động tại Việt Nam;
@@ -203,8 +199,6 @@ d) Cho vay và thu hồi nợ nước ngoài;
 đ) Các hoạt động khác theo quy định của pháp luật Việt Nam.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 5. Giao dịch vãng lai là giao dịch giữa người cư trú với người không cư trú không vì mục đích chuyển vốn.
 
@@ -240,8 +234,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 12. 7Đầu tư trực tiếp nước ngoài vào Việt Nam là việc nhà đầu tư nước ngoài bỏ vốn đầu tư và tham gia quản lý hoạt động đầu tư tại Việt Nam.
 
 13. 8Đầu tư gián tiếp nước ngoài vào Việt Nam là việc nhà đầu tư nước ngoài đầu tư vào Việt Nam thông qua việc mua, bán chứng khoán, các giấy tờ có giá khác, góp vốn, mua cổ phần và thông qua các quỹ đầu tư chứng khoán, các định chế tài chính trung gian khác theo quy định của pháp luật mà không trực tiếp tham gia quản lý hoạt động đầu tư.
@@ -273,8 +265,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Pháp lệnh này thì áp dụng quy định của điều ước quốc tế đó.
 
@@ -309,8 +299,6 @@ _07/VBHN-VPQH · Chương II_
 2. Ngoại tệ của người cư trú là cá nhân ở Việt Nam thu được từ các khoản chuyển tiền một chiều được sử dụng cho mục đích cất giữ, mang theo người, gửi vào tài khoản ngoại tệ mở tại tổ chức tín dụng được phép hoặc bán cho tổ chức tín dụng được phép; trường hợp là công dân Việt Nam thì được gửi tiết kiệm bằng ngoại tệ tại tổ chức tín dụng được phép.
 
 3. Người cư trú được mua, chuyển, mang ngoại tệ ra nước ngoài phục vụ cho các nhu cầu hợp pháp.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 4. Người không cư trú, người cư trú là người nước ngoài có ngoại tệ trên tài khoản được chuyển ra nước ngoài; trường hợp có nguồn thu hợp pháp bằng đồng Việt Nam thì được mua ngoại tệ để chuyển ra nước ngoài.
 
@@ -348,8 +336,6 @@ Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 1. Doanh nghiệp có vốn đầu tư trực tiếp nước ngoài, nhà đầu tư nước ngoài tham gia hợp đồng hợp tác kinh doanh phải mở tài khoản vốn đầu tư trực tiếp tại một tổ chức tín dụng được phép. Việc góp vốn đầu tư, việc chuyển vốn đầu tư gốc, lợi nhuận và các khoản thu hợp pháp khác phải thực hiện thông qua tài khoản này.
 
 2. Các nguồn thu hợp pháp của nhà đầu tư nước ngoài từ hoạt động đầu tư trực tiếp nước ngoài tại Việt Nam được sử dụng để tái đầu tư, chuyển ra nước ngoài.
@@ -381,8 +367,6 @@ Khi được phép đầu tư trực tiếp ra nước ngoài, người cư trú
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Ngoại tệ mua tại tổ chức tín dụng được phép;
 
@@ -424,7 +408,7 @@ UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại h
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 Việc Chính phủ vay, ủy quyền cho tổ chức khác thực hiện vay, trả nợ nước ngoài; bảo lãnh cho các khoản vay nước ngoài thực hiện theo quy định của pháp luật về quản lý nợ công và các quy định khác của pháp luật có liên quan.
+Việc Chính phủ vay, ủy quyền cho tổ chức khác thực hiện vay, trả nợ nước ngoài; bảo lãnh cho các khoản vay nước ngoài thực hiện theo quy định của pháp luật về quản lý nợ công và các quy định khác của pháp luật có liên quan.
 
 ##### Điều 17. Vay, trả nợ nước ngoài của người cư trú19
 
@@ -458,8 +442,6 @@ _07/VBHN-VPQH · Chương III > Mục 4_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 2. Tổ chức kinh tế thực hiện cho vay ra nước ngoài, trừ việc xuất khẩu hàng hóa, dịch vụ trả chậm; bảo lãnh cho người không cư trú khi được Thủ tướng Chính phủ cho phép.
 
 Ngân hàng Nhà nước Việt Nam hướng dẫn việc thực hiện mở và sử dụng tài khoản, chuyển vốn ra và thu hồi nợ nước ngoài, đăng ký cho vay, thu hồi nợ nước ngoài và các giao dịch chuyển vốn khác có liên quan đến hoạt động cho vay, thu hồi nợ nước ngoài của các tổ chức kinh tế.
@@ -487,8 +469,6 @@ _07/VBHN-VPQH · Chương IV_
 Trên lãnh thổ Việt Nam, mọi giao dịch, thanh toán, niêm yết, quảng cáo, báo giá, định giá, ghi giá trong hợp đồng, thỏa thuận và các hình thức tương tự khác của người cư trú, người không cư trú không được thực hiện bằng ngoại hối, trừ các trường hợp được phép theo quy định của Ngân hàng Nhà nước Việt Nam.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ##### Điều 23. Mở và sử dụng tài khoản22
 
@@ -521,8 +501,6 @@ Người không cư trú là tổ chức, cá nhân có đồng Việt Nam từ 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ##### Điều 25a. Sử dụng đồng Việt Nam của người cư trú là cá nhân nước ngoài24
 
@@ -566,8 +544,6 @@ Tên chương này được sửa đổi theo quy định tại khoản 18 Đi�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 3. Các đối tượng tham gia thị trường ngoại tệ của Việt Nam được thực hiện các loại hình giao dịch theo thông lệ quốc tế khi đáp ứng các điều kiện do Ngân hàng Nhà nước Việt Nam quy định.
 
 ##### Điều 29. Hoạt động của Ngân hàng Nhà nước Việt Nam trên thị trường ngoại tệ
@@ -606,7 +582,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 4.30Vàng do Ngân hàng Nhà nước Việt Nam quản lý.
+4.30Vàng do Ngân hàng Nhà nước Việt Nam quản lý.
 
 5.31Các loại ngoại hối khác của Nhà nước.
 
@@ -650,8 +626,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 22 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Pháp lệnh số 06/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 ##### Điều 35a. Sử dụng Dự trữ ngoại hối nhà nước34
 
 _07/VBHN-VPQH · Chương VI_
@@ -691,8 +665,6 @@ Tên chương này được sửa đổi theo quy định tại khoản 26 Đi�
 Điều này được bãi bỏ theo quy định tại Điều 2 của Pháp lệnh số 06/2013/
 
 UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 1. Chấp hành nghiêm túc và hướng dẫn khách hàng thực hiện nghiêm túc các quy định về quản lý ngoại hối và các quy định khác của pháp luật có liên quan.
 
@@ -734,8 +706,6 @@ _07/VBHN-VPQH · Chương VIII_
 
 1. Ngân hàng Nhà nước Việt Nam có trách nhiệm ban hành, thanh tra, kiểm tra việc chấp hành chế độ thông tin báo cáo, phân tích, dự báo và công bố thông tin về hoạt động ngoại hối.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 2. Ngân hàng Nhà nước Việt Nam chủ trì phối hợp với các bộ, ngành thu thập thông tin, số liệu nhằm phục vụ công tác quản lý ngoại hối của Nhà nước và lập cán cân thanh toán quốc tế.
 
 Tổ chức tín dụng được phép có trách nhiệm báo cáo các thông tin liên quan đến hoạt động ngoại hối cho Ngân hàng Nhà nước Việt Nam theo quy định của Ngân hàng Nhà nước Việt Nam.
@@ -759,8 +729,6 @@ _07/VBHN-VPQH · Chương IX_
 1. Việc khiếu nại quyết định hành chính, hành vi hành chính và tố cáo những hành vi vi phạm pháp luật về hoạt động ngoại hối được thực hiện theo quy định của pháp luật về khiếu nại, tố cáo.
 
 2. Trong thời gian khiếu nại hoặc khởi kiện, tổ chức, cá nhân bị xử phạt vi phạm hành chính vẫn phải thi hành quyết định xử phạt; khi có quyết định giải quyết khiếu nại của cơ quan nhà nước có thẩm quyền hoặc bản án, quyết định của Tòa án đã có hiệu lực pháp luật thì thi hành theo quyết định giải quyết khiếu nại của cơ quan nhà nước có thẩm quyền hoặc theo bản án, quyết định của Tòa án.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ### Chương X. ĐIỀU KHOẢN THI HÀNH38
 

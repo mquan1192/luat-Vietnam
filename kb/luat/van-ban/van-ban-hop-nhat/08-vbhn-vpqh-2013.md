@@ -46,8 +46,6 @@ fetched_at: 2026-12-13T06:06:53.406370815+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:54:34 +07:00 CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -72,7 +70,7 @@ Văn phòng Quốc hội là cơ quan giúp việc của Quốc hội, có chứ
 
 “Căn cứ Luật tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11;
 
-Trên cơ sở Tờ trình số 319/TTr-VPQH ngày 22 tháng 02 năm 2013 của Chủ nhiệm Văn phòng Quốc hội về Đề án đổi mới Văn phòng Quốc hội để nâng cao chất lượng, hiệu quả hoạt động và ý kiến của các thành viên Ủy ban thường vụ Quốc hội;” CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 của Hội đồng dân tộc, các Ủy ban của Quốc hội, các Ban của Ủy ban thường vụ Quốc hội.
+Trên cơ sở Tờ trình số 319/TTr-VPQH ngày 22 tháng 02 năm 2013 của Chủ nhiệm Văn phòng Quốc hội về Đề án đổi mới Văn phòng Quốc hội để nâng cao chất lượng, hiệu quả hoạt động và ý kiến của các thành viên Ủy ban thường vụ Quốc hội;” của Hội đồng dân tộc, các Ủy ban của Quốc hội, các Ban của Ủy ban thường vụ Quốc hội.
 
 ##### Điều 2. Nhiệm vụ của Văn phòng Quốc hội
 
@@ -92,7 +90,7 @@ Trên cơ sở Tờ trình số 319/TTr-VPQH ngày 22 tháng 02 năm 2013 của 
 
 8.2 Nghiên cứu, phục vụ Ủy ban thường vụ Quốc hội chỉ đạo, điều hòa, phối hợp hoạt động của Hội đồng dân tộc, các Ủy ban của Quốc hội; giúp Chủ tịch Quốc hội giữ mối liên hệ với các đại biểu Quốc hội; bảo đảm điều kiện hoạt động của các đại biểu Quốc hội và Đoàn đại biểu Quốc hội; tạo điều kiện kinh phí và Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Nghị quyết số 618/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Nghị quyết số 417/2003/NQUBTVQH11 về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội, có hiệu lực kể từ ngày 01 tháng 9 năm 2013.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 các điều kiện vật chất cần thiết cho đại biểu Quốc hội trong việc trình dự án luật, pháp lệnh và kiến nghị về luật, pháp lệnh.
+các điều kiện vật chất cần thiết cho đại biểu Quốc hội trong việc trình dự án luật, pháp lệnh và kiến nghị về luật, pháp lệnh.
 
 9. Phục vụ hoạt động của Chủ tịch Quốc hội và các Phó Chủ tịch Quốc hội, các Ủy viên Ủy ban thường vụ Quốc hội. Phục vụ Ủy ban thường vụ Quốc hội trong việc điều hành công việc chung của Quốc hội, bảo đảm việc thực hiện Nội quy kỳ họp Quốc hội, các Quy chế hoạt động của các cơ quan của Quốc hội, của đại biểu Quốc hội và Đoàn đại biểu Quốc hội.
 
@@ -109,8 +107,6 @@ CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 các điều kiện vật chất cần
 15.3 Tổ chức và quản lý công tác thông tin, báo chí, xuất bản, thư viện, bảo tàng, ứng dụng công nghệ thông tin phục vụ hoạt động của Quốc hội, Ủy ban thường vụ Quốc hội, Hội đồng dân tộc, các Ủy ban của Quốc hội, các Ban thuộc Ủy ban thường vụ Quốc hội và đại biểu Quốc hội.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Nghị quyết số 618/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Nghị quyết số 417/2003/ NQ-UBTVQH11 về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội, có hiệu lực kể từ ngày 01 tháng 9 năm 2013.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 16. Giúp Ủy ban thường vụ Quốc hội trong việc giữ mối quan hệ với Chủ tịch nước, Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao và các cơ quan, tổ chức hữu quan.
 
@@ -136,7 +132,7 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của
 
 NQ-UBTVQH11 về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội, có hiệu lực kể từ ngày 01 tháng 9 năm 2013.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 Những vụ, đơn vị tương đương cấp vụ có nhiều mảng công tác hoặc nhiều khối công việc được thành lập phòng.
+Những vụ, đơn vị tương đương cấp vụ có nhiều mảng công tác hoặc nhiều khối công việc được thành lập phòng.
 
 2. Thẩm quyền quyết định thành lập mới, tổ chức lại hoặc giải thể vụ, đơn vị, phòng được quy định như sau:
 
@@ -171,8 +167,6 @@ i) Vụ khoa học, công nghệ và môi trường;
 k) Vụ đối ngoại.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Nghị quyết số 618/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Nghị quyết số 417/2003/NQUBTVQH11 về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội, có hiệu lực kể từ ngày 01 tháng 9 năm 2013.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Các vụ, đơn vị tương đương cấp vụ trực tiếp giúp việc các Ban thuộc Ủy ban thường vụ Quốc hội bao gồm:
 
@@ -222,7 +216,7 @@ d) Các đơn vị sự nghiệp công lập khác được thành lập theo qu
 
 Chủ nhiệm Văn phòng Quốc hội là người đứng đầu Văn phòng Quốc hội, chịu trách nhiệm trước Ủy ban thường vụ Quốc hội về công tác của Văn phòng Quốc hội. Thường trực Hội đồng dân tộc, Thường trực các Ủy ban của Quốc hội và Trưởng các Ban của Ủy ban thường vụ Quốc hội chịu trách nhiệm trước Ủy ban thường vụ Quốc hội về công tác của Văn phòng Quốc hội đối với những vấn đề có liên quan. Các Phó Chủ nhiệm Văn phòng Quốc hội giúp Chủ nhiệm Văn phòng Quốc hội thực hiện nhiệm vụ theo phân công của Chủ nhiệm Văn phòng Quốc hội.
 
-Vụ trưởng, thủ trưởng đơn vị tương đương cấp vụ điều hành công việc của vụ hoặc của đơn vị mình. Giúp vụ trưởng, thủ trưởng đơn vị tương đương cấp CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 vụ có thể có một hoặc nhiều phó vụ trưởng hoặc phó thủ trưởng đơn vị tương đương cấp vụ.
+Vụ trưởng, thủ trưởng đơn vị tương đương cấp vụ điều hành công việc của vụ hoặc của đơn vị mình. Giúp vụ trưởng, thủ trưởng đơn vị tương đương cấp vụ có thể có một hoặc nhiều phó vụ trưởng hoặc phó thủ trưởng đơn vị tương đương cấp vụ.
 
 Trưởng phòng điều hành công việc của phòng, giúp trưởng phòng có thể có một hoặc hai phó trưởng phòng.
 
@@ -247,8 +241,6 @@ Hàng năm Thường trực Hội đồng dân tộc, Thường trực các Ủy
 2. Việc tuyển chọn cán bộ, công chức, bổ nhiệm, cách chức vụ trưởng, phó vụ trưởng và các chức vụ tương đương; trưởng phòng, phó trưởng phòng và các chức vụ tương đương đối với các vụ trực tiếp giúp việc Hội đồng dân tộc, các Ủy ban của Quốc hội và các Ban của Ủy ban thường vụ Quốc hội do Thường trực Hội đồng dân tộc, Thường trực các Ủy ban và Trưởng các ban phối hợp với Chủ nhiệm Văn phòng Quốc hội quyết định; Chủ nhiệm Văn phòng Quốc hội ra quyết định.
 
 Thường trực Hội đồng dân tộc, Thường trực các Ủy ban và Trưởng các Ban phối hợp với Chủ nhiệm Văn phòng Quốc hội trong công tác quản lý và thực hiện các chế độ, chính sách đối với cán bộ, công chức thuộc các vụ trực tiếp giúp việc Hội đồng dân tộc, các Ủy ban và các Ban.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 3. Việc tuyển chọn, quản lý, thực hiện các chế độ chính sách đối với cán bộ, công chức; bổ nhiệm, miễn nhiệm vụ trưởng, phó vụ trưởng và các chức vụ tương đương, trưởng phòng, phó trưởng phòng và các chức vụ tương đương thuộc các vụ, đơn vị phục vụ chung do Chủ nhiệm Văn phòng Quốc hội quyết định.
 
@@ -282,7 +274,7 @@ Viện trưởng Viện Nghiên cứu lập pháp quy định cụ thể về ch
 
 1. Nghị quyết này có hiệu lực từ ngày 01 tháng 9 năm 2013.
 
-2. Thường trực Hội đồng dân tộc, Thường trực Ủy ban của Quốc hội, Trưởng Ban thuộc Ủy ban thường vụ Quốc hội, Viện trưởng Viện Nghiên cứu lập pháp thuộc Ủy ban thường vụ Quốc hội và Chủ nhiệm Văn phòng Quốc hội có trách nhiệm thi hành Nghị quyết này.” CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
+2. Thường trực Hội đồng dân tộc, Thường trực Ủy ban của Quốc hội, Trưởng Ban thuộc Ủy ban thường vụ Quốc hội, Viện trưởng Viện Nghiên cứu lập pháp thuộc Ủy ban thường vụ Quốc hội và Chủ nhiệm Văn phòng Quốc hội có trách nhiệm thi hành Nghị quyết này.”
 
 1. Nghị quyết này thay thế Nghị quyết số 02-NQ/UBTVQH9 ngày 17-10-1992 của Ủy ban thường vụ Quốc hội khóa IX; các quy định trái với Nghị quyết này đều bãi bỏ.
 

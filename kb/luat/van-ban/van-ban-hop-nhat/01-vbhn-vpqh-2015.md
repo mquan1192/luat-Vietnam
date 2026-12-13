@@ -129,8 +129,6 @@ fetched_at: 2026-12-13T06:05:24.512761220+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 10.08.2015 15:49:14 +07:00 CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -171,7 +169,7 @@ Luật tổ chức chính quyền địa phương số 77/2015/QH13 có căn c�
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật tổ chức chính quyền địa phương.” CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
+Quốc hội ban hành Luật tổ chức chính quyền địa phương.”
 
 2. Đô thị mới là đô thị dự kiến hình thành trong tương lai theo định hướng quy hoạch tổng thể hệ thống đô thị quốc gia, được đầu tư xây dựng từng bước đạt các tiêu chí của đô thị theo quy định của pháp luật.
 
@@ -196,8 +194,6 @@ Quốc hội ban hành Luật tổ chức chính quyền địa phương.” CÔ
 12. Kiến trúc đô thị là tổ hợp các vật thể trong đô thị, bao gồm các công trình kiến trúc, kỹ thuật, nghệ thuật, quảng cáo mà sự tồn tại, hình ảnh, kiểu dáng của chúng chi phối hoặc ảnh hưởng trực tiếp đến cảnh quan đô thị.
 
 13. Không gian đô thị là không gian bao gồm các vật thể kiến trúc đô thị, cây xanh, mặt nước trong đô thị có ảnh hưởng trực tiếp đến cảnh quan đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 14. Cảnh quan đô thị là không gian cụ thể có nhiều hướng quan sát ở trong đô thị như không gian trước tổ hợp kiến trúc, quảng trường, đường phố, hè, đường đi bộ, công viên, thảm thực vật, vườn cây, vườn hoa, đồi, núi, gò đất, đảo, cù lao, triền đất tự nhiên, dải đất ven bờ biển, mặt hồ, mặt sông, kênh, rạch trong đô thị và không gian sử dụng chung thuộc đô thị.
 
@@ -235,7 +231,7 @@ _01/VBHN-VPQH · Chương I_
 
 Tổ chức, cá nhân khi thực hiện các chương trình, kế hoạch đầu tư xây dựng phát triển đô thị, quy hoạch chuyên ngành trong phạm vi đô thị, kế hoạch sử dụng Điều này được sửa đổi, bổ sung theo quy định tại Điều 140 của Luật tổ chức chính quyền địa phương số 77/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015 đất đô thị, quản lý thực hiện các dự án đầu tư xây dựng trong đô thị, thực hiện quản lý không gian, kiến trúc, cảnh quan đô thị hoặc thực hiện các hoạt động khác có liên quan đến quy hoạch đô thị phải tuân thủ quy hoạch đô thị đã được phê duyệt và Quy chế quản lý quy hoạch, kiến trúc đô thị.
+đất đô thị, quản lý thực hiện các dự án đầu tư xây dựng trong đô thị, thực hiện quản lý không gian, kiến trúc, cảnh quan đô thị hoặc thực hiện các hoạt động khác có liên quan đến quy hoạch đô thị phải tuân thủ quy hoạch đô thị đã được phê duyệt và Quy chế quản lý quy hoạch, kiến trúc đô thị.
 
 ##### Điều 6. Yêu cầu đối với quy hoạch đô thị
 
@@ -268,8 +264,6 @@ Việc lập, thẩm định và phê duyệt quy hoạch đô thị phải theo
 3. Lập đồ án quy hoạch đô thị.
 
 4. Thẩm định và phê duyệt đồ án quy hoạch đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 ##### Điều 8. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân trong việc tham gia ý kiến và giám sát hoạt động quy hoạch đô thị
 
@@ -310,8 +304,6 @@ _01/VBHN-VPQH · Chương I_
 1. Việc lập quy hoạch đô thị phải do tổ chức tư vấn thực hiện. Tổ chức tư vấn lập quy hoạch đô thị được lựa chọn thông qua hình thức chỉ định hoặc thi tuyển.
 
 2. Chính phủ quy định cụ thể hình thức chỉ định, thi tuyển để lựa chọn tổ chức tư vấn lập quy hoạch đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 ##### Điều 12. Kinh phí cho công tác lập và tổ chức thực hiện quy hoạch đô thị
 
@@ -360,8 +352,6 @@ _01/VBHN-VPQH · Chương I_
 6. Tổ chức, quản lý hoạt động đào tạo, bồi dưỡng nguồn nhân lực, nghiên cứu, ứng dụng khoa học và công nghệ trong hoạt động quy hoạch đô thị.
 
 7. Hợp tác quốc tế trong hoạt động quy hoạch đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 8. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động quy hoạch đô thị.
 
@@ -413,8 +403,6 @@ cung cấp sai thông tin về quy hoạch đô thị.
 
 11. Cản trở, gây khó khăn cho việc lập và thực hiện quy hoạch đô thị.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 ### Chương II. LẬP QUY HOẠCH ĐÔ THỊ
 
 #### Mục 1. TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ
@@ -451,8 +439,6 @@ _01/VBHN-VPQH · Chương II > Mục 1_
 
 2. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tổ chức lập quy hoạch chung thành phố trực thuộc Trung ương, quy hoạch chung đô thị mới, quy hoạch chuyên ngành hạ tầng kỹ thuật thành phố trực thuộc Trung ương, quy hoạch phân khu và quy hoạch chi tiết các khu vực có phạm vi liên quan đến địa giới hành chính của hai quận, huyện trở lên, khu vực trong đô thị mới và khu vực có ý nghĩa quan trọng, trừ quy hoạch đô thị quy định tại khoản 1 và khoản 7 Điều này.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 3. Ủy ban nhân dân thành phố thuộc tỉnh, thị xã tổ chức lập quy hoạch chung thành phố thuộc tỉnh, thị xã; quy hoạch phân khu, quy hoạch chi tiết trong phạm vi địa giới hành chính do mình quản lý, trừ quy hoạch đô thị quy định tại các khoản 1, 2 và 7 Điều này.
 
 4. Ủy ban nhân dân quận tổ chức lập quy hoạch phân khu, quy hoạch chi tiết trong phạm vi địa giới hành chính do mình quản lý, trừ quy hoạch đô thị quy định tại các khoản 1, 2 và 7 Điều này.
@@ -485,8 +471,6 @@ _01/VBHN-VPQH · Chương II > Mục 2_
 
 1. Việc lấy ý kiến cơ quan, tổ chức, cá nhân có liên quan được thực hiện bằng hình thức gửi hồ sơ, tài liệu hoặc tổ chức hội nghị, hội thảo. Cơ quan, tổ chức được lấy ý kiến có trách nhiệm trả lời bằng văn bản.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 2. Việc lấy ý kiến cộng đồng dân cư về nhiệm vụ và đồ án quy hoạch chung được thực hiện thông qua lấy ý kiến của đại diện cộng đồng dân cư bằng hình thức phát phiếu điều tra, phỏng vấn. Đại diện cộng đồng dân cư có trách nhiệm tổng hợp ý kiến của cộng đồng dân cư theo quy định của pháp luật về thực hiện dân chủ ở cơ sở.
 
 3. Việc lấy ý kiến cộng đồng dân cư về nhiệm vụ và đồ án quy hoạch phân khu và quy hoạch chi tiết được thực hiện bằng phiếu góp ý thông qua hình thức trưng bày công khai hoặc giới thiệu phương án quy hoạch trên phương tiện thông tin đại chúng.
@@ -514,8 +498,6 @@ _01/VBHN-VPQH · Chương II > Mục 3_
 3. Nhiệm vụ quy hoạch chi tiết phải xác định giới hạn về chỉ tiêu sử dụng đất, dân số; yêu cầu, nguyên tắc về tổ chức không gian kiến trúc, hạ tầng xã hội, hạ tầng kỹ thuật trong khu vực lập quy hoạch, bảo đảm phù hợp với quy hoạch chung, quy hoạch phân khu đã được phê duyệt và khu vực xung quanh; yêu cầu đánh giá môi trường chiến lược.
 
 4. Trường hợp quy hoạch để cải tạo, chỉnh trang đô thị, nhiệm vụ quy hoạch phải xác định yêu cầu nghiên cứu để bảo đảm đô thị hoặc khu vực lập quy hoạch phát triển cân bằng, ổn định, giữ gìn được không gian kiến trúc và nét đặc trưng của đô thị, nâng cao điều kiện sống của người dân.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 5. Trường hợp quy hoạch đô thị mới, khu đô thị mới, nhiệm vụ quy hoạch phải xác định yêu cầu nghiên cứu để bảo đảm sự đồng bộ và hoàn thiện về hệ thống công trình hạ tầng xã hội, hạ tầng kỹ thuật trong đô thị và kết nối hạ tầng kỹ thuật bên ngoài đô thị, có không gian kiến trúc và môi trường sống hiện đại.
 
@@ -555,7 +537,7 @@ chương trình ưu tiên đầu tư và nguồn lực thực hiện.
 
 _01/VBHN-VPQH · Chương II > Mục 4_
 
-1. Nội dung đồ án quy hoạch chung thành phố thuộc tỉnh, thị xã bao gồm việc xác định mục tiêu, động lực phát triển, quy mô dân số, đất đai, chỉ tiêu về hạ tầng xã hội, hạ tầng kỹ thuật; mô hình phát triển, định hướng phát triển không gian nội thị và khu vực ngoại thị, trung tâm chính trị - hành chính, dịch vụ, thương mại, CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015 văn hóa, giáo dục, đào tạo, y tế, công viên cây xanh, thể dục, thể thao cấp đô thị;
+1. Nội dung đồ án quy hoạch chung thành phố thuộc tỉnh, thị xã bao gồm việc xác định mục tiêu, động lực phát triển, quy mô dân số, đất đai, chỉ tiêu về hạ tầng xã hội, hạ tầng kỹ thuật; mô hình phát triển, định hướng phát triển không gian nội thị và khu vực ngoại thị, trung tâm chính trị - hành chính, dịch vụ, thương mại, văn hóa, giáo dục, đào tạo, y tế, công viên cây xanh, thể dục, thể thao cấp đô thị;
 
 quy hoạch hệ thống công trình hạ tầng kỹ thuật khung trên mặt đất, trên cao và ngầm dưới đất; đánh giá môi trường chiến lược; kế hoạch ưu tiên đầu tư và nguồn lực thực hiện.
 
@@ -589,8 +571,6 @@ _01/VBHN-VPQH · Chương II > Mục 4_
 
 4. Đồ án quy hoạch chung đô thị mới đã được phê duyệt là cơ sở để lập quy hoạch phân khu, quy hoạch chi tiết các khu vực và lập dự án đầu tư hạ tầng kỹ thuật khung trong đô thị mới.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 ##### Điều 29. Đồ án quy hoạch phân khu
 
 _01/VBHN-VPQH · Chương II > Mục 4_
@@ -623,7 +603,7 @@ _01/VBHN-VPQH · Chương II > Mục 4_
 
 1. Khi lập quy hoạch để cải tạo, chỉnh trang đô thị phải đánh giá hiện trạng sử dụng đất, công trình hạ tầng xã hội, hạ tầng kỹ thuật, các yếu tố về văn hóa - xã hội, môi trường của đô thị, của khu vực lập quy hoạch để có giải pháp bổ sung, điều chỉnh hợp lý nhằm khai thác, sử dụng tiết kiệm, hiệu quả đất đô thị, bảo đảm yêu cầu sử dụng về hạ tầng xã hội và hạ tầng kỹ thuật; giữ gìn, phát huy được bản sắc, không gian kiến trúc và cảnh quan đô thị.
 
-2. Khi lập quy hoạch khu đô thị mới phải bảo đảm nguyên tắc sử dụng đất hợp lý, tiết kiệm, tận dụng hiệu quả hệ thống hạ tầng hiện có, gắn kết chặt chẽ giữa khu vực phát triển mới và đô thị hiện có; bảo đảm sự đồng bộ và hoàn thiện về hệ thống CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015 các công trình hạ tầng xã hội, hạ tầng kỹ thuật và dịch vụ đô thị; hài hòa giữa các khu vực phát triển mới với các khu vực dân cư hiện có; bảo vệ tài nguyên thiên nhiên và gìn giữ bản sắc của các khu vực.
+2. Khi lập quy hoạch khu đô thị mới phải bảo đảm nguyên tắc sử dụng đất hợp lý, tiết kiệm, tận dụng hiệu quả hệ thống hạ tầng hiện có, gắn kết chặt chẽ giữa khu vực phát triển mới và đô thị hiện có; bảo đảm sự đồng bộ và hoàn thiện về hệ thống các công trình hạ tầng xã hội, hạ tầng kỹ thuật và dịch vụ đô thị; hài hòa giữa các khu vực phát triển mới với các khu vực dân cư hiện có; bảo vệ tài nguyên thiên nhiên và gìn giữ bản sắc của các khu vực.
 
 3. Việc lập quy hoạch chi tiết trục đường mới trong đô thị phải bảo đảm các yêu cầu sau:
 
@@ -650,8 +630,6 @@ _01/VBHN-VPQH · Chương II > Mục 4_
 2. Nội dung thiết kế đô thị trong đồ án quy hoạch phân khu bao gồm việc xác định chỉ tiêu khống chế về khoảng lùi, cảnh quan đô thị dọc các trục đường chính, khu trung tâm; các khu vực không gian mở, các công trình điểm nhấn và từng ô phố cho khu vực thiết kế.
 
 3. Nội dung thiết kế đô thị trong đồ án quy hoạch chi tiết bao gồm việc xác định các công trình điểm nhấn trong khu vực quy hoạch theo các hướng tầm nhìn, tầng cao xây dựng công trình cho từng lô đất và cho toàn khu vực; khoảng lùi của công trình trên từng đường phố và ngã phố; xác định hình khối, màu sắc, hình thức kiến trúc chủ đạo của các công trình kiến trúc; hệ thống cây xanh, mặt nước, quảng trường.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 4. Nội dung thiết kế đô thị của đồ án thiết kế đô thị riêng bao gồm việc xác định tầng cao xây dựng cho từng công trình; khoảng lùi của công trình trên từng đường phố và ngã phố; xác định màu sắc, vật liệu, hình thức, chi tiết kiến trúc của các công trình và các vật thể kiến trúc khác; tổ chức cây xanh công cộng, sân vườn, cây xanh đường phố và mặt nước.
 
@@ -688,8 +666,6 @@ e) Khu vực bảo tồn, tôn tạo công trình kiến trúc, di tích lịch 
 a) Ranh giới, phạm vi, tính chất khu vực quy hoạch;
 
 b) Vị trí, ranh giới, tính chất, quy mô các khu chức năng trong khu vực quy hoạch; chỉ tiêu về mật độ xây dựng, hệ số sử dụng đất và chiều cao tối đa, tối thiểu, cốt xây dựng đối với từng ô phố; chỉ giới đường đỏ, chỉ giới xây dựng, cốt xây dựng và các yêu cầu cụ thể về kỹ thuật đối với từng tuyến đường; phạm vi bảo vệ, hành lang an toàn công trình hạ tầng kỹ thuật;
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 c) Các trục không gian chính, các điểm nhấn của đô thị;
 
@@ -733,8 +709,6 @@ Quy hoạch hạ tầng kỹ thuật đô thị được lập cho các đối t
 
 4. Thoát nước thải đô thị.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 5. Cấp năng lượng và chiếu sáng đô thị.
 
 6. Thông tin liên lạc.
@@ -766,8 +740,6 @@ _01/VBHN-VPQH · Chương II > Mục 5_
 _01/VBHN-VPQH · Chương II > Mục 5_
 
 1. Đồ án quy hoạch chuyên ngành hạ tầng kỹ thuật quy định tại khoản 2 Điều 18 của Luật này được lập cho từng đối tượng hạ tầng kỹ thuật trên phạm vi toàn đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 2. Nội dung đồ án quy hoạch chuyên ngành hạ tầng kỹ thuật phải bảo đảm các quy định tại Điều 37 và Điều 39 của Luật này và phù hợp với đồ án quy hoạch chung của thành phố trực thuộc trung ương đã được phê duyệt.
 
@@ -808,8 +780,6 @@ _01/VBHN-VPQH · Chương II > Mục 6_
 _01/VBHN-VPQH · Chương III_
 
 1. Bộ Xây dựng thẩm định nhiệm vụ và đồ án quy hoạch đô thị thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 2. Cơ quan quản lý quy hoạch đô thị cấp tỉnh thẩm định nhiệm vụ và đồ án quy hoạch đô thị thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cùng cấp, trừ nhiệm vụ quy hoạch chi tiết các khu vực thuộc dự án đầu tư xây dựng được cấp giấy phép quy hoạch.
 
@@ -855,8 +825,6 @@ _01/VBHN-VPQH · Chương III_
 
 a) Quy hoạch chung thành phố trực thuộc Trung ương, quy hoạch chung thành phố thuộc tỉnh là đô thị loại I, quy hoạch chung đô thị mới có quy mô dân số dự báo tương đương với đô thị loại III trở lên và đô thị mới có phạm vi quy hoạch liên quan đến địa giới hành chính của hai tỉnh trở lên;
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 b) Quy hoạch chuyên ngành hạ tầng kỹ thuật của thành phố trực thuộc Trung ương là đô thị loại đặc biệt;
 
 c) Quy hoạch chung, quy hoạch phân khu, quy hoạch chi tiết của khu vực có ý nghĩa đặc biệt quan trọng về chính trị, kinh tế - xã hội, văn hóa, lịch sử, của quốc gia theo quy định của Chính phủ;
@@ -879,7 +847,7 @@ c) Quy hoạch phân khu thuộc đô thị loại đặc biệt và loại I; q
 
 6. Ủy ban nhân dân thành phố, thị xã, thị trấn có trách nhiệm báo cáo Hội đồng nhân dân cùng cấp về quy hoạch chung đô thị trước khi quy hoạch này được cơ quan nhà nước có thẩm quyền phê duyệt.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015 Cơ quan tổ chức lập quy hoạch đô thị có trách nhiệm phối hợp với Ủy ban nhân dân thành phố, thị xã, thị trấn trong việc báo cáo Hội đồng nhân dân cùng cấp về quy hoạch chung đô thị của thành phố, thị xã, thị trấn.
+Cơ quan tổ chức lập quy hoạch đô thị có trách nhiệm phối hợp với Ủy ban nhân dân thành phố, thị xã, thị trấn trong việc báo cáo Hội đồng nhân dân cùng cấp về quy hoạch chung đô thị của thành phố, thị xã, thị trấn.
 
 7. Chính phủ quy định cụ thể trình tự, thủ tục phê duyệt nhiệm vụ và đồ án quy hoạch đô thị.
 
@@ -916,8 +884,6 @@ Quy hoạch đô thị chỉ được điều chỉnh khi có một trong các t
 1. Có sự điều chỉnh về chiến lược, quy hoạch tổng thể phát triển kinh tế - xã hội, quốc phòng, an ninh, Định hướng quy hoạch tổng thể hệ thống đô thị quốc gia, quy hoạch xây dựng vùng, quy hoạch đô thị cấp trên và địa giới hành chính làm ảnh hưởng lớn đến tính chất, chức năng, quy mô của đô thị hoặc khu vực lập quy hoạch.
 
 2. Hình thành các dự án trọng điểm có ý nghĩa quốc gia làm ảnh hưởng lớn đến sử dụng đất, môi trường, bố cục không gian kiến trúc đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 3. Quy hoạch đô thị không thực hiện được hoặc việc triển khai thực hiện gây ảnh hưởng xấu đến sự phát triển kinh tế - xã hội, quốc phòng, an ninh, an sinh xã hội và môi trường sinh thái, di tích lịch sử, văn hóa được xác định thông qua việc rà soát, đánh giá thực hiện quy hoạch đô thị và ý kiến cộng đồng.
 
@@ -957,8 +923,6 @@ _01/VBHN-VPQH · Chương IV_
 
 1. Cơ quan có trách nhiệm tổ chức lập quy hoạch đô thị báo cáo cơ quan có thẩm quyền phê duyệt quy hoạch đô thị để xin chấp thuận về chủ trương điều chỉnh tổng thể quy hoạch đô thị.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 2. Sau khi được cơ quan có thẩm quyền chấp thuận về chủ trương, việc tổ chức lập, thẩm định, phê duyệt nhiệm vụ và đồ án quy hoạch điều chỉnh tổng thể các quy hoạch đô thị, công bố quy hoạch đô thị đã được điều chỉnh thực hiện theo quy định tại các điều 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 33, 35, 37, 39, 41, 42, 43, 44, 48, 53 và 54 của Luật này.
 
 ##### Điều 51. Trình tự tiến hành điều chỉnh cục bộ quy hoạch đô thị
@@ -988,8 +952,6 @@ _01/VBHN-VPQH · Chương IV_
 _01/VBHN-VPQH · Chương V > Mục 1_
 
 1. Trong thời hạn 30 ngày, kể từ ngày được phê duyệt, đồ án quy hoạch đô thị phải được công bố công khai bằng các hình thức sau đây:
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 a) Trưng bày thường xuyên, liên tục bản vẽ, mô hình tại trụ sở cơ quan quản lý nhà nước các cấp có liên quan về quy hoạch đô thị, trung tâm triển lãm và thông tin về quy hoạch đô thị và tại khu vực được lập quy hoạch;
 
@@ -1027,7 +989,7 @@ _01/VBHN-VPQH · Chương V > Mục 1_
 
 1. Cơ quan quản lý quy hoạch đô thị các cấp căn cứ vào đồ án quy hoạch đô thị được duyệt và Quy định quản lý theo đồ án quy hoạch đô thị, thiết kế đô thị đã được ban hành để cấp chứng chỉ quy hoạch cho tổ chức, cá nhân khi có yêu cầu.
 
-2. Nội dung của chứng chỉ quy hoạch bao gồm các thông tin về ranh giới của lô đất, chức năng sử dụng đất, diện tích, chỉ giới đường đỏ và chỉ giới xây dựng, CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015 mật độ xây dựng, hệ số sử dụng đất, cốt xây dựng, chiều cao tối đa, chiều cao tối thiểu xây dựng công trình; các thông tin về kiến trúc, hệ thống hạ tầng kỹ thuật, bảo vệ môi trường và các quy định khác.
+2. Nội dung của chứng chỉ quy hoạch bao gồm các thông tin về ranh giới của lô đất, chức năng sử dụng đất, diện tích, chỉ giới đường đỏ và chỉ giới xây dựng, mật độ xây dựng, hệ số sử dụng đất, cốt xây dựng, chiều cao tối đa, chiều cao tối thiểu xây dựng công trình; các thông tin về kiến trúc, hệ thống hạ tầng kỹ thuật, bảo vệ môi trường và các quy định khác.
 
 3. Thời hạn hiệu lực của chứng chỉ quy hoạch theo thời hạn hiệu lực của đồ án quy hoạch đô thị đã được phê duyệt.
 
@@ -1062,8 +1024,6 @@ _01/VBHN-VPQH · Chương V > Mục 2_
 1. Chủ sở hữu các vật thể kiến trúc có ảnh hưởng đến không gian, kiến trúc, cảnh quan đô thị phải có trách nhiệm bảo vệ, duy trì trong quá trình khai thác, sử dụng bảo đảm mỹ quan, an toàn, hài hòa với không gian xung quanh.
 
 2. Việc xây mới, cải tạo, chỉnh trang, sửa chữa và phá bỏ vật thể kiến trúc, cây xanh trong khu vực công cộng, khuôn viên công trình và nhà ở có ảnh hưởng đến không gian, kiến trúc, cảnh quan đô thị phải xin phép cơ quan quản lý có thẩm quyền.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 3. Trước khi lập dự án đầu tư xây dựng công trình có quy mô lớn, có ý nghĩa và vị trí quan trọng trong đô thị phải thi tuyển thiết kế kiến trúc.
 
@@ -1113,8 +1073,6 @@ _01/VBHN-VPQH · Chương V > Mục 3_
 
 1. Ủy ban nhân dân cấp có thẩm quyền có trách nhiệm tổ chức giải phóng mặt bằng đối với khu vực đã được xác định trong quy hoạch dành cho việc xây dựng công trình hạ tầng kỹ thuật và công trình hạ tầng xã hội phục vụ lợi ích công cộng để thực hiện quy hoạch chi tiết đã được phê duyệt và công bố.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 2. Việc thu hồi quỹ đất và bồi thường cho người có đất bị thu hồi được thực hiện theo quy định của pháp luật về đất đai. Khi thực hiện thu hồi quỹ đất, người sử dụng đất được bồi thường các tài sản đã tạo lập hợp pháp trước khi công bố công khai quy hoạch chi tiết đã được phê duyệt.
 
 3. Ủy ban nhân dân các cấp tạo điều kiện thuận lợi để bảo đảm cho nhà đầu tư thực hiện đúng quy hoạch và kế hoạch đầu tư.
@@ -1138,8 +1096,6 @@ _01/VBHN-VPQH · Chương V > Mục 4_
 2. Quỹ đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật được xác định trong quy hoạch đô thị phải được sử dụng đúng mục đích, không được lấn chiếm hoặc chuyển đổi mục đích sử dụng.
 
 3. Ủy ban nhân dân các cấp có trách nhiệm quản lý đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật đô thị.
-
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
 
 ##### Điều 64. Quản lý xây dựng hệ thống hạ tầng kỹ thuật đô thị đối với các đô thị cũ, đô thị cải tạo
 
@@ -1181,8 +1137,6 @@ _01/VBHN-VPQH · Chương V > Mục 4_
 
 5. Chính phủ quy định cụ thể việc quản lý không gian ngầm.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 ##### Điều 68. Quản lý cây xanh, công viên, cảnh quan tự nhiên và mặt nước
 
 _01/VBHN-VPQH · Chương V > Mục 4_
@@ -1223,8 +1177,6 @@ _01/VBHN-VPQH · Chương V > Mục 5_
 
 a) Trường hợp quy định tại khoản 1 Điều 52 của Luật này;
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 b) Dự án đầu tư xây dựng công trình tập trung tại khu vực trong đô thị chưa có quy hoạch phân khu, quy hoạch chi tiết;
 
 c) Dự án đầu tư xây dựng công trình riêng lẻ tại khu vực trong đô thị chưa có quy hoạch chi tiết hoặc chưa có thiết kế đô thị, trừ nhà ở.
@@ -1259,8 +1211,6 @@ _01/VBHN-VPQH · Chương V > Mục 5_
 
 3. Quy mô dự án khu đô thị mới phải được xác định trên nguyên tắc bảo đảm phù hợp với yêu cầu phát triển thực tế của đô thị, mục đích đầu tư, khả năng tổ chức thực hiện dự án của chủ đầu tư và hiệu quả xã hội.
 
-CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
-
 4. Ủy ban nhân dân thành phố, thị xã có trách nhiệm tổ chức thực hiện việc đầu tư xây dựng các công trình hạ tầng kỹ thuật ngoài hàng rào dự án khu đô thị mới để đảm bảo sự kết nối, lưu thông thuận tiện giữa khu đô thị mới với khu vực xung quanh và với các khu chức năng khác trong đô thị.
 
 5. Khi thực hiện các dự án xây dựng khu đô thị mới, khu dân cư, khu nhà ở, Ủy ban nhân dân các cấp và chủ đầu tư dự án được xác định trong quyết định đầu tư của cấp có thẩm quyền phải dành quỹ đất thích hợp để đầu tư phát triển nhà ở xã hội theo quy định của pháp luật.
@@ -1287,7 +1237,7 @@ Luật tổ chức Hội đồng nhân dân và Ủy ban nhân dân số 11/2003
 
 Điều 143. Quy định chi tiết và hướng dẫn thi hành
 
-Ủy ban thường vụ Quốc hội, Chính phủ quy định chi tiết các điều, khoản được giao trong Luật và hướng dẫn việc thi hành Luật.” CÔNG BÁO/Số 887 + 888/Ngày 04-8-2015
+Ủy ban thường vụ Quốc hội, Chính phủ quy định chi tiết các điều, khoản được giao trong Luật và hướng dẫn việc thi hành Luật.”
 
 ##### Điều 74. Hiệu lực thi hành
 

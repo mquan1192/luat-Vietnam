@@ -56,8 +56,6 @@ fetched_at: 2026-12-13T06:06:56.407270210+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 17.03.2015 15:26:07 +07:00 CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc LUẬT Thuế giá trị gia tăng Luật thuế giá trị gia tăng số 13/2008/QH12 ngày 03 tháng 6 năm 2008 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2009, được sửa đổi, bổ sung bởi:
@@ -92,7 +90,7 @@ Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12.” CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12.”
 
 ##### Điều 4. Người nộp thuế
 
@@ -130,8 +128,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 c) Kinh doanh chứng khoán bao gồm: môi giới chứng khoán; tự doanh chứng khoán; bảo lãnh phát hành chứng khoán; tư vấn đầu tư chứng khoán; lưu ký chứng khoán; quản lý quỹ đầu tư chứng khoán; quản lý danh mục đầu tư chứng khoán;
 
 dịch vụ tổ chức thị trường của sở giao dịch chứng khoán hoặc trung tâm giao dịch chứng khoán; hoạt động kinh doanh chứng khoán khác theo quy định của pháp luật về chứng khoán;
@@ -164,7 +160,7 @@ h) Bán tài sản bảo đảm của khoản nợ của tổ chức mà Nhà n�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 sách in bằng chữ dân tộc thiểu số và tranh, ảnh, áp phích tuyên truyền cổ động, kể cả dưới dạng băng hoặc đĩa ghi tiếng, ghi hình, dữ liệu điện tử; tiền, in tiền.
+sách in bằng chữ dân tộc thiểu số và tranh, ảnh, áp phích tuyên truyền cổ động, kể cả dưới dạng băng hoặc đĩa ghi tiếng, ghi hình, dữ liệu điện tử; tiền, in tiền.
 
 16. Vận chuyển hành khách công cộng bằng xe buýt, xe điện.
 
@@ -186,7 +182,7 @@ chuyển nhượng quyền sở hữu trí tuệ theo quy định của Luật s
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 23.8 Sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác.
+23.8 Sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác.
 
 24. Sản phẩm nhân tạo dùng để thay thế cho bộ phận cơ thể của người bệnh;
 
@@ -220,7 +216,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 môi trường (nếu có). Giá nhập tại cửa khẩu được xác định theo quy định về giá tính thuế hàng nhập khẩu;
+môi trường (nếu có). Giá nhập tại cửa khẩu được xác định theo quy định về giá tính thuế hàng nhập khẩu;
 
 c) Đối với hàng hóa, dịch vụ dùng để trao đổi, tiêu dùng nội bộ, biếu, tặng cho là giá tính thuế giá trị gia tăng của hàng hóa, dịch vụ cùng loại hoặc tương đương tại thời điểm phát sinh các hoạt động này;
 
@@ -249,8 +245,6 @@ Giá thanh toán 1 + thuế suất của hàng hóa, dịch vụ (%)
 2. Giá tính thuế đối với hàng hóa, dịch vụ quy định tại khoản 1 Điều này bao gồm cả khoản phụ thu và phí thu thêm mà cơ sở kinh doanh được hưởng.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 3. Giá tính thuế được xác định bằng đồng Việt Nam. Trường hợp người nộp thuế có doanh thu bằng ngoại tệ thì phải quy đổi ra đồng Việt Nam theo tỷ giá giao dịch bình quân trên thị trường ngoại tệ liên ngân hàng do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm phát sinh doanh thu để xác định giá tính thuế.
 
@@ -294,8 +288,6 @@ e) Mủ cao su sơ chế; nhựa thông sơ chế; lưới, dây giềng và s�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 g) Thực phẩm tươi sống; lâm sản chưa qua chế biến, trừ gỗ, măng và sản phẩm quy định tại khoản 1 Điều 5 của Luật này;
 
 h) Đường; phụ phẩm trong sản xuất đường, bao gồm gỉ đường, bã mía, bã bùn;
@@ -336,8 +328,6 @@ a) Số thuế giá trị gia tăng phải nộp theo phương pháp khấu tr�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 b) Số thuế giá trị gia tăng đầu ra bằng tổng số thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng.
 
 Thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng bằng giá tính thuế của hàng hóa, dịch vụ chịu thuế bán ra nhân với thuế suất thuế giá trị gia tăng của hàng hóa, dịch vụ đó.
@@ -369,8 +359,6 @@ a) Đối tượng áp dụng:
 - Doanh nghiệp, hợp tác xã có doanh thu hàng năm dưới mức ngưỡng doanh thu một tỷ đồng, trừ trường hợp đăng ký tự nguyện áp dụng phương pháp khấu trừ thuế quy định tại khoản 2 Điều 10 của Luật này;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 - Hộ, cá nhân kinh doanh;
 
@@ -404,8 +392,6 @@ trường hợp không hạch toán riêng được thì thuế đầu vào đư
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 c) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ bán cho tổ chức, cá nhân sử dụng nguồn vốn viện trợ nhân đạo, viện trợ không hoàn lại được khấu trừ toàn bộ;
 
 d) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử dụng cho hoạt động tìm kiếm, thăm dò, phát triển mỏ dầu, khí được khấu trừ toàn bộ;
@@ -432,8 +418,6 @@ Trường hợp cơ sở kinh doanh đã đăng ký nộp thuế giá trị gia 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 2. Cơ sở kinh doanh trong tháng, quý có hàng hóa, dịch vụ xuất khẩu nếu có số thuế giá trị gia tăng đầu vào chưa được khấu trừ từ ba trăm triệu đồng trở lên thì được hoàn thuế giá trị gia tăng theo tháng, quý.
 
 3. Cơ sở kinh doanh nộp thuế giá trị gia tăng theo phương pháp khấu trừ thuế được hoàn thuế giá trị gia tăng khi chuyển đổi sở hữu, chuyển đổi doanh nghiệp, sáp nhập, hợp nhất, chia, tách, giải thể, phá sản, chấm dứt hoạt động có số thuế giá trị gia tăng nộp thừa hoặc số thuế giá trị gia tăng đầu vào chưa được khấu trừ hết.
@@ -457,8 +441,6 @@ _05/VBHN-VPQH · Chương III_
 1. Việc mua bán hàng hóa, dịch vụ phải có hóa đơn, chứng từ theo quy định của pháp luật và các quy định sau đây:
 
 a) Cơ sở kinh doanh nộp thuế theo phương pháp khấu trừ thuế sử dụng hóa đơn giá trị gia tăng; hóa đơn phải được ghi đầy đủ, đúng nội dung quy định, bao gồm cả khoản phụ thu, phí thu thêm (nếu có). Trường hợp bán hàng hóa, dịch vụ chịu thuế giá trị gia tăng mà trên hóa đơn giá trị gia tăng không ghi khoản thuế giá trị gia tăng thì thuế giá trị gia tăng đầu ra được xác định bằng giá thanh toán ghi trên hóa đơn nhân với thuế suất thuế giá trị gia tăng, trừ trường hợp quy định tại khoản 2 Điều này;
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 b) Cơ sở kinh doanh nộp thuế theo phương pháp tính trực tiếp trên giá trị gia tăng sử dụng hóa đơn bán hàng.
 
@@ -515,8 +497,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

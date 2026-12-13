@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214610",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214610&classid=1",
+  "fetched_at": "2026-12-13T11:33:56.665485174Z",
+  "page_sha256": "7ba634dcf4e0b89423e9102562973c7a20976ea19559d104b8b44e3b7d4b9c60",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "69/2025/QH15",
+    "Trích yếu": "Luật Hóa chất"
+  },
+  "files": [
+    {
+      "name": "69qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69qh.signed.pdf",
+      "path": "raw/vanban/214610/69qh.signed.pdf",
+      "sha256": "181ecc84b5a0556cfc290177adf6d34a609d9c89fe9e6964485a109d38f79fe9",
+      "bytes": 1428969,
+      "content_type": "application/pdf"
+    }
+  ]
+}

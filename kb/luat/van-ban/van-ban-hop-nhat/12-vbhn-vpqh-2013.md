@@ -184,8 +184,6 @@ fetched_at: 2026-12-13T06:06:46.406288665+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 25.03.2015 09:45:37 +07:00 CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc LUẬT Kinh doanh bảo hiểm Luật kinh doanh bảo hiểm số 24/2000/QH10 ngày 09 tháng 12 năm 2000 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 4 năm 2001, được sửa đổi, bổ sung bởi:
@@ -220,7 +218,7 @@ Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm số 24/2000/QH10.” CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm số 24/2000/QH10.”
 
 2. Trong trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác với quy định của Luật này thì áp dụng quy định của điều ước quốc tế đó.
 
@@ -250,8 +248,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 9. Quyền lợi có thể được bảo hiểm là quyền sở hữu, quyền chiếm hữu, quyền sử dụng, quyền tài sản; quyền, nghĩa vụ nuôi dưỡng, cấp dưỡng đối với đối tượng được bảo hiểm.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 10. Sự kiện bảo hiểm là sự kiện khách quan do các bên thỏa thuận hoặc pháp luật quy định mà khi sự kiện đó xảy ra thì doanh nghiệp bảo hiểm phải trả tiền bảo hiểm cho người thụ hưởng hoặc bồi thường cho người được bảo hiểm.
 
 11. Phí bảo hiểm là khoản tiền mà bên mua bảo hiểm phải đóng cho doanh nghiệp bảo hiểm theo thời hạn và phương thức do các bên thỏa thuận trong hợp đồng bảo hiểm.
@@ -277,8 +273,6 @@ CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 4. Bảo đảm của Nhà nước đối với kinh doanh bảo hiểm
 
@@ -319,8 +313,6 @@ c) Bảo hiểm tử kỳ;
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 d) Bảo hiểm hỗn hợp;
 
@@ -378,8 +370,6 @@ a) Bảo hiểm trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm
 
 b) Bảo hiểm trách nhiệm nghề nghiệp đối với hoạt động tư vấn pháp luật;
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 c) Bảo hiểm trách nhiệm nghề nghiệp của doanh nghiệp môi giới bảo hiểm;
 
 d) Bảo hiểm cháy, nổ.
@@ -413,8 +403,6 @@ a) Cấu kết giữa các doanh nghiệp bảo hiểm hoặc giữa doanh nghi�
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 b) Can thiệp trái pháp luật vào việc lựa chọn doanh nghiệp bảo hiểm;
 
@@ -453,8 +441,6 @@ b) Hợp đồng bảo hiểm tài sản;
 c) Hợp đồng bảo hiểm trách nhiệm dân sự.
 
 3. Hợp đồng bảo hiểm hàng hải được áp dụng theo quy định của Bộ luật hàng hải; đối với những vấn đề mà Bộ luật hàng hải không quy định thì áp dụng theo quy định của Luật này.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 4. Những vấn đề liên quan đến hợp đồng bảo hiểm không quy định trong Chương này được áp dụng theo quy định của Bộ luật dân sự và các quy định khác của pháp luật có liên quan.
 
@@ -508,8 +494,6 @@ Trách nhiệm bảo hiểm phát sinh khi có một trong những trường h�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 ##### Điều 16. Điều khoản loại trừ trách nhiệm bảo hiểm
 
 _12/VBHN-VPQH · Chương II > Mục 1_
@@ -553,8 +537,6 @@ a) Giải thích cho bên mua bảo hiểm về các điều kiện, điều kho
 quyền, nghĩa vụ của bên mua bảo hiểm;
 
 b) Cấp cho bên mua bảo hiểm giấy chứng nhận bảo hiểm, đơn bảo hiểm ngay sau khi giao kết hợp đồng bảo hiểm;
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 c) Trả tiền bảo hiểm kịp thời cho người thụ hưởng hoặc bồi thường cho người được bảo hiểm khi xảy ra sự kiện bảo hiểm;
 
@@ -600,8 +582,6 @@ d) Thông báo cho doanh nghiệp bảo hiểm về việc xảy ra sự kiện 
 
 e) Các nghĩa vụ khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 ##### Điều 19. Trách nhiệm cung cấp thông tin
 
 _12/VBHN-VPQH · Chương II > Mục 1_
@@ -633,8 +613,6 @@ Trong trường hợp doanh nghiệp bảo hiểm không chấp nhận giảm ph
 _12/VBHN-VPQH · Chương II > Mục 1_
 
 Trong trường hợp hợp đồng bảo hiểm có điều khoản không rõ ràng thì điều khoản đó được giải thích theo hướng có lợi cho bên mua bảo hiểm.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 22. Hợp đồng bảo hiểm vô hiệu
 
@@ -682,8 +660,6 @@ _12/VBHN-VPQH · Chương II > Mục 1_
 
 Điều 23 của Luật này, doanh nghiệp bảo hiểm vẫn phải chịu trách nhiệm bồi thường cho người được bảo hiểm khi sự kiện bảo hiểm xảy ra trong thời gian gia hạn đóng phí; bên mua bảo hiểm vẫn phải đóng phí bảo hiểm cho đến hết thời gian gia hạn theo thỏa thuận trong hợp đồng bảo hiểm. Quy định này không áp dụng đối với hợp đồng bảo hiểm con người.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 4. Hậu quả pháp lý của việc chấm dứt hợp đồng bảo hiểm trong các trường hợp khác được thực hiện theo quy định của Bộ luật dân sự và các quy định khác của pháp luật có liên quan.
 
 ##### Điều 25. Sửa đổi, bổ sung hợp đồng bảo hiểm
@@ -720,7 +696,7 @@ _12/VBHN-VPQH · Chương II > Mục 1_
 
 2. Trong trường hợp bên mua bảo hiểm chứng minh được rằng bên mua bảo hiểm không biết thời điểm xảy ra sự kiện bảo hiểm thì thời hạn quy định tại khoản 1 Điều này được tính từ ngày bên mua bảo hiểm biết việc xảy ra sự kiện bảo hiểm đó.
 
-3. Trong trường hợp người thứ ba yêu cầu bên mua bảo hiểm bồi thường về những thiệt hại thuộc trách nhiệm bảo hiểm theo thỏa thuận trong hợp đồng bảo CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013 hiểm thì thời hạn quy định tại khoản 1 Điều này được tính từ ngày người thứ ba yêu cầu.
+3. Trong trường hợp người thứ ba yêu cầu bên mua bảo hiểm bồi thường về những thiệt hại thuộc trách nhiệm bảo hiểm theo thỏa thuận trong hợp đồng bảo hiểm thì thời hạn quy định tại khoản 1 Điều này được tính từ ngày người thứ ba yêu cầu.
 
 ##### Điều 29. Thời hạn trả tiền bảo hiểm hoặc bồi thường
 
@@ -766,8 +742,6 @@ _12/VBHN-VPQH · Chương II > Mục 2_
 
 2. Trong bảo hiểm sức khỏe con người, doanh nghiệp bảo hiểm phải trả tiền bảo hiểm cho người được bảo hiểm trong phạm vi số tiền bảo hiểm, căn cứ vào chi phí khám bệnh, chữa bệnh, phục hồi sức khỏe của người được bảo hiểm do bệnh tật hoặc tai nạn gây ra và thỏa thuận trong hợp đồng bảo hiểm.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 ##### Điều 34. Thông báo tuổi trong bảo hiểm nhân thọ
 
 _12/VBHN-VPQH · Chương II > Mục 2_
@@ -792,7 +766,7 @@ _12/VBHN-VPQH · Chương II > Mục 2_
 
 2. Trong trường hợp phí bảo hiểm được đóng nhiều lần và bên mua bảo hiểm đã đóng một hoặc một số lần phí bảo hiểm nhưng không thể đóng được các khoản phí bảo hiểm tiếp theo thì sau thời hạn 60 ngày, kể từ ngày gia hạn đóng phí, doanh nghiệp bảo hiểm có quyền đơn phương đình chỉ thực hiện hợp đồng, bên mua bảo hiểm không có quyền đòi lại khoản phí bảo hiểm đã đóng nếu thời gian đã đóng phí bảo hiểm dưới hai năm, trừ trường hợp các bên có thỏa thuận khác.
 
-3. Trong trường hợp bên mua bảo hiểm đã đóng phí bảo hiểm từ hai năm trở lên mà doanh nghiệp bảo hiểm đơn phương đình chỉ thực hiện hợp đồng theo quy định tại khoản 2 Điều này thì doanh nghiệp bảo hiểm phải trả cho bên mua bảo CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013 hiểm giá trị hoàn lại của hợp đồng bảo hiểm, trừ trường hợp các bên có thỏa thuận khác.
+3. Trong trường hợp bên mua bảo hiểm đã đóng phí bảo hiểm từ hai năm trở lên mà doanh nghiệp bảo hiểm đơn phương đình chỉ thực hiện hợp đồng theo quy định tại khoản 2 Điều này thì doanh nghiệp bảo hiểm phải trả cho bên mua bảo hiểm giá trị hoàn lại của hợp đồng bảo hiểm, trừ trường hợp các bên có thỏa thuận khác.
 
 4. Các bên có thể thỏa thuận khôi phục hiệu lực hợp đồng bảo hiểm đã bị đơn phương đình chỉ thực hiện theo quy định tại khoản 2 Điều này trong thời hạn hai năm, kể từ ngày bị đình chỉ và bên mua bảo hiểm đã đóng số phí bảo hiểm còn thiếu.
 
@@ -834,8 +808,6 @@ b) Người được bảo hiểm chết hoặc bị thương tật vĩnh viễn
 
 c) Người được bảo hiểm chết do bị thi hành án tử hình.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 2. Trong trường hợp một hoặc một số người thụ hưởng cố ý gây ra cái chết hay thương tật vĩnh viễn cho người được bảo hiểm, doanh nghiệp bảo hiểm vẫn phải trả tiền bảo hiểm cho những người thụ hưởng khác theo thỏa thuận trong hợp đồng bảo hiểm.
 
 3. Trong những trường hợp quy định tại khoản 1 Điều này, doanh nghiệp bảo hiểm phải trả cho bên mua bảo hiểm giá trị hoàn lại của hợp đồng bảo hiểm hoặc toàn bộ số phí bảo hiểm đã đóng sau khi đã trừ các chi phí hợp lý có liên quan; nếu bên mua bảo hiểm chết thì số tiền trả lại được giải quyết theo quy định của pháp luật về thừa kế.
@@ -871,8 +843,6 @@ _12/VBHN-VPQH · Chương II > Mục 3_
 1. Hợp đồng bảo hiểm tài sản dưới giá trị là hợp đồng trong đó số tiền bảo hiểm thấp hơn giá thị trường của tài sản được bảo hiểm tại thời điểm giao kết hợp đồng.
 
 2. Trong trường hợp hợp đồng bảo hiểm tài sản dưới giá trị được giao kết, doanh nghiệp bảo hiểm chỉ chịu trách nhiệm bồi thường theo tỷ lệ giữa số tiền bảo hiểm và giá thị trường của tài sản được bảo hiểm tại thời điểm giao kết hợp đồng.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 44. Hợp đồng bảo hiểm trùng
 
@@ -912,8 +882,6 @@ c) Trả tiền bồi thường.
 
 2. Trong trường hợp doanh nghiệp bảo hiểm và bên mua bảo hiểm không thỏa thuận được về hình thức bồi thường thì việc bồi thường sẽ được thực hiện bằng tiền.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 3. Trong trường hợp bồi thường theo quy định tại điểm b và điểm c khoản 1 Điều này, doanh nghiệp bảo hiểm có quyền thu hồi tài sản bị thiệt hại sau khi đã thay thế hoặc bồi thường toàn bộ theo giá thị trường của tài sản.
 
 ##### Điều 48. Giám định tổn thất
@@ -942,7 +910,7 @@ _12/VBHN-VPQH · Chương II > Mục 3_
 
 2. Doanh nghiệp bảo hiểm có quyền kiểm tra các điều kiện bảo đảm an toàn cho đối tượng bảo hiểm hoặc khuyến nghị, yêu cầu người được bảo hiểm áp dụng các biện pháp đề phòng, hạn chế rủi ro.
 
-3. Trong trường hợp người được bảo hiểm không thực hiện các biện pháp bảo đảm an toàn cho đối tượng bảo hiểm thì doanh nghiệp bảo hiểm có quyền ấn định CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013 một thời hạn để người được bảo hiểm thực hiện các biện pháp đó; nếu hết thời hạn này mà các biện pháp bảo đảm an toàn vẫn không được thực hiện thì doanh nghiệp bảo hiểm có quyền tăng phí bảo hiểm hoặc đơn phương đình chỉ thực hiện hợp đồng bảo hiểm.
+3. Trong trường hợp người được bảo hiểm không thực hiện các biện pháp bảo đảm an toàn cho đối tượng bảo hiểm thì doanh nghiệp bảo hiểm có quyền ấn định một thời hạn để người được bảo hiểm thực hiện các biện pháp đó; nếu hết thời hạn này mà các biện pháp bảo đảm an toàn vẫn không được thực hiện thì doanh nghiệp bảo hiểm có quyền tăng phí bảo hiểm hoặc đơn phương đình chỉ thực hiện hợp đồng bảo hiểm.
 
 4. Doanh nghiệp bảo hiểm có thể áp dụng các biện pháp phòng ngừa để bảo đảm an toàn cho đối tượng bảo hiểm khi được sự đồng ý của bên mua bảo hiểm hoặc của cơ quan nhà nước có thẩm quyền.
 
@@ -981,8 +949,6 @@ _12/VBHN-VPQH · Chương II > Mục 4_
 1. Trong phạm vi số tiền bảo hiểm, doanh nghiệp bảo hiểm phải trả cho người được bảo hiểm những khoản tiền mà theo quy định của pháp luật người được bảo hiểm có trách nhiệm bồi thường cho người thứ ba.
 
 2. Ngoài việc trả tiền bồi thường theo quy định tại khoản 1 Điều này, doanh nghiệp bảo hiểm còn phải trả các chi phí liên quan đến việc giải quyết tranh chấp về trách nhiệm đối với người thứ ba và lãi phải trả cho người thứ ba do người được bảo hiểm chậm trả tiền bồi thường theo chỉ dẫn của doanh nghiệp bảo hiểm.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 3. Tổng số tiền bồi thường của doanh nghiệp bảo hiểm quy định tại khoản 1 và khoản 2 Điều này không vượt quá số tiền bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm.
 
@@ -1032,8 +998,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 a) Kinh doanh bảo hiểm, kinh doanh tái bảo hiểm;
 
 b) Đề phòng, hạn chế rủi ro, tổn thất;
@@ -1080,8 +1044,6 @@ Các điều kiện để được cấp giấy phép thành lập và hoạt đ
 
 4. Người quản trị, người điều hành có năng lực quản lý, chuyên môn, nghiệp vụ về bảo hiểm.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 5. 10 Tổ chức, cá nhân tham gia góp vốn thành lập doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm phải có đủ năng lực tài chính và có bằng chứng để chứng minh nguồn tài chính hợp pháp khi tham gia góp vốn thành lập doanh nghiệp bảo hiểm.
 
 ##### Điều 64. Hồ sơ xin cấp giấy phép thành lập và hoạt động
@@ -1123,8 +1085,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 Sau khi được cấp giấy phép thành lập và hoạt động, doanh nghiệp bảo hiểm phải công bố nội dung hoạt động kinh doanh theo quy định của pháp luật.
 
 Khoản này được bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 68. Thu hồi giấy phép thành lập và hoạt động
 
@@ -1172,8 +1132,6 @@ g) 11 Chủ tịch Hội đồng quản trị, Tổng giám đốc (Giám đốc
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 h) 12 Chia, tách, sáp nhập, hợp nhất, giải thể, chuyển đổi hình thức doanh nghiệp, đầu tư ra nước ngoài.
 
 2. Trong thời hạn 30 ngày, kể từ ngày Bộ Tài chính chấp thuận việc thay đổi theo quy định tại khoản 1 Điều này, doanh nghiệp bảo hiểm phải công bố các nội dung thay đổi đã được chấp thuận theo quy định của pháp luật.
@@ -1216,8 +1174,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 a) Doanh nghiệp bảo hiểm có nguy cơ mất khả năng thanh toán;
 
 b) Doanh nghiệp bảo hiểm chia, tách, hợp nhất, sáp nhập, giải thể;
@@ -1258,8 +1214,6 @@ _12/VBHN-VPQH · Chương III > Mục 4_
 
 2. Doanh nghiệp bảo hiểm được coi là có đủ khả năng thanh toán khi đã trích lập đầy đủ dự phòng nghiệp vụ theo quy định tại Điều 96 của Luật này và có biên khả năng thanh toán không thấp hơn biên khả năng thanh toán tối thiểu theo quy định của Chính phủ.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 3. Biên khả năng thanh toán của doanh nghiệp bảo hiểm là phần chênh lệch giữa giá trị tài sản và các khoản nợ phải trả của doanh nghiệp bảo hiểm.
 
 ##### Điều 78. Báo cáo nguy cơ mất khả năng thanh toán
@@ -1299,8 +1253,6 @@ d) Đình chỉ những hoạt động có thể dẫn đến việc doanh nghi�
 đ) Yêu cầu doanh nghiệp bảo hiểm chuyển giao toàn bộ hợp đồng bảo hiểm của một hoặc một số nghiệp vụ bảo hiểm cho doanh nghiệp bảo hiểm khác;
 
 e) Tạm đình chỉ quyền quản trị, điều hành và yêu cầu doanh nghiệp bảo hiểm thay thế thành viên Hội đồng quản trị, Tổng giám đốc (Giám đốc), Phó Tổng giám đốc (Phó giám đốc) nếu xét thấy cần thiết;
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 g) Yêu cầu Hội đồng quản trị, Tổng giám đốc (Giám đốc) miễn nhiệm, đình chỉ công tác đối với những người có hành vi vi phạm pháp luật, không chấp hành phương án khôi phục khả năng thanh toán đã được chấp thuận;
 
@@ -1343,8 +1295,6 @@ c) Bị thu hồi giấy phép thành lập và hoạt động theo quy định 
 d) Các trường hợp khác theo quy định của pháp luật.
 
 2. Việc giải thể doanh nghiệp bảo hiểm phải được Bộ Tài chính chấp thuận bằng văn bản.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 83. Phá sản doanh nghiệp bảo hiểm
 
@@ -1393,8 +1343,6 @@ c)13 Có Chứng chỉ đại lý bảo hiểm do cơ sở đào tạo được 
 Bộ Tài chính quy định về chương trình, nội dung, hình thức đào tạo, việc cấp Chứng chỉ đại lý bảo hiểm.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 2. Tổ chức hoạt động đại lý bảo hiểm phải có đủ các điều kiện sau đây:
 
@@ -1445,8 +1393,6 @@ _12/VBHN-VPQH · Chương IV > Mục 2_
 Nội dung hoạt động môi giới bảo hiểm bao gồm:
 
 1. Cung cấp thông tin về loại hình bảo hiểm, điều kiện, điều khoản, phí bảo hiểm, doanh nghiệp bảo hiểm cho bên mua bảo hiểm.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 2. Tư vấn cho bên mua bảo hiểm trong việc đánh giá rủi ro, lựa chọn loại hình bảo hiểm, điều kiện, điều khoản, biểu phí bảo hiểm, doanh nghiệp bảo hiểm.
 
@@ -1502,8 +1448,6 @@ _12/VBHN-VPQH · Chương V_
 
 2. Chính phủ quy định mức tiền ký quỹ và cách thức sử dụng tiền ký quỹ.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 ##### Điều 96. Dự phòng nghiệp vụ
 
 _12/VBHN-VPQH · Chương V_
@@ -1541,8 +1485,6 @@ a) Mua trái phiếu Chính phủ;
 b) Mua cổ phiếu, trái phiếu doanh nghiệp;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 c) Kinh doanh bất động sản;
 
@@ -1592,8 +1534,6 @@ a) Khi xảy ra những diễn biến không bình thường trong hoạt độn
 
 b) Khi không bảo đảm các yêu cầu về tài chính theo quy định để thực hiện những cam kết với bên mua bảo hiểm.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 ##### Điều 104. Công khai báo cáo tài chính
 
 _12/VBHN-VPQH · Chương V_
@@ -1636,8 +1576,6 @@ _12/VBHN-VPQH · Chương VI_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 1. Doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm nước ngoài đã hoạt động năm năm trở lên;
 
 2. Doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm nước ngoài có quan hệ hợp tác với các cơ quan, tổ chức Việt Nam.
@@ -1677,8 +1615,6 @@ Hồ sơ xin cấp giấy phép đặt văn phòng đại diện doanh nghiệp 
 1. Đơn xin đặt văn phòng đại diện.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 2. Giấy phép thành lập và hoạt động của doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm nước ngoài nơi đóng trụ sở chính.
 
@@ -1720,8 +1656,6 @@ _12/VBHN-VPQH · Chương VI_
 
 1. Chính phủ quy định mức vốn pháp định của doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm có vốn đầu tư nước ngoài.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 2. Việc trích lập quỹ dự trữ bắt buộc và các quỹ dự trữ khác của doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm có vốn đầu tư nước ngoài được thực hiện theo quy định tại Điều 97 của Luật này.
 
 3. Thu, chi tài chính của doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm có vốn đầu tư nước ngoài được thực hiện theo quy định của pháp luật Việt Nam.
@@ -1755,8 +1689,6 @@ _12/VBHN-VPQH · Chương VI_
 3. Doanh nghiệp bảo hiểm 100% vốn đầu tư nước ngoài và bên nước ngoài trong doanh nghiệp bảo hiểm liên doanh; doanh nghiệp môi giới bảo hiểm 100% vốn đầu tư nước ngoài và bên nước ngoài trong doanh nghiệp môi giới bảo hiểm liên doanh được chuyển ra nước ngoài số tài sản còn lại của mình sau khi đã thanh lý, kết thúc hoạt động tại Việt Nam.
 
 4. Việc chuyển tiền và các tài sản khác ra nước ngoài quy định tại các khoản 1, 2 và 3 Điều này được thực hiện theo quy định của pháp luật Việt Nam.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 119. Các quy định khác
 
@@ -1793,8 +1725,6 @@ Nội dung quản lý nhà nước về kinh doanh bảo hiểm bao gồm:
 10. Thanh tra, kiểm tra hoạt động kinh doanh bảo hiểm; giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về kinh doanh bảo hiểm.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
 
 ##### Điều 121. Cơ quan quản lý nhà nước
 
@@ -1844,8 +1774,6 @@ Các hành vi vi phạm pháp luật về kinh doanh bảo hiểm bao gồm:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 61/2010/QH12 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
-
 7. Cung cấp thông tin, số liệu, báo cáo sai sự thật.
 
 8. Kinh doanh trong điều kiện không bảo đảm yêu cầu về tài chính, vi phạm quy định về vốn pháp định, dự trữ, ký quỹ, trích lập, quản lý và sử dụng dự phòng nghiệp vụ.
@@ -1886,7 +1814,7 @@ _12/VBHN-VPQH · Chương IX_
 
 2. Chính phủ quy định chi tiết và hướng dẫn các điều, khoản được giao trong Luật;
 
-hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước.” CÔNG BÁO/Số 467 + 468/Ngày 09-8-2013
+hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước.”
 
 1. Doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm đã thành lập và hoạt động theo quyết định thành lập, giấy phép thành lập, giấy phép đầu tư, giấy chứng nhận đủ tiêu chuẩn và điều kiện hoạt động kinh doanh bảo hiểm; văn phòng đại diện của doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm nước ngoài đã hoạt động theo giấy phép đặt văn phòng đại diện cấp trước ngày Luật này có hiệu lực thi hành không phải thực hiện các thủ tục xin cấp lại giấy phép.
 
@@ -1923,8 +1851,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

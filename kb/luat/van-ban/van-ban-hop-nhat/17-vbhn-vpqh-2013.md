@@ -115,8 +115,6 @@ fetched_at: 2026-12-13T06:06:33.401327715+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 14:48:11 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -151,7 +149,7 @@ Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy số 27/2001/QH10.” CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy số 27/2001/QH10.”
 
 ##### Điều 3. Giải thích từ ngữ
 
@@ -191,8 +189,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được bãi bỏ theo quy định tại khoản 1 Điều 2 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 3. Phải chuẩn bị sẵn sàng lực lượng, phương tiện, phương án và các điều kiện khác để khi có cháy xảy ra thì chữa cháy kịp thời, có hiệu quả.
 
 4. Mọi hoạt động phòng cháy và chữa cháy trước hết phải được thực hiện và giải quyết bằng lực lượng và phương tiện tại chỗ.
@@ -227,8 +223,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 �
 
 Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 c) Phối hợp với cơ quan, tổ chức và hộ gia đình khác trong việc bảo đảm điều kiện an toàn về phòng cháy và chữa cháy; quản lý chặt chẽ và sử dụng an toàn chất dễ gây cháy, nổ.
 
 3b.7 Cá nhân có trách nhiệm:
@@ -260,8 +254,6 @@ Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ##### Điều 7. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên
 
@@ -305,7 +297,7 @@ Nhà nước khuyến khích cơ quan, tổ chức và cá nhân tham gia bảo 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 Chính phủ quy định và công bố danh mục cơ sở có nguy hiểm về cháy, nổ;
+Chính phủ quy định và công bố danh mục cơ sở có nguy hiểm về cháy, nổ;
 
 điều kiện, mức phí bảo hiểm cháy, nổ; số tiền bảo hiểm tối thiểu.
 
@@ -351,8 +343,6 @@ _17/VBHN-VPQH · Chương I_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 2. Trong trường hợp xảy ra thảm họa cháy, Nhà nước Việt Nam kêu gọi sự giúp đỡ, hỗ trợ của các nước và các tổ chức quốc tế.
 
 Trong điều kiện khả năng của mình, Nhà nước Việt Nam sẵn sàng giúp đỡ, hỗ trợ các nước về phòng cháy và chữa cháy khi có yêu cầu.
@@ -389,7 +379,7 @@ Khoản này được bổ sung theo quy định tại khoản 8 Điều 1 của
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 7.19 Chiếm đoạt, hủy hoại, làm hư hỏng, tự ý thay đổi, di chuyển, che khuất phương tiện, thiết bị phòng cháy và chữa cháy, biển báo, biển chỉ dẫn; cản trở lối thoát nạn.
+7.19 Chiếm đoạt, hủy hoại, làm hư hỏng, tự ý thay đổi, di chuyển, che khuất phương tiện, thiết bị phòng cháy và chữa cháy, biển báo, biển chỉ dẫn; cản trở lối thoát nạn.
 
 8.20 Hành vi khác vi phạm quy định của pháp luật về phòng cháy và chữa cháy.
 
@@ -429,8 +419,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 d) Các yêu cầu khác phục vụ phòng cháy và chữa cháy;
 
 đ) Dự toán kinh phí cho các hạng mục phòng cháy và chữa cháy.
@@ -469,7 +457,7 @@ _17/VBHN-VPQH · Chương II_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 2.22 Phương tiện giao thông cơ giới có yêu cầu đặc biệt về bảo đảm an toàn phòng cháy và chữa cháy được đóng mới, hoán cải chỉ được cơ quan đăng kiểm cấp giấy chứng nhận đăng kiểm an toàn kỹ thuật và bảo vệ môi trường khi đã được duyệt thiết kế và nghiệm thu về phòng cháy và chữa cháy.
+2.22 Phương tiện giao thông cơ giới có yêu cầu đặc biệt về bảo đảm an toàn phòng cháy và chữa cháy được đóng mới, hoán cải chỉ được cơ quan đăng kiểm cấp giấy chứng nhận đăng kiểm an toàn kỹ thuật và bảo vệ môi trường khi đã được duyệt thiết kế và nghiệm thu về phòng cháy và chữa cháy.
 
 Chính phủ quy định loại phương tiện giao thông cơ giới có yêu cầu đặc biệt về bảo đảm an toàn phòng cháy và chữa cháy.
 
@@ -500,8 +488,6 @@ Khoản này được bổ sung theo quy định tại khoản 11 Điều 1 củ
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ##### Điều 20. Phòng cháy đối với cơ sở
 
@@ -545,8 +531,6 @@ _17/VBHN-VPQH · Chương II_
 
 Tên Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 1. Tại nơi khai thác dầu mỏ, khí đốt phải có các thiết bị phát hiện và xử lý rò rỉ khí cháy; phải có các phương án phòng cháy và chữa cháy cho từng công trình và cho cả cụm công trình liên hoàn.
 
 2.28 Kho chứa, hệ thống vận chuyển sản phẩm dầu mỏ, khí đốt, hóa chất nguy hiểm về cháy, nổ và công trình chế biến dầu mỏ, khí đốt, hóa chất nguy hiểm về cháy, nổ phải có hệ thống báo và xử lý nồng độ hơi, khí nguy hiểm dễ cháy, nổ;
@@ -575,7 +559,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 nhằm cứu người, tài sản khi có cháy xảy ra; trang bị hệ thống tự động phát hiện cháy, trang bị phương tiện, hệ thống chữa cháy bảo đảm khả năng tự chữa cháy; sử dụng vật liệu xây dựng khó cháy; không sử dụng vật liệu trang trí nội thất, vật liệu cách âm, cách nhiệt dễ cháy.
+nhằm cứu người, tài sản khi có cháy xảy ra; trang bị hệ thống tự động phát hiện cháy, trang bị phương tiện, hệ thống chữa cháy bảo đảm khả năng tự chữa cháy; sử dụng vật liệu xây dựng khó cháy; không sử dụng vật liệu trang trí nội thất, vật liệu cách âm, cách nhiệt dễ cháy.
 
 2. Công trình trên mặt nước có nguy hiểm về cháy, nổ phải có giải pháp chống cháy lan, phương án, lực lượng, phương tiện bảo đảm tự chữa cháy.
 
@@ -609,8 +593,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 
 
 Điều này được bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 c) Đội phòng cháy và chữa cháy chuyên ngành được trang bị phù hợp với đặc thù từng cơ sở;
 
 d) Các điều kiện bảo đảm an toàn về phòng cháy và chữa cháy khác.
@@ -640,8 +622,6 @@ Tại bệnh viện, trường học, khách sạn, nhà nghỉ, vũ trường, 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ##### Điều 27a. Phòng, chống cháy, nổ đối với cơ sở sản xuất, kho vũ khí, vật liệu nổ và công cụ hỗ trợ36
 
@@ -674,8 +654,6 @@ c) Vi phạm nghiêm trọng quy định về phòng cháy và chữa cháy đã
 4. Chính phủ quy định phạm vi của việc tạm đình chỉ, đình chỉ hoạt động, thời hạn tạm đình chỉ hoạt động và cơ quan có thẩm quyền quyết định tạm đình chỉ, đình chỉ hoạt động.
 
 Điều này được bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ### Chương III. CHỮA CHÁY
 
@@ -717,8 +695,6 @@ Phương tiện thông tin liên lạc phải được ưu tiên để phục v�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 ##### Điều 33. Trách nhiệm chữa cháy và tham gia chữa cháy
 
 _17/VBHN-VPQH · Chương III_
@@ -755,8 +731,6 @@ _17/VBHN-VPQH · Chương III_
 
 Khoản này được bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 2. Lực lượng, phương tiện khi làm nhiệm vụ chữa cháy có các quyền ưu tiên sau đây:
 
 a) Lực lượng, phương tiện của Cảnh sát phòng cháy và chữa cháy được sử dụng còi, đèn, cờ ưu tiên và tín hiệu đặc biệt khác; ưu tiên đi trên đường giao thông theo quy định của pháp luật;
@@ -787,8 +761,6 @@ Cụm từ “ấp, bản, tổ dân phố” được bỏ theo quy định t�
 
 Cụm từ “trưởng ấp, trưởng bản, tổ trưởng tổ dân phố” được bỏ theo quy định tại khoản 2 Điều 2 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 d) Cháy rừng nếu chủ rừng là cơ quan, tổ chức thì người đứng đầu cơ quan, tổ chức hoặc người được ủy quyền là người chỉ huy chữa cháy, trưởng thôn43 tại nơi xảy ra cháy có trách nhiệm tham gia chỉ huy chữa cháy; nếu chủ rừng là hộ gia đình hoặc cá nhân thì trưởng thôn44 hoặc người được ủy quyền tại nơi xảy ra cháy là người chỉ huy chữa cháy.
 
 Người đứng đầu đơn vị kiểm lâm hoặc người được ủy quyền tại nơi xảy ra cháy có trách nhiệm tham gia chỉ huy chữa cháy;
@@ -818,8 +790,6 @@ Người chỉ huy chữa cháy quy định tại các điểm a, b, c và d kho
 Cụm từ “trưởng ấp, trưởng bản” được bỏ theo quy định tại khoản 2 Điều 2 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Cụm từ “trưởng ấp, trưởng bản” được bỏ theo quy định tại khoản 2 Điều 2 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 3. Mọi người phải chấp hành mệnh lệnh của người chỉ huy chữa cháy. Người chỉ huy chữa cháy phải chịu trách nhiệm trước pháp luật về quyết định của mình.
 
@@ -854,8 +824,6 @@ _17/VBHN-VPQH · Chương III_
 1. Lực lượng công an có trách nhiệm tổ chức bảo vệ, khám nghiệm hiện trường, điều tra vụ cháy; cơ quan, tổ chức, hộ gia đình và cá nhân nơi xảy ra cháy có trách nhiệm tham gia bảo vệ hiện trường vụ cháy, cung cấp thông tin xác thực về vụ cháy cho cơ quan nhà nước có thẩm quyền.
 
 2. Cảnh sát phòng cháy và chữa cháy có trách nhiệm lập hồ sơ vụ cháy, đánh giá hiệu quả chữa cháy, tham gia khám nghiệm hiện trường và xác định nguyên nhân gây ra cháy.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ##### Điều 42. Chữa cháy trụ sở cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
 
@@ -894,8 +862,6 @@ _17/VBHN-VPQH · Chương IV_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 2. Tại cơ sở phải thành lập đội phòng cháy và chữa cháy cơ sở. Đội phòng cháy và chữa cháy cơ sở do người đứng đầu cơ quan, tổ chức quyết định thành lập, quản lý.
 
@@ -937,7 +903,7 @@ _17/VBHN-VPQH · Chương IV_
 
 1. Lực lượng dân phòng, phòng cháy và chữa cháy cơ sở, phòng cháy và chữa cháy chuyên ngành được huấn luyện, bồi dưỡng nghiệp vụ về phòng cháy và chữa Điều này được sửa đổi, bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 cháy; chịu sự chỉ đạo, kiểm tra, hướng dẫn về chuyên môn, nghiệp vụ của cơ quan Cảnh sát phòng cháy và chữa cháy; chịu sự điều động của cấp có thẩm quyền để tham gia hoạt động phòng cháy và chữa cháy.
+cháy; chịu sự chỉ đạo, kiểm tra, hướng dẫn về chuyên môn, nghiệp vụ của cơ quan Cảnh sát phòng cháy và chữa cháy; chịu sự điều động của cấp có thẩm quyền để tham gia hoạt động phòng cháy và chữa cháy.
 
 2. Lực lượng dân phòng, phòng cháy và chữa cháy cơ sở, phòng cháy và chữa cháy chuyên ngành được hưởng chế độ, chính sách trong thời gian huấn luyện, bồi dưỡng nghiệp vụ và khi trực tiếp chữa cháy.
 
@@ -975,8 +941,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 28 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 29 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 2. Tổ chức tuyên truyền, phổ biến pháp luật; hướng dẫn xây dựng phong trào toàn dân tham gia hoạt động phòng cháy và chữa cháy; huấn luyện, bồi dưỡng nghiệp vụ, kiến thức về phòng cháy và chữa cháy.
 
 3. Thực hiện các biện pháp phòng cháy; thẩm định, phê duyệt thiết kế và nghiệm thu về phòng cháy và chữa cháy; chữa cháy kịp thời, hiệu quả.
@@ -1009,7 +973,7 @@ _17/VBHN-VPQH · Chương V_
 
 Cụm từ “ấp, bản, tổ dân phố” được bỏ theo quy định tại khoản 2 Điều 2 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 Ủy ban nhân dân cấp xã phải trang bị phương tiện phòng cháy và chữa cháy cho đội dân phòng.
+Ủy ban nhân dân cấp xã phải trang bị phương tiện phòng cháy và chữa cháy cho đội dân phòng.
 
 Tổ chức, cá nhân hoạt động sản xuất, kinh doanh, dịch vụ và chủ rừng, chủ phương tiện giao thông cơ giới ngoài quốc doanh phải tự trang bị phương tiện phòng cháy và chữa cháy.
 
@@ -1053,8 +1017,6 @@ b) Thu từ bảo hiểm cháy, nổ;
 
 c) Đóng góp tự nguyện, tài trợ của các cơ quan, tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài và các nguồn thu khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 2. Chính phủ quy định cụ thể về nguồn thu, mức thu, chế độ quản lý, sử dụng nguồn tài chính cho hoạt động phòng cháy và chữa cháy.
 
 ##### Điều 55. Ngân sách nhà nước đầu tư cho hoạt động phòng cháy và chữa cháy
@@ -1091,7 +1053,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 30 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 31 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014 3.54 Tuyên truyền, giáo dục, phổ biến kiến thức về phòng cháy và chữa cháy;
+3.54 Tuyên truyền, giáo dục, phổ biến kiến thức về phòng cháy và chữa cháy;
 
 xây dựng phong trào toàn dân tham gia phòng cháy và chữa cháy.
 
@@ -1126,8 +1088,6 @@ Chính phủ quy định việc phối hợp giữa Bộ Công an với Bộ Qu�
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 32 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 32 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 4. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện quản lý nhà nước về phòng cháy và chữa cháy tại địa phương.
 
@@ -1173,8 +1133,6 @@ _17/VBHN-VPQH · Chương VII_
 
 3. Cơ quan nhận được khiếu nại, tố cáo, khởi kiện có trách nhiệm xem xét và giải quyết kịp thời theo quy định của pháp luật.
 
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
-
 ### Chương VIII. KHEN THƯỞNG VÀ XỬ LÝ VI PHẠM
 
 ##### Điều 62. Khen thưởng
@@ -1202,8 +1160,6 @@ _17/VBHN-VPQH · Chương VIII_
 Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương quy định việc xử lý các cơ sở trên địa bàn không bảo đảm yêu cầu về phòng cháy và chữa cháy được đưa vào sử dụng trước ngày Luật phòng cháy và chữa cháy số 27/2001/QH10 có hiệu lực. Đối với kho chứa và công trình chế biến sản phẩm dầu mỏ, khí đốt, hóa chất nguy hiểm về cháy, nổ ở khu dân cư, nơi đông người phải có phương án di chuyển, bảo đảm khoảng cách an toàn.
 
 Điều này được bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 40/2013/QH13 sửa đổi, bổ sung một số điều của Luật phòng cháy và chữa cháy, có hiệu lực kể từ ngày 01 tháng 7 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 07-01-2014
 
 ### Chương IX. ĐIỀU KHOẢN THI HÀNH57
 

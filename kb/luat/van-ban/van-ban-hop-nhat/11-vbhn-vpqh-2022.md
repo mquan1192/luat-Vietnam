@@ -191,6 +191,140 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
 - **Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ**
   - Điều 120. Đơn quốc tế và xử lý đơn quốc tế
   - Điều 120a. Đề nghị quốc tế và xử lý đề nghị quốc tế về chỉ dẫn địa lý
+- **Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP**
+- **Mục 1. CHỦ SỞ HỮU VÀ NỘI DUNG QUYỀN SỞ HỮU CÔNG NGHIỆP**
+  - Điều 121. Chủ sở hữu đối tượng sở hữu công nghiệp
+  - Điều 122. Tác giả và quyền của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+  - Điều 123. Quyền của chủ sở hữu đối tượng sở hữu công nghiệp
+  - Điều 124. Sử dụng đối tượng sở hữu công nghiệp
+  - Điều 125. Quyền ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp
+  - Điều 126. Hành vi xâm phạm quyền đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+  - Điều 127. Hành vi xâm phạm quyền đối với bí mật kinh doanh
+  - Điều 128. Nghĩa vụ bảo hộ dữ liệu thử nghiệm
+  - Điều 129. Hành vi xâm phạm quyền đối với nhãn hiệu, tên thương mại và chỉ dẫn địa lý
+  - Điều 130. Hành vi cạnh tranh không lành mạnh
+  - Điều 131. Quyền tạm thời đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+  - Điều 131a. Đền bù cho chủ sở hữu sáng chế vì sự chậm trễ trong việc cấp phép lưu hành dược phẩm
+- **Mục 2. GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP**
+  - Điều 132. Các yếu tố hạn chế quyền sở hữu công nghiệp
+  - Điều 133. Quyền sử dụng sáng chế nhân danh Nhà nước
+  - Điều 133a. Quyền của Nhà nước đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+  - Điều 134. Quyền sử dụng trước đối với sáng chế, kiểu dáng công nghiệp
+  - Điều 135. Nghĩa vụ trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+  - Điều 136. Nghĩa vụ sử dụng sáng chế, nhãn hiệu
+  - Điều 136a. Nghĩa vụ của tổ chức chủ trì đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+  - Điều 137. Nghĩa vụ cho phép sử dụng sáng chế cơ bản nhằm sử dụng sáng chế phụ thuộc
+- **Chương X. CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP**
+- **Mục 1. CHUYỂN NHƯỢNG QUYỀN SỞ HỮU CÔNG NGHIỆP**
+  - Điều 138. Quy định chung về chuyển nhượng quyền sở hữu công nghiệp
+  - Điều 139. Các điều kiện hạn chế việc chuyển nhượng quyền sở hữu công nghiệp
+  - Điều 140. Nội dung của hợp đồng chuyển nhượng quyền sở hữu công nghiệp
+- **Mục 2. CHUYỂN QUYỀN SỬ DỤNG ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP**
+  - Điều 141. Quy định chung về chuyển quyền sử dụng đối tượng sở hữu công nghiệp
+  - Điều 142. Hạn chế việc chuyển quyền sử dụng đối tượng sở hữu công nghiệp
+  - Điều 143. Các dạng hợp đồng sử dụng đối tượng sở hữu công nghiệp
+  - Điều 144. Nội dung hợp đồng sử dụng đối tượng sở hữu công nghiệp
+- **Mục 3. BẮT BUỘC CHUYỂN GIAO QUYỀN SỬ DỤNG ĐỐI VỚI SÁNG CHẾ**
+  - Điều 145. Căn cứ bắt buộc chuyển giao quyền sử dụng đối với sáng chế
+  - Điều 146. Điều kiện hạn chế quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc
+  - Điều 147. Thẩm quyền và thủ tục chuyển giao quyền sử dụng sáng chế theo quyết định bắt buộc
+- **Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP**
+  - Điều 148. Hiệu lực của hợp đồng chuyển giao quyền sở hữu công nghiệp
+  - Điều 149. Hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp
+  - Điều 150. Xử lý hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp
+- **Chương XI. ĐẠI DIỆN SỞ HỮU CÔNG NGHIỆP**
+  - Điều 151. Dịch vụ đại diện sở hữu công nghiệp
+  - Điều 152. Phạm vi quyền của đại diện sở hữu công nghiệp
+  - Điều 153. Trách nhiệm của đại diện sở hữu công nghiệp
+  - Điều 154. Điều kiện kinh doanh dịch vụ đại diện sở hữu công nghiệp
+  - Điều 155. Điều kiện hành nghề dịch vụ đại diện sở hữu công nghiệp
+  - Điều 156. Ghi nhận, xóa tên tổ chức dịch vụ đại diện sở hữu công nghiệp, thu hồi chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp
+- **Phần tư. QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+- **Chương XII. ĐIỀU KIỆN BẢO HỘ QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+  - Điều 157. Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng
+  - Điều 158. Điều kiện chung đối với giống cây trồng được bảo hộ
+  - Điều 159. Tính mới của giống cây trồng
+  - Điều 160. Tính khác biệt của giống cây trồng
+  - Điều 161. Tính đồng nhất của giống cây trồng
+  - Điều 162. Tính ổn định của giống cây trồng
+  - Điều 163. Tên của giống cây trồng
+- **Chương XIII. XÁC LẬP QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+- **Mục 1. XÁC LẬP QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+  - Điều 164. Đăng ký quyền đối với giống cây trồng
+  - Điều 165. Đại diện quyền đối với giống cây trồng
+  - Điều 166. Nguyên tắc nộp đơn đầu tiên đối với giống cây trồng
+  - Điều 167. Nguyên tắc ưu tiên đối với đơn đăng ký bảo hộ
+  - Điều 168. Bằng bảo hộ giống cây trồng và Sổ đăng ký quốc gia về giống cây trồng được bảo hộ
+  - Điều 169. Hiệu lực của Bằng bảo hộ giống cây trồng
+  - Điều 170. Đình chỉ, phục hồi hiệu lực Bằng bảo hộ giống cây trồng
+  - Điều 171. Hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng
+  - Điều 172. Sửa đổi, cấp lại Bằng bảo hộ giống cây trồng
+  - Điều 173. Công bố quyết định liên quan đến Bằng bảo hộ giống cây trồng
+- **Mục 2. ĐƠN VÀ THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ BẢO HỘ**
+  - Điều 174. Đơn đăng ký bảo hộ
+  - Điều 175. Tiếp nhận đơn đăng ký bảo hộ, ngày nộp đơn
+  - Điều 176. Thẩm định hình thức đơn đăng ký bảo hộ
+  - Điều 177. Công bố đơn đăng ký bảo hộ
+  - Điều 178. Thẩm định nội dung đơn đăng ký bảo hộ
+  - Điều 179. Sửa đổi, bổ sung đơn đăng ký bảo hộ
+  - Điều 180. Rút đơn đăng ký bảo hộ
+  - Điều 181. Ý kiến của người thứ ba về việc cấp Bằng bảo hộ giống cây trồng
+  - Điều 182. Từ chối cấp Bằng bảo hộ giống cây trồng
+  - Điều 183. Cấp Bằng bảo hộ giống cây trồng
+  - Điều 184. Khiếu nại việc cấp hoặc từ chối cấp Bằng bảo hộ giống cây trồng
+- **Chương XIV. NỘI DUNG VÀ GIỚI HẠN QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+- **Mục 1. NỘI DUNG QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+  - Điều 185. Quyền tác giả giống cây trồng
+  - Điều 186. Quyền của chủ bằng bảo hộ
+  - Điều 187. Mở rộng quyền của chủ bằng bảo hộ
+  - Điều 188. Hành vi xâm phạm quyền đối với giống cây trồng
+  - Điều 189. Quyền tạm thời đối với giống cây trồng
+- **Mục 2. GIỚI HẠN QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+  - Điều 190. Hạn chế quyền của chủ bằng bảo hộ giống cây trồng
+  - Điều 191. Nghĩa vụ của chủ Bằng bảo hộ giống cây trồng
+  - Điều 191a. Nghĩa vụ của tổ chức chủ trì đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+  - Điều 191b. Quyền của Nhà nước đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+- **Chương XV. CHUYỂN GIAO QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG**
+  - Điều 192. Chuyển giao quyền sử dụng giống cây trồng
+  - Điều 193. Quyền của các bên trong hợp đồng chuyển giao quyền sử dụng
+  - Điều 194. Chuyển nhượng quyền đối với giống cây trồng
+  - Điều 195. Căn cứ và điều kiện bắt buộc chuyển giao quyền sử dụng giống cây trồng
+  - Điều 196. Thẩm quyền và thủ tục chuyển giao quyền sử dụng giống cây trồng theo quyết định bắt buộc
+  - Điều 197. Quyền của chủ bằng bảo hộ trong trường hợp bị bắt buộc chuyển giao quyền sử dụng giống cây trồng
+- **Phần năm. BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
+- **Chương XVI. QUY ĐỊNH CHUNG VỀ BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
+  - Điều 198. Quyền tự bảo vệ
+  - Điều 198a. Giả định về quyền tác giả, quyền liên quan
+  - Điều 198b. Trách nhiệm pháp lý về quyền tác giả, quyền liên quan đối với doanh nghiệp cung cấp dịch vụ trung gian
+  - Điều 199. Biện pháp xử lý hành vi xâm phạm quyền sở hữu trí tuệ
+  - Điều 200. Thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ
+  - Điều 201. Giám định về sở hữu trí tuệ
+- **Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP DÂN SỰ**
+  - Điều 202. Các biện pháp dân sự
+  - Điều 203. Quyền và nghĩa vụ chứng minh của đương sự
+  - Điều 204. Nguyên tắc xác định thiệt hại do xâm phạm quyền sở hữu trí tuệ
+  - Điều 205. Căn cứ xác định mức bồi thường thiệt hại do xâm phạm quyền sở hữu trí tuệ
+  - Điều 206. Quyền yêu cầu Tòa án áp dụng biện pháp khẩn cấp tạm thời
+  - Điều 207. Các biện pháp khẩn cấp tạm thời
+  - Điều 208. Nghĩa vụ của người yêu cầu áp dụng biện pháp khẩn cấp tạm thời
+  - Điều 209. Hủy bỏ việc áp dụng biện pháp khẩn cấp tạm thời
+  - Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời
+- **Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
+- **Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ**
+  - Điều 211. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính
+  - Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự
+  - Điều 213. Hàng hóa giả mạo về sở hữu trí tuệ
+  - Điều 214. Các hình thức xử phạt vi phạm hành chính và biện pháp khắc phục hậu quả
+  - Điều 215. (được bãi bỏ)
+- **Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
+  - Điều 216. Biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
+  - Điều 217. Nghĩa vụ của người yêu cầu áp dụng biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
+  - Điều 218. Thủ tục áp dụng biện pháp tạm dừng làm thủ tục hải quan
+  - Điều 219. Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ
+- **Phần sáu. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 220. Điều khoản chuyển tiếp
+  - Điều 221. Hiệu lực thi hành
+  - Điều 222. Hướng dẫn thi hành
 
 ## Toàn văn
 
@@ -2345,3 +2479,1774 @@ _11/VBHN-VPQH · Phần thứ ba > Chương VIII > Mục 4_
 1. Đề nghị công nhận và bảo hộ chỉ dẫn địa lý theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam đang đàm phán gọi là đề nghị quốc tế.
 
 2. Việc công bố đề nghị quốc tế, xử lý ý kiến của người thứ ba, đánh giá điều kiện bảo hộ đối với chỉ dẫn địa lý trong đề nghị quốc tế được thực hiện theo các quy định tương ứng tại Luật này đối với chỉ dẫn địa lý trong đơn đăng ký chỉ dẫn địa lý được nộp cho cơ quan quản lý nhà nước về quyền sở hữu công nghiệp.
+
+VĂN BẢN PHÁP LUẬT KHÁC
+
+VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI
+
+Văn bản hợp nhất số 11/VBHN-VPQH ngày 08 tháng 7 năm 2022
+
+hợp nhất Luật Sở hữu trí tuệ
+
+### Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+#### Mục 1. CHỦ SỞ HỮU VÀ NỘI DUNG QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 121. Chủ sở hữu đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Chủ sở hữu sáng chế, thiết kế bố trí là tổ chức, cá nhân được cơ quan có thẩm quyền cấp văn bằng bảo hộ các đối tượng sở hữu công nghiệp tương ứng.
+
+Chủ sở hữu kiểu dáng công nghiệp là tổ chức, cá nhân được cơ quan có thẩm quyền cấp văn bằng bảo hộ kiểu dáng công nghiệp hoặc có kiểu dáng công nghiệp đã đăng ký quốc tế được cơ quan có thẩm quyền công nhận.
+
+Chủ sở hữu nhãn hiệu là tổ chức, cá nhân được cơ quan có thẩm quyền cấp văn bằng bảo hộ nhãn hiệu hoặc có nhãn hiệu đã đăng ký quốc tế được cơ quan có thẩm quyền công nhận hoặc có nhãn hiệu nổi tiếng.
+
+2. Chủ sở hữu tên thương mại là tổ chức, cá nhân sử dụng hợp pháp tên thương mại đó trong hoạt động kinh doanh.
+
+3. Chủ sở hữu bí mật kinh doanh là tổ chức, cá nhân có được bí mật kinh doanh một cách hợp pháp và thực hiện việc bảo mật bí mật kinh doanh đó. Bí mật kinh doanh mà bên làm thuê, bên thực hiện nhiệm vụ được giao có được trong khi thực hiện công việc được thuê hoặc được giao thuộc quyền sở hữu của bên thuê hoặc bên giao việc, trừ trường hợp các bên có thỏa thuận khác.
+
+4. Chủ sở hữu chỉ dẫn địa lý của Việt Nam là Nhà nước.
+
+Nhà nước trao quyền sử dụng chỉ dẫn địa lý cho tổ chức, cá nhân tiến hành sản xuất sản phẩm mang chỉ dẫn địa lý tại địa phương tương ứng và đưa sản phẩm đó ra thị trường. Nhà nước trực tiếp thực hiện quyền quản lý chỉ dẫn địa lý hoặc trao quyền quản lý chỉ dẫn địa lý cho tổ chức đại diện quyền lợi của tất cả các tổ chức, cá nhân được trao quyền sử dụng chỉ dẫn địa lý.
+
+Chính phủ quy định chi tiết việc thực hiện quyền quản lý chỉ dẫn địa lý.
+
+##### Điều 122. Tác giả và quyền của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là người trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp; trong trường hợp có hai người trở lên cùng nhau trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp thì họ là đồng tác giả.
+
+2. Quyền nhân thân của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí gồm các quyền sau đây:
+
+a) Được ghi tên là tác giả trong Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích, Bằng độc quyền kiểu dáng công nghiệp và Giấy chứng nhận đăng ký thiết kế bố trí mạch tích hợp bán dẫn;
+
+b) Được nêu tên là tác giả trong các tài liệu công bố, giới thiệu về sáng chế, kiểu dáng công nghiệp, thiết kế bố trí.
+
+3. Quyền tài sản của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là quyền nhận thù lao theo quy định tại Điều 135 của Luật này.
+
+##### Điều 123. Quyền của chủ sở hữu đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Chủ sở hữu đối tượng sở hữu công nghiệp có các quyền tài sản sau đây:
+
+a) Sử dụng, cho phép người khác sử dụng đối tượng sở hữu công nghiệp theo quy định tại Điều 124 và Chương X của Luật này;
+
+b) Ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp theo quy định tại Điều 125 của Luật này;
+
+c) Định đoạt đối tượng sở hữu công nghiệp theo quy định tại Chương X của Luật này.
+
+2. Tổ chức, cá nhân được trao quyền sử dụng, tổ chức được trao quyền quản lý chỉ dẫn địa lý theo quy định tại khoản 4 Điều 121 của Luật này hoặc theo pháp luật của nước xuất xứ của chỉ dẫn địa lý có quyền ngăn cấm người khác sử dụng chỉ dẫn địa lý đó theo quy định tại điểm b khoản 1 Điều này.
+
+##### Điều 124. Sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Sử dụng sáng chế là việc thực hiện các hành vi sau đây:
+
+a) Sản xuất sản phẩm được bảo hộ;
+
+b) Áp dụng quy trình được bảo hộ;
+
+c) Khai thác công dụng của sản phẩm được bảo hộ hoặc sản phẩm được sản xuất theo quy trình được bảo hộ;
+
+d) Lưu thông, quảng cáo, chào hàng, tàng trữ để lưu thông sản phẩm quy định tại điểm c khoản này;
+
+đ) Nhập khẩu sản phẩm quy định tại điểm c khoản này.
+
+2. Sử dụng kiểu dáng công nghiệp là việc thực hiện các hành vi sau đây:
+
+a) Sản xuất sản phẩm có hình dáng bên ngoài là kiểu dáng công nghiệp được bảo hộ;
+
+b) Lưu thông, quảng cáo, chào hàng, tàng trữ để lưu thông sản phẩm quy định tại điểm a khoản này;
+
+c) Nhập khẩu sản phẩm quy định tại điểm a khoản này.
+
+3. Sử dụng thiết kế bố trí là việc thực hiện các hành vi sau đây:
+
+a) Sao chép thiết kế bố trí; sản xuất mạch tích hợp bán dẫn theo thiết kế bố trí được bảo hộ;
+
+b) Bán, cho thuê, quảng cáo, chào hàng hoặc tàng trữ các bản sao thiết kế bố trí, mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí hoặc hàng hóa chứa mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí được bảo hộ;
+
+c) Nhập khẩu bản sao thiết kế bố trí, mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí hoặc hàng hóa chứa mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí được bảo hộ.
+
+4. Sử dụng bí mật kinh doanh là việc thực hiện các hành vi sau đây:
+
+a) Áp dụng bí mật kinh doanh để sản xuất sản phẩm, cung ứng dịch vụ, thương mại hàng hóa;
+
+b) Bán, quảng cáo để bán, tàng trữ để bán, nhập khẩu sản phẩm được sản xuất do áp dụng bí mật kinh doanh.
+
+5. Sử dụng nhãn hiệu là việc thực hiện các hành vi sau đây:
+
+a) Gắn nhãn hiệu được bảo hộ lên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, phương tiện dịch vụ, giấy tờ giao dịch trong hoạt động kinh doanh;
+
+b) Bán, chào bán, quảng cáo để bán, trưng bày để bán, tàng trữ để bán, vận chuyển hàng hóa mang nhãn hiệu được bảo hộ;
+
+c) Nhập khẩu hàng hóa, dịch vụ mang nhãn hiệu được bảo hộ.
+
+6. Sử dụng tên thương mại là việc thực hiện hành vi nhằm mục đích thương mại bằng cách dùng tên thương mại để xưng danh trong các hoạt động kinh doanh, thể hiện tên thương mại trong các giấy tờ giao dịch, biển hiệu, sản phẩm, hàng hóa, bao bì hàng hóa và phương tiện cung cấp dịch vụ, quảng cáo.
+
+7. Sử dụng chỉ dẫn địa lý là việc thực hiện các hành vi sau đây:
+
+a) Gắn chỉ dẫn địa lý được bảo hộ lên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, giấy tờ giao dịch trong hoạt động kinh doanh;
+
+b) Lưu thông, chào bán, quảng cáo nhằm để bán, tàng trữ để bán hàng hóa có mang chỉ dẫn địa lý được bảo hộ;
+
+c) Nhập khẩu hàng hóa có mang chỉ dẫn địa lý được bảo hộ.
+
+##### Điều 125. Quyền ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Chủ sở hữu đối tượng sở hữu công nghiệp và tổ chức, cá nhân được trao quyền sử dụng hoặc quyền quản lý chỉ dẫn địa lý có quyền ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp nếu việc sử dụng đó không thuộc các trường hợp quy định tại khoản 2 và khoản 3 Điều này.
+
+2. Chủ sở hữu đối tượng sở hữu công nghiệp và tổ chức, cá nhân được trao quyền sử dụng hoặc quyền quản lý chỉ dẫn địa lý không có quyền cấm người khác thực hiện hành vi thuộc các trường hợp sau đây:
+
+a) Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí nhằm phục vụ nhu cầu cá nhân hoặc mục đích phi thương mại hoặc nhằm mục đích đánh giá, phân tích, nghiên cứu, giảng dạy, thử nghiệm, sản xuất thử hoặc thu thập thông tin để thực hiện thủ tục xin phép sản xuất, nhập khẩu, lưu hành sản phẩm;
+
+b) Lưu thông, nhập khẩu, khai thác công dụng của sản phẩm do chủ sở hữu, người được chuyển giao quyền sử dụng, kể cả chuyển giao quyền sử dụng theo quyết định bắt buộc, người có quyền sử dụng trước đối tượng sở hữu công nghiệp theo quy định của Luật này đưa ra thị trường, kể cả thị trường nước ngoài;
+
+c) Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí chỉ nhằm mục đích duy trì hoạt động của các phương tiện vận tải của nước ngoài đang quá cảnh hoặc tạm thời nằm trong lãnh thổ Việt Nam;
+
+d) Sử dụng sáng chế, kiểu dáng công nghiệp do người có quyền sử dụng trước thực hiện theo quy định tại Điều 134 của Luật này;
+
+đ) Sử dụng sáng chế do người được cơ quan nhà nước có thẩm quyền cho phép thực hiện theo quy định tại Điều 145 và Điều 146 của Luật này;
+
+e) Sử dụng thiết kế bố trí khi không biết hoặc không có nghĩa vụ phải biết thiết kế bố trí đó được bảo hộ;
+
+g) Sử dụng nhãn hiệu trùng hoặc tương tự với chỉ dẫn địa lý được bảo hộ nếu nhãn hiệu đó đã đạt được sự bảo hộ một cách trung thực trước ngày nộp đơn đăng ký chỉ dẫn địa lý đó;
+
+h) Sử dụng một cách trung thực tên người, dấu hiệu mô tả chủng loại, số lượng, chất lượng, công dụng, giá trị, nguồn gốc địa lý và các đặc tính khác của hàng hóa, dịch vụ.
+
+3. Chủ sở hữu bí mật kinh doanh không có quyền cấm người khác thực hiện các hành vi sau đây:
+
+a) Bộc lộ, sử dụng bí mật kinh doanh thu được khi không biết và không có nghĩa vụ phải biết bí mật kinh doanh đó do người khác thu được một cách bất hợp pháp;
+
+b) Bộc lộ dữ liệu bí mật nhằm bảo vệ công chúng theo quy định tại khoản 1 Điều 128 của Luật này;
+
+c) Sử dụng dữ liệu bí mật quy định tại Điều 128 của Luật này không nhằm mục đích thương mại;
+
+d) Bộc lộ, sử dụng bí mật kinh doanh được tạo ra một cách độc lập;
+
+đ) Bộc lộ, sử dụng bí mật kinh doanh được tạo ra do phân tích, đánh giá sản phẩm được phân phối hợp pháp với điều kiện người phân tích, đánh giá không có thỏa thuận khác với chủ sở hữu bí mật kinh doanh hoặc người bán hàng.
+
+##### Điều 126. Hành vi xâm phạm quyền đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+Các hành vi sau đây bị coi là xâm phạm quyền của chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí:
+
+1. Sử dụng sáng chế được bảo hộ, kiểu dáng công nghiệp được bảo hộ hoặc kiểu dáng công nghiệp không khác biệt đáng kể với kiểu dáng đó, thiết kế bố trí được bảo hộ hoặc bất kỳ phần nào có tính nguyên gốc của thiết kế bố trí đó trong thời hạn hiệu lực của văn bằng bảo hộ mà không được phép của chủ sở hữu;
+
+2. Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mà không trả tiền đền bù theo quy định về quyền tạm thời quy định tại Điều 131 của Luật này.
+
+##### Điều 127. Hành vi xâm phạm quyền đối với bí mật kinh doanh
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Các hành vi sau đây bị coi là xâm phạm quyền đối với bí mật kinh doanh:
+
+a) Tiếp cận, thu thập thông tin thuộc bí mật kinh doanh bằng cách chống lại các biện pháp bảo mật của người kiểm soát hợp pháp bí mật kinh doanh đó;
+
+b) Bộc lộ, sử dụng thông tin thuộc bí mật kinh doanh mà không được phép của chủ sở hữu bí mật kinh doanh đó;
+
+c) Vi phạm hợp đồng bảo mật hoặc lừa gạt, xui khiến, mua chuộc, ép buộc, dụ dỗ, lợi dụng lòng tin của người có nghĩa vụ bảo mật nhằm tiếp cận, thu thập hoặc làm bộc lộ bí mật kinh doanh;
+
+d) Tiếp cận, thu thập thông tin thuộc bí mật kinh doanh của người nộp đơn theo thủ tục xin cấp phép kinh doanh hoặc lưu hành sản phẩm bằng cách chống lại các biện pháp bảo mật của cơ quan có thẩm quyền;
+
+đ) Sử dụng, bộc lộ bí mật kinh doanh dù đã biết hoặc có nghĩa vụ phải biết bí mật kinh doanh đó do người khác thu được có liên quan đến một trong các hành vi quy định tại các điểm a, b, c và d khoản này;
+
+e) Không thực hiện nghĩa vụ bảo mật quy định tại Điều 128 của Luật này.
+
+2. Người kiểm soát hợp pháp bí mật kinh doanh quy định tại khoản 1 Điều này bao gồm chủ sở hữu bí mật kinh doanh, người được chuyển giao hợp pháp quyền sử dụng bí mật kinh doanh, người quản lý bí mật kinh doanh.
+
+##### Điều 128. Nghĩa vụ bảo hộ dữ liệu thử nghiệm
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Trong trường hợp pháp luật có quy định người nộp đơn xin cấp phép lưu hành dược phẩm, nông hóa phẩm phải cung cấp kết quả thử nghiệm hoặc bất kỳ dữ liệu nào khác là bí mật kinh doanh thu được do đầu tư công sức đáng kể và người nộp đơn có yêu cầu giữ bí mật các thông tin đó thì cơ quan có thẩm quyền cấp phép có nghĩa vụ thực hiện các biện pháp cần thiết để các dữ liệu đó không bị sử dụng nhằm mục đích thương mại không lành mạnh và không bị bộc lộ, trừ trường hợp việc bộc lộ là cần thiết nhằm bảo vệ công chúng.
+
+2. Đối với dược phẩm, kể từ khi dữ liệu bí mật trong đơn xin cấp phép được nộp cho cơ quan có thẩm quyền quy định tại khoản 1 Điều này đến hết thời hạn năm năm tính từ ngày người nộp đơn được cấp phép, cơ quan đó không được cấp phép cho bất kỳ người nào nộp đơn muộn hơn nếu trong đơn sử dụng dữ liệu bí mật nêu trên mà không được sự đồng ý của người nộp dữ liệu đó, trừ trường hợp quy định tại điểm d khoản 3 Điều 125 của Luật này.
+
+3. Trường hợp cơ quan có thẩm quyền cấp phép lưu hành dược phẩm cho phép người nộp đơn sau dựa vào việc một dược phẩm đã được cấp phép lưu hành hoặc dữ liệu chứng minh tính an toàn, hiệu quả của một dược phẩm đã được cấp phép lưu hành để xin cấp phép lưu hành cho một dược phẩm khác thì cơ quan có thẩm quyền cấp phép phải công bố trên Cổng thông tin điện tử hoặc Trang thông tin điện tử của cơ quan có thẩm quyền đó về thông tin của đơn nộp sau trong thời hạn năm tháng trước khi dược phẩm trong đơn nộp sau được cấp phép lưu hành, trừ trường hợp việc cấp phép lưu hành cần được thực hiện sớm hơn theo quy định của luật khác có liên quan.
+
+4. Đối với nông hóa phẩm, kể từ khi dữ liệu bí mật trong đơn xin cấp phép được nộp cho cơ quan có thẩm quyền quy định tại khoản 1 Điều này đến hết thời hạn mười năm tính từ ngày người nộp đơn được cấp phép, cơ quan đó không được cấp phép cho người nộp đơn muộn hơn nếu trong đơn sử dụng dữ liệu bí mật nêu trên hoặc dựa vào việc người nộp dữ liệu bí mật nêu trên được cấp phép lưu hành mà không được sự đồng ý của người nộp dữ liệu đó, trừ trường hợp quy định tại điểm d khoản 3 Điều 125 của Luật này hoặc việc cấp phép là cần thiết để bảo đảm quốc phòng, an ninh, dinh dưỡng cho Nhân dân hoặc đáp ứng nhu cầu cấp thiết khác của xã hội.
+
+##### Điều 129. Hành vi xâm phạm quyền đối với nhãn hiệu, tên thương mại và chỉ dẫn địa lý
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Các hành vi sau đây được thực hiện mà không được phép của chủ sở hữu nhãn hiệu thì bị coi là xâm phạm quyền đối với nhãn hiệu:
+
+a) Sử dụng dấu hiệu trùng với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ trùng với hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó;
+
+b) Sử dụng dấu hiệu trùng với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ tương tự hoặc liên quan tới hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa, dịch vụ;
+
+c) Sử dụng dấu hiệu tương tự với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ trùng, tương tự hoặc liên quan tới hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa, dịch vụ;
+
+d) Sử dụng dấu hiệu trùng hoặc tương tự với nhãn hiệu nổi tiếng hoặc dấu hiệu dưới dạng dịch nghĩa, phiên âm từ nhãn hiệu nổi tiếng cho hàng hóa, dịch vụ bất kỳ, kể cả hàng hóa, dịch vụ không trùng, không tương tự và không liên quan tới hàng hóa, dịch vụ thuộc danh mục hàng hóa, dịch vụ mang nhãn hiệu nổi tiếng, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa hoặc gây ấn tượng sai lệch về mối quan hệ giữa người sử dụng dấu hiệu đó với chủ sở hữu nhãn hiệu nổi tiếng.
+
+2. Mọi hành vi sử dụng chỉ dẫn thương mại trùng hoặc tương tự với tên thương mại của người khác đã được sử dụng trước cho cùng loại sản phẩm, dịch vụ hoặc cho sản phẩm, dịch vụ tương tự, gây nhầm lẫn về chủ thể kinh doanh, cơ sở kinh doanh, hoạt động kinh doanh dưới tên thương mại đó đều bị coi là xâm phạm quyền đối với tên thương mại.
+
+3. Các hành vi sau đây bị coi là xâm phạm quyền đối với chỉ dẫn địa lý được bảo hộ:
+
+a) Sử dụng chỉ dẫn địa lý được bảo hộ cho sản phẩm mặc dù có nguồn gốc xuất xứ từ khu vực địa lý mang chỉ dẫn địa lý, nhưng sản phẩm đó không đáp ứng các tiêu chuẩn về tính chất, chất lượng đặc thù của sản phẩm mang chỉ dẫn địa lý;
+
+b) Sử dụng chỉ dẫn địa lý được bảo hộ cho sản phẩm tương tự với sản phẩm mang chỉ dẫn địa lý nhằm mục đích lợi dụng danh tiếng, uy tín của chỉ dẫn địa lý;
+
+c) Sử dụng bất kỳ dấu hiệu nào trùng hoặc tương tự với chỉ dẫn địa lý được bảo hộ cho sản phẩm không có nguồn gốc từ khu vực địa lý mang chỉ dẫn địa lý đó làm cho người tiêu dùng hiểu sai rằng sản phẩm có nguồn gốc từ khu vực địa lý đó;
+
+d) Sử dụng chỉ dẫn địa lý được bảo hộ đối với rượu vang, rượu mạnh cho rượu vang, rượu mạnh không có nguồn gốc xuất xứ từ khu vực địa lý tương ứng với chỉ dẫn địa lý đó, kể cả trường hợp có nêu chỉ dẫn về nguồn gốc xuất xứ thật của hàng hóa hoặc chỉ dẫn địa lý được sử dụng dưới dạng dịch nghĩa, phiên âm hoặc được sử dụng kèm theo các từ loại, kiểu, dạng, phỏng theo hoặc những từ tương tự như vậy.
+
+##### Điều 130. Hành vi cạnh tranh không lành mạnh
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Các hành vi sau đây bị coi là hành vi cạnh tranh không lành mạnh:
+
+a) Sử dụng chỉ dẫn thương mại gây nhầm lẫn về chủ thể kinh doanh, hoạt động kinh doanh, nguồn gốc thương mại của hàng hóa, dịch vụ;
+
+b) Sử dụng chỉ dẫn thương mại gây nhầm lẫn về xuất xứ, cách sản xuất, tính năng, chất lượng, số lượng hoặc đặc điểm khác của hàng hóa, dịch vụ; về điều kiện cung cấp hàng hóa, dịch vụ;
+
+c) Sử dụng nhãn hiệu được bảo hộ tại một nước là thành viên của điều ước quốc tế có quy định cấm người đại diện hoặc đại lý của chủ sở hữu nhãn hiệu sử dụng nhãn hiệu đó mà Cộng hòa xã hội chủ nghĩa Việt Nam cũng là thành viên, nếu người sử dụng là người đại diện hoặc đại lý của chủ sở hữu nhãn hiệu và việc sử dụng đó không được sự đồng ý của chủ sở hữu nhãn hiệu và không có lý do chính đáng;
+
+d) Chiếm hữu, sử dụng tên miền trùng hoặc tương tự gây nhầm lẫn với nhãn hiệu, tên thương mại được bảo hộ của người khác hoặc chỉ dẫn địa lý mà mình không có quyền sử dụng với dụng ý xấu, lợi dụng uy tín, danh tiếng của nhãn hiệu, tên thương mại, chỉ dẫn địa lý tương ứng nhằm thu lợi bất chính.
+
+2. Chỉ dẫn thương mại quy định tại khoản 1 Điều này là các dấu hiệu, thông tin nhằm hướng dẫn thương mại hàng hóa, dịch vụ, bao gồm nhãn hiệu, tên thương mại, biểu tượng kinh doanh, khẩu hiệu kinh doanh, chỉ dẫn địa lý, kiểu dáng bao bì của hàng hóa, nhãn hàng hóa.
+
+3. Hành vi sử dụng chỉ dẫn thương mại quy định tại khoản 1 Điều này bao gồm các hành vi gắn chỉ dẫn thương mại đó lên hàng hóa, bao bì hàng hóa, phương tiện dịch vụ, giấy tờ giao dịch kinh doanh, phương tiện quảng cáo; bán, quảng cáo để bán, tàng trữ để bán, nhập khẩu hàng hóa có gắn chỉ dẫn thương mại đó.
+
+##### Điều 131. Quyền tạm thời đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Trường hợp người nộp đơn đăng ký sáng chế, kiểu dáng công nghiệp biết rằng sáng chế, kiểu dáng công nghiệp đang được người khác sử dụng nhằm mục đích thương mại và người đó không có quyền sử dụng trước thì người nộp đơn có quyền thông báo bằng văn bản cho người sử dụng về việc mình đã nộp đơn đăng ký, trong đó chỉ rõ ngày nộp đơn và ngày công bố đơn trên Công báo sở hữu công nghiệp để người đó chấm dứt việc sử dụng hoặc tiếp tục sử dụng.
+
+2. Đối với thiết kế bố trí đã được người có quyền đăng ký hoặc người được người đó cho phép khai thác thương mại trước ngày cấp Giấy chứng nhận đăng ký thiết kế bố trí mạch tích hợp bán dẫn, nếu người có quyền đăng ký biết rằng thiết kế bố trí đó đang được người khác sử dụng nhằm mục đích thương mại thì người đó có quyền thông báo bằng văn bản về quyền đăng ký của mình đối với thiết kế bố trí đó cho người sử dụng để người đó chấm dứt việc sử dụng thiết kế bố trí hoặc tiếp tục sử dụng.
+
+3. Trong trường hợp đã được thông báo quy định tại khoản 1 và khoản 2 Điều này mà người được thông báo vẫn tiếp tục sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí thì khi Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích, Bằng độc quyền kiểu dáng công nghiệp, Giấy chứng nhận đăng ký thiết kế bố trí mạch tích hợp bán dẫn được cấp, chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có quyền yêu cầu người đã sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí phải trả một khoản tiền đền bù tương đương với giá chuyển giao quyền sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí đó trong phạm vi và thời hạn sử dụng tương ứng.
+
+##### Điều 131a. Đền bù cho chủ sở hữu sáng chế vì sự chậm trễ trong việc cấp phép lưu hành dược phẩm
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 1_
+
+1. Khi thực hiện thủ tục duy trì hiệu lực Bằng độc quyền sáng chế, chủ Bằng độc quyền sáng chế không phải nộp phí sử dụng văn bằng bảo hộ cho khoảng thời gian mà thủ tục đăng ký lưu hành lần đầu của dược phẩm được sản xuất theo Bằng độc quyền sáng chế đó tại Việt Nam bị chậm.
+
+2. Thủ tục đăng ký lưu hành dược phẩm bị xem là chậm nếu kết thúc thời hạn hai năm, kể từ ngày nhận đủ hồ sơ đăng ký lưu hành mà cơ quan có thẩm quyền cấp phép lưu hành dược phẩm không có văn bản phản hồi lần đầu đối với hồ sơ. Khoảng thời gian bị chậm được tính từ ngày đầu tiên sau khi kết thúc hai năm kể từ ngày cơ quan có thẩm quyền cấp phép lưu hành dược phẩm nhận đủ hồ sơ đến khi có văn bản phản hồi lần đầu.
+
+3. Thời gian chậm do lỗi của người nộp đơn hoặc do nguyên nhân nằm ngoài kiểm soát của cơ quan nhà nước có thẩm quyền không tính vào các khoảng thời gian quy định tại khoản 2 Điều này.
+
+4. Trường hợp chủ Bằng độc quyền sáng chế đã nộp phí sử dụng văn bằng bảo hộ cho khoảng thời gian bị xem là chậm, số phí đã nộp sẽ được trừ vào kỳ duy trì hiệu lực tiếp theo hoặc hoàn trả.
+
+5. Để không phải nộp phí sử dụng văn bằng bảo hộ theo quy định tại khoản 1 Điều này, trong thời hạn mười hai tháng kể từ ngày dược phẩm được cấp phép lưu hành, chủ Bằng độc quyền sáng chế phải nộp cho cơ quan quản lý nhà nước về quyền sở hữu công nghiệp văn bản của cơ quan có thẩm quyền cấp phép lưu hành dược phẩm xác nhận về việc thủ tục đăng ký lưu hành dược phẩm đó bị chậm.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+#### Mục 2. GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 132. Các yếu tố hạn chế quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+Theo quy định của Luật này, quyền sở hữu công nghiệp có thể bị hạn chế bởi các yếu tố sau đây:
+
+1. Quyền của người sử dụng trước đối với sáng chế, kiểu dáng công nghiệp;
+
+2. Các nghĩa vụ của chủ sở hữu, bao gồm:
+
+a) Trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;
+
+b) Sử dụng sáng chế, nhãn hiệu.
+
+3. Chuyển giao quyền sử dụng sáng chế theo quyết định của cơ quan nhà nước có thẩm quyền.
+
+##### Điều 133. Quyền sử dụng sáng chế nhân danh Nhà nước
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Bộ, cơ quan ngang bộ có quyền nhân danh Nhà nước sử dụng hoặc cho phép tổ chức, cá nhân khác sử dụng sáng chế thuộc lĩnh vực quản lý của mình nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân và đáp ứng các nhu cầu cấp thiết khác của xã hội mà không cần sự đồng ý của chủ sở hữu sáng chế hoặc người được chuyển giao quyền sử dụng sáng chế theo hợp đồng độc quyền (sau đây gọi là người nắm độc quyền sử dụng sáng chế) theo quy định tại Điều 145 và Điều 146 của Luật này.
+
+2. Việc sử dụng sáng chế quy định tại khoản 1 Điều này chỉ được giới hạn trong phạm vi và điều kiện chuyển giao quyền sử dụng quy định tại khoản 1 Điều 146 của Luật này, trừ trường hợp sáng chế được tạo ra bằng việc sử dụng cơ sở vật chất - kỹ thuật, kinh phí từ ngân sách nhà nước.
+
+##### Điều 133a. Quyền của Nhà nước đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Đại diện chủ sở hữu nhà nước thông báo công khai trong thời hạn chín mươi ngày để giao quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước cho tổ chức, cá nhân có nhu cầu trong các trường hợp sau đây:
+
+a) Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không thực hiện nghĩa vụ thông báo theo quy định tại khoản 1 Điều 136a của Luật này;
+
+b) Tổ chức chủ trì nhiệm vụ khoa học và công nghệ có văn bản báo cáo đại diện chủ sở hữu nhà nước về việc không có nhu cầu đăng ký;
+
+c) Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không nộp đơn đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trong thời hạn quy định tại khoản 2 Điều 136a của Luật này.
+
+2. Trường hợp không giao được quyền đăng ký cho tổ chức, cá nhân có nhu cầu theo quy định tại khoản 1 Điều này, đại diện chủ sở hữu nhà nước công bố công khai trên Cổng thông tin điện tử hoặc Trang thông tin điện tử của cơ quan quản lý nhiệm vụ khoa học và công nghệ về nội dung sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước.
+
+3. Cơ quan nhà nước có thẩm quyền cho phép tổ chức, cá nhân khác sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước mà không cần sự đồng ý của người nắm độc quyền sử dụng trong các trường hợp sau đây:
+
+a) Người nắm độc quyền sử dụng không thực hiện trong một thời gian hợp lý các biện pháp hiệu quả để sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn;
+
+b) Việc sử dụng nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, bảo đảm dinh dưỡng cho nhân dân hoặc đáp ứng các nhu cầu cấp thiết khác của xã hội.
+
+4. Việc trả khoản tiền đền bù cho người nắm độc quyền sử dụng do cơ quan nhà nước có thẩm quyền cho phép tổ chức, cá nhân khác sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí theo quy định tại khoản 3 Điều này được thực hiện như sau:
+
+a) Đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù;
+
+b) Đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù cho phần quyền sử dụng tương ứng với phần ngân sách nhà nước đầu tư nhưng phải trả tiền đền bù đối với phần quyền sử dụng tương ứng với phần vốn đầu tư còn lại. Khoản tiền đền bù trả cho người nắm độc quyền sử dụng được xác định theo quy định tại điểm d khoản 1 Điều 146 của Luật này.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 134. Quyền sử dụng trước đối với sáng chế, kiểu dáng công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Trường hợp trước ngày nộp đơn hoặc ngày ưu tiên (nếu có) của đơn đăng ký sáng chế, kiểu dáng công nghiệp mà có người đã sử dụng hoặc chuẩn bị các điều kiện cần thiết để sử dụng sáng chế, kiểu dáng công nghiệp đồng nhất với sáng chế, kiểu dáng công nghiệp trong đơn đăng ký nhưng được tạo ra một cách độc lập (sau đây gọi là người có quyền sử dụng trước) thì sau khi văn bằng bảo hộ được cấp, người đó có quyền tiếp tục sử dụng sáng chế, kiểu dáng công nghiệp trong phạm vi và khối lượng đã sử dụng hoặc đã chuẩn bị để sử dụng mà không phải xin phép hoặc trả tiền đền bù cho chủ sở hữu sáng chế, kiểu dáng công nghiệp được bảo hộ. Việc thực hiện quyền của người sử dụng trước sáng chế, kiểu dáng công nghiệp không bị coi là xâm phạm quyền của chủ sở hữu sáng chế, kiểu dáng công nghiệp.
+
+2. Người có quyền sử dụng trước sáng chế, kiểu dáng công nghiệp không được phép chuyển giao quyền đó cho người khác, trừ trường hợp chuyển giao quyền đó kèm theo việc chuyển giao cơ sở sản xuất, kinh doanh nơi sử dụng hoặc chuẩn bị sử dụng sáng chế, kiểu dáng công nghiệp. Người có quyền sử dụng trước không được mở rộng phạm vi, khối lượng sử dụng nếu không được chủ sở hữu sáng chế, kiểu dáng công nghiệp cho phép.
+
+##### Điều 135. Nghĩa vụ trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Trừ trường hợp quy định tại khoản 2 Điều này, chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có nghĩa vụ trả thù lao cho tác giả theo thỏa thuận; trường hợp không có thỏa thuận thì mức thù lao trả cho tác giả quy định như sau:
+
+a) 10% lợi nhuận trước thuế mà chủ sở hữu thu được do sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;
+
+b) 15% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trước khi nộp thuế theo quy định.
+
+2. Đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước, chủ sở hữu trả thù lao cho tác giả theo quy định sau đây:
+
+a) Tối thiểu 10% và tối đa 15% lợi nhuận trước thuế mà chủ sở hữu thu được do sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;
+
+b) Tối thiểu 15% và tối đa 20% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trước khi nộp thuế theo quy định.
+
+3. Trong trường hợp sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có đồng tác giả, mức thù lao quy định tại khoản 1 và khoản 2 Điều này là mức dành cho các đồng tác giả. Các đồng tác giả tự thỏa thuận việc phân chia số tiền thù lao do chủ sở hữu chi trả.
+
+4. Nghĩa vụ trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí tồn tại trong suốt thời hạn bảo hộ của sáng chế, kiểu dáng công nghiệp, thiết kế bố trí.
+
+##### Điều 136. Nghĩa vụ sử dụng sáng chế, nhãn hiệu
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Chủ sở hữu sáng chế có nghĩa vụ sản xuất sản phẩm được bảo hộ hoặc áp dụng quy trình được bảo hộ để đáp ứng nhu cầu quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân hoặc các nhu cầu cấp thiết khác của xã hội. Khi có các nhu cầu quy định tại khoản này mà chủ sở hữu sáng chế không thực hiện nghĩa vụ đó thì cơ quan nhà nước có thẩm quyền có thể chuyển giao quyền sử dụng sáng chế cho người khác mà không cần được phép của chủ sở hữu sáng chế theo quy định tại Điều 145 và Điều 146 của Luật này.
+
+2. Chủ sở hữu nhãn hiệu có nghĩa vụ sử dụng liên tục nhãn hiệu. Việc sử dụng nhãn hiệu bởi bên nhận chuyển quyền theo hợp đồng sử dụng nhãn hiệu cũng được coi là hành vi sử dụng nhãn hiệu của chủ sở hữu nhãn hiệu. Trong trường hợp nhãn hiệu không được sử dụng liên tục từ năm năm trở lên thì Giấy chứng nhận đăng ký nhãn hiệu đó bị chấm dứt hiệu lực theo quy định tại Điều 95 của Luật này.
+
+##### Điều 136a. Nghĩa vụ của tổ chức chủ trì đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Thông báo cho đại diện chủ sở hữu nhà nước trong thời hạn ba mươi ngày, kể từ ngày sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước được tạo ra.
+
+2. Nộp đơn đăng ký xác lập quyền đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước tại Việt Nam trong thời hạn sáu tháng, kể từ ngày gửi thông báo cho đại diện chủ sở hữu nhà nước.
+
+3. Trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí theo quy định tại Điều 135 của Luật này.
+
+4. Đối với nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ đến 30% tổng số vốn, phần lợi nhuận sau thuế thu được từ việc sử dụng, chuyển giao quyền sử dụng, chuyển nhượng quyền, góp vốn bằng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí tương ứng với tỷ lệ góp vốn của Nhà nước sau khi đã trả thù lao cho tác giả được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì.
+
+5. Đối với nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn, việc phân chia lợi nhuận sau thuế thu được từ việc sử dụng, chuyển giao quyền sử dụng, chuyển nhượng quyền, góp vốn bằng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước sau khi đã trả thù lao cho tác giả được thực hiện theo quy định sau đây:
+
+a) Thanh toán cho người môi giới (nếu có) theo hợp đồng môi giới nhưng không quá 10%;
+
+b) Trường hợp nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước thì tối thiểu 50% phần lợi nhuận còn lại được dùng để đầu tư cho hoạt động khoa học và công nghệ; số lợi nhuận còn lại được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì;
+
+c) Trường hợp nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn thì phần lợi nhuận còn lại được chia cho các bên tương ứng với tỷ lệ vốn đã đóng góp vào nhiệm vụ khoa học và công nghệ đó. Phần lợi nhuận tương ứng với tỷ lệ góp vốn của Nhà nước được tổ chức chủ trì sử dụng theo quy định tại điểm b khoản này.
+
+6. Tổ chức chủ trì được cấp văn bằng bảo hộ cho sáng chế, kiểu dáng công nghiệp, thiết kế bố trí được đăng ký theo quy định tại khoản 1 và khoản 2 Điều 86a của Luật này có nghĩa vụ thực hiện các quyền sở hữu công nghiệp theo quy định, thực hiện các biện pháp bảo vệ, nộp báo cáo hằng năm cho cơ quan quản lý nhiệm vụ khoa học và công nghệ về việc thực hiện quyền, biện pháp bảo vệ và việc phân chia lợi nhuận.
+
+7. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 137. Nghĩa vụ cho phép sử dụng sáng chế cơ bản nhằm sử dụng sáng chế phụ thuộc
+
+_11/VBHN-VPQH · Phần thứ ba > Chương IX > Mục 2_
+
+1. Sáng chế phụ thuộc là sáng chế được tạo ra trên cơ sở một sáng chế khác (sau đây gọi là sáng chế cơ bản) và chỉ có thể sử dụng được với điều kiện phải sử dụng sáng chế cơ bản.
+
+2. Trong trường hợp chứng minh được sáng chế phụ thuộc tạo ra một bước tiến quan trọng về kỹ thuật so với sáng chế cơ bản và có ý nghĩa kinh tế lớn, chủ sở hữu sáng chế phụ thuộc có quyền yêu cầu chủ sở hữu sáng chế cơ bản chuyển giao quyền sử dụng sáng chế cơ bản với giá cả và điều kiện thương mại hợp lý.
+
+Trong trường hợp chủ sở hữu sáng chế cơ bản không đáp ứng yêu cầu của chủ sở hữu sáng chế phụ thuộc mà không có lý do chính đáng thì cơ quan nhà nước có thẩm quyền có thể chuyển giao quyền sử dụng sáng chế đó cho chủ sở hữu sáng chế phụ thuộc mà không cần được phép của chủ sở hữu sáng chế cơ bản theo quy định tại Điều 145 và Điều 146 của Luật này.
+
+### Chương X. CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+#### Mục 1. CHUYỂN NHƯỢNG QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 138. Quy định chung về chuyển nhượng quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 1_
+
+1. Chuyển nhượng quyền sở hữu công nghiệp là việc chủ sở hữu quyền sở hữu công nghiệp chuyển giao quyền sở hữu của mình cho tổ chức, cá nhân khác.
+
+2. Việc chuyển nhượng quyền sở hữu công nghiệp phải được thực hiện dưới hình thức hợp đồng bằng văn bản (sau đây gọi là hợp đồng chuyển nhượng quyền sở hữu công nghiệp).
+
+##### Điều 139. Các điều kiện hạn chế việc chuyển nhượng quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 1_
+
+1. Chủ sở hữu quyền sở hữu công nghiệp chỉ được chuyển nhượng quyền của mình trong phạm vi được bảo hộ.
+
+2. Quyền đối với chỉ dẫn địa lý không được chuyển nhượng.
+
+3. Quyền đối với tên thương mại chỉ được chuyển nhượng cùng với việc chuyển nhượng toàn bộ cơ sở kinh doanh và hoạt động kinh doanh dưới tên thương mại đó.
+
+4. Việc chuyển nhượng quyền đối với nhãn hiệu không được gây ra sự nhầm lẫn về đặc tính, nguồn gốc của hàng hóa, dịch vụ mang nhãn hiệu.
+
+5. Quyền đối với nhãn hiệu chỉ được chuyển nhượng cho tổ chức, cá nhân đáp ứng các điều kiện đối với người có quyền đăng ký nhãn hiệu đó.
+
+6. Quyền đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước chỉ được chuyển nhượng cho tổ chức được thành lập theo pháp luật Việt Nam, cá nhân là công dân Việt Nam và thường trú tại Việt Nam. Tổ chức, cá nhân nhận chuyển nhượng quyền sở hữu phải thực hiện các nghĩa vụ tương ứng của tổ chức chủ trì theo quy định của Luật này.
+
+##### Điều 140. Nội dung của hợp đồng chuyển nhượng quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 1_
+
+Hợp đồng chuyển nhượng quyền sở hữu công nghiệp phải có các nội dung chủ yếu sau đây:
+
+1. Tên và địa chỉ đầy đủ của bên chuyển nhượng và bên được chuyển nhượng;
+
+2. Căn cứ chuyển nhượng;
+
+3. Giá chuyển nhượng;
+
+4. Quyền và nghĩa vụ của bên chuyển nhượng và bên được chuyển nhượng.
+
+#### Mục 2. CHUYỂN QUYỀN SỬ DỤNG ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 141. Quy định chung về chuyển quyền sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 2_
+
+1. Chuyển quyền sử dụng đối tượng sở hữu công nghiệp là việc chủ sở hữu đối tượng sở hữu công nghiệp cho phép tổ chức, cá nhân khác sử dụng đối tượng sở hữu công nghiệp thuộc phạm vi quyền sử dụng của mình.
+
+2. Việc chuyển quyền sử dụng đối tượng sở hữu công nghiệp phải được thực hiện dưới hình thức hợp đồng bằng văn bản (sau đây gọi là hợp đồng sử dụng đối tượng sở hữu công nghiệp).
+
+##### Điều 142. Hạn chế việc chuyển quyền sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 2_
+
+1. Quyền sử dụng chỉ dẫn địa lý, tên thương mại không được chuyển giao.
+
+2. Quyền sử dụng nhãn hiệu tập thể không được chuyển giao cho tổ chức, cá nhân không phải là thành viên của chủ sở hữu nhãn hiệu tập thể đó.
+
+3. Bên được chuyển quyền không được ký kết hợp đồng thứ cấp với bên thứ ba, trừ trường hợp được bên chuyển quyền cho phép.
+
+4. Bên được chuyển quyền sử dụng nhãn hiệu có nghĩa vụ ghi chỉ dẫn trên hàng hóa, bao bì hàng hóa về việc hàng hóa đó được sản xuất theo hợp đồng sử dụng nhãn hiệu.
+
+5. Bên được chuyển quyền sử dụng sáng chế theo hợp đồng độc quyền có nghĩa vụ sử dụng sáng chế như chủ sở hữu sáng chế theo quy định tại khoản 1 Điều 136 của Luật này.
+
+##### Điều 143. Các dạng hợp đồng sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 2_
+
+Hợp đồng sử dụng đối tượng sở hữu công nghiệp gồm các dạng sau đây:
+
+1. Hợp đồng độc quyền là hợp đồng mà theo đó trong phạm vi và thời hạn chuyển giao, bên được chuyển quyền được độc quyền sử dụng đối tượng sở hữu công nghiệp, bên chuyển quyền không được ký kết hợp đồng sử dụng đối tượng sở hữu công nghiệp với bất kỳ bên thứ ba nào và chỉ được sử dụng đối tượng sở hữu công nghiệp đó nếu được phép của bên được chuyển quyền;
+
+2. Hợp đồng không độc quyền là hợp đồng mà theo đó trong phạm vi và thời hạn chuyển giao quyền sử dụng, bên chuyển quyền vẫn có quyền sử dụng đối tượng sở hữu công nghiệp, quyền ký kết hợp đồng sử dụng đối tượng sở hữu công nghiệp không độc quyền với người khác;
+
+3. Hợp đồng sử dụng đối tượng sở hữu công nghiệp thứ cấp là hợp đồng mà theo đó bên chuyển quyền là người được chuyển giao quyền sử dụng đối tượng sở hữu công nghiệp đó theo một hợp đồng khác.
+
+##### Điều 144. Nội dung hợp đồng sử dụng đối tượng sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 2_
+
+1. Hợp đồng sử dụng đối tượng sở hữu công nghiệp phải có các nội dung chủ yếu sau đây:
+
+a) Tên và địa chỉ đầy đủ của bên chuyển quyền và bên được chuyển quyền;
+
+b) Căn cứ chuyển giao quyền sử dụng;
+
+c) Dạng hợp đồng;
+
+d) Phạm vi chuyển giao, gồm giới hạn quyền sử dụng, giới hạn lãnh thổ;
+
+đ) Thời hạn hợp đồng;
+
+e) Giá chuyển giao quyền sử dụng;
+
+g) Quyền và nghĩa vụ của bên chuyển quyền và bên được chuyển quyền.
+
+2. Hợp đồng sử dụng đối tượng sở hữu công nghiệp không được có các điều khoản hạn chế bất hợp lý quyền của bên được chuyển quyền, đặc biệt là các điều khoản không xuất phát từ quyền của bên chuyển quyền sau đây:
+
+a) Cấm bên được chuyển quyền cải tiến đối tượng sở hữu công nghiệp, trừ nhãn hiệu; buộc bên được chuyển quyền phải chuyển giao miễn phí cho bên chuyển quyền các cải tiến đối tượng sở hữu công nghiệp do bên được chuyển quyền tạo ra hoặc quyền đăng ký sở hữu công nghiệp, quyền sở hữu công nghiệp đối với các cải tiến đó;
+
+b) Trực tiếp hoặc gián tiếp hạn chế bên được chuyển quyền xuất khẩu hàng hóa, dịch vụ được sản xuất hoặc cung cấp theo hợp đồng sử dụng đối tượng sở hữu công nghiệp sang các vùng lãnh thổ không phải là nơi mà bên chuyển quyền nắm giữ quyền sở hữu công nghiệp tương ứng hoặc có độc quyền nhập khẩu hàng hóa đó;
+
+c) Buộc bên được chuyển quyền phải mua toàn bộ hoặc một tỷ lệ nhất định các nguyên liệu, linh kiện hoặc thiết bị của bên chuyển quyền hoặc của bên thứ ba do bên chuyển quyền chỉ định mà không nhằm mục đích bảo đảm chất lượng hàng hóa, dịch vụ do bên được chuyển quyền sản xuất hoặc cung cấp;
+
+d) Cấm bên được chuyển quyền khiếu kiện về hiệu lực của quyền sở hữu công nghiệp hoặc quyền chuyển giao của bên chuyển quyền.
+
+3. Các điều khoản trong hợp đồng thuộc các trường hợp quy định tại khoản 2 Điều này mặc nhiên bị vô hiệu.
+
+#### Mục 3. BẮT BUỘC CHUYỂN GIAO QUYỀN SỬ DỤNG ĐỐI VỚI SÁNG CHẾ
+
+##### Điều 145. Căn cứ bắt buộc chuyển giao quyền sử dụng đối với sáng chế
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 3_
+
+1. Trong các trường hợp sau đây, quyền sử dụng sáng chế được chuyển giao cho tổ chức, cá nhân khác sử dụng theo quyết định của cơ quan nhà nước có thẩm quyền theo quy định tại khoản 1 Điều 147 của Luật này mà không cần được sự đồng ý của người nắm độc quyền sử dụng sáng chế:
+
+a) Việc sử dụng sáng chế nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;
+
+b) Người nắm độc quyền sử dụng sáng chế không thực hiện nghĩa vụ sử dụng sáng chế quy định tại khoản 1 Điều 136 và khoản 5 Điều 142 của Luật này sau khi kết thúc bốn năm kể từ ngày nộp đơn đăng ký sáng chế và kết thúc ba năm kể từ ngày cấp Bằng độc quyền sáng chế;
+
+c) Người có nhu cầu sử dụng sáng chế không đạt được thỏa thuận với người nắm độc quyền sử dụng sáng chế về việc ký kết hợp đồng sử dụng sáng chế mặc dù trong một thời gian hợp lý đã cố gắng thương lượng với mức giá và các điều kiện thương mại thỏa đáng;
+
+d) Người nắm độc quyền sử dụng sáng chế bị coi là thực hiện hành vi hạn chế cạnh tranh bị cấm theo quy định của pháp luật về cạnh tranh;
+
+đ) Việc sử dụng sáng chế nhằm đáp ứng nhu cầu về dược phẩm để phòng bệnh, chữa bệnh của quốc gia khác có đủ điều kiện nhập khẩu theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+2. Người nắm độc quyền sử dụng sáng chế có quyền yêu cầu chấm dứt quyền sử dụng khi căn cứ chuyển giao quy định tại khoản 1 Điều này không còn tồn tại và không có khả năng tái xuất hiện với điều kiện việc chấm dứt quyền sử dụng đó không gây thiệt hại cho người được chuyển giao quyền sử dụng sáng chế.
+
+##### Điều 146. Điều kiện hạn chế quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 3_
+
+1. Quyền sử dụng sáng chế được chuyển giao theo quyết định của cơ quan nhà nước có thẩm quyền phải phù hợp với các điều kiện sau đây:
+
+a) Quyền sử dụng được chuyển giao thuộc dạng không độc quyền;
+
+b) Quyền sử dụng được chuyển giao chỉ được giới hạn trong phạm vi và thời hạn đủ để đáp ứng mục tiêu chuyển giao, trừ trường hợp quy định tại điểm d khoản 1 Điều 145 của Luật này. Đối với sáng chế trong lĩnh vực công nghệ bán dẫn thì việc chuyển giao quyền sử dụng chỉ nhằm mục đích công cộng, phi thương mại hoặc nhằm xử lý hành vi hạn chế cạnh tranh theo quy định của pháp luật về cạnh tranh;
+
+c) Người được chuyển giao quyền sử dụng không được chuyển nhượng quyền đó cho người khác, trừ trường hợp chuyển nhượng cùng với cơ sở kinh doanh của mình và không được chuyển giao quyền sử dụng thứ cấp cho người khác;
+
+d) Người được chuyển giao quyền sử dụng phải trả cho người nắm độc quyền sử dụng sáng chế khoản tiền đền bù theo thỏa thuận, trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ, trừ trường hợp quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc để nhập khẩu dược phẩm theo cơ chế của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và khoản tiền đền bù cho việc sử dụng sáng chế được chuyển giao theo quyết định bắt buộc đã được trả tại nước xuất khẩu;
+
+đ) Quyền sử dụng được chuyển giao chủ yếu để cung cấp cho thị trường trong nước, trừ trường hợp quy định tại điểm d và điểm đ khoản 1 Điều 145 của Luật này.
+
+2. Ngoài các điều kiện quy định tại khoản 1 Điều này, quyền sử dụng sáng chế được chuyển giao trong trường hợp quy định tại khoản 2 Điều 137 của Luật này còn phải đáp ứng các điều kiện sau đây:
+
+a) Người nắm độc quyền sử dụng sáng chế cơ bản cũng được chuyển giao quyền sử dụng sáng chế phụ thuộc với những điều kiện hợp lý;
+
+b) Người được chuyển giao quyền sử dụng sáng chế cơ bản không được chuyển nhượng quyền đó, trừ trường hợp chuyển nhượng cùng với toàn bộ quyền đối với sáng chế phụ thuộc.
+
+##### Điều 147. Thẩm quyền và thủ tục chuyển giao quyền sử dụng sáng chế theo quyết định bắt buộc
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 3_
+
+1. Bộ Khoa học và Công nghệ ban hành quyết định chuyển giao quyền sử dụng sáng chế trên cơ sở xem xét yêu cầu được chuyển giao quyền sử dụng đối với trường hợp quy định tại các điểm b, c và d khoản 1 Điều 145 của Luật này.
+
+Bộ, cơ quan ngang Bộ ban hành quyết định chuyển giao quyền sử dụng sáng chế thuộc lĩnh vực quản lý nhà nước của mình trong trường hợp quy định tại điểm a và điểm đ khoản 1 Điều 145 của Luật này trên cơ sở tham khảo ý kiến của Bộ Khoa học và Công nghệ.
+
+2. Quyết định chuyển giao quyền sử dụng sáng chế phải ấn định phạm vi và các điều kiện sử dụng phù hợp với quy định tại Điều 146 của Luật này.
+
+3. Cơ quan nhà nước có thẩm quyền quyết định chuyển giao quyền sử dụng sáng chế phải thông báo ngay cho người nắm độc quyền sử dụng sáng chế về quyết định đó.
+
+4. Quyết định chuyển giao quyền sử dụng sáng chế hoặc từ chối chuyển giao quyền sử dụng sáng chế có thể bị khiếu nại, bị khởi kiện theo quy định của pháp luật.
+
+5. Chính phủ quy định cụ thể thủ tục chuyển giao quyền sử dụng đối với sáng chế quy định tại Điều này.
+
+#### Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 148. Hiệu lực của hợp đồng chuyển giao quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 4_
+
+1. Đối với các loại quyền sở hữu công nghiệp được xác lập trên cơ sở đăng ký theo quy định tại điểm a khoản 3 Điều 6 của Luật này, hợp đồng chuyển nhượng quyền sở hữu công nghiệp chỉ có hiệu lực khi đã được đăng ký tại cơ quan quản lý nhà nước về quyền sở hữu công nghiệp.
+
+2. Đối với các loại quyền sở hữu công nghiệp được xác lập trên cơ sở đăng ký theo quy định tại điểm a khoản 3 Điều 6 của Luật này, hợp đồng sử dụng đối tượng sở hữu công nghiệp có hiệu lực theo thỏa thuận giữa các bên.
+
+3. Hợp đồng sử dụng đối tượng sở hữu công nghiệp tại khoản 2 Điều này, trừ hợp đồng sử dụng nhãn hiệu, phải đăng ký tại cơ quan quản lý nhà nước về quyền sở hữu công nghiệp mới có giá trị pháp lý đối với bên thứ ba.
+
+4. Hợp đồng sử dụng đối tượng sở hữu công nghiệp mặc nhiên bị chấm dứt hiệu lực nếu quyền sở hữu công nghiệp của bên giao bị chấm dứt.
+
+##### Điều 149. Hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 4_
+
+Hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp, hợp đồng chuyển nhượng quyền sở hữu công nghiệp bao gồm:
+
+1. Tờ khai đăng ký theo mẫu quy định;
+
+2. Bản gốc hoặc bản sao hợp lệ hợp đồng;
+
+3. Bản gốc văn bằng bảo hộ đối với trường hợp chuyển nhượng quyền sở hữu công nghiệp;
+
+4. Văn bản đồng ý của các đồng chủ sở hữu, văn bản giải trình lý do không đồng ý của bất kỳ đồng chủ sở hữu nào về việc chuyển giao quyền nếu quyền sở hữu công nghiệp thuộc sở hữu chung;
+
+5. Chứng từ nộp phí, lệ phí;
+
+6. Giấy ủy quyền nếu nộp hồ sơ thông qua đại diện.
+
+##### Điều 150. Xử lý hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương X > Mục 4_
+
+Trình tự, thủ tục tiếp nhận và xử lý hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp, hợp đồng chuyển nhượng quyền sở hữu công nghiệp do Chính phủ quy định.
+
+### Chương XI. ĐẠI DIỆN SỞ HỮU CÔNG NGHIỆP
+
+##### Điều 151. Dịch vụ đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Dịch vụ đại diện sở hữu công nghiệp bao gồm:
+
+a) Đại diện cho tổ chức, cá nhân trước cơ quan nhà nước có thẩm quyền về xác lập và bảo vệ quyền sở hữu công nghiệp;
+
+b) Tư vấn về vấn đề liên quan đến thủ tục xác lập và bảo vệ quyền sở hữu công nghiệp;
+
+c) Các dịch vụ khác liên quan đến thủ tục xác lập và bảo vệ quyền sở hữu công nghiệp.
+
+2. Đại diện sở hữu công nghiệp gồm tổ chức kinh doanh dịch vụ đại diện sở hữu công nghiệp (sau đây gọi là tổ chức dịch vụ đại diện sở hữu công nghiệp) và cá nhân hành nghề đại diện sở hữu công nghiệp trong tổ chức đó (sau đây gọi là người đại diện sở hữu công nghiệp).
+
+##### Điều 152. Phạm vi quyền của đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Tổ chức dịch vụ đại diện sở hữu công nghiệp chỉ được thực hiện các dịch vụ trong phạm vi được ủy quyền và được phép ủy quyền lại cho tổ chức dịch vụ đại diện sở hữu công nghiệp khác, nếu được sự đồng ý bằng văn bản của người ủy quyền.
+
+2. Tổ chức dịch vụ đại diện sở hữu công nghiệp có quyền từ bỏ hoạt động đại diện sở hữu công nghiệp nếu đã chuyển giao một cách hợp pháp công việc đại diện chưa hoàn tất cho tổ chức dịch vụ đại diện sở hữu công nghiệp khác.
+
+3. Đại diện sở hữu công nghiệp không được thực hiện các hoạt động sau đây:
+
+a) Đồng thời đại diện cho các bên tranh chấp với nhau về quyền sở hữu công nghiệp;
+
+b) Rút đơn yêu cầu cấp văn bằng bảo hộ, tuyên bố từ bỏ sự bảo hộ, rút đơn khiếu nại về việc xác lập quyền sở hữu công nghiệp nếu không được bên ủy quyền đại diện cho phép;
+
+c) Lừa dối hoặc ép buộc khách hàng trong việc giao kết và thực hiện hợp đồng dịch vụ đại diện sở hữu công nghiệp.
+
+##### Điều 153. Trách nhiệm của đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Đại diện sở hữu công nghiệp có trách nhiệm sau đây:
+
+a) Thông báo các khoản, mức phí, lệ phí liên quan đến thủ tục xác lập và bảo vệ quyền sở hữu công nghiệp cho khách hàng;
+
+b) Giữ bí mật thông tin, tài liệu được giao liên quan đến vụ việc mà mình đại diện;
+
+c) Thông tin trung thực và đầy đủ các thông báo, yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp; giao kịp thời văn bằng bảo hộ và các quyết định khác cho bên được đại diện;
+
+d) Thực hiện kịp thời các yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp đối với bên được đại diện để bảo vệ quyền và lợi ích hợp pháp của bên được đại diện;
+
+đ) Thông báo cho cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp các thay đổi về tên, địa chỉ và thông tin khác của bên được đại diện khi cần thiết.
+
+2. Tổ chức dịch vụ đại diện sở hữu công nghiệp phải chịu trách nhiệm dân sự đối với người được đại diện về hoạt động đại diện do người đại diện sở hữu công nghiệp thực hiện nhân danh tổ chức.
+
+##### Điều 154. Điều kiện kinh doanh dịch vụ đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Doanh nghiệp, hợp tác xã, tổ chức hành nghề luật sư, tổ chức dịch vụ khoa học và công nghệ được thành lập và hoạt động theo quy định của pháp luật có ít nhất một cá nhân có Chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp, được kinh doanh dịch vụ đại diện sở hữu công nghiệp với danh nghĩa tổ chức dịch vụ đại diện sở hữu công nghiệp, trừ trường hợp quy định tại khoản 2 Điều này.
+
+2. Tổ chức hành nghề luật sư nước ngoài hành nghề tại Việt Nam không được kinh doanh dịch vụ đại diện sở hữu công nghiệp.
+
+##### Điều 155. Điều kiện hành nghề dịch vụ đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Cá nhân được phép hành nghề dịch vụ đại diện sở hữu công nghiệp nếu đáp ứng các điều kiện sau đây:
+
+a) Có Chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp;
+
+b) Hoạt động cho một tổ chức dịch vụ đại diện sở hữu công nghiệp.
+
+2. Cá nhân đáp ứng các điều kiện sau đây thì được cấp Chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp, trừ trường hợp quy định tại khoản 2a Điều này:
+
+a) Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;
+
+b) Thường trú tại Việt Nam;
+
+c) Có bằng cử nhân hoặc văn bằng trình độ tương đương đối với trường hợp hành nghề trong lĩnh vực nhãn hiệu, chỉ dẫn địa lý, tên thương mại, chống cạnh tranh không lành mạnh, bí mật kinh doanh; có bằng cử nhân hoặc văn bằng trình độ tương đương chuyên ngành khoa học tự nhiên hoặc khoa học kỹ thuật đối với trường hợp hành nghề trong lĩnh vực sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;
+
+d) Đã trực tiếp làm công tác pháp luật về sở hữu công nghiệp từ năm năm trở lên hoặc đã trực tiếp làm công tác thẩm định các loại đơn đăng ký sở hữu công nghiệp tại cơ quan quốc gia hoặc quốc tế về sở hữu công nghiệp từ năm năm trở lên hoặc đã tốt nghiệp khóa đào tạo pháp luật về sở hữu công nghiệp được cơ quan có thẩm quyền công nhận;
+
+đ) Không phải là công chức, viên chức, người lao động đang làm việc tại cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp;
+
+e) Đã đạt yêu cầu tại kỳ kiểm tra về nghiệp vụ đại diện sở hữu công nghiệp do cơ quan có thẩm quyền tổ chức.
+
+2a. Công dân Việt Nam là luật sư được phép hành nghề theo quy định của Luật Luật sư, thường trú tại Việt Nam thì được cấp Chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp trong lĩnh vực nhãn hiệu, chỉ dẫn địa lý, tên thương mại, chống cạnh tranh không lành mạnh, bí mật kinh doanh nếu đã tốt nghiệp khóa đào tạo pháp luật về sở hữu công nghiệp được cơ quan có thẩm quyền công nhận.
+
+3. Chính phủ quy định cụ thể chương trình đào tạo pháp luật về sở hữu công nghiệp, việc kiểm tra nghiệp vụ đại diện sở hữu công nghiệp, cấp chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp.
+
+##### Điều 156. Ghi nhận, xóa tên tổ chức dịch vụ đại diện sở hữu công nghiệp, thu hồi chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp
+
+_11/VBHN-VPQH · Phần thứ ba > Chương XI_
+
+1. Tổ chức, cá nhân đáp ứng các điều kiện kinh doanh, hành nghề dịch vụ đại diện sở hữu công nghiệp quy định tại Điều 154 và Điều 155 của Luật này được cơ quan quản lý nhà nước về quyền sở hữu công nghiệp ghi nhận trong Sổ đăng ký quốc gia về đại diện sở hữu công nghiệp và công bố trên Công báo sở hữu công nghiệp theo yêu cầu của tổ chức, cá nhân đó.
+
+2. Trường hợp đại diện sở hữu công nghiệp không còn đáp ứng các điều kiện kinh doanh, hành nghề quy định tại Điều 154 và Điều 155 của Luật này, cơ quan quản lý nhà nước về quyền sở hữu công nghiệp thu hồi Chứng chỉ hành nghề đại diện sở hữu công nghiệp, xóa tên đại diện sở hữu công nghiệp trong Sổ đăng ký quốc gia về sở hữu công nghiệp và công bố trên Công báo sở hữu công nghiệp.
+
+3. Tổ chức dịch vụ đại diện sở hữu công nghiệp vi phạm quy định tại khoản 3 Điều 152 và Điều 153 của Luật này thì bị xử lý theo quy định của pháp luật.
+
+4. Người đại diện sở hữu công nghiệp có sai phạm về chuyên môn, nghiệp vụ trong khi hành nghề hoặc vi phạm quy định tại điểm c khoản 3 Điều 152 và điểm a khoản 1 Điều 153 của Luật này thì tuỳ theo tính chất, mức độ vi phạm có thể bị cảnh cáo, phạt tiền, thu hồi chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp.
+
+### Phần tư. QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+### Chương XII. ĐIỀU KIỆN BẢO HỘ QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+##### Điều 157. Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+1. Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng là tổ chức, cá nhân chọn tạo hoặc phát hiện và phát triển giống cây trồng hoặc đầu tư cho công tác chọn tạo hoặc phát hiện và phát triển giống cây trồng hoặc được chuyển giao quyền đối với giống cây trồng.
+
+2. Tổ chức, cá nhân quy định tại khoản 1 Điều này bao gồm tổ chức, cá nhân Việt Nam; tổ chức nước ngoài, cá nhân nước ngoài là công dân quốc gia thành viên Hiệp hội quốc tế về bảo hộ giống cây trồng mới hoặc quốc gia có ký kết với nước Cộng hòa xã hội chủ nghĩa Việt Nam thỏa thuận về bảo hộ giống cây trồng; cá nhân nước ngoài thường trú tại Việt Nam hoặc có cơ sở sản xuất, kinh doanh giống cây trồng tại Việt Nam; tổ chức nước ngoài có cơ sở sản xuất, kinh doanh giống cây trồng tại Việt Nam; tổ chức, cá nhân thường trú hoặc có cơ sở sản xuất, kinh doanh giống cây trồng trên lãnh thổ của quốc gia thành viên Hiệp hội quốc tế về bảo hộ giống cây trồng mới.
+
+##### Điều 158. Điều kiện chung đối với giống cây trồng được bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+Giống cây trồng được bảo hộ là giống cây trồng được chọn tạo hoặc phát hiện và phát triển, có tính mới, tính khác biệt, tính đồng nhất, tính ổn định và có tên phù hợp.
+
+##### Điều 159. Tính mới của giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+Giống cây trồng được coi là có tính mới nếu vật liệu nhân giống hoặc sản phẩm thu hoạch của giống cây trồng đó chưa được người có quyền đăng ký quy định tại Điều 164 của Luật này hoặc người được phép của người đó bán hoặc phân phối bằng cách khác nhằm mục đích khai thác giống cây trồng trên lãnh thổ Việt Nam trước ngày nộp đơn đăng ký một năm hoặc ngoài lãnh thổ Việt Nam trước ngày nộp đơn đăng ký sáu năm đối với giống cây trồng thuộc loài thân gỗ và cây leo thân gỗ, bốn năm đối với giống cây trồng khác.
+
+##### Điều 160. Tính khác biệt của giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+1. Giống cây trồng được coi là có tính khác biệt nếu có khả năng phân biệt rõ ràng với các giống cây trồng khác được biết đến rộng rãi tại thời điểm nộp đơn hoặc ngày ưu tiên nếu đơn được hưởng quyền ưu tiên.
+
+2. Giống cây trồng được biết đến rộng rãi quy định tại khoản 1 Điều này là giống cây trồng thuộc một trong các trường hợp sau đây:
+
+a) Giống cây trồng mà vật liệu nhân giống hoặc vật liệu thu hoạch của giống đó được sử dụng một cách rộng rãi trên thị trường ở bất kỳ quốc gia nào tại thời điểm nộp đơn đăng ký bảo hộ;
+
+b) Giống cây trồng đã được bảo hộ hoặc đưa vào Danh mục giống cây trồng ở bất kỳ quốc gia nào;
+
+c) Giống cây trồng là đối tượng trong đơn đăng ký bảo hộ hoặc đơn đăng ký vào Danh mục giống cây trồng ở bất kỳ quốc gia nào, nếu các đơn này không bị từ chối.
+
+##### Điều 161. Tính đồng nhất của giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+Giống cây trồng được coi là có tính đồng nhất nếu có sự biểu hiện như nhau về các tính trạng liên quan, trừ những sai lệch trong phạm vi cho phép đối với một số tính trạng cụ thể trong quá trình nhân giống.
+
+##### Điều 162. Tính ổn định của giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+Giống cây trồng được coi là có tính ổn định nếu các tính trạng liên quan của giống cây trồng đó vẫn giữ được các biểu hiện như mô tả ban đầu, không bị thay đổi sau mỗi vụ nhân giống hoặc sau mỗi chu kỳ nhân giống trong trường hợp nhân giống theo chu kỳ.
+
+##### Điều 163. Tên của giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XII_
+
+1. Tổ chức, cá nhân đăng ký quyền đối với giống cây trồng phải đề xuất một tên phù hợp cho giống cây trồng với cơ quan quản lý nhà nước về quyền đối với giống cây trồng, tên đó phải trùng với tên đã đăng ký bảo hộ ở bất kỳ quốc gia thành viên nào của Hiệp hội quốc tế về bảo hộ giống cây trồng mới và quốc gia có ký kết thỏa thuận với nước Cộng hòa xã hội chủ nghĩa Việt Nam về bảo hộ giống cây trồng.
+
+2. Tên của giống cây trồng được coi là phù hợp nếu tên đó có khả năng dễ dàng phân biệt được với tên của các giống cây trồng khác được biết đến rộng rãi trong cùng một loài hoặc loài tương tự.
+
+3. Tên của giống cây trồng không được coi là phù hợp trong các trường hợp sau đây:
+
+a) Chỉ bao gồm các chữ số, trừ trường hợp chữ số liên quan đến đặc tính hoặc sự hình thành giống đó hoặc bao gồm cả tên loài của giống cây trồng đó;
+
+b) Vi phạm đạo đức xã hội;
+
+c) Dễ gây hiểu nhầm về các đặc trưng, đặc tính, giá trị của giống đó;
+
+d) Dễ gây hiểu nhầm về danh tính của tác giả;
+
+đ) Trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu, tên thương mại, chỉ dẫn địa lý đã được bảo hộ trước ngày công bố đơn đăng ký bảo hộ giống cây trồng;
+
+e) Ảnh hưởng đến quyền đã có trước của tổ chức, cá nhân khác.
+
+4. Tổ chức, cá nhân chào bán hoặc đưa ra thị trường vật liệu nhân giống của giống cây trồng phải sử dụng tên giống cây trồng như tên đã ghi trong bằng bảo hộ, kể cả sau khi kết thúc thời hạn bảo hộ.
+
+5. Khi tên giống cây trồng được kết hợp với nhãn hiệu hàng hóa, tên thương mại hoặc các chỉ dẫn tương tự với tên giống cây trồng đã được đăng ký để chào bán hoặc đưa ra thị trường thì tên đó vẫn phải có khả năng nhận biết một cách dễ dàng.
+
+6. Trường hợp tên giống cây trồng đăng ký bảo hộ không phù hợp với các yêu cầu quy định tại khoản 2 và khoản 3 Điều này, cơ quan quản lý nhà nước về quyền đối với giống cây trồng từ chối tên đó và yêu cầu người đăng ký đề xuất tên khác trong thời hạn ba mươi ngày, kể từ ngày ban hành thông báo. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng ghi nhận tên chính thức của giống cây trồng từ thời điểm cấp Bằng bảo hộ giống cây trồng.
+
+### Chương XIII. XÁC LẬP QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+#### Mục 1. XÁC LẬP QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+##### Điều 164. Đăng ký quyền đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Để được bảo hộ quyền đối với giống cây trồng, tổ chức, cá nhân phải thực hiện việc nộp đơn đăng ký bảo hộ cho cơ quan quản lý nhà nước về quyền đối với giống cây trồng.
+
+2. Tổ chức, cá nhân có quyền đăng ký bảo hộ giống cây trồng (sau đây gọi là người đăng ký) bao gồm:
+
+a) Tác giả trực tiếp chọn tạo hoặc phát hiện và phát triển giống cây trồng bằng công sức và chi phí của mình;
+
+b) Tổ chức, cá nhân đầu tư cho tác giả chọn tạo hoặc phát hiện và phát triển giống cây trồng dưới hình thức giao việc, thuê việc, trừ trường hợp các bên có thỏa thuận khác hoặc trường hợp quy định tại khoản 3 và khoản 4 Điều này;
+
+c) Tổ chức, cá nhân được chuyển giao, thừa kế, kế thừa quyền đăng ký bảo hộ giống cây trồng.
+
+3. Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, quyền đăng ký giống cây trồng được giao cho tổ chức chủ trì nhiệm vụ đó một cách tự động và không bồi hoàn.
+
+4. Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, phần quyền đăng ký đối với giống cây trồng tương ứng với tỷ lệ phần ngân sách nhà nước được giao cho tổ chức chủ trì một cách tự động và không bồi hoàn.
+
+##### Điều 165. Đại diện quyền đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Tổ chức, cá nhân Việt Nam; tổ chức, cá nhân nước ngoài thường trú tại Việt Nam hoặc có cơ sở sản xuất, kinh doanh giống cây trồng tại Việt Nam nộp đơn đăng ký quyền đối với giống cây trồng trực tiếp hoặc qua tổ chức dịch vụ đại diện quyền đối với giống cây trồng; các tổ chức, cá nhân khác theo quy định tại Điều 157 của Luật này nộp đơn qua tổ chức dịch vụ đại diện quyền đối với giống cây trồng.
+
+2. Tổ chức đáp ứng các điều kiện sau đây được kinh doanh dịch vụ đại diện quyền đối với giống cây trồng với danh nghĩa tổ chức dịch vụ đại diện quyền:
+
+a) Là doanh nghiệp, hợp tác xã, tổ chức hành nghề luật sư, tổ chức dịch vụ khoa học và công nghệ Việt Nam được thành lập và hoạt động theo quy định của pháp luật, trừ tổ chức hành nghề luật sư nước ngoài hành nghề tại Việt Nam;
+
+b) Có ít nhất một cá nhân có Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng.
+
+3. Dịch vụ đại diện quyền đối với giống cây trồng bao gồm: đại diện cho tổ chức, cá nhân trước cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng; tư vấn về thủ tục xác lập và bảo vệ quyền đối với giống cây trồng; các dịch vụ khác liên quan đến thủ tục xác lập và bảo vệ quyền đối với giống cây trồng.
+
+4. Đại diện quyền đối với giống cây trồng có trách nhiệm sau đây:
+
+a) Thông báo các khoản, mức phí, lệ phí liên quan đến thủ tục xác lập và bảo vệ quyền đối với giống cây trồng cho khách hàng;
+
+b) Giữ bí mật thông tin, tài liệu được giao liên quan đến vụ việc mà mình đại diện;
+
+c) Thông tin trung thực và đầy đủ các thông báo, yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng; giao kịp thời Bằng bảo hộ giống cây trồng và các quyết định khác cho bên được đại diện;
+
+d) Thực hiện kịp thời các yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng đối với bên được đại diện để bảo vệ quyền và lợi ích hợp pháp của bên được đại diện;
+
+đ) Thông báo cho cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng các thay đổi về tên, địa chỉ và thông tin khác của bên được đại diện; thông tin thay đổi về tên, địa chỉ, người đại diện của bên đại diện;
+
+e) Tổ chức dịch vụ đại diện quyền đối với giống cây trồng phải chịu trách nhiệm dân sự đối với người thực hiện hoạt động đại diện quyền đối với giống cây trồng nhân danh tổ chức.
+
+5. Cá nhân được phép hành nghề dịch vụ đại diện quyền đối với giống cây trồng nếu đáp ứng các điều kiện sau đây:
+
+a) Có Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng;
+
+b) Hoạt động trong một tổ chức dịch vụ đại diện quyền đối với giống cây trồng.
+
+6. Cá nhân được cấp Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng nếu đáp ứng các điều kiện sau đây:
+
+a) Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;
+
+b) Thường trú tại Việt Nam;
+
+c) Có bằng cử nhân hoặc văn bằng trình độ tương đương;
+
+d) Đã trực tiếp làm công tác pháp luật về quyền đối với giống cây trồng từ năm năm trở lên hoặc đã trực tiếp làm công tác thẩm định đơn đăng ký quyền đối với giống cây trồng tại cơ quan quốc gia hoặc quốc tế về quyền đối với giống cây trồng từ năm năm trở lên hoặc đã tốt nghiệp khóa đào tạo pháp luật về quyền đối với giống cây trồng được cơ quan có thẩm quyền công nhận;
+
+đ) Không phải là công chức, viên chức, người lao động đang làm việc tại cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng;
+
+e) Đã đạt yêu cầu tại kỳ kiểm tra về nghiệp vụ đại diện quyền đối với giống cây trồng do cơ quan có thẩm quyền tổ chức.
+
+7. Chính phủ quy định chi tiết chương trình đào tạo pháp luật về quyền đối với giống cây trồng, việc kiểm tra nghiệp vụ đại diện quyền đối với giống cây trồng, cấp Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng.
+
+##### Điều 166. Nguyên tắc nộp đơn đầu tiên đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Trường hợp có từ hai người trở lên độc lập nộp đơn đăng ký bảo hộ vào các ngày khác nhau cho cùng một giống cây trồng thì Bằng bảo hộ giống cây trồng chỉ có thể được cấp cho người đăng ký hợp lệ sớm nhất.
+
+2. Trường hợp có nhiều đơn đăng ký bảo hộ cho cùng một giống cây trồng được nộp vào cùng một ngày thì Bằng bảo hộ giống cây trồng chỉ có thể được cấp cho người nào đứng tên nộp một đơn duy nhất theo sự thoả thuận của tất cả những người đăng ký; nếu những người đăng ký không thoả thuận được thì cơ quan quản lý nhà nước về quyền đối với giống cây trồng sẽ xem xét để cấp Bằng bảo hộ giống cây trồng trên cơ sở xác định người đầu tiên đã chọn tạo hoặc phát hiện và phát triển giống cây trồng đó.
+
+##### Điều 167. Nguyên tắc ưu tiên đối với đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Người đăng ký có quyền yêu cầu được hưởng quyền ưu tiên trong trường hợp đơn đăng ký bảo hộ được nộp trong thời hạn mười hai tháng kể từ ngày nộp đơn đăng ký bảo hộ cùng một giống cây trồng tại nước có ký kết với Cộng hòa xã hội chủ nghĩa Việt Nam thỏa thuận về bảo hộ giống cây trồng. Ngày nộp đơn đầu tiên không tính vào thời hạn này.
+
+2. Để được hưởng quyền ưu tiên, người đăng ký phải thể hiện yêu cầu được hưởng quyền ưu tiên trong đơn đăng ký bảo hộ. Trong thời hạn chậm nhất là ba tháng, kể từ ngày nộp đơn đăng ký, người đăng ký phải cung cấp bản sao các tài liệu về đơn đầu tiên được cơ quan có thẩm quyền xác nhận và các mẫu hoặc bằng chứng khác xác nhận giống cây trồng ở hai đơn là một và phải nộp lệ phí. Người đăng ký có quyền cung cấp thông tin, tài liệu hoặc vật liệu cần thiết cho cơ quan quản lý nhà nước về quyền đối với giống cây trồng thẩm định theo quy định tại Điều 176 và Điều 178 của Luật này trong thời hạn hai năm sau ngày kết thúc thời hạn hưởng quyền ưu tiên hoặc trong thời hạn thích hợp tuỳ thuộc vào loài của giống cây trồng trong đơn, sau khi đơn đầu tiên bị từ chối hoặc rút bỏ.
+
+3. Đơn đăng ký bảo hộ được hưởng quyền ưu tiên thì ngày ưu tiên là ngày nộp đơn đầu tiên.
+
+4. Trong thời hạn quy định tại khoản 1 Điều này, việc nộp một đơn khác hoặc công bố hoặc sử dụng giống cây trồng là đối tượng của đơn đầu tiên không bị coi là căn cứ để từ chối đơn đăng ký bảo hộ được hưởng quyền ưu tiên.
+
+##### Điều 168. Bằng bảo hộ giống cây trồng và Sổ đăng ký quốc gia về giống cây trồng được bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Bằng bảo hộ giống cây trồng ghi nhận tên giống và loài cây trồng, tên chủ sở hữu quyền đối với giống cây trồng (sau đây gọi là chủ bằng bảo hộ), tên tác giả giống cây trồng và thời hạn bảo hộ quyền đối với giống cây trồng.
+
+2. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng ghi nhận việc cấp Bằng bảo hộ và nội dung Bằng bảo hộ vào Sổ đăng ký quốc gia về giống cây trồng được bảo hộ và lưu giữ các thông tin đó.
+
+##### Điều 169. Hiệu lực của Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Bằng bảo hộ giống cây trồng có hiệu lực trên toàn lãnh thổ Việt Nam.
+
+2. Bằng bảo hộ giống cây trồng có hiệu lực kể từ ngày cấp đến hết hai mươi lăm năm đối với giống cây thân gỗ và cây leo thân gỗ; đến hết hai mươi năm đối với các giống cây trồng khác.
+
+3. Bằng bảo hộ giống cây trồng có thể bị đình chỉ hoặc hủy bỏ hiệu lực theo quy định tại Điều 170 và Điều 171 của Luật này.
+
+##### Điều 170. Đình chỉ, phục hồi hiệu lực Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Bằng bảo hộ giống cây trồng có thể bị đình chỉ hiệu lực trong các trường hợp sau đây:
+
+a) Giống cây trồng được bảo hộ không còn đáp ứng điều kiện về tính đồng nhất và tính ổn định như tại thời điểm cấp Bằng;
+
+b) Chủ bằng bảo hộ không nộp lệ phí duy trì hiệu lực theo quy định;
+
+c) Chủ bằng bảo hộ không cung cấp tài liệu, vật liệu nhân giống cần thiết để duy trì và lưu giữ giống cây trồng theo quy định;
+
+d) Chủ bằng bảo hộ không thay đổi tên giống cây trồng theo yêu cầu của cơ quan quản lý nhà nước về quyền đối với giống cây trồng.
+
+2. Trong các trường hợp quy định tại các điểm a, c và d khoản 1 Điều này, cơ quan quản lý nhà nước về quyền đối với giống cây trồng ra quyết định đình chỉ hiệu lực Bằng bảo hộ giống cây trồng.
+
+3. Trong trường hợp quy định tại điểm b khoản 1 Điều này, khi hết thời hạn nộp lệ phí duy trì hiệu lực, cơ quan quản lý nhà nước về quyền đối với giống cây trồng ra quyết định đình chỉ hiệu lực Bằng bảo hộ giống cây trồng kể từ ngày đầu tiên của năm hiệu lực tiếp theo mà lệ phí duy trì hiệu lực không được nộp.
+
+4. Trong trường hợp quy định tại điểm a khoản 1 Điều này, mọi tổ chức, cá nhân có quyền yêu cầu cơ quan quản lý nhà nước về quyền đối với giống cây trồng đình chỉ hiệu lực Bằng bảo hộ giống cây trồng.
+
+Căn cứ vào kết quả xem xét đơn yêu cầu đình chỉ hiệu lực Bằng bảo hộ giống cây trồng và ý kiến của các bên liên quan, cơ quan quản lý nhà nước về quyền đối với giống cây trồng ra thông báo từ chối đình chỉ hiệu lực Bằng bảo hộ hoặc ra quyết định đình chỉ hiệu lực Bằng bảo hộ.
+
+5. Trong các trường hợp quy định tại khoản 1 Điều này, cơ quan quản lý nhà nước về quyền đối với giống cây trồng đăng thông báo trên tạp chí chuyên ngành và nêu rõ lý do đình chỉ, đồng thời gửi thông báo cho chủ bằng bảo hộ. Trong thời hạn ba mươi ngày, kể từ ngày thông báo, chủ bằng bảo hộ có quyền gửi đơn đề nghị được khắc phục các lý do bị đình chỉ cho cơ quan quản lý nhà nước về quyền đối với giống cây trồng và nộp lệ phí để phục hồi hiệu lực Bằng bảo hộ giống cây trồng. Trong thời hạn chín mươi ngày kể từ ngày nộp đơn, chủ bằng bảo hộ phải khắc phục những lý do bị đình chỉ đối với các trường hợp quy định tại các điểm b, c và d khoản 1 Điều này. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng xem xét phục hồi hiệu lực Bằng bảo hộ và thông báo trên tạp chí chuyên ngành.
+
+Trong trường hợp quy định tại điểm a khoản 1 Điều này, hiệu lực Bằng bảo hộ giống cây trồng sẽ được phục hồi sau khi chủ sở hữu chứng minh được giống đã đáp ứng các điều kiện về tính đồng nhất và tính ổn định và được cơ quan quản lý nhà nước về quyền đối với giống cây trồng xác nhận.
+
+6. Chính phủ quy định chi tiết về trình tự, thủ tục đình chỉ, phục hồi, hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng.
+
+##### Điều 171. Hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Bằng bảo hộ giống cây trồng bị hủy bỏ hiệu lực trong các trường hợp sau đây:
+
+a) Đơn đăng ký bảo hộ giống cây trồng do người không có quyền đăng ký thực hiện việc đăng ký;
+
+b) Giống cây trồng được bảo hộ không đáp ứng các điều kiện về tính mới hoặc tính khác biệt tại thời điểm cấp Bằng bảo hộ giống cây trồng;
+
+c) Giống cây trồng không đáp ứng các điều kiện về tính đồng nhất hoặc tính ổn định trong trường hợp Bằng bảo hộ giống cây trồng được cấp dựa trên kết quả khảo nghiệm kỹ thuật do người đăng ký thực hiện.
+
+2. Trong thời hạn hiệu lực của Bằng bảo hộ giống cây trồng, mọi tổ chức, cá nhân có quyền yêu cầu cơ quan quản lý nhà nước về quyền đối với giống cây trồng hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng.
+
+Căn cứ vào kết quả xem xét đơn yêu cầu hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng và ý kiến của các bên liên quan, cơ quan quản lý nhà nước về quyền đối với giống cây trồng ra thông báo từ chối hủy bỏ hoặc ra quyết định hủy bỏ hiệu lực Bằng bảo hộ giống cây trồng.
+
+3. Trong trường hợp Bằng bảo hộ giống cây trồng bị hủy bỏ, mọi giao dịch phát sinh trên cơ sở giống cây trồng được cấp Bằng bảo hộ đó bị vô hiệu. Việc xử lý giao dịch vô hiệu thực hiện theo quy định của Bộ luật Dân sự.
+
+##### Điều 172. Sửa đổi, cấp lại Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+1. Chủ bằng bảo hộ có quyền yêu cầu cơ quan quản lý nhà nước về quyền đối với giống cây trồng thay đổi, sửa chữa sai sót liên quan đến tên và địa chỉ của chủ bằng bảo hộ với điều kiện phải nộp phí, lệ phí. Trong trường hợp những sai sót này là do cơ quan quản lý nhà nước về quyền đối với giống cây trồng gây ra thì cơ quan quản lý nhà nước về quyền đối với giống cây trồng phải sửa chữa, chủ bằng bảo hộ không phải nộp phí, lệ phí.
+
+2. Chủ bằng bảo hộ có quyền yêu cầu cơ quan quản lý nhà nước về quyền đối với giống cây trồng cấp lại Bằng bảo hộ giống cây trồng trong trường hợp bị mất hoặc hư hỏng với điều kiện phải nộp phí, lệ phí.
+
+3. Chính phủ quy định chi tiết về trình tự, thủ tục sửa đổi, cấp lại Bằng bảo hộ giống cây trồng.
+
+##### Điều 173. Công bố quyết định liên quan đến Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 1_
+
+Quyết định về việc cấp, cấp lại, đình chỉ, hủy bỏ, sửa đổi Bằng bảo hộ giống cây trồng được cơ quan quản lý nhà nước về quyền đối với giống cây trồng công bố trên tạp chí chuyên ngành về giống cây trồng trong thời hạn sáu mươi ngày, kể từ ngày ra quyết định.
+
+#### Mục 2. ĐƠN VÀ THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ BẢO HỘ
+
+##### Điều 174. Đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Đơn đăng ký bảo hộ gồm các tài liệu sau đây:
+
+a) Tờ khai đăng ký theo mẫu quy định;
+
+b) Ảnh chụp, tờ khai kỹ thuật theo mẫu quy định;
+
+c) Giấy ủy quyền, nếu đơn được nộp thông qua đại diện;
+
+d) Tài liệu chứng minh quyền đăng ký, nếu người đăng ký là người được chuyển giao quyền đăng ký;
+
+đ) Tài liệu chứng minh quyền ưu tiên, nếu đơn có yêu cầu hưởng quyền ưu tiên;
+
+e) Chứng từ nộp phí, lệ phí.
+
+2. Đơn đăng ký bảo hộ và các giấy tờ giao dịch giữa người đăng ký và cơ quan quản lý nhà nước về quyền đối với giống cây trồng phải được làm bằng tiếng Việt, trừ các tài liệu sau đây có thể được làm bằng ngôn ngữ khác nhưng phải được dịch ra tiếng Việt khi cơ quan quản lý nhà nước về quyền đối với giống cây trồng yêu cầu:
+
+a) Giấy ủy quyền;
+
+b) Tài liệu chứng minh quyền đăng ký;
+
+c) Tài liệu chứng minh quyền ưu tiên;
+
+d) Các tài liệu khác để bổ trợ cho đơn.
+
+3. Tài liệu chứng minh quyền ưu tiên của đơn đăng ký bảo hộ quyền đối với giống cây trồng gồm:
+
+a) Bản sao đơn hoặc các đơn đầu tiên có xác nhận của cơ quan nhận đơn;
+
+b) Giấy chuyển giao, thừa kế, kế thừa quyền ưu tiên, nếu quyền đó được thụ hưởng từ người khác.
+
+4. Mỗi đơn chỉ được đăng ký bảo hộ cho một giống cây trồng.
+
+##### Điều 175. Tiếp nhận đơn đăng ký bảo hộ, ngày nộp đơn
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Đơn đăng ký bảo hộ chỉ được cơ quan quản lý nhà nước về quyền đối với giống cây trồng tiếp nhận khi có đủ các tài liệu quy định tại khoản 1 Điều 174 của Luật này.
+
+2. Ngày nộp đơn là ngày đơn được cơ quan quản lý nhà nước về quyền đối với giống cây trồng tiếp nhận.
+
+##### Điều 176. Thẩm định hình thức đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng thẩm định hình thức đơn trong thời hạn mười lăm ngày, kể từ ngày nhận đơn để xác định tính hợp lệ của đơn.
+
+2. Đơn đăng ký bảo hộ được coi là không hợp lệ trong các trường hợp sau đây:
+
+a) Đơn không đáp ứng các yêu cầu về hình thức theo quy định;
+
+b) (được bãi bỏ)
+
+c) Đơn do người không có quyền đăng ký nộp, kể cả trường hợp quyền đăng ký thuộc nhiều tổ chức, cá nhân, nhưng một hoặc nhiều người trong số đó không đồng ý thực hiện việc đăng ký.
+
+3. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng thực hiện các thủ tục sau đây:
+
+a) Thông báo từ chối chấp nhận đơn đối với các trường hợp quy định tại điểm c khoản 2 Điều này, trong đó nêu rõ lý do từ chối;
+
+b) Thông báo cho người đăng ký khắc phục những thiếu sót trong trường hợp quy định tại điểm a khoản 2 Điều này và ấn định trong thời hạn ba mươi ngày, kể từ ngày nhận được thông báo, người đăng ký phải khắc phục các thiếu sót đó;
+
+c) Thông báo từ chối chấp nhận đơn, nếu người đăng ký không khắc phục thiếu sót hoặc không có ý kiến xác đáng phản đối thông báo quy định tại điểm b khoản này;
+
+d) Thông báo chấp nhận đơn nếu đơn này hợp lệ hoặc người đăng ký khắc phục thiếu sót đạt yêu cầu hoặc có ý kiến xác đáng phản đối thông báo quy định tại điểm b khoản này, trong đó yêu cầu người đăng ký gửi mẫu giống đến cơ sở khảo nghiệm để tiến hành khảo nghiệm kỹ thuật trong thời hạn ba mươi ngày trước thời vụ gieo trồng đầu tiên kể từ ngày ban hành thông báo chấp nhận đơn đăng ký bảo hộ giống cây trồng đó, trừ trường hợp giống cây trồng do người đăng ký tự khảo nghiệm theo quy định tại khoản 2 Điều 178 của Luật này.
+
+##### Điều 177. Công bố đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Trường hợp đơn được chấp nhận hợp lệ, cơ quan quản lý nhà nước về quyền đối với giống cây trồng công bố đơn hợp lệ trên tạp chí chuyên ngành về giống cây trồng trong thời hạn chín mươi ngày, kể từ ngày đơn được chấp nhận.
+
+2. Nội dung công bố đơn gồm số đơn, ngày nộp đơn, đại diện (nếu có), người đăng ký, chủ sở hữu, tên giống cây trồng, tên loài cây trồng, ngày đơn được chấp nhận là đơn hợp lệ.
+
+##### Điều 178. Thẩm định nội dung đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Cơ quan quản lý nhà nước về quyền đối với giống cây trồng thẩm định nội dung đối với đơn được chấp nhận là hợp lệ. Nội dung thẩm định bao gồm:
+
+a) Thẩm định tính mới và tên gọi phù hợp của giống cây trồng;
+
+b) Thẩm định kết quả khảo nghiệm kỹ thuật đối với giống cây trồng.
+
+2. Khảo nghiệm kỹ thuật là tiến hành các thí nghiệm nhằm xác định tính khác biệt, tính đồng nhất và tính ổn định của giống cây trồng.
+
+Việc khảo nghiệm kỹ thuật do cơ quan nhà nước có thẩm quyền hoặc tổ chức, cá nhân có năng lực tiến hành khảo nghiệm giống cây trồng thực hiện theo quy định của Bộ Nông nghiệp và Phát triển nông thôn.
+
+Cơ quan quản lý nhà nước về quyền đối với giống cây trồng có thể sử dụng kết quả khảo nghiệm kỹ thuật đã có trước đó.
+
+3. Thời hạn thẩm định kết quả khảo nghiệm kỹ thuật là chín mươi ngày, kể từ ngày nhận được kết quả khảo nghiệm kỹ thuật.
+
+##### Điều 179. Sửa đổi, bổ sung đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Trước khi cơ quan quản lý nhà nước về quyền đối với giống cây trồng thông báo từ chối cấp Bằng bảo hộ giống cây trồng hoặc quyết định cấp Bằng bảo hộ giống cây trồng, người đăng ký có các quyền sau đây:
+
+a) Sửa đổi, bổ sung đơn nhưng không được làm thay đổi bản chất đơn đăng ký bảo hộ;
+
+b) Yêu cầu ghi nhận thay đổi tên, địa chỉ của người đăng ký;
+
+c) Yêu cầu ghi nhận thay đổi người đăng ký do chuyển nhượng đơn theo hợp đồng hoặc thừa kế, kế thừa;
+
+2. Người yêu cầu thực hiện các thủ tục quy định tại khoản 1 Điều này phải nộp phí, lệ phí.
+
+##### Điều 180. Rút đơn đăng ký bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Trước khi cơ quan quản lý nhà nước về quyền đối với giống cây trồng quyết định cấp hay từ chối cấp Bằng bảo hộ giống cây trồng, người đăng ký có quyền rút đơn đăng ký bảo hộ. Yêu cầu rút đơn phải được lập thành văn bản.
+
+2. Từ thời điểm người đăng ký rút đơn đăng ký bảo hộ, mọi thủ tục tiếp theo liên quan đến đơn đó bị chấm dứt.
+
+##### Điều 181. Ý kiến của người thứ ba về việc cấp Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+Kể từ ngày đơn đăng ký bảo hộ giống cây trồng được công bố trên tạp chí chuyên ngành về giống cây trồng đến trước khi ra quyết định cấp Bằng bảo hộ giống cây trồng, bất kỳ người thứ ba nào cũng có quyền có ý kiến về việc cấp Bằng bảo hộ giống cây trồng với cơ quan quản lý nhà nước về quyền đối với giống cây trồng. Ý kiến phải được lập thành văn bản và kèm theo các tài liệu, chứng cứ chứng minh.
+
+##### Điều 182. Từ chối cấp Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+Đơn đăng ký bảo hộ bị từ chối cấp Bằng bảo hộ giống cây trồng trong trường hợp giống cây trồng không đáp ứng được các điều kiện quy định tại Điều 176 và Điều 178 của Luật này. Trong trường hợp từ chối cấp Bằng bảo hộ giống cây trồng, cơ quan quản lý nhà nước về quyền đối với giống cây trồng thực hiện các thủ tục sau đây:
+
+1. Thông báo về dự định từ chối cấp Bằng bảo hộ giống cây trồng, trong đó phải nêu rõ lý do và ấn định thời hạn để người đăng ký khắc phục thiếu sót hoặc có ý kiến phản đối dự định từ chối;
+
+2. Thông báo từ chối cấp Bằng bảo hộ giống cây trồng nếu người đăng ký không khắc phục được các thiếu sót và không có ý kiến xác đáng phản đối dự định từ chối quy định tại khoản 1 Điều này;
+
+3. Thực hiện các thủ tục quy định tại Điều 183 của Luật này, nếu người đăng ký khắc phục được các thiếu sót hoặc có ý kiến xác đáng phản đối dự định từ chối quy định tại khoản 1 Điều này.
+
+##### Điều 183. Cấp Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+Trong trường hợp đơn đăng ký bảo hộ không bị từ chối theo quy định tại Điều 182 của Luật này và người đăng ký nộp lệ phí thì cơ quan quản lý nhà nước về quyền đối với giống cây trồng quyết định cấp Bằng bảo hộ giống cây trồng và ghi nhận vào Sổ đăng ký quốc gia về giống cây trồng được bảo hộ.
+
+Người đăng ký quyền đối với giống cây trồng theo quy định tại Điều 164 của Luật này và được cơ quan nhà nước có thẩm quyền cấp Bằng bảo hộ giống cây trồng là chủ sở hữu quyền đối với giống cây trồng.
+
+##### Điều 184. Khiếu nại việc cấp hoặc từ chối cấp Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIII > Mục 2_
+
+1. Người đăng ký và bất kỳ người thứ ba nào đều có quyền khiếu nại quyết định cấp hoặc từ chối cấp Bằng bảo hộ giống cây trồng.
+
+2. Việc giải quyết khiếu nại quyết định cấp hoặc từ chối cấp Bằng bảo hộ giống cây trồng được thực hiện theo quy định của pháp luật về khiếu nại, tố cáo.
+
+### Chương XIV. NỘI DUNG VÀ GIỚI HẠN QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+#### Mục 1. NỘI DUNG QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+##### Điều 185. Quyền tác giả giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 1_
+
+Tác giả giống cây trồng có các quyền sau đây:
+
+1. Được ghi tên với danh nghĩa là tác giả trong Bằng bảo hộ giống cây trồng, Sổ đăng ký quốc gia về giống cây trồng được bảo hộ và trong các tài liệu công bố về giống cây trồng;
+
+2. Nhận thù lao theo quy định tại Điều 191 của Luật này.
+
+##### Điều 186. Quyền của chủ bằng bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 1_
+
+1. Chủ bằng bảo hộ có quyền sử dụng hoặc cho phép người khác sử dụng các quyền sau đây liên quan đến vật liệu nhân giống của giống đã được bảo hộ:
+
+a) Sản xuất hoặc nhân giống;
+
+b) Chế biến nhằm mục đích nhân giống;
+
+c) Chào hàng;
+
+d) Bán hoặc thực hiện các hoạt động tiếp cận thị trường khác;
+
+đ) Xuất khẩu;
+
+e) Nhập khẩu;
+
+g) Lưu giữ để thực hiện các hành vi quy định tại các điểm a, b, c, d, đ và e khoản này.
+
+2. Quyền của chủ bằng bảo hộ giống cây trồng quy định tại khoản 1 Điều này được áp dụng đối với vật liệu thu hoạch thu được từ việc sử dụng bất hợp pháp vật liệu nhân giống của giống cây trồng được bảo hộ, trừ trường hợp chủ bằng bảo hộ đã có cơ hội hợp lý để thực hiện quyền của mình đối với vật liệu nhân giống nhưng không thực hiện.
+
+3. Ngăn cấm người khác sử dụng giống cây trồng theo quy định tại Điều 188 của Luật này.
+
+4. Để thừa kế, kế thừa quyền đối với giống cây trồng và chuyển giao quyền đối với giống cây trồng theo quy định tại Chương XV của Luật này.
+
+##### Điều 187. Mở rộng quyền của chủ bằng bảo hộ
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 1_
+
+Quyền của chủ bằng bảo hộ được mở rộng đối với các giống cây trồng sau đây:
+
+1. Giống cây trồng có nguồn gốc chủ yếu từ giống cây trồng được bảo hộ, trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc chủ yếu từ một giống cây trồng đã được bảo hộ khác.
+
+Giống cây trồng được coi là có nguồn gốc chủ yếu từ giống được bảo hộ, nếu giống cây trồng đó vẫn giữ lại biểu hiện của các tính trạng thu được từ kiểu gen hoặc sự phối hợp các kiểu gen của giống được bảo hộ, trừ những tính trạng khác biệt là kết quả của sự tác động vào giống được bảo hộ;
+
+2. Giống cây trồng không khác biệt rõ ràng với giống cây trồng đã được bảo hộ;
+
+3. Giống cây trồng mà việc sản xuất đòi hỏi phải sử dụng lặp lại giống cây trồng đã được bảo hộ.
+
+##### Điều 188. Hành vi xâm phạm quyền đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 1_
+
+Các hành vi sau đây bị coi là xâm phạm quyền của chủ bằng bảo hộ:
+
+1. Khai thác, sử dụng các quyền của chủ bằng bảo hộ mà không được phép của chủ bằng bảo hộ;
+
+2. Sử dụng tên giống cây trồng mà tên đó trùng hoặc tương tự với tên giống cây trồng đã được bảo hộ cho giống cây trồng cùng loài hoặc loài liên quan gần gũi với giống cây trồng đã được bảo hộ;
+
+3. Sử dụng giống cây trồng đã được bảo hộ mà không trả tiền đền bù theo quy định tại Điều 189 của Luật này.
+
+##### Điều 189. Quyền tạm thời đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 1_
+
+1. Quyền tạm thời đối với giống cây trồng là quyền của người đăng ký bảo hộ giống cây trồng phát sinh từ ngày đơn đăng ký bảo hộ giống cây trồng được công bố đến ngày cấp Bằng bảo hộ giống cây trồng. Trong trường hợp giống cây trồng không được cấp Bằng bảo hộ thì người đăng ký bảo hộ không có quyền này.
+
+2. Trong trường hợp người đăng ký biết giống cây trồng đăng ký bảo hộ đã được người khác thực hiện các hành vi quy định tại Điều 186 và Điều 187 của Luật này thì từ thời điểm đơn được công bố chấp nhận hợp lệ, người đăng ký bảo hộ giống cây trồng có quyền thông báo bằng văn bản cho người sử dụng về việc đã nộp đơn đăng ký bảo hộ giống cây trồng, trong đó ghi rõ ngày nộp đơn và ngày đơn đăng ký bảo hộ giống cây trồng được chấp nhận hợp lệ để người đó chấm dứt việc sử dụng giống cây trồng hoặc tiếp tục sử dụng.
+
+3. Trong trường hợp đã được thông báo theo quy định tại khoản 2 Điều này mà người được thông báo vẫn tiếp tục sử dụng giống cây trồng thì khi Bằng bảo hộ giống cây trồng được cấp, chủ bằng bảo hộ có quyền yêu cầu người đã sử dụng giống cây trồng phải trả một khoản tiền đền bù tương đương với giá chuyển giao quyền sử dụng giống cây trồng đó trong phạm vi và thời hạn sử dụng tương ứng.
+
+#### Mục 2. GIỚI HẠN QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+##### Điều 190. Hạn chế quyền của chủ bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 2_
+
+1. Các hành vi sau đây không bị coi là xâm phạm quyền đối với giống cây trồng đã được bảo hộ:
+
+a) Sử dụng giống cây trồng phục vụ nhu cầu cá nhân và phi thương mại;
+
+b) Sử dụng giống cây trồng nhằm mục đích thử nghiệm;
+
+c) Sử dụng giống cây trồng để tạo ra giống cây trồng khác, trừ trường hợp quy định tại Điều 187 của Luật này;
+
+d) Hộ sản xuất cá thể sử dụng sản phẩm thu hoạch từ giống cây trồng để tự nhân giống và gieo trồng cho vụ sau trên diện tích đất của mình.
+
+2. Quyền đối với giống cây trồng không được áp dụng đối với các hành vi liên quan đến vật liệu của giống cây trồng được bảo hộ do chủ bằng bảo hộ hoặc người được chủ bằng bảo hộ cho phép bán hoặc bằng cách khác đưa ra thị trường Việt Nam hoặc thị trường nước ngoài, trừ các hành vi sau đây:
+
+a) Liên quan đến việc nhân tiếp giống cây trồng đó;
+
+b) Liên quan đến việc xuất khẩu các vật liệu của giống cây trồng có khả năng nhân giống vào những nước không bảo hộ các chi hoặc loài cây trồng đó, trừ trường hợp xuất khẩu vật liệu nhằm mục đích tiêu dùng.
+
+##### Điều 191. Nghĩa vụ của chủ Bằng bảo hộ giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 2_
+
+1. Trừ trường hợp quy định tại khoản 2 Điều này, chủ Bằng bảo hộ giống cây trồng có nghĩa vụ trả thù lao cho tác giả giống cây trồng theo thỏa thuận; trường hợp không có thỏa thuận thì mức thù lao trả cho tác giả quy định như sau:
+
+a) 10% lợi nhuận trước thuế mà chủ Bằng bảo hộ giống cây trồng thu được do sử dụng giống cây trồng được bảo hộ để sản xuất, kinh doanh;
+
+b) 15% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng giống cây trồng trước khi nộp thuế theo quy định;
+
+c) 35% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được từ việc chuyển nhượng quyền đối với giống cây trồng trong lần đầu tiên trước khi nộp thuế theo quy định và không được nhận thù lao đối với lần chuyển nhượng tiếp theo và thù lao theo quy định tại điểm a và điểm b khoản này.
+
+2. Đối với giống cây trồng là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước, chủ Bằng bảo hộ giống cây trồng trả thù lao cho tác giả theo quy định sau đây:
+
+a) Tối thiểu 10% và tối đa 15% lợi nhuận trước thuế mà chủ Bằng bảo hộ giống cây trồng thu được do sử dụng giống cây trồng được bảo hộ để sản xuất, kinh doanh;
+
+b) Tối thiểu 15% và tối đa 20% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng giống cây trồng trước khi nộp thuế theo quy định;
+
+c) Tối thiểu 20% và tối đa 35% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được từ việc chuyển nhượng quyền đối với giống cây trồng trong lần đầu tiên trước khi nộp thuế theo quy định và không được nhận thù lao đối với lần chuyển nhượng tiếp theo và thù lao theo quy định tại điểm a và điểm b khoản này.
+
+3. Trong trường hợp giống cây trồng có đồng tác giả, mức thù lao quy định tại khoản 1 và khoản 2 Điều này là mức dành cho các đồng tác giả; các đồng tác giả tự thỏa thuận việc phân chia số tiền thù lao do chủ Bằng bảo hộ giống cây trồng chi trả.
+
+4. Nghĩa vụ trả thù lao cho tác giả tồn tại trong suốt thời hạn bảo hộ giống cây trồng.
+
+5. Nộp lệ phí duy trì hiệu lực Bằng bảo hộ giống cây trồng cho cơ quan bảo hộ giống cây trồng trong thời hạn ba tháng sau ngày cấp Bằng bảo hộ giống cây trồng đối với năm hiệu lực đầu tiên và trong tháng đầu tiên của năm hiệu lực tiếp theo đối với các năm sau.
+
+6. Lưu giữ giống cây trồng được bảo hộ, cung cấp thông tin, vật liệu nhân giống của giống cây trồng được bảo hộ theo yêu cầu của cơ quan bảo hộ giống cây trồng; duy trì tính ổn định của giống cây trồng được bảo hộ theo tính trạng mô tả tại thời điểm cấp Bằng bảo hộ giống cây trồng.
+
+##### Điều 191a. Nghĩa vụ của tổ chức chủ trì đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 2_
+
+1. Nộp đơn đăng ký quyền đối với giống cây trồng trong thời hạn mười hai tháng kể từ ngày nhiệm vụ khoa học và công nghệ được nghiệm thu.
+
+2. Trả thù lao cho tác giả giống cây trồng theo quy định tại Điều 191 của Luật này.
+
+3. Đối với nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ đến 30% tổng số vốn, phần lợi nhuận sau thuế thu được từ việc sử dụng, chuyển giao quyền sử dụng, chuyển nhượng quyền, góp vốn từ giống cây trồng tương ứng với tỷ lệ góp vốn của Nhà nước sau khi đã trả thù lao cho tác giả được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì.
+
+4. Đối với nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn, việc phân chia lợi nhuận sau thuế thu được từ việc sử dụng, chuyển giao quyền sử dụng, chuyển nhượng quyền, góp vốn từ giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước sau khi đã trả thù lao cho tác giả thực hiện theo quy định sau đây:
+
+a) Trường hợp nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước thì tối thiểu 50% phần lợi nhuận còn lại được dùng để đầu tư cho hoạt động khoa học và công nghệ; số lợi nhuận còn lại được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì;
+
+b) Trường hợp nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn thì phần lợi nhuận còn lại được chia cho các bên tương ứng với tỷ lệ vốn đã đóng góp vào nhiệm vụ khoa học và công nghệ đó. Phần lợi nhuận tương ứng với tỷ lệ góp vốn của Nhà nước được tổ chức chủ trì sử dụng theo quy định tại điểm a khoản này.
+
+5. Tổ chức chủ trì được cấp Bằng bảo hộ giống cây trồng được đăng ký theo quy định tại khoản 3 và khoản 4 Điều 164 của Luật này có nghĩa vụ thực hiện các quyền đối với giống cây trồng theo quy định, thực hiện các biện pháp bảo vệ, nộp báo cáo hằng năm cho cơ quan quản lý nhiệm vụ khoa học và công nghệ về việc thực hiện quyền, biện pháp bảo vệ và việc phân chia lợi nhuận.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 191b. Quyền của Nhà nước đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XIV > Mục 2_
+
+1. Đại diện chủ sở hữu nhà nước thông báo công khai trong thời hạn chín mươi ngày để giao quyền đăng ký giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước cho tổ chức, cá nhân có nhu cầu trong các trường hợp sau đây:
+
+a) Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không thực hiện nghĩa vụ theo quy định tại khoản 1 Điều 191a của Luật này;
+
+b) Tổ chức chủ trì nhiệm vụ khoa học và công nghệ có văn bản báo cáo đại diện chủ sở hữu nhà nước về việc không có nhu cầu đăng ký.
+
+2. Trường hợp không giao được quyền đăng ký cho tổ chức, cá nhân có nhu cầu theo quy định tại khoản 1 Điều này, đại diện chủ sở hữu nhà nước công bố công khai trên Cổng thông tin điện tử hoặc Trang thông tin điện tử của cơ quan quản lý nhiệm vụ khoa học và công nghệ về nội dung giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước.
+
+3. Cơ quan nhà nước có thẩm quyền cho phép tổ chức, cá nhân khác sử dụng giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước mà không cần sự đồng ý của người nắm độc quyền sử dụng trong các trường hợp sau đây:
+
+a) Người nắm độc quyền sử dụng không thực hiện trong một thời gian hợp lý các biện pháp hiệu quả để sử dụng giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn;
+
+b) Việc sử dụng nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, bảo đảm dinh dưỡng cho nhân dân hoặc đáp ứng các nhu cầu cấp thiết khác của xã hội.
+
+4. Việc trả khoản tiền đền bù cho người nắm độc quyền sử dụng do cơ quan nhà nước có thẩm quyền cho phép tổ chức, cá nhân khác sử dụng giống cây trồng theo quy định tại khoản 3 Điều này được thực hiện như sau:
+
+a) Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù;
+
+b) Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù đối với phần quyền sử dụng tương ứng với phần ngân sách nhà nước đầu tư nhưng phải trả tiền đền bù với phần quyền sử dụng tương ứng với phần vốn đầu tư còn lại. Khoản tiền đền bù trả cho người nắm độc quyền sử dụng được xác định theo quy định tại điểm d khoản 3 Điều 195 của Luật này.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+### Chương XV. CHUYỂN GIAO QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG
+
+##### Điều 192. Chuyển giao quyền sử dụng giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+1. Chuyển giao quyền sử dụng giống cây trồng là việc chủ bằng bảo hộ cho phép người khác thực hiện một hoặc một số hành vi thuộc quyền sử dụng đối với giống cây trồng của mình.
+
+2. Trường hợp quyền sử dụng giống cây trồng thuộc đồng sở hữu thì việc chuyển giao quyền sử dụng cho người khác phải được sự đồng ý của tất cả các đồng chủ sở hữu.
+
+3. Việc chuyển giao quyền sử dụng giống cây trồng phải được thực hiện dưới hình thức hợp đồng bằng văn bản.
+
+4. Hợp đồng chuyển giao quyền sử dụng giống cây trồng không được có những điều khoản hạn chế bất hợp lý quyền của bên nhận chuyển giao quyền sử dụng, đặc biệt là những điều khoản hạn chế không xuất phát từ quyền của bên chuyển giao quyền sử dụng đối với giống cây trồng tương ứng hoặc không nhằm bảo vệ các quyền đó.
+
+##### Điều 193. Quyền của các bên trong hợp đồng chuyển giao quyền sử dụng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+1. Bên chuyển giao quyền sử dụng có quyền cho phép hoặc không cho phép bên nhận chuyển giao quyền sử dụng chuyển giao lại quyền sử dụng cho bên thứ ba.
+
+2. Bên nhận chuyển giao quyền sử dụng có các quyền sau đây:
+
+a) Chuyển giao quyền sử dụng cho bên thứ ba, nếu được bên giao quyền sử dụng cho phép;
+
+b) Yêu cầu bên giao quyền sử dụng thực hiện các biện pháp cần thiết phù hợp để chống lại các hành vi xâm phạm của bên thứ ba gây thiệt hại cho mình;
+
+c) Tiến hành các biện pháp cần thiết để ngăn chặn các hành vi xâm phạm của bên thứ ba, nếu trong thời hạn ba tháng, kể từ ngày nhận được yêu cầu của bên chuyển giao quyền sử dụng không thực hiện yêu cầu quy định tại điểm b khoản này.
+
+##### Điều 194. Chuyển nhượng quyền đối với giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+1. Chuyển nhượng quyền đối với giống cây trồng là việc chủ bằng bảo hộ giống cây trồng chuyển giao toàn bộ quyền đối với giống cây trồng đó cho bên nhận chuyển nhượng. Bên nhận chuyển nhượng trở thành chủ bằng bảo hộ giống cây trồng kể từ ngày hợp đồng chuyển nhượng được đăng ký tại cơ quan quản lý nhà nước về quyền đối với giống cây trồng theo thủ tục do pháp luật quy định.
+
+2. Trường hợp quyền đối với giống cây trồng thuộc đồng sở hữu thì việc chuyển nhượng cho người khác phải được sự đồng ý của tất cả các đồng chủ sở hữu.
+
+3. Việc chuyển nhượng quyền đối với giống cây trồng phải được thực hiện dưới hình thức hợp đồng bằng văn bản.
+
+4. Quyền đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước chỉ được chuyển nhượng cho tổ chức được thành lập theo pháp luật Việt Nam, cá nhân là công dân Việt Nam và thường trú tại Việt Nam. Tổ chức, cá nhân nhận chuyển nhượng quyền sở hữu phải thực hiện các nghĩa vụ tương ứng của tổ chức chủ trì theo quy định của Luật này.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 195. Căn cứ và điều kiện bắt buộc chuyển giao quyền sử dụng giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+1. Trong các trường hợp sau đây, quyền sử dụng giống cây trồng được chuyển giao cho tổ chức, cá nhân khác theo quyết định của cơ quan nhà nước có thẩm quyền quy định tại khoản 1 Điều 196 của Luật này mà không cần được sự đồng ý của chủ bằng bảo hộ hoặc người được chủ bằng bảo hộ chuyển giao quyền sử dụng độc quyền (sau đây gọi là người nắm độc quyền sử dụng giống cây trồng):
+
+a) Việc sử dụng giống cây trồng nhằm mục đích công cộng, phi thương mại, phục vụ nhu cầu quốc phòng, an ninh, an ninh lương thực và dinh dưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;
+
+b) Người có nhu cầu và năng lực sử dụng giống cây trồng không đạt được thoả thuận với người nắm độc quyền sử dụng giống cây trồng về việc ký kết hợp đồng sử dụng giống cây trồng mặc dù trong một thời gian hợp lý đã cố gắng thương lượng với mức giá và các điều kiện thương mại thỏa đáng;
+
+c) Người nắm độc quyền sử dụng giống cây trồng bị coi là thực hiện hành vi hạn chế cạnh tranh bị cấm theo quy định của pháp luật về cạnh tranh.
+
+2. Người nắm độc quyền sử dụng giống cây trồng có quyền yêu cầu chấm dứt quyền sử dụng khi căn cứ chuyển giao quy định tại khoản 1 Điều này không còn tồn tại và không có khả năng tái xuất hiện với điều kiện việc chấm dứt quyền sử dụng đó không gây thiệt hại cho người được chuyển giao quyền sử dụng.
+
+3. Quyền sử dụng giống cây trồng được chuyển giao theo quyết định của cơ quan nhà nước có thẩm quyền phải phù hợp với các điều kiện sau đây:
+
+a) Quyền sử dụng được chuyển giao không phải là quyền độc quyền;
+
+b) Quyền sử dụng được chuyển giao chỉ được giới hạn trong phạm vi và thời hạn đủ để đáp ứng mục đích chuyển giao và chủ yếu để cung cấp cho thị trường trong nước, trừ trường hợp quy định tại điểm c khoản 1 Điều này;
+
+c) Người được chuyển giao quyền sử dụng không được chuyển nhượng quyền đó cho người khác, trừ trường hợp chuyển nhượng cùng với cơ sở kinh doanh của mình và không được chuyển giao quyền sử dụng thứ cấp cho người khác;
+
+d) Người được chuyển giao quyền sử dụng phải đền bù thoả đáng cho người nắm độc quyền sử dụng giống cây trồng tuỳ thuộc vào giá trị kinh tế của quyền sử dụng đó trong từng trường hợp cụ thể, phù hợp với khung giá đền bù do Chính phủ quy định.
+
+4. Chính phủ quy định cụ thể các trường hợp bắt buộc chuyển giao quyền sử dụng đối với giống cây trồng và khung giá đền bù quy định tại điểm d khoản 3 Điều này.
+
+##### Điều 196. Thẩm quyền và thủ tục chuyển giao quyền sử dụng giống cây trồng theo quyết định bắt buộc
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+1. Bộ Nông nghiệp và Phát triển nông thôn ban hành quyết định chuyển giao quyền sử dụng giống cây trồng thuộc lĩnh vực quản lý nhà nước của mình trên cơ sở xem xét yêu cầu được chuyển giao quyền sử dụng đối với trường hợp quy định tại khoản 1 Điều 195 của Luật này.
+
+Bộ, cơ quan ngang bộ ban hành quyết định chuyển giao quyền sử dụng giống cây trồng thuộc lĩnh vực quản lý nhà nước của mình trên cơ sở tham khảo ý kiến của Bộ Nông nghiệp và Phát triển nông thôn đối với trường hợp quy định tại khoản 1 Điều 195 của Luật này.
+
+2. Quyết định chuyển giao quyền sử dụng giống cây trồng phải ấn định phạm vi và các điều kiện sử dụng phù hợp với quy định tại khoản 3 Điều 195 của Luật này.
+
+3. Cơ quan nhà nước có thẩm quyền quyết định chuyển giao quyền sử dụng giống cây trồng phải thông báo ngay cho người nắm độc quyền sử dụng giống cây trồng về quyết định đó.
+
+4. Quyết định chuyển giao quyền sử dụng giống cây trồng hoặc từ chối chuyển giao quyền sử dụng giống cây trồng có thể bị khiếu nại, bị khởi kiện theo quy định của pháp luật.
+
+5. Chính phủ quy định cụ thể thủ tục chuyển giao quyền sử dụng đối với giống cây trồng quy định tại Điều này.
+
+##### Điều 197. Quyền của chủ bằng bảo hộ trong trường hợp bị bắt buộc chuyển giao quyền sử dụng giống cây trồng
+
+_11/VBHN-VPQH · Phần thứ tư > Chương XV_
+
+Chủ bằng bảo hộ bị bắt buộc phải chuyển giao quyền sử dụng giống cây trồng có các quyền sau đây:
+
+1. Nhận đền bù tương ứng với giá trị kinh tế của quyền sử dụng đó hoặc tương đương với giá chuyển giao quyền sử dụng theo hợp đồng có phạm vi và thời hạn tương ứng;
+
+2. Yêu cầu cơ quan quản lý nhà nước về quyền đối với giống cây trồng sửa đổi, đình chỉ hiệu lực, hủy bỏ hiệu lực của việc chuyển giao bắt buộc quyền sử dụng khi điều kiện dẫn đến việc chuyển giao đó đã chấm dứt và việc sửa đổi, hủy bỏ, đình chỉ hiệu lực đó không gây thiệt hại cho người được chuyển giao quyền sử dụng bắt buộc.
+
+### Phần năm. BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
+
+### Chương XVI. QUY ĐỊNH CHUNG VỀ BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
+
+##### Điều 198. Quyền tự bảo vệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+1. Chủ thể quyền sở hữu trí tuệ có quyền áp dụng các biện pháp sau đây để bảo vệ quyền sở hữu trí tuệ của mình:
+
+a) Áp dụng biện pháp công nghệ bảo vệ quyền, đưa thông tin quản lý quyền hoặc áp dụng các biện pháp công nghệ khác nhằm ngăn ngừa hành vi xâm phạm quyền sở hữu trí tuệ;
+
+b) Yêu cầu tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ phải chấm dứt hành vi xâm phạm, gỡ bỏ và xóa nội dung vi phạm trên môi trường mạng viễn thông và mạng Internet, xin lỗi, cải chính công khai, bồi thường thiệt hại;
+
+c) Yêu cầu cơ quan nhà nước có thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ theo quy định của Luật này và các quy định khác của pháp luật có liên quan;
+
+d) Khởi kiện ra tòa án hoặc trọng tài để bảo vệ quyền, lợi ích hợp pháp của mình.
+
+1a. Chủ thể quyền sở hữu trí tuệ có thể ủy quyền cho tổ chức, cá nhân khác áp dụng các biện pháp quy định tại khoản 1 Điều này để bảo vệ quyền sở hữu trí tuệ của mình.
+
+2. Tổ chức, cá nhân bị thiệt hại do hành vi xâm phạm quyền sở hữu trí tuệ hoặc phát hiện hành vi xâm phạm quyền sở hữu trí tuệ gây thiệt hại cho người tiêu dùng hoặc cho xã hội có quyền yêu cầu cơ quan nhà nước có thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+Tổ chức, cá nhân được thừa kế quyền tác giả, quyền của người biểu diễn có quyền yêu cầu cơ quan nhà nước có thẩm quyền xử lý hành vi xâm phạm quyền quy định tại khoản 4 Điều 19 và điểm b khoản 2 Điều 29 của Luật này.
+
+3. Tổ chức, cá nhân bị thiệt hại hoặc có khả năng bị thiệt hại do hành vi cạnh tranh không lành mạnh có quyền yêu cầu cơ quan nhà nước có thẩm quyền áp dụng các biện pháp dân sự quy định tại Điều 202 của Luật này.
+
+4. Tổ chức, cá nhân là bị đơn trong vụ kiện xâm phạm quyền sở hữu trí tuệ, nếu được Tòa án kết luận là không thực hiện hành vi xâm phạm có quyền yêu cầu Tòa án buộc nguyên đơn thanh toán cho mình chi phí hợp lý để thuê luật sư hoặc các chi phí khác theo quy định của pháp luật.
+
+5. Tổ chức, cá nhân lạm dụng thủ tục bảo vệ quyền sở hữu trí tuệ mà gây thiệt hại cho tổ chức, cá nhân khác thì tổ chức, cá nhân bị thiệt hại có quyền yêu cầu Tòa án buộc bên lạm dụng thủ tục đó phải bồi thường cho những thiệt hại do việc lạm dụng gây ra, trong đó bao gồm chi phí hợp lý để thuê luật sư. Hành vi lạm dụng thủ tục bảo vệ quyền sở hữu trí tuệ bao gồm hành vi cố ý vượt quá phạm vi hoặc mục tiêu của thủ tục này.
+
+##### Điều 198a. Giả định về quyền tác giả, quyền liên quan
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+Trong các thủ tục tố tụng dân sự, hành chính, hình sự về quyền tác giả và quyền liên quan, nếu không có chứng cứ ngược lại thì quyền tác giả, quyền liên quan được giả định như sau:
+
+1. Cá nhân, tổ chức được nêu tên theo cách thông thường là tác giả, người biểu diễn, nhà sản xuất bản ghi âm, ghi hình, tổ chức phát sóng, nhà sản xuất tác phẩm điện ảnh, nhà xuất bản được coi là chủ thể quyền đối với tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng đó;
+
+2. Nêu tên theo cách thông thường quy định tại khoản 1 Điều này được hiểu là được nêu tên trên bản gốc tác phẩm, bản định hình đầu tiên cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng và các tài liệu liên quan (nếu có) hoặc trên các bản sao tương ứng được công bố hợp pháp trong trường hợp bản gốc tác phẩm, bản định hình đầu tiên cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng và các tài liệu liên quan không còn tồn tại;
+
+3. Cá nhân, tổ chức quy định tại khoản 1 Điều này được hưởng quyền tác giả hoặc quyền liên quan tương ứng.
+
+##### Điều 198b. Trách nhiệm pháp lý về quyền tác giả, quyền liên quan đối với doanh nghiệp cung cấp dịch vụ trung gian
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+1. Doanh nghiệp cung cấp dịch vụ trung gian là doanh nghiệp cung cấp phương tiện kỹ thuật để tổ chức, cá nhân sử dụng dịch vụ đưa nội dung thông tin số lên môi trường mạng viễn thông và mạng Internet; cung cấp kết nối trực tuyến cho công chúng tiếp cận, sử dụng nội dung thông tin số trên môi trường mạng viễn thông và mạng Internet.
+
+2. Doanh nghiệp cung cấp dịch vụ trung gian có trách nhiệm triển khai các biện pháp kỹ thuật, phối hợp với các cơ quan nhà nước có thẩm quyền, các chủ thể quyền thực thi các biện pháp bảo vệ quyền tác giả, quyền liên quan trên môi trường mạng viễn thông và mạng Internet.
+
+3. Doanh nghiệp cung cấp dịch vụ trung gian được miễn trừ trách nhiệm pháp lý đối với hành vi xâm phạm quyền tác giả, quyền liên quan trên môi trường mạng viễn thông và mạng Internet liên quan đến việc cung cấp hoặc sử dụng dịch vụ của mình trong các trường hợp sau đây:
+
+a) Chỉ thực hiện việc truyền dẫn nội dung thông tin số hoặc cung cấp khả năng truy nhập đến nội dung thông tin số;
+
+b) Khi thực hiện chức năng lưu trữ đệm trong quá trình truyền dẫn thông tin, doanh nghiệp cung cấp dịch vụ trung gian phải thực hiện một cách tự động, tạm thời nhằm mục đích trung chuyển thông tin và làm cho việc truyền dẫn thông tin hiệu quả hơn, với các điều kiện sau: chỉ biến đổi thông tin vì lý do công nghệ; tuân thủ các điều kiện truy nhập, sử dụng nội dung thông tin số; tuân thủ các quy tắc về cập nhật nội dung thông tin số được quy định cụ thể theo cách thức được ngành công nghiệp thừa nhận và sử dụng rộng rãi; không ngăn cản việc sử dụng hợp pháp công nghệ được thừa nhận rộng rãi trong ngành công nghiệp để lấy dữ liệu về việc sử dụng nội dung thông tin số; gỡ bỏ nội dung thông tin số hoặc không cho truy nhập đến nội dung thông tin số khi biết rằng nội dung thông tin số đó đã được gỡ bỏ tại nguồn khởi đầu hoặc nguồn khởi đầu đã hủy việc truy nhập đến nội dung thông tin số đó;
+
+c) Lưu trữ nội dung thông tin số của người sử dụng dịch vụ theo yêu cầu của người sử dụng dịch vụ với các điều kiện sau: không biết rằng nội dung thông tin số đó xâm phạm quyền tác giả, quyền liên quan; có hành động nhanh chóng gỡ bỏ hoặc ngăn chặn việc truy nhập đến nội dung thông tin số đó khi biết rằng nội dung thông tin số đó xâm phạm quyền tác giả, quyền liên quan;
+
+d) Các trường hợp khác theo quy định của Chính phủ.
+
+4. Doanh nghiệp cung cấp dịch vụ trung gian được miễn trừ trách nhiệm pháp lý theo quy định tại khoản 3 Điều này không phải tự giám sát dịch vụ của mình hoặc chủ động tìm kiếm các bằng chứng chỉ ra hành vi xâm phạm.
+
+5. Nội dung thông tin số quy định tại Điều này là tác phẩm và các đối tượng quyền liên quan được bảo hộ theo quy định của Luật này được thể hiện dưới dạng số.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 199. Biện pháp xử lý hành vi xâm phạm quyền sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+1. Tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ của tổ chức, cá nhân khác thì tùy theo tính chất, mức độ xâm phạm, có thể bị xử lý bằng biện pháp dân sự, hành chính hoặc hình sự.
+
+2. Trong trường hợp cần thiết, cơ quan nhà nước có thẩm quyền có thể áp dụng biện pháp khẩn cấp tạm thời, biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ, biện pháp ngăn chặn và bảo đảm xử phạt hành chính theo quy định của Luật này và các quy định khác của pháp luật có liên quan.
+
+##### Điều 200. Thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+1. Trong phạm vi nhiệm vụ, quyền hạn của mình, các cơ quan Tòa án, Thanh tra, Quản lý thị trường, Hải quan, Công an, Ủy ban nhân dân các cấp có thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ.
+
+2. Việc áp dụng biện pháp dân sự, hình sự thuộc thẩm quyền của Tòa án. Trong trường hợp cần thiết, Tòa án có thể áp dụng biện pháp khẩn cấp tạm thời theo quy định của pháp luật.
+
+3. Việc áp dụng biện pháp hành chính thuộc thẩm quyền của các cơ quan Thanh tra, Công an, Quản lý thị trường, Hải quan, Ủy ban nhân dân các cấp. Trong trường hợp cần thiết, các cơ quan này có thể áp dụng biện pháp ngăn chặn và bảo đảm xử phạt hành chính theo quy định của pháp luật.
+
+4. Việc áp dụng biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ thuộc thẩm quyền của cơ quan hải quan.
+
+##### Điều 201. Giám định về sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVI_
+
+1. Giám định về sở hữu trí tuệ là việc tổ chức, cá nhân quy định tại khoản 2 và khoản 3 Điều này sử dụng kiến thức, nghiệp vụ chuyên môn để đánh giá, kết luận về những vấn đề có liên quan đến quyền sở hữu trí tuệ. Việc giám định tư pháp về sở hữu trí tuệ được thực hiện theo quy định của pháp luật về giám định tư pháp.
+
+1a. Giám định về sở hữu trí tuệ bao gồm:
+
+a) Giám định về quyền tác giả và quyền liên quan;
+
+b) Giám định về quyền sở hữu công nghiệp;
+
+c) Giám định về quyền đối với giống cây trồng.
+
+2. Doanh nghiệp, hợp tác xã, đơn vị sự nghiệp, tổ chức hành nghề luật sư được thành lập và hoạt động theo quy định của pháp luật có ít nhất một cá nhân có Thẻ giám định viên sở hữu trí tuệ được thực hiện hoạt động giám định về sở hữu trí tuệ, trừ trường hợp quy định tại khoản 2a Điều này.
+
+2a. Tổ chức hành nghề luật sư nước ngoài hành nghề tại Việt Nam không được kinh doanh dịch vụ giám định sở hữu trí tuệ.
+
+3. Cá nhân có đủ các điều kiện sau đây được cơ quan nhà nước có thẩm quyền cấp Thẻ giám định viên sở hữu trí tuệ:
+
+a) Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;
+
+b) Thường trú tại Việt Nam;
+
+c) Có phẩm chất đạo đức tốt;
+
+d) Có trình độ đại học trở lên về chuyên ngành phù hợp với lĩnh vực đề nghị cấp thẻ giám định, đã qua thực tế hoạt động chuyên môn trong lĩnh vực đó từ năm năm trở lên và đạt yêu cầu kiểm tra nghiệp vụ về giám định.
+
+4. Nguyên tắc thực hiện giám định bao gồm:
+
+a) Tuân thủ pháp luật, tuân theo trình tự, thủ tục giám định;
+
+b) Trung thực, chính xác, khách quan, vô tư, kịp thời;
+
+c) Chỉ kết luận về chuyên môn những vấn đề trong phạm vi được yêu cầu;
+
+d) Chịu trách nhiệm trước pháp luật về kết luận giám định;
+
+đ) Chi phí giám định được xác định theo thỏa thuận giữa người có yêu cầu giám định và tổ chức, cá nhân giám định.
+
+5. Kết luận giám định là một trong các nguồn chứng cứ để cơ quan có thẩm quyền xử lý, giải quyết vụ việc. Kết luận giám định không kết luận về hành vi xâm phạm quyền sở hữu trí tuệ hoặc kết luận về vụ tranh chấp.
+
+6. Chính phủ quy định cụ thể về tổ chức và hoạt động giám định về sở hữu trí tuệ.
+
+### Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP DÂN SỰ
+
+##### Điều 202. Các biện pháp dân sự
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+Tòa án áp dụng các biện pháp dân sự sau đây để xử lý tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ:
+
+1. Buộc chấm dứt hành vi xâm phạm;
+
+2. Buộc xin lỗi, cải chính công khai;
+
+3. Buộc thực hiện nghĩa vụ dân sự;
+
+4. Buộc bồi thường thiệt hại;
+
+5. Buộc tiêu hủy hoặc buộc phân phối hoặc đưa vào sử dụng không nhằm mục đích thương mại đối với hàng hóa, nguyên liệu, vật liệu và phương tiện được sử dụng chủ yếu để sản xuất, kinh doanh hàng hóa xâm phạm quyền sở hữu trí tuệ với điều kiện không làm ảnh hưởng đến khả năng khai thác quyền của chủ thể quyền sở hữu trí tuệ.
+
+##### Điều 203. Quyền và nghĩa vụ chứng minh của đương sự
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Nguyên đơn và bị đơn trong vụ kiện xâm phạm quyền sở hữu trí tuệ có quyền và nghĩa vụ chứng minh theo quy định của Bộ luật Tố tụng dân sự và theo quy định tại Điều này.
+
+2. Nguyên đơn chứng minh mình là chủ thể quyền sở hữu trí tuệ bằng một trong các chứng cứ sau đây:
+
+a) Bản sao Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan, văn bằng bảo hộ; bản trích lục Sổ đăng ký quốc gia về quyền tác giả, quyền liên quan, Sổ đăng ký quốc gia về sở hữu công nghiệp, Sổ đăng ký quốc gia về giống cây trồng được bảo hộ;
+
+b) Chứng cứ cần thiết để chứng minh căn cứ phát sinh quyền tác giả, quyền liên quan trong trường hợp không có Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan; chứng cứ cần thiết để chứng minh quyền đối với bí mật kinh doanh, tên thương mại, nhãn hiệu nổi tiếng;
+
+c) Bản sao hợp đồng sử dụng đối tượng sở hữu trí tuệ trong trường hợp quyền sử dụng được chuyển giao theo hợp đồng.
+
+3. Nguyên đơn phải cung cấp các chứng cứ về hành vi xâm phạm quyền sở hữu trí tuệ hoặc hành vi cạnh tranh không lành mạnh.
+
+4. Trong vụ kiện về xâm phạm quyền đối với sáng chế là một quy trình sản xuất sản phẩm, bị đơn phải chứng minh sản phẩm của mình được sản xuất theo một quy trình khác với quy trình được bảo hộ trong các trường hợp sau đây:
+
+a) Sản phẩm được sản xuất theo quy trình được bảo hộ là sản phẩm mới;
+
+b) Sản phẩm được sản xuất theo quy trình được bảo hộ không phải là sản phẩm mới nhưng chủ sở hữu sáng chế cho rằng sản phẩm do bị đơn sản xuất là theo quy trình được bảo hộ và mặc dù đã sử dụng các biện pháp thích hợp nhưng vẫn không thể xác định được quy trình do bị đơn sử dụng.
+
+5. Trong trường hợp một bên trong vụ kiện xâm phạm quyền sở hữu trí tuệ chứng minh được chứng cứ thích hợp để chứng minh cho yêu cầu của mình bị bên kia kiểm soát do đó không thể tiếp cận được thì có quyền yên cầu Tòa án buộc bên kiểm soát chứng cứ phải đưa ra chứng cứ đó.
+
+6. Trong trường hợp có yêu cầu bồi thường thiệt hại thì nguyên đơn phải chứng minh thiệt hại thực tế đã xảy ra và nêu căn cứ xác định mức bồi thường thiệt hại theo quy định tại Điều 205 của Luật này.
+
+##### Điều 204. Nguyên tắc xác định thiệt hại do xâm phạm quyền sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Thiệt hại do hành vi xâm phạm quyền sở hữu trí tuệ bao gồm:
+
+a) Thiệt hại về vật chất bao gồm các tổn thất về tài sản, mức giảm sút về thu nhập, lợi nhuận, tổn thất về cơ hội kinh doanh, chi phí hợp lý để ngăn chặn, khắc phục thiệt hại;
+
+b) Thiệt hại về tinh thần bao gồm các tổn thất về danh dự, nhân phẩm, uy tín, danh tiếng và những tổn thất khác về tinh thần gây ra cho tác giả của tác phẩm văn học, nghệ thuật, khoa học; người biểu diễn; tác giả của sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, giống cây trồng.
+
+2. Mức độ thiệt hại được xác định trên cơ sở các tổn thất thực tế mà chủ thể quyền sở hữu trí tuệ phải chịu do hành vi xâm phạm quyền sở hữu trí tuệ gây ra.
+
+##### Điều 205. Căn cứ xác định mức bồi thường thiệt hại do xâm phạm quyền sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Trong trường hợp nguyên đơn chứng minh được hành vi xâm phạm quyền sở hữu trí tuệ đã gây thiệt hại về vật chất cho mình thì có quyền yêu cầu Tòa án quyết định mức bồi thường theo một trong các căn cứ sau đây:
+
+a) Tổng thiệt hại vật chất tính bằng tiền cộng với khoản lợi nhuận mà bị đơn đã thu được do thực hiện hành vi xâm phạm quyền sở hữu trí tuệ, nếu khoản lợi nhuận bị giảm sút của nguyên đơn chưa được tính vào tổng thiệt hại vật chất;
+
+b) Giá chuyển giao quyền sử dụng đối tượng sở hữu trí tuệ với giả định bị đơn được nguyên đơn chuyển giao quyền sử dụng đối tượng đó theo hợp đồng sử dụng đối tượng sở hữu trí tuệ trong phạm vi tương ứng với hành vi xâm phạm đã thực hiện;
+
+c) Thiệt hại vật chất theo các cách tính khác do chủ thể quyền sở hữu trí tuệ đưa ra phù hợp với quy định của pháp luật;
+
+d) Trong trường hợp không thể xác định được mức bồi thường thiệt hại về vật chất theo các căn cứ quy định tại các điểm a, b và c khoản này thì mức bồi thường thiệt hại về vật chất do Tòa án ấn định, tùy thuộc vào mức độ thiệt hại, nhưng không quá năm trăm triệu đồng.
+
+2. Trong trường hợp nguyên đơn chứng minh được hành vi xâm phạm quyền sở hữu trí tuệ đã gây thiệt hại về tinh thần cho mình thì có quyền yêu cầu Tòa án quyết định mức bồi thường trong giới hạn từ năm triệu đồng đến năm mươi triệu đồng, tùy thuộc vào mức độ thiệt hại.
+
+3. Ngoài khoản bồi thường thiệt hại quy định tại khoản 1, khoản 2 Điều này, chủ thể quyền sở hữu trí tuệ có quyền yêu cầu Tòa án buộc tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ phải thanh toán chi phí hợp lý để thuê luật sư.
+
+##### Điều 206. Quyền yêu cầu Tòa án áp dụng biện pháp khẩn cấp tạm thời
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Khi khởi kiện hoặc sau khi khởi kiện, chủ thể quyền sở hữu trí tuệ có quyền yêu cầu Tòa án áp dụng biện pháp khẩn cấp tạm thời trong các trường hợp sau đây:
+
+a) Đang có nguy cơ xảy ra thiệt hại không thể khắc phục được cho chủ thể quyền sở hữu trí tuệ;
+
+b) Hàng hóa bị nghi ngờ xâm phạm quyền sở hữu trí tuệ hoặc chứng cứ liên quan đến hành vi xâm phạm quyền sở hữu trí tuệ có nguy cơ bị tẩu tán hoặc bị tiêu hủy nếu không được bảo vệ kịp thời.
+
+2. Tòa án quyết định áp dụng biện pháp khẩn cấp tạm thời theo yêu cầu của chủ thể quyền sở hữu trí tuệ quy định tại khoản 1 Điều này trước khi nghe ý kiến của bên bị áp dụng biện pháp đó.
+
+##### Điều 207. Các biện pháp khẩn cấp tạm thời
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Các biện pháp khẩn cấp tạm thời sau đây được áp dụng đối với hàng hóa bị nghi ngờ xâm phạm quyền sở hữu trí tuệ, nguyên liệu, vật liệu, phương tiện sản xuất, kinh doanh hàng hóa đó:
+
+a) Thu giữ;
+
+b) Kê biên;
+
+c) Niêm phong; cấm thay đổi hiện trạng; cấm di chuyển;
+
+d) Cấm chuyển dịch quyền sở hữu.
+
+2. Các biện pháp khẩn cấp tạm thời khác được áp dụng theo quy định của Bộ luật Tố tụng dân sự.
+
+##### Điều 208. Nghĩa vụ của người yêu cầu áp dụng biện pháp khẩn cấp tạm thời
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Người yêu cầu áp dụng biện pháp khẩn cấp tạm thời có nghĩa vụ chứng minh quyền yêu cầu theo quy định tại khoản 1 Điều 206 của Luật này bằng các tài liệu, chứng cứ quy định tại khoản 2 Điều 203 của Luật này.
+
+2. Người yêu cầu áp dụng biện pháp khẩn cấp tạm thời có nghĩa vụ bồi thường thiệt hại gây ra cho người bị áp dụng biện pháp đó trong trường hợp người đó không xâm phạm quyền sở hữu trí tuệ. Để bảo đảm thực hiện nghĩa vụ này, người yêu cầu áp dụng biện pháp khẩn cấp tạm thời phải nộp khoản bảo đảm bằng một trong các hình thức sau đây:
+
+a) Khoản tiền bằng 20% giá trị hàng hóa cần áp dụng biện pháp khẩn cấp tạm thời hoặc tối thiểu hai mươi triệu đồng nếu không thể xác định được giá trị hàng hóa đó;
+
+b) Chứng từ bảo lãnh của ngân hàng hoặc của tổ chức tín dụng khác.
+
+##### Điều 209. Hủy bỏ việc áp dụng biện pháp khẩn cấp tạm thời
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+1. Tòa án ra quyết định hủy bỏ biện pháp khẩn cấp tạm thời đã được áp dụng trong các trường hợp quy định của Bộ luật Tố tụng dân sự và trong trường hợp người bị áp dụng biện pháp khẩn cấp tạm thời chứng minh được việc áp dụng biện pháp khẩn cấp tạm thời là không có căn cứ xác đáng.
+
+2. Trong trường hợp hủy bỏ biện pháp khẩn cấp tạm thời, Tòa án phải xem xét để trả lại cho người yêu cầu áp dụng biện pháp khẩn cấp tạm thời khoản bảo đảm quy định tại khoản 2 Điều 208 của Luật này. Trong trường hợp yêu cầu áp dụng biện pháp khẩn cấp tạm thời không có căn cứ xác đáng và gây thiệt hại cho người bị áp dụng biện pháp khẩn cấp tạm thời thì Tòa án buộc người yêu cầu phải bồi thường thiệt hại.
+
+##### Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVII_
+
+Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định của Bộ luật Tố tụng dân sự.
+
+### Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
+
+#### Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ
+
+##### Điều 211. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
+
+1. Tổ chức, cá nhân thực hiện một trong các hành vi xâm phạm quyền sở hữu trí tuệ sau đây bị xử phạt vi phạm hành chính:
+
+a) Xâm phạm quyền sở hữu trí tuệ gây thiệt hại cho tác giả, chủ sở hữu, người tiêu dùng hoặc cho xã hội;
+
+b) Sản xuất, nhập khẩu, vận chuyển, buôn bán hàng hóa giả mạo về sở hữu trí tuệ quy định tại Điều 213 của Luật này hoặc giao cho người khác thực hiện hành vi này;
+
+c) Sản xuất, nhập khẩu, vận chuyển, buôn bán, tàng trữ tem, nhãn hoặc vật phẩm khác mang nhãn hiệu hoặc chỉ dẫn địa lý giả mạo hoặc giao cho người khác thực hiện hành vi này.
+
+2. Chính phủ quy định cụ thể về hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính, hình thức, mức phạt và thủ tục xử phạt.
+
+3. Tổ chức, cá nhân thực hiện hành vi cạnh tranh không lành mạnh về sở hữu trí tuệ thì bị xử phạt vi phạm hành chính theo quy định của pháp luật về cạnh tranh.
+
+##### Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
+
+Cá nhân, pháp nhân thương mại thực hiện hành vi xâm phạm quyền sở hữu trí tuệ có đủ yếu tố cấu thành tội phạm thì bị truy cứu trách nhiệm hình sự.
+
+##### Điều 213. Hàng hóa giả mạo về sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
+
+1. Hàng hóa giả mạo về sở hữu trí tuệ theo quy định của Luật này bao gồm hàng hóa giả mạo nhãn hiệu, hàng hóa giả mạo chỉ dẫn địa lý, hàng hóa sao chép lậu quy định tại các khoản 2, 3 và 4 Điều này.
+
+2. Hàng hóa giả mạo nhãn hiệu là hàng hóa, bao bì của hàng hóa có gắn nhãn hiệu hoặc dấu hiệu hoặc tem, nhãn có chứa các dấu hiệu trùng hoặc tương tự đến mức khó phân biệt với nhãn hiệu đang được bảo hộ dùng cho chính mặt hàng đó mà không được phép của chủ sở hữu nhãn hiệu.
+
+3. Hàng hóa giả mạo chỉ dẫn địa lý là hàng hóa, bao bì của hàng hóa có gắn dấu hiệu hoặc tem, nhãn có chứa các dấu hiệu trùng hoặc tương tự đến mức khó phân biệt với chỉ dẫn địa lý đang được bảo hộ dùng cho chính mặt hàng đó và việc gắn dấu hiệu này được thực hiện bởi tổ chức, cá nhân không có quyền sử dụng chỉ dẫn địa lý theo quy định tại khoản 4 Điều 121 của Luật này hoặc theo pháp luật của nước xuất xứ của chỉ dẫn địa lý đó.
+
+4. Hàng hóa sao chép lậu là bản sao được sản xuất mà không được phép của chủ sở hữu quyền tác giả hoặc chủ sở hữu quyền liên quan.
+
+##### Điều 214. Các hình thức xử phạt vi phạm hành chính và biện pháp khắc phục hậu quả
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
+
+1. Tổ chức, cá nhân thực hiện hành vi xâm phạm quyền sở hữu trí tuệ quy định tại khoản 1 Điều 211 của Luật này bị áp dụng các hình thức xử phạt và biện pháp khắc phục hậu quả theo quy định của pháp luật về xử lý vi phạm hành chính.
+
+2. Ngoài các hình thức xử phạt và biện pháp khắc phục hậu quả theo quy định của pháp luật về xử lý vi phạm hành chính, tổ chức, cá nhân xâm phạm quyền sở hữu trí tuệ còn có thể bị áp dụng biện pháp khắc phục hậu quả buộc phân phối hoặc đưa vào sử dụng không nhằm mục đích thương mại đối với hàng hóa giả mạo về sở hữu trí tuệ, nguyên liệu, vật liệu và phương tiện được sử dụng chủ yếu để sản xuất, kinh doanh hàng hóa giả mạo về sở hữu trí tuệ với điều kiện không làm ảnh hưởng đến khả năng khai thác quyền của chủ thể quyền sở hữu trí tuệ và đáp ứng các điều kiện khác theo quy định của Chính phủ.
+
+3. Mức phạt, thẩm quyền xử phạt vi phạm hành chính đối với hành vi xâm phạm quyền sở hữu trí tuệ được thực hiện theo quy định của pháp luật về xử lý vi phạm hành chính.
+
+##### Điều 215. (được bãi bỏ)
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
+
+#### Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
+
+##### Điều 216. Biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 2_
+
+1. Các biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ bao gồm:
+
+a) Tạm dừng làm thủ tục hải quan đối với hàng hóa bị nghi ngờ xâm phạm quyền sở hữu trí tuệ;
+
+b) Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ.
+
+2. Tạm dừng làm thủ tục hải quan đối với hàng hóa bị nghi ngờ xâm phạm quyền sở hữu trí tuệ là biện pháp được tiến hành trong các trường hợp sau đây:
+
+a) Theo yêu cầu của chủ thể quyền sở hữu trí tuệ nhằm thu thập thông tin, chứng cứ về lô hàng để chủ thể quyền sở hữu trí tuệ thực hiện quyền yêu cầu xử lý hành vi xâm phạm quyền và yêu cầu áp dụng các biện pháp khẩn cấp tạm thời hoặc các biện pháp ngăn chặn, bảo đảm xử phạt vi phạm hành chính;
+
+b) Cơ quan hải quan chủ động thực hiện nếu trong quá trình thực hiện kiểm tra, giám sát và kiểm soát phát hiện căn cứ rõ ràng để nghi ngờ hàng hóa xuất khẩu, nhập khẩu là hàng hóa giả mạo về sở hữu trí tuệ.
+
+3. Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ là biện pháp được tiến hành theo đề nghị của chủ thể quyền sở hữu trí tuệ nhằm thu thập thông tin để thực hiện quyền yêu cầu áp dụng biện pháp tạm dừng làm thủ tục hải quan.
+
+4. Trong quá trình thực hiện biện pháp quy định tại khoản 2 và khoản 3 Điều này, nếu phát hiện hàng hóa giả mạo về sở hữu trí tuệ theo quy định tại Điều 213 của Luật này thì cơ quan hải quan có quyền và có trách nhiệm áp dụng biện pháp hành chính để xử lý theo quy định tại Điều 214 của Luật này.
+
+5. Chính phủ quy định chi tiết điểm b khoản 2 Điều này.
+
+##### Điều 217. Nghĩa vụ của người yêu cầu áp dụng biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 2_
+
+1. Người yêu cầu áp dụng biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ có các nghĩa vụ sau đây:
+
+a) Chứng minh mình là chủ thể quyền sở hữu trí tuệ bằng các tài liệu, chứng cứ quy định tại khoản 2 Điều 203 của Luật này;
+
+b) Cung cấp đầy đủ thông tin để xác định hàng hóa bị nghi ngờ xâm phạm quyền sở hữu trí tuệ hoặc để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ;
+
+c) Nộp đơn cho cơ quan hải quan và nộp phí, lệ phí theo quy định của pháp luật;
+
+d) Bồi thường thiệt hại và thanh toán các chi phí phát sinh cho người bị áp dụng biện pháp kiểm soát trong trường hợp hàng hóa bị kiểm soát không xâm phạm quyền sở hữu trí tuệ.
+
+2. Để bảo đảm thực hiện nghĩa vụ quy định tại điểm d khoản 1 Điều này, người yêu cầu áp dụng biện pháp tạm dừng làm thủ tục hải quan phải nộp khoản bảo đảm bằng một trong các hình thức sau đây:
+
+a) Khoản tiền bằng 20% giá trị lô hàng cần áp dụng biện pháp tạm dừng làm thủ tục hải quan hoặc tối thiểu hai mươi triệu đồng nếu không thể xác định được giá trị lô hàng đó;
+
+b) Chứng từ bảo lãnh của ngân hàng hoặc của tổ chức tín dụng khác.
+
+##### Điều 218. Thủ tục áp dụng biện pháp tạm dừng làm thủ tục hải quan
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 2_
+
+1. Khi người yêu cầu tạm dừng làm thủ tục hải quan đã thực hiện đầy đủ các nghĩa vụ quy định tại Điều 217 của Luật này thì cơ quan hải quan ra quyết định tạm dừng làm thủ tục hải quan đối với lô hàng. Cơ quan hải quan cung cấp cho chủ thể quyền sở hữu trí tuệ thông tin về tên và địa chỉ của người gửi hàng; nhà xuất khẩu, người nhận hàng hoặc nhà nhập khẩu; bản mô tả hàng hóa; số lượng hàng hóa; nước xuất xứ của hàng hóa nếu biết, trong thời hạn ba mươi ngày kể từ ngày ra quyết định áp dụng biện pháp hành chính để xử lý đối với hàng hóa giả mạo về nhãn hiệu và hàng hóa sao chép lậu theo quy định tại khoản 4 Điều 216 của Luật này.
+
+2. Thời hạn tạm dừng làm thủ tục hải quan là mười ngày làm việc, kể từ ngày người yêu cầu tạm dừng làm thủ tục hải quan nhận được thông báo của cơ quan hải quan về việc tạm dừng làm thủ tục hải quan. Trong trường hợp người yêu cầu tạm dừng có lý do chính đáng thì thời hạn này có thể kéo dài, nhưng không được quá hai mươi ngày làm việc với điều kiện người yêu cầu tạm dừng thủ tục hải quan phải nộp thêm khoản bảo đảm quy định tại khoản 2 Điều 217 của Luật này.
+
+3. Khi kết thúc thời hạn quy định tại khoản 2 Điều này mà người yêu cầu tạm dừng làm thủ tục hải quan không khởi kiện dân sự và cơ quan hải quan không quyết định thụ lý vụ việc theo thủ tục xử lý vi phạm hành chính đối với người xuất khẩu, nhập khẩu lô hàng thì cơ quan hải quan có trách nhiệm sau đây:
+
+a) Tiếp tục làm thủ tục hải quan cho lô hàng;
+
+b) Buộc người yêu cầu tạm dừng làm thủ tục hải quan phải bồi thường cho chủ lô hàng toàn bộ thiệt hại do yêu cầu tạm dừng làm thủ tục hải quan không đúng gây ra và phải thanh toán các chi phí lưu kho bãi, bảo quản hàng hóa và các chi phí phát sinh khác cho cơ quan hải quan và cơ quan, tổ chức, cá nhân khác có liên quan theo quy định của pháp luật về hải quan;
+
+c) Hoàn trả cho người yêu cầu tạm dừng làm thủ tục hải quan khoản tiền bảo đảm còn lại sau khi đã thực hiện xong nghĩa vụ bồi thường và thanh toán các chi phí quy định tại điểm b khoản này.
+
+4. Trong trường hợp cơ quan hải quan chủ động tạm dừng làm thủ tục hải quan, cơ quan hải quan phải thông báo ngay cho chủ thể quyền sở hữu trí tuệ nếu có thông tin liên hệ và cho người nhập khẩu hoặc người xuất khẩu về việc tạm dừng.
+
+Trong thời hạn mười ngày làm việc, kể từ ngày thông báo, nếu chủ thể quyền sở hữu trí tuệ không khởi kiện dân sự và cơ quan hải quan không quyết định thụ lý vụ việc theo thủ tục xử lý vi phạm hành chính thì cơ quan hải quan có trách nhiệm tiếp tục làm thủ tục hải quan cho lô hàng.
+
+##### Điều 219. Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ
+
+_11/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 2_
+
+Trong trường hợp chủ thể quyền sở hữu trí tuệ có đề nghị kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ thì khi phát hiện lô hàng có dấu hiệu xâm phạm quyền sở hữu trí tuệ, cơ quan hải quan phải thông báo ngay cho người đó. Trong thời hạn ba ngày làm việc kể từ ngày được thông báo, nếu người đề nghị không yêu cầu tạm dừng làm thủ tục hải quan đối với lô hàng bị phát hiện và cơ quan hải quan không quyết định xem xét việc áp dụng biện pháp xử lý hành chính quy định tại Điều 214 của Luật này thì cơ quan hải quan có trách nhiệm tiếp tục làm thủ tục hải quan cho lô hàng.
+
+### Phần sáu. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 220. Điều khoản chuyển tiếp
+
+_11/VBHN-VPQH · Phần thứ sáu_
+
+1. Quyền tác giả, quyền liên quan được bảo hộ theo quy định của các văn bản pháp luật có hiệu lực trước ngày Luật này có hiệu lực, nếu còn thời hạn bảo hộ vào ngày Luật này có hiệu lực thì được tiếp tục bảo hộ theo quy định của Luật này.
+
+2. Đơn đăng ký quyền tác giả, quyền liên quan, sáng chế, giải pháp hữu ích, kiểu dáng công nghiệp, nhãn hiệu hàng hóa, tên gọi xuất xứ hàng hóa, thiết kế bố trí, giống cây trồng đã được nộp cho cơ quan có thẩm quyền trước ngày Luật này có hiệu lực được tiếp tục xử lý theo quy định của các văn bản pháp luật có hiệu lực tại thời điểm nộp đơn.
+
+3. Mọi quyền và nghĩa vụ theo văn bằng bảo hộ được cấp theo quy định của pháp luật có hiệu lực trước ngày Luật này có hiệu lực và các thủ tục duy trì, gia hạn, sửa đổi, chấm dứt, hủy bỏ hiệu lực, chuyển giao quyền sử dụng, chuyển nhượng quyền sở hữu, giải quyết tranh chấp liên quan đến văn bằng bảo hộ đó được áp dụng theo quy định của Luật này, trừ căn cứ hủy bỏ hiệu lực văn bằng bảo hộ thì áp dụng quy định pháp luật có hiệu lực đối với việc xét cấp văn bằng bảo hộ đó. Quy định này cũng được áp dụng đối với Quyết định đăng bạ tên gọi xuất xứ hàng hóa ban hành theo quy định pháp luật có hiệu lực trước ngày Luật này có hiệu lực; cơ quan quản lý nhà nước về quyền sở hữu công nghiệp thực hiện thủ tục cấp Giấy chứng nhận đăng ký chỉ dẫn địa lý đối với các tên gọi xuất xứ hàng hóa.
+
+4. Bí mật kinh doanh và tên thương mại đã tồn tại và được bảo hộ theo Nghị định số 54/2000/NĐ-CP ngày 03 tháng 10 năm 2000 của Chính phủ về bảo hộ quyền sở hữu công nghiệp đối với bí mật kinh doanh, chỉ dẫn địa lý, tên thương mại và bảo hộ quyền chống cạnh tranh không lành mạnh liên quan tới sở hữu công nghiệp tiếp tục được bảo hộ theo quy định của Luật này.
+
+5. Kể từ ngày Luật này có hiệu lực, chỉ dẫn địa lý, kể cả chỉ dẫn địa lý được bảo hộ theo Nghị định quy định tại khoản 4 Điều này chỉ được bảo hộ sau khi đã được đăng ký theo quy định của Luật này.
+
+##### Điều 221. Hiệu lực thi hành
+
+_11/VBHN-VPQH · Phần thứ sáu_
+
+Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2006.
+
+##### Điều 222. Hướng dẫn thi hành
+
+_11/VBHN-VPQH · Phần thứ sáu_
+
+Chính phủ, Tòa án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 11/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 08 tháng 7 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
+|---|---|

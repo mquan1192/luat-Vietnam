@@ -9,8 +9,8 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 - Văn bản ban hành gần nhất trong kho: 24/08/2026
 - Văn bản ban hành sớm nhất trong kho: 04/01/1992
 - Tổng số văn bản: 1.275
-- Tổng số điều đã tách: 71.136
-- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 36
+- Tổng số điều đã tách: 93.621
+- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 16
 
 ## Trạng thái theo nguồn và loại
 
@@ -18,7 +18,7 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 |---|---|---|---|---|
 | congbao | Luật | 13/12/2026 12:23 (giờ VN) | 13/12/2026 12:23 (giờ VN) | 574 |
 | congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 13/12/2026 13:25 (giờ VN) | 13/12/2026 13:25 (giờ VN) | 612 |
-| vanban | Quốc hội | 13/12/2026 16:41 (giờ VN) | 13/12/2026 16:41 (giờ VN) | 0 |
+| vanban | Quốc hội | 13/12/2026 18:33 (giờ VN) | 13/12/2026 18:33 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu
 

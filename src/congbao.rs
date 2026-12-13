@@ -124,38 +124,55 @@ pub fn parse_detail(html: &str) -> Detail {
     d
 }
 
-/// Tải bổ sung PDF cho văn bản chưa có file gốc nào trên máy (thu trước khi có quy tắc tải PDF).
+/// Tải bổ sung file gốc còn thiếu: văn bản chưa có file nào trên máy (thu trước khi có quy tắc tải
+/// PDF), hoặc văn bản bị chia nhiều số Công báo mà mới có phần đầu. Có bản Word thì bổ sung các
+/// phần Word, không thì các phần PDF.
 pub fn backfill_pdf(f: &mut Fetcher, store: &Store) -> Result<usize> {
     let mut n = 0;
     for mut m in store.all_raw()? {
-        if m.source != SOURCE || m.files.iter().any(|x| x.path.is_some()) {
+        if m.source != SOURCE {
             continue;
         }
-        let Some(i) = m
-            .files
-            .iter()
-            .position(|x| x.name.to_lowercase().ends_with(".pdf"))
-        else {
-            continue;
+        let is_word = |x: &FileRef| {
+            let l = x.name.to_lowercase();
+            l.ends_with(".docx") || l.ends_with(".doc")
         };
-        let (name, furl) = (m.files[i].name.clone(), m.files[i].url.clone());
-        match f.get(&furl) {
-            Ok(r) => {
-                let local = store.write_raw_file(SOURCE, &m.id, &name, &r.body)?;
-                let fr = &mut m.files[i];
-                fr.path = Some(local);
-                fr.sha256 = Some(sha256_hex(&r.body));
-                fr.bytes = Some(r.body.len() as u64);
-                fr.content_type = Some(r.content_type);
-                store.write_raw_meta(&m)?;
-                n += 1;
-                eprintln!(
-                    "  + PDF {} ({})",
-                    m.attrs.get("Số, ký hiệu").cloned().unwrap_or_default(),
-                    m.id
-                );
+        let has_word_local = m.files.iter().any(|x| is_word(x) && x.path.is_some());
+        let want: Vec<usize> = (0..m.files.len())
+            .filter(|&i| {
+                let x = &m.files[i];
+                x.path.is_none()
+                    && if has_word_local {
+                        is_word(x)
+                    } else {
+                        x.name.to_lowercase().ends_with(".pdf")
+                    }
+            })
+            .collect();
+        if want.is_empty() {
+            continue;
+        }
+        for i in want {
+            let (name, furl) = (m.files[i].name.clone(), m.files[i].url.clone());
+            match f.get(&furl) {
+                Ok(r) => {
+                    let local = store.write_raw_file(SOURCE, &m.id, &name, &r.body)?;
+                    let fr = &mut m.files[i];
+                    fr.path = Some(local);
+                    fr.sha256 = Some(sha256_hex(&r.body));
+                    fr.bytes = Some(r.body.len() as u64);
+                    fr.content_type = Some(r.content_type);
+                    store.write_raw_meta(&m)?;
+                    n += 1;
+                    eprintln!(
+                        "  + {} ({}) {}",
+                        m.attrs.get("Số, ký hiệu").cloned().unwrap_or_default(),
+                        m.id,
+                        name
+                    );
+                }
+                Err(e) => eprintln!("  x {} {name}: {e:#}", m.id),
             }
-            Err(e) => eprintln!("  x {}: {e:#}", m.id),
         }
     }
     Ok(n)
@@ -318,13 +335,12 @@ fn fetch_doc(
         let l = n.to_lowercase();
         l.ends_with(".docx") || l.ends_with(".doc")
     };
-    // Không có bản Word thì tải PDF đầu tiên để còn trích toàn văn.
+    // Không có bản Word thì tải mọi PDF để còn trích toàn văn: văn bản dài bị chia qua nhiều số
+    // Công báo, mỗi số một file ("Xem tiếp Công báo số ...").
     let pdf_needed = !d.downloads.iter().any(|(n, _)| is_word(n));
-    let mut pdf_taken = false;
     for (name, furl) in &d.downloads {
         let lower = name.to_lowercase();
-        let want_pdf = lower.ends_with(".pdf") && (with_pdf || (pdf_needed && !pdf_taken));
-        pdf_taken |= want_pdf;
+        let want_pdf = lower.ends_with(".pdf") && (with_pdf || pdf_needed);
         let keep = is_word(name) || want_pdf;
         if !keep {
             files.push(FileRef {

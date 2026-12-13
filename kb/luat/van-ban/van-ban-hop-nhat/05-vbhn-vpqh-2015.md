@@ -162,8 +162,6 @@ fetched_at: 2026-12-13T06:05:15.373878343+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 02.02.2016 09:22:15 +07:00 CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -202,7 +200,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật phí và lệ phí.” CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập có quy định khác với Luật này thì áp dụng quy định của điều ước quốc tế đó.
+Quốc hội ban hành Luật phí và lệ phí.” Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập có quy định khác với Luật này thì áp dụng quy định của điều ước quốc tế đó.
 
 ##### Điều 3. Giải thích từ ngữ
 
@@ -234,8 +232,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 12. Đoàn lai là đoàn gồm nhiều phương tiện được ghép với nhau, di chuyển nhờ phương tiện có động cơ chuyên lai kéo, lai đẩy hoặc lai áp mạn.
 
 13. Đoàn lai hỗn hợp là đoàn lai được ghép thành đội hình có ít nhất hai trong ba phương thức lai kéo, lai đẩy, lai áp mạn.
@@ -266,8 +262,6 @@ Từ “mã lực” được thay bằng từ “sức ngựa” theo quy đị
 
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 24. Người thuê vận tải là tổ chức, cá nhân giao kết hợp đồng vận tải hàng hóa, hành khách với người kinh doanh vận tải.
 
 25. Người nhận hàng là tổ chức, cá nhân có tên nhận hàng ghi trên giấy vận chuyển.
@@ -296,7 +290,7 @@ Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 Phát triển kết cấu hạ tầng giao thông vận tải đường thủy nội địa theo hướng hiện đại, đồng bộ về luồng, tuyến, cảng, bến, công nghệ quản lý, xếp dỡ hàng hóa;
+Phát triển kết cấu hạ tầng giao thông vận tải đường thủy nội địa theo hướng hiện đại, đồng bộ về luồng, tuyến, cảng, bến, công nghệ quản lý, xếp dỡ hàng hóa;
 
 bảo đảm an toàn giao thông, phòng, chống thiên tai, bảo vệ môi trường và ứng phó với biến đổi khí hậu.
 
@@ -334,8 +328,6 @@ _05/VBHN-VPQH · Chương I_
 
 Điều này được bãi bỏ theo quy định tại khoản 10 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 2. Mở cảng, bến thủy nội địa trái phép; đón, trả người hoặc xếp, dỡ hàng hóa không đúng nơi quy định.
 
 3. Xây dựng trái phép nhà, lều quán hoặc các công trình khác trên đường thủy nội địa và phạm vi bảo vệ kết cấu hạ tầng giao thông đường thủy nội địa.
@@ -365,8 +357,6 @@ Từ “bằng” được thay bằng cụm từ “giấy chứng nhận khả
 Từ “bằng” được thay bằng cụm từ “giấy chứng nhận khả năng chuyên môn” theo quy định tại điểm b khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 11. Tổ chức đua hoặc tham gia đua trái phép phương tiện trên đường thủy nội địa; lạng lách gây nguy hiểm cho phương tiện khác.
 
@@ -406,7 +396,7 @@ _05/VBHN-VPQH · Chương II_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 Các ngành khi lập quy hoạch, dự án xây dựng công trình có liên quan đến giao thông đường thủy nội địa phải có ý kiến tham gia bằng văn bản của cơ quan quản lý nhà nước có thẩm quyền về giao thông đường thủy nội địa, trừ các công trình phòng, chống thiên tai15, bảo vệ đê.
+Các ngành khi lập quy hoạch, dự án xây dựng công trình có liên quan đến giao thông đường thủy nội địa phải có ý kiến tham gia bằng văn bản của cơ quan quản lý nhà nước có thẩm quyền về giao thông đường thủy nội địa, trừ các công trình phòng, chống thiên tai15, bảo vệ đê.
 
 2. Thủ tướng Chính phủ phê duyệt quy hoạch tổng thể phát triển kết cấu hạ tầng giao thông đường thủy nội địa trên cơ sở đề nghị của Bộ trưởng Bộ Giao thông vận tải.
 
@@ -438,8 +428,6 @@ Cụm từ “lụt, bão” được thay bằng từ “thiên tai” theo quy
 
 Cụm từ “lụt, bão” được thay bằng từ “thiên tai” theo quy định tại điểm c khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 c) Báo hiệu thông báo chỉ dẫn để thông báo cấm, thông báo hạn chế hoặc chỉ dẫn các tình huống có liên quan đến luồng.
 
 3. Tuyến đường thủy nội địa đã được công bố, quản lý phải được lắp đặt và duy trì hệ thống báo hiệu đường thủy nội địa.
@@ -470,8 +458,6 @@ Tổ chức, cá nhân có nhu cầu xây dựng cảng, bến thủy nội đ�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 4. Bộ trưởng Bộ Giao thông vận tải, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an căn cứ vào quy mô và phạm vi ảnh hưởng của cảng thủy nội địa thuộc thẩm quyền quản lý của mình, quy định tiêu chí phân loại cảng, công bố danh mục cảng thủy nội địa; phân cấp kỹ thuật, quy định tiêu chuẩn cấp kỹ thuật của cảng thủy nội địa và tiêu chuẩn của bến thủy nội địa.
 
 ##### Điều 14. Nội dung và phạm vi bảo vệ công trình thuộc kết cấu hạ tầng giao thông đường thủy nội địa
@@ -501,8 +487,6 @@ c) Trước khi thi công công trình hoặc khai thác khoáng sản phải c�
 d) Khi hoàn thành công trình hoặc kết thúc việc khai thác khoáng sản phải thanh thải vật chướng ngại do xây dựng công trình, khai thác khoáng sản gây ra và được đơn vị quản lý đường thủy nội địa phụ trách khu vực xác nhận giao thông trên luồng được bảo đảm như trước khi thi công công trình, khai thác khoáng sản;
 
 bàn giao hồ sơ công trình liên quan đến phạm vi bảo vệ luồng cho đơn vị quản lý đường thủy nội địa;
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 đ) Bồi thường thiệt hại phát sinh liên quan đến phạm vi bảo vệ luồng do thi công công trình hoặc khai thác khoáng sản gây ra;
 
@@ -539,8 +523,6 @@ b) Đối với kè mỏ hàn, bao gồm cụm kè, kè đơn được tính t�
 a) Để vật liệu, phương tiện, thiết bị gây sạt lở kè, đập;
 
 Điểm này được bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 b) Neo, buộc phương tiện;
 
@@ -579,8 +561,6 @@ _05/VBHN-VPQH · Chương II_
 Đơn vị quản lý đường thủy nội địa có trách nhiệm lập hồ sơ theo dõi vật chướng ngại có ảnh hưởng đến an toàn giao thông đường thủy nội địa.
 
 2. Tổ chức, cá nhân gây ra vật chướng ngại có trách nhiệm thanh thải vật chướng ngại trong thời hạn do đơn vị quản lý đường thủy nội địa quy định; nếu không thực hiện thanh thải trong thời hạn quy định thì đơn vị quản lý đường thủy nội địa thực hiện thanh thải vật chướng ngại đó và tổ chức, cá nhân gây ra vật chướng ngại phải chịu mọi chi phí.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 3. Đơn vị quản lý đường thủy nội địa có trách nhiệm thanh thải vật chướng ngại tự nhiên hoặc vật chướng ngại không xác định được tổ chức, cá nhân gây ra.
 
@@ -626,8 +606,6 @@ Cụm từ “lụt, bão” được bỏ theo quy định tại khoản 6 Đi�
 
 Cụm từ “lụt, bão” được thay bằng từ “thiên tai” theo quy định tại điểm c khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 ### Chương III. PHƯƠNG TIỆN THỦY NỘI ĐỊA
 
 ##### Điều 24. Điều kiện hoạt động của phương tiện21
@@ -654,7 +632,7 @@ c) Phương tiện phải được kẻ hoặc gắn số đăng ký, ghi số l
 
 d) Phương tiện phải được sơn vạch dấu mớn nước an toàn và khi chở người, chở hàng không được ngập qua vạch dấu mớn nước an toàn. Dấu mớn nước an toàn của phương tiện được sơn một vạch có màu khác với màu sơn mạn phương Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 tiện; vạch sơn có chiều rộng 25 milimét, chiều dài 250 milimét nằm ngang trên hai bên mạn tại vị trí giữa của chiều dài lớn nhất của phương tiện; mép trên của vạch sơn cách mép mạn 100 milimét đối với phương tiện chở hàng, cách mép mạn 200 milimét đối với phương tiện chở người.
+tiện; vạch sơn có chiều rộng 25 milimét, chiều dài 250 milimét nằm ngang trên hai bên mạn tại vị trí giữa của chiều dài lớn nhất của phương tiện; mép trên của vạch sơn cách mép mạn 100 milimét đối với phương tiện chở hàng, cách mép mạn 200 milimét đối với phương tiện chở người.
 
 4. Đối với phương tiện thô sơ có trọng tải toàn phần dưới 1 tấn hoặc sức chở dưới 5 người hoặc bè khi hoạt động trên đường thủy nội địa phải bảo đảm điều kiện an toàn quy định tại điểm a khoản 3 Điều này.
 
@@ -692,8 +670,6 @@ d) Phương tiện được chuyển nhượng ra nước ngoài.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 6. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an23, trong phạm vi nhiệm vụ, quyền hạn của mình quy định và tổ chức đăng ký phương tiện làm nhiệm vụ quốc phòng, an ninh24.
 
 7. Miễn đăng ký đối với phương tiện quy định tại khoản 4 Điều 24 của Luật này.
@@ -723,8 +699,6 @@ Cụm từ “Ủy ban nhân dân cấp tỉnh” được thay bằng cụm t�
 Từ “phê duyệt” được thay bằng từ “thẩm định” theo quy định tại điểm đ khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Cụm từ “tiêu chuẩn Việt Nam, tiêu chuẩn ngành” được thay bằng cụm từ “tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 4. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an28, trong phạm vi nhiệm vụ, quyền hạn của mình quy định tiêu chuẩn chất lượng, an toàn kỹ thuật và bảo vệ môi trường của phương tiện làm nhiệm vụ quốc phòng, an ninh29; quy định và tổ chức việc đăng kiểm phương tiện làm nhiệm vụ quốc phòng, an ninh30.
 
@@ -760,7 +734,7 @@ Từ “duyệt” được thay bằng từ “thẩm định” theo quy đị
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 Chủ phương tiện, người thuê phương tiện33 có trách nhiệm bố trí đủ các chức danh, định biên thuyền viên làm việc trên phương tiện và lập danh bạ thuyền viên theo quy định.
+Chủ phương tiện, người thuê phương tiện33 có trách nhiệm bố trí đủ các chức danh, định biên thuyền viên làm việc trên phương tiện và lập danh bạ thuyền viên theo quy định.
 
 2. Thuyền viên làm việc trên phương tiện phải bảo đảm các điều kiện sau đây:
 
@@ -796,8 +770,6 @@ Từ “bằng” được thay bằng cụm từ “giấy chứng nhận khả
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 b) Giấy chứng nhận khả năng chuyên môn máy trưởng được phân thành hạng nhất, hạng nhì và hạng ba.
 
 2. Chứng chỉ chuyên môn bao gồm chứng chỉ huấn luyện an toàn cơ bản, chứng chỉ nghiệp vụ và chứng chỉ chuyên môn đặc biệt.
@@ -825,8 +797,6 @@ Cụm từ “giấy chứng nhận khả năng chuyên môn” được bổ su
 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Từ “bằng” được thay bằng cụm từ “giấy chứng nhận khả năng chuyên môn” theo quy định tại điểm b khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 4. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an44, trong phạm vi nhiệm vụ, quyền hạn của mình quy định điều kiện của cơ sở đào tạo thuyền viên, người lái phương tiện; quy chế tuyển sinh; nội dung, chương trình đào tạo; quy chế thi, cấp, đổi giấy chứng nhận khả năng chuyên môn45, chứng chỉ chuyên môn cho thuyền viên, người lái phương tiện của phương tiện làm nhiệm vụ quốc phòng, an ninh46.
 
@@ -862,8 +832,6 @@ Cụm từ “tàu cá” được bỏ theo quy định tại khoản 8 Điều
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 2. Thuyền viên có giấy chứng nhận khả năng chuyên môn thuyền trưởng hạng cao hơn được đảm nhiệm chức danh thuyền trưởng của loại phương tiện được quy định cho chức danh thuyền trưởng hạng thấp hơn.
 
 3. Thuyền viên có giấy chứng nhận khả năng chuyên môn thuyền trưởng được đảm nhiệm chức danh thuyền phó của loại phương tiện được quy định cho chức danh thuyền trưởng cao hơn một hạng.
@@ -898,7 +866,7 @@ Từ “mã lực” được thay bằng từ “sức ngựa” theo quy đị
 
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 a)52 Đủ 18 tuổi trở lên;
+a)52 Đủ 18 tuổi trở lên;
 
 b) Có chứng nhận đủ sức khỏe của cơ quan y tế và biết bơi;
 
@@ -923,8 +891,6 @@ _05/VBHN-VPQH · Chương IV_
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Điều này được bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 ### Chương V. QUY TẮC GIAO THÔNG VÀ TÍN HIỆU CỦA PHƯƠNG TIỆN
 
@@ -957,8 +923,6 @@ Cụm từ “tàu cá” được bổ sung theo quy định tại khoản 4 Đ
 Cụm từ “tàu cá” được bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Cụm từ “luồng hẹp, luồng bị hạn chế” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 1. Khi hành trình trong điều kiện có sương mù, mưa to hoặc vì lý do khác mà tầm nhìn bị hạn chế, thuyền trưởng, người lái phương tiện phải giảm tốc độ của phương tiện đồng thời phát âm hiệu theo quy định tại khoản 1 Điều 48 của Luật này và phải có người cảnh giới ở những vị trí cần thiết trên phương tiện. Trường hợp không nhìn rõ đường thì phải neo đậu phương tiện, bố trí người cảnh giới và phát âm hiệu theo quy định tại khoản 2 Điều 48 của Luật này.
 
@@ -993,8 +957,6 @@ _05/VBHN-VPQH · Chương V > Mục 1_
 a) Phương tiện đi ngược nước phải tránh và nhường đường cho phương tiện đi xuôi nước. Trường hợp nước đứng, phương tiện nào phát tín hiệu xin đường trước thì phương tiện kia phải tránh và nhường đường;
 
 Cụm từ “luồng hẹp, luồng bị hạn chế” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 b) Phương tiện thô sơ phải tránh và nhường đường cho phương tiện có động cơ, phương tiện có động cơ công suất nhỏ hơn phải tránh và nhường đường cho phương tiện có động cơ công suất lớn hơn, phương tiện đi một mình phải tránh và nhường đường cho đoàn lai;
 
@@ -1048,8 +1010,6 @@ a) Nơi có báo hiệu cấm vượt;
 
 b) Phía trước có phương tiện đi ngược lại hay có vật chướng ngại;
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 c) Nơi luồng giao nhau, luồng cong gấp hoặc có báo hiệu chiều rộng luồng hạn chế;
 
 d) Khi đi qua khoang thông thuyền của cầu, cống, âu tàu, khu vực điều tiết giao thông;
@@ -1085,8 +1045,6 @@ _05/VBHN-VPQH · Chương V > Mục 1_
 Phương tiện neo đậu ở phía bờ phải để thuyền viên của các phương tiện đậu ở phía ngoài và những người thi hành công vụ đi qua.
 
 2. Trong trường hợp cần neo đậu phương tiện ở ngoài phạm vi cảng, bến thủy nội địa để hành khách lên xuống hoặc xếp, dỡ hàng hóa phải được phép của cơ quan quản lý nhà nước có thẩm quyền về giao thông đường thủy nội địa. Phương tiện khác chỉ được cập mạn để đón trả hành khách, chuyển tải hàng hóa khi phương tiện này đã neo đậu xong.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 3. Trước khi rời cảng, bến thủy nội địa hoặc vị trí neo đậu, phương tiện phải phát âm hiệu, nếu thấy bảo đảm an toàn mới được nhổ neo.
 
@@ -1131,8 +1089,6 @@ b) Hai chớp đèn là tín hiệu đổi hướng đi sang trái;
 c) Ba chớp đèn là tín hiệu chạy lùi.
 
 Cụm từ “luồng hẹp, luồng bị hạn chế” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 ##### Điều 47. Âm hiệu thông báo
 
@@ -1184,8 +1140,6 @@ Từ “mã lực” được thay bằng từ “sức ngựa” theo quy đị
 
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 3. Loại C là loại phương tiện không có động cơ trọng tải toàn phần từ 50 tấn trở lên.
 
 4. Loại D là loại phương tiện có động cơ công suất máy chính dưới 5 sức ngựa63 và phương tiện không có động cơ trọng tải toàn phần dưới 50 tấn.
@@ -1219,8 +1173,6 @@ d) Phương tiện có tốc độ thiết kế dưới 30km/giờ và có chi�
 6. Đối với phương tiện loại F, thắp một đèn đỏ đặt giữa bè cao hơn mặt nước ít nhất 1,5 mét.
 
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 ##### Điều 51. Tín hiệu trên đoàn lai kéo
 
@@ -1267,8 +1219,6 @@ b) Ban ngày, trên cột đèn treo hai dấu hiệu, mỗi dấu hiệu gồm 
 a) Các phương tiện loại A và C, thắp đèn mạn và đèn trắng lái;
 
 b) Các phương tiện loại B, D và F, phương tiện ngoài cùng thắp đèn hiệu tương ứng theo quy định tại Điều 50 của Luật này; các phương tiện ở giữa không phải thắp đèn hiệu;
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 c) Phương tiện loại E, thắp một đèn đỏ đặt ở giữa bè, thắp hai đèn trắng đặt ở hai góc ngoài; các đèn hiệu phải đặt cao hơn mặt nước ít nhất 1,5 mét.
 
@@ -1318,7 +1268,7 @@ _05/VBHN-VPQH · Chương V > Mục 2_
 
 Khi phương tiện không còn hoạt động theo sự điều khiển của thuyền trưởng, người lái phương tiện thì phải phát âm hiệu theo quy định tại khoản 9 Điều 47 của Luật này, đồng thời phải bố trí tín hiệu theo quy định sau đây:
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 1.64 Ban đêm, thắp hai đèn đỏ, đặt theo chiều thẳng đứng ở vị trí cao nhất của phương tiện, nếu còn di chuyển theo quán tính thì phương tiện loại A phải thắp thêm đèn mạn và đèn trắng lái, phương tiện loại B phải thắp thêm đèn nửa xanh nửa đỏ;
+1.64 Ban đêm, thắp hai đèn đỏ, đặt theo chiều thẳng đứng ở vị trí cao nhất của phương tiện, nếu còn di chuyển theo quán tính thì phương tiện loại A phải thắp thêm đèn mạn và đèn trắng lái, phương tiện loại B phải thắp thêm đèn nửa xanh nửa đỏ;
 
 2. Ban ngày, ở vị trí cao nhất của phương tiện treo một dấu hiệu gồm hai hình thoi góc vuông màu đen, mỗi cạnh 0,3 mét ghép theo kiểu múi khế.
 
@@ -1351,8 +1301,6 @@ a) Ban đêm, ở vị trí cao nhất trên cột đèn thắp hai đèn đỏ 
 b) Ban ngày, ở vị trí cao nhất trên cột đèn treo hai dấu hiệu, mỗi dấu hiệu gồm hai hình vuông màu đen, mỗi cạnh 0,3 mét ghép theo kiểu múi khế;
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 3. Tại khu vực luồng giao nhau, luồng cong gấp mà tầm nhìn bị hạn chế thì ngoài tín hiệu quy định tại khoản 1 và khoản 2 Điều này, trên phương tiện còn phải có người cảnh giới và phát âm hiệu theo quy định tại khoản 8 Điều 47 của Luật này.
 
@@ -1404,8 +1352,6 @@ _05/VBHN-VPQH · Chương V > Mục 2_
 
 2. Ban ngày, trên cột đèn treo cờ hiệu “Cờ chữ Q” phía trên cờ hiệu “Cờ chữ L”.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 ##### Điều 64. Tín hiệu trên phương tiện bị nạn yêu cầu cấp cứu
 
 _05/VBHN-VPQH · Chương V > Mục 2_
@@ -1447,8 +1393,6 @@ Ngoài tín hiệu quy định tại Điều 65 của Luật này, Cảnh sát �
 Cụm từ “Cảnh sát giao thông đường thủy” được thay bằng cụm từ “Cảnh sát đường thủy” theo quy định tại điểm g khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Cụm từ “Cảnh sát giao thông đường thủy” được thay bằng cụm từ “Cảnh sát đường thủy” theo quy định tại điểm g khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 ##### Điều 67. Tín hiệu trên phương tiện làm nhiệm vụ đặc biệt
 
@@ -1496,8 +1440,6 @@ _05/VBHN-VPQH · Chương VI_
 
 4. Bộ trưởng Bộ Giao thông vận tải quy định về quản lý hoạt động và phân cấp quản lý đối với cảng, bến thủy nội địa, trừ trường hợp quy định tại khoản 5 Điều này.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 5. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an67, trong phạm vi nhiệm vụ, quyền hạn của mình quy định về quản lý hoạt động đối với cảng, bến thủy nội địa làm nhiệm vụ quốc phòng, an ninh68.
 
 6. Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện quản lý hoạt động của bến khách ngang sông và các cảng, bến thủy nội địa được phân cấp cho địa phương quản lý.
@@ -1534,7 +1476,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 3.71 Không cho phương tiện, tàu biển ra, vào cảng, bến thủy nội địa khi cảng, bến hoặc phương tiện, tàu biển không bảo đảm điều kiện an toàn, an ninh và bảo vệ môi trường hoặc cảng, bến không đủ điều kiện hoạt động theo quy định của pháp luật.
+3.71 Không cho phương tiện, tàu biển ra, vào cảng, bến thủy nội địa khi cảng, bến hoặc phương tiện, tàu biển không bảo đảm điều kiện an toàn, an ninh và bảo vệ môi trường hoặc cảng, bến không đủ điều kiện hoạt động theo quy định của pháp luật.
 
 4.72 Thực hiện công tác quản lý luồng, tuyến theo phân công của Bộ trưởng Bộ Giao thông vận tải; thông báo hiện trạng của luồng, tuyến cho phương tiện, tàu biển.
 
@@ -1561,8 +1503,6 @@ _05/VBHN-VPQH · Chương VI_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 2. Việc sử dụng hoa tiêu không làm miễn, giảm trách nhiệm chỉ huy của thuyền trưởng, kể cả trong trường hợp việc sử dụng hoa tiêu là bắt buộc.
 
@@ -1604,8 +1544,6 @@ Khi xảy ra tổn thất do lỗi của hoa tiêu gây ra, chủ phương tiệ
 
 Khoản này được bãi bỏ theo quy định tại điểm a khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 ### Chương VII. VẬN TẢI ĐƯỜNG THỦY NỘI ĐỊA
 
 ##### Điều 77
@@ -1639,8 +1577,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 6. Tổ chức, cá nhân tham gia hoạt động vận tải đường thủy nội địa ngoài việc thực hiện các quy định về vận tải của Luật này còn phải thực hiện các quy định khác của pháp luật có liên quan.
 
@@ -1682,8 +1618,6 @@ _05/VBHN-VPQH · Chương VII_
 
 a) Có đủ dụng cụ cứu sinh còn hạn sử dụng và bố trí đúng nơi quy định;
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 b) Hướng dẫn hành khách lên, xuống; sắp xếp hàng hóa, hành lý; hướng dẫn hành khách ngồi bảo đảm ổn định phương tiện;
 
 c) Chỉ được cho phương tiện rời bến khi hành khách đã ngồi ổn định, hàng hóa, hành lý, xe máy, xe đạp đã xếp gọn gàng và sau khi đã kiểm tra phương tiện không chìm quá vạch dấu mớn nước an toàn;
@@ -1718,8 +1652,6 @@ a) Yêu cầu hành khách trả đủ cước phí vận tải hành khách, c�
 
 Từ “mã lực” được thay bằng từ “sức ngựa” theo quy định tại điểm a khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 b) Từ chối vận chuyển trước khi phương tiện rời cảng, bến đối với những hành khách đã có vé nhưng có hành vi không chấp hành các quy định của người kinh doanh vận tải, làm mất trật tự công cộng gây cản trở công việc của người kinh doanh vận tải, ảnh hưởng đến sức khỏe, tài sản của người khác, gian lận vé hoặc hành khách đang bị dịch bệnh nguy hiểm.
 
 2. Người kinh doanh vận tải hành khách có nghĩa vụ:
@@ -1751,8 +1683,6 @@ d) Yêu cầu thanh toán chi phí phát sinh, bồi thường thiệt hại tro
 2. Hành khách có các nghĩa vụ sau đây:
 
 a) Mua vé hành khách và trả cước phí vận tải hành lý mang theo quá mức quy định; nếu chưa mua vé và chưa trả đủ cước phí vận tải hành lý mang theo quá mức thì phải mua vé, trả đủ cước phí và nộp tiền phạt;
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 b) Khai đúng tên, địa chỉ của mình và trẻ em đi kèm khi người kinh doanh vận tải lập danh sách hành khách;
 
@@ -1792,8 +1722,6 @@ _05/VBHN-VPQH · Chương VII_
 
 Hợp đồng vận tải được lập thành văn bản hoặc theo các hình thức khác mà hai bên thỏa thuận.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 2. Giấy gửi hàng hóa là bộ phận của hợp đồng vận tải do người thuê vận tải lập và gửi cho người kinh doanh vận tải trước khi giao hàng hóa. Giấy gửi hàng hóa có thể lập cho cả khối lượng hàng hóa thuê vận tải hoặc theo từng chuyến do hai bên thỏa thuận trong hợp đồng.
 
 Giấy gửi hàng hóa phải ghi rõ loại hàng hóa; ký hiệu, mã hiệu hàng hóa; số lượng, trọng lượng hàng hóa; nơi giao hàng hóa, nơi nhận hàng hóa; tên và địa chỉ của người gửi hàng; tên và địa chỉ của người nhận hàng; những yêu cầu khi xếp, dỡ, vận tải hàng hóa.
@@ -1825,8 +1753,6 @@ d) Yêu cầu giám định hàng hóa khi cần thiết;
 a) Cung cấp phương tiện đúng loại, đúng địa điểm; bảo quản hàng hóa trong quá trình vận tải và giao hàng hóa cho người nhận hàng theo thỏa thuận trong hợp đồng;
 
 b) Thông báo cho người thuê vận tải biết thời gian phương tiện đến cảng, bến và thời gian phương tiện đã làm xong thủ tục vào cảng, bến. Thời điểm thông báo do các bên thỏa thuận trong hợp đồng;
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 c) Hướng dẫn xếp, dỡ hàng hóa trên phương tiện;
 
@@ -1866,8 +1792,6 @@ c) Yêu cầu hoặc thông báo cho người thuê vận tải yêu cầu ngư�
 
 d) Yêu cầu giám định hàng hóa khi cần thiết.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 2. Người nhận hàng có nghĩa vụ:
 
 a) Đến nhận hàng hóa đúng thời gian, địa điểm đã thỏa thuận; xuất trình giấy vận chuyển và giấy tờ tùy thân cho người kinh doanh vận tải trước khi nhận hàng hóa;
@@ -1900,7 +1824,7 @@ _05/VBHN-VPQH · Chương VII_
 
 _05/VBHN-VPQH · Chương VII_
 
-1. Thời hạn gửi yêu cầu bồi thường mất mát, hư hỏng hàng hóa, hành lý ký gửi, bao gửi là hai mươi ngày, kể từ ngày hàng hóa, hành lý ký gửi, bao gửi được giao cho người nhận hoặc ngày mà lẽ ra hàng hóa, hành lý ký gửi, bao gửi phải CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 được giao cho người nhận. Người kinh doanh vận tải phải giải quyết bồi thường trong thời hạn sáu mươi ngày, kể từ ngày có yêu cầu bồi thường của người thuê vận tải.
+1. Thời hạn gửi yêu cầu bồi thường mất mát, hư hỏng hàng hóa, hành lý ký gửi, bao gửi là hai mươi ngày, kể từ ngày hàng hóa, hành lý ký gửi, bao gửi được giao cho người nhận hoặc ngày mà lẽ ra hàng hóa, hành lý ký gửi, bao gửi phải được giao cho người nhận. Người kinh doanh vận tải phải giải quyết bồi thường trong thời hạn sáu mươi ngày, kể từ ngày có yêu cầu bồi thường của người thuê vận tải.
 
 2. Thời hạn gửi yêu cầu bồi thường thiệt hại liên quan đến tính mạng, sức khỏe của hành khách là hai mươi ngày, kể từ thời điểm xảy ra thiệt hại. Người kinh doanh vận tải có trách nhiệm giải quyết yêu cầu bồi thường trong thời hạn sáu mươi ngày, kể từ ngày có yêu cầu bồi thường của hành khách hoặc của người đại diện hợp pháp của họ.
 
@@ -1937,8 +1861,6 @@ d) Do lỗi của người thuê vận tải, người nhận hàng hoặc ngư�
 _05/VBHN-VPQH · Chương VII_
 
 1. Phương tiện vận tải hàng hóa nguy hiểm phải được cơ quan nhà nước có thẩm quyền cho phép và phải có ký hiệu riêng. Người vận tải phải chấp hành đúng quy định về phòng chống độc hại, phòng chống cháy, nổ; phải có phương án ứng cứu sự cố tràn dầu khi vận tải xăng, dầu.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 2. Chính phủ quy định danh mục hàng hóa nguy hiểm và việc vận tải hàng hóa nguy hiểm trên đường thủy nội địa.
 
@@ -1988,8 +1910,6 @@ b) Trong trường hợp cho thuê phương tiện và thuyền viên trên phư
 
 Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 4. Người thuê phương tiện có trách nhiệm sau:
 
 a) Sử dụng phương tiện, thuyền viên theo điều khoản trong hợp đồng và quy định của pháp luật;
@@ -2018,8 +1938,6 @@ _05/VBHN-VPQH · Chương VII > Mục 1_
 
 Chương này gồm các điều 98b, 98c, 98d, 98đ, 98e, 98g được bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 ##### Điều 98c. Nguyên tắc, tổ chức hoạt động tìm kiếm, cứu nạn giao thông đường thủy nội địa
 
 _05/VBHN-VPQH · Chương VII > Mục 1_
@@ -2047,8 +1965,6 @@ _05/VBHN-VPQH · Chương VII > Mục 1_
 3. Cơ quan công an khi nhận được thông tin xảy ra tai nạn trên đường thủy nội địa phải kịp thời triển khai lực lượng tham gia công tác tìm kiếm, cứu nạn; tiến hành điều tra và xử lý theo quy định của pháp luật.
 
 4. Ủy ban nhân dân cấp xã nơi xảy ra tai nạn hoặc nơi phát hiện người bị nạn có trách nhiệm chỉ đạo, huy động lực lượng bảo đảm an ninh trật tự, hỗ trợ giúp đỡ người bị nạn; trường hợp có người chết mà không rõ tung tích, không có thân nhân hoặc thân nhân không có khả năng chôn cất hoặc hỏa táng thì Ủy ban nhân dân cấp xã có trách nhiệm tổ chức chôn cất hoặc hỏa táng sau khi cơ quan nhà nước có thẩm quyền hoàn tất thủ tục theo quy định của pháp luật.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 ##### Điều 98đ. Bảo đảm điều kiện cho hoạt động tìm kiếm, cứu nạn giao thông đường thủy nội địa
 
@@ -2094,8 +2010,6 @@ d) Yêu cầu sự hỗ trợ của tổ chức, cá nhân cứu hộ khác tron
 
 đ) Chấp nhận hành động cứu hộ của tổ chức, cá nhân cứu hộ khác khi có yêu cầu hợp lý của bên được cứu hộ.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 2. Bên được cứu hộ có nghĩa vụ sau:
 
 a) Thực hiện theo thỏa thuận cứu hộ;
@@ -2136,8 +2050,6 @@ _05/VBHN-VPQH · Chương VIII_
 
 Điều này được bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
-
 ##### Điều 99. Trách nhiệm quản lý nhà nước về giao thông đường thủy nội địa của Chính phủ, các Bộ, cơ quan ngang bộ
 
 _05/VBHN-VPQH · Chương VIII_
@@ -2164,7 +2076,7 @@ Cụm từ “Bộ Thủy sản” được thay bằng cụm từ “Bộ Nông
 
 Cụm từ “lụt, bão” được thay bằng từ “thiên tai” theo quy định tại điểm c khoản 1 Điều 2 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 đường thủy nội địa; chỉ đạo thực hiện việc đặt, duy trì báo hiệu đường thủy nội địa đối với các công trình thủy lợi và thanh thải kịp thời các công trình thủy lợi không còn sử dụng nhưng ảnh hưởng tới luồng và hành lang bảo vệ luồng.
+đường thủy nội địa; chỉ đạo thực hiện việc đặt, duy trì báo hiệu đường thủy nội địa đối với các công trình thủy lợi và thanh thải kịp thời các công trình thủy lợi không còn sử dụng nhưng ảnh hưởng tới luồng và hành lang bảo vệ luồng.
 
 6. Bộ Tài nguyên và Môi trường chủ trì phối hợp với Bộ Giao thông vận tải trong việc xây dựng quy hoạch phát triển lưu vực sông, quản lý khai thác tài nguyên có liên quan đến luồng và hành lang bảo vệ luồng, bảo đảm an toàn giao thông, bảo vệ môi trường trên đường thủy nội địa.
 
@@ -2195,8 +2107,6 @@ _05/VBHN-VPQH · Chương VIII_
 “Điều 3
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016
 
 Điều 101a. Áp dụng pháp luật đối với hoạt động của phương tiện ngoài phạm vi luồng và vùng nước chưa được tổ chức quản lý, khai thác giao thông vận tải88
 
@@ -2238,7 +2148,7 @@ Chính phủ quy định cụ thể cơ quan có thẩm quyền quy định giá
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” Điều này được bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 147 + 148/Ngày 01-02-2016 tín hiệu của phương tiện; vận tải đường thủy nội địa; tai nạn giao thông đường thủy nội địa và tìm kiếm, cứu nạn, cứu hộ giao thông đường thủy nội địa và quy định của pháp luật có liên quan.
+tín hiệu của phương tiện; vận tải đường thủy nội địa; tai nạn giao thông đường thủy nội địa và tìm kiếm, cứu nạn, cứu hộ giao thông đường thủy nội địa và quy định của pháp luật có liên quan.
 
 Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức cảnh báo tại khu vực nguy hiểm đối với hoạt động của phương tiện ngoài phạm vi luồng và vùng nước chưa được tổ chức quản lý, khai thác giao thông vận tải.
 

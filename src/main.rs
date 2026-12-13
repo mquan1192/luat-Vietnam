@@ -80,6 +80,8 @@ enum Cmd {
     },
     /// Dựng data/ và kb/ từ raw/ (không cần mạng).
     Build,
+    /// Báo lỗi thiếu điều / văn bản bị cắt theo data/kiem-tra.json (sinh khi build); có lỗi thì thoát mã 1.
+    KiemTra,
     /// Chuyển các bản gốc .doc (Word 97) sang .docx bằng LibreOffice để trích được toàn văn.
     ChuyenDoc,
     /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
@@ -179,6 +181,30 @@ fn main() -> Result<()> {
             }
         }
         Cmd::Build => run_build(&store)?,
+        Cmd::KiemTra => {
+            let v: serde_json::Value =
+                serde_json::from_slice(&std::fs::read(store.root.join("data/kiem-tra.json"))?)?;
+            let loi = v["so_loi"].as_u64().unwrap_or(0);
+            eprintln!(
+                "Kiểm tra kho: {} lỗi, {} cảnh báo (chi tiết: docs/KIEM_TRA.md).",
+                loi,
+                v["so_canh_bao"].as_u64().unwrap_or(0)
+            );
+            for d in v["van_de"].as_array().into_iter().flatten() {
+                if d["loi"].as_bool() == Some(true) {
+                    eprintln!(
+                        "  x {} {} [{}]: {}",
+                        d["so_ky_hieu"].as_str().unwrap_or(""),
+                        d["id"].as_str().unwrap_or(""),
+                        d["muc"].as_str().unwrap_or(""),
+                        d["chi_tiet"].as_str().unwrap_or("")
+                    );
+                }
+            }
+            if loi > 0 {
+                std::process::exit(1);
+            }
+        }
         Cmd::Vanban {
             co_quan,
             tu_nam,
@@ -340,10 +366,12 @@ fn main() -> Result<()> {
 fn run_build(store: &Store) -> Result<()> {
     let s = build::build(store)?;
     eprintln!(
-        "Đã dựng KB: {} văn bản, {} điều, {} văn bản chưa có toàn văn.",
+        "Đã dựng KB: {} văn bản, {} điều, {} văn bản chưa có toàn văn; kiểm tra: {} lỗi, {} cảnh báo.",
         build::fmt_num(s.docs),
         build::fmt_num(s.dieu),
-        s.no_text
+        s.no_text,
+        s.loi,
+        s.canh_bao
     );
     Ok(())
 }

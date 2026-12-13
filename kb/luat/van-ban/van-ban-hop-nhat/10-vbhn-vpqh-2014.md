@@ -97,8 +97,6 @@ fetched_at: 2026-12-13T06:05:46.375585164+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:00:24 +07:00 CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -141,7 +139,7 @@ Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam số 66/2006/QH11.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam số 66/2006/QH11.”
 
 ##### Điều 4. Giải thích từ ngữ
 
@@ -167,7 +165,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 9. Kê khai giá là việc tổ chức, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ gửi thông báo mức giá hàng hóa, dịch vụ cho cơ quan nhà nước có thẩm quyền khi định giá, điều chỉnh giá đối với hàng hóa, dịch vụ thuộc diện phải kê khai giá.
 
-10. Bình ổn giá là việc Nhà nước áp dụng biện pháp thích hợp về điều hòa cung cầu, tài chính, tiền tệ và biện pháp kinh tế, hành chính cần thiết khác để tác CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 động vào sự hình thành và vận động của giá, không để giá hàng hóa, dịch vụ tăng quá cao hoặc giảm quá thấp bất hợp lý.
+10. Bình ổn giá là việc Nhà nước áp dụng biện pháp thích hợp về điều hòa cung cầu, tài chính, tiền tệ và biện pháp kinh tế, hành chính cần thiết khác để tác động vào sự hình thành và vận động của giá, không để giá hàng hóa, dịch vụ tăng quá cao hoặc giảm quá thấp bất hợp lý.
 
 11. Yếu tố hình thành giá là giá thành toàn bộ thực tế hợp lý tương ứng với chất lượng hàng hóa, dịch vụ; lợi nhuận (nếu có); các nghĩa vụ tài chính theo quy định của pháp luật; giá trị vô hình của thương hiệu.
 
@@ -192,8 +190,6 @@ b) Chi phí lưu thông để đưa hàng hóa, dịch vụ đến người tiê
 19. Khung giá của mức giá bán lẻ điện bình quân là khoảng cách giữa mức giá tối thiểu và mức giá tối đa của mức giá bán lẻ điện bình quân.
 
 20. Cơ cấu biểu giá bán lẻ điện là bảng kê các mức giá cụ thể hoặc tỷ lệ phần trăm (%) của mức giá bán lẻ điện bình quân để tính giá bán lẻ điện cụ thể cho từng đối tượng khách hàng sử dụng điện.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 5. Nguyên tắc quản lý giá
 
@@ -232,8 +228,6 @@ _10/VBHN-VPQH · Chương I_
 3. Định giá hàng hóa, dịch vụ thuộc Danh mục hàng hóa, dịch vụ do Nhà nước định giá; thẩm định giá tài sản của Nhà nước theo chức năng, nhiệm vụ, thẩm quyền được pháp luật quy định.
 
 4. Thu thập, tổng hợp, phân tích và dự báo giá thị trường trong nước và thế giới để xây dựng cơ sở dữ liệu về giá phục vụ quản lý nhà nước trong lĩnh vực giá.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 5. Quản lý đào tạo, bồi dưỡng nghiệp vụ chuyên ngành thẩm định giá; quản lý thi, cấp và thu hồi Thẻ thẩm định viên về giá, Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá.
 
@@ -277,8 +271,6 @@ c) Tiết lộ, sử dụng thông tin do tổ chức, cá nhân sản xuất, k
 
 d) Lợi dụng chức vụ, quyền hạn, nhiệm vụ để vụ lợi.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Đối với tổ chức, cá nhân sản xuất, kinh doanh:
 
 a) Bịa đặt, loan tin, đưa tin không đúng sự thật về tình hình thị trường, giá hàng hóa, dịch vụ;
@@ -312,8 +304,6 @@ a) Hành nghề thẩm định giá với tư cách cá nhân;
 b) Đăng ký hành nghề thẩm định giá trong cùng một thời gian cho từ hai doanh nghiệp thẩm định giá trở lên;
 
 c) Thực hiện thẩm định giá cho đơn vị được thẩm định giá mà thẩm định viên về giá có quan hệ về góp vốn, mua cổ phần, trái phiếu hoặc có bố, mẹ, vợ, chồng, con, anh, chị, em ruột là thành viên trong ban lãnh đạo hoặc kế toán trưởng của đơn vị được thẩm định giá.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 5. Đối với tổ chức, cá nhân có tài sản được thẩm định giá và tổ chức, cá nhân liên quan đến việc sử dụng kết quả thẩm định giá:
 
@@ -355,8 +345,6 @@ e) Hàng hóa, dịch vụ khi thực hiện chính sách bình ổn giá của 
 
 7. Kiến nghị cơ quan nhà nước có thẩm quyền điều chỉnh giá hàng hóa, dịch vụ do mình sản xuất, kinh doanh thuộc Danh mục hàng hóa, dịch vụ do Nhà nước định giá.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 8. Tiếp cận thông tin về chính sách giá của Nhà nước; các biện pháp quản lý, điều tiết giá của Nhà nước và các thông tin công khai khác.
 
 9. Khiếu nại, tố cáo hoặc khởi kiện hành vi có dấu hiệu vi phạm pháp luật về giá; yêu cầu tổ chức, cá nhân bồi thường thiệt hại do hành vi vi phạm pháp luật về giá theo quy định của pháp luật.
@@ -392,8 +380,6 @@ _10/VBHN-VPQH · Chương II_
 1. Lựa chọn, thỏa thuận và góp ý về giá khi mua hàng hóa, dịch vụ.
 
 2. Được cung cấp thông tin chính xác, đầy đủ về giá, chất lượng, xuất xứ của hàng hóa, dịch vụ.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 3. Yêu cầu bồi thường thiệt hại khi hàng hóa, dịch vụ đã mua không đúng tiêu chuẩn chất lượng, số lượng, giá hoặc nội dung khác mà tổ chức, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ đã công bố, niêm yết, cam kết.
 
@@ -445,8 +431,6 @@ i) Đường ăn, bao gồm đường trắng và đường tinh luyện;
 
 k) Thóc, gạo tẻ thường;
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 l) Thuốc phòng bệnh, chữa bệnh cho người thuộc danh mục thuốc chữa bệnh thiết yếu sử dụng tại cơ sở khám bệnh, chữa bệnh theo quy định của pháp luật.
 
 3. Trường hợp cần thiết phải điều chỉnh Danh mục hàng hóa, dịch vụ thực hiện bình ổn giá được quy định tại khoản 2 Điều này, Chính phủ trình Ủy ban thường vụ Quốc hội xem xét, quyết định.
@@ -490,8 +474,6 @@ d) Các nguồn tài chính hợp pháp khác.
 Chính phủ quy định chi tiết về mặt hàng được lập quỹ bình ổn giá, việc lập, quản lý và sử dụng quỹ bình ổn giá;
 
 4. Đăng ký giá đối với hàng hóa, dịch vụ thuộc diện bình ổn giá. Các tổ chức, cá nhân sản xuất, kinh doanh chỉ thực hiện đăng ký giá đối với hàng hóa, dịch vụ thuộc diện bình ổn giá trong thời gian Nhà nước áp dụng biện pháp bình ổn giá.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 5. Kiểm tra yếu tố hình thành giá; kiểm soát hàng hóa tồn kho; kiểm tra số lượng, khối lượng hàng hóa hiện có.
 
@@ -537,8 +519,6 @@ b) Khung giá;
 
 c) Mức giá tối đa, mức giá tối thiểu.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 3. Danh mục hàng hóa, dịch vụ do Nhà nước định giá được quy định như sau:
 
 a)2 Định mức giá cụ thể đối với:
@@ -580,8 +560,6 @@ _10/VBHN-VPQH · Chương III > Mục 2_
 Điểm này được sửa đổi, bổ sung theo quy định tại Điều 2 của Luật số 61/2011/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại Điều 2 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 21. Căn cứ, phương pháp định giá
 
@@ -633,8 +611,6 @@ a) Hàng hóa, dịch vụ không thuộc Danh mục hàng hóa, dịch vụ do 
 
 b) Hàng hóa, dịch vụ quan trọng được sản xuất, kinh doanh trong điều kiện đặc thù hoặc có thị trường cạnh tranh hạn chế; có tính chất độc quyền mua hoặc độc quyền bán hoặc bên mua, bên bán phụ thuộc nhau không thể thay thế được.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Cơ quan nhà nước có thẩm quyền tổ chức hiệp thương giá đối với hàng hóa, dịch vụ được quy định tại khoản 1 Điều này trong các trường hợp sau:
 
 a) Khi có đề nghị của bên mua hoặc bên bán hoặc cả hai bên mua và bán;
@@ -668,8 +644,6 @@ Hết thời hạn 06 tháng, nếu các bên không thỏa thuận được gi�
 ##### Điều 26. Trường hợp kiểm tra yếu tố hình thành giá
 
 _10/VBHN-VPQH · Chương III > Mục 4_
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 1. Cơ quan nhà nước có thẩm quyền kiểm tra yếu tố hình thành giá đối với hàng hóa, dịch vụ quy định tại khoản 2 Điều này trong các trường hợp sau:
 
@@ -718,8 +692,6 @@ _10/VBHN-VPQH · Chương IV > Mục 1_
 2. Cá nhân không được hoạt động thẩm định giá độc lập.
 
 3. Hoạt động thẩm định giá phải tuân thủ quy định về thẩm định giá của Luật này.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 29. Nguyên tắc hoạt động thẩm định giá
 
@@ -775,8 +747,6 @@ _10/VBHN-VPQH · Chương IV > Mục 1_
 
 2. Tổ chức nghề nghiệp về thẩm định giá được tổ chức đào tạo, cấp chứng chỉ bồi dưỡng kiến thức nghiệp vụ về thẩm định giá và thực hiện nhiệm vụ liên quan đến hoạt động thẩm định giá theo quy định của pháp luật.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 #### Mục 2. THẨM ĐỊNH VIÊN VỀ GIÁ
 
 ##### Điều 34. Tiêu chuẩn thẩm định viên về giá
@@ -818,8 +788,6 @@ _10/VBHN-VPQH · Chương IV > Mục 2_
 5. Người có hành vi vi phạm pháp luật về tài chính bị xử phạt vi phạm hành chính trong thời hạn 01 năm, kể từ ngày có quyết định xử phạt.
 
 6. Người đang bị đình chỉ hành nghề thẩm định giá.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 37. Quyền và nghĩa vụ của thẩm định viên về giá hành nghề
 
@@ -865,8 +833,6 @@ _10/VBHN-VPQH · Chương IV > Mục 3_
 
 2. Doanh nghiệp thẩm định giá được hoạt động khi Bộ Tài chính cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá theo quy định của pháp luật.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 ##### Điều 39. Điều kiện cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá
 
 _10/VBHN-VPQH · Chương IV > Mục 3_
@@ -900,8 +866,6 @@ c) Người đại diện theo pháp luật, Giám đốc hoặc Tổng Giám đ
 4. Doanh nghiệp tư nhân khi đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá phải đủ các điều kiện sau:
 
 a) Có Giấy chứng nhận đăng ký kinh doanh, Giấy chứng nhận đăng ký doanh nghiệp hoặc Giấy chứng nhận đầu tư theo quy định của pháp luật;
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 b) Có ít nhất 03 thẩm định viên về giá đăng ký hành nghề tại doanh nghiệp, trong đó có 01 thẩm định viên là chủ doanh nghiệp tư nhân;
 
@@ -942,8 +906,6 @@ c) Không khắc phục được vi phạm quy định tại khoản 1 Điều n
 d) Bị giải thể, phá sản hoặc tự chấm dứt hoạt động kinh doanh dịch vụ thẩm định giá;
 
 đ) Bị thu hồi Giấy chứng nhận đăng ký kinh doanh, Giấy chứng nhận đăng ký doanh nghiệp hoặc Giấy chứng nhận đầu tư.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 3. Doanh nghiệp thẩm định giá bị thu hồi Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá phải chấm dứt việc kinh doanh dịch vụ thẩm định giá, kể từ ngày quyết định thu hồi có hiệu lực thi hành.
 
@@ -987,8 +949,6 @@ a) Tuân thủ quy định về hoạt động thẩm định giá theo quy đ�
 
 b) Cung cấp Báo cáo kết quả thẩm định giá và Chứng thư thẩm định giá cho khách hàng và bên thứ ba sử dụng kết quả thẩm định giá theo hợp đồng thẩm định giá đã ký kết;
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 c) Chịu trách nhiệm về tính chính xác, trung thực, khách quan của kết quả thẩm định giá;
 
 d) Mua bảo hiểm trách nhiệm nghề nghiệp cho hoạt động thẩm định giá hoặc trích lập quỹ dự phòng rủi ro nghề nghiệp;
@@ -1028,8 +988,6 @@ Hoạt động thẩm định giá của Nhà nước do cơ quan nhà nước c
 3. Mua, bán tài sản thuộc bí mật nhà nước.
 
 4. Mua, bán tài sản nhà nước có giá trị lớn mà sau khi đã thuê doanh nghiệp thẩm định giá, cơ quan hoặc người có thẩm quyền phê duyệt thấy cần thiết phải có ý kiến thẩm định của cơ quan nhà nước có thẩm quyền.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 45. Phương thức hoạt động thẩm định giá của Nhà nước
 

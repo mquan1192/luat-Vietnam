@@ -106,8 +106,6 @@ fetched_at: 2026-12-13T06:06:47.404818186+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 25.03.2015 09:14:35 +07:00 CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -148,7 +146,7 @@ Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy số 23/2000/QH10.” CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy số 23/2000/QH10.”
 
 2. Chất gây nghiện là chất kích thích hoặc ức chế thần kinh, dễ gây tình trạng nghiện đối với người sử dụng.
 
@@ -183,8 +181,6 @@ Nghiêm cấm các hành vi sau đây:
 3. Sử dụng, tổ chức sử dụng trái phép chất ma túy; xúi giục, cưỡng bức, lôi kéo, chứa chấp, hỗ trợ việc sử dụng trái phép chất ma túy.
 
 4. Sản xuất, tàng trữ, vận chuyển, mua bán phương tiện, dụng cụ dùng vào việc sản xuất, sử dụng trái phép chất ma túy.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 5. Hợp pháp hóa tiền, tài sản do phạm tội về ma túy mà có.
 
@@ -221,8 +217,6 @@ _13/VBHN-VPQH · Chương II_
 Cá nhân, gia đình có trách nhiệm:
 
 1. Giáo dục thành viên trong gia đình, thân nhân về tác hại của ma túy và thực hiện quy định của pháp luật về phòng, chống ma túy; quản lý chặt chẽ, ngăn chặn thành viên trong gia đình tham gia tệ nạn ma túy.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 2. Thực hiện đúng chỉ định của thầy thuốc về sử dụng thuốc gây nghiện, thuốc hướng thần để chữa bệnh.
 
@@ -268,8 +262,6 @@ _13/VBHN-VPQH · Chương II_
 
 Nhà trường và các cơ sở giáo dục khác có trách nhiệm:
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 1. Tổ chức thực hiện chương trình giáo dục về phòng, chống ma túy; giáo dục pháp luật về phòng, chống ma túy và lối sống lành mạnh cho học sinh, sinh viên, học viên; quản lý chặt chẽ, ngăn chặn học sinh, sinh viên, học viên tham gia tệ nạn ma túy.
 
 2. Phối hợp với gia đình, cơ quan, tổ chức và chính quyền địa phương để quản lý, giáo dục học sinh, sinh viên, học viên về phòng, chống ma túy.
@@ -306,8 +298,6 @@ d) Yêu cầu cá nhân, gia đình, cơ quan, tổ chức có liên quan cung c
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 đ) Yêu cầu cơ quan bưu điện mở bưu kiện, bưu phẩm để kiểm tra khi có căn cứ cho rằng trong bưu kiện, bưu phẩm đó có chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần;
 
 e) Áp dụng các biện pháp cần thiết để bảo vệ người tố giác, người làm chứng và người bị hại trong các vụ án về ma túy.
@@ -334,7 +324,7 @@ _13/VBHN-VPQH · Chương II_
 
 _13/VBHN-VPQH · Chương III_
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013 Việt Nam chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần phải được quản lý chặt chẽ theo quy định của pháp luật.
+Việt Nam chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần phải được quản lý chặt chẽ theo quy định của pháp luật.
 
 ##### Điều 16
 
@@ -372,8 +362,6 @@ Giấy phép quá cảnh được gửi cho tổ chức xin phép, hải quan c�
 
 2. Việc vận chuyển quá cảnh các chất quy định tại khoản 1 Điều này phải theo đúng hành trình đã ghi trong giấy phép quá cảnh. Tổ chức vận chuyển quá cảnh phải làm thủ tục, chịu sự kiểm soát của cơ quan hải quan và các cơ quan khác có thẩm quyền của Việt Nam.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 ##### Điều 21
 
 _13/VBHN-VPQH · Chương III_
@@ -405,8 +393,6 @@ _13/VBHN-VPQH · Chương III_
 2. Việc xử lý thuốc gây nghiện, thuốc hướng thần kém chất lượng hoặc quá hạn sử dụng thực hiện theo quy định của Bộ Y tế.
 
 3. Việc xử lý chất ma túy, thuốc gây nghiện, thuốc hướng thần không thuộc các trường hợp quy định tại khoản 1, khoản 2 Điều này và tiền chất thực hiện theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 ### Chương IV. CAI NGHIỆN MA TÚY
 
@@ -445,8 +431,6 @@ b) Động viên, giúp đỡ và quản lý người nghiện ma túy cai nghi�
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 c) Theo dõi, giám sát, phòng ngừa, ngăn chặn người nghiện sử dụng trái phép chất ma túy hoặc có hành vi gây mất trật tự, an toàn xã hội;
 
@@ -490,8 +474,6 @@ Trường hợp người nghiện ma túy không tự nguyện cai nghiện thì
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 ##### Điều 28
 
 _13/VBHN-VPQH · Chương IV_
@@ -532,7 +514,7 @@ _13/VBHN-VPQH · Chương IV_
 
 1. Nhà nước áp dụng phương pháp cai nghiện thích hợp đối với người nghiện ma túy là người bị tạm giam, phạm nhân, trại viên của cơ sở giáo dục, học sinh của Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013 trường giáo dưỡng. Cơ quan quản lý các cơ sở này phối hợp chặt chẽ với cơ quan y tế địa phương để thực hiện quy định này.
+trường giáo dưỡng. Cơ quan quản lý các cơ sở này phối hợp chặt chẽ với cơ quan y tế địa phương để thực hiện quy định này.
 
 2. Giám thị trại giam, giám thị trại tạm giam, giám đốc cơ sở giáo dục, hiệu trưởng trường giáo dưỡng phải thông báo cho Ủy ban nhân dân cấp xã về việc cai nghiện ma túy của người nghiện ma túy quy định tại khoản 1 Điều này khi họ trở về nơi cư trú.
 
@@ -565,8 +547,6 @@ _13/VBHN-VPQH · Chương IV_
 Người đang cai nghiện ma túy bắt buộc tại cơ sở cai nghiện mà phạm tội, nếu thời gian bị phạt tù ít hơn thời gian cai nghiện ma túy thì sau khi chấp hành xong hình phạt tù phải tiếp tục cai nghiện ma túy tại cơ sở cai nghiện bắt buộc; trường hợp phải chấp hành hình phạt cải tạo không giam giữ hoặc phạt tù nhưng cho hưởng án treo thì vẫn phải thực hiện cai nghiện ma túy tại cơ sở cai nghiện bắt buộc.
 
 Điều này được bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 ##### Điều 33. 9
 
@@ -602,7 +582,7 @@ _13/VBHN-VPQH · Chương IV_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013 chỉ đạo cơ quan lao động - thương binh và xã hội chủ trì phối hợp với cơ quan công an, y tế, giáo dục và đào tạo cùng cấp và các cơ quan, tổ chức có liên quan tổ chức cai nghiện ma túy, quản lý, giáo dục người nghiện ma túy và người đã cai nghiện ma túy; hỗ trợ, tạo điều kiện cho người đã cai nghiện ma túy hòa nhập cộng đồng.
+chỉ đạo cơ quan lao động - thương binh và xã hội chủ trì phối hợp với cơ quan công an, y tế, giáo dục và đào tạo cùng cấp và các cơ quan, tổ chức có liên quan tổ chức cai nghiện ma túy, quản lý, giáo dục người nghiện ma túy và người đã cai nghiện ma túy; hỗ trợ, tạo điều kiện cho người đã cai nghiện ma túy hòa nhập cộng đồng.
 
 ##### Điều 34a. 10
 
@@ -633,8 +613,6 @@ c) Các nguồn tài trợ của tổ chức, cá nhân trong nước, tổ ch�
 Điều này được bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 ### Chương V. QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG MA TÚY
 
@@ -678,7 +656,7 @@ _13/VBHN-VPQH · Chương V_
 
 3. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện và phối hợp với các cơ quan hữu quan trong phòng, chống ma túy.
 
-4. Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về phòng, chống ma túy tại địa phương; chỉ đạo việc tuyên truyền, giáo dục, tổ chức phòng, chống ma túy CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013 tại địa phương; quản lý việc cai nghiện ma túy và hòa nhập cộng đồng cho người đã cai nghiện ma túy.
+4. Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về phòng, chống ma túy tại địa phương; chỉ đạo việc tuyên truyền, giáo dục, tổ chức phòng, chống ma túy tại địa phương; quản lý việc cai nghiện ma túy và hòa nhập cộng đồng cho người đã cai nghiện ma túy.
 
 ##### Điều 38
 
@@ -716,8 +694,6 @@ Bộ Quốc phòng có trách nhiệm:
 
 Điều này được bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 2. Phối hợp với cơ quan hữu quan của nước khác để phát hiện, ngăn chặn các hành vi mua bán, vận chuyển trái phép chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần qua biên giới theo quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
 3. Tổ chức đào tạo, bồi dưỡng cán bộ chuyên trách phòng, chống tội phạm về ma túy của Bộ đội Biên phòng và lực lượng Cảnh sát biển.
@@ -751,8 +727,6 @@ Bộ Lao động - Thương binh và Xã hội có trách nhiệm:
 Điều này được bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 6. Thực hiện hợp tác quốc tế về cai nghiện ma túy và giải quyết các vấn đề xã hội sau cai nghiện.
 
@@ -792,8 +766,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công Thương” theo quy định tại khoản 1 Điều 2 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 ##### Điều 42
 
 _13/VBHN-VPQH · Chương V_
@@ -831,8 +803,6 @@ Các cơ quan quy định tại các điều từ Điều 37 đến Điều 44 c
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
 Điều này được bãi bỏ theo quy định tại khoản 2 Điều 2 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 ### Chương VI. HỢP TÁC QUỐC TẾ VỀ PHÒNG, CHỐNG MA TÚY
 
@@ -872,8 +842,6 @@ _13/VBHN-VPQH · Chương VI_
 
 Trong trường hợp Việt Nam và nước có liên quan không cùng tham gia điều ước quốc tế đa phương hoặc chưa ký với nhau điều ước quốc tế song phương thì các cơ quan tư pháp của Việt Nam trong khuôn khổ pháp luật và thực tiễn của mình, được thỏa thuận trực tiếp với cơ quan tư pháp của nước có liên quan trong việc điều tra, truy tố, xét xử tội phạm về ma túy.
 
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
-
 ##### Điều 51
 
 _13/VBHN-VPQH · Chương VI_
@@ -907,8 +875,6 @@ _13/VBHN-VPQH · Chương VII_
 Việc khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo đối với các vi phạm pháp luật về phòng, chống ma túy được thực hiện theo quy định của pháp luật về giải quyết khiếu nại, tố cáo.
 
 Cụm từ “chính quyền cơ sở” được thay bằng cụm từ “Ủy ban nhân dân cấp xã” theo quy định tại khoản 1 Điều 2 của Luật số 16/2008/QH12 sửa đổi, bổ sung một số điều của Luật phòng, chống ma túy, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 465 + 466/Ngày 08-8-2013
 
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH
 

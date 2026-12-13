@@ -220,8 +220,6 @@ fetched_at: 2026-12-13T06:06:54.405915936+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:56:55 +07:00 CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -246,7 +244,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên q
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung Điều 170 của Luật doanh nghiệp số 60/2005/QH11 đã được sửa đổi, bổ sung theo Điều 3 của Luật số 38/2009/QH12.” CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung Điều 170 của Luật doanh nghiệp số 60/2005/QH11 đã được sửa đổi, bổ sung theo Điều 3 của Luật số 38/2009/QH12.”
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -288,8 +286,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 4. Góp vốn là việc đưa tài sản vào công ty để trở thành chủ sở hữu hoặc các chủ sở hữu chung của công ty. Tài sản góp vốn có thể là tiền Việt Nam, ngoại tệ tự do chuyển đổi, vàng, giá trị quyền sử dụng đất, giá trị quyền sở hữu trí tuệ, công nghệ, bí quyết kỹ thuật, các tài sản khác ghi trong Điều lệ công ty do thành viên góp để tạo thành vốn của công ty.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 5. Phần vốn góp là tỷ lệ vốn mà chủ sở hữu hoặc chủ sở hữu chung của công ty góp vào vốn điều lệ.
 
 6. Vốn điều lệ là số vốn do các thành viên, cổ đông góp hoặc cam kết góp trong một thời hạn nhất định và được ghi vào Điều lệ công ty.
@@ -321,8 +317,6 @@ b) Có quyền trực tiếp hoặc gián tiếp bổ nhiệm đa số hoặc t�
 c) Có quyền quyết định việc sửa đổi, bổ sung Điều lệ của công ty đó.
 
 16. Tổ chức lại doanh nghiệp là việc chia, tách, hợp nhất, sáp nhập hoặc chuyển đổi doanh nghiệp.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 17. Người có liên quan là tổ chức, cá nhân có quan hệ trực tiếp hoặc gián tiếp với doanh nghiệp trong các trường hợp sau đây:
 
@@ -358,7 +352,7 @@ Cổ phần sở hữu nhà nước là cổ phần được thanh toán bằng 
 
 _06/VBHN-VPQH · Chương I_
 
-1. Nhà nước công nhận sự tồn tại lâu dài và phát triển của các loại hình doanh nghiệp được quy định trong Luật này; bảo đảm sự bình đẳng trước pháp luật của CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 các doanh nghiệp không phân biệt hình thức sở hữu và thành phần kinh tế; thừa nhận tính sinh lợi hợp pháp của hoạt động kinh doanh.
+1. Nhà nước công nhận sự tồn tại lâu dài và phát triển của các loại hình doanh nghiệp được quy định trong Luật này; bảo đảm sự bình đẳng trước pháp luật của các doanh nghiệp không phân biệt hình thức sở hữu và thành phần kinh tế; thừa nhận tính sinh lợi hợp pháp của hoạt động kinh doanh.
 
 2. Nhà nước công nhận và bảo hộ quyền sở hữu tài sản, vốn đầu tư, thu nhập, các quyền và lợi ích hợp pháp khác của doanh nghiệp và chủ sở hữu doanh nghiệp.
 
@@ -389,8 +383,6 @@ _06/VBHN-VPQH · Chương I_
 Chính phủ quy định cụ thể danh mục ngành, nghề kinh doanh bị cấm.
 
 4. Chính phủ định kỳ rà soát, đánh giá lại toàn bộ hoặc một phần các điều kiện kinh doanh; bãi bỏ hoặc kiến nghị bãi bỏ các điều kiện không còn phù hợp; sửa đổi hoặc kiến nghị sửa đổi các điều kiện bất hợp lý; ban hành hoặc kiến nghị ban hành điều kiện kinh doanh mới theo yêu cầu quản lý nhà nước.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 5. Bộ, cơ quan ngang bộ, Hội đồng nhân dân và Ủy ban nhân dân các cấp không được quy định về ngành, nghề kinh doanh có điều kiện và điều kiện kinh doanh.
 
@@ -436,7 +428,7 @@ _06/VBHN-VPQH · Chương I_
 
 5. Bảo đảm và chịu trách nhiệm về chất lượng hàng hóa, dịch vụ theo tiêu chuẩn đã đăng ký hoặc công bố.
 
-6. Thực hiện chế độ thống kê theo quy định của pháp luật về thống kê; định kỳ báo cáo đầy đủ các thông tin về doanh nghiệp, tình hình tài chính của doanh CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 nghiệp với cơ quan nhà nước có thẩm quyền theo mẫu quy định; khi phát hiện các thông tin đã kê khai hoặc báo cáo thiếu chính xác, chưa đầy đủ thì phải kịp thời sửa đổi, bổ sung các thông tin đó.
+6. Thực hiện chế độ thống kê theo quy định của pháp luật về thống kê; định kỳ báo cáo đầy đủ các thông tin về doanh nghiệp, tình hình tài chính của doanh nghiệp với cơ quan nhà nước có thẩm quyền theo mẫu quy định; khi phát hiện các thông tin đã kê khai hoặc báo cáo thiếu chính xác, chưa đầy đủ thì phải kịp thời sửa đổi, bổ sung các thông tin đó.
 
 7. Tuân thủ quy định của pháp luật về quốc phòng, an ninh, trật tự, an toàn xã hội, bảo vệ tài nguyên, môi trường, bảo vệ di tích lịch sử, văn hóa và danh lam thắng cảnh.
 
@@ -473,8 +465,6 @@ _06/VBHN-VPQH · Chương I_
 4. Kê khai khống vốn đăng ký, không góp đủ và đúng hạn số vốn như đã đăng ký; cố ý định giá tài sản góp vốn không đúng giá trị thực tế.
 
 5. Hoạt động trái pháp luật, lừa đảo; kinh doanh các ngành, nghề cấm kinh doanh.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 6. Kinh doanh các ngành, nghề kinh doanh có điều kiện khi chưa đủ các điều kiện kinh doanh theo quy định của pháp luật.
 
@@ -520,8 +510,6 @@ _06/VBHN-VPQH · Chương II_
 
 a) Cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân Việt Nam sử dụng tài sản nhà nước để thành lập doanh nghiệp kinh doanh thu lợi riêng cho cơ quan, đơn vị mình;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 b) Cán bộ, công chức theo quy định của pháp luật về cán bộ, công chức;
 
 c) Sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp, công nhân quốc phòng trong các cơ quan, đơn vị thuộc Quân đội nhân dân Việt Nam; sĩ quan, hạ sĩ quan chuyên nghiệp trong các cơ quan, đơn vị thuộc Công an nhân dân Việt Nam;
@@ -557,8 +545,6 @@ _06/VBHN-VPQH · Chương II_
 _06/VBHN-VPQH · Chương II_
 
 1. Người thành lập doanh nghiệp nộp đủ hồ sơ đăng ký kinh doanh theo quy định của Luật này tại cơ quan đăng ký kinh doanh có thẩm quyền và phải chịu trách nhiệm về tính trung thực, chính xác của nội dung hồ sơ đăng ký kinh doanh.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 2. Cơ quan đăng ký kinh doanh có trách nhiệm xem xét hồ sơ đăng ký kinh doanh và cấp Giấy chứng nhận đăng ký kinh doanh trong thời hạn mười ngày làm việc, kể từ ngày nhận hồ sơ; nếu từ chối cấp Giấy chứng nhận đăng ký kinh doanh thì thông báo bằng văn bản cho người thành lập doanh nghiệp biết. Thông báo phải nêu rõ lý do và các yêu cầu sửa đổi, bổ sung.
 
@@ -598,8 +584,6 @@ _06/VBHN-VPQH · Chương II_
 
 1. Giấy đề nghị đăng ký kinh doanh theo mẫu thống nhất do cơ quan đăng ký kinh doanh có thẩm quyền quy định.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Dự thảo Điều lệ công ty.
 
 3. Danh sách thành viên và các giấy tờ kèm theo sau đây:
@@ -633,8 +617,6 @@ b) Đối với cổ đông là tổ chức: bản sao quyết định thành l�
 4. Văn bản xác nhận vốn pháp định của cơ quan, tổ chức có thẩm quyền đối với công ty kinh doanh ngành, nghề mà theo quy định của pháp luật phải có vốn pháp định.
 
 5. Chứng chỉ hành nghề của Giám đốc hoặc Tổng giám đốc và cá nhân khác đối với công ty kinh doanh ngành, nghề mà theo quy định của pháp luật phải có chứng chỉ hành nghề.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 20. Hồ sơ, trình tự thủ tục, điều kiện và nội dung đăng ký kinh doanh, đầu tư của nhà đầu tư nước ngoài lần đầu tiên đầu tư vào Việt Nam
 
@@ -674,8 +656,6 @@ _06/VBHN-VPQH · Chương II_
 
 6. Quyền và nghĩa vụ của thành viên đối với công ty trách nhiệm hữu hạn, công ty hợp danh; của cổ đông đối với công ty cổ phần.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 7. Cơ cấu tổ chức quản lý.
 
 8. Người đại diện theo pháp luật đối với công ty trách nhiệm hữu hạn, công ty cổ phần.
@@ -707,8 +687,6 @@ Danh sách thành viên công ty trách nhiệm hữu hạn, công ty hợp danh
 2. Phần vốn góp, giá trị vốn góp, loại tài sản, số lượng, giá trị của từng loại tài sản góp vốn, thời hạn góp vốn của từng thành viên đối với công ty trách nhiệm hữu hạn, công ty hợp danh; số lượng cổ phần, loại cổ phần, loại tài sản, số lượng tài sản, giá trị của từng loại tài sản góp vốn cổ phần của từng cổ đông sáng lập đối với công ty cổ phần.
 
 3. Họ, tên, chữ ký của người đại diện theo pháp luật của thành viên, cổ đông sáng lập hoặc của đại diện theo ủy quyền của họ đối với công ty trách nhiệm hữu hạn và công ty cổ phần; của thành viên hợp danh đối với công ty hợp danh.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 24. Điều kiện cấp Giấy chứng nhận đăng ký kinh doanh
 
@@ -748,8 +726,6 @@ _06/VBHN-VPQH · Chương II_
 
 1. Khi thay đổi tên, địa chỉ trụ sở chính, chi nhánh, văn phòng đại diện, mục tiêu và ngành, nghề kinh doanh, vốn điều lệ hoặc số cổ phần được quyền chào bán, vốn đầu tư của chủ doanh nghiệp, thay đổi người đại diện theo pháp luật của doanh nghiệp và các vấn đề khác trong nội dung hồ sơ đăng ký kinh doanh thì doanh nghiệp phải đăng ký với cơ quan đăng ký kinh doanh trong thời hạn mười ngày làm việc, kể từ ngày quyết định thay đổi.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Trường hợp có thay đổi nội dung của Giấy chứng nhận đăng ký kinh doanh, doanh nghiệp được cấp lại Giấy chứng nhận đăng ký kinh doanh.
 
 3. Trường hợp Giấy chứng nhận đăng ký kinh doanh bị mất, bị rách, bị cháy hoặc bị tiêu hủy dưới hình thức khác, doanh nghiệp được cấp lại Giấy chứng nhận đăng ký kinh doanh và phải trả phí.
@@ -784,8 +760,6 @@ e) Họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng m
 
 g) Nơi đăng ký kinh doanh.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Trong trường hợp thay đổi nội dung đăng ký kinh doanh, doanh nghiệp phải công bố nội dung những thay đổi đó trong thời hạn và theo phương thức quy định tại khoản 1 Điều này.
 
 ##### Điều 29. Chuyển quyền sở hữu tài sản
@@ -813,8 +787,6 @@ _06/VBHN-VPQH · Chương II_
 1. Tài sản góp vốn không phải là tiền Việt Nam, ngoại tệ tự do chuyển đổi, vàng phải được các thành viên, cổ đông sáng lập hoặc tổ chức định giá chuyên nghiệp định giá.
 
 2. Tài sản góp vốn khi thành lập doanh nghiệp phải được các thành viên, cổ đông sáng lập định giá theo nguyên tắc nhất trí; nếu tài sản góp vốn được định giá cao hơn so với giá trị thực tế tại thời điểm góp vốn thì các thành viên, cổ đông sáng lập liên đới chịu trách nhiệm đối với các khoản nợ và nghĩa vụ tài sản khác của công ty bằng số chênh lệch giữa giá trị được định và giá trị thực tế của tài sản góp vốn tại thời điểm kết thúc định giá.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 3. Tài sản góp vốn trong quá trình hoạt động do doanh nghiệp và người góp vốn thỏa thuận định giá hoặc do một tổ chức định giá chuyên nghiệp định giá.
 
@@ -852,8 +824,6 @@ _06/VBHN-VPQH · Chương II_
 
 2. Tên bằng tiếng nước ngoài của doanh nghiệp được in hoặc viết với khổ chữ nhỏ hơn tên bằng tiếng Việt của doanh nghiệp tại cơ sở của doanh nghiệp hoặc trên các giấy tờ giao dịch, hồ sơ tài liệu và ấn phẩm do doanh nghiệp phát hành.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 3. Tên viết tắt của doanh nghiệp được viết tắt từ tên bằng tiếng Việt hoặc tên viết bằng tiếng nước ngoài.
 
 ##### Điều 34. Tên trùng và tên gây nhầm lẫn
@@ -887,8 +857,6 @@ _06/VBHN-VPQH · Chương II_
 1. Trụ sở chính của doanh nghiệp là địa điểm liên lạc, giao dịch của doanh nghiệp; phải ở trên lãnh thổ Việt Nam, có địa chỉ được xác định gồm số nhà, tên phố (ngõ phố) hoặc tên xã, phường, thị trấn, huyện, quận, thị xã, thành phố thuộc tỉnh, tỉnh, thành phố trực thuộc Trung ương; số điện thoại, số fax và thư điện tử (nếu có).
 
 2. Doanh nghiệp phải thông báo thời gian mở cửa tại trụ sở chính với cơ quan đăng ký kinh doanh trong thời hạn mười lăm ngày, kể từ ngày được cấp Giấy chứng nhận đăng ký kinh doanh.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 36. Con dấu của doanh nghiệp
 
@@ -924,8 +892,6 @@ _06/VBHN-VPQH · Chương III > Mục 1_
 
 a) Thành viên có thể là tổ chức, cá nhân; số lượng thành viên không vượt quá năm mươi;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 b) Thành viên chịu trách nhiệm về các khoản nợ và nghĩa vụ tài sản khác của doanh nghiệp trong phạm vi số vốn cam kết góp vào doanh nghiệp;
 
 c) Phần vốn góp của thành viên chỉ được chuyển nhượng theo quy định tại các điều 43, 44 và 45 của Luật này.
@@ -957,8 +923,6 @@ Sau khi số vốn còn lại được góp đủ theo quy định tại khoản
 4. Tại thời điểm góp đủ giá trị phần vốn góp, thành viên được công ty cấp giấy chứng nhận phần vốn góp. Giấy chứng nhận phần vốn góp có các nội dung chủ yếu sau đây:
 
 a) Tên, địa chỉ trụ sở chính của công ty;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 b) Số và ngày cấp Giấy chứng nhận đăng ký kinh doanh;
 
@@ -1006,8 +970,6 @@ b) Có số phiếu biểu quyết tương ứng với phần vốn góp;
 
 c) Kiểm tra, xem xét, tra cứu, sao chép hoặc trích lục sổ đăng ký thành viên, sổ ghi chép và theo dõi các giao dịch, sổ kế toán, báo cáo tài chính hàng năm, sổ biên bản họp Hội đồng thành viên, các giấy tờ và tài liệu khác của công ty;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 d) Được chia lợi nhuận tương ứng với phần vốn góp sau khi công ty đã nộp đủ thuế và hoàn thành các nghĩa vụ tài chính khác theo quy định của pháp luật;
 
 đ) Được chia giá trị tài sản còn lại của công ty tương ứng với phần vốn góp khi công ty giải thể hoặc phá sản;
@@ -1043,8 +1005,6 @@ a) Vi phạm pháp luật;
 b) Tiến hành kinh doanh hoặc giao dịch khác không nhằm phục vụ lợi ích của công ty và gây thiệt hại cho người khác;
 
 c) Thanh toán các khoản nợ chưa đến hạn trước nguy cơ tài chính có thể xảy ra đối với công ty.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 43. Mua lại phần vốn góp
 
@@ -1082,8 +1042,6 @@ _06/VBHN-VPQH · Chương III > Mục 1_
 
 2. Trong trường hợp có thành viên bị hạn chế hoặc bị mất năng lực hành vi dân sự thì quyền và nghĩa vụ của thành viên đó trong công ty được thực hiện thông qua người giám hộ.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 3. Phần vốn góp của thành viên được công ty mua lại hoặc chuyển nhượng theo quy định tại Điều 43 và Điều 44 của Luật này trong các trường hợp sau đây:
 
 a) Người thừa kế không muốn trở thành thành viên;
@@ -1118,7 +1076,7 @@ Chủ tịch Hội đồng thành viên hoặc Giám đốc hoặc Tổng giám 
 
 _06/VBHN-VPQH · Chương III > Mục 1_
 
-1. Hội đồng thành viên gồm các thành viên, là cơ quan quyết định cao nhất của công ty. Thành viên là tổ chức chỉ định người đại diện theo ủy quyền tham CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 gia Hội đồng thành viên. Điều lệ công ty quy định cụ thể định kỳ họp Hội đồng thành viên, nhưng ít nhất mỗi năm phải họp một lần.
+1. Hội đồng thành viên gồm các thành viên, là cơ quan quyết định cao nhất của công ty. Thành viên là tổ chức chỉ định người đại diện theo ủy quyền tham gia Hội đồng thành viên. Điều lệ công ty quy định cụ thể định kỳ họp Hội đồng thành viên, nhưng ít nhất mỗi năm phải họp một lần.
 
 2. Hội đồng thành viên có các quyền và nhiệm vụ sau đây:
 
@@ -1158,8 +1116,6 @@ a) Tên, địa chỉ trụ sở chính, quốc tịch, số và ngày quyết �
 
 b) Tỷ lệ vốn góp, số và ngày cấp giấy chứng nhận phần vốn góp;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 c) Họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác của người đại diện theo ủy quyền được chỉ định;
 
 d) Thời hạn ủy quyền;
@@ -1194,8 +1150,6 @@ _06/VBHN-VPQH · Chương III > Mục 1_
 
 a) Chuẩn bị hoặc tổ chức việc chuẩn bị chương trình, kế hoạch hoạt động của Hội đồng thành viên;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 b) Chuẩn bị hoặc tổ chức việc chuẩn bị chương trình, nội dung, tài liệu họp Hội đồng thành viên hoặc để lấy ý kiến các thành viên;
 
 c) Triệu tập và chủ trì cuộc họp Hội đồng thành viên hoặc tổ chức việc lấy ý kiến các thành viên;
@@ -1226,8 +1180,6 @@ b) Tỷ lệ phần vốn góp, số và ngày cấp giấy chứng nhận phầ
 
 c) Nội dung kiến nghị đưa vào chương trình họp;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 d) Lý do kiến nghị.
 
 Chủ tịch Hội đồng thành viên phải chấp thuận kiến nghị và bổ sung chương trình họp Hội đồng thành viên nếu kiến nghị có đủ nội dung theo quy định được gửi đến trụ sở chính của công ty chậm nhất một ngày làm việc trước ngày họp Hội đồng thành viên; trường hợp kiến nghị được đệ trình ngay trước khi họp thì kiến nghị được chấp thuận nếu đa số các thành viên dự họp đồng ý.
@@ -1247,8 +1199,6 @@ b) Lý do yêu cầu triệu tập họp Hội đồng thành viên và vấn đ
 c) Dự kiến chương trình họp;
 
 d) Họ, tên, chữ ký của từng thành viên yêu cầu hoặc người đại diện theo ủy quyền của họ.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 5. Trường hợp yêu cầu triệu tập họp Hội đồng thành viên không có đủ nội dung theo quy định tại khoản 4 Điều này thì Chủ tịch Hội đồng thành viên phải thông báo bằng văn bản cho thành viên, nhóm thành viên có liên quan biết trong thời hạn bảy ngày làm việc, kể từ ngày nhận được yêu cầu.
 
@@ -1279,8 +1229,6 @@ Trong trường hợp Điều lệ công ty không có quy định khác thì qu
 a) Sửa đổi, bổ sung Điều lệ công ty;
 
 b) Quyết định phương hướng phát triển công ty;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 c) Bầu, miễn nhiệm, bãi nhiệm Chủ tịch Hội đồng thành viên; bổ nhiệm, miễn nhiệm, cách chức Giám đốc hoặc Tổng giám đốc;
 
@@ -1322,8 +1270,6 @@ _06/VBHN-VPQH · Chương III > Mục 1_
 
 Trường hợp Điều lệ công ty không quy định thì thẩm quyền và thể thức lấy ý kiến thành viên bằng văn bản để thông qua quyết định được thực hiện theo quy định sau đây:
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 1. Chủ tịch Hội đồng thành viên quyết định việc lấy ý kiến thành viên Hội đồng thành viên bằng văn bản để thông qua quyết định các vấn đề thuộc thẩm quyền;
 
 2. Chủ tịch Hội đồng thành viên có trách nhiệm tổ chức việc soạn thảo, gửi các báo cáo, tờ trình về nội dung cần quyết định, dự thảo quyết định và phiếu lấy ý kiến đến các thành viên Hội đồng thành viên.
@@ -1363,8 +1309,6 @@ d) Ban hành quy chế quản lý nội bộ công ty;
 đ) Bổ nhiệm, miễn nhiệm, cách chức các chức danh quản lý trong công ty, trừ các chức danh thuộc thẩm quyền của Hội đồng thành viên;
 
 e) Ký kết hợp đồng nhân danh công ty, trừ trường hợp thuộc thẩm quyền của Chủ tịch Hội đồng thành viên;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 g) Kiến nghị phương án cơ cấu tổ chức công ty;
 
@@ -1407,8 +1351,6 @@ a) Có đủ năng lực hành vi dân sự và không thuộc đối tượng b
 b) Là cá nhân sở hữu ít nhất 10% vốn điều lệ của công ty hoặc người không phải là thành viên, có trình độ chuyên môn, kinh nghiệm thực tế trong quản trị kinh doanh hoặc trong các ngành, nghề kinh doanh chủ yếu của công ty hoặc tiêu chuẩn, điều kiện khác quy định tại Điều lệ công ty.
 
 2. Đối với công ty con của công ty có phần vốn góp, cổ phần của Nhà nước chiếm trên 50% vốn điều lệ thì ngoài các tiêu chuẩn và điều kiện quy định tại khoản 1 Điều này, Giám đốc hoặc Tổng giám đốc không được là vợ hoặc chồng, cha, cha nuôi, mẹ, mẹ nuôi, con, con nuôi, anh, chị, em ruột của người quản lý và người có thẩm quyền bổ nhiệm người quản lý của công ty mẹ.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 58. Thù lao, tiền lương và thưởng của thành viên Hội đồng thành viên,
 
@@ -1454,8 +1396,6 @@ b) Điều chỉnh tăng mức vốn điều lệ tương ứng với giá trị
 
 c) Tiếp nhận vốn góp của thành viên mới.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Trường hợp tăng vốn góp của thành viên thì vốn góp thêm được phân chia cho các thành viên theo tỷ lệ tương ứng với phần vốn góp của họ trong vốn điều lệ công ty. Thành viên phản đối quyết định tăng thêm vốn điều lệ có thể không góp thêm vốn. Trong trường hợp này, số vốn góp thêm đó được chia cho các thành viên khác theo tỷ lệ tương ứng với phần vốn góp của họ trong vốn điều lệ công ty nếu các thành viên không có thỏa thuận khác.
 
 Trường hợp tăng vốn điều lệ bằng việc tiếp nhận thêm thành viên phải được sự nhất trí của các thành viên, trừ trường hợp Điều lệ công ty có quy định khác.
@@ -1485,8 +1425,6 @@ d) Thời điểm, hình thức tăng hoặc giảm vốn;
 Đối với trường hợp tăng vốn điều lệ, kèm theo thông báo phải có quyết định của Hội đồng thành viên. Đối với trường hợp giảm vốn điều lệ, kèm theo thông báo phải có quyết định của Hội đồng thành viên và báo cáo tài chính gần nhất; đối với công ty có phần vốn sở hữu nước ngoài chiếm trên 50% thì báo cáo tài chính phải được xác nhận của kiểm toán độc lập.
 
 Cơ quan đăng ký kinh doanh đăng ký việc tăng hoặc giảm vốn điều lệ trong thời hạn mười ngày làm việc, kể từ ngày nhận được thông báo.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 61. Điều kiện để chia lợi nhuận
 
@@ -1527,8 +1465,6 @@ c) Quyết định cơ cấu tổ chức quản lý công ty, bổ nhiệm, mi�
 d) Quyết định các dự án đầu tư có giá trị bằng hoặc lớn hơn 50% tổng giá trị tài sản được ghi trong báo cáo tài chính gần nhất của công ty hoặc một tỷ lệ khác nhỏ hơn quy định tại Điều lệ công ty;
 
 đ) Quyết định các giải pháp phát triển thị trường, tiếp thị và công nghệ;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 e) Thông qua hợp đồng vay, cho vay và các hợp đồng khác do Điều lệ công ty quy định có giá trị bằng hoặc lớn hơn 50% tổng giá trị tài sản được ghi trong báo cáo tài chính gần nhất của công ty hoặc một tỷ lệ khác nhỏ hơn quy định tại Điều lệ công ty;
 
@@ -1574,7 +1510,7 @@ _06/VBHN-VPQH · Chương III > Mục 2_
 
 3. Phải xác định và tách biệt tài sản của chủ sở hữu công ty và tài sản của công ty.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 Chủ sở hữu công ty là cá nhân phải tách biệt các chi tiêu của cá nhân và gia đình mình với các chi tiêu trên cương vị là Chủ tịch công ty và Giám đốc hoặc Tổng giám đốc.
+Chủ sở hữu công ty là cá nhân phải tách biệt các chi tiêu của cá nhân và gia đình mình với các chi tiêu trên cương vị là Chủ tịch công ty và Giám đốc hoặc Tổng giám đốc.
 
 4. Tuân thủ quy định của pháp luật về hợp đồng và pháp luật có liên quan trong việc mua, bán, vay, cho vay, thuê, cho thuê và các giao dịch khác giữa công ty và chủ sở hữu công ty.
 
@@ -1604,7 +1540,7 @@ _06/VBHN-VPQH · Chương III > Mục 2_
 
 5. Điều lệ công ty quy định Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty hoặc Giám đốc hoặc Tổng giám đốc là người đại diện theo pháp luật của công ty.
 
-Người đại diện theo pháp luật của công ty phải thường trú tại Việt Nam; nếu vắng CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 mặt quá ba mươi ngày ở Việt Nam thì phải ủy quyền bằng văn bản cho người khác làm người đại diện theo pháp luật của công ty theo nguyên tắc quy định tại Điều lệ công ty.
+Người đại diện theo pháp luật của công ty phải thường trú tại Việt Nam; nếu vắng mặt quá ba mươi ngày ở Việt Nam thì phải ủy quyền bằng văn bản cho người khác làm người đại diện theo pháp luật của công ty theo nguyên tắc quy định tại Điều lệ công ty.
 
 6. Chức năng, quyền và nhiệm vụ của Hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng giám đốc và Kiểm soát viên quy định tại các điều 68, 69, 70 và 71 của Luật này.
 
@@ -1634,7 +1570,7 @@ Quyết định của Hội đồng thành viên có giá trị pháp lý kể t
 
 _06/VBHN-VPQH · Chương III > Mục 2_
 
-1. Chủ tịch công ty nhân danh chủ sở hữu tổ chức thực hiện các quyền và nghĩa vụ của chủ sở hữu công ty; có quyền nhân danh công ty thực hiện các quyền và nghĩa vụ của công ty; chịu trách nhiệm trước pháp luật và chủ sở hữu công ty về CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 việc thực hiện các quyền và nhiệm vụ được giao theo quy định của Luật này và pháp luật có liên quan
+1. Chủ tịch công ty nhân danh chủ sở hữu tổ chức thực hiện các quyền và nghĩa vụ của chủ sở hữu công ty; có quyền nhân danh công ty thực hiện các quyền và nghĩa vụ của công ty; chịu trách nhiệm trước pháp luật và chủ sở hữu công ty về việc thực hiện các quyền và nhiệm vụ được giao theo quy định của Luật này và pháp luật có liên quan
 
 2. Quyền, nghĩa vụ, nhiệm vụ cụ thể và chế độ làm việc của Chủ tịch công ty đối với chủ sở hữu công ty được thực hiện theo quy định tại Điều lệ công ty và pháp luật có liên quan.
 
@@ -1674,8 +1610,6 @@ l) Các quyền khác được quy định tại Điều lệ công ty, hợp đ
 
 a) Có đủ năng lực hành vi dân sự và không thuộc đối tượng bị cấm quản lý doanh nghiệp theo quy định của Luật này;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 b) Không phải là người có liên quan của thành viên Hội đồng thành viên hoặc Chủ tịch công ty, người có thẩm quyền trực tiếp bổ nhiệm người đại diện theo ủy quyền hoặc Chủ tịch công ty;
 
 c) Có trình độ chuyên môn, kinh nghiệm thực tế tương ứng trong quản trị kinh doanh hoặc trong các ngành, nghề kinh doanh chủ yếu của công ty hoặc tiêu chuẩn, điều kiện khác quy định tại Điều lệ công ty.
@@ -1705,8 +1639,6 @@ a) Có đủ năng lực hành vi dân sự và không thuộc đối tượng b
 b) Không phải là người có liên quan của thành viên Hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng giám đốc, người có thẩm quyền trực tiếp bổ nhiệm Kiểm soát viên;
 
 c) Có trình độ chuyên môn hoặc kinh nghiệm nghề nghiệp về kế toán, kiểm toán hoặc trình độ chuyên môn, kinh nghiệm thực tế trong ngành, nghề kinh doanh chủ yếu của công ty hoặc tiêu chuẩn, điều kiện khác quy định tại Điều lệ công ty.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 72. Nghĩa vụ của thành viên Hội đồng thành viên, Chủ tịch công ty,
 
@@ -1750,8 +1682,6 @@ Chủ tịch công ty hoặc Giám đốc hoặc Tổng giám đốc là ngườ
 
 3. Quyền, nghĩa vụ, nhiệm vụ cụ thể của Giám đốc được quy định tại Điều lệ công ty, hợp đồng lao động mà Giám đốc hoặc Tổng giám đốc ký với Chủ tịch công ty.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 ##### Điều 75. Hợp đồng, giao dịch của công ty với những người có liên quan
 
 _06/VBHN-VPQH · Chương III > Mục 2_
@@ -1790,7 +1720,7 @@ _06/VBHN-VPQH · Chương III > Mục 2_
 
 2. Công ty trách nhiệm hữu hạn một thành viên tăng vốn điều lệ bằng việc chủ sở hữu công ty đầu tư thêm hoặc huy động thêm vốn góp của người khác.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 Chủ sở hữu quyết định hình thức tăng và mức tăng vốn điều lệ. Trường hợp tăng vốn điều lệ bằng việc huy động thêm phần vốn góp của người khác, công ty phải đăng ký chuyển đổi thành công ty trách nhiệm hai thành viên trở lên trong thời hạn mười lăm ngày, kể từ ngày thành viên mới cam kết góp vốn vào công ty.
+Chủ sở hữu quyết định hình thức tăng và mức tăng vốn điều lệ. Trường hợp tăng vốn điều lệ bằng việc huy động thêm phần vốn góp của người khác, công ty phải đăng ký chuyển đổi thành công ty trách nhiệm hai thành viên trở lên trong thời hạn mười lăm ngày, kể từ ngày thành viên mới cam kết góp vốn vào công ty.
 
 ### Chương IV. CÔNG TY CỔ PHẦN
 
@@ -1832,8 +1762,6 @@ d) Cổ phần ưu đãi khác do Điều lệ công ty quy định.
 
 3. Chỉ có tổ chức được Chính phủ ủy quyền và cổ đông sáng lập được quyền nắm giữ cổ phần ưu đãi biểu quyết. Ưu đãi biểu quyết của cổ đông sáng lập chỉ có hiệu lực trong ba năm, kể từ ngày công ty được cấp Giấy chứng nhận đăng ký kinh doanh. Sau thời hạn đó, cổ phần ưu đãi biểu quyết của cổ đông sáng lập chuyển đổi thành cổ phần phổ thông.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 4. Người được quyền mua cổ phần ưu đãi cổ tức, cổ phần ưu đãi hoàn lại và cổ phần ưu đãi khác do Điều lệ công ty quy định hoặc do Đại hội đồng cổ đông quyết định.
 
 5. Mỗi cổ phần của cùng một loại đều tạo cho người sở hữu nó các quyền, nghĩa vụ và lợi ích ngang nhau.
@@ -1870,8 +1798,6 @@ b) Xem xét và trích lục sổ biên bản và các nghị quyết của Hộ
 
 c) Yêu cầu triệu tập họp Đại hội đồng cổ đông trong trường hợp quy định tại khoản 3 Điều này;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 d) Yêu cầu Ban kiểm soát kiểm tra từng vấn đề cụ thể liên quan đến quản lý, điều hành hoạt động của công ty khi xét thấy cần thiết. Yêu cầu phải bằng văn bản;
 
 phải có họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác đối với cổ đông là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh đối với cổ đông là tổ chức; số lượng cổ phần và thời điểm đăng ký cổ phần của từng cổ đông, tổng số cổ phần của cả nhóm cổ đông và tỷ lệ sở hữu trong tổng số cổ phần của công ty; vấn đề cần kiểm tra, mục đích kiểm tra;
@@ -1893,8 +1819,6 @@ Yêu cầu triệu tập họp Hội đồng cổ đông phải được lập b
 a) Các cổ đông phổ thông tự nguyện tập hợp thành nhóm thỏa mãn các điều kiện quy định để đề cử người vào Hội đồng quản trị và Ban kiểm soát phải thông báo về việc họp nhóm cho các cổ đông dự họp biết chậm nhất ngay khi khai mạc Đại hội đồng cổ đông;
 
 b) Căn cứ số lượng thành viên Hội đồng quản trị và Ban kiểm soát, cổ đông hoặc nhóm cổ đông quy định tại khoản 2 Điều này được quyền đề cử một hoặc một số người theo quyết định của Đại hội đồng cổ đông làm ứng cử viên Hội đồng quản trị và Ban kiểm soát. Trường hợp số ứng cử viên được cổ đông hoặc nhóm cổ đông đề cử thấp hơn số ứng cử viên mà họ được quyền đề cử theo quyết định của Đại hội đồng cổ đông thì số ứng cử viên còn lại do Hội đồng quản trị, Ban kiểm soát và các cổ đông khác đề cử.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 80. Nghĩa vụ của cổ đông phổ thông
 
@@ -1936,7 +1860,7 @@ b) Các quyền khác như cổ đông phổ thông, trừ trường hợp quy �
 
 _06/VBHN-VPQH · Chương IV_
 
-1. Cổ phần ưu đãi cổ tức là cổ phần được trả cổ tức với mức cao hơn so với mức cổ tức của cổ phần phổ thông hoặc mức ổn định hàng năm. Cổ tức được chia hàng năm gồm cổ tức cố định và cổ tức thưởng. Cổ tức cố định không phụ thuộc CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 vào kết quả kinh doanh của công ty. Mức cổ tức cố định cụ thể và phương thức xác định cổ tức thưởng được ghi trên cổ phiếu của cổ phần ưu đãi cổ tức.
+1. Cổ phần ưu đãi cổ tức là cổ phần được trả cổ tức với mức cao hơn so với mức cổ tức của cổ phần phổ thông hoặc mức ổn định hàng năm. Cổ tức được chia hàng năm gồm cổ tức cố định và cổ tức thưởng. Cổ tức cố định không phụ thuộc vào kết quả kinh doanh của công ty. Mức cổ tức cố định cụ thể và phương thức xác định cổ tức thưởng được ghi trên cổ phiếu của cổ phần ưu đãi cổ tức.
 
 2. Cổ đông sở hữu cổ phần ưu đãi cổ tức có các quyền sau đây:
 
@@ -1972,8 +1896,6 @@ b) Tổng số cổ phần phổ thông được quyền chào bán, số cổ p
 
 c) Họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác đối với cổ đông sáng lập là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh đối với cổ đông là tổ chức; số cổ phần đăng ký mua, số cổ phần và trị giá cổ phần đã thanh toán, loại tài sản góp vốn cổ phần của từng cổ đông sáng lập;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 d) Tổng số cổ phần và giá trị cổ phần đã thanh toán của các cổ đông sáng lập;
 
 đ) Họ, tên, chữ ký của người đại diện theo pháp luật của công ty.
@@ -2003,8 +1925,6 @@ _06/VBHN-VPQH · Chương IV_
 1. Cổ phiếu là chứng chỉ do công ty cổ phần phát hành hoặc bút toán ghi sổ xác nhận quyền sở hữu một hoặc một số cổ phần của công ty đó. Cổ phiếu có thể ghi tên hoặc không ghi tên. Cổ phiếu phải có các nội dung chủ yếu sau đây:
 
 a) Tên, địa chỉ trụ sở chính của công ty;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 b) Số và ngày cấp Giấy chứng nhận đăng ký kinh doanh;
 
@@ -2048,8 +1968,6 @@ a) Tên, địa chỉ trụ sở chính của công ty;
 
 b) Tổng số cổ phần được quyền chào bán, loại cổ phần được quyền chào bán và số cổ phần được quyền chào bán của từng loại;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 c) Tổng số cổ phần đã bán của từng loại và giá trị vốn cổ phần đã góp;
 
 d) Họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác đối với cổ đông là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh đối với cổ đông là tổ chức;
@@ -2078,7 +1996,7 @@ d) Các trường hợp khác và mức chiết khấu trong các trường hợ
 
 a) Công ty phải thông báo bằng văn bản đến các cổ đông theo phương thức bảo đảm đến được địa chỉ thường trú của họ. Thông báo phải được đăng báo trong ba số liên tiếp trong thời hạn mười ngày làm việc, kể từ ngày thông báo;
 
-b) Thông báo phải có họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác của cổ đông là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh của cổ đông là tổ chức; số cổ phần và tỷ lệ cổ phần hiện có của cổ đông CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 tại công ty; tổng số cổ phần dự kiến phát hành và số cổ phần cổ đông được quyền mua; giá chào bán cổ phần; thời hạn đăng ký mua; họ, tên, chữ ký của người đại diện theo pháp luật của công ty. Thời hạn xác định trong thông báo phải hợp lý đủ để cổ đông đăng ký mua được cổ phần. Kèm theo thông báo phải có mẫu phiếu đăng ký mua do công ty phát hành;
+b) Thông báo phải có họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác của cổ đông là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh của cổ đông là tổ chức; số cổ phần và tỷ lệ cổ phần hiện có của cổ đông tại công ty; tổng số cổ phần dự kiến phát hành và số cổ phần cổ đông được quyền mua; giá chào bán cổ phần; thời hạn đăng ký mua; họ, tên, chữ ký của người đại diện theo pháp luật của công ty. Thời hạn xác định trong thông báo phải hợp lý đủ để cổ đông đăng ký mua được cổ phần. Kèm theo thông báo phải có mẫu phiếu đăng ký mua do công ty phát hành;
 
 c) Cổ đông có quyền chuyển quyền ưu tiên mua cổ phần của mình cho người khác;
 
@@ -2099,8 +2017,6 @@ Trường hợp chỉ chuyển nhượng một số cổ phần trong cổ phi�
 6. Điều kiện, phương thức và thủ tục chào bán cổ phần ra công chúng thực hiện theo quy định của pháp luật về chứng khoán.
 
 Chính phủ quy định hướng dẫn việc chào bán cổ phần riêng lẻ.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 88. Phát hành trái phiếu
 
@@ -2132,8 +2048,6 @@ _06/VBHN-VPQH · Chương IV_
 
 2. Công ty phải mua lại cổ phần theo yêu cầu của cổ đông quy định tại khoản 1 Điều này với giá thị trường hoặc giá được tính theo nguyên tắc quy định tại Điều lệ công ty trong thời hạn chín mươi ngày, kể từ ngày nhận được yêu cầu. Trường hợp không thỏa thuận được về giá thì cổ đông đó có thể bán cổ phần cho người khác hoặc các bên có thể yêu cầu một tổ chức định giá chuyên nghiệp định giá. Công ty giới thiệu ít nhất ba tổ chức định giá chuyên nghiệp để cổ đông lựa chọn và lựa chọn đó là quyết định cuối cùng.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 ##### Điều 91. Mua lại cổ phần theo quyết định của công ty
 
 _06/VBHN-VPQH · Chương IV_
@@ -2160,8 +2074,6 @@ _06/VBHN-VPQH · Chương IV_
 
 3. Cổ phiếu xác nhận quyền sở hữu cổ phần đã được mua lại phải được tiêu hủy ngay sau khi cổ phần tương ứng đã được thanh toán đủ. Chủ tịch Hội đồng quản trị và Giám đốc hoặc Tổng giám đốc phải liên đới chịu trách nhiệm về thiệt hại do không tiêu hủy hoặc chậm tiêu hủy cổ phiếu gây ra đối với công ty.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 4. Sau khi thanh toán hết số cổ phần mua lại, nếu tổng giá trị tài sản được ghi trong sổ kế toán của công ty giảm hơn 10% thì công ty phải thông báo cho tất cả các chủ nợ biết trong thời hạn mười lăm ngày, kể từ ngày thanh toán hết số cổ phần mua lại.
 
 ##### Điều 93. Trả cổ tức
@@ -2181,8 +2093,6 @@ Cổ tức có thể được thanh toán bằng chuyển khoản qua ngân hàn
 3. Hội đồng quản trị phải lập danh sách cổ đông được nhận cổ tức, xác định mức cổ tức được trả đối với từng cổ phần, thời hạn và hình thức trả chậm nhất ba mươi ngày trước mỗi lần trả cổ tức. Thông báo về trả cổ tức phải được gửi bằng phương thức bảo đảm đến được địa chỉ đăng ký tất cả cổ đông chậm nhất mười lăm ngày trước khi thực hiện trả cổ tức. Thông báo phải ghi rõ tên công ty; họ, tên, địa chỉ thường trú, quốc tịch, số Giấy chứng minh nhân dân, Hộ chiếu hoặc chứng thực cá nhân hợp pháp khác của cổ đông là cá nhân; tên, địa chỉ thường trú, quốc tịch, số quyết định thành lập hoặc số đăng ký kinh doanh của cổ đông là tổ chức; số lượng cổ phần từng loại của cổ đông; mức cổ tức đối với từng cổ phần và tổng số cổ tức mà cổ đông đó được nhận, thời điểm và phương thức trả cổ tức; họ, tên, chữ ký của Chủ tịch hội đồng quản trị và người đại diện theo pháp luật của công ty.
 
 4. Trường hợp cổ đông chuyển nhượng cổ phần của mình trong thời gian giữa thời điểm kết thúc lập danh sách cổ đông và thời điểm trả cổ tức thì người chuyển nhượng là người nhận cổ tức từ công ty.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 94. Thu hồi tiền thanh toán cổ phần mua lại hoặc cổ tức
 
@@ -2219,8 +2129,6 @@ d) Quyết định đầu tư hoặc bán số tài sản có giá trị bằng 
 e) Thông qua báo cáo tài chính hàng năm;
 
 g) Quyết định mua lại trên 10% tổng số cổ phần đã bán của mỗi loại;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 h) Xem xét và xử lý các vi phạm của Hội đồng quản trị, Ban kiểm soát gây thiệt hại cho công ty và cổ đông công ty;
 
@@ -2264,8 +2172,6 @@ d) Mức cổ tức đối với mỗi cổ phần của từng loại;
 
 đ) Các vấn đề khác thuộc thẩm quyền.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 3. Hội đồng quản trị phải triệu tập họp bất thường Đại hội đồng cổ đông trong các trường hợp sau đây:
 
 a) Hội đồng quản trị xét thấy cần thiết vì lợi ích của công ty;
@@ -2296,8 +2202,6 @@ Trong trường hợp này, cổ đông hoặc nhóm cổ đông triệu tập h
 
 8. Chi phí cho việc triệu tập và tiến hành họp Đại hội đồng cổ đông theo quy tại các khoản 4, 5 và 6 của Điều này sẽ được công ty hoàn lại.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 ##### Điều 98. Danh sách cổ đông có quyền dự họp Đại hội đồng cổ đông
 
 _06/VBHN-VPQH · Chương IV_
@@ -2327,8 +2231,6 @@ b) Vấn đề kiến nghị không thuộc thẩm quyền quyết định của
 c) Trường hợp khác theo quy định của Điều lệ công ty.
 
 4. Người triệu tập họp Đại hội đồng cổ đông phải chấp nhận và đưa kiến nghị quy định tại khoản 2 Điều này vào dự kiến chương trình và nội dung cuộc họp, trừ trường hợp quy định tại khoản 3 Điều này; kiến nghị được chính thức bổ sung vào chương trình và nội dung cuộc họp nếu được Đại hội đồng cổ đông chấp thuận.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 100. Mời họp Đại hội đồng cổ đông
 
@@ -2364,8 +2266,6 @@ a) Người ủy quyền đã chết, bị hạn chế năng lực hành vi dân
 
 b) Người ủy quyền đã chấm dứt việc ủy quyền.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 4. Quy định tại khoản 2 Điều này không áp dụng nếu công ty nhận được thông báo bằng văn bản về một trong các trường hợp quy định tại khoản 3 Điều này chậm nhất hai mươi tư giờ trước giờ khai mạc cuộc họp của Đại hội đồng cổ đông.
 
 5. Trường hợp cổ phần được chuyển nhượng trong thời gian từ ngày lập xong danh sách cổ đông đến ngày khai mạc họp Đại hội đồng cổ đông thì người nhận chuyển nhượng có quyền dự họp Đại hội đồng cổ đông thay thế cho người chuyển nhượng đối với số cổ phần đã chuyển nhượng.
@@ -2393,8 +2293,6 @@ Trong trường hợp Điều lệ công ty không có quy định khác thì th
 2. Chủ tọa, thư ký và ban kiểm phiếu của cuộc họp Đại hội đồng cổ đông được quy định như sau:
 
 a) Chủ tịch Hội đồng quản trị làm chủ tọa các cuộc họp do Hội đồng quản trị triệu tập; trường hợp Chủ tịch vắng mặt hoặc tạm thời mất khả năng làm việc thì các thành viên còn lại bầu một người trong số họ làm chủ tọa cuộc họp; trường hợp không có người có thể làm chủ tọa thì thành viên Hội đồng quản trị có chức vụ cao nhất điều khiển để Đại hội đồng cổ đông bầu chủ tọa cuộc họp trong số những người dự họp và người có số phiếu bầu cao nhất làm chủ tọa cuộc họp;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 b) Trong các trường hợp khác, người ký tên triệu tập họp Đại hội đồng cổ đông điều khiển để Đại hội đồng cổ đông bầu chủ tọa cuộc họp và người có số phiếu bầu cao nhất làm chủ tọa cuộc họp;
 
@@ -2426,7 +2324,7 @@ b) Có người dự họp có hành vi cản trở, gây rối trật tự, có
 
 Thời gian hoãn tối đa không quá ba ngày, kể từ ngày cuộc họp dự định khai mạc;
 
-9. Trường hợp chủ tọa hoãn hoặc tạm dừng họp Đại hội đồng cổ đông trái với quy định tại khoản 8 Điều này, Đại hội đồng cổ đông bầu một người khác trong số CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 những người dự họp để thay thế chủ tọa điều hành cuộc họp cho đến lúc kết thúc và hiệu lực các biểu quyết tại cuộc họp đó không bị ảnh hưởng.
+9. Trường hợp chủ tọa hoãn hoặc tạm dừng họp Đại hội đồng cổ đông trái với quy định tại khoản 8 Điều này, Đại hội đồng cổ đông bầu một người khác trong số những người dự họp để thay thế chủ tọa điều hành cuộc họp cho đến lúc kết thúc và hiệu lực các biểu quyết tại cuộc họp đó không bị ảnh hưởng.
 
 ##### Điều 104. Thông qua quyết định của Đại hội đồng cổ đông
 
@@ -2460,8 +2358,6 @@ c) Việc biểu quyết bầu thành viên Hội đồng quản trị và Ban k
 
 4. Các quyết định được thông qua tại cuộc họp Đại hội đồng cổ đông với số cổ đông trực tiếp và ủy quyền tham dự đại diện 100% tổng số cổ phần có quyền biểu quyết là hợp pháp và có hiệu lực ngay cả khi trình tự và thủ tục triệu tập, nội dung chương trình họp và thể thức tiến hành họp không được thực hiện đúng như quy định.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 5. Trường hợp thông qua quyết định dưới hình thức lấy ý kiến bằng văn bản thì quyết định của Đại hội đồng cổ đông được thông qua nếu được số cổ đông đại diện ít nhất 75% tổng số phiếu biểu quyết chấp thuận; tỷ lệ cụ thể do Điều lệ công ty quy định.
 
 6. Quyết định của Đại hội đồng cổ đông phải được thông báo đến cổ đông có quyền dự họp Đại hội đồng cổ đông trong thời hạn mười lăm ngày, kể từ ngày quyết định được thông qua.
@@ -2494,7 +2390,7 @@ g) Họ, tên, chữ ký của Chủ tịch Hội đồng quản trị và ngư�
 
 4. Phiếu lấy ý kiến đã được trả lời phải có chữ ký của cổ đông là cá nhân, của người đại diện theo ủy quyền hoặc người đại diện theo pháp luật của cổ đông là tổ chức.
 
-Phiếu lấy ý kiến gửi về công ty phải được đựng trong phong bì dán kín và không ai được quyền mở trước khi kiểm phiếu. Các phiếu lấy ý kiến gửi về công ty CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 sau thời hạn đã xác định tại nội dung phiếu lấy ý kiến hoặc đã bị mở đều không hợp lệ;
+Phiếu lấy ý kiến gửi về công ty phải được đựng trong phong bì dán kín và không ai được quyền mở trước khi kiểm phiếu. Các phiếu lấy ý kiến gửi về công ty sau thời hạn đã xác định tại nội dung phiếu lấy ý kiến hoặc đã bị mở đều không hợp lệ;
 
 5. Hội đồng quản trị kiểm phiếu và lập biên bản kiểm phiếu dưới sự chứng kiến của Ban kiểm soát hoặc của cổ đông không nắm giữ chức vụ quản lý công ty.
 
@@ -2538,8 +2434,6 @@ d) Chủ tọa và thư ký;
 
 đ) Tóm tắt diễn biến cuộc họp và các ý kiến phát biểu tại Đại hội đồng cổ đông về từng vấn đề trong nội dung chương trình họp;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 g) Số cổ đông và tổng số phiếu biểu quyết của các cổ đông dự họp, phụ lục danh sách đăng ký cổ đông, đại diện cổ đông dự họp với số cổ phần và số phiếu bầu tương ứng;
 
 h) Tổng số phiếu biểu quyết đối với từng vấn đề biểu quyết, trong đó ghi rõ tổng số phiếu tán thành, không tán thành và không có ý kiến; tỷ lệ tương ứng trên tổng số phiếu biểu quyết của cổ đông dự họp;
@@ -2580,8 +2474,6 @@ a) Quyết định chiến lược, kế hoạch phát triển trung hạn và k
 
 b) Kiến nghị loại cổ phần và tổng số cổ phần được quyền chào bán của từng loại;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 c) Quyết định chào bán cổ phần mới trong phạm vi số cổ phần được quyền chào bán của từng loại; quyết định huy động thêm vốn theo hình thức khác;
 
 d) Quyết định giá chào bán cổ phần và trái phiếu của công ty;
@@ -2610,7 +2502,7 @@ p) Các quyền và nhiệm vụ khác theo quy định của Luật này và Đ
 
 3. Hội đồng quản trị thông qua quyết định bằng biểu quyết tại cuộc họp, lấy ý kiến bằng văn bản hoặc hình thức khác do Điều lệ công ty quy định. Mỗi thành viên Hội đồng quản trị có một phiếu biểu quyết.
 
-4. Khi thực hiện chức năng và nhiệm vụ của mình, Hội đồng quản trị tuân thủ đúng quy định của pháp luật, Điều lệ công ty và quyết định của Đại hội đồng cổ đông. Trong trường hợp quyết định do Hội đồng quản trị thông qua trái với quy định của pháp luật hoặc Điều lệ công ty gây thiệt hại cho công ty thì các thành viên chấp thuận thông qua quyết định đó phải cùng liên đới chịu trách nhiệm cá nhân về quyết định đó và phải đền bù thiệt hại cho công ty; thành viên phản đối thông qua CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 quyết định nói trên được miễn trừ trách nhiệm. Trong trường hợp này, cổ đông sở hữu cổ phần của công ty liên tục trong thời hạn ít nhất một năm có quyền yêu cầu Hội đồng quản trị đình chỉ thực hiện quyết định nói trên.
+4. Khi thực hiện chức năng và nhiệm vụ của mình, Hội đồng quản trị tuân thủ đúng quy định của pháp luật, Điều lệ công ty và quyết định của Đại hội đồng cổ đông. Trong trường hợp quyết định do Hội đồng quản trị thông qua trái với quy định của pháp luật hoặc Điều lệ công ty gây thiệt hại cho công ty thì các thành viên chấp thuận thông qua quyết định đó phải cùng liên đới chịu trách nhiệm cá nhân về quyết định đó và phải đền bù thiệt hại cho công ty; thành viên phản đối thông qua quyết định nói trên được miễn trừ trách nhiệm. Trong trường hợp này, cổ đông sở hữu cổ phần của công ty liên tục trong thời hạn ít nhất một năm có quyền yêu cầu Hội đồng quản trị đình chỉ thực hiện quyết định nói trên.
 
 ##### Điều 109. Nhiệm kỳ và số lượng thành viên Hội đồng quản trị
 
@@ -2652,8 +2544,6 @@ b) Chuẩn bị hoặc tổ chức việc chuẩn bị chương trình, nội du
 
 c) Tổ chức việc thông qua quyết định của Hội đồng quản trị;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 d) Giám sát quá trình tổ chức thực hiện các quyết định của Hội đồng quản trị;
 
 đ) Chủ tọa họp Đại hội đồng cổ đông;
@@ -2686,7 +2576,7 @@ d) Các trường hợp khác do Điều lệ công ty quy định.
 
 5. Chủ tịch phải triệu tập họp Hội đồng quản trị trong thời hạn mười lăm ngày, kể từ ngày nhận được đề nghị quy định tại khoản 4 Điều này. Trường hợp Chủ tịch không triệu tập họp Hội đồng quản trị theo đề nghị thì Chủ tịch phải chịu trách nhiệm về những thiệt hại xảy ra đối với công ty; người đề nghị có quyền thay thế Hội đồng quản trị triệu tập họp Hội đồng quản trị.
 
-6. Chủ tịch Hội đồng quản trị hoặc người triệu tập họp Hội đồng quản trị phải gửi thông báo mời họp chậm nhất năm ngày làm việc trước ngày họp nếu Điều lệ công ty không có quy định khác. Thông báo mời họp phải xác định cụ thể thời gian và địa CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 điểm họp, chương trình, các vấn đề thảo luận và quyết định. Kèm theo thông báo mời họp phải có tài liệu sử dụng tại cuộc họp và phiếu biểu quyết của thành viên.
+6. Chủ tịch Hội đồng quản trị hoặc người triệu tập họp Hội đồng quản trị phải gửi thông báo mời họp chậm nhất năm ngày làm việc trước ngày họp nếu Điều lệ công ty không có quy định khác. Thông báo mời họp phải xác định cụ thể thời gian và địa điểm họp, chương trình, các vấn đề thảo luận và quyết định. Kèm theo thông báo mời họp phải có tài liệu sử dụng tại cuộc họp và phiếu biểu quyết của thành viên.
 
 Thông báo mời họp được gửi bằng bưu điện, fax, thư điện tử hoặc phương tiện khác, nhưng phải bảo đảm đến được địa chỉ của từng thành viên Hội đồng quản trị được đăng ký tại công ty.
 
@@ -2721,8 +2611,6 @@ d) Họ, tên từng thành viên dự họp hoặc người được ủy quy�
 e) Tóm tắt phát biểu ý kiến của từng thành viên dự họp theo trình tự diễn biến của cuộc họp;
 
 g) Kết quả biểu quyết trong đó ghi rõ những thành viên tán thành, không tán thành và không có ý kiến;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 h) Các quyết định đã được thông qua;
 
@@ -2768,7 +2656,7 @@ _06/VBHN-VPQH · Chương IV_
 
 1. Hội đồng quản trị bổ nhiệm một người trong số họ hoặc thuê người khác làm Giám đốc hoặc Tổng giám đốc. Trường hợp Điều lệ công ty không quy định Chủ tịch Hội đồng quản trị là người đại diện theo pháp luật thì Giám đốc hoặc Tổng giám đốc là người đại diện theo pháp luật của công ty.
 
-2. Giám đốc hoặc Tổng giám đốc là người điều hành công việc kinh doanh hàng ngày của công ty; chịu sự giám sát của Hội đồng quản trị và chịu trách nhiệm CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 trước Hội đồng quản trị và trước pháp luật về việc thực hiện các quyền và nhiệm vụ được giao.
+2. Giám đốc hoặc Tổng giám đốc là người điều hành công việc kinh doanh hàng ngày của công ty; chịu sự giám sát của Hội đồng quản trị và chịu trách nhiệm trước Hội đồng quản trị và trước pháp luật về việc thực hiện các quyền và nhiệm vụ được giao.
 
 Nhiệm kỳ của Giám đốc hoặc Tổng giám đốc không quá năm năm; có thể được bổ nhiệm lại với số nhiệm kỳ không hạn chế.
 
@@ -2806,7 +2694,7 @@ _06/VBHN-VPQH · Chương IV_
 
 2. Trong trường hợp Điều lệ công ty không có quy định khác thì thù lao, tiền lương và lợi ích khác của thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc được trả theo quy định sau đây:
 
-a) Thành viên Hội đồng quản trị được hưởng thù lao công việc và tiền thưởng. Thù lao công việc được tính theo số ngày công cần thiết hoàn thành CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 nhiệm vụ của thành viên Hội đồng quản trị và mức thù lao mỗi ngày. Hội đồng quản trị dự tính mức thù lao cho từng thành viên theo nguyên tắc nhất trí. Tổng mức thù lao của Hội đồng quản trị do Đại hội đồng cổ đông quyết định tại cuộc họp thường niên;
+a) Thành viên Hội đồng quản trị được hưởng thù lao công việc và tiền thưởng. Thù lao công việc được tính theo số ngày công cần thiết hoàn thành nhiệm vụ của thành viên Hội đồng quản trị và mức thù lao mỗi ngày. Hội đồng quản trị dự tính mức thù lao cho từng thành viên theo nguyên tắc nhất trí. Tổng mức thù lao của Hội đồng quản trị do Đại hội đồng cổ đông quyết định tại cuộc họp thường niên;
 
 b) Thành viên Hội đồng quản trị có quyền được thanh toán các chi phí ăn, ở, đi lại và chi phí hợp lý khác mà họ chi trả khi thực hiện nhiệm vụ được giao;
 
@@ -2828,7 +2716,7 @@ b) Tên, địa chỉ trụ sở chính, ngành, nghề kinh doanh, số và ng�
 
 3. Việc kê khai quy định tại khoản 1 và khoản 2 Điều này phải được thông báo cho Đại hội đồng cổ đông tại cuộc họp thường niên và được niêm yết, lưu giữ tại trụ sở chính của doanh nghiệp. Cổ đông, đại diện theo ủy quyền của cổ đông, thành viên Hội đồng quản trị, Ban kiểm soát, Giám đốc hoặc Tổng giám đốc có quyền xem xét nội dung kê khai bất cứ lúc nào nếu xét thấy cần thiết.
 
-4. Thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc nhân danh cá nhân hoặc nhân danh người khác để thực hiện công việc dưới mọi hình thức trong phạm vi công việc kinh doanh của công ty đều phải giải trình bản chất, nội dung của công việc đó trước Hội đồng quản trị, Ban kiểm soát và chỉ được thực hiện khi được đa số thành viên còn lại của Hội đồng quản trị chấp thuận; nếu thực hiện mà CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 không khai báo hoặc không được sự chấp thuận của Hội đồng quản trị thì tất cả thu nhập có được từ hoạt động đó thuộc về công ty.
+4. Thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc nhân danh cá nhân hoặc nhân danh người khác để thực hiện công việc dưới mọi hình thức trong phạm vi công việc kinh doanh của công ty đều phải giải trình bản chất, nội dung của công việc đó trước Hội đồng quản trị, Ban kiểm soát và chỉ được thực hiện khi được đa số thành viên còn lại của Hội đồng quản trị chấp thuận; nếu thực hiện mà không khai báo hoặc không được sự chấp thuận của Hội đồng quản trị thì tất cả thu nhập có được từ hoạt động đó thuộc về công ty.
 
 ##### Điều 119. Nghĩa vụ của người quản lý công ty
 
@@ -2864,7 +2752,7 @@ c) Doanh nghiệp quy định tại điểm a và điểm b khoản 1 Điều 11
 
 2. Hội đồng quản trị chấp thuận các hợp đồng và giao dịch có giá trị nhỏ hơn 50% tổng giá trị tài sản doanh nghiệp ghi trong báo cáo tài chính gần nhất hoặc một tỷ lệ khác nhỏ hơn quy định tại Điều lệ công ty. Trong trường hợp này, người đại diện theo pháp luật phải gửi đến các thành viên Hội đồng quản trị; niêm yết tại trụ sở chính, chi nhánh của công ty dự thảo hợp đồng hoặc thông báo nội dung chủ yếu của giao dịch. Hội đồng quản trị quyết định việc chấp thuận hợp đồng hoặc giao dịch trong thời hạn mười lăm ngày, kể từ ngày niêm yết; thành viên có lợi ích liên quan không có quyền biểu quyết.
 
-3. Đại hội đồng cổ đông chấp thuận các hợp đồng và giao dịch khác trừ trường hợp quy định tại khoản 2 Điều này. Hội đồng quản trị trình dự thảo hợp đồng hoặc CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 giải trình về nội dung chủ yếu của giao dịch tại cuộc họp Đại hội đồng cổ đông hoặc lấy ý kiến cổ đông bằng văn bản. Trong trường hợp này, cổ đông có liên quan không có quyền biểu quyết; hợp đồng hoặc giao dịch được chấp thuận khi có số cổ đông đại diện 65% tổng số phiếu biểu quyết còn lại đồng ý.
+3. Đại hội đồng cổ đông chấp thuận các hợp đồng và giao dịch khác trừ trường hợp quy định tại khoản 2 Điều này. Hội đồng quản trị trình dự thảo hợp đồng hoặc giải trình về nội dung chủ yếu của giao dịch tại cuộc họp Đại hội đồng cổ đông hoặc lấy ý kiến cổ đông bằng văn bản. Trong trường hợp này, cổ đông có liên quan không có quyền biểu quyết; hợp đồng hoặc giao dịch được chấp thuận khi có số cổ đông đại diện 65% tổng số phiếu biểu quyết còn lại đồng ý.
 
 4. Hợp đồng, giao dịch bị vô hiệu và xử lý theo quy định của pháp luật khi được giao kết hoặc thực hiện mà chưa được chấp thuận theo quy định tại khoản 2 và khoản 3 Điều này. Người đại diện theo pháp luật của công ty, cổ đông, thành viên Hội đồng quản trị hoặc Giám đốc hoặc Tổng giám đốc có liên quan phải bồi thường thiệt hại phát sinh, hoàn trả cho công ty các khoản lợi thu được từ việc thực hiện hợp đồng, giao dịch đó.
 
@@ -2900,8 +2788,6 @@ _06/VBHN-VPQH · Chương IV_
 
 2. Kiểm tra tính hợp lý, hợp pháp, tính trung thực và mức độ cẩn trọng trong quản lý, điều hành hoạt động kinh doanh, trong tổ chức công tác kế toán, thống kê và lập báo cáo tài chính.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 3. Thẩm định báo cáo tình hình kinh doanh, báo cáo tài chính hàng năm và sáu tháng của công ty, báo cáo đánh giá công tác quản lý của Hội đồng quản trị.
 
 Trình báo cáo thẩm định báo cáo tài chính, báo cáo tình hình kinh doanh hàng năm của công ty và báo cáo đánh giá công tác quản lý của Hội đồng quản trị lên Đại hội đồng cổ đông tại cuộc họp thường niên.
@@ -2931,8 +2817,6 @@ _06/VBHN-VPQH · Chương IV_
 2. Báo cáo của Giám đốc hoặc Tổng giám đốc trình Hội đồng quản trị hoặc tài liệu khác do công ty phát hành được gửi đến thành viên Ban kiểm soát cùng thời điểm và theo phương thức như đối với thành viên Hội đồng quản trị.
 
 3. Thành viên Ban kiểm soát có quyền tiếp cận các hồ sơ, tài liệu của công ty lưu giữ tại trụ sở chính, chi nhánh và địa điểm khác; có quyền đến các địa điểm nơi người quản lý và nhân viên của công ty làm việc.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 4. Hội đồng quản trị, thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc, người quản lý khác phải cung cấp đầy đủ, chính xác và kịp thời thông tin, tài liệu về công tác quản lý, điều hành và hoạt động kinh doanh của công ty theo yêu cầu của Ban kiểm soát.
 
@@ -2964,7 +2848,7 @@ _06/VBHN-VPQH · Chương IV_
 
 Mọi thu nhập và lợi ích khác mà thành viên Ban kiểm soát trực tiếp hoặc gián tiếp có được do vi phạm nghĩa vụ quy định tại khoản 3 Điều này đều thuộc sở hữu của công ty.
 
-6. Trường hợp phát hiện có thành viên Ban kiểm soát vi phạm nghĩa vụ trong thực hiện quyền và nhiệm vụ được giao thì Hội đồng quản trị phải thông báo bằng CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 văn bản đến Ban kiểm soát; yêu cầu người có hành vi vi phạm chấm dứt hành vi vi phạm và có giải pháp khắc phục hậu quả.
+6. Trường hợp phát hiện có thành viên Ban kiểm soát vi phạm nghĩa vụ trong thực hiện quyền và nhiệm vụ được giao thì Hội đồng quản trị phải thông báo bằng văn bản đến Ban kiểm soát; yêu cầu người có hành vi vi phạm chấm dứt hành vi vi phạm và có giải pháp khắc phục hậu quả.
 
 ##### Điều 127. Miễn nhiệm, bãi nhiệm Ban kiểm soát
 
@@ -3003,8 +2887,6 @@ c) Báo cáo đánh giá công tác quản lý, điều hành công ty.
 4. Báo cáo và tài liệu do Hội đồng quản trị chuẩn bị; báo cáo thẩm định của Ban kiểm soát và báo cáo kiểm toán phải có ở trụ sở chính và chi nhánh của công ty chậm nhất bảy ngày làm việc trước ngày khai mạc cuộc họp thường niên của Đại hội đồng cổ đông nếu Điều lệ công ty không có quy định khác.
 
 Cổ đông sở hữu cổ phần của công ty liên tục ít nhất một năm có quyền tự mình hoặc cùng với luật sư hoặc kế toán và kiểm toán viên có chứng chỉ hành nghề trực tiếp xem xét các báo cáo quy định tại Điều này trong thời gian hợp lý.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 129. Công khai thông tin về công ty cổ phần
 
@@ -3049,8 +2931,6 @@ _06/VBHN-VPQH · Chương V_
 a) Tên, địa chỉ trụ sở chính của công ty;
 
 b) Số và ngày cấp Giấy chứng nhận đăng ký kinh doanh;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 c) Vốn điều lệ của công ty;
 
@@ -3098,8 +2978,6 @@ a) Tham gia họp, thảo luận và biểu quyết về các vấn đề của 
 
 b) Nhân danh công ty tiến hành các hoạt động kinh doanh các ngành, nghề kinh doanh đã đăng ký; đàm phán và ký kết hợp đồng, thỏa thuận hoặc giao ước với những điều kiện mà thành viên hợp danh đó cho là có lợi nhất cho công ty;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 c) Sử dụng con dấu, tài sản của công ty để hoạt động kinh doanh các ngành, nghề kinh doanh đã đăng ký; nếu ứng trước tiền của mình để thực hiện công việc kinh doanh của công ty thì có quyền yêu cầu công ty hoàn trả lại cả số tiền gốc và lãi theo lãi suất thị trường trên số tiền gốc đã ứng trước;
 
 d) Yêu cầu công ty bù đắp thiệt hại từ hoạt động kinh doanh trong thẩm quyền nếu thiệt hại đó xảy ra không phải do sai sót cá nhân của chính thành viên đó;
@@ -3127,8 +3005,6 @@ d) Hoàn trả cho công ty số tiền, tài sản đã nhận và bồi thư�
 đ) Liên đới chịu trách nhiệm thanh toán hết số nợ còn lại của công ty nếu tài sản của công ty không đủ để trang trải số nợ của công ty;
 
 e) Chịu lỗ tương ứng với phần vốn góp vào công ty hoặc theo thỏa thuận quy định tại Điều lệ công ty trong trường hợp công ty kinh doanh bị lỗ;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 g) Định kỳ hàng tháng báo cáo trung thực, chính xác bằng văn bản tình hình và kết quả kinh doanh của mình với công ty; cung cấp thông tin về tình hình và kết quả kinh doanh của mình cho thành viên có yêu cầu;
 
@@ -3170,7 +3046,7 @@ i) Quyết định giải thể công ty.
 
 _06/VBHN-VPQH · Chương V_
 
-1. Chủ tịch Hội đồng thành viên có thể triệu tập họp Hội đồng thành viên khi xét thấy cần thiết hoặc theo yêu cầu của thành viên hợp danh. Trường hợp Chủ tịch CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 Hội đồng thành viên không triệu tập họp theo yêu cầu của thành viên hợp danh thì thành viên đó triệu tập họp Hội đồng thành viên.
+1. Chủ tịch Hội đồng thành viên có thể triệu tập họp Hội đồng thành viên khi xét thấy cần thiết hoặc theo yêu cầu của thành viên hợp danh. Trường hợp Chủ tịch Hội đồng thành viên không triệu tập họp theo yêu cầu của thành viên hợp danh thì thành viên đó triệu tập họp Hội đồng thành viên.
 
 2. Thông báo mời họp có thể bằng giấy mời, điện thoại, fax, telex hoặc các phương tiện điện tử khác. Thông báo mời họp phải nêu rõ mục đích, yêu cầu và nội dung họp, chương trình và địa điểm họp, tên thành viên yêu cầu triệu tập họp.
 
@@ -3205,8 +3081,6 @@ Khi một số hoặc tất cả thành viên hợp danh cùng thực hiện m�
 Hoạt động do thành viên hợp danh thực hiện ngoài phạm vi hoạt động kinh doanh các ngành, nghề kinh doanh đã đăng ký của công ty đều không thuộc trách nhiệm của công ty, trừ trường hợp hoạt động đó đã được các thành viên còn lại chấp thuận.
 
 3. Công ty có thể mở một hoặc một số tài khoản tại ngân hàng. Hội đồng thành viên chỉ định thành viên được ủy quyền gửi và rút tiền từ các tài khoản đó.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 4. Chủ tịch Hội đồng thành viên, Giám đốc hoặc Tổng giám đốc có các nhiệm vụ sau đây:
 
@@ -3252,8 +3126,6 @@ d) Không thực hiện đúng các nghĩa vụ của thành viên hợp danh.
 
 4. Trong trường hợp chấm dứt tư cách thành viên của thành viên bị hạn chế hoặc bị mất năng lực hành vi dân sự thì phần vốn góp của thành viên đó được hoàn trả công bằng và thỏa đáng.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 5. Trong thời hạn hai năm kể từ ngày chấm dứt tư cách thành viên hợp danh theo quy định tại điểm a và điểm d khoản 1 Điều này thì người đó vẫn phải liên đới chịu trách nhiệm bằng toàn bộ tài sản của mình đối với các khoản nợ của công ty đã phát sinh trước ngày chấm dứt tư cách thành viên.
 
 6. Sau khi chấm dứt tư cách thành viên, nếu tên của thành viên bị chấm dứt đã được sử dụng làm thành một phần hoặc toàn bộ tên công ty thì người đó hoặc người thừa kế, người đại diện theo pháp luật của họ có quyền yêu cầu công ty chấm dứt việc sử dụng tên đó.
@@ -3287,8 +3159,6 @@ d) Chuyển nhượng phần vốn góp của mình tại công ty cho người 
 e) Định đoạt phần vốn góp của mình bằng cách để thừa kế, tặng cho, thế chấp, cầm cố và các hình thức khác theo quy định của pháp luật và Điều lệ công ty;
 
 trường hợp chết hoặc bị Tòa tuyên bố là đã chết thì người thừa kế thay thế thành viên đã chết trở thành thành viên góp vốn của công ty;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 g) Được chia một phần giá trị tài sản còn lại của công ty tương ứng với tỷ lệ vốn góp trong vốn điều lệ công ty khi công ty giải thể hoặc phá sản;
 
@@ -3334,8 +3204,6 @@ _06/VBHN-VPQH · Chương VI_
 
 1. Chủ doanh nghiệp tư nhân có toàn quyền quyết định đối với tất cả hoạt động kinh doanh của doanh nghiệp, việc sử dụng lợi nhuận sau khi đã nộp thuế và thực hiện các nghĩa vụ tài chính khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Chủ doanh nghiệp tư nhân có thể trực tiếp hoặc thuê người khác quản lý, điều hành hoạt động kinh doanh. Trường hợp thuê người khác làm Giám đốc quản lý doanh nghiệp thì chủ doanh nghiệp tư nhân phải đăng ký với cơ quan đăng ký kinh doanh và vẫn phải chịu trách nhiệm về mọi hoạt động kinh doanh của doanh nghiệp.
 
 3. Chủ doanh nghiệp tư nhân là nguyên đơn, bị đơn hoặc người có quyền lợi, nghĩa vụ liên quan trước Trọng tài hoặc Tòa án trong các tranh chấp liên quan đến doanh nghiệp.
@@ -3367,8 +3235,6 @@ _06/VBHN-VPQH · Chương VI_
 _06/VBHN-VPQH · Chương VII_
 
 1. Nhóm công ty là tập hợp các công ty có mối quan hệ gắn bó lâu dài với nhau về lợi ích kinh tế, công nghệ, thị trường và các dịch vụ kinh doanh khác.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 2. Nhóm công ty bao gồm các hình thức sau đây:
 
@@ -3406,8 +3272,6 @@ b) Báo cáo tổng hợp kết quả kinh doanh hàng năm của nhóm công ty
 
 c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 2. Người chịu trách nhiệm lập báo cáo quy định tại khoản 1 Điều này chưa được lập và đệ trình các báo cáo đó nếu chưa nhận được đầy đủ báo cáo tài chính của các công ty con.
 
 3. Khi có yêu cầu của người đại diện theo pháp luật của công ty mẹ, người đại diện theo pháp luật của công ty con phải cung cấp các báo cáo, tài liệu và thông tin cần thiết như quy định để lập báo cáo tài chính hợp nhất và báo cáo tổng hợp của nhóm công ty.
@@ -3436,7 +3300,7 @@ _06/VBHN-VPQH · Chương VIII_
 
 2. Thủ tục chia công ty trách nhiệm hữu hạn, công ty cổ phần được quy định như sau:
 
-a) Hội đồng thành viên, chủ sở hữu công ty hoặc Đại hội đồng cổ đông của công ty bị chia thông qua quyết định chia công ty theo quy định của Luật này và CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 Điều lệ công ty. Quyết định chia công ty phải có các nội dung chủ yếu về tên, địa chỉ trụ sở chính của công ty bị chia; tên các công ty sẽ thành lập; nguyên tắc và thủ tục chia tài sản công ty; phương án sử dụng lao động; thời hạn và thủ tục chuyển đổi phần vốn góp, cổ phần, trái phiếu của công ty bị chia sang các công ty mới thành lập; nguyên tắc giải quyết các nghĩa vụ của công ty bị chia; thời hạn thực hiện chia công ty. Quyết định chia công ty phải được gửi đến tất cả các chủ nợ và thông báo cho người lao động biết trong thời hạn mười lăm ngày, kể từ ngày thông qua quyết định;
+a) Hội đồng thành viên, chủ sở hữu công ty hoặc Đại hội đồng cổ đông của công ty bị chia thông qua quyết định chia công ty theo quy định của Luật này và Điều lệ công ty. Quyết định chia công ty phải có các nội dung chủ yếu về tên, địa chỉ trụ sở chính của công ty bị chia; tên các công ty sẽ thành lập; nguyên tắc và thủ tục chia tài sản công ty; phương án sử dụng lao động; thời hạn và thủ tục chuyển đổi phần vốn góp, cổ phần, trái phiếu của công ty bị chia sang các công ty mới thành lập; nguyên tắc giải quyết các nghĩa vụ của công ty bị chia; thời hạn thực hiện chia công ty. Quyết định chia công ty phải được gửi đến tất cả các chủ nợ và thông báo cho người lao động biết trong thời hạn mười lăm ngày, kể từ ngày thông qua quyết định;
 
 b) Các thành viên, chủ sở hữu công ty hoặc các cổ đông của các công ty mới được thành lập thông qua Điều lệ, bầu hoặc bổ nhiệm Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc và tiến hành đăng ký kinh doanh theo quy định của Luật này. Trong trường hợp này, hồ sơ đăng ký kinh doanh phải kèm theo quyết định chia công ty quy định tại điểm a khoản này.
 
@@ -3452,7 +3316,7 @@ _06/VBHN-VPQH · Chương VIII_
 
 a) Hội đồng thành viên, chủ sở hữu công ty hoặc Đại hội đồng cổ đông của công ty bị tách thông qua quyết định tách công ty theo quy định của Luật này và Điều lệ công ty. Quyết định tách công ty phải có các nội dung chủ yếu về tên, địa chỉ trụ sở chính của công ty bị tách; tên công ty được tách sẽ thành lập; phương án sử dụng lao động; giá trị tài sản, các quyền và nghĩa vụ được chuyển từ công ty bị tách sang công ty được tách; thời hạn thực hiện tách công ty. Quyết định tách công ty phải được gửi đến tất cả các chủ nợ và thông báo cho người lao động biết trong thời hạn mười lăm ngày, kể từ ngày thông qua quyết định;
 
-b) Các thành viên, chủ sở hữu công ty hoặc các cổ đông của công ty được tách thông qua Điều lệ, bầu hoặc bổ nhiệm Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc và tiến hành đăng ký CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 kinh doanh theo quy định của Luật này. Trong trường hợp này, hồ sơ đăng ký kinh doanh phải kèm theo quyết định tách công ty quy định tại điểm a khoản này.
+b) Các thành viên, chủ sở hữu công ty hoặc các cổ đông của công ty được tách thông qua Điều lệ, bầu hoặc bổ nhiệm Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc và tiến hành đăng ký kinh doanh theo quy định của Luật này. Trong trường hợp này, hồ sơ đăng ký kinh doanh phải kèm theo quyết định tách công ty quy định tại điểm a khoản này.
 
 3. Sau khi đăng ký kinh doanh, công ty bị tách và công ty được tách phải cùng liên đới chịu trách nhiệm về các khoản nợ chưa thanh toán, hợp đồng lao động và nghĩa vụ tài sản khác của công ty bị tách, trừ trường hợp công ty bị tách, công ty mới thành lập, chủ nợ, khách hàng và người lao động của công ty bị tách có thỏa thuận khác.
 
@@ -3475,8 +3339,6 @@ b) Các thành viên, chủ sở hữu công ty hoặc các cổ đông của c�
 Cấm các trường hợp hợp nhất mà theo đó công ty hợp nhất có thị phần trên 50% trên thị trường có liên quan, trừ trường hợp pháp luật về cạnh tranh có quy định khác.
 
 4. Sau khi đăng ký kinh doanh, các công ty bị hợp nhất chấm dứt tồn tại; công ty hợp nhất được hưởng các quyền và lợi ích hợp pháp, chịu trách nhiệm về các khoản nợ chưa thanh toán, hợp đồng lao động và các nghĩa vụ tài sản khác của các công ty bị hợp nhất.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 153. Sáp nhập doanh nghiệp
 
@@ -3502,7 +3364,7 @@ _06/VBHN-VPQH · Chương VIII_
 
 Công ty trách nhiệm hữu hạn có thể được chuyển đổi thành công ty cổ phần hoặc ngược lại. Thủ tục chuyển đổi công ty trách nhiệm hữu hạn, công ty cổ phần (sau đây gọi là công ty được chuyển đổi) thành công ty cổ phần, công ty trách nhiệm hữu hạn (sau đây gọi là công ty chuyển đổi) được quy định như sau:
 
-1. Hội đồng thành viên, chủ sở hữu công ty hoặc Đại hội đồng cổ đông thông qua quyết định chuyển đổi và Điều lệ công ty chuyển đổi. Quyết định chuyển đổi CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 phải có các nội dung chủ yếu về tên, địa chỉ trụ sở chính của công ty được chuyển đổi; tên, địa chỉ trụ sở chính của công ty chuyển đổi; thời hạn và điều kiện chuyển tài sản, phần vốn góp, cổ phần, trái phiếu của công ty được chuyển đổi thành tài sản, cổ phần, trái phiếu, phần vốn góp của công ty chuyển đổi; phương án sử dụng lao động; thời hạn thực hiện chuyển đổi.
+1. Hội đồng thành viên, chủ sở hữu công ty hoặc Đại hội đồng cổ đông thông qua quyết định chuyển đổi và Điều lệ công ty chuyển đổi. Quyết định chuyển đổi phải có các nội dung chủ yếu về tên, địa chỉ trụ sở chính của công ty được chuyển đổi; tên, địa chỉ trụ sở chính của công ty chuyển đổi; thời hạn và điều kiện chuyển tài sản, phần vốn góp, cổ phần, trái phiếu của công ty được chuyển đổi thành tài sản, cổ phần, trái phiếu, phần vốn góp của công ty chuyển đổi; phương án sử dụng lao động; thời hạn thực hiện chuyển đổi.
 
 2. Quyết định chuyển đổi phải được gửi đến tất cả các chủ nợ và thông báo cho người lao động biết trong thời hạn mười lăm ngày, kể từ ngày thông qua quyết định.
 
@@ -3527,8 +3389,6 @@ _06/VBHN-VPQH · Chương VIII_
 2. Cơ quan đăng ký kinh doanh, cơ quan nhà nước có thẩm quyền có quyền yêu cầu doanh nghiệp tạm ngừng kinh doanh ngành, nghề kinh doanh có điều kiện khi phát hiện doanh nghiệp không có đủ điều kiện theo quy định của pháp luật.
 
 3. Trong thời gian tạm ngừng kinh doanh, doanh nghiệp phải nộp đủ số thuế còn nợ, tiếp tục thanh toán các khoản nợ, hoàn thành việc thực hiện hợp đồng đã ký với khách hàng và người lao động, trừ trường hợp doanh nghiệp chủ nợ, khách hàng và người lao động có thỏa thuận khác.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 157. Các trường hợp và điều kiện giải thể doanh nghiệp
 
@@ -3570,7 +3430,7 @@ e) Họ, tên, chữ ký của người đại diện theo pháp luật của do
 
 Đối với trường hợp mà pháp luật yêu cầu phải đăng báo thì quyết định giải thể doanh nghiệp phải được đăng ít nhất trên một tờ báo viết hoặc báo điện tử trong ba số liên tiếp.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 Quyết định giải thể phải được gửi cho các chủ nợ kèm theo thông báo về phương án giải quyết nợ. Thông báo phải có tên, địa chỉ của chủ nợ; số nợ, thời hạn, địa điểm và phương thức thanh toán số nợ đó; cách thức và thời hạn giải quyết khiếu nại của chủ nợ.
+Quyết định giải thể phải được gửi cho các chủ nợ kèm theo thông báo về phương án giải quyết nợ. Thông báo phải có tên, địa chỉ của chủ nợ; số nợ, thời hạn, địa điểm và phương thức thanh toán số nợ đó; cách thức và thời hạn giải quyết khiếu nại của chủ nợ.
 
 4. Các khoản nợ của doanh nghiệp được thanh toán theo thứ tự sau đây:
 
@@ -3599,8 +3459,6 @@ Kể từ khi có quyết định giải thể doanh nghiệp, nghiêm cấm doa
 3. Chuyển các khoản nợ không có bảo đảm thành các khoản nợ có bảo đảm bằng tài sản của doanh nghiệp.
 
 4. Ký kết hợp đồng mới không phải là hợp đồng nhằm thực hiện giải thể doanh nghiệp.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 5. Cầm cố, thế chấp, tặng cho, cho thuê tài sản.
 
@@ -3640,8 +3498,6 @@ _06/VBHN-VPQH · Chương IX_
 
 a) Đánh giá lại theo định kỳ hoặc theo yêu cầu của hiệp hội doanh nghiệp các điều kiện kinh doanh thuộc quyền quản lý nhà nước; kiến nghị bãi bỏ các điều kiện kinh doanh không còn cần thiết; sửa đổi các điều kiện kinh doanh bất hợp lý; trình Chính phủ ban hành điều kiện kinh doanh mới bảo đảm yêu cầu thực hiện nhiệm vụ quản lý nhà nước được phân công;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 b) Hướng dẫn thực hiện pháp luật về điều kiện kinh doanh; kiểm tra, thanh tra, xử lý vi phạm việc chấp hành các điều kiện kinh doanh thuộc thẩm quyền quản lý nhà nước;
 
 c) Tuyên truyền, phổ biến các văn bản pháp luật;
@@ -3669,8 +3525,6 @@ _06/VBHN-VPQH · Chương IX_
 1. Cơ quan đăng ký kinh doanh có nhiệm vụ và quyền hạn sau đây:
 
 a) Giải quyết việc đăng ký kinh doanh và cấp Giấy chứng nhận đăng ký kinh doanh theo quy định của pháp luật;
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 b) Xây dựng, quản lý hệ thống thông tin doanh nghiệp; cung cấp thông tin cho cơ quan nhà nước, tổ chức và cá nhân có yêu cầu theo quy định của pháp luật;
 
@@ -3712,8 +3566,6 @@ d) Không hoạt động tại trụ sở đăng ký trong thời hạn sáu th�
 
 đ) Không báo cáo về hoạt động kinh doanh của doanh nghiệp với cơ quan đăng ký kinh doanh trong mười hai tháng liên tục;
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
-
 e) Ngừng hoạt động kinh doanh một năm liên tục mà không thông báo với cơ quan đăng ký kinh doanh;
 
 g) Doanh nghiệp không gửi báo cáo theo quy định tại điểm c khoản 1 Điều 163 của Luật này đến cơ quan đăng ký kinh doanh trong thời hạn ba tháng, kể từ ngày có yêu cầu bằng văn bản;
@@ -3750,7 +3602,7 @@ Doanh nghiệp nhà nước trực tiếp phục vụ quốc phòng, an ninh ho�
 
 Điều 2 của Luật số 37/2013/QH13 sửa đổi, bổ sung Điều 170 của Luật doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 8 năm 2013 quy định như sau:
 
-“Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2013.” CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
+“Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2013.”
 
 ##### Điều 168. Thực hiện quyền chủ sở hữu vốn của Nhà nước tại doanh nghiệp
 
@@ -3790,7 +3642,7 @@ Luật này có hiệu lực
 
 Khoản này được sửa đổi, bổ sung theo quy định tại Điều 1 của Luật số 37/2013/QH13 sửa đổi, bổ sung Điều 170 của Luật doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 8 năm 2013.
 
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013 a)4 Đăng ký lại để tổ chức quản lý, hoạt động theo quy định của Luật này và pháp luật có liên quan.
+a)4 Đăng ký lại để tổ chức quản lý, hoạt động theo quy định của Luật này và pháp luật có liên quan.
 
 Doanh nghiệp có vốn đầu tư nước ngoài được thành lập trước ngày 01 tháng 7 năm 2006, đã hết thời hạn hoạt động theo quy định tại Giấy phép đầu tư sau ngày 01 tháng 7 năm 2006, chưa thực hiện thủ tục giải thể doanh nghiệp và có đề nghị được tiếp tục hoạt động phải đăng ký lại trước ngày 01 tháng 02 năm 2014 theo các điều kiện do Chính phủ quy định. Trong trường hợp này, việc đăng ký lại có hiệu lực kể từ ngày hết hạn hoạt động ghi trên Giấy phép đầu tư;
 
@@ -3811,8 +3663,6 @@ Hộ kinh doanh có quy mô nhỏ thực hiện đăng ký kinh doanh và hoạt
 Điểm này được sửa đổi, bổ sung lần thứ nhất theo quy định tại Điều 3 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009 như sau:
 
 “a) Đăng ký lại và tổ chức quản lý, hoạt động theo quy định của Luật này và pháp luật có liên quan; việc đăng ký lại được thực hiện trong thời hạn năm năm, kể từ ngày Luật này có hiệu lực;” Điểm này được sửa đổi, bổ sung lần thứ hai theo quy định tại Điều 1 của Luật số 37/2013/QH13 sửa đổi, bổ sung Điều 170 của Luật doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 8 năm 2013.
-
-CÔNG BÁO/Số 461 + 462/Ngày 07-8-2013
 
 ##### Điều 171. Hiệu lực thi hành
 
@@ -3843,8 +3693,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -274,8 +274,6 @@ fetched_at: 2026-12-13T06:05:45.411223798+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:01:57 +07:00 CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -304,7 +302,7 @@ Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam số 66/2006/QH11.” CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam số 66/2006/QH11.”
 
 ##### Điều 2. Đối tượng áp dụng
 
@@ -348,8 +346,6 @@ _09/VBHN-VPQH · Chương I_
 
 bảo đảm yêu cầu quốc phòng, an ninh và khai thác có hiệu quả tiềm năng về hàng không phục vụ phát triển kinh tế - xã hội của đất nước.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Phù hợp với chiến lược phát triển kinh tế - xã hội của đất nước và chiến lược, quy hoạch, kế hoạch phát triển giao thông vận tải; phát triển đồng bộ cảng hàng không, sân bay, hoạt động bay, phương tiện vận tải và các nguồn lực khác;
 
 bảo vệ môi trường và phát triển bền vững.
@@ -383,8 +379,6 @@ _09/VBHN-VPQH · Chương I_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 8. Nội dung quản lý nhà nước về hàng không dân dụng4
 
@@ -422,8 +416,6 @@ tổ chức và bảo đảm an ninh, an toàn chuyến bay chuyên cơ, chuyế
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 15. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động hàng không dân dụng.
 
 ##### Điều 9. Trách nhiệm quản lý nhà nước về hàng không dân dụng
@@ -453,8 +445,6 @@ e) Ban hành hoặc công nhận áp dụng quy trình, tiêu chuẩn cơ sở c
 g) Công bố, phát hành trong nước và quốc tế thông tin, thông báo liên quan đến hoạt động hàng không dân dụng;
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 h) Thực hiện thanh tra chuyên ngành hàng không dân dụng.
 
@@ -490,7 +480,7 @@ g) Thực hiện nhiệm vụ và quyền hạn khác theo quy định của ph�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 2.7 Cơ quan thực hiện nhiệm vụ quản lý nhà nước chuyên ngành hàng không dân dụng tổ chức thanh tra hàng không thực hiện chức năng thanh tra theo quy định tại khoản 1 Điều này.
+2.7 Cơ quan thực hiện nhiệm vụ quản lý nhà nước chuyên ngành hàng không dân dụng tổ chức thanh tra hàng không thực hiện chức năng thanh tra theo quy định tại khoản 1 Điều này.
 
 3. Thanh tra hàng không được trang bị đồng phục, phù hiệu và phương tiện cần thiết.
 
@@ -532,8 +522,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 7. Doanh nghiệp quyết định mức giá dịch vụ quy định tại điểm b khoản 3 và điểm a khoản 4 Điều này trong khung giá do Bộ Giao thông vận tải quy định, thực hiện kê khai giá với Bộ Giao thông vận tải.
 
 8. Doanh nghiệp quyết định mức giá dịch vụ quy định tại điểm b khoản 4 Điều này và thực hiện niêm yết giá theo quy định.
@@ -568,8 +556,6 @@ l) Can thiệp bất hợp pháp vào hoạt động hàng không dân dụng;
 
 m) Đưa vũ khí, chất cháy, chất nổ, các vật phẩm nguy hiểm khác lên tàu bay, vào cảng hàng không, sân bay và các khu vực hạn chế khác trái quy định;
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 n) Phá hủy, gây hư hại, làm biến dạng, di chuyển vật đánh dấu, vật ngăn cách, vật ghi tín hiệu, vật bảo vệ tại cảng hàng không, sân bay; làm hư hại các ký hiệu, thiết bị nhận biết cảng hàng không, sân bay;
 
 o) Đe dọa, uy hiếp an toàn bay, gây nguy hiểm đến tính mạng, sức khỏe, tài sản của người khác trong tàu bay;
@@ -601,8 +587,6 @@ c) Phù hợp tiêu chuẩn kỹ thuật do cơ quan nhà nước có thẩm quy
 4. Tàu bay thuộc sở hữu của tổ chức, cá nhân Việt Nam và do tổ chức, cá nhân Việt Nam khai thác phải đăng ký mang quốc tịch Việt Nam, trong trường hợp là cá nhân thì cá nhân phải thường trú tại Việt Nam.
 
 5. Tàu bay thuộc sở hữu của tổ chức, cá nhân nước ngoài do tổ chức, cá nhân Việt Nam thuê theo hình thức thuê không có tổ bay, thuê mua được đăng ký mang quốc tịch Việt Nam theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 6. Sổ đăng bạ tàu bay Việt Nam được mở công khai và ghi các thông tin về đăng ký quốc tịch tàu bay. Tổ chức, cá nhân có quyền yêu cầu được cấp trích lục hoặc bản sao từ Sổ đăng bạ tàu bay Việt Nam và phải nộp lệ phí.
 
@@ -648,8 +632,6 @@ _09/VBHN-VPQH · Chương II > Mục 2_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 a) Tàu bay phù hợp với Giấy chứng nhận loại tương ứng;
 
 b) Có đầy đủ trang bị, thiết bị bảo đảm an toàn;
@@ -690,7 +672,7 @@ _09/VBHN-VPQH · Chương II > Mục 2_
 
 1. Việc thiết kế, sản xuất, sửa chữa, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam phải Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 bảo đảm tuân thủ tiêu chuẩn do cơ quan nhà nước có thẩm quyền ban hành hoặc công nhận.
+bảo đảm tuân thủ tiêu chuẩn do cơ quan nhà nước có thẩm quyền ban hành hoặc công nhận.
 
 2. Cơ sở thiết kế, sản xuất, sửa chữa, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam phải có giấy phép do Bộ Giao thông vận tải cấp. Người đề nghị cấp giấy phép phải nộp lệ phí.
 
@@ -715,8 +697,6 @@ Khí cầu là thiết bị bay mà lực nâng được tạo bởi chất khí
 Mô hình bay bao gồm các loại tàu lượn được mô phỏng theo hình dáng, kiểu cách các loại máy bay, được gắn động cơ, được điều khiển bằng vô tuyến hoặc chương trình lập sẵn; các loại dù bay và diều bay có hoặc không có người điều khiển, trừ các loại diều bay dân gian.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 #### Mục 3. KHAI THÁC TÀU BAY
 
@@ -763,8 +743,6 @@ _09/VBHN-VPQH · Chương II > Mục 3_
 4. Bảo đảm mỗi tàu bay khi khai thác có đủ thành viên tổ bay được huấn luyện thành thạo cho các loại hình khai thác.
 
 5. Tuân thủ các yêu cầu về bảo dưỡng, sửa chữa tàu bay.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 6. Thực hiện đúng quy định trong Giấy chứng nhận người khai thác tàu bay, kể cả trong trường hợp sử dụng dịch vụ và nhân lực theo hợp đồng hỗ trợ khai thác, bảo dưỡng tàu bay.
 
@@ -814,7 +792,7 @@ _09/VBHN-VPQH · Chương II > Mục 3_
 
 1. Bộ trưởng Bộ Giao thông vận tải quy định về khai thác tàu bay, điều kiện, thủ tục và trình tự cấp Giấy chứng nhận người khai thác tàu bay, Giấy phép sử dụng Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 thiết bị vô tuyến điện trên tàu bay; yêu cầu bảo vệ môi trường đối với tàu bay và động cơ tàu bay, trừ trường hợp quy định tại khoản 2 Điều này.
+thiết bị vô tuyến điện trên tàu bay; yêu cầu bảo vệ môi trường đối với tàu bay và động cơ tàu bay, trừ trường hợp quy định tại khoản 2 Điều này.
 
 2. Bộ trưởng Bộ Quốc phòng quy định về khai thác tàu bay không người lái và phương tiện bay siêu nhẹ.
 
@@ -850,7 +828,7 @@ Việc đăng ký các quyền đối với tàu bay quy định tại khoản 1
 
 4. Việc chuyển đăng ký các quyền đối với tàu bay từ Việt Nam ra nước ngoài phải được sự đồng ý của những người có các quyền đó, trừ trường hợp tàu bay bị Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 bán để thi hành bản án, quyết định của Tòa án hoặc quyết định của Trọng tài đã có hiệu lực pháp luật.
+bán để thi hành bản án, quyết định của Tòa án hoặc quyết định của Trọng tài đã có hiệu lực pháp luật.
 
 ##### Điều 30. Chuyển quyền sở hữu tàu bay
 
@@ -893,8 +871,6 @@ d) Có bản án, quyết định của Tòa án hoặc quyết định của Tr
 đ) Theo đề nghị của người nhận thế chấp tàu bay.
 
 7. Trong trường hợp tàu bay thế chấp bị mất tích hoặc hư hỏng đã được bảo hiểm thì người nhận thế chấp đã đăng ký thế chấp được hưởng số tiền bảo hiểm đó.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 33. Thanh toán tiền công cứu hộ, giữ gìn tàu bay
 
@@ -939,8 +915,6 @@ a) Thuê, cho thuê tàu bay có tổ bay;
 b) Thuê, cho thuê tàu bay không có tổ bay.
 
 3. Hợp đồng thuê, cho thuê tàu bay phải được lập thành văn bản.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 36. Thuê, cho thuê tàu bay có tổ bay
 
@@ -988,8 +962,6 @@ g) Thỏa thuận về việc mua bảo hiểm trách nhiệm dân sự đối v
 
 h) Tổ chức chịu trách nhiệm khai thác, bảo dưỡng tàu bay theo Giấy chứng nhận người khai thác tàu bay.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Tổ chức, cá nhân Việt Nam thuê, cho thuê tàu bay phải cung cấp bản sao hợp đồng thuê, cho thuê và các tài liệu có liên quan theo yêu cầu để xem xét chấp thuận; Bộ Giao thông vận tải có trách nhiệm trả lời trong thời hạn bảy ngày làm việc, kể từ ngày nhận đủ các tài liệu này.
 
 3. Thủ tục chấp thuận quy định tại khoản 1 Điều này không áp dụng đối với việc thuê tàu bay có thời hạn không quá bảy ngày liên tục trong các trường hợp sau đây:
@@ -1022,8 +994,6 @@ c) Yêu cầu đối với thành viên tổ bay;
 
 d) Quy định liên quan đến lắp đặt và sử dụng thiết bị vô tuyến điện trên tàu bay.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 #### Mục 6. ĐÌNH CHỈ THỰC HIỆN CHUYẾN BAY, TẠM GIỮ, BẮT GIỮ TÀU BAY
 
 ##### Điều 41. Đình chỉ thực hiện chuyến bay
@@ -1052,7 +1022,7 @@ d) Các trường hợp khác theo quyết định của cơ quan nhà nước c
 
 _09/VBHN-VPQH · Chương II > Mục 6_
 
-1. Tàu bay đang bay trong lãnh thổ Việt Nam có thể bị yêu cầu hạ cánh tại cảng hàng không, sân bay khi chuyến bay có dấu hiệu bị uy hiếp an toàn hàng không, CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 an ninh hàng không hoặc trong các trường hợp khác theo yêu cầu của cơ quan nhà nước có thẩm quyền.
+1. Tàu bay đang bay trong lãnh thổ Việt Nam có thể bị yêu cầu hạ cánh tại cảng hàng không, sân bay khi chuyến bay có dấu hiệu bị uy hiếp an toàn hàng không, an ninh hàng không hoặc trong các trường hợp khác theo yêu cầu của cơ quan nhà nước có thẩm quyền.
 
 2. Trường hợp phát hiện chuyến bay có dấu hiệu bị uy hiếp an toàn hàng không, an ninh hàng không, Giám đốc Cảng vụ hàng không có quyền quyết định yêu cầu tàu bay hạ cánh tại cảng hàng không, sân bay; quyết định này có hiệu lực ngay.
 
@@ -1079,8 +1049,6 @@ d) Vi phạm các quy định của pháp luật liên quan đến tổ bay, hà
 đ) Các trường hợp khác theo quyết định của cơ quan nhà nước có thẩm quyền.
 
 2. Trong trường hợp phát hiện hành vi vi phạm quy định tại các điểm a, b, c và d khoản 1 Điều này, Giám đốc Cảng vụ hàng không hoặc Thanh tra hàng không có quyền tạm giữ tàu bay. Quyết định tạm giữ tàu bay có hiệu lực ngay và phải được gửi cho người chỉ huy tàu bay, người khai thác tàu bay và các cơ quan, tổ chức hữu quan.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 3. Các cơ quan khác có thẩm quyền ra quyết định tạm giữ tàu bay thì quyết định đó có hiệu lực ngay. Quyết định tạm giữ tàu bay phải được gửi ngay sau đó cho Cảng vụ hàng không nơi tàu bay dự định khởi hành.
 
@@ -1116,8 +1084,6 @@ _09/VBHN-VPQH · Chương II > Mục 6_
 
 a) Phát hiện có dấu hiệu vi phạm chủ quyền, an ninh quốc gia, an ninh hàng không, an toàn hàng không;
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 b) Thành viên tổ bay, hành khách hoặc việc chuyên chở hành lý, hàng hóa, bưu gửi và các vật phẩm khác trong tàu bay vi phạm các quy định về xuất cảnh, nhập cảnh, hải quan, kiểm dịch.
 
 2. Người quyết định khám xét tàu bay có trách nhiệm thông báo cho người chỉ huy tàu bay và các cơ quan, tổ chức có liên quan trước khi khám xét.
@@ -1152,8 +1118,6 @@ Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm
 
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 ##### Điều 48. Khu vực lân cận cảng hàng không, sân bay
 
 _09/VBHN-VPQH · Chương III > Mục 1_
@@ -1184,7 +1148,7 @@ c) Thiên tai, dịch bệnh, ô nhiễm môi trường, tai nạn tàu bay và 
 
 5. Cảng hàng không, sân bay được mở lại sau khi các lý do quy định tại các khoản 2, 3 và 4 Điều này đã chấm dứt.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 6.16 Bộ Quốc phòng quyết định mở, đóng sân bay chuyên dùng sau khi thống nhất với Bộ Giao thông vận tải.
+6.16 Bộ Quốc phòng quyết định mở, đóng sân bay chuyên dùng sau khi thống nhất với Bộ Giao thông vận tải.
 
 Chính phủ quy định điều kiện, trình tự, thủ tục mở, đóng sân bay chuyên dùng.
 
@@ -1221,8 +1185,6 @@ b) Bảo đảm tiêu chuẩn kỹ thuật của cảng hàng không, sân bay v
 Khoản này được bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 2. Cảng hàng không, sân bay chỉ được khai thác sau khi Bộ Giao thông vận tải cấp Giấy chứng nhận khai thác cảng hàng không, sân bay.
 
@@ -1262,8 +1224,6 @@ _09/VBHN-VPQH · Chương III > Mục 1_
 
 1. Điều phối giờ cất cánh, hạ cánh tại cảng hàng không, sân bay là việc quản lý, phân bổ giờ cất cánh, hạ cánh của chuyến bay thực hiện vận chuyển hàng không thường lệ tại cảng hàng không, sân bay được công bố.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Bộ Giao thông vận tải thực hiện việc điều phối giờ cất cánh, hạ cánh tại cảng hàng không, sân bay theo các nguyên tắc sau đây:
 
 a) Trong phạm vi giới hạn khai thác của cảng hàng không, sân bay;
@@ -1298,7 +1258,7 @@ _09/VBHN-VPQH · Chương III > Mục 1_
 
 _09/VBHN-VPQH · Chương III > Mục 2_
 
-1. Quy hoạch cảng hàng không, sân bay phải căn cứ vào chiến lược phát triển kinh tế - xã hội, nhiệm vụ quốc phòng, an ninh, quy hoạch phát triển giao thông CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 vận tải, các ngành khác, địa phương và xu thế phát triển hàng không dân dụng quốc tế.
+1. Quy hoạch cảng hàng không, sân bay phải căn cứ vào chiến lược phát triển kinh tế - xã hội, nhiệm vụ quốc phòng, an ninh, quy hoạch phát triển giao thông vận tải, các ngành khác, địa phương và xu thế phát triển hàng không dân dụng quốc tế.
 
 2.18 Bộ Giao thông vận tải chủ trì, phối hợp với cơ quan liên quan lập quy hoạch tổng thể phát triển hệ thống cảng hàng không, sân bay toàn quốc trình Thủ tướng Chính phủ phê duyệt, trừ sân bay chuyên dùng.
 
@@ -1324,7 +1284,7 @@ b) Được dùng tài sản thuộc sở hữu của mình gắn liền với �
 
 Việc bán, cho thuê, thế chấp, bảo lãnh hoặc góp vốn bằng tài sản thuộc sở hữu của mình gắn liền với đất phải bảo đảm tài sản đó được sử dụng đúng mục đích, Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 phù hợp với quy hoạch, kế hoạch phát triển của cảng hàng không, sân bay và phải được sự chấp thuận của Bộ Giao thông vận tải.
+phù hợp với quy hoạch, kế hoạch phát triển của cảng hàng không, sân bay và phải được sự chấp thuận của Bộ Giao thông vận tải.
 
 Người mua tài sản được Cảng vụ hàng không tiếp tục cho thuê đất và phải sử dụng đất, các công trình trên đất theo đúng mục đích đã được xác định trong quy hoạch, không làm ảnh hưởng hoặc làm gián đoạn hoạt động của cảng hàng không, sân bay.
 
@@ -1355,8 +1315,6 @@ Cảng vụ hàng không 1.20 Cảng vụ hàng không là cơ quan trực thu�
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 3. Bộ trưởng Bộ Giao thông vận tải quy định cụ thể về tổ chức và hoạt động của Cảng vụ hàng không.
 
@@ -1392,7 +1350,7 @@ g) Sử dụng đất cảng hàng không, sân bay.
 
 7. Chuyển giao hoặc phối hợp với các cơ quan nhà nước có thẩm quyền để giải quyết vụ việc phát sinh tại cảng hàng không, sân bay.
 
-8. Đình chỉ thực hiện chuyến bay; yêu cầu tàu bay hạ cánh tại cảng hàng không, sân bay; khám xét, tạm giữ tàu bay; thực hiện lệnh bắt giữ tàu bay; đình chỉ CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 hoạt động của thành viên tổ bay không đáp ứng yêu cầu về an toàn hàng không, an ninh hàng không.
+8. Đình chỉ thực hiện chuyến bay; yêu cầu tàu bay hạ cánh tại cảng hàng không, sân bay; khám xét, tạm giữ tàu bay; thực hiện lệnh bắt giữ tàu bay; đình chỉ hoạt động của thành viên tổ bay không đáp ứng yêu cầu về an toàn hàng không, an ninh hàng không.
 
 9. Thu, quản lý, sử dụng phí, lệ phí tại cảng hàng không, sân bay theo quy định của pháp luật về phí, lệ phí.
 
@@ -1427,8 +1385,6 @@ a) Doanh nghiệp cảng hàng không;
 b) Doanh nghiệp cung cấp dịch vụ hàng không;
 
 c) Tổ chức, cá nhân cung cấp dịch vụ khác.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 2. Việc thành lập và hoạt động của tổ chức kinh doanh, hoạt động của cá nhân kinh doanh tại cảng hàng không, sân bay được thực hiện theo quy định của Luật này và pháp luật về doanh nghiệp, thương mại.
 
@@ -1470,8 +1426,6 @@ _09/VBHN-VPQH · Chương III > Mục 4_
 
 4. Báo cáo định kỳ hoặc theo yêu cầu của cơ quan nhà nước có thẩm quyền các số liệu về kế hoạch và kết quả sản xuất kinh doanh hàng năm, dài hạn và các số liệu thống kê về khai thác cảng hàng không, sân bay.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 5. Bố trí nơi làm việc cho các cơ quan quản lý nhà nước hoạt động thường xuyên tại cảng hàng không, sân bay theo yêu cầu của Cảng vụ hàng không.
 
 6. Các quyền và nghĩa vụ khác theo quy định của pháp luật về doanh nghiệp.
@@ -1509,8 +1463,6 @@ _09/VBHN-VPQH · Chương III > Mục 4_
 _09/VBHN-VPQH · Chương III > Mục 4_
 
 Doanh nghiệp vận chuyển hàng không có quyền tự do lựa chọn doanh nghiệp cung cấp dịch vụ hàng không tại cảng hàng không, sân bay, trừ trường hợp vì lý do an toàn hàng không, an ninh hàng không.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ### Chương IV. NHÂN VIÊN HÀNG KHÔNG
 
@@ -1550,8 +1502,6 @@ b) Chức danh, nhiệm vụ theo chức danh, tiêu chuẩn và thủ tục c�
 
 c) Tiêu chuẩn và chương trình đào tạo, huấn luyện của các cơ sở đào tạo, huấn luyện nghiệp vụ cho nhân viên hàng không.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Bộ Y tế chủ trì, phối hợp với Bộ Giao thông vận tải quy định tiêu chuẩn sức khỏe của nhân viên hàng không và cơ sở y tế giám định sức khỏe cho nhân viên hàng không.
 
 #### Mục 2. TỔ BAY
@@ -1588,7 +1538,7 @@ _09/VBHN-VPQH · Chương IV > Mục 2_
 
 2. Người chỉ huy tàu bay có quyền cao nhất trong tàu bay, chịu trách nhiệm bảo đảm an toàn hàng không, an ninh hàng không cho tàu bay, người và tài sản trong tàu bay trong thời gian tàu bay đang bay.
 
-Tàu bay được coi là đang bay kể từ thời điểm mà tất cả các cánh cửa ngoài được đóng lại sau khi hoàn thành xếp tải đến thời điểm mà bất kỳ cửa ngoài nào được mở ra để dỡ tải; trong trường hợp hạ cánh bắt buộc, tàu bay được coi là đang CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 bay cho đến khi cơ quan nhà nước có thẩm quyền đảm nhận trách nhiệm đối với tàu bay, người và tài sản trong tàu bay.
+Tàu bay được coi là đang bay kể từ thời điểm mà tất cả các cánh cửa ngoài được đóng lại sau khi hoàn thành xếp tải đến thời điểm mà bất kỳ cửa ngoài nào được mở ra để dỡ tải; trong trường hợp hạ cánh bắt buộc, tàu bay được coi là đang bay cho đến khi cơ quan nhà nước có thẩm quyền đảm nhận trách nhiệm đối với tàu bay, người và tài sản trong tàu bay.
 
 ##### Điều 75. Quyền của người chỉ huy tàu bay
 
@@ -1624,8 +1574,6 @@ i) Các hành vi vi phạm thuần phong, mỹ tục của dân tộc, vi phạm
 
 5. Quyết định việc xả nhiên liệu, thả hành lý, hàng hóa hoặc các đồ vật khác từ tàu bay theo quy định tại Điều 88 của Luật này.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 6. Ra mệnh lệnh cần thiết đối với mọi người trong tàu bay và tiếp tục thực hiện nhiệm vụ, quyền hạn cho đến khi cơ quan nhà nước có thẩm quyền đảm nhận trách nhiệm đối với tàu bay, người và tài sản trong tàu bay trong trường hợp hạ cánh bắt buộc.
 
 7. Thực hiện các công việc sau đây trong trường hợp không nhận được chỉ thị hoặc chỉ thị không rõ ràng của người khai thác tàu bay và phải thông báo ngay cho người khai thác tàu bay:
@@ -1660,8 +1608,6 @@ _09/VBHN-VPQH · Chương IV > Mục 2_
 
 4. Khi thành viên tổ bay ngừng làm việc vì lý do an toàn hàng không, an ninh hàng không theo quyết định của người chỉ huy tàu bay thì hợp đồng lao động của thành viên tổ bay đó không bị chấm dứt. Người khai thác tàu bay phải chịu các chi phí hợp lý phát sinh từ việc này.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 5. Hợp đồng lao động bị chấm dứt tại thời điểm theo thỏa thuận ghi trong hợp đồng; trường hợp hợp đồng lao động hết hạn khi thành viên tổ bay đang thực hiện nhiệm vụ thì thời điểm chấm dứt hợp đồng lao động là thời điểm kết thúc nhiệm vụ.
 
 6. Trong trường hợp người khai thác tàu bay thông báo đơn phương chấm dứt hợp đồng lao động khi thành viên tổ bay đang thực hiện nhiệm vụ thì thời điểm thông báo được xác định là thời điểm kết thúc nhiệm vụ.
@@ -1694,7 +1640,7 @@ Khu vực bay phục vụ hoạt động hàng không chung là khu vực trên 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 3.22 Bộ Giao thông vận tải quản lý việc tổ chức khai thác đường hàng không, vùng trời sân bay dân dụng, khu vực bay phục vụ hoạt động hàng không chung trong vùng trời Việt Nam và vùng thông báo bay do Việt Nam quản lý. Việc tổ chức khai thác vùng trời sân bay dùng chung dân dụng và quân sự, khu vực bay phục vụ hoạt động hàng không chung phải có ý kiến thống nhất bằng văn bản của Bộ Quốc phòng.
+3.22 Bộ Giao thông vận tải quản lý việc tổ chức khai thác đường hàng không, vùng trời sân bay dân dụng, khu vực bay phục vụ hoạt động hàng không chung trong vùng trời Việt Nam và vùng thông báo bay do Việt Nam quản lý. Việc tổ chức khai thác vùng trời sân bay dùng chung dân dụng và quân sự, khu vực bay phục vụ hoạt động hàng không chung phải có ý kiến thống nhất bằng văn bản của Bộ Quốc phòng.
 
 4. Quy định tại khoản 1 Điều này cũng được áp dụng đối với tàu bay công vụ.
 
@@ -1725,8 +1671,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 16 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 b) Bộ Quốc phòng cấp phép bay cho chuyến bay của tàu bay quân sự của Việt Nam, nước ngoài thực hiện hoạt động bay dân dụng tại Việt Nam; chuyến bay của tàu bay không người lái, phương tiện bay siêu nhẹ; chuyến bay thực hiện ngoài đường hàng không;
 
@@ -1761,8 +1705,6 @@ Việt Nam
 a) Bay theo đúng hành trình, đường hàng không, khu vực bay, điểm vào, điểm ra được phép;
 
 b) Duy trì liên lạc liên tục với các cơ sở cung cấp dịch vụ không lưu; tuân thủ sự điều hành, kiểm soát và hướng dẫn của cơ sở cung cấp dịch vụ không lưu;
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 c) Hạ cánh, cất cánh tại các cảng hàng không, sân bay được chỉ định trong phép bay, trừ trường hợp hạ cánh bắt buộc, hạ cánh khẩn cấp;
 
@@ -1799,8 +1741,6 @@ Trong trường hợp đặc biệt vì lý do quốc phòng, an ninh, Bộ Qu�
 _09/VBHN-VPQH · Chương V > Mục 1_
 
 1. Khu vực nguy hiểm là khu vực trên không có kích thước xác định mà tại đó hoạt động bay có thể bị nguy hiểm vào thời gian xác định.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 2. Khu vực nguy hiểm và chế độ bay trong khu vực nguy hiểm do Bộ Quốc phòng xác định và thông báo cho Bộ Giao thông vận tải.
 
@@ -1840,8 +1780,6 @@ a) Bảo đảm yêu cầu về quốc phòng, an ninh, an toàn và hiệu qu�
 
 b) Tuân theo quy định của Luật này khi hoạt động bay trong đường hàng không, vùng trời sân bay dân dụng, khu vực bay phục vụ hoạt động hàng không chung trong vùng trời Việt Nam và vùng thông báo bay do Việt Nam quản lý;
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 c) Thực hiện hoạt động nghiệp vụ và giải quyết các vấn đề phát sinh trong phạm vi nhiệm vụ, quyền hạn của mình.
 
 2. Nội dung phối hợp trong quản lý hoạt động bay bao gồm:
@@ -1872,8 +1810,6 @@ Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Quốc phòng c
 
 Khoản này được bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 4. Không được xây dựng trường bắn làm mất an toàn hàng không và bố trí hướng bắn của trường bắn cắt đường hàng không.
 
 5.26 Khi cấp phép xây dựng công trình tại các khu vực quy định tại khoản 2 Điều này, cơ quan có thẩm quyền cấp phép xây dựng phải tuân thủ quy định về độ cao công trình liên quan đến bề mặt giới hạn chướng ngại vật hàng không.
@@ -1901,8 +1837,6 @@ Khoản này được bổ sung theo quy định tại khoản 19 Điều 1 củ
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Cụm từ “Bộ Bưu chính, viễn thông” được thay thế bằng cụm từ “Bộ Thông tin và Truyền thông” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 #### Mục 2. BẢO ĐẢM HOẠT ĐỘNG BAY29
 
@@ -1937,8 +1871,6 @@ _09/VBHN-VPQH · Chương V > Mục 2_
 Tên của Mục này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 3. Cơ sở cung cấp dịch vụ không lưu có trách nhiệm phối hợp với các đơn vị có liên quan để quản lý, điều hành hoạt động bay dân dụng.
 
@@ -1978,8 +1910,6 @@ _09/VBHN-VPQH · Chương V > Mục 2_
 
 7. Các quyền và nghĩa vụ khác theo quy định của pháp luật về doanh nghiệp.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 ##### Điều 99. Quyền và nghĩa vụ của doanh nghiệp tham gia cung cấp dịch vụ thông tin, dẫn đường, giám sát, dịch vụ khí tượng, dịch vụ thông báo tin tức hàng không, dịch vụ tìm kiếm, cứu nạn
 
 _09/VBHN-VPQH · Chương V > Mục 2_
@@ -2016,7 +1946,7 @@ _09/VBHN-VPQH · Chương V > Mục 3_
 
 1. Cơ sở cung cấp dịch vụ không lưu có trách nhiệm phối hợp với cơ sở cung cấp dịch vụ tìm kiếm, cứu nạn áp dụng mọi biện pháp cần thiết và kịp thời để trợ giúp tàu bay, hành khách, tổ bay và tài sản khi tàu bay lâm nguy, lâm nạn.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 2.31 Trong trường hợp tàu bay lâm nguy, lâm nạn tại cảng hàng không, sân bay và khu vực lân cận cảng hàng không, sân bay, Cơ quan thực hiện nhiệm vụ quản lý nhà nước chuyên ngành hàng không dân dụng phối hợp với Ủy ban nhân dân các cấp tiến hành tìm kiếm, cứu nạn người, tàu bay và tài sản.
+2.31 Trong trường hợp tàu bay lâm nguy, lâm nạn tại cảng hàng không, sân bay và khu vực lân cận cảng hàng không, sân bay, Cơ quan thực hiện nhiệm vụ quản lý nhà nước chuyên ngành hàng không dân dụng phối hợp với Ủy ban nhân dân các cấp tiến hành tìm kiếm, cứu nạn người, tàu bay và tài sản.
 
 3.32 Trong trường hợp tàu bay lâm nguy, lâm nạn ngoài khu vực quy định tại khoản 2 Điều này, Ủy ban Quốc gia tìm kiếm cứu nạn chủ trì, phối hợp với Bộ Giao thông vận tải, bộ, ngành liên quan, Ủy ban nhân dân các cấp và các cơ quan, tổ chức khác tiến hành tìm kiếm, cứu nạn người, tàu bay và tài sản.
 
@@ -2043,8 +1973,6 @@ _09/VBHN-VPQH · Chương V > Mục 3_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 #### Mục 4. ĐIỀU TRA SỰ CỐ, TAI NẠN TÀU BAY
 
@@ -2076,7 +2004,7 @@ _09/VBHN-VPQH · Chương V > Mục 4_
 
 _09/VBHN-VPQH · Chương V > Mục 4_
 
-1. Khi xảy ra sự cố tàu bay trong lãnh thổ Việt Nam hoặc vùng thông báo bay do Việt Nam quản lý thì tùy theo tính chất của vụ việc, Bộ Giao thông vận tải thực CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 hiện trách nhiệm báo cáo theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+1. Khi xảy ra sự cố tàu bay trong lãnh thổ Việt Nam hoặc vùng thông báo bay do Việt Nam quản lý thì tùy theo tính chất của vụ việc, Bộ Giao thông vận tải thực hiện trách nhiệm báo cáo theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
 2. Khi xảy ra tai nạn tàu bay trong lãnh thổ Việt Nam hoặc vùng thông báo bay do Việt Nam quản lý, Bộ Giao thông vận tải có trách nhiệm báo cáo cho Tổ chức hàng không dân dụng quốc tế và thông báo cho quốc gia đăng ký tàu bay, quốc gia của người khai thác tàu bay, quốc gia sản xuất tàu bay, quốc gia thiết kế tàu bay và các quốc gia có liên quan khác theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
@@ -2107,8 +2035,6 @@ _09/VBHN-VPQH · Chương V > Mục 4_
 a) Lên tàu bay để làm rõ các tình tiết của sự cố, tai nạn;
 
 b) Kiểm tra, khám nghiệm tàu bay, trang bị, thiết bị, tài sản trong tàu bay bị sự cố, tai nạn và tàu bay, tài sản có liên quan;
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 c) Ủy quyền cho cơ quan, tổ chức có đủ khả năng tiến hành nghiên cứu và thực hiện các công việc liên quan đến việc điều tra sự cố, tai nạn tàu bay;
 
@@ -2142,7 +2068,7 @@ _09/VBHN-VPQH · Chương V > Mục 4_
 
 _09/VBHN-VPQH · Chương VI > Mục 1_
 
-1. Vận chuyển hàng không là việc vận chuyển hành khách, hành lý, hàng hóa, CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 bưu gửi33 bằng đường hàng không. Vận chuyển hàng không bao gồm vận chuyển hàng không thường lệ và vận chuyển hàng không không thường lệ.
+1. Vận chuyển hàng không là việc vận chuyển hành khách, hành lý, hàng hóa, bưu gửi33 bằng đường hàng không. Vận chuyển hàng không bao gồm vận chuyển hàng không thường lệ và vận chuyển hàng không không thường lệ.
 
 Vận chuyển hàng không thường lệ là việc vận chuyển bằng đường hàng không bao gồm các chuyến bay được thực hiện đều đặn, theo lịch bay được công bố và được mở công khai cho công chúng sử dụng.
 
@@ -2180,7 +2106,7 @@ b) Người đại diện theo pháp luật của doanh nghiệp là công dân 
 
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 4a.34 Doanh nghiệp được cấp Giấy phép kinh doanh vận chuyển hàng không có nghĩa vụ sau đây:
+4a.34 Doanh nghiệp được cấp Giấy phép kinh doanh vận chuyển hàng không có nghĩa vụ sau đây:
 
 a) Công bố nội dung Giấy phép kinh doanh vận chuyển hàng không;
 
@@ -2214,7 +2140,7 @@ _09/VBHN-VPQH · Chương VI > Mục 2_
 
 Khoản này được bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 2.36 Hãng hàng không kinh doanh vận chuyển hàng không trong phạm vi quyền vận chuyển hàng không do Bộ Giao thông vận tải cấp; không được mua, bán quyền vận chuyển hàng không, thực hiện các hành vi hạn chế cạnh tranh bị cấm hoặc cạnh tranh không lành mạnh; không được sử dụng thương hiệu, bao gồm tên thương mại và nhãn hiệu gây nhầm lẫn với hãng hàng không khác; không được nhượng hoặc nhận quyền kinh doanh vận chuyển hàng không.
+Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 2.36 Hãng hàng không kinh doanh vận chuyển hàng không trong phạm vi quyền vận chuyển hàng không do Bộ Giao thông vận tải cấp; không được mua, bán quyền vận chuyển hàng không, thực hiện các hành vi hạn chế cạnh tranh bị cấm hoặc cạnh tranh không lành mạnh; không được sử dụng thương hiệu, bao gồm tên thương mại và nhãn hiệu gây nhầm lẫn với hãng hàng không khác; không được nhượng hoặc nhận quyền kinh doanh vận chuyển hàng không.
 
 3. Hãng hàng không thực hiện các hoạt động xúc tiến thương mại và kinh doanh vận chuyển hàng không sau khi được Bộ Giao thông vận tải cấp quyền vận chuyển hàng không.
 
@@ -2246,8 +2172,6 @@ a) Vi phạm nghiêm trọng các quy định của pháp luật về bảo đ�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 b) Không bắt đầu khai thác quyền vận chuyển hàng không trong thời hạn mười hai tháng, kể từ ngày được cấp;
 
 c) Ngừng khai thác quyền vận chuyển hàng không mười hai tháng liên tục;
@@ -2278,7 +2202,7 @@ _09/VBHN-VPQH · Chương VI > Mục 2_
 
 2. Quyền vận chuyển hàng không nội địa được cấp cho các hãng hàng không Việt Nam căn cứ vào nhu cầu của thị trường, khả năng của hãng hàng không, sự phát triển cân đối mạng đường bay và mục tiêu phát triển kinh tế - xã hội của đất nước.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 3.37 Bộ Giao thông vận tải chỉ định hãng hàng không Việt Nam khai thác đường bay đến các vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng núi, vùng sâu, vùng xa có nhu cầu thiết yếu về vận chuyển hàng không công cộng.
+3.37 Bộ Giao thông vận tải chỉ định hãng hàng không Việt Nam khai thác đường bay đến các vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng núi, vùng sâu, vùng xa có nhu cầu thiết yếu về vận chuyển hàng không công cộng.
 
 4. Hãng hàng không nước ngoài được tham gia vận chuyển hàng không nội địa khi được Bộ trưởng Bộ Giao thông vận tải cho phép trong các trường hợp sau đây:
 
@@ -2312,7 +2236,7 @@ _09/VBHN-VPQH · Chương VI > Mục 2_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 27 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 hợp người vận chuyển đầu tiên đã nhận trách nhiệm đối với toàn bộ hành trình vận chuyển.
+hợp người vận chuyển đầu tiên đã nhận trách nhiệm đối với toàn bộ hành trình vận chuyển.
 
 3. Trong trường hợp vận chuyển hành lý, hàng hóa thì hành khách hoặc người gửi hàng có quyền khởi kiện người vận chuyển đầu tiên; hành khách hoặc người nhận hàng có quyền khởi kiện người vận chuyển cuối cùng; mỗi người vận chuyển có quyền khởi kiện người vận chuyển đã thực hiện việc vận chuyển mà trong quá trình đó đã xảy ra mất mát, thiếu hụt, hư hỏng hoặc vận chuyển chậm. Những người vận chuyển này phải chịu trách nhiệm liên đới đối với hành khách hoặc người gửi hàng, người nhận hàng.
 
@@ -2340,7 +2264,7 @@ Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm
 
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 xuất cảnh, hải quan, kiểm dịch như tại điểm quá cảnh quốc tế, trừ trường hợp pháp luật có quy định khác.
+xuất cảnh, hải quan, kiểm dịch như tại điểm quá cảnh quốc tế, trừ trường hợp pháp luật có quy định khác.
 
 ##### Điều 121. Báo cáo và cung cấp số liệu thống kê
 
@@ -2375,8 +2299,6 @@ b) Quyền kiểm soát pháp lý thuộc về quốc gia nơi đặt trụ sở
 2. Hãng hàng không nước ngoài mở văn phòng đại diện, văn phòng bán vé phải gửi hồ sơ đến Bộ Giao thông vận tải. Hồ sơ bao gồm:
 
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 a) Đơn đề nghị cấp Giấy phép mở văn phòng đại diện, văn phòng bán vé;
 
@@ -2415,8 +2337,6 @@ _09/VBHN-VPQH · Chương VI > Mục 2_
 1. Hoạt động đúng mục đích, phạm vi và thời hạn được quy định trong Giấy phép mở văn phòng đại diện, văn phòng bán vé.
 
 2. Thuê trụ sở, thuê, mua các phương tiện, vật dụng cần thiết cho hoạt động của văn phòng.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 3. Tuyển dụng lao động là người Việt Nam, người nước ngoài để làm việc tại văn phòng theo quy định của pháp luật Việt Nam về lao động.
 
@@ -2462,8 +2382,6 @@ Cụm từ “giá cước” được thay thế bằng cụm từ “giá dị
 
 Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 d) Giá sử dụng dịch vụ được xây dựng trên cơ sở chi phí hợp lý và áp dụng không phân biệt đối xử đối với tất cả những người sử dụng;
 
 đ) Bảo mật thông tin cá nhân của khách hàng, trừ trường hợp theo yêu cầu của cơ quan nhà nước có thẩm quyền.
@@ -2506,8 +2424,6 @@ Cụm từ “giá cước” được thay thế bằng cụm từ “giá dị
 
 Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 3. Người vận chuyển có trách nhiệm bồi thường cho người gửi hàng về thiệt hại do lỗi của mình, nhân viên, đại lý của mình gây ra do việc nhập không chính xác, không đầy đủ hoặc không đúng quy cách thông tin do người gửi hàng cung cấp vào các phương tiện lưu giữ thông tin quy định tại khoản 2 Điều này.
 
 4. Việc giao kết hợp đồng vận chuyển hàng hóa mà thiếu một hoặc một số nội dung quy định tại các điều 130, 131, 132 và 133 của Luật này không làm ảnh hưởng đến sự tồn tại và giá trị pháp lý của hợp đồng.
@@ -2542,7 +2458,7 @@ Trong trường hợp cần thiết, người gửi hàng phải xuất trình c
 
 _09/VBHN-VPQH · Chương VI > Mục 3_
 
-Khi vận chuyển nhiều kiện hàng hóa, người vận chuyển có quyền yêu cầu người gửi hàng lập vận đơn riêng biệt cho từng kiện hàng hóa. Trong trường hợp phương tiện lưu giữ thông tin về vận chuyển hàng hóa được sử dụng thay thế cho việc xuất vận đơn hàng không theo quy định tại khoản 2 Điều 129 của Luật này thì CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 người gửi hàng có quyền yêu cầu người vận chuyển xuất biên lai hàng hóa riêng biệt cho từng kiện hàng hóa.
+Khi vận chuyển nhiều kiện hàng hóa, người vận chuyển có quyền yêu cầu người gửi hàng lập vận đơn riêng biệt cho từng kiện hàng hóa. Trong trường hợp phương tiện lưu giữ thông tin về vận chuyển hàng hóa được sử dụng thay thế cho việc xuất vận đơn hàng không theo quy định tại khoản 2 Điều 129 của Luật này thì người gửi hàng có quyền yêu cầu người vận chuyển xuất biên lai hàng hóa riêng biệt cho từng kiện hàng hóa.
 
 ##### Điều 134. Các trường hợp hàng hóa bị từ chối vận chuyển
 
@@ -2576,7 +2492,7 @@ _09/VBHN-VPQH · Chương VI > Mục 3_
 
 _09/VBHN-VPQH · Chương VI > Mục 3_
 
-1. Người gửi hàng và người nhận hàng có thể tự thực hiện tất cả các quyền của mình quy định tại Điều 139 của Luật này không phụ thuộc vào việc hành động đó CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 vì lợi ích của người gửi hàng hoặc người nhận hàng, với điều kiện phải thực hiện các nghĩa vụ theo hợp đồng vận chuyển hàng hóa.
+1. Người gửi hàng và người nhận hàng có thể tự thực hiện tất cả các quyền của mình quy định tại Điều 139 của Luật này không phụ thuộc vào việc hành động đó vì lợi ích của người gửi hàng hoặc người nhận hàng, với điều kiện phải thực hiện các nghĩa vụ theo hợp đồng vận chuyển hàng hóa.
 
 2. Các quy định tại khoản 1 Điều này, Điều 136 và Điều 139 của Luật này không ảnh hưởng đến quan hệ giữa người gửi hàng và người nhận hàng, cũng như quan hệ với bên thứ ba có các quyền phát sinh từ người gửi hàng hoặc từ người nhận hàng.
 
@@ -2601,8 +2517,6 @@ Quyền định đoạt hàng hóa của người gửi hàng không được th
 2. Trong trường hợp yêu cầu của người gửi hàng không thể thực hiện được thì người vận chuyển phải thông báo ngay cho người gửi hàng.
 
 3. Trong trường hợp người vận chuyển thực hiện các yêu cầu của người gửi hàng nhưng không lấy lại vận đơn hàng không hoặc biên lai hàng hóa đã xuất cho người gửi hàng thì người vận chuyển phải chịu trách nhiệm về các thiệt hại gây ra cho bất kỳ người nào có quyền đối với vận đơn hàng không hoặc biên lai hàng hóa đó.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 4. Quyền định đoạt hàng hóa của người gửi hàng chấm dứt kể từ thời điểm người nhận hàng yêu cầu người vận chuyển giao hàng hóa cho họ. Trường hợp người nhận hàng từ chối nhận hàng hoặc hàng hóa không thể giao cho người nhận hàng được thì người gửi hàng vẫn có quyền định đoạt hàng hóa.
 
@@ -2638,7 +2552,7 @@ _09/VBHN-VPQH · Chương VI > Mục 3_
 
 1. Hàng hóa được thanh lý trong trường hợp người nhận hàng từ chối nhận hàng hoặc hàng hóa không thể giao cho người nhận hàng mà người gửi hàng từ chối nhận lại hàng hoặc không trả lời về việc nhận lại hàng trong thời hạn sáu mươi ngày, kể từ ngày người vận chuyển thông báo cho người gửi hàng; hàng hóa mau hỏng có thể được thanh lý trước thời hạn này.
 
-2. Số tiền thu được từ việc thanh lý hàng hóa sau khi đã trừ các chi phí liên quan đến việc vận chuyển, cất giữ và thanh lý hàng hóa phải được trả lại cho người CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 có quyền nhận; nếu hết thời hạn một trăm tám mươi ngày, kể từ ngày thanh lý hàng hóa, mà người có quyền nhận không đến nhận thì số tiền còn lại phải nộp vào ngân sách nhà nước.
+2. Số tiền thu được từ việc thanh lý hàng hóa sau khi đã trừ các chi phí liên quan đến việc vận chuyển, cất giữ và thanh lý hàng hóa phải được trả lại cho người có quyền nhận; nếu hết thời hạn một trăm tám mươi ngày, kể từ ngày thanh lý hàng hóa, mà người có quyền nhận không đến nhận thì số tiền còn lại phải nộp vào ngân sách nhà nước.
 
 3. Bộ Tài chính chủ trì, phối hợp với Bộ Giao thông vận tải quy định thủ tục thanh lý hàng hóa.
 
@@ -2678,8 +2592,6 @@ Cụm từ “giá cước” được thay thế bằng cụm từ “giá dị
 
 Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 4. Việc giao kết hợp đồng vận chuyển hành khách, hành lý mà thiếu một hoặc một số nội dung quy định tại các khoản 1, 2 và 3 Điều này không ảnh hưởng đến sự tồn tại và giá trị pháp lý của hợp đồng.
 
 ##### Điều 145. Nghĩa vụ của người vận chuyển khi vận chuyển hành khách
@@ -2704,7 +2616,7 @@ Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 tiền bồi thường ứng trước không hoàn lại sau khi thống nhất với Bộ trưởng Bộ Tài chính.
+tiền bồi thường ứng trước không hoàn lại sau khi thống nhất với Bộ trưởng Bộ Tài chính.
 
 6.53 Bộ trưởng Bộ Giao thông vận tải quy định chất lượng dịch vụ cho hành khách tại cảng hàng không, sân bay.
 
@@ -2739,8 +2651,6 @@ _09/VBHN-VPQH · Chương VI > Mục 4_
 4. Từ chối chuyến bay; nếu đang trong hành trình, hành khách có quyền từ chối bay tiếp tại bất kỳ cảng hàng không, sân bay hoặc nơi hạ cánh bắt buộc nào và có quyền nhận lại tiền vé hoặc số tiền tương ứng của phần vé chưa sử dụng, sau khi đã trừ phí và tiền phạt được ghi trong Điều lệ vận chuyển.
 
 Khoản này được bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 5. Được miễn giá dịch vụ54 vận chuyển hành lý với mức tối thiểu được ghi trong Điều lệ vận chuyển.
 
@@ -2786,8 +2696,6 @@ Từ “cước” được thay thế bằng cụm từ “giá dịch vụ” 
 
 Từ “cước” được thay thế bằng cụm từ “giá dịch vụ” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 ##### Điều 150. Thanh lý hành lý
 
 _09/VBHN-VPQH · Chương VI > Mục 4_
@@ -2819,8 +2727,6 @@ _09/VBHN-VPQH · Chương VI > Mục 5_
 3. Hành vi của người vận chuyển thực tế và của nhân viên, đại lý của người vận chuyển thực tế trong phạm vi thực hiện nhiệm vụ được coi là hành vi của người vận chuyển theo hợp đồng liên quan đến phần vận chuyển do người vận chuyển thực tế thực hiện.
 
 4. Thỏa thuận của người vận chuyển theo hợp đồng về nghĩa vụ không được quy định ở Chương này, thỏa thuận về việc từ bỏ các quyền được quy định tại Chương này hoặc thỏa thuận về việc kê khai giá trị hàng hóa, hành lý ký gửi quy định tại điểm b khoản 1 Điều 162 của Luật này không ảnh hưởng đến trách nhiệm của người vận chuyển thực tế, trừ trường hợp đã được người vận chuyển thực tế đồng ý.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 153. Người nhận khiếu nại hoặc yêu cầu
 
@@ -2857,8 +2763,6 @@ _09/VBHN-VPQH · Chương VI > Mục 6_
 Việc vận chuyển bưu gửi56 bằng đường hàng không được thực hiện theo quy định của Luật này và quy định của pháp luật về bưu chính.
 
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 158. Vận chuyển hàng nguy hiểm
 
@@ -2898,7 +2802,7 @@ Khoản này được bãi bỏ theo quy định tại khoản 40 Điều 1 củ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 29 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 Người vận chuyển có trách nhiệm bồi thường thiệt hại trong trường hợp hành khách chết hoặc bị thương do tai nạn xảy ra trong tàu bay, trong thời gian người vận chuyển đưa hành khách lên tàu bay hoặc rời tàu bay.
+Người vận chuyển có trách nhiệm bồi thường thiệt hại trong trường hợp hành khách chết hoặc bị thương do tai nạn xảy ra trong tàu bay, trong thời gian người vận chuyển đưa hành khách lên tàu bay hoặc rời tàu bay.
 
 ##### Điều 161. Bồi thường thiệt hại đối với hàng hóa, hành lý
 
@@ -2930,8 +2834,6 @@ Cụm từ “cước phí” được thay thế bằng cụm từ “giá dị
 
 Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 b) Theo mức giá trị đã kê khai của việc nhận hàng hóa, hành lý ký gửi tại địa điểm đến. Trường hợp người vận chuyển chứng minh được giá trị đã kê khai cao hơn giá trị thực tế thì mức bồi thường được tính theo giá trị thiệt hại thực tế;
 
 c) Theo giá trị thiệt hại thực tế đối với hàng hóa, hành lý ký gửi không kê khai giá trị;
@@ -2962,7 +2864,7 @@ _09/VBHN-VPQH · Chương VII > Mục 1_
 
 2. Trong trường hợp chứng minh được thiệt hại đối với tính mạng, sức khỏe của hành khách xảy ra do lỗi của hành khách, người vận chuyển được miễn một phần hoặc toàn bộ trách nhiệm bồi thường thiệt hại tương ứng với mức độ lỗi của hành khách; người vận chuyển không phải chịu trách nhiệm bồi thường thiệt hại đối với tính mạng, sức khỏe của hành khách nếu thiệt hại đó hoàn toàn do tình trạng sức khỏe của hành khách gây ra.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 3.61 Người vận chuyển được miễn một phần hoặc toàn bộ trách nhiệm bồi thường thiệt hại đối với hàng hóa tương ứng với mức độ thiệt hại trong các trường hợp sau đây:
+3.61 Người vận chuyển được miễn một phần hoặc toàn bộ trách nhiệm bồi thường thiệt hại đối với hàng hóa tương ứng với mức độ thiệt hại trong các trường hợp sau đây:
 
 a) Do đặc tính tự nhiên hoặc khuyết tật vốn có của hàng hóa;
 
@@ -2990,7 +2892,7 @@ d) Đối với vận chuyển hàng hóa, mức giới hạn trách nhiệm b�
 
 Khoản này được bổ sung theo quy định tại khoản 30 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 của việc nhận hàng hóa tại nơi đến và trả một khoản phí bổ sung thì người vận chuyển phải bồi thường theo mức giá trị đã được kê khai, trừ trường hợp người vận chuyển chứng minh được rằng giá trị đã kê khai lớn hơn giá trị thực tế.
+của việc nhận hàng hóa tại nơi đến và trả một khoản phí bổ sung thì người vận chuyển phải bồi thường theo mức giá trị đã được kê khai, trừ trường hợp người vận chuyển chứng minh được rằng giá trị đã kê khai lớn hơn giá trị thực tế.
 
 2. Đơn vị tính toán là đơn vị tiền tệ do Quỹ tiền tệ quốc tế xác định và được quy ước là Quyền rút vốn đặc biệt. Đơn vị tính toán được chuyển đổi sang Đồng Việt Nam theo tỷ giá chính thức do Ngân hàng nhà nước Việt Nam công bố tại thời điểm thanh toán.
 
@@ -3009,8 +2911,6 @@ _09/VBHN-VPQH · Chương VII > Mục 1_
 1. Mọi thỏa thuận của người vận chuyển với hành khách, người gửi hàng, người nhận hàng nhằm miễn, giảm mức giới hạn trách nhiệm bồi thường thiệt hại của người vận chuyển quy định tại Điều 166 của Luật này đều không có giá trị pháp lý.
 
 2. Người vận chuyển có thể thỏa thuận với hành khách, người gửi hàng, người nhận hàng về các mức giới hạn trách nhiệm bồi thường thiệt hại cao hơn các mức giới hạn trách nhiệm quy định tại Điều 166 của Luật này.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 168. Bồi thường thiệt hại cho người vận chuyển
 
@@ -3046,8 +2946,6 @@ c) Hai mươi mốt ngày, kể từ ngày người có quyền nhận đã nh�
 
 4. Việc khởi kiện về trách nhiệm bồi thường thiệt hại đối với người vận chuyển chỉ được thực hiện theo các điều kiện và mức giới hạn trách nhiệm bồi thường thiệt hại quy định tại Luật này.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 5. Trường hợp việc khiếu nại không được thực hiện trong thời hạn quy định tại khoản 2 Điều này thì việc khởi kiện không có giá trị, trừ trường hợp có sự lừa dối từ phía người vận chuyển hoặc người có quyền khiếu nại có lý do chính đáng.
 
 ##### Điều 171. Quyền của nhân viên, đại lý của người vận chuyển khi bị khiếu nại
@@ -3078,8 +2976,6 @@ c) Việt Nam là địa điểm đến của hành trình vận chuyển.
 
 a) Người vận chuyển có hoạt động khai thác vận chuyển hành khách trực tiếp bằng tàu bay của mình hoặc bằng tàu bay của người vận chuyển khác theo hợp đồng giao kết giữa những người vận chuyển về việc liên danh khai thác các chuyến bay vận chuyển hành khách;
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 b) Người vận chuyển sử dụng trụ sở của mình hoặc trụ sở của người vận chuyển khác có hợp đồng liên danh giao kết với mình để kinh doanh vận chuyển hành khách bằng đường hàng không tại Việt Nam.
 
 4. Trình tự, thủ tục giải quyết tranh chấp thực hiện theo quy định của Luật này và pháp luật về tố tụng dân sự của Việt Nam.
@@ -3109,8 +3005,6 @@ _09/VBHN-VPQH · Chương VII > Mục 2_
 1. Cơ quan, tổ chức, cá nhân ở mặt đất bị thiệt hại do tàu bay đang bay, người, vật, chất trong tàu bay đang bay gây ra (sau đây gọi là người thứ ba ở mặt đất) có quyền yêu cầu bồi thường thiệt hại, nếu chứng minh được rằng tàu bay đang bay, người, vật, chất từ tàu bay đang bay rơi xuống trực tiếp gây ra thiệt hại đó.
 
 2. Trong Mục này, tàu bay được coi là đang bay kể từ thời điểm tàu bay nổ máy để cất cánh cho đến thời điểm tắt máy sau khi hạ cánh; đối với khí cầu hoặc thiết bị bay tương tự thì kể từ thời điểm rời khỏi mặt đất cho đến thời điểm chạm đất.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 176. Bảo hiểm bắt buộc trách nhiệm bồi thường thiệt hại của người khai thác tàu bay
 
@@ -3150,8 +3044,6 @@ _09/VBHN-VPQH · Chương VII > Mục 2_
 
 Trọng lượng tàu bay là trọng lượng cất cánh tối đa được phép của tàu bay theo Giấy chứng nhận đủ điều kiện bay, trừ ảnh hưởng của khí nâng khi sử dụng.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Trách nhiệm bồi thường thiệt hại của người khai thác tàu bay trong trường hợp người thứ ba ở mặt đất bị chết, bị thương hoặc tổn hại khác về sức khỏe không quá một trăm năm mươi nghìn đơn vị tính toán cho mỗi người.
 
 3. Trong trường hợp thiệt hại do tàu bay va chạm hoặc gây cản trở nhau thì người thứ ba ở mặt đất có quyền được bồi thường đến mức tổng số các giới hạn trách nhiệm bồi thường thiệt hại đối với mỗi tàu bay; người có trách nhiệm bồi thường của mỗi tàu bay gây thiệt hại chỉ phải bồi thường đến mức giới hạn trách nhiệm bồi thường thiệt hại quy định tại khoản 1 và khoản 2 Điều này.
@@ -3184,7 +3076,7 @@ _09/VBHN-VPQH · Chương VII > Mục 2_
 
 a) Thiệt hại xảy ra khi hợp đồng bảo hiểm hoặc việc bảo đảm hết hiệu lực.
 
-Trường hợp tàu bay đang bay mà hợp đồng bảo hiểm hoặc việc bảo đảm hết hiệu lực thì thời hạn bảo hiểm hoặc bảo đảm được kéo dài cho đến khi tàu bay hạ cánh ở điểm tiếp theo trong hành trình, nhưng không quá hai mươi bốn giờ, kể từ thời CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 điểm hợp đồng bảo hiểm hoặc việc bảo đảm hết hiệu lực. Việc kéo dài thời hạn bảo hiểm hoặc bảo đảm chỉ được áp dụng khi có lợi cho người bị thiệt hại;
+Trường hợp tàu bay đang bay mà hợp đồng bảo hiểm hoặc việc bảo đảm hết hiệu lực thì thời hạn bảo hiểm hoặc bảo đảm được kéo dài cho đến khi tàu bay hạ cánh ở điểm tiếp theo trong hành trình, nhưng không quá hai mươi bốn giờ, kể từ thời điểm hợp đồng bảo hiểm hoặc việc bảo đảm hết hiệu lực. Việc kéo dài thời hạn bảo hiểm hoặc bảo đảm chỉ được áp dụng khi có lợi cho người bị thiệt hại;
 
 b) Thiệt hại xảy ra ở ngoài phạm vi được bảo hiểm về không gian quy định trong hợp đồng bảo hiểm hoặc bảo đảm, trừ trường hợp bất khả kháng hoặc trong tình huống khẩn cấp.
 
@@ -3224,8 +3116,6 @@ a) Thiệt hại xảy ra do lỗi của một bên thì bên có lỗi phải b
 
 b) Thiệt hại xảy ra do lỗi của nhiều bên thì trách nhiệm bồi thường được xác định theo mức độ lỗi của mỗi bên; trường hợp không xác định được mức độ lỗi thì các bên có trách nhiệm bồi thường ngang nhau.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 2. Quy định tại khoản 1 Điều này không cản trở việc yêu cầu người vận chuyển bồi thường thiệt hại. Người vận chuyển có quyền yêu cầu người khai thác tàu bay có trách nhiệm bồi thường thiệt hại theo quy định tại khoản 1 Điều này thực hiện nghĩa vụ hoàn trả khoản tiền đã bồi thường.
 
 ##### Điều 189. Trách nhiệm liên đới
@@ -3260,8 +3150,6 @@ Vật phẩm nguy hiểm bao gồm vũ khí, đạn dược, chất cháy, chấ
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 31 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 g) Cung cấp thông tin sai đến mức uy hiếp an toàn của tàu bay đang bay hoặc trên mặt đất; an toàn của hành khách, tổ bay, nhân viên mặt đất hoặc người tại cảng hàng không, sân bay và công trình, trang bị, thiết bị hàng không dân dụng;
 
 h) Cố ý thực hiện hành vi vi phạm pháp luật uy hiếp đến an toàn khai thác tàu bay; khai thác cảng hàng không, sân bay; bảo đảm hoạt động bay.
@@ -3287,8 +3175,6 @@ Hành khách gây rối là hành khách cố ý không chấp hành quy định
 e) Phòng, chống khủng bố trên tàu bay;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 32 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 g) Áp dụng các biện pháp phòng ngừa đặc biệt khi cho phép vận chuyển đối tượng nguy hiểm;
 
@@ -3318,9 +3204,7 @@ _09/VBHN-VPQH · Chương VIII_
 
 2. Hành khách, thành viên tổ bay, người phục vụ chuyến bay, người khác có liên quan, hành lý, hàng hóa, bưu gửi và các vật phẩm khác phải được kiểm tra, soi chiếu, giám sát an ninh hàng không trước khi lên tàu bay; trường hợp có dấu hiệu hoặc có thông tin đe dọa liên quan đến an ninh, an toàn của chuyến bay thì phải Khoản này được sửa đổi, bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-Điều này được sửa đổi, bổ sung theo quy định tại khoản 34 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 được lục soát an ninh hàng không. Việc giám sát an ninh hàng không, duy trì trật tự, kỷ luật trên tàu bay phải được thực hiện trong suốt chuyến bay.
+Điều này được sửa đổi, bổ sung theo quy định tại khoản 34 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 được lục soát an ninh hàng không. Việc giám sát an ninh hàng không, duy trì trật tự, kỷ luật trên tàu bay phải được thực hiện trong suốt chuyến bay.
 
 3. Chính phủ quy định điều kiện, trình tự, thủ tục lục soát an ninh hàng không.
 
@@ -3349,8 +3233,6 @@ _09/VBHN-VPQH · Chương VIII_
 1. Lực lượng kiểm soát an ninh hàng không được Bộ Giao thông vận tải chỉ đạo tổ chức để thực hiện các biện pháp bảo đảm an ninh hàng không trong phạm vi trách nhiệm của Bộ Giao thông vận tải.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 35 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 2. Địa bàn hoạt động của lực lượng kiểm soát an ninh hàng không bao gồm cảng hàng không, sân bay; trên tàu bay; cơ sở cung cấp dịch vụ không lưu; cơ sở sản xuất, bảo dưỡng, sửa chữa tàu bay, thiết bị tàu bay; cơ sở cung cấp dịch vụ hàng không tại cảng hàng không, sân bay; cơ sở xử lý hàng hóa, bưu gửi để đưa lên tàu bay.
 
@@ -3386,8 +3268,6 @@ g) Quy chế an ninh hàng không của cơ sở cung cấp dịch vụ không l
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
-
 4. Bộ trưởng Bộ Giao thông vận tải ban hành các chương trình an ninh hàng không quy định tại các điểm a, b và c khoản 2 Điều này.
 
 Nhà chức trách hàng không phê duyệt chương trình, quy chế an ninh hàng không quy định tại các điểm d, đ, e và g khoản 2 Điều này; chấp thuận hoặc không chấp thuận chương trình an ninh hàng không của hãng hàng không nước ngoài.
@@ -3414,7 +3294,7 @@ _09/VBHN-VPQH · Chương IX_
 
 1. Hoạt động hàng không chung là hoạt động sử dụng tàu bay để thực hiện các chuyến bay trong các lĩnh vực công nghiệp, nông nghiệp, lâm nghiệp, ngư nghiệp, Điều này được sửa đổi, bổ sung theo quy định tại khoản 37 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015 xây dựng và các lĩnh vực kinh tế khác, phục vụ tìm kiếm, cứu nạn, cấp cứu, cứu hộ, y tế, nghiên cứu khoa học, văn hóa, thể thao, đào tạo, huấn luyện, bay hiệu chuẩn, đo đạc, chụp ảnh, quay phim, bay phục vụ nhu cầu cá nhân và các hoạt động bay dân dụng khác không nhằm mục đích vận chuyển công cộng hành khách, hành lý, hàng hóa, bưu gửi70.
+xây dựng và các lĩnh vực kinh tế khác, phục vụ tìm kiếm, cứu nạn, cấp cứu, cứu hộ, y tế, nghiên cứu khoa học, văn hóa, thể thao, đào tạo, huấn luyện, bay hiệu chuẩn, đo đạc, chụp ảnh, quay phim, bay phục vụ nhu cầu cá nhân và các hoạt động bay dân dụng khác không nhằm mục đích vận chuyển công cộng hành khách, hành lý, hàng hóa, bưu gửi70.
 
 2. Hoạt động hàng không chung phải đáp ứng các điều kiện sau đây:
 
@@ -3443,8 +3323,6 @@ _09/VBHN-VPQH · Chương IX_
 Cụm từ “bưu phẩm, bưu kiện, thư” được thay thế bằng cụm từ “bưu gửi” theo quy định tại khoản 39 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Khoản này được bổ sung theo quy định tại khoản 38 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 27 + 28/Ngày 07-01-2015
 
 ##### Điều 200. Hợp đồng cung cấp dịch vụ hàng không chung
 

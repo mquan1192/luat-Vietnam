@@ -122,8 +122,6 @@ fetched_at: 2026-12-13T06:07:03.585703210+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.10.2015 16:30:44 +07:00 CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 VĂN PHÒNG QUỐC HỘI VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -156,7 +154,7 @@ Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Điện lực số 28/2004/QH11.” CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
+Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Điện lực số 28/2004/QH11.”
 
 ##### Điều 3. Giải thích từ ngữ
 
@@ -187,8 +185,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 11. Điều tiết điện lực là tác động của Nhà nước vào các hoạt động điện lực và thị trường điện lực nhằm cung cấp điện an toàn, ổn định, chất lượng, sử dụng điện tiết kiệm, có hiệu quả và bảo đảm tính công bằng, minh bạch, đúng quy định của pháp luật.
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 12. Điều độ hệ thống điện là hoạt động chỉ huy, điều khiển quá trình phát điện, truyền tải điện, phân phối điện trong hệ thống điện quốc gia theo quy trình, quy chuẩn kỹ thuật3 và phương thức vận hành đã được xác định.
 
@@ -222,8 +218,6 @@ Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của
 
 Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 2. Xây dựng và phát triển thị trường điện lực theo nguyên tắc công khai, bình đẳng, cạnh tranh lành mạnh, có sự điều tiết của Nhà nước để nâng cao hiệu quả trong hoạt động điện lực; bảo đảm quyền và lợi ích hợp pháp của các đơn vị điện lực và khách hàng sử dụng điện; thu hút mọi thành phần kinh tế tham gia hoạt động phát điện, phân phối điện, bán buôn điện, bán lẻ điện và tư vấn chuyên ngành điện lực. Nhà nước độc quyền trong hoạt động truyền tải, điều độ hệ thống điện quốc gia, xây dựng và vận hành các nhà máy điện lớn, có ý nghĩa đặc biệt quan trọng về kinh tế - xã hội, quốc phòng, an ninh.
 
 3.7 Áp dụng tiến bộ khoa học và công nghệ trong hoạt động điện lực, sử dụng điện nhằm tiết kiệm, nâng cao hiệu quả sử dụng các nguồn năng lượng, bảo vệ môi trường; khuyến khích nghiên cứu, phát triển, sản xuất và sử dụng thiết bị hiện đại phục vụ yêu cầu phát triển điện lực.
@@ -247,8 +241,6 @@ _07/VBHN-VPQH · Chương I_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 7. Các hành vi bị cấm trong hoạt động điện lực và sử dụng điện
 
@@ -288,7 +280,7 @@ Quy hoạch phát triển điện lực 1.9 Quy hoạch phát triển điện l�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 3.10 Quy hoạch phát triển điện lực tỉnh, thành phố trực thuộc Trung ương được lập trên cơ sở quy hoạch tổng thể phát triển kinh tế - xã hội của địa phương và phải phù hợp với quy hoạch phát triển điện lực quốc gia. Quy hoạch phát triển điện lực tỉnh, thành phố trực thuộc Trung ương được lập cho từng giai đoạn mười năm và có định hướng cho mười năm tiếp theo.
+3.10 Quy hoạch phát triển điện lực tỉnh, thành phố trực thuộc Trung ương được lập trên cơ sở quy hoạch tổng thể phát triển kinh tế - xã hội của địa phương và phải phù hợp với quy hoạch phát triển điện lực quốc gia. Quy hoạch phát triển điện lực tỉnh, thành phố trực thuộc Trung ương được lập cho từng giai đoạn mười năm và có định hướng cho mười năm tiếp theo.
 
 4. Mọi tổ chức, cá nhân phải tuân theo quy hoạch phát triển điện lực đã được cơ quan nhà nước có thẩm quyền phê duyệt.
 
@@ -322,8 +314,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 �
 
 Điều này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 b) Dự báo nhu cầu điện chi tiết cho các huyện, quận, thị xã, thành phố thuộc tỉnh trong giai đoạn quy hoạch;
 
 c) Đánh giá tiềm năng phát triển các nguồn điện tại địa phương bao gồm cả nguồn điện sử dụng năng lượng mới, năng lượng tái tạo; khả năng trao đổi điện năng với các khu vực lân cận;
@@ -353,8 +343,6 @@ Tên Điều này được sửa đổi, bổ sung theo quy định tại khoả
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 3. Cơ quan có thẩm quyền phê duyệt quy hoạch phát triển điện lực quyết định việc điều chỉnh quy hoạch.
 
@@ -392,8 +380,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 �
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 5. Bộ Công thương19, Ủy ban nhân dân cấp tỉnh công bố danh mục các dự án điện lực thu hút đầu tư trong từng thời kỳ và các dự án đầu tư đã được cấp phép.
 
 ##### Điều 12. Sử dụng đất cho các công trình điện lực
@@ -425,8 +411,6 @@ c) Dự án đầu tư phát triển nhà máy phát điện sử dụng các ng
 2. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng các chương trình, dự án thúc đẩy sử dụng điện tiết kiệm và hiệu quả; bố trí kinh phí thích đáng cho nghiên cứu khoa học và phát triển công nghệ phục vụ mục tiêu tiết kiệm điện.
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 3. Căn cứ mục tiêu phát triển kinh tế - xã hội, Bộ Công thương20 phối hợp với các bộ, ngành liên quan xây dựng chương trình mục tiêu quốc gia về tiết kiệm năng lượng trình Thủ tướng Chính phủ quyết định.
 
@@ -466,8 +450,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 3. Tổ chức, cá nhân sản xuất hoặc nhập khẩu trang thiết bị chiếu sáng, thông gió, điều hòa, bơm nước, cung cấp nước nóng, thang máy và các trang thiết bị phục vụ sinh hoạt khác phải bảo đảm các chỉ tiêu tiêu hao điện năng tiên tiến nhằm giảm chi phí điện năng, góp phần thực hiện tiết kiệm điện.
 
 4. Cơ quan, tổ chức có trách nhiệm ban hành quy chế sử dụng tiết kiệm điện trong phạm vi cơ quan, tổ chức mình.
@@ -504,7 +486,7 @@ Từ “minh bạch” được bổ sung theo quy định tại khoản 3 Đi�
 
 Từ “thứ tự” được bãi bỏ theo quy định tại khoản 2 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 2.24 Thủ tướng Chính phủ quy định điều kiện, cơ cấu ngành điện để hình thành và phát triển các cấp độ thị trường điện lực; quy định lộ trình phát triển thị trường điện lực, rà soát và điều chỉnh đẩy nhanh lộ trình phù hợp với tình hình kinh tế - xã hội theo từng thời kỳ.
+2.24 Thủ tướng Chính phủ quy định điều kiện, cơ cấu ngành điện để hình thành và phát triển các cấp độ thị trường điện lực; quy định lộ trình phát triển thị trường điện lực, rà soát và điều chỉnh đẩy nhanh lộ trình phù hợp với tình hình kinh tế - xã hội theo từng thời kỳ.
 
 ##### Điều 19. Đối tượng tham gia thị trường điện lực
 
@@ -558,8 +540,6 @@ a) Quyền và nghĩa vụ của các đối tượng tham gia thị trường �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 b) Đặc tính kỹ thuật của các trang thiết bị phát điện, truyền tải điện, phân phối điện;
 
 c) Điều độ hệ thống điện quốc gia trong thị trường điện lực;
@@ -595,8 +575,6 @@ e) Báo cáo về hoạt động giao dịch mua bán điện trên thị trư�
 Cụm từ “phí dịch vụ phụ trợ” được thay bằng cụm từ “giá dịch vụ phụ trợ” theo quy định tại điểm b khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “các loại phí dịch vụ” được thay bằng cụm từ “giá dịch vụ phụ trợ” theo quy định tại điểm b khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 3. Bộ Công thương27 quy định các nội dung tại khoản 1 và hướng dẫn các nội dung tại khoản 2 Điều này phù hợp với từng cấp độ phát triển của thị trường điện lực; quy định về tổ chức, nhiệm vụ, quyền hạn cụ thể của đơn vị điều hành giao dịch thị trường điện lực.
 
@@ -640,8 +618,6 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 5. Bên mua điện có quyền yêu cầu bên bán điện xem xét lại số tiền điện phải thanh toán. Khi nhận được yêu cầu của bên mua điện, bên bán điện có trách nhiệm giải quyết trong thời hạn mười lăm ngày. Trường hợp không đồng ý với cách giải quyết của bên bán điện, bên mua điện có thể đề nghị cơ quan, tổ chức có thẩm quyền tổ chức việc hòa giải. Trong trường hợp không đề nghị hòa giải hoặc hòa giải không thành, bên mua điện có quyền khởi kiện tại Tòa án theo quy định của pháp luật về tố tụng dân sự. Trong thời gian chờ giải quyết, bên mua điện vẫn phải thanh toán tiền điện và bên bán điện không được ngừng cấp điện.
 
 6.28 Trong trường hợp bên mua điện không trả tiền điện và đã được bên bán điện thông báo hai lần thì sau mười lăm ngày, kể từ ngày thông báo lần đầu tiên, bên bán điện có quyền ngừng cấp điện. Bên bán điện phải thông báo thời điểm ngừng cấp điện cho bên mua điện trước 24 giờ và không chịu trách nhiệm về thiệt hại do việc ngừng cấp điện gây ra.
@@ -663,8 +639,6 @@ Cụm từ “bảo đảm quyền lợi giữa các bên nhưng không trái v�
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “bảo đảm quyền lợi giữa các bên nhưng không trái với quy định của pháp luật” được bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 4. Bên mua điện có trách nhiệm bảo vệ công tơ lắp đặt trong khu vực quản lý của mình và thông báo kịp thời cho bên bán điện khi phát hiện công tơ bị mất hoặc bị hỏng. Bên bán điện có trách nhiệm bảo vệ công tơ lắp đặt ở ngoài khu vực quản lý của bên mua điện.
 
@@ -693,8 +667,6 @@ Tên Điều này được sửa đổi, bổ sung theo quy định tại khoả
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 26. Bảo đảm chất lượng điện năng
 
@@ -725,8 +697,6 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 2. Việc mua bán điện với nước ngoài thông qua hệ thống điện quốc gia phải bảo đảm các nguyên tắc sau đây:
 
 a) Không làm ảnh hưởng đến độ an toàn, tin cậy và tính ổn định trong vận hành hệ thống điện quốc gia;
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 b) Đáp ứng các tiêu chuẩn kinh tế - kỹ thuật, quy trình, quy chuẩn kỹ thuật35 quản lý vận hành hệ thống điện quốc gia;
 
@@ -759,8 +729,6 @@ Khoản này được bổ sung theo quy định tại khoản 13 Điều 1 củ
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 5. Bảo đảm quyền và lợi ích hợp pháp của các đơn vị điện lực và khách hàng sử dụng điện.
 
@@ -798,7 +766,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 Bộ Công thương chủ trì, phối hợp với Bộ Tài chính hướng dẫn phương pháp lập khung giá phát điện, khung giá bán buôn điện, giá truyền tải điện, giá dịch vụ phụ trợ hệ thống điện, phí điều độ vận hành hệ thống điện và phí điều hành giao dịch thị trường điện lực.
+Bộ Công thương chủ trì, phối hợp với Bộ Tài chính hướng dẫn phương pháp lập khung giá phát điện, khung giá bán buôn điện, giá truyền tải điện, giá dịch vụ phụ trợ hệ thống điện, phí điều độ vận hành hệ thống điện và phí điều hành giao dịch thị trường điện lực.
 
 3.43 Giá phát điện theo hợp đồng mua bán điện có thời hạn, giá bán buôn điện do các đơn vị điện lực thỏa thuận nhưng không được vượt quá khung giá phát điện, khung giá bán buôn điện đã được phê duyệt.
 
@@ -830,7 +798,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 16 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 5.46 Bộ Công thương quy định trình tự, thủ tục cấp, gia hạn, sửa đổi, bổ sung và thời hạn giấy phép hoạt động điện lực đối với từng lĩnh vực hoạt động điện lực.
+5.46 Bộ Công thương quy định trình tự, thủ tục cấp, gia hạn, sửa đổi, bổ sung và thời hạn giấy phép hoạt động điện lực đối với từng lĩnh vực hoạt động điện lực.
 
 ##### Điều 33. Hồ sơ đề nghị cấp, sửa đổi, bổ sung giấy phép hoạt động điện lực
 
@@ -873,8 +841,6 @@ Khoản này được bổ sung theo quy định tại khoản 16 Điều 1 củ
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 2. Loại hình hoạt động điện lực.
 
@@ -922,8 +888,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 ### Chương VI. QUYỀN, NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN
 
 ##### Điều 39. Quyền và nghĩa vụ của đơn vị phát điện
@@ -961,8 +925,6 @@ e) Báo cáo về khả năng sẵn sàng phát điện, mức dự phòng công
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 g) Thực hiện các quy định của pháp luật về bảo vệ môi trường trong hoạt động phát điện;
 
@@ -1004,8 +966,6 @@ Cụm từ “phí truyền tải điện” được thay bằng cụm từ “
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 đ) Trường hợp có nguy cơ đe dọa đến tính mạng con người và an toàn của trang thiết bị phải ngừng hoặc yêu cầu đơn vị điều độ hệ thống điện quốc gia giảm mức truyền tải điện nếu không có giải pháp khác;
 
 e) Xây dựng kế hoạch đầu tư phát triển lưới điện truyền tải và thực hiện đầu tư phát triển lưới điện truyền tải đáp ứng nhu cầu truyền tải điện theo quy hoạch phát triển điện lực; đầu tư thiết bị đo đếm điện và các thiết bị phụ trợ, trừ trường hợp có thỏa thuận khác với đơn vị phát điện, đơn vị phân phối điện hoặc khách hàng sử dụng điện bảo đảm quyền lợi giữa các bên nhưng không trái với quy định của pháp luật56;
@@ -1040,8 +1000,6 @@ Cụm từ “bảo đảm quyền lợi giữa các bên nhưng không trái v�
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 2. Đơn vị phân phối điện có các nghĩa vụ sau đây:
 
 a) Bảo đảm lưới điện và các trang thiết bị phân phối điện vận hành an toàn, ổn định, tin cậy;
@@ -1073,8 +1031,6 @@ _07/VBHN-VPQH · Chương VI_
 a) Chỉ huy, điều khiển các đơn vị phát điện, truyền tải điện, phân phối điện thực hiện phương thức vận hành hệ thống điện quốc gia;
 
 Cụm từ “bảo đảm quyền lợi giữa các bên nhưng không trái với quy định của pháp luật” được bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 b) Được điều chỉnh kế hoạch, phương thức huy động công suất các nhà máy điện;
 
@@ -1111,8 +1067,6 @@ a) Hoạt động bán buôn điện và các hoạt động khác theo giấy p
 b) Mua điện trực tiếp của đơn vị phát điện theo hợp đồng có thời hạn hoặc mua điện giao ngay trên thị trường điện lực;
 
 c) Định giá bán buôn điện trong khung giá bán buôn điện đã được duyệt để cạnh tranh mua, bán điện trên thị trường điện lực;
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 d) Sử dụng dịch vụ truyền tải, phân phối điện phù hợp với từng cấp độ của thị trường điện lực;
 
@@ -1162,8 +1116,6 @@ a) Bán điện theo đúng số lượng, chất lượng và giá điện đã
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 b) Tuân thủ các quy định về thị trường điện lực của Luật này và các quy định khác của pháp luật có liên quan;
 
 c) Xây dựng và trình Ủy ban nhân dân cấp tỉnh phê duyệt giá bán lẻ điện sinh hoạt nông thôn, miền núi, hải đảo ở những khu vực mà việc sản xuất, cung cấp điện theo cơ chế thị trường không đủ bù đắp chi phí cho đơn vị bán lẻ điện;
@@ -1202,7 +1154,7 @@ a) Áp dụng các quy chuẩn kỹ thuật62, tiêu chuẩn, định mức kinh
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 của Việt Nam liên quan đến công tác tư vấn quy hoạch và đầu tư xây dựng điện.
+của Việt Nam liên quan đến công tác tư vấn quy hoạch và đầu tư xây dựng điện.
 
 Trường hợp áp dụng quy chuẩn kỹ thuật63 và tiêu chuẩn của nước ngoài thì phải được cơ quan nhà nước có thẩm quyền chấp thuận;
 
@@ -1246,8 +1198,6 @@ d) Thông báo cho bên bán điện biết trước năm ngày khi có nhu cầ
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 đ) Thông báo kịp thời cho bên bán điện khi phát hiện những hiện tượng bất thường có thể gây mất điện, mất an toàn cho người và tài sản;
 
 e) Tạo điều kiện để bên bán điện kiểm tra, ghi chỉ số công tơ và liên hệ với khách hàng;
@@ -1290,7 +1240,7 @@ _07/VBHN-VPQH · Chương VII_
 
 1. Tổ chức, cá nhân có trách nhiệm thực hiện các quy định của pháp luật về bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện.
 
-2. Tổ chức, cá nhân có trách nhiệm thông báo kịp thời với đơn vị điện lực hoặc cơ quan nhà nước có thẩm quyền khi phát hiện các hiện tượng mất an toàn điện, CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 các hành vi vi phạm quy định về bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện.
+2. Tổ chức, cá nhân có trách nhiệm thông báo kịp thời với đơn vị điện lực hoặc cơ quan nhà nước có thẩm quyền khi phát hiện các hiện tượng mất an toàn điện, các hành vi vi phạm quy định về bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện.
 
 3. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp có trách nhiệm tổ chức và chỉ đạo thực hiện các quy định của pháp luật về bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện.
 
@@ -1330,7 +1280,7 @@ _07/VBHN-VPQH · Chương VII_
 
 Khoản này được bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 hoặc bất kỳ bộ phận nào của nhà ở, công trình vào những mục đích có thể vi phạm khoảng cách an toàn phóng điện theo cấp điện áp và phải tuân thủ các quy định về bảo vệ an toàn đường dây dẫn điện trên không khi sửa chữa, cải tạo nhà ở, công trình.
+hoặc bất kỳ bộ phận nào của nhà ở, công trình vào những mục đích có thể vi phạm khoảng cách an toàn phóng điện theo cấp điện áp và phải tuân thủ các quy định về bảo vệ an toàn đường dây dẫn điện trên không khi sửa chữa, cải tạo nhà ở, công trình.
 
 2. Trước khi cấp phép cho tổ chức, cá nhân xây dựng mới hoặc cơi nới, cải tạo nhà ở, công trình trong hành lang bảo vệ an toàn đường dây dẫn điện trên không, cơ quan cấp phép phải yêu cầu chủ đầu tư xây dựng nhà ở, công trình thỏa thuận bằng văn bản với đơn vị quản lý lưới điện cao áp về các biện pháp bảo đảm an toàn đường dây dẫn điện trên không và an toàn trong quá trình xây dựng, cơi nới, cải tạo, sử dụng nhà ở, công trình này.
 
@@ -1346,7 +1296,7 @@ Trường hợp điểm cao nhất trên phương tiện vận chuyển có chi�
 
 7. Ở những đoạn giao chéo giữa đường dây dẫn điện trên không với đường thủy nội địa, chiều cao tối thiểu của dây dẫn điện tại điểm thấp nhất khi dây dẫn ở trạng thái võng cực đại bằng chiều cao tĩnh không theo cấp kỹ thuật của đường thủy nội địa cộng với khoảng cách an toàn phóng điện theo cấp điện áp. Phương tiện vận tải thủy khi đi qua điểm giao chéo giữa đường dây dẫn điện trên không với đường thủy nội địa phải bảo đảm chiều cao không vượt quá chiều cao tĩnh không theo cấp kỹ thuật của đường thủy nội địa đó.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 Khoảng cách an toàn của đường dây dẫn điện trên không giao chéo với tuyến giao thông đường biển được quy định cho từng trường hợp cụ thể.
+Khoảng cách an toàn của đường dây dẫn điện trên không giao chéo với tuyến giao thông đường biển được quy định cho từng trường hợp cụ thể.
 
 8. Khi tiến hành các công việc trên mặt đất, dưới lòng đất ở gần hoặc trong hành lang bảo vệ đường dây dẫn điện trên không có khả năng ảnh hưởng đến sự vận hành bình thường của đường dây hoặc có nguy cơ gây sự cố, tai nạn về điện thì đơn vị tiến hành những công việc đó phải có sự thỏa thuận với đơn vị quản lý công trình lưới điện về các biện pháp bảo đảm an toàn cần thiết.
 
@@ -1380,7 +1330,7 @@ An toàn trong phát điện 1.66 Nhà máy điện, trạm phát điện phải
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 Hồ chứa nước, đập thủy điện và các công trình phụ trợ phục vụ nhà máy thủy điện phải được xây dựng, quản lý, bảo vệ bảo đảm an toàn vận hành nhà máy thủy điện và vùng hạ du. Nghiêm cấm các hành vi lấn chiếm đập thủy điện, lòng hồ, làm ô nhiễm nguồn nước và ảnh hưởng đến khả năng phát điện.
+Hồ chứa nước, đập thủy điện và các công trình phụ trợ phục vụ nhà máy thủy điện phải được xây dựng, quản lý, bảo vệ bảo đảm an toàn vận hành nhà máy thủy điện và vùng hạ du. Nghiêm cấm các hành vi lấn chiếm đập thủy điện, lòng hồ, làm ô nhiễm nguồn nước và ảnh hưởng đến khả năng phát điện.
 
 2. Phòng đặt trang thiết bị điện phải được bảo đảm an toàn về phòng, chống cháy nổ; có biển báo khu vực nguy hiểm, đường thoát hiểm, hệ thống chiếu sáng đầy đủ, hệ thống thông gió làm mát thiết bị, cửa thông gió phải có lưới bảo vệ chống sự xâm nhập của các loài động vật, hạn chế tối đa ảnh hưởng xấu của môi trường.
 
@@ -1399,8 +1349,6 @@ b) Hầm cáp, mương cáp phải có nắp đậy kín, thoát nước tốt, 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 55. An toàn trong truyền tải điện, phân phối điện
 
@@ -1426,7 +1374,7 @@ thường xuyên kiểm tra, phát hiện, ngăn chặn các hành vi vi phạm 
 
 7. Các cáp điện đi ngầm trong đất, nằm trong kết cấu công trình khác hoặc đi chung với đường dây thông tin, phải bảo đảm khoảng cách an toàn theo quy Cụm từ “quy phạm kỹ thuật” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm đ khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 định tại quy chuẩn kỹ thuật70 trang bị điện và các quy định khác của pháp luật có liên quan.
+định tại quy chuẩn kỹ thuật70 trang bị điện và các quy định khác của pháp luật có liên quan.
 
 8. Các thiết bị và hệ thống chống sét, nối đất của lưới điện truyền tải và phân phối phải được lắp đặt đúng thiết kế và được kiểm tra nghiệm thu, kiểm tra định kỳ theo đúng quy chuẩn kỹ thuật71, tiêu chuẩn kỹ thuật an toàn điện.
 
@@ -1457,8 +1405,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 3. Trạm điện, trang thiết bị điện cao áp và đường dây cao áp nội bộ phải được lắp đặt và quản lý vận hành theo quy chuẩn kỹ thuật76, tiêu chuẩn kỹ thuật an toàn điện.
 
@@ -1492,8 +1438,6 @@ Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuậ
 
 Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuật” theo quy định tại điểm d khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 8. Trong mạch điện một pha hai dây, cầu chì và công tắc phải đấu vào dây pha, không được đấu vào dây trung tính. Khuyến khích lắp đặt áp-tô-mát, cầu dao hai cực để đóng cắt đồng thời cả hai dây.
 
 ##### Điều 59. Sử dụng điện làm phương tiện bảo vệ trực tiếp
@@ -1522,8 +1466,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 ### Chương VIII. ĐIỆN PHỤC VỤ NÔNG THÔN, MIỀN NÚI, BIÊN GIỚI80, HẢI ĐẢO
 
 ##### Điều 60. Chính sách phát triển điện nông thôn, miền núi, biên giới81, hải đảo
@@ -1549,8 +1491,6 @@ Từ “biên giới” được bổ sung theo quy định tại khoản 5 Đi�
 Từ “biên giới” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Từ “biên giới” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 61. Đầu tư phát triển điện ở nông thôn, miền núi, biên giới85, hải đảo
 
@@ -1592,8 +1532,6 @@ Từ “biên giới” được bổ sung theo quy định tại khoản 5 Đi�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 ##### Điều 63. Thanh toán tiền điện thủy nông
 
 _07/VBHN-VPQH · Chương VIII_
@@ -1630,8 +1568,6 @@ Từ “quy phạm” được thay bằng cụm từ “quy chuẩn kỹ thuậ
 
 Từ “biên giới” được bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 4. Bộ Công thương93 quy định tiêu chuẩn kỹ thuật an toàn điện, cấp thẻ an toàn và hướng dẫn các biện pháp an toàn điện ở nông thôn, miền núi, biên giới94, hải đảo.
 
 ### Chương IX. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG ĐIỆN LỰC VÀ SỬ DỤNG ĐIỆN
@@ -1666,8 +1602,6 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Công thương” theo quy định tại điểm e khoản 1 Điều 2 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 c) Cấp, sửa đổi, bổ sung và thu hồi giấy phép hoạt động điện lực theo quy định tại khoản 1 và khoản 3 Điều 38 của Luật này;
 
 d) Hướng dẫn điều kiện, trình tự, thủ tục ngừng cấp điện, cắt điện hoặc giảm mức tiêu thụ điện, điều kiện, trình tự, thủ tục đấu nối vào hệ thống điện quốc gia;
@@ -1698,7 +1632,7 @@ m)101 Kiểm tra hợp đồng mua bán điện có thời hạn giữa đơn v�
 
 Điểm này được bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 n)102 Kiểm tra và xử lý vi phạm trong lĩnh vực điện lực theo quy định của pháp luật.
+n)102 Kiểm tra và xử lý vi phạm trong lĩnh vực điện lực theo quy định của pháp luật.
 
 2.103 Thủ tướng Chính phủ quy định cụ thể về tổ chức, chức năng, nhiệm vụ, quyền hạn của cơ quan điều tiết điện lực.
 
@@ -1732,7 +1666,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2013.
 
-2. Chính phủ, cơ quan có thẩm quyền quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
+2. Chính phủ, cơ quan có thẩm quyền quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật.”
 
 ##### Điều 69. Hiệu lực thi hành
 

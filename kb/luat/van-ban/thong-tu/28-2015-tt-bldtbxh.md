@@ -65,8 +65,6 @@ fetched_at: 2026-12-13T05:36:26.690431078+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 07.09.2015 09:13:49 +07:00 CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -97,8 +95,6 @@ _28/2015/TT-BLĐTBXH · Chương I_
 
 Đối tượng áp dụng của Thông tư này là đối tượng áp dụng quy định tại Điều 2 Nghị định số 28/2015/NĐ-CP ngày 12 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Việc làm về bảo hiểm thất nghiệp (sau đây được viết tắt là Nghị định số 28/2015/NĐ-CP).
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 ### Chương II. THAM GIA VÀ ĐÓNG BẢO HIỂM THẤT NGHIỆP
 
 ##### Điều 3. Tham gia bảo hiểm thất nghiệp theo quy định tại Khoản 2 Điều 11
@@ -127,7 +123,7 @@ _28/2015/TT-BLĐTBXH · Chương II_
 
 _28/2015/TT-BLĐTBXH · Chương III_
 
-Nghị định số 28/2015/NĐ-CP CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
+Nghị định số 28/2015/NĐ-CP
 
 1. Người lao động ghi đầy đủ các thông tin cá nhân, nhu cầu tư vấn, nhu cầu giới thiệu việc làm vào phiếu tư vấn, giới thiệu việc làm theo Mẫu số 01 ban hành kèm theo Thông tư này và nộp trực tiếp cho trung tâm dịch vụ việc làm thuộc Sở Lao động - Thương binh và Xã hội tỉnh, thành phố trực thuộc Trung ương (sau đây viết tắt là trung tâm dịch vụ việc làm).
 
@@ -159,8 +155,6 @@ Trong thời hạn 15 ngày tính theo ngày làm việc kể từ ngày nộp h
 
 Trung tâm dịch vụ việc làm có trách nhiệm gửi lại hồ sơ đề nghị hưởng trợ cấp thất nghiệp cho người lao động vào ngày trả kết quả theo phiếu hẹn trả kết quả.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 ##### Điều 8. Mức hưởng và tháng hưởng trợ cấp thất nghiệp
 
 _28/2015/TT-BLĐTBXH · Chương IV_
@@ -177,7 +171,7 @@ Tuy nhiên, từ ngày 01/01/2015 đến ngày 30/6/2015, bà A nghỉ hưởng 
 
 Ví dụ 2: Ông Đào Văn B có thời gian đóng bảo hiểm thất nghiệp liên tục 38 tháng (từ ngày 01/01/2012 đến ngày 28/02/2015), mức tiền lương làm căn cứ đóng bảo hiểm thất nghiệp 06 tháng cuối trước khi chấm dứt hợp đồng lao động (từ tháng 9/2014 đến tháng 02/2015) là 8.000.000 đồng/tháng, ông B được hưởng trợ cấp thất nghiệp với thời gian 03 tháng (thời gian hưởng trợ cấp thất nghiệp của ông B tính từ ngày 05/4/2015 đến ngày 04/7/2015). Ngày 02/5/2015, ông B giao kết hợp đồng lao động có thời hạn 12 tháng với doanh nghiệp X (mức tiền lương làm căn cứ đóng bảo hiểm thất nghiệp là 7.000.000 đồng/tháng) và thông báo với trung tâm dịch vụ việc làm theo quy định. Ông B bị chấm dứt hưởng trợ cấp thất nghiệp từ ngày 02/5/2015 và được bảo lưu 26 tháng đóng bảo hiểm thất nghiệp. Do ốm đau cần phải điều trị dài ngày nên ngày 28/7/2015 ông B thỏa thuận với doanh nghiệp X để chấm dứt hợp đồng lao động và nộp hồ sơ đề nghị hưởng trợ cấp thất nghiệp lần hai. Sáu tháng liền kề có đóng bảo hiểm thất nghiệp để làm căn cứ tính mức trợ cấp thất nghiệp của ông B là các tháng sau:
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 tháng 12/2014 và tháng 01, 02, 5, 6, 7/2015. Như vậy, mức trợ cấp thất nghiệp hàng tháng của ông B là (8.000.000 đồng x 3 tháng + 7.000.000 đồng x 3 tháng)/6 x 60% = 4.500.000 đồng/tháng.
+tháng 12/2014 và tháng 01, 02, 5, 6, 7/2015. Như vậy, mức trợ cấp thất nghiệp hàng tháng của ông B là (8.000.000 đồng x 3 tháng + 7.000.000 đồng x 3 tháng)/6 x 60% = 4.500.000 đồng/tháng.
 
 b) Mức hưởng trợ cấp thất nghiệp hàng tháng của người lao động tối đa không quá 05 lần mức lương cơ sở đối với người lao động thuộc đối tượng thực hiện chế độ tiền lương do Nhà nước quy định hoặc không quá 05 lần mức lương tối thiểu vùng theo quy định của Bộ luật Lao động đối với người lao động đóng bảo hiểm thất nghiệp theo chế độ tiền lương do người sử dụng lao động quyết định tại thời điểm chấm dứt hợp đồng lao động.
 
@@ -197,7 +191,7 @@ Hết hạn hợp đồng lao động với doanh nghiệp G, ông C nộp hồ 
 
 Tháng hưởng trợ cấp thất nghiệp được tính theo tháng dương lịch. Mỗi tháng hưởng trợ cấp thất nghiệp được tính từ ngày người lao động bắt đầu hưởng trợ cấp thất nghiệp theo quy định tại Khoản 3 Điều 50 Luật Việc làm đến ngày đó của tháng sau trừ 01 ngày.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Ví dụ 4: Ông Cao Văn D được hưởng trợ cấp thất nghiệp 03 tháng, thời gian hưởng trợ cấp thất nghiệp của ông D tính từ ngày 11/3/2015 đến ngày 10/6/2015. Như vậy, tháng hưởng trợ cấp thất nghiệp của ông D được xác định như sau:
+Ví dụ 4: Ông Cao Văn D được hưởng trợ cấp thất nghiệp 03 tháng, thời gian hưởng trợ cấp thất nghiệp của ông D tính từ ngày 11/3/2015 đến ngày 10/6/2015. Như vậy, tháng hưởng trợ cấp thất nghiệp của ông D được xác định như sau:
 
 Tháng hưởng trợ cấp thất nghiệp thứ nhất từ ngày 11/3/2015 đến hết ngày 10/4/2015;
 
@@ -231,8 +225,6 @@ Sau khi có quyết định của Giám đốc Sở Lao động - Thương binh 
 
 Ví dụ 5: Ông Trần Văn Đ có thời gian đóng bảo hiểm thất nghiệp là 36 tháng, được hưởng trợ cấp thất nghiệp với thời gian là 03 tháng. Ngày trả kết quả ghi trong phiếu hẹn trả kết quả của ông Đ là ngày 16/3/2015. Tuy nhiên đến hết ngày 18/3/2015 (tức là sau 02 ngày làm việc) ông Đ không đến nhận quyết định về việc hưởng trợ cấp thất nghiệp theo quy định. Do vậy, trong thời hạn 07 ngày làm việc kể từ ngày ông Đ không đến nhận quyết định về việc hưởng trợ cấp thất nghiệp theo quy định, trung tâm dịch vụ việc làm trình Giám đốc Sở Lao động Thương binh và Xã hội quyết định về việc hủy quyết định hưởng trợ cấp thất nghiệp của ông Đ. Thời gian đóng bảo hiểm thất nghiệp của ông Đ được bảo lưu là 36 tháng.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 b) Bảo lưu thời gian đóng bảo hiểm thất nghiệp khi người lao động không đến nhận tiền trợ cấp thất nghiệp được thực hiện theo quy định tại Khoản 6 Điều 18 Nghị định số 28/2015/NĐ-CP.
 
 Tổ chức bảo hiểm xã hội căn cứ quyết định về việc bảo lưu thời gian đóng bảo hiểm thất nghiệp của người lao động thực hiện bảo lưu thời gian đóng bảo hiểm thất nghiệp vào sổ bảo hiểm xã hội theo hướng dẫn của Bảo hiểm xã hội Việt Nam.
@@ -245,7 +237,7 @@ Ví dụ 8: Bà Bùi Xuân H có thời gian đóng bảo hiểm thất nghiệp
 
 c) Bảo lưu thời gian đóng bảo hiểm thất nghiệp khi người lao động có những tháng lẻ chưa giải quyết hưởng trợ cấp thất nghiệp được thực hiện theo quy định tại Khoản 7 Điều 18 Nghị định số 28/2015/NĐ-CP.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Tổ chức bảo hiểm xã hội căn cứ quyết định của Giám đốc Sở Lao động Thương binh và Xã hội về việc hưởng trợ cấp thất nghiệp thực hiện bảo lưu thời gian đóng bảo hiểm thất nghiệp vào sổ bảo hiểm xã hội theo hướng dẫn của Bảo hiểm xã hội Việt Nam.
+Tổ chức bảo hiểm xã hội căn cứ quyết định của Giám đốc Sở Lao động Thương binh và Xã hội về việc hưởng trợ cấp thất nghiệp thực hiện bảo lưu thời gian đóng bảo hiểm thất nghiệp vào sổ bảo hiểm xã hội theo hướng dẫn của Bảo hiểm xã hội Việt Nam.
 
 Ví dụ 9: Ngày 24/3/2015, ông Trần Quang P chấm dứt hợp đồng lao động. Ông P có thời gian đóng bảo hiểm thất nghiệp là 47 tháng, được hưởng trợ cấp thất nghiệp với thời gian là 03 tháng (tương ứng với 36 tháng đóng bảo hiểm thất nghiệp). Do đó, thời gian ông P được bảo lưu là 11 tháng đóng bảo hiểm thất nghiệp.
 
@@ -261,7 +253,7 @@ Ví dụ 11: Ông Nguyễn Văn V có thời gian đóng bảo hiểm thất ngh
 
 Như vậy, tổng thời gian đóng bảo hiểm thất nghiệp được bảo lưu của ông V là 12 tháng + 2 tháng = 14 tháng.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Ví dụ 12: Ông Nguyễn Văn L có thời gian đóng bảo hiểm thất nghiệp là 36 tháng, ông được hưởng trợ cấp thất nghiệp với thời gian là 03 tháng. Thời gian hưởng trợ cấp thất nghiệp của ông L tính từ ngày 10/3/2015 đến ngày 09/6/2015.
+Ví dụ 12: Ông Nguyễn Văn L có thời gian đóng bảo hiểm thất nghiệp là 36 tháng, ông được hưởng trợ cấp thất nghiệp với thời gian là 03 tháng. Thời gian hưởng trợ cấp thất nghiệp của ông L tính từ ngày 10/3/2015 đến ngày 09/6/2015.
 
 Ngày 12/5/2015, ông L thông báo với trung tâm dịch vụ việc làm về việc đã tìm được việc làm để trung tâm dịch vụ việc làm thực hiện thủ tục chấm dứt hưởng trợ cấp thất nghiệp. Tuy nhiên, thực tế ngày 08/4/2015 ông đã thực hiện giao kết hợp đồng lao động có thời hạn 12 tháng với doanh nghiệp P, hợp đồng có hiệu lực kể từ ngày ký. Như vậy, ngày chấm dứt hưởng trợ cấp thất nghiệp của ông L là ngày 08/4/2015.
 
@@ -287,8 +279,6 @@ b) Người lao động được xác định thuộc danh mục bệnh phải �
 
 c) Nghỉ hưởng chế độ thai sản có xác nhận của cơ sở y tế có thẩm quyền. Riêng đối với trường hợp nam giới có vợ chết sau khi sinh con mà phải trực tiếp nuôi dưỡng con thì giấy tờ xác nhận là giấy khai sinh của con và giấy chứng tử của mẹ;
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 d) Đang tham gia khóa học nghề theo quyết định của Giám đốc Sở Lao động Thương binh và Xã hội và có xác nhận của cơ sở dạy nghề;
 
 đ) Thực hiện hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 03 tháng.
@@ -305,8 +295,6 @@ b) Bị tai nạn có xác nhận của cảnh sát giao thông hoặc cơ sở 
 
 c) Bị hỏa hoạn, lũ lụt, động đất, sóng thần, địch họa, dịch bệnh có xác nhận của Chủ tịch Ủy ban nhân dân xã, phường, thị trấn;
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 d) Cha, mẹ, vợ/chồng, con của người lao động chết; người lao động hoặc con của người lao động kết hôn có giấy xác nhận của Ủy ban nhân dân xã, phường, thị trấn.
 
 Các trường hợp không trực tiếp đến trung tâm dịch vụ việc làm thì chậm nhất trong thời hạn 03 ngày làm việc kể từ ngày cuối cùng của thời hạn thông báo hàng tháng về việc tìm kiếm việc làm theo quy định, người lao động phải gửi thư bảo đảm hoặc ủy quyền cho người khác nộp bản chính hoặc bản sao có chứng thực một trong các giấy tờ theo quy định nêu trên đến trung tâm dịch vụ việc làm nơi đang hưởng trợ cấp thất nghiệp, trường hợp gửi theo đường bưu điện thì tính theo ngày gửi ghi trên dấu bưu điện.
@@ -322,8 +310,6 @@ b) Từ tháng thứ hai trở đi người lao động thực hiện ngày thô
 Ví dụ 15: Bà Nguyễn Lan Y có quyết định hưởng trợ cấp thất nghiệp với thời gian 03 tháng. Tháng hưởng trợ cấp thất nghiệp thứ nhất từ ngày 02/7/2015 đến ngày 01/8/2015, tháng hưởng trợ cấp thất nghiệp thứ hai từ ngày 02/8/2015 đến ngày 01/9/2015, tháng hưởng trợ cấp thất nghiệp thứ ba từ ngày 02/9/2015 đến ngày 01/10/2015. Sau khi hưởng trợ cấp thất nghiệp tháng đầu tiên, ngày 28/7/2015 bà Y làm đề nghị chuyển nơi hưởng trợ cấp thất nghiệp trong khi ngày thông báo về việc tìm kiếm việc làm tháng hưởng trợ cấp thất nghiệp thứ hai của bà Y là ngày 03 đến ngày 05/8/2015. Như vậy, bà Y không phải thực hiện việc thông báo tìm kiếm việc làm hàng tháng với trung tâm dịch vụ việc làm nơi chuyển đi cũng như nơi chuyển đến mà không bị tạm dừng hưởng trợ cấp thất nghiệp.
 
 6. Người lao động đang hưởng trợ cấp thất nghiệp được coi là đã thông báo hàng tháng về việc tìm kiếm việc làm khi đã ghi đúng và đầy đủ các nội dung trong thông báo hàng tháng về việc tìm kiếm việc làm và chịu trách nhiệm về nội dung thông báo.
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 ### Chương V. HỖ TRỢ HỌC NGHỀ
 
@@ -349,7 +335,7 @@ _28/2015/TT-BLĐTBXH · Chương V_
 
 1. Trung tâm dịch vụ việc làm có trách nhiệm xem xét hồ sơ đề nghị hỗ trợ học nghề của người lao động để xác định cụ thể nghề, thời gian học nghề, thời điểm bắt đầu học nghề, mức hỗ trợ học nghề, cơ sở đào tạo nghề để trình Giám đốc Sở Lao động - Thương binh và Xã hội quyết định về việc hỗ trợ học nghề cho người lao động. Thời điểm bắt đầu học nghề của người lao động sau khi ban hành quyết định về việc hỗ trợ học nghề nhưng không quá 03 tháng kể từ ngày người lao động hết thời hạn hưởng trợ cấp thất nghiệp theo quyết định về việc hưởng trợ cấp thất nghiệp của Giám đốc Sở Lao động - Thương binh và Xã hội.
 
-2. Sau thời hạn 02 ngày làm việc kể từ ngày ghi trong phiếu hẹn trả kết quả, nếu người lao động không đến nhận quyết định về việc hỗ trợ học nghề thì được coi là không có nhu cầu hỗ trợ học nghề trừ trường hợp quy định tại Khoản 3 Điều này. Trong thời hạn 07 ngày làm việc kể từ ngày người lao động không đến nhận CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 quyết định về việc hỗ trợ học nghề theo quy định, trung tâm dịch vụ việc làm trình Giám đốc Sở Lao động - Thương binh và Xã hội quyết định về việc hủy quyết định hỗ trợ học nghề của người lao động.
+2. Sau thời hạn 02 ngày làm việc kể từ ngày ghi trong phiếu hẹn trả kết quả, nếu người lao động không đến nhận quyết định về việc hỗ trợ học nghề thì được coi là không có nhu cầu hỗ trợ học nghề trừ trường hợp quy định tại Khoản 3 Điều này. Trong thời hạn 07 ngày làm việc kể từ ngày người lao động không đến nhận quyết định về việc hỗ trợ học nghề theo quy định, trung tâm dịch vụ việc làm trình Giám đốc Sở Lao động - Thương binh và Xã hội quyết định về việc hủy quyết định hỗ trợ học nghề của người lao động.
 
 Quyết định về việc hủy quyết định hỗ trợ học nghề được trung tâm dịch vụ việc làm gửi: 01 bản đến Bảo hiểm xã hội cấp tỉnh để không thực hiện chi trả tiền hỗ trợ học nghề cho cơ sở dạy nghề; 01 bản đến cơ sở dạy nghề để không thực hiện việc dạy nghề cho người lao động; 01 bản đến người lao động. Quyết định về việc hủy quyết định hỗ trợ học nghề thực hiện theo Mẫu số 20 ban hành kèm theo Thông tư này.
 
@@ -378,8 +364,6 @@ Văn bản đề nghị hỗ trợ kinh phí đào tạo, bồi dưỡng, nâng 
 1. Thông tin chung về đơn vị: Tên; địa chỉ; ngày thành lập; ngành, nghề hoặc lĩnh vực sản xuất kinh doanh, người đại diện.
 
 2. Tình hình sản xuất, kinh doanh của đơn vị.
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 3. Tổng số lao động của đơn vị, số lao động có nguy cơ bị cắt giảm tại thời điểm đề nghị hỗ trợ (không bao gồm người lao động có giao kết hợp đồng lao động có thời hạn dưới 3 tháng), số lao động đề nghị được hỗ trợ.
 
@@ -417,7 +401,7 @@ _28/2015/TT-BLĐTBXH · Chương VI_
 
 Điều 4 Nghị định số 28/2015/NĐ-CP
 
-1. Đối với trường hợp khóa đào tạo được thực hiện tại cơ sở dạy nghề thì mức hỗ trợ kinh phí cụ thể để đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề để CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 duy trì việc làm của người lao động được tính theo tháng, thời gian học thực tế, mức thu học phí của từng nghề hoặc từng khóa đào tạo nghề theo quy định của cơ sở dạy nghề nhưng không quá mức hỗ trợ quy định tại Khoản 1 Điều 4 Nghị định số 28/2015/NĐ-CP.
+1. Đối với trường hợp khóa đào tạo được thực hiện tại cơ sở dạy nghề thì mức hỗ trợ kinh phí cụ thể để đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề để duy trì việc làm của người lao động được tính theo tháng, thời gian học thực tế, mức thu học phí của từng nghề hoặc từng khóa đào tạo nghề theo quy định của cơ sở dạy nghề nhưng không quá mức hỗ trợ quy định tại Khoản 1 Điều 4 Nghị định số 28/2015/NĐ-CP.
 
 2. Đối với trường hợp khóa đào tạo do người sử dụng lao động thực hiện thì mức hỗ trợ kinh phí đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề để duy trì việc làm cụ thể của người lao động được tính theo tháng, thời gian học thực tế của từng nghề hoặc từng khóa đào tạo nhưng không quá mức hỗ trợ quy định tại Khoản 1 Điều 4 Nghị định số 28/2015/NĐ-CP.
 
@@ -436,8 +420,6 @@ _28/2015/TT-BLĐTBXH · Chương VII_
 Đối với các đơn vị thành lập sau ngày 01 tháng 10 năm 2015 thì trong thời hạn 30 ngày kể từ ngày thành lập phải thông báo với trung tâm dịch vụ việc làm nơi đặt trụ sở làm việc về số lao động làm việc tại đơn vị theo Mẫu số 28 ban hành kèm theo Thông tư này.
 
 2. Trước ngày 03 hàng tháng, người sử dụng lao động phải thông báo theo Mẫu số 29 ban hành kèm theo Thông tư này với trung tâm dịch vụ việc làm nơi đặt trụ sở làm việc về tình hình biến động lao động làm việc tại đơn vị nếu có (tính theo tháng dương lịch của tháng liền trước thời điểm thông báo).
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 3. Trường hợp, người sử dụng lao động giảm từ 50 lao động trở lên thì phải thông báo ngay với trung tâm dịch vụ việc làm nơi đặt trụ sở làm việc để được tư vấn, hỗ trợ kịp thời.
 
@@ -475,8 +457,6 @@ _28/2015/TT-BLĐTBXH · Chương VII_
 
 3. Đề nghị hưởng trợ cấp thất nghiệp của người lao động thực hiện theo Mẫu số 03.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 4. Phiếu hẹn trả kết quả của trung tâm dịch vụ việc làm khi người lao động nộp hồ sơ đề nghị hưởng trợ cấp thất nghiệp, hồ sơ đề nghị hỗ trợ học nghề được thực hiện theo Mẫu số 04.
 
 5. Quyết định của Giám đốc Sở Lao động - Thương binh và Xã hội về việc hưởng trợ cấp thất nghiệp thực hiện theo Mẫu số 05.
@@ -506,8 +486,6 @@ CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 17. Đề nghị không thực hiện thông báo về việc tìm kiếm việc làm hàng tháng theo Mẫu số 17
 
 18. Đề nghị hỗ trợ học nghề thực hiện theo Mẫu số 18.
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 19. Quyết định của Giám đốc Sở Lao động - Thương binh và Xã hội về việc hỗ trợ học nghề đối với người lao động thực hiện theo Mẫu số 19.
 
@@ -543,8 +521,6 @@ CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 35. Quyết định thu hồi tiền hỗ trợ học nghề theo Mẫu số 35.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 36. Quyết định thu hồi kinh phí hỗ trợ, đào tạo, bồi dưỡng nâng cao trình độ kỹ năng nghề để duy trì việc làm cho người lao động theo Mẫu số 36.
 
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH
@@ -567,7 +543,7 @@ Trong quá trình thực hiện nếu có vướng mắc, đề nghị phản á
 
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
-Doãn Mậu Diệp CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 01: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc PHIẾU TƯ VẤN, GIỚI THIỆU VIỆC LÀM Kính gửi: Trung tâm Dịch vụ việc làm...................
+Doãn Mậu Diệp Mẫu số 01: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc PHIẾU TƯ VẤN, GIỚI THIỆU VIỆC LÀM Kính gửi: Trung tâm Dịch vụ việc làm...................
 
 Họ và tên:.................................................... sinh ngày...... /......./...... Nam , Nữ  Số chứng minh nhân dân:............................................................................................
 
@@ -604,8 +580,6 @@ Trình độ kỹ năng nghề (nếu có)......................................
 Khả năng nổi trội của bản thân .....................................................................................................................................
 
 .....................................................................................................................................
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 I. THÔNG TIN VỀ QUÁ TRÌNH LÀM VIỆC
 
@@ -733,7 +707,7 @@ TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
 SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
-Mẫu số 02: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 03: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐỀ NGHỊ HƯỞNG TRỢ CẤP THẤT NGHIỆP Kính gửi: Trung tâm Dịch vụ việc làm...................................
+Mẫu số 02: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội Mẫu số 03: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐỀ NGHỊ HƯỞNG TRỢ CẤP THẤT NGHIỆP Kính gửi: Trung tâm Dịch vụ việc làm...................................
 
 Tên tôi là:......................................................... sinh ngày....../......./...... Nam , Nữ  Số chứng minh nhân dân:................................................................................................
 
@@ -847,7 +821,7 @@ SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ......
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
-Mẫu số 04: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động Thương binh và Xã hội CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 05: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
+Mẫu số 04: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động Thương binh và Xã hội Mẫu số 05: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
 
 ............., ngày...... tháng.... năm.......
 
@@ -889,7 +863,7 @@ Tổng số tháng đóng bảo hiểm thất nghiệp để giải quyết hư�
 
 ................................................. tháng.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mức trợ cấp thất nghiệp hàng tháng:............................................................................ đồng (Số tiền bằng chữ:................................................................................................ đồng) Số tháng được hưởng trợ cấp thất nghiệp:........................................................... tháng.
+Mức trợ cấp thất nghiệp hàng tháng:............................................................................ đồng (Số tiền bằng chữ:................................................................................................ đồng) Số tháng được hưởng trợ cấp thất nghiệp:........................................................... tháng.
 
 Nơi nhận trợ cấp thất nghiệp (3):....................................................................................
 
@@ -916,8 +890,6 @@ GIÁM ĐỐC
 (1, 2) Ghi rõ số nhà, đường phố, tổ, thôn, xóm, làng, ấp, bản, buôn, phum, sóc.
 
 (3) Ghi rõ nơi nhận trợ cấp thất nghiệp là bảo hiểm xã hội cấp huyện.
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 PHỤ LỤC NGÀY THÔNG BÁO HÀNG THÁNG VỀ VIỆC TÌM KIẾM VIỆC LÀM
 
@@ -955,7 +927,7 @@ Chưa thông báo Xác nhận của TT GTVL (Chữ ký của cán bộ tiếp nh
 
 Khi đến Trung tâm Dịch vụ việc làm để thông báo tìm kiếm việc làm ông/bà phải mang theo chứng minh nhân dân hoặc giấy tờ tùy thân khác có dán ảnh (giấy phép lái xe, thẻ đảng viên, hộ chiếu,...) và bản thông tin này để cán bộ Trung tâm xác nhận về việc thông báo tìm kiếm việc làm của ông/bà.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 06: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI Số:..................................
+Mẫu số 06: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI Số:..................................
 
 ............., ngày...... tháng.... năm.......
 
@@ -993,7 +965,7 @@ Chỗ ở hiện nay:...........................................................
 
 Tổng số tháng hưởng trợ cấp thất nghiệp:........................................................... tháng.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Tổng số tháng đã hưởng trợ cấp thất nghiệp:...................................................... tháng.
+Tổng số tháng đã hưởng trợ cấp thất nghiệp:...................................................... tháng.
 
 Lý do tạm dừng hưởng trợ cấp thất nghiệp: ông/bà không thực hiện thông báo về việc tìm kiếm việc làm tháng......................................................................... theo quy định.
 
@@ -1015,7 +987,7 @@ GIÁM ĐỐC
 
 (1) Ngày tạm dừng hưởng trợ cấp thất nghiệp là ngày đầu tiên của tháng bị tạm dừng hưởng trợ cấp thất nghiệp.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 07: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
+Mẫu số 07: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1053,7 +1025,7 @@ Chỗ ở hiện nay:...........................................................
 
 Tổng số tháng hưởng trợ cấp thất nghiệp:........................................................... tháng.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Tạm dừng hưởng trợ cấp thất nghiệp từ ngày....................../.................../.....................
+Tạm dừng hưởng trợ cấp thất nghiệp từ ngày....................../.................../.....................
 
 Được tiếp tục hưởng trợ cấp thất nghiệp từ ngày (1) ..................../.............../...............
 
@@ -1077,7 +1049,7 @@ GIÁM ĐỐC
 
 (Ký, đóng dấu và ghi rõ họ tên) Ghi chú:
 
-(1) Ngày tiếp tục hưởng trợ cấp thất nghiệp là ngày đầu tiên của tháng hưởng trợ cấp thất nghiệp tiếp theo CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 08: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội
+(1) Ngày tiếp tục hưởng trợ cấp thất nghiệp là ngày đầu tiên của tháng hưởng trợ cấp thất nghiệp tiếp theo Mẫu số 08: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1113,7 +1085,7 @@ Tôi xin trân trọng cám ơn./.
 
 .........., ngày....... tháng..... năm.......
 
-Người đề nghị (Ký và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 09: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
+Người đề nghị (Ký và ghi rõ họ tên) Mẫu số 09: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số:..................................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1151,7 +1123,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 10: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐỀ NGHỊ CHUYỂN NƠI HƯỞNG TRỢ CẤP THẤT NGHIỆP Kính gửi: Trung tâm Dịch vụ việc làm..........................................................
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 10: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐỀ NGHỊ CHUYỂN NƠI HƯỞNG TRỢ CẤP THẤT NGHIỆP Kính gửi: Trung tâm Dịch vụ việc làm..........................................................
 
 Tên tôi là:....................................................................... sinh ngày........../......../............
 
@@ -1179,7 +1151,7 @@ tôi đề nghị quý Trung tâm chuyển nơi hưởng trợ cấp thất nghi
 
 .........., ngày....... tháng..... năm........
 
-Người đề nghị (Ký, ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 11: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
+Người đề nghị (Ký, ghi rõ họ tên) Mẫu số 11: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -1237,7 +1209,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 12: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 12: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -1277,7 +1249,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 13: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 13: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -1321,7 +1293,7 @@ GIÁM ĐỐC
 
 (Ký, đóng dấu và ghi rõ họ tên) Ghi chú:
 
-(1) Ghi rõ bảo hiểm xã hội tỉnh/thành phố......................... (nơi người lao động chuyển đi) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 14: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội BẢO HIỂM XÃ HỘI VIỆT NAM BHXH TỈNH/TP...........
+(1) Ghi rõ bảo hiểm xã hội tỉnh/thành phố......................... (nơi người lao động chuyển đi) Mẫu số 14: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội BẢO HIỂM XÃ HỘI VIỆT NAM BHXH TỈNH/TP...........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1349,7 +1321,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 15: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, TP....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số....................
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 15: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, TP....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số....................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1387,7 +1359,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 16: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THÔNG BÁO VỀ VIỆC TÌM KIẾM VIỆC LÀM Tháng hưởng trợ cấp thất nghiệp thứ:...........
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 16: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THÔNG BÁO VỀ VIỆC TÌM KIẾM VIỆC LÀM Tháng hưởng trợ cấp thất nghiệp thứ:...........
 
 Kính gửi: Trung tâm Dịch vụ việc làm....................................................
 
@@ -1437,7 +1409,7 @@ Tôi cam đoan nội dung ghi trên là đúng sự thật, nếu sai tôi chị
 
 .........., ngày..... tháng.... năm......
 
-Người thông báo (Ký, ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 17: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+Người thông báo (Ký, ghi rõ họ tên) Mẫu số 17: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
 ĐỀ NGHỊ KHÔNG THỰC HIỆN THÔNG BÁO HÀNG THÁNG VỀ VIỆC TÌM KIẾM VIỆC LÀM
 
@@ -1469,7 +1441,7 @@ Do đó, tôi đề nghị quý Trung tâm cho tôi không phải thực hiện 
 
 Người đề nghị (Ký, ghi rõ họ tên) Ghi chú:
 
-(1) Nêu cụ thể một trong các trường hợp không phải thực hiện thông báo hàng tháng về việc tìm kiếm việc làm CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 18: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+(1) Nêu cụ thể một trong các trường hợp không phải thực hiện thông báo hàng tháng về việc tìm kiếm việc làm Mẫu số 18: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
 ĐỀ NGHỊ HỖ TRỢ HỌC NGHỀ
 
@@ -1507,7 +1479,7 @@ Người đề nghị (Ký, ghi rõ họ tên) Ghi chú:
 
 (1, 2) Ghi rõ số nhà, đường phố, tổ, thôn, xóm, làng, ấp, bản, buôn, phum, sóc.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 19: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số.......................
+Mẫu số 19: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số.......................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1559,7 +1531,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 20: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số.......................
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 20: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ....... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI Số.......................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1599,7 +1571,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 21: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội I. Mẫu xác nhận về việc đã giải quyết hưởng trợ cấp thất nghiệp 5,5cm 2 cm Đã hưởng trợ cấp thất nghiệp Theo QĐ số:...... ngày...../...../.....
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 21: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội I. Mẫu xác nhận về việc đã giải quyết hưởng trợ cấp thất nghiệp 5,5cm 2 cm Đã hưởng trợ cấp thất nghiệp Theo QĐ số:...... ngày...../...../.....
 
 Từ ngày............./............/............
 
@@ -1615,7 +1587,7 @@ Từ ngày............../............/.............
 
 Trung tâm Dịch vụ việc làm ký và đóng dấu Trung tâm vào góc bên phải của xác nhận.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 22: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
+Mẫu số 22: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -1655,7 +1627,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 23: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 23: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
 THÔNG BÁO
 
@@ -1689,7 +1661,7 @@ Người thông báo (Ký, ghi rõ họ tên) Ghi chú :
 
 (1) Có việc làm; thực hiện nghĩa vụ quân sự, nghĩa vụ công an; đi học tập có thời hạn từ đủ 12 tháng trở lên; chấp hành quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 24: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI ............., ngày...... tháng.... năm.......
+Mẫu số 24: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SỞ LAO ĐỘNG - THƯƠNG BINH Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI ............., ngày...... tháng.... năm.......
 
 Số:..................................
 
@@ -1729,7 +1701,7 @@ Lý do chấm dứt hưởng trợ cấp thất nghiệp:.......................
 
 ........................................................................................................................................
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Tổng số tháng hưởng trợ cấp thất nghiệp là:........................................................ tháng Số tháng đã hưởng trợ cấp thất nghiệp:................................................................ tháng Thời gian đóng bảo hiểm thất nghiệp được bảo lưu (nếu có):............................. tháng.
+Tổng số tháng hưởng trợ cấp thất nghiệp là:........................................................ tháng Số tháng đã hưởng trợ cấp thất nghiệp:................................................................ tháng Thời gian đóng bảo hiểm thất nghiệp được bảo lưu (nếu có):............................. tháng.
 
 Điều 2. Quyết định này có hiệu lực kể từ ngày ký.
 
@@ -1745,7 +1717,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 25: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 25: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
 BIÊN BẢN BÀN GIAO SỔ BẢO HIỂM XÃ HỘI CỦA NGƯỜI LAO ĐỘNG
 
@@ -1781,7 +1753,7 @@ NGƯỜI ĐẠI DIỆN BÊN B
 
 (1) Danh sách kèm theo, bao gồm một số nội dung cơ bản sau: họ tên, số sổ, ngày cấp, nơi cấp,...
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 26: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI Số:..................................
+Mẫu số 26: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI Số:..................................
 
 ............., ngày...... tháng.... năm.......
 
@@ -1817,7 +1789,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 27: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ...
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 27: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ...
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1887,7 +1859,7 @@ Tên đơn vị:....................................
 
 Điện thoại.....................................
 
-Mẫu số 28: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 ........, ngày...... tháng.... năm............
+Mẫu số 28: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ........, ngày...... tháng.... năm............
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1907,7 +1879,7 @@ Tên đơn vị:...........................................
 
 Điện thoại:...........................................
 
-Mẫu số 29: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Số sổ Dân Số BHXH tộc CMND (nếu Nam Nữ có) Thông tin cá nhân
+Mẫu số 29: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội Số sổ Dân Số BHXH tộc CMND (nếu Nam Nữ có) Thông tin cá nhân
 
 ...
 
@@ -1923,7 +1895,7 @@ II. DANH SÁCH LAO ĐỘNG GIẢM
 
 STT
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Nữ Thuộc đối tượng tham Số sổ Dân Số gia BHXH tộc CMND (nếu có) BHTN Thông tin cá nhân Cũ Mới Cũ Tiền lương Mới Vị trí công việc Trình độ chuyên môn kỹ thuật Cũ Mới
+Nữ Thuộc đối tượng tham Số sổ Dân Số gia BHXH tộc CMND (nếu có) BHTN Thông tin cá nhân Cũ Mới Cũ Tiền lương Mới Vị trí công việc Trình độ chuyên môn kỹ thuật Cũ Mới
 
 .......
 
@@ -1941,7 +1913,7 @@ STT Họ và tên Ngày, tháng, năm sinh
 
 IV. THAY ĐỔI THÔNG TIN VỀ NGƯỜI LAO ĐỘNG
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Ghi chú:
+Ghi chú:
 
 1. Nội dung thông tin về “Trình độ chuyên môn kỹ thuật” trong Mục II, Mục III, Mục IV, Mục V
 
@@ -1965,7 +1937,7 @@ CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Ghi chú:
 
 “9c”: HĐLĐ/HĐLV từ đủ 03 tháng đến dưới 12 tháng.
 
-“9d”: HĐLĐ/HĐLV dưới 03 tháng GIÁM ĐỐC (Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 30: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ...
+“9d”: HĐLĐ/HĐLV dưới 03 tháng GIÁM ĐỐC (Ký, đóng dấu và ghi rõ họ tên) Mẫu số 30: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/THÀNH PHỐ...
 
 SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
@@ -2007,8 +1979,6 @@ III. THỰC HIỆN CHÍNH SÁCH BẢO HIỂM THẤT NGHIỆP
 
 2. Số người chuyển nơi hưởng trợ cấp thất nghiệp đi địa phương khác:.......... người.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 3. Số người có quyết định hưởng trợ cấp thất nghiệp:.............................. người.
 
 4. Số tiền chi trả trợ cấp thất nghiệp:.......................................................... đồng.
@@ -2045,7 +2015,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 31: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ.....
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 31: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ.....
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -2063,7 +2033,7 @@ Kính gửi:
 
 - Sở Lao động - Thương binh và Xã hội tỉnh/thành phố......
 
-I. Tình hình tiếp nhận và giải quyết các chế độ bảo hiểm thất nghiệp TT Nội dung Số lượng Lũy kế Số người nộp hồ sơ đề nghị hưởng trợ cấp thất nghiệp (TCTN) (người) Trong đó: số người ở địa phương khác nộp hồ sơ đề nghị hưởng TCTN (người) Số người nộp hồ sơ nhưng không đủ điều kiện hưởng TCTN (người) Tổng < = 24 tuổi Nam 25 - 40 tuổi Số người có quyết định hưởng TCTN > 40 tuổi hàng tháng (người) < = 24 tuổi Nữ 25 - 40 tuổi > 40 tuổi Số người bị hủy quyết định hưởng trợ cấp thất nghiệp (người) Số người chuyển nơi Chuyển đi hưởng TCTN (người) Chuyển đến Số người tạm dừng trợ cấp thất nghiệp (người) Số người tiếp tục hưởng trợ cấp thất nghiệp (người) Tổng Trong đó: Hết thời gian hưởng Trong đó: Có việc làm Số người chấm dứt hưởng trợ cấp thất Trong đó: Không thông báo tìm kiếm VL trong 03 tháng liên tục nghiệp (người) Trong đó: Bị xử phạt vi phạm hành chính về bảo hiểm thất nghiệp Khác CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
+I. Tình hình tiếp nhận và giải quyết các chế độ bảo hiểm thất nghiệp TT Nội dung Số lượng Lũy kế Số người nộp hồ sơ đề nghị hưởng trợ cấp thất nghiệp (TCTN) (người) Trong đó: số người ở địa phương khác nộp hồ sơ đề nghị hưởng TCTN (người) Số người nộp hồ sơ nhưng không đủ điều kiện hưởng TCTN (người) Tổng < = 24 tuổi Nam 25 - 40 tuổi Số người có quyết định hưởng TCTN > 40 tuổi hàng tháng (người) < = 24 tuổi Nữ 25 - 40 tuổi > 40 tuổi Số người bị hủy quyết định hưởng trợ cấp thất nghiệp (người) Số người chuyển nơi Chuyển đi hưởng TCTN (người) Chuyển đến Số người tạm dừng trợ cấp thất nghiệp (người) Số người tiếp tục hưởng trợ cấp thất nghiệp (người) Tổng Trong đó: Hết thời gian hưởng Trong đó: Có việc làm Số người chấm dứt hưởng trợ cấp thất Trong đó: Không thông báo tìm kiếm VL trong 03 tháng liên tục nghiệp (người) Trong đó: Bị xử phạt vi phạm hành chính về bảo hiểm thất nghiệp Khác
 
 TT
 
@@ -2079,7 +2049,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 32: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 32: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI TỈNH/THÀNH PHỐ...
 
 TRUNG TÂM DỊCH VỤ VIỆC LÀM
 
@@ -2122,8 +2092,6 @@ III. THỰC HIỆN CHÍNH SÁCH BẢO HIỂM THẤT NGHIỆP
 1. Số người nộp hồ sơ đề nghị hưởng trợ cấp thất nghiệp:................................. người.
 
 2. Số người nộp hồ sơ nhưng không đủ điều kiện hưởng trợ cấp thất nghiệp:...... người.
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 3. Số người đã có quyết định hưởng trợ cấp thất nghiệp:................................... người.
 
@@ -2175,7 +2143,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 33: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội TÊN DOANH NGHIỆP/CƠ QUAN/ TỔ CHỨC....................
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 33: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội TÊN DOANH NGHIỆP/CƠ QUAN/ TỔ CHỨC....................
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2225,8 +2193,6 @@ Trong đó:
 
 - Số người giao kết hợp đồng lao động không xác định thời hạn:...................... người.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 2. Số người giao kết hợp đồng làm việc:............................................................ người.
 
 Trong đó:
@@ -2249,7 +2215,7 @@ NGƯỜI ĐẠI DIỆN
 
 (Ký, đóng dấu và ghi rõ họ tên) Ghi chú: Báo cáo này hoàn thành và gửi về Sở Lao động - Thương binh và Xã hội trước ngày 15.01 của năm sau.
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 34: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP....
+Mẫu số 34: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP....
 
 SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
@@ -2291,8 +2257,6 @@ Tổng số tiền trợ cấp thất nghiệp theo Quyết định số........
 
 Lý do:..............................................................................................................................
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 Điều 2. Giám đốc Trung tâm Dịch vụ việc làm................ và Giám đốc Bảo hiểm xã hội tỉnh/thành phố.................... thực hiện thu hồi tiền trợ cấp thất nghiệp và bảo hiểm y tế đã chi cho ông/bà.....................
 
 Điều 3. Quyết định này có hiệu lực kể từ ngày ký.
@@ -2307,7 +2271,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 35: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP....
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 35: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP....
 
 SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
@@ -2351,8 +2315,6 @@ là:............................... đồng (bằng chữ:......................
 
 Lý do:..............................................................................................................................
 
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
-
 Điều 2. Giám đốc Trung tâm Dịch vụ việc làm................ và Giám đốc Bảo hiểm xã hội tỉnh/thành phố................... thực hiện thu hồi tiền hỗ trợ học nghề đã chi cho ông/bà......................
 
 Điều 3. Quyết định này có hiệu lực kể từ ngày ký.
@@ -2367,7 +2329,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015 Mẫu số 36: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP...
+(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 36: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ỦY BAN NHÂN DÂN TỈNH/TP...
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2400,8 +2362,6 @@ Tổng số kinh phí được hỗ trợ theo Quyết định số.............
 ngày....../......./.......:....................... đồng (bằng chữ:............................................................) Số kinh phí hỗ trợ bị thu hồi:.................. đồng (bằng chữ...........................................).
 
 Lý do bị thu hồi...............................................................................................................
-
-CÔNG BÁO/Số 969 + 970/Ngày 04-9-2015
 
 Điều 2. Giám đốc Sở Lao động - Thương binh và Xã hội và Giám đốc Bảo hiểm xã hội tỉnh/thành phố.............................. thực hiện thu hồi kinh phí hỗ trợ đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề để duy trì việc làm cho người lao động đã chi cho........................................................ (đơn vị được hỗ trợ).
 

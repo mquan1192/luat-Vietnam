@@ -27,7 +27,11 @@
     },
     {
       "name": "155_2016_TT-BTC(15758).pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGz47sUmtsReyYMkmCDIsbVDyW4WE7wgfj2uNGnTvEgxM5djp1u5GWPAwIk4yAKtt&file_name=155_2016_TT-BTC(15758).pdf"
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGz47sUmtsReyYMkmCDIsbVDyW4WE7wgfj2uNGnTvEgxM5djp1u5GWPAwIk4yAKtt&file_name=155_2016_TT-BTC(15758).pdf",
+      "path": "raw/congbao/21231/155_2016_TT-BTC-15758-.pdf",
+      "sha256": "4ff5e1d92c9ec779989001ad39d6ac6d08647f7f08fabe564ad0cccc6e91687c",
+      "bytes": 628246,
+      "content_type": "application/octet-stream"
     }
   ]
 }

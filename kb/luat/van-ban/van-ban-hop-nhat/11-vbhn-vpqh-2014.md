@@ -123,8 +123,6 @@ fetched_at: 2026-12-13T06:05:44.372777007+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:04:13 +07:00 CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -171,8 +169,6 @@ Luật giáo dục nghề nghiệp số 74/2014/QH13 có căn cứ ban hành nh�
 
 Quốc hội ban hành Luật giáo dục nghề nghiệp.” Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 1. Giáo dục chính quy là hình thức đào tạo theo các khoá học tập trung toàn bộ thời gian tại cơ sở giáo dục đại học để thực hiện chương trình đào tạo một trình độ của giáo dục đại học.
 
 2. Giáo dục thường xuyên gồm vừa làm vừa học và đào tạo từ xa, là hình thức đào tạo theo các lớp học, khóa học tại cơ sở giáo dục đại học hoặc cơ sở liên kết đào tạo, phù hợp với yêu cầu của người học để thực hiện chương trình đào tạo ở trình độ3 đại học.
@@ -201,7 +197,7 @@ b) Đào tạo người học có phẩm chất chính trị, đạo đức; có
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 công nghệ tương xứng với trình độ đào tạo; có sức khỏe; có khả năng sáng tạo và trách nhiệm nghề nghiệp, thích nghi với môi trường làm việc; có ý thức phục vụ nhân dân.
+công nghệ tương xứng với trình độ đào tạo; có sức khỏe; có khả năng sáng tạo và trách nhiệm nghề nghiệp, thích nghi với môi trường làm việc; có ý thức phục vụ nhân dân.
 
 2. Mục tiêu cụ thể đào tạo trình độ5 đại học, thạc sĩ, tiến sĩ:
 
@@ -241,8 +237,6 @@ Cụm từ “trình độ cao đẳng,” được bãi bỏ theo quy định t
 
 Điểm này được bãi bỏ theo quy định tại khoản 3 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 c) Đại học vùng, đại học quốc gia (sau đây gọi chung là đại học);
 
 d) Viện nghiên cứu khoa học được phép đào tạo trình độ tiến sĩ.
@@ -280,8 +274,6 @@ _11/VBHN-VPQH · Chương I_
 1. Cơ sở giáo dục đại học được phân tầng nhằm phục vụ công tác quy hoạch mạng lưới cơ sở giáo dục đại học phù hợp với yêu cầu phát triển kinh tế - xã hội và xây dựng kế hoạch đầu tư phát triển, nâng cao năng lực đào tạo và nghiên cứu khoa học của cơ sở giáo dục đại học; thực hiện quản lý nhà nước.
 
 2. Cơ sở giáo dục đại học được xếp hạng nhằm đánh giá uy tín và chất lượng đào tạo; phục vụ công tác quản lý nhà nước và ưu tiên đầu tư từ ngân sách nhà nước.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 3. Cơ sở giáo dục đại học được phân tầng và xếp hạng theo các tiêu chí:
 
@@ -325,7 +317,7 @@ _11/VBHN-VPQH · Chương I_
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 phương, cho từng thời kỳ, phù hợp với chiến lược phát triển kinh tế - xã hội và quốc phòng, an ninh của đất nước.
+phương, cho từng thời kỳ, phù hợp với chiến lược phát triển kinh tế - xã hội và quốc phòng, an ninh của đất nước.
 
 2. Nguyên tắc quy hoạch mạng lưới cơ sở giáo dục đại học:
 
@@ -358,8 +350,6 @@ _11/VBHN-VPQH · Chương I_
 2. Tăng ngân sách nhà nước đầu tư cho giáo dục đại học; đầu tư có trọng điểm để hình thành một số cơ sở giáo dục đại học chất lượng cao, theo định hướng nghiên cứu thuộc lĩnh vực khoa học cơ bản, các ngành công nghệ cao và ngành kinh tế - xã hội then chốt đạt trình độ tiên tiến của khu vực và thế giới.
 
 3. Thực hiện xã hội hóa giáo dục đại học; ưu tiên về đất đai, thuế, tín dụng, đào tạo cán bộ để khuyến khích các cơ sở giáo dục đại học tư thục và cơ sở giáo dục đại học có vốn đầu tư nước ngoài hoạt động không vì lợi nhuận; ưu tiên cho phép thành lập cơ sở giáo dục đại học tư thục có vốn đầu tư lớn, bảo đảm các điều kiện thành lập theo quy định của pháp luật; cấm lợi dụng các hoạt động giáo dục đại học vì mục đích vụ lợi.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 4. Gắn đào tạo với nghiên cứu và triển khai ứng dụng khoa học và công nghệ;
 
@@ -396,8 +386,6 @@ _11/VBHN-VPQH · Chương II > Mục 1_
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 12 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 a) Hội đồng trường;
 
@@ -457,8 +445,6 @@ Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tạ
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 a) Quyết nghị chiến lược, quy hoạch, kế hoạch phát triển và quy chế về tổ chức và hoạt động của nhà trường;
 
 b) Quyết nghị phương hướng hoạt động đào tạo, khoa học và công nghệ, hợp tác quốc tế, bảo đảm chất lượng giáo dục;
@@ -501,8 +487,6 @@ b) Quyết nghị chiến lược, quy hoạch, kế hoạch phát triển và q
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 c) Quyết nghị phương hướng hoạt động đào tạo, khoa học và công nghệ, hợp tác quốc tế, bảo đảm chất lượng giáo dục;
 
 d) Quyết nghị những vấn đề về tổ chức, nhân sự, tài chính, tài sản và phương hướng đầu tư phát triển của nhà trường;
@@ -543,8 +527,6 @@ d) Quyết nghị về việc thành lập, giải thể, sáp nhập, chia, tá
 
 a) Giám đốc, các phó giám đốc; bí thư đảng ủy, chủ tịch Công đoàn, bí thư Đoàn Thanh niên cộng sản Hồ Chí Minh; hiệu trưởng các trường cao đẳng, đại học thành viên; viện trưởng các viện nghiên cứu khoa học thành viên;
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 b) Đại diện cơ quan quản lý nhà nước; một số thành viên hoạt động trong lĩnh vực giáo dục, khoa học, công nghệ, sản xuất, kinh doanh.
 
 3. Nhiệm kỳ của hội đồng đại học là 05 năm và theo nhiệm kỳ của giám đốc đại học. Hội đồng đại học làm việc theo nguyên tắc tập thể, quyết định theo đa số.
@@ -581,8 +563,6 @@ Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tạ
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 b) Có trình độ tiến sĩ đối với hiệu trưởng trường đại học, giám đốc học viện, đại học20;
 
 c) Có sức khỏe tốt. Độ tuổi khi bổ nhiệm hiệu trưởng cơ sở giáo dục đại học công lập bảo đảm để tham gia ít nhất một nhiệm kỳ hiệu trưởng.
@@ -615,7 +595,7 @@ _11/VBHN-VPQH · Chương II > Mục 1_
 
 1. Phân hiệu của cơ sở giáo dục đại học thuộc cơ cấu tổ chức và chịu sự quản lý, điều hành của cơ sở giáo dục đại học. Phân hiệu của cơ sở giáo dục đại học Cụm từ “có trình độ thạc sĩ trở lên đối với hiệu trưởng trường cao đẳng” được bãi bỏ theo quy định tại điểm đ khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 không có tư cách pháp nhân độc lập, đóng ở tỉnh, thành phố khác với nơi đặt trụ sở chính của cơ sở giáo dục đại học, chịu sự quản lý của Ủy ban nhân dân cấp tỉnh nơi đặt phân hiệu.
+không có tư cách pháp nhân độc lập, đóng ở tỉnh, thành phố khác với nơi đặt trụ sở chính của cơ sở giáo dục đại học, chịu sự quản lý của Ủy ban nhân dân cấp tỉnh nơi đặt phân hiệu.
 
 2. Phân hiệu của cơ sở giáo dục đại học thực hiện các nhiệm vụ theo sự điều hành của hiệu trưởng, báo cáo với hiệu trưởng về các hoạt động của phân hiệu, báo cáo với Ủy ban nhân dân cấp tỉnh nơi đặt phân hiệu về các hoạt động liên quan đến thẩm quyền quản lý của địa phương.
 
@@ -649,7 +629,7 @@ _11/VBHN-VPQH · Chương II > Mục 2_
 
 a) Có quyết định thành lập hoặc quyết định cho phép thành lập cơ sở giáo dục đại học;
 
-b) Có đất đai, cơ sở vật chất, thiết bị, ký túc xá sinh viên, cơ sở phục vụ giáo dục thể chất đáp ứng yêu cầu hoạt động đào tạo; địa điểm xây dựng bảo đảm môi CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 trường sư phạm, an toàn cho người học, người dạy và người lao động theo nội dung dự án đã cam kết;
+b) Có đất đai, cơ sở vật chất, thiết bị, ký túc xá sinh viên, cơ sở phục vụ giáo dục thể chất đáp ứng yêu cầu hoạt động đào tạo; địa điểm xây dựng bảo đảm môi trường sư phạm, an toàn cho người học, người dạy và người lao động theo nội dung dự án đã cam kết;
 
 c) Có chương trình đào tạo và giáo trình, tài liệu giảng dạy, học tập theo quy định;
 
@@ -695,8 +675,6 @@ d) Vi phạm quy định của pháp luật về giáo dục bị xử phạt vi
 
 3. Sau thời hạn đình chỉ, nếu nguyên nhân dẫn đến việc đình chỉ được khắc phục thì người có thẩm quyền quyết định đình chỉ ra quyết định cho phép tiếp tục hoạt động đào tạo.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ##### Điều 26. Giải thể cơ sở giáo dục đại học
 
 _11/VBHN-VPQH · Chương II > Mục 2_
@@ -732,8 +710,6 @@ _11/VBHN-VPQH · Chương II > Mục 2_
 quyết định cho phép thành lập trường cao đẳng tư thục.” được bãi bỏ theo quy định tại khoản 3
 
 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 4. Bộ trưởng Bộ Giáo dục và Đào tạo quyết định cho phép hoạt động đào tạo, đình chỉ hoạt động đào tạo đối với23 trường đại học, học viện, viện nghiên cứu khoa học được phép đào tạo trình độ tiến sĩ và cơ sở giáo dục đại học có vốn đầu tư nước ngoài.
 
@@ -779,8 +755,6 @@ Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tạ
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm c khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 b) Quản lý, điều hành, tổ chức các hoạt động đào tạo của đại học;
 
 c) Huy động, quản lý, sử dụng các nguồn lực, chia sẻ tài nguyên và cơ sở vật chất dùng chung trong đại học;
@@ -821,8 +795,6 @@ _11/VBHN-VPQH · Chương III_
 
 8. Thực hiện các nhiệm vụ và quyền hạn khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ##### Điều 32. Quyền tự chủ của cơ sở giáo dục đại học
 
 _11/VBHN-VPQH · Chương III_
@@ -857,7 +829,7 @@ Cụm từ “cao đẳng,” được bãi bỏ theo quy định tại điểm 
 
 Cụm từ “cao đẳng,” được bãi bỏ theo quy định tại điểm a khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 chuyên ngành đào tạo trình độ thạc sĩ, tiến sĩ trong danh mục ngành, chuyên ngành đào tạo đã được phê duyệt thuộc lĩnh vực đào tạo của nhà trường khi có đủ năng lực đáp ứng các điều kiện theo quy định.
+chuyên ngành đào tạo trình độ thạc sĩ, tiến sĩ trong danh mục ngành, chuyên ngành đào tạo đã được phê duyệt thuộc lĩnh vực đào tạo của nhà trường khi có đủ năng lực đáp ứng các điều kiện theo quy định.
 
 ##### Điều 34. Chỉ tiêu tuyển sinh và tổ chức tuyển sinh
 
@@ -899,7 +871,7 @@ _11/VBHN-VPQH · Chương IV_
 
 a) Chương trình đào tạo trình độ29 đại học gồm: mục tiêu, chuẩn kiến thức, kỹ năng của người học sau khi tốt nghiệp; nội dung đào tạo, phương pháp đánh giá Cụm từ “cao đẳng,” được bãi bỏ theo quy định tại điểm a khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 đối với mỗi môn học và ngành học, trình độ đào tạo; bảo đảm yêu cầu liên thông giữa các trình độ và với các chương trình đào tạo khác;
+đối với mỗi môn học và ngành học, trình độ đào tạo; bảo đảm yêu cầu liên thông giữa các trình độ và với các chương trình đào tạo khác;
 
 b) Chương trình đào tạo trình độ thạc sĩ, tiến sĩ gồm: mục tiêu, chuẩn kiến thức, kỹ năng của học viên, nghiên cứu sinh sau khi tốt nghiệp; khối lượng kiến thức, kết cấu chương trình đào tạo trình độ thạc sĩ, tiến sĩ, luận văn, luận án;
 
@@ -923,7 +895,7 @@ d) Cơ sở giáo dục đại học phải thực hiện các quy định về 
 
 3. Bộ trưởng Bộ Giáo dục và Đào tạo quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp đối với mỗi trình độ đào tạo của giáo dục đại học; quy trình xây dựng, thẩm định và ban hành chương trình đào tạo trình độ30 đại học, thạc sĩ, tiến sĩ; quy định các môn học bắt buộc Cụm từ “cao đẳng,” được bãi bỏ theo quy định tại điểm a khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 trong chương trình đào tạo đối với các trình độ đào tạo của cơ sở giáo dục đại học có vốn đầu tư nước ngoài; quy định việc biên soạn, lựa chọn, thẩm định, duyệt và sử dụng tài liệu giảng dạy, giáo trình giáo dục đại học.
+trong chương trình đào tạo đối với các trình độ đào tạo của cơ sở giáo dục đại học có vốn đầu tư nước ngoài; quy định việc biên soạn, lựa chọn, thẩm định, duyệt và sử dụng tài liệu giảng dạy, giáo trình giáo dục đại học.
 
 ##### Điều 37. Tổ chức và quản lý đào tạo
 
@@ -957,8 +929,6 @@ Cụm từ “bằng tốt nghiệp cao đẳng” được bãi bỏ theo quy �
 
 Điểm này được bãi bỏ theo quy định tại khoản 3 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 2. Cơ sở giáo dục đại học in phôi văn bằng, cấp văn bằng cho người học; công bố công khai các thông tin liên quan về văn bằng cho người học trên trang thông tin điện tử của cơ sở giáo dục đại học.
 
 3. Bộ trưởng Bộ Giáo dục và Đào tạo quy định mẫu văn bằng giáo dục đại học;
@@ -990,8 +960,6 @@ _11/VBHN-VPQH · Chương V_
 3. Xây dựng các phòng thí nghiệm, các cơ sở nghiên cứu phục vụ đào tạo và nghiên cứu khoa học, các vườn ươm công nghệ, gắn phát triển công nghệ với tạo sản phẩm mới.
 
 4. Tham gia tuyển chọn, tư vấn, phản biện, thực hiện các nhiệm vụ, hợp đồng khoa học và công nghệ, các nhiệm vụ theo đơn đặt hàng.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 41. Nhiệm vụ và quyền hạn của cơ sở giáo dục đại học trong hoạt động khoa học và công nghệ
 
@@ -1033,8 +1001,6 @@ _11/VBHN-VPQH · Chương VI_
 
 1. Nâng cao chất lượng giáo dục đại học theo hướng hiện đại, tiếp cận nền giáo dục đại học tiên tiến trong khu vực và trên thế giới.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 2. Tạo điều kiện để cơ sở giáo dục đại học phát triển bền vững, đào tạo nguồn nhân lực có trình độ và chất lượng cao, phục vụ sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.
 
 ##### Điều 44. Các hình thức hợp tác quốc tế của cơ sở giáo dục đại học
@@ -1073,7 +1039,7 @@ _11/VBHN-VPQH · Chương VI_
 
 Cụm từ “cao đẳng,” được bãi bỏ theo quy định tại điểm a khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 Giám đốc đại học phê duyệt chương trình liên kết đào tạo với nước ngoài trình độ cao đẳng, đại học, thạc sĩ, tiến sĩ tổ chức tại đại học.
+Giám đốc đại học phê duyệt chương trình liên kết đào tạo với nước ngoài trình độ cao đẳng, đại học, thạc sĩ, tiến sĩ tổ chức tại đại học.
 
 5. Trường hợp chương trình liên kết đào tạo với nước ngoài bị đình chỉ tuyển sinh hoặc bị chấm dứt hoạt động do không duy trì điều kiện quy định tại khoản 3 Điều này, cơ sở giáo dục đại học phải bảo đảm lợi ích hợp pháp của giảng viên, người học và người lao động; bồi hoàn kinh phí cho người học, thanh toán các khoản thù lao giảng dạy, các quyền lợi khác của giảng viên và người lao động theo hợp đồng lao động đã ký kết hoặc thỏa ước lao động tập thể, thanh toán các khoản nợ thuế và các khoản nợ khác (nếu có).
 
@@ -1106,8 +1072,6 @@ c) Có điều lệ, tôn chỉ, mục đích hoạt động rõ ràng;
 d) Có quy chế tổ chức, hoạt động của văn phòng đại diện dự kiến thành lập tại Việt Nam phù hợp với quy định của pháp luật Việt Nam.
 
 4. Bộ trưởng Bộ Giáo dục và Đào tạo cấp giấy phép thành lập văn phòng đại diện của cơ sở giáo dục nước ngoài hoạt động trong lĩnh vực giáo dục đại học.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 5. Văn phòng đại diện của cơ sở giáo dục đại học nước ngoài chấm dứt hoạt động trong các trường hợp sau:
 
@@ -1144,8 +1108,6 @@ _11/VBHN-VPQH · Chương VI_
 3. Bộ trưởng Bộ Giáo dục và Đào tạo quy định việc khuyến khích cơ sở giáo dục đại học đầu tư, mở rộng giao lưu, hợp tác quốc tế trong hoạt động giảng dạy, đào tạo, nghiên cứu khoa học và chuyển giao công nghệ với nước ngoài;
 
 quy định việc quản lý hoạt động cơ sở giáo dục đại học nước ngoài tại Việt Nam, việc liên kết của cơ sở giáo dục đại học Việt Nam với cơ sở giáo dục đại học nước ngoài.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ### Chương VII. BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC ĐẠI HỌC
 
@@ -1197,7 +1159,7 @@ c) Phòng học, phòng làm việc, thư viện, hệ thống công nghệ thô
 
 d) Nguồn lực tài chính.
 
-5. Công bố công khai các điều kiện bảo đảm chất lượng đào tạo, kết quả đào tạo và nghiên cứu khoa học, kết quả đánh giá và kiểm định chất lượng trên trang CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 thông tin điện tử của Bộ Giáo dục và Đào tạo, của cơ sở giáo dục đại học và phương tiện thông tin đại chúng.
+5. Công bố công khai các điều kiện bảo đảm chất lượng đào tạo, kết quả đào tạo và nghiên cứu khoa học, kết quả đánh giá và kiểm định chất lượng trên trang thông tin điện tử của Bộ Giáo dục và Đào tạo, của cơ sở giáo dục đại học và phương tiện thông tin đại chúng.
 
 ##### Điều 51. Nhiệm vụ và quyền hạn của cơ sở giáo dục đại học về kiểm định chất lượng giáo dục đại học
 
@@ -1230,8 +1192,6 @@ _11/VBHN-VPQH · Chương VII_
 Kết quả kiểm định chất lượng giáo dục đại học được sử dụng làm căn cứ để xác định chất lượng giáo dục đại học, vị thế và uy tín của cơ sở giáo dục đại học;
 
 thực hiện quyền tự chủ, tự chịu trách nhiệm; hỗ trợ đầu tư, giao nhiệm vụ; là căn cứ để Nhà nước và xã hội giám sát hoạt động của cơ sở giáo dục đại học.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ### Chương VIII. GIẢNG VIÊN
 
@@ -1277,8 +1237,6 @@ _11/VBHN-VPQH · Chương VIII_
 
 1. Giảng viên trong cơ sở giáo dục đại học được cử đi học nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ; được hưởng tiền lương, phụ cấp ưu đãi theo nghề, phụ cấp thâm niên và các phụ cấp khác theo quy định của Chính phủ.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 2. Giảng viên trong cơ sở giáo dục đại học ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn được tạo điều kiện về chỗ ở, được hưởng chế độ phụ cấp và các chính sách ưu đãi theo quy định của Chính phủ.
 
 3. Nhà nước có chính sách điều động, biệt phái giảng viên làm việc tại cơ sở giáo dục đại học ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; khuyến khích giảng viên trong cơ sở giáo dục đại học ở vùng thuận lợi đến công tác tại các cơ sở giáo dục đại học ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; tạo điều kiện để giảng viên ở vùng này an tâm công tác.
@@ -1320,8 +1278,6 @@ _11/VBHN-VPQH · Chương IX_
 Người học là người đang học tập và nghiên cứu khoa học tại cơ sở giáo dục đại học, gồm sinh viên của35 chương trình đào tạo đại học; học viên của chương trình đào tạo thạc sĩ; nghiên cứu sinh của chương trình đào tạo tiến sĩ.
 
 Cụm từ “chương trình đào tạo cao đẳng” được bãi bỏ theo quy định tại điểm g khoản 2 Điều 77 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 60. Nhiệm vụ và quyền của người học
 
@@ -1369,7 +1325,7 @@ _11/VBHN-VPQH · Chương IX_
 
 _11/VBHN-VPQH · Chương IX_
 
-1. Người học chương trình giáo dục đại học nếu được hưởng học bổng và chi phí đào tạo do Nhà nước cấp hoặc do nước ngoài tài trợ theo Hiệp định ký kết với Nhà nước Việt Nam, thì sau khi tốt nghiệp phải chấp hành sự điều động CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 làm việc của Nhà nước trong thời gian ít nhất là gấp đôi thời gian được hưởng học bổng và chi phí đào tạo, nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo.
+1. Người học chương trình giáo dục đại học nếu được hưởng học bổng và chi phí đào tạo do Nhà nước cấp hoặc do nước ngoài tài trợ theo Hiệp định ký kết với Nhà nước Việt Nam, thì sau khi tốt nghiệp phải chấp hành sự điều động làm việc của Nhà nước trong thời gian ít nhất là gấp đôi thời gian được hưởng học bổng và chi phí đào tạo, nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo.
 
 2. Trong thời hạn 12 tháng, kể từ ngày người học được công nhận tốt nghiệp, cơ quan nhà nước có thẩm quyền có trách nhiệm phân công làm việc đối với người học đã được công nhận tốt nghiệp, quá thời hạn trên, nếu người học không được phân công làm việc thì không phải bồi hoàn học bổng, chi phí đào tạo.
 
@@ -1411,7 +1367,7 @@ _11/VBHN-VPQH · Chương X_
 
 6. Cơ sở giáo dục đại học thực hiện chương trình đào tạo chất lượng cao được thu học phí tương xứng với chất lượng đào tạo.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 Bộ trưởng Bộ Giáo dục và Đào tạo quy định tiêu chí xác định chương trình đào tạo chất lượng cao; có trách nhiệm quản lý, giám sát mức thu học phí tương xứng với chất lượng đào tạo.
+Bộ trưởng Bộ Giáo dục và Đào tạo quy định tiêu chí xác định chương trình đào tạo chất lượng cao; có trách nhiệm quản lý, giám sát mức thu học phí tương xứng với chất lượng đào tạo.
 
 ##### Điều 66. Quản lý tài chính của cơ sở giáo dục đại học
 
@@ -1443,7 +1399,7 @@ _11/VBHN-VPQH · Chương X_
 
 tự chủ, tự chịu trách nhiệm quản lý và sử dụng tài sản hình thành từ các nguồn ngoài ngân sách nhà nước.
 
-2. Tài sản và đất đai được Nhà nước giao cho cơ sở giáo dục đại học tư thục quản lý và tài sản mà cơ sở giáo dục đại học tư thục được tài trợ, ủng hộ, hiến tặng CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 phải được sử dụng đúng mục đích, không chuyển đổi mục đích sử dụng và không được chuyển thành sở hữu tư nhân dưới bất cứ hình thức nào.
+2. Tài sản và đất đai được Nhà nước giao cho cơ sở giáo dục đại học tư thục quản lý và tài sản mà cơ sở giáo dục đại học tư thục được tài trợ, ủng hộ, hiến tặng phải được sử dụng đúng mục đích, không chuyển đổi mục đích sử dụng và không được chuyển thành sở hữu tư nhân dưới bất cứ hình thức nào.
 
 3. Tài sản của cơ sở giáo dục đại học có vốn đầu tư nước ngoài được Nhà nước bảo hộ theo quy định của pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
@@ -1478,8 +1434,6 @@ _11/VBHN-VPQH · Chương XI_
 11. Quy định việc tặng danh hiệu vinh dự cho người có nhiều công lao đối với sự nghiệp giáo dục đại học.
 
 12. Thanh tra, kiểm tra việc chấp hành pháp luật, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về giáo dục đại học.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 69. Cơ quan quản lý nhà nước về giáo dục đại học
 
@@ -1528,8 +1482,6 @@ Tổ chức, cá nhân có một trong các hành vi sau đây thì tùy theo t�
 4. Làm hồ sơ giả, vi phạm quy chế tuyển sinh, thi cử và cấp văn bằng, chứng chỉ.
 
 5. Xâm phạm nhân phẩm, thân thể giảng viên, cán bộ quản lý giáo dục; ngược đãi, hành hạ người học.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 6. Vi phạm quy định về bảo đảm chất lượng và kiểm định chất lượng giáo dục đại học.
 

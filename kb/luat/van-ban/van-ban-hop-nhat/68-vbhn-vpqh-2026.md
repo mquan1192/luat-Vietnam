@@ -70,6 +70,7 @@ fetched_at: 2026-12-13T05:40:15.206258551+00:00
 - **Chương X. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP**
 - **Chương XI. QUẢN LÝ NHÀ NƯỚC VỀ LÂM NGHIỆP VÀ KIỂM LÂM**
 - **Mục 1. QUẢN LÝ NHÀ NƯỚC VỀ LÂM NGHIỆP**
+  - Điều 10. Nguyên tắc tổ chức hệ thống cơ quan quản lý nhà nước về lâm nghiệp
 - **Mục 2. KIỂM LÂM**
 - **Chương XII. ĐIỀU KHOẢN THI HÀNH**
 
@@ -1801,7 +1802,9 @@ g) Công nghiệp hỗ trợ trong chế biến lâm sản.
 
 #### Mục 1. QUẢN LÝ NHÀ NƯỚC VỀ LÂM NGHIỆP
 
-Điều 100. Nguyên tắc tổ chức hệ thống cơ quan quản lý nhà nước về lâm nghiệp
+##### Điều 10. Nguyên tắc tổ chức hệ thống cơ quan quản lý nhà nước về lâm nghiệp
+
+_68/VBHN-VPQH · Chương XI > Mục 1_
 
 1. Hệ thống cơ quan quản lý nhà nước về lâm nghiệp được tổ chức thống nhất, phù hợp với yêu cầu nhiệm vụ quản lý nhà nước về lâm nghiệp.
 

@@ -159,7 +159,9 @@ fetched_at: 2026-12-13T06:05:47.373167473+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 08:59:12 +07:00 CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT HẢI QUAN
 
@@ -189,7 +191,7 @@ Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các l
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.”
 
 2. Tổ chức, cá nhân có quyền và nghĩa vụ liên quan đến hoạt động xuất khẩu, nhập khẩu, quá cảnh hàng hóa, xuất cảnh, nhập cảnh, quá cảnh phương tiện vận tải.
 
@@ -223,8 +225,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 6. Hàng hóa bao gồm động sản có tên gọi và mã số theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam được xuất khẩu, nhập khẩu, quá cảnh hoặc được lưu giữ trong địa bàn hoạt động hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 7. Hành lý của người xuất cảnh, nhập cảnh là vật dụng cần thiết cho nhu cầu sinh hoạt hoặc mục đích chuyến đi của người xuất cảnh, nhập cảnh, bao gồm hành lý mang theo người, hành lý gửi trước hoặc gửi sau chuyến đi.
 
 8. Hồ sơ hải quan gồm tờ khai hải quan, các chứng từ phải nộp hoặc xuất trình cho cơ quan hải quan theo quy định của Luật này.
@@ -251,8 +251,6 @@ người điều khiển phương tiện vận tải; đại lý làm thủ tụ
 
 18. Quản lý rủi ro là việc cơ quan hải quan áp dụng hệ thống các biện pháp, quy trình nghiệp vụ nhằm xác định, đánh giá và phân loại mức độ rủi ro, làm cơ sở bố trí, sắp xếp nguồn lực hợp lý để kiểm tra, giám sát và hỗ trợ các nghiệp vụ hải quan khác có hiệu quả.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 19. Rủi ro là nguy cơ không tuân thủ pháp luật về hải quan trong việc thực hiện xuất khẩu, nhập khẩu, quá cảnh hàng hóa; xuất cảnh, nhập cảnh, quá cảnh phương tiện vận tải.
 
 20. Tài sản di chuyển là đồ dùng, vật dụng phục vụ sinh hoạt, làm việc của cá nhân, gia đình, tổ chức được mang theo khi thôi cư trú, chấm dứt hoạt động ở Việt Nam hoặc nước ngoài.
@@ -278,8 +276,6 @@ _07/VBHN-VPQH · Chương I_
 1. Trong trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Luật này thì áp dụng quy định của điều ước quốc tế đó.
 
 2. Đối với những trường hợp mà Luật này, văn bản pháp luật khác của Việt Nam, điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên chưa có quy định thì có thể áp dụng tập quán và thông lệ quốc tế liên quan đến hải quan, nếu việc áp dụng tập quán và thông lệ quốc tế đó không trái với những nguyên tắc cơ bản của pháp luật Việt Nam.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 6. Hoạt động hợp tác quốc tế về hải quan
 
@@ -315,7 +311,7 @@ b) Khu vực, địa điểm khác đáp ứng yêu cầu quản lý nhà nướ
 
 _07/VBHN-VPQH · Chương I_
 
-1. Nhà nước ưu tiên đầu tư thiết bị kỹ thuật, phương tiện hiện đại, công nghệ tiên tiến để bảo đảm hiệu quả quản lý hải quan; khuyến khích tổ chức, cá nhân tham gia phát triển công nghệ và phương tiện kỹ thuật tiên tiến để bảo đảm áp CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 dụng phương pháp quản lý hải quan hiện đại. Tổ chức, cá nhân hoạt động xuất khẩu, nhập khẩu có trách nhiệm tham gia xây dựng, thực hiện giao dịch điện tử và thủ tục hải quan điện tử.
+1. Nhà nước ưu tiên đầu tư thiết bị kỹ thuật, phương tiện hiện đại, công nghệ tiên tiến để bảo đảm hiệu quả quản lý hải quan; khuyến khích tổ chức, cá nhân tham gia phát triển công nghệ và phương tiện kỹ thuật tiên tiến để bảo đảm áp dụng phương pháp quản lý hải quan hiện đại. Tổ chức, cá nhân hoạt động xuất khẩu, nhập khẩu có trách nhiệm tham gia xây dựng, thực hiện giao dịch điện tử và thủ tục hải quan điện tử.
 
 2. Hệ thống tiêu chuẩn kỹ thuật trao đổi dữ liệu điện tử, giá trị pháp lý của chứng từ điện tử trong việc thực hiện thủ tục hải quan điện tử theo quy định của pháp luật về giao dịch điện tử.
 
@@ -363,8 +359,6 @@ _07/VBHN-VPQH · Chương I_
 
 1. Quốc hội, Hội đồng nhân dân các cấp trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình giám sát việc thi hành pháp luật về hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận động viên nhân dân nghiêm chỉnh thi hành pháp luật về hải quan; giám sát việc thi hành pháp luật về hải quan.
 
 3. Khi thực hiện nhiệm vụ, quyền hạn của mình, cơ quan hải quan, công chức hải quan phải tuân theo pháp luật, dựa vào nhân dân và chịu sự giám sát của nhân dân.
@@ -407,8 +401,6 @@ _07/VBHN-VPQH · Chương II_
 
 1. Công chức hải quan là người có đủ điều kiện được tuyển dụng, bổ nhiệm vào ngạch, chức vụ, chức danh trong cơ quan hải quan; được đào tạo, bồi dưỡng và quản lý, sử dụng theo quy định của pháp luật về cán bộ, công chức.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Chế độ phục vụ, chức danh, tiêu chuẩn, lương, phụ cấp thâm niên, chế độ đãi ngộ khác đối với công chức hải quan, hải quan hiệu, cờ hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan theo quy định của Chính phủ.
 
 ### Chương III. THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA, GIÁM SÁT HẢI QUAN
@@ -441,8 +433,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 4. Bộ trưởng Bộ Tài chính quy định tiêu chí đánh giá việc tuân thủ pháp luật của người khai hải quan, phân loại mức độ rủi ro và việc áp dụng quản lý rủi ro trong hoạt động nghiệp vụ hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 ##### Điều 18. Quyền và nghĩa vụ của người khai hải quan
 
 _07/VBHN-VPQH · Chương III > Mục 1_
@@ -474,8 +464,6 @@ c) Chịu trách nhiệm trước pháp luật về sự xác thực của nội
 d) Thực hiện quyết định và yêu cầu của cơ quan hải quan, công chức hải quan trong việc làm thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa, phương tiện vận tải;
 
 đ) Lưu giữ hồ sơ hải quan đối với hàng hóa đã được thông quan trong thời hạn 05 năm kể từ ngày đăng ký tờ khai hải quan, trừ trường hợp pháp luật có quy định khác; lưu giữ sổ sách, chứng từ kế toán và các chứng từ khác có liên quan đến hàng hóa xuất khẩu, nhập khẩu đã được thông quan trong thời hạn do pháp luật quy định; xuất trình hồ sơ, cung cấp thông tin, chứng từ liên quan khi cơ quan hải quan yêu cầu kiểm tra theo quy định tại các Điều 32, 79 và 80 của Luật này;
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 e) Bố trí người, phương tiện thực hiện các công việc liên quan để công chức hải quan kiểm tra thực tế hàng hóa, phương tiện vận tải;
 
@@ -512,8 +500,6 @@ a) Có Giấy chứng nhận đăng ký kinh doanh hoặc Giấy chứng nhận 
 b) Có nhân viên đại lý làm thủ tục hải quan;
 
 c) Có hạ tầng công nghệ thông tin đáp ứng điều kiện để thực hiện khai hải quan điện tử và các điều kiện khác theo quy định.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Nhân viên đại lý làm thủ tục hải quan là công dân Việt Nam đáp ứng đủ các điều kiện sau đây:
 
@@ -559,8 +545,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 2. Địa điểm tiếp nhận, đăng ký và kiểm tra hồ sơ hải quan là trụ sở Cục Hải quan, trụ sở Chi cục Hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 3. Địa điểm kiểm tra thực tế hàng hóa bao gồm:
 
 a) Địa điểm kiểm tra tại khu vực cửa khẩu đường bộ, ga đường sắt liên vận quốc tế, cảng hàng không dân dụng quốc tế; bưu điện quốc tế; cảng biển, cảng thủy nội địa có hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh, quá cảnh; cảng xuất khẩu, nhập khẩu hàng hóa được thành lập trong nội địa;
@@ -591,7 +575,7 @@ a) Hoàn thành việc kiểm tra hồ sơ chậm nhất là 02 giờ làm việ
 
 b) Hoàn thành việc kiểm tra thực tế hàng hóa chậm nhất là 08 giờ làm việc kể từ thời điểm người khai hải quan xuất trình đầy đủ hàng hóa cho cơ quan hải quan.
 
-Trường hợp hàng hóa thuộc đối tượng kiểm tra chuyên ngành về chất lượng, y tế, CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 văn hóa, kiểm dịch động vật, thực vật, an toàn thực phẩm theo quy định của pháp luật có liên quan thì thời hạn hoàn thành kiểm tra thực tế hàng hóa được tính từ thời điểm nhận được kết quả kiểm tra chuyên ngành theo quy định.
+Trường hợp hàng hóa thuộc đối tượng kiểm tra chuyên ngành về chất lượng, y tế, văn hóa, kiểm dịch động vật, thực vật, an toàn thực phẩm theo quy định của pháp luật có liên quan thì thời hạn hoàn thành kiểm tra thực tế hàng hóa được tính từ thời điểm nhận được kết quả kiểm tra chuyên ngành theo quy định.
 
 Trường hợp lô hàng có số lượng lớn, nhiều chủng loại hoặc việc kiểm tra phức tạp thì Thủ trưởng cơ quan hải quan nơi làm thủ tục hải quan quyết định việc gia hạn thời gian kiểm tra thực tế hàng hóa, nhưng thời gian gia hạn tối đa không quá 02 ngày;
 
@@ -620,8 +604,6 @@ Chứng từ điện tử phải bảo đảm tính toàn vẹn và khuôn dạn
 3. Hồ sơ hải quan được nộp, xuất trình cho cơ quan hải quan tại trụ sở cơ quan hải quan.
 
 Trường hợp áp dụng cơ chế một cửa quốc gia, cơ quan quản lý nhà nước chuyên ngành gửi giấy phép xuất khẩu, nhập khẩu, văn bản thông báo kết quả kiểm tra, miễn kiểm tra chuyên ngành dưới dạng điện tử thông qua hệ thống thông tin tích hợp.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 4. Bộ trưởng Bộ Tài chính quy định mẫu tờ khai hải quan, việc sử dụng tờ khai hải quan và chứng từ thay thế tờ khai hải quan, các trường hợp phải nộp, xuất trình chứng từ có liên quan quy định tại khoản 1 Điều này.
 
@@ -657,8 +639,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam thống nhất trong toàn quốc.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 4. Trên cơ sở Danh mục hàng hóa cấm xuất khẩu, cấm nhập khẩu, Danh mục hàng hóa xuất khẩu, nhập khẩu theo giấy phép của cơ quan nhà nước có thẩm quyền, Danh mục hàng hóa thuộc đối tượng kiểm tra chuyên ngành do Chính phủ quy định, Bộ trưởng Bộ Tài chính ban hành mã số hàng hóa thống nhất với mã số thuộc Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.
 
 5. Khi tiến hành kiểm tra hải quan, cơ quan hải quan xác định mã số hàng hóa căn cứ hồ sơ hải quan, kết quả kiểm tra thực tế hàng hóa hoặc kết quả phân tích, giám định hàng hóa. Trong trường hợp không chấp nhận mã số hàng hóa do người khai hải quan khai, cơ quan hải quan có quyền lấy mẫu hàng hóa với sự chứng kiến của người khai hải quan để phân tích, trưng cầu giám định và quyết định mã số đối với hàng hóa đó; nếu người khai hải quan không đồng ý với kết quả phân loại của cơ quan hải quan thì có quyền khiếu nại hoặc khởi kiện theo quy định của pháp luật.
@@ -681,7 +661,7 @@ b) Trường hợp có nghi ngờ về xuất xứ hàng hóa nhập khẩu, cơ
 
 Kết quả kiểm tra, xác minh xuất xứ có giá trị pháp lý để xác định xuất xứ hàng hóa nhập khẩu.
 
-Trong khi chờ kết quả kiểm tra, xác minh xuất xứ hàng hóa, hàng hóa nhập khẩu được thông quan theo quy định tại Điều 37 của Luật này nhưng không được CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 hưởng thuế suất ưu đãi đặc biệt. Số thuế chính thức phải nộp căn cứ vào kết quả kiểm tra, xác minh xuất xứ hàng hóa.
+Trong khi chờ kết quả kiểm tra, xác minh xuất xứ hàng hóa, hàng hóa nhập khẩu được thông quan theo quy định tại Điều 37 của Luật này nhưng không được hưởng thuế suất ưu đãi đặc biệt. Số thuế chính thức phải nộp căn cứ vào kết quả kiểm tra, xác minh xuất xứ hàng hóa.
 
 3. Bộ trưởng Bộ Tài chính quy định thủ tục, thẩm quyền, thời hạn xác định xuất xứ hàng hóa.
 
@@ -709,7 +689,7 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 2. Khai hải quan được thực hiện theo phương thức điện tử, trừ trường hợp người khai hải quan được khai trên tờ khai hải quan giấy theo quy định của Chính phủ.
 
-3. Tờ khai hải quan đã đăng ký có giá trị làm thủ tục hải quan. Chính sách quản lý hàng hóa, chính sách thuế đối với hàng hóa xuất khẩu, nhập khẩu được áp CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 dụng tại thời điểm đăng ký tờ khai hải quan, trừ trường hợp pháp luật về thuế xuất khẩu, thuế nhập khẩu có quy định khác.
+3. Tờ khai hải quan đã đăng ký có giá trị làm thủ tục hải quan. Chính sách quản lý hàng hóa, chính sách thuế đối với hàng hóa xuất khẩu, nhập khẩu được áp dụng tại thời điểm đăng ký tờ khai hải quan, trừ trường hợp pháp luật về thuế xuất khẩu, thuế nhập khẩu có quy định khác.
 
 4. Người khai hải quan xác định có sai sót trong việc khai hải quan được thực hiện khai bổ sung trong các trường hợp sau đây:
 
@@ -742,8 +722,6 @@ Trường hợp không chấp nhận đăng ký tờ khai hải quan, cơ quan h
 _07/VBHN-VPQH · Chương III > Mục 1_
 
 Căn cứ kết quả phân tích, đánh giá rủi ro và các thông tin có liên quan đến hàng hóa, thủ trưởng cơ quan hải quan nơi xử lý hồ sơ hải quan quyết định kiểm tra hồ sơ hải quan, kiểm tra thực tế hàng hóa.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 32. Kiểm tra hồ sơ hải quan
 
@@ -789,8 +767,6 @@ a) Để bảo vệ an ninh;
 
 b) Để bảo vệ vệ sinh, môi trường;
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 c) Có dấu hiệu vi phạm pháp luật;
 
 d) Quá thời hạn 30 ngày kể từ ngày hàng hóa nhập khẩu đến cửa khẩu mà người khai hải quan không đến làm thủ tục hải quan;
@@ -820,8 +796,6 @@ Chủ hàng hóa chịu trách nhiệm bảo quản, lưu giữ hàng hóa tại
 3. Thời hạn kiểm tra chuyên ngành đối với hàng hóa được thực hiện theo quy định của pháp luật có liên quan. Cơ quan kiểm tra chuyên ngành có trách nhiệm thông báo kết quả kiểm tra cho cơ quan hải quan trong thời hạn 02 ngày làm việc kể từ ngày có kết quả kiểm tra.
 
 4. Chi cục trưởng Chi cục Hải quan chủ trì, phối hợp với các cơ quan kiểm tra chuyên ngành tại cửa khẩu để bảo đảm thông quan nhanh chóng hàng hóa, phương tiện vận tải.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 36. Giải phóng hàng hóa
 
@@ -858,8 +832,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 _07/VBHN-VPQH · Chương III > Mục 1_
 
 1. Đối tượng giám sát hải quan gồm hàng hóa, phương tiện vận tải, phương tiện vận tải nội địa vận chuyển hàng hóa đang chịu sự giám sát hải quan.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Giám sát hải quan được thực hiện bằng các phương thức sau đây:
 
@@ -899,7 +871,7 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 2. Bảo đảm nguyên trạng hàng hóa và niêm phong hải quan; vận chuyển hàng hóa theo đúng tuyến đường, lộ trình, thời gian được cơ quan hải quan chấp nhận.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Trường hợp hàng hóa bị mất, thất lạc hoặc hư hỏng thì người khai hải quan phải chịu trách nhiệm theo quy định của pháp luật.
+Trường hợp hàng hóa bị mất, thất lạc hoặc hư hỏng thì người khai hải quan phải chịu trách nhiệm theo quy định của pháp luật.
 
 3. Sử dụng hàng hóa đúng mục đích khai báo với cơ quan hải quan.
 
@@ -934,8 +906,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 _07/VBHN-VPQH · Chương III > Mục 2_
 
 1. Doanh nghiệp được áp dụng chế độ ưu tiên khi đáp ứng đủ các điều kiện sau đây:
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 a) Tuân thủ pháp luật về hải quan, pháp luật về thuế trong 02 năm liên tục;
 
@@ -981,8 +951,6 @@ _07/VBHN-VPQH · Chương III > Mục 2_
 
 1. Định kỳ hàng năm cung cấp cho cơ quan hải quan báo cáo kiểm toán, báo cáo tài chính.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Chấp hành các quy định về kiểm tra, giám sát của cơ quan hải quan.
 
 3. Thông báo cho cơ quan hải quan quyết định xử lý vi phạm pháp luật về thuế, kế toán của cơ quan có thẩm quyền đối với doanh nghiệp.
@@ -1014,8 +982,6 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 2. Kiểm tra, giám sát hải quan đối với hàng hóa bán tại cửa hàng miễn thuế được quy định như sau:
 
 a) Hàng hóa bán tại cửa hàng miễn thuế phải được lưu giữ tại cửa hàng miễn thuế, kho của doanh nghiệp bán hàng miễn thuế đáp ứng yêu cầu giám sát hải quan. Thời hạn lưu giữ hàng hóa không quá 12 tháng kể từ ngày hoàn thành thủ tục hải quan. Trường hợp có lý do chính đáng thì Chi cục trưởng Chi cục Hải quan quản lý cửa hàng miễn thuế gia hạn một lần không quá 12 tháng;
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 b) Hàng hóa bán tại cửa hàng miễn thuế chịu sự kiểm tra, giám sát hải quan từ khi làm thủ tục hải quan đến khi được bán, được xuất khẩu hoặc được xử lý theo quy định của pháp luật.
 
@@ -1057,8 +1023,6 @@ Nghiêm cấm việc xuất khẩu, nhập khẩu hàng hóa là quà biếu, t�
 
 2. Định mức hàng hóa là quà biếu, tặng được miễn thuế thực hiện theo quy định của pháp luật về thuế.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 ##### Điều 50. Kiểm tra, giám sát hải quan đối với hàng hóa phục vụ yêu cầu khẩn cấp, hàng hóa chuyên dùng phục vụ an ninh, quốc phòng
 
 _07/VBHN-VPQH · Chương III > Mục 3_
@@ -1092,8 +1056,6 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 _07/VBHN-VPQH · Chương III > Mục 3_
 
 1. Hàng hóa xuất khẩu, nhập khẩu qua dịch vụ bưu chính, chuyển phát nhanh phải làm thủ tục hải quan, chịu sự kiểm tra, giám sát hải quan.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Trường hợp người được ủy quyền khai hải quan là doanh nghiệp cung cấp dịch vụ bưu chính, doanh nghiệp kinh doanh dịch vụ chuyển phát nhanh quốc tế thì phải thực hiện trách nhiệm của người khai hải quan theo quy định tại Điều 18 của Luật này; chỉ được chuyển, phát hàng hóa sau khi được thông quan.
 
@@ -1135,8 +1097,6 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 
 1. Hàng hóa là vật dụng trên phương tiện vận tải không phải làm thủ tục hải quan nhưng phải chịu sự kiểm tra, giám sát hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Hàng hóa mua từ phương tiện vận tải nhập cảnh phải làm thủ tục hải quan như đối với hàng hóa nhập khẩu.
 
 3. Hàng hóa cung ứng phục vụ phương tiện vận tải xuất cảnh, quá cảnh phải làm thủ tục hải quan như đối với hàng hóa xuất khẩu.
@@ -1171,8 +1131,6 @@ d) Hàng hóa nhập khẩu ngoài vận đơn, bản khai hàng hóa nhưng kh�
 
 2. Trường hợp cơ quan hải quan có căn cứ để xác định hàng hóa quy định tại khoản 1 Điều này là hàng hóa buôn lậu thì xử lý theo quy định của pháp luật.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 3. Hàng hóa quy định tại các điểm b, c và d khoản 1 Điều này mà không có người nhận thì cơ quan hải quan thông báo công khai trên phương tiện thông tin đại chúng. Trong thời hạn 60 ngày kể từ ngày thông báo, nếu chủ hàng hóa đến nhận thì được làm thủ tục hải quan và bị xử phạt theo quy định của pháp luật về xử lý vi phạm hành chính; nếu không có người đến nhận thì xử lý theo quy định tại khoản 6 Điều này.
 
 4. Hàng hóa quy định tại khoản 1 Điều này thuộc diện dễ hư hỏng, hàng đông lạnh, hóa chất độc hại, nguy hiểm, hàng sắp hết hạn sử dụng thì phải xử lý kịp thời theo quy định của Luật này và quy định khác của pháp luật có liên quan.
@@ -1194,8 +1152,6 @@ b) Đối với hàng hóa gây ô nhiễm môi trường, chủ phương tiện
 _07/VBHN-VPQH · Chương III > Mục 4_
 
 1. Hàng hóa là nguyên liệu, vật tư nhập khẩu để gia công, sản xuất hàng hóa xuất khẩu phải chịu sự kiểm tra, giám sát hải quan từ khi nhập khẩu, trong quá trình sản xuất ra sản phẩm cho đến khi sản phẩm được xuất khẩu hoặc thay đổi mục đích sử dụng.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Cơ quan hải quan có trách nhiệm:
 
@@ -1229,8 +1185,6 @@ _07/VBHN-VPQH · Chương III > Mục 5_
 
 1. Hàng hóa gửi kho ngoại quan được lưu giữ trong thời gian không quá 12 tháng kể từ ngày được gửi vào kho; trường hợp có lý do chính đáng thì được Cục trưởng Cục Hải quan đang quản lý kho ngoại quan gia hạn một lần không quá 12 tháng.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Nguyên liệu, vật tư được lưu giữ tại kho bảo thuế để sản xuất hàng hóa xuất khẩu trong thời gian không quá 12 tháng kể từ ngày được gửi vào kho; trường hợp có lý do chính đáng theo yêu cầu của chu trình sản xuất thì được Chi cục trưởng Chi cục Hải quan đang quản lý kho bảo thuế gia hạn. Thời gian gia hạn phù hợp với chu trình sản xuất.
 
 3. Hàng hóa được đưa vào địa điểm thu gom hàng lẻ gồm hàng hóa nhập khẩu chưa làm thủ tục hải quan, hàng hóa xuất khẩu đã hoàn thành thủ tục hải quan hoặc đã đăng ký tờ khai hải quan nhưng việc kiểm tra thực tế hàng hóa sẽ được thực hiện tại địa điểm thu gom hàng lẻ.
@@ -1261,7 +1215,7 @@ _07/VBHN-VPQH · Chương III > Mục 5_
 
 a) Doanh nghiệp kinh doanh kho ngoại quan được thực hiện hợp đồng nhận hàng hóa gửi kho ngoại quan; được di chuyển hàng hóa trong kho ngoại quan theo thỏa thuận với chủ hàng hóa.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Doanh nghiệp kinh doanh kho ngoại quan có trách nhiệm thực hiện yêu cầu kiểm tra hàng hóa của cơ quan hải quan. Định kỳ 03 tháng một lần, doanh nghiệp kinh doanh kho ngoại quan phải thông báo bằng văn bản với Cục Hải quan đang quản lý kho ngoại quan về hiện trạng hàng hóa và tình hình hoạt động của kho ngoại quan;
+Doanh nghiệp kinh doanh kho ngoại quan có trách nhiệm thực hiện yêu cầu kiểm tra hàng hóa của cơ quan hải quan. Định kỳ 03 tháng một lần, doanh nghiệp kinh doanh kho ngoại quan phải thông báo bằng văn bản với Cục Hải quan đang quản lý kho ngoại quan về hiện trạng hàng hóa và tình hình hoạt động của kho ngoại quan;
 
 b) Chủ hàng hóa được gia cố bao bì, phân loại hàng hóa, lấy mẫu hàng hóa và thực hiện các công việc khác dưới sự giám sát của công chức hải quan; được chuyển quyền sở hữu hàng hóa. Việc chuyển hàng hóa từ kho ngoại quan này sang kho ngoại quan khác phải được sự đồng ý bằng văn bản của Cục trưởng Cục Hải quan đang quản lý kho ngoại quan nơi lưu giữ hàng hóa đó.
 
@@ -1285,7 +1239,7 @@ b) Doanh nghiệp kinh doanh dịch vụ thu gom hàng lẻ được chia tách,
 
 c) Định kỳ 03 tháng một lần, doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ phải thông báo bằng văn bản với Cục Hải quan đang quản lý địa điểm thu gom hàng lẻ về hiện trạng hàng hóa và tình hình hoạt động của doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ.
 
-4. Doanh nghiệp kinh doanh kho ngoại quan, doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ, chủ kho bảo thuế có trách nhiệm thực hiện chế độ kế toán, CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 thống kê, trang bị phương tiện, thiết bị kỹ thuật quản lý hàng hóa bằng phương thức điện tử và nối mạng với cơ quan hải quan để thực hiện việc kiểm tra, giám sát hải quan theo quy định của Luật này.
+4. Doanh nghiệp kinh doanh kho ngoại quan, doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ, chủ kho bảo thuế có trách nhiệm thực hiện chế độ kế toán, thống kê, trang bị phương tiện, thiết bị kỹ thuật quản lý hàng hóa bằng phương thức điện tử và nối mạng với cơ quan hải quan để thực hiện việc kiểm tra, giám sát hải quan theo quy định của Luật này.
 
 5. Doanh nghiệp kinh doanh kho ngoại quan, doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ, doanh nghiệp kinh doanh dịch vụ thu gom hàng lẻ, chủ kho bảo thuế, chủ hàng hóa có trách nhiệm thực hiện đúng quy định của pháp luật về hoạt động của kho ngoại quan, kho bảo thuế, địa điểm thu gom hàng lẻ.
 
@@ -1312,8 +1266,6 @@ _07/VBHN-VPQH · Chương III > Mục 6_
 2. Tuyến đường vận chuyển hàng hóa quá cảnh theo quy định của Bộ trưởng Bộ Giao thông vận tải.
 
 3. Tuyến đường vận chuyển hàng hóa chuyển cửa khẩu do người khai hải quan đăng ký và được cơ quan hải quan nơi tiếp nhận và xử lý hồ sơ chấp nhận.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 #### Mục 7. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI
 
@@ -1347,8 +1299,6 @@ Phương tiện vận tải thương mại Việt Nam xuất cảnh chịu sự 
 
 Việc khám xét phải thực hiện theo quy định của pháp luật; người ra quyết định phải chịu trách nhiệm trước pháp luật về quyết định của mình.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 ##### Điều 69. Thủ tục hải quan đối với phương tiện vận tải
 
 _07/VBHN-VPQH · Chương III > Mục 7_
@@ -1377,7 +1327,7 @@ _07/VBHN-VPQH · Chương III > Mục 7_
 
 Việc chuyển tải, sang toa, cắt toa, xếp dỡ hàng hóa, hành lý trên phương tiện vận tải đang chịu sự kiểm tra, giám sát hải quan chỉ được tiến hành khi có sự đồng ý của cơ quan hải quan.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Hàng hóa chuyển tải, sang toa, cắt toa phải được giữ nguyên trạng bao bì, thùng, kiện.
+Hàng hóa chuyển tải, sang toa, cắt toa phải được giữ nguyên trạng bao bì, thùng, kiện.
 
 ##### Điều 71. Vận chuyển quốc tế kết hợp vận chuyển nội địa, vận chuyển nội địa kết hợp vận chuyển hàng hóa xuất khẩu, nhập khẩu
 
@@ -1403,8 +1353,6 @@ _07/VBHN-VPQH · Chương III > Mục 8_
 
 2. Cơ quan hải quan chỉ quyết định tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu khi chủ thể quyền sở hữu trí tuệ hoặc người được ủy quyền hợp pháp có đơn đề nghị, bằng chứng về sở hữu hợp pháp quyền sở hữu trí tuệ, bằng chứng về việc vi phạm quyền sở hữu trí tuệ và đã nộp một khoản tiền hoặc chứng từ bảo lãnh của tổ chức tín dụng để bảo đảm bồi thường thiệt hại và các chi phí phát sinh theo quy định của pháp luật do việc đề nghị tạm dừng làm thủ tục hải quan không đúng.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 3. Các quy định về việc tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có dấu hiệu xâm phạm quyền sở hữu trí tuệ quy định tại Luật này không áp dụng đối với hàng hóa viện trợ nhân đạo, tài sản di chuyển, hàng hóa được hưởng quyền ưu đãi, miễn trừ, hành lý, quà biếu, quà tặng trong tiêu chuẩn miễn thuế và hàng hóa quá cảnh.
 
 ##### Điều 74. Thủ tục đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
@@ -1426,8 +1374,6 @@ d) Danh sách những người xuất khẩu, nhập khẩu hợp pháp hàng h�
 Thời hạn áp dụng biện pháp kiểm tra, giám sát hải quan đối với hàng hóa có yêu cầu bảo vệ quyền sở hữu trí tuệ là 02 năm kể từ ngày cơ quan hải quan chấp nhận yêu cầu của chủ thể quyền sở hữu trí tuệ. Thời hạn này có thể được gia hạn thêm 02 năm nhưng không được quá thời hạn bảo hộ đối tượng quyền sở hữu trí tuệ có liên quan theo quy định của Luật sở hữu trí tuệ.
 
 3. Trường hợp đề nghị tạm dừng làm thủ tục hải quan, chủ thể quyền sở hữu trí tuệ hoặc người được ủy quyền hợp pháp phải cung cấp cho cơ quan hải quan các tài liệu quy định tại khoản 2 Điều này và nộp khoản tiền hoặc chứng từ bảo lãnh của tổ chức tín dụng bằng 20% trị giá lô hàng theo giá ghi trong hợp đồng hoặc tối thiểu 20 triệu đồng nếu chưa biết trị giá lô hàng nghi ngờ xâm phạm để bồi thường thiệt hại và các chi phí phát sinh theo quy định của pháp luật do việc đề nghị tạm dừng làm thủ tục hải quan không đúng.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 75. Tiếp nhận, xử lý đơn đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
 
@@ -1465,7 +1411,7 @@ Trường hợp người nộp đơn yêu cầu bằng văn bản đề nghị t
 
 4. Kết thúc thời hạn tạm dừng quy định tại khoản 3 Điều này mà người yêu cầu tạm dừng làm thủ tục hải quan không khởi kiện dân sự và cơ quan hải quan không quyết định thụ lý vụ việc theo thủ tục xử lý vi phạm hành chính thì cơ quan hải quan tiếp tục làm thủ tục hải quan cho lô hàng.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Trường hợp người yêu cầu tạm dừng làm thủ tục hải quan rút đơn yêu cầu và cơ quan hải quan không quyết định thụ lý vụ việc theo thủ tục xử lý vi phạm hành chính trước khi kết thúc thời hạn tạm dừng thì cơ quan hải quan tiếp tục làm thủ tục hải quan ngay cho lô hàng.
+Trường hợp người yêu cầu tạm dừng làm thủ tục hải quan rút đơn yêu cầu và cơ quan hải quan không quyết định thụ lý vụ việc theo thủ tục xử lý vi phạm hành chính trước khi kết thúc thời hạn tạm dừng thì cơ quan hải quan tiếp tục làm thủ tục hải quan ngay cho lô hàng.
 
 5. Chủ thể quyền sở hữu trí tuệ hoặc người được ủy quyền hợp pháp phải thanh toán các khoản chi phí phát sinh bao gồm phí lưu kho, bãi, xếp dỡ, bảo quản hàng hóa cho chủ hàng do việc tạm dừng làm thủ tục hải quan không đúng gây ra.
 
@@ -1494,8 +1440,6 @@ Trụ sở người khai hải quan bao gồm trụ sở chính, chi nhánh, c�
 _07/VBHN-VPQH · Chương III > Mục 9_
 
 1. Kiểm tra khi có dấu hiệu vi phạm pháp luật hải quan và quy định khác của pháp luật liên quan đến quản lý xuất khẩu, nhập khẩu.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Đối với các trường hợp không thuộc quy định tại khoản 1 Điều này thì việc kiểm tra sau thông quan được thực hiện trên cơ sở áp dụng quản lý rủi ro.
 
@@ -1533,7 +1477,7 @@ a) Tổng cục trưởng Tổng cục Hải quan, Cục trưởng Cục Kiểm 
 
 b) Cục trưởng Cục Hải quan quyết định kiểm tra sau thông quan trong địa bàn quản lý của Cục.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Trường hợp kiểm tra doanh nghiệp không thuộc phạm vi địa bàn quản lý được phân công, Cục Hải quan báo cáo Tổng cục Hải quan xem xét phân công đơn vị thực hiện kiểm tra.
+Trường hợp kiểm tra doanh nghiệp không thuộc phạm vi địa bàn quản lý được phân công, Cục Hải quan báo cáo Tổng cục Hải quan xem xét phân công đơn vị thực hiện kiểm tra.
 
 Việc kiểm tra đánh giá tuân thủ pháp luật của người khai hải quan thực hiện theo kế hoạch kiểm tra sau thông quan hàng năm do Tổng cục trưởng Tổng cục Hải quan ban hành.
 
@@ -1558,8 +1502,6 @@ Cơ quan chuyên môn có thẩm quyền có ý kiến trong thời hạn 30 ng�
 đ) Xử lý theo thẩm quyền hoặc chuyển cấp có thẩm quyền xử lý theo kết quả kiểm tra.
 
 4. Trường hợp người khai hải quan không chấp hành quyết định kiểm tra, không giải trình, cung cấp hồ sơ, tài liệu đúng thời hạn cho cơ quan hải quan thì cơ quan hải quan căn cứ hồ sơ, tài liệu đã thu thập, xác minh để quyết định xử lý theo quy định của pháp luật về thuế, pháp luật về xử lý vi phạm hành chính hoặc thực hiện thanh tra chuyên ngành theo quy định của pháp luật.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 81. Nhiệm vụ và quyền hạn của công chức hải quan trong kiểm tra sau thông quan tại trụ sở người khai hải quan
 
@@ -1607,8 +1549,6 @@ _07/VBHN-VPQH · Chương III > Mục 9_
 
 2. Cung cấp kịp thời, đầy đủ, chính xác hồ sơ, chứng từ theo yêu cầu và chịu trách nhiệm về tính chính xác, trung thực của hồ sơ, chứng từ đó.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 3. Từ chối cung cấp thông tin, tài liệu không liên quan đến nội dung kiểm tra, thông tin, tài liệu thuộc bí mật nhà nước, trừ trường hợp pháp luật có quy định khác.
 
 4. Nhận bản kết luận kiểm tra và yêu cầu giải thích nội dung bản kết luận kiểm tra; bảo lưu ý kiến trong bản kết luận kiểm tra.
@@ -1641,7 +1581,7 @@ _07/VBHN-VPQH · Chương IV_
 
 1. Tổng cục Hải quan tổ chức thực hiện thống nhất việc thu thuế và các khoản thu khác đối với hàng hóa xuất khẩu, nhập khẩu; việc áp dụng các biện pháp để bảo đảm thu đúng, thu đủ thuế và các khoản thu khác theo quy định của pháp luật về thuế, phí, lệ phí và quy định khác của pháp luật có liên quan.
 
-2. Cơ quan hải quan nơi làm thủ tục xuất khẩu, nhập khẩu hàng hóa theo chức năng và thẩm quyền được phân cấp kiểm tra việc kê khai, tính thuế; thực hiện miễn thuế, giảm thuế, hoàn thuế, không thu thuế, ấn định thuế, gia hạn, xóa nợ tiền thuế, CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 tiền chậm nộp, tiền phạt đối với người khai hải quan; thu thuế, các khoản thu khác và quản lý việc nộp thuế.
+2. Cơ quan hải quan nơi làm thủ tục xuất khẩu, nhập khẩu hàng hóa theo chức năng và thẩm quyền được phân cấp kiểm tra việc kê khai, tính thuế; thực hiện miễn thuế, giảm thuế, hoàn thuế, không thu thuế, ấn định thuế, gia hạn, xóa nợ tiền thuế, tiền chậm nộp, tiền phạt đối với người khai hải quan; thu thuế, các khoản thu khác và quản lý việc nộp thuế.
 
 ##### Điều 85. Xác định mức thuế, thời điểm tính thuế, thời hạn nộp thuế đối với hàng hóa xuất khẩu, nhập khẩu
 
@@ -1677,8 +1617,6 @@ _07/VBHN-VPQH · Chương V_
 
 Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại khoản này theo quy định tại điểm e khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Cơ quan hải quan các cấp được thành lập đơn vị chuyên trách để thực hiện nhiệm vụ phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới.
 
 ##### Điều 88. Phạm vi trách nhiệm phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
@@ -1698,8 +1636,6 @@ Trường hợp có căn cứ xác định hàng hóa buôn lậu, vận chuyể
 4. Tại vùng nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, cơ quan hải quan thực hiện, phối hợp thực hiện tuần tra, kiểm soát nhằm ngăn ngừa hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới; thực hiện các biện pháp ngăn chặn và xử lý vi phạm theo thẩm quyền trong vùng nội thủy, lãnh hải phù hợp với quy định của Luật biển Việt Nam.
 
 5. Ủy ban nhân dân các cấp chỉ đạo phối hợp hoạt động của cơ quan hải quan và các cơ quan nhà nước hữu quan khác tại địa phương trong việc thực hiện nhiệm vụ phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 6. Chính phủ quy định chi tiết biện pháp nghiệp vụ kiểm soát hải quan; trách nhiệm phối hợp của các cơ quan với cơ quan hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới.
 
@@ -1727,7 +1663,7 @@ _07/VBHN-VPQH · Chương V_
 
 1. Xử lý vi phạm hành chính, áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính theo quy định của pháp luật về xử lý vi phạm hành chính.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Trường hợp có căn cứ cho rằng có hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới, Chi cục trưởng Chi cục Hải quan, Đội trưởng Đội Kiểm soát thuộc Cục Hải quan, Đội trưởng Đội Kiểm soát chống buôn lậu và Hải đội trưởng Hải đội Kiểm soát trên biển thuộc Cục Điều tra chống buôn lậu có thẩm quyền dừng phương tiện vận tải, tạm giữ người, áp giải người vi phạm. Trình tự, thủ tục tạm giữ người, áp giải người vi phạm theo quy định của Luật xử lý vi phạm hành chính.
+Trường hợp có căn cứ cho rằng có hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới, Chi cục trưởng Chi cục Hải quan, Đội trưởng Đội Kiểm soát thuộc Cục Hải quan, Đội trưởng Đội Kiểm soát chống buôn lậu và Hải đội trưởng Hải đội Kiểm soát trên biển thuộc Cục Điều tra chống buôn lậu có thẩm quyền dừng phương tiện vận tải, tạm giữ người, áp giải người vi phạm. Trình tự, thủ tục tạm giữ người, áp giải người vi phạm theo quy định của Luật xử lý vi phạm hành chính.
 
 2. Khi phát hiện có hành vi vi phạm pháp luật về hải quan đến mức phải truy cứu trách nhiệm hình sự thì cơ quan hải quan, công chức hải quan có thẩm quyền khởi tố vụ án, khởi tố bị can, thực hiện các hoạt động điều tra theo quy định của pháp luật tố tụng hình sự và pháp luật tổ chức điều tra hình sự.
 
@@ -1749,7 +1685,7 @@ a) Người điều khiển, người có mặt trên phương tiện vận tả
 
 b) Tổ chức tín dụng, tổ chức bảo hiểm có nghĩa vụ cung cấp hồ sơ, tài liệu liên quan đến các giao dịch thanh toán, giao dịch bảo hiểm theo yêu cầu của cơ quan hải quan để phục vụ hoạt động điều tra, xác minh và xử lý các hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới;
 
-c) Tổ chức và cá nhân có liên quan đến hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh có nghĩa vụ cung cấp thông tin, hồ sơ, tài liệu liên quan phục vụ hoạt động điều tra, xác minh và xử lý CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới; có mặt tại trụ sở cơ quan hải quan để giải trình các nội dung liên quan khi được yêu cầu.
+c) Tổ chức và cá nhân có liên quan đến hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh có nghĩa vụ cung cấp thông tin, hồ sơ, tài liệu liên quan phục vụ hoạt động điều tra, xác minh và xử lý hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới; có mặt tại trụ sở cơ quan hải quan để giải trình các nội dung liên quan khi được yêu cầu.
 
 ##### Điều 92. Trang bị và sử dụng trang thiết bị kỹ thuật, phương tiện phục vụ phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
 
@@ -1784,8 +1720,6 @@ b) Hạ tầng kỹ thuật về hệ thống thông tin.
 a) Thông tin về hàng hóa xuất khẩu, nhập khẩu, quá cảnh;
 
 b) Thông tin về phương tiện xuất cảnh, nhập cảnh, quá cảnh;
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 c) Thông tin về tổ chức, cá nhân tham gia hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh, quá cảnh;
 
@@ -1827,8 +1761,6 @@ a) Tổ chức, cá nhân có quyền yêu cầu cơ quan hải quan cung cấp 
 
 b) Bộ, cơ quan ngang bộ có liên quan có trách nhiệm cung cấp thông tin liên quan đến hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh, quá cảnh cho cơ quan hải quan;
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 c) Tổ chức, cá nhân tham gia hoặc có liên quan đến hoạt động xuất khẩu, nhập khẩu, xuất cảnh, nhập cảnh, quá cảnh có trách nhiệm cung cấp thông tin cho cơ quan hải quan theo quy định của Luật này và quy định khác của pháp luật có liên quan.
 
 4. Chính phủ quy định chi tiết Điều này.
@@ -1862,8 +1794,6 @@ d) Xác minh thông tin khác liên quan đến người tham gia hoặc liên q
 _07/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Hoạt động thống kê hàng hóa xuất khẩu, nhập khẩu là quá trình thu thập, xử lý, tổng hợp, phân tích, dự báo, báo cáo, phổ biến, lưu trữ thông tin thống kê hàng hóa xuất khẩu, nhập khẩu do Tổng cục Hải quan tổ chức thực hiện.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 2. Thông tin thống kê hàng hóa xuất khẩu, nhập khẩu là sản phẩm của hoạt động thống kê, bao gồm số liệu thống kê hàng hóa xuất khẩu, nhập khẩu và bản phân tích số liệu thống kê đó.
 
@@ -1913,8 +1843,6 @@ _07/VBHN-VPQH · Chương VII_
 
 4. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức thực hiện pháp luật về hải quan tại địa phương.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH3
 
 ##### Điều 101. Sửa đổi, bổ sung một số điều của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13
@@ -1963,7 +1891,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
 
-5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Khi kiểm tra sau thông quan nếu phát hiện có dấu hiệu trốn thuế, gian lận thuế thì Cục trưởng Cục Kiểm tra sau thông quan, Cục trưởng Cục Hải quan, Chi cục trưởng Chi cục Kiểm tra sau thông quan có thẩm quyền quyết định áp dụng các biện pháp quy định tại Mục 4 Chương X của Luật này;”
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” Khi kiểm tra sau thông quan nếu phát hiện có dấu hiệu trốn thuế, gian lận thuế thì Cục trưởng Cục Kiểm tra sau thông quan, Cục trưởng Cục Hải quan, Chi cục trưởng Chi cục Kiểm tra sau thông quan có thẩm quyền quyết định áp dụng các biện pháp quy định tại Mục 4 Chương X của Luật này;”
 
 5. Bãi bỏ điểm d khoản 3 Điều 77; bỏ cụm từ “và điểm d” tại điểm a khoản 1
 

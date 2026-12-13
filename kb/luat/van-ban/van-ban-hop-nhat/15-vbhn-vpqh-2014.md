@@ -77,8 +77,6 @@ fetched_at: 2026-12-13T06:05:39.373653399+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:08:16 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -103,7 +101,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.”
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -147,8 +145,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 a) Tiền lương, tiền công và các khoản có tính chất tiền lương, tiền công;
 
 b) Các khoản phụ cấp, trợ cấp, trừ các khoản: phụ cấp, trợ cấp theo quy định của pháp luật về ưu đãi người có công; phụ cấp quốc phòng, an ninh; phụ cấp độc hại, nguy hiểm đối với ngành, nghề hoặc công việc ở nơi làm việc có yếu tố độc hại, nguy hiểm; phụ cấp thu hút, phụ cấp khu vực theo quy định của pháp luật; trợ cấp khó khăn đột xuất, trợ cấp tai nạn lao động, bệnh nghề nghiệp, trợ cấp một lần khi sinh con hoặc nhận nuôi con nuôi, trợ cấp do suy giảm khả năng lao động, trợ cấp hưu trí một lần, tiền tuất hàng tháng và các khoản trợ cấp khác theo quy định của pháp luật về bảo hiểm xã hội; trợ cấp thôi việc, trợ cấp mất việc làm theo quy định của Bộ luật lao động; trợ cấp mang tính chất bảo trợ xã hội và các khoản phụ cấp, trợ cấp khác không mang tính chất tiền lương, tiền công theo quy định của Chính phủ.
@@ -187,7 +183,7 @@ b) Trúng thưởng trong các hình thức khuyến mại;
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 c)5 Trúng thưởng trong các hình thức cá cược;
+c)5 Trúng thưởng trong các hình thức cá cược;
 
 d) Trúng thưởng trong các trò chơi, cuộc thi có thưởng và các hình thức trúng thưởng khác.
 
@@ -223,8 +219,6 @@ _15/VBHN-VPQH · Chương I_
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 2 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 7. Thu nhập từ lãi tiền gửi tại tổ chức tín dụng, lãi từ hợp đồng bảo hiểm nhân thọ.
 
 8. Thu nhập từ kiều hối.
@@ -259,7 +253,7 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 2 của
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 2 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 ảnh hưởng đến khả năng nộp thuế thì được xét giảm thuế tương ứng với mức độ thiệt hại nhưng không vượt quá số thuế phải nộp.
+ảnh hưởng đến khả năng nộp thuế thì được xét giảm thuế tương ứng với mức độ thiệt hại nhưng không vượt quá số thuế phải nộp.
 
 ##### Điều 6. Quy đổi thu nhập chịu thuế ra Đồng Việt Nam 1.9 Thu nhập chịu thuế nhận được bằng ngoại tệ phải được quy đổi ra Đồng
 
@@ -301,8 +295,6 @@ Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu,
 
 Điểm này được sửa đổi theo quy định tại khoản 3 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 c) Các trường hợp khác theo quyết định của cơ quan nhà nước có thẩm quyền.
 
 ##### Điều 9. Áp dụng điều ước quốc tế
@@ -338,8 +330,6 @@ c) Sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựn
 d) Hoạt động kinh doanh khác: 1%.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 11. Thu nhập chịu thuế từ tiền lương, tiền công
 
@@ -382,8 +372,6 @@ _15/VBHN-VPQH · Chương II > Mục 1_
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 2 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 15. Thu nhập chịu thuế từ trúng thưởng
 
@@ -431,8 +419,6 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản này theo quy định tại khoản 4 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 a) Mức giảm trừ đối với đối tượng nộp thuế là 9 triệu đồng/tháng (108 triệu đồng/năm);
 
 b) Mức giảm trừ đối với mỗi người phụ thuộc là 3,6 triệu đồng/tháng.
@@ -463,8 +449,6 @@ b) Khoản đóng góp vào quỹ từ thiện, quỹ nhân đạo, quỹ khuy�
 
 Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản này theo quy định tại Khoản 4 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 ##### Điều 21
 
 _15/VBHN-VPQH · Chương II > Mục 1_
@@ -488,8 +472,6 @@ _15/VBHN-VPQH · Chương II > Mục 2_
 Bậc thuế Phần thu nhập tính thuế/năm (triệu đồng) Đến 60 Trên 60 đến 120 Trên 120 đến 216 Trên 216 đến 384 Trên 384 đến 624 Trên 624 đến 960 Trên 960 Phần thu nhập tính thuế/tháng (triệu đồng) Đến 5 Trên 5 đến 10 Trên 10 đến 18 Trên 18 đến 32 Trên 32 đến 52 Trên 52 đến 80 Trên 80 Thuế suất (%) Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy định tại khoản 5 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản này theo quy định tại Khoản 4 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 23. Biểu thuế toàn phần
 
@@ -533,8 +515,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 7 �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 2. Tổ chức, cá nhân trả thu nhập có trách nhiệm cung cấp thông tin về thu nhập và người phụ thuộc của đối tượng nộp thuế thuộc đơn vị mình quản lý theo quy định của pháp luật.
 
 3. Chính phủ quy định mức khấu trừ thuế phù hợp với từng loại thu nhập quy định tại điểm a khoản 1 Điều này và việc quyết toán thuế quy định tại khoản 1 Điều này.
@@ -566,8 +546,6 @@ _15/VBHN-VPQH · Chương III_
 1. Thuế đối với thu nhập từ tiền lương, tiền công của cá nhân không cư trú được xác định bằng thu nhập chịu thuế từ tiền lương, tiền công quy định tại khoản 2 Điều này nhân với thuế suất 20%.
 
 2. Thu nhập chịu thuế từ tiền lương, tiền công là tổng số tiền lương, tiền công mà cá nhân không cư trú nhận được do thực hiện công việc tại Việt Nam, không phân biệt nơi trả thu nhập.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 27. Thuế đối với thu nhập từ đầu tư vốn
 
@@ -610,8 +588,6 @@ _15/VBHN-VPQH · Chương III_
 1. Thời điểm xác định thu nhập chịu thuế đối với thu nhập quy định tại Điều 25 của Luật này là thời điểm cá nhân không cư trú nhận được thu nhập hoặc thời điểm xuất hóa đơn bán hàng hóa, cung cấp dịch vụ.
 
 2. Thời điểm xác định thu nhập chịu thuế đối với thu nhập quy định tại các điều 26, 27, 30 và 31 của Luật này là thời điểm tổ chức, cá nhân ở Việt Nam trả thu nhập cho cá nhân không cư trú hoặc thời điểm cá nhân không cư trú nhận được thu nhập từ tổ chức, cá nhân ở nước ngoài.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 3. Thời điểm xác định thu nhập chịu thuế đối với thu nhập quy định tại Điều 28 và Điều 29 của Luật này là thời điểm hợp đồng chuyển nhượng có hiệu lực.
 
@@ -661,7 +637,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
 
-5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009.
 

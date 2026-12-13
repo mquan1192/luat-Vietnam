@@ -132,8 +132,6 @@ fetched_at: 2026-12-13T06:05:10.366608692+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.02.2016 09:27:41 +07:00 CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -174,7 +172,7 @@ Luật phí và lệ phí số 97/2015/QH13 có căn cứ ban hành như sau:
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật phí và lệ phí.” CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
+Quốc hội ban hành Luật phí và lệ phí.”
 
 2. Đào tạo nghề nghiệp là hoạt động dạy và học nhằm trang bị kiến thức, kỹ năng và thái độ nghề nghiệp cần thiết cho người học để có thể tìm được việc làm hoặc tự tạo việc làm sau khi hoàn thành khóa học hoặc để nâng cao trình độ nghề nghiệp.
 
@@ -199,8 +197,6 @@ _09/VBHN-VPQH · Chương I_
 2. Mục tiêu cụ thể đối với từng trình độ của giáo dục nghề nghiệp được quy định như sau:
 
 a) Đào tạo trình độ sơ cấp để người học có năng lực thực hiện được các công việc đơn giản của một nghề;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 b) Đào tạo trình độ trung cấp để người học có năng lực thực hiện được các công việc của trình độ sơ cấp và thực hiện được một số công việc có tính phức tạp của chuyên ngành hoặc nghề; có khả năng ứng dụng kỹ thuật, công nghệ vào công việc, làm việc độc lập, làm việc theo nhóm;
 
@@ -236,8 +232,6 @@ _09/VBHN-VPQH · Chương I_
 
 3. Đầu tư nâng cao chất lượng đào tạo, phát triển mạng lưới cơ sở giáo dục nghề nghiệp theo quy hoạch; tập trung đầu tư hình thành một số cơ sở giáo dục nghề nghiệp trọng điểm chất lượng cao đáp ứng nhu cầu nhân lực của thị trường lao động, nhu cầu học tập của người lao động và từng bước phổ cập nghề cho thanh niên.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 4. Nhà nước có chính sách phân luồng học sinh tốt nghiệp trung học cơ sở, trung học phổ thông vào giáo dục nghề nghiệp phù hợp với từng giai đoạn phát triển kinh tế - xã hội.
 
 5. Ưu tiên đầu tư đồng bộ cho đào tạo nhân lực thuộc các ngành, nghề trọng điểm quốc gia, các ngành, nghề tiếp cận với trình độ tiên tiến của khu vực, quốc tế;
@@ -261,8 +255,6 @@ _09/VBHN-VPQH · Chương I_
 3. Khuyến khích nghệ nhân và người có tay nghề cao tham gia đào tạo nghề nghiệp;
 
 khuyến khích, hỗ trợ đào tạo các nghề truyền thống và ngành, nghề ở nông thôn.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 4. Tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tham gia với cơ quan nhà nước có thẩm quyền trong việc xây dựng chiến lược, kế hoạch, quy hoạch, chính sách phát triển giáo dục nghề nghiệp; giám sát việc thực hiện chính sách, pháp luật về giáo dục nghề nghiệp theo quy định của pháp luật.
 
@@ -293,8 +285,6 @@ d) Đầu tư cơ sở vật chất, thiết bị đào tạo.
 a) Cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương chủ trì, phối hợp với các bộ, ngành liên quan, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) xây dựng quy hoạch mạng lưới cơ sở giáo dục nghề nghiệp Việt Nam trình Thủ tướng Chính phủ phê duyệt; tổ chức thanh tra, kiểm tra việc thực hiện quy hoạch;
 
 b) Các bộ, ngành, Ủy ban nhân dân cấp tỉnh căn cứ vào quy hoạch mạng lưới cơ sở giáo dục nghề nghiệp Việt Nam xây dựng và phê duyệt quy hoạch mạng lưới cơ sở giáo dục nghề nghiệp của bộ, ngành, địa phương mình và chịu trách nhiệm chỉ đạo việc tổ chức thực hiện.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ##### Điều 9. Liên thông trong đào tạo
 
@@ -342,8 +332,6 @@ d) Các hội đồng tư vấn;
 
 đ) Các đơn vị phục vụ đào tạo; cơ sở sản xuất, kinh doanh, dịch vụ (nếu có).
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 3. Cơ sở giáo dục nghề nghiệp có vốn đầu tư nước ngoài được tự chủ về cơ cấu tổ chức.
 
 ##### Điều 11. Hội đồng trường
@@ -386,8 +374,6 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 
 2. Hội đồng quản trị là tổ chức đại diện duy nhất cho chủ sở hữu của nhà trường, có nhiệm vụ, quyền hạn sau đây:
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 a) Tổ chức thực hiện các nghị quyết của đại hội đồng cổ đông;
 
 b) Quyết nghị phương hướng, mục tiêu, chiến lược, quy hoạch, kế hoạch phát triển và quy chế, tổ chức hoạt động của nhà trường;
@@ -423,8 +409,6 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 1. Giám đốc trung tâm giáo dục nghề nghiệp là người đứng đầu trung tâm, đại diện cho trung tâm giáo dục nghề nghiệp trước pháp luật, chịu trách nhiệm quản lý các hoạt động của trung tâm giáo dục nghề nghiệp.
 
 Nhiệm kỳ của giám đốc trung tâm giáo dục nghề nghiệp là 05 năm.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 2. Giám đốc trung tâm giáo dục nghề nghiệp phải có đủ các tiêu chuẩn sau đây:
 
@@ -462,8 +446,6 @@ a) Người có thẩm quyền quyết định thành lập trung tâm giáo d�
 
 b) Chủ tịch Ủy ban nhân dân cấp tỉnh công nhận, không công nhận giám đốc trung tâm giáo dục nghề nghiệp tư thục trên địa bàn theo đề nghị của những người góp vốn thành lập trung tâm hoặc tổ chức, cá nhân là chủ sở hữu trung tâm giáo dục nghề nghiệp tư thục.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 5. Thủ tục bổ nhiệm, công nhận, miễn nhiệm, cách chức giám đốc trung tâm giáo dục nghề nghiệp được quy định trong Điều lệ trung tâm giáo dục nghề nghiệp.
 
 ##### Điều 14. Hiệu trưởng trường trung cấp, trường cao đẳng
@@ -497,8 +479,6 @@ c) Quyết định thành lập, sáp nhập, chia, tách, giải thể các t�
 d) Xây dựng quy hoạch và phát triển đội ngũ nhà giáo, cán bộ quản lý; quyết định cơ cấu, số lượng người làm việc và quyết định trả lương theo hiệu quả, chất lượng công việc; tuyển dụng viên chức, người lao động theo nhu cầu của nhà trường; ký kết hợp đồng làm việc và hợp đồng lao động, quản lý, sử dụng và chấm dứt hợp đồng theo quy định của pháp luật;
 
 đ) Tổ chức thực hiện các hoạt động đào tạo, hợp tác quốc tế, kiểm định chất lượng giáo dục nghề nghiệp và phối hợp với doanh nghiệp trong tổ chức đào tạo;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 e) Quản lý cơ sở vật chất, tài sản, tài chính và tổ chức khai thác, sử dụng có hiệu quả các nguồn lực huy động được để phục vụ cho hoạt động đào tạo của trường theo quy định của pháp luật;
 
@@ -534,7 +514,7 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 
 1. Phân hiệu của trường trung cấp, trường cao đẳng thuộc cơ cấu tổ chức và chịu sự quản lý, điều hành của hiệu trưởng trường trung cấp, trường cao đẳng.
 
-Phân hiệu của trường trung cấp, trường cao đẳng không có tư cách pháp nhân độc CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016 lập, đặt ở tỉnh, thành phố trực thuộc Trung ương khác với nơi đặt trụ sở chính của trường trung cấp, trường cao đẳng, chịu sự quản lý nhà nước theo lãnh thổ nơi đặt phân hiệu theo quy định của pháp luật.
+Phân hiệu của trường trung cấp, trường cao đẳng không có tư cách pháp nhân độc lập, đặt ở tỉnh, thành phố trực thuộc Trung ương khác với nơi đặt trụ sở chính của trường trung cấp, trường cao đẳng, chịu sự quản lý nhà nước theo lãnh thổ nơi đặt phân hiệu theo quy định của pháp luật.
 
 2. Phân hiệu của trường trung cấp, trường cao đẳng thực hiện các nhiệm vụ theo sự điều hành của hiệu trưởng trường trung cấp, trường cao đẳng, báo cáo với người đứng đầu trường trung cấp, trường cao đẳng về các hoạt động của phân hiệu, báo cáo với cơ quan nhà nước có thẩm quyền nơi đặt phân hiệu về các hoạt động liên quan đến thẩm quyền quản lý của địa phương.
 
@@ -561,8 +541,6 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 a) Có cơ sở vật chất, thiết bị đào tạo, giáo trình, phương pháp và thời gian đào tạo phù hợp với người khuyết tật. Các công trình xây dựng phục vụ cho người khuyết tật học tập phải bảo đảm các tiêu chuẩn, quy chuẩn kỹ thuật theo quy định của pháp luật về xây dựng;
 
 b) Có đội ngũ nhà giáo có chuyên môn, nghiệp vụ, kỹ năng giảng dạy cho người khuyết tật.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 4. Việc sáp nhập, chia, tách cơ sở giáo dục nghề nghiệp phải bảo đảm các yêu cầu sau đây:
 
@@ -595,8 +573,6 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 1. Cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học, doanh nghiệp được cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp khi có đủ các điều kiện sau đây:
 
 a) Có quyết định thành lập hoặc cho phép thành lập;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 b) Có đất đai, cơ sở vật chất, thiết bị đáp ứng yêu cầu hoạt động đào tạo theo cam kết;
 
@@ -631,8 +607,6 @@ d) Vi phạm quy định của pháp luật về giáo dục nghề nghiệp b�
 đ) Các trường hợp khác theo quy định của pháp luật.
 
 2. Quyết định đình chỉ hoạt động giáo dục nghề nghiệp phải xác định rõ lý do đình chỉ, thời hạn đình chỉ, biện pháp bảo đảm lợi ích hợp pháp của nhà giáo, viên chức, người lao động và người học. Quyết định đình chỉ hoạt động giáo dục nghề nghiệp được công bố công khai trên phương tiện thông tin đại chúng.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 3. Người có thẩm quyền cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp thì có quyền đình chỉ hoạt động giáo dục nghề nghiệp. Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương quy định thủ tục đình chỉ hoạt động giáo dục nghề nghiệp.
 
@@ -671,8 +645,6 @@ a) Mục tiêu và sứ mạng;
 b) Nhiệm vụ, quyền hạn của cơ sở giáo dục nghề nghiệp;
 
 c) Tổ chức các hoạt động đào tạo;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 d) Nhiệm vụ và quyền của nhà giáo, cán bộ quản lý;
 
@@ -716,8 +688,6 @@ c) Trường cao đẳng tổ chức đào tạo trình độ cao đẳng, trìn
 
 10. Xây dựng, đầu tư cơ sở vật chất, thiết bị đào tạo theo yêu cầu chuẩn hóa, hiện đại hóa.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 11. Tuyển dụng, sử dụng, quản lý nhà giáo, cán bộ quản lý, viên chức, người lao động; tổ chức cho nhà giáo thực tập sản xuất tại doanh nghiệp để cập nhật, nâng cao kỹ năng nghề; tổ chức cho nhà giáo, viên chức, người lao động và người học tham gia các hoạt động xã hội.
 
 12. Thực hiện kiểm định và bảo đảm chất lượng đào tạo theo quy định.
@@ -756,8 +726,6 @@ _09/VBHN-VPQH · Chương II > Mục 1_
 
 1. Cơ sở giáo dục nghề nghiệp tự chủ trong các hoạt động thuộc các lĩnh vực tổ chức và nhân sự, tài chính và tài sản, đào tạo và công nghệ, hợp tác quốc tế, bảo đảm chất lượng đào tạo theo quy định của pháp luật; có trách nhiệm giải trình trước cơ quan nhà nước có thẩm quyền, người học và xã hội về tổ chức, quản lý hoạt động và chất lượng đào tạo của mình.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 2. Cơ sở giáo dục nghề nghiệp công lập tự bảo đảm toàn bộ kinh phí hoạt động chi thường xuyên và chi đầu tư được thực hiện tự chủ, tự chịu trách nhiệm toàn diện theo quy định của Chính phủ.
 
 3. Cơ sở giáo dục nghề nghiệp không đủ năng lực tự chịu trách nhiệm hoặc vi phạm pháp luật trong quá trình thực hiện quyền tự chủ thì tùy mức độ mà bị hạn chế quyền tự chủ và xử lý theo quy định của pháp luật.
@@ -785,8 +753,6 @@ e) Hỗ trợ phát triển đào tạo các ngành, nghề đáp ứng nhu cầ
 g) Các chính sách khuyến khích xã hội hóa theo quy định của pháp luật.
 
 2. Ủy ban nhân dân các cấp tạo điều kiện thuận lợi cho các cơ sở giáo dục nghề nghiệp trên địa bàn thực hiện các hoạt động đào tạo, phổ biến tiến bộ khoa học, kỹ thuật và chuyển giao công nghệ.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ##### Điều 27. Chính sách đối với cơ sở giáo dục nghề nghiệp cho người khuyết tật
 
@@ -832,7 +798,7 @@ Bỏ cụm từ “lệ phí tuyển sinh” theo quy định tại điểm c kh
 
 Bỏ cụm từ “lệ phí tuyển sinh” theo quy định tại điểm c khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016 Các cơ sở giáo dục nghề nghiệp công lập khác xây dựng và quyết định mức thu học phí6 theo từng chuyên ngành hoặc từng nghề căn cứ vào nội dung, phương pháp xây dựng mức học phí7 và khung học phí8 do Chính phủ quy định.
+Các cơ sở giáo dục nghề nghiệp công lập khác xây dựng và quyết định mức thu học phí6 theo từng chuyên ngành hoặc từng nghề căn cứ vào nội dung, phương pháp xây dựng mức học phí7 và khung học phí8 do Chính phủ quy định.
 
 4. Cơ sở giáo dục nghề nghiệp tư thục, cơ sở giáo dục nghề nghiệp có vốn đầu tư nước ngoài được chủ động xây dựng và quyết định mức thu học phí9.
 
@@ -868,8 +834,6 @@ Bỏ cụm từ “lệ phí tuyển sinh” theo quy định tại điểm c kh
 
 Bỏ cụm từ “lệ phí tuyển sinh” theo quy định tại điểm c khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 3. Cơ sở giáo dục nghề nghiệp quản lý, sử dụng tài sản được hình thành từ ngân sách nhà nước theo quy định của pháp luật về quản lý và sử dụng tài sản nhà nước; tự chủ, tự chịu trách nhiệm quản lý và sử dụng tài sản hình thành từ các nguồn ngoài ngân sách nhà nước.
 
 4. Tài sản và đất đai được Nhà nước giao cho cơ sở giáo dục nghề nghiệp tư thục quản lý và tài sản mà cơ sở giáo dục nghề nghiệp tư thục được tài trợ, viện trợ, biếu, tặng, cho phải được sử dụng đúng mục đích, không chuyển đổi mục đích sử dụng và không được chuyển thành sở hữu tư nhân dưới bất kỳ hình thức nào.
@@ -897,8 +861,6 @@ c) Tuyển sinh trình độ trung cấp, trình độ cao đẳng được th�
 3. Các trường hợp được tuyển thẳng vào đào tạo ở trình độ cao đẳng bao gồm:
 
 a) Người có bằng tốt nghiệp trung học phổ thông hoặc đã học và thi đạt yêu cầu đủ khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại giỏi trở lên và đăng ký học cùng chuyên ngành hoặc nghề đào tạo;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 b) Người có bằng tốt nghiệp trung học phổ thông hoặc đã học và thi đạt yêu cầu đủ khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại khá, đã có ít nhất 02 năm làm việc theo chuyên ngành hoặc nghề đã được đào tạo và đăng ký học cùng chuyên ngành hoặc nghề đào tạo;
 
@@ -932,7 +894,7 @@ _09/VBHN-VPQH · Chương III > Mục 1_
 
 a) Thể hiện được mục tiêu đào tạo các trình độ sơ cấp, trung cấp, cao đẳng;
 
-quy định chuẩn kiến thức, kỹ năng của người học sau khi tốt nghiệp; phạm vi và CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016 cấu trúc nội dung, phương pháp và hình thức đào tạo; cách thức đánh giá kết quả học tập đối với từng mô-đun, tín chỉ, môn học, từng chuyên ngành hoặc từng nghề và từng trình độ;
+quy định chuẩn kiến thức, kỹ năng của người học sau khi tốt nghiệp; phạm vi và cấu trúc nội dung, phương pháp và hình thức đào tạo; cách thức đánh giá kết quả học tập đối với từng mô-đun, tín chỉ, môn học, từng chuyên ngành hoặc từng nghề và từng trình độ;
 
 b) Bảo đảm tính khoa học, hiện đại, hệ thống, thực tiễn, linh hoạt đáp ứng sự thay đổi của thị trường lao động; phân bố hợp lý thời gian giữa các khối lượng kiến thức, kỹ năng nghề nghiệp; bảo đảm việc liên thông giữa các trình độ giáo dục nghề nghiệp với các trình độ đào tạo khác trong hệ thống giáo dục quốc dân;
 
@@ -966,8 +928,6 @@ _09/VBHN-VPQH · Chương III > Mục 1_
 
 sử dụng phần mềm dạy học và tăng cường ứng dụng công nghệ thông tin, truyền thông trong dạy và học.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 ##### Điều 37. Tổ chức và quản lý đào tạo
 
 _09/VBHN-VPQH · Chương III > Mục 1_
@@ -991,8 +951,6 @@ b) Học sinh học hết chương trình đào tạo trình độ trung cấp t
 c) Sinh viên học hết chương trình đào tạo trình độ cao đẳng theo niên chế có đủ điều kiện thì được dự thi tốt nghiệp hoặc bảo vệ chuyên đề, khóa luận tốt nghiệp, nếu đạt yêu cầu hoặc sinh viên học theo phương thức tích lũy mô-đun hoặc tín chỉ nếu tích lũy đủ số mô-đun, tín chỉ theo quy định thì được hiệu trưởng trường cao đẳng, cơ sở giáo dục đại học có đăng ký đào tạo trình độ cao đẳng xét công nhận tốt nghiệp, cấp bằng tốt nghiệp cao đẳng và công nhận danh hiệu cử nhân thực hành hoặc kỹ sư thực hành.
 
 2. Cơ sở hoạt động giáo dục nghề nghiệp in phôi và cấp bằng, chứng chỉ đào tạo cho người học; công bố công khai các thông tin liên quan về bằng, chứng chỉ trên trang thông tin điện tử của cơ sở hoạt động giáo dục nghề nghiệp.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 3. Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương quy định về quy chế kiểm tra, thi, xét công nhận tốt nghiệp; quy định mẫu bằng, chứng chỉ đào tạo, việc in, quản lý, cấp phát, thu hồi, hủy bỏ bằng, chứng chỉ đào tạo; quy định trách nhiệm của cơ sở hoạt động giáo dục nghề nghiệp có vốn đầu tư nước ngoài trong việc cấp bằng, chứng chỉ đào tạo tại Việt Nam; quy định việc công nhận tương đương đối với những người đã tốt nghiệp các trình độ đào tạo nghề nghiệp ở nước ngoài; quy định trình tự, thủ tục công nhận bằng, chứng chỉ giáo dục nghề nghiệp do cơ sở giáo dục nghề nghiệp nước ngoài cấp.
 
@@ -1029,8 +987,6 @@ b) Cam kết của doanh nghiệp về việc sử dụng lao động sau khi h�
 c) Thỏa thuận về thời gian và mức tiền công cho người học trực tiếp hoặc tham gia làm ra sản phẩm cho doanh nghiệp trong thời gian đào tạo.
 
 4. Hợp đồng đào tạo theo hình thức kèm cặp nghề tại doanh nghiệp ngoài các nội dung quy định tại khoản 2 Điều này, phải có thỏa thuận thời gian bắt đầu được trả công và mức tiền công trả cho người học theo từng thời gian.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ##### Điều 40. Chương trình đào tạo thường xuyên
 
@@ -1074,8 +1030,6 @@ _09/VBHN-VPQH · Chương III > Mục 2_
 
 2. Người dạy các chương trình đào tạo quy định tại điểm đ khoản 1 Điều 40 của Luật này là nhà giáo đáp ứng các tiêu chuẩn, trình độ chuẩn được đào tạo quy định tại Điều 53 và Điều 54 của Luật này.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 ##### Điều 43. Tổ chức và quản lý đào tạo thường xuyên
 
 _09/VBHN-VPQH · Chương III > Mục 2_
@@ -1113,8 +1067,6 @@ Trường hợp mở lớp đào tạo nghề theo đặt hàng của Nhà nư�
 a) Các khoản chi cho hoạt động của lớp đào tạo nghề được trừ khi xác định thu nhập chịu thuế theo quy định của pháp luật về thuế;
 
 b) Được tham gia các chương trình, đề án về đào tạo nghề của Nhà nước nếu đáp ứng các điều kiện theo quy định của pháp luật;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 c) Được cấp chứng chỉ đào tạo cho người học;
 
@@ -1158,8 +1110,6 @@ _09/VBHN-VPQH · Chương III > Mục 3_
 
 8. Các hình thức hợp tác khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 ##### Điều 48. Liên kết đào tạo với nước ngoài
 
 _09/VBHN-VPQH · Chương III > Mục 3_
@@ -1187,8 +1137,6 @@ _09/VBHN-VPQH · Chương III > Mục 3_
 a) Thúc đẩy hợp tác với cơ sở giáo dục nghề nghiệp Việt Nam thông qua việc xúc tiến xây dựng các chương trình, dự án hợp tác trong lĩnh vực giáo dục nghề nghiệp;
 
 b) Tổ chức các hoạt động giao lưu, tư vấn, trao đổi thông tin, hội thảo, triển lãm trong lĩnh vực giáo dục nghề nghiệp nhằm giới thiệu về tổ chức, cơ sở giáo dục nghề nghiệp nước ngoài;
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 c) Đôn đốc, giám sát việc thực hiện các thỏa thuận hợp tác giáo dục nghề nghiệp đã ký kết giữa cơ sở giáo dục nghề nghiệp nước ngoài với các cơ sở giáo dục nghề nghiệp Việt Nam;
 
@@ -1228,8 +1176,6 @@ _09/VBHN-VPQH · Chương III > Mục 3_
 
 3. Chính phủ quy định cụ thể việc hợp tác quốc tế về giáo dục nghề nghiệp.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 ### Chương IV. QUYỀN VÀ TRÁCH NHIỆM CỦA DOANH NGHIỆP TRONG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP
 
 ##### Điều 51. Quyền của doanh nghiệp trong hoạt động giáo dục nghề nghiệp
@@ -1259,8 +1205,6 @@ _09/VBHN-VPQH · Chương IV_
 4. Tham gia xây dựng chương trình, giáo trình đào tạo; tổ chức giảng dạy, hướng dẫn thực tập, đánh giá kết quả học tập của người học tại cơ sở hoạt động giáo dục nghề nghiệp; tiếp nhận người học, nhà giáo đến tham quan, thực hành, thực tập nâng cao kỹ năng nghề thông qua hợp đồng với cơ sở hoạt động giáo dục nghề nghiệp.
 
 5. Trả tiền lương, tiền công cho người học, nhà giáo trực tiếp hoặc tham gia lao động làm ra sản phẩm hợp quy cách trong thời gian đào tạo, thực hành, thực tập tại doanh nghiệp theo mức do các bên thỏa thuận.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 6. Phối hợp với cơ sở giáo dục nghề nghiệp tổ chức đào tạo, bồi dưỡng nâng cao kỹ năng nghề và đào tạo lại nghề cho người lao động của doanh nghiệp.
 
@@ -1302,8 +1246,6 @@ _09/VBHN-VPQH · Chương V > Mục 1_
 
 2. Nhà giáo dạy lý thuyết chuyên môn trình độ trung cấp phải có bằng tốt nghiệp đại học trở lên; nhà giáo dạy thực hành trình độ trung cấp phải có chứng chỉ kỹ năng nghề để dạy thực hành trình độ trung cấp.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 3. Nhà giáo dạy lý thuyết chuyên môn trình độ cao đẳng phải có bằng tốt nghiệp đại học trở lên; nhà giáo dạy thực hành trình độ cao đẳng phải có chứng chỉ kỹ năng nghề để dạy thực hành trình độ cao đẳng.
 
 4. Nhà giáo vừa dạy lý thuyết vừa dạy thực hành trình độ trung cấp, trình độ cao đẳng phải đạt chuẩn của nhà giáo dạy lý thuyết và chuẩn của nhà giáo dạy thực hành theo quy định tại khoản 2 và khoản 3 Điều này.
@@ -1328,15 +1270,13 @@ _09/VBHN-VPQH · Chương V > Mục 1_
 
 6. Được sử dụng các tài liệu, phương tiện, đồ dùng dạy học, thiết bị và cơ sở vật chất của cơ sở hoạt động giáo dục nghề nghiệp để thực hiện nhiệm vụ được giao.
 
-7. Ðược ký hợp đồng thỉnh giảng với các cơ sở giáo dục nghề nghiệp khác theo quy định của pháp luật.
+7. Được ký hợp đồng thỉnh giảng với các cơ sở giáo dục nghề nghiệp khác theo quy định của pháp luật.
 
 8. Được tham gia đóng góp ý kiến về chủ trương, kế hoạch của cơ sở hoạt động giáo dục nghề nghiệp về chương trình, giáo trình, phương pháp giảng dạy và các vấn đề có liên quan đến quyền lợi của nhà giáo.
 
 9. Nhà giáo phải dành thời gian và được cơ sở hoạt động giáo dục nghề nghiệp bố trí thời gian thực tập tại doanh nghiệp để cập nhật, nâng cao kỹ năng thực hành, tiếp cận công nghệ mới theo quy định.
 
 10. Các nhiệm vụ, quyền hạn khác theo quy định của pháp luật.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ##### Điều 56. Tuyển dụng, đánh giá và bồi dưỡng về chuyên môn, nghiệp vụ đối với nhà giáo
 
@@ -1369,8 +1309,6 @@ a) Được hưởng chế độ tiền lương theo chức danh quy định t�
 b) Chính sách đối với nhà giáo công tác ở trường chuyên biệt, ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn và các chính sách khác đối với nhà giáo theo quy định của Chính phủ.
 
 2. Được cử đi học nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 3. Nhà nước có chính sách khuyến khích nhà giáo đến công tác tại các cơ sở giáo dục nghề nghiệp ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; tạo điều kiện thuận lợi cho nhà giáo được biệt phái đến làm việc tại cơ sở giáo dục nghề nghiệp ở vùng có điều kiện kinh tế - xã hội khó khăn và đặc biệt khó khăn.
 
@@ -1408,8 +1346,6 @@ _09/VBHN-VPQH · Chương V > Mục 2_
 
 7. Các nhiệm vụ và quyền khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 ##### Điều 61. Nghĩa vụ làm việc có thời hạn của người học
 
 _09/VBHN-VPQH · Chương V > Mục 2_
@@ -1438,8 +1374,6 @@ c) Người học các trình độ trung cấp, cao đẳng đối với các n
 
 5. Người học là người dân tộc thiểu số thuộc hộ nghèo, hộ cận nghèo, người khuyết tật; người học là người dân tộc Kinh thuộc hộ nghèo, hộ cận nghèo hoặc là người khuyết tật mà có hộ khẩu thường trú tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng dân tộc thiểu số, biên giới, hải đảo; học sinh trường phổ thông dân tộc nội trú khi tham gia chương trình đào tạo trình độ trung cấp, trình độ cao đẳng được hưởng chính sách nội trú theo quy định của Thủ tướng Chính phủ.
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 6. Trong quá trình học tập nếu người học đi làm nghĩa vụ quân sự hoặc do ốm đau, tai nạn, thai sản không đủ sức khỏe hoặc gia đình có khó khăn không thể tiếp tục học tập hoặc đi làm thì được bảo lưu kết quả học tập và được trở lại tiếp tục học tập để hoàn thành khóa học. Thời gian được bảo lưu kết quả học tập không quá 05 năm.
 
 7. Những kiến thức, kỹ năng mà người học tích lũy được trong quá trình làm việc và kết quả các mô-đun, tín chỉ, môn học người học đã tích lũy được trong quá trình học tập ở các trình độ giáo dục nghề nghiệp được công nhận và không phải học lại khi tham gia học các chương trình đào tạo khác.
@@ -1467,8 +1401,6 @@ _09/VBHN-VPQH · Chương V > Mục 2_
 2. Người đạt một trong các giải nhất, nhì, ba tại các kỳ thi tay nghề quốc gia có bằng tốt nghiệp trung cấp và có bằng tốt nghiệp trung học phổ thông hoặc đã học và thi đạt yêu cầu đủ khối lượng kiến thức văn hóa trung học phổ thông theo quy định của pháp luật thì được tuyển thẳng vào trường cao đẳng để học ngành, nghề phù hợp với nghề đã đạt giải.
 
 3. Người đạt một trong các giải nhất, nhì, ba tại các kỳ thi tay nghề khu vực ASEAN và thi tay nghề quốc tế, nếu có bằng tốt nghiệp trung học phổ thông hoặc bằng tốt nghiệp trung cấp, đã học và thi đạt yêu cầu đủ khối lượng kiến thức văn hóa trung học phổ thông theo quy định của pháp luật thì được tuyển thẳng vào trường đại học để học ngành, nghề phù hợp với nghề đã đạt giải.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ### Chương VI. KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC NGHỀ NGHIỆP
 
@@ -1514,8 +1446,6 @@ b) Tổ chức kiểm định chất lượng giáo dục nghề nghiệp do t�
 
 a) Có cơ sở vật chất, thiết bị, tài chính đáp ứng yêu cầu hoạt động của tổ chức kiểm định chất lượng giáo dục nghề nghiệp;
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 b) Có đội ngũ cán bộ quản lý và kiểm định viên đáp ứng yêu cầu hoạt động kiểm định chất lượng giáo dục nghề nghiệp.
 
 4. Tổ chức kiểm định chất lượng giáo dục nghề nghiệp có tư cách pháp nhân, chịu trách nhiệm trước pháp luật về hoạt động kiểm định chất lượng giáo dục nghề nghiệp; được thu phí kiểm định theo quy định của pháp luật.
@@ -1545,8 +1475,6 @@ _09/VBHN-VPQH · Chương VI_
 _09/VBHN-VPQH · Chương VI_
 
 1. Cơ sở giáo dục nghề nghiệp, chương trình đào tạo đã được kiểm định chất lượng nếu đạt yêu cầu thì được cấp giấy chứng nhận đạt tiêu chuẩn kiểm định chất lượng giáo dục nghề nghiệp. Giấy chứng nhận có giá trị trong thời hạn 05 năm.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 2. Cơ sở giáo dục nghề nghiệp, chương trình đào tạo không duy trì được chất lượng theo tiêu chuẩn kiểm định chất lượng giáo dục nghề nghiệp thì bị thu hồi giấy chứng nhận đạt tiêu chuẩn kiểm định chất lượng giáo dục nghề nghiệp.
 
@@ -1588,8 +1516,6 @@ a) Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo 
 
 b) Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền và tổ chức thực hiện các văn bản quy phạm pháp luật về giáo dục nghề nghiệp;
 
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
-
 c) Quy định mục tiêu, nội dung và phương pháp đào tạo; tiêu chuẩn nhà giáo;
 
 danh mục nghề đào tạo ở các trình độ; tiêu chuẩn cơ sở vật chất và thiết bị đào tạo;
@@ -1625,8 +1551,6 @@ m) Thanh tra, kiểm tra việc chấp hành pháp luật về giáo dục ngh�
 _09/VBHN-VPQH · Chương VII_
 
 1. Cơ quan được giao thực hiện chức năng quản lý nhà nước về giáo dục nghề nghiệp thực hiện chức năng thanh tra chuyên ngành về giáo dục nghề nghiệp.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 2. Thanh tra chuyên ngành về giáo dục nghề nghiệp có các nhiệm vụ, quyền hạn sau đây:
 
@@ -1673,8 +1597,6 @@ k) Các hành vi khác vi phạm pháp luật về giáo dục nghề nghiệp.
 _09/VBHN-VPQH · Chương VII_
 
 Việc khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo trong hoạt động giáo dục nghề nghiệp thực hiện theo quy định của pháp luật.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ### Chương VIII. ĐIỀU KHOẢN THI HÀNH11
 
@@ -1724,7 +1646,7 @@ Chính phủ quy định cụ thể cơ quan có thẩm quyền quy định giá
 
 Điều 25. Quy định chi tiết
 
-Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
+Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.”
 
 1. Điểm c và điểm d khoản 2 Điều 4 được sửa đổi, bổ sung như sau:
 
@@ -1765,8 +1687,6 @@ d) Bỏ cụm từ “và lớp trung cấp chuyên nghiệp” tại điểm a 
 Điều 69;
 
 6. Bãi bỏ Mục 3 Chương II - Giáo dục nghề nghiệp gồm các điều 32, 33, 34, 35, 36 và 37; bãi bỏ khoản 5 Điều 30, khoản 1 Điều 38, khoản 2 Điều 39, đoạn 2 khoản 1 Điều 40, điểm a khoản 1 Điều 42, khoản 1 Điều 43, điểm d và điểm đ khoản 1 Điều 77.
-
-CÔNG BÁO/Số 153 + 154/Ngày 02-02-2016
 
 ##### Điều 77. Sửa đổi, bổ sung một số điều của Luật giáo dục đại học
 

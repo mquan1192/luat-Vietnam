@@ -202,8 +202,6 @@ fetched_at: 2026-12-13T06:04:30.418276936+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.08.2014 09:58:30 +07:00 CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -242,8 +240,6 @@ Luật hải quan số 54/2014/QH13 có căn cứ ban hành như sau:
 
 Quốc hội ban hành Luật hải quan”.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 3. Biện pháp xử lý hành chính là biện pháp được áp dụng đối với cá nhân vi phạm pháp luật về an ninh, trật tự, an toàn xã hội mà không phải là tội phạm, bao gồm biện pháp giáo dục tại xã, phường, thị trấn; đưa vào trường giáo dưỡng; đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc.
 
 4. Biện pháp thay thế xử lý vi phạm hành chính là biện pháp mang tính giáo dục được áp dụng để thay thế cho hình thức xử phạt vi phạm hành chính hoặc biện pháp xử lý hành chính đối với người chưa thành niên vi phạm hành chính, bao gồm biện pháp nhắc nhở và biện pháp quản lý tại gia đình.
@@ -267,8 +263,6 @@ Chỗ ở thuộc quyền sở hữu của công dân hoặc được cơ quan, 
 11. Tình thế cấp thiết là tình thế của cá nhân, tổ chức vì muốn tránh một nguy cơ đang thực tế đe dọa lợi ích của Nhà nước, của tổ chức, quyền, lợi ích chính đáng của mình hoặc của người khác mà không còn cách nào khác là phải gây một thiệt hại nhỏ hơn thiệt hại cần ngăn ngừa.
 
 12. Phòng vệ chính đáng là hành vi của cá nhân vì bảo vệ lợi ích của Nhà nước, của tổ chức, bảo vệ quyền, lợi ích chính đáng của mình hoặc của người khác mà chống trả lại một cách cần thiết người đang có hành vi xâm phạm quyền, lợi ích nói trên.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 13. Sự kiện bất ngờ là sự kiện mà cá nhân, tổ chức không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi nguy hại cho xã hội do mình gây ra.
 
@@ -308,8 +302,6 @@ e) Đối với cùng một hành vi vi phạm hành chính thì mức phạt ti
 
 a) Cá nhân chỉ bị áp dụng biện pháp xử lý hành chính nếu thuộc một trong các đối tượng quy định tại các điều 90, 92, 94 và 96 của Luật này;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 b) Việc áp dụng các biện pháp xử lý hành chính phải được tiến hành theo quy định tại điểm b khoản 1 Điều này;
 
 c) Việc quyết định thời hạn áp dụng biện pháp xử lý hành chính phải căn cứ vào tính chất, mức độ, hậu quả vi phạm, nhân thân người vi phạm và tình tiết giảm nhẹ, tình tiết tăng nặng;
@@ -339,8 +331,6 @@ c) Cá nhân, tổ chức nước ngoài vi phạm hành chính trong phạm vi 
 2. Đối tượng bị áp dụng biện pháp xử lý hành chính là cá nhân được quy định tại các điều 90, 92, 94 và 96 của Luật này.
 
 Các biện pháp xử lý hành chính không áp dụng đối với người nước ngoài.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 6. Thời hiệu xử lý vi phạm hành chính
 
@@ -372,7 +362,7 @@ a) Thời hiệu áp dụng biện pháp giáo dục tại xã, phường, thị
 
 b) Thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng là 01 năm, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 1 và khoản 2 Điều 92;
 
-06 tháng, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 3 Điều 92 CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 hoặc kể từ ngày cá nhân thực hiện lần cuối một trong những hành vi vi phạm quy định tại khoản 4 Điều 92 của Luật này;
+06 tháng, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 3 Điều 92 hoặc kể từ ngày cá nhân thực hiện lần cuối một trong những hành vi vi phạm quy định tại khoản 4 Điều 92 của Luật này;
 
 c) Thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc là 01 năm, kể từ ngày cá nhân thực hiện lần cuối một trong các hành vi vi phạm quy định tại khoản 1 Điều 94 của Luật này;
 
@@ -409,8 +399,6 @@ Những tình tiết sau đây là tình tiết giảm nhẹ:
 4. Vi phạm hành chính do bị ép buộc hoặc bị lệ thuộc về vật chất hoặc tinh thần.
 
 5. Người vi phạm hành chính là phụ nữ mang thai, người già yếu, người có bệnh hoặc khuyết tật làm hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 6. Vi phạm hành chính vì hoàn cảnh đặc biệt khó khăn mà không do mình gây ra.
 
@@ -466,8 +454,6 @@ Không xử phạt vi phạm hành chính đối với các trường hợp sau 
 
 5. Người thực hiện hành vi vi phạm hành chính không có năng lực trách nhiệm hành chính; người thực hiện hành vi vi phạm hành chính chưa đủ tuổi bị xử phạt vi phạm hành chính theo quy định tại điểm a khoản 1 Điều 5 của Luật này.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ##### Điều 12. Những hành vi bị nghiêm cấm
 
 _02/VBHN-VPQH · Phần thứ NHẤT_
@@ -503,8 +489,6 @@ _02/VBHN-VPQH · Phần thứ NHẤT_
 1. Người vi phạm hành chính nếu gây ra thiệt hại thì phải bồi thường. Việc bồi thường thiệt hại được thực hiện theo quy định của pháp luật về dân sự.
 
 2. Người có thẩm quyền xử lý vi phạm hành chính, cơ quan, tổ chức, cá nhân có liên quan trong việc xử lý vi phạm hành chính gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 14. Trách nhiệm đấu tranh phòng, chống vi phạm hành chính
 
@@ -544,8 +528,6 @@ _02/VBHN-VPQH · Phần thứ NHẤT_
 
 a) Chủ trì hoặc phối hợp trong việc đề xuất, xây dựng và trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy phạm pháp luật về xử lý vi phạm hành chính;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 b) Theo dõi chung và báo cáo công tác thi hành pháp luật về xử lý vi phạm hành chính; thống kê, xây dựng, quản lý cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính;
 
 c) Chủ trì, phối hợp hướng dẫn, tập huấn, bồi dưỡng nghiệp vụ trong việc thực hiện pháp luật về xử lý vi phạm hành chính;
@@ -571,8 +553,6 @@ c) Kịp thời cung cấp thông tin cho Bộ Tư pháp về xử lý vi phạm
 Điều 112, khoản 1 và khoản 2 Điều 114 tới cơ quan quản lý cơ sở dữ liệu về xử lý vi phạm hành chính của Bộ Tư pháp, cơ quan tư pháp địa phương.
 
 7. Chính phủ quy định chi tiết Điều này.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 18. Trách nhiệm của thủ trưởng cơ quan, đơn vị trong công tác xử lý vi phạm hành chính
 
@@ -607,8 +587,6 @@ _02/VBHN-VPQH · Phần thứ NHẤT_
 Quốc hội, các cơ quan của Quốc hội, Hội đồng nhân dân các cấp, đại biểu Quốc hội, đại biểu Hội đồng nhân dân, Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và mọi công dân giám sát hoạt động của cơ quan, người có thẩm quyền xử lý vi phạm hành chính; khi phát hiện hành vi trái pháp luật của cơ quan, người có thẩm quyền xử lý vi phạm hành chính thì có quyền yêu cầu, kiến nghị với cơ quan, người có thẩm quyền xem xét, giải quyết, xử lý theo quy định của pháp luật.
 
 Cơ quan, người có thẩm quyền xử lý vi phạm hành chính phải xem xét, giải quyết và trả lời yêu cầu, kiến nghị đó theo quy định của pháp luật.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 20. Áp dụng Luật xử lý vi phạm hành chính đối với hành vi vi phạm hành chính ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam
 
@@ -650,8 +628,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 1_
 
 Cảnh cáo được áp dụng đối với cá nhân, tổ chức vi phạm hành chính không nghiêm trọng, có tình tiết giảm nhẹ và theo quy định thì bị áp dụng hình thức xử phạt cảnh cáo hoặc đối với mọi hành vi vi phạm hành chính do người chưa thành niên từ đủ 14 tuổi đến dưới 16 tuổi thực hiện. Cảnh cáo được quyết định bằng văn bản.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ##### Điều 23. Phạt tiền
 
 _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 1_
@@ -684,7 +660,7 @@ c) Phạt tiền đến 50.000.000 đồng: phòng cháy, chữa cháy; cơ yế
 
 giáo dục; văn hóa; thể thao; du lịch; quản lý khoa học, công nghệ; chuyển giao công nghệ; bảo vệ, chăm sóc trẻ em; bảo trợ, cứu trợ xã hội; phòng chống thiên tai;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 bảo vệ và kiểm dịch thực vật; quản lý và bảo tồn nguồn gen; sản xuất, kinh doanh giống vật nuôi, cây trồng; thú y; kế toán; kiểm toán độc lập; phí, lệ phí; quản lý tài sản công; hóa đơn; dự trữ quốc gia; điện lực; hóa chất; khí tượng thủy văn; đo đạc bản đồ; đăng ký kinh doanh;
+bảo vệ và kiểm dịch thực vật; quản lý và bảo tồn nguồn gen; sản xuất, kinh doanh giống vật nuôi, cây trồng; thú y; kế toán; kiểm toán độc lập; phí, lệ phí; quản lý tài sản công; hóa đơn; dự trữ quốc gia; điện lực; hóa chất; khí tượng thủy văn; đo đạc bản đồ; đăng ký kinh doanh;
 
 d) Phạt tiền đến 75.000.000 đồng: quốc phòng, an ninh quốc gia; lao động; dạy nghề; giao thông đường sắt; giao thông đường thủy nội địa; bảo hiểm y tế; bảo hiểm xã hội;
 
@@ -716,7 +692,7 @@ k) Phạt tiền đến 1.000.000.000 đồng: quản lý các vùng biển, đ�
 
 _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 1_
 
-1. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn là hình thức xử phạt được áp dụng đối với cá nhân, tổ chức vi phạm nghiêm trọng các hoạt động CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 được ghi trong giấy phép, chứng chỉ hành nghề. Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề, cá nhân, tổ chức không được tiến hành các hoạt động ghi trong giấy phép, chứng chỉ hành nghề.
+1. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn là hình thức xử phạt được áp dụng đối với cá nhân, tổ chức vi phạm nghiêm trọng các hoạt động được ghi trong giấy phép, chứng chỉ hành nghề. Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề, cá nhân, tổ chức không được tiến hành các hoạt động ghi trong giấy phép, chứng chỉ hành nghề.
 
 2. Đình chỉ hoạt động có thời hạn là hình thức xử phạt được áp dụng đối với cá nhân, tổ chức vi phạm hành chính trong các trường hợp sau:
 
@@ -751,8 +727,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 2_
 1. Các biện pháp khắc phục hậu quả bao gồm:
 
 a) Buộc khôi phục lại tình trạng ban đầu;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 b) Buộc tháo dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép;
 
@@ -796,8 +770,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 2_
 
 Cá nhân, tổ chức vi phạm hành chính phải thực hiện biện pháp để khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ##### Điều 32. Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt
 
 _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 2_
@@ -829,8 +801,6 @@ Cá nhân, tổ chức sản xuất, kinh doanh hàng hóa hoặc sử dụng ph
 _02/VBHN-VPQH · Phần thứ HAI > Chương I > Mục 2_
 
 Cá nhân, tổ chức sản xuất, kinh doanh sản phẩm, hàng hóa không bảo đảm chất lượng đã đăng ký hoặc công bố và hàng hóa khác không bảo đảm chất lượng, điều kiện lưu thông thì phải thu hồi các sản phẩm, hàng hóa vi phạm đang lưu thông trên thị trường; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 37. Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật
 
@@ -874,8 +844,6 @@ a) Phạt cảnh cáo;
 
 b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
 
 d) Tịch thu tang vật, phương tiện vi phạm hành chính;
@@ -912,7 +880,7 @@ d) Áp dụng biện pháp khắc phục hậu quả quy định tại các đi�
 
 4. Trưởng Công an cấp huyện; Trưởng phòng nghiệp vụ thuộc Cục Cảnh sát giao thông đường bộ, đường sắt, Trưởng phòng nghiệp vụ thuộc Cục Cảnh sát đường thủy; Trưởng phòng Công an cấp tỉnh gồm Trưởng phòng Cảnh sát quản lý hành chính về trật tự xã hội, Trưởng phòng Cảnh sát trật tự, Trưởng phòng Cảnh sát phản ứng nhanh, Trưởng phòng Cảnh sát điều tra tội phạm về trật tự xã hội, Trưởng phòng Cảnh sát điều tra tội phạm về trật tự quản lý kinh tế và chức vụ, Trưởng phòng Cảnh sát điều tra tội phạm về ma tuý, Trưởng phòng Cảnh sát giao thông đường bộ, đường sắt, Trưởng phòng Cảnh sát đường thủy, Trưởng phòng Cảnh sát bảo vệ và cơ động, Trưởng phòng Cảnh sát thi hành án hình sự và hỗ trợ tư pháp, Trưởng phòng Cảnh sát phòng, chống tội phạm về môi trường, Trưởng phòng Cảnh sát phòng cháy, chữa cháy và cứu hộ, cứu nạn, Trưởng phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn trên sông, Trưởng phòng Quản lý xuất nhập cảnh, Trưởng phòng An ninh chính trị nội bộ, Trưởng phòng An ninh kinh tế, Trưởng phòng An ninh văn hóa, tư tưởng, Trưởng phòng An ninh thông tin;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Trưởng phòng Cảnh sát phòng cháy, chữa cháy các quận, huyện thuộc Sở Cảnh sát phòng cháy và chữa cháy; Thủ trưởng đơn vị Cảnh sát cơ động từ cấp đại đội trở lên, có quyền:
+Trưởng phòng Cảnh sát phòng cháy, chữa cháy các quận, huyện thuộc Sở Cảnh sát phòng cháy và chữa cháy; Thủ trưởng đơn vị Cảnh sát cơ động từ cấp đại đội trở lên, có quyền:
 
 a) Phạt cảnh cáo;
 
@@ -943,8 +911,6 @@ e) Áp dụng biện pháp khắc phục hậu quả quy định tại các đi�
 a) Phạt cảnh cáo;
 
 b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
 
@@ -991,8 +957,6 @@ c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có th�
 d) Tịch thu tang vật, phương tiện vi phạm hành chính;
 
 đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, đ, i và k khoản 1 Điều 28 của Luật này.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 41. Thẩm quyền của Cảnh sát biển
 
@@ -1046,8 +1010,6 @@ a) Phạt cảnh cáo;
 
 b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 100.000.000 đồng;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt được quy định tại điểm b khoản này;
 
 d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ và k khoản 1 Điều 28 của Luật này.
@@ -1091,8 +1053,6 @@ c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị 
 d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g, i và k khoản 1 Điều 28 của Luật này.
 
 4. Cục trưởng Cục điều tra chống buôn lậu, Cục trưởng Cục kiểm tra sau thông quan thuộc Tổng cục Hải quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương có quyền:
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 a) Phạt cảnh cáo;
 
@@ -1145,8 +1105,6 @@ d) Áp dụng biện pháp khắc phục hậu quả quy định tại các đi�
 4. Chi cục trưởng Chi cục Kiểm lâm, Đội trưởng Đội Kiểm lâm đặc nhiệm thuộc Cục Kiểm lâm có quyền:
 
 a) Phạt cảnh cáo;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 b) Phạt tiền đến 50.000.000 đồng;
 
@@ -1206,8 +1164,6 @@ b) Phạt tiền đến 70.000.000 đồng;
 
 c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt được quy định tại điểm b khoản này;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1
 
 Điều 28 của Luật này.
@@ -1264,8 +1220,6 @@ b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng q
 
 c) Tịch thu tang vật, phương tiện vi phạm hành chính;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
 
 đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ, e, g, h, i và k khoản 1 Điều 28 của Luật này.
@@ -1302,8 +1256,6 @@ d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị 
 
 a) Phạt cảnh cáo;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 b) Phạt tiền đến 70% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 250.000.000 đồng;
 
 c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
@@ -1321,8 +1273,6 @@ b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng q
 c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
 
 d) Tịch thu tang vật, phương tiện vi phạm hành chính;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
 
@@ -1373,8 +1323,6 @@ a) Phạt cảnh cáo;
 b) Phạt tiền đến 5.000.000 đồng;
 
 c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt được quy định tại điểm b khoản này;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1
 
@@ -1431,8 +1379,6 @@ b) Phạt tiền đến 5.000.000 đồng;
 c) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1
 
 Điều 28 của Luật này.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 4. Cục trưởng Cục Thi hành án dân sự, Trưởng phòng Phòng Thi hành án cấp quân khu có quyền:
 
@@ -1494,8 +1440,6 @@ Người đứng đầu cơ quan đại diện ngoại giao, cơ quan lãnh sự
 
 Điều 28 của Luật này.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ##### Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả
 
 _02/VBHN-VPQH · Phần thứ HAI > Chương II_
@@ -1525,8 +1469,6 @@ c) Nếu hành vi thuộc thẩm quyền xử phạt vi phạm hành chính củ
 _02/VBHN-VPQH · Phần thứ HAI > Chương II_
 
 Trường hợp chức danh có thẩm quyền xử phạt vi phạm hành chính quy định tại Luật này có sự thay đổi về tên gọi thì chức danh đó có thẩm quyền xử phạt.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 54. Giao quyền xử phạt
 
@@ -1560,7 +1502,7 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 1_
 
 Trường hợp vi phạm hành chính được phát hiện nhờ sử dụng phương tiện, thiết bị kỹ thuật, nghiệp vụ thì phải lập biên bản.
 
-2. Quyết định xử phạt vi phạm hành chính tại chỗ phải ghi rõ ngày, tháng, năm ra quyết định; họ, tên, địa chỉ của cá nhân vi phạm hoặc tên, địa chỉ của tổ chức vi phạm; hành vi vi phạm; địa điểm xảy ra vi phạm; chứng cứ và tình tiết liên quan CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 đến việc giải quyết vi phạm; họ, tên, chức vụ của người ra quyết định xử phạt;
+2. Quyết định xử phạt vi phạm hành chính tại chỗ phải ghi rõ ngày, tháng, năm ra quyết định; họ, tên, địa chỉ của cá nhân vi phạm hoặc tên, địa chỉ của tổ chức vi phạm; hành vi vi phạm; địa điểm xảy ra vi phạm; chứng cứ và tình tiết liên quan đến việc giải quyết vi phạm; họ, tên, chức vụ của người ra quyết định xử phạt;
 
 điều, khoản của văn bản pháp luật được áp dụng. Trường hợp phạt tiền thì trong quyết định phải ghi rõ mức tiền phạt.
 
@@ -1589,8 +1531,6 @@ Vi phạm hành chính xảy ra trên tàu bay, tàu biển, tàu hỏa thì ng�
 quyền và thời hạn giải trình về vi phạm hành chính của người vi phạm hoặc đại diện của tổ chức vi phạm; cơ quan tiếp nhận giải trình.
 
 Trường hợp người vi phạm, đại diện tổ chức vi phạm không có mặt tại nơi vi phạm hoặc cố tình trốn tránh hoặc vì lý do khách quan mà không ký vào biên bản thì biên bản phải có chữ ký của đại diện chính quyền cơ sở nơi xảy ra vi phạm hoặc của hai người chứng kiến.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 3. Biên bản vi phạm hành chính phải được lập thành ít nhất 02 bản, phải được người lập biên bản và người vi phạm hoặc đại diện tổ chức vi phạm ký; trường hợp người vi phạm không ký được thì điểm chỉ; nếu có người chứng kiến, người bị thiệt hại hoặc đại diện tổ chức bị thiệt hại thì họ cùng phải ký vào biên bản; trường hợp biên bản gồm nhiều tờ, thì những người được quy định tại khoản này phải ký vào từng tờ biên bản. Nếu người vi phạm, đại diện tổ chức vi phạm, người chứng kiến, người bị thiệt hại hoặc đại diện tổ chức bị thiệt hại từ chối ký thì người lập biên bản phải ghi rõ lý do vào biên bản.
 
@@ -1626,8 +1566,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 1_
 
 1. Trong trường hợp cần xác định giá trị tang vật vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt, người có thẩm quyền đang giải quyết vụ việc phải xác định giá trị tang vật và phải chịu trách nhiệm về việc xác định đó.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 2. Tùy theo loại tang vật cụ thể, việc xác định giá trị dựa trên một trong các căn cứ theo thứ tự ưu tiên sau đây:
 
 a) Giá niêm yết hoặc giá ghi trên hợp đồng hoặc hóa đơn mua bán hoặc tờ khai nhập khẩu;
@@ -1649,8 +1587,6 @@ Thời hạn tạm giữ tang vật để xác định giá trị không quá 24
 _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 1_
 
 1. Đối với hành vi vi phạm hành chính mà pháp luật quy định áp dụng hình thức xử phạt tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn hoặc áp dụng mức phạt tiền tối đa của khung tiền phạt đối với hành vi đó từ 15.000.000 đồng trở lên đối với cá nhân, từ 30.000.000 đồng trở lên đối với tổ chức thì cá nhân, tổ chức vi phạm có quyền giải trình trực tiếp hoặc bằng văn bản với người có thẩm quyền xử phạt vi phạm hành chính. Người có thẩm quyền xử phạt có trách nhiệm xem xét ý kiến giải trình của cá nhân, tổ chức vi phạm hành chính trước khi ra quyết định xử phạt, trừ trường hợp cá nhân, tổ chức không có yêu cầu giải trình trong thời hạn quy định tại khoản 2 và khoản 3 Điều này.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 2. Đối với trường hợp giải trình bằng văn bản, cá nhân, tổ chức vi phạm hành chính phải gửi văn bản giải trình cho người có thẩm quyền xử phạt vi phạm hành chính trong thời hạn không quá 05 ngày, kể từ ngày lập biên bản vi phạm hành chính.
 
@@ -1674,7 +1610,7 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 1_
 
 2. Trong quá trình thi hành quyết định xử phạt vi phạm hành chính, nếu hành vi vi phạm được phát hiện có dấu hiệu tội phạm mà chưa hết thời hiệu truy cứu trách nhiệm hình sự thì người đã ra quyết định xử phạt vi phạm hành chính phải ra quyết định tạm đình chỉ thi hành quyết định đó và trong thời hạn 03 ngày, kể từ ngày tạm đình chỉ phải chuyển hồ sơ vụ vi phạm cho cơ quan tiến hành tố tụng hình sự; trường hợp đã thi hành xong quyết định xử phạt thì người đã ra quyết định xử phạt vi phạm hành chính phải chuyển hồ sơ vụ vi phạm cho cơ quan tiến hành tố tụng hình sự.
 
-3. Cơ quan tiến hành tố tụng hình sự có trách nhiệm xem xét, kết luận vụ việc và trả lời kết quả giải quyết bằng văn bản cho người có thẩm quyền đã chuyển hồ sơ CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 trong thời hạn theo quy định của pháp luật tố tụng hình sự; trường hợp không khởi tố vụ án hình sự thì trong thời hạn 03 ngày, kể từ ngày có quyết định không khởi tố vụ án hình sự, cơ quan tiến hành tố tụng phải trả hồ sơ vụ việc cho người có thẩm quyền xử phạt đã chuyển hồ sơ đến.
+3. Cơ quan tiến hành tố tụng hình sự có trách nhiệm xem xét, kết luận vụ việc và trả lời kết quả giải quyết bằng văn bản cho người có thẩm quyền đã chuyển hồ sơ trong thời hạn theo quy định của pháp luật tố tụng hình sự; trường hợp không khởi tố vụ án hình sự thì trong thời hạn 03 ngày, kể từ ngày có quyết định không khởi tố vụ án hình sự, cơ quan tiến hành tố tụng phải trả hồ sơ vụ việc cho người có thẩm quyền xử phạt đã chuyển hồ sơ đến.
 
 Trường hợp quy định tại khoản 2 Điều này, nếu cơ quan tiến hành tố tụng hình sự có quyết định khởi tố vụ án thì người có thẩm quyền xử phạt vi phạm hành chính phải hủy bỏ quyết định xử phạt vi phạm hành chính và chuyển toàn bộ tang vật, phương tiện vi phạm hành chính và tài liệu về việc thi hành quyết định xử phạt cho cơ quan tiến hành tố tụng hình sự.
 
@@ -1705,8 +1641,6 @@ Sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ trong việ
 a) Tôn trọng quyền tự do, danh dự, nhân phẩm, bí mật đời tư của công dân, các quyền và lợi ích hợp pháp khác của cá nhân và tổ chức;
 
 b) Tuân thủ đúng quy trình, quy tắc về sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ;
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 c) Kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ phải được ghi nhận bằng văn bản và chỉ được sử dụng trong xử phạt vi phạm hành chính;
 
@@ -1743,8 +1677,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 1_
 1. Người có thẩm quyền xử phạt vi phạm hành chính phải ra quyết định xử phạt vi phạm hành chính trong thời hạn 07 ngày, kể từ ngày lập biên bản vi phạm hành chính. Đối với vụ việc có nhiều tình tiết phức tạp mà không thuộc trường hợp giải trình hoặc đối với vụ việc thuộc trường hợp giải trình theo quy định tại khoản 2 và khoản 3 Điều 61 của Luật này thì thời hạn ra quyết định xử phạt tối đa là 30 ngày, kể từ ngày lập biên bản.
 
 Trường hợp vụ việc đặc biệt nghiêm trọng, có nhiều tình tiết phức tạp và thuộc trường hợp giải trình theo quy định tại đoạn 2 khoản 2 và khoản 3 Điều 61 của Luật này mà cần có thêm thời gian để xác minh, thu thập chứng cứ thì người có thẩm quyền đang giải quyết vụ việc phải báo cáo thủ trưởng trực tiếp của mình bằng văn bản để xin gia hạn; việc gia hạn phải bằng văn bản, thời hạn gia hạn không được quá 30 ngày.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 2. Quá thời hạn quy định tại khoản 1 Điều này hoặc khoản 3 Điều 63 của Luật này, người có thẩm quyền xử phạt không ra quyết định xử phạt nhưng vẫn quyết định áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này, quyết định tịch thu sung vào ngân sách nhà nước hoặc tiêu hủy tang vật vi phạm hành chính thuộc loại cấm lưu hành.
 
@@ -1788,8 +1720,6 @@ i) Quyền khiếu nại, khởi kiện đối với quyết định xử phạt
 
 k) Hiệu lực của quyết định, thời hạn và nơi thi hành quyết định xử phạt vi phạm hành chính, nơi nộp tiền phạt;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 l) Họ tên, chữ ký của người ra quyết định xử phạt vi phạm hành chính;
 
 m) Trách nhiệm thi hành quyết định xử phạt vi phạm hành chính và việc cưỡng chế trong trường hợp cá nhân, tổ chức bị xử phạt vi phạm hành chính không tự nguyện chấp hành.
@@ -1818,7 +1748,7 @@ Trong thời hạn 02 ngày làm việc, kể từ ngày ra quyết định xử
 
 Quyết định xử phạt vi phạm hành chính được giao trực tiếp hoặc gửi qua bưu điện bằng hình thức bảo đảm và thông báo cho cá nhân, tổ chức bị xử phạt biết.
 
-Đối với trường hợp quyết định được giao trực tiếp mà cá nhân, tổ chức vi phạm cố tình không nhận quyết định thì người có thẩm quyền lập biên bản về việc CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 không nhận quyết định có xác nhận của chính quyền địa phương và được coi là quyết định đã được giao.
+Đối với trường hợp quyết định được giao trực tiếp mà cá nhân, tổ chức vi phạm cố tình không nhận quyết định thì người có thẩm quyền lập biên bản về việc không nhận quyết định có xác nhận của chính quyền địa phương và được coi là quyết định đã được giao.
 
 Đối với trường hợp gửi qua bưu điện bằng hình thức bảo đảm, nếu sau thời hạn 10 ngày, kể từ ngày quyết định xử phạt đã được gửi qua đường bưu điện đến lần thứ ba mà bị trả lại do cá nhân, tổ chức vi phạm cố tình không nhận; quyết định xử phạt đã được niêm yết tại nơi cư trú của cá nhân, trụ sở của tổ chức bị xử phạt hoặc có căn cứ cho rằng người vi phạm trốn tránh không nhận quyết định xử phạt thì được coi là quyết định đã được giao.
 
@@ -1843,8 +1773,6 @@ sản xuất, buôn bán hàng giả mà gây hậu quả lớn hoặc gây ản
 2. Nội dung công bố công khai bao gồm cá nhân, tổ chức vi phạm hành chính, hành vi vi phạm, hình thức xử phạt và biện pháp khắc phục hậu quả.
 
 3. Việc công bố công khai được thực hiện trên trang thông tin điện tử hoặc báo của cơ quan quản lý cấp bộ, cấp sở hoặc của Ủy ban nhân dân cấp tỉnh nơi xảy ra vi phạm hành chính.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 73. Thi hành quyết định xử phạt vi phạm hành chính
 
@@ -1878,7 +1806,7 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 2_
 
 1. Quyết định phạt tiền có thể được hoãn thi hành trong trường hợp cá nhân bị phạt tiền từ 3.000.000 đồng trở lên đang gặp khó khăn đặc biệt, đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc.
 
-2. Cá nhân phải có đơn đề nghị hoãn chấp hành quyết định xử phạt vi phạm hành chính gửi cơ quan của người đã ra quyết định xử phạt. Trong thời hạn 05 ngày, CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 kể từ ngày nhận được đơn, người đã ra quyết định xử phạt xem xét quyết định hoãn thi hành quyết định xử phạt đó.
+2. Cá nhân phải có đơn đề nghị hoãn chấp hành quyết định xử phạt vi phạm hành chính gửi cơ quan của người đã ra quyết định xử phạt. Trong thời hạn 05 ngày, kể từ ngày nhận được đơn, người đã ra quyết định xử phạt xem xét quyết định hoãn thi hành quyết định xử phạt đó.
 
 Thời hạn hoãn thi hành quyết định xử phạt không quá 03 tháng, kể từ ngày có quyết định hoãn.
 
@@ -1909,8 +1837,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 2_
 Người có thẩm quyền xử phạt có trách nhiệm thu tiền phạt tại chỗ và nộp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước trong thời hạn không quá 07 ngày, kể từ ngày thu tiền phạt.
 
 Trường hợp xử phạt trên biển hoặc ngoài giờ hành chính, người có thẩm quyền xử phạt được thu tiền phạt trực tiếp và phải nộp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước trong thời hạn 02 ngày làm việc, kể từ ngày vào đến bờ hoặc ngày thu tiền phạt.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 3. Cá nhân, tổ chức vi phạm hành chính bị phạt tiền phải nộp tiền phạt một lần, trừ trường hợp quy định tại Điều 79 của Luật này.
 
@@ -1944,7 +1870,7 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 2_
 
 3. Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề hoặc đình chỉ hoạt động có thời hạn, cơ sở sản xuất, kinh doanh, dịch vụ không được tiến hành các hoạt động ghi trong quyết định xử phạt.
 
-4. Đối với các trường hợp quy định tại khoản 1 và khoản 2 Điều này, nếu cơ sở sản xuất, kinh doanh, dịch vụ có khả năng thực tế gây hậu quả tới tính mạng, sức khỏe con người, môi trường thì người có thẩm quyền phải thông báo bằng văn bản CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 việc tước giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn cho các cơ quan có liên quan.
+4. Đối với các trường hợp quy định tại khoản 1 và khoản 2 Điều này, nếu cơ sở sản xuất, kinh doanh, dịch vụ có khả năng thực tế gây hậu quả tới tính mạng, sức khỏe con người, môi trường thì người có thẩm quyền phải thông báo bằng văn bản việc tước giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn cho các cơ quan có liên quan.
 
 5. Trường hợp phát hiện giấy phép, chứng chỉ hành nghề được cấp không đúng thẩm quyền hoặc có nội dung trái pháp luật thì người có thẩm quyền xử phạt phải tiến hành thu hồi ngay theo thẩm quyền, đồng thời phải thông báo bằng văn bản cho cơ quan đã cấp giấy phép, chứng chỉ hành nghề đó biết; trường hợp không thuộc thẩm quyền thu hồi thì phải báo cáo với cơ quan có thẩm quyền để xử lý.
 
@@ -1972,8 +1898,6 @@ b) Đối với giấy tờ, tài liệu, chứng từ liên quan tới tang v�
 
 c) Đối với tang vật, phương tiện vi phạm hành chính là ma túy, vũ khí, vật liệu nổ, công cụ hỗ trợ, vật có giá trị lịch sử, giá trị văn hóa, bảo vật quốc gia, cổ vật, hàng lâm sản quý hiếm, vật thuộc loại cấm lưu hành và tài sản khác thì chuyển giao cho cơ quan quản lý nhà nước chuyên ngành để quản lý, xử lý theo quy định của pháp luật;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 d) Đối với tang vật, phương tiện vi phạm hành chính đã được cấp có thẩm quyền ra quyết định chuyển giao cho cơ quan nhà nước quản lý, sử dụng thì cơ quan đã ra quyết định tịch thu chủ trì, phối hợp với cơ quan tài chính tổ chức chuyển giao cho cơ quan nhà nước quản lý, sử dụng;
 
 đ) Đối với tang vật, phương tiện vi phạm hành chính bị tịch thu không thuộc trường hợp quy định tại các điểm a, b, c và d khoản này thì tiến hành thuê tổ chức bán đấu giá chuyên nghiệp trên địa bàn tỉnh, thành phố trực thuộc Trung ương nơi xảy ra hành vi vi phạm để thực hiện việc bán đấu giá; trường hợp không thuê được tổ chức bán đấu giá thì thành lập hội đồng để bán đấu giá.
@@ -1992,7 +1916,7 @@ b) Đối với trường hợp quy định tại điểm đ khoản 1 Điều n
 
 4. Chi phí lưu kho, phí bến bãi, phí bảo quản tang vật, phương tiện vi phạm hành chính bị tịch thu, phí bán đấu giá và chi phí khác phù hợp với quy định của pháp luật được trừ vào tiền bán tang vật, phương tiện vi phạm hành chính bị tịch thu.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Tiền thu được từ bán đấu giá tang vật, phương tiện vi phạm hành chính bị tịch thu, sau khi trừ các chi phí theo quy định tại khoản này và phù hợp với quy định của pháp luật, phải được nộp vào ngân sách nhà nước.
+Tiền thu được từ bán đấu giá tang vật, phương tiện vi phạm hành chính bị tịch thu, sau khi trừ các chi phí theo quy định tại khoản này và phù hợp với quy định của pháp luật, phải được nộp vào ngân sách nhà nước.
 
 ##### Điều 83. Quản lý tiền thu từ xử phạt vi phạm hành chính, chứng từ thu, nộp tiền phạt
 
@@ -2025,8 +1949,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 2_
 4. Trường hợp không xác định được đối tượng vi phạm hành chính theo quy định tại khoản 2 Điều 65 của Luật này hoặc cá nhân chết, mất tích hoặc tổ chức bị giải thể, phá sản mà không có tổ chức nào tiếp nhận chuyển giao quyền và nghĩa vụ theo quy định tại Điều 75 của Luật này thì cơ quan nơi người có thẩm quyền xử phạt đang thụ lý hồ sơ vụ vi phạm hành chính phải tổ chức thực hiện các biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
 
 Chi phí cho việc tổ chức thi hành biện pháp khắc phục hậu quả do cơ quan của người có thẩm quyền xử phạt ra quyết định thực hiện được lấy từ nguồn ngân sách dự phòng cấp cho cơ quan đó.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 5. Trong trường hợp khẩn cấp, cần khắc phục ngay hậu quả để kịp thời bảo vệ môi trường, bảo đảm giao thông thì cơ quan nơi người có thẩm quyền xử phạt đang thụ lý hồ sơ vụ vi phạm hành chính tổ chức thi hành biện pháp khắc phục hậu quả.
 
@@ -2062,8 +1984,6 @@ a) Chủ tịch Ủy ban nhân dân các cấp;
 
 b) Trưởng đồn Công an, Trưởng Công an cấp huyện, Giám đốc Sở Cảnh sát phòng cháy, chữa cháy, Giám đốc Công an cấp tỉnh, Cục trưởng Cục An ninh chính trị nội bộ, Cục trưởng Cục An ninh kinh tế, Cục trưởng Cục An ninh văn hóa, tư tưởng, Cục trưởng Cục An ninh thông tin, Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về trật tự quản lý kinh tế và chức vụ, Cục trưởng Cục Cảnh sát điều tra tội phạm về ma tuý, Cục trưởng Cục Cảnh sát giao thông đường bộ, đường sắt, Cục trưởng Cục Cảnh sát đường thủy, Cục trưởng Cục Cảnh sát phòng cháy, chữa cháy và cứu hộ, cứu nạn, Cục trưởng Cục Quản lý xuất nhập cảnh, Cục trưởng Cục Cảnh sát bảo vệ và hỗ trợ tư pháp, Cục trưởng Cục Cảnh sát phòng, chống tội phạm về môi trường, Cục trưởng Cục Cảnh sát phòng, chống tội phạm sử dụng công nghệ cao;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 c) Trưởng Đồn biên phòng, Chỉ huy trưởng Bộ đội biên phòng Cửa khẩu cảng, Chỉ huy trưởng Bộ đội biên phòng cấp tỉnh, Chỉ huy trưởng Hải đoàn biên phòng trực thuộc Bộ Tư lệnh Bộ đội biên phòng; Chỉ huy trưởng Vùng Cảnh sát biển, Cục trưởng Cục Cảnh sát biển;
 
 d) Chi cục trưởng Chi cục Hải quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc trung ương, Cục trưởng Cục Kiểm tra sau thông quan, Cục trưởng Cục Điều tra chống buôn lậu thuộc Tổng cục Hải quan, Tổng cục trưởng Tổng cục Hải quan;
@@ -2093,8 +2013,6 @@ _02/VBHN-VPQH · Phần thứ HAI > Chương III > Mục 3_
 2. Cá nhân, tổ chức nhận được quyết định cưỡng chế phải nghiêm chỉnh chấp hành quyết định cưỡng chế và phải chịu mọi chi phí về việc tổ chức thực hiện các biện pháp cưỡng chế.
 
 3. Trách nhiệm của cơ quan, tổ chức trong việc phối hợp thi hành quyết định cưỡng chế:
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 a) Cá nhân, tổ chức liên quan có nghĩa vụ phối hợp với người có thẩm quyền ra quyết định cưỡng chế triển khai các biện pháp nhằm thực hiện các quyết định cưỡng chế;
 
@@ -2129,8 +2047,6 @@ _02/VBHN-VPQH · Phần thứ BA > Chương I_
 4. Người nghiện ma túy từ đủ 18 tuổi trở lên có nơi cư trú ổn định.
 
 5. Người từ đủ 18 tuổi trở lên thực hiện hành vi xâm phạm tài sản của cơ quan, tổ chức; tài sản, sức khoẻ, danh dự, nhân phẩm của công dân hoặc người nước ngoài; vi phạm trật tự, an toàn xã hội 02 lần trở lên trong 06 tháng nhưng chưa đến mức truy cứu trách nhiệm hình sự.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 6. Những người quy định tại các khoản 1, 2 và 3 Điều này mà không có nơi cư trú ổn định thì được giao cho cơ sở bảo trợ xã hội hoặc cơ sở trợ giúp trẻ em để quản lý, giáo dục trong thời hạn chấp hành biện pháp giáo dục tại xã, phường, thị trấn.
 
@@ -2174,7 +2090,7 @@ _02/VBHN-VPQH · Phần thứ BA > Chương I_
 
 _02/VBHN-VPQH · Phần thứ BA > Chương I_
 
-1. Đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc là người thực hiện hành vi xâm phạm tài sản của tổ chức trong nước hoặc nước ngoài; tài sản, sức khỏe, danh dự, nhân phẩm của công dân, của người nước ngoài; vi phạm CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 trật tự, an toàn xã hội 02 lần trở lên trong 06 tháng nhưng chưa đến mức truy cứu trách nhiệm hình sự, đã bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn hoặc chưa bị áp dụng biện pháp này nhưng không có nơi cư trú ổn định.
+1. Đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc là người thực hiện hành vi xâm phạm tài sản của tổ chức trong nước hoặc nước ngoài; tài sản, sức khỏe, danh dự, nhân phẩm của công dân, của người nước ngoài; vi phạm trật tự, an toàn xã hội 02 lần trở lên trong 06 tháng nhưng chưa đến mức truy cứu trách nhiệm hình sự, đã bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn hoặc chưa bị áp dụng biện pháp này nhưng không có nơi cư trú ổn định.
 
 2. Không áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc đối với các trường hợp sau đây:
 
@@ -2218,9 +2134,7 @@ _02/VBHN-VPQH · Phần thứ BA > Chương II_
 
 1. Trưởng Công an cấp xã nơi người vi phạm thuộc đối tượng quy định tại
 
-Điều 90 của Luật này cư trú hoặc nơi họ có hành vi vi phạm pháp luật tự mình
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 hoặc theo đề nghị của Chủ tịch Ủy ban Mặt trận Tổ quốc cấp xã hoặc đại diện cơ quan, tổ chức, đơn vị dân cư ở cơ sở lập hồ sơ đề nghị áp dụng biện pháp giáo dục tại xã, phường, thị trấn.
+Điều 90 của Luật này cư trú hoặc nơi họ có hành vi vi phạm pháp luật tự mình hoặc theo đề nghị của Chủ tịch Ủy ban Mặt trận Tổ quốc cấp xã hoặc đại diện cơ quan, tổ chức, đơn vị dân cư ở cơ sở lập hồ sơ đề nghị áp dụng biện pháp giáo dục tại xã, phường, thị trấn.
 
 2. Trong trường hợp người vi phạm do cơ quan Công an cấp huyện hoặc Công an cấp tỉnh trực tiếp phát hiện, điều tra, thụ lý trong các vụ vi phạm pháp luật, nhưng chưa đến mức truy cứu trách nhiệm hình sự mà thuộc đối tượng quy định tại
 
@@ -2241,8 +2155,6 @@ _02/VBHN-VPQH · Phần thứ BA > Chương II_
 Chủ tịch Ủy ban nhân dân cấp xã chủ trì cuộc họp tư vấn với sự tham gia của Trưởng Công an cấp xã, công chức tư pháp - hộ tịch, đại diện Ủy ban Mặt trận Tổ quốc Việt Nam và một số tổ chức xã hội cùng cấp có liên quan, đại diện dân cư ở cơ sở. Người bị đề nghị áp dụng biện pháp giáo dục tại xã, phường, thị trấn và cha mẹ hoặc người đại diện hợp pháp của họ phải được mời tham gia cuộc họp và phát biểu ý kiến của mình về việc áp dụng biện pháp.
 
 2. Trong thời hạn 03 ngày, kể từ ngày kết thúc cuộc họp tư vấn quy định tại khoản 1 Điều này, Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định áp dụng biện pháp giáo dục tại xã, phường, thị trấn. Tùy từng đối tượng mà Chủ tịch Ủy ban nhân dân cấp xã quyết định giao người được giáo dục cho cơ quan, tổ chức, gia đình quản lý, giáo dục; nếu đối tượng không có nơi cư trú ổn định thì giao cho cơ sở bảo trợ xã hội, cơ sở trợ giúp trẻ em để quản lý, giáo dục.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 3. Quyết định áp dụng biện pháp giáo dục tại xã, phường, thị trấn phải ghi rõ ngày, tháng, năm ra quyết định; họ, tên, chức vụ của người ra quyết định; họ, tên, ngày, tháng, năm sinh, nơi cư trú của người được giáo dục; hành vi vi phạm pháp luật của người đó; điều, khoản của văn bản pháp luật được áp dụng; thời hạn áp dụng; ngày thi hành quyết định; trách nhiệm của cơ quan, tổ chức, gia đình được giao giáo dục, quản lý người được giáo dục; quyền khiếu nại, khởi kiện theo quy định của pháp luật.
 
@@ -2268,7 +2180,7 @@ c) Cơ quan Công an cấp xã có trách nhiệm giúp Chủ tịch Ủy ban nh
 
 2. Trong trường hợp người chưa thành niên vi phạm do cơ quan Công an cấp huyện hoặc Công an cấp tỉnh trực tiếp phát hiện, điều tra, thụ lý trong các vụ vi phạm pháp luật, nhưng chưa đến mức truy cứu trách nhiệm hình sự mà thuộc đối tượng đưa vào trường giáo dưỡng theo quy định tại Điều 92 của Luật này thì cơ quan Công an đang thụ lý vụ việc tiến hành xác minh, thu thập tài liệu và lập hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng đối với người đó.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Hồ sơ đề nghị gồm có bản tóm tắt lý lịch; tài liệu về các hành vi vi phạm pháp luật của người đó; biện pháp giáo dục đã áp dụng; bản tường trình của người vi phạm, ý kiến của cha mẹ hoặc của người đại diện hợp pháp của họ.
+Hồ sơ đề nghị gồm có bản tóm tắt lý lịch; tài liệu về các hành vi vi phạm pháp luật của người đó; biện pháp giáo dục đã áp dụng; bản tường trình của người vi phạm, ý kiến của cha mẹ hoặc của người đại diện hợp pháp của họ.
 
 3. Sau khi hoàn thành việc lập hồ sơ đề nghị quy định tại khoản 1 và khoản 2 Điều này, cơ quan đã lập hồ sơ phải thông báo cho người bị đề nghị áp dụng, cha mẹ hoặc người đại diện của họ về việc lập hồ sơ. Những người này có quyền đọc hồ sơ và ghi chép các nội dung cần thiết trong thời hạn 05 ngày, kể từ ngày nhận được thông báo. Sau khi người bị áp dụng, cha mẹ hoặc người đại diện của họ đọc xong hồ sơ thì hồ sơ được gửi cho Trưởng phòng Tư pháp cấp huyện.
 
@@ -2302,8 +2214,6 @@ a) Đối với người vi phạm có nơi cư trú ổn định thì Chủ t�
 
 Hồ sơ đề nghị gồm có bản tóm tắt lý lịch; tài liệu về các hành vi vi phạm pháp luật của người đó; biện pháp giáo dục tại xã, phường, thị trấn đã áp dụng; bản tường trình của người vi phạm hoặc của người đại diện hợp pháp của họ và các tài liệu khác có liên quan;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 b) Đối với người không cư trú tại nơi có hành vi vi phạm pháp luật thì Chủ tịch Ủy ban nhân dân cấp xã phải xác minh; trường hợp xác định được nơi cư trú thì có trách nhiệm chuyển người đó kèm theo biên bản vi phạm về địa phương để xử lý;
 
 trường hợp không xác định được nơi cư trú của người đó thì lập hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc.
@@ -2330,8 +2240,6 @@ _02/VBHN-VPQH · Phần thứ BA > Chương II_
 
 a) Hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc quy định tại Điều 101 và Điều 118 của Luật này;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 b) Văn bản của Trưởng Công an cấp huyện về việc đề nghị xem xét áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc.
 
 3. Hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc phải được đánh bút lục và được lưu trữ theo quy định của pháp luật về lưu trữ.
@@ -2357,8 +2265,6 @@ c) Công an cấp xã có trách nhiệm giúp Chủ tịch Ủy ban nhân dân 
 2. Trường hợp người nghiện ma túy vi phạm do cơ quan Công an cấp huyện hoặc cơ quan Công an cấp tỉnh trực tiếp phát hiện, điều tra, thụ lý trong các vụ vi phạm pháp luật mà thuộc đối tượng đưa vào cơ sở cai nghiện bắt buộc theo quy định tại Điều 96 của Luật này thì cơ quan Công an đang thụ lý vụ việc tiến hành xác minh, thu thập tài liệu và lập hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc đối với người đó.
 
 Hồ sơ đề nghị gồm có bản tóm tắt lý lịch; tài liệu chứng minh tình trạng nghiện ma túy hiện tại của người đó; tài liệu chứng minh người đó đã bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn về hành vi nghiện ma túy; bản tường trình của người vi phạm hoặc của người đại diện hợp pháp của họ.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 3. Sau khi hoàn thành việc lập hồ sơ đề nghị quy định tại khoản 1 và khoản 2 Điều này, cơ quan đã lập hồ sơ phải thông báo cho người bị đề nghị áp dụng hoặc người đại diện của họ về việc lập hồ sơ. Những người này có quyền đọc hồ sơ và ghi chép các nội dung cần thiết trong thời hạn 05 ngày, kể từ ngày nhận được thông báo. Sau khi người bị áp dụng hoặc người đại diện hợp pháp của họ đọc xong hồ sơ thì hồ sơ được gửi cho Trưởng phòng Tư pháp cấp huyện.
 
@@ -2394,8 +2300,6 @@ _02/VBHN-VPQH · Phần thứ BA > Chương III_
 
 Ủy ban thường vụ Quốc hội quy định trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc áp dụng các biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ### Chương IV. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 107. Gửi quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc để thi hành
@@ -2429,8 +2333,6 @@ c) Ghi sổ theo dõi và định kỳ báo cáo Chủ tịch Ủy ban nhân dâ
 d) Giúp đỡ, động viên người được giáo dục, đề xuất với Ủy ban nhân dân cấp xã tạo điều kiện cho họ tìm kiếm việc làm.
 
 2. Người được phân công giúp đỡ phải có kế hoạch quản lý, giáo dục, giúp đỡ người được giáo dục và được hưởng khoản kinh phí hỗ trợ cho việc quản lý, giáo dục, giúp đỡ theo quy định của pháp luật.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 3. Người được giáo dục phải cam kết bằng văn bản về việc chấp hành quyết định giáo dục tại xã, phường, thị trấn.
 
@@ -2470,8 +2372,6 @@ b) Trong thời gian hoãn chấp hành quyết định quy định tại khoả
 
 c) Đang mang thai có chứng nhận của bệnh viện.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 3. Tòa án nhân dân cấp huyện nơi đã ra quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc xem xét, quyết định việc hoãn hoặc miễn chấp hành trên cơ sở đơn đề nghị của người phải chấp hành quyết định hoặc người đại diện hợp pháp của họ; trong trường hợp cần thiết thì đề nghị cơ quan đã gửi hồ sơ đề nghị có ý kiến trước khi quyết định.
 
 Quyết định miễn hoặc hoãn chấp hành phải được gửi cho cơ quan thi hành quyết định, người phải chấp hành quyết định; trường hợp người chưa thành niên được hoãn, miễn chấp hành quyết định đưa vào trường giáo dưỡng thì quyết định được gửi cho cha mẹ hoặc người đại diện hợp pháp của họ.
@@ -2490,7 +2390,7 @@ nếu trong thời gian tạm đình chỉ mà người đó có tiến bộ rõ
 
 Quyết định tạm đình chỉ hoặc miễn chấp hành quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc được gửi cho Tòa án nhân dân nơi ra quyết định, cơ quan đã gửi hồ sơ đề nghị, Ủy ban nhân dân cấp xã nơi người đó cư trú, trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc, người được tạm đình chỉ hoặc miễn và gia đình người đó.
 
-4. Đối tượng ốm nặng, mắc bệnh hiểm nghèo mà không xác định được nơi cư trú thuộc trường hợp được tạm đình chỉ chấp hành quyết định hoặc được miễn chấp hành phần thời gian còn lại quy định tại khoản 2 Điều này thì được đưa về cơ sở CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 y tế tại địa phương nơi trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc đóng trụ sở để điều trị.
+4. Đối tượng ốm nặng, mắc bệnh hiểm nghèo mà không xác định được nơi cư trú thuộc trường hợp được tạm đình chỉ chấp hành quyết định hoặc được miễn chấp hành phần thời gian còn lại quy định tại khoản 2 Điều này thì được đưa về cơ sở y tế tại địa phương nơi trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc đóng trụ sở để điều trị.
 
 ##### Điều 113. Quản lý người được hoãn hoặc được tạm đình chỉ chấp hành quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc
 
@@ -2513,8 +2413,6 @@ _02/VBHN-VPQH · Phần thứ BA > Chương IV_
 2. Khi người vi phạm đã chấp hành xong quyết định đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc thì Hiệu trưởng trường giáo dưỡng, Giám đốc cơ sở giáo dục bắt buộc, Giám đốc cơ sở cai nghiện bắt buộc cấp giấy chứng nhận cho người đã chấp hành xong và gửi bản sao cho gia đình người đó, Tòa án nhân dân cấp huyện nơi đã ra quyết định, cơ quan quản lý trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc, Ủy ban nhân dân cấp xã nơi người đó cư trú.
 
 3. Đối tượng không xác định được nơi cư trú là người chưa thành niên hoặc người ốm yếu không còn khả năng lao động thì sau khi hết hạn chấp hành biện pháp đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc được đưa về cơ sở bảo trợ xã hội tại địa phương nơi trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc đóng trụ sở.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ### Chương V. CÁC QUY ĐỊNH KHÁC LIÊN QUAN ĐẾN VIỆC ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
@@ -2540,7 +2438,7 @@ Trường hợp bị Tòa án xử phạt tù thì thời hạn đối tượng 
 
 _02/VBHN-VPQH · Phần thứ BA > Chương V_
 
-Trường hợp phát hiện người bị áp dụng biện pháp xử lý hành chính đã thực hiện hành vi phạm tội trước hoặc trong thời gian chấp hành quyết định, thì theo yêu cầu của cơ quan tiến hành tố tụng hình sự có thẩm quyền, Chủ tịch Ủy ban nhân dân cấp xã nơi đang thi hành biện pháp giáo dục tại xã, phường, thị trấn hoặc CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Hiệu trưởng trường giáo dưỡng, Giám đốc cơ sở giáo dục bắt buộc, Giám đốc cơ sở cai nghiện bắt buộc phải ra quyết định tạm đình chỉ thi hành quyết định đối với người đó và chuyển hồ sơ của đối tượng cho cơ quan tiến hành tố tụng hình sự;
+Trường hợp phát hiện người bị áp dụng biện pháp xử lý hành chính đã thực hiện hành vi phạm tội trước hoặc trong thời gian chấp hành quyết định, thì theo yêu cầu của cơ quan tiến hành tố tụng hình sự có thẩm quyền, Chủ tịch Ủy ban nhân dân cấp xã nơi đang thi hành biện pháp giáo dục tại xã, phường, thị trấn hoặc Hiệu trưởng trường giáo dưỡng, Giám đốc cơ sở giáo dục bắt buộc, Giám đốc cơ sở cai nghiện bắt buộc phải ra quyết định tạm đình chỉ thi hành quyết định đối với người đó và chuyển hồ sơ của đối tượng cho cơ quan tiến hành tố tụng hình sự;
 
 trường hợp bị Toà án xử phạt tù thì người đó được miễn chấp hành phần thời gian còn lại trong quyết định áp dụng biện pháp xử lý hành chính; nếu hình phạt được áp dụng không phải là hình phạt tù thì người đó có thể phải tiếp tục chấp hành quyết định áp dụng biện pháp xử lý hành chính.
 
@@ -2567,8 +2465,6 @@ Thủ tục xem xét áp dụng biện pháp đưa vào cơ sở giáo dục b�
 _02/VBHN-VPQH · Phần thứ TƯ > Chương I_
 
 Trong trường hợp cần ngăn chặn kịp thời vi phạm hành chính hoặc để bảo đảm việc xử lý vi phạm hành chính, người có thẩm quyền có thể áp dụng các biện pháp sau đây theo thủ tục hành chính:
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 1. Tạm giữ người;
 
@@ -2608,8 +2504,6 @@ _02/VBHN-VPQH · Phần thứ TƯ > Chương I_
 
 2. Người có thẩm quyền quyết định áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính quyết định hủy bỏ biện pháp ngăn chặn khi thấy không còn cần thiết hoặc thay thế bằng một biện pháp ngăn chặn khác.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 ### Chương II. THẨM QUYỀN, THỦ TỤC ÁP DỤNG CÁC BIỆN PHÁP NGĂN CHẶN VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH
 
 ##### Điều 122
@@ -2636,7 +2530,7 @@ Cơ quan có chức năng phòng, chống vi phạm pháp luật mà thường x
 
 Khoản này được sửa đổi theo quy định tại khoản 1 Điều 102 của Luật hải quan số 54/2014/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Đối với tàu bay, tàu biển, tàu hỏa khi đã rời sân bay, bến cảng, nhà ga thì tùy theo điều kiện và đối tượng vi phạm cụ thể, người chỉ huy tàu bay, thuyền trưởng, trưởng tàu quyết định nơi tạm giữ và phân công người thực hiện việc tạm giữ.
+Đối với tàu bay, tàu biển, tàu hỏa khi đã rời sân bay, bến cảng, nhà ga thì tùy theo điều kiện và đối tượng vi phạm cụ thể, người chỉ huy tàu bay, thuyền trưởng, trưởng tàu quyết định nơi tạm giữ và phân công người thực hiện việc tạm giữ.
 
 6. Nghiêm cấm việc giữ người vi phạm hành chính trong các phòng tạm giữ, phòng tạm giam hình sự hoặc những nơi không bảo đảm vệ sinh, an toàn cho người bị tạm giữ.
 
@@ -2667,8 +2561,6 @@ h) Chỉ huy trưởng Tiểu khu biên phòng, Chỉ huy trưởng biên phòng
 i) Hải đội trưởng Hải đội Cảnh sát biển, Hải đoàn trưởng Hải đoàn Cảnh sát biển, Chỉ huy trưởng Vùng Cảnh sát biển;
 
 Đoạn này được sửa đổi theo quy định tại khoản 2 Điều 102 của Luật hải quan số 54/2014/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 k) Người chỉ huy tàu bay, thuyền trưởng, trưởng tàu khi tàu bay, tàu biển, tàu hỏa đã rời sân bay, bến cảng, nhà ga;
 
@@ -2710,8 +2602,6 @@ Trường hợp được nộp tiền phạt nhiều lần theo quy định tạ
 
 3. Người có thẩm quyền áp dụng hình thức xử phạt tịch thu tang vật, phương tiện vi phạm hành chính quy định tại Chương II Phần thứ hai của Luật này thì có thẩm quyền tạm giữ tang vật, phương tiện được sử dụng để vi phạm hành chính.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 4. Trong trường hợp có căn cứ để cho rằng nếu không tạm giữ ngay thì tang vật, phương tiện vi phạm hành chính bị tẩu tán, tiêu hủy thì thủ trưởng trực tiếp của chiến sĩ cảnh sát nhân dân, cảnh sát viên cảnh sát biển, bộ đội biên phòng, kiểm lâm viên, công chức hải quan, kiểm soát viên thị trường đang thi hành công vụ phải tạm giữ ngay tang vật, phương tiện vi phạm hành chính. Trong thời hạn 24 giờ, kể từ khi lập biên bản, người lập biên bản phải báo cáo thủ trưởng của mình là người có thẩm quyền tạm giữ tang vật, phương tiện vi phạm hành chính được quy định tại khoản 1 Điều này để xem xét ra quyết định tạm giữ; đối với trường hợp tang vật là hàng hóa dễ hư hỏng thì người tạm giữ phải báo cáo ngay thủ trưởng trực tiếp để xử lý, nếu để hư hỏng hoặc thất thoát thì phải bồi thường theo quy định của pháp luật. Trong trường hợp không ra quyết định tạm giữ thì phải trả lại ngay tang vật, phương tiện đã bị tạm giữ.
 
 5. Người ra quyết định tạm giữ tang vật, phương tiện vi phạm hành chính có trách nhiệm bảo quản tang vật, phương tiện đó. Trong trường hợp tang vật, phương tiện bị mất, bán, đánh tráo hoặc hư hỏng, mất linh kiện, thay thế thì người ra quyết định tạm giữ tang vật, phương tiện phải chịu trách nhiệm bồi thường và bị xử lý theo quy định của pháp luật.
@@ -2726,7 +2616,7 @@ Việc tạm giữ tang vật, phương tiện vi phạm hành chính phải có
 
 8. Thời hạn tạm giữ tang vật, phương tiện vi phạm hành chính, giấy phép, chứng chỉ hành nghề là 07 ngày, kể từ ngày tạm giữ. Thời hạn tạm giữ có thể được kéo dài đối với những vụ việc có nhiều tình tiết phức tạp, cần tiến hành xác minh nhưng tối đa không quá 30 ngày, kể từ ngày tạm giữ tang vật, giấy phép, chứng chỉ hành nghề.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 Đối với vụ việc thuộc trường hợp quy định tại đoạn 2 khoản 1 Điều 66 của Luật này mà cần có thêm thời gian để xác minh thì người có thẩm quyền đang giải quyết vụ việc phải báo cáo thủ trưởng trực tiếp của mình bằng văn bản để xin gia hạn việc tạm giữ; việc gia hạn phải bằng văn bản, thời hạn gia hạn không được quá 30 ngày.
+Đối với vụ việc thuộc trường hợp quy định tại đoạn 2 khoản 1 Điều 66 của Luật này mà cần có thêm thời gian để xác minh thì người có thẩm quyền đang giải quyết vụ việc phải báo cáo thủ trưởng trực tiếp của mình bằng văn bản để xin gia hạn việc tạm giữ; việc gia hạn phải bằng văn bản, thời hạn gia hạn không được quá 30 ngày.
 
 Thời hạn tạm giữ tang vật, phương tiện vi phạm hành chính, giấy phép, chứng chỉ hành nghề được tính từ thời điểm tang vật, phương tiện, giấy phép, chứng chỉ hành nghề bị tạm giữ thực tế.
 
@@ -2747,8 +2637,6 @@ _02/VBHN-VPQH · Phần thứ TƯ > Chương II_
 Đối với tang vật, phương tiện đang bị tạm giữ do bị chiếm đoạt, sử dụng trái phép để vi phạm hành chính thuộc trường hợp bị tịch thu thì trả lại cho chủ sở hữu, người quản lý hoặc người sử dụng hợp pháp. Trong trường hợp này, cá nhân, tổ chức vi phạm phải nộp một khoản tiền tương đương trị giá tang vật, phương tiện vi phạm vào ngân sách nhà nước.
 
 Trường hợp chủ sở hữu, người quản lý hoặc người sử dụng hợp pháp có lỗi cố ý trong việc để người vi phạm sử dụng tang vật, phương tiện vi phạm hành chính theo quy định tại Điều 26 của Luật này thì tang vật, phương tiện đó bị tịch thu sung vào ngân sách nhà nước.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 2. Đối với tang vật, phương tiện, giấy phép, chứng chỉ hành nghề bị tạm giữ để bảo đảm thi hành quyết định xử phạt theo khoản 6 Điều 125 của Luật này phải được trả ngay cho người bị xử phạt sau khi thi hành xong quyết định xử phạt.
 
@@ -2773,8 +2661,6 @@ Chính phủ quy định chi tiết về mức phí tạm giữ tang vật, phư
 _02/VBHN-VPQH · Phần thứ TƯ > Chương II_
 
 1. Việc khám người theo thủ tục hành chính chỉ được tiến hành khi có căn cứ cho rằng người đó cất giấu trong người đồ vật, tài liệu, phương tiện được sử dụng để vi phạm hành chính.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 2. Những người được quy định tại khoản 1 Điều 123 của Luật này có quyền quyết định khám người theo thủ tục hành chính.
 
@@ -2805,8 +2691,6 @@ trong trường hợp chủ phương tiện, đồ vật hoặc người điều
 5. Mọi trường hợp khám phương tiện vận tải, đồ vật đều phải lập biên bản.
 
 Quyết định khám và biên bản phải giao cho chủ phương tiện vận tải, đồ vật hoặc người điều khiển phương tiện vận tải 01 bản.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 129. Khám nơi cất giấu tang vật, phương tiện vi phạm hành chính
 
@@ -2842,7 +2726,7 @@ c) Tạm giữ hộ chiếu hoặc giấy tờ tuỳ thân khác thay hộ chi�
 
 _02/VBHN-VPQH · Phần thứ TƯ > Chương II_
 
-1. Trong thời gian làm thủ tục xem xét, quyết định việc áp dụng các biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014 bắt buộc, thì Chủ tịch Ủy ban nhân dân cấp xã nơi lập hồ sơ quyết định giao gia đình hoặc tổ chức xã hội quản lý người có hành vi vi phạm pháp luật thuộc đối tượng bị áp dụng các biện pháp này.
+1. Trong thời gian làm thủ tục xem xét, quyết định việc áp dụng các biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc, thì Chủ tịch Ủy ban nhân dân cấp xã nơi lập hồ sơ quyết định giao gia đình hoặc tổ chức xã hội quản lý người có hành vi vi phạm pháp luật thuộc đối tượng bị áp dụng các biện pháp này.
 
 2. Đối tượng vi phạm có nơi cư trú ổn định thì giao cho gia đình quản lý;
 
@@ -2872,8 +2756,6 @@ a) Thông báo cho gia đình, tổ chức xã hội được giao quản lý v�
 
 b) Thực hiện các biện pháp hỗ trợ gia đình, tổ chức xã hội được giao quản lý trong việc quản lý, giám sát người được quản lý tại nơi cư trú;
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 c) Khi được thông báo về việc người được quản lý bỏ trốn khỏi nơi cư trú hoặc có hành vi vi phạm pháp luật, Chủ tịch Ủy ban nhân dân cấp xã phải thông báo ngay cho cơ quan Công an cấp huyện để có biện pháp xử lý kịp thời theo quy định của pháp luật.
 
 8. Chính phủ quy định chi tiết Điều này.
@@ -2899,8 +2781,6 @@ _02/VBHN-VPQH · Phần thứ TƯ > Chương II_
 _02/VBHN-VPQH · Phần thứ NĂM > Chương I_
 
 Việc xử lý đối với người chưa thành niên vi phạm hành chính thực hiện theo quy định của Phần thứ năm và các quy định khác có liên quan của Luật này.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ##### Điều 134. Nguyên tắc xử lý
 
@@ -2936,8 +2816,6 @@ b) Phạt tiền;
 
 c) Tịch thu tang vật, phương tiện vi phạm hành chính.
 
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
-
 2. Các biện pháp khắc phục hậu quả áp dụng đối với người chưa thành niên bao gồm:
 
 a) Buộc khôi phục lại tình trạng ban đầu;
@@ -2971,8 +2849,6 @@ _02/VBHN-VPQH · Phần thứ NĂM > Chương I_
 _02/VBHN-VPQH · Phần thứ NĂM > Chương II_
 
 Các biện pháp thay thế xử lý vi phạm hành chính đối với người chưa thành niên bao gồm:
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 1. Nhắc nhở;
 
@@ -3013,8 +2889,6 @@ c) Cha mẹ hoặc người giám hộ có đủ điều kiện thực hiện vi
 Người chưa thành niên đang quản lý tại gia đình được đi học hoặc tham gia các chương trình học tập hoặc dạy nghề khác; tham gia các chương trình tham vấn, phát triển kỹ năng sống tại cộng đồng.
 
 5. Trong thời gian quản lý tại gia đình, nếu người chưa thành niên tiếp tục vi phạm pháp luật thì người có thẩm quyền quy định tại khoản 2 Điều này quyết định chấm dứt việc áp dụng biện pháp này và xử lý theo quy định của pháp luật.
-
-CÔNG BÁO/Số 725 + 726/Ngày 01-8-2014
 
 ### Phần SÁU. ĐIỀU KHOẢN THI HÀNH4
 
