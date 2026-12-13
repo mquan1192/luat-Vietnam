@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37870",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2022-nd-cp-37870.htm",
+  "fetched_at": "2026-12-13T13:08:47.867307091Z",
+  "page_sha256": "dd4502121acfa572bdbb283bb3cc343f0cd74af2b40a88ca975093ad72dd562e",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2022",
+    "Ngày hiệu lực": "12/09/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "61/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Quản lý Lăng Chủ tịch Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-37869.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2022-09-22",
+  "files": [
+    {
+      "name": "2022_731 + 732_61-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt9B1iO7Ec11qUatToItXqe_pIICTj5__MaBG-bhn5u2pIdZhYJ01Kl5_bCuR9f7Kk1qwn81X84XYZclCpWykLA~~&file_name=2022_731+%2b+732_61-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_731 + 732_61-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt9B1iO7Ec11qUatToItXqS2tQ8xryMxSC_L3ZO9RGJOr2GmfZW1nz0cLwjFovWDh1mtJbXQJHGl4XOzzoBIDsw~~&file_name=2022_731+%2b+732_61-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37870/2022_731---732_61-2022-NĐ-CP.doc",
+      "sha256": "a91be9f301acdaa0d6e660738bd0540a625b38ece4e6234b07c5152aabe7984d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

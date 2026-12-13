@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-btttt-15802.htm",
+  "fetched_at": "2026-12-13T13:57:10.513314984Z",
+  "page_sha256": "a6df6ef6f8ee55939310b228271023b19edadd3dbd924053cf7cdb15f3a814a0",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "04/2012/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý thuê bao di động trả trước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-15793.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2012-05-01",
+  "files": [
+    {
+      "name": "2012_357 + 358-04_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsql07oXtbCblnLDLlbSHHSqxFSgmrMClLCCLq84xwKVOtny7LtWvo8ZLoD8nbhDneNe3ZPA_Dd6P7jKCD1j6Mg~~&file_name=2012_357+%2b+358-04_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/15802/2012_357---358-04_2012_TT-BTTTT.pdf",
+      "sha256": "82c084127d74e5f48bb617edd511244bc1001e31098de475c657fcc89c33e780",
+      "bytes": 333447,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

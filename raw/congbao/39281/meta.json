@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39281",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-19-2023-nd-cp-39281.htm",
+  "fetched_at": "2026-12-13T13:00:18.576353941Z",
+  "page_sha256": "5764438b362b8123888de5c8fb40f80c45369f967270b56da0e765539b38f507",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/04/2023",
+    "Ngày hiệu lực": "28/04/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "19/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-39280.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2023-05-17",
+  "files": [
+    {
+      "name": "2023_705 + 706_19-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVv_oVW4dC9oQm_5_2jF7Nm7uhyqzwhDaf1TdFsA41eul9BsbadjVJEBDrHDh8xWifTsxindN0nV5rF6PBzl-w~~&file_name=2023_705+%2b+706_19-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_705 + 706_19-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVv_oVW4dC9oQm_5_2jF7GUy-imA4GuuzpSfLz_WaD2wdxnHoWNGKpc4ELXJlC7xpEUKNcIp9JnNrV9af8m3Dg~~&file_name=2023_705+%2b+706_19-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39281/2023_705---706_19-2023-NĐ-CP.doc",
+      "sha256": "f8bf9cfdc1e3280af84fbad641c71ace425ecd979f1720113a1acb6c8d54d0aa",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

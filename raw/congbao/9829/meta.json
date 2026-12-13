@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9829",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-ttcp-9829.htm",
+  "fetched_at": "2026-12-13T15:07:28.153625428Z",
+  "page_sha256": "5784558927a1c3464c87f16973b53168ce64224125aeec2fc3712af0c9348a3d",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2014",
+    "Ngày hiệu lực": "13/06/2014",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "02/2014/TT-TTCP",
+    "Trích yếu": "quy định chi tiết, hướng dẫn thi hành một số điều của Nghị định số 90/2013/NĐ-CP ngày 08/8/2013 của Chính phủ quy định trách nhiệm giải trình của cơ quan nhà nước trong việc thực hiện nhiệm vụ, quyền hạn được giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-9828.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2014-05-19",
+  "files": [
+    {
+      "name": "2014_507 + 508-02_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo5lJffrh8ETxkRcIlpljXEdCs70fUKoYnJW1kNWQX6BHGDnoCJd_5_oYJShOkx_p&file_name=2014_507+%2b+508-02_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/9829/2014_507---508-02_2014_TT-TTCP.pdf",
+      "sha256": "a23e57632a54832c89712cc1f058acae579496d7df084292e2c5a2d7c8c508c5",
+      "bytes": 356889,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

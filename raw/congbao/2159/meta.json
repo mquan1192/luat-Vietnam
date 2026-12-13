@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2159",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2014-nd-cp-2159.htm",
+  "fetched_at": "2026-12-13T14:45:54.232997852Z",
+  "page_sha256": "434918256310317d879bdb86594d87fa49578af1b78af38ddc3f160a09141f51",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "120/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 133/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-2149.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2015-01-01",
+  "files": [
+    {
+      "name": "2015_01 + 02-120_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzJ0tH3UdjvJYl0PpEyEk1zKFus8BIp9GQavO4gQfytzKONYaSWmgR14u-8kE4Km&file_name=2015_01+%2b+02-120_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2159/2015_01---02-120_2014_NĐ-CP.pdf",
+      "sha256": "0f6de5e53704fc86005f621ad42080f23c6fde3a7eb9e23c3147849618ec0a6e",
+      "bytes": 334500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

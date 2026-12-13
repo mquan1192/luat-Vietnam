@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6969",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2013-nd-cp-6969.htm",
+  "fetched_at": "2026-12-13T15:14:03.916511496Z",
+  "page_sha256": "db33348e0d12466543e851f8fcb4c82c62028f31f3cf13ada48cf1608ade29e6",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật phòng, chống tác hại của thuốc lá về một số biện pháp phòng, chống tác hại của thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-6964.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2013-07-31",
+  "files": [
+    {
+      "name": "2013_443+ 444-77_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgPqZ6wu0oOKi2n3ZdyeC5i5MhYr_6bqVyyu7xBIrlpHvv-gT8UMjBftwCv7-s9YK&file_name=2013_443%2b+444-77_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6969/2013_443--444-77_2013_NĐ-CP.pdf",
+      "sha256": "a052b60c7412a8b3a456119bff2dd7edc5ca74faffe5311a1d42d9ef1b38339b",
+      "bytes": 351114,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

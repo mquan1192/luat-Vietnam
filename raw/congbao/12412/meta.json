@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2014-tt-btc-12412.htm",
+  "fetched_at": "2026-12-13T15:03:30.134121178Z",
+  "page_sha256": "9c6946383f836bd39fc3a5d5283a56f420359ae352377d64695ee006962e3d66",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2013",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "91/2014/TT-BTC",
+    "Trích yếu": "quy định chế độ chi tiêu cho công tác chuẩn bị và tổ chức Đại hội đồng Liên minh Nghị viện Thế giới lần thứ 132 (IPU-132)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-12403.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2014-08-20",
+  "files": [
+    {
+      "name": "2014_775 + 776-91_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdKMaZ0_P3wlGO59-1NFqcXcadcb2-zEYok2c70R17sk9TGBUfWFsN0VnsFoffXx1&file_name=2014_775+%2b+776-91_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12412/2014_775---776-91_2014_TT-BTC.pdf",
+      "sha256": "0ae325335a868c39866bd2535474c0a9045d59510c104abf8ae69564c477e2cb",
+      "bytes": 345863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

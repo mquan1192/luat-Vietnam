@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37348",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-38-2022-nd-cp-37348.htm",
+  "fetched_at": "2026-12-13T13:09:47.753884262Z",
+  "page_sha256": "211dc701d01405965b6be7a3ebdc7f07467bbece5dc2e5ea293678c05b919905",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/06/2022",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "38/2022/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-37347.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2022-06-25",
+  "files": [
+    {
+      "name": "2022_447 + 448_38-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBzQ0r4CrCt607vfvrJb99m6HaoIyYyjdzJfBPbR5zt0-1l6peiEBH_2Tr9zpIGt7uExA5wZ9sBhk-dCs-oH7w~~&file_name=2022_447+%2b+448_38-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_447 + 448_38-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBzQ0r4CrCt607vfvrJb9x6izz6Y9WvgSCcOzjKhYOZIe5lgnP55P_RA2mJLwhUuer4EpMvEcwbg41xwFIUHcQ~~&file_name=2022_447+%2b+448_38-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37348/2022_447---448_38-2022-NĐ-CP.doc",
+      "sha256": "7d108c3caa309ee7e3177b4a5d40635b8435f4b35afa0a6c7a38e049a0267988",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

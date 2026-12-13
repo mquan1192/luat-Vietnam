@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-182-2013-nd-cp-1003.htm",
+  "fetched_at": "2026-12-13T14:47:04.084443454Z",
+  "page_sha256": "94eaa67a9482f42590ef79ea93d7d02bafee1e5cb28acf40ab7bc42ca331947d",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "31/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "182/2013/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc ở doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các cơ quan, tổ chức có thuê mướn lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-9927.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2013-12-03",
+  "files": [
+    {
+      "name": "2013_855 + 856-182_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg2qI_fmAEE0GaKvOGvJekckroNfZJM1vJxA2t_kmzeqcQI8i6KvD3pN_oKSaq23S&file_name=2013_855+%2b+856-182_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1003/2013_855---856-182_2013_NĐ-CP.pdf",
+      "sha256": "a0c9e8e0042c1f44535a79b0f05efa7c6435bd2578cd06488197f407e1c04670",
+      "bytes": 322070,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6263",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-47-2012-nd-cp-6263.htm",
+  "fetched_at": "2026-12-13T15:06:32.307348571Z",
+  "page_sha256": "68e1a14e2bd53d8abdec2a11a18c90b88506a14b8b71bfdfd88d449d66796e35",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/05/2012",
+    "Ngày hiệu lực": "15/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/2012/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-16036.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2012-06-10",
+  "files": [
+    {
+      "name": "2012_387 + 388-47_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzcAlhSYJvI524rwhxKVm9ZzZJ2mNlPYkvLcrtXU2dJh3yUuTrNPIart6yB2V0Q51&file_name=2012_387+%2b+388-47_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6263/2012_387---388-47_2012_NĐ-CP.pdf",
+      "sha256": "c8e0a63454ee2edd1ead2ce4d86c20a2a8a242fb724c0371d3ea0eea839e6f90",
+      "bytes": 366780,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24884",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2017-nd-cp-24884.htm",
+  "fetched_at": "2026-12-13T13:51:21.953213534Z",
+  "page_sha256": "4086b5ed79e21c5cb1cfccf32f2b55b89baf542b69e7e28aa11c58c7b8c994e0",
+  "attrs": {
+    "Công báo": "783 + 784 , 785 + 786",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/10/2017",
+    "Ngày hiệu lực": "25/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "113/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-24883.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2017-10-19",
+  "files": [
+    {
+      "name": "2017_783 + 784_113-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQi16dGiyiIj6KYXYUjr_8QW-ON1bj8qwKT76J7teOoRHFpWQ3JRD-LxS290w17cG66y-DpIOCBZGpbiupGrSgw~~&file_name=2017_783+%2b+784_113-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_783 + 784_113-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQi16dGiyiIj6KYXYUjr_8e0KotlFamUwWd2AZ49kgLGDDTMWky0ckc9c4wOy2Q37ZhmFVGCRery2ShOaIZn_Uw~~&file_name=2017_783+%2b+784_113-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24884/2017_783---784_113-2017-NĐ-CP.doc",
+      "sha256": "046170660215e71acfa9208e421e94a855b1d7c966822487a3a1bc9f0f9bd4b0",
+      "bytes": 3325952,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_785 + 786_113-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQi16dGiyiIj6KYXYUjr_8b6hvj1mLNPvI29gpvfKTT63LSybCTlCyajSYfyfKFKaxWVT-x4Zd6V8ZiPNVmzOXQ~~&file_name=2017_785+%2b+786_113-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_785 + 786_113-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQi16dGiyiIj6KYXYUjr_8e0_1ejI5LMDLHRwwuFzkBDaHQVvEktlu2KEkbT2okOmvE7v4ySFJKvQ5zeirC6OnQ~~&file_name=2017_785+%2b+786_113-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24884/2017_785---786_113-2017-NĐ-CP.doc",
+      "sha256": "c609d07cf664a56090032d43edb8011d74599e17f99b9d13132da1463361a883",
+      "bytes": 4079616,
+      "content_type": "application/msword"
+    }
+  ]
+}

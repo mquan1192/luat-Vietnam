@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6548",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2013-nd-cp-6548.htm",
+  "fetched_at": "2026-12-13T15:04:50.517836341Z",
+  "page_sha256": "27df81513e749ceb09947534fcd802f4d708ab32d1a4797820a5bf12177a2877",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "124/2013/NĐ-CP",
+    "Trích yếu": "quy định chính sách ưu đãi, hỗ trợ người đi đào tạo trong lĩnh vực năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-8799.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2013-10-28",
+  "files": [
+    {
+      "name": "2013_707 + 708-124_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFg03I230_0matiscRAfOSahOlBzjHrJjV0j8wfGSECekAQdVn70iYTDeJeqCwKQd&file_name=2013_707+%2b+708-124_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6548/2013_707---708-124_2013_NĐ-CP.pdf",
+      "sha256": "8cba0d086ada5dd392ba24df1420306d47c6da977041e2e54c6bb8c7ff5d6b81",
+      "bytes": 330168,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

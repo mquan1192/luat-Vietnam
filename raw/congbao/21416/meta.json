@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21416",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-155-2016-nd-cp-21416.htm",
+  "fetched_at": "2026-12-13T14:02:47.760663854Z",
+  "page_sha256": "cdfeb751f912c7a9ade4f150d8c1c0188ea0465f7a237c205be93c3b7bdb1f3b",
+  "attrs": {
+    "Công báo": "1217+1218 , 1219+1220",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/11/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "155/2016/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12171218-21415.htm",
+  "cong_bao_title": "Công báo số 1217+1218 ngày 2016-12-01",
+  "files": [
+    {
+      "name": "155_2016_NĐ-CP(15942).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtZUNnCn6JatUayAU_K-4MlTDqNpwtm67O50AYGRBMkQgUV4Ru30WmlnwYbRPjxGs&file_name=155_2016_N%c4%90-CP(15942).pdf",
+      "path": "raw/congbao/21416/155_2016_NĐ-CP-15942-.pdf",
+      "sha256": "84902abe2b1ac5fd10b042435f5d6c7a79e8f9cd31cc44c2f5b3e39cb2d4abf6",
+      "bytes": 1179802,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "155_2016_NĐ-CP(15944).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtZUNnCn6JatUayAU_K-4MulzySYth4loIvjKbzfhC3-Yp7BKegt0GTlzqEIOWHik&file_name=155_2016_N%c4%90-CP(15944).pdf",
+      "path": "raw/congbao/21416/155_2016_NĐ-CP-15944-.pdf",
+      "sha256": "62d79e5501f3a2677d44a9bc3152004825b0ceb34041d979709cb19087d044a6",
+      "bytes": 740277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

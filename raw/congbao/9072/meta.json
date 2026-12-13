@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2013-nd-cp-9072.htm",
+  "fetched_at": "2026-12-13T14:02:54.062540170Z",
+  "page_sha256": "8d95d98b5d7eb2a7579200207fc63962cf9cd60bada0a93ae4d4504557f12143",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "28/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "165/2013/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng và danh mục các phương tiện, thiết bị kỹ thuật nghiệp vụ được sử dụng để phát hiện vi phạm hành chính về trật tự, an toàn giao thông và bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-9882.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_841 + 842-165_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQjtfc6fqbfd85FOveUSabOuUtbdH_OImTKnr61eVZ1DLH3RVl1MxKa1a-kiV0mS9&file_name=2013_841+%2b+842-165_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9072/2013_841---842-165_2013_NĐ-CP.pdf",
+      "sha256": "b5a1be00d0fcea98b0200a11a7291f89d170451554fb6c3facb479d85ae43187",
+      "bytes": 359326,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

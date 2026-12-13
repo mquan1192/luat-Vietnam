@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2828",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2011-nd-cp-2828.htm",
+  "fetched_at": "2026-12-13T14:00:48.289064162Z",
+  "page_sha256": "9aeae678a2cd6d5ebc962dc43d6c1a20c876bc9ccd9eaa5a797ec54c25978d58",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "90/2011/NĐ-CP",
+    "Trích yếu": "về phát hành trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-90_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB5AVOGXUTRKtdFi39uiw95Hy34C86Mgqo0BWh9SNDv0SOIdxHn3p8-ZZiO4h8oic&file_name=2011_533+%2b+534-90_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2828/2011_533---534-90_2011_NĐ-CP.pdf",
+      "sha256": "2e0b18d5ed7dfbd3cf41b47e20c7de4a6fb484657a376b5190056eb40cae78ae",
+      "bytes": 320895,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

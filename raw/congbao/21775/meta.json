@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21775",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-185-2016-tt-btc-21775.htm",
+  "fetched_at": "2026-12-13T15:10:44.857522059Z",
+  "page_sha256": "480f7b07829ea429d5edaf3f26476d8cdaf6946431c159f7021d96fa6d1344dc",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "185/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định đủ điều kiện hoạt động dịch vụ quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-21773.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "185_2016_TT-BTC(16257).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvsiJCNmhWctybUw_zJ5U-8PKzaat_ibWU6X3QRJe26N8rwmNUxsrbI7fRX7P71_O&file_name=185_2016_TT-BTC(16257).pdf",
+      "path": "raw/congbao/21775/185_2016_TT-BTC-16257-.pdf",
+      "sha256": "a0881d93684627de9be7a9d910659e1051c6304cea73cf43f90470e93d60d5a1",
+      "bytes": 307351,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

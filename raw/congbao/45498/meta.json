@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45498",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-198-2025-nd-cp-45498.htm",
+  "fetched_at": "2026-12-13T12:35:47.134117078Z",
+  "page_sha256": "42482209808fde9e084ab712dfd9b5e2fd5794be8c7a92fef5c07e13b9969886",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/07/2025",
+    "Ngày hiệu lực": "22/08/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "198/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật phòng không nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-45497.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_949 + 950_198-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFjPyHYyMl97POU-mEQEE0i4ph5TMwQBs7LV6pgmm8_4y_J1pK5WGbv2ZrCm1vK7Ef6NVUTuYEMf7Teep9-iOQg~~&file_name=2025_949+%2b+950_198-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_949 + 950_198-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFjPyHYyMl97POU-mEQEE0uDO3i25FXAwqW7fs05S_nnFxMPf1B5WgX_Siv_jXvn_CEbGSdauP8VjjyNS3dwThQ~~&file_name=2025_949+%2b+950_198-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45498/2025_949---950_198-2025-NĐ-CP.doc",
+      "sha256": "a6183d3fe66e7b5a6e92b6362c53d42d2c1e8d79a5ebda82c0943d977c35b1ad",
+      "bytes": 365568,
+      "content_type": "application/msword"
+    }
+  ]
+}

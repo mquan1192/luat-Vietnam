@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26930",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2018-nd-cp-26930.htm",
+  "fetched_at": "2026-12-13T13:41:36.221273564Z",
+  "page_sha256": "ca62f18da4ddba669fdd4df7757b53e9a769f24dfe13c7775848d5a536f1f28b",
+  "attrs": {
+    "Công báo": "789 + 790",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "97/2018/NĐ-CP",
+    "Trích yếu": "về cho vay lại vốn vay ODA, vay ưu đãi nước ngoài của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/789-790-26929.htm",
+  "cong_bao_title": "Công báo số 789 + 790 ngày 2018-07-19",
+  "files": [
+    {
+      "name": "2018_789 + 790_97-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY-3XQlGSSMa9oM7DS28JOp1ii82qlYNsnOL_BrAFNySIL5tETKykqjjIUcrf5jAoIDfTsvZd35G2Rgl8kqSqig~~&file_name=2018_789+%2b+790_97-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_789 + 790_97-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY-3XQlGSSMa9oM7DS28JOuVkaJLU3rfjyCzSympsw4QOfMCuSuRe35RL_N3olLDhkJTi7CYicuhzhwgybFRqag~~&file_name=2018_789+%2b+790_97-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26930/2018_789---790_97-2018-NĐ-CP.doc",
+      "sha256": "d7c1dd44f61d89fe1e770a785178637ddce2acdbda9f2847c2d6f3f3b2bbacd5",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

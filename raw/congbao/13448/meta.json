@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13448",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2011-nd-cp-13448.htm",
+  "fetched_at": "2026-12-13T15:26:22.871323100Z",
+  "page_sha256": "25dcfd75ab5187f9bf124b30098a6671e18598017f6818bcf98aa4efae23e36b",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/11/2011",
+    "Ngày hiệu lực": "10/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "107/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết điểm c khoản 2 Điều 15 Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-13447.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2011-12-07",
+  "files": [
+    {
+      "name": "2011_613 + 614-107_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7Jj7yVhvDUcaxD8aqdeoQMcqOH0JaQnzDzT8JledAvUfpUp4kxyGYZEO29n2k6hutUaCu7TPKgVF4S-Ufc2yA~~&file_name=2011_613+%2b+614-107_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13448/2011_613---614-107_2011_NĐ-CP.pdf",
+      "sha256": "500efe7579d578e5dde93ddde2ed567bb97da93754f930ec21bfdaeaa957c092",
+      "bytes": 223688,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

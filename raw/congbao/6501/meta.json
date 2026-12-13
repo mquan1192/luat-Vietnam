@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2013-tt-btc-6501.htm",
+  "fetched_at": "2026-12-13T15:18:04.658292196Z",
+  "page_sha256": "9f6fa8f5bcd43c192431b1e1619e28bcd1fc75af18a71b7203d83da87e2bf373",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2013",
+    "Ngày hiệu lực": "14/08/2013",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "90/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-6488.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2013-07-18",
+  "files": [
+    {
+      "name": "2013_425 + 426-90_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdD7JcDwUqmJPBPcTalA7PBpQPxwOw1L3XS9FKtKBYtN1Z7lsSZtJjAtniT6rw5KZ&file_name=2013_425+%2b+426-90_2013_TT-BTC.pdf",
+      "path": "raw/congbao/6501/2013_425---426-90_2013_TT-BTC.pdf",
+      "sha256": "53dedebb1f3a372a48e4ec896e04099d335022d244ef64a212095e8a39902ae2",
+      "bytes": 1149271,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

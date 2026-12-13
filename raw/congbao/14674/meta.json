@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14674",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-nq-cp-14674.htm",
+  "fetched_at": "2026-12-13T14:50:20.407340317Z",
+  "page_sha256": "06beecc353dc745791a0ba50e7add5bda887dc76f1e58ac5eea3991f62135394",
+  "attrs": {
+    "Công báo": "985 + 986",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/11/2014",
+    "Ngày hiệu lực": "03/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/985-986-14665.htm",
+  "cong_bao_title": "Công báo số 985 + 986 ngày 2014-11-15",
+  "files": [
+    {
+      "name": "2014_985 + 986-79_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQ6PtsyFxr0vouZuE3K27AHbHlVDCzfr7yf6bUS-sj6OITCGA05hLkWSYyKN0gvj&file_name=2014_985+%2b+986-79_NQ-CP.pdf",
+      "path": "raw/congbao/14674/2014_985---986-79_NQ-CP.pdf",
+      "sha256": "db87b7c795b311c970837fab10473ef39d2e26c57a1db2048034b03f0f1c96fc",
+      "bytes": 673915,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

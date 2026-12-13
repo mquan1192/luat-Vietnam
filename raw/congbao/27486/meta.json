@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27486",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-144-2018-nd-cp-27486.htm",
+  "fetched_at": "2026-12-13T13:39:41.739041436Z",
+  "page_sha256": "14e89f2b422fbf3ef7a6b7d47fb5f357de7c14133b9b0fe42a040c5b82221b4b",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2018",
+    "Ngày hiệu lực": "16/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "144/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung các Nghị định về vận tải đa phương thức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-27484.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2018-10-29",
+  "files": [
+    {
+      "name": "2018_1009 + 1010_144-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6rBAW5FEibB4E0O5nzr-hcmkEl43_m-xmyWzPsQcl5OEWbOmxzaVQiB4wyCi8TZ0qA7zMJjq7I7LkRUzZhFq-w~~&file_name=2018_1009+%2b+1010_144-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1009 + 1010_144-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6rBAW5FEibB4E0O5nzr-hQdmVo1tX0UQ9swU6F8Hcf5OLNH1Zg5eKQ_ac73oI3RTcbeZ203zmc1q6ajGsz9KKQ~~&file_name=2018_1009+%2b+1010_144-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27486/2018_1009---1010_144-2018-NĐ-CP.doc",
+      "sha256": "bc2c0f4031780c1222ca1e1d808c80d4324b57e7fa02ea19ae487a172042bcae",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

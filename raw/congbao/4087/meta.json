@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4087",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2014-nd-cp-4087.htm",
+  "fetched_at": "2026-12-13T14:54:30.037299291Z",
+  "page_sha256": "801becaac201cfbba3429bb83dc2934657878859eeeb24dbca466e07c284bb1a",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2014",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 51/2010/NĐ-CP ngày 14 tháng 5 năm 2010 của Chính phủ quy định về hóa đơn bán hàng hóa, cung ứng dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-4085.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2014-02-01",
+  "files": [
+    {
+      "name": "2014_163 + 164-04_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGkhWVxnfJUy5DCghNfJm5DvHVzgu1mrRP1RZxWv7aJapHeLwBBM1GcY17u8_DidW&file_name=2014_163+%2b+164-04_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4087/2014_163---164-04_2014_NĐ-CP.pdf",
+      "sha256": "a03926f6ee2aee929936de91f24bbf95d66d9a051b9b003c7619900e016e3dc7",
+      "bytes": 307916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

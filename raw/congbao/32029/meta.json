@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32029",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2020-nd-cp-32029.htm",
+  "fetched_at": "2026-12-13T13:24:42.145445843Z",
+  "page_sha256": "10e1136d9a7cb5d02156da972a19bae3750c0f5d55f0546e11b4c1422b924af1",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "105/2020/NĐ-CP",
+    "Trích yếu": "quy định chính sách phát triển giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-32027.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2020-09-19",
+  "files": [
+    {
+      "name": "2020_881 + 882_105-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrAJDn3o4rgJpKth19PD3h3He0_LzOiLC8mJ3y-1VlN6efJM43fTDW-x85vQxacHlIEIkDGNZqw_YMMCC7CWtvQ~~&file_name=2020_881+%2b+882_105-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_881 + 882_105-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrAJDn3o4rgJpKth19PD3h9t6cAfIgch7-yEqx428a3d5lNMfLJ0CrwWGNWHxNAjbgT1bxHMzP5rq8vkROwldZA~~&file_name=2020_881+%2b+882_105-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32029/2020_881---882_105-2020-NĐ-CP.doc",
+      "sha256": "9edc41bcd2dcd10479008b7717bdba3009d9a633bc6e1b583bc1c9d6a0222ece",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

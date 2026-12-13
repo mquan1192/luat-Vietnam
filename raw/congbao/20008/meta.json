@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20008",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2016-nd-cp-20008.htm",
+  "fetched_at": "2026-12-13T14:27:08.896585372Z",
+  "page_sha256": "1c21a34b8ceaed0d5da308cc2dbab56d67f3cab6bb3d76f53e3e4b564221d5f7",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/2016/NĐ-CP",
+    "Trích yếu": "quy định về Chứng minh quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "59_2016_NĐ-CP(14476).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMXHr_XEUynUHA7QIU-FmkNAPEgY8gEI1kpAr6_ebIS0SdbxXzL_Tu4nR02I-_7wF&file_name=59_2016_N%c4%90-CP(14476).pdf",
+      "path": "raw/congbao/20008/59_2016_NĐ-CP-14476-.pdf",
+      "sha256": "9c516c2c6a6189d25255e1a46c52f7de35d33a647eefa0555cc44af1e236fc21",
+      "bytes": 310444,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

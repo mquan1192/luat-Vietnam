@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38082",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2022-nd-cp-38082.htm",
+  "fetched_at": "2026-12-13T13:08:14.956374077Z",
+  "page_sha256": "b8fcd42c0e495968ec86a06eb943d7781ee1b34b17b4d6e05854fa0a475cb27e",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/10/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "82/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-38081.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2022-10-31",
+  "files": [
+    {
+      "name": "2022_801 + 802_82-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5IEeP7DM0yMZmNkkazWdBy7Tbyr4bXvZzCdB66sgzD-BHk_GBTj85KfeR4Y7Fo6rt_LFqMR8WEtfDluZySvBLg~~&file_name=2022_801+%2b+802_82-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_801 + 802_82-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5IEeP7DM0yMZmNkkazWdB6yDh-M4SQtVZL05e1UGYpCxeApoleg-QTTkOAuvoLIEPLG4hiccQdl2pi1BbiqB5w~~&file_name=2022_801+%2b+802_82-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38082/2022_801---802_82-2022-NĐ-CP.doc",
+      "sha256": "d2071e9529440a4eda693d1fefeebeafcbb4952a87dce03016463bba44700f54",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    }
+  ]
+}

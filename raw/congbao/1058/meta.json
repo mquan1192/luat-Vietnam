@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1058",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2013-nd-cp-1058.htm",
+  "fetched_at": "2026-12-13T14:37:41.928395466Z",
+  "page_sha256": "0ccea6161cd08e4ebf9505920b02865aa2b87bb76484bce4f3316b9269fa92da",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "25/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều quy định về thủ tục hành chính của Nghị định số 43/2010/NĐ-CP ngày 15 tháng 4 năm 2010 của Chính phủ về đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-1055.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2013-01-23",
+  "files": [
+    {
+      "name": "2013_41 + 42-05_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8f2RqZ5OGwPmHGTxcmZ6O-qAU8Ca8Z_3yJQ0cXPe9uNc4Ai2G_MtelbL9C681xD&file_name=2013_41+%2b+42-05_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1058/2013_41---42-05_2013_NĐ-CP.pdf",
+      "sha256": "027c37a6e52a000a26599d01d208e4cc1f54b7a46ed025f5f754041ca8b89d7a",
+      "bytes": 224326,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

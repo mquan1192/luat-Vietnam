@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44723",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2025-nd-cp-44723.htm",
+  "fetched_at": "2026-12-13T12:41:20.078109411Z",
+  "page_sha256": "0721af989a11c4fc53b07d514e69fbf99ddd20195dc9415d3d160d564ee2962c",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/04/2025",
+    "Ngày hiệu lực": "11/04/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "87/2025/NĐ-CP",
+    "Trích yếu": "quy định việc giảm tiền thuê đất năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-44721.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2025-04-21",
+  "files": [
+    {
+      "name": "2025_657 + 658_87-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL3tVTHn57-deSEHxmfpqkmnPtUtMZaAXa4fZThuHBiBnFzWRzVJBee4aSwpyIIi8bd9F0m7okq-pA5UiRdTTNw~~&file_name=2025_657+%2b+658_87-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_657 + 658_87-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL3tVTHn57-deSEHxmfpqkqtq89bcT1s7MEytO2Qo93k1FJVnrN0X-IbhlY7Lvw6jVJcNNwPMES1mx9zJiipKvg~~&file_name=2025_657+%2b+658_87-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44723/2025_657---658_87-2025-NĐ-CP.doc",
+      "sha256": "0cc3edb91fbfd43588f5a6c5e0af0b727d8d90599f58da47b883a007a0c5b771",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8819",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2011-nd-cp-8819.htm",
+  "fetched_at": "2026-12-13T15:04:33.882193828Z",
+  "page_sha256": "ec1c9883768f11092eec6848d94310dcb8133e70b5f0e9f2f42eabb745b5f14a",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/12/2011",
+    "Ngày hiệu lực": "20/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "109/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 47/2009/NĐ-CP ngày 13 tháng 5 năm 2009 của Chính phủ quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-13604.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2011-12-16",
+  "files": [
+    {
+      "name": "2011_623 + 624-109_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGtFN8NnHslZ0FKmJhg-IPYjw-UY4ExifsY4VDCV0KCp5SQ7kwGPvQMxfWS6HdwHb&file_name=2011_623+%2b+624-109_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8819/2011_623---624-109_2011_NĐ-CP.pdf",
+      "sha256": "1d50a017f169aa80158140de6e7861bc7188cf4e032b3bbedc99c286777fc120",
+      "bytes": 260226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

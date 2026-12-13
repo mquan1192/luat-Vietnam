@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2020-nd-cp-32072.htm",
+  "fetched_at": "2026-12-13T13:24:35.433118609Z",
+  "page_sha256": "bf4fc70279d39354dc0a10414d31b815cb71c8bea0432a4ca966d75d6c17e7e1",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/09/2020",
+    "Ngày hiệu lực": "25/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "108/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 37/2014/NĐ-CP ngày 05 tháng 5 năm 2014 của Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-32069.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2020-09-24",
+  "files": [
+    {
+      "name": "2020_895 + 896_108-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNa_q5TeOCV44gO427CH6uew-ZQ3rpqMPFeHyhLt22EnppzgeUkFFWtCFgHMHtFU1x46MK8IEADwexZYxOQmrOQ~~&file_name=2020_895+%2b+896_108-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_895 + 896_108-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNa_q5TeOCV44gO427CH6uZqHv47fkEE0VeAUS0gPk5j5km037sxrMigwRIEEfd2sll-3ydPkQW8xu2DyeaKaig~~&file_name=2020_895+%2b+896_108-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32072/2020_895---896_108-2020-NĐ-CP.doc",
+      "sha256": "6357f39536aecf51e67fa5931173953aaa4c2d396d6696325880e4d8ef547c64",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

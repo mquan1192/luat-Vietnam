@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2016-tt-bca-21405.htm",
+  "fetched_at": "2026-12-13T15:18:06.938404602Z",
+  "page_sha256": "e1b00fd5dced99529ef74fd83c87db18c28f3dbae47e50de24c04f822a9b5cd4",
+  "attrs": {
+    "Công báo": "1213+1214",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2016",
+    "Ngày hiệu lực": "09/12/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "43/2016/TT-BCA",
+    "Trích yếu": "quy định biện pháp thực hiện bảo hiểm y tế đối với sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12131214-21398.htm",
+  "cong_bao_title": "Công báo số 1213+1214 ngày 2016-11-29",
+  "files": [
+    {
+      "name": "43_2016_TT-BCA(15929).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxC543ApcRqOADnJng-OdfjVHFibp7ivzL_w0sc3t_4KxO6T2NHCuUWSksaZi8qO&file_name=43_2016_TT-BCA(15929).pdf",
+      "path": "raw/congbao/21405/43_2016_TT-BCA-15929-.pdf",
+      "sha256": "c49af44f1646ae9b8b347b746dc0593b108cdbc7732247744222054dae67d0f7",
+      "bytes": 501906,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

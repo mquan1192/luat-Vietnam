@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15742",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2012-nd-cp-15742.htm",
+  "fetched_at": "2026-12-13T15:23:47.679400929Z",
+  "page_sha256": "499d65bac3b62b5a972464487a31ac4d5ab56e0a90daee96a9dffacf23ff795f",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/2012/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-15741.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2012-04-27",
+  "files": [
+    {
+      "name": "2012_351 + 352-35_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpnvr0YxokgclKQiCs9sb3kmYtYes6W-e2xXoMhxwfKhU3DXKmcQ2YKQbn8C9JBqN&file_name=2012_351+%2b+352-35_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/15742/2012_351---352-35_2012_NĐ-CP.pdf",
+      "sha256": "a265a364bbdcf01b4932463af322a840534c1edc2de608dcd0b83efdcc680813",
+      "bytes": 221176,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

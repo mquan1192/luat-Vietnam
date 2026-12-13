@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4122",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-50-2013-nd-cp-4122.htm",
+  "fetched_at": "2026-12-13T14:27:44.434449011Z",
+  "page_sha256": "1a12e144b05d1fd9580be462ea621d6e6d70d9781dd403cb1159409e212166e0",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/2013/NĐ-CP",
+    "Trích yếu": "quy định quản lý lao động, tiền lương và tiền thưởng đối với người lao động làm việc trong công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-4901.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2013-05-27",
+  "files": [
+    {
+      "name": "2013_287 + 288-50_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW4EGd5qeCqKsoOgcNG909nrRo7KrCdsCCkb0eLXeUuwNX4HWuyUJG_Pbg5JkwyEr&file_name=2013_287+%2b+288-50_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4122/2013_287---288-50_2013_NĐ-CP.pdf",
+      "sha256": "748e9baa58ff943e9124fcfa7075661409bd0aedc9c0c8aee95a5fb03e2afa9d",
+      "bytes": 254268,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

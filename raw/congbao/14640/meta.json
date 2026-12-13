@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14640",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-btc-14640.htm",
+  "fetched_at": "2026-12-13T15:35:35.416639854Z",
+  "page_sha256": "b3e61d37c7ba46ec3424be90a2309c1aac659ba3c435954d25ce9bdd418a4abb",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2012",
+    "Ngày hiệu lực": "02/04/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "23/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý sử dụng lệ phí cấp giấy phép quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-14632.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2012-03-01",
+  "files": [
+    {
+      "name": "2012_179 + 180-23_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe8ECLBf-zbJTdu1KWaC-WujYV-iv8eR6U_5pO3PCPZiOo-nUeD4tdy9DJ5-4wFvR&file_name=2012_179+%2b+180-23_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14640/2012_179---180-23_2012_TT-BTC.pdf",
+      "sha256": "f7d153c34983210836a999fa658677d319270552557b43eb54969da94ae91eb5",
+      "bytes": 212489,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

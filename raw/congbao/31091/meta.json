@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31091",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2020-nd-cp-31091.htm",
+  "fetched_at": "2026-12-13T13:28:39.547956518Z",
+  "page_sha256": "ce38b367babd40df2af666a36a187ed31e809e2dd727bdee633e7005f47ac5d9",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "08/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2020/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế và tiền thuê đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-31090.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2020-04-16",
+  "files": [
+    {
+      "name": "2020_365 + 366_41-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3OEN-ndNzC-eVUBm0t4i4ynx254rsIxNYLsHNaVQjN3RYBBTJLXQfVYx6HjGWvJutwrElLFlXoGx0RsW8kG-WA~~&file_name=2020_365+%2b+366_41-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_365 + 366_41-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3OEN-ndNzC-eVUBm0t4i49h7ScQ4GmMvurbOegyDuoXlZa3BQjcRDczWZi8H9w6PbSCB7VZ3mfjc8bQHbs29fA~~&file_name=2020_365+%2b+366_41-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31091/2020_365---366_41-2020-NĐ-CP.doc",
+      "sha256": "6961c7359bad3f84cd32bbd3afe66d09afef66fcc73dc9475d2f6937babc8b7d",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

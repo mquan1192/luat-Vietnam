@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25553",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2018-nd-cp-25553.htm",
+  "fetched_at": "2026-12-13T13:46:19.863344844Z",
+  "page_sha256": "329e25a2ab7d74d4727639ea0f38112d6314b28f73ac5373e8fe6242afe9d0bc",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/01/2018",
+    "Ngày hiệu lực": "05/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "05/2018/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Công ty mẹ - Tập đoàn Công nghiệp - Viễn thông Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-25552.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_157 + 158_05-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWtbhMpXDhLlYMYjeTg0r_i4cQH3OeI2SgPmrsFwTH-mUDA8h85o9IHzGKZ3Ssx0dTVVizF_mg2zuaUMu-GB0g~~&file_name=2018_157+%2b+158_05-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_157 + 158_05-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWtbhMpXDhLlYMYjeTg0rxI5OV5U6A-0LnwJ2yfxYksfQtv_fW7HdR_YHwkVWEIKKMBWiKu3bH6ddsQDMKZSCA~~&file_name=2018_157+%2b+158_05-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25553/2018_157---158_05-2018-NĐ-CP.doc",
+      "sha256": "c843a741e17f77f2fb93e804e845bf8181c62dbca6d2dd94647b37ddfa43951c",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

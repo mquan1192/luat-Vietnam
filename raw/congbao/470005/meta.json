@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470005",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-273-2026-nd-cp-470005.htm",
+  "fetched_at": "2026-12-13T12:12:28.959304430Z",
+  "page_sha256": "b3ac5e79f5537621bbfd9b570250d819515ae8c0bcedb4cea2b37fb1f2b82aab",
+  "attrs": {
+    "Công báo": "421",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/07/2026",
+    "Ngày hiệu lực": "21/08/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "273/2026/NĐ-CP",
+    "Trích yếu": "Về kinh doanh hàng miễn thuế"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-47346.htm",
+  "cong_bao_title": "Công báo số 421 ngày 2026-07-20",
+  "files": [
+    {
+      "name": "2026_421_273/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbRv3FPtqAb13w7s4BOH1e40NCtvSlemU7i6sdoAJResInPCs7ymWjcQLpFpUrHqRtg~~&file_name=2026_421_273%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470005/2026_421_273-2026-NĐ-CP.docx",
+      "sha256": "c763322e17564e0d6c15052a09d89926298642ff9750e2c747c456337a2b33ea",
+      "bytes": 160782,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_421_273/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbcYSzNuSqeAQkuGYySOplTfEfoZiDwqr2DCMCMsSug6EqPZEyTz-O0ZA3kAesowoFw~~&file_name=2026_421_273%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

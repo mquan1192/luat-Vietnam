@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1119",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2010-nd-cp-1119.htm",
+  "fetched_at": "2026-12-13T14:54:23.409854340Z",
+  "page_sha256": "94f3dea1e807e184b1177d3b023b9e3ada43fe22df5b3fef684e035390285640",
+  "attrs": {
+    "Công báo": "434 + 435",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/07/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2010/NĐ-CP",
+    "Trích yếu": "quy định về hợp tác, đầu tư với nước ngoài trong lĩnh vực khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/434-435-1116.htm",
+  "cong_bao_title": "Công báo số 434 + 435 ngày 2010-07-29",
+  "files": [
+    {
+      "name": "2010_434 + 435-80_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ8--PXKGsusx-XbG3fczO3ZkNHl3nSpl9Mi_iunBtbTevaYZlV6ULlc1Dkll5axK&file_name=2010_434+%2b+435-80_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1119/2010_434---435-80_2010_NĐ-CP.pdf",
+      "sha256": "9f0c9bbeb8d7a51737bc23efe9c96576654efda0bfd29ff4df86e0a0b535dddc",
+      "bytes": 342457,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

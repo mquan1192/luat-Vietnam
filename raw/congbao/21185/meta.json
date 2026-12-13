@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21185",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2016-tt-bkhcn-21185.htm",
+  "fetched_at": "2026-12-13T14:34:20.423641469Z",
+  "page_sha256": "3997d0cc97928e04e2ccd1f6c90694af70e022cf0a1bbf0f8787a622ca8b4aff",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "14/2016/TT-BKHCN",
+    "Trích yếu": "quản lý các hoạt động cho vay từ nguồn vốn của Quỹ Phát triển khoa học và công nghệ Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-21182.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2016-11-05",
+  "files": [
+    {
+      "name": "14_2016_TT-BKHCN(15716).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTu5UeM4nX0YPdcH1DsGUO1ZiU1UFT0Hg7rNCSlCVhFQteKS-lXNdAGVEcaUbeBk7&file_name=14_2016_TT-BKHCN(15716).pdf",
+      "path": "raw/congbao/21185/14_2016_TT-BKHCN-15716-.pdf",
+      "sha256": "1d3f0a20291289623082d9b6f53d1c64b8ac3149e628f286abccd83f8a84cc5f",
+      "bytes": 672534,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

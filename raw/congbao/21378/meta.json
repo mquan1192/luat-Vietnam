@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21378",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-162-2016-tt-btc-21378.htm",
+  "fetched_at": "2026-12-13T15:11:43.956365006Z",
+  "page_sha256": "7c273e882815a5d2bd1fb69f8e68d36a397804f4e7793362cae732fb35c178e4",
+  "attrs": {
+    "Công báo": "1209+1210",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "162/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12091210-21370.htm",
+  "cong_bao_title": "Công báo số 1209+1210 ngày 2016-11-27",
+  "files": [
+    {
+      "name": "162_2016_TT-BTC(15912).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnQwXciVwXYhvM-TBlEePsHB5t4sKJczC-FMuF1NqjzdJMgJXuhcv0RPClpjd4Aq6&file_name=162_2016_TT-BTC(15912).pdf",
+      "path": "raw/congbao/21378/162_2016_TT-BTC-15912-.pdf",
+      "sha256": "73db0f3d7376c37ba5a9fce8e96bc6ecd8ce1d7023bea0dbbb4fa9699c40d3cc",
+      "bytes": 329936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

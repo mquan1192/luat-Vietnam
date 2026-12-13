@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5390",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2015-nd-cp-5390.htm",
+  "fetched_at": "2026-12-13T14:01:24.432561796Z",
+  "page_sha256": "0c048253afc0522fda648cebb1f64ceada17894b682245e1f5f8339f09957c0c",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/01/2015",
+    "Ngày hiệu lực": "15/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-5383.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2015-02-05",
+  "files": [
+    {
+      "name": "2015_189 + 190-08_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRulMjYhNh_cv9hu6yZ5Khb6YDI7Ckff0SzAlrtEruMJtDyvMc2di9aVf8Ya778Vam&file_name=2015_189+%2b+190-08_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5390/2015_189---190-08_2015_NĐ-CP.pdf",
+      "sha256": "7b366571e01f4a7085243582f996cc5791d64963544a212d133b14eff9f3eb49",
+      "bytes": 861605,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

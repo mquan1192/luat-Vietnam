@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2011-ttlt-bnv-btc-10705.htm",
+  "fetched_at": "2026-12-13T15:32:57.568561424Z",
+  "page_sha256": "e8ee409e79b4bd09cc6bd74885c9de493f316d217756a1b444ef3ebeecf7f2cf",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/05/2011",
+    "Ngày hiệu lực": "19/05/2011",
+    "Người ký": "VŨ VĂN NINH - TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "04/2011/TTLT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức lương tối thiểu chung từ ngày 01 tháng 5 năm 2011 đối với cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội và đơn vị sự nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-10703.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2011-06-01",
+  "files": [
+    {
+      "name": "2011_347 + 348-04_2011_TTLT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRub2pjehOjMbHjwV2BsNNJf3T6HKs75G52XfSITI9me9NOPomveYPiMkWx583xt1DOj6OATys8D5GXAtOTZ_oA~~&file_name=2011_347+%2b+348-04_2011_TTLT-BNV-BTC.pdf",
+      "path": "raw/congbao/10705/2011_347---348-04_2011_TTLT-BNV-BTC.pdf",
+      "sha256": "c2b681ad7ef2b072032c0c9b592fab1fa900c4f413ddc3c2b6a0c359ec12e681",
+      "bytes": 301002,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27726",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-160-2018-nd-cp-27726.htm",
+  "fetched_at": "2026-12-13T13:38:20.101067002Z",
+  "page_sha256": "6a6511c9733d93a755c8a4f987b0ce0417203af2145a2ee2f0c7d3bcd6004076",
+  "attrs": {
+    "Công báo": "1099 + 1100",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "160/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1099-1100-27725.htm",
+  "cong_bao_title": "Công báo số 1099 + 1100 ngày 2018-12-11",
+  "files": [
+    {
+      "name": "2018_1099 + 1100_160-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBSU6pFjRgX5MIRRmMU2keV6ehtJWWd9nvQI3bCyrJFXBWwPtLWDehykKYlEpsNjQ2vn6lLenIdO_46m1sG5Sg~~&file_name=2018_1099+%2b+1100_160-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1099 + 1100_160-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBSU6pFjRgX5MIRRmMU2kZu-epaIXgAX6Sym2h0chrqmSpUepQBn1zluBOUPUEL_dW_fXou_RKmIHXTX-2rm-w~~&file_name=2018_1099+%2b+1100_160-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27726/2018_1099---1100_160-2018-NĐ-CP.doc",
+      "sha256": "48b7dbd7d8df92481b4dcba4b656f88ba1799afde53ddeb2c7f73108fb401deb",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

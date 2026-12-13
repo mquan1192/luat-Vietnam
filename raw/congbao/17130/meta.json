@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17130",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2012-tt-btc-17130.htm",
+  "fetched_at": "2026-12-13T15:35:00.121461266Z",
+  "page_sha256": "239000823549e26f4875c8c3e76fff9dbaeac71adaa100347665cd918dd4156c",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2012",
+    "Ngày hiệu lực": "10/12/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "177/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý sử dụng phí, lệ phí áp dụng tại Cảng vụ đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-17125.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2012-11-14",
+  "files": [
+    {
+      "name": "2012_653 + 654-177_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmDGOpPmCD9Bw9iK2DNv8w_8OvruaUMpt8MKLjlezdo01VD71afwG4PCSDpVIDb4XdJyQexBOJWAJL_2X55AmQ~~&file_name=2012_653+%2b+654-177_2012_TT-BTC.pdf",
+      "path": "raw/congbao/17130/2012_653---654-177_2012_TT-BTC.pdf",
+      "sha256": "711005fedf92f16127afd7d06bdbcd6dff92a66c0da27bd33ec1079129559143",
+      "bytes": 241896,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

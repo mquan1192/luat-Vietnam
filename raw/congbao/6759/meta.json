@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-byt-6759.htm",
+  "fetched_at": "2026-12-13T15:27:08.857803578Z",
+  "page_sha256": "f437c61a99bd419c82fc6c71c5b8633167379325c006f78767596f44c7e7c423",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "19/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn thực hiện quản lý chất lượng dịch vụ khám bệnh, chữa bệnh tại bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-6753.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2013-07-25",
+  "files": [
+    {
+      "name": "2013_435 + 436-19_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREAYu7FtdWlXuH5l8YVqDukGVh0YFfW5LJeoMMTGLhexTzdzXCyJrUmyRPX4OFvjX&file_name=2013_435+%2b+436-19_2013_TT-BYT.pdf",
+      "path": "raw/congbao/6759/2013_435---436-19_2013_TT-BYT.pdf",
+      "sha256": "bf61b577866232326997da9495ce0f52eac3638a76f1481dbf3078c4fbf2449a",
+      "bytes": 380501,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22222",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-btp-22222.htm",
+  "fetched_at": "2026-12-13T15:14:41.235746089Z",
+  "page_sha256": "d4da4b3659b3c034b8c22c5d333afd503b3e0aa0b6c2119b77b6edef8e60d6f5",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/01/2017",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "TRẦN TIẾN DŨNG",
+    "Số, ký hiệu": "01/2017/TT-BTP",
+    "Trích yếu": "quản lý kho vật chứng, tài sản tạm giữ trong thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-22221.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2017-02-12",
+  "files": [
+    {
+      "name": "01_2017_TT-BTP(16755).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpu-0Hb4lEAcZJdw0L5mx18Jlf2nlKnwPAN4LzmrKeLje-v_jQxgmAdK8A5on-PRj&file_name=01_2017_TT-BTP(16755).pdf",
+      "path": "raw/congbao/22222/01_2017_TT-BTP-16755-.pdf",
+      "sha256": "7d5f266dce27b6549d1b843b45f8f7a31f15678f390c3e435ff257cb6b9d9ed1",
+      "bytes": 353358,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

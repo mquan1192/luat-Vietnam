@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20109",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2016-tt-bnnptnt-20109.htm",
+  "fetched_at": "2026-12-13T14:41:43.952882132Z",
+  "page_sha256": "4870d69d45eac328e4e98d48d59e394391c52a7e70c4fa946fbef2fb9c6d8d4c",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2016",
+    "Ngày hiệu lực": "10/08/2016",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "19/2016/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn chi tiết Điều 4 Nghị định số 35/2015/NĐ-CP ngày 13 tháng 4 năm 2015 về quản lý sử dụng đất trồng lúa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-20103.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "19_2016_TT-BNNPTNT(14606).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2CZXtaL0RNumHGukoX295gPVrREtlAU7Rz1nsPgSI_hMFEQsY0oeQrBtku94zdfn&file_name=19_2016_TT-BNNPTNT(14606).pdf",
+      "path": "raw/congbao/20109/19_2016_TT-BNNPTNT-14606-.pdf",
+      "sha256": "07ece98fb288881bc0d585abc956d9d70e7fac051ac0d1d1f6953c1ef1eb07ed",
+      "bytes": 640683,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

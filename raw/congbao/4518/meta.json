@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4518",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2011-nd-cp-4518.htm",
+  "fetched_at": "2026-12-13T15:28:17.272776971Z",
+  "page_sha256": "84d984f6ca9cc81d2e3a2110c0d7be73b69092aab933a4663b1bf5218df10607",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2011",
+    "Ngày hiệu lực": "20/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "63/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-11870.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2011-08-10",
+  "files": [
+    {
+      "name": "2011_447 + 448-63_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROs1byYEd8dfAZG_QzMKmdpwiZIy6HorhPZuQPGPOQ6xZfTKsKJ3zbDmP_AeVW1q5&file_name=2011_447+%2b+448-63_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4518/2011_447---448-63_2011_NĐ-CP.pdf",
+      "sha256": "b9e8fbf5b068c043374d4e0efc078cbe4b74c4334d720a46a09868e178848937",
+      "bytes": 365940,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

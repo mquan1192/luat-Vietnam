@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5312",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2014-nd-cp-5312.htm",
+  "fetched_at": "2026-12-13T14:48:04.183641833Z",
+  "page_sha256": "c8eef000ca42ac8e8b9cd7a992a0bc53b1465aeb47e904ac3c9084e4fae56b73",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/09/2014",
+    "Ngày hiệu lực": "01/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "86/2014/NĐ-CP",
+    "Trích yếu": "về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-13071.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2014-09-24",
+  "files": [
+    {
+      "name": "2014_873 + 874-86_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIkDbkxbKu4QXwJ0lG4dMwE-ARipPRAnBkgdISWd-IvnyKfQeEb6hKvX8VpamRUzK&file_name=2014_873+%2b+874-86_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5312/2014_873---874-86_2014_NĐ-CP.pdf",
+      "sha256": "7b00a822b6f79a7364cf9d3077429b233af3ab786ddf662cc22c19e09fe4bdb2",
+      "bytes": 416802,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32969",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-154-2020-nd-cp-32969.htm",
+  "fetched_at": "2026-12-13T13:21:36.446643383Z",
+  "page_sha256": "6a009a8bcbd9a9cc1836a23080cd9e617a4d28518277238fc5939835a757ae9e",
+  "attrs": {
+    "Công báo": "105 + 106 , 107 + 108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "154/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-32968.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2021-01-22",
+  "files": [
+    {
+      "name": "2021_105 + 106_154-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNLILpNsYyNSg47otBAPqhpwEucmKMva3TKY7pJW4Rvke9Mi_W-w0UNcwghpTjqaK3xiZP8GViuUNKnS-fy5gg~~&file_name=2021_105+%2b+106_154-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_105 + 106_154-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNLILpNsYyNSg47otBAPqrlZajxcuAEAJbwIrthUIPUJiTvjRHwH4rE9tsY07zrYtlOtzPX_pjw8pOKTDvoBPw~~&file_name=2021_105+%2b+106_154-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32969/2021_105---106_154-2020-NĐ-CP.doc",
+      "sha256": "3d8715363b837ced17517876f1e09a5909c22b644e816b51465e0bda76f26358",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_107 + 108_154-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNLILpNsYyNSg47otBAPqlc5-lwz59ojWh8wzB_xDIhiECL_6VMW616ybcKgoPRAaj0YHJ2fopmVG9K1wR_iHA~~&file_name=2021_107+%2b+108_154-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_107 + 108_154-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNLILpNsYyNSg47otBAPqn39WBao_hjBihFfmvf9qgBvAPLGlkL83P6-jVZW5RkZPLu4wZXxA_ANcGvG7RPJ-A~~&file_name=2021_107+%2b+108_154-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32969/2021_107---108_154-2020-NĐ-CP.doc",
+      "sha256": "0d60952c4cd256f38595a56cfd20438d568faafee5677ab924a6739b5123a038",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

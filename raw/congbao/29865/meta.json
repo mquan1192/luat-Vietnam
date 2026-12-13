@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29865",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2019-nd-cp-29865.htm",
+  "fetched_at": "2026-12-13T13:31:38.754038022Z",
+  "page_sha256": "e48f3d305b459eacbff114416c4ccedfdab6dc7fd5417fb010d6d1ce7bf6d565",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/10/2019",
+    "Ngày hiệu lực": "10/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi Điều 16 Nghị định số 45/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ quy định về thu tiền sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-29864.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2019-11-01",
+  "files": [
+    {
+      "name": "2019_855 + 856_79-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN2eBLasshIQx0ymyucU6DaN9L3xeJW2mf1nth05IW-w834DRz2y_Ey05L4iVjsBID6umVMdAoeMPSm3HdDr2Zw~~&file_name=2019_855+%2b+856_79-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_855 + 856_79-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN2eBLasshIQx0ymyucU6DXs_P8ODxh-XPwVGElXMflh6VxsgJP3OVLQtx5QXAiNPh954ubtsfktK86iGyGKgkQ~~&file_name=2019_855+%2b+856_79-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29865/2019_855---856_79-2019-NĐ-CP.doc",
+      "sha256": "780afaec1d9892b2d7a78f4deb7f93dfc15c78632bcf49bec2fff7c9d0de86c8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

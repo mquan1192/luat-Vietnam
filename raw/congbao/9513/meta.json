@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9513",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-155-2013-nd-cp-9513.htm",
+  "fetched_at": "2026-12-13T14:27:53.242045742Z",
+  "page_sha256": "14f1cbf6e825ab4d409abafeaf758ef5e4ec2f9bebdfd8a55eafabcc451bc8b0",
+  "attrs": {
+    "Công báo": "815 + 816",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "155/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/815-816-9510.htm",
+  "cong_bao_title": "Công báo số 815 + 816 ngày 2013-11-24",
+  "files": [
+    {
+      "name": "2013_815 + 816-155_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb3pTh5agDwQd_1eKiLenDldAvEmYIaLomqz4sPn1aiLQTG-ftlQDYN6IoLdNfkHa&file_name=2013_815+%2b+816-155_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9513/2013_815---816-155_2013_NĐ-CP.pdf",
+      "sha256": "8e7ae4e933730e47f42d6b0492ca0e891cc77f164c1432a8a99c3fb29ff2f94f",
+      "bytes": 465724,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

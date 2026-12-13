@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10629",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-857-qd-ttg-10629.htm",
+  "fetched_at": "2026-12-13T14:58:16.512535593Z",
+  "page_sha256": "3b6cb0bd680f13300d9b85263941710ee52220f6cfbac54ca514c2904020a0c7",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "06/06/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "857/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Điện lực Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-11107.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2011-06-20",
+  "files": [
+    {
+      "name": "2011_373 + 374-857_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-A4MJu0QWPMkuFHUHz3tyVyPkqb41xi4Zlf26uf6pK8yRcNNLbsMhfmJdyeu8Dek&file_name=2011_373+%2b+374-857_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10629/2011_373---374-857_QĐ-TTg.pdf",
+      "sha256": "638e2ff678843b533aa0048c714dbd68d12f1ae6c725c23dea190cdc82ceb145",
+      "bytes": 747472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

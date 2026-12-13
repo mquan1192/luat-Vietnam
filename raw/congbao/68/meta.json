@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "68",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2011-qd-ttg-68.htm",
+  "fetched_at": "2026-12-13T14:35:02.423944526Z",
+  "page_sha256": "b614c69937430266c40c48b545cbff0d2e90e0a71db277f1476d6ec0732e3921",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/2011/QĐ-TTg",
+    "Trích yếu": "về chính sách phát triển một số ngành công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-12_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLR4ox_O3tk7WMaE6yqv9Q5hl4Cdje3YZkJ1GqKC0jeG4aBzDvEgZafL72keei39&file_name=2011_115+%2b+116-12_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/68/2011_115---116-12_2011_QĐ-TTg.pdf",
+      "sha256": "caa36ee631b558d5f5d13a31aa946b8d801778553b8eff3a3a46775aabf7e24f",
+      "bytes": 279772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

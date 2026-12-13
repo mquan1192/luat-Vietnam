@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17833",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2015-nd-cp-17833.htm",
+  "fetched_at": "2026-12-13T13:55:06.072762382Z",
+  "page_sha256": "075bde63c0252c06e0d3260037aa12d8a99c59c2784f6270e0cc0cfb4b11d970",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/10/2015",
+    "Ngày hiệu lực": "08/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-17832.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2015-10-30",
+  "files": [
+    {
+      "name": "2015_1073+1074-96_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwpmdcBfAlP-KzuT9esI3sDKShhgPI-kBOSHdbGUInEQk8B7ChQ65x69krtowjkqjbWsZVohDvkdekf5oOlSWsg~~&file_name=2015_1073%2b1074-96_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17833/2015_1073-1074-96_2015_NĐ-CP.pdf",
+      "sha256": "c8bd28d94feba376e66bdc9ce402985d849b573c6c69a231ff69c76c9f9354da",
+      "bytes": 355319,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

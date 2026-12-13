@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26028",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2017-nd-cp-26028.htm",
+  "fetched_at": "2026-12-13T13:46:33.076790820Z",
+  "page_sha256": "f89bcebc0aead4e5464aaac8169d87211e9188af95ea9035897ad26530511ab6",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "168/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-26027.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2018-03-10",
+  "files": [
+    {
+      "name": "2018_429 + 430_168-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxLnwDWv-HyF2F9mUHScFS4mibeEYXJvEpD5D1IKjRfQLwXM5HLFJJWMTs020DFBDQezQ0oBr1VSjak8LHUvptw~~&file_name=2018_429+%2b+430_168-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_429 + 430_168-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxLnwDWv-HyF2F9mUHScFS5X4S9c2M_Rrt9YMgj_7TKdokDHi8iU1brWGG4LK7-0Kbgy-aILBEq5L1Kd8NsvBmQ~~&file_name=2018_429+%2b+430_168-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/26028/2018_429---430_168-2017-NĐ-CP.doc",
+      "sha256": "64cf64ab6513a50abe63a71aa44600d71eab8d952bae855ed5324c32ad04cc3b",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21524",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2016-tt-bldtbxh-21524.htm",
+  "fetched_at": "2026-12-13T14:43:26.689414914Z",
+  "page_sha256": "ecd17eca2900252ca9a2d0b58b2f93744c6f65345405f0da13d28db16c5ac93a",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2016",
+    "Ngày hiệu lực": "10/12/2016",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "34/2016/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn quản lý lao động, tiền lương đối với Đài Truyền hình Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "34_2016_TT-BLĐTBXH(16027).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlsb06gDbJ9Rd2QjedodUx4QMV1mdngYs42So8PM6adtEN6SqPdZONKkPEeUPyq27&file_name=34_2016_TT-BL%c4%90TBXH(16027).pdf",
+      "path": "raw/congbao/21524/34_2016_TT-BLĐTBXH-16027-.pdf",
+      "sha256": "9a7a6104fa35487d46c472e0ce48f321d348e333639d98a7b178fbbef1921056",
+      "bytes": 307850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28473",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2019-nd-cp-28473.htm",
+  "fetched_at": "2026-12-13T13:36:36.689770916Z",
+  "page_sha256": "745c4a0828ab3f3f633192f310b99635b9a52e90a9a188f8017df3e562c9b21c",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/02/2019",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 07/2017/NĐ-CP ngày 25 tháng 01 năm 2017 của Chính phủ quy định trình tự, thủ tục thực hiện thí điểm cấp thị thực điện tử cho người nước ngoài nhập cảnh Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-28472.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2019-02-28",
+  "files": [
+    {
+      "name": "2019_237 + 238_17-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcsOEJhbEXiigHiJva7AI_G6u1pspMmgHk6CYP02PC8T4gmCA_gN5lYRbef8YxQTswCF-QBUwjqGSjkr_myyBCQ~~&file_name=2019_237+%2b+238_17-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_237 + 238_17-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcsOEJhbEXiigHiJva7AI_JWVaWvUqyilFli8yrHaQ_NEJ6-XleCa4D-4cXm9igiqbcWDqkxnhgIeB1C-HWM0_A~~&file_name=2019_237+%2b+238_17-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28473/2019_237---238_17-2019-NĐ-CP.doc",
+      "sha256": "433d51b377c364b85cba9d512f64c24dcf14dd91eae5af6560c8fbdf796d906d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

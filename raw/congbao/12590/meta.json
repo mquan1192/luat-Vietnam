@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12590",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2014-nd-cp-12590.htm",
+  "fetched_at": "2026-12-13T14:00:31.582302954Z",
+  "page_sha256": "9adc3439d739b7073ae5c04356c26205e6bd226a1b440fc36e2673ac13d7553f",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/08/2014",
+    "Ngày hiệu lực": "15/10/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "82/2014/NĐ-CP",
+    "Trích yếu": "ban hành Quy chế quản lý tài chính của Tập đoàn Điện lực Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-12588.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2014-09-06",
+  "files": [
+    {
+      "name": "2014_803 + 804-82_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReUMFv3mnPKt-1epgDsfgPjhAmJ0KDczV4bNjkkmZSZcPAZ_hWA9XJcBfk6cBndC4&file_name=2014_803+%2b+804-82_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12590/2014_803---804-82_2014_NĐ-CP.pdf",
+      "sha256": "421c8553722614bd7b7392354f91e4f248d369d8492746b0839aebda8c737c55",
+      "bytes": 546053,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

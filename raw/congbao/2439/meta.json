@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2439",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2014-qd-ttg-2439.htm",
+  "fetched_at": "2026-12-13T15:31:08.809614444Z",
+  "page_sha256": "7e6b8fe0be2ec35aa8b7fe8442aa07ec4c88653ebe7e4360b71506dadb1e25d2",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2014/QĐ-TTg",
+    "Trích yếu": "về chế độ bồi dưỡng giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-01_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUlMnntctZRpLOJtUNXDlDuwQnyNyIe0fcCLa3RtRrjucM45ugvMj_-8LB4tajyOi&file_name=2014_107+%2b+108-01_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2439/2014_107---108-01_2014_QĐ-TTg.pdf",
+      "sha256": "3091f7212e3f3b21a32456f00864d559bd222b2895ad96ee0593f02b214b8c78",
+      "bytes": 311345,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

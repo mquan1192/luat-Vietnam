@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10630",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-205-2013-nd-cp-10630.htm",
+  "fetched_at": "2026-12-13T14:58:14.310769472Z",
+  "page_sha256": "e92560a20c7ebeb5d9ea1b1b73f6403d74d743a0d1439024afa79808da55c457",
+  "attrs": {
+    "Công báo": "915 + 916",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "03/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "205/2013/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tập đoàn Điện lực Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/915-916-10628.htm",
+  "cong_bao_title": "Công báo số 915 + 916 ngày 2013-12-21",
+  "files": [
+    {
+      "name": "2013_915 + 916-205_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx-D9DHUGZ4cYL6McDoyXOERqk-XsBIMo8B-vCEUAd8EGC3NwsX9YnLviKRTUnCy2p0dE4kJsyN2r6PRZEIK7lA~~&file_name=2013_915+%2b+916-205_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10630/2013_915---916-205_2013_NĐ-CP.pdf",
+      "sha256": "9696a023b58f70cfccb658470b6aefede962f0ad138f16c58a17e6616bcb3a78",
+      "bytes": 804611,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

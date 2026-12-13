@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3032",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2013-nd-cp-3032.htm",
+  "fetched_at": "2026-12-13T14:23:10.083481950Z",
+  "page_sha256": "60f30fd6f1a0654a9d216a2ed5b6121a393a1462ff0e3475e809f99b8547f79d",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "141/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-141_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQjuGBKi4mQQ3MYXNwqQ2rWCoPVEYdZN0bcAEprZVN7YQeebJS8_gTy9ArKRz1pF&file_name=2013_773+%2b+774-141_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3032/2013_773---774-141_2013_NĐ-CP.pdf",
+      "sha256": "9bec9a61efcfcdde2e30b9a3aefaa11724f3d3c70e02dd8d105dc2ef3e7faf33",
+      "bytes": 357746,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

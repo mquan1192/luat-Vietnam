@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21522",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-2016-qh14-21522.htm",
+  "fetched_at": "2026-12-13T13:59:49.780502544Z",
+  "page_sha256": "05de4c4b254160da8bc4c955824748b95a060cd624b7a2ab5539f14f8696f35d",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "28/2016/QH14",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Nghị quyết số 55/2010/QH12 về miễn, giảm thuế sử dụng đất nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "28_2016_QH14(16025).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJl-BTrph_tVnULoHS1ahNMWijx4MnBSYMGVxxyNmZDI0bQmNIGQwndK4_J77OmS&file_name=28_2016_QH14(16025).pdf",
+      "path": "raw/congbao/21522/28_2016_QH14-16025-.pdf",
+      "sha256": "07524d28c6f8d403665b2dbd48ca1565833bd416c5af8895f766baf27c9a790f",
+      "bytes": 1410475,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

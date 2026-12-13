@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32726",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-144-2020-nd-cp-32726.htm",
+  "fetched_at": "2026-12-13T13:22:25.928385546Z",
+  "page_sha256": "0c83f39cd0eec31a06a790434a0aabf27c681b4de264b09cf365f0553e9b685a",
+  "attrs": {
+    "Công báo": "1201 + 1202",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "144/2020/NĐ-CP",
+    "Trích yếu": "quy định về hoạt động nghệ thuật biểu diễn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1201-1202-32725.htm",
+  "cong_bao_title": "Công báo số 1201 + 1202 ngày 2020-12-27",
+  "files": [
+    {
+      "name": "2020_1201 + 1202_144-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiYPEb_7KG2jxxhVcqWDb5bGN6Mvkd65nWjUb54On_3DseM-Gw36j5GtAKFpvOc5onCjRMGq8VwatwhX1tsRaRw~~&file_name=2020_1201+%2b+1202_144-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1201 + 1202_144-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiYPEb_7KG2jxxhVcqWDb5WwF3ySz1ObSxqJl4NPa71ZQrPlvo7cm9wBtfF4F9PElilpsU9JZ_QmzCWZzAV4TEA~~&file_name=2020_1201+%2b+1202_144-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32726/2020_1201---1202_144-2020-NĐ-CP.doc",
+      "sha256": "d6628af59d7434197255aa6a4260bc33a8b11c0fcc633b511b3f1e5bb9ab93ff",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

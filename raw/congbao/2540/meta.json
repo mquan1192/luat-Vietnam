@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2540",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2013-nd-cp-2540.htm",
+  "fetched_at": "2026-12-13T13:55:54.744890675Z",
+  "page_sha256": "2b188bc175a02678bec510cf914ab6a08ee5b57b53513b21618061337af2a13d",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/05/2013",
+    "Ngày hiệu lực": "09/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "53/2013/NĐ-CP",
+    "Trích yếu": "về thành lập, tổ chức và hoạt động của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-4973.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2013-05-31",
+  "files": [
+    {
+      "name": "2013_291 + 292-53_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREWTqnAiJ-aovoF0JmAoousMWh6nnJCHf6tiMwHGb_xBW7iNxzDSBoR9eDHfS2nnA&file_name=2013_291+%2b+292-53_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2540/2013_291---292-53_2013_NĐ-CP.pdf",
+      "sha256": "e0f05a1388f0c04d336bb3f822a4f54b1937d1ae3cc69e417e7a2fafff017b52",
+      "bytes": 303356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

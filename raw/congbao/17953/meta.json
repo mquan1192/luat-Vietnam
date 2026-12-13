@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17953",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-nq-cp-17953.htm",
+  "fetched_at": "2026-12-13T14:44:15.592022866Z",
+  "page_sha256": "3c5b08594772be6306bb5ac4474b7f81ce8717baead29d3360fdb826e6ab8b1c",
+  "attrs": {
+    "Công báo": "1125+1126",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/11/2015",
+    "Ngày hiệu lực": "04/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11251126-17942.htm",
+  "cong_bao_title": "Công báo số 1125+1126 ngày 2015-11-17",
+  "files": [
+    {
+      "name": "79_NQ-CP(12594).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7V6ffMz6kvuOYnwJ4-3aSnH-N2pZrv1nGzdiQ4s78A1ETT5Y5gIsrB5qhC1_G4tU&file_name=79_NQ-CP(12594).pdf",
+      "path": "raw/congbao/17953/79_NQ-CP-12594-.pdf",
+      "sha256": "b2a522c163d7970626f58a938c38b3df00b52bde43d07dce88e8df10278b5baf",
+      "bytes": 666093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

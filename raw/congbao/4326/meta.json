@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4326",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-192-2013-nd-cp-4326.htm",
+  "fetched_at": "2026-12-13T14:39:50.967023290Z",
+  "page_sha256": "02374137c4f44aceb996fc0feef4583e86275d4e71d89c7b2b1aa4cc61d2f31a",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "192/2013/NĐ-CP",
+    "Trích yếu": "quy định việc xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-10405.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2013-12-12",
+  "files": [
+    {
+      "name": "2013_895 + 896-192_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqBVDxKUJG7JwrAeQLo3jQknVCcXvjijPV41ZvJvLlr-kxJGSXPjHVC67T5egvgjf&file_name=2013_895+%2b+896-192_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4326/2013_895---896-192_2013_NĐ-CP.pdf",
+      "sha256": "1c0d0bb8473e68d9121634eef4fdb2cfc48905501ae4df92c68e12d726e7985b",
+      "bytes": 522511,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

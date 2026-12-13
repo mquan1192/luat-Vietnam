@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33562",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-42-2021-nd-cp-33562.htm",
+  "fetched_at": "2026-12-13T13:18:21.357874038Z",
+  "page_sha256": "225e210c2a8a6742edab3727dc6c0d6f1e219086d8279b44c208b351d39b2f29",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "16/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/2021/NĐ-CP",
+    "Trích yếu": "quy định việc xây dựng Công an xã, thị trấn chính quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-33560.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2021-04-12",
+  "files": [
+    {
+      "name": "2021_527 + 528_42-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5ATzJhBrg7HhbuqTNF6cSyfKEJ9_BnCs5YigeICf2D6yFw7VLi1TPa4QZWrKCNB3xdjNu0lJ9VNMWtTQeL-BKQ~~&file_name=2021_527+%2b+528_42-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_527 + 528_42-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5ATzJhBrg7HhbuqTNF6cS7DTpWo9KPZKzTxbEA5UOA_9h4SLg4dFXyoCzYBHnbs6ipgSgK8mIuwwAGu-p9QnMg~~&file_name=2021_527+%2b+528_42-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33562/2021_527---528_42-2021-NĐ-CP.doc",
+      "sha256": "35c13bca319ad0491464b2125a8088d03e7b70048c0f9645f906cc63fe68a36b",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

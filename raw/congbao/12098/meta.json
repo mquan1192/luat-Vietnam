@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12098",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2014-tt-btc-12098.htm",
+  "fetched_at": "2026-12-13T14:56:33.891124710Z",
+  "page_sha256": "2063aab7e2d88c69aaf14e1faa1ab8ef7f015df4d4e47f462efea92611243549",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/07/2014",
+    "Ngày hiệu lực": "20/08/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "87/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ các trạm thu phí đường Quốc lộ 51."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-12091.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_731 + 732-87_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZeKC_mLLHjMVu916W7i1y5lsouoE6vwWssSOwFIWJBdY_3pNhXH5mS8Nqb_VIx5M&file_name=2014_731+%2b+732-87_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12098/2014_731---732-87_2014_TT-BTC.pdf",
+      "sha256": "41bf2516c1847f08a1f3779b9c812acd3f42a54349fc78673582cd64141d7394",
+      "bytes": 369694,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

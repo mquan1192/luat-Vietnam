@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5559",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-20-2011-ttlt-btp-btnmt-5559.htm",
+  "fetched_at": "2026-12-13T15:38:32.388039873Z",
+  "page_sha256": "53ab6cb330fc48118bfa32e5972351ab42649f8d6f84b647a597bd23f626171c",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "18/11/2011",
+    "Ngày hiệu lực": "15/01/2012",
+    "Người ký": "NGUYỄN MẠNH HIỂN - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "20/2011/TTLT-BTP-BTNMT",
+    "Trích yếu": "hướng dẫn việc đăng ký thế chấp quyền sử dụng đất, tài sản gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-13785.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2011-12-29",
+  "files": [
+    {
+      "name": "2011_655 + 656-20_2011_TTLT-BTP-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7NI1VS9kjglx10GhmP3BcOL58FpikBz_S5Tf-l4cfI_f-LKa0U7J6qKTDEL8Wgno76FHW9Rv4c8n19QTLjbRQ~~&file_name=2011_655+%2b+656-20_2011_TTLT-BTP-BTNMT.pdf",
+      "path": "raw/congbao/5559/2011_655---656-20_2011_TTLT-BTP-BTNMT.pdf",
+      "sha256": "d3bbff4a92be9c514285e8092219356008b6db2d7530d5560f89305801069bec",
+      "bytes": 651259,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

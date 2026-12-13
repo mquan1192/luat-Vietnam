@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7278",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-22-2011-nd-cp-7278.htm",
+  "fetched_at": "2026-12-13T15:24:11.886044426Z",
+  "page_sha256": "e580758252d6f2fc8e048c82f08ce2d7af843e7291915ff7470f7f47b1fe428a",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/04/2011",
+    "Ngày hiệu lực": "19/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/2011/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-9030.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2011-04-16",
+  "files": [
+    {
+      "name": "2011_201 + 202-22_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdg6ylmYRTkzAJKTTEiUi8NfsMNHgMAJBJDMU4vW7kK_qTV0GAYUTt3Xgfi06QeFZ&file_name=2011_201+%2b+202-22_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7278/2011_201---202-22_2011_NĐ-CP.pdf",
+      "sha256": "1cfa158b11654a9dedbdfb2761270f6dc153d61a728dcc8190b39fff7900adc5",
+      "bytes": 275122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

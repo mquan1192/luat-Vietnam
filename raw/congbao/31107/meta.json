@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31107",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2020-nd-cp-31107.htm",
+  "fetched_at": "2026-12-13T13:28:31.189806367Z",
+  "page_sha256": "26f8b751cfc71e124a9eb5c18aaabed562a91e292251b6dd811e6aa6ed9ae531",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "43/2020/NĐ-CP",
+    "Trích yếu": "quy định về thi hành án tử hình bằng hình thức tiêm thuốc độc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-31106.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2020-04-19",
+  "files": [
+    {
+      "name": "2020_385 + 386_43-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUIShSul9iiZsBi2Dwf56XdUm8JFEV4EryYyrPd6RFMCU8m7s1B80Z8Z4OrReg5otDFYHEMvJOzi25lKxAa-09w~~&file_name=2020_385+%2b+386_43-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_385 + 386_43-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUIShSul9iiZsBi2Dwf56XXLWM2RBLSCL9GzgLPMWD9oJtTkJEx0eL4f7ErveLDPMTv6_T168Q8xAv9eIYJgmVA~~&file_name=2020_385+%2b+386_43-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31107/2020_385---386_43-2020-NĐ-CP.doc",
+      "sha256": "e92c11a7186e2c9251a9c348bf48a70a2a896346851bd2ec7eb3453fc0f2f543",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21373",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-157-2016-tt-btc-21373.htm",
+  "fetched_at": "2026-12-13T15:11:52.762898713Z",
+  "page_sha256": "fd7d764e791e76643cf70f1872b6134b8b58a0f7e2f05dab2706f5020460e013",
+  "attrs": {
+    "Công báo": "1209+1210",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "157/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí chứng nhận lãnh sự và hợp pháp hóa lãnh sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12091210-21370.htm",
+  "cong_bao_title": "Công báo số 1209+1210 ngày 2016-11-27",
+  "files": [
+    {
+      "name": "157_2016_TT-BTC(15908).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJDq_LnMitZfzDw9KUZZq2iyQMuqNawWjYC4m9rgpQw7j52EEsVu7mjkvFrwdAcuQ&file_name=157_2016_TT-BTC(15908).pdf",
+      "path": "raw/congbao/21373/157_2016_TT-BTC-15908-.pdf",
+      "sha256": "197df569c8d48e16a782d0d59db48b82bf7fad278993311b8e863c43f709073c",
+      "bytes": 333831,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

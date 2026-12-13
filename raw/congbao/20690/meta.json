@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20690",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2016-nd-cp-20690.htm",
+  "fetched_at": "2026-12-13T14:23:50.259105223Z",
+  "page_sha256": "f8f0b4b22cb440c5144db921673b9ed4814d01b19192931ba9b74983cef34289",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "105/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện hoạt động của tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "105_2016_NĐ-CP(15215).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH4fGcbI7WKe4l34H8c1LZ50mh1x-71IGBx200KoyqZDnw6Hfy78HhjyRZW327vy2&file_name=105_2016_N%c4%90-CP(15215).pdf",
+      "path": "raw/congbao/20690/105_2016_NĐ-CP-15215-.pdf",
+      "sha256": "693ab783fce2db8424caf2ad9ddae8b194f291b936451262782d69fbc3b9e365",
+      "bytes": 399535,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

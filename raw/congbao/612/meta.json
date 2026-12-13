@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "612",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-166-2013-nd-cp-612.htm",
+  "fetched_at": "2026-12-13T13:52:45.349169151Z",
+  "page_sha256": "aa0ac805f048322afbd488672087337c02ecdccc7e927cdc2a6624663ff65754",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "28/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "166/2013/NĐ-CP",
+    "Trích yếu": "quy định về cưỡng chế thi hành quyết định xử phạt vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-9908.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2013-12-03",
+  "files": [
+    {
+      "name": "2013_851 + 852-166_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj0kCfJgUNT8q-Ff37U83IDG2ebp192Fk_75BuOxKPSVSIaGf1FzYD_jsjHFfeh4-&file_name=2013_851+%2b+852-166_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/612/2013_851---852-166_2013_NĐ-CP.pdf",
+      "sha256": "660c16d78f8e26b70562ea1c66dbf6a5f7857900127ce1a5be1b0ecab1715ff4",
+      "bytes": 456954,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

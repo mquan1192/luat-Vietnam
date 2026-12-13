@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13331",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2011-nd-cp-13331.htm",
+  "fetched_at": "2026-12-13T15:26:34.969647746Z",
+  "page_sha256": "dc8f1610ac5b63be6083a42f8ff897e275b85ae1945670f176021e44fa98e81d",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "102/2011/NĐ-CP",
+    "Trích yếu": "về bảo hiểm trách nhiệm trong khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-13330.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2011-11-24",
+  "files": [
+    {
+      "name": "2011_597 + 598-102_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK4fRMW3FBX90sG-D9jAKRo7La76YkmaiJi2mc8A5NRVld0tRNGnW1qtEhACjUoXQXckgYg0EzX97I2T2SbAuqg~~&file_name=2011_597+%2b+598-102_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13331/2011_597---598-102_2011_NĐ-CP.pdf",
+      "sha256": "09883e66af304339f3caebf95b0711e1441ce7a01123a69a1c07b8d9446633bb",
+      "bytes": 248934,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

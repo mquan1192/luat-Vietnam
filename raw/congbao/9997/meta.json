@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9997",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2014-nd-cp-9997.htm",
+  "fetched_at": "2026-12-13T14:28:10.662342694Z",
+  "page_sha256": "2cdd4ef33097f57c3d93aade9512110e0d512ad8e96bf62e034ef6b5429aa784",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "107/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 171/2013/NĐ-CP ngày 13 tháng 11 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-14827.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2014-11-30",
+  "files": [
+    {
+      "name": "2014_1019+1020-107_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd8pEC3HRpjr5Q95HWBx_OeYjtHu3AKvfFHJ3OTnksy1K2TePAoj50GSE8gnuTOlmHBFJHvV8nWesgX1pxN0RkQ~~&file_name=2014_1019%2b1020-107_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9997/2014_1019-1020-107_2014_NĐ-CP.pdf",
+      "sha256": "356f77b990ba7c622e89bed82b30e222f99dc46466755c64ee9751222d55b774",
+      "bytes": 393440,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

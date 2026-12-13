@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10675",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-174-2013-tt-btc-10675.htm",
+  "fetched_at": "2026-12-13T15:33:47.752349386Z",
+  "page_sha256": "7571091107e02cfe285dee50ae3e6990103dae8c7b458ad44624da35a96af53b",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "174/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí tham quan Bảo tàng Mỹ thuật Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-10666.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2013-12-17",
+  "files": [
+    {
+      "name": "2013_907 + 908-174_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB20DyZqQU7hHf60WRbWTqxVWR_fq0Zzd8tMRV4VzFHj77VL3IDt-DLeppWt0g09c4Kr7SJPoqO1lPinbZOJxWQ~~&file_name=2013_907+%2b+908-174_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10675/2013_907---908-174_2013_TT-BTC.pdf",
+      "sha256": "f0c3c95c9de9a8d53147f64780398396e85dec3e98f124cf12f3246617de3e6a",
+      "bytes": 343605,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

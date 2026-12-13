@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21770",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-294-2016-tt-btc-21770.htm",
+  "fetched_at": "2026-12-13T15:08:03.368441216Z",
+  "page_sha256": "e7fa85f09d20c7b001e860ea4acb3d40cc97d983f6a7c31db83f5b71681c79e1",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "294/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí khai thác và sử dụng dữ liệu tài nguyên, môi trường biển và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-21763.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "294_2016_TT-BTC(16255).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLGjyHGrxbHNrH7fS0tnCcWp3STchvtWxAfKjpLRJPS1XLpTi8fjQQnm2wJAp8rxF&file_name=294_2016_TT-BTC(16255).pdf",
+      "path": "raw/congbao/21770/294_2016_TT-BTC-16255-.pdf",
+      "sha256": "1686dc139b3df6380bb1eb878313c9001a52c128633265bab8b0560b78240499",
+      "bytes": 771478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

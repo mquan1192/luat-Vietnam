@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32212",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2020-nd-cp-32212.htm",
+  "fetched_at": "2026-12-13T13:23:52.320800802Z",
+  "page_sha256": "8bba696501d4b1fd508d5509f86e4817b86db9771fdcff7145570d55c4f9b77c",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "119/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong hoạt động báo chí, hoạt động xuất bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-32211.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2020-10-18",
+  "files": [
+    {
+      "name": "2020_961 + 962_119-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYV96oplNZZTSbpAmu8Tced8xCnAHOQGITKc1w2uqKT7tbdpOukn-3J4t62p4zRxQiW9kWaw6Qc-8uQ4om4-kQA~~&file_name=2020_961+%2b+962_119-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_961 + 962_119-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYV96oplNZZTSbpAmu8Tcec_TJQhDl9KLKEjAkOIuHP2tqJFS4WOQSTuYYlxiC5icfSh_D26Ezq1Nx19ixBHp9A~~&file_name=2020_961+%2b+962_119-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32212/2020_961---962_119-2020-NĐ-CP.doc",
+      "sha256": "7ce6d6a43333a10d9643436d11ecfe633627d2af25107582e6ecedbeb62cb3be",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

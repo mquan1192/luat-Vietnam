@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19040",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-btc-19040.htm",
+  "fetched_at": "2026-12-13T14:41:46.018822776Z",
+  "page_sha256": "54c54051a15fb1aa0eaa8aeb8bdd62b78ad0f17087c1e0840912bda208624121",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2016",
+    "Ngày hiệu lực": "07/03/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "18/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 35/2015/NĐ-CP ngày 13 tháng 4 năm 2015 của Chính phủ về quản lý, sử dụng đất trồng lúa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-19034.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2016-02-16",
+  "files": [
+    {
+      "name": "18_2016_TT-BTC(13601).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ1xjmbU4_MiyW2dXECqQx2VyXWGf2cR15NGxg6hwC3e8QYiuqj0O9ZFhZ1GABWTW&file_name=18_2016_TT-BTC(13601).pdf",
+      "path": "raw/congbao/19040/18_2016_TT-BTC-13601-.pdf",
+      "sha256": "36d79db8303d787a373dba79b6a7212e8629dd331dc3781ed0101af391f6076c",
+      "bytes": 296442,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

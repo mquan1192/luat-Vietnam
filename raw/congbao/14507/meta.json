@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14507",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-btc-14507.htm",
+  "fetched_at": "2026-12-13T15:35:37.751060542Z",
+  "page_sha256": "b436a9b71caad7efdbb69851514ec66a42fc11113effca7fad86985bd7f92378",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2012",
+    "Ngày hiệu lực": "07/02/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "14/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ đường cao tốc thành phố Hồ Chí Minh - Trung Lương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-14495.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2012-02-19",
+  "files": [
+    {
+      "name": "2012_163 + 164-14_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNCRUw-QngKpRufkCZ1G_N9r6JA51qznLHIs0CS2mDVpNBF8rNLOCwlIbt4wgvVCF&file_name=2012_163+%2b+164-14_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14507/2012_163---164-14_2012_TT-BTC.pdf",
+      "sha256": "152e4c8771b88164c0ef4c7a1edf879ee855c5ede612cc62ee4eaf17d9f02884",
+      "bytes": 259950,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20431",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2016-nd-cp-20431.htm",
+  "fetched_at": "2026-12-13T14:24:41.969238784Z",
+  "page_sha256": "d844f753258dbe6b17e60e3ce717a9e989fffdbd198c0846a258c2944ad66359",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "99/2016/NĐ-CP",
+    "Trích yếu": "về quản lý và sử dụng con dấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-20425.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "99_2016_NĐ-CP(14984).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdVrCNoywQJ_rgYRhZV0RRtOE5ISLzla7JuPSsgHiJutu2gRhZbxWct_Dis0GqlEk&file_name=99_2016_N%c4%90-CP(14984).pdf",
+      "path": "raw/congbao/20431/99_2016_NĐ-CP-14984-.pdf",
+      "sha256": "a69d477c96f4046143d821aa4da81410b4df8dfabec15118450352be239df6e1",
+      "bytes": 1374645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27069",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2018-nd-cp-27069.htm",
+  "fetched_at": "2026-12-13T13:41:10.578381353Z",
+  "page_sha256": "2c3bc0edc6d896790ceb790baef7ca4a3cbe21c4c8507ec547fa0c63c4f2a24c",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/08/2018",
+    "Ngày hiệu lực": "08/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "105/2018/NĐ-CP",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-27067.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2018-08-19",
+  "files": [
+    {
+      "name": "2018_857 + 858_105-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLkqBSacreaa4iVDBHT6rDm-SErdi6lOorILp7yv2Ma1CedN8u0ur_uC2cXFBTVkJQYG3v1GuRgFyIFSTXFqESw~~&file_name=2018_857+%2b+858_105-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_857 + 858_105-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLkqBSacreaa4iVDBHT6rDjCO2UYs9X2vp2rjmhRcM7Qw5exgNPCLooWSx1UnDYRemzhKTYdEa4YNzvKdL-rhlQ~~&file_name=2018_857+%2b+858_105-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27069/2018_857---858_105-2018-NĐ-CP.doc",
+      "sha256": "7d1f01fb23ff3807cf4c9b358d2b1bb54ae41523b95ac910e85b9ff39a9bb60d",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

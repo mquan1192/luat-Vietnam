@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2012-nd-cp-2904.htm",
+  "fetched_at": "2026-12-13T15:23:24.781632317Z",
+  "page_sha256": "3b767ec3a26962296073e5eca86860873895192c8d1f322b8d243dfe37075542",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/05/2012",
+    "Ngày hiệu lực": "26/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/2012/NĐ-CP",
+    "Trích yếu": "về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-15825.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2012-05-11",
+  "files": [
+    {
+      "name": "2012_363 + 364-40_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHhxdbzenMoeof4MLNOQp8xiLX4XXvBX8kyZ-fWVN58gQXz4yc5Fq1pu_8OFvdjnN&file_name=2012_363+%2b+364-40_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2904/2012_363---364-40_2012_NĐ-CP.pdf",
+      "sha256": "6e85bda017fca109485222b9cbab109677984ab6d860b9d6275ba11e397564cf",
+      "bytes": 267673,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

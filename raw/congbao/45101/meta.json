@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45101",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-144-2025-nd-cp-45101.htm",
+  "fetched_at": "2026-12-13T12:38:23.021574431Z",
+  "page_sha256": "c1d4c51e655fcdab6729e13a5ce71a6d8db005a1d817c51f3398e39fe4817c77",
+  "attrs": {
+    "Công báo": "797 + 798 , 799 + 800",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "144/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân quyền, phân cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-45100.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_797 + 798_144-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYjiQ9REgdv11UPkKYDt6uRhUhyBrMPE3XmaffkiiYZlSbpNfMTJ4TcC6KqpcjeaLUrNCBSbAXPi-l9jx6oZ_5A~~&file_name=2025_797+%2b+798_144-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_797 + 798_144-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYjiQ9REgdv11UPkKYDt6uVTSFwc2yEBUw_NjV_RMlaR_rAqmxq1jC66s9vaV0xVqKdScqRZsZ_9XTY0xWOa4YQ~~&file_name=2025_797+%2b+798_144-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45101/2025_797---798_144-2025-NĐ-CP.doc",
+      "sha256": "a34d7d90fbbcdccd8842e1800fcc03e5ee91c028b6dac38894fa8aac8eeb5000",
+      "bytes": 1540096,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_799 + 800_144-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYjiQ9REgdv11UPkKYDt6udvVHiR28C8eAdLYvQk4osiClrbPNWpRntw-tU9dAdOhagUgfIRwjNqEocReV99dFA~~&file_name=2025_799+%2b+800_144-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_799 + 800_144-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYjiQ9REgdv11UPkKYDt6uSbpLZ0t6OpvL_xadVAtxJwukEkH51GE2VgYRD3lXjHe9HgQ3jXoqd7ba6j-Y2LHfg~~&file_name=2025_799+%2b+800_144-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45101/2025_799---800_144-2025-NĐ-CP.doc",
+      "sha256": "1ba2b7c22f97af7f4f377fbb81d89377088fd6529d928047ca10dd76d97616d6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

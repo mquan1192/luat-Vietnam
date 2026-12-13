@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10952",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-btp-10952.htm",
+  "fetched_at": "2026-12-13T15:28:23.872414667Z",
+  "page_sha256": "1abe6ac12f8c1ed59f685cb808e60ca3e4e1132b2dad489b08642d96c40eb03e",
+  "attrs": {
+    "Công báo": "669 + 670",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2012",
+    "Ngày hiệu lực": "25/12/2012",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "12/2012/TT-BTP",
+    "Trích yếu": "ban hành một số biểu mẫu về tổ chức và hoạt động trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/669-670-17198.htm",
+  "cong_bao_title": "Công báo số 669 + 670 ngày 2012-11-28",
+  "files": [
+    {
+      "name": "2012_669 + 670-12_2012_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR84btXQLTCvtt5laapl2ZtyJhPMlUNSQv6KYRlwXJZtLPuX5zVOOCNfIxWvkKSYe_RFF8QhjriRybLFI5j73_3w~~&file_name=2012_669+%2b+670-12_2012_TT-BTP.pdf",
+      "path": "raw/congbao/10952/2012_669---670-12_2012_TT-BTP.pdf",
+      "sha256": "6a1389ccae09486325eef9f8059581b531449a69c6d5d65dd377622e0944677e",
+      "bytes": 671691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19344",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2016-tt-btc-19344.htm",
+  "fetched_at": "2026-12-13T14:21:16.211567810Z",
+  "page_sha256": "0f151cc2e8008283c69bdb93749bfe979b3c76a507d582b9fc4178319d1fc310",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/03/2016",
+    "Ngày hiệu lực": "18/03/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "48/2016/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng xăng, dầu thuộc nhóm 27.10 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-19333.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2016-04-04",
+  "files": [
+    {
+      "name": "48_2016_TT-BTC(13884).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrDa9E5LamlmawHLqSlN4I3D1fsP27cU04QH0wgn03IV7o7MFEn8Bh7TaE9D5O00A&file_name=48_2016_TT-BTC(13884).pdf",
+      "path": "raw/congbao/19344/48_2016_TT-BTC-13884-.pdf",
+      "sha256": "3440b272c57af3d073dea78e8a820cef2c1fb4e5bab160023b4e88e6a3363d9d",
+      "bytes": 339051,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

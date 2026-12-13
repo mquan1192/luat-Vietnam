@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29980",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2019-nd-cp-29980.htm",
+  "fetched_at": "2026-12-13T13:31:23.361502434Z",
+  "page_sha256": "8fba1223a05150de8ae5a82dad85fe8f27e85629363d385cdfe3854efdcc7d48",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "14/11/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "87/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 116/2013/NĐ-CP ngày 04 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-29977.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2019-11-28",
+  "files": [
+    {
+      "name": "2019_913 + 914_87-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe6p2O6D5q_YBY53bzJxe1iIdEfuf2w-pL75ItDU5hq0Ta5P4N8iirTWavJPtqLgTYyCdnDZlOH_5gFFBfIHuGQ~~&file_name=2019_913+%2b+914_87-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_913 + 914_87-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe6p2O6D5q_YBY53bzJxe1gjYyQ354LRIs0TfP81UohvVzfSSWgOpGs-_hoRF8LB9jR0ABmwZvY1O2ntjrKaOog~~&file_name=2019_913+%2b+914_87-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29980/2019_913---914_87-2019-NĐ-CP.doc",
+      "sha256": "87ab39707461733b7d04d35e985044c6d60331a1e2c04e87005a5f4e3fdecc0a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

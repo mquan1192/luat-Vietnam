@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29995",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2019-nd-cp-29995.htm",
+  "fetched_at": "2026-12-13T13:31:09.156873963Z",
+  "page_sha256": "7f7ba84161fe603deb78c069258e5865044178971b170e8a5057f6dad816aa27",
+  "attrs": {
+    "Công báo": "919 + 920",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "90/2019/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc theo hợp đồng lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/919-920-29994.htm",
+  "cong_bao_title": "Công báo số 919 + 920 ngày 2019-12-01",
+  "files": [
+    {
+      "name": "2019_919 + 920_90-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsOaYmSJQ83fYf27nt0JLKpK4iZuEwpa4o3_qA_T45r07m1WXGKcZaBdPmNOvdmkLeK6tabWuhfrhiIHrV5q_TA~~&file_name=2019_919+%2b+920_90-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_919 + 920_90-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsOaYmSJQ83fYf27nt0JLKv8pkn3Uk_YBsce49vhFgwW0lSoicD6XhH4ZJNlj75BiMosP2qXXBXcNNB7HWVvzug~~&file_name=2019_919+%2b+920_90-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29995/2019_919---920_90-2019-NĐ-CP.doc",
+      "sha256": "702d203b77a4ec2bdb1472e167e27b4dbaceb1e0711d1797bb05b4e0e1a1b793",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

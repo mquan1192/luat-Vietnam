@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9560",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2012-nd-cp-9560.htm",
+  "fetched_at": "2026-12-13T15:01:55.026957863Z",
+  "page_sha256": "546929e22315b4b3e4f87f4e372e597d468c5fd0c5ab717fcf9abaee211fb633",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/04/2012",
+    "Ngày hiệu lực": "20/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/2012/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực thể dục, thể thao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-15793.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2012-05-01",
+  "files": [
+    {
+      "name": "2012_357 + 358-37_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJYDfywkgfKf6l689GoutauF5tgvofalTYqGbivNk6DZyBk8GssyNLQdMehFb0Cgc&file_name=2012_357+%2b+358-37_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9560/2012_357---358-37_2012_NĐ-CP.pdf",
+      "sha256": "e81ae810826bffb0abd1664a2fd7e9b2ba13398549e00ab7922d70d60858efdb",
+      "bytes": 420839,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

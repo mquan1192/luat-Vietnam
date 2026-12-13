@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46543",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-282-2025-nd-cp-46543.htm",
+  "fetched_at": "2026-12-13T12:29:55.361877322Z",
+  "page_sha256": "d29e97d4fb6e8e4318cbcb66ef0d94b547748f91ccf7bd8c1dfdb9f3cf0c8136",
+  "attrs": {
+    "Công báo": "1583 + 1584",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "282/2025/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1583-1584-46542.htm",
+  "cong_bao_title": "Công báo số 1583 + 1584 ngày 2025-11-17",
+  "files": [
+    {
+      "name": "2025_1583 + 1584_282-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfIy3OaWmMFnkZ5CdeXoBDZ4CXCseSaXkhuUaRJKv672Wx1jfVeAWSrpDNblFHeJU8Qkv4ZHtNmidt0r3MUnClw~~&file_name=2025_1583+%2b+1584_282-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1583 + 1584_282-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfIy3OaWmMFnkZ5CdeXoBDcVYebpqHws-uAggYFnzGoqBwYPo40qvQxwOOcBvHOfNGmwOB6j6jRceH33Z8Q9Eag~~&file_name=2025_1583+%2b+1584_282-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46543/2025_1583---1584_282-2025-NĐ-CP.doc",
+      "sha256": "e42ca4bff62595938ae98020336007d162a97473ae15d3e584f7dec64bcfbb92",
+      "bytes": 613376,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45740",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-212-2025-nd-cp-45740.htm",
+  "fetched_at": "2026-12-13T12:34:43.490401814Z",
+  "page_sha256": "1ef96c6c734172e1c9dcee860ded83be691edbf87a4cbf3b5058f43d4fd0f775",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/07/2025",
+    "Ngày hiệu lực": "25/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "212/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết hoạt động đầu tư từ quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-45737.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2025-08-10",
+  "files": [
+    {
+      "name": "2025_1053 + 1054_212-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSvTIgbMAd__JB8V6hNCn9u3fM-YgvJZaPmh_RHC0kEC8vScvvSjmOkSa92_fDUxCQ7J1eRInsUvqwpJ79fW6Q~~&file_name=2025_1053+%2b+1054_212-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1053 + 1054_212-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSvTIgbMAd__JB8V6hNCn3XwFMkWnf8Cxwv-ZwTPqO5Ejflcsmr2Mq4FLgKhvT78T9X-Z9ht1mVD83tW8zsefw~~&file_name=2025_1053+%2b+1054_212-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45740/2025_1053---1054_212-2025-NĐ-CP.doc",
+      "sha256": "35d3fd0ec42d600341b0f63c50b679b0d190b16f5279a955e422fae5b5f49603",
+      "bytes": 344064,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470550",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-363-2026-nd-cp-470550.htm",
+  "fetched_at": "2026-12-13T12:08:41.142957022Z",
+  "page_sha256": "f68ecde498c506537c360a7e58215d735829c4ddeab132447a877c6cdaabd976",
+  "attrs": {
+    "Công báo": "530",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/09/2026",
+    "Ngày hiệu lực": "11/11/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "363/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực dữ liệu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/530-47498.htm",
+  "cong_bao_title": "Công báo số 530 ngày 2026-10-02",
+  "files": [
+    {
+      "name": "2026_530_363/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1B41R9tYlSWFAkcGYTTiGhr6pJAtvE24mnm9QZEEpcT_42SF0UYdo45OaSGOsfRULfzIvsRkF0kbpYBl3VYsDQ~~&file_name=2026_530_363%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470550/2026_530_363-2026-NĐ-CP.docx",
+      "sha256": "8460fa42f5f6c09050c3d82fe5b42da8a8d66b5aac8739dd6bc4907c2a6775b6",
+      "bytes": 95623,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_530_363/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1B41R9tYlSWFAkcGYTTiGqZLZftEEnNNz4cd4peUbMQzoGmgA2SLmfUTEZR6sBcUSP5ZhSw4PkFmwNCAY2R4bQ~~&file_name=2026_530_363%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

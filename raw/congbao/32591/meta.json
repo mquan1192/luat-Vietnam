@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32591",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-138-2020-nd-cp-32591.htm",
+  "fetched_at": "2026-12-13T13:22:41.963647842Z",
+  "page_sha256": "e02a73316a4048224d23724dfd5b643e1c612e8aa4c200330819d411a11c92f5",
+  "attrs": {
+    "Công báo": "1155 + 1156",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "138/2020/NĐ-CP",
+    "Trích yếu": "quy định về tuyển dụng, sử dụng và quản lý công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1155-1156-32590.htm",
+  "cong_bao_title": "Công báo số 1155 + 1156 ngày 2020-12-15",
+  "files": [
+    {
+      "name": "2020_1155 + 1156_138-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBdmWuTTIaI17t5ixeLA0_H2cD4P0ML_tvr06P2oVo8luVQ7ZewH2TSrQBS6Wpz293RhI_q7JUHxjFaVy0OBHbg~~&file_name=2020_1155+%2b+1156_138-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1155 + 1156_138-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBdmWuTTIaI17t5ixeLA0_KvXPHI5-H_xAkdePby9ps82Wcp1rSlNV9qrXAEs3FoXRmcwKrFVSCxljpGpc5k8VA~~&file_name=2020_1155+%2b+1156_138-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32591/2020_1155---1156_138-2020-NĐ-CP.doc",
+      "sha256": "be0fc1bc75f59243a3ed11fa75f20e51d59f7f501c12760c3a952dde17d98f50",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

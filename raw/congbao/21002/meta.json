@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21002",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2016-qd-ttg-21002.htm",
+  "fetched_at": "2026-12-13T14:34:18.181843469Z",
+  "page_sha256": "c0637e3151459e5443c9047864464059d4e6bae419a745182710f0872773251a",
+  "attrs": {
+    "Công báo": "1071+1072",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/09/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/2016/QĐ-TTg",
+    "Trích yếu": "về việc mở rộng Khu kinh tế cửa khẩu Lào Cai, tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10711072-20991.htm",
+  "cong_bao_title": "Công báo số 1071+1072 ngày 2016-10-05",
+  "files": [
+    {
+      "name": "40_2016_QĐ-TTg(15523).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Qvji7mM3MyVHozMu9IgxZzw0bmi_7heAgFPFuxGB3qVJqfAkpK415RPsStv9k4Q&file_name=40_2016_Q%c4%90-TTg(15523).pdf",
+      "path": "raw/congbao/21002/40_2016_QĐ-TTg-15523-.pdf",
+      "sha256": "808cc81292c6201c5cab0dc7b0c074faf2e26bd779e5b8bb83015a1dc671a573",
+      "bytes": 292810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

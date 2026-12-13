@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2427",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2013-nd-cp-2427.htm",
+  "fetched_at": "2026-12-13T13:53:14.807486516Z",
+  "page_sha256": "8241175b7b9d78e2419fe85515f9ef2d560cf608ad2bf361d0b052ed04f5c469",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/02/2013",
+    "Ngày hiệu lực": "20/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2013/NĐ-CP",
+    "Trích yếu": "quy định chức năng , nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-2859.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2013-03-09",
+  "files": [
+    {
+      "name": "2013_139 + 140-20_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmzj30k2CkoAsHSUQ_jshx1NK9BMXGAAtAG3oGuYhUa_fjvCRqnUWo614r7__zero&file_name=2013_139+%2b+140-20_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2427/2013_139---140-20_2013_NĐ-CP.pdf",
+      "sha256": "6b17f05ac8d2dafbe7cd1a0a2a0a2ac2a81da360f4ab495b801f0be168de15fd",
+      "bytes": 269129,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

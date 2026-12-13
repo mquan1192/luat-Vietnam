@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10648",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-160-2013-tt-btc-10648.htm",
+  "fetched_at": "2026-12-13T15:05:59.629032916Z",
+  "page_sha256": "b627ba82a36715d6bec57f464c3cc0afaefeffe0d9688114a4b944ece1b37f00",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "160/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn việc in, phát hành, quản lý và sử dụng tem đối với sản phẩm rượu nhập khẩu và rượu sản xuất để tiêu thụ trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-10645.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2013-12-19",
+  "files": [
+    {
+      "name": "2013_911 + 912-160_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZbiu0FaqTfrU-SXNCySwyfnepBOYgbL2PCMF23pfckeOxpATl3j7KYnV787LchRXMoc2RO7vDvST_xEIXHTRpg~~&file_name=2013_911+%2b+912-160_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10648/2013_911---912-160_2013_TT-BTC.pdf",
+      "sha256": "fc8d5a74e64d8d385e43890377cbd4b37425e172f8a709d92162087ac66c73cd",
+      "bytes": 988054,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

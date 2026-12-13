@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-203-2016-tt-btc-21537.htm",
+  "fetched_at": "2026-12-13T15:10:28.932584839Z",
+  "page_sha256": "3fd4600194fc42c42af9486cd56806dbca2bed6a1b7b6017fe001049276963df",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "203/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý phí thực hiện ủy thác tư pháp về dân sự có yếu tố nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "203_2016_TT-BTC(16044).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbjdT-19J9KRSUJsm1subVgQPLMJvRXpDnsOBHBUv6op_NUMBleDmlwD3MpZSF_z_&file_name=203_2016_TT-BTC(16044).pdf",
+      "path": "raw/congbao/21537/203_2016_TT-BTC-16044-.pdf",
+      "sha256": "3db3ceb4ba5c3907d4fc19afaeb5ac39a7977325b12c1ea61a3e818c380014e2",
+      "bytes": 270221,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7152",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2013-nd-cp-7152.htm",
+  "fetched_at": "2026-12-13T14:35:48.573606572Z",
+  "page_sha256": "22c7d331ba8afb6b744f875fce239b887d3b8054afedb6a08b1e05d6496eca7e",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/07/2013",
+    "Ngày hiệu lực": "30/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "84/2013/NĐ-CP",
+    "Trích yếu": "quy định về phát triển và quản lý nhà ở tái định cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-7151.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2013-08-08",
+  "files": [
+    {
+      "name": "2013_465 + 466-84_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnhjJfSqoWHxplN-vrB1pSSzKeSq6tmMynbK0WQc58ikqBPQB5XVhkTh7ZO1PYd9j&file_name=2013_465+%2b+466-84_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7152/2013_465---466-84_2013_NĐ-CP.pdf",
+      "sha256": "c2866743c4e0b7642e83ed6acd9e7b79be0b349b9b77fe075a3877af9bb023ad",
+      "bytes": 423152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

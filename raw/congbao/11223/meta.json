@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11223",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-2011-qh13-11223.htm",
+  "fetched_at": "2026-12-13T15:23:52.070615080Z",
+  "page_sha256": "609c8be427ea455543be5d613b3bf780413495783d7c09b0f3e60e0c978cd316",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2011",
+    "Ngày hiệu lực": "10/11/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "14/2011/QH13",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-13591.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2011-12-04",
+  "files": [
+    {
+      "name": "2011_611 + 612-14_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW_LviIM9s-3Gjugtndqj56OfDQcHjXBqk0X2BS9rp4qkQ5_8lBIJXSnelBOQTz-0&file_name=2011_611+%2b+612-14_2011_QH13.pdf",
+      "path": "raw/congbao/11223/2011_611---612-14_2011_QH13.pdf",
+      "sha256": "6f20bce40acbaaa986dad4f54d4b83fd626154c9a56a23e4a6516a2c57cc21b5",
+      "bytes": 319840,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

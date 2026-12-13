@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1582",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-bnnptnt-1582.htm",
+  "fetched_at": "2026-12-13T15:26:53.530448256Z",
+  "page_sha256": "1cb9c13934b2c6e064a71ae8e112f109aade2be5efcd0313c91186e696a374e5",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2013",
+    "Ngày hiệu lực": "25/02/2013",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "03/2013/TT-BNNPTNT",
+    "Trích yếu": "về quản lý thuốc bảo vệ thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1570.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2013-01-31",
+  "files": [
+    {
+      "name": "2013_69 + 70-03_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOFSlZgMkPjEdyCoR8O5Uu46wMq1DsBIy0JXG6v9RkMQs-Z1k1745txD40pnA5Uw&file_name=2013_69+%2b+70-03_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1582/2013_69---70-03_2013_TT-BNNPTNT.pdf",
+      "sha256": "efb6ced52f8fe571e4c9d7019cda447181c633fc632ee639f46d6ce59af6ca77",
+      "bytes": 1430132,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

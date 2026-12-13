@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4365",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2010-nd-cp-4365.htm",
+  "fetched_at": "2026-12-13T15:06:50.591928149Z",
+  "page_sha256": "237ee7c90eb2461d5f3d6f86f555b0c48f6bbf7c8f9bf99f1681250dad5dea33",
+  "attrs": {
+    "Công báo": "624 + 625",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/10/2010",
+    "Ngày hiệu lực": "15/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "105/2010/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về hoạt động kinh doanh xổ số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/624-625-4363.htm",
+  "cong_bao_title": "Công báo số 624 + 625 ngày 2010-11-10",
+  "files": [
+    {
+      "name": "2010_624 + 625-105_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI1QRwhAc0FusIZTFvyPjVplK7izf23N0oUF3HNDasUgIgp7BzubJCiIpYL50gyaB&file_name=2010_624+%2b+625-105_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4365/2010_624---625-105_2010_NĐ-CP.pdf",
+      "sha256": "0da2c040b3a0194407d0d6a6527376080ac9d8d9a575d2b5d71539e860a95b7b",
+      "bytes": 414259,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

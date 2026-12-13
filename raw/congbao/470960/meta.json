@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470960",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-405-2026-nd-cp-470960.htm",
+  "fetched_at": "2026-12-13T12:07:02.496554232Z",
+  "page_sha256": "b15dbb5cd3feb0e268555078a305aaa3ed6f1feadf9528a7bf78eb3ee0239a07",
+  "attrs": {
+    "Công báo": "587",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/11/2026",
+    "Ngày hiệu lực": "11/11/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "405/2026/NĐ-CP",
+    "Trích yếu": "Về quản lý, sử dụng biên chế công chức"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-47614.htm",
+  "cong_bao_title": "Công báo số 587 ngày 2026-11-26",
+  "files": [
+    {
+      "name": "2026_587_405/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBxmUCprvGc52sIk9gXztOyaFeEcUSfULyAHSxuNWODfiZVrG4N9p5iVNIqMsBNHM0tyLOPM7ZxI7hmU1J1xzOw~~&file_name=2026_587_405%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470960/2026_587_405-2026-NĐ-CP.docx",
+      "sha256": "4f82f1888b663d2a849fea0c0c2904f5c9d2dbeaa03b3569187dedaa7b1754a4",
+      "bytes": 89796,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_587_405/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBxmUCprvGc52sIk9gXztO7Ic6LGavYDfV-4XIHbtbBPzj59hwWnawC9JPFex2kJkNQopaykB88rpdip2A-sZHQ~~&file_name=2026_587_405%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

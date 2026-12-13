@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "9848",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btc-9848.htm",
+  "fetched_at": "2026-12-13T14:19:46.708157699Z",
+  "page_sha256": "b471504874b451c1498d0a2398bf1a2f9280dae0e976ba3d0651b04b6e87edc8",
+  "attrs": {
+    "Công báo": "489 + 490 , 491 + 492 , 493 + 494 , 495 + 496 , 497 + 498",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2015",
+    "Ngày hiệu lực": "14/02/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "25/2015/TT-BTC",
+    "Trích yếu": "ban hành Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Đối tác kinh tế Việt Nam - Nhật Bản giai đoạn 2015 - 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-9845.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2015-04-15",
+  "files": [
+    {
+      "name": "2015_489 + 490-25_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGMC9UzgV0RhqPQavGhYH7U2gOL6g_WhxEEzSrF0RDPUym02kUo-h1Qi9GI3WPGbz&file_name=2015_489+%2b+490-25_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9848/2015_489---490-25_2015_TT-BTC.pdf",
+      "sha256": "9d463dbf460445dff4c4fb066edb6b79ea260a66406aaa1aabfcfb39af9c6375",
+      "bytes": 74287576,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_491 + 492-25_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe5dxCZZ6NjrcamQFZ58oNpxowpF6B50RXZkOJUZcYyItrqhs3FvUoLFEMVtFzD8n&file_name=2015_491+%2b+492-25_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9848/2015_491---492-25_2015_TT-BTC.pdf",
+      "sha256": "cf1c99e29d75777b76038877afac78b14940705ecac69ec8ec2545f7463b340b",
+      "bytes": 36553548,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_493 + 494-25_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxJYJ73cjZcGasLBM4u2WyotJN7UMkCKhEwFgJzy2ooXQ1K3oZGuloTcYMJrk3Tq&file_name=2015_493+%2b+494-25_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9848/2015_493---494-25_2015_TT-BTC.pdf",
+      "sha256": "35ba66e74cf65ddf1591955bb2ebd5a3f61a07e5dba186d7a070639ecb84f504",
+      "bytes": 87499163,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_495 + 496-25_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhAF7I0lohbvftw_7HWTSe4ajbc95_CLPBNrGX-5M7SZ6wuezxm4fKFehsB4woOYz&file_name=2015_495+%2b+496-25_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9848/2015_495---496-25_2015_TT-BTC.pdf",
+      "sha256": "a4f6a8727d71087e3bed83a7d2ac47ecb34f3527b7c383c7ca218b9f65a8c3a1",
+      "bytes": 92120331,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_497 + 498-25_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1ASuEJsBa13CfYITnphBjXabeFsW1pEOFTQZaCgNxyY52Ib6-8OfDLMI0DPraWZ_&file_name=2015_497+%2b+498-25_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9848/2015_497---498-25_2015_TT-BTC.pdf",
+      "sha256": "a4761796f9913afc8b86d8eeec2e2f8f4511a94e3e495ee03fcb46d9c727e8c2",
+      "bytes": 81162675,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

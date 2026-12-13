@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20019",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-64-2016-nd-cp-20019.htm",
+  "fetched_at": "2026-12-13T14:26:47.331132453Z",
+  "page_sha256": "2ca57dc66022e7a4e5d465672169c046847907cf4c585f0c831828bd6b82ae87",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "64/2016/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-20015.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "64_2016_NĐ-CP(14489).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvgYmsH4CWT-XUGPdkT7OLJYTgcg8dSh58fu3skXoBQ5GuIDBrcOKIM2jEtaOm4A&file_name=64_2016_N%c4%90-CP(14489).pdf",
+      "path": "raw/congbao/20019/64_2016_NĐ-CP-14489-.pdf",
+      "sha256": "7ace25fa4cf00da99912b3ffc2170a422684eb617e611a56c53cc24acc92e980",
+      "bytes": 921508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

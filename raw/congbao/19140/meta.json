@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2016-tt-btc-19140.htm",
+  "fetched_at": "2026-12-13T14:34:29.734120116Z",
+  "page_sha256": "f90aa3e2882fedc3f9dc0a16ae7bda44bc2f57a40cbc53ae9fec006c40065295",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2016",
+    "Ngày hiệu lực": "20/03/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "20/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện cơ chế quản lý tài chính về bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và chi phí quản lý bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-19133.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2016-03-01",
+  "files": [
+    {
+      "name": "20_2016_TT-BTC(13684).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2j9yY9ZzQXpHMBzFzQwsXIVUTkDkbSyyRngADg0AIEa9VelCPMuxXvmyXgBP_2N&file_name=20_2016_TT-BTC(13684).pdf",
+      "path": "raw/congbao/19140/20_2016_TT-BTC-13684-.pdf",
+      "sha256": "ae9a027749ae180650c3b316507bc5ec40ed9e9f920c4d184bfb8556f498c5a6",
+      "bytes": 577175,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46643",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-299-2025-nd-cp-46643.htm",
+  "fetched_at": "2026-12-13T12:28:38.222776580Z",
+  "page_sha256": "f5c534fcbbd637c430425956d18fb61b6be8c699e8706d97549e225d8c22c739",
+  "attrs": {
+    "Công báo": "1637 + 1638",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/11/2025",
+    "Ngày hiệu lực": "17/11/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "299/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều các Nghị định của Chính phủ về biên phòng, biên giới quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1637-1638-46642.htm",
+  "cong_bao_title": "Công báo số 1637 + 1638 ngày 2025-12-01",
+  "files": [
+    {
+      "name": "2025_1637 + 1638_299-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuzwqPw7K6jtQ9YyKZA9-hxXN2i_jukcdlY2GNdbBoHOUEgolFp-XXrk_6v7K5owzzUT8AcajnauUHjLSR7C05w~~&file_name=2025_1637+%2b+1638_299-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1637 + 1638_299-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuzwqPw7K6jtQ9YyKZA9-h4AIpprRrlmP1ygopZyYjnHHMRYhuk_z9tgbZDt6F6GcSajuMKuT2S5xp_f1ePnv2w~~&file_name=2025_1637+%2b+1638_299-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46643/2025_1637---1638_299-2025-NĐ-CP.doc",
+      "sha256": "90df4df86308019bcacac9bea47af1459006d636f59d65f4769a02dde50ca402",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

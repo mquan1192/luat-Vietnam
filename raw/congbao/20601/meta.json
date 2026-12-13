@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20601",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2016-nd-cp-20601.htm",
+  "fetched_at": "2026-12-13T13:56:53.712942984Z",
+  "page_sha256": "e1860e9125dd00805f46b5402f50af365fbb26f9f9ede5d1e7db12272bbec5fb",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "102/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện kinh doanh thuốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-20598.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2016-08-19",
+  "files": [
+    {
+      "name": "102_2016_NĐ-CP(15130).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG8R97F0YlQlMuHWJHDeOZmzQHJ28RZCc_caZ0fb72rlAcqOUX8YNTwSWbUIP2wYx&file_name=102_2016_N%c4%90-CP(15130).pdf",
+      "path": "raw/congbao/20601/102_2016_NĐ-CP-15130-.pdf",
+      "sha256": "619ba44edf95ab55ec1f0aac10067b65028260d89e07cf573d74b57fff19eb6d",
+      "bytes": 401138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

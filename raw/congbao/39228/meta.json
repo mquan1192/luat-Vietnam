@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39228",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2023-nd-cp-39228.htm",
+  "fetched_at": "2026-12-13T13:00:37.026854767Z",
+  "page_sha256": "1897b9701bb2918c65b8a3ecde0c5758b6434495700eb5e8ee21d69c1a277c28",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/04/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "13/2023/NĐ-CP",
+    "Trích yếu": "bảo vệ dữ liệu cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-39227.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2023-04-30",
+  "files": [
+    {
+      "name": "2023_685 + 686_13-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnPXork5fzRsmTUcQgNKVaoK2BVPvh4bzEflgEGcMzrwqRENiLuctpZP8vX1JCy47MwusCDsIeRhupIr31u2puA~~&file_name=2023_685+%2b+686_13-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_685 + 686_13-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnPXork5fzRsmTUcQgNKValiVFqKxd6IBFENNHhBivmHwr5iwmrMPIwWOzh6GpWJ9tiQimRP7bPSv7YNNINWKqA~~&file_name=2023_685+%2b+686_13-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39228/2023_685---686_13-2023-NĐ-CP.doc",
+      "sha256": "f22966f9e8169e8e2ec35bff13f33caa196ea6b1bd938c352786fd23b2592e07",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

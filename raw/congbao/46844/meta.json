@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46844",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-321-2025-nd-cp-46844.htm",
+  "fetched_at": "2026-12-13T12:27:39.729461342Z",
+  "page_sha256": "47264de5bdf37433490e5b77fc439bfa294e8093ff7e252b1220366c0178186f",
+  "attrs": {
+    "Công báo": "1739 + 1740",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/12/2025",
+    "Ngày hiệu lực": "16/12/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "321/2025/NĐ-CP",
+    "Trích yếu": "hướng dẫn việc lấy ý kiến Nhân dân về thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên đơn vị hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1739-1740-46843.htm",
+  "cong_bao_title": "Công báo số 1739 + 1740 ngày 2025-12-29",
+  "files": [
+    {
+      "name": "2025_1739 + 1740_321-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCF6Ej7KaCWrTzM_FpfeRoOwrHKpVNMhaR8-wVJiae9e_QK0D43315bl-wNt3aLtLuIKlNHVtXWeGOrFZY781Nw~~&file_name=2025_1739+%2b+1740_321-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1739 + 1740_321-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCF6Ej7KaCWrTzM_FpfeRoBPc5IHxE5wemZrbxENvCbC97Ojf2kmNrgGO48yzpboMfznfwfouRgV7EN0g_XMzTg~~&file_name=2025_1739+%2b+1740_321-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46844/2025_1739---1740_321-2025-NĐ-CP.doc",
+      "sha256": "e01df8dac5a19f3331ab1310a9a56183a97b8bc86c3fb38adc13c3c252ec05b7",
+      "bytes": 595968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22520",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2017-nd-cp-22520.htm",
+  "fetched_at": "2026-12-13T13:58:55.585050066Z",
+  "page_sha256": "83ff7342ad6e469c5583939547ae95384798d37b1d441d92a6570f18381a3d37",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/03/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/2017/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-22518.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2017-03-31",
+  "files": [
+    {
+      "name": "29_2017_NĐ-CP(17035).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1GwGlgheRZRhr1EmDPCg0tIG-TmmoQDCt6gnNCDFRwNwrw9ZzMVECkW1m9U_R46&file_name=29_2017_N%c4%90-CP(17035).pdf",
+      "path": "raw/congbao/22520/29_2017_NĐ-CP-17035-.pdf",
+      "sha256": "19e7cb08cd7db77f85c4b9d84550252840e66f541cc014fba62785aa75c5fce6",
+      "bytes": 393035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-176-2013-tt-btc-11062.htm",
+  "fetched_at": "2026-12-13T15:13:38.360265979Z",
+  "page_sha256": "da55a825671c667041e7a9426aba312f3bdd30d8122a28d40c20928c6b5e17ce",
+  "attrs": {
+    "Công báo": "1013+1014",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "176/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn việc miễn tiền thuê đất, miễn tiền sử dụng đất phục vụ cho hoạt động sản xuất kinh doanh chính của Tổng công ty Bưu điện Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10131014-11053.htm",
+  "cong_bao_title": "Công báo số 1013+1014 ngày 2013-12-31",
+  "files": [
+    {
+      "name": "2013_1013+1014-176_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw3v7jJRtyRQ8t6aKu6uYn7sNK3efgu2p3DTShnvts2K6Rdjna621h_IzTAZvLp2Za_0QVnLt3xdjbRTMB5JmsA~~&file_name=2013_1013%2b1014-176_2013_TT-BTC.pdf",
+      "path": "raw/congbao/11062/2013_1013-1014-176_2013_TT-BTC.pdf",
+      "sha256": "aab6707e5cbe59aed92d44cfe5ce628ab874e05012bc4f5aee054da0cb3dbac2",
+      "bytes": 348438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10341",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2014-nq-hdtp-10341.htm",
+  "fetched_at": "2026-12-13T15:28:21.670581762Z",
+  "page_sha256": "f63adca58fe8d2a2014726ec58a1c5eb34325e988f75f3a7a6ad1653eb1fca41",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/03/2014",
+    "Ngày hiệu lực": "02/07/2014",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2014/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn thi hành một số quy định Luật Trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-10340.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2014-06-06",
+  "files": [
+    {
+      "name": "2014_567 + 568-01_2014_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXlsbIW6sXm5f7hql-i3HVIja1XU7e98MOTA-kLYmMw_4m7eIABBGpTSrtdmTopFnb8J7n-t8K4Rs_4Z-UFs7EA~~&file_name=2014_567+%2b+568-01_2014_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/10341/2014_567---568-01_2014_NQ-HĐTP.pdf",
+      "sha256": "f6c86888a5103b55d6de0e28de80f76dd694e3aad890793366f07e034c9cb3cb",
+      "bytes": 595792,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

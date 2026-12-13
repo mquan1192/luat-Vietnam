@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21503",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-2016-qh14-21503.htm",
+  "fetched_at": "2026-12-13T13:54:39.800325031Z",
+  "page_sha256": "22e4df92711900f5aa97c45ed221fdebb7a3e74f46cc9b16be364e9c7e14474d",
+  "attrs": {
+    "Công báo": "1235+1236",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "11/11/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "27/2016/QH14",
+    "Trích yếu": "về Dự toán ngân sách nhà nước năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12351236-21489.htm",
+  "cong_bao_title": "Công báo số 1235+1236 ngày 2016-12-16",
+  "files": [
+    {
+      "name": "27_2016_QH14(16015).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW2g9gOPbWEUeeCz89GEh4efDVOXy9FinqDPDXzOJhZE9sMwOaisy-tLMaGfWWWbw&file_name=27_2016_QH14(16015).pdf",
+      "path": "raw/congbao/21503/27_2016_QH14-16015-.pdf",
+      "sha256": "b3eb12c78de638c82476407df20b78883b58ee22e1435ce224bda96c17ce78fe",
+      "bytes": 4871637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-211-2016-tt-btc-21703.htm",
+  "fetched_at": "2026-12-13T15:09:58.120595910Z",
+  "page_sha256": "17f86f474acba8d07f119e38560dabb60bdc01aa3d6eb3ca111ebacbbf5f6cd5",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "211/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng ký quyền tác giả, quyền liên quan đến tác giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "211_2016_TT-BTC(16199).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRruUgqaGaK9851gCR78E5kcEthjUCGgPzCG4fgqKJrYdHEhyX7anFLIX0sreRrap0&file_name=211_2016_TT-BTC(16199).pdf",
+      "path": "raw/congbao/21703/211_2016_TT-BTC-16199-.pdf",
+      "sha256": "a39d8ee5b9405c8245ef3b0eb9463c5f08576c7d34cce5eefcb8725fce79d6d3",
+      "bytes": 340626,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

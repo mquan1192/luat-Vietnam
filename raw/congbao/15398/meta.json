@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15398",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-nq-cp-15398.htm",
+  "fetched_at": "2026-12-13T15:29:06.038271282Z",
+  "page_sha256": "6a4eebcc6408e4cf5c1445902e98a5e83327c6e500ddbac2e73e285d01c71486",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/03/2012",
+    "Ngày hiệu lực": "26/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/NQ-CP",
+    "Trích yếu": "phiên họp chuyên đề về công tác xây dựng pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-15393.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2012-04-05",
+  "files": [
+    {
+      "name": "2012_297 + 298-08_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk2SzPz5kzskU6mvBE3-tXDJNSTL_DtJyY9GAL--vtb3vdCwMySxgsHVyS5qgmR_O&file_name=2012_297+%2b+298-08_NQ-CP.pdf",
+      "path": "raw/congbao/15398/2012_297---298-08_NQ-CP.pdf",
+      "sha256": "cb196e02c7f0c1d091a6e06d6d398f65b99ca7b4f5163394af70e49746b661a9",
+      "bytes": 229823,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3109",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-44-2012-nd-cp-3109.htm",
+  "fetched_at": "2026-12-13T15:23:15.940606981Z",
+  "page_sha256": "8031cd08d8645cc871e0ba6b31485fc990135703e6eed155ed60c10f7972e211",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/05/2012",
+    "Ngày hiệu lực": "10/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 168/1999/NĐ-CP ngày 29 tháng 11 năm 1999 của Chính phủ quy định danh mục và chế độ, thủ tục đăng ký, quản lý phương tiện kỹ thuật thuộc diện huy động bổ sung cho lực lượng thường trực của Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-15981.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2012-05-31",
+  "files": [
+    {
+      "name": "2012_379 + 380-44_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREf9YzGGNzhGzOrA1AEm-ffVMhM0t3jjH7UE2AgTIp8HqfNwSCc0is3cnNF2DWFU8&file_name=2012_379+%2b+380-44_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3109/2012_379---380-44_2012_NĐ-CP.pdf",
+      "sha256": "630720ec498700f0756b14d53b22b87d63025072ed0e1b2ba9264bae231b8247",
+      "bytes": 238566,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

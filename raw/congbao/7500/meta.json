@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-bnv-7500.htm",
+  "fetched_at": "2026-12-13T15:17:29.708369604Z",
+  "page_sha256": "441353688b34e30abb81e0c99be7cf41f54437961bf2cacc45116ba998f32f28",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "07/2013/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng hưởng lương, phụ cấp trong các cơ quan, đơn vị sự nghiệp công lập của Đảng, Nhà nước, tổ chức chính trị - xã hội và hội có tính chất đặc thù."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-7487.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2013-08-27",
+  "files": [
+    {
+      "name": "2013_503 + 504-07_2013_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhCijDrAAezXI_KQfBZvYs2y2EyjGNn8QmQfxr3pdkII87DvzEVn_Pxc_7Wj_rkM-&file_name=2013_503+%2b+504-07_2013_TT-BNV.pdf",
+      "path": "raw/congbao/7500/2013_503---504-07_2013_TT-BNV.pdf",
+      "sha256": "99789513940524cc9ed5063c67cc46ae2da35d387c971f33a6d894ae7160ea20",
+      "bytes": 338799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

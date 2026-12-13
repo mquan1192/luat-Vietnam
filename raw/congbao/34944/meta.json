@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34944",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2021-nd-cp-34944.htm",
+  "fetched_at": "2026-12-13T13:15:37.481286500Z",
+  "page_sha256": "d75543155cf153db7fb5cdc6cf5f7e833afb0b63180da8f3f8c2fe311b497e94",
+  "attrs": {
+    "Công báo": "1047 + 1048",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "105/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống ma túy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1047-1048-34943.htm",
+  "cong_bao_title": "Công báo số 1047 + 1048 ngày 2021-12-20",
+  "files": [
+    {
+      "name": "2021_1047 + 1048_105-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcmqDlxAHtAi4-m42ig5_gjgBlcWFXbWxYlcpR4jB7s3VgknKiVlOICtwCD9JumQQofh9Fqe4g4xSf0oz_ULksg~~&file_name=2021_1047+%2b+1048_105-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1047 + 1048_105-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcmqDlxAHtAi4-m42ig5_ghIhfpCvGkqVGWDgKCY1g9ldqttWlRC5DVQZYsDIez2YyFa-Du25zssfc_BNQjzGOg~~&file_name=2021_1047+%2b+1048_105-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34944/2021_1047---1048_105-2021-NĐ-CP.doc",
+      "sha256": "15740db3722e7bf87ad2acbceb7308378fae641010032a14cd23ade2e823f122",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

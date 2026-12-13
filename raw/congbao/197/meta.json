@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "197",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-57-qd-ttg-197.htm",
+  "fetched_at": "2026-12-13T15:33:06.354495639Z",
+  "page_sha256": "6fb62467c174d8e4513d41ea81782a97d4378636e62cf9450b12372e01ae5e99",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/01/2012",
+    "Ngày hiệu lực": "09/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch bảo vệ và phát triển rừng giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-14108.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2012-01-22",
+  "files": [
+    {
+      "name": "2012_109 + 110-57_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGYKcsqNhda5JZ4gHmTuX21xAPBnRLzG2zpcU_MHKCarFZ6HRuMNP-zGaxGR1ElCG&file_name=2012_109+%2b+110-57_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/197/2012_109---110-57_QĐ-TTg.pdf",
+      "sha256": "66fc5b571cf9214694380e85a2164add219ba4770e8562529581ef7059e71b5f",
+      "bytes": 314591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

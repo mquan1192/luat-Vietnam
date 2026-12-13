@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "718",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2013-nd-cp-718.htm",
+  "fetched_at": "2026-12-13T15:19:26.915255480Z",
+  "page_sha256": "cb186041141b9cde6a7e85e56fb2e49df473073057c08cbeda2d57001481a5f8",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/01/2013",
+    "Ngày hiệu lực": "18/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2013/NĐ-CP",
+    "Trích yếu": "quy định về công tác gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-02_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcsnbEPbY18YSW3iKXrqEvKU4ABqbeG6B5uSa2d7csPhl4dw68E8ibT6omFZXFhsc&file_name=2013_21+%2b+22-02_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/718/2013_21---22-02_2013_NĐ-CP.pdf",
+      "sha256": "377f9b3b392a3d114ecbe606a8b64b7354b7e5ba96865da97df348fe604c4b22",
+      "bytes": 240679,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

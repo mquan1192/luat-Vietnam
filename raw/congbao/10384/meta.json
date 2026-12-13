@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10384",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2014-tt-bct-10384.htm",
+  "fetched_at": "2026-12-13T15:02:11.879623784Z",
+  "page_sha256": "c73b9235471a6fa54b22e266a2f6a5dbab4d2888797a7d910869866f616e6c13",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "14/2014/TT-BCT",
+    "Trích yếu": "quy định trình tự xác minh và xử phạt vi phạm hành chính trong lĩnh vực điện lực thuộc thẩm quyền của Thủ trưởng Cơ quan Điều tiết điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-10379.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2014-06-08",
+  "files": [
+    {
+      "name": "2014_571 + 572-14_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJM1idU6h7cm5bC9kGHsAEwEZNu7t4QbQURt9uSa1pbWa1rYm7hA3k8DgC3Pd1BBT&file_name=2014_571+%2b+572-14_2014_TT-BCT.pdf",
+      "path": "raw/congbao/10384/2014_571---572-14_2014_TT-BCT.pdf",
+      "sha256": "94bd72cbfa3b13b647de25760e27b2f9f9ff5e147c9f631e1441711925cb96ab",
+      "bytes": 409924,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10543",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-36-2015-nd-cp-10543.htm",
+  "fetched_at": "2026-12-13T14:41:34.993301607Z",
+  "page_sha256": "69f957905caca294e9bb6012dba00d3d57b5cf4e821f238f177ddfbd05dfbca1",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/04/2015",
+    "Ngày hiệu lực": "10/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "36/2015/NĐ-CP",
+    "Trích yếu": "quy định tiêu chí thành lập Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương; tổ chức, nhiệm vụ và hoạt động của Hải quan các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10542.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2015-04-30",
+  "files": [
+    {
+      "name": "2015_531 + 532-36_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR36txIwyaqF7UsR65dQLuJrTOx2x2QZ42QjWIaOhYotBWPmpOBYnVb0ABd4Y_fcuy&file_name=2015_531+%2b+532-36_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10543/2015_531---532-36_2015_NĐ-CP.pdf",
+      "sha256": "0e6aadaef53e05a203c7df2e72e436f5d2ac2bda778a66c1f36601850e14cdfb",
+      "bytes": 384337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

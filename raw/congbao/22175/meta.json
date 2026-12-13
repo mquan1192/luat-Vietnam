@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22175",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-280-2016-tt-btc-22175.htm",
+  "fetched_at": "2026-12-13T14:54:38.689473647Z",
+  "page_sha256": "2dc7a90a79a2443fbc68c3309338d76589e9571e8f6e097a1a7566daa348365b",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "280/2016/TT-BTC",
+    "Trích yếu": "quy định giá tối đa sản phẩm, dịch vụ công ích thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-22168.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2017-02-05",
+  "files": [
+    {
+      "name": "280_2016_TT-BTC(16711).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR79NteNjphGTe5XN0z36dkWaigSINhHUW82rTrt389CDFMqoAK-gan8dkim8xy0Ex&file_name=280_2016_TT-BTC(16711).pdf",
+      "path": "raw/congbao/22175/280_2016_TT-BTC-16711-.pdf",
+      "sha256": "3e4b84a1201dcebeef9738053b64056960b69eccc82de6f30633f506a78d0d22",
+      "bytes": 2348840,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

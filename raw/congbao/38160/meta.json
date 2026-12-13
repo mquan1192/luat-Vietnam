@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38160",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2022-nd-cp-38160.htm",
+  "fetched_at": "2026-12-13T13:07:54.007522490Z",
+  "page_sha256": "a80234152adad3e6d23e98a844e7f09df4037fc39f756992274b75a2246b1b48",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/11/2022",
+    "Ngày hiệu lực": "10/11/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "92/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-38159.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2022-11-17",
+  "files": [
+    {
+      "name": "2022_843 + 844_92-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcsOgRZ2E2x4ozpLSB3Z8Q4G757NhqKp6qk7AvThyLM5JRu24ofsQpgwZ7xtrv_xdUQO_gwBUsdQulQBCC59unQ~~&file_name=2022_843+%2b+844_92-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_843 + 844_92-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcsOgRZ2E2x4ozpLSB3Z8Q60EQ-4k4R68sz5Rx3Dxp6Ug3ZgiB7jrnB2emN2rhjXukUkSo1eN6aBlZOhTsPB6Bw~~&file_name=2022_843+%2b+844_92-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38160/2022_843---844_92-2022-NĐ-CP.doc",
+      "sha256": "c7c5f3cde9a84d54ef36d72b4b6d824b92723a85ca8b72ddd35e2105d8d2a986",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

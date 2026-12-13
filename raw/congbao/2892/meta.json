@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2892",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2123-qd-ttg-2892.htm",
+  "fetched_at": "2026-12-13T13:56:25.772664713Z",
+  "page_sha256": "a2a2e55f48f06f1c3dd15512b12fcc38c0a509a6194a413ebcd5a88a4efa9c54",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/11/2010",
+    "Ngày hiệu lực": "22/11/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "2123/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án Phát triển giáo dục đối với các dân tộc rất ít người giai đoạn 2010 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-5440.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2010-12-08",
+  "files": [
+    {
+      "name": "2010_715 + 716-2123_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP4kGwdH1lOI-x_w6aEq_gcFU1Un79xaJ7rMUXFX5Kdw3bKoJdvdV8vMzUyXzj4BT&file_name=2010_715+%2b+716-2123_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2892/2010_715---716-2123_QĐ-TTg.pdf",
+      "sha256": "305515eec782c09c3cd4f77e5ffbe3fa3b6b2e1c6a7ef8d21db7eb058e7a1527",
+      "bytes": 305497,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

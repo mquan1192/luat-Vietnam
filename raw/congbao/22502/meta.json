@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2017-tt-btc-22502.htm",
+  "fetched_at": "2026-12-13T15:07:54.530796207Z",
+  "page_sha256": "c7b81462910dd461775feea08815e9582f2ad480e8eefbd3d0e8dd8ae6765802",
+  "attrs": {
+    "Công báo": "209 + 210",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2017",
+    "Ngày hiệu lực": "01/04/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "14/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng phí bảo đảm hàng hải thuộc nguồn thu ngân sách nhà nước và cơ chế tài chính trong lĩnh vực cung ứng dịch vụ công ích bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-22498.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2017-03-28",
+  "files": [
+    {
+      "name": "14_2017_TT-BTC(17016).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsoLHdWlBDbuM7eQO4noypQuQRLDm0CkVkUE3uZbqbGUabjSS4fRo71sNwbyBW97v&file_name=14_2017_TT-BTC(17016).pdf",
+      "path": "raw/congbao/22502/14_2017_TT-BTC-17016-.pdf",
+      "sha256": "45f7b83a01d729af5506c323b1075771f2f4865022e221db52c5d49ada3320d7",
+      "bytes": 342446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

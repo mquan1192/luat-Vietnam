@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28312",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-07-2019-nd-cp-28312.htm",
+  "fetched_at": "2026-12-13T13:37:04.012875171Z",
+  "page_sha256": "cc53a925b5261a20c4a44fc88cc1062bc94b6c7a688690cc67ad911b84c57923",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/01/2019",
+    "Ngày hiệu lực": "11/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 68/2015/NĐ-CP ngày 18 tháng 8 năm 2015 của Chính phủ quy định đăng ký quốc tịch và đăng ký các quyền đối với tàu bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-28310.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2019-02-09",
+  "files": [
+    {
+      "name": "2019_163 + 164_07-2019-NĐ-CP..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67cQgK_M94OMLAxKLDNUz7EaQITnUoZ54ubwcyhsXvyyU82EDXxqzqkye42Kr51aWEX4KnyWiy00ZfmuUwsLHg~~&file_name=2019_163+%2b+164_07-2019-N%c4%90-CP..pdf"
+    },
+    {
+      "name": "2019_163 + 164_07-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67cQgK_M94OMLAxKLDNUzzaFm57SZBubMRbztXxJzbCnr3JvXd-N42bQQbY1X3Rs5VYAa_sSfULxLT1kRJMeFA~~&file_name=2019_163+%2b+164_07-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28312/2019_163---164_07-2019-NĐ-CP.doc",
+      "sha256": "69946b7e49dd2e152900da0e0c1ff10d3ae99c87cba5e0901f45bdf8db2a22f8",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2011-nd-cp-6905.htm",
+  "fetched_at": "2026-12-13T15:14:10.578622132Z",
+  "page_sha256": "6b172aeab3d41cb00b65fec5c5e52858df63f39485b8730d757d23bc06701732",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2011/NĐ-CP",
+    "Trích yếu": "về cung cấp, khai thác, xử lý, sử dụng thông tin về hành khách trước khi nhập cảnh Việt Nam qua đường hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-9627.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2011-04-24",
+  "files": [
+    {
+      "name": "2011_221 + 222-27_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwguISndvb76sfqxlizoomAfcQgirY14NgE__J_dVAJAjnnMuSr1Mo4qewSg0yDQS&file_name=2011_221+%2b+222-27_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6905/2011_221---222-27_2011_NĐ-CP.pdf",
+      "sha256": "f7d9e92c2a0c42a21da59631e3a4c3861c4f1c0781c5b7ead979155cc0139ce8",
+      "bytes": 285754,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

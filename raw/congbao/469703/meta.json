@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469703",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-193-2026-nd-cp-469703.htm",
+  "fetched_at": "2026-12-13T12:16:10.252215065Z",
+  "page_sha256": "5678ff157c7637daf4eb8d46b191b342ac7ab711a903a5609ba5ff8fd9542802",
+  "attrs": {
+    "Công báo": "335",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "193/2026/NĐ-CP",
+    "Trích yếu": "Quy định về quyết toán vốn đầu tư dự án"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-47255.htm",
+  "cong_bao_title": "Công báo số 335 ngày 2026-06-18",
+  "files": [
+    {
+      "name": "2026_335_193/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtPQKImiWwhOzVlngadGTy66QI_PVjww-5-92PQfTr2x7q5IUrNGK76srM6alilNL-wmTcQ654Rg4nqPP1bfpqQ~~&file_name=2026_335_193%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469703/2026_335_193-2026-NĐ-CP.docx",
+      "sha256": "29bec65afbba1b72b3f2ea5d9b01c3d305b9df3ac3a559c42542dc2f8439f28d",
+      "bytes": 92012,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_335_193/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtPQKImiWwhOzVlngadGTy26_qUNwk12miVoO7LZGsO_jTZXeiN17r_l11e5XFibHbgXO6O8UreNvmzaPsnK50w~~&file_name=2026_335_193%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

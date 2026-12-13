@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32732",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-145-2020-nd-cp-32732.htm",
+  "fetched_at": "2026-12-13T13:22:19.572437221Z",
+  "page_sha256": "d490946b40c19c9f1afa7055ed748c2a2eada5fba6c3f1e2ce54d8385b4014a2",
+  "attrs": {
+    "Công báo": "1203 + 1204 , 1205 + 1206",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "145/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1203-1204-32731.htm",
+  "cong_bao_title": "Công báo số 1203 + 1204 ngày 2020-12-28",
+  "files": [
+    {
+      "name": "2020_1203 + 1204_145-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2V1vTCTwIkqe0CXvq3qtT65RBAD6140GJlxCBKKP2GIdVmyUzhuJyyIHTQYpPPaP1A~~&file_name=2020_1203+%2b+1204_145-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1203 + 1204_145-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2U73oYdmPr4w0SX3cQZgTEZTZ2-Ws914hRF83ddaIfuiv09xiPx1_UtZ6pbE5UJflg~~&file_name=2020_1203+%2b+1204_145-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32732/2020_1203---1204_145-2020-NĐ-CP.doc",
+      "sha256": "a525c7105a833686d40bdd4cb563b4faccaa0e8fdade75fe77a59c488c7b1b96",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1205 + 1206_145-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2aCG9EJJbjCNjEuSmroCtpSx0zhNfKmQ6Dn3J9bQQlJSa_upwhjNHXA7DQPSBThGvQ~~&file_name=2020_1205+%2b+1206_145-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1205 + 1206_145-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2VqmMVSpyoIKm79zzf51LNtyfuQV7Fnenxkq6gXxhmcWh3jjl8cB9_MuGuP4oCcEkg~~&file_name=2020_1205+%2b+1206_145-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32732/2020_1205---1206_145-2020-NĐ-CP.doc",
+      "sha256": "f0c97dafea34c5f2890d7a74f7dd161191b9475126d71c85fc163c34ba01abd7",
+      "bytes": 4423680,
+      "content_type": "application/msword"
+    }
+  ]
+}

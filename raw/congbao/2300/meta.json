@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2300",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2010-nd-cp-2300.htm",
+  "fetched_at": "2026-12-13T15:26:20.152226928Z",
+  "page_sha256": "0d422dd3ea3a9518115b67d94865d233c6dd8d80271c1b04690ed8b07e33c846",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "20/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "119/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 105/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-119_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHux6Efw4EDbnrWb_wHDTPC_OhioEOVUBLjpksVHr0r-zp_aQZyBvMMPl2l2xxvsx&file_name=2011_51+%2b+52-119_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2300/2011_51---52-119_2010_NĐ-CP.pdf",
+      "sha256": "4091b60b3641d674a70a8e050d307f5dd847f008944c272ec683f6eb53829bd8",
+      "bytes": 289854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469354",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2026-nd-cp-469354.htm",
+  "fetched_at": "2026-12-13T12:19:27.405715161Z",
+  "page_sha256": "264e05d1bd90542448f1eb46ca84fdea2e870fe898ac4c1442353637e11c51b9",
+  "attrs": {
+    "Công báo": "240",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2026",
+    "Ngày hiệu lực": "05/04/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "121/2026/NĐ-CP",
+    "Trích yếu": "Quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/240-47158.htm",
+  "cong_bao_title": "Công báo số 240 ngày 2026-04-22",
+  "files": [
+    {
+      "name": "2026_240_121/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwlI6NCHNOCjUH3Mgr1JvIyqCqH1NRVBG_hr_2uvx9yP3A_tZvBNRxFSAoce2tVlvCE8IffymXT9Y2Ts5Ohc8uBg~~&file_name=2026_240_121%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469354/2026_240_121-2026-NĐ-CP.docx",
+      "sha256": "5fdd2c71069b3587b4768dccd3a978c2bfdb2705180cbbef0eb5f8dce911060b",
+      "bytes": 61274,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_240_121/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwlI6NCHNOCjUH3Mgr1JvIyvv0WyKC4R8eM4HQ9RmO_wWL6ssWBzGuuCu2KjatmyTJJU00bzKAbxxdSJGWbbzsRg~~&file_name=2026_240_121%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

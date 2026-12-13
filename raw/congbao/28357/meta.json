@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28357",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-11-2019-nd-cp-28357.htm",
+  "fetched_at": "2026-12-13T13:36:53.808333683Z",
+  "page_sha256": "f3ae5cb8698583f15888d9f4308d3aee94fce864fd6d184aa0bab6fd8219841a",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/01/2019",
+    "Ngày hiệu lực": "15/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định có quy định thủ tục hành chính liên quan đến yêu cầu nộp bản sao giấy tờ có công chứng, chứng thực thuộc phạm vi chức năng quản lý của Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-28356.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_181 + 182_11-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0zYrovLehnyaZTl1oAturVr_A6RU6JLFGZcF5Ct5nQxPaxwnsVuGb5v0EZkbMJNk8VRXzyTmpcaJ-xu94s3vCQ~~&file_name=2019_181+%2b+182_11-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_181 + 182_11-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0zYrovLehnyaZTl1oAturftDWChjCXtVEPWcGdKtwqIWfeQDDExbbL_hqM6KfIy5YxIbtyPWCKrvkLTsWny_kw~~&file_name=2019_181+%2b+182_11-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28357/2019_181---182_11-2019-NĐ-CP.doc",
+      "sha256": "a61e370e60e00c5c3a550b6464ce75a8a421ef46e321746dcb87474f9b94deac",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

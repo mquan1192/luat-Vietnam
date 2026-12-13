@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3694",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2014-nd-cp-3694.htm",
+  "fetched_at": "2026-12-13T14:49:46.855960006Z",
+  "page_sha256": "cb39b0b0694e551bdf19243ca1ec68da07adbf20157438f7bf85459f7e09ca8a",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2014",
+    "Ngày hiệu lực": "05/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Pháp lệnh Ngoại hối và Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-12066.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_729 + 730-70_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReHpRlvX_2ucYq30Tt9hsqcqOltUMrvoeERVi8IUU14GWYsScpwReSyMqQ5_K755N&file_name=2014_729+%2b+730-70_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3694/2014_729---730-70_2014_NĐ-CP.pdf",
+      "sha256": "e02e53a97777b89cbbf3a6bfdef67f4973cbe214fcafc6f3e261174f2b74d0db",
+      "bytes": 356585,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

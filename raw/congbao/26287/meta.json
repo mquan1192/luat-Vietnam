@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26287",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2018-nd-cp-26287.htm",
+  "fetched_at": "2026-12-13T13:44:07.693647068Z",
+  "page_sha256": "f07c4d75e242e7e1067da6da1ed23a2fca5d2cd0a7c8523be55862c002361084",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/04/2018",
+    "Ngày hiệu lực": "16/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "55/2018/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực phân bón."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-26286.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2018-04-27",
+  "files": [
+    {
+      "name": "2018_529 + 530_55-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR40oNRks5JkawZZOO9VRDSRUjsgQpnddS4Td0U-q7ZYZAydYuhKe8PHexPmokt03QUmkFDUq4z-KNXf7-CMhvmg~~&file_name=2018_529+%2b+530_55-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_529 + 530_55-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR40oNRks5JkawZZOO9VRDSXAN2tO41HK9xMXhXdBIdrw8Njt53CpYGOH60wAraJmnOp102IpcDr_FJDhrwiVz2g~~&file_name=2018_529+%2b+530_55-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26287/2018_529---530_55-2018-NĐ-CP.doc",
+      "sha256": "fefcafbe757ca5b62b38a202dfe3cb1f9a174a159ee2be8b2a3176e4b6f51b17",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

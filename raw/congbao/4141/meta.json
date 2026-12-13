@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4141",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-135-2013-nd-cp-4141.htm",
+  "fetched_at": "2026-12-13T15:04:11.988334392Z",
+  "page_sha256": "b213f20baa130775a234ee4a78b04f3fef0f1cbbdba4cf632e30c9ab39c55807",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/10/2013",
+    "Ngày hiệu lực": "05/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "135/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung tên gọi và một số điều của Nghị định số 61/2009/NĐ-CP ngày 24 tháng 7 năm 2009 của Chính phủ về tổ chức và hoạt động của Thừa phát lại thực hiện thí điểm tại thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-8827.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2013-11-01",
+  "files": [
+    {
+      "name": "2013_715 + 716-135_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWtHaSgpaVfgT-eAS3cZSyZwrycHFjuLRJlmK_jXAG_9NxWtpSJjeJPWvsLU6BL9-&file_name=2013_715+%2b+716-135_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4141/2013_715---716-135_2013_NĐ-CP.pdf",
+      "sha256": "dfd3b558b45489df250b902ea4dfeed5f0b8181033692098bf3824ed54e45432",
+      "bytes": 369209,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

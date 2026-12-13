@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8195",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2015-nd-cp-8195.htm",
+  "fetched_at": "2026-12-13T14:42:21.573425139Z",
+  "page_sha256": "53ee9416a9fed865a118dbab862b0379bd5841144a641af5cecd7f3b5be5e634",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/03/2015",
+    "Ngày hiệu lực": "25/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2015/NĐ-CP",
+    "Trích yếu": "quy định về xét tặng danh hiệu “Nhà giáo Nhân dân”, “Nhà giáo Ưu tú”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-8194.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2015-03-25",
+  "files": [
+    {
+      "name": "2015_373 + 374-27_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYYUcNiSMsKspDfA_oQLg9oCHP1T8zc9mGCU0xyCSKQNu9FLE2VnjPjqX1I6Z7qwA&file_name=2015_373+%2b+374-27_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8195/2015_373---374-27_2015_NĐ-CP.pdf",
+      "sha256": "fa65bfa003c985bdb866b750b134e197e6ec07d5645944eddb8edd55ccaef325",
+      "bytes": 499942,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

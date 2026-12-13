@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7206",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2012-nd-cp-7206.htm",
+  "fetched_at": "2026-12-13T14:03:36.252201011Z",
+  "page_sha256": "0a60e0a26c1be7129ace5e04b9540a966c7fc82394d5c3173ecb5fc022a149fe",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/09/2012",
+    "Ngày hiệu lực": "19/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "74/2012/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-16885.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2012-10-10",
+  "files": [
+    {
+      "name": "2012_623 + 624-74_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSKJgJwcJ2zj35c7LTnq2yXxDEhnH7MlYGESL5UL9Zz05poyYjxutQxJl0HqbC3nz&file_name=2012_623+%2b+624-74_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7206/2012_623---624-74_2012_NĐ-CP.pdf",
+      "sha256": "9dc89af64b43116a4cf56a7fd5793c7a4d789f57d33bfec7375c34a648560a0c",
+      "bytes": 240866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

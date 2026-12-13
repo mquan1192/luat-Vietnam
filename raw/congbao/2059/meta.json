@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2059",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-107-2012-tt-btc-2059.htm",
+  "fetched_at": "2026-12-13T15:35:15.572226676Z",
+  "page_sha256": "b37481c1e51941401e331e6d998678ea9f7bd3cf0d9df0d9aa628d9e953eb128",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2012",
+    "Ngày hiệu lực": "15/08/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "107/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý sử dụng phí, lệ phí quản lý chất lượng và an toàn vệ sinh thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-16349.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2012-07-22",
+  "files": [
+    {
+      "name": "2012_457 + 458-107_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxcnlBz9qCtA5YsWp31CGLNogPAiscyIZHDPzs86JFbjNYMFQsIMmoMY7KyCklpPDNRg32kxzf6ueYO4eMUZlcA~~&file_name=2012_457+%2b+458-107_2012_TT-BTC.pdf",
+      "path": "raw/congbao/2059/2012_457---458-107_2012_TT-BTC.pdf",
+      "sha256": "8b434cb5bf6e985636c094be62565c9ce776502012e3f9f65b916ea6a54e9051",
+      "bytes": 357031,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

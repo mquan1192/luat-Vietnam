@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10445",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2014-nd-cp-10445.htm",
+  "fetched_at": "2026-12-13T14:49:26.967100305Z",
+  "page_sha256": "a6cf22a0abf34fb69114944b91dc97a0b02777235a0ea1089abca0f3adc4795e",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Bộ luật Lao động về tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-12403.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2014-08-20",
+  "files": [
+    {
+      "name": "2014_775 + 776-75_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOCD1doU43PDG65pApDbSxuLnviryi4GYnr-qEPNPt_EkVhiQWUnoTOK2qkDhcbu&file_name=2014_775+%2b+776-75_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10445/2014_775---776-75_2014_NĐ-CP.pdf",
+      "sha256": "228fa4cef2ba4ce4664ea5492a437d55f5b0b7e5238cfac2a993a823f4d11046",
+      "bytes": 309626,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

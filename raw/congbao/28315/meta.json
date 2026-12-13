@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28315",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-09-2019-nd-cp-28315.htm",
+  "fetched_at": "2026-12-13T13:36:58.159182587Z",
+  "page_sha256": "c9b8104ed5ff53697cc02f6d155a38224788aa249cd19c84c0b7b93189c62c2c",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/01/2019",
+    "Ngày hiệu lực": "12/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/2019/NĐ-CP",
+    "Trích yếu": "quy định về chế độ báo cáo của cơ quan hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-28313.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2019-02-10",
+  "files": [
+    {
+      "name": "2019_165 + 166_09-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROW1jCV35AaBHdF_zWcvsslbJtvkKhgPAwEyi-bKXkbeWuBqbKJsoMs0k6EQ2Ty570-4v_hzCqRniiSREBlvRzw~~&file_name=2019_165+%2b+166_09-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_165 + 166_09-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROW1jCV35AaBHdF_zWcvssmFQqu9N3OutVh05CuIEE4cDNy5tzK2q1rr2zktwyi7rc4zO43lWjcP-7M8XyEOrZQ~~&file_name=2019_165+%2b+166_09-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28315/2019_165---166_09-2019-NĐ-CP.doc",
+      "sha256": "af6fa7135ab289a7a6f70db675873234f7d6ab9d2a3f8bb2573f86e573066489",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

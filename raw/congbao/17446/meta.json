@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17446",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-115-2015-ttlt-btc-btp-17446.htm",
+  "fetched_at": "2026-12-13T15:12:38.245704957Z",
+  "page_sha256": "748fd47a2e0bd4595e29c6ec2f013c7a9357c3271a32cb8fbd31b91abf77618e",
+  "attrs": {
+    "Công báo": "1023+1024",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "11/08/2015",
+    "Ngày hiệu lực": "29/09/2015",
+    "Người ký": "NGUYỄN KHÁNH NGỌC - VŨ THỊ MAI",
+    "Số, ký hiệu": "115/2015/TTLT-BTC-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư liên tịch số 08/2012/TTLT- BTC-BTP ngày 19 tháng 01 năm 2012 hướng dẫn về mức thu, chế độ thu, nộp, quản lý và sử dụng phí công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10231024-17444.htm",
+  "cong_bao_title": "Công báo số 1023+1024 ngày 2015-10-01",
+  "files": [
+    {
+      "name": "2015_1023+1024-115_2015_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLcMZjrf2oxc5wtFIwXg3oA_uTnsUXOex_gVZe12Ez3brVjEltHFICc1Yv3DwzTk_bvFT8p4Ix_Usz_O4e9xPQ~~&file_name=2015_1023%2b1024-115_2015_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/17446/2015_1023-1024-115_2015_TTLT-BTC-BTP.pdf",
+      "sha256": "53469067a7688bcf8b35ff6599fec68cab098cc824de7c928b6fd3805154e696",
+      "bytes": 306107,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

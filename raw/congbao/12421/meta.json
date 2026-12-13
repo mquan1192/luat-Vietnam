@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12421",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2011-nd-cp-12421.htm",
+  "fetched_at": "2026-12-13T15:27:27.456979330Z",
+  "page_sha256": "c8d2ca371295d7d856380fd48ec13d8ff8a82003857ef3511b9f81ec714b93f4",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/09/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2011/NĐ-CP",
+    "Trích yếu": "quy định chế độ ăn, mặc, chăm sóc và quản lý học sinh trường giáo dưỡng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-81_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRgbYPREfQR0kDqbSa2Z4k014Si_VfwLEdAhglcIs_Bj44axLKjHN_GfLuKd5Q3qX&file_name=2011_509+%2b+510-81_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12421/2011_509---510-81_2011_NĐ-CP.pdf",
+      "sha256": "a40f14941fbf18f91cabaeac1fb0edeab847971bb8e07a9a19a4615242e59779",
+      "bytes": 209707,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

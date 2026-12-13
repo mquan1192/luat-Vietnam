@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20016",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-57-2016-nd-cp-20016.htm",
+  "fetched_at": "2026-12-13T14:27:02.129148818Z",
+  "page_sha256": "5318e40bf2fe4ae5ad956bc3f5f0c963c69d5d93bef91ce17e786414bd9b2f4c",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "57/2016/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 7 Nghị định số 10/2010/NĐ-CP ngày 12 tháng 02 năm 2010 của Chính phủ về hoạt động thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-20015.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "57_2016_NĐ-CP(14486).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvDN92NSCaCCOxWbNHHj4lhiT6uLC3rXcvM68d3nXnGP8KpZUWpr6WECSfrSDFvFk&file_name=57_2016_N%c4%90-CP(14486).pdf",
+      "path": "raw/congbao/20016/57_2016_NĐ-CP-14486-.pdf",
+      "sha256": "34c98456795e14495a14b977ffb2e03a5063597e5b5d4b1c21ae45a5ca58a496",
+      "bytes": 291109,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

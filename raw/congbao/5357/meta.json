@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5357",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2010-qh12-5357.htm",
+  "fetched_at": "2026-12-13T15:31:19.963740474Z",
+  "page_sha256": "e3109b90f03bfa4134539d243342abb3e3a4ded72005f3680607de8e959ea86b",
+  "attrs": {
+    "Công báo": "711+ 712",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2010",
+    "Ngày hiệu lực": "10/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "52/2010/QH12",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-5349.htm",
+  "cong_bao_title": "Công báo số 711+ 712 ngày 2010-12-03",
+  "files": [
+    {
+      "name": "2010_711+ 712-52_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBdst-cARSDBR8yEGUU5L6cF70JI_UkHW6mypKN4ivhvTBuKyjyTYs-xH95RW3bM4&file_name=2010_711%2b+712-52_2010_QH12.pdf",
+      "path": "raw/congbao/5357/2010_711--712-52_2010_QH12.pdf",
+      "sha256": "9f0f386e434ca75fd85a32e93bc2909608bbf7b4bf97b743f6b5f70f74918f67",
+      "bytes": 304191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

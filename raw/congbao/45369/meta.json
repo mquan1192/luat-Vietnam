@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45369",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-179-2025-nd-cp-45369.htm",
+  "fetched_at": "2026-12-13T12:36:45.825633116Z",
+  "page_sha256": "3c9609cdfc7b5e3ca21d8cc5bcb15be77953d57df606caa10fd2467dff5ae72b",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "15/08/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "179/2025/NĐ-CP",
+    "Trích yếu": "quy định về mức hỗ trợ đối với người làm công tác chuyên trách về chuyển đổi số, an toàn thông tin mạng, an ninh mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-45364.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2025-07-15",
+  "files": [
+    {
+      "name": "2025_893 + 894_179-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR1AaDun7PZw14mVV6nBQemNn8xVkc5zZVynTRBzd2fkspTHLXqaeqN_2HFia_RUX54IadG2J9xYKrCq3n95tSA~~&file_name=2025_893+%2b+894_179-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_893 + 894_179-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR1AaDun7PZw14mVV6nBQekOrWIP7rJCjknl3MtykI4xtkIeP8sw90BbWeofrLhZeDSGZS5AbtXWuPBPn0eIuNg~~&file_name=2025_893+%2b+894_179-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45369/2025_893---894_179-2025-NĐ-CP.doc",
+      "sha256": "3c4cb0e2ef8cbbbf3ab0ef40f005a476aa5bdcc16d89c264ed69773bb442135e",
+      "bytes": 489472,
+      "content_type": "application/msword"
+    }
+  ]
+}

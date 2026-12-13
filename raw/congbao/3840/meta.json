@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3840",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-3840.htm",
+  "fetched_at": "2026-12-13T14:45:59.003395772Z",
+  "page_sha256": "87ed14a1bc0d1f3b62f92654968b9eb5462d49877a802af7d56b96090be6fc2c",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/01/2015",
+    "Ngày hiệu lực": "03/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "về những nhiệm vụ, giải pháp chủ yếu chỉ đạo điều hành thực hiện kế hoạch phát triển kinh tế xã hội và dự toán ngân sách nhà nước năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-3820.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2015-01-14",
+  "files": [
+    {
+      "name": "2015_53 + 54-01_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXhVZRx_oodtulKpba1ySHgl1Mt1oN8Kc5YWMVu-iy4yxlaz8MoVkWp_zVZzYL4yZ&file_name=2015_53+%2b+54-01_NQ-CP.pdf",
+      "path": "raw/congbao/3840/2015_53---54-01_NQ-CP.pdf",
+      "sha256": "ab4c5cb802fb70de005112b4d307e5753a80096dfd236c380935d39aebac5584",
+      "bytes": 524154,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

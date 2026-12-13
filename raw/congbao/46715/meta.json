@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-307-2025-nd-cp-46715.htm",
+  "fetched_at": "2026-12-13T12:28:19.417019103Z",
+  "page_sha256": "9240caad3a20e4e2896122c355eabd85b9ae120b12466605e7825f7bff7566a0",
+  "attrs": {
+    "Công báo": "1663 + 1664",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/11/2025",
+    "Ngày hiệu lực": "27/11/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "307/2025/NĐ-CP",
+    "Trích yếu": "phân loại đơn vị hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1663-1664-46714.htm",
+  "cong_bao_title": "Công báo số 1663 + 1664 ngày 2025-12-10",
+  "files": [
+    {
+      "name": "2025_1663 + 1664_307-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ6hNn6mV3mbfUt0zcXny0Ib9yl5eF7bo3LBQt8bwD2VwxcPlkiQ2btddsVqXCZg6V2kZvsX6kXdwPe9IvpoRWQ~~&file_name=2025_1663+%2b+1664_307-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1663 + 1664_307-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ6hNn6mV3mbfUt0zcXny0L5A1Yu6jpPsOqtxR4L8DJE1ojCLxai8AfyTMDiZfQ_lxmwxiY4LcPz4nKe2YmO4HA~~&file_name=2025_1663+%2b+1664_307-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46715/2025_1663---1664_307-2025-NĐ-CP.doc",
+      "sha256": "c465b161527919be44386b6ce8319b2515436f6dc553615537050b93013bba8e",
+      "bytes": 570368,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4083",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-btc-4083.htm",
+  "fetched_at": "2026-12-13T15:07:43.519668903Z",
+  "page_sha256": "8c4e6c337840c364d2d01879383c1f04f3e97f5f9b54bd3aabc9d536350f44d9",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "11/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều quy định tại Nghị định số 86/2013/NĐ-CP ngày 29 tháng 7 năm 2013 của Chính phủ về kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-4075.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2014-02-07",
+  "files": [
+    {
+      "name": "2014_173 + 174-11_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamUBBRThS_RXh2LHGz3rMg7SY_qXZmwmtDkgPwmW9ypDLF3zK3N0aZ_U3iCMqN0v&file_name=2014_173+%2b+174-11_2014_TT-BTC.pdf",
+      "path": "raw/congbao/4083/2014_173---174-11_2014_TT-BTC.pdf",
+      "sha256": "9e2f7373289dd46547ee11a400b859c55752c7fb402ee07ca5ba649da9f099ed",
+      "bytes": 618766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2013-nd-cp-4123.htm",
+  "fetched_at": "2026-12-13T14:27:40.524558327Z",
+  "page_sha256": "c7937f401053fcee22e8c90dbf70ee619210c3e5144d7317d563447c339abbc6",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2013/NĐ-CP",
+    "Trích yếu": "quy định chế độ tiền lương, thù lao, tiền thưởng đối với thành viên Hội đồng thành viên hoặc Chủ tịch công ty, Kiểm soát viên, Tổng giám đốc hoặc Giám đốc, Phó tổng giám đốc hoặc Phó giám đốc, Kế toán trưởng trong công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-4901.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2013-05-27",
+  "files": [
+    {
+      "name": "2013_287 + 288-51_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoEZCcH5wVCeSywMQsvyY-RI9pCca2hiZ0W4wDwMcHG-Y9g2ULDMRJnh_xR-ocRQT&file_name=2013_287+%2b+288-51_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4123/2013_287---288-51_2013_NĐ-CP.pdf",
+      "sha256": "bc497a0171af56fab6da0881434cde7a6874e800d080cefd7d909edfa08a5910",
+      "bytes": 291051,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

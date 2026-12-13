@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21447",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-198-2016-tt-btc-21447.htm",
+  "fetched_at": "2026-12-13T15:11:11.542647379Z",
+  "page_sha256": "18dd486d5f40f5777fde41174f2eeb093f0ead546548304208ce859e8c55b775",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "198/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực đường thủy nội địa và đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "198_2016_TT-BTC(15970).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlc2vAi086mmhFt2wVGA3XWFycvEbLqounr3Rzz5L2lpeqrfpJSpPzgtQBWpYuBdf&file_name=198_2016_TT-BTC(15970).pdf",
+      "path": "raw/congbao/21447/198_2016_TT-BTC-15970-.pdf",
+      "sha256": "ce982778fad0987a32059accae5468fd2296411576d17d5399357e8dfe9ae0e6",
+      "bytes": 316655,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

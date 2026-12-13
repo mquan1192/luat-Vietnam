@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26872",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2018-nd-cp-26872.htm",
+  "fetched_at": "2026-12-13T13:41:48.771343069Z",
+  "page_sha256": "c89a654d641ab8ae5b56512fcbb8edfd0502138d661c4b6c9c23567ddab1493b",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "91/2018/NĐ-CP",
+    "Trích yếu": "về cấp và quản lý bảo lãnh chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-26869.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2018-07-09",
+  "files": [
+    {
+      "name": "2018_767 + 768_91-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99p-vLI65zERG9SxGLEPM1F_inJr9YaFzdavMuvqcyQjN65tqdSvroxPU2Wo3Z8djG3bWVUqJVCuYQSUYwShUg~~&file_name=2018_767+%2b+768_91-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_767 + 768_91-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99p-vLI65zERG9SxGLEPM7jctqdAiqebpYsFMe8Ypt3yOmoiKoHCQ_A8-7s9DpVgf6uPzNF_ptazmDmLsr1Jtg~~&file_name=2018_767+%2b+768_91-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26872/2018_767---768_91-2018-NĐ-CP.doc",
+      "sha256": "79f5f0a13fc08051811993a9513b44c9e9c0d02d032ace48beadea36753e465a",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

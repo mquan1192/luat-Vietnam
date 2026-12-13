@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32085",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2020-nd-cp-32085.htm",
+  "fetched_at": "2026-12-13T13:24:30.256335469Z",
+  "page_sha256": "5d13424bfdfc176f7241c1f1b773fadfac3de0fcbc0a98219ec695cc41272434",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "110/2020/NĐ-CP",
+    "Trích yếu": "quy định chế độ khen thưởng đối với học sinh, sinh viên, học viên đoạt giải trong các kỳ thi quốc gia, quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-32084.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2020-09-29",
+  "files": [
+    {
+      "name": "2020_901 + 902_110-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTyKBR0Czp5VLYJqYtd_zK2xIrs24PiOKEhBaQOFDGko4OqLBQR96v8S3PqohGj7cLU5WWeu9ABEvV_or2c3jXw~~&file_name=2020_901+%2b+902_110-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_901 + 902_110-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTyKBR0Czp5VLYJqYtd_zKwCX_LRx3_7kZSlJOXQ53RtsRR1Yx5vmDyfEYavS2iYDg3gXh3RlrKWJrR-8rhYfcQ~~&file_name=2020_901+%2b+902_110-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32085/2020_901---902_110-2020-NĐ-CP.doc",
+      "sha256": "64e499dbe5b3910bcb6899d6917b9f81361515daec971fdfd0951d408c8fb476",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

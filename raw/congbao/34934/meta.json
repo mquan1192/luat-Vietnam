@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34934",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2021-nd-cp-34934.htm",
+  "fetched_at": "2026-12-13T13:15:30.698288413Z",
+  "page_sha256": "976276190be47f0163f4eca1d25e23c32c353f8ff3c1cab2de371e8e113354df",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/12/2021",
+    "Ngày hiệu lực": "20/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "108/2021/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-34933.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2021-12-18",
+  "files": [
+    {
+      "name": "2021_1043 + 1044_108-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_wxK_fMQclFJlYHXCoZFm7e8L76CeVLCgCwNwjGb1SB5SEFaO8vjaJKBrHl5NUjmpEdB41S3QvcAipFg90q29g~~&file_name=2021_1043+%2b+1044_108-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1043 + 1044_108-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_wxK_fMQclFJlYHXCoZFmzqKB_Gs3k6iZTXEGY-iogHdMN9vhAVrDXmoNXfXZIEG-N7s2ffup8UUXVu1Zt0jbQ~~&file_name=2021_1043+%2b+1044_108-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34934/2021_1043---1044_108-2021-NĐ-CP.doc",
+      "sha256": "0ff103f953ab42aef78e3c2cb84f3771f0186838d335b48874cb2b68b96c39d5",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

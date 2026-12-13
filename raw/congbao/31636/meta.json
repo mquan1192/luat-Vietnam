@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31636",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2020-nd-cp-31636.htm",
+  "fetched_at": "2026-12-13T13:26:04.128419146Z",
+  "page_sha256": "a805c74361edbb0d8e852b8037d33f66dadf95f0e016ebc237d8da95381288d8",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/07/2020",
+    "Ngày hiệu lực": "21/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/2020/NĐ-CP",
+    "Trích yếu": "quy định chế độ, chính sách trong xây dựng, huy động lực lượng dự bị động viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-31635.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2020-07-20",
+  "files": [
+    {
+      "name": "2020_705 + 706_79-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWwn_GqyHyaJMv49RN0b1ZZTBD5FX5ZzkG3rXo0O5UOAJwV3L2_qR64y2V--jGzXl_LyKiqnn7wORoq_xJgesUw~~&file_name=2020_705+%2b+706_79-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_705 + 706_79-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWwn_GqyHyaJMv49RN0b1ZVGVJjwjfxPpP6J418AwJoxh9LqZwkmeMoLVChYQAKB2ad4sQln3NKiJwOKMqlM1sg~~&file_name=2020_705+%2b+706_79-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31636/2020_705---706_79-2020-NĐ-CP.doc",
+      "sha256": "3be7dda01600a53269198b7f6a498e9c4c1d6daae5fd9c806a5d633e4aec541b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

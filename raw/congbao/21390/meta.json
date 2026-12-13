@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21390",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-167-2016-tt-btc-21390.htm",
+  "fetched_at": "2026-12-13T15:11:37.353703547Z",
+  "page_sha256": "7503d935027543d11ce5f79adafdaa8ca1aa5a4a12b6f1b427bfe4bcbec69ad9",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "167/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy phép hoạt động điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-21385.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2016-11-28",
+  "files": [
+    {
+      "name": "167_2016_TT-BTC(15922).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4p2z1vA0NsUV0FGkGLdsye27dsSxiOMT3gXjHJXceUanIJ8ZQWASS0SGmIXUIjYU&file_name=167_2016_TT-BTC(15922).pdf",
+      "path": "raw/congbao/21390/167_2016_TT-BTC-15922-.pdf",
+      "sha256": "4885c89456e4798ec6e256851580fa30f567ac4b2e052ac18849f9ec8c90c93a",
+      "bytes": 317463,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

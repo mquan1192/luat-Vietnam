@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17251",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-133-2015-tt-btc-17251.htm",
+  "fetched_at": "2026-12-13T15:15:01.037067360Z",
+  "page_sha256": "c40f7f4698927e81cff7530b4ae379c58dd32bc3d73c285c3b41930a5293cf2c",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2015",
+    "Ngày hiệu lực": "20/10/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "133/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Phòng Thương mại và Công nghiệp Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-133_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU-39NmmWjUY_g782HSTsM34898gro66puIL5JAo_FsT3uNdTpIBFx9v0_sTLvTLT-dNqG3_t31ToEW3Ye2PS7Q~~&file_name=2015_1007%2b1008-133_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17251/2015_1007-1008-133_2015_TT-BTC.pdf",
+      "sha256": "ea5dd9d564edd24dcf0b77487450f22a5292402dc4276321aa1d6015059c8a08",
+      "bytes": 371597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

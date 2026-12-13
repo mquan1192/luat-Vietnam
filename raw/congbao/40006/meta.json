@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2023-nd-cp-40006.htm",
+  "fetched_at": "2026-12-13T12:58:24.889945102Z",
+  "page_sha256": "b6cdbb9a48d57548ce8246f86b46867c856cc7e4490c34b869d252406399bedf",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/08/2023",
+    "Ngày hiệu lực": "16/08/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "61/2023/NĐ-CP",
+    "Trích yếu": "về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-40005.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2023-08-28",
+  "files": [
+    {
+      "name": "2023_961 + 962_61-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSbuPpByN47UQ3V-6RWoF4ZL75Bxzy0djyGp-TKIVC-fYCH4860zo8eM33e0gFMoGAbVcu-5oFG0iZ7VLs4hTLg~~&file_name=2023_961+%2b+962_61-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_961 + 962_61-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSbuPpByN47UQ3V-6RWoF4Y-vVUvBxubKeAJ3TVpsilTsefxM_857k6sG-1u_c3fqTX66iX_wQIa-zRqliYviDA~~&file_name=2023_961+%2b+962_61-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40006/2023_961---962_61-2023-NĐ-CP.doc",
+      "sha256": "235fb5b24b209a217eee67231ba75f11e69e8c63a85a778dc30d60955473ba99",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1251",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2010-nd-cp-1251.htm",
+  "fetched_at": "2026-12-13T14:35:09.017563179Z",
+  "page_sha256": "7667ec1141e331edf0e3af366832aed4f1813089504cf39a7bdb20bb20521984",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "98/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Di sản văn hóa và Luật Sửa đổi, bổ sung một số điều của Luật Di sản văn hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-3143.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2010-10-03",
+  "files": [
+    {
+      "name": "2010_575 + 576-98_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLeOs7ScOQ5gUpjfskqo5X511P9IqMmctAUCER5dUE4_GJY87i7ggZU3LuOWkJQpj&file_name=2010_575+%2b+576-98_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1251/2010_575---576-98_2010_NĐ-CP.pdf",
+      "sha256": "2d974d5e88dadb80b4a49e4ea240a17858842bfdefa9304e1bb265ad39138329",
+      "bytes": 367867,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

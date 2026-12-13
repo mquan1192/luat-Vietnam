@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19883",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2016-nd-cp-19883.htm",
+  "fetched_at": "2026-12-13T14:27:16.774623177Z",
+  "page_sha256": "92c2efebd5bb752178111fae01b32710ea7e90deb8623430d8af409582d35b8e",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "55/2016/NĐ-CP",
+    "Trích yếu": "điều chỉnh mức lương hưu, trợ cấp mất sức lao động, trợ cấp hàng tháng và trợ cấp đối với giáo viên mầm non có thời gian làm việc trước năm 1995."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-19873.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2016-06-27",
+  "files": [
+    {
+      "name": "55_2016_NĐ-CP(14342).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS4kvnOMzVNvtgL9leifEHZ0U5d4QD0u0FkPPPnw5223fWPo9Le9ZdvJcqTDE5BgG&file_name=55_2016_N%c4%90-CP(14342).pdf",
+      "path": "raw/congbao/19883/55_2016_NĐ-CP-14342-.pdf",
+      "sha256": "20f53ba6d638ca1c34e2bc1d1f9368823309a1138b61ffd98eaac565e75d61b5",
+      "bytes": 299036,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20827",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2016-nd-cp-20827.htm",
+  "fetched_at": "2026-12-13T13:53:00.729243462Z",
+  "page_sha256": "5ca53b302788e56946dee1970ce7d6c75345208e14b488a4714529f02f3d022a",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/09/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "123/2016/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ, cơ quan ngang Bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-20826.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2016-09-19",
+  "files": [
+    {
+      "name": "123_2016_NĐ-CP(15339).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp72MWLg6YbtczN234e87FADhzsD_uO7Etmm7dZhwJao4h0fGVJCde6xyjLVbV_pE&file_name=123_2016_N%c4%90-CP(15339).pdf",
+      "path": "raw/congbao/20827/123_2016_NĐ-CP-15339-.pdf",
+      "sha256": "c035bc8126eb4219b839e7f2c1d608255ba8f489cb6c31b45c62c2e556edf821",
+      "bytes": 395706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

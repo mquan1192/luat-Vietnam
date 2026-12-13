@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "31",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2011-nd-cp-31.htm",
+  "fetched_at": "2026-12-13T14:01:44.206915302Z",
+  "page_sha256": "b380d247d19e7434c6ab2cb41b90279b69ab9cba526046d3cfd5cdd06e4fda3e",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "86/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-12503.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2011-10-01",
+  "files": [
+    {
+      "name": "2011_515 + 516-86_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoITdVwatHrK7h2uGuEWPcb9ea2UpHNz132XqUqpkxkD-MBXYjPpQ1U58bZWTJBLx&file_name=2011_515+%2b+516-86_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/31/2011_515---516-86_2011_NĐ-CP.pdf",
+      "sha256": "bc04425ba47e0fb00233d9a332a915a116f6954311f610841d3db3652dadafc5",
+      "bytes": 399864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

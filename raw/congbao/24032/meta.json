@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24032",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2017-nd-cp-24032.htm",
+  "fetched_at": "2026-12-13T13:54:52.868564423Z",
+  "page_sha256": "5a79e0f41bd1397f6bc141a30a9f676daccf2c31ef6746d5ad95ca8707d6b79c",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "05/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "74/2017/NĐ-CP",
+    "Trích yếu": "quy định cơ chế, chính sách đặc thù đối với Khu Công nghệ cao Hòa Lạc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-24030.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2017-06-28",
+  "files": [
+    {
+      "name": "2017_469 + 470_74-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfriSyPckGYDCpGWZ8sMO6RFGvo_KLH95SWN1L2HVhRg6ZIkNJhy6x_Jz_9rUB_0fwgF-ifQB0oUTs-cvxzpeA~~&file_name=2017_469+%2b+470_74-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_469 + 470_74-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfriSyPckGYDCpGWZ8sMO1PzPkR8KLAUSK9-DbalaDPazi9BZpdtMoJB1Oqlakb2Db3RjNnQwp6zoZ2UbNwF1g~~&file_name=2017_469+%2b+470_74-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24032/2017_469---470_74-2017-NĐ-CP.doc",
+      "sha256": "9efdb965661be131c6dfcbeb2dc4e1d93c451d665e10190bfba1066047f7827f",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

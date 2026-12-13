@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41014",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2024-nd-cp-41014.htm",
+  "fetched_at": "2026-12-13T12:56:22.952681840Z",
+  "page_sha256": "1623145f9145e04a50f0889eb1696a61d090d03d9b37a7e8137484bdff9200e8",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/01/2024",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "04/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 118/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ về sắp xếp, đổi mới và phát triển, nâng cao hiệu quả hoạt động của công ty nông, lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-41013.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2024-01-21",
+  "files": [
+    {
+      "name": "2024_123 + 124_04-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Wh72tvz3NcEmORivkOkwGAdWNI_i_dHKTZn0ftZO0J9lSUIpJBDZqjqXdSXD9N1YTCwkxoVsBUgBugtqCakqA~~&file_name=2024_123+%2b+124_04-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_123 + 124_04-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Wh72tvz3NcEmORivkOkwMoRmv8E4dChMehXvc71TfNZsb6freYexzGu6ch47mzhCFIflWD_ZXGNzgZB1Vp-6g~~&file_name=2024_123+%2b+124_04-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/41014/2024_123---124_04-2024-NĐ-CP.doc",
+      "sha256": "ee001e7d7d9d318e85c7250a1b1cd076e59265b8b01b60076cc038bf1c7f585f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

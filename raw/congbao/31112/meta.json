@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31112",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-47-2020-nd-cp-31112.htm",
+  "fetched_at": "2026-12-13T13:19:13.284452282Z",
+  "page_sha256": "f7ad562590c3553cecdff1462eef7b2bfc0f8332ed2d90e94a1987702e9bb58a",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/04/2020",
+    "Ngày hiệu lực": "25/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "47/2020/NĐ-CP",
+    "Trích yếu": "quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-31110.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2020-04-20",
+  "files": [
+    {
+      "name": "2020_387 + 388_47-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJfbB3ISxtZvfR8m7ZUwCf5-lyhhErd2fkoPEzv26xGCldONDjuEe1ZYV-Mp6Q4ij6Ao6n7Ohu6zHB8RQBYqQQ~~&file_name=2020_387+%2b+388_47-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_387 + 388_47-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJfbB3ISxtZvfR8m7ZUwCVnJAzotPv3ePYHTj2thR_5KyHNPcMfMgP8aAolupGbRlt5x1RuR4qOjHd7AL0a5iw~~&file_name=2020_387+%2b+388_47-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31112/2020_387---388_47-2020-NĐ-CP.doc",
+      "sha256": "704767736912384ebe3edbcdfe665551dffde81261db56fb281bedb41b222d71",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

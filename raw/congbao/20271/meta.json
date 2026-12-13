@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20271",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2016-nd-cp-20271.htm",
+  "fetched_at": "2026-12-13T14:23:43.645998471Z",
+  "page_sha256": "1812e94978bf88e297b0e706d3eb93e5e2e77d92ba633ca564efd0d3eac6a37e",
+  "attrs": {
+    "Công báo": "759 + 760",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện thực hiện xét nghiệm HIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/759-760-20265.htm",
+  "cong_bao_title": "Công báo số 759 + 760 ngày 2016-07-22",
+  "files": [
+    {
+      "name": "75_2016_NĐ-CP(14847).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH_X-fNpAfsPO3RnhHZIgpmuyITjKPReBwn7Zw42nMLKrxAffwZD3eTPKe7M3s2cT&file_name=75_2016_N%c4%90-CP(14847).pdf",
+      "path": "raw/congbao/20271/75_2016_NĐ-CP-14847-.pdf",
+      "sha256": "8e26fd952eac7ee5578c6473a9c8c6eddee0c731430d3e3235a41187d057500f",
+      "bytes": 383652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

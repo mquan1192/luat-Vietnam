@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9561",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2012-nd-cp-9561.htm",
+  "fetched_at": "2026-12-13T15:00:51.291791958Z",
+  "page_sha256": "9faffb283e0816d30c8601e14ef4d9f5b727cabb6f9901a68ef290a73e3fd08e",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/11/2012",
+    "Ngày hiệu lực": "25/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/2012/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về an toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-17167.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2012-11-21",
+  "files": [
+    {
+      "name": "2012_659 + 660-91_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgKHCag_0AsUirZXRdsj2tk8YCWdFNQSmbQlb8pnYA_vll6P5i5FcjGn8JTeqJ7zI&file_name=2012_659+%2b+660-91_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9561/2012_659---660-91_2012_NĐ-CP.pdf",
+      "sha256": "47ed50e8478ad0a31c277ebe2c63c1606c3b4f1eb42741dd777bbc1630495bf0",
+      "bytes": 626583,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

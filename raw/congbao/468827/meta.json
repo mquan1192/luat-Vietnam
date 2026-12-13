@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468827",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2026-nd-cp-468827.htm",
+  "fetched_at": "2026-12-13T12:24:23.219835928Z",
+  "page_sha256": "39889f709c31cec22ada7179f46710d2069db413bdb9c1298b5371c6ac4b48a6",
+  "attrs": {
+    "Công báo": "82",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/01/2026",
+    "Ngày hiệu lực": "19/01/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "28/2026/NĐ-CP",
+    "Trích yếu": "Quy định các danh mục chất ma túy và tiền chất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/82-46980.htm",
+  "cong_bao_title": "Công báo số 82 ngày 2026-02-04",
+  "files": [
+    {
+      "name": "2026_82_28/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1AIB_e5U_N6FDRoHW9QIP7sP8Osf1f5M24hA3w8hxgLBBnq-zISJCZVw9wchET6R&file_name=2026_82_28%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468827/2026_82_28-2026-NĐ-CP.docx",
+      "sha256": "38a2f6e6fd7160df7f1661f928a90dce6e390ba06f6c2b0690ec37eda2f8d74a",
+      "bytes": 171542,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_82_28/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2wGCJX1_6cqK_pudbsn25pcI5WfkgLYJKpobjgxbtuWXnO3ezeP_oshLZYMppy6p&file_name=2026_82_28%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

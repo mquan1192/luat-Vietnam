@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7272",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2013-tt-btc-7272.htm",
+  "fetched_at": "2026-12-13T15:34:15.353858353Z",
+  "page_sha256": "7a141b5fe6f234efc513f80f8ee1f0c4af3b6c448621da81c895fac0a6a5da11",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "103/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý, sử dụng lệ phí cấp giấy phép vận tải thủy"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-7261.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2013-08-18",
+  "files": [
+    {
+      "name": "2013_485 + 486-103_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUNwEE6Bxph0TxbyELGoH9D8rJVmFDKe3pwA6jttF3SLLIQ_mzIs0dRwRV4QmVGod&file_name=2013_485+%2b+486-103_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7272/2013_485---486-103_2013_TT-BTC.pdf",
+      "sha256": "a12b170f467a5d84d527039563ce864f5024a69394969244cd5b1b0e6bc0f9a2",
+      "bytes": 326015,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

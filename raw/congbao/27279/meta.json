@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27279",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2018-nd-cp-27279.htm",
+  "fetched_at": "2026-12-13T13:40:37.738033896Z",
+  "page_sha256": "0e26abc553a5760a6c28ae4ddd808aae2f3adc336055d05d6be8b99407a899ba",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "119/2018/NĐ-CP",
+    "Trích yếu": "quy định về hóa đơn điện tử khi bán hàng hóa, cung cấp dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-27275.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2018-09-22",
+  "files": [
+    {
+      "name": "2018_929 + 930_119-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuSbOGGZabP8LHeLl2DBM-4dDkil2QSM9fGAwQGR7WFu9ZM3kW2ZHVxR7cRFedyrZsuFtj1__BfsbYv9ESkazw~~&file_name=2018_929+%2b+930_119-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_929 + 930_119-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuSbOGGZabP8LHeLl2DBM6cYm3oEdSWCq8EaaImI-i_-qa964wKxG8No06R0WEIU84Sii2pJwXRbiJCRPNR-1A~~&file_name=2018_929+%2b+930_119-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27279/2018_929---930_119-2018-NĐ-CP.doc",
+      "sha256": "7dd510382f3d347f4c720616c77bc913bf643caa6426be7cf71983260d8887e4",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

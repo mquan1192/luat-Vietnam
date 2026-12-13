@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32573",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-137-2020-nd-cp-32573.htm",
+  "fetched_at": "2026-12-13T13:22:50.019060441Z",
+  "page_sha256": "9276f3d8108d6752a7392dc29cf7cc085b42534a76348392e7375946ce6def16",
+  "attrs": {
+    "Công báo": "1139 + 1140",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "11/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "137/2020/NĐ-CP",
+    "Trích yếu": "về quản lý, sử dụng pháo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1139-1140-32572.htm",
+  "cong_bao_title": "Công báo số 1139 + 1140 ngày 2020-12-10",
+  "files": [
+    {
+      "name": "2020_1139 + 1140_137-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SfSHtJBrr9QEYC0YSvyBxrP1rDBipEivm6--zYdUwgjJm_Sisbk5iP7RKPpVxJbY2kWUZJ04RuNr0HeJCizqw~~&file_name=2020_1139+%2b+1140_137-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1139 + 1140_137-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SfSHtJBrr9QEYC0YSvyB9kl5XhqPOhou0bAChk-lpgeuzOhIipVUQXuqE8GprrT5NWgRc8VIM3QPx8vKoHIUA~~&file_name=2020_1139+%2b+1140_137-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32573/2020_1139---1140_137-2020-NĐ-CP.doc",
+      "sha256": "4b56f641ca6637de6d35660aa834c49d2b5fb2fbce8b26b034dbd72a0965cb16",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

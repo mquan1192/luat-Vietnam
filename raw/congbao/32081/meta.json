@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32081",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2020-nd-cp-32081.htm",
+  "fetched_at": "2026-12-13T13:24:33.211485897Z",
+  "page_sha256": "5255785837df49bc7d5170d0872273e5fdbde14695722896f2695d0991278770",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "109/2020/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế tiêu thụ đặc biệt đối với ô tô sản xuất hoặc lắp ráp trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-32080.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2020-09-27",
+  "files": [
+    {
+      "name": "2020_899 + 900_109-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgX9BmLEq9HYUQORAdxwpkTsaTDOUNpzKf3kYaVKQuh_aNnaXyBHqdzRhZwqgViMiwo5wZQjCszvYvUEmdo-tKA~~&file_name=2020_899+%2b+900_109-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_899 + 900_109-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgX9BmLEq9HYUQORAdxwpkYlGPRB33OypvrIprKIlqs1NBNcPfnxUFyU_FiBmmN8rc07hlz5V5zd51StmoDowWw~~&file_name=2020_899+%2b+900_109-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32081/2020_899---900_109-2020-NĐ-CP.doc",
+      "sha256": "bac020b0c3690200ceab7ea6ba9f5b2319265266c20c04ff8b67b392851df444",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

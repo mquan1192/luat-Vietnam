@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21832",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2016-tt-nhnn-21832.htm",
+  "fetched_at": "2026-12-13T14:30:45.675584043Z",
+  "page_sha256": "fdd200a274f559cf66f794e73debde54ab001e0417b64bc056831bf069593641",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "33/2016/TT-NHNN",
+    "Trích yếu": "quy định về các tỷ lệ khoản thu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam đối với khoản nợ xấu được mua bằng trái phiếu đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-21824.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2017-01-12",
+  "files": [
+    {
+      "name": "33_2016_TT-NHNN(16314).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXsbcMnn8_kG1aXEAYM9IShf_VK5Rby17s31RJL7dPrURWO_1YCPBo_Dqt1cV678&file_name=33_2016_TT-NHNN(16314).pdf",
+      "path": "raw/congbao/21832/33_2016_TT-NHNN-16314-.pdf",
+      "sha256": "b9aaeceb29567f0642baa59c934a23b227dde04f593b79f72ff251f020d94581",
+      "bytes": 287538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

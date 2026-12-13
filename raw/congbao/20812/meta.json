@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20812",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-76-nq-cp-20812.htm",
+  "fetched_at": "2026-12-13T15:21:16.550929899Z",
+  "page_sha256": "8f8453031ae24a9be94ee3c7fa968932cdb0e3f9acf74556ad62d1de54b2b580",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/09/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "76/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-20793.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2016-09-16",
+  "files": [
+    {
+      "name": "76_NQ-CP(15295).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3fWZPnUrjxdakh4G5iIrSyimu03mNqmssjpeVSMku2aPIdi1-xyUPHkh30IdXkji&file_name=76_NQ-CP(15295).pdf",
+      "path": "raw/congbao/20812/76_NQ-CP-15295-.pdf",
+      "sha256": "1a9620b57e151624585125462e431eb094425bbca1ffa258b21087313cb2071f",
+      "bytes": 358481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

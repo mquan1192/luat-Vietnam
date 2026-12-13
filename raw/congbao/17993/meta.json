@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17993",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2015-nd-cp-17993.htm",
+  "fetched_at": "2026-12-13T14:35:26.357029813Z",
+  "page_sha256": "1ae74371894eed44c5737492940faeee33b83864f973216581ff2a731f6caaf2",
+  "attrs": {
+    "Công báo": "1135+1136",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/10/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "100/2015/NĐ-CP",
+    "Trích yếu": "về phát triển và quản lý nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11351136-17992.htm",
+  "cong_bao_title": "Công báo số 1135+1136 ngày 2015-11-22",
+  "files": [
+    {
+      "name": "100_2015_NĐ-CP(12626).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6CfZVWKvus902Zw7_510auFx6OAelXMGuUHlO0Wr1MkgPooGRK_6_cQQInJGctUI&file_name=100_2015_N%c4%90-CP(12626).pdf",
+      "path": "raw/congbao/17993/100_2015_NĐ-CP-12626-.pdf",
+      "sha256": "3b202cb2f48452d9476a4c118db2bf72014403307b35cddb42b709089dd2ef9e",
+      "bytes": 522121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11362",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2015-nd-cp-11362.htm",
+  "fetched_at": "2026-12-13T14:40:57.887188911Z",
+  "page_sha256": "d95b7d6616c3f49bc55cf4af02d3a5e6c923a05d2debd77c3faa8fdbb3a44dae",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2015/NĐ-CP",
+    "Trích yếu": "quy định lập, quản lý hành lang bảo vệ nguồn nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-11361.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2015-05-19",
+  "files": [
+    {
+      "name": "2015_553 + 554-43_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU1SL2-MUtIySLKwJM5m0CiK0mvkPOzp23H7DfTWJ9OO5I_XlIIO2X7IvFTvhBGqM&file_name=2015_553+%2b+554-43_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11362/2015_553---554-43_2015_NĐ-CP.pdf",
+      "sha256": "3a0b1b1c33ef14d8cebaf798a47aa0e0db955ba28ac0e6f760412029dc85e2fe",
+      "bytes": 360662,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

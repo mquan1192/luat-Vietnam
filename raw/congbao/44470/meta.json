@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44470",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2025-nd-cp-44470.htm",
+  "fetched_at": "2026-12-13T12:42:50.058902581Z",
+  "page_sha256": "43ec434405cf4da5580f6a210c79bc1008822b13b8229bd293d47d5fba7f0738",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/03/2025",
+    "Ngày hiệu lực": "03/01/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "55/2025/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-44469.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_543 + 544_55-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2trPtIpVNXkO03echmn_soZqfvfvq6lSUlSn4uLlsINzcfb8XQkLFlIUdWqPlLdl3ICQ3UqN07-9c_yc3pa6Og~~&file_name=2025_543+%2b+544_55-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_543 + 544_55-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2trPtIpVNXkO03echmn_so-510gULW4JrDgC6N7iN3jc4WBeU4sDpW3Ex18W2QieTOsQuupfUFFRIJCKSc-d5g~~&file_name=2025_543+%2b+544_55-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44470/2025_543---544_55-2025-NĐ-CP.doc",
+      "sha256": "e93422773e5b837dc32eaa02b5d0f18a7eb95de8c58a38f640240f259b20a232",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

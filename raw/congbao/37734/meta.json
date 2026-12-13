@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37734",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-57-2022-nd-cp-37734.htm",
+  "fetched_at": "2026-12-13T13:09:01.649466316Z",
+  "page_sha256": "635b28036e0bf706aedd8a12b68a735f890eaf87239e90134d67d681b9566ba9",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/08/2022",
+    "Ngày hiệu lực": "25/08/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "57/2022/NĐ-CP",
+    "Trích yếu": "quy định các danh mục chất ma túy và tiền chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-37733.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2022-09-05",
+  "files": [
+    {
+      "name": "2022_709 + 710_57-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJTjcXEdO2_Pu0JyTUYpTyPvovUt0rel_BnYVLCGNsBDgvqb3aPsQBXd_uoyKha7iidNiWTFTqwuUPbqhAyHavQ~~&file_name=2022_709+%2b+710_57-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_709 + 710_57-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJTjcXEdO2_Pu0JyTUYpTyJl0JB0TRG7jeB2VBk0Fp54gI0d0pPREKUlIy4BjVhfViyFb0AIZeA9wsyUZ_WxK5Q~~&file_name=2022_709+%2b+710_57-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37734/2022_709---710_57-2022-NĐ-CP.doc",
+      "sha256": "79f6c6e15d668b4c47bb498de2a93ba370fb178f8b6203a2ab5c4aaaef4a31dd",
+      "bytes": 1671168,
+      "content_type": "application/msword"
+    }
+  ]
+}

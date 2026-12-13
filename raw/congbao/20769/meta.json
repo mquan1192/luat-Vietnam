@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20769",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2016-tt-btc-20769.htm",
+  "fetched_at": "2026-12-13T14:54:54.056732217Z",
+  "page_sha256": "e2c1e73718b64adc16da7955d4df1ec3625ebc85ba5c77f09b8c379eb7f90775",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2016",
+    "Ngày hiệu lực": "06/09/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "123/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí cầu Yên Lệnh quốc lộ 38."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-20761.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2016-09-09",
+  "files": [
+    {
+      "name": "123_2016_TT-BTC(15268).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59mVH3_3-moSR4BRDkTH8ZJpvciNv0-6GhmWdG4Trb-N-8B3JzHSxXERdFnBIUaL&file_name=123_2016_TT-BTC(15268).pdf",
+      "path": "raw/congbao/20769/123_2016_TT-BTC-15268-.pdf",
+      "sha256": "ffaa01ab28272a92f3c6ebda3f4b20fabe66b227ce92a5f80fe71badcc1f4684",
+      "bytes": 297712,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2021-nd-cp-34006.htm",
+  "fetched_at": "2026-12-13T13:17:12.933557918Z",
+  "page_sha256": "6d0944499deb67c3d52e58a5d4e2547c2db3b6d87229d84b67d09979c64b90b5",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/07/2021",
+    "Ngày hiệu lực": "20/08/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "66/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Phòng, chống thiên tai và Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-34005.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2021-07-20",
+  "files": [
+    {
+      "name": "2021_673 + 674_66-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPGUYwyKW2Pe7YNLE-kIjxPaMy8DleHvIHrU_YRFHluYRB2idwXEwuhZV9476112CuveBFAbK_5Z3S-nNEE1RQ~~&file_name=2021_673+%2b+674_66-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_673 + 674_66-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPGUYwyKW2Pe7YNLE-kIj-85cCVLeul3yHjPjbCxnR6J1CcK3l-Bs_215ZNeXSBKY1INIwpKg1TZJ9jlh8oC7Q~~&file_name=2021_673+%2b+674_66-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34006/2021_673---674_66-2021-NĐ-CP.doc",
+      "sha256": "f6a00cffd0edb225c62befc9bc0aa0a51c18823d13f663b7e7874921399bf71c",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

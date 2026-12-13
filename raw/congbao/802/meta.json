@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "802",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2011-nd-cp-802.htm",
+  "fetched_at": "2026-12-13T14:43:06.200162768Z",
+  "page_sha256": "63c5c4aa5a83556921f05a3ce569a496033dfc2493e73feff6e6a391c4739585",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/04/2011",
+    "Ngày hiệu lực": "05/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/2011/NĐ-CP",
+    "Trích yếu": "quy định về đánh giá môi trường chiến lược, đánh giá tác động môi trường, cam kết bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-9747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2011-05-04",
+  "files": [
+    {
+      "name": "2011_241 + 242-29_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoY6yvxFrAkNSB0seKTBpAgV2KW8yZApRx9qpehbFMpOa5msx4nHD1lc2WTndkedD&file_name=2011_241+%2b+242-29_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/802/2011_241---242-29_2011_NĐ-CP.pdf",
+      "sha256": "d63e26e4eb113ad20c268f29204f2d4298c73bcf184c22e274d78d4b70ba3c44",
+      "bytes": 482213,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

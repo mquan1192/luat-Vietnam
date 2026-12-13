@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15303",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2012-nd-cp-15303.htm",
+  "fetched_at": "2026-12-13T13:27:32.905819349Z",
+  "page_sha256": "70caf183970c54307862cb751ccd872b5edfb7041b29b9c4c6fb139c94b6b2f4",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "15/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2012/NĐ-CP",
+    "Trích yếu": "quy định cơ sở dữ liệu về thi hành án hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-15302.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2012-04-03",
+  "files": [
+    {
+      "name": "2012_293 + 294-20_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUv9N9MzFYeuacGVrbqu_yyDcLz5zTG_X7k1YYX2BDAaTDAFdTrg9qCCYoIwCeff_&file_name=2012_293+%2b+294-20_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/15303/2012_293---294-20_2012_NĐ-CP.pdf",
+      "sha256": "376bb4294fcf7581f12684e7ab0435a75b8dd88c4235b510b560b68588db9fe8",
+      "bytes": 245671,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12120",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2014-nd-cp-12120.htm",
+  "fetched_at": "2026-12-13T14:49:42.282632820Z",
+  "page_sha256": "12a468a52dcc5734550c271420e2cd6256ed73f43857bf9b2e71dd59aec21d1a",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/07/2014",
+    "Ngày hiệu lực": "07/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "72/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Điều 3 của Nghị định số 18/2008/NĐ-CP ngày 04 tháng 02 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-12116.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2014-08-05",
+  "files": [
+    {
+      "name": "2014_735 + 736-72_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYQk9Ovdue7onP2_7WuZXyiviury8NZ9T3e_i68V-HLc3nDljD76hMWC4m9EpWlyk&file_name=2014_735+%2b+736-72_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12120/2014_735---736-72_2014_NĐ-CP.pdf",
+      "sha256": "92a34a28a5b0acbbd1f410cdecd9ebf2b524ccd57c614846d5faebf383cddccf",
+      "bytes": 302283,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

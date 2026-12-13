@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29080",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2019-nd-cp-29080.htm",
+  "fetched_at": "2026-12-13T13:34:21.220670924Z",
+  "page_sha256": "ec51d0e18a5074938bafdfe1adef75ea5542f61487386bd401cabdcdccdfb265",
+  "attrs": {
+    "Công báo": "483 + 484",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/06/2019",
+    "Ngày hiệu lực": "25/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành một số điều của Luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/483-484-29079.htm",
+  "cong_bao_title": "Công báo số 483 + 484 ngày 2019-06-18",
+  "files": [
+    {
+      "name": "2019_483 + 484_49-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRApLXDtVMJdKngFxuIn9jnqK6afv-iri2z0nfwFbyKtwSjOlPJfDs-I8fSSwICpsbtgX64vI2VAZeAaHGP25YDQ~~&file_name=2019_483+%2b+484_49-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_483 + 484_49-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRApLXDtVMJdKngFxuIn9jnjssFnxcMdutC_F1qwc-A66On6iPnwRTohGhLFVLK3Y-hWiABxZaLYpWzcBfD60gYQ~~&file_name=2019_483+%2b+484_49-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29080/2019_483---484_49-2019-NĐ-CP.doc",
+      "sha256": "fbd1da84cd0cc8a7d2699615aaa92d5e0aa01fb55c975c67ad9d0a58ea3c8ccb",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5130",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-42-2014-nd-cp-5130.htm",
+  "fetched_at": "2026-12-13T14:51:50.944559801Z",
+  "page_sha256": "86abca347add143e9f0908fcda4d62126529bd0c566d8233a6b20fd7489ff83f",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2014/NĐ-CP",
+    "Trích yếu": "về quản lý hoạt động bán hàng đa cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10139.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2014-05-26",
+  "files": [
+    {
+      "name": "2014_529 + 530-42_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRBKYuBHOfoqZpCzgopr8KOrsUXtcexjN-1Z-rJp8PDQkM0zbShuw1XI4axo2emft&file_name=2014_529+%2b+530-42_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5130/2014_529---530-42_2014_NĐ-CP.pdf",
+      "sha256": "1574787b867f6e7e89495b2cba699a83b58733414eacf1cb22df741cfaa1c167",
+      "bytes": 436603,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

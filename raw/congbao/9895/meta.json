@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9895",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-175-2013-nd-cp-9895.htm",
+  "fetched_at": "2026-12-13T14:38:41.190071820Z",
+  "page_sha256": "d11ea4153420f2e7b1be0ea25a5b06bb35c596ae56d86ec3132075021122bc07",
+  "attrs": {
+    "Công báo": "845 + 846",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/11/2013",
+    "Ngày hiệu lực": "30/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "175/2013/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tổng công ty Đường sắt Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-9894.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2013-12-02",
+  "files": [
+    {
+      "name": "2013_845 + 846-175_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYlf-PhesBkcMky6-0WJhdRuN0lRsDhI_7FruOd_yl7_5oBtbAmkaZR7nUOI66f1B&file_name=2013_845+%2b+846-175_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9895/2013_845---846-175_2013_NĐ-CP.pdf",
+      "sha256": "f2489126558aa780c60114bc80df991d5bb79538880218f2ae3bb2de56bd2bf0",
+      "bytes": 745513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17635",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bkhdt-17635.htm",
+  "fetched_at": "2026-12-13T15:03:07.955080090Z",
+  "page_sha256": "993c0da0be721d4ac3fafb8c98e11490421f7e5f41cf2684f40981d906c9236a",
+  "attrs": {
+    "Công báo": "1045+1046",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2015",
+    "Ngày hiệu lực": "12/11/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "08/2015/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10451046-17629.htm",
+  "cong_bao_title": "Công báo số 1045+1046 ngày 2015-10-16",
+  "files": [
+    {
+      "name": "2015_1045+1046-08_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREHmd2_orpuBDqCMjj2dg6AANxO54kvnh_ExUKRyogiTHOAHjG7kXozqYTns6U8Q3y4lSimtKhsUj_tqI4P76Gg~~&file_name=2015_1045%2b1046-08_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17635/2015_1045-1046-08_2015_TT-BKHĐT.pdf",
+      "sha256": "91949823fec6b99deb6dff8f424bbc0e550b9404443e59d1040c20505577d892",
+      "bytes": 810826,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

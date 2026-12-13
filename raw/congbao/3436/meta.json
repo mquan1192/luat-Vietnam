@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3436",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-197-2012-tt-btc-3436.htm",
+  "fetched_at": "2026-12-13T15:34:53.425266896Z",
+  "page_sha256": "3c4ba6ed3e804904b4bdbcdd389fc5f0a107de25100c5df022ba6f90bbe2b14b",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "197/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ theo đầu phương tiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-17409.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2012-12-20",
+  "files": [
+    {
+      "name": "2012_755 + 756-197_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrAs_8B7My6xt6cAYeV1bAUOAYqBA7l61cUPPEkKLFOfPU9EN0D8fLlhyg0umeYen2QfySa3Cj7RHiMmpMMRxkQ~~&file_name=2012_755+%2b+756-197_2012_TT-BTC.pdf",
+      "path": "raw/congbao/3436/2012_755---756-197_2012_TT-BTC.pdf",
+      "sha256": "1c916c9fe3cb6232a54eafca498cb2cc612954dfd73444093819856151f6ce92",
+      "bytes": 386077,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

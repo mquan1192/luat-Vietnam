@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22617",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bkhcn-22617.htm",
+  "fetched_at": "2026-12-13T14:27:29.526522058Z",
+  "page_sha256": "09c758734408cd44769ae7285dcb3dce626f3ae02cb70479d2774fd937910813",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/01/2017",
+    "Ngày hiệu lực": "30/03/2017",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "01/2017/TT-BKHCN",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 54/2016/NĐ-CP ngày 14 tháng 6 năm 2016 của Chính phủ quy định cơ chế tự chủ của tổ chức khoa học và công nghệ công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-22616.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2017-04-12",
+  "files": [
+    {
+      "name": "01_2017_TT-BKHCN(17135).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQswN7-Tn_7vOTu5rQ-RpwWCIMvgNmui1ROPPpgZCsTJwEsiEiMmXtmoUhNj_7B58&file_name=01_2017_TT-BKHCN(17135).pdf",
+      "path": "raw/congbao/22617/01_2017_TT-BKHCN-17135-.pdf",
+      "sha256": "ad7fcf8dffbab3ce0190714af7f9fdb063706f24d6eb608e65373c073b6266b0",
+      "bytes": 520598,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

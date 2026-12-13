@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4005",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-538-qd-ttg-4005.htm",
+  "fetched_at": "2026-12-13T15:20:53.817332374Z",
+  "page_sha256": "d74e0cd94b1f5639d75b977344ee06aa356d9b8de18b6c567a56a236eabbb257",
+  "attrs": {
+    "Công báo": "187 + 188",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "29/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "538/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án thực hiện lộ trình tiến tới bảo hiểm y tế toàn dân giai đoạn 2012 - 2015 và 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-3995.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2013-04-10",
+  "files": [
+    {
+      "name": "2013_187 + 188-538_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCqsizllFFnHKZ1GoSQmipxVk2DhVuCJWYG9Sn40kAVsvCPQcBuduSPhEBxGUGZql&file_name=2013_187+%2b+188-538_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4005/2013_187---188-538_QĐ-TTg.pdf",
+      "sha256": "81159369d8197a1a6853fe9d78bace8282972c981e27e4874656a92cb53b1d85",
+      "bytes": 327461,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468940",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2026-nd-cp-468940.htm",
+  "fetched_at": "2026-12-13T12:23:21.313196058Z",
+  "page_sha256": "350079d0dfcda9ded806ae1dbf68f696765eeb59356abd9efa1d2f05414497be",
+  "attrs": {
+    "Công báo": "121",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/02/2026",
+    "Ngày hiệu lực": "09/02/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "54/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực nhà ở, kinh doanh bất động sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-47020.htm",
+  "cong_bao_title": "Công báo số 121 ngày 2026-02-25",
+  "files": [
+    {
+      "name": "2026_121_54/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVCE4uWoeInyuZiYeR8tdooOxSbrWVRVQsbqNATFNDbsZINtawwgyPKBtL_M2OdR6&file_name=2026_121_54%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468940/2026_121_54-2026-NĐ-CP.docx",
+      "sha256": "83d6e7f275cf1976d93423c214f556d42529164b83a0c1b2766b2acdb61528bd",
+      "bytes": 58536,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_121_54/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwU0_6Sav5MXLskn5BDb0y2Mbm449dpumZtVDBUsUaz05O-S4-k36EqOjlyY2rHiBL&file_name=2026_121_54%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

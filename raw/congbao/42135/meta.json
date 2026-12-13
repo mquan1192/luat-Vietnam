@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42135",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2024-nd-cp-42135.htm",
+  "fetched_at": "2026-12-13T12:52:48.833482453Z",
+  "page_sha256": "5748c83f617a84305fb3d8b2ae5e7bbd593cae14eb33e11db519846bf348bc00",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/06/2024",
+    "Ngày hiệu lực": "15/08/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "68/2024/NĐ-CP",
+    "Trích yếu": "quy định về chữ ký số chuyên dùng công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-42134.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2024-07-09",
+  "files": [
+    {
+      "name": "2024_777 + 778_68-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgD1fIvDMheJYQoYOvu-s9ZTuuoxpsuGNLY4bTIIUsFeKtziLRjp4MKAeAbEP_aTs-2U7CTpeF3A8JsNfhz7I8w~~&file_name=2024_777+%2b+778_68-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_777 + 778_68-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgD1fIvDMheJYQoYOvu-s9UptHiXNLzVITqUtdcevj38rEWbF0sDoy3QNnUDgnkeGK8mAQDsrd-Ka55k8k-FgBQ~~&file_name=2024_777+%2b+778_68-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42135/2024_777---778_68-2024-NĐ-CP.doc",
+      "sha256": "7c6e57ce54af5b005001273df377deb7b46eb9174f3caeb4e8309f70fe5a8fd0",
+      "bytes": 360448,
+      "content_type": "application/msword"
+    }
+  ]
+}

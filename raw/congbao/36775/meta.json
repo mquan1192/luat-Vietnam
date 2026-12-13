@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36775",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2022-nd-cp-36775.htm",
+  "fetched_at": "2026-12-13T13:11:04.388694879Z",
+  "page_sha256": "afcdc27ad409320f86b561eb963bd604a7e0ded71b5799ed17ae337cb1596130",
+  "attrs": {
+    "Công báo": "225 + 226 , 227 + 228",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "15/2022/NĐ-CP",
+    "Trích yếu": "quy định chính sách miễn, giảm thuế theo Nghị quyết số 43/2022/QH15 của Quốc hội về chính sách tài khóa, tiền tệ hỗ trợ Chương trình phục hồi và phát triển kinh tế - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-36774.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2022-02-10",
+  "files": [
+    {
+      "name": "2022_225 + 226_15-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nQ4uWOO12cE5xbj_Ete1pnSs0gBg80-9dYHBYaDRuC8m71toNqmC5ijA7_z08AMpFW4c1UXAcynAeGCTr7LXA~~&file_name=2022_225+%2b+226_15-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36775/2022_225---226_15-2022-NĐ-CP.doc",
+      "sha256": "f0b7f3a5b7d7e6eac4e4664f9f410203d59e9a107e91ff54a8479176b665ce64",
+      "bytes": 2146304,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_225 + 226_15-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nQ4uWOO12cE5xbj_Ete1hVkOX1UDe8mADqWDePR7mDSCbuHR1gXNJmduvJoDE8kRHonjXplpDkQyAkoF1ELyg~~&file_name=2022_225+%2b+226_15-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_227 + 228_15-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nQ4uWOO12cE5xbj_Ete1m0iXX6to-nvAqMuUMjKZkVDHnf832ghko7bipEatrhF5LWMfxCzsMjeQnirafjYtw~~&file_name=2022_227+%2b+228_15-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_227 + 228_15-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nQ4uWOO12cE5xbj_Ete1nz2L-pH6O4Dv43QmTylqWRI7QbM9QTV7hxUgh5TgE38HQR_qlHDP6l6OXlHlgg4Zg~~&file_name=2022_227+%2b+228_15-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36775/2022_227---228_15-2022-NĐ-CP.doc",
+      "sha256": "222d03fd35ce6a9e5fe624abae271b8f34812c8c9e8f0e4eed9516549dd7efe9",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

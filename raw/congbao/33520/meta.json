@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33520",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2021-nd-cp-33520.htm",
+  "fetched_at": "2026-12-13T13:19:44.420486273Z",
+  "page_sha256": "3953ce16f46750199dd2d69d7a0bd88b35e0547c72038239b6402e2d4f7f9a77",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/03/2021",
+    "Ngày hiệu lực": "20/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 41/2014/NĐ-CP ngày 13 tháng 5 năm 2014 của Chính phủ quy định về tổ chức và hoạt động thanh tra Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-33519.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2021-04-07",
+  "files": [
+    {
+      "name": "2021_507 + 508_25-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTZtMZgVGKR8mRdr1SKNlXbjdPC23UG45_vwgDL7fem7tvfFFOWXhmRtDjPavpq9QgdLEtgBAfPA48haJY_WESA~~&file_name=2021_507+%2b+508_25-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_507 + 508_25-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTZtMZgVGKR8mRdr1SKNlXdzW0MytoX54zjvott-cHalPjlXeZiyQhpY3_iC_-iz4qgExZgcjtsQU974yDnKuFw~~&file_name=2021_507+%2b+508_25-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33520/2021_507---508_25-2021-NĐ-CP.doc",
+      "sha256": "b9f6979d172ea5ffd21968afde235c233b50ffc29976ee2078967da663718a63",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

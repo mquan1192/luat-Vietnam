@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3042",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2014-nd-cp-3042.htm",
+  "fetched_at": "2026-12-13T14:45:43.195534822Z",
+  "page_sha256": "dd308a94f5559dbdadd9c8386ef193612e6aca76781b642605b1e836d75d27de",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "121/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Công ước Lao động hàng hải năm 2006 về chế độ lao động của thuyền viên làm việc trên tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-3041.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2015-01-09",
+  "files": [
+    {
+      "name": "2015_37 + 38-121_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjAjzVwNXxthTjhjMTr5g4ezkBxvLH3RMSu_8GKENamk2crZnntv6jOwoLzDNi7Eh&file_name=2015_37+%2b+38-121_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3042/2015_37---38-121_2014_NĐ-CP.pdf",
+      "sha256": "cfc1f2473f6567ff3d9a2bd736c5a215f08ecdd7102cb8c9d1a4874923a1b858",
+      "bytes": 382703,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

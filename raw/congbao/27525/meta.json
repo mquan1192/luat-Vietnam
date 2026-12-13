@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27525",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-146-2018-nd-cp-27525.htm",
+  "fetched_at": "2026-12-13T13:39:33.053163992Z",
+  "page_sha256": "9c4b748e97c5893a9c19c1e499f524c0a54965e228cd0e3296232442c4187f62",
+  "attrs": {
+    "Công báo": "1019 + 1020",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "146/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn biện pháp thi hành một số điều của Luật bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1019-1020-27522.htm",
+  "cong_bao_title": "Công báo số 1019 + 1020 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1019 + 1020_146-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIEsr7JS2aq07itfddUfPCNRlh6O57NWe5pDpDqsBfUsqGhrAdCcLLZH8DtNZ9f501kBwgOHwiXFlbDgnoHClYQ~~&file_name=2018_1019+%2b+1020_146-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1019 + 1020_146-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIEsr7JS2aq07itfddUfPCOO5MYzcNKUKbXnkJTVgJ7Ym1C7-XtE_N2UHuP8qS15KUMyROKcXtu6m_uBi3adtEQ~~&file_name=2018_1019+%2b+1020_146-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27525/2018_1019---1020_146-2018-NĐ-CP.doc",
+      "sha256": "75447dac8fe222b95894aed2f144601c06f6cb48f54a40322e0a4c2ee2748baf",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

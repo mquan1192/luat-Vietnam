@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21768",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-274-2016-tt-btc-21768.htm",
+  "fetched_at": "2026-12-13T15:08:37.941244807Z",
+  "page_sha256": "8f904402fdb1a1685ccf60272d78fbaf8b33280b3937dc2e9f3f7a694c9b089c",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "274/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí hải quan và lệ phí hàng hóa, phương tiện quá cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-21763.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "274_2016_TT-BTC(16253).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK2kfu9Je_ohrqAwTbdSt7a4mNye5fOOeSYtR_veJiv-w9cLVzMFMiPfE0wH8m1nG&file_name=274_2016_TT-BTC(16253).pdf",
+      "path": "raw/congbao/21768/274_2016_TT-BTC-16253-.pdf",
+      "sha256": "a0c453d3e490766fdd2f393a976c9d5720135ca501e197d8cf86300e15aec43c",
+      "bytes": 440066,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24697",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2017-nd-cp-24697.htm",
+  "fetched_at": "2026-12-13T13:52:17.331747283Z",
+  "page_sha256": "ff26b4314715a7eaa210d79dc6c78fc91c46354d9a507498c81ef1da6ae19eb0",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "103/2017/NĐ-CP",
+    "Trích yếu": "quy định về thành lập, tổ chức, hoạt động, giải thể và quản lý các cơ sở trợ giúp xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-24696.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2017-09-23",
+  "files": [
+    {
+      "name": "2017_699 + 700_103-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReJ7kpxca9mWgVidxr4J04aWnWeYQeOQHHDnibB5bFrBOwLsYH3ERJXl1jiAeFCE1BvwB7vJRNpPug_dlxDFhZA~~&file_name=2017_699+%2b+700_103-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_699 + 700_103-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReJ7kpxca9mWgVidxr4J04RLhMtTfyiuIKD09B7s0S60BTmYCjCOlRUtFzNBMClDEce_L30aovkQnfW0X8a2PNg~~&file_name=2017_699+%2b+700_103-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24697/2017_699---700_103-2017-NĐ-CP.doc",
+      "sha256": "c62df0df26a1298cfaa804746b8647a7b609bcf1262e9d05b93c9640f8ba1d91",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25788",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-11-2018-nd-cp-25788.htm",
+  "fetched_at": "2026-12-13T13:46:02.561321963Z",
+  "page_sha256": "3b0a4bc398c3bf181653f5d1754f0b72d0bed7f11bd7576af956e5f08052e71b",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/01/2018",
+    "Ngày hiệu lực": "16/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2018/NĐ-CP",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Tổng công ty Đường sắt Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-25787.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2018-02-06",
+  "files": [
+    {
+      "name": "2018_343 + 344_11-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrmb6Egi4NdiU3BdhdOa1Zj2ODXBO6k9Ruox7WBwUzFUP7AUmvZ5F2-Rc42cQE6_8y943gpZt84rv9IcppWZfpA~~&file_name=2018_343+%2b+344_11-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_343 + 344_11-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrmb6Egi4NdiU3BdhdOa1Zkn5F9MJCfDprxFkkpajwCnfTxXJb1cUutwAAOKTTIYT73sVVpMtaS3qs7ZMi1RoVA~~&file_name=2018_343+%2b+344_11-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25788/2018_343---344_11-2018-NĐ-CP.doc",
+      "sha256": "0e6f7517a6a5e3414ead2858a4c1e369e7175d9e7b31a850d082233fb0c50b38",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

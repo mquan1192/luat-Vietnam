@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33565",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2021-nd-cp-33565.htm",
+  "fetched_at": "2026-12-13T13:18:13.730817087Z",
+  "page_sha256": "b013a3828d99da393e9d8f1658cdc2afb1d91cedd4294fc9e818f06bd3627ffd",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2021/NĐ-CP",
+    "Trích yếu": "về việc thành lập, tổ chức và hoạt động của Quỹ hỗ trợ phát triển hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-33560.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2021-04-12",
+  "files": [
+    {
+      "name": "2021_527 + 528_45-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoPBhReh-JvAwU_yiEbGQmdFgzeFGmdYbmV18s4ro4Dpd3QebCmG-5FAVAkMayDlBto3rWTkYfKyNlCluVbMkKQ~~&file_name=2021_527+%2b+528_45-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_527 + 528_45-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoPBhReh-JvAwU_yiEbGQmbko_JSCrDUPZ_bdeJzSUBSPT-0uAbGI9rA3ET1r2XyILMVhcFunTcg2sKrpq8C13g~~&file_name=2021_527+%2b+528_45-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33565/2021_527---528_45-2021-NĐ-CP.doc",
+      "sha256": "fc109b6a9d1a6c8102b0459bc806b9cdf0e3a93f1e74872ee53cd2b0e5ddd21e",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

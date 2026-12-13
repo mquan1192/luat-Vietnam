@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-12-2014-nd-cp-6796.htm",
+  "fetched_at": "2026-12-13T14:53:42.695892908Z",
+  "page_sha256": "d83259bd6066602be4b00906284b7761053e9f36d3e5f3ea398137004b86a4a8",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/2014/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tổng công ty Lương thực miền Bắc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-6794.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2014-03-17",
+  "files": [
+    {
+      "name": "2014_327 + 328-12_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIUg28brVjy-IP9npX3q6wt0piNKsubtbcPrW2FunjkCKEsh1hj9ilVJpQ863bXlN&file_name=2014_327+%2b+328-12_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6796/2014_327---328-12_2014_NĐ-CP.pdf",
+      "sha256": "1e5a3aa212c3a45851fceaa7b811bc65c84fb09c2062fb3d9512149fbee45a06",
+      "bytes": 571084,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

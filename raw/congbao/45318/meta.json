@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45318",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-175-2025-nd-cp-45318.htm",
+  "fetched_at": "2026-12-13T12:37:17.944456136Z",
+  "page_sha256": "d6dd1b15ebcc18d884f61732d353968653ae4dc55e641dd4a889b70a9355bc65",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỨC",
+    "Số, ký hiệu": "175/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-45314.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2025-07-10",
+  "files": [
+    {
+      "name": "2025_863 + 864_175-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7GHg1A8MvTDJ2KIUD_OstuXbWrMu6BalzoDOnPJrw0AXnKu81GPdJK3M6o7nLGUzXb5kfCzfEGkAZ9MdoeD9w~~&file_name=2025_863+%2b+864_175-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_863 + 864_175-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7GHg1A8MvTDJ2KIUD_Osqheh2yOJCPPF6wtt_kKcQDm5n1zeN6VJtDoqkrOcaGAa0vIgMFiO4d_2sDEHm8s8g~~&file_name=2025_863+%2b+864_175-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45318/2025_863---864_175-2025-NĐ-CP.doc",
+      "sha256": "8203120a27b5b6dbefca81adb0744deb2e06264cc025a94f704b40e39a19fe69",
+      "bytes": 87040,
+      "content_type": "application/msword"
+    }
+  ]
+}

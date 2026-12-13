@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20027",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-66-2016-nd-cp-20027.htm",
+  "fetched_at": "2026-12-13T13:56:10.170383943Z",
+  "page_sha256": "4dfd56ac19676f2405a4aa43f494d84931ac0d7f65f86f3af494b93f3b5c1be6",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "66/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện đầu tư kinh doanh về bảo vệ và kiểm dịch thực vật; giống cây trồng; nuôi động vật rừng thông thường; chăn nuôi; thủy sản; thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-20024.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2016-07-13",
+  "files": [
+    {
+      "name": "66_2016_NĐ-CP(14495).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtcghWWXMFn6yvTBeuqIZgZTReN-26jbSKVyO9YGDG-iLWMqvHGKjA1aq9PFHnrC&file_name=66_2016_N%c4%90-CP(14495).pdf",
+      "path": "raw/congbao/20027/66_2016_NĐ-CP-14495-.pdf",
+      "sha256": "7a655ef0f911da92b43b482bfdbc418e774bba92240d33564699d3e9e0e51f03",
+      "bytes": 406858,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

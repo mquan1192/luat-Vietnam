@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21769",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-293-2016-tt-btc-21769.htm",
+  "fetched_at": "2026-12-13T15:08:05.533089127Z",
+  "page_sha256": "e86ee6b397ef879658aa745fca37e01330cbb45dbd5348a8d5944662ac2de526",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "293/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí sử dụng đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-21763.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "293_2016_TT-BTC(16254).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfC09wiB5oRU4PHTuSQF-VbEA5uqBepiWMdZRgnZCCNt7OLPLQ36vWSCnQjefzOGc&file_name=293_2016_TT-BTC(16254).pdf",
+      "path": "raw/congbao/21769/293_2016_TT-BTC-16254-.pdf",
+      "sha256": "d089a2948c4b8c4be8e25fe8df0993c3f3a600b2171c0ac336a3db19282a6b81",
+      "bytes": 605774,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

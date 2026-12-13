@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1023",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2013-nd-cp-1023.htm",
+  "fetched_at": "2026-12-13T13:57:58.010616379Z",
+  "page_sha256": "1ea9d82103dac74c23493fc17e0e28537fe84782c372f1a1d1ff1d8876d3126c",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/2013/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3260.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2013-03-14",
+  "files": [
+    {
+      "name": "2013_157 + 158-21_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkHQMB9RqVgQ-_y4dD3pggZGaGhE43AfWrREZYbYljzjUbhKGNIWgxuj5_5W0BwoU&file_name=2013_157+%2b+158-21_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1023/2013_157---158-21_2013_NĐ-CP.pdf",
+      "sha256": "539bad3406031b1e91394691be024305a1351d5b2b474b2a1fa9a0e8bd8168fa",
+      "bytes": 315935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

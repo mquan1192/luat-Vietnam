@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2015-tt-bldtbxh-18072.htm",
+  "fetched_at": "2026-12-13T14:43:37.692509220Z",
+  "page_sha256": "be8de3358b08f871b18b939b23cf1b4e90759a9bd736d0e5facafd4f0fc47da7",
+  "attrs": {
+    "Công báo": "1149+1150",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2015",
+    "Ngày hiệu lực": "20/10/2015",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "32/2015/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn quản lý lao động, tiền lương đối với Đài Truyền hình Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11491150-18063.htm",
+  "cong_bao_title": "Công báo số 1149+1150 ngày 2015-11-26",
+  "files": [
+    {
+      "name": "32_2015_TT-BLĐTBXH(12682).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJcqI3ZclO6S1TdKf2vpr2FTfOBAS1nyT-2xcoNSXEix68X_FbfE-pj8PHaykmcB2&file_name=32_2015_TT-BL%c4%90TBXH(12682).pdf",
+      "path": "raw/congbao/18072/32_2015_TT-BLĐTBXH-12682-.pdf",
+      "sha256": "750659f23ae1054fa4e5c8f02f6d5dd7ecc4ef50b645a299b33db198d86eaaa9",
+      "bytes": 321097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

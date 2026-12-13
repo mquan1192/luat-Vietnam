@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24401",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2017-nd-cp-24401.htm",
+  "fetched_at": "2026-12-13T13:25:46.684490483Z",
+  "page_sha256": "efef33111d9c05fdf435f2fcf1a4e2cdb498ea293a6f824e2869f79a8f18c09a",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/07/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "91/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật thi đua, khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-24400.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2017-08-12",
+  "files": [
+    {
+      "name": "2017_583 + 584_91-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDk6WPndmu3k7mj_wjkL-J4PKJcWoze5tpQ8XaCDf38uPFF2JbtdQkBc_mqm3-ZczrnhdPhBitU110OaqxFHUA~~&file_name=2017_583+%2b+584_91-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_583 + 584_91-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDk6WPndmu3k7mj_wjkL-IHzVB6pmPReHVjF2DP5azKVwFAtWyp0lR2HLTawN4hnx5K7WtquO069WaZCPfM6Ww~~&file_name=2017_583+%2b+584_91-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24401/2017_583---584_91-2017-NĐ-CP.doc",
+      "sha256": "32abed9c73170d15ec9d8257fffe67b949d611fd2a5c6f7ff78ead62430ed5c0",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

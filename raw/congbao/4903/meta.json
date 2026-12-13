@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4903",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-48-2013-nd-cp-4903.htm",
+  "fetched_at": "2026-12-13T14:03:38.434141096Z",
+  "page_sha256": "5b935b6137454533af737ddf5e3aa20bb0745fa28a073a8b16effc5597a2ce1e",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các nghị định liên quan đến kiểm soát thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-4901.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2013-05-27",
+  "files": [
+    {
+      "name": "2013_287 + 288-48_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB_n36XdSscm5Fum5JCYNLF85X6NOEeT1rpztpRD_5Lh6dk8F9zOgZUQjtxyEfYZq&file_name=2013_287+%2b+288-48_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4903/2013_287---288-48_2013_NĐ-CP.pdf",
+      "sha256": "1c2a929ee091a56f70ee16d3ab0be2932991b2c5c57afc66ec054fac72c44f8b",
+      "bytes": 250520,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

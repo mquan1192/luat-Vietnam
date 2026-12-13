@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2012-nd-cp-15.htm",
+  "fetched_at": "2026-12-13T13:52:58.538492422Z",
+  "page_sha256": "db4a15e53e01cf759db2dbd52d3d9b50f254d1e4e4663d75671f539f0b7d0c56",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2012",
+    "Ngày hiệu lực": "26/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "95/2012/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-17184.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2012-11-25",
+  "files": [
+    {
+      "name": "2012_665 + 666-95_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyK-eSQ34MlPVgKA6T9PaQjE_Sga9ZL_VFkc8U2hf9DEqmcuUTtIPVm-vLx_SJjl_&file_name=2012_665+%2b+666-95_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/15/2012_665---666-95_2012_NĐ-CP.pdf",
+      "sha256": "2f927abccdec87c43b4e3a156d48a692779eb576032a928697ca8ea8761f03fe",
+      "bytes": 273210,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

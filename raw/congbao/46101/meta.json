@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46101",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-234-2025-nd-cp-46101.htm",
+  "fetched_at": "2026-12-13T12:33:13.552019781Z",
+  "page_sha256": "5c9c0968501ea7ff1cd295c5296c98303a252f8d097c29b228e7223b99e2dc54",
+  "attrs": {
+    "Công báo": "1317 + 1318",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "12/10/2025",
+    "Người ký": "Phạm Quốc Hưng - BÙI THANH SƠN",
+    "Số, ký hiệu": "234/2025/NĐ-CP",
+    "Trích yếu": "quy định đối với tàu quân sự nước ngoài đến nước Cộng hòa xã hội chủ nghĩa Việt Nam và tàu quân sự nước Cộng hòa xã hội chủ nghĩa Việt Nam đi nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1317-1318-46100.htm",
+  "cong_bao_title": "Công báo số 1317 + 1318 ngày 2025-09-12",
+  "files": [
+    {
+      "name": "2025_1317 + 1318_234-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6budd4QzRjmYfql13V_Y-ajibGVnvXvecGektmxQctQwUxOApdyNhxnerLBsTjyYXzRF6eqVH5sDSOy039G54g~~&file_name=2025_1317+%2b+1318_234-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1317 + 1318_234-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6budd4QzRjmYfql13V_Y-aJnM1kODa0i8WZ9-5t53AxdXGRV-krHaqreygAv_ISrDnEo7Pz8VVix2yr5VqRvhQ~~&file_name=2025_1317+%2b+1318_234-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46101/2025_1317---1318_234-2025-NĐ-CP.doc",
+      "sha256": "2ea725c9976db6a35deba0c0d1d54445c322a117bcf49a9aebb901c5361ca994",
+      "bytes": 635904,
+      "content_type": "application/msword"
+    }
+  ]
+}

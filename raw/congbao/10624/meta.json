@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10624",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-bxd-10624.htm",
+  "fetched_at": "2026-12-13T15:07:50.128281681Z",
+  "page_sha256": "178547dd9f89d38fff170878966711430d7715ffc6fa432486692428adb81088",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2014",
+    "Ngày hiệu lực": "09/07/2014",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "07/2014/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung của Nghị định số 84/2013/NĐ-CP ngày 25 tháng 7 năm 2013 của Chính phủ quy định về phát triển và quản lý nhà ở tái định cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-10623.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2014-06-14",
+  "files": [
+    {
+      "name": "2014_581 + 582-07_2014_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHtb-VohH7omHW6s7fKbCCyU3oPolaOJRS2LCKHWxh8LZpXI8EAR0Q_m4suAgREww&file_name=2014_581+%2b+582-07_2014_TT-BXD.pdf",
+      "path": "raw/congbao/10624/2014_581---582-07_2014_TT-BXD.pdf",
+      "sha256": "21cb311d80f447210f0db1fb9dffa1a6fd3366eecc53325a814fb1e12157f431",
+      "bytes": 1253316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

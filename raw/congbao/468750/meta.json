@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468750",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-06-2026-nd-cp-468750.htm",
+  "fetched_at": "2026-12-13T12:25:13.533634713Z",
+  "page_sha256": "6a21d36b95de3a392d3a7f8a8c82fac9129e4c7c5dc6977a28e520cc6292077a",
+  "attrs": {
+    "Công báo": "58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/01/2026",
+    "Ngày hiệu lực": "10/01/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "06/2026/NĐ-CP",
+    "Trích yếu": "Quy định về tổ chức và hoạt động của Ngân hàng Chính sách xã hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/58-46956.htm",
+  "cong_bao_title": "Công báo số 58 ngày 2026-01-27",
+  "files": [
+    {
+      "name": "2026_58_06/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtsiiRWi3Ws-mYrFQNRNWx-cGv20BmOCuryvJRsq4tEFW3yy1NSwLvAQCHov6P0i3&file_name=2026_58_06%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468750/2026_58_06-2026-NĐ-CP.docx",
+      "sha256": "ba53c61c8cf199ddfc2fb18fa59374a08719431acc1ff9d3eb1a95c8073ef00d",
+      "bytes": 63405,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_58_06/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwguF45U3HG_2VJoczWzCYjFsZwhEJHAU-F1Y5BDjJoiyXH7lFRrncaH_P5NNZGxzUT0n4jRpQZ__o18a8qwm-9Q~~&file_name=2026_58_06%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

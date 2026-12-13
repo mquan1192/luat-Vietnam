@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "153",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-216-2012-tt-btc-153.htm",
+  "fetched_at": "2026-12-13T15:34:51.221283169Z",
+  "page_sha256": "aec8bbd30941efd24a6be92d0554f0d16e189d33ced39e0177f060509c73f161",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "216/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định tiền thuê đất đối với đất trồng cây cao su."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-216_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJRynwOXSSPf9pG_DXyDz3pIhbKBXUEhdsmcQuPvXdwCpYrjvwINpWxUfpRtFDBmL&file_name=2013_03+%2b+04-216_2012_TT-BTC.pdf",
+      "path": "raw/congbao/153/2013_03---04-216_2012_TT-BTC.pdf",
+      "sha256": "c5a3019d74fdde2863b37d45f0317cc4ddbe0977e9bd4370fa324ff97d78a6ed",
+      "bytes": 265859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

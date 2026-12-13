@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27420",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2018-nd-cp-27420.htm",
+  "fetched_at": "2026-12-13T13:39:50.583434843Z",
+  "page_sha256": "fd361eaf68fc5646e0b61949a140e9c72c8ccb1a3655f39316d53655d75b7360",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "25/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "141/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định quy định xử lý vi phạm pháp luật trong hoạt động kinh doanh theo phương thức đa cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-27416.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2018-10-17",
+  "files": [
+    {
+      "name": "2018_983 + 984_141-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_TwtS0MUDDnKGCesDzvSBPUBRPhd1U8rZCxPR2nLXVHQhAxXf6VYZvI9qMJhXB4J6NxabUTOA4wizpW3bl7xg~~&file_name=2018_983+%2b+984_141-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_983 + 984_141-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_TwtS0MUDDnKGCesDzvSKaD-SGqmBmAp6nR4HUWEaMjbWiApr5k2YtiKmHpfWoJErBTAxcjimU63afeT6TqNA~~&file_name=2018_983+%2b+984_141-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27420/2018_983---984_141-2018-NĐ-CP.doc",
+      "sha256": "afadc434c511b476c5bd93409c2955337481dddaf8a16fdc60f251c16704fce6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

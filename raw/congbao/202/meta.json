@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "202",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2010-nd-cp-202.htm",
+  "fetched_at": "2026-12-13T14:27:31.727822407Z",
+  "page_sha256": "ab4a4a29e195cf40605ca9dc4fa85e193d256f324bd1739ee3063997ca15c829",
+  "attrs": {
+    "Công báo": "572",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 115/2005/NĐ-CP ngày 05 tháng 9 năm 2005 của Chính phủ quy định cơ chế tự chủ, tự chịu trách nhiệm của tổ chức khoa học và công nghệ công lập và Nghị định số 80/2007/NĐ-CP ngày 19 tháng 5 năm 2007 của Chính phủ về doanh nghiệp khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/572-17692.htm",
+  "cong_bao_title": "Công báo số 572 ngày 2010-09-30",
+  "files": [
+    {
+      "name": "2010_572-96_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWKp_zeXVxYudylmiKLke7mheEiQpa7gQi5MLwPauyo0M5ZKmcWbR7VsJm2R1MwLC&file_name=2010_572-96_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/202/2010_572-96_2010_NĐ-CP.pdf",
+      "sha256": "8c42b03e3777e03e1d093ea107a47ec73d36ee743bd662e93c82d744ea660f1d",
+      "bytes": 271982,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

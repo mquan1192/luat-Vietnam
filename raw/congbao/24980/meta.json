@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24980",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2017-nd-cp-24980.htm",
+  "fetched_at": "2026-12-13T13:51:03.987814066Z",
+  "page_sha256": "31d5b1dd842e26b38e0ad3d2acc7f81d6a70dcb5a68ea0d20450754ef8c84140",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/11/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "119/2017/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-24979.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2017-11-11",
+  "files": [
+    {
+      "name": "2017_821 + 822_119-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmEssQ754FIGLPJprZvLwxx61q977r_utaUGFhpjSw8Okv6NqAz-LxOa25tbD1QnHhRO3Il4dQr9rzwRsfFMxRw~~&file_name=2017_821+%2b+822_119-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_821 + 822_119-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmEssQ754FIGLPJprZvLwxz4qm-KUkZBzZEYa999ZBFkX1mvvQU7j7MWPL2e9a26mOlHqMBpJt3WrlBUr5ECBOQ~~&file_name=2017_821+%2b+822_119-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24980/2017_821---822_119-2017-NĐ-CP.doc",
+      "sha256": "98c49145d8278f98ed89f911ee55ed06e02de40f90c80ba6b9c7edebd8549f09",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

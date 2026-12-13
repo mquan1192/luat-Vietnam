@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12770",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2014-tt-btc-12770.htm",
+  "fetched_at": "2026-12-13T15:13:05.274266310Z",
+  "page_sha256": "5367b2ea7ea447d332b6e95a7e93be5c0dc6db362e1969859eac8aac53aae1e9",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "110/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí qua phà."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-12766.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2014-09-12",
+  "files": [
+    {
+      "name": "2014_849 + 850-110_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGkg9BSlybeR2ZBfI3Uy5mD8x6mBjym8C0rbd4d31d5HNs1X9S1ZyQgKsb9Gg94MY1-_AjjApful0MFRNAMDRPA~~&file_name=2014_849+%2b+850-110_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12770/2014_849---850-110_2014_TT-BTC.pdf",
+      "sha256": "a9dfc1ee96882d60bea60da09f90c564e9df26b93812a31b12eb22d27d22978e",
+      "bytes": 469936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

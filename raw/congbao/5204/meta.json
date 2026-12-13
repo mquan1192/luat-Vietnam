@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5204",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2012-nd-cp-5204.htm",
+  "fetched_at": "2026-12-13T15:25:06.437543040Z",
+  "page_sha256": "b43df14c0ba9ffcf360eb12aeebe5486e6eb25b55784f3f2e13ca17a17acb61d",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/03/2012",
+    "Ngày hiệu lực": "25/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/2012/NĐ-CP",
+    "Trích yếu": "ban hành Điều lệ Sáng kiến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-15237.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2012-03-16",
+  "files": [
+    {
+      "name": "2012_261 + 262-13_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1VzlGda7FJRSvHGbjv6dTCKgs1Sd9b-smZYauIRP1WGFUimZA5OTmiU8S1gA8_Fx&file_name=2012_261+%2b+262-13_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5204/2012_261---262-13_2012_NĐ-CP.pdf",
+      "sha256": "e5ffb194fec520f4db5bb36109dd054d885d6273263f9413c7e50f113c366b17",
+      "bytes": 275653,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

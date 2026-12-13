@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469402",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2026-nd-cp-469402.htm",
+  "fetched_at": "2026-12-13T12:18:48.433754062Z",
+  "page_sha256": "e91393f846cd4f4beacfd39f61e9b6f7ffbc599fe4ccd569a6faea34674d7b78",
+  "attrs": {
+    "Công báo": "260",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/04/2026",
+    "Ngày hiệu lực": "16/04/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "140/2026/NĐ-CP",
+    "Trích yếu": "Về Báo cáo tài chính nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/260-47178.htm",
+  "cong_bao_title": "Công báo số 260 ngày 2026-05-04",
+  "files": [
+    {
+      "name": "2026_260_140/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSzf1NLg1auCAb7A1dXPJC098M8jTGgwyFT_BD4mS0WMUnL0aSFtdJgcEf9hG3gYYxHBnliHzDP2G75DVWmqkOg~~&file_name=2026_260_140%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469402/2026_260_140-2026-NĐ-CP.docx",
+      "sha256": "2504fc39535fe42f4db1a5142a8887868970cfba0d523704dd885bea34738e0a",
+      "bytes": 144932,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_260_140/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSzf1NLg1auCAb7A1dXPJC6uaQJUJCcWP1SnO3KUevn0lO2Kbp-co2W6TnuCEX746jbmmQgrv7OAg1MdG7vSg6A~~&file_name=2026_260_140%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37650",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-50-2022-nd-cp-37650.htm",
+  "fetched_at": "2026-12-13T13:09:16.490162856Z",
+  "page_sha256": "12bd296f3cf92d69d2773d1dd8352d2a43c9e39b6b8ee9531cdea0b506283b56",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/08/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "50/2022/NĐ-CP",
+    "Trích yếu": "quy định về nghỉ hưu ở tuổi cao hơn đối với viên chức trong đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-37649.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2022-08-15",
+  "files": [
+    {
+      "name": "2022_667 + 668_50-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTkMdSQA4Jm49_w9RBDKHEhu7ugpjI1MY1JzPDzeVuXAD85_z3L4PqJei9_GO95BT3XB0OlMT3m7LPNN0uaMwg~~&file_name=2022_667+%2b+668_50-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_667 + 668_50-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTkMdSQA4Jm49_w9RBDKHKkFp7UVudYLmWMBq_3SiVebuDw_L-ci1nP8zeTfqOGN1rEJq_uirZnejRTcT0DoJA~~&file_name=2022_667+%2b+668_50-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37650/2022_667---668_50-2022-NĐ-CP.doc",
+      "sha256": "8e40eaf130c4fa1a7eb842060c581ff40b380ebfe0066db194af4e04afcc2363",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

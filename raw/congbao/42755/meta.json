@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42755",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2024-nd-cp-42755.htm",
+  "fetched_at": "2026-12-13T12:50:23.354293334Z",
+  "page_sha256": "e61dcc868ccbfb462d77571b29e7f007afbfa597ce39e21a1d970cebcb5efe92",
+  "attrs": {
+    "Công báo": "1063 + 1064 , 1065 + 1066",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/09/2024",
+    "Ngày hiệu lực": "30/10/2024",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "114/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 151/2017/NĐ-CP ngày 26 tháng 12 năm 2017 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-42754.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2024-09-27",
+  "files": [
+    {
+      "name": "2024_1063 + 1064_114-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRDE1d3Jv554dY9jqPqm5zHMG-I3M44AjwVxFB_u3lZ4RbLmeNT8D8yUhME1WKpKC5gGems8Ec2l8CKOQS0VTdg~~&file_name=2024_1063+%2b+1064_114-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1063 + 1064_114-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRDE1d3Jv554dY9jqPqm5zGJ6RGez4IrLVdkne0gQq6pmS-UNRTiV3AopGRbawD55ZJxYIc0kwDQvYKOodT_fVQ~~&file_name=2024_1063+%2b+1064_114-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42755/2024_1063---1064_114-2024-NĐ-CP.doc",
+      "sha256": "1d2cb565337b70c94e7b9570572ef58d793bec4b5752bb70c46a04511086b22c",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1065 + 1066_114-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRDE1d3Jv554dY9jqPqm5zEQNuJCRqFNTRkFkyT-0VOIYiiZzc_2M1n8ra1KQRDUvuRey2X0_LQcQp-T0zPuE-g~~&file_name=2024_1065+%2b+1066_114-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1065 + 1066_114-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRDE1d3Jv554dY9jqPqm5zHUs1T8eMDyjKUEW3DMEwYVCiK3EX5vgVljPdUtlp6u35_rFAWECju1B8YT48WTzFA~~&file_name=2024_1065+%2b+1066_114-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42755/2024_1065---1066_114-2024-NĐ-CP.doc",
+      "sha256": "e784c3b5c5909a05701fe4b86ab975e81029f17eb53407066bca5b59786c3d79",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

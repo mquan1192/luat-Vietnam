@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-269-2016-tt-btc-21803.htm",
+  "fetched_at": "2026-12-13T15:08:35.728463024Z",
+  "page_sha256": "c63c55146789d31985f483c0276e1185842e6a1f1018166c43f7988e6d3af5a9",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "269/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí và lệ phí thuộc lĩnh vực an toàn thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-21799.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2017-01-11",
+  "files": [
+    {
+      "name": "269_2016_TT-BTC(16287).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlujmQyLJCZB8f0mRe603TeZd29xgTe7ztQWhUl8JME_ezy-div3zH8WtfeY8l4Tz&file_name=269_2016_TT-BTC(16287).pdf",
+      "path": "raw/congbao/21803/269_2016_TT-BTC-16287-.pdf",
+      "sha256": "83afe817fb1135a4d7a47a4adc7c35cdfa245d5dcb2dcddb8b2ac177841755e7",
+      "bytes": 285751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

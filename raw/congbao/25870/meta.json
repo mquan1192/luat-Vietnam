@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25870",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2018-nd-cp-25870.htm",
+  "fetched_at": "2026-12-13T13:45:42.812761638Z",
+  "page_sha256": "464d3b6224242b9161ca58a2a892e563b371c6f6ac889c7cccfae8f399daa27d",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/02/2018",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/2018/NĐ-CP",
+    "Trích yếu": "về việc công bố tuyến hàng hải và phân luồng giao thông trong lãnh hải Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-25869.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2018-02-18",
+  "files": [
+    {
+      "name": "2018_381 + 382_16-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJcQOhkDlkOX1mR5ifWO-fYDkWslXaNKp3l2blfh4nZj1MNRCyrL7HKWSh6lIZtK92ZBdhLE9JdRGUjWi3n41Kw~~&file_name=2018_381+%2b+382_16-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_381 + 382_16-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJcQOhkDlkOX1mR5ifWO-fawdviimv3jdugUx3oSX3KpaiNRuvYTMeejrmP_f5qwtVA_kmBbJ2PBdrM_T2ZKNpA~~&file_name=2018_381+%2b+382_16-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25870/2018_381---382_16-2018-NĐ-CP.doc",
+      "sha256": "cadfd455848e24aa1f9bd4513ffda4733120dab58963c1b020a091e2338357e4",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

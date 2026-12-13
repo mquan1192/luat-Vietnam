@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26186",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2018-nd-cp-26186.htm",
+  "fetched_at": "2026-12-13T13:44:50.922776337Z",
+  "page_sha256": "d37f9420cb7687c8e7f55b7e1f4728a3dec49106170b9798b46e6516aff76353",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "08/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/2018/NĐ-CP",
+    "Trích yếu": "về việc thành lập, tổ chức và hoạt động của Quỹ bảo lãnh tín dụng cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-26185.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2018-03-30",
+  "files": [
+    {
+      "name": "2018_487 + 488_34-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCRv-zJ6bpp1It58RX0R_xgM_Ra4eFw2vXSg0x087Z2xdUjB4umeA34tPyS3C7t4yZpThutD0WmoCsHmOs1-FVw~~&file_name=2018_487+%2b+488_34-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_487 + 488_34-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCRv-zJ6bpp1It58RX0R_xgku49GRySyfmMecVex9tv4rPTJ16wGoHwr0fjdW_eSEp4H9tPPl3rXNx1NsMjdybQ~~&file_name=2018_487+%2b+488_34-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26186/2018_487---488_34-2018-NĐ-CP.doc",
+      "sha256": "a4dcc24e569d56f16a7fa47b04c922a7d19cb6bc0f3c09a8a394d490e3cb59e7",
+      "bytes": 758272,
+      "content_type": "application/msword"
+    }
+  ]
+}

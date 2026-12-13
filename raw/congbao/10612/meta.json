@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10612",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-166-2013-tt-btc-10612.htm",
+  "fetched_at": "2026-12-13T15:13:44.327147047Z",
+  "page_sha256": "17b906b9a2fa33892a7742abdf43b329feb9fc1d9d9cced03f9c0e8b4a1d6043",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "166/2013/TT-BTC",
+    "Trích yếu": "quy định chi tiết về xử phạt vi phạm hành chính về thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-10611.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2013-12-15",
+  "files": [
+    {
+      "name": "2013_903 + 904-166_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTxTPLREUQ25VXGQ9Vb5Ud-WdigiDUp2UE-t8eeun6ZBrm1X-dywne8UFwTYAOGuymvyBfKsnENlVd8nlDsmsw~~&file_name=2013_903+%2b+904-166_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10612/2013_903---904-166_2013_TT-BTC.pdf",
+      "sha256": "46e7f2b22f44c1defc538dcb898637371491a8a628a3c6feb01b2fd50ec91540",
+      "bytes": 771423,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

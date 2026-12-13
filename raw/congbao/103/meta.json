@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "103",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2012-nd-cp-103.htm",
+  "fetched_at": "2026-12-13T13:56:05.733592317Z",
+  "page_sha256": "b98cb617bef5238c8d47fc9414b92f2ac1168895f36b9df2362920f351064e68",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/03/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/2012/NĐ-CP",
+    "Trích yếu": "về quản lý cảng biển và luồng hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-15478.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2012-04-09",
+  "files": [
+    {
+      "name": "2012_305 + 306-21_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXfS20jnifMnnHy2ux4r0TiCwmxur4kB4WMuFMIpjS0weopTaSvg0wUVQp6dhQ8O&file_name=2012_305+%2b+306-21_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/103/2012_305---306-21_2012_NĐ-CP.pdf",
+      "sha256": "894cd473c8d63d96f166ecf37de27db34d65349d76523bf83b76ceb21abf4dd0",
+      "bytes": 1234460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

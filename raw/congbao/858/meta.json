@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "858",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1483-qd-ttg-858.htm",
+  "fetched_at": "2026-12-13T14:35:00.217584294Z",
+  "page_sha256": "e560818b22bc929708e9d2580ac451c40b60d561b6e4e7c91fce3fd8b168fba3",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/08/2011",
+    "Ngày hiệu lực": "26/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1483/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-12233.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2011-09-05",
+  "files": [
+    {
+      "name": "2011_493 + 494-1483_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGgvNpqmNKuzcWSl88ZO2BAKLWtHC0hA0QmKMftaODqz13-KsgU8at81gUzLvocG0&file_name=2011_493+%2b+494-1483_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/858/2011_493---494-1483_QĐ-TTg.pdf",
+      "sha256": "654bb546f28b13656e5090cebb84d6acc5a73ced611eaca230304cca71b301f1",
+      "bytes": 229760,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2016-tt-btc-20326.htm",
+  "fetched_at": "2026-12-13T14:55:00.681952472Z",
+  "page_sha256": "089bc23482e3c18f3bd17bfb3ce104a431b4c4aea39c74bbd6878e80519b0b56",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2016",
+    "Ngày hiệu lực": "05/07/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "72/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp, quản lý và sử dụng phí dịch vụ việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-20316.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "72_2016_TT-BTC(14876).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLrgCkm3HuT78DUl5behFt1VMw-gcc_prYOczlXMqUu-4WBgdkaHbU0Ou8BgsuJfd&file_name=72_2016_TT-BTC(14876).pdf",
+      "path": "raw/congbao/20326/72_2016_TT-BTC-14876-.pdf",
+      "sha256": "0397f9b953a6502a1dd1e0397c2cd3fcccda8ee6e227fd12f4ebdead0be8a56f",
+      "bytes": 295301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4090",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2014-nd-cp-4090.htm",
+  "fetched_at": "2026-12-13T14:32:14.334585563Z",
+  "page_sha256": "ef1f1a41ce97ad0a3d861533b38c353e6321ed17ceaaef374a38f35d23955fe4",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2014",
+    "Ngày hiệu lực": "05/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2014/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-4085.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2014-02-01",
+  "files": [
+    {
+      "name": "2014_163 + 164-05_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRODrbXGshKoMXiRGefzZg4axMqM2iUxK92OecEPwzicMyN5jqU9F6RR7FowMEkKzc&file_name=2014_163+%2b+164-05_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4090/2014_163---164-05_2014_NĐ-CP.pdf",
+      "sha256": "65e6771a783b5ebfcc0b37cedc524005614b43387ff50c81e0d7905eba4e5258",
+      "bytes": 353094,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

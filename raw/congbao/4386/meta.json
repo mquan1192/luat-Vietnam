@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4386",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-24-2014-ttlt-byt-btc-4386.htm",
+  "fetched_at": "2026-12-13T15:04:03.453804930Z",
+  "page_sha256": "fa089f1a74f4c4400c25c302b6a964279ed12b54fb9bea6ee6db9b46fe94616d",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "24/2014/TTLT-BYT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư liên tịch số 09/2009/TTLTBYT-BTC ngày 14 tháng 8 năm 2009 của Bộ Y tế, Bộ Tài chính hướng dẫn thực hiện bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-12208.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2014-08-10",
+  "files": [
+    {
+      "name": "2014_745 + 746-24_2014_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm6EQ0A3Eke4qiQkdfgMGAjbj2pagYghOPwCSlPINN_546gbopGM7hZtgJRYI9r5I8wTYs2vxn73TaCTodWSfBw~~&file_name=2014_745+%2b+746-24_2014_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/4386/2014_745---746-24_2014_TTLT-BYT-BTC.pdf",
+      "sha256": "34029fa15549aa5e29bb66880e082ee6ded68ba7b03466e89295119a0dff1292",
+      "bytes": 313152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

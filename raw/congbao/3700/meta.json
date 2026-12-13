@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3700",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2014-nd-cp-3700.htm",
+  "fetched_at": "2026-12-13T14:40:50.157442467Z",
+  "page_sha256": "228819180b9a129b6820c7065bb176a620882e7ac8256085a9a064c085e7a3a2",
+  "attrs": {
+    "Công báo": "663 + 664 , 665 + 666",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2014",
+    "Ngày hiệu lực": "15/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "63/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-11506.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2014-07-12",
+  "files": [
+    {
+      "name": "2014_663 + 664-63_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9IStWjM4FgKtnj1zJWh3ER67WmlymSAAsqDmS6DvOmM02EUMYw3G96P6L2YPZSJH&file_name=2014_663+%2b+664-63_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3700/2014_663---664-63_2014_NĐ-CP.pdf",
+      "sha256": "2f4bcad7f3737d44aacfbb63620439cacb4e68b608de647b60f145355c487270",
+      "bytes": 1236035,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_665 + 666-63_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy-2i0rb6knU4_U2Z2NqUEKGYmVbJEl_sjO9pROStVsCAPD2yCUiIj0w7xRs3uRs1&file_name=2014_665+%2b+666-63_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3700/2014_665---666-63_2014_NĐ-CP.pdf",
+      "sha256": "8dd65ab30ef6a4b00ad215556634caa16c63798201981dbc36e4b7d0f2fea65a",
+      "bytes": 452267,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

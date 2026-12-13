@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "699",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2010-nd-cp-699.htm",
+  "fetched_at": "2026-12-13T14:35:54.443013181Z",
+  "page_sha256": "21f92d644d9dbdc85b9fe5732460feddf11716c0d75e786a52fb5d2db88ddebf",
+  "attrs": {
+    "Công báo": "406 + 407",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/07/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "72/2010/NĐ-CP",
+    "Trích yếu": "quy định về phòng ngừa, đấu tranh chống tội phạm và vi phạm pháp luật khác về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/406-407-695.htm",
+  "cong_bao_title": "Công báo số 406 + 407 ngày 2010-07-21",
+  "files": [
+    {
+      "name": "2010_406 + 407-72_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd7o3j8gyPhocbEEXdoGhdg7OZC3S3orHilLvvIckMLWB8KNEizOeI1whAKgN8dKo&file_name=2010_406+%2b+407-72_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/699/2010_406---407-72_2010_NĐ-CP.pdf",
+      "sha256": "0823f298d806587d47a19eda51761810f61edfb04a9dd776be7edaa6cd6533ed",
+      "bytes": 311455,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

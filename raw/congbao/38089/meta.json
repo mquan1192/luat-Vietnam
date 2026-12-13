@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38089",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2022-nd-cp-38089.htm",
+  "fetched_at": "2026-12-13T13:08:05.011285579Z",
+  "page_sha256": "7e14f68f01d6848e0c7243a402d6cd8c28a6b76f76c3b9a8c5884293cadd101c",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/10/2022",
+    "Ngày hiệu lực": "01/11/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "86/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-38086.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2022-11-01",
+  "files": [
+    {
+      "name": "2022_803 + 804_86-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnOyJt64JJ8xu5zXmrtqrkNl7n3-_3ivljBfqxU_bsqPkl582gljr77P4BI462_jrXo8_wnndssiTrn4riMKg5w~~&file_name=2022_803+%2b+804_86-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_803 + 804_86-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnOyJt64JJ8xu5zXmrtqrkJvOWxdiUeBwxtWBZDFBMQPenMjFs1j6sA2jRAvJlZ_3brIw5b7CMuZy_tgfYYj16A~~&file_name=2022_803+%2b+804_86-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38089/2022_803---804_86-2022-NĐ-CP.doc",
+      "sha256": "e51b25e67f531a0d749d2185709cac85fe5dc74a30b00166c74222a96139829d",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

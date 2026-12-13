@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2015-tt-btc-8756.htm",
+  "fetched_at": "2026-12-13T14:59:29.092523431Z",
+  "page_sha256": "5fd357cab660b108c9d62f1f3a009e68cb44324822eb7087eda1ef2513b59878",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2015",
+    "Ngày hiệu lực": "16/03/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "14/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về phân loại hàng hóa, phân tích để phân loại hàng hóa; phân tích để kiểm tra chất lượng, kiểm tra an toàn thực phẩm đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-8750.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2015-04-01",
+  "files": [
+    {
+      "name": "2015_397 + 398-14_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjDUtX4VadyYiWXAK2j68Iq36Og_rZhdW7b9-qfEoZ_YedRR_t1pStlh-lB0OOeI3&file_name=2015_397+%2b+398-14_2015_TT-BTC.pdf",
+      "path": "raw/congbao/8756/2015_397---398-14_2015_TT-BTC.pdf",
+      "sha256": "c99da2426026bceec2aa8771218e37289b51f5412786703338860ad91dfcc160",
+      "bytes": 514378,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

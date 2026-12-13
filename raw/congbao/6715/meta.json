@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2011-tt-btc-6715.htm",
+  "fetched_at": "2026-12-13T15:37:51.754802954Z",
+  "page_sha256": "3ab4b8ee89b33f97b631c1db953bc26d0c60d4c170233a8544e363cac4f00ac1",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2011",
+    "Ngày hiệu lực": "27/06/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "63/2011/TT-BTC",
+    "Trích yếu": "quy định về việc áp dụng thí điểm chế độ ưu tiên trong lĩnh vực quản lý nhà nước về hải quan đối với doanh nghiệp đủ điều kiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-63_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFl9s9zCEbtQZ8xKJ-EVtsIR82opW3JvjQqBCVpuHbNEqq8xf8_nVLUvMd3xjZBVS&file_name=2011_349+%2b+350-63_2011_TT-BTC.pdf",
+      "path": "raw/congbao/6715/2011_349---350-63_2011_TT-BTC.pdf",
+      "sha256": "d4870338156343fb1588a76ef23eb88e797a4dfabfa186c2d0d023ae0f6b16d6",
+      "bytes": 411361,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "28",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2012-nd-cp-28.htm",
+  "fetched_at": "2026-12-13T14:50:44.383898607Z",
+  "page_sha256": "05f84d4ccba4feca17f76345f6dcf242399c2091975d276933216f6016f59faf",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "61/2012/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-61_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx0VZL7UwrRmmPVH-_7DVbUF_yfHkzvAUlqY1EUvaCXWWQBqLiV8AqJiaJAbktM5p&file_name=2012_509+%2b+510-61_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/28/2012_509---510-61_2012_NĐ-CP.pdf",
+      "sha256": "9fa44776bfbabf2c2997e4a7ed55264d639f2ab679fa46a2a9dcf0b4d09f627b",
+      "bytes": 275667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

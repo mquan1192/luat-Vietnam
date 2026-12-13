@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "848",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2012-nd-cp-848.htm",
+  "fetched_at": "2026-12-13T14:44:06.791896870Z",
+  "page_sha256": "410a90dc4d4ad900a4ca82f9827512fe39f85c64076d1d82be382991b17a9dd0",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "02/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 109/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-14270.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2012-01-30",
+  "files": [
+    {
+      "name": "2012_139 + 140-03_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeAkvFNorqppHI-px5Ba9_VASnYIVxXLZs3un3VCNN0K1YZu3PbXIBCEFw8XQJYs&file_name=2012_139+%2b+140-03_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/848/2012_139---140-03_2012_NĐ-CP.pdf",
+      "sha256": "cdc6d9571540d2216322213cfc358e471c5609ca29472023bdbf1ef318fa21be",
+      "bytes": 236952,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

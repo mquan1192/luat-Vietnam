@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28947",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2019-nd-cp-28947.htm",
+  "fetched_at": "2026-12-13T13:35:40.001582755Z",
+  "page_sha256": "240131e45093a901a2a92b46304954f9f8eb14bb848eafd796c25671ad95440f",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/05/2019",
+    "Ngày hiệu lực": "07/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-28946.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2019-05-17",
+  "files": [
+    {
+      "name": "2019_441 + 442_37-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcfazMMrLhOBpu8FT8qpP8m0ZAL-CsFdsV162I7GG90oxcg8p3c8ANZ2OE2hhGQrpQfU-VfUC-ubQALfXC6cYFA~~&file_name=2019_441+%2b+442_37-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_441 + 442_37-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcfazMMrLhOBpu8FT8qpP8vhhqUM-yvJGtGEDK22PblRsF6m3QyllZDqOYT_2VGrp6fLEUjbnIKIA01OFLDNX1g~~&file_name=2019_441+%2b+442_37-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28947/2019_441---442_37-2019-NĐ-CP.doc",
+      "sha256": "91bf80ddda3c056d06ba4113e67b1b890a0eb3ae23f6efb47ac1b77cc2337636",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

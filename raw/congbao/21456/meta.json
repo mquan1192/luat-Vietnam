@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21456",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-252-2016-tt-btc-21456.htm",
+  "fetched_at": "2026-12-13T14:54:45.247590683Z",
+  "page_sha256": "b21a8684c3fc6ce832f0d027a6cbc86ef9af8c10413ba4709cae3096a9b71c2b",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "26/12/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "252/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km11+625 Quốc lộ 38."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "252_2016_TT-BTC(15976).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv_50HAztAqh3ekwY8lVJQEPm4caMphry86MLnHHEqiPBo1khRBibdZtYaBO6BpxG&file_name=252_2016_TT-BTC(15976).pdf",
+      "path": "raw/congbao/21456/252_2016_TT-BTC-15976-.pdf",
+      "sha256": "6ef942152a8d0bca849e5e038faa0aa4203f6dc4391c19d80cfa959610bac4e6",
+      "bytes": 283942,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

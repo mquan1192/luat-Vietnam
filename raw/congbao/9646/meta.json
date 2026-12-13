@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9646",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-09-2014-ttlt-byt-btc-9646.htm",
+  "fetched_at": "2026-12-13T15:37:12.664095588Z",
+  "page_sha256": "14cb3670ced9018e02935484e2e5ba6ab50c8666a530c34717f28ca3381c044e",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN THANH LONG",
+    "Số, ký hiệu": "09/2014/TTLT-BYT-BTC",
+    "Trích yếu": "quy định nội dung, nhiệm vụ chi y tế dự phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-9641.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2014-05-11",
+  "files": [
+    {
+      "name": "2014_485 + 486-09_2014_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzXWLe0gpGSu2rX5c-C6lsNb5-JvGy1mGIPniKbTk7nBJaHmGJotsXpFPRo6ZO3h3y2qJNToPPV-dVa4BKVqufQ~~&file_name=2014_485+%2b+486-09_2014_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/9646/2014_485---486-09_2014_TTLT-BYT-BTC.pdf",
+      "sha256": "7833a1426a3020cb681e6fa7f4a15ca7960dd20bd0fd7e402c7b2fb725926a51",
+      "bytes": 372601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

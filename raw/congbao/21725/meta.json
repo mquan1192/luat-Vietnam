@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21725",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-166-2016-nd-cp-21725.htm",
+  "fetched_at": "2026-12-13T14:02:06.292804059Z",
+  "page_sha256": "d365c719ac33f381c6df3ec1c0079196fe1c6aad563fc21ade3e416aa2c7cb5f",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "166/2016/NĐ-CP",
+    "Trích yếu": "quy định về giao dịch điện tử trong lĩnh vực bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-21721.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2017-01-06",
+  "files": [
+    {
+      "name": "166_2016_NĐ-CP(16214).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkgoNN5mcHaDknpWvEXMGyn8g6YRL9zgUYPtXAmb_kEBAh0Y59x0zj4lzCPMCbKx7&file_name=166_2016_N%c4%90-CP(16214).pdf",
+      "path": "raw/congbao/21725/166_2016_NĐ-CP-16214-.pdf",
+      "sha256": "1a6a90b7718ebe66dfacdcf089f6472e8aed68c9a9ba7391c91aba98ad291b3f",
+      "bytes": 508239,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

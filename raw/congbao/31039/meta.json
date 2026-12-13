@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31039",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-38-2020-nd-cp-31039.htm",
+  "fetched_at": "2026-12-13T13:28:50.853275885Z",
+  "page_sha256": "a3bfaec51c09cd25b6df8125d812d442d584182fd05b71fd902c80bee0cc63b1",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2020",
+    "Ngày hiệu lực": "20/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-31037.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2020-04-07",
+  "files": [
+    {
+      "name": "2020_351 + 352_38-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9nqA09ny72TDqf9tB5HTsIeVX1uW3PLflwJ6VY59ZkRRIbfUvWcrbTaE2w09RuPsEZclSJSH7dvvqbBAs5Pj5w~~&file_name=2020_351+%2b+352_38-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_351 + 352_38-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9nqA09ny72TDqf9tB5HTsLRuoC4OSPqrdAgeStegbx7-F2sFTOkiD8-tKUhSUWjpii6V0oPPJSLurNv9Rvp6NA~~&file_name=2020_351+%2b+352_38-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31039/2020_351---352_38-2020-NĐ-CP.doc",
+      "sha256": "ab0a316adf2a5acbde77ce1ddb62017af98ac0e896efe351a0cdf97ae9342d51",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

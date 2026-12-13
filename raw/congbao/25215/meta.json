@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25215",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2017-nd-cp-25215.htm",
+  "fetched_at": "2026-12-13T13:49:47.984231782Z",
+  "page_sha256": "a1b2fae41ce70ecb3f1935a31ebd14f4f648c9d9070ae37067877bdd9a29c06b",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/12/2017",
+    "Ngày hiệu lực": "20/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "140/2017/NĐ-CP",
+    "Trích yếu": "về chính sách thu hút, tạo nguồn cán bộ từ sinh viên tốt nghiệp xuất sắc, cán bộ khoa học trẻ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-25214.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2017-12-15",
+  "files": [
+    {
+      "name": "2017_937 + 938_140-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkVVXd5jYDP43C9dgbKwVlaP8-X5tLMHdEHRA38r_rpCtCaHeSnL-NjrNnuex4cMCWb6yAFFyqRbgra5EtgClKA~~&file_name=2017_937+%2b+938_140-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_937 + 938_140-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkVVXd5jYDP43C9dgbKwVlVp1xm6F1LF-X4-nIVkEU__CuD6AgBg6UWW39xrR43KIDbb-DWi5cNmzw5tkLGjiTw~~&file_name=2017_937+%2b+938_140-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25215/2017_937---938_140-2017-NĐ-CP.doc",
+      "sha256": "80e3e3d0c3519cfce8b937661486799b53711e1e928e0f761f4ee9e785c6b9fb",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

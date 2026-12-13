@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469288",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2026-nd-cp-469288.htm",
+  "fetched_at": "2026-12-13T12:20:12.197787846Z",
+  "page_sha256": "1a969757d8b9b2f1d1f3470d4d3130cc82e11be0fec57325d808614778e05998",
+  "attrs": {
+    "Công báo": "221",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "31/03/2026",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "93/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Nhà giáo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-47139.htm",
+  "cong_bao_title": "Công báo số 221 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_221_93/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4XdBPjOlBW2NSk8cYUdy2pg3eZD-DCZ3xdrkhkYdLxJzN9jGo4EjiXTouXKFwNpJ5g~~&file_name=2026_221_93%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469288/2026_221_93-2026-NĐ-CP.docx",
+      "sha256": "4893aca0b834ce85219d7d5c081d9719be38edc92e27adb55e734ab2ddc2d61b",
+      "bytes": 96205,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_221_93/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4dA8CKd86PQt5BZNy8oDd-EAECXD7ZrFAosU0_7YDGHLUWMSVtb6P9HIm68XIYOadQ~~&file_name=2026_221_93%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

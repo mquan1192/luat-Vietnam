@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-171-2013-tt-btc-10133.htm",
+  "fetched_at": "2026-12-13T15:06:17.641269162Z",
+  "page_sha256": "4392b16041bd06355748f4f00bf874c9b410bac9de42dad189f67151184d397f",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2013",
+    "Ngày hiệu lực": "05/01/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "171/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn công khai thông tin tài chính theo quy định tại Nghị định số 61/2013/NĐ-CP ngày 25/6/2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-10348.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2013-12-11",
+  "files": [
+    {
+      "name": "2013_891 + 892-171_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbxys12p0PqPvkj5p48gVUTIViSIV4qXgmYInB4Fl-rTi9KOIZWe7xat3o6lGqUzonwWffnBF_BdK3EsFRBcZpA~~&file_name=2013_891+%2b+892-171_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10133/2013_891---892-171_2013_TT-BTC.pdf",
+      "sha256": "60f707eb33d65a216cc3ddd6ef8fd4ce7d5e9a41da246173dc475ab6e20987c3",
+      "bytes": 361997,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

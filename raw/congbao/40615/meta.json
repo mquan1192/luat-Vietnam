@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40615",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2023-nd-cp-40615.htm",
+  "fetched_at": "2026-12-13T12:57:10.325735911Z",
+  "page_sha256": "7a288ad7fce3aaab593dbc32be3a5109b4d9e23ae6de88b25d4ec4b78b524c29",
+  "attrs": {
+    "Công báo": "1303 + 1304",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2023",
+    "Ngày hiệu lực": "02/02/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "87/2023/NĐ-CP",
+    "Trích yếu": "quy định về phòng, chống tiền giả và bảo vệ tiền Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1303-1304-40612.htm",
+  "cong_bao_title": "Công báo số 1303 + 1304 ngày 2023-12-13",
+  "files": [
+    {
+      "name": "2023_1303 + 1304_87-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD3WzohXSQiKyzoCvN0Rmf4rmFi75UfOFuxKZ7nGytQWiIrZ7NWUbeWDvNBGo4l9t2iQScoUbgTsak-fgQUMEA~~&file_name=2023_1303+%2b+1304_87-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1303 + 1304_87-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD3WzohXSQiKyzoCvN0RmQ-uXEVVnmd4via-qoNtvOMMBk6B2lsEpLTAC1hG96HKRq1KCj7H3B1X1w5QjsNy-g~~&file_name=2023_1303+%2b+1304_87-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40615/2023_1303---1304_87-2023-NĐ-CP.doc",
+      "sha256": "e548794ed0de5809bee92aee4294cbea7de0a32560819a259b35f988cbda3a10",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

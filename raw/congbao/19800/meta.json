@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "19800",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-byt-19800.htm",
+  "fetched_at": "2026-12-13T15:04:39.077907364Z",
+  "page_sha256": "2c86196423f582b989daa9e766e48e593b0580b0380a401aad953c954a63c8cd",
+  "attrs": {
+    "Công báo": "387 + 388 , 389 + 390 , 391 + 392",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "11/2016/TT-BYT",
+    "Trích yếu": "quy định việc đấu thầu thuốc tại các cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-19799.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2016-06-17",
+  "files": [
+    {
+      "name": "11_2016_TT-BYT(14282).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhElrHLJa0ByIfkTgs7YtHWPDxBQeMaMYvRkxMfcz3Z-6WrdB77PVlL5yiKMQCGcS&file_name=11_2016_TT-BYT(14282).pdf",
+      "path": "raw/congbao/19800/11_2016_TT-BYT-14282-.pdf",
+      "sha256": "e9f97a95cf91580933c7c522fc9422982475bab65c269d77c36edbb143d59c25",
+      "bytes": 1334686,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2016_TT-BYT(14284).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhElrHLJa0ByIfkTgs7YtHd4JR-0guWf1GCzbaPorDbeRdb2PVuZI45bPKpGFlJrW&file_name=11_2016_TT-BYT(14284).pdf",
+      "path": "raw/congbao/19800/11_2016_TT-BYT-14284-.pdf",
+      "sha256": "94619dab66a05e75f0f9780e009033bd2ba501375ce40b7c264b2537cbdd4038",
+      "bytes": 1249361,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2016_TT-BYT(14290).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhElrHLJa0ByIfkTgs7YtHaiPQa5g84F9j_K85wxTlTVxaqn4ou9jTldTaiV0Fkll&file_name=11_2016_TT-BYT(14290).pdf",
+      "path": "raw/congbao/19800/11_2016_TT-BYT-14290-.pdf",
+      "sha256": "41562fa825c4f552ba9987eec3953adf55e19ca08f06771cce2c5ffb3d2beb50",
+      "bytes": 1191642,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

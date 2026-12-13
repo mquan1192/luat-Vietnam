@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-200-2015-tt-btc-18806.htm",
+  "fetched_at": "2026-12-13T14:58:07.147903660Z",
+  "page_sha256": "934122adf3e58b6e0fa4151911caf79930f11ce86e7868220c400b917678a9a1",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "200/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về giám sát đầu tư vốn nhà nước vào doanh nghiệp, giám sát tài chính, đánh giá hiệu quả hoạt động và công khai thông tin tài chính của doanh nghiệp nhà nước và doanh nghiệp có vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-18800.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2016-01-27",
+  "files": [
+    {
+      "name": "200_2015_TT-BTC(13399).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9LgBGT8Ey7SXVm7Gm1e7MI5AZMoeihBCmPAMWy12YnU9JFSY5Uh2uG_paOM_vCcN&file_name=200_2015_TT-BTC(13399).pdf",
+      "path": "raw/congbao/18806/200_2015_TT-BTC-13399-.pdf",
+      "sha256": "67b66b66a8f9cbde13b41466c198ee47d2541b76e80d311e21416581e5051b14",
+      "bytes": 5640059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

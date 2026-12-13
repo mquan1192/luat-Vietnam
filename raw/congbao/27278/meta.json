@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27278",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2018-nd-cp-27278.htm",
+  "fetched_at": "2026-12-13T13:40:40.327199729Z",
+  "page_sha256": "37ae62be2cfd5e4f24083b045cb715a105120e8764c977d16e15702d55873077",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2018",
+    "Ngày hiệu lực": "30/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "118/2018/NĐ-CP",
+    "Trích yếu": "quy định về công tác kết hợp quân dân y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-27275.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2018-09-22",
+  "files": [
+    {
+      "name": "2018_929 + 930_118-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRILExlhUkVXCf8Xomm_HP-QQDCmLHbNRa6jGh2qGUJtQw8SaS_a69ItQzmp9BLBPx94_d4H8yUiHG0V3oSLvgUg~~&file_name=2018_929+%2b+930_118-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_929 + 930_118-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRILExlhUkVXCf8Xomm_HP-ZUsDKvY0yqIlDBVEPa3A0Aescq9J0D3zLSOSQZ0T7fUZU1VnoxI2tV966clhJRylQ~~&file_name=2018_929+%2b+930_118-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27278/2018_929---930_118-2018-NĐ-CP.doc",
+      "sha256": "78118f2111c2a693dc96fddaf7828e4423811b8d6bf05718d2a8757edb0dee0a",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

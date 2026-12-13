@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3048",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2014-nd-cp-3048.htm",
+  "fetched_at": "2026-12-13T14:45:33.472344443Z",
+  "page_sha256": "5115cd7eff0c35d02b5bdaeae921b82850443d78ed5c0cba0ee7549f58b39fa9",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "123/2014/NĐ-CP",
+    "Trích yếu": "quy định về xét tặng danh hiệu \"Nghệ nhân Nhân dân\", \"Nghệ nhân Ưu tú\" trong lĩnh vực nghề thủ công mỹ nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-3041.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2015-01-09",
+  "files": [
+    {
+      "name": "2015_37 + 38-123_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzd_AY98FIAQ_oX2FJ1fCMf1ET71jCO-W3iG1mCznWA5lJPWiMOyj6EsW9lbhtqbf&file_name=2015_37+%2b+38-123_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3048/2015_37---38-123_2014_NĐ-CP.pdf",
+      "sha256": "b5f15925fc3ae9a06e9feb07e60ed8aa4eb71769c5501862ac4f0a97073527f9",
+      "bytes": 483341,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

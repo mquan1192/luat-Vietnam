@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21563",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-228-2016-tt-btc-21563.htm",
+  "fetched_at": "2026-12-13T15:09:30.853935149Z",
+  "page_sha256": "7c5aa63cf6e283add9e3eedf866dbf1e7e8ec4e18f05284bc52d31ca1c9dcd6e",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "228/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí tuyển dụng, dự thi nâng ngạch, thăng hạng công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "228_2016_TT-BTC(16065).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdyQNtl7yPooMuv6DZhpsPTwjJrf54ykYS_UDh-80Z0dwGMe1GKM6tE9svcGGoVkf&file_name=228_2016_TT-BTC(16065).pdf",
+      "path": "raw/congbao/21563/228_2016_TT-BTC-16065-.pdf",
+      "sha256": "12829bd783abc1af79457d6f79ec3bbf2b1426c7c1f60784e189f8fc06e661ae",
+      "bytes": 301485,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

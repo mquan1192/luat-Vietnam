@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469744",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-203-2026-nd-cp-469744.htm",
+  "fetched_at": "2026-12-13T12:15:51.334047245Z",
+  "page_sha256": "a427d7f7567f9b9b0eaca670e3602fb0aefca20bd52589639473ea6568319281",
+  "attrs": {
+    "Công báo": "345",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "203/2026/NĐ-CP",
+    "Trích yếu": "Quy định về thi hành án tử hình bằng tiêm thuốc độc"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-47265.htm",
+  "cong_bao_title": "Công báo số 345 ngày 2026-06-24",
+  "files": [
+    {
+      "name": "2026_345_203/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWocL_ObwBGWpyD-COix78Y_FiWpIx1wZRdWxoivfwxKDzR2r4hCjrq8UclekCOw6s6Q~~&file_name=2026_345_203%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469744/2026_345_203-2026-NĐ-CP.docx",
+      "sha256": "a9c7ef30566aeee250fcc475c83054da1faca8c07b2676ae49cd81552fc33206",
+      "bytes": 69878,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_345_203/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWoQy93BBUCOTJ2tTxmfZIQYY2KFHwXjb1sU4uEF4KueNcKE-gysjbjpRvjqdK1g6QIg~~&file_name=2026_345_203%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45051",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2025-nd-cp-45051.htm",
+  "fetched_at": "2026-12-13T12:39:43.237368999Z",
+  "page_sha256": "7ebc05d41b76945c03e70cb6cbde006c3d1f97b9b3ddf460a3224f3d1e5c82f0",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "122/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân quyền, phân cấp trong lĩnh vực quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-45049.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2025-06-23",
+  "files": [
+    {
+      "name": "2025_773 + 774_122-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8V8Izt7v_kK5Le6_aFqUZA5LyRpM3iTQpO992d15Kt2kSmthYIB6pf1OsqktMuM5thp6jGF6Uw2KFCRjr4JRuw~~&file_name=2025_773+%2b+774_122-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_773 + 774_122-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8V8Izt7v_kK5Le6_aFqUZAoKOrqWXNVi2fqhVJXjzQA_vcEXE3Yiv90UjmpVo4idJ-z9qJPRI5_wZ6gW5TRSvw~~&file_name=2025_773+%2b+774_122-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45051/2025_773---774_122-2025-NĐ-CP.doc",
+      "sha256": "1eef53ca9d11ebfb8d5df28286fe79cd6a1df3e06f3c987a9ae6f6dae103bd65",
+      "bytes": 180224,
+      "content_type": "application/msword"
+    }
+  ]
+}

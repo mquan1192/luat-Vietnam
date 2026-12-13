@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17457",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2015-nd-cp-17457.htm",
+  "fetched_at": "2026-12-13T14:37:21.685630314Z",
+  "page_sha256": "0dc6a72b8cc2240c1965175df6bae61ce8780dd60c18dff0e137b677824aeee2",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/09/2015",
+    "Ngày hiệu lực": "15/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "82/2015/NĐ-CP",
+    "Trích yếu": "quy định về việc miễn thị thực cho người Việt Nam định cư ở nước ngoài và người nước ngoài là vợ, chồng, con của người Việt Nam định cư ở nước ngoài hoặc của công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-17456.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2015-10-03",
+  "files": [
+    {
+      "name": "2015_1025+1026-82_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkk4OPMcaQbzCn39Wv8f_uOpwlxXPfc_R3P1tLO-SrwIWitr8JZeJhLbRdCp9OY0Jkz65VFggTg8-VGroDX1cWA~~&file_name=2015_1025%2b1026-82_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17457/2015_1025-1026-82_2015_NĐ-CP.pdf",
+      "sha256": "8b9f9be9959f9f029cf6e6288a6756c734d30cf889f6d4b4f2d39b3d906a4273",
+      "bytes": 330034,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

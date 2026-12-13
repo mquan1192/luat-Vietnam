@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38360",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2022-nd-cp-38360.htm",
+  "fetched_at": "2026-12-13T13:07:04.162978256Z",
+  "page_sha256": "41d7925e83e5c677f6a26d0b4e206e83656c1b74913f1665995146747bca8a3e",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "103/2022/NĐ-CP",
+    "Trích yếu": "quy định về trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, lực lượng vũ trang nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-38358.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2022-12-25",
+  "files": [
+    {
+      "name": "2022_949 + 950_103-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7woNWidJlunVs49VXBHW_8yGCm5IyTFpDWmkRwCWFUNOyLOx-Z4PstFgIRH5snwXxQ3_gMZj4MaZQKp3wEJIEw~~&file_name=2022_949+%2b+950_103-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_949 + 950_103-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7woNWidJlunVs49VXBHW_2pYhTiAHRazwtp8Vw7_MkDBsNgaKuOLt10jxzJS3T9KcSavC3n16XsRIh8pPCHY_Q~~&file_name=2022_949+%2b+950_103-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38360/2022_949---950_103-2022-NĐ-CP.doc",
+      "sha256": "5353ccd0ac0c606d91eb9652f492f3933af2e5d46d174209c9e5a6f2d2156481",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

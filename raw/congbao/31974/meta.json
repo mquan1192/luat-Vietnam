@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31974",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2020-nd-cp-31974.htm",
+  "fetched_at": "2026-12-13T13:25:03.844454493Z",
+  "page_sha256": "7a891dfeb37382310bdd03c4abadcc3994b14072d98de7785454e773236478ec",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/08/2020",
+    "Ngày hiệu lực": "11/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "99/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực dầu khí, kinh doanh xăng dầu và khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-31973.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2020-09-08",
+  "files": [
+    {
+      "name": "2020_857 + 858_99-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGOaw08Vi2f9Zkwrr3j0o1wxHpSVmR243X4BC5GNViBB1UbHeSYnHsnxIqqV5JFc6h6_rafRNtApSzOjxkqodbA~~&file_name=2020_857+%2b+858_99-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_857 + 858_99-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9TS14NO6cvZkhOasjUXnplpUK6kHOUq__JZSFMupwbvTZLrf59YAr4OhRkRTD8MZ5P6C_12BPJDPu0LONFhhMQ~~&file_name=2020_857+%2b+858_99-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31974/2020_857---858_99-2020-NĐ-CP.doc",
+      "sha256": "55789dd9f5b482ff0c2d2eef38528e2801f149ddad2b4202b976f7af9a9d28d7",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

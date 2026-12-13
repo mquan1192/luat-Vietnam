@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3985",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-06-2012-nd-cp-3985.htm",
+  "fetched_at": "2026-12-13T14:34:04.981398280Z",
+  "page_sha256": "ae1137bd874842ea34b7aaef13797e357be369f7401e54ffca79eeb8e05c3535",
+  "attrs": {
+    "Công báo": "149 + 150",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "06/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định về hộ tịch, hôn nhân và gia đình và chứng thực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-14345.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2012-02-03",
+  "files": [
+    {
+      "name": "2012_149 + 150-06_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh2wfpHwLCcI7HTWPzbPfyiCjuj2C2PG5kbP4xX8IUWY6UNmtZey7mH-BhbIX64J8&file_name=2012_149+%2b+150-06_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3985/2012_149---150-06_2012_NĐ-CP.pdf",
+      "sha256": "87d3370a25c242e3861fa70b783ca16e0340c06e92c773d9747b082a8d3db379",
+      "bytes": 267477,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

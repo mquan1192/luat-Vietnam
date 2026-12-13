@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6268",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-nq-cp-6268.htm",
+  "fetched_at": "2026-12-13T15:17:17.231683899Z",
+  "page_sha256": "160381dc7875ca649a7b364e5a23c505b2df920433caa57b4bee3ab10832713a",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/02/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-6255.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2015-02-18",
+  "files": [
+    {
+      "name": "2015_257 + 258-04_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW_oSrLCHnPtfkpxCb9g6cw00jGoP_qy2h0ZalG_H3jmSYVSjnY5l4kLUfiPx1W9V&file_name=2015_257+%2b+258-04_NQ-CP.pdf",
+      "path": "raw/congbao/6268/2015_257---258-04_NQ-CP.pdf",
+      "sha256": "14a5503e7d3f441fbc2657a9b7f32abfe9878cc8170f4f4614684aec1837b6a7",
+      "bytes": 350983,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

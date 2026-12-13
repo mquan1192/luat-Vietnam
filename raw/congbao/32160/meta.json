@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32160",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm",
+  "fetched_at": "2026-12-13T13:23:59.149735015Z",
+  "page_sha256": "3e421046d22d806152813be1356a26ab1569002aa3bb5445dec4786b06cee63a",
+  "attrs": {
+    "Công báo": "939 + 940 , 941 + 942",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/09/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-32159.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2020-10-09",
+  "files": [
+    {
+      "name": "2020_939 + 940_117-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucM636qqexp5x_gnO1q6LFtOiB33bgXqRxMwpjQFyYLQE9YOjhMTE9onoJkklocVB71lad8uKpvv_JLgHH9Vvg~~&file_name=2020_939+%2b+940_117-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_939 + 940_117-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucM636qqexp5x_gnO1q6LEXDIlWWc0MRtBpNXKQ7TBtsiVX13H9mDsQJLFGPsk6vHU_FjN9eTNqaU8HQcaWPXQ~~&file_name=2020_939+%2b+940_117-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32160/2020_939---940_117-2020-NĐ-CP.doc",
+      "sha256": "6c0ae472b9cdc3da6ac717f42a3356f32234c56031465f8ea32ec03db8cdc695",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_941 + 942_117-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucM636qqexp5x_gnO1q6LCHyqgieRjgJGt9MkSQ3G9_7FdUtdXsfoICucvfdvqX1mM1LirxDwuDGeW08HYw-vA~~&file_name=2020_941+%2b+942_117-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_941 + 942_117-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucM636qqexp5x_gnO1q6LO5QwfUYD41_scwcCQuem_mvyAgAuaqjfUfMbYFklvWhdxDBAAdC5qO9-5yq-HVrtQ~~&file_name=2020_941+%2b+942_117-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32160/2020_941---942_117-2020-NĐ-CP.doc",
+      "sha256": "3d59a870019e28eebed8e1bec24722d456dfd47dad9112c543c8e5a9bc913110",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

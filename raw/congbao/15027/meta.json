@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15027",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2014-tt-ttcp-15027.htm",
+  "fetched_at": "2026-12-13T15:02:33.107105755Z",
+  "page_sha256": "a1baee7d74e17cab2b44d98cd8195625864effada2f31c86632b006ed58a9755",
+  "attrs": {
+    "Công báo": "1053+1054",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "10/2014/TT-TTCP",
+    "Trích yếu": "quy định chi tiết danh mục vị trí công tác thanh tra của công chức trong các cơ quan thanh tra nhà nước phải định kỳ chuyển đổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10531054-15024.htm",
+  "cong_bao_title": "Công báo số 1053+1054 ngày 2014-12-14",
+  "files": [
+    {
+      "name": "2014_1053+1054-10_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaKFlCpoKlsgIb6N4S5RMybBn0qhtgjG22FCY0wx4rv4zEA77Z86ZIi-Jps1VmF-a5agX9c6oijNXrP-N1h6a5w~~&file_name=2014_1053%2b1054-10_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/15027/2014_1053-1054-10_2014_TT-TTCP.pdf",
+      "sha256": "c30f034a1ff7442ed85058024b8af264d005f88b468cc40ba698696708f1a1d3",
+      "bytes": 295997,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

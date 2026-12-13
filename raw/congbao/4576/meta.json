@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-byt-4576.htm",
+  "fetched_at": "2026-12-13T15:37:16.367735402Z",
+  "page_sha256": "b39932e55f2a105a500a912c04f9e13171687196002d2e2d5e66fdd247360999",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2011",
+    "Ngày hiệu lực": "15/01/2012",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "43/2011/TT-BYT",
+    "Trích yếu": "quy định chế độ quản lý mẫu bệnh phẩm bệnh truyền nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-13665.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2011-12-18",
+  "files": [
+    {
+      "name": "2011_625 + 626-43_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwwcCKTQk_4Y-qpr9v0m7BiQQhDtelw2v7lVsf1ryCx46yu-0eR9iijB0jMSK26x6&file_name=2011_625+%2b+626-43_2011_TT-BYT.pdf",
+      "path": "raw/congbao/4576/2011_625---626-43_2011_TT-BYT.pdf",
+      "sha256": "dc395a412d440fe51977c8e5e1cc01cc35949ad2dcbf8d308ddf9b80ff3ba365",
+      "bytes": 621579,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

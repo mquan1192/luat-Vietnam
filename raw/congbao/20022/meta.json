@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20022",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-63-2016-nd-cp-20022.htm",
+  "fetched_at": "2026-12-13T14:26:42.970574630Z",
+  "page_sha256": "4511f7a2245b463daaeaff34190779495509d67e814c4e1e9435154983bedbc9",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện kinh doanh dịch vụ kiểm định xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-20020.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "63_2016_NĐ-CP(14492).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYNKc6CH1XIOEZQeu8GG_SB_d1c5Hhr68FYLM25csj0TWKry3PFPCyVrUL0dvw8q7&file_name=63_2016_N%c4%90-CP(14492).pdf",
+      "path": "raw/congbao/20022/63_2016_NĐ-CP-14492-.pdf",
+      "sha256": "c0627eff5653874b995bfe0bf7cc9eb8838aee7031e51ea09732828d5ded41a0",
+      "bytes": 1194910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38359",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2022-nd-cp-38359.htm",
+  "fetched_at": "2026-12-13T13:07:06.363668685Z",
+  "page_sha256": "cdeacf713737e526050731ad67fb7120dec5021eaca05c20005e66118d64033f",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "102/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-38358.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2022-12-25",
+  "files": [
+    {
+      "name": "2022_949 + 950_102-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfpMrGm4DcQt4avKPB6NUIZBg8_UeQpDdPPWBlhs71510iBQq8zNG5UFx5DiNUfly3166kiNMcFckS2STUjRqbQ~~&file_name=2022_949+%2b+950_102-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_949 + 950_102-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfpMrGm4DcQt4avKPB6NUIUA28hffpcNASrMK9hizssYZUVWrIUcguGpSi1xEv2_v88Kdx9lMs1l-ZZX3dd2sew~~&file_name=2022_949+%2b+950_102-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38359/2022_949---950_102-2022-NĐ-CP.doc",
+      "sha256": "4f8b19ea07e073fd435baf9b5ec25852930b70c183e3944f3ac611353a6d47c1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

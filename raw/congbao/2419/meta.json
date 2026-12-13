@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2419",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2012-nd-cp-2419.htm",
+  "fetched_at": "2026-12-13T14:25:04.111738488Z",
+  "page_sha256": "40aa2e29c8c1e051ed77f534a8db304b227b005bddeecbccaee2fc1d3ffe074c",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/2012/NĐ-CP",
+    "Trích yếu": "quy định về điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-17184.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2012-11-25",
+  "files": [
+    {
+      "name": "2012_665 + 666-96_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiNwuWaEeGLSSV-BIdTEP8RKWgCt85PIwjLdyaox7A454AvJgbn-hdC-fGlnXP4dB&file_name=2012_665+%2b+666-96_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2419/2012_665---666-96_2012_NĐ-CP.pdf",
+      "sha256": "3294993cada498609a1db32662a78c0592f61af9860389bf7ef2a60cc0955921",
+      "bytes": 284463,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

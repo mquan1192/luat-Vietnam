@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4118",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2013-tt-btc-4118.htm",
+  "fetched_at": "2026-12-13T15:28:46.191868389Z",
+  "page_sha256": "ed1df4f8c6cac6b9a9727404428e283ba684251ac413612bd5d023497acf9f6c",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2013",
+    "Ngày hiệu lực": "10/06/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "45/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý, sử dụng và trích khấu hao tài sản cố định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-4774.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2013-05-19",
+  "files": [
+    {
+      "name": "2013_277 + 278-45_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuopI-Zea7Q9mZ8iyc9RNTdc0rF9bMaP8dYcEo6P24oyAjoK0OjSSQBRv09H7I8AO&file_name=2013_277+%2b+278-45_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4118/2013_277---278-45_2013_TT-BTC.pdf",
+      "sha256": "357d5e6115ad94523a837c77d6e9ab5740045cadc9156078b00ffe63d77ef6a1",
+      "bytes": 451734,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39701",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-42-2023-nd-cp-39701.htm",
+  "fetched_at": "2026-12-13T12:59:03.996598775Z",
+  "page_sha256": "dbdca226e37a5c5472645a19bebfe5bdda11bee9858b253b0b5ef2075c3860af",
+  "attrs": {
+    "Công báo": "815 + 816",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2023",
+    "Ngày hiệu lực": "14/08/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "42/2023/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/815-816-39696.htm",
+  "cong_bao_title": "Công báo số 815 + 816 ngày 2023-07-12",
+  "files": [
+    {
+      "name": "2023_815 + 816_42-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLG2sblOld3llUt_bTkwAtOvOKlN4iVF_WNmN53eYbOexzPjDGgAoC3d5LStvqa2mu_haWfD1SXNqMLyeWEBOsw~~&file_name=2023_815+%2b+816_42-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_815 + 816_42-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLG2sblOld3llUt_bTkwAtFq7qYwJDHTuokOjyL_aWfjpVHU8aycdXQTR23Y-dkeXRLPK1sg4ATFL6vOYSHwNGg~~&file_name=2023_815+%2b+816_42-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/39701/2023_815---816_42-2023-NĐ-CP.doc",
+      "sha256": "b87adb6bd641672cef71a8aeef518f2e85fce5b26c51bf51a7bf48f2e2789017",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

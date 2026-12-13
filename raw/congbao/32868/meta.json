@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32868",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-156-2020-nd-cp-32868.htm",
+  "fetched_at": "2026-12-13T13:21:56.208207408Z",
+  "page_sha256": "2e7af55465201cd47f7b722c8fc842757b0dd3a11e64d18500957eb3e42cf53f",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "156/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-32867.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2021-01-12",
+  "files": [
+    {
+      "name": "2021_39 + 40_156-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoxd62VQio3KVAQSQzXKlmxDRlbEpr0as0d5q5HCdS_Yx_FJ6H3I_EwLuUgnDV3SLhIP_GKzI5C4Ywn8wYDmq1A~~&file_name=2021_39+%2b+40_156-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_39 + 40_156-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoxd62VQio3KVAQSQzXKlm6vE1Z-LmP-suNxgIUrRRyHR8uF2Rcc8uGD9NHoQbdFNa_BLQdnkkeRlyP-D7IaoAA~~&file_name=2021_39+%2b+40_156-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32868/2021_39---40_156-2020-NĐ-CP.doc",
+      "sha256": "82ceb340c445d3e8ea8b6fb26f038584280136bceb2600eb763450414037b149",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40718",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2023-nd-cp-40718.htm",
+  "fetched_at": "2026-12-13T12:57:03.724463895Z",
+  "page_sha256": "cd7d8325be7409287cee4f6ee0a79f38fa34ec35386e20b0be596cc26387db38",
+  "attrs": {
+    "Công báo": "1343 + 1344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "90/2023/NĐ-CP",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí sử dụng đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1343-1344-40717.htm",
+  "cong_bao_title": "Công báo số 1343 + 1344 ngày 2023-12-28",
+  "files": [
+    {
+      "name": "2023_1343 + 1344_90-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBm84BuuQ90gQq2U73rH-uGSwpEoxd9o-m76W_ZpmUuu4585tPVLYF7XNvhII0HzoH5F1tskDskZNyVAFZyMCpg~~&file_name=2023_1343+%2b+1344_90-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1343 + 1344_90-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBm84BuuQ90gQq2U73rH-uMYw5R6hC3hw0V-zWUM38MFYuQaT50pOtU2hAe_u13hNEPNGdPpxdFjJIlfq4O0-4Q~~&file_name=2023_1343+%2b+1344_90-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40718/2023_1343---1344_90-2023-NĐ-CP.doc",
+      "sha256": "08da94a6f93019f42449dec285ae17b27d652d4f9e7410cc82c800b8717ceb90",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

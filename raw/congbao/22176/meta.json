@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22176",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-335-2016-tt-btc-22176.htm",
+  "fetched_at": "2026-12-13T15:07:56.730412355Z",
+  "page_sha256": "fe819bd560e0108205489e6e77b6c72df5a3fad438fd0ab4b2a647471d5e65ce",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2016",
+    "Ngày hiệu lực": "12/02/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "335/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đấu giá tài sản, phí tham gia đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-22168.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2017-02-05",
+  "files": [
+    {
+      "name": "335_2016_TT-BTC(16712).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvEKxZvkzQWuST7XPyImrh412AbMf-WViLcP5z2DE5Qihnarpel_Wbwo7bAzvjeGg&file_name=335_2016_TT-BTC(16712).pdf",
+      "path": "raw/congbao/22176/335_2016_TT-BTC-16712-.pdf",
+      "sha256": "4494bb4360a11a0af8b6515ee57f52709ea1b1da8a33013aa29393eb067ec7d7",
+      "bytes": 304432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

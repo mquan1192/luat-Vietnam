@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9891",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-172-2013-nd-cp-9891.htm",
+  "fetched_at": "2026-12-13T15:01:16.812876613Z",
+  "page_sha256": "ac78960296115c2cdc3b9fbc044032a0b8689c835dbd522649fd8a1d5516857c",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "172/2013/NĐ-CP",
+    "Trích yếu": "về thành lập, tổ chức lại, giải thể công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu và công ty trách nhiệm hữu hạn một thành viên là công ty con của công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-9886.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_843 + 844-172_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnAG6stv88q05AGc9UhI3l0pYAOUaf4MATjC0qjJX7RFnaX_HlskxFXMG_SdXqTXT&file_name=2013_843+%2b+844-172_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9891/2013_843---844-172_2013_NĐ-CP.pdf",
+      "sha256": "13e14ffb9a24e9f7c18ca1633d4d42f80d4eff02cafd966adb31e40866ce4fcd",
+      "bytes": 443598,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

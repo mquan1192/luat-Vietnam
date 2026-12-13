@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27193",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2018-nd-cp-27193.htm",
+  "fetched_at": "2026-12-13T13:41:06.008224540Z",
+  "page_sha256": "6c740156bec305f7f09cde61192e11a32495a4dcd3ca9c1508bf17c95ddeea6d",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "108/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 78/2015/NĐ-CP ngày 14 tháng 9 năm 2015 của Chính phủ về đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-27192.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2018-09-04",
+  "files": [
+    {
+      "name": "2018_899 + 900_108-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVZmxsr_BttdzSe2vdJPZuqn1P9T4zTsDHULEcjHvpbfd55c4U0ChjMG5dPioM-4hj78dP98Oumk0DE5XNTAqGw~~&file_name=2018_899+%2b+900_108-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_899 + 900_108-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVZmxsr_BttdzSe2vdJPZuviv-aYTV7MKdc9j7xJ4ZBiye0WILHOSEni6gHe3p-AJax57iB5Z7MbWQu98DFPq2A~~&file_name=2018_899+%2b+900_108-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27193/2018_899---900_108-2018-NĐ-CP.doc",
+      "sha256": "a792be7a16f0972fd56f92b2d9ee9bad50539db021348b70205c4813cff428c1",
+      "bytes": 598016,
+      "content_type": "application/msword"
+    }
+  ]
+}

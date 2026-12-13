@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2014-tt-bxd-10632.htm",
+  "fetched_at": "2026-12-13T14:59:48.900969415Z",
+  "page_sha256": "ed9c3a321515f56c916e9771e7736a18ea6a7d1923dab3a7b45766878cdf4ec4",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2014",
+    "Ngày hiệu lực": "23/05/2014",
+    "Người ký": "",
+    "Số, ký hiệu": "08/2014/TT-BXD",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung của Nghị định số 188/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ về phát triển và quản lý nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-10631.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2014-06-14",
+  "files": [
+    {
+      "name": "2014_583 + 584-08_2014_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR96vHfqJeVgN0-MyKo9jwGHwM_-WUSoLeILQl45w5ceExXSlzfTMBiepovbQrn2hL&file_name=2014_583+%2b+584-08_2014_TT-BXD.pdf",
+      "path": "raw/congbao/10632/2014_583---584-08_2014_TT-BXD.pdf",
+      "sha256": "7f3e9a5d1d2e043bc9ffda7a8e557e328dcc1812aaabe72f04ebef9cc69d7d0f",
+      "bytes": 1373014,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

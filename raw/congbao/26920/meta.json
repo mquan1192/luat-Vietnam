@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26920",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2018-nd-cp-26920.htm",
+  "fetched_at": "2026-12-13T13:41:40.657028347Z",
+  "page_sha256": "e55f3a9d02df8c9fd2f025edd277ae1e6edcbdebb54ba845a87374fee92313d8",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "95/2018/NĐ-CP",
+    "Trích yếu": "quy định về phát hành, đăng ký, lưu ký, niêm yết và giao dịch công cụ nợ của Chính phủ trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-26918.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2018-07-17",
+  "files": [
+    {
+      "name": "2018_783 + 784_95-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiVECribM3oycITOumUeBBGHFf8Stqsj2cTYbxPPBmJdIurP1dk8Bxn8__EO88lweEP-k5j4QFY37ACc2ofE8Pw~~&file_name=2018_783+%2b+784_95-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_783 + 784_95-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiVECribM3oycITOumUeBBH076qE7S5QRsOKnHblsAZm5i1kP7jNtrLGrlGb90uO1zBKvfi8cTavIQtdda7mdoA~~&file_name=2018_783+%2b+784_95-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26920/2018_783---784_95-2018-NĐ-CP.doc",
+      "sha256": "68aee52147b69bf372d028062f88f3d7152e6b0deb72748ed85542fabc14a783",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

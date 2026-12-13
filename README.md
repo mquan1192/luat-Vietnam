@@ -8,7 +8,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 
 | Hạng mục | Trạng thái |
 |---|---|
-| Nguồn Công báo (congbao.chinhphu.vn) | Đang dùng. Đã thu Luật (kèm các văn bản Công báo xếp chung mục Luật) và Văn bản hợp nhất của Văn phòng Quốc hội (`vbhn-vpqh`). Các loại khác bật bằng `--loai`. |
+| Nguồn Công báo (congbao.chinhphu.vn) | Đang dùng. Đã thu Luật, Văn bản hợp nhất của Văn phòng Quốc hội (`vbhn-vpqh`) và Nghị định (2.759 văn bản, kèm khoảng 1.100 thông tư, quyết định... Công báo xếp chung mục). Các loại khác bật bằng `--loai`. Bản gốc trên R2 chỉ giữ luật, bộ luật, hiến pháp, pháp lệnh, văn bản hợp nhất (gói free); văn bản dưới luật dẫn về link nguồn, có sha256 để đối chiếu. |
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. |

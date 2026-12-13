@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19825",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-nq-cp-19825.htm",
+  "fetched_at": "2026-12-13T14:37:53.338512949Z",
+  "page_sha256": "6df8b84ecd6f5b9113b50ce54e32f2e1fb77e30e4f3569a34134a7dc55a8aa24",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-19814.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2016-06-20",
+  "files": [
+    {
+      "name": "49_NQ-CP(14297).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzdnRIMiYuJWU1aLNaAodZK-Y31vVvY9Jl2j827RF-gQknVm9L5dlvqtliguJYpR4&file_name=49_NQ-CP(14297).pdf",
+      "path": "raw/congbao/19825/49_NQ-CP-14297-.pdf",
+      "sha256": "3384869b90da8bc1aad5d0a54a9d066c10a73acc1da0ed94bb98554b3d70502b",
+      "bytes": 444101,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

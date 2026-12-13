@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22251",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2017-nd-cp-22251.htm",
+  "fetched_at": "2026-12-13T14:00:37.092314340Z",
+  "page_sha256": "1fa5db7fe7f63402dc47b90a0221dd4ef038e60236af79047ef4f1ba40ad8fb9",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/02/2017",
+    "Ngày hiệu lực": "30/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2017/NĐ-CP",
+    "Trích yếu": "quy định về lưu chiểu điện tử đối với loại hình báo nói, báo hình và báo điện tử độc lập với cơ quan báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-22246.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2017-02-19",
+  "files": [
+    {
+      "name": "08_2017_NĐ-CP(16779).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9owaNJNoo1KXI33ZyZUTQjxzYq502RRvUUsKH9hfBWkfYTLhF8NmJBF5sK-uifhF&file_name=08_2017_N%c4%90-CP(16779).pdf",
+      "path": "raw/congbao/22251/08_2017_NĐ-CP-16779-.pdf",
+      "sha256": "e38dfdb81395d7b0cf63e6afa11cdf37a525a3d89573816fe170af6fd313b612",
+      "bytes": 305859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21617",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2016-tt-btc-21617.htm",
+  "fetched_at": "2026-12-13T15:11:00.363984606Z",
+  "page_sha256": "26977a9bcb3602d1428843adf5dec9f04dc1ae5bb24dff967b01b9373a684d74",
+  "attrs": {
+    "Công báo": "1257+1258",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "183/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý lệ phí cấp giấy đăng ký công bố hợp chuẩn, hợp quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12571258-21611.htm",
+  "cong_bao_title": "Công báo số 1257+1258 ngày 2016-12-26",
+  "files": [
+    {
+      "name": "183_2016_TT-BTC(16115).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR09TeHbMtLipVIakkkuKvH3HD7mToEqOmOC56OPBedcwiieRA2zulxsBRZdcWi0wi&file_name=183_2016_TT-BTC(16115).pdf",
+      "path": "raw/congbao/21617/183_2016_TT-BTC-16115-.pdf",
+      "sha256": "2fc60647e28161d02ddec7f6d7c316eaff014ecbfadd71c8199756dec5bd425c",
+      "bytes": 272628,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

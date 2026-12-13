@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469770",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-208-2026-nd-cp-469770.htm",
+  "fetched_at": "2026-12-13T12:15:40.332345829Z",
+  "page_sha256": "cdbf3318339d24f59be21a1e69f537e80cfe853e48eef0097346c705d3f8c8ff",
+  "attrs": {
+    "Công báo": "350",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "208/2026/NĐ-CP",
+    "Trích yếu": "Về vận tải hàng không"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/350-47270.htm",
+  "cong_bao_title": "Công báo số 350 ngày 2026-06-27",
+  "files": [
+    {
+      "name": "2026_350_208/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqfVSZIszfHy16jkNSL9dHbwgG1RDiMYu7f8v0YiO7e0Gq4OUC0RvihKOhVOk4Ct0-Ty8cHHZMCk4Wo9s-2HmUw~~&file_name=2026_350_208%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469770/2026_350_208-2026-NĐ-CP.docx",
+      "sha256": "09fa0e6957beea6ea3bf5b268bcdb6252a49eec25321acac22478e859135f88e",
+      "bytes": 126433,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_350_208/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqfVSZIszfHy16jkNSL9dHayjxS-iixgOKuaWFSc1x4Z-Lv4J4oK8AKU47s8cDk6wmT1YfuSEslS2JbSNOTo2MQ~~&file_name=2026_350_208%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

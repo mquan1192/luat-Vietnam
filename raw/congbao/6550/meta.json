@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6550",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-208-2014-ttlt-btc-bgddt-6550.htm",
+  "fetched_at": "2026-12-13T15:04:52.723063505Z",
+  "page_sha256": "b47ac2dc00dc5ae2639ff5f9c8c9b2a772571cc5b9cddf48134434a000b33150",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/12/2014",
+    "Ngày hiệu lực": "10/02/2015",
+    "Người ký": "BÙI VĂN GA - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "208/2014/TTLT-BTC-BGDĐT",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 124/2013/NĐ-CP ngày 14 tháng 10 năm 2013 của Chính phủ quy định chính sách ưu đãi, hỗ trợ người đi đào tạo trong lĩnh vực năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-6547.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2015-02-24",
+  "files": [
+    {
+      "name": "2015_271 + 272-208_2014_TILT-BTC-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ueUeiaTr9_te8AS77NDc7fKtgS50VQ47pe9UXe9-VTR0Zqyb9Tkp0q0aNLJarQhjtaOmxNPgajzaRtUON-d6A~~&file_name=2015_271+%2b+272-208_2014_TILT-BTC-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6550/2015_271---272-208_2014_TILT-BTC-BGDĐT.pdf",
+      "sha256": "f70a00e4b944d487e5cc6d5f994f5f98eb6c32812e5eaa6a87b425d39e83cef7",
+      "bytes": 323232,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

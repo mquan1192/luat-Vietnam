@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19138",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2016-nd-cp-19138.htm",
+  "fetched_at": "2026-12-13T14:31:22.837985151Z",
+  "page_sha256": "6871d947cf5e02258d33bb1f54a468b78d79b24653a7a851e4a7f6568f5e92f1",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/02/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/2016/NĐ-CP",
+    "Trích yếu": "quy định trình tự, thủ tục đăng ký và chế độ, chính sách của công dân trong thời gian đăng ký, khám, kiểm tra sức khỏe nghĩa vụ quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-19133.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2016-03-01",
+  "files": [
+    {
+      "name": "13_2016_NĐ-CP(13681).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWF8xXc2uJg9LXsXtgmBWnfLF0w9-ntLkEMY8IvZkN57CHIyyQOpv9h82Sc-LwopY&file_name=13_2016_N%c4%90-CP(13681).pdf",
+      "path": "raw/congbao/19138/13_2016_NĐ-CP-13681-.pdf",
+      "sha256": "a75077e5aaa147ed6af725676c1d11c6243ea6732303835567289dc1d3b6e730",
+      "bytes": 358799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

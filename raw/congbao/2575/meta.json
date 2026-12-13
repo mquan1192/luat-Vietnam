@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2575",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2010-nd-cp-2575.htm",
+  "fetched_at": "2026-12-13T14:25:02.574249198Z",
+  "page_sha256": "9993e84a045bf72e6af20df452660fb3b8c92e96368183772b228c36bb836688",
+  "attrs": {
+    "Công báo": "558 + 559",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/09/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/2010/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức cai nghiện ma túy tại gia đình, cai nghiện ma túy tại cộng đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/558-559-2563.htm",
+  "cong_bao_title": "Công báo số 558 + 559 ngày 2010-09-19",
+  "files": [
+    {
+      "name": "2010_558 + 559-94_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdG3vUwYFYP2NqV47uk_uW5xSx2Nlvtn_Y4HX8VfkJup1ioRuUJqtuqCOW0O6ejuv&file_name=2010_558+%2b+559-94_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2575/2010_558---559-94_2010_NĐ-CP.pdf",
+      "sha256": "7fd05b0734794ab102f61b584c42beec623a262450e47cc080906924348bd272",
+      "bytes": 345460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

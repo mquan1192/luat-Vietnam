@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21580",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-288-2016-tt-btc-21580.htm",
+  "fetched_at": "2026-12-13T15:08:24.786305083Z",
+  "page_sha256": "dd4ac0936c3b9004d541cf619a9a1e7fe1c5748b907c96f9ab594b357fab66a3",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "288/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định chương trình nghệ thuật biểu diễn; phí thẩm định nội dung chương trình trên băng, đĩa, phần mềm và trên vật liệu khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "288_2016_TT-BTC(16084).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP_h2EeSxyigRlltlQoVZcddRqYpTvcxt7W3IkrFaC1UQ8IwEfD9COkQ4CyceE1hn&file_name=288_2016_TT-BTC(16084).pdf",
+      "path": "raw/congbao/21580/288_2016_TT-BTC-16084-.pdf",
+      "sha256": "15736444da1fba0dc578d09d0cf5fe964d264ce95751fba6c7b1f1c88a87ab41",
+      "bytes": 289049,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

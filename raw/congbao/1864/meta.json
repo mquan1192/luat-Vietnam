@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1864",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2011-nd-cp-1864.htm",
+  "fetched_at": "2026-12-13T14:00:24.984051896Z",
+  "page_sha256": "cc5eb2743e354a3857eb8fdf57d4fada2708e5705888c1bdbdebe10f60e14159",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "04/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2011/NĐ-CP",
+    "Trích yếu": "về Công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-05_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8_3eNuczXFQFTMKTHjdLI7eMClsoitX-OmWLEEBhREDlwQxd0DQu426cckhlnZs8&file_name=2011_71+%2b+72-05_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1864/2011_71---72-05_2011_NĐ-CP.pdf",
+      "sha256": "ca308906c6e9d6f5c152b7d7d8d6ea58b03c31feecb1249d0882581318ff6214",
+      "bytes": 320266,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

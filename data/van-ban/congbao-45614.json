@@ -1,0 +1,32 @@
+{
+  "id": "congbao-45614",
+  "so_ky_hieu": "204/2025/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2025-07-11",
+  "ngay_hieu_luc": "2025-07-11",
+  "trich_yeu": "quy định chi tiết trình tự, thủ tục lập dự toán, thanh toán kinh phí chi trả chi phí tố tụng.",
+  "nguoi_ky": "HỒ ĐỨC PHỚC",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-204-2025-nd-cp-45614.htm",
+    "fetched_at": "2026-12-13T12:35:04.645241142Z",
+    "page_sha256": "cff29ec4691cff7520bf916ce9818694a1be6d7e38d663ded2977098fd734b42",
+    "cong_bao": "Công báo số 985 + 986 ngày 2025-07-27",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/985-986-45613.htm",
+    "files": [
+      {
+        "name": "2025_985 + 986_204-2025-NĐ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK__-wsXRBEjRmZacgxm0jY7OVj6xOPj92IKchsgbMGkSxmja5Ogu3u9F5-qT9bgMTSLXoNOZ9ov6prx4muF6Ag~~&file_name=2025_985+%2b+986_204-2025-N%c4%90-CP.pdf"
+      },
+      {
+        "name": "2025_985 + 986_204-2025-NĐ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK__-wsXRBEjRmZacgxm0jTdHwPsgVwMsHQD_cSOak71HKiTPCuvloXOZzCr7Bysn1qZRlT-bxp37c_95_qzq0g~~&file_name=2025_985+%2b+986_204-2025-N%c4%90-CP.doc"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/204-2025-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

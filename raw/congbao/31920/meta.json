@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31920",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2020-nd-cp-31920.htm",
+  "fetched_at": "2026-12-13T13:25:18.117102974Z",
+  "page_sha256": "1354c73b0b602c321e25bcfaa26bebb816b1bcb223e69189ac0033f38b5dc44a",
+  "attrs": {
+    "Công báo": "839 + 840",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/08/2020",
+    "Ngày hiệu lực": "18/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "92/2020/NĐ-CP",
+    "Trích yếu": "quy định về cơ sở huấn luyện dự bị động viên cấp tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/839-840-31919.htm",
+  "cong_bao_title": "Công báo số 839 + 840 ngày 2020-08-26",
+  "files": [
+    {
+      "name": "2020_839 + 840_92-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfvDtlTEnGUIzM6AjkzwSX1SSHoMQQh3yhBxDmHnWOOLyW_odKhKoo8jXltJncBRnqn8u1I5ALlW5zM9YjAMHVQ~~&file_name=2020_839+%2b+840_92-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_839 + 840_92-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfvDtlTEnGUIzM6AjkzwSX8Id2nLC45e7HhPnnWfklNjmPV80GWl98NUCZPYjgqbmW9wsQebPwZXYtAObh55vzg~~&file_name=2020_839+%2b+840_92-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31920/2020_839---840_92-2020-NĐ-CP.doc",
+      "sha256": "b26fcd6a037fef861133a014b7819e4f1cb4c58686dd369e721ffdb7b2c7cf34",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

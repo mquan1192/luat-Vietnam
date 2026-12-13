@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44407",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-38-2025-nd-cp-44407.htm",
+  "fetched_at": "2026-12-13T12:43:38.182760196Z",
+  "page_sha256": "e920a3cc5578c2a6de48579434bceb9f79a334fe244074c9750a2a8e91f6df02",
+  "attrs": {
+    "Công báo": "491 + 492",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "38/2025/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học và Công nghệ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-44405.htm",
+  "cong_bao_title": "Công báo số 491 + 492 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_491 + 492_38-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7s8AiCtDM1RX6xB0wkvhTLyDc2x1DcoJtniyK93xwDgNjFY1gjuGv5y9YNycWLkGxSFP2B_lLY6Dqd44WkMyHA~~&file_name=2025_491+%2b+492_38-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_491 + 492_38-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7s8AiCtDM1RX6xB0wkvhTD3B4kLs6wnj3QKqZNz4v20UtNgFZwDlJPGqM6OA2iys8sWllgUZyLrZv6QImuBUkA~~&file_name=2025_491+%2b+492_38-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44407/2025_491---492_38-2025-NĐ-CP.doc",
+      "sha256": "15ddd0fc36cd324f020cd6d418cd0e370dc9aa45c55d21dd90dbb97aae6d360e",
+      "bytes": 98304,
+      "content_type": "application/msword"
+    }
+  ]
+}

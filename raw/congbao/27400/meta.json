@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27400",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-132-2018-nd-cp-27400.htm",
+  "fetched_at": "2026-12-13T13:40:07.681646379Z",
+  "page_sha256": "19368f2dc49189cfa89a456483e98241b267fe7679f27f6e46669de92ff8d908",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2018",
+    "Ngày hiệu lực": "01/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "132/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 16/2016/NĐ-CP ngày 16 tháng 3 năm 2016 về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi của các nhà tài trợ nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-27399.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2018-10-14",
+  "files": [
+    {
+      "name": "2018_973 + 974_132-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc6WVr4Ds37qy8XchQXn_7EaJ4AQ6uXgAJ_-v9iKTPeJOfnzKYgfcNSIaIHZf658yagI3I_H6zFoz7Q-myMsh0Q~~&file_name=2018_973+%2b+974_132-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_973 + 974_132-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc6WVr4Ds37qy8XchQXn_7OYgsdtfbd7HMqe2bqLh7SCpw8BMc8pNNotBl5Lhko2nVAltLXI713yokjy4NO6uOg~~&file_name=2018_973+%2b+974_132-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27400/2018_973---974_132-2018-NĐ-CP.doc",
+      "sha256": "025795f242ad8f0a37e5e1f1e171685925381fadc0407a2ebe8ac8296934bc13",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25301",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-146-2017-nd-cp-25301.htm",
+  "fetched_at": "2026-12-13T13:49:31.184946947Z",
+  "page_sha256": "30b6e2aaed715cba5be1305941b3aa99f194772f51ed17264580fcdb12b314cf",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "146/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 100/2016/NĐ-CP ngày 01 tháng 7 năm 2016 và Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-25298.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2017-12-23",
+  "files": [
+    {
+      "name": "2017_1043 + 1044_146-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAWhPq0PLX0nBhr6k_EZo69tUuBKBZp3CWHL-jSycLQf8BG-6HWBeR1F43z1MnkivcQUZqIt3xNiaqqskphm28g~~&file_name=2017_1043+%2b+1044_146-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_1043 + 1044_146-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAWhPq0PLX0nBhr6k_EZo61apCEgPLSncdDiLrR3iarRylH2CQNdRJNO6GUSktvGOj8nRgbf7_cnAKfkxLFItbA~~&file_name=2017_1043+%2b+1044_146-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25301/2017_1043---1044_146-2017-NĐ-CP.doc",
+      "sha256": "313122af45695169d857e57ff04157152dbc8fca085f7ab93dc486a930c3e6aa",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

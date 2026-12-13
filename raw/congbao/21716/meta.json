@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21716",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-298-2016-tt-btc-21716.htm",
+  "fetched_at": "2026-12-13T15:08:12.304565554Z",
+  "page_sha256": "252f0916dfc0b6957eb93c12a52e82fa30b47f5960d7de351fddb93ea088899a",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "298/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định điều kiện hoạt động về khoa học, công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-21713.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2017-01-05",
+  "files": [
+    {
+      "name": "298_2016_TT-BTC(16210).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk5LPHUNAvUXezm_1A2tS50SoxO5vZaVVlTXP-IEhT7Lg7XQg5R7K4WChWt0QNIId&file_name=298_2016_TT-BTC(16210).pdf",
+      "path": "raw/congbao/21716/298_2016_TT-BTC-16210-.pdf",
+      "sha256": "c605a141876698a2c29bdc453999920ad39dbcc748518b9d018ce99d023b7723",
+      "bytes": 292097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

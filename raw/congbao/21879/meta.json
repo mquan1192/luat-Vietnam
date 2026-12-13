@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21879",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2016-nd-cp-21879.htm",
+  "fetched_at": "2026-12-13T14:01:20.738524067Z",
+  "page_sha256": "0275824844a7b6cdb8004e8dd365c1b92ee761df0d7cfb2534811b2f9f1e5cf1",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "174/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-21878.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2017-01-15",
+  "files": [
+    {
+      "name": "174_2016_NĐ-CP(16357).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHsEODadKGdUqdBK8WKXQXhFGmfXhgRT53eXKlWLVHSpFBEGcW468bpILnePcrxsC&file_name=174_2016_N%c4%90-CP(16357).pdf",
+      "path": "raw/congbao/21879/174_2016_NĐ-CP-16357-.pdf",
+      "sha256": "998af33cdd9e9f332efbd6c60e49387e54da0a9df9def1e5b30fd0e203784e07",
+      "bytes": 458910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

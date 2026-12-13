@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-271-2016-tt-btc-21575.htm",
+  "fetched_at": "2026-12-13T15:09:08.758808932Z",
+  "page_sha256": "89809617378dd5a9d62fdcdc3f0f9f0025d07565e747bca2dc6d90f1a8becc2a",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "271/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp phí thẩm định cấp giấy chứng nhận đăng ký hành nghề, giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán, kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "271_2016_TT-BTC(16080).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbyURu0zy0XkLMxgEmXE_2NopPiY96P5hzCATqvNV9WTr0OKCQMxWuODv-V-1eHUD&file_name=271_2016_TT-BTC(16080).pdf",
+      "path": "raw/congbao/21575/271_2016_TT-BTC-16080-.pdf",
+      "sha256": "ac33e6c6eb271c1317c964256f478aa2cbb95a01ad458f18e33de3e97620260a",
+      "bytes": 270577,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

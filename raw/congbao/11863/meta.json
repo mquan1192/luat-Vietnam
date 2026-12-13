@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11863",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2014-tt-bgddt-11863.htm",
+  "fetched_at": "2026-12-13T15:30:41.151764315Z",
+  "page_sha256": "e6a6e9de6d6bf776e8e4004b4db114531ff3071c0ea2cac67a0d627149bf41b1",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2014",
+    "Ngày hiệu lực": "20/08/2014",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "21/2014/TT-BGDĐT",
+    "Trích yếu": "quy định về quản lý và sử dụng xuất bản phẩm tham khảo trong các cơ sở giáo dục mầm non, giáo dục phổ thông và giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-11858.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2014-07-27",
+  "files": [
+    {
+      "name": "2014_711 + 712-21_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE1mai7y9yuWDifwxJeZktqk91QYo4I7UxYdJJ7UzX9yDMXRhSZZZq5oGjKWdfXZ1wYcyNspeEP3ral2VH1EZ2A~~&file_name=2014_711+%2b+712-21_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11863/2014_711---712-21_2014_TT-BGDĐT.pdf",
+      "sha256": "fc8788fb4df0c14553d47e3218c1297798e6d6fc2d7bad640cf9af1a82c567ba",
+      "bytes": 303379,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

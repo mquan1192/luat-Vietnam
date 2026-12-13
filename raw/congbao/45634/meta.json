@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45634",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-207-2025-nd-cp-45634.htm",
+  "fetched_at": "2026-12-13T12:34:57.846423018Z",
+  "page_sha256": "852cb9fa3339755e8d4ccaf0cbe29780084cbae48979a1aa90ce1ede99b5c52a",
+  "attrs": {
+    "Công báo": "1003 + 1004",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/07/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "207/2025/NĐ-CP",
+    "Trích yếu": "quy định về sinh con bằng kỹ thuật hỗ trợ sinh sản và điều kiện mang thai hộ vì mục đích nhân đạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1003-1004-45633.htm",
+  "cong_bao_title": "Công báo số 1003 + 1004 ngày 2025-07-29",
+  "files": [
+    {
+      "name": "2025_1003 + 1004_207-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgBlR1RqzwdiSV1QJ-Hg_1vuFUKtnQL-Am3PpeZdwMmwMExVgMJIS1S-_cqLUXzuVYFrI3TPkvmt8mQpJCSSSTA~~&file_name=2025_1003+%2b+1004_207-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1003 + 1004_207-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgBlR1RqzwdiSV1QJ-Hg_1oPuWNopPWa3UMFX5Fd2hXFRdhtPYjXKV00OqKls8MJGx1z7E2E_16tqhVEUVKv38A~~&file_name=2025_1003+%2b+1004_207-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45634/2025_1003---1004_207-2025-NĐ-CP.doc",
+      "sha256": "d2fd1b794ef8bccd86cbd30b4ff77b6d5d5f14f7a2b4515f56fac7015aceeaf3",
+      "bytes": 532480,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2011-tt-btc-12643.htm",
+  "fetched_at": "2026-12-13T15:35:57.445853908Z",
+  "page_sha256": "7b333a67cb090a273fbf93282e71dec73c8d9cb73f5da4d56227d8e874fff77f",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "129/2011/TT-BTC",
+    "Trích yếu": "Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy phép hoạt động khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-129_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-8apOOOO6ykzO26d1CPcdx5OnUukYD0ZMbN9n9Cf78nLvgtogj7eo18l7xcn8_6x3VuMU6QczpdcaUaQG1CE2w~~&file_name=2011_521+%2b+522-129_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12643/2011_521---522-129_2011_TT-BTC.pdf",
+      "sha256": "a104a1054e75bda1c620e610955824daa80d2a290ea9076d81c9063d1c1a6921",
+      "bytes": 263682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

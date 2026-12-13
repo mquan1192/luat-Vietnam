@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "713",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2013-nd-cp-713.htm",
+  "fetched_at": "2026-12-13T15:19:29.757119034Z",
+  "page_sha256": "ef659999c44bab6b97edf42c2277c8db65d45dce39c88d36db3ff4784e92e6b1",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-01_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmshRV8wzDX_W2sjpIaNY3eAsYNPFipBwEopw7LYuPuMoX_3OHDreH5rZWMaiwhQn&file_name=2013_21+%2b+22-01_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/713/2013_21---22-01_2013_NĐ-CP.pdf",
+      "sha256": "66d44fad827c2d6622b40d2342e17a4427bbc62375468f0561ef47365092afd2",
+      "bytes": 266894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4174",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2013-nd-cp-4174.htm",
+  "fetched_at": "2026-12-13T14:35:50.029702617Z",
+  "page_sha256": "79de365b1caac7fbe8bb2457dfb063690cdf0bd2946c556fc16f5cc05d73b9d5",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/04/2013",
+    "Ngày hiệu lực": "06/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "34/2013/NĐ-CP",
+    "Trích yếu": "về quản lý sử dụng nhà ở thuộc sở hữu nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-4588.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2013-05-03",
+  "files": [
+    {
+      "name": "2013_229 + 230-34_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAhyubxkDW5clVDHllQrz9UFnTFfYLjySdwznyJ6oV5O-ABsxSGxIvBDBxyvDEX_4&file_name=2013_229+%2b+230-34_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4174/2013_229---230-34_2013_NĐ-CP.pdf",
+      "sha256": "0a9d471505903181bddc3c20c0442c9129cffa7d34f8235b33094236539f1c0c",
+      "bytes": 417897,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21697",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-189-2016-tt-btc-21697.htm",
+  "fetched_at": "2026-12-13T15:10:49.264327551Z",
+  "page_sha256": "9017ea3ae339709ddf42928e421d54270b2edae6282707a4c5e8c72b182235a3",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "189/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong hoạt động chuyên ngành hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "189_2016_TT-BTC(16196).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT26oTrA_bKETxlvLzpdBXhUdDg0gm9xtHB3SDPu6IVMUbNVkpyZyTzUI8NC1u9d7&file_name=189_2016_TT-BTC(16196).pdf",
+      "path": "raw/congbao/21697/189_2016_TT-BTC-16196-.pdf",
+      "sha256": "ee9cc653b193d48218927ece15deefff15f869fb393b6bb15068e4d69cc0ef44",
+      "bytes": 373787,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

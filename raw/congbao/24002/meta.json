@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24002",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2017-nd-cp-24002.htm",
+  "fetched_at": "2026-12-13T13:55:18.543890229Z",
+  "page_sha256": "89a7fc4894ede519a62dbd2c826f3744f4c2b939cf51cd0310bcb932fbf7a42a",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "25/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "70/2017/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_70-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8AsjVBp-KHJMYl4m36Thlr08C61ltXZUzplScBfVBHCMM-itFleRuZtQMid-dIW0yrAB5yW38wsMgYoXqhckvg~~&file_name=2017_457+%2b+458_70-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_457 + 458_70-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8AsjVBp-KHJMYl4m36ThlpT0x9fFzOtV3riKWiyNaSfPKx4l5ysPbhaMGsAQty5jpVyTfbAhrNLPmECUG-TxRw~~&file_name=2017_457+%2b+458_70-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24002/2017_457---458_70-2017-NĐ-CP.doc",
+      "sha256": "1447e14358a28fb4219e89e571f6622da1c35a6924b82bb57f2df52dba1d52a7",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

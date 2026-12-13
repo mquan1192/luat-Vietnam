@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19732",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2016-tt-btc-19732.htm",
+  "fetched_at": "2026-12-13T14:31:27.464957659Z",
+  "page_sha256": "d628cb7b3ad8b686574284442231308a11eb7a07687c0abbd9ab065a24dc131c",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2016",
+    "Ngày hiệu lực": "13/06/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "66/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 12/2016/NĐ-CP ngày 19/02/2016 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-19724.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2016-06-04",
+  "files": [
+    {
+      "name": "66_2016_TT-BTC(14235).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfTxeFzQXXEigx56vudzi4nvJhakuIDM-cfq5RdZD3BeUlWVvqUNUnS2kxbxdkDKx&file_name=66_2016_TT-BTC(14235).pdf",
+      "path": "raw/congbao/19732/66_2016_TT-BTC-14235-.pdf",
+      "sha256": "fa3910c0bf0c1e3acd20f7b0f0f89be6a7399aae4f05f470d5e3548d4d56ffce",
+      "bytes": 318493,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

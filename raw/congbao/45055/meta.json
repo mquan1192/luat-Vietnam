@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45055",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2025-nd-cp-45055.htm",
+  "fetched_at": "2026-12-13T12:39:36.298483788Z",
+  "page_sha256": "8dd780aeb349a2baec39a5a45b2fdfda1c6a70df1b3d42a710bd7a27a2a600fd",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "126/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân quyền, phân cấp trong lĩnh vực dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-45054.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_775 + 776_126-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtYxwPqSoPhVNlhdvXT3SBNQ49P82e-CvIDUGaEs976vz8ytrTtZP1vPk42TZHkeaC19aP2DCSt94mJSsqB5huA~~&file_name=2025_775+%2b+776_126-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_775 + 776_126-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtYxwPqSoPhVNlhdvXT3SBJ1bt1dVrBs5qTPv4uKxQ448YJ5NpfQgbyoL7keveZL9kE8ooSLz83GxnhgevSpWxg~~&file_name=2025_775+%2b+776_126-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45055/2025_775---776_126-2025-NĐ-CP.doc",
+      "sha256": "c1b0671b42d22b2c3a77f299cc8ab834d7a15083a6a04d738c37f33082438cdb",
+      "bytes": 114688,
+      "content_type": "application/msword"
+    }
+  ]
+}

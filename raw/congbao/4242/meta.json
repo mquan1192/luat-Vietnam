@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4242",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2014-tt-bct-4242.htm",
+  "fetched_at": "2026-12-13T14:52:08.530180197Z",
+  "page_sha256": "a7725e37d521eef9dd96e65aedba3e072ef219f6a071079a1b57c6295930d7e1",
+  "attrs": {
+    "Công báo": "73 + 74",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "55/2014/TT-BCT",
+    "Trích yếu": "quy định cụ thể và hướng dẫn thực hiện một số điều của Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước Cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/73-74-4238.htm",
+  "cong_bao_title": "Công báo số 73 + 74 ngày 2015-01-18",
+  "files": [
+    {
+      "name": "2015_73 + 74-55_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz0q-Lj1MDyC3M5ova2Yyb_fRRwUws2xeftRsCf3iOLTKexJ6aJmNsBtbXdRDhzaH&file_name=2015_73+%2b+74-55_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4242/2015_73---74-55_2014_TT-BCT.pdf",
+      "sha256": "1af8082cd45c17d8dc730222cf7385a0f007f8f733ce88f857ade8f29fed6c23",
+      "bytes": 601232,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

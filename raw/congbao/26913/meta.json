@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26913",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2018-nd-cp-26913.htm",
+  "fetched_at": "2026-12-13T13:41:44.104544565Z",
+  "page_sha256": "6439b324551663b755abbd21ecfaacb2f6d1d9b8e1a3895a03ca83d90d5886ea",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "93/2018/NĐ-CP",
+    "Trích yếu": "quy định về quản lý nợ của chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-26912.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2018-07-16",
+  "files": [
+    {
+      "name": "2018_781 + 782_93-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReGeRi6aIRSPmJLARMEz-SLXPLHuETd6yPlWlq7ROsqqNCu0Ryn9oJgErqan97ZC6vuvtHz4OB_7Gmvj9GKr2UQ~~&file_name=2018_781+%2b+782_93-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_781 + 782_93-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReGeRi6aIRSPmJLARMEz-SHbGGwbHiF0uUJC9OSabwbyOafwLQiTsDewRIjDepUyurHBGymKBFEgzy23MAd6Wvw~~&file_name=2018_781+%2b+782_93-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26913/2018_781---782_93-2018-NĐ-CP.doc",
+      "sha256": "8a8c47233847dee8e30602b63c0b6543baea015473009a1ca32c670a685b9884",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

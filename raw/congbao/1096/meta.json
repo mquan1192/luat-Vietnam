@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1096",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-1096.htm",
+  "fetched_at": "2026-12-13T15:21:45.014940932Z",
+  "page_sha256": "1727fcaefb03f681e76ac9d8372cdb86c4ce9bd672a7b317003e9157e3ffadd3",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/01/2013",
+    "Ngày hiệu lực": "07/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "về một số giải pháp tháo gỡ khó khăn cho sản xuất kinh doanh, hỗ trợ thị trường, giải quyết nợ xấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-1055.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2013-01-23",
+  "files": [
+    {
+      "name": "2013_41 + 42-02_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_wq0cldtQUftGMuhrKhbxxXz9mWKcbym5v0YxCa_rGkJ_T4y-e7OGuTMK8e6s66b&file_name=2013_41+%2b+42-02_NQ-CP.pdf",
+      "path": "raw/congbao/1096/2013_41---42-02_NQ-CP.pdf",
+      "sha256": "38962f4d1272c0743fed3b4a5aca625716c5d8da31566892fddaae6f80d12eba",
+      "bytes": 292183,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

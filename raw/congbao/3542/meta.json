@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3542",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2013-tt-btnmt-3542.htm",
+  "fetched_at": "2026-12-13T15:25:31.513813429Z",
+  "page_sha256": "1e0f98e88bb0ff0cc62060b7af88199703ebac1daee15712eea69dac07799c24",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "52/2013/TT-BTNMT",
+    "Trích yếu": "quy định việc vận chuyển hàng nguy hiểm là các chất độc hại, chất lây nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-3541.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2014-01-27",
+  "files": [
+    {
+      "name": "2014_151 + 152-52_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATBxrsYjIMS4y-SvNpFil88hdctQplu85g-xzoR7e_vkOmLetkafzNWEal1gXssT3j4ZAEIqWAa26AOhWQmz4A~~&file_name=2014_151+%2b+152-52_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3542/2014_151---152-52_2013_TT-BTNMT.pdf",
+      "sha256": "fb1d777f49a94b8134a78ddabf4359f628f47b2159150ec8ff6a212bb97f8d9c",
+      "bytes": 713252,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

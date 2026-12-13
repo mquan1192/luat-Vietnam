@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21547",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-258-2016-tt-btc-21547.htm",
+  "fetched_at": "2026-12-13T14:41:54.779768345Z",
+  "page_sha256": "d3cc5a003c9b804da20c747cf16473d88ec49cb2c7fc9e581c6bd9bf1c0711ee",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "258/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định phê duyệt thiết kế phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "258_2016_TT-BTC(16050).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaI33QvQbsJPxW0x7XVoB2UfbRXkOpB-pKsAX5zTqJ8flZqng1f2kggKfFivnO0LD&file_name=258_2016_TT-BTC(16050).pdf",
+      "path": "raw/congbao/21547/258_2016_TT-BTC-16050-.pdf",
+      "sha256": "e446c5c30c8322d3a26433eebf06c7e219650661ed4cb4451950522d373eb67c",
+      "bytes": 328831,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

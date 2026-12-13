@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38313",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2022-nd-cp-38313.htm",
+  "fetched_at": "2026-12-13T13:07:08.534320693Z",
+  "page_sha256": "8ab6f2c7ef6b2364371fb127d085447016c23fa84b1dcc0f71c6cacb45955ba0",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2022",
+    "Ngày hiệu lực": "30/01/2023",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "101/2022/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện đầu tư kinh doanh quân trang, quân dụng, vũ khí quân dụng, trang thiết bị kỹ thuật và công nghệ chuyên dùng phục vụ quốc phòng, an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-38311.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2022-12-18",
+  "files": [
+    {
+      "name": "2022_913 + 914_101-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGI_cLJNa62M4HtGq7WLZQFQerslHBgtDSbE3kheLW4LRAGMtdaIXeli6MQz57GhOF92dIGBMDqmdVZMoPjzpg~~&file_name=2022_913+%2b+914_101-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_913 + 914_101-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGI_cLJNa62M4HtGq7WLZRWxcmS2sMDosSJHf2ZXSxtFUgHUpDjCisLOi6J1zPI2N9jbTrqOVNNetHdfpR_2tg~~&file_name=2022_913+%2b+914_101-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38313/2022_913---914_101-2022-NĐ-CP.doc",
+      "sha256": "e8ac8756dae9831a50a99677928e3c1754933837dba82f1d9313815b009511f0",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "congbao-2400",
+  "so_ky_hieu": "222/2013/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2013-12-31",
+  "ngay_hieu_luc": "2014-03-01",
+  "trich_yeu": "về thanh toán bằng tiền mặt.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-222-2013-nd-cp-2400.htm",
+    "fetched_at": "2026-12-13T14:56:46.840966863Z",
+    "page_sha256": "7ff90f33469f0f1d43bdf4527b83f1ecdf129252d3387927190d18e907706df9",
+    "cong_bao": "Công báo số 105 + 106 ngày 2014-01-14",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2391.htm",
+    "files": [
+      {
+        "name": "2014_105 + 106-222_2013_NĐ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRHg4X7XWHIHHgMJ34sUL7cDKYLhacfu2i9GIcjvwRfYFU_s0r_Iwuicf8awtDcZ&file_name=2014_105+%2b+106-222_2013_N%c4%90-CP.pdf",
+        "path": "raw/congbao/2400/2014_105---106-222_2013_NĐ-CP.pdf",
+        "sha256": "e40a5e838fd5d26eb891faeece7a74026e9ef94d8f71ac05150986f50013d94f",
+        "bytes": 288209,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/222-2013-nd-cp.md",
+  "so_dieu": 14,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 222/2013/NĐ-CP Hà Nội, ngày 31 tháng 12 năm 2013",
+        "NGHỊ ĐỊNH",
+        "Về thanh toán bằng tiền mặt Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Ngân hàng Nhà nước Việt Nam ngày 16 tháng 6 năm 2010;",
+        "Căn cứ Luật Các tổ chức tín dụng ngày 16 tháng 6 năm 2010;",
+        "Theo đề nghị của Thống đốc Ngân hàng Nhà nước Việt Nam, Chính phủ ban hành Nghị định về thanh toán bằng tiền mặt."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này quy định về thanh toán bằng tiền mặt và quản lý nhà nước về thanh toán bằng tiền mặt trong một số giao dịch thanh toán trên lãnh thổ Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Đối tượng áp dụng của Nghị định này gồm: Ngân hàng Nhà nước Việt Nam (sau đây gọi tắt là Ngân hàng Nhà nước), tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức, cá nhân có liên quan đến thanh toán bằng tiền mặt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Tiền mặt là tiền giấy, tiền kim loại do Ngân hàng Nhà nước phát hành.",
+        "2. Thanh toán bằng tiền mặt là việc tổ chức, cá nhân sử dụng tiền mặt để trực tiếp chi trả hoặc thực hiện các nghĩa vụ trả tiền khác trong các giao dịch thanh toán.",
+        "3. Dịch vụ tiền mặt là hoạt động của Ngân hàng Nhà nước, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, Kho bạc Nhà nước cung cấp cho khách hàng trong việc nộp, rút tiền mặt hoặc các dịch vụ khác liên quan đến tiền mặt.",
+        "4. Tổ chức sử dụng kinh phí ngân sách nhà nước là đơn vị dự toán, đơn vị sử dụng ngân sách nhà nước, cơ quan, tổ chức được ngân sách nhà nước hỗ trợ kinh phí, các chủ đầu tư, ban quản lý dự án thuộc nguồn vốn ngân sách nhà nước.",
+        "5. Tổ chức sử dụng vốn nhà nước là tổ chức có sử dụng vốn tín dụng do Nhà nước bảo lãnh, vốn tín dụng đầu tư phát triển của Nhà nước và vốn đầu tư khác của Nhà nước."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "THANH TOÁN BẰNG TIỀN MẶT ĐỐI VỚI MỘT SỐ GIAO DỊCH THANH TOÁN"
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Các tổ chức sử dụng kinh phí ngân sách nhà nước và tổ chức sử dụng vốn nhà nước",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Các tổ chức sử dụng kinh phí ngân sách nhà nước không thanh toán bằng tiền mặt trong các giao dịch, trừ một số trường hợp được phép thanh toán bằng tiền mặt theo quy định của Bộ Tài chính.",
+        "2. Các tổ chức sử dụng vốn nhà nước không thanh toán bằng tiền mặt trong các giao dịch, trừ một số trường hợp được phép thanh toán bằng tiền mặt theo quy định của Ngân hàng Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Giao dịch chứng khoán",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Tổ chức, cá nhân không thanh toán bằng tiền mặt trong các giao dịch chứng khoán trên Sở giao dịch chứng khoán.",
+        "2. Tổ chức, cá nhân không thanh toán bằng tiền mặt trong các giao dịch chứng khoán đã đăng ký, lưu ký tại Trung tâm Lưu ký chứng khoán không qua hệ thống giao dịch của Sở giao dịch chứng khoán."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Giao dịch tài chính của doanh nghiệp",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Các doanh nghiệp không thanh toán bằng tiền mặt trong các giao dịch góp vốn và mua bán, chuyển nhượng phần vốn góp vào doanh nghiệp.",
+        "2. Các doanh nghiệp không phải tổ chức tín dụng không sử dụng tiền mặt khi vay và cho vay lẫn nhau."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Giải ngân vốn cho vay",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài thực hiện giải ngân vốn cho vay đối với khách hàng bằng tiền mặt theo quy định của Ngân hàng Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Thỏa thuận và đăng ký về nhu cầu rút tiền mặt",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài được thỏa thuận với khách hàng về kế hoạch rút tiền mặt và việc khách hàng thông báo trước khi rút tiền mặt với số lượng lớn.",
+        "2. Các đơn vị giao dịch với Kho bạc Nhà nước có nhu cầu rút tiền mặt tại Kho bạc Nhà nước thực hiện việc đăng ký theo quy định của Bộ Tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Phí dịch vụ tiền mặt",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Ngân hàng Nhà nước ấn định mức phí dịch vụ tiền mặt đối với khách hàng của mình.",
+        "2. Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài ấn định mức phí dịch vụ tiền mặt đối với khách hàng của mình và niêm yết công khai theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VÀ CÁC BÊN CÓ LIÊN QUAN"
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Trách nhiệm của Ngân hàng Nhà nước",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Hướng dẫn thực hiện khoản 2 Điều 4, Điều 7 và Điều 9 của Nghị định này.",
+        "2. Làm đầu mối phối hợp với các Bộ, ngành và cơ quan liên quan hướng dẫn, theo dõi, đôn đốc, kiểm tra việc thực hiện Nghị định này; định kỳ hằng năm tổng hợp tình hình báo cáo Thủ tướng Chính phủ.",
+        "3. Làm đầu mối phối hợp với Bộ Thông tin và Truyền thông xây dựng và thực hiện kế hoạch thông tin tuyên truyền phục vụ triển khai thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Trách nhiệm của Bộ Tài chính",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Hướng dẫn thực hiện khoản 1 Điều 4, Điều 5, Điều 6 và khoản 2 Điều 8 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Trách nhiệm các Bộ, ngành liên quan và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Các Bộ, ngành có liên quan và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm chỉ đạo công tác tuyên truyền và triển khai tới các tổ chức, cá nhân, cơ quan, đơn vị trực thuộc nghiêm chỉnh chấp hành các quy định của Nghị định này.",
+        "2. Các Bộ, ngành có liên quan và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm theo dõi, tổng hợp và báo cáo định kỳ hàng năm tình hình thực hiện Nghị định trong lĩnh vực và phạm vi quản lý của mình, gửi Ngân hàng Nhà nước để tổng hợp, báo cáo Thủ tướng Chính phủ."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2014.",
+        "2. Nghị định này thay thế Nghị định số 161/2006/NĐ-CP ngày 28 tháng 12 năm 2006 của Chính phủ quy định về thanh toán bằng tiền mặt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Thống đốc Ngân hàng Nhà nước Việt Nam, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

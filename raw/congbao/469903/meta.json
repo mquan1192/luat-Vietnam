@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469903",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-232-2026-nd-cp-469903.htm",
+  "fetched_at": "2026-12-13T12:14:29.088019321Z",
+  "page_sha256": "b5e6f87f57d51983ce16f112c21772ee3d7539f8a1624f2fc29757ce7caad2fb",
+  "attrs": {
+    "Công báo": "389",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "232/2026/NĐ-CP",
+    "Trích yếu": "Quy định về vị trí việc làm của viên chức"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-47309.htm",
+  "cong_bao_title": "Công báo số 389 ngày 2026-07-13",
+  "files": [
+    {
+      "name": "2026_389_232/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YjgCX7YsMkbowZH0rSQj3xJBF4VRjucsRpkdqOsUi8zqQzloo2Us_Z1s7H1i4QiQVg~~&file_name=2026_389_232%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469903/2026_389_232-2026-NĐ-CP.docx",
+      "sha256": "fb4fc6a033797927cad61db54e72b45eb4e4e0a4496252917232a5769ec13ce2",
+      "bytes": 144903,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_389_232/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YsMpTjGDkhDEPMr-jAkdJ9KCRNn95crttxOw4XTvkO5Q2CEFTGFT1Phw4tXDj-wzbg~~&file_name=2026_389_232%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

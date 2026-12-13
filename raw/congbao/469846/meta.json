@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469846",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-222-2026-nd-cp-469846.htm",
+  "fetched_at": "2026-12-13T12:15:07.113422682Z",
+  "page_sha256": "fbf3ce876756b01fed657fc870d8bdf0c081a945d5a1f8da716f89129a0e5ac1",
+  "attrs": {
+    "Công báo": "370",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "222/2026/NĐ-CP",
+    "Trích yếu": "Về hoạt động bay"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/370-47291.htm",
+  "cong_bao_title": "Công báo số 370 ngày 2026-07-04",
+  "files": [
+    {
+      "name": "2026_370_222/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwxDLpEtcoA3lod2RCiEUDloonYSDMjLeGoY87-u4Ql--rCCOttnXrJQ5akF41ZpANPFLpOIpf7FbeY8k9PuzuoQ~~&file_name=2026_370_222%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469846/2026_370_222-2026-NĐ-CP.docx",
+      "sha256": "367174d22a22919acb9ef0d6b6eccf9e66cce56de15b89434b6d3101259568ec",
+      "bytes": 4661309,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_370_222/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwxDLpEtcoA3lod2RCiEUDlgRWlPp7nnkg4228iinMpWSgCcsNNsCxiXbxf63u1PRQREJzZnT3ltMBhfS_ZDOwcA~~&file_name=2026_370_222%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

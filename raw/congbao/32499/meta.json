@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32499",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-134-2020-nd-cp-32499.htm",
+  "fetched_at": "2026-12-13T13:23:01.976954372Z",
+  "page_sha256": "836cd32e53aa67f2b4c93e3152fea093ae978294830c733de4b313a4f2423c1f",
+  "attrs": {
+    "Công báo": "1111 + 1112",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "134/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 84/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về tiêu chuẩn, điều kiện đối với kiểm toán viên hành nghề, tổ chức kiểm toán được chấp thuận kiểm toán cho đơn vị có lợi ích công chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1111-1112-32498.htm",
+  "cong_bao_title": "Công báo số 1111 + 1112 ngày 2020-11-30",
+  "files": [
+    {
+      "name": "2020_1111 + 1112_134-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk8ybU8UMRk15EQ3t2b8t9yEhqhT9Yz0HdATrhYmUa5UHIC04RV5MBPKyXf1eBZdk47qtO6j7ptPLYkWcMFvCDA~~&file_name=2020_1111+%2b+1112_134-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1111 + 1112_134-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk8ybU8UMRk15EQ3t2b8t9-hPQ5hACZ73zjG1l-t71A_w-lmCKIY-ckwGTjjiMhqTT4a_Y3l3AJTn8om4jPON8w~~&file_name=2020_1111+%2b+1112_134-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32499/2020_1111---1112_134-2020-NĐ-CP.doc",
+      "sha256": "70f354c2799a95384db33875b73c7077a2c13cc8ac88d0576d21491ddb6d119f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

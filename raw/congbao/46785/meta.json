@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46785",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-315-2025-nd-cp-46785.htm",
+  "fetched_at": "2026-12-13T12:27:52.932125116Z",
+  "page_sha256": "daae8c2d9cb76c243ad29bf2100d1c8ebc03d7e996ecef111931f355edac5cb2",
+  "attrs": {
+    "Công báo": "1705 + 1706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2025",
+    "Ngày hiệu lực": "08/12/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "315/2025/NĐ-CP",
+    "Trích yếu": "ban hành Quy chế làm việc mẫu của Ủy ban nhân dân xã, phường, đặc khu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1705-1706-46783.htm",
+  "cong_bao_title": "Công báo số 1705 + 1706 ngày 2025-12-22",
+  "files": [
+    {
+      "name": "2025_1705 + 1706_315-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBuimAytLlC2hYsZntX4-patW8QrK8Xi5pj173Jrmuaf9e2Cx2k0QMR3nnyUWNBfAe1BIf8eOaHtwBbTSlW18HA~~&file_name=2025_1705+%2b+1706_315-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1705 + 1706_315-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBuimAytLlC2hYsZntX4-pRj6bl9Hy1ikPvozbTbosQq33HxNliPmKpQ6a3t6OHeFuGM9itm0710Snp5zsHZ2bA~~&file_name=2025_1705+%2b+1706_315-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46785/2025_1705---1706_315-2025-NĐ-CP.doc",
+      "sha256": "2ff987c955fa901e31229bc175f26e7b8702ca0eba064f15edfeb5073ef40e46",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

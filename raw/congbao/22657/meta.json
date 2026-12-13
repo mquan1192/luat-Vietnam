@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22657",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-35-2017-nd-cp-22657.htm",
+  "fetched_at": "2026-12-13T13:54:55.068746078Z",
+  "page_sha256": "180b334f79cb3a87199b4b0076c5a724dc6ecb2d1479969bc6fb14341925de2f",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2017",
+    "Ngày hiệu lực": "20/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2017/NĐ-CP",
+    "Trích yếu": "quy định về thu tiền sử dụng đất, thu tiền thuê đất, thuê mặt nước trong Khu kinh tế, Khu công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-22652.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2017-04-17",
+  "files": [
+    {
+      "name": "35_2017_NĐ-CP(17244).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGPvhUg5qovLhrfqXBN91MwbvDRKBObl2QVX0MKBO65HSXhVk5iOcjaoncPbbxqSM&file_name=35_2017_N%c4%90-CP(17244).pdf",
+      "path": "raw/congbao/22657/35_2017_NĐ-CP-17244-.pdf",
+      "sha256": "2d141350eb21a5a17886a92e38fef3a080ec82b6a9d3e32323c9b8bf49955a4f",
+      "bytes": 440684,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

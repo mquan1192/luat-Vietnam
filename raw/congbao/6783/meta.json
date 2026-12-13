@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2014-tt-bct-6783.htm",
+  "fetched_at": "2026-12-13T14:59:33.501984292Z",
+  "page_sha256": "4aa2029d6a22518fbfa72cf0b3c0f19c0d395672ea6f4e6b25cafc4867b03068",
+  "attrs": {
+    "Công báo": "325 + 326",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2014",
+    "Ngày hiệu lực": "24/02/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "09/2014/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2014 và năm 2015 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/325-326-6782.htm",
+  "cong_bao_title": "Công báo số 325 + 326 ngày 2014-03-16",
+  "files": [
+    {
+      "name": "2014_325 + 326-09_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS9XYVbpaimdw75gOxY2ZA-w9B6okTcV6QrTeavFD_BOc9VGJHcu_CeGOCn6kE34T&file_name=2014_325+%2b+326-09_2014_TT-BCT.pdf",
+      "path": "raw/congbao/6783/2014_325---326-09_2014_TT-BCT.pdf",
+      "sha256": "9c1ad1d351e3301e1f3f9f6e33ad9037efd5af3525ecbada68f5efdc698bef70",
+      "bytes": 299306,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

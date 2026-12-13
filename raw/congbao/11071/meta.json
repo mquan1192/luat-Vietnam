@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2015-ttlt-bnv-btc-11071.htm",
+  "fetched_at": "2026-12-13T14:43:44.334289571Z",
+  "page_sha256": "fb65df9206bb9bc5ff8e3f81c5c4ba5d1a058478a6f124c0146254f45ff46085",
+  "attrs": {
+    "Công báo": "541 + 542",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/04/2015",
+    "Ngày hiệu lực": "30/05/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG - TRẦN ANH TUẤN",
+    "Số, ký hiệu": "01/2015/TTLT-BNV-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 108/2014/NĐ-CP ngày 20 tháng 11 năm 2014 của Chính phủ về chính sách tinh giản biên chế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-11069.htm",
+  "cong_bao_title": "Công báo số 541 + 542 ngày 2015-05-08",
+  "files": [
+    {
+      "name": "2015_541 + 542-01_2015_TTLT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJNLGeDHw5knqrw2FWwKpVuS-dZ0FeQrkMYx_exRwVjf2eNCyDWieLvtoMx0dNWgIk-4b6RgxloUaSC42AKVVBA~~&file_name=2015_541+%2b+542-01_2015_TTLT-BNV-BTC.pdf",
+      "path": "raw/congbao/11071/2015_541---542-01_2015_TTLT-BNV-BTC.pdf",
+      "sha256": "e69bbb9bd7ff09d4acee3eb61c7b4369240f419535cefee477b59a1b024f69b3",
+      "bytes": 621679,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

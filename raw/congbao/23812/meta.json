@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23812",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2017-nd-cp-23812.htm",
+  "fetched_at": "2026-12-13T13:56:01.337664902Z",
+  "page_sha256": "2817e7f66fbc0d93f0e30302def6f953c626d1864082b768705d74302d27c39a",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/2017/NĐ-CP",
+    "Trích yếu": "về quản lý tiếp cận nguồn gen và chia sẻ lợi ích từ việc sử dụng nguồn gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-23811.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2017-05-30",
+  "files": [
+    {
+      "name": "2017_385 + 386_59-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnT2uQMdaXI---nhbLIQ9g1E2wka3CZRj2uiqBiFFP3FaCoN3suczmfHMd4Gw5QGXJW1tqqF71QNsI2eycVkHZQ~~&file_name=2017_385+%2b+386_59-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_385 + 386_59-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnT2uQMdaXI---nhbLIQ9g0kHWbEqngrVnNzKJFvzJzIvyAmva_G9bkWXcyJ1ZQN_SGSBuw1h6mpHd3SVJ6MA8w~~&file_name=2017_385+%2b+386_59-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23812/2017_385---386_59-2017-NĐ-CP.doc",
+      "sha256": "b4da0671dd3e394877ae06e4d72a891e4b914fdf3e42106a8abda07730fa9776",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

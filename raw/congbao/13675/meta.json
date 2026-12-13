@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13675",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-170-2011-tt-btc-13675.htm",
+  "fetched_at": "2026-12-13T15:35:55.212334571Z",
+  "page_sha256": "6f94fdc3daf18dfa8410a051079e2c6d431c28b49f8a738a0ddbd50e82cc3c32",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/11/2011",
+    "Ngày hiệu lực": "09/01/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "170/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 54/2011/QĐ-TTg ngày 11 tháng 10 năm 2011 của Thủ tướng Chính phủ về việc gia hạn nộp thuế thu nhập doanh nghiệp năm 2011 của doanh nghiệp sử dụng nhiều lao động trong một số ngành nhằm tháo gỡ khó khăn, góp phần thúc đẩy sản xuất kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-13665.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2011-12-18",
+  "files": [
+    {
+      "name": "2011_625 + 626-170_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBwqTvBFuqbAoabkEL0POfFiaqlsVWvV3zWerVoYVYJ8RyAK7-i6dz7LJjZ_Hv4o7Vdw7oQF_Pl3bN1-rEwzgDQ~~&file_name=2011_625+%2b+626-170_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13675/2011_625---626-170_2011_TT-BTC.pdf",
+      "sha256": "2c51a8fca0619ae9e53f9a520c3e0cc44fdfb6d613f0a3d6a5c9700126152f97",
+      "bytes": 265718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

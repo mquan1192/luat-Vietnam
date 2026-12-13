@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2016-tt-bqp-19505.htm",
+  "fetched_at": "2026-12-13T14:46:35.988548841Z",
+  "page_sha256": "020a62495dd682323d026218727dc733ef0147b4d525cf0f87075c5227657ffb",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/04/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "47/2016/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 108/2014/NĐ-CP ngày 20 tháng 11 năm 2014 của Chính phủ về chính sách tinh giản biên chế trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-19502.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2016-04-27",
+  "files": [
+    {
+      "name": "47_2016_TT-BQP(14018).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjaYfDKgV3pO1rEbcRb2bEsklwsiXhzUGsKibceCya23j2fRBcvPSYwz8c21Ancr7&file_name=47_2016_TT-BQP(14018).pdf",
+      "path": "raw/congbao/19505/47_2016_TT-BQP-14018-.pdf",
+      "sha256": "a05cc0f367658ed77f0c2b48ea80c0a20af4d1f9f39f612b4eef8d8428a775ee",
+      "bytes": 17045405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

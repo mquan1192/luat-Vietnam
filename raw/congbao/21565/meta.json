@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21565",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-244-2016-tt-btc-21565.htm",
+  "fetched_at": "2026-12-13T15:09:26.353161980Z",
+  "page_sha256": "13f99adc3828356ffa82a372eb7da678c55af6f907362c7c78dad388ac8a0e50",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "244/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí cung cấp thông tin lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "244_2016_TT-BTC(16067).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCix0IsFWplIXzQDdKObbcefre4en9NCH0VhraCjMJ4b8sK1xwLe9AqhtxGy9Dw0N&file_name=244_2016_TT-BTC(16067).pdf",
+      "path": "raw/congbao/21565/244_2016_TT-BTC-16067-.pdf",
+      "sha256": "82ed56d1e905ecf489e411d26f4382e21e71ea2483c40a89a093a490942d61cb",
+      "bytes": 291109,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

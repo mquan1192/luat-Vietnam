@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45160",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-152-2025-nd-cp-45160.htm",
+  "fetched_at": "2026-12-13T12:38:00.953975946Z",
+  "page_sha256": "600b857b563d7850fba85171cd03261133273fcd15d8da353c065b1c48947f10",
+  "attrs": {
+    "Công báo": "817 + 818 , 819 + 820",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "07/01/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "152/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-45159.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_817 + 818_152-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGGhTilmwO3Gf6hcv7YoKXJJ-6vdPcAwE4xD3Q9QF822SARFKA-OEjvN259CK2flyqG6Q-XiahDS8V_uvFhteeQ~~&file_name=2025_817+%2b+818_152-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_817 + 818_152-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGGhTilmwO3Gf6hcv7YoKXCIr_qo7eQs6FZdBiBrPEQlBjrqvHWxeH0ig6nnKat7PoqsOh1l0gSJvyTgyfOeI_A~~&file_name=2025_817+%2b+818_152-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45160/2025_817---818_152-2025-NĐ-CP.doc",
+      "sha256": "5748848dbd55a6a05fe62d5edd39ddb29e6d385e664817044c7c3593d8e2e826",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_819 + 820_152-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGGhTilmwO3Gf6hcv7YoKXAva7juFztWYkgDCLTXgpcp60SPJPhYnKF55wgCL043uD3mfvRwzxT9Ty_H6wByr4Q~~&file_name=2025_819+%2b+820_152-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_819 + 820_152-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGGhTilmwO3Gf6hcv7YoKXLdDwh-D6bmJu4DmE6y7c7dAEIy6_gaouACtX-rEfUfqrU0-ypk-5jsrcI7vnGDz3g~~&file_name=2025_819+%2b+820_152-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45160/2025_819---820_152-2025-NĐ-CP.doc",
+      "sha256": "955a358798575855778605d42349d3d69b015142aad19abc0555b8d4883d35cf",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

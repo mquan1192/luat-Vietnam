@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27747",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2018-nd-cp-27747.htm",
+  "fetched_at": "2026-12-13T13:38:13.500474715Z",
+  "page_sha256": "c30e38d03599cf6c68aebed6b00a09a57104d62edab4e11d4f2f6bbdda6fc8fd",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "163/2018/NĐ-CP",
+    "Trích yếu": "quy định về phát hành trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-27746.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2018-12-14",
+  "files": [
+    {
+      "name": "2018_1107 + 1108_163-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLvYajTs0sK12KI_S-aVtyePWbhrQxTqx_dHUqYcH4EHY52hXsXnLhBGhJoGHS7O40EOc_JtokboQLSdnacTLQ~~&file_name=2018_1107+%2b+1108_163-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1107 + 1108_163-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLvYajTs0sK12KI_S-aVt5NqMzFPIMHscNmOOqXmDORn2SH-vIOZU8_hk5BH9qfLu6RqpmFOlEKQLclf69JtAg~~&file_name=2018_1107+%2b+1108_163-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27747/2018_1107---1108_163-2018-NĐ-CP.doc",
+      "sha256": "3b4001fd70a4108bc0ffe55400b90c0b3dfc9fbf56937aa3ec15fd3638df8e96",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

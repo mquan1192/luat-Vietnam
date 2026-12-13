@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9228",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-140-2013-nd-cp-9228.htm",
+  "fetched_at": "2026-12-13T15:03:41.217374661Z",
+  "page_sha256": "091b8f000b180077896619066bd639dc6adedd8e08e6c8518f91ee76bd63019e",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "140/2013/NĐ-CP",
+    "Trích yếu": "về tổ chức và hoạt động của thanh tra Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-140_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7u1yVO4YEPCsCdqh7rpF5bYh2p6tH3zBN62f0CS8zWEt2Jn6AkU3tuR2QyEBNZ0Q&file_name=2013_773+%2b+774-140_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9228/2013_773---774-140_2013_NĐ-CP.pdf",
+      "sha256": "6bb614a0d43ad63c574e2802865d3d7e95dfca31c473c4ce0d864109ce25d7a4",
+      "bytes": 393720,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

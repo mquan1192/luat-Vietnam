@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23884",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2017-nd-cp-23884.htm",
+  "fetched_at": "2026-12-13T13:55:28.772653678Z",
+  "page_sha256": "c41181f3f92ebbe315f267f410053bd9006a992d739aabaac4d8cebaef342966",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/05/2017",
+    "Ngày hiệu lực": "19/03/2008",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "69/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-23882.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2017-06-04",
+  "files": [
+    {
+      "name": "2017_417 + 418_69-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRiUjTfwi7nroIbBfHSoq-GXA8WUuguz_I7gO1K_nJTJB5hucsUrezt9pEYVgrEz1YpHSkspsbSnMqQbqF2xkMQ~~&file_name=2017_417+%2b+418_69-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_417 + 418_69-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRiUjTfwi7nroIbBfHSoq-KasiI0FpVP9qkiTJBbAZr4np4Gc5_2hKfWf2GmAL6rrdl_U8joqwXL6r7RR1k9Gww~~&file_name=2017_417+%2b+418_69-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23884/2017_417---418_69-2017-NĐ-CP.doc",
+      "sha256": "9a0d5947d0bfc59c25ada7412a6c466bfe1a89013cb92f5cd905a3afe1912182",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

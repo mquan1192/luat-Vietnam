@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19227",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-bkhdt-19227.htm",
+  "fetched_at": "2026-12-13T14:44:04.760965022Z",
+  "page_sha256": "de35bc3af822a1f7a1bfcd732d589badff8a8cd611952fda97f07ef12c9988f1",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2016",
+    "Ngày hiệu lực": "18/04/2016",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "02/2016/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn lựa chọn sơ bộ dự án, lập, thẩm định, phê duyệt đề xuất dự án và báo cáo nghiên cứu khả thi dự án đầu tư theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-19226.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2016-03-20",
+  "files": [
+    {
+      "name": "02_2016_TT-BKHĐT(13769).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdqqeCEirfyJ9msS_V_AQ3pJLjBWK9u76-6qUB9IJQPvHXhoF268544At9ldzEnHq&file_name=02_2016_TT-BKH%c4%90T(13769).pdf",
+      "path": "raw/congbao/19227/02_2016_TT-BKHĐT-13769-.pdf",
+      "sha256": "c32860e83a8519c1b755f1e6b569f2af38cf1c247609746f04212628ce2b72d4",
+      "bytes": 566580,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

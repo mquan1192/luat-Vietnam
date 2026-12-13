@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3145",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2010-nd-cp-3145.htm",
+  "fetched_at": "2026-12-13T15:06:43.858730514Z",
+  "page_sha256": "df33bf37727b6a38722af8028d395b8d0bcd154d15b9a3171430741089c0b5b9",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/09/2010",
+    "Ngày hiệu lực": "09/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "97/2010/NĐ-CP",
+    "Trích yếu": "xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-3143.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2010-10-03",
+  "files": [
+    {
+      "name": "2010_575 + 576-97_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGzdmpjc0mqNUvozD9t6T4R6LBuf9DbKFAk6_bhKCTaGdQ2YaU5-r8ZbxqxRdtIjv&file_name=2010_575+%2b+576-97_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3145/2010_575---576-97_2010_NĐ-CP.pdf",
+      "sha256": "80a25c600bbe6789c00f3f431350ba01c69736a2e68bd8e7b8f8ffc0f5355f2e",
+      "bytes": 430473,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

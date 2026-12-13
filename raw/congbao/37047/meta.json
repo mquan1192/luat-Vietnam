@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37047",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2022-nd-cp-37047.htm",
+  "fetched_at": "2026-12-13T13:10:15.769820349Z",
+  "page_sha256": "7bb53b7ca3b0ad87e2af26302df4f211ffeb5e965b68b4634db8ccf4eba6d6d1",
+  "attrs": {
+    "Công báo": "325 + 326",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/04/2022",
+    "Ngày hiệu lực": "19/04/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "27/2022/NĐ-CP",
+    "Trích yếu": "quy định cơ chế quản lý, tổ chức thực hiện các chương trình mục tiêu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/325-326-37046.htm",
+  "cong_bao_title": "Công báo số 325 + 326 ngày 2022-04-30",
+  "files": [
+    {
+      "name": "2022_325 + 326_27-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNQOtm177CU9-XhYDFAJfKvhuwCdt9LNSE4VlzSbDnRmIc03vRPnGfVMtzxu6VzTltC4LmputaQCHQqmhoJRfGA~~&file_name=2022_325+%2b+326_27-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_325 + 326_27-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNQOtm177CU9-XhYDFAJfKl3OOhVzkpvoaaxHi8aaQIBk8R7EVKELkq-cpfsXIiBdXE3k93kPrMKlPIb3alITkA~~&file_name=2022_325+%2b+326_27-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37047/2022_325---326_27-2022-NĐ-CP.doc",
+      "sha256": "158128e7ec4d018078fa8a591f4f0ede82775e2b6e670f836afe4c646a4a38b4",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

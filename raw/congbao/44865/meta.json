@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44865",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2025-nd-cp-44865.htm",
+  "fetched_at": "2026-12-13T12:40:33.959102927Z",
+  "page_sha256": "91918348b77194636e7fab36031a98dcd8465a37606373d7390521cfae43c0cc",
+  "attrs": {
+    "Công báo": "703 + 704",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "102/2025/NĐ-CP",
+    "Trích yếu": "quy định quản lý dữ liệu y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-44864.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2025-05-24",
+  "files": [
+    {
+      "name": "2025_703 + 704_102-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvnEuiXe5kkcP6QBA--dyW38lFJbio8rUzcLdxae_sLR9tWtcFO1MqmRuSX8IhSBqeebWGGDUQqCjEULAH-sy0w~~&file_name=2025_703+%2b+704_102-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_703 + 704_102-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvnEuiXe5kkcP6QBA--dyW41yRdeCENbqrBrlks0zWjwatX2_t5LstlhABe_G7Bp8jCt8rZ5UO5E_q8-X1_SEhQ~~&file_name=2025_703+%2b+704_102-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44865/2025_703---704_102-2025-NĐ-CP.doc",
+      "sha256": "303135fbec22930732fbf74ca903cdeeeed49fbb8e781a01052ccc2113823dfb",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

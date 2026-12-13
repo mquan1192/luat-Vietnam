@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29979",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-86-2019-nd-cp-29979.htm",
+  "fetched_at": "2026-12-13T13:31:25.587182279Z",
+  "page_sha256": "d4cb148ae6602b7c717dde48f43ee2d639f9d6db024de385fe7014e5b1e377c8",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "86/2019/NĐ-CP",
+    "Trích yếu": "quy định mức vốn pháp định của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-29977.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2019-11-28",
+  "files": [
+    {
+      "name": "2019_913 + 914_86-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVWQEP1n_qzjjS920P9RGsOAAkX0bHGQBtJvgIhBANO4RcrfDSUAUXMM0gpvKtxQCZVaDUM0YaMvTSuOuu8NY5Q~~&file_name=2019_913+%2b+914_86-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_913 + 914_86-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVWQEP1n_qzjjS920P9RGsK0RIym1vhUIuEAYmiN2DG1tzynjkHdpc0rP2hFUI4HlQXAHzYngwKCk7aGF8QCUaA~~&file_name=2019_913+%2b+914_86-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29979/2019_913---914_86-2019-NĐ-CP.doc",
+      "sha256": "2340ba584c7c74a43209b6d00365244485810f70e3e12b677665ac307ce57c0d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

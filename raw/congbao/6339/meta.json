@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6339",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-14-2014-nd-cp-6339.htm",
+  "fetched_at": "2026-12-13T14:53:40.488175381Z",
+  "page_sha256": "48865f5de9eb86cd70eb133899d4a013df11b6d94b4cd88e00eb441a71a55d0a",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật điện lực về an toàn điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-6337.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2014-03-13",
+  "files": [
+    {
+      "name": "2014_307 + 308-14_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKHkJlyAzZY5yahpX6LmYd8HG7EKDi1NHS5w7Yv4aO1HNxQxOenrwl_-shS2lKBb-&file_name=2014_307+%2b+308-14_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6339/2014_307---308-14_2014_NĐ-CP.pdf",
+      "sha256": "bc73727f213768830f8a4ddd9f00d04fedc89c617ff7ba61dba1a72798c0b7e1",
+      "bytes": 367483,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

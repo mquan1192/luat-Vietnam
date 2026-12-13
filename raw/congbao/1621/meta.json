@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1621",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-byt-1621.htm",
+  "fetched_at": "2026-12-13T15:29:10.600276877Z",
+  "page_sha256": "224de5e912afb20285fadfd79d08f0a47e98c1c6609673f23c905d232d549ecc",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "02/2013/TT-BYT",
+    "Trích yếu": "quy định về việc phối hợp giữa các cơ sở y tế trong quản lý bệnh lao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-02_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK322j01Wz-4WODkSNOzxACquEs-hpUUozn4EnRehGZURquYLZCov29n5WRJZhPVN&file_name=2013_71+%2b+72-02_2013_TT-BYT.pdf",
+      "path": "raw/congbao/1621/2013_71---72-02_2013_TT-BYT.pdf",
+      "sha256": "b5bd84de3d469c10e21bf313ce2f043f93caf0a35708d684ee6c517cc6db8197",
+      "bytes": 559273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

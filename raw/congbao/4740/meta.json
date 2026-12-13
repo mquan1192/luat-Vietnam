@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4740",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18a-2013-qd-ttg-4740.htm",
+  "fetched_at": "2026-12-13T14:31:56.776840120Z",
+  "page_sha256": "3a74519ab1b15da8da95511a2b45a7e61abff8efdf32171c6af05ab1ea312d03",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "15/05/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "18a/2013/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế quản lý hoạt động truyền hình trả tiền ban hành kèm theo Quyết định số 20/2011/QĐ-TTg ngày 24 tháng 3 năm 2011 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-4738.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2013-05-18",
+  "files": [
+    {
+      "name": "2013_275 + 276-18a_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPWkcFGFLQec8hhUlc0qtb-Sbc-vJQGqowLQb6RSlGnzSD2Mnq6062Zyb4ZHCUFrd&file_name=2013_275+%2b+276-18a_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4740/2013_275---276-18a_2013_QĐ-TTg.pdf",
+      "sha256": "2023f2ef30dead664e63cddafcb5747be8f01c64dfddf7fbd7dc5a0a6022d9fd",
+      "bytes": 206384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

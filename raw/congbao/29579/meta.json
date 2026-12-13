@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29579",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2019-nd-cp-29579.htm",
+  "fetched_at": "2026-12-13T13:32:34.995148462Z",
+  "page_sha256": "93fd0e43b5d4e15dd01904676dd893c7a9f09b925dbd12cd0ef2b8c7065721d2",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/08/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "70/2019/NĐ-CP",
+    "Trích yếu": "quy định về thực hiện nghĩa vụ tham gia Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-29578.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_731 + 732_70-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0rle9ZQxkLPi9j38y0eQI-XebsxWjTjUn9O1P_jKFmk3EBJrd7tnKGGKxTuJmzov6Do340TnFFk9wf078wQjXA~~&file_name=2019_731+%2b+732_70-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_731 + 732_70-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0rle9ZQxkLPi9j38y0eQI7XKJgEqjUhxts7rAP8Z8C2S6xsqXRhs3oO7v5xsn3vRuDRpcDV9Ug6BfhwsgGwvDw~~&file_name=2019_731+%2b+732_70-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29579/2019_731---732_70-2019-NĐ-CP.doc",
+      "sha256": "10cbacdae196aaf018b660414e3d8e094278d42beedd2123a0dbbdc31bd0b4cc",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

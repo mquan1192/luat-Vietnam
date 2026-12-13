@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24021",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2017-nd-cp-24021.htm",
+  "fetched_at": "2026-12-13T13:54:59.470615281Z",
+  "page_sha256": "f0f1c90b035529f3269748923329e34f1a6ee1a21d985c6b78726d6f538b10db",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "72/2017/NĐ-CP",
+    "Trích yếu": "quy định về nội dung chi hoạt động của Hội đồng quản lý Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-24020.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2017-06-27",
+  "files": [
+    {
+      "name": "2017_467 + 468_72-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0oLWXCRZvIQBtI7nXT7Az9S_k7T_v_V1ZboemCrxQenh4QVw2deafbe6Y7g4SStGUWDifqNlODH5cVVxqoy_Aw~~&file_name=2017_467+%2b+468_72-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_467 + 468_72-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0oLWXCRZvIQBtI7nXT7Az8EQW9XSeLrqL-KAIuUqCsgN_cX16QYqD9i5UOMsIxLf3zP1-sVftYaJVS-yzwHjoA~~&file_name=2017_467+%2b+468_72-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24021/2017_467---468_72-2017-NĐ-CP.doc",
+      "sha256": "24f7e9bf45047d4c99c01da19cd4b11705e313ae0535c2f1703b00e00134020e",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

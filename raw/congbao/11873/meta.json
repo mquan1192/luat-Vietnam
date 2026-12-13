@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11873",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-64-2011-nd-cp-11873.htm",
+  "fetched_at": "2026-12-13T15:28:26.071201719Z",
+  "page_sha256": "ed634f56608ad87d2ccf6e08241818c808e7c54c100952d70defa3f4e9f0f5a9",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "64/2011/NĐ-CP",
+    "Trích yếu": "quy định việc thi hành biện pháp bắt buộc chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-11870.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2011-08-10",
+  "files": [
+    {
+      "name": "2011_447 + 448-64_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhdY1HD7_YChJLg1cPAaAVchVaNy3em5RqbD3ph2DT8FtW2Xv_pRoVgCJbhwS_20f&file_name=2011_447+%2b+448-64_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11873/2011_447---448-64_2011_NĐ-CP.pdf",
+      "sha256": "a34420d042fbcf6191bc4a74ca631dee1063da90a61ed27606e426fbe682092f",
+      "bytes": 313093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

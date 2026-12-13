@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9570",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-64-2013-qd-ttg-9570.htm",
+  "fetched_at": "2026-12-13T15:21:22.838431449Z",
+  "page_sha256": "3ff7a10ff5f155aa21ff209f28515e1749d80349729e7acc00deccd91f51fded",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "64/2013/QĐ-TTg",
+    "Trích yếu": "ban hành điều kiện và thủ tục thành lập hoặc cho phép thành lập, cho phép hoạt động đào tạo, đình chỉ hoạt động đào tạo, sáp nhập, chia, tách, giải thể trường đại học, học viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-9567.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2013-11-27",
+  "files": [
+    {
+      "name": "2013_821 + 822-64_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa6HGzEGT1B1etqY26GJkkimpW1PcWh7U32Ee6XG3X8TLLejc05HgZipl6Bf2hEJ3&file_name=2013_821+%2b+822-64_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9570/2013_821---822-64_2013_QĐ-TTg.pdf",
+      "sha256": "d20dcd59a1fecfbe215753caef3e289027d70a28c68c3b408046d16c2d468248",
+      "bytes": 403797,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

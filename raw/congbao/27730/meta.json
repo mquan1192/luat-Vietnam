@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27730",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-162-2018-nd-cp-27730.htm",
+  "fetched_at": "2026-12-13T13:38:15.701922381Z",
+  "page_sha256": "28807e6a617845283a1b9ba79dd86af27622ad10b8a5e7aad579f4a298915029",
+  "attrs": {
+    "Công báo": "1101 + 1102",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "162/2018/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1101-1102-27729.htm",
+  "cong_bao_title": "Công báo số 1101 + 1102 ngày 2018-12-12",
+  "files": [
+    {
+      "name": "2018_1101 + 1102_162-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ymdn8ge5J078sMPszp10op7V1TJ-bnikj4-QTbxdNec_v8lPfha1_NZ1jpYLL32oN6DU-T6X0fXUtdclZ_VXQ~~&file_name=2018_1101+%2b+1102_162-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1101 + 1102_162-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ymdn8ge5J078sMPszp10t2ujCxYlUHMKzrqov9wY_clt86gO3S9Ik-v49lDESks7tObx0-EhDO3fQ5AutfFWg~~&file_name=2018_1101+%2b+1102_162-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27730/2018_1101---1102_162-2018-NĐ-CP.doc",
+      "sha256": "716e778bd248eb897f4fbfde7a8d8e12088c1c7b3b4d5da07ee779779095bf12",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

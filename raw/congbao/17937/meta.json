@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17937",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2015-tt-btnmt-17937.htm",
+  "fetched_at": "2026-12-13T14:41:28.368656744Z",
+  "page_sha256": "be1a09a3e4bf044cbec8a735e333c3933659b28805195fe2eca37e023fb6a8bc",
+  "attrs": {
+    "Công báo": "1123+1124",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "43/2015/TT-BTNMT",
+    "Trích yếu": "về báo cáo hiện trạng môi trường, bộ chỉ thị môi trường và quản lý số liệu quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11231124-17933.htm",
+  "cong_bao_title": "Công báo số 1123+1124 ngày 2015-11-16",
+  "files": [
+    {
+      "name": "43_2015_TT-BTNMT(12581).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLCCg1tgx1XJOTA-3lViO4HDcPXwPTG_F0Lb1JleTsO4xs1ZlHftbna-2boanhr9D&file_name=43_2015_TT-BTNMT(12581).pdf",
+      "path": "raw/congbao/17937/43_2015_TT-BTNMT-12581-.pdf",
+      "sha256": "5dbdc69e1479ec6f8e76a9793633ec66cc43d005a0e768661af0dd33e38f7d65",
+      "bytes": 1399549,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

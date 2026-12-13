@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9583",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2011-nd-cp-9583.htm",
+  "fetched_at": "2026-12-13T15:01:49.774469966Z",
+  "page_sha256": "0e2d814ccf42407100b391ae3057f96a05fa640524f2ea31041ffac88d89eaf9",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/09/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 29/2009/NĐ-CP ngày 26 tháng 3 năm 2009 của Chính phủ về đăng ký và mua, bán tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-77_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvjSI3e7RFbcUT_FHYuLmBepgR3Y6clOcsqaat3OTjBzPoxB_9qcFwpX0WCgRgZmd&file_name=2011_501%2b+502-77_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9583/2011_501--502-77_2011_NĐ-CP.pdf",
+      "sha256": "7695b5dc8d57ceea26bed96d12f267f2d924013011ef4acc060296ba32ff14e7",
+      "bytes": 519638,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12604",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2011-ttlt-bnv-btc-12604.htm",
+  "fetched_at": "2026-12-13T15:32:59.724270855Z",
+  "page_sha256": "263c66a642a5457fd20ae7738c188fab6b864e0649737b41ff00ea36fac77db6",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ - NGUYỄN THÁI BÌNH",
+    "Số, ký hiệu": "08/2011/TTLT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 116/2010/NĐ-CP ngày 24 tháng 12 năm 2010 của Chính phủ về chính sách đối với cán bộ, công chức, viên chức và người hưởng lương trong lực lượng vũ trang công tác ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-12600.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2011-09-26",
+  "files": [
+    {
+      "name": "2011_511 + 512-08_2011_TTLT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLaactgb-cBTATx8hDRHDV3dm1UKNCVKpt-mofRnhhAXy7NUvYWAqEJeoZgVMzh5LpsUHiQN7hisvcVVolfcCg~~&file_name=2011_511+%2b+512-08_2011_TTLT-BNV-BTC.pdf",
+      "path": "raw/congbao/12604/2011_511---512-08_2011_TTLT-BNV-BTC.pdf",
+      "sha256": "695f81e8afe618de1f3d73cb7800bf4280f82cd373cd858467a3a09c6c47f236",
+      "bytes": 390217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

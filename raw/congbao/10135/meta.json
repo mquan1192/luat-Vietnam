@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10135",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-55-2014-ttlt-btc-bgtvt-10135.htm",
+  "fetched_at": "2026-12-13T15:15:10.489760767Z",
+  "page_sha256": "3da6988826eb28e5309e08600367bf8f4388ee601f45cd9659b70fe8efb24109",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "25/04/2014",
+    "Ngày hiệu lực": "16/06/2014",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG - TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "55/2014/TTLT-BTC-BGTVT",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Cục Đăng kiểm Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-10132.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2014-05-25",
+  "files": [
+    {
+      "name": "2014_527 + 528-55_2014_TTLT-BTC-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbobFxCZgba3cqQKbYa6KGfAfcqT00QiH1YnJdFD66M0krC1tX6lBTxsFPZBjaUSaBYwEstchank5z0Dx2LELOQ~~&file_name=2014_527+%2b+528-55_2014_TTLT-BTC-BGTVT.pdf",
+      "path": "raw/congbao/10135/2014_527---528-55_2014_TTLT-BTC-BGTVT.pdf",
+      "sha256": "524cad570cde5c1fac9ed7abdf1436246d35f0f7999daebf32f5a273ae27f79b",
+      "bytes": 531476,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

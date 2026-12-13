@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "2516",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2011-nd-cp-2516.htm",
+  "fetched_at": "2026-12-13T14:24:58.607050849Z",
+  "page_sha256": "0923803fcd5194614273e7e5118d3f805b84787c2ad7be230f5b3ade28717c7e",
+  "attrs": {
+    "Công báo": "219 + 220 , 221 + 222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "26/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 108/2008/NĐ-CP ngày 07 tháng 10 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-9319.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2011-04-24",
+  "files": [
+    {
+      "name": "2011_219 + 220-26_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE3rgtJKQspQR3HiyBl19tvJ6ew-kWoxR4I7pBzo7MJAKP_FczqqBsFSdnAk35xbb&file_name=2011_219+%2b+220-26_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2516/2011_219---220-26_2011_NĐ-CP.pdf",
+      "sha256": "ea6d5661b88e21b6fe683d87ecce0b2e2740e13a290cdd5b6957226791e90d20",
+      "bytes": 2560448,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_221 + 222-26_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiWORWshIeh4VCw9P2nqMrxdp3LRQmiDH47ihkmCLRF3SocyAYeKbaa4e6DqQ6Qj1&file_name=2011_221+%2b+222-26_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2516/2011_221---222-26_2011_NĐ-CP.pdf",
+      "sha256": "4cfa3b07fdbd351d2a67dcfd098b26ba0e843cbb929a543fb01ae492fe9c9453",
+      "bytes": 744462,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

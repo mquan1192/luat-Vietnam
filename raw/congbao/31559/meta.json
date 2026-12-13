@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31559",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2020-nd-cp-31559.htm",
+  "fetched_at": "2026-12-13T13:26:27.197930636Z",
+  "page_sha256": "d6d79db50f5cb1374fd201dbc222473eaa2c78e5419de55adc17a12ec1d2dc6f",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/06/2020",
+    "Ngày hiệu lực": "28/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "70/2020/NĐ-CP",
+    "Trích yếu": "quy định mức thu lệ phí trước bạ đối với ô tô sản xuất, lắp ráp trong nước đến hết ngày 31 tháng 12 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-31558.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2020-07-06",
+  "files": [
+    {
+      "name": "2020_663 + 664_70-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNDExaNLo1ySXcCR8nHX5qn30a6jQWsWKPjWevocK_gAmmGZMZn-obETIqWhZeae7OEdsjCIJeqiIOFXAY4oDkA~~&file_name=2020_663+%2b+664_70-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_663 + 664_70-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNDExaNLo1ySXcCR8nHX5qrQuza7myhLMDKsCS8gdIlxEOoQne3Ee3TmuaWNVqlJFZHqUdOFpR9aONkM7kaAvYw~~&file_name=2020_663+%2b+664_70-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31559/2020_663---664_70-2020-NĐ-CP.doc",
+      "sha256": "b6e808583c1e78efa13b43264b17dc24967ef32fa20aba4a20d70595aeb59819",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

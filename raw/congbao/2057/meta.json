@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2057",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-btc-2057.htm",
+  "fetched_at": "2026-12-13T15:34:42.922237066Z",
+  "page_sha256": "eaed52891c9bb6e4b58a538b73b7e1f75f856f6aed4f1bd3273e491a72fcb231",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "25/02/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "04/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý, sử dụng phí qua phá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-04_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp1SP2GuRLOqgnOixS6uMHPNiZS01Y9lcLjO62jMqFpPv3_hN7LKV5X1yE9KDGpfk&file_name=2013_103+%2b+104-04_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2057/2013_103---104-04_2013_TT-BTC.pdf",
+      "sha256": "236c443f52b4dfb7cc60feb4099e71a509544ba8df1e985d448a4b957f244884",
+      "bytes": 252703,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

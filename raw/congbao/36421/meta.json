@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36421",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2021-nd-cp-36421.htm",
+  "fetched_at": "2026-12-13T13:13:57.743673107Z",
+  "page_sha256": "491047f11b5ed3018f363484248c567d6f6b9299a5f10342fe42d87d35573ee5",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "125/2021/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bình đẳng giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-36420.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2022-01-12",
+  "files": [
+    {
+      "name": "2022_51 + 52_125-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj0FEIwEt0g6I9cdCH_ICPos_yC4wMRpHUVDgbf2ABtnRwDspnxntJQApanqtYMJl1eztbk4S84Uziwlt4Km2NQ~~&file_name=2022_51+%2b+52_125-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_51 + 52_125-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj0FEIwEt0g6I9cdCH_ICPmcOdKkRO4IP9kFnTYCwJgpLaj9Gcm2m0wf5N5l4_m3G0q0mj79TO-DfvvUoSxoSTg~~&file_name=2022_51+%2b+52_125-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36421/2022_51---52_125-2021-NĐ-CP.doc",
+      "sha256": "50309f57d7f2185f15066b946bee14d7a72c58916483a9e98ec4ef2768fbe924",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

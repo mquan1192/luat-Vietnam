@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9097",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2014-nd-cp-9097.htm",
+  "fetched_at": "2026-12-13T14:53:07.894102750Z",
+  "page_sha256": "793f0d0fb8818a92884523d5419cc4df7c7d9f25b5b6cfdbd3fd2f4037371a20",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/04/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2014/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Quỹ Phát triển khoa học và công nghệ Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-9096.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2014-04-17",
+  "files": [
+    {
+      "name": "2014_449 + 450-23_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPjAknCw7cDGwGG4ehqcFXbxO0kef4BVFbCDbtUhWLSypfyHknvjXDV-rKHAB5YlA&file_name=2014_449+%2b+450-23_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9097/2014_449---450-23_2014_NĐ-CP.pdf",
+      "sha256": "6b6831c24aadf5e695d2b6828b549dc926d2d9992faae52d87ff679d0bb8e061",
+      "bytes": 350645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

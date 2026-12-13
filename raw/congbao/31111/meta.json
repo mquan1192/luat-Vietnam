@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31111",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2020-nd-cp-31111.htm",
+  "fetched_at": "2026-12-13T12:39:56.478164821Z",
+  "page_sha256": "26407da5e891e6893e9290dae86076f1ea36fefe40f27f84290f813ae4146bb5",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "22/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2020/NĐ-CP",
+    "Trích yếu": "về thực hiện thủ tục hành chính trên môi trường điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-31110.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2020-04-20",
+  "files": [
+    {
+      "name": "2020_387 + 388_45-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYFqJVySRHsYQani0Z8k3F5TF3b5nOjCrtItUj0CXPRXUlJx4vl-eGC38cX-8OurQXIVFgNs1Nu0c5_k3d4ryVQ~~&file_name=2020_387+%2b+388_45-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_387 + 388_45-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYFqJVySRHsYQani0Z8k3F_XV-HPdUHJDSbYpJWM-Z3GdNofnBZIJeDFCzrrEyW9P1_NM19mEawysuANsh3w6pw~~&file_name=2020_387+%2b+388_45-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31111/2020_387---388_45-2020-NĐ-CP.doc",
+      "sha256": "6434a91e8b82d3461ef40f42f905548daf25f0c0ef784494e41f98b045963853",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

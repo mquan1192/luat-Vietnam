@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21534",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-201-2016-tt-btc-21534.htm",
+  "fetched_at": "2026-12-13T15:10:33.334326911Z",
+  "page_sha256": "d9018c38fe63dbdfbcb25be2e05091e800a60c3fe2a0f1741e6929dbbb7ca4ff",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "201/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sát hạch, lệ phí cấp giấy phép lái xe trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "201_2016_TT-BTC(16042).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANY-9PxFOTqhmDA5RlpSkMd7Wj_pw9Stg5nb6PX_YGb2elmO0sMZLu5Kb0F_p0ew&file_name=201_2016_TT-BTC(16042).pdf",
+      "path": "raw/congbao/21534/201_2016_TT-BTC-16042-.pdf",
+      "sha256": "6a75031b58a63b977d9d22974f4ad4f7ef191501c2332111a963f9a3a8255142",
+      "bytes": 283071,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

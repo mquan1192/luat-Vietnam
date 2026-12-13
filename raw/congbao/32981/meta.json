@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32981",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2021-nd-cp-32981.htm",
+  "fetched_at": "2026-12-13T13:21:34.491493878Z",
+  "page_sha256": "c79ba187b91a597294c41dea88cf66425072dbd2b4153bf6b9566c9657b991b9",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2021",
+    "Ngày hiệu lực": "04/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2021/NĐ-CP",
+    "Trích yếu": "về đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-32980.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2021-01-24",
+  "files": [
+    {
+      "name": "2021_113 + 114_01-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3P4p76NJg01gBker8fVoLLSy1f-34CnGQuZJBHqzHrCxMmZT_3-bfhXnJ7z0RVpGzlM5pu8ERF4Ax0g8Vf59rg~~&file_name=2021_113+%2b+114_01-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_113 + 114_01-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3P4p76NJg01gBker8fVoLEZmZBZps4wM4Rk6MrTRJsA44KBrNfhBfc0MMWoTJv046jEvpxl6-b6KYb2xlESoig~~&file_name=2021_113+%2b+114_01-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/32981/2021_113---114_01-2021-NĐ-CP.doc",
+      "sha256": "127a5dacf2bc1ed6eaacabbb4c6b36a435a7d32fd2fcc4015ed95be9104ca801",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

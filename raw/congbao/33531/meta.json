@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33531",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2021-nd-cp-33531.htm",
+  "fetched_at": "2026-12-13T13:19:34.550696884Z",
+  "page_sha256": "c18b668121f100aa1dafe939c060e49476c67fe259312d2c604326ddd0ebf558",
+  "attrs": {
+    "Công báo": "511 + 512 , 513 + 514",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/03/2021",
+    "Ngày hiệu lực": "26/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/2021/NĐ-CP",
+    "Trích yếu": "quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia và giám sát, đánh giá đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-33529.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2021-04-08",
+  "files": [
+    {
+      "name": "2021_511 + 512_29-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1THR8Abi1E4tEv3zx7mzQLEwpBBsIYlhw3t1lKWuZ7p_BbBBbVZPWzbZDIGRgyQPL7c_y3_jQnvElhLU9XR7Ug~~&file_name=2021_511+%2b+512_29-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_511 + 512_29-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1THR8Abi1E4tEv3zx7mzQLEX-8q4lUXLFq6W59Fw_nUpjgC-xQPc1yeVdchMOSjsnXQozVwL2jB2xLBneCfLKA~~&file_name=2021_511+%2b+512_29-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33531/2021_511---512_29-2021-NĐ-CP.doc",
+      "sha256": "5c81af2b75cf29c25662b657d869652098e7af45c815041f7d2cf8c6aff13f7a",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_513 + 514_29-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1THR8Abi1E4tEv3zx7mzQP0ortadyOkhlYtJ0qWbhgE0BzStcuaWrPZKF3eJtun1RM1gGeCx-SOgYBt-A1Q9zw~~&file_name=2021_513+%2b+514_29-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_513 + 514_29-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1THR8Abi1E4tEv3zx7mzQNB7K_1WzPIFXmUvdhYpH2c-4K6R4QjswYlo8so_y244a8bEKemjtJWCnWNzYrlJbQ~~&file_name=2021_513+%2b+514_29-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33531/2021_513---514_29-2021-NĐ-CP.doc",
+      "sha256": "c5423f22067be1eb341b09d39bfedfcaae57d2d03c9380c79145b03e436fd6cc",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

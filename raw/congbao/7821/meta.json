@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7821",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2011-tt-btc-7821.htm",
+  "fetched_at": "2026-12-13T15:38:34.584285138Z",
+  "page_sha256": "72d3eb935b2163cf15d32ea3e20d395c3b86b5d20915e695227a064bbc82f097",
+  "attrs": {
+    "Công báo": "461+ 462",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/08/2011",
+    "Ngày hiệu lực": "19/09/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "113/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 62/2009/TT-BTC ngày 27/3/2009, Thông tư so 02/2010/ TT-BTC ngày 11/01/2010 và Thông tư số 12/2011/TT- BTC ngày 26/01/2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-11993.htm",
+  "cong_bao_title": "Công báo số 461+ 462 ngày 2011-08-21",
+  "files": [
+    {
+      "name": "2011_461+ 462-113_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxafuMRbgk0KcDcbyROstlH0yW8v2HrBOKqQu46GMMathghsG4kECnQgDhezzqpng&file_name=2011_461%2b+462-113_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7821/2011_461--462-113_2011_TT-BTC.pdf",
+      "sha256": "f667db952af5de842bc0928219ba9f018910c423428476a7d6a750ae891eca6b",
+      "bytes": 322307,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26233",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2018-nd-cp-26233.htm",
+  "fetched_at": "2026-12-13T13:44:20.760627835Z",
+  "page_sha256": "fd089f638dcb2a0116b65186758ee5060d704cf29ef83ff42408eb89946b4166",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/2018/NĐ-CP",
+    "Trích yếu": "quy định về kiểm định chất lượng giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-26232.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2018-04-11",
+  "files": [
+    {
+      "name": "2018_499 + 500_49-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcK7R-5cKRWng-VMVlwPdRVWzfL4Hlhq3GQCMW1cUjAYW3XOw0PrOUnImFtjcabaPcg_VpPQmIO8c4ZhlQFXqg~~&file_name=2018_499+%2b+500_49-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_499 + 500_49-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcK7R-5cKRWng-VMVlwPdX16ejzu4jwMbMBfZIyOm_UsZXKHhdqTJtcUEjMzm4NRXvuu__8GQvME2iiwK9oTRw~~&file_name=2018_499+%2b+500_49-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26233/2018_499---500_49-2018-NĐ-CP.doc",
+      "sha256": "325d663b7191239c3cfd4ba093a2d904c71c6150107c4dc6540ee0ec59f9bc4e",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

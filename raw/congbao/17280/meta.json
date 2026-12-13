@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17280",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2015-nd-cp-17280.htm",
+  "fetched_at": "2026-12-13T14:37:31.900164555Z",
+  "page_sha256": "417ed057c31c9c1749c64b5b2ccd3aa6a069798017572a872764aeaf9b68c5d7",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/09/2015",
+    "Ngày hiệu lực": "10/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 14/2013/NĐ-CP ngày 05 tháng 02 năm 2013 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 07/2007/NĐ-CP ngày 12 tháng 01 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-17279.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2015-09-28",
+  "files": [
+    {
+      "name": "2015_1011+1012-80_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp4OtkoGHcBNJGQzFPJP2aDeYhlMP93rTW0rcP3E-k-UcOcZeaA28rR2F6XoT5DVTUAJZf20WH13bRyJidueJdw~~&file_name=2015_1011%2b1012-80_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17280/2015_1011-1012-80_2015_NĐ-CP.pdf",
+      "sha256": "1d75f045ba602542cb14ca11c56faa9bfd7fc63565e664b456f69b5276a89061",
+      "bytes": 293304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

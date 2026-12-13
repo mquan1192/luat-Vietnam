@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31583",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2020-nd-cp-31583.htm",
+  "fetched_at": "2026-12-13T13:26:15.201689708Z",
+  "page_sha256": "1ff857d55baa01d4f32bb87e737676b3a36198edf12031e1f6c64db2b6bf5468",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "77/2020/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, khai thác thông tin trong Cơ sở dữ liệu quốc gia về xuất nhập cảnh; dịch vụ công trực tuyến phục vụ cấp, quản lý, kiểm soát hộ chiếu của công dân Việt Nam; kiểm soát xuất nhập cảnh bằng cổng kiểm soát tự động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-31582.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2020-07-14",
+  "files": [
+    {
+      "name": "2020_675 + 676_77-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzVTfvBUZsi8h2tqBCqcuR9CO4TylTw89yUCStowmeKgTtkiAECtkRMIjs88YKx0t4gpogI-e3T5CPlq5iv1LQ~~&file_name=2020_675+%2b+676_77-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_675 + 676_77-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzVTfvBUZsi8h2tqBCqcudnLZWtwzC1WfPY8hiek_ifww3eOjUsv5t_B2eKnwCzPnNXZD7bbjN8X0__ozdTFAQ~~&file_name=2020_675+%2b+676_77-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31583/2020_675---676_77-2020-NĐ-CP.doc",
+      "sha256": "d4d1c17096329d2054544e1a3e3490496fe5dbb6d5e0be9e6f812c62a6da0701",
+      "bytes": 635904,
+      "content_type": "application/msword"
+    }
+  ]
+}

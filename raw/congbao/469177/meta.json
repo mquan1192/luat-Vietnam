@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469177",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2026-nd-cp-469177.htm",
+  "fetched_at": "2026-12-13T12:20:51.765178864Z",
+  "page_sha256": "7017bbbe3899221873743ba8dd9ef1048bdbf6067086a655ac5ea009e9c635d1",
+  "attrs": {
+    "Công báo": "188",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "25/03/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "84/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định của Chính phủ trong lĩnh vực quản lý nợ công"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/188-47104.htm",
+  "cong_bao_title": "Công báo số 188 ngày 2026-04-08",
+  "files": [
+    {
+      "name": "2026_188_84/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwkZu6rnPHwP-uuEzktpSurtYOf00iWJkcpZEP_nIGEvw0um3mc_YAXzsYGs876yuN2FO_LQIut9elDkrzsecSXQ~~&file_name=2026_188_84%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469177/2026_188_84-2026-NĐ-CP.docx",
+      "sha256": "a910f63527c1e983940613197ac677a49c793814af7273fdc578ccae1065c8d1",
+      "bytes": 112194,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_188_84/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwkZu6rnPHwP-uuEzktpSurtvoQxighNfhtWxmxG-I696euYEza0lEeg_dbmKeLMxu_7IXNoyNOZgY0tDFnAVr_g~~&file_name=2026_188_84%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

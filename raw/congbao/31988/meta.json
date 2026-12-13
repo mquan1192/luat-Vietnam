@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31988",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2020-nd-cp-31988.htm",
+  "fetched_at": "2026-12-13T13:24:54.247042979Z",
+  "page_sha256": "1372ba9759065f49c13b6fd95ea10c5a63b4c81d9852bcfd3d404c64d563b925",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/08/2020",
+    "Ngày hiệu lực": "15/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "100/2020/NĐ-CP",
+    "Trích yếu": "về kinh doanh hàng miễn thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-31987.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2020-09-10",
+  "files": [
+    {
+      "name": "2020_863 + 864_100-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2aywiEXg89_tB3oQD3i4y0GxdqRqGPuyb-Bz78AJr7yU8xuYrtz_Wql5k6TybvFwgmO9KkCIUb1dljCnJmnIsA~~&file_name=2020_863+%2b+864_100-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_863 + 864_100-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2aywiEXg89_tB3oQD3i4y5kMG9gv-8rGbIeZ0GCQF72av4VensAcpmXPM9JCyN23HcoKXb-vOUVFueBBJnnpBA~~&file_name=2020_863+%2b+864_100-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31988/2020_863---864_100-2020-NĐ-CP.doc",
+      "sha256": "5a7aab363df21502550ed9d9fc8e552909792cad200ee421302a0e7bfcb86fc3",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

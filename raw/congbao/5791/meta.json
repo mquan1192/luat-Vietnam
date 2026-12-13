@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5791",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2011-nd-cp-5791.htm",
+  "fetched_at": "2026-12-13T14:35:11.230391475Z",
+  "page_sha256": "8176a78a41136aeb1f5af3934ead1a91d4defcd19ae3783a1da8275e46e84f28",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "113/2011/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2009/NĐ-CP ngày 16 tháng 3 năm 2009 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-13686.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2011-12-19",
+  "files": [
+    {
+      "name": "2011_627 + 628-113_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2WJp8bBVSn5Kp12chlCluErpC0VoZafyIarq9gk07RWDg1LRnw4W4Rn9i_OW-Cni&file_name=2011_627+%2b+628-113_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5791/2011_627---628-113_2011_NĐ-CP.pdf",
+      "sha256": "27ae600d61b3cd700b70dc10d3199c11fa7c762286240e7ca118446d6799fe1a",
+      "bytes": 236708,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

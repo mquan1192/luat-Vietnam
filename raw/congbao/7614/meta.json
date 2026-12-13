@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7614",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2013-ttlt-bca-bng-7614.htm",
+  "fetched_at": "2026-12-13T15:21:58.205135440Z",
+  "page_sha256": "7e4bef538f217d8a5a2114d80ea413d9dea017958f0ad922e8b8d2bc21473229",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "20/08/2013",
+    "Ngày hiệu lực": "05/10/2013",
+    "Người ký": "NGUYỄN THANH SƠN - TRUNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "08/2013/TTLT-BCA-BNG",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư liên tịch số 08/2009/TTLT- BCA-BNG hướng dẫn việc cấp hộ chiếu phổ thông và giấy thông hành cho công dân Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-7609.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2013-09-06",
+  "files": [
+    {
+      "name": "2013_525 + 526-08_2013_TTLT-BCA-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCg5phVqj-K27ik5t2WkDXMqlaFcDafMFXDWCW_nRIbgZXvYEmlZGPjsL6f9g01S2gBsJBhzIn8YGRRBClk4wwg~~&file_name=2013_525+%2b+526-08_2013_TTLT-BCA-BNG.pdf",
+      "path": "raw/congbao/7614/2013_525---526-08_2013_TTLT-BCA-BNG.pdf",
+      "sha256": "d62b5561c0cc8a97af65b510effe6c8f9799b6702aeea4b4df9613f5b7a05da4",
+      "bytes": 417284,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

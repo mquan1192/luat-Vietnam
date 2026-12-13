@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12313",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2011-qd-ttg-12313.htm",
+  "fetched_at": "2026-12-13T15:29:58.294651578Z",
+  "page_sha256": "b5d63c4c5659e7aa51732b96cdfdd2c9ea38052ffb2d3b040aee947ae6cdc47f",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/09/2011",
+    "Ngày hiệu lực": "25/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/2011/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Năng lượng trực thuộc Bộ Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-50_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLhVrBUvNVORun9xanbAwernMu-33q0lII1Rzh7qlXBqsgZ1zzhNNStrLjBQElyip&file_name=2011_501%2b+502-50_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12313/2011_501--502-50_2011_QĐ-TTg.pdf",
+      "sha256": "f2a4b3f4e57ca8965891ed3fd235091ad8edbe821c5b34fbfb181c3204541dca",
+      "bytes": 242951,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

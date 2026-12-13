@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7430",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2013-nd-cp-7430.htm",
+  "fetched_at": "2026-12-13T15:07:26.076453665Z",
+  "page_sha256": "427734a430b4bac3cfc85ebb8e0ec1b852f8debdf5a712e14145cadd6ba28171",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/08/2013",
+    "Ngày hiệu lực": "30/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "90/2013/NĐ-CP",
+    "Trích yếu": "quy định trách nhiệm giải trình của cơ quan nhà nước trong việc thực hiện nhiệm vụ, quyền hạn được giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-7429.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2013-08-21",
+  "files": [
+    {
+      "name": "2013_489 + 490-90_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWhKe4WDtvgIqBq-CQszo49Ljk3of8nO_6o0MfRBwHM5iOanErNyr32yAhSxzzc68&file_name=2013_489+%2b+490-90_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7430/2013_489---490-90_2013_NĐ-CP.pdf",
+      "sha256": "bbdf91ac1c7cf86722f02f6cc9174f2c4875859f47afa99611f1b0f7338dda19",
+      "bytes": 368294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

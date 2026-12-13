@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17834",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2015-nd-cp-17834.htm",
+  "fetched_at": "2026-12-13T13:46:04.811725209Z",
+  "page_sha256": "5b3670926b9f2cfcca3b8c1b210a28550acd2718edd2cdf5d749f4e5ae4bf009",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/10/2015",
+    "Ngày hiệu lực": "05/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "97/2015/NĐ-CP",
+    "Trích yếu": "về quản lý người giữ chức danh, chức vụ tại doanh nghiệp là công ty trách nhiệm hữu hạn một thành viên mà Nhà nước nắm giữ 100% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-17832.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2015-10-30",
+  "files": [
+    {
+      "name": "2015_1073+1074-97_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPH1V5yeIuYmJRGShx9-aNEFXmphcED1E1NId-AkB3BDfdNx39N5aIhhkdkwbVKaB0-F-YXxXevvOJno-9XJTNA~~&file_name=2015_1073%2b1074-97_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17834/2015_1073-1074-97_2015_NĐ-CP.pdf",
+      "sha256": "f7b248077a45edfa626495f8eef17fb9311e824468996a31da5c5eb1c8c8048e",
+      "bytes": 586010,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

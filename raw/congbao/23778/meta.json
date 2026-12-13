@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23778",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2017-nd-cp-23778.htm",
+  "fetched_at": "2026-12-13T13:56:33.749768727Z",
+  "page_sha256": "c4560a6afd0f79560757a5d776f82c705f6a511654d8e80bd047ca7e4c2fd14e",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/05/2017",
+    "Ngày hiệu lực": "25/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "53/2017/NĐ-CP",
+    "Trích yếu": "quy định các loại giấy tờ hợp pháp về đất đai để cấp giấy phép xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-23777.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2017-05-21",
+  "files": [
+    {
+      "name": "2017_361 + 362_53-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtZhc-L5hxqFdz93g8i5XoLolnCQWEn7JDtZeSsarcvAaSQriFbeOzQ43xZgmTgf7ddlhvQJF7S4NaFd635UmZQ~~&file_name=2017_361+%2b+362_53-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_361 + 362_53-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtZhc-L5hxqFdz93g8i5XoHZL7wrVL_QAcr001xC2g93MZvFvViVi8MFXhsASprEKAvkfg9aWVFy-DXn-TkZJGA~~&file_name=2017_361+%2b+362_53-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23778/2017_361---362_53-2017-NĐ-CP.doc",
+      "sha256": "8f79a5811d79032e1a65b0bd4062dc4ec87dd4fa29dbf55c18167d1863918705",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

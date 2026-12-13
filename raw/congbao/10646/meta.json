@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10646",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2013-qh13-10646.htm",
+  "fetched_at": "2026-12-13T14:58:27.523524481Z",
+  "page_sha256": "f63beadfc77f8c16f8a8e2ebb788721862334cc5c28a2274074efa1f40419265",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "54/2013/QH13",
+    "Trích yếu": "về điều chỉnh dự toán ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-11025.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1005+1006-54_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVqePXDM8SoHihC0EFzGzEYtP5t1n8NaFKGkDxegdw4ytlQq_BwxG05KQAyf99oxG&file_name=2013_1005%2b1006-54_2013_QH13.pdf",
+      "path": "raw/congbao/10646/2013_1005-1006-54_2013_QH13.pdf",
+      "sha256": "42c91a861920647b58e9d85e118854c16004992dcf2e714fcf835e2114a9428c",
+      "bytes": 286424,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

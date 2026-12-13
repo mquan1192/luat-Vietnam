@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20424",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-93-2016-nd-cp-20424.htm",
+  "fetched_at": "2026-12-13T14:24:45.414555256Z",
+  "page_sha256": "288e0da61a313c6e8c564521d44410efc883ba87f8498c021d28195c9ac1621a",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "93/2016/NĐ-CP",
+    "Trích yếu": "quy định về điều kiện sản xuất mỹ phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-20418.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "93_2016_NĐ-CP(14990).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9XsMPl1ghtZbbzh6KUYWmognCBNQTnvA6Tohc9ywQFIez_XZ2HN5LLKj4ZULV3fd&file_name=93_2016_N%c4%90-CP(14990).pdf",
+      "path": "raw/congbao/20424/93_2016_NĐ-CP-14990-.pdf",
+      "sha256": "28d13761175c59a52d66149a6fbbebb056846d8852a17296bf34c4ad9323ee6d",
+      "bytes": 367359,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

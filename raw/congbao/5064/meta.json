@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5064",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2014-nd-cp-5064.htm",
+  "fetched_at": "2026-12-13T14:40:21.826153704Z",
+  "page_sha256": "ad43518e6f40838f57661486cfe8009123324b272ff1e57567319d07756c1520",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/05/2014",
+    "Ngày hiệu lực": "20/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/2014/NĐ-CP",
+    "Trích yếu": "quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-9713.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2014-05-15",
+  "files": [
+    {
+      "name": "2014_497 + 498-37_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPll2M78CDT9BMkfi_tAD8h4KtdN8Vug9eOG2fQ-zAbwafX5ayhAC18OT6XxEi_Za&file_name=2014_497+%2b+498-37_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5064/2014_497---498-37_2014_NĐ-CP.pdf",
+      "sha256": "c74ba1016b23af9be334b4a4ad3e824fa342e0474038075525537abd6119a291",
+      "bytes": 342239,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

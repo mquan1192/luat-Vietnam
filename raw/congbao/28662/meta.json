@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28662",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2019-nd-cp-28662.htm",
+  "fetched_at": "2026-12-13T13:36:13.653811884Z",
+  "page_sha256": "ad40ea17ec7b73a037f1e6dace87425ee6d7dd8dce7b0b7209fd3df99a9671ea",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-28661.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2019-03-21",
+  "files": [
+    {
+      "name": "2019_347 + 348_27-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc7PoZqlBrP5xypXmmqi8tDYGi0q_K6RCFXcB_L2MLlpnID7BS932WXy1q33tyvyQeYY8b6qb02llUfrmilcdnw~~&file_name=2019_347+%2b+348_27-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_347 + 348_27-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc7PoZqlBrP5xypXmmqi8tLGA395JzldLWifXdws9WIVKSoStpwdCAVCDaSEGJ41YgqQagnMe3sLg6H8_PvMpFg~~&file_name=2019_347+%2b+348_27-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28662/2019_347---348_27-2019-NĐ-CP.doc",
+      "sha256": "6b3325f5424404e0912eed754df32f27a5b5b426514b9092edd64ba047b0af3e",
+      "bytes": 1982464,
+      "content_type": "application/msword"
+    }
+  ]
+}

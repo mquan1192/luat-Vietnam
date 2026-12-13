@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31358",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2020-nd-cp-31358.htm",
+  "fetched_at": "2026-12-13T13:28:07.457462496Z",
+  "page_sha256": "3b0c78ae2605194a8c240980878204fb743d119b907479c0cff9b8a77907d32b",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/05/2020",
+    "Ngày hiệu lực": "07/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "54/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 127/2015/NĐ-CP ngày 14 tháng 12 năm 2015 của Chính phủ về tổ chức và hoạt động thanh tra ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-31357.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2020-05-25",
+  "files": [
+    {
+      "name": "2020_593 + 594_54-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtkLr3DoZOjc2K_nMpZBIh6zLEEtcaX1kZKzMUcvMf-dybE5Kwvrs_Hc2uE5ifM4rDVrOSKFHwzQq6TS-Vt7l-g~~&file_name=2020_593+%2b+594_54-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_593 + 594_54-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtkLr3DoZOjc2K_nMpZBIh1Et6W8Is_HhQK1bm_RiDSWxpZPBJs9O_CDKdT_YjwM3m12SzqzUQD478yI5G5G1gw~~&file_name=2020_593+%2b+594_54-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31358/2020_593---594_54-2020-NĐ-CP.doc",
+      "sha256": "524519549a5e8c8979423e8c029bee203d175979c5401360f1dd278376dc9dc8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-192-2016-tt-btc-21431.htm",
+  "fetched_at": "2026-12-13T15:11:15.953071093Z",
+  "page_sha256": "9d90824caa495c970c7e0a87e562b13baa55edf1ea7b2532013dd578e80a514b",
+  "attrs": {
+    "Công báo": "1221+1222",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "192/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu chế độ thu, nộp, quản lý và sử dụng phí thẩm định, phê duyệt đánh giá an ninh cảng biển, kế hoạch an ninh cảng biển và cấp lý lịch liên tục của tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12211222-21424.htm",
+  "cong_bao_title": "Công báo số 1221+1222 ngày 2016-12-03",
+  "files": [
+    {
+      "name": "192_2016_TT-BTC(15955).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe4uooTqcUqjq3T8YlZCQk45JWWVSF5Zr7B9UGmDdr2oMwv-ftj5XZUj_jLOxwh_A&file_name=192_2016_TT-BTC(15955).pdf",
+      "path": "raw/congbao/21431/192_2016_TT-BTC-15955-.pdf",
+      "sha256": "cc9119b536debdd8e41d87c4c3350b23655a54e7023007a38cf372873eaf09db",
+      "bytes": 285274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

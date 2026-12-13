@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2158",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-nq-cp-2158.htm",
+  "fetched_at": "2026-12-13T14:45:56.390932810Z",
+  "page_sha256": "d59d75daa1a3485a8ea8b82a987b05a034cbee723464134419762b436a79bc1f",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/03/2013",
+    "Ngày hiệu lực": "18/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/NQ-CP",
+    "Trích yếu": "về một số vấn đề cấp bách trong lĩnh vực bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-3774.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2013-03-31",
+  "files": [
+    {
+      "name": "2013_179 + 180-35_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHMMh3Gc7mwBFTCv-mhqcGvZmo9vGcOq39D_EWN_SI9wjmhJfIknYPlw1sscgW1Mt&file_name=2013_179+%2b+180-35_NQ-CP.pdf",
+      "path": "raw/congbao/2158/2013_179---180-35_NQ-CP.pdf",
+      "sha256": "221c93c553b00252cc1ca92033cc8227771d34d8a427b01cb3af553a4914e751",
+      "bytes": 249100,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

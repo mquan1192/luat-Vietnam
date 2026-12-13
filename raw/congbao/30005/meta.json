@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30005",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2019-nd-cp-30005.htm",
+  "fetched_at": "2026-12-13T13:31:06.982817287Z",
+  "page_sha256": "254b0cb3ef6a8601b431a0e34aa1f4939bf90450ebb8f90cde20dfaf384abf7b",
+  "attrs": {
+    "Công báo": "923 + 924",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/11/2019",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "91/2019/NĐ-CP",
+    "Trích yếu": "về xử phạt vi phạm hành chính trong lĩnh vực đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/923-924-30004.htm",
+  "cong_bao_title": "Công báo số 923 + 924 ngày 2019-12-03",
+  "files": [
+    {
+      "name": "2019_923 + 924_91-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1eVCfAQfUVeoqVWSqEkwdied-AZks8qTL6Ns5mbcbMvx6--S5f3WLNdx1K3zG-_XZJjcV-c2KJQuS8P9lfelg~~&file_name=2019_923+%2b+924_91-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_923 + 924_91-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1eVCfAQfUVeoqVWSqEkwS3qZcHhD-vz9HUlhuoKDI7ZG6298V2sVgvIKePNqacx2bJBzYHNJlRNqRg-2IAtEw~~&file_name=2019_923+%2b+924_91-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/30005/2019_923---924_91-2019-NĐ-CP.doc",
+      "sha256": "9cf81f06b44a8f72c561046dfd4be42c09517c8901f8eb7e595e81c43e17c905",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

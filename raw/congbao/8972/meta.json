@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8972",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-btttt-8972.htm",
+  "fetched_at": "2026-12-13T14:32:01.175980658Z",
+  "page_sha256": "05fa7673ee0c3630cf90c00e5d8e9c626492ddc377a835faa635226a4d08fab4",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "LÊ DOÃN HỢP",
+    "Số, ký hiệu": "07/2011/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn việc cấp Giấy phép hoạt động báo chí trong lĩnh vực phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-8969.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2011-04-08",
+  "files": [
+    {
+      "name": "2011_183 + 184-07_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXGg27r_Rz7b3twqC1TE60i8P4no6pEmQXbKRr3VavSD5_dwOtAxfviuYkPsxj8xZEupW2DWMgoEOkbQbO_g-Fw~~&file_name=2011_183+%2b+184-07_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/8972/2011_183---184-07_2011_TT-BTTTT.pdf",
+      "sha256": "adca856245b830491bb95a9afac7f96128f0b027ed13cad62f68e22fefa1144d",
+      "bytes": 411397,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

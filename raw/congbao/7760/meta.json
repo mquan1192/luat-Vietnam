@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7760",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2013-nd-cp-7760.htm",
+  "fetched_at": "2026-12-13T15:06:48.210152260Z",
+  "page_sha256": "2aa48c0b312f5ad0cc298d0f7471f50d589524e6912181752cef7207163811a2",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "98/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm, kinh doanh xổ số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-7759.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2013-09-11",
+  "files": [
+    {
+      "name": "2013_561 + 562-98_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOBjnQ9HTuSfdZGbdOoC_YTmKbeob0BQhIVhB080k2KFxtoMowFLNqNXO1ae-gfu&file_name=2013_561+%2b+562-98_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7760/2013_561---562-98_2013_NĐ-CP.pdf",
+      "sha256": "bd26898d608d775a80f135ab5cb11d74cd123f43d0d7a18ac0aa57f02aedf9e9",
+      "bytes": 546466,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

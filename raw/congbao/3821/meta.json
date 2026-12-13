@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3821",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2012-nd-cp-3821.htm",
+  "fetched_at": "2026-12-13T15:19:58.199623470Z",
+  "page_sha256": "ec04a64de87ee71cae35d763f6cdb97ad93adf6fb3b75b4a1182cbe61ec0dfcc",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/11/2012",
+    "Ngày hiệu lực": "25/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "102/2012/NĐ-CP",
+    "Trích yếu": "về tổ chức và hoạt động của Kiểm ngư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-17329.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2012-12-10",
+  "files": [
+    {
+      "name": "2012_731 + 732-102_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVhrgBxnwyjvT-Vf5-bglIlr2reIKQgijSzYi9aJ4C9BwKZTDaMuj1bbil-bjPV73Zu_KLgsmo_CIj7B778viQ~~&file_name=2012_731+%2b+732-102_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3821/2012_731---732-102_2012_NĐ-CP.pdf",
+      "sha256": "03ba5f0d6c6d166b6c804056f32a527a4623dad87ebc01babdb43cddcfd3e8c5",
+      "bytes": 244872,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

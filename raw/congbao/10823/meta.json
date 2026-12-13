@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10823",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2011-nd-cp-10823.htm",
+  "fetched_at": "2026-12-13T14:29:59.517935596Z",
+  "page_sha256": "dd65806dc03a33db46001d5cacf8a77ad055911e11d3cb3c6980e176c29bcfd7",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "88/2011/NĐ-CP",
+    "Trích yếu": "Về chế độ, chính sách đối với gia đình hạ sĩ quan, binh sĩ tại ngũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-88_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPuh2BA61yfFD1djU4azNZ-lpC8C3-_Z8XDAmzuS99Aa1BXc8URBKIA7bwkY6qXHs&file_name=2011_521+%2b+522-88_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10823/2011_521---522-88_2011_NĐ-CP.pdf",
+      "sha256": "2a80c2703f09cb73d596b91dd927d810af27322eadaa188cb953a07b1899126e",
+      "bytes": 216792,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

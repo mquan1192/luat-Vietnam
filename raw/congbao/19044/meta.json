@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19044",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2016-qd-ttg-19044.htm",
+  "fetched_at": "2026-12-13T14:43:35.532134150Z",
+  "page_sha256": "a3e04d7ccd006d90adb9e22a374d8b248e2fcf5d49b89ca3ad32fb0f8eb1731f",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/02/2016",
+    "Ngày hiệu lực": "20/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2016/QĐ-TTg",
+    "Trích yếu": "về áp dụng hệ số điều chỉnh mức lương cơ sở tăng thêm đối với công chức, viên chức và người lao động làm việc tại Ban Quản lý Khu Công nghệ cao Hòa Lạc thuộc Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-19043.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2016-02-17",
+  "files": [
+    {
+      "name": "04_2016_QĐ-TTg(13604).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrWesKebaAEKM6qXosbPYQAb4jMkRjtWniEk3PjbFQcjIX7s8vdDn29QekCc6XR2M&file_name=04_2016_Q%c4%90-TTg(13604).pdf",
+      "path": "raw/congbao/19044/04_2016_QĐ-TTg-13604-.pdf",
+      "sha256": "76eeda6b5a569633b583a4fc609d03a81cf4e1d3b0cd246fbd0e7d8cc043dcd3",
+      "bytes": 277276,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

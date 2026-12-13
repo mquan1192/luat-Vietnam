@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26154",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-42-2018-nd-cp-26154.htm",
+  "fetched_at": "2026-12-13T13:44:37.356137584Z",
+  "page_sha256": "977b6f3db808733f3a3b71f2643ccd0237fc3e0d5cc74ed1e1c9579d108f10dd",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/2018/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số Nghị định của Chính phủ trong lĩnh vực ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-26152.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_477 + 478_42-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvKDsIExHIg1WvEP4zXkDQp3FxA6cSnaR66TfpD0C83qNrr1Kk5u4I0jOmPj3ofO5Lsy9ZWuUch5e3lhU1agHaw~~&file_name=2018_477+%2b+478_42-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_477 + 478_42-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvKDsIExHIg1WvEP4zXkDQpi4ph0umoIaTw5xnD_qgYUVxqCSSNPjGIRj13c3H9U-lvsV3YMOx5WGPMDqox3Nkw~~&file_name=2018_477+%2b+478_42-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26154/2018_477---478_42-2018-NĐ-CP.doc",
+      "sha256": "41b408a38a38e42832fce1d3f1ff50dcf83abeff8bf7a1cebbb5f1f69331e134",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

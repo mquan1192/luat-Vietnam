@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1720",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-217-2013-nd-cp-1720.htm",
+  "fetched_at": "2026-12-13T13:52:51.931145698Z",
+  "page_sha256": "3b07656c2354bdff660041612044c4ab310d1c29108a71c80ee22a0ac8c96a13",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "14/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "217/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 109/2012/NĐ-CP ngày 26 tháng 12 năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1719.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_69 + 70-217_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAFLLyBI9agZ_n4nFIiXBiZhsIJrvhmFaKZK5ZDYWEECrhvh93zZih4PyDATr4tkK&file_name=2014_69+%2b+70-217_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1720/2014_69---70-217_2013_NĐ-CP.pdf",
+      "sha256": "069eb5057ded5cb108f39c7952373c38efc171256bca97cc724771bd2a20cdb7",
+      "bytes": 300041,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

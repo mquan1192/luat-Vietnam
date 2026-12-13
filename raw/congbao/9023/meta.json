@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9023",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-476-qd-ttg-9023.htm",
+  "fetched_at": "2026-12-13T15:00:08.899016032Z",
+  "page_sha256": "9c217b9fd9075ce9558c8174359dc8e2606281533e7393756a54a69c0d3b7ebf",
+  "attrs": {
+    "Công báo": "199 + 200",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "31/03/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "476/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tổng công ty Hàng hải Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-9018.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2011-04-15",
+  "files": [
+    {
+      "name": "2011_199 + 200-476_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaq3HVLdfasp4cm6yvcFGuBB91PnlB_u3ouA9gdi4sX2oTVzx8NtQY2SQZAj-ulpI&file_name=2011_199+%2b+200-476_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9023/2011_199---200-476_QĐ-TTg.pdf",
+      "sha256": "1833fd377b28b2bf8119dad098c1867218ca449d56f297db6b2dd9e267137558",
+      "bytes": 1776983,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

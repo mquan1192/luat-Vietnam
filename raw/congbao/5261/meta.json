@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5261",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-51-2014-qd-ttg-5261.htm",
+  "fetched_at": "2026-12-13T15:02:39.720779876Z",
+  "page_sha256": "0e12ec402749e707251644b6f74c1e68425511e4b5757a85b24f72306556757b",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2014/QĐ-TTg",
+    "Trích yếu": "một số nội dung về thoái vốn, bán cổ phần và đăng ký giao dịch, niêm yết trên thị trường chứng khoán của doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-13105.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2014-09-28",
+  "files": [
+    {
+      "name": "2014_881 + 882-51_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGwLxgnBYU4kLqD5xWRG2o8OIwDieEyZztKldZTNmNasRm0DH_H8MXl2aTKlY0EZt&file_name=2014_881+%2b+882-51_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5261/2014_881---882-51_2014_QĐ-TTg.pdf",
+      "sha256": "5ce663f6af0c53bebcad93836dc5f4bdf249087a2c560736a5aaa46f4d823a17",
+      "bytes": 441179,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19554",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2016-nd-cp-19554.htm",
+  "fetched_at": "2026-12-13T14:29:28.756588368Z",
+  "page_sha256": "e771a00fa12bf195d6659d28234a9ab35989b6b994f1fe5e5031c3e955b7b708",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/04/2016",
+    "Ngày hiệu lực": "16/06/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết hoạt động đầu tư từ quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-19551.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2016-05-10",
+  "files": [
+    {
+      "name": "30_2016_NĐ-CP(14074).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXMyPSWEqZubHYH-QwUWA8H8yL8fzmKTwCycOF47u6Eyra4fRviiY9igNstieSnd8&file_name=30_2016_N%c4%90-CP(14074).pdf",
+      "path": "raw/congbao/19554/30_2016_NĐ-CP-14074-.pdf",
+      "sha256": "3fff779a5051b06651842b6de7695c676bd6e16c03f235a57310475da53d7b3b",
+      "bytes": 352270,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

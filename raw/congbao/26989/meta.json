@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26989",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2018-nd-cp-26989.htm",
+  "fetched_at": "2026-12-13T13:41:21.747354792Z",
+  "page_sha256": "807e5480cb35c161bd93b8742ca001334293d28d50eee8c4396ae2a25c05bad4",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/07/2018",
+    "Ngày hiệu lực": "05/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "102/2018/NĐ-CP",
+    "Trích yếu": "quy định chế độ hỗ trợ và một số chế độ đãi ngộ khác đối với người Việt Nam có công với cách mạng, người tham gia kháng chiến, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế đang định cư ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-26988.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2018-08-02",
+  "files": [
+    {
+      "name": "2018_823 + 824_102-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQWzUxH84IiG4NoCXDHGMUixiy0owHfXOdpJFaLv9EJP1vQW8Lrpffu5LRPUn_MN7pXmV90DLFfgy4i8IkdZNA~~&file_name=2018_823+%2b+824_102-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_823 + 824_102-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQWzUxH84IiG4NoCXDHGMUumWrq184SODjKRFpzpP-m_17UVslYDHw5IBcFeXggp1crLuUN_lSR8oTEvkL17Vw~~&file_name=2018_823+%2b+824_102-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26989/2018_823---824_102-2018-NĐ-CP.doc",
+      "sha256": "99b854cd1db06b6c72d91e314db6fa35b57b388d9787f48cd2909c4d0ac79551",
+      "bytes": 3014656,
+      "content_type": "application/msword"
+    }
+  ]
+}

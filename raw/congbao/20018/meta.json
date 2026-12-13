@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20018",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2016-nd-cp-20018.htm",
+  "fetched_at": "2026-12-13T14:26:53.259283304Z",
+  "page_sha256": "0534b8e4e9fe885cf51c1ca4e9c603de53aa1804e2bc5571733860f6f9bb6330",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/2016/NĐ-CP",
+    "Trích yếu": "quy định một số điều kiện đầu tư kinh doanh trong lĩnh vực tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-20015.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2016-07-12",
+  "files": [
+    {
+      "name": "60_2016_NĐ-CP(14488).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRblAGIDH0MQyvcoLd8ZkRC82ViL3_s9D9YMCtfoInqPH2ZelNAjjAwZ8kPU0So5rM&file_name=60_2016_N%c4%90-CP(14488).pdf",
+      "path": "raw/congbao/20018/60_2016_NĐ-CP-14488-.pdf",
+      "sha256": "5088fe80d377706c6d6ee7ab40072a9a2fca79fbce6ab842f6268841aaafd8b0",
+      "bytes": 722429,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

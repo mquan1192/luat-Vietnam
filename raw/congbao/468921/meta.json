@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468921",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2026-nd-cp-468921.htm",
+  "fetched_at": "2026-12-13T12:23:26.324760537Z",
+  "page_sha256": "ce06204f4a82cb397786aff1b1954336da8a76c157134b183ba937d8b28db65a",
+  "attrs": {
+    "Công báo": "115",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/02/2026",
+    "Ngày hiệu lực": "02/02/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "52/2026/NĐ-CP",
+    "Trích yếu": "Quy định việc quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-47014.htm",
+  "cong_bao_title": "Công báo số 115 ngày 2026-02-19",
+  "files": [
+    {
+      "name": "2026_115_52/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpNFWdQk6tv8QfwUa-U9xZvOUBi8FhGFTOicraHc8vZKoaxCeJenLxpr-DNNXNiHO&file_name=2026_115_52%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468921/2026_115_52-2026-NĐ-CP.docx",
+      "sha256": "6d1ccce715ad66b67e65582c6a8c5eda983a1e41ee4dda933c4b035f8787c114",
+      "bytes": 1383329,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_115_52/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9SNVUZ0zBlMiD57aT4EMWOF7Gzel97MoUbt7jCZMhRY0LVV3s5b-HNyK7pmDZLT3&file_name=2026_115_52%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

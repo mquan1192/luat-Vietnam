@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28838",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-31-2019-nd-cp-28838.htm",
+  "fetched_at": "2026-12-13T13:36:00.498296953Z",
+  "page_sha256": "d9bd94b3ec3cb8234bb573d7cb4c0f1ba5ac06f0c0f6e6ef0af15faf1214f359",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/04/2019",
+    "Ngày hiệu lực": "28/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp tổ chức thi hành Luật Tố cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-28837.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2019-04-23",
+  "files": [
+    {
+      "name": "2019_393 + 394_31-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyYmzqJHgLrI0rzG7F0dbwHrM4ln5Qe_IktLkrpB3HJ3w6ovT2kXOmi40mXTqforpeuZaxcU9dRVYnrzTwhQT6Q~~&file_name=2019_393+%2b+394_31-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_393 + 394_31-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyYmzqJHgLrI0rzG7F0dbwPl_CYtqUm3cPoRMgxnPY9txFr-ZXAG0LJmGz5tbfHX_qM_xPISuLy5MsoqJfy9iYA~~&file_name=2019_393+%2b+394_31-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28838/2019_393---394_31-2019-NĐ-CP.doc",
+      "sha256": "3d0e1facca35c586a93b4485a770480fcfb60c6263b31475ef9f0b6dd3c1fcdb",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

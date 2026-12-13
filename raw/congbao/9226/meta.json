@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9226",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-139-2013-nd-cp-9226.htm",
+  "fetched_at": "2026-12-13T13:52:14.941046808Z",
+  "page_sha256": "eaad2631b5e4fdc658ebdc9b130410cd59129d4e711a9138490b50eace78136c",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/10/2013",
+    "Ngày hiệu lực": "08/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "139/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về khai thác và bảo vệ công trình thủy lợi; đê điều; phòng, chống lụt, bão."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-139_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYXIyi3LKntsEhaj_mKHzbU6ijszooPSsP0gTmAbpNb1ECQMbLOjJBkEPLoHBUdD&file_name=2013_773+%2b+774-139_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9226/2013_773---774-139_2013_NĐ-CP.pdf",
+      "sha256": "f81cc3f52ae1308f946996b72d6c05747a0091681e3ebb162801d067811baa67",
+      "bytes": 429697,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

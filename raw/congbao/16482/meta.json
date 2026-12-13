@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16482",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2012-nd-cp-16482.htm",
+  "fetched_at": "2026-12-13T15:22:18.497085055Z",
+  "page_sha256": "a97ac1a800f768d07fc8ae21e998f6ad2fe2c4422a228c9294de6d6818f757a3",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "20/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2012/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Nghị quyết số 29/2012/QH13 về ban hành một số chính sách thuế nhằm tháo gỡ khó khăn cho tổ chức và cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-16480.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2012-08-10",
+  "files": [
+    {
+      "name": "2012_487 + 488-60_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWQWz3GlJZRnw46BqKVrmA8gWhozO-X2DnjUEYr_r8cgwvV5TTB6zdCxWZpoMz4kq&file_name=2012_487+%2b+488-60_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/16482/2012_487---488-60_2012_NĐ-CP.pdf",
+      "sha256": "80bcb8bf78bb4990fdbf750ed3416f1b960301f3c74d629a227f9ca1c36c10d6",
+      "bytes": 237205,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

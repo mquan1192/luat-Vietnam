@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32019",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-104-2020-nd-cp-32019.htm",
+  "fetched_at": "2026-12-13T13:24:46.540767008Z",
+  "page_sha256": "99ffecc5542e3a5bcb68937f16d4831d5c7de9e8d494d74cc59ab13c512121f4",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/09/2020",
+    "Ngày hiệu lực": "04/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "104/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Nghị định số 53/2015/NĐ-CP ngày 29 tháng 5 năm 2015 của Chính phủ quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2020-09-16",
+  "files": [
+    {
+      "name": "2020_877 + 878_104-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89WLxcCSjRO1zz0mVlLzVVnuorNVJwbjKptesimUwOHO2gb9ukFZ86LUPoAH2fZfP3eMTrDtc48K_wPhmc4Liw~~&file_name=2020_877+%2b+878_104-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_877 + 878_104-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89WLxcCSjRO1zz0mVlLzVTDrtOkUf6x0e08VAFWLAOUCh4E7pwxGQES4f4vVowXBDHfLsnnWuQ42b7piT7vykQ~~&file_name=2020_877+%2b+878_104-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32019/2020_877---878_104-2020-NĐ-CP.doc",
+      "sha256": "70a1564199db4e347015d7095bfa8228c88acbd6eabcabbc020f3f89735a1f52",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

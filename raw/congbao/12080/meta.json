@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12080",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-48-2015-nd-cp-12080.htm",
+  "fetched_at": "2026-12-13T14:04:11.745168232Z",
+  "page_sha256": "aecb1b79cf676c51eb55e32f0c244cd768f6862d04340d8ca30b5e21eca5f79f",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/2015/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-12079.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2015-06-05",
+  "files": [
+    {
+      "name": "2015_585 + 586-48_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4xJZ7n_dFj8GMIkCX1LE9AIPM7SiSZs2wlCx7cqQTiUXdEqKgYaSJ3KwQ1QPlfqK&file_name=2015_585+%2b+586-48_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12080/2015_585---586-48_2015_NĐ-CP.pdf",
+      "sha256": "0bf140f8c8fed111202416363683c0aaf0769d978d36f6b6200544a07d4420aa",
+      "bytes": 498704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

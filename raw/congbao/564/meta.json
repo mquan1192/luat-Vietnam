@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "564",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-223-2012-tt-btc-564.htm",
+  "fetched_at": "2026-12-13T15:34:49.009014224Z",
+  "page_sha256": "b57c6028e45100b31d1b0029199e93eb76491fe57baa1467e59e11e3f9e1ec9e",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "223/2012/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp và quản lý sử dụng phí, lệ phí trong lĩnh vực bảo vệ thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-554.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2013-01-14",
+  "files": [
+    {
+      "name": "2013_17 + 18-223_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQkSrG9dhYxbE8sUvcVGBZqLBIBxRbpjcaCFnSZ2-YDMimi8O-T2fRQOSu1geAEFt&file_name=2013_17+%2b+18-223_2012_TT-BTC.pdf",
+      "path": "raw/congbao/564/2013_17---18-223_2012_TT-BTC.pdf",
+      "sha256": "2df2ebfd1edcd88e662cedf2a4d52d1b086b0460fbcb55546691549f755eceeb",
+      "bytes": 429920,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

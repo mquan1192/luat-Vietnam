@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-283-2016-tt-btc-22202.htm",
+  "fetched_at": "2026-12-13T14:54:32.220128788Z",
+  "page_sha256": "333de0c7b075e5899c19e8d617cb93280010e278fa1eb687e3ce45c07db0d90f",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "283/2016/TT-BTC",
+    "Trích yếu": "quy định khung giá dịch vụ tiêm phòng, tiêu độc, khử trùng cho động vật, chẩn đoán thú y và dịch vụ kiểm nghiệm thuốc dùng cho động vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-22200.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2017-02-09",
+  "files": [
+    {
+      "name": "283_2016_TT-BTC(16738).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4DrXbsKrZbM4XWaucksGveID_gd5EbSNs3KBY0GnkkloKBPcuEZMfzi-Sc6BoNRD&file_name=283_2016_TT-BTC(16738).pdf",
+      "path": "raw/congbao/22202/283_2016_TT-BTC-16738-.pdf",
+      "sha256": "444c3a60f21da355576882952d2a5e83223fd5ba776910b20cd9e82afe20c92f",
+      "bytes": 11247806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

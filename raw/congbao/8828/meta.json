@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8828",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2011-nd-cp-8828.htm",
+  "fetched_at": "2026-12-13T15:04:27.774818834Z",
+  "page_sha256": "06f1857575a420a11267c3b77fb87226c868a5a40d5f99d36d1ca8e1123e7863",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về sử dụng năng lượng tiết kiệm và hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-73_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJwUqa_LtTABOlQ20KHmkEfUzGlFJZvP9APe1bAv1fL62miSZJtJ7HZsJa1f7sHvJ&file_name=2011_495+%2b+496-73_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8828/2011_495---496-73_2011_NĐ-CP.pdf",
+      "sha256": "006afab9b758d797e3a51151a9fe61826dacfbe8e81defb13b9959dda0a457df",
+      "bytes": 581230,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

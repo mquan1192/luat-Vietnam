@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25630",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2017-nd-cp-25630.htm",
+  "fetched_at": "2026-12-13T13:46:45.112430449Z",
+  "page_sha256": "450d725456404491ddb7561142df4a60c2a8cc4292a4c8e374e954b3bed63b19",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "165/2017/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-25629.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2018-01-29",
+  "files": [
+    {
+      "name": "2018_223 + 224_165-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4cDq2QWoExHM6_9Lep6Qd4s0DCKUVjJogP8urN8B7T6_jtMQbaRuzH_nJQ8CucZmkdc4o7WZjHXr2OsMSfb00Q~~&file_name=2018_223+%2b+224_165-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_223 + 224_165-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4cDq2QWoExHM6_9Lep6Qd-hUmYMo2OSdde7thT-eaSD7PYG0xYsHCBtPSrSIUGTqt2_dzFcgY5wIA-SCnfv5KA~~&file_name=2018_223+%2b+224_165-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25630/2018_223---224_165-2017-NĐ-CP.doc",
+      "sha256": "bcfa7cf1c29b63e9f1b26eaaa7f4e3d1afec9b639028ecd9d6d6c2691f80b935",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

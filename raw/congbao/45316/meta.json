@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45316",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-164-2025-nd-cp-45316.htm",
+  "fetched_at": "2026-12-13T12:37:33.708275533Z",
+  "page_sha256": "badb6b90a7c8575cd388901423c79ee014a8db57e1939e8faecc36f9e28c0753",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2025",
+    "Ngày hiệu lực": "07/01/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "164/2025/NĐ-CP",
+    "Trích yếu": "quy định về giao dịch điện tử trong lĩnh vực bảo hiểm xã hội và Cơ sở dữ liệu quốc gia về bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-45314.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2025-07-10",
+  "files": [
+    {
+      "name": "2025_863 + 864_164-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Qm58A8ZjigWHl7njDDf6bRhFm-rNzZRcQjJ3VYcJDx-yttdhzpxbKMlst41XCulgei9PZG0jPwYJDBRMdL4Rg~~&file_name=2025_863+%2b+864_164-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_863 + 864_164-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Qm58A8ZjigWHl7njDDf6W0RPaGT2mS76SG4e6azUDU8jWxGCvO9oTpGI2cWDdAqbVk7KzDW3SVBknOxLTemUg~~&file_name=2025_863+%2b+864_164-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45316/2025_863---864_164-2025-NĐ-CP.doc",
+      "sha256": "81783c9b1ce132e50d3e4d4603a5aca4536d2a27265dfa12b29a897afbfd81da",
+      "bytes": 130048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20014",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2016-nd-cp-20014.htm",
+  "fetched_at": "2026-12-13T13:52:19.330130051Z",
+  "page_sha256": "469a5cc27b17ff78028cf161ea0382331ddb77d4bbcf34d4eb42213ef6bffbc2",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "56/2016/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 111/2013/NĐ-CP ngày 30 tháng 9 năm 2013 của Chính phủ quy định chế độ áp dụng biện pháp xử lý hành chính giáo dục tại xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-20012.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "56_2016_NĐ-CP(14483).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRprIBT3jNp5qny3UDeGz1V1A3p5XGJFETJ385B2eWOpDoKbl9lo93nPTDicfqtkqn&file_name=56_2016_N%c4%90-CP(14483).pdf",
+      "path": "raw/congbao/20014/56_2016_NĐ-CP-14483-.pdf",
+      "sha256": "286c75733d6707ad350334560277a8f92438f3db1cea81f010d7a2515fd56651",
+      "bytes": 696267,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26567",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2018-nd-cp-26567.htm",
+  "fetched_at": "2026-12-13T13:43:00.442169737Z",
+  "page_sha256": "c2f7aaf93e5fc9a99b0b5f8c437dd18f9312953ba27bb0ecbe8baa51bc6ec1ef",
+  "attrs": {
+    "Công báo": "679 + 680",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "76/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/679-680-26566.htm",
+  "cong_bao_title": "Công báo số 679 + 680 ngày 2018-06-05",
+  "files": [
+    {
+      "name": "2018_679 + 680_76-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj7Bq6cag12wVBldad9_DaPPAJC-YWB78tf7YBccdobIO4hkiR6ABpMzpHAZUDPsBjkfHL8ES78oTAxhY5wYfjg~~&file_name=2018_679+%2b+680_76-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_679 + 680_76-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj7Bq6cag12wVBldad9_DaOU5jst-73uOiB_uEZGzTEQOABMBs8r9AycyK382l6M1fJKq_G9edYIcYQFsZ-yfmw~~&file_name=2018_679+%2b+680_76-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26567/2018_679---680_76-2018-NĐ-CP.doc",
+      "sha256": "b88918875ea1ed7f3e56a47dbe7dc0374dc07d0a4073d1395ee80334fad89247",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33174",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2021-nd-cp-33174.htm",
+  "fetched_at": "2026-12-13T13:20:38.855296172Z",
+  "page_sha256": "d8a9bb18e6f465520fbe43b26d372ebcee750d86e5e200a2a2eab570d18e90bd",
+  "attrs": {
+    "Công báo": "295 + 296 , 297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/01/2021",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2021/NĐ-CP",
+    "Trích yếu": "quy định về quản lý hoạt động đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-33173.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2021-02-12",
+  "files": [
+    {
+      "name": "2021_295 + 296_08-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxcOiTjQYsqbHExTeg23wAleDlG1PtKe9UHun9GFLc-I8PKZxwsg8sFh95s-snX6dhRBkukgNqEOA5tdJU1nog~~&file_name=2021_295+%2b+296_08-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_295 + 296_08-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxcOiTjQYsqbHExTeg23wJlpr2-7yJtkME3ieTEOQbEpJZlTgFOQkSGxXz3xseFK0g2qrfAahG74qvsk7Xg6Eg~~&file_name=2021_295+%2b+296_08-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33174/2021_295---296_08-2021-NĐ-CP.doc",
+      "sha256": "6e9fb0b79e6996121f36fdace2929a022c0838b7476e12367a932f421c10ab6f",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_297 + 298_08-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxcOiTjQYsqbHExTeg23wD9KC34HlngQdyIeCMuJNhasNXNePt_4fqwY06pyR6klqL81fMi5diGxKP7gZS5rVA~~&file_name=2021_297+%2b+298_08-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_297 + 298_08-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxcOiTjQYsqbHExTeg23wLaPyx0AVVC1OGvdel5Bs1lIf6-z48rhd7W6q6-iPsy_aH6OfAEoKaOLgTzirLyUxA~~&file_name=2021_297+%2b+298_08-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33174/2021_297---298_08-2021-NĐ-CP.doc",
+      "sha256": "a268189ddc42be317316eaec0295b8fe8a279afd8228807d7151f305dfc53902",
+      "bytes": 1589248,
+      "content_type": "application/msword"
+    }
+  ]
+}

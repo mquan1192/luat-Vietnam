@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2020-nd-cp-30796.htm",
+  "fetched_at": "2026-12-13T13:29:25.544469802Z",
+  "page_sha256": "81d09cc20e913d53fccefc6968a9833b1ad05447873017d49954913a70616951",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "24/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-30794.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2020-03-03",
+  "files": [
+    {
+      "name": "2020_255 + 256_24-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_YuJGOtOqw-_0xR7JWJ1UY-J4AaZtoglJRx3sZ_x10QCYP_dPkj7AYxlT_DolJlGRz1FveKzlacnwbRNM9T2fA~~&file_name=2020_255+%2b+256_24-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_255 + 256_24-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_YuJGOtOqw-_0xR7JWJ1UXQQY9hIu9dtOMd_nmMF0edzPTF7abbMW_znifriNowoct3YDcdOWTDObcucEppdjg~~&file_name=2020_255+%2b+256_24-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30796/2020_255---256_24-2020-NĐ-CP.doc",
+      "sha256": "e266b9e73d2b3a354f6a11d5b22b3bfe464b15f607b275eadd9a9554e2e5ad16",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

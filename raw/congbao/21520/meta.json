@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-232-2016-tt-btc-21520.htm",
+  "fetched_at": "2026-12-13T15:09:41.766497030Z",
+  "page_sha256": "a71abe38aa88a4850dc494e6ff866aada88312eba1d33d2ab68b71121cd6a74f",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "232/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí cấp mã số mã vạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "232_2016_TT-BTC(16035).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO1zPty_8dGUnJP1c2PX0JsWurHrxVGaoFzWDLuCOSt5SG7biZlk67HWIEXiIUQQv&file_name=232_2016_TT-BTC(16035).pdf",
+      "path": "raw/congbao/21520/232_2016_TT-BTC-16035-.pdf",
+      "sha256": "9d783883e98e6529e4ef6df3d46a9d2f4ad92ba02a2cc84bde4add1e0d9fbada",
+      "bytes": 287305,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36716",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-12-2022-nd-cp-36716.htm",
+  "fetched_at": "2026-12-13T13:11:18.607492455Z",
+  "page_sha256": "a3161db0778b1198c77e6edf3cf7143e5090ffcf7f4a4c7b6fb6d047e2c4a318",
+  "attrs": {
+    "Công báo": "199 + 200",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2022",
+    "Ngày hiệu lực": "17/01/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "12/2022/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-36715.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2022-02-02",
+  "files": [
+    {
+      "name": "2022_199 + 200_12-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGfM5vrciLBKEyPqcW4_nuHpreQBNtmfMy44PHg6Bk_jXKyCfIbUewwQ9feiqXjZ7T9HfRcfOPThEWAcyFNkAA~~&file_name=2022_199+%2b+200_12-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_199 + 200_12-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGfM5vrciLBKEyPqcW4_nvLSVkdTESjyjrwvQFxtLQhGPpnRexlojjx9hOR3PGdTi_jL71Im9cM9YuxgiHMZ7Q~~&file_name=2022_199+%2b+200_12-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36716/2022_199---200_12-2022-NĐ-CP.doc",
+      "sha256": "368162ece2dc213dc4d4fdc044e604647b5f943f206c089b318dd37e302f68f2",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

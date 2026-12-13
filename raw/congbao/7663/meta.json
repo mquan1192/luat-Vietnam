@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7663",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-32-2014-nd-cp-7663.htm",
+  "fetched_at": "2026-12-13T14:52:35.340861971Z",
+  "page_sha256": "cdef0a8bffe56c26f754d92fbad8d904a8a66e1dbd276681a8e2b6f807250a34",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/04/2014",
+    "Ngày hiệu lực": "10/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "32/2014/NĐ-CP",
+    "Trích yếu": "về quản lý, khai thác và bảo trì công trình đường cao tốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-9059.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2014-04-29",
+  "files": [
+    {
+      "name": "2014_467 + 468-32_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmormymWAy_j02jnSeQWxy76izyVFtFhHDdWSZCrnVvAKJEvBDQDPOgnn9KUqGmzD&file_name=2014_467+%2b+468-32_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7663/2014_467---468-32_2014_NĐ-CP.pdf",
+      "sha256": "913a164b5e476d578039ef52a793bbb5304f756eea7b6ddf6d9cf4f20daf6aa1",
+      "bytes": 342308,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30833",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2020-nd-cp-30833.htm",
+  "fetched_at": "2026-12-13T13:29:18.627235894Z",
+  "page_sha256": "68cdde777469e72e14886bcf7993cffca039df340a53296e633c49815e5c8deb",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/02/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-30832.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2020-03-11",
+  "files": [
+    {
+      "name": "2020_275 + 276_26-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRePYqpznK9zd1ggfu4Nq57z105qHiAjXdCBdkTwpwKWtmT98M_Pxl6TU6U9J0oKbBO27UcImbXVKC4g678YofqA~~&file_name=2020_275+%2b+276_26-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_275 + 276_26-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRePYqpznK9zd1ggfu4Nq572wetCZzsjFkcg3xQNwM6IuJh4L0ySE1qbqlrd2TrhDAJTNAcCaUKrFNp7BnfalnZA~~&file_name=2020_275+%2b+276_26-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30833/2020_275---276_26-2020-NĐ-CP.doc",
+      "sha256": "36670fb03c2639eaaba1c6ca73ef4be24ca3b37343f759b9080420268a81c0a7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

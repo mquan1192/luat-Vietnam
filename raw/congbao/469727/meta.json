@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469727",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-199-2026-nd-cp-469727.htm",
+  "fetched_at": "2026-12-13T12:16:01.435063566Z",
+  "page_sha256": "d6b957f3a709835a4be110140ced5be34559dc9eb22c4d8c1ce1e613e2abf10f",
+  "attrs": {
+    "Công báo": "343",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/06/2026",
+    "Ngày hiệu lực": "20/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "199/2026/NĐ-CP",
+    "Trích yếu": "Quy định chính sách hỗ trợ phục vụ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-47263.htm",
+  "cong_bao_title": "Công báo số 343 ngày 2026-06-23",
+  "files": [
+    {
+      "name": "2026_343_199/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQcJO4e63aQCPpnIObeVj4Z5affJo9apQAi5jsaZtZOPfkemcC6JuSg49eEloj8lIvrFsSP7MkVM6wPnaIibxnw~~&file_name=2026_343_199%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469727/2026_343_199-2026-NĐ-CP.docx",
+      "sha256": "28c604303337f1b4bac3182af18af4867b57dd1a7f06c5a832d6e55144251ff2",
+      "bytes": 49841,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_343_199/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQcJO4e63aQCPpnIObeVj4YBRmdf3gvPkvFe_9xcCMcfdIb7E9kJt1GmpwFYY_MOLZgcFAUJVVqIdqfdxjha1nw~~&file_name=2026_343_199%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

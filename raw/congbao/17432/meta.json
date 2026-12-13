@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-137-2015-tt-btc-17432.htm",
+  "fetched_at": "2026-12-13T14:55:56.289677788Z",
+  "page_sha256": "60db33833ec9623f191752958be38d347fd15b2e5703c1bebaf481921eceaf02",
+  "attrs": {
+    "Công báo": "1021+1022",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2015",
+    "Ngày hiệu lực": "16/10/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "137/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Bắc hầm Hải Vân, quốc lộ 1, tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10211022-17425.htm",
+  "cong_bao_title": "Công báo số 1021+1022 ngày 2015-09-30",
+  "files": [
+    {
+      "name": "2015_1021+1022-137_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRteyzz-1S1VVo-BbBFqXfNlP_j4eR2XMyFe3SxsdtgbbUnCtPDCc2kvCP0VnBgxU47yAotDN2we7yER4C75pVaw~~&file_name=2015_1021%2b1022-137_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17432/2015_1021-1022-137_2015_TT-BTC.pdf",
+      "sha256": "a52b0f2af6cad78996585040ea2f9b57536776ff2d29d060c95b7790b77e458a",
+      "bytes": 309693,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

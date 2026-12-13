@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34952",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2021-nd-cp-34952.htm",
+  "fetched_at": "2026-12-13T13:15:19.026080523Z",
+  "page_sha256": "628fd48818b112d19e77d98c786538562e4863cde7d727be654b262a72fe0f5b",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "111/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ về nhãn hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-34950.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2021-12-22",
+  "files": [
+    {
+      "name": "2021_1051 + 1052_111-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRilOC2x37-prS47BH5xSRI8tIopupYIZis6_nlcQ8mCAcqmVgIABGY99BDN-CO8dTKGbKfjoShFOdw3vugzSL5Q~~&file_name=2021_1051+%2b+1052_111-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1051 + 1052_111-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRilOC2x37-prS47BH5xSRIwmWwBK1vdUdgSToonHMu9rc9D_zrsRzDz3-gD5KcnH8H7SLLY3D5vTnjEZT8WKkqw~~&file_name=2021_1051+%2b+1052_111-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34952/2021_1051---1052_111-2021-NĐ-CP.doc",
+      "sha256": "c37045598f87597c41e9c650a8e52ca30d529ee88f25ad3d8844ad668e0b6894",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

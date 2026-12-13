@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13358",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2011-nd-cp-13358.htm",
+  "fetched_at": "2026-12-13T15:26:25.072560288Z",
+  "page_sha256": "fee9521a93f42c52101f457ef4273911be0ff06c41f2e95f0c259eabc4857d25",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "105/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về kinh doanh khí dầu mỏ hóa lỏng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-13356.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2011-11-29",
+  "files": [
+    {
+      "name": "2011_605 + 606-105_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGBZ9ai5KbD_DRdUeS_rsBVMaHfvkHFy91QJ1jPejLJjxXHS_XG5JHER3y6c4rXmRPlvYoq4lGxaTpOBpYQzqvg~~&file_name=2011_605+%2b+606-105_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13358/2011_605---606-105_2011_NĐ-CP.pdf",
+      "sha256": "e393f836e75f0e263bbb99fb9a03536519f3ffda652d82d362efc7b17e92d73b",
+      "bytes": 345215,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3024",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2013-nd-cp-3024.htm",
+  "fetched_at": "2026-12-13T13:52:24.393513119Z",
+  "page_sha256": "931090371856017c9443cdce4370883312c5790d1a0409611e3d5d9ce9f54579",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "111/2013/NĐ-CP",
+    "Trích yếu": "quy định chế độ áp dụng biện pháp xử lý hành chính giáo dục tại xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-8587.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2013-10-16",
+  "files": [
+    {
+      "name": "2013_661 + 662-111_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ueOSohGcXQHxU4UU4wWIU2RWwnTmTJgodq19lbYBzEwDU2ZgXbnLoNdEm1lMu3S&file_name=2013_661+%2b+662-111_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3024/2013_661---662-111_2013_NĐ-CP.pdf",
+      "sha256": "b8ba393c74150c40f25f2203198df663f3b98cdd0d828b613d24ae2036697402",
+      "bytes": 557597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

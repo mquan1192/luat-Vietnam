@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22480",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2017-nd-cp-22480.htm",
+  "fetched_at": "2026-12-13T13:59:38.144532694Z",
+  "page_sha256": "46be7c85bf472714b0bc6ebe4abd0453444068769463939c26de7c686c739b0d",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/03/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2017/NĐ-CP",
+    "Trích yếu": "về báo cáo tài chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-22479.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2017-03-25",
+  "files": [
+    {
+      "name": "25_2017_NĐ-CP(16998).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMK5px4Pj3Qflza9WY2gf8rgl3mtRmWRJtsqHR2EUYIT3KPqqszZnACL5iDqWVLFS&file_name=25_2017_N%c4%90-CP(16998).pdf",
+      "path": "raw/congbao/22480/25_2017_NĐ-CP-16998-.pdf",
+      "sha256": "f3fbb5c16b781f91473c00754a50f85972946e46fc6824c3f70cc4e04e8951f7",
+      "bytes": 467735,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

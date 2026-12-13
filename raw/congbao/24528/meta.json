@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24528",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-97-2017-nd-cp-24528.htm",
+  "fetched_at": "2026-12-13T13:52:39.763216731Z",
+  "page_sha256": "d56dcf2a2efd858412704b223a1917f28430a1485f3b9696f486b66f5a06237a",
+  "attrs": {
+    "Công báo": "657 + 658 , 659 + 660",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "05/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "97/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 81/2013/NĐ-CP ngày 19 tháng 7 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-24527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2017-09-04",
+  "files": [
+    {
+      "name": "2017_657 + 658_97-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-cn1UsAzN8tiZ29xkVrRwbBc3mFqrfm556WHtLpaVKT64qbN1BKj3AMEVagAtzFuvS-sE4PiYBvGiihwg3CYiA~~&file_name=2017_657+%2b+658_97-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_657 + 658_97-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-cn1UsAzN8tiZ29xkVrRwZj1PDByaoETSLhkGR_ObbtGsSTcwOzyCvKyfQriJ_5SW62S7Ypg86FKKl5T8r2m5g~~&file_name=2017_657+%2b+658_97-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24528/2017_657---658_97-2017-NĐ-CP.doc",
+      "sha256": "695552535930046148b18112acf8ff23be753f60a50205d8f194e1b26ac8058e",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_659 + 660_97-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-cn1UsAzN8tiZ29xkVrRwY8sAkbH47BkuVmXE-12fQDSmTh5FHupqhYXHz-BMqmGZT-SsddCRvoITKNSx0YlBA~~&file_name=2017_659+%2b+660_97-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_659 + 660_97-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-cn1UsAzN8tiZ29xkVrRwbsitbVCBjSwwpqKW6sOAOhNFq_v2QDqNMGcD-wIPRX1dJFQ91j26UKwmyimUgMcnw~~&file_name=2017_659+%2b+660_97-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24528/2017_659---660_97-2017-NĐ-CP.doc",
+      "sha256": "c4cee60a0a242aaeb14ae51df242e49d68ffa9432cda457b3baafb388b7ce96e",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

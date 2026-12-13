@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32857",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-157-2020-nd-cp-32857.htm",
+  "fetched_at": "2026-12-13T13:21:58.407776276Z",
+  "page_sha256": "54e3e86b9341d519b5f96fb14ef56b2c349b6b08aa504ffcea72c0882d3e6684",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "157/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 85/2013/NĐ-CP ngày 29 tháng 7 năm 2013 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-32856.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2021-01-11",
+  "files": [
+    {
+      "name": "2021_35 + 36_157-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaafYbaG-VLnRn_V-3JNmT6VeUYrbt_uDgavQ_N6nQUk8cweUzN3czUBtAfVTCZQ1uliBCGfi8ABQ1sOOD5cVkg~~&file_name=2021_35+%2b+36_157-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_35 + 36_157-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaafYbaG-VLnRn_V-3JNmT97u1yoaV5zRQoPX84q9E3DA-zK-xEujbbw_-5t2TDmHn16MqEzpVRqWZeU0V_mjxg~~&file_name=2021_35+%2b+36_157-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32857/2021_35---36_157-2020-NĐ-CP.doc",
+      "sha256": "cd41b93089e03d02fb28dec5e9580d52301427e05a7399c7c9db00a056004fb1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

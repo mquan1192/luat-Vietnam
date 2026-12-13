@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9915",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2011-nd-cp-9915.htm",
+  "fetched_at": "2026-12-13T15:01:05.795169454Z",
+  "page_sha256": "5c6c9ac4320a5e3b445a8c89d3ef6ec0a3f4f2902993e8cc3e7024f351fd1350",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-11598.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2011-07-24",
+  "files": [
+    {
+      "name": "2011_415 + 416-58_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1a3EEgrUcDIkRv_WmRDW2sHsEEIk8jupInR1-FedU_FNiaWZFcMzQK1miw5-vvFp&file_name=2011_415+%2b+416-58_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9915/2011_415---416-58_2011_NĐ-CP.pdf",
+      "sha256": "99a989ff0cd2d2e3d936bff1cd87e074546fa9c4f278dfad3a80ed42a1bf5f94",
+      "bytes": 474911,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

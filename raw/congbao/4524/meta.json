@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4524",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-594-qd-ttg-4524.htm",
+  "fetched_at": "2026-12-13T15:36:33.896194491Z",
+  "page_sha256": "3bc485023d2c4bf8be2d667236598e60ab5b06100dce931a43850a80f90a1453",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/04/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "594/QĐ-TTg",
+    "Trích yếu": "phê duyệt Dự án \"Tổng điều tra, kiểm kê rừng toàn quốc giai đoạn 2013 - 2016\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-594_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLIiXduMErNEGjqDBzQcRa8NwA8V8wbgacIG6vhTq4-3p4gaw4nLzFjwKDohwOBNi&file_name=2013_223+%2b+224-594_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4524/2013_223---224-594_QĐ-TTg.pdf",
+      "sha256": "c84e75af1c8bd807715eda7f85bdebf2fd1a5fba2e85104800b5d8d3a4291e7a",
+      "bytes": 258465,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

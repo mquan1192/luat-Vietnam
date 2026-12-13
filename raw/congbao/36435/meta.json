@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36435",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-134-2021-nd-cp-36435.htm",
+  "fetched_at": "2026-12-13T13:13:39.022743825Z",
+  "page_sha256": "f38eea89f799eb651d54a4c582ae05f6bc91b251d933f6abf1530345d2e8ea3e",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "134/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-36433.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_57 + 58_134-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfytn2KfraBIBD_WR2J_JN0kBWGF-l6NkBSx-sPIOrg-qxILcBu-Cjqh3axs5aF32WSIPZkm6MkGEeMx0hUs4cA~~&file_name=2022_57+%2b+58_134-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_57 + 58_134-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfytn2KfraBIBD_WR2J_JN48b6xEaPrlviV17bqvep68kUtjFZHqmiP3JTPbQ-deaf6YkON0lB3YsljlmcaKa6Q~~&file_name=2022_57+%2b+58_134-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36435/2022_57---58_134-2021-NĐ-CP.doc",
+      "sha256": "1011f487559c5ffbabf50f801da9a5440b12ee9b90d0ccc75f7aa715687b3044",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

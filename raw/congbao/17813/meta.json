@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2015-tt-bkhcn-17813.htm",
+  "fetched_at": "2026-12-13T14:53:58.119992287Z",
+  "page_sha256": "dcdc1c2a769b57e1a5cef5de5eac325f63f0e17b9f9acc7483d143814410e349",
+  "attrs": {
+    "Công báo": "1067+1068",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2015",
+    "Ngày hiệu lực": "25/11/2015",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "17/2015/TT-BKHCN",
+    "Trích yếu": "quy định quản lý nhiệm vụ khoa học và công nghệ cấp thiết địa phương sử dụng ngân sách nhà nước cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10671068-17810.htm",
+  "cong_bao_title": "Công báo số 1067+1068 ngày 2015-10-28",
+  "files": [
+    {
+      "name": "2015_1067+1068-17_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFC935o8msq_d7m6SXsD2OZgZutGlWrulS_uCQiUsBkT03nfDZHc6M8strK2noYYh_yj-O7OySz2qJGDPTRHieA~~&file_name=2015_1067%2b1068-17_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/17813/2015_1067-1068-17_2015_TT-BKHCN.pdf",
+      "sha256": "28dd25738b1462e084272e1ba49329f736b16c49d741341824a07f52af848340",
+      "bytes": 332889,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

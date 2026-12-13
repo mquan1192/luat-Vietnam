@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2011-tt-btnmt-14017.htm",
+  "fetched_at": "2026-12-13T15:37:45.174728485Z",
+  "page_sha256": "fa4646c03d3274c7db80e5b47633460132d8c4e9e1a805db8fb79a1444af9c1f",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "48/2011/TT-BTNMT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2009/TT-BTNMT ngày 15 tháng 7 năm 2009 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định quản lý và bảo vệ môi trường khu kinh tế, khu công nghệ cao, khu công nghiệp và cụm công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-14010.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2012-01-17",
+  "files": [
+    {
+      "name": "2012_101 + 102-48_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdVDbUZBw7UpMLZwaIo8CHJ5HKgmVM4uVEvTHVmeRVaCr2JMxDGLeIEZgiPrz-22Qi5OWGzISkTLDB7HGzEa2sQ~~&file_name=2012_101+%2b+102-48_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/14017/2012_101---102-48_2011_TT-BTNMT.pdf",
+      "sha256": "f9487de047cf8e265969f42843956c151e500e05d4444e84cffc4ffd954cf7a7",
+      "bytes": 583837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

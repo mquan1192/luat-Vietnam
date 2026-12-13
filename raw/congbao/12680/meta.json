@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12680",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2015-nd-cp-12680.htm",
+  "fetched_at": "2026-12-13T14:40:08.630701474Z",
+  "page_sha256": "6a9bc5e21eaecf98e574dbb46a0dbf893ac02548e038763ea77e2d2849826157",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/05/2015",
+    "Ngày hiệu lực": "20/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2015/NĐ-CP",
+    "Trích yếu": "cơ sở dữ liệu quốc gia về pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-12675.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2015-06-11",
+  "files": [
+    {
+      "name": "2015_591 + 592-52_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn8SWH6a7kQIH0yeqyRxwVoymJZZztxJoKEnshskDVxqGi9G5LTzvMc9ercf-z2JZ&file_name=2015_591+%2b+592-52_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12680/2015_591---592-52_2015_NĐ-CP.pdf",
+      "sha256": "9b30fb07325f5da369ccb9a517f0b508a786da1bf6bb4ce8bb6dd41878756b88",
+      "bytes": 367824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13043",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2015-nd-cp-13043.htm",
+  "fetched_at": "2026-12-13T14:40:06.370373432Z",
+  "page_sha256": "7bee1b5fba79f36c30219af50be48f7eccde891b5f742ca368fa39c9e1376730",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "54/2015/NĐ-CP",
+    "Trích yếu": "quy định về ưu đãi đối với hoạt động sử dụng nước tiết kiệm, hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-13042.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2015-06-21",
+  "files": [
+    {
+      "name": "2015_611 + 612-54_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrCTo9rAVqt3-JFjUSR1MUC7p5BuOwvAdgZtvhqsVUzmNWG_y0W3EHvRlSj2InJvS&file_name=2015_611+%2b+612-54_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13043/2015_611---612-54_2015_NĐ-CP.pdf",
+      "sha256": "d8e4e52aae775cc720a809f1a892215c4ff03266ed354893edd3a875940e40f7",
+      "bytes": 352114,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

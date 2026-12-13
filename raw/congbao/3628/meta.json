@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3628",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2011-nd-cp-3628.htm",
+  "fetched_at": "2026-12-13T15:30:00.457072417Z",
+  "page_sha256": "27fca241e0442152f48bc7bc2e3a1a913bfd2879a6cf97cf1fa7e30eb8e2aead",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/06/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2011/NĐ-CP",
+    "Trích yếu": "quy định về việc cung cấp thông tin và dịch vụ công trực tuyến trên trang thông tin điện tử hoặc cổng thông tin điện tử của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-11173.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2011-06-27",
+  "files": [
+    {
+      "name": "2011_381 + 382-43_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlgvitWyj4DDCfpTMsiuiKvRauM7Iaz_s1JQk1HpbxqYM6b00AkmxO6u40sSwZjJ&file_name=2011_381+%2b+382-43_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3628/2011_381---382-43_2011_NĐ-CP.pdf",
+      "sha256": "f6d405f6a768a1b83c4fba5b01ed9cdbff925b58cc2821b9a742d701e4917ebe",
+      "bytes": 348987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

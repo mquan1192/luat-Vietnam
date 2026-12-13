@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46784",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-313-2025-nd-cp-46784.htm",
+  "fetched_at": "2026-12-13T12:27:55.136040678Z",
+  "page_sha256": "4304254b986196014daa6dc40dde3eb357604333691bb351b18b1bc6836249d1",
+  "attrs": {
+    "Công báo": "1705 + 1706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/12/2025",
+    "Ngày hiệu lực": "08/12/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "313/2025/NĐ-CP",
+    "Trích yếu": "quản lý và sử dụng viện trợ không hoàn lại không thuộc hỗ trợ phát triển chính thức của cơ quan, tổ chức, cá nhân nước ngoài dành cho Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1705-1706-46783.htm",
+  "cong_bao_title": "Công báo số 1705 + 1706 ngày 2025-12-22",
+  "files": [
+    {
+      "name": "2025_1705 + 1706_313-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYwtafRax7FnPlOSSVF4KNNxZyNF8fjPD_Z44haEJmyV474EaZy2veytRe_X-08agMETQik0WLuhQxHBTtVsAFQ~~&file_name=2025_1705+%2b+1706_313-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1705 + 1706_313-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYwtafRax7FnPlOSSVF4KNDRJuj9SfwkAgit2_lLWWJyFeOlwRE5pnEAnq17Y_YSTOTqq_i6mMz19WBXjtDBwtA~~&file_name=2025_1705+%2b+1706_313-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46784/2025_1705---1706_313-2025-NĐ-CP.doc",
+      "sha256": "6a1b5ccec57a62671230bc56bb7ab062669d217b6103d4c3e14be27ce6663b73",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

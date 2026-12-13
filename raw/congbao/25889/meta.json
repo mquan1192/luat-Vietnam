@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25889",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2018-nd-cp-25889.htm",
+  "fetched_at": "2026-12-13T13:45:24.578660499Z",
+  "page_sha256": "441112ece48816bb14c4821d3ef3ba3f7678bb266f71d8837b1a65537b9cf53a",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/02/2018",
+    "Ngày hiệu lực": "05/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/2018/NĐ-CP",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Tập đoàn Hóa chất Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-25888.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2018-02-21",
+  "files": [
+    {
+      "name": "2018_395 + 396_20-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaIQPgcirEp0FDthagDOsPvybaSL9F8nWCrJRCP6AKzs4xLUJiofOy5dI1FqKYkThennl3m9fHrMKdxdTkt-W0Q~~&file_name=2018_395+%2b+396_20-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_395 + 396_20-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaIQPgcirEp0FDthagDOsPjDwKs0eYTybtFgKVDyj-PVUvYlCKLTxJqdvKc69Z5R0nFDA44JrayYn5IT7h-HLxA~~&file_name=2018_395+%2b+396_20-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25889/2018_395---396_20-2018-NĐ-CP.doc",
+      "sha256": "1aa968a4295a0fce1f7c0adf54e5df175c2679ee4da817ad58e8e98156b38be5",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

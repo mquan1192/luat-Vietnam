@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-140-2016-tt-btc-21090.htm",
+  "fetched_at": "2026-12-13T15:12:10.354660023Z",
+  "page_sha256": "b10ef0fd471fe206294a373e68c88b33f69827e6b49999c2304e8b44af5ef4ee",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "140/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép làm việc trong kỳ nghỉ cho công dân Niu Di-lân và công dân Ô-xtơ-rây-li-a."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-21085.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2016-10-18",
+  "files": [
+    {
+      "name": "140_2016_TT-BTC(15631).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2-X9XUchdxi0jWMU54SfGmlEd5IbBg71hGEFm6M69tYF3qnj568LunuB1IzN8TtB&file_name=140_2016_TT-BTC(15631).pdf",
+      "path": "raw/congbao/21090/140_2016_TT-BTC-15631-.pdf",
+      "sha256": "bd2ed85fdfa8a917baae97b02d96fa7b19bf2d603f1353213abca9da5574a652",
+      "bytes": 302756,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

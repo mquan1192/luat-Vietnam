@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25969",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2018-nd-cp-25969.htm",
+  "fetched_at": "2026-12-13T13:45:22.413697858Z",
+  "page_sha256": "946f08e93e3500392917b013fe578804813bd605473e73285cc33bae0894045b",
+  "attrs": {
+    "Công báo": "421 + 422",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/02/2018",
+    "Ngày hiệu lực": "10/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/2018/NĐ-CP",
+    "Trích yếu": "quy định về công tác bảo vệ vận chuyển hàng đặc biệt của Nhà nước do lực lượng Cảnh sát nhân dân có trách nhiệm vũ trang bảo vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-422-25968.htm",
+  "cong_bao_title": "Công báo số 421 + 422 ngày 2018-03-04",
+  "files": [
+    {
+      "name": "2018_421 + 422_21-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_fzSZfQyGiKMj4jFtd4SFD68v_iLqtSjTNguewyINw4GbgiFjl9RDzHphQ3ki858O4oKK9ZxnR8ZBBpzvoDxrA~~&file_name=2018_421+%2b+422_21-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_421 + 422_21-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_fzSZfQyGiKMj4jFtd4SFHU1kL2eFwwVAtbFGIVewayAnRjn70N_VD3wnotFc4VDajkjAiKBuXbkEdjdHbMQ5w~~&file_name=2018_421+%2b+422_21-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25969/2018_421---422_21-2018-NĐ-CP.doc",
+      "sha256": "0c0ee12bb5fd3bfcbb6695490c1c87b065b6214fc0f31de412767b8fc9429d75",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

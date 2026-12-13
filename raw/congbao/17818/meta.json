@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17818",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-150-2015-tt-btc-17818.htm",
+  "fetched_at": "2026-12-13T14:55:43.556554584Z",
+  "page_sha256": "15f92bb86af3e72e6c6959aba282988c271a1a267edb27e67e190b582c524663",
+  "attrs": {
+    "Công báo": "1067+1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "150/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km16+905 và trạm thu phí tại Km50+050, Quốc lộ 91."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10671068-17810.htm",
+  "cong_bao_title": "Công báo số 1067+1068 ngày 2015-10-28",
+  "files": [
+    {
+      "name": "2015_1067+1068-150_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWcxyZNQxPMza3HVKgGnNLZNZ887XSXKW9phxtWvE62IR0uAm5aY6MitjCM7WpzXUO6_rQZ_SdeLh6fIFJK0RCw~~&file_name=2015_1067%2b1068-150_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17818/2015_1067-1068-150_2015_TT-BTC.pdf",
+      "sha256": "00bf4308d1162888db7915b45c7f7fa9f4ec229cf4564c1b4278e2215424aa16",
+      "bytes": 315189,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

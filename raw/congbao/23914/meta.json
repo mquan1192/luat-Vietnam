@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23914",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2017-nd-cp-23914.htm",
+  "fetched_at": "2026-12-13T13:55:22.222357410Z",
+  "page_sha256": "9618c54776a015cda0ed13785beecca7a60fb59bb6896f980fe422e930b396e4",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/05/2017",
+    "Ngày hiệu lực": "10/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/2017/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực dầu khí, kinh doanh xăng dầu và khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-23913.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2017-06-08",
+  "files": [
+    {
+      "name": "2017_423 + 424_67-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZcroAV1ylqdEw02uC3hZXQZAl-MvWaB8kn1kVXlFwpbwtP2DFRYgwphYv0dAd0Mi_kCg3gE5Opls62MkN0lUcQ~~&file_name=2017_423+%2b+424_67-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_423 + 424_67-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZcroAV1ylqdEw02uC3hZXae3Lt1FIDv61a_hQh5_j8bnGa7mEf3_0jtnzwAjra9mYuhowzG7tquXN6APbDMXgw~~&file_name=2017_423+%2b+424_67-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23914/2017_423---424_67-2017-NĐ-CP.doc",
+      "sha256": "417998254e7ac6473ba69b91958bdef564807daf2185dd98f56be6418afcfb58",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

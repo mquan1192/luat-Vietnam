@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-btnmt-8608.htm",
+  "fetched_at": "2026-12-13T15:28:52.785177767Z",
+  "page_sha256": "e2631d20c4a4320272975a663a136967f7b0cc3c097e65ad1477c2b2a5971fb0",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2013",
+    "Ngày hiệu lực": "11/11/2013",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "26/2013/TT-BTNMT",
+    "Trích yếu": "hướng dẫn việc xác định diện tích đất loại trừ không tính vào giá trị doanh nghiệp quy định tại Điều 31 Nghị định số 59/2011/NĐ-CP ngày 18 tháng 7 năm 2011 của Chính phủ về chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-8595.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2013-10-20",
+  "files": [
+    {
+      "name": "2013_667 + 668-26_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0JxPVI7Kn5sK33JpABzUnic4-5wU9q6KzMlbaI6HnE857UiZG4CWzUDfxnHli9WlxQt5vJrsJkFR1eOjiwPP6g~~&file_name=2013_667+%2b+668-26_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8608/2013_667---668-26_2013_TT-BTNMT.pdf",
+      "sha256": "1781712e9542a7d3318e936e95dcc6e633b5df0c31de62c40d59ef93c05cb09b",
+      "bytes": 358569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

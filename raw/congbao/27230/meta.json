@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2018-nd-cp-27230.htm",
+  "fetched_at": "2026-12-13T13:40:47.989276312Z",
+  "page_sha256": "9d6b264722e9b78524bfaa33870cb62d3a5d14fb41d61be380e5559fc7a8ed25",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/09/2018",
+    "Ngày hiệu lực": "20/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "115/2018/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về an toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-27229.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2018-09-14",
+  "files": [
+    {
+      "name": "2018_907 + 908_115-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXD9zNInoBLbE-oN1qeef2UKQb6K5djDIQsZ-HkEr-ibx5vf_ba_NfobiHQts6lQh8dJ_L11kws8Jkc5r8koWJg~~&file_name=2018_907+%2b+908_115-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_907 + 908_115-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXD9zNInoBLbE-oN1qeef2fEIJPOts3yFNl6P1OvjlnxrFC_R43LMJcK7E_ehLom3tTxiVAfN8lA1Savw-EAuAA~~&file_name=2018_907+%2b+908_115-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27230/2018_907---908_115-2018-NĐ-CP.doc",
+      "sha256": "4db59488e8cee4a7dff1d5d9ddb57b6f77158ab8ce5df7fa978a686c3a11a496",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

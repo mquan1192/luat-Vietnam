@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8074",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2013-nd-cp-8074.htm",
+  "fetched_at": "2026-12-13T15:06:24.066709696Z",
+  "page_sha256": "5c26190873a06e677eedfdb28049a841ad8d47638a355aae061f36a457eaa251",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/09/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "103/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong hoạt động thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-8072.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2013-09-26",
+  "files": [
+    {
+      "name": "2013_585 + 586-103_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd11E6rQFLrYFgGec6w0ygagCezsCXeCXLNHiBpfM9XDaB-XHMs7ncuKFWdg7G3X8&file_name=2013_585+%2b+586-103_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8074/2013_585---586-103_2013_NĐ-CP.pdf",
+      "sha256": "169ea7a0bc9adbad4dd9669e6139f2a83e9818e9a604f0df0ea08c47952fc309",
+      "bytes": 561300,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

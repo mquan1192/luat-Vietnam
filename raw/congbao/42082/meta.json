@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42082",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-64-2024-nd-cp-42082.htm",
+  "fetched_at": "2026-12-13T12:53:02.693268529Z",
+  "page_sha256": "aad4255ca006b49e5106e907126e4cc21c752d79db690fb05ca70ee091d4d5a0",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/06/2024",
+    "Ngày hiệu lực": "17/06/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "64/2024/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân và tiền thuê đất trong năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-42081.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2024-06-28",
+  "files": [
+    {
+      "name": "2024_753 + 754_64-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVECGpXiO2bTailmn10g4SdT2uAXLeavhKBin1RtSEnSmonEBm6mSpwctGFoSbAYSvuH2Lnnu9YJ3CVIIDFh4A~~&file_name=2024_753+%2b+754_64-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_753 + 754_64-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVECGpXiO2bTailmn10g4S2EFDM3Q_sCMjQ6JN8nAhZyjsIgNCf_kKH4492on7JBPC7TWfLKfhxRm9K6M9s2SA~~&file_name=2024_753+%2b+754_64-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42082/2024_753---754_64-2024-NĐ-CP.doc",
+      "sha256": "624475fa55a147df129697eeeee98f6bd139c5af0be831a50432fa8d319b3c87",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    }
+  ]
+}

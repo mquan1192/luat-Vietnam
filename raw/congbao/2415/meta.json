@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2415",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-136-2013-nd-cp-2415.htm",
+  "fetched_at": "2026-12-13T13:52:22.156596657Z",
+  "page_sha256": "d192024d0715e41ba176c811c2c375eab4e098386aea3e40d92d02bcd37245b4",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/10/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "136/2013/NĐ-CP",
+    "Trích yếu": "quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-9109.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2013-11-07",
+  "files": [
+    {
+      "name": "2013_771 + 772-136_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcMBmQU8xmoRBfjUS7_sAvi5LQgPCK2JMKQHu2wtm3z7Th14WJ5fW1XhjDYWCAx4t&file_name=2013_771+%2b+772-136_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2415/2013_771---772-136_2013_NĐ-CP.pdf",
+      "sha256": "18c7d1d6eca2364572b373ace2d78c2d8c6bc6a27f138505848f4b95011a29c3",
+      "bytes": 514696,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20118",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-85-2016-ttlt-btc-bca-20118.htm",
+  "fetched_at": "2026-12-13T15:19:21.217305423Z",
+  "page_sha256": "9e182e9fcc0ef58c238239afdb62906564b5146859f4dd4b34cb57f354557c32",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "20/06/2016",
+    "Ngày hiệu lực": "05/08/2016",
+    "Người ký": "ĐINH TIẾN DŨNG - TÔ LÂM",
+    "Số, ký hiệu": "85/2016/TTLT-BTC-BCA",
+    "Trích yếu": "quy định về phối hợp công tác bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội trong lĩnh vực tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-20110.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "85_2016_TTLT-BTC-BCA(14610).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQ-wdChg8Roormcgr6PKONkV4U7aH1iNPCYOTTqrOAnu0-muiBZHwxvKUdq99Q2H&file_name=85_2016_TTLT-BTC-BCA(14610).pdf",
+      "path": "raw/congbao/20118/85_2016_TTLT-BTC-BCA-14610-.pdf",
+      "sha256": "09af4db9e13b3d6752b9151fe5f074393cc058802d983b00b47b8410029db4f7",
+      "bytes": 382912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

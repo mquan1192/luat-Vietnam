@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5148",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-211-2014-tt-btc-5148.htm",
+  "fetched_at": "2026-12-13T14:47:28.135037819Z",
+  "page_sha256": "2fae603dd4c3c99d63d11aec409a8eede685c818954b990ec2c8b94e22f459db",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "211/2014/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-5140.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2015-01-26",
+  "files": [
+    {
+      "name": "2015_155 + 156-211_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcoNUqPfW4uiO31d7FTxtJZ8odpjwg-qLPm7p50Q6H4DWaOEAYN_2vPJuuIo2Cxhv1cceBfuV1HC8kDQ6DRuYiQ~~&file_name=2015_155+%2b+156-211_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5148/2015_155---156-211_2014_TT-BTC.pdf",
+      "sha256": "543cff9855b039afebfa465c0cb7937e54b65583505b0dd28141436395dd7496",
+      "bytes": 612975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

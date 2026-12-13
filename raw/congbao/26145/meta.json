@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26145",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2018-nd-cp-26145.htm",
+  "fetched_at": "2026-12-13T13:44:39.926331413Z",
+  "page_sha256": "a78435b2900aaeab921bef3e83cced420f3c1bc224fbee476c5d2bef0572f14b",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2018/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-26144.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2018-03-24",
+  "files": [
+    {
+      "name": "2018_473 + 474_41-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPL-BLE3-BxG9R2OlaOBFEPp76pgkzHSsXzihjAEDVX2Yki9pLo2orWFLeLmIV9kaWQT1jphnsWAnNfa43-YX5A~~&file_name=2018_473+%2b+474_41-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_473 + 474_41-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPL-BLE3-BxG9R2OlaOBFEBPdOkmoBUUWqYOzXQ6cy6U8wzECP_fnGXBQaS2N6YgN3oN_azmYGrn1CkQFazcqqA~~&file_name=2018_473+%2b+474_41-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26145/2018_473---474_41-2018-NĐ-CP.doc",
+      "sha256": "f59e48f9c2df52d2d52d1c494a67dc1bf148df591b5f69113555123680427d2c",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

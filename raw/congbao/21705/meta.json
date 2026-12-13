@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-231-2016-tt-btc-21705.htm",
+  "fetched_at": "2026-12-13T15:09:17.593101852Z",
+  "page_sha256": "b9669441900ded5a58be8ff709292855f60686a55a004121042be1b0606559ac",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "231/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực bảo vệ thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "231_2016_TT-BTC(16201).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbDEJREE1vLkbyQ0cCnkGGlyNfsNjttdgoDOVmzBFJ9m54DRoV8xcmFx3CtJY5n2I&file_name=231_2016_TT-BTC(16201).pdf",
+      "path": "raw/congbao/21705/231_2016_TT-BTC-16201-.pdf",
+      "sha256": "d052e0616e52cfa39b51a45e49cd3c19a17882690a937ad879a851b097f2e9f3",
+      "bytes": 416904,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

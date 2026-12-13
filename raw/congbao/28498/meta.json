@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28498",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-19-2019-nd-cp-28498.htm",
+  "fetched_at": "2026-12-13T13:36:31.165918113Z",
+  "page_sha256": "df2827110f51c3ce8248718cbb79f5fe0ba595ba5438c706ade9dad489452d94",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/02/2019",
+    "Ngày hiệu lực": "05/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2019/NĐ-CP",
+    "Trích yếu": "về họ, hụi, biêu, phường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-28497.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2019-03-02",
+  "files": [
+    {
+      "name": "2019_249 + 250_19-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdx7127pqPRnwzmX9dcqbBBREyfwNv_cgkCyOYZ08kuCsjlDdle9W6WDu_OZO51vx3ZHMZ_LUQs1F12Gb2ZqiFA~~&file_name=2019_249+%2b+250_19-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_249 + 250_19-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdx7127pqPRnwzmX9dcqbBDtCVOHBEJ1TFyTHn743XS2lSU41VkQUrBcTJStJy44mXp2NoThRvXVZns00cOi3RA~~&file_name=2019_249+%2b+250_19-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28498/2019_249---250_19-2019-NĐ-CP.doc",
+      "sha256": "152ce2c905accd87e8352b548728ca312d63d4ce4fe5722f0810af87d6a036b0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

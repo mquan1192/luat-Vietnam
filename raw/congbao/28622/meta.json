@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28622",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2019-nd-cp-28622.htm",
+  "fetched_at": "2026-12-13T13:36:20.373637100Z",
+  "page_sha256": "e6dedbaebb4cd2cc7288b9f5d57167ef6e7c1715d62ff88f22decc616061f1ef",
+  "attrs": {
+    "Công báo": "319 + 320",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/03/2019",
+    "Ngày hiệu lực": "22/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 13/2011/NĐ-CP ngày 11 tháng 02 năm 2011 của Chính phủ về an toàn công trình dầu khí trên đất liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/319-320-28621.htm",
+  "cong_bao_title": "Công báo số 319 + 320 ngày 2019-03-15",
+  "files": [
+    {
+      "name": "2019_319 + 320_25-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0x94AM9e5og_iajjp_9SDFn3KWI1YnQvGFwRH2bONkhUgZWUoLFbtOPrHhj_Zg0Xri7y2Ngw3xq7YD5WJuSFbQ~~&file_name=2019_319+%2b+320_25-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_319 + 320_25-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0x94AM9e5og_iajjp_9SDIjnSxOXZF0-1P6L4FNPv7XJoWtv1ftLPE0JoTzU5fdXPLcIND1-tkyrHZZ3UXNvKg~~&file_name=2019_319+%2b+320_25-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28622/2019_319---320_25-2019-NĐ-CP.doc",
+      "sha256": "f272fce3b5c7c05fc38f6a3a2092f1653e6d6eebe3ebe2d1944adb1a09e1071d",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

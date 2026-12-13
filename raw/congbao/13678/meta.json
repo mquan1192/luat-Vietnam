@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13678",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-174-2011-tt-btc-13678.htm",
+  "fetched_at": "2026-12-13T15:35:53.016700998Z",
+  "page_sha256": "3f8c95f7de00ee34e23112678b39ba4c6f1ebbdc36f13255abb0a9251f9114fa",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2011",
+    "Ngày hiệu lực": "20/01/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "174/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp Phiếu lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-13665.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2011-12-18",
+  "files": [
+    {
+      "name": "2011_625 + 626-174_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi11V0sbWCIB_C2oSiUM7-Mgds_cCKjjlRzqo-B1JwNYj5RM7EF3pa7C3kOe2Sb81U4EBvFmdwsCj9D2Ue8czTw~~&file_name=2011_625+%2b+626-174_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13678/2011_625---626-174_2011_TT-BTC.pdf",
+      "sha256": "dab9d22d2cf953b75350c2c7be3ae0e31ccd29ed887095314922de45572dd403",
+      "bytes": 217991,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

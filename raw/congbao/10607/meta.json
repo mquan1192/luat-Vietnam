@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2012-tt-btc-10607.htm",
+  "fetched_at": "2026-12-13T15:35:44.181305502Z",
+  "page_sha256": "33ede26558ac55005527b4644eb531cdb438322dc606bf557e970cf203f7a974",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2012",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "03/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp, quản lý và sử dụng phí đấu giá, phí tham gia đấu giá và lệ phí cấp Chứng chỉ hành nghề đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-14191.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2012-01-28",
+  "files": [
+    {
+      "name": "2012_133 + 134-03_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4sq7UQWUiZmoIrxKms8qBJ5PRjm6Gw6zu-4T83OsgXP4q9zzw3tHiY6CYMUOJT_&file_name=2012_133+%2b+134-03_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10607/2012_133---134-03_2012_TT-BTC.pdf",
+      "sha256": "88bb02d73ca6ea7d8a2b0190bc11be33a7e3f231e753f623f8b6c2dfc65f321e",
+      "bytes": 238254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

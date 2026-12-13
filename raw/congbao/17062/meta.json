@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2015-tt-btc-17062.htm",
+  "fetched_at": "2026-12-13T14:56:00.661615712Z",
+  "page_sha256": "7366419082f5edbf3462cd7a9427afc8a77daf163b055130bf6bbb1bc194163d",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2015",
+    "Ngày hiệu lực": "05/10/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "125/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Phú Bài, tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-17054.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2015-09-26",
+  "files": [
+    {
+      "name": "2015_1005+1006-125_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjquOIUFApttRhIP9xS8ENR6WubofDO83iZVNcedwc0CUkiQmnOV_-7e6j3A0kTY0PI8VMfiXBRouDhcIBYLIJA~~&file_name=2015_1005%2b1006-125_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17062/2015_1005-1006-125_2015_TT-BTC.pdf",
+      "sha256": "178838197f6de700d9cffdc53b45c01383994360e6196e08b76930108d7ae5c5",
+      "bytes": 2351850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

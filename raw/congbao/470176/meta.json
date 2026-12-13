@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470176",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-295-2026-nd-cp-470176.htm",
+  "fetched_at": "2026-12-13T12:11:31.033056442Z",
+  "page_sha256": "86137749430d23b7a2d46934ef73fd970e39e89b3816bf0c6301ff65e287c355",
+  "attrs": {
+    "Công báo": "463",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "23/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "295/2026/NĐ-CP",
+    "Trích yếu": "Về đăng ký tổ hợp tác, hợp tác xã, liên hiệp hợp tác xã"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-47394.htm",
+  "cong_bao_title": "Công báo số 463 ngày 2026-08-08",
+  "files": [
+    {
+      "name": "2026_463_295/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyH3_hq5kWDHyNabEJYRy0zQ0n3oh8nT-9STPi_jfHN7VEfoYz5UlubPIhDsnmuWscqGvdy6iCeX3sGnboMpSFA~~&file_name=2026_463_295%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470176/2026_463_295-2026-NĐ-CP.docx",
+      "sha256": "0cd16568161bf48d58588e8c68b9063d43af82052990c568ba20079001775f36",
+      "bytes": 93447,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_463_295/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwyH3_hq5kWDHyNabEJYRy05uMECiriiSRQQu0zI-AcCN7fu5SKEP8uvUtDT1XtduiR8GGSMInqvq31ZZn3Xu3RQ~~&file_name=2026_463_295%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

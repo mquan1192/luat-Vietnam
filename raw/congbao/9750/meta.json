@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9750",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-586-qd-ttg-9750.htm",
+  "fetched_at": "2026-12-13T15:00:13.530405211Z",
+  "page_sha256": "033f4859cd61916d0f1ab0536fc3674cac943f6c1fbb01dab8f918105adcd87a",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/04/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "586/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tổng công ty Hàng không Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-9747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2011-05-04",
+  "files": [
+    {
+      "name": "2011_241 + 242-586_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReMHZvVp3BLse_L83tWp0UGptLex3sf_uNpiANKEbxR-HEm5sYW2G7X6S4TJrFI89&file_name=2011_241+%2b+242-586_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9750/2011_241---242-586_QĐ-TTg.pdf",
+      "sha256": "807990485061a252902157da69e59a8d4c45774d8af797153406be91c7d15f92",
+      "bytes": 544766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30577",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-11-2020-nd-cp-30577.htm",
+  "fetched_at": "2026-12-13T13:29:58.798919801Z",
+  "page_sha256": "08c54b868d98959944620843c0252425cab71e413766bdd1cdc9e45d5d035f4c",
+  "attrs": {
+    "Công báo": "163 + 164 , 165 + 166",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/01/2020",
+    "Ngày hiệu lực": "16/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2020/NĐ-CP",
+    "Trích yếu": "quy định về thủ tục hành chính thuộc lĩnh vực Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-30575.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2020-02-01",
+  "files": [
+    {
+      "name": "2020_163 + 164_11-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8AL9sj5qVa0NZgfa38acLOwTh9Sm56dN-FI3s6OkZAfG_hJbQ771_vmQnTG-V7I8AMnzhxIe0wDbsaunGBrKA~~&file_name=2020_163+%2b+164_11-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_163 + 164_11-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8AL9sj5qVa0NZgfa38acJZsFO77MOAK9pHKmvzdUhE-sixQxUBQ2UtCWJhAQ3BTo6PZki1pyreQSRoZQ77u4g~~&file_name=2020_163+%2b+164_11-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30577/2020_163---164_11-2020-NĐ-CP.doc",
+      "sha256": "a3cd86d38a8f1ebf6799af845f66b939e6daa1b36504d77e14d818dfe5020560",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_165 + 166_11-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8AL9sj5qVa0NZgfa38acN8-vsoU4wvHNf2G4OgBwRjz6E_F6kpGfzqsJj_Lbsm65xZUCw8eShPe2eislwUBhA~~&file_name=2020_165+%2b+166_11-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_165 + 166_11-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8AL9sj5qVa0NZgfa38acIfgqhT81dFxiB9OKYFg5p210GXhHsfnqtDH1VP3MyLJZfniao5xhty0esw5_8BVvA~~&file_name=2020_165+%2b+166_11-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30577/2020_165---166_11-2020-NĐ-CP.doc",
+      "sha256": "01e8f32d944b930d7362df572c2c27278f49f0aec77df9202d787046f5a286c6",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    }
+  ]
+}

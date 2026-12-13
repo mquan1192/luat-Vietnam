@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6893",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2015-nd-cp-6893.htm",
+  "fetched_at": "2026-12-13T13:55:20.046213538Z",
+  "page_sha256": "fa2819b71c7129d37cf9760c62a2bd30a74d588ce2fc8513ed9067e5614b557e",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/02/2015",
+    "Ngày hiệu lực": "01/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2015/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-6885.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2015-03-07",
+  "files": [
+    {
+      "name": "2015_297 + 298-20_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW5A_aY0f-8n6M3rYf6uhXE6fuwJTZwoqfU9vHJNJwEFr1mw9flFIh9beg9Fjkp1s&file_name=2015_297+%2b+298-20_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6893/2015_297---298-20_2015_NĐ-CP.pdf",
+      "sha256": "bee68408b8a3ea8dc478b6d29f233800280733fa922cbb86c0603709c9b9510a",
+      "bytes": 357973,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

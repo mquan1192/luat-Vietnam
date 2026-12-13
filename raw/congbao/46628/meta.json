@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46628",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-294-2025-nd-cp-46628.htm",
+  "fetched_at": "2026-12-13T12:28:48.469539723Z",
+  "page_sha256": "55d6ccf1ea9f59d1a028acce7e766fb8e5fd0de3da1bb1ee8ba9ff379b1c039f",
+  "attrs": {
+    "Công báo": "1633 + 1634",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "294/2025/NĐ-CP",
+    "Trích yếu": "quy định Hội đồng quốc gia về tư pháp người chưa thành niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1633-1634-46627.htm",
+  "cong_bao_title": "Công báo số 1633 + 1634 ngày 2025-11-30",
+  "files": [
+    {
+      "name": "2025_1633 + 1634_294-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9aRQl_l7Rs7EriQh4wUN9ddlqbeA7wrD3lpxXpwLZaPL1PqCou83EEPT49V9749TvS1rucGP3cpVU_EV9s5Vkg~~&file_name=2025_1633+%2b+1634_294-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1633 + 1634_294-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9aRQl_l7Rs7EriQh4wUN9U5mnc2qjm5yMU_eLlxZPOJ2nTnXuI-LwliOAUwko5oSqaM07wgXGVIz8yZeVBMz2w~~&file_name=2025_1633+%2b+1634_294-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46628/2025_1633---1634_294-2025-NĐ-CP.doc",
+      "sha256": "59deda5ebe6fb06dbd50388c72ab851b8260586c049c956023f2a084552a8bc1",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

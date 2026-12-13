@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21577",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-277-2016-tt-btc-21577.htm",
+  "fetched_at": "2026-12-13T15:09:06.591553661Z",
+  "page_sha256": "4b88a4d8661f886e9554de5c64b6af89338047ada32d174a2c1b24283b46d491",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "277/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực dược, mỹ phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "277_2016_TT-BTC(16081).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRymteDMyzwdgslM3mpYna3vrE6-XbwGBuWpFKME1pqlGuK35_quaY5SJJZVnS4Wni&file_name=277_2016_TT-BTC(16081).pdf",
+      "path": "raw/congbao/21577/277_2016_TT-BTC-16081-.pdf",
+      "sha256": "e2480ca878132df38f51c106315bb888b5b45874bf640eb2834bb46378bc9aad",
+      "bytes": 306225,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

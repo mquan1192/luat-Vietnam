@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30717",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2020-nd-cp-30717.htm",
+  "fetched_at": "2026-12-13T13:29:44.490646828Z",
+  "page_sha256": "4650e7755a2b3291fbc31172c00f8a5d75937f4c273aafc3fdfeec12b55bf463",
+  "attrs": {
+    "Công báo": "233 + 234",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày hiệu lực": "22/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-30716.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2020-02-22",
+  "files": [
+    {
+      "name": "2020_233 + 234_17-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRejShiiBYQh8uYojDHWwc-8rU-qc2qUT45Bfs2Y32Le0uaGeNFfxj-PjYjGg_Qfw5jb4AJZc3GhCElLs2U_glLQ~~&file_name=2020_233+%2b+234_17-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_233 + 234_17-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRejShiiBYQh8uYojDHWwc-_cvJ5rGualXanIISQLLF1ywEVNaWDAX3Je2coBgzfx9vrpF5p8iqhvTVtqERm-L7g~~&file_name=2020_233+%2b+234_17-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30717/2020_233---234_17-2020-NĐ-CP.doc",
+      "sha256": "3b403fb03c125e94261c7352663593fd83ef2867d9eddcd7bc81719c1913df55",
+      "bytes": 1671168,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-222-2016-tt-btc-21560.htm",
+  "fetched_at": "2026-12-13T15:10:11.425802838Z",
+  "page_sha256": "b82f34d570aff3ccd48b590f1523c5c67c40a87a36dc1dc2885c96f4ed86c116",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "222/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định tiêu chuẩn, điều kiện hành nghề trong lĩnh vực trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "222_2016_TT-BTC(16062).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiIuHweq5RuQhGpleHIq1FK0LvcVgUdUxZcJP3nAHy8FxzH-tarTgu7WrzMtvvghV&file_name=222_2016_TT-BTC(16062).pdf",
+      "path": "raw/congbao/21560/222_2016_TT-BTC-16062-.pdf",
+      "sha256": "cc9d7acf11cca95f6f77e09882d4c97af6fe5b4653ec6b84f46f22b291a39965",
+      "bytes": 288277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

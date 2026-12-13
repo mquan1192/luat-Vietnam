@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470561",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-365-2026-nd-cp-470561.htm",
+  "fetched_at": "2026-12-13T12:08:34.900754165Z",
+  "page_sha256": "2b7a90de1d175418125cb4ee4f6779153272114c3a172d131733257d83eda3a6",
+  "attrs": {
+    "Công báo": "535",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "365/2026/NĐ-CP",
+    "Trích yếu": "Về kinh doanh xuất, nhập khẩu gạo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-47505.htm",
+  "cong_bao_title": "Công báo số 535 ngày 2026-10-06",
+  "files": [
+    {
+      "name": "2026_535_365/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4s-FkDYlPA5vQ2hSTouNWnMzUpyGeo37ZHNAFJRtIAbrklyMt0FaZQErdCwbatmzgpLn1Gt-dK3y8iPz-7P0uA~~&file_name=2026_535_365%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470561/2026_535_365-2026-NĐ-CP.docx",
+      "sha256": "f3a2219e70ed1c025f0e0ba15bd773ef2f5c69a59a2c0ab44c8c379874cd82cc",
+      "bytes": 142119,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_535_365/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4s-FkDYlPA5vQ2hSTouNWq3KsIGyxtq2xFeffK-xtQSQFkg7eQkdJ0lAiDOhl3izBj_9-3MIlGVqhX96OpXZ_A~~&file_name=2026_535_365%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

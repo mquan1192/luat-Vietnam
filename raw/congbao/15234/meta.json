@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2015-tt-btnmt-15234.htm",
+  "fetched_at": "2026-12-13T14:42:59.591077028Z",
+  "page_sha256": "d2f93e275894acce9052364eb720d1ab86700d9e21e922151c8c6915fae87488",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2015",
+    "Ngày hiệu lực": "17/08/2015",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "35/2015/TT-BTNMT",
+    "Trích yếu": "về bảo vệ môi trường khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-15228.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2015-07-24",
+  "files": [
+    {
+      "name": "2015_859 + 860-35_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfs8xHRgpfognoo0XJq5soGpdXKf2vb6fTWAG3oWJUAiQGORL13jyOiC25EuF8v3RGaZ9Ej93EoP1aBPSrEVNNQ~~&file_name=2015_859+%2b+860-35_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/15234/2015_859---860-35_2015_TT-BTNMT.pdf",
+      "sha256": "89e4f1c72748ec2af321b30c3bd458a185c0b3aa1a7a1b0fe5c385824c8247ed",
+      "bytes": 485192,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

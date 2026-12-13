@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5765",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-921-qd-ttg-5765.htm",
+  "fetched_at": "2026-12-13T15:17:53.636608669Z",
+  "page_sha256": "cabb488c2af1e78a36dfca701b1ac7dbc716d0ea647d3289e2a00c8dd79f1044",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/06/2013",
+    "Ngày hiệu lực": "12/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "921/QĐ-TTg",
+    "Trích yếu": "về việc chuyển giao trách nhiệm theo dõi tình hình ban hành văn bản quy định chi tiết thi hành luật, pháp lệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-5753.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2013-06-23",
+  "files": [
+    {
+      "name": "2013_343 + 344-921_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb2hMTVm1qlcVyYj3lZ0FshpK8DD559CNrRVKZM7u5rsLW5LP3XJmf9_LqpTR3Hje&file_name=2013_343+%2b+344-921_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5765/2013_343---344-921_QĐ-TTg.pdf",
+      "sha256": "b9fed6af026ed0e3baa0f335c4a5828656c37e3a932364be82292e7f83fcbe5e",
+      "bytes": 360616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

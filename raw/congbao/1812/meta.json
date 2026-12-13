@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1812",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-132-2013-nd-cp-1812.htm",
+  "fetched_at": "2026-12-13T14:00:05.377857354Z",
+  "page_sha256": "f4331adb0903cde383770f05f23922d3c19aae68fe00a0e05faf7018d3f1f5b2",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2013",
+    "Ngày hiệu lực": "02/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "132/2013/NĐ-CP",
+    "Trích yếu": "quy đinh chức năng, nhiêm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-8817.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2013-10-31",
+  "files": [
+    {
+      "name": "2013_713 + 714-132_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyrV99pGCNlQ2Cg7bFoR1tnCZ72y5jKBZqYJCe4EwHyOG7pcoL5iPzvCVP4I0PBAq&file_name=2013_713+%2b+714-132_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1812/2013_713---714-132_2013_NĐ-CP.pdf",
+      "sha256": "f7435fa08957648dc349ec6a6e48b94bab7948cbfeaf8db0b1baef8246af1b40",
+      "bytes": 384998,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

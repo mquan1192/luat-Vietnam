@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37624",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-48-2022-nd-cp-37624.htm",
+  "fetched_at": "2026-12-13T13:09:22.050180812Z",
+  "page_sha256": "6f9311afbfc09500a5168621bf7c87deb0a6991cc9d3d1f32ef6e7ca27f7354f",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/07/2022",
+    "Ngày hiệu lực": "26/07/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "48/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-37623.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2022-08-08",
+  "files": [
+    {
+      "name": "2022_655 + 656_48-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRttsXJRaWsRU8q4I5ZMJDR_vQwuURD-Jh48BXCFnwduK1G_ji5iANuiPPJPu_2fLyd9CjId6e8XcJ7Gkj-bGdcA~~&file_name=2022_655+%2b+656_48-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_655 + 656_48-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRttsXJRaWsRU8q4I5ZMJDRwQvKqD1V90p0bAxWgIokJxyxZN0CiK2J18zcGRjuhZJx9gxOvjr2aeFYKVKKaT8iA~~&file_name=2022_655+%2b+656_48-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37624/2022_655---656_48-2022-NĐ-CP.doc",
+      "sha256": "5211b2bacadee466a6dae13dafe100c13004c63bc59c43bf0891e148b66b5197",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

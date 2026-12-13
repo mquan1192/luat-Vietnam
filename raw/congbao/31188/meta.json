@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31188",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-46-2020-nd-cp-31188.htm",
+  "fetched_at": "2026-12-13T13:28:26.937491373Z",
+  "page_sha256": "745fadc9d71a4d985d240ad362c64c299299c8da0a19156aabd58e857f09fe8e",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/2020/NĐ-CP",
+    "Trích yếu": "quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-31187.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2020-04-23",
+  "files": [
+    {
+      "name": "2020_445 + 446_46-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdk7m8OcvxWe00lF9NKPrK9YJwRh9uh5_W599mcgYtghpvwu8d2hBPaDe_mMm5V2sY-nsqWjrOSgMisLQ1vremQ~~&file_name=2020_445+%2b+446_46-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_445 + 446_46-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdk7m8OcvxWe00lF9NKPrK6xGmDNAGmU1nYF3XlDYx429bz2NHRBN5Mqk28fLWQEQUe3Gz1zKDS9iZeVPIzJhbg~~&file_name=2020_445+%2b+446_46-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31188/2020_445---446_46-2020-NĐ-CP.doc",
+      "sha256": "4dadfb4fa9d1dbabc4820bc0b274777e635708434414e6425515fb1e9625a936",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

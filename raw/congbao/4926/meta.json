@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4926",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-155-2012-tt-btc-4926.htm",
+  "fetched_at": "2026-12-13T15:35:08.873206753Z",
+  "page_sha256": "cdccd18fbfad916fbca83a1774e4752d7d298f94323c9159e332deb2d0c3f2ca",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/09/2012",
+    "Ngày hiệu lực": "05/11/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "155/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí Chứng minh nhân dân mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-16849.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2012-10-04",
+  "files": [
+    {
+      "name": "2012_619 + 620-155_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9v8t7jI3NS0UHybzWNpeTupDRIy-uWJlPrFbx7vk7GBWsviQogiQOL6J8a4q0lEOchigCqGtAf79miVawiqhMw~~&file_name=2012_619+%2b+620-155_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4926/2012_619---620-155_2012_TT-BTC.pdf",
+      "sha256": "cb1d8c0556f8e347b9c33d2da0922ca9d7f4c9b575de90340499f9505316fbb1",
+      "bytes": 228400,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

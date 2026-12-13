@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5385",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-152-2013-nd-cp-5385.htm",
+  "fetched_at": "2026-12-13T14:39:55.375624778Z",
+  "page_sha256": "380759ebbacae44945a870feab9cef0d569c98d96a1f956fec218ccf75394676",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/11/2013",
+    "Ngày hiệu lực": "25/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "152/2013/NĐ-CP",
+    "Trích yếu": "quy định về quản lý phương tiện cơ giới do người nước ngoài đưa vào Việt Nam du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-9396.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2013-11-18",
+  "files": [
+    {
+      "name": "2013_797 + 798-152_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kNJbxIjgdOG_4rECx8dAek8BsKQBdrzQjYsoY2hwgfa3S4L70RGWjHqQe8fZmYc&file_name=2013_797+%2b+798-152_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5385/2013_797---798-152_2013_NĐ-CP.pdf",
+      "sha256": "d2e425c49889d986f85c3683c9b2693c6ab525d002db306857ed2b7632981264",
+      "bytes": 382953,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

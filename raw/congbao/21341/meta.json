@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21341",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-150-2016-nd-cp-21341.htm",
+  "fetched_at": "2026-12-13T14:03:34.032407155Z",
+  "page_sha256": "c906f666ec8dba6a5d595601fd717b4c127cdb8f557c5f74e48368d0f3d6325e",
+  "attrs": {
+    "Công báo": "1199+1200",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "15/12/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "150/2016/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11991200-21339.htm",
+  "cong_bao_title": "Công báo số 1199+1200 ngày 2016-11-23",
+  "files": [
+    {
+      "name": "150_2016_NĐ-CP(15855).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZQbJx6FHFmmmHyaV_-JeVPg3tIkmWV7a-cWqxWQWIkrkZ6wFkM9I2nl_lkvrUsad&file_name=150_2016_N%c4%90-CP(15855).pdf",
+      "path": "raw/congbao/21341/150_2016_NĐ-CP-15855-.pdf",
+      "sha256": "b3a4165225a4a021e62bfe12110ef14aec4b30cc638f7e4c23a8f3409698dc2f",
+      "bytes": 388509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

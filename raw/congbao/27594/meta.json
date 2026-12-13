@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27594",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-149-2018-nd-cp-27594.htm",
+  "fetched_at": "2026-12-13T13:39:26.055944602Z",
+  "page_sha256": "80a8fae79d08df1eba8e48b2676d3bbeb0b268a8d165ffbef51e76f657d3635e",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "149/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết khoản 3 Điều 63 của Bộ luật lao động về thực hiện quy chế dân chủ ở cơ sở tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-27593.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2018-11-15",
+  "files": [
+    {
+      "name": "2018_1035 + 1036_149-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO-jANXiv6xgLyhsYS2yR2pP7gmQeFfI-sHY3GCBFQO4mAI3GSUEor50Ag2d9360Uif1adAQJGGKC2lBrrTrEvQ~~&file_name=2018_1035+%2b+1036_149-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1035 + 1036_149-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO-jANXiv6xgLyhsYS2yR2thZgqzOkwOTE2VtPkqVjqbK7kTVYEvMVaw5boH400xmIurrmHKmPgJ8f720EGbG1g~~&file_name=2018_1035+%2b+1036_149-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27594/2018_1035---1036_149-2018-NĐ-CP.doc",
+      "sha256": "5abd2941ff6288c9bcffacd97b875172a1da9c0352cf09c77b67884230bf316f",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6302",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2014-nd-cp-6302.htm",
+  "fetched_at": "2026-12-13T14:53:44.896942853Z",
+  "page_sha256": "9fe31d4bfef378a7d487cc26598d6b30c8141d6fbb5bcf6a3dbe85209aecbe92",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "10/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Luật giáo dục quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-6301.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2014-03-12",
+  "files": [
+    {
+      "name": "2014_303 + 304-13_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVxOqBD0rKzw3M_XazbphXfpqX4d-nx1eFrpKXvUBRsweiBejZDHw8J9O3cJez5Mo&file_name=2014_303+%2b+304-13_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6302/2014_303---304-13_2014_NĐ-CP.pdf",
+      "sha256": "302dc47efc8ec76ebef30a0b75a80a14582efb927d8dce52ee1d49c79b1a0496",
+      "bytes": 354746,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

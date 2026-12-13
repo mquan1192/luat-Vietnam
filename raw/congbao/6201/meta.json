@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6201",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2013-nd-cp-6201.htm",
+  "fetched_at": "2026-12-13T15:04:54.907775502Z",
+  "page_sha256": "2324ff6ef4b234673c0247cc878a9fa9f4ccf0b4c273c1f3eed59b608f2619ce",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/10/2013",
+    "Ngày hiệu lực": "28/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "123/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-8799.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2013-10-28",
+  "files": [
+    {
+      "name": "2013_707 + 708-123_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS6H7jTM2TF23LRXr02EYfqJ7P4xCA_QI0P2oVuApTlEoGMSlF8-h7m8nQBrw3tC3&file_name=2013_707+%2b+708-123_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6201/2013_707---708-123_2013_NĐ-CP.pdf",
+      "sha256": "ee5b31cda0223d3dbe4c8d7e632aaee74c5bf77c47096cb97b2cb22e25010926",
+      "bytes": 489926,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

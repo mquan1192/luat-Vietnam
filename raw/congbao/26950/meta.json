@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26950",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2018-nd-cp-26950.htm",
+  "fetched_at": "2026-12-13T13:41:31.942355770Z",
+  "page_sha256": "6bb10b8f7e06236dcd4c60399f56b04503c7fda2bd630221bb0268ead04ee2aa",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/07/2018",
+    "Ngày hiệu lực": "20/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "98/2018/NĐ-CP",
+    "Trích yếu": "về chính sách khuyến khích phát triển hợp tác, liên kết trong sản xuất và tiêu thụ sản phẩm nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-26948.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2018-07-25",
+  "files": [
+    {
+      "name": "2018_801 + 802_98-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJezriFfvwXIfqSB-hMl1xaXv-hOev0UKx6TsQnKiVLON1ecwVKe5-o4vmkKDublBWwXEp0P7QleR0v6Tq155wQ~~&file_name=2018_801+%2b+802_98-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_801 + 802_98-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJezriFfvwXIfqSB-hMl1xc3IRP47avPdJlmZ5A6xVmAQFDGAeRXZl3FceBqBrUbsHZfEROL7IauB4KmPNYpAbQ~~&file_name=2018_801+%2b+802_98-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26950/2018_801---802_98-2018-NĐ-CP.doc",
+      "sha256": "d226c4b1a2066fec610135013769c33d0cda42f0cd76263b0e312f61bc0403eb",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

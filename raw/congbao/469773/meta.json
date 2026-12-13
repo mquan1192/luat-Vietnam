@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469773",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-211-2026-nd-cp-469773.htm",
+  "fetched_at": "2026-12-13T12:15:33.729190049Z",
+  "page_sha256": "8463c96ff26f28e7222a2c982ba84134396122ab87a0d3578fed2c11d923505c",
+  "attrs": {
+    "Công báo": "353",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/06/2026",
+    "Ngày hiệu lực": "05/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "211/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính về chăn nuôi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-47273.htm",
+  "cong_bao_title": "Công báo số 353 ngày 2026-06-28",
+  "files": [
+    {
+      "name": "2026_353_211/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqfVSZIszfHy16jkNSL9dHRwemlj1NxN1_MPUy9G-ulDlO8G0HVbocl2R9rgYjxX8Vv4YdT6-gLhfaWlxotgyNA~~&file_name=2026_353_211%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469773/2026_353_211-2026-NĐ-CP.docx",
+      "sha256": "c454ec53e24ddf4567d4f3ab936c0c4fdb468f3da16a770dab56572e0cafad3a",
+      "bytes": 89826,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_353_211/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqfVSZIszfHy16jkNSL9dHSj9jHGtsTC04cfTJrxQBdVoglH6wZtbRqG0BOJ8QATMobmUjW-RGdiqwPqIgf2ZsA~~&file_name=2026_353_211%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

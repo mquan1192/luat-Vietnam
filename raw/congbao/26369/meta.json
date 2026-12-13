@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26369",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2018-nd-cp-26369.htm",
+  "fetched_at": "2026-12-13T13:43:39.596202217Z",
+  "page_sha256": "4ae1ecf16144db6bcac49153592a1cda2f98b4f2ecb56cd427452b66ee618e29",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/05/2018",
+    "Ngày hiệu lực": "02/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "62/2018/NĐ-CP",
+    "Trích yếu": "quy định về hỗ trợ kinh phí sử dụng sản phẩm, dịch vụ công ích thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-26368.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2018-05-18",
+  "files": [
+    {
+      "name": "2018_585 + 586_62-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4UZPPhbxXuRMYaPxAITGalzMtq72EzB0uhyqmZAeephgucYme8RzdmobtSusaDs89-pb2VDahNPhHGX8Gz6Nuw~~&file_name=2018_585+%2b+586_62-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_585 + 586_62-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4UZPPhbxXuRMYaPxAITGalE7yyxF_bR5d6TNqcEklNjdtwSdBduhnaZQ-u5LG5JaYAiNVVMEETEb33tOy0CxmQ~~&file_name=2018_585+%2b+586_62-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26369/2018_585---586_62-2018-NĐ-CP.doc",
+      "sha256": "58dd0ab12f1517d134f0562aec0cda35f00b91c06274c519c9e1bd8700ba6511",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

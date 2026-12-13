@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33438",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2021-nd-cp-33438.htm",
+  "fetched_at": "2026-12-13T13:20:09.250843818Z",
+  "page_sha256": "100c6889200081c5d7835abdf80aae7397acaf60c97ef355f00371c83381ea8c",
+  "attrs": {
+    "Công báo": "465 + 466 , 467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/03/2021",
+    "Ngày hiệu lực": "25/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 134/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-33437.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2021-03-24",
+  "files": [
+    {
+      "name": "2021_465 + 466_18-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxY1jWjUU_mUpcM_TqDa-5uHTbFLlI7VyoFNl95OFZLcQYfKGgEqH_OpurcdRGW75mq_-Wc8v2molssSz5Tamg~~&file_name=2021_465+%2b+466_18-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_465 + 466_18-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxY1jWjUU_mUpcM_TqDa-1JoN37ey5gYwK_VIZehUff5iArpCc6lqbOrrofUBFkdf0qDpyPgmhbjbPuTRwaqeA~~&file_name=2021_465+%2b+466_18-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33438/2021_465---466_18-2021-NĐ-CP.doc",
+      "sha256": "32229a485751b6a0e824cd0faafba04d2ff1162cb7b6cc5a40f83dbd5c6a9c23",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_467 + 468_18-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxY1jWjUU_mUpcM_TqDa-z4FrFJBmB1Re0zRGx_JlnYPeUyd6w5Czrjy_HfBdt91QOosh92QFG487JP4DSddjA~~&file_name=2021_467+%2b+468_18-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_467 + 468_18-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxY1jWjUU_mUpcM_TqDa-65KKMTbMX7YTQU5A7XfLiukVcPtRaPJQKE_7-GPR5kNAfR-V-TWfrqb9OLvcACNow~~&file_name=2021_467+%2b+468_18-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33438/2021_467---468_18-2021-NĐ-CP.doc",
+      "sha256": "44626fdc10b1400491c13dc805f551fabaac5e614853bd9ae2d695b7000da7d2",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    }
+  ]
+}

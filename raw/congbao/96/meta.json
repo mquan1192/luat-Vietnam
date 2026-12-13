@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "96",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2012-nd-cp-96.htm",
+  "fetched_at": "2026-12-13T13:55:59.151664669Z",
+  "page_sha256": "8946f8a72cca5e1f8b75ba9fb8218ccfc40adad9e7ea11bec8d02aae00b5a00b",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "25/12/2012",
+    "Ngày hiệu lực": "19/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "108/2012/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học và Công nghệ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-108_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKh9lI6DqGqNBypwA2Cec9WLtbzHEI2FvC4I42pM07ktpL5Sx0HmEnGejQrBRPDtq&file_name=2013_03+%2b+04-108_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/96/2013_03---04-108_2012_NĐ-CP.pdf",
+      "sha256": "4588271d5f0824b628220f3ea8d02a40c29335eeb8ed1384f895d94a47e096ab",
+      "bytes": 230627,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

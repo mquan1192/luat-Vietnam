@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45362",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-171-2025-nd-cp-45362.htm",
+  "fetched_at": "2026-12-13T12:37:05.859187429Z",
+  "page_sha256": "db3b89960c1f151685232b468db1edd0a803c54f9caeeed89d7e1c6283d2290f",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "171/2025/NĐ-CP",
+    "Trích yếu": "quy định về đào tạo, bồi dưỡng công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-45360.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2025-07-15",
+  "files": [
+    {
+      "name": "2025_891 + 892_171-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKiwUhWmkmMrLHH13HOiAnr-peNkhnPOJUGsu_qVlqfD6DSpnnFoIMOQx4qSw_lwtyb-WGdzxD5eIE-1rHIVJ7A~~&file_name=2025_891+%2b+892_171-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_891 + 892_171-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKiwUhWmkmMrLHH13HOiAng3mcbfH_08w-q606TQ-hMtvtYxcHjvmdavqH6foMRZLzIXCcT3U6hFXhI-3_pfitw~~&file_name=2025_891+%2b+892_171-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45362/2025_891---892_171-2025-NĐ-CP.doc",
+      "sha256": "42f56fa508b64dec960a558b8077634c60a8476daf3e30ffeae72751d5193ea7",
+      "bytes": 229888,
+      "content_type": "application/msword"
+    }
+  ]
+}

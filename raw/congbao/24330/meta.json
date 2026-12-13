@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24330",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2017-tt-btc-24330.htm",
+  "fetched_at": "2026-12-13T13:57:21.364839766Z",
+  "page_sha256": "df6f55a14412c8ad880c9b9f5a1f98cb4b6ec5cbfb0b73c1f07280cae6f6eab9",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "67/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện điều chỉnh mức lương cơ sở theo Nghị định số 47/2017/NĐ-CP ngày 24 tháng 4 năm 2017 của Chính phủ và điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc theo Nghị định số 76/2017/NĐ-CP ngày 30 tháng 6 năm 2017 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-24329.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_555 + 556_67-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB72BXkYVOQA97fyGpuTFsTcJbYU1Rsp2Hj4CqMhRe5iyU4TmYgefh-Eh1XA-Qh_NGCwus1zQbNghw3gd84bU6Q~~&file_name=2017_555+%2b+556_67-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_555 + 556_67-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB72BXkYVOQA97fyGpuTFscDyy0qpVSzdUNM0dVDdGlILICSsOaeL6i1bqh3N1G-xKhbvSF1eHBlfk5PLkm_y_g~~&file_name=2017_555+%2b+556_67-2017-TT-BTC.doc",
+      "path": "raw/congbao/24330/2017_555---556_67-2017-TT-BTC.doc",
+      "sha256": "65354556ff7aa1005395590b5feccd694469c34b009c6898bfac3cdb250b16ea",
+      "bytes": 1916928,
+      "content_type": "application/msword"
+    }
+  ]
+}

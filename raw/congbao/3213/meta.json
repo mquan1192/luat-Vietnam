@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3213",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2014-nd-cp-3213.htm",
+  "fetched_at": "2026-12-13T14:40:26.187086925Z",
+  "page_sha256": "57bbf61544ca1abd38e115e8638afaf0291a523c08d417752d7e39818751de3f",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/12/2014",
+    "Ngày hiệu lực": "16/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "124/2014/NĐ-CP",
+    "Trích yếu": "sửa đổi Khoản 6 Điều 31 Nghị định số 73/2012/NĐ-CP ngày 26 tháng 9 năm 2012 của Chính phủ quy định về hợp tác, đầu tư của nước ngoài trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-3210.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2015-01-10",
+  "files": [
+    {
+      "name": "2015_41 + 42-124_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ1BDZg-9sdJ0cLxy5sd2Q9wKwwZwGZcua-dECdcAvCl4Ht-rV_3rGM6m1BAAsUUv&file_name=2015_41+%2b+42-124_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3213/2015_41---42-124_2014_NĐ-CP.pdf",
+      "sha256": "17796b49da734171e388f11a36831bff42810080f0897c5570198623e75a9254",
+      "bytes": 267226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

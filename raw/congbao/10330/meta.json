@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10330",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-47-2014-nd-cp-10330.htm",
+  "fetched_at": "2026-12-13T14:01:10.161950116Z",
+  "page_sha256": "5ab8620cbb736537aed4456ea4c4bc0364c43729638a9dd192d946088010dd61",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/2014/NĐ-CP",
+    "Trích yếu": "quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-10327.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2014-06-05",
+  "files": [
+    {
+      "name": "2014_563 + 564-47_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJ3y5Pm5B5iBw0kjo8Vw8fBYUw4bYVJtweCF4ILYObi2JlQxYBTpcw7S2rD7cPBH&file_name=2014_563+%2b+564-47_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10330/2014_563---564-47_2014_NĐ-CP.pdf",
+      "sha256": "706d20b3cc7bc1c0d9cceeafbd7f68d9783b6b143bc78b45c54f183f25d4ca71",
+      "bytes": 535335,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

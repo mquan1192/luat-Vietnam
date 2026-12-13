@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20313",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2016-nd-cp-20313.htm",
+  "fetched_at": "2026-12-13T14:25:12.897141640Z",
+  "page_sha256": "04c3aa3272e0443465ccfeddad95f1c7bf0cba97e953c34809887f676ddb59ba",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "84/2016/NĐ-CP",
+    "Trích yếu": "về tiêu chuẩn, điều kiện đối với kiểm toán viên hành nghề, tổ chức kiểm toán được chấp thuận kiểm toán cho đơn vị có lợi ích công chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-20308.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "84_2016_NĐ-CP(14899).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKL3U_Nv3EhFcKDsdGfGVeMYXtZ0O10ifR4IAR-mymvMYW3B7Efk8ZKUAghT6WWE&file_name=84_2016_N%c4%90-CP(14899).pdf",
+      "path": "raw/congbao/20313/84_2016_NĐ-CP-14899-.pdf",
+      "sha256": "724a766aad9780265e8abd32313aa0d8ed7ab25c7e056d7d3baa5795172c0dcc",
+      "bytes": 324932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

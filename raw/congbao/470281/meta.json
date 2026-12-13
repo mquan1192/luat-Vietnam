@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470281",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-314-2026-nd-cp-470281.htm",
+  "fetched_at": "2026-12-13T12:10:41.804239796Z",
+  "page_sha256": "fd4cf229bce2ba2526745a98e66f1518806a0adb145242dade7bf7975cdd1aa7",
+  "attrs": {
+    "Công báo": "479",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/08/2026",
+    "Ngày hiệu lực": "25/09/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "314/2026/NĐ-CP",
+    "Trích yếu": "Quy định hoạt động của sàn dữ liệu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-47417.htm",
+  "cong_bao_title": "Công báo số 479 ngày 2026-08-25",
+  "files": [
+    {
+      "name": "2026_479_314/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw37S5GyqIfn69plcZ0y_W5GBDmlkXbGMFVHAZfKIWKPpVQBigjkXE-QpSKPLMB2pjJwqUlqpOSJQ9u5yE7LORKA~~&file_name=2026_479_314%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470281/2026_479_314-2026-NĐ-CP.docx",
+      "sha256": "69457491b362dd9b6158567a0e20fba91fb9949b3306d7fb9555685a0fb1e658",
+      "bytes": 94076,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_479_314/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw37S5GyqIfn69plcZ0y_W5MQ6zukdSddtQgPneGtJTYUNefx4lfIvhk3_PdqbbuoDLLTLUiXuA501jj12mfpn7A~~&file_name=2026_479_314%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

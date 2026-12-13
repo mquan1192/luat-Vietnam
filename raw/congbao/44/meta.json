@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "44",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2011-nd-cp-44.htm",
+  "fetched_at": "2026-12-13T15:26:11.384424148Z",
+  "page_sha256": "f06f4722b58d4af16b227009a591781b2a6dec2519510fd3a4ddce3d2d601027",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "05/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "34/2011/NĐ-CP",
+    "Trích yếu": "quy định về xử lý kỷ luật đối với công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-10572.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2011-05-31",
+  "files": [
+    {
+      "name": "2011_345 + 346-34_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe86KUn1wpTo46VcHiChR6WFWgQBug0De2LIfN3Yz3xBVGGECc5qMClfX0s-v1FVd&file_name=2011_345+%2b+346-34_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/44/2011_345---346-34_2011_NĐ-CP.pdf",
+      "sha256": "b86095087e641b27599ad7fabba420b80daf5850cfe5171f4d1524c61d749e35",
+      "bytes": 324606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

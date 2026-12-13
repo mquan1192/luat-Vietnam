@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4762",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-07-2014-nd-cp-4762.htm",
+  "fetched_at": "2026-12-13T14:54:18.332665085Z",
+  "page_sha256": "8a4300265d5a943dcca75ed4ac3714ffaf79c9dd2f7668b886f1ec870a62cdc7",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "25/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2014/NĐ-CP",
+    "Trích yếu": "quy định tổ chức, nhiệm vụ, quyền hạn và quan hệ phối hợp của Ban Chỉ đạo phòng, chống khủng bố các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-4760.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2014-02-17",
+  "files": [
+    {
+      "name": "2014_207 + 208-07_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUJTwcGPWDgUQFCyu8OGThgiL6-38Tc3U2Q2z5m5t6Z4hWD4UYwPOgroSE54Ozk0S&file_name=2014_207+%2b+208-07_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4762/2014_207---208-07_2014_NĐ-CP.pdf",
+      "sha256": "5c2e534e72e7b2cf0d02bf12638168df6d5ac3a0978a5bcb40ac06a03951640b",
+      "bytes": 326397,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

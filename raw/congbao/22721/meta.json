@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22721",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2017-tt-btp-22721.htm",
+  "fetched_at": "2026-12-13T15:05:51.188898509Z",
+  "page_sha256": "8e5a766eb09780b7e3e1055fe31ffd9f8eecbe4e3b94f3ea71ecc37f7480fd55",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/04/2017",
+    "Ngày hiệu lực": "28/05/2017",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "04/2017/TT-BTP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tư pháp ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-22712.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2017-04-28",
+  "files": [
+    {
+      "name": "04_2017_TT-BTP(17305).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqN12kLHOlt-2fyziQ8eK5aRrh8F2VpZxU0Urej7Zkqo6pV5HU-HXHfwjptGxYXMC&file_name=04_2017_TT-BTP(17305).pdf",
+      "path": "raw/congbao/22721/04_2017_TT-BTP-17305-.pdf",
+      "sha256": "539ed04af2549534ee9566b735beac46caf73e0b6d87306b33ed4d67ff1ae974",
+      "bytes": 289687,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

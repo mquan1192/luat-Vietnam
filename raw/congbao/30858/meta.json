@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30858",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2020-nd-cp-30858.htm",
+  "fetched_at": "2026-12-13T13:29:03.419493280Z",
+  "page_sha256": "31e4bff0dad060edba1d281176e0c787d8f974d21bd3873f2dacc69a60b96d10",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2020/NĐ-CP",
+    "Trích yếu": "về công tác văn thư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-30857.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2020-03-17",
+  "files": [
+    {
+      "name": "2020_283 + 284_30-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzeMgo69gJDESflr-_x7591-A8whg37JDzYSIK-EHyP5LjBOnUK2Q028EU9hHTpddZip6U6kFx1QKgzy_f9Y45Q~~&file_name=2020_283+%2b+284_30-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_283 + 284_30-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzeMgo69gJDESflr-_x7593QJ3grXYol7ARJtP35A28LjHBAejrgGIaE4BerlbLUzDIzEgZyuf_y0IP-0ef0-gA~~&file_name=2020_283+%2b+284_30-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30858/2020_283---284_30-2020-NĐ-CP.doc",
+      "sha256": "22f381fd3ba74599ef4d3a5756dbb4c210e6a76411a39865c05cfe0adb48830f",
+      "bytes": 2080768,
+      "content_type": "application/msword"
+    }
+  ]
+}

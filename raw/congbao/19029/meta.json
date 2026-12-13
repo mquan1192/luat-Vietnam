@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19029",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2016-nd-cp-19029.htm",
+  "fetched_at": "2026-12-13T13:45:29.699231132Z",
+  "page_sha256": "a79e1c8e67bcdd789bfd37f7f5d8485bd7bcdade5a8d9c76dc98a7090f2853bb",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "20/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/2016/NĐ-CP",
+    "Trích yếu": "quy định về cơ quan thuộc Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-19028.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2016-02-15",
+  "files": [
+    {
+      "name": "10_2016_NĐ-CP(13610).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnovCtaFVsVqvrPYMpCub2_Xh41Ck-GjjNUXH5YgB5WVin0azMlSxXkMQfeHcD3Mx&file_name=10_2016_N%c4%90-CP(13610).pdf",
+      "path": "raw/congbao/19029/10_2016_NĐ-CP-13610-.pdf",
+      "sha256": "036f1a4c8d2ce0c7b90396ec131b009faada3106c4d1356497838f8eb9d73292",
+      "bytes": 297953,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

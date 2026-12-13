@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "664",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2010-nd-cp-664.htm",
+  "fetched_at": "2026-12-13T14:05:23.196043105Z",
+  "page_sha256": "81055c0f49a0d0d42011307ad1cbee606a09493005b216ad3618631cff41c2d5",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/08/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "87/2010/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Thuế xuất khẩu, Thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-2032.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2010-08-25",
+  "files": [
+    {
+      "name": "2010_503 + 504-87_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCXW1F5HhOfzg-PqWYeYhoJscM5JuT7MSUzb3XlJFS2_-c8q1uBYBWlihF-p2f2wx&file_name=2010_503+%2b+504-87_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/664/2010_503---504-87_2010_NĐ-CP.pdf",
+      "sha256": "190831fd06cc2e9cf5cda5b4090113ed11ccb0e791ffbc99186b252f35c67a16",
+      "bytes": 392418,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

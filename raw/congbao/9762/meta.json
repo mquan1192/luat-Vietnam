@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9762",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-587-qd-ttg-9762.htm",
+  "fetched_at": "2026-12-13T14:59:14.416170014Z",
+  "page_sha256": "29525f130153e4bc55070c21458f60a89b0641bec915335a64f8efc8cd0d5408",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/04/2011",
+    "Ngày hiệu lực": "21/04/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "587/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Hóa chất Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-9754.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2011-05-06",
+  "files": [
+    {
+      "name": "2011_243 + 244-587_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiFEJS3F0FtSU18wNFNGvo7-qNzyF0q9-b2Wew6wSBpS2qwCn2Tx-truIwWxhAhKk&file_name=2011_243+%2b+244-587_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9762/2011_243---244-587_QĐ-TTg.pdf",
+      "sha256": "b7fc9c4e35cb304ea6fd8dd857c97ccf262ab30b46439a7ea139fcc9621b43da",
+      "bytes": 582394,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

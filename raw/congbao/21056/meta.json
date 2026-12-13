@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-139-2016-nd-cp-21056.htm",
+  "fetched_at": "2026-12-13T14:04:49.687028705Z",
+  "page_sha256": "a0bfe3045c460cff629d77b55498cd5442a3ac930d8791edbc93a07beb97c71e",
+  "attrs": {
+    "Công báo": "1109+1110",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "139/2016/NĐ-CP",
+    "Trích yếu": "quy định về lệ phí môn bài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11091110-21053.htm",
+  "cong_bao_title": "Công báo số 1109+1110 ngày 2016-10-14",
+  "files": [
+    {
+      "name": "139_2016_NĐ-CP(15591).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWWU18Gt6645BpCyxHIXotZAGGNVr5EsHR9UlwNUCs72Bl19fUko6Ou8NKcDSQp3d&file_name=139_2016_N%c4%90-CP(15591).pdf",
+      "path": "raw/congbao/21056/139_2016_NĐ-CP-15591-.pdf",
+      "sha256": "0cc84dd53016e1005cad17ab9096b2114dca9e35b80e6856714082a1105879f8",
+      "bytes": 306671,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

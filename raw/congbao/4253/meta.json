@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4253",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-195-2013-nd-cp-4253.htm",
+  "fetched_at": "2026-12-13T14:58:50.092089444Z",
+  "page_sha256": "7c4358d8e1b520e4f98807df79976325eec7ad64084cc872d4f3cd7261cd21f8",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "195/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật xuất bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-5544.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2014-02-25",
+  "files": [
+    {
+      "name": "2014_225 + 226-195_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMp_mAopjmXoZfvKMeWWxfsr9iJckcNKd-Sg_J0N2c46KxUoSLtJWKaP3DqesEHEJ&file_name=2014_225+%2b+226-195_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4253/2014_225---226-195_2013_NĐ-CP.pdf",
+      "sha256": "a0b5d8399f2323f21c3189ee0a46a09672a84c90715d221520be1a948e2852af",
+      "bytes": 411878,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

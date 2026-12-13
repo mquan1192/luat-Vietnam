@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31601",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2020-nd-cp-31601.htm",
+  "fetched_at": "2026-12-13T13:26:10.808657360Z",
+  "page_sha256": "42a09cb3f926bd001baf10348fa63467c539ef7e6c910c50ab717da7f43f2d17",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật sửa đổi, bổ sung một số điều của Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-31596.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_671 + 672_75-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW8Z8cJ20D_nL90oFuh4ocK2bdB8cE4UnB0rLUff3Kz-tjXB4hIiRk_YI_tndvlUHZ5Zv9lO1QaZFqsycuCzEpw~~&file_name=2020_671+%2b+672_75-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_671 + 672_75-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW8Z8cJ20D_nL90oFuh4ocDr8WQ0lAkD5mlWOjSvyWfJgF2luLjvWmj-NXOKO-k384GjnfnXSkf0XLj1zrdV8aQ~~&file_name=2020_671+%2b+672_75-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31601/2020_671---672_75-2020-NĐ-CP.doc",
+      "sha256": "1642da5ef2e5884ca5322a77494334e2c2087968f4df76eed0295c78dfe9ffba",
+      "bytes": 472576,
+      "content_type": "application/msword"
+    }
+  ]
+}

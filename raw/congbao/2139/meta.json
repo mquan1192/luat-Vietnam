@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2139",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2013-nd-cp-2139.htm",
+  "fetched_at": "2026-12-13T14:29:07.718266686Z",
+  "page_sha256": "ab60666ea959efe0276c3a06023aa3335144f58a4e79013a0db11bdae2688e83",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/02/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2013/NĐ-CP",
+    "Trích yếu": "về rà soát, hệ thống hóa văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-2135.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2013-02-18",
+  "files": [
+    {
+      "name": "2013_111 + 112-16_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfhiCA63Sp3EEi1JoZd5RC8DoRoeHERrqEvI9CV6QG9GFIaEplqQ-I5gfV3jw2tgV&file_name=2013_111+%2b+112-16_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2139/2013_111---112-16_2013_NĐ-CP.pdf",
+      "sha256": "8e4eddca3e1884f7f7573a36f6e6a557ca2c2d831f8af8df7b4d24c4f5ac5be6",
+      "bytes": 328811,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

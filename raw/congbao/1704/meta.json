@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1704",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2013-nd-cp-1704.htm",
+  "fetched_at": "2026-12-13T14:39:03.248396392Z",
+  "page_sha256": "8c2036ec5dc8ac4c0fa9c6bf25db3fe92aa14e89b3611ecff79f9e7fb15f940e",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "147/2013/NĐ-CP",
+    "Trích yếu": "về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-9236.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_785 + 786-147_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGNuPcTuKnq-696radAYeckQ43SdfM9GVVtL4tl3osbEFw_0d-nsU43nTRtePhqeO&file_name=2013_785+%2b+786-147_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1704/2013_785---786-147_2013_NĐ-CP.pdf",
+      "sha256": "c28c312398d47df320611fdb7545d0304b749b1a6167f95f871181959e3c8102",
+      "bytes": 508414,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

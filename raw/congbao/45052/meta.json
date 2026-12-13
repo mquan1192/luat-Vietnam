@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45052",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2025-nd-cp-45052.htm",
+  "fetched_at": "2026-12-13T12:39:41.756690195Z",
+  "page_sha256": "5531170cae22c20f2d0274082f3aa950beb577700012483ef2b9bbde9516930e",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "11/06/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "123/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về thiết kế kỹ thuật tổng thể và cơ chế đặc thù cho một số dự án đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-45049.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2025-06-23",
+  "files": [
+    {
+      "name": "2025_773 + 774_123-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmAfq99O4icYeqR8hQ0BHWt6YyCVDAs9YKV1Wamq0fpoIep6td2zWL5limWu04SZYJbrvp3XI-uFO69Z1qD6iTw~~&file_name=2025_773+%2b+774_123-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_773 + 774_123-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmAfq99O4icYeqR8hQ0BHWmyj9N1CZx73tjYBgz_JkbATGVdVMq8Ax0jCVMDPNrruV0rm9sTIV6tUn58tv84gRA~~&file_name=2025_773+%2b+774_123-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45052/2025_773---774_123-2025-NĐ-CP.doc",
+      "sha256": "ba482d0ce85d015e90553449e29c0e6da6c7113f7a08accbdbc9eb3d08646ae1",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

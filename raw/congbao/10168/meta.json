@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10168",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-19-2012-nd-cp-10168.htm",
+  "fetched_at": "2026-12-13T15:00:00.091971476Z",
+  "page_sha256": "2236e3fe62223b5d8d2e805392cdfde3e28ab2f5f1c2b64dfa6b1ae18c3b2478",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "19/2012/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực bảo vệ quyền lợi người tiêu dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-15188.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2012-03-31",
+  "files": [
+    {
+      "name": "2012_275 + 276-19_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT0A6CciTmiGyK_gVOvlSWJNq5KACJA1z1k-wvEnp2es36hWhMervXYiKYlqbcv7N&file_name=2012_275+%2b+276-19_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10168/2012_275---276-19_2012_NĐ-CP.pdf",
+      "sha256": "96b803469a1ca167ba4790e0b4159752e9f45f95b28a517b4d3f7fe220500861",
+      "bytes": 465078,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

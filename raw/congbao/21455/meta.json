@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21455",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-250-2016-tt-btc-21455.htm",
+  "fetched_at": "2026-12-13T14:03:29.632045232Z",
+  "page_sha256": "12874236d82d4fed99afe96d2125c7442c3d3da4bc56d92e8e3aa25f9b5fd2db",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "250/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "250_2016_TT-BTC(15975).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3L9iLL433MzbKcphdbM2wBDGGe8okQJtVaj8cfllGftfuuxnTJerShh9VVS-J7Jv&file_name=250_2016_TT-BTC(15975).pdf",
+      "path": "raw/congbao/21455/250_2016_TT-BTC-15975-.pdf",
+      "sha256": "dab6b4856310fe75dcd8c59456b71979a417e8599a0a43efcbfa7c6af94db0d1",
+      "bytes": 359792,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

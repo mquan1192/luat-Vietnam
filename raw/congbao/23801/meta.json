@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23801",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2017-nd-cp-23801.htm",
+  "fetched_at": "2026-12-13T13:56:08.015519557Z",
+  "page_sha256": "02e0cb528a039d8d9e038ebea994d6290da9295d12d7388222247ac83cdad482",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "55/2017/NĐ-CP",
+    "Trích yếu": "quản lý nuôi, chế biến và xuất khẩu sản phẩm cá Tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-23800.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_381 + 382_55-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy87FAQhMQuM9lmXSNdxQEjDkJXFQzo6xLbMTnsnq1D84jsp_C5rikqf14gFLHJnvD_NPeeDPNXKP5hEMBgAaGw~~&file_name=2017_381+%2b+382_55-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_381 + 382_55-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy87FAQhMQuM9lmXSNdxQEuGhReclaI0MAlipXmuzwR7SxDXvQcgXGdJUQydX07ghR7m4_8B3S4ddGgehuRhzRA~~&file_name=2017_381+%2b+382_55-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23801/2017_381---382_55-2017-NĐ-CP.doc",
+      "sha256": "e81121eb744a960eb70991fb66943749b9aa771401f11f434156bf6250a88835",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

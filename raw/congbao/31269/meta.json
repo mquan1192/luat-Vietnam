@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31269",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2020-nd-cp-31269.htm",
+  "fetched_at": "2026-12-13T13:28:23.117442551Z",
+  "page_sha256": "0d89c66fde2b132126d138d41c2e650a3eb4b3484c97f2571a86aa8610088d08",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/04/2020",
+    "Ngày hiệu lực": "15/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật Thi hành án hình sự về tái hòa nhập cộng đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-31268.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2020-04-29",
+  "files": [
+    {
+      "name": "2020_567 + 568_49-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgj_MPQnrlnUmpVU7HDQ5CTm4YtPsWzTmlXJOt8mlkwOWoORet8Pg7XOIL4dat_Ecd96cPJob4tDxmhecUw1F5g~~&file_name=2020_567+%2b+568_49-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_567 + 568_49-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgj_MPQnrlnUmpVU7HDQ5CV6tFLQnjAR-Q9outLln2aNI5WaGfYHRQmcSHDQUn-VxBSuBqb2yFGSlMDmRNCDyEQ~~&file_name=2020_567+%2b+568_49-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31269/2020_567---568_49-2020-NĐ-CP.doc",
+      "sha256": "ac2bfa31b3b7911ee1d0c1795c62258f9d84ad66f80b7bacf9896dc094464e77",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468876",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2026-nd-cp-468876.htm",
+  "fetched_at": "2026-12-13T12:23:42.154958167Z",
+  "page_sha256": "263781e31308b502f675f47a439f68db37038f2fc73f355a0e0b7ca8b7c0a45a",
+  "attrs": {
+    "Công báo": "100",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/01/2026",
+    "Ngày hiệu lực": "26/01/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "43/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực bảo tồn thiên nhiên và đa dạng sinh học"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/100-46998.htm",
+  "cong_bao_title": "Công báo số 100 ngày 2026-02-11",
+  "files": [
+    {
+      "name": "2026_100_43/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwk-kudznmj6KrHEgBZoRZrfApoHFCR4qaY8lKegVA1oL79qo6P2TVW0cW96C6GAty&file_name=2026_100_43%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468876/2026_100_43-2026-NĐ-CP.docx",
+      "sha256": "f20de72bfef14876ac5a17d68d3c16baf2630b9185890decf97fc88c5c3f91f5",
+      "bytes": 366263,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_100_43/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwGUnGDa9XOaOy6ApyJhbpv-SGx7APCSBy8s9CBvkXRAcNH0NstKd_DieJBWdQU751&file_name=2026_100_43%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

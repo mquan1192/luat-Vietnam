@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1963",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-84-2010-nd-cp-1963.htm",
+  "fetched_at": "2026-12-13T15:22:24.592495776Z",
+  "page_sha256": "085b6cdc7f39a6b4488f2946e8170b7518ef67ef75fd009d021befcb6e24d4f6",
+  "attrs": {
+    "Công báo": "491+ 492",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/08/2010",
+    "Ngày hiệu lực": "20/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "84/2010/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 14/2007/NĐ-CP ngày 19 tháng 01 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật Chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-1953.htm",
+  "cong_bao_title": "Công báo số 491+ 492 ngày 2010-08-16",
+  "files": [
+    {
+      "name": "2010_491+ 492-84_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkE4q41GLHQ3aPxvJzwdL82OQ8IdmRhx_iOpUXEnbGQhVgLQL97h27G6n250uWG3_&file_name=2010_491%2b+492-84_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1963/2010_491--492-84_2010_NĐ-CP.pdf",
+      "sha256": "8a5c755999e493b505546f32893924e3cd0211085c15473c86dd9ed697067401",
+      "bytes": 334483,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

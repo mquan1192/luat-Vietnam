@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3815",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-3815.htm",
+  "fetched_at": "2026-12-13T14:52:27.455157724Z",
+  "page_sha256": "8e77061e1660849bb2504317259e69c3119c25638288a30a0cc92d10f9268faf",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 12 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-3812.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2015-01-13",
+  "files": [
+    {
+      "name": "2015_51 + 52-101_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDTqVm7rhwxB-ls7n-LFMDxgH5cfKQWJ2IVlNoB53SQ65so2BgjzZ2YpyT2jBEplg&file_name=2015_51+%2b+52-101_NQ-CP.pdf",
+      "path": "raw/congbao/3815/2015_51---52-101_NQ-CP.pdf",
+      "sha256": "09c656456df1d1190062245979c6e7782f69b653642dfe1518b6867a5bff2dd5",
+      "bytes": 343629,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11871",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2011-nd-cp-11871.htm",
+  "fetched_at": "2026-12-13T15:28:29.670851376Z",
+  "page_sha256": "ba33b2dea421d1c633595426591c2bffd8e8cf4fecd721127c124da87a64a0b6",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/07/2011",
+    "Ngày hiệu lực": "25/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/2011/NĐ-CP",
+    "Trích yếu": "về thành lập thành phố thuộc tỉnh, thị xã, quận, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-11870.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2011-08-10",
+  "files": [
+    {
+      "name": "2011_447 + 448-62_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLb0FYdtx2sGeVDjUGtpgj_YyPhZ5N-FLELjfu4H6zu3fq7X7vOSfQwApHvjq7Kx&file_name=2011_447+%2b+448-62_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11871/2011_447---448-62_2011_NĐ-CP.pdf",
+      "sha256": "2c7ace066d4476448dd65748223a6b16fb85aa8665f0aa805e87a5fcdefe6969",
+      "bytes": 305977,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

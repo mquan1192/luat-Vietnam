@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46860",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-326-2025-nd-cp-46860.htm",
+  "fetched_at": "2026-12-13T12:27:26.934678320Z",
+  "page_sha256": "c7c3505f5c87d88d373e7da72a38b513f65368d96e9bf3251b4a954877e1eb69",
+  "attrs": {
+    "Công báo": "1743 + 1744",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/12/2025",
+    "Ngày hiệu lực": "18/12/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "326/2025/NĐ-CP",
+    "Trích yếu": "về đất đai và môi trường trong Trung tâm tài chính quốc tế tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1743-1744-46858.htm",
+  "cong_bao_title": "Công báo số 1743 + 1744 ngày 2025-12-30",
+  "files": [
+    {
+      "name": "2025_1743 + 1744_326-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsl3xpYMNdzrsFfgHaMhgEwotf6sRFwXthkjeQzatHoevAuVHgRN9IorPdIXC-nFXeAqAoNd-FvKewOGnpBCKVw~~&file_name=2025_1743+%2b+1744_326-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1743 + 1744_326-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsl3xpYMNdzrsFfgHaMhgE78Ufni6gF6X7LrNHUMJc66TLt1XIqNfXLE4ltKa5ENtZnLqGi4QsmPWawaDkpk5Pw~~&file_name=2025_1743+%2b+1744_326-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46860/2025_1743---1744_326-2025-NĐ-CP.doc",
+      "sha256": "3ac3d555d21fb4e1b935b1620d198cc426886b028a885e4646140af79c8f4165",
+      "bytes": 486400,
+      "content_type": "application/msword"
+    }
+  ]
+}

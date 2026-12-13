@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38095",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-87-2022-nd-cp-38095.htm",
+  "fetched_at": "2026-12-13T13:08:02.848484227Z",
+  "page_sha256": "ea4e4983a1fd07419798c5e5530e79e9e6c6de5d69ef8754d23a20d39120aebc",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/10/2022",
+    "Ngày hiệu lực": "01/11/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "87/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-38094.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2022-11-04",
+  "files": [
+    {
+      "name": "2022_805 + 806_87-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LEnT64cHfgnkY5mF99Wda68dm2z6fGyVL8g69RfDdQACnBTVWhIWqvhj8XmLSTSA8zYxVW36_zl774zXJe3Og~~&file_name=2022_805+%2b+806_87-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_805 + 806_87-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LEnT64cHfgnkY5mF99WdUH2Lzzbsaq9A2BvVP6ELVW5pkvnWJbp96A3JwV6G4SGe_jXM9p6cvhTVUzWyoin9A~~&file_name=2022_805+%2b+806_87-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38095/2022_805---806_87-2022-NĐ-CP.doc",
+      "sha256": "9e31c407521b5197825fa909b39cb3891d396a049f3d826b8a75f7171f55c152",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-bct-9901.htm",
+  "fetched_at": "2026-12-13T15:03:52.179788641Z",
+  "page_sha256": "6ba818e8e1a4a8e01a543aebb5534f5aef6f8e679a4ce15b184e70b963594eb0",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "25/2013/TT-BCT",
+    "Trích yếu": "quy định về trình tự, thủ tục cấp, gia hạn, sửa đổi, bổ sung, thu hồi và thời hạn của giấy phép hoạt động điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-9897.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2013-12-02",
+  "files": [
+    {
+      "name": "2013_847 + 848-25_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3sfZmXGeRKUHv2Zn-bKo_BcBvQWUR1QUjbxpRBJFNtIJ6yn7irGRv_N0QP4CWKEI&file_name=2013_847+%2b+848-25_2013_TT-BCT.pdf",
+      "path": "raw/congbao/9901/2013_847---848-25_2013_TT-BCT.pdf",
+      "sha256": "036b763d36e134d0ad3427224081bca72831a5a2fd5242b4da20dd260b49efdc",
+      "bytes": 710177,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

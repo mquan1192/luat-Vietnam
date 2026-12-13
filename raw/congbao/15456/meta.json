@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15456",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2014-tt-bgddt-15456.htm",
+  "fetched_at": "2026-12-13T15:30:36.755981287Z",
+  "page_sha256": "0a02b3496bdc0d0fb5ba0668b1fd59dccef93076df45f48cbddc2fac301f38d1",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "42/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Dịch vụ du lịch; Khách sạn, nhà hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-15455.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2014-12-28",
+  "files": [
+    {
+      "name": "2014_1155+1156-42_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6pdd5aaXOY5SaDvaPaM0aKYj5ou__raPNTFVDi0jStOLdI8tktntrc-j4lcMD3BzhsXi29HLmw0t11w2MITTIw~~&file_name=2014_1155%2b1156-42_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15456/2014_1155-1156-42_2014_TT-BGDĐT.pdf",
+      "sha256": "24758d9621fe3e0e2b99dccd8186f956d773971a3322729c3e35e74f7a25790b",
+      "bytes": 884799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

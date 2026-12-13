@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8174",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2012-nd-cp-8174.htm",
+  "fetched_at": "2026-12-13T14:36:14.226892476Z",
+  "page_sha256": "c0bb9ca7aba3d7e3d3dcb832af2b0d1aa161f52e95b1c794fa3948ff847fbcf6",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 81/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ về an ninh hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-16113.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2012-06-21",
+  "files": [
+    {
+      "name": "2012_399 + 400-51_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRujVyfbIDQByV1pE0RW3ujCAqRILrbByz51xxjeySwMESQUcAWbgRmT_2PCgiQC6-&file_name=2012_399+%2b+400-51_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8174/2012_399---400-51_2012_NĐ-CP.pdf",
+      "sha256": "8b8a4b6923709eb0e7b7bc4c1234d2547f4d684266428838cc61d1b7730b4b6b",
+      "bytes": 209454,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

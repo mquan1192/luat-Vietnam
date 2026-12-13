@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14023",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2012-nd-cp-14023.htm",
+  "fetched_at": "2026-12-13T15:25:35.911156888Z",
+  "page_sha256": "9baebffcbc441d0a6ffa4034f38094c495bdd5a7686db7bdfe53f05c2d06e307",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2012",
+    "Ngày hiệu lực": "27/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung, thay thế hoặc bãi bỏ, hủy bỏ các quy định có liên quan đến thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-14021.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2012-01-18",
+  "files": [
+    {
+      "name": "2012_103 + 104-01_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYtO1zjBKls4BAfS0LLCOzxqniEbwMWMG4rj0uf6Smx35WsjjJpOwDrXFdgOC5sU_&file_name=2012_103+%2b+104-01_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/14023/2012_103---104-01_2012_NĐ-CP.pdf",
+      "sha256": "8c12c0f0548b0c81fb97757f92418a3d9e962d7918f5ce7ecd8fc3d3e8899059",
+      "bytes": 361684,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

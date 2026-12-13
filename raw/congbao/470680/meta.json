@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470680",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-373-2026-nd-cp-470680.htm",
+  "fetched_at": "2026-12-13T12:08:11.104466302Z",
+  "page_sha256": "e20012b8fb6a96caa638118225049e9c4a64bfacd2f9c650195c22d10bb075ac",
+  "attrs": {
+    "Công báo": "552",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "30/09/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "373/2026/NĐ-CP",
+    "Trích yếu": "Về chuyển đơn vị sự nghiệp công lập thành doanh nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/552-47540.htm",
+  "cong_bao_title": "Công báo số 552 ngày 2026-10-16",
+  "files": [
+    {
+      "name": "2026_552_373/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuMnTveRYmPk_qQuVSply9iLcSMYJBjr-bGHkfLf0_OBvOYNM-uSuUSDh3XM9UkcEQA~~&file_name=2026_552_373%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470680/2026_552_373-2026-NĐ-CP.docx",
+      "sha256": "3c7dcf56f8a2f8119572524f594f156bb0e34a9e820ad1baeba6a22815fa153c",
+      "bytes": 135991,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_552_373/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuAE95gXmHNg43GagCfsuKXXm6I9NrixXQcRTjH3_SxMe3FlmYnPhCWR02t-a2lXivA~~&file_name=2026_552_373%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

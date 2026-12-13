@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10544",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2015-qd-ttg-10544.htm",
+  "fetched_at": "2026-12-13T14:57:13.659239143Z",
+  "page_sha256": "96176195f97cc9acf4b521062c425973f998b48c84c5e91b4ad14b405f6ea8be",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/2015/QĐ-TTg",
+    "Trích yếu": "về cơ chế, chính sách thu hút xã hội hóa đầu tư và khai thác bến xe khách."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10542.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2015-04-30",
+  "files": [
+    {
+      "name": "2015_531 + 532-12_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRoH1QmJMmeDwkU2i-ZBOBRBoZXFVDt0ZiaFat3ySBc2HVao9OyrOdHf9JByV-v0U&file_name=2015_531+%2b+532-12_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10544/2015_531---532-12_2015_QĐ-TTg.pdf",
+      "sha256": "bfc39d08343e2b372b4651d0ad3a8a911cf67052e423791b7acef6b3ec2e8162",
+      "bytes": 337859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

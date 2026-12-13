@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "2768",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-171-2013-nd-cp-2768.htm",
+  "fetched_at": "2026-12-13T14:28:16.323149273Z",
+  "page_sha256": "cc77238d0d2f1ff9d94351acb547bd5fb30cd5185a10d8d9dca007930e90b34a",
+  "attrs": {
+    "Công báo": "827 + 828 , 829 + 830",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "171/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/827-828-9594.htm",
+  "cong_bao_title": "Công báo số 827 + 828 ngày 2013-11-29",
+  "files": [
+    {
+      "name": "2013_827 + 828-171_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcQxH0PSMBGzxdSj2SfxEhcqRInp-EgeZ9q_sbwbg2ZP9QZiSJTXdYexw46HRcSwN&file_name=2013_827+%2b+828-171_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2768/2013_827---828-171_2013_NĐ-CP.pdf",
+      "sha256": "f2ebd504d7d4737af383e9b96317ee6b6479822e656ae1857ee026071706c985",
+      "bytes": 872073,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_829 + 830-171_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJkEQFedj52zKGpiSA74mk84dakGCHEyQ_S0ruPCaSvFHI_AsOtSuyaaoX30Xdx2Y&file_name=2013_829+%2b+830-171_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2768/2013_829---830-171_2013_NĐ-CP.pdf",
+      "sha256": "bd5c89dd2e9fa335e12fd80dfb859a9e214a11901a6881d7f96585c157dfbaf4",
+      "bytes": 316329,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

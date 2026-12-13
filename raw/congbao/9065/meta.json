@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9065",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-555-qd-ttg-9065.htm",
+  "fetched_at": "2026-12-13T15:28:41.784193121Z",
+  "page_sha256": "fa59941cd4a5ecd012c49992412ca3c60a5b49522558b3770f66e7f8c6f1560a",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/04/2014",
+    "Ngày hiệu lực": "18/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "555/QĐ-TTg",
+    "Trích yếu": "ban hành danh sách các đơn vị sự nghiệp công lập trực thuộc Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-9059.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2014-04-29",
+  "files": [
+    {
+      "name": "2014_467 + 468-555_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUOheMHmDACVhYQkOszEgy-y9z_5xXbxFf_9hyNx-OBQ9rqYiH6S18Fi920ZtZXi&file_name=2014_467+%2b+468-555_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9065/2014_467---468-555_QĐ-TTg.pdf",
+      "sha256": "5acf1e3b58683383a98bf7be96096d92e7dbb9beebdb7b1db5545146ac7a9f03",
+      "bytes": 278932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32525",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-135-2020-nd-cp-32525.htm",
+  "fetched_at": "2026-12-13T13:23:00.515712185Z",
+  "page_sha256": "d6d47e972a1cceb7dcfd34ed2898d31ad982ec787fbabc53cf71a04b8d523e38",
+  "attrs": {
+    "Công báo": "1117 + 1118",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "135/2020/NĐ-CP",
+    "Trích yếu": "quy định về tuổi nghỉ hưu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-32524.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2020-12-03",
+  "files": [
+    {
+      "name": "2020_1117 + 1118_135-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDR766f1JI_yXMKwJZDpWpDSmT5AXj7dKjAoGgSfz_ZbevW0neUBwJOtO06gfTOtm4obhlXne7YYFQZeRZaS3A~~&file_name=2020_1117+%2b+1118_135-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1117 + 1118_135-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDR766f1JI_yXMKwJZDpWjMfnIeS4pAcSCMoDYgVe6um5iFkgaq-Ru6bthPkftkTJw90DBdE_O4D0hxxSBTVvA~~&file_name=2020_1117+%2b+1118_135-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32525/2020_1117---1118_135-2020-NĐ-CP.doc",
+      "sha256": "f816324c7358fb3d7d23dd0eea6640b8e902f3f5169ddd66fc91bef70946d7d6",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

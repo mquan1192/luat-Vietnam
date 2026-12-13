@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8829",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-134-2013-nd-cp-8829.htm",
+  "fetched_at": "2026-12-13T15:04:16.580825585Z",
+  "page_sha256": "af9bee608c0d996c41787c2c27d88b7084f01a1dad1c868552cf1216f1c11a58",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "134/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực điện lực, an toàn đập thủy điện, sử dụng năng lượng tiết kiệm và hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-8827.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2013-11-01",
+  "files": [
+    {
+      "name": "2013_715 + 716-134_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjd10upR63AFwv4QCwiX2ucvs6IhoQgmGWeWXn92ftE12LZ5zsl3w1YvIqflaP-Mr&file_name=2013_715+%2b+716-134_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/8829/2013_715---716-134_2013_NĐ-CP.pdf",
+      "sha256": "5b1c522382387bcf8b9118791e6a0296e4f4fcc0997ad566f89177a65f84f9ba",
+      "bytes": 570975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

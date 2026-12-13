@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-ttcp-14766.htm",
+  "fetched_at": "2026-12-13T14:50:22.615824142Z",
+  "page_sha256": "9d36a66ebec876df8ba1abe53b68bc43e8ca543e47fee495c8ed812829990b66",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "07/2014/TT-TTCP",
+    "Trích yếu": "quy định quy trình xử lý đơn khiếu nại, đơn tố cáo, đơn kiến nghị, phản ánh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-14764.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2014-11-27",
+  "files": [
+    {
+      "name": "2014_1005 + 1006-07_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1CTG2u6iunW6Fll5tKQJo_9pNwqigGka4hYzL-_aLSo4L-KkJ1Z91mG3wAEw33CiaLcfyhtZ-ex3pengo60IvA~~&file_name=2014_1005+%2b+1006-07_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/14766/2014_1005---1006-07_2014_TT-TTCP.pdf",
+      "sha256": "3695c61651fd5ae8a3c5029897669c7e5b0a27b38de4fe6606daa3cf16a3ae75",
+      "bytes": 405987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

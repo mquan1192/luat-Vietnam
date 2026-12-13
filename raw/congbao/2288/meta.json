@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2288",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2010-nd-cp-2288.htm",
+  "fetched_at": "2026-12-13T15:33:37.226638808Z",
+  "page_sha256": "2b66b61085e7145cb2729eb7897cb19a351e7b7a64eee8ea33fd1b70552f9ff5",
+  "attrs": {
+    "Công báo": "682 + 683",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "109/2010/NĐ-CP",
+    "Trích yếu": "về kinh doanh xuất khẩu gạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/682-683-5012.htm",
+  "cong_bao_title": "Công báo số 682 + 683 ngày 2010-11-17",
+  "files": [
+    {
+      "name": "2010_682 + 683-109_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSEtqRbJigT2IqPcIQBnRJcQ25T6uIALu9YF2wmh6DPPoTyj0OdAed6U65nbOBAcl&file_name=2010_682+%2b+683-109_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2288/2010_682---683-109_2010_NĐ-CP.pdf",
+      "sha256": "7f36905e2bbf613364d1f459f18bc594e1dbb214bbc359ef01fe5a85dc2f85f8",
+      "bytes": 397608,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20665",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2016-nd-cp-20665.htm",
+  "fetched_at": "2026-12-13T14:23:52.473726443Z",
+  "page_sha256": "dca7874ff52137dc7d32c76077a3dc6eb7162288f4412582ca49fb0536f289e6",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "111/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-20664.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2016-08-31",
+  "files": [
+    {
+      "name": "111_2016_NĐ-CP(15195).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwiw4tGnkJFOMxzSJHPUsfNav3K-pLGq7yE_-IyKC6TQQ-IlzrjXZUmLgfTiKHlf0&file_name=111_2016_N%c4%90-CP(15195).pdf",
+      "path": "raw/congbao/20665/111_2016_NĐ-CP-15195-.pdf",
+      "sha256": "595aebbbcb7497a145e17d9fa1cf93b43d2870fa1f586a62e75298c59d3b30b3",
+      "bytes": 340699,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

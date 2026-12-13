@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33167",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-07-2021-nd-cp-33167.htm",
+  "fetched_at": "2026-12-13T13:20:43.274163524Z",
+  "page_sha256": "e02b94a14b6fdf9b88538d411f6fba14b63f809a95926c39d1d7596bec0e9a92",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/01/2021",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2021/NĐ-CP",
+    "Trích yếu": "quy định chuẩn nghèo đa chiều giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-33166.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2021-02-08",
+  "files": [
+    {
+      "name": "2021_283 + 284_07-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXYCzgavzNZfaiue_KsQCS_wKzVcCQHOEcEnAFk5cdrRgayf8-8tTzB63Cez2u930XKFXTWDlg_pDwSw2L2vo4Q~~&file_name=2021_283+%2b+284_07-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_283 + 284_07-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXYCzgavzNZfaiue_KsQCS72_8gPA8GR47wOqETOH-STeggd7Mgdszu04JxeEhyJ2aFOj_6bduAN6Ldcwj_smgQ~~&file_name=2021_283+%2b+284_07-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33167/2021_283---284_07-2021-NĐ-CP.doc",
+      "sha256": "4d26b5a849ea6cd50fa46a1550e40ad6db7f6e3bd72e0ac823cba3e0a63054ba",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1561",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-13-2011-nd-cp-1561.htm",
+  "fetched_at": "2026-12-13T15:31:53.839340011Z",
+  "page_sha256": "732882a192b910173f567b3946cebf7f31b79eb576483b8c3f10ad0479e8ddd9",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/02/2011",
+    "Ngày hiệu lực": "05/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/2011/NĐ-CP",
+    "Trích yếu": "về an toàn công trình dầu khí trên đất liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-7770.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2011-02-24",
+  "files": [
+    {
+      "name": "2011_103 + 104-13_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDpwf6S3aN6QsciM2k_OETD_iyGqhuCcLybaRBji_ZfoOjb0BnkqaAtHhK5Krv6A&file_name=2011_103+%2b+104-13_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1561/2011_103---104-13_2011_NĐ-CP.pdf",
+      "sha256": "1bdf8d1a26a5ce90cc6c750dd34f80983a59fa1403b6f279d8f9c060bb1a7585",
+      "bytes": 482928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

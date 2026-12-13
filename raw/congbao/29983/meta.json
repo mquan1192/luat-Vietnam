@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29983",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2019-nd-cp-29983.htm",
+  "fetched_at": "2026-12-13T13:31:20.921909460Z",
+  "page_sha256": "a68eba3e4cb0c0c0ff52aab2f74439eca5904a747286b41c7f69d1f63928e1a8",
+  "attrs": {
+    "Công báo": "915 + 916",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "85/2019/NĐ-CP",
+    "Trích yếu": "quy định thực hiện thủ tục hành chính theo cơ chế một cửa quốc gia, cơ chế một cửa ASEAN và kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/915-916-29982.htm",
+  "cong_bao_title": "Công báo số 915 + 916 ngày 2019-11-29",
+  "files": [
+    {
+      "name": "2019_915 + 916_85-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfB-SWrdaVOjYZZGMAEfrEbY7psDvlwWmMqJucibQi3ZMHIbvtpw-itDIcNRfZYxhtLoa5XeiEoZSsQH6aby1gw~~&file_name=2019_915+%2b+916_85-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_915 + 916_85-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfB-SWrdaVOjYZZGMAEfrEQe0ozGBQsZIT-cAZFecL_0SeeL7S7ocB0FtabiNkOl_6_8TE-7250xELaZC2n3EhA~~&file_name=2019_915+%2b+916_85-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29983/2019_915---916_85-2019-NĐ-CP.doc",
+      "sha256": "d8677e348be3397a966531a9a633bac3da33f09d8149cacb9d4f2d27cd5f70d3",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

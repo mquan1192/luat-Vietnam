@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34703",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-91-2021-nd-cp-34703.htm",
+  "fetched_at": "2026-12-13T13:16:14.376495817Z",
+  "page_sha256": "973dba0cb3d2f885f01d1a2145d23adfdbb55491046601b975405506eff5a52b",
+  "attrs": {
+    "Công báo": "927 + 928",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/10/2021",
+    "Ngày hiệu lực": "05/12/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "91/2021/NĐ-CP",
+    "Trích yếu": "quy định về cơ chế phối hợp giữa các tỉnh, thành phố trong Vùng Thủ đô để thi hành các quy định của pháp luật về Thủ đô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/927-928-34702.htm",
+  "cong_bao_title": "Công báo số 927 + 928 ngày 2021-11-02",
+  "files": [
+    {
+      "name": "2021_927 + 928_91-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4R31pZm0RosGbna1VNXx3MUGjrsLn03wKjACi-pV_R9glRLhn3bgVCbgMPYpxC-HvwbQgrAKErW3APhMVv-3dw~~&file_name=2021_927+%2b+928_91-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_927 + 928_91-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4R31pZm0RosGbna1VNXx3B9O6k8MtTQFMF7ToqWAaMM-X8Q_twt4ey5KQ8brq28sUwW5KSLQmrRrqXWT2w3GCQ~~&file_name=2021_927+%2b+928_91-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34703/2021_927---928_91-2021-NĐ-CP.doc",
+      "sha256": "489cb6535c4b65e28f5d5c3059366f4eadb61066aedb0f786477ee3691678afa",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

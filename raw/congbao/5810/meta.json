@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5810",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2014-nd-cp-5810.htm",
+  "fetched_at": "2026-12-13T14:54:12.083351695Z",
+  "page_sha256": "8022f2ff383c4a6d36fdbedabc7b79f7f78ede99762237fe3c5256942f50e0ea",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/02/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/2014/NĐ-CP",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Tổng công ty Lương thực miền Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-5808.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2014-03-04",
+  "files": [
+    {
+      "name": "2014_249 + 250-10_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgPVTE12k0kHVPtCKWtDWijm2MX7FJKWJN9OCZiE3RfHlbWTlpckhl_aBzJrYQPFU&file_name=2014_249+%2b+250-10_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5810/2014_249---250-10_2014_NĐ-CP.pdf",
+      "sha256": "c4c08a1be119f629d20edc881decfdee3bd92e85c0e9115e278a3cfaccc5e1a0",
+      "bytes": 862977,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

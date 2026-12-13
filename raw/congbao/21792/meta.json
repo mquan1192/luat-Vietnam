@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-190-2016-tt-btc-21792.htm",
+  "fetched_at": "2026-12-13T15:10:42.675455956Z",
+  "page_sha256": "a730fc8e3aac3da54d147dfa14f72c33a78032e57face37cdf1c0c62c9af3402",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "190/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng tài liệu địa chất, khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-21790.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "190_2016_TT-BTC(16274).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcJQuw6gUrHTw0YjFgWwrbAypAAuH_epoZcBHeUycDRnf5V5wuaRQHGozH8L5wP4L&file_name=190_2016_TT-BTC(16274).pdf",
+      "path": "raw/congbao/21792/190_2016_TT-BTC-16274-.pdf",
+      "sha256": "b257746f534b8799da04a2105b6450374830fa8cbeceb2afe80cc631dc749acc",
+      "bytes": 476285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

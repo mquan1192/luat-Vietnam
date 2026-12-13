@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37201",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-31-2022-nd-cp-37201.htm",
+  "fetched_at": "2026-12-13T13:10:05.293920872Z",
+  "page_sha256": "72b3a4815942de795cad4ac4f5a1ecb7c82d8135fe75773a6cc557667a8ad4ab",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/05/2022",
+    "Ngày hiệu lực": "20/05/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "31/2022/NĐ-CP",
+    "Trích yếu": "về hỗ trợ lãi suất từ ngân sách nhà nước đối với khoản vay của doanh nghiệp, hợp tác xã, hộ kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-37199.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2022-05-30",
+  "files": [
+    {
+      "name": "2022_387 + 388_31-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcwiFbySuIcvTb6WjO_HmQfs14T9oui9zFumBupbwOz810GSZZlY8qd3EZvqIYi_xVwQkTi0O3DHPOk0CJQJE5g~~&file_name=2022_387+%2b+388_31-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_387 + 388_31-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcwiFbySuIcvTb6WjO_HmQQNzoogtPwcLrltiNYLIhFXXfbTlmK70_001AlsArQahAjfz5wfTtARK06MFOqYZIA~~&file_name=2022_387+%2b+388_31-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37201/2022_387---388_31-2022-NĐ-CP.doc",
+      "sha256": "f2aeb00f772a6f6a6646ceed6ae7868c25952ad9720cca2c17c90e3635ddf685",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9143",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-27-2014-nd-cp-9143.htm",
+  "fetched_at": "2026-12-13T14:52:51.826672762Z",
+  "page_sha256": "57393efd0fd41e889ffcde5fe19a95ebadd2858b1b0f6522664cbf1f8b1b5d2c",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "25/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Bộ luật Lao động về lao động là người giúp việc gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-9140.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2014-04-21",
+  "files": [
+    {
+      "name": "2014_453 + 454-27_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5FpmAQDwc_1pBTZRO2diZnl8PONyUHqwtBLVlRCOuVOQIi4Pxy3Tyt3hXgZHnK1I&file_name=2014_453+%2b+454-27_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9143/2014_453---454-27_2014_NĐ-CP.pdf",
+      "sha256": "2d035239aa9bf8dad1dc1d4558d6a46fd90374595863ae9a40f2c133c406e10d",
+      "bytes": 360339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

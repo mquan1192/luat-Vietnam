@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28287",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2019-nd-cp-28287.htm",
+  "fetched_at": "2026-12-13T13:37:10.477360633Z",
+  "page_sha256": "c2f197cb47e7933594b6765cfe9eb5323b897e320772edba4233734e8bca12c7",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/01/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "05/2019/NĐ-CP",
+    "Trích yếu": "về kiểm toán nội bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-28286.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2019-02-07",
+  "files": [
+    {
+      "name": "2019_153 + 154_05-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR_ZFhfWQBYYZjMOlqkbanmsmhGIX53GZuzqSfHnsDVn7g9VlTl8ESDvLNTUtzjmCVxpTcLQRJEvB8bc0eR1pLQ~~&file_name=2019_153+%2b+154_05-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_153 + 154_05-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR_ZFhfWQBYYZjMOlqkbanrxhwywSA9N8WceQWksA6KFaNlfWe9PBd6LKW-KxffDx5ctxouRZPoSxUSWyXuxB-A~~&file_name=2019_153+%2b+154_05-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28287/2019_153---154_05-2019-NĐ-CP.doc",
+      "sha256": "f9799634d42fda1bcb39e7d94af513c732f7673129af7517829f6ddc499c582b",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

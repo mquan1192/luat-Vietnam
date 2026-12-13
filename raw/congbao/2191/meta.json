@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2191",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2010-nd-cp-2191.htm",
+  "fetched_at": "2026-12-13T14:32:20.831452686Z",
+  "page_sha256": "9e8da37a5fb612ac55e05d743722d659f4003e94184e25aea42f832cec2d8d77",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/08/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "90/2010/NĐ-CP",
+    "Trích yếu": "quy định về Cơ sở dữ liệu quốc gia về dân cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-2188.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2010-08-29",
+  "files": [
+    {
+      "name": "2010_519 + 520-90_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq_gn9ZBY6gOmVY6ccVoxb5m1yjAaWV6KLDvdet5H196WRNWITgh0tZLOIFUWujrM&file_name=2010_519+%2b+520-90_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2191/2010_519---520-90_2010_NĐ-CP.pdf",
+      "sha256": "79e99b4bf4f75d01291285d712bd67452a3580010a1284d5e1951b8f6eed6b35",
+      "bytes": 290254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

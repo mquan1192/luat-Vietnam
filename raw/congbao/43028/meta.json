@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43028",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-137-2024-nd-cp-43028.htm",
+  "fetched_at": "2026-12-13T12:48:36.027270705Z",
+  "page_sha256": "69d2d4aa966a7ae85efa5a41dfac0018baf6079280889f350abf2ecc24a53e2e",
+  "attrs": {
+    "Công báo": "1221 + 1222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/10/2024",
+    "Ngày hiệu lực": "23/10/2024",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "137/2024/NĐ-CP",
+    "Trích yếu": "quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1221-1222-43027.htm",
+  "cong_bao_title": "Công báo số 1221 + 1222 ngày 2024-11-06",
+  "files": [
+    {
+      "name": "2024_1221 + 1222_137-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-DzMa7ZdYGo9_7mqITDbDxbl-rptEe0E2b01OB9iJtqA5wtXpCOhbM7RrMCVLLCcUIbSKeq0sWLRrIVWOBMaxA~~&file_name=2024_1221+%2b+1222_137-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1221 + 1222_137-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-DzMa7ZdYGo9_7mqITDbD4psRWwM-PdZyAHHDx8v-XnNbLeCePm131j1cq3ePO8ImDWrq9ohExnjJN766cLe4g~~&file_name=2024_1221+%2b+1222_137-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43028/2024_1221---1222_137-2024-NĐ-CP.doc",
+      "sha256": "03e514adcbf6c20bb3d2d41db831246bc5b20b632a0d5c67d17c9d01408dacdd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

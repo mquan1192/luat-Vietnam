@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27636",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-155-2018-nd-cp-27636.htm",
+  "fetched_at": "2026-12-13T13:38:36.025476100Z",
+  "page_sha256": "9ba6876c35a44de376e67da73aa559ebe12b49f93dcd681cfd9262625eb20201",
+  "attrs": {
+    "Công báo": "1057 + 1058 , 1059 + 1060",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2018",
+    "Ngày hiệu lực": "12/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "155/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định liên quan đến điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-27635.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2018-11-26",
+  "files": [
+    {
+      "name": "2018_1057 + 1058_155-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFu19256PocjadM8BHnI4lvnhapfkHMGuz71Fo3iKDgs9ePMq1R9vugLDVlStYU5p4AMyVAJRYfbkupO8HgvQZw~~&file_name=2018_1057+%2b+1058_155-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1057 + 1058_155-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFu19256PocjadM8BHnI4lvM7-Fvl4x3ygeduDE628cu5mW3eEBrTwVlqesztCvbTE0sibANyzCCNpvR6PERI-g~~&file_name=2018_1057+%2b+1058_155-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27636/2018_1057---1058_155-2018-NĐ-CP.doc",
+      "sha256": "97ee242a90c88eb597a0ff2320569ab251cd0f2cc65dfbc8870740bfdfd19ce9",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_1059 + 1060_155-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFu19256PocjadM8BHnI4lp3lGmafvFAiZ5P_IsPs0Ufmxu7cdZAud5KuO3BNfSmxqYHLhVeW3eK4XANDJlDOUw~~&file_name=2018_1059+%2b+1060_155-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_1059 + 1060_155-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFu19256PocjadM8BHnI4llKAxfPjZjhVmdwjBy5N377w8o7bRSBw8vTjGxI5xkQLjnTWTlo5NcZY8vfDzSACsQ~~&file_name=2018_1059+%2b+1060_155-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27636/2018_1059---1060_155-2018-NĐ-CP.doc",
+      "sha256": "cebd6e21641d7a3cbba7a1a569f5c9fc5262d32244fc444a21fdbf75df13c44e",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    }
+  ]
+}

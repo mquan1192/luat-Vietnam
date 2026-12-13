@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2022-nd-cp-36796.htm",
+  "fetched_at": "2026-12-13T13:11:00.165721381Z",
+  "page_sha256": "194d8ed695b9a66e555834bf5c3264a7b6822a81ed79e6db5e728d8d0a4d5c5f",
+  "attrs": {
+    "Công báo": "235 + 236 , 237 + 238",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "28/01/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "16/2022/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-36793.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2022-02-17",
+  "files": [
+    {
+      "name": "2022_235 + 236_16-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX1I9dLMUkS76fuaOX5Y3yDk5vhIZLw7bkK-wB4VnHV0N4C2M6NDYRf8MR-OZtllWcTRwJmtTtltTyc3HFVqhEQ~~&file_name=2022_235+%2b+236_16-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_235 + 236_16-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX1I9dLMUkS76fuaOX5Y3yGOVsZBtEkjttV05AQd1bqCqEwZUKvI9NQ_RX91el87zKtKVd2PeP6C8-E3M1IcFpA~~&file_name=2022_235+%2b+236_16-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36796/2022_235---236_16-2022-NĐ-CP.doc",
+      "sha256": "6385da6a14fab42cd5a68a18a6f5475730d9457c14372fa3dd9a188a9e0105e5",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_237 + 238_16-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX1I9dLMUkS76fuaOX5Y3yGZH3qPT0PWg24TsQLnwQaNyaxqhYUZ9mAs4bSyDvvhUvR_QlD6CPmAU0Sr2pjyzUA~~&file_name=2022_237+%2b+238_16-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_237 + 238_16-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX1I9dLMUkS76fuaOX5Y3yHYVI7jJ9Jld3c9NopThSR2FAkcbnX7NcknLcc0Ebgs9giPly8lHYj-GrOU3lv4aXA~~&file_name=2022_237+%2b+238_16-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/36796/2022_237---238_16-2022-NĐ-CP.doc",
+      "sha256": "a453c8095f3aaa5e25593eb12ff281a4b2bce0e99f9f710954b14f0d1847630c",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

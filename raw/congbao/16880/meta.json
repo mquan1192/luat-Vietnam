@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16880",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2015-nd-cp-16880.htm",
+  "fetched_at": "2026-12-13T14:37:57.486438383Z",
+  "page_sha256": "7cfd02f6c2dfcc8bced9ba003723d817f23546e90415c026e33ef9ffdec12ddb",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/09/2015",
+    "Ngày hiệu lực": "02/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2015/NĐ-CP",
+    "Trích yếu": "về cơ chế, chính sách bảo vệ và phát triển rừng, gắn với chính sách giảm nghèo nhanh, bền vững và hỗ trợ đồng bào dân tộc thiểu số giai đoạn 2015 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-16879.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2015-09-21",
+  "files": [
+    {
+      "name": "2015_995 + 996-75_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe934GZknafTP1-KB9DAnZWySPVrcJgp-qK73r8Zb1dWOY_Djibu73XWileKRhotN&file_name=2015_995+%2b+996-75_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/16880/2015_995---996-75_2015_NĐ-CP.pdf",
+      "sha256": "6e8f76edddfbe7dae9d249b0a979b5f3d5c6cef35b8a86ea0d582cbd19be0ecd",
+      "bytes": 309643,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

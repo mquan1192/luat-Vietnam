@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468820",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2026-nd-cp-468820.htm",
+  "fetched_at": "2026-12-13T12:24:25.416797314Z",
+  "page_sha256": "00152ed316abed930fa3b0022da72af251607d170492d93891cd68eda87d9fa6",
+  "attrs": {
+    "Công báo": "78",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/01/2026",
+    "Ngày hiệu lực": "19/01/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "29/2026/NĐ-CP",
+    "Trích yếu": "Sàn giao dịch các-bon trong nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/78-46976.htm",
+  "cong_bao_title": "Công báo số 78 ngày 2026-02-02",
+  "files": [
+    {
+      "name": "2026_78_29/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izweNZvYPTH2yU2gJ90cRhF0OswQh_m8mQYk49fc5SoZI0efhoqaXVrH4wuOncq8GgW&file_name=2026_78_29%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468820/2026_78_29-2026-NĐ-CP.docx",
+      "sha256": "c69b00ce19f743459a3315cfa996b84fe2f9f3d9f41fded30881d3428661927d",
+      "bytes": 64787,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_78_29/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwnBrzOGetuBdNWosTqIQSI48RPDnEkqZbVH3mhShWRFtcBlp2rhUCh25DZ9fC9QrV&file_name=2026_78_29%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

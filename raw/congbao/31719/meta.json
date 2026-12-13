@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31719",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2020-nd-cp-31719.htm",
+  "fetched_at": "2026-12-13T13:25:35.969867489Z",
+  "page_sha256": "56bfb6833855dfc630b623c04a9fbcd94a2712fe116086293e800874fc95bb52",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2020",
+    "Ngày hiệu lực": "07/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "85/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Kiến trúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-31718.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2020-08-01",
+  "files": [
+    {
+      "name": "2020_733 + 734_85-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbXJtOpHK5Q3idmgmqCF2-PlkKWNIwYYYk16Rt8Cb3J1hiD1Ecc97OGLwPmp-BUSHcwZxXdoJnwlj48TwkWXZng~~&file_name=2020_733+%2b+734_85-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_733 + 734_85-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbXJtOpHK5Q3idmgmqCF2-JYWjpRZ7-aU6oH274UnHSnT5tqvjnpPC78yXNllM_lZ5SUK4rRtuhObhOgLavAGOw~~&file_name=2020_733+%2b+734_85-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31719/2020_733---734_85-2020-NĐ-CP.doc",
+      "sha256": "f0e66d5da0d96d7a160b0e1b301082c78bfd715a3637f179b90f59832222e0c3",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2024-nd-cp-42850.htm",
+  "fetched_at": "2026-12-13T12:49:28.381284414Z",
+  "page_sha256": "30fa635af18e96b627f7c32a6aa046ab2e16aa74483132ea40ae1026dcb01e5f",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/10/2024",
+    "Ngày hiệu lực": "01/12/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "122/2024/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-42849.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2024-10-18",
+  "files": [
+    {
+      "name": "2024_1115 + 1116_122-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKGCGqQYKZo9kZkYy80ptKkhiyyx5T3jBOdJnm829QwlAwYo7IJAeacBP2LSs8_v0L3q2mX2pqToZmfRKk7B9mQ~~&file_name=2024_1115+%2b+1116_122-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1115 + 1116_122-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKGCGqQYKZo9kZkYy80ptKrtBKhEdXZh1nQL5HYCAW-m99_-5DwtC3undbSvLlh01MYQPwW2YXngiCB0b7Ax2aw~~&file_name=2024_1115+%2b+1116_122-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42850/2024_1115---1116_122-2024-NĐ-CP.doc",
+      "sha256": "608df455c0d71ba37054a5f477559b50df43775ab12f10a3e708f5b658978893",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

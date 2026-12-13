@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1624",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-225-2010-tt-btc-1624.htm",
+  "fetched_at": "2026-12-13T15:38:14.511945730Z",
+  "page_sha256": "52d590ff1ab718fee6f4f2eb18ac57a3945cee0065776bf7bcf0879500d3f63c",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "225/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính nhà nước đối với viện trợ không hoàn lại của nước ngoài thuộc nguồn thu ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-7285.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2011-01-26",
+  "files": [
+    {
+      "name": "2011_69 + 70-225_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2DVv7YHCEK8skChmqO9GNMPkWKoi46qtig5im1nVp7Jl3GAcWDPYGBPk0k_FQsFn&file_name=2011_69+%2b+70-225_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1624/2011_69---70-225_2010_TT-BTC.pdf",
+      "sha256": "1e7ca0b7405c59a67ff1cb165673d7f8aca3bdb88eb3c468b557f1d298eca83a",
+      "bytes": 461728,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

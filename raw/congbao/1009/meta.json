@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1009",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-109-2013-nd-cp-1009.htm",
+  "fetched_at": "2026-12-13T14:28:02.088092967Z",
+  "page_sha256": "0da2e73beb96833200aa79150319fee801eeb64ee75f9213fb556371dafc5e43",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/09/2013",
+    "Ngày hiệu lực": "09/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "109/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý giá, phí, lệ phí, hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-8381.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2013-10-04",
+  "files": [
+    {
+      "name": "2013_635 + 636-109_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIBg9ESBZi8lzp16Fuyeoct5GGgWWz1zphl9y4U7-_Tmi-eVKYBOSg9dczSJrmJa6&file_name=2013_635+%2b+636-109_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1009/2013_635---636-109_2013_NĐ-CP.pdf",
+      "sha256": "98360999d5d8cfa565327c7663b895ad91faacd189b9db1fb544708dc8574f97",
+      "bytes": 524550,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

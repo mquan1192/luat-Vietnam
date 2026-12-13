@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "811",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2012-nd-cp-811.htm",
+  "fetched_at": "2026-12-13T13:52:11.292885498Z",
+  "page_sha256": "b2dd3d2797415d22d40e32028484e5968b469848a2518c02f6fbf170cb639c3b",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/2012/NĐ-CP",
+    "Trích yếu": "về sản xuất, kinh doanh rượu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-17170.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2012-11-23",
+  "files": [
+    {
+      "name": "2012_661 + 662-94_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_mHNuRcRrv4ohdBl9QTaRmGc3z2yMnnFg-AuOY464dvWlnBhhNsDLl7upTp6ekn5&file_name=2012_661+%2b+662-94_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/811/2012_661---662-94_2012_NĐ-CP.pdf",
+      "sha256": "23e41b5381ad6a801edc35a3127fb8a4186467583c9430bbb99df14523972993",
+      "bytes": 324355,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

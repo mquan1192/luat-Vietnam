@@ -150,7 +150,21 @@ const MO_TA: [(&str, &str); 8] = [
 
 /// Ghi data/kiem-tra.json và docs/KIEM_TRA.md; trả về danh sách vấn đề.
 pub fn ghi(root: &Path, docs: &[VanBan]) -> Result<Vec<VanDe>> {
+    // Lỗi đã biết do chính nguồn (vd. một phần file trả HTTP 500 ở cả bản Word lẫn PDF): người rà
+    // ghi vào data/kiem-tra-chap-nhan.json {"<id>": "lý do"}; lỗi đó hạ thành cảnh báo, vẫn hiện
+    // trong báo cáo và trên trang văn bản.
+    let chap_nhan: std::collections::BTreeMap<String, String> =
+        match std::fs::read(root.join("data/kiem-tra-chap-nhan.json")) {
+            Ok(b) => serde_json::from_slice(&b)?,
+            Err(_) => Default::default(),
+        };
     let mut all: Vec<VanDe> = docs.iter().flat_map(kiem).collect();
+    for v in all.iter_mut().filter(|v| v.loi) {
+        if let Some(ly_do) = chap_nhan.get(&v.id) {
+            v.loi = false;
+            v.chi_tiet = format!("{} (đã chấp nhận: {ly_do})", v.chi_tiet);
+        }
+    }
     all.sort_by(|a, b| (a.muc, &a.id).cmp(&(b.muc, &b.id)));
     let loi = all.iter().filter(|v| v.loi).count();
     #[derive(Serialize)]

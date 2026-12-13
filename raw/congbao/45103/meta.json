@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45103",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-153-2025-nd-cp-45103.htm",
+  "fetched_at": "2026-12-13T12:37:50.690659411Z",
+  "page_sha256": "c12713c579ca19da5ed8902bcd8c38d36c73f53bcb8737da9a1ed88df10e5924",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "153/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 72/2023/NĐ-CP ngày 26 tháng 9 năm 2023 của Chính phủ quy định tiêu chuẩn, định mức sử dụng xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-45102.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_799 + 800_153-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8ZK3JukhZb5vtvHVxDAWXvYukCnL7Nu1aFr8Zd8hKMJhHlhel-d40DccvtgreHTeJvjvjkAVkZQLYouqbyG9w~~&file_name=2025_799+%2b+800_153-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_799 + 800_153-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8ZK3JukhZb5vtvHVxDAWQ0O_ddswG_pBkHFn5JzrkgRBz8j1gPZRvms2F3O6skF8io0JDzWFFHCda-9_xTyYw~~&file_name=2025_799+%2b+800_153-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45103/2025_799---800_153-2025-NĐ-CP.doc",
+      "sha256": "06ac7164fcc18f57eaec6d10a1194ada545caa6e5c363f34713e25e843760258",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

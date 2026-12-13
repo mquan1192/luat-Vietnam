@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-bkhcn-9090.htm",
+  "fetched_at": "2026-12-13T15:22:37.716269294Z",
+  "page_sha256": "50b324d5625140d67553ef78a0b8b38cd1574ee3a7df680fe1ca52150d601f8f",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2014",
+    "Ngày hiệu lực": "15/05/2014",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "03/2014/TT-BKHCN",
+    "Trích yếu": "hướng dẫn điều kiện thành lập và đăng ký hoạt động của tổ chức khoa học và công nghệ, văn phòng đại diện, chi nhánh của tổ chức khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-9089.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2014-04-30",
+  "files": [
+    {
+      "name": "2014_469 + 470-03_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRREmMC57BbIgTQFnNOlBNBTP8fJpOI83UK1SVvlm3wT-L6mje97Hy4Zroh_F4uUBha5-IkXdWWhmX797cPulqHQ~~&file_name=2014_469+%2b+470-03_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/9090/2014_469---470-03_2014_TT-BKHCN.pdf",
+      "sha256": "85ceed46ef22e3547cafff8b5e31fed818a431390cf9fca60b6b6799ca6d9f22",
+      "bytes": 781685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20113",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2016-tt-bnnptnt-20113.htm",
+  "fetched_at": "2026-12-13T15:02:09.686256055Z",
+  "page_sha256": "1916bfda0d15c85a33eab187110db04c465d3a43cdb99321ef06285a040b73a8",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "21/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về khai thác chính và tận dụng, tận thu lâm sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-20110.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "21_2016_TT-BNNPTNT(14612).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_rgA5uXAr887YTn2O0Kv0rKgaAL_y2oP-Fbznshn8QTKdoNggHaVwdEMmgmhYfXA&file_name=21_2016_TT-BNNPTNT(14612).pdf",
+      "path": "raw/congbao/20113/21_2016_TT-BNNPTNT-14612-.pdf",
+      "sha256": "b3812187d45b3024eda3e4a0fe990de83e195d06087aa8c7e2e35764ecf491a6",
+      "bytes": 432723,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

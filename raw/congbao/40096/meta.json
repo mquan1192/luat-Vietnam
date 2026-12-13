@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40096",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2023-nd-cp-40096.htm",
+  "fetched_at": "2026-12-13T12:58:02.724707282Z",
+  "page_sha256": "d303dd4bdd2789ebf973f93311bb0db2c48857243ffae63313386563b0ceb4fc",
+  "attrs": {
+    "Công báo": "1017 + 1018 , 1019 + 1020",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/09/2023",
+    "Ngày hiệu lực": "06/09/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "67/2023/NĐ-CP",
+    "Trích yếu": "quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-40095.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2023-09-20",
+  "files": [
+    {
+      "name": "2023_1017 + 1018_67-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_51CSpwoADS07QEoDGXgs0xDnQVPzC__s27XRJ9TZypVmZID1vnoaAWSAPnuWlG8I7DALHb7_OuAeGnV_wfYPQ~~&file_name=2023_1017+%2b+1018_67-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1017 + 1018_67-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_51CSpwoADS07QEoDGXgs-6A0nc9NKTEnjHfJ-291LxwIDwRUsZCJT8VhQR158DRmmpltfhgiD1VMfEGG6159Q~~&file_name=2023_1017+%2b+1018_67-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40096/2023_1017---1018_67-2023-NĐ-CP.doc",
+      "sha256": "babf0cd9f43c566de4ef82f4cde4011a1559ee6a47be4accacc066792dd32d59",
+      "bytes": 1540096,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1019 + 1020_67-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_51CSpwoADS07QEoDGXgs7ilUwexsj35D6T0Jf3gIpeD9iV2trvBEh0cnsgnfs_Z13gu8QgTPWfrjmjR5O_azg~~&file_name=2023_1019+%2b+1020_67-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_1019 + 1020_67-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_51CSpwoADS07QEoDGXgs_ydsfuqSk4hHj2HbuXmpiqTTcaSxjEl-0zJlsDrMn2QKSxA9aoLo4nvJS6jSKmmKg~~&file_name=2023_1019+%2b+1020_67-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40096/2023_1019---1020_67-2023-NĐ-CP.doc",
+      "sha256": "69cd1a106bed806c64b32ea6f3327fb12f1a0aad2ef3ddd5631e53e01b2336be",
+      "bytes": 2539520,
+      "content_type": "application/msword"
+    }
+  ]
+}

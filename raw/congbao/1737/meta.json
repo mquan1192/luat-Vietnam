@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1737",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-218-2013-nd-cp-1737.htm",
+  "fetched_at": "2026-12-13T14:34:27.482181997Z",
+  "page_sha256": "1ac6a677b261d75ca5173dea2f6f97d59d259dcc5d9cbb4b90865d61810a497c",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "218/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành Luật thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1731.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_71 + 72-218_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9jkvhraIBY8wTlKZEr5s_C3iL_q5PTqEUL82RxTzs0P7n98okYYiTuwspxUgXZxb&file_name=2014_71+%2b+72-218_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1737/2014_71---72-218_2013_NĐ-CP.pdf",
+      "sha256": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05",
+      "bytes": 554261,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

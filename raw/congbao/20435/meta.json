@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-bxd-20435.htm",
+  "fetched_at": "2026-12-13T15:22:09.156046917Z",
+  "page_sha256": "2d2606154982383266c148240b03a284be0d57655ad7ae1884963cd4f483d48d",
+  "attrs": {
+    "Công báo": "809 + 810",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "15/2016/TT-BXD",
+    "Trích yếu": "hướng dẫn về cấp giấy phép xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-20432.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "15_2016_TT-BXD(14981).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZs093VuLrWBRNMoQQdLcIp86pk2bTxLoPnYoQR0dtPGjBYflq4gLnWjY-jv1LpAK&file_name=15_2016_TT-BXD(14981).pdf",
+      "path": "raw/congbao/20435/15_2016_TT-BXD-14981-.pdf",
+      "sha256": "55645f9a04dfbe8d70b0dcbdf38c3552a6e8de91970c4c09e800bfda6ff81913",
+      "bytes": 539468,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

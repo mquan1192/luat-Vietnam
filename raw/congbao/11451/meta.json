@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11451",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-64-2014-nd-cp-11451.htm",
+  "fetched_at": "2026-12-13T14:50:16.007863665Z",
+  "page_sha256": "f45987f0f243ddec04a516abb4305d3d7c7d3a8cf28a0f7d1dd5241d4a57271e",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/06/2014",
+    "Ngày hiệu lực": "15/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "64/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Tiếp công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-11448.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2014-07-10",
+  "files": [
+    {
+      "name": "2014_655 + 656-64_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfG_k2Kl3pZ1GLu4ZS31L9a2uM3DuOwmhHre06kHkay8DlUNK1U1ycz6zCcy0Czsa&file_name=2014_655+%2b+656-64_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11451/2014_655---656-64_2014_NĐ-CP.pdf",
+      "sha256": "78a4405ff54e6054286857d688ae7dee0ae692d887f1540ec614ad7ce5e3579d",
+      "bytes": 446002,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

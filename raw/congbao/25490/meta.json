@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25490",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2018-nd-cp-25490.htm",
+  "fetched_at": "2026-12-13T13:46:28.672129534Z",
+  "page_sha256": "e4c83f6e294a9ad3bcf27719b1fc453fdadc0c50ad19074ae41ec1d9bf12e592",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2018",
+    "Ngày hiệu lực": "04/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2018/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-25489.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_91 + 92_02-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWXNoH8solrwhEFw2CVjSptioqBJuWxj8lEQbalSvYPAALx9CuSVAyExv_eZbBNz&file_name=2018_91+%2b+92_02-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_91 + 92_02-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWXNoH8solrwhEFw2CVjSkjykc6CTFLLu9qrqMScR6VsPN8tmegQoSLRbHrFgX5l&file_name=2018_91+%2b+92_02-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25490/2018_91---92_02-2018-NĐ-CP.doc",
+      "sha256": "f01ee3c0dbb04a188a3f4f3ff34425db3cfd22f97e6481ce7f39f8ae2984f278",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

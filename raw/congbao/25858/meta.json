@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25858",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2018-nd-cp-25858.htm",
+  "fetched_at": "2026-12-13T13:45:44.967351099Z",
+  "page_sha256": "49cdc8d0c13b66e8cdd7d57e4a42ab76b381fee0c89d8011e81c9b83767f1906",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/02/2018",
+    "Ngày hiệu lực": "02/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật an toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-25857.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2018-02-15",
+  "files": [
+    {
+      "name": "2018_375 + 376_15-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzP5I6-5UUUQoXsyAvI-2R7_uIpdqQYXCMvbzcaOCqvU8frf0NKf-BV6OVm9yHKE9alfFfupA_mmNf38RlixstA~~&file_name=2018_375+%2b+376_15-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_375 + 376_15-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzP5I6-5UUUQoXsyAvI-2R0T7pdnKw40z6AmLr4c0avUDvNYQBLOTFo4aY9NJUvPVbVEv_2PmD-ZvyXLxPifQLA~~&file_name=2018_375+%2b+376_15-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25858/2018_375---376_15-2018-NĐ-CP.doc",
+      "sha256": "ff7b51dd1154fb1fcd6af30486bf207392248270d3093f4d01001dd8cf22695c",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

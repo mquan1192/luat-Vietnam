@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11478",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2011-nd-cp-11478.htm",
+  "fetched_at": "2026-12-13T15:29:14.796282400Z",
+  "page_sha256": "8ba53cb76081bd408a067bea745efbea552e0f6571291b0dffa55dc832011eab",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "53/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế sử dụng đất phi nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-11476.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2011-07-14",
+  "files": [
+    {
+      "name": "2011_403 + 404-53_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiYMnUGLJUp4VRxsmiVVXwh2S2NEsZrbgDneBvzxlStuKWS0QMo-n1X1ctgu7dqbz&file_name=2011_403+%2b+404-53_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11478/2011_403---404-53_2011_NĐ-CP.pdf",
+      "sha256": "89e17f3b47e7269950d362f4b7fdf56057d336ec21bc5c42c646187ed944b23e",
+      "bytes": 325147,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

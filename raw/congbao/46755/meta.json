@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46755",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-310-2025-nd-cp-46755.htm",
+  "fetched_at": "2026-12-13T12:28:08.883868352Z",
+  "page_sha256": "4d885bfaad007bdeb32610a0e0b6ec06558d986337169e1c5c5d505ebc794abc",
+  "attrs": {
+    "Công báo": "1687 + 1688",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/12/2025",
+    "Ngày hiệu lực": "16/01/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "310/2025/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 125/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính về thuế, hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1687-1688-46754.htm",
+  "cong_bao_title": "Công báo số 1687 + 1688 ngày 2025-12-16",
+  "files": [
+    {
+      "name": "2025_1687 + 1688_310-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiWh1C-sgunIzM3jRCQti2CAj_JELs8kjK7hXF0LFz3Ogwerqru7QNzRZg8tdXWuZv8L9fM4Ck3PhZnwtqpX-JA~~&file_name=2025_1687+%2b+1688_310-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1687 + 1688_310-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiWh1C-sgunIzM3jRCQti2GE-eJredjnLRN80Rg952eKyqAGrnl_5seH4JkEUd1nfCSHTTWUUpM7Arc7J785Q8g~~&file_name=2025_1687+%2b+1688_310-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46755/2025_1687---1688_310-2025-NĐ-CP.doc",
+      "sha256": "e23d79fde04c07a2b0ed9384b49d70f0852b6ca35fe2f265502fb0d88c7e3947",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

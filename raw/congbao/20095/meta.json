@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20095",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-bct-20095.htm",
+  "fetched_at": "2026-12-13T15:15:37.712387244Z",
+  "page_sha256": "e595cf07c24cf500cdb09ce88853549b1adae08b21bc296aed569c7caf257cc8",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "08/2016/TT-BCT",
+    "Trích yếu": "quy định về việc xây dựng, ban hành văn bản quy phạm pháp luật của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-20094.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "08_2016_TT-BCT(14595).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCeuvnZ_lVGTNGTXBqz6jzCNdgemxQTVxMHiwtLCe1LNx26e8-cRkN_aar7t8nULY&file_name=08_2016_TT-BCT(14595).pdf",
+      "path": "raw/congbao/20095/08_2016_TT-BCT-14595-.pdf",
+      "sha256": "2cdba2d10e4535599ddb92167ef036ae2c78269a8adad0ac7c58d1c83204b754",
+      "bytes": 517505,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4930",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-btc-4930.htm",
+  "fetched_at": "2026-12-13T15:24:28.706735753Z",
+  "page_sha256": "5cb56ecfeb3f50c7862d71f8ca7103df040a50cf621be11c6397634e97858e9f",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2014",
+    "Ngày hiệu lực": "17/02/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "02/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-4918.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2014-02-22",
+  "files": [
+    {
+      "name": "2014_217 + 218-02_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0iSyn6RXysAJsTGH4ytIEao0aYd0NaWdvvheUpBt83XK0g1wmPo86FAc11DaJjtu&file_name=2014_217+%2b+218-02_2014_TT-BTC.pdf",
+      "path": "raw/congbao/4930/2014_217---218-02_2014_TT-BTC.pdf",
+      "sha256": "64690eb97584b5ae31e30a8e03b102d7e836baab9bd503cbf0e1bc928713400e",
+      "bytes": 463957,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

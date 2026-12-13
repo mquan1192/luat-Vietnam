@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11186",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2014-nd-cp-11186.htm",
+  "fetched_at": "2026-12-13T14:46:02.997369748Z",
+  "page_sha256": "36d9c90dd317b64c798145433c200597425bacca9bd96a677004cf0256100364",
+  "attrs": {
+    "Công báo": "1065+1066",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "115/2014/NĐ-CP",
+    "Trích yếu": "quy định chế độ giám sát, kiểm tra việc thực hiện chiến lược, kế hoạch, mục tiêu, nhiệm vụ được giao của doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10651066-15066.htm",
+  "cong_bao_title": "Công báo số 1065+1066 ngày 2014-12-18",
+  "files": [
+    {
+      "name": "2014_1065+1066-115_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGTSiXob-3J9e1YCdZLS9m6ddKJqLOVVClZCK1aiM9Uoz-MufiQ-2E3QvZzudix7zbJS8cJTZ-zi0Twg3cVXIiw~~&file_name=2014_1065%2b1066-115_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/11186/2014_1065-1066-115_2014_NĐ-CP.pdf",
+      "sha256": "94d785f506571f189e65fc4fcf9697c7d92ab37734e472a47ace88294ff71bfe",
+      "bytes": 383835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3624",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2012-nd-cp-3624.htm",
+  "fetched_at": "2026-12-13T15:06:19.627383762Z",
+  "page_sha256": "bb09fdf975d3239eb619ec230c6845526c7951b487da2748b3c463276c5c530a",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/2012/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-15151.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2012-03-22",
+  "files": [
+    {
+      "name": "2012_271 + 272-17_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREw-i3X_kCggRf62Znp7Eao9Cu1FrNF3_zIC7CsG--DWOOmBaDNZ-9fTYnMDdg0Br&file_name=2012_271+%2b+272-17_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3624/2012_271---272-17_2012_NĐ-CP.pdf",
+      "sha256": "2b8658938e844e62df75e8e05f4db9e08dc68702622069b2ea00438e346a90c2",
+      "bytes": 285903,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

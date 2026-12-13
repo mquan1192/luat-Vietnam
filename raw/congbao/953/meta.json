@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "953",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-2012-qh13-953.htm",
+  "fetched_at": "2026-12-13T15:06:52.663911369Z",
+  "page_sha256": "414d676509d1c8ac512cb8dc3ad23c7a5e8030384f065624451c900ab58d89b8",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "20/06/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "24/2012/QH13",
+    "Trích yếu": "về việc thi hành Luật Xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-16458.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2012-08-06",
+  "files": [
+    {
+      "name": "2012_479 + 480-24_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD7B5CGValEGqRjAIsl9lMo0gJqr-8rtIU5T9D7bT1-UInzRuWgQQUyqCSPFIgsST&file_name=2012_479+%2b+480-24_2012_QH13.pdf",
+      "path": "raw/congbao/953/2012_479---480-24_2012_QH13.pdf",
+      "sha256": "3dfe15062744e91b7a6f7a3493582fbcc0018fd43d344b313a08fbf51e637540",
+      "bytes": 276319,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

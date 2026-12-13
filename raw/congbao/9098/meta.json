@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9098",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2014-nd-cp-9098.htm",
+  "fetched_at": "2026-12-13T14:40:23.992123952Z",
+  "page_sha256": "24dae0eb257bde6de01d2301fe4e1d3cb543710ee3d9290c919de5dded121971",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/04/2014",
+    "Ngày hiệu lực": "20/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/2014/NĐ-CP",
+    "Trích yếu": "quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-9096.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2014-04-17",
+  "files": [
+    {
+      "name": "2014_449 + 450-24_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8swLJ7A6baxUyYjXChgr-N94FhIbV3m8lD4v2VxeZblXf9DVgp8Wmw-2588sxjHZ&file_name=2014_449+%2b+450-24_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9098/2014_449---450-24_2014_NĐ-CP.pdf",
+      "sha256": "67cd08e9ff7f41d72673b13190136eed485eb0c609882ca2fe27dae9957a15a0",
+      "bytes": 366770,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

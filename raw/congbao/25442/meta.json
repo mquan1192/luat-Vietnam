@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25442",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-151-2017-nd-cp-25442.htm",
+  "fetched_at": "2026-12-13T13:35:52.782233449Z",
+  "page_sha256": "4cfff9ce6d1b38d82481f172e3c110cda7c88ea85c0b3257a5bd64541521573c",
+  "attrs": {
+    "Công báo": "41 + 42 , 43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "151/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-25441.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2018-01-15",
+  "files": [
+    {
+      "name": "2018_41 + 42_151-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DxRrQEkj1QEXcZB9641Rp79t3xPVUB-VhSZq0UBaJAJjNJaO21gLj-gSZk_uEECMeqNQSJocwzN6zoNe60-1A~~&file_name=2018_41+%2b+42_151-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_41 + 42_151-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DxRrQEkj1QEXcZB9641RpSBpic3LdXXGyLU_t1qbenhaHu7WuG7qP8AhtZv7_i-uzfZPFknA-1Ur3BHzC-tsA~~&file_name=2018_41+%2b+42_151-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25442/2018_41---42_151-2017-NĐ-CP.doc",
+      "sha256": "5a845b1017ef900de8e786b8b346d9d0c3f234195ce331b82b02fbb3dbd26f7e",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_43 + 44_151-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DxRrQEkj1QEXcZB9641RiwnfQn5TM96HlaWzZOCqJWUbKxrYjd6qST1JRjW2yBMwtjG0OeflLv66gGr4-bekA~~&file_name=2018_43+%2b+44_151-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_43 + 44_151-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6DxRrQEkj1QEXcZB9641RmHpX0s5pdnZZdZiDuuI-z1OAlZc0Qk3fTlJA_-ElWLECAJ6UEuGZGP5-MQT7X2AGg~~&file_name=2018_43+%2b+44_151-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25442/2018_43---44_151-2017-NĐ-CP.doc",
+      "sha256": "4500a7c5a6a059004b994d20855e73672842c8e63bbe6b24fe739d19f6d3bc15",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

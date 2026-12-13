@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18894",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-bnv-18894.htm",
+  "fetched_at": "2026-12-13T14:45:02.030719862Z",
+  "page_sha256": "09bf731a31956d7ac9ee72fbea4bc27d117873c6fbd1beb8556ad938f00aa026",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2016",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN TRỌNG THỪA",
+    "Số, ký hiệu": "01/2016/TT-BNV",
+    "Trích yếu": "hướng dẫn một số nội dung của Nghị định số 04/2015/NĐ-CP ngày 09 tháng 01 năm 2015 của Chính phủ về thực hiện dân chủ trong hoạt động của cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-18892.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2016-02-02",
+  "files": [
+    {
+      "name": "01_2016_TT-BNV(13486).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDwpOGrf7ABS1tLcZPHca_urTXIUDhjQDhnwp8jBUHutTrkdLGWIkQuXgcPqcxiDY&file_name=01_2016_TT-BNV(13486).pdf",
+      "path": "raw/congbao/18894/01_2016_TT-BNV-13486-.pdf",
+      "sha256": "5835c89c9841642bab40eb975214c0ba416caebc3f793569553137213b3061fe",
+      "bytes": 5450326,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

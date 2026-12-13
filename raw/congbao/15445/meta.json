@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-bct-15445.htm",
+  "fetched_at": "2026-12-13T15:29:53.848902464Z",
+  "page_sha256": "1ea224b1c011652071a0fe8934251484ebbb9a6c605ceb0f5f511b1b60670ae0",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/03/2012",
+    "Ngày hiệu lực": "10/05/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "06/2012/TT-BCT",
+    "Trích yếu": "quy định chi tiết trình tự, thủ tục cấp giấy phép thành lập và hoạt động văn phòng đại diện của tổ chức xúc tiến thương mại nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-15444.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2012-04-08",
+  "files": [
+    {
+      "name": "2012_301 + 302-06_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQO_cSwXu3xsAE0NKK2lbiBDAYry2C7-Py_mp_-Zmdb8jHKixhV5b-saS-pFGtVB7qP-wnBFoRf4qY3RFK6a4dQ~~&file_name=2012_301+%2b+302-06_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15445/2012_301---302-06_2012_TT-BCT.pdf",
+      "sha256": "32611ac4457394e6a31074a612db4438c64a3aaaae1c980596e91e655e33c447",
+      "bytes": 383793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

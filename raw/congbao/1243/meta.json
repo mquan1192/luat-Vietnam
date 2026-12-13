@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1243",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-28-2013-nd-cp-1243.htm",
+  "fetched_at": "2026-12-13T15:17:34.107607159Z",
+  "page_sha256": "027344cfb53a6b448a4ff7a13c4cc69036e24fa0444727172b2de0f0a2dd3b4d",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/04/2013",
+    "Ngày hiệu lực": "27/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-4017.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2013-04-15",
+  "files": [
+    {
+      "name": "2013_193 + 194-28_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpnyfIDNaht8oNOIpuYdxZ1Bdy2MM8MK6D6g93_nJLBW1dA3p66hbUMfBjQtBk7Rp&file_name=2013_193+%2b+194-28_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1243/2013_193---194-28_2013_NĐ-CP.pdf",
+      "sha256": "16e5cdeceec4acf64807f0ad3313b3bb8855f5aa3765fd03c24a29e5d766bcb3",
+      "bytes": 254158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

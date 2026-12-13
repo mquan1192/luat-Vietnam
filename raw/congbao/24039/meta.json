@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24039",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2017-nd-cp-24039.htm",
+  "fetched_at": "2026-12-13T13:54:44.673505031Z",
+  "page_sha256": "32ae095705070d554bc4c98f40f787b6601ab8920c560cd059343bb575359077",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "20/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-24038.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2017-06-30",
+  "files": [
+    {
+      "name": "2017_471 + 472_75-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLbGouj2kd-3xoiLkMvOP6Iol0cjMLI9iyk3GBdpTA2qck_IYV7U7TiXdZKUYapY742GtTKr9Wrk1TU2VfvD4AQ~~&file_name=2017_471+%2b+472_75-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_471 + 472_75-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLbGouj2kd-3xoiLkMvOP6Ko1ZA1JAgokIHZLApDkPz0bmrm3r6BUmbBjC8Wkr4HXoHByeifVBTsM550RDXEuPQ~~&file_name=2017_471+%2b+472_75-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24039/2017_471---472_75-2017-NĐ-CP.doc",
+      "sha256": "4b08f2c248e86778fa7bc381e0ffeb649e2e4984d16b339c0869d393ea2637a7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1536",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2013-qd-ttg-1536.htm",
+  "fetched_at": "2026-12-13T15:30:59.697225014Z",
+  "page_sha256": "fa2ad4ac7e485e37ca8149c1ac2a6ab9bba1de21dc9401b35e7eab691dbc90c2",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "04/2013/QĐ-TTg",
+    "Trích yếu": "về thẩm quyền quyết định danh mục và biện pháp xử lý cơ sở gây ô nhiễm môi trường nghiêm trọng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-1526.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2013-01-30",
+  "files": [
+    {
+      "name": "2013_65 + 66-04_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcW--3g4GMgXeiPhgf2CFVvGmFI3dLXVYRnCy0qqOS0yp01m8FjKjMIQ_9GFg7rrj&file_name=2013_65+%2b+66-04_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1536/2013_65---66-04_2013_QĐ-TTg.pdf",
+      "sha256": "41555b9ec25e11c87f84310a6b0f22c5a76cd91c65e2347ad3435f56486f96c3",
+      "bytes": 218590,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

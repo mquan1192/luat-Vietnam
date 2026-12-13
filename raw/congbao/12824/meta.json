@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12824",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-89-2011-nd-cp-12824.htm",
+  "fetched_at": "2026-12-13T15:27:03.900160469Z",
+  "page_sha256": "0d3b51465acf68fa40fe47920e9b152633a17d70909c18338000501992df5f1f",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/10/2011",
+    "Ngày hiệu lực": "25/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-12821.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2011-10-21",
+  "files": [
+    {
+      "name": "2011_531 + 532-89_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvA-eNIV6gM8NCnGhsnUJ-3_XYUPfCNW214GWk-wEIjJw88dYbJDlXi_LTbbmDqRV&file_name=2011_531+%2b+532-89_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12824/2011_531---532-89_2011_NĐ-CP.pdf",
+      "sha256": "0cbb6eaa5ab2aca9cdcd139c9fc6aba0450269c95acd6049d0c3089686e6504d",
+      "bytes": 221583,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

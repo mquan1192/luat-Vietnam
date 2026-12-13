@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11765",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1240-qd-ttg-11765.htm",
+  "fetched_at": "2026-12-13T15:36:38.501249256Z",
+  "page_sha256": "0a606e91e1d43809363e13cd810e041a7626effd1ebaf3a8e6228bd363eafb28",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/07/2011",
+    "Ngày hiệu lực": "22/07/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "1240/QĐ-TTg",
+    "Trích yếu": "Phê duyệt Đề án điểm điều tra, kiểm kê rừng tại hai tỉnh Bắc Kạn và Hà Tĩnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-11756.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2011-08-08",
+  "files": [
+    {
+      "name": "2011_443 + 444-1240_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIr2lHrjmoTviSR4_fFSta4wpN8L0DW-SfP9ZBupKwHGtMoH46EgvAm2sKUHWMi2B&file_name=2011_443+%2b+444-1240_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11765/2011_443---444-1240_QĐ-TTg.pdf",
+      "sha256": "5933084ab1967dbb1b19fc078f39d7820c995b20a0f81e98272d5bbf38409cca",
+      "bytes": 302962,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

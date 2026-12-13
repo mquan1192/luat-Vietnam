@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13982",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2011-nd-cp-13982.htm",
+  "fetched_at": "2026-12-13T15:25:58.441086074Z",
+  "page_sha256": "a7a758f34e923c320b947477649193b3290a9fb4ce9da06a55d1aa6d68d0c4fb",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "13/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "114/2011/NĐ-CP",
+    "Trích yếu": "quy định về mẫu biểu trong xử phạt vi phạm hành chính của Bộ đội Biên phòng, Cảnh sát biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-13981.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2012-01-11",
+  "files": [
+    {
+      "name": "2012_83 + 84-114_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNiOVT7-IhUws1puDCMn8EtZhKu19sB4Oj75VaMlQCQFpbPnn8Jc86LCNhGM22YPX&file_name=2012_83+%2b+84-114_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/13982/2012_83---84-114_2011_NĐ-CP.pdf",
+      "sha256": "fe3a16300d8c4950add8e964f872c691368549fffdd765d072948a08910b2f81",
+      "bytes": 661118,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

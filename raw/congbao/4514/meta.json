@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4514",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2013-tt-btc-4514.htm",
+  "fetched_at": "2026-12-13T15:34:30.951944009Z",
+  "page_sha256": "814271f925c62610393e23a67d50331541f3edf3526e5bce4102bf214ae30e66",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "37/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý, sử dụng phí, lệ phí trong lĩnh vực chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-37_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvVyPAUuG-Sy1U2xSdAwzbM4YhX5U09KA6DzxiSUACSchoGuXAQ-gYjgxLg5kNwl7&file_name=2013_223+%2b+224-37_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4514/2013_223---224-37_2013_TT-BTC.pdf",
+      "sha256": "b806b399ea3da8e5fa3042e840f566e6c48e1946c6a90bccd47a199367efd4d8",
+      "bytes": 244872,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

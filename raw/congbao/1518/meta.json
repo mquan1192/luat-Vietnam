@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1518",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2012-nd-cp-1518.htm",
+  "fetched_at": "2026-12-13T15:07:05.854027974Z",
+  "page_sha256": "f17ed34167873d8eb54cd4453d8e860c75f667bab12ac9ea028c6dd8fc72925c",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2012/NĐ-CP",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số Điều của Nghị định số 196/2004/NĐ-CP ngày 02 tháng 12 năm 2004 của Chính phủ Quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-15973.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2012-05-28",
+  "files": [
+    {
+      "name": "2012_377 + 378-43_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpnJsCuAOpTAfr9Zrs0mkzvC-D9eeh8cXU5GmnwGSt1cC0fHXouM23Eg8p0EDpxEn&file_name=2012_377+%2b+378-43_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1518/2012_377---378-43_2012_NĐ-CP.pdf",
+      "sha256": "d33935991fbfde3d029774b384b6f54aab7942aa4bee70b81f6eb1c547cd515e",
+      "bytes": 247356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

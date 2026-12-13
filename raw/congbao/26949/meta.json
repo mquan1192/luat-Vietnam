@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26949",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2018-nd-cp-26949.htm",
+  "fetched_at": "2026-12-13T13:41:34.021983996Z",
+  "page_sha256": "8bf26c8e7061d83cfd9054d6cc0654c1e1ccd9ce6a560062046964afc6d541bf",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "94/2018/NĐ-CP",
+    "Trích yếu": "về nghiệp vụ quản lý nợ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-26948.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2018-07-25",
+  "files": [
+    {
+      "name": "2018_801 + 802_94-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWgkTiPrYUoR5oqGjcIZOO5qaGbLqMZ1TQ1fR58XPbBA9ybUDXAFNYgbhdr57xzYSbqIaStXUfhikmsMwzZsYQw~~&file_name=2018_801+%2b+802_94-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_801 + 802_94-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWgkTiPrYUoR5oqGjcIZOO8giHX4D68gaC700TMe8IaUudRH5LdHRIVxF5jDnhff0yzd3G3ltoJ5Xs1dDfBXdwQ~~&file_name=2018_801+%2b+802_94-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26949/2018_801---802_94-2018-NĐ-CP.doc",
+      "sha256": "40e2a658f53f37f58523471849819df4abc75fe9a3f64c0cfb5bdd7a413489e1",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

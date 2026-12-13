@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11187",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-36-2014-qd-ttg-11187.htm",
+  "fetched_at": "2026-12-13T14:37:28.316843583Z",
+  "page_sha256": "c42361f88719a419b77bdbd457ce46a658db2f0d76b23b1c8a4a0220d4af9da9",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/06/2014",
+    "Ngày hiệu lực": "05/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "36/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế công bố thông tin hoạt động của công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-11415.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2014-07-08",
+  "files": [
+    {
+      "name": "2014_651 + 652-36_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCNerMKSfhqnp-Mtz1-pvf-ZWsCftE4xtGs-wna9Tp9fkNvrOSZGQgLFMVANgSsHM&file_name=2014_651+%2b+652-36_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11187/2014_651---652-36_2014_QĐ-TTg.pdf",
+      "sha256": "d675b021fce8494439cc2461ef3fcdb3c20a271b0536d5b6b7b3e6b662f182eb",
+      "bytes": 376070,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

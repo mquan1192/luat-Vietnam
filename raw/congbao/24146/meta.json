@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24146",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2017-nd-cp-24146.htm",
+  "fetched_at": "2026-12-13T13:54:28.424470949Z",
+  "page_sha256": "c62970a90f9740a6cb493ae57c6125f58e9486c8a236e13234b04e4ababa5233",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/07/2017",
+    "Ngày hiệu lực": "20/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "77/2017/NĐ-CP",
+    "Trích yếu": "quy định về quản lý, bảo vệ an ninh, trật tự tại cửa khẩu cảng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_77-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzT2i6IAKd_Tc22imc4W7SrDR_gXIRh_Lco7yc62EGjpVr2eK68ldUqnPqxEc5Dsood0rp60FjG_br3B1PGaEpA~~&file_name=2017_495+%2b+496_77-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_495 + 496_77-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzT2i6IAKd_Tc22imc4W7SuS1rK-TIiJpMHdBJp_bOlT6GOmiZFAbPikNK2RqfZj5RX4l6uxw45pjYSfT3pK_Zw~~&file_name=2017_495+%2b+496_77-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24146/2017_495---496_77-2017-NĐ-CP.doc",
+      "sha256": "e446d3c37a74c3cd6dee3e7c1b8c2c180f2bd6328d00582287d169e646187f06",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

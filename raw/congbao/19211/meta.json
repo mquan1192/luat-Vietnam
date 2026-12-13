@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-btc-19211.htm",
+  "fetched_at": "2026-12-13T15:20:48.129127047Z",
+  "page_sha256": "737e9118b9ce493103ce6a69c7979b66ecebef64d43e442be336cc3744d3257a",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2016",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "23/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về quản lý, sử dụng tài sản nhà nước tại đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-19210.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2016-03-17",
+  "files": [
+    {
+      "name": "23_2016_TT-BTC(13754).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR66ED45RLI7hvXSLJghWoqteaUpvy4TOjPgU_5TwUntLTKgubdgUWOVycf44sf3ZK&file_name=23_2016_TT-BTC(13754).pdf",
+      "path": "raw/congbao/19211/23_2016_TT-BTC-13754-.pdf",
+      "sha256": "f6b7e6ddb0aee719a8a3c8f0923bb3b46edc83fea5db32cbc12b86cf0d6d65c2",
+      "bytes": 20578575,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

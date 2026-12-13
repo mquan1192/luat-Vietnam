@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2014-tt-btc-12123.htm",
+  "fetched_at": "2026-12-13T15:14:30.317903260Z",
+  "page_sha256": "3f0be8402c8e7acdb181b06ef2e5a404522010810287203885cdca75ea6f769b",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "90/2014/TT-BTC",
+    "Trích yếu": "quy định lập dự toán, quản lý, sử dụng, quyết toán kinh phí bảo đảm từ ngân sách nhà nước phục vụ Đề án thực hiện “Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào về việc giải quyết vấn đề người di cư tự do, kết hôn không giá thú trong vùng biên giới hai nước”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-12116.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2014-08-05",
+  "files": [
+    {
+      "name": "2014_735 + 736-90_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRRXvCJPDYG8YJ6BtNkRI3_7THTWl_mgc3GFltXwRhnFP9mba3mqZ-RsptLudst6S&file_name=2014_735+%2b+736-90_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12123/2014_735---736-90_2014_TT-BTC.pdf",
+      "sha256": "0c4927d9ba90cc969ac31c5bbb61acf688f0ac0622b13619731aa8265cb70e9b",
+      "bytes": 322937,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

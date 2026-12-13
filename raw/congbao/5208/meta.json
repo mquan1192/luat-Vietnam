@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5208",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-nhnn-5208.htm",
+  "fetched_at": "2026-12-13T15:03:15.004628682Z",
+  "page_sha256": "f637955007c6810cee6e143194e4e9f1dbd0da226efe6047fe285065e1e09bd4",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/01/2015",
+    "Ngày hiệu lực": "23/02/2015",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "02/2015/TT-NHNN",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-5203.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2015-01-31",
+  "files": [
+    {
+      "name": "2015_173 + 174-02_2015_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlVTmre2nd4hmV7XSakV6NWdh7GaX6m5s-jfPhu37J-7VJDw2Bgl8znFbhgqWdczz&file_name=2015_173+%2b+174-02_2015_TT-NHNN.pdf",
+      "path": "raw/congbao/5208/2015_173---174-02_2015_TT-NHNN.pdf",
+      "sha256": "7d23c2b1515fac6cadd4b46e3391e4488ba5bcd37fd9f5ddef68e496efb582ae",
+      "bytes": 928591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

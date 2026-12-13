@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19699",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2016-nd-cp-19699.htm",
+  "fetched_at": "2026-12-13T14:29:02.184366661Z",
+  "page_sha256": "f36810acedcf661c0a8649321d37a7d8e5d439c0a87dfc53afa23f9b68c48897",
+  "attrs": {
+    "Công báo": "365 + 366 , 367 + 368",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/2016/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-19698.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2016-05-29",
+  "files": [
+    {
+      "name": "34_2016_NĐ-CP(14196).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3jbdMYB5iE2xFaP6z9mqUfsi3kDNO0QN5IGohf7mA0J1NI2YcUlTG6H49wTDA_3o&file_name=34_2016_N%c4%90-CP(14196).pdf",
+      "path": "raw/congbao/19699/34_2016_NĐ-CP-14196-.pdf",
+      "sha256": "0c249c4de881c15da4679f6bd295e446cf3a98129e32baa9626853cc4e55f10f",
+      "bytes": 1296045,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "34_2016_NĐ-CP(14198).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3jbdMYB5iE2xFaP6z9mqUSeugN8iFx7fb8bczg6zkSSzWpxv-lFiqyKiqbq68gpE&file_name=34_2016_N%c4%90-CP(14198).pdf",
+      "path": "raw/congbao/19699/34_2016_NĐ-CP-14198-.pdf",
+      "sha256": "2e78ffdc7f62058d05d357a8e081697af2a2dc890bd6b151ac97225ea29c3219",
+      "bytes": 1095503,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

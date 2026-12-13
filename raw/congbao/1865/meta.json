@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1865",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2013-qd-ttg-1865.htm",
+  "fetched_at": "2026-12-13T14:23:14.484380192Z",
+  "page_sha256": "5c652aad398a8dc9686e3c970cebb15daf321f9d3fce25029dc88afb38200da9",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "12/2013/QĐ-TTg",
+    "Trích yếu": "quy định chính sách hỗ trợ học sinh trung học phổ thông ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-1858.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2013-02-08",
+  "files": [
+    {
+      "name": "2013_87 + 88-12_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRck-o1OAATD79k2hV0FAB4DX5rgN7fMzDSCCvvI7_RH24dNttG5wve-NyIXSubsNC&file_name=2013_87+%2b+88-12_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1865/2013_87---88-12_2013_QĐ-TTg.pdf",
+      "sha256": "a8a0d85290492c3b2c0411c6b8564450f4d04122c1cc18ee5d091f28b2416fe7",
+      "bytes": 215744,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

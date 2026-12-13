@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470323",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-326-2026-nd-cp-470323.htm",
+  "fetched_at": "2026-12-13T12:10:12.781544035Z",
+  "page_sha256": "59d673ae58d5dc2dcf3dc2ac9bb7f31a9376198bab17f76f7f654ff0bb8214eb",
+  "attrs": {
+    "Công báo": "496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/08/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "326/2026/NĐ-CP",
+    "Trích yếu": "Quy định về định danh địa điểm"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/496-47435.htm",
+  "cong_bao_title": "Công báo số 496 ngày 2026-08-29",
+  "files": [
+    {
+      "name": "2026_496_326/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwmDAvKT3GUysEMPVXawbO6aA-9LTFnt7aTfprpfRD8xirYWZRbum3OILKH2Vu8AjPNxP-cvov6FPq8FKebhEOMA~~&file_name=2026_496_326%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470323/2026_496_326-2026-NĐ-CP.docx",
+      "sha256": "2a9dcd7467242b8b4d65459af1a3ab16a08e57bee2910cb0c4d795e3adf25e88",
+      "bytes": 74048,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_496_326/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwmDAvKT3GUysEMPVXawbO6dLTHYUwVVhrwJDQX3NKLBYC0d2clbKOzzEDRhhrOiSjAmKeYFZGa3MyETj1J-lzqg~~&file_name=2026_496_326%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

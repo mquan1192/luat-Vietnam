@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5804",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-121-nq-cp-5804.htm",
+  "fetched_at": "2026-12-13T15:15:28.876695372Z",
+  "page_sha256": "62a08533db96b64ba3c197c978994c18078ee0edb8e2556a5ecf55372940c8e0",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "121/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-121_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfJmHpprmqaxSr6mLcp9bwWzLKqVSiKfFROEP-hair0nm149Orr38_zO9SDs8vJBS&file_name=2013_913+%2b+914-121_NQ-CP.pdf",
+      "path": "raw/congbao/5804/2013_913---914-121_NQ-CP.pdf",
+      "sha256": "a58d75090d5ed3b46aa441c2c558797c547fda0d8e18b5d844ad4b6bffc1b911",
+      "bytes": 407014,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

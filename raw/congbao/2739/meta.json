@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2739",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2012-nd-cp-2739.htm",
+  "fetched_at": "2026-12-13T14:31:14.488527594Z",
+  "page_sha256": "88ac94d1fbbf8c1cbd9d7913614bbf5038306fce51bc42f8e7b355255b1f8526",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/2012/NĐ-CP",
+    "Trích yếu": "quy định về biểu diễn nghệ thuật, trình diễn thời trang; thi người đẹp và người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-16926.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2012-10-18",
+  "files": [
+    {
+      "name": "2012_629 + 630-79_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUWhR3Bfcw-DTkRCEFvwCLjLUXc4ZQYLBsPREwfgVvG-M3tqEPUOWiDSX6cDskDaD&file_name=2012_629+%2b+630-79_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2739/2012_629---630-79_2012_NĐ-CP.pdf",
+      "sha256": "b1a0058c2e94a84c9660d6ab1150dfa0a2f1cff37c21c9e654f97fcab774cb32",
+      "bytes": 377479,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

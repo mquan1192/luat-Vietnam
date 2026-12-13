@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4448",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-68-2010-qd-ttg-4448.htm",
+  "fetched_at": "2026-12-13T14:43:20.095839218Z",
+  "page_sha256": "38a1ba628e7146a456393f5eb2b6a2265a5feeac2ee4f58a278b759287f61ea8",
+  "attrs": {
+    "Công báo": "630 + 631",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/2010/QĐ-TTg",
+    "Trích yếu": "về việc quy định hội có tính chất đặc thù."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/630-631-4447.htm",
+  "cong_bao_title": "Công báo số 630 + 631 ngày 2010-11-14",
+  "files": [
+    {
+      "name": "2010_630 + 631-68_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoiHKEViH_V1zM2eAndxtUUEY_8zh2p-L5UnAIvLHrM8Hpf8riQ2-Iq91y6RYS-II&file_name=2010_630+%2b+631-68_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4448/2010_630---631-68_2010_QĐ-TTg.pdf",
+      "sha256": "cbd4a8df50c0b9f20762548ca0d904f2e3848ed3a5976375a851f3e1e81d2113",
+      "bytes": 264951,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

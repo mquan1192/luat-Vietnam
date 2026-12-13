@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45359",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-169-2025-nd-cp-45359.htm",
+  "fetched_at": "2026-12-13T12:37:10.262782180Z",
+  "page_sha256": "72b77d8fe7ba28e881c079e397b92d9fe137b72ca80772854470354599bbd74c",
+  "attrs": {
+    "Công báo": "889 + 890",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "169/2025/NĐ-CP",
+    "Trích yếu": "quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/889-890-45358.htm",
+  "cong_bao_title": "Công báo số 889 + 890 ngày 2025-07-15",
+  "files": [
+    {
+      "name": "2025_889 + 890_169-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnILWFUz_V7-wPvG6kigQ6h86m_sdxig6gCBNV5emIskQ0g2sMfjXtNiRifN8eCKNJOMBXpSQMWaH7_GV6IEkhg~~&file_name=2025_889+%2b+890_169-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_889 + 890_169-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnILWFUz_V7-wPvG6kigQ6hSnW5O242HyNV7s9rcg6GcebqnbdSd1m0qoctqWa0i9IZbF0u3iPy358X_KiXufOw~~&file_name=2025_889+%2b+890_169-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45359/2025_889---890_169-2025-NĐ-CP.doc",
+      "sha256": "6711899ac8e400687103efe25499acf78f1787ea78029082632f239466d4355d",
+      "bytes": 834560,
+      "content_type": "application/msword"
+    }
+  ]
+}

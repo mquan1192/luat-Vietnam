@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2022-nd-cp-37230.htm",
+  "fetched_at": "2026-12-13T13:09:58.042462776Z",
+  "page_sha256": "b77301f32991aef08c5a56016045debd56ea1ccec786eae603478470e33ac346",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/05/2022",
+    "Ngày hiệu lực": "28/05/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "34/2022/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân và tiền thuê đất trong năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-37228.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2022-06-09",
+  "files": [
+    {
+      "name": "2022_395 + 396_34-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoMEm9-0bAyQHHw_3s5TeaJbCzAhnRXgA1bd6nth2ChmRs-ZOXho7adOrmzlSHrki6xFSL5mh2XpFU1_o0oj1Yw~~&file_name=2022_395+%2b+396_34-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_395 + 396_34-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoMEm9-0bAyQHHw_3s5TeaHaGGBwP8rEs5JJ6mAZ5N6f7fs60fUvBw5Yc42vJlp_7AT9haFB8TtpQSn_qxyCW3A~~&file_name=2022_395+%2b+396_34-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37230/2022_395---396_34-2022-NĐ-CP.doc",
+      "sha256": "e5cb77dbce85c0bd70772d6b65c9d0f1f85e7f2d0b4a228ea91943710d3127cc",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

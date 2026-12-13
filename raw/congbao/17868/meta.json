@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17868",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-53-2015-qd-ttg-17868.htm",
+  "fetched_at": "2026-12-13T13:56:19.021500622Z",
+  "page_sha256": "31146784a224cc0641afbf2985fbdf0c855ef26559ac94b7bfa79ed4bafcb28c",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/10/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "53/2015/QĐ-TTg",
+    "Trích yếu": "về chính sách nội trú đối với học sinh, sinh viên học cao đẳng, trung cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-17865.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2015-11-04",
+  "files": [
+    {
+      "name": "2015_1081+1082-53_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMAQ8_iI68rFm8T1EFCu3W-ymyO_JTJcJ0GZ1kTCQLO3loGwzO7F2FJCO6JB830G44WdOJjz_9b3T1xVnOWX3NQ~~&file_name=2015_1081%2b1082-53_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17868/2015_1081-1082-53_2015_QĐ-TTg.pdf",
+      "sha256": "efba76423b6449dd33eb77ba933deee0dffcbc2e2879ac13a9a87c6ba2e1018d",
+      "bytes": 289021,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

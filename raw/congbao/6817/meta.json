@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6817",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-bnnptnt-6817.htm",
+  "fetched_at": "2026-12-13T15:03:27.976283175Z",
+  "page_sha256": "abaa213610c44293c0e8e198c193a1ed7f12272ff408c3a4807e90019601e3b0",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2014",
+    "Ngày hiệu lực": "27/03/2014",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "07/2014/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-6811.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2014-03-18",
+  "files": [
+    {
+      "name": "2014_333 + 334-07_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlayBQ2Ude6UHncOQvJSJ9SIDWP5YAZEod7mVk1pNyb2LL_0Y3oCuLoRqNUtLblkAsMHMX7BpAOKI-oeMs0dxow~~&file_name=2014_333+%2b+334-07_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/6817/2014_333---334-07_2014_TT-BNNPTNT.pdf",
+      "sha256": "d30f8f0379ec29b0b96b7f771331219474364c8e93642792a6ba4bd07ad14972",
+      "bytes": 533984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

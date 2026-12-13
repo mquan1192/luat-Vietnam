@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33561",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2021-nd-cp-33561.htm",
+  "fetched_at": "2026-12-13T13:18:23.560728227Z",
+  "page_sha256": "0a047c67c56b5da770cfc62e18c20e6293fad4b6acfcbceab2985ce8d2f184f4",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 82/2017/NĐ-CP ngày 17 tháng 7 năm 2017 của Chính phủ quy định về phương pháp tính, mức thu tiền cấp quyền khai thác tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-33560.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2021-04-12",
+  "files": [
+    {
+      "name": "2021_527 + 528_41-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXaUs6G5eK7JqsRvdS-YrkI77ENFQeNKZlTsJyyFjmPCGCuy1yBbz60KrNjcQBt9sgDYcbL0MLLbqV0Zg_VwNIQ~~&file_name=2021_527+%2b+528_41-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_527 + 528_41-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXaUs6G5eK7JqsRvdS-YrkPVnH6XORxtCuYQQFaa0vP5iQ10Y_0EKL8swXVxwURDr7-JsCvR3aVFCE_MkWLGKSA~~&file_name=2021_527+%2b+528_41-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33561/2021_527---528_41-2021-NĐ-CP.doc",
+      "sha256": "f42cb9ff4e1c86208e5b14e8dc7c796d1174615fdbac776ab17ac8b5accd6411",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

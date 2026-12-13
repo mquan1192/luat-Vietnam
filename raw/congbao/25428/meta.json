@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25428",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-152-2017-nd-cp-25428.htm",
+  "fetched_at": "2026-12-13T13:48:53.096543121Z",
+  "page_sha256": "59ee75bf76dade19f4a14db56c903bd12237baba3dd1483182a237bf474f97b6",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "152/2017/NĐ-CP",
+    "Trích yếu": "quy định tiêu chuẩn, định mức sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-25427.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_37 + 38_152-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2H1dvbxtUNzF_h-c26VcD4Egcq0QnoNJMKJMp14eIFYC7iLhWKG55gBtp5yuYgZtTw602lKibhojuGG9ErEp8g~~&file_name=2018_37+%2b+38_152-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_37 + 38_152-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2H1dvbxtUNzF_h-c26VcDwpun8cQ150V078cYmv2NWEr0P0X_1X9Jf0yizoA2Vr3YrEy5w6URSSqVnx_y3HY0g~~&file_name=2018_37+%2b+38_152-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25428/2018_37---38_152-2017-NĐ-CP.doc",
+      "sha256": "225840ff5cc73c81d76cbc20f0fdcb94eb1fad536d4dfebf118d487f9756403f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

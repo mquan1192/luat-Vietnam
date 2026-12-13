@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26921",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2018-nd-cp-26921.htm",
+  "fetched_at": "2026-12-13T13:41:38.421144195Z",
+  "page_sha256": "d77597efcf7da96e9f82074a4e9f907dbd245e5f2c61388abdf8d5ec3c0e271c",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "96/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết về giá sản phẩm, dịch vụ thủy lợi và hỗ trợ tiền sử dụng sản phẩm, dịch vụ công ích thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-26918.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2018-07-17",
+  "files": [
+    {
+      "name": "2018_783 + 784_96-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk3NPDt6MQ0J5D4jNzPEBF3tqhqHYGrWZmnsbQjDA6wm2_riSV2HC2AatZ2EIFv13zWpUF1eRDYhgSP9mlCL4Pw~~&file_name=2018_783+%2b+784_96-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_783 + 784_96-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk3NPDt6MQ0J5D4jNzPEBF9vj2Kv-UJODrjLwyBjyqnlnWcl57zn_YFiPwxr1ef2dWsGGPvyef82fC039eDGeVw~~&file_name=2018_783+%2b+784_96-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26921/2018_783---784_96-2018-NĐ-CP.doc",
+      "sha256": "6afed19168957c1ca04938218a777eb8bf34e5b03326f3233a7107070971451e",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

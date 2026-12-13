@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24302",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2017-nd-cp-24302.htm",
+  "fetched_at": "2026-12-13T13:53:53.878283433Z",
+  "page_sha256": "4283ba118634d1e7ca84ac97ba17f2000877b957b0bde2a0d48bd32292420d00",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/07/2017",
+    "Ngày hiệu lực": "05/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "85/2017/NĐ-CP",
+    "Trích yếu": "quy định cơ cấu, nhiệm vụ, quyền hạn của hệ thống tổ chức thống kê tập trung và thống kê bộ, cơ quan ngang bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-24299.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2017-07-30",
+  "files": [
+    {
+      "name": "2017_527 + 528_85-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRba7wUbjXieRqZGCavsm0QdfNH96f6xuIsR1ine5QFvOy-f4Gnt6cvKGShbzREV9n64WsAgAXI1Rp9sixk6FG9A~~&file_name=2017_527+%2b+528_85-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_527 + 528_85-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRba7wUbjXieRqZGCavsm0Qflr1LNEEoD_u3QSIJsn33kfRN8rFLe8zpsfTlXgT69gta2A4_9l-aHbSH7npshO1g~~&file_name=2017_527+%2b+528_85-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24302/2017_527---528_85-2017-NĐ-CP.doc",
+      "sha256": "ca00eaa4fbce6530ab50ae9a482cd9cfa3efa0d89cb7747fae8898e487fb8263",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21253",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-btc-21253.htm",
+  "fetched_at": "2026-12-13T14:24:26.401968039Z",
+  "page_sha256": "d5a396f5c8aa10ccd85db7a7ce1e76157b7d3220d53f601ccc30c4cf0c296602",
+  "attrs": {
+    "Công báo": "1173+1174",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "16/VBHN-BTC",
+    "Trích yếu": "hợp nhất Nghị định quy định về xử phạt vi phạm hành chính lĩnh vực về thuế và cưỡng chế thi hành quyết định hành chính thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11731174-21250.htm",
+  "cong_bao_title": "Công báo số 1173+1174 ngày 2016-11-12",
+  "files": [
+    {
+      "name": "16_VBHN-BTC(15781).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM4FbnCjDToXm5HeC_yrOBMPCw28I4ab42PvdgiuXHDUM8tuueZOh5UoN0SvA3LtE&file_name=16_VBHN-BTC(15781).pdf",
+      "path": "raw/congbao/21253/16_VBHN-BTC-15781-.pdf",
+      "sha256": "1d847b0ef40fac6b27eae5a2f05fa899c015b5fa2b71e41b23b5e9c37037c6fb",
+      "bytes": 889261,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

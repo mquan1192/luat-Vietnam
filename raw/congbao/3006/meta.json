@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2010-nd-cp-3006.htm",
+  "fetched_at": "2026-12-13T15:36:56.049845130Z",
+  "page_sha256": "ca4a76da4d9b96f235c17531da4e8427f157e88f4aa03fcf3307f8ceb076fdd6",
+  "attrs": {
+    "Công báo": "566 + 567",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/09/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "95/2010/NĐ-CP",
+    "Trích yếu": "quy định về cấp phép và phối hợp hoạt động với lực lượng tìm kiếm, cứu nạn nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/566-567-3001.htm",
+  "cong_bao_title": "Công báo số 566 + 567 ngày 2010-09-27",
+  "files": [
+    {
+      "name": "2010_566 + 567-95_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLBQb0AztTzZveaaIs2xSw3YM_Kfsq7wp3N_VWWUrxh1whCEWsshKaDgHV8ap3uC3&file_name=2010_566+%2b+567-95_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3006/2010_566---567-95_2010_NĐ-CP.pdf",
+      "sha256": "83bca5155857b79b3104b19dc44391cf362924c7b0042b832c8ea6be6ce67b1f",
+      "bytes": 321956,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

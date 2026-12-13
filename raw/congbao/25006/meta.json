@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2017-nd-cp-25006.htm",
+  "fetched_at": "2026-12-13T13:51:01.829277282Z",
+  "page_sha256": "8226e36993a97726d35e6ec9853a471d0bc05eb7e7b1ab4a519776aa7eefcde5",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "120/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật thi hành tạm giữ, tạm giam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-25005.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2017-11-16",
+  "files": [
+    {
+      "name": "2017_829 + 830_120-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_g7GhX16ThxcpEGkEGcOzQlR3panPIlthmoJXD85AFnfG3aSldtxVyYBeAGw5OA2c9DGpOu5W1LlU55eTFe4vg~~&file_name=2017_829+%2b+830_120-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_829 + 830_120-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_g7GhX16ThxcpEGkEGcOzddw9cMEzdSzQmu5KXQXnbzRFqbQBKSgimJ5v2KwZ6yWVbiidL_WnnbVx4JyNbFg4Q~~&file_name=2017_829+%2b+830_120-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/25006/2017_829---830_120-2017-NĐ-CP.doc",
+      "sha256": "4e4e526ea5439ad919f5e581a536124706c10c8aaf8ea0704f6b6dbfe13cdbb4",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6660",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2011-nd-cp-6660.htm",
+  "fetched_at": "2026-12-13T15:32:17.930195123Z",
+  "page_sha256": "d4d97b64692d852eeecbf2c130e0f885307e6128f217f0f52a37de4fbc240875",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Luật Hoạt động chữ thập đỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-7212.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2011-01-22",
+  "files": [
+    {
+      "name": "2011_65 + 66-03_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT_Wq120fdCioda0QNpCu58U9uvkOgY1HOXVdzOnc9VFkt0PhagHiwLpAIq1TMdpA&file_name=2011_65+%2b+66-03_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6660/2011_65---66-03_2011_NĐ-CP.pdf",
+      "sha256": "2a8b3765c7f20d2a39c515f25dbf4945f396be9265062e9d66754ba4904d9b9c",
+      "bytes": 306702,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

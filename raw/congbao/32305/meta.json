@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32305",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm",
+  "fetched_at": "2026-12-13T13:23:29.529031348Z",
+  "page_sha256": "3d392eab9a129c314b469b06f376b95592155ba42c1bf9d407f73c729bed3e32",
+  "attrs": {
+    "Công báo": "1015 + 1016 , 1017 + 1018",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/10/2020",
+    "Ngày hiệu lực": "05/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "125/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính về thuế, hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1015-1016-32303.htm",
+  "cong_bao_title": "Công báo số 1015 + 1016 ngày 2020-11-02",
+  "files": [
+    {
+      "name": "2020_1015 + 1016_125-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYzAUt8aLZGWJ2shvNBhEV2lmjk6WXbFRsiNbkL4Zi3Mf5He_2zSjnDU3JmWZsiudu69ZEIq2JrY1R-7ffqDEw~~&file_name=2020_1015+%2b+1016_125-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1015 + 1016_125-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYzAUt8aLZGWJ2shvNBhEcGyYJtzq31H71WiPJc5IYy8BSeMdsNGtxQNfUhJ0lfqK3y7dz0xbP33x42tgoU3hw~~&file_name=2020_1015+%2b+1016_125-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32305/2020_1015---1016_125-2020-NĐ-CP.doc",
+      "sha256": "abbf7f15cf19b71fa4f154babeeae53a5fb95a725195fc28469597cc50042d58",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1017 + 1018_125-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYzAUt8aLZGWJ2shvNBhEcqqrdP8hJFgn0_ZvSTvCvRDgM98KTmyBTlVgq79nDJmMaSk8QA8ryc9uoXw2s4RUA~~&file_name=2020_1017+%2b+1018_125-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1017 + 1018_125-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYzAUt8aLZGWJ2shvNBhEVeN-Id2B_N1q_z0vRIkBCh7wWYugU4Layqj1L4N_VNAICtqO5gcrnnRfPanrXgGdw~~&file_name=2020_1017+%2b+1018_125-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32305/2020_1017---1018_125-2020-NĐ-CP.doc",
+      "sha256": "b4da574b3173e03a5aee786411851d4db27e374779c3ee5e2e90c1d880eed622",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

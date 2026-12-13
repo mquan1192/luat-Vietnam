@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472000",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-422-2026-nd-cp-472000.htm",
+  "fetched_at": "2026-12-13T12:06:20.573601766Z",
+  "page_sha256": "ff8f997f1ce4dca0d940bf0fc31747ec936863fdf8a26f057db34b11519d6e0a",
+  "attrs": {
+    "Công báo": "596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/11/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "422/2026/NĐ-CP",
+    "Trích yếu": "Quy định cơ chế, chính sách phát triển thành phố Đồng Nai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/596-47624.htm",
+  "cong_bao_title": "Công báo số 596 ngày 2026-12-08",
+  "files": [
+    {
+      "name": "2026_596_422/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRsJkgt9PJMrESeSS2soDMXBl7HcWu3p6Q7-8SGh5KSNBsL5A6MfB1aGIesW3cZqSJpjb9eZryJLJI4_B-DR0UA~~&file_name=2026_596_422%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/472000/2026_596_422-2026-NĐ-CP.docx",
+      "sha256": "c51f878a5ad9ca0c1feca8fe8a99eb7af9a4931fde3cfe6951c0f25401f748fe",
+      "bytes": 67822,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_596_422/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRsJkgt9PJMrESeSS2soDMXdM2gtpauOGwXkifj6rbx64Zyiuwz-eESvyy4QVYekZQHER-0sa-P67sgLbUwNSIw~~&file_name=2026_596_422%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

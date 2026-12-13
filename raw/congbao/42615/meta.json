@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42615",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2024-nd-cp-42615.htm",
+  "fetched_at": "2026-12-13T12:50:38.422199489Z",
+  "page_sha256": "6af638cfff2910786c63af7afc91b498d953a19e8b0489d5b1de99e0a381eebd",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/08/2024",
+    "Ngày hiệu lực": "20/08/2024",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "107/2024/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-42614.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2024-08-30",
+  "files": [
+    {
+      "name": "2024_1009 + 1010_107-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb1pnCNjF3M4QC5z6VloADWIDLIiLl3GFD-jWZUFuJB0Lab7iBRKk8HvHhnRzwKcgjZ6W6REodZW1nHv96TJ_XQ~~&file_name=2024_1009+%2b+1010_107-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1009 + 1010_107-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb1pnCNjF3M4QC5z6VloADQYcw-I4rZ86W5d13bfZEwvBauWrgJF5C7yH4-lE75cp8Kqk9hlGj3vzJQO3U_eE0Q~~&file_name=2024_1009+%2b+1010_107-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/42615/2024_1009---1010_107-2024-NĐ-CP.doc",
+      "sha256": "da735cbabd115afc14a03bd16aa8b5ea4bc39703e8ab608968310bbe99587ebe",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

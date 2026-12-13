@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45602",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-191-2025-nd-cp-45602.htm",
+  "fetched_at": "2026-12-13T12:36:10.695411322Z",
+  "page_sha256": "0abf62b1e920aac11252074eb004aec9643f0c32f88f822349dcae9af99deb98",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "191/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quốc tịch Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-45600.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2025-07-25",
+  "files": [
+    {
+      "name": "2025_979 + 980_191-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIHgNqj8tmUJK5bJEZ8eeadHmaqhOPl9y86HBCyezMw8PtTYl3tzoxqv23OIENz2cyf2aYh64P6mtSkFGVPuqpg~~&file_name=2025_979+%2b+980_191-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_979 + 980_191-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIHgNqj8tmUJK5bJEZ8eeaTGh2y6w8kMZefq8x3xk11k70A4bDUc4N-OUzYxYQdHN4LujPveB_Eg9dxDTscItGg~~&file_name=2025_979+%2b+980_191-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45602/2025_979---980_191-2025-NĐ-CP.doc",
+      "sha256": "50c41c877e66f6cc92295d7244a88ab6fccf0b331b4caf660a209d3be3db0161",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

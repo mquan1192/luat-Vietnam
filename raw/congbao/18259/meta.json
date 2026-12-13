@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18259",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-170-2015-tt-btc-18259.htm",
+  "fetched_at": "2026-12-13T15:12:31.516034705Z",
+  "page_sha256": "b5324caf2356af56a9d2e880a6ba7c9d6fa8dca8249b1c7744f7f124a68fe820",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "170/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý lệ phí thẻ Căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "170_2015_TT-BTC(12855).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuW4QsTX-Plpc6Vb8Lg9IIyX4umirmCYzRHAA4vUa_ODADzlPUxQDNA-93t3xJBT5&file_name=170_2015_TT-BTC(12855).pdf",
+      "path": "raw/congbao/18259/170_2015_TT-BTC-12855-.pdf",
+      "sha256": "1a257857f83a3c31b4c1dce84463aec5e24afa0dc744dbe3a73daabfa3bc1791",
+      "bytes": 301176,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

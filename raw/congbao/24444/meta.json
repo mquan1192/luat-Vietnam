@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24444",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2017-nd-cp-24444.htm",
+  "fetched_at": "2026-12-13T13:53:16.710925572Z",
+  "page_sha256": "449db4b966a458bc581a33546ed9e76d7d730ff10edf1ded8a7f81de84254813",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/08/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "94/2017/NĐ-CP",
+    "Trích yếu": "về hàng hóa, dịch vụ, địa bàn thực hiện độc quyền nhà nước trong hoạt động thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-24441.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2017-08-22",
+  "files": [
+    {
+      "name": "2017_607 + 608_94-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7o6A9B1rqzAlslcNAfPTlCEoL5LHzDOrRD3rlfEtBQIFavh7q7P-UolQ9scT60frMrXXvKEc1DmSpOCZZyeXbg~~&file_name=2017_607+%2b+608_94-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_607 + 608_94-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7o6A9B1rqzAlslcNAfPTlLXCj99wMs1p7sFHj2DHvT_mxqhwxjjdIs-YRcna1ye6PDecld0mFkK9jHKe7dVf_Q~~&file_name=2017_607+%2b+608_94-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24444/2017_607---608_94-2017-NĐ-CP.doc",
+      "sha256": "74f64a2ecd1d36c695991a5eacd6a4eb8776ce1f237add9d5dd99ddece5ac4e2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

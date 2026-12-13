@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15612",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2012-tt-bct-15612.htm",
+  "fetched_at": "2026-12-13T15:29:51.656956914Z",
+  "page_sha256": "d4b255c7c1e643b500b00a11a534b929f6cb902442eafa0f723ca29c61463bd7",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2012",
+    "Ngày hiệu lực": "25/05/2012",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "08/2012/TT-BCT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-15610.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2012-04-22",
+  "files": [
+    {
+      "name": "2012_341 + 342-08_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgdjJf1nJDzDtr6VCTKqFsJV5L4LXrKosuDDG77253YpE54JpgtqV72fwYbrrEhmLf06tebVr4PTWmATLWcEmKQ~~&file_name=2012_341+%2b+342-08_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15612/2012_341---342-08_2012_TT-BCT.pdf",
+      "sha256": "03617ee73105b35c5e084af06196c2bcfa1a99cb59447ee95c1d539c2e112acb",
+      "bytes": 253244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

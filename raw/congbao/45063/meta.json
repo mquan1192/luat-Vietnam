@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45063",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2025-nd-cp-45063.htm",
+  "fetched_at": "2026-12-13T12:39:12.208750344Z",
+  "page_sha256": "348c27d0f69a7dd194f42b3d653a7482f2a7f31b3ab3f474c126aee5f53e2b92",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "141/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Thanh tra Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-45061.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_777 + 778_141-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwxNmer33V74FiDz0bvUSEqCe87iicC_gDrN7BcVc5PpsTQnxL1zPPxWClaxC3Zi3U15oBICAtYKD2h77coli3A~~&file_name=2025_777+%2b+778_141-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_777 + 778_141-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwxNmer33V74FiDz0bvUSEibRyYPJjsyz-RNv-vFZk_31g6Q8oQSiALG1oPCfjPGLdU39Wj9ID2znQam9J4BS9w~~&file_name=2025_777+%2b+778_141-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45063/2025_777---778_141-2025-NĐ-CP.doc",
+      "sha256": "8031997fe98ff6031501f10194e12f15d2688468e4f8a37d21a58d629fc14f57",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

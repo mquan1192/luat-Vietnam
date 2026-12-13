@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3482",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2014-nd-cp-3482.htm",
+  "fetched_at": "2026-12-13T14:56:40.245717643Z",
+  "page_sha256": "b1b61d8679aead4fb1ae480525af8eebb1a95fc2b57e19495bef1efd7ce27945",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/01/2014",
+    "Ngày hiệu lực": "25/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2014/NĐ-CP",
+    "Trích yếu": "quy định chế độ áp dụng, thi hành biện pháp xử lý hành chính đưa vào trường giáo dưỡng và cơ sở giáo dục bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-3478.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2014-01-26",
+  "files": [
+    {
+      "name": "2014_145 + 146-02_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF_19aZbmq8w1M3oalb9msnna_lhNM4jkEx-vHk9FrtK4gcupX4sw_RNKYa39b8US&file_name=2014_145+%2b+146-02_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3482/2014_145---146-02_2014_NĐ-CP.pdf",
+      "sha256": "ae2db9e62fa250145ea6346bfc0a22a1903015aa9cd6dcff539ceab289f3d381",
+      "bytes": 507096,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

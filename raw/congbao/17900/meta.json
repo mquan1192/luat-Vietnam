@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17900",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2015-nd-cp-17900.htm",
+  "fetched_at": "2026-12-13T14:35:04.613063326Z",
+  "page_sha256": "4044d9c65e5471e25e28a42d5f84e4c1de3ce3562ca2f41c553f728bae3d4909",
+  "attrs": {
+    "Công báo": "1107+1108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "110/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 21/2010/NĐ-CP ngày 08 tháng 3 năm 2010 của Chính phủ về quản lý biên chế công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11071108-17897.htm",
+  "cong_bao_title": "Công báo số 1107+1108 ngày 2015-11-09",
+  "files": [
+    {
+      "name": "110_2015_NĐ-CP(12554).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1GOGL4gq_DzUBky-QIo5FX1dpNIXeIk4G73vB5s7JRBgIFsU08_TmKCbsPi7obD&file_name=110_2015_N%c4%90-CP(12554).pdf",
+      "path": "raw/congbao/17900/110_2015_NĐ-CP-12554-.pdf",
+      "sha256": "6486cd70ce37084f5cf17ba30d474e6fe8a7fc6417b0e56be7b67f3afa17be54",
+      "bytes": 286601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

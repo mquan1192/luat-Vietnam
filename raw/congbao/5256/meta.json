@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5256",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2011-nd-cp-5256.htm",
+  "fetched_at": "2026-12-13T14:25:53.074389042Z",
+  "page_sha256": "548daeb7b532d6b3800bbf50ee04399b08ba63cefa5d20a18de6b1e044766e60",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "123/2011/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Kinh doanh bảo hiểm và sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-13940.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2012-01-07",
+  "files": [
+    {
+      "name": "2012_57 + 58-123_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqqG5cGwauafs636Ewx4pbLqCVM1E3bIv2gdgbam-5CXZFBIVYqvDsZCAYFAZpG-e&file_name=2012_57+%2b+58-123_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5256/2012_57---58-123_2011_NĐ-CP.pdf",
+      "sha256": "42bd7a088421c772876114f670d4e21f0332fbea87b41ffaf02174144cb0177b",
+      "bytes": 354433,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

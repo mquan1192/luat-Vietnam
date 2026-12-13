@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12256",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2011-nd-cp-12256.htm",
+  "fetched_at": "2026-12-13T15:19:53.053194651Z",
+  "page_sha256": "6771dca0ef2dac9c6b7bb3a5dad553a82365da06f18ddc0448436631da88fec4",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/08/2011",
+    "Ngày hiệu lực": "05/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2011/NĐ-CP",
+    "Trích yếu": "quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các cơ quan, tổ chức có thuê mướn lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-70_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRuxSRws0tuOeWCtzgwBoa_DAqhKkhGx_HVlbEXLYHM9xUVCt3DRsW6AtCqXrRZ1i&file_name=2011_495+%2b+496-70_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/12256/2011_495---496-70_2011_NĐ-CP.pdf",
+      "sha256": "1036acb498535065a5c45db7fb051b1ea2776a174e990299fb545b14e82c4146",
+      "bytes": 249475,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

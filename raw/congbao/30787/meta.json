@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30787",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-22-2020-nd-cp-30787.htm",
+  "fetched_at": "2026-12-13T13:29:29.205421171Z",
+  "page_sha256": "813bf88426f4ffbf405b84c76279bbf37fbdb6820f879c1af0b0dae71b5e0753",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "25/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "22/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 139/2016/NĐ-CP ngày 04 tháng 10 năm 2016 của Chính phủ quy định về lệ phí môn bài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_22-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNiQNcrvqyVgXQ4S_99_tNTw4FcB6U0CLlmtIKgsvduufydUhlgfPYhQ6eLmnwnXIxS7rFNh7IVFddNSDFeuTIQ~~&file_name=2020_253+%2b+254_22-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_253 + 254_22-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNiQNcrvqyVgXQ4S_99_tNfKz-Vh8EvjkO1K9yGl2u8UDNjKyLNaKu_OINKIofTkZqFfkGPE8pxyOMVNG6HpfvA~~&file_name=2020_253+%2b+254_22-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30787/2020_253---254_22-2020-NĐ-CP.doc",
+      "sha256": "a6e2adf56ce48f739c0f3824e3bb91c2fc2dcabf8a5eb2fe36b588f0766f6ffc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19068",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-225-qd-ttg-19068.htm",
+  "fetched_at": "2026-12-13T14:46:33.803069808Z",
+  "page_sha256": "53847a1fb8ad6b779d0c4ef9e5a2275d6604ff89a86489c010d3d5a6c6ecf87b",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/02/2016",
+    "Ngày hiệu lực": "04/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "225/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch cải cách hành chính nhà nước giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-19066.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2016-02-19",
+  "files": [
+    {
+      "name": "225_QĐ-TTg(13631).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRed63XRk3qWQMjqub8Mj3d3HxkkI2R15K1BCCl2y_k_wTahUs4sAfyPoFAarLQarL&file_name=225_Q%c4%90-TTg(13631).pdf",
+      "path": "raw/congbao/19068/225_QĐ-TTg-13631-.pdf",
+      "sha256": "5447be08bf9226147af24987a0a8d70225c71f24b716821c3f6587ecff36a86f",
+      "bytes": 390180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

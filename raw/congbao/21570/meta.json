@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21570",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-314-2016-tt-btc-21570.htm",
+  "fetched_at": "2026-12-13T14:30:22.009322963Z",
+  "page_sha256": "652357093b5b4926035d58ffaca233906ec2d1b28ac40a78b4b529923f7d235c",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2016",
+    "Ngày hiệu lực": "15/01/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "314/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều tại Nghị định số 24/2016/NĐ-CP ngày 05 tháng 4 năm 2016 của Chính phủ quy định chế độ quản lý ngân quỹ nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "314_2016_TT-BTC(16070).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_cTTC3v58D-MOBaEShIkSR-He3ZLHvWd4GcixyxgpOItW-4TEamp_XB1sBCISLLu&file_name=314_2016_TT-BTC(16070).pdf",
+      "path": "raw/congbao/21570/314_2016_TT-BTC-16070-.pdf",
+      "sha256": "3f6c11885a2bf8ba8dfd5bac8d03f8e514c6d0a7f1252396ccfb89197a42ef64",
+      "bytes": 6690174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

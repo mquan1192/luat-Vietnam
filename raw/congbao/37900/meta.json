@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37900",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-64-2022-nd-cp-37900.htm",
+  "fetched_at": "2026-12-13T13:08:43.568811533Z",
+  "page_sha256": "5c7d1fed600014ad9ab0915bcb5212a6bf1ac5059a2d72fc182d5d1618dcbac2",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/09/2022",
+    "Ngày hiệu lực": "15/09/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "64/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-37899.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2022-09-25",
+  "files": [
+    {
+      "name": "2022_733 + 734_64-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1bdDeSuarmPE_WUKKt7Kg63heoUW6fmNUhXLwMnCCvblT4mMlbqrLTLsEqs67A7L9e0v0x-fh9_FMjP85LzQKw~~&file_name=2022_733+%2b+734_64-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_733 + 734_64-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1bdDeSuarmPE_WUKKt7Kg2X4_pK68CvctRlNWi6nOvsexhXdTfcMnLWwoyk27awcqZ1ZqPr_iwCfbjdAkTxVgg~~&file_name=2022_733+%2b+734_64-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37900/2022_733---734_64-2022-NĐ-CP.doc",
+      "sha256": "bf21b60db1758bf14bb458e2aa078a844137832a1351db4020663cd4f749cbf3",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

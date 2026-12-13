@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5693",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2013-qd-ttg-5693.htm",
+  "fetched_at": "2026-12-13T14:24:20.555924440Z",
+  "page_sha256": "f0965616ddfcf441aff25e04df5d5ff847c540d21107c5f05452551e55b27a43",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/06/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "34/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Chính sách phổ biến thông tin thống kê Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-5691.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2013-06-15",
+  "files": [
+    {
+      "name": "2013_331 + 332-34_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0ZQb9J4VjybuSnjhDAjLzvlLrKCowTlk8xqFkCaNOn4yiIBcXx01c_94g5sLvGqz&file_name=2013_331+%2b+332-34_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5693/2013_331---332-34_2013_QĐ-TTg.pdf",
+      "sha256": "62930dd8bae1e2b669aa32ff37b45084bd4feea8afad8200ef389b4c12cebc41",
+      "bytes": 377777,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

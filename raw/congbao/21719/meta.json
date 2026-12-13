@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21719",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-301-2016-tt-btc-21719.htm",
+  "fetched_at": "2026-12-13T15:08:07.732499823Z",
+  "page_sha256": "12369261700f7e79dcea9d6d92c3646fbd760a0787eb31e03fff7075f9c50d8a",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "301/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-21713.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2017-01-05",
+  "files": [
+    {
+      "name": "301_2016_TT-BTC(16211).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9IsrNtkUibKWel8vWRrj0nre3hiHYJisQ2bVrbKCEM7l_LJ-hkTrOcVsyWfx8m3Q&file_name=301_2016_TT-BTC(16211).pdf",
+      "path": "raw/congbao/21719/301_2016_TT-BTC-16211-.pdf",
+      "sha256": "95987bc2708164e81c7fae53994dd3d195b58a7057007de9c420ebd8c73d3829",
+      "bytes": 400206,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

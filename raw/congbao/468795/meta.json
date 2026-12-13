@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468795",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2026-nd-cp-468795.htm",
+  "fetched_at": "2026-12-13T12:24:37.453085231Z",
+  "page_sha256": "62d3283e6a7e0a7daaa1ca52d432e66cfe4e8100fac367576a9ad1d31396ee51",
+  "attrs": {
+    "Công báo": "76",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2026",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "23/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực tài nguyên nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/76-46974.htm",
+  "cong_bao_title": "Công báo số 76 ngày 2026-02-01",
+  "files": [
+    {
+      "name": "2026_76_23/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwhY8IFphri8JF99JzHADMoJsrWryUXhMjYjKHPg3LYfWsX7a2W-6T7VXqtjKDybNO&file_name=2026_76_23%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468795/2026_76_23-2026-NĐ-CP.docx",
+      "sha256": "bdaba333da2cc3da673dbe742cd503cdf3eb28522e520892bb12d39ba7428a55",
+      "bytes": 494066,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_76_23/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpmAL9JnsaSyT0D2J8sK10yWo0zy7mda0lw83gzqfBPy_1Uk3ffCccSTMlpdRe8Zw&file_name=2026_76_23%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

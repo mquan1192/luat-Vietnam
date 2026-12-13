@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-bxd-5803.htm",
+  "fetched_at": "2026-12-13T15:05:18.809567653Z",
+  "page_sha256": "e65409a925f326e96086bf1a11f0a6198e9057cfcecc81548ae1d71dbb839830",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "02/04/2014",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "02/2014/TT-BXD",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 121/2013/NĐ-CP ngày 10 tháng 10 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động xây dựng; kinh doanh bất động sản; khai thác, sản xuất, kinh doanh vật liệu xây dựng; quản lý công trình hạ tầng kỹ thuật; quản lý phát triển nhà và công sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-5799.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2014-03-03",
+  "files": [
+    {
+      "name": "2014_247 + 248-02_2014_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxaTv3vG0bv8JAxBPqRalwL9yDThy4scWTEX9Ejx5rbhkhTPLQidApmgeW9rkY92g&file_name=2014_247+%2b+248-02_2014_TT-BXD.pdf",
+      "path": "raw/congbao/5803/2014_247---248-02_2014_TT-BXD.pdf",
+      "sha256": "33fd9ec59b4e2dd0078e367c60e308854b4d89a041294df5919b1ed610f25331",
+      "bytes": 403093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

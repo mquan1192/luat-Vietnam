@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-65-2011-nd-cp-4905.htm",
+  "fetched_at": "2026-12-13T14:49:35.886873039Z",
+  "page_sha256": "ef61766546bff7c190d0b6c37d3292a3cec89e0837931c050067e56d2b89a653",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/07/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/2011/NĐ-CP",
+    "Trích yếu": "Thực hiện thí điểm quản lý tiền lương đối với Công ty mẹ - Tập đoàn Viễn thông Quân đội giai đoạn 2011 -2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-11899.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2011-08-12",
+  "files": [
+    {
+      "name": "2011_449 + 450-65_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG7qBRC4hOt8VTknNDlsnSGAM06ND7d55tgCvUjf1-DYwrgO1vzolHY5l82zW1AC2&file_name=2011_449+%2b+450-65_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4905/2011_449---450-65_2011_NĐ-CP.pdf",
+      "sha256": "5e1721f1346f24cec9b455f679296bddd253a93ef753bf620ed79ce2743f19df",
+      "bytes": 301828,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

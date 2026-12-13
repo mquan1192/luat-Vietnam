@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2428",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2014-nd-cp-2428.htm",
+  "fetched_at": "2026-12-13T14:54:21.210333136Z",
+  "page_sha256": "73522703f0e5d440b1147514c0b40c51b226b541b598c8e9b22db47e0aafb374",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-4729.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2014-02-14",
+  "files": [
+    {
+      "name": "2014_203 + 204-08_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp9E1lxQ_ZFVLMawA-Kc9hMb9DeTVC7OcJ7OIJY7vGdYK1payRgXUtod5ZqJ1sH-N&file_name=2014_203+%2b+204-08_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2428/2014_203---204-08_2014_NĐ-CP.pdf",
+      "sha256": "50c9e4406e06388335c69fc12109af175e2469697cffcee5a5a7a8ed854c79f0",
+      "bytes": 549784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3560",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2013-nd-cp-3560.htm",
+  "fetched_at": "2026-12-13T14:32:52.173204153Z",
+  "page_sha256": "04cdd1e81f330b43b7356a9c85e25044664807ad450b232218e9a0c81b3da4e6",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/08/2013",
+    "Ngày hiệu lực": "10/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành Luật dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-7580.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2013-09-03",
+  "files": [
+    {
+      "name": "2013_519 + 520-94_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4ZUQ54l_BPMk-ZyXZrvR_p_exfgHfOB_UHTaos3SB7wCfxXAwVA4BSAHpzMxNa3&file_name=2013_519+%2b+520-94_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3560/2013_519---520-94_2013_NĐ-CP.pdf",
+      "sha256": "c6bbb54893966ed2271e754aeeeb4402e17ee51013a54446c772b87a3ac15f0b",
+      "bytes": 389724,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

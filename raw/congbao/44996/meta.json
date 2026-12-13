@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44996",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2025-nd-cp-44996.htm",
+  "fetched_at": "2026-12-13T12:40:08.099866806Z",
+  "page_sha256": "f0e3c6ca557fa29789eea15d443ddfd00f000a55a61525c12f1c37522fae499b",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/06/2025",
+    "Ngày hiệu lực": "21/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "113/2025/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-44995.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2025-06-15",
+  "files": [
+    {
+      "name": "2025_751 + 752_113-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuJVwKILH30cXWlcJVCrx70Qr-_xvSwGwlZ2391AWOwQ69YW8W6L3NWs0qI4L5AuQbKBcSjr3TX4qUD0XeqLifQ~~&file_name=2025_751+%2b+752_113-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_751 + 752_113-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuJVwKILH30cXWlcJVCrx71GUE_RY5h0Bhq0yKaP5UmqBSvpdXae9C000ZNzoK2AzMzCavfg-k-31viINe5zUBQ~~&file_name=2025_751+%2b+752_113-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/44996/2025_751---752_113-2025-NĐ-CP.doc",
+      "sha256": "9be9b19be8a336e234fec3c811c81100d7394161d6d0e963fd5c78525dc89333",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2398",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-220-2013-nd-cp-2398.htm",
+  "fetched_at": "2026-12-13T14:56:57.106251570Z",
+  "page_sha256": "a495c1e775a106c459229c839cb05d66eeeff2886e3a57a8215fe8e73ceec9bd",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "19/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "220/2013/NĐ-CP",
+    "Trích yếu": "quy định về tố cáo và giải quyết tố cáo trong Quân đội nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2391.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2014-01-14",
+  "files": [
+    {
+      "name": "2014_105 + 106-220_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjloMniRVBzy5Gv7i6DAJwvcxZSXgGHnUD80gxE25jfvgi0RXNzGinOXieUSyiQsv&file_name=2014_105+%2b+106-220_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2398/2014_105---106-220_2013_NĐ-CP.pdf",
+      "sha256": "97c760a0d088e92ed28d9aa5b29136311d30bb973187e52cfb6f9a6098c2298d",
+      "bytes": 334255,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

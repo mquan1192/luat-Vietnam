@@ -930,9 +930,16 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     if !d.nguon.files.is_empty() {
         src.push_str("<div><dt>Bản gốc</dt>");
         for f in &d.nguon.files {
-            // Có kho bản gốc (R2) thì trỏ về đó; không thì về URL của nguồn.
+            // Kho bản gốc (R2) chỉ giữ luật, bộ luật, hiến pháp, pháp lệnh, văn bản hợp nhất (để nằm
+            // trong gói free, xem deploy/r2-dong-bo.sh); văn bản dưới luật trỏ về URL của nguồn.
+            let tren_r2 = matches!(
+                d.loai.as_str(),
+                "Luật" | "Bộ luật" | "Hiến pháp" | "Pháp lệnh" | "Văn bản hợp nhất"
+            ) && !d.id.starts_with("nhap-");
             let href = match (&app.goc_base, &f.path) {
-                (Some(base), Some(p)) => format!("{}/{}", base.trim_end_matches('/'), p),
+                (Some(base), Some(p)) if tren_r2 => {
+                    format!("{}/{}", base.trim_end_matches('/'), p)
+                }
                 _ => f.url.clone(),
             };
             let sha = match f.sha256.as_deref() {

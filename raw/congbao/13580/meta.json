@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "13580",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2015-tt-bnnptnt-13580.htm",
+  "fetched_at": "2026-12-13T14:59:21.020228930Z",
+  "page_sha256": "b147e3ebe18581c01c63a9819686d3b53bf8722fea6e107f9f0b2560690f4819",
+  "attrs": {
+    "Công báo": "631 + 632 , 633 + 634",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "21/2015/TT-BNNPTNT",
+    "Trích yếu": "về Quản lý thuốc bảo vệ thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-13579.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2015-06-28",
+  "files": [
+    {
+      "name": "2015_631 + 632-21_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP5NGJPyAuFQ7DwfWKy22Q8iVzzg9pirQnbHvksvXmQ7tQTwT3G9pJ85j9VUD3_bBAnRFEhu3lub4QbHZpeHeeQ~~&file_name=2015_631+%2b+632-21_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/13580/2015_631---632-21_2015_TT-BNNPTNT.pdf",
+      "sha256": "3cdf09092786a0a8272840d423b66b27c8ece569268de8373a33b6369d9dd2e1",
+      "bytes": 1312893,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_633 + 634-21_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP5NGJPyAuFQ7DwfWKy22Q0cOmnKA9Qp0MZpXERa_yHQeCX_413tL12UZFCNnwlXqEC0kRACueck4Vdy7pNqBGA~~&file_name=2015_633+%2b+634-21_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/13580/2015_633---634-21_2015_TT-BNNPTNT.pdf",
+      "sha256": "f3083dbf9e7f4ca889ba2fe7b5ba547b0ff24ea97556783b0a4f9fe4262d24ae",
+      "bytes": 1112823,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

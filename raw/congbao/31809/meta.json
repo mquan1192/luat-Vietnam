@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31809",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2020-nd-cp-31809.htm",
+  "fetched_at": "2026-12-13T13:25:31.565985471Z",
+  "page_sha256": "8a913b7ced398bdaf676f9a6b9d76808e78d2a02e4f5cb4f66551d3cde775de9",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "88/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật An toàn, vệ sinh lao động về bảo hiểm tai nạn lao động, bệnh nghề nghiệp bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-31808.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2020-08-11",
+  "files": [
+    {
+      "name": "2020_821 + 822_88-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJpqjlnWoUmWCPqzM2YiqZTcsOQ1lVjUPmbNnoBSmyv7BfMuBbavuit7Xh4f9IYE-xsXYBpWAntiWSeHsue7iQ~~&file_name=2020_821+%2b+822_88-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_821 + 822_88-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJpqjlnWoUmWCPqzM2YiqRdJGSN-gNOM4U5VH00VPanyBq64lEbNZtPcTdAynRIyipr3FhBxhfnjIdlVYXak8w~~&file_name=2020_821+%2b+822_88-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31809/2020_821---822_88-2020-NĐ-CP.doc",
+      "sha256": "b545003a5063ff88c1b1b85138717eb3d774799a808c94715c822b99b7315c79",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    }
+  ]
+}

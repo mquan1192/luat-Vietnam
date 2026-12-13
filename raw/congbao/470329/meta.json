@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470329",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-332-2026-nd-cp-470329.htm",
+  "fetched_at": "2026-12-13T12:10:08.380277545Z",
+  "page_sha256": "5a4fee9655f893930f16a810ef7f82f1f277b4e75567532e08c2f56642696761",
+  "attrs": {
+    "Công báo": "497",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/08/2026",
+    "Ngày hiệu lực": "19/08/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "332/2026/NĐ-CP",
+    "Trích yếu": "Quy định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-47436.htm",
+  "cong_bao_title": "Công báo số 497 ngày 2026-09-03",
+  "files": [
+    {
+      "name": "2026_497_332/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ_IFqF1rjRmmeGnmewQnZzlA4O-kFWMxIMY0vQUbfFhOopRTQkPbnpbD8qY4UxXi6SNkNypOcd3utYCs0a_uYw~~&file_name=2026_497_332%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470329/2026_497_332-2026-NĐ-CP.docx",
+      "sha256": "aa7480dec25adaaf3ed46b5e340ed121319c4b576e2413934b2f6e4eee9eefc1",
+      "bytes": 131918,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_497_332/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ_IFqF1rjRmmeGnmewQnZwTldLCUNVJBcyq_fSkyfxajpvq0qsSeMuOfrUvPNhfCPQN-fW6Qa6JI2dQd5EVauw~~&file_name=2026_497_332%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

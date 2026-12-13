@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15889",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2012-tt-btc-15889.htm",
+  "fetched_at": "2026-12-13T15:35:28.767229991Z",
+  "page_sha256": "3acede47e9d002591cbdb08fc5e583bcb19fb03743fae4c83d8799238027318c",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "70/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý sử dụng phí khai thác và sử dụng dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-15886.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2012-05-23",
+  "files": [
+    {
+      "name": "2012_373 + 374-70_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnSkUyGuF1EImGUz5UgurJtxCNKdkfPz3elN1V6BU_Ia_urDJHms2JrjxsqyJHb6DnyuqjARlSS2VzDMmHnX5Kw~~&file_name=2012_373+%2b+374-70_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15889/2012_373---374-70_2012_TT-BTC.pdf",
+      "sha256": "1bf017842539c117ad0692699b7d76729a0d77ae8bd2658617ae50cfe0acf931",
+      "bytes": 281607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

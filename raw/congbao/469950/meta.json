@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469950",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-268-2026-nd-cp-469950.htm",
+  "fetched_at": "2026-12-13T12:12:49.859330540Z",
+  "page_sha256": "0bda48be4ea684aee99c06a4b225d6a218f3a480bc8b3299b6b3152f31b91070",
+  "attrs": {
+    "Công báo": "395",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "20/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "268/2026/NĐ-CP",
+    "Trích yếu": "về khuyến nông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-47316.htm",
+  "cong_bao_title": "Công báo số 395 ngày 2026-07-14",
+  "files": [
+    {
+      "name": "2026_395_268/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCjf8xafi0g8Ofn8VutzcgpKCS_6pho5D-XaCHtKc7KZ-nfAvntjDXdkOewi1AeUvTiEcAXB2LfmSkyeVOQRRMw~~&file_name=2026_395_268%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469950/2026_395_268-2026-NĐ-CP.docx",
+      "sha256": "4907ef4f186b28eacf15ac86aa8975ef3e8920d3a138241f70946ad6bd9105e6",
+      "bytes": 64041,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_395_268/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCjf8xafi0g8Ofn8VutzcghrKaN0_PrIwDCxThteXvur3yJ9zjFowwX0sdYXXur2ej7ISqmUNH5az5-6TC_FQeA~~&file_name=2026_395_268%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

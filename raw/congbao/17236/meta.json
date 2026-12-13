@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17236",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2015-nd-cp-17236.htm",
+  "fetched_at": "2026-12-13T14:37:44.492262321Z",
+  "page_sha256": "d3aefbf30614628dfc64388b3eb7b6be668405b35d0b84ecaf34bfa2dc53e76e",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/2015/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-79_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdycozMe2yiAejrbH0kFhlFvRnVqLbCNezZPPlI1FRRpGpPIABMph9ZViszLgFmVM12RqBCQnwQveWxA5ER_9Ug~~&file_name=2015_1007%2b1008-79_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17236/2015_1007-1008-79_2015_NĐ-CP.pdf",
+      "sha256": "403c20f5ddf81a0f1eb699c117f23a72b8d2c6e91519991cf4967505abbd7683",
+      "bytes": 443798,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

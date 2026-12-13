@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29196",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2019-nd-cp-29196.htm",
+  "fetched_at": "2026-12-13T13:33:38.114936285Z",
+  "page_sha256": "cc91166074f1b5e71d5f169b1b2d9e866d67bf13f97cb6fe768d717ff67eb05d",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/2019/NĐ-CP",
+    "Trích yếu": "quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-29195.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2019-07-10",
+  "files": [
+    {
+      "name": "2019_547 + 548_58-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRktMHGTlMh7R-6rNHIye2QrJITrZDgr7Wbd02OYxqAauNvD8TVxMi8AIYk3egcem9AtmYgyf7hW9PlQJjXzHyQg~~&file_name=2019_547+%2b+548_58-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_547 + 548_58-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRktMHGTlMh7R-6rNHIye2QqEV6hyCHToU2UShWR7T-neJ6S4GB-U1ALxbLefRsaT6TO8OawLPW52gkl_VTkmbEA~~&file_name=2019_547+%2b+548_58-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29196/2019_547---548_58-2019-NĐ-CP.doc",
+      "sha256": "d72c930a6da924aeb59789219b7d70e53790321f3a0ff76217b19d3b08ef63d0",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

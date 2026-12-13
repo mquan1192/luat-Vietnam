@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1866",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2010-nd-cp-1866.htm",
+  "fetched_at": "2026-12-13T14:35:56.603414781Z",
+  "page_sha256": "d90ed6614531c3a37cd98a3434be521917271f86eee96c99d9f1b6c5a6ae439e",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/10/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "102/2010/NĐ-CP",
+    "Trích yếu": "hướng dẫn chi tiết thi hành một số điều của Luật Doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-3567.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2010-10-17",
+  "files": [
+    {
+      "name": "2010_595 + 596-102_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvQRqRGln0Jokip0foqWXEA25Hddci8VjBeAooYHAxzlDG61gAGHiHj2xQfQIMRlq&file_name=2010_595+%2b+596-102_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1866/2010_595---596-102_2010_NĐ-CP.pdf",
+      "sha256": "25d61cb6bd8f8d27a212760a4509bbe53f1d8b46e8c154405f61850ab5d762d5",
+      "bytes": 406135,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

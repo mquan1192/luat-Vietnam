@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468551",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2026-nd-cp-468551.htm",
+  "fetched_at": "2026-12-13T12:25:24.527144173Z",
+  "page_sha256": "20d3628c89c9fa339f97e89e5887ea1d1a1927e8f0bfd5c517fbaa30ce574c3e",
+  "attrs": {
+    "Công báo": "17",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "02/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực phí và lệ phí"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-46911.htm",
+  "cong_bao_title": "Công báo số 17 ngày 2026-01-17",
+  "files": [
+    {
+      "name": "2026_17_02/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwYkuq-SaVcusPB0Ua7RZJYB7cMeqwFBAQn8LeDj_uG6X4dYqWkoL1aQilvmDQFGeA&file_name=2026_17_02%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468551/2026_17_02-2026-NĐ-CP.docx",
+      "sha256": "b865269c07bd678892322d518c37840763abfd002384c77129a0d4b61079080e",
+      "bytes": 47973,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_17_02/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw0IAzh2eq_TyzEywdzyG2q2FgyQkauSsebKaY3U1N83Lwdro87j6MghQFgclQVQ7SxaLfJ413qy3rUSl3IFlBAQ~~&file_name=2026_17_02%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

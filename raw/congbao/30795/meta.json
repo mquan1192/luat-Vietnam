@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30795",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-23-2020-nd-cp-30795.htm",
+  "fetched_at": "2026-12-13T13:29:26.983976621Z",
+  "page_sha256": "7c57e866aa9261cc70fe177f0d3a326726a98b6d49cabb28c78c75e61a0b4940",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "10/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/2020/NĐ-CP",
+    "Trích yếu": "quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-30794.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2020-03-03",
+  "files": [
+    {
+      "name": "2020_255 + 256_23-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFUF4PBGZYYvQczF-EB-Zw1zfxro_iqDETQ1CEhAOVLxcHXv5QhJr7vRBxa-cFMXn70mHC4W2JoWBHT0cafOu-g~~&file_name=2020_255+%2b+256_23-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_255 + 256_23-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFUF4PBGZYYvQczF-EB-Zw29NcEvOLQkSOvfrxxazrNxt16887fWoUsmNWbmniu-yUrs2spkDseO24Y4zViB7Ww~~&file_name=2020_255+%2b+256_23-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30795/2020_255---256_23-2020-NĐ-CP.doc",
+      "sha256": "a6ebba5e8e71d90fb143d883f0595c8bc25f13ead775af51f99475e35c5b74ee",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

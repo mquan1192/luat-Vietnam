@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26509",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2018-nd-cp-26509.htm",
+  "fetched_at": "2026-12-13T13:43:07.036245645Z",
+  "page_sha256": "edab269fc2104277ca291e243189078c720da7d0b673e7135aeda89b8f468cc6",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/2018/NĐ-CP",
+    "Trích yếu": "quy định về tổ chức, nhiệm vụ, quyền hạn và trang phục, phù hiệu của lực lượng bảo vệ trên tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-26508.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2018-06-01",
+  "files": [
+    {
+      "name": "2018_661 + 662_75-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR35MbI5j2kLf8ST4Rr_l4-AZaEkIpA-Gg_GkoJhNvsk3FGp2CQ4-96i-mhiKz2Wpz-mVZhCw_ttbBIjbzScdEEA~~&file_name=2018_661+%2b+662_75-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_661 + 662_75-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR35MbI5j2kLf8ST4Rr_l4-HTSp90VPpFo3QxTiNmMH19sjvCBmtbcCYcPyWq3EQ7rlgnX76Vup0na9E5sB8O8lw~~&file_name=2018_661+%2b+662_75-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26509/2018_661---662_75-2018-NĐ-CP.doc",
+      "sha256": "4dcc205f2bb684180e7c03542f5f3e35b1b34c2d035fe8223a6fb467cd4872db",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

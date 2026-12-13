@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34042",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2021-nd-cp-34042.htm",
+  "fetched_at": "2026-12-13T13:17:04.131185027Z",
+  "page_sha256": "a49faf0a39c944709cfe942180406bc2dc6ee24d8fd981e2c8548b33ec1862f0",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/07/2021",
+    "Ngày hiệu lực": "15/09/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "70/2021/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 181/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-34041.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2021-07-30",
+  "files": [
+    {
+      "name": "2021_683 + 684_70-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQQVBvhmn6kaMDtjZr7LjlkSNtwM-ZwwKwoXuxqPN38suiOA31eMno9NriQ96gIQvfW0HiMCw7BVuqVox4nIJg~~&file_name=2021_683+%2b+684_70-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_683 + 684_70-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQQVBvhmn6kaMDtjZr7LjqKcZZJYkOnTIMoZuOJ6GaV2HMiWGNoRfgt-yegfLL5s-g9quEV8yHoP2iquZT3nnw~~&file_name=2021_683+%2b+684_70-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34042/2021_683---684_70-2021-NĐ-CP.doc",
+      "sha256": "44d8b3167fdd8201f613ffe647facc632c285c50db294c31c2d5fb8f1de002bb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

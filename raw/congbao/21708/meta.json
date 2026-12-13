@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-263-2016-tt-btc-21708.htm",
+  "fetched_at": "2026-12-13T15:08:48.927131685Z",
+  "page_sha256": "c073ebc2418e650243870c5a157e8fa91581aab136f99ee5b1264caddc95e03e",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "263/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "263_2016_TT-BTC(16203).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVAGNBHtV0-WG2a0WNX95IS5HnB6gLYiB6XGJCS9yMojEwyCmx9USF57NoDPsYBiD&file_name=263_2016_TT-BTC(16203).pdf",
+      "path": "raw/congbao/21708/263_2016_TT-BTC-16203-.pdf",
+      "sha256": "b1314a14c8e9408d81966d731716ce7628c93ed3d16afd26fb8627d484548a52",
+      "bytes": 420184,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

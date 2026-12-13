@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6436",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2013-nd-cp-6436.htm",
+  "fetched_at": "2026-12-13T15:14:39.046446585Z",
+  "page_sha256": "74d272a910add112a531c0aa90e240b8d63a223ae27355c3cd0543eb3f2186e5",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/07/2013",
+    "Ngày hiệu lực": "16/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế quản lý kho vật chứng ban hành kem theo Nghị định số 18/2002/NĐ-CP ngày 18 tháng 02 năm 2002 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-6426.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_409 + 410-70_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVeRxM6Cw1paIpGca6xFAhGfvSHLDOumfKOFfACHGlyAi0pFI6srTd7gjkifO3zVD&file_name=2013_409+%2b+410-70_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6436/2013_409---410-70_2013_NĐ-CP.pdf",
+      "sha256": "607caa2d09dca17092d76260c66665b551ae20b0df8c54d056b220d202bf84c1",
+      "bytes": 339385,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-240-2016-tt-btc-21500.htm",
+  "fetched_at": "2026-12-13T14:54:43.061710983Z",
+  "page_sha256": "f575625b519f178a301347f14192e21d905dc0cc6e72cea909ac7aadb8bfde13",
+  "attrs": {
+    "Công báo": "1235+1236",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "240/2016/TT-BTC",
+    "Trích yếu": "quy định giá tối đa dịch vụ kiểm dịch y tế, y tế dự phòng tại cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12351236-21489.htm",
+  "cong_bao_title": "Công báo số 1235+1236 ngày 2016-12-16",
+  "files": [
+    {
+      "name": "240_2016_TT-BTC(16020).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR--_DPisSnnQovVOtczZJHYkCY6Ljd1nAuZ-tEJ9abGxSWh2rEvulT0jeL0NhUGx&file_name=240_2016_TT-BTC(16020).pdf",
+      "path": "raw/congbao/21500/240_2016_TT-BTC-16020-.pdf",
+      "sha256": "42178c674bcdb0fd6b0286c53e1a5377c335102255c0c58b342f7c64f20dbc6f",
+      "bytes": 737779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

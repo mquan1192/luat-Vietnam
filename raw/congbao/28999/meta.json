@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28999",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-44-2019-nd-cp-28999.htm",
+  "fetched_at": "2026-12-13T13:34:37.646845465Z",
+  "page_sha256": "8cc3deb04e2fb100a9aa421e7cc93efe2fd84eb1f496963ffaa6e74bda68236a",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "44/2019/NĐ-CP",
+    "Trích yếu": "điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-28998.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2019-05-29",
+  "files": [
+    {
+      "name": "2019_457 + 458_44-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaD7ZNNIKcMc8Y6lPR3eamGIlk3eA-5e0jFYD86wEK1i_zZ2jwQbbUbeH7ukCmmL-wgMqComd7WiI4JcgIdt9Xg~~&file_name=2019_457+%2b+458_44-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_457 + 458_44-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaD7ZNNIKcMc8Y6lPR3eamKZHkg_y9gS6ZRCCrvoPkjInxVm2u4vJrzfCz5DBVAjt1_yzgKodX_DN44gZHhxQsA~~&file_name=2019_457+%2b+458_44-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28999/2019_457---458_44-2019-NĐ-CP.doc",
+      "sha256": "a4fd587c9f3c9c97dfa3576f5776ce6e0c7a883bc495b401500c98b644519c7e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

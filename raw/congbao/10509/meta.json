@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10509",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-78-2014-nd-cp-10509.htm",
+  "fetched_at": "2026-12-13T14:49:13.720839982Z",
+  "page_sha256": "f0fddb0447f3de6c01d667215957d375b97f51ca7fab6ba60c7640d4175e3307",
+  "attrs": {
+    "Công báo": "765 + 766",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/07/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2014/NĐ-CP",
+    "Trích yếu": "về Giải thưởng Hồ Chí Minh, Giải thưởng Nhà nước và các giải thưởng khác về khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/765-766-12297.htm",
+  "cong_bao_title": "Công báo số 765 + 766 ngày 2014-08-14",
+  "files": [
+    {
+      "name": "2014_765 + 766-78_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHmdM8ot55uja7Xc8cympfbKMSZlq833W9WFu4VZz7b9k4FOyFNpYu1ZdndZmaXow&file_name=2014_765+%2b+766-78_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/10509/2014_765---766-78_2014_NĐ-CP.pdf",
+      "sha256": "7e00d491bfb790e928a3319f8dca8c853d15d6e3b6b75d3bcbb52a1ddd59819b",
+      "bytes": 452337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

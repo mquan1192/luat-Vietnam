@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20311",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-82-2016-nd-cp-20311.htm",
+  "fetched_at": "2026-12-13T13:07:22.484770867Z",
+  "page_sha256": "e84a2e2d69d54f98db398152db50b5bfb260919d4b89518429754624880a2438",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "82/2016/NĐ-CP",
+    "Trích yếu": "quy định quân hiệu, cấp hiệu, phù hiệu và trang phục của Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-20308.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "82_2016_NĐ-CP(14897).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTxyCQhaTLMXSKKhywTeTXbGemcW84e1keRwjYbH3cDmSqBUm6YtADBw2StFQSiva&file_name=82_2016_N%c4%90-CP(14897).pdf",
+      "path": "raw/congbao/20311/82_2016_NĐ-CP-14897-.pdf",
+      "sha256": "274a50cc8b2043bce8645da55cfe08d2f2a5e7e300238d102d060a839e76f5d1",
+      "bytes": 331976,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

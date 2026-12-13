@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2021-nd-cp-33789.htm",
+  "fetched_at": "2026-12-13T13:17:39.657111388Z",
+  "page_sha256": "c39cf38478cb681c420ea9b209a35e99974a651a55ab211e9e7205e0ca4bf164",
+  "attrs": {
+    "Công báo": "631 + 632",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/05/2021",
+    "Ngày hiệu lực": "31/05/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "56/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết Nghị quyết số 1024/2020/UBTVQH14 ngày 09 tháng 10 năm 2020 của Ủy ban Thường vụ Quốc hội về việc bổ sung nhóm hàng vật tư, thiết bị y tế vào Danh mục hàng dự trữ quốc gia"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-33788.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2021-06-09",
+  "files": [
+    {
+      "name": "2021_631 + 632_56-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp3ZnOOHIY4US_US4CGEU3O1YAijGPARPvRzMPXZi28zvU3hQHdU6TAjnl4KsbB0spFrC3iMNE_vNQvOyyExtNw~~&file_name=2021_631+%2b+632_56-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_631 + 632_56-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp3ZnOOHIY4US_US4CGEU3NZMQWsSQsAlGoqKKXqRnw31SN8S7FzXk2MHxpfcp5tABbsDpkuDI9FpETOnMGCKbQ~~&file_name=2021_631+%2b+632_56-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33789/2021_631---632_56-2021-NĐ-CP.doc",
+      "sha256": "45e0ca56f78828fc832901fdf28c30040bdd9a622248046096abf613987633d1",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

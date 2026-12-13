@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-112-2013-tt-btc-7607.htm",
+  "fetched_at": "2026-12-13T15:34:12.728192397Z",
+  "page_sha256": "207b8b81ed9c76fe2d189b315dc13e7cbe404628298f2349cae4d7a7442d759d",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "112/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý sử dụng lệ phí cấp giấy phép sử dụng tần số vô tuyến điện và phí sử dụng tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-7602.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2013-09-05",
+  "files": [
+    {
+      "name": "2013_523 + 524-112_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6wQV9kBQ_pj0qo3Fhpphafb0rNSPbHcbmnJ3ilU5N4QXoYaF1QcJtXnXfVpTLKuo&file_name=2013_523+%2b+524-112_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7607/2013_523---524-112_2013_TT-BTC.pdf",
+      "sha256": "b611040e982a28edabd3e4c229600fa078d83d2f09660596de4453f413ee05c8",
+      "bytes": 475509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

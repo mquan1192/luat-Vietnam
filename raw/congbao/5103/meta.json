@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5103",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-189-2013-nd-cp-5103.htm",
+  "fetched_at": "2026-12-13T14:34:38.486155422Z",
+  "page_sha256": "074cdfc38c951d163ed2bfad89f5975031fec7d38391e36712f3a0ee6fad9619",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "189/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 59/2011/NĐ-CP ngày 18 tháng 7 năm 2011 của Chính phủ về chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-189_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6eYi76IbTUYKxJukmCTgbwSopAcHPlHuTo87P37TERqGQSkZWilVWoXMabqcod8D&file_name=2013_881+%2b+882-189_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5103/2013_881---882-189_2013_NĐ-CP.pdf",
+      "sha256": "66eeb306e17d0168a190d9ea840ce107fce72e59a8c186f9f3a98bdc5157fd83",
+      "bytes": 370018,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

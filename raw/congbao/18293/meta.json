@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18293",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2015-nd-cp-18293.htm",
+  "fetched_at": "2026-12-13T13:54:05.637563037Z",
+  "page_sha256": "e300f09d1cf9f2624411c3ea7c3ac5c4347c0a1c34e2fa000b611438568c11c4",
+  "attrs": {
+    "Công báo": "1215+1216",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "126/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Danh mục các chất ma túy và tiền chất ban hành kèm theo Nghị định số 82/2013/NĐ-CP ngày 19 tháng 7 năm 2013 của Chính phủ ban hành các danh mục chất ma túy và tiền chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12151216-18287.htm",
+  "cong_bao_title": "Công báo số 1215+1216 ngày 2015-12-22",
+  "files": [
+    {
+      "name": "126_2015_NĐ-CP(12871).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB5_tauxAW9I3JPUh9eCL92K51IQ61stmnNFAHEWX18CCwOcPhMrPKYTNEk57SeZp&file_name=126_2015_N%c4%90-CP(12871).pdf",
+      "path": "raw/congbao/18293/126_2015_NĐ-CP-12871-.pdf",
+      "sha256": "acf324f7c257931bd7b7e793b111d06458be1de8abd136fde733ace10f844e89",
+      "bytes": 304083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

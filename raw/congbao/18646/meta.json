@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18646",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2016-nd-cp-18646.htm",
+  "fetched_at": "2026-12-13T14:32:12.134575132Z",
+  "page_sha256": "0411154cc7992a023cb28e785a0160b5e5de25b459dab6f70cd2e43d19339603",
+  "attrs": {
+    "Công báo": "81 + 82",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/01/2016",
+    "Ngày hiệu lực": "20/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2016/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/81-82-18645.htm",
+  "cong_bao_title": "Công báo số 81 + 82 ngày 2016-01-19",
+  "files": [
+    {
+      "name": "01_2016_NĐ-CP(13269).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Yoejusyrrnj4RWX3Td1C-QX0nYcGd2cviNfvSrdkBETxfSwxBtUZ2sFfe7WJnH6&file_name=01_2016_N%c4%90-CP(13269).pdf",
+      "path": "raw/congbao/18646/01_2016_NĐ-CP-13269-.pdf",
+      "sha256": "44e8ecf6a7fa9d6cb1e497b9bea2e9205f491c1e85fb4579c7be0116d27a40bc",
+      "bytes": 363495,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

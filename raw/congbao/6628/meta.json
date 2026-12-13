@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6628",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2014-nd-cp-6628.htm",
+  "fetched_at": "2026-12-13T14:53:36.144325010Z",
+  "page_sha256": "3df58b8a49687970a096a158a1d0402727a6565d14f2ca6d1f7a2a40b03a5a72",
+  "attrs": {
+    "Công báo": "317 + 318",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/02/2014",
+    "Ngày hiệu lực": "25/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/2014/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật hòa giải ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/317-318-6626.htm",
+  "cong_bao_title": "Công báo số 317 + 318 ngày 2014-03-14",
+  "files": [
+    {
+      "name": "2014_317 + 318-15_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTisMOePTLV25wep4c5_pvW8XtQkaCuMmluUadBf0RM6pkpTPtuCpk0WUH88wbsy&file_name=2014_317+%2b+318-15_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6628/2014_317---318-15_2014_NĐ-CP.pdf",
+      "sha256": "76f4c09dec9250881d8bb9a74ac96a2fa8031597b1961db5b5a35db608066f87",
+      "bytes": 313140,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31512",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2020-nd-cp-31512.htm",
+  "fetched_at": "2026-12-13T13:26:37.271893184Z",
+  "page_sha256": "63dd3b1969937dee8bd2c5a7a2c121646f37269047b87fdc3002f98db976aa23",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "15/06/2020",
+    "Ngày hiệu lực": "10/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/2020/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 68/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về điều kiện kinh doanh hàng miễn thuế, kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-31511.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2020-06-26",
+  "files": [
+    {
+      "name": "2020_653 + 654_67-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWUIsUVyaCy61Jcrss0NLMQ26Ia9cxmQzsxPzuPpPXFAx_TohiCrYb_JWukLDlDVQdXQUc7z4MUOhjzDla1cZEA~~&file_name=2020_653+%2b+654_67-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_653 + 654_67-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWUIsUVyaCy61Jcrss0NLMdfo-cnXwydWQYCBDzQ8AJmCY7RRfSXxzgfPPKrjRISROvo04GtZxLQRdO6Sodch_g~~&file_name=2020_653+%2b+654_67-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31512/2020_653---654_67-2020-NĐ-CP.doc",
+      "sha256": "48d53b8c05ce11ae77b05a764bc7020b4f612f4f8d4ff004531e6536e26fc0a5",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2295",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2012-tt-btnmt-2295.htm",
+  "fetched_at": "2026-12-13T15:37:33.944701602Z",
+  "page_sha256": "b2e0f5351d9e3176afddbb5242d442f9a9ca35df1a1746f44f57ab1b5f121f2b",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "18/02/2013",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "29/2012/TT-BTNMT",
+    "Trích yếu": "quy định phương tiện, thiết bị kỹ thuật của Thanh tra Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-29_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAnxJzvhnqPfiF8AhX5xD-PbnooRFTYpOiSp0vYzD1Zhyji4GfMUp4wJijPUhtkkuzcqRCKUns5L7jgl2Pafo8A~~&file_name=2013_123+%2b+124-29_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/2295/2013_123---124-29_2012_TT-BTNMT.pdf",
+      "sha256": "989d546708e8ff61c5406bea7de295c31ef2fba66a696b4bb207990aefd82bf2",
+      "bytes": 227810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

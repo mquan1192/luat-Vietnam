@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34921",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-104-2021-nd-cp-34921.htm",
+  "fetched_at": "2026-12-13T13:15:39.908171119Z",
+  "page_sha256": "d63af869cefbc3c4a77198459a86e08fbcd0b198185514b63f57563b015c5835",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/12/2021",
+    "Ngày hiệu lực": "04/12/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "104/2021/NĐ-CP",
+    "Trích yếu": "gia hạn thời hạn nộp thuế tiêu thụ đặc biệt đối với ô tô sản xuất hoặc lắp ráp trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-34920.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2021-12-14",
+  "files": [
+    {
+      "name": "2021_1035 + 1036_104-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2kumG9YrE7OKyLu3nrXQuyO35lpeas3lUSunUwHbUZxnvKtd2Px5BzZWnAzMdHtdpswkwTrWyNZ0fpFcS3SuwA~~&file_name=2021_1035+%2b+1036_104-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_1035 + 1036_104-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2kumG9YrE7OKyLu3nrXQuyimzusJdp_B8ZhbYInwhcXIK8uzVrg9hPY2-H7rwe3FX3w3JZjlnt1-kAlNWBa5wg~~&file_name=2021_1035+%2b+1036_104-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34921/2021_1035---1036_104-2021-NĐ-CP.doc",
+      "sha256": "31671e736f4a8c75a21d969d0cb0a422161d6196eb79e1f36605337bb8a85f44",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

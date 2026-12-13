@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33956",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2021-nd-cp-33956.htm",
+  "fetched_at": "2026-12-13T13:17:24.164693636Z",
+  "page_sha256": "801bb4565646a6de5cb31ff8344f57f4b84080287a2b06370ada94c6823a5dd2",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "62/2021/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều Luật Cư trú"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-33955.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2021-07-07",
+  "files": [
+    {
+      "name": "2021_661 + 662_62-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFPHDTmfcY5nbl8A-yU1AkHfGNswd2GJvvmo3DhQ5cgae243s5bl2YEJy_W7OE5dIpeQKUU4HpbGboOT_i_Y6TA~~&file_name=2021_661+%2b+662_62-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_661 + 662_62-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFPHDTmfcY5nbl8A-yU1AkIjYd4bY_uECaQqgyV_4ZHtaoxMqWHu3xQlranZkAk4h9rnGuT0Je3Kx1zuEdWnGeA~~&file_name=2021_661+%2b+662_62-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/33956/2021_661---662_62-2021-NĐ-CP.doc",
+      "sha256": "c56f6686fd17b4954f07e0d26800175746bcbafc9a7e5f637368a704c926b714",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

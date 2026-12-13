@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12243",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-20-ct-ttg-12243.htm",
+  "fetched_at": "2026-12-13T15:00:49.091828169Z",
+  "page_sha256": "36d7abd14de30439789745da4d405d57f1fcaa9964a6b91e299e9556bc5a85e3",
+  "attrs": {
+    "Công báo": "749 + 750",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "20/CT-TTg",
+    "Trích yếu": "về việc ngăn chặn hành vi đưa tạp chất vào tôm nguyên liệu và sản xuất kinh doanh tôm có chứa tạp chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/749-750-12242.htm",
+  "cong_bao_title": "Công báo số 749 + 750 ngày 2014-08-11",
+  "files": [
+    {
+      "name": "2014_749 + 750-20_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqdVULRBDeB3OrVpzuASHCxCQoOZ3B7i08ngUa7frAJf1b5UGmgtHnyK8MPYiPYqQ&file_name=2014_749+%2b+750-20_CT-TTg.pdf",
+      "path": "raw/congbao/12243/2014_749---750-20_CT-TTg.pdf",
+      "sha256": "978ac70c7145d8e51099ea464238a3710c28dac35b8f94b5886dfba5ff9856c9",
+      "bytes": 332219,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

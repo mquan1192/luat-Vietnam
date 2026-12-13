@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5169",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-39-2014-ttlt-bkhcn-btc-5169.htm",
+  "fetched_at": "2026-12-13T15:22:35.570582898Z",
+  "page_sha256": "a11331ef8cafb941eba7ab19ca6dcc53066f8101dae486b492ce2c300a381015",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/12/2014",
+    "Ngày hiệu lực": "04/02/2015",
+    "Người ký": "TRẦN VĂN HIẾU - TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "39/2014/TTLT-BKHCN-BTC",
+    "Trích yếu": "quy định việc định giá kết quả nghiên cứu khoa học và phát triển công nghệ, tài sản trí tuệ sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-5159.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2015-01-27",
+  "files": [
+    {
+      "name": "2015_161 + 162-39_2014_TTLT-BKHCN-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwPkRjLKCiySHSbxP5BEiRmiwsm8Fa8AWIFMtOd0uWQnA0t1y57YLjY_3ZBzxYSagkhEVFG1WiH-m7TyrpDeW_A~~&file_name=2015_161+%2b+162-39_2014_TTLT-BKHCN-BTC.pdf",
+      "path": "raw/congbao/5169/2015_161---162-39_2014_TTLT-BKHCN-BTC.pdf",
+      "sha256": "4d77005c16a3d2a2ca6a5e93dc3a6eaf887859058a8b559552d01a8c84dcdcd3",
+      "bytes": 395722,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

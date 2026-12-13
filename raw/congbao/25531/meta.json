@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25531",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-04-2018-nd-cp-25531.htm",
+  "fetched_at": "2026-12-13T13:46:24.299870570Z",
+  "page_sha256": "89ff7e732ea208b6ffae4cf4daae8c7244beb9a9882793080b1a16d377eb8302",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/01/2018",
+    "Ngày hiệu lực": "20/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/2018/NĐ-CP",
+    "Trích yếu": "quy định về cơ chế, chính sách ưu đãi đối với Khu công nghệ cao Đà Nẵng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-25530.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2018-01-22",
+  "files": [
+    {
+      "name": "2018_135 + 136_04-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM13nhx60XCLxKmgtS1ZS_uiLxwqEdfOtFqYnBBeSpIteYUzdNEuvZ733k7tz4l7vYNiA1FqnGAocFFmGefS_KQ~~&file_name=2018_135+%2b+136_04-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_135 + 136_04-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM13nhx60XCLxKmgtS1ZS_jo-nsS98dBl24WpSw176r6ZVUAIh3e2LXW95kaF5kE9fdeun35vMAWB9pGz3Qy0vQ~~&file_name=2018_135+%2b+136_04-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/25531/2018_135---136_04-2018-NĐ-CP.doc",
+      "sha256": "bf269820c2cba4cb60813b5260be26f4f20a3afe77fe0ca0c5fd8e41fcf2aa58",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

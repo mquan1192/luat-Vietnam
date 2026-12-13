@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "738",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2010-nd-cp-738.htm",
+  "fetched_at": "2026-12-13T14:29:09.954562887Z",
+  "page_sha256": "79733ac553ed20cd7f0d46029d5e2ddb69c54a85d914a480f194f5b17e60d750",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/09/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "100/2010/NĐ-CP",
+    "Trích yếu": "về Công báo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2010-10-14",
+  "files": [
+    {
+      "name": "2010_589 + 590-100_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp4swyusd3JwD-JBl-9r6G7clVrI7XYZmBEDdh_O0Eq0IvK6L8F4StFWgeCHyvbPV&file_name=2010_589+%2b+590-100_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/738/2010_589---590-100_2010_NĐ-CP.pdf",
+      "sha256": "ed6320d5a466125ddd68bb39ade26d142649a86a5b66b5973a8b3ba5c0c221b2",
+      "bytes": 291265,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

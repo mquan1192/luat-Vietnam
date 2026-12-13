@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12325",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-nq-cp-12325.htm",
+  "fetched_at": "2026-12-13T14:52:01.935145331Z",
+  "page_sha256": "cf7bbf26fbc84561e811b6e2f8dba0cdd8f8c776545996e1a0e7960277e44976",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/08/2014",
+    "Ngày hiệu lực": "04/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-12322.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2014-08-15",
+  "files": [
+    {
+      "name": "2014_767 + 768-56_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYNzXzWylIRMbLAxktfTg9lvYtRzLECBa3bjsKerXW_DtgL7qQIOwm5cBDEBFv9D&file_name=2014_767+%2b+768-56_NQ-CP.pdf",
+      "path": "raw/congbao/12325/2014_767---768-56_NQ-CP.pdf",
+      "sha256": "051b6a5d717408d5a0dd9ae67405005b2a177e74bed9e4c33c92429ab2dc1d21",
+      "bytes": 373712,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

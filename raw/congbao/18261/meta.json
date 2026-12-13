@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18261",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-192-2015-tt-btc-18261.htm",
+  "fetched_at": "2026-12-13T14:55:28.156406978Z",
+  "page_sha256": "478939ed4e9265d41b840dd39e571edb5442fb2d01ddfc009c999fa995b03596",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2015",
+    "Ngày hiệu lực": "10/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "192/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí tại Km1212+550 quốc lộ 1, tỉnh Bình Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "192_2015_TT-BTC(12856).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_3dqMt3IN_bQiuVn4dg9nH7GXA5NvzBxuFhf-_bITUxEAnK-Vb6AbxmeXVL7vUfT&file_name=192_2015_TT-BTC(12856).pdf",
+      "path": "raw/congbao/18261/192_2015_TT-BTC-12856-.pdf",
+      "sha256": "6d755c620eb4d8a4e717f3f881b1daa236e2ae6dc83565b66532a5c2d5872d52",
+      "bytes": 296305,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

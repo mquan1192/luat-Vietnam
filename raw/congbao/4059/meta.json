@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4059",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2012-nd-cp-4059.htm",
+  "fetched_at": "2026-12-13T15:20:28.386056119Z",
+  "page_sha256": "b5d1a006659d42c58e96de1208d547388daa4feb65e7871d5a934c4761f0c05d",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "92/2012/NĐ-CP",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành Pháp lệnh tín ngưỡng, tôn giáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-92_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIpk3Vdpry3zjeUpVlL8UVydz2l6zrdd_mMSWnP_ORsHKz6v7LVlyRSPkMyh5LTg1&file_name=2012_657+%2b+658-92_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4059/2012_657---658-92_2012_NĐ-CP.pdf",
+      "sha256": "eda7a3a90512657359422ddf6d509f98a31eb566e36291ed8c6b122bf305e2fc",
+      "bytes": 257673,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

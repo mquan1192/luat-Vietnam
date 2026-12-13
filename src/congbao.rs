@@ -138,14 +138,16 @@ pub fn backfill_pdf(f: &mut Fetcher, store: &Store) -> Result<usize> {
             l.ends_with(".docx") || l.ends_with(".doc")
         };
         let has_word_local = m.files.iter().any(|x| is_word(x) && x.path.is_some());
+        let word_missing = m.files.iter().any(|x| is_word(x) && x.path.is_none());
         let want: Vec<usize> = (0..m.files.len())
             .filter(|&i| {
                 let x = &m.files[i];
                 x.path.is_none()
-                    && if has_word_local {
+                    && if has_word_local && !word_missing {
                         is_word(x)
                     } else {
-                        x.name.to_lowercase().ends_with(".pdf")
+                        // Phần Word hỏng ở nguồn (HTTP 500/404): tải bản PDF của mọi phần để ghép thay.
+                        is_word(x) || x.name.to_lowercase().ends_with(".pdf")
                     }
             })
             .collect();

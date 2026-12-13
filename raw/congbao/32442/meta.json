@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32442",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-133-2020-nd-cp-32442.htm",
+  "fetched_at": "2026-12-13T13:23:04.155429023Z",
+  "page_sha256": "4421e00a7bd9c15eb1247420b157dc633f7f41d2140fccc46827d84c42d52efa",
+  "attrs": {
+    "Công báo": "1093 + 1094",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/11/2020",
+    "Ngày hiệu lực": "25/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "133/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Thi hành án hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1093-1094-32440.htm",
+  "cong_bao_title": "Công báo số 1093 + 1094 ngày 2020-11-21",
+  "files": [
+    {
+      "name": "2020_1093 + 1094_133-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREUYNhEA63V35Y5OcIEi3WeECe3pSydHZYtKYcr4UeJaYXa-p9kvk57J5J3AKwVPiQcNqmK2FBkzECe-JwzeOrw~~&file_name=2020_1093+%2b+1094_133-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1093 + 1094_133-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREUYNhEA63V35Y5OcIEi3WQ6yTSztfROAkpUEDH75luIMPRMO3ikX2nu_Q5B07bf27e5b6Zx4dgddjs3i4rRHxQ~~&file_name=2020_1093+%2b+1094_133-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32442/2020_1093---1094_133-2020-NĐ-CP.doc",
+      "sha256": "19f816011f6e95a65da368aa44a029b9eb60b962b9c412645fd90cc0dfb574fa",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

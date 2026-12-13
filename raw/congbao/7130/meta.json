@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7130",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2011-nd-cp-7130.htm",
+  "fetched_at": "2026-12-13T15:01:46.098420656Z",
+  "page_sha256": "6005e43c17476c26b4ac4b6aa3032986d0b6b51d3e801e77cdb13d8c99b2be30",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong hoạt động báo chí, xuất bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-7128.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2011-01-20",
+  "files": [
+    {
+      "name": "2011_63 + 64-02_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQqAm6ygrkWehraADXKp8V8IfSqWNKfu_cW5Yj_nZFxHheipsBUxS3quDSU9ObVHk&file_name=2011_63+%2b+64-02_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7130/2011_63---64-02_2011_NĐ-CP.pdf",
+      "sha256": "5f4bdaea0d8eb6b5f4cacabf654d1742e7c0d526139dc781a3ea3ad4dcdd2aa5",
+      "bytes": 504648,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

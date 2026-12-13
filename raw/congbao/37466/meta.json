@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37466",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2022-nd-cp-37466.htm",
+  "fetched_at": "2026-12-13T13:09:38.918128019Z",
+  "page_sha256": "d5e28284c12a500dd3517fe9219904ca048a31e3428a1db9529b67ae2311dfd0",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/06/2022",
+    "Ngày hiệu lực": "08/08/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "43/2022/NĐ-CP",
+    "Trích yếu": "quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-37465.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2022-07-11",
+  "files": [
+    {
+      "name": "2022_561 + 562_43-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8aUunBK7rbmil_mUQ1kogMWPQv1u8vFfIq5_a2fG2WKlXlpDmbCYl3KMjc-0xk7RG0_nfkBk4gEYKMseFdHApA~~&file_name=2022_561+%2b+562_43-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_561 + 562_43-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8aUunBK7rbmil_mUQ1kogAc3AxJZiXTcgwhi-qb85cQfIAA_5b-XSpQRz7cZTohhDjwaIT1-W4E5D5zYSbkYRQ~~&file_name=2022_561+%2b+562_43-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37466/2022_561---562_43-2022-NĐ-CP.doc",
+      "sha256": "c95e49955af800f8fe5ea445c0c6b3d3d74f706c7f1b1adbf6cb37ea31c60f1e",
+      "bytes": 2719744,
+      "content_type": "application/msword"
+    }
+  ]
+}

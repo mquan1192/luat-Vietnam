@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32453",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-132-2020-nd-cp-32453.htm",
+  "fetched_at": "2026-12-13T13:23:06.353786193Z",
+  "page_sha256": "349b74b75c165856288d055e8d26bc09f32f7417f0faacd61645a2d50a8ea16d",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/11/2020",
+    "Ngày hiệu lực": "20/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "132/2020/NĐ-CP",
+    "Trích yếu": "quy định về quản lý thuế đối với doanh nghiệp có giao dịch liên kết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-32452.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2020-11-20",
+  "files": [
+    {
+      "name": "2020_1091 + 1092_132-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWvqRF3BkFCSTKXLYEA2DcWx0HhdsFHDpM-mNbBJ6n7LFdv0PYMyR_VrksTsmE9KRNs8ao0BkgxHzyWaBFLwDRQ~~&file_name=2020_1091+%2b+1092_132-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1091 + 1092_132-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWvqRF3BkFCSTKXLYEA2DcWvHIpvIhoiRrEr9XW3p8AGKKHY7806P3CCNmDLenagBwoY4jz-P9dHvpAYmH_1D1g~~&file_name=2020_1091+%2b+1092_132-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32453/2020_1091---1092_132-2020-NĐ-CP.doc",
+      "sha256": "0465fd7c36d52f067818046c539996506657a556e472e1ec89d5b24c9f49399a",
+      "bytes": 1507328,
+      "content_type": "application/msword"
+    }
+  ]
+}

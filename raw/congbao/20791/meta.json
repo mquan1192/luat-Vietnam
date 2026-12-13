@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "20791",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-36-2016-qd-ttg-20791.htm",
+  "fetched_at": "2026-12-13T14:21:04.864915249Z",
+  "page_sha256": "5137c1e3af26451169eb6a3b5ef58722d79960e5fc556949a6aae0188089509e",
+  "attrs": {
+    "Công báo": "925 + 926 , 927 + 928 , 929 + 930",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/09/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "36/2016/QĐ-TTg",
+    "Trích yếu": "quy định việc áp dụng thuế suất thông thường đối với hàng hóa nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/925-926-20789.htm",
+  "cong_bao_title": "Công báo số 925 + 926 ngày 2016-09-16",
+  "files": [
+    {
+      "name": "36_2016_QĐ-TTg(15290).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX_zT91MGvickQyJJaASGbPiWt22dtuNj54pUE-L17lGxcSIKhd1MBIsanSQiusW&file_name=36_2016_Q%c4%90-TTg(15290).pdf",
+      "path": "raw/congbao/20791/36_2016_QĐ-TTg-15290-.pdf",
+      "sha256": "c81f902b87df7e1181f3010781fd5527d5ccb23188b5e1bc0530f3891a211b71",
+      "bytes": 1731328,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "36_2016_QĐ-TTg(15292).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX_zT91MGvickQyJJaASGV3xStuckOTwyksFQAqSmeKx9GhKmog4QDYEmfaWuGlK&file_name=36_2016_Q%c4%90-TTg(15292).pdf",
+      "path": "raw/congbao/20791/36_2016_QĐ-TTg-15292-.pdf",
+      "sha256": "184b2ed45cee3f3e5a99361988bc441c0b25a380d920ba7b524b3f320d1c15ef",
+      "bytes": 1794580,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "36_2016_QĐ-TTg(15294).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX_zT91MGvickQyJJaASGa2aKB2cpsyzdCSu0UQ0B1T5LQc8c1ao77WmLsi_jYiE&file_name=36_2016_Q%c4%90-TTg(15294).pdf",
+      "path": "raw/congbao/20791/36_2016_QĐ-TTg-15294-.pdf",
+      "sha256": "b6c380047335a7640a01eb3906f4b4daca5aff4f8df17a7718c3f1f387982747",
+      "bytes": 788080,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

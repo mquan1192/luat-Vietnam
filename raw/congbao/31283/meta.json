@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31283",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-50-2020-nd-cp-31283.htm",
+  "fetched_at": "2026-12-13T13:28:17.426368582Z",
+  "page_sha256": "6bf6b56872645a99b11bb61cba7907d6df20ccd0d868fcaee138d7a28ef40a3f",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/04/2020",
+    "Ngày hiệu lực": "15/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "50/2020/NĐ-CP",
+    "Trích yếu": "quy định về tiếp nhận, quản lý và sử dụng viện trợ quốc tế khẩn cấp để cứu trợ và khắc phục hậu quả thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-31282.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2020-05-01",
+  "files": [
+    {
+      "name": "2020_571 + 572_50-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmtORg1StPc1bXkcstZ0nxlZH6717e7VyYSRbihgFKGFzXOOuCC_k6ii25ijJVgBF5VLvUgVVitNhaN3aZKs5Vg~~&file_name=2020_571+%2b+572_50-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_571 + 572_50-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmtORg1StPc1bXkcstZ0nxrEqumHJzVpXtDlAvnUnP7awg4Hdbhhlduhi78CK_v9C5lc4cqY6DITMLrjsLi3YDw~~&file_name=2020_571+%2b+572_50-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31283/2020_571---572_50-2020-NĐ-CP.doc",
+      "sha256": "100b5febccad2c3e75333cd813382bdad96fddf775f799ab3b977192bb7946ab",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

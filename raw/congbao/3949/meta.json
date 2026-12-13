@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3949",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2010-nd-cp-3949.htm",
+  "fetched_at": "2026-12-13T14:51:42.881972964Z",
+  "page_sha256": "9777092a9116f77e88761861fe31c2372fb3cc980f62853b961185021af57cd4",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "120/2010/NĐ-CP",
+    "Trích yếu": "về sửa đổi, bổ sung một số điều của Nghị định số 198/2004/NĐ-CP ngày 03 tháng 12 năm 2004 của Chính phủ về thu tiền sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-120_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvKDqiw3IybfNsCefINHJVzI9lF3F6r9ZtUKBiUlZ4aHGSv7lmh30ZVgEWKMKc8Wb&file_name=2011_51+%2b+52-120_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/3949/2011_51---52-120_2010_NĐ-CP.pdf",
+      "sha256": "eb44c31ef4c54f59e7b23102aabe0bc127144b7339eee0cf4ee2f3725dc66596",
+      "bytes": 300145,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

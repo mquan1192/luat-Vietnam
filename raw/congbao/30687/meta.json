@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30687",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2020-nd-cp-30687.htm",
+  "fetched_at": "2026-12-13T13:29:46.722376038Z",
+  "page_sha256": "c62a32eded58c3608fa63f1b6c5e0d52a2e9858e62cae99ccfa51be4beb5313f",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/02/2020",
+    "Ngày hiệu lực": "20/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/2020/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Quốc tịch Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-30686.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2020-02-17",
+  "files": [
+    {
+      "name": "2020_221 + 222_16-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR30-D7HGWIVYeHThrS8zh7LuM6TLxoINTvi0LSWUlG-lNDuTMwaTkSkXmwmM2nitJguiEbXUteSySz_8g_ruNWg~~&file_name=2020_221+%2b+222_16-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_221 + 222_16-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR30-D7HGWIVYeHThrS8zh7HoL7jrsmIaCHDwsed902GIwCVwUaMXAKepUz85ObY_gAWjjroCl6xJjyV5qBR1qCA~~&file_name=2020_221+%2b+222_16-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30687/2020_221---222_16-2020-NĐ-CP.doc",
+      "sha256": "10ecf0d5a3dd46cc88582cfb3e36d4cf963429cf6ca7ccdb94f11622c0699a5f",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

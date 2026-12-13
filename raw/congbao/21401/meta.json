@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2016-tt-btnmt-21401.htm",
+  "fetched_at": "2026-12-13T14:42:55.176626708Z",
+  "page_sha256": "7fa9c39303ee00eef8ed9440b75bbed7cfc8e3851f7163d5e099db7846938e57",
+  "attrs": {
+    "Công báo": "1213+1214",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "31/2016/TT-BTNMT",
+    "Trích yếu": "về bảo vệ môi trường cụm công nghiệp, khu kinh doanh, dịch vụ tập trung, làng nghề và cơ sở sản xuất, kinh doanh, dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12131214-21398.htm",
+  "cong_bao_title": "Công báo số 1213+1214 ngày 2016-11-29",
+  "files": [
+    {
+      "name": "31_2016_TT-BTNMT(15931).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLQTbs0yDVfjRqvFSldi-tCRrZK_XSrPcQn6yDn8lPSryyn_lgtuW1NeaME0Gluho&file_name=31_2016_TT-BTNMT(15931).pdf",
+      "path": "raw/congbao/21401/31_2016_TT-BTNMT-15931-.pdf",
+      "sha256": "aa724b0c47a4202c69ff182b8a4c03b40a646acf86e422fd44c59452d02a23ce",
+      "bytes": 660932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

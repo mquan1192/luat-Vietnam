@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22726",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-btc-22726.htm",
+  "fetched_at": "2026-12-13T15:07:52.329188890Z",
+  "page_sha256": "075651599381694d178605a42e1ddfda4cf877bd6240e7a2b30f731efbaa102c",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2017",
+    "Ngày hiệu lực": "18/04/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "17/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn thu, nộp, quản lý và sử dụng phí, lệ phí hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-22712.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2017-04-28",
+  "files": [
+    {
+      "name": "17_2017_TT-BTC(17303).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMTdaXHJ2jqWmJAEvG26CHgcKFZiDauy1DI6K97h_5EYJzFz1Dq_ozFwj6zJvQVzR&file_name=17_2017_TT-BTC(17303).pdf",
+      "path": "raw/congbao/22726/17_2017_TT-BTC-17303-.pdf",
+      "sha256": "3ad78b5c5682d52a6f2d3f61f30ada3248ccda705db413e9862b0d0b1a629e5d",
+      "bytes": 305422,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

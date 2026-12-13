@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31942",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2020-nd-cp-31942.htm",
+  "fetched_at": "2026-12-13T13:25:12.228164269Z",
+  "page_sha256": "370fceb584de2efec26b09a3bbe32854491cf7e96d04146be5a4ebcc02be379f",
+  "attrs": {
+    "Công báo": "845 + 846",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/08/2020",
+    "Ngày hiệu lực": "10/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "96/2020/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, bảo vệ biên giới quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-31941.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2020-09-01",
+  "files": [
+    {
+      "name": "2020_845 + 846_96-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhMQI_NA6SBiAga-NK-5KlDB7Elx5uCMCtUN1X3SNCskef6MDHpF0yTBA44wXY1YjTUPDM9h58OUCPH89sBhOrQ~~&file_name=2020_845+%2b+846_96-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_845 + 846_96-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhMQI_NA6SBiAga-NK-5KlKnDfewrRnrdD7xcTXiI99J4Qg9sE1PBLRpxjCyis0XvM60-2CfwIcixLOEm10nTrw~~&file_name=2020_845+%2b+846_96-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31942/2020_845---846_96-2020-NĐ-CP.doc",
+      "sha256": "1de7ef86b539a021319a6e08316f698e192630a4ce873029945dcb31ee39143c",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

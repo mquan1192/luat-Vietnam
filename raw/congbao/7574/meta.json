@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7574",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2011-nd-cp-7574.htm",
+  "fetched_at": "2026-12-13T15:07:10.213332877Z",
+  "page_sha256": "2acb483b24dc46bcb63dee6f6d4666faa3eec63bc8aa300a43d0c89df7e56987",
+  "attrs": {
+    "Công báo": "431+ 432",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "20/07/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2011/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-11679.htm",
+  "cong_bao_title": "Công báo số 431+ 432 ngày 2011-08-01",
+  "files": [
+    {
+      "name": "2011_431+ 432-60_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BAV4hlWLU38Qq9V6OBz7KvNaseP0cfQwcGa3YQTcJLyb5DedVZ8uKv-ucceTCU4&file_name=2011_431%2b+432-60_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/7574/2011_431--432-60_2011_NĐ-CP.pdf",
+      "sha256": "7662154edf81cf5bd4eb52414b5ff5f559a6c14f8c9689d6d9eba914625afa12",
+      "bytes": 620987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

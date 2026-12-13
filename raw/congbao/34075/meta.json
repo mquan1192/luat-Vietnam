@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34075",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-76-2021-nd-cp-34075.htm",
+  "fetched_at": "2026-12-13T13:16:58.957347104Z",
+  "page_sha256": "2c6cda6f9d12d377d77d400ffaecf37d78d5ad88310c5af9960ee66f1dba8c7e",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "10/09/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "76/2021/NĐ-CP",
+    "Trích yếu": "quy định tiêu chí phân loại cảng biển"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-34069.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2021-08-07",
+  "files": [
+    {
+      "name": "2021_697 + 698_76-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQ4BlD1eXFXnHzvUdQsfnp3ctaTHYPB7IrdJ0W2hX-ZYCJfKvuNpQxSqEERSRQZLic6pmNZf1JBvygv4MNmjdw~~&file_name=2021_697+%2b+698_76-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_697 + 698_76-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQ4BlD1eXFXnHzvUdQsfnkdDUVtgNEbscDMnVcerCwQxwymU65fiMrGNlXva4jjC6dU0ddIuiBLWv68xuaNCwg~~&file_name=2021_697+%2b+698_76-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34075/2021_697---698_76-2021-NĐ-CP.doc",
+      "sha256": "0702492fb014d9537098f2d942701acee6428f99cd498970cfa56bd6ec562637",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

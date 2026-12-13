@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5913",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2013-nd-cp-5913.htm",
+  "fetched_at": "2026-12-13T15:15:13.434034212Z",
+  "page_sha256": "4f64eff0cf537d467aa6bd56896d2277b3158e6ef7c730bf190bee711956c01f",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2013/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết Khoản 3 Điều 63 của Bộ luật Lao động về thực hiện quy chế dân chủ ở cơ sở tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-5910.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2013-07-03",
+  "files": [
+    {
+      "name": "2013_389 + 390-60_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz_vu-tdY0wDGnKrueKnEJcpqws1QVwLabzn_2SWlunLbdydEdEX2uWpDYU92neHr&file_name=2013_389+%2b+390-60_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5913/2013_389---390-60_2013_NĐ-CP.pdf",
+      "sha256": "16d27067847c9ddb381200fdcd9dc4911d178f8b8cde8466698ea95a75e67bbb",
+      "bytes": 389672,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

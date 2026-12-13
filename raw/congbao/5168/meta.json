@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5168",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2015-nd-cp-5168.htm",
+  "fetched_at": "2026-12-13T14:45:05.005127204Z",
+  "page_sha256": "b704e10157d80c0a9dfbec0ea9b2e3db865353a6fbbddcc4d07a6208451a0b03",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "06/01/2015",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2015/NĐ-CP",
+    "Trích yếu": "quy định về xác định thiệt hại đối với môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-5159.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2015-01-27",
+  "files": [
+    {
+      "name": "2015_161 + 162-03_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWDAWlrCggQEdsElBdHIok8oBfPhJXZzNH77gVMQVAeaCWa9nplCGmwVW2YKQ9uCY&file_name=2015_161+%2b+162-03_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/5168/2015_161---162-03_2015_NĐ-CP.pdf",
+      "sha256": "df9073af2c29e296078b1dfd959f9ae8eedc9eddd850620157cbd1d0c5009cb4",
+      "bytes": 387756,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

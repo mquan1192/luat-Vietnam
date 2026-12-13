@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24483",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2017-nd-cp-24483.htm",
+  "fetched_at": "2026-12-13T13:52:49.781556031Z",
+  "page_sha256": "bdc42ce94e1716051b2269f0a152cda878606eed78acbe011c43ac6f64fd42c4",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "18/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "99/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-24482.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2017-08-30",
+  "files": [
+    {
+      "name": "2017_643 + 644_99-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiykuG0mIfL7kFjDzR_sRvG-vVZRQ3WwAwGrTDRoiVrBaXzoAxz8WtMWmB8iEXcqZplB8EDmrHO80AQI6ZLf1xg~~&file_name=2017_643+%2b+644_99-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_643 + 644_99-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiykuG0mIfL7kFjDzR_sRvLb9CAFyovZT931LhTlaA2ii8QYyIvjQ9JHRGoDyjMoVa7PAFUS6XSr1WNAOwi1l5A~~&file_name=2017_643+%2b+644_99-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24483/2017_643---644_99-2017-NĐ-CP.doc",
+      "sha256": "c3968f0b8086a725236004f9fa6afa24c50aa22b2a4fd5c3c5643534fc487cb9",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

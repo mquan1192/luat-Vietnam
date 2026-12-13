@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11849",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-230-cp-kgvx-11849.htm",
+  "fetched_at": "2026-12-13T14:43:54.358722127Z",
+  "page_sha256": "1087ff389078c90ab73e541f2157a45148462a4301a2324a778d447b57025ff7",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "20/05/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "230/CP-KGVX",
+    "Trích yếu": "về việc đính chính văn bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-11829.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2015-05-31",
+  "files": [
+    {
+      "name": "2015_579 + 580-230_CP-KGVX.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucZO4Lq1P6lifiPZw61wTgisHeGTpJ0zRLo-vMZjetMGhXfy7aDyiV88pesWQK68&file_name=2015_579+%2b+580-230_CP-KGVX.pdf",
+      "path": "raw/congbao/11849/2015_579---580-230_CP-KGVX.pdf",
+      "sha256": "39cbccfe864a53bf297fcc37a424f994f424d9448753224257560a88ceb74710",
+      "bytes": 276166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

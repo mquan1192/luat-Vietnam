@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21451",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-246-2016-tt-btc-21451.htm",
+  "fetched_at": "2026-12-13T15:09:51.675623277Z",
+  "page_sha256": "d0079c0a8a252db230fb80657835c2343fb8c5b9d611c1b43b5a418aa67e4ee5",
+  "attrs": {
+    "Công báo": "1227+1228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "246/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí kiểm tra, đánh giá, cấp giấy chứng nhận quốc tế về an ninh tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-21441.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2016-12-07",
+  "files": [
+    {
+      "name": "246_2016_TT-BTC(15972).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR93OzFu4uEFuua1src5J06ss9l5jlnkhRLiFAWlhKcaCnoLGWRAbpTOyJo5U9e_fz&file_name=246_2016_TT-BTC(15972).pdf",
+      "path": "raw/congbao/21451/246_2016_TT-BTC-15972-.pdf",
+      "sha256": "453693a24660e6bdf27348aa68d8b255b7ce0fec9f92cbf93842436f03b6f688",
+      "bytes": 283644,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

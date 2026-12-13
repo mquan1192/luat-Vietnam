@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4135",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-124-qd-ttg-4135.htm",
+  "fetched_at": "2026-12-13T15:32:44.397328132Z",
+  "page_sha256": "c185ea7f20ec3ab88e5c5afc7eeb166e21e478feeb2660f6feb82ffcc30a54df",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/01/2014",
+    "Ngày hiệu lực": "16/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "124/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án tiếp tục củng cố, kiện toàn chính quyền cơ sở vùng Tây Nguyên giai đoạn 2014 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-4106.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2014-01-31",
+  "files": [
+    {
+      "name": "2014_161 + 162-124_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-Ly2ZLFlCZCaIRAUyEy6PnO0wRSfzxBHWx4zHNTKWoTUr8vwP-P3x-aNEp_hFMpK&file_name=2014_161+%2b+162-124_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4135/2014_161---162-124_QĐ-TTg.pdf",
+      "sha256": "bc0b3d5e0dbdeea0143d0b7901d093570fea0b7d99da88dfe3568d16f54d1577",
+      "bytes": 319376,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

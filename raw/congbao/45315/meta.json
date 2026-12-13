@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45315",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-160-2025-nd-cp-45315.htm",
+  "fetched_at": "2026-12-13T12:37:35.311437703Z",
+  "page_sha256": "f713c71038d05d60cc0c341e60921647dbf7ffe357a068d6e12992799bb99b0d",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "160/2025/NĐ-CP",
+    "Trích yếu": "quy định về Quỹ Phát triển dữ liệu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-45314.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2025-07-10",
+  "files": [
+    {
+      "name": "2025_863 + 864_160-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi2e0NJpe5mzxNKK8EkhFtBjywgYeu8vkDod7iJaPefgvqc6mLyBE4n76iOuV0_KGuFp5MenYfMlM62j00K89SQ~~&file_name=2025_863+%2b+864_160-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_863 + 864_160-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi2e0NJpe5mzxNKK8EkhFtDdZifvanR98vQnuAcXr8OTh8wAc5ipVHk6ARA_LmwbLtKm6ZJaEzQdEqYjBwI2C4Q~~&file_name=2025_863+%2b+864_160-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45315/2025_863---864_160-2025-NĐ-CP.doc",
+      "sha256": "12e013390d568cc17cead60ad1b68a5cfb36546fe1ff6b8e11ee01ade0d3bbe8",
+      "bytes": 316416,
+      "content_type": "application/msword"
+    }
+  ]
+}

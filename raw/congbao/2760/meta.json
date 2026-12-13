@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2760",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-31-2013-nd-cp-2760.htm",
+  "fetched_at": "2026-12-13T15:17:06.572904722Z",
+  "page_sha256": "fd55243e013a3c9f65a3f921547537307fb45bf41cd58e3e705f9159bd01bbf8",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "31/2013/NĐ-CP",
+    "Trích yếu": "quy định chi tiết, hướng dẫn thi hành một số điều của Pháp lệnh ưu đãi người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-4274.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2013-04-20",
+  "files": [
+    {
+      "name": "2013_203 + 204-31_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvo4Pu53bKcP09ayKt0ozY_-APtlWzWW3Z_RNQN4EhFfOvPLlBc-KRhgPY_-iYphz&file_name=2013_203+%2b+204-31_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2760/2013_203---204-31_2013_NĐ-CP.pdf",
+      "sha256": "00e815de9d23568f5cfa3e9454efdb6ebe903116dfb157f721851a2280343956",
+      "bytes": 441633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

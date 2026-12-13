@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4172",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-03-2012-ubtvqh13-4172.htm",
+  "fetched_at": "2026-12-13T15:14:47.837306701Z",
+  "page_sha256": "079926234be697b7cea399790a440aab90ea739f327cf6ca288c40b2d90b9d54",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "16/04/2012",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "03/2012/UBTVQH13",
+    "Trích yếu": "Pháp điển hệ thống quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-15918.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2012-05-26",
+  "files": [
+    {
+      "name": "2012_375 + 376-03_2012_UBTVQH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA8dVZvHYzdjgyPLOf0gANUId_oJtdOYshGMFowqLpORsKQOjZsgiI6Bp4ybA7e30--5D82fJgAIUeVVfFomkxw~~&file_name=2012_375+%2b+376-03_2012_UBTVQH13.pdf",
+      "path": "raw/congbao/4172/2012_375---376-03_2012_UBTVQH13.pdf",
+      "sha256": "41df70bfb609e8acd6572637a439ea35ef8f081062e59f9b36cdeac61f85f4b4",
+      "bytes": 255301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

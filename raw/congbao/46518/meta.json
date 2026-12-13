@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46518",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-285-2025-nd-cp-46518.htm",
+  "fetched_at": "2026-12-13T12:29:50.820670437Z",
+  "page_sha256": "5ae7a22dbb79c8e59531c5e8871eb4e60373cb96050ac52d7c6a220ff5325ac2",
+  "attrs": {
+    "Công báo": "1557 + 1558",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "30/12/2025",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "285/2025/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số nghị định của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1557-1558-46510.htm",
+  "cong_bao_title": "Công báo số 1557 + 1558 ngày 2025-11-12",
+  "files": [
+    {
+      "name": "2025_1557 + 1558_285-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ktISYtiBaOR6Yy8qa8eds_2qQm9ACSSgLnldcidcCKsviipgqx3axQLiYTqRK4pqG5WJEZiyiQcf4L88PkLqg~~&file_name=2025_1557+%2b+1558_285-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_1557 + 1558_285-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ktISYtiBaOR6Yy8qa8edq7x8pTG2hYIFWlazk1svu16wnP-fcEzOavzMnR5M8eKEow_OJNCR4A212KcnWabYA~~&file_name=2025_1557+%2b+1558_285-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/46518/2025_1557---1558_285-2025-NĐ-CP.doc",
+      "sha256": "a76917b5e68cb937e2027ff850d4778ac8312f0e2ac25c53707dd3429d33c62f",
+      "bytes": 98816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29202",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2019-nd-cp-29202.htm",
+  "fetched_at": "2026-12-13T13:33:01.528799999Z",
+  "page_sha256": "9524176bd3d089e4125a34c5b3c2e4b90575b6905d3329b40c11fcb97bf7650e",
+  "attrs": {
+    "Công báo": "549 + 550",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/07/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/2019/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-550-29201.htm",
+  "cong_bao_title": "Công báo số 549 + 550 ngày 2019-07-12",
+  "files": [
+    {
+      "name": "2019_549 + 550_59-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8snnqEnSph4C0kl1SycER9W9yIL1q0HSGG0KRLRvQIc3NTCcvpJ_dx5xF8dOM3i_eh7_xgtLE_Kwv3OYotVVg~~&file_name=2019_549+%2b+550_59-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_549 + 550_59-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx8snnqEnSph4C0kl1SycER7a86uqvvXuFl_OnxEvGJDMhUgT4DdgZOpDgAfINBeo8U_Km42KsQMBI5tdrN4N3A~~&file_name=2019_549+%2b+550_59-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29202/2019_549---550_59-2019-NĐ-CP.doc",
+      "sha256": "dba07cfdb763d52e5d8e28b445a8d314ed3b26c7a080ff295f031a138c30af12",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

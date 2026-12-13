@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19680",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2016-tt-btc-19680.htm",
+  "fetched_at": "2026-12-13T14:39:33.504361417Z",
+  "page_sha256": "3fc8f34d12a19ba45492901f2dba1af8d5d37a16a0f654e0c3427a91cc2a0830",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/04/2016",
+    "Ngày hiệu lực": "10/06/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "65/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí hoạt động chứng khoán áp dụng tại các Sở giao dịch chứng khoán và Trung tâm lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-19674.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2016-05-26",
+  "files": [
+    {
+      "name": "65_2016_TT-BTC(14176).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhYrGjF65ZE8YfqBNWkXMVNsEwAAheOMYukvY0RCl_iOYECQoOedB64NlUU31-udA&file_name=65_2016_TT-BTC(14176).pdf",
+      "path": "raw/congbao/19680/65_2016_TT-BTC-14176-.pdf",
+      "sha256": "2708b9ffd3ba8c4fc27e30ef604857571f1d1a948c88fce3666fa6e680c2e5de",
+      "bytes": 790544,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

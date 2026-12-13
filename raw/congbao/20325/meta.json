@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20325",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-nhnn-20325.htm",
+  "fetched_at": "2026-12-13T14:27:04.492512278Z",
+  "page_sha256": "0d166f251dfa3b21fc29a3df4f507bbcc768d7cd855b2f9a3a5e1ba32eff8b49",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "29/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Nghị định về hoạt động thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-20316.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "29_VBHN-NHNN(14881).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtPGchXwVXJs2gNwC9QfTZQGalVbW1yXJqApjHDZmTuUkuRgIJh1F5Ju8UzWRRZtI&file_name=29_VBHN-NHNN(14881).pdf",
+      "path": "raw/congbao/20325/29_VBHN-NHNN-14881-.pdf",
+      "sha256": "96bd58c44edeeb4d2675392e3976393d4dea5d0dd5bb3656a028e6b23dd0c8c0",
+      "bytes": 716907,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

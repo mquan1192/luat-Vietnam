@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14328",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-btc-14328.htm",
+  "fetched_at": "2026-12-13T15:35:41.971721708Z",
+  "page_sha256": "21d20262cf202a645d9dee265128b3cb2aaddfdfbd8e895000502445ba41a35a",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2012",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "02/2012/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp, quản lý và sử dụng lệ phí trong lĩnh vực hoạt động hành nghề luật sư tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-14311.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2012-01-31",
+  "files": [
+    {
+      "name": "2012_145 + 146-02_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR249GeIVceP-tnzSqx-yq6zCLRLmE5zgky1bEWFTsk4C6igY9aG7VlQB3nQU8TIqG&file_name=2012_145+%2b+146-02_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14328/2012_145---146-02_2012_TT-BTC.pdf",
+      "sha256": "9ac2316d35102af9d89b7f3aaf36190d83633339c9810b7231d838c6b96e139e",
+      "bytes": 228726,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

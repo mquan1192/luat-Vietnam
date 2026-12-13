@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "597",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-208-2013-nd-cp-597.htm",
+  "fetched_at": "2026-12-13T14:58:02.740593737Z",
+  "page_sha256": "1aa6b4583b60105534464eed74cbd1bb9bf4578297b25ff57d66b51d7cd32191",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "208/2013/NĐ-CP",
+    "Trích yếu": "quy định các biện pháp phòng ngừa, ngăn chặn và xử lý hành vi chống người thi hành công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-596.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2014-01-01",
+  "files": [
+    {
+      "name": "2014_03 + 04-208_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcpv6k99usckBJoXa2Qt1KK4G6AbhHbw3WGs87fqagfHXJn1H6m10xkut2G5VYMlQ&file_name=2014_03+%2b+04-208_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/597/2014_03---04-208_2013_NĐ-CP.pdf",
+      "sha256": "a531c8d1d3c900fbe1a655f6b99a9d27fa35c4a1723b2fcf4190b6827afa185d",
+      "bytes": 317578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

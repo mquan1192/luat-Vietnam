@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "89",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-bnv-89.htm",
+  "fetched_at": "2026-12-13T15:23:32.963274888Z",
+  "page_sha256": "9984b464c567832a17cc2a7edd6c9b505fa936b1b0998e6c97fc2c80bdb95183",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "09/2012/TT-BNV",
+    "Trích yếu": "quy định quy trình, nội dung thanh tra về tuyển dụng, sử dụng và quản lý công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-09_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnfBWz_pAa4aOR0DdJH9A7jCcxjpZKpJV9-tEjxdYLh40jH7HMZnHGzTSW6W4MrMo&file_name=2013_01%2b02-09_2012_TT-BNV.pdf",
+      "path": "raw/congbao/89/2013_01-02-09_2012_TT-BNV.pdf",
+      "sha256": "3b948183d770fe08e0fc0aefd7431ed9a6323d606e80f5da566991bdedc3fd21",
+      "bytes": 376631,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

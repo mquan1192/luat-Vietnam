@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21707",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-245-2016-tt-btc-21707.htm",
+  "fetched_at": "2026-12-13T15:09:15.362297017Z",
+  "page_sha256": "5163c7389d4db87b8a56b67791383bcc8b4e5d7e4b1f178a3fa6688a0379f8df",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "245/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định điều kiện kinh doanh trong hoạt động kiểm định kỹ thuật an toàn lao động; huấn luyện an toàn, vệ sinh lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "245_2016_TT-BTC(16202).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRks1XsTvDxvhVzeNST0BwGvn6PXspRKtgLdQfBNB9KYGxldb8T8ZtyRTFnJvuVPUq&file_name=245_2016_TT-BTC(16202).pdf",
+      "path": "raw/congbao/21707/245_2016_TT-BTC-16202-.pdf",
+      "sha256": "821807262ab91dfe83d9d40726481b0ebe961f816173bc68216910d198a1b66a",
+      "bytes": 346458,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

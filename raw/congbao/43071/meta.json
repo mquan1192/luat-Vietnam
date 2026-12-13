@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43071",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2024-nd-cp-43071.htm",
+  "fetched_at": "2026-12-13T12:48:18.102298374Z",
+  "page_sha256": "834c5caedb5a4e3e2c70c175e656b66ec2ca2178ec229dc89da44650c0efa949",
+  "attrs": {
+    "Công báo": "1241 + 1242",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "142/2024/NĐ-CP",
+    "Trích yếu": "quy định về quản lý kho vật chứng và tài liệu, đồ vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1241-1242-43070.htm",
+  "cong_bao_title": "Công báo số 1241 + 1242 ngày 2024-11-11",
+  "files": [
+    {
+      "name": "2024_1241 + 1242_142-2024-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXx2WhVA8UuXjHt3ax6j8sWFBqPVsq3PVzFz5iG-QUxH4DxGTtaEnwEjA62ew6sOISQ9B8pBDv6fhBsnDBRK4pw~~&file_name=2024_1241+%2b+1242_142-2024-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2024_1241 + 1242_142-2024-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXx2WhVA8UuXjHt3ax6j8sefhHn7wm4ejo-ZP91YNgkoFW-wY3buqSwbrrB_4bE8RF1gu_xtJsDAQpqoEKySyBA~~&file_name=2024_1241+%2b+1242_142-2024-N%c4%90-CP.doc",
+      "path": "raw/congbao/43071/2024_1241---1242_142-2024-NĐ-CP.doc",
+      "sha256": "2d7d93df9d845bccb7aed8e7dbc0c0f6ff87e91d8b0d8d01ff3fbd94a8821cba",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

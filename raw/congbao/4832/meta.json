@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4832",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2010-tt-bnv-4832.htm",
+  "fetched_at": "2026-12-13T15:24:07.477521357Z",
+  "page_sha256": "5382d8a06ae8f6527a8390acccb806ffec03c1cc0aae98a8686f2a988a7ce9c9",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2010",
+    "Ngày hiệu lực": "10/01/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "11/2010/TT-BNV",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 45/2010/NĐ-CP ngày 21 tháng 4 năm 2010 của Chính phủ quy định về tổ chức, hoạt động và quản lý hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-5976.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2010-12-14",
+  "files": [
+    {
+      "name": "2010_719 + 720-11_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa0i5un4rNv3Ti95M2-gKSwyiA6I-0DBRDb_l0at3CQan9hIWyZhpon1vrjRfNW4B&file_name=2010_719+%2b+720-11_2010_TT-BNV.pdf",
+      "path": "raw/congbao/4832/2010_719---720-11_2010_TT-BNV.pdf",
+      "sha256": "dd0ef654481756d7a17f20efcf9e1d0a43d76620d002503bda230680754ed9ae",
+      "bytes": 323512,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

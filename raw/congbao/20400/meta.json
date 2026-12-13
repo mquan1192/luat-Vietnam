@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20400",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-btc-20400.htm",
+  "fetched_at": "2026-12-13T14:28:25.545108501Z",
+  "page_sha256": "4e9a7420310d766181eb7d9df47932d1194bbbe3b0b736b0706467eaf006fa7d",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "10/VBHN-BTC",
+    "Trích yếu": "hợp nhất Nghị định quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-20399.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "10_VBHN-BTC(14967).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR97RVLW47FlNM8acjL4GJIybd_zHi4FqrOlDsGosbaKeHyixckZmEK4PJ6Y5NxsTP&file_name=10_VBHN-BTC(14967).pdf",
+      "path": "raw/congbao/20400/10_VBHN-BTC-14967-.pdf",
+      "sha256": "b6cd4d7fa204370d8b86e16c651e32c5f7ca789c0c24256101a1a9788a451f8b",
+      "bytes": 1092233,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

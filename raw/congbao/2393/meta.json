@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "2393",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-bkhdt-2393.htm",
+  "fetched_at": "2026-12-13T14:59:02.333577200Z",
+  "page_sha256": "3062504369cebf4fe50c8d8ff90f1436a8c1600418ec950ebf3cc8f44a6831dc",
+  "attrs": {
+    "Công báo": "237 + 238 , 239 + 240",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "04/2011/TT-BKHĐT",
+    "Trích yếu": "quy định hệ thống biểu mẫu báo cáo thống kê cơ sở áp dụng đối với doanh nghiệp nhà nước, doanh nghiệp và dự án có vốn đầu tư trực tiếp nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-9734.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2011-05-03",
+  "files": [
+    {
+      "name": "2011_237 + 238-04_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYcZZxoYT92I3dgj_4ofWH2g--WzXVP1lQXaM-yIW5aqK1xaFPD7UYzXlY6Io6NcSUCuNZ2iPNFU6wH9u6PIoAQ~~&file_name=2011_237+%2b+238-04_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/2393/2011_237---238-04_2011_TT-BKHĐT.pdf",
+      "sha256": "aba8aa4e78d0f0e663da861ad4be1dab7f41f6136c4c15cc844602884c95f4c0",
+      "bytes": 2492946,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_239 + 240-04_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPM8OEZgFYbiiRd9yu2ggRnEINO2ZaEkK8b2HtmMpdBq4A1EzkrHPi4iu_9_2J5E0vUI1cjv4HNArvsJVxu-ENA~~&file_name=2011_239+%2b+240-04_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/2393/2011_239---240-04_2011_TT-BKHĐT.pdf",
+      "sha256": "601639d50d4ed61ac7207378fb1905ccb04a34440f61b96f2e8b2973968d80f8",
+      "bytes": 2291203,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

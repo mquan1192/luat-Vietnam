@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37031",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2022-nd-cp-37031.htm",
+  "fetched_at": "2026-12-13T13:10:26.098793623Z",
+  "page_sha256": "02748d10d79fbb5639bc524966a6a54954933b2e1f98ea0092cb33060da89491",
+  "attrs": {
+    "Công báo": "319 + 320",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/04/2022",
+    "Ngày hiệu lực": "01/06/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "25/2022/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ quy định chi tiết thi hành một số nội dung của Luật Bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/319-320-37030.htm",
+  "cong_bao_title": "Công báo số 319 + 320 ngày 2022-04-23",
+  "files": [
+    {
+      "name": "2022_319 + 320_25-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfAo7nhwT2N-RBhGL4rZMaPhScoR3ExvxvCBnNVYMcxvXduCHLk6ovhk8sz73fxZSQXgSKjcjEnCrq0xGhO8_mA~~&file_name=2022_319+%2b+320_25-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_319 + 320_25-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfAo7nhwT2N-RBhGL4rZMaJX8hPOSsoBq_jknpGiSXX_0AIAZ9hBQq2fv-2M21dQgtWFj8YvKIgmVq9BkjMTFkw~~&file_name=2022_319+%2b+320_25-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37031/2022_319---320_25-2022-NĐ-CP.doc",
+      "sha256": "317f9e86987e2367eb977ca81817255eb41ce78ac8ec233c80f26c8033df3c52",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26333",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2018-nd-cp-26333.htm",
+  "fetched_at": "2026-12-13T13:43:45.880207480Z",
+  "page_sha256": "c06eff3496d373f635e241c72f5d3dc77d1bc71d55298479b6e43e5fba3a5b8d",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "23/04/2018",
+    "Ngày hiệu lực": "21/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "61/2018/NĐ-CP",
+    "Trích yếu": "về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-26332.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2018-05-08",
+  "files": [
+    {
+      "name": "2018_551 + 552_61-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYAzXaCBXi6igPhpAOpxSB86nkPH7D17Or5Hs-T_yln-dor5HCEH8eeccOw_yBoTKFQmV1JU7W-oTJZ5rRLUVAQ~~&file_name=2018_551+%2b+552_61-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_551 + 552_61-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYAzXaCBXi6igPhpAOpxSByBH85IfdyIZiBQnb-SWc1VzSYluOC1Yw_2bScE4O7WjHk6G-y-Xg4kgVwSCFsRcpQ~~&file_name=2018_551+%2b+552_61-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26333/2018_551---552_61-2018-NĐ-CP.doc",
+      "sha256": "56642eba8e471981cabdf3303954bfc1e7cb6767d6a6ea4a863103ef2d8c6bf3",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9075",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-bgtvt-9075.htm",
+  "fetched_at": "2026-12-13T15:02:05.894360637Z",
+  "page_sha256": "964a80cf2ae111e51cf031516364dbae6d72811924f7974d88895227bdeef466",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "02/2014/TT-BGTVT",
+    "Trích yếu": "quy định quy trình thanh tra chuyên ngành, xử phạt vi phạm hành chính; công tác lập kế hoạch, chế độ báo cáo và quản lý nội bộ của thanh tra ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-9071.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2014-04-28",
+  "files": [
+    {
+      "name": "2014_465 + 466-02_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSsB6f_OUJaoMgTXimlsjjCpC0IHmoAxybmTQWNCJYG2Qq32lYqfzSySUjMx6kQJe5uXu35MAqlIkULUnsj0cUQ~~&file_name=2014_465+%2b+466-02_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/9075/2014_465---466-02_2014_TT-BGTVT.pdf",
+      "sha256": "7ee290a1b218b368ee2520240dc4aa49b9ca15547a2a4bb63594448a3d628473",
+      "bytes": 580144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

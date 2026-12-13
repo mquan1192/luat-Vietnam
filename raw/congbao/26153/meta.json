@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26153",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-39-2018-nd-cp-26153.htm",
+  "fetched_at": "2026-12-13T13:44:44.355746971Z",
+  "page_sha256": "4d2dc845e3a5e76095eb02746690a2ab42255d2122e0999ea8c80d0e54b5b730",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/03/2018",
+    "Ngày hiệu lực": "11/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "39/2018/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Hỗ trợ doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-26152.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_477 + 478_39-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6N_g_vTPvHQGGSDKGti4mViksguBjMSILmgXFRAxlRH2wEw2bITEdtzzKbzf-Kaa8mVC3ZIZIWLYWBkWaLaZw~~&file_name=2018_477+%2b+478_39-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_477 + 478_39-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6N_g_vTPvHQGGSDKGti4u0tiLeTsIwz9zhFk5AdAeEM5DnOkLZ3y7uNcQbMtFW6t6mjrDAHBnhSS2fCRh4SfQ~~&file_name=2018_477+%2b+478_39-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/26153/2018_477---478_39-2018-NĐ-CP.doc",
+      "sha256": "389fec5e6ec7f88ed9dc9ebb7048d306a44a5b4e4e4e696ee972001fae56e2df",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45086",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-146-2025-nd-cp-45086.htm",
+  "fetched_at": "2026-12-13T12:38:47.314156410Z",
+  "page_sha256": "e6a91a05fcc9e3185104a6a104d93c30efe3f63655b2ef4a91ba3655e5a7cd88",
+  "attrs": {
+    "Công báo": "789 + 790 , 791 + 792",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "146/2025/NĐ-CP",
+    "Trích yếu": "quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/789-790-45083.htm",
+  "cong_bao_title": "Công báo số 789 + 790 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_789 + 790_146-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfGnga6ifhfEHpI9X-hXT7tNxVSIOV62gD6FV5a1B8SzOvL7-D2Mc58gXf1A3f0sPidRa9CNVJusvWdOqZPo4A~~&file_name=2025_789+%2b+790_146-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_789 + 790_146-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfGnga6ifhfEHpI9X-hXT_986nE3BLUSBs94GS35uUfnz4wdG4QNjnplDuGe3bAWWsCXmwiFRKnj8q2IH1-1RQ~~&file_name=2025_789+%2b+790_146-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45086/2025_789---790_146-2025-NĐ-CP.doc",
+      "sha256": "0c666dff0f612dd579872b2a6d5d44fdfbb260687829f679cdea611f3c83e20f",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_791 + 792_146-2025-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfGnga6ifhfEHpI9X-hXT9m_HkGkzfNnpAtTZjwD5hqY-kq9zXklPBM8k3FbNF-ePafqAbLc2cGNOPnn_qHYxg~~&file_name=2025_791+%2b+792_146-2025-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2025_791 + 792_146-2025-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfGnga6ifhfEHpI9X-hXT3yX7snaBbNhLxN3tqqv_JyRP4uMdvGRtbS6xpCaoRmr45QZ_gOQJubiTT2uPw69ww~~&file_name=2025_791+%2b+792_146-2025-N%c4%90-CP.doc",
+      "path": "raw/congbao/45086/2025_791---792_146-2025-NĐ-CP.doc",
+      "sha256": "4b9c0a3e5f862befcb6e8800929570b6cace1c0d4b7b061da5ad3fb759d83e3c",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

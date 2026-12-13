@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9099",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2014-nd-cp-9099.htm",
+  "fetched_at": "2026-12-13T14:53:03.117172899Z",
+  "page_sha256": "3be6a38f16e60e52d10ac8da4f780f23dfa896a4abece0dd90b12eae11f1a8f4",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "22/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "25/2014/NĐ-CP",
+    "Trích yếu": "quy định về phòng, chống tội phạm và vi phạm pháp luật khác có sử dụng công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-9096.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2014-04-17",
+  "files": [
+    {
+      "name": "2014_449 + 450-25_2014_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTn6Hhj59eX9H1DwjyVQkLu9AYrLpBn_ZPKoMvcDARC4ly4-cB3MS-9FNffIfaagk&file_name=2014_449+%2b+450-25_2014_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9099/2014_449---450-25_2014_NĐ-CP.pdf",
+      "sha256": "534f47524848c13a6a3b147fa90d2ab074e33cf8b11a4fc904fffef2676ddb6d",
+      "bytes": 348681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29207",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2019-nd-cp-29207.htm",
+  "fetched_at": "2026-12-13T13:32:59.359788643Z",
+  "page_sha256": "0c7e25d6e69320696358450ec4c5dc5ea415836778a4fb90ed4c15251f976bab",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "16/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 78/2014/NĐ-CP ngày 30 tháng 7 năm 2014 của Chính phủ về Giải thưởng Hồ Chí Minh, Giải thưởng Nhà nước và các giải thưởng khác về khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-29206.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2019-07-14",
+  "files": [
+    {
+      "name": "2019_551 + 552_60-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE5D3RfFKM1CHhzlAhQYWZDz5ljo8YQWssEaYO1DjRtlGiCoD4G6_30z4_rIRN2wCqzQOGLOWeET2LYp5YxxeuQ~~&file_name=2019_551+%2b+552_60-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_551 + 552_60-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE5D3RfFKM1CHhzlAhQYWZNhNNc9b-IfohhFtIfVUeC8WMTxLtXfcZd0XVXTtAW4itjvkN4HUoB3g9TRD1KtgBw~~&file_name=2019_551+%2b+552_60-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/29207/2019_551---552_60-2019-NĐ-CP.doc",
+      "sha256": "f2cef026e36a6ea658e73df7f4af0052c1852ec71fd0446cc1b69909ea1f1f5b",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

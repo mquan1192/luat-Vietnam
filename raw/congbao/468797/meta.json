@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468797",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-25-2026-nd-cp-468797.htm",
+  "fetched_at": "2026-12-13T12:24:32.024841417Z",
+  "page_sha256": "2ccfb9f98adc22924eace17ac0c8fb3b1a3b1510928a5ec26d18c67ccf58ddde",
+  "attrs": {
+    "Công báo": "77",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/01/2026",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "25/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-46975.htm",
+  "cong_bao_title": "Công báo số 77 ngày 2026-02-01",
+  "files": [
+    {
+      "name": "2026_77_25/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwbdfjSen5-0u7xkIE-9W0LV1UTxFPhVZICUoK8sym2GAQun0fnw64KQwztSP6VX4F&file_name=2026_77_25%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468797/2026_77_25-2026-NĐ-CP.docx",
+      "sha256": "e756420566f82e03efdb8acb79570fb785790676b41eb770d1943d8361815ca1",
+      "bytes": 121134,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_77_25/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuKp6zaqM_iXA1TEBB_usverUeWhiZMvuMSS4_iktOfgDzabnqQaCiul6c3g7fZA-&file_name=2026_77_25%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

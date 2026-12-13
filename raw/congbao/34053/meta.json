@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34053",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-75-2021-nd-cp-34053.htm",
+  "fetched_at": "2026-12-13T13:17:01.194414526Z",
+  "page_sha256": "8e5a9aa44b1e1c3feb30b68b9c5447478de687cf50d35c2ede16e95c8253ba6c",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/07/2021",
+    "Ngày hiệu lực": "15/09/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "75/2021/NĐ-CP",
+    "Trích yếu": "quy định mức hưởng trợ cấp, phụ cấp và các chế độ ưu đãi người có công với cách mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-34052.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2021-08-02",
+  "files": [
+    {
+      "name": "2021_687 + 688_75-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR75nEkxkWgK6Xz7aRBYJMElUR9VWYbRHgj_OGJu19bL4bfi1tCfbsSOx10iMgeuUDMnqXNBvl7Y_kKVqf37dXTA~~&file_name=2021_687+%2b+688_75-2021-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_687 + 688_75-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR75nEkxkWgK6Xz7aRBYJMEi8eN314r2PHPCtsd3z2ah5UgkMgXSBrfc5L9Hc1y7aD30KNAMpXV5ezHFwUZT5mFQ~~&file_name=2021_687+%2b+688_75-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/34053/2021_687---688_75-2021-NĐ-CP.doc",
+      "sha256": "f7390f65bb1626b5453fe1f0911c8ad0b1600191cd22e433ef3f81c9fac95314",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

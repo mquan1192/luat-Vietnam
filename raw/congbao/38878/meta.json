@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "38878",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-02-2023-nd-cp-38878.htm",
+  "fetched_at": "2026-12-13T13:01:35.557443395Z",
+  "page_sha256": "6baf765517673b24fc242a7e2721df483fff49c65a86d2a92ae1781a2b0f9d9d",
+  "attrs": {
+    "Công báo": "479 + 480 , 481 + 482",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày hiệu lực": "20/03/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "02/2023/NĐ-CP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-38877.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2023-02-18",
+  "files": [
+    {
+      "name": "2023_479 + 480_02-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGhkXeOki1VeZ8NrI-HDJCipgEmQ8CKItSHBSx5nOZBRAqLBg-MeTzf9TNHpaJE43kwC3JdrAXnoWSJc7vpxA~~&file_name=2023_479+%2b+480_02-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_479 + 480_02-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGhkXeOki1VeZ8NrI-HDCfQL-pSbcEkFqwegY0Mx82Z4qSdyEIZ-uaeqOyvdo08MDwNxFBNCWgR1BnZ-Alzuw~~&file_name=2023_479+%2b+480_02-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/38878/2023_479---480_02-2023-NĐ-CP.doc",
+      "sha256": "d8f14f78deb90df8bf710f560c5978003603167ab61adea3f5ad0a9876628dde",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_481 + 482_02-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGhkXeOki1VeZ8NrI-HDCjkPfwllpSg3ch0Ugsnzy3xP0wXrFJINTvbsdUEB1Jxlaqa1cxRtucupUNzTuLZ1w~~&file_name=2023_481+%2b+482_02-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_481 + 482_02-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGhkXeOki1VeZ8NrI-HDD3zRzEcejCBltfwwP_wazs2j7aK5ornr4IayVaaN3XfumDKY9kCo8ezlS7sJ0-Qng~~&file_name=2023_481+%2b+482_02-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/38878/2023_481---482_02-2023-NĐ-CP.doc",
+      "sha256": "90a20b2d2f8dbf0de31e0659dc04c07081790c2469ad0056640c0821eac7d32a",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

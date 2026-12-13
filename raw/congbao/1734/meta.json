@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1734",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2011-nd-cp-1734.htm",
+  "fetched_at": "2026-12-13T14:57:18.342346879Z",
+  "page_sha256": "06b102b07da221e026e8279c8e889956066fde12d9971b02fd0ab211398c48e5",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "122/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 124/2008/NĐ-CP ngày 11 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều cua Luật Thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-13940.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2012-01-07",
+  "files": [
+    {
+      "name": "2012_57 + 58-122_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSJMFHyULMzwxTTuwsyJTNAWdjNB8jxnMc_xNEUJJxyelpzFH3kQxhBtAygG26kn2&file_name=2012_57+%2b+58-122_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/1734/2012_57---58-122_2011_NĐ-CP.pdf",
+      "sha256": "2034cbb46b53747bb690bfaf96c4de780ff5f0bc72b7de214c62542afc404602",
+      "bytes": 281161,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

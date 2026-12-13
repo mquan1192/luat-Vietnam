@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470688",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-379-2026-nd-cp-470688.htm",
+  "fetched_at": "2026-12-13T12:08:01.264939560Z",
+  "page_sha256": "32aea376ce745351d79ea3c499c77122220758b97365d03c49a6fea218923c5f",
+  "attrs": {
+    "Công báo": "554",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "02/10/2026",
+    "Ngày hiệu lực": "16/11/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "379/2026/NĐ-CP",
+    "Trích yếu": "Quy định tiêu chuẩn, định mức sử dụng xe ô tô"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/554-47555.htm",
+  "cong_bao_title": "Công báo số 554 ngày 2026-10-16",
+  "files": [
+    {
+      "name": "2026_554_379/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuG2xgrUZtPhPBc97NF-f9LdPn27IXzpVzOLu6SuIx5Ls8DiwOt87GB5fNF-OiTg_kQ~~&file_name=2026_554_379%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470688/2026_554_379-2026-NĐ-CP.docx",
+      "sha256": "2571a1150b7316730725cef69eedcf89c75da30e64d185e232b284e7b7878afa",
+      "bytes": 117601,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_554_379/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuJB4K7HbxFq4gKXG25qrd6eqncyxTHDNZhW-A3k6Tp15Hz5DMQnrtpABe0Y_sGZSXw~~&file_name=2026_554_379%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

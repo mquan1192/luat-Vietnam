@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470125",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-277-2026-nd-cp-470125.htm",
+  "fetched_at": "2026-12-13T12:12:16.920158850Z",
+  "page_sha256": "33dbbdf0935be282634a10c160daf35b7fd2243fc4fd61f5abe9ec8d65be1384",
+  "attrs": {
+    "Công báo": "451",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/07/2026",
+    "Ngày hiệu lực": "09/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "277/2026/NĐ-CP",
+    "Trích yếu": "Về Hạ tầng văn hóa số"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-47380.htm",
+  "cong_bao_title": "Công báo số 451 ngày 2026-07-30",
+  "files": [
+    {
+      "name": "2026_451_277/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZySXpjRpxInpV-OSh5VE9dOHr3A8vxXkj5dD_IslWHnJ9Su4aD9XtnmV-JB5T8dvqQ~~&file_name=2026_451_277%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/470125/2026_451_277-2026-NĐ-CP.docx",
+      "sha256": "823499c6dc9209e23d16e1ca8a486d85d3d0b3c91db3c0105edad95c6fe59c4e",
+      "bytes": 73051,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_451_277/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZzVKV-x1tI1r0EUpDQzIrvRVNj-lRWey4-bxlTBXmIqh18Xg7kGR6GBI49g1PVLwMA~~&file_name=2026_451_277%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

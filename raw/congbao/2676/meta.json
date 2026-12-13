@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2676",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2013-nd-cp-2676.htm",
+  "fetched_at": "2026-12-13T15:18:09.132788381Z",
+  "page_sha256": "d1e52c492b4849970086a16bddfb7a00982e89e0850b4af0d9cf8332f1e15f84",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/02/2013",
+    "Ngày hiệu lực": "10/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/2013/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm 2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-2675.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2013-02-28",
+  "files": [
+    {
+      "name": "2013_129 + 130-17_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRydrD-dMOgefSe20PygkHJX3u2lxKUobmgBrLjqxFaObKJUbw0UOMgo1f5yJ9Bqt1&file_name=2013_129+%2b+130-17_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/2676/2013_129---130-17_2013_NĐ-CP.pdf",
+      "sha256": "a7ab1bcd12d86bfb803e7a3ded82b55c0d974b3294d81510494c24ac4f3d9235",
+      "bytes": 294241,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

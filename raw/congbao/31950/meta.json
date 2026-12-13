@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31950",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2020-nd-cp-31950.htm",
+  "fetched_at": "2026-12-13T13:25:13.783084125Z",
+  "page_sha256": "8801752e8c1faea40ccc63fd2bfcc297ff15c6853599ed0b8f25705e6069487b",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/08/2020",
+    "Ngày hiệu lực": "05/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "94/2020/NĐ-CP",
+    "Trích yếu": "quy định cơ chế, chính sách ưu đãi đối với Trung tâm Đổi mới sáng tạo Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-31949.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2020-09-04",
+  "files": [
+    {
+      "name": "2020_847 + 848_94-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnSkQcLDvl589AuJweezeeUdP7y3GYqgDmlNgRVb9ZmNmdxmlKkfJBVw-b5g-jpUVV24Vw81qFpT0kLLa8P2PmA~~&file_name=2020_847+%2b+848_94-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_847 + 848_94-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnSkQcLDvl589AuJweezeeWTw2q3is5ZluU23ANCjjOZccAhN79i02KekdY2b0meBeueFsffp5sYR3RtAUFWiQA~~&file_name=2020_847+%2b+848_94-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31950/2020_847---848_94-2020-NĐ-CP.doc",
+      "sha256": "d67eccb77b066113c22a949dc2904ee63d53549292b732e255cf629532439a3f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

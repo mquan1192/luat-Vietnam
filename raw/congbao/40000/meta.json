@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40000",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2023-nd-cp-40000.htm",
+  "fetched_at": "2026-12-13T12:58:32.241703755Z",
+  "page_sha256": "7b0e1de3ab98f298013fa2d8fbe2e25339507f5271545d6141b3c4bd06b165b6",
+  "attrs": {
+    "Công báo": "959 + 960",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "12/08/2023",
+    "Ngày hiệu lực": "12/08/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "58/2023/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 37/2019/NĐ-CP ngày 07 tháng 5 năm 2019 của Chính phủ quy định chi tiết một số điều của Luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/959-960-39999.htm",
+  "cong_bao_title": "Công báo số 959 + 960 ngày 2023-08-27",
+  "files": [
+    {
+      "name": "2023_959 + 960_58-2023-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDDotrPSWDDh2rb6jwHQ2Q-xoLk290lG-ViqOLx60EVuc9SFdDt0fMd3kwzJvcXnndHXOLdUdsx0agAoUh4WsJg~~&file_name=2023_959+%2b+960_58-2023-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_959 + 960_58-2023-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDDotrPSWDDh2rb6jwHQ2Q2WEVSWApkPuquOKNjhZPljX6btPoGAkSIIV8w85DfHOiRN8teHFVpZHqgQvsbiYeg~~&file_name=2023_959+%2b+960_58-2023-N%c4%90-CP.doc",
+      "path": "raw/congbao/40000/2023_959---960_58-2023-NĐ-CP.doc",
+      "sha256": "4e4029494c409ef796d5d4dbe7d154c16b879c596a474384a5967ddc02e9fd20",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

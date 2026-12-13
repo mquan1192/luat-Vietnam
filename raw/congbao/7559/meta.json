@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7559",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-bnv-7559.htm",
+  "fetched_at": "2026-12-13T15:17:27.674277540Z",
+  "page_sha256": "40366b6f971e718e45e378480674ac2ff7bf976ea084a3cf43ed4ded6cf96271",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "08/2013/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện chế độ nâng bậc lương thường xuyên và nâng bậc lương trước thời hạn đối với cán bộ, công chức, viên chức và người lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-7552.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2013-08-31",
+  "files": [
+    {
+      "name": "2013_515 + 516-08_2013_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZLhx0PHx7OC0Hb9MlsyEUtekA4ASGyHWY4JSB-OWhUsmPMEILzN91jYmX1qjeh8n&file_name=2013_515+%2b+516-08_2013_TT-BNV.pdf",
+      "path": "raw/congbao/7559/2013_515---516-08_2013_TT-BNV.pdf",
+      "sha256": "ce506f5840d16bde13ac0027d623e742f5cfcb2c036329ebaf77247da1d68dad",
+      "bytes": 452057,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

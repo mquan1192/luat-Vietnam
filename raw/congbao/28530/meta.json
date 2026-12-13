@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28530",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2019-nd-cp-28530.htm",
+  "fetched_at": "2026-12-13T13:36:28.967300264Z",
+  "page_sha256": "e35794c355c417ec79ffaab15eec3cd67d2351faa6fb0d24d124080422909464",
+  "attrs": {
+    "Công báo": "267 + 268",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "21/02/2019",
+    "Ngày hiệu lực": "10/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-268-28529.htm",
+  "cong_bao_title": "Công báo số 267 + 268 ngày 2019-03-07",
+  "files": [
+    {
+      "name": "2019_267 + 268_20-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnP0YjnmdCkNrmau0t9RHzoeh0v9s2dUjj_mXudFPyJyoQ5qSB4fY2ZHENP4WJ6yfjod1uiKddOZSrfEe4oJng~~&file_name=2019_267+%2b+268_20-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_267 + 268_20-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnP0YjnmdCkNrmau0t9RH6izzsRmDfFPaofK3zySNJ9VM4Rq_RmaD2B6AdZci9P4hlmIN-aBy6CeloS0jB8lbg~~&file_name=2019_267+%2b+268_20-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28530/2019_267---268_20-2019-NĐ-CP.doc",
+      "sha256": "79fbff9540d3b43187dae28d6ca78add38770b82bbf6f437131de3e0e143a360",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

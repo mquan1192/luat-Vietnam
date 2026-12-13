@@ -235,9 +235,19 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         }
     };
 
+    // Thiếu phần Word (file hỏng ở nguồn) mà có đủ mọi phần PDF thì dùng PDF.
+    let pdf_all = parts(&[".pdf"]);
+    let pdf_complete = !pdf_all.is_empty() && pdf_all.iter().all(|f| local(f).is_some());
+    let word_incomplete = |e: &[&str]| {
+        let w = parts(e);
+        !w.is_empty() && w.iter().any(|f| local(f).is_none())
+    };
+    let skip_word =
+        pdf_complete && (word_incomplete(&[".docx"]) || word_incomplete(&[".doc", ".rtf"]));
+
     let docx_parts = parts(&[".docx"]);
     let docx_local: Vec<_> = docx_parts.iter().filter_map(|f| local(f)).collect();
-    if !docx_local.is_empty() {
+    if !docx_local.is_empty() && !skip_word {
         let mut blocks = Vec::new();
         for p in &docx_local {
             blocks.extend(
@@ -254,7 +264,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         .iter()
         .filter_map(|f| local(f).map(|p| (f, p)))
         .collect();
-    if !doc_local.is_empty() {
+    if !doc_local.is_empty() && !skip_word {
         let mut blocks = Vec::new();
         let mut converted = 0;
         for (_, p) in &doc_local {
@@ -339,10 +349,14 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
 /// "(Tiếp theo Công báo số ...)" chỉ là chữ ký số, đầu trang, tên văn bản nhắc lại.
 fn prepare(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
     static RE: std::sync::OnceLock<(regex::Regex, regex::Regex)> = std::sync::OnceLock::new();
+    static GIUA: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let noi_giua = GIUA.get_or_init(|| {
+        regex::Regex::new(r"(?i)\(\s*(?:xem tiếp|tiếp theo) công báo(?:\s+số)?[\s\d+]*\)").unwrap()
+    });
     let (xem, tiep) = RE.get_or_init(|| {
         (
-            regex::Regex::new(r"(?i)\(\s*xem tiếp công báo số[^)]*\)\s*$").unwrap(),
-            regex::Regex::new(r"(?i)\(\s*tiếp theo công báo số[^)]*\)\s*$").unwrap(),
+            regex::Regex::new(r"(?i)\(?\s*xem tiếp công báo(?:\s+số)?[\s\d+()]*\)?\s*$").unwrap(),
+            regex::Regex::new(r"(?i)\(?\s*tiếp theo công báo(?:\s+số)?[\s\d+()]*\)?\s*$").unwrap(),
         )
     });
     let tcvn = crate::tcvn3::is_tcvn3(blocks.iter().filter_map(|b| match b {
@@ -355,7 +369,14 @@ fn prepare(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
         } else {
             s.replace('\u{ad}', "")
         };
-        nfc(&s.replace('\u{d0}', "Đ").replace('\u{f0}', "đ"))
+        let s = nfc(&s.replace('\u{d0}', "Đ").replace('\u{f0}', "đ"));
+        // Dòng nối lọt vào giữa đoạn hoặc ô bảng (bản PDF): bỏ riêng cụm đó.
+        let s = if s.ends_with(')') && (xem.is_match(&s) || tiep.is_match(&s)) {
+            s
+        } else {
+            noi_giua.replace_all(&s, " ").trim().to_string()
+        };
+        s
     };
     let blocks: Vec<docx::Block> = blocks
         .into_iter()

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21550",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-295-2016-tt-btc-21550.htm",
+  "fetched_at": "2026-12-13T15:08:26.970930487Z",
+  "page_sha256": "8b252ec892a5edb9cade4714b079ecc7abe73ffddf5707bada8b14da0be6221d",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "295/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp phí sử dụng kết cấu hạ tầng đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-21525.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2016-12-18",
+  "files": [
+    {
+      "name": "295_2016_TT-BTC(16052).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREFXLwv2spgvK_btdVZfc16i4V2HuIWadSrnvpd8NpfvCKoQQHooNL1aD7DgDAUQ5&file_name=295_2016_TT-BTC(16052).pdf",
+      "path": "raw/congbao/21550/295_2016_TT-BTC-16052-.pdf",
+      "sha256": "6a647e3a754cea1c57590c2c237acd4ddd7c2427ea5af3ebc830fc0291f27efc",
+      "bytes": 279911,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

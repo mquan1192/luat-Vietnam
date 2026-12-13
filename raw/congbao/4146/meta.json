@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4146",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2013-nd-cp-4146.htm",
+  "fetched_at": "2026-12-13T15:15:35.501097570Z",
+  "page_sha256": "03605fca238d8de9eda5827b702b0599006bdf1006ad6a205ebd4daab86289ad",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2013/NĐ-CP",
+    "Trích yếu": "về thương mại điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-4934.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2013-05-29",
+  "files": [
+    {
+      "name": "2013_289 + 290-52_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6qFnwYTOx_KDdTtIfk3yPCQH4idLWkiQ04L9wfCplfteyZjmoSfkZGO77l_b-ZHR&file_name=2013_289+%2b+290-52_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/4146/2013_289---290-52_2013_NĐ-CP.pdf",
+      "sha256": "4f5c55e26c51742193c9ceaf3a168456078873e17851fbccd6bab617546695b2",
+      "bytes": 447456,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2013-tt-byt-6312.htm",
+  "fetched_at": "2026-12-13T15:00:20.141753095Z",
+  "page_sha256": "90892a35f7375a848dd244b52ea409f478c06185dfa64e6e966d2f372d4bdb39",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "39/2013/TT-BYT",
+    "Trích yếu": "quy định về quản lý thuốc chữa bệnh cho người theo đường xuất khẩu, nhập khẩu phi mậu dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-6301.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2014-03-12",
+  "files": [
+    {
+      "name": "2014_303 + 304-39_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBqzGeCXUElcgSevKgpoH2byhftXj9x_FybRPGFba7NQj2hQ3nxd-EDdXG4c3WSrI&file_name=2014_303+%2b+304-39_2013_TT-BYT.pdf",
+      "path": "raw/congbao/6312/2014_303---304-39_2013_TT-BYT.pdf",
+      "sha256": "512abe257a24866ac7b6a77ba2f454477b018aaa4eb96cf79eed5c5deb9cb089",
+      "bytes": 350409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

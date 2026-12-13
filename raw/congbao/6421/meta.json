@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6421",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-202-2010-tt-btc-6421.htm",
+  "fetched_at": "2026-12-13T15:36:06.188806186Z",
+  "page_sha256": "368de3d848743a93d1f767f88c64d91102e91cf39ea04117d836377b25600f6b",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "202/2010/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-6403.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2011-01-02",
+  "files": [
+    {
+      "name": "2011_03 + 04-202_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWupNgZU5J5bhKv9eQBCcHzef_q93KBf0UX5hHTH2Mo67DIJSubEm5BGbtUjasyPD&file_name=2011_03+%2b+04-202_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6421/2011_03---04-202_2010_TT-BTC.pdf",
+      "sha256": "0522087342ce159c7b08074e88fe348b80d4c72168a0b57f8546f32aaba30605",
+      "bytes": 482490,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2010-nd-cp-21.htm",
+  "fetched_at": "2026-12-13T14:40:30.632899560Z",
+  "page_sha256": "34c60127dff6f7d6b8dc9b4c323641c76903c73bbdb10faa3227d5ec8fc7694a",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "115/2010/NĐ-CP",
+    "Trích yếu": "quy định trách nhiệm quản lý nhà nước về giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-6604.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2011-01-08",
+  "files": [
+    {
+      "name": "2011_27 + 28-115_2010_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJXgdSVgrsc6UNaxSQLbqOnb7zvSYWvqa3L470Q4FphivFs16nSAXf3me4_Yy-4qe&file_name=2011_27+%2b+28-115_2010_N%c4%90-CP.pdf",
+      "path": "raw/congbao/21/2011_27---28-115_2010_NĐ-CP.pdf",
+      "sha256": "100f768ce0dadce55d66b63364ffa131b5829a2b302a9d4c410c4f7991730b7d",
+      "bytes": 320322,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

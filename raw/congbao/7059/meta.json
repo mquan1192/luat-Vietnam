@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7059",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2014-tt-bca-7059.htm",
+  "fetched_at": "2026-12-13T15:15:17.877997454Z",
+  "page_sha256": "ed02dcadf5bb59895ae8b33a82bcdcce8e7d9a61ca46d50fa76448c6933fa6b6",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/03/2014",
+    "Ngày hiệu lực": "20/04/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "10/2014/TT-BCA",
+    "Trích yếu": "quy định việc xử lý, giải quyết tố cáo và quản lý công tác giải quyết tố cáo trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-7054.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2014-03-19",
+  "files": [
+    {
+      "name": "2014_335 + 336-10_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2AicdiDqgsKcv_M1MXupMDXI_v1afcypqwMh0HO8XfIG0zg8gAPdg8UoxsE1pd7w&file_name=2014_335+%2b+336-10_2014_TT-BCA.pdf",
+      "path": "raw/congbao/7059/2014_335---336-10_2014_TT-BCA.pdf",
+      "sha256": "11f098a62726f604f1ec8ecc36559bbf755f9a58069bfca36aee32b02cc133a8",
+      "bytes": 355721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

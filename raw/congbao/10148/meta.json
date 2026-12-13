@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10148",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-17-2011-qh13-10148.htm",
+  "fetched_at": "2026-12-13T14:41:48.172570540Z",
+  "page_sha256": "930616a29ebede10c5cd3a2d7120df930b925e1a5cd5da64436134eb27c7535e",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/11/2011",
+    "Ngày hiệu lực": "22/11/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "17/2011/QH13",
+    "Trích yếu": "về Quy hoạch sử dụng đất đến năm 2020 và Kế hoạch sử dụng đất 5 năm (2011 - 2015) cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-13520.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2011-12-12",
+  "files": [
+    {
+      "name": "2011_619 + 620-17_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGudK3TsF91-WByMtYLCO3nQOYbRQKd8iYpn-TitrWn1PVlNaKd3rRahCgTzwmCxu&file_name=2011_619+%2b+620-17_2011_QH13.pdf",
+      "path": "raw/congbao/10148/2011_619---620-17_2011_QH13.pdf",
+      "sha256": "86eeffa4c97dc0fed51f5e3447d114853e6f684cd4a7db9c7a31f38c12414686",
+      "bytes": 257630,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

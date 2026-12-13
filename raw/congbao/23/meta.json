@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "23",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-31-2011-nd-cp-23.htm",
+  "fetched_at": "2026-12-13T15:19:14.626108649Z",
+  "page_sha256": "11f352bea11be3ef718ded69682b8c23341cb499255818637f7427e1b0fd07b2",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "11/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "31/2011/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2011-05-20",
+  "files": [
+    {
+      "name": "2011_291 + 292-31_2011_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRny9y135LCbfRI1gHSL_9io1uV15tyxSNfgJjRh3VuKbTG3zpzQYUu_OOZWZlgvSR&file_name=2011_291+%2b+292-31_2011_N%c4%90-CP.pdf",
+      "path": "raw/congbao/23/2011_291---292-31_2011_NĐ-CP.pdf",
+      "sha256": "90499312bcdbbda9b9ec88d41ec32ebe872b7cd5b9d36c2c0d1afcdcc70b11fd",
+      "bytes": 291272,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

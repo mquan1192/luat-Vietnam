@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20384",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2016-tt-btc-20384.htm",
+  "fetched_at": "2026-12-13T14:53:24.508942767Z",
+  "page_sha256": "42fff2b569bbbbe913c5d76ff4faa22fcd0fd83ab0b376f1fd875b4fa64fc8fc",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "109/2016/TT-BTC",
+    "Trích yếu": "quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê, Tổng điều tra thống kê quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-20382.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "109_2016_TT-BTC(14936).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGhkC7VGdhcZRUSrz2_ECwoBN23eJuW7ZU0L_a5pVIlfkKEjd_p8cEdVPq90KB-nN&file_name=109_2016_TT-BTC(14936).pdf",
+      "path": "raw/congbao/20384/109_2016_TT-BTC-14936-.pdf",
+      "sha256": "bd1c57d2aba48d0e6bd6a38a0e17b59c59d358026933ccec1c8d7eecc01e717b",
+      "bytes": 379995,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10143",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-141-2011-tt-btc-10143.htm",
+  "fetched_at": "2026-12-13T15:36:51.877003725Z",
+  "page_sha256": "9c8eeccb5cd01a25d8831bbb27427af908d07704cca0b2e0fd0e6b4c39d582cb",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "20/10/2011",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "141/2011/TT-BTC",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-13065.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2011-11-06",
+  "files": [
+    {
+      "name": "2011_573 + 574-141_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRofJf1Mx13E0N5ct77BOFByiTedcqSdcSVxcEyUtcKO9ZYIjAe6AubtOuIa_sEpmE34MfQf-b5RvQ2nPPlrkeXw~~&file_name=2011_573+%2b+574-141_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10143/2011_573---574-141_2011_TT-BTC.pdf",
+      "sha256": "012951c261cf17a5a7e10621b36860271886693f3b53fb8b858d89e1e55a7f1f",
+      "bytes": 242373,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

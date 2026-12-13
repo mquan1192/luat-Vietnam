@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9239",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-148-2013-nd-cp-9239.htm",
+  "fetched_at": "2026-12-13T14:37:46.932925275Z",
+  "page_sha256": "d3846c1961937b8a7ba4d7a80592aa77f02435a788c0dd4c9e62a6ec99df66ea",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "148/2013/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực dạy nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-9236.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_785 + 786-148_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDajwL10DrPWujBLYhFNNk1jPqoHfIFl7TY0KolDa8GJZf-GNM4aLD2etl8gYjxC2&file_name=2013_785+%2b+786-148_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9239/2013_785---786-148_2013_NĐ-CP.pdf",
+      "sha256": "0bd667facfc6b2655866e0ed7ef18aba7cbb759484fa3fd711072bdbc4c7ec31",
+      "bytes": 408696,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

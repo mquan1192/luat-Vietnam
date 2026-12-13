@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "13638",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2015-tt-btnmt-13638.htm",
+  "fetched_at": "2026-12-13T15:30:54.365378248Z",
+  "page_sha256": "8163327c0b8dced2c4eab07a95489388a576112522862f02f36f495a64997b10",
+  "attrs": {
+    "Công báo": "637 + 638 , 639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2015",
+    "Ngày hiệu lực": "15/07/2015",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "27/2015/TT-BTNMT",
+    "Trích yếu": "về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-13631.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2015-06-29",
+  "files": [
+    {
+      "name": "2015_637 + 638-27_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpGjyFOs93GMBrTRiNoCstRUseXOTl8wwZZBGTh17F_sqpBFYv8Lv8C3I8yzgkRZrEvejzWnunQh0HpKGMlxlmw~~&file_name=2015_637+%2b+638-27_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/13638/2015_637---638-27_2015_TT-BTNMT.pdf",
+      "sha256": "cbbfbf3f3ddd9a46c5ea00d269671b34d84b528d90590ab56ec494a6447b997c",
+      "bytes": 1261725,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_639 + 640-27_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpGjyFOs93GMBrTRiNoCstZG8cmpkN1WMiGD8DxUqSFByXhq3dPv1FWJJkUqxf2UR93WqQDGpt9M9T2QpTmmHfA~~&file_name=2015_639+%2b+640-27_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/13638/2015_639---640-27_2015_TT-BTNMT.pdf",
+      "sha256": "709652582ee45ecc012323e1459fdfb601cb19319d20f2066d1ce2efd48bd918",
+      "bytes": 780530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

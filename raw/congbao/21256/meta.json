@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21256",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-31-ct-ttg-21256.htm",
+  "fetched_at": "2026-12-13T14:32:09.980985341Z",
+  "page_sha256": "f7fffad17018924d913c8bb7363264934ccb31eb0c50142a31cbd42a113a486b",
+  "attrs": {
+    "Công báo": "1173+1174",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "02/11/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/CT-TTg",
+    "Trích yếu": "về tăng cường quản lý, nâng cao hiệu quả sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11731174-21250.htm",
+  "cong_bao_title": "Công báo số 1173+1174 ngày 2016-11-12",
+  "files": [
+    {
+      "name": "31_CT-TTg(15780).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3uN-sLBk7jeK5c2av5noPsg1Fx9wFjfzCqwjoDSy3sGoWFK1iGHD7TY8Ba83PiH8&file_name=31_CT-TTg(15780).pdf",
+      "path": "raw/congbao/21256/31_CT-TTg-15780-.pdf",
+      "sha256": "b8b9e536f4dc0734d060bd7cdeb3e7aa2bab96c6d6b859c492ba18d753674815",
+      "bytes": 311850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

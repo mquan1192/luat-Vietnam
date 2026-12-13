@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1090",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-1090.htm",
+  "fetched_at": "2026-12-13T15:20:08.340820419Z",
+  "page_sha256": "6189ff32511e109825cf66a040c098d552c169941c7af1a68a9f8f30d57bfc4c",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/01/2013",
+    "Ngày hiệu lực": "07/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "về những giải pháp chủ yếu chỉ đạo điều hành thực hiện Kế hoạch phát triển Kinh tế - xã hội và dự toán ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-1055.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2013-01-23",
+  "files": [
+    {
+      "name": "2013_41 + 42-01_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7PJMl_N23oZn10Q6LPc_0VPC77Kco4E2-HAnyGuouEFHbD3auwjilRO6LeIjUuI&file_name=2013_41+%2b+42-01_NQ-CP.pdf",
+      "path": "raw/congbao/1090/2013_41---42-01_NQ-CP.pdf",
+      "sha256": "32f41fdfc501f84a20a14bb17d7fea8e67164dd6187268d448ccf1629406c0ca",
+      "bytes": 567296,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

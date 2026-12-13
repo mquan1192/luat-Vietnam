@@ -1,0 +1,49 @@
+{
+  "source": "congbao",
+  "id": "36408",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2021-nd-cp-36408.htm",
+  "fetched_at": "2026-12-13T13:14:10.243169240Z",
+  "page_sha256": "74e00bbe9b170fc32aa8fff1e6e2d2af705131a9e0466bd18bd4bef45c137247",
+  "attrs": {
+    "Công báo": "41 + 42 , 43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "119/2021/NĐ-CP",
+    "Trích yếu": "quy định về trình tự, thủ tục cấp, cấp lại, thu hồi giấy phép vận tải đường bộ qua biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-36407.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2022-01-09",
+  "files": [
+    {
+      "name": "2022_41 + 42_119-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMRft5YDzzYRyM8GxsLwnkrB2hN_lciwGXpy3OYZEuMSDIBy42gYfADAJZSWhFFbkU91OcEzX8snDEu9VqjgqTg~~&file_name=2022_41+%2b+42_119-2021-N%c4%90-CP.doc"
+    },
+    {
+      "name": "2022_41 + 42_119-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMRft5YDzzYRyM8GxsLwnkgXD3yQ9VfSmnzV9kWpDftUrkmPsvmZBrfE3jH_tWU1s-f5BLbK2k__F3162EZMTuQ~~&file_name=2022_41+%2b+42_119-2021-N%c4%90-CP.pdf",
+      "path": "raw/congbao/36408/2022_41---42_119-2021-NĐ-CP.pdf",
+      "sha256": "6f59a25cacb46e05e0a17effdc19910367aa74a092e7f99a643ea42b73b4ea58",
+      "bytes": 3831931,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2022_43 + 44_119-2021-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMRft5YDzzYRyM8GxsLwnkteZn51DOtDTIyCzZTUwWxhFpubJ_ABIhF423gnuRhBbaDsV45H7lGURfVTxvA5TCA~~&file_name=2022_43+%2b+44_119-2021-N%c4%90-CP.pdf",
+      "path": "raw/congbao/36408/2022_43---44_119-2021-NĐ-CP.pdf",
+      "sha256": "c80c7a953e000d04ce52cf33f474b83124d59c7f9681366e37c77d625926471b",
+      "bytes": 5001983,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2022_43 + 44_119-2021-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMRft5YDzzYRyM8GxsLwnklr88eHWhB8lA3okmInuj4SXvuHhzUfg3hxQzWpK5OC0dUM_mFrgHZsnxCB3Nfviiw~~&file_name=2022_43+%2b+44_119-2021-N%c4%90-CP.doc",
+      "path": "raw/congbao/36408/2022_43---44_119-2021-NĐ-CP.doc",
+      "sha256": "77fe53b4d5c32a87a5f58261395ddda5f56448d82f2dc27066046a66cebc931f",
+      "bytes": 9748480,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24285",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2017-nd-cp-24285.htm",
+  "fetched_at": "2026-12-13T13:54:21.795184850Z",
+  "page_sha256": "b4899db5ff036c84f8862e0e9c9c087042f6521f2b78bcb1038a7ee33794d051",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/07/2017",
+    "Ngày hiệu lực": "17/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/2017/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-24280.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2017-07-27",
+  "files": [
+    {
+      "name": "2017_521 + 522_79-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzEzVBVT_1rqJ_5TxpYkCcPkE_qMO3dMlgSM9h4R53GqSrLK3txhZXi4hSfsnipD-HQS2LNMT-ClAJnLwezytww~~&file_name=2017_521+%2b+522_79-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_521 + 522_79-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzEzVBVT_1rqJ_5TxpYkCcBQvNH8C1bfZEdI0Hi29jaMcq1E_xRb56a_9p36ZyNo9YM8AesGpBVxYNP9NJ5Rehg~~&file_name=2017_521+%2b+522_79-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24285/2017_521---522_79-2017-NĐ-CP.doc",
+      "sha256": "2e0460aa6357906568a75cb18f61dab193103eaf8792c966b001d0ed577a5f5e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

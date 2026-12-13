@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9917",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-77-2012-nd-cp-9917.htm",
+  "fetched_at": "2026-12-13T15:01:10.172920912Z",
+  "page_sha256": "ebc171b1b2947f2250dba1cdef61d1f40f5ef4a23d1034138b705412514aacc7",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "05/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2012/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 90/2008/NĐ-CP ngày 13 tháng 8 năm 2008 của Chính phủ về chống thư rác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-16909.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2012-10-16",
+  "files": [
+    {
+      "name": "2012_627 + 628-77_2012_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqr6NnrSprDGW-hJx1MUpHRcevLQ-pKg3XcgmynYlIn4mdjw0wGX1dofqyLANbTTE&file_name=2012_627+%2b+628-77_2012_N%c4%90-CP.pdf",
+      "path": "raw/congbao/9917/2012_627---628-77_2012_NĐ-CP.pdf",
+      "sha256": "79a04b221f80c8363760381381637a8b75745a90e5ea063dc3b13c2764a2b62f",
+      "bytes": 285197,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

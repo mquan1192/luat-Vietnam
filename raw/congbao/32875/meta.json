@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32875",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-158-2020-nd-cp-32875.htm",
+  "fetched_at": "2026-12-13T13:21:52.431668222Z",
+  "page_sha256": "7b6f4872d496b0d04e2b5545ce958f63b9be8eadf43b9b9c2fca87d5068cfdb9",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "158/2020/NĐ-CP",
+    "Trích yếu": "về chứng khoán phái sinh và thị trường chứng khoán phái sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-32874.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2021-01-14",
+  "files": [
+    {
+      "name": "2021_43 + 44_158-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9HZKrpX8QHbK8aVYg74llSa6lFy_OtO8PjnHu9_6mfj0ybZRFYiV8sU7Iw1tDX55d9w7ZzSHZDU2P8M0E3JHw~~&file_name=2021_43+%2b+44_158-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2021_43 + 44_158-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9HZKrpX8QHbK8aVYg74lky_zItvB-qDytZt66I8L7NGmFRxR4jTn0anTg1WxUKE9RUl60dzGEgQ9aDo6ISgAw~~&file_name=2021_43+%2b+44_158-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32875/2021_43---44_158-2020-NĐ-CP.doc",
+      "sha256": "ac46068be9c31e1011ba82ce7102d3c6f634510ce83dbce6854823b0d7378ad4",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

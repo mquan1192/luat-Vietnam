@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24379",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2017-nd-cp-24379.htm",
+  "fetched_at": "2026-12-13T13:53:43.775006157Z",
+  "page_sha256": "b592c7ac8bd896d70389b55a9840186fef205e83b37d750268a45c6d3074469e",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "27/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "88/2017/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 56/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về đánh giá và phân loại cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-24377.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2017-08-08",
+  "files": [
+    {
+      "name": "2017_575 + 576_88-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbtzLf9gW56Dd-790VXmg8VztRFymKiGAuodkxj-dPoGD5q89cTAzkopbgkbaPiyMtV2_TJtJJGmXLUTa0Gtoew~~&file_name=2017_575+%2b+576_88-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_575 + 576_88-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbtzLf9gW56Dd-790VXmg8YyY5qgq9n2BB-w4XR6OA-PIypW_fJfOGavZ2YkpIDmcU2Pi2Ia1aQpTDQtT6STZlA~~&file_name=2017_575+%2b+576_88-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24379/2017_575---576_88-2017-NĐ-CP.doc",
+      "sha256": "31cd7c2ed8ee1fa8fc6f5b315ea68d82fa636cc8d9f07838de07af9ad9dfb580",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

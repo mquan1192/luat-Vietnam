@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17866",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2015-nd-cp-17866.htm",
+  "fetched_at": "2026-12-13T14:35:58.836941790Z",
+  "page_sha256": "d3d7823e3dd354301d29f9bbd5862245dabd727ded790d336ac529b03c47a903",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "16/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/2015/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 136/2007/NĐ-CP ngày 17 tháng 8 năm 2007 về xuất cảnh, nhập cảnh của công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-17865.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2015-11-04",
+  "files": [
+    {
+      "name": "2015_1081+1082-94_2015_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Q5kxrThPK2t9xce-AKYjhLfWewF2yFBZnj6Gyy1pDQELupszRuG8jIGEX811cIlKQhYtzG2hf6Wo1CAnhQtQg~~&file_name=2015_1081%2b1082-94_2015_N%c4%90-CP.pdf",
+      "path": "raw/congbao/17866/2015_1081-1082-94_2015_NĐ-CP.pdf",
+      "sha256": "ec1f286b3de609cf830cb300b2d9296b25c1e21b993d1f124992030bf3b567d9",
+      "bytes": 353536,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

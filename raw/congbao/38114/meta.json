@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38114",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2022-nd-cp-38114.htm",
+  "fetched_at": "2026-12-13T13:08:00.610420280Z",
+  "page_sha256": "fc2ef3e82dcb9b8412a96642144bd018e41093dc550fc4a0afed37676d4bc47c",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "26/10/2022",
+    "Ngày hiệu lực": "12/12/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "88/2022/NĐ-CP",
+    "Trích yếu": "quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-38113.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2022-11-08",
+  "files": [
+    {
+      "name": "2022_813 + 814_88-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ86l4Fvd11_nsbbbdwr63F9KkuFZjmtBVJN7XaKcB18U2Xgr4MnRZjTf73UmzQ5RfQuGr82H9Y_LDAf_9KdwGQ~~&file_name=2022_813+%2b+814_88-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_813 + 814_88-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ86l4Fvd11_nsbbbdwr63KlVR8ON4eF9lhYIFzPNObrwgTrPpwHjwwW-9k-YUB_UibQVWSHerwhEenwPQxRKvQ~~&file_name=2022_813+%2b+814_88-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38114/2022_813---814_88-2022-NĐ-CP.doc",
+      "sha256": "5b3c084bedc84d3ca651415c0149679f1ec7514299ba9bdd4f1f28eb79ab43a4",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

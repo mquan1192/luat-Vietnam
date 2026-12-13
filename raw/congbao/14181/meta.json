@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14181",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2011-tt-btc-14181.htm",
+  "fetched_at": "2026-12-13T15:35:46.372530401Z",
+  "page_sha256": "023fdd83aaa8d0232a6de0bed6e8b7a2022decee32f8017de46c745326c1c000",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "195/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí thử nghiệm khí thải đối với phương tiện giao thông cơ giới đường bộ sản xuất, lắp ráp và nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-14171.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2012-01-27",
+  "files": [
+    {
+      "name": "2012_131 + 132-195_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyeapWj-g2LszW4TreoQ1dSV61HG-lD338_zox0RBIUGfT_s8S5J6GspgsDvewdnB46ktFdqBZj6iKebXtSFUnA~~&file_name=2012_131+%2b+132-195_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14181/2012_131---132-195_2011_TT-BTC.pdf",
+      "sha256": "50b55c936db6e76d9300baceb6e10a7de6372a8449c120dd6160fa5f5d89596f",
+      "bytes": 286990,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

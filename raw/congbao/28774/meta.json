@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28774",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2019-nd-cp-28774.htm",
+  "fetched_at": "2026-12-13T13:36:02.734456421Z",
+  "page_sha256": "9f4abc3d2595376df7aacd87d1ce08047472471b5461c3b54c1a2f79cdd29050",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "28/03/2019",
+    "Ngày hiệu lực": "15/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2019/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 99/2015/NĐ-CP ngày 20 tháng 10 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_30-2019-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRORbxYLMpIuVExT5nu6QRms84areN-xvqDnMORl6RVRFuRiQ3gvESw2hcD_uNhDXWW5CuA6EHxQsdguGVmncaSA~~&file_name=2019_377+%2b+378_30-2019-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2019_377 + 378_30-2019-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRORbxYLMpIuVExT5nu6QRmukVOMJpM5erO2s5EWTvEcm3_EUUnKeV3yOU061X5Id2fUqQX25S5vYlXwK2lbs2nA~~&file_name=2019_377+%2b+378_30-2019-N%c4%90-CP.doc",
+      "path": "raw/congbao/28774/2019_377---378_30-2019-NĐ-CP.doc",
+      "sha256": "c8f1f7f8b24d918d96964cf4876e967924f266a4d24807e3aad2b98c0e396f4c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

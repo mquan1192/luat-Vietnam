@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21216",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-bnv-21216.htm",
+  "fetched_at": "2026-12-13T14:23:07.877447914Z",
+  "page_sha256": "3b7a327dc96a59e8300195b4b434fff629c34d60f3cb8c41ab05624cc3f28e4d",
+  "attrs": {
+    "Công báo": "1161+1162",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "17/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "01/VBHN-BNV",
+    "Trích yếu": "hợp nhất Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11611162-21215.htm",
+  "cong_bao_title": "Công báo số 1161+1162 ngày 2016-11-07",
+  "files": [
+    {
+      "name": "01_VBHN-BNV(15739).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPUAFezP2yPksIGGVpowGaWHG4PZ7J1v4yOe16pXeex-x9pMYhhZ4KdrlNVyB19V1&file_name=01_VBHN-BNV(15739).pdf",
+      "path": "raw/congbao/21216/01_VBHN-BNV-15739-.pdf",
+      "sha256": "28bd701906b39eb7669a8b79ebdbbcd52e9ae31637fd9753faca108ba4cc5e70",
+      "bytes": 1120473,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

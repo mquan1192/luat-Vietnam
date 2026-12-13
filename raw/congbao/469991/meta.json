@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469991",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-250-2026-nd-cp-469991.htm",
+  "fetched_at": "2026-12-13T12:12:57.257370852Z",
+  "page_sha256": "de536ea29204146f56c7aad8f2d1e7d12e28acac52d88a4b3afd9f9cda1f95c1",
+  "attrs": {
+    "Công báo": "408",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "250/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết về kỹ thuật trình bày văn bản hợp nhất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/408-47331.htm",
+  "cong_bao_title": "Công báo số 408 ngày 2026-07-18",
+  "files": [
+    {
+      "name": "2026_408_250/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6G3Yb3k5z0amaUH4nOLJ8Z09HrjixI2iys8M5M9JYQsZK4SD-xpNkyOQwoGkcUDkpQ~~&file_name=2026_408_250%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469991/2026_408_250-2026-NĐ-CP.docx",
+      "sha256": "e7eacad77ab3190dde4758cca328b1d66cfd0fc14832c98e411f4dee7dc7147c",
+      "bytes": 251306,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_408_250/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcrTDu0YFNB0oewruvuJH6CojILktEExq2uhU-hl-0F8RNGTvayEFMiw9n9Jd95hGizDRj7aZ3v0PHaLZesXraA~~&file_name=2026_408_250%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

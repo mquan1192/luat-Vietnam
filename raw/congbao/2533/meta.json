@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2533",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-2013-qh13-2533.htm",
+  "fetched_at": "2026-12-13T14:58:25.316506001Z",
+  "page_sha256": "3ef562f6f9c8b7aeb0e68d788f2d0d64b4087ec77c317b032649776a62a7a5c3",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "57/2013/QH13",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-11005.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1007 + 1008-57_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJMkhoYQ_huq-w1C_4V9pXvHg8KD9gRtlOz-H4lSUXQF_1J9gvimnUEX-fvw8Xffk&file_name=2013_1007+%2b+1008-57_2013_QH13.pdf",
+      "path": "raw/congbao/2533/2013_1007---1008-57_2013_QH13.pdf",
+      "sha256": "8b36dde3b88fca72660e15c7d0c63493877e92f22b30f897e8ab19ce40af69ca",
+      "bytes": 898243,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

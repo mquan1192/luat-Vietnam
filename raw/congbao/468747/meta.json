@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468747",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2026-nd-cp-468747.htm",
+  "fetched_at": "2026-12-13T12:25:20.125522611Z",
+  "page_sha256": "ac7ee14468e1321fa2167b175475bf150f29477944cc1ce39a8b0219603e8f97",
+  "attrs": {
+    "Công báo": "57",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "03/2026/NĐ-CP",
+    "Trích yếu": "Về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-46955.htm",
+  "cong_bao_title": "Công báo số 57 ngày 2026-01-27",
+  "files": [
+    {
+      "name": "2026_57_03/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwUIA0q-vOxWE5aX_p_VtymleZeX72HHziAX5LMldP9_EUxZBp-5tdocjKVTmP-Owx&file_name=2026_57_03%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/468747/2026_57_03-2026-NĐ-CP.docx",
+      "sha256": "0f641741ccbaa3e2d195e6fabafc1fceceb12f5437bf83e8f83f322fb31eb3b9",
+      "bytes": 187966,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_57_03/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2eMfWN99Y_6WlleugRUhQRFOyH3A4YUnf2hBiGyVPnHIoncmux0w7svqCNElOcfmnjUbCkOPu4Vzb-AMqaKQOw~~&file_name=2026_57_03%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

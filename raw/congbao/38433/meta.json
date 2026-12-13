@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38433",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2022-nd-cp-38433.htm",
+  "fetched_at": "2026-12-13T13:06:46.112801291Z",
+  "page_sha256": "522bd5d22285de4ea59432995b4c6176110510384879f97a636bfa8d8b188632",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "30/12/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "110/2022/NĐ-CP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-38432.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2023-01-10",
+  "files": [
+    {
+      "name": "2023_11 + 12_110-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpA2Y0eEngbcfahJJipoMoaLR8uqMkB6ovZXj4HiujKLg_zYWjwenUEw-nlbPG19xkqjhFH647QcwzD5bSz1dhg~~&file_name=2023_11+%2b+12_110-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2023_11 + 12_110-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpA2Y0eEngbcfahJJipoMoXIgeLSGHydCPfakFXX_H7AjniB2waZIy8ndcnAAwjavVK4Dp75oS5DGXL54H-o6Cw~~&file_name=2023_11+%2b+12_110-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/38433/2023_11---12_110-2022-NĐ-CP.doc",
+      "sha256": "bcddb5a59f3a3b480aa25f4fde658c27ece1407751de00e15513da571809f0d8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

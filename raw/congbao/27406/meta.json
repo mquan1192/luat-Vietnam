@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27406",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-135-2018-nd-cp-27406.htm",
+  "fetched_at": "2026-12-13T13:40:04.041923481Z",
+  "page_sha256": "976f45bf33edd4b63860939ce9d129b24ad9955cbc41e29ff4860bd119bc6410",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "04/10/2018",
+    "Ngày hiệu lực": "20/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "135/2018/NĐ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị định số 46/2017/NĐ-CP ngày 21 tháng 4 năm 2017 của Chính phủ quy định về điều kiện đầu tư và hoạt động trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-27405.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2018-10-15",
+  "files": [
+    {
+      "name": "2018_975 + 976_135-2018-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXwTQP4-V7arttQWj_bQC1NlwxY5w0PVrPivUNVPaGcxlMSVOOUZMj6Y2LY4kwYUkRC-ECBCNpi-bN4yBBjrq_w~~&file_name=2018_975+%2b+976_135-2018-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2018_975 + 976_135-2018-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXwTQP4-V7arttQWj_bQC1G8hYJHF34cS7YHI3Pj3WGq30ZgA39NmXmbBmOzp1DsmRF-nwn0peYV8-2XLLzKXmA~~&file_name=2018_975+%2b+976_135-2018-N%c4%90-CP.doc",
+      "path": "raw/congbao/27406/2018_975---976_135-2018-NĐ-CP.doc",
+      "sha256": "867642a424f3f51f926052bb68a87c36e8d9c18c44b4dddbea7429a1d87fe1df",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

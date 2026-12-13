@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7549",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-95-2013-tt-btc-7549.htm",
+  "fetched_at": "2026-12-13T15:34:17.624401290Z",
+  "page_sha256": "9f3dcc8a8828b6990fadc68ea5ebbd815d3a3e2f33f6370ec132f40ea2c58a0c",
+  "attrs": {
+    "Công báo": "513 + 514",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2013",
+    "Ngày hiệu lực": "05/09/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "95/2013/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xác minh giấy tờ, tài liệu để công nhận văn bằng do cơ sở giáo dục nước ngoài cấp cho người Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/513-514-7546.htm",
+  "cong_bao_title": "Công báo số 513 + 514 ngày 2013-08-30",
+  "files": [
+    {
+      "name": "2013_513 + 514-95_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK00bAuqk-ETwIXeYUX-dmMKoRJMxZoqASldHFSdpsBPCynJ_n99a6om8AwkccHkE&file_name=2013_513+%2b+514-95_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7549/2013_513---514-95_2013_TT-BTC.pdf",
+      "sha256": "6dfd07bcf4279fe4ca756a9b1c0073a4346b4bc6cea4c393cebd5e18da4ea4d2",
+      "bytes": 358052,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

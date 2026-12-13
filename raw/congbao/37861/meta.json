@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37861",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2022-nd-cp-37861.htm",
+  "fetched_at": "2026-12-13T13:08:50.109547718Z",
+  "page_sha256": "1deed38ee87d2bc3ac0014d302aa18e600262dcddd1f822452e32a7aecef75c9",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "08/09/2022",
+    "Ngày hiệu lực": "08/09/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "60/2022/NĐ-CP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-37860.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2022-09-20",
+  "files": [
+    {
+      "name": "2022_729 + 730_60-2022-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmhm-2m_Ym_yzaV9GhHYU5kMf1Svu0QS9udx0zb4ZSL8lTVtVw7PwmNhezcsC1LFV_2iTkro_i_hOftKIrQaEaw~~&file_name=2022_729+%2b+730_60-2022-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2022_729 + 730_60-2022-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmhm-2m_Ym_yzaV9GhHYU5t3X6WpnA-fSxclX-CXUF7ZLj0OPazy9MATF-H6SHh2ZDOV97XgxcJbV1dNcgLYzBw~~&file_name=2022_729+%2b+730_60-2022-N%c4%90-CP.doc",
+      "path": "raw/congbao/37861/2022_729---730_60-2022-NĐ-CP.doc",
+      "sha256": "a46d642cba00eace90a675af2f32f61f0926d4d33e9c094c5e5c39e43184c398",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

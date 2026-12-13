@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32708",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2020-nd-cp-32708.htm",
+  "fetched_at": "2026-12-13T13:22:30.540219744Z",
+  "page_sha256": "05ee9dcb68e7613e0d458073087d7c9aa52acb8f5a5d7ffe1125dea5e5c5590d",
+  "attrs": {
+    "Công báo": "1189 + 1190 , 1191 + 1192",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "09/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "142/2020/NĐ-CP",
+    "Trích yếu": "quy định về việc tiến hành công việc bức xạ và hoạt động dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1189-1190-32707.htm",
+  "cong_bao_title": "Công báo số 1189 + 1190 ngày 2020-12-26",
+  "files": [
+    {
+      "name": "2020_1189 + 1190_142-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS6ieU5O1bylWndt4DiFev2CLycUUQ1yzIhQBR3rmo96RDEigL9gSpS-EhzkmVGcEaGQZm9qn_Dx8x_E2Gxznw~~&file_name=2020_1189+%2b+1190_142-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1189 + 1190_142-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS6ieU5O1bylWndt4DiFesBr-2qlAfUpSVcS9TVNskI5ozQHl_IGgL3DmBntP6i1fR5RlNlEUOiKObRHJLw__A~~&file_name=2020_1189+%2b+1190_142-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32708/2020_1189---1190_142-2020-NĐ-CP.doc",
+      "sha256": "5103ac65ab7cfffb0495e8bd8cfb3c5cbd5dc8a9e46ae24f642c63ba322d8190",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1191 + 1192_142-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS6ieU5O1bylWndt4DiFepwR1LPr2mK5B4NKdomVGmBvSJTKdTg_Spq0Umc5jsctWHpKelWKUiYSsQG8fBvV_w~~&file_name=2020_1191+%2b+1192_142-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_1191 + 1192_142-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS6ieU5O1bylWndt4DiFemmwLGGY1trJAO7eVZhg_b5X8tMS9D5mHj8yzwm9HExUF2HJsFR-gILlK2rVgDybZw~~&file_name=2020_1191+%2b+1192_142-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/32708/2020_1191---1192_142-2020-NĐ-CP.doc",
+      "sha256": "43d35502f38a0e8298913f656e047ce1a45ab7736f5091cad0668479f4584167",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

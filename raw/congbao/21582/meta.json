@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21582",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-291-2016-tt-btc-21582.htm",
+  "fetched_at": "2026-12-13T15:08:20.396914441Z",
+  "page_sha256": "2c64cd3372e258b247ef59f9dd8a4971ddf2110a467231d428237d3803c51f78",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "291/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định điều kiện hoạt động bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "291_2016_TT-BTC(16086).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWWeI7g1fJsnW7YKyVpwg8pI-9vFMfuCI-n1BUyplPpdK7-TjzOOrwqAUNFS2sLkL&file_name=291_2016_TT-BTC(16086).pdf",
+      "path": "raw/congbao/21582/291_2016_TT-BTC-16086-.pdf",
+      "sha256": "790c937c7e89097821c9349b2d9a58b3e5f74e880c732418e53ff795705dd27c",
+      "bytes": 305685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

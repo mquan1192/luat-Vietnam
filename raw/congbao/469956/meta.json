@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469956",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-247-2026-nd-cp-469956.htm",
+  "fetched_at": "2026-12-13T12:14:08.208907385Z",
+  "page_sha256": "572bb87596509894b050778de7ec8476178bb9785ddb812027d407e1a3496aa3",
+  "attrs": {
+    "Công báo": "400",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "247/2026/NĐ-CP",
+    "Trích yếu": "Quy định về công tác tái hòa nhập cộng đồng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-47321.htm",
+  "cong_bao_title": "Công báo số 400 ngày 2026-07-16",
+  "files": [
+    {
+      "name": "2026_400_247/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwaJVtTUJPtqt6_lxqg89MBHjuAu8L0G8BZ-wdWDEJ0J2mxRM1_c7jN8qiLqx7Lq6GXLHJr0Hod4wPHyHDWLbPgQ~~&file_name=2026_400_247%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/469956/2026_400_247-2026-NĐ-CP.docx",
+      "sha256": "768067eee143c587733af6a29174bb49face686591b95fdb73357d1a357c4f4e",
+      "bytes": 73854,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_400_247/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwaJVtTUJPtqt6_lxqg89MBFalY24TLiL1BbK-tnn56daVO6JtlSFN1OlQk8kbIOLdljVCyYGDKUcqGq6Vsss9DA~~&file_name=2026_400_247%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

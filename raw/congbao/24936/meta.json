@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24936",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2017-nd-cp-24936.htm",
+  "fetched_at": "2026-12-13T13:51:08.330963204Z",
+  "page_sha256": "531daa901c904702f24778c04dab312e2830071eaeac6c888588690a94984ddc",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/10/2017",
+    "Ngày hiệu lực": "30/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/2017/NĐ-CP",
+    "Trích yếu": "quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động đối ngoại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-24935.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2017-10-31",
+  "files": [
+    {
+      "name": "2017_805 + 806_117-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLWnMqD06Zc6b50N98KiDe9fa8Yrz-Svbvew8AGOgFpiu2OQgIuCEVG-fRA_Mc7O_h_2h6XDDY4Yb_-RfYV1hQ~~&file_name=2017_805+%2b+806_117-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_805 + 806_117-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLWnMqD06Zc6b50N98KiDV97g0_MImT3UIJtarmBNqpAntvkyF9FOwFmH9affI8lUxnyQSZHSAkVFrTvOqmnpw~~&file_name=2017_805+%2b+806_117-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/24936/2017_805---806_117-2017-NĐ-CP.doc",
+      "sha256": "b2955a522e988153e197dadd097d05c2fa9dffe7deb0a40619fbc5860fb9ccaf",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-262-2016-tt-btc-21765.htm",
+  "fetched_at": "2026-12-13T15:08:42.367691465Z",
+  "page_sha256": "ce4ab664d490b5299038d7c4f4cd4d9b7dad81eb7afa22b65d0e5917adc83fe9",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "262/2016/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp phí bảo đảm hàng hải đối với luồng hàng hải chuyên dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-21763.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2017-01-09",
+  "files": [
+    {
+      "name": "262_2016_TT-BTC(16251).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIMUwFcyoY2VYTM77SB7WpGx_q4aMjDZJkcOr0TC_QNVuPd7yfl2181tc8X2OxZ4A&file_name=262_2016_TT-BTC(16251).pdf",
+      "path": "raw/congbao/21765/262_2016_TT-BTC-16251-.pdf",
+      "sha256": "f705af4fa71d9d96ce21f50552d7abf38c60a64c910e3d589f0b1e53f64ad2de",
+      "bytes": 357799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

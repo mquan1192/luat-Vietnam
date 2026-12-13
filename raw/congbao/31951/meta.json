@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31951",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2020-nd-cp-31951.htm",
+  "fetched_at": "2026-12-13T13:25:08.198151909Z",
+  "page_sha256": "fe0ecb271ca55b3b6255044e13ca37afb42aea7466b53db07ae23655ab574cf8",
+  "attrs": {
+    "Công báo": "847 + 848 , 849 + 850",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "24/08/2020",
+    "Ngày hiệu lực": "24/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "95/2020/NĐ-CP",
+    "Trích yếu": "hướng dẫn thực hiện về đấu thầu mua sắm theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-31949.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2020-09-04",
+  "files": [
+    {
+      "name": "2020_847 + 848_95-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpu6iPDzdtHyvyietiVVUSO3VnwIth_0rBkhox2xj6LIHzdXhgDPmSaHEa_PsG2O0ddGNC0eTCWKCn86dP1jQQ~~&file_name=2020_847+%2b+848_95-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_847 + 848_95-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpu6iPDzdtHyvyietiVVURrf7VFTTIbk11DCZL1Xd6UVycq34bteMqOOKOb9iVkfMuRQYbaEkfEa_Vac3jXcvA~~&file_name=2020_847+%2b+848_95-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31951/2020_847---848_95-2020-NĐ-CP.doc",
+      "sha256": "2c2bc853a9ab671f6da37469614e7cd0040706565d2bfbe37c5051a4e915ef83",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_849 + 850_95-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpu6iPDzdtHyvyietiVVUYuYAtYSgR7wS4DxB23hLkQ7klqGxNuRfWPup7l2abpHjfVtK0aVtNvI7wVVSAHu0Q~~&file_name=2020_849+%2b+850_95-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_849 + 850_95-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTpu6iPDzdtHyvyietiVVUcKVDpP0iGukeMjFNCxlkwgtsZy9n_fyUDQ8SYf9eS9qoiDY4uPj3Y78TRLHOruYfA~~&file_name=2020_849+%2b+850_95-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/31951/2020_849---850_95-2020-NĐ-CP.doc",
+      "sha256": "d25fd29e0fcf7bf0d1a8ec6529abb09b17d9ab42a5fbe20172cc0fe38a3244b7",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

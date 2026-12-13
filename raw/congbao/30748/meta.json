@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30748",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-20-2020-nd-cp-30748.htm",
+  "fetched_at": "2026-12-13T13:29:33.626017609Z",
+  "page_sha256": "ae4cce4ec4d10b1f258288cbf111cbc37d369ec907201cc0777634d38407d8fb",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "17/02/2020",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/2020/NĐ-CP",
+    "Trích yếu": "thực hiện thí điểm quản lý lao động, tiền lương, tiền thưởng đối với một số tập đoàn kinh tế, tổng công ty nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-30747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2020-02-26",
+  "files": [
+    {
+      "name": "2020_241 + 242_20-2020-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR3eQRR-hdLHssxdZGi2y-su_td2yfK4NwKRRJu89jODu8q8qhUQgM_cLdxc7Ti0vGWXrMh_aadZqBzL0y0nrXw~~&file_name=2020_241+%2b+242_20-2020-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2020_241 + 242_20-2020-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR3eQRR-hdLHssxdZGi2y-sU5D4_07m5ZKvFwC4_FR8tWpeeIbpI3M_9HE6oaCL9BEaukUp20LvBSjG5I8RGeMg~~&file_name=2020_241+%2b+242_20-2020-N%c4%90-CP.doc",
+      "path": "raw/congbao/30748/2020_241---242_20-2020-NĐ-CP.doc",
+      "sha256": "99f3aea64f4c1b494dbf5fa01ea6ca563f8ad17f53e8bbc571ced062bb808064",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}
