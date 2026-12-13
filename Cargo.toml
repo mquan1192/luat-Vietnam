@@ -2,6 +2,7 @@
 name = "luat"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.87"
 description = "Thu thập văn bản pháp luật Việt Nam từ nguồn chính thống và tổng hợp thành KB tra cứu"
 license = "Apache-2.0"
 publish = false

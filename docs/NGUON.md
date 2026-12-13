@@ -23,3 +23,15 @@ Khi có vbpl.vn, dữ liệu "tình trạng hiệu lực" (còn / hết hiệu l
 - Trang văn bản: thuộc tính trong khối `.popup__detail--thuoctinh` (Loại, Số ký hiệu, Cơ quan, Ngày ban hành, Trích yếu, Người ký, Ngày hiệu lực, Công báo số).
 - Toàn văn không có trong HTML; nằm trong file `.docx` / `.pdf` qua `g7.cdnchinhphu.vn/api/download/stream`.
 - File `.docx` của Công báo dùng dấu `\` trong tên mục zip (`word\document.xml`); bộ đọc đã xử lý.
+- Văn bản trước khoảng năm 2020 thường chỉ có `.doc` (Word 97) hoặc chỉ có `.pdf`. Một số file `.doc` chứa ảnh scan, nặng tới gần 200 MB.
+- Một số file của nguồn chỉ có trang đầu hoặc lệnh công bố, không có toàn văn; trang KB ghi chú để đối chiếu PDF.
+- Một file đính kèm trả HTTP 404 (Văn bản hợp nhất 03/VBHN-VPQH năm 2023); công cụ ghi URL và giữ văn bản, không bỏ cả văn bản.
+
+## Chất lượng trích toàn văn (lần thu 13/12/2026)
+
+| Đường trích | Số văn bản | Ghi chú |
+|---|---|---|
+| `.docx` gốc hoặc `.doc` chuyển qua LibreOffice | 731 có điều | Tốt nhất; đọc cả đánh số tự động của Word |
+| PDF qua `pdftotext` | 268 có điều | Có thể dính số chú thích vào số điều / khoản (vd. "Điều 2423" là Điều 24 + chú thích 23) |
+| Chưa có toàn văn | 38 | File nguồn chỉ có trang đầu hoặc PDF scan ảnh |
+

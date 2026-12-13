@@ -7,6 +7,8 @@
 - [x] Cài gói `kb` (ai-skills 2.3.1) để tra cứu bằng `/kb-search`.
 - [ ] Mở rộng loại: Nghị định, Thông tư, Nghị quyết (chạy `--loai`, dung lượng repo tăng đáng kể).
 - [ ] Nguồn vbpl.vn khi có đường truy cập hợp lệ (xem `docs/NGUON.md`).
+- [ ] Thu thêm Văn bản hợp nhất của các Bộ (bỏ `--chi-gom`).
+- [ ] Cải thiện trích PDF: tách số chú thích dính vào số điều.
 - [ ] Cập nhật định kỳ trên máy nhà bằng systemd timer (`deploy/`).
 
 ## Giai đoạn 2: web tra cứu

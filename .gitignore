@@ -2,3 +2,9 @@
 /.qkb/cache/
 /.qkb/work/
 *.local.*
+
+# Bản gốc tải về (docx/doc/pdf, có file tới hàng trăm MB) giữ trên máy thu thập, không đưa lên git.
+# Git chỉ giữ meta.json (URL, thời điểm tải, sha256) và phần đã trích trong data/, kb/.
+/raw/**
+!/raw/**/
+!/raw/**/meta.json

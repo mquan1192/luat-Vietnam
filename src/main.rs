@@ -51,6 +51,11 @@ enum Cmd {
     Build,
     /// Chuyển các bản gốc .doc (Word 97) sang .docx bằng LibreOffice để trích được toàn văn.
     ChuyenDoc,
+    /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
+    BoSungPdf {
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// In danh sách loại văn bản hỗ trợ.
     Loai,
     /// In văn bản trích từ một file .docx (kiểm tra bộ tách điều).
@@ -114,6 +119,15 @@ fn main() -> Result<()> {
             }
         }
         Cmd::Build => run_build(&store)?,
+        Cmd::BoSungPdf { delay_ms } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let n = congbao::backfill_pdf(&mut f, &store)?;
+            eprintln!("Đã tải {n} PDF.");
+            run_build(&store)?;
+        }
         Cmd::ChuyenDoc => {
             let n = build::convert_docs(&store)?;
             eprintln!("Đã chuyển {n} file .doc.");

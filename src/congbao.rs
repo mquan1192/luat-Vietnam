@@ -124,6 +124,43 @@ pub fn parse_detail(html: &str) -> Detail {
     d
 }
 
+/// Tải bổ sung PDF cho văn bản chưa có file gốc nào trên máy (thu trước khi có quy tắc tải PDF).
+pub fn backfill_pdf(f: &mut Fetcher, store: &Store) -> Result<usize> {
+    let mut n = 0;
+    for mut m in store.all_raw()? {
+        if m.source != SOURCE || m.files.iter().any(|x| x.path.is_some()) {
+            continue;
+        }
+        let Some(i) = m
+            .files
+            .iter()
+            .position(|x| x.name.to_lowercase().ends_with(".pdf"))
+        else {
+            continue;
+        };
+        let (name, furl) = (m.files[i].name.clone(), m.files[i].url.clone());
+        match f.get(&furl) {
+            Ok(r) => {
+                let local = store.write_raw_file(SOURCE, &m.id, &name, &r.body)?;
+                let fr = &mut m.files[i];
+                fr.path = Some(local);
+                fr.sha256 = Some(sha256_hex(&r.body));
+                fr.bytes = Some(r.body.len() as u64);
+                fr.content_type = Some(r.content_type);
+                store.write_raw_meta(&m)?;
+                n += 1;
+                eprintln!(
+                    "  + PDF {} ({})",
+                    m.attrs.get("Số, ký hiệu").cloned().unwrap_or_default(),
+                    m.id
+                );
+            }
+            Err(e) => eprintln!("  x {}: {e:#}", m.id),
+        }
+    }
+    Ok(n)
+}
+
 pub struct CrawlOpts {
     pub loai: Vec<&'static str>,
     pub max_pages: Option<u32>,
@@ -277,11 +314,18 @@ fn fetch_doc(
         ));
     }
     let mut files = Vec::new();
+    let is_word = |n: &str| {
+        let l = n.to_lowercase();
+        l.ends_with(".docx") || l.ends_with(".doc")
+    };
+    // Không có bản Word thì tải PDF đầu tiên để còn trích toàn văn.
+    let pdf_needed = !d.downloads.iter().any(|(n, _)| is_word(n));
+    let mut pdf_taken = false;
     for (name, furl) in &d.downloads {
         let lower = name.to_lowercase();
-        let keep = lower.ends_with(".docx")
-            || lower.ends_with(".doc")
-            || (with_pdf && lower.ends_with(".pdf"));
+        let want_pdf = lower.ends_with(".pdf") && (with_pdf || (pdf_needed && !pdf_taken));
+        pdf_taken |= want_pdf;
+        let keep = is_word(name) || want_pdf;
         if !keep {
             files.push(FileRef {
                 name: name.clone(),
@@ -290,7 +334,19 @@ fn fetch_doc(
             });
             continue;
         }
-        let r = f.get(furl).with_context(|| format!("tải {name}"))?;
+        // File hỏng ở nguồn (vd. 404) không làm mất cả văn bản: ghi URL, để trống đường dẫn.
+        let r = match f.get(furl) {
+            Ok(r) => r,
+            Err(e) => {
+                eprintln!("  ! không tải được {name}: {e:#}");
+                files.push(FileRef {
+                    name: name.clone(),
+                    url: furl.clone(),
+                    ..Default::default()
+                });
+                continue;
+            }
+        };
         let local = store.write_raw_file(SOURCE, id, name, &r.body)?;
         files.push(FileRef {
             name: name.clone(),

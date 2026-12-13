@@ -144,74 +144,175 @@ fn yaml_str(s: &str) -> String {
     format!("\"{}\"", s.replace('\\', "\\\\").replace('"', "\\\""))
 }
 
+/// File gốc có trên máy này không (clone mới chỉ có meta.json, file gốc nằm ở máy thu thập).
+fn has_local_original(store: &Store, m: &RawMeta) -> bool {
+    m.files
+        .iter()
+        .filter_map(|f| f.path.as_ref())
+        .any(|p| store.root.join(p).exists())
+}
+
+const NOTE_THIN: &str =
+    "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.";
+
+fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
+    let lines: usize = nodes.iter().map(|n| n.noi_dung.len()).sum();
+    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && lines < 40;
+    if thin {
+        (nodes, Some(NOTE_THIN.to_string()))
+    } else {
+        (nodes, note)
+    }
+}
+
+fn nfc_blocks(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
+    blocks
+        .into_iter()
+        .map(|b| match b {
+            docx::Block::Para(s) => docx::Block::Para(nfc(&s)),
+            docx::Block::Row(r) => docx::Block::Row(r.iter().map(|c| nfc(c)).collect()),
+        })
+        .collect()
+}
+
+/// Trích nội dung theo thứ tự ưu tiên: .docx gốc > bản chuyển từ .doc (LibreOffice) > PDF (pdftotext).
+fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
+    let local = |f: &FileRef| {
+        f.path
+            .as_ref()
+            .map(|p| store.root.join(p))
+            .filter(|p| p.exists())
+    };
+    let ext = |f: &FileRef, e: &str| f.name.to_lowercase().ends_with(e);
+    for f in m.files.iter().filter(|f| ext(f, ".docx")) {
+        if let Some(p) = local(f) {
+            let blocks = docx::extract_blocks(&fs::read(&p)?)
+                .with_context(|| format!("đọc {}", p.display()))?;
+            return Ok(finish(structure::split(&nfc_blocks(blocks)), None));
+        }
+    }
+    let mut doc_unconverted = false;
+    for f in m.files.iter().filter(|f| ext(f, ".doc")) {
+        if let Some(p) = local(f) {
+            let conv = std::path::PathBuf::from(format!("{}{CONVERTED_SUFFIX}", p.display()));
+            if conv.exists() {
+                let blocks = docx::extract_blocks(&fs::read(&conv)?)?;
+                let note = "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.";
+                return Ok(finish(
+                    structure::split(&nfc_blocks(blocks)),
+                    Some(note.into()),
+                ));
+            }
+            doc_unconverted = true;
+        }
+    }
+    for f in m.files.iter().filter(|f| ext(f, ".pdf")) {
+        if let Some(p) = local(f) {
+            match pdf_text(&p) {
+                Ok(paras) => {
+                    let blocks = paras
+                        .into_iter()
+                        .map(|s| docx::Block::Para(nfc(&s)))
+                        .collect::<Vec<_>>();
+                    let note = "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.";
+                    return Ok(finish(structure::split(&blocks), Some(note.into())));
+                }
+                Err(e) => return Ok((vec![], Some(format!("Không trích được chữ từ PDF: {e:#}")))),
+            }
+        }
+    }
+    let note = if doc_unconverted {
+        "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+    } else {
+        "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    };
+    Ok((vec![], Some(note.into())))
+}
+
+/// Trích chữ PDF bằng pdftotext (poppler), ghép dòng bị ngắt thành đoạn.
+pub fn pdf_text(p: &std::path::Path) -> Result<Vec<String>> {
+    let out = std::process::Command::new("pdftotext")
+        .args(["-enc", "UTF-8", "-nopgbrk"])
+        .arg(p)
+        .arg("-")
+        .output()
+        .context("không chạy được pdftotext (cài poppler-utils)")?;
+    if !out.status.success() {
+        anyhow::bail!(
+            "pdftotext lỗi: {}",
+            String::from_utf8_lossy(&out.stderr).trim()
+        );
+    }
+    Ok(join_pdf_lines(&String::from_utf8_lossy(&out.stdout)))
+}
+
+pub fn join_pdf_lines(text: &str) -> Vec<String> {
+    let start = regex::Regex::new(
+        r"^(Điều\s+\d|Chương\s+[IVXLC\d]|CHƯƠNG\s+[IVXLC\d]|Mục\s+\d|Phần\s+thứ|PHẦN\s+THỨ|Phụ lục|PHỤ LỤC|\d+[a-zđ]?\.\s|[a-zđ]\)\s|[-+•“])",
+    )
+    .unwrap();
+    let mut out: Vec<String> = Vec::new();
+    let mut cur = String::new();
+    let mut blank = false;
+    let mut in_title = false;
+    let dieu_label = regex::Regex::new(r"^Điều\s+\d+[a-zđ]?\.?$").unwrap();
+    for raw in text.lines() {
+        let line = raw.split_whitespace().collect::<Vec<_>>().join(" ");
+        if line.is_empty() {
+            blank = true;
+            continue;
+        }
+        // Bỏ dòng chỉ có số trang.
+        if line.chars().all(|c| c.is_ascii_digit()) && line.len() <= 4 {
+            continue;
+        }
+        let ends_sentence = cur.ends_with(['.', ':', ';', '!', '?']);
+        let upper_run = |s: &str| {
+            s.chars()
+                .filter(|c| c.is_alphabetic())
+                .all(|c| !c.is_lowercase())
+        };
+        let starts_upper = line.chars().next().is_some_and(|c| c.is_uppercase());
+        // Tiêu đề điều không có dấu chấm cuối: dòng sau viết hoa chữ đầu là đoạn mới.
+        let title_ends = in_title && starts_upper && !dieu_label.is_match(&cur);
+        let new_para = cur.is_empty()
+            || start.is_match(&line)
+            || ends_sentence
+            || title_ends
+            || (blank && upper_run(&line))
+            || (upper_run(&cur) && !upper_run(&line));
+        if new_para {
+            // "Điều 5." đứng riêng một dòng: dòng kế tiếp là tiêu đề.
+            in_title = line.starts_with("Điều ") || (dieu_label.is_match(&cur) && !title_ends);
+            if !cur.is_empty() {
+                out.push(std::mem::take(&mut cur));
+            }
+            cur = line;
+        } else {
+            cur.push(' ');
+            cur.push_str(&line);
+        }
+        blank = false;
+    }
+    if !cur.is_empty() {
+        out.push(cur);
+    }
+    out
+}
+
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
     let loai = a("Loại văn bản");
     let so = a("Số, ký hiệu");
-    // Ưu tiên .docx gốc; nguồn chỉ có .doc (Word 97) thì dùng bản chuyển `<file>.chuyen-doi.docx`
-    // do `luat chuyen-doc` tạo bằng LibreOffice, có ghi chú trong trang KB.
-    let pick = m
-        .files
-        .iter()
-        .filter_map(|f| f.path.as_ref().map(|p| (f, p)))
-        .find_map(|(f, p)| {
-            let lower = f.name.to_lowercase();
-            if lower.ends_with(".docx") {
-                Some((store.root.join(p), false))
-            } else if lower.ends_with(".doc") {
-                let conv = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
-                conv.exists().then_some((conv, true))
-            } else {
-                None
-            }
-        });
-    let has_doc = m
-        .files
-        .iter()
-        .any(|f| f.path.is_some() && f.name.to_lowercase().ends_with(".doc"));
-    let (cau_truc, ghi_chu) = match pick {
-        Some((p, converted)) => {
-            let bytes = fs::read(&p).with_context(|| format!("đọc {}", p.display()))?;
-            match docx::extract_blocks(&bytes) {
-                Ok(blocks) => {
-                    let blocks: Vec<docx::Block> = blocks
-                        .into_iter()
-                        .map(|b| match b {
-                            docx::Block::Para(s) => docx::Block::Para(nfc(&s)),
-                            docx::Block::Row(r) => docx::Block::Row(r.iter().map(|c| nfc(c)).collect()),
-                        })
-                        .collect();
-                    let note = converted.then(|| {
-                        "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
-                            .to_string()
-                    });
-                    let nodes = structure::split(&blocks);
-                    let lines: usize = nodes.iter().map(|n| n.noi_dung.len()).sum();
-                    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && lines < 40;
-                    let note = if thin {
-                        Some(
-                            "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
-                                .to_string(),
-                        )
-                    } else {
-                        note
-                    };
-                    (nodes, note)
-                }
-                Err(e) => (vec![], Some(format!("Không đọc được nội dung docx: {e:#}"))),
-            }
-        }
-        None if has_doc => (
-            vec![],
-            Some("Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).".to_string()),
-        ),
-        None => (vec![], Some("Nguồn không có bản .docx; xem bản gốc theo đường dẫn nguồn.".to_string())),
-    };
+    let (cau_truc, ghi_chu) = extract(store, m)?;
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
-    let so_slug = if so.is_empty() {
-        format!("{}-{}", m.source, m.id)
-    } else {
-        slugify(&so)
+    let ban_hanh = parse_date(&a("Ngày ban hành"));
+    // Số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm): thêm năm ban hành cho khỏi trùng.
+    let has_year = regex::Regex::new(r"(19|20)\d{2}").unwrap().is_match(&so);
+    let so_slug = match (so.is_empty(), has_year, ban_hanh) {
+        (true, _, _) => format!("{}-{}", m.source, m.id),
+        (false, false, Some(d)) => format!("{}-{}", slugify(&so), d.format("%Y")),
+        _ => slugify(&so),
     };
     Ok(VanBan {
         id: format!("{}-{}", m.source, m.id),
@@ -258,6 +359,16 @@ pub fn build(store: &Store) -> Result<BuildStats> {
     let manifest = store.load_manifest()?;
     let mut docs: Vec<VanBan> = Vec::new();
     for m in store.all_raw()? {
+        // Máy không có file gốc (vd. clone mới): dùng lại data/van-ban/<id>.json đã trích trước đó.
+        let cached = store
+            .root
+            .join("data/van-ban")
+            .join(format!("{}-{}.json", m.source, m.id));
+        if !has_local_original(store, &m) && cached.exists() {
+            let d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            docs.push(d);
+            continue;
+        }
         docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
     }
     // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
@@ -706,6 +817,20 @@ pub fn fmt_num(n: usize) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn pdf_lines_join() {
+        let t = "LUẬT\nĐẤT ĐAI\n\nĐiều 1. Phạm vi điều\nchỉnh\n1. Luật này quy định\nvề đất.\n12\n2. Khoản hai.\n";
+        assert_eq!(
+            join_pdf_lines(t),
+            vec![
+                "LUẬT ĐẤT ĐAI",
+                "Điều 1. Phạm vi điều chỉnh",
+                "1. Luật này quy định về đất.",
+                "2. Khoản hai."
+            ]
+        );
+    }
 
     #[test]
     fn helpers() {

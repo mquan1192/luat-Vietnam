@@ -8,7 +8,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 
 | Hạng mục | Trạng thái |
 |---|---|
-| Nguồn Công báo (congbao.chinhphu.vn) | Đang dùng. Thu Luật và Văn bản hợp nhất của Văn phòng Quốc hội (`vbhn-vpqh`). Các loại khác bật bằng `--loai`. |
+| Nguồn Công báo (congbao.chinhphu.vn) | Đang dùng. Đã thu Luật (kèm các văn bản Công báo xếp chung mục Luật) và Văn bản hợp nhất của Văn phòng Quốc hội (`vbhn-vpqh`). Các loại khác bật bằng `--loai`. |
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. |
@@ -19,7 +19,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | Thư mục | Nội dung |
 |---|---|
 | `src/` | Mã Rust của công cụ `luat` (thu thập, trích docx, tách điều, dựng KB) |
-| `raw/congbao/<mã>/` | Bản gốc `.docx` tải từ nguồn và `meta.json` (URL trang, URL file, thời điểm tải, sha256) |
+| `raw/congbao/<mã>/` | `meta.json` (URL trang, URL file, thời điểm tải, sha256). File gốc `.docx` / `.doc` / `.pdf` nằm cùng thư mục trên máy thu thập, không đưa lên git |
 | `data/van-ban/*.json` | Dữ liệu đã tách cấu trúc, dùng cho web sau này |
 | `data/catalog.json` | Danh mục gọn (không kèm toàn văn) và mốc `tong_hop_den` |
 | `data/manifest.json` | Trạng thái thu thập theo nguồn và loại văn bản |
@@ -27,11 +27,13 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | `.qkb/`, `kb.config.json`, `.claude/` | Công cụ chỉ mục và skill tra KB (gói `kb` 2.3.1) |
 | `deploy/` | Mẫu systemd để chạy cập nhật định kỳ trên máy nhà |
 
-PDF không lưu mặc định để repo gọn; `meta.json` vẫn ghi URL PDF. Cần lưu cả PDF thì chạy với `--pdf`.
+File gốc không đưa lên git vì có file tới hàng trăm MB (bản .doc chứa ảnh scan) và tổng dung lượng lên tới hàng GB. Bản gốc lưu trên máy thu thập (máy nhà), git giữ `meta.json` có sha256 để đối chiếu, cùng phần đã trích trong `data/` và `kb/`. Clone mới chạy `luat build` vẫn ra cùng KB vì dùng lại `data/van-ban/*.json`.
+
+Thứ tự lấy toàn văn: `.docx` gốc → `.doc` chuyển sang `.docx` bằng LibreOffice → PDF trích bằng `pdftotext`. PDF chỉ tải khi nguồn không có bản Word (hoặc chạy với `--pdf`). Bản PDF scan ảnh không có lớp chữ thì trang KB ghi chú "chưa có toàn văn".
 
 ## Cách chạy
 
-Yêu cầu: Rust 1.80 trở lên (cài qua <https://rustup.rs>).
+Yêu cầu: Rust 1.87 trở lên (cài qua <https://rustup.rs>). Để trích bản cũ: LibreOffice (`soffice`) cho `.doc`, `pdftotext` (gói poppler-utils) cho PDF.
 
 ```bash
 cargo build --release
@@ -45,6 +47,10 @@ cargo build --release
 # Thêm loại khác: xem danh sách
 ./target/release/luat loai
 ./target/release/luat crawl --loai nghi-dinh,thong-tu
+
+# Bổ sung cho văn bản thu trước: chuyển .doc, tải PDF khi nguồn không có bản Word
+./target/release/luat chuyen-doc
+./target/release/luat bo-sung-pdf
 
 # Chỉ dựng lại data/ và kb/ từ raw/ (không cần mạng)
 ./target/release/luat build
