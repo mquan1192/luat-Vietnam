@@ -62,6 +62,29 @@ enum Cmd {
         #[arg(long, default_value_t = 300)]
         top: usize,
     },
+    /// Nhập file .docx/.doc/.pdf anh tự tải (vd. từ thuvienphapluat) vào kho, ghi nguồn, rồi dựng lại KB.
+    Nhap {
+        /// File hoặc thư mục chứa file.
+        duong_dan: PathBuf,
+        /// Tên nguồn hiển thị trên web và KB.
+        #[arg(long, default_value = "thuvienphapluat.vn (nhập tay)")]
+        nguon: String,
+        /// Link trang văn bản nơi đã tải (nên có, để người đọc đối chiếu).
+        #[arg(long)]
+        url: Option<String>,
+        /// Số hiệu, khi máy không nhận ra (chỉ dùng khi nhập một file).
+        #[arg(long)]
+        so: Option<String>,
+        #[arg(long)]
+        loai: Option<String>,
+        /// Ngày ban hành dd/mm/yyyy.
+        #[arg(long)]
+        ngay: Option<String>,
+        #[arg(long)]
+        trich_yeu: Option<String>,
+        #[arg(long)]
+        co_quan: Option<String>,
+    },
     /// In danh sách loại văn bản hỗ trợ.
     Loai,
     /// In văn bản trích từ một file .docx (kiểm tra bộ tách điều).
@@ -150,6 +173,57 @@ fn main() -> Result<()> {
                 "{} số hiệu được viện dẫn mà kho chưa có. Xem docs/CAN_BO_SUNG.md.",
                 list.len()
             );
+        }
+        Cmd::Nhap {
+            duong_dan,
+            nguon,
+            url,
+            so,
+            loai,
+            ngay,
+            trich_yeu,
+            co_quan,
+        } => {
+            let files: Vec<PathBuf> = if duong_dan.is_dir() {
+                let mut v: Vec<PathBuf> = std::fs::read_dir(&duong_dan)?
+                    .filter_map(|e| e.ok().map(|e| e.path()))
+                    .filter(|p| {
+                        let n = p.to_string_lossy().to_lowercase();
+                        [".docx", ".doc", ".pdf"].iter().any(|e| n.ends_with(e))
+                            && !n.ends_with(build::CONVERTED_SUFFIX)
+                    })
+                    .collect();
+                v.sort();
+                v
+            } else {
+                vec![duong_dan]
+            };
+            if files.len() > 1 && (so.is_some() || url.is_some()) {
+                bail!("--so và --url chỉ dùng khi nhập một file");
+            }
+            let o = luat::nhap::NhapOpts {
+                nguon,
+                url,
+                so,
+                loai,
+                ngay,
+                trich_yeu,
+                co_quan,
+            };
+            let mut loi = 0;
+            for f in &files {
+                match luat::nhap::nhap_file(&store, f, &o) {
+                    Ok(id) => eprintln!("Đã nhập {} -> raw/nhap/{id}", f.display()),
+                    Err(e) => {
+                        loi += 1;
+                        eprintln!("Bỏ qua: {e:#}");
+                    }
+                }
+            }
+            run_build(&store)?;
+            if loi > 0 {
+                std::process::exit(2);
+            }
         }
         Cmd::Loai => {
             for (slug, ten) in congbao::LOAI {

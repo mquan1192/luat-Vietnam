@@ -92,7 +92,7 @@ impl Store {
     pub fn new(root: impl Into<PathBuf>) -> Self {
         Store { root: root.into() }
     }
-    fn raw_dir(&self, source: &str, id: &str) -> PathBuf {
+    pub fn raw_dir(&self, source: &str, id: &str) -> PathBuf {
         self.root.join("raw").join(source).join(safe_name(id))
     }
     pub fn has_raw(&self, source: &str, id: &str) -> bool {

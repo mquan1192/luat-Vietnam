@@ -176,7 +176,7 @@ fn nfc_blocks(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
 }
 
 /// Trích nội dung theo thứ tự ưu tiên: .docx gốc > bản chuyển từ .doc (LibreOffice) > PDF (pdftotext).
-fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
+pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
     let local = |f: &FileRef| {
         f.path
             .as_ref()
@@ -326,7 +326,11 @@ fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
         trich_yeu: a("Trích yếu"),
         nguoi_ky: a("Người ký"),
         nguon: Nguon {
-            ten: "Công báo (congbao.chinhphu.vn)".into(),
+            ten: m
+                .attrs
+                .get("Nguồn")
+                .cloned()
+                .unwrap_or_else(|| "Công báo (congbao.chinhphu.vn)".into()),
             url: m.url.clone(),
             fetched_at: m.fetched_at,
             page_sha256: m.page_sha256.clone(),

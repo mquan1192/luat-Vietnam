@@ -62,6 +62,15 @@ Văn bản được viện dẫn mà kho chưa có:
 ./target/release/luat thieu   # ghi docs/CAN_BO_SUNG.md và data/can-bo-sung.json
 ```
 
+Nhập file anh tự tải về (Word, PDF):
+
+```bash
+./target/release/luat nhap nhap/                      # cả thư mục, nguồn mặc định "thuvienphapluat.vn (nhập tay)"
+./target/release/luat nhap nhap/a.docx --url "<link trang đã tải>" --so 35/2018/QH14
+```
+
+Công cụ tự nhận số hiệu, loại, ngày, trích yếu, cơ quan từ phần đầu và khối ký cuối văn bản; không nhận ra số hiệu thì báo và yêu cầu `--so`. Số hiệu đã có trong kho thì bỏ qua. File lưu ở `raw/nhap/<12 ký tự đầu SHA-256>/`, trang web và KB ghi tên nguồn này; `deploy/r2-dong-bo.sh` không đưa `raw/nhap/` lên R2 công khai.
+
 Bảng trong `docs/CAN_BO_SUNG.md` xếp theo số văn bản trong kho nhắc tới. Dòng thuộc loại có trên Công báo mà kho chưa thu thập ghi sẵn lệnh `luat crawl --loai ...`. Các dòng khác có link tìm trên Công báo, vbpl.vn và thuvienphapluat để người dùng tự mở và tự tải; công cụ không tải tự động từ trang thương mại.
 
 Quy tắc thu thập:

@@ -15,6 +15,7 @@ REPO="${LUAT_REPO:-/opt/luat/repo}"
 REMOTE="${LUAT_R2_REMOTE:-r2:luat-goc}"
 cd "$REPO"
 # --checksum: so theo nội dung, chỉ đẩy file mới / đổi (tiết kiệm lượt ghi Class A).
+# raw/nhap/ (file anh tự tải từ trang thương mại) không đưa lên R2 công khai.
 rclone copy raw "$REMOTE/raw" \
-  --include "*.docx" --include "*.doc" --include "*.pdf" \
+  --filter "- nhap/**" --filter "+ *.docx" --filter "+ *.doc" --filter "+ *.pdf" --filter "- *" \
   --checksum --transfers 4 --s3-no-check-bucket --stats-one-line -v
