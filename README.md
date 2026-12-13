@@ -110,6 +110,7 @@ cargo build --release
   --goc-base https://goc.example.com                                    # chạy sau reverse proxy, link bản gốc về R2
 ```
 
+- Trang chủ là trang tổng quan: văn bản sắp có hiệu lực kèm số ngày còn lại, sáu lối vào, thang văn bản pháp luật (Điều 4 Luật Ban hành văn bản quy phạm pháp luật), dòng thời gian ban hành theo năm, danh sách văn bản theo nhóm và số văn bản theo từng nguồn. Số liệu tính từ `data/catalog.json` mỗi lần dựng trang.
 - Danh mục (`/danh-muc`): hiện rõ số văn bản đang có và số khớp bộ lọc; tìm theo tên hoặc số hiệu (có dấu, không dấu), lọc theo loại (kèm số đếm) và năm, sắp xếp, xem dạng thẻ hoặc bảng, 20 / 50 / 100 văn bản mỗi trang; phân trang đánh số và ô nhảy tới trang. Mọi lựa chọn nằm trên URL nên gửi liên kết cho người khác được.
 - Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
 - Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
@@ -117,7 +118,19 @@ cargo build --release
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
 - Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
-- Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
+- Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
+
+## Phát hành và cài trên máy nhà
+
+File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải về nên không cần cài Rust.
+
+1. Gắn tag phát hành trên `main`: `git tag v0.3.0 && git push origin v0.3.0` (hoặc tạo tag trong trang Releases của GitHub). Workflow `release` chỉ chạy khi có tag `v*`, build bản release cho Linux x86_64 và đưa `luat-x86_64-linux.tar.gz` kèm file `.sha256` lên GitHub Releases.
+2. Trên máy nhà: `sudo deploy/cai-ban-phat-hanh.sh` (bản mới nhất) hoặc `sudo deploy/cai-ban-phat-hanh.sh v0.3.0`. Script so SHA-256, giải nén vào `/opt/luat/releases/<tag>/`, trỏ `/opt/luat/current` sang bản mới rồi khởi động lại `luat-web`.
+3. Quay về bản trước: `sudo deploy/cai-ban-phat-hanh.sh --ve v0.2.0`.
+
+- Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; đổi dữ liệu không cần bản phát hành mới.
+- Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên). Máy khác thì build tại chỗ bằng `cargo build --release`.
+- Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/luat/current/luat`.
 
 ## Tra cứu KB
 

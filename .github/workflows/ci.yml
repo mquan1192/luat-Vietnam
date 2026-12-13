@@ -1,8 +1,11 @@
 name: ci
+# Chỉ chạy khi có pull request (mọi thay đổi vào main đều đi qua PR), để tiết kiệm phút Actions.
 on:
   pull_request:
-  push:
-    branches: [main]
+# Đẩy thêm commit lên cùng PR thì hủy lượt đang chạy dở.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   test:
     runs-on: ubuntu-latest

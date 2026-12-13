@@ -1,0 +1,53 @@
+name: release
+# Chỉ chạy khi gắn tag phát hành (vd. v0.3.0), để tiết kiệm phút Actions.
+# Kết quả: file chạy luat và luat-web cho Linux x86_64 trên GitHub Releases;
+# máy nhà tải về bằng deploy/cai-ban-phat-hanh.sh, không cần cài Rust.
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    # Ubuntu 22.04 (glibc 2.35): file chạy được trên Ubuntu 22.04, Debian 12 và mới hơn.
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    env:
+      ASSET: luat-x86_64-linux
+    steps:
+      # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
+      - name: Checkout (SHA-256)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: release
+      - name: Build
+        run: cargo build --release --locked --bins
+      - name: Đóng gói
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          mkdir -p "dist/$ASSET"
+          cp target/release/luat target/release/luat-web "dist/$ASSET/"
+          printf '%s\n' "$TAG" > "dist/$ASSET/VERSION"
+          tar -C dist -czf "dist/$ASSET.tar.gz" "$ASSET"
+          (cd dist && sha256sum "$ASSET.tar.gz" > "$ASSET.tar.gz.sha256")
+          ls -l dist
+      - name: Đưa lên GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes \
+            --title "$TAG" "dist/$ASSET.tar.gz" "dist/$ASSET.tar.gz.sha256"
