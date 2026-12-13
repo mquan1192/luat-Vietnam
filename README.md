@@ -118,6 +118,7 @@ cargo build --release
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
 - Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
+- Logo động `src/web/logo.svg` (ấn son, cán cân tự cân bằng) phát ở `/static/logo.svg`: dùng cho thanh đầu trang, favicon và thẻ dẫn trên trang nhà; nhúng bằng thẻ ảnh là chạy, tự đứng yên khi máy bật "giảm chuyển động".
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
 
 ## Phát hành và cài trên máy nhà
@@ -127,6 +128,11 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 1. Gắn tag phát hành trên `main`: `git tag v0.3.0 && git push origin v0.3.0` (hoặc tạo tag trong trang Releases của GitHub). Workflow `release` chỉ chạy khi có tag `v*`, build bản release cho Linux x86_64 và đưa `luat-x86_64-linux.tar.gz` kèm file `.sha256` lên GitHub Releases.
 2. Trên máy nhà: `sudo deploy/cai-ban-phat-hanh.sh` (bản mới nhất) hoặc `sudo deploy/cai-ban-phat-hanh.sh v0.3.0`. Script so SHA-256, giải nén vào `/opt/luat/releases/<tag>/`, trỏ `/opt/luat/current` sang bản mới rồi khởi động lại `luat-web`.
 3. Quay về bản trước: `sudo deploy/cai-ban-phat-hanh.sh --ve v0.2.0`.
+
+- `deploy/luat-web.service` nghe ở `0.0.0.0:8092` (`LUAT_LISTEN`): trên máy nhà cổng 8090 là khk-web, 8091 là qhome-stocks, và Nginx Proxy Manager chạy ở máy khác nên không gọi được `127.0.0.1`. Đường dẫn gốc `LUAT_BASE=/luat`, ví dụ kiểm sống: `http://<máy nhà>:8092/luat/healthz`.
+- Logo: `/luat/static/logo.svg` (`image/svg+xml`, cache 1 ngày, URL cố định không kèm mã phiên bản) để trang nhà nhúng bằng thẻ ảnh.
+- Chỉ mục ở `/opt/luat/index` (`LUAT_INDEX`, nằm trong `ReadWritePaths`). Khi dữ liệu đổi, `luat-web` chỉ dọn nội dung bên trong thư mục này rồi dựng lại, không xóa chính thư mục, nên chạy được với `ProtectSystem=strict`.
+- Nếu bản phát hành đã được tạo tay trên trang Releases trước khi workflow chạy, workflow chỉ đưa file lên (`gh release upload --clobber`).
 
 - Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; đổi dữ liệu không cần bản phát hành mới.
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên). Máy khác thì build tại chỗ bằng `cargo build --release`.

@@ -3,8 +3,9 @@
 use luat::web::{html, App, Config};
 use std::fs;
 
-fn fixture() -> std::path::PathBuf {
-    let root = std::env::temp_dir().join(format!("luat-web-test-{}", std::process::id()));
+/// Mỗi test dùng một thư mục riêng (`ten`) vì các test chạy song song trong cùng tiến trình.
+fn fixture(ten: &str) -> std::path::PathBuf {
+    let root = std::env::temp_dir().join(format!("luat-web-test-{ten}-{}", std::process::id()));
     let _ = fs::remove_dir_all(&root);
     fs::create_dir_all(root.join("data/van-ban")).unwrap();
     let doc = serde_json::json!({
@@ -31,7 +32,7 @@ fn fixture() -> std::path::PathBuf {
 
 #[test]
 fn search_and_render() {
-    let root = fixture();
+    let root = fixture("tim");
     let app = App::load(Config {
         data_root: root.clone(),
         index_dir: root.join(".index"),
@@ -90,6 +91,7 @@ fn search_and_render() {
         .search
         .search("thời hạn sử dụng đất", None, None, 0, 10)
         .unwrap();
+    assert!(html::home(&app).contains(r#"<img class="logo" src="/luat/static/logo.svg?v="#));
     // Trang chủ: sáu mục tổng quan dựng từ danh mục.
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
     let page = html::home_at(&app, today);
@@ -152,4 +154,105 @@ fn search_and_render() {
         "dieu-1"
     );
     let _ = fs::remove_dir_all(&root);
+}
+
+/// Lỗi v0.1.0: dựng lại chỉ mục bằng cách xóa cả `index_dir` nên hỏng dưới systemd
+/// (ProtectSystem=strict, ReadWritePaths=<index_dir>: chỉ ghi được bên trong, không xóa được chính nó).
+/// Bản sửa giữ nguyên thư mục, chỉ dọn nội dung bên trong.
+#[cfg(unix)]
+#[test]
+fn rebuild_keeps_index_dir() {
+    use std::os::unix::fs::MetadataExt;
+    let root = fixture("dung-lai");
+    let index_dir = root.join("index");
+    fs::create_dir_all(index_dir.join("thu-muc-cu")).unwrap();
+    fs::write(index_dir.join("file-cu.bin"), b"rac").unwrap();
+    fs::write(index_dir.join("thu-muc-cu/con.bin"), b"rac").unwrap();
+    fs::write(index_dir.join("fingerprint"), "sai").unwrap();
+    // Giữ một tham chiếu mở tới thư mục: nếu code xóa rồi tạo lại, hệ thống tệp không thể
+    // cấp lại đúng inode cũ cho thư mục mới (inode cũ vẫn đang được giữ).
+    let giu = fs::File::open(&index_dir).unwrap();
+    let inode = giu.metadata().unwrap().ino();
+
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: index_dir.clone(),
+        base: String::new(),
+        goc_base: None,
+    })
+    .unwrap();
+    let r = app
+        .search
+        .search("thời hạn sử dụng đất", None, None, 0, 10)
+        .unwrap();
+    assert_eq!(r.hits[0].anchor, "dieu-2", "chỉ mục phải dựng xong");
+    assert!(
+        !index_dir.join("file-cu.bin").exists(),
+        "file cũ phải bị xóa"
+    );
+    assert!(
+        !index_dir.join("thu-muc-cu").exists(),
+        "thư mục con cũ phải bị xóa"
+    );
+    assert_ne!(
+        fs::read_to_string(index_dir.join("fingerprint")).unwrap(),
+        "sai"
+    );
+    assert_eq!(
+        fs::metadata(&index_dir).unwrap().ino(),
+        inode,
+        "index_dir phải giữ nguyên, không xóa rồi tạo lại"
+    );
+    assert!(giu.metadata().unwrap().nlink() > 0, "index_dir đã bị xóa");
+    drop(giu);
+    drop(app);
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Chạy router thật trên cổng ngẫu nhiên rồi gọi bằng HTTP (không cần thêm thư viện kiểm thử).
+fn get(base: &str, path: &str) -> reqwest::blocking::Response {
+    let root = fixture(if base.is_empty() { "logo" } else { "logo-base" });
+    let app = std::sync::Arc::new(
+        App::load(Config {
+            data_root: root.clone(),
+            index_dir: root.join(".index"),
+            base: base.into(),
+            goc_base: None,
+        })
+        .unwrap(),
+    );
+    let std_listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    std_listener.set_nonblocking(true).unwrap();
+    let addr = std_listener.local_addr().unwrap();
+    std::thread::spawn(move || {
+        tokio::runtime::Builder::new_current_thread()
+            .enable_all()
+            .build()
+            .unwrap()
+            .block_on(async move {
+                let l = tokio::net::TcpListener::from_std(std_listener).unwrap();
+                axum::serve(l, luat::web::router(app)).await.unwrap();
+            });
+    });
+    reqwest::blocking::Client::builder()
+        .no_proxy()
+        .build()
+        .unwrap()
+        .get(format!("http://{addr}{path}"))
+        .send()
+        .unwrap()
+}
+
+#[test]
+fn logo_route() {
+    for (base, path) in [("", "/static/logo.svg"), ("/luat", "/luat/static/logo.svg")] {
+        let res = get(base, path);
+        assert_eq!(res.status(), 200, "{path}");
+        let h = res.headers();
+        assert_eq!(h["content-type"], "image/svg+xml", "{path}");
+        assert_eq!(h["cache-control"], "public, max-age=86400", "{path}");
+        let body = res.text().unwrap();
+        assert!(body.starts_with("<svg"), "{path}");
+        assert!(!body.contains("<script"), "logo không được có script");
+    }
 }

@@ -49,5 +49,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes \
-            --title "$TAG" "dist/$ASSET.tar.gz" "dist/$ASSET.tar.gz.sha256"
+          files=("dist/$ASSET.tar.gz" "dist/$ASSET.tar.gz.sha256")
+          # Bản phát hành có thể đã được tạo tay trên trang Releases: khi đó chỉ đưa file lên (ghi đè).
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes \
+              --title "$TAG" "${files[@]}"
+          fi
