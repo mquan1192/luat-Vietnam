@@ -809,6 +809,7 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
         so_dieu: usize,
         kb_path: &'a str,
         nguon: &'a str,
+        nguon_ten: &'a str,
     }
     #[derive(Serialize)]
     struct Catalog<'a> {
@@ -832,6 +833,7 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
                 so_dieu: d.so_dieu,
                 kb_path: &d.kb_path,
                 nguon: &d.nguon.url,
+                nguon_ten: &d.nguon.ten,
             })
             .collect(),
     };
