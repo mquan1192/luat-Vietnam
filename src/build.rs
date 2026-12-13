@@ -1,0 +1,721 @@
+//! Dựng dữ liệu và KB từ `raw/` (không cần mạng, chạy lại bao nhiêu lần cũng ra cùng kết quả).
+
+use crate::docx;
+use crate::store::{write_if_changed, write_json, FileRef, Manifest, RawMeta, Store};
+use crate::structure::{self, Kind, Node};
+use anyhow::{Context, Result};
+use chrono::{DateTime, FixedOffset, NaiveDate, Utc};
+use serde::{Deserialize, Serialize};
+use std::collections::{BTreeMap, HashMap};
+use std::fmt::Write as _;
+use std::fs;
+use unicode_normalization::UnicodeNormalization;
+
+pub const KB_PART: &str = "kb/luat/van-ban";
+pub const CONVERTED_SUFFIX: &str = ".chuyen-doi.docx";
+
+/// Chuyển các file .doc trong raw/ sang .docx bằng LibreOffice (nếu có). Trả về số file đã chuyển.
+pub fn convert_docs(store: &Store) -> Result<usize> {
+    use std::process::Command;
+    let soffice = ["soffice", "libreoffice"].into_iter().find(|b| {
+        Command::new(b)
+            .arg("--version")
+            .output()
+            .is_ok_and(|o| o.status.success())
+    });
+    let Some(soffice) = soffice else {
+        anyhow::bail!("không tìm thấy LibreOffice (soffice) để chuyển .doc sang .docx");
+    };
+    let tmp = std::env::temp_dir().join(format!("luat-doc-{}", std::process::id()));
+    let mut n = 0;
+    for m in store.all_raw()? {
+        for f in &m.files {
+            let Some(p) = &f.path else { continue };
+            if !f.name.to_lowercase().ends_with(".doc") {
+                continue;
+            }
+            let src = store.root.join(p);
+            let dst = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
+            if dst.exists() {
+                continue;
+            }
+            fs::create_dir_all(&tmp)?;
+            let out = Command::new(soffice)
+                .args(["--headless", "--convert-to", "docx", "--outdir"])
+                .arg(&tmp)
+                .arg(&src)
+                .output()
+                .context("chạy LibreOffice")?;
+            let produced = tmp.join(src.with_extension("docx").file_name().unwrap());
+            if !out.status.success() || !produced.exists() {
+                eprintln!("  x không chuyển được {p}");
+                continue;
+            }
+            fs::copy(&produced, &dst)?;
+            let _ = fs::remove_file(&produced);
+            n += 1;
+            eprintln!("  ~ {p} -> {}", store.rel(&dst));
+        }
+    }
+    let _ = fs::remove_dir_all(&tmp);
+    Ok(n)
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Nguon {
+    pub ten: String,
+    pub url: String,
+    pub fetched_at: DateTime<Utc>,
+    pub page_sha256: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cong_bao: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cong_bao_url: Option<String>,
+    pub files: Vec<FileRef>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct VanBan {
+    pub id: String,
+    pub so_ky_hieu: String,
+    pub loai: String,
+    pub co_quan: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ngay_ban_hanh: Option<NaiveDate>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ngay_hieu_luc: Option<NaiveDate>,
+    pub trich_yeu: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub nguoi_ky: String,
+    pub nguon: Nguon,
+    /// Đường dẫn trang KB (tương đối từ gốc repo).
+    pub kb_path: String,
+    pub so_dieu: usize,
+    pub cau_truc: Vec<Node>,
+    /// Ghi chú khi không tách được nội dung (vd. chỉ có PDF scan).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ghi_chu: Option<String>,
+}
+
+fn nfc(s: &str) -> String {
+    s.nfc().collect()
+}
+
+pub fn parse_date(s: &str) -> Option<NaiveDate> {
+    NaiveDate::parse_from_str(s.trim(), "%d/%m/%Y").ok()
+}
+
+pub fn vn_date(d: &NaiveDate) -> String {
+    d.format("%d/%m/%Y").to_string()
+}
+
+fn vn_tz() -> FixedOffset {
+    FixedOffset::east_opt(7 * 3600).unwrap()
+}
+
+pub fn vn_datetime(t: &DateTime<Utc>) -> String {
+    t.with_timezone(&vn_tz())
+        .format("%d/%m/%Y %H:%M (giờ VN)")
+        .to_string()
+}
+
+pub fn slugify(s: &str) -> String {
+    let base: String = s
+        .nfd()
+        .filter(|c| !('\u{300}'..='\u{36f}').contains(c))
+        .map(|c| match c {
+            'đ' => 'd',
+            'Đ' => 'd',
+            c => c.to_ascii_lowercase(),
+        })
+        .map(|c| if c.is_ascii_alphanumeric() { c } else { '-' })
+        .collect();
+    base.split('-')
+        .filter(|p| !p.is_empty())
+        .collect::<Vec<_>>()
+        .join("-")
+}
+
+fn md_escape_cell(s: &str) -> String {
+    s.replace('|', "\\|").replace('\n', " ")
+}
+
+fn yaml_str(s: &str) -> String {
+    format!("\"{}\"", s.replace('\\', "\\\\").replace('"', "\\\""))
+}
+
+fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
+    let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
+    let loai = a("Loại văn bản");
+    let so = a("Số, ký hiệu");
+    // Ưu tiên .docx gốc; nguồn chỉ có .doc (Word 97) thì dùng bản chuyển `<file>.chuyen-doi.docx`
+    // do `luat chuyen-doc` tạo bằng LibreOffice, có ghi chú trong trang KB.
+    let pick = m
+        .files
+        .iter()
+        .filter_map(|f| f.path.as_ref().map(|p| (f, p)))
+        .find_map(|(f, p)| {
+            let lower = f.name.to_lowercase();
+            if lower.ends_with(".docx") {
+                Some((store.root.join(p), false))
+            } else if lower.ends_with(".doc") {
+                let conv = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
+                conv.exists().then_some((conv, true))
+            } else {
+                None
+            }
+        });
+    let has_doc = m
+        .files
+        .iter()
+        .any(|f| f.path.is_some() && f.name.to_lowercase().ends_with(".doc"));
+    let (cau_truc, ghi_chu) = match pick {
+        Some((p, converted)) => {
+            let bytes = fs::read(&p).with_context(|| format!("đọc {}", p.display()))?;
+            match docx::extract_blocks(&bytes) {
+                Ok(blocks) => {
+                    let blocks: Vec<docx::Block> = blocks
+                        .into_iter()
+                        .map(|b| match b {
+                            docx::Block::Para(s) => docx::Block::Para(nfc(&s)),
+                            docx::Block::Row(r) => docx::Block::Row(r.iter().map(|c| nfc(c)).collect()),
+                        })
+                        .collect();
+                    let note = converted.then(|| {
+                        "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+                            .to_string()
+                    });
+                    let nodes = structure::split(&blocks);
+                    let lines: usize = nodes.iter().map(|n| n.noi_dung.len()).sum();
+                    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && lines < 40;
+                    let note = if thin {
+                        Some(
+                            "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+                                .to_string(),
+                        )
+                    } else {
+                        note
+                    };
+                    (nodes, note)
+                }
+                Err(e) => (vec![], Some(format!("Không đọc được nội dung docx: {e:#}"))),
+            }
+        }
+        None if has_doc => (
+            vec![],
+            Some("Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).".to_string()),
+        ),
+        None => (vec![], Some("Nguồn không có bản .docx; xem bản gốc theo đường dẫn nguồn.".to_string())),
+    };
+    let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
+    let so_slug = if so.is_empty() {
+        format!("{}-{}", m.source, m.id)
+    } else {
+        slugify(&so)
+    };
+    Ok(VanBan {
+        id: format!("{}-{}", m.source, m.id),
+        so_dieu: cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count(),
+        kb_path: format!("{KB_PART}/{loai_dir}/{so_slug}.md"),
+        so_ky_hieu: so,
+        loai,
+        co_quan: a("Cơ quan ban hành"),
+        ngay_ban_hanh: parse_date(&a("Ngày ban hành")),
+        ngay_hieu_luc: parse_date(&a("Ngày hiệu lực")),
+        trich_yeu: a("Trích yếu"),
+        nguoi_ky: a("Người ký"),
+        nguon: Nguon {
+            ten: "Công báo (congbao.chinhphu.vn)".into(),
+            url: m.url.clone(),
+            fetched_at: m.fetched_at,
+            page_sha256: m.page_sha256.clone(),
+            cong_bao: m.cong_bao_title.clone(),
+            cong_bao_url: m.cong_bao_url.clone(),
+            files: m.files.clone(),
+        },
+        cau_truc,
+        ghi_chu,
+    })
+}
+
+/// Mốc "tổng hợp đến": thời điểm cũ nhất trong các loại đã thu đủ (để không nói quá).
+pub fn as_of(manifest: &Manifest) -> Option<DateTime<Utc>> {
+    manifest
+        .sources
+        .values()
+        .flat_map(|m| m.values())
+        .filter_map(|s| s.checked_at)
+        .min()
+}
+
+pub struct BuildStats {
+    pub docs: usize,
+    pub dieu: usize,
+    pub no_text: usize,
+}
+
+pub fn build(store: &Store) -> Result<BuildStats> {
+    let manifest = store.load_manifest()?;
+    let mut docs: Vec<VanBan> = Vec::new();
+    for m in store.all_raw()? {
+        docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
+    }
+    // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
+    docs.sort_by(|a, b| a.id.cmp(&b.id));
+    let mut used: HashMap<String, usize> = HashMap::new();
+    for d in docs.iter_mut() {
+        let n = used.entry(d.kb_path.clone()).or_insert(0);
+        *n += 1;
+        if *n > 1 {
+            d.kb_path = d.kb_path.replace(".md", &format!("-{}.md", d.id));
+        }
+    }
+    // Mới ban hành trước.
+    docs.sort_by(|a, b| {
+        b.ngay_ban_hanh
+            .cmp(&a.ngay_ban_hanh)
+            .then(a.so_ky_hieu.cmp(&b.so_ky_hieu))
+    });
+
+    let as_of = as_of(&manifest);
+    let mut expected = std::collections::HashSet::new();
+    for d in &docs {
+        write_json(
+            &store
+                .root
+                .join("data/van-ban")
+                .join(format!("{}.json", d.id)),
+            d,
+        )?;
+        let p = store.root.join(&d.kb_path);
+        write_if_changed(&p, render_doc(d).as_bytes())?;
+        expected.insert(p);
+    }
+    remove_stale(store, &expected)?;
+    write_index(store, &docs)?;
+    write_tong_hop(store, &docs, &manifest, as_of)?;
+    write_sources(store, &docs)?;
+    write_catalog(store, &docs, as_of)?;
+    write_version(store, as_of)?;
+    Ok(BuildStats {
+        docs: docs.len(),
+        dieu: docs.iter().map(|d| d.so_dieu).sum(),
+        no_text: docs.iter().filter(|d| lacks_text(d)).count(),
+    })
+}
+
+/// Xóa trang văn bản cũ không còn tương ứng (vd. đổi cách đặt tên).
+fn remove_stale(
+    store: &Store,
+    expected: &std::collections::HashSet<std::path::PathBuf>,
+) -> Result<()> {
+    let part = store.root.join(KB_PART);
+    if !part.exists() {
+        return Ok(());
+    }
+    for e in fs::read_dir(&part)?
+        .filter_map(|e| e.ok())
+        .filter(|e| e.path().is_dir())
+    {
+        let dir = e.path();
+        if dir
+            .file_name()
+            .is_some_and(|n| n == "topics" || n == "modules")
+        {
+            continue;
+        }
+        for f in fs::read_dir(&dir)?.filter_map(|e| e.ok()) {
+            let p = f.path();
+            if p.extension().is_some_and(|x| x == "md") && !expected.contains(&p) {
+                fs::remove_file(&p)?;
+            }
+        }
+    }
+    Ok(())
+}
+
+/// Văn bản chưa có toàn văn dùng được: không tách được gì, hoặc file nguồn chỉ có trang đầu.
+fn lacks_text(d: &VanBan) -> bool {
+    d.cau_truc.is_empty()
+        || (d.so_dieu == 0
+            && d.ghi_chu
+                .as_deref()
+                .is_some_and(|g| g.contains("không chứa toàn văn")))
+}
+
+fn title_of(d: &VanBan) -> String {
+    if d.so_ky_hieu.is_empty() {
+        format!("{}: {}", d.loai, d.trich_yeu)
+    } else {
+        format!("{} số {}: {}", d.loai, d.so_ky_hieu, d.trich_yeu)
+    }
+}
+
+pub fn render_doc(d: &VanBan) -> String {
+    let mut s = String::new();
+    let opt_date = |x: &Option<NaiveDate>| {
+        x.as_ref()
+            .map(vn_date)
+            .unwrap_or_else(|| "không nêu".into())
+    };
+    s.push_str("---\n");
+    let _ = writeln!(s, "id: {}", d.id);
+    let _ = writeln!(s, "so_ky_hieu: {}", yaml_str(&d.so_ky_hieu));
+    let _ = writeln!(s, "loai: {}", yaml_str(&d.loai));
+    let _ = writeln!(s, "co_quan: {}", yaml_str(&d.co_quan));
+    if let Some(x) = d.ngay_ban_hanh {
+        let _ = writeln!(s, "ngay_ban_hanh: {x}");
+    }
+    if let Some(x) = d.ngay_hieu_luc {
+        let _ = writeln!(s, "ngay_hieu_luc: {x}");
+    }
+    let _ = writeln!(s, "nguon: {}", d.nguon.url);
+    let _ = writeln!(s, "fetched_at: {}", d.nguon.fetched_at.to_rfc3339());
+    s.push_str("---\n\n");
+    let _ = writeln!(s, "# {}\n", title_of(d));
+    s.push_str("| Thuộc tính | Giá trị |\n|---|---|\n");
+    let rows = [
+        ("Loại văn bản", d.loai.clone()),
+        ("Số, ký hiệu", d.so_ky_hieu.clone()),
+        ("Cơ quan ban hành", d.co_quan.clone()),
+        ("Ngày ban hành", opt_date(&d.ngay_ban_hanh)),
+        ("Ngày hiệu lực", opt_date(&d.ngay_hieu_luc)),
+        (
+            "Người ký",
+            if d.nguoi_ky.is_empty() {
+                "không nêu".into()
+            } else {
+                d.nguoi_ky.clone()
+            },
+        ),
+        ("Trích yếu", d.trich_yeu.clone()),
+    ];
+    for (k, v) in rows {
+        let _ = writeln!(s, "| {k} | {} |", md_escape_cell(&v));
+    }
+    s.push('\n');
+    s.push_str("## Nguồn\n\n");
+    let _ = writeln!(
+        s,
+        "- Trang văn bản: <{}> (tải lúc {})",
+        d.nguon.url,
+        vn_datetime(&d.nguon.fetched_at)
+    );
+    if let (Some(t), Some(u)) = (&d.nguon.cong_bao, &d.nguon.cong_bao_url) {
+        let t = iso_dates_to_vn(t);
+        let _ = writeln!(s, "- Đăng trên: [{t}]({u})");
+    }
+    for f in &d.nguon.files {
+        match (&f.path, &f.sha256) {
+            (Some(p), Some(h)) => {
+                let _ = writeln!(s, "- Bản gốc `{}`: lưu tại `{p}`, sha256 `{h}`", f.name);
+            }
+            _ => {
+                let _ = writeln!(s, "- Bản gốc `{}`: chưa lưu, tải tại nguồn", f.name);
+            }
+        }
+    }
+    s.push_str("- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.\n\n");
+    if let Some(g) = &d.ghi_chu {
+        let _ = writeln!(s, "> {g}\n");
+    }
+    let dieu: Vec<&Node> = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).collect();
+    if dieu.len() > 3 {
+        s.push_str("## Mục lục\n\n");
+        for n in &d.cau_truc {
+            match n.kind {
+                Kind::Phan | Kind::Chuong | Kind::Muc | Kind::PhuLuc => {
+                    let _ = writeln!(s, "- **{}**", n.heading());
+                }
+                Kind::Dieu => {
+                    let _ = writeln!(s, "  - {}", n.heading());
+                }
+                _ => {}
+            }
+        }
+        s.push('\n');
+    }
+    if !d.cau_truc.is_empty() {
+        s.push_str("## Toàn văn\n\n");
+    }
+    for n in &d.cau_truc {
+        let h = match n.kind {
+            Kind::Phan | Kind::Chuong | Kind::MoDau | Kind::Cuoi | Kind::PhuLuc => "###",
+            Kind::Muc => "####",
+            Kind::Dieu => "#####",
+        };
+        let _ = writeln!(s, "{h} {}\n", n.heading());
+        if n.kind == Kind::Dieu && !n.vi_tri.is_empty() {
+            let _ = writeln!(s, "_{} · {}_\n", d.so_ky_hieu, n.vi_tri);
+        }
+        let mut in_table = false;
+        for line in &n.noi_dung {
+            let is_row = line.starts_with("| ");
+            if is_row && !in_table {
+                let cols = line.matches(" | ").count() + 1;
+                // Bảng Markdown cần dòng tiêu đề: dùng hàng đầu làm tiêu đề.
+                let _ = writeln!(s, "{line}");
+                let _ = writeln!(s, "|{}", "---|".repeat(cols));
+                in_table = true;
+                continue;
+            }
+            if !is_row && in_table {
+                s.push('\n');
+                in_table = false;
+            }
+            if is_row {
+                let _ = writeln!(s, "{line}");
+            } else {
+                // Tránh dòng bắt đầu bằng ký tự Markdown đặc biệt bị hiểu nhầm.
+                let safe = if line.starts_with('#') || line.starts_with('>') {
+                    format!("\\{line}")
+                } else {
+                    line.clone()
+                };
+                let _ = writeln!(s, "{safe}\n");
+            }
+        }
+        if in_table {
+            s.push('\n');
+        }
+    }
+    while s.ends_with("\n\n") {
+        s.pop();
+    }
+    s
+}
+
+fn rel_from_part(d: &VanBan) -> String {
+    d.kb_path
+        .trim_start_matches(&format!("{KB_PART}/"))
+        .to_string()
+}
+
+fn write_index(store: &Store, docs: &[VanBan]) -> Result<()> {
+    let mut by_loai: BTreeMap<String, Vec<&VanBan>> = BTreeMap::new();
+    for d in docs {
+        by_loai.entry(d.loai.clone()).or_default().push(d);
+    }
+    let mut s = String::from(
+        "# Mục lục văn bản\n\n_Trang sinh tự động bởi `luat build`; không sửa tay._\n\n",
+    );
+    s.push_str("| Loại | Số văn bản |\n|---|---|\n");
+    for (loai, v) in &by_loai {
+        let _ = writeln!(s, "| [{loai}](#{}) | {} |", slugify(loai), v.len());
+    }
+    for (loai, v) in &by_loai {
+        let _ = writeln!(s, "\n## {loai}\n");
+        s.push_str(
+            "| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |\n|---|---|---|---|---|\n",
+        );
+        for d in v {
+            let _ = writeln!(
+                s,
+                "| [{}]({}) | {} | {} | {} | {} |",
+                md_escape_cell(if d.so_ky_hieu.is_empty() {
+                    &d.id
+                } else {
+                    &d.so_ky_hieu
+                }),
+                rel_from_part(d),
+                d.ngay_ban_hanh.as_ref().map(vn_date).unwrap_or_default(),
+                d.ngay_hieu_luc.as_ref().map(vn_date).unwrap_or_default(),
+                md_escape_cell(&d.co_quan),
+                md_escape_cell(&d.trich_yeu),
+            );
+        }
+    }
+    write_if_changed(&store.root.join(KB_PART).join("INDEX.md"), s.as_bytes())
+}
+
+fn write_tong_hop(
+    store: &Store,
+    docs: &[VanBan],
+    manifest: &Manifest,
+    as_of: Option<DateTime<Utc>>,
+) -> Result<()> {
+    let mut s = String::from(
+        "# Tổng hợp kho văn bản\n\n_Trang sinh tự động bởi `luat build`; không sửa tay._\n\n",
+    );
+    match as_of {
+        Some(t) => {
+            let _ = writeln!(
+                s,
+                "**Dữ liệu tổng hợp đến ngày {}.**\n",
+                vn_datetime(&t).split(' ').next().unwrap_or("")
+            );
+            let _ = writeln!(s, "Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc {}; văn bản đăng sau thời điểm này chưa có trong kho.\n", vn_datetime(&t));
+        }
+        None => s.push_str("**Chưa có loại văn bản nào được thu đủ; kho đang ở dạng thử.**\n\n"),
+    }
+    if let Some(newest) = docs.iter().filter_map(|d| d.ngay_ban_hanh).max() {
+        let _ = writeln!(
+            s,
+            "- Văn bản ban hành gần nhất trong kho: {}",
+            vn_date(&newest)
+        );
+    }
+    if let Some(oldest) = docs.iter().filter_map(|d| d.ngay_ban_hanh).min() {
+        let _ = writeln!(
+            s,
+            "- Văn bản ban hành sớm nhất trong kho: {}",
+            vn_date(&oldest)
+        );
+    }
+    let _ = writeln!(s, "- Tổng số văn bản: {}", fmt_num(docs.len()));
+    let _ = writeln!(
+        s,
+        "- Tổng số điều đã tách: {}",
+        fmt_num(docs.iter().map(|d| d.so_dieu).sum())
+    );
+    let no_text = docs.iter().filter(|d| lacks_text(d)).count();
+    if no_text > 0 {
+        let _ = writeln!(
+            s,
+            "- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): {}",
+            fmt_num(no_text)
+        );
+    }
+    s.push_str("\n## Trạng thái theo nguồn và loại\n\n| Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |\n|---|---|---|---|---|\n");
+    for (src, m) in &manifest.sources {
+        for st in m.values() {
+            let n = docs
+                .iter()
+                .filter(|d| d.loai.to_lowercase() == st.ten.to_lowercase())
+                .filter(|d| {
+                    st.filter
+                        .as_ref()
+                        .is_none_or(|f| d.nguon.url.contains(f.as_str()))
+                })
+                .count();
+            let ten = match &st.filter {
+                Some(f) => format!("{} (chỉ `{f}`)", st.ten),
+                None => st.ten.clone(),
+            };
+            let _ = writeln!(
+                s,
+                "| {src} | {} | {} | {} | {} |",
+                ten,
+                st.checked_at
+                    .as_ref()
+                    .map(vn_datetime)
+                    .unwrap_or_else(|| "chưa đủ".into()),
+                st.last_run.as_ref().map(vn_datetime).unwrap_or_default(),
+                n
+            );
+        }
+    }
+    s.push_str("\n## Nguồn dữ liệu\n\n- Công báo nước CHXHCN Việt Nam: <https://congbao.chinhphu.vn> (văn bản đăng công báo, kèm bản .docx/.pdf).\n- Bản gốc lưu trong `raw/`, mỗi văn bản có `meta.json` ghi URL, thời điểm tải và sha256.\n");
+    write_if_changed(&store.root.join(KB_PART).join("TONG-HOP.md"), s.as_bytes())
+}
+
+fn write_sources(store: &Store, docs: &[VanBan]) -> Result<()> {
+    let mut s = String::from("# Nguồn của từng văn bản\n\n_Trang sinh tự động bởi `luat build`; không sửa tay._\n\n| Văn bản | URL nguồn | Tải lúc (UTC) | sha256 trang |\n|---|---|---|---|\n");
+    let mut v: Vec<&VanBan> = docs.iter().collect();
+    v.sort_by(|a, b| a.id.cmp(&b.id));
+    for d in v {
+        let _ = writeln!(
+            s,
+            "| [{}]({}) | <{}> | {} | `{}` |",
+            md_escape_cell(&format!("{} {}", d.loai, d.so_ky_hieu)),
+            rel_from_part(d),
+            d.nguon.url,
+            d.nguon.fetched_at.format("%Y-%m-%d %H:%M:%S"),
+            &d.nguon.page_sha256[..16.min(d.nguon.page_sha256.len())]
+        );
+    }
+    write_if_changed(&store.root.join(KB_PART).join("_sources.md"), s.as_bytes())
+}
+
+/// Danh mục gọn cho web / công cụ khác: không kèm toàn văn.
+fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -> Result<()> {
+    #[derive(Serialize)]
+    struct Item<'a> {
+        id: &'a str,
+        so_ky_hieu: &'a str,
+        loai: &'a str,
+        co_quan: &'a str,
+        ngay_ban_hanh: Option<NaiveDate>,
+        ngay_hieu_luc: Option<NaiveDate>,
+        trich_yeu: &'a str,
+        so_dieu: usize,
+        kb_path: &'a str,
+        nguon: &'a str,
+    }
+    #[derive(Serialize)]
+    struct Catalog<'a> {
+        tong_hop_den: Option<DateTime<Utc>>,
+        so_van_ban: usize,
+        van_ban: Vec<Item<'a>>,
+    }
+    let c = Catalog {
+        tong_hop_den: as_of,
+        so_van_ban: docs.len(),
+        van_ban: docs
+            .iter()
+            .map(|d| Item {
+                id: &d.id,
+                so_ky_hieu: &d.so_ky_hieu,
+                loai: &d.loai,
+                co_quan: &d.co_quan,
+                ngay_ban_hanh: d.ngay_ban_hanh,
+                ngay_hieu_luc: d.ngay_hieu_luc,
+                trich_yeu: &d.trich_yeu,
+                so_dieu: d.so_dieu,
+                kb_path: &d.kb_path,
+                nguon: &d.nguon.url,
+            })
+            .collect(),
+    };
+    write_json(&store.root.join("data/catalog.json"), &c)
+}
+
+/// kb/VERSION theo dạng của gói kb: YYYY.MM.DD-NN. Giữ nguyên nếu ngày không đổi.
+fn write_version(store: &Store, as_of: Option<DateTime<Utc>>) -> Result<()> {
+    let p = store.root.join("kb/VERSION");
+    let day = as_of
+        .unwrap_or_else(Utc::now)
+        .with_timezone(&vn_tz())
+        .format("%Y.%m.%d")
+        .to_string();
+    let old = fs::read_to_string(&p).unwrap_or_default();
+    if old.trim().starts_with(&day) {
+        return Ok(());
+    }
+    write_if_changed(&p, format!("{day}-01\n").as_bytes())
+}
+
+/// "Công báo số 519 ngày 2026-09-22" -> "... ngày 22/09/2026".
+fn iso_dates_to_vn(s: &str) -> String {
+    let re = regex::Regex::new(r"(\d{4})-(\d{2})-(\d{2})").unwrap();
+    re.replace_all(s, "$3/$2/$1").into_owned()
+}
+
+pub fn fmt_num(n: usize) -> String {
+    let s = n.to_string();
+    let mut out = String::new();
+    for (i, c) in s.chars().enumerate() {
+        if i > 0 && (s.len() - i).is_multiple_of(3) {
+            out.push('.');
+        }
+        out.push(c);
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn helpers() {
+        assert_eq!(slugify("24/2026/QH16"), "24-2026-qh16");
+        assert_eq!(slugify("Văn bản hợp nhất"), "van-ban-hop-nhat");
+        assert_eq!(slugify("Nghị định"), "nghi-dinh");
+        assert_eq!(fmt_num(1234567), "1.234.567");
+        assert_eq!(
+            parse_date("24/08/2026"),
+            NaiveDate::from_ymd_opt(2026, 8, 24)
+        );
+    }
+}

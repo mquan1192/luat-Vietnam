@@ -1,0 +1,351 @@
+//! Nguồn: Công báo nước CHXHCN Việt Nam (congbao.chinhphu.vn), cơ quan đăng văn bản chính thức.
+
+use crate::http::Fetcher;
+use crate::store::{sha256_hex, FileRef, Manifest, RawMeta, Store};
+use anyhow::{anyhow, Context, Result};
+use regex::Regex;
+use scraper::{Html, Selector};
+use std::collections::BTreeMap;
+use std::sync::OnceLock;
+
+pub const BASE: &str = "https://congbao.chinhphu.vn";
+pub const SOURCE: &str = "congbao";
+
+/// Loại văn bản trên Công báo: (slug dùng trong URL, tên hiển thị). Chỉ các loại có giá trị tra cứu pháp luật.
+pub const LOAI: &[(&str, &str)] = &[
+    ("hien-phap-l26", "Hiến pháp"),
+    ("luat-l13", "Luật"),
+    ("phap-lenh-l14", "Pháp lệnh"),
+    ("lenh-l12", "Lệnh"),
+    ("nghi-quyet-l6", "Nghị quyết"),
+    ("nghi-quyet-lien-tich-l28", "Nghị quyết liên tịch"),
+    ("nghi-dinh-l1", "Nghị định"),
+    ("quyet-dinh-l2", "Quyết định"),
+    ("chi-thi-l4", "Chỉ thị"),
+    ("thong-tu-l3", "Thông tư"),
+    ("thong-tu-lien-tich-l5", "Thông tư liên tịch"),
+    ("van-ban-hop-nhat-l7", "Văn bản hợp nhất"),
+];
+
+pub fn loai_slug(key: &str) -> Result<&'static str> {
+    LOAI.iter()
+        .find(|(slug, _)| *slug == key || slug.rsplit_once('-').map(|(a, _)| a) == Some(key))
+        .map(|(s, _)| *s)
+        .ok_or_else(|| {
+            let names: Vec<&str> = LOAI
+                .iter()
+                .map(|(s, _)| s.rsplit_once('-').unwrap().0)
+                .collect();
+            anyhow!("không biết loại '{key}'. Có: {}", names.join(", "))
+        })
+}
+
+fn list_url(slug: &str, page: u32) -> String {
+    if page <= 1 {
+        format!("{BASE}/van-ban-dang-cong-bao/{slug}.htm")
+    } else {
+        format!("{BASE}/van-ban-dang-cong-bao/{slug}/trang-{page}.htm")
+    }
+}
+
+fn re_doc_link() -> &'static Regex {
+    static R: OnceLock<Regex> = OnceLock::new();
+    R.get_or_init(|| Regex::new(r#"href="(/van-ban/[a-z0-9-]+-(\d+)\.htm)""#).unwrap())
+}
+
+/// Trang danh sách: trả về (đường dẫn, mã) theo thứ tự xuất hiện, không trùng.
+pub fn parse_list(html: &str) -> Vec<(String, String)> {
+    let mut seen = std::collections::HashSet::new();
+    re_doc_link()
+        .captures_iter(html)
+        .filter_map(|c| {
+            let id = c[2].to_string();
+            seen.insert(id.clone()).then(|| (c[1].to_string(), id))
+        })
+        .collect()
+}
+
+pub fn parse_total_pages(html: &str) -> Option<u32> {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| Regex::new(r"totalPageSodo\s*=\s*(\d+)").unwrap());
+    r.captures(html).and_then(|c| c[1].parse().ok())
+}
+
+#[derive(Debug, Default)]
+pub struct Detail {
+    pub attrs: BTreeMap<String, String>,
+    pub cong_bao_url: Option<String>,
+    pub cong_bao_title: Option<String>,
+    pub downloads: Vec<(String, String)>, // (tên file, url)
+}
+
+fn norm_ws(s: &str) -> String {
+    s.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
+pub fn parse_detail(html: &str) -> Detail {
+    let doc = Html::parse_document(html);
+    let row = Selector::parse(".popup__detail--thuoctinh .row").unwrap();
+    let name = Selector::parse(".name").unwrap();
+    let value = Selector::parse(".value").unwrap();
+    let a = Selector::parse("a").unwrap();
+    let dl = Selector::parse(r#"a[href*="cdnchinhphu.vn/api/download"]"#).unwrap();
+    let mut d = Detail::default();
+    for r in doc.select(&row) {
+        let (Some(n), Some(v)) = (r.select(&name).next(), r.select(&value).next()) else {
+            continue;
+        };
+        let key = norm_ws(&n.text().collect::<String>());
+        let val = norm_ws(&v.text().collect::<String>());
+        if key == "Công báo" {
+            if let Some(link) = v.select(&a).next() {
+                d.cong_bao_url = link.value().attr("href").map(|h| format!("{BASE}{h}"));
+                d.cong_bao_title = link.value().attr("title").map(norm_ws);
+            }
+        }
+        d.attrs.entry(key).or_insert(val);
+    }
+    for link in doc.select(&dl) {
+        let Some(href) = link.value().attr("href") else {
+            continue;
+        };
+        let fname = url::Url::parse(href)
+            .ok()
+            .and_then(|u| {
+                u.query_pairs()
+                    .find(|(k, _)| k == "file_name")
+                    .map(|(_, v)| v.into_owned())
+            })
+            .unwrap_or_else(|| norm_ws(&link.text().collect::<String>()));
+        if !d.downloads.iter().any(|(_, u)| u == href) {
+            d.downloads.push((fname, href.to_string()));
+        }
+    }
+    d
+}
+
+pub struct CrawlOpts {
+    pub loai: Vec<&'static str>,
+    pub max_pages: Option<u32>,
+    pub full: bool,
+    pub with_pdf: bool,
+    pub limit: Option<usize>,
+    /// Chỉ lấy văn bản có đường dẫn chứa chuỗi này (vd. "vbhn-vpqh" = luật hợp nhất của Văn phòng Quốc hội).
+    pub url_filter: Option<String>,
+}
+
+#[derive(Default, Debug)]
+pub struct CrawlStats {
+    pub new_docs: usize,
+    pub skipped: usize,
+    pub errors: Vec<String>,
+}
+
+/// Thu thập: đi từng trang danh sách (mới nhất trước). Chế độ tăng dần (mặc định) dừng một loại
+/// khi gặp cả trang toàn văn bản đã có. Loại nào đi tới chỗ "đã có" (hoặc hết trang) mà không lỗi
+/// thì ghi `checked_at` vào manifest: đó là mốc "tổng hợp đến ngày" trung thực.
+pub fn crawl(
+    f: &mut Fetcher,
+    store: &Store,
+    manifest: &mut Manifest,
+    opts: &CrawlOpts,
+) -> Result<CrawlStats> {
+    let mut st = CrawlStats::default();
+    for slug in &opts.loai {
+        let started = chrono::Utc::now();
+        let errors_before = st.errors.len();
+        // Chỉ được dừng sớm khi loại này từng thu đủ một lần; nếu chưa, phải đi hết để không sót trang cũ.
+        let key = match &opts.url_filter {
+            Some(flt) => format!("{slug}#{flt}"),
+            None => slug.to_string(),
+        };
+        let prev_complete = manifest
+            .sources
+            .get(SOURCE)
+            .and_then(|m| m.get(&key))
+            .is_some_and(|e| e.complete);
+        let complete = crawl_loai(f, store, opts, slug, !opts.full && prev_complete, &mut st)?;
+        let ten = LOAI
+            .iter()
+            .find(|(s, _)| s == slug)
+            .map(|(_, t)| t.to_string())
+            .unwrap_or_default();
+        let entry = manifest
+            .sources
+            .entry(SOURCE.to_string())
+            .or_default()
+            .entry(key)
+            .or_default();
+        entry.ten = ten;
+        entry.filter = opts.url_filter.clone();
+        entry.last_run = Some(started);
+        let ok = complete && st.errors.len() == errors_before;
+        if ok {
+            entry.checked_at = Some(started);
+        }
+        entry.complete = entry.complete || ok;
+        store.save_manifest(manifest)?;
+        if opts.limit.is_some_and(|l| st.new_docs >= l) {
+            break;
+        }
+    }
+    Ok(st)
+}
+
+/// Trả về true nếu đã đi tới phần dữ liệu cũ (hoặc hết danh sách).
+fn crawl_loai(
+    f: &mut Fetcher,
+    store: &Store,
+    opts: &CrawlOpts,
+    slug: &str,
+    stop_early: bool,
+    st: &mut CrawlStats,
+) -> Result<bool> {
+    let first = f
+        .get_text(&list_url(slug, 1))
+        .with_context(|| format!("tải danh sách {slug}"))?;
+    let total = parse_total_pages(&first).unwrap_or(1);
+    let last = opts.max_pages.map(|m| m.min(total)).unwrap_or(total);
+    eprintln!("== {slug}: {total} trang danh sách, đọc tới trang {last}");
+    let mut html = first;
+    for page in 1..=last {
+        if page > 1 {
+            html = match f.get_text(&list_url(slug, page)) {
+                Ok(h) => h,
+                Err(e) => {
+                    st.errors.push(format!("{slug} trang {page}: {e:#}"));
+                    continue;
+                }
+            };
+        }
+        let all = parse_list(&html);
+        if all.is_empty() {
+            return Ok(true);
+        }
+        let items: Vec<_> = match &opts.url_filter {
+            Some(flt) => all
+                .into_iter()
+                .filter(|(p, _)| p.contains(flt.as_str()))
+                .collect(),
+            None => all,
+        };
+        let mut new_on_page = 0;
+        let items_empty = items.is_empty();
+        for (path, id) in items {
+            if store.has_raw(SOURCE, &id) {
+                st.skipped += 1;
+                continue;
+            }
+            if opts.limit.is_some_and(|l| st.new_docs >= l) {
+                return Ok(false);
+            }
+            match fetch_doc(f, store, &path, &id, opts.with_pdf) {
+                Ok(label) => {
+                    st.new_docs += 1;
+                    new_on_page += 1;
+                    eprintln!("  + [{}] {label}", st.new_docs);
+                }
+                Err(e) => {
+                    eprintln!("  x {path}: {e:#}");
+                    st.errors.push(format!("{path}: {e:#}"));
+                }
+            }
+        }
+        if stop_early && new_on_page == 0 && !items_empty {
+            eprintln!("  (trang {page} không có văn bản mới, dừng {slug})");
+            return Ok(true);
+        }
+    }
+    Ok(last == total)
+}
+
+fn fetch_doc(
+    f: &mut Fetcher,
+    store: &Store,
+    path: &str,
+    id: &str,
+    with_pdf: bool,
+) -> Result<String> {
+    let url = format!("{BASE}{path}");
+    let page = f.get(&url)?;
+    let fetched_at = chrono::Utc::now();
+    let html = String::from_utf8_lossy(&page.body).into_owned();
+    let d = parse_detail(&html);
+    if d.attrs.is_empty() {
+        return Err(anyhow!(
+            "không đọc được thuộc tính văn bản (trang đổi cấu trúc?)"
+        ));
+    }
+    let mut files = Vec::new();
+    for (name, furl) in &d.downloads {
+        let lower = name.to_lowercase();
+        let keep = lower.ends_with(".docx")
+            || lower.ends_with(".doc")
+            || (with_pdf && lower.ends_with(".pdf"));
+        if !keep {
+            files.push(FileRef {
+                name: name.clone(),
+                url: furl.clone(),
+                ..Default::default()
+            });
+            continue;
+        }
+        let r = f.get(furl).with_context(|| format!("tải {name}"))?;
+        let local = store.write_raw_file(SOURCE, id, name, &r.body)?;
+        files.push(FileRef {
+            name: name.clone(),
+            url: furl.clone(),
+            path: Some(local),
+            sha256: Some(sha256_hex(&r.body)),
+            bytes: Some(r.body.len() as u64),
+            content_type: Some(r.content_type),
+        });
+    }
+    let label = format!(
+        "{} {}",
+        d.attrs.get("Loại văn bản").cloned().unwrap_or_default(),
+        d.attrs.get("Số, ký hiệu").cloned().unwrap_or_default()
+    );
+    let meta = RawMeta {
+        source: SOURCE.into(),
+        id: id.into(),
+        url,
+        fetched_at,
+        page_sha256: sha256_hex(&page.body),
+        attrs: d.attrs,
+        cong_bao_url: d.cong_bao_url,
+        cong_bao_title: d.cong_bao_title,
+        files,
+    };
+    store.write_raw_meta(&meta)?;
+    Ok(label)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn list_and_detail() {
+        let list = r#"<a href="/van-ban/luat-so-24-2026-qh16-470458.htm">x</a>
+            <a href="/van-ban/luat-so-24-2026-qh16-470458.htm#print">p</a>
+            <a href="/van-ban/luat-so-23-2026-qh16-470457.htm">y</a> var totalPageSodo = 35;"#;
+        assert_eq!(parse_list(list).len(), 2);
+        assert_eq!(parse_total_pages(list), Some(35));
+
+        let html = r#"<div class="popup__detail--thuoctinh"><div class="row"><span class="name"> Số, ký hiệu </span>
+            <div class="value"><span class="child-value"> 24/2026/QH16 </span></div></div>
+            <div class="row"><span class="name">Cơ quan ban hành</span><div class="value">QU&#x1ED0;C H&#x1ED8;I </div></div>
+            <div class="row"><span class="name">Công báo</span><div class="value"><a href="/cong-bao/519-47470.htm" title="Công báo số 519 ngày 2026-09-22">519</a></div></div></div>
+            <a href="https://g7.cdnchinhphu.vn/api/download/stream?Url=abc~~&amp;file_name=2026_519_24%2f2026%2fQH16.docx">t</a>"#;
+        let d = parse_detail(html);
+        assert_eq!(d.attrs["Số, ký hiệu"], "24/2026/QH16");
+        assert_eq!(d.attrs["Cơ quan ban hành"], "QUỐC HỘI");
+        assert_eq!(
+            d.cong_bao_url.as_deref(),
+            Some("https://congbao.chinhphu.vn/cong-bao/519-47470.htm")
+        );
+        assert_eq!(d.downloads[0].0, "2026_519_24/2026/QH16.docx");
+        assert_eq!(loai_slug("luat").unwrap(), "luat-l13");
+    }
+}

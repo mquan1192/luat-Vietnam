@@ -1,0 +1,10 @@
+[Unit]
+Description=Chạy cập nhật kho văn bản mỗi ngày lúc 02:30
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
