@@ -90,6 +90,22 @@ fn search_and_render() {
         .search
         .search("thời hạn sử dụng đất", None, None, 0, 10)
         .unwrap();
+    // Trang chủ: sáu mục tổng quan dựng từ danh mục.
+    let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
+    let page = html::home_at(&app, today);
+    for must in [
+        "Sắp có hiệu lực",
+        "Bắt đầu từ đâu",
+        "Thang văn bản pháp luật",
+        r#"data-y="2024" data-n="1""#,
+        "Danh sách văn bản",
+        "Nguồn của kho",
+        r#"href="/luat/danh-muc?loai=Lu%E1%BA%ADt""#,
+    ] {
+        assert!(page.contains(must), "trang chủ thiếu: {must}");
+    }
+    assert!(page.contains("không có văn bản nào đang chờ ngày có hiệu lực"));
+
     // Danh mục: tìm không dấu theo tên, đếm rõ số văn bản, bảng và bộ lọc gỡ được.
     let dm = |q: &str, kieu: &str| {
         html::danh_muc(

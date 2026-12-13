@@ -103,6 +103,7 @@ cargo build --release
   --goc-base https://goc.example.com                                    # chạy sau reverse proxy, link bản gốc về R2
 ```
 
+- Trang chủ là trang tổng quan: văn bản sắp có hiệu lực kèm số ngày còn lại, sáu lối vào, thang văn bản pháp luật (Điều 4 Luật Ban hành văn bản quy phạm pháp luật), dòng thời gian ban hành theo năm, danh sách văn bản theo nhóm và số văn bản theo từng nguồn. Số liệu tính từ `data/catalog.json` mỗi lần dựng trang.
 - Danh mục (`/danh-muc`): hiện rõ số văn bản đang có và số khớp bộ lọc; tìm theo tên hoặc số hiệu (có dấu, không dấu), lọc theo loại (kèm số đếm) và năm, sắp xếp, xem dạng thẻ hoặc bảng, 20 / 50 / 100 văn bản mỗi trang; phân trang đánh số và ô nhảy tới trang. Mọi lựa chọn nằm trên URL nên gửi liên kết cho người khác được.
 - Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
 - Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
