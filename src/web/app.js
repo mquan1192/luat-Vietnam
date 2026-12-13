@@ -5,6 +5,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const still = matchMedia('(prefers-reduced-motion: reduce)');
+  d.classList.add('js');
 
   /* Sáng tối theo giờ máy người xem: sáng từ 06:00, tối từ 18:00. Nút đổi vòng: theo giờ, sáng, tối. */
   const MODE = { auto: 'Theo giờ', light: 'Sáng', dark: 'Tối' };
@@ -46,6 +47,37 @@
     hero.style.setProperty('--mx', e.clientX - r.left + 'px');
     hero.style.setProperty('--my', e.clientY - r.top + 'px');
   });
+
+  /* Ánh sáng trên tấm kính đi theo con trỏ (gộp theo khung hình để nhẹ máy) */
+  const GLASS = '.hit,.box,.toc,.filters,.empty,.facts>div,.chip,.pager a';
+  let glEl = null, glX = 0, glY = 0, glRaf = 0;
+  if (matchMedia('(hover:hover)').matches) document.addEventListener('pointermove', e => {
+    const el = e.target.closest && e.target.closest(GLASS);
+    if (glEl && glEl !== el) { glEl.style.removeProperty('--px'); glEl.style.removeProperty('--py'); }
+    glEl = el; glX = e.clientX; glY = e.clientY;
+    if (el && !glRaf) glRaf = requestAnimationFrame(() => {
+      glRaf = 0; if (!glEl) return;
+      const r = glEl.getBoundingClientRect();
+      glEl.style.setProperty('--px', glX - r.left + 'px'); glEl.style.setProperty('--py', glY - r.top + 'px');
+    });
+  }, { passive: true });
+
+  /* Hiện dần khi cuộn tới: vạch vàng dưới tiêu đề mục, thẻ số liệu, nhãn loại văn bản */
+  const rv = $$('h2.sec,.facts,.chips');
+  for (const c of $$('.chips')) $$('.chip', c).forEach((x, i) => x.style.setProperty('--i', i));
+  if ('IntersectionObserver' in window) {
+    const ro = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('seen'); ro.unobserve(e.target); } }, { rootMargin: '0px 0px -8% 0px' });
+    for (const el of rv) ro.observe(el);
+  } else for (const el of rv) el.classList.add('seen');
+
+  /* Nút lên đầu trang */
+  const up = $('.totop');
+  if (up) {
+    up.hidden = false;
+    const tog = () => up.classList.toggle('show', scrollY > 600);
+    addEventListener('scroll', tog, { passive: true }); tog();
+    up.addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' }); });
+  }
 
   /* Nút tìm báo đang gửi */
   for (const f of $$('form.q')) f.addEventListener('submit', () => { const b = $('.btn', f); if (b) b.classList.add('busy'); });
