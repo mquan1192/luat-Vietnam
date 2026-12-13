@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29470",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-29470.htm",
+  "fetched_at": "2026-12-13T06:00:50.117132902Z",
+  "page_sha256": "4dbf96aeaeb88e30507fca1b1ac77cc445c64a90d9a8332bf7374c4dfb932fdd",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật đầu tư"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-29469.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2019-08-30",
+  "files": [
+    {
+      "name": "2019_663 + 664_08-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmvs1eISb9Z08gkqvG8JTUNbvMzLQ9_nPhht9QgCvwa6I6PFgdo9KHrCq1AaNN9PTfyaRCnlqiEYurZ8Qi9cSMw~~&file_name=2019_663+%2b+664_08-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_663 + 664_08-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmvs1eISb9Z08gkqvG8JTUATqumerP1V7rPigwYuFbYGRjaRv643LMyo0lcTyiHO7M59jUp3kpHApcMeWHg0bXQ~~&file_name=2019_663+%2b+664_08-VBHN-VPQH.doc",
+      "path": "raw/congbao/29470/2019_663---664_08-VBHN-VPQH.doc",
+      "sha256": "9e32a17e4e3b07ed20a528cfc873ebfe590ac9f279d3edbc1921598bd9dcf431",
+      "bytes": 1458176,
+      "content_type": "application/msword"
+    }
+  ]
+}

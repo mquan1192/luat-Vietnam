@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468930",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-468930.htm",
+  "fetched_at": "2026-12-13T05:42:39.234912131Z",
+  "page_sha256": "84d9d9700abc71ab9e612c758845a76d23b956b9443d66306eae8129214e4ce0",
+  "attrs": {
+    "Công báo": "116",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "01/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bưu chính"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/116-47015.htm",
+  "cong_bao_title": "Công báo số 116 ngày 2026-02-20",
+  "files": [
+    {
+      "name": "2026_116_01/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwXp_G8Cj2Ii6wVn26mUSyBd2uD29WX2ToDDCK0-qXc8PrSRcxaLDfsCNb4ar25bhk&file_name=2026_116_01%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468930/2026_116_01-VBHN-VPQH.docx",
+      "sha256": "0407ad4c4314f8180f6ab0fee216fbcc44add1bfc09a933d4a1471ca1c3e6b1f",
+      "bytes": 67477,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_116_01/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izww2HqVj0-P8Y4CQatuQv1q5a8CSxeuTFoIqoaxi2fZLphSnTvnEftbhaHpduBUjcIivHgulxV0u4HGf0Qzh1k2w~~&file_name=2026_116_01%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

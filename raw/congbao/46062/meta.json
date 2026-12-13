@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46062",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-122-vbhn-vpqh-46062.htm",
+  "fetched_at": "2026-12-13T05:44:54.772466831Z",
+  "page_sha256": "63a5525a689d2a7f0074ec005f7566a31716bdc6eaaf3d1c5a16adfab463eb0d",
+  "attrs": {
+    "Công báo": "1303 + 1304",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "122/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hòa giải, đối thoại tại Tòa án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1303-1304-46060.htm",
+  "cong_bao_title": "Công báo số 1303 + 1304 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1303 + 1304_122-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfqFhmwoVGdiUp8ZObgZ0iIawHroc7W4HrYJhpYCkaysCYK6iT9Oqa8QbNK_Aa2bo9TQTZnNesHw1wcBQaPtYMQ~~&file_name=2025_1303+%2b+1304_122-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1303 + 1304_122-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz2YFrFI-gUhKg89BlfYfwf3kMCCM8Nkcbh10O-h77ls5hD16KWcpibn5o4TjXxrDSZ2zrKB7WA0WIRtl67MiZw~~&file_name=2025_1303+%2b+1304_122-VBHN-VPQH.doc",
+      "path": "raw/congbao/46062/2025_1303---1304_122-VBHN-VPQH.doc",
+      "sha256": "970c38a590efb9b67bf79c0defa5b71e6d9fc97901a391b64e0491a47c986560",
+      "bytes": 262656,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27022",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-27022.htm",
+  "fetched_at": "2026-12-13T06:03:06.605337053Z",
+  "page_sha256": "4cef13b6c108d1ae2e808a1b7c1c68ccdf54c840a3d2479efc1d2fa473e243eb",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-27015.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2018-08-05",
+  "files": [
+    {
+      "name": "2018_835 + 836_11-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhy7rLTR1b8DLOzUUYjsHVrKgOo_ebcnpXji9uPL9bTy7y07kxg6lJU6gNsyCBxpUfwB1d8eVe9Z7af5JsehNpQ~~&file_name=2018_835+%2b+836_11-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_835 + 836_11-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhy7rLTR1b8DLOzUUYjsHVsG3XccE0OsI85UctbMYknEeZIjh7PbsnqTNi2QJBAncAlN3YaSvc6zZK6-gf70e0g~~&file_name=2018_835+%2b+836_11-VBHN-VPQH.doc",
+      "path": "raw/congbao/27022/2018_835---836_11-VBHN-VPQH.doc",
+      "sha256": "e4fa0909a3f59075bd47a3bf788dc03b9a0a7be507fdbf1c8a0ef4dfff35166d",
+      "bytes": 734720,
+      "content_type": "application/msword"
+    }
+  ]
+}

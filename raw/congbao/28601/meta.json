@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28601",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-49-vbhn-vpqh-28601.htm",
+  "fetched_at": "2026-12-13T06:01:24.540707849Z",
+  "page_sha256": "add435cf8b98767feb9dcb864f56c4e010c95afc1e3a71bc3d14934314142251",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "49/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch đô thị"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_301 + 302_49-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73ryMzeCiuhD0W0pdDxf4Nch3xeJHbd4297eNez_zwgCjw8qMwS1WOHf0ln1vS4-xmfDOlBGUeEAedM0zZOl7g~~&file_name=2019_301+%2b+302_49-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_301 + 302_49-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73ryMzeCiuhD0W0pdDxf4PgIRXuycBcyEBBmKhRflhZLbJOM8YZkiDYLhwB0EdyehhfSgrARe8MFqhE4bM5IYg~~&file_name=2019_301+%2b+302_49-VBHN-VPQH.doc",
+      "path": "raw/congbao/28601/2019_301---302_49-VBHN-VPQH.doc",
+      "sha256": "e91ec8b09c2b018b0ae73284df7ce6042646b2f6334f7c39b2b9eaf494897de0",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

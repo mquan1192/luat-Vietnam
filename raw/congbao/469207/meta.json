@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469207",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-77-vbhn-vpqh-469207.htm",
+  "fetched_at": "2026-12-13T05:39:56.244349016Z",
+  "page_sha256": "90345a557589799138b47766096ace1a42019f43ded4dd1f46868c78ede742cc",
+  "attrs": {
+    "Công báo": "202",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "77/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đê điều"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/202-47118.htm",
+  "cong_bao_title": "Công báo số 202 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_202_77/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuAOZg9s3EqrLK3gHHCnxCiajrMHZAYwWW_BQau-ny2Nu1Xf8nXujoVqvByfkotsckQ~~&file_name=2026_202_77%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469207/2026_202_77-VBHN-VPQH.docx",
+      "sha256": "66b980c3056b9965cda6f72eecec84b4dece2fd77d277a610249af520c44ec34",
+      "bytes": 85970,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_202_77/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuCH749CsG5-JrkdOABZXdCFuZoX0ry5ifmwtX0EMomwnz5PBhkRgmXiEeOXnhA1iGw~~&file_name=2026_202_77%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

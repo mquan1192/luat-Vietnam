@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32682",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-66-2020-qh14-32682.htm",
+  "fetched_at": "2026-12-13T05:31:20.123514386Z",
+  "page_sha256": "cd9191b4ce7cfe2a5151bec8724318cb3e0b03b8758802cb54df29e2c3edcbde",
+  "attrs": {
+    "Công báo": "1179 + 1180",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "66/2020/QH14",
+    "Trích yếu": "luật Biên phòng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1179-1180-32680.htm",
+  "cong_bao_title": "Công báo số 1179 + 1180 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1179 + 1180_66-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7QHf77-F9_Pulpz-unfEEfF2jOZLyfQ56qaKlmoVqvqeD-_UcxUgNUjtYjTQkTEpB6JuFwoioT_bNlrg0gT4w~~&file_name=2020_1179+%2b+1180_66-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1179 + 1180_66-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7QHf77-F9_Pulpz-unfEOZED5XOYvLfafuOUDxjxApqLh1KmIPbkCrxxEHhrUsCevza1iZ_7v2HxvuS4FaglQ~~&file_name=2020_1179+%2b+1180_66-2020-QH14.doc",
+      "path": "raw/congbao/32682/2020_1179---1180_66-2020-QH14.doc",
+      "sha256": "2bb81afc4becbb1056f27cad8c51a413e448b90503386a3c5f25f1fa30b8c212",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

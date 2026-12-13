@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28585",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-38-vbhn-vpqh-28585.htm",
+  "fetched_at": "2026-12-13T06:01:42.323188495Z",
+  "page_sha256": "e7923b2c9ac83f6b7e083f6c3d3a7ab1073c3fc956a36625153e8b717457fe06",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "38/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-28583.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2019-03-11",
+  "files": [
+    {
+      "name": "2019_293 + 294_38-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqR8uwOt4g0-Bn6QzQyXbrMU1NMBL6zymGqO4Ih6f5uN2d7znsAdtLkCTpmYzTR3qgaJjPNR7OOQvDwf5F0xpxw~~&file_name=2019_293+%2b+294_38-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_293 + 294_38-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqR8uwOt4g0-Bn6QzQyXbrE7BPVf8TmHYRyxY68vQm9NlfC3LQgmZ1fNKa8QvQs7cbMhXOWrwOoNDFAWI7k4NTw~~&file_name=2019_293+%2b+294_38-VBHN-VPQH.doc",
+      "path": "raw/congbao/28585/2019_293---294_38-VBHN-VPQH.doc",
+      "sha256": "20aa74434054bd7acafc106d2261b1673280ad3d2a0493ac4526a701a6ea7027",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

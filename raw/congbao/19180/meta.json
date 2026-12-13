@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19180",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2016-tt-btc-19180.htm",
+  "fetched_at": "2026-12-13T05:36:34.691694975Z",
+  "page_sha256": "78b48567fec9e63d57fdcc32c22a2cc4ca5bf42889ad5f77dedbb9cdf3379918",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/02/2016",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "21/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về khai thuế giá trị gia tăng và ưu đãi thuế thu nhập doanh nghiệp theo quy định tại Nghị định số 111/2015/NĐ-CP ngày 03/11/2015 của Chính phủ về phát triển công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-19175.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2016-03-12",
+  "files": [
+    {
+      "name": "21_2016_TT-BTC(13724).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfJjiBTOdR6vHAaJ-tjyVxj5P4BtgHCvDB8WM3PzJZsspuOKqgGo1n1DLTdlNSjik&file_name=21_2016_TT-BTC(13724).pdf",
+      "path": "raw/congbao/19180/21_2016_TT-BTC-13724-.pdf",
+      "sha256": "5b7d06625a0fc4fb8ef89dadc164fd36971c55ac80a2ebaab4feaa934c6398b7",
+      "bytes": 3194524,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15604",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-66-2014-qh13-15604.htm",
+  "fetched_at": "2026-12-13T05:35:45.575811967Z",
+  "page_sha256": "7412ebb04e4cf0452d9be2ef4680cd50f689b25d483e4e65d26cb6c4d78287f9",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "66/2014/QH13",
+    "Trích yếu": "Luật kinh doanh bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-15602.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1171+1172-66_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc1TvrjHFA_T0do8lfQ0xrFbTOO8zKTTzO0MOm1SObglcUSLF_PE5T0KxcoaAs4kRAyAeyXCUbXad8bf0IQ1-UA~~&file_name=2014_1171%2b1172-66_2014_QH13.pdf",
+      "path": "raw/congbao/15604/2014_1171-1172-66_2014_QH13.pdf",
+      "sha256": "470fbd180a90812678d4ecdb1423b68119dc172a296a8c86b38c862b3d958ecc",
+      "bytes": 618226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

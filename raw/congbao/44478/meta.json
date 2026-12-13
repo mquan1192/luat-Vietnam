@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44478",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-44478.htm",
+  "fetched_at": "2026-12-13T05:48:46.674878508Z",
+  "page_sha256": "64f7806361af27f721c4c7edfb11d92ab6ffbfb922d166fb705c2f7862e85948",
+  "attrs": {
+    "Công báo": "549 + 550",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "34/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủ đô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-550-44477.htm",
+  "cong_bao_title": "Công báo số 549 + 550 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_549 + 550_34-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBHGYn8Do_0n1Qc60C-hbb9SQ_IznxK7q9zy9iRWBUsUMcI4fmt0vniy4zHbmyNhLdqMIWyk7ZIkU6nbkF-BPxA~~&file_name=2025_549+%2b+550_34-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_549 + 550_34-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBHGYn8Do_0n1Qc60C-hbb5Zs1fywZOmmRIMFAsqIpc-BG6uAmbhqWNzSVa1V2Ad5PQxYbitcnulMcLcrsrwxKw~~&file_name=2025_549+%2b+550_34-VBHN-VPQH.doc",
+      "path": "raw/congbao/44478/2025_549---550_34-VBHN-VPQH.doc",
+      "sha256": "4f589d11cc547b6d32097132dc75506eed35f1048104e2b87e52e404249277cd",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

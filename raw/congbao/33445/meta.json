@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33445",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-vpqh-33445.htm",
+  "fetched_at": "2026-12-13T05:57:43.089784780Z",
+  "page_sha256": "5f5fd54338341f7e549186d24b5e24b5ed51cdf3dd396d70a169de2f75bc8c60",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "29/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủ đô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-33440.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2021-03-25",
+  "files": [
+    {
+      "name": "2021_469 + 470_29-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBmFPjjLx-25IjLVPNhlXQfEkltbQAdkuq4TVINDvFtAUUDOzgWT9PZ_-B_U78bQWY8QuiqPwx3De0QbylxISUA~~&file_name=2021_469+%2b+470_29-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_469 + 470_29-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBmFPjjLx-25IjLVPNhlXQVTaCTUVANklUtzi_rq985Q3Whs7A0ZUtucMfjvyL5fwr01Qeyl_EzW1Sri75bSPlg~~&file_name=2021_469+%2b+470_29-VBHN-VPQH.doc",
+      "path": "raw/congbao/33445/2021_469---470_29-VBHN-VPQH.doc",
+      "sha256": "461bb5980ed15f05063c148b462cac6e2a86c2d324f40c421150c047ee0a3ea8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

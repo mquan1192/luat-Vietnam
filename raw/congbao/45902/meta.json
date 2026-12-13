@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45902",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-85-vbhn-vpqh-45902.htm",
+  "fetched_at": "2026-12-13T05:46:28.115276075Z",
+  "page_sha256": "fe012bfff79c64b1e4cb1685411a00623192bec65884f63c6be6ae228015e150",
+  "attrs": {
+    "Công báo": "1121 + 1122",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "85/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-45898.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2025-09-02",
+  "files": [
+    {
+      "name": "2025_1121 + 1122_85-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuUkmG9IcjYA2PXG-WJyrlURX8zuNKB3X0VqygdurK7Ad3wzyt1uQpn3q5tmjV8puYPp-w1jq4MoM4BM8trBTHQ~~&file_name=2025_1121+%2b+1122_85-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1121 + 1122_85-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuUkmG9IcjYA2PXG-WJyrlSUilH9W7DNitZ066D1v5UwhM_XggFHaM4jQXsEUGannrFl4ImfPIP6gXfjdvB4kGg~~&file_name=2025_1121+%2b+1122_85-VBHN-VPQH.doc",
+      "path": "raw/congbao/45902/2025_1121---1122_85-VBHN-VPQH.doc",
+      "sha256": "ee80d9069f7b35f97ea0ba5549d08b57ed875ddaa775e8f2e541949f06f95f78",
+      "bytes": 810496,
+      "content_type": "application/msword"
+    }
+  ]
+}

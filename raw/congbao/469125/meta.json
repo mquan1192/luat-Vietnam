@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469125",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-40-vbhn-vpqh-469125.htm",
+  "fetched_at": "2026-12-13T05:41:14.215465498Z",
+  "page_sha256": "49c1ac496671deac28089887760009fdd21b856176add892de9d672d477adc54",
+  "attrs": {
+    "Công báo": "172",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "40/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm y tế"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/172-47087.htm",
+  "cong_bao_title": "Công báo số 172 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_172_40/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JsgDjdyWr4xiUfjATzgX5pQVBOuEJc_rxfWFn2TYLXwb7lN09U0Uk-00MC7QDAdaYQ~~&file_name=2026_172_40%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469125/2026_172_40-VBHN-VPQH.docx",
+      "sha256": "30e6f945327e32a6de028564a543fdd91d26676bcb255a1b3cc36fd1969fb1e6",
+      "bytes": 121522,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_172_40/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6Jrc8eraap7RvnHbM9FwNp2rdd7VXTMDI8NX-J4JEsSqEWFM5b8fRa9cnAuwxzkpGDQ~~&file_name=2026_172_40%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

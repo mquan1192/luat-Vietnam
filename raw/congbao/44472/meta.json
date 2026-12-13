@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44472",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-44472.htm",
+  "fetched_at": "2026-12-13T05:48:59.705959163Z",
+  "page_sha256": "a2077357938beb4d21b9ee9ce396715dfe1e46ca3a6d81824c58539aa1cf4b30",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "26/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-44469.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_543 + 544_26-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyeucHVaNhwZ5oAEvYgTaAoDYBV12dvRrHU9E1pvaHzYd5utjSJNFe_URUhlznMytKES7gkCn-n5QycBF8WDBMg~~&file_name=2025_543+%2b+544_26-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_543 + 544_26-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyeucHVaNhwZ5oAEvYgTaAufvukD0UnRiBzEN_84mViUbFkoqcalmD-F9d-zh3A5iaZQzpmqbXY3O7uqQGUPH5w~~&file_name=2025_543+%2b+544_26-VBHN-VPQH.doc",
+      "path": "raw/congbao/44472/2025_543---544_26-VBHN-VPQH.doc",
+      "sha256": "9342a9ebe5068aeebe0bdb89468829ad530e5db06010bd64b0e894fc48dba849",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

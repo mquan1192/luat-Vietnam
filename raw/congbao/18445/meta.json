@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18445",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-99-2015-qh13-18445.htm",
+  "fetched_at": "2026-12-13T05:34:20.746499130Z",
+  "page_sha256": "fe889bf630ad22e66d240a878a4195a038c114c84321be1152bd435bdfa482c7",
+  "attrs": {
+    "Công báo": "1263+1264",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "99/2015/QH13",
+    "Trích yếu": "Luật tổ chức cơ quan điều tra hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12631264-18441.htm",
+  "cong_bao_title": "Công báo số 1263+1264 ngày 2015-12-31",
+  "files": [
+    {
+      "name": "99_2015_QH13(13067).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsdQ1oXhDl_oInngUu6vyICl6UuebeYdLydd2OamjgKF0fn4QsE7ig4Iju1uwkZaN&file_name=99_2015_QH13(13067).pdf",
+      "path": "raw/congbao/18445/99_2015_QH13-13067-.pdf",
+      "sha256": "c5dc2338b86b5b037fc8b6c50a024dca3fc3a92fdf2bb5365ca24a13d36981c6",
+      "bytes": 555364,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

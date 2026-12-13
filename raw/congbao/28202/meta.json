@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28202",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-28202.htm",
+  "fetched_at": "2026-12-13T06:02:24.900383292Z",
+  "page_sha256": "23b1b40692db94071130f368797a8dcc1bca895e9a27e525601430d29747e2cb",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "44/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-28199.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_109 + 110_44-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2PtKWqhKeJVlaAF87_6_Jr9HbD9jF4Y249H4wUJnVZ2jihhURAFAwb0aruCcGjvNZ3jx83dNrjww7wF0j1Yb9A~~&file_name=2019_109+%2b+110_44-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_109 + 110_44-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2PtKWqhKeJVlaAF87_6_JplnH8nZ9uZ1rg-jj1_x2aeROi818jBdVVrW7lgzQ_5s8234mo0NDJHYrt25p5VApA~~&file_name=2019_109+%2b+110_44-VBHN-VPQH.doc",
+      "path": "raw/congbao/28202/2019_109---110_44-VBHN-VPQH.doc",
+      "sha256": "4cd29adfae4ad48390efd0c463950569c335183796f55148fc7cbd30001bd0e3",
+      "bytes": 3571712,
+      "content_type": "application/msword"
+    }
+  ]
+}

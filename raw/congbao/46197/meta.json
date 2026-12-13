@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46197",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-150-vbhn-vpqh-46197.htm",
+  "fetched_at": "2026-12-13T05:43:30.409918076Z",
+  "page_sha256": "737c0cd827712cf261aca47ca341e03e1bb235c59da65add36b039341d7f4202",
+  "attrs": {
+    "Công báo": "1373 + 1374",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Sinh Nhật Tân - Lê Quang Tùng",
+    "Số, ký hiệu": "150/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Chi phí tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1373-1374-46196.htm",
+  "cong_bao_title": "Công báo số 1373 + 1374 ngày 2025-09-23",
+  "files": [
+    {
+      "name": "2025_1373 + 1374_150-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQa3tef_BvXmb5HDukJlP-wZ9m8iKNXB9mLagGbdqOrFG6d079BJDgtjhi1a16ss6HzQC6aoL6xx0uFgt14syug~~&file_name=2025_1373+%2b+1374_150-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1373 + 1374_150-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQa3tef_BvXmb5HDukJlP-ytnP8EIJ97runmUAEuFTJ5d9JEyqzHCya9OufIuid0nkBu1KsWafdDejmURIxlD5g~~&file_name=2025_1373+%2b+1374_150-VBHN-VPQH.doc",
+      "path": "raw/congbao/46197/2025_1373---1374_150-VBHN-VPQH.doc",
+      "sha256": "090e978d7be09bdbfeb6a4525862675350f826470a2b2b219aa4e0670d86103b",
+      "bytes": 713728,
+      "content_type": "application/msword"
+    }
+  ]
+}

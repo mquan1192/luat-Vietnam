@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3083",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-3083.htm",
+  "fetched_at": "2026-12-13T06:05:34.411098663Z",
+  "page_sha256": "528da4f91a93eeadb11447d0dff0ef4062042dff65b2fff192defab00fac8042",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "11/12/2014",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-3120.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_31 + 32-12_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKn1jUcIymd-hCk-M15BCWWVAn3b9UUc6gUHs5P424_DZJQZgzyn0xsuQ2SoynSPU&file_name=2015_31+%2b+32-12_VBHN-VPQH.pdf",
+      "path": "raw/congbao/3083/2015_31---32-12_VBHN-VPQH.pdf",
+      "sha256": "1b5d686a8632f01dbd418435b71d539f98f2fdd2596f0756b49cc141a4692b0c",
+      "bytes": 1100825,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

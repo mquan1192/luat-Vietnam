@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44451",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-44451.htm",
+  "fetched_at": "2026-12-13T05:49:26.286719273Z",
+  "page_sha256": "a813600245fe7b1987195c5a961d46824fd7cad533f06fbb246715efc8c5e331",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên, Môi trường biển và Hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-44446.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_531 + 532_18-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXjWcxR3sZEBFQZPWgDLFWOGuciRm8lLffhzPjlDvVsxdQry4p_Xp4uktCBtvIetIWny8KsaJzgNqRFXJWoiNGA~~&file_name=2025_531+%2b+532_18-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_531 + 532_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXjWcxR3sZEBFQZPWgDLFWBRccUTg3yGvNWqPSj8X4ta5A0JMlRjV6Rhay_olt3ciPX6YBeq-p8asfcJM6JXCGw~~&file_name=2025_531+%2b+532_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/44451/2025_531---532_18-VBHN-VPQH.doc",
+      "sha256": "6043a32f998d657cf9d1a0756ae2ec3bb222b69436c8810c336c07c5c1fbff8e",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

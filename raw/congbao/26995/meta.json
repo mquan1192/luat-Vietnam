@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26995",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-26995.htm",
+  "fetched_at": "2026-12-13T06:03:29.052646177Z",
+  "page_sha256": "385fb759f88501291a2c2c6cb7bcce5965142f4a0b62f448d486e3c2c7ea6dd5",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-26992.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2018-08-03",
+  "files": [
+    {
+      "name": "2018_825 + 826_04-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YkqHNDZe1bL-Dcws4wR9YWYuKtMGBK9Raf9hbCfHNPzpZa1jvvJpdMyXeTSujRIndm-oCqz8skQfgRXrX-lrQ~~&file_name=2018_825+%2b+826_04-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_825 + 826_04-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YkqHNDZe1bL-Dcws4wR9a7YDv4Ytb0LI0bp70aqwh0nbAXt6DhCvN6zMggoKCaPR8nK1ElGZr_do6TGsxrnVA~~&file_name=2018_825+%2b+826_04-VBHN-VPQH.doc",
+      "path": "raw/congbao/26995/2018_825---826_04-VBHN-VPQH.doc",
+      "sha256": "b835b5f1a3e2b845f80a9e40b7d0c92f8dbc4c9ca6aff487613672fcc9a8fb99",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

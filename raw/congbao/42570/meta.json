@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42570",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-39-2024-qh15-42570.htm",
+  "fetched_at": "2026-12-13T05:29:27.983052028Z",
+  "page_sha256": "46cc15608659036df1b6e352cdd816b6218b5f0b4945b2bf3d2d98639d9bc955",
+  "attrs": {
+    "Công báo": "983 + 984 , 985 + 986",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "39/2024/QH15",
+    "Trích yếu": "luật Thủ đô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-42566.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2024-08-25",
+  "files": [
+    {
+      "name": "2024_983 + 984_39-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKhKmuFjTs77wlExod1hDZmLOetWeOH_1uGusc-AtAm1TrEIihkKSa1I2X2E1Enpm1PgSzDtYuoCGrNiiUokSQ~~&file_name=2024_983+%2b+984_39-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_983 + 984_39-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKhKmuFjTs77wlExod1hDeAlCujxX7MD7cQjm0Lgl8e3pAZueBWOnVkOOwCvNs5a__wrrqMK2GEr2E7rnRXkyg~~&file_name=2024_983+%2b+984_39-2024-QH15.doc",
+      "path": "raw/congbao/42570/2024_983---984_39-2024-QH15.doc",
+      "sha256": "291cb80efe13ed3b0e79d8ac0e2ab9f26c04083c006e3789d64e1956eda82ee0",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_985 + 986_39-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKhKmuFjTs77wlExod1hDQhtZowo1EjG_MyzayxTzc7_1pjPhE-RXdoWmKTcAAAeE66iKsFwWHnn6o7QAaZRsg~~&file_name=2024_985+%2b+986_39-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_985 + 986_39-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKhKmuFjTs77wlExod1hDcs-svRhW4dR4jz1TlcKKkM47x-hxwkYwITtCEItVGI1Hu5Ud8fgj2gGdkBd8GrwFQ~~&file_name=2024_985+%2b+986_39-2024-QH15.doc",
+      "path": "raw/congbao/42570/2024_985---986_39-2024-QH15.doc",
+      "sha256": "3ab77863eadcb2e5554cb3f8a2503c2e546e893d302351207465c07c92e68f78",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

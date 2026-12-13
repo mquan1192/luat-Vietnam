@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46016",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-100-vbhn-vpqh-46016.htm",
+  "fetched_at": "2026-12-13T05:45:44.948843159Z",
+  "page_sha256": "b2af0f21ea8f1fef2d35a849f37dc64d7c9c235ebf7dbb651b2d3b5c631fc2df",
+  "attrs": {
+    "Công báo": "1267 + 1268",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "100/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ bí mật nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1267-1268-46015.htm",
+  "cong_bao_title": "Công báo số 1267 + 1268 ngày 2025-09-10",
+  "files": [
+    {
+      "name": "2025_1267 + 1268_100-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHkTBh8pPm4zbZLLtlePLpmIvsfJSVlSiledPjD9LW975cJ2dG6BJAu2fZsB7I7uSOAQHDFCt98SF45spDBCqHw~~&file_name=2025_1267+%2b+1268_100-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1267 + 1268_100-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHkTBh8pPm4zbZLLtlePLpt7iS6fSjwXXLrPQ8WrEN8ibr4wWOJRmC-VQc7KHOtv9OFRzPxwmOuX7p203ZVG6zA~~&file_name=2025_1267+%2b+1268_100-VBHN-VPQH.doc",
+      "path": "raw/congbao/46016/2025_1267---1268_100-VBHN-VPQH.doc",
+      "sha256": "406bd1163c77f866ac36b24380a6b4c1075807b6fc686e0acb4ccc9c3dd74527",
+      "bytes": 573952,
+      "content_type": "application/msword"
+    }
+  ]
+}

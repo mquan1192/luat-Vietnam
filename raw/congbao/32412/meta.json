@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32412",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-32412.htm",
+  "fetched_at": "2026-12-13T05:58:06.677984273Z",
+  "page_sha256": "7635d55f4c2ab41dcd02fbe136210b0036e8ee6dc7459259c415815e00eba01c",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "19/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-32409.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2020-11-14",
+  "files": [
+    {
+      "name": "2020_1073 + 1074_19-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5uSLY8YTXVlBYpPF0kLwsQi4OjRSnEq7qVDyP9aqcPm8ztDO4Lm37SVdw_wpWRWuYL_talkGchWsAs7fOBCtzw~~&file_name=2020_1073+%2b+1074_19-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1073 + 1074_19-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5uSLY8YTXVlBYpPF0kLwsXaB5Ur_TDkEHm0d4FXLrsUmHG_kgzPMFPHm_jhb-Oi7BVcFvT691xaVoTHYm-wx-w~~&file_name=2020_1073+%2b+1074_19-VBHN-VPQH.doc",
+      "path": "raw/congbao/32412/2020_1073---1074_19-VBHN-VPQH.doc",
+      "sha256": "97ad3a4fa7085c63857e38e6cc1026ee6f8a34a79aaf8655f4dcad7a494a6820",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

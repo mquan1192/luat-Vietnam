@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45875",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-73-vbhn-vpqh-45875.htm",
+  "fetched_at": "2026-12-13T05:46:47.592250215Z",
+  "page_sha256": "6be8e287d85ea2bd0ec2f254a07741eab9200e7a7e2249b2159b404e12a9a6ce",
+  "attrs": {
+    "Công báo": "1111 + 1112",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "73/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đo lường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1111-1112-45872.htm",
+  "cong_bao_title": "Công báo số 1111 + 1112 ngày 2025-08-31",
+  "files": [
+    {
+      "name": "2025_1111 + 1112_73-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1VAaI8QlinLA9XftrHfegrlxU9hVHJ29NWmLkflTPpuT5LtInmOcznmxjelYMy5qCvS0BeK4iaQ0Q2d75uY8TA~~&file_name=2025_1111+%2b+1112_73-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1111 + 1112_73-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1VAaI8QlinLA9XftrHfegrLD5wnUsW5yfI72pNc-htsJ6rfjVUZIjkAxokos2iXLP8aNejAMqDlz_RF8enSmLA~~&file_name=2025_1111+%2b+1112_73-VBHN-VPQH.doc",
+      "path": "raw/congbao/45875/2025_1111---1112_73-VBHN-VPQH.doc",
+      "sha256": "ecacd9a14d8637ad0edf84cac8c70802d8bf435ec5d1b7a80fa328a29565a07e",
+      "bytes": 692736,
+      "content_type": "application/msword"
+    }
+  ]
+}

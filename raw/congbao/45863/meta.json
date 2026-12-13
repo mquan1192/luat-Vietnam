@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45863",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-72-vbhn-vpqh-45863.htm",
+  "fetched_at": "2026-12-13T05:47:00.596487079Z",
+  "page_sha256": "4620cfdbf6da3df6f1afcfa49bb6b30c1afdff19a924466b9a82cd0bb42ba6a2",
+  "attrs": {
+    "Công báo": "1103 + 1104",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "72/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1103-1104-45862.htm",
+  "cong_bao_title": "Công báo số 1103 + 1104 ngày 2025-08-31",
+  "files": [
+    {
+      "name": "2025_1103 + 1104_72-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5ZUAnn6e5-Uhv1HQmhnSCDTfFV2EDZ3JqkphuVE8c00khwSWBb1NeDHCM0EmV3xT24M0nwtOivGEI-WAp5gHoQ~~&file_name=2025_1103+%2b+1104_72-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1103 + 1104_72-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5ZUAnn6e5-Uhv1HQmhnSCPVKw5CEaP8NP0nQAJu3ZOeUPVrMN10y8vtgM8qic5iTNy5xsx2uOLLWp1tG3P45iw~~&file_name=2025_1103+%2b+1104_72-VBHN-VPQH.doc",
+      "path": "raw/congbao/45863/2025_1103---1104_72-VBHN-VPQH.doc",
+      "sha256": "d1fbf387ef1dfe2a1609cf8d911df90e999bb40fc9e1d38b8b6ffcc331fd4548",
+      "bytes": 1039360,
+      "content_type": "application/msword"
+    }
+  ]
+}

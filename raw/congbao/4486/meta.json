@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4486",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-05-2011-qh13-4486.htm",
+  "fetched_at": "2026-12-13T05:37:18.753163159Z",
+  "page_sha256": "c42ca7a58becea85e12a87c0a0087b73a39b4362eef63743b395b7a07194751e",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "05/2011/QH13",
+    "Trích yếu": "Luật Cơ yếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-14495.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2012-02-19",
+  "files": [
+    {
+      "name": "2012_163 + 164-05_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH7p_5ttEJj-_0LKXZVPTSd_rrnEPOVTApXSdcYwdyIrp7olcMrNrfeirOQtCf0hm&file_name=2012_163+%2b+164-05_2011_QH13.pdf",
+      "path": "raw/congbao/4486/2012_163---164-05_2011_QH13.pdf",
+      "sha256": "be8fbb607dc20a3bac7dbaf00cb7f03e84eb03b56914439c93b64a682247b64a",
+      "bytes": 291380,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

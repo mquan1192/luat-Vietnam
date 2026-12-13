@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46184",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-143-vbhn-vpqh-46184.htm",
+  "fetched_at": "2026-12-13T05:43:45.600742030Z",
+  "page_sha256": "f586597b98c9ceeb3da305247a8bb087de65d368be6d7b8faf49d9925ef5b281",
+  "attrs": {
+    "Công báo": "1367 + 1368",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Demo - Lê Quang Tùng",
+    "Số, ký hiệu": "143/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Lực lượng dự bị động viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm",
+  "cong_bao_title": "Công báo số 1367 + 1368 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1367 + 1368_143-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcLoQ4nxt-hEgHzE-yHnu6Shjhp7wxoHZZ708EgTLN7il8OGkU6wzWoTdzlAk02ABoSmh_xsP33nNnMcIcNjWFA~~&file_name=2025_1367+%2b+1368_143-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1367 + 1368_143-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcLoQ4nxt-hEgHzE-yHnu6YzZ5GIQG8KBXkK0yAAqCIBrRHD-xPOW9eD9O3QB7mAQ-oOezIDdzMViKYQn1WLlVg~~&file_name=2025_1367+%2b+1368_143-VBHN-VPQH.doc",
+      "path": "raw/congbao/46184/2025_1367---1368_143-VBHN-VPQH.doc",
+      "sha256": "d738f19976321a01a7b5bc2a3d1e662637921bf1eb22a7f6f7942fa3c3a65c0e",
+      "bytes": 609280,
+      "content_type": "application/msword"
+    }
+  ]
+}

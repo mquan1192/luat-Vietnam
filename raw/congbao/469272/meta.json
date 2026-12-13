@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469272",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-97-vbhn-vpqh-469272.htm",
+  "fetched_at": "2026-12-13T05:39:12.237815423Z",
+  "page_sha256": "6677c2be3a51b91e271cef474ea59bf2217812370765bcbd5597518f240f9e4a",
+  "attrs": {
+    "Công báo": "225",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "97/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng thủ dân sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-47143.htm",
+  "cong_bao_title": "Công báo số 225 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_225_97/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYWwc2OOPqI9b1gPpcLJqHCiC3WOkvUYz_F2Aa9LlyC0w2LULKbULR_MBX-80XAeS9w~~&file_name=2026_225_97%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469272/2026_225_97-VBHN-VPQH.docx",
+      "sha256": "2a56e39d525221b1b35d98fba5f54b37a04f6c4438d79fc0d1bdf096df236c83",
+      "bytes": 95718,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_225_97/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYdzGcezqnmeVUNz-YFB6FkR4q9elZnJJu6pFHqLR33HPxD0eXtvJDHRhRhXmQ2IB1Q~~&file_name=2026_225_97%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

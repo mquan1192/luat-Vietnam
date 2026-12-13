@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24282",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-11-2017-qh14-24282.htm",
+  "fetched_at": "2026-12-13T05:33:36.314932978Z",
+  "page_sha256": "232dc60bbbaa81ea15718d42e3a0cee748eecd683e84b28319c2be12badbbaf6",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "11/2017/QH14",
+    "Trích yếu": "luật Trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-24280.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2017-07-27",
+  "files": [
+    {
+      "name": "2017_521 + 522_11-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpaksEZ0CijSKK9twr9Swdo9TLleFn7lD-a3YDHic0hZuKiewSDGgDs4EUuBgNO5Jn8V422fthKiq3nw0QQAlPw~~&file_name=2017_521+%2b+522_11-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_521 + 522_11-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpaksEZ0CijSKK9twr9SwdtMF5hvauRb0xzz-H-NFhbNMcm_1kYGM7TN_ExchnMCk1ENEyQxIRfqdIM3mRxmthw~~&file_name=2017_521+%2b+522_11-2017-QH14.doc",
+      "path": "raw/congbao/24282/2017_521---522_11-2017-QH14.doc",
+      "sha256": "b2f2d0e4b9743d3262eedaba5789e3de49b59cfad8b281194809207897c5fdb0",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

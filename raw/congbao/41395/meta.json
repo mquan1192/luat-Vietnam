@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41395",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-43-vbhn-vpqh-41395.htm",
+  "fetched_at": "2026-12-13T05:52:54.876937612Z",
+  "page_sha256": "edb91ccb48cc944b84b72fa795af03fdb5a0d57832b328957f24b145c9f46e11",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "43/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-41393.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2024-03-09",
+  "files": [
+    {
+      "name": "2024_393 + 394_43-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_llx_CkdPeT3h56jJGyQfoLMgcZ_MHgDtq6mSCBL7iwz1OqODmxTuCGBnqOQBMzhVbyzCXVBnnVPmZHoVkuIxQ~~&file_name=2024_393+%2b+394_43-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_393 + 394_43-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_llx_CkdPeT3h56jJGyQfk12Kh7uqF0Y91bqMZkydOkE8tf3uX-V7KkvrdxPsIaxwj8TmofA1Q-vZ-0u5jsFRw~~&file_name=2024_393+%2b+394_43-VBHN-VPQH.doc",
+      "path": "raw/congbao/41395/2024_393---394_43-VBHN-VPQH.doc",
+      "sha256": "27047c425ee786b55556b90aeb834e51648ae9f490669f8e54b4f3b36a7c687d",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

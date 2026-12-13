@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33459",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-36-vbhn-vpqh-33459.htm",
+  "fetched_at": "2026-12-13T05:57:30.058322125Z",
+  "page_sha256": "1f6f171ed8e49c8f35db00c149df9ea753aea5cee98b12ddea4f72d6c6ffbad7",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "36/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-33458.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2021-03-27",
+  "files": [
+    {
+      "name": "2021_477 + 478_36-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbZN4fzJFGpD8ndr02MVbEBiNFMe4xOxLcs9sQUgXLvIAmtpKYmlr4gjQDD13y4DUJCHrDWWjCzUxzdwcaI_RRg~~&file_name=2021_477+%2b+478_36-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_477 + 478_36-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbZN4fzJFGpD8ndr02MVbEOA6yHJGU_Eqz5chv5hicpVrVHaOc6QWJEhpQ83VCVEh9mx8UaCwFg-5fJ8djsFDVQ~~&file_name=2021_477+%2b+478_36-VBHN-VPQH.doc",
+      "path": "raw/congbao/33459/2021_477---478_36-VBHN-VPQH.doc",
+      "sha256": "b807fcc43a5e1f5ba9206651c092ea05f2dcc4f814fefcd201c240892df5a2e9",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

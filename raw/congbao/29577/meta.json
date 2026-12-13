@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29577",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-15-vbhn-vpqh-29577.htm",
+  "fetched_at": "2026-12-13T06:00:27.087585394Z",
+  "page_sha256": "3b2d2a74ea677a00b5f8ebd59462a148771d12ef0aa6df44b688fd1b2a789135",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "15/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-29573.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_729 + 730_15-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWJFJdJ0Z1E5mNJrOonNpVBBI75FeTeGhQfjCWHdZ6W3c9tPO4JklTNW7E2RSm7sN-ZGF-DXWt3MsntMOJAFA8w~~&file_name=2019_729+%2b+730_15-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_729 + 730_15-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWJFJdJ0Z1E5mNJrOonNpVAv5X2SzjLrblUmHqUaa5vRpwZaSb96fQNBgP2doP4v12MEXzXlhuwf5NG3GEbGoig~~&file_name=2019_729+%2b+730_15-VBHN-VPQH.doc",
+      "path": "raw/congbao/29577/2019_729---730_15-VBHN-VPQH.doc",
+      "sha256": "de84da11159c2e68a41b47318d6f53d7ca2f215ae1b6c2dd530f7f9a217b0189",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

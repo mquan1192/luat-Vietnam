@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469203",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-73-vbhn-vpqh-469203.htm",
+  "fetched_at": "2026-12-13T05:40:04.204370760Z",
+  "page_sha256": "d268ab910d40f72022ddda0ac5f30c5cfac1ca30f6a436fff360dd9d62243068",
+  "attrs": {
+    "Công báo": "200",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "73/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đa dạng sinh học"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/200-47116.htm",
+  "cong_bao_title": "Công báo số 200 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_200_73/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuPFT8h8RD1ZeaLQbgtu7v6u59gauQphV6zPNz1ekHl_-WzjdJVCjs2uSh_gO9HUXwQ~~&file_name=2026_200_73%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469203/2026_200_73-VBHN-VPQH.docx",
+      "sha256": "6e1ad9728f7da77c086103538a127b13657c78e3de372331eb33f361f234511d",
+      "bytes": 101659,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_200_73/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuL-CQClJIvMuDfD8w7I4eqizWbh69mnKlOvEd1wpaAKOlEqitd-2uUnimX_LVPPN4Q~~&file_name=2026_200_73%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

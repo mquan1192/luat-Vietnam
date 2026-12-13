@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46034",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-103-vbhn-vpqh-46034.htm",
+  "fetched_at": "2026-12-13T05:45:28.534975315Z",
+  "page_sha256": "7a9144c6012f514afa9fffe4a2b3b16d9aa977496e5022290d4fda388c654617",
+  "attrs": {
+    "Công báo": "1283 + 1284",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Văn Cường - Lê Quang Tùng",
+    "Số, ký hiệu": "103/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế thu nhập cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1283-1284-46032.htm",
+  "cong_bao_title": "Công báo số 1283 + 1284 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1283 + 1284_103-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQqKgW3hM6fOr7ECs8cfijJLageNmI-ohcwst9wzeJjsbXdSQHMIiqDJjx4tWJo11dYePUN_smDFN1z_Sl0xwbw~~&file_name=2025_1283+%2b+1284_103-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1283 + 1284_103-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQqKgW3hM6fOr7ECs8cfijNR4APJBzbb6ewS1dLiZefczxq3ljDTGlu5nuMAQJvygggCskxze8Qv9BLQ9PzPp4Q~~&file_name=2025_1283+%2b+1284_103-VBHN-VPQH.doc",
+      "path": "raw/congbao/46034/2025_1283---1284_103-VBHN-VPQH.doc",
+      "sha256": "d200d4d4dac6773173fb49af9744ea13c4b6b9286368d82c97fa6c7370be7494",
+      "bytes": 698880,
+      "content_type": "application/msword"
+    }
+  ]
+}

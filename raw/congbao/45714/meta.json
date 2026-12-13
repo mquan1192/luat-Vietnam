@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45714",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-45714.htm",
+  "fetched_at": "2026-12-13T05:47:40.596071508Z",
+  "page_sha256": "e5db066ce2d8cfe43479bcc3a0669c2fbd70f80213cdb4a9a5f7f5e2ba4697e0",
+  "attrs": {
+    "Công báo": "1045 + 1046",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/07/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "52/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1045-1046-45708.htm",
+  "cong_bao_title": "Công báo số 1045 + 1046 ngày 2025-08-07",
+  "files": [
+    {
+      "name": "2025_1045 + 1046_52-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI-xGq7LRrjgKxVQbVoohDmhsCbeKRpmkYiEj7IGCIPnzy0CUFvx3209wa5LDi4-WWxPQLuf_2z44MKZi6FV1GA~~&file_name=2025_1045+%2b+1046_52-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1045 + 1046_52-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnS7nic3yPVoqO4i598-klmtAnd12ghy1kfY_4qsN-y7JuYiWR7g_o2dbCn103xeR3WN2EAO9uhT-PjOIV3wMQ~~&file_name=2025_1045+%2b+1046_52-VBHN-VPQH.doc",
+      "path": "raw/congbao/45714/2025_1045---1046_52-VBHN-VPQH.doc",
+      "sha256": "e50c0233221ab49b80f4388b4887596383fd494522181120fdd6e6aa40b79947",
+      "bytes": 262144,
+      "content_type": "application/msword"
+    }
+  ]
+}

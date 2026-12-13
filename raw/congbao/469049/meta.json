@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469049",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-469049.htm",
+  "fetched_at": "2026-12-13T05:41:53.221919854Z",
+  "page_sha256": "ff5220fa42c777c624dedb72baed1ea6d56b7bfe8f8619dc449e262474f8db65",
+  "attrs": {
+    "Công báo": "152",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "22/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ sức khỏe nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/152-47065.htm",
+  "cong_bao_title": "Công báo số 152 ngày 2026-03-19",
+  "files": [
+    {
+      "name": "2026_152_22/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVtxmiC9gRLYk2b9Cs-E1hXWMMlPIybmy5QmmM5tJbtdo_6KihaJHlx3M3-y-DWWPnOnaRC-_rFaG4vjNS4AQZg~~&file_name=2026_152_22%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469049/2026_152_22-VBHN-VPQH.docx",
+      "sha256": "dac8a63e8408d8ebbccd866b0b8c04dd043868353d6dad567343add485bde3cf",
+      "bytes": 73978,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_152_22/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVtxmiC9gRLYk2b9Cs-E1haOf0jXEE3ghmqghbaK3-pWqe_1_CLHcuuCHSRDWXBaEToc_qR7u4hMmT-qnpHy0Pg~~&file_name=2026_152_22%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

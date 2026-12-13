@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7667",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-59-2014-qh13-7667.htm",
+  "fetched_at": "2026-12-13T05:35:54.615653581Z",
+  "page_sha256": "49fdf76fb51628828d4504692eaacb97260f8a5c9a3e1c8766af51a03ffc231e",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "59/2014/QH13",
+    "Trích yếu": "Luật Căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-15513.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1165+1166-59_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTIH1FevGXBtKfC-UcHyTagboMFIiWV9GG18KSwLmQomd4a4bME4G_KqvpDAKAuwf&file_name=2014_1165%2b1166-59_2014_QH13.pdf",
+      "path": "raw/congbao/7667/2014_1165-1166-59_2014_QH13.pdf",
+      "sha256": "c05cf515874c4ecf97223ef9bc1a5b3ffc4ce127240f8770d85429d86623857b",
+      "bytes": 390607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

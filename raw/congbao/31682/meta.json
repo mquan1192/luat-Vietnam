@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31682",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-61-2020-qh14-31682.htm",
+  "fetched_at": "2026-12-13T05:31:28.087454104Z",
+  "page_sha256": "71e6f6542b05e9be4087fd9d632b6abe86e52e1f230a777fb31d66917248028b",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "61/2020/QH14",
+    "Trích yếu": "luật Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-31680.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2020-07-25",
+  "files": [
+    {
+      "name": "2020_717 + 718_61-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPWeAB3jTEcyIN9v3H6e6mcs_VXqITb2e714jvBzCmPVB8WSYVZIRdc6T5sa0bnErdbz6lppVE-WxVP3xyCaRgw~~&file_name=2020_717+%2b+718_61-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_717 + 718_61-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPWeAB3jTEcyIN9v3H6e6met031N_sP6CN4LAyuzwvTC-dlUhi_KS5nRmwzrcsi54dURDyXMheAEjv6Ehfb-56A~~&file_name=2020_717+%2b+718_61-2020-QH14.doc",
+      "path": "raw/congbao/31682/2020_717---718_61-2020-QH14.doc",
+      "sha256": "01a0ba63a2ef093391d706498149a86d7c3670f80f058ab45282af7c516ae74b",
+      "bytes": 1671168,
+      "content_type": "application/msword"
+    }
+  ]
+}

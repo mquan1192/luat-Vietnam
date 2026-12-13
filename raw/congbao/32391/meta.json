@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32391",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-32391.htm",
+  "fetched_at": "2026-12-13T05:58:30.191600253Z",
+  "page_sha256": "ddee8094e81266a88869e5f832be938275b5d10989fcc288e5747d1692012c43",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-32389.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1063 + 1064_11-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-i9U3v4XM3CLT37kqbMZ69LY21v7YeyAHHd8cphuxxabN6i5TN-sG_dxSQsWsaI_w5-gb5Nady6p-kDQ4uZnxg~~&file_name=2020_1063+%2b+1064_11-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1063 + 1064_11-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-i9U3v4XM3CLT37kqbMZ6-AouQtkYzI5NqWmmzsxSxXwXi2JcBs_mq6uPrCR7Wqj4Ou3w3sTMXKm30dZDpZIvQ~~&file_name=2020_1063+%2b+1064_11-VBHN-VPQH.doc",
+      "path": "raw/congbao/32391/2020_1063---1064_11-VBHN-VPQH.doc",
+      "sha256": "e8845dac57e47ceb60e4a39c6c041bacf444d4c2153a9a31c197d9c22bd8cfa2",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

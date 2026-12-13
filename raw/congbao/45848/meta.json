@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45848",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-58-vbhn-vpqh-45848.htm",
+  "fetched_at": "2026-12-13T05:47:23.594997971Z",
+  "page_sha256": "0fca3c57b81e824aa5308cd5cc28b85a8e897e370896c44256682820d36f787d",
+  "attrs": {
+    "Công báo": "1093 + 1094",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "58/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1093-1094-45847.htm",
+  "cong_bao_title": "Công báo số 1093 + 1094 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1093 + 1094_58-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU0HM0jXieXkGstUiA0cXPT7bfXX1Di4Ytkr1aU6hy7o964V_ouwVFQmWbHFLSuJGsq73AkBideYORbB3lINDqg~~&file_name=2025_1093+%2b+1094_58-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1093 + 1094_58-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU0HM0jXieXkGstUiA0cXPXnTSHwL--0YwGjm4eKTlASJ8xyEJgalaQPCV-De_F9NoGaEsp_8BJdWk1Z9jGCPkQ~~&file_name=2025_1093+%2b+1094_58-VBHN-VPQH.doc",
+      "path": "raw/congbao/45848/2025_1093---1094_58-VBHN-VPQH.doc",
+      "sha256": "5bb8015fa71bad2d9eed3aa6f193ba91aa5fb5744422079a16a67cdb8e4e331c",
+      "bytes": 1076224,
+      "content_type": "application/msword"
+    }
+  ]
+}

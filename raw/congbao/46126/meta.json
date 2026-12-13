@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46126",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-131-vbhn-vpqh-46126.htm",
+  "fetched_at": "2026-12-13T05:44:29.642744059Z",
+  "page_sha256": "8d11a9590752816d181ffbdf9991994f50fd4d7fe94446113f6d985b89efbe76",
+  "attrs": {
+    "Công báo": "1331 + 1332",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Vũ Mạnh Hà - Lê Quang Tùng",
+    "Số, ký hiệu": "131/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1331-1332-46122.htm",
+  "cong_bao_title": "Công báo số 1331 + 1332 ngày 2025-09-16",
+  "files": [
+    {
+      "name": "2025_1331 + 1332_131-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgdqUUqHnVZmej-5C5u5rxYCpWBx0kosOnCkoV90z0VLeJGt_45uA6hu5bnk8bufMlsRdetuH-IHr0Hr7LmcvUA~~&file_name=2025_1331+%2b+1332_131-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1331 + 1332_131-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgdqUUqHnVZmej-5C5u5rxV3gdtqif75GL3pdQVPsD9uKqIO5ghFd2OQYR5nvv2OAh7Eu1XnDWd5tBxnlhxohJg~~&file_name=2025_1331+%2b+1332_131-VBHN-VPQH.doc",
+      "path": "raw/congbao/46126/2025_1331---1332_131-VBHN-VPQH.doc",
+      "sha256": "59998804448842d4ec3a5b3dd3a846bb93b56c2e2519e49ef4376325f8315306",
+      "bytes": 505856,
+      "content_type": "application/msword"
+    }
+  ]
+}

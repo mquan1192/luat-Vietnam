@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18403",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-90-2015-qh13-18403.htm",
+  "fetched_at": "2026-12-13T05:34:48.214318466Z",
+  "page_sha256": "a69fa6c1252b70b976f52104ab980469e63d3ecc8a1ed4ffd148338e0f3c0c0d",
+  "attrs": {
+    "Công báo": "1247+1248",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "90/2015/QH13",
+    "Trích yếu": "Luật khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12471248-18400.htm",
+  "cong_bao_title": "Công báo số 1247+1248 ngày 2015-12-29",
+  "files": [
+    {
+      "name": "90_2015_QH13(13023).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3A2ZGt6MZAm4jqZ_uP9pbCaaVuYLgGlOH5b5pHbu_QHsGybyGZSoOdEQs5FfEG5m&file_name=90_2015_QH13(13023).pdf",
+      "path": "raw/congbao/18403/90_2015_QH13-13023-.pdf",
+      "sha256": "a31e1bfa82c689e5e0472436c063c150844fc8a077d731362f842b07bc31178a",
+      "bytes": 512041,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

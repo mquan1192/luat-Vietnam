@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31671",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-63-2020-qh14-31671.htm",
+  "fetched_at": "2026-12-13T05:31:26.087230502Z",
+  "page_sha256": "6d04d38026ef3037ec2c35597d5948330aa690e9180e1c0bf626b57913764490",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "63/2020/QH14",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-31665.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2020-07-23",
+  "files": [
+    {
+      "name": "2020_711 + 712_63-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZorP621lMHDSA3pKU9lNp6T5XQLr0qDHL9u1mzrFgsrdqIaDTB2JhQXfxzER83b52SpJH3Gr8_txT6cBdnbWlg~~&file_name=2020_711+%2b+712_63-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_711 + 712_63-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZorP621lMHDSA3pKU9lNp_lHIjgEl5wSlfcGxCMbTlefFBVzIVlFsGvI4WZciuRwF3b7uTjIMpjxN6W2iqvfjQ~~&file_name=2020_711+%2b+712_63-2020-QH14.doc",
+      "path": "raw/congbao/31671/2020_711---712_63-2020-QH14.doc",
+      "sha256": "b849fffe0f1dd0fa5c32abaf729624a1f83384d75fd11beeac30735ddd74db10",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

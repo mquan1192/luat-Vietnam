@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38342",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-38342.htm",
+  "fetched_at": "2026-12-13T05:56:28.482863711Z",
+  "page_sha256": "4aa4fb244312c2fd1aa20f0f01e0e9415aa7386700c5bb2f85862f0092473c6e",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-38341.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2022-12-23",
+  "files": [
+    {
+      "name": "2022_939 + 940_05-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5S9JjEXhegn14VLiNLnDFAQtdKR9BdslJ2JZLSKW6OiDk2a4Va1S--tEWCRo99f4L7EHLVN-k2wvmlIUJLpsdQ~~&file_name=2022_939+%2b+940_05-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_939 + 940_05-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5S9JjEXhegn14VLiNLnDFOggMDgHc1bliiTBfwnEVhLD8_buaJPpIZcz-jAyvo9lcC6_RwEzd4RKHgnmZVRR7Q~~&file_name=2022_939+%2b+940_05-VBHN-VPQH.doc",
+      "path": "raw/congbao/38342/2022_939---940_05-VBHN-VPQH.doc",
+      "sha256": "38beb6d9ca81652fd679c98f8056ef9d7262d928aaafd9b67371c5a0afa9d838",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

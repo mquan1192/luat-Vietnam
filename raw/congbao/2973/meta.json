@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2973",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-2973.htm",
+  "fetched_at": "2026-12-13T06:05:48.508713314Z",
+  "page_sha256": "ff0c4e7b6031d57620d3bdb480f921c2a9c19bfea262e983e8ee988191a0b91e",
+  "attrs": {
+    "Công báo": "25 + 26",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-2970.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_25 + 26-06_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OLKCppQnAxLPkrLSf3LsAnp7JNRhI1d9MKjrY_mLoGYwPzCbkffGbSMW8-kDjLb&file_name=2015_25+%2b+26-06_VBHN-VPQH.pdf",
+      "path": "raw/congbao/2973/2015_25---26-06_VBHN-VPQH.pdf",
+      "sha256": "59de5a70d5dfb09b55ad820b82bc6bdc15cbf5508742b4eb8ff7e47e410ef2ef",
+      "bytes": 359554,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

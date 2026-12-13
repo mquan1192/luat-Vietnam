@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46066",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-120-vbhn-vpqh-46066.htm",
+  "fetched_at": "2026-12-13T05:44:50.759441757Z",
+  "page_sha256": "68c3a98578908ec271a2382f32e2dc7e25ca5d5693f51cf5c2a01ad6d4a28a9a",
+  "attrs": {
+    "Công báo": "1301 + 1302",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "120/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khiếu nại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1301-1302-46063.htm",
+  "cong_bao_title": "Công báo số 1301 + 1302 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1301 + 1302_120-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkyDWyV0wzg-Wk_ZArp8FW0VxWqjvs9UVUty3qI6kCJQwTwhQpX9hm_63qaMTxOPVtKBiD5NGEb8zpR8qMpYhRg~~&file_name=2025_1301+%2b+1302_120-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1301 + 1302_120-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkyDWyV0wzg-Wk_ZArp8FW8cVT8vhv1U-_pQ9xrEVLe9-Rt8L1C0uB1FSrJa5PHmB5I6BF75SvbvC_JGiHeZJ5Q~~&file_name=2025_1301+%2b+1302_120-VBHN-VPQH.doc",
+      "path": "raw/congbao/46066/2025_1301---1302_120-VBHN-VPQH.doc",
+      "sha256": "8f65bf9b93a57aaa05958c9bea2231afe7699fe2a91766a9f8f7321aaefe6001",
+      "bytes": 659456,
+      "content_type": "application/msword"
+    }
+  ]
+}

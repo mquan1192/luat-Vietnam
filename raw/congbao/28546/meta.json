@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28546",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-28546.htm",
+  "fetched_at": "2026-12-13T06:02:11.328645358Z",
+  "page_sha256": "b4b81ffcf654d681a2f8f4f58da735b3a930dd1727caecd6ea7bc4348e88d5a7",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-28544.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2019-03-08",
+  "files": [
+    {
+      "name": "2019_273 + 274_17-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzjLVqYrS1kNTiyk4YFbyDZr4ePUu0gSYz7s2X6jM4KDbje1RiFt_lOQfge7N6w8S_qbQC1NyStM9cbJX8qXlHQ~~&file_name=2019_273+%2b+274_17-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_273 + 274_17-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzjLVqYrS1kNTiyk4YFbyDRYiJERhelR9hvjfgkzJs3LXy3m5oBhAMNyvVGj4mQcasbnkLC9nH3n5nvxDTme8Eg~~&file_name=2019_273+%2b+274_17-VBHN-VPQH.doc",
+      "path": "raw/congbao/28546/2019_273---274_17-VBHN-VPQH.doc",
+      "sha256": "abdcbc985301833c946c8af71371a1fa463cd8338f2d406304bc0d8b855a97c7",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

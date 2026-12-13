@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46198",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-157-vbhn-vpqh-46198.htm",
+  "fetched_at": "2026-12-13T05:43:24.408574876Z",
+  "page_sha256": "b909abb0ff5100b5847f859eed28fe999f28c175b1d0b3f9cd1c21c36c1cd1b2",
+  "attrs": {
+    "Công báo": "1373 + 1374",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Sinh Nhật Tân - Lê Quang Tùng",
+    "Số, ký hiệu": "157/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1373-1374-46196.htm",
+  "cong_bao_title": "Công báo số 1373 + 1374 ngày 2025-09-23",
+  "files": [
+    {
+      "name": "2025_1373 + 1374_157-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIxl-ygah8VryJ3Up9iGA6HjAsWsfDMU80YvEnBEt0we8G0ikieG0cBffewRpPQQSAwNM5YOmYMpO7nRDPKTG4g~~&file_name=2025_1373+%2b+1374_157-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1373 + 1374_157-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIxl-ygah8VryJ3Up9iGA6AMi9pcBrsiSw2kg8nzNs499spDfCUMTm0_z_ZB984HZFE5JDellBHn7msBN5WOdVQ~~&file_name=2025_1373+%2b+1374_157-VBHN-VPQH.doc",
+      "path": "raw/congbao/46198/2025_1373---1374_157-VBHN-VPQH.doc",
+      "sha256": "34a19fe292eb7848229e23b5a22b9044441ae500836be0a776d8dfdb2ce9187e",
+      "bytes": 900608,
+      "content_type": "application/msword"
+    }
+  ]
+}

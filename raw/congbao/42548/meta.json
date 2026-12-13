@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42548",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-33-2024-qh15-42548.htm",
+  "fetched_at": "2026-12-13T05:29:45.110442571Z",
+  "page_sha256": "322207104ffda29c60f493d5e37a7f780d291ce206af88fe56b591955f21f87f",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/06/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "33/2024/QH15",
+    "Trích yếu": "luật Lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-42546.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2024-08-23",
+  "files": [
+    {
+      "name": "2024_975 + 976_33-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRExqkAgS9ln4qZLOaNr9xMHJCvW8K-Lb7zcDsPKo5NNAiDPzMtyGRNx6xRWkZMRqFWV2l4KcrwonfsfNznFGgfQ~~&file_name=2024_975+%2b+976_33-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_975 + 976_33-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRExqkAgS9ln4qZLOaNr9xMHWj2avb87-Y67HnCWwbMkFRWhBrj4VKzYHFqBW3e7CIuG0wS2aksA3JSMpFvnEL4g~~&file_name=2024_975+%2b+976_33-2024-QH15.doc",
+      "path": "raw/congbao/42548/2024_975---976_33-2024-QH15.doc",
+      "sha256": "0b39652930e9abc1c731d6925764cc65086e5bd4c5797d1e2186ff53c5c79f44",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25822",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-vpqh-25822.htm",
+  "fetched_at": "2026-12-13T06:03:56.639763852Z",
+  "page_sha256": "b8bb0e7773da80f0ae6a7a6b1ba03a61304b19e73a1e0bc687eb16912dd55214",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "13/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thực hành tiết kiệm, chống lãng phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-25816.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_355 + 356_13-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPdrh5aX3DD8uwClxXPCAZCSrmZSUo0vnvJKQ2xWLF2TfEzARtDRhIqn8Ssbkxe_VQ5lKncVpSP0RthliJP5eYQ~~&file_name=2018_355+%2b+356_13-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_355 + 356_13-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPdrh5aX3DD8uwClxXPCAZHhcmu7lDcY-Jpxy09mxQtpzIlVuVpFjYPBNbA4BeUxwfHMDvM0ovVrOBtTXyxRqGg~~&file_name=2018_355+%2b+356_13-VBHN-VPQH.doc",
+      "path": "raw/congbao/25822/2018_355---356_13-VBHN-VPQH.doc",
+      "sha256": "668e46a1be0013274085b4c557fbc39790bf73c845bdeac6705ea1cce0cc062d",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

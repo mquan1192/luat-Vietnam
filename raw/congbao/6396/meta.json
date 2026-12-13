@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6396",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-33-2013-qh13-6396.htm",
+  "fetched_at": "2026-12-13T05:36:32.688291263Z",
+  "page_sha256": "3530a90022220ff213436399bc0392dd294c39b39df3733748b6d5554f80d163",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2013",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "33/2013/QH13",
+    "Trích yếu": "Luật phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-6392.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_407 + 408-33_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO-aepeAqCqbJ-I_xo3LtKMpasDXwOkMM99dV93vsIzNrP9IQi0oqXqImwdnXqtex&file_name=2013_407+%2b+408-33_2013_QH13.pdf",
+      "path": "raw/congbao/6396/2013_407---408-33_2013_QH13.pdf",
+      "sha256": "9a7d1a5f6b7b12c3c604be2930458bc7aeb01c089b3730302ba141c8780e2d3d",
+      "bytes": 628913,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44482",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-44482.htm",
+  "fetched_at": "2026-12-13T05:48:44.247646242Z",
+  "page_sha256": "449f8e3c1fb385a993bcbecf6c5d5286d6785c3c025558155764fb6080ef5229",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "33/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-44479.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_551 + 552_33-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc7_wioN4XtXBl2ycK03b5yKKkrRMzyWoZMk6EeqnWx4ogGxeqv44Nn4JsARQ6Msr9TRS5nCy3i1HiMV_iK9AwA~~&file_name=2025_551+%2b+552_33-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_551 + 552_33-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc7_wioN4XtXBl2ycK03b5wbXF8HM9tCBejDO3kr7J1TBfaVvuWGkzkwS5l6yCywEplL-b4TS2VAolcjnxT0hnQ~~&file_name=2025_551+%2b+552_33-VBHN-VPQH.doc",
+      "path": "raw/congbao/44482/2025_551---552_33-VBHN-VPQH.doc",
+      "sha256": "23f075bbde96771986469036c84542979e40b8dd076d37c9b9190d997ec2c944",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

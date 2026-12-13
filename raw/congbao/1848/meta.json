@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1848",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-60-2010-qh12-1848.htm",
+  "fetched_at": "2026-12-13T05:37:30.802035445Z",
+  "page_sha256": "7f67015214651815aa0b2c34ae1ac7c8b2fa9e424104fd6dbe770a19d0a91995",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/11/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "60/2010/QH12",
+    "Trích yếu": "Luật khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-8874.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2011-04-02",
+  "files": [
+    {
+      "name": "2011_167 + 168-60_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHMdYViY276QcCR6pnxUJwtzzm8ASIPNthReRirOzWDu3QtjxVKmjF0gfax1ZfP5r&file_name=2011_167+%2b+168-60_2010_QH12.pdf",
+      "path": "raw/congbao/1848/2011_167---168-60_2010_QH12.pdf",
+      "sha256": "990252fb1ff0ddce53a868b7bd7d24e59413eaf6d1b5ea59f2ff1002ca248fd2",
+      "bytes": 449240,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

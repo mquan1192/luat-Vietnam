@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3030",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-3030.htm",
+  "fetched_at": "2026-12-13T06:05:40.371094354Z",
+  "page_sha256": "cd0cdf5389e5c0ac68d0140a4b660a0f21ad097757bdd4f6c9720a8f5d4a9919",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-3020.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_35 + 36-17_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_ivFwfWvGcmPh82vnbP_xEhfXJUAUbxaoWCrjdaGytVimit-RmPuMs0sG8r0AQA6&file_name=2015_35+%2b+36-17_VBHN-VPQH.pdf",
+      "path": "raw/congbao/3030/2015_35---36-17_VBHN-VPQH.pdf",
+      "sha256": "0b084cfec17e2e3799cf7b51c07a69f81d36eeede6222aae973e2cba6881a435",
+      "bytes": 1138285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

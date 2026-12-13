@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18909",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-18909.htm",
+  "fetched_at": "2026-12-13T06:05:08.365947655Z",
+  "page_sha256": "a1f25bf47fdf9d40013e582a6d4f82e695c416911e087ba00c601e462c3debbd",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-18908.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2016-02-03",
+  "files": [
+    {
+      "name": "12_VBHN-VPQH(13501).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvO7EY0sZpafsuisvClxAcHIfSDAGK7FzAPo6NZSmRidDmKXDztmr_mPUu79IUyD3&file_name=12_VBHN-VPQH(13501).pdf",
+      "path": "raw/congbao/18909/12_VBHN-VPQH-13501-.pdf",
+      "sha256": "df588e0ef09174126c1dfc93a3b74338e5ad88ab9f05ac0d907284392805a035",
+      "bytes": 1186691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

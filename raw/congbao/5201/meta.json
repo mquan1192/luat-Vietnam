@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5201",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-64-2014-qh13-5201.htm",
+  "fetched_at": "2026-12-13T05:35:43.573299847Z",
+  "page_sha256": "481731803e88730fd1902a60d04cb45ef9920d5e99b2989c06b8efd6bcd724a3",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "64/2014/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-15602.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1171+1172-64_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhymWhDIJRJo1JadqSyFaVQm0EYxtHq7MVkZ4Beet_JmFGditvALLr6TONRlLtDum&file_name=2014_1171%2b1172-64_2014_QH13.pdf",
+      "path": "raw/congbao/5201/2014_1171-1172-64_2014_QH13.pdf",
+      "sha256": "d4b15b5222d2d150a1fa38f03c790cce12452af09535166ae90694147073482d",
+      "bytes": 491984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

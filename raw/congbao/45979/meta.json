@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45979",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-87-vbhn-vpqh-45979.htm",
+  "fetched_at": "2026-12-13T05:46:19.123158375Z",
+  "page_sha256": "174685cd48fc3b4e7b4613f707116ec115f35b33aa224c569222b447e68b17c9",
+  "attrs": {
+    "Công báo": "1245 + 1246",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "87/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thực hiện dân chủ ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1245-1246-45977.htm",
+  "cong_bao_title": "Công báo số 1245 + 1246 ngày 2025-09-06",
+  "files": [
+    {
+      "name": "2025_1245 + 1246_87-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDYBABVttdPRsQb5pfSEWWSBGEYuQbaN7Xhsx8ZrUABRv3x4hy2ktlQAsxbmoa6egLoQk_9e2X3fm6W0m9ZwNUA~~&file_name=2025_1245+%2b+1246_87-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1245 + 1246_87-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDYBABVttdPRsQb5pfSEWWUZHYrNfBb6mUXDthNWskLHhgyGxVf9Hb1_d_qcQ8dqnoDvLzVtjXjtnlhpvu2Zyfw~~&file_name=2025_1245+%2b+1246_87-VBHN-VPQH.doc",
+      "path": "raw/congbao/45979/2025_1245---1246_87-VBHN-VPQH.doc",
+      "sha256": "62b8152fcfafc96fdc45ba3cf21beb653c86761afa17fe0f351b3452eeeecc46",
+      "bytes": 863232,
+      "content_type": "application/msword"
+    }
+  ]
+}

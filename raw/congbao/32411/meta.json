@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32411",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-32411.htm",
+  "fetched_at": "2026-12-13T05:58:10.876133677Z",
+  "page_sha256": "22f3c4855e23719c98965954abd8e95abb76800f65c115cd2428c67923663e26",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-32409.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2020-11-14",
+  "files": [
+    {
+      "name": "2020_1073 + 1074_18-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGR4RQbCYnd9LNqPpX11cPIIa8T_k7IQh-aSP42gRxwAPZGa56q_7Eb8ov_O80SvcIEei2zKsCVVNoE1UDbGlcQ~~&file_name=2020_1073+%2b+1074_18-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1073 + 1074_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGR4RQbCYnd9LNqPpX11cPKkswuXojdULj_CtXp_gwS4Fg8O7IKFQzzO0ZHoN9tUJBXfmg8M0Bp11Is_gBN3oQA~~&file_name=2020_1073+%2b+1074_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/32411/2020_1073---1074_18-VBHN-VPQH.doc",
+      "sha256": "984a536fa14c1b5c427cef549164a5e909145af48bcd63d944bcf5cc3cab88da",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

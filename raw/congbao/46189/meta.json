@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46189",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-145-vbhn-vpqh-46189.htm",
+  "fetched_at": "2026-12-13T05:43:39.404647842Z",
+  "page_sha256": "2a8ddc9b0fef1ff4b0614b7f33f39abdcb6744aa98c432adaff1b71448f633d5",
+  "attrs": {
+    "Công báo": "1369 + 1370",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Minh Chính - Lê Quang Tùng",
+    "Số, ký hiệu": "145/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Thủ tục bắt giữ tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1369-1370-46187.htm",
+  "cong_bao_title": "Công báo số 1369 + 1370 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1369 + 1370_145-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwyTr_Kws1Q4Pf_vf5sLNnYNMQLXIAv3FeX1SoqppRkSA4ltD7lIYlAaN5hhDlFIGVsRRtq5pHf5PVgihk8NAMw~~&file_name=2025_1369+%2b+1370_145-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1369 + 1370_145-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwyTr_Kws1Q4Pf_vf5sLNnUgvtRAUzmw93-6RjRwimqlOcdJjO2tu0AqNHmmSo-bHxnVJ9U5cGDNdbIeRO2blrg~~&file_name=2025_1369+%2b+1370_145-VBHN-VPQH.doc",
+      "path": "raw/congbao/46189/2025_1369---1370_145-VBHN-VPQH.doc",
+      "sha256": "bbea52f68b224236aec314486796b2ac3483abfdd1405fdb040f56a35f8e1c0f",
+      "bytes": 743424,
+      "content_type": "application/msword"
+    }
+  ]
+}

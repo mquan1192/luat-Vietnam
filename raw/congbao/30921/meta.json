@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30921",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-30921.htm",
+  "fetched_at": "2026-12-13T06:00:03.297241233Z",
+  "page_sha256": "554841fd4df7f4a6a1820b4d828be28a7810ab4a5ea8aff0aa41257cc418c40c",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "24/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Sĩ quan Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-30917.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2020-03-27",
+  "files": [
+    {
+      "name": "2020_311 + 312_24-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDmx5rJL6bZWmJSSABJW0C2AlreXV8w4-zMavBEwhxLrMbnSPYX3dQg2NXC-8HCg5ovawHSBCZbclt3XziQh4A~~&file_name=2020_311+%2b+312_24-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_311 + 312_24-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDmx5rJL6bZWmJSSABJW0G29fhFPbfE6V4HEZjeXC5YtqsmzhB6NUpY30zdgS9RN49tRP55wVkQbM97XGcEWWQ~~&file_name=2020_311+%2b+312_24-VBHN-VPQH.doc",
+      "path": "raw/congbao/30921/2020_311---312_24-VBHN-VPQH.doc",
+      "sha256": "e827f365e19174a012a86719a9e569a34fa52eeb15ec24abb56a8f04ba5f98c3",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25327",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-21-2017-qh14-25327.htm",
+  "fetched_at": "2026-12-13T05:32:40.767678233Z",
+  "page_sha256": "afd2dd1e7b001adb14d8aa322e081c5ddc4f2bf3b19534ef05d89dadf835aba4",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/11/2017",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "21/2017/QH14",
+    "Trích yếu": "luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-25323.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2017-12-29",
+  "files": [
+    {
+      "name": "2017_1061 + 1062_21-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpIaOQ9pGAP0wIYCo_lbkojplG78ggP6xZjyUv70vF_ei27NQ4F4YHUd5LWPZi-9vp0lhGbfB5uavZv2aUSdxQ~~&file_name=2017_1061+%2b+1062_21-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_1061 + 1062_21-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpIaOQ9pGAP0wIYCo_lbkq_bUzE_HuIQtA-Pwu_c9wY3JhCIFk01H39aD18cx7fCX_YO9qbW0Q3OFCXzwLI1sg~~&file_name=2017_1061+%2b+1062_21-2017-QH14.doc",
+      "path": "raw/congbao/25327/2017_1061---1062_21-2017-QH14.doc",
+      "sha256": "14b5931bc7ac18b38fd294e2f2afaf8dec8f4b611850b75c23a71f426eb41c23",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

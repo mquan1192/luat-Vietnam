@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41407",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-41-vbhn-vpqh-41407.htm",
+  "fetched_at": "2026-12-13T05:52:44.881554429Z",
+  "page_sha256": "6131662f69cc26f8bfb9ece39c2fe47bdc29f7b9276f0964427dabcf54a51c72",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "41/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-41403.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2024-03-11",
+  "files": [
+    {
+      "name": "2024_399 + 400_41-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7xsMoocCLxeZObKOt04XQ_j1CxgCRb8U49jZKmcohGGtDgGOiXozo4Eq5NBW_xzdvW05iXdz3n4EEG1_2Dbeg~~&file_name=2024_399+%2b+400_41-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_399 + 400_41-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7xsMoocCLxeZObKOt04XQRy_P7OJ70vUcj0OOmf1Oy3bFQSBXTEBkU2hxnARD0YYVuIgKuVPrzMDUCsH58H1Q~~&file_name=2024_399+%2b+400_41-VBHN-VPQH.doc",
+      "path": "raw/congbao/41407/2024_399---400_41-VBHN-VPQH.doc",
+      "sha256": "d65e21bda9ffce2a56ac194c8951dc21ac294d574651af3076d208348445034e",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

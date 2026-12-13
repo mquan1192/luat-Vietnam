@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2012-tt-btc-16204.htm",
+  "fetched_at": "2026-12-13T05:37:38.805049215Z",
+  "page_sha256": "fc079551b706fb2c4243893eeda833a700561dbc1af50cb57a58346f744ff183",
+  "attrs": {
+    "Công báo": "411 + 412",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2012",
+    "Ngày hiệu lực": "04/08/2012",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "99/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-16191.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2012-07-01",
+  "files": [
+    {
+      "name": "2012_411 + 412-99_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZfhWYJw1k1hiFOFQ8JuCPqx-x8XxriAwi7-Lk8OYCk3BQS-IYYvtMi1kV13cHyo8V-KY0buY5HqGn5SBI6KoSQ~~&file_name=2012_411+%2b+412-99_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16204/2012_411---412-99_2012_TT-BTC.pdf",
+      "sha256": "e36035b54309a38f35aba5a99c84b6fb1b586e7f79f3f2bfe0f8a5c0c4da7291",
+      "bytes": 1372446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3037",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-3037.htm",
+  "fetched_at": "2026-12-13T06:05:38.406541809Z",
+  "page_sha256": "1831208e4ea62790981ebc7a1e7cfbeadb23de023542c0be0aa063dda655f03d",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-3031.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_33 + 34-16_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWX24KC8c-J1T9JNSWd3oor7C13YVUv_emi-J9uWR_1LifPMTatLPZil_YEsDa6hB&file_name=2015_33+%2b+34-16_VBHN-VPQH.pdf",
+      "path": "raw/congbao/3037/2015_33---34-16_VBHN-VPQH.pdf",
+      "sha256": "d55f88c0ad7b2a79dcfcd0aa18b356fcfbe8857eb6c7db90b3c7372770704d15",
+      "bytes": 410635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

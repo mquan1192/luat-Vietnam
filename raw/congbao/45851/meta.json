@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45851",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-59-vbhn-vpqh-45851.htm",
+  "fetched_at": "2026-12-13T05:47:19.593963900Z",
+  "page_sha256": "4152488b768a96f0ce5299638c2a1eb9ee7050e9baf2fefb7c6d679070f42669",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "59/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-45850.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1095 + 1096_59-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCzfKvsHK_0FUSeqq64ZFwud2BicM4pYa9TGn6zrb9Gb0RxpiWJREKVhICEU1VBiaasIlkNkH_5WRoBQPE6c0cg~~&file_name=2025_1095+%2b+1096_59-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1095 + 1096_59-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCzfKvsHK_0FUSeqq64ZFwosOtdtMLxnUH91S77RhFMt9Y4giBS9762ohQ42POYRVY_Do3P1g8jJFnfT6NLw5Dg~~&file_name=2025_1095+%2b+1096_59-VBHN-VPQH.doc",
+      "path": "raw/congbao/45851/2025_1095---1096_59-VBHN-VPQH.doc",
+      "sha256": "a64f1f6ebbfc19fcddccaa1cc4fd6d9bf163a8a47694e1f3d92d16670258acf7",
+      "bytes": 683520,
+      "content_type": "application/msword"
+    }
+  ]
+}

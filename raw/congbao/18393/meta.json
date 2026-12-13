@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18393",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-88-2015-qh13-18393.htm",
+  "fetched_at": "2026-12-13T05:34:51.511884656Z",
+  "page_sha256": "ca02e8650c3b06604e2516173f033772bc6db6d96492ddf09f28d3f650b390fc",
+  "attrs": {
+    "Công báo": "1241+1242",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2015",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "88/2015/QH13",
+    "Trích yếu": "Luật kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12411242-18388.htm",
+  "cong_bao_title": "Công báo số 1241+1242 ngày 2015-12-28",
+  "files": [
+    {
+      "name": "88_2015_QH13(13010).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjUIpGuxVEDUYYXQ9fGSnv8kngu-eYaS7MoELyOPrWlveoy68s3i8DHt9d87hQgxO&file_name=88_2015_QH13(13010).pdf",
+      "path": "raw/congbao/18393/88_2015_QH13-13010-.pdf",
+      "sha256": "2fb8f85d890c46efb2de6534ef574994d10fad86e2095f8a1db200ed94e5fe9a",
+      "bytes": 530645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8573",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-135-2013-tt-btc-8573.htm",
+  "fetched_at": "2026-12-13T05:37:51.843261454Z",
+  "page_sha256": "33b243a5eb4e9cbbda087e10a2a6c5a9afce2e333835f559f18961fa8fb5f26c",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2013",
+    "Ngày hiệu lực": "11/11/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "135/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn áp dụng thí điểm chính sách thuế thu nhập doanh nghiệp đối với Tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-8568.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2013-10-14",
+  "files": [
+    {
+      "name": "2013_657 + 658-135_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZdFHe1K58ksSmKReayQLM4EUHyImoT_FGad9cmdCFqLmWo5DB2fyxVPVFPSRlTup&file_name=2013_657+%2b+658-135_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8573/2013_657---658-135_2013_TT-BTC.pdf",
+      "sha256": "31ffeb5496a0d5df1f39bcd54c2d70df279663bde19c9ca02149427f46d59960",
+      "bytes": 327162,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

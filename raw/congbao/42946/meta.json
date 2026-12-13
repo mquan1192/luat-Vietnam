@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42946",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-42946.htm",
+  "fetched_at": "2026-12-13T05:51:21.112333478Z",
+  "page_sha256": "663b2a5c951da921f587de4b7579bae5f2795c261ad4f1718ab1aa2a8f997414",
+  "attrs": {
+    "Công báo": "1167 + 1168",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "19/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1167-1168-42945.htm",
+  "cong_bao_title": "Công báo số 1167 + 1168 ngày 2024-10-28",
+  "files": [
+    {
+      "name": "2024_1167 + 1168_19-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzULiUOl379phS3KZbwSgg7Cpia_zB4waC7qBo1bVCwk7jMY2yycqLTUOzyoaypiThoTvWycIKRUE0bJgqr5qrw~~&file_name=2024_1167+%2b+1168_19-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1167 + 1168_19-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzULiUOl379phS3KZbwSggwIrBUjUf4q-XjO6bfsnFCqh7lAtp35TWaJ0rmSw7LnNJHmalJdVyUtsnqt7zMaJUw~~&file_name=2024_1167+%2b+1168_19-VBHN-VPQH.doc",
+      "path": "raw/congbao/42946/2024_1167---1168_19-VBHN-VPQH.doc",
+      "sha256": "96e36d4b23f0ecfbca209ecafeac7cb514a5cc307715973d5217e7dedb20d4b4",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28156",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-28156.htm",
+  "fetched_at": "2026-12-13T06:02:49.397426022Z",
+  "page_sha256": "72e50255fec8e84c152cbf6488f0a6b376c5995c9ec914cbcfbe10e739cd5853",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "24/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-28153.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_99 + 100_24-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzJcxrREQybKjxuuRiYr_lBQ0K-95IctDB2OMX0ELIRAM0wqoWHfcZu6DX-M4vkGApvYwkZW76Tg1ByJytKBv7Q~~&file_name=2019_99+%2b+100_24-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_99 + 100_24-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzJcxrREQybKjxuuRiYr_lIpcRz5_eFmGjtpY8toggsP775EF2UlFfS2I0XnqcSzCRYgYlQuu7AdaF3M20ZoL7w~~&file_name=2019_99+%2b+100_24-VBHN-VPQH.doc",
+      "path": "raw/congbao/28156/2019_99---100_24-VBHN-VPQH.doc",
+      "sha256": "07a4d6c5a0eb357eb5c2e33af34ad64b4ff54ec3af96b9ec80d3f2523262bca3",
+      "bytes": 5750784,
+      "content_type": "application/msword"
+    }
+  ]
+}

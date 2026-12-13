@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1309",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-66-2011-qh12-1309.htm",
+  "fetched_at": "2026-12-13T05:37:26.836832244Z",
+  "page_sha256": "1eafc60f9ee5d236bea43d52d465cc380377df17d3a8a26a1f5ae683e1e6c7b2",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "29/03/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "66/2011/QH12",
+    "Trích yếu": "luật phòng, chống mua bán người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-11598.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2011-07-24",
+  "files": [
+    {
+      "name": "2011_415 + 416-66_2011_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNSgQKKYazk8MZxRggGy7-d3aLcgEXdacHcO2MgFBwTdSe-Yul06JWjqR0U80QRk-&file_name=2011_415+%2b+416-66_2011_QH12.pdf",
+      "path": "raw/congbao/1309/2011_415---416-66_2011_QH12.pdf",
+      "sha256": "f172f157ea3313d62b0867a278cda90befa139af959243b7e84ac7e660aa8b2b",
+      "bytes": 379017,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

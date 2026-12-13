@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27002",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-27002.htm",
+  "fetched_at": "2026-12-13T06:03:27.662410040Z",
+  "page_sha256": "26c62703792b52a626b2d1fd2888931f9aedf2b89f34873a1e32d08522c0e11f",
+  "attrs": {
+    "Công báo": "827 + 828",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Dược."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/827-828-26996.htm",
+  "cong_bao_title": "Công báo số 827 + 828 ngày 2018-08-03",
+  "files": [
+    {
+      "name": "2018_827 + 828_05-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRjcQX3Ke6UlpAqBtF8vxrldsVgwcXo6MAu1oRTXCWrRMNSCiKgmHM5N4ko5qkWv4pVwTF26gr4b6SBSTmlfwQ~~&file_name=2018_827+%2b+828_05-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_827 + 828_05-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRjcQX3Ke6UlpAqBtF8vxnar_9dxFLGmckfsRmJOKQ4ii4aNGRC3gcm4FUqVgsS4vpEZg8jOrs9yPSqK0LkCug~~&file_name=2018_827+%2b+828_05-VBHN-VPQH.doc",
+      "path": "raw/congbao/27002/2018_827---828_05-VBHN-VPQH.doc",
+      "sha256": "44bc85c857da1ce5f119b97dbb746e179df9f4318b39037d979eb78e14bbe193",
+      "bytes": 1003008,
+      "content_type": "application/msword"
+    }
+  ]
+}

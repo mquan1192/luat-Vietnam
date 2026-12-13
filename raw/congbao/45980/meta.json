@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45980",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-89-vbhn-vpqh-45980.htm",
+  "fetched_at": "2026-12-13T05:46:17.160661334Z",
+  "page_sha256": "07bc2d1e8aabf488069124f878f27213e287a4da29501b2f9824098eb70b6444",
+  "attrs": {
+    "Công báo": "1245 + 1246",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "89/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Mặt trận tổ quốc Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1245-1246-45977.htm",
+  "cong_bao_title": "Công báo số 1245 + 1246 ngày 2025-09-06",
+  "files": [
+    {
+      "name": "2025_1245 + 1246_89-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLRUYgknIZogLGo8kDcfFIUDWAH5-qBFiAOLap0UKAA-4mxwj9pnGHnYfSALak1sEkG1i6UtKW7B4qwHeiqg-Wg~~&file_name=2025_1245+%2b+1246_89-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1245 + 1246_89-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLRUYgknIZogLGo8kDcfFIetnhHmzHTbHlYUCj6m4K4YYn-j53rLP2tC1Mc-g7SkUQZBbtJFLdaIatrG_2BQrGA~~&file_name=2025_1245+%2b+1246_89-VBHN-VPQH.doc",
+      "path": "raw/congbao/45980/2025_1245---1246_89-VBHN-VPQH.doc",
+      "sha256": "b706224683c475f44452401d855be790648081089a9961a76fdc10ef921878fc",
+      "bytes": 580608,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46179",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-141-vbhn-vpqh-46179.htm",
+  "fetched_at": "2026-12-13T05:43:53.552286515Z",
+  "page_sha256": "e636ad758ff9863a39f8737e6883751fdd01aee6fee926edc7d261dc3cf407a6",
+  "attrs": {
+    "Công báo": "1365 + 1366",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Vũ Mạnh Hà - Lê Quang Tùng",
+    "Số, ký hiệu": "141/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1365-1366-46178.htm",
+  "cong_bao_title": "Công báo số 1365 + 1366 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1365 + 1366_141-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDJ97UFuhlNkbClFjORaCrqFaWkZ5gBrELAbvr3Z64U72DI6VQiUKmC-7XMmASjEMY-Rcs_oIc4m1TQyllFJabA~~&file_name=2025_1365+%2b+1366_141-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1365 + 1366_141-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDJ97UFuhlNkbClFjORaCrkxx-MrQSb7tI60NwbTJeTq8h855sqvRBPMsUPxHFdV8HA-MbfxQeZlvpt0A381jHA~~&file_name=2025_1365+%2b+1366_141-VBHN-VPQH.doc",
+      "path": "raw/congbao/46179/2025_1365---1366_141-VBHN-VPQH.doc",
+      "sha256": "cc8b2f6c9665185e8b90869c1a0c624df66722c42b3a61375d39bce84f7e6a7a",
+      "bytes": 674304,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4248",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-54-2014-qh13-4248.htm",
+  "fetched_at": "2026-12-13T05:35:32.619694841Z",
+  "page_sha256": "da56a4bcf6b79767222cfe4f5cabaabab754f072fa36a24b72104f36393d70d4",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "54/2014/QH13",
+    "Trích yếu": "Luật hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-11705.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2014-07-17",
+  "files": [
+    {
+      "name": "2014_685 + 686-54_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLF2FGcCRU_8foTITWMNIr6MUptQqCrY4AfJa_e4BCQVw_A8VoxNKtx5HQrdKbLEP&file_name=2014_685+%2b+686-54_2014_QH13.pdf",
+      "path": "raw/congbao/4248/2014_685---686-54_2014_QH13.pdf",
+      "sha256": "d6c69b9abb31bef57cea322051d62f236113ce833b433a52dec5b73c95fd7b00",
+      "bytes": 1001025,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

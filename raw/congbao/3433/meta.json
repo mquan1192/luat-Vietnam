@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3433",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-16-2012-qh13-3433.htm",
+  "fetched_at": "2026-12-13T05:37:04.745900375Z",
+  "page_sha256": "33675f363481354ef2c721a9a0dfe63df7951d227702852ef4e86cdc88c584e6",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "16/2012/QH13",
+    "Trích yếu": "luật Quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-16462.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2012-08-06",
+  "files": [
+    {
+      "name": "2012_481 + 482-16_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP-jInAtU6feIM8oCqF01GVztNVepSJqMVsGC9ei-KZix-uiBxrlQYGvs12J_Pogt&file_name=2012_481+%2b+482-16_2012_QH13.pdf",
+      "path": "raw/congbao/3433/2012_481---482-16_2012_QH13.pdf",
+      "sha256": "70d5c4a05f3830249d56c2fedded59e80fa1c4dc0fabdf4ac0964e67f5d3549f",
+      "bytes": 353234,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

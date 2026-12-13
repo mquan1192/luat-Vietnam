@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4823",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-12-2012-qh13-4823.htm",
+  "fetched_at": "2026-12-13T05:37:08.747514894Z",
+  "page_sha256": "aacf9ac3751fb7fa646e1311ee49d960d6439c0923d0886509bb9e18cae92fa5",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "12/2012/QH13",
+    "Trích yếu": "Luật Công đoàn"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-16409.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_475 + 476-12_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm1CTvPO1-5ME_EWbteIOAIXtX5sbm0ZjUdiV11eWnov32tGl6WFQ5py9ftsZeeEj&file_name=2012_475+%2b+476-12_2012_QH13.pdf",
+      "path": "raw/congbao/4823/2012_475---476-12_2012_QH13.pdf",
+      "sha256": "16d96b6b8914cf0ecfb9d050cda5a974fb3e0c400ee79657f964aa9fc43b7072",
+      "bytes": 287312,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

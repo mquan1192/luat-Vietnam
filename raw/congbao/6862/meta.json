@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6862",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-50-2014-qh13-6862.htm",
+  "fetched_at": "2026-12-13T05:36:05.596562049Z",
+  "page_sha256": "758e92c628ffd59822a6fc83d553fd951c9a0bf6516ef645b3ffdda2b199e2fb",
+  "attrs": {
+    "Công báo": "679 + 680",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "50/2014/QH13",
+    "Trích yếu": "Luật xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/679-680-11689.htm",
+  "cong_bao_title": "Công báo số 679 + 680 ngày 2014-07-16",
+  "files": [
+    {
+      "name": "2014_679 + 680-50_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbePpprSZAqEexJt0mNrvIwptg8DYlqyfRC5kG1W80Ks4LdKi84JyQNQGi_YWBVAf&file_name=2014_679+%2b+680-50_2014_QH13.pdf",
+      "path": "raw/congbao/6862/2014_679---680-50_2014_QH13.pdf",
+      "sha256": "1ffb8b8b41ee85aa47e861a92417480b1b386037840f25dbcf87473e05ea0bc2",
+      "bytes": 1377373,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

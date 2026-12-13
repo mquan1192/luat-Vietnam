@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27014",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-27014.htm",
+  "fetched_at": "2026-12-13T06:03:08.569821253Z",
+  "page_sha256": "fd0bd5edbca16e75a5090778760fccdd4c9283600e0fb64e23bd02dd775d065f",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "10/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-27011.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2018-08-05",
+  "files": [
+    {
+      "name": "2018_833 + 834_10-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdkPZJ_9NTt2U-opIErwEX1SFwZhoDAuMH5-6Qzdw-r8HPxqXThx7cx3tQ3tIE35O7FFfkQqYB0KoYnBncMNVVw~~&file_name=2018_833+%2b+834_10-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_833 + 834_10-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdkPZJ_9NTt2U-opIErwEXx1UcMhfawi1F2uaofJ6BXLjuyA7kDZJvYesJ9yIt0BPdgTki3SjNOH7LYGCe4Qz-A~~&file_name=2018_833+%2b+834_10-VBHN-VPQH.doc",
+      "path": "raw/congbao/27014/2018_833---834_10-VBHN-VPQH.doc",
+      "sha256": "d801461561571e5cb27387a6844c5d33bbe7625eaff2843769fe458f3b18b0db",
+      "bytes": 712192,
+      "content_type": "application/msword"
+    }
+  ]
+}

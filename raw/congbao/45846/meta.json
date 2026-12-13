@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45846",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-69-vbhn-vpqh-45846.htm",
+  "fetched_at": "2026-12-13T05:47:25.610131437Z",
+  "page_sha256": "89a35672485a21caa5b1e21cd1a5cbd1370b0ccbc5e48d5c002aaa1d88ebf258",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "69/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về bổ sung thí điểm một số cơ chế, chính sách đặc thù phát triển tỉnh Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-45842.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2025-08-29",
+  "files": [
+    {
+      "name": "2025_1091 + 1092_69-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUbAj5WUxDiQbmDLvsHYI1_HGPXr41WZ6uhBPgRVfb0WfLPcMiLRr1lTgcXcxgrlOYAFqBBDRTBopjEtEDLRwg~~&file_name=2025_1091+%2b+1092_69-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1091 + 1092_69-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUbAj5WUxDiQbmDLvsHYI1nEfd13Nz4GbMpOsO3qu9w2ITPSClzOL0HF-2LA7pu2ovqizkJT5LZGxuKoX2E4Mg~~&file_name=2025_1091+%2b+1092_69-VBHN-VPQH.doc",
+      "path": "raw/congbao/45846/2025_1091---1092_69-VBHN-VPQH.doc",
+      "sha256": "68bdf46a8a04d51efd7e16e34ddcf0ae0e27c5cfb3bb120f3e3e128bbbea42a9",
+      "bytes": 611840,
+      "content_type": "application/msword"
+    }
+  ]
+}

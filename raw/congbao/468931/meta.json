@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468931",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-468931.htm",
+  "fetched_at": "2026-12-13T05:42:37.230253544Z",
+  "page_sha256": "8903808fed51a447d8d5ebd02a9be8bad168047945417a720ee4b765fb7f4918",
+  "attrs": {
+    "Công báo": "116",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật lý lịch tư pháp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/116-47015.htm",
+  "cong_bao_title": "Công báo số 116 ngày 2026-02-20",
+  "files": [
+    {
+      "name": "2026_116_02/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwhQ6fFfvu0lfG11ArorBV9X8e_AOy2v3oIObIKKkqcIUSfe6titeoC-hAkpJUzkXI&file_name=2026_116_02%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468931/2026_116_02-VBHN-VPQH.docx",
+      "sha256": "9ab84f1ef151e02a50db14e06b528eca0b0668d37f5a092a0bb6fb94ee41fb0e",
+      "bytes": 73447,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_116_02/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwGV144Agq7AW0IN7LX7oWpXiW1a7RNo2dW1sPgCwXjcLxZP5M7vRT7OHEg6G0NdFg&file_name=2026_116_02%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

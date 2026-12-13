@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40446",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-40446.htm",
+  "fetched_at": "2026-12-13T05:54:39.507379383Z",
+  "page_sha256": "4a9310dc4c35e37d3993937966ade7cf1a111ebaf75d4c84ba75f54238ccf553",
+  "attrs": {
+    "Công báo": "1211 + 1212",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1211-1212-40445.htm",
+  "cong_bao_title": "Công báo số 1211 + 1212 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1211 + 1212_11-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbtfZ-vc9Buk1gzNL6Reea7evcVIWF9I9Ks1PFf9azZkMUtetw97DpvQg5x7KATHheFHivt8ih8cMn1bhVuT1_A~~&file_name=2023_1211+%2b+1212_11-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1211 + 1212_11-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbtfZ-vc9Buk1gzNL6Reea3seyKwtsBcc9Ry4PziGbSl0JQrsVJt0EL3ZQ06FAoxITCH9IcrxN1EuGVixHmiMzg~~&file_name=2023_1211+%2b+1212_11-VBHN-VPQH.doc",
+      "path": "raw/congbao/40446/2023_1211---1212_11-VBHN-VPQH.doc",
+      "sha256": "c2db338c525e277f086d9a76f458a59e53d6457e63a06077c3f2a7f9bb3c2c14",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

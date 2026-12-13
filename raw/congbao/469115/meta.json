@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469115",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-469115.htm",
+  "fetched_at": "2026-12-13T05:41:36.220541700Z",
+  "page_sha256": "7f286c9ca20e381ca789ced145a5ba70753d8834fb4a6f144ad1541c92e13bcd",
+  "attrs": {
+    "Công báo": "169",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "30/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tiếp công dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-47084.htm",
+  "cong_bao_title": "Công báo số 169 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_169_30/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5hAGEg3q4I8n77iVrSlXlHgrUOz9lkKzsAhV22yvpNn8Qgbf7nt07lFWjVtFf_DKHg~~&file_name=2026_169_30%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469115/2026_169_30-VBHN-VPQH.docx",
+      "sha256": "8137b4f9281f5362c09f4f7f841b73358013eb88250e192cced6401f6e81ce68",
+      "bytes": 78700,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_169_30/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5pVn9jvseedMC-pnZ82RheEaN6gnumYgGngb2VGo_fs4kT6n_-xa49idG1u4iA7kqw~~&file_name=2026_169_30%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

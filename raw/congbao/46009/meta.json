@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46009",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-101-vbhn-vpqh-46009.htm",
+  "fetched_at": "2026-12-13T05:45:51.689405610Z",
+  "page_sha256": "f6c2a3f822fd48da10b03442e56f03559e41aad7b09e5487cb3db2711ac749f0",
+  "attrs": {
+    "Công báo": "1259 + 1260 , 1261 + 1262",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "101/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật Hàng hải Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1259-1260-46007.htm",
+  "cong_bao_title": "Công báo số 1259 + 1260 ngày 2025-09-09",
+  "files": [
+    {
+      "name": "2025_1259 + 1260_101-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTTaHE3ourFRIFYUtWmF3PlgzluGxiSD4-hL2bsj07_QAKfUvHOYFaIkBHxve38q2kQ28Stf4Rc4UXfrpvPbtug~~&file_name=2025_1259+%2b+1260_101-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1259 + 1260_101-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTTaHE3ourFRIFYUtWmF3PnAoeowquuEBCzHioHXcIWmw0p64_g45le9dQ0Yr0oMzQoYY7zWq-BFuYQUhePLZ3w~~&file_name=2025_1259+%2b+1260_101-VBHN-VPQH.doc",
+      "path": "raw/congbao/46009/2025_1259---1260_101-VBHN-VPQH.doc",
+      "sha256": "18f2028241bc13541d6cec3e17bc9fa640bbb720b05a963ebf599f02e56b53b1",
+      "bytes": 767488,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1261 + 1262_101-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb6aOzJxwwSUM5ggBQNDyu3VzxeKhl4V6THrJGaOa1UyXhzrHU3ipDPFpk8D5mZAABKZV4RqL3rISd5YSHdxpaA~~&file_name=2025_1261+%2b+1262_101-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1261 + 1262_101-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb6aOzJxwwSUM5ggBQNDyu2g13fDdm4Pz0TgYJpP7Rq86zUP_UAlhsfLsPCvEfmm_9AQIruvVRlws9WJkCYJktA~~&file_name=2025_1261+%2b+1262_101-VBHN-VPQH.doc",
+      "path": "raw/congbao/46009/2025_1261---1262_101-VBHN-VPQH.doc",
+      "sha256": "15eeb2260e5f4d51c56ea8cfab2894bc669466f53bafc78bd671e48a33b5d8f2",
+      "bytes": 1133056,
+      "content_type": "application/msword"
+    }
+  ]
+}

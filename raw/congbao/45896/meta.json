@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45896",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-80-vbhn-vpqh-45896.htm",
+  "fetched_at": "2026-12-13T05:46:36.484583320Z",
+  "page_sha256": "fbb069114bd9b43b234623397675ca75d81d9449f73bea6791daa8568f98b45f",
+  "attrs": {
+    "Công báo": "1119 + 1120",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "80/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Nghĩa vụ quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1119-1120-45893.htm",
+  "cong_bao_title": "Công báo số 1119 + 1120 ngày 2025-09-02",
+  "files": [
+    {
+      "name": "2025_1119 + 1120_80-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi0OCncxUUM6C--zxCyhrAAfQLl9DXzS7qJvj5_evphdWiC3dxpNVIvizO5Pu1X9T8hyto5glOukYYp5F9_4byA~~&file_name=2025_1119+%2b+1120_80-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1119 + 1120_80-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi0OCncxUUM6C--zxCyhrAOaEa8Nk8beXeJQgUR8zB9amMheMleTL8WKQtJgAINGTQ7swkrd-UzVyCpIbDYUIXQ~~&file_name=2025_1119+%2b+1120_80-VBHN-VPQH.doc",
+      "path": "raw/congbao/45896/2025_1119---1120_80-VBHN-VPQH.doc",
+      "sha256": "6f4f6ac6c3570d3668bb46dd11bd714a35285d6ff890c21bcef23ce695e4357c",
+      "bytes": 633856,
+      "content_type": "application/msword"
+    }
+  ]
+}

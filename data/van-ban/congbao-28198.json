@@ -1,0 +1,43 @@
+{
+  "id": "congbao-28198",
+  "so_ky_hieu": "42/VBHN-VPQH",
+  "loai": "Văn bản hợp nhất",
+  "co_quan": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+  "ngay_ban_hanh": "2018-12-10",
+  "ngay_hieu_luc": "1900-01-01",
+  "trich_yeu": "hợp nhất Luật Giáo dục đại học.",
+  "nguoi_ky": "NGUYỄN HẠNH PHÚC",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-42-vbhn-vpqh-28198.htm",
+    "fetched_at": "2026-12-13T06:02:26.850601566Z",
+    "page_sha256": "28aa1c95c4aaba49a22d8ecc2e9a6aa15262abac7c4af4f60e178154d4f8ce04",
+    "cong_bao": "Công báo số 107 + 108 ngày 2019-01-29",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-28194.htm",
+    "files": [
+      {
+        "name": "2019_107 + 108_42-VBHN-VPQH.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR52wR668ZY_sRRA0qSfI76wv5aG3h9F6IiyiZgR5lgM2UHTyoYZdWe0TbpzApC43uyhop9S7nl_0sxG3dK1niyw~~&file_name=2019_107+%2b+108_42-VBHN-VPQH.pdf"
+      },
+      {
+        "name": "2019_107 + 108_42-VBHN-VPQH.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR52wR668ZY_sRRA0qSfI764_WeXpw93mOdzcBV49GUIksJHiokKOcrYPmwLtCkUuiJtKPtl_oaKAFpf7_NWkU8A~~&file_name=2019_107+%2b+108_42-VBHN-VPQH.doc",
+        "path": "raw/congbao/28198/2019_107---108_42-VBHN-VPQH.doc",
+        "sha256": "4da6097c6a0d730de731a1674a6f3fa81272777dfddb44d86187ddfbfe48c2c3",
+        "bytes": 7634944,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/42-vbhn-vpqh-2018.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI"
+      ]
+    }
+  ],
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+}

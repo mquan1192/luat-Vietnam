@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469050",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-469050.htm",
+  "fetched_at": "2026-12-13T05:41:51.221987829Z",
+  "page_sha256": "94ea1e6e65a8decede1f965aea6c8fad1ac1602323e66596d88af15d6a75040b",
+  "attrs": {
+    "Công báo": "152",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "23/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Người cao tuổi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/152-47065.htm",
+  "cong_bao_title": "Công báo số 152 ngày 2026-03-19",
+  "files": [
+    {
+      "name": "2026_152_23/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVtxmiC9gRLYk2b9Cs-E1hSoCsVqiSMzZBzoHIdM3zixgz71Xg-YT-HZakOf_Y47biSqjKVKqPkvwCU5PsSw-Lg~~&file_name=2026_152_23%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469050/2026_152_23-VBHN-VPQH.docx",
+      "sha256": "f1db3e2424302588fb0270eedff375380228bc0034a58b4b4dd0a0bf7afb5bae",
+      "bytes": 74620,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_152_23/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVtxmiC9gRLYk2b9Cs-E1hayf-2fVjRYK0a2pesET8Q6-OBBQS1LLmGLgSsVMpz_yrngijQ9pkBDi95fWtH6THg~~&file_name=2026_152_23%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

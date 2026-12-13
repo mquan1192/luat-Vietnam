@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28606",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-28606.htm",
+  "fetched_at": "2026-12-13T06:01:12.541041522Z",
+  "page_sha256": "fa3153cb36c93f8304b61c0504447181d6af843299a8196eff8625d95f483b40",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/01/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Thư viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-28602.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_303 + 304_04-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFRxrxnGd9U5bUaTqBN-XVF3kYf_UIg-izKSC-LM-SkBZHFeV1H6ZA5lSaz7C8kwzoJhYKsLd4103hJEViPerA~~&file_name=2019_303+%2b+304_04-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_303 + 304_04-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFRxrxnGd9U5bUaTqBN-XVFnQkF3KF__4lms8uUCSb_NB2TqnEmON569LDdRyEGRGjbIIBeSpNO01OJ5EqBO2Q~~&file_name=2019_303+%2b+304_04-VBHN-VPQH.doc",
+      "path": "raw/congbao/28606/2019_303---304_04-VBHN-VPQH.doc",
+      "sha256": "54e5a0be3c5fc39cc2fe6f2d973e0be5d1be692f63a59515b8062c984426f07d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

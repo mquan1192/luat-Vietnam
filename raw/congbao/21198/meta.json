@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21198",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2016-nd-cp-21198.htm",
+  "fetched_at": "2026-12-13T05:37:17.748696473Z",
+  "page_sha256": "e3ed0cb2825d217d8c36f88351e8c2bfdf5af4adccac0984f2ed18c1af917ac9",
+  "attrs": {
+    "Công báo": "1157+1158",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "14/10/2016",
+    "Ngày hiệu lực": "14/10/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "143/2016/NĐ-CP",
+    "Trích yếu": "quy định điều kiện đầu tư và hoạt động trong lĩnh vực giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-21195.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "143_2016_NĐ-CP(15724).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoANasguaOVmJGj3O8K-L_DP3HlHJ06XHYdndA05u6O6D5xgxU-lytE-CxbktIRh7&file_name=143_2016_N%c4%90-CP(15724).pdf",
+      "path": "raw/congbao/21198/143_2016_NĐ-CP-15724-.pdf",
+      "sha256": "46e9bc108c2a4fc0bc266aeed8865ef8865a1e56a9c8ae6eaaa119fbdba87b6a",
+      "bytes": 721903,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

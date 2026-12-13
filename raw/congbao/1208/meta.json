@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1208",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-1208.htm",
+  "fetched_at": "2026-12-13T06:06:33.401327715Z",
+  "page_sha256": "dce8054bb0fc602334cdd4e4e8db950358f059f77fa0f7c5b99457c51fe86647",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-1200.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2014-01-07",
+  "files": [
+    {
+      "name": "2014_33 + 34-17_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR86Bxb92zMdIx7Ze9OrPPTsnqIb3tQqJZFqyVQ4zgCvYhwhwCCmLPy2XcR2bEm6f5&file_name=2014_33+%2b+34-17_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1208/2014_33---34-17_VBHN-VPQH.pdf",
+      "sha256": "8522ce2d528758eebe00b785e2c5b53af8a98dcd2a859622525ab9425b1dbfcb",
+      "bytes": 520723,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

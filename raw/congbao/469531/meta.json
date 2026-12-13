@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469531",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-04-2026-qh16-469531.htm",
+  "fetched_at": "2026-12-13T05:24:40.589221176Z",
+  "page_sha256": "dedde8c2ee95c78ef58d8149d0e2d03e49bdc6940b401857c181203f4d5fb985",
+  "attrs": {
+    "Công báo": "285",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/04/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "04/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Công chứng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-47204.htm",
+  "cong_bao_title": "Công báo số 285 ngày 2026-05-27",
+  "files": [
+    {
+      "name": "2026_285_04/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHrDeggv8ecu2g23wsbYpL7n35p1hyvK6gtQ0eSOiw74u2bvGEiArsYIy90WwHfXIiccbBa4O0uL_Zs-IT89qWA~~&file_name=2026_285_04%2f2026%2fQH16.docx",
+      "path": "raw/congbao/469531/2026_285_04-2026-QH16.docx",
+      "sha256": "657e477638ee565e9d9ba6c8cce2f5909e5bdf536c97b8f3db0117b635216837",
+      "bytes": 74303,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_285_04/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHrDeggv8ecu2g23wsbYpL0S3EX9KLub3rGVGRrDqLaXVktBfJL5Lz5cb7XgQjpotm_0p8BTQjUdI-v7yFg1Enw~~&file_name=2026_285_04%2f2026%2fQH16.pdf"
+    }
+  ]
+}

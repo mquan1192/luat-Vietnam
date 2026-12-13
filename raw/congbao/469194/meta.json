@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469194",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-64-vbhn-vpqh-469194.htm",
+  "fetched_at": "2026-12-13T05:40:23.207121539Z",
+  "page_sha256": "5576a181acb7a3275a731391a3895e54a69372d6d9d181b2f99dc022f5dc4c70",
+  "attrs": {
+    "Công báo": "195",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "64/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Năng lượng nguyên tử"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-47111.htm",
+  "cong_bao_title": "Công báo số 195 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_195_64/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4AsIYJ1BpC5h1j2Jsvdz0TZG2H8TVZbmq74Ro2unscOQRRD9fkPtOKd0O2vdqQi2ug~~&file_name=2026_195_64%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469194/2026_195_64-VBHN-VPQH.docx",
+      "sha256": "4d964adfdca2a005a0e035216ee31bd8c426ca42711d1289cdae9a97d3db2d05",
+      "bytes": 131091,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_195_64/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4Mb-KGQNnmPOe7Ov7srDcYfjVB07QYMmWgRLzSp4LyI4QPoPRHVJcRphALaNEgQR1A~~&file_name=2026_195_64%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

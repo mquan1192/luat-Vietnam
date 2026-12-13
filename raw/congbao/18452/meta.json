@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18452",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-109-2015-qh13-18452.htm",
+  "fetched_at": "2026-12-13T05:34:19.787039800Z",
+  "page_sha256": "2f44c631378a731891cfff11cf6cdc4dd7a041d4ee2d68a3e8d702bc984eb3ce",
+  "attrs": {
+    "Công báo": "1269+1270",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2015",
+    "Ngày hiệu lực": "27/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "109/2015/QH13",
+    "Trích yếu": "về việc thi hành Bộ luật hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12691270-18451.htm",
+  "cong_bao_title": "Công báo số 1269+1270 ngày 2015-12-31",
+  "files": [
+    {
+      "name": "109_2015_QH13(13080).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkOaQAxSLn0MeS2a1oqNc64KUc_DZlrOqwjOBSnQ9kXdIpmVhbkMN8xJwPOpRKF9T&file_name=109_2015_QH13(13080).pdf",
+      "path": "raw/congbao/18452/109_2015_QH13-13080-.pdf",
+      "sha256": "1cf035a4c17c81d7d538d2d6fe5555c4ae1baef082efb67c4551b5deb1625d18",
+      "bytes": 296851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

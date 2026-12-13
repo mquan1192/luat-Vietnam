@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-bng-21410.htm",
+  "fetched_at": "2026-12-13T05:36:13.834896684Z",
+  "page_sha256": "7e6ba8defbddd1978030dd05b647ab9d98c036a22e56f883d05e560726c62ed4",
+  "attrs": {
+    "Công báo": "1215+1216",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN QUỐC DŨNG",
+    "Số, ký hiệu": "06/2016/TT-BNG",
+    "Trích yếu": "hướng dẫn thực hiện Điều 15 tại Nghị định số 17/2014/NĐ-CP ngày 11/3/2014 của Chính phủ về tổ chức và hoạt động của thanh tra Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12151216-21406.htm",
+  "cong_bao_title": "Công báo số 1215+1216 ngày 2016-11-30",
+  "files": [
+    {
+      "name": "06_2016_TT-BNG(15936).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlUScmqRUqUhs1CaErTk-RnjETDOXOvKlnGLjvzg6cabYj3QN88eHiffPjPoVInLE&file_name=06_2016_TT-BNG(15936).pdf",
+      "path": "raw/congbao/21410/06_2016_TT-BNG-15936-.pdf",
+      "sha256": "34800ee696e3eafc8a0fbae8575456765733d3afeeb2bbcd3467d8add2f019e6",
+      "bytes": 403123,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

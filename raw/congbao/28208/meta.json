@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28208",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-50-vbhn-vpqh-28208.htm",
+  "fetched_at": "2026-12-13T06:02:18.263294739Z",
+  "page_sha256": "6ea80318918679a514bcef13afe994a5872a4a7c21d4efa038fac64a5a7d78c5",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "50/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-28206.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_111 + 112_50-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrKW0fCpujaX7YJFO7ob77c1khq_x0oNbMlrvL_CEgtIunBzV-5HeTC8nBT0E6QiVMovNG3uxH6Xur1F3AlmD6Q~~&file_name=2019_111+%2b+112_50-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_111 + 112_50-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrKW0fCpujaX7YJFO7ob77RYFg38Cuu6ZaGI7xNY6-RPYE03Y8rzfpgv5EYvsDjHGvhua1CHjRrE4kNbEKDcaKg~~&file_name=2019_111+%2b+112_50-VBHN-VPQH.doc",
+      "path": "raw/congbao/28208/2019_111---112_50-VBHN-VPQH.doc",
+      "sha256": "18a180e448851303f5bea3198ac42a05c482e598a331a7c41684b4baf14ba9ae",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

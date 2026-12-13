@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33454",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-33454.htm",
+  "fetched_at": "2026-12-13T05:57:35.946721500Z",
+  "page_sha256": "cb3173f4b10cba8d162ab067d62507503f589f264df26e4cbe10b1655d7744db",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "33/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-33453.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2021-03-26",
+  "files": [
+    {
+      "name": "2021_473 + 474_33-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxtMQc1rS8efsP8me3EKAfU6t6BbaCbY-awfJmcOkwU6bwRMJPNOmQkwmaBTxX46nn9Wx4fuHPu7h9HRh_yX6RQ~~&file_name=2021_473+%2b+474_33-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_473 + 474_33-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxtMQc1rS8efsP8me3EKAfSNT8TLJ1_yh6FrJ8abWW_TaatExmnxDg1AYVr_wLeTa9mkgxN0zA06Eb3qtqRC8pw~~&file_name=2021_473+%2b+474_33-VBHN-VPQH.doc",
+      "path": "raw/congbao/33454/2021_473---474_33-VBHN-VPQH.doc",
+      "sha256": "340c1bc500c115bb98d77c27e0644a71200bf8b20776f6a67608dc76dedc16cb",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

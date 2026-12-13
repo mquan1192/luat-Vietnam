@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "15631",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-68-2014-qh13-15631.htm",
+  "fetched_at": "2026-12-13T05:35:36.611757270Z",
+  "page_sha256": "0a7da71541b8b4a1f82031371d10003051183d4fbf733c893b4899fd53c9135a",
+  "attrs": {
+    "Công báo": "1175+1176 , 1177+1178",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "26/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "68/2014/QH13",
+    "Trích yếu": "Luật doanh nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11751176-15629.htm",
+  "cong_bao_title": "Công báo số 1175+1176 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1175+1176-68_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu9MJMmG5X1L0qONaP6pPRDDzVUOdrgMEHimFbn2XLQn5SFHB8SxvFchmxvsHBD2P0prkt61id4g0CWF6lz-2pQ~~&file_name=2014_1175%2b1176-68_2014_QH13.pdf",
+      "path": "raw/congbao/15631/2014_1175-1176-68_2014_QH13.pdf",
+      "sha256": "a4110ad26f153c87ed88c4ad5e9ace0a9eeebc0def9939683d8d16bdff96e130",
+      "bytes": 1024498,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1177+1178-68_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu9MJMmG5X1L0qONaP6pPRHQ1EmR7HrgLhYil9fMfQMuEl7V3hEaiFdjj8kj3wrDn9VTxuXQiSW7R3Kv2fZMtTA~~&file_name=2014_1177%2b1178-68_2014_QH13.pdf"
+    }
+  ]
+}

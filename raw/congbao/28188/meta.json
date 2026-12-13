@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28188",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-35-vbhn-vpqh-28188.htm",
+  "fetched_at": "2026-12-13T06:02:35.963620523Z",
+  "page_sha256": "479d81a8d37727d3328d937a7e3155854b9a3d31efdaeac473c8250090eba9f6",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "35/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ và kiểm dịch thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-28182.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_103 + 104_35-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRObFHSWK6pRnYrzfIfCtGfknN7h9BcM6r07OFnKXVpcjo2NLTk4eBBnVRb9OdSi6ND0vZPSLO3Tbp5wttnuIHVg~~&file_name=2019_103+%2b+104_35-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_103 + 104_35-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRObFHSWK6pRnYrzfIfCtGftNUEXrrnC2KLCoNV4x9dLgfYscozL39qxY7hUcDvaRMWWaGVNXknBs5G1XcV2d52A~~&file_name=2019_103+%2b+104_35-VBHN-VPQH.doc",
+      "path": "raw/congbao/28188/2019_103---104_35-VBHN-VPQH.doc",
+      "sha256": "e450f22b2cc7de828d1225fa3cacfdd897b8003f919c67d4ec057e17ba257ff3",
+      "bytes": 10059776,
+      "content_type": "application/msword"
+    }
+  ]
+}

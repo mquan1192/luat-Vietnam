@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45587",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-66-2025-qh15-45587.htm",
+  "fetched_at": "2026-12-13T05:27:58.692376970Z",
+  "page_sha256": "3b4951878a507dd01292140724fe75e653a4cee0a6ab6f5c7461606cca46d0b3",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "66/2025/QH15",
+    "Trích yếu": "luật Thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-45585.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2025-07-25",
+  "files": [
+    {
+      "name": "2025_973 + 974_66-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbaSG6iXW7WHuv1-LSW70zwOYHIR0SmEiJ7c8kgH0t73BjfMubFgMnqClh6PBelln_Xvw4z8z2NHb6kTvlv9ibw~~&file_name=2025_973+%2b+974_66-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_973 + 974_66-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbaSG6iXW7WHuv1-LSW70z7bbJLEQ4EMfMozuGozfHqKcQgo3jB8NsXqdvmp2icLwp7hMOPhfOjnE6o3D68Eu4w~~&file_name=2025_973+%2b+974_66-2025-QH15.doc",
+      "path": "raw/congbao/45587/2025_973---974_66-2025-QH15.doc",
+      "sha256": "dbd42f150e2858ee658699d000e121b43b69b8859bc924f3ee692e82dd60020f",
+      "bytes": 27756032,
+      "content_type": "application/msword"
+    }
+  ]
+}

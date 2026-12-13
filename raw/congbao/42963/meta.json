@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42963",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-42963.htm",
+  "fetched_at": "2026-12-13T05:51:01.337759104Z",
+  "page_sha256": "ebe2883d5e17e4f03d5a336f9fcd219c9b6831c8b007cb1c76cce4696ed18ebb",
+  "attrs": {
+    "Công báo": "1177 + 1178",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "22/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1177-1178-42962.htm",
+  "cong_bao_title": "Công báo số 1177 + 1178 ngày 2024-10-30",
+  "files": [
+    {
+      "name": "2024_1177 + 1178_22-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq8cRBMcEGBVz-BiqkuYucRRIbTkON3RwjjhAaWJMS2am3Yu-nRphiQBmsPLnJriOEof31hBpq97radciWOEEng~~&file_name=2024_1177+%2b+1178_22-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1177 + 1178_22-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq8cRBMcEGBVz-BiqkuYucV9QsnBI9ZI2VYXD-QLS9O9f2b0VU13EUZUb9hE_e75pEFY8nNUYlOaTNGVYo925MA~~&file_name=2024_1177+%2b+1178_22-VBHN-VPQH.doc",
+      "path": "raw/congbao/42963/2024_1177---1178_22-VBHN-VPQH.doc",
+      "sha256": "1ee08cc230c0f8180f7d3a864bd40df87416d2777cc7041cc1c7029d7f073e50",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

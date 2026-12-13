@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42931",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-42931.htm",
+  "fetched_at": "2026-12-13T05:51:45.971884885Z",
+  "page_sha256": "335958472572d6e6722760c57dadfe26c3e3fa7dcda80b2736f80f6deba57371",
+  "attrs": {
+    "Công báo": "1151 + 1152",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1151-1152-42930.htm",
+  "cong_bao_title": "Công báo số 1151 + 1152 ngày 2024-10-27",
+  "files": [
+    {
+      "name": "2024_1151 + 1152_18-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Tsd2i-gsj9gjJ3YDNvdImUz7C7hJKaQPnyTLmg_NAtNrWXOaOCtIybBHJWcJ8o_JS2C6EX48UaGtB6idIUdiA~~&file_name=2024_1151+%2b+1152_18-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1151 + 1152_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Tsd2i-gsj9gjJ3YDNvdIrEMp3ZIiD96IkYSvNp1ySY31zUKHdt5nIrGecmhGmnqDEEMmN6OTYO77ZNllvxpRg~~&file_name=2024_1151+%2b+1152_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/42931/2024_1151---1152_18-VBHN-VPQH.doc",
+      "sha256": "0a67c5e4a94f73d6d9786cf321f8a20c10ee9b5dc05d5f6ebaabf664fa582f0a",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

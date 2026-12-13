@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3728",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-49-2014-qh13-3728.htm",
+  "fetched_at": "2026-12-13T05:36:08.597410757Z",
+  "page_sha256": "afb106febfca2efaa6402776c687612a2af4e6c092e90cef8012753e6310e5d8",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "49/2014/QH13",
+    "Trích yếu": "Luật đầu tư công"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-11711.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2014-07-17",
+  "files": [
+    {
+      "name": "2014_687 + 688-49_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4_WAQcujGIyi3kCqL2Uq9dbSIDXuXA4Q-HlqGrBPCljOnUsS63Qh2MPGNofgTMA3&file_name=2014_687+%2b+688-49_2014_QH13.pdf",
+      "path": "raw/congbao/3728/2014_687---688-49_2014_QH13.pdf",
+      "sha256": "bd0d18951b794868f9b43761dfa29d51091aac7acad979d4f72ebb5257bdd04a",
+      "bytes": 771298,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

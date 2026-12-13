@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469528",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-01-2026-qh16-469528.htm",
+  "fetched_at": "2026-12-13T05:24:46.549037287Z",
+  "page_sha256": "caf24b0a672f99d2aaf5a2c3ba42072aa9bd954149a5a25f95b3b8bed58d8dfe",
+  "attrs": {
+    "Công báo": "284",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/04/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "01/2026/QH16",
+    "Trích yếu": "Luật Tiếp cận thông tin"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/284-47203.htm",
+  "cong_bao_title": "Công báo số 284 ngày 2026-05-26",
+  "files": [
+    {
+      "name": "2026_284_01/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCYe_e--Pj2drRgJZ2o2anOuXJ5gTvLuYk320r2xcWVDZNycA0uFc-Ob-4YDyQUZbqifGxl-2si6iTskN33rhRg~~&file_name=2026_284_01%2f2026%2fQH16.docx",
+      "path": "raw/congbao/469528/2026_284_01-2026-QH16.docx",
+      "sha256": "d7ee886570be21c9ed530fbf1c525c11f82b23d46f03a013bd3438e1772efa06",
+      "bytes": 72029,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_284_01/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCYe_e--Pj2drRgJZ2o2anJMHXKnYqqBNHXHsqbBdaOr_P5Gc_MD_w8_k2xbc3smUmUDG5doLAgXd7s3ixKr2dg~~&file_name=2026_284_01%2f2026%2fQH16.pdf"
+    }
+  ]
+}

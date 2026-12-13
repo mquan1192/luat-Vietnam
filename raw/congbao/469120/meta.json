@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469120",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-35-vbhn-vpqh-469120.htm",
+  "fetched_at": "2026-12-13T05:41:26.216005156Z",
+  "page_sha256": "ea62259d3a210677cfddf265aa7080606cfc418631f8a500241343a25f56d5bd",
+  "attrs": {
+    "Công báo": "171",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "35/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hóa chất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-47086.htm",
+  "cong_bao_title": "Công báo số 171 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_171_35/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JrPRqEC2D26o6wOa0637JzYxbJiLQbneqCc22XUeOg2f0Y-gsJYQGT1JdnLvGxNRKw~~&file_name=2026_171_35%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469120/2026_171_35-VBHN-VPQH.docx",
+      "sha256": "763cdda46943e10a906dea07167ce6b4b1e5318074b27ff36ed05962b5ec70c4",
+      "bytes": 92502,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_171_35/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JhGib5ltOvxiZx0s_6yhMf157Z_q2XLq9K0H7vE9vy--N5lPbcReQNzfKNOsnj8g_Q~~&file_name=2026_171_35%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1289",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-1289.htm",
+  "fetched_at": "2026-12-13T06:06:24.401186153Z",
+  "page_sha256": "dbf364889ee9875eae2a5a50b119bfeedb0498cc59afdc627912413696e8fc61",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "25/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh tổ chức điều tra hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-1282.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_43 + 44-25_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSoU2l_RPbsTcfihu7P387YPNQ-Kck6fZCBTzSP8UgpKsV0DpMyCZ_UR_4zg2jldu&file_name=2014_43+%2b+44-25_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1289/2014_43---44-25_VBHN-VPQH.pdf",
+      "sha256": "08eb7d99c9bb6b98df0c57a22e0789b9fad1ce4f13c31567fccb62cd9c8f53b6",
+      "bytes": 476352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

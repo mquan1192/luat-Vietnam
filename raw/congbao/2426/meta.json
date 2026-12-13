@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2426",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-29-2013-qh13-2426.htm",
+  "fetched_at": "2026-12-13T05:36:42.733085951Z",
+  "page_sha256": "2b1698c6bf127b80f25ab08fe5ae52bcdca2b87fc67de2751dba5399fe216803",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "29/2013/QH13",
+    "Trích yếu": "Luật khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-6320.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_405 + 406-29_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgOJpsXuHlLGZXylYkbF61H6EuX_W9vUy2efmgBY8bJzK2vQVTcDJ87EAxzGpgeBk&file_name=2013_405+%2b+406-29_2013_QH13.pdf",
+      "path": "raw/congbao/2426/2013_405---406-29_2013_QH13.pdf",
+      "sha256": "6bd8ab89e2291b468df960c38f1fe04efe276040d1d3b6bf15560b3f7085879e",
+      "bytes": 648668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

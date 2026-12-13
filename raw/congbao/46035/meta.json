@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46035",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-105-vbhn-vpqh-46035.htm",
+  "fetched_at": "2026-12-13T05:45:25.516288705Z",
+  "page_sha256": "19a5d527aef0b04a1872a6eafdd8a4766f135a9422c08d4d19c653db087e8958",
+  "attrs": {
+    "Công báo": "1283 + 1284",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Vũ Mạnh Hà - Lê Quang Tùng",
+    "Số, ký hiệu": "105/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1283-1284-46032.htm",
+  "cong_bao_title": "Công báo số 1283 + 1284 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1283 + 1284_105-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS2kSD3pSXcdUEDhGBc_6bWppXvzgxmDLH9Fs6D2Q3j2U6vDZguoTW5vE-LpaVxvtyCA5U4s1hmolbsm9A7Z_g~~&file_name=2025_1283+%2b+1284_105-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1283 + 1284_105-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyS2kSD3pSXcdUEDhGBc_6VEg5Ff7L5usG7NAgwepUNvJKfjtHZGIcZmdZpZm9lB-PLL-PAcjR8UdeWfk9_ZCEw~~&file_name=2025_1283+%2b+1284_105-VBHN-VPQH.doc",
+      "path": "raw/congbao/46035/2025_1283---1284_105-VBHN-VPQH.doc",
+      "sha256": "a2bb1d10fc643b64e9de080673fc2a8a5e833b947c09fe9f255e6fcb9d6ffa67",
+      "bytes": 719360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27006",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-27006.htm",
+  "fetched_at": "2026-12-13T06:03:15.707434488Z",
+  "page_sha256": "1275da6053dc79e17be03fad0a2fb5d2b5579b27364e5e72ec13c35a15cded18",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống tác hại của thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-27003.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2018-08-04",
+  "files": [
+    {
+      "name": "2018_829 + 830_08-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-83lUvazLEALFKZlSWk27UCQp1lg9WVJzoA40AKuiNEUeZuClX2YJVx4GGmb0-vW9npLYr9mfl194aRN-h6Ihw~~&file_name=2018_829+%2b+830_08-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_829 + 830_08-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-83lUvazLEALFKZlSWk27YGvbnmLrUlABXNnHm8Y0kQX_G_GTUQAY3kLzlMQvo-DzYMu6MtSbdo6Y2PgnvIyLA~~&file_name=2018_829+%2b+830_08-VBHN-VPQH.doc",
+      "path": "raw/congbao/27006/2018_829---830_08-VBHN-VPQH.doc",
+      "sha256": "581408fdb5d4e8d49364dcf4a569ec4ee72c18fde4b4e312726f673bc40fe7c1",
+      "bytes": 609792,
+      "content_type": "application/msword"
+    }
+  ]
+}

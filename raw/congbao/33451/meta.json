@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33451",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-33451.htm",
+  "fetched_at": "2026-12-13T05:57:41.091718536Z",
+  "page_sha256": "5c7cca92c6cde8e4ac1d1486e86b3ab1c32f19e1ffd5b84a5e3d746ccd11da5f",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "30/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-33449.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2021-03-26",
+  "files": [
+    {
+      "name": "2021_471 + 472_30-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZUYfC2MFhcqhM7iTF8wEUklJHsrx8X9tJhlzph149Kf_EcFzwjkOtdlXU7fk4MCwS8j9NGsMWDsAw27ZAEf1w~~&file_name=2021_471+%2b+472_30-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_471 + 472_30-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZUYfC2MFhcqhM7iTF8wEZk9Cvqxj6TpQ89EWIQ78UFso3zBtSFovLLEaJfPc9aCrOsFvoHOtLm8aG7Bs5_sRw~~&file_name=2021_471+%2b+472_30-VBHN-VPQH.doc",
+      "path": "raw/congbao/33451/2021_471---472_30-VBHN-VPQH.doc",
+      "sha256": "21577c821f5da1e60cf818bc72382b6847bfcf6adefb08e673ac6c78285e2c93",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30916",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-30916.htm",
+  "fetched_at": "2026-12-13T06:00:07.303031879Z",
+  "page_sha256": "e7bfca90d4c1ab7528603b38e5649591b0ede20c2bfd9ffc0999e54287a1d918",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "21/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tổ chức Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-30914.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2020-03-27",
+  "files": [
+    {
+      "name": "2020_309 + 310_21-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrDFq39uFruxzadgWJsIaAi-N9or7ZIHrYyYIQr5T1Fk95nAoaIebJKYnx6aoXK-WIa-UFrs7747lnlcs_PMasw~~&file_name=2020_309+%2b+310_21-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_309 + 310_21-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrDFq39uFruxzadgWJsIaArQUVvyYECU2YNLeO1fPE9_TNxT_Vv1DYQ6DZsO3TZXRT74NI7mVIpShBnncW8X5Sw~~&file_name=2020_309+%2b+310_21-VBHN-VPQH.doc",
+      "path": "raw/congbao/30916/2020_309---310_21-VBHN-VPQH.doc",
+      "sha256": "0042e302307f79b1ff0904f3df9978b5a10cf947dc29432a1e0067d6688541f6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

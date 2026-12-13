@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7114",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-7114.htm",
+  "fetched_at": "2026-12-13T06:06:48.543308159Z",
+  "page_sha256": "3d56184e756661fbfa1c929668f63948b8fd479994c30863fd29f166a4ff8823",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh dân số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-7109.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2013-08-08",
+  "files": [
+    {
+      "name": "2013_463 + 464-14_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDsdd8zj6-v1-nFjeEeff8DIHkP9U22duYIl5jewgnPY75RyjNMbiASKDm2O6MuF&file_name=2013_463+%2b+464-14_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7114/2013_463---464-14_VBHN-VPQH.pdf",
+      "sha256": "f79980d981d9bf7aa0c531fbd8497f1078a725fb86bf8c91690e6218479fde96",
+      "bytes": 493584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

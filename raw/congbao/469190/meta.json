@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469190",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-60-vbhn-vpqh-469190.htm",
+  "fetched_at": "2026-12-13T05:40:32.208072372Z",
+  "page_sha256": "52e3542e6401854ddb5bac6e281efea7e919c569603779f277172afe1d8d3e25",
+  "attrs": {
+    "Công báo": "194",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "60/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/194-47110.htm",
+  "cong_bao_title": "Công báo số 194 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_194_60/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4BS3BH5GJMWqENI-ZBLonCYgGCDOova6AY4YW9Z6pgdeNJ4sFmAAcljCq6D4CXJGcA~~&file_name=2026_194_60%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469190/2026_194_60-VBHN-VPQH.docx",
+      "sha256": "a0c011bd23f22b0086e90d08820888316f19dcdb82e1c3f26059eaf59435fce1",
+      "bytes": 96440,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_194_60/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4AXkJao0hfXxtr4osHaux2VZnHOhAQ7obkTqd6am5lgSfj9r9Wnxjs9Pw91EkRK5FA~~&file_name=2026_194_60%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

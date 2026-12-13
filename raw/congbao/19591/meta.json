@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19591",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-nq-cp-19591.htm",
+  "fetched_at": "2026-12-13T05:35:14.740664339Z",
+  "page_sha256": "ad3f5ea361843aaec2703cba9d35dfb944bceb435980741b918886da66e0a7e4",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2016",
+    "Ngày hiệu lực": "09/05/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "33/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-19581.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2016-05-15",
+  "files": [
+    {
+      "name": "33_NQ-CP(14101).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDZGAYktikC05MHjGwzXjXLiVlGtjNDVDs-vGb-9ApmcoPOVJVvQlaHa_dY_T_3DI&file_name=33_NQ-CP(14101).pdf",
+      "path": "raw/congbao/19591/33_NQ-CP-14101-.pdf",
+      "sha256": "f977fbb54fa335d0e0ce27c642cfa490e1b26ec895fc0c48226e74536deea8de",
+      "bytes": 370969,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

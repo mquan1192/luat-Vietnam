@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2771",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-10-2012-qh13-2771.htm",
+  "fetched_at": "2026-12-13T05:37:14.746280841Z",
+  "page_sha256": "c64e5bb6fe697847150a3970551e5f20303cf377f9d110d32fc774908712b731",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2012",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "10/2012/QH13",
+    "Trích yếu": "Bộ luật Lao động"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-16409.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_475 + 476-10_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1AX-Ev7tC9j_xrnIJnKDk1P0Swr6bixBELf12brVHLVoBxxF5xGzGyzWINg0gwK6&file_name=2012_475+%2b+476-10_2012_QH13.pdf",
+      "path": "raw/congbao/2771/2012_475---476-10_2012_QH13.pdf",
+      "sha256": "86b16fbeba9dede5102161d790aa7f0f0317f8c2a5f1eed9ee6f7b41c8bd02eb",
+      "bytes": 680051,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28547",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-28547.htm",
+  "fetched_at": "2026-12-13T06:02:09.332320263Z",
+  "page_sha256": "7ec4cd7231bb8e2e30802f1be6dadfe0417dd3744c4e1b40901d9a6e5b88983d",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Điện ảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-28544.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2019-03-08",
+  "files": [
+    {
+      "name": "2019_273 + 274_18-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrQdokP3NwrSAf98VcS1fpiMDh04Ho1mk9PGVMpD7FfIqVtkEWuwQiQCfcqps4EFExjfZkre3GtzPAFd3YhcCtA~~&file_name=2019_273+%2b+274_18-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_273 + 274_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrQdokP3NwrSAf98VcS1fplGL_6CtqaoSJU-kxqtwOlgtzLmi8giFw9CW1RQi4n88hKziPkXyjz74BukeL6P3PQ~~&file_name=2019_273+%2b+274_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/28547/2019_273---274_18-VBHN-VPQH.doc",
+      "sha256": "211b9b204f43364f58698eae96c0c54061f2d566932a54514d9668804e76c109",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

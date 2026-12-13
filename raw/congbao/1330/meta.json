@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1330",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-1330.htm",
+  "fetched_at": "2026-12-13T06:06:20.400260323Z",
+  "page_sha256": "4effee9a67ff6b6b8b03eda188daaf6c32805db2b6ebf60f577798d2d7f7043d",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "30/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật đất đai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-1329.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_47 + 48-30_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuPITexTtfqquhWaEC6zmEI7HfSlKKTYtrWM7SgtUYetE9_AGwjFbR6QAulUrppjX&file_name=2014_47+%2b+48-30_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1330/2014_47---48-30_VBHN-VPQH.pdf",
+      "sha256": "d1b9b20f0f8b3dfef7d6fa3567ac11851a3a84db3d0b74e1942e01d4eb75bd34",
+      "bytes": 1064478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

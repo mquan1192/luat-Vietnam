@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469382",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-98-vbhn-vpqh-469382.htm",
+  "fetched_at": "2026-12-13T05:39:10.195526827Z",
+  "page_sha256": "eb5c1bd64e738ebc9b59e4ab0608f145811bf209770e5a513cb12218d7ff26ce",
+  "attrs": {
+    "Công báo": "254",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/04/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "98/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ môi trường"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/254-47172.htm",
+  "cong_bao_title": "Công báo số 254 ngày 2026-04-28",
+  "files": [
+    {
+      "name": "2026_254_98/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvuXB-iCS0WLv_9Y94aT1sulDJ3FQdAPmClipWmyIyQxEMuoY4yQS87Id52fjr-HgwAY_seFozjh9TMZW5OAITw~~&file_name=2026_254_98%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469382/2026_254_98-VBHN-VPQH.docx",
+      "sha256": "1802942456fc4133728226d078d55132461e5c92ec068f043c823346df091dea",
+      "bytes": 243369,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_254_98/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvuXB-iCS0WLv_9Y94aT1svafqsjYaFnbRnzylTWLh7hq2p_KcG8L6qf7e8wAddP1vaycHKkkXtC_6T0ILFHS-A~~&file_name=2026_254_98%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "congbao-40427",
+  "so_ky_hieu": "03/VBHN-VPQH",
+  "loai": "Văn bản hợp nhất",
+  "co_quan": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+  "ngay_ban_hanh": "2023-08-02",
+  "ngay_hieu_luc": "1900-01-01",
+  "trich_yeu": "hợp nhất Luật Hàng không dân dụng Việt Nam.",
+  "nguoi_ky": "Bùi Văn Cường",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-40427.htm",
+    "fetched_at": "2026-12-13T06:27:48.473685503Z",
+    "page_sha256": "e691128722608f51f3602fc94f0bd97dcb09160e86807edb8be278692812f640",
+    "cong_bao": "Công báo số 1195 + 1196 ngày 2023-11-26",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1195-1196-40426.htm",
+    "files": [
+      {
+        "name": "2023_1195 + 1196_03-VBHN-VPQH.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtUrNuijVj_LuiDY1IQ36Bs0_T9-451FfO0G44gzMypMB2-taadRjvJ7pFoRsZjoevzKKFea_ME69v0WlTfHlrQ~~&file_name=2023_1195+%2b+1196_03-VBHN-VPQH.doc"
+      },
+      {
+        "name": "2023_1195 + 1196_03-VBHN-VPQH.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtUrNuijVj_LuiDY1IQ36BtR0DAU3fUPKTbiyH8fwIOIx7KQPT4RGIpAt5sUIs8xkxHabUTYSDIS3uUEs5l28HA~~&file_name=2023_1195+%2b+1196_03-VBHN-VPQH.pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2023.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+}

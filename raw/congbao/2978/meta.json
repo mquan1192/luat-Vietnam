@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2978",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-2978.htm",
+  "fetched_at": "2026-12-13T06:05:45.411223798Z",
+  "page_sha256": "f0361e8b3dd3fb77fc1244b7128acd92f834c44d6ec5dff91a0000eb04fab0c5",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "09/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật hàng không dân dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-2976.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_27 + 28-09_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGsaHUelNl3o_J51L8WkoHrZ3oNnVZTx2d0lHaQfRjUnB1vCrmON_DshdL_07auyJ&file_name=2015_27+%2b+28-09_VBHN-VPQH.pdf",
+      "path": "raw/congbao/2978/2015_27---28-09_VBHN-VPQH.pdf",
+      "sha256": "fd622fdeceb9c415cef273394d6d533c95c776a6c2f19f2037548cb0c36e4f79",
+      "bytes": 1266688,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

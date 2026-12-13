@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2524",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-30-2013-qh13-2524.htm",
+  "fetched_at": "2026-12-13T05:36:41.691307800Z",
+  "page_sha256": "d17a0ff08656f049a72e59a1d58f4a140dde13690dd2ea9dc5e8a7dc421e2b8e",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "30/2013/QH13",
+    "Trích yếu": "Luật giáo dục quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-6320.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_405 + 406-30_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dqsdRfIrmkpFR0GHN7gSY5_bsKAG8m8sOZqBQp7YtuYvGX76XGT9HMcT7XDTN2V&file_name=2013_405+%2b+406-30_2013_QH13.pdf",
+      "path": "raw/congbao/2524/2013_405---406-30_2013_QH13.pdf",
+      "sha256": "a96c44660a82911c24fc9724436ef3aa8b1f9123f408c5f1afef5989eac9c5a3",
+      "bytes": 432997,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

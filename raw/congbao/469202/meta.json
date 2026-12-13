@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469202",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-72-vbhn-vpqh-469202.htm",
+  "fetched_at": "2026-12-13T05:40:06.204383359Z",
+  "page_sha256": "8c1404a73e388142626af8819c23cb75288669905599bc740e8bf9006c3e7c52",
+  "attrs": {
+    "Công báo": "199",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "72/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-47115.htm",
+  "cong_bao_title": "Công báo số 199 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_199_72/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuOCMnx-dg8OzlozL3ikhWgjED7mG1hHx9rQUSB_ZFqjSG_YNjzpzDYNF_WbEByuJBA~~&file_name=2026_199_72%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469202/2026_199_72-VBHN-VPQH.docx",
+      "sha256": "bc03c71ad21e61ebdda12e01b01d810db1eca0ee33d307827e5e66ab153030ab",
+      "bytes": 189617,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_199_72/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuHhd1fgB_SYhTvYWjBPHTerPFuORguKCcdCRDYI5cIUDUB2zpRAJE2m_s3rOfD-bNw~~&file_name=2026_199_72%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

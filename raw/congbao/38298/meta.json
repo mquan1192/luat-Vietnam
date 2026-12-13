@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38298",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-11-2022-qh15-38298.htm",
+  "fetched_at": "2026-12-13T05:30:38.627026816Z",
+  "page_sha256": "eddbc5e40a2260ffbcd73e7e75195435482b1ada6c63e493f5fb771b161d1e26",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/11/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "11/2022/QH15",
+    "Trích yếu": "luật Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-38296.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2022-12-15",
+  "files": [
+    {
+      "name": "2022_907 + 908_11-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmDo1LdPlUjt3JV9to9m4X1-6y-TGSUyy40nfC0u6Z3c-ac6IZvvxArx9LY8fsVfcPO90INXb3As2XzrdUFSdw~~&file_name=2022_907+%2b+908_11-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_907 + 908_11-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmDo1LdPlUjt3JV9to9m4QJg_5SCph5JkJ0jZ6nSbMnR3IMFnly4knsSOMRgITM16fUYQxsSkaKTktb5eotQGw~~&file_name=2022_907+%2b+908_11-2022-QH15.doc",
+      "path": "raw/congbao/38298/2022_907---908_11-2022-QH15.doc",
+      "sha256": "f5139127d91541b7850f3a60a1e2e98177ccb43d427efbb693fcd176b5f402a3",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

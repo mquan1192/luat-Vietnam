@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6203",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-20-2012-qh13-6203.htm",
+  "fetched_at": "2026-12-13T05:36:54.744251283Z",
+  "page_sha256": "9f5bcf64a48fb905cbafb03d36bca5da5775ea8eb96a801d78d61abaf916d27a",
+  "attrs": {
+    "Công báo": "761 + 762",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2012",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "20/2012/QH13",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Luật luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/761-762-17479.htm",
+  "cong_bao_title": "Công báo số 761 + 762 ngày 2012-12-22",
+  "files": [
+    {
+      "name": "2012_761 + 762-20_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjz7OXUEnjwiYhpSI2ocJ-XJ36fRwuEjUnwVJEwDlIEIZu2v8e7xhRR5svasp1yMZ&file_name=2012_761+%2b+762-20_2012_QH13.pdf",
+      "path": "raw/congbao/6203/2012_761---762-20_2012_QH13.pdf",
+      "sha256": "488cf11230956a01dd95158ea6fa9639e2837e158f7bbe2edcfeb99b54919dd4",
+      "bytes": 358855,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

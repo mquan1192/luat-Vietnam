@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42933",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-42933.htm",
+  "fetched_at": "2026-12-13T05:51:44.569644153Z",
+  "page_sha256": "011a93128feeaca6968971dc54330c611ac4fbd7c7e116b626d7838fc4b06577",
+  "attrs": {
+    "Công báo": "1153 + 1154",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "09/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1153-1154-42932.htm",
+  "cong_bao_title": "Công báo số 1153 + 1154 ngày 2024-10-27",
+  "files": [
+    {
+      "name": "2024_1153 + 1154_09-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6da0qdeyZhWZ0wPpYvzXdT3Id4AZfeTwF11J25IDq6enHolF0wdUE0aET5qF-LxET8EGIGpDffsI-qHUSEROnA~~&file_name=2024_1153+%2b+1154_09-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1153 + 1154_09-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6da0qdeyZhWZ0wPpYvzXdW8HgNgFADblq9i43lnVs2q-fOL9kgkKqxb5D_uVI--ymSiM-w-c0LB-5sTjPmq3iA~~&file_name=2024_1153+%2b+1154_09-VBHN-VPQH.doc",
+      "path": "raw/congbao/42933/2024_1153---1154_09-VBHN-VPQH.doc",
+      "sha256": "c4960f432bfefb6eaa9092d29463b66f9115b54004d602ca9311e0b47e6a21ae",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

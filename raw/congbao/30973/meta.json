@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30973",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-30973.htm",
+  "fetched_at": "2026-12-13T05:59:37.225988601Z",
+  "page_sha256": "df91972695470b76e0ccac434937eccd2ac5766a5ef38688f8fb77d20dd1bde8",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-30972.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2020-04-01",
+  "files": [
+    {
+      "name": "2020_331 + 332_28-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj2cKqDa7dk9NadTd1F7FM1EgKkFshdQ0HBOQkgxo0332ICm-x2sAhAbe_mJ3itp2ZyOGcJeZeWDCf4jyTVJESw~~&file_name=2020_331+%2b+332_28-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_331 + 332_28-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj2cKqDa7dk9NadTd1F7FM4dws3LhnwyoNlDymIaHByUtDwlbaxbVn2xEkb_qyhHCflvoqSa4IIfIXjRYIUYZNw~~&file_name=2020_331+%2b+332_28-VBHN-VPQH.doc",
+      "path": "raw/congbao/30973/2020_331---332_28-VBHN-VPQH.doc",
+      "sha256": "bf81aac550169dc8fd2aa14de1914693cbd6db9552153f71bb89c33a7bdbd258",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

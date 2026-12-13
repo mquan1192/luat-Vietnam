@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-ttcp-13492.htm",
+  "fetched_at": "2026-12-13T05:36:46.741627726Z",
+  "page_sha256": "072f3aca8a5324ce66e52f1434b34e55315ab2a18f312a603fbada4382649bdb",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "04/2014/TT-TTCP",
+    "Trích yếu": "quy định về nhận định tình hình tham nhũng và đánh giá công tác phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-13490.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2014-10-06",
+  "files": [
+    {
+      "name": "2014_899 + 900-04_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReazD8a81QB2gH_6rAIzTTmzdb_eRbLw_DLkV5NA0-L11hFCFAcJdYuZHXVeQ4HWRG2hEMKf3rJKIpOafRyGEIQ~~&file_name=2014_899+%2b+900-04_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/13492/2014_899---900-04_2014_TT-TTCP.pdf",
+      "sha256": "23414a36289157865cf78634d0fd9c23598bbbf7da585435ad024a36feabb09c",
+      "bytes": 437649,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

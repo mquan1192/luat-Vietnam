@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8851",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-bct-8851.htm",
+  "fetched_at": "2026-12-13T05:37:21.749573176Z",
+  "page_sha256": "8eb1f7f9914250ea47f78c3a909432c06f916d120e68ccddc9c24d7895e8a2c1",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2013",
+    "Ngày hiệu lực": "05/12/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "24/2013/TT-BCT",
+    "Trích yếu": "quy định về danh mục, quản lý, sử dụng hồ sơ, tài liệu liên quan đến nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-8849.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2013-11-03",
+  "files": [
+    {
+      "name": "2013_719 + 720-24_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU3B09WoIqsA_uSJ9Cn8jI9LC9VvYPY5XEdc0jwW3-6iafEsXNZdj8FigQ5ePy6b4&file_name=2013_719+%2b+720-24_2013_TT-BCT.pdf",
+      "path": "raw/congbao/8851/2013_719---720-24_2013_TT-BCT.pdf",
+      "sha256": "9bd3a95d113533e071b38d4cf0e06a0be78ef0fe2b3b3807d292f5d27c5dfda9",
+      "bytes": 422090,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

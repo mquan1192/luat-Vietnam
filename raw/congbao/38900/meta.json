@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38900",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2023-qh15-38900.htm",
+  "fetched_at": "2026-12-13T05:30:19.201947387Z",
+  "page_sha256": "d7f0d247e4c1913c66b0355bc4ccb790f031004d7cd5f69b100fc1258f633084",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "09/01/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "15/2023/QH15",
+    "Trích yếu": "luật Khám bệnh, Chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-38898.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2023-02-19",
+  "files": [
+    {
+      "name": "2023_489 + 490_15-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZLXYfB36AQaxlWaEdJW1-TLcQV05bUv4d4GUwli24Hm4Ta1xJiJ8c8tE6JHXMvTibAEutPzUDphEtS1LKgzPjA~~&file_name=2023_489+%2b+490_15-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_489 + 490_15-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZLXYfB36AQaxlWaEdJW1-UOq5hc4oiv-lXaiJFbruoR4CO-5PL9syBhob28t9LVcUggwMnwu85_NbJOY8xfsPg~~&file_name=2023_489+%2b+490_15-2023-QH15.doc",
+      "path": "raw/congbao/38900/2023_489---490_15-2023-QH15.doc",
+      "sha256": "70b05060496b20f031a8e32791d68097612c0db485ed74238704b21e33cdd89d",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28600",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-46-vbhn-vpqh-28600.htm",
+  "fetched_at": "2026-12-13T06:01:27.286626606Z",
+  "page_sha256": "404d322e0f569ca2c636b2e8076f15ba6b035acd0aea891f8059094e339b767e",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "46/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_301 + 302_46-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE27x4c1oKMcmiKyE7FpoD1qtxGkyHAt5dNXnjZUtgA5sMBhytRvy96bXSRGrDPztn2gbzg641ck-9-cbkTT4xw~~&file_name=2019_301+%2b+302_46-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_301 + 302_46-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE27x4c1oKMcmiKyE7FpoDwBEBnX4SYlFVTLNytCQTY1IWp1WwLRpuQMRgbbQyKtX4_KqJo53pk_BtQw19LZ6_A~~&file_name=2019_301+%2b+302_46-VBHN-VPQH.doc",
+      "path": "raw/congbao/28600/2019_301---302_46-VBHN-VPQH.doc",
+      "sha256": "c10e38277b04c16846c78853791c9d441b729381cef705b33cc8a690f4867ae5",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

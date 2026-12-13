@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44409",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-44409.htm",
+  "fetched_at": "2026-12-13T05:50:11.516252188Z",
+  "page_sha256": "e84c17bf6b00eaa62f8ff504784282c3a6b58afc4dd1a9702e31998ae2a4c20c",
+  "attrs": {
+    "Công báo": "491 + 492",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-44405.htm",
+  "cong_bao_title": "Công báo số 491 + 492 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_491 + 492_03-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLx6yAZwDCCU7FFb0uq5o5dFRa3TjCITA2xSzH5DLcOuSO8r2k5YcJCgvp5bdnZ6GkAQea7e-WuaXdbBk6D6N2A~~&file_name=2025_491+%2b+492_03-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_491 + 492_03-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLx6yAZwDCCU7FFb0uq5o5e07cmay6oVSIfLIwrBsnWUzrA6sEG1rL8Ddu2IUHyqJU8jTc4DMexLRKmVaphGH3w~~&file_name=2025_491+%2b+492_03-VBHN-VPQH.doc",
+      "path": "raw/congbao/44409/2025_491---492_03-VBHN-VPQH.doc",
+      "sha256": "493a17e4cc8702eb4c925135af5f091308ff8a9eb579087ed210074c91c3db62",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

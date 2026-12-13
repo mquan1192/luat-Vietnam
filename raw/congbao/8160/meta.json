@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8160",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-71-2014-qh13-8160.htm",
+  "fetched_at": "2026-12-13T05:35:20.574501319Z",
+  "page_sha256": "3b38224dfbde1dc9726d0e444ff45f280856ded06df3e73d4980e2b47dab83cc",
+  "attrs": {
+    "Công báo": "1173+1174",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "71/2014/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của các Luật về thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11731174-15622.htm",
+  "cong_bao_title": "Công báo số 1173+1174 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1173+1174-71_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiSjT6D2XO7HmqIerstaq9ryoAjHS_hndhQTal8DT-KuYwhIN89Tyc6PiCjo0aozu&file_name=2014_1173%2b1174-71_2014_QH13.pdf",
+      "path": "raw/congbao/8160/2014_1173-1174-71_2014_QH13.pdf",
+      "sha256": "75e761236041639f1ef590962bba5e56b0ce93510a8c00f856ec55095ae7ab0a",
+      "bytes": 337303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

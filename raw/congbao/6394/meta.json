@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6394",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-32-2013-qh13-6394.htm",
+  "fetched_at": "2026-12-13T05:35:28.575365318Z",
+  "page_sha256": "ede0be1327ea3fbe3955a0e18a29f5af2c1233d0f8a04fa719cd3bb84ecb981e",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "32/2013/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-6392.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_407 + 408-32_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnxAtTYvQuokEdZ3IKB-kUzAfSr0HOlRE7s6oVwDWi1QZQuvVMZsw7I-OJkYyLZ_i&file_name=2013_407+%2b+408-32_2013_QH13.pdf",
+      "path": "raw/congbao/6394/2013_407---408-32_2013_QH13.pdf",
+      "sha256": "d74a73184e59dd507117dd6994fd2bef31f8d9b54c1571e2baabf386024ae87c",
+      "bytes": 393338,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

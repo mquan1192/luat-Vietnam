@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29256",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-38-2019-qh14-29256.htm",
+  "fetched_at": "2026-12-13T05:32:13.012838733Z",
+  "page_sha256": "5b175a7793104dd4d0045f1b0b0733de212f68af401c142992c2b4b9805bca75",
+  "attrs": {
+    "Công báo": "561 + 562 , 563 + 564",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "13/06/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "38/2019/QH14",
+    "Trích yếu": "luật Quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-29254.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2019-07-18",
+  "files": [
+    {
+      "name": "2019_561 + 562_38-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuGBCmMqAeVLsRuSnRVf91wRr8UPbLcXKbEbl-KIkenIqktOwR2xRpYoKGjN391Ft8m3LOAXM5EkybTIvF9gDiw~~&file_name=2019_561+%2b+562_38-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_561 + 562_38-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuGBCmMqAeVLsRuSnRVf91_kdQFRpbc7ltjJ9yk-Fms7FD6vZpx3qm2IE9mSP72mYPKvQvUnmE8X1Lj6kghAxTA~~&file_name=2019_561+%2b+562_38-2019-QH14.doc",
+      "path": "raw/congbao/29256/2019_561---562_38-2019-QH14.doc",
+      "sha256": "9073ea7a63c2f00e9bfddfb1d47312a57358e12427237cb8f1394c0ebdd53af9",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_563 + 564_38-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuGBCmMqAeVLsRuSnRVf91_Oq7DtVmDrjBdpN2aEkFDTzC6Y1AFj7REnIaJFaQfbKmnsR8NEZwVp4rBLBAPgJlw~~&file_name=2019_563+%2b+564_38-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_563 + 564_38-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuGBCmMqAeVLsRuSnRVf91-BIshzf7MsQS5IBklV7ewG343snyYyfF1NUKk1gZa7wpzXW_BPU4VpM696C-qoWxg~~&file_name=2019_563+%2b+564_38-2019-QH14.doc",
+      "path": "raw/congbao/29256/2019_563---564_38-2019-QH14.doc",
+      "sha256": "a5de37e8a1e690d10575e490884c240f540abf609e6d5183cb48a0ecb8d5caf1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

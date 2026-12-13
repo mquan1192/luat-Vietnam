@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "915",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm",
+  "fetched_at": "2026-12-13T05:37:06.745395780Z",
+  "page_sha256": "4179a97e98b4abab68035d2fad6854c3cb4b8f900e84fba295896c68cbbd3e7f",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "20/06/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "15/2012/QH13",
+    "Trích yếu": "luật xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-16458.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2012-08-06",
+  "files": [
+    {
+      "name": "2012_479 + 480-15_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgWXpA05Xgn7Wn1DNs09EgT5bP6-6Vv2p3fyEbCMzB1RG5p4HVuWxa6iBXZD0Ugq6&file_name=2012_479+%2b+480-15_2012_QH13.pdf",
+      "path": "raw/congbao/915/2012_479---480-15_2012_QH13.pdf",
+      "sha256": "f7976dbe499aa641266c631553b1b300d2c6059f09903a943037a112c8cf2fba",
+      "bytes": 724191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

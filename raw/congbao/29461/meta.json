@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29461",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-29461.htm",
+  "fetched_at": "2026-12-13T06:00:54.121035148Z",
+  "page_sha256": "70dc6983eca8d989de062a3535c7caac3051aae0bbba9b62a6f3b33ac0b644ae",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "17/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về việc thi hành Luật Tổ chức Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-29457.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2019-08-29",
+  "files": [
+    {
+      "name": "2019_655 + 656_05-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmyjo1GcQQQW6pAE6joYq_myR3HjxlBMcu3-6fHdJCSDwuBzRXzpnNHoBfn2qZlZxRTSX61N_EI7_phHpymx8PA~~&file_name=2019_655+%2b+656_05-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_655 + 656_05-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmyjo1GcQQQW6pAE6joYq_pZHVhF03JLDREBwlVpo-QLPOwcURL1ssaBNzupNvJLdtYoUoZey9rtL4ZsLSY47xg~~&file_name=2019_655+%2b+656_05-VBHN-VPQH.doc",
+      "path": "raw/congbao/29461/2019_655---656_05-VBHN-VPQH.doc",
+      "sha256": "3940cb7bc8a2788a938ed2c25c360028529f5ae135ae0bba990dd7a6a7307035",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

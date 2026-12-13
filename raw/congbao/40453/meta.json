@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40453",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-40453.htm",
+  "fetched_at": "2026-12-13T05:54:35.501507672Z",
+  "page_sha256": "c6f7cef917e8c45800764f6c3c38855699c9aa3ef84a2d350fcc983bbd3d1dbd",
+  "attrs": {
+    "Công báo": "1215 + 1216",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1215-1216-40451.htm",
+  "cong_bao_title": "Công báo số 1215 + 1216 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1215 + 1216_07-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4LVixCJWHycR-nX7vlb2cqmx87j_vJNM34Kb2gZXL9PCSgrHkufWOlpomaPVfGc1j3qWcozJC8uzrbkwpJAIcQ~~&file_name=2023_1215+%2b+1216_07-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1215 + 1216_07-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4LVixCJWHycR-nX7vlb2ck2W8xv6ZMYogEO8Ov4zLxvXVRMl7htrtiMUiZ9A1v23LEb2WCrtMxSVL20pxgGHCA~~&file_name=2023_1215+%2b+1216_07-VBHN-VPQH.doc",
+      "path": "raw/congbao/40453/2023_1215---1216_07-VBHN-VPQH.doc",
+      "sha256": "8ed0dd0d7f894728ce900505f01b56d37809a05e1e8152cb13517570bf443fd2",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

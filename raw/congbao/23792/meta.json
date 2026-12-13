@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "23792",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-58-2017-nd-cp-23792.htm",
+  "fetched_at": "2026-12-13T05:34:25.746590724Z",
+  "page_sha256": "ec6aec32693d9cd6db433d2a6bbacadb98733268f7678994a2b3c1db8fde3a15",
+  "attrs": {
+    "Công báo": "377 + 378 , 379 + 380",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "10/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/2017/NĐ-CP",
+    "Trích yếu": "quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-23791.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2017-05-28",
+  "files": [
+    {
+      "name": "2017_377 + 378_58-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhOtNNeqDjJ4pFZbXzZxF0-yui7ZUplYHOrchTJb-FdZglwoFzR87myAWt-w_tpE8G9Brz7-2zM7oQh11jst2qg~~&file_name=2017_377+%2b+378_58-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_377 + 378_58-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhOtNNeqDjJ4pFZbXzZxF00J7TFhjbAswZKWvygteTLJF_7nKpKAhcKKpKc7d0tjI9YY6m7mjSsEUpyBhJ5XcFw~~&file_name=2017_377+%2b+378_58-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23792/2017_377---378_58-2017-NĐ-CP.doc",
+      "sha256": "d44b636fadef704e90d1e3153809b6b25aa0147e16c0e606723c12d5d92cfb95",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_379 + 380_58-2017-NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhOtNNeqDjJ4pFZbXzZxF00ipr0urIkqm_-rpfctDAtH2UR1X--AW0Qqx7pTnXIu7uGVsKLV3BIOAImR4C5FkkQ~~&file_name=2017_379+%2b+380_58-2017-N%c4%90-CP.pdf"
+    },
+    {
+      "name": "2017_379 + 380_58-2017-NĐ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhOtNNeqDjJ4pFZbXzZxF0xKFacmNWH-1pLbyuv9oopkUdtqqbdKlZnR2543MVGqkR513lJzQZm-GPeS7kJMd2w~~&file_name=2017_379+%2b+380_58-2017-N%c4%90-CP.doc",
+      "path": "raw/congbao/23792/2017_379---380_58-2017-NĐ-CP.doc",
+      "sha256": "3a313f60a813a103bee10e7b8f4d94b50cbb88c141d275248e2c2e86b58ea1d4",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    }
+  ]
+}

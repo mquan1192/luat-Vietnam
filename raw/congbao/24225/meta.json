@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24225",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-04-2017-qh14-24225.htm",
+  "fetched_at": "2026-12-13T05:33:55.752696736Z",
+  "page_sha256": "64663cbd1badc8f14b5f9210301d60ad3056dcc043e02bf95aaad453d36556d2",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "12/06/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "04/2017/QH14",
+    "Trích yếu": "luật Hỗ trợ doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-24223.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2017-07-24",
+  "files": [
+    {
+      "name": "2017_511 + 512_04-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1PocKibd7wjcNUXxO89u0UXgpOtbgcNYDD0ZQOFwT-9QmwuQFKJhQ3O3zXqFkT_6WOy5pWCCV3MlS5QsZyDcLA~~&file_name=2017_511+%2b+512_04-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_511 + 512_04-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1PocKibd7wjcNUXxO89u0dkUkq1_VOXaBBDrD4uDbV2hz6G3skA4wQ8PW6t_0rfSQ9kCFC_86nqyhb2cf3cb0Q~~&file_name=2017_511+%2b+512_04-2017-QH14.doc",
+      "path": "raw/congbao/24225/2017_511---512_04-2017-QH14.doc",
+      "sha256": "2e32b974bd115885c8f2e49385f89c4666d33dfb6bfbbae37dbdc733ef6622a2",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

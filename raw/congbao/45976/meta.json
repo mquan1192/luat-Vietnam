@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45976",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-88-vbhn-vpqh-45976.htm",
+  "fetched_at": "2026-12-13T05:46:10.120221583Z",
+  "page_sha256": "4753d6de2c814d23027923940ef47a845668d384efab2ffd413812643757a62d",
+  "attrs": {
+    "Công báo": "1243 + 1244",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Quốc Hưng - Lê Quang Tùng",
+    "Số, ký hiệu": "88/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1243-1244-45972.htm",
+  "cong_bao_title": "Công báo số 1243 + 1244 ngày 2025-09-05",
+  "files": [
+    {
+      "name": "2025_1243 + 1244_88-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVZZVbvp6BgdvzIIetJR2hSu-0lsgbevfjmSqh7LHz44Gsun1MlajhVsG9W2KRZosBTQFdMhvg4mZ7mgMZQF32g~~&file_name=2025_1243+%2b+1244_88-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1243 + 1244_88-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVZZVbvp6BgdvzIIetJR2hfIDCizGNnmnDcqazskX49nuObHtvOe5r7FYgltMP1-NuYZtBE5ouBtksdxnbgLgxw~~&file_name=2025_1243+%2b+1244_88-VBHN-VPQH.doc",
+      "path": "raw/congbao/45976/2025_1243---1244_88-VBHN-VPQH.doc",
+      "sha256": "a8158629ce9fc5bc643fdc0481deedfaf2b0a5b0f7106307aa3ca909fe304d1f",
+      "bytes": 249856,
+      "content_type": "application/msword"
+    }
+  ]
+}

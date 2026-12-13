@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3623",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-67-2011-qh12-3623.htm",
+  "fetched_at": "2026-12-13T05:34:38.201812557Z",
+  "page_sha256": "79995bb794beab68ec480e3efe5607fbce0b5ea2b88027efc668fe4bffc9ffa2",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "29/03/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "67/2011/QH12",
+    "Trích yếu": "luật Kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-11590.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2011-07-25",
+  "files": [
+    {
+      "name": "2011_419 + 420-67_2011_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ckklJtYgmDo4OkhATv0-k-LUKhhA4EqXq3zqv2osJ1q20hdvxCq0R_IZ7Giyl6k&file_name=2011_419+%2b+420-67_2011_QH12.pdf",
+      "path": "raw/congbao/3623/2011_419---420-67_2011_QH12.pdf",
+      "sha256": "bcdadb21122f86bf18464f223be49fcf302ec613a3b7ba2a0984516acaf46785",
+      "bytes": 415048,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

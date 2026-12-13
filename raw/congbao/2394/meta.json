@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2394",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-37-2013-qh13-2394.htm",
+  "fetched_at": "2026-12-13T05:36:31.734708118Z",
+  "page_sha256": "41bb57ad91e6670c6ef100ed4d009ee57f638bbe5676cfb83de493110a6bbfaf",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "37/2013/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung Điều 170 của Luật Doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-6426.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_409 + 410-37_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHnFZZSn5ul4lL51Rro5DGzoBjleQHHPYrX_THbo8Q_XVE8psIbi4AvV1lPDVbTsq&file_name=2013_409+%2b+410-37_2013_QH13.pdf",
+      "path": "raw/congbao/2394/2013_409---410-37_2013_QH13.pdf",
+      "sha256": "2ab81c33fec7ee372b0e8a6bb4bcba4ab2258273b41d82c85fccd1c8782e18db",
+      "bytes": 321263,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

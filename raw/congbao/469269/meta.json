@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469269",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-94-vbhn-vpqh-469269.htm",
+  "fetched_at": "2026-12-13T05:39:19.196983084Z",
+  "page_sha256": "9a2e1377b41c6210ffac0c1281037cad209de1f8d37f9988ba12b8aeec37b1ee",
+  "attrs": {
+    "Công báo": "224",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "94/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy lợi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/224-47142.htm",
+  "cong_bao_title": "Công báo số 224 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_224_94/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYZt-n4Ljpg3dekE9mXqAQ6mc8l4cZly8kCJil97IHwPZ32lM5tDf7qpuPGpqOKp3NQ~~&file_name=2026_224_94%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469269/2026_224_94-VBHN-VPQH.docx",
+      "sha256": "3df38b91f4aba9dbe5d4f190979452be70bd7cead337dccd2041f379a4904b43",
+      "bytes": 103288,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_224_94/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYUZDfIAiPbdwUtH6QffTzmGGnl76SpWHV1WeGWauga-rGdicVnGFrmZm0M-1s6Oytw~~&file_name=2026_224_94%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

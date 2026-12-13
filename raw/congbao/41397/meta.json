@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41397",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-42-vbhn-vpqh-41397.htm",
+  "fetched_at": "2026-12-13T05:52:52.839597450Z",
+  "page_sha256": "0232436d62fb688aa85782c15c87be16fd3e7d1bc1f242f3a8edc5ffac293009",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "42/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-41396.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2024-03-10",
+  "files": [
+    {
+      "name": "2024_395 + 396_42-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoeL84iE0acZuB2vVJ91JAbvmYcHF_ClX2Je8-3KKGV-9nLcBSdjUJd1SMoR-B9X6yZK760J3eVal47UTe1Q5Zw~~&file_name=2024_395+%2b+396_42-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_395 + 396_42-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoeL84iE0acZuB2vVJ91JATc9Rtc6oB6j41Znf4C-hTz3U9mBx9ll1pnThFNofixYN6xUa2dptAf1ZUSlIUtXuQ~~&file_name=2024_395+%2b+396_42-VBHN-VPQH.doc",
+      "path": "raw/congbao/41397/2024_395---396_42-VBHN-VPQH.doc",
+      "sha256": "aade5d328fca5f2a604bcc9932a77084701939e8fa649da0e04d908137895565",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

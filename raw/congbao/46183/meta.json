@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46183",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-140-vbhn-vpqh-46183.htm",
+  "fetched_at": "2026-12-13T05:43:47.551203613Z",
+  "page_sha256": "06807d75f509d85daf34640522e78540303161f7965af76f1c0fcee118e52e9d",
+  "attrs": {
+    "Công báo": "1367 + 1368",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Demo - Lê Quang Tùng",
+    "Số, ký hiệu": "140/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm",
+  "cong_bao_title": "Công báo số 1367 + 1368 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1367 + 1368_140-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUJiHwkFlBIcTdtOVkvQgBb3cfknpqZ_UNK_87Z8TO6uFNqPGVHUTBfUQ7ufHvSLgt-W5i8MGFAs4pPzHI6Cdnw~~&file_name=2025_1367+%2b+1368_140-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1367 + 1368_140-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUJiHwkFlBIcTdtOVkvQgBQxKezDptKSyygAS2DN_s-IqhKnPSWv9nD-hOhhnKKZ7nzob_eBXJn_8ApPvmzAdKg~~&file_name=2025_1367+%2b+1368_140-VBHN-VPQH.doc",
+      "path": "raw/congbao/46183/2025_1367---1368_140-VBHN-VPQH.doc",
+      "sha256": "b3bfaac7f5be590e992b6635c29a0e36609f8b048400351d2d443b04487186f3",
+      "bytes": 670208,
+      "content_type": "application/msword"
+    }
+  ]
+}

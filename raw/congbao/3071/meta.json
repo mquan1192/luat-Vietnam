@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3071",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-38-2013-qh13-3071.htm",
+  "fetched_at": "2026-12-13T05:36:25.687233810Z",
+  "page_sha256": "dd93ca469d63434076df94efaebfb6ad7ae824761e035900ed119d52c40c9995",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/11/2013",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "38/2013/QH13",
+    "Trích yếu": "Luật việc làm"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-11010.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2013-12-29",
+  "files": [
+    {
+      "name": "2013_1003+1004-38_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGIaJZpsAzgBMgD6WqaIIy-Rl1VqzjSoShv-3rSZ79R8gUVrxCdsz791aQLIr8Muz&file_name=2013_1003%2b1004-38_2013_QH13.pdf",
+      "path": "raw/congbao/3071/2013_1003-1004-38_2013_QH13.pdf",
+      "sha256": "24656196c6ec9d0c20558880456e5028c2f158de8cf8a1b87ea3e5ef90a7d189",
+      "bytes": 406708,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

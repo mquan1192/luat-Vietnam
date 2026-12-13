@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46018",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-102-vbhn-vpqh-46018.htm",
+  "fetched_at": "2026-12-13T05:45:42.947681858Z",
+  "page_sha256": "109a8c0509c6d9216fa73a07ab0d438899f5404bf26ab085a0f1f8f333f3f3e2",
+  "attrs": {
+    "Công báo": "1269 + 1270",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "102/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hàng không dân dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1269-1270-46017.htm",
+  "cong_bao_title": "Công báo số 1269 + 1270 ngày 2025-09-10",
+  "files": [
+    {
+      "name": "2025_1269 + 1270_102-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReAeBbi8ngQn8PZEjKjNy1enDxrQevcDaNY90IJ125qpG1M6lKN_DfRGZTfkcDX3x6ae1alHOX7Emvl-ETwUycg~~&file_name=2025_1269+%2b+1270_102-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1269 + 1270_102-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReAeBbi8ngQn8PZEjKjNy1f6zbaG5t4jB2G5fqOqw33YGXMZC9iSWOZyx3DAO94GTF117VHvmgetN8jMiga3Lpg~~&file_name=2025_1269+%2b+1270_102-VBHN-VPQH.doc",
+      "path": "raw/congbao/46018/2025_1269---1270_102-VBHN-VPQH.doc",
+      "sha256": "d9138ed109afcf295d29fc57ee2b5fe9f490356ac1e70aae8da3490520963cc5",
+      "bytes": 960000,
+      "content_type": "application/msword"
+    }
+  ]
+}

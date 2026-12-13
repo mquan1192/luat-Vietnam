@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17539",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-17539.htm",
+  "fetched_at": "2026-12-13T06:07:07.407726508Z",
+  "page_sha256": "34c62d550e8767b8e083482e4e0aff27316deac6ed0c0272961e025d10456186",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "12/12/2012",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Nghĩa vụ quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-17535.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2012-12-30",
+  "files": [
+    {
+      "name": "2012_779 + 780-11_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP25oAOAxAi-QrJ9rFpnyCcU0WXrkcdBRXZHl8wWpmgC3gvK_NT7XQiJN4dYXuhWfLpvYapI5Q-2WQSHiRIE5aA~~&file_name=2012_779+%2b+780-11_VBHN-VPQH.pdf",
+      "path": "raw/congbao/17539/2012_779---780-11_VBHN-VPQH.pdf",
+      "sha256": "aa1a5c5da622194001807d814a2a5b5ef33da23f63684cbdc8e6122f98e1d778",
+      "bytes": 468718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

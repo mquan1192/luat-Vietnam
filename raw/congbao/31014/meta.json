@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31014",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-37-vbhn-vpqh-31014.htm",
+  "fetched_at": "2026-12-13T05:59:30.145653016Z",
+  "page_sha256": "a69f803d737de72d02f1af3191bd6312684157d4b24421a4690c426a665c45e0",
+  "attrs": {
+    "Công báo": "337 + 338",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "37/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Trưng mua, trưng dụng tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/337-338-31013.htm",
+  "cong_bao_title": "Công báo số 337 + 338 ngày 2020-04-02",
+  "files": [
+    {
+      "name": "2020_337 + 338_37-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLxoSurOpiD6hNciFrEED2nGFqf6Gzx7XuWzghTPhCa47Uu8LlvBIMNjCTkMixVD6De9cGn5faCEjDSEZjI_mw~~&file_name=2020_337+%2b+338_37-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_337 + 338_37-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLxoSurOpiD6hNciFrEED8pqJ5c02CMzlLtTfiwiv4LPLDVtlc9Ut7e3i2gVBK7sI3K5UKGq11VBPQgUTgSNVQ~~&file_name=2020_337+%2b+338_37-VBHN-VPQH.doc",
+      "path": "raw/congbao/31014/2020_337---338_37-VBHN-VPQH.doc",
+      "sha256": "3bfd10ac3731633ea54973efb78bb4fc245ede000c0792041915c0b51c6d8c96",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

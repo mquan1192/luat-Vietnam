@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45505",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-76-2025-qh15-45505.htm",
+  "fetched_at": "2026-12-13T05:27:30.710907998Z",
+  "page_sha256": "7ac1dc5217749652d9d4cd5d6ce8010efb3e1b624e6f2d24d1e3ea12982331f5",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "76/2025/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-45503.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_951 + 952_76-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLWrmQvurrqwC0KKs0o3r2AHpkrpiL6B72v0Vf6BwSXKhXSYLnt8xofJfgH9ornEBheQpWM0igrlJ-rT_2wqqyQ~~&file_name=2025_951+%2b+952_76-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_951 + 952_76-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLWrmQvurrqwC0KKs0o3r2EUsriYUPffhbNAWJuyjbCIpy_XO0YdH5YrXenqB1AjzUhJNnjHTmX4R8OgpzVATwQ~~&file_name=2025_951+%2b+952_76-2025-QH15.doc",
+      "path": "raw/congbao/45505/2025_951---952_76-2025-QH15.doc",
+      "sha256": "1bd53dd2da2f91590964985f587e5147151f43ad3cfb4212807632d5f8b92faf",
+      "bytes": 511488,
+      "content_type": "application/msword"
+    }
+  ]
+}

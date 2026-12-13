@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25345",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-16-2017-qh14-25345.htm",
+  "fetched_at": "2026-12-13T05:32:51.726472951Z",
+  "page_sha256": "df633fc8e4603784a62f7c72fcc193f4ee4c3c44418645b2093fbf4909d9ccd4",
+  "attrs": {
+    "Công báo": "1057 + 1058",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "16/2017/QH14",
+    "Trích yếu": "luật Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-25343.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2017-12-27",
+  "files": [
+    {
+      "name": "2017_1057 + 1058_16-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxnjbcMnMr-K6voT5J3C8yXg4X5DT5BdhgWhYedLUdLDCWHL5zLLFre6L-ZfadyH0EDKsDleW55WWfZqkxAlZyA~~&file_name=2017_1057+%2b+1058_16-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_1057 + 1058_16-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxnjbcMnMr-K6voT5J3C8yWfn_dkGtVmZNAKm5VP64icRsufK0Xx8NW9gql96OMq8EDUUoD0OwZ9gYuaLmGiHUA~~&file_name=2017_1057+%2b+1058_16-2017-QH14.doc",
+      "path": "raw/congbao/25345/2017_1057---1058_16-2017-QH14.doc",
+      "sha256": "c1c6fc58183aae403fc55de4ff13b9cfccc2ba6b295978774dba0213643f5a42",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

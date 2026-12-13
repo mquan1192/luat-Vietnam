@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6962",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-6962.htm",
+  "fetched_at": "2026-12-13T06:06:57.552823797Z",
+  "page_sha256": "6e20927a6c4d3e277d967d3772d3b732181ed00e24ba03291ab0f8437f697893",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-6960.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2013-07-29",
+  "files": [
+    {
+      "name": "2013_441 + 442-04_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCiECSnDIQEuT0ExuBtX23oCXg7nyhbCCcOz_uKr0y9c9oTmZC-OLcEAn5GD3YJGY&file_name=2013_441+%2b+442-04_VBHN-VPQH.pdf",
+      "path": "raw/congbao/6962/2013_441---442-04_VBHN-VPQH.pdf",
+      "sha256": "6e591d2b1e5e4d8b7072e47a8bb6247422cde7873f0e222bac29acc1ee59ceda",
+      "bytes": 488248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

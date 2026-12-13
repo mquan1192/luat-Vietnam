@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3692",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-44-2013-qh13-3692.htm",
+  "fetched_at": "2026-12-13T05:36:19.599280536Z",
+  "page_sha256": "9e855a15afc8367d0b08d2f2b88950510212c1fe9d6f762d3b64656f10c2eade",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2013",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "44/2013/QH13",
+    "Trích yếu": "Luật thực hành tiết kiệm, chống lãng phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-11000.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1009 + 1010-44_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3uI_DUQ9y8qz-ZSaCioL9L5rIq-lHQTrN9AwdzRh8bpPdTno0fPy4EK3N0teUL59&file_name=2013_1009+%2b+1010-44_2013_QH13.pdf",
+      "path": "raw/congbao/3692/2013_1009---1010-44_2013_QH13.pdf",
+      "sha256": "c587ab2210e761c7f1f1532530214b4f15c05d220569b45c1693fc4290796d0f",
+      "bytes": 581202,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

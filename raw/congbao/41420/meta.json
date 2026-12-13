@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41420",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-45-vbhn-vpqh-41420.htm",
+  "fetched_at": "2026-12-13T05:52:24.825942911Z",
+  "page_sha256": "885b373cf9382785f3a830bbe9cf1f05cc64a6522b6f7eaa5de36ca71e98d02a",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "45/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-41417.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2024-03-12",
+  "files": [
+    {
+      "name": "2024_407 + 408_45-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvWHZX4JaHW9tGDvMhxLieLeHjfLVYAScqK5BF2XR2JM5FLzzLvI6WWCodfZlqm7wh8bJUksPWrhxUGAOnYFMlQ~~&file_name=2024_407+%2b+408_45-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_407 + 408_45-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvWHZX4JaHW9tGDvMhxLieI79wUkf_Dg0p4UA8-Fexaf10PJKdyUC7rlpddvEjsF6P7Kb40y46GRN4ta4UJB0ug~~&file_name=2024_407+%2b+408_45-VBHN-VPQH.doc",
+      "path": "raw/congbao/41420/2024_407---408_45-VBHN-VPQH.doc",
+      "sha256": "2be5ffd2fc721535d0018d2aaec46f9bedc7b2e8d3ce54e5fb23333d20773e29",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

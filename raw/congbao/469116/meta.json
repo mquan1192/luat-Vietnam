@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469116",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-469116.htm",
+  "fetched_at": "2026-12-13T05:41:34.219234045Z",
+  "page_sha256": "2655102efc6f256c6b62d2dbb231a6a1bffda708275a0be1bbb8771e23cf26bf",
+  "attrs": {
+    "Công báo": "169",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "31/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kinh doanh bảo hiểm"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-47084.htm",
+  "cong_bao_title": "Công báo số 169 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_169_31/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5niptdfXXqUblyDCYPx3R8e3DeLH0Rgj7WIJOZc8q8ZHCXJaE_2yXVMpZJq2qOStlA~~&file_name=2026_169_31%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469116/2026_169_31-VBHN-VPQH.docx",
+      "sha256": "69f74da40ad5f691b65582282d00ebc1a93196e96fc981eda166477caac037f4",
+      "bytes": 158193,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_169_31/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5hDiRyOx2pZFLtp335QvruuOcHW_PK1bTnVvQWhcc7TRSxamoa2MqylrR24NbyyHuw~~&file_name=2026_169_31%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

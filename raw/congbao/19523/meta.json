@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19523",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-2016-qh13-19523.htm",
+  "fetched_at": "2026-12-13T05:35:04.704389519Z",
+  "page_sha256": "4bb0b4aaed44495192ba5d9d00d2f90c7d8b44cc9e67707379f6d96e877c53f1",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/04/2016",
+    "Ngày hiệu lực": "11/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "138/2016/QH13",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia miễn nhiệm một số Phó Chủ tịch và Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "138_2016_QH13(14036).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGaipnau5SmC2UpQOpXpKTo55zIFdE7CyVvd3SFuQcLoyCIW6hHpqtdBDN7IZ-MgF&file_name=138_2016_QH13(14036).pdf",
+      "path": "raw/congbao/19523/138_2016_QH13-14036-.pdf",
+      "sha256": "dac805890670aa0fed315d56bfa0b393e608a3d116ba3870889851dc8fdcb79e",
+      "bytes": 884667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

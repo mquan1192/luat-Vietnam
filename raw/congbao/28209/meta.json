@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28209",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-53-vbhn-vpqh-28209.htm",
+  "fetched_at": "2026-12-13T06:02:16.329226556Z",
+  "page_sha256": "b5b86af17c66a3ad94096b97de86ad34b070fc5c311fee3b89b22862ed5a9d96",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "53/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-28206.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_111 + 112_53-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf8NYIOJ0cljD-SdvSfhVDAhk_AYLKGwtGgpnzD7xkof41pIKdRzxCp0q4X8LaBJ4TK83yY5T1PUgT7TUPsiSzg~~&file_name=2019_111+%2b+112_53-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_111 + 112_53-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf8NYIOJ0cljD-SdvSfhVDJtUtLiZEnrC6cLiAZVfu5Xx6z3gfOzramfN-PQheGbKh0wrxTQ6SncVNAT47WmA4Q~~&file_name=2019_111+%2b+112_53-VBHN-VPQH.doc",
+      "path": "raw/congbao/28209/2019_111---112_53-VBHN-VPQH.doc",
+      "sha256": "fbd1d9d45c9ab6ada912292637a0e1ed041dc2eb898dd3535a6f5be616ee6ede",
+      "bytes": 6144000,
+      "content_type": "application/msword"
+    }
+  ]
+}

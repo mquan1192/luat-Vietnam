@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7076",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-7076.htm",
+  "fetched_at": "2026-12-13T06:06:53.406370815Z",
+  "page_sha256": "1b0e3fdff25ac711273d5016d44a1f9c93229cec697d12acb93dd5f598d3c32f",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hơp nhất Nghi quyết về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2013-08-06",
+  "files": [
+    {
+      "name": "2013_457 + 458-08_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTqQ_CJgz9MPWJRSOwJhLCri403lARs1vnvc5HojRSHSs3YGtvYJTIJGeMEerOfwd&file_name=2013_457+%2b+458-08_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7076/2013_457---458-08_VBHN-VPQH.pdf",
+      "sha256": "f35cf0253cedf82d934e24303ede0a5e6af36b954e87e00be146995c55fb2055",
+      "bytes": 412634,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

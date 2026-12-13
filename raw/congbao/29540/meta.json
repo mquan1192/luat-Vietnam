@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29540",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-29540.htm",
+  "fetched_at": "2026-12-13T06:00:35.968749672Z",
+  "page_sha256": "422776f1b38819089c2d2e2a12fcef476ade07f526f0165c90e48d00b69099d1",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/07/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-29539.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2019-09-03",
+  "files": [
+    {
+      "name": "2019_709 + 710_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSu8bK5euS3Ix7VhpnuLUcE_1loJpWgEY2P_iNNb5S0w9Cprtwdp_UdeF152nZTnnVueOUUk6HWtG3bWmR5ETpg~~&file_name=2019_709+%2b+710_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_709 + 710_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSu8bK5euS3Ix7VhpnuLUcBjF7EcNVmqzpYXQFddIVonjnKcy_AxeBHw5iVlq5HpWYnBTEDzWvlyeyDKlviFmjQ~~&file_name=2019_709+%2b+710_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/29540/2019_709---710_14-VBHN-VPQH.doc",
+      "sha256": "b0d3ef73981b9fefa06e3b08885f33fbdbc4498947735784c1999071fc9c1694",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

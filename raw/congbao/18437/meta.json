@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18437",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-94-2015-qh13-18437.htm",
+  "fetched_at": "2026-12-13T05:34:31.871481719Z",
+  "page_sha256": "ff975e64d79ee2bf42aaf3ccc7947d53b9a3c1ddc306e847364ce8e884bfff52",
+  "attrs": {
+    "Công báo": "1257+1258",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "94/2015/QH13",
+    "Trích yếu": "Luật thi hành tạm giữ, tạm giam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12571258-18434.htm",
+  "cong_bao_title": "Công báo số 1257+1258 ngày 2015-12-30",
+  "files": [
+    {
+      "name": "94_2015_QH13(13058).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8WT9tRGhkawSW87orDDXevZtxfCcdTuqxz4tSezKMTc2I-vepI52xwVwccZ0xFef&file_name=94_2015_QH13(13058).pdf",
+      "path": "raw/congbao/18437/94_2015_QH13-13058-.pdf",
+      "sha256": "5e94ef1c3570d7fc4a22ba55637816a2c19b63ef1bf799a56480d42cd5ed5ffc",
+      "bytes": 534961,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

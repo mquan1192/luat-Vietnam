@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38303",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-14-2022-qh15-38303.htm",
+  "fetched_at": "2026-12-13T05:30:25.992356596Z",
+  "page_sha256": "53cae0b50833deacfe57f3319e7d27e703d6a08edb3b8d9902ee38a5efaab757",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "15/11/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "14/2022/QH15",
+    "Trích yếu": "luật Phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-38300.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2022-12-15",
+  "files": [
+    {
+      "name": "2022_909 + 910_14-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtapfzrLrS_hhfKXEVDXwpoMl8dQV5MLJ8EV_KMepuNgdGatauly4DUe-JslFzcYQP0UKm5kcu_j-C8B8MWmeHA~~&file_name=2022_909+%2b+910_14-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_909 + 910_14-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtapfzrLrS_hhfKXEVDXwpkyoJidIpFIcZekreWsIMD44zHJ3G4b7UqelwVhJSVdyBJ7SxQ4NIBrcAZGy9gntqw~~&file_name=2022_909+%2b+910_14-2022-QH15.doc",
+      "path": "raw/congbao/38303/2022_909---910_14-2022-QH15.doc",
+      "sha256": "4c288d0b67e7c8a174d2adb82bd8a313b70161298a95334bc9d7342c395f07eb",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

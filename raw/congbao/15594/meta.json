@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15594",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-65-2014-qh13-15594.htm",
+  "fetched_at": "2026-12-13T05:35:47.617461598Z",
+  "page_sha256": "b7966ec764ebb23b72811d478e726ba27fff87da7743b8d879546d42db274ad4",
+  "attrs": {
+    "Công báo": "1169+1170",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "65/2014/QH13",
+    "Trích yếu": "Luật nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11691170-15592.htm",
+  "cong_bao_title": "Công báo số 1169+1170 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1169+1170-65_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlurgIbGouHf5jiuKDeVpYqgCLNQUtnhJgjzXRYb5GU1APBGOIB-MUZ-63vAuxbnVb9eIW3h7ap6y90GU-drI4Q~~&file_name=2014_1169%2b1170-65_2014_QH13.pdf",
+      "path": "raw/congbao/15594/2014_1169-1170-65_2014_QH13.pdf",
+      "sha256": "0d4f84859db56aca629af7fe194cde15e6fc2b88cb49238f2a533ea0a9c236cf",
+      "bytes": 967469,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

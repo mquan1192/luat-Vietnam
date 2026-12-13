@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28160",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-28160.htm",
+  "fetched_at": "2026-12-13T06:02:44.763995768Z",
+  "page_sha256": "ff80251c0c383b281138d85570d23d7fa995a6663fef9956f12422b941b11349",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "30/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Chất lượng sản phẩm, hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-28158.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_101 + 102_30-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJTthyuPTR7H8__bcXKeYgjJidXzM4e0WLowVCSKhpEm93-Aeiuq3HMBMnFYd88RviuprEfhdxKyPmo-dVPqtNg~~&file_name=2019_101+%2b+102_30-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_101 + 102_30-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJTthyuPTR7H8__bcXKeYglin38IUjZIsd6HX-9QsRmMJHHpQAgcI8mxWhFYNQHIloA1x2es9p7kNzQ0pDuer4w~~&file_name=2019_101+%2b+102_30-VBHN-VPQH.doc",
+      "path": "raw/congbao/28160/2019_101---102_30-VBHN-VPQH.doc",
+      "sha256": "31a5e2d50cc6f0bbb0eedc3d9eb99216f0463f2d55a490a8f7b780fbd418e301",
+      "bytes": 4816896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469180",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-50-vbhn-vpqh-469180.htm",
+  "fetched_at": "2026-12-13T05:40:53.212205002Z",
+  "page_sha256": "567bd86fd7925089c4582d8f872e43dffbcf1683676a6146f95519175888132f",
+  "attrs": {
+    "Công báo": "190",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "50/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công chứng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/190-47106.htm",
+  "cong_bao_title": "Công báo số 190 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_190_50/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9AB5JJwjLEpkAvBAQXNomGOD0KkudOuSYoJIXnfBwkdrMal5MHEddoEaUW_WWKm2Yqw~~&file_name=2026_190_50%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469180/2026_190_50-VBHN-VPQH.docx",
+      "sha256": "b21d5c41e52b6a85321f443f6498a222c779e04673c3e8afbe1babf0327e9897",
+      "bytes": 114797,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_190_50/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9AEVZhWEgHy8VyJwSC_5m7JLOjBGWl2RARMLdAvNnNzrUEmtJ96I17PHpZUJofSld7Q~~&file_name=2026_190_50%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

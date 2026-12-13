@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40457",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-40457.htm",
+  "fetched_at": "2026-12-13T05:54:24.206029335Z",
+  "page_sha256": "a20e9f5ab58628b9b7fda193170bfb20c6bea748aa116728b122718e91c6a90c",
+  "attrs": {
+    "Công báo": "1217 + 1218",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1217-1218-40455.htm",
+  "cong_bao_title": "Công báo số 1217 + 1218 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1217 + 1218_18-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhjEdnlaiWBN_wRzTzsiDni2a0tYfZxmLnWDhubJwHidfGIdDhKtMcjzbKD9DyRLP6mEUloEcEvsLrNHkXQIjSQ~~&file_name=2023_1217+%2b+1218_18-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1217 + 1218_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhjEdnlaiWBN_wRzTzsiDns3PY9MjKLoX4klTsqNYrz-D8fyvOVJHSYW3xrSuRIu25Y3LzmoWjfAEm3q8kQpPag~~&file_name=2023_1217+%2b+1218_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/40457/2023_1217---1218_18-VBHN-VPQH.doc",
+      "sha256": "2d2fef2d1279241e3adb9f792e3e255a6e2e99b999c801aab5f3ccdb23c21ec3",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

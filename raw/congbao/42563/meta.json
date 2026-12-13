@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42563",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-38-2024-qh15-42563.htm",
+  "fetched_at": "2026-12-13T05:29:34.941794927Z",
+  "page_sha256": "b4d409c87b1eb3dccb52f7d780c0e472c8fad05985ffedd449bea15132de6ae0",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/06/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "38/2024/QH15",
+    "Trích yếu": "luật Công nghiệp quốc phòng, an ninh và động viên công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-42559.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2024-08-24",
+  "files": [
+    {
+      "name": "2024_981 + 982_38-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlNt9CtjN6zUBmSeKpWfIsbT3ZRjTPgZ5MUa9lr3EP8XtHI29jrDn7zqzrg4tb2eSbJFMgoKQRjif6cIo67Ntg~~&file_name=2024_981+%2b+982_38-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_981 + 982_38-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlNt9CtjN6zUBmSeKpWfIiSJKIWG-7rfMmrZHpiwx9xejM6-LpqKxAdqaEdut7jKVwVThP27kAWx7DnyH1giJw~~&file_name=2024_981+%2b+982_38-2024-QH15.doc",
+      "path": "raw/congbao/42563/2024_981---982_38-2024-QH15.doc",
+      "sha256": "2f47775842e1ef114b430fc3ff1010a972ff9b3813701013319535951e99c4cc",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45990",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-93-vbhn-vpqh-45990.htm",
+  "fetched_at": "2026-12-13T05:46:12.120134087Z",
+  "page_sha256": "da4e10f6e68adf836496a309bc04d9e80a54fa92e47dd1ea7b4e8eedc28aa551",
+  "attrs": {
+    "Công báo": "1249 +1250",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "93/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1249-1250-45986.htm",
+  "cong_bao_title": "Công báo số 1249 +1250 ngày 2025-09-07",
+  "files": [
+    {
+      "name": "2025_1249 +1250_93-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwXPARQyeOVd8KWtL6U8RfSqpiLdSFWkeJzQ36vtKi99NO_o5EZ5AfjRMPdTj_3ZRUvHW0g46VUEkhXHIiKCcQ~~&file_name=2025_1249+%2b1250_93-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1249 +1250_93-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwXPARQyeOVd8KWtL6U8RWFp6SMxmD5X8Uvct8jRczgAi868GVsqPPXT95Jjvb7isJHmOCDddaVhsEDcD4WFKw~~&file_name=2025_1249+%2b1250_93-VBHN-VPQH.doc",
+      "path": "raw/congbao/45990/2025_1249--1250_93-VBHN-VPQH.doc",
+      "sha256": "acad69b4b96abfbf18088037b2a0438901f83417a72992f4aa8ee64f83fce876",
+      "bytes": 200192,
+      "content_type": "application/msword"
+    }
+  ]
+}

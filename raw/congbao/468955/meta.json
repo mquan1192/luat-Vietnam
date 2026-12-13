@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468955",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-468955.htm",
+  "fetched_at": "2026-12-13T05:42:18.224288831Z",
+  "page_sha256": "857e54659a0125bc9b3e06497c5e505b5a4fdc4b33be2b89d6686851be8c0fc7",
+  "attrs": {
+    "Công báo": "127",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "06/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống tác hại của thuốc lá"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-47026.htm",
+  "cong_bao_title": "Công báo số 127 ngày 2026-02-27",
+  "files": [
+    {
+      "name": "2026_127_11/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfD1YT6TgLMbs3i-5rkn-27E-gFj0ua3K_ibsZzhUI1Q0HTzL09D7ehXUUuoelN33&file_name=2026_127_11%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468955/2026_127_11-VBHN-VPQH.docx",
+      "sha256": "0ec9a5530b96a83a2702aef368cb5b646774a1516fe9e75fff1660f0d991429c",
+      "bytes": 59105,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_127_11/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwp2bR9Zdy8qr94CHJAazFyP_wwFGsTOKSt6hAvtUwIur-Zip3tWC-r7_OtsuwnsCw&file_name=2026_127_11%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

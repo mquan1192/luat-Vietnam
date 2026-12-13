@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7180",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-7180.htm",
+  "fetched_at": "2026-12-13T06:06:46.406288665Z",
+  "page_sha256": "922e5cf2cb8359c9273fd18ad44ca5087c854d13e9452e1d16abd1da4cff0e40",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-7176.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2013-08-09",
+  "files": [
+    {
+      "name": "2013_467 + 468-12_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxeP_2QPM3Kwio0QNEW7yjXIP96c-JZ5lOT9S2x8bCbkWafjSWTZrzTkVgWLkkYQ1&file_name=2013_467+%2b+468-12_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7180/2013_467---468-12_VBHN-VPQH.pdf",
+      "sha256": "35f97399ab3da6321fc307f29a403bb1cda1dba5f9e5d12797968ce7f40e6af5",
+      "bytes": 677907,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

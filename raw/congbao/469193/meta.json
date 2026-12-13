@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469193",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-63-vbhn-vpqh-469193.htm",
+  "fetched_at": "2026-12-13T05:40:25.207355111Z",
+  "page_sha256": "4eb3dc97521355596867afb315e994d73981a2bffa11426ee459ca58a3594ce9",
+  "attrs": {
+    "Công báo": "195",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "63/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Chăn nuôi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-47111.htm",
+  "cong_bao_title": "Công báo số 195 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_195_63/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4IAzxIdZXQBMZ_G6aAnk9p_0T3vExeHPtDYmrtsPC07sMiVlWf4bSn7p5a6iPjFqmA~~&file_name=2026_195_63%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469193/2026_195_63-VBHN-VPQH.docx",
+      "sha256": "39320093e09740726d06090da39f465ed1f5b1225945448cc4f76f081e92d61c",
+      "bytes": 110940,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_195_63/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAfz3vk5U6VGg2Q_Jrt4DVVN5tbnZJiE5MHp_3KYhOVlTwaZJNfMiQe7VzX6fxO9XtfY6qqoW7InnfwVH58FA~~&file_name=2026_195_63%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

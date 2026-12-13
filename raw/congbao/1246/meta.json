@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1246",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-14-2012-qh13-1246.htm",
+  "fetched_at": "2026-12-13T05:37:11.748364141Z",
+  "page_sha256": "61a0d9f2f6eabc862f21c1b87e3fd98c688b16a4bd689e65db26f4211eb19531",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "14/2012/QH13",
+    "Trích yếu": "luật phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-16458.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2012-08-06",
+  "files": [
+    {
+      "name": "2012_479 + 480-14_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSxh0hXujArGU_IApKGxAE5ZlnGbAGCEJZSKhbTs75PPoguqpNU89KErclVkB6rH2&file_name=2012_479+%2b+480-14_2012_QH13.pdf",
+      "path": "raw/congbao/1246/2012_479---480-14_2012_QH13.pdf",
+      "sha256": "0fca363b16927b60da07413256b125839db195ff7b28f9421f3e2d7c2b91cfd6",
+      "bytes": 312905,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

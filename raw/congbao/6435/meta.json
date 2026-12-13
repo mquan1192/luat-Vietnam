@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6435",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-64-2010-qh12-6435.htm",
+  "fetched_at": "2026-12-13T05:34:44.258480575Z",
+  "page_sha256": "927ed8adb883e920955123f07ece8b68ab66e789dce2d07216f94137484d2cf8",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/11/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "64/2010/QH12",
+    "Trích yếu": "Luật Tố tụng hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-8878.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2011-04-04",
+  "files": [
+    {
+      "name": "2011_169 + 170-64_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGbljiFQQeJGQL-ChucoN3BJpyZau4_4bKldlTnssgF3ZILLOegQcTeByfGbKXwvo&file_name=2011_169+%2b+170-64_2010_QH12.pdf",
+      "path": "raw/congbao/6435/2011_169---170-64_2010_QH12.pdf",
+      "sha256": "3069ac5ea3f29217cfc9f30605e0c22a1c8b10922a18a0c4ae68dbb12fda07fb",
+      "bytes": 698955,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

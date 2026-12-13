@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44576",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-62-2025-qh15-44576.htm",
+  "fetched_at": "2026-12-13T05:28:25.479410253Z",
+  "page_sha256": "4fd65495f162cebbfa628101b7724f8d714166cf2c8439270bdfe5591e71cc1b",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/02/2025",
+    "Ngày hiệu lực": "17/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "62/2025/QH15",
+    "Trích yếu": "luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-44574.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2025-03-25",
+  "files": [
+    {
+      "name": "2025_601 + 602_62-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5zkZr7YdtQghR7P139LFQHhJfeuWdut_K3MMri1udcDduyu3bfQfw3I4tVe5LpSRKqusNJr-rqRTGlLPD8LcA~~&file_name=2025_601+%2b+602_62-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_601 + 602_62-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5zkZr7YdtQghR7P139LFVljmyoNZ1GsrS2ixpXxdE40hPRULsOCxa6qnVJbfpRVSMerYQbMfR7Vyge42vLaaw~~&file_name=2025_601+%2b+602_62-2025-QH15.doc",
+      "path": "raw/congbao/44576/2025_601---602_62-2025-QH15.doc",
+      "sha256": "5e68acc7b9a29f5419681cf41b168212cc7cc21ab2b22548c1d7d03d6633930d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469185",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-55-vbhn-vpqh-469185.htm",
+  "fetched_at": "2026-12-13T05:40:42.215110782Z",
+  "page_sha256": "57a45463e006686ada629200650c8c9787ae29927fc8e89f0d6df799825e3637",
+  "attrs": {
+    "Công báo": "193",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "55/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Trật tự, an toàn giao thông đường bộ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-47109.htm",
+  "cong_bao_title": "Công báo số 193 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_193_55/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9AAhQOCS5CCUymw3i3T1cOTMoKSWQlIYZi8T2M2_OCEKs-dyreHXuIZR19lK7wCiNZw~~&file_name=2026_193_55%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469185/2026_193_55-VBHN-VPQH.docx",
+      "sha256": "cc52a6e84d6bfb5dc1a0085559194775961663472e182adb990e4902cd1f94b3",
+      "bytes": 154687,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_193_55/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9AI2fZNR8EPS314R-rdYllR32qrzGSkaeXmDCjj8-8Z_9CeJN1UMg5LKrCmOwUaCWDA~~&file_name=2026_193_55%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

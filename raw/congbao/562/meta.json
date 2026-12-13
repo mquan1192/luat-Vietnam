@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "562",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-55-2010-qh12-562.htm",
+  "fetched_at": "2026-12-13T05:37:42.802715955Z",
+  "page_sha256": "25fa7dab868d8bc004e385dbfee0e1571aef21b79e8646c6f92633d664b74708",
+  "attrs": {
+    "Công báo": "564 + 565",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "55/2010/QH12",
+    "Trích yếu": "Luật An toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/564-565-2989.htm",
+  "cong_bao_title": "Công báo số 564 + 565 ngày 2010-09-25",
+  "files": [
+    {
+      "name": "2010_564 + 565-55_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcr0fxireYS66owBCrOXDkcviFYj-BROfub_rBmbTDwqiEHRlERx3J64S249MrDJS&file_name=2010_564+%2b+565-55_2010_QH12.pdf",
+      "path": "raw/congbao/562/2010_564---565-55_2010_QH12.pdf",
+      "sha256": "281e6810d4e16417a5938555b3238e28fe54963273687ad7455e57ada4df6ab2",
+      "bytes": 435584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1468",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-1468.htm",
+  "fetched_at": "2026-12-13T06:06:19.402135973Z",
+  "page_sha256": "003785d2def062c832d1d94ef9f656524872ee40b23154cceb9efa79c185e04f",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "27/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-1458.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2014-01-09",
+  "files": [
+    {
+      "name": "2014_49 + 50-27_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmU7U-PUusAPn3DYHm49-Kk7BqSXF7KKhibzgqU-wAOXZ2YmHldtYYw8rX58KjFGk&file_name=2014_49+%2b+50-27_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1468/2014_49---50-27_VBHN-VPQH.pdf",
+      "sha256": "ec8290f0f5165107afe29e95bc95108075d54ef8dfd025247d7e973bb450e9de",
+      "bytes": 832000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

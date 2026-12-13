@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15368",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-83-2015-qh13-15368.htm",
+  "fetched_at": "2026-12-13T05:34:54.504260398Z",
+  "page_sha256": "d81979b8eefcf7bd3c9bd232334107cd11106f1e59c767761b0af64a14098007",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/06/2015",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "83/2015/QH13",
+    "Trích yếu": "Luật ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-15366.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2015-07-29",
+  "files": [
+    {
+      "name": "2015_873 + 874-83_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7MWruG4zN6fD6zIbAwQCPvqaT2_I2ZosSrfcKJ93fbx_2H1wPXcUPWm_F1CYZGMX&file_name=2015_873+%2b+874-83_2015_QH13.pdf",
+      "path": "raw/congbao/15368/2015_873---874-83_2015_QH13.pdf",
+      "sha256": "f8304ebe577c749b5978160d735a3abbd62f2811bf2fff3da53dac37be6bb532",
+      "bytes": 682818,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

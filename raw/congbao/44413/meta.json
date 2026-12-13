@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44413",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-44413.htm",
+  "fetched_at": "2026-12-13T05:50:10.181891919Z",
+  "page_sha256": "2c8de5d9b6216e22929ef875713c3227e582c11eb0b90b018d75967a5c5e62e9",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thực hiện dân chủ ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-44410.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_499 + 500_07-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8kLi-XVbWq1OAMon5pEQEVdQ-x8sOjCUk7CCFkG7lm5YhVYy3pN3M-inbQPpu5HsoGnjldbVUjhTxh5lFp9IgA~~&file_name=2025_499+%2b+500_07-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_499 + 500_07-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8kLi-XVbWq1OAMon5pEQEZywjuXV0sWlcfc1moHk24ScmgfjvVnz4JJyeyf37zYKIHGdTyHsY8617V8A-B4iog~~&file_name=2025_499+%2b+500_07-VBHN-VPQH.doc",
+      "path": "raw/congbao/44413/2025_499---500_07-VBHN-VPQH.doc",
+      "sha256": "aae94b4f692c631abe49a1e9228515668968638906c2a8b50e102861e24542a0",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

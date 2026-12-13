@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45855",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-61-vbhn-vpqh-45855.htm",
+  "fetched_at": "2026-12-13T05:47:13.592856969Z",
+  "page_sha256": "8bf9c6a44aefaf2d9718480df6bd1a86b2ffccfa2765c1e6e79a0cb79f564263",
+  "attrs": {
+    "Công báo": "1097 + 1098",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "61/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật An toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1097-1098-45854.htm",
+  "cong_bao_title": "Công báo số 1097 + 1098 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1097 + 1098_61-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs1KNmRFm6F4kngTaRyXQWrfPZgvfZzPZCFdRj4pLyqAbEvlH2RKoTt1K0J713MCNEfoLfbEUDPVocb_oTfirjw~~&file_name=2025_1097+%2b+1098_61-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1097 + 1098_61-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs1KNmRFm6F4kngTaRyXQWgWYQJijTmFwrLQRSQpJU2DMgGx9l9iAmDAHpfc8N_4_DoE5cxU7CsJ4z-PvuU4ItQ~~&file_name=2025_1097+%2b+1098_61-VBHN-VPQH.doc",
+      "path": "raw/congbao/45855/2025_1097---1098_61-VBHN-VPQH.doc",
+      "sha256": "2b61bc9ef9990bbf6d7c4ef61fdd0804460393c62fbf2d6b70cd244b35e3ae0f",
+      "bytes": 764416,
+      "content_type": "application/msword"
+    }
+  ]
+}

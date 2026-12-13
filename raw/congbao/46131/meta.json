@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46131",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-130-vbhn-vpqh-46131.htm",
+  "fetched_at": "2026-12-13T05:44:25.471698031Z",
+  "page_sha256": "d2829b22f4b1cf073508f673b8c948f39677bc23f0d9ac8e9ab8d95c0bdec754",
+  "attrs": {
+    "Công báo": "1329 + 1330",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Đại tướng Lương Tam Quang - Lê Quang Tùng",
+    "Số, ký hiệu": "130/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phí và Lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1329-1330-46127.htm",
+  "cong_bao_title": "Công báo số 1329 + 1330 ngày 2025-09-16",
+  "files": [
+    {
+      "name": "2025_1329 + 1330_130-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cItiwgOlWOoXaRLAKWWF3xfJMNJDfT8IYIDPmyBnzTf0dxHPEyZsRF-KtpAubb9ECOUvLsJap5hLiCxQJIL5A~~&file_name=2025_1329+%2b+1330_130-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1329 + 1330_130-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cItiwgOlWOoXaRLAKWWF3Cl73PmArZbGFXky-W0uF-Uo3VmKUm5t5Sy3arVS2GQ-Lm0zyCDEKCHe2dfGgtJrA~~&file_name=2025_1329+%2b+1330_130-VBHN-VPQH.doc",
+      "path": "raw/congbao/46131/2025_1329---1330_130-VBHN-VPQH.doc",
+      "sha256": "de524442bc9b71e7058012a134db6abd1bb2f6d3d6febcfd495e3ef2400383f3",
+      "bytes": 583680,
+      "content_type": "application/msword"
+    }
+  ]
+}

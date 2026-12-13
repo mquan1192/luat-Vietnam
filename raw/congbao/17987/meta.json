@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-157-2015-tt-btc-17987.htm",
+  "fetched_at": "2026-12-13T05:36:14.796371820Z",
+  "page_sha256": "8aa2025d7f17640c864c43b6682c07c804996ed902b783157b98196f54b41c88",
+  "attrs": {
+    "Công báo": "1133+1134",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2015",
+    "Ngày hiệu lực": "23/11/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "157/2015/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp và quản lý sử dụng lệ phí cấp hộ chiếu, thị thực, giấy tờ về nhập cảnh, xuất cảnh, quá cảnh và cư trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11331134-17983.htm",
+  "cong_bao_title": "Công báo số 1133+1134 ngày 2015-11-21",
+  "files": [
+    {
+      "name": "157_2015_TT-BTC(12621).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq5ntyKrPZar6dC-P6UuSAOz4RDmjty4CpvaZz7L9mT03gJ6I2Fe45cNF-awX5vgU&file_name=157_2015_TT-BTC(12621).pdf",
+      "path": "raw/congbao/17987/157_2015_TT-BTC-12621-.pdf",
+      "sha256": "2bbd1393b96e5fc37010791f943782ab4138ec26898b46e8bedc1e8b266b52db",
+      "bytes": 327902,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

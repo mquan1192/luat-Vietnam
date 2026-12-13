@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45511",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-80-2025-qh15-45511.htm",
+  "fetched_at": "2026-12-13T05:27:20.713996603Z",
+  "page_sha256": "7eb1a40cb92cae3c2bcdf06bd96394cfa39982a767e00e284be95389a344af22",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "80/2025/QH15",
+    "Trích yếu": "luật Cán bộ, công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-45503.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_951 + 952_80-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrAyE7oQmk-PZh5R7UlpBvD3jIp75VKyFwbI1HQjLZoQ9UODYqbM2cC9ILF6_9ctemLPVLGLziMbgvZSe4Owddg~~&file_name=2025_951+%2b+952_80-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_951 + 952_80-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrAyE7oQmk-PZh5R7UlpBvF2O3RuIBXqo6dcHJ9xE8N9BvzNUj6mba6Yp2TvsjeYnG7PeqI9Xppovekjt-9iUzQ~~&file_name=2025_951+%2b+952_80-2025-QH15.doc",
+      "path": "raw/congbao/45511/2025_951---952_80-2025-QH15.doc",
+      "sha256": "2011d06fa8151e8d2e40e9f95e069ec776ac65a52a97d48aeec2feca934000f4",
+      "bytes": 564736,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468961",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-468961.htm",
+  "fetched_at": "2026-12-13T05:42:05.223253313Z",
+  "page_sha256": "e81db0e97b166c16b4ef30d322631ee4743b9a6a1c1b558c6e1463ed31857d2c",
+  "attrs": {
+    "Công báo": "132",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật Tố tụng hình sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/132-47031.htm",
+  "cong_bao_title": "Công báo số 132 ngày 2026-02-28",
+  "files": [
+    {
+      "name": "2026_132_17/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwi5HLdd5X7TSCIYhIFgZbBh8deeIDUWGXkpjSRDH5BzC8jeDiB3XxnSUMtEfQWm84DkyEtM1WmrwvLrhFZZ2tJA~~&file_name=2026_132_17%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468961/2026_132_17-VBHN-VPQH.docx",
+      "sha256": "43575fb4e5f6adcb8bcb0c6d2b7ca9e273af590643e89123a7736ddd6a994e7c",
+      "bytes": 310438,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_132_17/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwi5HLdd5X7TSCIYhIFgZbBnXzin0b6aG-WSlN1fYYP4I_8yPnsuhm_gHbOcruis8_yFB-Oa4VRj3Y2DtQeHXnpA~~&file_name=2026_132_17%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

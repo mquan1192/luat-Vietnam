@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18432",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-98-2015-qh13-18432.htm",
+  "fetched_at": "2026-12-13T05:34:22.745924983Z",
+  "page_sha256": "283bec518ae26508a53654fb19a1bbbbf2b46be845481172654c995c2136da49",
+  "attrs": {
+    "Công báo": "1261+1262",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "98/2015/QH13",
+    "Trích yếu": "Luật quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12611262-18423.htm",
+  "cong_bao_title": "Công báo số 1261+1262 ngày 2015-12-30",
+  "files": [
+    {
+      "name": "98_2015_QH13(13054).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7Hfl3FcEmQPc-Op49oBXRrkj6TgStVjsJ-ucNIMc4gRiLGWS7z9PBGXFbq1a3qy3&file_name=98_2015_QH13(13054).pdf",
+      "path": "raw/congbao/18432/98_2015_QH13-13054-.pdf",
+      "sha256": "81d091e73a18ee452fb0991825da3a9b92e293e282cec96b3814409818a34487",
+      "bytes": 418604,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

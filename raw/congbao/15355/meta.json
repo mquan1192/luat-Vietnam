@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15355",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-58-2014-qh13-15355.htm",
+  "fetched_at": "2026-12-13T05:35:02.527971329Z",
+  "page_sha256": "90b6af9bbc95ce9d3b5898955fd8404113ef960a233976dd129828fc42c5853f",
+  "attrs": {
+    "Công báo": "1163+1164",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "58/2014/QH13",
+    "Trích yếu": "Luật bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11631164-15505.htm",
+  "cong_bao_title": "Công báo số 1163+1164 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1163+1164-58_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnUqcqeppn4z8H-oGWQGc-0ecCf0OycjpvMsZ2ioqyUvWK3RMvfoajrlEv-kY1Xo352UfSQGdkRdbi133q0q9zg~~&file_name=2014_1163%2b1164-58_2014_QH13.pdf",
+      "path": "raw/congbao/15355/2014_1163-1164-58_2014_QH13.pdf",
+      "sha256": "5c0db537476fdd583203218f96e4807a4f83e1f807cf616be32823f09ddcada4",
+      "bytes": 665882,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

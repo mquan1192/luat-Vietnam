@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19230",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2016-tt-btc-19230.htm",
+  "fetched_at": "2026-12-13T05:36:33.691028839Z",
+  "page_sha256": "c4347f6a325463378133ae3a21d5518087502d87be72f10aa8b79348ea6a2ddf",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2016",
+    "Ngày hiệu lực": "12/04/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "36/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện quy định về thuế đối với các tổ chức, cá nhân tiến hành hoạt động tìm kiếm thăm dò và khai thác dầu khí theo quy định của Luật dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-19226.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2016-03-20",
+  "files": [
+    {
+      "name": "36_2016_TT-BTC(13770).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-0HrLtUqncG4h5V9-Vkx7iVEVIGdEHZ1ag2FSP1dtL1icApqvUMWEhDfsngDq8wL&file_name=36_2016_TT-BTC(13770).pdf",
+      "path": "raw/congbao/19230/36_2016_TT-BTC-13770-.pdf",
+      "sha256": "b0a141c650612dabf458e1cc351ea12b5ed8e6865f60ac6e9593c7fb75674fef",
+      "bytes": 605237,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

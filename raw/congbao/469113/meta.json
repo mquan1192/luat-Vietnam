@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469113",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-469113.htm",
+  "fetched_at": "2026-12-13T05:41:40.220216547Z",
+  "page_sha256": "c197fcc5c8167be5c1cf4c28ca019c565416666f4384ce9a18fc004bf731e0c4",
+  "attrs": {
+    "Công báo": "167",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khiếu nại"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-47082.htm",
+  "cong_bao_title": "Công báo số 167 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_167_28/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5niwcaj2b3mqc4N9xY_9207SgylCo-squDfbuJ9LfSJt3W2E2ArGEg4gwPIsi01tEg~~&file_name=2026_167_28%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469113/2026_167_28-VBHN-VPQH.docx",
+      "sha256": "cb2eaa953413832e70ffa3132ac7c96a4c95779fe1c5b576580c5e8910ee88f2",
+      "bytes": 82797,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_167_28/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCySTvL-o7GbByUygOV9u5iNWQ5F2KiyMM80OXuIdMaQ4qEfiZ28T4avEhE2008EDOXB6UPWiWXPt6hkNv8S9lg~~&file_name=2026_167_28%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

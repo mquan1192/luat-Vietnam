@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45996",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-94-vbhn-vpqh-45996.htm",
+  "fetched_at": "2026-12-13T05:46:04.118531589Z",
+  "page_sha256": "b1fe095cb060b9a39bc309648f08b9df969d521e6900e5f5ef7fb162d70fed8a",
+  "attrs": {
+    "Công báo": "1251 + 1252",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "94/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế xuất khẩu, thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1251-1252-45991.htm",
+  "cong_bao_title": "Công báo số 1251 + 1252 ngày 2025-09-08",
+  "files": [
+    {
+      "name": "2025_1251 + 1252_94-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATLTemb2UiiTDxaW5Y8IzxIyF9L6SS1-6TKPrsP_VGDbdMh_uv-ol0X0uC3DuzabAxtoIbRv1m5SIMX6A1IaJg~~&file_name=2025_1251+%2b+1252_94-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1251 + 1252_94-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATLTemb2UiiTDxaW5Y8Iz8XWZNHCeeDfrz8Sp5Vbbn1Rf1p4XaMr6Gg6SnzqAdwoDv7bQLl5yramLged8mYAJA~~&file_name=2025_1251+%2b+1252_94-VBHN-VPQH.doc",
+      "path": "raw/congbao/45996/2025_1251---1252_94-VBHN-VPQH.doc",
+      "sha256": "a2ef55bac45eacaa10ac115b54f0bff4af423d75dca34869389fd41d3538f7b0",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

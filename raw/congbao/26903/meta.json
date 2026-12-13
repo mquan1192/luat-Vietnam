@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26903",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2018-qh14-26903.htm",
+  "fetched_at": "2026-12-13T05:32:19.197373232Z",
+  "page_sha256": "16abfee3f6daeda3772d9f3679ed78a29f98958c86d8edca73551c7ed3c73b5a",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "15/06/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "28/2018/QH14",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của 11 luật có liên quan đến quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-26897.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2018-07-15",
+  "files": [
+    {
+      "name": "2018_777 + 778_28-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGEIQOfeXk0BVWbPBBYOQpl2ePNMy7MSB5Ex7DnfbJ-RAb4v9v1lfeMFv_yJ_ZpW4IaCwPSyDIwAl2acm7Nc4QA~~&file_name=2018_777+%2b+778_28-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_777 + 778_28-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGEIQOfeXk0BVWbPBBYOQpp4nZK4_g1uiaqqsDUcDrbU3eWmck11Co60dfyjkcdr1qXC7YkrFgufgdRoA8gMkhg~~&file_name=2018_777+%2b+778_28-2018-QH14.doc",
+      "path": "raw/congbao/26903/2018_777---778_28-2018-QH14.doc",
+      "sha256": "5cfc654642aa67ffe8a5136613e202898a91444b6009e2d86232f189ba09ff37",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

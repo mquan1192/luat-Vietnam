@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25806",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-25806.htm",
+  "fetched_at": "2026-12-13T06:04:15.019635251Z",
+  "page_sha256": "1f14fb64ff1c19c9c6b7d763516b9487202fea0be10a166c9949bec8e66bd097",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Các tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-25804.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_349 + 350_07-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROohdlL2box5_AtxmdTk6Ynqj8m4OPP4tLHQ2hEiOPWBAzjW_fxcwUsWx3ukN0C8r2-zezWu_a-Anv3PRLyb0LA~~&file_name=2018_349+%2b+350_07-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_349 + 350_07-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROohdlL2box5_AtxmdTk6YjA2Wz_iTXpLMud-PoY3NduUsNrMq41hFCrpL5pvHqMWbJ43SHeWJKn4iQN59INSjA~~&file_name=2018_349+%2b+350_07-VBHN-VPQH.doc",
+      "path": "raw/congbao/25806/2018_349---350_07-VBHN-VPQH.doc",
+      "sha256": "39dac54e794a9784c498defd2beb7adf59874ad4ac2fd2a38333eb134f137598",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

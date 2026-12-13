@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46180",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-142-vbhn-vpqh-46180.htm",
+  "fetched_at": "2026-12-13T05:43:51.551891479Z",
+  "page_sha256": "5d2045ddff9f606cf49e2c34a32e0323b74f6d5ddd403d2ff81ae90ffe62bbdb",
+  "attrs": {
+    "Công báo": "1365 + 1366",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Demo - Lê Quang Tùng",
+    "Số, ký hiệu": "142/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, bảo vệ công trình quốc phòng và khu quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1365-1366-46178.htm",
+  "cong_bao_title": "Công báo số 1365 + 1366 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1365 + 1366_142-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWY6Kg0SmtfWBS4tgz-ddLhW1BBsPB63ezL2zxMTDDnOrrpqJmsgd9y1eEyglEjogg4tLYxRzkHGVc7s1GxWIrw~~&file_name=2025_1365+%2b+1366_142-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1365 + 1366_142-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWY6Kg0SmtfWBS4tgz-ddLit4i7LT6wcKXYH75mgGGp4wgQpNq2weBOa7YS5m3TiU4fVDaX2Nix5wgUAWf1CZvQ~~&file_name=2025_1365+%2b+1366_142-VBHN-VPQH.doc",
+      "path": "raw/congbao/46180/2025_1365---1366_142-VBHN-VPQH.doc",
+      "sha256": "c4fdf43c07f43a4c7a3aff9861aad787cb5ceb602f50799d7e120ff58f9e41fe",
+      "bytes": 742912,
+      "content_type": "application/msword"
+    }
+  ]
+}

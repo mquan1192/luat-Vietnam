@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469443",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-101-vbhn-vpqh-469443.htm",
+  "fetched_at": "2026-12-13T05:39:03.194400231Z",
+  "page_sha256": "970e0b7cf25433433178ea158ed200991cb25c0e9e8135264117788d98bddcb8",
+  "attrs": {
+    "Công báo": "267",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/04/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "101/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hợp tác xã"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-47185.htm",
+  "cong_bao_title": "Công báo số 267 ngày 2026-05-11",
+  "files": [
+    {
+      "name": "2026_267_101/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwna0kGkJeIX4l9jUGZUGGkggOSj_j71sc87gMzTLDmOC12xUPLOy5lPo4HLpHPx_loMA~~&file_name=2026_267_101%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469443/2026_267_101-VBHN-VPQH.docx",
+      "sha256": "a9ad0fe23fe0ce96508c3f7cf4b94c3c19029c549f02c59217c8864c9ecd5673",
+      "bytes": 148347,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_267_101/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwna3eUpUgYUgZca9pApq1bteXQd7a3mLW1yODhp5njOSTdbZfVMkrhWqbg34HZUHS5ug~~&file_name=2026_267_101%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

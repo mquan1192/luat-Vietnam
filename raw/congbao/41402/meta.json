@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41402",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-49-vbhn-vpqh-41402.htm",
+  "fetched_at": "2026-12-13T05:52:46.840719543Z",
+  "page_sha256": "ba93e7d5f7176b6235a388279377e6e87e5e61254603069c85b275d25834e245",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "49/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật An ninh quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-41399.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2024-03-10",
+  "files": [
+    {
+      "name": "2024_397 + 398_49-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDBhY_lhmDr1ZM5NCO1e4fBBXeaWMexUE2LYWC_qsjitMOxToHLDxYpWQzFccibLpmreiTMH_KkJg64TLBRyiNQ~~&file_name=2024_397+%2b+398_49-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_397 + 398_49-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDBhY_lhmDr1ZM5NCO1e4fCA8c7eZJv_toBLCkFJVf7MuQ-JfliWCqKeBfMy43W8heu__umJPa3WlF1C0jsbJCw~~&file_name=2024_397+%2b+398_49-VBHN-VPQH.doc",
+      "path": "raw/congbao/41402/2024_397---398_49-VBHN-VPQH.doc",
+      "sha256": "d88671fff7988f1d01f605d67aec6c86394a755469228d8d9a8ab5dde47f29f4",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

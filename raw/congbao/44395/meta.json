@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44395",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-44395.htm",
+  "fetched_at": "2026-12-13T05:49:34.922478947Z",
+  "page_sha256": "eb0027f3efbd65837c6bc13b9fafe8e93a70ffb6e01af262112feb56e83c566a",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-44394.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_497 + 498_16-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg07mZY1lXXpwpb-UliMXIW27kynps81i1Jcu-zAk_KtBkb2o84cKZT-lJBTKQiNsV1BC62gaT-40u2JKvmgorQ~~&file_name=2025_497+%2b+498_16-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_497 + 498_16-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg07mZY1lXXpwpb-UliMXIbsA2F96clxWvZcn9Xc3KB1i8tXl-Q8KwnPCJLh2SzOt-qDjnmwZuxAZH0WpeLUzrQ~~&file_name=2025_497+%2b+498_16-VBHN-VPQH.doc",
+      "path": "raw/congbao/44395/2025_497---498_16-VBHN-VPQH.doc",
+      "sha256": "75a69ecb880ff38e07bbe8497f880f5c49d3944d5ac59f2e2805a513c16d928c",
+      "bytes": 409600,
+      "content_type": "application/msword"
+    }
+  ]
+}

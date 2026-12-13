@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42917",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-42917.htm",
+  "fetched_at": "2026-12-13T05:51:53.037384420Z",
+  "page_sha256": "2ef73e37177729107a323441265f1909ab048f05697e1929c144f2c233e4000f",
+  "attrs": {
+    "Công báo": "1147 + 1148",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1147-1148-42915.htm",
+  "cong_bao_title": "Công báo số 1147 + 1148 ngày 2024-10-26",
+  "files": [
+    {
+      "name": "2024_1147 + 1148_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCxCPJjZYVgslxe9FNND_XjAklYSOE9OqdVj1MAyJiWLOsNqlPE2QFcmki7SxsFVxNY8trWp33UmjT6wy6sVFXA~~&file_name=2024_1147+%2b+1148_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1147 + 1148_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCxCPJjZYVgslxe9FNND_Xpb0LmNHzYuiBtMPUs8UzaiKIyLIK4lpTbz3uqRU4DOmTW4OQzCliKybka7Y85Emtw~~&file_name=2024_1147+%2b+1148_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/42917/2024_1147---1148_06-VBHN-VPQH.doc",
+      "sha256": "c0710e4a32b032692620bb2335988c7bd4bd8b8cf81f7f68abaef8db0a976270",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

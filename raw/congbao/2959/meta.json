@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2959",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-50-2010-qh12-2959.htm",
+  "fetched_at": "2026-12-13T05:37:47.801447684Z",
+  "page_sha256": "30524dabeaf532611a6522d7718d122765ef96d26238730a9a2c47d9715f4a54",
+  "attrs": {
+    "Công báo": "562 + 563",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "50/2010/QH12",
+    "Trích yếu": "Luật Sử dụng năng lượng tiết kiệm và hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/562-563-2954.htm",
+  "cong_bao_title": "Công báo số 562 + 563 ngày 2010-09-23",
+  "files": [
+    {
+      "name": "2010_562 + 563-50_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-aXJ-vnWHsaq3m5okn2kbINfQqsZzLU7wUbPEgfCBhKAPDBBJJ5ibwaAsm00TeUn&file_name=2010_562+%2b+563-50_2010_QH12.pdf",
+      "path": "raw/congbao/2959/2010_562---563-50_2010_QH12.pdf",
+      "sha256": "559bd6ed4147c275e35005a2b6b7a319ad29df99c4b89587076b9bf3987d5f0a",
+      "bytes": 373916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

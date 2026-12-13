@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469444",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-102-vbhn-vpqh-469444.htm",
+  "fetched_at": "2026-12-13T05:39:01.193325454Z",
+  "page_sha256": "9c0a7c1f783eaaf287cff0b616bbcccc4fcf384ae881388ef4db4c362e4c7bcb",
+  "attrs": {
+    "Công báo": "269",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/04/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "102/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Chứng khoán"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/269-47187.htm",
+  "cong_bao_title": "Công báo số 269 ngày 2026-05-12",
+  "files": [
+    {
+      "name": "2026_269_102/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwna4gnoDbYY_UQ733Qe6z3KJPWf9dvaZhIMZ_8q-o12kSePtf6yy9GZXhAfNOqFSPx8w~~&file_name=2026_269_102%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469444/2026_269_102-VBHN-VPQH.docx",
+      "sha256": "fb50333cdc3aeff32650d700cb496e3f61f73952a5b2548c2ef377069ce51880",
+      "bytes": 176236,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_269_102/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwnazl8V_1-gALZoE-4SK1QEsob1ZpUC3Vxjz2eoQtJp_Po8lFdrC1mSIz8LIu-yaRV4Q~~&file_name=2026_269_102%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

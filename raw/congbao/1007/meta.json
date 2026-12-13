@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1007",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-02-2011-qh13-1007.htm",
+  "fetched_at": "2026-12-13T05:36:22.598966135Z",
+  "page_sha256": "7e2d89515f7379c78c3bf6cba13f6389ff2b11d9edb47ce7f92b637f4a44263b",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "02/2011/QH13",
+    "Trích yếu": "Luật Khiếu nại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-14495.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2012-02-19",
+  "files": [
+    {
+      "name": "2012_163 + 164-02_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh4DMAHIrRVvsX-EmA3bVmq6lE1oFaWWDaOqCJOZWx3N280_raZ0kJG9jNKhyjI-s&file_name=2012_163+%2b+164-02_2011_QH13.pdf",
+      "path": "raw/congbao/1007/2012_163---164-02_2011_QH13.pdf",
+      "sha256": "46e0249293e4ef5970697c53940db862a068443fe63800aa8a553c1c73f40c9b",
+      "bytes": 396325,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

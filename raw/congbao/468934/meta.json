@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468934",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-468934.htm",
+  "fetched_at": "2026-12-13T05:42:30.228115007Z",
+  "page_sha256": "c36e4caed3e5e541dd35d6b7aaf8a085d6e931eb9f3aaef18e75a664629eed25",
+  "attrs": {
+    "Công báo": "117",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khoa học, công nghệ và đổi mới sáng tạo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-47016.htm",
+  "cong_bao_title": "Công báo số 117 ngày 2026-02-20",
+  "files": [
+    {
+      "name": "2026_117_05/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwiLIRMF95X9GEhJOqdNRsAtdqscbGH5lufFqpGYs7KkDdIC_O7Jn3ceByc245AJLC&file_name=2026_117_05%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468934/2026_117_05-VBHN-VPQH.docx",
+      "sha256": "8bd6f18c47f0d556b16652089129741a5e52042a53ff531c0a689182d6f78024",
+      "bytes": 116764,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_117_05/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwm_vKI7--2FRnEFToeTVeqRE0Lg7f3xAbEMvdIRfNj2IAVxYpxzlgQUdRb7hrOSyZ&file_name=2026_117_05%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

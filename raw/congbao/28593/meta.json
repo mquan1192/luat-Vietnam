@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28593",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-48-vbhn-vpqh-28593.htm",
+  "fetched_at": "2026-12-13T06:01:34.191855666Z",
+  "page_sha256": "90bd5dbd3a16147cb7502a5441072f135a22de7c067fb53639f908f292653b35",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "48/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-28591.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2019-03-12",
+  "files": [
+    {
+      "name": "2019_297 + 298_48-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGn-2gz8Hhbfdx8yXUQZUfvpPXh4R-uSzGtausc5XcyMnXacxVVZlJkcwXy7s18sqLp4hoEKlH0JFRKWUg9b4lA~~&file_name=2019_297+%2b+298_48-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_297 + 298_48-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGn-2gz8Hhbfdx8yXUQZUfi3EvgnY1QJA0ellR2dbKKzKaFrbE3cZ7TwKydRYsNNqVoufpTZBAskCRvY1iZC9ww~~&file_name=2019_297+%2b+298_48-VBHN-VPQH.doc",
+      "path": "raw/congbao/28593/2019_297---298_48-VBHN-VPQH.doc",
+      "sha256": "43eeb7269ed3a07a95b1b48854262ed1de74050e4879d918073a66aa1f03790d",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    }
+  ]
+}

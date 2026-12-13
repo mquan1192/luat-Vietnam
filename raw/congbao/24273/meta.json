@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24273",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-13-2017-qh14-24273.htm",
+  "fetched_at": "2026-12-13T05:33:41.236338623Z",
+  "page_sha256": "246b9385f08a929788c6e358baba7bac984bbfe0dea3686e7c0e2f909f7cee5c",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "13/2017/QH14",
+    "Trích yếu": "luật Cảnh vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-24271.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2017-07-26",
+  "files": [
+    {
+      "name": "2017_519 + 520_13-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2y1vBXisrgnahGB5poojUJWMDThT2rURNmLyLxz3cbLpIl-MEGA5_60dims-OZkZ13l2qvhGhS8L9E_7KaphyA~~&file_name=2017_519+%2b+520_13-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_519 + 520_13-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2y1vBXisrgnahGB5poojUApWFEPNpyVFF_RXEf7lmGKoZKs4NiZ92lyJ0cbQz19PxmxJnoxaMOzbWgW3gpynTw~~&file_name=2017_519+%2b+520_13-2017-QH14.doc",
+      "path": "raw/congbao/24273/2017_519---520_13-2017-QH14.doc",
+      "sha256": "07e3b64ed27f72effdb5c6ff301715573dc512f84d1aa9c0c726bc63c3fc26fb",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40474",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-35-vbhn-vpqh-40474.htm",
+  "fetched_at": "2026-12-13T05:54:05.662648650Z",
+  "page_sha256": "8a6cd69e366b7947ca2923200e692d1386681fb7be3df882bd81a00c36c6a07e",
+  "attrs": {
+    "Công báo": "1225 + 1226",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "35/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1225-1226-40471.htm",
+  "cong_bao_title": "Công báo số 1225 + 1226 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1225 + 1226_35-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3FnJkeu6O5LfLaZBZRJycxnJmOLa6jecsxRUMdZsm4X-uwY1M8Cm1fHVaYQ8SUGJrRggHgVG0tfZ6czkMhzA1A~~&file_name=2023_1225+%2b+1226_35-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1225 + 1226_35-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3FnJkeu6O5LfLaZBZRJyc0w21b1DLvj2Rsv3eXP2Au-DZdTvNX7RPitJ_8P6QvWJ9DAwCyW6USwkzMyy376Pmg~~&file_name=2023_1225+%2b+1226_35-VBHN-VPQH.doc",
+      "path": "raw/congbao/40474/2023_1225---1226_35-VBHN-VPQH.doc",
+      "sha256": "e330a7f9b1f6ed40eb8e51605a7b0b5404f5b23f815c717cf6bbaea2ce7b6f15",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

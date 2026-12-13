@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39020",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-39020.htm",
+  "fetched_at": "2026-12-13T05:55:15.236605787Z",
+  "page_sha256": "8612703e090b25502aca39b78ebfc5fa4e6d3d4675dca53dee42627bab582073",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/12/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "25/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-39015.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2023-03-07",
+  "files": [
+    {
+      "name": "2023_577 + 578_25-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmxvGfLFvM9YEu8kOOtar7YKJbV_cSiU__bfusGBuVJbcThFxNM7in7MPo8Beee1f47QFB-Bl3a01M1AqPvi4iA~~&file_name=2023_577+%2b+578_25-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_577 + 578_25-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmxvGfLFvM9YEu8kOOtar7bym4bfB9O4I1Rx9rlxx6eP0S7WhfDtM_sMD-TqGFXN6GTYhTCjB-s4JuR7w-R_UgA~~&file_name=2023_577+%2b+578_25-VBHN-VPQH.doc",
+      "path": "raw/congbao/39020/2023_577---578_25-VBHN-VPQH.doc",
+      "sha256": "6a1638edd44fc1c9db03c5bb5a2799b9d761c598a90b2cd22c19938600c46bb3",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

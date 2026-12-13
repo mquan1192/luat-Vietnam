@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26990",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-26990.htm",
+  "fetched_at": "2026-12-13T06:03:34.993209831Z",
+  "page_sha256": "08e071018cd6b3cbe7b7a3f0c229d5158bda14e44e01e90711ed648ff7bed3fa",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "01/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Sử dụng năng lượng tiết kiệm và hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-26988.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2018-08-02",
+  "files": [
+    {
+      "name": "2018_823 + 824_01-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdHFWaa24YI8-kv7JV-r-ea4h_70or70zkXsR1I_nP-XY90nExwKxDUZ4YyNcSKmb7oZOij2nCcepDUSyhReDoQ~~&file_name=2018_823+%2b+824_01-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_823 + 824_01-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdHFWaa24YI8-kv7JV-r-ed4dV1Gu4XUNwhV1zspae6OJ-9SPXrpFk7Wce06meABpBfHJysM2R6xVF1z73NEJcA~~&file_name=2018_823+%2b+824_01-VBHN-VPQH.doc",
+      "path": "raw/congbao/26990/2018_823---824_01-VBHN-VPQH.doc",
+      "sha256": "b87acbf48b5fbf6359f524ad91b49a6c7e11e820190e8c9fdf8d8c9761452fc2",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45513",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-81-2025-qh15-45513.htm",
+  "fetched_at": "2026-12-13T05:27:18.710723107Z",
+  "page_sha256": "c4f05cc96ad0d02fc6ee26a45ff71a2a16cc56d3356b34934b56b1e9852e20b9",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "81/2025/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-45503.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_951 + 952_81-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfoIFHUz5SPVdSoda34tZrCmkj0gvZJAs97ifqdV8aqENDc22DlYynCoBbkOOHQs1G3RGXat4Iv4fpGehE5KhGA~~&file_name=2025_951+%2b+952_81-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_951 + 952_81-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfoIFHUz5SPVdSoda34tZrD0_cCzATruEJLjoAUO2ufkwKOjNtmiGrzi3ZUuid4R1OGpQ6pHTx3n_Uha811XQag~~&file_name=2025_951+%2b+952_81-2025-QH15.doc",
+      "path": "raw/congbao/45513/2025_951---952_81-2025-QH15.doc",
+      "sha256": "e29ae469a71271c23865062b109f3cd40e0a5552377cf20caf09cfbbd0fe8ca2",
+      "bytes": 471552,
+      "content_type": "application/msword"
+    }
+  ]
+}

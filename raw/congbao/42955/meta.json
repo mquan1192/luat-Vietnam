@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42955",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-42955.htm",
+  "fetched_at": "2026-12-13T05:51:06.968948599Z",
+  "page_sha256": "d03f48c091d7d1e5770f454555be65305dcd0428ca3c9cde76e643af8959f0cc",
+  "attrs": {
+    "Công báo": "1175 + 1176",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "21/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư theo phương thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1175-1176-42953.htm",
+  "cong_bao_title": "Công báo số 1175 + 1176 ngày 2024-10-29",
+  "files": [
+    {
+      "name": "2024_1175 + 1176_21-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoAebammK_I22h6az4JRggmIZB7bA_dnnFNZri8JkULTn9KKdr7wQJBDVUS8oAZs6-tHBFmdg5K6U5Fuyc8B5mQ~~&file_name=2024_1175+%2b+1176_21-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1175 + 1176_21-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoAebammK_I22h6az4JRggoOpGTMNxcq9nz3U98ohgVdqpgEfAvQTU2on-MjBMJSH0FJdUdePYfRE-jlBZpm6ZA~~&file_name=2024_1175+%2b+1176_21-VBHN-VPQH.doc",
+      "path": "raw/congbao/42955/2024_1175---1176_21-VBHN-VPQH.doc",
+      "sha256": "90d3da4aadd8afc4bf2a204314e0cbd0a7da89e8ab75bfafd0568e537a7df0c0",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

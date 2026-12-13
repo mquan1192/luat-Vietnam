@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46748",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-162-vbhn-vpqh-46748.htm",
+  "fetched_at": "2026-12-13T05:42:49.232529066Z",
+  "page_sha256": "45570f645dd15d2e21b0a7ca8bea13914ef0d5ad94127bf71685271646c4fbce",
+  "attrs": {
+    "Công báo": "1683 + 1684",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/11/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "162/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết liên tịch quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1683-1684-46742.htm",
+  "cong_bao_title": "Công báo số 1683 + 1684 ngày 2025-12-14",
+  "files": [
+    {
+      "name": "2025_1683 + 1684_162-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1dqmxvqriXaCr1IWBANSLKuwR_q2nYbWpgScKhHef-svfz8RcLEuk8lqPoa9RnHo77jTcL3Avx4CAouTYPciQ~~&file_name=2025_1683+%2b+1684_162-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1683 + 1684_162-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1dqmxvqriXaCr1IWBANSF1b9SCG_PkMBHm_5OthoK6i9Ds32Fw3DS9f766RJQTuhPPY88xbsqDRpq-ehEtLPg~~&file_name=2025_1683+%2b+1684_162-VBHN-VPQH.doc",
+      "path": "raw/congbao/46748/2025_1683---1684_162-VBHN-VPQH.doc",
+      "sha256": "922db1c4d0a84644ec95fface714033f98404b91f5939ac8dc067c8a0fda11a7",
+      "bytes": 429056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45853",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-64-vbhn-vpqh-45853.htm",
+  "fetched_at": "2026-12-13T05:47:15.599629431Z",
+  "page_sha256": "9490fd89371bc47b1d64b99022f821f9979c7c3fca734e3dde51c9aef3bfd44f",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "64/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thể dục, thể thao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-45850.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1095 + 1096_64-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPUoA4VkO-lk-sQQsu8sVk9GIfkVVYKOCSp0lndTspCEDl9-SfNU4VmBDhrum-1z1RlsPuIXvjjfIbP4jDA5krQ~~&file_name=2025_1095+%2b+1096_64-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1095 + 1096_64-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPUoA4VkO-lk-sQQsu8sVk52ZDgzW1aKDi4glGaQDazsTRJYWx5zSmZz6ZJY_w_UGHrgMW5kE5n-pfhKNxqTfuA~~&file_name=2025_1095+%2b+1096_64-VBHN-VPQH.doc",
+      "path": "raw/congbao/45853/2025_1095---1096_64-VBHN-VPQH.doc",
+      "sha256": "242e71d2ca76795c41b53156353ad11ca7612517160b12a7c591f75ddec8470e",
+      "bytes": 760832,
+      "content_type": "application/msword"
+    }
+  ]
+}

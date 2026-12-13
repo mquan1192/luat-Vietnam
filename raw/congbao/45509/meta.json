@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45509",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-79-2025-qh15-45509.htm",
+  "fetched_at": "2026-12-13T05:27:22.716195531Z",
+  "page_sha256": "b9e19342528497ea9f17dbdd71e4a5df3a529a2b0df559ec2790e66f5c51ceac",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "79/2025/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-45503.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_951 + 952_79-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_nsuN5SdM2IhDDkOnlC3YjI_B8w4FxUSn9p1F-qZGlMKtowyR92minQbj1jbkCSmEBx4DwH1yawSEOoOOiOBw~~&file_name=2025_951+%2b+952_79-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_951 + 952_79-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_nsuN5SdM2IhDDkOnlC3cHHW04YT6M95mtLJNYnrQF16UPSyzaPgt2R8FkraPM1qQ0OUrQOTERt1Kkvvk5KiQ~~&file_name=2025_951+%2b+952_79-2025-QH15.doc",
+      "path": "raw/congbao/45509/2025_951---952_79-2025-QH15.doc",
+      "sha256": "6c0a829023f97a1c889579eb6a73ab2f0fba454c1e73eb3207e82bd44f8301bb",
+      "bytes": 531968,
+      "content_type": "application/msword"
+    }
+  ]
+}

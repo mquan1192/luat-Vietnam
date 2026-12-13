@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "38343",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-38343.htm",
+  "fetched_at": "2026-12-13T05:56:25.448007319Z",
+  "page_sha256": "9ef60f78b4ac4d606cc6725e064c8b46e8a459d5ab86d0ac7137fdce6ed24392",
+  "attrs": {
+    "Công báo": "939 + 940 , 941 + 942",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "09/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-38341.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2022-12-23",
+  "files": [
+    {
+      "name": "2022_939 + 940_09-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfie3Ex4Tcl2ERHS7wvx-c05B4n6ZFYDcc-yaGXIoheGUuAxDN7vuSrsa8EMRy7j86Vup_fh_MHJD2BOZVjGQA~~&file_name=2022_939+%2b+940_09-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_939 + 940_09-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfie3Ex4Tcl2ERHS7wvx-T6RFA7__eWidY-g6YNCFvZCqabg5QXpbaXcumwOx0h2EJzNQefxgR58zYy5E4lr3A~~&file_name=2022_939+%2b+940_09-VBHN-VPQH.doc",
+      "path": "raw/congbao/38343/2022_939---940_09-VBHN-VPQH.doc",
+      "sha256": "484c10420755e12a3c6e82e8f69c8e4dd10848f293d3e0f355f790fbffcc9617",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_941 + 942_09-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfie3Ex4Tcl2ERHS7wvx-RNWMDOO_9EwUfORHxFTloVkZfk52xId2SL7N9pVpc7moOt2WWjHHpWS8IUrEjTxRA~~&file_name=2022_941+%2b+942_09-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_941 + 942_09-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfie3Ex4Tcl2ERHS7wvx-RVF6Km0wLfmTRETfhtP99GqyXUVg6xab8ZoH4_8V2K09fpISdt67iMKbs8jk8l1JA~~&file_name=2022_941+%2b+942_09-VBHN-VPQH.doc",
+      "path": "raw/congbao/38343/2022_941---942_09-VBHN-VPQH.doc",
+      "sha256": "f623fcf3106c5c385028b6f23d975ce93cf880e9cd119b06b4e120e30a5edfa4",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

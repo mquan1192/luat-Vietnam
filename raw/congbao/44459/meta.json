@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44459",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-44459.htm",
+  "fetched_at": "2026-12-13T05:49:13.591765259Z",
+  "page_sha256": "1d0bfa7dda7c6633a2bbd43df25f26dd39b85e6024b0bca4fcbab785291ba30e",
+  "attrs": {
+    "Công báo": "537 + 538",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "21/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/537-538-44458.htm",
+  "cong_bao_title": "Công báo số 537 + 538 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_537 + 538_21-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTd7MvXl7jUGrKUok-8y15TIyBODtNkDjxfRI6alULLhBMZ9nPRFKOe6ZuLz470HUaPSnr8Dn-IAll4xz0JXwA~~&file_name=2025_537+%2b+538_21-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_537 + 538_21-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTd7MvXl7jUGrKUok-8y1za2TahEGz7maNJXJTHnN2056yAhPnTqDOOgzuB7M7PTPnPJqsy4BT-UoghFMd0oxA~~&file_name=2025_537+%2b+538_21-VBHN-VPQH.doc",
+      "path": "raw/congbao/44459/2025_537---538_21-VBHN-VPQH.doc",
+      "sha256": "2cb4209a76ebfdcc6c99e916ef32f49cc6348ae39ff9235ef7b5eb9fe3f35848",
+      "bytes": 376832,
+      "content_type": "application/msword"
+    }
+  ]
+}

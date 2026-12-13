@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24641",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-24641.htm",
+  "fetched_at": "2026-12-13T06:04:33.995892967Z",
+  "page_sha256": "85f1efe04e9632b332f3c042d8c2456eb254201e62a3d11267633d17d22850e0",
+  "attrs": {
+    "Công báo": "695 + 696",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/07/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/695-696-24637.htm",
+  "cong_bao_title": "Công báo số 695 + 696 ngày 2017-09-21",
+  "files": [
+    {
+      "name": "2017_695 + 696_05-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTkKpbF44yWsTzaLIgPyMb8WDIfUZsR8ZxHSJwYzB-kwJ0DQ2mt-RnTJvbwFVAiI5GdmQq5d2Wrzsj2Xhtiz8PQ~~&file_name=2017_695+%2b+696_05-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2017_695 + 696_05-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTkKpbF44yWsTzaLIgPyMb2uQFM-SsjzHDF0560IdxPkbjL2KWY_SW7vHRyiUSwCrYR3HJuQbqv3rcKdxXuEoYA~~&file_name=2017_695+%2b+696_05-VBHN-VPQH.doc",
+      "path": "raw/congbao/24641/2017_695---696_05-VBHN-VPQH.doc",
+      "sha256": "a17668fcdfe5f075156d1190b0e78a9305164c4cfe919b573cc202688d3ae722",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

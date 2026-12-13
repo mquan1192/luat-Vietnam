@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29589",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-29589.htm",
+  "fetched_at": "2026-12-13T06:00:19.462677265Z",
+  "page_sha256": "e9a67b29554b5a0979d2f91a4cec1a97102c7d41249dfc5615687a58f5820456",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-29585.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_735 + 736_18-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnq6jkjd8Z4AqqG5Mnel9TFrYTBWVl4lqSKfGuhis-jdOwNtqxHSrQ2Ki2wMldqL8IhCvByEg01iNmQzvs16ysg~~&file_name=2019_735+%2b+736_18-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_735 + 736_18-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnq6jkjd8Z4AqqG5Mnel9TGPoZKfl-X2tblYRVCr_nKEWzMWXmFIVKHNqFJMQb5SHzolwtU_IKxh36F44q6A3mA~~&file_name=2019_735+%2b+736_18-VBHN-VPQH.doc",
+      "path": "raw/congbao/29589/2019_735---736_18-VBHN-VPQH.doc",
+      "sha256": "18dbf73c4c0d88e0da670fa091052745fa1e085788085e176d6dc48e5257d577",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

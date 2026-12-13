@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38333",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-38333.htm",
+  "fetched_at": "2026-12-13T05:56:37.449378663Z",
+  "page_sha256": "77ed9d94fe3f28fd29cb574a027e54e73a3fdd038051bf96320563b3978058f4",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư theo phương thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-38332.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2022-12-22",
+  "files": [
+    {
+      "name": "2022_933 + 934_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4sAWj197uIs5xMQojO6TW0Ak9rKJLROtZ-PqIHZIr_P4n80Z4Xpeu-Bo79Z4IoqfKRoEOwygtruQJUQl7l2lcQ~~&file_name=2022_933+%2b+934_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_933 + 934_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4sAWj197uIs5xMQojO6TWy0YdUCq5Kp4uuClit4bGqxLvlwsQks70Ipoe2DsvfZewjZmWo135HHRtugIfRbnNQ~~&file_name=2022_933+%2b+934_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/38333/2022_933---934_02-VBHN-VPQH.doc",
+      "sha256": "a4432162d7be5d2537c3cb65e1d8b61ad8570b4f64735269591ddff20646f905",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

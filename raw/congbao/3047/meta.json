@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3047",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-39-2013-qh13-3047.htm",
+  "fetched_at": "2026-12-13T05:36:27.688886960Z",
+  "page_sha256": "94e9bd7f72075e09c7b20cc605f4a6ae6a4a8bdd8871461fae78e934ec69601e",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/11/2013",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "39/2013/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-11010.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2013-12-29",
+  "files": [
+    {
+      "name": "2013_1003+1004-39_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hmvyfZFJ3ek3m59XK53OOonc2zY3hf7yD4Lx7bFq6iHokjXmx0ZgItrE3-bGdsl&file_name=2013_1003%2b1004-39_2013_QH13.pdf",
+      "path": "raw/congbao/3047/2013_1003-1004-39_2013_QH13.pdf",
+      "sha256": "2233a10a128b01a7ddec79ce91223511f799c5c87ce761e90458fbfb213ea17a",
+      "bytes": 423910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

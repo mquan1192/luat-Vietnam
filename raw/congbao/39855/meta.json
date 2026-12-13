@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39855",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-22-2023-qh15-39855.htm",
+  "fetched_at": "2026-12-13T05:30:05.110258851Z",
+  "page_sha256": "babd017287dbe7ee6ce7ade75f1755514a5377d72392d41f30198664f4704c5b",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/06/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "22/2023/QH15",
+    "Trích yếu": "luật Đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-39853.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2023-07-31",
+  "files": [
+    {
+      "name": "2023_869 + 870_22-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwesIKJcM15yDAHi4wl_hBJO1pWZFfpgsG_wuUFJ84rc1jJJRKaaxg4ZwGBchtnbdJXCWHxUhc_H2eGu0gSiIg~~&file_name=2023_869+%2b+870_22-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_869 + 870_22-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwesIKJcM15yDAHi4wl_hLixhU7Z92OI2nfZmB_O3FFrSl38wtUcLE2y21QhP1LdFX12-sDDjPljJJ19quTpGQ~~&file_name=2023_869+%2b+870_22-2023-QH15.doc",
+      "path": "raw/congbao/39855/2023_869---870_22-2023-QH15.doc",
+      "sha256": "8890daf7cc883081e2e06f788955de6f2305a12a47cb6d8ba276289a1d37bad2",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

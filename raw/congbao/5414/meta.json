@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5414",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-48-2014-qh13-5414.htm",
+  "fetched_at": "2026-12-13T05:34:34.203915889Z",
+  "page_sha256": "e571ec6bbf8834be1b1cc8eabe6355b45205d8d7286507b4ba6fc2cc56ad012c",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "48/2014/QH13",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-11691.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2014-07-16",
+  "files": [
+    {
+      "name": "2014_681 + 682-48_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsa5AStJZYX-uqiQncE8GZ3EEhd4KsIZD_isx_Gp68z-9KsroVOX_X5BGrvTbZLe9&file_name=2014_681+%2b+682-48_2014_QH13.pdf",
+      "path": "raw/congbao/5414/2014_681---682-48_2014_QH13.pdf",
+      "sha256": "5ef4220bbb9c08f864a0dfb3ddad368107d9bb12b62bf988cd110acad86fdcb3",
+      "bytes": 448471,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

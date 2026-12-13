@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31026",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-vpqh-31026.htm",
+  "fetched_at": "2026-12-13T05:59:26.822071252Z",
+  "page_sha256": "319f515418ce7d2f70b5f597c04b8ba54a7883ee9003ea776a35a672c09c4a6c",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "29/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-31022.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2020-04-04",
+  "files": [
+    {
+      "name": "2020_343 + 344_29-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8EXToGyp2I8G9-jEHoTCKye-fnubjcSE1AWBnoZ_RBfKSIrWbSDuqVDbtb6X99GIrZxcvUGaLccTECKDDRXR1A~~&file_name=2020_343+%2b+344_29-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_343 + 344_29-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8EXToGyp2I8G9-jEHoTCKyGV7rDZ-HpZC0pq1pbPe72zOeaD6mPmhnghgIR8nqcH4nCGyXI2X9KfCIgvsJTZkg~~&file_name=2020_343+%2b+344_29-VBHN-VPQH.doc",
+      "path": "raw/congbao/31026/2020_343---344_29-VBHN-VPQH.doc",
+      "sha256": "8906ac8ab2c44a044e1e628285d89d6f7353fc4c335b09cad511855001990d14",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

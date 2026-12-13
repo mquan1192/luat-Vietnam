@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45901",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-81-vbhn-vpqh-45901.htm",
+  "fetched_at": "2026-12-13T05:46:32.544646861Z",
+  "page_sha256": "39eebc565e2743a29fb8caa8196de973cffbc0774cd4e88b2ad63806633c5fca",
+  "attrs": {
+    "Công báo": "1121 + 1122",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "81/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-45898.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2025-09-02",
+  "files": [
+    {
+      "name": "2025_1121 + 1122_81-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRemM6WKQ6BRh-K0jjG6a2CrxeWYAm25tJgT4C1t0kAg25tjKu3Lh8hd8YXLRdWb-UvEmDcA1319EQ-X67mHFxaA~~&file_name=2025_1121+%2b+1122_81-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1121 + 1122_81-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRemM6WKQ6BRh-K0jjG6a2CvmwXOlcFxsd2iMVKr9S1y6v3wpz5xMr8T2IwtXKuaxYrACKDyvacNON-9Zbw5b-5g~~&file_name=2025_1121+%2b+1122_81-VBHN-VPQH.doc",
+      "path": "raw/congbao/45901/2025_1121---1122_81-VBHN-VPQH.doc",
+      "sha256": "969992b6c9ab3e99155034ccae1a572ce280f0a9c2d7425b3dba597d1c86fdcf",
+      "bytes": 606720,
+      "content_type": "application/msword"
+    }
+  ]
+}

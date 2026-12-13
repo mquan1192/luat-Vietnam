@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25810",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-25810.htm",
+  "fetched_at": "2026-12-13T06:04:11.107970759Z",
+  "page_sha256": "bb3767499a4fac5ace0fbfbb9e8abaacc77becb3a47aa15766d832f730856543",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "10/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_351 + 352_10-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh9B5bq7rEqPobp2Y3CVrrww9YYAb9Wpdgsr9nvNvvksA9Il0N-6j7CANTGHrzNVsut2gNqCCOkOadnV1K8j7mQ~~&file_name=2018_351+%2b+352_10-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_351 + 352_10-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh9B5bq7rEqPobp2Y3CVrr5tpDta_Kq_QgniW_5R3uV1AJaolfapc8ojWIJ-8VWFDSkwpp6DABaVpob9V7QA4Aw~~&file_name=2018_351+%2b+352_10-VBHN-VPQH.doc",
+      "path": "raw/congbao/25810/2018_351---352_10-VBHN-VPQH.doc",
+      "sha256": "6b57d3a1a2457c305bcb12c0c0ad4824c106e4d82dbccd02ff59b11176f10539",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

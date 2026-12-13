@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469119",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-469119.htm",
+  "fetched_at": "2026-12-13T05:41:28.217005530Z",
+  "page_sha256": "abddf975b87fda1b1df05c1090756ea2e5f1c55b18a7c4d1a47355aeb8059363",
+  "attrs": {
+    "Công báo": "170",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "34/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Lưu trữ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/170-47085.htm",
+  "cong_bao_title": "Công báo số 170 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_170_34/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JuyYnO9ji37ewxkJSW9jHhue1hq2z_49p_Oj8vRiQgHvzI8XKMdd4j2UEdbe7yJJdg~~&file_name=2026_170_34%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469119/2026_170_34-VBHN-VPQH.docx",
+      "sha256": "9b3d122d52e832a52fe6d2c4c84143242c25913b0946392fdbc0a079ac037a06",
+      "bytes": 100996,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_170_34/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JlwrBVe0AecleySjJSfvq9j9iKfuazT2TRTjIZcrdQSIDVxNIlmmwDv_AyAQS_6_LA~~&file_name=2026_170_34%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

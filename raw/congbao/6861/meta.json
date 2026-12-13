@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6861",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-67-2014-qh13-6861.htm",
+  "fetched_at": "2026-12-13T05:33:57.747826615Z",
+  "page_sha256": "f225e175864cd3c11b0245dc9635e664070f1cfc83a409892e825e71c3c1bc36",
+  "attrs": {
+    "Công báo": "1173+1174",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "67/2014/QH13",
+    "Trích yếu": "Luật đầu tư"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11731174-15622.htm",
+  "cong_bao_title": "Công báo số 1173+1174 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1173+1174-67_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRng0vKq525co4bdc3Q1QZ5t7U4dkz0Dfjqs-o6hVzF2JZ6OdlU3Rhvj127uc6N1Q4&file_name=2014_1173%2b1174-67_2014_QH13.pdf",
+      "path": "raw/congbao/6861/2014_1173-1174-67_2014_QH13.pdf",
+      "sha256": "ed7cdb56a17437e1473fa8830c230d881134364affbc56f2764fffb954d68db8",
+      "bytes": 994574,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

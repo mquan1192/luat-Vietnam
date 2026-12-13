@@ -1,0 +1,101 @@
+---
+id: congbao-32393
+so_ky_hieu: "25/VBHN-VPQH"
+loai: "Văn bản hợp nhất"
+co_quan: "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI"
+ngay_ban_hanh: 2020-07-15
+ngay_hieu_luc: 1900-01-01
+nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-32393.htm
+fetched_at: 2026-12-13T05:58:25.201317151+00:00
+---
+
+# Văn bản hợp nhất số 25/VBHN-VPQH: hợp nhất Nghị quyết về miễn thuế sử dụng đất nông nghiệp.
+
+| Thuộc tính | Giá trị |
+|---|---|
+| Loại văn bản | Văn bản hợp nhất |
+| Số, ký hiệu | 25/VBHN-VPQH |
+| Cơ quan ban hành | VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI |
+| Ngày ban hành | 15/07/2020 |
+| Ngày hiệu lực | 01/01/1900 |
+| Người ký | NGUYỄN HẠNH PHÚC |
+| Trích yếu | hợp nhất Nghị quyết về miễn thuế sử dụng đất nông nghiệp. |
+
+## Nguồn
+
+- Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-32393.htm> (tải lúc 13/12/2026 12:58 (giờ VN))
+- Đăng trên: [Công báo số 1063 + 1064 ngày 12/11/2020](https://congbao.chinhphu.vn/cong-bao/1063-1064-32389.htm)
+- Bản gốc `2020_1063 + 1064_25-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2020_1063 + 1064_25-VBHN-VPQH.doc`: lưu tại `raw/congbao/32393/2020_1063---1064_25-VBHN-VPQH.doc`, sha256 `26a993ae04548ab3f2da0a5dd2d5151838647dfe361f84c18f86b73d9867470b`
+- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+
+## Mục lục
+
+  - Điều 1. Đối tượng được miễn thuế sử dụng đất nông nghiệp
+  - Điều 2. (được bãi bỏ)
+  - Điều 3. (được bãi bỏ)
+  - Điều 4. Thời hạn miễn thuế
+  - Điều 5. Điều khoản thi hành
+
+## Toàn văn
+
+### Phần mở đầu
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+NGHỊ QUYẾT
+
+VỀ MIỄN THUẾ SỬ DỤNG ĐẤT NÔNG NGHIỆP
+
+Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2011, được sửa đổi, bổ sung bởi:
+
+1. Nghị quyết số 28/2016/QH14 ngày 11 tháng 11 năm 2016 của Quốc hội sửa đổi, bổ sung một số điều của Nghị quyết số 55/2010/QH12 về miễn, giảm thuế sử dụng đất nông nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2017;
+
+2. Nghị quyết số 107/2020/QH14 ngày 10 tháng 6 năm 2020 của Quốc hội về kéo dài thời hạn miễn thuế sử dụng đất nông nghiệp được quy định tại Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 28/2016/QH14 ngày 11 tháng 11 năm 2016 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2021.
+
+Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
+
+Căn cứ Luật Thuế sử dụng đất nông nghiệp năm 1993;
+
+Theo đề nghị của Chính phủ,
+
+##### Điều 1. Đối tượng được miễn thuế sử dụng đất nông nghiệp
+
+1. Miễn thuế sử dụng đất nông nghiệp đối với toàn bộ diện tích đất nông nghiệp phục vụ nghiên cứu, sản xuất thử nghiệm; diện tích đất trồng cây hàng năm có ít nhất một vụ lúa trong năm; diện tích đất làm muối.
+
+2. Miễn thuế sử dụng đất nông nghiệp đối với toàn bộ diện tích đất nông nghiệp được Nhà nước giao cho hộ nghèo.
+
+3. Miễn thuế sử dụng đất nông nghiệp đối với toàn bộ diện tích đất nông nghiệp cho các đối tượng sau đây:
+
+a) Hộ gia đình, cá nhân được Nhà nước giao đất để sản xuất nông nghiệp, bao gồm cả đất được thừa kế, tặng cho, nhận chuyển quyền sử dụng đất;
+
+b) Hộ gia đình, cá nhân là thành viên hợp tác xã sản xuất nông nghiệp, nông trường viên, lâm trường viên đã nhận đất giao khoán ổn định của hợp tác xã, nông trường quốc doanh, lâm trường quốc doanh để sản xuất nông nghiệp theo quy định của pháp luật;
+
+c) Hộ gia đình, cá nhân sản xuất nông nghiệp góp quyền sử dụng đất nông nghiệp của mình để thành lập hợp tác xã sản xuất nông nghiệp theo quy định của Luật Hợp tác xã.
+
+4. Miễn thuế sử dụng đất nông nghiệp đối với diện tích đất nông nghiệp được Nhà nước giao cho tổ chức kinh tế, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội - nghề nghiệp, đơn vị sự nghiệp và các đơn vị khác đang trực tiếp sử dụng đất để sản xuất nông nghiệp.
+
+Đối với diện tích đất nông nghiệp mà Nhà nước giao cho tổ chức kinh tế, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội - nghề nghiệp, đơn vị sự nghiệp và các đơn vị khác đang quản lý nhưng không trực tiếp sử dụng đất để sản xuất nông nghiệp mà giao cho tổ chức, cá nhân khác nhận thầu theo hợp đồng để sản xuất nông nghiệp thì thực hiện thu hồi đất theo quy định của Luật Đất đai; trong thời gian Nhà nước chưa thu hồi đất thì phải nộp 100% thuế sử dụng đất nông nghiệp.
+
+##### Điều 2. (được bãi bỏ)
+
+##### Điều 3. (được bãi bỏ)
+
+##### Điều 4. Thời hạn miễn thuế
+
+Kéo dài thời hạn miễn thuế sử dụng đất nông nghiệp được quy định tại Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 28/2016/QH14 ngày 11 tháng 11 năm 2016 của Quốc hội đến hết ngày 31 tháng 12 năm 2025.
+
+##### Điều 5. Điều khoản thi hành
+
+1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2011.
+
+2. (được bãi bỏ)
+
+3. Chính phủ quy định chi tiết và hướng dẫn thi hành Nghị quyết này./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 25/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
+|---|---|

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6963",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-6963.htm",
+  "fetched_at": "2026-12-13T06:06:56.407270210Z",
+  "page_sha256": "b8dc6d3f14f949e4d3ec9aa6b0fdb35bce034f57486c4e81711705c4a31b618c",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-6960.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2013-07-29",
+  "files": [
+    {
+      "name": "2013_441 + 442-05_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwAmsBuPrF4bHpWHZlOvvMJjzjAAAGjQZ5DGQeWlIqFDEnDXNEHDww0ta_EWakAAd&file_name=2013_441+%2b+442-05_VBHN-VPQH.pdf",
+      "path": "raw/congbao/6963/2013_441---442-05_VBHN-VPQH.pdf",
+      "sha256": "908138f0f4ceaa22df9f57e2e6b1d5c769ae03ac8762cd6518dde9eff7e19345",
+      "bytes": 509606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46221",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-156-vbhn-vpqh-46221.htm",
+  "fetched_at": "2026-12-13T05:43:07.573817128Z",
+  "page_sha256": "4ba355662b53b2d77d61363c73111fc18bb427b377100937b91a4bc3d5853d8c",
+  "attrs": {
+    "Công báo": "1389 + 1390",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN TẤN DŨNG - Lê Quang Tùng",
+    "Số, ký hiệu": "156/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Chất lượng sản phẩm, hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1389-1390-46219.htm",
+  "cong_bao_title": "Công báo số 1389 + 1390 ngày 2025-09-24",
+  "files": [
+    {
+      "name": "2025_1389 + 1390_156-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWcf-7rPS5ubDNVj6l7SscAHjOz6R9wB-KCiTLI62zv-ms2JtMTJFPbptl_-C8f8gr82uQxeo3r6Ss-E9WsrLKg~~&file_name=2025_1389+%2b+1390_156-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1389 + 1390_156-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWcf-7rPS5ubDNVj6l7SscBh4h1KMup0F96EELyArTkj-ZlG7theuW2gN0zijOf1j2QC7uft-R7iVjMQ_WV60dw~~&file_name=2025_1389+%2b+1390_156-VBHN-VPQH.doc",
+      "path": "raw/congbao/46221/2025_1389---1390_156-VBHN-VPQH.doc",
+      "sha256": "243c54e371a5f7acb8970aebb99a275a7cd779e310cc5648f93f90631f24b8b5",
+      "bytes": 848896,
+      "content_type": "application/msword"
+    }
+  ]
+}

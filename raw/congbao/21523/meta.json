@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21523",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2016-qh14-21523.htm",
+  "fetched_at": "2026-12-13T05:34:56.503323201Z",
+  "page_sha256": "b331e29c0a98ccf9d61201c9e3dc88f1e44fcb6680cdea65754a36086b79bfb6",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "14/11/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "29/2016/QH14",
+    "Trích yếu": "về phân bổ ngân sách Trung ương năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "29_2016_QH14(16026).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIf8i-jfxkJ9ofrDkpEuVR3Impn7_aZHYCKPpbzWGpchuT6XduWLtB-LL9GJuNByq&file_name=29_2016_QH14(16026).pdf",
+      "path": "raw/congbao/21523/29_2016_QH14-16026-.pdf",
+      "sha256": "3d92aa9be782a61cb25055c96a13a796f941b4ae962d6c70d017b8b01f7e868b",
+      "bytes": 29011049,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

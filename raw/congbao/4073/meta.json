@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "4073",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-4073.htm",
+  "fetched_at": "2026-12-13T06:07:00.408809872Z",
+  "page_sha256": "fbcef86576809b9a0508fe71405a7c5e6eb1089c5d7b8df6d839cab873bbdbbe",
+  "attrs": {
+    "Công báo": "199 + 200 , 201 + 202",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/03/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật tố tụng dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-4066.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2013-04-19",
+  "files": [
+    {
+      "name": "2013_199 + 200-02_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ307BFpgEIaX8GifobOQ1aGAa-50zB5qq-dQ3ZnR23W6UW87lg1AhZhf1_I8Ewfq&file_name=2013_199+%2b+200-02_VBHN-VPQH.pdf",
+      "path": "raw/congbao/4073/2013_199---200-02_VBHN-VPQH.pdf",
+      "sha256": "6701a391986007ed637c523ebde3c52938ab38f1942101e964aa197bc4fb2d16",
+      "bytes": 606678,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_201 + 202-02_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkP_f_Tj4yN72A9H4qVCxV8TdC7oZGqD7Pa63C_i63nUd3b3s8iiYeXyr914sWdti&file_name=2013_201+%2b+202-02_VBHN-VPQH.pdf"
+    }
+  ]
+}

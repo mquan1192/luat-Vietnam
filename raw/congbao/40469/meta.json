@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40469",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-40469.htm",
+  "fetched_at": "2026-12-13T05:54:13.050749379Z",
+  "page_sha256": "8b4647c64df4ddbd29d5adc21d10db284951d1f01923a179683672e828ac6663",
+  "attrs": {
+    "Công báo": "1223 + 1224",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1223-1224-40467.htm",
+  "cong_bao_title": "Công báo số 1223 + 1224 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1223 + 1224_12-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFyqnmLMLOFvEBYZ8hlT3NCBoIX2zb46vZe2ay0pogObIaPWwQn7wyEhyQ9wTJLSDVcmbY9mqc02neoVnDIh6A~~&file_name=2023_1223+%2b+1224_12-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1223 + 1224_12-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFyqnmLMLOFvEBYZ8hlT3BF9wtvStbvdE3nxGdYzITc_U82dXbjFFj_qVozfozJ6R3T05ybFoPiyEO-kfThYFw~~&file_name=2023_1223+%2b+1224_12-VBHN-VPQH.doc",
+      "path": "raw/congbao/40469/2023_1223---1224_12-VBHN-VPQH.doc",
+      "sha256": "7779dc8847ab1d7654a5035aeb9f1fdfa506c6c7ca1e09e6fe7930fd0178c86f",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

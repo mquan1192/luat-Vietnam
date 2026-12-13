@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32348",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-32348.htm",
+  "fetched_at": "2026-12-13T05:59:02.777384149Z",
+  "page_sha256": "4d9aeb1264e6d466ce5263c2726777f11c81a14fad7cb933b43891d3dbb7d3f5",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "01/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2020-11-09",
+  "files": [
+    {
+      "name": "2020_1041 + 1042_01-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXa6a5oIdUHkEGm9be4wqjQ0WLCpdz3Hjt5rWyA62D5Pe3iwol1yq6LUg3G69AnMKeWKb_-auKkr8tGCS-fItwA~~&file_name=2020_1041+%2b+1042_01-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1041 + 1042_01-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXa6a5oIdUHkEGm9be4wqjTJsCmnPrtAgfaRD-OQUvSlRKjcKi0STw6I0zJfzhNiccOWwi3qjSvyA2rHZBLf5fA~~&file_name=2020_1041+%2b+1042_01-VBHN-VPQH.doc",
+      "path": "raw/congbao/32348/2020_1041---1042_01-VBHN-VPQH.doc",
+      "sha256": "b5cf4ffd67bfbdd270b68648a8cdc86b5a3b393c8f2816505c69b4fcf1cd2e22",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24241",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-09-2017-qh14-24241.htm",
+  "fetched_at": "2026-12-13T05:33:47.745747084Z",
+  "page_sha256": "e00840bce21b06e791411e56ae1003d11f28798d0a7be0f72e764d2b977b2ce1",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "09/2017/QH14",
+    "Trích yếu": "luật Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-24237.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2017-07-25",
+  "files": [
+    {
+      "name": "2017_515 + 516_09-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmkq8buUCH7SxpJv4AhhauIxmqS2IJ2H8BHdFX9MuJfWdPDdlLKfFHtjrCm-F2OhTylSgE23VHb49S_cwHbB0KA~~&file_name=2017_515+%2b+516_09-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_515 + 516_09-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmkq8buUCH7SxpJv4AhhauFIgaQgP6rGeeen7J-6dSHor131BPDIU3IyzyWbmRYvqxHPCjHA5ruuNce1TQJ0-Rg~~&file_name=2017_515+%2b+516_09-2017-QH14.doc",
+      "path": "raw/congbao/24241/2017_515---516_09-2017-QH14.doc",
+      "sha256": "1062702f1933874752240111dadc0cebb10b2c049dab2f6c9a2632f8ed701a6d",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

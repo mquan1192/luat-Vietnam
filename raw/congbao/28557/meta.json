@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28557",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-28557.htm",
+  "fetched_at": "2026-12-13T06:02:05.309308826Z",
+  "page_sha256": "16545edfcda3b83d74e809c939a685af7e1bd3acd5d999b7952515e74e3b65db",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "20/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-28552.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2019-03-09",
+  "files": [
+    {
+      "name": "2019_277 + 278_20-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuVquOh65kbba3I73_-J_vUypC1bpGiXfx9wJu2luXhQuXjlUDcu4YrRnekdBLRv_JIX4cErYNO7y3iVeyd9ZHw~~&file_name=2019_277+%2b+278_20-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_277 + 278_20-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuVquOh65kbba3I73_-J_vQP-N_o8i4mVmtwB_L7M9CvrE12xbVUAJcHG0gIXduuxHD60CoZX6-a9UH3v81ZYRw~~&file_name=2019_277+%2b+278_20-VBHN-VPQH.doc",
+      "path": "raw/congbao/28557/2019_277---278_20-VBHN-VPQH.doc",
+      "sha256": "1f9ef56a89e28810db70a1da39c4565df0f9b2b70ae0dc25c557716740404901",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

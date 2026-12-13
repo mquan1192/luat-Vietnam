@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40464",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-40464.htm",
+  "fetched_at": "2026-12-13T05:54:17.045303827Z",
+  "page_sha256": "9a17b251095fee708a67ab99bc7315338205cbae38dd5e07db9b5a10bb26a42c",
+  "attrs": {
+    "Công báo": "1221 + 1222",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1221-1222-40462.htm",
+  "cong_bao_title": "Công báo số 1221 + 1222 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1221 + 1222_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZYh1S2FPgKK28pjvpiMa08PFLRZ0_E_5NcGrDxOMS6ti8uudGbl324ELaoCIoII786pYDP7GlFCaJg9yMHtvw~~&file_name=2023_1221+%2b+1222_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1221 + 1222_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZYh1S2FPgKK28pjvpiMa0lsvymUIYAsvgqPnmKxYVvftiSh_Al1y0Cjv1nq_F4WIOVtnI1CHSnqOR1Tzm__9A~~&file_name=2023_1221+%2b+1222_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/40464/2023_1221---1222_14-VBHN-VPQH.doc",
+      "sha256": "ba86e10e1d06855097ad8b8f8ba6fa31839fe5c2ac43d206baa6a091d68f03e2",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

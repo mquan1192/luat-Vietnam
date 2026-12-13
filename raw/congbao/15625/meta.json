@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15625",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-70-2014-qh13-15625.htm",
+  "fetched_at": "2026-12-13T05:35:38.574608408Z",
+  "page_sha256": "7afc1686768fb0c35afad8f1e16631fb31cb75551249e6756bc85c17d25cc0de",
+  "attrs": {
+    "Công báo": "1173+1174",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "70/2014/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11731174-15622.htm",
+  "cong_bao_title": "Công báo số 1173+1174 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1173+1174-70_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_aWv92jR3D-Zy1MfDW5H1rEER0Lq770GGYuh2OkZ7XTVNtpRTlOEHmlkZNue4TNZQWd8xq8_Vw9g9Bvwoa0Krg~~&file_name=2014_1173%2b1174-70_2014_QH13.pdf",
+      "path": "raw/congbao/15625/2014_1173-1174-70_2014_QH13.pdf",
+      "sha256": "08e9accdcdf9d224dd80aa898ac0b61cf265a4d020a6786f53c5f9655b29144a",
+      "bytes": 303652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

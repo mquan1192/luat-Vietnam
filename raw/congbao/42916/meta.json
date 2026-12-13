@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42916",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-42916.htm",
+  "fetched_at": "2026-12-13T05:51:54.906552285Z",
+  "page_sha256": "b1063c7e9a7d640dffc336f1724640bb82fbcc1a8a081209f795ee14c4c83487",
+  "attrs": {
+    "Công báo": "1147 + 1148",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế thu nhập cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1147-1148-42915.htm",
+  "cong_bao_title": "Công báo số 1147 + 1148 ngày 2024-10-26",
+  "files": [
+    {
+      "name": "2024_1147 + 1148_03-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtCXx_ry9gVuGC_oFa3cNAC7vj5tsncjGAC-eB4mIo4ucdrfllyTltJXnTgSs7B90ICFZjSKxGT2UMJogJPIErQ~~&file_name=2024_1147+%2b+1148_03-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1147 + 1148_03-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtCXx_ry9gVuGC_oFa3cNAErtpzfmX8d8dZyzx4nsuyfu8IjABmdZ4NiLHk2uAfsfQSlQ_RNGKhw6s0A1HXH6gA~~&file_name=2024_1147+%2b+1148_03-VBHN-VPQH.doc",
+      "path": "raw/congbao/42916/2024_1147---1148_03-VBHN-VPQH.doc",
+      "sha256": "5493f360e808bc50fb8eaa8e969cee08980a05b7881b3383a94d78bb3291941f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}
