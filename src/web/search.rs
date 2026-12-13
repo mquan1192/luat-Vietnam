@@ -116,6 +116,32 @@ fn fingerprint(data_root: &Path) -> Result<String> {
     ))
 }
 
+/// Xóa nội dung bên trong `dir` nhưng giữ nguyên chính thư mục đó.
+/// Dưới systemd (ProtectSystem=strict, ReadWritePaths=<dir>) tiến trình chỉ ghi được bên trong
+/// `dir`, không xóa được chính nó. File fingerprint xóa trước tiên: bị ngắt giữa chừng thì lần
+/// chạy sau vẫn thấy thiếu fingerprint và dựng lại.
+fn clear_dir(dir: &Path, fp_path: &Path) -> Result<()> {
+    match fs::remove_file(fp_path) {
+        Ok(()) => {}
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
+        Err(e) => {
+            return Err(e).with_context(|| format!("xóa {}", fp_path.display()));
+        }
+    }
+    for entry in fs::read_dir(dir).with_context(|| format!("đọc {}", dir.display()))? {
+        let entry = entry?;
+        let path = entry.path();
+        // file_type() không đi theo symlink: symlink tới thư mục chỉ gỡ link, không xóa đích.
+        let r = if entry.file_type()?.is_dir() {
+            fs::remove_dir_all(&path)
+        } else {
+            fs::remove_file(&path)
+        };
+        r.with_context(|| format!("xóa {}", path.display()))?;
+    }
+    Ok(())
+}
+
 impl Search {
     /// Mở chỉ mục ở `index_dir`; dựng lại nếu dữ liệu hoặc schema đổi.
     pub fn open_or_build(data_root: &Path, index_dir: &Path, ids: &[String]) -> Result<Self> {
@@ -129,9 +155,11 @@ impl Search {
             Index::open_in_dir(index_dir)?
         } else {
             if index_dir.exists() {
-                fs::remove_dir_all(index_dir)?;
+                clear_dir(index_dir, &fp_path)?;
+            } else {
+                fs::create_dir_all(index_dir)
+                    .with_context(|| format!("tạo {}", index_dir.display()))?;
             }
-            fs::create_dir_all(index_dir)?;
             let index = Index::create_in_dir(index_dir, schema)?;
             register_tokenizers(&index);
             Self::fill(&index, f, data_root, ids)?;

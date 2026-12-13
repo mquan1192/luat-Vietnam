@@ -239,6 +239,9 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
 
 pub(crate) const STYLE_CSS: &str = include_str!("style.css");
 pub(crate) const APP_JS: &str = include_str!("app.js");
+/// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
+/// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
+pub(crate) const LOGO_SVG: &str = include_str!("logo.svg");
 
 macro_rules! fonts {
     ($($name:literal),* $(,)?) => {
@@ -269,6 +272,17 @@ async fn style() -> Response {
             (header::CACHE_CONTROL, CACHE_LONG),
         ],
         STYLE_CSS,
+    )
+        .into_response()
+}
+
+async fn logo() -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, "image/svg+xml"),
+            (header::CACHE_CONTROL, "public, max-age=86400"),
+        ],
+        LOGO_SVG,
     )
         .into_response()
 }
@@ -315,6 +329,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
+        .route("/static/logo.svg", get(logo))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
         .fallback(not_found)

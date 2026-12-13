@@ -6,10 +6,13 @@ Wants=network-online.target
 [Service]
 User=luat
 WorkingDirectory=/opt/luat/repo
-# Dựng chỉ mục lần đầu khoảng 10 giây (1.047 văn bản); RAM khi chạy khoảng 60-80 MB.
+# Dựng chỉ mục lần đầu khoảng 10 giây (1.275 văn bản); RAM khi chạy khoảng 60-80 MB.
+# Chỉ mục dựng lại bên trong /opt/luat/index (không xóa chính thư mục, hợp với ReadWritePaths).
 Environment=LUAT_DATA=/opt/luat/repo
 Environment=LUAT_INDEX=/opt/luat/index
-Environment=LUAT_LISTEN=127.0.0.1:8090
+# Cổng 8092: trên máy nhà 8090 là khk-web, 8091 là qhome-stocks. Nghe 0.0.0.0 vì
+# Nginx Proxy Manager chạy ở máy khác, không gọi được 127.0.0.1.
+Environment=LUAT_LISTEN=0.0.0.0:8092
 Environment=LUAT_BASE=/luat
 Environment=LUAT_THREADS=2
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
