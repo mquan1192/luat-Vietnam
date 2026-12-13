@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T15:19:16.884584362+00:00
   - Điều 5. Điều kiện bảo đảm phổ cập giáo dục trung học cơ sở
   - Điều 6. Điều kiện bảo đảm xóa mù chữ
   - Điều 7. Kinh phí thực hiện phổ cập giáo dục, xóa mù chữ
-- **Chương III. NỘI DUNG, QUY TRÌNH, THỦ TỤC KIỂM TRA CÔNG NHẬN TỈNH ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XÓA MÙ CHỮ**
+- **Chương III. NỘI DUNG, QUY TRÈNH, THỦ TỤC KIỂM TRA CỄNG NHẬN TỈNH ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XỂA MÙ CHỮ**
   - Điều 8. Nội dung kiểm tra công nhận tỉnh đạt chuẩn phổ cập giáo dục, xóa mù chữ
   - Điều 9. Quy trình, thủ tục kiểm tra công nhận tỉnh đạt chuẩn phổ cập giáo dục, xóa mù chữ
 - **Chương IV. TỔ CHỨC THỰC HIỆN PHỔ CẬP GIÁO DỤC, XÓA MÙ CHỮ**
@@ -202,7 +202,7 @@ _07/2016/TT-BGDĐT · Chương II_
 
 3. Công tác lập dự toán, kế toán và quyết toán kinh phí thực hiện theo Thông tư số 59/2003/TT-BTC ngày 23 tháng 6 năm 2003 của Bộ Tài chính hướng dẫn thực hiện Nghị định số 60/2003/NĐ-CP ngày 06 tháng 6 năm 2003 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật Ngân sách Nhà nước và các quy định hiện hành về quản lý tài chính.
 
-### Chương III. NỘI DUNG, QUY TRÌNH, THỦ TỤC KIỂM TRA CÔNG NHẬN TỈNH ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XÓA MÙ CHỮ
+### Chương III. NỘI DUNG, QUY TRÈNH, THỦ TỤC KIỂM TRA CỄNG NHẬN TỈNH ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XỂA MÙ CHỮ
 
 ##### Điều 8. Nội dung kiểm tra công nhận tỉnh đạt chuẩn phổ cập giáo dục, xóa mù chữ
 

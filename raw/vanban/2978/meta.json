@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2978",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2978&classid=1",
+  "fetched_at": "2026-12-13T19:34:27.810078112Z",
+  "page_sha256": "1d622ea092c5872159b88418e44159d0a06cd334925859d3409226f44889ebf2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "88/CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong các hoạt động văn hoá, dịch vụ văn hoá và phòng chống một số tệ nạn xã hội"
+  },
+  "files": [
+    {
+      "name": "2978_nd88cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2978_nd88cp.rtf",
+      "path": "raw/vanban/2978/2978_nd88cp.rtf",
+      "sha256": "19e7c9c96ef0f490dabd117bc837f9a633216bff6cdc16c27fddb900d648a89e",
+      "bytes": 96995,
+      "content_type": "text/rtf"
+    }
+  ]
+}

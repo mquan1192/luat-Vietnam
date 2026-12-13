@@ -729,7 +729,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
+      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,",
+      "noi_dung": [
+        "CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",
@@ -806,7 +809,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
+      "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CỄNG NGHỆ THỄNG TIN - TRUYỀN THỄNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1035,7 +1038,10 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC"
+      "noi_dung": [
+        "HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ",
+        "NGOÀI THỐNG KÊ NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",

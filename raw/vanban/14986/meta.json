@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14986",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14986&classid=1",
+  "fetched_at": "2026-12-13T19:05:12.165583497Z",
+  "page_sha256": "6a82c4aa86c7012ea66e7bccf27adb1a461567e12098044f6f71822652ba7985",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "141/CP",
+    "Trích yếu": "Nghị định về quản lý lao động Việt Nam làm việc ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "15488_nd141cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15488_nd141cp.rtf",
+      "path": "raw/vanban/14986/15488_nd141cp.rtf",
+      "sha256": "cc111410d1b5e8632614d8f720620640ec5e5e4cc8e8d5944203c7f49dbfdcad",
+      "bytes": 61003,
+      "content_type": "text/rtf"
+    }
+  ]
+}

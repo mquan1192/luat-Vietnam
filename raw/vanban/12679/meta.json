@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12679",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12679&classid=1",
+  "fetched_at": "2026-12-13T19:14:47.978411532Z",
+  "page_sha256": "f9038c5be1592f3e64ada3ba862523292553583542d13e118518ebc0cf3c83d9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "83/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Vĩnh Long nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13008_nd83cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13008_nd83cp.rtf",
+      "path": "raw/vanban/12679/13008_nd83cp.rtf",
+      "sha256": "e63bf25648f57e2a08553a8c4b8a2e9a39cba041a9b4738f7a280f242a0b8d3b",
+      "bytes": 14107,
+      "content_type": "text/rtf"
+    }
+  ]
+}

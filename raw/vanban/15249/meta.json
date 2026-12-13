@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15249",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15249&classid=1",
+  "fetched_at": "2026-12-13T19:02:59.315009691Z",
+  "page_sha256": "862f45a6e8061ccd2f86deb1b4d6652fb39cfcf38fc00d61dbd3dca782dea28c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/2006/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định mẫu Huân chương, Huy chương, Huy hiệu, Bằng Huân chương, Bằng Huy chương, Cờ Thi đua, Bằng khen, Giấy khen"
+  },
+  "files": [
+    {
+      "name": "15762_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15762_nd50cp.rtf",
+      "path": "raw/vanban/15249/15762_nd50cp.rtf",
+      "sha256": "d160759488175cc9e39f1b98b6110cb15a8906c60916445db08789d2c8100cff",
+      "bytes": 227840,
+      "content_type": "text/rtf"
+    }
+  ]
+}

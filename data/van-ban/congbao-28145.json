@@ -97,13 +97,17 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô TÔ"
+      "noi_dung": [
+        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "XE Ô TÔ PHỤC VỤ CÔNG TÁC CÁC CHỨC DANH",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XE ễ Tễ PHỤC VỤ CỄNG TÁC CÁC CHỨC DANH"
+      ]
     },
     {
       "kind": "dieu",
@@ -156,8 +160,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XE Ô TÔ PHỤC VỤ CÔNG TÁC CHUNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XE ễ Tễ PHỤC VỤ CỄNG TÁC CHUNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -291,7 +297,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XE Ô TÔ CHUYÊN DÙNG",
+      "tieu_de": "XE Ễ TỄ CHUYẤN DÙNG",
       "vi_tri": "Chương II"
     },
     {
@@ -382,7 +388,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "KHOÁN KINH PHÍ SỬ DỤNG XE Ô TÔ VÀ THUÊ DỊCH VỤ XE Ô TÔ"
+      "noi_dung": [
+        "KHOÁN KINH PHÍ SỬ DỤNG XE ễ Tễ VÀ THUẤ DỊCH VỤ XE ễ Tễ"
+      ]
     },
     {
       "kind": "dieu",
@@ -429,7 +437,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "SẮP XẾP LẠI, XỬ LÝ XE Ô TÔ"
+      "noi_dung": [
+        "SẮP XẾP LẠI, XỬ Lí XE ễ Tễ"
+      ]
     },
     {
       "kind": "dieu",

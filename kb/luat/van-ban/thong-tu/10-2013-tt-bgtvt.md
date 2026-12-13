@@ -61,7 +61,7 @@ fetched_at: 2026-12-13T15:24:55.585159400+00:00
 - **Mục 9. THỦ TỤC, QUY ĐỊNH CHO TÀU THUYỀN CHẠY THỬ VÀ NEO CHỜ**
   - Điều 19. Thủ tục cho tàu thuyền đang đóng hoặc sửa chữa, hoán cải chạy thử
   - Điều 20. Quy định tàu thuyền neo chờ
-- **Mục 10. THỦ TỤC ĐẾN CẢNG BIỂN ĐỐI VỚI TÀU THUYỀN CÓ TỔNG TRỌNG TẢI TỪ 200 DWT TRỞ XUỐNG, MANG CỜ QUỐC TỊCH CỦA QUỐC GIA CÓ CHUNG BIÊN GIỚI VỚI VIỆT NAM**
+- **Mục 10. THỦ TỤC ĐẾN CẢNG BIỂN ĐỐI VỚI TÀU THUYỀN Cể TỔNG TRỌNG TẢI TỪ 200 DWT TRỞ XUỐNG, MANG CỜ QUỐC TỊCH CỦA QUỐC GIA Cể CHUNG BIẤN GIỚI VỚI VIỆT NAM**
   - Điều 21. Thủ tục đến cảng biển đối với tàu thuyền có tổng trọng tải từ 200 DWT trở xuống, mang cờ quốc tịch của quốc gia có chung biên giới với Việt Nam
 - **Mục 11. CƠ QUAN THỰC HIỆN THỦ TỤC CHO TÀU THUYỀN NƯỚC NGOÀI QUÁ CẢNH VIỆT NAM ĐI CAMPUCHIA VÀ PHƯƠNG TIỆN THỦY NỘI ĐỊA VIỆT NAM XUẤT CẢNH ĐI CAMPUCHIA**
   - Điều 22. Cơ quan thực hiện thủ tục cho phương tiện thủy nội địa xuất cảnh Việt Nam đi Campuchia
@@ -488,7 +488,7 @@ h) Biện pháp ứng phó sự cố cho tàu thuyền.
 
 3. Cảng vụ hàng hải căn cứ điều kiện thực tế, quyết định số lượng thuyền viên trên tàu và phê duyệt phương án an toàn neo chờ của tàu thuyền.
 
-#### Mục 10. THỦ TỤC ĐẾN CẢNG BIỂN ĐỐI VỚI TÀU THUYỀN CÓ TỔNG TRỌNG TẢI TỪ 200 DWT TRỞ XUỐNG, MANG CỜ QUỐC TỊCH CỦA QUỐC GIA CÓ CHUNG BIÊN GIỚI VỚI VIỆT NAM
+#### Mục 10. THỦ TỤC ĐẾN CẢNG BIỂN ĐỐI VỚI TÀU THUYỀN Cể TỔNG TRỌNG TẢI TỪ 200 DWT TRỞ XUỐNG, MANG CỜ QUỐC TỊCH CỦA QUỐC GIA Cể CHUNG BIẤN GIỚI VỚI VIỆT NAM
 
 ##### Điều 21. Thủ tục đến cảng biển đối với tàu thuyền có tổng trọng tải từ 200 DWT trở xuống, mang cờ quốc tịch của quốc gia có chung biên giới với Việt Nam
 

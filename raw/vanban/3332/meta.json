@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3332",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3332&classid=1",
+  "fetched_at": "2026-12-13T19:31:51.612706719Z",
+  "page_sha256": "fc695948bbb95c9b59d70b34303535f9e6d5b7bd17be6969c6b9fee034992601",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "07/CP",
+    "Trích yếu": "Nghị định về việc thành lập đơn vị hành chính trực thuộc thành phố Đà Nẵng"
+  },
+  "files": [
+    {
+      "name": "3332_nd7cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3332_nd7cp.rtf",
+      "path": "raw/vanban/3332/3332_nd7cp.rtf",
+      "sha256": "1eb3acabaa0392fe102e51a8a0ad798c1c2eb85e9e9ebba16aa5ecb33d28e335",
+      "bytes": 10739,
+      "content_type": "text/rtf"
+    }
+  ]
+}

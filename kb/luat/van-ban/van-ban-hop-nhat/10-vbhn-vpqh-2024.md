@@ -234,7 +234,7 @@ fetched_at: 2026-12-13T05:51:39.756872594+00:00
   - Điều 182. Triệu tập bị can
   - Điều 183. Hỏi cung bị can
   - Điều 184. Biên bản hỏi cung bị can
-- **Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG**
+- **Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,**
   - Điều 185. Triệu tập người làm chứng
   - Điều 186. Lấy lời khai người làm chứng
   - Điều 187. Biên bản ghi lời khai của người làm chứng
@@ -3916,7 +3916,9 @@ Trường hợp hỏi cung bị can có mặt người bào chữa, người đ�
 
 4. Trường hợp Kiểm sát viên hỏi cung bị can thì biên bản được thực hiện theo quy định của Điều này. Biên bản hỏi cung bị can được chuyển ngay cho Điều tra viên để đưa vào hồ sơ vụ án.
 
-### Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG
+### Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,
+
+NGUYẤN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI Cể QUYỀN LỢI, NGHĨA VỤ LIẤN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG
 
 ##### Điều 185. Triệu tập người làm chứng
 

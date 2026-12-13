@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14610",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14610&classid=1",
+  "fetched_at": "2026-12-13T19:06:58.960548896Z",
+  "page_sha256": "39461d01e5475a43fe0c053b7235917cb7484f14f1d5b422df3973153b6b89d4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "78/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về tổ chức, nhiệm vụ, quyền hạn và sắc phục của lực lượng chuyên trách quản lý đê điều"
+  },
+  "files": [
+    {
+      "name": "15051_nd78cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15051_nd78cp.rtf",
+      "path": "raw/vanban/14610/15051_nd78cp.rtf",
+      "sha256": "bc1f305295f5c8aacf9f0cb2a338d33774a1e28f8d5e16f2b6899532b8d8359d",
+      "bytes": 53473,
+      "content_type": "text/rtf"
+    }
+  ]
+}

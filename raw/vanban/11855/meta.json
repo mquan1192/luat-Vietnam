@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11855&classid=1",
+  "fetched_at": "2026-12-13T19:22:00.008755831Z",
+  "page_sha256": "a5b837cd67b1ce3f0b6b2a06e8f3cf04e5719cfd6e4f76b51ac0397e87afd763",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "12141_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12141_nd54cp.rtf",
+      "path": "raw/vanban/11855/12141_nd54cp.rtf",
+      "sha256": "da451644c30a80018d2e8ae698b82d52825ad56ea340df2619436c5f3813aafe",
+      "bytes": 29363,
+      "content_type": "text/rtf"
+    }
+  ]
+}

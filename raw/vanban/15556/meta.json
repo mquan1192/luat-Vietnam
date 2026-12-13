@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15556",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15556&classid=1",
+  "fetched_at": "2026-12-13T19:02:03.559202498Z",
+  "page_sha256": "a3d5c8c4571d0c2ccd59ceb9b2039469b5322f349518c556d4fab317fa3fac02",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "87/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "16055_nd87cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16055_nd87cp.doc",
+      "path": "raw/vanban/15556/16055_nd87cp.doc",
+      "sha256": "3334d5bc92e940f6fb32027f949b30d423cc20fa03004d559bac94a15ce10ee3",
+      "bytes": 121856,
+      "content_type": "application/msword"
+    }
+  ]
+}

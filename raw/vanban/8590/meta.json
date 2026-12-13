@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8590",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8590&classid=1",
+  "fetched_at": "2026-12-13T19:30:38.338965582Z",
+  "page_sha256": "b22dd79a5b02871b4b1954cca203f1c4e9f2008cffba677d8dfd8bde18fde274",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2001",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2001/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi Điều 21 Nghị định số 05/CP ngày 20 tháng 01 năm 1995 của Chính phủ quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao"
+  },
+  "files": [
+    {
+      "name": "8715_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8715_nd9cp.rtf",
+      "path": "raw/vanban/8590/8715_nd9cp.rtf",
+      "sha256": "fe1bcd3b53f6556fd0f6f6e219cfa9b8185bedba74cefba30a055f1f3e6dcd54",
+      "bytes": 9417,
+      "content_type": "text/rtf"
+    }
+  ]
+}

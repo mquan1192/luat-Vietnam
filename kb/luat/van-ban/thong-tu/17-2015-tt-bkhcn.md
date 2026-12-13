@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T14:53:58.119992287+00:00
 
 ### Phần mở đầu
 
-BỘ KHOA HỌC VÀ CÔNG NGHỆ BỘ KHOA HỌC VÀ CÔNG NGHỆ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BỘ KHOA HỌC VÀ CỄNG NGHỆ BỘ KHOA HỌC VÀ CỄNG NGHỆ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số: 17/2015/TT-BKHCN Hà Nội, ngày 08 tháng 10 năm 2015
 

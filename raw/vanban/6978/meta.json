@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6978",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6978&classid=1",
+  "fetched_at": "2026-12-13T19:39:18.509265323Z",
+  "page_sha256": "064c1a1e6d76eb91b50ed3cdedbbf90720974ba28cc4af0a9c04bbb5328ab11b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1958",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "248/TTg",
+    "Trích yếu": "Nghị định Tổ chức việc kiểm dịch tại các hải cảng, sân bay, cửa khẩu quan trọng khác dọc theo biên giới nước Việt Nam dân chủ cộng hoà"
+  },
+  "files": [
+    {
+      "name": "7009_nd248cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/7009_nd248cp.rtf",
+      "path": "raw/vanban/6978/7009_nd248cp.rtf",
+      "sha256": "f44b72cf4dc6c71545f223a95a670bbcc84f1a7578e8ad9f66891ebf184d6662",
+      "bytes": 13567,
+      "content_type": "text/rtf"
+    }
+  ]
+}

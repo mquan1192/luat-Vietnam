@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9613",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9613&classid=1",
+  "fetched_at": "2026-12-13T19:29:38.768235609Z",
+  "page_sha256": "9e262f54e7aacf1890aa4773d64c62afbac3bad05a1260da95065b54365c9b55",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập xã Mỹ An thuộc huyện Thạnh Phú, tỉnh Bến Tre"
+  },
+  "files": [
+    {
+      "name": "9774_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9774_nd56cp.rtf",
+      "path": "raw/vanban/9613/9774_nd56cp.rtf",
+      "sha256": "7ef3f03ce854e60c3902f022ed946016ef806f150c3764a90c865660a3d77e13",
+      "bytes": 8739,
+      "content_type": "text/rtf"
+    }
+  ]
+}

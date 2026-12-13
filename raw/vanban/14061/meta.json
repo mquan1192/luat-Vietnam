@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14061",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14061&classid=1",
+  "fetched_at": "2026-12-13T19:17:41.816197452Z",
+  "page_sha256": "da87956d785a5c1a7c40ed108de81e707179339d4805b446aea83bfa2fd2f3f0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, thị trấn các huyện Đăkrông và Hướng Hoá, tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "14466_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14466_nd8cp.rtf",
+      "path": "raw/vanban/14061/14466_nd8cp.rtf",
+      "sha256": "17a6bfe2def69a5e17a75ae08b79b65a1f431e70dd007f677ef285670eb0ce4d",
+      "bytes": 9768,
+      "content_type": "text/rtf"
+    }
+  ]
+}

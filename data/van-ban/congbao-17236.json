@@ -232,8 +232,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHƯƠNG TRÌNH ĐÀO TẠO; QUY MÔ LỚP HỌC; LIÊN THÔNG, LIÊN KẾT ĐÀO TẠO",
-      "vi_tri": "Chương II"
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHƯƠNG TRÌNH ĐÀO TẠO;",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "QUY Mễ LỚP HỌC; LIẤN THỄNG, LIẤN KẾT ĐÀO TẠO"
+      ]
     },
     {
       "kind": "dieu",

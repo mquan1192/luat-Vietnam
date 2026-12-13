@@ -96,7 +96,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TIÊU CHÍ LỰA CHỌN, CÔNG NHẬN NGƯỜI CÓ UY TÍN"
+      "noi_dung": [
+        "TIẤU CHÍ LỰA CHỌN, CỄNG NHẬN NGƯỜI Cể UY TÍN"
+      ]
     },
     {
       "kind": "dieu",
@@ -139,7 +141,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC LỰA CHỌN, CÔNG NHẬN, ĐƯA RA KHỎI, THAY THẾ, BỔ SUNG DANH SÁCH NGƯỜI CÓ UY TÍN"
+      "noi_dung": [
+        "TRÈNH TỰ, THỦ TỤC LỰA CHỌN, CỄNG NHẬN, ĐƯA RA KHỎI, THAY THẾ, BỔ SUNG DANH SÁCH NGƯỜI Cể UY TÍN"
+      ]
     },
     {
       "kind": "dieu",
@@ -374,7 +378,7 @@
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "_______________________________________",
-        "BIÊN BẢN HỌP LIÊN TỊCH THÔN",
+        "BIẤN BẢN HỌP LIẤN TỊCH THỄN",
         "Đề nghị đưa ra khỏi danh sách người có uy tín",
         "trong vùng đồng bào dân tộc thiểu số",
         "Hôm nay, ngày.......tháng......năm……, tại thôn (ghi rõ địa điểm tổ chức)…….",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15241",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15241&classid=1",
+  "fetched_at": "2026-12-13T19:03:01.520968387Z",
+  "page_sha256": "b272feef4cef0fc2cd26a82ef17d12fe443e0811bf71f03877d343752e1c8032",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "49/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về đăng ký và mua, bán tàu biển"
+  },
+  "files": [
+    {
+      "name": "15754_nd49cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15754_nd49cp.rtf",
+      "path": "raw/vanban/15241/15754_nd49cp.rtf",
+      "sha256": "62a112b07a568bb0aaaaabb8918d94cf55b9ab5f2d8fed9ee1eb7e08f6e89de8",
+      "bytes": 239104,
+      "content_type": "text/rtf"
+    }
+  ]
+}

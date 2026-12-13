@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13105",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13105&classid=1",
+  "fetched_at": "2026-12-13T19:12:28.935569403Z",
+  "page_sha256": "abbbb90636acc3f0f013370dfb04a02dfa577d561d90a4ac9288f2903aece5ae",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "146/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "13483_nd146cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13483_nd146cp.rtf",
+      "path": "raw/vanban/13105/13483_nd146cp.rtf",
+      "sha256": "b3e40b0a46e146afddd0a4f48f277a4b28b3de8e2112927bf72f97b2077362a9",
+      "bytes": 68864,
+      "content_type": "text/rtf"
+    }
+  ]
+}

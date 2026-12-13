@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14484",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14484&classid=1",
+  "fetched_at": "2026-12-13T19:08:00.620457665Z",
+  "page_sha256": "bc6a1d24ad679c24a97b8c18688f03c4369f3e3ac8c87715377aef907b478fc9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "51/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về nguồn tài chính và quản lý, sử dụng nguồn tài chính cho quản lý, bảo trì đường thuỷ nội địa"
+  },
+  "files": [
+    {
+      "name": "14912_nd51cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14912_nd51cp.rtf",
+      "path": "raw/vanban/14484/14912_nd51cp.rtf",
+      "sha256": "7646ee2bdf7d6ea2a321e4de2e24d8268d0041f29a23fa8ce72feeea5dfafb20",
+      "bytes": 22000,
+      "content_type": "text/rtf"
+    }
+  ]
+}

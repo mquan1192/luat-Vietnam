@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12626",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12626&classid=1",
+  "fetched_at": "2026-12-13T19:15:31.770515446Z",
+  "page_sha256": "8fa6ac4075fa97da78bfce2388df2ba98ef0568ef393f87793f21a28e82dc804",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "65/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Sơn La nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12955_nd65cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12955_nd65cp.rtf",
+      "path": "raw/vanban/12626/12955_nd65cp.rtf",
+      "sha256": "94f9bda4c93abdfa914b1f3ed029c4e8a3ef2feaeae5279fceaa95f076fd0173",
+      "bytes": 35750,
+      "content_type": "text/rtf"
+    }
+  ]
+}

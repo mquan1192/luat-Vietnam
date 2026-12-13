@@ -35,7 +35,7 @@ fetched_at: 2026-12-13T14:45:22.614869220+00:00
 - **Chương I. NHỮNG QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
   - Điều 2. Giải thích từ ngữ
-- **Chương II. BẢO VỆ MÔI TRƯỜNG TRONG CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH PHÁT TRIÊN GIAO THÔNG VẬN TẢI**
+- **Chương II. BẢO VỆ MỄI TRƯỜNG TRONG CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH PHÁT TRIẤN GIAO THỄNG VẬN TẢI**
   - Điều 3. Đánh giá môi trường chiến lược
   - Điều 4. Đề cương và dự toán lập báo cáo ĐMC
   - Điều 5. Thẩm định báo cáo ĐMC
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T14:45:22.614869220+00:00
 
 ### Phần mở đầu
 
-PHAN VAN BAN QUY PHẠM PHAP LUẠT BỘ GIAO THÔNG VẬN TÁI BỘ GIAO THÔNG VẬN TẢI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+PHAN VAN BAN QUY PHẠM PHAP LUẠT BỘ GIAO THỄNG VẬN TÁI BỘ GIAO THỄNG VẬN TẢI CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số: 32/2015/TT-BGTVT Hà Nội, ngày 24 tháng 7 năm 2015 THÔNG TƯ Quy định về bảo vệ môi trường trong phát triển kết cấu hạ tầng giao thông Căn cứ Luật Bảo vệ môi trường số 55/2014/QH13 ngày 23 tháng 6 năm 2014;
 
@@ -108,7 +108,7 @@ a) Cơ quan, tô chức được cơ quan quản lý nhà nước giao làm ch�
 
 b) Nhà đầu tư, doanh nghiệp dự án ký kết hợp đồng dự án đầu tư xây dựng kết cấu hạ tầng giao thông theo hình thức đối tác công tư với cơ quan nhà nước có thâm quyền.
 
-### Chương II. BẢO VỆ MÔI TRƯỜNG TRONG CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH PHÁT TRIÊN GIAO THÔNG VẬN TẢI
+### Chương II. BẢO VỆ MỄI TRƯỜNG TRONG CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH PHÁT TRIẤN GIAO THỄNG VẬN TẢI
 
 ##### Điều 3. Đánh giá môi trường chiến lược
 
@@ -436,7 +436,7 @@ BỘ TRƯỞNG
 
 Đỉnh La Thăng
 
-Phụ lục số 1 Mẫu đề cương và dự toán lập báo cáo đánh giá môi trường chiến lược (Ban hành kèm theo Thông tư sô 32/2015/TT-BGTTVT ngày 24 tháng 7 năm 2015 của Bộ trưởng Bộ Giao thông vận tải quy định về bảo vệ mồi lrường trong phát triển kêt câu hạ táng giao thông) CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THUYÉT MINH ĐÈ CƯƠNG VÀ DỰ TOÁN CHI PHÍ LẬP BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC của (7ên chiến lược/quy hoạch/kế hoạch) A. Đề cương L. Sự cần thiết, cơ sở pháp lý I. Phương pháp thực hiện đánh giá môi trường chiến lược (ĐMC) II. Nội dung thực hiện ĐMC'
+Phụ lục số 1 Mẫu đề cương và dự toỏn lập bỏo cỏo đánh giỏ mụi trường chiến lược (Ban hành kốm theo Thụng tư sụ 32/2015/TT-BGTTVT ngày 24 thỏng 7 năm 2015 của Bộ trưởng Bộ Giao thụng vận tải quy định về bảo vệ mồi lrường trong phỏt triển kờt cõu hạ tỏng giao thụng) CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THUYẪT MINH ĐÈ CƯƠNG VÀ DỰ TOÁN CHI PHÍ LẬP BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC của (7ờn chiến lược/quy hoạch/kế hoạch) A. Đề cương L. Sự cần thiết, cơ sở phỏp lý I. Phương phỏp thực hiện đánh giỏ mụi trường chiến lược (ĐMC) II. Nội dung thực hiện ĐMC'
 
 1. Phạm vi đánh giá điều kiện môi trường tự nhiên, kinh tế - xã hội của vùng chịu tác động"
 
@@ -460,7 +460,7 @@ Phụ lục số 1 Mẫu đề cương và dự toán lập báo cáo đánh gi�
 
 1. Căn cứ lập dự toán I. Dự toán Tính tổng mức chi theo quy định tại Thông tư số 50/2012/TTLT-BTC- BTNMTT ngày 30/3/2012.
 
-Tổng chỉ phí thực hiện ĐMC là: .................... đồng Người lập Cơ quan lập (Ký tên, ghi rõ họ tên) chiên lược/quy hoạch/kê hoạch (Ký, ghi rõ họ tên, chức danh, đóng dâu) ¬ Phụ lục số 2 Mẫu đề cương và dự toán lập báo cáo đánh giá tác động môi trường, kê hoạch bảo vệ môi trường (Ban hành kèm theo Thông tư số 32/2015/TT-BGTT ngày 24 tháng 7 năm 2015 của Bộ trưởng Bộ Giao thông vận tải quy định về bảo vệ môi trưởng trong phái triên kêt câu hạ táng giao thông) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THUYÉT MINH ĐÈ CƯƠNG VÀ DỰ TOÁN CHI PHÍ LẬP BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG/KÉ HOẠCH BẢO VỆ MÔI TRƯỜNG của (Tên đự án) A. Đề cương L Giới thiệu về dự án
+Tổng chỉ phớ thực hiện ĐMC là: .................... đồng Người lập Cơ quan lập (Ký tờn, ghi rừ họ tờn) chiờn lược/quy hoạch/kê hoạch (Ký, ghi rừ họ tờn, chức danh, đóng dõu) ơ Phụ lục số 2 Mẫu đề cương và dự toỏn lập bỏo cỏo đánh giỏ tỏc động mụi trường, kờ hoạch bảo vệ mụi trường (Ban hành kốm theo Thụng tư số 32/2015/TT-BGTT ngày 24 thỏng 7 năm 2015 của Bộ trưởng Bộ Giao thụng vận tải quy định về bảo vệ mụi trưởng trong phỏi triờn kờt cõu hạ tỏng giao thụng) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THUYẪT MINH ĐÈ CƯƠNG VÀ DỰ TOÁN CHI PHÍ LẬP BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG/KÉ HOẠCH BẢO VỆ MỄI TRƯỜNG của (Tờn đự ỏn) A. Đề cương L Giới thiệu về dự ỏn
 
 1. Môtảtómtắtdựán 1.1 Têndựán 12 Chủdựán 13 Địa chỉ liên hệ 1.4 Địa điểm thực hiện dự án' 1.5 Quy mô và các tiêu chuẩn kỹ thuật 1.6 Hiện trạng tuyến" 1⁄7 Tổng mức đầu tư dự kiến
 

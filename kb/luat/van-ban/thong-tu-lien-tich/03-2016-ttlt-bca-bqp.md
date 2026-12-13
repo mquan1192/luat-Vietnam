@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T14:52:12.924507416+00:00
   - Điều 9. Thủ tục cấp thị thực cho người nước ngoài đi du lịch đến địa điểm khác của Việt Nam
   - Điều 10. Thủ tục cấp giấy phép tham quan cho người nước ngoài nhập cảnh bằng giấy thông hành biên giới và các giấy tờ khác nêu tại
   - Điều 11. Việc kiểm tra, kiểm soát, giám sát người điều khiến phương tiện, phương tiện vận tải hàng hóa nước ngoài tại khu kinh tế cửa khẩu
-- **Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN CHỨC NĂNG TRONG VIỆC KIÊM TRA, KIÊM SOÁT, GIÁM SÁT NGƯỜI, PHƯƠNG TIỆN VẬN TẢI HÀNG HÓA NƯỚC NGOÀI VÀO, RA KHU KINH TẾ CỬA KHẨU VÀ CẢNG BIÊN THUỘC KHU KINH TẾ -**
+- **Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN CHỨC NĂNG TRONG VIỆC KIẤM TRA, KIẤM SOÁT, GIÁM SÁT NGƯỜI, PHƯƠNG TIỆN VẬN TẢI HÀNG HỂA NƯỚC NGOÀI VÀO, RA KHU KINH TẾ CỬA KHẨU VÀ CẢNG BIẤN THUỘC KHU KINH TẾ -**
   - Điều 12. Trách nhiệm của các cơ quan chức năng thuộc Bộ Công an
   - Điều 13. Trách nhiệm của các cơ quan chức năng thuộc Bộ Quốc phòng
   - Điều 14. Hiệu lực thi hành
@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T14:52:12.924507416+00:00
 
 ### Phần mở đầu
 
-VW;s Ký bởi: Cổng Thông tin điện tử Chính phủ 24 CÔNG BÁO/Số 555 + 556/Ngày 15-7-2016 BỘ CÔNG AN - BỘ QUỐC PHÒNG BỘ CÔNG AN - BỘ QUÓC PHÒNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM .ï1.—É RE Độc lập - Tự do - Hạnh phúc Số: 03/2016/TTLT-BCA-BQP Hà Nội, ngày 24 tháng 6 năm 2016 THÔNG TƯ LIÊN TỊCH Hướng dẫn việc nhập cảnh, xuất cảnh, cư trú của người nước ngoài và kiểm tra, kiểm soát, giám sát phương tiện vận tải hàng hóa nước ngoài vào, ra khu kinh tế cửa khẩu và cảng biễn thuộc khu kinh tế Căn cứ Luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam ngày 16 tháng 6 năm 2014;
+VW;s Ký bởi: Cổng Thụng tin điện tử Chớnh phủ 24 CỄNG BÁO/Số 555 + 556/Ngày 15-7-2016 BỘ CỄNG AN - BỘ QUỐC PHỀNG BỘ CỄNG AN - BỘ QUỂC PHỀNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM .ù1.—ẫ RE Độc lập - Tự do - Hạnh phỳc Số: 03/2016/TTLT-BCA-BQP Hà Nội, ngày 24 thỏng 6 năm 2016 THỄNG TƯ LIẤN TỊCH Hướng dẫn việc nhập cảnh, xuất cảnh, cư trỳ của người nước ngoài và kiểm tra, kiểm soỏt, giỏm sỏt phương tiện vận tải hàng húa nước ngoài vào, ra khu kinh tế cửa khẩu và cảng biễn thuộc khu kinh tế Căn cứ Luật nhập cảnh, xuất cảnh, quỏ cảnh, cư trỳ của người nước ngoài tại Việt Nam ngày 16 thỏng 6 năm 2014;
 
 Căn cứ Nghị định số 29/2008/NĐ-CP ngày 14 tháng 3 năm 2008 của Chính phủ quy định về khu công nghiệp, khu chế xuất và khu kinh tế và Nghị định số 164/2013/NĐ-CP ngày 12 tháng 1] năm 2013 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 29/2008/NĐ-CP ngày 14 tháng 3 năm 2008 của Chính phủ quy định về khu công nghiệp, khu chế xuất và khu kinh tế, Căn cứ Nghị định số 106/2014/NĐ-CP ngày 17 tháng l1 năm 2014 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công an;
 
@@ -234,7 +234,7 @@ b) Giấy tờ phải xuất trình (01 bản chính):
 
 4. Việc kiểm tra, kiểm soát, giám sát người, phương tiện vận tải hàng hóa nước ngoài từ nội địa vào, ra khu kinh tế cửa khẩu thực hiện theo Nghị định 34/2014/NĐ-CP ngày 29/4/2014 của Chính phủ về Quy chế khu vực biên giới đất liền nước Cộng hòa xã hội chủ nghĩa Việt Nam và Nghị định số 50/2008/NĐ-CP ngày 21/4/2008 của Chính phủ về quản lý, bảo vệ an ninh trật tự tại cửa khẩu cảng biển.
 
-### Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN CHỨC NĂNG TRONG VIỆC KIÊM TRA, KIÊM SOÁT, GIÁM SÁT NGƯỜI, PHƯƠNG TIỆN VẬN TẢI HÀNG HÓA NƯỚC NGOÀI VÀO, RA KHU KINH TẾ CỬA KHẨU VÀ CẢNG BIÊN THUỘC KHU KINH TẾ -
+### Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN CHỨC NĂNG TRONG VIỆC KIẤM TRA, KIẤM SOÁT, GIÁM SÁT NGƯỜI, PHƯƠNG TIỆN VẬN TẢI HÀNG HỂA NƯỚC NGOÀI VÀO, RA KHU KINH TẾ CỬA KHẨU VÀ CẢNG BIẤN THUỘC KHU KINH TẾ -
 
 ##### Điều 12. Trách nhiệm của các cơ quan chức năng thuộc Bộ Công an
 
@@ -336,7 +336,7 @@ Sô thẻ hướng dẫn viÊn:..................-.---- nà cọ nh nh nh nh nh 
 
 (3) Số khách Trung Quôc hoặc Cămpuchia.
 
-34 CÔNG BÁO/Số 555 + 556/Ngày 15-7-2016 Mẫu số 03/GP Ban hành kèm theo Thông tư liên tịch số 03/2016/TTLT-BCA-BQP ngày 24 tháng 6 năm 2016 CÔNG AN TỈNH..........(1) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Số: /GP GIÁY PHÉP THAM QUAN (Cấp cho công dân Trung Quốc, Cămpuchia nhập cảnh bằng giấy thông hành biên giới đến các địa điểm khác trong tỉnh có khu kinh tế cửa khẩu) Những khách..................(2) có tên dưới đây được phép tham quan theo chương trình do công ty.........(3).......................... tô chức:
+34 CỄNG BÁO/Số 555 + 556/Ngày 15-7-2016 Mẫu số 03/GP Ban hành kốm theo Thụng tư liờn tịch số 03/2016/TTLT-BCA-BQP ngày 24 thỏng 6 năm 2016 CỄNG AN TỈNH..........(1) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Số: /GP GIÁY PHẪP THAM QUAN (Cấp cho cụng dõn Trung Quốc, Cămpuchia nhập cảnh bằng giấy thụng hành biờn giới đến cỏc địa điểm khỏc trong tỉnh cú khu kinh tế cửa khẩu) Những khỏch..................(2) cú tờn dưới đây được phộp tham quan theo chương trỡnh do cụng ty.........(3).......................... tụ chức:
 
 Số R = Giới | Ngày tháng năm | Giấy thông hành biên TT THỌ HEB GHD,HTe HÔD) tính sinh giới số
 

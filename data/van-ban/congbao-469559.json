@@ -77,8 +77,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ÁP DỤNG NGUYÊN TẮC CÓ ĐI CÓ LẠI TRONG DẪN ĐỘ",
-      "vi_tri": "Chương I"
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "ÁP DỤNG NGUYẤN TẮC Cể ĐI Cể LẠI TRONG DẪN ĐỘ"
+      ]
     },
     {
       "kind": "dieu",

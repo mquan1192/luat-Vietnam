@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11852",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11852&classid=1",
+  "fetched_at": "2026-12-13T19:22:08.820621686Z",
+  "page_sha256": "2f57819ab902dac44ed2e50efeec58736830018bea4c18cdf9001c2450461d0b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Tân Hưng, Thạnh Hoá, Đức Huệ và Thủ Thừa, tỉnh Long An"
+  },
+  "files": [
+    {
+      "name": "12138_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12138_nd50cp.rtf",
+      "path": "raw/vanban/11852/12138_nd50cp.rtf",
+      "sha256": "2c59c5db881f33c0f0a8cd611752569dedab03b78b9b287888e47cefa9f05df8",
+      "bytes": 12966,
+      "content_type": "text/rtf"
+    }
+  ]
+}

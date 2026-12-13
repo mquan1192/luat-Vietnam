@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3087",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3087&classid=1",
+  "fetched_at": "2026-12-13T19:35:08.305033054Z",
+  "page_sha256": "5ca3abc57c34ab23d2769b44fa0ef5be2de9d1c9ff1ed97d2de0fdb1946c30c6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/CP",
+    "Trích yếu": "Nghị định ban hành Bản quy định về phòng cháy, chữa cháy rừng"
+  },
+  "files": [
+    {
+      "name": "3087_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3087_nd22cp.rtf",
+      "path": "raw/vanban/3087/3087_nd22cp.rtf",
+      "sha256": "21e0c4a3f5ce8f5c72cf24408a629ee6891ba09c53c6fe6bdce105c94ca9e791",
+      "bytes": 27071,
+      "content_type": "text/rtf"
+    }
+  ]
+}

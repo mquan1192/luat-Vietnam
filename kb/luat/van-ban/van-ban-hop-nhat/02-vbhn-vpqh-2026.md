@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:42:37.230253544+00:00
   - Điều 12. Nhiệm vụ của cơ quan có thẩm quyền cấp Phiếu lý lịch tư pháp trong quản lý cơ sở dữ liệu lý lịch tư pháp
   - Điều 13. (được bãi bỏ)
   - Điều 14. Bảo vệ, lưu trữ cơ sở dữ liệu lý lịch tư pháp
-- **Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP**
+- **Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ**
 - **Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH**
   - Điều 15. Nguồn thông tin lý lịch tư pháp về án tích
   - Điều 16. Nhiệm vụ của Tòa án trong việc cung cấp thông tin lý lịch tư pháp về án tích
@@ -287,7 +287,9 @@ Chỉ người có thẩm quyền mới được tiếp cận, khai thác cơ s�
 
 Chính phủ quy định cụ thể việc bảo vệ và lưu trữ cơ sở dữ liệu lý lịch tư pháp.
 
-### Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP
+### Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ
+
+THỄNG TIN Lí LỊCH TƯ PHÁP VÀ LẬP Lí LỊCH TƯ PHÁP
 
 #### Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
 

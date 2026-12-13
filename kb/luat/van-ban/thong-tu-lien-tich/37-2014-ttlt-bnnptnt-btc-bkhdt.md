@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T15:16:46.687182333+00:00
   - Điều 6. Hỗ trợ từ ngân sách Nhà nước
   - Điều 7. Huy động vốn
   - Điều 8. Hỗ trợ giá nước sạch sinh hoạt nông thôn
-- **Chương III. MÔ HÌNH QUẢN LÝ, KHAI THÁC CÁC CÔNG TRÌNH CẤP NƯỚC SẠCH NÔNG THÔN**
+- **Chương III. Mễ HÈNH QUẢN Lí, KHAI THÁC CÁC CỄNG TRÈNH CẤP NƯỚC SẠCH NỄNG THỄN**
   - Điều 9. Lựa chọn mô hình quản lý
   - Điều 10. Quy trình tham gia đầu tư, quản lý các hoạt động cấp nước sạch nông thôn
   - Điều 11. Xử lý tài sản
@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T15:16:46.687182333+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ TÀI CHÍNH BỘ KẾ HOẠCH VÀ ĐẦU TƯ
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN - BỘ TÀI CHÍNH BỘ KẾ HOẠCH VÀ ĐẦU TƯ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -204,7 +204,7 @@ Lần 2 vào quý 1 năm sau, cấp hết số còn lại sau khi đã quyết t
 
 4. Hồ sơ, thủ tục hỗ trợ trợ giá: Thực hiện theo quy định của pháp luật về tài chính.
 
-### Chương III. MÔ HÌNH QUẢN LÝ, KHAI THÁC CÁC CÔNG TRÌNH CẤP NƯỚC SẠCH NÔNG THÔN
+### Chương III. Mễ HÈNH QUẢN Lí, KHAI THÁC CÁC CỄNG TRÈNH CẤP NƯỚC SẠCH NỄNG THỄN
 
 ##### Điều 9. Lựa chọn mô hình quản lý
 

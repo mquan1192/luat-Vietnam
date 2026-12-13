@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15213",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15213&classid=1",
+  "fetched_at": "2026-12-13T19:03:16.482427379Z",
+  "page_sha256": "f8b6be2accfdd59251f28f9426e14b9bb9ceb11a3d7b1b8d8062ee411d3f5aa3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập thị trấn Hoàng Mai thuộc huyện Quỳnh Lưu, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "15726_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15726_nd41cp.rtf",
+      "path": "raw/vanban/15213/15726_nd41cp.rtf",
+      "sha256": "a02145a87f6934b35ef10d5ddd75cc0f9c59339925a792771899970f610d94e9",
+      "bytes": 33792,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15062",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15062&classid=1",
+  "fetched_at": "2026-12-13T19:04:47.176262894Z",
+  "page_sha256": "0b9aa68ea984a4d2a67c6643b957ec6cc3f62e363be6705a035c450e5cd8c434",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "154/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết một số điều của Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát hải quan"
+  },
+  "files": [
+    {
+      "name": "15574_nd154cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15574_nd154cp.rtf",
+      "path": "raw/vanban/15062/15574_nd154cp.rtf",
+      "sha256": "48d9fa61e1a473ed1573d149b8c0a44e6e76b5d2855b9bdda40b44c5809b85b2",
+      "bytes": 184881,
+      "content_type": "text/rtf"
+    }
+  ]
+}

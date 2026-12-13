@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12762&classid=1",
+  "fetched_at": "2026-12-13T19:14:00.624132838Z",
+  "page_sha256": "1fb2454e36bce34c339e64ba012cbaea6c202b08f4357386975647fab947acce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "105/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "13094_nd105cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13094_nd105cp.rtf",
+      "path": "raw/vanban/12762/13094_nd105cp.rtf",
+      "sha256": "968cab66548bdea63b557dac01506137e93fc10bd83da50ec9df6b26bc3782ed",
+      "bytes": 111265,
+      "content_type": "text/rtf"
+    }
+  ]
+}

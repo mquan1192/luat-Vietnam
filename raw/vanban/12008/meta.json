@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12008",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12008&classid=1",
+  "fetched_at": "2026-12-13T19:21:26.999747053Z",
+  "page_sha256": "f6cb6afe21c3f145df37cd82ab38384cb3fe19389b7a301285da55eeda5f489f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "70/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "12320_nd70cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12320_nd70cp.rtf",
+      "path": "raw/vanban/12008/12320_nd70cp.rtf",
+      "sha256": "088e9fbc22def863538463e0fa0a7a71488f5278eb7235a6369b7c945821242c",
+      "bytes": 67468,
+      "content_type": "text/rtf"
+    }
+  ]
+}

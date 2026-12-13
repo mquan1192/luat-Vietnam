@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14470",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14470&classid=1",
+  "fetched_at": "2026-12-13T19:08:13.766360413Z",
+  "page_sha256": "af93e70546f435f3fb127fbdb48432ff0d8b553f62e036ae713eeeaa398a4784",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "44/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định nhóm chức vụ chuẩn và cấp bậc quân hàm cao nhất tương ứng của sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "14898_nd44cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14898_nd44cp.rtf",
+      "path": "raw/vanban/14470/14898_nd44cp.rtf",
+      "sha256": "b7ed93d4c1310dda232f4f8868ef5e926cd2921b7ef31215a924c7c678f8a48c",
+      "bytes": 36757,
+      "content_type": "text/rtf"
+    }
+  ]
+}

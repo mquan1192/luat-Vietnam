@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13095",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13095&classid=1",
+  "fetched_at": "2026-12-13T19:12:33.292918899Z",
+  "page_sha256": "215ec8fd700cc1eb31464bc9452552dcd66f57440ff19b61d4542b4352ba8d48",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "144/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức, nhiệm vụ và quyền hạn của Thanh tra thể dục thể thao"
+  },
+  "files": [
+    {
+      "name": "13473_nd144cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13473_nd144cp.rtf",
+      "path": "raw/vanban/13095/13473_nd144cp.rtf",
+      "sha256": "13df24a36e74e452788ac9615b42c61a894101b3f0a38e246ba2959ac68eb360",
+      "bytes": 31222,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12502",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12502&classid=1",
+  "fetched_at": "2026-12-13T19:17:32.837176682Z",
+  "page_sha256": "92b4775fe1c35a42ca69856ced54f47f932f7237adc5cfc197c7ee4452cd73ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc thị xã Kon Tum và các huyện Kon Rẫy, Ngọc Hồi, Kon Plông, tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "12826_nd13cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12826_nd13cp.rtf",
+      "path": "raw/vanban/12502/12826_nd13cp.rtf",
+      "sha256": "27d82431269c31299f4055b3878ee88ded878eefc45f297ee855c85b741ab983",
+      "bytes": 32863,
+      "content_type": "text/rtf"
+    }
+  ]
+}

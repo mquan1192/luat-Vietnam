@@ -1,0 +1,84 @@
+{
+  "id": "vanban-10420",
+  "so_ky_hieu": "22/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-03-15",
+  "trich_yeu": "Nghị định của Chính phủ về việc điều chỉnh địa giới hành chính phường Vĩnh Hải để thành lập phường Vĩnh Hoà, thành phố Nha Trang, tỉnh Khánh Hoà",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10420&classid=1",
+    "fetched_at": "2026-12-13T19:27:23.683668327Z",
+    "page_sha256": "b3f833d3a386126f66ea2323666db3e676c1f645eeb026e6c085d705b3835a3e",
+    "files": [
+      {
+        "name": "10634_nd22cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10634_nd22cp.rtf",
+        "path": "raw/vanban/10420/10634_nd22cp.rtf",
+        "sha256": "ee63523507a2d8ba04b7e07a0c1bf73d4d108f5a2466e162831da5f48ff456eb",
+        "bytes": 8960,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/22-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 22 /2002/NĐ-CP |  | ----- --------------------------------------------------------------- | hL. |",
+        "|  |  | Hà Nội, ngày 15 tháng 3 năm 2002 |",
+        "Nghị định của Chính phủ",
+        "Về việc điều chỉnh địa giới hành chính phường Vĩnh Hải",
+        "để thành lập phường Vĩnh Hòa, thành phố Nha Trang,",
+        "tỉnh Khánh Hòa",
+        "______",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Khánh Hòa và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính phường Vĩnh Hải để thành lập phường Vĩnh Hòa, thành phố Nha Trang, tỉnh Khánh Hòa như sau :",
+        "Thành lập phường Vĩnh Hòa trên cơ sở 1.156,44 ha diện tích tự nhiên và 9.369 nhân khẩu của phường Vĩnh Hải.",
+        "Địa giới hành chính phường Vĩnh Hòa; Đông giáp Biển Đông; Tây, Nam giáp phường Vĩnh Hải; Bắc giáp xã Vĩnh Lương.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập phường Vĩnh Hòa, phường Vĩnh Hải còn lại 447,56 ha diện tích tự nhiên và 13.933 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Khánh Hòa, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Khánh Hòa,",
+        "- Ban Tổ chức Trung ương,",
+        "- Ban Tổ chức - Cán bộ Chính phủ,",
+        "- Các Bộ : Công an, Quốc phòng,",
+        "- Các Tổng cục : Thống Kê, Địa chính, (đã ký)",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN, CÁC VỤ : ĐP2,",
+        "TCCB, TH,",
+        "- Lưu : NC (5b), Văn thư. Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

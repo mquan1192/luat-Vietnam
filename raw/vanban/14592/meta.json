@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14592",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14592&classid=1",
+  "fetched_at": "2026-12-13T19:07:14.369302555Z",
+  "page_sha256": "b2b5debfb5c8e3c463ce4b15b7afa10ea9e372b942d8af695089424dea94c19c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2005",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "71/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý đầu tư xây dựng công trình đặc thù"
+  },
+  "files": [
+    {
+      "name": "15033_nd71cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15033_nd71cp.rtf",
+      "path": "raw/vanban/14592/15033_nd71cp.rtf",
+      "sha256": "cb3b855d3cb8279712b404e8a3ca58f4f9e082871cef414f442d7398b9cd6e9c",
+      "bytes": 43998,
+      "content_type": "text/rtf"
+    }
+  ]
+}

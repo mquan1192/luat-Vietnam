@@ -264,7 +264,7 @@ I. NHU CẦU TUYỂN NGƯỜI LAO ĐỘNG VIỆT NAM TRONG KỲ BÁO CÁO
 
 Kính gửi:....................................................................................
 
-BÁO CÁO TÌNH HÌNH TUYỂN DỤNG, QUẢN LÝ NGƯỜI LAO ĐỘNG VIỆT NAM LÀM VIỆC CHO TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM
+BÁO CÁO TÈNH HÈNH TUYỂN DỤNG, QUẢN Lí NGƯỜI LAO ĐỘNG VIỆT NAM LÀM VIỆC CHO TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 

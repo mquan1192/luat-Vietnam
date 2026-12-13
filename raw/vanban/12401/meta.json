@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12401",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12401&classid=1",
+  "fetched_at": "2026-12-13T19:18:44.801009910Z",
+  "page_sha256": "faa2782132204899e0dc3178418d74a290b393f16c94cd99dcef5355864a6c69",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "153/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị xã Phúc Yên và huyện Tam Đảo, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "12722_nd153cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12722_nd153cp.rtf",
+      "path": "raw/vanban/12401/12722_nd153cp.rtf",
+      "sha256": "b988a416b8c3e8359d2e7c90c348f11edb132e9b779a25a6d5c7d18d652e8523",
+      "bytes": 16912,
+      "content_type": "text/rtf"
+    }
+  ]
+}

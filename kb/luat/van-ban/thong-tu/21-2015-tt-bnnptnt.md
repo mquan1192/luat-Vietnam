@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T14:59:21.020228930+00:00
   - Điều 34. Chi tiết điều kiện trang thiết bị
   - Điều 35. Hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đủ điều kiện buôn bán thuốc bảo vệ thực vật
   - Điều 36. Cấp lại Giấy chứng nhận đủ điều kiện buôn bán thuốc bảo vệ thực vật
-- **Mục 3. BỒI DƯỠNG CHUYÊN MÔN, TẬP HUẤN AN TOÀN HÓA CHẤT VỀ THUỐC BẢO VỆ THỰC VẬT**
+- **Mục 3. BỒI DƯỠNG CHUYẤN MỄN, TẬP HUẤN AN TOÀN HỂA CHẤT VỀ THUỐC BẢO VỆ THỰC VẬT**
   - Điều 37. Nội dung, chương trình bồi dưỡng chuyên môn, tập huấn an toàn hóa chất về thuốc bảo vệ thực vật
   - Điều 38. Bồi dưỡng chuyên môn, tập huấn an toàn hóa chất về thuốc bảo vệ thực vật
 - **Chương V. NHẬP KHẨU, XUẤT KHẨU THUỐC BẢO VỆ THỰC VẬT**
@@ -157,7 +157,7 @@ fetched_at: 2026-12-13T14:59:21.020228930+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -983,7 +983,7 @@ _21/2015/TT-BNNPTNT · Chương IV > Mục 2_
 
 Trong thời gian hoạt động, nếu cơ sở được kiểm tra, đánh giá xếp loại A theo quy định của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về việc kiểm tra, đánh giá cơ sở sản xuất kinh doanh vật tư nông nghiệp và sản phẩm nông lâm thủy sản, thì làm thủ tục đề nghị cấp lại Giấy chứng nhận đủ điều kiện buôn bán thuốc bảo vệ thực vật theo quy định tại khoản 1, 2 Điều 35 của Thông tư này. Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật cấp Giấy chứng nhận đủ điều kiện buôn bán thuốc bảo vệ thực vật trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, không thành lập đoàn kiểm tra thực tế tại cơ sở buôn bán.
 
-#### Mục 3. BỒI DƯỠNG CHUYÊN MÔN, TẬP HUẤN AN TOÀN HÓA CHẤT VỀ THUỐC BẢO VỆ THỰC VẬT
+#### Mục 3. BỒI DƯỠNG CHUYẤN MỄN, TẬP HUẤN AN TOÀN HỂA CHẤT VỀ THUỐC BẢO VỆ THỰC VẬT
 
 ##### Điều 37. Nội dung, chương trình bồi dưỡng chuyên môn, tập huấn an toàn hóa chất về thuốc bảo vệ thực vật
 
@@ -2099,7 +2099,7 @@ BỘ TRƯỞNG
 
 Cao Đức Phát
 
-Phụ lục I MẪU ĐƠN ĐỀ NGHỊ CẤP, CẤP LẠI GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE FIELD TRIAL PERMIT Kính gửi: Cục Bảo vệ thực vật To Plant Protection Department TÊN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ/Name and address of applicant:
+Phụ lục I MẪU ĐƠN ĐỀ NGHỊ CẤP, CẤP LẠI GIẤY PHẪP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE FIELD TRIAL PERMIT Kớnh gửi: Cục Bảo vệ thực vật To Plant Protection Department TẤN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG Kí/Name and address of applicant:
 
 ...............................................................................................................................
 
@@ -2185,7 +2185,7 @@ Ký tên, đóng dấu/Signature and seal Lưu ý: Trường hợp đề nghị 
 
 Note: In case of application for reissuing a Field Trial Permit due to changes in the organization/individual authorized to register the pesticide, the application form must be accompanied with a written document certified by the manufacturer named in the present FTP for the change in authorization. In case of changes in registration organization/individual there must be written document certifying such changes.
 
-Phụ lục II MẪU ĐƠN ĐỀ NGHỊ CẤP, CẤP LẠI, GIA HẠN GIẤY CHỨNG NHẬN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR CERTIFICATE OF PESTICIDE REGISTRATION Kính gửi: Cục Bảo vệ thực vật To Plant Protection Department TÊN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ/Name and address of applicant:
+Phụ lục II MẪU ĐƠN ĐỀ NGHỊ CẤP, CẤP LẠI, GIA HẠN GIẤY CHỨNG NHẬN ĐĂNG Kí THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR CERTIFICATE OF PESTICIDE REGISTRATION Kớnh gửi: Cục Bảo vệ thực vật To Plant Protection Department TẤN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG Kí/Name and address of applicant:
 
 ...............................................................................................................................
 
@@ -2321,7 +2321,7 @@ Chỉ tiêu chất lượng của 5 mẻ/analytical test report of specification
 
 B.7
 
-Độc thần kinh đối với các chất nhóm lân hữu cơ/neurotoxicity (for organophosphorus) B.8 Các nghiên cứu độc tính khác, nếu có/other toxicity studies, if any B.9 Dữ liệu y khoa, triệu chứng ngộ độc, thuốc giải độc nếu có/medical data, poisoning symptom, antidote, if any B.10 Mức hấp thụ hàng ngày cho phép/acceptable daily intake (ADI) C DỮ LIỆU DƯ LƯỢNG/Residue data C.1 Chuyển hóa trong thực vật/metabolism in plant (identity and quantity of metabolites and distribution, use of radio labelled material, dosage rate, identification & characterization of residues) C.2 Chuyển hóa trong vật nuôi/metabolism in farm animal C.3 Mức dư lượng tối đa cho phép/maximum residue levels (MRLs) C.4 Phương pháp phân tích dư lượng trong cây trồng/analytical method for residue on crops C.5 Dữ liệu nghiên cứu dư lượng từ các nước khác/residue data from local or foreign countries D CHUYỂN HÓA VÀ ẢNH HƯỞNG MÔI TRƯỜNG/Environmental fate and effects D.1 Chuyển hóa trong môi trường/environmental fate 1.1 Trong đất/in soil 1.2 Trong nước/in water 1.3 Trong không khí/in air D.2 Độc tính sinh thái/ecotoxicity 1.1 Độc tính với chim/bird 1.2 Độc tính với cá và các loài thủy sinh/fish and aquatic organisms 1.3 Độc tính với ong/honey bee 1.4 Độc tính với các sinh vật không phải đối tượng phòng trừ/non-target organisms E PHIẾU AN TOÀN HÓA CHẤT CỦA THUỐC KỸ THUẬT NHẬP KHẨU/ Material safety data sheet for technical grade active ingredient import (MSDS) Phần 2/Part 2 THÀNH PHẨM/finished product A DỮ LIỆU LÝ - HÓA/Physico - chemical data A.1 Nhận diện thành phẩm/finished product identity 1.1 Tên và địa chỉ nhà sản xuất thành phẩm/name and address of manufacturer/ formulator
+Độc thần kinh đối với cỏc chất nhúm lõn hữu cơ/neurotoxicity (for organophosphorus) B.8 Cỏc nghiờn cứu độc tớnh khỏc, nếu cú/other toxicity studies, if any B.9 Dữ liệu y khoa, triệu chứng ngộ độc, thuốc giải độc nếu cú/medical data, poisoning symptom, antidote, if any B.10 Mức hấp thụ hàng ngày cho phộp/acceptable daily intake (ADI) C DỮ LIỆU DƯ LƯỢNG/Residue data C.1 Chuyển húa trong thực vật/metabolism in plant (identity and quantity of metabolites and distribution, use of radio labelled material, dosage rate, identification & characterization of residues) C.2 Chuyển húa trong vật nuụi/metabolism in farm animal C.3 Mức dư lượng tối đa cho phộp/maximum residue levels (MRLs) C.4 Phương phỏp phõn tớch dư lượng trong cõy trồng/analytical method for residue on crops C.5 Dữ liệu nghiờn cứu dư lượng từ cỏc nước khỏc/residue data from local or foreign countries D CHUYỂN HỂA VÀ ẢNH HƯỞNG MỄI TRƯỜNG/Environmental fate and effects D.1 Chuyển húa trong mụi trường/environmental fate 1.1 Trong đất/in soil 1.2 Trong nước/in water 1.3 Trong khụng khớ/in air D.2 Độc tớnh sinh thỏi/ecotoxicity 1.1 Độc tớnh với chim/bird 1.2 Độc tớnh với cỏ và cỏc loài thủy sinh/fish and aquatic organisms 1.3 Độc tớnh với ong/honey bee 1.4 Độc tớnh với cỏc sinh vật khụng phải đối tượng phũng trừ/non-target organisms E PHIẾU AN TOÀN HỂA CHẤT CỦA THUỐC KỸ THUẬT NHẬP KHẨU/ Material safety data sheet for technical grade active ingredient import (MSDS) Phần 2/Part 2 THÀNH PHẨM/finished product A DỮ LIỆU Lí - HểA/Physico - chemical data A.1 Nhận diện thành phẩm/finished product identity 1.1 Tờn và địa chỉ nhà sản xuất thành phẩm/name and address of manufacturer/ formulator
 
 1.2 1.3 1.4 A.2 1.1 1.2 1.3 A.3 3.1 3.2 3.3 3.4 3.5 3.6 A.4 4.1 4.2 4.3 4.4 4.5 4.6 4.7 A.5 A.6 A.7 B B.1 B.2 B.3 B.4 B.5 B.6
 
@@ -2367,7 +2367,7 @@ C.1 1.1
 
 C.2
 
-Nếu vi sinh vật được biến đổi gen, phải trình bày phương pháp DNA finger print, xác định các điểm thêm vào hoặc xóa, xác định các khu vực kiểm soát gen, xác định các dấu hiệu di truyền (nếu phù hợp)/If the organism in question is genetically altered one, method of DNA finger printing and identification of inserted or deleted transcripts, identification of gene control regions, dentification of genetic markers, etc.), where appropriate Các chỉ tiêu kỹ thuật/specifications Thời hạn sử dụng/shelf life Xuất xứ (nguồn gốc)/source or origin Tên, địa chỉ nhà cung cấp/name and address of supplier Phương pháp nuôi cấy/manufacturing practice Tạp chất và chất lây nhiễm (vi sinh vật khác không được lớn hơn 104/g)/ impurities and contaminants (other microorganisms, not more than 104) KHẢ NĂNG TRUYỀN NHIỄM VÀ GÂY BỆNH HOẶC ĐỘC TÍNH TỚI SINH VẬT KHÔNG PHẢI ĐỐI TƯỢNG PHÒNG TRỪ/Infectivity and pathogenicity or toxicity to non-target organisms Độc tính hoặc khả năng truyền nhiễm và gây bệnh qua đường miệng/oral toxicity/infectivity and pathogenicity Độc tính hoặc khả năng truyền nhiễm và gây bệnh qua da/dermal toxicity/infectivity and pathogenicity Độc tính hoặc khả năng truyền nhiễm và gây bệnh qua đường thở/inhalation toxicity/infectivity and pathogenicity Gây kích thích da sơ cấp/primary skin irritation Ngứa màng nhầy/mucous membrane irritation Dị ứng/mẫn cảm/ngăn cản miễn dịch/allergy/sensitization/immuno supression PHƠI NHIỄM Ở NGƯỜI, DỮ LIỆU ẢNH HƯỞNG VÀ CHUYỂN HÓA MÔI TRƯỜNG/Human health exposure/environmental fate and effects data Lưu ý: chỉ yêu cầu nếu các dữ liệu mục B cho thấy cần tiếp tục đánh giá thêm/If any results from section B suggest further risk assessment Ảnh hưởng phơi nhiễm tới sức khỏe của người/human health exposure effects Dữ liệu về phơi nhiễm đối với người sử dụng (qua da, hít, giám sát sinh học) khi sử dụng trên đồng ruộng/operators exposure data (dermal exposure/inhalation exposure, biological monitoring) - field application Phơi nhiễm đối với người ở gần (qua da/hít), giám sát sinh học), khi sử dụng trên đồng ruộng/bystander exposure data (dermal exposure/ inhalation exposure, biological monitoring) - field application Ảnh hưởng và chuyển hóa môi trường/environmental fate & effects
+Nếu vi sinh vật được biến đổi gen, phải trỡnh bày phương phỏp DNA finger print, xỏc định cỏc điểm thờm vào hoặc xúa, xỏc định cỏc khu vực kiểm soỏt gen, xỏc định cỏc dấu hiệu di truyền (nếu phự hợp)/If the organism in question is genetically altered one, method of DNA finger printing and identification of inserted or deleted transcripts, identification of gene control regions, dentification of genetic markers, etc.), where appropriate Cỏc chỉ tiờu kỹ thuật/specifications Thời hạn sử dụng/shelf life Xuất xứ (nguồn gốc)/source or origin Tờn, địa chỉ nhà cung cấp/name and address of supplier Phương phỏp nuụi cấy/manufacturing practice Tạp chất và chất lõy nhiễm (vi sinh vật khỏc khụng được lớn hơn 104/g)/ impurities and contaminants (other microorganisms, not more than 104) KHẢ NĂNG TRUYỀN NHIỄM VÀ GÂY BỆNH HOẶC ĐỘC TÍNH TỚI SINH VẬT KHỄNG PHẢI ĐỐI TƯỢNG PHỀNG TRỪ/Infectivity and pathogenicity or toxicity to non-target organisms Độc tớnh hoặc khả năng truyền nhiễm và gõy bệnh qua đường miệng/oral toxicity/infectivity and pathogenicity Độc tớnh hoặc khả năng truyền nhiễm và gõy bệnh qua da/dermal toxicity/infectivity and pathogenicity Độc tớnh hoặc khả năng truyền nhiễm và gõy bệnh qua đường thở/inhalation toxicity/infectivity and pathogenicity Gõy kớch thớch da sơ cấp/primary skin irritation Ngứa màng nhầy/mucous membrane irritation Dị ứng/mẫn cảm/ngăn cản miễn dịch/allergy/sensitization/immuno supression PHƠI NHIỄM Ở NGƯỜI, DỮ LIỆU ẢNH HƯỞNG VÀ CHUYỂN HỂA MỄI TRƯỜNG/Human health exposure/environmental fate and effects data Lưu ý: chỉ yờu cầu nếu cỏc dữ liệu mục B cho thấy cần tiếp tục đánh giỏ thờm/If any results from section B suggest further risk assessment Ảnh hưởng phơi nhiễm tới sức khỏe của người/human health exposure effects Dữ liệu về phơi nhiễm đối với người sử dụng (qua da, hớt, giỏm sỏt sinh học) khi sử dụng trờn đồng ruộng/operators exposure data (dermal exposure/inhalation exposure, biological monitoring) - field application Phơi nhiễm đối với người ở gần (qua da/hớt), giỏm sỏt sinh học), khi sử dụng trờn đồng ruộng/bystander exposure data (dermal exposure/ inhalation exposure, biological monitoring) - field application Ảnh hưởng và chuyển húa mụi trường/environmental fate & effects
 
 2.1 2.2 2.3
 
@@ -2403,7 +2403,7 @@ D D.1 D.2 2.1 2.2 2.3
 
 2.4 2.5 2.6 E E.1 E.2 E.3
 
-Số lần áp dụng/number of application Thời điểm áp dụng/timing of application Phương pháp sử dụng (phun, rải...)/application method QUY TRÌNH SẢN XUẤT, ĐÓNG GÓI, GHI NHÃN/Processing, packaging, and labelling Quy trình sản xuất thành phẩm/process of formulation Sử dụng và bảo quản/usage and storage information Nhãn/label
+Số lần ỏp dụng/number of application Thời điểm ỏp dụng/timing of application Phương phỏp sử dụng (phun, rải...)/application method QUY TRÈNH SẢN XUẤT, ĐÓNG GỂI, GHI NHÃN/Processing, packaging, and labelling Quy trỡnh sản xuất thành phẩm/process of formulation Sử dụng và bảo quản/usage and storage information Nhón/label
 
 2. Thành phần hữu hiệu là chất có nguồn gốc thực vật, động vật, vi sinh vật;
 
@@ -2419,9 +2419,9 @@ Phần 1/Part 1 THẢO MỘC/Botanical product NHẬN DIỆN THẢO MỘC/Botani
 
 A.4 A.5 A.6 B B.1 1.1 1.2 1.3 1.4 B.2 2.1 2.2 2.3 B.3 C C.1 C.2 2.1 2.2 2.3 2.4 2.5 2.6 D D.1 D.2 E
 
-Quy trình sản xuất/manufacturing process Phương pháp phân tích/thí nghiệm sinh học/method of analysis/biological assay Thời hạn sử dụng/shelf life claim ĐÁNH GIÁ ĐỘC HỌC/Toxicological evaluation Kiểm tra nguy cơ tối thiểu/minimum risk check Nguy cơ tối thiểu của thuốc bảo vệ thực vật/minimum risk pesticide Liên quan đến dược học/part of pharmacopoeia Liên quan đến thực phẩm/food grade Lịch sử sử dụng/history of safe use Thử nghiệm độc học/toxicological testing (method based on degree of characterization of active compounds) Độc học đối với hoạt chất/toxicology for active ingredient(s) Độc học đối với các chất đánh dấu sinh học có hoạt tính/‘tox’ of bio-marked active fraction (actives unknown) Độc học đối với thành phần tổng/toxicological testing of whole extract Thử nghiệm an toàn với môi trường/environmental safety testing (ecotoxicology) HIỆU LỰC SINH HỌC/Bio-efficacy Sử dụng ở nước ngoài/application in foreign countries Thông tin về sinh vật gây hại và cây trồng/pest and crop information Sinh vật gây hại/pest Cây trồng/crop Liều lượng/dosage Số lần áp dụng/number of application Thời điểm áp dụng/timing of application Phương pháp sử dụng (phun, rải...)/application method QUY TRÌNH ĐÓNG GÓI VÀ GHI NHÃN/Packaging and labelling Quy trình đóng gói và thông tin bảo quản/packaging process and storage information Nhãn/label PHƠI NHIỄM Ở NGƯỜI, DỮ LIỆU ẢNH HƯỞNG VÀ CHUYỂN HÓA MÔI TRƯỜNG/Human health exposure/Environmental fate and effects data (If any results from tier 1 suggest further risk assessment)
+Quy trỡnh sản xuất/manufacturing process Phương phỏp phõn tớch/thớ nghiệm sinh học/method of analysis/biological assay Thời hạn sử dụng/shelf life claim ĐÁNH GIÁ ĐỘC HỌC/Toxicological evaluation Kiểm tra nguy cơ tối thiểu/minimum risk check Nguy cơ tối thiểu của thuốc bảo vệ thực vật/minimum risk pesticide Liờn quan đến dược học/part of pharmacopoeia Liờn quan đến thực phẩm/food grade Lịch sử sử dụng/history of safe use Thử nghiệm độc học/toxicological testing (method based on degree of characterization of active compounds) Độc học đối với hoạt chất/toxicology for active ingredient(s) Độc học đối với cỏc chất đánh dấu sinh học cú hoạt tớnh/‘tox’ of bio-marked active fraction (actives unknown) Độc học đối với thành phần tổng/toxicological testing of whole extract Thử nghiệm an toàn với mụi trường/environmental safety testing (ecotoxicology) HIỆU LỰC SINH HỌC/Bio-efficacy Sử dụng ở nước ngoài/application in foreign countries Thụng tin về sinh vật gõy hại và cõy trồng/pest and crop information Sinh vật gõy hại/pest Cõy trồng/crop Liều lượng/dosage Số lần ỏp dụng/number of application Thời điểm ỏp dụng/timing of application Phương phỏp sử dụng (phun, rải...)/application method QUY TRÈNH ĐÓNG GỂI VÀ GHI NHÃN/Packaging and labelling Quy trỡnh đóng gúi và thụng tin bảo quản/packaging process and storage information Nhón/label PHƠI NHIỄM Ở NGƯỜI, DỮ LIỆU ẢNH HƯỞNG VÀ CHUYỂN HỂA MỄI TRƯỜNG/Human health exposure/Environmental fate and effects data (If any results from tier 1 suggest further risk assessment)
 
-Phụ lục IV MẪU GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN MINISTRY OF AGRICULTURE AND RURAL DEVELOPMENT CỤC BẢO VỆ THỰC VẬT PLANT PROTECTION DEPARTMENT
+Phụ lục IV MẪU GIẤY PHẪP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN MINISTRY OF AGRICULTURE AND RURAL DEVELOPMENT CỤC BẢO VỆ THỰC VẬT PLANT PROTECTION DEPARTMENT
 
 GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT PERMIT FOR PESTICIDE TRIAL
 
@@ -2485,7 +2485,7 @@ CỤC TRƯỞNG CỤC BẢO VỆ THỰC VẬT GENERAL DIRECTOR OF PLANT PROTECTI
 
 2/2
 
-Phụ lục V MẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN MINISTRY OF AGRICULTURE AND RURAL DEVELOPMENT CỤC BẢO VỆ THỰC VẬT PLANT PROTECTION DEPARTMENT
+Phụ lục V MẪU GIẤY CHỨNG NHẬN ĐĂNG Kí THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN MINISTRY OF AGRICULTURE AND RURAL DEVELOPMENT CỤC BẢO VỆ THỰC VẬT PLANT PROTECTION DEPARTMENT
 
 GIẤY CHỨNG NHẬN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT CERTIFICATE OF PESTICIDE REGISTRATION
 
@@ -2755,7 +2755,7 @@ XÁC NHẬN CỦA TỔ CHỨC THỰC HIỆN KHẢO NGHIỆM
 
 NGƯỜI THỰC HIỆN
 
-Phụ lục VIII MẪU TỜ KHAI THÔNG TIN THUỐC BẢO VỆ THỰC VẬT KHẢO NGHIỆM (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI THÔNG TIN THUỐC BẢO VỆ THỰC VẬT KHẢO NGHIỆM (Nộp khi khảo nghiệm)
+Phụ lục VIII MẪU TỜ KHAI THỄNG TIN THUỐC BẢO VỆ THỰC VẬT KHẢO NGHIỆM (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI THỄNG TIN THUỐC BẢO VỆ THỰC VẬT KHẢO NGHIỆM (Nộp khi khảo nghiệm)
 
 1. Thông tin tổ chức, các nhân có thuốc bảo vệ thực vật khảo nghiệm:
 
@@ -2807,7 +2807,7 @@ Thời gian cách ly (PHI) đối với khảo nghiệm xác định thời gian
 
 Đại diện tổ chức, cá nhân (Ký tên, đóng dấu)
 
-Phụ lục IX MẪU ĐƠN ĐỀ NGHỊ CÔNG NHẬN TỔ CHỨC ĐỦ ĐIỀU KIỆN THỰC HIỆN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CÔNG NHẬN TỔ CHỨC ĐỦ ĐIỀU KIỆN THỰC HIỆN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT Kính gửi: Cục Bảo vệ thực vật
+Phụ lục IX MẪU ĐƠN ĐỀ NGHỊ CỄNG NHẬN TỔ CHỨC ĐỦ ĐIỀU KIỆN THỰC HIỆN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CỄNG NHẬN TỔ CHỨC ĐỦ ĐIỀU KIỆN THỰC HIỆN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT Kớnh gửi: Cục Bảo vệ thực vật
 
 1. Tên tổ chức đề nghị công nhận:........................................................................
 
@@ -2977,7 +2977,7 @@ TT Quy mô KN
 
 III. KHẢO NGHIỆM HIỆU LỰC SINH HỌC
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Phụ lục XII MẪU BÁO CÁO KẾT QUẢ HOẠT ĐỘNG CỦA TỔ CHỨC THỰC HIỆN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) TÊN TỔ CHỨC KHẢO NGHIỆM
 
@@ -3013,7 +3013,7 @@ Nơi nhận:
 
 (Ký tên, đóng dấu)
 
-Phụ lục XIII MẪU GIẤY CHỨNG NHẬN TẬP HUẤN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT
+Phụ lục XIII MẪU GIẤY CHỨNG NHẬN TẬP HUẤN KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3047,7 +3047,7 @@ CỤC TRƯỞNG
 
 (Ký tên, đóng dấu)
 
-Phụ lục XIV MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, BUÔN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, BUÔN BÁN THUỐC BẢO VỆ THỰC VẬT Kính gửi: Cục Bảo vệ thực vật hoặc Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật
+Phụ lục XIV MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, BUỄN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, BUỄN BÁN THUỐC BẢO VỆ THỰC VẬT Kớnh gửi: Cục Bảo vệ thực vật hoặc Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật
 
 1. Đơn vị chủ quản:...............................................................................................
 
@@ -3287,7 +3287,7 @@ Cơ sở tự áp dụng.
 
 (Ký tên, đóng dấu)
 
-Phụ lục XVI MẪU BẢN THUYẾT MINH ĐIỀU KIỆN BUÔN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN THUYẾT MINH ĐIỀU KIỆN BUÔN BÁN THUỐC BẢO VỆ THỰC VẬT Kính gửi: Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật I. THÔNG TIN VỀ DOANH NGHIỆP
+Phụ lục XVI MẪU BẢN THUYẾT MINH ĐIỀU KIỆN BUỄN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN THUYẾT MINH ĐIỀU KIỆN BUỄN BÁN THUỐC BẢO VỆ THỰC VẬT Kớnh gửi: Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật I. THỄNG TIN VỀ DOANH NGHIỆP
 
 1. Đơn vị chủ quản:.............................................................................................
 
@@ -3391,7 +3391,7 @@ Khoảng cách đến cơ sở (km):............................................
 
 (Ký tên, đóng dấu nếu có)
 
-Phụ lục XVII MẪU BIÊN BẢN ĐÁNH GIÁ ĐIỀU KIỆN SẢN XUẤT THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT
+Phụ lục XVII MẪU BIẤN BẢN ĐÁNH GIÁ ĐIỀU KIỆN SẢN XUẤT THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3471,7 +3471,7 @@ Biên bản đã được đọc lại cho Đoàn đánh giá, đại diện cơ
 
 ĐẠI DIỆN ĐOÀN ĐÁNH GIÁ
 
-Phụ lục XVIII MẪU BIÊN BẢN ĐÁNH GIÁ ĐIỀU KIỆN BUÔN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) SỞ NÔNG NGHIỆP & PTNT...
+Phụ lục XVIII MẪU BIẤN BẢN ĐÁNH GIÁ ĐIỀU KIỆN BUỄN BÁN THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) SỞ NỄNG NGHIỆP & PTNT...
 
 CHI CỤC............................
 
@@ -3557,7 +3557,7 @@ GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT THUỐC BẢO VỆ THỰ
 
 Số:....../CNSXT-BVTV
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT
 
 Phụ lục XIX MẪU GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Tên cơ sở:....................................................................................................................
 
@@ -3623,7 +3623,7 @@ Số chứng minh nhân dân số:............... Ngày cấp:............... N�
 
 CHI CỤC TRƯỞNG
 
-Phụ lục XXI MẪU KẾ HOẠCH HOẶC BIỆN PHÁP PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) TÊN ĐƠN VỊ CHỦ QUẢN TÊN ĐƠN VỊ KẾ HOẠCH PHÒNG NGỪA, ỨNG PHÓ SỤ CỐ HÓA CHẤT CỦA.....................
+Phụ lục XXI MẪU KẾ HOẠCH HOẶC BIỆN PHÁP PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) TẤN ĐƠN VỊ CHỦ QUẢN TẤN ĐƠN VỊ KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỤ CỐ HỂA CHẤT CỦA.....................
 
 I. Mở đầu
 
@@ -3633,7 +3633,7 @@ I. Mở đầu
 
 3. Các căn cứ pháp lý lập Kế hoạch.
 
-II. Phần thứ nhất THÔNG TIN LIÊN QUAN ĐẾN HOẠT ĐỘNG DỰ ÁN, CƠ SỞ HÓA CHẤT
+II. Phần thứ nhất THỄNG TIN LIẤN QUAN ĐẾN HOẠT ĐỘNG DỰ ÁN, CƠ SỞ HỂA CHẤT
 
 1. Thông tin về quy mô đầu tư, sản xuất kinh doanh: Công suất, diện tích xây dựng, địa điểm xây dựng công trình.
 
@@ -3667,7 +3667,7 @@ III. Phần thứ hai DỰ BÁO NGUY CƠ XẢY RA SỰ CỐ VÀ KẾ HOẠCH KI�
 
 quy định thành phần kiểm tra, trách nhiệm của người kiểm tra, nội dung kiểm tra, giám sát; quy định lưu giữ hồ sơ kiểm tra.
 
-IV. Phần thứ ba DỰ BÁO TÌNH HUỐNG XẢY RA SỰ CỐ HÓA CHẤT VÀ PHƯƠNG ÁN ỨNG PHÓ
+IV. Phần thứ ba DỰ BÁO TÈNH HUỐNG XẢY RA SỰ CỐ HỂA CHẤT VÀ PHƯƠNG ÁN ỨNG PHỂ
 
 1. Dự kiến diễn biến tình huống sự cố, ước lượng về hậu quả tiếp theo, phạm vi tác động, mức độ tác động đến người và môi trường xung quanh khi sự cố không được kiểm soát, ngăn chặn. Việc xác định hậu quả phải dựa trên mức độ hoạt động lớn nhất của thiết bị hoặc khu vực lưu trữ hóa chất nguy hiểm.
 
@@ -3713,7 +3713,7 @@ TÀI LIỆU THAM KHẢO
 
 Tài liệu tham khảo (nếu có): Bao gồm tên tài liệu tham khảo, tên tác giả, năm xuất bản, nhà xuất bản./.
 
-Phụ lục XXII MẪU GIẤY CHỨNG NHẬN BỒI DƯỠNG CHUYÊN MÔN, TẬP HUẤN AN TOÀN HÓA CHẤT BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) I. ĐỐI VỚI CHƯƠNG TRÌNH 03 THÁNG SỞ NÔNG NGHIỆP & PTNT...
+Phụ lục XXII MẪU GIẤY CHỨNG NHẬN BỒI DƯỠNG CHUYẤN MỄN, TẬP HUẤN AN TOÀN HỂA CHẤT BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) I. ĐỐI VỚI CHƯƠNG TRÈNH 03 THÁNG SỞ NỄNG NGHIỆP & PTNT...
 
 CHI CỤC....................
 
@@ -3779,7 +3779,7 @@ STT
 
 Thuốc kỹ thuật (Tên hoạt chất, hàm lượng) Thuốc thành phẩm (Dạng, hàm lượng) Tên thuốc BVTV Loại thuốc Số lượng (kg, lít) Quy đổi (kg a.i) Số lượng Mục đích nhập khẩu Kính gửi: Cục Bảo vệ thực vật Xuất xứ Đơn giá Trị giá BÁO CÁO TÌNH HÌNH NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT (không yêu cầu giấy phép) (6 tháng đầu năm 20……/năm 20….) Đơn vị: (tên tổ chức nhập khẩu thuốc BVTV)
 
-I. THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU KHÔNG YÊU CẦU GIẤY PHÉP
+I. THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU KHỄNG YẤU CẦU GIẤY PHẪP
 
 Phụ lục XXIII MẪU BÁO CÁO XUẤT KHẨU, NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Ghi chú
 
@@ -3791,13 +3791,13 @@ STT
 
 Thuốc kỹ thuật (Tên hoạt chất, hàm lượng) Thuốc thành phẩm (Dạng, hàm lượng) Tên thuốc BVTV Loại thuốc Số lượng (kg, lít) Quy đổi (kg a.i) Số lượng Loại hình xuất khẩu Kính gửi: Cục Bảo vệ thực vật Nước nhập khẩu Đơn giá Trị giá BÁO CÁO TÌNH HÌNH XUẤT KHẨU THUỐC BẢO VỆ THỰC VẬT (không yêu cầu giấy phép) (6 tháng đầu năm 20..../năm 20….) Đơn vị: (tên tổ chức xuất khẩu thuốc BVTV) Ghi chú Tổng Quy đổi (kg a.i) Số lượng Thuốc Số Ngày Thuốc kỹ GP cấp thuật (Tên thành phẩm Số lượng hoạt chất, (Dạng, hàm (kg, lít) hàm lượng) lượng) Tên thuốc BVTV Mục đích nhập khẩu Kính gửi: Cục Bảo vệ thực vật Loại thuốc Tình hình sử dụng Nước xuất Ghi chú
 
-BÁO CÁO TÌNH HÌNH NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT THEO GIẤY PHÉP NHẬP KHẨU
+BÁO CÁO TÈNH HÈNH NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT THEO GIẤY PHẪP NHẬP KHẨU
 
 (6 tháng đầu năm 20...../năm 20….) Đơn vị: (tên tổ chức nhập khẩu thuốc BVTV)
 
 III. THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU THEO GIẤY PHÉP
 
-Phụ lục XXIV MẪU GIẤY ĐĂNG KÝ KIỂM TRA (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY ĐĂNG KÝ KIỂM TRA NHÀ NƯỚC CHẤT LƯỢNG THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU (Có giá trị đến ngày...... tháng....... năm......) Kính gửi: Tổ chức đánh giá sự phù hợp Địa chỉ:...........................................................................................................................
+Phụ lục XXIV MẪU GIẤY ĐĂNG Kí KIỂM TRA (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc GIẤY ĐĂNG Kí KIỂM TRA NHÀ NƯỚC CHẤT LƯỢNG THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU (Cú giỏ trị đến ngày...... thỏng....... năm......) Kớnh gửi: Tổ chức đánh giỏ sự phự hợp Địa chỉ:...........................................................................................................................
 
 Điện thoại:............................................................ Fax:..................................................
 
@@ -3961,7 +3961,7 @@ TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP
 
 (Ký tên, đóng dấu)
 
-Phụ lục XXVII MẪU BÁO CÁO TỔNG HỢP TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) (Tên cơ quan chủ quản) TÊN TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP
+Phụ lục XXVII MẪU BÁO CÁO TỔNG HỢP TÈNH HÈNH KIỂM TRA CHẤT LƯỢNG THUỐC BẢO VỆ THỰC VẬT NHẬP KHẨU (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) (Tờn cơ quan chủ quản) TẤN TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -4039,7 +4039,7 @@ Biên bản này lập tại:.................................... và được l
 
 Đại diện tổ chức, cá nhân (Ký, ghi rõ họ tên) Người lập biên bản (Ký, ghi rõ họ tên)
 
-Phụ lục XXIX MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN THUỐC BẢO VỆ THỰC VẬT Kính gửi: Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật tỉnh.....
+Phụ lục XXIX MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP VẬN CHUYỂN THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP VẬN CHUYỂN THUỐC BẢO VỆ THỰC VẬT Kớnh gửi: Chi cục Bảo vệ thực vật hoặc Chi cục Trồng trọt và Bảo vệ thực vật tỉnh.....
 
 Tên tổ chức, cá nhân đề nghị cấp giấy phép vận chuyển .....................................
 
@@ -4361,7 +4361,7 @@ Không sử dụng các từ, cụm từ như “AN TOÀN”, “VÔ HẠI”, �
 
 Nhóm biểu tượng Biểu tượng và thông điệp Biểu tượng hướng dẫn cất giữ Khóa kỹ và để xa tầm với của trẻ em Đi găng tay Đeo tấm che mặt Đi ủng Biểu tượng chỉ dẫn Đeo khẩu trang Đeo mặt nạ phòng độc bảo vệ mũi, mồm Đeo tạp dề Mặc áo choàng Rửa sạch sau khi sử dụng Biểu tượng cảnh báo Nguy hiểm/có hại cho động vật Độc cao với cá
 
-Phụ lục XXXIX MẪU PHIẾU AN TOÀN HÓA CHẤT CỦA THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) PHIẾU AN TOÀN HÓA CHẤT CỦA THUỐC BVTV Logo của doanh nghiệp LOẠI THUỐC TÊN THƯƠNG PHẨM (không bắt buộc) Số CAS:
+Phụ lục XXXIX MẪU PHIẾU AN TOÀN HỂA CHẤT CỦA THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 21/2015/TT-BNNPTNT ngày 08 thỏng 6 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) PHIẾU AN TOÀN HỂA CHẤT CỦA THUỐC BVTV Logo của doanh nghiệp LOẠI THUỐC TẤN THƯƠNG PHẨM (khụng bắt buộc) Số CAS:
 
 Số UN:
 

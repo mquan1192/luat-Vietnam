@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11326",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11326&classid=1",
+  "fetched_at": "2026-12-13T19:24:45.350122488Z",
+  "page_sha256": "e0f132d2dd2a830c856e392ad20539875161c185193287c37162431f08d0c001",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "107/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định phạm vi địa bàn hoạt động hải quan; quan hệ phối hợp trong phòng, chống buôn lậu, vận chuyển trái phép hàng hoá qua biên giới và các hành vi khác vi phạm pháp luật hải quan"
+  },
+  "files": [
+    {
+      "name": "11591_nd107cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11591_nd107cp.rtf",
+      "path": "raw/vanban/11326/11591_nd107cp.rtf",
+      "sha256": "8c56c81021a921461d4cc352c71583a258a6db8ce219c293a7af11dd58740589",
+      "bytes": 41347,
+      "content_type": "text/rtf"
+    }
+  ]
+}

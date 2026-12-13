@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T15:15:39.906288665+00:00
 - **Chương V. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG TIẾP CÔNG DÂN, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH**
   - Điều 20. Điều kiện bảo đảm đối với công tác tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh
   - Điều 21. Chính sách, chế độ đối với người tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh
-- **Chương VI. QUẢN LÝ CÔNG TÁC TIẾP CÔNG DÂN, GIẢI QUYẾT KHIẾU NẠI, GIẢI QUYẾT TỐ CÁO**
+- **Chương VI. QUẢN Lí CỄNG TÁC TIẾP CỄNG DÂN, GIẢI QUYẾT KHIẾU NẠI, GIẢI QUYẾT TỐ CÁO**
   - Điều 22. Quản lý công tác tiếp công dân, giải quyết khiếu nại, giải quyết tố cáo
   - Điều 23. Chế độ báo cáo
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH**
@@ -369,7 +369,7 @@ b) Bồi dưỡng kiến thức chuyên môn, nghiệp vụ tiếp công dân, x
 
 4. Nguồn kinh phí thực hiện chính sách chế độ tiếp công dân nằm trong dự toán chi hoạt động của các cơ quan, đơn vị; các cơ quan, đơn vị thực hiện lập dự toán theo quy định của pháp luật.
 
-### Chương VI. QUẢN LÝ CÔNG TÁC TIẾP CÔNG DÂN, GIẢI QUYẾT KHIẾU NẠI, GIẢI QUYẾT TỐ CÁO
+### Chương VI. QUẢN Lí CỄNG TÁC TIẾP CỄNG DÂN, GIẢI QUYẾT KHIẾU NẠI, GIẢI QUYẾT TỐ CÁO
 
 ##### Điều 22. Quản lý công tác tiếp công dân, giải quyết khiếu nại, giải quyết tố cáo
 

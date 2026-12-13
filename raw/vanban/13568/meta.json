@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13568",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13568&classid=1",
+  "fetched_at": "2026-12-13T19:10:58.061084731Z",
+  "page_sha256": "034937eac1eb07a381b5a72a75cc26ba8dc3e0e527d09e58677a61f746e8007b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "192/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Cái Nước và Phú Tân, tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "13956_nd192cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13956_nd192cp.rtf",
+      "path": "raw/vanban/13568/13956_nd192cp.rtf",
+      "sha256": "84905be638aff8cb3959ad03f3f39eb7fd0033aa95f94352f98a7e73d550e7de",
+      "bytes": 10994,
+      "content_type": "text/rtf"
+    }
+  ]
+}

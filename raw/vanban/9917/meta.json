@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9917&classid=1",
+  "fetched_at": "2026-12-13T19:28:55.018940517Z",
+  "page_sha256": "47c141cae888e0e6f3fbcb6c5ff573cf0dc57554556951cccbac6cebc9ef8d8d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "90/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về trợ giúp phát triển doanh nghiệp nhỏ và vừa"
+  },
+  "files": [
+    {
+      "name": "10099_nd90cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10099_nd90cp.rtf",
+      "path": "raw/vanban/9917/10099_nd90cp.rtf",
+      "sha256": "d0631faeb1f017fa354dc6c52090159e232f9d99bfa544b5bbce0b28fc0ff017",
+      "bytes": 41143,
+      "content_type": "text/rtf"
+    }
+  ]
+}

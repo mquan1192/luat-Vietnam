@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12387",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12387&classid=1",
+  "fetched_at": "2026-12-13T19:19:02.381485630Z",
+  "page_sha256": "414c90438419d10c14a2c1b6405f0f3e3b2669098e97962c9ee7834bc03c218c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "145/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập huyện Tây Trà; mở rộng thị trấn, thành lập xã và đổi tên xã thuộc các huyện Bình Sơn, Lý Sơn, tỉnh Quảng Ngãi"
+  },
+  "files": [
+    {
+      "name": "12708_nd145cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12708_nd145cp.rtf",
+      "path": "raw/vanban/12387/12708_nd145cp.rtf",
+      "sha256": "37bd340eaf739b81111844a0f334d8279f77c0f9c3cb3fd42574082db58ff34c",
+      "bytes": 11645,
+      "content_type": "text/rtf"
+    }
+  ]
+}

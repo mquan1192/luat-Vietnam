@@ -299,7 +299,7 @@ BỘ TRƯỞNG
 
 Nguyễn Quân
 
-Phụ lục I MẪU ĐƠN YÊU CẦU CÔNG NHẬN SÁNG KIẾN (Ban hành kèm theo Thông tư số 18/2013/TT-BKHCN ngày 01 tháng 8 năm 2013 của Bộ trưởng Bộ Khoa học và Công nghệ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU CÔNG NHẬN SÁNG KIẾN Kính gửi1: .........................................................................
+Phụ lục I MẪU ĐƠN YẤU CẦU CỄNG NHẬN SÁNG KIẾN (Ban hành kốm theo Thụng tư số 18/2013/TT-BKHCN ngày 01 thỏng 8 năm 2013 của Bộ trưởng Bộ Khoa học và Cụng nghệ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN YẤU CẦU CỄNG NHẬN SÁNG KIẾN Kớnh gửi1: .........................................................................
 
 Tôi (chúng tôi) ghi tên dưới đây:
 
@@ -355,7 +355,7 @@ Người nộp đơn (Ký và ghi rõ họ tên) Cần nêu rõ các nội dung 
 
 Đánh giá lợi ích thu được theo hướng dẫn quy định tại điểm g khoản 1 Điều 5 của Thông tư số 18/2013/BKHCN hướng dẫn thi hành một số quy định của Điều lệ Sáng kiến.
 
-Phụ lục II MẪU GIẤY BIÊN NHẬN ĐƠN YÊU CẦU CÔNG NHẬN SÁNG KIẾN (Ban hành kèm theo Thông tư số 18/2013/TT-BKHCN ngày 01 tháng 8 năm 2013 của Bộ trưởng Bộ Khoa học và Công nghệ)
+Phụ lục II MẪU GIẤY BIẤN NHẬN ĐƠN YẤU CẦU CỄNG NHẬN SÁNG KIẾN (Ban hành kốm theo Thụng tư số 18/2013/TT-BKHCN ngày 01 thỏng 8 năm 2013 của Bộ trưởng Bộ Khoa học và Cụng nghệ)
 
 ............................
 
@@ -363,7 +363,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-GIẤY BIÊN NHẬN ĐƠN YÊU CẦU CÔNG NHẬN SÁNG KIẾN
+GIẤY BIẤN NHẬN ĐƠN YẤU CẦU CỄNG NHẬN SÁNG KIẾN
 
 Số.............
 

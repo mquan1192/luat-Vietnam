@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15084",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15084&classid=1",
+  "fetched_at": "2026-12-13T19:04:36.290754864Z",
+  "page_sha256": "d162905d2046a7a6226f282d45c1749a92f1736a7c2feec441df2cb17b4026a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "160/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khoáng sản và Luật sửa đổi, bổ sung một số điều của Luật Khoáng sản"
+  },
+  "files": [
+    {
+      "name": "15597_nd160cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15597_nd160cp.rtf",
+      "path": "raw/vanban/15084/15597_nd160cp.rtf",
+      "sha256": "da1ea806cd6753fd164b456a50eba4b0da4bdb3e227f6d17d7cae8e5086ba1f5",
+      "bytes": 321368,
+      "content_type": "text/rtf"
+    }
+  ]
+}

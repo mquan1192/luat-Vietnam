@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15358",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15358&classid=1",
+  "fetched_at": "2026-12-13T19:02:21.481536849Z",
+  "page_sha256": "24dc956f04aa29a85eb5b8a25a5908566bc8e708fb4d0264090410542d3731bd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/NĐ-CP",
+    "Trích yếu": "Nghị định quy định việc quản lý tang vật, phương tiện bị tạm giữ theo thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "15846_nd70cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15846_nd70cp.doc",
+      "path": "raw/vanban/15358/15846_nd70cp.doc",
+      "sha256": "0e7d15045d657dee693c209858fe5d53c3cffb7df2b27d2b80ed19e06ef07484",
+      "bytes": 148992,
+      "content_type": "application/msword"
+    }
+  ]
+}

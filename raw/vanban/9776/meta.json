@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9776",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9776&classid=1",
+  "fetched_at": "2026-12-13T19:29:12.462848103Z",
+  "page_sha256": "a864ab6fd1eafde21885e6e14aa58f14a853f1bd533038caf8fc5327eddc831c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "71/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về ưu đãi đầu tư xây dựng nhà ở để bán và cho thuê"
+  },
+  "files": [
+    {
+      "name": "9938_nd71cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9938_nd71cp.rtf",
+      "path": "raw/vanban/9776/9938_nd71cp.rtf",
+      "sha256": "c9dcde0a6024c45b42908fc36ed3d8f869686b7c03af17b9a02719302d1a4559",
+      "bytes": 53657,
+      "content_type": "text/rtf"
+    }
+  ]
+}

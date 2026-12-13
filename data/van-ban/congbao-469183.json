@@ -700,8 +700,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THĂM DÒ KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III",
-      "vi_tri": "Chương VI"
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "THĂM Dề KHOÁNG SẢN NHỂM I, NHỂM II, NHỂM III"
+      ]
     },
     {
       "kind": "dieu",
@@ -966,7 +968,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHAI THÁC KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III",
+      "tieu_de": "KHAI THÁC KHOÁNG SẢN NHỂM I, NHỂM II, NHỂM III",
       "vi_tri": "Chương VI"
     },
     {
@@ -1684,7 +1686,10 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN"
+      "noi_dung": [
+        "QUẢN Lí CÁT, SỎI LỀNG SỄNG, LỀNG HỒ",
+        "VÀ KHU VỰC BIỂN"
+      ]
     },
     {
       "kind": "dieu",

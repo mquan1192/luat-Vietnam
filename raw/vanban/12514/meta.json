@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12514",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12514&classid=1",
+  "fetched_at": "2026-12-13T19:16:57.275802357Z",
+  "page_sha256": "4fae80901b2e0a1d2b21e0103a39eb2de1c1dfe04005ec66b7d770ee5ff71cd3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 54/2003/NĐ-CP ngày 19 tháng 5 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "12838_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12838_nd28cp.rtf",
+      "path": "raw/vanban/12514/12838_nd28cp.rtf",
+      "sha256": "ef184913f03c219e132c961f91ecb1a72577562fbf9f37001ae00a7863e98a44",
+      "bytes": 12847,
+      "content_type": "text/rtf"
+    }
+  ]
+}

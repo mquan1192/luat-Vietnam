@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11648",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11648&classid=1",
+  "fetched_at": "2026-12-13T19:23:13.113845952Z",
+  "page_sha256": "5d88f3197133fe08e2dd97813e453c2a36359074c53e0e2fae76533442825411",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Thể dục Thể thao"
+  },
+  "files": [
+    {
+      "name": "11932_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11932_nd22cp.rtf",
+      "path": "raw/vanban/11648/11932_nd22cp.rtf",
+      "sha256": "54933e32015f6276f0b1e6e9b4d33ec3dbf79c3a1a082114cb3e529b0fa304f3",
+      "bytes": 21269,
+      "content_type": "text/rtf"
+    }
+  ]
+}

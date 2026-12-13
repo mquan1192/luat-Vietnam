@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14859",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14859&classid=1",
+  "fetched_at": "2026-12-13T19:06:00.793822842Z",
+  "page_sha256": "83bd37a39281778beb45e911fb20856a5a0d7dc356e3eb3edbf66da6c1bb07a9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "115/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định cơ chế tự chủ, tự chịu trách nhiệm của tổ chức khoa học và công nghệ công lập"
+  },
+  "files": [
+    {
+      "name": "15353_nd115cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15353_nd115cp.rtf",
+      "path": "raw/vanban/14859/15353_nd115cp.rtf",
+      "sha256": "a247549cbc86f24c63b73145ae53fad918ded8d5d0fda9dbb0459c3fdfb904f0",
+      "bytes": 48559,
+      "content_type": "text/rtf"
+    }
+  ]
+}

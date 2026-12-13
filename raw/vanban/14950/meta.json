@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14950",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14950&classid=1",
+  "fetched_at": "2026-12-13T19:05:27.900050296Z",
+  "page_sha256": "a8ccc50fac64ab2fee7c6c2e401ab53163e260f93827e27c1d537991c59ca6b6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "135/2005/NĐ-CP",
+    "Trích yếu": "Nghị định giao khoán đất nông nghiệp, đất rừng sản xuất và đất có mặt nước nuôi trồng thuỷ sản trong các nông trường quốc doanh, lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "15451_nd135cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15451_nd135cp.rtf",
+      "path": "raw/vanban/14950/15451_nd135cp.rtf",
+      "sha256": "0b29b80c0f4418a5f1031eb648f8672c2c3b993d889780ef3812d6e1947d19ae",
+      "bytes": 129443,
+      "content_type": "text/rtf"
+    }
+  ]
+}

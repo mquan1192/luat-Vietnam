@@ -443,8 +443,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XỬ Lí TÀI SẢN, QUẢN Lí VÀ THƯƠNG MẠI HỂA KẾT QUẢ",
+        "NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
+      ]
     },
     {
       "kind": "dieu",

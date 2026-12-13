@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15100",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15100&classid=1",
+  "fetched_at": "2026-12-13T19:04:21.406566577Z",
+  "page_sha256": "7e5e662e9e07b7b7826dd108797f4985d4bc035e9766f3862aa82621d3ce68da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "03/2005/ND-CP",
+    "Trích yếu": "Nghị định quy định mức lương tối thiểu đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15613_nd3cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15613_nd3cp.rtf",
+      "path": "raw/vanban/15100/15613_nd3cp.rtf",
+      "sha256": "87faeb800328e8bd95edd3cc52a590c8c31711bc52a751c455c0f88cb62ad80d",
+      "bytes": 12439,
+      "content_type": "text/rtf"
+    }
+  ]
+}

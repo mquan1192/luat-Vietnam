@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2780",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2780&classid=1",
+  "fetched_at": "2026-12-13T19:34:16.764106997Z",
+  "page_sha256": "179691f05f6985097f4a0b6153aa3c50f86c27a7b3f857b32472aad9663d8b90",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "98/CP",
+    "Trích yếu": "Nghị định quy định việc thi hành Pháp lệnh khai thác và bảo vệ công trình thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "2780_nd98cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2780_nd98cp.rtf",
+      "path": "raw/vanban/2780/2780_nd98cp.rtf",
+      "sha256": "a99960233ad4c759dd5e8f0ac4b47877755352422ba972a8e98badf1eabcef0b",
+      "bytes": 38352,
+      "content_type": "text/rtf"
+    }
+  ]
+}

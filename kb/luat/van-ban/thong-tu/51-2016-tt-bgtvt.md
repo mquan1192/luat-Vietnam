@@ -408,7 +408,7 @@ CỤC TRƯỞNG
 
 (Ký tên, đóng dấu) Số:
 
-Phụ lục 3 BÁO CÁO THỰC TẬP NGHIỆP VỤ ĐĂNG KIỂM VIÊN (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BÁO CÁO THỰC TẬP NGHIỆP VỤ ĐĂNG KIỂM VIÊN XE CƠ GIỚI (Báo cáo hàng tháng) Họ và tên:
+Phụ lục 3 BÁO CÁO THỰC TẬP NGHIỆP VỤ ĐĂNG KIỂM VIẤN (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BÁO CÁO THỰC TẬP NGHIỆP VỤ ĐĂNG KIỂM VIẤN XE CƠ GIỚI (Bỏo cỏo hàng thỏng) Họ và tờn:
 
 Đơn vị đăng kiểm thực tập:
 
@@ -626,7 +626,7 @@ TT
 
 II. Dụng cụ kiểm tra Ghi chú
 
-Phụ lục 6 MẪU BIÊN BẢN KIỂM TRA ĐÁNH GIÁ MẶT BẰNG ĐƠN VỊ, XƯỞNG KIỂM ĐỊNH, THIẾT BỊ THÔNG TIN LƯU TRỮ TRUYỀN SỐ LIỆU VÀ TRANG THIẾT BỊ KHÁC (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA ĐÁNH GIÁ Mặt bằng đơn vị, xưởng kiểm định, thiết bị thông tin lưu trữ truyền số liệu và trang thiết bị khác Được sự ủy quyền và phân công nhiệm vụ của Ông Trưởng đoàn đánh giá, hôm nay, ngày..... tháng...... năm......., tại đơn vị đăng kiểm XCG mã số......., Chúng tôi gồm:
+Phụ lục 6 MẪU BIẤN BẢN KIỂM TRA ĐÁNH GIÁ MẶT BẰNG ĐƠN VỊ, XƯỞNG KIỂM ĐỊNH, THIẾT BỊ THỄNG TIN LƯU TRỮ TRUYỀN SỐ LIỆU VÀ TRANG THIẾT BỊ KHÁC (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA ĐÁNH GIÁ Mặt bằng đơn vị, xưởng kiểm định, thiết bị thụng tin lưu trữ truyền số liệu và trang thiết bị khỏc Được sự ủy quyền và phõn cụng nhiệm vụ của ễng Trưởng đoàn đánh giỏ, hụm nay, ngày..... thỏng...... năm......., tại đơn vị đăng kiểm XCG mó số......., Chỳng tụi gồm:
 
 1. Ông:........................................................., Phòng Kiểm định XCG;
 
@@ -728,7 +728,7 @@ Biên bản đã được thông qua và lập thành 02 bản, một bản lưu
 
 (2): Áp dụng đối với các đơn vị đã hoạt động sau 18 tháng
 
-Phụ lục 7 MẪU BIÊN BẢN KIỂM TRA, ĐÁNH GIÁ THIẾT BỊ KIỂM TRA, DỤNG CỤ KIỂM TRA (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA, ĐÁNH GIÁ Thiết bị, dụng cụ kiểm tra Được sự ủy quyền và phân công nhiệm vụ của Ông Trưởng đoàn đánh giá, hôm nay, ngày.....
+Phụ lục 7 MẪU BIẤN BẢN KIỂM TRA, ĐÁNH GIÁ THIẾT BỊ KIỂM TRA, DỤNG CỤ KIỂM TRA (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA, ĐÁNH GIÁ Thiết bị, dụng cụ kiểm tra Được sự ủy quyền và phõn cụng nhiệm vụ của ễng Trưởng đoàn đánh giỏ, hụm nay, ngày.....
 
 tháng..... năm...... ; tại đơn vị đăng kiểm xe cơ giới..........., chúng tôi gồm:
 
@@ -880,7 +880,7 @@ Biên bản đã được thông qua và lập thành 02 bản, một bản lưu
 
 Đơn vị Đăng kiểm/Tổ chức thành lập đơn vị đăng kiểm (Ký, đóng dấu) Ghi chú: (1): Ghi giá trị của nhà sản xuất quy định Người kiểm tra (Ký, ghi rõ họ tên)
 
-Phụ lục 8 MẪU BIÊN BẢN KIỂM TRA, ĐÁNH GIÁ NHÂN LỰC VÀ VIỆC THỰC HIỆN QUY TRÌNH KIỂM ĐỊNH (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA, ĐÁNH GIÁ Nhân lực và việc thực hiện quy trình kiểm định Được sự ủy quyền và phân công nhiệm vụ của Ông Trưởng đoàn đánh giá, hôm nay, ngày tháng năm tại đơn vị đăng kiểm mã số......., chúng tôi gồm:
+Phụ lục 8 MẪU BIẤN BẢN KIỂM TRA, ĐÁNH GIÁ NHÂN LỰC VÀ VIỆC THỰC HIỆN QUY TRÈNH KIỂM ĐỊNH (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA, ĐÁNH GIÁ Nhõn lực và việc thực hiện quy trỡnh kiểm định Được sự ủy quyền và phõn cụng nhiệm vụ của ễng Trưởng đoàn đánh giỏ, hụm nay, ngày thỏng năm tại đơn vị đăng kiểm mó số......., chỳng tụi gồm:
 
 I. Đoàn kiểm tra:
 
@@ -956,7 +956,7 @@ Biên bản đã được thông qua và lập thành 02 bản, một bản lưu
 
 Đơn vị Đăng kiểm/ Tổ chức thành lập đơn vị đăng kiểm (Ký, đóng dấu) Đăng kiểm viên (Ký, ghi rõ họ tên) Người kiểm tra (Ký, ghi rõ họ tên)
 
-Phụ lục 9 MẪU BIÊN BẢN KIỂM TRA ĐÁNH GIÁ HỒ SƠ VÀ DỮ LIỆU (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA ĐÁNH GIÁ Hồ sơ và dữ liệu Được sự ủy quyền và phân công nhiệm vụ của Ông Trưởng đoàn đánh giá, hôm nay, ngày...... tháng...... năm...... tại Đơn vị Đăng kiểm xe cơ giới........., chúng tôi gồm:
+Phụ lục 9 MẪU BIẤN BẢN KIỂM TRA ĐÁNH GIÁ HỒ SƠ VÀ DỮ LIỆU (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA ĐÁNH GIÁ Hồ sơ và dữ liệu Được sự ủy quyền và phõn cụng nhiệm vụ của ễng Trưởng đoàn đánh giỏ, hụm nay, ngày...... thỏng...... năm...... tại Đơn vị Đăng kiểm xe cơ giới........., chỳng tụi gồm:
 
 1. Ông:................................................ Phòng Kiểm định XCG.
 
@@ -998,7 +998,7 @@ Biên bản đã được thông qua và lập thành 02 bản, một bản lưu
 
 Đơn vị Đăng kiểm/Tổ chức thành lập đơn vị đăng kiểm (Ký tên, đóng dấu) Người kiểm tra (Ký, ghi rõ họ tên)
 
-Phụ lục 10 MẪU BIÊN BẢN ĐÁNH GIÁ SỔ THEO DÕI, CHẾ ĐỘ BÁO CÁO VÀ QUẢN LÝ SỬ DỤNG ẤN CHỈ KIỂM ĐỊNH (Ban hành kèm theo Thông tư số 51/2016/TT-BGTVT ngày 30 tháng 12 năm 2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN ĐÁNH GIÁ Sổ theo dõi, chế độ báo cáo và quản lý, sử dụng ấn chỉ kiểm định Được sự ủy quyền và phân công nhiệm vụ của Ông Trưởng đoàn đánh giá, hôm nay, ngày...... tháng...... năm........., tại Đơn vị đăng kiểm XCG mã số............, chúng tôi gồm:
+Phụ lục 10 MẪU BIẤN BẢN ĐÁNH GIÁ SỔ THEO DẾI, CHẾ ĐỘ BÁO CÁO VÀ QUẢN Lí SỬ DỤNG ẤN CHỈ KIỂM ĐỊNH (Ban hành kốm theo Thụng tư số 51/2016/TT-BGTVT ngày 30 thỏng 12 năm 2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN ĐÁNH GIÁ Sổ theo dừi, chế độ bỏo cỏo và quản lý, sử dụng ấn chỉ kiểm định Được sự ủy quyền và phõn cụng nhiệm vụ của ễng Trưởng đoàn đánh giỏ, hụm nay, ngày...... thỏng...... năm........., tại Đơn vị đăng kiểm XCG mó số............, chỳng tụi gồm:
 
 1. Ông:......................................................, Phòng Kiểm định XCG.
 

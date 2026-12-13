@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15063",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15063&classid=1",
+  "fetched_at": "2026-12-13T19:04:44.707110414Z",
+  "page_sha256": "c074df2dcdaacc1d4efea838cb0572c1e609fb30343bf4a780d86bcaa8ee4489",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "155/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về việc xác định trị giá hải quan đối với hàng hoá xuất khẩu, nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "15575_nd155cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15575_nd155cp.rtf",
+      "path": "raw/vanban/15063/15575_nd155cp.rtf",
+      "sha256": "47d15be433138382a465a4326cb1ce9daf28318aa28232447cf61257c0995f26",
+      "bytes": 75483,
+      "content_type": "text/rtf"
+    }
+  ]
+}

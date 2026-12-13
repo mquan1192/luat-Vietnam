@@ -974,7 +974,9 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "THEO DÕI, ĐÔN ĐỐC, KIỂM TRA VIỆC THỰC HIỆN KẾT LUẬN THANH TRA, QUYẾT ĐỊNH XỬ LÝ VỀ THANH TRA"
+      "noi_dung": [
+        "THEO DẾI, ĐÔN ĐỐC, KIỂM TRA VIỆC THỰC HIỆN KẾT LUẬN THANH TRA, QUYẾT ĐỊNH XỬ Lí VỀ THANH TRA"
+      ]
     },
     {
       "kind": "dieu",

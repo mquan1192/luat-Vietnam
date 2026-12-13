@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11587",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11587&classid=1",
+  "fetched_at": "2026-12-13T19:23:58.895363411Z",
+  "page_sha256": "f0703c1e76bed2ca73eb977c0a9eb621d1b4bd24e4c62f794b5129e480c86fe7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn thuộc các huyện Tân Yên và Việt Yên, tỉnh Bắc Giang"
+  },
+  "files": [
+    {
+      "name": "11870_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11870_nd16cp.rtf",
+      "path": "raw/vanban/11587/11870_nd16cp.rtf",
+      "sha256": "34181c2c8cce262fdc86a4779c6499402fb03f055a5f28962cef94dde3428d75",
+      "bytes": 11033,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3156",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3156&classid=1",
+  "fetched_at": "2026-12-13T19:33:39.089787355Z",
+  "page_sha256": "6925b4b650b47d42a5edaee081ffe34b8d1a555f70eb85ce483db080697a9e4e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "50/CP",
+    "Trích yếu": "Nghị định về thành lập, tổ chức lại, giải thể và phá sản doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "3156_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3156_nd50cp.rtf",
+      "path": "raw/vanban/3156/3156_nd50cp.rtf",
+      "sha256": "70f71afd611fd8c397f41c31455b32c731d7bd6b5caaeb0e764685d7c5b020f6",
+      "bytes": 86101,
+      "content_type": "text/rtf"
+    }
+  ]
+}

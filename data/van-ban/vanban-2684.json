@@ -1,0 +1,78 @@
+{
+  "id": "vanban-2684",
+  "so_ky_hieu": "53/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-08-07",
+  "trich_yeu": "Nghị định về cơ cấu tổ chức của Tổng cục Du lịch",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2684&classid=1",
+    "fetched_at": "2026-12-13T19:34:38.879650607Z",
+    "page_sha256": "ab9e45954cf9c50ff90edfe25062822bf319de08ca7c558163998321650c7d9f",
+    "files": [
+      {
+        "name": "2684_nd53cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2684_nd53cp.rtf",
+        "path": "raw/vanban/2684/2684_nd53cp.rtf",
+        "sha256": "8ebb3fd7cf510716d2dccb872407be0bac113d4c44cd817bccd8496723a2375a",
+        "bytes": 7122,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/53-cp-1995.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ: 53/CP NGÀY 7 THÁNG 8 NĂM 1995",
+        "VỀ CƠ CẤU TỔ CHỨC CỦA TỔNG CỤC DU LỊCH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 20/CP ngày 27 tháng 12 năm 1992 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Du lịch.",
+        "Xét đề nghị của Tổng cục trưởng Tổng cục Du lịch và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ.",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay quy định cơ cấu tổ chức của Tổng cục Du lịch như sau:",
+        "a. Các tổ chức giúp Tổng cục trưởng thực hiện chức năng quản lý Nhà nước:",
+        "- Vụ Kế hoạch và đầu tư,",
+        "- Vụ lữ hành,",
+        "- Vụ Khách sạn,",
+        "- Vụ Hợp tác quốc tế,",
+        "- Vụ Tổ chức - cán bộ,",
+        "- Thanh tra Tổng cục,",
+        "- Văn phòng Tổng cục (có đại diện tại thành phố Hồ Chí Minh và Thành phố Đà Nẵng).",
+        "b. Các tổ chức sự nghiệp trực thuộc Tổng cục:",
+        "- Viện nghiên cứu phát triển du lịch.",
+        "- Trung tâm công nghệ thông tin du lịch.",
+        "- Tạp chí du lịch.",
+        "Các trường nghiệp vụ du lịch ở Hà Nội và Vũng Tàu do Tổng cục trưởng Tổng cục Du lịch quyết định (sau khi có sự nhất trí của Bộ trưởng, Trưởng ban Tổ chức-Cán bộ Chính phủ và Bộ trưởng Bộ Giáo dục và Đào Tạo) trên cơ sở trường Du lịch Việt Nam và trường Du lịch dịch vụ dầu khí Vũng Tàu hiện có.",
+        "Chức năng, nhiệm vụ, cơ cấu tổ chức của các đơn vị nói tại Điều 1 do Tổng cục trưởng Tổng cục Du lịch quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực từ ngày ký ban hành. Các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Tổng cục trưởng Tổng cục Du lịch, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ tướng cơ quan quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

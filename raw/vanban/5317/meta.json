@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5317",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5317&classid=1",
+  "fetched_at": "2026-12-13T19:31:24.968715519Z",
+  "page_sha256": "39f5be31585a1d08c25a20d80069db7959feec04e8951a7e74851508e1c6ff81",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết việc thi hành Pháp lệnh An toàn và Kiểm soát bức xạ"
+  },
+  "files": [
+    {
+      "name": "5336_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5336_nd50cp.rtf",
+      "path": "raw/vanban/5317/5336_nd50cp.rtf",
+      "sha256": "ee9ed51091764b1fd6558b032e9b374cb409cabdc6315dc44f96883b87cad7e7",
+      "bytes": 85950,
+      "content_type": "text/rtf"
+    }
+  ]
+}

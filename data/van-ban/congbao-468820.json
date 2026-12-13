@@ -311,7 +311,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THÀNH VIÊN GIAO DỊCH CÁC-BON, THÀNH VIÊN LƯU KÝ CÁC-BON, NGÂN HÀNG THANH TOÁN"
+      "noi_dung": [
+        "THÀNH VIẤN GIAO DỊCH CÁC-BON, THÀNH VIẤN LƯU Kí",
+        "CÁC-BON, NGÂN HÀNG THANH TOÁN"
+      ]
     },
     {
       "kind": "dieu",

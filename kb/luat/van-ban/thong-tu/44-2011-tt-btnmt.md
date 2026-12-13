@@ -34,7 +34,7 @@ fetched_at: 2026-12-13T15:37:47.152349133+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -302,7 +302,7 @@ Phụ lục 1. LỰA CHỌN CHẤT THẢI NGUY HẠI ĐỂ ĐỒNG XỬ LÝ TRON
 
 chất thải gây nổ; chất thải phóng xạ; và chất thải khác không rõ thành phần hoặc chưa được xác định, phân loại (kể cả chất thải thông thường).
 
-Phụ lục 2. YÊU CẦU ĐỐI VỚI CHẤT THẢI NGUY HẠI TRƯỚC KHI NẠP VÀO ĐỒNG XỬ LÝ TRONG LÒ NUNG XI MĂNG (Kèm theo QCVN 41: 2011/BTNMT - Quy chuẩn kỹ thuật quốc gia về đồng xử lý chất thải nguy hại trong lò nung xi măng) Trừ khi được vận hành thử nghiệm riêng và cơ quan cấp phép xem xét, cấp phép cụ thể theo từng trường hợp, CTNH trước khi nạp vào đồng xử lý trong lò nung xi măng phải đáp ứng hoặc phải được tiền xử lý để đáp ứng yêu cầu về thành phần và tính chất như sau:
+Phụ lục 2. YẤU CẦU ĐỐI VỚI CHẤT THẢI NGUY HẠI TRƯỚC KHI NẠP VÀO ĐỒNG XỬ Lí TRONG Lề NUNG XI MĂNG (Kốm theo QCVN 41: 2011/BTNMT - Quy chuẩn kỹ thuật quốc gia về đồng xử lý chất thải nguy hại trong lũ nung xi măng) Trừ khi được vận hành thử nghiệm riờng và cơ quan cấp phộp xem xột, cấp phộp cụ thể theo từng trường hợp, CTNH trước khi nạp vào đồng xử lý trong lũ nung xi măng phải đáp ứng hoặc phải được tiền xử lý để đáp ứng yờu cầu về thành phần và tớnh chất như sau:
 
 Các thông số pH Cl S F PCB As Cr Cu Hg Pb Sb TI Zn Đơn vị Giới hạn
 

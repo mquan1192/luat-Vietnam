@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12179",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12179&classid=1",
+  "fetched_at": "2026-12-13T19:20:36.299762975Z",
+  "page_sha256": "198bf2550c8f2c75829c874f92d34ac48e691c718b3632c54115e46a49ae077d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "96/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12495_nd96cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12495_nd96cp.rtf",
+      "path": "raw/vanban/12179/12495_nd96cp.rtf",
+      "sha256": "b948879ecc00111f8a7a61d46cbb3f084a4ebebc95d56025700857085b045e46",
+      "bytes": 18737,
+      "content_type": "text/rtf"
+    }
+  ]
+}

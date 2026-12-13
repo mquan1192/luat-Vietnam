@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14546",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14546&classid=1",
+  "fetched_at": "2026-12-13T19:07:34.184653353Z",
+  "page_sha256": "e3d6e1b8ca80e4fd0ad4ce9c507fd1851420a07a8c58bf9eded72752d06eebeb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "62/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Tuy Hoà, Sông Cầu và chia huyện Tuy Hoà thành huyện Đông Hoà và huyện Tây Hoà, tỉnh Phú Yên"
+  },
+  "files": [
+    {
+      "name": "14983_nd62cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14983_nd62cp.rtf",
+      "path": "raw/vanban/14546/14983_nd62cp.rtf",
+      "sha256": "37feb0cfc044da9be31d183614b12de52ee7c0ce0d332341d4f0564d9f6d8355",
+      "bytes": 11267,
+      "content_type": "text/rtf"
+    }
+  ]
+}

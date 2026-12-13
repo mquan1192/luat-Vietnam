@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14428",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14428&classid=1",
+  "fetched_at": "2026-12-13T19:08:29.336474443Z",
+  "page_sha256": "8f9e16e6bd209cb98037c4476115790b387f8e7bd62dc3d12cc1240afa7b508f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "37/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định thủ tục áp dụng các biện pháp cưỡng chế thi hành quyết định xử phạt vi phạm hành chính"
+  },
+  "files": [
+    {
+      "name": "14853_nd37cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14853_nd37cp.rtf",
+      "path": "raw/vanban/14428/14853_nd37cp.rtf",
+      "sha256": "72db647bfc50e68e6fac6657938474f7c4cc7392972e3ee1027516ea51ab0b8e",
+      "bytes": 104588,
+      "content_type": "text/rtf"
+    }
+  ]
+}

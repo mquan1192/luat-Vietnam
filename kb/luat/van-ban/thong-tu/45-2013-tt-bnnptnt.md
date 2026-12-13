@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T15:18:31.418458194+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
   - Điều 3. Nguyên tắc, điều kiện thực hiện
-- **Chương II. TRÌNH TỰ THỰC HIỆN NGUỒN VỐN SỰ NGHIỆP CÓ TÍNH CHẤT ĐẦU TƯ VÀ MUA SẮM TÀI SẢN, HÀNG HÓA, DỊCH VỤ NHẰM DUY TRÌ HOẠT ĐỘNG THƯỜNG XUYÊN**
+- **Chương II. TRÈNH TỰ THỰC HIỆN NGUỒN VỐN SỰ NGHIỆP Cể TÍNH CHẤT ĐẦU TƯ VÀ MUA SẮM TÀI SẢN, HÀNG HỂA, DỊCH VỤ NHẰM DUY TRÈ HOẠT ĐỘNG THƯỜNG XUYẤN**
 - **Mục 1. LẬP KẾ HOẠCH VÀ NGUỒN VỐN ĐẦU TƯ**
   - Điều 4. Lập và thẩm định kế hoạch sử dụng kinh phí
   - Điều 5. Nguồn vốn để đầu tư, mua sắm tài sản nhà nước
@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T15:18:31.418458194+00:00
   - Điều 10. Điều chỉnh Báo cáo kinh tế - kỹ thuật xây dựng công trình
   - Điều 11. Quản lý chất lượng công trình xây dựng và nghiệm thu
   - Điều 12. Quyết toán vốn sự nghiệp có tính chất đầu tư
-- **Mục 3. TRÌNH TỰ MUA SẮM TÀI SẢN, HÀNG HÓA, DỊCH VỤ NHẰM DUY TRÌ HOẠT ĐỘNG THƯỜNG XUYÊN**
+- **Mục 3. TRÈNH TỰ MUA SẮM TÀI SẢN, HÀNG HỂA, DỊCH VỤ NHẰM DUY TRÈ HOẠT ĐỘNG THƯỜNG XUYẤN**
   - Điều 13. Thẩm quyền phê duyệt danh mục và giá trị mua sắm tài sản, hàng hóa, dịch vụ nhằm duy trì hoạt động thường xuyên
   - Điều 14. Công tác đấu thầu
   - Điều 15. Điều chỉnh danh mục và giá trị mua sắm tài sản, hàng hóa, dịch vụ
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T15:18:31.418458194+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -129,7 +129,7 @@ _45/2013/TT-BNNPTNT · Chương I_
 
 6. Tài sản nhà nước tại các cơ quan, đơn vị được xử lý theo nguyên tắc cấp nào quyết định đầu tư xây dựng, mua sắm, sửa chữa thì cấp đó quyết định việc xử lý tài sản.
 
-### Chương II. TRÌNH TỰ THỰC HIỆN NGUỒN VỐN SỰ NGHIỆP CÓ TÍNH CHẤT ĐẦU TƯ VÀ MUA SẮM TÀI SẢN, HÀNG HÓA, DỊCH VỤ NHẰM DUY TRÌ HOẠT ĐỘNG THƯỜNG XUYÊN
+### Chương II. TRÈNH TỰ THỰC HIỆN NGUỒN VỐN SỰ NGHIỆP Cể TÍNH CHẤT ĐẦU TƯ VÀ MUA SẮM TÀI SẢN, HÀNG HỂA, DỊCH VỤ NHẰM DUY TRÈ HOẠT ĐỘNG THƯỜNG XUYẤN
 
 #### Mục 1. LẬP KẾ HOẠCH VÀ NGUỒN VỐN ĐẦU TƯ
 
@@ -261,7 +261,7 @@ a) Tổng cục trưởng các Tổng cục thẩm tra, phê duyệt quyết to�
 
 b) Vụ trưởng Vụ Tài chính thẩm tra, phê duyệt quyết toán cho tất cả các đơn vị dự toán thuộc và trực thuộc Bộ (trừ các đơn vị dự toán trực thuộc Tổng cục).
 
-#### Mục 3. TRÌNH TỰ MUA SẮM TÀI SẢN, HÀNG HÓA, DỊCH VỤ NHẰM DUY TRÌ HOẠT ĐỘNG THƯỜNG XUYÊN
+#### Mục 3. TRÈNH TỰ MUA SẮM TÀI SẢN, HÀNG HỂA, DỊCH VỤ NHẰM DUY TRÈ HOẠT ĐỘNG THƯỜNG XUYẤN
 
 ##### Điều 13. Thẩm quyền phê duyệt danh mục và giá trị mua sắm tài sản, hàng hóa, dịch vụ nhằm duy trì hoạt động thường xuyên
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12709",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12709&classid=1",
+  "fetched_at": "2026-12-13T19:15:07.947986418Z",
+  "page_sha256": "2e452cf2329eb4ce2a7d10e79c9a735e12db22dd09b00d0242b74a69c0172746",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "86/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân TP Cần Thơ nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13038_nd86cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13038_nd86cp.rtf",
+      "path": "raw/vanban/12709/13038_nd86cp.rtf",
+      "sha256": "ac365d02878567e619307fa50adab7e92cfd7c02f121a39e85ffb5cc5fe2cc39",
+      "bytes": 30117,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3243",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3243&classid=1",
+  "fetched_at": "2026-12-13T19:33:03.477304550Z",
+  "page_sha256": "b42ae33a4da5f0c2f51fad19bc7f9cd5480c471790e047719bd6049bea958575",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "86/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế bán đấu giá tài sản"
+  },
+  "files": [
+    {
+      "name": "3243_nd86cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3243_nd86cp.rtf",
+      "path": "raw/vanban/3243/3243_nd86cp.rtf",
+      "sha256": "5c5b6f46d6112ebb280fe7e34f3d1d45fe21904af0490e921c9804d3669ca8d0",
+      "bytes": 45602,
+      "content_type": "text/rtf"
+    }
+  ]
+}

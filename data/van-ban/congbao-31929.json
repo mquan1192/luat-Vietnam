@@ -77,8 +77,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THƯ VIỆN CÔNG LẬP CÓ VAI TRÒ QUAN TRỌNG ĐƯỢC NHÀ NƯỚC ƯU TIÊN ĐẦU TƯ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "THƯ VIỆN CỄNG LẬP Cể VAI TRỀ QUAN TRỌNG",
+        "ĐƯỢC NHÀ NƯỚC ƯU TIÊN ĐẦU TƯ"
+      ]
     },
     {
       "kind": "dieu",

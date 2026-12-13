@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2741",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2741&classid=1",
+  "fetched_at": "2026-12-13T19:34:18.971753155Z",
+  "page_sha256": "7c4a0ae4a8ab484644f0bb0a41809124d9e929f4386451248c77f536758b2aab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "97/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế tiêu thụ đặc biệt và các luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "2741_nd97cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2741_nd97cp.rtf",
+      "path": "raw/vanban/2741/2741_nd97cp.rtf",
+      "sha256": "b7d1bf3a0b4e24d8020f37cb89165cf9eed126add6559a18fde6a201af71b673",
+      "bytes": 35425,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T13:51:40.777147304+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1271,7 +1271,7 @@ BỘ TRƯỞNG
 
 Cao Đức Phát
 
-Phụ lục 01 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+Phụ lục 01 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1293,7 +1293,7 @@ Tên tiếng Việt Tên khoa học Quản đồng Caretta caretta Rùa hộp ba
 
 Ghi chú: Trong Danh mục này, tên gọi chính thức của loài là tên khoa học (Latin). Tên phổ thông tiếng Việt chỉ có giá trị tham khảo.
 
-Phụ lục 02 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+Phụ lục 02 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1305,7 +1305,7 @@ DANH MỤC NHỮNG LOÀI THỦY SẢN XUẤT KHẨU CÓ ĐIỀU KIỆN
 
 500g/con trở lên Cá cam (cá cam sọc đen) Seriola nigrofasciata 200mm trở lên 10 Cá măng biển Chanos chanos 500g/con trở lên 11 Cá mú vàng nước ngọt Maccullochella peelii peelii 400g/con trở lên 12 Cá ba sa Pangasius bocourti Không còn sống 13 Cá tra Pangasianodon hypophthalmus Không còn sống 14 Cá chình nhọn Anguilla borneensis Được nuôi 15 Cá chình hoa Anguilla marmorata Được nuôi 16 Cá chình mun Anguilla bicolor Được nuôi 17 Cá chình Nhật Anguilla japonica Được nuôi 18 Ếch đồng Rana rugulosa Được nuôi 19 Cua biển Scylla serrata 200g/con trở lên Ghi chú: Trong Danh mục này, tên gọi chính thức của loài là tên khoa học (Latin). Tên phổ thông tiếng Việt chỉ có giá trị tham khảo.
 
-Phụ lục 03 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+Phụ lục 03 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1315,13 +1315,13 @@ DANH MỤC GIỐNG THỦY SẢN NHẬP KHẨU CÓ ĐIỀU KIỆN
 
 (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ Nông nghiệp và Phát triển nông thôn) TT Tên tiếng Việt Tên khoa học Cá tầm Nga Cá tầm Xi bê ri Cá tầm Sterlet Acipenser gueldenstaedti Acipenser baerii Acipenser ruthenus Cá tầm Beluga Huso huso Ốc vòi voi Cua huỳnh đế Tôm hùm Canada/ Tôm hùm Mỹ Sò điệp Hầu Phương đông/ Hầu Mỹ Hầu Thái Bình Dương Vẹm xanh Cua Dungeness Cua tuyết Ốc biển Đại Tây Dương Trai Địa Trung Hải Sò Manila Điều kiện Có nguồn gốc theo quy định của CITES và có giấy xác nhận chất lượng của Tổng cục Thủy sản Panopea generosa/Panopea abrupta Ranina ranina Homarus americanus Patinopecten yessoensis Crassostrea virginica Crassostrea gigas Mytilus edulis Cancer magister Chionoecetes opilio Không nhiễm dư lượng kháng sinh cấm và có giấy xác nhận chất lượng của Tổng cục Thủy sản Buccinum undatum Mytilus galloprovincialis Venerupis philippinarum Ghi chú: Trong Danh mục này, tên gọi chính thức của loài là tên khoa học (Latin). Tên phổ thông tiếng Việt chỉ có giá trị tham khảo.
 
-Phụ lục 04 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+Phụ lục 04 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-DANH MỤC SẢN PHẨM XỬ LÝ, CẢI TẠO MÔI TRƯỜNG DÙNG TRONG NUÔI TRỒNG THỦY SẢN NHẬP KHẨU CÓ ĐIỀU KIỆN
+DANH MỤC SẢN PHẨM XỬ Lí, CẢI TẠO MỄI TRƯỜNG DÙNG TRONG NUỄI TRỒNG THỦY SẢN NHẬP KHẨU Cể ĐIỀU KIỆN
 
 (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ Nông nghiệp và Phát triển nông thôn) Tất cả các mặt hàng năm trong Danh mục này khi nhập khẩu phải đáp ứng đủ các điều kiện sau:
 
@@ -1345,7 +1345,7 @@ BKC
 
 Benzalkonium Chloride hay alkyl dimethyl benzyl ammonium chloride ≥ 50% Các hợp chất Iodine Nồng độ Iodine ≥ 10% Protectol GDA Glutaraldehyde ≥ 50% Chất diệt cá tạp: Cây bã trà (Tea seed meal) Saponin ≥ 12%, chỉ dẫn đảm bảo an toàn cho người sử dụng Nguyên liệu khác để sản xuất sản phẩm xử lý, cải tạo môi trường nuôi trồng thủy sản đang được phép lưu hành Có ngành nghề sản xuất sản phẩm xử lý, cải tạo môi trường hoặc có Hợp đồng bán cho nhà sản xuất có ngành nghề sản xuất sản phẩm xử lý, cải tạo môi trường trong nuôi trồng thủy sản
 
-Phụ lục 05 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+Phụ lục 05 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1453,7 +1453,7 @@ Chúng tôi xin cam đoan các loại thuốc nhập khẩu được sử dụng
 
 ..........., ngày........ tháng......năm.....
 
-Giám đốc (Ký tên, đóng dấu) Mẫu số 02/BVTV: GIẤY PHÉP NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT
+Giỏm đốc (Ký tờn, đóng dấu) Mẫu số 02/BVTV: GIẤY PHẪP NHẬP KHẨU THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1515,7 +1515,7 @@ BÁO CÁO TÌNH HÌNH NHẬP KHẨU/SỬ DỤNG METHYL BROMIDE
 
 (6 tháng đầu năm 20..../hoặc năm 20....) Kính gửi: Cục Bảo vệ thực vật (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) Ghi chú Mẫu số 03/BVTV: BÁO CÁO TÌNH HÌNH NHẬP KHẨU/SỬ DỤNG METHYL BROMIDE Tổ chức khử trùng:..............................
 
-Tổng Tổng lượng MB sử dụng (kg) Loại nông sản Tổng Khối Khối lượng lượng nông sản MB (kg) (tấn) Khử trùng nông sản xuất khẩu Tổng Thể tích (m3) Tổng Khối lượng MB (kg) Thực hiện TCQT số 15 II. Chi tiết sử dụng methyl bromide Loại hàng hóa Tổng Khối lượng hàng được xử lý (tấn) Lý do xử lý Tổng Khối lượng MB (kg) Khử trùng hàng nhập khẩu Tên ứng dụng Tổng Khối lượng được xử lý (tấn) Tổng Khối lượng MB (kg) Các ứng dụng khác Mẫu số 04/BVTV: ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP KIỂM DỊCH THỰC VẬT NHẬP KHẨU (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP KIỂM DỊCH THỰC VẬT NHẬP KHẨU Số:..........................
+Tổng Tổng lượng MB sử dụng (kg) Loại nụng sản Tổng Khối Khối lượng lượng nụng sản MB (kg) (tấn) Khử trựng nụng sản xuất khẩu Tổng Thể tớch (m3) Tổng Khối lượng MB (kg) Thực hiện TCQT số 15 II. Chi tiết sử dụng methyl bromide Loại hàng húa Tổng Khối lượng hàng được xử lý (tấn) Lý do xử lý Tổng Khối lượng MB (kg) Khử trựng hàng nhập khẩu Tờn ứng dụng Tổng Khối lượng được xử lý (tấn) Tổng Khối lượng MB (kg) Cỏc ứng dụng khỏc Mẫu số 04/BVTV: ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP KIỂM DỊCH THỰC VẬT NHẬP KHẨU (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP KIỂM DỊCH THỰC VẬT NHẬP KHẨU Số:..........................
 
 Kính gửi: ..........................................................................................
 
@@ -1553,7 +1553,7 @@ Hồ sơ kèm theo: ............................................................
 
 Vào sổ số:...... ngày ___/___/____ Cán bộ nhận đơn (Ký tên) ......., ngày....... tháng...... năm.....
 
-Đại diện cơ quan (Ký tên) Mẫu số 05/BVTV: GIẤY PHÉP KIỂM DỊCH THỰC VẬT NHẬP KHẨU (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT SỐ:........ /BVTV-KD
+Đại diện cơ quan (Ký tờn) Mẫu số 05/BVTV: GIẤY PHẪP KIỂM DỊCH THỰC VẬT NHẬP KHẨU (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT SỐ:........ /BVTV-KD
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1655,9 +1655,9 @@ CỤC TRƯỞNG
 
 - Một bản lưu tại Cục Bảo vệ thực vật.
 
-2. Cơ quan KDTV nơi nhận phải tiến hành thống kê nghiêm ngặt những Giấy phép KDTV nhập khẩu nhận được Mẫu số 01/CN: ĐƠN ĐĂNG KÝ XUẤT KHẨU (HOẶC NHẬP KHẨU) NGUỒN GEN VẬT NUÔI QUÝ HIẾM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày ......... tháng.......... năm...........
+2. Cơ quan KDTV nơi nhận phải tiến hành thống kờ nghiờm ngặt những Giấy phộp KDTV nhập khẩu nhận được Mẫu số 01/CN: ĐƠN ĐĂNG Kí XUẤT KHẨU (HOẶC NHẬP KHẨU) NGUỒN GEN VẬT NUỄI QUÍ HIẾM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ............, ngày ......... thỏng.......... năm...........
 
-ĐƠN ĐĂNG KÝ XUẤT KHẨU (HOẶC NHẬP KHẨU) NGUỒN GEN VẬT NUÔI QUÝ HIẾM
+ĐƠN ĐĂNG Kí XUẤT KHẨU (HOẶC NHẬP KHẨU) NGUỒN GEN VẬT NUỄI QUÍ HIẾM
 
 Kính gửi: Cục Chăn nuôi - Bộ Nông nghiệp và Phát triển nông thôn
 
@@ -1681,7 +1681,7 @@ b) Đối với đơn đăng ký nhập khẩu..................................
 
 Kính đề nghị Bộ xem xét giải quyết./.
 
-Thương nhân xuất khẩu/nhập khẩu (Họ tên, chữ ký và đóng dấu) Mẫu số 02/CN: LÝ LỊCH NGUỒN GEN VẬT NUÔI QUÝ HIẾM ĐỀ NGHỊ XUẤT KHẨU (HOẶC NHẬP KHẨU) (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) Lý lịch nguồn gen vật nuôi quý hiếm đề nghị xuất khẩu (hoặc nhập khẩu) (Kèm theo Đơn đăng ký xuất khẩu (hoặc nhập khẩu) nguồn gen vật nuôi quý hiếm ngày tháng năm )
+Thương nhõn xuất khẩu/nhập khẩu (Họ tờn, chữ ký và đóng dấu) Mẫu số 02/CN: Lí LỊCH NGUỒN GEN VẬT NUỄI QUÍ HIẾM ĐỀ NGHỊ XUẤT KHẨU (HOẶC NHẬP KHẨU) (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) Lý lịch nguồn gen vật nuụi quý hiếm đề nghị xuất khẩu (hoặc nhập khẩu) (Kốm theo Đơn đăng ký xuất khẩu (hoặc nhập khẩu) nguồn gen vật nuụi quý hiếm ngày thỏng năm )
 
 TT ...
 
@@ -1739,7 +1739,7 @@ Thời gian nhập khẩu: .....................................................
 
 Cảng nhập khẩu: ...................................................................................................
 
-Thương nhân nhập khẩu (Họ tên, chữ ký và đóng dấu) Mẫu số 05/CN: ĐƠN ĐĂNG KÝ NHẬP KHẨU MÔI TRƯỜNG PHA LOÃNG, BẢO TỒN TINH (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày......... tháng......... năm...........
+Thương nhõn nhập khẩu (Họ tờn, chữ ký và đóng dấu) Mẫu số 05/CN: ĐƠN ĐĂNG Kí NHẬP KHẨU MỄI TRƯỜNG PHA LOÃNG, BẢO TỒN TINH (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ............, ngày......... thỏng......... năm...........
 
 ĐƠN ĐĂNG KÝ NHẬP KHẨU MÔI TRƯỜNG PHA LOÃNG, BẢO TỒN TINH...
 
@@ -1845,7 +1845,7 @@ Tên mẫu thức Khối ăn chăn nuôi lượng* Bản chất, Quy cách Hãng
 
 Doanh nghiệp cam kết thực hiện đầy đủ các quy định của pháp luật hiện hành có liên quan về thức ăn chăn nuôi.
 
-Giám đốc (Họ tên, chữ ký và đóng dấu) Mẫu số 09/CN: VĂN BẢN CÔNG NHẬN THỨC ĂN GIA SÚC, GIA CẦM ĐỦ ĐIỀU KIỆN NHẬP KHẨU LÀM MẪU GIỚI THIỆU HỘI CHỢ, TRIỂN LÃM/MẪU PHÂN TÍCH TẠI PHÒNG THỬ NGHIỆM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN Độc lập - Tự do - Hạnh phúc CỤC CHĂN NUÔI Hà Nội, ngày..... tháng...... năm 201...
+Giỏm đốc (Họ tờn, chữ ký và đóng dấu) Mẫu số 09/CN: VĂN BẢN CỄNG NHẬN THỨC ĂN GIA SÚC, GIA CẦM ĐỦ ĐIỀU KIỆN NHẬP KHẨU LÀM MẪU GIỚI THIỆU HỘI CHỢ, TRIỂN LÃM/MẪU PHÂN TÍCH TẠI PHỀNG THỬ NGHIỆM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN Độc lập - Tự do - Hạnh phỳc CỤC CHĂN NUỄI Hà Nội, ngày..... thỏng...... năm 201...
 
 Số /.........
 
@@ -1869,7 +1869,7 @@ Nơi nhận:
 
 - Lưu: VT, .....
 
-Mẫu số 10/CN: GIẤY ĐĂNG KÝ KIỂM TRA XÁC NHẬN CHẤT LƯỢNG (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc The Socialist Republic of Vietnam Independent - Freedom - Happiness GIẤY ĐĂNG KÝ KIỂM TRA XÁC NHẬN CHẤT LƯỢNG Registration for Quality Inspection of Feeds Số/No: ………………………………................….
+Mẫu số 10/CN: GIẤY ĐĂNG Kí KIỂM TRA XÁC NHẬN CHẤT LƯỢNG (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc The Socialist Republic of Vietnam Independent - Freedom - Happiness GIẤY ĐĂNG Kí KIỂM TRA XÁC NHẬN CHẤT LƯỢNG Registration for Quality Inspection of Feeds Số/No: ………………………………................….
 
 (Dành cho tổ chức, cá nhân đăng ký kiểm tra ghi) Số/No: ...............................................................
 
@@ -2135,7 +2135,7 @@ Cam kết thực hiện theo đúng các quy định của pháp luật có liê
 
 THỦ TRƯỞNG ĐƠN VỊ
 
-(Ký tên, ghi rõ họ tên, đóng dấu) Mẫu số 02/TS: GIẤY PHÉP XUẤT KHẨU THỦY SẢN (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN TỔNG CỤC THỦY SẢN
+(Ký tờn, ghi rừ họ tờn, đóng dấu) Mẫu số 02/TS: GIẤY PHẪP XUẤT KHẨU THỦY SẢN (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN TỔNG CỤC THỦY SẢN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2241,7 +2241,7 @@ Cam kết thực hiện theo đúng các quy định của pháp luật có liê
 
 THỦ TRƯỞNG ĐƠN VỊ
 
-(Ký tên, ghi rõ họ tên, đóng dấu) Mẫu số 04/TS: GIẤY PHÉP NHẬP KHẨU THỦY SẢN (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN TỔNG CỤC THỦY SẢN
+(Ký tờn, ghi rừ họ tờn, đóng dấu) Mẫu số 04/TS: GIẤY PHẪP NHẬP KHẨU THỦY SẢN (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN TỔNG CỤC THỦY SẢN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2325,7 +2325,7 @@ BẢN THUYẾT MINH ĐẶC TÍNH SINH HỌC
 
 ĐẠI DIỆN CƠ SỞ
 
-(Ký, ghi rõ họ tên và đóng dấu) Mẫu số 06/TS: KẾ HOẠCH QUẢN LÝ, GIÁM SÁT THỦY SẢN SỐNG NHẬP KHẨU DÙNG LÀM THỰC PHẨM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN TỔNG CỤC THỦY SẢN
+(Ký, ghi rừ họ tờn và đóng dấu) Mẫu số 06/TS: KẾ HOẠCH QUẢN Lí, GIÁM SÁT THỦY SẢN SỐNG NHẬP KHẨU DÙNG LÀM THỰC PHẨM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN TỔNG CỤC THỦY SẢN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2409,7 +2409,7 @@ Nơi nhận:
 
 TỔNG CỤC TRƯỞNG
 
-Mẫu số 07/TS: ĐƠN ĐĂNG KÝ NHẬP KHẨU ĐỂ KHẢO NGHIỆM/NGHIÊN CỨU (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) TÊN CƠ SỞ
+Mẫu số 07/TS: ĐƠN ĐĂNG Kí NHẬP KHẨU ĐỂ KHẢO NGHIỆM/NGHIÊN CỨU (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) TẤN CƠ SỞ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2511,7 +2511,7 @@ Nơi nhận:
 
 CHỦ CƠ SỞ
 
-(Họ và tên, chữ ký và đóng dấu) Mẫu số 09/TS: ĐƠN ĐĂNG KÝ NHẬP KHẨU ĐỂ LÀM MẪU PHÂN TÍCH TẠI PHÒNG THỬ NGHIỆM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) TÊN CƠ SỞ
+(Họ và tờn, chữ ký và đóng dấu) Mẫu số 09/TS: ĐƠN ĐĂNG Kí NHẬP KHẨU ĐỂ LÀM MẪU PHÂN TÍCH TẠI PHỀNG THỬ NGHIỆM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) TẤN CƠ SỞ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2559,13 +2559,13 @@ Nơi nhận:
 
 CHỦ CƠ SỞ
 
-(Họ và tên, chữ ký và đóng dấu) Mẫu số 10/TS: GIẤY PHÉP NHẬP KHẨU THỨC ĂN/..../SẢN PHẨM XỬ LÝ, CẢI TẠO MÔI TRƯỜNG NUÔI TRỒNG THỦY SẢN (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN TỔNG CỤC THỦY SẢN
+(Họ và tờn, chữ ký và đóng dấu) Mẫu số 10/TS: GIẤY PHẪP NHẬP KHẨU THỨC ĂN/..../SẢN PHẨM XỬ Lí, CẢI TẠO MỄI TRƯỜNG NUỄI TRỒNG THỦY SẢN (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN TỔNG CỤC THỦY SẢN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số:....../GPNK-TCTS Hà Nội, ngày..... tháng.... năm 20...
 
-GIẤY PHÉP NHẬP KHẨU THỨC ĂN/..../SẢN PHẨM XỬ LÝ, CẢI TẠO MÔI TRƯỜNG NUÔI TRỒNG THỦY SẢN
+GIẤY PHẪP NHẬP KHẨU THỨC ĂN/..../SẢN PHẨM XỬ Lí, CẢI TẠO MỄI TRƯỜNG NUỄI TRỒNG THỦY SẢN
 
 - Căn cứ Thông tư số.../2015/TT-BNNPTNT ngày.... tháng... năm.... về việc...
 
@@ -2623,7 +2623,7 @@ Hà Nội, ngày..... tháng.... năm 20...
 
 TỔNG CỤC TRƯỞNG
 
-(Họ và tên, chữ ký và đóng dấu) Mẫu số 01/TY: ĐƠN ĐĂNG KÝ NHẬP KHẨU THUỐC THÚ Y NGOÀI DANH MỤC THUỐC THÚ Y ĐƯỢC PHÉP LƯU HÀNH TẠI VIỆT NAM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) TÊN TỔ CHỨC, CÁ NHÂN Số:............ ĐKNK Tel:
+(Họ và tờn, chữ ký và đóng dấu) Mẫu số 01/TY: ĐƠN ĐĂNG Kí NHẬP KHẨU THUỐC THÚ Y NGOÀI DANH MỤC THUỐC THÚ Y ĐƯỢC PHẪP LƯU HÀNH TẠI VIỆT NAM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) TẤN TỔ CHỨC, CÁ NHÂN Số:............ ĐKNK Tel:
 
 Fax:
 
@@ -2665,7 +2665,7 @@ Tên sản phẩm Nhà sản xuất Nước sản Đơn vị Số lượng Thàn
 
 ĐẠI DIỆN TỔ CHỨC, CÁ NHÂN
 
-(Ký, ghi rõ họ tên và đóng dấu) Mẫu số 02/TY: ĐƠN ĐĂNG KÝ NHẬP KHẨU VẮC XIN, VI SINH VẬT ĐÃ CÓ TRONG DANH MỤC THUỐC THÚ Y ĐƯỢC PHÉP LƯU HÀNH TẠI VIỆT NAM (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) TÊN TỔ CHỨC, CÁ NHÂN Số:............ ĐKNK Tel:
+(Ký, ghi rừ họ tờn và đóng dấu) Mẫu số 02/TY: ĐƠN ĐĂNG Kí NHẬP KHẨU VẮC XIN, VI SINH VẬT ĐÃ Cể TRONG DANH MỤC THUỐC THÚ Y ĐƯỢC PHẪP LƯU HÀNH TẠI VIỆT NAM (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) TẤN TỔ CHỨC, CÁ NHÂN Số:............ ĐKNK Tel:
 
 Fax:
 
@@ -2931,7 +2931,7 @@ Làm lương thực, thực phẩm (Food) Làm dược liệu (Medical) Thức �
 
 Date, .............
 
-Thương nhân xin đăng ký (Ký tên, đóng dấu) Organization/individual of registration (Signed, Sealed) Mẫu số 05/TT: ĐƠN ĐĂNG KÝ NHẬP KHẨU PHÂN BÓN (Ban hành kèm theo Thông tư số 04/2015/TT-BNNPTNT ngày 12 tháng 02 năm 2015 của Bộ trưởng Bộ Nông nghiệp và PTNT) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THE SOCIALIST REPUBLIC OF VIET NAM Independence - Freedom - Happiness ĐƠN ĐĂNG KÝ NHẬP KHẨU PHÂN BÓN REGISTRATION APPLICATION TO IMPORT FERTILIZER Kính gửi: Cục Trồng trọt To: Department of Crop Production
+Thương nhõn xin đăng ký (Ký tờn, đóng dấu) Organization/individual of registration (Signed, Sealed) Mẫu số 05/TT: ĐƠN ĐĂNG Kí NHẬP KHẨU PHÂN BỂN (Ban hành kốm theo Thụng tư số 04/2015/TT-BNNPTNT ngày 12 thỏng 02 năm 2015 của Bộ trưởng Bộ Nụng nghiệp và PTNT) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THE SOCIALIST REPUBLIC OF VIET NAM Independence - Freedom - Happiness ĐƠN ĐĂNG Kí NHẬP KHẨU PHÂN BỂN REGISTRATION APPLICATION TO IMPORT FERTILIZER Kớnh gửi: Cục Trồng trọt To: Department of Crop Production
 
 1. Tên, địa chỉ, điện thoại, Fax của Thương nhân đăng ký nhập khẩu (Name, address, tel., Fax of Organization, individual of registration for import):
 

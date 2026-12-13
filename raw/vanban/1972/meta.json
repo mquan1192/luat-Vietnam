@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1972",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1972&classid=1",
+  "fetched_at": "2026-12-13T19:36:54.027248769Z",
+  "page_sha256": "4fc56c6797cdd21e889578c95639c94174159be3efe10382b833e5d4b30e31b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1993",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức"
+  },
+  "files": [
+    {
+      "name": "1972_nd57cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1972_nd57cp.rtf",
+      "path": "raw/vanban/1972/1972_nd57cp.rtf",
+      "sha256": "556d1ea16b566830180be820b82b081c5d928dbd1996e985f3e77508f1c749d5",
+      "bytes": 29218,
+      "content_type": "text/rtf"
+    }
+  ]
+}

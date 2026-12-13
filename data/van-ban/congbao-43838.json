@@ -815,8 +815,8 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH MỤC LOẠI HÌNH SẢN XUẤT, KINH DOANH, DỊCH VỤ CÓ NGUY CƠ GÂY Ô NHIỄM MÔI TRƯỜNG",
       "noi_dung": [
+        "DANH MỤC LOẠI HÈNH SẢN XUẤT, KINH DOANH, DỊCH VỤ Cể NGUY CƠ GÂY ễ NHIỄM MỄI TRƯỜNG",
         "| TT | Loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường | Công suất |",
         "|  |  | Lớn | Trung bình | Nhỏ |",
         "| (1) | (2) | (3) | (4) | (5) |",
@@ -855,8 +855,9 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC DỰ ÁN ĐẦU TƯ NHÓM I CÓ NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MÔI TRƯỜNG Ở MỨC ĐỘ CAO QUY ĐỊNH TẠI KHOẢN 3 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG",
       "noi_dung": [
+        "DANH MỤC DỰ ÁN ĐẦU TƯ NHỂM I Cể NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MỄI TRƯỜNG Ở MỨC ĐỘ CAO QUY ĐỊNH TẠI",
+        "KHOẢN 3 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG",
         "| STT | Dự án đầu tư | Quy mô, công suất/mức độ nhạy cảm môi trường/ thẩm quyền cấp phép khai thác tài nguyên thiên nhiên |",
         "| (1) | (2) | (3) |",
         "| I | Dự án đầu tư quy định tại điểm a khoản 3 Điều 28 Luật Bảo vệ môi trường |  |",
@@ -888,8 +889,10 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHÓM II CÓ NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MÔI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI PHỤ LỤC III BAN HÀNH KÈM THEO NGHỊ ĐỊNH NÀY",
       "noi_dung": [
+        "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHỂM II Cể NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MỄI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 28",
+        "LUẬT BẢO VỆ MÔI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI",
+        "PHỤ LỤC III BAN HÀNH KÈM THEO NGHỊ ĐỊNH NÀY",
         "| STT | Dự án đầu tư | Quy mô, công suất/mức độ nhạy cảm môi trường/thẩm quyền cấp phép khai thác tài nguyên thiên nhiên |",
         "| (1) | (2) | (3) |",
         "| I | Dự án đầu tư quy định tại điểm a và điểm b khoản 4 Điều 28 Luật Bảo vệ môi trường |  |",
@@ -919,8 +922,8 @@
     {
       "kind": "phu_luc",
       "so": "V",
-      "tieu_de": "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHÓM III ÍT CÓ NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MÔI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 5 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI PHỤ LỤC III VÀ PHỤ LỤC IV BAN HÀNH KÈM THEO NGHỊ ĐỊNH NÀY",
       "noi_dung": [
+        "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHỂM III ÍT Cể NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MỄI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 5 ĐIỀU 28 LUẬT BẢO VỆ MỄI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI PHỤ LỤC III VÀ PHỤ LỤC IV BAN HÀNH KẨM THEO NGHỊ ĐỊNH NÀY",
         "| STT | Dự án đầu tư | Tính chất môi trường hoặc tổng khối lượng chất thải rắn phát sinh của dự án |",
         "| I | Dự án đầu tư quy định tại điểm a khoản 5 Điều 28 Luật Bảo vệ môi trường |  |",
         "| 1 | Dự án thuộc loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường với công suất nhỏ quy định tại Cột 5 Phụ lục II ban hành kèm theo Nghị định này | Không có yếu tố nhạy cảm về môi trường |",
@@ -1009,8 +1012,9 @@
     {
       "kind": "phu_luc",
       "so": "VIII",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ ĐÃ CÓ QUYẾT ĐỊNH PHÊ DUYỆT KẾT QUẢ THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG TRƯỚC KHI ĐI VÀO VẬN HÀNH THỬ NGHIỆM",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG",
       "noi_dung": [
+        "CỦA DỰ ÁN ĐẦU TƯ ĐÃ Cể QUYẾT ĐỊNH PHẤ DUYỆT KẾT QUẢ THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG TRƯỚC KHI ĐI VÀO VẬN HÀNH THỬ NGHIỆM",
         "1. Mẫu trang bìa và phụ bìa báo cáo",
         "| Cơ quan cấp trên của chủ dự án đầu tư (1) BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG của dự án đầu tư (2) CHỦ DỰ ÁN ĐẦU TƯ (*) (Ký, ghi họ tên, đóng dấu) Địa danh (**), tháng... năm... |",
         "Ghi chú: (1) Tên cơ quan chủ quản dự án đầu tư; (2) Tên gọi đầy đủ, chính xác của dự án đầu tư; (*) Chỉ thể hiện ở trang phụ bìa báo cáo; (**) Ghi địa danh cấp tỉnh/huyện/xã nơi thực hiện dự án đầu tư hoặc nơi đặt trụ sở chính của chủ dự án đầu tư.",
@@ -1234,7 +1238,7 @@
     {
       "kind": "phu_luc",
       "so": "IX",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ NHÓM II KHÔNG THUỘC ĐỐI TƯỢNG PHẢI THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ DỰ ÁN ĐẦU TƯ NHÓM III",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MỄI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ NHỂM II KHỄNG THUỘC ĐỐI TƯỢNG PHẢI THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ DỰ ÁN ĐẦU TƯ NHÓM III",
       "noi_dung": [
         "1. Mẫu trang bìa và phụ bìa báo cáo",
         "| Cơ quan cấp trên của chủ dự án đầu tư (1) BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG của dự án đầu tư (2) CHỦ DỰ ÁN ĐẦU TƯ (*) (Ký, ghi họ tên, đóng dấu) Địa danh (**), tháng... năm... |",
@@ -1867,8 +1871,10 @@
     {
       "kind": "phu_luc",
       "so": "XV",
-      "tieu_de": "MẪU BÁO CÁO KẾT QUẢ VẬN HÀNH THỬ NGHIỆM CÔNG TRÌNH XỬ LÝ CHẤT THẢI CỦA DỰ ÁN QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 46 LUẬT BẢO VỆ MÔI TRƯỜNG",
+      "tieu_de": "MẪU BÁO CÁO KẾT QUẢ VẬN HÀNH THỬ NGHIỆM",
       "noi_dung": [
+        "CỄNG TRÈNH XỬ Lí CHẤT THẢI CỦA DỰ ÁN QUY ĐỊNH",
+        "TẠI KHOẢN 4 ĐIỀU 46 LUẬT BẢO VỆ MÔI TRƯỜNG",
         "| (1) __________ Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Địa danh, ngày... tháng... năm... |",
         "BÁO CÁO",
         "Kết quả vận hành thử nghiệm công trình xử lý chất thải của Dự án/cơ sở (3)",
@@ -2054,8 +2060,9 @@
     {
       "kind": "phu_luc",
       "so": "XXIII",
-      "tieu_de": "DANH MỤC SẢN PHẨM, BAO BÌ VÀ MỨC ĐÓNG GÓP HỖ TRỢ XỬ LÝ CHẤT THẢI",
       "noi_dung": [
+        "DANH MỤC SẢN PHẨM, BAO Bè VÀ MỨC ĐÓNG GỂP",
+        "HỖ TRỢ XỬ LÝ CHẤT THẢI",
         "| TT | Loại sản phẩm, bao bì | Định dạng | Dung tích/ kích thước | Mức đóng góp hỗ trợ xử lý chất thải |",
         "| (1) | (2) | (3) | (4) | (5) |",
         "| 1 | Bao bì của thuốc bảo vệ thực vật thành phẩm | Chai, hộp nhựa | Nhỏ hơn 500 ml | 50 đồng/cái |",
@@ -2116,8 +2123,9 @@
     {
       "kind": "phu_luc",
       "so": "XXXIb",
-      "tieu_de": "BẢNG KÊ KHAI THÔNG TIN, NỘI DUNG MIỄN THUẾ NHẬP KHẨU ĐỐI VỚI MÁY MÓC, THIẾT BỊ, PHƯƠNG TIỆN, DỤNG CỤ, VẬT TƯ CHUYÊN DÙNG ĐỂ SỬ DỤNG TRONG CÔNG TRÌNH XỬ LÝ CHẤT THẢI, BẢO VỆ MÔI TRƯỜNG",
       "noi_dung": [
+        "BẢNG Kấ KHAI THỄNG TIN, NỘI DUNG MIỄN THUẾ NHẬP KHẨU ĐỐI VỚI MÁY MỂC, THIẾT BỊ, PHƯƠNG TIỆN, DỤNG CỤ, VẬT TƯ CHUYẤN DÙNG ĐỂ SỬ DỤNG TRONG CỄNG TRÈNH",
+        "XỬ LÝ CHẤT THẢI, BẢO VỆ MÔI TRƯỜNG",
         "1. Tên tổ chức, cá nhân:",
         "2. Tên dự án đầu tư/cơ sở:",
         "3. Địa điểm hoạt động:",

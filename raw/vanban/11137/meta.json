@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11137&classid=1",
+  "fetched_at": "2026-12-13T19:25:38.289546569Z",
+  "page_sha256": "4d64c4f711265d8652fb3645a05d6b38db1bf79f0695c121fd6937e82437c856",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "81/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Luật khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "11401_nd81cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11401_nd81cp.rtf",
+      "path": "raw/vanban/11137/11401_nd81cp.rtf",
+      "sha256": "784ee7ae52e3c7ef6f70558df0915b251135a188e245d42ea47268aa692ed05d",
+      "bytes": 101722,
+      "content_type": "text/rtf"
+    }
+  ]
+}

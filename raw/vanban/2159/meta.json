@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2159",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2159&classid=1",
+  "fetched_at": "2026-12-13T19:35:41.833955109Z",
+  "page_sha256": "8611b14d1207c04b059ceb83318c49a315bd11f1c6d99e0239b8cb280a17bc9b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "192/CP",
+    "Trích yếu": "Nghị định về ban hành Quy chế Khu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "2159_nd192cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2159_nd192cp.rtf",
+      "path": "raw/vanban/2159/2159_nd192cp.rtf",
+      "sha256": "8840f40a6503af8798a2af889a848eb24596c81d631b4655b8c443a1b6eb7aa0",
+      "bytes": 31839,
+      "content_type": "text/rtf"
+    }
+  ]
+}

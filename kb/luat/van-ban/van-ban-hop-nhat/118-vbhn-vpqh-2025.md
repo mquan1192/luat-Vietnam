@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:45:00.802668641+00:00
   - Điều 24. Nguyên tắc chuyển đổi vị trí công tác
   - Điều 25. Vị trí công tác và thời hạn phải định kỳ chuyển đổi
   - Điều 26. Kế hoạch chuyển đổi vị trí công tác
-- **Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT**
+- **Mục 5**
   - Điều 27. Cải cách hành chính
   - Điều 28. Ứng dụng khoa học, công nghệ trong quản lý
   - Điều 29. Thanh toán không dùng tiền mặt
@@ -591,7 +591,9 @@ _118/VBHN-VPQH · Chương II > Mục 4_
 
 2. Kế hoạch chuyển đổi vị trí công tác phải nêu rõ mục đích, yêu cầu, trường hợp cụ thể phải chuyển đổi vị trí công tác, thời gian thực hiện chuyển đổi, quyền, nghĩa vụ của người phải chuyển đổi vị trí công tác và biện pháp tổ chức thực hiện.
 
-#### Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT
+#### Mục 5
+
+CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CỄNG NGHỆ TRONG QUẢN Lí VÀ THANH TOÁN KHỄNG DÙNG TIỀN MẶT
 
 ##### Điều 27. Cải cách hành chính
 

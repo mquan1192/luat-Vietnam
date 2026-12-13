@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12476",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12476&classid=1",
+  "fetched_at": "2026-12-13T19:18:15.578261596Z",
+  "page_sha256": "e2000e13dcb9f524bf481d005607514f60c92489465f83ddab30bcda45504d1c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "166/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, phường thuộc các huyện Vĩnh Lợi, Phước Long, Hồng Dân, Giá Rai, Đông Hải và thị xã Bạc Liêu, tỉnh Bạc Liêu"
+  },
+  "files": [
+    {
+      "name": "12798_nd166cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12798_nd166cp.rtf",
+      "path": "raw/vanban/12476/12798_nd166cp.rtf",
+      "sha256": "a06776ce6e06a1c92828f1e524ae95699aa90d2402c6c5561a572116b9f2ef5f",
+      "bytes": 15260,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3148",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3148&classid=1",
+  "fetched_at": "2026-12-13T19:34:04.234329937Z",
+  "page_sha256": "113ff9469ff738895db05d4f11f4fc0d46686d46c7ce583538d597e9bc209d7e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/CP",
+    "Trích yếu": "Nghị định về việc quản lý thức ăn chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "3148_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3148_nd15cp.rtf",
+      "path": "raw/vanban/3148/3148_nd15cp.rtf",
+      "sha256": "a4040ccbacf885cbd504ec2804c9901dca87758bdde1504ed5edc9b479647128",
+      "bytes": 23682,
+      "content_type": "text/rtf"
+    }
+  ]
+}

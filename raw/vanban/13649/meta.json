@@ -1,0 +1,90 @@
+{
+  "source": "vanban",
+  "id": "13649",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13649&classid=1",
+  "fetched_at": "2026-12-13T19:10:25.107850741Z",
+  "page_sha256": "3c8c08856e1d195ba0e5da7ad23b30378ce5317462ae9dbe7e696d4455ca705a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "205/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định hệ thống thang lương, bảng lương và chế độ phụ cấp lương trong các công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "14037_nd205cp01.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14037_nd205cp01.rtf",
+      "path": "raw/vanban/13649/14037_nd205cp01.rtf",
+      "sha256": "3b71605d5ea519c6a730fb8ae7f489e11c6fa669216115650c134e0b556389ed",
+      "bytes": 194560,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14038_nd205cp02.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14038_nd205cp02.rtf",
+      "path": "raw/vanban/13649/14038_nd205cp02.rtf",
+      "sha256": "4641ba7d0db83230b26ef72aaf0bf46c1ca5af91dc034fbf922b44055e9987e3",
+      "bytes": 21265,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14039_nd205cp03.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14039_nd205cp03.rtf",
+      "path": "raw/vanban/13649/14039_nd205cp03.rtf",
+      "sha256": "4e3d09d09f96598f4dd63d3e0f01267cb48a25e175b40eb6e9af2aa0a8343abe",
+      "bytes": 17265,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14040_nd205cp04.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14040_nd205cp04.rtf",
+      "path": "raw/vanban/13649/14040_nd205cp04.rtf",
+      "sha256": "5eb3adb15f113a3c72a240860896cecff8e2f7ec693324213e1b0f636c5399b7",
+      "bytes": 16629,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14041_nd205cp05.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14041_nd205cp05.rtf",
+      "path": "raw/vanban/13649/14041_nd205cp05.rtf",
+      "sha256": "25302982709f05da004150fcde09f70b6a4c08bafd746342f1c76462eec2cbcc",
+      "bytes": 19561,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14042_nd205cp06.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14042_nd205cp06.rtf",
+      "path": "raw/vanban/13649/14042_nd205cp06.rtf",
+      "sha256": "3dbad133e12a6ca720e690d71d935a38e458da64a20e4272971d152b6aeadf9b",
+      "bytes": 11516,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14043_nd205cp07.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14043_nd205cp07.rtf",
+      "path": "raw/vanban/13649/14043_nd205cp07.rtf",
+      "sha256": "7d97a10f7b9e4ab3bd28a96876cc30d1d2e67dcb87fb0664dc75161dd1439c58",
+      "bytes": 24562,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14044_nd205cp08.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14044_nd205cp08.rtf",
+      "path": "raw/vanban/13649/14044_nd205cp08.rtf",
+      "sha256": "b18e9dd34632679998332f65b5c4869c582265029c1e2e878f83002db7d1ebf4",
+      "bytes": 12375,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14045_nd205cp09.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14045_nd205cp09.rtf",
+      "path": "raw/vanban/13649/14045_nd205cp09.rtf",
+      "sha256": "a547b081b64ac1d3f5f3c0a27abb2a91d2dcd47bf45ce884a5a98109a26d14a7",
+      "bytes": 266182,
+      "content_type": "text/rtf"
+    }
+  ]
+}

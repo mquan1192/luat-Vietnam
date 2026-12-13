@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14936",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14936&classid=1",
+  "fetched_at": "2026-12-13T19:05:34.334310694Z",
+  "page_sha256": "60fee806386eab0326c236a87b0b72c286f5973de6db6a114ddc3a8a3a1a5572",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "132/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà nước đối với công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "15437_nd132cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15437_nd132cp.rtf",
+      "path": "raw/vanban/14936/15437_nd132cp.rtf",
+      "sha256": "b438feb69352b225dd246a9612e8a9b9fc3c2c3e019d584d4a5bc01e03b6fe76",
+      "bytes": 57751,
+      "content_type": "text/rtf"
+    }
+  ]
+}

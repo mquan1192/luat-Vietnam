@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14551",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14551&classid=1",
+  "fetched_at": "2026-12-13T19:07:20.961918598Z",
+  "page_sha256": "5ed264658e86e71efe0ee2831eb79bc4a131b9d3ae72d58819667286ba36a4c0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "68/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về an toàn hoá chất"
+  },
+  "files": [
+    {
+      "name": "14988_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14988_nd68cp.rtf",
+      "path": "raw/vanban/14551/14988_nd68cp.rtf",
+      "sha256": "bb825fc45be07585c00d4e9a5e4fc7aaf82d56788f129b2149b893735f17c0a1",
+      "bytes": 75540,
+      "content_type": "text/rtf"
+    }
+  ]
+}

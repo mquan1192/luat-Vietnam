@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T15:38:22.747846347+00:00
   - Điều 6. Kiểm tra
   - Điều 7. Sơ kết
   - Điều 8. Tổng kết
-- **Chương III. PHỐI HỢP HOẠT ĐỘNG GIỮ GÌN AN NINH CHÍNH TRỊ, TRẬT TỰ, AN TOÀN XÃ HỘI KHI CƠ SỞ CHUYỂN VÀO TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG, THỰC HIỆN LỆNH THIẾT QUÂN LUẬT, GIỚI NGHIÊM Mục I PHỐI HỢP HOẠT ĐỘNG KHI CƠ SỞ CHUYỂN VÀO TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG**
+- **Chương III. PHỐI HỢP HOẠT ĐỘNG GIỮ GÈN AN NINH CHÍNH TRỊ, TRẬT TỰ, AN TOÀN XÃ HỘI KHI CƠ SỞ CHUYỂN VÀO TÈNH TRẠNG KHẨN CẤP VỀ QUỐC PHỀNG, THỰC HIỆN LỆNH THIẾT QUÂN LUẬT, GIỚI NGHIẤM Mục I PHỐI HỢP HOẠT ĐỘNG KHI CƠ SỞ CHUYỂN VÀO TÈNH TRẠNG KHẨN CẤP VỀ QUỐC PHỀNG**
   - Điều 9. Trách nhiệm của lực lượng dân quân tự vệ
   - Điều 10. Trách nhiệm của lực lượng công an cấp xã
   - Điều 11. Trách nhiệm của lực lượng dân quân tự vệ
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T15:38:22.747846347+00:00
 
 ### Phần mở đầu
 
-PHẦN I. VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHÒNG - BỘ CÔNG AN BỘ QUỐC PHÒNG BỘ CÔNG AN _________
+PHẦN I. VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHỀNG - BỘ CỄNG AN BỘ QUỐC PHỀNG BỘ CỄNG AN _________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -237,7 +237,7 @@ b) Trưởng Công an cấp xã xây dựng kế hoạch tổng kết, chuẩn b
 
 c) Sau hội nghị tổng kết, Trưởng Công an cấp xã phối hợp với Chỉ huy trưởng Ban chỉ huy quân sự cấp xã hoàn chỉnh báo cáo, thông qua Chủ tịch Ủy ban nhân dân cùng cấp, đồng ký chịu trách nhiệm trước khi báo cáo cấp ủy, chính quyền cùng cấp và cơ quan công an, cơ quan quân sự cấp huyện, đồng thời thông báo cho các tổ chức liên quan.
 
-### Chương III. PHỐI HỢP HOẠT ĐỘNG GIỮ GÌN AN NINH CHÍNH TRỊ, TRẬT TỰ, AN TOÀN XÃ HỘI KHI CƠ SỞ CHUYỂN VÀO TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG, THỰC HIỆN LỆNH THIẾT QUÂN LUẬT, GIỚI NGHIÊM Mục I PHỐI HỢP HOẠT ĐỘNG KHI CƠ SỞ CHUYỂN VÀO TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG
+### Chương III. PHỐI HỢP HOẠT ĐỘNG GIỮ GÈN AN NINH CHÍNH TRỊ, TRẬT TỰ, AN TOÀN XÃ HỘI KHI CƠ SỞ CHUYỂN VÀO TÈNH TRẠNG KHẨN CẤP VỀ QUỐC PHỀNG, THỰC HIỆN LỆNH THIẾT QUÂN LUẬT, GIỚI NGHIẤM Mục I PHỐI HỢP HOẠT ĐỘNG KHI CƠ SỞ CHUYỂN VÀO TÈNH TRẠNG KHẨN CẤP VỀ QUỐC PHỀNG
 
 ##### Điều 9. Trách nhiệm của lực lượng dân quân tự vệ
 

@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:49:44.179023929+00:00
   - Điều 8. Phổ biến, giáo dục pháp luật về thi hành án hình sự
   - Điều 9. Hợp tác quốc tế trong thi hành án hình sự
   - Điều 10. Các hành vi bị nghiêm cấm trong thi hành án hình sự
-- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ**
+- **Chương II**
   - Điều 11. Hệ thống tổ chức thi hành án hình sự
   - Điều 12. Nhiệm vụ, quyền hạn của cơ quan quản lý thi hành án hình sự thuộc Bộ Công an
   - Điều 13. Nhiệm vụ, quyền hạn của cơ quan quản lý thi hành án hình sự thuộc Bộ Quốc phòng
@@ -135,7 +135,7 @@ fetched_at: 2026-12-13T05:49:44.179023929+00:00
 - **Chương XIV. GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO TRONG THI HÀNH ÁN HÌNH SỰ**
 - **Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI TRONG THI HÀNH ÁN HÌNH SỰ**
 - **Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO TRONG THI HÀNH ÁN HÌNH SỰ**
-- **Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC TRONG QUẢN LÝ CÔNG TÁC THI HÀNH ÁN HÌNH SỰ**
+- **Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC**
 - **Chương XVI. ĐIỀU KHOẢN THI HÀNH**
 
 ## Toàn văn
@@ -318,7 +318,9 @@ _13/VBHN-VPQH · Chương I_
 
 11. Làm sai lệch hồ sơ, sổ sách về thi hành án hình sự.
 
-### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ
+### Chương II
+
+HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÈNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN Cể THẨM QUYỀN TRONG THI HÀNH ÁN HÈNH SỰ
 
 ##### Điều 11. Hệ thống tổ chức thi hành án hình sự
 
@@ -3218,7 +3220,9 @@ h) Viện trưởng Viện kiểm sát có thẩm quyền giải quyết tố c�
 
 2. Người có thẩm quyền giải quyết tố cáo mà không giải quyết, thiếu trách nhiệm trong việc giải quyết, giải quyết trái pháp luật thì tuỳ theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-### Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC TRONG QUẢN LÝ CÔNG TÁC THI HÀNH ÁN HÌNH SỰ
+### Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC
+
+TRONG QUẢN Lí CỄNG TÁC THI HÀNH ÁN HÈNH SỰ
 
 Điều 194. Nhiệm vụ, quyền hạn của Chính phủ trong quản lý nhà nước về thi hành án hình sự
 

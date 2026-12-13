@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2241",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2241&classid=1",
+  "fetched_at": "2026-12-13T19:35:52.890427670Z",
+  "page_sha256": "e393153d95596c74326065256a2febb2a0e79a0477a6cab6d87f41b0c759d8c5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "187/CP",
+    "Trích yếu": "Nghị định về nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Đầu tư phát triển trực thuộc Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "2241_nd187cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2241_nd187cp.rtf",
+      "path": "raw/vanban/2241/2241_nd187cp.rtf",
+      "sha256": "b5549c40603a4ec8a4d1809a78ee19c771244e677655c1d5b7ce299ac43bf0bd",
+      "bytes": 14447,
+      "content_type": "text/rtf"
+    }
+  ]
+}

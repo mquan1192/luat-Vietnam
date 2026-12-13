@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15016",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15016&classid=1",
+  "fetched_at": "2026-12-13T19:04:56.731646956Z",
+  "page_sha256": "7f9586b693742e0214663b994eef759f9c7b8a5f198bb610e503b258c4ef9a32",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "148/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Kế hoạch và Đầu tư"
+  },
+  "files": [
+    {
+      "name": "15522_nd148cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15522_nd148cp.rtf",
+      "path": "raw/vanban/15016/15522_nd148cp.rtf",
+      "sha256": "084cce81e4272dea2e9d34427f811b63f9fd6a27c6aee2e6b9b59a592e66791e",
+      "bytes": 106417,
+      "content_type": "text/rtf"
+    }
+  ]
+}

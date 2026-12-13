@@ -141,12 +141,12 @@ fetched_at: 2026-12-13T05:46:21.115812156+00:00
   - Điều 85. Xem xét, cho ý kiến về vấn đề liên quan đến công tác đối ngoại
   - Điều 86. Cho ý kiến về các vấn đề liên quan đến điều ước quốc tế
   - Điều 87. Cho ý kiến hoặc xem xét, quyết định các vấn đề quan trọng khác
-- **Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI**
+- **Chương IV. CHƯƠNG TRÈNH CỄNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHỂ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIẤN ỦY BAN THƯỜNG VỤ QUỐC HỘI**
   - Điều 88. Các chương trình công tác
   - Điều 89. Xây dựng Chương trình công tác năm, quý của Ủy ban Thường vụ Quốc hội
   - Điều 90. Xây dựng Chương trình công tác của Chủ tịch Quốc hội, Phó Chủ tịch Quốc hội, Ủy viên Ủy ban Thường vụ Quốc hội
   - Điều 91. Triển khai thực hiện và đánh giá việc thực hiện chương trình công tác
-- **Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC**
+- **Chương V. CỄNG TÁC THỄNG TIN, TRUYỀN THỄNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC**
   - Điều 92. Yêu cầu đối với công tác thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
   - Điều 93. Trách nhiệm thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
   - Điều 94. Thông tin phục vụ hoạt động của đại biểu Quốc hội, Đoàn đại biểu Quốc hội
@@ -1944,7 +1944,7 @@ d) Tài liệu khác (nếu có).
 
 3. Ủy ban Thường vụ Quốc hội cho ý kiến để trình Quốc hội theo trình tự quy định tại Điều 23 của Quy chế này và kết luận rõ hồ sơ trình đã đủ điều kiện hoặc chưa đủ điều kiện trình Quốc hội; xem xét, quyết định theo trình tự quy định tại Điều 24 của Quy chế này.
 
-### Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI
+### Chương IV. CHƯƠNG TRÈNH CỄNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHỂ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIẤN ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 ##### Điều 88. Các chương trình công tác
 
@@ -1992,7 +1992,7 @@ _86/VBHN-VPQH · Chương IV_
 
 2. Văn phòng Quốc hội chủ trì, phối hợp với Thường trực Hội đồng Dân tộc, Thường trực Ủy ban của Quốc hội giúp Ủy ban Thường vụ Quốc hội tổng kết, đánh giá kết quả thực hiện chương trình công tác hằng quý, hằng năm.
 
-### Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC
+### Chương V. CỄNG TÁC THỄNG TIN, TRUYỀN THỄNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC
 
 ##### Điều 92. Yêu cầu đối với công tác thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
 

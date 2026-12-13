@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12396",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12396&classid=1",
+  "fetched_at": "2026-12-13T19:18:38.041226666Z",
+  "page_sha256": "ca2bf8fb42d2ae38d3d5d0b44f13be9ff23065bf120766da8f41c13e71d8a150",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "156/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Thủ Dầu Một và các huyện Dầu Tiếng, Phú giáo, Dĩ An tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "12717_nd156cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12717_nd156cp.rtf",
+      "path": "raw/vanban/12396/12717_nd156cp.rtf",
+      "sha256": "2f7d7cbb7f3af7c19b872e6cfc018926bf636f2e5aff6180436fb2df787ec898",
+      "bytes": 15005,
+      "content_type": "text/rtf"
+    }
+  ]
+}

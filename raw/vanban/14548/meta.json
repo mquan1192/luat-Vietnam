@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14548",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14548&classid=1",
+  "fetched_at": "2026-12-13T19:07:27.544476852Z",
+  "page_sha256": "661525442c952f90bafe4553d93bc8efcc341528f85c9a72484f1c832bae6079",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "65/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về việc sửa đổi, bổ sung một số điều của Nghị định số 16/2001/NĐ-CP ngày 02 tháng 5 năm 2001 của Chính phủ về tổ chức và hoạt động của Công ty cho thuê tài chính"
+  },
+  "files": [
+    {
+      "name": "14985_nd65cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14985_nd65cp.rtf",
+      "path": "raw/vanban/14548/14985_nd65cp.rtf",
+      "sha256": "1d29e9e3d17cda052725409dcb52fb5bc41988f0495e2c33950db625a133388d",
+      "bytes": 21138,
+      "content_type": "text/rtf"
+    }
+  ]
+}

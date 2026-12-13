@@ -205,7 +205,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG HỆ SINH THÁI TỰ NHIÊN"
+      "noi_dung": [
+        "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG Hậ́ SINH THÁI TỰ NHIẤN"
+      ]
     },
     {
       "kind": "muc",
@@ -346,9 +348,9 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÁT TRIỂN BỀN VỮNG CÁC HỆ SINH THÁI TỰ NHIÊN",
       "vi_tri": "Chương III",
       "noi_dung": [
+        "PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC Hậ́ SINH THÁI TỰ NHIẤN",
         "Điều 34. Điều tra, đánh giá và xác lập chế độ phát triển bền vững các hệ sinh thái tự nhiên",
         "1. Các hệ sinh thái tự nhiên phải được điều tra, đánh giá và xác lập chế độ phát triển bền vững.",
         "2. Hệ sinh thái rừng tự nhiên phải được điều tra, đánh giá và xác lập chế độ phát triển bền vững theo quy định của pháp luật về bảo vệ và phát triển rừng và các quy định khác của pháp luật có liên quan.",
@@ -366,7 +368,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT"
+      "tieu_de": "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC LOÀI SINH VẬT"
     },
     {
       "kind": "muc",
@@ -491,14 +493,15 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN"
+      "tieu_de": "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG TÀI NGUYẤN DI TRUYẤ̀N"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN",
       "vi_tri": "Chương V",
       "noi_dung": [
+        "QUẢN Lí, TIẤ́P CẬN NGUỄ̀N GEN",
+        "VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN",
         "Điều 55. Quản lý nguồn gen",
         "1. Nhà nước thống nhất quản lý toàn bộ nguồn gen trên lãnh thổ Việt Nam.",
         "2. Nhà nước giao cho tổ chức, cá nhân quản lý nguồn gen theo quy định sau đây:",
@@ -550,9 +553,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN",
+      "tieu_de": "LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN;",
       "vi_tri": "Chương V",
       "noi_dung": [
+        "BẢN QUYẤ̀N TRI THỨC TRUYẤ̀N THỄ́NG Vấ̀ NGUỄ̀N GEN",
         "Điều 62. Lưu giữ và bảo quản mẫu vật di truyền",
         "1. Bộ, cơ quan ngang bộ trong phạm vi nhiệm vụ, quyền hạn của mình tổ chức việc lưu giữ và bảo quản lâu dài mẫu vật di truyền của loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ, loài nhập khẩu phục vụ công tác nghiên cứu, nhân giống, lai tạo giống, ứng dụng và phát triển nguồn gen.",
         "2. Tổ chức, cá nhân phát hiện, lưu giữ mẫu vật di truyền của loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ đã bị tuyệt chủng trong tự nhiên có trách nhiệm báo cho Ủy ban nhân dân cấp xã. Sau khi nhận được thông tin, Ủy ban nhân dân cấp xã có trách nhiệm báo cáo ngay với cơ quan chuyên môn về nông nghiệp và môi trường của Ủy ban nhân dân cấp tỉnh để có biện pháp xử lý.",
@@ -570,9 +574,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC",
       "vi_tri": "Chương V",
       "noi_dung": [
+        "QUẢN Lí RỦI RO DO SINH VẬT BIẤ́N ĐỔI GEN,",
+        "MẪU VẬT DI TRUYẤ̀N CỦA SINH VẬT BIẤ́N ĐỔI GEN GÂY RA",
+        "ĐỐI VỚI ĐA DẠNG SINH HỌC",
         "Điều 65. Quản lý sinh vật biến đổi gen, mẫu vật di truyền của sinh vật biến đổi gen và sinh vật chỉnh sửa gen",
         "1. Trách nhiệm quản lý rủi ro do sinh vật biến đổi gen, mẫu vật di truyền của sinh vật biến đổi gen gây ra đối với đa dạng sinh học được quy định như sau:",
         "a) Tổ chức, cá nhân nghiên cứu tạo ra sinh vật biến đổi gen, mẫu vật di truyền của sinh vật biến đổi gen phải đăng ký với Bộ Khoa học và Công nghệ và phải có các điều kiện về cơ sở vật chất - kỹ thuật, công nghệ và cán bộ chuyên môn theo quy định của Bộ Khoa học và Công nghệ;",

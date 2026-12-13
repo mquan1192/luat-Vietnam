@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2149&classid=1",
+  "fetched_at": "2026-12-13T19:35:33.078516024Z",
+  "page_sha256": "196972a495c5d846715d0178bae9cd110c08ed5ba13953c878f27f70edb19325",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "196/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về thỏa ước lao động tập thể"
+  },
+  "files": [
+    {
+      "name": "2149_nd196cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2149_nd196cp.rtf",
+      "path": "raw/vanban/2149/2149_nd196cp.rtf",
+      "sha256": "0cbda0428a3cc78be75ea412d5ff31ce784643d029e356bcb7b4eef5e67576b5",
+      "bytes": 20450,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14550",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14550&classid=1",
+  "fetched_at": "2026-12-13T19:07:23.389892016Z",
+  "page_sha256": "eaf3603f95adc703e7225a1803aa578d3561554341683c7daa500e337d4d5cec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "67/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Giám định tư pháp"
+  },
+  "files": [
+    {
+      "name": "14987_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14987_nd67cp.rtf",
+      "path": "raw/vanban/14550/14987_nd67cp.rtf",
+      "sha256": "d619fe33cc2f72eb0c5c77b2d3501f2b0bd9c8eee0e4929171ada20a64c2f07e",
+      "bytes": 86809,
+      "content_type": "text/rtf"
+    }
+  ]
+}

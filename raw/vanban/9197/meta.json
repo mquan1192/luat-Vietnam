@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9197",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9197&classid=1",
+  "fetched_at": "2026-12-13T19:30:09.693542612Z",
+  "page_sha256": "212a8dc9b3dc78f6cebca33d8f92daef6761405d9c3524fc1f6e549f09a73af9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/06/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính huyện Đắk Nông và huyện Đắk Mil để thành lập huyện Đắk Song, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "9341_nd30cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9341_nd30cp.rtf",
+      "path": "raw/vanban/9197/9341_nd30cp.rtf",
+      "sha256": "66aee69d3db54cd6d0bed90b653c1d1eb7eeb4bc92faf841f35e881e2b0c7f3d",
+      "bytes": 11485,
+      "content_type": "text/rtf"
+    }
+  ]
+}

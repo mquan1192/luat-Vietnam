@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14797",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14797&classid=1",
+  "fetched_at": "2026-12-13T19:06:32.063026194Z",
+  "page_sha256": "fa5fd823173129a1ff54f98a9e1c916ddf5ce877f405e53c1ef9bc5288f91267",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "101/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về thẩm định giá"
+  },
+  "files": [
+    {
+      "name": "15279_nd101cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15279_nd101cp.rtf",
+      "path": "raw/vanban/14797/15279_nd101cp.rtf",
+      "sha256": "94b64db609c6c276c1a4c7951ea30a110d274c87e26dbcb3ad87722ca9c0c9da",
+      "bytes": 50594,
+      "content_type": "text/rtf"
+    }
+  ]
+}

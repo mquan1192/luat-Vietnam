@@ -492,7 +492,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP VIỆC CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC",
+      "tieu_de": "QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP VIỆC CHUYỂN ĐỔI VỊ TRÍ CỄNG TÁC CỦA CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC",
       "vi_tri": "Chương II"
     },
     {
@@ -907,8 +907,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "XỬ LÝ KỶ LUẬT, XỬ LÝ HÌNH SỰ",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "XỬ Lí KỶ LUẬT, XỬ Lí HÈNH SỰ"
+      ]
     },
     {
       "kind": "dieu",

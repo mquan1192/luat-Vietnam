@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15258",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15258&classid=1",
+  "fetched_at": "2026-12-13T19:02:52.359371221Z",
+  "page_sha256": "ad1ecfefcde55a2da986ae951f3e64102b321119b7b49151eac220d8ff931356",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/2006/NĐ-CP",
+    "Trích yếu": "Nghị định Hướng dẫn thi hành một số điều của Pháp lệnh Ưu đãi người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "15771_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15771_nd54cp.rtf",
+      "path": "raw/vanban/15258/15771_nd54cp.rtf",
+      "sha256": "87c9c3193eabe7c70428b2f6153884f70ddea415a454248b602a79cb919a505f",
+      "bytes": 146944,
+      "content_type": "text/rtf"
+    }
+  ]
+}

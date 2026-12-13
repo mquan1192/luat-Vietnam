@@ -1,0 +1,168 @@
+{
+  "id": "vanban-2149",
+  "so_ky_hieu": "196/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-12-31",
+  "trich_yeu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về thỏa ước lao động tập thể",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2149&classid=1",
+    "fetched_at": "2026-12-13T19:35:33.078516024Z",
+    "page_sha256": "196972a495c5d846715d0178bae9cd110c08ed5ba13953c878f27f70edb19325",
+    "files": [
+      {
+        "name": "2149_nd196cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2149_nd196cp.rtf",
+        "path": "raw/vanban/2149/2149_nd196cp.rtf",
+        "sha256": "0cbda0428a3cc78be75ea412d5ff31ce784643d029e356bcb7b4eef5e67576b5",
+        "bytes": 20450,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/196-cp-1994.md",
+  "so_dieu": 9,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 196-CP NGÀY 31-12-1994 QUY ĐỊNH CHI TIẾT VÀ HƯỚNG DẪN THI HÀNH MỘT SỐ ĐIỀU CỦA BỘ LUẬT LAO ĐỘNG VỀ THOẢ ƯỚC LAO ĐỘNG TẬP THỂ.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Bộ Luật Lao động ngày 23 tháng 6 năm 1994;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "ĐỐI TƯỢNG VÀ PHẠM VI ÁP DỤNG THOẢ ƯỚC LAO ĐỘNG TẬP THỂ"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "-",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1- Đối tượng và phạm vi áp dụng thoả ước lao động tập thể theo Điều 2, 3, 4 và 44 của Bộ Luật Lao động được quy định như sau:",
+        "- Các doanh nghiệp Nhà nước;",
+        "- Các doanh nghiệp thuộc các thành phần kinh tế khác, các tổ chức, cá nhân có thuê mướn sử dụng từ 10 lao động trở lên;",
+        "- Các doanh nghiệp có vốn đầu tư nước ngoài; các doanh nghiệp thuộc khu chế xuất, khu công nghiệp;",
+        "- Các cơ quan, tổ chức nước ngoài hoặc tổ chức quốc tế tại Việt Nam có thuê mướn từ 10 lao động là người Việt Nam trở lên, trừ trường hợp điều ước quốc tế mà Cộng hoà xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác;",
+        "Các tổ chức sự nghiệp, dịch vụ có hạch toán độc lập của các đơn vị hành chính, sự nghiệp được áp dụng một số điểm quy định tại Điều 2 của Nghị định này để thương lượng và ký kết thoả ước lao động tập thể.",
+        "2. Đối tượng và phạm vi không áp dụng thoả ước lao động tập thể:",
+        "- Công chức, viên chức làm việc trong các cơ quan hành chính, sự nghiệp Nhà nước;",
+        "- Những người làm việc trong các đoàn thể nhân dân, các tổ chức chính trị, xã hội;",
+        "- Những người làm việc trong các doanh nghiệp đặc thù của Lực lượng Quân đội nhân dân, Công an nhân dân; sĩ quan, hạ sĩ quan, chiến sĩ trong lực lượng Quân đội nhân dân, Công an nhân dân."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "NỘI DUNG THOẢ ƯỚC LAO ĐỘNG TẬP THỂ"
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "-",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Nội dung chủ yếu của thoả ước lao động tập thể theo Khoản 2 Điều 46 của Bộ Luật Lao động bao gồm:",
+        "a) Việc làm và bảo đảm việc làm: các biện pháp bảo đảm việc làm; loại hợp đồng đối với từng loại lao động, hoặc loại công việc; các trường hợp chấm dứt hợp đồng lao động; các chế độ trợ cấp thôi việc, trợ cấp mất việc làm, trợ cấp tạm ngừng việc; nâng cao tay nghề, đào tạo lại khi thay đổi kỹ thuật hay tổ chức sản xuất; các nguyên tắc và thời gian tạm thời chuyển người lao động làm việc khác.",
+        "b) Thời giờ làm việc, thời giờ nghỉ ngơi: các quy định về độ dài thời giờ làm việc trong ngày, trong tuần; bố trí ca kíp; thời giờ nghỉ giải lao phù hợp với từng loại nghề, công việc; ngày nghỉ hàng tuần, ngày nghỉ lễ; chế độ nghỉ hàng năm kể cả thời gian đi đường; nghỉ về việc riêng; nguyên tắc và các trường hợp huy động làm thêm giờ.",
+        "c) Tiền lương, phụ cấp lương, tiền thưởng: tiền lương tối thiểu hoặc lương trung bình (lương tháng, lương ngày hoặc lương giờ); thang bảng lương áp dụng trong doanh nghiệp; biện pháp bảo đảm tiền lương thực tế, phương thức điều chỉnh tiền lương khi giá cả thị trường biến động; nguyên tắc trả lương (lương thời gian, lương sản phẩm hoặc lương khoán); nguyên tắc xây dựng và điều chỉnh đơn giá tiền lương; nguyên tắc và điều kiện nâng bậc lương; các loại phụ cấp lương; thời gian trả lương hàng tháng; thanh toán tiền nghỉ hàng năm, tiền tàu xe; tiền lương trả cho giờ làm thêm; tiền thưởng (thưởng đột xuất, thưởng tháng, thưởng cuối năm, thưởng chất lượng, thưởng từ lợi nhuận) và các nguyên tắc chi thưởng (có thể kèm theo quy chế).",
+        "d) Định mức lao động: các nguyên tắc, phương pháp xây dựng định mức, áp dụng thử, ban hành, thay đổi định mức; loại định mức áp dụng cho các loại lao động; các định mức trung bình, tiên tiến được áp dụng trong doanh nghiệp; biện pháp đối với những trường hợp không hoàn thành định mức; nguyên tắc khoán tổng hợp cả lao động và vật tư (nếu có).",
+        "đ) An toàn lao động, vệ sinh lao động: các biện pháp bảo đảm an toàn lao động, vệ sinh lao động; tiêu chuẩn và việc cung cấp phương tiện phòng hộ lao động; chế độ bồi dưỡng bằng hiện vật; các biện pháp cải thiện điều kiện làm việc; bồi thường tai nạn lao động, bệnh nghề nghiệp (có thể kèm theo quy chế).",
+        "e) Bảo hiểm xã hội: các quy định về trách nhiệm, quyền lợi của người sử dụng lao động và người lao động trong việc đóng góp, thu nộp, chi trả chế độ bảo hiểm xã hội.",
+        "2. Ngoài những nội dung nói trên, các bên có thể thoả thuận thêm những nội dung khác như: thể thức giải quyết tranh chấp lao động; ăn giữa ca; phúc lợi tập thể; trợ cấp việc hiếu, hỷ..."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "THỦ TỤC THƯƠNG LƯỢNG, KÝ KẾT, ĐĂNG KÝ THOẢ ƯỚC LAO ĐỘNG TẬP THỂ"
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Việc thương lượng, ký kết thoả ước lao động tập thể theo Điều 45 và Khoản 1 Điều 46 của Bộ Luật Lao động được tiến hành theo thủ tục sau:",
+        "1. Bên đề xuất yêu cầu thương lượng để ký kết thoả ước tập thể phải thông báo bằng văn bản các nội dung thương lượng cho bên kia.",
+        "Nội dung thương lượng của bên tập thể lao động do Ban Chấp hành Công đoàn cơ sở hoặc tổ chức Công đoàn lâm thời đưa ra.",
+        "2. Bên nhận được yêu cầu phải chấp nhận việc thương lượng và chủ động gặp bên đề xuất yêu cầu để thoả thuận về thời gian, địa điểm và số lượng đại diện tham gia thương lượng.",
+        "3. Người sử dụng lao động chịu trách nhiệm tổ chức để hai bên tiến hành thương lượng.",
+        "Kết quả thương lượng là căn cứ để xây dựng thoả ước lao động tập thể của doanh nghiệp, đơn vị.",
+        "4. Công đoàn cơ sở hoặc tổ chức Công đoàn lâm thời tổ chức lấy ý kiến tập thể lao động về nội dung của thoả ước lao động tập thể.",
+        "Nếu có trên 50% số lao động trong tập thể lao động tán thành thì hai bên tiến hành ký kết thoả ước lao động tập thể.",
+        "5. Thoả ước lao động tập thể phải lập theo mẫu thống nhất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Việc tổ chức lấy ý kiến tập thể lao động về nội dung thoả ước lao động tập thể được tiến hành bằng cách lấy chữ ký hoặc biểu quyết.",
+        "Kết quả lấy ý kiến phải lập thành biên bản ghi rõ tổng số người được lấy ý kiến, số người tán thành, số người không tán thành, những điều khoản không tán thành và tỷ lệ không tán thành. Biên bản phải có chữ ký đại diện của Ban Chấp hành Công đoàn cơ sở.",
+        "Khi đăng ký thoả ước lao động tập thể với cơ quan lao động phải kèm theo biên bản lấy ý kiến tập thể lao động."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Việc đăng ký thoả ước lao động tập thể theo Điều 47, Khoản 3 Điều 48 của Bộ Luật Lao động được quy định như sau:",
+        "1. Trong thời hạn 10 ngày kể từ ngày ký kết thoả ước lao động tập thể, người sử dụng lao động phải gửi bản thoả ước lao động tập thể đến Sở Lao động - Thương binh và Xã hội tỉnh, thành phố trực thuộc Trung ương nơi có trụ sở chính của doanh nghiệp hoặc tổ chức để đăng ký.",
+        "2. Doanh nghiệp trực thuộc khu chế xuất, khu công nghiệp phải gửi bản thoả ước lao động tập thể đến Ban Quản lý khu chế xuất, khu công nghiệp để đăng ký tại Sở Lao động - Thương binh và Xã hội tỉnh, thành phố trực thuộc Trung ương nơi có trụ sở chính của Ban Quản lý đó.",
+        "3. Trong thời hạn 15 ngày kể từ ngày nhận được bản thoả ước lao động tập thể, Sở Lao động - Thương binh và Xã hội tỉnh, thành phố trực thuộc Trung ương xem xét và thông báo bằng văn bản về về việc đăng ký cho hai bên biết. Nếu trong thoả ước lao động tập thể có những điều khoản trái pháp luật thì chỉ rõ và hướng dẫn cho hai bên sửa đổi để đăng ký lại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Trường hợp sáp nhập doanh nghiệp theo Khoản 1 Điều 52 của Bộ Luật Lao động thì thoả ước lao động tập thể đã ký kết được giải quyết như sau:",
+        "1. Nếu sau khi sáp nhập, các doanh nghiệp thành viên không có thay đổi về chức năng, quyền hạn và tổ chức bộ máy thì các thoả ước lao động tập thể đã ký chưa hết hạn vẫn còn hiệu lực thi hành cho đến khi hết hạn hoặc tới khi ký kết thoả ước lao động tập thể mới.",
+        "2. Nếu sau khi sáp nhập, các doanh nghiệp thành viên có thay đổi về chức năng, quyền hạn và tổ chức bộ máy thì các thoả ước lao động tập thể đã ký không còn hiệu lực thi hành, các bên phải tiến hành thương lượng để ký kết thoả ước lao động tập thể mới trong thời hạn 6 tháng, kể từ ngày sáp nhập."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày 1 tháng 1 năm 1995 và bãi bỏ những quy định trước đây về thoả ước lao động tập thể.",
+        "Các thoả ước lao động tập thể đã ký và đang thực hiện nếu có điều khoản trái với Bộ Luật Lao động và Nghị định này thì phải sửa đổi, trong thời hạn 6 tháng, kể từ ngày Nghị định này có hiệu lực thi hành. Những điều khoản cần phải sửa đổi hoặc bổ sung phải được thương lượng, ký kết và đăng ký lại theo thủ tục quy định tại Bộ Luật Lao động và Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "- Bộ Lao động - Thương binh và Xã hội phối hợp với Tổng Liên đoàn Lao động Việt Nam tổ chức làm thí điểm việc ký kết thoả ước lao động tập thể ngành và trình Chính phủ quy định về thoả ước lao động tập thể ngành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban Nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

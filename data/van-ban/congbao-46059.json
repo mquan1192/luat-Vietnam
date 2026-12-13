@@ -1496,7 +1496,9 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "QUAN HỆ HÔN NHÂN VÀ GIA ĐÌNH CÓ YẾU TỐ NƯỚC NGOÀI"
+      "noi_dung": [
+        "QUAN HỆ HỄN NHÂN VÀ GIA ĐÌNH Cể YẾU TỐ NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "dieu",

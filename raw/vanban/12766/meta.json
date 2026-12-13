@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12766",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12766&classid=1",
+  "fetched_at": "2026-12-13T19:13:51.798737561Z",
+  "page_sha256": "51c9cf8d6186966bb80281131b5bc8e0597a3c3e0fe190b06c9356d13c1e227e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "109/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về đăng ký kinh doanh"
+  },
+  "files": [
+    {
+      "name": "13100_nd109cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13100_nd109cp.rtf",
+      "path": "raw/vanban/12766/13100_nd109cp.rtf",
+      "sha256": "65103a7ac86d20407e8cbb47b7216e49d5b94ed43e5b91589c31cbefc3b50a7c",
+      "bytes": 125831,
+      "content_type": "text/rtf"
+    }
+  ]
+}

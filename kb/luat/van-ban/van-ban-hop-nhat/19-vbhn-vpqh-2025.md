@@ -647,7 +647,7 @@ B. DANH MỤC LỆ PHÍ
 
 | STT | TÊN LỆ PHÍ | CƠ QUAN QUY ĐỊNH |
 |---|---|---|
-| I | LỆ PHÍ QUẢN LÝ NHÀ NƯỚC LIÊN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN |
+| I | LỆ PHÍ QUẢN Lí NHÀ NƯỚC LIẤN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CỄNG DÂN |
 | 1 | Lệ phí quốc tịch | Bộ Tài chính |
 | 2 | Lệ phí đăng ký cư trú | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |
 | 3 | Lệ phí cấp chứng minh nhân dân, căn cước công dân | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |

@@ -733,7 +733,10 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG QUẢN LÝ KHÁM BỆNH, CHỮA BỆNH BẢO HIỂM Y TẾ"
+      "noi_dung": [
+        "ỨNG DỤNG CỄNG NGHỆ THỄNG TIN TRONG QUẢN Lí",
+        "KHÁM BỆNH, CHỮA BỆNH BẢO HIỂM Y TẾ"
+      ]
     },
     {
       "kind": "dieu",

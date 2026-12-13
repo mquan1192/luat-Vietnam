@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12370",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12370&classid=1",
+  "fetched_at": "2026-12-13T19:19:22.448266617Z",
+  "page_sha256": "1edccab50b28bc0cc7344fe33651c02af7825990702f8923ba11bff9173a03fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "134/2003/Đ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002"
+  },
+  "files": [
+    {
+      "name": "12691_nd134cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12691_nd134cp.rtf",
+      "path": "raw/vanban/12370/12691_nd134cp.rtf",
+      "sha256": "81567f52372ad7243f58590e3ea38c0fc0e7634458d8844ce36561ff356ababa",
+      "bytes": 277037,
+      "content_type": "text/rtf"
+    }
+  ]
+}

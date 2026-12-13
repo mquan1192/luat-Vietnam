@@ -480,8 +480,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ",
-      "vi_tri": "Chương III"
+      "tieu_de": "THĂM DÒ, KHAI THÁC, CHẾ BIẾN,",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "ĐÓNG CỬA MỎ KHOÁNG SẢN Cể TÍNH PHỂNG XẠ"
+      ]
     },
     {
       "kind": "dieu",

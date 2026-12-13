@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12388",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12388&classid=1",
+  "fetched_at": "2026-12-13T19:18:55.791499703Z",
+  "page_sha256": "f724054bbf73eb1434c9308f49d2f6de23fe8e17ee4480306c93da3855c72153",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "148/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập huyện Sốp Cộp và điều chỉnh địa giới hành chính các huyện Thuận Châu, Quỳnh Nhai, tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "12709_nd148cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12709_nd148cp.rtf",
+      "path": "raw/vanban/12388/12709_nd148cp.rtf",
+      "sha256": "2c319b8baf7fdec465533e6ba5a07355c46ab53d660d63c901dc16bd84003ebc",
+      "bytes": 11976,
+      "content_type": "text/rtf"
+    }
+  ]
+}

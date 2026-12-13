@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T14:25:42.025357442+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1087,7 +1087,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm...
 
-BÁO CÁO TÌNH HÌNH THỰC HIỆN GIẤY PHÉP KINH DOANH DỊCH VỤ VIỄN THÔNG
+BÁO CÁO TÈNH HÈNH THỰC HIỆN GIẤY PHẪP KINH DOANH DỊCH VỤ VIỄN THỄNG
 
 (từ tháng... năm.... đến tháng.... năm....) (tài liệu kèm theo Đơn đề nghị cấp giấy phép sửa đổi, bổ sung/cấp mới giấy phép kinh doanh dịch vụ viễn thông số... ngày... tháng... năm...) Kính gửi: Cục Viễn thông I. Thông tin về giấy phép Giấy phép thiết lập mạng viễn thông công cộng/giấy phép cung cấp dịch vụ viễn thông số..... do... cấp ngày... tháng... năm...
 
@@ -1177,7 +1177,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm...
 
-CAM KẾT THỰC HIỆN GIẤY PHÉP THIẾT LẬP MẠNG VIỄN THÔNG CÔNG CỘNG
+CAM KẾT THỰC HIỆN GIẤY PHẪP THIẾT LẬP MẠNG VIỄN THỄNG CỄNG CỘNG
 
 (tài liệu kèm theo Đơn đề nghị... số... ngày... tháng... năm...) Kính gửi: Cục Viễn thông Tên doanh nghiệp viết bằng tiếng Việt: (tên ghi trên Giấy chứng nhận đăng ký doanh nghiệp/Giấy chứng nhận đăng ký kinh doanh/Giấy chứng nhận đầu tư, ghi bằng chữ in hoa)......
 
@@ -1269,7 +1269,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ..., ngày... tháng... năm...
 
-BÁO CÁO TÌNH HÌNH TRIỂN KHAI GIẤY PHÉP KINH DOANH DỊCH VỤ VIỄN THÔNG
+BÁO CÁO TÈNH HÈNH TRIỂN KHAI GIẤY PHẪP KINH DOANH DỊCH VỤ VIỄN THỄNG
 
 (từ tháng... năm... đến tháng... năm...) Kính gửi: Cục Viễn thông I. Thông tin về Giấy phép Giấy phép kinh doanh dịch vụ viễn thông số... do... cấp ngày... tháng... năm….
 
@@ -1299,7 +1299,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ..., ngày... tháng... năm...
 
-THÔNG BÁO CHÍNH THỨC KHAI THÁC MẠNG VIỄN THÔNG CÔNG CỘNG/ CHÍNH THỨC CUNG CẤP DỊCH VỤ VIỄN THÔNG
+THỄNG BÁO CHÍNH THỨC KHAI THÁC MẠNG VIỄN THỄNG CỄNG CỘNG/ CHÍNH THỨC CUNG CẤP DỊCH VỤ VIỄN THỄNG
 
 Kính gửi: Cục Viễn thông
 
@@ -1351,9 +1351,9 @@ CỦA DOANH NGHIỆP
 
 - .....
 
-(Ký, ghi rõ họ tên, chức danh và đóng dấu) Mẫu 12A/GPKDVT (Ban hành kèm theo Thông tư số 12/2013/TT-BTTTT ngày 13/5/2013) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ THÔNG TIN Độc lập - Tự do - Hạnh phúc VÀ TRUYỀN THÔNG Số:… /GP-BTTTT Hà Nội, ngày… tháng… năm 20.…
+(Ký, ghi rừ họ tờn, chức danh và đóng dấu) Mẫu 12A/GPKDVT (Ban hành kốm theo Thụng tư số 12/2013/TT-BTTTT ngày 13/5/2013) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ THỄNG TIN Độc lập - Tự do - Hạnh phỳc VÀ TRUYỀN THỄNG Số:… /GP-BTTTT Hà Nội, ngày… thỏng… năm 20.…
 
-GIẤY PHÉP THIẾT LẬP MẠNG VIỄN THÔNG CÔNG CỘNG
+GIẤY PHẪP THIẾT LẬP MẠNG VIỄN THỄNG CỄNG CỘNG
 
 (Có giá trị đến hết ngày…… tháng… năm……) Cấp lần đầu ngày…. tháng…. năm … Cấp…….. ngày…… tháng… năm……… BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
 
@@ -1429,11 +1429,11 @@ do ................. cấp ngày ... tháng ... năm ..…. (sau đây gọi là
 
 BỘ TRƯỞNG
 
-Ghi chú: các nội dung in nghiêng được quy định phụ thuộc vào từng giấy phép cụ thể Mẫu 12B/GPKDVT (Ban hành kèm theo Thông tư số 12/2013/TT-BTTTT ngày 13/5/2013) BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỤC VIỄN THÔNG
+Ghi chỳ: cỏc nội dung in nghiờng được quy định phụ thuộc vào từng giấy phộp cụ thể Mẫu 12B/GPKDVT (Ban hành kốm theo Thụng tư số 12/2013/TT-BTTTT ngày 13/5/2013) BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỤC VIỄN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
-Độc lập - Tự do - Hạnh phúc Hà Nội, ngày… tháng… năm 20.… Số: …… /GP-CVT GIẤY PHÉP THIẾT LẬP MẠNG VIỄN THÔNG CÔNG CỘNG (Có giá trị đến hết ngày…… tháng… năm………) Cấp lần đầu ngày…. tháng…. năm…… Cấp….. ngày…… tháng… năm…… CỤC TRƯỞNG CỤC VIỄN THÔNG
+Độc lập - Tự do - Hạnh phỳc Hà Nội, ngày… thỏng… năm 20.… Số: …… /GP-CVT GIẤY PHẪP THIẾT LẬP MẠNG VIỄN THỄNG CỄNG CỘNG (Cú giỏ trị đến hết ngày…… thỏng… năm………) Cấp lần đầu ngày…. thỏng…. năm…… Cấp….. ngày…… thỏng… năm…… CỤC TRƯỞNG CỤC VIỄN THỄNG
 
 - Căn cứ Luật Viễn thông ngày 23 tháng 11 năm 2009;
 
@@ -1595,7 +1595,7 @@ do............ cấp ngày…. tháng…. năm..… (sau đây gọi là Doanh n
 
 BỘ TRƯỞNG
 
-Ghi chú: các nội dung in nghiêng được quy định phụ thuộc vào từng giấy phép cụ thể Mẫu 12D/GPKDVT (Ban hành kèm theo Thông tư số 12/2013/TT-BTTTT ngày 13/5/2013) BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỤC VIỄN THÔNG
+Ghi chỳ: cỏc nội dung in nghiờng được quy định phụ thuộc vào từng giấy phộp cụ thể Mẫu 12D/GPKDVT (Ban hành kốm theo Thụng tư số 12/2013/TT-BTTTT ngày 13/5/2013) BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỤC VIỄN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

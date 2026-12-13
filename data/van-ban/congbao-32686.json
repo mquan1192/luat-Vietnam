@@ -334,7 +334,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "KÝ KẾT THỎA THUẬN QUỐC TẾ NHÂN DANH TỔNG CỤC, CỤC THUỘC BỘ, CƠ QUAN NGANG BỘ; CƠ QUAN CHUYÊN MÔN THUỘC ỦY BAN NHÂN DÂN CẤP TỈNH; ỦY BAN NHÂN DÂN CẤP HUYỆN; ỦY BAN NHÂN DÂN CẤP XÃ Ở KHU VỰC BIÊN GIỚI",
+      "tieu_de": "KÝ KẾT THỎA THUẬN QUỐC TẾ NHÂN DANH TỔNG CỤC, CỤC THUỘC BỘ, CƠ QUAN NGANG BỘ; CƠ QUAN CHUYẤN MỄN THUỘC ỦY BAN NHÂN DÂN CẤP TỈNH; ỦY BAN NHÂN DÂN CẤP HUYỆN; ỦY BAN NHÂN DÂN CẤP XÃ Ở KHU VỰC BIẤN GIỚI",
       "vi_tri": "Chương II"
     },
     {
@@ -428,8 +428,10 @@
     {
       "kind": "muc",
       "so": "9",
-      "tieu_de": "HỒ SƠ LẤY Ý KIẾN, HỒ SƠ TRÌNH VÀ TRÁCH NHIỆM CHO Ý KIẾN VỀ ĐỀ XUẤT KÝ KẾT THỎA THUẬN QUỐC TẾ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "HỒ SƠ LẤY í KIẾN, HỒ SƠ TRÈNH VÀ TRÁCH NHIỆM CHO í KIẾN VỀ ĐỀ XUẤT Kí KẾT THỎA THUẬN QUỐC TẾ"
+      ]
     },
     {
       "kind": "dieu",

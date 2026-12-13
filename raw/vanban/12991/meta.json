@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12991",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12991&classid=1",
+  "fetched_at": "2026-12-13T19:12:55.462989251Z",
+  "page_sha256": "69241c94f23ae4af983c64fe9601415fb95c20e2b96df7df8e032df04eb863fe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "134/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về khuyến khích phát triển công nghiệp nông thôn"
+  },
+  "files": [
+    {
+      "name": "13368_nd134cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13368_nd134cp.rtf",
+      "path": "raw/vanban/12991/13368_nd134cp.rtf",
+      "sha256": "fb3ef1824a611658035ad8d94ba77f716ee54904c2d420b1fc6ebd7ceb77126d",
+      "bytes": 43657,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T06:03:06.605337053+00:00
   - Điều 54. Nguyên tắc xác định giá cước viễn thông
   - Điều 55. Căn cứ xác định giá cước viễn thông
   - Điều 56. Quản lý giá cước viễn thông
-- **Chương IX. CÔNG TRÌNH VIỄN THÔNG**
+- **Chương IX. CỄNG TRÈNH VIỄN THỄNG**
   - Điều 57. Quy hoạch công trình viễn thông
   - Điều 58. Đất sử dụng cho công trình viễn thông
   - Điều 59. Thiết kế, xây dựng công trình viễn thông
@@ -1175,7 +1175,7 @@ d) Thực hiện chế độ báo cáo, kế toán, kiểm toán phục vụ ho�
 
 đ) Không được áp đặt, phá giá giá cước viễn thông gây mất ổn định thị trường, làm thiệt hại đến quyền, lợi ích hợp pháp của người sử dụng dịch vụ viễn thông, của doanh nghiệp viễn thông khác và của Nhà nước.
 
-### Chương IX. CÔNG TRÌNH VIỄN THÔNG
+### Chương IX. CỄNG TRÈNH VIỄN THỄNG
 
 ##### Điều 57. Quy hoạch công trình viễn thông
 

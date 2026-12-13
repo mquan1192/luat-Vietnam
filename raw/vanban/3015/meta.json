@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3015&classid=1",
+  "fetched_at": "2026-12-13T19:35:03.698970225Z",
+  "page_sha256": "b47f6ddfbf52f9aad8262bf2de176fd02047c6a91679647301b76e887f63f08f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/05/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "34/CP",
+    "Trích yếu": "Nghị định về nhiệm vụ, quyền hạn và tổ chức bộ máy Tổng cục Quản lý vốn và tài sản Nhà nước tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "3015_nd34cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3015_nd34cp.rtf",
+      "path": "raw/vanban/3015/3015_nd34cp.rtf",
+      "sha256": "bfdc0e8798f51d8559445f388fc7b583328b5b6b93524db17dcd161840ae4890",
+      "bytes": 14028,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T14:42:17.011337029+00:00
 
 ### Phần mở đầu
 
-BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHÒNG - BỘ CÔNG AN BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI - BỘ QUỐC PHÒNG BỘ CÔNG AN
+BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHỀNG - BỘ CỄNG AN BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI - BỘ QUỐC PHỀNG BỘ CỄNG AN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

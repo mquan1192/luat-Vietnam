@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2609",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2609&classid=1",
+  "fetched_at": "2026-12-13T19:35:12.688320959Z",
+  "page_sha256": "3d7c62382035e3da1ac52dba003e2434e205a6706fa3dcfc8347ff418d409855",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/01/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "06/CP",
+    "Trích yếu": "Nghị định quy định chi tiết một số Điều của Bộ Luật lao động về an toàn lao động, vệ sinh lao động"
+  },
+  "files": [
+    {
+      "name": "2609_nd6cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2609_nd6cp.rtf",
+      "path": "raw/vanban/2609/2609_nd6cp.rtf",
+      "sha256": "3cfb994819eda0cd0204ec4d6b8d31e8a65a94a8d7e1cbfb1c4c6d864a9ece82",
+      "bytes": 32919,
+      "content_type": "text/rtf"
+    }
+  ]
+}

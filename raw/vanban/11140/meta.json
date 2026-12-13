@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11140&classid=1",
+  "fetched_at": "2026-12-13T19:25:31.671198426Z",
+  "page_sha256": "3a68528f8a7465a902ec68523ad37644e88cc1102f93edb477a23de121cca530",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "84/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập các phường Thái Bình, Thịnh Lang thuộc thị xã Hoà Bình, tỉnh Hoà Bình"
+  },
+  "files": [
+    {
+      "name": "11404_nd84cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11404_nd84cp.rtf",
+      "path": "raw/vanban/11140/11404_nd84cp.rtf",
+      "sha256": "62ce60cb4e9af0aaf379f7313a6f23108861c4fc2d3e501108590ee16a623a9c",
+      "bytes": 7844,
+      "content_type": "text/rtf"
+    }
+  ]
+}

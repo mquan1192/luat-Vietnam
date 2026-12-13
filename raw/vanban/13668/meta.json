@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13668",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13668&classid=1",
+  "fetched_at": "2026-12-13T19:10:03.156259312Z",
+  "page_sha256": "1a7e0369ad9624c61b87be7f05c7b18b6abd8ed38ab8432bf28d17db84991f4a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "211/2004/ND-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Cơ yếu về tiêu chuẩn trang phục; chế độ nghỉ và thực hiện nghĩa vụ lao động công ích hàng năm đối với người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "14067_nd211cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14067_nd211cp.rtf",
+      "path": "raw/vanban/13668/14067_nd211cp.rtf",
+      "sha256": "e28fa6da611ed7cdc1b75ced8d1a0d0e2e152ba3df32b269e42dc7e0a381fbe1",
+      "bytes": 36505,
+      "content_type": "text/rtf"
+    }
+  ]
+}

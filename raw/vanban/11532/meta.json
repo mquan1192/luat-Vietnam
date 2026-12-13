@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11532",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11532&classid=1",
+  "fetched_at": "2026-12-13T19:24:09.929258922Z",
+  "page_sha256": "4e37a09be77a73fc4c66edf8610adb81ac552f20f83b84138c4cf558c4a5cf67",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "10/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính thành lập xã, phường, thị trấn thuộc các huyện Vĩnh Thuận, Kiên Lương, Phú Quốc, Hòn Đất và thị xã Rạch Giá, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "11806_nd10cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11806_nd10cp.rtf",
+      "path": "raw/vanban/11532/11806_nd10cp.rtf",
+      "sha256": "46da2d09ef0ee0b1d43a388b15d547a368cc20729f9163ba3a2b95905eb64336",
+      "bytes": 21221,
+      "content_type": "text/rtf"
+    }
+  ]
+}

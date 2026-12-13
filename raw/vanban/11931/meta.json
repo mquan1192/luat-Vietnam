@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11931",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11931&classid=1",
+  "fetched_at": "2026-12-13T19:21:51.166182633Z",
+  "page_sha256": "d494480a64889aa0dcdcf5f22347086d321a72188a5806a5eb850a3170dd7f98",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chế độ trợ cấp một lần đối với thân nhân người có công với cách mạng đã chết trước ngày 01 tháng 01 năm 1995"
+  },
+  "files": [
+    {
+      "name": "12224_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12224_nd59cp.rtf",
+      "path": "raw/vanban/11931/12224_nd59cp.rtf",
+      "sha256": "a3597697774d5879f02deeaf4d340bbc5526bfe0ae95d36f006d19bfbd3547bf",
+      "bytes": 14048,
+      "content_type": "text/rtf"
+    }
+  ]
+}

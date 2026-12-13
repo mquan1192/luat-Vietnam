@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14354",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14354&classid=1",
+  "fetched_at": "2026-12-13T19:09:32.014502105Z",
+  "page_sha256": "9c0c123736685f7c14f3dd6b707a2c2061b77a26b2d7cf5f8a8c0fe2925826f9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "11/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết về chuyển giao công nghệ (sửa đổi)"
+  },
+  "files": [
+    {
+      "name": "14767_nd11cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14767_nd11cp.rtf",
+      "path": "raw/vanban/14354/14767_nd11cp.rtf",
+      "sha256": "e0c95b6e4f8991246e2fa413d46e366795fc8322d098adf9fcd421b92043069a",
+      "bytes": 129705,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9603",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9603&classid=1",
+  "fetched_at": "2026-12-13T19:29:47.615288590Z",
+  "page_sha256": "ce57b32b7873e27fe4dd257153dc9f21014808a54d94769b85bdf3ac9254e7cb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "52/2001/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành biện pháp tư pháp đưa vào trường giáo dưỡng"
+  },
+  "files": [
+    {
+      "name": "9764_nd52cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9764_nd52cp.rtf",
+      "path": "raw/vanban/9603/9764_nd52cp.rtf",
+      "sha256": "fbbc01744c46f9bbc96b72fb9869d460a683f2678b9809a98c2223b840a12cf9",
+      "bytes": 43418,
+      "content_type": "text/rtf"
+    }
+  ]
+}

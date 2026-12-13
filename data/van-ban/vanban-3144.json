@@ -1,0 +1,68 @@
+{
+  "id": "vanban-3144",
+  "so_ky_hieu": "29/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-05-08",
+  "trich_yeu": "Nghị định về chế độ nghỉ hưu do sắp xếp tổ chức và nhân sự",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3144&classid=1",
+    "fetched_at": "2026-12-13T19:32:35.654293808Z",
+    "page_sha256": "190de436462bb84c7480aaef2f5dcc9ea9db98fab7f43708d89102d42c8597b6",
+    "files": [
+      {
+        "name": "3144_nd29cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3144_nd29cp.rtf",
+        "path": "raw/vanban/3144/3144_nd29cp.rtf",
+        "sha256": "aa3fc87dfa17eb9f20926d998352fa4d94def1d121ec6c2b8fdf70d8d459ce9e",
+        "bytes": 6914,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/29-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 29/CP NGÀY 8 THÁNG 5 NĂM 1996 VỀ CHẾ ĐỘ NGHỈ HƯU DO SẮP XẾP TỔ CHỨC VÀ NHÂN SỰ",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Điều 145 của Bộ Luật Lao động ngày 23 tháng 6 năm 1994.",
+        "Theo đề nghị của Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ, Bộ trưởng Bộ Lao dộng - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Những cán bộ dân cử, bầu cử của cơ quan Đảng, Mặt trận và các đoàn thể ở tỉnh, thành phố trực thuộc Trung ương, thành phố thuộc tỉnh, quận, huyện, thị xã do sắp xếp tổ chức và nhân sự trong năm 1996 có đủ điều kiện sau đây được hưởng chế độ hưu trí hàng tháng theo quy định tại điểm a, khoản 1, Điều 27, Điều lệ bảo hiểm xã hội ban hành kèm theo Nghị định số 12/CP ngày 26 tháng 1 năm 1995 của Chính phủ:",
+        "1. Nam đủ 55 tuổi, Nữ đủ 50 tuổi và có thời gian đóng bảo hiểm xã hội đủ 20 năm trở lên.",
+        "2. Nam đủ 50 tuổi, nữ đủ 45 tuổi và có đủ 20 năm đóng bảo hiểm xã hội trở lên mà trong 20 năm đó có thời gian làm việc thuộc một trong các trường hợp sau:",
+        "- Đủ 15 năm làm nghề hoặc công việc nặng nhọc, độc hại;",
+        "- Đủ 15 năm làm việc ở nơi có phụ cấp khu vực hệ số từ 0,7 trở lên;",
+        "- Đủ 10 năm công tác ở miền Nam, ở Lào trước ngày 30 tháng 4 năm 1975 hoặc ở Cămpuchia trước ngày 31 tháng 8 năm 1989."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực từ ngày ký. Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ, Bộ trưởng Bộ Lao dộng - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Tổng giám đốc Bảo hiểm xã hội Việt Nam chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

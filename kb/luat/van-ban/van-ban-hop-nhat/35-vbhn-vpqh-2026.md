@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:41:26.216005156+00:00
   - Điều 33. Bảo đảm an toàn, an ninh trong hoạt động hóa chất
   - Điều 34. Nghĩa vụ của tổ chức, cá nhân về bảo đảm an toàn, an ninh hóa chất
   - Điều 35. Khoảng cách an toàn
-- **Mục 2. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT**
+- **Mục 2. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT**
   - Điều 36. Huấn luyện an toàn về chuyên ngành hóa chất
   - Điều 37. Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
   - Điều 38. Biện pháp phòng ngừa, ứng phó sự cố hóa chất
@@ -830,7 +830,7 @@ _35/VBHN-VPQH · Chương VI > Mục 1_
 
 4. Ủy ban nhân dân cấp tỉnh ban hành lộ trình thực hiện quy định về khoảng cách an toàn đối với công trình hóa chất hoạt động trên địa bàn trước ngày quy chuẩn kỹ thuật quy định tại khoản 2 Điều này có hiệu lực mà không đáp ứng khoảng cách an toàn.
 
-#### Mục 2. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT
+#### Mục 2. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT
 
 ##### Điều 36. Huấn luyện an toàn về chuyên ngành hóa chất
 

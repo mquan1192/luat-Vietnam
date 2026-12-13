@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10468",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10468&classid=1",
+  "fetched_at": "2026-12-13T19:27:06.059389409Z",
+  "page_sha256": "14573702db8437a0a577674c0b0245b40cd1c4ef6680625ac2412bca732e079a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "36/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Phước Long, Bù Đăng, Bình Long, Đồng Phú, tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "10682_nd36cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10682_nd36cp.rtf",
+      "path": "raw/vanban/10468/10682_nd36cp.rtf",
+      "sha256": "e640c550443dd5c4eb9711cba80a8893d2d653a44ad535c56807dee4b3ea7ee6",
+      "bytes": 13968,
+      "content_type": "text/rtf"
+    }
+  ]
+}

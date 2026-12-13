@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15104",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15104&classid=1",
+  "fetched_at": "2026-12-13T19:04:14.717263905Z",
+  "page_sha256": "740ccb018736d9b3aa6a3e0fa40840a47db9e7179131823ed98e603e2eafadca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "06/2006/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Quản lý cạnh tranh"
+  },
+  "files": [
+    {
+      "name": "15617_nd6cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15617_nd6cp.rtf",
+      "path": "raw/vanban/15104/15617_nd6cp.rtf",
+      "sha256": "e614cadc90b553d0e268826a97883cc2d8286aac5cef354a3b138d2b150d7100",
+      "bytes": 48164,
+      "content_type": "text/rtf"
+    }
+  ]
+}

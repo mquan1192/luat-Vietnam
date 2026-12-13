@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11966",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11966&classid=1",
+  "fetched_at": "2026-12-13T19:21:35.957004924Z",
+  "page_sha256": "41d8728937c2ee4dd94f4bb5be919b63c3ccb54c4b1408208530ebb801b19a2d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về sửa đổi, bổ sung một số điều của Quy chế Đấu thầu ban hành kèm theo Nghị định số 88/1999/NĐ-CP ngày 01 tháng 9 năm 1999 và Nghị định số 14/2000/NĐ-CP ngày 05 tháng 5 năm 2000 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "12276_nd66cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12276_nd66cp.rtf",
+      "path": "raw/vanban/11966/12276_nd66cp.rtf",
+      "sha256": "961cddf4fe7994b7ddcce1d6cf934bd69c0b22ccdd6eaad300bee8f509ca67aa",
+      "bytes": 186901,
+      "content_type": "text/rtf"
+    }
+  ]
+}

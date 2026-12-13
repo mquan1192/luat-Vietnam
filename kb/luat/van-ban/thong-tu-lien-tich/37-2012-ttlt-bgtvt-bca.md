@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T15:28:37.520023363+00:00
 
 ### Phần mở đầu
 
-BỘ GIAO THÔNG VẬN TẢI - BỘ CÔNG AN BỘ GIAO THÔNG VẬN TẢI BỘ CÔNG AN
+BỘ GIAO THỄNG VẬN TẢI - BỘ CỄNG AN BỘ GIAO THỄNG VẬN TẢI BỘ CỄNG AN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

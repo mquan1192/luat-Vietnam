@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9760",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9760&classid=1",
+  "fetched_at": "2026-12-13T19:29:16.877572184Z",
+  "page_sha256": "ca3a4178ef84b8e2808066378111cc317d4ebff9fd66fddd4014a0100ee15589",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "69/2001/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh bảo vệ quyền lợi người tiêu dùng"
+  },
+  "files": [
+    {
+      "name": "9922_nd69cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9922_nd69cp.rtf",
+      "path": "raw/vanban/9760/9922_nd69cp.rtf",
+      "sha256": "735fbef636581cd09b1d9e68000be409eeb94c76ebff4568fc4f78a02c14159e",
+      "bytes": 73153,
+      "content_type": "text/rtf"
+    }
+  ]
+}

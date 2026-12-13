@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13120",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13120&classid=1",
+  "fetched_at": "2026-12-13T19:17:48.740723886Z",
+  "page_sha256": "a4ba950f92690dfc3f8f50a1749de202a2d8eaa76200471fdc51abfe4398145b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các quận Ninh Kiều, Bình Thuỷ, Cái Răng, Ô Môn, các huyện Phong Điền, Cờ Đỏ, Vĩnh Thạnh, Thốt Nốt và các xã, phường, thị trấn thuộc thành phố Cần Thơ trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "13498_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13498_nd5cp.rtf",
+      "path": "raw/vanban/13120/13498_nd5cp.rtf",
+      "sha256": "3c2db1f51891fa5f5e262041e45ec78afedd2baf5b25f7aa84ed6d5463b1a7b9",
+      "bytes": 51366,
+      "content_type": "text/rtf"
+    }
+  ]
+}

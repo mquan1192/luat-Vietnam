@@ -111,7 +111,7 @@ fetched_at: 2026-12-13T05:39:01.193325454+00:00
   - Điều 67. Quỹ bù trừ
   - Điều 68. Tạm ngừng, đình chỉ, khôi phục hoạt động đăng ký, lưu ký, bù trừ, thanh toán chứng khoán của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam và công ty con
   - Điều 69. Ngân hàng thanh toán
-- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
+- **Chương VI**
 - **Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN**
   - Điều 70. Thẩm quyền cấp, cấp lại, điều chỉnh, thu hồi Giấy phép thành lập và hoạt động kinh doanh chứng khoán
   - Điều 71. Đăng ký doanh nghiệp, đăng ký kinh doanh
@@ -1903,7 +1903,11 @@ c) Ngân hàng thương mại được lựa chọn là ngân hàng thanh toán 
 
 4. Chính phủ quy định hồ sơ, trình tự, thủ tục đăng ký làm ngân hàng thanh toán.
 
-### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
+### Chương VI
+
+CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí
+
+QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
 #### Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN
 

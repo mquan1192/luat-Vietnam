@@ -73,7 +73,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CƠ QUAN THI HÀNH ÁN DÂN SỰ, THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN THI HÀNH ÁN DÂN SỰ, CHẤP HÀNH VIÊN, THẨM TRA VIÊN, THƯ KÝ THI HÀNH ÁN"
+      "tieu_de": "CƠ QUAN THI HÀNH ÁN DÂN SỰ, THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN THI HÀNH ÁN DÂN SỰ,",
+      "noi_dung": [
+        "CHẤP HÀNH VIẤN, THẨM TRA VIẤN, THƯ Kí THI HÀNH ÁN"
+      ]
     },
     {
       "kind": "dieu",

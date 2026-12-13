@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12385",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12385&classid=1",
+  "fetched_at": "2026-12-13T19:18:58.551959313Z",
+  "page_sha256": "29bef8f3f7164d8003cdf94147e1068091ffdcb714261c3d3c9805db6ecde29d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "147/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về điều kiện, thủ tục cấp giấy phép và quản lý hoạt động của các cơ sở cai nghiện ma tuý tự nguyện"
+  },
+  "files": [
+    {
+      "name": "12706_nd147cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12706_nd147cp.rtf",
+      "path": "raw/vanban/12385/12706_nd147cp.rtf",
+      "sha256": "fe2943525ceaec27e6ac1d87f3342d1a2e435dddc3122cce46a3532265ba49c1",
+      "bytes": 787429,
+      "content_type": "text/rtf"
+    }
+  ]
+}

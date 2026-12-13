@@ -410,7 +410,7 @@ Huỳnh Văn Tí Huỳnh Quang Hải Bùi Văn Ga
 
 Phụ lục I Danh mục vùng có điều kiện kinh tế - xã hội khó khăn và đặc biệt khó khăn (Kèm theo Thông tư liên tịch số 09/2016/TTLT-BGDĐT-BTC-BLĐTBXH ngày 30 tháng 3 năm 2016 của Liên Bộ Giáo dục và Đào tạo, Bộ Tài chính và Bộ Lao động - Thương binh và Xã hội)
 
-CÁC VĂN BẢN CỦA CƠ QUAN CÓ THẨM QUYỀN BAN HÀNH DANH MỤC VÙNG, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN VÀ ĐẶC BIỆT KHÓ KHĂN
+CÁC VĂN BẢN CỦA CƠ QUAN Cể THẨM QUYỀN BAN HÀNH DANH MỤC VÙNG, ĐỊA BÀN Cể ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHỂ KHĂN VÀ ĐẶC BIỆT KHỂ KHĂN
 
 1. Quyết định số 539/QĐ-TTg ngày 01 tháng 4 năm 2013 của Thủ tướng Chính phủ về việc phê duyệt Danh sách các xã đặc biệt khó khăn vùng bãi ngang ven biển và hải đảo giai đoạn 2013 - 2015.
 

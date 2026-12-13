@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3135&classid=1",
+  "fetched_at": "2026-12-13T19:34:11.273957973Z",
+  "page_sha256": "6749188cc73d5f15b1754d35ad14a272586f2a69d5f5466da1a989e290ecffbc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "10/CP",
+    "Trích yếu": "Nghị định ban hành quy chế quản lý dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "3135_nd10cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3135_nd10cp.rtf",
+      "path": "raw/vanban/3135/3135_nd10cp.rtf",
+      "sha256": "2be803af490b91897d300cab17f030e32d121d18fe1664da038c9b9cb21fcc07",
+      "bytes": 39958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

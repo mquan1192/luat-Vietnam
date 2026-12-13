@@ -1392,7 +1392,7 @@ _49/VBHN-VPQH · Chương III_
 
 a) Đường cao tốc do Nhà nước đầu tư theo hình thức đầu tư công;
 
-b) Đường cao tốc được đầu tư theo các hình thức khác khi kết thúc hợp đồng, chuyển giao cho Nhà nước.
+b) Đường cao tốc được đầu tư theo cỏc hỡnh thức khỏc khi kết thỳc hợp đồng, chuyển giao cho Nhà nước.
 
 2. Quản lý, sử dụng các nguồn thu từ phí sử dụng đường cao tốc được quy định như sau:
 

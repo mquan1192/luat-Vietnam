@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13571",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13571&classid=1",
+  "fetched_at": "2026-12-13T19:10:51.478096531Z",
+  "page_sha256": "5b0f74703378ed461b6cb64c803918a24581b0c1ad11d9b15693460eea5f1e9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "195/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Lào Cai thuộc tỉnh Lào Cai; thành lập các phường thuộc thành phố Lào Cai"
+  },
+  "files": [
+    {
+      "name": "13959_nd195cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13959_nd195cp.rtf",
+      "path": "raw/vanban/13571/13959_nd195cp.rtf",
+      "sha256": "f561ad1d4e44acf48db4f573df7655eb41ee4e410d2ff676f0be442d3e06193c",
+      "bytes": 13258,
+      "content_type": "text/rtf"
+    }
+  ]
+}

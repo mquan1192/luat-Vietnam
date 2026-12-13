@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14380",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14380&classid=1",
+  "fetched_at": "2026-12-13T19:08:58.609994179Z",
+  "page_sha256": "920b231b553802b5f8e6c837e294ab6823daf00bdb2e13c139bd166523e57eec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "24/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường thuộc các quận Hải Châu, Liên Chiểu và Ngũ Hành Sơn, thành phố Đà Nẵng"
+  },
+  "files": [
+    {
+      "name": "14797_nd24cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14797_nd24cp.rtf",
+      "path": "raw/vanban/14380/14797_nd24cp.rtf",
+      "sha256": "1f4103576af6044d7d2cca021f86717df9ab2ec33475fdbd2c6abe9e80a06f1d",
+      "bytes": 14479,
+      "content_type": "text/rtf"
+    }
+  ]
+}

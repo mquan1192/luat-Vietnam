@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T15:30:07.646077489+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ - BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ - BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -466,7 +466,7 @@ Hệ số nhuận bút = Số lượng độ dài tin bài x hệ số giá tr�
 
 TT
 
-Thể loại Đơn vị độ dài tin Hệ số giá trị tin bài Tin tổng hợp Tin viết, Trả lời bạn đọc Bài viết ngắn Tranh, ảnh Tin dịch xuôi Bài dịch xuôi Tin dịch ngược Bài dịch ngược Bài viết tổng hợp, nghiên cứu, phân tích, phỏng vấn Tác phẩm văn học nghệ thuật dân gian ½ trang A4 ½ trang A4 01 trang A4 01 Ảnh ½ trang A4 01 trang A4 ½ trang A4 01 trang A4 01 trang A4
+Thể loại Đơn vị độ dài tin Hệ số giỏ trị tin bài Tin tổng hợp Tin viết, Trả lời bạn đọc Bài viết ngắn Tranh, ảnh Tin dịch xuụi Bài dịch xuụi Tin dịch ngược Bài dịch ngược Bài viết tổng hợp, nghiờn cứu, phõn tớch, phỏng vấn Tỏc phẩm văn học nghệ thuật dõn gian ẵ trang A4 ẵ trang A4 01 trang A4 01 Ảnh ẵ trang A4 01 trang A4 ẵ trang A4 01 trang A4 01 trang A4
 
 1,5 1,5 1,5
 

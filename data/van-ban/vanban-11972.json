@@ -1,0 +1,83 @@
+{
+  "id": "vanban-11972",
+  "so_ky_hieu": "68/2003/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2003-06-13",
+  "trich_yeu": "Nghị định thành lập thị trấn Hương Sơn thuộc huyện Phú Bình, tỉnh Thái Nguyên",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11972&classid=1",
+    "fetched_at": "2026-12-13T19:21:31.350451276Z",
+    "page_sha256": "6072c1b276bc58bbad70fa37d1af01ea2d5871276a63fb78f5f7c75efb404426",
+    "files": [
+      {
+        "name": "12283_nd68cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12283_nd68cp.rtf",
+        "path": "raw/vanban/11972/12283_nd68cp.rtf",
+        "sha256": "3f0ed9d3cc3e81e4ee8e8af4d28eefa1be249b9ef6d070142488c12b4e7d97e2",
+        "bytes": 9261,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/68-2003-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 68/2003/NĐ-CP |  | -------------------------------------------------------------------------------------- | TH.30b |",
+        "|  |  | Hà Nội, ngày 13 tháng 6 năm 2003 |",
+        "Nghị định của chính phủ",
+        "Về việc thành lập thị trấn Hương Sơn",
+        "thuộc huyện Phú Bình, tỉnh Thái Nguyên",
+        "____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch ủy ban nhân dân tỉnh Thái Nguyên,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thị trấn Hương Sơn thuộc huyện Phú Bình trên cơ sở sáp nhập toàn bộ diện tích tự nhiên và dân số của xã Hương Sơn và thị trấn úc Sơn.",
+        "Thị trấn Hương Sơn có 978,49 ha diện tích tự nhiên và 7.910 nhân khẩu.",
+        "Địa giới hành chính thị trấn Hương Sơn : Đông giáp các xã Tân Hoà, Lương Phú; Tây giáp xã Xuân Phương; Nam giáp xã Kha Sơn; Bắc giáp xã Tân Kim."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Thái Nguyên, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- Hội đồng nhân dân, ủy ban nhân dân",
+        "tỉnh Thái Nguyên,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Công an, Quốc phòng, Nội vụ,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "CÁC VỤ : ĐP, TCCB, TH,",
+        "- Lưu : NC (5b), Văn thư. Phan Văn Khải - Đã ký"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

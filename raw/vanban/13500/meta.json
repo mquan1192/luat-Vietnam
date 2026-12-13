@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13500",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13500&classid=1",
+  "fetched_at": "2026-12-13T19:11:17.923134735Z",
+  "page_sha256": "1f24aa44036cd9c1899d42ca867c10815ca3535a53b34e100f9fa9423546b055",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "179/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định quản lý nhà nước về chất lượng sản phẩm, hàng hoá"
+  },
+  "files": [
+    {
+      "name": "13886_nd179cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13886_nd179cp.rtf",
+      "path": "raw/vanban/13500/13886_nd179cp.rtf",
+      "sha256": "4f66fd2e828e063ee8a18eda00e664457a101530f35586ad3b962e53d37be9b8",
+      "bytes": 111950,
+      "content_type": "text/rtf"
+    }
+  ]
+}

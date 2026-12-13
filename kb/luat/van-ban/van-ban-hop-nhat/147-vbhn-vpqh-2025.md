@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
   - Điều 28. Người có quyền đề nghị hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 29. Nhận, thụ lý đơn đề nghị hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 30. Hủy bỏ quyết định hoãn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
-- **Mục 2. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
+- **Mục 2. TRÈNH TỰ, THỦ TỤC XEM XẪT, QUYẾT ĐỊNH VIỆC TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CỀN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
   - Điều 31. Tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 32. Thẩm quyền đề nghị tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 33. Nhận, thụ lý hồ sơ đề nghị tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
@@ -101,7 +101,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 PHÁP LỆNH
 
-TRÌNH TỰ, THỦ TỤC TÒA ÁN NHÂN DÂN XEM XÉT, QUYẾT ĐỊNH
+TRÈNH TỰ, THỦ TỤC TỀA ÁN NHÂN DÂN XEM XẪT, QUYẾT ĐỊNH
 
 VIỆC ĐƯA NGƯỜI NGHIỆN MA TÚY TỪ ĐỦ 12 TUỔI ĐẾN DƯỚI 18 TUỔI VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
@@ -621,7 +621,7 @@ h) Hiệu lực của quyết định;
 
 i) Nơi nhận quyết định.
 
-#### Mục 2. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
+#### Mục 2. TRÈNH TỰ, THỦ TỤC XEM XẪT, QUYẾT ĐỊNH VIỆC TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CỀN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
 ##### Điều 31. Tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13638",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13638&classid=1",
+  "fetched_at": "2026-12-13T19:10:33.910195197Z",
+  "page_sha256": "034f46b8f087c9dadee6e1de4f25427f0587e87f4351cf058737ba39cf0a9ee0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "203/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định mức lương tối thiểu"
+  },
+  "files": [
+    {
+      "name": "14026_nd203cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14026_nd203cp.rtf",
+      "path": "raw/vanban/13638/14026_nd203cp.rtf",
+      "sha256": "a13625f30d93b2ed8b8fc8b8f04ae4482ec66dbe36435dbf0629b66cce391ac7",
+      "bytes": 16688,
+      "content_type": "text/rtf"
+    }
+  ]
+}

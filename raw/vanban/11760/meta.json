@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11760",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11760&classid=1",
+  "fetched_at": "2026-12-13T19:22:35.201159198Z",
+  "page_sha256": "13eee3195333438260d5efc1cc7f60043aa8bb762cad4c3f1f1d328462f92d76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "38/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về chuyển đổi một số doanh nghiệp có vốn đầu tư nước ngoài sang hoạt động theo hình thức Công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "12045_nd38cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12045_nd38cp.rtf",
+      "path": "raw/vanban/11760/12045_nd38cp.rtf",
+      "sha256": "31d05108962ee58f34c546ead212e73fb9c6895cce4b8f7650c192d73ce2f395",
+      "bytes": 66140,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13514",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13514&classid=1",
+  "fetched_at": "2026-12-13T19:11:06.916454993Z",
+  "page_sha256": "b9cb338493823df60f4a902e92d4f16f34165291d871d662da348f867ae56d9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "184/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết việc thi hành Pháp lệnh Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "13900_nd184cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13900_nd184cp.rtf",
+      "path": "raw/vanban/13514/13900_nd184cp.rtf",
+      "sha256": "f160ae1bb655566f49f30df0e13526ed53dc629a7652748c23e617846545ee57",
+      "bytes": 96246,
+      "content_type": "text/rtf"
+    }
+  ]
+}

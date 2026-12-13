@@ -324,7 +324,7 @@ BỘ TRƯỞNG
 
 Nguyễn Chí Dũng
 
-DANH MỤC MẪU VĂN BẢN SỬ DỤNG TRONG ĐĂNG KÝ LIÊN THÔNG ĐĂNG KÝ ĐẦU TƯ VÀ ĐĂNG KÝ DOANH NGHIỆP
+DANH MỤC MẪU VĂN BẢN SỬ DỤNG TRONG ĐĂNG Kí LIẤN THỄNG ĐĂNG Kí ĐẦU TƯ VÀ ĐĂNG Kí DOANH NGHIỆP
 
 (Kèm theo Thông tư số 02/2017/TT-BKHĐT ngày 18/4/2017 của Bộ Kế hoạch và Đầu tư) STT Danh mục Ký hiệu Giấy biên nhận hồ sơ đăng ký đầu tư và đăng ký doanh nghiệp
 

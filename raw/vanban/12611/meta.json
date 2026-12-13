@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12611",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12611&classid=1",
+  "fetched_at": "2026-12-13T19:16:43.370504307Z",
+  "page_sha256": "77342065183a52ca948fd117fa426d06e9bf97d4dfeb35bc6fe5a923ac04d993",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đồng Tháp nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12940_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12940_nd35cp.rtf",
+      "path": "raw/vanban/12611/12940_nd35cp.rtf",
+      "sha256": "efc16eeac4dfe3ed7e113bf48eddfcdbf41894cfdf3899cdbd55a902e185db1b",
+      "bytes": 33810,
+      "content_type": "text/rtf"
+    }
+  ]
+}

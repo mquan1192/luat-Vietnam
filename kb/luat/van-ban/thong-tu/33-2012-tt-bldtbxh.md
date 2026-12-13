@@ -187,7 +187,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Phạm Minh Huân Mẫu số 1 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP
 
 DANH SÁCH LAO ĐỘNG TẠI THỜI ĐIỂM CÔNG BỐ GIÁ TRỊ DOANH NGHIỆP
 
@@ -239,7 +239,7 @@ NGƯỜI LẬP BIỂU
 
 Mẫu số 2 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP
 
 Số Họ và tên TT (A)
 
@@ -261,7 +261,7 @@ NGƯỜI LẬP BIỂU
 
 (Ký, ghi rõ họ tên) Ngày…tháng…năm … GIÁM ĐỐC DOANH NGHIỆP (Ký tên, đóng dấu) Ghi chú: Cột (B): số lao động đủ điều kiện nghỉ hưu theo quy định tại Nghị định số 152/2006/NĐ-CP ngày 22/12/2006 của Chính phủ hướng dẫn một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc tại thời điểm công bố giá trị doanh nghiệp.
 
-Mẫu số 3 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP Số TT Họ và tên
+Mẫu số 3 Ban hành kốm theo Thụng tư số 33/2012/TT-BLĐTBXH ngày 20 thỏng 12 năm 2012 của Bộ Lao động - Thương binh và Xó hội TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP Số TT Họ và tờn
 
 (A)
 
@@ -291,11 +291,11 @@ NGƯỜI LẬP BIỂU
 
 (Ký, ghi rõ họ tên) Ngày... tháng … năm … GIÁM ĐỐC DOANH NGHIỆP (Ký tên, đóng dấu) Mẫu số 4 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP
 
 Số TT Họ và tên
 
-DANH SÁCH LAO ĐỘNG KHÔNG BỐ TRÍ ĐƯỢC VIỆC LÀM Ở CÔNG TY CỔ PHẦN TẠI THỜI ĐIỂM CÔNG BỐ GIÁ TRỊ DOANH NGHIỆP
+DANH SÁCH LAO ĐỘNG KHỄNG BỐ TRÍ ĐƯỢC VIỆC LÀM Ở CỄNG TY CỔ PHẦN TẠI THỜI ĐIỂM CỄNG BỐ GIÁ TRỊ DOANH NGHIỆP
 
 Số thứ tự ở biểu mẫu số 1 Tháng, năm sinh Tổng thời gian Thời gian thực tế làm đã đóng bảo Ghi việc trong khu hiểm xã hội chú (năm, Nam Nữ vực nhà nước tháng) (năm, tháng)
 
@@ -321,7 +321,7 @@ NGƯỜI LẬP BIỂU
 
 (II) Số lao động phải chấm dứt hợp đồng lao động và trả trợ cấp mất việc làm theo quy định của pháp luật lao động.
 
-Mẫu số 5 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP
+Mẫu số 5 Ban hành kốm theo Thụng tư số 33/2012/TT-BLĐTBXH ngày 20 thỏng 12 năm 2012 của Bộ Lao động - Thương binh và Xó hội TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP
 
 DANH SÁCH LAO ĐỘNG SẼ CHUYỂN SANG LÀM VIỆC Ở CÔNG TY CỔ PHẦN TẠI THỜI ĐIỂM CÔNG BỐ GIÁ TRỊ DOANH NGHIỆP
 
@@ -351,7 +351,7 @@ NGƯỜI LẬP BIỂU
 
 Mẫu số 6 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN DOANH NGHIỆP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN DOANH NGHIỆP
 
 PHƯƠNG ÁN SỬ DỤNG LAO ĐỘNG
 
@@ -407,7 +407,7 @@ NGƯỜI LẬP BIỂU
 
 (Ký, ghi rõ họ tên) Ngày….…tháng…năm ..… GIÁM ĐỐC DOANH NGHIỆP (Ký tên, đóng dấu) Mẫu số 7 Ban hành kèm theo Thông tư số 33/2012/TT-BLĐTBXH ngày 20 tháng 12 năm 2012 của Bộ Lao động - Thương binh và Xã hội
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN BÁO CÁO THỰC HIỆN CHÍNH SÁCH ĐỐI BCĐ CỔ PHẦN HÓA DOANH VỚI NGƯỜI LAO ĐỘNG Ở DOANH NGHIỆP CỔ PHẦN HÓA NGHIỆP (TÊN DOANH NGHIỆP)
+TẤN CƠ QUAN Cể THẨM QUYỀN BÁO CÁO THỰC HIỆN CHÍNH SÁCH ĐỐI BCĐ CỔ PHẦN HỂA DOANH VỚI NGƯỜI LAO ĐỘNG Ở DOANH NGHIỆP CỔ PHẦN HỂA NGHIỆP (TẤN DOANH NGHIỆP)
 
 STT 1.1 1.2 1.3 2.1 2.2 2.3 3.1 3.2 3.3 4.1
 

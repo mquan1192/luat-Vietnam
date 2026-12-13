@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2162",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2162&classid=1",
+  "fetched_at": "2026-12-13T19:35:39.666210262Z",
+  "page_sha256": "477c472ed2cc4f0eb6a374f0ffc94a5e13d0cc5bc5b1bcd32ebe0dbc41c74388",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "193/CP",
+    "Trích yếu": "Nghị định quy định về lệ phí trước bạ"
+  },
+  "files": [
+    {
+      "name": "2162_nd193cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2162_nd193cp.rtf",
+      "path": "raw/vanban/2162/2162_nd193cp.rtf",
+      "sha256": "e74ce768f346723b27955071aafbff7c571c18669713754bf94637bd1c15ea99",
+      "bytes": 17436,
+      "content_type": "text/rtf"
+    }
+  ]
+}

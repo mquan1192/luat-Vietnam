@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11956",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11956&classid=1",
+  "fetched_at": "2026-12-13T19:21:49.193690353Z",
+  "page_sha256": "455afbed99e5129e88d766673be471fe50a3b76f717dc30cd7fbe413f4719550",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "12250_nd60cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12250_nd60cp.rtf",
+      "path": "raw/vanban/11956/12250_nd60cp.rtf",
+      "sha256": "b9be941eaa7900454b5e51b1c1ec103bfe849cc06b3f7dd2eba2b1fcdbdcf9f7",
+      "bytes": 316588,
+      "content_type": "text/rtf"
+    }
+  ]
+}

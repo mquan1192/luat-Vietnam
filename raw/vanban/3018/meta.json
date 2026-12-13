@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3018",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3018&classid=1",
+  "fetched_at": "2026-12-13T19:35:06.113955357Z",
+  "page_sha256": "c9352900e34253a895c61b516a923a87e43325db84ca2fcdcbdab0e6eb1e0838",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "28/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số Điều của Pháp lệnh ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng"
+  },
+  "files": [
+    {
+      "name": "3018_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3018_nd28cp.rtf",
+      "path": "raw/vanban/3018/3018_nd28cp.rtf",
+      "sha256": "4b4ca8c71cd25c074548c2b95d0320034f845dc3de60afa8603a0e61a15f76ff",
+      "bytes": 123602,
+      "content_type": "text/rtf"
+    }
+  ]
+}

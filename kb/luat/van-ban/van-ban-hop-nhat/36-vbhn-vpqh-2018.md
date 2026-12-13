@@ -54,8 +54,8 @@ fetched_at: 2026-12-13T06:01:40.305133565+00:00
   - Điều 16. Phân loại và phân cấp công trình thủy lợi
   - Điều 17. Yêu cầu trong đầu tư xây dựng công trình thủy lợi
   - Điều 18. Đầu tư xây dựng đập, hồ chứa nước
-- **Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI**
-- **Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI**
+- **Chương IV**
+- **Mục 1**
   - Điều 19. Nguyên tắc quản lý, khai thác công trình thủy lợi
   - Điều 20. Nội dung quản lý, khai thác công trình thủy lợi
   - Điều 21. Trách nhiệm quản lý công trình thủy lợi
@@ -483,9 +483,15 @@ d) Đối với đập, hồ chứa nước lớn có tràn tự do phải lắp
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+### Chương IV
 
-#### Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI
+QUẢN Lí, KHAI THÁC CỄNG TRÈNH THỦY LỢI VÀ
+
+VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+
+#### Mục 1
+
+QUẢN Lí, KHAI THÁC CỄNG TRÈNH THỦY LỢI
 
 ##### Điều 19. Nguyên tắc quản lý, khai thác công trình thủy lợi
 

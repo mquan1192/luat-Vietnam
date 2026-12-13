@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11823",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11823&classid=1",
+  "fetched_at": "2026-12-13T19:22:21.990857447Z",
+  "page_sha256": "faedd807105783bbd27f94414695dd9dc734553721187e43e7323958e268e572",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "45/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "12109_nd45cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12109_nd45cp.rtf",
+      "path": "raw/vanban/11823/12109_nd45cp.rtf",
+      "sha256": "3fefe6eab86e3ecc173b705eaa69036688102b96acf7447268105beb51674a53",
+      "bytes": 29546,
+      "content_type": "text/rtf"
+    }
+  ]
+}

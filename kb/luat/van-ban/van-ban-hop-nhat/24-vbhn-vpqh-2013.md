@@ -113,11 +113,11 @@ fetched_at: 2026-12-13T06:06:25.400856945+00:00
   - Điều 66. Thẩm quyền cấp giấy phép xây dựng
   - Điều 67. Trách nhiệm của cơ quan cấp giấy phép xây dựng
   - Điều 68. Quyền và nghĩa vụ của người xin cấp giấy phép xây dựng
-- **Mục 2. GIẢI PHÓNG MẶT BẰNG XÂY DỰNG CÔNG TRÌNH**
+- **Mục 2. GIẢI PHỂNG MẶT BẰNG XÂY DỰNG CỄNG TRÈNH**
   - Điều 69. Yêu cầu đối với giải phóng mặt bằng xây dựng công trình
   - Điều 70. Nguyên tắc đền bù tài sản để giải phóng mặt bằng xây dựng công trình
   - Điều 71. Tổ chức giải phóng mặt bằng xây dựng công trình
-- **Mục 3. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
+- **Mục 3. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
   - Điều 72. Điều kiện để khởi công xây dựng công trình
   - Điều 73. Điều kiện thi công xây dựng công trình
   - Điều 74. Yêu cầu đối với công trường xây dựng
@@ -133,7 +133,7 @@ fetched_at: 2026-12-13T06:06:25.400856945+00:00
   - Điều 84. Sự cố công trình xây dựng
   - Điều 85. Di dời công trình
   - Điều 86. Phá dỡ công trình xây dựng
-- **Mục 4. GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH**
+- **Mục 4. GIÁM SÁT THI CỄNG XÂY DỰNG CỄNG TRÈNH**
   - Điều 87. Giám sát thi công xây dựng công trình
   - Điều 88. Yêu cầu của việc giám sát thi công xây dựng công trình
   - Điều 89. Quyền và nghĩa vụ của chủ đầu tư xây dựng công trình trong việc giám sát thi công xây dựng công trình
@@ -1442,7 +1442,7 @@ c) Thông báo ngày khởi công xây dựng bằng văn bản cho Ủy ban nh�
 
 d) Thực hiện đúng nội dung của giấy phép xây dựng; khi có sự điều chỉnh, thay đổi thiết kế phải được sự chấp thuận của cơ quan cấp giấy phép xây dựng.
 
-#### Mục 2. GIẢI PHÓNG MẶT BẰNG XÂY DỰNG CÔNG TRÌNH
+#### Mục 2. GIẢI PHỂNG MẶT BẰNG XÂY DỰNG CỄNG TRÈNH
 
 ##### Điều 69. Yêu cầu đối với giải phóng mặt bằng xây dựng công trình
 
@@ -1504,7 +1504,7 @@ c) Thời gian giải phóng mặt bằng xây dựng phải đáp ứng tiến 
 
 6. Người nào cố ý làm sai quy định về đền bù tài sản khi giải phóng mặt bằng xây dựng để vụ lợi hoặc gây thiệt hại tài sản của Nhà nước, tổ chức, cá nhân thì tùy theo mức độ vi phạm sẽ bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-#### Mục 3. THI CÔNG XÂY DỰNG CÔNG TRÌNH
+#### Mục 3. THI CỄNG XÂY DỰNG CỄNG TRÈNH
 
 ##### Điều 72. Điều kiện để khởi công xây dựng công trình
 
@@ -1822,7 +1822,7 @@ b) Người đang sở hữu hoặc sử dụng công trình thuộc diện ph�
 
 c) Người có trách nhiệm quyết định phá dỡ công trình phải chịu trách nhiệm trước pháp luật về hậu quả do không ra quyết định, quyết định không kịp thời, quyết định trái với quy định của pháp luật.
 
-#### Mục 4. GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
+#### Mục 4. GIÁM SÁT THI CỄNG XÂY DỰNG CỄNG TRÈNH
 
 ##### Điều 87. Giám sát thi công xây dựng công trình
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12638",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12638&classid=1",
+  "fetched_at": "2026-12-13T19:15:53.517132808Z",
+  "page_sha256": "ffb6d66f24f54cd4af1d78ca297fe3df79180344d0fa151083ea877c2c88b27a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bà Rịa - Vũng Tàu nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12967_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12967_nd56cp.rtf",
+      "path": "raw/vanban/12638/12967_nd56cp.rtf",
+      "sha256": "ec39d8400f3720ee5e21dc750ec85654b1e682e5ed6200105d0987ba0bd0611c",
+      "bytes": 32949,
+      "content_type": "text/rtf"
+    }
+  ]
+}

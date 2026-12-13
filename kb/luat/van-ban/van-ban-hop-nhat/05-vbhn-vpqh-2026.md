@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 21. Yêu cầu chung đối với thử nghiệm có kiểm soát công nghệ, quy trình, giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh mới
   - Điều 22. Miễn, loại trừ trách nhiệm trong hoạt động thử nghiệm có kiểm soát
   - Điều 23. Bảo vệ người tham gia thử nghiệm có kiểm soát
-- **Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
+- **Mục 3**
   - Điều 24. Xử lý tài sản trang bị thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
   - Điều 25. Quyền quản lý, sử dụng, quyền sở hữu kết quả nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo
   - Điều 26. Kiểm soát chuyển giao kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách nhà nước cho tổ chức, cá nhân nước ngoài
@@ -619,7 +619,11 @@ _05/VBHN-VPQH · Chương II > Mục 2_
 
 6. Trách nhiệm khác theo quy định của pháp luật.
 
-#### Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 3
+
+XỬ Lí TÀI SẢN, QUẢN Lí VÀ THƯƠNG MẠI HỂA KẾT QUẢ
+
+NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 24. Xử lý tài sản trang bị thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
 

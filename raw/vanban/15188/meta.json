@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15188",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15188&classid=1",
+  "fetched_at": "2026-12-13T19:03:32.231294865Z",
+  "page_sha256": "a7c521e5116762b39f971bb3ebb578b209ecf7c23b24d6b927a34c36a3bea075",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh nhân khẩu một số xã thuộc các huyện Sa Thầy, Đắk Hà và thị xã Kon Tum; điều chỉnh địa giới hành chính xã Sa Nhơn, thành lập xã Hơ Moong..."
+  },
+  "files": [
+    {
+      "name": "15701_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15701_nd28cp.rtf",
+      "path": "raw/vanban/15188/15701_nd28cp.rtf",
+      "sha256": "fc2736e8925032793c7d173bfeb778f179af213d5159614c70780d4e4e348ed4",
+      "bytes": 44032,
+      "content_type": "text/rtf"
+    }
+  ]
+}

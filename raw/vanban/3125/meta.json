@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3125",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3125&classid=1",
+  "fetched_at": "2026-12-13T19:32:54.526722153Z",
+  "page_sha256": "52dd2865e9eb8b39e4a2767926da0aff48b282cdd8284e0dd9e30b07fe125977",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "21/CP",
+    "Trích yếu": "Nghị định về việc sửa đổi, bổ sung Điều 5 và Điều 7 của Nghị định số 61/CP ngày 5-7-1994 của Chính phủ về mua bán và kinh doanh Nhà ở"
+  },
+  "files": [
+    {
+      "name": "3125_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3125_nd21cp.rtf",
+      "path": "raw/vanban/3125/3125_nd21cp.rtf",
+      "sha256": "f82c9aa68e8e0b73fc2f9414ccfb687977ec631f90d202729268a5c45f1b5763",
+      "bytes": 18691,
+      "content_type": "text/rtf"
+    }
+  ]
+}

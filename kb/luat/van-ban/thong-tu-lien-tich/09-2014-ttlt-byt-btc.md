@@ -290,7 +290,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục 1 DANH MỤC CƠ SỞ Y TẾ DỰ PHÒNG, CƠ QUAN, ĐƠN VỊ THỰC HIỆN NHIỆM VỤ Y TẾ DỰ PHÒNG (Ban hành kèm theo Thông tư liên tịch số 09/2014/TTLT-BYT-BTC ngày 26 tháng 02 năm 2014 của Bộ Y tế - Bộ Tài chính) I. CƠ SỞ Y TẾ DỰ PHÒNG TRỰC THUỘC BỘ Y TẾ, CÁC BỘ, CƠ QUAN NGANG BỘ, CƠ QUAN THUỘC CHÍNH PHỦ:
+Phụ lục 1 DANH MỤC CƠ SỞ Y TẾ DỰ PHỀNG, CƠ QUAN, ĐƠN VỊ THỰC HIỆN NHIỆM VỤ Y TẾ DỰ PHỀNG (Ban hành kốm theo Thụng tư liờn tịch số 09/2014/TTLT-BYT-BTC ngày 26 thỏng 02 năm 2014 của Bộ Y tế - Bộ Tài chớnh) I. CƠ SỞ Y TẾ DỰ PHỀNG TRỰC THUỘC BỘ Y TẾ, CÁC BỘ, CƠ QUAN NGANG BỘ, CƠ QUAN THUỘC CHÍNH PHỦ:
 
 1. Viện Vệ sinh dịch tễ trung ương.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12365",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12365&classid=1",
+  "fetched_at": "2026-12-13T19:19:15.583240870Z",
+  "page_sha256": "b4785bac2aea1a265adff442e024dd9027294a140490d4b01b6f12f917794c28",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "138/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các huyện Năm Căn và Phú Tân, tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "12686_nd138cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12686_nd138cp.rtf",
+      "path": "raw/vanban/12365/12686_nd138cp.rtf",
+      "sha256": "d9ce4aa68691b6a200dab49c8e08296bcb51f8dde5b4b7b6199a06284a5e02b5",
+      "bytes": 12438,
+      "content_type": "text/rtf"
+    }
+  ]
+}

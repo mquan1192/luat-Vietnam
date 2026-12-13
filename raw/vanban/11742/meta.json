@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11742",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11742&classid=1",
+  "fetched_at": "2026-12-13T19:23:00.143402407Z",
+  "page_sha256": "2ca29edc7d46024497bd5a3d8d3a13af94404053122586871bb9f8c9acba2fa7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định việc phát hành công trái xây dựng tổ quốc năm 2003 - Công trái giáo dục"
+  },
+  "files": [
+    {
+      "name": "12027_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12027_nd28cp.rtf",
+      "path": "raw/vanban/11742/12027_nd28cp.rtf",
+      "sha256": "cabfe11cd5c68e0ef0e13b5b4c530c427797a051718e35aff23ad32067f47976",
+      "bytes": 31950,
+      "content_type": "text/rtf"
+    }
+  ]
+}

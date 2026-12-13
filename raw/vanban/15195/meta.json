@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15195",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15195&classid=1",
+  "fetched_at": "2026-12-13T19:03:23.562906880Z",
+  "page_sha256": "9b52d68f5d36ea0a9e31ebd148eeb0435343551558ae9c70014868035fbc00a6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại"
+  },
+  "files": [
+    {
+      "name": "15708_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15708_nd35cp.rtf",
+      "path": "raw/vanban/15195/15708_nd35cp.rtf",
+      "sha256": "954a0a9051401209cc9625dea05de9096e6314fbec15ab556f46169300aac72d",
+      "bytes": 166400,
+      "content_type": "text/rtf"
+    }
+  ]
+}

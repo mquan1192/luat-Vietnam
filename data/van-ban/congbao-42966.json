@@ -2729,8 +2729,11 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ",
-      "vi_tri": "Chương IX"
+      "vi_tri": "Chương IX",
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG CỄNG TRÈNH HẠ TẦNG",
+        "KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ"
+      ]
     },
     {
       "kind": "dieu",

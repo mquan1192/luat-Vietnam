@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14418",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14418&classid=1",
+  "fetched_at": "2026-12-13T19:08:42.777235006Z",
+  "page_sha256": "40baf8edeb38f79cba8f3d35d53baae701b6e76f1c7f1c9fb374d2e9623ac858",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về sản xuất và cung ứng sản phẩm, dịch vụ công ích"
+  },
+  "files": [
+    {
+      "name": "14843_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14843_nd31cp.rtf",
+      "path": "raw/vanban/14418/14843_nd31cp.rtf",
+      "sha256": "f12522a7c1906407e7a9fe24a37e8c9d25eb9c123a11873bf2d90cf8dbfe5b28",
+      "bytes": 59607,
+      "content_type": "text/rtf"
+    }
+  ]
+}

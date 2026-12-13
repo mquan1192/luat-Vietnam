@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9758",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9758&classid=1",
+  "fetched_at": "2026-12-13T19:29:14.609318015Z",
+  "page_sha256": "9cffa3bbf1d16388a72662cf4e87b713f92d225d9f1d6f3a9ce72fd7e2d162c3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "70/2001/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Luật Hôn nhân và gia đình"
+  },
+  "files": [
+    {
+      "name": "9920_nd70cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9920_nd70cp.rtf",
+      "path": "raw/vanban/9758/9920_nd70cp.rtf",
+      "sha256": "4bc90811687cbd836e37b61dbaa682f533a1cec913c085f820d1cdf32fdbd142",
+      "bytes": 75211,
+      "content_type": "text/rtf"
+    }
+  ]
+}

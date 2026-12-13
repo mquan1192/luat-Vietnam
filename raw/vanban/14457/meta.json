@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14457",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14457&classid=1",
+  "fetched_at": "2026-12-13T19:08:18.178346547Z",
+  "page_sha256": "3e53d8a43f1585ae6aeebdcad00391f406ad3990dc12206c48269e5efa253361",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "42/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định việc phát hành Công trái xây dựng Tổ quốc năm 2005 - Công trái giáo dục"
+  },
+  "files": [
+    {
+      "name": "14883_nd42cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14883_nd42cp.rtf",
+      "path": "raw/vanban/14457/14883_nd42cp.rtf",
+      "sha256": "0d6bfbcb9a1e9a30b295864f289c28bac70d648797199a41b900014e35689b1d",
+      "bytes": 14695,
+      "content_type": "text/rtf"
+    }
+  ]
+}

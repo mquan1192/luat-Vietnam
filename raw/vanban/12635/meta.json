@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12635",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12635&classid=1",
+  "fetched_at": "2026-12-13T19:15:46.574310377Z",
+  "page_sha256": "83b4fd75c357ccb79eaa5f63d988528381ba7f00dae6bbe8ad682aa205e97751",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Ngãi nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12964_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12964_nd59cp.rtf",
+      "path": "raw/vanban/12635/12964_nd59cp.rtf",
+      "sha256": "5f8ba27203b92a2f4a8fdcf7ad44c5832ee5a6378a9dd7ac15eaa5a1e6fe9f7a",
+      "bytes": 39370,
+      "content_type": "text/rtf"
+    }
+  ]
+}

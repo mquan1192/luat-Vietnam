@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T15:15:57.608252698+00:00
   - Điều 3. Xếp lương, tiền lương, tiền thưởng của thành viên Ban kiểm soát
   - Điều 4. Quản lý lao động, xác định quỹ tiền lương, tạm ứng tiền lương phân phối tiền lương, tiền thưởng
   - Điều 5. Loại trừ các yếu tố khách quan khi xác định quỹ tiền lương của người lao động
-- **Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI THÀNH VIÊN HỘI ĐỒNG QUẢN TRỊ, TỔNG GIÁM ĐỐC, PHÓ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG**
+- **Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI THÀNH VIẤN HỘI ĐỒNG QUẢN TRỊ, TỔNG GIÁM ĐỐC, PHỂ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG**
   - Điều 6. Xếp lương đối với thành viên chuyên trách Hội đồng quản trị,
   - Điều 7. Xác định quỹ tiền lương, thù lao, tiền thưởng và trả lương, thù lao, tiền thưởng
   - Điều 8. Loại trừ yếu tố khách quan khi xác định quỹ tiền lương, thù lao
@@ -163,7 +163,7 @@ c) Các yếu tố khách quan quy định tại điểm c, Khoản 1 Điều n�
 
 3. Doanh thu nghiệp vụ của tổ chức chứng khoán được thực hiện theo hướng dẫn của Bộ Tài chính.
 
-#### Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI THÀNH VIÊN HỘI ĐỒNG QUẢN TRỊ, TỔNG GIÁM ĐỐC, PHÓ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG
+#### Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI THÀNH VIẤN HỘI ĐỒNG QUẢN TRỊ, TỔNG GIÁM ĐỐC, PHỂ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG
 
 ##### Điều 6. Xếp lương đối với thành viên chuyên trách Hội đồng quản trị,
 

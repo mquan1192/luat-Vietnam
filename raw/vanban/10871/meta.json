@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10871",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10871&classid=1",
+  "fetched_at": "2026-12-13T19:26:02.598879264Z",
+  "page_sha256": "6abda3ad12e8d00062e0972b552ba5f5a6355dd6143b930ec855efe3a0a60986",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "68/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Luật Hôn nhân và gia đình về quan hệ hôn nhân và gia đình có yếu tố nước ngoài"
+  },
+  "files": [
+    {
+      "name": "11112_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11112_nd68cp.rtf",
+      "path": "raw/vanban/10871/11112_nd68cp.rtf",
+      "sha256": "ca5a20e54a8ec7d295641230c74df0f68f58fa3bd6aafac9402d09f5c3a9c869",
+      "bytes": 180427,
+      "content_type": "text/rtf"
+    }
+  ]
+}

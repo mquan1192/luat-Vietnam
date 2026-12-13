@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14589",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14589&classid=1",
+  "fetched_at": "2026-12-13T19:07:05.542788958Z",
+  "page_sha256": "31875466513088151d1451d76983e9cd81e7bbcbd340683286c8a3e739c0886b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "75/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Bắc Giang thuộc tỉnh Bắc Giang"
+  },
+  "files": [
+    {
+      "name": "15030_nd75cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15030_nd75cp.rtf",
+      "path": "raw/vanban/14589/15030_nd75cp.rtf",
+      "sha256": "1f1a595bd9390dc17fcc3e62237060a2e9b4f14e442b445fc6d2e4b93a5cdb98",
+      "bytes": 8605,
+      "content_type": "text/rtf"
+    }
+  ]
+}

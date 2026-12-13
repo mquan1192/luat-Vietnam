@@ -671,8 +671,8 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "DANH MỤC HÀNG HÓA CÓ THUẾ TIÊU THỤ ĐẶC BIỆT",
       "noi_dung": [
+        "DANH MỤC HÀNG HỂA Cể THUẾ TIẤU THỤ ĐẶC BIỆT",
         "(Ban hành kèm theo Thông tư số 11/2017/TT-BCT ngày 28 tháng 7 năm 2017",
         "của Bộ Công Thương)",
         "Các trường hợp liệt kê mã HS 4 số thì áp dụng đối với toàn bộ các mã HS 8 số thuộc nhóm 4 số này.",
@@ -1054,7 +1054,7 @@
     {
       "kind": "phu_luc",
       "so": "XI",
-      "tieu_de": "BÁO CÁO TÌNH HÌNH KINH DOANH TẠM NHẬP, TÁI XUẤT HÀNG HÓA",
+      "tieu_de": "BÁO CÁO TÈNH HÈNH KINH DOANH TẠM NHẬP, TÁI XUẤT HÀNG HỂA",
       "noi_dung": [
         "(Ban hành kèm theo Thông tư số 11/2017/TT-BCT ngày 28 tháng 7 năm 2017 của Bộ Công Thương)",
         "| STT | Mặt hàng | Mã HS | Tình hình tạm nhập hàng hóa | Tình hình tái xuất hàng hóa |",

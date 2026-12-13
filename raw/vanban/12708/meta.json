@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12708",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12708&classid=1",
+  "fetched_at": "2026-12-13T19:15:12.396878698Z",
+  "page_sha256": "222b44fe56b8d3d15fb319d13befcf618b76b4eca52286d1a5dcbdfe02fa3829",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "79/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Nghệ An nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13037_nd79cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13037_nd79cp.rtf",
+      "path": "raw/vanban/12708/13037_nd79cp.rtf",
+      "sha256": "60ce838af1f47c1c25e0fb3c149be50a906bb3da8f7b6ef62f57bb9d68e7526d",
+      "bytes": 18577,
+      "content_type": "text/rtf"
+    }
+  ]
+}

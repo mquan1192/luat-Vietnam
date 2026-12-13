@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12232",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12232&classid=1",
+  "fetched_at": "2026-12-13T19:20:16.468785489Z",
+  "page_sha256": "00df1eac618507ae53aacfd5956418ac792ccc4ed6984221ec0c23a4363949dd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "105/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về tuyểndụng và quản lý lao động nước ngoài làm việc tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12552_nd105cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12552_nd105cp.rtf",
+      "path": "raw/vanban/12232/12552_nd105cp.rtf",
+      "sha256": "497d1a163f5c39f8ac276d817632b95c3a36ed6139112f5c74f87251aa4392bc",
+      "bytes": 38822,
+      "content_type": "text/rtf"
+    }
+  ]
+}

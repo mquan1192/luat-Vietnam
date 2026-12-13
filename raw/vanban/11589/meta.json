@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11589",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11589&classid=1",
+  "fetched_at": "2026-12-13T19:24:01.298080988Z",
+  "page_sha256": "a0d26c99d89bd81e2d13940be7ffcae803877de956f9d9a850a9ef59a1331287",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính về giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "11872_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11872_nd15cp.rtf",
+      "path": "raw/vanban/11589/11872_nd15cp.rtf",
+      "sha256": "34f22f56dfd517bb007eb6ed131c4d76bd35ef9d3236663d363439349d02575b",
+      "bytes": 182239,
+      "content_type": "text/rtf"
+    }
+  ]
+}

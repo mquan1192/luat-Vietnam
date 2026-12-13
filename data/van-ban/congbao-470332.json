@@ -105,7 +105,11 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "PHÒNG NGỪA, XỬ LÝ THÔNG TIN VÀ HÀNH VI SỬ DỤNG CÔNG NGHỆ THÔNG TIN, MẠNG MÁY TÍNH, MẠNG VIỄN THÔNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG GIAN MẠNG"
+      "noi_dung": [
+        "PHỀNG NGỪA, XỬ Lí THỄNG TIN VÀ HÀNH VI SỬ DỤNG",
+        "CỄNG NGHỆ THỄNG TIN, MẠNG MÁY TÍNH, MẠNG VIỄN THỄNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM AN NINH QUỐC GIA,",
+        "TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG GIAN MẠNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -227,7 +231,12 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẨM QUYỀN CỦA LỰC LƯỢNG CHUYÊN TRÁCH BẢO VỆ AN NINH MẠNG VÀ CƠ QUAN CÓ THẨM QUYỀN TRONG PHÒNG NGỪA, XỬ LÝ THÔNG TIN VÀ HÀNH VI SỬ DỤNG CÔNG NGHỆ THÔNG TIN, MẠNG MÁY TÍNH, MẠNG VIỄN THÔNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG GIAN MẠNG"
+      "tieu_de": "THẨM QUYỀN CỦA LỰC LƯỢNG CHUYÊN TRÁCH BẢO VỆ AN NINH MẠNG VÀ CƠ QUAN CÓ THẨM QUYỀN TRONG",
+      "noi_dung": [
+        "PHỀNG NGỪA, XỬ Lí THỄNG TIN VÀ HÀNH VI SỬ DỤNG",
+        "CỄNG NGHỆ THỄNG TIN, MẠNG MÁY TÍNH, MẠNG VIỄN THỄNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM AN NINH QUỐC GIA,",
+        "TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG GIAN MẠNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -290,8 +299,12 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "PHỐI HỢP GIỮA LỰC LƯỢNG CHUYÊN TRÁCH BẢO VỆ AN NINH MẠNG, CƠ QUAN CÓ THẨM QUYỀN VỚI CHỦ QUẢN HỆ THỐNG THÔNG TIN, NHÀ CUNG CẤP DỊCH VỤ TRONG PHÒNG NGỪA, XỬ LÝ THÔNG TIN VÀ HÀNH VI SỬ DỤNG CÔNG NGHỆ THÔNG TIN, MẠNG MÁY TÍNH, MẠNG VIỄN THÔNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI",
+      "tieu_de": "PHỐI HỢP GIỮA LỰC LƯỢNG CHUYÊN TRÁCH BẢO VỆ AN NINH MẠNG, CƠ QUAN CÓ THẨM QUYỀN VỚI CHỦ QUẢN HỆ THỐNG THÔNG TIN, NHÀ CUNG CẤP DỊCH VỤ",
       "noi_dung": [
+        "TRONG PHỀNG NGỪA, XỬ Lí THỄNG TIN VÀ HÀNH VI",
+        "SỬ DỤNG CÔNG NGHỆ THÔNG TIN, MẠNG MÁY TÍNH,",
+        "MẠNG VIỄN THÔNG, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM",
+        "AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI",
         "TRÊN KHÔNG GIAN MẠNG"
       ]
     },

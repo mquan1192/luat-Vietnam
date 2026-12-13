@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13033",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13033&classid=1",
+  "fetched_at": "2026-12-13T19:12:42.115892348Z",
+  "page_sha256": "ccef900893ebccc6d9fc0e7bcf24d04a0b3753ec8a4f529f025c286cd8d372ac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "140/2004/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ quy định chi tiết một số điều của Luật Biên giới quốc gia"
+  },
+  "files": [
+    {
+      "name": "13410_nd140cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13410_nd140cp.rtf",
+      "path": "raw/vanban/13033/13410_nd140cp.rtf",
+      "sha256": "9c16cdbeac2a16c3633ca28fdef6a8e6af69257eeb45e31c9e3db170701bb79b",
+      "bytes": 60775,
+      "content_type": "text/rtf"
+    }
+  ]
+}

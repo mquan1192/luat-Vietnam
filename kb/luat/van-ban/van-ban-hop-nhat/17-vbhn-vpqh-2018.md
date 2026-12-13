@@ -132,7 +132,7 @@ fetched_at: 2026-12-13T06:02:11.328645358+00:00
   - Điều 84. Trách nhiệm của cơ quan hải quan trong việc tổ chức thu thuế và các khoản thu khác
   - Điều 85. Xác định mức thuế, thời điểm tính thuế, thời hạn nộp thuế đối với hàng hóa xuất khẩu, nhập khẩu
   - Điều 86. Trị giá hải quan
-- **Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI**
+- **Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI**
   - Điều 87. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 88. Phạm vi trách nhiệm phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 89. Thẩm quyền của cơ quan hải quan trong việc áp dụng các biện pháp phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
@@ -1581,7 +1581,7 @@ _17/VBHN-VPQH · Chương IV_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI
+### Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI
 
 ##### Điều 87. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
 

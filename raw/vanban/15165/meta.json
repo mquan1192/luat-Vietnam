@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15165",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15165&classid=1",
+  "fetched_at": "2026-12-13T19:03:43.790195328Z",
+  "page_sha256": "45a92ef9418366c41f30a2693ae2aada8046a41342192d5459bb502b7897d1cd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/02/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của chi nhánh ngân hàng nước ngoài, ngân hàng liên doanh, ngân hàng100% vốn nước ngoài, văn phòng đại diện tổ chức tín dụng nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15678_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15678_nd22cp.rtf",
+      "path": "raw/vanban/15165/15678_nd22cp.rtf",
+      "sha256": "5d1e0a26d2b32bd91b760abfcdfe786740ee099d2c141f1da38bee7aafbe824c",
+      "bytes": 267566,
+      "content_type": "text/rtf"
+    }
+  ]
+}

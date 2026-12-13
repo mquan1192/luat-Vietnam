@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3226",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3226&classid=1",
+  "fetched_at": "2026-12-13T19:32:10.704348457Z",
+  "page_sha256": "8a146cb014014e3d19d2fc90d010da9c6b92f3c183e1b57545d942d0e6767ab8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/10/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/CP",
+    "Trích yếu": "Nghị định quy định về việc Chính phủ hướng dẫn và kiểm tra đối với Hội đồng nhân dân trong việc thực hiện các văn bản của cơ quan Nhà nước cấp trên"
+  },
+  "files": [
+    {
+      "name": "3226_nd60cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3226_nd60cp.rtf",
+      "path": "raw/vanban/3226/3226_nd60cp.rtf",
+      "sha256": "a3bea8f44bfa2f0886693b8ccadd059501574a28731df861bf988aec80bd3158",
+      "bytes": 24588,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13180",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13180&classid=1",
+  "fetched_at": "2026-12-13T19:12:06.563445724Z",
+  "page_sha256": "7f2aafce502b3942c414027816227a9cb2073fbd1cb81d6375eab1556f307c3e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "156/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Đồng Hới thuộc tỉnh Quảng Bình"
+  },
+  "files": [
+    {
+      "name": "13560_nd156cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13560_nd156cp.rtf",
+      "path": "raw/vanban/13180/13560_nd156cp.rtf",
+      "sha256": "74ca34c242e47bde1977df06d4067827434c5821502c0bdf0242d6507640d630",
+      "bytes": 11406,
+      "content_type": "text/rtf"
+    }
+  ]
+}

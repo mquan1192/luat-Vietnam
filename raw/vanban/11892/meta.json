@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11892",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11892&classid=1",
+  "fetched_at": "2026-12-13T19:21:53.386820713Z",
+  "page_sha256": "135c545a656a3481993ec17bd02d77d5988d7dccb0854eacb9c27e20c3cc161d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về kiểm soát nhập khẩu, xuất khẩu, vận chuỷen quá cảnh lãnh thổ Việt Nam chất ma tuý, tiền chất, thuốc gây nghiện, thuốc hướng thần"
+  },
+  "files": [
+    {
+      "name": "12185_nd58cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12185_nd58cp.rtf",
+      "path": "raw/vanban/11892/12185_nd58cp.rtf",
+      "sha256": "460021b8bbbb96daf8a65eca1237d709b9a4bdd331aa4898c910d10a2035205e",
+      "bytes": 36776,
+      "content_type": "text/rtf"
+    }
+  ]
+}

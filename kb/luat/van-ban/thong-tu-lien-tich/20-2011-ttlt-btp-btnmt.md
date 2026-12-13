@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T15:38:32.388039873+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ TƯ PHÁP - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TƯ PHÁP - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ TƯ PHÁP - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TƯ PHÁP - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -687,7 +687,7 @@ Quyển số........ Số thứ tự.......
 
 Cán bộ đăng ký (ký và ghi rõ họ, tên)
 
-PHẦ N K Ê KHA I C Ủ A C Á C B ÊN K Ý KẾ T H ỢP Đ ỒN G THẾ C HẤ P
+PHẦ N K ấ KHA I C Ủ A C Á C B ấN K í KẾ T H ỢP Đ ỒN G THẾ C HẤ P
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA) .................................................
 
@@ -867,7 +867,7 @@ Cán bộ đăng ký (Ban hành kèm theo Thông tư liên tịch số (ký và 
 
 .............................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU ĐĂNG KÝ THAY ĐỔI
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU ĐĂNG Kí THAY ĐỔI
 
 1. Người yêu cầu đăng ký  Bên thế chấp thay đổi:
 
@@ -1021,13 +1021,13 @@ Quyển số........ Số thứ tự.......
 
 Cán bộ đăng ký (ký và ghi rõ họ, tên)
 
-ĐƠN YÊU CẦU XÓA ĐĂNG KÝ THẾ CHẤP QUYỀN SỬ DỤNG ĐẤT, TÀI SẢN GẮN LIỀN VỚI ĐẤT
+ĐƠN YẤU CẦU XỂA ĐĂNG Kí THẾ CHẤP QUYỀN SỬ DỤNG ĐẤT, TÀI SẢN GẮN LIỀN VỚI ĐẤT
 
 (Ban hành kèm theo Thông tư liên tịch số 20/2011/ TTLT-BTP-BTNMT ngày 18 tháng 11 năm 2011 của Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi: .............................................................................
 
 .............................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU XÓA ĐĂNG KÝ THẾ CHẤP
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU XỂA ĐĂNG Kí THẾ CHẤP
 
 1. Người yêu cầu xóa  Bên thế chấp  Bên nhận thế chấp đăng ký thế chấp:
 
@@ -1171,7 +1171,7 @@ Mẫu số 04/ĐKVB CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM PHẦN GHI C�
 
 Vào Sổ tiếp nhận hồ sơ:
 
-ĐƠN YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG
+ĐƠN YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG
 
 Quyển số.... Số thứ tự....
 
@@ -1181,7 +1181,7 @@ BÁO VỀ VIỆC XỬ LÝ TÀI SẢN THẾ CHẤP
 
 ............................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG BÁO
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG BÁO
 
  Bên nhận thế chấp
 
@@ -1353,7 +1353,7 @@ TTLT-BTP-BTNMT ngày 18 tháng 11 năm 2011 của Bộ Tư pháp và Bộ Tài n
 
 (ký và ghi rõ họ, tên) .............................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU SỬA CHỮA SAI SÓT
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU SỬA CHỮA SAI SỂT
 
 1. Người yêu cầu sửa chữa  Bên thế chấp  Bên nhận thế chấp sai sót:
 

@@ -1,0 +1,37 @@
+{
+  "id": "vanban-10387",
+  "so_ky_hieu": "21/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-02-28",
+  "trich_yeu": "Nghị định về ban hành Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2002",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10387&classid=1",
+    "fetched_at": "2026-12-13T19:27:28.124205022Z",
+    "page_sha256": "3d89d7add02102b50ca5e62b8083069912df73df5998de04a9d7f47192b99c6c",
+    "files": [
+      {
+        "name": "10599_nd21cp01.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10599_nd21cp01.rtf",
+        "path": "raw/vanban/10387/10599_nd21cp01.rtf",
+        "sha256": "39ea09c439d762ccc12d4a831848efb97045efd68189cabf80eed8a91dac9474",
+        "bytes": 1509376,
+        "content_type": "text/rtf"
+      },
+      {
+        "name": "10600_nd21cp02.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10600_nd21cp02.rtf",
+        "path": "raw/vanban/10387/10600_nd21cp02.rtf",
+        "sha256": "00b08d69e23fa56db9907b6e49c24d8d535b387ef6483293eac4cd8853d52e6e",
+        "bytes": 734059,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

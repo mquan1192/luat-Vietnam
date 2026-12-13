@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15307",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15307&classid=1",
+  "fetched_at": "2026-12-13T19:02:45.533576850Z",
+  "page_sha256": "dee6ded2e00acb919aa2445490da08c8ae2af90c4def8ff51a135d4ab7f036ff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/NĐ-CP",
+    "Trích yếu": "Nghị định Về thương mại điện tử"
+  },
+  "files": [
+    {
+      "name": "15795_nd57cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15795_nd57cp.doc",
+      "path": "raw/vanban/15307/15795_nd57cp.doc",
+      "sha256": "a8001ffa90bb4f5296b7ac5cbe3c2b30bc027beda6947156b7e0234ac6238b32",
+      "bytes": 56320,
+      "content_type": "application/msword"
+    }
+  ]
+}

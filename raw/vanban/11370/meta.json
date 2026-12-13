@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11370",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11370&classid=1",
+  "fetched_at": "2026-12-13T19:24:32.243385739Z",
+  "page_sha256": "4922f4f5bc16485de457e7f12edb868e602ef4451231c251615dbd764462c235",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "113/2002/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Cư M'gan, Đắk R'Lấp, Krông Bông, Krông ana, Ea Kar, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "11639_nd113cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11639_nd113cp.rtf",
+      "path": "raw/vanban/11370/11639_nd113cp.rtf",
+      "sha256": "71e0a61403c450c368ddd51656fce0bd6337f9300507e373c54f95cb0eb52822",
+      "bytes": 19726,
+      "content_type": "text/rtf"
+    }
+  ]
+}

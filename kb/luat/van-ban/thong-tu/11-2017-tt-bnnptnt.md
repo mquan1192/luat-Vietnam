@@ -54,7 +54,7 @@ fetched_at: 2026-12-13T13:51:36.564875262+00:00
 
 ### Phần mở đầu
 
-| BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN Số: 11/2017/TT-BNNPTNT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 29 tháng 5 năm 2017 |
+| BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN Số: 11/2017/TT-BNNPTNT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 29 tháng 5 năm 2017 |
 |---|---|
 
 THÔNG TƯ
@@ -83,7 +83,7 @@ Sửa đổi một số điều của quy định về quản lý, phát hành v
 
 2. Thay thế cụm từ “Cục Quản lý đê điều và Phòng chống lụt, bão” bằng cụm từ “Tổng cục Phòng, chống thiên tai” tại Điều 2, Điều 3.
 
-3. Thay thế cụm từ “CHỐNG LỤT BÃO TRUNG ƯƠNG” bằng cụm từ “TW - PHÒNG CHỐNG THIÊN TAI”; cụm từ “CHỐNG LỤT BÃO TỈNH (THÀNH PHỐ)” bằng cụm từ “PHÒNG CHỐNG THIÊN TAI TỈNH (THÀNH PHỐ)” tại Điều 3.
+3. Thay thế cụm từ “CHỐNG LỤT BÃO TRUNG ƯƠNG” bằng cụm từ “TW - PHỀNG CHỐNG THIẤN TAI”; cụm từ “CHỐNG LỤT BÃO TỈNH (THÀNH PHỐ)” bằng cụm từ “PHỀNG CHỐNG THIẤN TAI TỈNH (THÀNH PHỐ)” tại Điều 3.
 
 ##### Điều 3
 

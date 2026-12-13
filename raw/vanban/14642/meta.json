@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14642",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14642&classid=1",
+  "fetched_at": "2026-12-13T19:06:54.800951754Z",
+  "page_sha256": "a32981b16602cbbe9bfb85b2e3cc3f1a63de1aac2238a8c225fad62999c35780",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "80/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về giao, bán, kinh doanh, cho thuê công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "15085_nd80cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15085_nd80cp.rtf",
+      "path": "raw/vanban/14642/15085_nd80cp.rtf",
+      "sha256": "ae7f9a850e0072f725d7251c21e6513c66ae1f71f29321d86767175035ac5229",
+      "bytes": 212083,
+      "content_type": "text/rtf"
+    }
+  ]
+}

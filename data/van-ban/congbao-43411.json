@@ -366,7 +366,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN LÝ, LẮP ĐẶT, SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIÊN; TRÌNH TỰ, THỦ TỤC CẤP, THU HỒI GIẤY PHÉP SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIÊN"
+      "tieu_de": "QUẢN LÝ, LẮP ĐẶT, SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIẤN; TRÈNH TỰ, THỦ TỤC CẤP, THU HỒI GIẤY PHẪP SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIÊN"
     },
     {
       "kind": "dieu",
@@ -588,7 +588,12 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ ĐỐI VỚI XE Ô TÔ CỦA NGƯỜI NƯỚC NGOÀI ĐĂNG KÝ TẠI NƯỚC NGOÀI CÓ TAY LÁI Ở BÊN PHẢI THAM GIA GIAO THÔNG TẠI VIỆT NAM; XE CƠ GIỚI NƯỚC NGOÀI DO NGƯỜI NƯỚC NGOÀI ĐƯA VÀO VIỆT NAM DU LỊCH"
+      "tieu_de": "BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ ĐỐI VỚI",
+      "noi_dung": [
+        "XE ễ Tễ CỦA NGƯỜI NƯỚC NGOÀI ĐĂNG Kí TẠI NƯỚC NGOÀI Cể TAY LÁI Ở BẤN PHẢI THAM GIA GIAO THỄNG TẠI VIỆT NAM;",
+        "XE CƠ GIỚI NƯỚC NGOÀI DO NGƯỜI NƯỚC NGOÀI",
+        "ĐƯA VÀO VIỆT NAM DU LỊCH"
+      ]
     },
     {
       "kind": "dieu",
@@ -794,7 +799,7 @@
         "| Mẫu số 02d | Báo cáo việc quản lý, sử dụng thiết bị phát tín hiệu của xe ưu tiên |",
         "Mẫu số 02a. Giấy phép sử dụng thiết bị phát tín hiệu của xe ưu tiên",
         "1. Mặt trước",
-        "| .......(1)…. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM .......(2)…. Độc lập - Tự do - Hạnh phúc GIẤY PHÉP SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIÊN Cấp cho xe ô tô (mô tô), biển số xe:…………..........………………….….…. Cơ quan, tổ chức quản lý, sử dụng:………........……………………….……. Nhãn hiệu:……………….… Số loại:………….…… Màu sơn:……....……. Loại xe ưu tiên:..................................(3).........……………………….....….... Thiết bị phát tín hiệu của xe ưu tiên được sử dụng:……..……(4)…….……. ………….., ngày….. tháng….. năm…… THỦ TRƯỞNG ĐƠN VỊ (Ký, đóng dấu) Số giấy phép:…………..……… Có giá trị đến:……….……….. |",
+        "| .......(1)…. CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM .......(2)…. Độc lập - Tự do - Hạnh phỳc GIẤY PHẪP SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIẤN Cấp cho xe ụ tụ (mụ tụ), biển số xe:…………..........………………….….…. Cơ quan, tổ chức quản lý, sử dụng:………........……………………….……. Nhón hiệu:……………….… Số loại:………….…… Màu sơn:……....……. Loại xe ưu tiờn:..................................(3).........……………………….....….... Thiết bị phỏt tớn hiệu của xe ưu tiờn được sử dụng:……..……(4)…….……. ………….., ngày….. thỏng….. năm…… THỦ TRƯỞNG ĐƠN VỊ (Ký, đóng dấu) Số giấy phộp:…………..……… Cú giỏ trị đến:……….……….. |",
         "2. Mặt sau",
         "| 1. Xe ưu tiên khi tham gia giao thông phải mang theo Giấy phép này. 2. Tín hiệu ưu tiên chỉ được sử dụng khi đi làm nhiệm vụ theo quy định. 3. Giao nộp Giấy phép cho cơ quan có thẩm quyền đã cấp trước đó đối với trường hợp phải thu hồi theo quy định của pháp luật. 4. Không sử dụng Giấy phép sai mục đích. |",
         "Ghi chú:",
@@ -827,7 +832,7 @@
         "(5) Văn bản quy định về chức năng, nhiệm vụ, các tài liệu khác chứng minh cơ quan, tổ chức được sử dụng thiết bị phát tín hiệu của xe ưu tiên thuộc các đối tượng theo quy định tại khoản 6, khoản 7, khoản 8 Điều 18 của Nghị định này.",
         "Mẫu số 02c. Sổ thống kê, theo dõi công tác cấp, thu hồi giấy phép sử dụng thiết bị phát tín hiệu của xe ưu tiên",
         "| ….…(1)……. ……..(2)……. _____ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "SỔ THỐNG KÊ, THEO DÕI CÔNG TÁC CẤP, THU HỒI",
+        "SỔ THỐNG Kấ, THEO DẾI CỄNG TÁC CẤP, THU HỒI",
         "GIẤY PHÉP SỬ DỤNG THIẾT BỊ PHÁT TÍN HIỆU CỦA XE ƯU TIÊN",
         "| STT | Cơ quan, tổ chức | Biển số xe | Loại xe (ô tô/ mô tô) | Mục đích sử dụng | Hình thức cấp (cấp mới/cấp lại) | Giấy phép sử dụng thiết bị phát tín hiệu của xe ưu tiên | Phương thức giải quyết TTHC (DVC/trực tiếp) | Lãnh đạo duyệt, ký giấy phép | Thu hồi giấy phép (3) |",
         "|  |  |  |  |  |  | Số giấy phép | Ngày cấp | Ngày hết hạn |  |  |  |",

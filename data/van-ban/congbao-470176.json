@@ -540,7 +540,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH, VĂN PHÒNG ĐẠI DIỆN, THÔNG BÁO ĐỊA ĐIỂM KINH DOANH CỦA HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ"
+      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ HỢP TÁC XÃ,",
+      "noi_dung": [
+        "LIẤN HIỆP HỢP TÁC XÃ, ĐĂNG Kí HOẠT ĐỘNG CHI NHÁNH, VĂN PHỀNG ĐẠI DIỆN, THỄNG BÁO ĐỊA ĐIỂM KINH DOANH CỦA HỢP TÁC XÃ, LIẤN HIỆP HỢP TÁC XÃ"
+      ]
     },
     {
       "kind": "dieu",

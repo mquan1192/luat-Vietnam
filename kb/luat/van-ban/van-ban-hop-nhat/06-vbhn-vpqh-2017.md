@@ -120,7 +120,7 @@ fetched_at: 2026-12-13T06:04:30.866730257+00:00
   - Điều 72. Điều phối, giám sát hoạt động khai thác, sử dụng, bảo vệ tài nguyên nước, phòng, chống và khắc phục hậu quả tác hại do nước gây ra trên lưu vực sông
   - Điều 73. Thẩm quyền cấp, gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép về tài nguyên nước
   - Điều 74. Hội đồng quốc gia về tài nguyên nước
-- **Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYÊN NƯỚC**
+- **Chương IX. THANH TRA CHUYẤN NGÀNH TÀI NGUYẤN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYẤN NƯỚC**
   - Điều 75. Thanh tra chuyên ngành tài nguyên nước
   - Điều 76. Giải quyết tranh chấp về tài nguyên nước
 - **Chương X. ĐIỀU KHOẢN THI HÀNH**
@@ -1513,7 +1513,7 @@ _06/VBHN-VPQH · Chương VIII_
 
 2. Thủ tướng Chính phủ quy định nhiệm vụ, quyền hạn của Hội đồng quốc gia về tài nguyên nước.
 
-### Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYÊN NƯỚC
+### Chương IX. THANH TRA CHUYẤN NGÀNH TÀI NGUYẤN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYẤN NƯỚC
 
 ##### Điều 75. Thanh tra chuyên ngành tài nguyên nước
 

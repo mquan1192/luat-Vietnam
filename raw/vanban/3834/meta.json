@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3834",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3834&classid=1",
+  "fetched_at": "2026-12-13T19:31:40.292166638Z",
+  "page_sha256": "2668406c2fb14f7576f9b99d69cc545ff6334495d5535a9b2622b6dbf61a2993",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/04/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/CP",
+    "Trích yếu": "Nghị định sửa đổi một số điều của Nghị định số 05/CP ngày 20/1/95 của Chính phủ quy định chi tiết thi hành Pháp lệnh thuế thu nhập đối với người có thu nhập cao"
+  },
+  "files": [
+    {
+      "name": "3834_nd30cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3834_nd30cp.rtf",
+      "path": "raw/vanban/3834/3834_nd30cp.rtf",
+      "sha256": "1f9d6bb2e652ef5ba046b52ac9b2d7bd326307580767acf0929170fd23d1a5a7",
+      "bytes": 8342,
+      "content_type": "text/rtf"
+    }
+  ]
+}

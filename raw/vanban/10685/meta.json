@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10685",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10685&classid=1",
+  "fetched_at": "2026-12-13T19:26:17.925924804Z",
+  "page_sha256": "d7db5ebdee3fbec9158bec07e07b7342d6b7c6cce5a77766b8b658bb346a0cff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/06/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Ban hành Điều lệ bảo vệ thực vật, Điều lệ kiểm dịch thực vật và Điều lệ quản lý thuốc bảo vệ thực vật"
+  },
+  "files": [
+    {
+      "name": "10904_nd58cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10904_nd58cp.rtf",
+      "path": "raw/vanban/10685/10904_nd58cp.rtf",
+      "sha256": "8a6c2828d93f8d9c9b6d4a3a28b9a30b42a9779d99b60c800fabd106ffa6efe5",
+      "bytes": 114406,
+      "content_type": "text/rtf"
+    }
+  ]
+}

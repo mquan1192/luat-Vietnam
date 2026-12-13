@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2101",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2101&classid=1",
+  "fetched_at": "2026-12-13T19:36:30.963858674Z",
+  "page_sha256": "d36d377b70990bec0bdd1cc838f73cd68946ed0b14e9f19d22b2353cb8b32e4b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "114/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế chuyển quyền sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "2101_nd114cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2101_nd114cp.rtf",
+      "path": "raw/vanban/2101/2101_nd114cp.rtf",
+      "sha256": "c359260ee3aa74550a8e8961c63c8d4021a64519ae7ae53801133fa2d0345918",
+      "bytes": 32888,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:40:25.207355111+00:00
   - Điều 49. Quyền và nghĩa vụ của cơ sở mua bán, xuất khẩu, nhập khẩu thức ăn chăn nuôi
   - Điều 50. Quyền và nghĩa vụ của tổ chức, cá nhân sử dụng thức ăn chăn nuôi
   - Điều 51. Quyền và nghĩa vụ của cơ sở khảo nghiệm thức ăn chăn nuôi
-- **Chương IV. ĐIỀU KIỆN CƠ SỞ CHĂN NUÔI, XỬ LÝ CHẤT THẢI CHĂN NUÔI**
+- **Chương IV**
 - **Mục 1. ĐIỀU KIỆN CƠ SỞ CHĂN NUÔI**
   - Điều 52. Quy mô chăn nuôi
   - Điều 53. Đơn vị vật nuôi và mật độ chăn nuôi
@@ -1111,7 +1111,9 @@ c) Lưu hồ sơ khảo nghiệm thức ăn chăn nuôi trong thời gian tối 
 
 d) Chấp hành việc thanh tra, kiểm tra về hoạt động khảo nghiệm thức ăn chăn nuôi của cơ quan nhà nước có thẩm quyền.
 
-### Chương IV. ĐIỀU KIỆN CƠ SỞ CHĂN NUÔI, XỬ LÝ CHẤT THẢI CHĂN NUÔI
+### Chương IV
+
+ĐIỀU KIỆN CƠ SỞ CHĂN NUỄI, XỬ Lí CHẤT THẢI CHĂN NUỄI
 
 #### Mục 1. ĐIỀU KIỆN CƠ SỞ CHĂN NUÔI
 

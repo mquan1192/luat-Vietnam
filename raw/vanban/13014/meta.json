@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13014",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13014&classid=1",
+  "fetched_at": "2026-12-13T19:12:46.673346745Z",
+  "page_sha256": "cabaf8e4ab74726f2454395fb004a0163160284dd2abb9360e1fb80b2d4466a7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "138/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định việc xử phạt vi phạm hành chính trong lĩnh vực hải quan"
+  },
+  "files": [
+    {
+      "name": "13391_nd138cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13391_nd138cp.rtf",
+      "path": "raw/vanban/13014/13391_nd138cp.rtf",
+      "sha256": "d64ee29ac47a4e4f2b64f14755f9b7a01da50e7bd0968d1dee39d4831d0dfe20",
+      "bytes": 107670,
+      "content_type": "text/rtf"
+    }
+  ]
+}

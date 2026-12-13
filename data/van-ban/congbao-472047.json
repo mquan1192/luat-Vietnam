@@ -107,7 +107,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HOẠT ĐỘNG TÍN NGƯỠNG, TÔN GIÁO TRÊN KHÔNG GIAN MẠNG"
+      "tieu_de": "HOẠT ĐỘNG TÍN NGƯỠNG, TỄN GIÁO TRẤN KHỄNG GIAN MẠNG"
     },
     {
       "kind": "dieu",
@@ -289,7 +289,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐĂNG KÝ, THU HỒI VĂN BẢN CHẤP THUẬN ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG; CẤP, THU HỒI VĂN BẢN CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO"
+      "tieu_de": "ĐĂNG KÝ, THU HỒI VĂN BẢN CHẤP THUẬN ĐĂNG KÝ",
+      "noi_dung": [
+        "SINH HOẠT TỄN GIÁO TẬP TRUNG; CẤP, THU HỒI VĂN BẢN CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG TỄN GIÁO"
+      ]
     },
     {
       "kind": "muc",
@@ -626,7 +629,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐÌNH CHỈ, PHỤC HỒI, GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC",
+      "tieu_de": "ĐÌNH CHỈ, PHỤC HỒI, GIẢI THỂ TỔ CHỨC TỄN GIÁO, TỔ CHỨC TỄN GIÁO TRỰC THUỘC",
       "vi_tri": "Chương V"
     },
     {
@@ -959,8 +962,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THÔNG BÁO, ĐĂNG KÝ, ĐỀ NGHỊ HOẠT ĐỘNG TÔN GIÁO",
-      "vi_tri": "Chương VI"
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "THỄNG BÁO, ĐĂNG Kí, ĐỀ NGHỊ HOẠT ĐỘNG TỄN GIÁO"
+      ]
     },
     {
       "kind": "dieu",
@@ -1150,7 +1155,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUYÊN GÓP; TÀI TRỢ; CẢI TẠO, NÂNG CẤP, BẢO QUẢN, TU BỔ, PHỤC HỒI, XÂY DỰNG MỚI CÔNG TRÌNH TÍN NGƯỠNG, CÔNG TRÌNH TÔN GIÁO, CÔNG TRÌNH PHỤ TRỢ"
+      "tieu_de": "QUYÊN GÓP; TÀI TRỢ; CẢI TẠO, NÂNG CẤP, BẢO QUẢN, TU BỔ, PHỤC HỒI, XÂY DỰNG MỚI CÔNG TRÌNH TÍN NGƯỠNG, CỄNG TRÈNH TỄN GIÁO, CỄNG TRÈNH PHỤ TRỢ"
     },
     {
       "kind": "dieu",

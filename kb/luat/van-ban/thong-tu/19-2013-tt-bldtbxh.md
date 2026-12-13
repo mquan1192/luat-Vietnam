@@ -35,12 +35,12 @@ fetched_at: 2026-12-13T15:14:54.494437096+00:00
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
-- **Mục 2. XẾP LƯƠNG ĐỐI VỚI VIÊN CHỨC QUẢN LÝ CHUYÊN TRÁCH**
+- **Mục 2. XẾP LƯƠNG ĐỐI VỚI VIẤN CHỨC QUẢN Lí CHUYẤN TRÁCH**
   - Điều 3. Chuyển xếp lương
   - Điều 4. Nâng bậc lương
   - Điều 5. Xếp hạng công ty làm cơ sở để xếp lương
   - Điều 6. Chuyển xếp lương khi hạng công ty thay đổi
-- **Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI VIÊN CHỨC QUẢN LÝ**
+- **Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI VIẤN CHỨC QUẢN Lí**
   - Điều 7. Nguyên tắc xác định, trả lương, thù lao, tiền thưởng
   - Điều 8. Quỹ tiền lương, thù lao kế hoạch
   - Điều 9. Quỹ tiền lương thực hiện của viên chức quản lý chuyên trách
@@ -108,7 +108,7 @@ Viên chức quản lý chuyên trách nêu trên không bao gồm Tổng giám 
 
 4. Các cơ quan, tổ chức và cá nhân có liên quan đến thực hiện chế độ tiền lương, thù lao, tiền thưởng đối với viên chức quản lý quy định tại Thông tư này.
 
-#### Mục 2. XẾP LƯƠNG ĐỐI VỚI VIÊN CHỨC QUẢN LÝ CHUYÊN TRÁCH
+#### Mục 2. XẾP LƯƠNG ĐỐI VỚI VIẤN CHỨC QUẢN Lí CHUYẤN TRÁCH
 
 ##### Điều 3. Chuyển xếp lương
 
@@ -228,7 +228,7 @@ _19/2013/TT-BLĐTBXH · Mục 2_
 
 2. Việc chuyển xếp lương đối với viên chức quản lý chuyên trách khi hạng công ty thay đổi hoặc viên chức quản lý chuyên trách thay đổi chức vụ hoặc được bổ nhiệm mới tạm thời thực hiện theo quy định và hướng dẫn tại Thông tư liên tịch số 23/2005/TTLT-BLĐTBXH-BTC ngày 31 tháng 8 năm 2005 của Bộ Lao động Thương binh và Xã hội - Bộ Tài chính cho đến khi có quy định mới.
 
-#### Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI VIÊN CHỨC QUẢN LÝ
+#### Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI VIẤN CHỨC QUẢN Lí
 
 ##### Điều 7. Nguyên tắc xác định, trả lương, thù lao, tiền thưởng
 
@@ -586,7 +586,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Phạm Minh Huân
 
-Phụ lục số I XÁC ĐỊNH QUỸ TIỀN LƯƠNG THỰC HIỆN CỦA VIÊN CHỨC QUẢN LÝ CHUYÊN TRÁCH NĂM 2013 (Ban hành kèm theo Thông tư số 19/2013/TT-BLĐTBXH ngày 09 tháng 9 năm 2013 của Bộ Lao động - Thương binh và Xã hội)
+Phụ lục số I XÁC ĐỊNH QUỸ TIỀN LƯƠNG THỰC HIỆN CỦA VIẤN CHỨC QUẢN Lí CHUYẤN TRÁCH NĂM 2013 (Ban hành kốm theo Thụng tư số 19/2013/TT-BLĐTBXH ngày 09 thỏng 9 năm 2013 của Bộ Lao động - Thương binh và Xó hội)
 
 1. Quỹ tiền lương thực hiện năm 2013 được tính theo công thức sau:
 
@@ -754,7 +754,7 @@ Thủ trưởng đơn vị (Ký tên, đóng dấu) Ghi chú: (1) tính bình qu
 
 Tổng cộng Viên chức quản lý chuyên trách Quỹ tiền thưởng, kể Số lượng (người) Quỹ tiền lương cả thưởng an toàn (1) (tr.đồng) Tên nếu có (tr.đồng) Số công TT Thực Kế Thực Thực Kế Thực Thực Kế Thực ty hiện hoạch hiện hiện hoạch hiện hiện hoạch hiện năm năm năm năm năm năm năm năm năm trước nay nay trước nay nay trước nay trước Công ty A Công ty B
 
-BÁO CÁO TÌNH HÌNH TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG THỰC HIỆN CỦA VIÊN CHỨC QUẢN LÝ NĂM ……
+BÁO CÁO TÈNH HÈNH TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG THỰC HIỆN CỦA VIẤN CHỨC QUẢN Lí NĂM ……
 
 (Ban hành kèm theo Thông tư số 19/2013/TT-BLĐTBXH ngày 09 tháng 9 năm 2013 của Bộ Lao động - Thương binh và Xã hội) Tên Chủ sở hữu...................................................
 
@@ -764,7 +764,7 @@ Thủ trưởng đơn vị (Ký tên, đóng dấu) Ghi chú: Các khoản tiề
 
 Tổng cộng Chủ tịch chuyên trách Hội đồng thành viên Tổng giám đốc hoặc Chủ tịch công ty chuyên trách Tiền thưởng, kể cả Tiền thưởng, kể cả Tiền lương Thù lao Tiền lương thưởng an toàn nếu có thưởng an toàn nếu có Tên (tr.đồng/tháng) (tr.đồng/tháng) (tr.đồng/tháng) Số (tr.đồng/tháng) (tr.đồng/tháng) công TT ty Kế Thực Thực Kế Thực Thực Kế Thực Thực Kế Thực Thực Kế Thực Thực hiện hoạch hiện hiện hoạch hiện hiện hoạch hiện hiện hoạch hiện hiện hoạch hiện năm năm năm năm năm năm năm năm năm năm năm năm năm năm năm nay trước nay nay trước nay nay trước nay nay trước nay nay trước nay Công ty A
 
-BÁO CÁO TÌNH HÌNH TIỀN LƯƠNG, TIỀN THƯỞNG, THÙ LAO THỰC HIỆN CỦA CHỦ TỊCH HỘI ĐỒNG THÀNH VIÊN HOẶC CHỦ TỊCH CÔNG TY CHUYÊN TRÁCH, TỔNG GIÁM ĐỐC NĂM ….…
+BÁO CÁO TÈNH HÈNH TIỀN LƯƠNG, TIỀN THƯỞNG, THÙ LAO THỰC HIỆN CỦA CHỦ TỊCH HỘI ĐỒNG THÀNH VIẤN HOẶC CHỦ TỊCH CỄNG TY CHUYẤN TRÁCH, TỔNG GIÁM ĐỐC NĂM ….…
 
 (Ban hành kèm theo Thông tư số 19/2013/TT-BLĐTBXH ngày 09 tháng 9 năm 2013 của Bộ Lao động - Thương binh và Xã hội) Tên Chủ sở hữu...................................................
 
@@ -792,6 +792,6 @@ Năm ….
 
 Đã trả Đã trả Thực Đã trả Đã trả TT ty Đã Đã Thực cho hiện cho cho Đã chi cho Thu Thu Đã hiện Thu từ chi Thu từ chi KSV từ năm trả từ chi trả KSV Kế Thực KSV Kế Thực KSV công trả công trả năm trước hoạch hiện năm công cho năm cho năm công hoạch hiện năm ty ty cho cho trước trước (4) trước KSV trước ty ty KSV trước KSV KSV Công ty A
 
-BÁO CÁO TÌNH HÌNH TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG CỦA KIỂM SOÁT VIÊN NĂM ..…
+BÁO CÁO TÈNH HÈNH TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG CỦA KIỂM SOÁT VIẤN NĂM ..…
 
 (Ban hành kèm theo Thông tư số 19/2013/TT-BLĐTBXH ngày 09 tháng 9 năm 2013 của Bộ Lao động - Thương binh và Xã hội) Tên Chủ sở hữu............................ (1)......................................

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13535",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13535&classid=1",
+  "fetched_at": "2026-12-13T19:11:14.116611124Z",
+  "page_sha256": "0a720039285d9de6c6542915f8405ea9acb337b9219026b38f367feeac57ff64",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "181/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về thi hành Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "13921_nd181cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13921_nd181cp.rtf",
+      "path": "raw/vanban/13535/13921_nd181cp.rtf",
+      "sha256": "9769998b402e6f934cefb4b56ccb37dd1528f247ceabc6581fc40de8622bb1c7",
+      "bytes": 774553,
+      "content_type": "text/rtf"
+    }
+  ]
+}

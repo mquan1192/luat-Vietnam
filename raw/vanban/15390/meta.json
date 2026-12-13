@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15390",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15390&classid=1",
+  "fetched_at": "2026-12-13T19:02:05.816939907Z",
+  "page_sha256": "99f2555dd146ffffa29a5057e3c3860027b8107f8e2c44aa7f1f1a304ce744b0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "86/2006/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 132/2005/NĐ-CP ngày 20 tháng 10 năm 2005 của Chính phủ về thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà nước đối với công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "15877_nd86cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/15877_nd86cp.doc",
+      "path": "raw/vanban/15390/15877_nd86cp.doc",
+      "sha256": "05a6552fa27ed5ed503c36cc2f14d422ddca665e51b1e7d27de07a025cf51fa3",
+      "bytes": 89600,
+      "content_type": "application/msword"
+    }
+  ]
+}

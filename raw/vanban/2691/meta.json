@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2691",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2691&classid=1",
+  "fetched_at": "2026-12-13T19:34:54.656886556Z",
+  "page_sha256": "6eafe3469147a35cb84077764c685ef0666a2f18dfff78bd2a1e68b138c2e0cb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "42/CP",
+    "Trích yếu": "Nghị định ban hành quy chế hành nghề tư vấn pháp luật của tổ chức luật sư nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2691_nd42cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2691_nd42cp.rtf",
+      "path": "raw/vanban/2691/2691_nd42cp.rtf",
+      "sha256": "da668b8a419c65a612c93750fe5e1b160d317ca6f6e8d3b8dc72cb9ae1145cd0",
+      "bytes": 35220,
+      "content_type": "text/rtf"
+    }
+  ]
+}

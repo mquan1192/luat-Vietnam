@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11318",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11318&classid=1",
+  "fetched_at": "2026-12-13T19:24:47.533762485Z",
+  "page_sha256": "0d13974bf78a82b6b23bfb1bbf90c23341f87eed079a914b54fe61b9ee4b8a6a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "106/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính để thành lập quận Hải an và các phường trực thuộc, mở rộng và thành lập phường thuộc quận Lê Chân và đổi tên huyện An Hải thành huyện An Dương thuộc thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "11583_nd106cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11583_nd106cp.rtf",
+      "path": "raw/vanban/11318/11583_nd106cp.rtf",
+      "sha256": "c6b553386649980dff197b7840d264a1d1c2ffb6e2823a23ccd0c0b59dfa6f50",
+      "bytes": 15780,
+      "content_type": "text/rtf"
+    }
+  ]
+}

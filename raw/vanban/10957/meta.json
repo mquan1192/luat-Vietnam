@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10957",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10957&classid=1",
+  "fetched_at": "2026-12-13T19:25:56.030774504Z",
+  "page_sha256": "62c9604e4da63ce3c3b45ac9e1d3b6e1f98a09c9e723ccced384460c28dce803",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/08/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "72/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Pháp lệnh Thư viện"
+  },
+  "files": [
+    {
+      "name": "11212_nd72cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11212_nd72cp.rtf",
+      "path": "raw/vanban/10957/11212_nd72cp.rtf",
+      "sha256": "b555b022972c3732ac0f98100a75430e16fadcb5b6b894932f42f4f97862af9c",
+      "bytes": 126199,
+      "content_type": "text/rtf"
+    }
+  ]
+}

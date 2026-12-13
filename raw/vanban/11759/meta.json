@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11759",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11759&classid=1",
+  "fetched_at": "2026-12-13T19:22:32.972608160Z",
+  "page_sha256": "1cecb357ed44ec4da142ac55787cd016fdd25c4ea041d555560791a3a764621b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "39/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về việc làm"
+  },
+  "files": [
+    {
+      "name": "12044_nd39cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12044_nd39cp.rtf",
+      "path": "raw/vanban/11759/12044_nd39cp.rtf",
+      "sha256": "326c44d6250a7e4f6a0fd1fe93b2a3a65e7dd0d2e5e9ae120f793df54c2876bb",
+      "bytes": 35092,
+      "content_type": "text/rtf"
+    }
+  ]
+}

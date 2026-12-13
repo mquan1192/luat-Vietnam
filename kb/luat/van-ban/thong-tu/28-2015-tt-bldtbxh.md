@@ -1359,7 +1359,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-(Ký, đóng dấu và ghi rõ họ tên) Mẫu số 16: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THÔNG BÁO VỀ VIỆC TÌM KIẾM VIỆC LÀM Tháng hưởng trợ cấp thất nghiệp thứ:...........
+(Ký, đóng dấu và ghi rừ họ tờn) Mẫu số 16: Ban hành kốm theo Thụng tư số 28/2015/TT-BLĐTBXH ngày 31 thỏng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THỄNG BÁO VỀ VIỆC TÈM KIẾM VIỆC LÀM Thỏng hưởng trợ cấp thất nghiệp thứ:...........
 
 Kính gửi: Trung tâm Dịch vụ việc làm....................................................
 
@@ -1411,7 +1411,7 @@ Tôi cam đoan nội dung ghi trên là đúng sự thật, nếu sai tôi chị
 
 Người thông báo (Ký, ghi rõ họ tên) Mẫu số 17: Ban hành kèm theo Thông tư số 28/2015/TT-BLĐTBXH ngày 31 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
-ĐỀ NGHỊ KHÔNG THỰC HIỆN THÔNG BÁO HÀNG THÁNG VỀ VIỆC TÌM KIẾM VIỆC LÀM
+ĐỀ NGHỊ KHỄNG THỰC HIỆN THỄNG BÁO HÀNG THÁNG VỀ VIỆC TÈM KIẾM VIỆC LÀM
 
 Kính gửi: Trung tâm Dịch vụ việc làm.......................................................
 
@@ -1871,7 +1871,7 @@ Thực hiện quy định tại Thông tư số 28/2015/TT-BLĐTBXH ngày 31/7/2
 
 Kính gửi: Trung tâm Dịch vụ việc làm...............
 
-THÔNG BÁO VỀ TÌNH HÌNH BIẾN ĐỘNG LAO ĐỘNG
+THỄNG BÁO VỀ TÈNH HÈNH BIẾN ĐỘNG LAO ĐỘNG
 
 Tên đơn vị:...........................................
 
@@ -2203,7 +2203,7 @@ Trong đó:
 
 III. SỐ TIỀN ĐÓNG BẢO HIỂM THẤT NGHIỆP:...................................... đồng
 
-IV. ĐÁNH GIÁ TÌNH HÌNH ĐÓNG BẢO HIỂM THẤT NGHIỆP (KẾT QUẢ, TỒN TẠI, NGUYÊN NHÂN) VÀ NHỮNG KIẾN NGHỊ.
+IV. ĐÁNH GIÁ TÈNH HÈNH ĐÓNG BẢO HIỂM THẤT NGHIỆP (KẾT QUẢ, TỒN TẠI, NGUYẤN NHÂN) VÀ NHỮNG KIẾN NGHỊ.
 
 Nơi nhận:
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1650",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1650&classid=1",
+  "fetched_at": "2026-12-13T19:36:58.500160222Z",
+  "page_sha256": "6066d876428f0b0afbc1e8990b39cc73a1a3e834d85be89692f498b85dc2fd87",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/1992",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "339/HĐBT",
+    "Trích yếu": "Nghị định về việc thi hành Pháp lệnh về thuế nhà, đất"
+  },
+  "files": [
+    {
+      "name": "1650_nd339cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1650_nd339cp.rtf",
+      "path": "raw/vanban/1650/1650_nd339cp.rtf",
+      "sha256": "8ad483810089a697913df7eca35ccfdee36a5a40784b8ad5590997daa424fb99",
+      "bytes": 17525,
+      "content_type": "text/rtf"
+    }
+  ]
+}

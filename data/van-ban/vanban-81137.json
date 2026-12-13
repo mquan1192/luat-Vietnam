@@ -274,7 +274,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG HỆ SINH THÁI TỰ NHIÊN"
+      "noi_dung": [
+        "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG Hậ́ SINH THÁI TỰ NHIẤN"
+      ]
     },
     {
       "kind": "muc",
@@ -538,8 +540,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÁT TRIỂN BỀN VỮNG CÁC HỆ SINH THÁI TỰ NHIÊN",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC Hậ́ SINH THÁI TỰ NHIẤN"
+      ]
     },
     {
       "kind": "dieu",
@@ -577,7 +581,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT"
+      "tieu_de": "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC LOÀI SINH VẬT"
     },
     {
       "kind": "muc",
@@ -828,13 +832,15 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN"
+      "tieu_de": "BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG TÀI NGUYẤN DI TRUYẤ̀N"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺLỢI ÍCH TỪ NGUỒN GEN",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "QUẢN Lí, TIẤ́P CẬN NGUỄ̀N GEN VÀ CHIA SẺLỢI ÍCH TỪ NGUỄ̀N GEN"
+      ]
     },
     {
       "kind": "dieu",
@@ -963,8 +969,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THỄNG TIN VỀ NGUỒN GEN; BẢN QUYẤ̀N TRI THỨC TRUYẤ̀N THỄ́NG Vấ̀ NGUỄ̀N GEN"
+      ]
     },
     {
       "kind": "dieu",
@@ -1002,8 +1010,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "QUẢN Lí RỦI RO DO SINH VẬT BIẤ́N ĐỔI GEN, MẪU VẬT DI TRUYẤ̀N CỦA SINH VẬT BIẤ́N ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC"
+      ]
     },
     {
       "kind": "dieu",
@@ -1087,7 +1097,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG ĐA DẠNG SINH HỌC"
+      "tieu_de": "CƠ CHẾ, NGUỄ̀N LỰC BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BỀN VỮNG ĐA DẠNG SINH HỌC"
     },
     {
       "kind": "dieu",

@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T14:27:38.324663545+00:00
 - **Mục 2. QUẢN LÝ LAO ĐỘNG, TIỀN LƯƠNG, TIỀN THƯỞNG ĐỐI VỚI NGƯỜI LAO ĐỘNG**
   - Điều 3. Quản lý lao động, quỹ tiền lương kế hoạch, đơn giá tiền lương, tạm ứng tiền lương, quỹ tiền lương thực hiện, phân phối tiền lương, tiền thưởng
   - Điều 4. Loại trừ các yếu tố khách quan khi xác định quỹ tiền lương kế hoạch, quỹ tiền lương thực hiện của người lao động
-- **Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI HỘI ĐỒNG THÀNH VIÊN, TỔNG GIÁM ĐỐC, PHÓ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG VÀ THÀNH VIÊN BAN KIỂM SOÁT**
+- **Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI HỘI ĐỒNG THÀNH VIẤN, TỔNG GIÁM ĐỐC, PHỂ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG VÀ THÀNH VIẤN BAN KIỂM SOÁT**
   - Điều 5. Xếp lương đối với Chủ tịch Hội đồng thành viên, thành viên chuyên trách Hội đồng thành viên, Tổng giám đốc, Phó Tổng giám đốc, Kế toán trưởng,
   - Điều 6. Xác định quỹ tiền lương, thù lao, tiền thưởng và trả lương, thù lao, tiền thưởng
 - **Mục 4. ĐIỀU KHOẢN THI HÀNH**
@@ -119,7 +119,7 @@ b) Yếu tố khách quan làm giảm (hoặc tăng) năng suất lao động, s
 
 c) Khi xác định quỹ tiền lương thực hiện, VAMC phải đánh giá lại việc thực hiện các yếu tố khách quan so với kế hoạch để loại trừ ảnh hưởng đến năng suất lao động, số tiền thu hồi các khoản nợ xấu được mua bằng trái phiếu đặc biệt.
 
-#### Mục 3. QUẢN LÝ TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI HỘI ĐỒNG THÀNH VIÊN, TỔNG GIÁM ĐỐC, PHÓ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG VÀ THÀNH VIÊN BAN KIỂM SOÁT
+#### Mục 3. QUẢN Lí TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG ĐỐI VỚI HỘI ĐỒNG THÀNH VIẤN, TỔNG GIÁM ĐỐC, PHỂ TỔNG GIÁM ĐỐC, KẾ TOÁN TRƯỞNG VÀ THÀNH VIẤN BAN KIỂM SOÁT
 
 ##### Điều 5. Xếp lương đối với Chủ tịch Hội đồng thành viên, thành viên chuyên trách Hội đồng thành viên, Tổng giám đốc, Phó Tổng giám đốc, Kế toán trưởng,
 

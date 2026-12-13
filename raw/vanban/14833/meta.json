@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14833&classid=1",
+  "fetched_at": "2026-12-13T19:06:23.396855084Z",
+  "page_sha256": "af66ba634257cc282c3f4815d4a51080b8c4d64e8576e3b0c92c28f54eb2d570",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "105/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực"
+  },
+  "files": [
+    {
+      "name": "15325_nd105cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15325_nd105cp.rtf",
+      "path": "raw/vanban/14833/15325_nd105cp.rtf",
+      "sha256": "38f5012fddffd170dc45724cc206cd8ad39b85dd3dd0c60db7c5181ccfe4bca1",
+      "bytes": 142284,
+      "content_type": "text/rtf"
+    }
+  ]
+}

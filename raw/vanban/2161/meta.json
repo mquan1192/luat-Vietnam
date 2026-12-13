@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2161",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2161&classid=1",
+  "fetched_at": "2026-12-13T19:35:44.090069331Z",
+  "page_sha256": "18228ae2e4a9421e3a6d63b0df3d7460ca387323c227a3fbbb6de3ef9db0c16c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "191/CP",
+    "Trích yếu": "Nghị định về ban hành Quy chế Hình thành, thẩm định và thực hiện Dự án Đầu tư trực tiếp của nước ngoài"
+  },
+  "files": [
+    {
+      "name": "2161_nd191cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2161_nd191cp.rtf",
+      "path": "raw/vanban/2161/2161_nd191cp.rtf",
+      "sha256": "79fab7e5f94cbc4144a0aeef5d1795680194698cfd86c6d516451844309e4bec",
+      "bytes": 31404,
+      "content_type": "text/rtf"
+    }
+  ]
+}

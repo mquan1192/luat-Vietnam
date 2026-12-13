@@ -1,0 +1,86 @@
+{
+  "id": "vanban-11140",
+  "so_ky_hieu": "84/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-10-22",
+  "trich_yeu": "Nghị định về việc thành lập các phường Thái Bình, Thịnh Lang thuộc thị xã Hoà Bình, tỉnh Hoà Bình",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11140&classid=1",
+    "fetched_at": "2026-12-13T19:25:31.671198426Z",
+    "page_sha256": "3a68528f8a7465a902ec68523ad37644e88cc1102f93edb477a23de121cca530",
+    "files": [
+      {
+        "name": "11404_nd84cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11404_nd84cp.rtf",
+        "path": "raw/vanban/11140/11404_nd84cp.rtf",
+        "sha256": "62ce60cb4e9af0aaf379f7313a6f23108861c4fc2d3e501108590ee16a623a9c",
+        "bytes": 7844,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/84-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _______ |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 84 /2002/NĐ-CP |  | ___________________________________________________ | B. |",
+        "|  |  | Hà Nội, ngày 22 tháng 10 năm 2002 |",
+        "nghị định của chính phủ",
+        "Về việc thành lập các phường Thái Bình, Thịnh Lang",
+        "thuộc thị xã Hoà Bình, tỉnh Hoà Bình",
+        "_____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Hoà Bình và Bộ trưởng Bộ Nội vụ,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập các phường Thái Bình, Thịnh Lang thuộc thị xã Hoà Bình, tỉnh Hoà Bình như sau :",
+        "1. Thành lập phường Thái Bình trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Thái Bình.",
+        "Phường Thái Bình có 1.198,89 ha diện tích tự nhiên và 5.242 nhân khẩu.",
+        "Địa giới hành chính phường Thái Bình : Đông giáp xã Dân Chủ và phường Chăm Mát; Tây giáp xã Thái Thịnh và huyện Cao Phong; Nam giáp huyện Cao Phong; Bắc giáp phường Phương Lâm.",
+        "2. Thành lập phường Thịnh Lang trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Thịnh Lang.",
+        "Phường Thịnh Lang có 288,05 ha diện tích tự nhiên và 4.534 nhân khẩu.",
+        "Địa giới hành chính phường Thịnh Lang : Đông giáp phường Đồng Tiến và huyện Kỳ Sơn; Tây giáp các phường Tân Hoà, Tân Thịnh; Nam giáp các phường Tân Thịnh, Đồng Tiến; Bắc giáp phường Tân Hoà và huyện Kỳ Sơn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Hoà Bình, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Hoà Bình,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Nội vụ, Công an, Quốc phòng,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "các Vụ : ĐP1, TCCB, TH, Phan Văn Khải - đã ký",
+        "- LƯU : NC (5), VT."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12123",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12123&classid=1",
+  "fetched_at": "2026-12-13T19:20:54.058212139Z",
+  "page_sha256": "a909750ac5ca789486b720c33956610b5833c958769e1f5961a5e801c109b921",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "88/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về tổ chức, hoạt động và quản lý hội"
+  },
+  "files": [
+    {
+      "name": "12439_nd88cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12439_nd88cp.rtf",
+      "path": "raw/vanban/12123/12439_nd88cp.rtf",
+      "sha256": "e2236e1b8624ed63cd8f72b01a01277e00c3ef8a6b3b02354d7c16ced26f1b47",
+      "bytes": 86706,
+      "content_type": "text/rtf"
+    }
+  ]
+}

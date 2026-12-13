@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11077",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11077&classid=1",
+  "fetched_at": "2026-12-13T19:25:42.607725405Z",
+  "page_sha256": "1b5360b44ff10de33ccf7bc89ed3c2563130be779d900388a67d24c3a2c226a8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "79/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Công ty Tài chính"
+  },
+  "files": [
+    {
+      "name": "11340_nd79cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11340_nd79cp.rtf",
+      "path": "raw/vanban/11077/11340_nd79cp.rtf",
+      "sha256": "987017ed8713309fa24702fc883f8f7ddb73fdbacc08d1c9fc9c3d1554be3fcf",
+      "bytes": 48679,
+      "content_type": "text/rtf"
+    }
+  ]
+}

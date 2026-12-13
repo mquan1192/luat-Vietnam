@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8771",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8771&classid=1",
+  "fetched_at": "2026-12-13T19:30:36.115233347Z",
+  "page_sha256": "ccd1ad372cd84db02f704ff4c7a3fc2ac1b0dada04b3811f8135494daa1d04c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức lại một số cơ quan chuyên môn thuộc Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Uỷ ban nhân dân quận, huyện, thị xã, thành phố thuộc tỉnh"
+  },
+  "files": [
+    {
+      "name": "8904_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8904_nd12cp.rtf",
+      "path": "raw/vanban/8771/8904_nd12cp.rtf",
+      "sha256": "03a5bd460a53245578cc0b88925cd1494f30629bc9827928544be18681e059c4",
+      "bytes": 13776,
+      "content_type": "text/rtf"
+    }
+  ]
+}

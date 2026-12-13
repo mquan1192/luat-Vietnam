@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2120",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2120&classid=1",
+  "fetched_at": "2026-12-13T19:36:24.369574016Z",
+  "page_sha256": "54307a9d6b45ea05e0abdbf15408e1362f3031623bcf84d5bbbe6c1650fd47da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "117/CP",
+    "Trích yếu": "Nghị định về án phí, lệ phí Toà án"
+  },
+  "files": [
+    {
+      "name": "2120_nd117cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2120_nd117cp.rtf",
+      "path": "raw/vanban/2120/2120_nd117cp.rtf",
+      "sha256": "efbaa3d189b8d5a1e211bac73ff389368e928685c9ff1229514c0f4f9bebce50",
+      "bytes": 39195,
+      "content_type": "text/rtf"
+    }
+  ]
+}

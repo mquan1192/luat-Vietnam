@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3235",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3235&classid=1",
+  "fetched_at": "2026-12-13T19:31:57.155512762Z",
+  "page_sha256": "4cf5eca4131fda4a4aa6321afece88e02e330ef2c938caec3a2a4355ac655c01",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/12/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "81/CP",
+    "Trích yếu": "Nghị định về việc đổi tên huyện Thanh Hưng thuộc tỉnh Đồng Tháp thánh huyện Lấp Vò"
+  },
+  "files": [
+    {
+      "name": "3235_nd81cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3235_nd81cp.rtf",
+      "path": "raw/vanban/3235/3235_nd81cp.rtf",
+      "sha256": "187e6a2dd014564ede73901cef38d487af0de9def1ce2a3b35e82b048e85f44d",
+      "bytes": 5100,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T15:03:58.781706936+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI CHÍNH - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ TÀI CHÍNH - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ TÀI CHÍNH - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ TÀI CHÍNH - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -442,7 +442,7 @@ CHỦ ĐẦU TƯ
 
 (Kg) LSNG Diện tích trồng rừng (ha) Mẫu biểu số 05 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
-DANH SÁCH HỘ GIA ĐÌNH ĐĂNG KÝ TRỒNG RỪNG PHÒNG HỘ, TRỒNG RỪNG SẢN XUẤT, PHÁT TRIỂN LÂM SẢN NGOÀI GỖ
+DANH SÁCH HỘ GIA ĐÌNH ĐĂNG Kí TRỒNG RỪNG PHỀNG HỘ, TRỒNG RỪNG SẢN XUẤT, PHÁT TRIỂN LÂM SẢN NGOÀI GỖ
 
 Thôn/bản....................................................
 

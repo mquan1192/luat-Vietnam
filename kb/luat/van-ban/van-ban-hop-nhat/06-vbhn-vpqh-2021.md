@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:56:52.482655636+00:00
   - Điều 42. Quan hệ giữa đơn vị điều tra và đơn vị trinh sát
   - Điều 43. Trách nhiệm của Thủ trưởng cơ quan Công an, Quân đội các cấp đối với hoạt động điều tra hình sự
   - Điều 44. Trách nhiệm của Công an xã, phường, thị trấn, Đồn Công an
-- **Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA**
+- **Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN**
   - Điều 45. Điều tra viên
   - Điều 46. Tiêu chuẩn chung của Điều tra viên
   - Điều 47. Tiêu chuẩn bổ nhiệm Điều tra viên sơ cấp
@@ -795,7 +795,9 @@ _06/VBHN-VPQH · Chương VI_
 
 2. Trường hợp Công an xã, phường, thị trấn, Đồn Công an phát hiện, bắt giữ, tiếp nhận người phạm tội quả tang, người đang bị truy nã thì thu giữ, tạm giữ vũ khí, hung khí và bảo quản tài liệu, đồ vật có liên quan, lập biên bản bắt người, lấy lời khai ban đầu, bảo vệ hiện trường theo quy định của pháp luật; giải ngay người bị bắt lên cơ quan Công an cấp trên trực tiếp hoặc báo ngay cho Cơ quan điều tra có thẩm quyền.
 
-### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA
+### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN
+
+ĐIỀU TRA, ĐIỀU TRA VIẤN VÀ CÁN Bệ̃ ĐIỀU TRA
 
 ##### Điều 45. Điều tra viên
 

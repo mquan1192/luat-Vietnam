@@ -339,7 +339,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "GIẢI QUYẾT CÔNG VIỆC CÓ TÍNH CHẤT PHÁP LÝ TẠI KHU VỰC NHÀ NƯỚC"
+      "noi_dung": [
+        "GIẢI QUYẾT CỄNG VIỆC Cể TÍNH CHẤT PHÁP Lí",
+        "TẠI KHU VỰC NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15222",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15222&classid=1",
+  "fetched_at": "2026-12-13T19:03:10.091977963Z",
+  "page_sha256": "c386042abe352fc2e928d77a0e9a9378b6a6ddf1be89e383f48fdc006f10f370",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "45/2006/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Điều lệ quản lý và sử dụng Quỹ Đền ơn đáp nghĩa"
+  },
+  "files": [
+    {
+      "name": "15735_nd45cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15735_nd45cp.rtf",
+      "path": "raw/vanban/15222/15735_nd45cp.rtf",
+      "sha256": "f7f1346d043731bda6d68c54bd84ad9e3cfc6b3ada2f76d8d5e768bc3d6434a8",
+      "bytes": 83456,
+      "content_type": "text/rtf"
+    }
+  ]
+}

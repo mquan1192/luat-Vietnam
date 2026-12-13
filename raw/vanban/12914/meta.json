@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12914",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12914&classid=1",
+  "fetched_at": "2026-12-13T19:13:17.624534967Z",
+  "page_sha256": "d80ec9237a2f2154fec369292ac72c35b6731cea526c7f0e5bb0b7c991bfce96",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "122/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và tổ chức pháp chế các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan chuyên môn thuộc Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương và doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "13264_nd122cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13264_nd122cp.rtf",
+      "path": "raw/vanban/12914/13264_nd122cp.rtf",
+      "sha256": "858862873c147ca544f3f063845f91fe0e5229b56ccd084832e70a78ec2d0c6b",
+      "bytes": 38056,
+      "content_type": "text/rtf"
+    }
+  ]
+}

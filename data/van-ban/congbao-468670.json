@@ -720,7 +720,9 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN LÝ RỦI RO, QUẢN LÝ TUÂN THỦ, ỨNG DỤNG CÔNG NGHỆ, DỮ LIỆU VÀ CHUYỂN ĐỔI SỐ TRONG QUẢN LÝ THUẾ"
+      "noi_dung": [
+        "QUẢN Lí RỦI RO, QUẢN Lí TUÂN THỦ, ỨNG DỤNG CỄNG NGHỆ, DỮ LIỆU VÀ CHUYỂN ĐỔI SỐ TRONG QUẢN Lí THUẾ"
+      ]
     },
     {
       "kind": "dieu",
@@ -801,7 +803,9 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "QUYỀN, NGHĨA VỤ; NHIỆM VỤ, QUYỀN HẠN CỦA BÊN LIÊN QUAN TRONG QUẢN LÝ THUẾ"
+      "noi_dung": [
+        "QUYỀN, NGHĨA VỤ; NHIỆM VỤ, QUYỀN HẠN CỦA BẤN LIẤN QUAN TRONG QUẢN Lí THUẾ"
+      ]
     },
     {
       "kind": "dieu",
@@ -1018,7 +1022,9 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "XỬ LÝ VI PHẠM HÀNH CHÍNH VỀ QUẢN LÝ THUẾ VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN LÝ THUẾ"
+      "noi_dung": [
+        "XỬ Lí VI PHẠM HÀNH CHÍNH VỀ QUẢN Lí THUẾ VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN Lí THUẾ"
+      ]
     },
     {
       "kind": "muc",

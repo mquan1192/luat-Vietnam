@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14445",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14445&classid=1",
+  "fetched_at": "2026-12-13T19:08:20.524191442Z",
+  "page_sha256": "5f57789a0847d27d8890aecbf6b156dcce5ceeed3422d1645cb8550377f2d119",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thanh tra"
+  },
+  "files": [
+    {
+      "name": "14870_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14870_nd41cp.rtf",
+      "path": "raw/vanban/14445/14870_nd41cp.rtf",
+      "sha256": "8b629e161efae3df1844197fb9da4e68c725b21d472701ba8ed4683423845446",
+      "bytes": 104772,
+      "content_type": "text/rtf"
+    }
+  ]
+}

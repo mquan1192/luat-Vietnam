@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:51:03.951261249+00:00
   - Điều 26. Nội dung quy hoạch vùng
   - Điều 27. Nội dung quy hoạch tỉnh
   - Điều 28. Nội dung quy hoạch đô thị, quy hoạch nông thôn
-- **Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH**
+- **Chương III**
 - **Mục 1. THẨM ĐỊNH QUY HOẠCH**
   - Điều 29. Thẩm quyền thành lập Hội đồng thẩm định quy hoạch
   - Điều 30. Hội đồng thẩm định quy hoạch
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:51:03.951261249+00:00
   - Điều 35. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch
   - Điều 36. Trình tự, thủ tục quyết định quy hoạch tổng thể quốc gia, quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia
   - Điều 37. Nội dung quyết định hoặc phê duyệt quy hoạch
-- **Mục 3. CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH**
+- **Mục 3**
   - Điều 38. Công bố quy hoạch
   - Điều 39. Trách nhiệm tổ chức công bố quy hoạch
   - Điều 40. Hình thức công bố quy hoạch
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T05:51:03.951261249+00:00
 - **Phụ lục**
 - **Phụ lục I. DANH MỤC CÁC QUY HOẠCH NGÀNH QUỐC GIA**
 - **Phụ lục II. DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH**
-- **Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG**
+- **Phụ lục III**
 
 ## Toàn văn
 
@@ -769,7 +769,11 @@ Nội dung quy hoạch đô thị, quy hoạch nông thôn và việc lập, th�
 
 Việc công bố, công khai quy hoạch đô thị, quy hoạch nông thôn thực hiện theo quy định của Luật này, pháp luật về quy hoạch đô thị và pháp luật về xây dựng.
 
-### Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
+### Chương III
+
+THẨM ĐỊNH, QUYẤ́T ĐỊNH HOẶC PHẤ DUYỆT, CỄNG Bễ́
+
+VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
 
 #### Mục 1. THẨM ĐỊNH QUY HOẠCH
 
@@ -901,7 +905,9 @@ _17/VBHN-VPQH · Chương III > Mục 2_
 
 Nội dung quyết định hoặc phê duyệt quy hoạch bao gồm các nội dung chủ yếu quy định tại khoản 2 Điều 22, khoản 2 Điều 23, khoản 2 Điều 24, các khoản 3, 4, 5 và 6 Điều 25, khoản 2 Điều 26 và khoản 2 Điều 27 của Luật này tương ứng với từng loại quy hoạch.
 
-#### Mục 3. CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
+#### Mục 3
+
+CỄNG Bễ́ VÀ CUNG CẤP THỄNG TIN QUY HOẠCH
 
 ##### Điều 38. Công bố quy hoạch
 
@@ -1486,7 +1492,11 @@ d) Các quy hoạch về đầu tư phát triển hàng hóa, dịch vụ, sản
 | 38. | Quy hoạch hệ thống kiểm nghiệm của Nhà nước | Luật Dược số 105/2016/QH13 |
 | 39. | Quy hoạch khác có tính chất kỹ thuật, chuyên ngành để tích hợp vào hệ thống quy hoạch quốc gia |  |
 
-### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
+### Phụ lục III
+
+DANH MỤC CÁC Bệ̃ LUẬT, LUẬT Cể QUY ĐỊNH LIẤN QUAN
+
+ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
 
 | TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |
 |---|---|---|

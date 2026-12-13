@@ -424,7 +424,7 @@ BỘ TRƯỞNG
 
 Nguyễn Minh Quang
 
-Phụ lục 1 ĐỀ CƯƠNG BÁO CÁO HIỆN TRẠNG QUẢN LÝ TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG VÙNG VEN BIỂN (Ban hành kèm theo Thông tư số 22/2012/TT-BTNMT ngày 26 tháng 12 năm 2012 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định việc lập và thực hiện Kế hoạch quản lý tổng hợp tài nguyên và bảo vệ môi trường vùng ven biển) MỞ ĐẦU I. THÔNG TIN CHUNG 1.1. Vị trí địa lý 1.2. Điều kiện tự nhiên và tài nguyên thiên nhiên
+Phụ lục 1 ĐỀ CƯƠNG BÁO CÁO HIỆN TRẠNG QUẢN Lí TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG VÙNG VEN BIỂN (Ban hành kốm theo Thụng tư số 22/2012/TT-BTNMT ngày 26 thỏng 12 năm 2012 của Bộ trưởng Bộ Tài nguyờn và Mụi trường quy định việc lập và thực hiện Kế hoạch quản lý tổng hợp tài nguyờn và bảo vệ mụi trường vựng ven biển) MỞ ĐẦU I. THỄNG TIN CHUNG 1.1. Vị trớ địa lý 1.2. Điều kiện tự nhiờn và tài nguyờn thiờn nhiờn
 
 a) Vị trí địa lý khí hậu, thủy văn...
 
@@ -446,7 +446,7 @@ c) Các nguồn gây ô nhiễm, suy thoái môi trường vùng ven biển;
 
 d) Thiên tai và sự cố môi trường vùng ven biển (nếu có).
 
-1.5. Hiện trạng tài nguyên vùng ven biển II. HIỆN TRẠNG QUẢN LÝ TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG VÙNG VEN BIỂN 2.1. Chính sách, pháp luật hiện hành liên quan đến quản lý tài nguyên và bảo vệ môi trường vùng ven biển.
+1.5. Hiện trạng tài nguyờn vựng ven biển II. HIỆN TRẠNG QUẢN Lí TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG VÙNG VEN BIỂN 2.1. Chớnh sỏch, phỏp luật hiện hành liờn quan đến quản lý tài nguyờn và bảo vệ mụi trường vựng ven biển.
 
 2.2. Cơ cấu tổ chức, các nguồn lực thực hiện quản lý tài nguyên và bảo vệ môi trường vùng ven biển.
 
@@ -456,7 +456,7 @@ d) Thiên tai và sự cố môi trường vùng ven biển (nếu có).
 
 2.5. Ứng dụng khoa học công nghệ trong công tác quản lý tài nguyên và bảo vệ môi trường vùng ven biển.
 
-III. PHÂN TÍCH, ĐÁNH GIÁ HIỆN TRẠNG QUẢN LÝ TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG VÙNG VEN BIỂN
+III. PHÂN TÍCH, ĐÁNH GIÁ HIỆN TRẠNG QUẢN Lí TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG VÙNG VEN BIỂN
 
 3.1. Thuận lợi.
 
@@ -484,7 +484,7 @@ KẾT LUẬN
 
 Tài liệu tham khảo
 
-Phụ lục 2 ĐỀ CƯƠNG KẾ HOẠCH QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG VÙNG VEN BIỂN (Ban hành kèm theo Thông tư số 22/2012/TT-BTNMT ngày 26 tháng 12 năm 2012 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định việc lập và thực hiện Kế hoạch quản lý tổng hợp tài nguyên và bảo vệ môi trường vùng ven biển) I. SỰ CẦN THIẾT II. CĂN CỨ XÂY DỰNG KẾ HOẠCH III. NỘI DUNG KẾ HOẠCH
+Phụ lục 2 ĐỀ CƯƠNG KẾ HOẠCH QUẢN Lí TỔNG HỢP TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG VÙNG VEN BIỂN (Ban hành kốm theo Thụng tư số 22/2012/TT-BTNMT ngày 26 thỏng 12 năm 2012 của Bộ trưởng Bộ Tài nguyờn và Mụi trường quy định việc lập và thực hiện Kế hoạch quản lý tổng hợp tài nguyờn và bảo vệ mụi trường vựng ven biển) I. SỰ CẦN THIẾT II. CĂN CỨ XÂY DỰNG KẾ HOẠCH III. NỘI DUNG KẾ HOẠCH
 
 1. Quan điểm chỉ đạo
 

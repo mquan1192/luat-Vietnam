@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13148",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13148&classid=1",
+  "fetched_at": "2026-12-13T19:12:44.490645935Z",
+  "page_sha256": "c4801cf4ca6eece1031cdc9530e82f4f4f804abd94f0a6216edfdc7f4141e1ac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "139/2004/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "13527_nd139cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13527_nd139cp.rtf",
+      "path": "raw/vanban/13148/13527_nd139cp.rtf",
+      "sha256": "71814429ef75855a7c291be6927d8a019e8837da3a6cd638905b850772cfeeb4",
+      "bytes": 189479,
+      "content_type": "text/rtf"
+    }
+  ]
+}

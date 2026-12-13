@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12400",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12400&classid=1",
+  "fetched_at": "2026-12-13T19:18:53.687075691Z",
+  "page_sha256": "efb68b893f84135a6a9cbf82692fe5fa8460da15c39147c1fc77f1b7edd5cadc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "149/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt và Luật sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "12721_nd149cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12721_nd149cp.rtf",
+      "path": "raw/vanban/12400/12721_nd149cp.rtf",
+      "sha256": "0f13ff6a2141959d6c449db9faba45481e1980666a85dc03a12ff2019a50ce9a",
+      "bytes": 64184,
+      "content_type": "text/rtf"
+    }
+  ]
+}

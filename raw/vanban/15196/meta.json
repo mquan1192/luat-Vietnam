@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15196",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15196&classid=1",
+  "fetched_at": "2026-12-13T19:03:21.170809362Z",
+  "page_sha256": "5a1c028859ad3ef9247d2a4ce00fd29d4be0ef498f04ea10da007056cd03d1ee",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "36/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Dân số, Gia đình và Trẻ em"
+  },
+  "files": [
+    {
+      "name": "15709_nd36cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15709_nd36cp.rtf",
+      "path": "raw/vanban/15196/15709_nd36cp.rtf",
+      "sha256": "594315d8b3eeb3d3d233c7c51ec54eddf73ffd91bc70ce7481b36a843d00e979",
+      "bytes": 186368,
+      "content_type": "text/rtf"
+    }
+  ]
+}

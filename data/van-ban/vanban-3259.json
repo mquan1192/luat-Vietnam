@@ -1,0 +1,63 @@
+{
+  "id": "vanban-3259",
+  "so_ky_hieu": "54/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-01-01",
+  "trich_yeu": "Nghị định về việc điều chỉnh mức thu lệ phí giao thông",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3259&classid=1",
+    "fetched_at": "2026-12-13T19:33:36.879609834Z",
+    "page_sha256": "fbbf54d039d8fd29d4a96eab97f0ef988c1456f213116ace0f9bc5ed0bf02e5a",
+    "files": [
+      {
+        "name": "3259_nd54cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3259_nd54cp.rtf",
+        "path": "raw/vanban/3259/3259_nd54cp.rtf",
+        "sha256": "db6f1de033625616f553ff59441c79b7f0640b04714dd34e511973c53c10a56a",
+        "bytes": 5406,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/54-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 54/CP NGÀY 30 THÁNG 9 NĂM 1996 VỀ VIỆC ĐIỀU CHỈNH MỨC THU LỆ PHÍ GIAO THÔNG",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 186/CP ngày 07 tháng 12 năm 1994 của Chính phủ về việc thu lệ phí giao thông qua giá xăng dầu;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Điều chỉnh mức thu lệ phí giao thông đối với xăng từ 300 đồng/lít lên 500 đồng/lít (năm trăm đồng)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 10 năm 1996, thay thế mức thu lệ phí giao thông đối với xăng quy định tại Điều 2, Nghị định số 186/CP ngày 07 tháng 12 năm 1994. Các quy định khác về lệ phí giao thông qua giá xăng dầu vẫn thực hiện theo quy định tại Nghị định số 1986/CP ngày 07 tháng 12 năm 1994 của Chính phủ về việc thu lệ phí giao thông qua giá xăng dầu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

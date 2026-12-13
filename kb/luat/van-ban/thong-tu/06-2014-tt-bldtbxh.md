@@ -685,7 +685,7 @@ THIẾT BỊ
 
 ........., ngày........ tháng...... năm.....
 
-§¹i §iÖn tæ chøc....
+Đại Điện tổ chức....
 
 (Họ tên, chữ ký, đóng dấu)
 
@@ -703,7 +703,7 @@ Tên tài liệu Mã số Tình trạng hiệu lực Cơ quan ban hành Ghi chú
 
 (Họ tên, chữ ký, đóng dấu)
 
-Phụ lục 05 MẪU DANH SÁCH PHÂN CÔNG KIỂM ĐỊNH VIÊN (Ban hành kèm theo Thông tư số 06/2014/TT-BLĐTBXH ngày 06 tháng 3 năm 2014 của Bộ Lao động - Thương binh và Xã hội) (TÊN TỔ CHỨC).......
+Phụ lục 05 MẪU DANH SÁCH PHÂN CỄNG KIỂM ĐỊNH VIẤN (Ban hành kốm theo Thụng tư số 06/2014/TT-BLĐTBXH ngày 06 thỏng 3 năm 2014 của Bộ Lao động - Thương binh và Xó hội) (TẤN TỔ CHỨC).......
 
 DANH SÁCH PHÂN CÔNG KIỂM ĐỊNH VIÊN STT
 
@@ -805,7 +805,7 @@ Nơi đăng ký hộ khẩu thường trú:.....................................
 
 Ngày hết hiệu lực:................
 
-II. TÌNH HÌNH THỰC HIỆN CÔNG TÁC KIỂM ĐỊNH TỪ NĂM 20... ĐẾN NĂM 20...
+II. TÈNH HÈNH THỰC HIỆN CỄNG TÁC KIỂM ĐỊNH TỪ NĂM 20... ĐẾN NĂM 20...
 
 1. Tình hình thực hiện các quy định pháp luật về trách nhiệm của tổ chức hoạt động kiểm định kỹ thuật an toàn lao động:.............................
 
@@ -869,7 +869,7 @@ CỤC TRƯỞNG
 
 (Ký, ghi rõ họ tên và đóng dấu)
 
-Phụ lục 09 MẪU CÔNG VĂN ĐỀ NGHỊ CẤP CHỨNG CHỈ KIỂM ĐỊNH VIÊN (Ban hành kèm theo Thông tư số 06/2014/TT-BLĐTBXH ngày 06 tháng 3 năm 2014 của Bộ Lao động - Thương binh và Xã hội) TÊN TỔ CHỨC KIỂM ĐỊNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Số đăng ký chứng nhận (nếu có):
+Phụ lục 09 MẪU CỄNG VĂN ĐỀ NGHỊ CẤP CHỨNG CHỈ KIỂM ĐỊNH VIẤN (Ban hành kốm theo Thụng tư số 06/2014/TT-BLĐTBXH ngày 06 thỏng 3 năm 2014 của Bộ Lao động - Thương binh và Xó hội) TẤN TỔ CHỨC KIỂM ĐỊNH CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Số đăng ký chứng nhận (nếu cú):
 
 Độc lập - Tự do - Hạnh phúc Địa chỉ:
 
@@ -903,7 +903,7 @@ Cột (8): Ghi rõ cấp lần đầu hoặc cấp lại lần thứ mấy.
 
 Cột (9): Ghi Số hiệu kiểm định viên (nếu là đề nghị cấp lại).
 
-Phụ lục 10 MẪU SƠ YẾU LÝ LỊCH (Ban hành kèm theo Thông tư số 06/2014/TT-BLĐTBXH ngày 06 tháng 3 năm 2014 của Bộ Lao động - Thương binh và Xã hội) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SƠ YẾU LÝ LỊCH I. Thông tin chung Họ và tên:.................................................. Nam/Nữ:......................................................
+Phụ lục 10 MẪU SƠ YẾU Lí LỊCH (Ban hành kốm theo Thụng tư số 06/2014/TT-BLĐTBXH ngày 06 thỏng 3 năm 2014 của Bộ Lao động - Thương binh và Xó hội) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc SƠ YẾU Lí LỊCH I. Thụng tin chung Họ và tờn:.................................................. Nam/Nữ:......................................................
 
 Ngày tháng năm sinh: .....................................................................................................
 
@@ -1063,7 +1063,7 @@ GIÁM ĐỐC
 
 (Giấy chứng nhận có kích thước khổ A5) (1) Số đăng ký chứng nhận của Tổ chức kiểm định do Cơ quan đầu mối cấp.
 
-Phụ lục 16 MẪU BÁO CÁO ĐỊNH KỲ TÌNH HÌNH HOẠT ĐỘNG KIỂM ĐỊNH CỦA TỔ CHỨC KIỂM ĐỊNH VỀ SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI (Ban hành kèm theo Thông tư số 06/2014/TT-BLĐTBXH ngày 06 tháng 3 năm 2014 của Bộ Lao động - Thương binh và Xã hội) TÊN TỔ CHỨC KIỂM ĐỊNH Số đăng ký chứng nhận:
+Phụ lục 16 MẪU BÁO CÁO ĐỊNH KỲ TÈNH HÈNH HOẠT ĐỘNG KIỂM ĐỊNH CỦA TỔ CHỨC KIỂM ĐỊNH VỀ SỞ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI (Ban hành kốm theo Thụng tư số 06/2014/TT-BLĐTBXH ngày 06 thỏng 3 năm 2014 của Bộ Lao động - Thương binh và Xó hội) TẤN TỔ CHỨC KIỂM ĐỊNH Số đăng ký chứng nhận:
 
 Địa chỉ:
 
@@ -1103,7 +1103,7 @@ GIÁM ĐỐC
 
 (Ký, ghi rõ họ tên và đóng dấu)
 
-Phụ lục 17 MẪU BÁO CÁO ĐỊNH KỲ TÌNH HÌNH HOẠT ĐỘNG KIỂM ĐỊNH CỦA TỔ CHỨC KIỂM ĐỊNH VỀ CỤC AN TOÀN LAO ĐỘNG (Ban hành kèm theo Thông tư số 06/2014/TT-BLĐTBXH ngày 06 tháng 3 năm 2014 của Bộ Lao động - Thương binh và Xã hội) TÊN TỔ CHỨC KIỂM ĐỊNH Số đăng ký chứng nhận:
+Phụ lục 17 MẪU BÁO CÁO ĐỊNH KỲ TÈNH HÈNH HOẠT ĐỘNG KIỂM ĐỊNH CỦA TỔ CHỨC KIỂM ĐỊNH VỀ CỤC AN TOÀN LAO ĐỘNG (Ban hành kốm theo Thụng tư số 06/2014/TT-BLĐTBXH ngày 06 thỏng 3 năm 2014 của Bộ Lao động - Thương binh và Xó hội) TẤN TỔ CHỨC KIỂM ĐỊNH Số đăng ký chứng nhận:
 
 Địa chỉ:
 
@@ -1121,7 +1121,7 @@ BÁO CÁO ĐỊNH KỲ TÌNH HÌNH HOẠT ĐỘNG KIỂM ĐỊNH
 
 (tên đơn vị kiểm định)... báo cáo tình hình hoạt động kiểm định trong (6 tháng hoặc một năm) như sau:
 
-BẢNG 1. TÌNH HÌNH THỰC HIỆN KIỂM ĐỊNH MÁY, THIẾT BỊ CÓ YÊU CẦU NGHIÊM NGẶT VỀ AN TOÀN LAO ĐỘNG TẠI CÁC ĐỊA PHƯƠNG STT
+BẢNG 1. TÈNH HÈNH THỰC HIỆN KIỂM ĐỊNH MÁY, THIẾT BỊ Cể YẤU CẦU NGHIẤM NGẶT VỀ AN TOÀN LAO ĐỘNG TẠI CÁC ĐỊA PHƯƠNG STT
 
 Tên địa phương Số lượng đối tượng đã kiểm định đạt yêu cầu Lần đầu Định kỳ
 
@@ -1189,7 +1189,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..., ngày ... tháng ... năm ...
 
-GIẤY XÁC NHẬN KHAI BÁO SỬ DỤNG MÁY, THIẾT BỊ, VẬT TƯ CÓ YÊU CẦU NGHIÊM NGẶT VỀ AN TOÀN LAO ĐỘNG
+GIẤY XÁC NHẬN KHAI BÁO SỬ DỤNG MÁY, THIẾT BỊ, VẬT TƯ Cể YẤU CẦU NGHIẤM NGẶT VỀ AN TOÀN LAO ĐỘNG
 
 1. Tên tổ chức, cá nhân khai báo:.........................................................................
 

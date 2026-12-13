@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10481",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10481&classid=1",
+  "fetched_at": "2026-12-13T19:26:55.131768523Z",
+  "page_sha256": "81a0aff5fb98642e003a74697177e3810ddb1a45e22850c3cbb8f0ee384ed82a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về chính sách đối với lao động dôi dư do sắp xếp lại doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "10695_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10695_nd41cp.rtf",
+      "path": "raw/vanban/10481/10695_nd41cp.rtf",
+      "sha256": "41a7ec7dc9a9a1f511c887391b990f7b1eb1087080403e42861497ffc2cd17f2",
+      "bytes": 32740,
+      "content_type": "text/rtf"
+    }
+  ]
+}

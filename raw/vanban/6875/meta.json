@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6875",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6875&classid=1",
+  "fetched_at": "2026-12-13T19:32:14.929327542Z",
+  "page_sha256": "ce0d85b41e51b5b813ba0978a2153e5f01996ac65bf6999c6942c2065ed3b106",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "55/CP",
+    "Trích yếu": "Nghị định về hoạt động của tàu quân sự nước ngoài vào thăm nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "6906_nd55cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/6906_nd55cp.rtf",
+      "path": "raw/vanban/6875/6906_nd55cp.rtf",
+      "sha256": "57ecfc4c7b133ebac0a3f374fba3e2500ca9861da3d0b0facda1476491965809",
+      "bytes": 20972,
+      "content_type": "text/rtf"
+    }
+  ]
+}

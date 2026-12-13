@@ -296,7 +296,7 @@ Nhóm
 
 Số TT Họ và tên (1) Ngày/tháng/ năm sinh
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 (2)
 
@@ -400,7 +400,7 @@ Nhóm
 
 Họ và tên Số TT (1) Ngày/ tháng/ năm sinh
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 (2)
 
@@ -502,9 +502,9 @@ NGƯỜI LẬP BIỂU
 
 1. Tiếp tục được sử dụng Số TT Nhóm
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
-Mẫu số 3 DANH SÁCH LAO ĐỘNG CHUYỂN SANG LÀM VIỆC TẠI CÔNG TY CỔ PHẦN TẠI THỜI ĐIỂM CÔNG BỐ GIÁ TRỊ ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP NGÀY THÁNG NĂM
+Mẫu số 3 DANH SÁCH LAO ĐỘNG CHUYỂN SANG LÀM VIỆC TẠI CỄNG TY CỔ PHẦN TẠI THỜI ĐIỂM CỄNG BỐ GIÁ TRỊ ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP NGÀY THÁNG NĂM
 
 (C)
 
@@ -552,7 +552,7 @@ III
 
 a … Họ và tên Số TT Số thứ tự ở mẫu số 2
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 (C)
 
@@ -626,7 +626,7 @@ c) Lao động phải nghỉ việc, chấm dứt hợp đồng làm việc, h�
 
 x x
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 (C)
 
@@ -712,7 +712,7 @@ I
 
 Họ và tên Số TT Ngày/tháng/ năm sinh
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 Mẫu số 6 CHẾ ĐỘ ĐỐI VỚI LAO ĐỘNG DÔI DƯ NGHỈ HƯU TRƯỚC TUỔI TÍNH ĐẾN THỜI ĐIỂM..................(1)..............................
 
@@ -774,7 +774,7 @@ Tổng
 
 Họ và tên Số TT Số thứ tự ở mẫu số 2
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 CHẾ ĐỘ ĐỐI VỚI LAO ĐỘNG DÔI DƯ TUYỂN DỤNG TRƯỚC NGÀY 18 THÁNG 10 NĂM 2000 PHẢI NGHỈ VIỆC VÀ CHẤM DỨT HĐLV, HĐLĐ TẠI THỜI ĐIỂM .......................(1)..............................
 
@@ -882,7 +882,7 @@ Tháng
 
 Thời gian đã Thời gian Tiền Thời Mức hỗ Ngày, Thời gian được trả trợ Thời gian gian làm lương làm việc Tổng Tổng thời trợ theo Trợ tháng thực tế tại Thời gian tham gia cấp thôi việc, làm việc để việc để tiền trợ bình Số gian đã tháng cấp năm khu vực bảo hiểm trợ cấp phục tính trợ cấp tính trợ làm việc quân thứ cấp, hỗ làm việc được Số mất lương cơ viên, xuất thất mất việc và nhà nước tại đơn vị tháng cấp mất Họ và tên tự ở trợ thực tế sở cho việc tuyển TT ngũ (nếu có) nghiệp hỗ trợ trước đó cuối việc và mẫu được làm mỗi năm lần cuối (nếu có) hỗ trợ trước khi số 2 nhận (đồng) làm việc vào đơn làm tròn nghỉ việc (đồng) (đồng) vị (đồng) (năm)
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 Mẫu số 8 x x x x
 
@@ -966,9 +966,9 @@ Tháng
 
 Họ và tên Số TT Số thứ tự ở mẫu số 2
 
-TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
-Mẫu số 10 TÊN CƠ QUAN CÓ THẨM QUYỀN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+Mẫu số 10 TẤN CƠ QUAN Cể THẨM QUYỀN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP
 
 PHƯƠNG ÁN SỬ DỤNG LAO ĐỘNG
 
@@ -1072,7 +1072,7 @@ THỦ TRƯỞNG ĐƠN VỊ
 
 (Ký tên, đóng dấu)
 
-Phụ lục 3 (Ban hành kèm theo Thông tư số 35/2016/TT-BLĐTBXH ngày 25 tháng 10 năm 2016 của Bộ Lao động - Thương binh và Xã hội) TÊN CƠ QUAN CÓ THẨM QUYỀN BCĐ CỔ PHẦN HÓA ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP (TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP)
+Phụ lục 3 (Ban hành kốm theo Thụng tư số 35/2016/TT-BLĐTBXH ngày 25 thỏng 10 năm 2016 của Bộ Lao động - Thương binh và Xó hội) TẤN CƠ QUAN Cể THẨM QUYỀN BCĐ CỔ PHẦN HỂA ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP (TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP)
 
 STT
 

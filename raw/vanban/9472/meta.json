@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9472",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9472&classid=1",
+  "fetched_at": "2026-12-13T19:29:55.124117130Z",
+  "page_sha256": "acea52f3015d6fe46cf2708171fe87998acb5b8f8c1f85624fa4a17b6b28a60e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2001/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành quy chế phối hợp thực hiện quản lý nhà nước về hoạt động của lực lượng Cảnh sát biển và việc phối hợp hoạt động giữa các lực lượng trên các vùng biển và thềm lục địa của nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "9630_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9630_nd41cp.rtf",
+      "path": "raw/vanban/9472/9630_nd41cp.rtf",
+      "sha256": "5c4c6b4fd5990696ecd295ec61faabde72d5226676b5cfff4e5aa5ecb576fcac",
+      "bytes": 57486,
+      "content_type": "text/rtf"
+    }
+  ]
+}

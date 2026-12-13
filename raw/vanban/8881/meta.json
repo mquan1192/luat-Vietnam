@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8881",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8881&classid=1",
+  "fetched_at": "2026-12-13T19:30:34.046188652Z",
+  "page_sha256": "c83be3e5fc1c18f2f0871f31de7434505d3652e4b8f67e04f6e6ce8bbb57a37d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/04/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2001/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về bảo hộ giống cây trồng mới"
+  },
+  "files": [
+    {
+      "name": "9016_nd13cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9016_nd13cp.rtf",
+      "path": "raw/vanban/8881/9016_nd13cp.rtf",
+      "sha256": "a1aac876a657d3e3f37e8abf1ca273cc2479a0d98344670d16c60ca5a7a96d2a",
+      "bytes": 68021,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2716",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2716&classid=1",
+  "fetched_at": "2026-12-13T19:34:53.291149992Z",
+  "page_sha256": "8b1dee11a3dc7378259b44cb667c407b32631ff079df3e53bdfbe77d24856703",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/07/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "43/CP",
+    "Trích yếu": "Nghị định về việc phê chuẩn Điều lệ Tổ chức và hoạt động của Tổng công ty Cao su Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2716_nd43cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2716_nd43cp.rtf",
+      "path": "raw/vanban/2716/2716_nd43cp.rtf",
+      "sha256": "547b616854217b5ac3b7abc5a780502a42ab07017d01286140d22317883acf05",
+      "bytes": 113232,
+      "content_type": "text/rtf"
+    }
+  ]
+}

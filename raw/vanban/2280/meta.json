@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2280",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2280&classid=1",
+  "fetched_at": "2026-12-13T19:36:11.202942933Z",
+  "page_sha256": "d44d1819ae15bbee19e858b6fc3efafed943493831f1c3af4335ddf2fb6b4c45",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "176/CP",
+    "Trích yếu": "Nghị định về việc thi hành Pháp lệnh Quy định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\""
+  },
+  "files": [
+    {
+      "name": "2280_nd176cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2280_nd176cp.rtf",
+      "path": "raw/vanban/2280/2280_nd176cp.rtf",
+      "sha256": "fd01165d9ccb7c06e9bf7fcd9472ee4575982899d795853c720631695ebc0c98",
+      "bytes": 15273,
+      "content_type": "text/rtf"
+    }
+  ]
+}

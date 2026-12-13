@@ -1,0 +1,84 @@
+{
+  "id": "vanban-2115",
+  "so_ky_hieu": "100/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-08-29",
+  "trich_yeu": "Nghị định về việc thành lập quận Kiến An thuộc thành phố Hải Phòng",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2115&classid=1",
+    "fetched_at": "2026-12-13T19:36:35.345821424Z",
+    "page_sha256": "1c09c16d071272b73aa0338d7847ed40eb0bf321d2b8365dbabcfe2390aeb5af",
+    "files": [
+      {
+        "name": "2115_nd100cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2115_nd100cp.rtf",
+        "path": "raw/vanban/2115/2115_nd100cp.rtf",
+        "sha256": "f6c7b6b33b413acfcc4851bcbd9881dc21c3863572607f0b6508f82909f7a172",
+        "bytes": 10448,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/100-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 100-CP NGÀY 29-8-1994",
+        "VỀ VIỆC THÀNH LẬP QUẬN KIẾN AN THUỘC THÀNH PHỐ HẢI PHÒNG",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân thành phố Hải Phòng và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập quận Kiến An thuộc thành phố Hải Phòng trên cơ cở toàn bộ diện tích nhân khẩu và địa giới hành chính của thị xã Kiến An hiện tại.",
+        "Quận Kiến An có diện tích tư nhiên 2.669,85 hécta; nhân khẩu 73.297. Gồm chín đơn vị hành chính là các phường:",
+        "1- Phương Quán Trữ (giữ nguyên địa giới hiện trạng) có diện tích tự nhiện 425,48 hécta; nhân khẩu 10.112.",
+        "2- Phương Bắc Sơn (giữ nguyên địa giới hiện trạng) có diện tích tự nhiện 204,5 hécta; nhân khẩu 8.418.",
+        "3- Phường Trần Thành Ngọ (giữ nguyên địa giới hiện trạng) có diện tích tự nhiên 153,56 hécta; nhân khẩu 9.566.",
+        "4- Phường Ngọc Sơn (giữ nguyên địa giới hiện trạng) có diện tích tự nhiên 248,15 hécta; nhân khẩu 7.320.",
+        "5- Chuyển xã Đồng Hoà thành phường Đồng Hoà.",
+        "Phường Đồng Hoà có diện tích tự nhiên 360,55 hécta; nhân khẩu 6.872.",
+        "Địa giới phường Đồng Hoà: phía Đông giáp huyện An Hải; phía Tây giáp phường Bắc Sơn; phía Nam giáp phường Nam Sơn và huyện Kiến Thuỵ; phía Bắc giáp phường Quán Trữ.",
+        "6- Thành lập phường Tràng Minh trên cơ sở diện tích tự nhiên 292,99 hécta; nhân khẩu 5.990 của xã Bắc Hà. Diện tích tự nhiên 28,43z hécta; nhân khẩu 770 của phường Phù Liễn.",
+        "Phường Tràng Minh có diện tích tự nhiên 321,42 hécta; nhân khẩu 6.760.",
+        "Địa giới phường Tràng Minh: phía Đông giáp phường Phù Liễn; phía Tây giáp huyện An Lão; phía Nam giáp huyện Kiến Thuỵ; phía Bắc giáp phường Ngọc Sơn và phường Trần Thành Ngọ.",
+        "7- Thành lập phường Văn Đẩu trên cơ sở diện tích tự nhiên 96,76 hécta; nhân khẩu 2.195 của xã Nam Hà. Diện tích tự nhiên 186,09 hécta; nhân khẩu 1.882 của xã Bắc Hà. Diện tích tự nhiên 47,44 hécta; nhân khẩu 5.985 của phường Phù Liễn.",
+        "Phường Văn Đẩu có diện tích tự nhiên 330,29 hécta; nhân khẩu 10.062.",
+        "Địa giới phường Văn Đầu: phía Đông giáp huyện Kiến Thuỵ; phía Tây giáp phường Trần Thành Ngọ; phía Nam giáp phường Phù Liễn; phía Bắc giáp phường Nam Sơn và huyện Kiến Thuỵ.",
+        "8- Sáp nhập thôn Quy Tức và thôn Đồng Tải của xã Bắc Hà (gồm 241,33 hécta; nhân khẩu 3.021) vào phần còn lại của phường Phù Liễn (gồm 47,06 hécta, nhân khẩu 3.033) thành một đơn vị hành chính mới là phường Phù Liễn.",
+        "Phường Phù Liễn sau khi điều chỉnh địa giới có diện tích tự nhiên 288,99 hécta; nhân khẩu 6.044.",
+        "Địa giới phường Phú Liễn; phía Đông giáp huyện Kiến Thuỵ; phía Tây giáp phường Trần Thành Ngọ; phía Nam giáp phường Tràng Minh; phía Bắc giáp phường Văn Đẩu.",
+        "9- Thành lập phường Nam Sơn trên cơ sở phần còn lại của xã Nam Hà (gồm thôn Kha Lâm và thôn Lệ Tảo).",
+        "Phường Nam Sơn có diện tích tự nhiên 336,91 hécta; nhân khẩu 8.141.",
+        "Địa giới phường Nam Sơn: phía Đông giáp huyện Kiến Thuỵ; phía Tây giáp phường Trần Thành Ngọ; phía Nam giáp phường Văn Đẩu; phía Bắc giáp phường Bắc Sơn, phường Quán Trữ và phường Đồng Hoà.",
+        "Địa giới quận Kiến An: phía Đông và phía Nam giáp huyện Kiến Thuỵ; phía Tây giáp huyện An lão; phía Bắc giáp huyện An hải và quận Lê Chân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực kể từ ngày ban hành; mọi quy định trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân thành phố Hải Phòng và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

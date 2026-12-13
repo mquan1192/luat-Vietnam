@@ -125,7 +125,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY ĐỊNH VỀ LẬP DỰ TOÁN, QUẢN LÝ, SỬ DỤNG VÀ QUYẾT TOÁN CHI THƯỜNG XUYÊN THỰC HIỆN NHIỆM VỤ GIẢI PHÓNG MẶT BẰNG"
+      "noi_dung": [
+        "QUY ĐỊNH VỀ LẬP DỰ TOÁN, QUẢN Lí, SỬ DỤNG VÀ QUYẾT TOÁN CHI THƯỜNG XUYẤN THỰC HIỆN NHIỆM VỤ GIẢI PHỂNG MẶT BẰNG"
+      ]
     },
     {
       "kind": "muc",
@@ -236,7 +238,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUY ĐỊNH VỀ LẬP DỰ TOÁN, PHÂN BỔ VÀ THANH QUYẾT TOÁN CHI THƯỜNG XUYÊN THỰC HIỆN NHIỆM VỤ LẬP, THẨM ĐỊNH, PHÊ DUYỆT BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ; LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ DỰ ÁN"
+      "tieu_de": "QUY ĐỊNH VỀ LẬP DỰ TOÁN, PHÂN BỔ VÀ THANH QUYẾT TOÁN CHI THƯỜNG XUYẤN THỰC HIỆN NHIỆM VỤ LẬP, THẨM ĐỊNH, PHẤ DUYỆT BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ; LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ DỰ ÁN"
     },
     {
       "kind": "dieu",
@@ -353,7 +355,9 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "QUY ĐỊNH VỀ LẬP DỰ TOÁN, QUẢN LÝ, SỬ DỤNG VÀ QUYẾT TOÁN KINH PHÍ THỰC HIỆN NHIỆM VỤ SỬA CHỮA, CẢI TẠO, NÂNG CẤP, MỞ RỘNG, XÂY DỰNG MỚI HẠNG MỤC CÔNG TRÌNH TRONG CÁC DỰ ÁN ĐÃ ĐẦU TƯ XÂY DỰNG"
+      "noi_dung": [
+        "QUY ĐỊNH VỀ LẬP DỰ TOÁN, QUẢN Lí, SỬ DỤNG VÀ QUYẾT TOÁN KINH PHÍ THỰC HIỆN NHIỆM VỤ SỬA CHỮA, CẢI TẠO, NÂNG CẤP, MỞ RỘNG, XÂY DỰNG MỚI HẠNG MỤC CỄNG TRÈNH TRONG CÁC DỰ ÁN ĐÃ ĐẦU TƯ XÂY DỰNG"
+      ]
     },
     {
       "kind": "dieu",

@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T15:00:35.580541852+00:00
 
 ### Phần mở đầu
 
-BỘ GIAO THÔNG VẬN TẢI BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH BỘ GIAO THÔNG VẬN TẢI BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
+BỘ GIAO THỄNG VẬN TẢI BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH BỘ GIAO THỄNG VẬN TẢI BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -402,7 +402,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (Ký, đóng dấu và ghi rõ họ tên)
 
-Phụ lục II MẪU BẢNG KÊ THÔNG TIN VÀ TRANG THIẾT BỊ CỦA PHƯƠNG TIỆN (Ban hành theo Thông tư liên tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 tháng 5 năm 2015 của Bộ trưởng Bộ Giao thông vận tải và Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) TÊN ĐƠN VỊ KINH DOANH VẬN TẢI
+Phụ lục II MẪU BẢNG Kấ THỄNG TIN VÀ TRANG THIẾT BỊ CỦA PHƯƠNG TIỆN (Ban hành theo Thụng tư liờn tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 thỏng 5 năm 2015 của Bộ trưởng Bộ Giao thụng vận tải và Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) TẤN ĐƠN VỊ KINH DOANH VẬN TẢI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -472,7 +472,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (Ký, đóng dấu và ghi rõ họ tên)
 
-Phụ lục III MẪU VĂN BẢN ĐỀ NGHỊ KIỂM TRA VÀ CHỨNG NHẬN XE Ô TÔ ĐẠT TIÊU CHUẨN VẬN TẢI KHÁCH DU LỊCH (Ban hành theo Thông tư liên tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 tháng 5 năm 2015 của Bộ trưởng Bộ Giao thông vận tải và Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) UBND.................
+Phụ lục III MẪU VĂN BẢN ĐỀ NGHỊ KIỂM TRA VÀ CHỨNG NHẬN XE ễ Tễ ĐẠT TIẤU CHUẨN VẬN TẢI KHÁCH DU LỊCH (Ban hành theo Thụng tư liờn tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 thỏng 5 năm 2015 của Bộ trưởng Bộ Giao thụng vận tải và Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) UBND.................
 
 SỞ GIAO THÔNG VẬN TẢI
 
@@ -506,7 +506,7 @@ THỦ TRƯỞNG ĐƠN VỊ
 
 (Ký tên, đóng dấu)
 
-Phụ lục IV MẪU VĂN BẢN XÁC NHẬN XE Ô TÔ ĐẠT TIÊU CHUẨN VẬN TẢI KHÁCH DU LỊCH (Ban hành theo Thông tư liên tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 tháng 5 năm 2015 của Bộ trưởng Bộ Giao thông vận tải và Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
+Phụ lục IV MẪU VĂN BẢN XÁC NHẬN XE ễ Tễ ĐẠT TIẤU CHUẨN VẬN TẢI KHÁCH DU LỊCH (Ban hành theo Thụng tư liờn tịch số 19/TTLT-BGTVT-BVHTTDL ngày 25 thỏng 5 năm 2015 của Bộ trưởng Bộ Giao thụng vận tải và Bộ trưởng Bộ Văn húa, Thể thao và Du lịch)
 
 UBND.................
 

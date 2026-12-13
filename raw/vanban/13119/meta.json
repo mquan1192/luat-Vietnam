@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13119",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13119&classid=1",
+  "fetched_at": "2026-12-13T19:17:51.003149200Z",
+  "page_sha256": "cfc0472946aa75af499ca36e358ee711206755970b8371d8f080939448410499",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "04/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính huyện Lắk và thành phố Buôn Ma Thuột, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "13497_nd4cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13497_nd4cp.rtf",
+      "path": "raw/vanban/13119/13497_nd4cp.rtf",
+      "sha256": "cd5ca16ab6c31d4ac184da7fc4b4686e7ad2df97fbf43e1495f8d8d9d431cc2f",
+      "bytes": 20353,
+      "content_type": "text/rtf"
+    }
+  ]
+}

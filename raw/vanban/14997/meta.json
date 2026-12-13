@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14997",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14997&classid=1",
+  "fetched_at": "2026-12-13T19:05:10.324344079Z",
+  "page_sha256": "8c4cbd1ac18145c1b0a60c8f398757e26c4ddcf97199020e42e5128219f8f894",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "142/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thu tiền thuê đất, thuê mặt nước"
+  },
+  "files": [
+    {
+      "name": "15501_nd142cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15501_nd142cp.rtf",
+      "path": "raw/vanban/14997/15501_nd142cp.rtf",
+      "sha256": "573228e950f5cf8893e8e48df0c13c03f417dd20b179fe2ba6f62b0cbbb2e855",
+      "bytes": 251666,
+      "content_type": "text/rtf"
+    }
+  ]
+}

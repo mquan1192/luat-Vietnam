@@ -342,8 +342,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TIÊU CHUẨN CỤ THỂ ĐỐI VỚI TỪNG CHỨC DANH CÔNG CHỨC LÃNH ĐẠO, QUẢN LÝ THUỘC SỞ VÀ TƯƠNG ĐƯƠNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "TIẤU CHUẨN CỤ THỂ ĐỐI VỚI TỪNG CHỨC DANH CỄNG CHỨC LÃNH ĐẠO, QUẢN Lí THUỘC SỞ VÀ TƯƠNG ĐƯƠNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -420,8 +422,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TIÊU CHUẨN CỤ THỂ ĐỐI VỚI TỪNG CHỨC DANH CÔNG CHỨC LÃNH ĐẠO, QUẢN LÝ THUỘC PHÒNG THUỘC CẤP XÃ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "TIẤU CHUẨN CỤ THỂ ĐỐI VỚI TỪNG CHỨC DANH CỄNG CHỨC LÃNH ĐẠO, QUẢN Lí THUỘC PHỀNG THUỘC CẤP XÃ"
+      ]
     },
     {
       "kind": "dieu",

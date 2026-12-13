@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T05:50:13.515853255+00:00
   - Điều 9. Điều kiện đối với tổ chức, cá nhân khi kinh doanh bất động sản
   - Điều 10. Hình thức, phạm vi kinh doanh nhà ở, công trình xây dựng và quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, chuyển nhượng dự án bất động sản của tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài
   - Điều 11. Yêu cầu đối với dự án bất động sản
-- **Chương II. KINH DOANH NHÀ Ở, CÔNG TRÌNH XÂY DỰNG CÓ SẴN**
+- **Chương II**
   - Điều 12. Nhà ở, công trình xây dựng có sẵn được đưa vào kinh doanh
   - Điều 13. Nguyên tắc kinh doanh nhà ở, công trình xây dựng có sẵn
   - Điều 14. Điều kiện của nhà ở, công trình xây dựng có sẵn đưa vào kinh doanh
@@ -413,7 +413,9 @@ _06/VBHN-VPQH · Chương I_
 
 6. Đối với dự án đầu tư xây dựng nhà ở, ngoài việc đáp ứng quy định tại các khoản 1, 2, 3, 4 và 5 Điều này thì còn phải đáp ứng các yêu cầu theo quy định của pháp luật về nhà ở.
 
-### Chương II. KINH DOANH NHÀ Ở, CÔNG TRÌNH XÂY DỰNG CÓ SẴN
+### Chương II
+
+KINH DOANH NHÀ Ở, CỄNG TRÈNH XÂY DỰNG Cể SẴN
 
 ##### Điều 12. Nhà ở, công trình xây dựng có sẵn được đưa vào kinh doanh
 
@@ -1179,7 +1181,7 @@ d) Thực hiện nghĩa vụ tài chính đối với Nhà nước theo quy đ�
 
 ### Chương VI. HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN
 
-
+ưưưư
 
 #### Mục 1. CÁC LOẠI HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN, SỬ DỤNG HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN
 

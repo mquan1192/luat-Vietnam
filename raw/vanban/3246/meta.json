@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3246",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3246&classid=1",
+  "fetched_at": "2026-12-13T19:32:06.026435450Z",
+  "page_sha256": "56f51bc058ac6abdd7b7dc1849bc1d3b2dd4e68c990da99c5c54808c30d874ad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "69/CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính thị xã Ninh Bình và huyện Hoa Lư, thành lập phường thuộc thị xã Ninh Bình; thành lập thị trấn huyện lỵ huyện Yên Khánh, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "3246_nd69cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3246_nd69cp.rtf",
+      "path": "raw/vanban/3246/3246_nd69cp.rtf",
+      "sha256": "61671b328ef661bd958d7d7adf294d538064105587ab623453f242dc5083bdde",
+      "bytes": 14468,
+      "content_type": "text/rtf"
+    }
+  ]
+}

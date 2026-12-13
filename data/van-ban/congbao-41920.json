@@ -101,7 +101,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC VÀ LẬP, THẨM ĐỊNH, PHÊ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT CHUYÊN NGÀNH VỀ TÀI NGUYÊN NƯỚC"
+      "noi_dung": [
+        "ĐIỀU TRA CƠ BẢN TÀI NGUYẤN NƯỚC VÀ LẬP, THẨM ĐỊNH, PHẤ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH Cể TÍNH CHẤT KỸ THUẬT CHUYẤN NGÀNH VỀ TÀI NGUYẤN NƯỚC"
+      ]
     },
     {
       "kind": "muc",
@@ -245,8 +247,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT CHUYÊN NGÀNH VỀ TÀI NGUYÊN NƯỚC",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "LẬP, THẨM ĐỊNH, PHẤ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH Cể TÍNH CHẤT KỸ THUẬT CHUYẤN NGÀNH VỀ TÀI NGUYẤN NƯỚC"
+      ]
     },
     {
       "kind": "dieu",
@@ -1057,7 +1061,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUY TRÌNH VẬN HÀNH LIÊN HỒ CHỨA VÀ QUY CHẾ PHỐI HỢP VẬN HÀNH GIỮA ĐẬP, HỒ CHỨA TRÊN SÔNG, SUỐI",
+      "tieu_de": "QUY TRÈNH VẬN HÀNH LIẤN HỒ CHỨA VÀ QUY CHẾ PHỐI HỢP VẬN HÀNH GIỮA ĐẬP, HỒ CHỨA TRẤN SỄNG, SUỐI",
       "vi_tri": "Chương IV"
     },
     {
@@ -1269,7 +1273,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BẢO VỆ, PHÒNG, CHỐNG SẠT LỞ LÒNG, BỜ, BÃI SÔNG, HỒ",
+      "tieu_de": "BẢO VỆ, PHỀNG, CHỐNG SẠT LỞ LỀNG, BỜ, BÃI SỄNG, HỒ",
       "vi_tri": "Chương V"
     },
     {
@@ -1377,7 +1381,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐIỀU PHỐI, GIÁM SÁT HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG, BẢO VỆ TÀI NGUYÊN NƯỚC, PHÒNG, CHỐNG VÀ KHẮC PHỤC TÁC HẠI DO NƯỚC GÂY RA, TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TỔ CHỨC LƯU VỰC SÔNG",
+      "tieu_de": "ĐIỀU PHỐI, GIÁM SÁT HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG, BẢO VỆ TÀI NGUYẤN NƯỚC, PHỀNG, CHỐNG VÀ KHẮC PHỤC TÁC HẠI DO NƯỚC GÂY RA, TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TỔ CHỨC LƯU VỰC SỄNG",
       "vi_tri": "Chương V"
     },
     {
@@ -1536,7 +1540,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU TÀI NGUYÊN NƯỚC QUỐC GIA VÀ QUY ĐỊNH VỀ QUAN TRẮC, GIÁM SÁT KHAI THÁC TÀI NGUYÊN NƯỚC, CHẤT LƯỢNG NƯỚC"
+      "tieu_de": "HỆ THỐNG THỄNG TIN, CƠ SỞ DỮ LIỆU TÀI NGUYẤN NƯỚC QUỐC GIA VÀ QUY ĐỊNH VỀ QUAN TRẮC, GIÁM SÁT KHAI THÁC TÀI NGUYẤN NƯỚC, CHẤT LƯỢNG NƯỚC"
     },
     {
       "kind": "muc",

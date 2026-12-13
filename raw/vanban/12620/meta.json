@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12620",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12620&classid=1",
+  "fetched_at": "2026-12-13T19:16:24.522585808Z",
+  "page_sha256": "b304b7c008c8ea356d8b183c34c3ca59e2415afdbfcbb441615ba26c00cc328e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "43/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Phú Thọ nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12949_nd43cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12949_nd43cp.rtf",
+      "path": "raw/vanban/12620/12949_nd43cp.rtf",
+      "sha256": "a8e159e247b15a4bc60fe87ec5b8fb2c21a986cd8de49dbe1b58b4de3744b7a0",
+      "bytes": 15889,
+      "content_type": "text/rtf"
+    }
+  ]
+}

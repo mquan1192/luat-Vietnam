@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12470",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12470&classid=1",
+  "fetched_at": "2026-12-13T19:18:17.740268246Z",
+  "page_sha256": "369bf483f662f17764124532c94546f1ec6b7d3f95c77a9f3b9ca172b7fdaf93",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "165/2003/NĐ-CP",
+    "Trích yếu": "Nghị định biệt phái sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12792_nd165cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12792_nd165cp.rtf",
+      "path": "raw/vanban/12470/12792_nd165cp.rtf",
+      "sha256": "f9f135cbe7bae62723446c98be1621540bde931c4daab66841fee7355cfff8dd",
+      "bytes": 37684,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2103&classid=1",
+  "fetched_at": "2026-12-13T19:36:37.524791066Z",
+  "page_sha256": "cb6d3849732dd158af16097be2d3f2fd78c0e8a0f76527364b03186c92bc8a9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/08/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "94/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành pháp lệnh về thuế nhà, đất và pháp lệnh sửa đổi, bổ xung một số điều của pháp lệnh về thuế nhà, đất"
+  },
+  "files": [
+    {
+      "name": "2103_nd94cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2103_nd94cp.rtf",
+      "path": "raw/vanban/2103/2103_nd94cp.rtf",
+      "sha256": "d0e58dcb220a41ecff02b249e2f8d63286c4cd1baf4236a8c19cc6f245832640",
+      "bytes": 19147,
+      "content_type": "text/rtf"
+    }
+  ]
+}

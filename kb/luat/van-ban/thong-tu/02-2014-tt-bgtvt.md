@@ -604,7 +604,7 @@ BỘ TRƯỞNG
 
 Đinh La Thăng
 
-Phụ lục I CÁC MẪU VĂN BẢN SỬ DỤNG KHI TIẾN HÀNH CUỘC THANH TRA ĐỘC LẬP (Ban hành kèm theo Thông tư số 02/2014/TT-BGTVT ngày 25 tháng 02 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN RA QUYẾT ĐỊNH Mẫu số 1 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:............/QĐ-.......
+Phụ lục I CÁC MẪU VĂN BẢN SỬ DỤNG KHI TIẾN HÀNH CUỘC THANH TRA ĐỘC LẬP (Ban hành kốm theo Thụng tư số 02/2014/TT-BGTVT ngày 25 thỏng 02 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN RA QUYẾT ĐỊNH Mẫu số 1 CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Số:............/QĐ-.......
 
 (1)......., ngày.... tháng.... năm 20....
 
@@ -664,7 +664,7 @@ Nơi nhận:
 
 Nếu Đội trưởng thuộc Thanh tra Sở ký: TUQ. CHÁNH THANH TRA ĐỘI TRƯỞNG Nếu Trưởng phòng thuộc Cục ký: TUQ. CỤC TRƯỞNG TRƯỞNG PHÒNG Mẫu số 2 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
-TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN LẬP BIÊN BẢN
+TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN LẬP BIẤN BẢN
 
 Số: ............/BBLV
 
@@ -838,7 +838,7 @@ PHIẾU PHÂN CÔNG
 
 Tiếp nhận thông tin vi phạm Người báo tin (họ và Số Họ và tên, chức vụ tên, điện thoại…) TT cán bộ được phân công
 
-TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN PHÂN CÔNG
+TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN PHÂN CỄNG
 
 Mẫu số 1
 
@@ -878,7 +878,7 @@ SỔ TIẾP NHẬN THÔNG TIN, VỤ VIỆC VI PHẠM VÀ KẾT QUẢ XỬ LÝ
 
 Tiếp nhận thông tin Nội dung thông tin (vụ việc) Mẫu số 3
 
-TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN LẬP TỜ TRÌNH
+TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN LẬP TỜ TRÈNH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -928,7 +928,7 @@ THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ TRÌNH
 
 Mẫu số 4
 
-TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN LẬP BIÊN BẢN
+TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN LẬP BIẤN BẢN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1004,7 +1004,7 @@ PHỤ LỤC HỒ SƠ
 
 Ghi chú
 
-Phụ lục III MẪU KẾ HOẠCH THANH TRA (Ban hành kèm theo Thông tư số 02/2014/TT-BGTVT ngày 25 tháng 02 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) Mẫu số 1 TÊN CƠ QUAN CHỦ QUẢN (1) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN RA QUYẾT ĐỊNH (2) Độc lập - Tự do - Hạnh phúc Số: ............ /QĐ-.......
+Phụ lục III MẪU KẾ HOẠCH THANH TRA (Ban hành kốm theo Thụng tư số 02/2014/TT-BGTVT ngày 25 thỏng 02 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) Mẫu số 1 TẤN CƠ QUAN CHỦ QUẢN (1) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN RA QUYẾT ĐỊNH (2) Độc lập - Tự do - Hạnh phỳc Số: ............ /QĐ-.......
 
 (3)......., ngày.... tháng.... năm 20....
 
@@ -1146,7 +1146,7 @@ Cột 13: ghi tóm tắt các biện pháp khác đã áp dụng.
 
 Nội Đơn dung vị nhiệm vụ Người Quyết định Họ tên (Số, ngày, Thanh tra hỗ trợ, STT giúp tháng, viên hoặc việc năm) công chức TTV, thanh tra CCTT Phân công nhiệm vụ
 
-Phụ lục IV MẪU SỔ THEO DÕI PHỤC VỤ CÔNG TÁC QUẢN LÝ NỘI BỘ (Ban hành kèm theo Thông tư số 02/2014/TT-BGTVT ngày 25 tháng 02 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) Mẫu số 1 SỔ THEO DÕI THỰC HIỆN CUỘC THANH TRA ĐỘC LẬP (*)
+Phụ lục IV MẪU SỔ THEO DẾI PHỤC VỤ CỄNG TÁC QUẢN Lí NỘI BỘ (Ban hành kốm theo Thụng tư số 02/2014/TT-BGTVT ngày 25 thỏng 02 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) Mẫu số 1 SỔ THEO DẾI THỰC HIỆN CUỘC THANH TRA ĐỘC LẬP (*)
 
 (4)
 

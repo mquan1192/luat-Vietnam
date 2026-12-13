@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13410",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13410&classid=1",
+  "fetched_at": "2026-12-13T19:11:53.425256612Z",
+  "page_sha256": "b60873fcb2ed09c2f2bde97bdcc6dbd868821cad0035d34eb830f0ef1916dca4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "162/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Ban hành Quy chế tạm giữ người theo thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "13793_nd162cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13793_nd162cp.rtf",
+      "path": "raw/vanban/13410/13793_nd162cp.rtf",
+      "sha256": "e80664cd63ebec4fec87c92a96abe9328af29b05bd0ea0fb2324aa448e8af313",
+      "bytes": 64009,
+      "content_type": "text/rtf"
+    }
+  ]
+}

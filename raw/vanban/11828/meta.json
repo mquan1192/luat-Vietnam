@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11828",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11828&classid=1",
+  "fetched_at": "2026-12-13T19:22:15.428504724Z",
+  "page_sha256": "f67dc7f102fad1633de2f078ae2f7e1abb7cc1ead84e30f03a026cc6899b4051",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "47/2003/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Điều 6 Nghị định số 176/1999/NĐ-CP ngày 21 tháng 12 năm 1999 của Chính phủ về lệ phí trước bạ"
+  },
+  "files": [
+    {
+      "name": "12114_nd47cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12114_nd47cp.rtf",
+      "path": "raw/vanban/11828/12114_nd47cp.rtf",
+      "sha256": "cb5c609fdd142a6c53ef7c7580824307086263c20c827bcffb70cce6f17dfbeb",
+      "bytes": 13837,
+      "content_type": "text/rtf"
+    }
+  ]
+}

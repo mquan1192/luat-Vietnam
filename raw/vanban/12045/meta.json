@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12045",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12045&classid=1",
+  "fetched_at": "2026-12-13T19:21:11.560350532Z",
+  "page_sha256": "e07c83573434c566a6576c0725864b3f5b75b76c74fa5666d508277e94d4d0d0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "80/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr và thành lập xã Ya Tăng thuộc huyện Sa Thầy, tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "12358_nd80cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12358_nd80cp.rtf",
+      "path": "raw/vanban/12045/12358_nd80cp.rtf",
+      "sha256": "0e9ae88d6122febb380af4fef08c277158b748bc80479f5ea320c4ace2241ada",
+      "bytes": 24073,
+      "content_type": "text/rtf"
+    }
+  ]
+}

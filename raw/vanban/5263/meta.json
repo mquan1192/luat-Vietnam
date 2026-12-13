@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5263",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5263&classid=1",
+  "fetched_at": "2026-12-13T19:31:13.850867208Z",
+  "page_sha256": "07c925b2325373fd2576339a59c8fe8db2ae01e8869535c4b887c519065fd6f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/05/1998",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế trị giá gia tăng"
+  },
+  "files": [
+    {
+      "name": "5282_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5282_nd28cp.rtf",
+      "path": "raw/vanban/5263/5282_nd28cp.rtf",
+      "sha256": "73b2d866adc12b5d8b692b47de33ed2962caa325fefe627b468f11fde8049fdb",
+      "bytes": 90720,
+      "content_type": "text/rtf"
+    }
+  ]
+}

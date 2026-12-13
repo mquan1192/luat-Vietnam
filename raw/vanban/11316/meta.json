@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11316",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11316&classid=1",
+  "fetched_at": "2026-12-13T19:24:49.716510649Z",
+  "page_sha256": "bcaf74171b6cf57583f4a2bf381b386e596a24e5acd7d0eb7afb82eef25b060b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "105/2002/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn Lăng Cô thuộc huyện Phú Lộc, tỉnh Thừa Thiên Huế"
+  },
+  "files": [
+    {
+      "name": "11581_nd105cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11581_nd105cp.rtf",
+      "path": "raw/vanban/11316/11581_nd105cp.rtf",
+      "sha256": "2d93cedd050441fecb0fae9b1ba7f884f694d34c608cd9425092060d3c559f82",
+      "bytes": 7125,
+      "content_type": "text/rtf"
+    }
+  ]
+}

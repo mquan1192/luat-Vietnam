@@ -500,7 +500,7 @@ BỘ TRƯỞNG
 
 Hoàng Tuấn Anh
 
-Phụ lục 1 DANH MỤC HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU PHÂN LOẠI THEO MÃ SỐ HS THUỘC DIỆN QUẢN LÝ CHUYÊN NGÀNH VĂN HÓA CỦA BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH (Ban hành kèm theo Thông tư số 28/2014/TT-BVHTTDL ngày 31/12/2014 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) I. HƯỚNG DẪN SỬ DỤNG:
+Phụ lục 1 DANH MỤC HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU PHÂN LOẠI THEO MÃ SỐ HS THUỘC DIỆN QUẢN Lí CHUYẤN NGÀNH VĂN HỂA CỦA BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH (Ban hành kốm theo Thụng tư số 28/2014/TT-BVHTTDL ngày 31/12/2014 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) I. HƯỚNG DẪN SỬ DỤNG:
 
 Danh mục này được xây dựng trên cơ sở Danh mục hàng hóa xuất nhập khẩu Việt Nam và Biểu thuế xuất khẩu, Biểu thuế nhập khẩu. Nguyên tắc sử dụng danh mục này như sau:
 
@@ -820,7 +820,7 @@ Các máy và bộ điều khiển trò chơi video, dụng cụ dùng cho giả
 
 - Bằng vật liệu khác Bộ sưu tập và các vật phẩm sưu tập chủng loại động 9705.00.00 vật, thực vật, khoáng vật, giải phẫu học, sử học, khảo cổ, cổ sinh vật học, dân tộc học hoặc các loại tiền 9706.00.00 Đồ cổ có tuổi trên 100 năm
 
-Phụ lục II DANH MỤC MẪU ĐƠN ĐỀ NGHỊ XUẤT KHẨU, NHẬP KHẨU HÀNG HÓA THUỘC DIỆN QUẢN LÝ CHUYÊN NGÀNH VĂN HÓA CỦA BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH (Ban hành kèm theo Thông tư số 28/2014/TT-BVHTTDL ngày 31/12/2014 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
+Phụ lục II DANH MỤC MẪU ĐƠN ĐỀ NGHỊ XUẤT KHẨU, NHẬP KHẨU HÀNG HỂA THUỘC DIỆN QUẢN Lí CHUYẤN NGÀNH VĂN HỂA CỦA BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH (Ban hành kốm theo Thụng tư số 28/2014/TT-BVHTTDL ngày 31/12/2014 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch)
 
 1. Mẫu số 01: Đơn đề nghị cấp giấy phép mang di vật, cổ vật ra nước ngoài.
 

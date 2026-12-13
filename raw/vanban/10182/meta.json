@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10182",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10182&classid=1",
+  "fetched_at": "2026-12-13T19:28:15.113737700Z",
+  "page_sha256": "692052a0f37d47ed0f5f5456e2ce54f17d468c9c0e365d02b17f74d89c68b30a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "10394_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10394_nd8cp.rtf",
+      "path": "raw/vanban/10182/10394_nd8cp.rtf",
+      "sha256": "4054810522d3152c72bc33b4fb0ad8301fdacf902c440c68d08656b3f5a286bf",
+      "bytes": 12144,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10394_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10394_nd8cp.rtf",
+      "path": "raw/vanban/10182/10394_nd8cp.rtf",
+      "sha256": "4054810522d3152c72bc33b4fb0ad8301fdacf902c440c68d08656b3f5a286bf",
+      "bytes": 12144,
+      "content_type": "text/rtf"
+    }
+  ]
+}

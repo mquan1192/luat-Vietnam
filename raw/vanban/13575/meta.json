@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13575",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13575&classid=1",
+  "fetched_at": "2026-12-13T19:10:40.529404252Z",
+  "page_sha256": "a82dbd46779cb25d6a5c02b75a6385289d9d17061b8d78cce477180a1a09dd8a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "200/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về sắp xếp, đổi mới và phát triển lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "13963_nd200cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13963_nd200cp.rtf",
+      "path": "raw/vanban/13575/13963_nd200cp.rtf",
+      "sha256": "c22cccfe2a207016a9c11df4a2af1fe6bb71400695045a6a21c39906d700bafb",
+      "bytes": 48595,
+      "content_type": "text/rtf"
+    }
+  ]
+}

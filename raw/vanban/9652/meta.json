@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9652",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9652&classid=1",
+  "fetched_at": "2026-12-13T19:29:32.167242956Z",
+  "page_sha256": "a6353647bacbdb378ff97a155d7af75cb0ffe48623de8efc892027f15ec3c25c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2001/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về việc chia huyện Quảng Hà, tỉnh Quảng Ninh thành hai huyện Hải Hà và huyện Đầm Hà"
+  },
+  "files": [
+    {
+      "name": "9813_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9813_nd59cp.rtf",
+      "path": "raw/vanban/9652/9813_nd59cp.rtf",
+      "sha256": "d4e1c6542822ad5beb92e72e60b0f6ca0d0957d094e7a141242fe2596741ae72",
+      "bytes": 11180,
+      "content_type": "text/rtf"
+    }
+  ]
+}

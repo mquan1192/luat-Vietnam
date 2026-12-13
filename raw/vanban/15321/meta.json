@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15321&classid=1",
+  "fetched_at": "2026-12-13T19:02:36.861191708Z",
+  "page_sha256": "625961ab6fef7fcdc9a44cc19fa55dd33d00d6cbfb509e311736e0392a800997",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "61/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về chính sách đối với nhà giáo, cán bộ quản lý giáo dục công tác ở trường chuyên biệt, ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn"
+  },
+  "files": [
+    {
+      "name": "15809_nd61cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15809_nd61cp.rtf",
+      "path": "raw/vanban/15321/15809_nd61cp.rtf",
+      "sha256": "7b3fd70316d8c85eea13cc7aba0467044a84d0b177f9edb53e8e6498752acce6",
+      "bytes": 115200,
+      "content_type": "text/rtf"
+    }
+  ]
+}

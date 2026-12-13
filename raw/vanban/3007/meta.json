@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3007",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3007&classid=1",
+  "fetched_at": "2026-12-13T19:34:23.355578712Z",
+  "page_sha256": "563acb8d56736850554e6207f73fa232af39a93427ecced0db2351e4341d95a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/12/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "92/CP",
+    "Trích yếu": "Nghị định về giải quyết quyền lợi của người lao động ở doanh nghiệp bị tuyên bố phá sản"
+  },
+  "files": [
+    {
+      "name": "3007_nd92cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3007_nd92cp.rtf",
+      "path": "raw/vanban/3007/3007_nd92cp.rtf",
+      "sha256": "2969ae433477b1ed8dcf50b4c883d153e0e0fa50e75db9a29058a477d70b9e18",
+      "bytes": 17483,
+      "content_type": "text/rtf"
+    }
+  ]
+}

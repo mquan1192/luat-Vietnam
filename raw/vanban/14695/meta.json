@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14695",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14695&classid=1",
+  "fetched_at": "2026-12-13T19:06:47.946745688Z",
+  "page_sha256": "7ef52414ac50432f1fce7ec71b1e8aa81af934aa26ed889020d28c48edc5c4f5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "83/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính huyện Tân thành và thị xã Bà Rịa; điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Bà Rịa, tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "15144_nd83cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15144_nd83cp.rtf",
+      "path": "raw/vanban/14695/15144_nd83cp.rtf",
+      "sha256": "fe262d64a78a3ccf4a97b78d4d3b8b4d7cc99fae2deeae59ce1f95c96adf58e9",
+      "bytes": 19467,
+      "content_type": "text/rtf"
+    }
+  ]
+}

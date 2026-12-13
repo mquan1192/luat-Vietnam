@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:36:09.633564936+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

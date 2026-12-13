@@ -881,7 +881,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ......, ngày...... tháng...... năm......
 
-QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA BAN QUẢN LÝ DỰ ÁN (TÊN CHƯƠNG TRÌNH, DỰ ÁN, PHI DỰ ÁN)
+QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA BAN QUẢN Lí DỰ ÁN (TẤN CHƯƠNG TRÈNH, DỰ ÁN, PHI DỰ ÁN)
 
 ### Chương I. QUY ĐỊNH CHUNG
 
@@ -1175,7 +1175,7 @@ CHỦ DỰ ÁN
 
 Chủ dự án:.......................
 
-Phụ Phụ đính (Áp dụng cho các bộ, ngành trung ương, các tập đoàn kinh tế và các tỉnh, thành phố trực thuộc TÌNH HÌNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CÔNG TỪ VỐN ODA VÀ VỐN VAY ƯU ĐÃI CẤP PHÁT TỪ NGÂN SÁCH NĂM…. VÀ DỰ KIẾN (Ban hành kèm theo Thông tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chính phủ giao kế hoạch TMĐT Lũy kế vốn đã giải ngân đến hết năm trước năm kế hoạch Trong đó:
+Phụ Phụ đính (Áp dụng cho cỏc bộ, ngành trung ương, cỏc tập đoàn kinh tế và cỏc tỉnh, thành phố trực thuộc TÈNH HÈNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CỄNG TỪ VỐN ODA VÀ VỐN VAY ƯU ĐÃI CẤP PHÁT TỪ NGÂN SÁCH NĂM…. VÀ DỰ KIẾN (Ban hành kốm theo Thụng tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chớnh phủ giao kế hoạch TMĐT Lũy kế vốn đã giải ngõn đến hết năm trước năm kế hoạch Trong đó:
 
 TT
 
@@ -1237,7 +1237,7 @@ Vốn nước ngoài cấp Trong phát từ đó: thu NSTW hồi các (tính the
 
 Chủ dự án:.......................
 
-Phụ Phụ đính (Áp dụng cho các bộ, ngành trung ương, các tập đoàn kinh tế và các tỉnh, thành phố trực thuộc TÌNH HÌNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CÔNG TỪ VỐN ODA, VỐN VAY ƯU ĐÃI GIẢI NGÂN THEO (Ban hành kèm theo Thông tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chính phủ giao kế hoạch Lũy kế vốn đã bố trí đến hết KH của hai năm trước năm kế hoạch TMĐT
+Phụ Phụ đính (Áp dụng cho cỏc bộ, ngành trung ương, cỏc tập đoàn kinh tế và cỏc tỉnh, thành phố trực thuộc TÈNH HÈNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CỄNG TỪ VỐN ODA, VỐN VAY ƯU ĐÃI GIẢI NGÂN THEO (Ban hành kốm theo Thụng tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chớnh phủ giao kế hoạch Lũy kế vốn đã bố trớ đến hết KH của hai năm trước năm kế hoạch TMĐT
 
 TT
 
@@ -1391,7 +1391,7 @@ Trong đó:
 
 số (tất cả các NSTW TPCP nguồn Trong Trong (2) Các Tổng Cấp Cho vốn) đó: thu đó: thu Các Tổng Cấp Cho Tổng phát từ vay nguồn số phát từ vay số (1) Tổng hồi các Tổng hồi các nguồn số (1) NSTW TPCP NSTW lại NSTW lại vốn khoản khoản vốn số số khác khác vốn vốn ứng ứng trước trước 61 62 Bộ, ngành/Tỉnh, thành phố.....................
 
-Phụ Biểu mẫu (Áp dụng cho các bộ, ngành trung ương, các tập đoàn kinh tế và các tỉnh, thành phố trực thuộc TÌNH HÌNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CÔNG TỪ VỐN ODA VÀ VỐN VAY ƯU ĐÃI CẤP PHÁT TỪ NGÂN SÁCH VÀ DỰ KIẾN KẾ HOẠCH (Ban hành kèm theo Thông tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chính phủ giao kế hoạch TMĐT Trong đó:
+Phụ Biểu mẫu (Áp dụng cho cỏc bộ, ngành trung ương, cỏc tập đoàn kinh tế và cỏc tỉnh, thành phố trực thuộc TÈNH HÈNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CỄNG TỪ VỐN ODA VÀ VỐN VAY ƯU ĐÃI CẤP PHÁT TỪ NGÂN SÁCH VÀ DỰ KIẾN KẾ HOẠCH (Ban hành kốm theo Thụng tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chớnh phủ giao kế hoạch TMĐT Trong đó:
 
 Ngày Vốn nước ngoài (4) Vốn đối ứng(3) Năng Thời Địa Nhà ký Danh mục công trình, lực gian Quy đổi ra tiền Việt Tổng TT điểm tài kết Số dự án thiết KCsố (tất Trong đó:
 
@@ -1477,7 +1477,7 @@ Trong đó: NSTW nguồn (tính số số vốn) NSTW các khoản Tổng thu h�
 
 Bộ, ngành/Tỉnh, thành phố............
 
-Phụ Biểu (Áp dụng cho các bộ, ngành trung ương, các tập đoàn kinh tế và các tỉnh, thành phố trực thuộc TÌNH HÌNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CÔNG TỪ VỐN ODA, VỐN VAY ƯU ĐÃI GIẢI NGÂN (Ban hành kèm theo Thông tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chính phủ giao kế hoạch TMĐT Lũy kế vốn đã bố trí đến hết KH của hai năm trước năm kế hoạch Trong đó:
+Phụ Biểu (Áp dụng cho cỏc bộ, ngành trung ương, cỏc tập đoàn kinh tế và cỏc tỉnh, thành phố trực thuộc TÈNH HÈNH THỰC HIỆN CÁC DỰ ÁN ĐẦU TƯ CỄNG TỪ VỐN ODA, VỐN VAY ƯU ĐÃI GIẢI NGÂN (Ban hành kốm theo Thụng tư số 12/2016/TT-BKHĐT QĐ đầu tư ban đầu hoặc quyết định đầu tư điều chỉnh đã được Thủ tướng Chớnh phủ giao kế hoạch TMĐT Lũy kế vốn đã bố trớ đến hết KH của hai năm trước năm kế hoạch Trong đó:
 
 TT
 
@@ -2063,7 +2063,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Hà Nội, ngày......... tháng......... năm.........
 
-BÁO CÁO TÌNH HÌNH THU HÚT, QUẢN LÝ VÀ SỬ DỤNG ODA VÀ VỐN VAY ƯU ĐÃI
+BÁO CÁO TÈNH HÈNH THU HÚT, QUẢN Lí VÀ SỬ DỤNG ODA VÀ VỐN VAY ƯU ĐÃI
 
 (6 tháng đầu năm....../năm....) I. BỐI CẢNH Tình hình trong nước và quốc tế tác động đến hoạt động hợp tác phát triển giữa Việt Nam và các nhà tài trợ.
 
@@ -2077,7 +2077,7 @@ II. TÌNH HÌNH VẬN ĐỘNG, THU HÚT ODA VÀ VỐN VAY ƯU ĐÃI
 
 2. Tình hình giải ngân nguồn vốn ODA và vốn vay ưu đãi; phân theo nguồn vốn (ODA viện trợ không hoàn lại, ODA vốn vay, vốn vay ưu đãi và vốn đối ứng), cơ quan chủ quản, nhà tài trợ, ngành và lĩnh vực (kèm theo Phụ đính GSĐG 6).
 
-IV. CÁC KHÓ KHĂN VƯỚNG MẮC VÀ KIẾN NGHỊ GIẢI PHÁP CẢI THIỆN TÌNH HÌNH THỰC HIỆN VÀ NÂNG CAO HIỆU QUẢ SỬ DỤNG VỐN ODA VÀ VỐN VAY ƯU ĐÃI
+IV. CÁC KHỂ KHĂN VƯỚNG MẮC VÀ KIẾN NGHỊ GIẢI PHÁP CẢI THIỆN TÈNH HÈNH THỰC HIỆN VÀ NÂNG CAO HIỆU QUẢ SỬ DỤNG VỐN ODA VÀ VỐN VAY ƯU ĐÃI
 
 1. Các khó khăn, vướng mắc ảnh hưởng đến việc thực hiện các dự án ODA và vốn vay ưu đãi.
 
@@ -2549,7 +2549,7 @@ I. Tình hình thực hiện Mô tả:
 
 Mã dự án thành phần
 
-BÁO CÁO TÓM TẮT TÌNH HÌNH THỰC HIỆN DỰ ÁN
+BÁO CÁO TỂM TẮT TÈNH HÈNH THỰC HIỆN DỰ ÁN
 
 Quý… năm…
 
@@ -2697,7 +2697,7 @@ Chủ dự án:
 
 Phụ đính GSĐG 1.4
 
-BÁO CÁO TÌNH HÌNH KÝ KẾT VÀ THỰC HIỆN HỢP ĐỒNG
+BÁO CÁO TÈNH HÈNH Kí KẾT VÀ THỰC HIỆN HỢP ĐỒNG
 
 Quý… năm… Phụ đính GSĐG 1.5
 
@@ -2757,7 +2757,7 @@ Kế hoạch
 
 Thực tế Ngày hoàn thành đền bù bàn giao mặt bằng Ngày… tháng… năm… Chủ dự án (Ký tên, đóng dấu) Chi phí vốn thực hiện Phương án đền bù GPMB&TĐC (triệu VNĐ) Lũy kế chi từ đầu Đã chi Kế hoạch dự án đến thời trong quý điểm báo cáo (4) (5) (6)
 
-BÁO CÁO TÌNH HÌNH THỰC HIỆN GIẢI PHÓNG MẶT BẰNG VÀ TÁI ĐỊNH CƯ
+BÁO CÁO TÈNH HÈNH THỰC HIỆN GIẢI PHỂNG MẶT BẰNG VÀ TÁI ĐỊNH CƯ
 
 Quý… năm… Cơ quan chủ quản:
 
@@ -2769,7 +2769,7 @@ Phụ đính GSĐG 1.6
 
 Tên dự án, dự án thành TT phần, gói thầu, địa điểm (6) Mô tả tóm tắt những vấn đề về môi trường (7) Các biện pháp khắc phục Ngày… tháng… năm… Chủ dự án (Ký tên, đóng dấu) Thực tế (11) Kế hoạch (10) Kế hoạch (8) Thực tế (9) Ngày hoàn thành và gửi báo cáo kết quả thực hiện các biện pháp khắc phục Ngày bắt đầu thực hiện các biện pháp khắc phục
 
-BÁO CÁO TÌNH HÌNH THỰC HIỆN BẢO VỆ MÔI TRƯỜNG
+BÁO CÁO TÈNH HÈNH THỰC HIỆN BẢO VỆ MỄI TRƯỜNG
 
 Quý… năm… Phụ đính GSĐG 1.7 Báo cáo Đánh giá tác động môi trường và Cam kết bảo vệ môi trường Ngày Nhà tài trợ Ngày CPVN thông qua Báo cáo phê duyệt Báo cáo Kế hoạch Thực tế Kế hoạch Thực tế (2) (3) (4) (5) Cơ quan chủ quản:
 

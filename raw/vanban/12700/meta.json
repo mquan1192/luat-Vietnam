@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12700",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12700&classid=1",
+  "fetched_at": "2026-12-13T19:15:14.565342014Z",
+  "page_sha256": "41c4fe92881879cdbe9493e35f55ed9d76a382505ef569ba5f6622224d1961bb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "78/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Tuyên Quang nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13029_nd78cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13029_nd78cp.rtf",
+      "path": "raw/vanban/12700/13029_nd78cp.rtf",
+      "sha256": "f9b208eb5048a1935067e4f6cce2a2c0413e6b52d401d2837af8b31067cb65dc",
+      "bytes": 14134,
+      "content_type": "text/rtf"
+    }
+  ]
+}

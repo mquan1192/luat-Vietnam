@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13292",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13292&classid=1",
+  "fetched_at": "2026-12-13T19:12:00.027787048Z",
+  "page_sha256": "bdba3ffecad86be22d4a23d3fb2f26788d631c71e1532c883199d177c330acf0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "159/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về hoạt động thông tin khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "13672_nd159cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13672_nd159cp.rtf",
+      "path": "raw/vanban/13292/13672_nd159cp.rtf",
+      "sha256": "842b82a2c2de169f88698e9491c4117dcf85a2550ed72b8e1183f8d374820a47",
+      "bytes": 91929,
+      "content_type": "text/rtf"
+    }
+  ]
+}

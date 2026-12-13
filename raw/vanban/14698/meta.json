@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14698",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14698&classid=1",
+  "fetched_at": "2026-12-13T19:09:14.041819372Z",
+  "page_sha256": "59f20d3c52739b5d1197f13b0f8f9d674fb80a2a864fa68fd6cffe76aecc3454",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Chư Sê, Kông Chro, Đak Đoa và Ia Grai, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "15152_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15152_nd17cp.rtf",
+      "path": "raw/vanban/14698/15152_nd17cp.rtf",
+      "sha256": "b1d362c80d186eb3757d534d0ca85e024bf84b80507ed159ed81696f0c9ac58c",
+      "bytes": 17117,
+      "content_type": "text/rtf"
+    }
+  ]
+}

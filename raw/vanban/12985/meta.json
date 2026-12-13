@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12985",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12985&classid=1",
+  "fetched_at": "2026-12-13T19:13:08.869565519Z",
+  "page_sha256": "f0dc8dc4e33f93cfca4d320dccc94b9e4b0efa63a43e50c351c501a8180d2bb3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "128/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Kế toán áp dụng trong lĩnh vực kế toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "13362_nd128cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13362_nd128cp.rtf",
+      "path": "raw/vanban/12985/13362_nd128cp.rtf",
+      "sha256": "1c001bc11f6960bc624f34ce327f3788d27c67f89b6d318ab076446c3fa37e49",
+      "bytes": 108954,
+      "content_type": "text/rtf"
+    }
+  ]
+}

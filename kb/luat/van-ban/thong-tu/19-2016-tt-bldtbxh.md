@@ -1993,7 +1993,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ......(2)...., ngày.... tháng.... năm 20....
 
-BIÊN BẢN TIẾP NHẬN BÀI KIỂM TRA KIẾN THỨC, BÀI KIỂM TRA THỰC HÀNH KÈM THEO TIÊU CHUẨN CHẤM ĐIỂM VÀ BẢNG ĐIỂM
+BIẤN BẢN TIẾP NHẬN BÀI KIỂM TRA KIẾN THỨC, BÀI KIỂM TRA THỰC HÀNH KẨM THEO TIẤU CHUẨN CHẤM ĐIỂM VÀ BẢNG ĐIỂM
 
 Kỳ đánh giá kỹ năng nghề quốc gia...(3)... năm...
 

@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T15:25:17.434351587+00:00
   - Điều 13. Công chứng hợp đồng thế chấp do công chứng viên soạn thảo theo đề nghị của người yêu cầu công chứng
   - Điều 14. Thủ tục khác về công chứng hợp đồng thế chấp
   - Điều 15. Nghĩa vụ của các tổ chức hành nghề công chứng, công chứng viên
-- **Chương III. ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN VỀ VIỆC THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI**
+- **Chương III. ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN VỀ VIỆC THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI**
   - Điều 16. Cơ quan tiếp nhận hồ sơ, thực hiện đăng ký thế chấp nhà ở hình thành trong tương lai và chuyển tiếp đăng ký thế chấp
   - Điều 17. Thời điểm đăng ký thế chấp và thời hạn giải quyết hồ sơ đăng ký thế chấp
   - Điều 18. Lệ phí đăng ký thế chấp nhà ở hình thành trong tương lai
@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T15:25:17.434351587+00:00
 
 ### Phần mở đầu
 
-NGÂN HÀNG NHÀ NƯỚC VIỆT NAM BỘ XÂY DỰNG - BỘ TƯ PHÁP BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG NGÂN HÀNG NHÀ NƯỚC VIỆT NAM BỘ XÂY DỰNG - BỘ TƯ PHÁP BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+NGÂN HÀNG NHÀ NƯỚC VIỆT NAM BỘ XÂY DỰNG - BỘ TƯ PHÁP BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG NGÂN HÀNG NHÀ NƯỚC VIỆT NAM BỘ XÂY DỰNG - BỘ TƯ PHÁP BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -408,7 +408,7 @@ _01/2014/TTLT-NHNN-BXD-BTP-BTNMT · Chương II_
 
 2. Khi thực hiện công chứng hợp đồng thế chấp, công chứng viên phải tuân theo quy định của Thông tư này và pháp luật có liên quan, chịu trách nhiệm trước pháp luật về văn bản công chứng.
 
-### Chương III. ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN VỀ VIỆC THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI
+### Chương III. ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN VỀ VIỆC THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI
 
 ##### Điều 16. Cơ quan tiếp nhận hồ sơ, thực hiện đăng ký thế chấp nhà ở hình thành trong tương lai và chuyển tiếp đăng ký thế chấp
 
@@ -666,7 +666,7 @@ KT. BỘ TRƯỞNG BỘ XÂY DỰNG THỨ TRƯỞNG
 
 Đinh Trung Tụng Nguyễn Trần Nam Mẫu số 01/ĐKTC-NTL CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ...................., ngày..... tháng..... năm......
 
-ĐƠN YÊU CẦU ĐĂNG KÝ THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI
+ĐƠN YẤU CẦU ĐĂNG Kí THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI
 
 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLTNHNN-BXD-BTP-BTNMT ngày 25 tháng 4 năm 2014 của Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi:..............................................................................
 
@@ -680,7 +680,7 @@ _ _ _ giờ _ _ _ phút, ngày _ _ _ / _ _ _ / _ _ _ _ Vào Sổ tiếp nhận h
 
 Quyển số_ _ _ _ _ Số vào sổ _ _ _ _ _ Cán bộ tiếp nhận (Ký và ghi rõ họ, tên)
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA) ........................................................................
 
@@ -810,7 +810,7 @@ THỦ TRƯỞNG CƠ QUAN ĐĂNG KÝ
 
 Mẫu số 02/ĐKTC-NTL CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .................................., ngày ........ tháng ........... năm...............
 
-ĐƠN YÊU CẦU THAY ĐỔI NỘI DUNG ĐĂNG KÝ THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI
+ĐƠN YẤU CẦU THAY ĐỔI NỘI DUNG ĐĂNG Kí THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI
 
 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLTNHNN-BXD-BTP-BTNMT ngày 25 tháng 4 năm 2014 của Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi: ..................................................................................
 
@@ -824,7 +824,7 @@ _ _ _ giờ _ _ _ phút, ngày _ _ _ / _ _ _ / _ _ _ _ Vào Sổ tiếp nhận h
 
 Quyển số_ _ _ _ _ _ Số vào sổ _ _ _ _ Cán bộ tiếp nhận (Ký và ghi rõ họ, tên)
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA) ..........................................................................
 
@@ -980,7 +980,7 @@ Thời điểm nhận hồ sơ:
 
 ..................., ngày........ tháng....... năm....... _ _ _ giờ _ _ _ phút, ngày _ _ _ / _ _ _ / _ _ _ Vào Sổ tiếp nhận hồ sơ:
 
-ĐƠN YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG BÁO VỀ VIỆC XỬ LÝ TÀI SẢN THẾ CHẤP
+ĐƠN YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG BÁO VỀ VIỆC XỬ Lí TÀI SẢN THẾ CHẤP
 
 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLTNHNN-BXD-BTP-BTNMT ngày 25 tháng 4 năm 2014 của Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi: ....................................................................................
 
@@ -988,7 +988,7 @@ Thời điểm nhận hồ sơ:
 
 Quyển số_ _ _ _ _ _ Số vào sổ _ _ _ _ _ _ Cán bộ tiếp nhận (Ký và ghi rõ họ, tên)
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG BÁO
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG BÁO
 
 1. Người yêu cầu đăng ký văn bản Bên thế chấp;
 
@@ -1104,7 +1104,7 @@ Vào sổ tiếp nhận hồ sơ:....... Quyển số:..................... Số
 
 Cán bộ tiếp nhận: (ký và ghi rõ họ, tên): .......................................................................................
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Nội dung bổ sung:
 
@@ -1158,7 +1158,7 @@ BÊN NHẬN THẾ CHẤP
 
 Mẫu số 05/ĐKTC-NTL CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............................, ngày..... tháng..... năm......
 
-ĐƠN YÊU CẦU XÓA ĐĂNG KÝ THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI
+ĐƠN YẤU CẦU XỂA ĐĂNG Kí THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI
 
 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLTNHNN-BXD-BTNMT ngày 25 tháng 4 năm 2014 của Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tư pháp và Bộ Tài nguyên và Môi trường)
 
@@ -1172,7 +1172,7 @@ Quyển số_ _ _ _ _ Số thứ tự _ _ __ __ _ Cán bộ tiếp nhận (Ký v
 
 ....................................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU XÓA ĐĂNG KÝ THẾ CHẤP
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU XỂA ĐĂNG Kí THẾ CHẤP
 
 1. Người yêu cầu xóa Bên thế chấp đăng ký thế chấp:
 
@@ -1276,7 +1276,7 @@ THỦ TRƯỞNG CƠ QUAN ĐĂNG KÝ
 
 Mẫu số 06/ĐKTC-NTL CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....................., ngày....... tháng.......... năm..............
 
-ĐƠN YÊU CẦU CHUYỂN TIẾP ĐĂNG KÝ THẾ CHẤP NHÀ Ở HÌNH THÀNH TRONG TƯƠNG LAI
+ĐƠN YẤU CẦU CHUYỂN TIẾP ĐĂNG Kí THẾ CHẤP NHÀ Ở HÈNH THÀNH TRONG TƯƠNG LAI
 
 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLTNHNN-BXD-BTP-BTNMT ngày 25 tháng 4 năm 2014 của Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi:..................................................................................
 
@@ -1290,7 +1290,7 @@ _ _ _ giờ _ _ _ phút, ngày _ _ _ / _ _ _ / _ _ _ Vào Sổ tiếp nhận h�
 
 Quyển số_ _ _ __ _ Số vào sổ _ _ _ _ _ Cán bộ tiếp nhận (Ký và ghi rõ họ, tên)
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA)...........................................................................
 

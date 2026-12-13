@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11879",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11879&classid=1",
+  "fetched_at": "2026-12-13T19:22:02.221055387Z",
+  "page_sha256": "898b4de586dae5a15784a5ad57d5e4b15754e59e97ca0bd404eedcb12054e358",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập xã, phường, thị trấn thuộc các huyện Thoại Sơn, Phú Tân, Tân Châu và thị xã Châu Đốc, tỉnh An Giang"
+  },
+  "files": [
+    {
+      "name": "12172_nd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12172_nd53cp.rtf",
+      "path": "raw/vanban/11879/12172_nd53cp.rtf",
+      "sha256": "f84d75caecf06321ce608beb3f57105e7bebf7fd76271695db53ddcfc2a2546b",
+      "bytes": 13638,
+      "content_type": "text/rtf"
+    }
+  ]
+}

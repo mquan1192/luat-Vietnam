@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T14:42:23.611622197+00:00
   - Điều 25. Tiêu chuẩn xét tặng Bằng khen của Thủ tướng Chính phủ
   - Điều 26. Đối tượng, tiêu chuẩn xét tặng Bằng khen Bộ trưởng
   - Điều 27. Kỷ niệm chương “Vì sự nghiệp giáo dục”
-- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÌNH, THỦ TỤC ĐỀ NGHỊ CÔNG NHẬN DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG VÀ TỔ CHỨC TRAO TẶNG**
+- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÈNH, THỦ TỤC ĐỀ NGHỊ CỄNG NHẬN DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG VÀ TỔ CHỨC TRAO TẶNG**
   - Điều 28. Thẩm quyền quyết định tặng danh hiệu thi đua và hình thức khen thưởng
   - Điều 29. Tuyến trình khen thưởng:
   - Điều 30. Hồ sơ đề nghị khen thưởng
@@ -449,7 +449,7 @@ Việc xét tặng Kỷ niệm chương “Vì sự nghiệp giáo dục” th�
 
 Thời gian thi hành kỷ luật không được tính để xét tặng Kỷ niệm chương “Vì sự nghiệp giáo dục”.
 
-### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÌNH, THỦ TỤC ĐỀ NGHỊ CÔNG NHẬN DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG VÀ TỔ CHỨC TRAO TẶNG
+### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÈNH, THỦ TỤC ĐỀ NGHỊ CỄNG NHẬN DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG VÀ TỔ CHỨC TRAO TẶNG
 
 ##### Điều 28. Thẩm quyền quyết định tặng danh hiệu thi đua và hình thức khen thưởng
 

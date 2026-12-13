@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12863",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12863&classid=1",
+  "fetched_at": "2026-12-13T19:13:40.683860431Z",
+  "page_sha256": "8307bd4f5e9daf80f2a981a7e74ddc7e4c149e8fc25a09fc94702e222f8fcb83",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "114/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số đại biểu Hội đồng nhân dân tỉnh được bầu ở đơn vị bầu cử số 02 và số lượng đại biểu Hội đồng nhân dân tỉnh Yên Bái nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13200_nd114cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13200_nd114cp.rtf",
+      "path": "raw/vanban/12863/13200_nd114cp.rtf",
+      "sha256": "64ac25d672e113c659efcd4b41efb2d1e53b49830e096d6037606474d3ae0bad",
+      "bytes": 9844,
+      "content_type": "text/rtf"
+    }
+  ]
+}

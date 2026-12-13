@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15140&classid=1",
+  "fetched_at": "2026-12-13T19:03:52.643567958Z",
+  "page_sha256": "efe1e7fbf64cb4fcf0451e5657fa26186d1680cb630e4716b662be6e76ecc05e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2006/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định hướng dẫn thi hành Luật đất đai và Nghị định số 187/2004/NĐ-CP về việc chuyển công ty nhà nước thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "15653_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15653_nd17cp.rtf",
+      "path": "raw/vanban/15140/15653_nd17cp.rtf",
+      "sha256": "e601e87e5ebbc70a704719e26a3f32d89dd5671a5483a3a038b59b667789ca60",
+      "bytes": 108670,
+      "content_type": "text/rtf"
+    }
+  ]
+}

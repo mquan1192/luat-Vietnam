@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3240",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3240&classid=1",
+  "fetched_at": "2026-12-13T19:33:07.856379730Z",
+  "page_sha256": "1753d74ad18c328157fe5ad1bef5554e23ce47fc5bd9fca3e9d3fa39eecfd1cd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "83/CP",
+    "Trích yếu": "Nghị định về việc thành lập huyện ĐaKrông thuộc tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "3240_nd83cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3240_nd83cp.rtf",
+      "path": "raw/vanban/3240/3240_nd83cp.rtf",
+      "sha256": "fdc25b5c3fe33d4b67e016027f7a1c7db1933fe0d7da649de963e04f10b9e057",
+      "bytes": 6328,
+      "content_type": "text/rtf"
+    }
+  ]
+}

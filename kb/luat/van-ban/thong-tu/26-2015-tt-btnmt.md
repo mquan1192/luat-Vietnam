@@ -55,9 +55,9 @@ fetched_at: 2026-12-13T14:52:22.709734885+00:00
   - Điều 17. Tổ chức thực hiện
   - Điều 18. Hiệu lực và trách nhiệm thi hành
 - **Chương 1. MÔ TẢ TÓM TẮT VỀ CƠ SỞ**
-- **Chương 2. MÔ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MÔI TRƯỜNG CỦA CƠ SỞ, HIỆN TRẠNG CÁC CÔNG TRÌNH, BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG**
-- **Chương 3. KẾ HOẠCH XÂY DỰNG, CẢI TẠO, VẬN HÀNH CÁC CÔNG TRÌNH XỬ LÝ CHẤT THẢI VÀ THỰC HIỆN CÁC BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG**
-- **Chương 4. CHƯƠNG TRÌNH QUẢN LÝ VÀ GIÁM SÁT MÔI TRƯỜNG**
+- **Chương 2. Mễ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MỄI TRƯỜNG CỦA CƠ SỞ, HIỆN TRẠNG CÁC CỄNG TRÈNH, BIỆN PHÁP BẢO VỆ MỄI TRƯỜNG**
+- **Chương 3. KẾ HOẠCH XÂY DỰNG, CẢI TẠO, VẬN HÀNH CÁC CỄNG TRÈNH XỬ Lí CHẤT THẢI VÀ THỰC HIỆN CÁC BIỆN PHÁP BẢO VỆ MỄI TRƯỜNG**
+- **Chương 4. CHƯƠNG TRÈNH QUẢN Lí VÀ GIÁM SÁT MỄI TRƯỜNG**
 - **Chương 5. THAM VẤN Ý KIẾN VỀ ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT**
 - **Phụ lục**
 - **Phụ lục**
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T14:52:22.709734885+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -409,7 +409,7 @@ Nơi nhận:
 
 (1) Tên cơ quan/doanh nghiệp chủ cơ sở (2) Tên đầy đủ của cơ sở (3) Tên cơ quan thẩm quyền thẩm định (4) Địa chỉ liên hệ theo bưu điện (5) Đại diện có thẩm quyền của cơ quan/doanh nghiệp chủ cơ sở (6) Nơi nhận khác (nếu có).
 
-Phụ lục 3 Bìa, phụ bìa, nội dung và cấu trúc của đề án bảo vệ môi trường chi tiết (Ban hành kèm theo Thông tư số 26/2015/TT-BTNMT ngày 28 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) (TÊN CƠ QUAN CHỦ QUẢN/ PHÊ DUYỆT CƠ SỞ - nếu có) (TÊN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
+Phụ lục 3 Bỡa, phụ bỡa, nội dung và cấu trỳc của đề ỏn bảo vệ mụi trường chi tiết (Ban hành kốm theo Thụng tư số 26/2015/TT-BTNMT ngày 28 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) (TẤN CƠ QUAN CHỦ QUẢN/ PHẤ DUYỆT CƠ SỞ - nếu cú) (TẤN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
 
 ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT
 
@@ -511,7 +511,7 @@ Trường hợp đã bị xử phạt, phải sao và đính kèm các văn bả
 
 - Những tồn tại, khó khăn (nếu có).
 
-### Chương 2. MÔ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MÔI TRƯỜNG CỦA CƠ SỞ, HIỆN TRẠNG CÁC CÔNG TRÌNH, BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG
+### Chương 2. Mễ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MỄI TRƯỜNG CỦA CƠ SỞ, HIỆN TRẠNG CÁC CỄNG TRÈNH, BIỆN PHÁP BẢO VỆ MỄI TRƯỜNG
 
 2.1. Các nguồn chất thải 2.1.1. Nước thải 2.1.2. Chất thải rắn thông thường 2.1.3. Chất thải nguy hại 2.1.4. Khí thải Yêu cầu đối với các nội dung từ mục 2.1.1 đến mục 2.1.4:
 
@@ -545,7 +545,7 @@ Các nội dung trong mục 2.1 và 2.2. phải thể hiện rõ theo từng gia
 
 - Đánh giá hiệu quả của các giải pháp phòng ngừa, giảm thiểu tác động đến môi trường và kinh tế - xã hội khác và so sánh với các quy định hiện hành.
 
-### Chương 3. KẾ HOẠCH XÂY DỰNG, CẢI TẠO, VẬN HÀNH CÁC CÔNG TRÌNH XỬ LÝ CHẤT THẢI VÀ THỰC HIỆN CÁC BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG
+### Chương 3. KẾ HOẠCH XÂY DỰNG, CẢI TẠO, VẬN HÀNH CÁC CỄNG TRÈNH XỬ Lí CHẤT THẢI VÀ THỰC HIỆN CÁC BIỆN PHÁP BẢO VỆ MỄI TRƯỜNG
 
 (Chỉ áp dụng đối với cơ sở chưa hoàn thiện công trình, biện pháp xử lý chất thải đạt quy chuẩn kỹ thuật về môi trường) 3.1. Hệ thống thu gom, xử lý nước thải và nước mưa 3.2. Phương tiện, thiết bị thu gom, lưu giữ và xử lý chất thải rắn thông thường và chất thải nguy hại 3.3. Công trình, thiết bị xử lý khí thải 3.4. Các biện pháp chống ồn, rung 3.5. Các công trình, biện pháp và kế hoạch phòng ngừa, ứng phó sự cố môi trường 3.6. Các công trình, biện pháp bảo vệ môi trường khác Đối với từng công trình cần mô tả:
 
@@ -559,7 +559,7 @@ Các nội dung trong mục 2.1 và 2.2. phải thể hiện rõ theo từng gia
 
 - Các thiết bị quan trắc môi trường cho từng nguồn thải (nếu có).
 
-### Chương 4. CHƯƠNG TRÌNH QUẢN LÝ VÀ GIÁM SÁT MÔI TRƯỜNG
+### Chương 4. CHƯƠNG TRÈNH QUẢN Lí VÀ GIÁM SÁT MỄI TRƯỜNG
 
 4.1. Chương trình quản lý môi trường Chương trình quản lý môi trường được thiết lập trên cơ sở tổng hợp kết quả của các Chương 1, 2, 3 dưới dạng bảng như sau:
 
@@ -703,7 +703,7 @@ TÓM TẮT NỘI DUNG CỦA ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT
 
 1.7. Tình hình chấp hành pháp luật về bảo vệ môi trường của cơ sở.
 
-2. TÓM TẮT CÔNG TÁC BẢO VỆ MÔI TRƯỜNG CỦA CƠ SỞ
+2. TỂM TẮT CỄNG TÁC BẢO VỆ MỄI TRƯỜNG CỦA CƠ SỞ
 
 2.1. Tóm tắt về các loại chất thải phát sinh và công trình, biện pháp bảo vệ môi trường của cơ sở 2.1.1. Nước thải và nước mưa 2.1.2. Chất thải rắn thông thường 2.1.3. Chất thải nguy hại 2.1.4. Khí thải 2.1.5. Nguồn tiếng ồn, độ rung 2.2. Các tác động đối với môi trường và kinh tế - xã hội 2.3. Kế hoạch xây dựng, cải tạo, vận hành các công trình và thực hiện các biện pháp bảo vệ môi trường 2.4. Khái quát về chương trình quản lý và giám sát môi trường của cơ sở
 
@@ -825,7 +825,7 @@ Nơi nhận:
 
 (1) Cơ quan có thẩm quyền ra quyết định thành lập Đoàn kiểm tra (2) Tên cơ sở/khu sản xuất, kinh doanh và dịch vụ (3) Thủ trưởng hoặc người đứng đầu cơ quan ra quyết định (4) Tên của cơ quan là chủ cơ sở/khu sản xuất, kinh doanh và dịch vụ (5) Thủ trưởng cơ quan được giao trách nhiệm kiểm tra (6) Nơi nhận khác (nếu có).
 
-Phụ lục 7 Mẫu bản nhận xét đề án bảo vệ môi trường chi tiết (Ban hành kèm theo Thông tư số 26/2015/TT-BTNMT ngày 28 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN NHẬN XÉT ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT CỦA................................
+Phụ lục 7 Mẫu bản nhận xột đề ỏn bảo vệ mụi trường chi tiết (Ban hành kốm theo Thụng tư số 26/2015/TT-BTNMT ngày 28 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN NHẬN XẪT ĐỀ ÁN BẢO VỆ MỄI TRƯỜNG CHI TIẾT CỦA................................
 
 I. Người viết nhận xét
 
@@ -867,7 +867,7 @@ NGƯỜI NHẬN XÉT
 
 (Ký, ghi họ tên)
 
-Phụ lục 8 Mẫu biên bản kiểm tra phục vụ công tác thẩm định đề án bảo vệ môi trường chi tiết (Ban hành kèm theo Thông tư số 26/2015/TT-BTNMT ngày 28 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA PHỤC VỤ CÔNG TÁC THẨM ĐỊNH ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT Căn cứ Luật Bảo vệ môi trường ngày 23 tháng 6 năm 2014;
+Phụ lục 8 Mẫu biờn bản kiểm tra phục vụ cụng tỏc thẩm định đề ỏn bảo vệ mụi trường chi tiết (Ban hành kốm theo Thụng tư số 26/2015/TT-BTNMT ngày 28 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA PHỤC VỤ CỄNG TÁC THẨM ĐỊNH ĐỀ ÁN BẢO VỆ MỄI TRƯỜNG CHI TIẾT Căn cứ Luật Bảo vệ mụi trường ngày 23 thỏng 6 năm 2014;
 
 - Đoàn kiểm tra theo Quyết định số.../QĐ-... ngày tháng... năm 20..... của (1) về việc kiểm tra phục vụ công tác thẩm định đề án bảo vệ môi trường chi tiết đối với (2),
 
@@ -1109,7 +1109,7 @@ Nơi nhận:
 
 (4) Đại diện có thẩm quyền của cơ sở.
 
-BÁO CÁO HOÀN THÀNH CÁC CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG THEO ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG CHI TIẾT
+BÁO CÁO HOÀN THÀNH CÁC CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG THEO ĐỀ ÁN BẢO VỆ MỄI TRƯỜNG CHI TIẾT
 
 của Cơ sở (3)
 
@@ -1223,7 +1223,7 @@ Nơi nhận:
 
 Phụ lục 14 Bìa, phụ bìa, cấu trúc và nội dung của đề án bảo vệ môi trường đơn giản (Ban hành kèm theo Thông tư số 26/2015/TT-BTNMT ngày 28 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường)
 
-Phụ lục 14a. Bìa, phụ bìa, cấu trúc và nội dung của đề án bảo vệ môi trường đơn giản đối với cơ sở đăng ký tại Sở Tài nguyên và Môi trường hoặc Ủy ban nhân dân cấp huyện (TÊN CƠ QUAN CHỦ QUẢN/PHÊ DUYỆT CƠ SỞ - nếu có) (TÊN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
+Phụ lục 14a. Bỡa, phụ bỡa, cấu trỳc và nội dung của đề ỏn bảo vệ mụi trường đơn giản đối với cơ sở đăng ký tại Sở Tài nguyờn và Mụi trường hoặc Ủy ban nhõn dõn cấp huyện (TẤN CƠ QUAN CHỦ QUẢN/PHÊ DUYỆT CƠ SỞ - nếu cú) (TẤN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
 
 ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG ĐƠN GIẢN
 
@@ -1301,7 +1301,7 @@ Nêu cụ thể khối lượng điện, nước và các vật liệu khác c�
 
 Yêu cầu: Trường hợp đã bị xử phạt, phải sao và đính kèm các văn bản xử phạt vào phần phụ lục của bản đề án.
 
-CHƯƠNG 2. MÔ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MÔI TRƯỜNG CỦA CƠ SỞ, CÁC CÔNG TRÌNH, BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG
+CHƯƠNG 2. Mễ TẢ CÁC NGUỒN CHẤT THẢI, CÁC TÁC ĐỘNG MỄI TRƯỜNG CỦA CƠ SỞ, CÁC CỄNG TRÈNH, BIỆN PHÁP BẢO VỆ MỄI TRƯỜNG
 
 2.1. Các nguồn phát sinh chất thải 2.1.1. Nước thải 2.1.2. Chất thải rắn thông thường 2.1.3. Chất thải nguy hại 2.1.4. Khí thải Yêu cầu đối với các nội dung từ mục 2.1.1 đến mục 2.1.4:
 
@@ -1401,7 +1401,7 @@ Phụ lục 2: Các hình, ảnh minh họa (trừ các hình, ảnh đã thể 
 
 Đề án bảo vệ môi trường đơn giản được lập thành ba (03) bản gốc, có chữ ký của chủ cơ sở ở phía dưới từng trang và ký, ghi họ tên, chức danh, đóng dấu (nếu có) của đại diện có thẩm quyền của chủ cơ sở ở trang cuối cùng.
 
-Phụ lục 14b. Bìa, phụ bìa, cấu trúc và nội dung của đề án bảo vệ môi trường đơn giản đối với cơ sở có quy mô hộ gia đình (TÊN CƠ QUAN CHỦ QUẢN/PHÊ DUYỆT CƠ SỞ - nếu có) (TÊN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
+Phụ lục 14b. Bỡa, phụ bỡa, cấu trỳc và nội dung của đề ỏn bảo vệ mụi trường đơn giản đối với cơ sở cú quy mụ hộ gia đình (TẤN CƠ QUAN CHỦ QUẢN/PHÊ DUYỆT CƠ SỞ - nếu cú) (TẤN CƠ QUAN/DOANH NGHIỆP CHỦ CƠ SỞ)
 
 ĐỀ ÁN BẢO VỆ MÔI TRƯỜNG ĐƠN GIẢN
 

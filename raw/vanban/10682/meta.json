@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10682",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10682&classid=1",
+  "fetched_at": "2026-12-13T19:26:15.864677516Z",
+  "page_sha256": "c26c0940835b3def6825d0e40325355273c03b8dd9b1bc63494613d7451bf3d1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về bãi bỏ một số giấy phép và thay thế một số giấy phép bằng phương thức quản lý khác"
+  },
+  "files": [
+    {
+      "name": "10901_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10901_nd59cp.rtf",
+      "path": "raw/vanban/10682/10901_nd59cp.rtf",
+      "sha256": "219e0fe6a6fa7ab605aee13f580f1d4e231da0f30ff0e93867717fcb3053f335",
+      "bytes": 26725,
+      "content_type": "text/rtf"
+    }
+  ]
+}

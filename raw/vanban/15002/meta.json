@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15002&classid=1",
+  "fetched_at": "2026-12-13T19:05:03.186946590Z",
+  "page_sha256": "60dc776aeac8c1f96a36271b023b6690f9ef1800ed849a180800eebc67bd8290",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "145/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 63/2001/NĐ-CP ngày 14 tháng 9 năm 2001 của Chính phủ về chuyển đổi doanh nghiệp nhà nước, doanh nghiệp của tổ chức chính trị, tổ chức chính trị - xã hội thành công ty trách nhiệm hữu hạn một thành viên"
+  },
+  "files": [
+    {
+      "name": "15506_nd145cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15506_nd145cp.rtf",
+      "path": "raw/vanban/15002/15506_nd145cp.rtf",
+      "sha256": "813092a82a4856427bdbc7ab5643a7be7c8b3485101ace12b38001f99cefb5ca",
+      "bytes": 68738,
+      "content_type": "text/rtf"
+    }
+  ]
+}

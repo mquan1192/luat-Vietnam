@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12645",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12645&classid=1",
+  "fetched_at": "2026-12-13T19:16:07.928245248Z",
+  "page_sha256": "2d31e2dd9c753bf8065b6f766545298a490d2dbadff2574dd5d808bb53ad8503",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12974_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12974_nd50cp.rtf",
+      "path": "raw/vanban/12645/12974_nd50cp.rtf",
+      "sha256": "07e1c52799ec3907484a649b5b007edaab016b4663b15e82abcd65fe32482d36",
+      "bytes": 52053,
+      "content_type": "text/rtf"
+    }
+  ]
+}

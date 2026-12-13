@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11226",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11226&classid=1",
+  "fetched_at": "2026-12-13T19:25:05.121956773Z",
+  "page_sha256": "b9c6de097e5f8a6a74f101d3cc2218ca1224d6134d0946beaf7868dbdc8c3557",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "97/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập các xã thuộc huyện Ninh Phước tỉnh Ninh Thuận."
+  },
+  "files": [
+    {
+      "name": "11490_nd97cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11490_nd97cp.rtf",
+      "path": "raw/vanban/11226/11490_nd97cp.rtf",
+      "sha256": "31a667f31568365c8f4da3351bf634839be3d06f39e38af9e9ad038816c4584a",
+      "bytes": 7226,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vanban-3240",
+  "so_ky_hieu": "83/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-01-01",
+  "trich_yeu": "Nghị định về việc thành lập huyện ĐaKrông thuộc tỉnh Quảng Trị",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3240&classid=1",
+    "fetched_at": "2026-12-13T19:33:07.856379730Z",
+    "page_sha256": "1753d74ad18c328157fe5ad1bef5554e23ce47fc5bd9fca3e9d3fa39eecfd1cd",
+    "files": [
+      {
+        "name": "3240_nd83cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3240_nd83cp.rtf",
+        "path": "raw/vanban/3240/3240_nd83cp.rtf",
+        "sha256": "fdc25b5c3fe33d4b67e016027f7a1c7db1933fe0d7da649de963e04f10b9e057",
+        "bytes": 6328,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/83-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Chính phủ số 83/CP ngày 17 tháng 12 năm 1996 về việc thành lập huyện ĐaKrông thuộc tỉnh Quảng Trị",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Quảng Trị và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "Nghị định:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập huyện ĐaKrông thuộc tỉnh Quảng Trị trên cơ sở 10 xã của huyện Hướng Hoá (Mò ó, Hướng Hiệp, ĐaKrông, Tà Long, Húc Nghì, Tà Rụt, A Vao, A Ngo, A Bung, Ba Nang) với 99.140 ha diện tích tự nhiên và 19.769 nhân khẩu và 3 xã của huyện Triệu Phong (Hải Phúc, Ba Lòng, Triệu Nguyên) với 19.197 ha diện tích tự nhiên và 4.911 nhân khẩu.",
+        "- Huyện Đakrông có diện tích tự nhiên 118.337 ha và 24.680 nhân khẩu gồm 13 đơn vị hành chính cấp xã.",
+        "Địa giới huyện ĐaKrông: Đông giáp huyện Hải Lăng, Triệu Phong và tỉnh Thừa Thiên Huế; Tây giáp huyện Hướng Hoá; Nam giáp tỉnh Thừa Thiên Huế và nước Cộng hoà dân chủ nhân dân Lào; Bắc giáp huyện Gio Linh và huyện Cam Lộ.",
+        "Sau khi điều chỉnh địa giới:",
+        "Huyện Hướng Hoá còn lại 21 xã, thị trấn với 117.997 ha diện tích tự nhiên và 45.590 nhân khẩu.",
+        "Huyện Triệu Phong còn lại 19 xã, thị trấn với 34.627,4 ha diện tích tự nhiên và 101.533 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Quảng Trị và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

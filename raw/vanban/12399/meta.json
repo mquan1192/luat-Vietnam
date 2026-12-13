@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12399",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12399&classid=1",
+  "fetched_at": "2026-12-13T19:18:43.414022326Z",
+  "page_sha256": "3f0aa0bc7f412605915527b51bb4ee14b0b42fd78284bfd892415725c002308e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "154/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc thành phố Mỹ Tho, thị xã Gò Công và huyện Cái Bè, tỉnh Tiền Giang"
+  },
+  "files": [
+    {
+      "name": "12720_nd154cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12720_nd154cp.rtf",
+      "path": "raw/vanban/12399/12720_nd154cp.rtf",
+      "sha256": "6424cd7e301bd1d3b0e1f19538e8fe07150690e263f2f54de945e89206f3ad50",
+      "bytes": 12019,
+      "content_type": "text/rtf"
+    }
+  ]
+}

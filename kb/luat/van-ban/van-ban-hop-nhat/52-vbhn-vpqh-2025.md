@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:47:40.596071508+00:00
   - Điều 61
   - Điều 62
   - Điều 63
-- **Chương IV. BẢO VỆ TỔ QUỐC**
+- **Chương IV. BẢO VẬ́ TỄ̉ QUỄ́C**
   - Điều 64
   - Điều 65
   - Điều 66
@@ -718,7 +718,7 @@ _52/VBHN-VPQH · Chương III_
 
 3. Tổ chức, cá nhân gây ô nhiễm môi trường, làm suy kiệt tài nguyên thiên nhiên và suy giảm đa dạng sinh học phải bị xử lý nghiêm và có trách nhiệm khắc phục, bồi thường thiệt hại.
 
-### Chương IV. BẢO VỆ TỔ QUỐC
+### Chương IV. BẢO VẬ́ TỄ̉ QUỄ́C
 
 ##### Điều 64
 

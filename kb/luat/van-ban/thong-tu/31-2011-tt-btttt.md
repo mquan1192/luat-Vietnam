@@ -72,7 +72,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Nguyễn Thành Hưng
 
-DANH MỤC SẢN PHẨM, HÀNG HÓA CHUYÊN NGÀNH CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG BẮT BUỘC PHẢI CÔNG BỐ HỢP QUY
+DANH MỤC SẢN PHẨM, HÀNG HỂA CHUYẤN NGÀNH CỄNG NGHỆ THỄNG TIN VÀ TRUYỀN THỄNG BẮT BUỘC PHẢI CỄNG BỐ HỢP QUY
 
 (Kèm theo Thông tư số 31/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông) Máy tính cá nhân để bàn (desktop computer) Quy chuẩn kỹ thuật áp dụng TCVN 7189: 2009 Máy tính chủ (server)
 

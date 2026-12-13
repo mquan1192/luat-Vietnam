@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14333",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14333&classid=1",
+  "fetched_at": "2026-12-13T19:09:40.634105913Z",
+  "page_sha256": "5b0e76a0dc0601285af298738449ab7b8de3b4401198470751d6cdcd2e4e48cd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Điều 12, Điều 13 của Điều lệ xây dựng và quản lý Quỹ \"Đền ơn đáp nghĩa\" ban hành kèm theo Nghị định số 91/1998/NĐ-CP ngày 09 tháng 11 năm 1998 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "14745_nd7cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14745_nd7cp.rtf",
+      "path": "raw/vanban/14333/14745_nd7cp.rtf",
+      "sha256": "de896816cdd0eef9535d71ed49168eef815f033ebfa52addc74909b30dda77d0",
+      "bytes": 21474,
+      "content_type": "text/rtf"
+    }
+  ]
+}

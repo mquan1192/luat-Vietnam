@@ -1,0 +1,398 @@
+{
+  "id": "vanban-14388",
+  "so_ky_hieu": "26/2005/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2005-03-02",
+  "trich_yeu": "Nghị định về Hội đồng định giá tài sản trong tố tụng hình sự",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14388&classid=1",
+    "fetched_at": "2026-12-13T19:08:54.274084058Z",
+    "page_sha256": "87e5a7c2badbcd912f0022e6e1f1c7a4c9fe45aef18c55acba164af63eba6079",
+    "files": [
+      {
+        "name": "14805_nd26cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14805_nd26cp.rtf",
+        "path": "raw/vanban/14388/14805_nd26cp.rtf",
+        "sha256": "917426c82730f81df9eca58dcae10484096669e09203a7f8b05c638f450dbe08",
+        "bytes": 50425,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/26-2005-nd-cp.md",
+  "so_dieu": 26,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 26/2005/NĐ-CP |  | ________________________________________________________________ | TH.310b |",
+        "|  |  | Hà Nội, ngày 02 tháng 03 năm 2005 |",
+        "Nghị định của Chính phủ",
+        "Về Hội đồng định giá tài sản trong tố tụng hình sự",
+        "______",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Bộ luật Tố tụng hình sự ngày 26 tháng 11 năm 2003;",
+        "Theo đề nghị của Bộ trưưởng Bộ Tưư pháp,",
+        "Nghị định :",
+        "Chưương I",
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "noi_dung": [
+        "Nghị định này quy định về việc thành lập, quyền, nghĩa vụ và trình tự, thủ tục định giá tài sản của Hội đồng định giá tài sản theo yêu cầu của cơ quan có thẩm quyền tiến hành tố tụng nhằm phục vụ cho việc giải quyết những vấn đề có liên quan đến tài sản trong tố tụng hình sự."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nguyên tắc định giá tài sản",
+      "noi_dung": [
+        "1. Phù hợp với giá thị trường tại thời điểm và nơi tài sản bị xâm phạm.",
+        "2. Trung thực, khách quan, công khai và kịp thời."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Trách nhiệm của tổ chức, cá nhân đối với hoạt động định giá tài sản",
+      "noi_dung": [
+        "Cơ quan, tổ chức có trách nhiệm cử người tham gia Hội đồng định giá tài sản khi được yêu cầu. Cá nhân được cử tham gia Hội đồng định giá tài sản có trách nhiệm thực hiện việc định giá tài sản theo quy định của Nghị định này.",
+        "Cơ quan, tổ chức, cá nhân khác có liên quan có trách nhiệm tạo điều kiện để Hội đồng định giá tài sản thực hiện định giá tài sản theo quy định của Nghị định này và các quy định khác có liên quan của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Giá trị pháp lý của kết luận định giá tài sản",
+      "noi_dung": [
+        "Kết luận định giá của Hội đồng định giá tài sản quy định tại Nghị định này là một trong những căn cứ để cơ quan có thẩm quyền tiến hành tố tụng xem xét, giải quyết những vấn đề có liên quan đến tài sản trong tố tụng hình sự.",
+        "Chưương II",
+        "Hội đồng định giá tài sản"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Thành lập Hội đồng định giá tài sản",
+      "noi_dung": [
+        "1. Hội đồng định giá tài sản được thành lập ở Trung ương, ở tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là cấp tỉnh) và ở quận, huyện, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là cấp huyện).",
+        "2. Hội đồng định giá tài sản ở cấp tỉnh, cấp huyện do Chủ tịch ủy ban nhân dân cấp tỉnh, cấp huyện quyết định thành lập theo đề nghị của cơ quan tài chính cùng cấp để định giá các loại tài sản theo yêu cầu của cơ quan có thẩm quyền tiến hành tố tụng.",
+        "3. Hội đồng định giá tài sản ở Trung ương do Bộ trưởng Bộ Tài chính quyết định thành lập để thực hiện việc định giá tài sản có giá trị đặc biệt lớn và thực hiện việc định giá lại trong các trường hợp quy định tại khoản 2 Điều 21 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Thành phần của Hội đồng định giá tài sản",
+      "noi_dung": [
+        "1. Thành phần của Hội đồng định giá tài sản ở cấp tỉnh, cấp huyện bao gồm:",
+        "a) Một lãnh đạo của cơ quan tài chính là Chủ tịch Hội đồng;",
+        "b) Một chuyên viên về giá của cơ quan tài chính là thành viên Thường trực của Hội đồng;",
+        "c) Đại diện các cơ quan, tổ chức chuyên môn là thành viên của Hội đồng. Căn cứ vào yêu cầu định giá tài sản của cơ quan có thẩm quyền tiến hành tố tụng, Chủ tịch Hội đồng định giá quyết định thành viên cụ thể cho từng vụ việc.",
+        "2. Thành phần của Hội đồng định giá tài sản ở Trung ương bao gồm:",
+        "a) Một lãnh đạo của Bộ Tài chính là Chủ tịch Hội đồng;",
+        "b) Một lãnh đạo của đơn vị chuyên môn về giá của Bộ Tài chính là thành viên Thường trực của Hội đồng;",
+        "c) Đại diện các cơ quan, tổ chức chuyên môn là thành viên của Hội đồng. Căn cứ vào yêu cầu định giá tài sản của cơ quan có thẩm quyền tiến hành tố tụng, Chủ tịch Hội đồng định giá quyết định thành viên cụ thể cho từng vụ việc.",
+        "3. Số lượng thành viên của Hội đồng định giá tài sản tối thiểu là 3 người."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Hội đồng định giá tài sản trong trường hợp đặc biệt",
+      "noi_dung": [
+        "1. Trong trường hợp do tính chất đặc biệt của vụ án hoặc do yêu cầu phải bảo đảm bí mật, cơ quan có thẩm quyền tiến hành tố tụng có thể quyết định thành lập Hội đồng định giá tài sản cho riêng vụ việc đó.",
+        "2. Cơ quan có thẩm quyền tiến hành tố tụng có thể tự lựa chọn hoặc đề nghị cơ quan tài chính giới thiệu những người có kiến thức chuyên môn, kinh nghiệm về loại tài sản cần định giá làm thành viên của Hội đồng.",
+        "3. Quyết định thành lập Hội đồng định giá tài sản quy định tại khoản 1 Điều này có các nội dung chính sau đây:",
+        "a) Tên cơ quan thành lập Hội đồng;",
+        "b) Họ, tên Chủ tịch Hội đồng định giá tài sản và các thành viên của Hội đồng;",
+        "c) Quyền và nghĩa vụ của Hội đồng;",
+        "d) Thông tin về tài sản cần định giá;",
+        "đ) Nội dung yêu cầu định giá;",
+        "e) Thời gian nhận kết quả định giá.",
+        "4. Hội đồng định giá tài sản quy định tại khoản 1 Điều này chấm dứt hoạt động sau khi hoàn thành nhiệm vụ quy định tại quyết định thành lập Hội đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Quyền, nghĩa vụ của Hội đồng định giá tài sản",
+      "noi_dung": [
+        "1. Hội đồng định giá tài sản có quyền:",
+        "a) Yêu cầu cơ quan có thẩm quyền tiến hành tố tụng cung cấp tài liệu, thông tin hiện có liên quan đến tài sản cần định giá;",
+        "b) Yêu cầu tổ chức, cá nhân khác có liên quan cung cấp thông tin, tài liệu cần thiết phục vụ cho việc định giá tài sản;",
+        "c) Từ chối việc định giá tài sản trong trường hợp các tài liệu, thông tin được cung cấp không đầy đủ hoặc có lý do chính đáng khác;",
+        "d) Các quyền khác theo quy định của pháp luật.",
+        "2. Hội đồng định giá tài sản có nghĩa vụ:",
+        "a) Tuân thủ các nguyên tắc, trình tự, thủ tục định giá tài sản quy định tại Nghị định này.",
+        "b) Thực hiện định giá tài sản theo đúng thời hạn đưược yêu cầu; trong trường hợp cần có thêm thời gian để thực hiện định giá thì phải thông báo kịp thời cho cơ quan yêu cầu định giá biết.",
+        "c) Xác định đúng giá trị của tài sản được yêu cầu định giá và chịu trách nhiệm về kết luận định giá tài sản đó.",
+        "d) Các nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Quyền, nghĩa vụ của thành viên của Hội đồng định giá tài sản",
+      "noi_dung": [
+        "1. Thành viên của Hội đồng định giá tài sản có quyền:",
+        "a) Đưa ra nhận định, đánh giá về tài sản cần định giá;",
+        "b) Biểu quyết để xác định giá của tài sản;",
+        "c) Được hưởng chế độ bồi dưỡng vật chất khi tham gia định giá tài sản;",
+        "d) Các quyền khác theo quy định của pháp luật.",
+        "2. Thành viên của Hội đồng định giá tài sản có nghĩa vụ:",
+        "a) Tuân thủ các nguyên tắc, trình tự, thủ tục định giá tài sản quy định tại Nghị định này;",
+        "b) Tham dự các phiên họp của Hội đồng định giá tài sản khi được yêu cầu;",
+        "c) Chịu trách nhiệm về ý kiến định giá của mình;",
+        "d) Từ chối tham gia Hội đồng định giá tài sản nếu thuộc một trong các trường hợp quy định tại Điều 10 của Nghị định này;",
+        "đ) Các nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Các trường hợp không được tham gia Hội đồng định giá tài sản",
+      "noi_dung": [
+        "Người thuộc một trong các trường hợp sau đây thì không được tham gia Hội đồng định giá tài sản:",
+        "1. Đã tiến hành tố tụng với tư cách là Điều tra viên, Kiểm sát viên, Thẩm phán, Hội thẩm, Thư ký toà án hoặc đã tham gia với tư cách là người bào chữa, người làm chứng, người phiên dịch trong vụ án đó;",
+        "2. Đồng thời là người bị hại, nguyên đơn dân sự, bị đơn dân sự; người có quyền lợi, nghĩa vụ liên quan đến vụ án; là người đại diện hợp pháp, người thân thích của những người đó hoặc là bị can, bị cáo trong vụ án;",
+        "3. Được yêu cầu tham gia Hội đồng định giá lại tài sản mà mình đã tham gia định giá;",
+        "4. Có căn cứ rõ ràng khác để cho rằng người đó có thể không vô tư trong khi thực hiện việc định giá.",
+        "Chưương III",
+        "trình tự, thủ tục Định giá tài sản"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Yêu cầu định giá tài sản",
+      "noi_dung": [
+        "1. Việc yêu cầu định giá tài sản phải được thực hiện bằng văn bản. Văn bản yêu cầu định giá tài sản phải có các nội dung chính sau đây:",
+        "a) Tên cơ quan yêu cầu định giá;",
+        "b) Tên Hội đồng định giá tài sản được yêu cầu;",
+        "c) Thông tin về tài sản cần định giá;",
+        "d) Nội dung yêu cầu định giá;",
+        "đ) Thời gian nhận kết quả định giá.",
+        "2. Trong trường hợp yêu cầu định giá lại tài sản thì trong văn bản yêu cầu phải ghi rõ là yêu cầu định giá lại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Tiếp nhận yêu cầu định giá tài sản",
+      "noi_dung": [
+        "1. Văn bản yêu cầu định giá tài sản được gửi đến Chủ tịch Hội đồng định giá tài sản.",
+        "2. Chủ tịch Hội đồng định giá tài sản có trách nhiệm tiếp nhận văn bản yêu cầu định giá tài sản và lựa chọn những người có kiến thức chuyên môn và kinh nghiệm về loại tài sản cần định giá tham gia định giá tài sản theo quy định của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Căn cứ định giá tài sản",
+      "noi_dung": [
+        "Việc định giá tài sản phải dựa trên các căn cứ sau đây:",
+        "1. Giá phổ biến trên thị trường tại thời điểm và nơi tài sản bị xâm phạm;",
+        "2. Giá do các cơ quan nhà nước có thẩm quyền quy định;",
+        "3. Giá trên tài liệu, hồ sơ kèm theo tài sản cần định giá, nếu có;",
+        "4. Giá trị thực tế của tài sản cần định giá;",
+        "5. Các căn cứ khác về giá trị của tài sản cần định giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Xem tài sản, nghiên cứu thông tin, tài liệu liên quan đến tài sản cần định giá",
+      "noi_dung": [
+        "Cơ quan có thẩm quyền tiến hành tố tụng yêu cầu định giá tài sản có trách nhiệm tổ chức cho Hội đồng định giá tài sản xem tài sản hoặc mẫu tài sản và nghiên cứu các thông tin, tài liệu có liên quan đến tài sản cần định giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Khảo sát giá",
+      "noi_dung": [
+        "Hội đồng định giá tài sản thực hiện khảo sát giá bằng các hình thức sau đây:",
+        "1. Khảo sát giá thị trường theo giá bán buôn hoặc giá bán lẻ đối với tài sản cùng loại hoặc tương đương còn mới, có chất lưượng đạt một trăm phần trăm;",
+        "2. Nghiên cứu bảng giá tài sản do cơ quan nhà nước có thẩm quyền quy định để thực hiện tại địa phưương;",
+        "3. Tham khảo giá trên tài liệu, hồ sơ kèm theo tài sản cần định giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Phiên họp định giá tài sản",
+      "noi_dung": [
+        "1. Phiên họp định giá tài sản chỉ được tiến hành khi có đủ các thành viên của Hội đồng định giá tài sản. Chủ tịch Hội đồng định giá tài sản điều hành phiên họp định giá tài sản.",
+        "2. Mỗi thành viên của Hội đồng định giá tài sản phát biểu ý kiến của mình về giá trị của tài sản trên cơ sở xác định tỷ lệ phần trăm chất lưượng còn lại của tài sản đó so với tài sản cùng loại còn mới, có chất lượng đạt một trăm phần trăm.",
+        "3. Hội đồng định giá tài sản quyết định giá của tài sản theo đa số. Trong trường hợp có ý kiến ngang nhau thì bên có biểu quyết của Chủ tịch Hội đồng là ý kiến quyết định. Trong trường hợp không đồng ý với giá của tài sản do Hội đồng quyết định thì thành viên của Hội đồng định giá có quyền bảo lưu ý kiến của mình; ý kiến đó được ghi vào biên bản định giá tài sản.",
+        "4. Đại diện cơ quan có thẩm quyền tiến hành tố tụng yêu cầu định giá tài sản, đại diện các bên đương sự, người có quyền và lợi ích liên quan đến tài sản cần định giá được tham dự phiên họp định giá tài sản và có thể phát biểu ý kiến về việc định giá, nhưng không được quyền biểu quyết về giá của tài sản."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Biên bản định giá tài sản",
+      "noi_dung": [
+        "1. Hội đồng định giá tài sản phải lập biên bản về việc định giá tài sản. Biên bản định giá tài sản phải ghi nhận kịp thời, đầy đủ và trung thực toàn bộ quá trình định giá tài sản.",
+        "2. Biên bản định giá tài sản phải có các nội dung chính sau đây:",
+        "a) Họ, tên Chủ tịch Hội đồng định giá tài sản và các thành viên của Hội đồng;",
+        "b) Họ, tên những người tham dự phiên họp định giá tài sản;",
+        "c) Thời gian, địa điểm tiến hành việc định giá tài sản;",
+        "d) Kết quả khảo sát giá trị của tài sản;",
+        "đ) ý kiến của các thành viên của Hội đồng định giá tài sản và những người tham dự phiên họp định giá tài sản;",
+        "e) Kết quả biểu quyết của Hội đồng định giá tài sản về giá trị của tài sản;",
+        "g) Thời gian, địa điểm hoàn thành việc định giá tài sản;",
+        "h) Chữ ký của các thành viên của Hội đồng định giá tài sản.",
+        "3. Biên bản định giá tài sản phải được lưu trong hồ sơ định giá tài sản."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Kết luận định giá tài sản",
+      "noi_dung": [
+        "1. Kết luận định giá tài sản phải được lập thành văn bản và có nội dung chính sau đây:",
+        "a) Tên cơ quan có thẩm quyền tiến hành tố tụng yêu cầu định giá tài sản;",
+        "b) Hội đồng định giá tài sản được yêu cầu; họ, tên Chủ tịch Hội đồng định giá tài sản và các thành viên của Hội đồng;",
+        "c) Số của văn bản yêu cầu định giá hoặc quyết định thành lập Hội đồng định giá tài sản quy định tại Điều 7 của Nghị định này;",
+        "d) Ngày nhận văn bản yêu cầu định giá hoặc quyết định thành lập Hội đồng định giá tài sản quy định tại Điều 7 của Nghị định này;",
+        "đ) Tên tài sản cần định giá;",
+        "e) Thông tin, tài liệu có liên quan đến tài sản cần định giá;",
+        "g) Kết luận về giá của tài sản;",
+        "h) Thời gian, địa điểm hoàn thành việc định giá.",
+        "2. Kết luận định giá tài sản phải có chữ ký của tất cả các thành viên của Hội đồng định giá tài sản và phải được lưu trong hồ sơ định giá tài sản.",
+        "3. Kết luận định giá tài sản và biên bản định giá tài sản đưược gửi cho cơ quan có thẩm quyền tiến hành tố tụng yêu cầu định giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Hồ sơ định giá tài sản",
+      "noi_dung": [
+        "1. Hồ sơ định giá tài sản do Hội đồng định giá tài sản lập và gồm có các tài liệu sau đây:",
+        "a) Văn bản yêu cầu định giá tài sản hoặc quyết định thành lập Hội đồng định giá tài sản quy định tại Điều 7 của Nghị định này;",
+        "b) Biên bản định giá tài sản;",
+        "c) Kết luận định giá tài sản;",
+        "d) Các tài liệu khác có liên quan đến việc định giá tài sản.",
+        "2. Cơ quan tài chính có trách nhiệm bảo quản, lưu giữ hồ sơ định giá. Hồ sơ định giá tài sản được lưu giữ ít nhất là ba mươi năm, kể từ ngày kết thúc việc định giá, trừ trường hợp pháp luật có quy định khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Định giá tài sản trong trường hợp tài sản bị thất lạc hoặc không còn",
+      "noi_dung": [
+        "1. Trong trường hợp tài sản cần định giá bị thất lạc hoặc không còn, thì việc định giá tài sản được thực hiện trên hồ sơ của tài sản, trên cơ sở các thông tin, tài liệu thu thập được về tài sản cần định giá.",
+        "2. Việc định giá tài sản quy định tại khoản 1 Điều này phải tuân theo các trình tự, thủ tục định giá tài sản quy định tại Điều 11, 12, 13, 15, 16, 17, 18 và 19 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Định giá lại tài sản",
+      "noi_dung": [
+        "1. Việc định giá lại một phần hoặc toàn bộ tài sản được tiến hành theo yêu cầu của cơ quan có thẩm quyền tiến hành tố tụng khi có nghi ngờ về kết quả định giá hoặc có mâu thuẫn giữa các kết luận định giá về giá của tài sản cần định giá. Việc định giá lại phải do Hội đồng định giá tài sản cấp trên trực tiếp thực hiện.",
+        "2. Trong trường hợp có mâu thuẫn về kết luận định giá lần đầu và kết luận định giá lại về giá của tài sản cần định giá thì việc định giá lại lần thứ hai phải do Hội đồng định giá tài sản ở Trung ương quy định tại khoản 3 Điều 5 của Nghị định này thực hiện. Kết luận định giá của Hội đồng định giá tài sản ở Trung ương là kết luận cuối cùng.",
+        "3. Việc định giá lại tài sản được tiến hành theo thủ tục chung quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Chi phí định giá tài sản",
+      "noi_dung": [
+        "1. Cơ quan có thẩm quyền tiến hành tố tụng yêu cầu định giá tài sản có trách nhiệm trả chi phí định giá tài sản cho Hội đồng định giá tài sản. Chi phí định giá tài sản được lấy từ ngân sách nhà nước, theo dự toán hàng năm của cơ quan có thẩm quyền tiến hành tố tụng.",
+        "2. Bộ Tài chính quy định chi tiết về chi phí định giá tài sản."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "xử lý vi phạm",
+        "và khiếu nại, tố cáo"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Xử lý vi phạm",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Thành viên của Hội đồng định giá tài sản do thiếu trách nhiệm hoặc cố ý vi phạm quy định của Nghị định này thì tuỳ theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.",
+        "2. Tổ chức có hành vi vi phạm quy định của Nghị định này thì tuỳ theo tính chất, mức độ vi phạm mà bị xử phạt hành chính theo quy định của pháp luật.",
+        "Cá nhân có hành vi vi phạm quy định của Nghị định này thì tuỳ theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Khiếu nại, tố cáo",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Trong trường hợp người tham gia tố tụng có căn cứ cho rằng kết luận định giá tài sản không chính xác, không khách quan, gây thiệt hại đến quyền và lợi ích hợp pháp của mình thì có quyền đề nghị cơ quan có thẩm quyền tiến hành tố tụng, người tiến hành tố tụng yêu cầu định giá lại tài sản.",
+        "2. Trong thời hạn bảy ngày, kể từ ngày nhận được đề nghị, cơ quan có thẩm quyền tiến hành tố tụng, người tiến hành tố tụng phải quyết định chấp nhận hoặc từ chối đề nghị yêu cầu định giá lại; trong trường hợp từ chối thì phải thông báo lý do bằng văn bản cho người đề nghị.",
+        "Trong trường hợp người đề nghị không đồng ý với việc từ chối yêu cầu định giá lại của cơ quan điều tra thì có quyền khiếu nại đến Viện Kiểm sát cùng cấp. Trong thời hạn mười lăm ngày, kể từ ngày nhận được khiếu nại, Viện kiểm sát cùng cấp phải xem xét, giải quyết. Quyết định giải quyết khiếu nại của Viện kiểm sát cùng cấp là quyết định cuối cùng.",
+        "Trong trường hợp người đề nghị không đồng ý với việc từ chối yêu cầu định giá lại của Viện Kiểm sát, Toà án thì có quyền khiếu nại đến Viện Kiểm sát cấp trên, Toà án cấp trên trực tiếp. Trong thời hạn mười lăm ngày, kể từ ngày nhận được khiếu nại, Viện Kiểm sát cấp trên, Toà án cấp trên phải xem xét, giải quyết khiếu nại. Quyết định giải quyết khiếu nại của Viện Kiểm sát cấp trên, Toà án cấp trên là quyết định cuối cùng.",
+        "Việc yêu cầu và thực hiện định giá lại được thực hiện theo quy định của pháp luật tố tụng hình sự và Nghị định này.",
+        "3. Cá nhân có quyền tố cáo với cơ quan nhà nước có thẩm quyền về các hành vi vi phạm quy định của Nghị định này.",
+        "Việc giải quyết tố cáo được thực hiện theo quy định của pháp luật về khiếu nại, tố cáo.",
+        "Chưương V",
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Bộ Tư pháp và các cơ quan có liên quan hướng dẫn thi hành Nghị định này.",
+        "2. Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ưương chịu trách nhiệm thi hành Nghị định này./.",
+        "Tm. chính phủ",
+        "thủ tướng",
+        "Phan Văn Khải - Đã ký",
+        "Nơi nhận:",
+        "- Ban Bí thư Trung ương Đảng,",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ,",
+        "- Các Bộ, cơ quan ngang Bộ,",
+        "cơ quan thuộc Chính phủ,",
+        "- Hội đồng Dân tộc và các ủy ban của Quốc hội,",
+        "- HĐND, UBND các tỉnh,",
+        "thành phố trực thuộc Trung ương,",
+        "- Văn phòng Trung ương và các Ban của Đảng,",
+        "- Văn phòng Quốc hội,",
+        "- Văn phòng Chủ tịch nước,",
+        "- Toà án nhân dân tối cao,",
+        "- Viện Kiểm sát nhân dân tối cao,",
+        "- Cơ quan Trung ương của các đoàn thể,",
+        "- Học viện Hành chính quốc gia,",
+        "- Công báo,",
+        "- VPCP: BTCN, TBNC, CÁC PCN, BNC,",
+        "Ban Điều hành 112,",
+        "Người phát ngôn của Thủ tướng Chính phủ,",
+        "các Vụ, Cục, đơn vị trực thuộc,",
+        "- Lưu: XDPL (10b), Văn thư."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

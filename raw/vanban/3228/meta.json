@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3228",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3228&classid=1",
+  "fetched_at": "2026-12-13T19:33:23.932336296Z",
+  "page_sha256": "c3d28eacc8a57c19700329e35e5f29ee99a3c04ff9854bf821a364e82f94565c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "73/CP",
+    "Trích yếu": "Nghị định về việc thành lập các xã và thị trấn thuộc các huyện Kon Plông, Đắk Glei, Ngọc Hồi, Đắk Hà và thị xã Kon Tum, tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "3228_nd73cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3228_nd73cp.rtf",
+      "path": "raw/vanban/3228/3228_nd73cp.rtf",
+      "sha256": "c6f5eaf24288b4883bfe0ab96c3e7b9d83813cd7e6509d9bd63d2dad5bd0d2be",
+      "bytes": 10656,
+      "content_type": "text/rtf"
+    }
+  ]
+}

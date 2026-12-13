@@ -275,7 +275,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHUẨN HÓA VĂN BẰNG CHUYÊN MÔN, CHỨC DANH NGHỀ NGHIỆP ĐỂ CẤP CHỨNG CHỈ HÀNH NGHỀ DƯỢC",
+      "tieu_de": "CHUẨN HỂA VĂN BẰNG CHUYẤN MỄN, CHỨC DANH NGHỀ NGHIỆP ĐỂ CẤP CHỨNG CHỈ HÀNH NGHỀ DƯỢC",
       "vi_tri": "Chương II"
     },
     {
@@ -1455,7 +1455,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NHẬP KHẨU THUỐC PHẢI KIỂM SOÁT ĐẶC BIỆT CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM, NGUYÊN LIỆU LÀM THUỐC PHẢI KIỂM SOÁT ĐẶC BIỆT",
+      "tieu_de": "NHẬP KHẨU THUỐC PHẢI KIỂM SOÁT ĐẶC BIỆT CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM, NGUYẤN LIỆU LÀM THUỐC PHẢI KIẤ̉M SOÁT ĐẶC BIẬ́T",
       "vi_tri": "Chương IV"
     },
     {
@@ -1516,8 +1516,11 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "NHẬP KHẨU NGUYÊN LIỆU LÀM THUỐC CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH TẠI VIỆT NAM, TRỪ NGUYÊN LIỆU LÀM THUỐC PHẢI KIỂM SOÁT ĐẶC BIỆT",
-      "vi_tri": "Chương IV"
+      "tieu_de": "NHẬP KHẨU NGUYÊN LIỆU LÀM THUỐC CHƯA CÓ",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "GIẤY ĐĂNG Kí LƯU HÀNH TẠI VIỆT NAM, TRỪ NGUYẤN LIỆU LÀM THUỐC PHẢI KIẤ̉M SOÁT ĐẶC BIẬ́T"
+      ]
     },
     {
       "kind": "dieu",
@@ -1847,7 +1850,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "QUY ĐỊNH VỀ CHUYỂN ĐỔI MỤC ĐÍCH SỬ DỤNG NGUYÊN LIỆU ĐỂ SẢN XUẤT THUỐC VÀ VIỆC ĐIỀU CHUYỂN THUỐC ĐÁP ỨNG NHU CẦU CẤP BÁCH CHO QUỐC PHÒNG, AN NINH, PHÒNG, CHỐNG DỊCH BỆNH, KHẮC PHỤC HẬU QUẢ THIÊN TAI, THẢM HỌA, NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
+      "tieu_de": "QUY ĐỊNH VỀ CHUYỂN ĐỔI MỤC ĐÍCH SỬ DỤNG NGUYẤN LIỆU ĐỂ SẢN XUẤT THUỐC VÀ VIỆC ĐIỀU CHUYỂN THUỐC ĐÁP ỨNG NHU CẦU CẤP BÁCH CHO QUỐC PHỀNG, AN NINH, PHỀNG, CHỐNG DỊCH BỆNH, KHẮC PHỤC HẬU QUẢ THIẤN TAI, THẢM HỌA, NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
       "vi_tri": "Chương IV"
     },
     {
@@ -2523,8 +2526,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÔNG BỐ, CÔNG BỐ LẠI GIÁ BÁN BUÔN THUỐC DỰ KIẾN ĐỐI VỚI THUỐC KÊ ĐƠN VÀ KIẾN NGHỊ MỨC GIÁ BÁN BUÔN THUỐC DỰ KIẾN ĐÃ CÔNG BỐ, CÔNG BỐ LẠI",
-      "vi_tri": "Chương VIII"
+      "tieu_de": "CỄNG BỐ, CỄNG BỐ LẠI GIÁ BÁN BUỄN THUỐC DỰ KIẾN",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "ĐỐI VỚI THUỐC Kấ ĐƠN VÀ KIẾN NGHỊ MỨC GIÁ BÁN BUỄN THUỐC DỰ KIẾN ĐÃ CỄNG BỐ, CỄNG BỐ LẠI"
+      ]
     },
     {
       "kind": "dieu",
@@ -2632,7 +2638,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY ĐỊNH THẶNG SỐ BÁN LẺ TẠI CƠ SỞ BÁN LẺ THUỐC TRONG KHUÔN VIÊN CƠ SỞ KHÁM BỆNH, CHỮA BỆNH VÀ CHÍNH SÁCH GIỮ GIÁ, GIẢM GIÁ ĐỐI VỚI THUỐC MỚI, THUỐC BIỆT DƯỢC GỐC, THUỐC CÔNG NGHỆ CAO, VẮC XIN, THUỐC HIẾM ĐƯỢC CHUYỂN GIAO CÔNG NGHỆ SẢN XUẤT TẠI VIỆT NAM",
+      "tieu_de": "QUY ĐỊNH THẶNG SỐ BÁN LẺ TẠI CƠ SỞ BÁN LẺ THUỐC TRONG KHUỄN VIẤN CƠ SỞ KHÁM BỆNH, CHỮA BỆNH VÀ CHÍNH SÁCH GIỮ GIÁ, GIẢM GIÁ ĐỐI VỚI THUỐC MỚI, THUỐC BIỆT DƯỢC GỐC, THUỐC CỄNG NGHỆ CAO, VẮC XIN, THUỐC HIẾM ĐƯỢC CHUYỂN GIAO CỄNG NGHỆ SẢN XUẤT TẠI VIỆT NAM",
       "vi_tri": "Chương VIII"
     },
     {
@@ -3326,7 +3332,7 @@
         "Mẫu số 04",
         "| TÊN CƠ SỞ Số:.......... |  |",
         "BÁO CÁO ĐỊNH KỲ XUẤT, NHẬP, TỒN KHO, SỬ DỤNG THUỐC GÂY NGHIỆN, THUỐC HƯỚNG THẦN,",
-        "THUỐC TIỀN CHẤT/NGUYÊN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC/THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CHỨA TIỀN CHẤT/THUỐC PHÓNG XẠ, NGUYÊN LIỆU LÀM THUỐC LÀ CHẤT PHÓNG XẠ, THUỐC ĐỘC, NGUYÊN LIỆU ĐỘC LÀM THUỐC, THUỐC, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG",
+        "THUỐC TIỀN CHẤT/NGUYÊN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC/THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CHỨA TIỀN CHẤT/THUỐC PHỂNG XẠ, NGUYẤN LIỆU LÀM THUỐC LÀ CHẤT PHỂNG XẠ, THUỐC ĐỘC, NGUYẤN LIỆU ĐỘC LÀM THUỐC, THUỐC, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG",
         "TRONG MỘT SỐ NGÀNH, LĨNH VỰC CỦA CƠ SỞ SẢN XUẤT, XUẤT KHẨU, NHẬP KHẨU",
         "(Từ ngày......... đến ngày...........)*",
         "Kính gửi:..................................",
@@ -3357,7 +3363,7 @@
         "BÁO CÁO ĐỊNH KỲ XUẤT, NHẬP, TỒN KHO, SỬ DỤNG THUỐC GÂY NGHIỆN/",
         "THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT GÂY NGHIỆN/",
         "THUỐC DẠNG PHỐI HỢP CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CHỨA TIỀN CHẤT/",
-        "THUỐC PHÓNG XẠ, NGUYÊN LIỆU LÀM THUỐC LÀ CHẤT PHÓNG XẠ, THUỐC ĐỘC, NGUYÊN LIỆU ĐỘC LÀM THUỐC, THUỐC, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG TRONG MỘT SỐ NGÀNH, LĨNH VỰC CỦA CƠ SỞ BÁN BUÔN, BÁN LẺ, CƠ SỞ TỔ CHỨC CHUỖI NHÀ THUỐC",
+        "THUỐC PHỂNG XẠ, NGUYẤN LIỆU LÀM THUỐC LÀ CHẤT PHỂNG XẠ, THUỐC ĐỘC, NGUYẤN LIỆU ĐỘC LÀM THUỐC, THUỐC, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG TRONG MỘT SỐ NGÀNH, LĨNH VỰC CỦA CƠ SỞ BÁN BUỄN, BÁN LẺ, CƠ SỞ TỔ CHỨC CHUỖI NHÀ THUỐC",
         "(Kỳ báo cáo từ ngày.........đến ngày...........)",
         "Kính gửi:............................",
         "| TT | Tên thuốc, dạng bào chế, hoạt chất, nồng độ/hàm lượng, quy cách đóng gói, số giấy đăng ký lưu hành | Nước sản xuất | Đơn vị tính | Số công văn cho phép mua trong nước | Số lượng tồn kho kỳ trước chuyển sang | Số lượng nhập trong kỳ | Tổng số | Số lượng xuất trong kỳ | Tồn kho cuối kỳ | Số lượng hao hụt | Ghi chú |",
@@ -3475,7 +3481,7 @@
         "Mẫu số 12",
         "TÊN CƠ SỞ",
         "Số:.............",
-        "ĐƠN HÀNG MUA THUỐC GÂY NGHIỆN, THUỐC HƯỚNG THẦN, THUỐC TIỀN CHẤT, THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT/NGUYÊN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC/NHƯỢNG LẠI NGUYÊN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC",
+        "ĐƠN HÀNG MUA THUỐC GÂY NGHIỆN, THUỐC HƯỚNG THẦN, THUỐC TIỀN CHẤT, THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT/NGUYÊN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC/NHƯỢNG LẠI NGUYẤN LIỆU LÀM THUỐC LÀ DƯỢC CHẤT GÂY NGHIỆN/DƯỢC CHẤT HƯỚNG THẦN/TIỀN CHẤT DÙNG LÀM THUỐC",
         "Kính gửi:..................................",
         "| TT | Nguyên liệu/Tên thuốc, hoạt chất dạng bào chế nồng độ/hàm lượng, quy cách đóng gói, số GĐKLH hoặc GPNK | Đơn vị tính | Số lượng đề nghị được mua/ nhượng lại | Duyệt | Ghi chú |",
         "|  | (1) | (2) | (3) | (4) | (5) |",
@@ -3590,7 +3596,7 @@
         "Mẫu số 01",
         "| TÊN CƠ SỞ XUẤT KHẨU Số:............. | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "ĐƠN HÀNG XUẤT KHẨU THUỐC GÂY NGHIỆN, THUỐC HƯỚNG THẦN, THUỐC TIỀN CHẤT,",
-        "THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN, THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT HƯỚNG THẦN, THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT",
+        "THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT GÂY NGHIỆN, THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT HƯỚNG THẦN, THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT",
         "Kính gửi: (Tên cơ quan tiếp nhận hồ sơ)",
         "Tên cơ sở xuất khẩu (bằng tiếng Việt và tiếng Anh):.........................................................................................................",
         "Địa chỉ (bằng tiếng Việt và tiếng Anh):.............................................................................................................................",
@@ -3657,7 +3663,7 @@
         "(4) Đối với thuốc chứa dược liệu độc ghi tên dược liệu, bộ phận dùng. Tên dược liệu gồm tên tiếng Việt kèm tên khoa học. Đối với bán thành phẩm dược liệu ghi thêm dạng bào chế.",
         "Mẫu số 05",
         "| TÊN CƠ SỞ XUẤT KHẨU Số:....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "ĐƠN HÀNG XUẤT KHẨU NGUYÊN LIỆU LÀM THUỐC LÀ CHẤT PHÓNG XẠ, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG TRONG MỘT SỐ NGÀNH, LĨNH VỰC, NGUYÊN LIỆU ĐỘC LÀM THUỐC",
+        "ĐƠN HÀNG XUẤT KHẨU NGUYẤN LIỆU LÀM THUỐC LÀ CHẤT PHỂNG XẠ, DƯỢC CHẤT TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM SỬ DỤNG TRONG MỘT SỐ NGÀNH, LĨNH VỰC, NGUYẤN LIỆU ĐỘC LÀM THUỐC",
         "Kính gửi: (Tên cơ quan tiếp nhận hồ sơ)",
         "Tên cơ sở xuất khẩu:..........................................................................................................................................................",
         "Địa chỉ:...............................................................................................................................................................................",
@@ -3954,7 +3960,7 @@
         "| Nơi nhận: - Như trên; - Lưu: VT,.... | THỦ TRƯỞNG CƠ QUAN CẤP PHÉP |",
         "Mẫu số 14",
         "| TÊN CƠ SỞ XUẤT KHẨU Số:.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "ĐƠN HÀNG XUẤT KHẨU THUỐC/NGUYÊN LIỆU LÀM THUỐC ĐƯỢC PHÉP XUẤT KHẨU KHÔNG CẨN GIẤY PHÉP THEO QUY ĐỊNH TẠI KHOẢN 5 ĐIỀU 60 CỦA LUẬT DƯỢC ĐỐI VỚI TRƯỜNG HỢP CƠ SỞ",
+        "ĐƠN HÀNG XUẤT KHẨU THUỐC/NGUYÊN LIỆU LÀM THUỐC ĐƯỢC PHẪP XUẤT KHẨU KHỄNG CẨN GIẤY PHẪP THEO QUY ĐỊNH TẠI KHOẢN 5 ĐIỀU 60 CỦA LUẬT DƯỢC ĐỐI VỚI TRƯỜNG HỢP CƠ SỞ",
         "CÓ NHU CẦU CẤP GIẤY PHÉP",
         "Kính gửi:....(1).....",
         "Tên cơ sở xuất khẩu:...........................................................................................................................................................",
@@ -3970,7 +3976,7 @@
         "(4) Đối với nguyên liệu làm thuốc: ghi tiêu chuẩn chất lượng.",
         "Mẫu số 15",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "ĐƠN HÀNG NHẬP KHẨU VẮC XIN/SINH PHẨM/THUỐC HÓA DƯỢC (1) CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM",
+        "ĐƠN HÀNG NHẬP KHẨU VẮC XIN/SINH PHẨM/THUỐC HỂA DƯỢC (1) CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM",
         "Kính gửi: Tên cơ quan tiếp nhận hồ sơ.",
         "(Tên cơ sở nhập khẩu) kính đề nghị (Tên cơ quan tiếp nhận hồ sơ) xem xét cấp phép nhập khẩu các thuốc (loại thuốc nhập khẩu (2) hoặc mục đích nhập khẩu (3)) theo quy định tại điểm............... khoản........... Điều.......(4).............. của Nghị định số 163/2025/NĐ-CP ngày 29/6/2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược như sau:",
         "| Tên thuốc, dạng bào chế, quy cách đóng gói | Hoạt chất, hàm lượng/nồng độ | Đơn vị tính | Số lượng | Hạn dùng (5) | Tiêu chuẩn chất lượng | Chỉ định | Tên cơ sở sản xuất - Tên nước sản xuất | Tên cơ sở sở hữu giấy phép lưu hành trên Giấy chứng nhận sản phẩm dược phẩm | Giá bán buôn dự kiến (6) |",
@@ -3997,7 +4003,7 @@
         "| TÊN CƠ SỞ NHẬP KHẨU Số:.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "ĐƠN HÀNG NHẬP KHẨU THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/",
         "THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA",
-        "DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM",
+        "DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM",
         "Kính gửi: Tên cơ quan tiếp nhận hồ sơ.",
         "Tên cơ sở nhập khẩu (bằng tiếng Việt và tiếng Anh):.......................................................................................................",
         "Địa chỉ (bằng tiếng Việt và tiếng Anh):.............................................................................................................................",
@@ -4046,7 +4052,7 @@
         "Mẫu số 18",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "BÁO CÁO KẾT QUẢ KINH DOANH THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/",
-        "THUỐC PHÓNG XẠ/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT/THUỐC TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM TRONG MỘT SỐ NGÀNH, LĨNH VỰC",
+        "THUỐC PHỂNG XẠ/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT/THUỐC TRONG DANH MỤC THUỐC, DƯỢC CHẤT THUỘC DANH MỤC CHẤT BỊ CẤM TRONG MỘT SỐ NGÀNH, LĨNH VỰC",
         "Kính gửi: (Tên cơ quan tiếp nhận hồ sơ)",
         "(Kỳ báo cáo: Từ ngày.........** đến ngày............)",
         "| STT | Tên thuốc, hàm lượng/ nồng độ, dạng bào chế, quy cách đóng gói | Số giấy đăng ký lưu hành, giấy phép nhập khẩu | Đơn vị tính | Số lượng thuốc tồn kho cuối kỳ báo cáo trước | Số lượng thuốc nhập trong kỳ báo cáo* | Số lượng xuất bán trong kỳ báo cáo* | Số lượng thuốc bị trả về từ các cơ sở khác* | Số lượng hao hụt (hỏng, vỡ, hết hạn dùng, tiêu hủy,...)* | Tồn kho cuối kỳ báo cáo | Số lượng thuốc còn có thể nhập khẩu tiếp từ các đơn hàng nhập khẩu đã được cấp phép trước đó* |",
@@ -4062,7 +4068,7 @@
         "** Ngày bắt đầu của kỳ báo cáo của Báo cáo kết quả kinh doanh nộp kèm Đơn hàng này là ngày kết thúc của kỳ báo cáo của Báo cáo kết quả kinh doanh nộp kèm Đơn hàng gần nhất được phê duyệt.",
         "Mẫu số 19",
         "| TÊN CƠ SỞ KHÁM BỆNH, CHỮA BỆNH/ CƠ SỞ TIÊM CHỦNG Số:............... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "DANH MỤC VẮC XIN/SINH PHẨM/THUỐC HÓA DƯỢC (1) CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỀ NGHỊ NHẬP KHẨU ĐÁP ỨNG NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
+        "DANH MỤC VẮC XIN/SINH PHẨM/THUỐC HỂA DƯỢC (1) CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỀ NGHỊ NHẬP KHẨU ĐÁP ỨNG NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
         "Kính gửi:... (2)...",
         "Tên cơ sở khám bệnh, chữa bệnh/cơ sở tiêm chủng (3):",
         "Địa chỉ:",
@@ -4079,7 +4085,7 @@
         "(3) Chỉ ghi tên cơ sở tiêm chủng trong trường hợp nhập khẩu vắc xin.",
         "Mẫu số 20",
         "| TÊN CƠ SỞ KHÁM BỆNH, CHỮA BỆNH Số:............... |  | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "DANH MỤC THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỀ NGHỊ NHẬP KHẨU ĐÁP ỨNG NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
+        "DANH MỤC THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỀ NGHỊ NHẬP KHẨU ĐÁP ỨNG NHU CẦU ĐIỀU TRỊ ĐẶC BIỆT",
         "Kính gửi:.... (1)...",
         "Tên cơ sở khám bệnh, chữa bệnh:",
         "Địa chỉ:",
@@ -4178,7 +4184,7 @@
         "(1) Thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, thuốc dạng phối hợp có chứa dược chất gây nghiện, thuốc dạng phối hợp có chứa dược chất hướng thần, thuốc dạng phối hợp có chứa tiền chất: Lập danh mục theo Mẫu số 25 tại Phụ lục III ban hành kèm theo Nghị định này.",
         "Mẫu số 25",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "ĐƠN HÀNG NHẬP KHẨU THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỂ VIỆN TRỢ, VIỆN TRỢ NHÂN ĐẠO",
+        "ĐƠN HÀNG NHẬP KHẨU THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM ĐỂ VIỆN TRỢ, VIỆN TRỢ NHÂN ĐẠO",
         "Kính gửi:...............",
         "Tên cơ sở nhập khẩu (bằng tiếng Việt và tiếng Anh):........................................................................................................",
         "Địa chỉ (bằng tiếng Việt và tiếng Anh):..............................................................................................................................",
@@ -4371,7 +4377,7 @@
         "(2) Các quy định cụ thể tương ứng với từng loại thuốc nhập khẩu",
         "Mẫu số 33",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "ĐƠN HÀNG NHẬP KHẨU THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP CÓ CHỨA TIỀN CHẤT CÓ GIẤY ĐĂNG KÝ LƯU HÀNH TẠI VIỆT NAM",
+        "ĐƠN HÀNG NHẬP KHẨU THUỐC GÂY NGHIỆN/THUỐC HƯỚNG THẦN/THUỐC TIỀN CHẤT/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT GÂY NGHIỆN/THUỐC DẠNG PHỐI HỢP Cể CHỨA DƯỢC CHẤT HƯỚNG THẦN/THUỐC DẠNG PHỐI HỢP Cể CHỨA TIỀN CHẤT Cể GIẤY ĐĂNG Kí LƯU HÀNH TẠI VIỆT NAM",
         "Kính gửi:............",
         "Tên cơ sở nhập khẩu (bằng tiếng Việt và tiếng Anh):......................................................................................................................",
         "Địa chỉ (bằng tiếng Việt và tiếng Anh):............................................................................................................................................",
@@ -4619,7 +4625,7 @@
         "(7): Chỉ áp dụng đối với nguyên liệu là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc.",
         "Mẫu số 46",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:............ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "BÁO CÁO NHẬP KHẨU LÔ VẮC XIN CÓ GIẤY ĐĂNG KÝ LƯU HÀNH TẠI VIỆT NAM",
+        "BÁO CÁO NHẬP KHẨU Lễ VẮC XIN Cể GIẤY ĐĂNG Kí LƯU HÀNH TẠI VIỆT NAM",
         "Kính gửi:",
         "- Bộ Y tế;",
         "- Viện kiểm định Quốc gia Vắc xin và Sinh phẩm y tế.",
@@ -4633,7 +4639,7 @@
         "| NGƯỜI LẬP BÁO CÁO Ghi chú: (1) Số lượng thuốc nhập khẩu cần ghi cụ thể cho từng lô thuốc | ......, ngày... tháng... năm...... NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT/ NGƯỜI ĐƯỢC ỦY QUYỀN (Ký tên, đóng dấu) |",
         "Mẫu số 47",
         "| TÊN CƠ SỞ NHẬP KHẨU Số:......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "BÁO CÁO NHẬP KHẨU LÔ THUỐC CHƯA CÓ GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC TẠI VIỆT NAM",
+        "BÁO CÁO NHẬP KHẨU Lễ THUỐC CHƯA Cể GIẤY ĐĂNG Kí LƯU HÀNH THUỐC TẠI VIỆT NAM",
         "Kính gửi:",
         "- Bộ Y tế;",
         "- Viện kiểm định Quốc gia Vắc xin và Sinh phẩm y tế (1);",
@@ -4738,7 +4744,7 @@
         "5. Số Giấy chứng nhận đủ điều kiện kinh doanh dược:..................................................",
         "II. NỘI DUNG THÔNG BÁO:",
         "Cơ sở....(1)......thông báo chuyển đổi mục đích sử dụng của dược chất, dược liệu, cụ thể như sau:",
-        "| STT | DƯỢC CHẤT/DƯỢC LIỆU | MỤC ĐÍCH SỬ DỤNG NÊU TRÊN ĐƠN HÀNG ĐÃ ĐƯỢC PHÊ DUYỆT:.... | MỤC ĐÍCH SỬ DỤNG ĐỀ NGHỊ ĐƯỢC CHUYỂN ĐỔI: Được sử dụng để sản xuất thuốc đã được cấp giấy đăng ký lưu hành tại Việt Nam | SỐ LƯỢNG CHUYỂN ĐỔI | GHI CHÚ |",
+        "| STT | DƯỢC CHẤT/DƯỢC LIỆU | MỤC ĐÍCH SỬ DỤNG NẤU TRẤN ĐƠN HÀNG ĐÃ ĐƯỢC PHẤ DUYỆT:.... | MỤC ĐÍCH SỬ DỤNG ĐỀ NGHỊ ĐƯỢC CHUYỂN ĐỔI: Được sử dụng để sản xuất thuốc đã được cấp giấy đăng ký lưu hành tại Việt Nam | SỐ LƯỢNG CHUYỂN ĐỔI | GHI CHÚ |",
         "|  |  | Số giấy phép nhập khẩu, ngày cấp | Tiêu chuẩn chất lượng | Tên cơ sở sản xuất - Tên nước sản xuất | Tên thuốc | Hoạt chất; Số công văn công bố nguyên liệu làm thuốc sử dụng để sản xuất thuốc trong nước đã được cấp giấy đăng ký lưu hành tại Việt Nam hoặc thông tin về việc công bố nguyên liệu trực tuyến | Số giấy đăng ký lưu hành thuốc tại Việt Nam |  |  |",
         "| 1 |  |  |  |  |  |  |  |  |  |",
         "| 2 |  |  |  |  |  |  |  |  |  |",
@@ -5094,7 +5100,7 @@
     {
       "kind": "phu_luc",
       "so": "VII",
-      "tieu_de": "MẪU BẢNG CÔNG BỐ, CÔNG BỐ LẠI GIÁ BÁN BUÔN THUỐC DỰ KIẾN",
+      "tieu_de": "MẪU BẢNG CỄNG BỐ, CỄNG BỐ LẠI GIÁ BÁN BUỄN THUỐC DỰ KIẾN",
       "noi_dung": [
         "(Kèm theo Nghị định số 163/2025/NĐ-CP",
         "ngày 29 tháng 6 năm 2025 của Chính phủ)",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2484",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2484&classid=1",
+  "fetched_at": "2026-12-13T19:38:30.943617415Z",
+  "page_sha256": "9dd1bb2c16b60f7907e7d24f2f66e571cde664426c7c6b49202aa0d6a4ada14a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "345/TTg",
+    "Trích yếu": "Nghị định Quy định thể lệ sử dụng tần số đối với các máy vô tuyến điện cố định hay lưu động"
+  },
+  "files": [
+    {
+      "name": "2484_nd345cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2484_nd345cp.rtf",
+      "path": "raw/vanban/2484/2484_nd345cp.rtf",
+      "sha256": "3e6c97ce81212203c67bf4b4c7c3d328ed3a9a5b0b11e85c6dc2c048d0acb0ff",
+      "bytes": 7438,
+      "content_type": "text/rtf"
+    }
+  ]
+}

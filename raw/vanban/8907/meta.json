@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8907",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8907&classid=1",
+  "fetched_at": "2026-12-13T19:30:31.741320013Z",
+  "page_sha256": "03c6e8286e63d97a2f85d042044c74536b00b3c09d821d773d785ad5d0fca769",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về Giáo dục quốc phòng"
+  },
+  "files": [
+    {
+      "name": "9042_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9042_nd15cp.rtf",
+      "path": "raw/vanban/8907/9042_nd15cp.rtf",
+      "sha256": "73a6294bca876671dc633cb1c91fad4d52cf8e91cc642c422a7df99c464cfddb",
+      "bytes": 50718,
+      "content_type": "text/rtf"
+    }
+  ]
+}

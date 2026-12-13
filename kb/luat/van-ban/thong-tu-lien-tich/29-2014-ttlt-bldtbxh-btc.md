@@ -803,7 +803,7 @@ THƯ KÝ
 
 CHỦ TỊCH
 
-(Ký, đóng dấu) Mẫu số 2 (Ban hành kèm theo Thông tư liên tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 tháng 10 năm 2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI NHẬN CHĂM SÓC, NUÔI DƯỠNG Phần 1. THÔNG TIN CỦA NGƯỜI NHẬN CHĂM SÓC, NUÔI DƯỠNG
+(Ký, đóng dấu) Mẫu số 2 (Ban hành kốm theo Thụng tư liờn tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 thỏng 10 năm 2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI NHẬN CHĂM SỂC, NUỄI DƯỠNG Phần 1. THỄNG TIN CỦA NGƯỜI NHẬN CHĂM SỂC, NUỄI DƯỠNG
 
 1. Thông tin về hộ 1.1. Họ và tên chủ hộ (Viết chữ in hoa):...............................................................
 
@@ -891,7 +891,7 @@ Ngày..... tháng..... năm 20.....
 
 CHỦ TỊCH
 
-(Ký tên, đóng dấu) Mẫu số 3 (Ban hành kèm theo Thông tư liên tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 tháng 10 năm 2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI HỘ GIA ĐÌNH CÓ NGƯỜI KHUYẾT TẬT Phần 1. THÔNG TIN CỦA HỘ GIA ĐÌNH
+(Ký tờn, đóng dấu) Mẫu số 3 (Ban hành kốm theo Thụng tư liờn tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 thỏng 10 năm 2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI HỘ GIA ĐÌNH Cể NGƯỜI KHUYẾT TẬT Phần 1. THỄNG TIN CỦA HỘ GIA ĐÌNH
 
 1. Họ và tên chủ hộ (Viết chữ in hoa): .................................................................
 
@@ -955,7 +955,7 @@ THƯ KÝ
 
 CHỦ TỊCH
 
-(Ký, đóng dấu) Mẫu số 4 (Ban hành kèm theo Thông tư liên tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 tháng 10 năm 2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN CỦA NGƯỜI NHẬN CHĂM SÓC, NUÔI DƯỠNG Kính gửi:.......................................
+(Ký, đóng dấu) Mẫu số 4 (Ban hành kốm theo Thụng tư liờn tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 thỏng 10 năm 2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN CỦA NGƯỜI NHẬN CHĂM SỂC, NUỄI DƯỠNG Kớnh gửi:.......................................
 
 Tên tôi là:..............................................................................................................
 
@@ -1047,7 +1047,7 @@ Ngày....... tháng....... năm 20...
 
 CHỦ TỊCH
 
-(Ký tên, đóng dấu) Mẫu số 7 (Ban hành kèm theo Thông tư liên tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 tháng 10 năm 2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI ĐỀ NGHỊ HỖ TRỢ VỀ NHÀ Ở (Áp dụng đối với đối tượng quy định tại Khoản 4 Điều 15 Nghị định số 136/2013/NĐ-CP) I. KÊ KHAI CỦA HỘ GIA ĐÌNH
+(Ký tờn, đóng dấu) Mẫu số 7 (Ban hành kốm theo Thụng tư liờn tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 thỏng 10 năm 2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI ĐỀ NGHỊ HỖ TRỢ VỀ NHÀ Ở (Áp dụng đối với đối tượng quy định tại Khoản 4 Điều 15 Nghị định số 136/2013/NĐ-CP) I. Kấ KHAI CỦA HỘ GIA ĐÌNH
 
 1. Họ và tên người đại diện (Viết chữ in hoa):.....................................................
 
@@ -1241,7 +1241,7 @@ Trẻ em dưới 16 tuổi không có nguồn nuôi dưỡng Trong đó: Dưới
 
 III 3.1 3.2 5.1 5.2 5.3 IV
 
-Tổng số (Người) Chỉ tiêu Trong đó Kinh phí (triệu đồng) Nữ Nam (Người) (Người) Người khuyết tật nặng Dưới 16 tuổi Từ 16 đến 60 tuổi Từ đủ 60 tuổi trở lên NHẬN NUÔI DƯỠNG CHĂM SÓC TẠI CỘNG ĐỒNG Trẻ em dưới 16 tuổi không có nguồn nuôi dưỡng Trong đó: Dưới 4 tuổi Người khuyết tật đặc biệt nặng Dưới 16 tuổi Từ 16 đến 60 tuổi Từ đủ 60 tuổi trở lên Người cao tuổi có người nhận chăm sóc tại cộng đồng NUÔI DƯỠNG TRONG CƠ SỞ BẢO TRỢ XÃ HỘI, NHÀ XÃ HỘI Trẻ em dưới 16 tuổi không có nguồn nuôi dưỡng Người từ 16 tuổi đến 22 tuổi đang học phổ thông, học nghề, trung học chuyên nghiệp, cao đẳng, đại học Người bị nhiễm HIV thuộc hộ nghèo Dưới 16 tuổi Từ 16 tuổi trở lên Người cao tuổi Người khuyết tật đặc biệt nặng Dưới 16 tuổi Từ 16 đến đủ 60 tuổi Từ đủ 60 tuổi trở lên Đối tượng cần bảo vệ khẩn cấp HỖ TRỢ CHI PHÍ MAI TÁNG
+Tổng số (Người) Chỉ tiờu Trong đó Kinh phớ (triệu đồng) Nữ Nam (Người) (Người) Người khuyết tật nặng Dưới 16 tuổi Từ 16 đến 60 tuổi Từ đủ 60 tuổi trở lờn NHẬN NUỄI DƯỠNG CHĂM SỂC TẠI CỘNG ĐỒNG Trẻ em dưới 16 tuổi khụng cú nguồn nuụi dưỡng Trong đó: Dưới 4 tuổi Người khuyết tật đặc biệt nặng Dưới 16 tuổi Từ 16 đến 60 tuổi Từ đủ 60 tuổi trở lờn Người cao tuổi cú người nhận chăm súc tại cộng đồng NUỄI DƯỠNG TRONG CƠ SỞ BẢO TRỢ XÃ HỘI, NHÀ XÃ HỘI Trẻ em dưới 16 tuổi khụng cú nguồn nuụi dưỡng Người từ 16 tuổi đến 22 tuổi đang học phổ thụng, học nghề, trung học chuyờn nghiệp, cao đẳng, đại học Người bị nhiễm HIV thuộc hộ nghốo Dưới 16 tuổi Từ 16 tuổi trở lờn Người cao tuổi Người khuyết tật đặc biệt nặng Dưới 16 tuổi Từ 16 đến đủ 60 tuổi Từ đủ 60 tuổi trở lờn Đối tượng cần bảo vệ khẩn cấp HỖ TRỢ CHI PHÍ MAI TÁNG
 
 THỦ TRƯỞNG CƠ QUAN/ĐƠN VỊ
 

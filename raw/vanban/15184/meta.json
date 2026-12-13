@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15184",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15184&classid=1",
+  "fetched_at": "2026-12-13T19:03:34.420450616Z",
+  "page_sha256": "d8027fcef48fe2db9caebff386d9c80fc6e7d2514be504b2d54f66f14594d014",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập xã thuộc huyện Mường Nhé, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "15697_nd27cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15697_nd27cp.rtf",
+      "path": "raw/vanban/15184/15697_nd27cp.rtf",
+      "sha256": "26c6a5bbf92f1d60459e96aad557843e80be516c50aa05a12939cd4dbf0ceb64",
+      "bytes": 36321,
+      "content_type": "text/rtf"
+    }
+  ]
+}

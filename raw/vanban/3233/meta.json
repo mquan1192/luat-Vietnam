@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3233",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3233&classid=1",
+  "fetched_at": "2026-12-13T19:32:01.689936303Z",
+  "page_sha256": "1d875015b0790dae6d614851d22885d196b8bdd872d43a8531d3f44fffcd0074",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "79/CP",
+    "Trích yếu": "Nghị định về việc thành lập Cục Địa chất và Khoáng sản Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3233_nd79cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3233_nd79cp.rtf",
+      "path": "raw/vanban/3233/3233_nd79cp.rtf",
+      "sha256": "166c74efea65323197160f4d4d9b8ed46c9a2c85ff772f88d06da32a0023710a",
+      "bytes": 15375,
+      "content_type": "text/rtf"
+    }
+  ]
+}

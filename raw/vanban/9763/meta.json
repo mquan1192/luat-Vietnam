@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9763",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9763&classid=1",
+  "fetched_at": "2026-12-13T19:29:21.594605393Z",
+  "page_sha256": "42f863d025e0cac3a2949707e262f3219ab60b08e21539ebc72d397c346cafdc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "67/2001/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành các danh mục chất ma tuý và tiền chất"
+  },
+  "files": [
+    {
+      "name": "9925_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9925_nd67cp.rtf",
+      "path": "raw/vanban/9763/9925_nd67cp.rtf",
+      "sha256": "926199af91782d75fbe8df9084f6e09d0812ed2f416dc6748fab8ee38c6b9b6a",
+      "bytes": 89060,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10483",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10483&classid=1",
+  "fetched_at": "2026-12-13T19:26:52.934089123Z",
+  "page_sha256": "409aa13c4f7c7d443d623eff48f084916e858d7b23e51454ab47f5a5d1105135",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "44/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập các phường thuộc thành phố Thanh Hoá, thị xã Bỉm Sơn và thị trấn Bến Sung thuộc huyện Như Thanh, tỉnh Thanh Hoá"
+  },
+  "files": [
+    {
+      "name": "10697_nd44cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10697_nd44cp.rtf",
+      "path": "raw/vanban/10483/10697_nd44cp.rtf",
+      "sha256": "54e3d3f6603e6ef64d725d347ecad780ec43ba26ba8a3dab3ea21a4c689d4c36",
+      "bytes": 9439,
+      "content_type": "text/rtf"
+    }
+  ]
+}

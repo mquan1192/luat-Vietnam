@@ -248,8 +248,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG HÓA ĐƠN ĐIỆN TỬ CÓ MÃ CỦA CƠ QUAN THUẾ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG HỂA ĐƠN ĐIỆN TỬ Cể MÃ",
+        "CỦA CƠ QUAN THUẾ"
+      ]
     },
     {
       "kind": "dieu",
@@ -344,8 +347,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG HÓA ĐƠN ĐIỆN TỬ KHÔNG CÓ MÃ CỦA CƠ QUAN THUẾ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG HỂA ĐƠN ĐIỆN TỬ KHỄNG Cể MÃ",
+        "CỦA CƠ QUAN THUẾ"
+      ]
     },
     {
       "kind": "dieu",
@@ -683,7 +689,7 @@
         "Chúng tôi cam kết hoàn toàn chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của nội dung nêu trên và thực hiện theo đúng quy định của pháp luật./.",
         "|  | ....., ngày...... tháng...... năm..... NGƯỜI NỘP THUẾ hoặc ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ (Chữ ký số, chữ ký điện tử của người nộp thuế) |",
         "Mẫu số 02",
-        "| TÊN CƠ QUAN THUẾ CẤP TRÊN TÊN CƠ QUAN THUẾ RA THÔNG BÁO Số:........../TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày.... tháng.... năm.... |",
+        "| TẤN CƠ QUAN THUẾ CẤP TRẤN TẤN CƠ QUAN THUẾ RA THỄNG BÁO Số:........../TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày.... tháng.... năm.... |",
         "THÔNG BÁO",
         "Về việc chấp nhận/không chấp nhận sử dụng hóa đơn điện tử",
         "Kính gửi: (Họ tên người nộp thuế:....)",
@@ -740,7 +746,7 @@
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |",
         "|  | ....., ngày...... tháng...... năm..... NGƯỜI NỘP THUẾ hoặc ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ (Chữ ký số, chữ ký điện tử của người nộp thuế) |",
         "Mẫu số 05",
-        "| TÊN CƠ QUAN THUẾ CẤP TRÊN TÊN CƠ QUAN THUẾ RA THÔNG BÁO Số:......./TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày.... tháng.... năm.... |",
+        "| TẤN CƠ QUAN THUẾ CẤP TRẤN TẤN CƠ QUAN THUẾ RA THỄNG BÁO Số:......./TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày.... tháng.... năm.... |",
         "THÔNG BÁO VỀ HÓA ĐƠN ĐIỆN TỬ CẦN RÀ SOÁT",
         "Tên người nộp thuế:..............................................................................................",
         "Mã số thuế:............................................................................................................",
@@ -779,7 +785,7 @@
         "- Quản lý hóa đơn do cơ quan Thuế phát hành đúng quy định của Nhà nước. Nếu vi phạm chúng tôi xin hoàn toàn chịu trách nhiệm trước pháp luật./.",
         "|  | ....., ngày...... tháng...... năm..... NGƯỜI NỘP THUẾ hoặc ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ (Chữ ký số, chữ ký điện tử của người nộp thuế) |",
         "Mẫu số 07",
-        "| TÊN CƠ QUAN THUẾ CẤP TRÊN TÊN CƠ QUAN THUẾ RA THÔNG BÁO Số:......./TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....., ngày.... tháng.... năm.... |",
+        "| TẤN CƠ QUAN THUẾ CẤP TRẤN TẤN CƠ QUAN THUẾ RA THỄNG BÁO Số:......./TB-....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....., ngày.... tháng.... năm.... |",
         "THÔNG BÁO",
         "Về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ quan thuế",
         "qua cổng thông tin điện tử Tổng cục Thuế/qua ủy thác tổ chức cung cấp dịch vụ về hóa đơn điện tử; không thuộc trường hợp sử dụng hóa đơn điện tử không có mã của cơ quan thuế",

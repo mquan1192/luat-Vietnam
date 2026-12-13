@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T15:27:37.864530062+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

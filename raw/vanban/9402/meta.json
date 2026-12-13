@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9402",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9402&classid=1",
+  "fetched_at": "2026-12-13T19:29:58.714580051Z",
+  "page_sha256": "6e86c3a5399b6126284e17b88d844d6bdb422464846381c9fc19c89ef343b301",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về chính sách đối với nhà giáo, cán bộ quản lý giáo dục công tác ở trường chuyên biệt, ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn"
+  },
+  "files": [
+    {
+      "name": "9554_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9554_nd35cp.rtf",
+      "path": "raw/vanban/9402/9554_nd35cp.rtf",
+      "sha256": "455dec16cc84600a4da1538933748d0915d03212263bdbe783967283c1ea6e78",
+      "bytes": 33529,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
 - **Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM, GHI HÌNH VÀ CÁC THIẾT BỊ CÔNG NGHỆ KHÁC**
   - Điều 25. Quảng cáo trên các sản phẩm in
   - Điều 26. Quảng cáo trong bản ghi âm, ghi hình, quảng cáo trong nội dung phim
-- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG**
+- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÈNH CHUYẤN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG**
   - Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
   - Điều 28. Quảng cáo trên màn hình chuyên quảng cáo
   - Điều 29. Hồ sơ thông báo sản phẩm quảng cáo trên bảng quảng cáo, băng-rôn
@@ -684,7 +684,7 @@ _88/VBHN-VPQH · Chương III > Mục 3_
 
 2. Việc quảng cáo trong nội dung phim thực hiện theo quy định của Chính phủ.
 
-#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG
+#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÈNH CHUYẤN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG
 
 ##### Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
 

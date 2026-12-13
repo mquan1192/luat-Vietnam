@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14893",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14893&classid=1",
+  "fetched_at": "2026-12-13T19:05:50.103086546Z",
+  "page_sha256": "aa31bcf9f33b659b680f6af603875f341ae41c368dd136761a22af3db79e00d3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "121/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, Khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, Khen thưởng"
+  },
+  "files": [
+    {
+      "name": "15389_nd121cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15389_nd121cp.rtf",
+      "path": "raw/vanban/14893/15389_nd121cp.rtf",
+      "sha256": "b2ccc432efa94c0b5e9ad7a30449d21e836420c539b4219590dcf5afc1955844",
+      "bytes": 266970,
+      "content_type": "text/rtf"
+    }
+  ]
+}

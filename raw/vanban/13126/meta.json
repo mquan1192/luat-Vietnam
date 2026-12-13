@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13126",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13126&classid=1",
+  "fetched_at": "2026-12-13T19:17:35.250576884Z",
+  "page_sha256": "55569f96fc2b161691e1c5d885908a8166e2b96422f5dcc840615a0be7dd32ac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sáp nhập thị trấn Tế Tiêu và xã Đại Nghĩa để thành lập thị trấn Đại Nghĩa thuộc huyện Mỹ Đức, tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "13504_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13504_nd12cp.rtf",
+      "path": "raw/vanban/13126/13504_nd12cp.rtf",
+      "sha256": "0ddb516cce9ec141adff56b8ca66836cc30c32210f88e64db2ae67d03bf24a17",
+      "bytes": 14927,
+      "content_type": "text/rtf"
+    }
+  ]
+}

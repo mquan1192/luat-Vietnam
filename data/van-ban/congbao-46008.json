@@ -717,8 +717,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ GÂY THIỆT HẠI",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "GIẢI QUYẾT YẤU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN Lí NGƯỜI THI HÀNH CỄNG VỤ",
+        "GÂY THIỆT HẠI"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3231",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3231&classid=1",
+  "fetched_at": "2026-12-13T19:33:25.442377173Z",
+  "page_sha256": "4a7ab52bb8e97dcf1fd3b33b0ab5969d1c196c9b52be412c54917c79dd319411",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "72/CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính các huyện Quan Hoá, Như Xuân, Đông Sơn, Thiệu Yên thuộc tỉnh Thành Hoá"
+  },
+  "files": [
+    {
+      "name": "3231_nd72cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3231_nd72cp.rtf",
+      "path": "raw/vanban/3231/3231_nd72cp.rtf",
+      "sha256": "a140b90585f6ed3d730a2595d18de642b5b56ad70dc5a89f428664e95ebcd511",
+      "bytes": 9480,
+      "content_type": "text/rtf"
+    }
+  ]
+}

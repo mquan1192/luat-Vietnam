@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5670",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5670&classid=1",
+  "fetched_at": "2026-12-13T19:31:11.935210833Z",
+  "page_sha256": "47d0f9b5a38d8df6b8a7cc3ce0756a74521d29193409f36082ff7e77a5f9cd59",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/1998",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "5693_nd38cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5693_nd38cp.rtf",
+      "path": "raw/vanban/5670/5693_nd38cp.rtf",
+      "sha256": "e9ef9f2552cf87aeac1f1e9090cc2bd397e7e79dc0e6aac3a6396748d2e62d6d",
+      "bytes": 53786,
+      "content_type": "text/rtf"
+    }
+  ]
+}

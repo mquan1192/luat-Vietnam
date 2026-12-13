@@ -123,7 +123,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Nguyễn Vinh Hiển
 
-QUY ĐỊNH VỀ TIÊU CHUẨN ĐÁNH GIÁ CHẤT LƯỢNG GIÁO DỤC VÀ QUY TRÌNH, CHU KỲ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC CƠ SỞ GIÁO DỤC PHỔ THÔNG, CƠ SỞ GIÁO DỤC THƯỜNG XUYÊN
+QUY ĐỊNH VỀ TIẤU CHUẨN ĐÁNH GIÁ CHẤT LƯỢNG GIÁO DỤC VÀ QUY TRÈNH, CHU KỲ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC CƠ SỞ GIÁO DỤC PHỔ THỄNG, CƠ SỞ GIÁO DỤC THƯỜNG XUYẤN
 
 (Ban hành kèm theo Thông tư số 42/2012/TT-BGDĐT ngày 23 tháng 11 năm 2012 của Bộ trưởng Bộ Giáo dục và Đào tạo)
 

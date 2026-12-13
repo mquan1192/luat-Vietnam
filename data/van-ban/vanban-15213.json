@@ -1,0 +1,83 @@
+{
+  "id": "vanban-15213",
+  "so_ky_hieu": "41/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-04-21",
+  "trich_yeu": "Nghị định về việc thành lập thị trấn Hoàng Mai thuộc huyện Quỳnh Lưu, tỉnh Nghệ An",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15213&classid=1",
+    "fetched_at": "2026-12-13T19:03:16.482427379Z",
+    "page_sha256": "f8b6be2accfdd59251f28f9426e14b9bb9ceb11a3d7b1b8d8062ee411d3f5aa3",
+    "files": [
+      {
+        "name": "15726_nd41cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15726_nd41cp.rtf",
+        "path": "raw/vanban/15213/15726_nd41cp.rtf",
+        "sha256": "a02145a87f6934b35ef10d5ddd75cc0f9c59339925a792771899970f610d94e9",
+        "bytes": 33792,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/41-2006-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ________ Số: 41/2006/NĐ-CP |  | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ______________________________________ Hà Nội, ngày 21 tháng 4 năm 2006 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn Hoàng Mai",
+        "thuộc huyện Quỳnh Lưu, tỉnh Nghệ An",
+        "__________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Ủy ban nhân dân tỉnh Nghệ An,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thị trấn Hoàng Mai thuộc huyện Quỳnh Lưu, tỉnh Nghệ An trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Quỳnh Thiện.",
+        "Thị trấn Hoàng Mai có 1.160 ha diện tích tự nhiên và 8.698 nhân khẩu.",
+        "Địa giới hành chính thị trấn Hoàng Mai: Đông giáp xã Quỳnh Lộc và Quỳnh Dị; Tây giáp xã Quỳnh Vinh; Nam giáp xã Mai Hùng; Bắc giáp huyện Tĩnh Gia, tỉnh Thanh Hoá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, ñy ban nhân dân tỉnh Nghệ An và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nơi nhận: Phan Văn Khải - đã ký",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+        "- Hội đồng Dân tộc của Quốc hội;",
+        "- Ủy ban Pháp luật của Quốc hội;",
+        "- Ban Tổ chức Trung ương;",
+        "- Các Bộ: Nội vụ, Công an, Quốc phòng,",
+        "Tài nguyên và Môi trường,Tài chính,",
+        "Kế hoạch và Đầu tư, Giao thông vận tải;",
+        "- HĐND, UBND tỉnh Nghệ An;",
+        "- Tổng cục Thống kê;",
+        "- Cục Văn thư và Lưu trữ Nhà nước;",
+        "- VPCP: BTCN, các PCN, Website Chính phủ,",
+        "các Vụ: ĐP, TCCB, TH, Công báo;",
+        "- Lưu: VT, NC (5b). XH"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

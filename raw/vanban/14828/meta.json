@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14828",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14828&classid=1",
+  "fetched_at": "2026-12-13T19:06:27.591751577Z",
+  "page_sha256": "44152b704c8ea6a71d11c66a8984d256aaec254f261feaf2bd88df98bd52e8ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "103/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính và thành lập thị trấn Cửa Việt thuộc huyện Gio Linh, tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "15311_nd103cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15311_nd103cp.rtf",
+      "path": "raw/vanban/14828/15311_nd103cp.rtf",
+      "sha256": "12e062e480ac58c69dcffb03830aafd152836f280521ced179212db04911f15a",
+      "bytes": 10583,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11302&classid=1",
+  "fetched_at": "2026-12-13T19:24:54.181639919Z",
+  "page_sha256": "d88139026b93325ed4bdf49f7fa09c87eb5d17e892c9b795a27e96349fad8060",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "103/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chế độ đền bù và trợ cấp đối với cá nhân, gia đình, cơ quan, tổ chức tham gia phòng, chống ma tuý bị thiệt hại về tính mạng, sức khoẻ, tài sản"
+  },
+  "files": [
+    {
+      "name": "11567_nd103cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11567_nd103cp.rtf",
+      "path": "raw/vanban/11302/11567_nd103cp.rtf",
+      "sha256": "e388da377440201a34744a44ae43ac53566ae4112bc68c32820cf63c18588a1a",
+      "bytes": 31998,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3230",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3230&classid=1",
+  "fetched_at": "2026-12-13T19:32:03.860173970Z",
+  "page_sha256": "ac2b395e939bcb50756953dc418a8235f16d61adee5d6ba2fa83e0cb629badd0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "70/CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính, thành lập một số xã, thị trấn và huyện Ia Grai thuộc tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "3230_nd70cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3230_nd70cp.rtf",
+      "path": "raw/vanban/3230/3230_nd70cp.rtf",
+      "sha256": "b1d58f44ba57ab7519ff4a1fe6b9dc3796e7a8642d92cf145c83585d6e1d425b",
+      "bytes": 11707,
+      "content_type": "text/rtf"
+    }
+  ]
+}

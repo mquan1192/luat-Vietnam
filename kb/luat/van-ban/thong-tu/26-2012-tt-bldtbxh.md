@@ -300,7 +300,7 @@ tháng......... năm......... thống nhất kết luận về thông tin của 
 
 Thư ký Hội đồng (Ký, ghi rõ họ tên) Ngày..... tháng..... năm 20...
 
-Chủ tịch Hội đồng (Ký, ghi rõ họ tên và đóng dấu) Mẫu số 02 (Ban hành kèm theo Thông tư số 26/2012/TT-BLĐTBXH ngày 12 tháng 11 năm 2012) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI THÔNG TIN CỦA HỘ GIA ĐÌNH CÓ NGƯỜI KHUYẾT TẬT
+Chủ tịch Hội đồng (Ký, ghi rừ họ tờn và đóng dấu) Mẫu số 02 (Ban hành kốm theo Thụng tư số 26/2012/TT-BLĐTBXH ngày 12 thỏng 11 năm 2012) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI THỄNG TIN CỦA HỘ GIA ĐÌNH Cể NGƯỜI KHUYẾT TẬT
 
 1. Họ và tên chủ hộ:.....................................................................
 
@@ -356,7 +356,7 @@ Tôi xin cam đoan những lời khai trên là đúng sự thực, nếu có đ
 
 Ngày....... tháng....... năm 20...
 
-(Người khai ký, ghi rõ họ tên) Mẫu số 03 (Ban hành kèm theo Thông tư số 26/2012/TT-BLĐTBXH ngày 12 tháng 11 năm 2012) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI CỦA NGƯỜI NHẬN NUÔI DƯỠNG, CHĂM SÓC NGƯỜI KHUYẾT TẬT
+(Người khai ký, ghi rừ họ tờn) Mẫu số 03 (Ban hành kốm theo Thụng tư số 26/2012/TT-BLĐTBXH ngày 12 thỏng 11 năm 2012) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc TỜ KHAI CỦA NGƯỜI NHẬN NUỄI DƯỠNG, CHĂM SỂC NGƯỜI KHUYẾT TẬT
 
 1. Họ và tên (Viết chữ in hoa):
 
@@ -396,7 +396,7 @@ Tôi xin cam đoan những lời khai trên là đúng sự thực, nếu có đ
 
 Xác nhận của UBND xã Ngày....... tháng....... năm 20...
 
-(Người khai ký, ghi rõ họ tên) Mẫu số 04 (Ban hành kèm theo Thông tư số 26/2012/TT-BLĐTBXH ngày 12 tháng 11 năm 2012) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN NHẬN NUÔI DƯỠNG, CHĂM SÓC NGƯỜI KHUYẾT TẬT Kính gửi: - Ủy ban nhân dân xã (phường, thị trấn).....
+(Người khai ký, ghi rừ họ tờn) Mẫu số 04 (Ban hành kốm theo Thụng tư số 26/2012/TT-BLĐTBXH ngày 12 thỏng 11 năm 2012) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN NHẬN NUỄI DƯỠNG, CHĂM SỂC NGƯỜI KHUYẾT TẬT Kớnh gửi: - Ủy ban nhõn dõn xó (phường, thị trấn).....
 
 - Ủy ban nhân dân huyện (quận, thị xã, thành phố)....
 

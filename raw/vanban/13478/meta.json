@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13478",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13478&classid=1",
+  "fetched_at": "2026-12-13T19:11:27.043163315Z",
+  "page_sha256": "31551d25dd8ed336ebc333bd344d31104a2accd0df0287e4f1a608b26195b0a2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "175/2004/NĐ-CP",
+    "Trích yếu": "Nghị định xử phạt vi phạm hành chính trong lĩnh vực thương mại"
+  },
+  "files": [
+    {
+      "name": "13863_nd175cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13863_nd175cp.rtf",
+      "path": "raw/vanban/13478/13863_nd175cp.rtf",
+      "sha256": "d3dfdaad30741506a52de4a6d3bd2da8bb73bcd298615f11b90eb5080e77ed42",
+      "bytes": 188933,
+      "content_type": "text/rtf"
+    }
+  ]
+}

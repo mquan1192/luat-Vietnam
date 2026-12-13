@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12496",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12496&classid=1",
+  "fetched_at": "2026-12-13T19:17:14.188256387Z",
+  "page_sha256": "4cb5dd145c3f1d70c7a5ffcf7dfecd700fdab3a81c44bb25b55cc9a54a2e50ab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Châu Thành, Trảng Bàng và điều chỉnh địa giới hành chính các huyện Dương Minh Châu, Tân Châu, tỉnh Tây Ninh"
+  },
+  "files": [
+    {
+      "name": "12820_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12820_nd21cp.rtf",
+      "path": "raw/vanban/12496/12820_nd21cp.rtf",
+      "sha256": "9b50b1c54c1a50b6a16a26af8838b7ce05ad2bedfa172527991aa887f0622847",
+      "bytes": 30701,
+      "content_type": "text/rtf"
+    }
+  ]
+}

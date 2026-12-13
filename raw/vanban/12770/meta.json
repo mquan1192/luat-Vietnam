@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12770",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12770&classid=1",
+  "fetched_at": "2026-12-13T19:13:42.953031693Z",
+  "page_sha256": "a99a9e05d3a498ee83bb0ba1430cffd3614c90387ed6f0fc3360b4d02a30f1af",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "113/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động"
+  },
+  "files": [
+    {
+      "name": "13104_nd113cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13104_nd113cp.rtf",
+      "path": "raw/vanban/12770/13104_nd113cp.rtf",
+      "sha256": "2d89672540e8e6790a2e39267adbf4ca59580ddd6514966207e258734a96c4db",
+      "bytes": 123256,
+      "content_type": "text/rtf"
+    }
+  ]
+}

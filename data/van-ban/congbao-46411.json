@@ -214,7 +214,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "VIÊN CHỨC THAM GIA GÓP VỐN, THAM GIA QUẢN LÝ, ĐIỀU HÀNH DOANH NGHIỆP"
+      "noi_dung": [
+        "VIẤN CHỨC THAM GIA GỂP VỐN, THAM GIA QUẢN Lí,",
+        "ĐIỀU HÀNH DOANH NGHIỆP"
+      ]
     },
     {
       "kind": "dieu",

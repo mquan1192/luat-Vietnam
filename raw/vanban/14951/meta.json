@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14951",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14951&classid=1",
+  "fetched_at": "2026-12-13T19:05:25.550255625Z",
+  "page_sha256": "1f7beff9f7e3960ebed5ace6f67a461869b4ac4af3e8f20a6c911836f214672d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "136/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "15452_nd136cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15452_nd136cp.rtf",
+      "path": "raw/vanban/14951/15452_nd136cp.rtf",
+      "sha256": "88e68c2ce6ea6d1505363db3aface57157303ee862aa497bdad6ee7ee3649844",
+      "bytes": 53589,
+      "content_type": "text/rtf"
+    }
+  ]
+}

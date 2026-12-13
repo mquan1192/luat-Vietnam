@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15371",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15371&classid=1",
+  "fetched_at": "2026-12-13T19:02:14.780737033Z",
+  "page_sha256": "6f01d1370651762772857b38932c608c04d7768806b423fa94bd8c0cffd19606",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "75/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục"
+  },
+  "files": [
+    {
+      "name": "15859_nd75cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15859_nd75cp.doc",
+      "path": "raw/vanban/15371/15859_nd75cp.doc",
+      "sha256": "cd284418f1b8fdf37296640997d1626f611e16bb0f38eb5aa60377ba1b7d00f5",
+      "bytes": 384000,
+      "content_type": "application/msword"
+    }
+  ]
+}

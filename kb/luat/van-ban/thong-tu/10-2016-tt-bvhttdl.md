@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T14:31:10.086591666+00:00
 
 ### Phần mở đầu
 
-BỘ VĂN HÓA, THẺ THAO VÀ DU LỊCH BỘ VĂN HÓA, THẺ THAO CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BỘ VĂN HỂA, THẺ THAO VÀ DU LỊCH BỘ VĂN HỂA, THẺ THAO CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 VÀ DU LỊCH Độc lập - Tự do - Hạnh phúc Số: 10/2016/TT-BVHTTDL Hà Nói, ngày 19 tháng 10 năm 2016 THÔNG TƯ Sửa đối một số điều của Thông tư số 01/2016/TT-BVHTTDL ngày 24 tháng 3 năm 2016 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định chỉ tiết thi hành một số điều của Nghị định số 79/2012/NĐ-CP ngày 05 tháng 10 năm 2012 của Chính phủ quy định về biểu diễn nghệ thuật, trình diễn thời trang: thi người đẹp và người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu và Nghị định số 15/2016/NĐ-CP ngày 15 tháng 3 năm 2016 của Chính phủ sửa đối, bỗ sung một số điều của Nghị định sô 79/2012/NĐ-CP Căn cứ Nghị định số 79/2012/NĐ-CP ngày 05 tháng 10 năm 2012 của Chính phủ quy định về biểu diễn nghệ thuật, trình diễn thời trang; thi người đẹp và người mẫu, lưu hành, kinh doanh bản ghỉ âm, ghi hình ca múa nhạc, sân khẩu;
 
@@ -159,7 +159,7 @@ biết và thực hiện công tác quản lý./.
 
 Nơi nhận: ĐẠI DIỆN THEO PHÁP LUẬT CỦA cán, CƠ QUAN, TỎ CHỨC THÔNG BÁO
 
-- Lưu: Văn thư. ñ l z (Ký, ghỉ rõ họ tên và đóng dáu) 76 CÔNG BÁO/Số 1211 + 1212/Ngày 28-11-2016 Mẫu số 09a: Giấy phép cho tổ chức, cá nhân nước ngoài biểu diễn nghệ thuật, trình diễn thời trang TÊN CƠ QUAN CỌNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CÁP GIÁY PHÉP Độc lập - Tự do - Hạnh phúc Số:....QĐ-... ..., #gày... thẳng... năm...
+- Lưu: Văn thư. ủ l z (Ký, ghỉ rừ họ tờn và đóng dỏu) 76 CỄNG BÁO/Số 1211 + 1212/Ngày 28-11-2016 Mẫu số 09a: Giấy phộp cho tổ chức, cỏ nhõn nước ngoài biểu diễn nghệ thuật, trỡnh diễn thời trang TẤN CƠ QUAN CỌNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM CÁP GIÁY PHẪP Độc lập - Tự do - Hạnh phỳc Số:....QĐ-... ..., #gày... thẳng... năm...
 
 GIẦY PHÉP
 

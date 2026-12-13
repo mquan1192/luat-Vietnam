@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12892",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12892&classid=1",
+  "fetched_at": "2026-12-13T19:13:49.548512632Z",
+  "page_sha256": "a8e05b1da6b6b71a62c9f658fcc591e6b475974135ae19bb7283f646725d12b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "110/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về công tác văn thư"
+  },
+  "files": [
+    {
+      "name": "13231_nd110cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13231_nd110cp.rtf",
+      "path": "raw/vanban/12892/13231_nd110cp.rtf",
+      "sha256": "13755eb399cce12781704224398b38d309c4a7d95ede90c85885066e67f744ab",
+      "bytes": 54819,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14367",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14367&classid=1",
+  "fetched_at": "2026-12-13T19:09:17.560495482Z",
+  "page_sha256": "3d90f5369bd6d19073d01120be7ce437be289fd999b45e0605d3b924ce9b4e6b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý dự án đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "14781_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14781_nd16cp.rtf",
+      "path": "raw/vanban/14367/14781_nd16cp.rtf",
+      "sha256": "3ebd7c887263abb885ff2ba7eefb8823b9b618e96050e1d27db00520c415d7fb",
+      "bytes": 371998,
+      "content_type": "text/rtf"
+    }
+  ]
+}

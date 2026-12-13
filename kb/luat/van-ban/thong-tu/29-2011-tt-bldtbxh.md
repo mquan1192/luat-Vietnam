@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T14:04:16.884167098+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
   - Điều 3. Mục đích đăng ký hoạt động dạy nghề
-- **Chương II. TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG DẠY NGHỀ**
+- **Chương II. TRÈNH TỰ, THỦ TỤC ĐĂNG Kí VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG DẠY NGHỀ**
   - Điều 4. Hồ sơ đăng ký hoạt động dạy nghề
   - Điều 5. Trình tự, thủ tục đăng ký và cấp giấy chứng nhận đăng ký hoạt động dạy nghề
   - Điều 6. Điều kiện cấp giấy chứng nhận đăng ký hoạt động dạy nghề
@@ -53,9 +53,9 @@ fetched_at: 2026-12-13T14:04:16.884167098+00:00
   - Điều 15. Trách nhiệm của cơ sở dạy nghề
   - Điều 16. Điều khoản thi hành
 - **Phần nhất. THỰC TRẠNG CHUNG VỀ CƠ SỞ VẬT CHẤT, THIẾT BỊ, CÁN BỘ QUẢN LÝ VÀ GIÁO VIÊN I. Cơ sở vật chất và thiết bị chung của trường**
-- **Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIÊN, CHƯƠNG TRÌNH, GIÁO TRÌNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chính I. Nghề:........; trình độ đào tạo:......(5)**
+- **Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIẤN, CHƯƠNG TRÈNH, GIÁO TRÈNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chớnh I. Nghề:........; trỡnh độ đào tạo:......(5)**
 - **Phần nhất. THỰC TRẠNG CHUNG VỀ CƠ SỞ VẬT CHẤT, THIẾT BỊ, CÁN BỘ QUẢN LÝ VÀ GIÁO VIÊN I. Cơ sở vật chất và thiết bị chung của trường**
-- **Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIÊN, CHƯƠNG TRÌNH, GIÁO TRÌNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chính I. Nghề:........; trình độ đào tạo:......(6)**
+- **Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIẤN, CHƯƠNG TRÈNH, GIÁO TRÈNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chớnh I. Nghề:........; trỡnh độ đào tạo:......(6)**
 
 ## Toàn văn
 
@@ -103,7 +103,7 @@ _29/2011/TT-BLĐTBXH · Chương I_
 
 Đăng ký hoạt động dạy nghề nhằm tăng cường công tác quản lý chất lượng dạy nghề, đảm bảo cho hoạt động dạy nghề được thực hiện theo đúng quy định của pháp luật.
 
-### Chương II. TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG DẠY NGHỀ
+### Chương II. TRÈNH TỰ, THỦ TỤC ĐĂNG Kí VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG DẠY NGHỀ
 
 ##### Điều 4. Hồ sơ đăng ký hoạt động dạy nghề
 
@@ -457,7 +457,7 @@ Thực trạng về các điều kiện đảm bảo cho hoạt động dạy ng
 
 (Có hồ sơ minh chứng kèm theo) (4) Môn học được phân công giảng dạy
 
-### Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIÊN, CHƯƠNG TRÌNH, GIÁO TRÌNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chính I. Nghề:........; trình độ đào tạo:......(5)
+### Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIẤN, CHƯƠNG TRÈNH, GIÁO TRÈNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chớnh I. Nghề:........; trỡnh độ đào tạo:......(5)
 
 1. Cơ sở vật chất, thiết bị dạy nghề 1.1. Cơ sở vật chất (6)
 
@@ -589,7 +589,7 @@ Thực trạng về các điều kiện đảm bảo cho hoạt động dạy ng
 
 - Các ngành, nghề đào tạo (cho tất cả các hệ)
 
-### Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIÊN, CHƯƠNG TRÌNH, GIÁO TRÌNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chính I. Nghề:........; trình độ đào tạo:......(6)
+### Phần hai. THỰC TRẠNG CƠ SỞ VẬT CHẤT, THIẾT BỊ, GIÁO VIẤN, CHƯƠNG TRÈNH, GIÁO TRÈNH, TÀI LIỆU DẠY NGHỀ ĐỐI VỚI TỪNG NGHỀ ĐÀO TẠO A. Tại trụ sở chớnh I. Nghề:........; trỡnh độ đào tạo:......(6)
 
 1. Cơ sở vật chất, thiết bị dạy nghề 1.1. Cơ sở vật chất (7)
 
@@ -669,7 +669,7 @@ hợp đồng thỉnh giảng (đối với giáo viên thỉnh giảng);
 
 (12) Quyền hạn, chức vụ của người ký;
 
-Phụ lục 4 MẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG DẠY NGHỀ (Ban hành kèm theo Thông tư số 29/2011/TT-BLĐTBXH ngày 24 tháng 10 năm 2011 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN CẤP GIẤY(2)
+Phụ lục 4 MẪU GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG DẠY NGHỀ (Ban hành kốm theo Thụng tư số 29/2011/TT-BLĐTBXH ngày 24 thỏng 10 năm 2011 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN CẤP GIẤY(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -867,7 +867,7 @@ Mỗi giáo viên phải có các minh chứng sau (bản photo không cần cô
 
 (10). Quyền hạn, chức vụ của người ký;
 
-Phụ lục 7 MẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ BỔ SUNG HOẠT ĐỘNG DẠY NGHỀ (Ban hành kèm theo Thông tư số 29/2011/TT-BLĐTBXH ngày 24 tháng 10 năm 2011 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN CẤP GIẤY(2)
+Phụ lục 7 MẪU GIẤY CHỨNG NHẬN ĐĂNG Kí BỔ SUNG HOẠT ĐỘNG DẠY NGHỀ (Ban hành kốm theo Thụng tư số 29/2011/TT-BLĐTBXH ngày 24 thỏng 10 năm 2011 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN CẤP GIẤY(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

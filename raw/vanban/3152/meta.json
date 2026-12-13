@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3152",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3152&classid=1",
+  "fetched_at": "2026-12-13T19:33:43.580481918Z",
+  "page_sha256": "8f7e22a3ff28378353251d4a62ffd7eedcedc5c2c900cef25114d4b187c50041",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "38/CP",
+    "Trích yếu": "Nghị định quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động"
+  },
+  "files": [
+    {
+      "name": "3152_nd38cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3152_nd38cp.rtf",
+      "path": "raw/vanban/3152/3152_nd38cp.rtf",
+      "sha256": "dad3c8a28601c6be4e0816f37ca50ffd732d643194d10bbb2ec22bb515cb369c",
+      "bytes": 43048,
+      "content_type": "text/rtf"
+    }
+  ]
+}

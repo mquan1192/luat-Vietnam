@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T14:53:53.690083590+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -692,7 +692,7 @@ Căn cứ vào kết quả đánh giá của Hội đồng và việc chỉnh s�
 
 KẾT QUẢ ĐÁNH GIÁ CỦA HỘI ĐỒNG TƯ VẤN XÁC ĐỊNH NHIỆM VỤ KHCN
 
-(Kèm theo Biên bản) TT Tên đề xuất đặt hàng Kết quả đánh giá của hội đồng Đề nghị thực hiện Hình thức thực hiện Ghi chú Thông tư số 45/2016/TT-BTTTT Mẫu PL4-ĐĐKNV CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐĂNG KÝ CHỦ TRÌ THỰC HIỆN NHIỆM VỤ KHCN CẤP BỘ Kính gửi: Bộ Thông tin và Truyền thông (Vụ Khoa học và Công nghệ) Căn cứ thông báo của Bộ Thông tin và Truyền thông về việc tuyển chọn/giao trực tiếp tổ chức, cá nhân chủ trì thực hiện nhiệm vụ KHCN cấp Bộ năm 20..., chúng tôi:
+(Kốm theo Biờn bản) TT Tờn đề xuất đặt hàng Kết quả đánh giỏ của hội đồng Đề nghị thực hiện Hỡnh thức thực hiện Ghi chỳ Thụng tư số 45/2016/TT-BTTTT Mẫu PL4-ĐĐKNV CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐĂNG Kí CHỦ TRÈ THỰC HIỆN NHIỆM VỤ KHCN CẤP BỘ Kớnh gửi: Bộ Thụng tin và Truyền thụng (Vụ Khoa học và Cụng nghệ) Căn cứ thụng bỏo của Bộ Thụng tin và Truyền thụng về việc tuyển chọn/giao trực tiếp tổ chức, cỏ nhõn chủ trỡ thực hiện nhiệm vụ KHCN cấp Bộ năm 20..., chỳng tụi:
 
 a) (Tên, địa chỉ của tổ chức đăng ký tuyển chọn/giao trực tiếp làm cơ quan chủ trì nhiệm vụ);
 
@@ -720,7 +720,7 @@ CÁ NHÂN
 
 TỔ CHỨC
 
-(Đăng ký chủ trì nhiệm vụ) (Họ tên, chữ ký, đóng dấu) Thông tư số 45/2016/TT-BTTTT Mẫu PL5-LLKHTC TÓM TẮT HOẠT ĐỘNG KHCN CỦA TỔ CHỨC ĐĂNG KÝ CHỦ TRÌ NHIỆM VỤ KHCN CẤP BỘ
+(Đăng ký chủ trỡ nhiệm vụ) (Họ tờn, chữ ký, đóng dấu) Thụng tư số 45/2016/TT-BTTTT Mẫu PL5-LLKHTC TỂM TẮT HOẠT ĐỘNG KHCN CỦA TỔ CHỨC ĐĂNG Kí CHỦ TRÈ NHIỆM VỤ KHCN CẤP BỘ
 
 1. Tên tổ chức:
 
@@ -758,7 +758,7 @@ Nguồn vốn khác:..................... triệu đồng (văn bản chứng mi
 
 THỦ TRƯỞNG TỔ CHỨC ĐĂNG KÝ CHỦ TRÌ NHIỆM VỤ KHCN
 
-(Họ, tên và chữ ký của người lãnh đạo tổ chức, đóng dấu) Thông tư số 45/2016/TT-BTTTT Mẫu PL6-LLKHTC THUYẾT MINH NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ CẤP BỘ 20.4 Sản phẩm dự kiến đăng ký bảo hộ quyền sở hữu công nghiệp lạc, Công lao động trực tiếp (khoa học, phổ thông) Thông tư số 45/2016/TT-BTTTT Mẫu PL7-LLKHCN LÝ LỊCH KHOA HỌC CỦA CÁ NHÂN ĐĂNG KÝ CHỦ NHIỆM VÀ CÁC CÁ NHÂN ĐĂNG KÝ THAM GIA THỰC HIỆN NHIỆM VỤ KHCN Đăng ký Chủ nhiệm nhiệm vụ:
+(Họ, tờn và chữ ký của người lónh đạo tổ chức, đóng dấu) Thụng tư số 45/2016/TT-BTTTT Mẫu PL6-LLKHTC THUYẾT MINH NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ CẤP BỘ 20.4 Sản phẩm dự kiến đăng ký bảo hộ quyền sở hữu cụng nghiệp lạc, Cụng lao động trực tiếp (khoa học, phổ thụng) Thụng tư số 45/2016/TT-BTTTT Mẫu PL7-LLKHCN Lí LỊCH KHOA HỌC CỦA CÁ NHÂN ĐĂNG Kí CHỦ NHIỆM VÀ CÁC CÁ NHÂN ĐĂNG Kí THAM GIA THỰC HIỆN NHIỆM VỤ KHCN Đăng ký Chủ nhiệm nhiệm vụ:
 
 Đăng ký tham gia thực hiện nhiệm vụ:
 
@@ -862,7 +862,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..........., ngày..... tháng..... năm 20...
 
-BIÊN BẢN MỞ HỒ SƠ ĐĂNG KÝ TUYỂN CHỌN, GIAO TRỰC TIẾP TỔ CHỨC CHỦ TRÌ NHIỆM VỤ KHCN CẤP BỘ
+BIẤN BẢN MỞ HỒ SƠ ĐĂNG Kí TUYỂN CHỌN, GIAO TRỰC TIẾP TỔ CHỨC CHỦ TRÈ NHIỆM VỤ KHCN CẤP BỘ
 
 1. Tên nhiệm vụ KHCN:
 
@@ -1170,7 +1170,7 @@ Trường hợp nếu xét thấy nhiệm vụ chi phí không hợp lệ và/ho
 
 Hợp đồng này có giá trị kể từ ngày ký.
 
-Đại diện Bên A (Ký tên, đóng dấu) Đại diện Bên B (Ký tên, đóng dấu) Thông tư số 45/2016/TT-BTTTT Mẫu PL15-BCĐK BÁO CÁO ĐỊNH KỲ TÌNH HÌNH THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ CẤP BỘ Kính gửi: Bộ Thông tin và Truyền thông (Vụ Khoa học và Công nghệ) Tên nhiệm vụ:
+Đại diện Bờn A (Ký tờn, đóng dấu) Đại diện Bờn B (Ký tờn, đóng dấu) Thụng tư số 45/2016/TT-BTTTT Mẫu PL15-BCĐK BÁO CÁO ĐỊNH KỲ TÈNH HÈNH THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ CẤP BỘ Kớnh gửi: Bộ Thụng tin và Truyền thụng (Vụ Khoa học và Cụng nghệ) Tờn nhiệm vụ:
 
 Ngày báo cáo Kỳ:
 
@@ -1188,7 +1188,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..........., ngày..... tháng..... năm 20...
 
-BIÊN BẢN KIỂM TRA TÌNH HÌNH THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ CẤP BỘ
+BIẤN BẢN KIỂM TRA TÈNH HÈNH THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ CẤP BỘ
 
 1. Tên nhiệm vụ:
 
@@ -1630,7 +1630,7 @@ XÁC NHẬN CỦA ĐƠN VỊ CHỦ TRÌ NHIỆM VỤ
 
 CHỦ NHIỆM NHIỆM VỤ
 
-(Họ, tên và chữ ký) Thông tư số 45/2016/TT-BTTTT Mẫu PL23-CNKQ BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:
+(Họ, tờn và chữ ký) Thụng tư số 45/2016/TT-BTTTT Mẫu PL23-CNKQ BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Số:
 
 /QĐ-BTTTT
 

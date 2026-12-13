@@ -34,7 +34,7 @@ fetched_at: 2026-12-13T15:37:36.145074698+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -574,7 +574,7 @@ b) Quy trình kết thúc hoạt động lò đốt CTCN phải được thực 
 
 5.5. Cơ quan quản lý nhà nước về môi trường có trách nhiệm hướng dẫn, kiểm tra, giám sát việc thực hiện Quy chuẩn này./.
 
-Phụ lục 1 CÁCH TÍNH MỘT SỐ THÔNG SỐ KỸ THUẬT CỦA LÒ ĐỐT CHẤT THẢI CÔNG NGHIỆP (Kèm theo QCVN 30:2012/BTNMT - Quy chuẩn kỹ thuật quốc gia về lò đốt chất thải công nghiệp)
+Phụ lục 1 CÁCH TÍNH MỘT SỐ THỄNG SỐ KỸ THUẬT CỦA Lề ĐỐT CHẤT THẢI CỄNG NGHIỆP (Kốm theo QCVN 30:2012/BTNMT - Quy chuẩn kỹ thuật quốc gia về lũ đốt chất thải cụng nghiệp)
 
 1. Cách tính thể tích của vùng đốt sơ cấp Thể tích của vùng đốt sơ cấp được tính theo các công thức sau:
 

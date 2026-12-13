@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14827",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14827&classid=1",
+  "fetched_at": "2026-12-13T19:06:25.377297677Z",
+  "page_sha256": "e6643d985ca9b7aaed91c6e388f595af117faf5beab50ca07129c55f2c8ebdd3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "104/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Hà Giang và huyện Mèo Vạc, tỉnh Hà Giang"
+  },
+  "files": [
+    {
+      "name": "15310_nd104cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15310_nd104cp.rtf",
+      "path": "raw/vanban/14827/15310_nd104cp.rtf",
+      "sha256": "922bdbb351041998676e0483fc3cdb4269cc07529d04abb8392a8a97caf8315b",
+      "bytes": 11582,
+      "content_type": "text/rtf"
+    }
+  ]
+}

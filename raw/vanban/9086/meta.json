@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9086",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9086&classid=1",
+  "fetched_at": "2026-12-13T19:30:11.931766277Z",
+  "page_sha256": "d0c2e5a1644fba36e66b8cfd26868fd41f5716008a5671dfeac9d4c965759e8f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2001",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2001/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 30/1998/NĐ-CP ngày 13 tháng 5 năm 1998 của Chính phủ quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "9224_nd26cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9224_nd26cp.rtf",
+      "path": "raw/vanban/9086/9224_nd26cp.rtf",
+      "sha256": "22ef97c2c060af99fb44874e1d7dc54af11f59eb7c762e49de52c2628e031976",
+      "bytes": 47145,
+      "content_type": "text/rtf"
+    }
+  ]
+}

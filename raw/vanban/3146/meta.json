@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3146",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3146&classid=1",
+  "fetched_at": "2026-12-13T19:34:02.054431673Z",
+  "page_sha256": "605e64a726eaa39d78a507a3a5a286fc44b351862943932c7f54a8dc9a7e0448",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/CP",
+    "Trích yếu": "Nghị định quy định việc xử phạt vi phạm hành chính trong lĩnh vực quản lý Nhà nước về hải quan"
+  },
+  "files": [
+    {
+      "name": "3146_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3146_nd16cp.rtf",
+      "path": "raw/vanban/3146/3146_nd16cp.rtf",
+      "sha256": "4d0c301fdce1520bda76100c4b6d4a8eed571781edb35b184417f57623beb906",
+      "bytes": 72164,
+      "content_type": "text/rtf"
+    }
+  ]
+}

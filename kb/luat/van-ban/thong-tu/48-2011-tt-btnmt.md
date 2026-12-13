@@ -220,7 +220,7 @@ Phụ lục 1 MẪU BÁO CÁO QUẢN LÝ MÔI TRƯỜNG (Ban hành kèm theo Th�
 
 ỦY BAN NHÂN DÂN TỈNH ...
 
-TÊN BAN QUẢN LÝ KKT/KCNC/KCN HOẶC CƠ QUAN QUẢN LÝ CCN
+TẤN BAN QUẢN Lí KKT/KCNC/KCN HOẶC CƠ QUAN QUẢN Lí CCN
 
 BÁO CÁO QUẢN LÝ MÔI TRƯỜNG
 
@@ -290,7 +290,7 @@ Tên KKT/KCNC/ KCN/CCN Năm thành lập Vị trí Diện tích (ha) Tỷ lệ l
 
 Phụ lục 2 MẪU BÁO CÁO KẾT QUẢ QUAN TRẮC MÔI TRƯỜNG (Ban hành kèm theo Thông tư số 48/2011/TT-BTNMT ngày 28 tháng 12 năm 2011 của Bộ Tài nguyên và Môi trường về sửa đổi, bổ sung một số điều Thông tư số 08/2009/TT-BTNMT ngày 15 tháng 7 năm 2009 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định quản lý và bảo vệ môi trường khu kinh tế, khu công nghệ cao, khu công nghiệp và cụm công nghiệp)
 
-TÊN BAN QUẢN LÝ KKT/KCNC/KCN HOẶC CƠ QUAN QUẢN LÝ CCN
+TẤN BAN QUẢN Lí KKT/KCNC/KCN HOẶC CƠ QUAN QUẢN Lí CCN
 
 Tên Chủ đầu tư xây dựng và kinh doanh kết cấu hạ tầng kỹ thuật
 

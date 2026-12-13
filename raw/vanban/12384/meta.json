@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12384",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12384&classid=1",
+  "fetched_at": "2026-12-13T19:19:06.810363390Z",
+  "page_sha256": "754247be0f91afd4bb1a279f4802610024bde808ab00ed8e87ccb0a518640522",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "143/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Khai thác và bảo vệ công trình thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "12705_nd143cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12705_nd143cp.rtf",
+      "path": "raw/vanban/12384/12705_nd143cp.rtf",
+      "sha256": "bbc7568257747fbb7c2ec9f3c9bd01ff82e40dd35649c041145c134f93237e2b",
+      "bytes": 117022,
+      "content_type": "text/rtf"
+    }
+  ]
+}

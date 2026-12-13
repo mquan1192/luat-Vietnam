@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14430",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14430&classid=1",
+  "fetched_at": "2026-12-13T19:08:24.748173084Z",
+  "page_sha256": "4dd40717c3eaa80c4303623076beb33352669a0c3934c84b1dfd4c10795862ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "39/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thành phố Vinh và các huyện Tân Kỳ, Quế Phong, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "14855_nd39cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14855_nd39cp.rtf",
+      "path": "raw/vanban/14430/14855_nd39cp.rtf",
+      "sha256": "4e46563a73444f9091efddf918fe12e6019d16072c5a13e1164cfdf088801a27",
+      "bytes": 12591,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -242,7 +242,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "KINH DOANH NHÀ Ở, CÔNG TRÌNH XÂY DỰNG CÓ SẴN"
+      "noi_dung": [
+        "KINH DOANH NHÀ Ở, CỄNG TRÈNH XÂY DỰNG Cể SẴN"
+      ]
     },
     {
       "kind": "dieu",
@@ -848,7 +850,7 @@
       "so": "VI",
       "tieu_de": "HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN",
       "noi_dung": [
-        ""
+        "ưưưư"
       ]
     },
     {

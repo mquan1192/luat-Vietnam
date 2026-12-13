@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2181",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2181&classid=1",
+  "fetched_at": "2026-12-13T19:35:35.242930381Z",
+  "page_sha256": "1063480716aa1d6fd8d23added27cd5527d99e373e9b863b37f5f144b55e7854",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1994",
+    "Người ký": "Trần Lum, Võ Văn Kiệt",
+    "Số, ký hiệu": "195/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về thời giờ làm việc, thời giờ nghỉ ngơi"
+  },
+  "files": [
+    {
+      "name": "2181_nd195cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2181_nd195cp.rtf",
+      "path": "raw/vanban/2181/2181_nd195cp.rtf",
+      "sha256": "38b4a28c3bcd10af97f479084a9608c28aa161b56bed98dc25312fecd790f2d4",
+      "bytes": 22816,
+      "content_type": "text/rtf"
+    }
+  ]
+}

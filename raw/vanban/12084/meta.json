@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12084",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12084&classid=1",
+  "fetched_at": "2026-12-13T19:21:00.539550347Z",
+  "page_sha256": "42ec2f0b7a5f879d00f7fa185468dc62a8d6178d44d194dd9c4540412e15e5fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "85/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "12398_nd85cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12398_nd85cp.rtf",
+      "path": "raw/vanban/12084/12398_nd85cp.rtf",
+      "sha256": "c516d03f3ce7d21747aaa9c017ca8737dd3a401a4c64bddafdbeeb2062cf741f",
+      "bytes": 27691,
+      "content_type": "text/rtf"
+    }
+  ]
+}

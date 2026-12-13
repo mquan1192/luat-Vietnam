@@ -200,7 +200,7 @@ SỔ THỐNG KÊ TAI NẠN LAO ĐỘNG NĂM.....
 
 Phụ lục I MẪU SỔ THỐNG KÊ TAI NẠN LAO ĐỘNG NĂM...
 
-Phụ lục II MẪU SỔ THỐNG KÊ TAI NẠN LAO ĐỘNG CỦA NGƯỜI LAO ĐỘNG LÀM VIỆC KHÔNG THEO HỢP ĐỒNG LAO ĐỘNG TRÊN ĐỊA BÀN XÃ/PHƯỜNG Nghề nghiệp6 Nơi cư trú Nơi xảy ra tai nạn Tình trạng nạn nhân (chết, bị thương) Yếu tố gây chấn thương7 Nguyên nhân gây tai nạn lao động8 Ghi theo danh mục nghề nghiệp do Thủ tướng Chính phủ ban hành, thống nhất ghi cấp 3.
+Phụ lục II MẪU SỔ THỐNG Kấ TAI NẠN LAO ĐỘNG CỦA NGƯỜI LAO ĐỘNG LÀM VIỆC KHỄNG THEO HỢP ĐỒNG LAO ĐỘNG TRẤN ĐỊA BÀN XÃ/PHƯỜNG Nghề nghiệp6 Nơi cư trỳ Nơi xảy ra tai nạn Tỡnh trạng nạn nhõn (chết, bị thương) Yếu tố gõy chấn thương7 Nguyờn nhõn gõy tai nạn lao động8 Ghi theo danh mục nghề nghiệp do Thủ tướng Chớnh phủ ban hành, thống nhất ghi cấp 3.
 
 Ghi theo danh mục các chấn thương để xác định loại tai nạn lao động nặng ban hành kèm theo Phụ lục II Nghị định số 39/2016/NĐ-CP.
 

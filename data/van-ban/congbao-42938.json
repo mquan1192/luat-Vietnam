@@ -5412,7 +5412,7 @@
     {
       "kind": "chuong",
       "so": "XXVIII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN",
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YẤU CẦU CỄNG NHẬN THUẬN TÈNH LY HỄN, THỎA THUẬN NUỄI CON, CHIA TÀI SẢN KHI LY HỄN",
       "vi_tri": "Phần thứ sáu"
     },
     {
@@ -5516,7 +5516,7 @@
     {
       "kind": "chuong",
       "so": "XXXI",
-      "tieu_de": "THỦ TỤC XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG",
+      "tieu_de": "THỦ TỤC XẪT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CỄNG",
       "vi_tri": "Phần thứ sáu"
     },
     {
@@ -5777,7 +5777,7 @@
     {
       "kind": "phan",
       "so": "bảy",
-      "tieu_de": "THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI"
+      "tieu_de": "THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI"
     },
     {
       "kind": "chuong",
@@ -5883,13 +5883,13 @@
     {
       "kind": "chuong",
       "so": "XXXVI",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI",
       "vi_tri": "Phần thứ bảy"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
       "vi_tri": "Phần thứ bảy > Chương XXXVI"
     },
     {
@@ -6073,7 +6073,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
       "vi_tri": "Phần thứ bảy > Chương XXXVI"
     },
     {
@@ -6113,8 +6113,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM",
-      "vi_tri": "Phần thứ bảy > Chương XXXVI"
+      "tieu_de": "THỦ TỤC YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
+      "vi_tri": "Phần thứ bảy > Chương XXXVI",
+      "noi_dung": [
+        "KHỄNG Cể YẤU CẦU THI HÀNH TẠI VIỆT NAM"
+      ]
     },
     {
       "kind": "dieu",
@@ -6164,7 +6167,7 @@
     {
       "kind": "chuong",
       "so": "XXXVII",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI",
       "vi_tri": "Phần thứ bảy"
     },
     {

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13168",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13168&classid=1",
+  "fetched_at": "2026-12-13T19:12:15.695403619Z",
+  "page_sha256": "d06bb3e4b4f78670ab5a0d0daeb4fc35ba02ccb4563112a4267f0bbc11ec77c1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "152/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều Nghị định số 164/2003/NĐ-CP ngày 22 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "13548_nd152cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13548_nd152cp.rtf",
+      "path": "raw/vanban/13168/13548_nd152cp.rtf",
+      "sha256": "a39cecf70db7eeb481292ac9e187d901f4b07c1f21d52da95e026c97dd797541",
+      "bytes": 20505,
+      "content_type": "text/rtf"
+    }
+  ]
+}

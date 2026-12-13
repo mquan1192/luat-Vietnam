@@ -1611,8 +1611,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ",
-      "vi_tri": "Phần thứ BA > Chương VIII"
+      "vi_tri": "Phần thứ BA > Chương VIII",
+      "noi_dung": [
+        "THỦ TỤC XỬ Lí ĐƠN ĐĂNG Kí SỞ HỮU CỄNG NGHIỆP",
+        "VÀ CẤP VĂN BẰNG BẢO HỘ"
+      ]
     },
     {
       "kind": "dieu",

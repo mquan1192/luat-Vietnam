@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11207",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11207&classid=1",
+  "fetched_at": "2026-12-13T19:25:11.755649931Z",
+  "page_sha256": "a1e3010bf16b14550c4bd6b667b2d68643282db5a3337088587febb8ec7a6c9e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "93/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 196/CP ngày 31 tháng 12 năm 1994 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều cuả Bộ Luật Lao động về thoả ước lao động tập thể"
+  },
+  "files": [
+    {
+      "name": "11471_nd93cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11471_nd93cp.rtf",
+      "path": "raw/vanban/11207/11471_nd93cp.rtf",
+      "sha256": "6bc7b627fbc954b825fa0de97b66dab9bc3b27f15c0fad68906f730e9b54c8da",
+      "bytes": 52386,
+      "content_type": "text/rtf"
+    }
+  ]
+}

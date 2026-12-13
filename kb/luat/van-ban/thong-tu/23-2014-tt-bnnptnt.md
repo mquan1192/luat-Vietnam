@@ -35,7 +35,7 @@ fetched_at: 2026-12-13T14:52:29.603694985+00:00
 - **Chương I. QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
-- **Chương II. KIỂM TRA ĐIỀU KIỆN, CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUÔI VÀ XÁC NHẬN ĐĂNG KÝ NUÔI CÁ TRA THƯƠNG PHẨM**
+- **Chương II. KIỂM TRA ĐIỀU KIỆN, CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUỄI VÀ XÁC NHẬN ĐĂNG Kí NUỄI CÁ TRA THƯƠNG PHẨM**
   - Điều 3. Cấp mã số nhận diện cơ sở nuôi và xác nhận đăng ký nuôi cá Tra thương phẩm
   - Điều 4. Kiểm tra điều kiện cơ sở nuôi cá Tra thương phẩm
 - **Chương III. KIỂM TRA ĐIỀU KIỆN CƠ SỞ, CHẤT LƯỢNG, AN TOÀN THỰC PHẨM TRONG CHẾ BIẾN, XUẤT KHẨU CÁ TRA**
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T14:52:29.603694985+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -87,7 +87,7 @@ _23/2014/TT-BNNPTNT · Chương I_
 
 Thông tư này áp dụng đối với tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài hoạt động có liên quan đến nuôi, chế biến, xuất khẩu cá Tra trên lãnh thổ Việt Nam.
 
-### Chương II. KIỂM TRA ĐIỀU KIỆN, CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUÔI VÀ XÁC NHẬN ĐĂNG KÝ NUÔI CÁ TRA THƯƠNG PHẨM
+### Chương II. KIỂM TRA ĐIỀU KIỆN, CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUỄI VÀ XÁC NHẬN ĐĂNG Kí NUỄI CÁ TRA THƯƠNG PHẨM
 
 ##### Điều 3. Cấp mã số nhận diện cơ sở nuôi và xác nhận đăng ký nuôi cá Tra thương phẩm
 
@@ -389,7 +389,7 @@ STT
 
 Tên đơn vị hành chính Tỉnh Quảng Nam Tỉnh Quảng Ngãi Tỉnh Bình Định Tỉnh Phú Yên Tỉnh Khánh Hòa Tỉnh Ninh Thuận Tỉnh Bình Thuận Tỉnh Kon Tum Tỉnh Gia Lai Tỉnh Đăk Lăk Tỉnh Đăk Nông Tỉnh Lâm Đồng Tỉnh Bình Phước Tỉnh Tây Ninh Tỉnh Bình Dương Tỉnh Đồng Nai Tỉnh Bà Rịa - Vũng Tàu TP. Hồ Chí Minh Tỉnh Long An Tỉnh Tiền Giang Tỉnh Bến Tre Tỉnh Trà Vinh Tỉnh Vĩnh Long Tỉnh Đồng Tháp Tỉnh An Giang Tỉnh Kiên Giang Thành phố Cần Thơ Tỉnh Hậu Giang Tỉnh Sóc Trăng Tỉnh Bạc Liêu Tỉnh Cà Mau Mã số
 
-Phụ lục 2 Mẫu Giấy đăng ký cấp mã số nhận diện cơ sở nuôi cá Tra thương phẩm (Ban hành kèm theo Thông tư số 23/2014/TT-BNNPTNT ngày 29/7/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY ĐĂNG KÝ CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUÔI CÁ TRA THƯƠNG PHẨM Kính gửi1: ........................................................
+Phụ lục 2 Mẫu Giấy đăng ký cấp mó số nhận diện cơ sở nuụi cỏ Tra thương phẩm (Ban hành kốm theo Thụng tư số 23/2014/TT-BNNPTNT ngày 29/7/2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc GIẤY ĐĂNG Kí CẤP MÃ SỐ NHẬN DIỆN CƠ SỞ NUỄI CÁ TRA THƯƠNG PHẨM Kớnh gửi1: ........................................................
 
 Họ, tên chủ cơ sở:.................................................................................................
 
@@ -415,7 +415,7 @@ Ghi rõ vị trí, địa điểm ao nuôi theo sơ đồ ao nuôi.
 
 Ghi cụ thể đến ấp, thôn, xã, huyện.
 
-Phụ lục 3 Mẫu Giấy đăng ký nuôi cá Tra thương phẩm (Ban hành kèm theo Thông tư số 23/2014/TT-BNNPTNT ngày 29/7/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY ĐĂNG KÝ NUÔI CÁ TRA THƯƠNG PHẨM Kính gửi4: ........................................................
+Phụ lục 3 Mẫu Giấy đăng ký nuụi cỏ Tra thương phẩm (Ban hành kốm theo Thụng tư số 23/2014/TT-BNNPTNT ngày 29/7/2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc GIẤY ĐĂNG Kí NUỄI CÁ TRA THƯƠNG PHẨM Kớnh gửi4: ........................................................
 
 Họ, tên chủ cơ sở:.................................................................................................
 
@@ -455,7 +455,7 @@ Do Cơ quan quản lý nuôi trồng thủy sản ghi để theo dõi, quản l�
 
 Phụ lục 4 Mẫu Giấy Chứng nhận mã số nhận diện cơ sở nuôi cá Tra (Ban hành kèm theo Thông tư số 23/2014/TT-BNNPTNT ngày 29/7/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
 
-SỞ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN......
+SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN......
 
 CHI CỤC...........................
 

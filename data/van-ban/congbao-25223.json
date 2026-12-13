@@ -152,8 +152,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐỐI VỚI NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ, CHỦ ĐẦU TƯ HOẶC CHỦ SỞ HỮU, NGƯỜI QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH",
-      "vi_tri": "Chương II"
+      "tieu_de": "ĐỐI VỚI NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ, CHỦ ĐẦU TƯ",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "HOẶC CHỦ SỞ HỮU, NGƯỜI QUẢN Lí, SỬ DỤNG CỄNG TRÈNH"
+      ]
     },
     {
       "kind": "dieu",
@@ -1253,8 +1256,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ QUẢN LÝ CÔNG TRÌNH NGẦM VÀ SỬ DỤNG CHUNG CƠ SỞ HẠ TẦNG KỸ THUẬT ĐÔ THỊ",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "VI PHẠM QUY ĐỊNH VỀ QUẢN Lí CỄNG TRÈNH NGẦM",
+        "VÀ SỬ DỤNG CHUNG CƠ SỞ HẠ TẦNG KỸ THUẬT ĐÔ THỊ"
+      ]
     },
     {
       "kind": "dieu",

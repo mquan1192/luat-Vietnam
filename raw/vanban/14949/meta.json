@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14949",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14949&classid=1",
+  "fetched_at": "2026-12-13T19:05:30.116223824Z",
+  "page_sha256": "bee55ec67cfd32eb298fb5ac26e88f799b3e38003e1076672d69af5f6ed8bb0d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "134/2005/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế quản lý vay và trả nợ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "15450_nd134cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15450_nd134cp.rtf",
+      "path": "raw/vanban/14949/15450_nd134cp.rtf",
+      "sha256": "1bdfc56b2e4d70e704f917dcb58a04e3caaeacdf5b906fc99015f4a3450ec9f1",
+      "bytes": 197684,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -154,7 +154,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN LÝ DỰ ÁN ĐẦU TƯ ỨNG DỤNG CÔNG NGHỆ THÔNG TIN SỬ DỤNG VỐN NGÂN SÁCH NHÀ NƯỚC CHI CHO ĐẦU TƯ CÔNG"
+      "noi_dung": [
+        "QUẢN Lí DỰ ÁN ĐẦU TƯ ỨNG DỤNG CỄNG NGHỆ THỄNG TIN SỬ DỤNG VỐN NGÂN SÁCH NHÀ NƯỚC CHI CHO ĐẦU TƯ CỄNG"
+      ]
     },
     {
       "kind": "muc",
@@ -731,7 +733,11 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢN LÝ HOẠT ĐỘNG ỨNG DỤNG CÔNG NGHỆ THÔNG TIN SỬ DỤNG KINH PHÍ CHI THƯỜNG XUYÊN NGUỒN VỐN NGÂN SÁCH NHÀ NƯỚC"
+      "noi_dung": [
+        "QUẢN Lí HOẠT ĐỘNG ỨNG DỤNG CỄNG NGHỆ THỄNG TIN",
+        "SỬ DỤNG KINH PHÍ CHI THƯỜNG XUYÊN NGUỒN VỐN",
+        "NGÂN SÁCH NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",
@@ -1210,7 +1216,7 @@
         "11. Hình thức quản lý dự án:",
         "12. Thời gian thực hiện dự án:",
         "13. Các nội dung khác:",
-        "II. Ý KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC CÓ LIÊN QUAN",
+        "II. í KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC Cể LIẤN QUAN",
         "Tổng hợp ý kiến của các cơ quan, tổ chức, cá nhân, chuyên gia phối hợp thẩm định.",
         "III. Ý KIẾN THẨM ĐỊNH",
         "Trình bày ý kiến thẩm định theo quy định về các nội dung thẩm định dự án.",
@@ -1352,7 +1358,7 @@
         "4. Quá trình tổ chức thẩm định:",
         "Phần thứ hai",
         "Ý KIẾN THẨM ĐỊNH",
-        "I. MÔ TẢ THÔNG TIN CHUNG VÀ ĐỀ XUẤT CỦA HỘI ĐỒNG/CƠ QUAN THẨM ĐỊNH KẾ HOẠCH THUÊ DỊCH VỤ CÔNG NGHỆ THÔNG TIN",
+        "I. Mễ TẢ THỄNG TIN CHUNG VÀ ĐỀ XUẤT CỦA HỘI ĐỒNG/CƠ QUAN THẨM ĐỊNH KẾ HOẠCH THUẤ DỊCH VỤ CỄNG NGHỆ THỄNG TIN",
         "1. Tên hoạt động thuê dịch vụ công nghệ thông tin:",
         "2. Chủ trì thuê dịch vụ công nghệ thông tin:",
         "3. Tổ chức tư vấn lập kế hoạch thuê dịch vụ công nghệ thông tin (nếu có):",

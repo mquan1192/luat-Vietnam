@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:50:16.634259509+00:00
 - **Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM, GHI HÌNH VÀ CÁC THIẾT BỊ CÔNG NGHỆ KHÁC**
   - Điều 25. Quảng cáo trên các sản phẩm in
   - Điều 26. Quảng cáo trong bản ghi âm, ghi hình
-- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG**
+- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÈNH CHUYẤN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG**
   - Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
   - Điều 28. Quảng cáo trên màn hình chuyên quảng cáo
   - Điều 29. Hồ sơ thông báo sản phẩm quảng cáo trên bảng quảng cáo, băng-rôn
@@ -602,7 +602,7 @@ _04/VBHN-VPQH · Chương III > Mục 3_
 
 Thời lượng quảng cáo trong bản ghi âm, ghi hình chương trình văn hoá, nghệ thuật, điện ảnh, bản ghi âm, ghi hình có nội dung thay sách hoặc minh họa cho sách không được vượt quá 5% tổng thời lượng nội dung chương trình.
 
-#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG
+#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÈNH CHUYẤN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG
 
 ##### Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
 

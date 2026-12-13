@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11193",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11193&classid=1",
+  "fetched_at": "2026-12-13T19:25:09.555708341Z",
+  "page_sha256": "96b0b78595607a64b8f422e0ab0330b6f0053a827231d81d72a10b1c8ad7794f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "94/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Dân số, Gia đình và Trẻ em"
+  },
+  "files": [
+    {
+      "name": "11457_nd94cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11457_nd94cp.rtf",
+      "path": "raw/vanban/11193/11457_nd94cp.rtf",
+      "sha256": "505063b916737de597563f31712a591d890b7b8235c8ee8e7df81cff5a3b4dc2",
+      "bytes": 19822,
+      "content_type": "text/rtf"
+    }
+  ]
+}

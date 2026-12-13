@@ -102,13 +102,18 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN LÝ CÁT, SỎI LÒNG SÔNG"
+      "noi_dung": [
+        "QUẢN Lí CÁT, SỎI LỀNG SỄNG"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NỘI DUNG QUẢN LÝ CÁT, SỎI LÒNG SÔNG TRONG QUY HOẠCH VÙNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "NỘI DUNG QUẢN Lí CÁT, SỎI LỀNG SỄNG",
+        "TRONG QUY HOẠCH VÙNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -145,8 +150,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THĂM DÒ, KHAI THÁC CÁT, SỎI LÒNG SÔNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "THĂM Dề, KHAI THÁC CÁT, SỎI LỀNG SỄNG"
+      ]
     },
     {
       "kind": "dieu",

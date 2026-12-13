@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3153",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3153&classid=1",
+  "fetched_at": "2026-12-13T19:32:33.706595840Z",
+  "page_sha256": "48f9fb93a0de9813a40c55724330edf9a79bc6c384ac1696c0b65607b7303478",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/07/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "40/CP",
+    "Trích yếu": "Nghị định về đảm bảo trật tự, an toàn giao thông đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "3153_nd40cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3153_nd40cp.rtf",
+      "path": "raw/vanban/3153/3153_nd40cp.rtf",
+      "sha256": "2895ebcdcf94888dea57eb684b7b36af4e297b59cc1f8ceb2bdae3279bffcc3b",
+      "bytes": 205680,
+      "content_type": "text/rtf"
+    }
+  ]
+}

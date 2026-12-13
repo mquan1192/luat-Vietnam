@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13118",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13118&classid=1",
+  "fetched_at": "2026-12-13T19:17:58.523777587Z",
+  "page_sha256": "1578ceadb11ab108b1e50c41b661700ad06143fac564216735b78a1c1f4a4f28",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "01/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính huyện Sìn Hồ và huyện Mường Tè, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "13496_nd1cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13496_nd1cp.rtf",
+      "path": "raw/vanban/13118/13496_nd1cp.rtf",
+      "sha256": "9bca08c274d6a128a54a81de777e333b1b41b4217453ad61200bce6b67cfb1a6",
+      "bytes": 17840,
+      "content_type": "text/rtf"
+    }
+  ]
+}

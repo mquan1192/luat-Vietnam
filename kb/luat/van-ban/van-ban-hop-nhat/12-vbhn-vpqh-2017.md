@@ -121,8 +121,8 @@ fetched_at: 2026-12-13T06:03:59.777544101+00:00
   - Điều 70. Điều kiện áp dụng kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh tại Việt Nam
   - Điều 71. Thẩm quyền cho phép áp dụng kỹ thuật, phương pháp mới
   - Điều 72. Hồ sơ, thủ tục cho phép cơ sở khám bệnh, chữa bệnh áp dụng kỹ thuật, phương pháp mới
-- **Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH**
-- **Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH**
+- **Chương VII. SAI SỂT CHUYẤN MỄN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH**
+- **Mục 1. SAI SỂT CHUYẤN MỄN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 73. Xác định người hành nghề có sai sót hoặc không có sai sót chuyên môn kỹ thuật
   - Điều 74. Thành lập hội đồng chuyên môn
   - Điều 75. Thành phần, nguyên tắc hoạt động và nhiệm vụ của hội đồng chuyên môn
@@ -1338,9 +1338,9 @@ e) Chậm nhất 05 ngày làm việc, kể từ ngày nhận được biên b�
 
 3. Bộ trưởng Bộ Y tế quy định chi tiết điều kiện, thủ tục cho phép áp dụng kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh.
 
-### Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH
+### Chương VII. SAI SỂT CHUYẤN MỄN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH
 
-#### Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH
+#### Mục 1. SAI SỂT CHUYẤN MỄN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 73. Xác định người hành nghề có sai sót hoặc không có sai sót chuyên môn kỹ thuật
 

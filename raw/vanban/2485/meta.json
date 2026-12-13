@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2485",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2485&classid=1",
+  "fetched_at": "2026-12-13T19:38:28.669868917Z",
+  "page_sha256": "63139ab1bbc176df15e82e03e4d0ec45b35588de9b6c9f8c96a7447022ea9d60",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "389/TTg",
+    "Trích yếu": "Nghị định Quy định việc cấp hộ chiếu"
+  },
+  "files": [
+    {
+      "name": "2485_nd389cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2485_nd389cp.rtf",
+      "path": "raw/vanban/2485/2485_nd389cp.rtf",
+      "sha256": "7c2af91e3799f87f99becfb94b14994fef9d39bebe3838b6f9054f64330621db",
+      "bytes": 12311,
+      "content_type": "text/rtf"
+    }
+  ]
+}

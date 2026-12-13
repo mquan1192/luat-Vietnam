@@ -893,7 +893,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIẤY PHÉP HOẠT ĐỘNG KHÁM BỆNH, CHỮA BỆNH",
+      "tieu_de": "GIẤY PHẪP HOẠT ĐỘNG KHÁM BẬ́NH, CHỮA BẬ́NH",
       "vi_tri": "Chương IV"
     },
     {
@@ -1598,7 +1598,9 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH"
+      "noi_dung": [
+        "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHỄNG Vè MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYẤN MỄN VỀ KHÁM BỆNH, CHỮA BỆNH"
+      ]
     },
     {
       "kind": "muc",
@@ -1800,7 +1802,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT"
+      "tieu_de": "SAI SỂT CHUYẤN MỄN KỸ THUẬT"
     },
     {
       "kind": "dieu",

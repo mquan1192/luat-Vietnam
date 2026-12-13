@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3132",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3132&classid=1",
+  "fetched_at": "2026-12-13T19:32:48.009239976Z",
+  "page_sha256": "f75c4632097b6d14a0203f7e54520526fa2e5f65ff7173ad5aa1c2f4c4d4e013",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/02/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "08/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Xi măng Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3132_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3132_nd8cp.rtf",
+      "path": "raw/vanban/3132/3132_nd8cp.rtf",
+      "sha256": "9651e502beb86846c1f4b7bdc34a8c793e008314b489c8a5e1febb1957caacc7",
+      "bytes": 110863,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14845",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14845&classid=1",
+  "fetched_at": "2026-12-13T19:06:09.800558702Z",
+  "page_sha256": "32fd0f8433ed6ce675441d367ed471cd0c9693688660958f4ac593174ec77adb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "111/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xuất bản"
+  },
+  "files": [
+    {
+      "name": "15337_nd111cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15337_nd111cp.rtf",
+      "path": "raw/vanban/14845/15337_nd111cp.rtf",
+      "sha256": "38784ddf6add8e28fc17d9f01b1c8c5b1b4710601c3037f3be046959b37b75c7",
+      "bytes": 134256,
+      "content_type": "text/rtf"
+    }
+  ]
+}

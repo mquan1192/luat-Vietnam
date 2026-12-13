@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:45:12.798055261+00:00
 - **Mục 1. NHỮNG QUY ĐỊNH CHUNG**
 - **Mục 2. CHÁNH ÁN, PHÓ CHÁNH ÁN TÒA ÁN NHÂN DÂN**
 - **Mục 3. THẨM PHÁN**
-- **Mục 4. THẨM TRA VIÊN TÒA ÁN, THƯ KÝ TÒA ÁN**
+- **Mục 4**
 - **Chương VI. HỘI THẨM**
 - **Chương VII. TỔ CHỨC XÉT XỬ**
 - **Chương VIII. BẢO ĐẢM HOẠT ĐỘNG CỦA TÒA ÁN NHÂN DÂN**
@@ -1597,7 +1597,9 @@ d) Có hành vi vi phạm pháp luật khác.
 
 2. Chánh án Tòa án nhân dân tối cao giải quyết các khiếu nại liên quan đến việc điều động, luân chuyển, biệt phái Thẩm phán Tòa án nhân dân theo quy định của pháp luật.
 
-#### Mục 4. THẨM TRA VIÊN TÒA ÁN, THƯ KÝ TÒA ÁN
+#### Mục 4
+
+THẨM TRA VIẤN TỀA ÁN, THƯ Kí TỀA ÁN
 
 Điều 111. Thẩm tra viên Tòa án
 

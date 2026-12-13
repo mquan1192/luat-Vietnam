@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12507",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12507&classid=1",
+  "fetched_at": "2026-12-13T19:17:09.480834380Z",
+  "page_sha256": "9b8a42533b9b52dc09b574c6131d0a68c9b72b68c9a64840dfb3820dd2c84827",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định niên hạn sử dụng của ô tô tải và ô tô chở người"
+  },
+  "files": [
+    {
+      "name": "12831_nd23cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12831_nd23cp.rtf",
+      "path": "raw/vanban/12507/12831_nd23cp.rtf",
+      "sha256": "9af3a3058fb8eb72194374bc0abb95e8d73c1c5bce43cb1b06a8a9de0b66770f",
+      "bytes": 18461,
+      "content_type": "text/rtf"
+    }
+  ]
+}

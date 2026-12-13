@@ -107,7 +107,7 @@ fetched_at: 2026-12-13T05:53:03.016603478+00:00
   - Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
   - Điều 65. Quản lý, sử dụng tài sản đặc biệt, tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân
   - Điều 66. Quản lý, sử dụng tài sản phục vụ công tác quản lý tại đơn vị lực lượng vũ trang nhân dân
-- **Mục 6. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC**
+- **Mục 6**
   - Điều 67. Quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam
   - Điều 68. Quản lý, sử dụng tài sản công tại tổ chức chính trị - xã hội
   - Điều 69. Quản lý, sử dụng tài sản công tại tổ chức chính trị xã hội - nghề nghiệp
@@ -1547,7 +1547,9 @@ _37/VBHN-VPQH · Chương III > Mục 5_
 
 2. Trước khi sử dụng tài sản phục vụ công tác quản lý, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định đưa vào biên chế tài sản; khi không còn sử dụng tài sản phục vụ công tác quản lý, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định hoặc phân cấp thẩm quyền quyết định loại khỏi biên chế tài sản.
 
-#### Mục 6. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC
+#### Mục 6
+
+CHẾ ĐỘ QUẢN Lí, SỬ DỤNG TÀI SẢN CỄNG TẠI CÁC Tễ̉ CHỨC
 
 ##### Điều 67. Quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam
 

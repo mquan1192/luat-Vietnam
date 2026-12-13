@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9035&classid=1",
+  "fetched_at": "2026-12-13T19:30:14.137413776Z",
+  "page_sha256": "5b0090acbf85af4183c7f7754b316484a6df970c0a2545ae4b4b1f7d04a5ab48",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/2001/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế thành lập và hoạt động của cơ sở bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "9173_nd25cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9173_nd25cp.rtf",
+      "path": "raw/vanban/9035/9173_nd25cp.rtf",
+      "sha256": "dcacdb06d76ed9b4e30c0ba13768ea54a261f9bbb9a19baf200e6a05d074ab44",
+      "bytes": 71129,
+      "content_type": "text/rtf"
+    }
+  ]
+}

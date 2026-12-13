@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15270",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15270&classid=1",
+  "fetched_at": "2026-12-13T19:02:50.164273306Z",
+  "page_sha256": "4d6957d7d662b7fb319b9b9b3f82fca8c738cfce8a862ca7c0ea2bbe385b23ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "55/2006/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về tổ chức, nhiệm vụ, quyền hạn,trang thiết bị, trang phục, phù hiệu và công cụ hỗ trợ của lực lượng bảo vệ trên tàu hoả"
+  },
+  "files": [
+    {
+      "name": "15783_nd55cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15783_nd55cp.rtf",
+      "path": "raw/vanban/15270/15783_nd55cp.rtf",
+      "sha256": "a794d466ba788d509680ff62e17933d2187bea680d35659adc3af331cab1d82c",
+      "bytes": 153088,
+      "content_type": "text/rtf"
+    }
+  ]
+}

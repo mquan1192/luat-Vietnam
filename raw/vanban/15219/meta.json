@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15219",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15219&classid=1",
+  "fetched_at": "2026-12-13T19:03:12.557727139Z",
+  "page_sha256": "6d5ed4202161a8018d4b70436701a3c639d5f6b70a27ee9132fa3a2a54d77507",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "44/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc xử phạt vi phạm hành chính trong lĩnh vực giao thông vận tải đường sắt"
+  },
+  "files": [
+    {
+      "name": "15732_nd44cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15732_nd44cp.rtf",
+      "path": "raw/vanban/15219/15732_nd44cp.rtf",
+      "sha256": "e8d876bd68be3cc5bfb909e8a56ea787909f17a6c49c227abc8c2b9c508daba8",
+      "bytes": 421376,
+      "content_type": "text/rtf"
+    }
+  ]
+}

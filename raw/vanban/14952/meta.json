@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14952",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14952&classid=1",
+  "fetched_at": "2026-12-13T19:05:23.311191630Z",
+  "page_sha256": "fd76c21ea3cef80122c7aaad424923d36610c56592fdaf5972976016fc9e8736",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "137/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về phí bảo vệ môi trường đối với khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "15453_nd137cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15453_nd137cp.rtf",
+      "path": "raw/vanban/14952/15453_nd137cp.rtf",
+      "sha256": "db291d2e422bef7050d8b79e670a2518d7dc6db62f9cd46cf8516b299eb0da3d",
+      "bytes": 75275,
+      "content_type": "text/rtf"
+    }
+  ]
+}

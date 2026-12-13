@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13411",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13411&classid=1",
+  "fetched_at": "2026-12-13T19:11:51.319181725Z",
+  "page_sha256": "0c6598d8b7664d72baef45ad8a6fbc3b45baf823c8eb2c2c3e5960ffea9feda7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "163/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Vệ sinh an toàn thực phẩm"
+  },
+  "files": [
+    {
+      "name": "13794_nd163cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13794_nd163cp.rtf",
+      "path": "raw/vanban/13411/13794_nd163cp.rtf",
+      "sha256": "9674141c04331f395b381be72b93a2b2855f0bf728c8e7ecf8976f1c09cd83d6",
+      "bytes": 88490,
+      "content_type": "text/rtf"
+    }
+  ]
+}

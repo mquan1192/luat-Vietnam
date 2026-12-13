@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13639",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13639&classid=1",
+  "fetched_at": "2026-12-13T19:10:13.883546011Z",
+  "page_sha256": "45d9cf7bf75889e5de53e6052d279dbdcbb2a3916312ad71195f5d46dded3f1d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "206/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định quản lý lao động, tiền lương và thu nhập trong các công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "14027_nd206cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14027_nd206cp.rtf",
+      "path": "raw/vanban/13639/14027_nd206cp.rtf",
+      "sha256": "2d9d98e7a7b3bb425fb8423327993a3d2e8f41d84e10704dd8b551e51d683d4f",
+      "bytes": 32405,
+      "content_type": "text/rtf"
+    }
+  ]
+}

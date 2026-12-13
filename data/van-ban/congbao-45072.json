@@ -369,8 +369,11 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "SẮP XẾP LẠI, XỬ LÝ NHÀ, ĐẤT; QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC NHÀ, ĐẤT LÀ TÀI SẢN CÔNG KHÔNG SỬ DỤNG VÀO MỤC ĐÍCH ĐỂ Ở GIAO CHO TỔ CHỨC CÓ CHỨC NĂNG QUẢN LÝ, KINH DOANH NHÀ ĐỊA PHƯƠNG QUẢN LÝ, KHAI THÁC",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "SẮP XẾP LẠI, XỬ Lí NHÀ, ĐẤT; QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC NHÀ, ĐẤT LÀ TÀI SẢN CỄNG KHỄNG SỬ DỤNG VÀO MỤC ĐÍCH",
+        "ĐỂ Ở GIAO CHO TỔ CHỨC Cể CHỨC NĂNG QUẢN Lí, KINH DOANH NHÀ ĐỊA PHƯƠNG QUẢN Lí, KHAI THÁC"
+      ]
     },
     {
       "kind": "dieu",

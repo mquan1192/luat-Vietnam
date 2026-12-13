@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T15:02:59.327785647+00:00
   - Điều 16. Danh hiệu “Tập thể lao động xuất sắc”
   - Điều 17. Danh hiệu “Cờ thi đua Tòa án nhân dân”
   - Điều 18. Danh hiệu “Cờ thi đua của Chính phủ”
-- **Chương III. LOẠI HÌNH, HÌNH THỨC, TIÊU CHUẨN KHEN THƯỞNG**
+- **Chương III. LOẠI HÈNH, HÈNH THỨC, TIẤU CHUẨN KHEN THƯỞNG**
   - Điều 19. Các loại hình khen thưởng
   - Điều 20. Các hình thức khen thưởng
   - Điều 21. Các hình thức khen thưởng cấp Nhà nước
@@ -434,7 +434,7 @@ g) Cụm thi đua số VII: 01 cờ cho Tòa án nhân dân cấp cao;
 
 h) Cụm thi đua số VIII: 01 cờ cho Tòa án quân sự.
 
-### Chương III. LOẠI HÌNH, HÌNH THỨC, TIÊU CHUẨN KHEN THƯỞNG
+### Chương III. LOẠI HÈNH, HÈNH THỨC, TIẤU CHUẨN KHEN THƯỞNG
 
 ##### Điều 19. Các loại hình khen thưởng
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12426",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12426&classid=1",
+  "fetched_at": "2026-12-13T19:18:31.039938859Z",
+  "page_sha256": "f0a5bc0ce5157b3d9537449d118c4ab9945aa16c3110e7a1302742195697d70a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "159/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về cung ứng và sử dụng séc"
+  },
+  "files": [
+    {
+      "name": "12747_nd159cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12747_nd159cp.rtf",
+      "path": "raw/vanban/12426/12747_nd159cp.rtf",
+      "sha256": "f82b6903d8487a38079a69d6739df6cec035ab56d03671dfb2e9cc6571db4dd2",
+      "bytes": 91368,
+      "content_type": "text/rtf"
+    }
+  ]
+}

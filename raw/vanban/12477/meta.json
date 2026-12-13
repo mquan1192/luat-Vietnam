@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12477&classid=1",
+  "fetched_at": "2026-12-13T19:18:06.514358262Z",
+  "page_sha256": "df3b1d8aecf6c6a072f0eded9acabbcd8f596d5447c79f261ada696749177941",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "170/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Giá"
+  },
+  "files": [
+    {
+      "name": "12799_nd170cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12799_nd170cp.rtf",
+      "path": "raw/vanban/12477/12799_nd170cp.rtf",
+      "sha256": "3f1c2701acfffcffa42abee18a910184c089752f8a22b527faa11a8d531fb332",
+      "bytes": 83267,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11623",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11623&classid=1",
+  "fetched_at": "2026-12-13T19:23:19.781802176Z",
+  "page_sha256": "48929201c3a7b88c4570a5768b25d6ab5d4205261ac38cd3ca3f3b1aec63c29c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "19/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định trách nhiệm của cơ quan hành chính nhà nước các cấp trong việc bảo đảm cho các cấp Hội Liên hiệp Phụ nữ Việt Nam tham gia quản lý Nhà nước"
+  },
+  "files": [
+    {
+      "name": "11906_nd19cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11906_nd19cp.rtf",
+      "path": "raw/vanban/11623/11906_nd19cp.rtf",
+      "sha256": "1ede5962f0f680bfc36db79b0263cfe6ee022857a23857b695dcecc65c9f89c1",
+      "bytes": 16370,
+      "content_type": "text/rtf"
+    }
+  ]
+}

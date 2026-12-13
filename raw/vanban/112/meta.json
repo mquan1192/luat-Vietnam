@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "112",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=112&classid=1",
+  "fetched_at": "2026-12-13T19:35:10.456865939Z",
+  "page_sha256": "f795cb7538312e6e2fd71196b4a92d3c033e73fe049751fdf3afdfb3fcbcf669",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/02/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/CP",
+    "Trích yếu": "Nghị định ban hành Tiêu chuẩn hành lý miễn thuế của khách xuất nhập cảnh tại các cửa khẩu Việt Nam"
+  },
+  "files": [
+    {
+      "name": "112_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/112_nd17cp.rtf",
+      "path": "raw/vanban/112/112_nd17cp.rtf",
+      "sha256": "fbe0687aca16de3428b34cde22d542aa9b89970acf56bfb9b47d6a19e5c7f430",
+      "bytes": 9478,
+      "content_type": "text/rtf"
+    }
+  ]
+}

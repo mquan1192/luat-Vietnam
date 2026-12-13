@@ -61,7 +61,7 @@ fetched_at: 2026-12-13T06:01:14.530986640+00:00
   - Điều 21. Chính sách của Nhà nước đối với cơ sở công nghiệp quốc phòng nòng cốt
   - Điều 22. Chính sách của Nhà nước đối với cơ sở công nghiệp động viên
   - Điều 23. Chính sách đối với tổ chức, cá nhân tham gia hoạt động công nghiệp quốc phòng
-- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CÔNG NGHIỆP QUỐC PHÒNG**
+- **Chương VI**
   - Điều 24. Nội dung quản lý nhà nước về công nghiệp quốc phòng
   - Điều 25. Trách nhiệm quản lý nhà nước về công nghiệp quốc phòng
 - **Chương VII. ĐIỀU KHOẢN THI HÀNH**
@@ -376,7 +376,9 @@ _01/VBHN-VPQH · Chương V_
 
 3. Người nước ngoài khi tham gia hoạt động công nghiệp quốc phòng được hưởng quyền lợi theo quy định của pháp luật Việt Nam hoặc theo thỏa thuận có liên quan, trừ trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác.
 
-### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CÔNG NGHIỆP QUỐC PHÒNG
+### Chương VI
+
+QUẢN Lí NHÀ NƯỚC VỀ CỄNG NGHIỆP QUỐC PHỀNG
 
 ##### Điều 24. Nội dung quản lý nhà nước về công nghiệp quốc phòng
 

@@ -129,7 +129,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, CƠ SỞ HOẠT ĐỘNG SỰ NGHIỆP, NHÀ Ở, NHÀ RIÊNG ĐẠI SỨ CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI"
+      "noi_dung": [
+        "TIẤU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN Lí, SỬ DỤNG TRỤ SỞ LÀM VIỆC, CƠ SỞ HOẠT ĐỘNG SỰ NGHIỆP, NHÀ Ở, NHÀ RIẤNG",
+        "ĐẠI SỨ CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "muc",
@@ -289,7 +292,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG XE Ô TÔ VÀ PHƯƠNG TIỆN VẬN TẢI KHÁC CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI"
+      "noi_dung": [
+        "TIẤU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN Lí, SỬ DỤNG XE ễ Tễ VÀ PHƯƠNG TIỆN VẬN TẢI KHÁC CỦA CƠ QUAN VIỆT NAM",
+        "Ở NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "muc",
@@ -430,7 +436,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG MÁY MÓC, THIẾT BỊ VÀ TÀI SẢN KHÁC CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI"
+      "noi_dung": [
+        "TIẤU CHUẨN, ĐỊNH MỨC VÀ CHẾ ĐỘ QUẢN Lí, SỬ DỤNG MÁY MỂC, THIẾT BỊ VÀ TÀI SẢN KHÁC CỦA CƠ QUAN VIỆT NAM",
+        "Ở NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "muc",
@@ -609,7 +618,7 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC MÁY MÓC, THIẾT BỊ VĂN PHÒNG PHỔ BIẾN TRANG BỊ CHO CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NHÂN VIÊN LÀM VIỆC TẠI CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI",
+      "tieu_de": "TIẤU CHUẨN, ĐỊNH MỨC MÁY MỂC, THIẾT BỊ VĂN PHỀNG PHỔ BIẾN TRANG BỊ CHO CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC, NHÂN VIẤN LÀM VIỆC TẠI CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI",
       "noi_dung": [
         "(Kèm theo Nghị định số 166/2017/NĐ-CP",
         "ngày 31 tháng 12 năm 2017 của Chính phủ)",

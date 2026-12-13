@@ -1,0 +1,83 @@
+{
+  "id": "vanban-9613",
+  "so_ky_hieu": "56/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-08-24",
+  "trich_yeu": "Nghị định về thành lập xã Mỹ An thuộc huyện Thạnh Phú, tỉnh Bến Tre",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9613&classid=1",
+    "fetched_at": "2026-12-13T19:29:38.768235609Z",
+    "page_sha256": "9e262f54e7aacf1890aa4773d64c62afbac3bad05a1260da95065b54365c9b55",
+    "files": [
+      {
+        "name": "9774_nd56cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9774_nd56cp.rtf",
+        "path": "raw/vanban/9613/9774_nd56cp.rtf",
+        "sha256": "7ef3f03ce854e60c3902f022ed946016ef806f150c3764a90c865660a3d77e13",
+        "bytes": 8739,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/56-2001-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 56/2001/NĐ-CP |  | ----- --------------------------------------------------------------- | hL. |",
+        "|  |  | Hà Nội, ngày 24 tháng 8 năm 2001 |",
+        "Nghị định của Chính phủ",
+        "Về việc thành lập xã Mỹ An thuộc huyện",
+        "Thạnh Phú, tỉnh Bến Tre",
+        "_____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Bến Tre và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập xã Mỹ An thuộc huyện Thạnh Phú trên cơ sở 2.072,09 ha diện tích tự nhiên và 6.279 nhân khẩu của xã An Thạnh; 1.031,56 ha diện tích tự nhiên và 3.400 nhân khẩu của xã Mỹ Hưng.",
+        "Xã Mỹ An có 3.103,65 ha diện tích tự nhiên và 9.679 nhân khẩu;",
+        "Địa giới hành chính xã Mỹ An : Đông giáp xã An Điền; Tây giáp xã Quới Điền và xã Mỹ Hưng; Nam giáp xã Mỹ Hưng và xã An Thạnh; Bắc giáp huyện Ba Tri.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Mỹ An, xã An Thạnh còn lại 718,31 ha diện tích tự nhiên và 4.066 nhân khẩu; xã Mỹ Hưng còn lại 1.330,16 ha diện tích tự nhiên và 9.167 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Bến Tre, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Bến Tre,",
+        "- Ban Tổ chức Trung ương,",
+        "- Ban Tổ chức - Cán bộ Chính phủ,",
+        "- Các Bộ : Công an, Quốc phòng,",
+        "- Các Tổng cục : Thống kê, Địa chính,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN, CÁC VỤ : ĐP2,",
+        "TCCB, TH, Phan Văn Khải đã ký",
+        "- Lưu : NC (5), Văn thư."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

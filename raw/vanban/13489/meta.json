@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13489",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13489&classid=1",
+  "fetched_at": "2026-12-13T19:11:20.322287315Z",
+  "page_sha256": "7cb4e02c4e09b6d4c5c95e100b0816a8b0c372efe71f6cc934d1897a3e09ebc0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "178/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh phòng, chống mại dâm"
+  },
+  "files": [
+    {
+      "name": "13874_nd178cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13874_nd178cp.rtf",
+      "path": "raw/vanban/13489/13874_nd178cp.rtf",
+      "sha256": "1bbb608dc87c4f224d9605bbc4093fe348a59455014ff61339dc33451eb053b5",
+      "bytes": 95730,
+      "content_type": "text/rtf"
+    }
+  ]
+}

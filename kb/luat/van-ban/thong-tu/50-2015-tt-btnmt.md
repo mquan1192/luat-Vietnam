@@ -79,7 +79,7 @@ fetched_at: 2026-12-13T14:42:26.168273755+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1297,7 +1297,7 @@ Nam, nữ:
 
 - Điện thoại:...........
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác.
 

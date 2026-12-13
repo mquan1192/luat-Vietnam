@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15130",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15130&classid=1",
+  "fetched_at": "2026-12-13T19:04:01.565941966Z",
+  "page_sha256": "1a8746521b4e5594625876dfed98210be79a047f2bfd89efd0a237d785db17d0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về xác định giá trị quyền sử dụng đất để tính vào giá trị tài sản của các tổ chức được Nhà nước giao đất không thu tiền sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "15643_nd13cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15643_nd13cp.rtf",
+      "path": "raw/vanban/15130/15643_nd13cp.rtf",
+      "sha256": "0c17268bacbb08d5be32c29a4f2bcf43e928c8339825d3d50bcc6293b705c3b4",
+      "bytes": 56342,
+      "content_type": "text/rtf"
+    }
+  ]
+}

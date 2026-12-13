@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13538",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13538&classid=1",
+  "fetched_at": "2026-12-13T19:11:09.068338127Z",
+  "page_sha256": "b0132535d5219f5be3e5163871c2720eee499877aff10b1a8a79a305170438d5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "183/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn Hùng Sơn thuộc huyện Lâm Thao, tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "13924_nd183cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13924_nd183cp.rtf",
+      "path": "raw/vanban/13538/13924_nd183cp.rtf",
+      "sha256": "fbfe28f44c65ccddceaa861c4f5bb087147c18566f72b0f1414622aee0e450c5",
+      "bytes": 10347,
+      "content_type": "text/rtf"
+    }
+  ]
+}

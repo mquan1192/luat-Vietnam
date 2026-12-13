@@ -36,16 +36,16 @@ fetched_at: 2026-12-13T14:04:14.551741189+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
   - Điều 3. Nguyên tắc đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
-- **Chương II. ĐIỀU KIỆN, HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP**
+- **Chương II. ĐIỀU KIỆN, HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP**
   - Điều 4. Điều kiện cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 5. Hồ sơ đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 6. Thẩm quyền cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 7. Trình tự, thủ tục đăng ký và cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
-- **Chương III. ĐIỀU KIỆN, HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP**
+- **Chương III. ĐIỀU KIỆN, HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP**
   - Điều 8. Các trường hợp đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 9. Hồ sơ đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 10. Trình tự, thủ tục, điều kiện đăng ký và thẩm quyền cấp giấy chứng nhận đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp
-- **Chương IV. ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP; THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP**
+- **Chương IV. ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP; THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP**
   - Điều 11. Thủ tục đình chỉ hoạt động giáo dục nghề nghiệp trình độ sơ cấp
   - Điều 12. Thu hồi giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
 - **Chương V. TỔ CHỨC THỰC HIỆN**
@@ -105,7 +105,7 @@ _25/2015/TT-BLĐTBXH · Chương I_
 
 3. Cơ sở giáo dục nghề nghiệp, doanh nghiệp khi thay đổi các nội dung ghi trong giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp thì phải thực hiện đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp với cơ quan nhà nước có thẩm quyền quy định tại Điều 6 của Thông tư này.
 
-### Chương II. ĐIỀU KIỆN, HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP
+### Chương II. ĐIỀU KIỆN, HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí VÀ THẨM QUYỀN CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP
 
 ##### Điều 4. Điều kiện cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp
 
@@ -185,7 +185,7 @@ trường hợp không cấp giấy chứng nhận đăng ký hoạt động gi�
 
 c) Trong thời hạn 05 ngày làm việc, kể từ ngày cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp, Sở Lao động - Thương binh và Xã hội gửi bản sao giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp trình độ sơ cấp về Tổng cục Dạy nghề, Bộ Lao động - Thương binh và Xã hội để thực hiện quản lý chung.
 
-### Chương III. ĐIỀU KIỆN, HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP
+### Chương III. ĐIỀU KIỆN, HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP
 
 ##### Điều 8. Các trường hợp đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp
 
@@ -245,7 +245,7 @@ b) Đối với các trường hợp quy định tại Khoản 4, Khoản 5 và 
 
 3. Giấy chứng nhận đăng ký bổ sung hoạt động giáo dục nghề nghiệp trình độ sơ cấp thực hiện theo mẫu quy định tại Phụ lục số 7 ban hành kèm theo Thông tư này.
 
-### Chương IV. ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP; THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP
+### Chương IV. ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP; THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP
 
 ##### Điều 11. Thủ tục đình chỉ hoạt động giáo dục nghề nghiệp trình độ sơ cấp
 
@@ -663,7 +663,7 @@ Trong trường hợp, doanh nghiệp đăng ký hoạt động giáo dục ngh�
 
 (10) Quyền hạn, chức vụ của người ký.
 
-Phụ lục 4 MẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP (Ban hành kèm theo Thông tư số 25/2015/TT-BLĐTBXH ngày 13 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN CẤP GIẤY (2)
+Phụ lục 4 MẪU GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP (Ban hành kốm theo Thụng tư số 25/2015/TT-BLĐTBXH ngày 13 thỏng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN CẤP GIẤY (2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -871,7 +871,7 @@ Mỗi giáo viên phải có các minh chứng sau (bản photo không cần cô
 
 (10). Quyền hạn, chức vụ của người ký.
 
-Phụ lục 7 MẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÌNH ĐỘ SƠ CẤP (Ban hành kèm theo Thông tư số 25/2015/TT-BLĐTBXH ngày 13 tháng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN CẤP GIẤY (2)
+Phụ lục 7 MẪU GIẤY CHỨNG NHẬN ĐĂNG Kí BỔ SUNG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP TRÈNH ĐỘ SƠ CẤP (Ban hành kốm theo Thụng tư số 25/2015/TT-BLĐTBXH ngày 13 thỏng 7 năm 2015 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN CẤP GIẤY (2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

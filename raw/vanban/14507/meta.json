@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14507",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14507&classid=1",
+  "fetched_at": "2026-12-13T19:07:42.955253817Z",
+  "page_sha256": "7d4efeb4b58e8d25a8f04c76b49d7bf93aa63d0884c752a7811abc05cccc4f06",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính phường, xã và thành lập phường thuộc thị xã Ninh Bình, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "14936_nd58cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14936_nd58cp.rtf",
+      "path": "raw/vanban/14507/14936_nd58cp.rtf",
+      "sha256": "f45f161027dfc3584c6869307701aba5d8f35ce7e45f1a5340bc282169f6d6d9",
+      "bytes": 11600,
+      "content_type": "text/rtf"
+    }
+  ]
+}

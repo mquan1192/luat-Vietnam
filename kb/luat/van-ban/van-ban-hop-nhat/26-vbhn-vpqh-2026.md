@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 46. Nghĩa vụ đối với đồng nghiệp
   - Điều 47. Nghĩa vụ đối với xã hội
 - **Chương IV. CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
-- **Mục 1. GIẤY PHÉP HOẠT ĐỘNG KHÁM BỆNH, CHỮA BỆNH**
+- **Mục 1. GIẤY PHẪP HOẠT ĐỘNG KHÁM BẬ́NH, CHỮA BẬ́NH**
   - Điều 48. Hình thức tổ chức của cơ sở khám bệnh, chữa bệnh
   - Điều 49. Điều kiện hoạt động của cơ sở khám bệnh, chữa bệnh
   - Điều 50. Giấy phép hoạt động của cơ sở khám bệnh, chữa bệnh
@@ -134,7 +134,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 85. Phát triển khám bệnh, chữa bệnh bằng y học cổ truyền
   - Điều 86. Phát triển nguồn lực phục vụ khám bệnh, chữa bệnh bằng y học cổ truyền
   - Điều 87. Kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh
-- **Chương VII. KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH**
+- **Chương VII**
 - **Mục 1. KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN**
   - Điều 88. Hoạt động khám bệnh, chữa bệnh nhân đạo và khám bệnh, chữa bệnh không vì mục đích lợi nhuận
   - Điều 89. Ưu đãi đối với cơ sở khám bệnh, chữa bệnh nhân đạo, cơ sở khám bệnh, chữa bệnh không vì mục đích lợi nhuận
@@ -152,7 +152,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 97. Quyền và trách nhiệm của tổ chức, cá nhân có kỹ thuật mới, phương pháp mới, thiết bị y tế phải thử nghiệm lâm sàng
   - Điều 98. Quyền và trách nhiệm của cơ sở nhận thử nghiệm lâm sàng
   - Điều 99. Nguyên tắc và thẩm quyền phê duyệt thử nghiệm lâm sàng
-- **Chương IX. SAI SÓT CHUYÊN MÔN KỸ THUẬT**
+- **Chương IX. SAI SỂT CHUYẤN MỄN KỸ THUẬT**
   - Điều 100. Xác định người hành nghề có sai sót chuyên môn kỹ thuật
   - Điều 101. Hội đồng chuyên môn
   - Điều 102. Bồi thường khi xảy ra tai biến y khoa
@@ -1218,7 +1218,7 @@ b) Người hành nghề thuộc nhóm nguy cơ cao đối với các bệnh d�
 
 ### Chương IV. CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
-#### Mục 1. GIẤY PHÉP HOẠT ĐỘNG KHÁM BỆNH, CHỮA BỆNH
+#### Mục 1. GIẤY PHẪP HOẠT ĐỘNG KHÁM BẬ́NH, CHỮA BẬ́NH
 
 ##### Điều 48. Hình thức tổ chức của cơ sở khám bệnh, chữa bệnh
 
@@ -2102,7 +2102,9 @@ b) Chỉ người hành nghề có đủ điều kiện mới được chỉ đ�
 
 2. Bộ trưởng Bộ Y tế quy định chi tiết Điều này.
 
-### Chương VII. KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH
+### Chương VII
+
+KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHỄNG Vè MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYẤN MỄN VỀ KHÁM BỆNH, CHỮA BỆNH
 
 #### Mục 1. KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN
 
@@ -2306,7 +2308,7 @@ d) Yêu cầu đối với cơ sở nhận thử nghiệm lâm sàng;
 
 e) Việc thành lập Hội đồng đạo đức trong nghiên cứu y sinh học.
 
-### Chương IX. SAI SÓT CHUYÊN MÔN KỸ THUẬT
+### Chương IX. SAI SỂT CHUYẤN MỄN KỸ THUẬT
 
 ##### Điều 100. Xác định người hành nghề có sai sót chuyên môn kỹ thuật
 

@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T14:27:04.492512278+00:00
   - Điều 12. Xử lý thông tin tín dụng
   - Điều 13. Lưu giữ thông tin tín dụng
   - Điều 14. Cung cấp sản phẩm thông tin tín dụng
-- **Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN ĐẾN HOẠT ĐỘNG CỦA CÔNG TY THÔNG TIN TÍN DỤNG**
+- **Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN ĐẾN HOẠT ĐỘNG CỦA CỄNG TY THỄNG TIN TÍN DỤNG**
   - Điều 15. Quyền và nghĩa vụ của tổ chức cấp tín dụng
   - Điều 16. Quyền và nghĩa vụ của khách hàng vay
 - **Chương V. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG THÔNG TIN TÍN DỤNG**
@@ -359,7 +359,7 @@ Công ty thông tin tín dụng cung cấp sản phẩm thông tin tín dụng c
 
 4. Cơ quan Nhà nước có thẩm quyền theo quy định của pháp luật.
 
-### Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN ĐẾN HOẠT ĐỘNG CỦA CÔNG TY THÔNG TIN TÍN DỤNG
+### Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN ĐẾN HOẠT ĐỘNG CỦA CỄNG TY THỄNG TIN TÍN DỤNG
 
 ##### Điều 15. Quyền và nghĩa vụ của tổ chức cấp tín dụng
 

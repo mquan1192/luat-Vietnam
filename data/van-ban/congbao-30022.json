@@ -635,7 +635,10 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HỢP NHẤT, SÁP NHẬP, CHIA, TÁCH, ĐỔI TÊN; ĐÌNH CHỈ CÓ THỜI HẠN VÀ GIẢI THỂ QUỸ"
+      "tieu_de": "HỢP NHẤT, SÁP NHẬP, CHIA, TÁCH,",
+      "noi_dung": [
+        "ĐỔI TẤN; ĐÌNH CHỈ Cể THỜI HẠN VÀ GIẢI THỂ QUỸ"
+      ]
     },
     {
       "kind": "dieu",

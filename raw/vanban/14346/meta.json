@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14346",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14346&classid=1",
+  "fetched_at": "2026-12-13T19:09:34.060128195Z",
+  "page_sha256": "3d4436427cd46463d3ae70046ceb3151426476af30d61df767b795edc73b45a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "10/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về cờ truyền thống, cờ hiệu, biểu tượng, hải quan hiệu, phù hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan"
+  },
+  "files": [
+    {
+      "name": "14759_nd10cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14759_nd10cp.rtf",
+      "path": "raw/vanban/14346/14759_nd10cp.rtf",
+      "sha256": "353170bfdb2ca3def1d008bf397638778f410f977b7fdf056d8ae6b2f0d8186c",
+      "bytes": 53198,
+      "content_type": "text/rtf"
+    }
+  ]
+}

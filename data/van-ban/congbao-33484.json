@@ -241,7 +241,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐIỀU KIỆN, THẨM QUYỀN, TRÌNH TỰ, THỦ TỤC CẤP, GIA HẠN, CẤP LẠI, THU HỒI GIẤY PHÉP HOẠT ĐỘNG DỊCH VỤ VIỆC LÀM",
+      "tieu_de": "ĐIỀU KIẬ́N, THẨM QUYẤ̀N, TRÌNH TỰ, THỦ TỤC CẤP, GIA HẠN, CẤP LẠI, THU HỄ̀I GIẤY PHÉP HOẠT ĐỘNG DỊCH VỤ VIẬ́C LÀM",
       "vi_tri": "Chương III"
     },
     {
@@ -481,8 +481,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TỔ CHỨC VÀ HOẠT ĐỘNG CỦA DOANH NGHIỆP HOẠT ĐỘNG DỊCH VỤ VIỆC LÀM",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Tễ̉ CHỨC VÀ HOẠT ĐỘNG CỦA DOANH NGHIẬ́P",
+        "HOẠT ĐỘNG DỊCH VỤ VIỆC LÀM"
+      ]
     },
     {
       "kind": "dieu",

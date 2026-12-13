@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T14:04:23.311473048+00:00
   - Điều 5. Nguyên tắc đặt tên trường trung cấp chuyên nghiệp
   - Điều 6. Quản lý trường trung cấp chuyên nghiệp
   - Điều 7. Quy chế tổ chức hoạt động trường trung cấp chuyên nghiệp
-- **Chương II. THÀNH LẬP, CHO PHÉP HOẠT ĐỘNG GIÁO DỤC, ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC, SÁP NHẬP, CHIA, TÁCH, GIẢI THỂ VÀ THÀNH LẬP PHÂN HIỆU TRƯỜNG TRUNG CẤP CHUYÊN NGHIỆP**
+- **Chương II. THÀNH LẬP, CHO PHẪP HOẠT ĐỘNG GIÁO DỤC, ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC, SÁP NHẬP, CHIA, TÁCH, GIẢI THỂ VÀ THÀNH LẬP PHÂN HIỆU TRƯỜNG TRUNG CẤP CHUYẤN NGHIỆP**
   - Điều 8. Khái niệm, điều kiện thành lập trường trung cấp chuyên nghiệp
   - Điều 9. Điều kiện cho phép hoạt động giáo dục đối với trường trung cấp chuyên nghiệp
   - Điều 10. Thẩm quyền thành lập hoặc cho phép thành lập, cho phép hoạt động giáo dục, đình chỉ hoạt động giáo dục, sáp nhập, chia, tách, giải thể và thành lập phân hiệu trường trung cấp chuyên nghiệp
@@ -223,7 +223,7 @@ _54/2011/TT-BGDĐT · Chương I_
 
 Căn cứ các quy định của Điều lệ này, Quy chế tổ chức hoạt động của trường TCCN tư thục và các quy định của pháp luật có liên quan, trường TCCN xây dựng Quy chế tổ chức, hoạt động của nhà trường mình và công bố công khai để xã hội biết và giám sát.
 
-### Chương II. THÀNH LẬP, CHO PHÉP HOẠT ĐỘNG GIÁO DỤC, ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC, SÁP NHẬP, CHIA, TÁCH, GIẢI THỂ VÀ THÀNH LẬP PHÂN HIỆU TRƯỜNG TRUNG CẤP CHUYÊN NGHIỆP
+### Chương II. THÀNH LẬP, CHO PHẪP HOẠT ĐỘNG GIÁO DỤC, ĐÌNH CHỈ HOẠT ĐỘNG GIÁO DỤC, SÁP NHẬP, CHIA, TÁCH, GIẢI THỂ VÀ THÀNH LẬP PHÂN HIỆU TRƯỜNG TRUNG CẤP CHUYẤN NGHIỆP
 
 ##### Điều 8. Khái niệm, điều kiện thành lập trường trung cấp chuyên nghiệp
 

@@ -102,8 +102,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "XÁC ĐỊNH NHU CẦU SỐ TIỀN ĐỀ NGHỊ NHÀ NƯỚC XỬ LÝ VÀ NGUYÊN TẮC NHÀ NƯỚC XỬ LÝ TÀI CHÍNH PHỤC VỤ LẬP DỰ TOÁN, QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XÁC ĐỊNH NHU CẦU SỐ TIỀN ĐỀ NGHỊ NHÀ NƯỚC XỬ Lí VÀ NGUYẤN TẮC NHÀ NƯỚC XỬ Lí TÀI CHÍNH PHỤC VỤ",
+        "LẬP DỰ TOÁN, QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",
@@ -205,8 +208,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XỬ LÝ CHÊNH LỆCH GIỮA DOANH THU VỚI CHI PHÍ THỰC HIỆN CHUỖI BAO TIÊU VÀ XÁC ĐỊNH KẾT QUẢ KINH DOANH CỦA PVN PHỤC VỤ ĐÁNH GIÁ, XẾP LOẠI PVN",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XỬ Lí CHẤNH LỆCH GIỮA DOANH THU VỚI CHI PHÍ THỰC HIỆN CHUỖI BAO TIẤU VÀ XÁC ĐỊNH KẾT QUẢ KINH DOANH",
+        "CỦA PVN PHỤC VỤ ĐÁNH GIÁ, XẾP LOẠI PVN"
+      ]
     },
     {
       "kind": "dieu",

@@ -246,7 +246,7 @@ KT. BỘ TRƯỞNG, CHỦ NHIỆM ỦY BAN DÂN TỘC THỨ TRƯỞNG, PHÓ CH�
 
 Nguyễn Công Nghiệp Hoàng Xuân Lương Biểu mẫu 01 (Kèm theo Thông tư liên tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc (Tên thôn), ngày........ tháng...... năm.....
 
-BIÊN BẢN HỘI NGHỊ LIÊN NGÀNH THÔN
+BIẤN BẢN HỘI NGHỊ LIẤN NGÀNH THỄN
 
 Hôm nay, ngày...... tháng..... năm....., tại (ghi rõ địa điểm tổ chức) thôn....... xã........ tổ chức Hội nghị liên ngành thôn.
 
@@ -280,7 +280,7 @@ ____________
 
 ** Trường hợp có nhiều hơn số lượng người được bình chọn/thôn mà có kết quả bình chọn bằng nhau (ở lần bình chọn thứ 2) thì đưa cả vào danh sách bình chọn gửi UBND xã xem xét, quyết định.
 
-Biểu mẫu 02 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA, RÀ SOÁT KẾT QUẢ BÌNH CHỌN, ĐỀ NGHỊ XÉT CÔNG NHẬN NGƯỜI CÓ UY TÍN TRONG ĐỒNG BÀO DÂN TỘC THIỂU SỐ NĂM............
+Biểu mẫu 02 (Ban hành kốm theo Thụng tư liờn tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA, RÀ SOÁT KẾT QUẢ BÈNH CHỌN, ĐỀ NGHỊ XẪT CỄNG NHẬN NGƯỜI Cể UY TÍN TRONG ĐỒNG BÀO DÂN TỘC THIỂU SỐ NĂM............
 
 Hôm nay, vào hồi...... giờ..... ngày..... tháng..... năm..... tại UBND xã......... huyện......
 
@@ -314,7 +314,7 @@ Biên bản thông qua và được...............% đại biểu dự họp tá
 
 Thư ký (Ký, ghi rõ họ tên) Đại diện các Đoàn thể xã (Ký, ghi rõ họ tên) Chủ trì (Ký, đóng dấu, ghi rõ họ tên) Đại diện UBMTTQ xã (Ký, ghi rõ họ tên) Đại diện Đảng ủy xã (Ký, ghi rõ họ tên)
 
-TỔNG HỢP KIỂM TRA, RÀ SOÁT KẾT QUẢ BÌNH CHỌN, ĐỀ NGHỊ CÔNG NHẬN NGƯỜI CÓ UY TÍN CỦA CÁC THÔN TRONG XÃ NĂM....
+TỔNG HỢP KIỂM TRA, RÀ SOÁT KẾT QUẢ BÈNH CHỌN, ĐỀ NGHỊ CỄNG NHẬN NGƯỜI Cể UY TÍN CỦA CÁC THỄN TRONG XÃ NĂM....
 
 (Kèm theo Biên bản họp UBND xã......... ngày....... tháng....... năm........) Số TT Họ và tên Giới tính Năm sinh Nam Nữ Dân tộc Nơi cư trú Kết quả kiểm tra, rà soát Đủ điều Không đủ kiện điều kiện Lý do* Tổng số Thư ký (Ký, ghi rõ họ tên) Chủ trì (Ký, ghi rõ họ tên) * Ghi chú:
 
@@ -356,7 +356,7 @@ UBND TỈNH.........
 
 Biểu mẫu 03 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLT-UBDT-BTC ngày 10 tháng 01 năm 2014 của liên Bộ Ủy ban Dân tộc - Tài chính) Biểu mẫu 04 (Kèm theo Thông tư liên tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc (Tên thôn), ngày........ tháng...... năm.....
 
-BIÊN BẢN HỌP LIÊN NGÀNH THÔN ĐỀ NGHỊ ĐƯA RA KHỎI DANH SÁCH NGƯỜI CÓ UY TÍN
+BIẤN BẢN HỌP LIẤN NGÀNH THỄN ĐỀ NGHỊ ĐƯA RA KHỎI DANH SÁCH NGƯỜI Cể UY TÍN
 
 Hôm nay, ngày........ tháng....... năm....., tại (ghi rõ địa điểm tổ chức) thôn...... xã......
 
@@ -392,7 +392,7 @@ Các thành viên tham dự họp thống nhất thông qua và lập biên bả
 
 Thư ký (Ký, ghi rõ họ tên) Đại diện hộ dân (Ký, ghi rõ họ tên) ____________ Chủ trì (Ký, ghi rõ họ tên) Đại diện các Đoàn thể (Ký, ghi rõ họ tên) Đại diện Chi ủy (Ký, ghi rõ họ tên) (*) Đại biểu đại diện hộ gia đình trong thôn không tham gia bỏ phiếu, nhưng tham gia vào tổ kiểm phiếu để giám sát kết quả bỏ phiếu đề nghị đưa ra khỏi danh sách người có uy tín của Hội nghị liên ngành thôn.
 
-Biểu mẫu 05 (Ban hành kèm theo Thông tư liên tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA, RÀ SOÁT ĐỀ NGHỊ ĐƯA RA KHỎI DANH SÁCH NGƯỜI CÓ UY TÍN TRONG ĐỒNG BÀO DÂN TỘC THIỂU SỐ NĂM.......
+Biểu mẫu 05 (Ban hành kốm theo Thụng tư liờn tịch số 01/2014/TTLT-UBDT-BTC ngày 10/01/2014) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA, RÀ SOÁT ĐỀ NGHỊ ĐƯA RA KHỎI DANH SÁCH NGƯỜI Cể UY TÍN TRONG ĐỒNG BÀO DÂN TỘC THIỂU SỐ NĂM.......
 
 Hôm nay, vào hồi...... giờ....... ngày....... tháng...... năm............. tại UBND xã..............
 

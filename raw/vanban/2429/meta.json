@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2429",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2429&classid=1",
+  "fetched_at": "2026-12-13T19:39:27.326851132Z",
+  "page_sha256": "fe534c4e5fe62fd859aef16eac676448aa9eaa8d76c7f9cd9e93d6b0a50c5853",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1957",
+    "Người ký": "Phan Kế Toại",
+    "Số, ký hiệu": "577/TTg",
+    "Trích yếu": "Nghị định Đặt giấy chứng minh và quy định thể lệ cấp phát giấy chứng minh"
+  },
+  "files": [
+    {
+      "name": "2429_nd577cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2429_nd577cp.rtf",
+      "path": "raw/vanban/2429/2429_nd577cp.rtf",
+      "sha256": "f10033969532ae7439414e119c474acfc515dac1ba016345d6c36007afa0ae0d",
+      "bytes": 8927,
+      "content_type": "text/rtf"
+    }
+  ]
+}

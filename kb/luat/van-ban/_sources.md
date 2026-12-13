@@ -4946,20 +4946,566 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 13/2011/TT-BLĐTBXH](thong-tu/13-2011-tt-bldtbxh.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-bldtbxh-9980.htm> | 2026-12-13 15:31:17 | `697383234c2b1307` |
 | [Nghị định 107/2014/NĐ-CP](nghi-dinh/107-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-107-2014-nd-cp-9997.htm> | 2026-12-13 14:28:10 | `2cdd4ef33097f57c` |
 | [Nghị quyết 25/NQ-CP](nghi-quyet/25-nq-cp-2015.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-25-nq-cp-9998.htm> | 2026-12-13 14:46:47 | `c4ec40b118b45f16` |
+| [Nghị định 92/2001/NĐ-CP](nghi-dinh/92-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10021&classid=1> | 2026-12-13 19:28:52 | `1262d22c710b19be` |
+| [Nghị định 96/2001/NĐ-CP](nghi-dinh/96-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10054&classid=1> | 2026-12-13 19:28:50 | `a19a5415cf7f22f1` |
+| [Nghị định 97/2001/NĐ-CP](nghi-dinh/97-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10082&classid=1> | 2026-12-13 19:28:48 | `8e9a08630b3365d2` |
+| [Nghị định 98/2001/NĐ-CP](nghi-dinh/98-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10094&classid=1> | 2026-12-13 19:28:45 | `5b8eee156f20b0fd` |
+| [Nghị định 99/2001/NĐ-CP](nghi-dinh/99-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10095&classid=1> | 2026-12-13 18:59:46 | `432b2f7ff2e892fb` |
+| [Nghị định 100/2001/NĐ-CP](nghi-dinh/100-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10102&classid=1> | 2026-12-13 18:59:45 | `a33346efc488487d` |
+| [Nghị định 03/2002/NĐ-CP](nghi-dinh/03-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10150&classid=1> | 2026-12-13 19:28:39 | `43b93d0444467c5a` |
+| [Nghị định 04/2002/NĐ-CP](nghi-dinh/04-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10162&classid=1> | 2026-12-13 19:28:32 | `21e9111f4b9a13c3` |
+| [Nghị định 05/2001/NĐ-CP](nghi-dinh/05-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10166&classid=1> | 2026-12-13 19:28:29 | `da1010aaffdbe6cb` |
+| [Nghị định 07/2002/NĐ-CP](nghi-dinh/07-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10177&classid=1> | 2026-12-13 19:28:20 | `bdf482f4c0773c0a` |
+| [Nghị định 06/2002/NĐ-CP](nghi-dinh/06-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10178&classid=1> | 2026-12-13 19:28:23 | `0ca33b3570a8b3a4` |
+| [Nghị định 09/2002/NĐ-CP](nghi-dinh/09-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10179&classid=1> | 2026-12-13 19:28:11 | `f11b5ff118bcb96a` |
+| [Nghị định 08/2001/NĐ-CP](nghi-dinh/08-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10182&classid=1> | 2026-12-13 19:28:15 | `692052a0f37d47ed` |
+| [Nghị định 10/2002/NĐ-CP](nghi-dinh/10-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10224&classid=1> | 2026-12-13 19:28:05 | `5a586b116c306f10` |
 | [Luật 32/2001/QH10](luat/32-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10276&classid=1> | 2026-12-13 09:01:22 | `440dc8e48453f6ee` |
+| [Nghị định 11/2002/NĐ-CP](nghi-dinh/11-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10278&classid=1> | 2026-12-13 19:28:02 | `8893cb10f4339dff` |
+| [Nghị định 12/2002/NĐ-CP](nghi-dinh/12-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10280&classid=1> | 2026-12-13 19:27:56 | `eba260d5e5af5b33` |
+| [Nghị định 14/2002/NĐ-CP](nghi-dinh/14-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10303&classid=1> | 2026-12-13 19:27:47 | `7fb6a29e45c355e6` |
+| [Nghị định 15/2002/NĐ-CP](nghi-dinh/15-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10304&classid=1> | 2026-12-13 19:27:44 | `d0d58bb16a4f1f55` |
+| [Nghị định 16/2002/NĐ-CP](nghi-dinh/16-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10305&classid=1> | 2026-12-13 19:27:37 | `32f11cf034b5997b` |
+| [Nghị định 13/2002/NĐ-CP](nghi-dinh/13-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10306&classid=1> | 2026-12-13 19:27:53 | `14a49ccd5fd7cd1e` |
+| [Nghị định 17/2002/NĐ-CP](nghi-dinh/17-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10322&classid=1> | 2026-12-13 19:27:34 | `1c19c0c81ff2e59c` |
+| [Nghị định 18/2002/NĐ-CP](nghi-dinh/18-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10335&classid=1> | 2026-12-13 19:27:32 | `6c7f2c7061a797c4` |
+| [Nghị định 20/2002/NĐ-CP](nghi-dinh/20-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10348&classid=1> | 2026-12-13 19:27:30 | `3cf9b765dc8240a6` |
+| [Nghị định 21/2002/NĐ-CP](nghi-dinh/21-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10387&classid=1> | 2026-12-13 19:27:28 | `3d89d7add02102b5` |
+| [Nghị định 22/2002/NĐ-CP](nghi-dinh/22-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10420&classid=1> | 2026-12-13 19:27:23 | `b3f833d3a386126f` |
+| [Nghị định 29/2002/NĐ-CP](nghi-dinh/29-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10434&classid=1> | 2026-12-13 19:27:17 | `6da88c4181eae97c` |
+| [Nghị định 28/2002/NĐ-CP](nghi-dinh/28-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10437&classid=1> | 2026-12-13 19:27:19 | `22b60e8ef5c505ed` |
+| [Nghị định 30/2002/NĐ-CP](nghi-dinh/30-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10439&classid=1> | 2026-12-13 19:27:14 | `331586b3c7ebdc7f` |
 | [Luật 30/2001/QH10](luat/30-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10440&classid=1> | 2026-12-13 09:01:27 | `86c3420b4dc8e8d0` |
+| [Nghị định 32/2002/NĐ-CP](nghi-dinh/32-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10447&classid=1> | 2026-12-13 19:27:12 | `6898b9a2200babd2` |
+| [Nghị định 33/2002/NĐ-CP](nghi-dinh/33-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10448&classid=1> | 2026-12-13 19:27:10 | `ec09e494d3b6bf09` |
+| [Nghị định 34/2002/NĐ-CP](nghi-dinh/34-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10449&classid=1> | 2026-12-13 19:27:08 | `290af15d84be7681` |
+| [Nghị định 27/2002/NĐ-CP](nghi-dinh/27-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10461&classid=1> | 2026-12-13 19:27:21 | `28c5ca0c1c94b161` |
+| [Nghị định 36/2002/NĐ-CP](nghi-dinh/36-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10468&classid=1> | 2026-12-13 19:27:06 | `14573702db8437a0` |
+| [Nghị định 37/2002/NĐ-CP](nghi-dinh/37-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10474&classid=1> | 2026-12-13 19:27:03 | `128bf7ca6b544e23` |
+| [Nghị định 38/2002/NĐ-CP](nghi-dinh/38-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10476&classid=1> | 2026-12-13 19:27:01 | `d97f6973f91578f7` |
+| [Nghị định 39/2002/NĐ-CP](nghi-dinh/39-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10478&classid=1> | 2026-12-13 19:26:59 | `c5a0b2d06f4dbb3b` |
+| [Nghị định 40/2002/NĐ-CP](nghi-dinh/40-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10479&classid=1> | 2026-12-13 19:26:57 | `a9ac25b0d5240032` |
+| [Nghị định 41/2002/NĐ-CP](nghi-dinh/41-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10481&classid=1> | 2026-12-13 19:26:55 | `81a0aff5fb98642e` |
+| [Nghị định 44/2002/NĐ-CP](nghi-dinh/44-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10483&classid=1> | 2026-12-13 19:26:52 | `409aa13c4f7c7d44` |
 | [Luật 31/2001/QH10](luat/31-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10484&classid=1> | 2026-12-13 09:01:24 | `f7cb23a7da3f452e` |
+| [Nghị định 45/2002/NĐ-CP](nghi-dinh/45-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10486&classid=1> | 2026-12-13 19:26:50 | `0d5acb9580ff7e3d` |
+| [Nghị định 46/2002/NĐ-CP](nghi-dinh/46-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10500&classid=1> | 2026-12-13 19:26:48 | `bc02e1dbfca09670` |
+| [Nghị định 47/2002/NĐ-CP](nghi-dinh/47-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10502&classid=1> | 2026-12-13 19:26:46 | `2ce44cfb43add57b` |
+| [Nghị định 49/2002/NĐ-ND](nghi-dinh/49-2002-nd-nd.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10524&classid=1> | 2026-12-13 19:26:41 | `5c2cf09dac6f6ba0` |
+| [Nghị định 50/2002/NĐ-CP](nghi-dinh/50-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10528&classid=1> | 2026-12-13 19:26:39 | `42215b14811229a0` |
+| [Nghị định 51/2002/NĐ-CP](nghi-dinh/51-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10533&classid=1> | 2026-12-13 19:26:37 | `c63533d7d385ef69` |
+| [Nghị định 52/2002/NĐ-CP](nghi-dinh/52-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10537&classid=1> | 2026-12-13 19:26:35 | `a48ffdc31127c6d0` |
+| [Nghị định 48/2002/NĐ-CP](nghi-dinh/48-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10541&classid=1> | 2026-12-13 19:26:44 | `2bf437e32c0d2b6c` |
+| [Nghị định 53/2002/NĐ-CP](nghi-dinh/53-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10567&classid=1> | 2026-12-13 19:26:29 | `c3e2973485221f61` |
+| [Nghị định 54/2002/NĐ-CP](nghi-dinh/54-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10586&classid=1> | 2026-12-13 19:26:26 | `1356d5bfae7287df` |
+| [Nghị định 55/2002/NĐCP](nghi-dinh/55-2002-ndcp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10587&classid=1> | 2026-12-13 19:26:24 | `c3ce25a3bf32ce4d` |
+| [Nghị định 56/2002/NĐ-CP](nghi-dinh/56-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10589&classid=1> | 2026-12-13 19:26:22 | `ead5fc34ef989dfe` |
+| [Nghị định 59/2002/NĐ-CP](nghi-dinh/59-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10682&classid=1> | 2026-12-13 19:26:15 | `c26c0940835b3def` |
+| [Nghị định 57/2002/NĐ_CP](nghi-dinh/57-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10684&classid=1> | 2026-12-13 19:26:20 | `c3d4a7db732b4f0e` |
+| [Nghị định 58/2002/NĐ-CP](nghi-dinh/58-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10685&classid=1> | 2026-12-13 19:26:17 | `d7db5ebdee3fbec9` |
+| [Nghị định 60/2002/NĐ-CP](nghi-dinh/60-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10696&classid=1> | 2026-12-13 19:26:14 | `8d227f0c17ce2cbc` |
+| [Nghị định 61/2002/NĐ-CP](nghi-dinh/61-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10712&classid=1> | 2026-12-13 19:26:11 | `a4edb7f466b04576` |
+| [Nghị định 62/2002/NĐ-CP](nghi-dinh/62-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10722&classid=1> | 2026-12-13 19:26:09 | `37dae63a9674e060` |
+| [Nghị định 66/2002/NĐ-CP](nghi-dinh/66-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10788&classid=1> | 2026-12-13 19:26:06 | `ac544cfbf9fff7ef` |
 | [Luật 35/2002-QH10](luat/35-2002-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10793&classid=1> | 2026-12-13 09:01:09 | `c4ebdf9b56e60f1a` |
 | [Luật 33/2002-QH10](luat/33-2002-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10795&classid=1> | 2026-12-13 09:01:17 | `77cc05fe1c961cff` |
 | [Luật 34/2002-QH10](luat/34-2002-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10796&classid=1> | 2026-12-13 09:01:14 | `b250f6427538d5e4` |
+| [Nghị định 67/2002/NĐ-CP](nghi-dinh/67-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10853&classid=1> | 2026-12-13 19:26:04 | `42e9b476287de284` |
+| [Nghị định 68/2002/NĐ-CP](nghi-dinh/68-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10871&classid=1> | 2026-12-13 19:26:02 | `6abda3ad12e8d000` |
+| [Nghị định 69/2002/NĐ-CP](nghi-dinh/69-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10879&classid=1> | 2026-12-13 19:26:00 | `8bf1ccdba1c49ccb` |
+| [Nghị định 71/2002/NĐ-CP](nghi-dinh/71-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10921&classid=1> | 2026-12-13 19:25:58 | `ffdfe32bc3484752` |
+| [Nghị định 72/2002/NĐ-CP](nghi-dinh/72-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10957&classid=1> | 2026-12-13 19:25:56 | `62c9604e4da63ce3` |
+| [Nghị định 73/2002/NĐ_CP](nghi-dinh/73-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=10988&classid=1> | 2026-12-13 19:25:53 | `7b76b9c4a0f44063` |
+| [Nghị định 75/2002/ND-CP](nghi-dinh/75-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11002&classid=1> | 2026-12-13 19:25:51 | `1ac63ce882faf05a` |
+| [Nghị định 79/2002/NĐ-CP](nghi-dinh/79-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11077&classid=1> | 2026-12-13 19:25:42 | `1b5360b44ff10de3` |
+| [Nghị định 77/2002/NĐ-CP](nghi-dinh/77-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11078&classid=1> | 2026-12-13 19:25:47 | `a238c3a2a24a0d19` |
+| [Nghị định 78/2002/NĐ-CP](nghi-dinh/78-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11079&classid=1> | 2026-12-13 19:25:45 | `0ed9cce8128c9a9d` |
+| [Nghị định 82/2002/NĐ-CP](nghi-dinh/82-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11135&classid=1> | 2026-12-13 19:25:36 | `634e83805eec16fb` |
+| [Nghị định 81/2002/NĐ-CP](nghi-dinh/81-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11137&classid=1> | 2026-12-13 19:25:38 | `4d64c4f711265d86` |
+| [Nghị định 532/TTg](nghi-dinh/532-ttg-1955.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1114&classid=1> | 2026-12-13 19:39:42 | `23fc8c4ea886c26b` |
+| [Nghị định 84/2002/NĐ-CP](nghi-dinh/84-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11140&classid=1> | 2026-12-13 19:25:31 | `3a68528f8a7465a9` |
+| [Nghị định 83/2002/NĐ-CP](nghi-dinh/83-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11141&classid=1> | 2026-12-13 19:25:33 | `fdf0932b635aceb5` |
+| [Nghị định 85/2002/NĐ-CP](nghi-dinh/85-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11149&classid=1> | 2026-12-13 19:25:29 | `c5fa36bab094a504` |
+| [Nghị định 80/2002/NĐ-CP](nghi-dinh/80-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11157&classid=1> | 2026-12-13 19:25:40 | `992e43619ab30036` |
+| [Nghị định 86/2002/NĐ-CP](nghi-dinh/86-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11172&classid=1> | 2026-12-13 19:25:27 | `d0ce1d4da01190b3` |
+| [Nghị định 89/2002/NĐ-CP](nghi-dinh/89-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11188&classid=1> | 2026-12-13 19:25:20 | `6144a75ba72e5851` |
+| [Nghị định 88/2002/NĐ-CP](nghi-dinh/88-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11189&classid=1> | 2026-12-13 19:25:22 | `be5c5142cb6f6e4b` |
+| [Nghị định 91/2002/NĐ-CP](nghi-dinh/91-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11192&classid=1> | 2026-12-13 19:25:16 | `4768ab4324085bd0` |
+| [Nghị định 94/2002/NĐ-CP](nghi-dinh/94-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11193&classid=1> | 2026-12-13 19:25:09 | `96b0b78595607a64` |
+| [Nghị định 92/2002/NĐ-CP](nghi-dinh/92-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11195&classid=1> | 2026-12-13 19:25:14 | `f657c3785207e3e7` |
+| [Nghị định 95/2002/NĐ-CP](nghi-dinh/95-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11197&classid=1> | 2026-12-13 19:25:07 | `4db06c8877de9b8a` |
+| [Nghị định 90/2002/NĐ-CP](nghi-dinh/90-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11198&classid=1> | 2026-12-13 19:25:19 | `f0efbf135ba3ce54` |
+| [Nghị định 17/CP](nghi-dinh/17-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=112&classid=1> | 2026-12-13 19:35:10 | `f795cb7538312e6e` |
+| [Nghị định 93/2002/NĐ-CP](nghi-dinh/93-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11207&classid=1> | 2026-12-13 19:25:11 | `a1e3010bf16b1455` |
+| [Nghị định 97/2002/NĐ-CP](nghi-dinh/97-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11226&classid=1> | 2026-12-13 19:25:05 | `b9c6de097e5f8a6a` |
+| [Nghị định 98/2002/NĐ-CP](nghi-dinh/98-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11284&classid=1> | 2026-12-13 19:25:03 | `4dce1faf16b8b222` |
+| [Nghị định 101/2002/NĐ-CP](nghi-dinh/101-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11292&classid=1> | 2026-12-13 19:24:58 | `83b586f63f5db1fb` |
+| [Nghị định 102/2002/NĐ-CP](nghi-dinh/102-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11293&classid=1> | 2026-12-13 19:24:56 | `64c3e3bbc0bb3bf4` |
+| [Nghị định 103/2002/NĐ-CP](nghi-dinh/103-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11302&classid=1> | 2026-12-13 19:24:54 | `d88139026b93325e` |
+| [Nghị định 105/2002/NĐ-CP](nghi-dinh/105-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11316&classid=1> | 2026-12-13 19:24:49 | `bcaf74171b6cf575` |
+| [Nghị định 106/2002/NĐ-CP](nghi-dinh/106-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11318&classid=1> | 2026-12-13 19:24:47 | `0d13974bf78a82b6` |
+| [Nghị định 104/2002/NĐ-CP](nghi-dinh/104-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11323&classid=1> | 2026-12-13 19:24:51 | `8d20649a226efe3a` |
+| [Nghị định 107/2002/NĐ-CP](nghi-dinh/107-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11326&classid=1> | 2026-12-13 19:24:45 | `e0f132d2dd2a830c` |
+| [Nghị định 108/2002/NĐ-CP](nghi-dinh/108-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11336&classid=1> | 2026-12-13 19:24:43 | `757e8d281278d5f0` |
+| [Nghị định 111/2002/NĐ-CP](nghi-dinh/111-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11361&classid=1> | 2026-12-13 19:24:36 | `64f372d5e865cde6` |
+| [Nghị định 112/2002/NĐ-CP](nghi-dinh/112-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11367&classid=1> | 2026-12-13 19:24:34 | `456d3ecede75b745` |
+| [Nghị định 113/2002/NĐ-CP](nghi-dinh/113-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11370&classid=1> | 2026-12-13 19:24:32 | `4922f4f5bc16485d` |
+| [Nghị định 110/2002/NĐ-CP](nghi-dinh/110-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11371&classid=1> | 2026-12-13 19:24:38 | `a091ea41d28be9b5` |
+| [Nghị định 109/2002/NĐ-CP](nghi-dinh/109-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11376&classid=1> | 2026-12-13 19:24:41 | `f892e27c4376b66d` |
+| [Nghị định 01/2003/NĐ-CP](nghi-dinh/01-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11430&classid=1> | 2026-12-13 19:24:25 | `c8d80736998ce34d` |
+| [Nghị định 04/2003/NĐ-CP](nghi-dinh/04-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11446&classid=1> | 2026-12-13 19:24:21 | `84c4f3fb6cdee01f` |
+| [Nghị định 05/2003/NĐ-CP](nghi-dinh/05-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11467&classid=1> | 2026-12-13 19:24:18 | `a0f21c7209445915` |
+| [Nghị định 06/2003/NĐ-CP](nghi-dinh/06-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11468&classid=1> | 2026-12-13 19:24:16 | `05b9007687e51677` |
+| [Nghị định 07/2003/NĐ-CP](nghi-dinh/07-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11517&classid=1> | 2026-12-13 19:24:14 | `26ed5154fcc83bde` |
+| [Nghị định 09/2003/NĐ-CP](nghi-dinh/09-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11530&classid=1> | 2026-12-13 19:24:12 | `4d19528a81ee22da` |
+| [Nghị định 10/2003/NĐ-CP](nghi-dinh/10-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11532&classid=1> | 2026-12-13 19:24:09 | `4e37a09be77a73fc` |
+| [Nghị định 12/2003/ND-CP](nghi-dinh/12-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11538&classid=1> | 2026-12-13 19:24:07 | `a1ac7ef6a6c19916` |
+| [Nghị định 18/2003/NĐ-CP](nghi-dinh/18-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11570&classid=1> | 2026-12-13 19:23:54 | `2c5ac1eab9e5a5fe` |
+| [Nghị định 16/2003/NĐ-CP](nghi-dinh/16-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11587&classid=1> | 2026-12-13 19:23:58 | `f0703c1e76bed2ca` |
+| [Nghị định 14/2003/NĐ-CP](nghi-dinh/14-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11588&classid=1> | 2026-12-13 19:24:03 | `ece13408c8339557` |
+| [Nghị định 15/2003/NĐ-CP](nghi-dinh/15-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11589&classid=1> | 2026-12-13 19:24:01 | `a0d26c99d89bd81e` |
+| [Nghị định 17/2003/NĐ-CP](nghi-dinh/17-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11592&classid=1> | 2026-12-13 19:23:56 | `8ff376c7100471be` |
+| [Nghị định 13/2003/NĐ-CP](nghi-dinh/13-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11598&classid=1> | 2026-12-13 19:24:06 | `948b4b81365a3f6d` |
+| [Nghị định 19/2003/NĐ-CP](nghi-dinh/19-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11623&classid=1> | 2026-12-13 19:23:19 | `48929201c3a7b88c` |
+| [Nghị định 22/2003/NĐ-CP](nghi-dinh/22-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11648&classid=1> | 2026-12-13 19:23:13 | `5d88f3197133fe08` |
+| [Nghị định 25/2003/NĐ-CP](nghi-dinh/25-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11685&classid=1> | 2026-12-13 19:23:02 | `9c69eec4887321cb` |
+| [Nghị định 24/2003/NĐ-CP](nghi-dinh/24-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11686&classid=1> | 2026-12-13 19:23:04 | `c852ca58d06b16b8` |
+| [Nghị định 23/2003/NĐ-CP](nghi-dinh/23-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11719&classid=1> | 2026-12-13 19:23:08 | `ec3c1fcabd38ca3c` |
+| [Nghị định 33/2003/NĐ-CP](nghi-dinh/33-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11722&classid=1> | 2026-12-13 19:22:46 | `4bb55ac1c3b72b6f` |
+| [Nghị định 34/2003/NĐ-CP](nghi-dinh/34-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11725&classid=1> | 2026-12-13 19:22:44 | `4c4774783d1550e3` |
+| [Nghị định 36/2003/NĐ-CP](nghi-dinh/36-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11727&classid=1> | 2026-12-13 19:22:39 | `ce2b4b700ea27b20` |
+| [Nghị định 37/2003/NĐ-CP](nghi-dinh/37-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11738&classid=1> | 2026-12-13 19:22:37 | `c1c39ef4433c9a71` |
+| [Nghị định 31/2003/NĐ-CP](nghi-dinh/31-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11739&classid=1> | 2026-12-13 19:22:52 | `a36519728fa9c743` |
+| [Nghị định 29/2003/NĐ-CP](nghi-dinh/29-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11740&classid=1> | 2026-12-13 19:22:57 | `262faf899891cdde` |
+| [Nghị định 35/2003/NĐ-CP](nghi-dinh/35-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11741&classid=1> | 2026-12-13 19:22:42 | `1b44b722bc512ea6` |
+| [Nghị định 28/2003/NĐ-CP](nghi-dinh/28-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11742&classid=1> | 2026-12-13 19:23:00 | `2ca29edc7d460244` |
+| [Nghị định 32/2003/NĐ-CP](nghi-dinh/32-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11743&classid=1> | 2026-12-13 19:22:48 | `4dccacc718ef2b2d` |
+| [Nghị định 30/2003/NĐ-CP](nghi-dinh/30-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11744&classid=1> | 2026-12-13 19:22:55 | `2ab1b69a32704e39` |
+| [Nghị định 39/2003/NĐ-CP](nghi-dinh/39-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11759&classid=1> | 2026-12-13 19:22:32 | `1cecb357ed44ec4d` |
+| [Nghị định 38/2003/NĐ-CP](nghi-dinh/38-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11760&classid=1> | 2026-12-13 19:22:35 | `13eee31953334382` |
+| [Nghị định 40/2003/NĐ-CP](nghi-dinh/40-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11762&classid=1> | 2026-12-13 19:22:31 | `d5365f65432b6ac2` |
+| [Nghị định 42/2003/NĐ-CP](nghi-dinh/42-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11812&classid=1> | 2026-12-13 19:22:26 | `e88b11bb917d4031` |
+| [Nghị định 41/2003/NĐ-CP](nghi-dinh/41-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11813&classid=1> | 2026-12-13 19:22:28 | `54dba49fff4c9816` |
+| [Nghị định 43/2003/NĐ-CP](nghi-dinh/43-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11814&classid=1> | 2026-12-13 19:22:24 | `efc75497f003be91` |
+| [Nghị định 45/2003/NĐ-CP](nghi-dinh/45-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11823&classid=1> | 2026-12-13 19:22:21 | `faedd807105783bb` |
+| [Nghị định 46/2003/NĐ-CP](nghi-dinh/46-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11824&classid=1> | 2026-12-13 19:22:17 | `179311babc6f0a35` |
+| [Nghị định 44/2003/NĐ-CP](nghi-dinh/44-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11827&classid=1> | 2026-12-13 19:22:19 | `477cfafe03b29fea` |
+| [Nghị định 47/2003/NĐ-CP](nghi-dinh/47-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11828&classid=1> | 2026-12-13 19:22:15 | `f67dc7f102fad163` |
+| [Nghị định 48/2003/NĐ-CP](nghi-dinh/48-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11830&classid=1> | 2026-12-13 19:22:13 | `ec3ab6f33e1e4c51` |
+| [Nghị định 51/2003/NĐ-CP](nghi-dinh/51-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11845&classid=1> | 2026-12-13 19:22:06 | `463db77c89937033` |
+| [Nghị định 50/2003/NĐ-CP](nghi-dinh/50-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11852&classid=1> | 2026-12-13 19:22:08 | `2f57819ab902dac4` |
+| [Nghị định 49/2003/NĐ-CP](nghi-dinh/49-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11854&classid=1> | 2026-12-13 19:22:11 | `26856cb0777e0b1e` |
+| [Nghị định 54/2003/NĐ-CP](nghi-dinh/54-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11855&classid=1> | 2026-12-13 19:22:00 | `a5b837cd67b1ce3f` |
+| [Nghị định 02/2003/NĐ-CP](nghi-dinh/02-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11870&classid=1> | 2026-12-13 19:24:23 | `90dca0835c905d5c` |
+| [Nghị định 52/2003/NĐ-CP](nghi-dinh/52-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11878&classid=1> | 2026-12-13 19:22:04 | `f495db107e8e7489` |
+| [Nghị định 53/2003/NĐ-CP](nghi-dinh/53-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11879&classid=1> | 2026-12-13 19:22:02 | `898b4de586dae5a1` |
+| [Nghị định 55/2003/NĐ-CP](nghi-dinh/55-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11886&classid=1> | 2026-12-13 19:21:57 | `d514e387ae182487` |
+| [Nghị định 56/2003/NĐ-CP](nghi-dinh/56-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11891&classid=1> | 2026-12-13 19:21:55 | `8f54f6b2a4f64846` |
+| [Nghị định 58/2003/NĐ-CP](nghi-dinh/58-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11892&classid=1> | 2026-12-13 19:21:53 | `135c545a656a3481` |
+| [Nghị định 59/2003/NĐ-CP](nghi-dinh/59-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11931&classid=1> | 2026-12-13 19:21:51 | `d494480a64889aa0` |
+| [Nghị định 61/2003/NĐ-CP](nghi-dinh/61-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11937&classid=1> | 2026-12-13 19:21:46 | `a98f4d9d8d9bcab9` |
+| [Nghị định 62/2003/NĐ-CP](nghi-dinh/62-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11939&classid=1> | 2026-12-13 19:21:44 | `5411ec7a4369e9ce` |
+| [Nghị định 64/2003/NĐ-CP](nghi-dinh/64-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11951&classid=1> | 2026-12-13 19:21:40 | `f23a7a74f6f4e9cb` |
+| [Nghị định 63/2003/NĐ-CP](nghi-dinh/63-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11952&classid=1> | 2026-12-13 19:21:42 | `6fb63de5c4e6df2e` |
+| [Nghị định 65/2003/NĐ-CP](nghi-dinh/65-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11954&classid=1> | 2026-12-13 19:21:37 | `724b0a605f615698` |
+| [Nghị định 60/2003/NĐ-CP](nghi-dinh/60-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11956&classid=1> | 2026-12-13 19:21:49 | `455afbed99e5129e` |
+| [Nghị định 66/2003/NĐ-CP](nghi-dinh/66-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11966&classid=1> | 2026-12-13 19:21:35 | `41d8728937c2ee4d` |
+| [Nghị định 67/2003/NĐ-CP](nghi-dinh/67-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11971&classid=1> | 2026-12-13 19:21:33 | `d93b5d2f881cf99a` |
+| [Nghị định 68/2003/NĐ-CP](nghi-dinh/68-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11972&classid=1> | 2026-12-13 19:21:31 | `6072c1b276bc58bb` |
+| [Nghị định 69/2003/NĐ-CP](nghi-dinh/69-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11974&classid=1> | 2026-12-13 19:21:29 | `d99f23c01b342cfe` |
+| [Nghị định 73/2003/NĐ-CP](nghi-dinh/73-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=11994&classid=1> | 2026-12-13 19:21:24 | `787448db41d525c8` |
+| [Nghị định 74/2003/NĐ-CP](nghi-dinh/74-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12004&classid=1> | 2026-12-13 19:21:22 | `126898219daef6fa` |
+| [Nghị định 76/2003/NĐ-CP](nghi-dinh/76-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12005&classid=1> | 2026-12-13 19:21:18 | `8be50481615bf1ae` |
+| [Nghị định 77/2003/NĐ-CP](nghi-dinh/77-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12007&classid=1> | 2026-12-13 19:21:16 | `ec2a0d394ca242ff` |
+| [Nghị định 70/2003/NĐ-CP](nghi-dinh/70-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12008&classid=1> | 2026-12-13 19:21:26 | `f6cb6afe21c3f145` |
+| [Nghị định 75/2003/NĐ-CP](nghi-dinh/75-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12014&classid=1> | 2026-12-13 19:21:20 | `bc55628e56a9c891` |
+| [Nghị định 79/2003/NĐ-CP](nghi-dinh/79-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12033&classid=1> | 2026-12-13 19:21:13 | `87719413c015478c` |
+| [Nghị định 80/2003/NĐ-CP](nghi-dinh/80-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12045&classid=1> | 2026-12-13 19:21:11 | `e07c83573434c566` |
+| [Nghị định 85/2003/NĐ-CP](nghi-dinh/85-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12084&classid=1> | 2026-12-13 19:21:00 | `42ec2f0b7a5f879d` |
+| [Nghị định 81/2003/NĐ-CP](nghi-dinh/81-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12085&classid=1> | 2026-12-13 19:21:09 | `ef4c18c5aa582e47` |
+| [Nghị định 83/2003/NĐ-CP](nghi-dinh/83-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12086&classid=1> | 2026-12-13 19:21:04 | `abdd76cafef81868` |
+| [Nghị định 82/2003/NĐ-CP](nghi-dinh/82-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12087&classid=1> | 2026-12-13 19:21:07 | `0ff23c1bcbad56da` |
+| [Nghị định 86/2003/NĐ-CP](nghi-dinh/86-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12088&classid=1> | 2026-12-13 19:20:58 | `e5723fd2a9a008dd` |
+| [Nghị định 84/2003/NĐ-CP](nghi-dinh/84-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12093&classid=1> | 2026-12-13 19:21:03 | `69e6e87157080c5c` |
+| [Nghị định 87/2003/NĐ-CP](nghi-dinh/87-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12104&classid=1> | 2026-12-13 19:20:56 | `0a3362191c3c1423` |
+| [Nghị định 88/2003/NĐ-CP](nghi-dinh/88-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12123&classid=1> | 2026-12-13 19:20:54 | `a909750ac5ca7894` |
+| [Nghị định 89/2003/NĐ-CP](nghi-dinh/89-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12137&classid=1> | 2026-12-13 19:20:51 | `fd4c5a617ff0d1c4` |
+| [Nghị định 90/2003/NĐ-CP](nghi-dinh/90-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12155&classid=1> | 2026-12-13 19:20:49 | `9d8052b5ea42ffa6` |
+| [Nghị định 91/2003/NĐ-CP](nghi-dinh/91-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12162&classid=1> | 2026-12-13 19:20:47 | `15f49df2d9d425ae` |
+| [Nghị định 93/2003/NĐ-CP](nghi-dinh/93-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12163&classid=1> | 2026-12-13 19:20:42 | `4876dccceb53f1c0` |
+| [Nghị định 94/2003/NĐ-CP](nghi-dinh/94-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12173&classid=1> | 2026-12-13 19:20:40 | `ad3b7c17a058a9b4` |
+| [Nghị định 92/2003/NĐ-CP](nghi-dinh/92-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12174&classid=1> | 2026-12-13 19:20:45 | `19f8c8894551996a` |
+| [Nghị định 95/2003/NĐ-CP](nghi-dinh/95-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12178&classid=1> | 2026-12-13 19:20:38 | `8862b98e56945dcf` |
+| [Nghị định 96/2003/NĐ-CP](nghi-dinh/96-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12179&classid=1> | 2026-12-13 19:20:36 | `198bf2550c8f2c75` |
+| [Nghị định 97/2003/NĐ-CP](nghi-dinh/97-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12180&classid=1> | 2026-12-13 19:20:34 | `0473335d62d3bdf6` |
+| [Nghị định 98/2003/NĐ-CP](nghi-dinh/98-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12182&classid=1> | 2026-12-13 19:20:31 | `14baa1aaf4bc1b7b` |
+| [Nghị định 99/2003/NĐ-CP](nghi-dinh/99-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12198&classid=1> | 2026-12-13 19:20:29 | `c0ead0d50eef7b47` |
+| [Nghị định 100/2003/NĐ-CP](nghi-dinh/100-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12207&classid=1> | 2026-12-13 19:20:27 | `6de194e473422545` |
+| [Nghị định 102/2003/NĐ-CP](nghi-dinh/102-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12211&classid=1> | 2026-12-13 19:20:23 | `498f2ecc5342b1ac` |
+| [Nghị định 101/2003/NĐ-CP](nghi-dinh/101-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12212&classid=1> | 2026-12-13 19:20:25 | `7d8729970a7481d4` |
+| [Nghị định 103/2003/NĐ-CP](nghi-dinh/103-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12222&classid=1> | 2026-12-13 19:20:20 | `8d15c86fb48c8ae8` |
+| [Nghị định 104/2003/NĐ-CP](nghi-dinh/104-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12230&classid=1> | 2026-12-13 19:20:19 | `61a82a7eaa1fa775` |
+| [Nghị định 105/2003/NĐ-CP](nghi-dinh/105-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12232&classid=1> | 2026-12-13 19:20:16 | `00df1eac618507ae` |
+| [Nghị định 107/2003/NĐ-CP](nghi-dinh/107-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12234&classid=1> | 2026-12-13 19:20:11 | `63e72f3e0ecff712` |
+| [Nghị định 106/2003/NĐ-CP](nghi-dinh/106-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12236&classid=1> | 2026-12-13 19:20:14 | `ccb5975358a11bc8` |
+| [Nghị định 108/2003/NĐ-CP](nghi-dinh/108-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12237&classid=1> | 2026-12-13 19:20:09 | `56934335579b059f` |
+| [Nghị định 109/2003/NĐ-CP](nghi-dinh/109-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12239&classid=1> | 2026-12-13 19:20:07 | `d7db5303cb20cac7` |
+| [Nghị định 110/2003/NĐ-CP](nghi-dinh/110-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12240&classid=1> | 2026-12-13 19:20:05 | `f81d5cbfa8a1f8d1` |
+| [Nghị định 111/2003/NĐ-CP](nghi-dinh/111-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12249&classid=1> | 2026-12-13 19:20:03 | `a37b84b3d81d61af` |
+| [Nghị định 112/2003/NĐ-CP](nghi-dinh/112-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12257&classid=1> | 2026-12-13 19:20:00 | `66fc80a98c5b2a57` |
+| [Nghị định 117/2003/NĐ-CP](nghi-dinh/117-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12268&classid=1> | 2026-12-13 19:19:52 | `55fc3f3556f65b56` |
+| [Nghị định 116/2003/NĐ-CP](nghi-dinh/116-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12269&classid=1> | 2026-12-13 19:19:54 | `196690545fa28ba0` |
+| [Nghị định 115/2003/NĐ-CP](nghi-dinh/115-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12271&classid=1> | 2026-12-13 19:19:56 | `4914092196699df1` |
+| [Nghị định 114/2003/NĐ-CP](nghi-dinh/114-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12279&classid=1> | 2026-12-13 19:19:58 | `e4ed18db4d22de50` |
+| [Nghị định 118/2003/NĐ-CP](nghi-dinh/118-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12281&classid=1> | 2026-12-13 19:19:49 | `3b57b44c9d52cd81` |
+| [Nghị định 119/2003/NĐ-CP](nghi-dinh/119-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12283&classid=1> | 2026-12-13 19:19:47 | `22ba8bc990ef8bb6` |
+| [Nghị định 120/2003/NĐ-CP](nghi-dinh/120-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12285&classid=1> | 2026-12-13 19:19:45 | `0d31e2634bc2e0f4` |
+| [Nghị định 123/2003/NĐ-CP](nghi-dinh/123-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12300&classid=1> | 2026-12-13 19:19:39 | `a7f7afda07f6f128` |
+| [Nghị định 122/2003/NĐ-CP](nghi-dinh/122-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12302&classid=1> | 2026-12-13 19:19:41 | `4feee248069fb6d8` |
+| [Nghị định 121/2003/NĐ-CP](nghi-dinh/121-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12304&classid=1> | 2026-12-13 19:19:43 | `f1a9e16fbef631da` |
+| [Nghị định 127/2003/NĐ-CP](nghi-dinh/127-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12320&classid=1> | 2026-12-13 19:19:35 | `c73811d6c5626344` |
+| [Nghị định 130/2003/NĐ-CP](nghi-dinh/130-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12331&classid=1> | 2026-12-13 19:19:31 | `142e6783f8c68bcb` |
+| [Nghị định 129/2003/NĐ-CP](nghi-dinh/129-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12332&classid=1> | 2026-12-13 19:19:33 | `37739996a537f996` |
+| [Nghị định 132/2003/ND-CP](nghi-dinh/132-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12338&classid=1> | 2026-12-13 19:19:26 | `8fda41e227b8db7a` |
+| [Nghị định 131/2003/NĐ-CP](nghi-dinh/131-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12344&classid=1> | 2026-12-13 19:19:29 | `60fa1e503041aa0e` |
+| [Nghị định 133/2003/NĐ-CP](nghi-dinh/133-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12345&classid=1> | 2026-12-13 19:19:24 | `d02f816ae636aadc` |
+| [Nghị định 137/2003/NĐ-CP](nghi-dinh/137-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12353&classid=1> | 2026-12-13 19:19:17 | `fd177c17bf509293` |
+| [Nghị định 135/2003/NĐ-CP](nghi-dinh/135-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12362&classid=1> | 2026-12-13 19:19:20 | `50165f29eaa44c08` |
+| [Nghị định 139/2003/NĐ-CP](nghi-dinh/139-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12364&classid=1> | 2026-12-13 19:19:13 | `9471311e973e87a4` |
+| [Nghị định 138/2003/NĐ-CP](nghi-dinh/138-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12365&classid=1> | 2026-12-13 19:19:15 | `b4785bac2aea1a26` |
+| [Nghị định 141/2003/NĐ-CP](nghi-dinh/141-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12367&classid=1> | 2026-12-13 19:19:11 | `bef841db97e67964` |
+| [Nghị định 134/2003/Đ-CP](nghi-dinh/134-2003-d-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12370&classid=1> | 2026-12-13 19:19:22 | `1edccab50b28bc0c` |
+| [Nghị định 142/2003/NĐ-CP](nghi-dinh/142-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12379&classid=1> | 2026-12-13 19:19:08 | `fd207dbc8fdec154` |
+| [Nghị định 144/2003/NĐ-CP](nghi-dinh/144-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12383&classid=1> | 2026-12-13 19:19:04 | `a819a629a14e073b` |
+| [Nghị định 143/2003/NĐ-CP](nghi-dinh/143-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12384&classid=1> | 2026-12-13 19:19:06 | `754247be0f91afd4` |
+| [Nghị định 147/2003/NĐ-CP](nghi-dinh/147-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12385&classid=1> | 2026-12-13 19:18:58 | `29bef8f3f7164d80` |
+| [Nghị định 145/2003/NĐ-CP](nghi-dinh/145-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12387&classid=1> | 2026-12-13 19:19:02 | `414c90438419d10c` |
+| [Nghị định 148/2003/NĐ-CP](nghi-dinh/148-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12388&classid=1> | 2026-12-13 19:18:55 | `f724054bbf73eb14` |
+| [Nghị định 146/2003/NĐ-CP](nghi-dinh/146-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12389&classid=1> | 2026-12-13 19:19:00 | `00938da41fa981d9` |
+| [Nghị định 157/2003/NĐ-CP](nghi-dinh/157-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12393&classid=1> | 2026-12-13 19:18:35 | `647ba4f44ef9132f` |
+| [Nghị định 158/2003/NĐ-CP](nghi-dinh/158-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12395&classid=1> | 2026-12-13 19:18:33 | `4d5f976850210327` |
+| [Nghị định 156/2003/NĐ-CP](nghi-dinh/156-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12396&classid=1> | 2026-12-13 19:18:38 | `ca2bf8fb42d2ae38` |
+| [Nghị định 155/2003/NĐ-CP](nghi-dinh/155-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12398&classid=1> | 2026-12-13 19:18:40 | `c647e48e8a606540` |
+| [Nghị định 154/2003/NĐ-CP](nghi-dinh/154-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12399&classid=1> | 2026-12-13 19:18:43 | `3f0aa0bc7f412605` |
+| [Nghị định 184/CP](nghi-dinh/184-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=124&classid=1> | 2026-12-13 19:35:58 | `dccc71b7ec967c31` |
+| [Nghị định 149/2003/NĐ-CP](nghi-dinh/149-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12400&classid=1> | 2026-12-13 19:18:53 | `efb68b893f84135a` |
+| [Nghị định 153/2003/NĐ-CP](nghi-dinh/153-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12401&classid=1> | 2026-12-13 19:18:44 | `faa2782132204899` |
+| [Nghị định 150/2003/NĐ-CP](nghi-dinh/150-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12403&classid=1> | 2026-12-13 19:18:51 | `fb6abc5c502b7568` |
+| [Nghị định 152/2003/NĐ-CP](nghi-dinh/152-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12405&classid=1> | 2026-12-13 19:18:46 | `6f397ae55c069af0` |
+| [Nghị định 151/2003/NĐ-CP](nghi-dinh/151-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12410&classid=1> | 2026-12-13 19:18:49 | `8b7b63616eaec478` |
+| [Nghị định 163/2003/NĐ-CP](nghi-dinh/163-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12420&classid=1> | 2026-12-13 19:18:22 | `d6ab6f5eab51897d` |
+| [Nghị định 159/2003/NĐ-CP](nghi-dinh/159-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12426&classid=1> | 2026-12-13 19:18:31 | `f0a5bc0ce5157b3d` |
+| [Nghị định 162/2003/NĐ-CP](nghi-dinh/162-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12430&classid=1> | 2026-12-13 19:18:24 | `5276b275cec2e707` |
+| [Nghị định 160/2003/NĐ-CP](nghi-dinh/160-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12431&classid=1> | 2026-12-13 19:18:28 | `833fccb715af28e4` |
+| [Nghị định 161/2003/NĐ-CP](nghi-dinh/161-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12433&classid=1> | 2026-12-13 19:18:27 | `ec79f0fa9a44cbfc` |
+| [Nghị định 164/2003/NĐ-CP](nghi-dinh/164-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12468&classid=1> | 2026-12-13 19:18:20 | `2d5fe91a5832b163` |
+| [Nghị định 167/2003/NĐ-CP](nghi-dinh/167-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12469&classid=1> | 2026-12-13 19:18:13 | `17cb1b1da7078848` |
+| [Nghị định 165/2003/NĐ-CP](nghi-dinh/165-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12470&classid=1> | 2026-12-13 19:18:17 | `369bf483f662f177` |
+| [Nghị định 169/2003/NĐ-CP](nghi-dinh/169-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12474&classid=1> | 2026-12-13 19:18:09 | `1f0625f63d07295c` |
+| [Nghị định 168/2003/NĐ-CP](nghi-dinh/168-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12475&classid=1> | 2026-12-13 19:18:11 | `42a0d1c88cd1cf91` |
+| [Nghị định 166/2003/NĐ-CP](nghi-dinh/166-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12476&classid=1> | 2026-12-13 19:18:15 | `e2000e13dcb9f524` |
+| [Nghị định 170/2003/NĐ-CP](nghi-dinh/170-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12477&classid=1> | 2026-12-13 19:18:06 | `df3b1d8aecf6c6a0` |
+| [Nghị định 26/2004/NĐ-CP](nghi-dinh/26-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12495&classid=1> | 2026-12-13 19:17:02 | `600c5e751db956c5` |
+| [Nghị định 21/2004/NĐ-CP](nghi-dinh/21-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12496&classid=1> | 2026-12-13 19:17:14 | `4cb5dd145c3f1d70` |
+| [Nghị định 29/2004/NĐ-CP](nghi-dinh/29-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12498&classid=1> | 2026-12-13 19:16:55 | `51226e9adfee071a` |
+| [Nghị định 16/2004/NĐ-CP](nghi-dinh/16-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12500&classid=1> | 2026-12-13 19:17:26 | `d7b5f502c389f7f8` |
+| [Nghị định 22/2004/NĐ-CP](nghi-dinh/22-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12501&classid=1> | 2026-12-13 19:17:11 | `82516ba73c755a77` |
+| [Nghị định 13/2004/NĐ-CP](nghi-dinh/13-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12502&classid=1> | 2026-12-13 19:17:32 | `92b4775fe1c35a42` |
+| [Nghị định 14/2004/NĐ-CP](nghi-dinh/14-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12504&classid=1> | 2026-12-13 19:17:30 | `a4c689049ede5769` |
+| [Nghị định 25/2004/NĐ-CP](nghi-dinh/25-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12506&classid=1> | 2026-12-13 19:17:05 | `30cc5a6f47c377df` |
+| [Nghị định 23/2004/NĐ-CP](nghi-dinh/23-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12507&classid=1> | 2026-12-13 19:17:09 | `9b8a42533b9b52dc` |
+| [Nghị định 24/2004/NĐ-CP](nghi-dinh/24-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12510&classid=1> | 2026-12-13 19:17:07 | `3a292e9ff9ec1924` |
+| [Nghị định 18/2004/NĐ-CP](nghi-dinh/18-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12512&classid=1> | 2026-12-13 19:17:20 | `7ff84856b35e35fd` |
+| [Nghị định 28/2004/NĐ-CP](nghi-dinh/28-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12514&classid=1> | 2026-12-13 19:16:57 | `4fae80901b2e0a1d` |
+| [Nghị định 17/2004/NĐ-CP](nghi-dinh/17-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12515&classid=1> | 2026-12-13 19:17:23 | `b0cd65065071173b` |
+| [Nghị định 19/2004/NĐ-CP](nghi-dinh/19-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12516&classid=1> | 2026-12-13 19:17:18 | `51912e76282926e4` |
+| [Nghị định 15/2004/NĐ-CP](nghi-dinh/15-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12519&classid=1> | 2026-12-13 19:17:28 | `c09b9d984fa1af68` |
+| [Nghị định 20/2004/NĐ-CP](nghi-dinh/20-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12520&classid=1> | 2026-12-13 19:17:16 | `85fc69fbbf72ff7f` |
+| [Nghị định 27/2004/NĐ-CP](nghi-dinh/27-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12525&classid=1> | 2026-12-13 19:17:00 | `93fe51c655a89c19` |
+| [Nghị định 31/2004/NĐ-CP](nghi-dinh/31-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12526&classid=1> | 2026-12-13 19:16:52 | `910399a64edcf9a2` |
+| [Nghị định 03/2004/NĐ-CP](nghi-dinh/03-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12530&classid=1> | 2026-12-13 19:17:53 | `64473244222ec50f` |
+| [Nghị định 46/2004/NĐ-CP](nghi-dinh/46-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12603&classid=1> | 2026-12-13 19:16:17 | `11cfbe693fdfab02` |
+| [Nghị định 02/2004/NĐ-CP](nghi-dinh/02-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12604&classid=1> | 2026-12-13 19:17:56 | `94a6b0a7c8b306cc` |
+| [Nghị định 32/2004/NĐ-CP](nghi-dinh/32-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12605&classid=1> | 2026-12-13 19:16:49 | `5d32f9901876e29d` |
+| [Nghị định 33/2004/NĐ-CP](nghi-dinh/33-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12606&classid=1> | 2026-12-13 19:16:47 | `32a0a899b4527ef2` |
+| [Nghị định 34/2004/NĐ-CP](nghi-dinh/34-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12607&classid=1> | 2026-12-13 19:16:45 | `16625677e3f8c329` |
+| [Nghị định 37/2004/NĐ-CP](nghi-dinh/37-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12608&classid=1> | 2026-12-13 19:16:39 | `5bada4496ce96984` |
+| [Nghị định 36/2004/NĐ-CP](nghi-dinh/36-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12610&classid=1> | 2026-12-13 19:16:41 | `c067f2ea7c3a44a6` |
+| [Nghị định 35/2004/NĐ-CP](nghi-dinh/35-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12611&classid=1> | 2026-12-13 19:16:43 | `77342065183a52ca` |
+| [Nghị định 38/2004/NĐ-CP](nghi-dinh/38-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12612&classid=1> | 2026-12-13 19:16:35 | `b84ce1e67591afcf` |
+| [Nghị định 39/2004/NĐ-CP](nghi-dinh/39-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12613&classid=1> | 2026-12-13 19:16:33 | `76308288abc11df9` |
+| [Nghị định 47/2004/NĐ-CP](nghi-dinh/47-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12614&classid=1> | 2026-12-13 19:16:15 | `e8582dc0e5b6ae65` |
+| [Nghị định 40/2004/NĐ-CP](nghi-dinh/40-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12617&classid=1> | 2026-12-13 19:16:31 | `1096e8d6064569b4` |
+| [Nghị định 42/2004/NĐ-CP](nghi-dinh/42-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12619&classid=1> | 2026-12-13 19:16:26 | `bf82206fafc4d415` |
+| [Nghị định 43/2004/NĐ-CP](nghi-dinh/43-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12620&classid=1> | 2026-12-13 19:16:24 | `b304b7c008c8ea35` |
+| [Nghị định 41/2004/NĐ-CP](nghi-dinh/41-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12621&classid=1> | 2026-12-13 19:16:29 | `be784995f3484240` |
+| [Nghị định 44/2004/NĐ-CP](nghi-dinh/44-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12622&classid=1> | 2026-12-13 19:16:22 | `23f5e5b42e546265` |
+| [Nghị định 45/2004/NĐ-CP](nghi-dinh/45-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12623&classid=1> | 2026-12-13 19:16:20 | `a4f2d9494749d1f0` |
+| [Nghị định 65/2004/NĐ-CP](nghi-dinh/65-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12626&classid=1> | 2026-12-13 19:15:31 | `8fa6ac4075fa97da` |
+| [Nghị định 64/2004/NĐ-CP](nghi-dinh/64-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12630&classid=1> | 2026-12-13 19:15:33 | `c86ed5e91fc186d5` |
+| [Nghị định 62/2004/NĐ-CP](nghi-dinh/62-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12631&classid=1> | 2026-12-13 19:15:39 | `e423ca05dfc29d5b` |
+| [Nghị định 63/2004/NĐ-CP](nghi-dinh/63-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12633&classid=1> | 2026-12-13 19:15:37 | `c7b529e3a30e309d` |
+| [Nghị định 59/2004/NĐ-CP](nghi-dinh/59-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12635&classid=1> | 2026-12-13 19:15:46 | `83b4fd75c357ccb7` |
+| [Nghị định 61/2004/NĐ-CP](nghi-dinh/61-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12636&classid=1> | 2026-12-13 19:15:41 | `1017e99f171b5f60` |
+| [Nghị định 57/2004/NĐ-CP](nghi-dinh/57-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12637&classid=1> | 2026-12-13 19:15:50 | `78297cb5fea8edf6` |
+| [Nghị định 56/2004/NĐ-CP](nghi-dinh/56-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12638&classid=1> | 2026-12-13 19:15:53 | `ffb6d66f24f54cd4` |
+| [Nghị định 52/2004/NĐ-CP](nghi-dinh/52-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12639&classid=1> | 2026-12-13 19:16:03 | `5319a4666d9833f7` |
+| [Nghị định 48/2004/NĐ-CP](nghi-dinh/48-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12640&classid=1> | 2026-12-13 19:16:13 | `083b64c28045b990` |
+| [Nghị định 51/2004/NĐ-CP](nghi-dinh/51-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12641&classid=1> | 2026-12-13 19:16:06 | `9e9927b0593e5c6f` |
+| [Nghị định 55/2004/NĐ-CP](nghi-dinh/55-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12642&classid=1> | 2026-12-13 19:15:56 | `853cf3ed7e80718b` |
+| [Nghị định 54/2004/NĐ-CP](nghi-dinh/54-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12643&classid=1> | 2026-12-13 19:15:58 | `3b2abb44bbc5bbb0` |
+| [Nghị định 60/2004/NĐ-CP](nghi-dinh/60-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12644&classid=1> | 2026-12-13 19:15:43 | `18b46d503fdcd631` |
+| [Nghị định 50/2004/NĐ-CP](nghi-dinh/50-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12645&classid=1> | 2026-12-13 19:16:07 | `2d31e2dd9c753bf8` |
+| [Nghị định 49/2004/NĐ-CP](nghi-dinh/49-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12646&classid=1> | 2026-12-13 19:16:10 | `4623913da9997ca4` |
+| [Nghị định 58/2004/NĐ-CP](nghi-dinh/58-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12647&classid=1> | 2026-12-13 19:15:48 | `188f8f2a5f6f4137` |
+| [Nghị định 53/2004/NĐ-CP](nghi-dinh/53-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12648&classid=1> | 2026-12-13 19:16:01 | `22c8cac5a847a577` |
+| [Nghị định 66/2004/NĐ-CP](nghi-dinh/66-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12650&classid=1> | 2026-12-13 19:15:28 | `2cc9128fb9dd6fad` |
+| [Nghị định 98/2004/NĐ-CP](nghi-dinh/98-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12651&classid=1> | 2026-12-13 19:14:16 | `cf394e7de2604430` |
+| [Nghị định 99/2004/NĐ-CP](nghi-dinh/99-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12653&classid=1> | 2026-12-13 19:14:14 | `497dc765b97af24b` |
+| [Nghị định 73/2004/NĐ-CP](nghi-dinh/73-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12655&classid=1> | 2026-12-13 19:14:54 | `d8c2ff94efb56ce7` |
+| [Nghị định 101/2004/NĐ-CP](nghi-dinh/101-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12656&classid=1> | 2026-12-13 19:14:09 | `7ba34361523940a2` |
+| [Nghị định 85/2004/NĐ-CP](nghi-dinh/85-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12657&classid=1> | 2026-12-13 19:14:43 | `6e30719d675bab0e` |
+| [Nghị định 69/2004/NĐ-CP](nghi-dinh/69-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12660&classid=1> | 2026-12-13 19:15:03 | `33b6ac90e97e3abf` |
+| [Nghị định 84/2004/NĐ-CP](nghi-dinh/84-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12661&classid=1> | 2026-12-13 19:14:45 | `d16424edc53a64c0` |
+| [Nghị định 95/2004/NĐ-CP](nghi-dinh/95-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12662&classid=1> | 2026-12-13 19:14:23 | `8d1cae16febe5297` |
+| [Nghị định 71/2004/NĐ-CP](nghi-dinh/71-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12663&classid=1> | 2026-12-13 19:14:59 | `bd91c0ea99ac2c0d` |
+| [Nghị định 67/2004/NĐ-CP](nghi-dinh/67-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12664&classid=1> | 2026-12-13 19:15:05 | `a7fc0ef6cbfbb928` |
+| [Nghị định 88/2004/NĐ-CP](nghi-dinh/88-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12665&classid=1> | 2026-12-13 19:14:38 | `fab2c5e08e03c181` |
+| [Nghị định 90/2004/NĐ-CP](nghi-dinh/90-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12667&classid=1> | 2026-12-13 19:14:34 | `f97435103f9dc11d` |
+| [Nghị định 81/2004/NĐ-CP](nghi-dinh/81-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12673&classid=1> | 2026-12-13 19:14:50 | `dabd522e422dbcc4` |
+| [Nghị định 100/2004/NĐ-CP](nghi-dinh/100-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12674&classid=1> | 2026-12-13 19:14:12 | `dc91db37d0df56d5` |
+| [Nghị định 102/2004/NĐ-CP](nghi-dinh/102-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12675&classid=1> | 2026-12-13 19:14:07 | `a2ad8ce2936562cc` |
+| [Nghị định 96/2004/NĐ-CP](nghi-dinh/96-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12676&classid=1> | 2026-12-13 19:14:21 | `dd511f43c8e25633` |
+| [Nghị định 80/2004/NĐ-CP](nghi-dinh/80-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12678&classid=1> | 2026-12-13 19:14:52 | `3c22b71517c62908` |
+| [Nghị định 83/2004/NĐ-CP](nghi-dinh/83-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12679&classid=1> | 2026-12-13 19:14:47 | `f9038c5be1592f3e` |
+| [Nghị định 94/2004/NĐ-CP](nghi-dinh/94-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12680&classid=1> | 2026-12-13 19:14:25 | `94ea6fa361d9a000` |
+| [Nghị định 89/2004/NĐ-CP](nghi-dinh/89-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12682&classid=1> | 2026-12-13 19:14:36 | `1e097394a2ca6e2e` |
+| [Nghị định 70/2004/NĐ-CP](nghi-dinh/70-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12683&classid=1> | 2026-12-13 19:15:01 | `509d342cec3a1b25` |
+| [Nghị định 92/2004/NĐ-CP](nghi-dinh/92-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12684&classid=1> | 2026-12-13 19:14:29 | `fb077fcba88f8036` |
+| [Nghị định 91/2004/NĐ-CP](nghi-dinh/91-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12686&classid=1> | 2026-12-13 19:14:31 | `25fb54eaf3fc3d9a` |
+| [Nghị định 93/2004/NĐ-CP](nghi-dinh/93-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12689&classid=1> | 2026-12-13 19:14:27 | `87c09f5617d5cc55` |
+| [Nghị định 72/2004/NĐ-CP](nghi-dinh/72-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12692&classid=1> | 2026-12-13 19:14:56 | `65fa7683cb191c0e` |
+| [Nghị định 87/2004/NĐ-CP](nghi-dinh/87-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12693&classid=1> | 2026-12-13 19:14:41 | `17dc717f271b3c67` |
+| [Nghị định 68/2004/NĐ-CP](nghi-dinh/68-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12696&classid=1> | 2026-12-13 19:15:27 | `4393ca44afc2ef22` |
+| [Nghị định 75/2004/NĐ-CP](nghi-dinh/75-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12697&classid=1> | 2026-12-13 19:15:21 | `949c604965c412d6` |
+| [Nghị định 97/2004/NĐ-CP](nghi-dinh/97-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12698&classid=1> | 2026-12-13 19:14:18 | `27db7c9f1506c8c3` |
+| [Nghị định 76/2004/NĐ-CP](nghi-dinh/76-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12699&classid=1> | 2026-12-13 19:15:19 | `89bee3c69605e585` |
+| [Nghị định 78/2004/NĐ-CP](nghi-dinh/78-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12700&classid=1> | 2026-12-13 19:15:14 | `41c4fe92881879cd` |
+| [Nghị định 77/2004/NĐ-CP](nghi-dinh/77-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12704&classid=1> | 2026-12-13 19:15:16 | `5c4d6ba56476b196` |
+| [Nghị định 103/2004/NĐ-CP](nghi-dinh/103-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12705&classid=1> | 2026-12-13 19:14:05 | `fc779efa7db90432` |
+| [Nghị định 82/2004/NĐ-CP](nghi-dinh/82-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12706&classid=1> | 2026-12-13 19:15:10 | `d888ca5c20d3bafc` |
+| [Nghị định 74/2004/NĐ-CP](nghi-dinh/74-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12707&classid=1> | 2026-12-13 19:15:23 | `42bcb4157dc9b5fd` |
+| [Nghị định 79/2004/NĐ-CP](nghi-dinh/79-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12708&classid=1> | 2026-12-13 19:15:12 | `222b44fe56b8d3d1` |
+| [Nghị định 86/2004/NĐ-CP](nghi-dinh/86-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12709&classid=1> | 2026-12-13 19:15:07 | `2e452cf2329eb4ce` |
+| [Nghị định 104/2004/NĐ-CP](nghi-dinh/104-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12740&classid=1> | 2026-12-13 19:14:03 | `70835bb919e2823f` |
+| [Nghị định 105/2004/NĐ-CP](nghi-dinh/105-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12762&classid=1> | 2026-12-13 19:14:00 | `1fb2454e36bce34c` |
+| [Nghị định 109/2004/NĐ-CP](nghi-dinh/109-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12766&classid=1> | 2026-12-13 19:13:51 | `51c9cf8d6186966b` |
+| [Nghị định 113/2004/NĐ-CP](nghi-dinh/113-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12770&classid=1> | 2026-12-13 19:13:42 | `a99a9e05d3a498ee` |
+| [Nghị định 108/2004/NĐ-CP](nghi-dinh/108-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12780&classid=1> | 2026-12-13 19:13:53 | `b516c4e962b01a8b` |
+| [Nghị định 115/2004/NĐ-CP](nghi-dinh/115-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12789&classid=1> | 2026-12-13 19:13:38 | `cc851275cab6d827` |
+| [Nghị định 112/2004/NĐ-CP](nghi-dinh/112-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12804&classid=1> | 2026-12-13 19:13:45 | `4d7551daa31e9a1f` |
+| [Nghị định 106/2004/NĐ-CP](nghi-dinh/106-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12822&classid=1> | 2026-12-13 19:13:58 | `63bc29001d04d50d` |
+| [Nghị định 111/2004/NĐ-CP](nghi-dinh/111-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12839&classid=1> | 2026-12-13 19:13:47 | `73966f20bd25b36e` |
+| [Nghị định 107/2004/NĐ-CP](nghi-dinh/107-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12861&classid=1> | 2026-12-13 19:13:56 | `e545abce115a5f48` |
+| [Nghị định 114/2004/NĐ-CP](nghi-dinh/114-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12863&classid=1> | 2026-12-13 19:13:40 | `8307bd4f5e9daf80` |
+| [Nghị định 110/2004/NĐ-CP](nghi-dinh/110-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12892&classid=1> | 2026-12-13 19:13:49 | `a8e05b1da6b6b71a` |
+| [Nghị định 122/2004/NĐ-CP](nghi-dinh/122-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12914&classid=1> | 2026-12-13 19:13:17 | `d80ec9237a2f2154` |
+| [Nghị định 120/2004/NĐ-CP](nghi-dinh/120-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12915&classid=1> | 2026-12-13 19:13:27 | `9f0f2ac03ad2286f` |
+| [Nghị định 123/2004/NĐ-CP](nghi-dinh/123-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12918&classid=1> | 2026-12-13 19:13:22 | `0e2db49c54b032b1` |
+| [Nghị định 118/2004/NĐ-CP](nghi-dinh/118-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12935&classid=1> | 2026-12-13 19:13:31 | `61d9c091200f6223` |
+| [Nghị định 119/2004/NĐ-CP](nghi-dinh/119-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12938&classid=1> | 2026-12-13 19:13:29 | `dbe40fe5a2e9b3ee` |
+| [Nghị định 126/2004/NĐ-CP](nghi-dinh/126-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12944&classid=1> | 2026-12-13 19:13:13 | `20b4b0a3beb021b1` |
+| [Nghị định 124/2004/NĐ-CP](nghi-dinh/124-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12947&classid=1> | 2026-12-13 19:13:19 | `d10871bee33474ae` |
+| [Nghị định 121/2004/NĐ-CP](nghi-dinh/121-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12952&classid=1> | 2026-12-13 19:13:25 | `716ee89b1a7c5a68` |
+| [Nghị định 125/2004/NĐ-CP](nghi-dinh/125-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12957&classid=1> | 2026-12-13 19:13:15 | `8b9563c32e24ca8f` |
+| [Nghị định 129/2004/NĐ-CP](nghi-dinh/129-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12972&classid=1> | 2026-12-13 19:13:06 | `33cf3dd852cea4a9` |
+| [Nghị định 131/2004/NĐ-CP](nghi-dinh/131-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12973&classid=1> | 2026-12-13 19:13:02 | `d3742a10b01f9b64` |
+| [Nghị định 132/2004/NĐ-CP](nghi-dinh/132-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12984&classid=1> | 2026-12-13 19:12:59 | `8cf49094f9c95360` |
+| [Nghị định 128/2004/NĐ-CP](nghi-dinh/128-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12985&classid=1> | 2026-12-13 19:13:08 | `f0dc8dc4e33f93cf` |
+| [Nghị định 130/2004/NĐ-CP](nghi-dinh/130-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12986&classid=1> | 2026-12-13 19:13:04 | `1f294dc13b166013` |
+| [Nghị định 127/2004/NĐ-CP](nghi-dinh/127-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12987&classid=1> | 2026-12-13 19:13:11 | `d33029db736113f7` |
+| [Nghị định 134/2004/NĐ-CP](nghi-dinh/134-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=12991&classid=1> | 2026-12-13 19:12:55 | `69241c94f23ae4af` |
+| [Nghị định 133/2004/NĐ-CP](nghi-dinh/133-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13005&classid=1> | 2026-12-13 19:12:57 | `725de0eb100c50fb` |
+| [Nghị định 135/2004/NĐ-CP](nghi-dinh/135-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13006&classid=1> | 2026-12-13 19:12:53 | `38ccb723395d8fa0` |
+| [Nghị định 136/2004/NĐ-CP](nghi-dinh/136-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13012&classid=1> | 2026-12-13 19:12:51 | `86a53404f3d2e766` |
+| [Nghị định 137/2004/NĐ-CP](nghi-dinh/137-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13013&classid=1> | 2026-12-13 19:12:48 | `c577216211021b53` |
+| [Nghị định 138/2004/NĐ-CP](nghi-dinh/138-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13014&classid=1> | 2026-12-13 19:12:46 | `cabaf8e4ab74726f` |
+| [Nghị định 140/2004/NĐ-CP](nghi-dinh/140-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13033&classid=1> | 2026-12-13 19:12:42 | `ccef900893ebccc6` |
+| [Nghị định 141/2004/NĐ-CP](nghi-dinh/141-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13034&classid=1> | 2026-12-13 19:12:39 | `f5b76f27918bea40` |
+| [Nghị định 142/2004/NĐ-CP](nghi-dinh/142-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13075&classid=1> | 2026-12-13 19:12:37 | `a01e35d43e938133` |
+| [Nghị định 144/2004/NĐ-CP](nghi-dinh/144-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13095&classid=1> | 2026-12-13 19:12:33 | `215ec8fd700cc1eb` |
+| [Nghị định 145/2004/NĐ-CP](nghi-dinh/145-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13096&classid=1> | 2026-12-13 19:12:31 | `4cadeaeb31b4c11f` |
+| [Nghị định 146/2004/NĐ-CP](nghi-dinh/146-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13105&classid=1> | 2026-12-13 19:12:28 | `abbbb90636acc3f0` |
+| [Nghị định 01/2004/NĐ-CP](nghi-dinh/01-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13118&classid=1> | 2026-12-13 19:17:58 | `1578ceadb11ab108` |
+| [Nghị định 04/2004/NĐ-CP](nghi-dinh/04-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13119&classid=1> | 2026-12-13 19:17:51 | `cfc0472946aa75af` |
+| [Nghị định 05/2004/NĐ-CP](nghi-dinh/05-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13120&classid=1> | 2026-12-13 19:17:48 | `a4ba950f92690dfc` |
+| [Nghị định 06/2004/NĐ-CP](nghi-dinh/06-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13121&classid=1> | 2026-12-13 19:17:47 | `e4f4cc9fc8e3d855` |
+| [Nghị định 07/2004/NĐ-CP](nghi-dinh/07-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13122&classid=1> | 2026-12-13 19:17:44 | `70efb09ce344101c` |
+| [Nghị định 09/2004/NĐ-CP](nghi-dinh/09-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13124&classid=1> | 2026-12-13 19:17:39 | `62e7566d7350978b` |
+| [Nghị định 11/2004/NĐ-CP](nghi-dinh/11-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13125&classid=1> | 2026-12-13 19:17:37 | `7f4e46529c26bcf8` |
+| [Nghị định 12/2004/NĐ-CP](nghi-dinh/12-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13126&classid=1> | 2026-12-13 19:17:35 | `55569f96fc2b1616` |
+| [Nghị định 116/2004/NĐ-CP](nghi-dinh/116-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13127&classid=1> | 2026-12-13 19:13:36 | `4ace90e33d15c2cf` |
+| [Nghị định 117/2004/NĐ-CP](nghi-dinh/117-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13128&classid=1> | 2026-12-13 19:13:34 | `18139ef008e887f5` |
+| [Nghị định 139/2004/NĐ-CP](nghi-dinh/139-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13148&classid=1> | 2026-12-13 19:12:44 | `c4801cf4ca6eece1` |
+| [Nghị định 147/2004/NĐ-CP](nghi-dinh/147-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13149&classid=1> | 2026-12-13 19:12:26 | `f1e832e1937e54da` |
+| [Nghị định 148/2004/NĐ-CP](nghi-dinh/148-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13150&classid=1> | 2026-12-13 19:12:24 | `f8294b6ba0a19363` |
+| [Nghị định 149/2004/NĐ-CP](nghi-dinh/149-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13151&classid=1> | 2026-12-13 19:12:22 | `a0e62918b9f973e6` |
+| [Nghị định 150/2004/NĐ-CP](nghi-dinh/150-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13152&classid=1> | 2026-12-13 19:12:20 | `ba97526938dd2829` |
+| [Nghị định 151/2004/NĐ-CP](nghi-dinh/151-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13161&classid=1> | 2026-12-13 19:12:17 | `015ef3311ea08dfc` |
+| [Nghị định 153/2004/NĐ-CP](nghi-dinh/153-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13167&classid=1> | 2026-12-13 19:12:13 | `5a6c5e49663dc23a` |
+| [Nghị định 152/2004/NĐ-CP](nghi-dinh/152-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13168&classid=1> | 2026-12-13 19:12:15 | `d06bb3e4b4f78670` |
+| [Nghị định 154/2004/NĐ-CP](nghi-dinh/154-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13171&classid=1> | 2026-12-13 19:12:11 | `e1532af02f7cf8b0` |
+| [Nghị định 155/2004/NĐ-CP](nghi-dinh/155-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13172&classid=1> | 2026-12-13 19:12:08 | `5e1a26e108cd12f1` |
+| [Nghị định 156/2004/NĐ-CP](nghi-dinh/156-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13180&classid=1> | 2026-12-13 19:12:06 | `7f2aafce502b3942` |
+| [Nghị định 157/2004/NĐ-CP](nghi-dinh/157-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13193&classid=1> | 2026-12-13 19:12:04 | `853556bfe475e2db` |
+| [Nghị định 158/2004/NĐ-CP](nghi-dinh/158-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13203&classid=1> | 2026-12-13 19:12:02 | `3fb57ed2fd5265e7` |
+| [Nghị định 159/2004/NĐ-CP](nghi-dinh/159-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13292&classid=1> | 2026-12-13 19:12:00 | `bdba3ffecad86be2` |
+| [Nghị định 160/21004/NĐ-CP](nghi-dinh/160-21004-nd-cp-2004.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13321&classid=1> | 2026-12-13 19:11:58 | `5cdbd8d637d99275` |
+| [Nghị định 161/2004/NĐ-CP](nghi-dinh/161-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13409&classid=1> | 2026-12-13 19:11:55 | `eb5efa2251eeb7ae` |
+| [Nghị định 162/2004/NĐ-CP](nghi-dinh/162-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13410&classid=1> | 2026-12-13 19:11:53 | `b60873fcb2ed09c2` |
+| [Nghị định 163/2004/NĐ-CP](nghi-dinh/163-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13411&classid=1> | 2026-12-13 19:11:51 | `0c6598d8b7664d72` |
+| [Nghị định 164/2004/NĐ-CP](nghi-dinh/164-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13416&classid=1> | 2026-12-13 19:11:49 | `0c25a6bacea5b703` |
+| [Nghị định 166/2004/NĐ-CP](nghi-dinh/166-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13438&classid=1> | 2026-12-13 19:11:44 | `375a2d9ce70399ee` |
+| [Nghị định 168/2004/NĐ-CP](nghi-dinh/168-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13439&classid=1> | 2026-12-13 19:11:42 | `712eabfd96155f05` |
+| [Nghị định 170/2004/NĐ-CP](nghi-dinh/170-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13440&classid=1> | 2026-12-13 19:11:37 | `e5fd88f556eaf9f7` |
+| [Nghị định 169/2004/NĐ-CP](nghi-dinh/169-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13443&classid=1> | 2026-12-13 19:11:40 | `f90fe0646642c148` |
+| [Nghị định 171/2004/NĐ-CP](nghi-dinh/171-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13449&classid=1> | 2026-12-13 19:11:35 | `81ac46323afcb1b2` |
+| [Nghị định 172/2004/NĐ-CP](nghi-dinh/172-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13450&classid=1> | 2026-12-13 19:11:33 | `7fe62ebbb856d4cc` |
+| [Nghị định 173/2004/NĐ-CP](nghi-dinh/173-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13456&classid=1> | 2026-12-13 19:11:31 | `ad6bc3d39ae1717e` |
+| [Nghị định 174/2004/NĐ-CP](nghi-dinh/174-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13457&classid=1> | 2026-12-13 19:11:29 | `8c12485609e2eabe` |
+| [Nghị định 165/2004/NĐ-CP](nghi-dinh/165-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13475&classid=1> | 2026-12-13 19:11:46 | `bc3b82552190a618` |
+| [Nghị định 175/2004/NĐ-CP](nghi-dinh/175-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13478&classid=1> | 2026-12-13 19:11:27 | `31551d25dd8ed336` |
+| [Nghị định 176/2004/NĐ-CP](nghi-dinh/176-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13479&classid=1> | 2026-12-13 19:11:24 | `34e7e0da37bfd2f0` |
+| [Nghị định 177/2004/NĐ-CP](nghi-dinh/177-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13480&classid=1> | 2026-12-13 19:11:22 | `04eeed39ce380bbc` |
+| [Nghị định 178/2004/NĐ-CP](nghi-dinh/178-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13489&classid=1> | 2026-12-13 19:11:20 | `7cb4e02c4e09b6d4` |
+| [Nghị định 179/2004/NĐ-CP](nghi-dinh/179-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13500&classid=1> | 2026-12-13 19:11:17 | `1f24aa44036cd9c1` |
+| [Nghị định 184/2004/NĐ-CP](nghi-dinh/184-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13514&classid=1> | 2026-12-13 19:11:06 | `b9cb338493823df6` |
+| [Nghị định 180/2004/NĐ-CP](nghi-dinh/180-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13515&classid=1> | 2026-12-13 19:11:15 | `b7054404071e1632` |
+| [Nghị định 181/2004/NĐ-CP](nghi-dinh/181-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13535&classid=1> | 2026-12-13 19:11:14 | `0a720039285d9de6` |
+| [Nghị định 182/2004/NĐ-CP](nghi-dinh/182-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13537&classid=1> | 2026-12-13 19:11:11 | `736652abbe154823` |
+| [Nghị định 183/2004/NĐ-CP](nghi-dinh/183-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13538&classid=1> | 2026-12-13 19:11:09 | `b0132535d5219f5b` |
+| [Nghị định 185/2004/NĐ-CP](nghi-dinh/185-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13542&classid=1> | 2026-12-13 19:11:04 | `801c90ea1baf35ce` |
+| [Nghị định 186/2004/NĐ-CP](nghi-dinh/186-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13543&classid=1> | 2026-12-13 19:11:02 | `e5d899743e30d48c` |
+| [Nghị định 191/2004/NĐ-CP](nghi-dinh/191-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13558&classid=1> | 2026-12-13 19:11:00 | `c68594a18085b960` |
+| [Nghị định 192/2004/NĐ-CP](nghi-dinh/192-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13568&classid=1> | 2026-12-13 19:10:58 | `034937eac1eb07a3` |
+| [Nghị định 193/2004/NĐ-CP](nghi-dinh/193-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13569&classid=1> | 2026-12-13 19:10:55 | `2a27636027d23213` |
+| [Nghị định 194/2004/NĐ-CP](nghi-dinh/194-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13570&classid=1> | 2026-12-13 19:10:53 | `a86119ea74d3d4e5` |
+| [Nghị định 195/2004/NĐ-CP](nghi-dinh/195-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13571&classid=1> | 2026-12-13 19:10:51 | `5b0f74703378ed46` |
+| [Nghị định 196/2004/NĐ-CP](nghi-dinh/196-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13572&classid=1> | 2026-12-13 19:10:49 | `a358467895ab0184` |
+| [Nghị định 197/2004/NĐ-CP](nghi-dinh/197-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13573&classid=1> | 2026-12-13 19:10:47 | `98a2919f003f9c60` |
+| [Nghị định 198/2004/NĐ-CP](nghi-dinh/198-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13574&classid=1> | 2026-12-13 19:10:44 | `525d223c758ad178` |
+| [Nghị định 200/2004/NĐ-CP](nghi-dinh/200-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13575&classid=1> | 2026-12-13 19:10:40 | `a82dbd46779cb25d` |
 | [Luật 19/2003/QH11](luat/19-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13583&classid=1> | 2026-12-13 09:00:23 | `104d7084e13249a0` |
+| [Nghị định 199/2004/NĐ-CP](nghi-dinh/199-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13585&classid=1> | 2026-12-13 19:10:42 | `bc0a25fed40fc006` |
+| [Nghị định 201/2004/NĐ-CP](nghi-dinh/201-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13591&classid=1> | 2026-12-13 19:10:38 | `391084f454480847` |
 | [Luật 18/2003/QH11](luat/18-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13634&classid=1> | 2026-12-13 09:00:25 | `00d4d1c333b41dab` |
+| [Nghị định 202/2004/NĐ-CP](nghi-dinh/202-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13637&classid=1> | 2026-12-13 19:10:36 | `9bce5d5af567ae4b` |
+| [Nghị định 203/2004/NĐ-CP](nghi-dinh/203-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13638&classid=1> | 2026-12-13 19:10:33 | `034f46b8f087c9da` |
+| [Nghị định 206/2004/NĐ-CP](nghi-dinh/206-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13639&classid=1> | 2026-12-13 19:10:13 | `45d9cf7bf75889e5` |
+| [Nghị định 207/2004/NĐ-CP](nghi-dinh/207-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13640&classid=1> | 2026-12-13 19:10:11 | `5e8b276e5dc36ed6` |
+| [Nghị định 208/2004/NĐ-CP](nghi-dinh/208-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13641&classid=1> | 2026-12-13 19:10:09 | `1a89801c5ab5f554` |
+| [Nghị định 209/2004/NĐ-CP](nghi-dinh/209-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13642&classid=1> | 2026-12-13 19:10:07 | `d4810b2fb95bd2b6` |
+| [Nghị định 210/2004/NĐ-CP](nghi-dinh/210-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13643&classid=1> | 2026-12-13 19:10:05 | `58e73daf41d12384` |
+| [Nghị định 205/2004/NĐ-CP](nghi-dinh/205-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13649&classid=1> | 2026-12-13 19:10:25 | `3c8c08856e1d195b` |
+| [Nghị định 204/2004/NĐ-CP](nghi-dinh/204-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13651&classid=1> | 2026-12-13 19:10:30 | `ae8ff3865a67f0c9` |
 | [Luật 27/2004/QH11](luat/27-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13656&classid=1> | 2026-12-13 09:00:03 | `29f7bf60ebc1a15f` |
 | [Luật 28/2004/QH11](luat/28-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13657&classid=1> | 2026-12-13 09:00:01 | `59ded19cb918339f` |
 | [Luật 29/2004/QH11](luat/29-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13658&classid=1> | 2026-12-13 08:59:59 | `e9fbc7f6e5b3bc7a` |
 | [Luật 30/2004/QH11](luat/30-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13659&classid=1> | 2026-12-13 08:59:57 | `169fefda101ef08d` |
 | [Luật 31/2004/QH11](luat/31-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13660&classid=1> | 2026-12-13 08:59:53 | `465fc8eec10986a9` |
 | [Luật 32/2004/QH11](luat/32-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13661&classid=1> | 2026-12-13 08:59:51 | `6c945682ad358f5f` |
+| [Nghị định 211/2004/ND-CP](nghi-dinh/211-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13668&classid=1> | 2026-12-13 19:10:03 | `1a7e0369ad9624c6` |
+| [Nghị định 212/2004/NĐ-CP](nghi-dinh/212-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13669&classid=1> | 2026-12-13 19:10:00 | `233b18daa5002206` |
+| [Nghị định 213/2004/NĐ-CP](nghi-dinh/213-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=13670&classid=1> | 2026-12-13 19:09:58 | `40fbe4c63f29c015` |
+| [Nghị định 08/2004/NĐ-CP](nghi-dinh/08-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14061&classid=1> | 2026-12-13 19:17:41 | `da87956d785a5c1a` |
+| [Nghị định 143/2004/NĐ-CP](nghi-dinh/143-2004-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14072&classid=1> | 2026-12-13 19:12:35 | `fc0a9777114b56d0` |
+| [Nghị định 93/CP](nghi-dinh/93-cp-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14083&classid=1> | 2026-12-13 19:36:52 | `ab1e97f4364ee3f5` |
+| [Nghị định 76/2002/NĐ-CP](nghi-dinh/76-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14118&classid=1> | 2026-12-13 19:25:49 | `c780e015d4459094` |
+| [Nghị định 87/2002/NĐ-CP](nghi-dinh/87-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14123&classid=1> | 2026-12-13 19:25:25 | `03f273ac2aef297f` |
+| [Nghị định 20/2003/NĐ-CP](nghi-dinh/20-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14144&classid=1> | 2026-12-13 19:23:17 | `2529b1d1e5423be3` |
+| [Nghị định 100/2002/NĐ-CP](nghi-dinh/100-2002-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14149&classid=1> | 2026-12-13 19:25:00 | `b9317927ccb437b9` |
+| [Nghị định 21/2003/NĐ-CP](nghi-dinh/21-2003-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14258&classid=1> | 2026-12-13 19:23:15 | `00011768adbe0262` |
+| [Nghị định 01/2005/NĐ-CP](nghi-dinh/01-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14305&classid=1> | 2026-12-13 19:09:49 | `274b1cf1c8b597ea` |
+| [Nghị định 02/2005/NĐ-CP](nghi-dinh/02-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14306&classid=1> | 2026-12-13 19:09:47 | `8aefde115cc7cbf8` |
+| [Nghị định 03/2005/NĐ-CP](nghi-dinh/03-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14312&classid=1> | 2026-12-13 19:09:45 | `29859811c3d21276` |
+| [Nghị định 04/2005/NĐ-CP](nghi-dinh/04-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14315&classid=1> | 2026-12-13 19:09:43 | `8215e35433507d72` |
+| [Nghị định 07/2005/NĐ-CP](nghi-dinh/07-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14333&classid=1> | 2026-12-13 19:09:40 | `5b0e76a0dc060128` |
+| [Nghị định 08/2005/NĐ-CP](nghi-dinh/08-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14334&classid=1> | 2026-12-13 19:09:38 | `f2557cfd7ea3988f` |
+| [Nghị định 09/2005/NĐ-CP](nghi-dinh/09-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14345&classid=1> | 2026-12-13 19:09:36 | `6a9c0b7655d29df8` |
+| [Nghị định 10/2005/NĐ-CP](nghi-dinh/10-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14346&classid=1> | 2026-12-13 19:09:34 | `3d4436427cd46463` |
+| [Nghị định 11/2005/NĐ-CP](nghi-dinh/11-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14354&classid=1> | 2026-12-13 19:09:32 | `9c0c123736685f7c` |
+| [Nghị định 13/2005/NĐ-CP](nghi-dinh/13-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14355&classid=1> | 2026-12-13 19:09:24 | `60eed832aed341b8` |
+| [Nghị định 12/2005/NĐ-CP](nghi-dinh/12-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14359&classid=1> | 2026-12-13 19:09:29 | `8b0d5837476e8097` |
+| [Nghị định 15/2005/NĐ-CP](nghi-dinh/15-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14362&classid=1> | 2026-12-13 19:09:18 | `67b746a88a3b9272` |
+| [Nghị định 16/2005/NĐ-CP](nghi-dinh/16-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14367&classid=1> | 2026-12-13 19:09:17 | `3d90f5369bd6d190` |
+| [Nghị định 18/2005/NĐ-CP](nghi-dinh/18-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14373&classid=1> | 2026-12-13 19:09:12 | `218d4d5f3af7d1c1` |
+| [Nghị định 19/2005/NĐ-CP](nghi-dinh/19-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14377&classid=1> | 2026-12-13 19:09:09 | `93549f6a8364632a` |
+| [Nghị định 20/2005/NĐ-CP](nghi-dinh/20-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14378&classid=1> | 2026-12-13 19:09:07 | `5c6595a524cce463` |
+| [Nghị định 21/2005/NĐ-CP](nghi-dinh/21-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14379&classid=1> | 2026-12-13 19:09:05 | `f387ef42203ed442` |
+| [Nghị định 24/2005/NĐ-CP](nghi-dinh/24-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14380&classid=1> | 2026-12-13 19:08:58 | `920b231b553802b5` |
+| [Nghị định 22/2005/NĐ-CP](nghi-dinh/22-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14385&classid=1> | 2026-12-13 19:09:03 | `0efe1f7a76ba2c9c` |
+| [Nghị định 23/2005/NĐ-CP](nghi-dinh/23-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14386&classid=1> | 2026-12-13 19:09:00 | `b10683dc1bf3270d` |
+| [Nghị định 25/2005/NĐ-CP](nghi-dinh/25-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14387&classid=1> | 2026-12-13 19:08:56 | `2ebc73850ed69af6` |
+| [Nghị định 26/2005/NĐ-CP](nghi-dinh/26-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14388&classid=1> | 2026-12-13 19:08:54 | `87e5a7c2badbcd91` |
+| [Nghị định 27/2005/NĐ-CP](nghi-dinh/27-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14398&classid=1> | 2026-12-13 19:08:52 | `09577c77e72564de` |
+| [Nghị định 28/2005/NĐ-CP](nghi-dinh/28-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14404&classid=1> | 2026-12-13 19:08:50 | `ae24af6849ae31d2` |
+| [Nghị định 29/2005/NĐ-CP](nghi-dinh/29-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14416&classid=1> | 2026-12-13 19:08:48 | `46fba24f07cd31ce` |
+| [Nghị định 30/2005/NĐ-CP](nghi-dinh/30-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14417&classid=1> | 2026-12-13 19:08:45 | `c304447f0985b43f` |
+| [Nghị định 31/2005/NĐ-CP](nghi-dinh/31-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14418&classid=1> | 2026-12-13 19:08:42 | `40baf8edeb38f79c` |
+| [Nghị định 34/2005/NĐ-CP](nghi-dinh/34-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14425&classid=1> | 2026-12-13 19:08:36 | `cbc5e93b2f2d8a32` |
+| [Nghị định 35/2005/NĐ-CP](nghi-dinh/35-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14426&classid=1> | 2026-12-13 19:08:33 | `a1403b9d6f0cfa6d` |
+| [Nghị định 36/2005/NĐ-CP](nghi-dinh/36-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14427&classid=1> | 2026-12-13 19:08:31 | `b2ec274bb6f471fa` |
+| [Nghị định 37/2005/NĐ-CP](nghi-dinh/37-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14428&classid=1> | 2026-12-13 19:08:29 | `8f9e16e6bd209cb9` |
+| [Nghị định 38/2005/NĐ-CP](nghi-dinh/38-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14429&classid=1> | 2026-12-13 19:08:27 | `7a29b2a35bb0b4a8` |
+| [Nghị định 39/2005/NĐ-CP](nghi-dinh/39-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14430&classid=1> | 2026-12-13 19:08:24 | `4dd40717c3eaa80c` |
+| [Nghị định 40/2005/NĐ-CP](nghi-dinh/40-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14431&classid=1> | 2026-12-13 19:08:22 | `c4dfb796b355012d` |
+| [Nghị định 41/2005/NĐ-CP](nghi-dinh/41-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14445&classid=1> | 2026-12-13 19:08:20 | `5f57789a0847d27d` |
+| [Nghị định 42/2005/NĐ-CP](nghi-dinh/42-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14457&classid=1> | 2026-12-13 19:08:18 | `3e53d8a43f1585ae` |
+| [Nghị định 43/2005/NĐ-CP](nghi-dinh/43-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14469&classid=1> | 2026-12-13 19:08:15 | `c8e742420190c1de` |
+| [Nghị định 44/2005/NĐ-CP](nghi-dinh/44-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14470&classid=1> | 2026-12-13 19:08:13 | `af93e70546f435f3` |
+| [Nghị định 46/2005/NĐ-CP](nghi-dinh/46-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14479&classid=1> | 2026-12-13 19:08:11 | `a45b897711958383` |
+| [Nghị định 47/2005/NĐ-CP](nghi-dinh/47-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14480&classid=1> | 2026-12-13 19:08:10 | `7eca1ab778806e1e` |
+| [Nghị định 48/2005/NĐ-CP](nghi-dinh/48-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14481&classid=1> | 2026-12-13 19:08:07 | `3f41ad46b4a87216` |
+| [Nghị định 49/2005/NĐ-CP](nghi-dinh/49-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14482&classid=1> | 2026-12-13 19:08:05 | `65ece9a21b2b8996` |
+| [Nghị định 50/2005/NĐ-CP](nghi-dinh/50-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14483&classid=1> | 2026-12-13 19:08:02 | `4c93669875c021a4` |
+| [Nghị định 51/2005/NĐ-CP](nghi-dinh/51-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14484&classid=1> | 2026-12-13 19:08:00 | `bc6a1d24ad679c24` |
+| [Nghị định 52/2005/NĐ-CP](nghi-dinh/52-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14488&classid=1> | 2026-12-13 19:07:58 | `0edd2a47ae1ef581` |
+| [Quyết định 53/2002/QĐ-CP](quyet-dinh/53-2002-qd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14491&classid=1> | 2026-12-13 19:07:54 | `d9362df8da81fc21` |
+| [Nghị định 54/2005/NĐ-CP](nghi-dinh/54-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14492&classid=1> | 2026-12-13 19:07:51 | `a49b1f2fb1a1a027` |
+| [Nghị định 55/2005/NĐ-CP](nghi-dinh/55-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14505&classid=1> | 2026-12-13 19:07:49 | `a672e2b42f9393ed` |
+| [Nghị định 56/2005/NĐ-CP](nghi-dinh/56-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14506&classid=1> | 2026-12-13 19:07:47 | `7f0b44b0afdbac86` |
+| [Nghị định 58/2005/NĐ-CP](nghi-dinh/58-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14507&classid=1> | 2026-12-13 19:07:42 | `7d4efeb4b58e8d25` |
+| [Nghị định 57/2005/NĐ-CP](nghi-dinh/57-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14508&classid=1> | 2026-12-13 19:07:45 | `64a5f753f6e45b94` |
+| [Nghị định 59/2005/NĐ-CP](nghi-dinh/59-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14522&classid=1> | 2026-12-13 19:07:40 | `fd4a9229181bae7d` |
+| [Nghị định 61/2005/NĐ-CP](nghi-dinh/61-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14523&classid=1> | 2026-12-13 19:07:36 | `664c58149205d80c` |
+| [Nghị định 64/2005/NĐ-CP](nghi-dinh/64-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14524&classid=1> | 2026-12-13 19:07:29 | `c5b8e82b006d2c5a` |
+| [Nghị định 60/2005/NĐ-CP](nghi-dinh/60-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14543&classid=1> | 2026-12-13 19:07:39 | `96c9c2b01aa48756` |
+| [Nghị định 62/2005/NĐ-CP](nghi-dinh/62-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14546&classid=1> | 2026-12-13 19:07:34 | `e3d6e1b8ca80e4fd` |
+| [Nghị định 63/2005/NĐ-CP](nghi-dinh/63-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14547&classid=1> | 2026-12-13 19:07:32 | `db098fc99bc23972` |
+| [Nghị định 65/2005/NĐ-CP](nghi-dinh/65-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14548&classid=1> | 2026-12-13 19:07:27 | `661525442c952f90` |
+| [Nghị định 66/2005/NĐ-CP](nghi-dinh/66-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14549&classid=1> | 2026-12-13 19:07:25 | `5229a4ff2b68396c` |
+| [Nghị định 67/2005/NĐ-CP](nghi-dinh/67-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14550&classid=1> | 2026-12-13 19:07:23 | `eaf3603f95adc703` |
+| [Nghị định 68/2005/NĐ-CP](nghi-dinh/68-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14551&classid=1> | 2026-12-13 19:07:20 | `5ed264658e86e71e` |
+| [Nghị định 69/2005/NĐ-CP](nghi-dinh/69-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14562&classid=1> | 2026-12-13 19:07:18 | `7448d90b9072198f` |
+| [Nghị định 75/2005/NĐ-CP](nghi-dinh/75-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14589&classid=1> | 2026-12-13 19:07:05 | `3187546651308815` |
+| [Nghị định 73/2005/NĐ-CP](nghi-dinh/73-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14590&classid=1> | 2026-12-13 19:07:10 | `c4ca6f2382bdd2c5` |
+| [Nghị định 72/2005/NĐ-CP](nghi-dinh/72-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14591&classid=1> | 2026-12-13 19:07:12 | `2f2713eea35c85e9` |
+| [Nghị định 71/2005/NĐ-CP](nghi-dinh/71-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14592&classid=1> | 2026-12-13 19:07:14 | `b2b5debfb5c8e3c4` |
+| [Nghị định 70/2005/NĐ-CP](nghi-dinh/70-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14593&classid=1> | 2026-12-13 19:07:16 | `1e3a6aec7da75a7a` |
+| [Nghị định 74/2005/NĐ-CP](nghi-dinh/74-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14594&classid=1> | 2026-12-13 19:07:07 | `d633b3a54be50756` |
+| [Nghị định 76/2005/NĐ-CP](nghi-dinh/76-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14601&classid=1> | 2026-12-13 19:07:03 | `1ccf702e3e320bc7` |
+| [Nghị định 77/2005/NĐ-CP](nghi-dinh/77-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14609&classid=1> | 2026-12-13 19:07:01 | `95fed3cf9911a377` |
+| [Nghị định 78/2005/NĐ-CP](nghi-dinh/78-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14610&classid=1> | 2026-12-13 19:06:58 | `39461d01e5475a43` |
+| [Nghị định 79/2005/NĐ-CP](nghi-dinh/79-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14611&classid=1> | 2026-12-13 19:06:56 | `111de5e55303de0d` |
+| [Nghị định 80/2005/NĐ-CP](nghi-dinh/80-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14642&classid=1> | 2026-12-13 19:06:54 | `a32981b16602cbbe` |
+| [Nghị định 81/2005/NĐ-CP](nghi-dinh/81-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14643&classid=1> | 2026-12-13 19:06:52 | `313a737f24039da8` |
+| [Nghị định 33/2005/NĐ-CP](nghi-dinh/33-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14654&classid=1> | 2026-12-13 19:08:39 | `e68dbf647613692f` |
+| [Nghị định 14/2005/NĐ-CP](nghi-dinh/14-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14668&classid=1> | 2026-12-13 19:09:21 | `2b3607a02ce68308` |
+| [Nghị định 53/2005/NĐ-CP](nghi-dinh/53-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14679&classid=1> | 2026-12-13 19:07:56 | `19aa3718bd15e5ed` |
+| [Nghị định 32/2005/NĐ-CP](nghi-dinh/32-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14691&classid=1> | 2026-12-13 19:08:40 | `9d67aa8a4c0496ff` |
+| [Nghị định 83/2005/NĐ-CP](nghi-dinh/83-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14695&classid=1> | 2026-12-13 19:06:47 | `7ef52414ac50432f` |
+| [Nghị định 17/2005/NĐ-CP](nghi-dinh/17-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14698&classid=1> | 2026-12-13 19:09:14 | `59f20d3c52739b5d` |
+| [Nghị định 82/2005/NĐ-CP](nghi-dinh/82-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14712&classid=1> | 2026-12-13 19:06:50 | `304e25de24e94750` |
 | [Luật 40/2005/QH11](luat/40-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14753&classid=1> | 2026-12-13 08:59:26 | `53883cc1a89ff983` |
 | [Luật 33/2005/QH11](luat/33-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14754&classid=1> | 2026-12-13 08:59:39 | `305c2d10ea2b0dc9` |
 | [Luật 39/2005/QH11](luat/39-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14755&classid=1> | 2026-12-13 08:59:28 | `52049f345ade2a68` |
@@ -4972,9 +5518,133 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 42/2005/QH11](luat/42-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14763&classid=1> | 2026-12-13 08:59:43 | `19b349cc34d29981` |
 | [Luật 43/2005/QH11](luat/43-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14764&classid=1> | 2026-12-13 08:59:41 | `7db1c79e560cc4a3` |
 | [Luật 36/2005/QH11](luat/36-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14765&classid=1> | 2026-12-13 08:59:32 | `2fc655c0ee904709` |
+| [Nghị định 101/2005/NĐ-CP](nghi-dinh/101-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14797&classid=1> | 2026-12-13 19:06:32 | `fa5fd823173129a1` |
+| [Nghị định 102/2005/NĐ-CP](nghi-dinh/102-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14799&classid=1> | 2026-12-13 19:06:29 | `0beedd7e3efdcc2e` |
+| [Nghị định 104/2005/NĐ-CP](nghi-dinh/104-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14827&classid=1> | 2026-12-13 19:06:25 | `e6643d985ca9b7aa` |
+| [Nghị định 103/2005/NĐ-CP](nghi-dinh/103-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14828&classid=1> | 2026-12-13 19:06:27 | `44152b704c8ea6a7` |
+| [Nghị định 100/2005/NĐ-CP](nghi-dinh/100-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14832&classid=1> | 2026-12-13 19:06:44 | `191f6c588d0d33bc` |
+| [Nghị định 105/2005/NĐ-CP](nghi-dinh/105-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14833&classid=1> | 2026-12-13 19:06:23 | `af66ba634257cc28` |
+| [Nghị định 106/2005/NĐ-CP](nghi-dinh/106-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14834&classid=1> | 2026-12-13 19:06:21 | `eb7bbf1d9f09ca41` |
+| [Nghị định 107/2005/NĐ-CP](nghi-dinh/107-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14835&classid=1> | 2026-12-13 19:06:19 | `9829e5935d2cd266` |
+| [Nghị định 108/2005/NĐ-CP](nghi-dinh/108-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14836&classid=1> | 2026-12-13 19:06:16 | `7fb41849198af943` |
+| [Nghị định 327/HĐBT](nghi-dinh/327-hdbt-1991.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1484&classid=1> | 2026-12-13 19:37:05 | `e6529b04ec73198b` |
+| [Nghị định 109/2005/NĐ-CP](nghi-dinh/109-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14843&classid=1> | 2026-12-13 19:06:13 | `4fa11f6f2d8feb6e` |
+| [Nghị định 110/2005/NĐ-CP](nghi-dinh/110-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14844&classid=1> | 2026-12-13 19:06:11 | `653335d14ca424f4` |
+| [Nghị định 111/2005/NĐ-CP](nghi-dinh/111-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14845&classid=1> | 2026-12-13 19:06:09 | `32fd0f8433ed6ce6` |
+| [Nghị định 112/2005/NĐ-CP](nghi-dinh/112-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14846&classid=1> | 2026-12-13 19:06:07 | `08ce6cb333fb5b89` |
+| [Nghị định 113/2005/NĐ-CP](nghi-dinh/113-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14857&classid=1> | 2026-12-13 19:06:05 | `cba1f6205e6f57e8` |
+| [Nghị định 114/2005/NĐ-CP](nghi-dinh/114-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14858&classid=1> | 2026-12-13 19:06:02 | `df3acb75a0add0a5` |
+| [Nghị định 115/2005/NĐ-CP](nghi-dinh/115-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14859&classid=1> | 2026-12-13 19:06:00 | `83bd37a39281778b` |
+| [Nghị định 118/2005/NĐ-CP](nghi-dinh/118-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14862&classid=1> | 2026-12-13 19:05:56 | `c960f1f9343d3ac2` |
+| [Nghị định 117/2005/NĐ-CP](nghi-dinh/117-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14865&classid=1> | 2026-12-13 19:05:58 | `de6809c9b85e401d` |
+| [Nghị định 119/2005/NĐ-CP](nghi-dinh/119-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14892&classid=1> | 2026-12-13 19:05:54 | `f0db5c342dde3054` |
+| [Nghị định 121/2005/NĐ-CP](nghi-dinh/121-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14893&classid=1> | 2026-12-13 19:05:50 | `aa31bcf9f33b659b` |
+| [Nghị định 120/2005/NĐ-CP](nghi-dinh/120-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14894&classid=1> | 2026-12-13 19:05:52 | `56ebb65efc08936a` |
+| [Nghị định 123/2005/NĐ-CP](nghi-dinh/123-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14916&classid=1> | 2026-12-13 19:05:47 | `7491f736bd2f2554` |
+| [Nghị định 124/2005/NĐ-CP](nghi-dinh/124-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14917&classid=1> | 2026-12-13 19:05:45 | `b14b2802777841ff` |
+| [Nghị định 128/2005/NĐ-CP](nghi-dinh/128-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14925&classid=1> | 2026-12-13 19:05:43 | `edb2855e5e84736f` |
+| [Nghị định 129/2005/NĐ-CP](nghi-dinh/129-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14926&classid=1> | 2026-12-13 19:05:41 | `3ca49ca31f9b3b9b` |
+| [Nghị định 130/2005/NĐ-CP](nghi-dinh/130-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14927&classid=1> | 2026-12-13 19:05:38 | `fcc4d0f6e4f1cd07` |
+| [Nghị định 131/2005/NĐ-CP](nghi-dinh/131-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14928&classid=1> | 2026-12-13 19:05:36 | `5d2bf2d59dd616f1` |
+| [Nghị định 132/2005/NĐ-CP](nghi-dinh/132-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14936&classid=1> | 2026-12-13 19:05:34 | `60fee806386eab03` |
+| [Nghị định 133/2005/NĐ-CP](nghi-dinh/133-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14948&classid=1> | 2026-12-13 19:05:32 | `26b750e4a9c8ee41` |
+| [Nghị định 134/2005/NĐ-CP](nghi-dinh/134-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14949&classid=1> | 2026-12-13 19:05:30 | `bee55ec67cfd32eb` |
+| [Nghị định 135/2005/NĐ-CP](nghi-dinh/135-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14950&classid=1> | 2026-12-13 19:05:27 | `a8ccc50fac64ab2f` |
+| [Nghị định 136/2005/NĐ-CP](nghi-dinh/136-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14951&classid=1> | 2026-12-13 19:05:25 | `1f7beff9f7e3960e` |
+| [Nghị định 137/2005/NĐ-CP](nghi-dinh/137-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14952&classid=1> | 2026-12-13 19:05:23 | `fd76c21ea3cef801` |
+| [Nghị định 138/2005/NĐ-CP](nghi-dinh/138-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14979&classid=1> | 2026-12-13 19:05:21 | `ae30b22b7d653b56` |
+| [Nghị định 140/2005/NĐ-CP](nghi-dinh/140-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14980&classid=1> | 2026-12-13 19:05:14 | `d901f1ebb0b60909` |
+| [Nghị định 141/CP](nghi-dinh/141-cp-2005.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14986&classid=1> | 2026-12-13 19:05:12 | `6a82c4aa86c7012e` |
+| [Nghị định 144/2005/NĐ-CP](nghi-dinh/144-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14995&classid=1> | 2026-12-13 19:05:05 | `ce18a1ae99d101a2` |
+| [Nghị định 139/2005/NĐ-CP](nghi-dinh/139-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14996&classid=1> | 2026-12-13 19:05:19 | `9bf50cb6902f64cd` |
+| [Nghị định 142/2005/NĐ-CP](nghi-dinh/142-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14997&classid=1> | 2026-12-13 19:05:10 | `8c4cbd1ac18145c1` |
+| [Nghị định 143/2005/NĐ-CP](nghi-dinh/143-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=14998&classid=1> | 2026-12-13 19:05:08 | `503b088818f7ad00` |
+| [Nghị định 145/2005/NĐ-CP](nghi-dinh/145-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15002&classid=1> | 2026-12-13 19:05:03 | `60dc776aeac8c1f9` |
+| [Nghị định 146/2005/NĐ-CP](nghi-dinh/146-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15003&classid=1> | 2026-12-13 19:05:01 | `3edfdca956dd5071` |
+| [Nghị định 148/2005/NĐ-CP](nghi-dinh/148-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15016&classid=1> | 2026-12-13 19:04:56 | `7f9586b693742e02` |
+| [Nghị định 147/2005/NĐ-CP](nghi-dinh/147-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15035&classid=1> | 2026-12-13 19:04:58 | `754b2ac45b59c420` |
+| [Nghị định 149/2005/NĐ-CP](nghi-dinh/149-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15045&classid=1> | 2026-12-13 19:04:54 | `bf4667de40d32585` |
+| [Nghị định 152/2005/NĐ-CP](nghi-dinh/152-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15060&classid=1> | 2026-12-13 19:04:52 | `a6aeb1ed60e2c811` |
+| [Nghị định 153/2005/NĐ-CP](nghi-dinh/153-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15061&classid=1> | 2026-12-13 19:04:49 | `7a8c57cb272c7fba` |
+| [Nghị định 154/2005/NĐ-CP](nghi-dinh/154-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15062&classid=1> | 2026-12-13 19:04:47 | `0b9aa68ea984a4d2` |
+| [Nghị định 155/2005/NĐ-CP](nghi-dinh/155-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15063&classid=1> | 2026-12-13 19:04:44 | `c074df2dcdaacc1d` |
+| [Nghị định 156/2005/NĐ-CP](nghi-dinh/156-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15064&classid=1> | 2026-12-13 19:04:42 | `e379a9d3b0bfbce3` |
+| [Nghị định 159/2005/NĐ-CP](nghi-dinh/159-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15083&classid=1> | 2026-12-13 19:04:37 | `b1f5838b6f5be6f0` |
+| [Nghị định 160/2005/NĐ-CP](nghi-dinh/160-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15084&classid=1> | 2026-12-13 19:04:36 | `d162905d2046a7a6` |
+| [Nghị định 161/2005/NĐ-CP](nghi-dinh/161-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15085&classid=1> | 2026-12-13 19:04:33 | `0a2e39d47e256cbc` |
+| [Nghị định 157/2005/NĐ-CP](nghi-dinh/157-2005-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15090&classid=1> | 2026-12-13 19:04:40 | `76f112ec2e977508` |
+| [Nghị định 01/2005/ND-CP](nghi-dinh/01-2005-nd-cp-vanban-15093.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15093&classid=1> | 2026-12-13 19:04:25 | `72fae47a27324818` |
+| [Nghị định 02/2006/ND-CP](nghi-dinh/02-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15098&classid=1> | 2026-12-13 19:04:23 | `83b65236c286d5ff` |
+| [Nghị định 03/2005/ND-CP](nghi-dinh/03-2005-nd-cp-vanban-15100.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15100&classid=1> | 2026-12-13 19:04:21 | `7e5e662e9e07b7b7` |
+| [Nghị định 04/2006/NĐ-CP](nghi-dinh/04-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15102&classid=1> | 2026-12-13 19:04:19 | `d10e659eb8972a50` |
+| [Nghị định 05/2006/NĐ-CP](nghi-dinh/05-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15103&classid=1> | 2026-12-13 19:04:17 | `c3aead1e23764ef6` |
+| [Nghị định 06/2006/NĐ-CP](nghi-dinh/06-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15104&classid=1> | 2026-12-13 19:04:14 | `740ccb018736d9b3` |
+| [Nghị định 07/2006/NĐ-CP](nghi-dinh/07-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15105&classid=1> | 2026-12-13 19:04:12 | `3226155a6ea3a0ea` |
+| [Nghị định 08/2006/NĐ-CP](nghi-dinh/08-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15113&classid=1> | 2026-12-13 19:04:10 | `0174e178e32b7155` |
+| [Nghị định 09/2006/NĐ-CP](nghi-dinh/09-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15114&classid=1> | 2026-12-13 19:04:08 | `91269f0de27433a5` |
+| [Nghị định 10/2006/NĐ-CP](nghi-dinh/10-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15117&classid=1> | 2026-12-13 19:04:06 | `f323f78e2e2f13d7` |
+| [Nghị định 11/2006/NĐ-CP](nghi-dinh/11-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15118&classid=1> | 2026-12-13 19:04:04 | `a7cda9a00ec3023e` |
+| [Nghị định 13/2006/NĐ-CP](nghi-dinh/13-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15130&classid=1> | 2026-12-13 19:04:01 | `1a8746521b4e5594` |
+| [Nghị định 14/2006/NĐ-CP](nghi-dinh/14-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15132&classid=1> | 2026-12-13 19:03:56 | `0e37f012aadc113f` |
+| [Nghị định 15/2006/NĐ-CP](nghi-dinh/15-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15133&classid=1> | 2026-12-13 19:03:54 | `bf5895e850cf6267` |
+| [Nghị định 16/2006/NĐ-CP](nghi-dinh/16-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15134&classid=1> | 2026-12-13 19:03:59 | `a64c6d7136313a70` |
+| [Nghị định 17/2006/NĐ-CP](nghi-dinh/17-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15140&classid=1> | 2026-12-13 19:03:52 | `efe1e7fbf64cb4fc` |
+| [Nghị định 18/2006/NĐ-CP](nghi-dinh/18-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15151&classid=1> | 2026-12-13 19:03:50 | `a3264169c72978df` |
+| [Nghị định 20/2006/NĐ-CP](nghi-dinh/20-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15159&classid=1> | 2026-12-13 19:03:48 | `095a51bd291ae095` |
+| [Nghị định 21/2006/NĐ-CP](nghi-dinh/21-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15162&classid=1> | 2026-12-13 19:03:45 | `a5cfdd88fb9eeafe` |
+| [Nghị định 22/2006/NĐ-CP](nghi-dinh/22-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15165&classid=1> | 2026-12-13 19:03:43 | `45a92ef9418366c4` |
+| [Nghị định 23/2006/NĐ-CP](nghi-dinh/23-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15168&classid=1> | 2026-12-13 19:03:42 | `883f237bf9ccf01f` |
+| [Nghị định 24/2006/NĐ-CP24](nghi-dinh/24-2006-nd-cp24.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15170&classid=1> | 2026-12-13 19:03:39 | `0ec6955239bb1d28` |
+| [Nghị định 26/2006/NĐ-CP](nghi-dinh/26-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15183&classid=1> | 2026-12-13 19:03:36 | `4a011fb7ecee1882` |
+| [Nghị định 27/2006/NĐ-CP](nghi-dinh/27-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15184&classid=1> | 2026-12-13 19:03:34 | `d8027fcef48fe2db` |
+| [Nghị định 28/2006/NĐ-CP](nghi-dinh/28-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15188&classid=1> | 2026-12-13 19:03:32 | `a7c521e5116762b3` |
+| [Nghị định 30/2006/NĐ-CP](nghi-dinh/30-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15191&classid=1> | 2026-12-13 19:03:30 | `d4d8e1e3a67563af` |
+| [Nghị định 32/2006/NĐ-CP](nghi-dinh/32-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15193&classid=1> | 2026-12-13 19:03:28 | `4823ec224e936470` |
+| [Nghị định 33/2006/NĐ-CP](nghi-dinh/33-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15194&classid=1> | 2026-12-13 19:03:25 | `905ea5f2c5e67ae8` |
+| [Nghị định 35/2006/NĐ-CP](nghi-dinh/35-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15195&classid=1> | 2026-12-13 19:03:23 | `9b52d68f5d36ea0a` |
+| [Nghị định 36/2006/NĐ-CP](nghi-dinh/36-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15196&classid=1> | 2026-12-13 19:03:21 | `5a1c028859ad3ef9` |
 | [Luật 02/L/CTN](luat/02-l-ctn-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1520&classid=1> | 2026-12-13 09:04:10 | `39e7c3ab4bc9f198` |
+| [Nghị định 40/2006/NĐ-CP](nghi-dinh/40-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15212&classid=1> | 2026-12-13 19:03:18 | `cdc38e229a45069b` |
+| [Nghị định 41/2006/NĐ-CP](nghi-dinh/41-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15213&classid=1> | 2026-12-13 19:03:16 | `f8b6be2accfdd592` |
+| [Nghị định 43/2006/NĐ-CP](nghi-dinh/43-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15218&classid=1> | 2026-12-13 19:03:14 | `a7f89305f65643a0` |
+| [Nghị định 44/2006/NĐ-CP](nghi-dinh/44-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15219&classid=1> | 2026-12-13 19:03:12 | `6d5ed4202161a801` |
+| [Nghị định 45/2006/NĐ-CP](nghi-dinh/45-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15222&classid=1> | 2026-12-13 19:03:10 | `c386042abe352fc2` |
+| [Nghị định 46/2006/NĐ-CP](nghi-dinh/46-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15236&classid=1> | 2026-12-13 19:03:07 | `8b69a5cffebfa009` |
+| [Nghị định 47/2006/NĐ-CP](nghi-dinh/47-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15237&classid=1> | 2026-12-13 19:03:05 | `b0762de25e2f00db` |
+| [Nghị định 48/2006/NĐ-CP](nghi-dinh/48-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15238&classid=1> | 2026-12-13 19:03:03 | `bd6d9da0af7133a7` |
+| [Nghị định 49/2006/NĐ-CP](nghi-dinh/49-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15241&classid=1> | 2026-12-13 19:03:01 | `b272feef4cef0fc2` |
+| [Nghị định 51/2006/NĐ-CP](nghi-dinh/51-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15242&classid=1> | 2026-12-13 19:02:57 | `e3fac92b9304d286` |
+| [Nghị định 50/2006/NĐ-CP](nghi-dinh/50-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15249&classid=1> | 2026-12-13 19:02:59 | `862f45a6e8061ccd` |
+| [Nghị định 53/2006/NĐ-CP](nghi-dinh/53-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15252&classid=1> | 2026-12-13 19:02:54 | `b08ade897b6973d4` |
+| [Nghị định 54/2006/NĐ-CP](nghi-dinh/54-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15258&classid=1> | 2026-12-13 19:02:52 | `ad1ecfefcde55a2d` |
+| [Nghị định 55/2006/NĐ-CP](nghi-dinh/55-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15270&classid=1> | 2026-12-13 19:02:50 | `4d6957d7d662b7fb` |
+| [Nghị định 56/2006/NĐ-CP](nghi-dinh/56-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15301&classid=1> | 2026-12-13 19:02:48 | `d9a8c1b01b3802f4` |
+| [Nghị định 57/NĐ-CP](nghi-dinh/57-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15307&classid=1> | 2026-12-13 19:02:45 | `dee6ded2e00acb91` |
+| [Nghị định 58/NĐ-CP](nghi-dinh/58-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15308&classid=1> | 2026-12-13 19:02:43 | `ccfe57ed408a7a45` |
+| [Nghị định 59/NĐ-CP](nghi-dinh/59-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15310&classid=1> | 2026-12-13 19:02:41 | `7906cb652bb171e7` |
+| [Nghị định 60/NĐ-CP](nghi-dinh/60-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15315&classid=1> | 2026-12-13 19:02:38 | `98ec66e42edfe813` |
+| [Nghị định 61/2006/NĐ-CP](nghi-dinh/61-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15321&classid=1> | 2026-12-13 19:02:36 | `625961ab6fef7fcd` |
+| [Nghị định 62/2006/NĐ-CP](nghi-dinh/62-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15322&classid=1> | 2026-12-13 19:02:35 | `0871347cb4c667e6` |
+| [Nghị định 64/NĐ-CP](nghi-dinh/64-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15327&classid=1> | 2026-12-13 19:02:29 | `04cdff5c124733b4` |
+| [Nghị định 63/NĐ-CP](nghi-dinh/63-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15333&classid=1> | 2026-12-13 19:02:32 | `fd4321ce336b9715` |
+| [Nghị định 67/2006/NĐ-CP](nghi-dinh/67-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15336&classid=1> | 2026-12-13 19:02:27 | `5a324eddac3131fa` |
+| [Nghị định 68/NĐ-CP](nghi-dinh/68-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15346&classid=1> | 2026-12-13 19:02:25 | `f3644f767b686258` |
+| [Nghị định 69/NĐ-CP](nghi-dinh/69-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15352&classid=1> | 2026-12-13 19:02:23 | `7cf5457b9b487a46` |
+| [Nghị định 70/NĐ-CP](nghi-dinh/70-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15358&classid=1> | 2026-12-13 19:02:21 | `24dc956f04aa29a8` |
+| [Nghị định 72/NĐ-CP](nghi-dinh/72-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15362&classid=1> | 2026-12-13 19:02:16 | `0cab7c35bef32240` |
+| [Nghị định 71/NĐ-CP](nghi-dinh/71-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15363&classid=1> | 2026-12-13 19:02:19 | `9987250dded20dc9` |
+| [Nghị định 75/NĐ-CP](nghi-dinh/75-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15371&classid=1> | 2026-12-13 19:02:14 | `6f01d13706517627` |
+| [Nghị định 77/NĐ-CP](nghi-dinh/77-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15372&classid=1> | 2026-12-13 19:02:12 | `3c4c2fc57c756842` |
+| [Nghị định 78/NĐ-CP](nghi-dinh/78-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15379&classid=1> | 2026-12-13 19:02:10 | `3861dcaef244726f` |
+| [Nghị định 80/NĐ-CP](nghi-dinh/80-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15380&classid=1> | 2026-12-13 19:02:08 | `b51c6cefe691e8f2` |
+| [Nghị định 86/2006/NĐ-CP](nghi-dinh/86-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15390&classid=1> | 2026-12-13 19:02:05 | `99f2555dd146ffff` |
 | [Luật 01/L/CTN](luat/01-l-ctn-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1555&classid=1> | 2026-12-13 09:04:12 | `e3780425b2a8a12c` |
+| [Nghị định 87/NĐ-CP](nghi-dinh/87-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15556&classid=1> | 2026-12-13 19:02:03 | `a3d5c8c4571d0c2c` |
 | [Luật 03/L/CTN](luat/03-l-ctn-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1558&classid=1> | 2026-12-13 09:04:08 | `1a1507b3121bdffa` |
+| [Nghị định 88/NĐ-CP](nghi-dinh/88-nd-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15698&classid=1> | 2026-12-13 19:02:01 | `466aa5bf4ffab924` |
+| [Nghị định 89/2006/NĐ-CP](nghi-dinh/89-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=15700&classid=1> | 2026-12-13 19:01:59 | `fdfb8e15d04c651d` |
+| [Nghị định 05/CPb](nghi-dinh/05-cpb-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1571&classid=1> | 2026-12-13 19:37:00 | `9b80bb912a580443` |
+| [Nghị định 339/HĐBT](nghi-dinh/339-hdbt-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1650&classid=1> | 2026-12-13 19:36:58 | `6066d876428f0b0a` |
 | [Luật 67/LCT/HĐNN8](luat/67-lct-hdnn8-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1664&classid=1> | 2026-12-13 09:04:16 | `e03b9515d67b8c0e` |
 | [Luật 63/LCT/HĐNN8](luat/63-lct-hdnn8-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1666&classid=1> | 2026-12-13 09:04:22 | `83339bc419297f1c` |
 | [Luật 66/LCT/HĐNN8](luat/66-lct-hdnn8-1992.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1668&classid=1> | 2026-12-13 09:04:18 | `6308c8a2816113e1` |
@@ -4990,7 +5660,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 18/L/CTN](luat/18-l-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1824&classid=1> | 2026-12-13 09:03:47 | `e6c7c298187d9a0f` |
 | [Luật 24/L/CTN](luat/24-l-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1832&classid=1> | 2026-12-13 09:03:34 | `ed8a803ed2518350` |
 | [Luật 22/L/CTN](luat/22-l-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1835&classid=1> | 2026-12-13 09:03:41 | `c7931304185f2149` |
+| [Nghị định 102/CP](nghi-dinh/102-cp-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1877&classid=1> | 2026-12-13 19:36:49 | `823c37b778bff7ac` |
 | [Luật 12/2017/QH14](luat/12-2017-qh14.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=190507&classid=1> | 2026-12-13 11:34:23 | `b22f7b3977fd337c` |
+| [Nghị định 57/CP](nghi-dinh/57-cp-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1972&classid=1> | 2026-12-13 19:36:54 | `4fc56c6797cdd21e` |
 | [Luật 17/L/CTN](luat/17-l-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1980&classid=1> | 2026-12-13 09:03:48 | `fe8c696b700f95ce` |
 | [Luật 45/2019/QH14](luat/45-2019-qh14.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=198540&classid=1> | 2026-12-13 09:42:01 | `b31bf88d61f03505` |
 | [Luật 54/2019/QH14](luat/54-2019-qh14.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=198541&classid=1> | 2026-12-13 08:54:45 | `d2e96d309351163d` |
@@ -5021,15 +5693,84 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 37/2018/QH14](luat/37-2018-qh14.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=206105&classid=1> | 2026-12-13 08:55:11 | `c9f53c2764529525` |
 | [Luật 03/2022/QH15](luat/03-2022-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=206167&classid=1> | 2026-12-13 08:54:15 | `3974b556bcb032f7` |
 | [Luật 30/L/CTN](luat/30-l-ctn-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2076&classid=1> | 2026-12-13 09:03:25 | `65b9a65f1638a26d` |
+| [Nghị định 114/CP](nghi-dinh/114-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2101&classid=1> | 2026-12-13 19:36:30 | `d36d377b70990bec` |
+| [Nghị định 94/CP](nghi-dinh/94-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2103&classid=1> | 2026-12-13 19:36:37 | `cb6d3849732dd158` |
+| [Nghị định 118/CP](nghi-dinh/118-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2105&classid=1> | 2026-12-13 19:36:22 | `c9959ad07e2fac1d` |
+| [Nghị định 113/CP](nghi-dinh/113-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2110&classid=1> | 2026-12-13 19:36:33 | `7227194cd0c682e3` |
 | [Luật 31/2024/QH15](luat/31-2024-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=211189&classid=1> | 2026-12-13 08:54:07 | `0364a5e9d1d9dc99` |
+| [Nghị định 120/CP](nghi-dinh/120-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2114&classid=1> | 2026-12-13 19:36:17 | `ea0bbe1af2e46727` |
+| [Nghị định 100/CP](nghi-dinh/100-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2115&classid=1> | 2026-12-13 19:36:35 | `1c09c16d071272b7` |
+| [Nghị định 115/CP](nghi-dinh/115-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2117&classid=1> | 2026-12-13 19:36:28 | `6daa367cf176c5ac` |
+| [Nghị định 117/CP](nghi-dinh/117-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2120&classid=1> | 2026-12-13 19:36:24 | `54307a9d6b45ea05` |
+| [Nghị định 116/CP](nghi-dinh/116-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2125&classid=1> | 2026-12-13 19:36:26 | `0a0bda0adc2cd1b9` |
+| [Nghị định 119/CP](nghi-dinh/119-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2126&classid=1> | 2026-12-13 19:36:19 | `8e6f751fe8ea3ec8` |
 | [Luật 72/2025/QH15](luat/72-2025-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=214553&classid=1> | 2026-12-13 08:53:57 | `e01a7473565d771c` |
 | [Luật 81/2025/QH15](luat/81-2025-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=214577&classid=1> | 2026-12-13 11:33:54 | `a975ab6bf0de0b88` |
 | [Luật 92/2025/QH15](luat/92-2025-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=214589&classid=1> | 2026-12-13 11:33:50 | `bc9f03cda34c67dc` |
 | [Luật 66/2025/QH15](luat/66-2025-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=214598&classid=1> | 2026-12-13 11:33:58 | `a4b1e9f3b8df148c` |
 | [Luật 69/2025/QH15](luat/69-2025-qh15.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=214610&classid=1> | 2026-12-13 11:33:56 | `7ba634dcf4e0b894` |
+| [Nghị định 196/CP](nghi-dinh/196-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2149&classid=1> | 2026-12-13 19:35:33 | `196972a495c5d846` |
+| [Nghị định 190/CP](nghi-dinh/190-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2154&classid=1> | 2026-12-13 19:35:46 | `3fa0e31cf8f3d043` |
+| [Nghị định 197/CP](nghi-dinh/197-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2155&classid=1> | 2026-12-13 19:35:30 | `7f32ace2620ed0a5` |
+| [Nghị định 192/CP](nghi-dinh/192-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2159&classid=1> | 2026-12-13 19:35:41 | `8611b14d1207c04b` |
+| [Nghị định 191/CP](nghi-dinh/191-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2161&classid=1> | 2026-12-13 19:35:44 | `18228ae2e4a9421e` |
+| [Nghị định 193/CP](nghi-dinh/193-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2162&classid=1> | 2026-12-13 19:35:39 | `477c472ed2cc4f0e` |
+| [Nghị định 198/CP](nghi-dinh/198-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2180&classid=1> | 2026-12-13 19:35:28 | `baea82c19c62877b` |
+| [Nghị định 195/CP](nghi-dinh/195-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2181&classid=1> | 2026-12-13 19:35:35 | `1063480716aa1d6f` |
+| [Nghị định 194/CP](nghi-dinh/194-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2194&classid=1> | 2026-12-13 19:35:37 | `78726a8f8d0e9d83` |
+| [Nghị định 90/CP](nghi-dinh/90-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=22&classid=1> | 2026-12-13 19:36:39 | `e1e03b12f207b1ca` |
+| [Nghị định 188/CP](nghi-dinh/188-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2210&classid=1> | 2026-12-13 19:35:50 | `ff950298d1ca2075` |
+| [Nghị định 186/CP](nghi-dinh/186-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2240&classid=1> | 2026-12-13 19:35:55 | `5f8ba22a6d9161bd` |
+| [Nghị định 187/CP](nghi-dinh/187-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2241&classid=1> | 2026-12-13 19:35:52 | `e393153d95596c74` |
+| [Nghị định 189/CP](nghi-dinh/189-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2245&classid=1> | 2026-12-13 19:35:48 | `42f7f6a5d60fd067` |
+| [Nghị định 176/CP](nghi-dinh/176-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2280&classid=1> | 2026-12-13 19:36:11 | `d44d1819ae15bbee` |
+| [Nghị định 179/CP](nghi-dinh/179-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2287&classid=1> | 2026-12-13 19:36:04 | `ea8d0a8dd453d442` |
+| [Nghị định 181/CP](nghi-dinh/181-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2291&classid=1> | 2026-12-13 19:36:03 | `fe1d18d3ab744c47` |
+| [Nghị định 175/CP](nghi-dinh/175-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2296&classid=1> | 2026-12-13 19:36:13 | `ce17e4e38d448273` |
+| [Nghị định 174/CP](nghi-dinh/174-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2311&classid=1> | 2026-12-13 19:36:15 | `25fadd1b511d39a9` |
+| [Nghị định 178/CP](nghi-dinh/178-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2315&classid=1> | 2026-12-13 19:36:06 | `5e1c89d77a6170a8` |
+| [Nghị định 177/CP](nghi-dinh/177-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2325&classid=1> | 2026-12-13 19:36:08 | `b89b375e03e170e3` |
+| [Nghị định 182/CP](nghi-dinh/182-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2327&classid=1> | 2026-12-13 19:35:59 | `c9eaf71b2cba76ff` |
+| [Nghị định 183/CP](nghi-dinh/183-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2340&classid=1> | 2026-12-13 19:36:44 | `997a8d5ae118d0eb` |
+| [Nghị định 39/CP](nghi-dinh/39-cp-1994.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2352&classid=1> | 2026-12-13 19:36:41 | `4f154dd402d1f8f9` |
+| [Nghị định 764/TTg](nghi-dinh/764-ttg-1956.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2372&classid=1> | 2026-12-13 19:39:36 | `8592c15f8738b288` |
+| [Nghị định 982/TTg](nghi-dinh/982-ttg-1956.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2373&classid=1> | 2026-12-13 19:39:38 | `4b58d8780e50378d` |
+| [Nghị định 301/TTg](nghi-dinh/301-ttg-1957.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2419&classid=1> | 2026-12-13 19:39:25 | `07a5f5ea7e5431b6` |
+| [Nghị định 338/TTg](nghi-dinh/338-ttg-1957.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2425&classid=1> | 2026-12-13 19:39:31 | `a69ae8bf8cfc6e7e` |
+| [Nghị định 519/TTg](nghi-dinh/519-ttg-1957.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2428&classid=1> | 2026-12-13 19:39:29 | `4b943be4e9251909` |
+| [Nghị định 577/TTg](nghi-dinh/577-ttg-1957.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2429&classid=1> | 2026-12-13 19:39:27 | `fe534c4e5fe62fd8` |
+| [Nghị định 246/TTg](nghi-dinh/246-ttg-1958.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2461&classid=1> | 2026-12-13 19:39:20 | `e03287e952b3ddbd` |
+| [Nghị định 151/TTg](nghi-dinh/151-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2478&classid=1> | 2026-12-13 19:39:13 | `36800323e4a0ae6c` |
+| [Nghị định 100/TTg](nghi-dinh/100-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2479&classid=1> | 2026-12-13 19:38:24 | `ad20267910097d08` |
+| [Nghị định 266/TTg](nghi-dinh/266-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2480&classid=1> | 2026-12-13 19:38:37 | `b73295c5ee8d0db1` |
+| [Nghị định 286/TTg](nghi-dinh/286-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2481&classid=1> | 2026-12-13 19:38:35 | `38b49e0311c0b02b` |
+| [Nghị định 331/TTg](nghi-dinh/331-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2482&classid=1> | 2026-12-13 19:38:22 | `7805346a59f63db9` |
+| [Nghị định 344/TTg](nghi-dinh/344-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2483&classid=1> | 2026-12-13 19:38:33 | `6baa4359f08e93b1` |
+| [Nghị định 345/TTg](nghi-dinh/345-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2484&classid=1> | 2026-12-13 19:38:30 | `9dd1bb2c16b60f79` |
+| [Nghị định 389/TTg](nghi-dinh/389-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2485&classid=1> | 2026-12-13 19:38:28 | `63139ab1bbc176df` |
+| [Nghị định 390/TTg](nghi-dinh/390-ttg-1959.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2486&classid=1> | 2026-12-13 19:38:26 | `3e3544b4f81b9cf0` |
+| [Nghị định 104/CP](nghi-dinh/104-cp-1964.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2557&classid=1> | 2026-12-13 19:42:30 | `793b50c5120d52a1` |
+| [Nghị định 150/CP](nghi-dinh/150-cp-1964.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2561&classid=1> | 2026-12-13 19:42:28 | `43bb93add4bb7704` |
+| [Nghị định 05/CP](nghi-dinh/05-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2596&classid=1> | 2026-12-13 19:35:14 | `855e9c13a958741b` |
+| [Nghị định 06/CP](nghi-dinh/06-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2609&classid=1> | 2026-12-13 19:35:12 | `3d7c62382035e3da` |
+| [Nghị định 65/CP](nghi-dinh/65-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2664&classid=1> | 2026-12-13 19:34:32 | `c76daafb9e76d1b9` |
 | [Luật 43/L/CTN](luat/43-l-ctn-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2666&classid=1> | 2026-12-13 09:03:11 | `4e653c90afa9ecba` |
 | [Luật 44/L/CTN](luat/44-l-ctn-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2671&classid=1> | 2026-12-13 09:03:10 | `d82c8336b65d60e3` |
+| [Nghị định 46/CP](nghi-dinh/46-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2672&classid=1> | 2026-12-13 19:34:45 | `6dbfea55bb903709` |
+| [Nghị định 53/CP](nghi-dinh/53-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2684&classid=1> | 2026-12-13 19:34:38 | `ab9e45954cf9c50f` |
+| [Nghị định 41/CP](nghi-dinh/41-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2689&classid=1> | 2026-12-13 19:34:56 | `dea00e0394baf402` |
+| [Nghị định 42/CP](nghi-dinh/42-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2691&classid=1> | 2026-12-13 19:34:54 | `6eafe3469147a35c` |
+| [Nghị định 47/CP](nghi-dinh/47-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2694&classid=1> | 2026-12-13 19:34:41 | `33b050de10f8c5f7` |
+| [Nghị định 43/CP](nghi-dinh/43-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2716&classid=1> | 2026-12-13 19:34:53 | `8b1dee11a3dc7378` |
+| [Nghị định 45/CP](nghi-dinh/45-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2717&classid=1> | 2026-12-13 19:34:50 | `8dea35967c67cbf9` |
+| [Nghị định 66/CP](nghi-dinh/66-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2718&classid=1> | 2026-12-13 19:35:21 | `c7c635ffbad1e2a4` |
+| [Nghị định 67/CP](nghi-dinh/67-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2719&classid=1> | 2026-12-13 19:35:19 | `008e59646e01dfb8` |
+| [Nghị định 58/CP](nghi-dinh/58-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2720&classid=1> | 2026-12-13 19:34:36 | `e4688ce96a056633` |
+| [Nghị định 59/CP](nghi-dinh/59-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2721&classid=1> | 2026-12-13 19:34:34 | `5ad3db144ff949d1` |
 | [Luật 43/CTN](luat/43-ctn-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2723&classid=1> | 2026-12-13 09:03:14 | `48cf6d1532c5204a` |
+| [Nghị định 97/CP](nghi-dinh/97-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2741&classid=1> | 2026-12-13 19:34:18 | `7c4a0ae4a8ab4846` |
+| [Nghị định 98/CP](nghi-dinh/98-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2780&classid=1> | 2026-12-13 19:34:16 | `179691f05f698509` |
+| [Nghị định 96/CP](nghi-dinh/96-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2794&classid=1> | 2026-12-13 19:35:17 | `988ce0599e71668c` |
 | [Luật 71/2006/QH11](luat/71-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=28955&classid=1> | 2026-12-13 08:58:00 | `2f5904d3415b1da1` |
 | [Luật 73/2006/QH11](luat/73-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=28975&classid=1> | 2026-12-13 08:57:56 | `0788f8588aa9ab6f` |
 | [Luật 67/2006/QH11](luat/67-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29137&classid=1> | 2026-12-13 08:58:20 | `227887cbd6634ee0` |
@@ -5045,6 +5786,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 59/2005/QH11](luat/59-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29555&classid=1> | 2026-12-13 08:58:35 | `0594559a21017293` |
 | [Luật 76/2006/QH11](luat/76-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29575&classid=1> | 2026-12-13 08:57:51 | `253f2077a07c85a7` |
 | [Luật 79/2006/QH11](luat/79-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29595&classid=1> | 2026-12-13 08:57:44 | `103451ce87699928` |
+| [Nghị định 95/CP](nghi-dinh/95-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2960&classid=1> | 2026-12-13 19:34:21 | `6ee7c8f1e6ff7726` |
 | [Luật 62/2006/QH11](luat/62-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29655&classid=1> | 2026-12-13 08:58:18 | `2f48dccb9a65d155` |
 | [Luật 60/2005/QH11](luat/60-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29656&classid=1> | 2026-12-13 08:58:33 | `4f46ab50bf9fd40b` |
 | [Luật 51/2005/QH11](luat/51-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29675&classid=1> | 2026-12-13 08:58:54 | `88213d4b5cc00fdf` |
@@ -5052,6 +5794,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 23/2004/QH11](luat/23-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29696&classid=1> | 2026-12-13 09:00:12 | `dd350b9fc3fc26c1` |
 | [Luật 75/2006/QH11](luat/75-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29735&classid=1> | 2026-12-13 08:57:53 | `ed32c9d831fd4dce` |
 | [Luật 63/2006/QH11](luat/63-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29775&classid=1> | 2026-12-13 08:58:17 | `c50af4246fc8c3b7` |
+| [Nghị định 88/CP](nghi-dinh/88-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2978&classid=1> | 2026-12-13 19:34:27 | `1d622ea092c58721` |
 | [Luật 72/2006/QH11](luat/72-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29855&classid=1> | 2026-12-13 08:57:59 | `a65f2d89b1922a94` |
 | [Luật 65/2006/QH11](luat/65-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29875&classid=1> | 2026-12-13 08:58:13 | `4c557fdd1652bee4` |
 | [Luật 56/2005/QH11](luat/56-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=29935&classid=1> | 2026-12-13 08:58:47 | `89957e596d78dc6a` |
@@ -5061,30 +5804,104 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 68/2006/QH11](luat/68-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30035&classid=1> | 2026-12-13 08:58:07 | `d39f2e6bc5743054` |
 | [Luật 77/2006/QH11](luat/77-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30036&classid=1> | 2026-12-13 08:57:48 | `ce9e743cf6c762c2` |
 | [Luật 53/2005/QH11](luat/53-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30037&classid=1> | 2026-12-13 08:58:51 | `60b74f65fa5662cb` |
+| [Nghị định 91/CP](nghi-dinh/91-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3005&classid=1> | 2026-12-13 19:34:26 | `34d2045593a65ac5` |
 | [Luật 48/2005/QH11](luat/48-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30055&classid=1> | 2026-12-13 08:59:06 | `27d43a119a045e59` |
 | [Luật 66/2006/QH11](luat/66-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30056&classid=1> | 2026-12-13 08:58:09 | `3312948173c9d51a` |
 | [Luật 74/2006/QH11](luat/74-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30057&classid=1> | 2026-12-13 08:57:54 | `3af9e2cd7ce6109c` |
 | [Luật 24/2004/QH11](luat/24-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30058&classid=1> | 2026-12-13 09:00:10 | `cc9ed6733ea81a1e` |
 | [Luật 69/2006/QH11](luat/69-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=30059&classid=1> | 2026-12-13 08:58:05 | `1921c94280e597aa` |
+| [Nghị định 92/CP](nghi-dinh/92-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3007&classid=1> | 2026-12-13 19:34:23 | `563acb8d56736850` |
+| [Nghị định 34/CP](nghi-dinh/34-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3015&classid=1> | 2026-12-13 19:35:03 | `b47f6ddfbf52f9aa` |
+| [Nghị định 28/CP](nghi-dinh/28-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3018&classid=1> | 2026-12-13 19:35:06 | `c9352900e34253a8` |
+| [Nghị định 35/CP](nghi-dinh/35-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3043&classid=1> | 2026-12-13 19:35:01 | `e0369242477317c9` |
 | [Luật 39/L/CTN](luat/39-l-ctn-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3049&classid=1> | 2026-12-13 09:03:17 | `5648f51865978b0d` |
+| [Nghị định 71/CP](nghi-dinh/71-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3061&classid=1> | 2026-12-13 19:34:29 | `451b91d9b95715cf` |
+| [Nghị định 37/CP](nghi-dinh/37-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3071&classid=1> | 2026-12-13 19:34:59 | `193ea5f46ca0e245` |
+| [Nghị định 22/CP](nghi-dinh/22-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3087&classid=1> | 2026-12-13 19:35:08 | `5ca3abc57c34ab23` |
 | [Luật 03/1996/QHIX](luat/03-1996-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3116&classid=1> | 2026-12-13 09:03:03 | `4e39edf7ced78b42` |
 | [Luật 01/1996/QHIX](luat/01-1996-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3117&classid=1> | 2026-12-13 09:02:55 | `1912a6f61774277b` |
 | [Luật 02/1996/QHIX](luat/02-1996-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3118&classid=1> | 2026-12-13 09:02:58 | `e14d5862ee7ce7ed` |
+| [Nghị định 18/CP](nghi-dinh/18-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3119&classid=1> | 2026-12-13 19:32:43 | `c25a762844473ac6` |
+| [Nghị định 19/CP](nghi-dinh/19-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3120&classid=1> | 2026-12-13 19:32:40 | `91a5dd72079a17a1` |
+| [Nghị định 01/CP](nghi-dinh/01-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3121&classid=1> | 2026-12-13 19:32:50 | `4f9bb9042a2d284b` |
+| [Nghị định 21/CP](nghi-dinh/21-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3125&classid=1> | 2026-12-13 19:32:54 | `52dd2865e9eb8b39` |
+| [Nghị định 23/CP](nghi-dinh/23-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3126&classid=1> | 2026-12-13 19:32:52 | `d255676e5cbcb6ca` |
+| [Nghị định 03/CP](nghi-dinh/03-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3129&classid=1> | 2026-12-13 19:32:59 | `59d67c692de4d42b` |
+| [Nghị định 04/CP](nghi-dinh/04-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3130&classid=1> | 2026-12-13 19:32:56 | `e6cc60dc9feeb4d1` |
+| [Nghị định 09/CP](nghi-dinh/09-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3131&classid=1> | 2026-12-13 19:32:45 | `0f952e820efeb3d9` |
+| [Nghị định 08/CP](nghi-dinh/08-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3132&classid=1> | 2026-12-13 19:32:48 | `f75c4632097b6d14` |
+| [Nghị định 10/CP](nghi-dinh/10-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3135&classid=1> | 2026-12-13 19:34:11 | `6749188cc73d5f15` |
+| [Nghị định 20/CP](nghi-dinh/20-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3136&classid=1> | 2026-12-13 19:33:59 | `5e61e1839fb03284` |
+| [Nghị định 25/CP](nghi-dinh/25-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3137&classid=1> | 2026-12-13 19:33:57 | `4de6e5eb8d4a8009` |
+| [Nghị định 36/CP](nghi-dinh/36-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3140&classid=1> | 2026-12-13 19:33:45 | `41256987464a4fbd` |
+| [Nghị định 33/CP](nghi-dinh/33-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3142&classid=1> | 2026-12-13 19:33:48 | `b843ecb31d78a2ad` |
+| [Nghị định 27/CP](nghi-dinh/27-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3143&classid=1> | 2026-12-13 19:32:38 | `c8a3ac7dc80e03f2` |
+| [Nghị định 29/CP](nghi-dinh/29-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3144&classid=1> | 2026-12-13 19:32:35 | `190de436462bb84c` |
+| [Nghị định 26/CP](nghi-dinh/26-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3145&classid=1> | 2026-12-13 19:33:55 | `a7fb12692b6d1654` |
+| [Nghị định 16/CP](nghi-dinh/16-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3146&classid=1> | 2026-12-13 19:34:02 | `605e64a726eaa39d` |
+| [Nghị định 14/CP](nghi-dinh/14-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3147&classid=1> | 2026-12-13 19:34:06 | `bda5c5c80979d8b8` |
+| [Nghị định 15/CP](nghi-dinh/15-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3148&classid=1> | 2026-12-13 19:34:04 | `113ff9469ff73889` |
+| [Nghị định 13/CP](nghi-dinh/13-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3149&classid=1> | 2026-12-13 19:34:08 | `7d7ca41feaeae467` |
+| [Nghị định 31/CP](nghi-dinh/31-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3150&classid=1> | 2026-12-13 19:33:52 | `d5cd3e4eaf940a84` |
+| [Nghị định 38/CP](nghi-dinh/38-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3152&classid=1> | 2026-12-13 19:33:43 | `8f7e22a3ff283783` |
+| [Nghị định 40/CP](nghi-dinh/40-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3153&classid=1> | 2026-12-13 19:32:33 | `48f9fb93a0de9813` |
+| [Nghị định 44/CP](nghi-dinh/44-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3154&classid=1> | 2026-12-13 19:32:31 | `4cdfcafc17688745` |
+| [Nghị định 48/CP](nghi-dinh/48-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3155&classid=1> | 2026-12-13 19:32:29 | `9abaee089ab4b734` |
+| [Nghị định 50/CP](nghi-dinh/50-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3156&classid=1> | 2026-12-13 19:33:39 | `6925b4b650b47d42` |
+| [Nghị định 49/CP](nghi-dinh/49-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3157&classid=1> | 2026-12-13 19:33:41 | `74ce4ae572d459c2` |
 | [Luật 47/CTN](luat/47-ctn-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3164&classid=1> | 2026-12-13 09:03:00 | `14e97413d7ca3677` |
+| [Nghị định 32/CP](nghi-dinh/32-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3171&classid=1> | 2026-12-13 19:33:50 | `6c9681d153179e13` |
 | [Luật 22/2004/QH11](luat/22-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=31755&classid=1> | 2026-12-13 09:00:14 | `f89595378082961c` |
+| [Nghị định 68/CP](nghi-dinh/68-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3222&classid=1> | 2026-12-13 19:32:08 | `faf21e19c87b6c7d` |
+| [Nghị định 61/CP](nghi-dinh/61-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3223&classid=1> | 2026-12-13 19:33:34 | `dd85c34a7093d41e` |
+| [Nghị định 62/CP](nghi-dinh/62-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3224&classid=1> | 2026-12-13 19:33:32 | `c3e92211c7945a68` |
+| [Nghị định 63/CP](nghi-dinh/63-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3225&classid=1> | 2026-12-13 19:33:30 | `fa48e5281e705849` |
+| [Nghị định 60/CP](nghi-dinh/60-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3226&classid=1> | 2026-12-13 19:32:10 | `8a146cb014014e3d` |
+| [Nghị định 73/CP](nghi-dinh/73-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3228&classid=1> | 2026-12-13 19:33:23 | `c3d28eacc8a57c19` |
+| [Nghị định 74/CP](nghi-dinh/74-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3229&classid=1> | 2026-12-13 19:33:21 | `a2725968bd556c9f` |
+| [Nghị định 70/CP](nghi-dinh/70-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3230&classid=1> | 2026-12-13 19:32:03 | `ac2b395e939bcb50` |
+| [Nghị định 72/CP](nghi-dinh/72-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3231&classid=1> | 2026-12-13 19:33:25 | `4a7ab52bb8e97dcf` |
+| [Nghị định 64/CP](nghi-dinh/64-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3232&classid=1> | 2026-12-13 19:33:28 | `6a6cc452af4cb2c6` |
+| [Nghị định 79/CP](nghi-dinh/79-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3233&classid=1> | 2026-12-13 19:32:01 | `1d875015b0790dae` |
+| [Nghị định 80/CP](nghi-dinh/80-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3234&classid=1> | 2026-12-13 19:31:59 | `5651c2c71c160f8f` |
+| [Nghị định 81/CP](nghi-dinh/81-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3235&classid=1> | 2026-12-13 19:31:57 | `4cf5eca4131fda4a` |
+| [Nghị định 77/CP](nghi-dinh/77-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3236&classid=1> | 2026-12-13 19:33:14 | `c7808ecc6e470413` |
+| [Nghị định 76/CP](nghi-dinh/76-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3237&classid=1> | 2026-12-13 19:33:16 | `5077d3490b98a0f6` |
+| [Nghị định 75/CP](nghi-dinh/75-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3238&classid=1> | 2026-12-13 19:33:18 | `7c693ed1ff80d8c9` |
+| [Nghị định 87/CP](nghi-dinh/87-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3239&classid=1> | 2026-12-13 19:33:01 | `d220d2e5b11fb10d` |
+| [Nghị định 83/CP](nghi-dinh/83-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3240&classid=1> | 2026-12-13 19:33:07 | `1753d74ad18c3281` |
+| [Nghị định 84/CP](nghi-dinh/84-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3241&classid=1> | 2026-12-13 19:33:05 | `71162a4b4ffe936d` |
+| [Nghị định 86/CP](nghi-dinh/86-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3243&classid=1> | 2026-12-13 19:33:03 | `b42ae33a4da5f0c2` |
+| [Nghị định 82/CP](nghi-dinh/82-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3245&classid=1> | 2026-12-13 19:33:10 | `497713f4d88f8b19` |
+| [Nghị định 69/CP](nghi-dinh/69-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3246&classid=1> | 2026-12-13 19:32:06 | `56f51bc058ac6abd` |
 | [Luật 13/2003/QH11](luat/13-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=32479&classid=1> | 2026-12-13 09:00:34 | `a8e5c6eeeef741b9` |
 | [Luật 44/2005/QH11](luat/44-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=32495&classid=1> | 2026-12-13 08:59:24 | `8d9bd1e61a5761a1` |
+| [Nghị định 52/CP](nghi-dinh/52-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3257&classid=1> | 2026-12-13 19:32:17 | `ee0ead2a377ccad5` |
+| [Nghị định 56/CP](nghi-dinh/56-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3258&classid=1> | 2026-12-13 19:32:12 | `948c9292917f20d7` |
+| [Nghị định 54/CP](nghi-dinh/54-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3259&classid=1> | 2026-12-13 19:33:36 | `fbbf54d039d8fd29` |
 | [Luật 52/CTN](luat/52-ctn-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3261&classid=1> | 2026-12-13 09:03:05 | `1126bef948c9f0c4` |
 | [Luật 07/1997/QHX](luat/07-1997-qhx.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3327&classid=1> | 2026-12-13 09:02:33 | `b54fb40b6fab8622` |
 | [Luật 01/1997/QHIX](luat/01-1997-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3328&classid=1> | 2026-12-13 09:02:52 | `410f0d792ef0ae4c` |
 | [Luật 02/1997/QHIX](luat/02-1997-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3329&classid=1> | 2026-12-13 09:02:48 | `f96c7dfeea51018a` |
 | [Luật 06/1997/QHX](luat/06-1997-qhx.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3330&classid=1> | 2026-12-13 09:02:35 | `9caf8c338d120d12` |
+| [Nghị định 02/CP](nghi-dinh/02-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3331&classid=1> | 2026-12-13 19:31:42 | `34823589ddfd729a` |
+| [Nghị định 07/CP](nghi-dinh/07-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3332&classid=1> | 2026-12-13 19:31:51 | `fc695948bbb95c9b` |
+| [Nghị định 11/CP](nghi-dinh/11-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3333&classid=1> | 2026-12-13 19:31:49 | `8b1e428dadd1aa98` |
 | [Luật 06/1997/QH](luat/06-1997-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3341&classid=1> | 2026-12-13 09:02:46 | `9ecb4a226d7738d8` |
 | [Luật 07/1997/QH](luat/07-1997-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3342&classid=1> | 2026-12-13 09:02:44 | `1e3eaa1c3f1b50f8` |
 | [Luật 56/L/CTN](luat/56-l-ctn-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3409&classid=1> | 2026-12-13 09:02:37 | `17e23dd8488936f3` |
+| [Nghị định 89/CP](nghi-dinh/89-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3413&classid=1> | 2026-12-13 19:31:35 | `c1d54f6c71555003` |
 | [Luật 57/CTN](luat/57-ctn-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3418&classid=1> | 2026-12-13 09:02:41 | `af7a55db5bfd3f42` |
 | [Luật 58/CTN](luat/58-ctn-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3421&classid=1> | 2026-12-13 09:02:40 | `2a8e28c9e79cabd4` |
+| [Nghị định 08/HĐBT](nghi-dinh/08-hdbt-1988.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=366&classid=1> | 2026-12-13 19:37:13 | `8c7e8949fbc0ccfc` |
+| [Nghị định 24/CP](nghi-dinh/24-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3832&classid=1> | 2026-12-13 19:31:44 | `891cb32afa250278` |
+| [Nghị định 30/CP](nghi-dinh/30-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3834&classid=1> | 2026-12-13 19:31:40 | `2668406c2fb14f75` |
+| [Nghị định 114/1997/NĐ-CP](nghi-dinh/114-1997-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3837&classid=1> | 2026-12-13 19:31:33 | `bd28276d7b798305` |
+| [Nghị định 161/HĐBT](nghi-dinh/161-hdbt-1987.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4203&classid=1> | 2026-12-13 19:37:18 | `b0fce23d9d9e136a` |
 | [Luật 13/1999/QH10](luat/13-1999-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4687&classid=1> | 2026-12-13 09:02:02 | `2ed6a87565ce1308` |
+| [Nghị định 27/1999/NĐ-CP](nghi-dinh/27-1999-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4729&classid=1> | 2026-12-13 19:31:00 | `0451a109565785f8` |
+| [Nghị định 32/1999/NĐ-CP](nghi-dinh/32-1999-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4731&classid=1> | 2026-12-13 19:30:55 | `f7338364d0e818fe` |
+| [Nghị định 31/1999/NĐ-CP](nghi-dinh/31-1999-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4763&classid=1> | 2026-12-13 19:30:59 | `4b5fd79aeb2d12fe` |
 | [Luật 14/1999/QH10](luat/14-1999-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=4960&classid=1> | 2026-12-13 09:02:00 | `828e22b0f2d5828a` |
 | [Luật 08/2007/QH12](luat/08-2007-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=50875&classid=1> | 2026-12-13 08:57:15 | `893d22c1136553d5` |
 | [Luật 01/2007/QH12](luat/01-2007-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=51255&classid=1> | 2026-12-13 08:57:30 | `3699408018626d73` |
@@ -5096,7 +5913,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 07/2007/QH12](luat/07-2007-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=51261&classid=1> | 2026-12-13 08:57:26 | `af88948221ae4e1d` |
 | [Luật 04/1998/QH10](luat/04-1998-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5175&classid=1> | 2026-12-13 09:02:22 | `65664841222cd0c3` |
 | [Luật 05/1998/QH10](luat/05-1998-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5176&classid=1> | 2026-12-13 09:02:29 | `8a9f5add890004a1` |
+| [Nghị định 02/1998/NĐ-CP](nghi-dinh/02-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5197&classid=1> | 2026-12-13 19:31:18 | `8941f2b81140dfe4` |
+| [Nghị định 07/1998/NĐ-CP](nghi-dinh/07-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5198&classid=1> | 2026-12-13 19:31:16 | `92c8548ec1fb4363` |
 | [Luật 06/1998/QH](luat/06-1998-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5203&classid=1> | 2026-12-13 09:02:21 | `2700dff1a8d352d4` |
+| [Nghị định 28/1998/NĐ-CP](nghi-dinh/28-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5263&classid=1> | 2026-12-13 19:31:13 | `07c925b2325373fd` |
+| [Nghị định 30/1998/NĐ-CP](nghi-dinh/30-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5264&classid=1> | 2026-12-13 19:31:27 | `188643a842286b11` |
+| [Nghị định 50/1998/NĐ-CP](nghi-dinh/50-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5317&classid=1> | 2026-12-13 19:31:24 | `39f5be31585a1d08` |
+| [Nghị định 57/1998/NĐ-CP](nghi-dinh/57-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5318&classid=1> | 2026-12-13 19:31:22 | `d4464680f9fda85c` |
+| [Nghị định 84/1998/NĐ-CP](nghi-dinh/84-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5381&classid=1> | 2026-12-13 19:31:07 | `23dd2e98c20f80b3` |
+| [Nghị định 94/1998/NĐ-CP](nghi-dinh/94-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5383&classid=1> | 2026-12-13 19:31:20 | `5b37822891728101` |
 | [Luật 80/2006/QH11](luat/80-2006-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=55580&classid=1> | 2026-12-13 08:57:42 | `51c31789ceaab6d1` |
 | [Luật 83/2007/QH11](luat/83-2007-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=55582&classid=1> | 2026-12-13 08:57:34 | `d3df1f3cfba7d540` |
 | [Luật 07/1998/QH10](luat/07-1998-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5572&classid=1> | 2026-12-13 09:02:27 | `36ccf7c8774e32e4` |
@@ -5107,7 +5932,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 10/1998/QH](luat/10-1998-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5607&classid=1> | 2026-12-13 09:02:10 | `3d5785bd0c345d7d` |
 | [Luật 09/1998/QH](luat/09-1998-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5608&classid=1> | 2026-12-13 09:02:14 | `8444aca626caece3` |
 | [Luật 11/1998/QH](luat/11-1998-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5609&classid=1> | 2026-12-13 09:02:08 | `dd1282f648376712` |
+| [Nghị định 38/1998/NĐ-CP](nghi-dinh/38-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5670&classid=1> | 2026-12-13 19:31:11 | `47d0f9b5a38d8df6` |
+| [Nghị định 68/1998/NĐ-CP](nghi-dinh/68-1998-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=5671&classid=1> | 2026-12-13 19:31:09 | `7d683f40c6aecb0f` |
+| [Nghị định 293/CP](nghi-dinh/293-cp-1981.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6633&classid=1> | 2026-12-13 19:41:49 | `f29c8c9223b3431c` |
+| [Nghị định 12/CP](nghi-dinh/12-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6666&classid=1> | 2026-12-13 19:31:47 | `aed7ed64538a1bf0` |
 | [Luật 03/1998/QH](luat/03-1998-qh.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6725&classid=1> | 2026-12-13 09:02:24 | `0a7d5bd94a66c323` |
+| [Nghị định 78/CP](nghi-dinh/78-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6731&classid=1> | 2026-12-13 19:33:12 | `9d7ff4de35059982` |
+| [Nghị định 55/CP](nghi-dinh/55-cp-1996.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6875&classid=1> | 2026-12-13 19:32:14 | `ce0d85b41e51b5b8` |
+| [Nghị định 51/CP](nghi-dinh/51-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6889&classid=1> | 2026-12-13 19:31:38 | `77734e371a27c221` |
+| [Nghị định 248/TTg](nghi-dinh/248-ttg-1958.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=6978&classid=1> | 2026-12-13 19:39:18 | `064c1a1e6d76eb91` |
 | [Luật 17/2008/QH12](luat/17-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=70677&classid=1> | 2026-12-13 08:56:57 | `96c26aff051b0645` |
 | [Luật 14/2008/QH12](luat/14-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=70678&classid=1> | 2026-12-13 08:57:01 | `35d405c593891bea` |
 | [Luật 13/2008/QH12](luat/13-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=70797&classid=1> | 2026-12-13 08:57:03 | `40b1100780d63ac8` |
@@ -5146,6 +5979,22 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 25/2008/QH12](luat/25-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=81142&classid=1> | 2026-12-13 08:56:34 | `89854a1fde8ff48d` |
 | [Luật 26/2008/QH12](luat/26-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=81143&classid=1> | 2026-12-13 08:56:32 | `2e3d9819541951eb` |
 | [Luật 27/2008/QH12](luat/27-2008-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=81144&classid=1> | 2026-12-13 08:56:29 | `356bfb06f79a0f84` |
+| [Nghị định 02/2001/NĐ-CP](nghi-dinh/02-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8471&classid=1> | 2026-12-13 19:30:42 | `628fde1228b51176` |
+| [Nghị định 81/2000/NĐ-CP](nghi-dinh/81-2000-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8518&classid=1> | 2026-12-13 19:30:48 | `00ee36d76e760efa` |
+| [Nghị định 06/2001/NĐ-CP](nghi-dinh/06-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8545&classid=1> | 2026-12-13 19:30:40 | `2f755a645fe4ec77` |
+| [Nghị định 09/2001/NĐ-CP](nghi-dinh/09-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8590&classid=1> | 2026-12-13 19:30:38 | `b22dd79a5b02871b` |
+| [Nghị định 12/2001/NĐ-CP](nghi-dinh/12-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8771&classid=1> | 2026-12-13 19:30:36 | `ccd1ad372cd84db0` |
+| [Nghị định 13/2001/NĐ-CP](nghi-dinh/13-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8881&classid=1> | 2026-12-13 19:30:34 | `c83be3e5fc1c18f2` |
+| [Nghị định 15/2001/NĐ-CP](nghi-dinh/15-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8907&classid=1> | 2026-12-13 19:30:31 | `03c6e8286e63d97a` |
+| [Nghị định 16/2001/NĐ-CP](nghi-dinh/16-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8909&classid=1> | 2026-12-13 19:30:29 | `f580150f4702da66` |
+| [Nghị định 17/2001/NĐ-CP](nghi-dinh/17-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8913&classid=1> | 2026-12-13 19:30:27 | `61366f3d26fc38bd` |
+| [Nghị định 18/2001/NĐ-CP](nghi-dinh/18-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8914&classid=1> | 2026-12-13 19:30:25 | `9f1a4511391b65c2` |
+| [Nghị định 19/2001/NĐ-CP](nghi-dinh/19-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8940&classid=1> | 2026-12-13 19:30:22 | `449285aaae8d850b` |
+| [Nghị định 20/2001/NĐ-CP](nghi-dinh/20-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=8983&classid=1> | 2026-12-13 19:30:20 | `24cdd10c8735d35a` |
+| [Nghị định 21/2001/NĐ-CP](nghi-dinh/21-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9027&classid=1> | 2026-12-13 19:30:18 | `480a48579510edc0` |
+| [Nghị định 22/2001/NĐ-CP](nghi-dinh/22-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9028&classid=1> | 2026-12-13 19:30:16 | `d9405c7af89e3a83` |
+| [Nghị định 25/2001/NĐ-CP](nghi-dinh/25-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9035&classid=1> | 2026-12-13 19:30:14 | `5b0090acbf85af41` |
+| [Nghị định 26/2001/NĐ-CP](nghi-dinh/26-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9086&classid=1> | 2026-12-13 19:30:11 | `d0c2e5a1644fba36` |
 | [Luật 35/2009/QH12](luat/35-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91021&classid=1> | 2026-12-13 08:56:09 | `72ef913835c7490b` |
 | [Luật 34/2009/QH12](luat/34-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91022&classid=1> | 2026-12-13 08:56:11 | `bbb9e34a69de351a` |
 | [Luật 33/2009/QH12](luat/33-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91023&classid=1> | 2026-12-13 08:56:13 | `950f45fabfeb52d4` |
@@ -5157,6 +6006,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 37/2009/QH12](luat/37-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91032&classid=1> | 2026-12-13 08:56:07 | `9ba4e2eced1a26ca` |
 | [Luật 38/2009/QH12](luat/38-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91035&classid=1> | 2026-12-13 08:56:05 | `6c7e23ec2ce85870` |
 | [Luật 36/2009/QH12](luat/36-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91038&classid=1> | 2026-12-13 08:56:25 | `8eed3bb61f932378` |
+| [Đính chính 181/ĐC-CP](dinh-chinh/181-dc-cp-2009.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=91249&classid=1> | 2026-12-13 19:01:36 | `16a19ef4cbc943d8` |
+| [Nghị định 30/2001/NĐ-CP](nghi-dinh/30-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9197&classid=1> | 2026-12-13 19:30:09 | `212a8dc9b3dc78f6` |
 | [Luật 39/2009/QH12](luat/39-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92321&classid=1> | 2026-12-13 08:56:03 | `df958eda477aea9c` |
 | [Luật 43/2009/QH12](luat/43-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92339&classid=1> | 2026-12-13 08:55:55 | `65cfaf29f4a908ac` |
 | [Luật 40/2009/QH12](luat/40-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92348&classid=1> | 2026-12-13 08:56:01 | `8f4e3e3024d4c7d7` |
@@ -5164,6 +6015,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 44/2009/QH12](luat/44-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92515&classid=1> | 2026-12-13 08:55:53 | `3f05f3c4fa9f3d20` |
 | [Luật 41/2009/QH12](luat/41-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92518&classid=1> | 2026-12-13 08:55:59 | `f33fb46e5b5c59bd` |
 | [Luật 42/2009/QH12](luat/42-2009-qh12.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=92521&classid=1> | 2026-12-13 08:55:57 | `e18dc6550d6e8e96` |
+| [Nghị định 31/2001/NĐ-CP](nghi-dinh/31-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9285&classid=1> | 2026-12-13 19:30:07 | `7de1c0dcbc6be635` |
 | [Luật 20/2004/QH11](luat/20-2004-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93585&classid=1> | 2026-12-13 09:00:18 | `06f901a660e97d17` |
 | [Luật 04/2003/QH11](luat/04-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93586&classid=1> | 2026-12-13 09:00:59 | `bc06809538ed6ca7` |
 | [Luật 03/2003/QH11](luat/03-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93587&classid=1> | 2026-12-13 09:01:01 | `1aeca1f050e5e6b1` |
@@ -5173,9 +6025,42 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 07/2003/QH11](luat/07-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93623&classid=1> | 2026-12-13 09:00:53 | `7408d2a2ffed93e4` |
 | [Luật 09/2003/QH11](luat/09-2003-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93624&classid=1> | 2026-12-13 09:00:47 | `433523bb72274b13` |
 | [Luật 45/2005/QH11](luat/45-2005-qh11.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=93625&classid=1> | 2026-12-13 08:59:22 | `38e9ef592c09a4be` |
+| [Nghị định 32/2001/NĐ-CP](nghi-dinh/32-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9392&classid=1> | 2026-12-13 19:30:05 | `19b1eabd69dbe9ff` |
+| [Nghị định 34/2001/NĐ-CP](nghi-dinh/34-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9399&classid=1> | 2026-12-13 19:30:00 | `1672afd97eb7aff5` |
+| [Nghị định 35/2001/NĐ-CP](nghi-dinh/35-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9402&classid=1> | 2026-12-13 19:29:58 | `6e86c3a5399b6126` |
+| [Nghị định 33/2001/NĐ-CP](nghi-dinh/33-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9403&classid=1> | 2026-12-13 19:30:03 | `6af300e1e9836b71` |
+| [Nghị định 37/2001/NĐ-CP](nghi-dinh/37-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9425&classid=1> | 2026-12-13 19:29:56 | `54baa66c6f8706c4` |
+| [Nghị định 41/2001/NĐ-CP](nghi-dinh/41-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9472&classid=1> | 2026-12-13 19:29:55 | `acea52f3015d6fe4` |
+| [Nghị định 45/2001/NĐ-CP](nghi-dinh/45-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9503&classid=1> | 2026-12-13 19:29:52 | `4f21ecd648f71c33` |
 | [Luật 26/2001/QH10](luat/26-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9569&classid=1> | 2026-12-13 09:01:33 | `fc4fbc23a58f8b98` |
 | [Luật 25/2001/QH10](luat/25-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9578&classid=1> | 2026-12-13 09:01:36 | `0f025c56b7f22859` |
+| [Nghị định 49/2001/NĐ-CP](nghi-dinh/49-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9596&classid=1> | 2026-12-13 19:29:49 | `c87b4e5d7a36777f` |
+| [Nghị định 53/2001/NĐ-CP](nghi-dinh/53-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9600&classid=1> | 2026-12-13 19:29:45 | `886bde667776cbed` |
+| [Nghị định 54/2001/NĐ-CP](nghi-dinh/54-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9601&classid=1> | 2026-12-13 19:29:43 | `192b0388946f612c` |
+| [Nghị định 55/2001/NĐ-CP](nghi-dinh/55-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9602&classid=1> | 2026-12-13 19:29:41 | `602ee9b63818281a` |
+| [Nghị định 52/2001/NĐ-CP](nghi-dinh/52-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9603&classid=1> | 2026-12-13 19:29:47 | `ce57b32b7873e27f` |
+| [Nghị định 56/2001/NĐ-CP](nghi-dinh/56-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9613&classid=1> | 2026-12-13 19:29:38 | `9e262f54e7aacf18` |
+| [Nghị định 57/2001/NĐ-CP](nghi-dinh/57-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9614&classid=1> | 2026-12-13 19:29:36 | `1db1d8cba7b215a2` |
+| [Nghị định 58/2001/NĐ-CP](nghi-dinh/58-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9615&classid=1> | 2026-12-13 19:29:34 | `cf4c1fdd38e1a46d` |
 | [Luật 21/2000/QH10](luat/21-2000-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9619&classid=1> | 2026-12-13 09:01:45 | `65131e75ce4bb8fc` |
 | [Luật 18/2000/QH10](luat/18-2000-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9620&classid=1> | 2026-12-13 09:01:49 | `cfe8fd465af56465` |
 | [Luật 22/2000/QH10](luat/22-2000-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9621&classid=1> | 2026-12-13 09:01:42 | `1b52cd165126ff93` |
 | [Luật 29/2001/QH10](luat/29-2001-qh10.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9623&classid=1> | 2026-12-13 09:01:29 | `cffb139cb7b23aec` |
+| [Nghị định 59/2001/NĐ-CP](nghi-dinh/59-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9652&classid=1> | 2026-12-13 19:29:32 | `a6353647bacbdb37` |
+| [Nghị định 60/2001/NĐ-CP](nghi-dinh/60-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9679&classid=1> | 2026-12-13 19:29:30 | `0f148adc234aad3f` |
+| [Nghị định 64/2001/NĐ-CP](nghi-dinh/64-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9738&classid=1> | 2026-12-13 19:29:27 | `2d7bf4958939f08d` |
+| [Nghị định 68/2001/NĐ-CP](nghi-dinh/68-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9756&classid=1> | 2026-12-13 19:29:18 | `d787a32f6ebd23f4` |
+| [Nghị định 70/2001/NĐ-CP](nghi-dinh/70-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9758&classid=1> | 2026-12-13 19:29:14 | `9cffa3bbf1d16388` |
+| [Nghị định 69/2001/NĐ-CP](nghi-dinh/69-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9760&classid=1> | 2026-12-13 19:29:16 | `ca3a4178ef84b8e2` |
+| [Nghị định 66/2001/NĐ-CP](nghi-dinh/66-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9761&classid=1> | 2026-12-13 19:29:23 | `cc2563a4425380d5` |
+| [Nghị định 65/2001/NĐ-CP](nghi-dinh/65-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9762&classid=1> | 2026-12-13 19:29:26 | `40965b85bb2063a1` |
+| [Nghị định 67/2001/NĐ-CP](nghi-dinh/67-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9763&classid=1> | 2026-12-13 19:29:21 | `42f863d025e0cac3` |
+| [Nghị định 72/2001/NĐ-CP](nghi-dinh/72-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9775&classid=1> | 2026-12-13 19:29:10 | `7a8c56643e5230ce` |
+| [Nghị định 71/2001/NĐ-CP](nghi-dinh/71-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9776&classid=1> | 2026-12-13 19:29:12 | `a864ab6fd1eafde2` |
+| [Nghị định 73/2001/NĐ-CP](nghi-dinh/73-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9784&classid=1> | 2026-12-13 19:29:08 | `34c393a0543243dc` |
+| [Nghị định 76/2001/NĐ-CP](nghi-dinh/76-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9819&classid=1> | 2026-12-13 19:29:05 | `f8ed24716b4cf09b` |
+| [Nghị định 82/2001/NĐ-CP](nghi-dinh/82-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9881&classid=1> | 2026-12-13 19:29:03 | `ac0de85975ae87ae` |
+| [Nghị định 83/2001/NĐ-CP](nghi-dinh/83-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9884&classid=1> | 2026-12-13 19:29:01 | `1e02a089dbb0a35d` |
+| [Nghị định 85/CP](nghi-dinh/85-cp-2001.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9896&classid=1> | 2026-12-13 19:28:57 | `f91975d139dc806b` |
+| [Nghị định 84/2001/NĐ-CP](nghi-dinh/84-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9897&classid=1> | 2026-12-13 19:28:59 | `c87bcc516a9f97f9` |
+| [Nghị định 90/2001/NĐ-CP](nghi-dinh/90-2001-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=9917&classid=1> | 2026-12-13 19:28:55 | `47c141cae888e0e6` |

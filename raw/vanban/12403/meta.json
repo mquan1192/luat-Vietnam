@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12403",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12403&classid=1",
+  "fetched_at": "2026-12-13T19:18:51.403749786Z",
+  "page_sha256": "fb6abc5c502b75688032256f65b676c85a9f9d9e00014d55d33622a5c176d9ab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "150/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh về tự vệ trong nhập khẩu hàng hoá nước ngoài vào Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12724_nd150cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12724_nd150cp.rtf",
+      "path": "raw/vanban/12403/12724_nd150cp.rtf",
+      "sha256": "6689583aadef23b427e59d28cc999cf1a0e7acaf7c670039dde1768b31b7cc37",
+      "bytes": 38979,
+      "content_type": "text/rtf"
+    }
+  ]
+}

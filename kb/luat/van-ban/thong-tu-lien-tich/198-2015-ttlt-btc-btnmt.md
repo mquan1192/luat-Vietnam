@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T14:51:22.785207741+00:00
 
 ### Phần mở đầu
 
-14 CÔNG BÁO/Số 05 + 06/Ngày 03-01-2016 BỘ TÀI CHÍNH - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI CHÍNH - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG Độc lập - Tự do - Hạnh phúc Số: 198/2015/TTLT-BTC-BTNMT Hà Nội, ngày 07 tháng 12 năm 2015 THÔNG TƯ LIÊN TỊCH Quy định phương pháp tính, phương thức thu, chê độ quản lý và sử dụng tiên sử dụng khu vực biên Căn cứ Luật biển Việt Nam ngày 21 tháng 6 năm 2012;
+14 CỄNG BÁO/Số 05 + 06/Ngày 03-01-2016 BỘ TÀI CHÍNH - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI CHÍNH - CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG Độc lập - Tự do - Hạnh phỳc Số: 198/2015/TTLT-BTC-BTNMT Hà Nội, ngày 07 thỏng 12 năm 2015 THỄNG TƯ LIẤN TỊCH Quy định phương phỏp tớnh, phương thức thu, chờ độ quản lý và sử dụng tiờn sử dụng khu vực biờn Căn cứ Luật biển Việt Nam ngày 21 thỏng 6 năm 2012;
 
 Căn cứ Nghị định số 215/2013/NĐ-CP ngày 23 tháng 12 năm 2013 của Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cáu tô chúc của Bộ Tài chính, Căn cứ Nghị định số 21/2013/NĐ-CP ngày 04 tháng 3 năm 2013 của Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tô chúc của Bộ Tài nguyên và Môi trường;
 
@@ -378,7 +378,7 @@ Quá ngày phải nộp theo quy định mà người thuê đất, thuê mặt 
 
 Nếu có vướng mắc, đề nghị người nộp thuế liên hệ với... (Tên cơ quan thuê)... theo sô điện thoại:......................... địa ChỈ:............ so so tc se se sesrs .. (Tên cơ quan thuê)... thông báo đê người nộp thuê được biết và thực hiện./.
 
-NGƯỜI NHẬN THÔNG BÁO THỦ TRƯỞNG CƠ QUAN THUÉ NỘP TIÊN RA THÔNGBÁO
+NGƯỜI NHẬN THỄNG BÁO THỦ TRƯỞNG CƠ QUAN THUẪ NỘP TIẤN RA THỄNGBÁO
 
 -. Ngày.... hẳng.... năm... (Ký, ghi rõ họ tên, đóng dấu) (Ký, ghi rõ họ tên, chức vụ và đóng dầu (nêu có) :
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14916",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14916&classid=1",
+  "fetched_at": "2026-12-13T19:05:47.739752553Z",
+  "page_sha256": "7491f736bd2f25544b7d2f1f12604edd58a2cae536c74c45656a9dd2a380df49",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "123/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy"
+  },
+  "files": [
+    {
+      "name": "15415_nd123cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15415_nd123cp.rtf",
+      "path": "raw/vanban/14916/15415_nd123cp.rtf",
+      "sha256": "f3446c70611e233fd6d0284fdc1333ad78373935566726ee6a0259fa91bdbf28",
+      "bytes": 97922,
+      "content_type": "text/rtf"
+    }
+  ]
+}

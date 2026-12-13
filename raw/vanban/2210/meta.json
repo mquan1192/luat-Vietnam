@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2210",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2210&classid=1",
+  "fetched_at": "2026-12-13T19:35:50.640815265Z",
+  "page_sha256": "ff950298d1ca2075b7c4815b055ee56cd2b506cd4a82dc52b7d9f556a43bb142",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "188/CP",
+    "Trích yếu": "Nghị định về việc thành lập Học viện Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "2210_nd188cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2210_nd188cp.rtf",
+      "path": "raw/vanban/2210/2210_nd188cp.rtf",
+      "sha256": "22fe7ad8e6aa5fc097fcf38aea3bd30f098e38e7049758ec1611175e90e49b84",
+      "bytes": 8744,
+      "content_type": "text/rtf"
+    }
+  ]
+}

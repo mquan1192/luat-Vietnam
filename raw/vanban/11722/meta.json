@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11722",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11722&classid=1",
+  "fetched_at": "2026-12-13T19:22:46.238260067Z",
+  "page_sha256": "4bb55ac1c3b72b6f273d1cbdc039bb09ed4834dbe1923e244b264ff198b6186b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "33/2003/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 41/CP ngày 06 tháng 7 năm 1995 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về kỷ luật lao động và trách nhiệm vật chất"
+  },
+  "files": [
+    {
+      "name": "12007_nd33cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12007_nd33cp.rtf",
+      "path": "raw/vanban/11722/12007_nd33cp.rtf",
+      "sha256": "3ae5429422188c892099c594f0ffa4434667fab2ce7f15be377661d48b85e12c",
+      "bytes": 23703,
+      "content_type": "text/rtf"
+    }
+  ]
+}

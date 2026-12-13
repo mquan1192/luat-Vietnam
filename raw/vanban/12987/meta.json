@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12987",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12987&classid=1",
+  "fetched_at": "2026-12-13T19:13:11.070508676Z",
+  "page_sha256": "d33029db736113f7c04be540075ed37fc62145c5c19c18f34464f6b0190543ca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "127/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong hoạt động khoa học công nghệ"
+  },
+  "files": [
+    {
+      "name": "13364_nd127cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13364_nd127cp.rtf",
+      "path": "raw/vanban/12987/13364_nd127cp.rtf",
+      "sha256": "ce5021fabbe7fba46c19959c7be24d313c7267d245517819c36b5c4f18c3c7e0",
+      "bytes": 59890,
+      "content_type": "text/rtf"
+    }
+  ]
+}

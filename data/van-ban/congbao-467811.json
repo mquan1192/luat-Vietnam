@@ -186,8 +186,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ ĐÀO TẠO THẨM TRA, ĐIỀU KIỆN KINH DOANH DỊCH VỤ THẨM TRA AN TOÀN GIAO THÔNG ĐƯỜNG BỘ; QUẢN LÝ, VẬN HÀNH, KHAI THÁC, BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "VI PHẠM QUY ĐỊNH VỀ ĐÀO TẠO THẨM TRA, ĐIỀU KIỆN KINH DOANH DỊCH VỤ THẨM TRA AN TOÀN GIAO THỄNG ĐƯỜNG BỘ; QUẢN Lí, VẬN HÀNH, KHAI THÁC, BẢO TRÈ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12839&classid=1",
+  "fetched_at": "2026-12-13T19:13:47.383127687Z",
+  "page_sha256": "73966f20bd25b36e73ee9208a04b090b9991a9c9d933b6dccfd4822ea81e2e75",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "111/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Lưu trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "13174_nd111cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13174_nd111cp.rtf",
+      "path": "raw/vanban/12839/13174_nd111cp.rtf",
+      "sha256": "8ba763f9680e8f8f0c0ac91d034f0fa8f9f40c9606279a7ef01471880aaaaf47",
+      "bytes": 98219,
+      "content_type": "text/rtf"
+    }
+  ]
+}

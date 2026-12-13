@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12986",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12986&classid=1",
+  "fetched_at": "2026-12-13T19:13:04.426367306Z",
+  "page_sha256": "1f294dc13b1660138e1389564b4a74094d53419e3680bcb8335a54a94ef9c5ab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "130/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Nghị định số 86/1998/NĐ-CP ngày 24 tháng 10 năm 1998 của Chính phủ quy định Cờ truyền thống, công an hiệu, cấp hiệu, phù hiệu và trang phục của lực lượng Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "13363_nd130cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13363_nd130cp.rtf",
+      "path": "raw/vanban/12986/13363_nd130cp.rtf",
+      "sha256": "a4f5a4f0e67edabd0328eff69a06495a5ce8c6071bd53b02b28c834c43e9dbd9",
+      "bytes": 21133,
+      "content_type": "text/rtf"
+    }
+  ]
+}

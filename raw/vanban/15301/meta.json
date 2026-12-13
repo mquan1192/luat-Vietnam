@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15301",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15301&classid=1",
+  "fetched_at": "2026-12-13T19:02:48.606297327Z",
+  "page_sha256": "d9a8c1b01b3802f47b6604afcf51f5a07f03abe590a65466126f7ea5d59d3b09",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong hoạt động văn hoá - thông tin"
+  },
+  "files": [
+    {
+      "name": "15789_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15789_nd56cp.rtf",
+      "path": "raw/vanban/15301/15789_nd56cp.rtf",
+      "sha256": "89134a3df4184ae23e38eb61fa0126b3dbef66977b193171fa48df93d17c4ba4",
+      "bytes": 732160,
+      "content_type": "text/rtf"
+    }
+  ]
+}

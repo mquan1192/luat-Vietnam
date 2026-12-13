@@ -430,7 +430,7 @@ Hoặc số Giấy ... (ghi rõ loại giấy tốt nghiệp);
 
 Nếu thanh niên thôi học ghi rõ lý do, số ngày thực tế đào tạo nghề.
 
-Phụ lục số 04 BÁO CÁO TỔNG HỢP TÌNH HÌNH KINH PHÍ HỖ TRỢ ĐÀO TẠO NGHỀ CHO THANH NIÊN (Kèm theo Thông tư số 43/2016/TT-BLĐTBXH ngày 28 tháng 12 năm 2016 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) Mẫu số 01 BỘ, NGÀNH...
+Phụ lục số 04 BÁO CÁO TỔNG HỢP TÈNH HÈNH KINH PHÍ HỖ TRỢ ĐÀO TẠO NGHỀ CHO THANH NIẤN (Kốm theo Thụng tư số 43/2016/TT-BLĐTBXH ngày 28 thỏng 12 năm 2016 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) Mẫu số 01 BỘ, NGÀNH...
 
 Hoặc UBND TỈNH/THÀNH PHỐ...
 
@@ -472,7 +472,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số....../BC...
 
-BÁO CÁO TÌNH HÌNH KINH PHÍ HỖ TRỢ ĐÀO TẠO NGHỀ CHO THANH NIÊN
+BÁO CÁO TÈNH HÈNH KINH PHÍ HỖ TRỢ ĐÀO TẠO NGHỀ CHO THANH NIẤN
 
 Kính gửi:.................................1 ................................................
 

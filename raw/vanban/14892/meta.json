@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14892",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14892&classid=1",
+  "fetched_at": "2026-12-13T19:05:54.131082583Z",
+  "page_sha256": "f0db5c342dde3054c1c1bb4342035d3ef54f729015846be026b91d22ebff2477",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "119/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh trợ cấp đối với cán bộ xã đã nghỉ việc theo Quyết định số 130-CP ngày 20 tháng 6 năm 1975 của Hội đồng Chính phủ, Quyết định số 111-HĐBT ngày 13 tháng 10 năm 1981 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "15388_nd119cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15388_nd119cp.rtf",
+      "path": "raw/vanban/14892/15388_nd119cp.rtf",
+      "sha256": "16e670a08114df69c6b8566f2188d59ea7bebe878ad885ffc4e3177168b00323",
+      "bytes": 10224,
+      "content_type": "text/rtf"
+    }
+  ]
+}

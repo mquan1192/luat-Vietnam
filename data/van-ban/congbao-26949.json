@@ -206,8 +206,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "CHƯƠNG TRÈNH QUẢN Lí NỢ CỄNG 03 NĂM"
+      ]
     },
     {
       "kind": "dieu",
@@ -480,7 +482,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG"
+      "tieu_de": "BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG"
     },
     {
       "kind": "dieu",

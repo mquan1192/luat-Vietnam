@@ -40,17 +40,17 @@ fetched_at: 2026-12-13T15:15:50.725094961+00:00
   - Điều 4. Xây dựng kế hoạch lao động
   - Điều 5. Thực hiện kế hoạch lao động
   - Điều 6. Đánh giá tình hình sử dụng lao động
-- **Mục 3. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI**
+- **Mục 3. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI**
   - Điều 7. Đơn giá tiền lương
   - Điều 8. Xác định quỹ tiền lương kế hoạch
   - Điều 9. Xác định quỹ tiền lương thực hiện
   - Điều 10. Yếu tố khách quan để xác định quỹ tiền lương thực hiện
   - Điều 11. Tiền lương đối với người quản lý Công ty mẹ - Tập đoàn Viễn thông
-- **Mục 4. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN DO CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI NẮM GIỮ 100% VỐN ĐIỀU LỆ**
+- **Mục 4. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN DO CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI NẮM GIỮ 100% VỐN ĐIỀU LỆ**
   - Điều 12. Đơn giá tiền lương
   - Điều 13. Xác định quỹ tiền lương kế hoạch, quỹ tiền lương thực hiện
   - Điều 14. Tiền lương của người quản lý công ty
-- **Mục 5. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI TỔNG CÔNG TY, CÔNG TY DO CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI NẮM GIỮ TRÊN 50% VỐN ĐIỀU LỆ**
+- **Mục 5. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI TỔNG CỄNG TY, CỄNG TY DO CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI NẮM GIỮ TRẤN 50% VỐN ĐIỀU LỆ**
   - Điều 15. Đơn giá tiền lương
   - Điều 16. Xác định quỹ tiền lương kế hoạch, quỹ tiền lương thực hiện
   - Điều 17. Tiền lương của người quản lý công ty
@@ -145,7 +145,7 @@ _33/2016/TT-BLĐTBXH · Mục 2_
 
 2. Trong quá trình thực hiện, nếu số lượng lao động thực tế vượt quá nhu cầu sử dụng dẫn đến người lao động không có việc làm thì Tổng Giám đốc (Giám đốc) có kế hoạch sắp xếp việc làm cho người lao động; trường hợp người lao động không đáp ứng được yêu cầu công việc thì phải đào tạo lại để tiếp tục sử dụng. Sau khi đã tìm mọi biện pháp nhưng vẫn không bố trí, sắp xếp được việc làm thì Tổng Giám đốc (Giám đốc) có trách nhiệm giải quyết đầy đủ chế độ đối với người lao động theo quy định của pháp luật.
 
-#### Mục 3. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI
+#### Mục 3. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI
 
 ##### Điều 7. Đơn giá tiền lương
 
@@ -285,7 +285,7 @@ Quân đội
 
 2. Căn cứ quỹ tiền lương thực hiện hàng năm Công ty mẹ - Tập đoàn Viễn thông Quân đội thực hiện tạm ứng tiền lương và trả lương đối với người quản lý doanh nghiệp theo quy chế trả lương của Công ty.
 
-#### Mục 4. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN DO CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI NẮM GIỮ 100% VỐN ĐIỀU LỆ
+#### Mục 4. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN DO CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI NẮM GIỮ 100% VỐN ĐIỀU LỆ
 
 ##### Điều 12. Đơn giá tiền lương
 
@@ -375,7 +375,7 @@ _33/2016/TT-BLĐTBXH · Mục 4_
 
 2. Căn cứ vào quỹ tiền lương thực hiện hàng năm, công ty thực hiện tạm ứng tiền lương và trả lương đối với người quản lý theo quy chế trả lương của công ty.
 
-#### Mục 5. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI TỔNG CÔNG TY, CÔNG TY DO CÔNG TY MẸ - TẬP ĐOÀN VIỄN THÔNG QUÂN ĐỘI NẮM GIỮ TRÊN 50% VỐN ĐIỀU LỆ
+#### Mục 5. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI TỔNG CỄNG TY, CỄNG TY DO CỄNG TY MẸ - TẬP ĐOÀN VIỄN THỄNG QUÂN ĐỘI NẮM GIỮ TRẤN 50% VỐN ĐIỀU LỆ
 
 ##### Điều 15. Đơn giá tiền lương
 

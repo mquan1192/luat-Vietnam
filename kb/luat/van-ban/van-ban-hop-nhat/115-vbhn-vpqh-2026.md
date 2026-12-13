@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:38:30.843158759+00:00
   - Điều 14. Trách nhiệm của cá nhân, tổ chức Việt Nam khi nhận hình thức khen thưởng của cá nhân, tổ chức nước ngoài
   - Điều 15. Hành vi bị nghiêm cấm trong thi đua, khen thưởng
 - **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA**
-  - Điều 16. Hình thức, phạm vi tổ chức thi đua
+  - Điều 16. Hỡnh thức, phạm vi tổ chức thi đua
   - Điều 17. Nội dung tổ chức phong trào thi đua
   - Điều 18. Thẩm quyền phát động, chỉ đạo phong trào thi đua
   - Điều 19. Danh hiệu thi đua đối với cá nhân
@@ -369,7 +369,7 @@ _115/VBHN-VPQH · Chương I_
 
 ### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
 
-##### Điều 16. Hình thức, phạm vi tổ chức thi đua
+##### Điều 16. Hỡnh thức, phạm vi tổ chức thi đua
 
 _115/VBHN-VPQH · Chương II_
 

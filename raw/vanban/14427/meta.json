@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14427",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14427&classid=1",
+  "fetched_at": "2026-12-13T19:08:31.551084653Z",
+  "page_sha256": "b2ec274bb6f471fa41e841851307b5f4a3389773c3b09d245a35e952357a802f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "36/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của luật Bảo vệ, chăm sóc và giáo dục trẻ em"
+  },
+  "files": [
+    {
+      "name": "14852_nd36cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14852_nd36cp.rtf",
+      "path": "raw/vanban/14427/14852_nd36cp.rtf",
+      "sha256": "62df8cc36cc7fbca6a355ad2fe0eb398ee13f120a13663898e862e4bbe318983",
+      "bytes": 129158,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3147",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3147&classid=1",
+  "fetched_at": "2026-12-13T19:34:06.433852713Z",
+  "page_sha256": "bda5c5c80979d8b81b95a33c91da5a6405772f07a1faed47343dbc85c5fcd480",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "14/CP",
+    "Trích yếu": "Nghị định về việc quản lý giống vật nuôi"
+  },
+  "files": [
+    {
+      "name": "3147_nd14cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3147_nd14cp.rtf",
+      "path": "raw/vanban/3147/3147_nd14cp.rtf",
+      "sha256": "0ce434b11bb5e10a1d11a79dc2da70dc590e12ae9ab01f13e7159a4c7e880657",
+      "bytes": 31493,
+      "content_type": "text/rtf"
+    }
+  ]
+}

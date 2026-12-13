@@ -1,0 +1,87 @@
+{
+  "id": "vanban-12650",
+  "so_ky_hieu": "66/2004/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2004-02-18",
+  "trich_yeu": "Nghị định chuyển Uỷ ban Chứng khoán Nhà nước vào Bộ Tài chính",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12650&classid=1",
+    "fetched_at": "2026-12-13T19:15:28.594714970Z",
+    "page_sha256": "2cc9128fb9dd6faddf7371a126ebf974a9f15ce5dc17d556d7503e834d6f1ee9",
+    "files": [
+      {
+        "name": "12979_nd66cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12979_nd66cp.rtf",
+        "path": "raw/vanban/12650/12979_nd66cp.rtf",
+        "sha256": "b6d9c05f5a5d8c126dbf0483338bcd80176ef754ecdb80c6932d3ccacba93a3f",
+        "bytes": 8838,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/66-2004-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 66/2004/NĐ-CP |  | ______________________________________________________________ |  |",
+        "|  |  | Hà Nội, ngày 19 tháng 02 năm 2004 |",
+        "nghị đinh của Chính phủ",
+        "Về việc chuyển Uỷ ban Chứng khoán Nhà nước vào Bộ Tài chính",
+        "____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Để thực hiện cải cách bộ máy của Chính phủ;",
+        "Theo đề nghị của Bộ trưởng Bộ Nội vụ,",
+        "nghị định:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Nay chuyển Uỷ ban Chứng khoán Nhà nước vào Bộ Tài chính"
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Bộ trưởng Bộ Tài chính thực hiện công tác quản lý đối với Uỷ ban Chứng khoán Nhà nước.",
+        "Bộ trưởng Bộ Tài chính chủ trì, phối hợp với Bộ trưởng Bộ Nội vụ trình Thủ tướng Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Chứng khoán Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
+      "noi_dung": [
+        "Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Nội vụ, Chủ tịch Uỷ ban Chứng khoán Nhà nước, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận:",
+        "- Ban Bí thư Trung ương Đảng,",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ,",
+        "- Các bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ,",
+        "- HĐND, UBND các tỉnh, thành phố trực thuộc TW,",
+        "- Văn phòng Quốc hội,",
+        "- Hội đồng Dân tộc và các Uỷ ban của Quốc hội, (đã ký)",
+        "- Văn phòng Chủ tịch nước,",
+        "- Văn phòng Trung ương và các Ban của Đảng",
+        "- Viện Kiểm sát nhân dân tối cao,",
+        "- Toà án nhân dân tối cao,",
+        "- Uỷ ban Chứng khoán Nhà nước,",
+        "- Cơ quan Trung ương của các đoàn thể, Phan Văn Khải",
+        "- Học viện Hành chính quốc gia,",
+        "- Công báo,",
+        "- VPCP: BTCN, TBNC, CÁC PCN, BNC",
+        "các Vụ, Cục, các đơn vị trực thuộc,",
+        "- LƯU: TCCB (5B), VT."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

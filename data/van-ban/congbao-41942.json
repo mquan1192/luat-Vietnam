@@ -106,7 +106,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG TRONG GIAO DỊCH VỚI CÁ NHÂN HOẠT ĐỘNG THƯƠNG MẠI ĐỘC LẬP, THƯỜNG XUYÊN, KHÔNG PHẢI ĐĂNG KÝ KINH DOANH"
+      "tieu_de": "BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG TRONG GIAO DỊCH VỚI",
+      "noi_dung": [
+        "CÁ NHÂN HOẠT ĐỘNG THƯƠNG MẠI ĐỘC LẬP, THƯỜNG XUYẤN, KHỄNG PHẢI ĐĂNG Kí KINH DOANH"
+      ]
     },
     {
       "kind": "dieu",
@@ -503,7 +506,7 @@
         "| Mẫu số 11 | Thông báo sửa đổi, bổ sung thực hiện bán hàng không tại địa điểm giao dịch thường xuyên |",
         "Mẫu số 01",
         "| TÊN TỔ CHỨC, CÁ NHÂN KINH DOANH Số:.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng.... năm... |",
-        "BÁO CÁO TÌNH HÌNH ĐĂNG KÝ VÀ ÁP DỤNG HỢP ĐỒNG",
+        "BÁO CÁO TÈNH HÈNH ĐĂNG Kí VÀ ÁP DỤNG HỢP ĐỒNG",
         "THEO MẪU, ĐIỀU KIỆN GIAO DỊCH CHUNG NĂM...(1)",
         "Kính gửi:.....................................",
         "Tên tổ chức, cá nhân kinh doanh:.........................................................................",
@@ -607,7 +610,7 @@
         "5....(9)",
         "...(2) thông báo để...(7) biết và thực hiện.",
         "| Nơi nhận: - Như trên; - ... - Lưu: VT,...(10)..(11). | QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Chữ ký của người có thẩm quyền, dấu/chữ ký số của cơ quan, tổ chức) Họ và tên |",
-        "",
+        "ưưưư",
         "Ghi chú:",
         "(1) Tên cơ quan, tổ chức chủ quản trực tiếp (nếu có).",
         "(2) Tên cơ quan, tổ chức hoặc chức danh nhà nước ban hành công văn.",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6889",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6889&classid=1",
+  "fetched_at": "2026-12-13T19:31:38.094733778Z",
+  "page_sha256": "77734e371a27c221f9764f1e8584e885b18a8dd8e7dcd7b69c7eebcd9ee3cfcb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/05/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "51/CP",
+    "Trích yếu": "Nghị định của Chính phủ về đăng ký và quản lý hộ khẩu"
+  },
+  "files": [
+    {
+      "name": "6920_nd51cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/6920_nd51cp.rtf",
+      "path": "raw/vanban/6889/6920_nd51cp.rtf",
+      "sha256": "617a00702b2919dbb09d861446c79c67b5281dc79de43169489c6df872793117",
+      "bytes": 29801,
+      "content_type": "text/rtf"
+    }
+  ]
+}

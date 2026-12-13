@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3149&classid=1",
+  "fetched_at": "2026-12-13T19:34:08.632757634Z",
+  "page_sha256": "7d7ca41feaeae467c8af21707cd2b6aa03ac2d53ea9b5ed400c980ffcef4b41b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "13/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh về hàm, cấp ngoại giao"
+  },
+  "files": [
+    {
+      "name": "3149_nd13cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3149_nd13cp.rtf",
+      "path": "raw/vanban/3149/3149_nd13cp.rtf",
+      "sha256": "2564f236330945061abd3b6e4c1401573f5a17a545b495e9915619f08e9dd27f",
+      "bytes": 35100,
+      "content_type": "text/rtf"
+    }
+  ]
+}

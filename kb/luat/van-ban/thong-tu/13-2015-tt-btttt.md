@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T15:03:12.777235981+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1132,7 +1132,7 @@ Nam, nữ:
 
 - Năm nghỉ hưu (hoặc từ trần):
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác4.
 

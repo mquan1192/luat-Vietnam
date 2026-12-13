@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12947",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12947&classid=1",
+  "fetched_at": "2026-12-13T19:13:19.823380731Z",
+  "page_sha256": "d10871bee33474ae69ae04bea0348edb8274d729326b10396c800f0f3387eb56",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "124/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về một số cơ chế tài chính ngân sách đặc thù đối với thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "13313_nd124cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13313_nd124cp.rtf",
+      "path": "raw/vanban/12947/13313_nd124cp.rtf",
+      "sha256": "bc4dc6f2cfdcfadbc2d00ad0ecafc6fc80104f7ac89877160b74d576c6a9065b",
+      "bytes": 27154,
+      "content_type": "text/rtf"
+    }
+  ]
+}

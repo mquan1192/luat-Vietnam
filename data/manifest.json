@@ -22,6 +22,18 @@
       }
     },
     "vanban": {
+      "chinh-phu#nghi-dinh": {
+        "ten": "Chính phủ",
+        "checked_at": "2026-12-13T18:59:52.897205056Z",
+        "last_run": "2026-12-13T18:59:52.897205056Z",
+        "complete": true
+      },
+      "hoi-dong-chinh-phu#nghi-dinh": {
+        "ten": "Hội đồng Chính phủ",
+        "checked_at": "2026-12-13T19:40:05.251057616Z",
+        "last_run": "2026-12-13T19:40:05.251057616Z",
+        "complete": true
+      },
       "quoc-hoi": {
         "ten": "Quốc hội",
         "checked_at": "2026-12-13T11:33:35.889909414Z",

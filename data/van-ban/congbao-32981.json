@@ -741,7 +741,9 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ THAY ĐỔI, THÔNG BÁO THAY ĐỔI NỘI DUNG ĐĂNG KÝ DOANH NGHIỆP"
+      "noi_dung": [
+        "HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí THAY ĐỔI, THỄNG BÁO THAY ĐỔI NỘI DUNG ĐĂNG Kí DOANH NGHIỆP"
+      ]
     },
     {
       "kind": "dieu",
@@ -1050,7 +1052,11 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP"
+      "noi_dung": [
+        "HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP,",
+        "GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN",
+        "ĐĂNG KÝ DOANH NGHIỆP"
+      ]
     },
     {
       "kind": "dieu",

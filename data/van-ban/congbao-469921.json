@@ -75,7 +75,11 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THAM GIA TỔ CHỨC, CƠ CHẾ HỢP TÁC, DIỄN ĐÀN, MẠNG LƯỚI HỢP TÁC KHÔNG THÔNG QUA VIỆC KÝ KẾT ĐIỀU ƯỚC QUỐC TẾ, THỎA THUẬN QUỐC TẾ"
+      "tieu_de": "THAM GIA TỔ CHỨC, CƠ CHẾ HỢP TÁC, DIỄN ĐÀN,",
+      "noi_dung": [
+        "MẠNG LƯỚI HỢP TÁC KHỄNG THỄNG QUA VIỆC Kí KẾT",
+        "ĐIỀU ƯỚC QUỐC TẾ, THỎA THUẬN QUỐC TẾ"
+      ]
     },
     {
       "kind": "dieu",

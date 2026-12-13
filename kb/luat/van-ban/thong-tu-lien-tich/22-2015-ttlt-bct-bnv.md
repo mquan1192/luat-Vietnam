@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T15:22:33.356627816+00:00
   - Điều 1. Vị trí và chức năng
   - Điều 2. Nhiệm vụ và quyền hạn
   - Điều 3. Cơ cấu tổ chức và biên chế
-- **Chương II. CƠ QUAN CHUYÊN MÔN VỀ CÔNG THƯƠNG THUỘC ỦY BAN NHÂN DÂN CẤP HUYỆN**
+- **Chương II. CƠ QUAN CHUYẤN MỄN VỀ CỄNG THƯƠNG THUỘC ỦY BAN NHÂN DÂN CẤP HUYỆN**
   - Điều 4. Vị trí và chức năng
   - Điều 5. Nhiệm vụ và quyền hạn
   - Điều 6. Tổ chức và biên chế công chức
@@ -346,7 +346,7 @@ a) Biên chế công chức, biên chế sự nghiệp của Sở Công Thương
 
 b) Căn cứ chức năng, nhiệm vụ, cơ cấu tổ chức và danh mục vị trí việc làm được cấp có thẩm quyền phê duyệt, hàng năm Sở Công Thương xây dựng kế hoạch biên chế công chức, biên chế sự nghiệp trình Ủy ban nhân dân cấp tỉnh để trình cấp có thẩm quyền xem xét, quyết định theo quy định của pháp luật.
 
-### Chương II. CƠ QUAN CHUYÊN MÔN VỀ CÔNG THƯƠNG THUỘC ỦY BAN NHÂN DÂN CẤP HUYỆN
+### Chương II. CƠ QUAN CHUYẤN MỄN VỀ CỄNG THƯƠNG THUỘC ỦY BAN NHÂN DÂN CẤP HUYỆN
 
 ##### Điều 4. Vị trí và chức năng
 

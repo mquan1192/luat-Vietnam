@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8914",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8914&classid=1",
+  "fetched_at": "2026-12-13T19:30:25.359401302Z",
+  "page_sha256": "9f1a4511391b65c23a931e64e774056b8ac6027c9ca1bc7f180a5ba9faa7c644",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "18/2001/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về lập và hoạt động của các cơ sở văn hoá, giáo dục nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "9049_nd18cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9049_nd18cp.rtf",
+      "path": "raw/vanban/8914/9049_nd18cp.rtf",
+      "sha256": "54c9c5c114bf988721dc613f1bb6718c3f47d9c9b54e80aaade50f7c50bce708",
+      "bytes": 59124,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3129",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3129&classid=1",
+  "fetched_at": "2026-12-13T19:32:59.022339930Z",
+  "page_sha256": "59d67c692de4d42b81307946972d22d799736ee599e75b46e9273c772aa88007",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "03/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Thép Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3129_nd3cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3129_nd3cp.rtf",
+      "path": "raw/vanban/3129/3129_nd3cp.rtf",
+      "sha256": "3bdbc14164265e4cca8bde2b039924bd04e82da9d8cf5681a786b228db05e0e2",
+      "bytes": 110742,
+      "content_type": "text/rtf"
+    }
+  ]
+}

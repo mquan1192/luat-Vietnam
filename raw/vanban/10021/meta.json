@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10021",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10021&classid=1",
+  "fetched_at": "2026-12-13T19:28:52.579693349Z",
+  "page_sha256": "1262d22c710b19beff4b793f28bda56607d3153b52af3bb28b1280636e6d8b51",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "92/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về điều kiện kinh doanh vận tải bằng ô tô"
+  },
+  "files": [
+    {
+      "name": "10223_nd92cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10223_nd92cp.rtf",
+      "path": "raw/vanban/10021/10223_nd92cp.rtf",
+      "sha256": "9fd3b9aa66fb727267fe4ff6c2f08667846125a5a33bbe5f0ff345cfb4ef2aef",
+      "bytes": 26958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

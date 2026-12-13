@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12647",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12647&classid=1",
+  "fetched_at": "2026-12-13T19:15:48.783311349Z",
+  "page_sha256": "188f8f2a5f6f413743bf86972fb0c7fa438e9191ef6deffe74da7f29e2282588",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Định nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12976_nd58cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12976_nd58cp.rtf",
+      "path": "raw/vanban/12647/12976_nd58cp.rtf",
+      "sha256": "57da7d98ca3fdf5e2cbf34905c01d5bcd0418152126d55cbfff91a591b25b939",
+      "bytes": 35840,
+      "content_type": "text/rtf"
+    }
+  ]
+}

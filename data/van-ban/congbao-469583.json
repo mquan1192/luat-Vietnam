@@ -424,7 +424,7 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "Tiểu mục 1",
-        "KIỂM DỊCH Y TẾ ĐỐI VỚI NGƯỜI NHẬP CẢNH,",
+        "KIẤ̉M DỊCH Y Tấ́ ĐỐI VỚI NGƯỜI NHẬP CẢNH,",
         "XUẤT CẢNH, QUÁ CẢNH"
       ]
     },
@@ -1494,7 +1494,9 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "CAN THIỆP DINH DƯỠNG THEO LỨA TUỔI, ĐỐI TƯỢNG PHÙ HỢP VỚI TÌNH TRẠNG DINH DƯỠNG VÀ NHÀ NƯỚC HỖ TRỢ THỰC HIỆN CÁC BIỆN PHÁP DINH DƯỠNG TRONG PHÒNG BỆNH ĐỐI VỚI PHỤ NỮ CÓ THAI, BÀ MẸ CHO CON BÚ VÀ TRẺ EM"
+      "noi_dung": [
+        "CAN THIẬ́P DINH DƯỠNG THEO LỨA TUỔI, ĐỐI TƯỢNG PHÙ HỢP VỚI TÈNH TRẠNG DINH DƯỠNG VÀ NHÀ NƯỚC HỖ TRỢ THỰC HIỆN CÁC BIỆN PHÁP DINH DƯỠNG TRONG PHỀNG BỆNH ĐỐI VỚI PHỤ NỮ Cể THAI, BÀ MẸ CHO CON BÚ VÀ TRẺ EM"
+      ]
     },
     {
       "kind": "dieu",
@@ -2158,8 +2160,9 @@
     {
       "kind": "phu_luc",
       "so": "V",
-      "tieu_de": "CÁC MẪU GIẤY, BIỂU TƯỢNG, PHÙ HIỆU, BIỂN TÊN, THẺ KIỂM DỊCH VIÊN Y TẾ, CỜ, TRANG PHỤC KIỂM DỊCH VIÊN Y TẾ, CON DẤU KIỂM DỊCH Y TẾ, SỔ LƯU MẪU DẤU DÙNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ",
+      "tieu_de": "CÁC MẪU GIẤY, BIỂU TƯỢNG, PHÙ HIỆU, BIỂN TÊN,",
       "noi_dung": [
+        "THẺ KIỂM DỊCH VIẤN Y TẾ, CỜ, TRANG PHỤC KIỂM DỊCH VIẤN Y TẾ, CON DẤU KIỂM DỊCH Y TẾ, SỔ LƯU MẪU DẤU DÙNG TRONG Hậ́ THỄ́NG KIỂM DỊCH Y TẾ",
         "(Kèm theo Nghị định số 165/2026/NĐ-CP",
         "ngày 15 tháng 5 năm 2026 của Chính phủ)",
         "| Mẫu số 01 | Tờ khai y tế đối với người |",
@@ -2500,7 +2503,7 @@
         "2 Results from samples taken on board. Analysis to be provided to ship’s master by most expedient means and, if re-inspection is equired, to the next appropriate port of call coinciding with the re-inspection date specified in this certificate.",
         "Giấy chứng nhận miễn xử lý vệ sinh và Chứng nhận xử lý vệ sinh có giá trị tối đa 6 tháng, có thể gia hạn thêm một tháng nếu không thể kiểm tra lại và không có bằng chứng nhiễm bệnh hoặc ô nhiễm trên tàu.",
         "Sanitation Control Exemption Certificates and Sanitation Control Certificates are valid for a maximum of six months, but the validity period may be extended by one month if inspection cannot be carried out at the port and there is no evidence of infection or contamination.",
-        "BẢN ĐÍNH KÈM GIẤY CHỨNG NHẬN MIỄN XỬ LÝ VỆ SINH TÀU THUYỀN/CHỨNG NHẬN XỬ LÝ VỆ SINH TÀU THUYỀN",
+        "BẢN ĐÍNH KẨM GIẤY CHỨNG NHẬN MIỄN XỬ Lí VỆ SINH TÀU THUYỀN/CHỨNG NHẬN XỬ Lí VỆ SINH TÀU THUYỀN",
         "ATTACHMENT TO SHIP SANITATION CONTROL EXEMPTION CERTIFICATE/SHIP SANITATION CONTROL CERTIFICATE",
         "| Khu vực/cơ sở/hệ thống được kiểm tra1 Areas/facilities/systems inspected/ | Bằng chứng phát hiện Evidence found | Kết quả kiểm tra mẫu Sample results | Giấy tờ đã xem xét Documents reviewed | Biện pháp xử lý đã thực hiện Control measures applied | Ngày kiểm tra lại Re-inspection date | Ghi chú về các vấn đề được phát hiện Comments regarding conditions found |",
         "| Thực phẩm/Food |  |  |  |  |  |  |",

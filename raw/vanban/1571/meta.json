@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1571",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1571&classid=1",
+  "fetched_at": "2026-12-13T19:37:00.642687665Z",
+  "page_sha256": "9b80bb912a5804431f26c5a05ced92f6685d8ea494b8e0465fcc6784cc9d5ffa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1992",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "05/CPb",
+    "Trích yếu": "Nghị định về việc thay chức danh người đứng đầu Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam"
+  },
+  "files": [
+    {
+      "name": "1571_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1571_nd5cp.rtf",
+      "path": "raw/vanban/1571/1571_nd5cp.rtf",
+      "sha256": "fe8a5f91762fb575a321236554ce18d1d092861dd5aaf643b6a28aaf8cefa177",
+      "bytes": 5802,
+      "content_type": "text/rtf"
+    }
+  ]
+}

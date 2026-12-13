@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:47:05.595718389+00:00
   - Điều 36. Ứng dụng công nghệ thông tin trong lĩnh vực văn hóa - thông tin
   - Điều 37. Ứng dụng công nghệ thông tin trong quốc phòng, an ninh và một số lĩnh vực khác
 - **Chương III. PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
-- **Mục 1. NGHIÊN CỨU - PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
+- **Mục 1. NGHIẤN CỨU - PHÁT TRIỂN CỄNG NGHỆ THỄNG TIN**
   - Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin
   - Điều 39. Cơ sở vật chất, kỹ thuật phục vụ cho hoạt động nghiên cứu - phát triển công nghệ thông tin
   - Điều 40. Nghiên cứu - phát triển công nghệ, sản phẩm công nghệ thông tin
@@ -744,7 +744,7 @@ Hoạt động ứng dụng công nghệ thông tin phục vụ quốc phòng, a
 
 ### Chương III. PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
-#### Mục 1. NGHIÊN CỨU - PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
+#### Mục 1. NGHIẤN CỨU - PHÁT TRIỂN CỄNG NGHỆ THỄNG TIN
 
 ##### Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin
 

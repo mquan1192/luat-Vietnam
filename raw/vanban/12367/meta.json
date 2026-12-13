@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12367",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12367&classid=1",
+  "fetched_at": "2026-12-13T19:19:11.225659658Z",
+  "page_sha256": "bef841db97e6796452dd5e1c35ef1ccd8e8857212f40fdd753c27503f2e6abc7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "141/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về phát hành trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu Chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "12688_nd141cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12688_nd141cp.rtf",
+      "path": "raw/vanban/12367/12688_nd141cp.rtf",
+      "sha256": "a06be1a0fa215d24ea8877248769259bfba1dd75bc92e775eb37d03a1c4d2ef3",
+      "bytes": 65569,
+      "content_type": "text/rtf"
+    }
+  ]
+}

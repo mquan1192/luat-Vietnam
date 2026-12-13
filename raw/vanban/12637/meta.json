@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12637",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12637&classid=1",
+  "fetched_at": "2026-12-13T19:15:50.983897730Z",
+  "page_sha256": "78297cb5fea8edf6eaccc448e55e5c0c722a78a1941c87e14dff53e4dcf2ad7a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Kiên Giang nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12966_nd57cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12966_nd57cp.rtf",
+      "path": "raw/vanban/12637/12966_nd57cp.rtf",
+      "sha256": "fda88e7f8a5c8d7a79a19baa9d6ab6e0df4b661d80f9cc5418b21b904d49df7c",
+      "bytes": 36815,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8518",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8518&classid=1",
+  "fetched_at": "2026-12-13T19:30:48.311379353Z",
+  "page_sha256": "00ee36d76e760efa31ef852bbf2b002b61101c7bf30237293463d3356d120005",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "81/2000/NĐ-CP",
+    "Trích yếu": "Nghị định chi tiết và hướng dẫn thi hành Pháp lệnh Nghĩa vụ lao động công ích"
+  },
+  "files": [
+    {
+      "name": "8643_nd81cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8643_nd81cp.rtf",
+      "path": "raw/vanban/8518/8643_nd81cp.rtf",
+      "sha256": "913d275295e27aeb160a45bbd02b7463b491569bf689710ec2155d7d8ee9c270",
+      "bytes": 54784,
+      "content_type": "text/rtf"
+    }
+  ]
+}

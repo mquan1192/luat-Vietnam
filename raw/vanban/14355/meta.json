@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "14355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14355&classid=1",
+  "fetched_at": "2026-12-13T19:09:24.760341012Z",
+  "page_sha256": "60eed832aed341b86d136e37056a1be6f8b5625db003d56e5bee28ad4199c15c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2005-2013"
+  },
+  "files": [
+    {
+      "name": "14768_nd13cp01.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14768_nd13cp01.rtf",
+      "path": "raw/vanban/14355/14768_nd13cp01.rtf",
+      "sha256": "81f95eda9bfe2369bde13f73ffc438c53f90dc75af03d305b488895f86fbfcdb",
+      "bytes": 13849,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "14769_nd13cp02.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14769_nd13cp02.rtf",
+      "path": "raw/vanban/14355/14769_nd13cp02.rtf",
+      "sha256": "84be9d087496f23d045f78e3f7f18fa720e52383bb89f73944199cfcbb4e5c27",
+      "bytes": 178022,
+      "content_type": "text/rtf"
+    }
+  ]
+}

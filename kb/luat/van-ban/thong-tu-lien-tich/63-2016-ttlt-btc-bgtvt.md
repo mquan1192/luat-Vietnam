@@ -41,13 +41,13 @@ fetched_at: 2026-12-13T15:02:52.548747776+00:00
   - Điều 6. Phối hợp cung cấp thông tin, tham vấn, tuyên truyền quy định pháp luật
   - Điều 7. Phối hợp trong công tác đào tạo, huấn luyện nghiệp vụ có liên quan
 - **Chương II. QUY ĐỊNH CỤ THỂ**
-- **Mục 1. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THÔNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, TÀU BAY, TÀU BIỂN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH LÝ CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH QUỐC TẾ TẠI CẢNG BIỂN, CẢNG HÀNG KHÔNG VÀ CẢNG THỦY NỘI ĐỊA**
+- **Mục 1. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THỄNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU, TÀU BAY, TÀU BIỂN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH Lí CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH QUỐC TẾ TẠI CẢNG BIỂN, CẢNG HÀNG KHỄNG VÀ CẢNG THỦY NỘI ĐỊA**
   - Điều 8. Phối hợp cung cấp thông tin về chuyến bay quốc tế; hành khách xuất cảnh, nhập cảnh, quá cảnh và hành lý; hàng hóa xuất khẩu, nhập khẩu tại cảng hàng không
   - Điều 9. Phối hợp chia sẻ sử dụng cơ sở hạ tầng, mặt bằng, trụ sở, khu vực làm việc, nội thất và hệ thống điện nước, mạng thông tin, viễn thông tại cảng hàng không
   - Điều 10. Phối hợp chia sẻ sử dụng, vận hành chung hệ thống, máy móc, trang thiết bị làm việc và phục vụ công tác kiểm tra, giám sát tại cảng hàng không
   - Điều 11. Phối hợp trong công tác kiểm tra, giám sát tại cảng hàng không
   - Điều 12. Phối hợp cung cấp thông tin, phối hợp xây dựng cơ sở hạ tầng;
-- **Mục 2. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THÔNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, TÀU HỎA LIÊN VẬN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH LÝ CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH TẠI GA ĐƯỜNG SẮT LIÊN VẬN QUỐC TẾ**
+- **Mục 2. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THỄNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU, TÀU HỎA LIẤN VẬN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH Lí CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH TẠI GA ĐƯỜNG SẮT LIẤN VẬN QUỐC TẾ**
   - Điều 13. Phối hợp cung cấp trước thông tin về tàu liên vận xuất cảnh, nhập cảnh, quá cảnh; thông tin về hàng hóa xuất khẩu, nhập khẩu; thông tin về hành khách, hành lý của hành khách xuất cảnh, nhập cảnh
   - Điều 14. Phối hợp trong việc quy hoạch, xây dựng, sửa chữa hạ tầng, trụ sở làm việc và chia sẽ thông tin nghiệp vụ có liên quan tại ga liên vận quốc tế
   - Điều 15. Phối hợp trong công tác giám sát tàu liên vận xuất cảnh, nhập cảnh, quá cảnh, hành lý của hành khách xuất cảnh, nhập cảnh và hàng hóa xuất khẩu, nhập khẩu
@@ -219,7 +219,7 @@ Giám đốc Cảng vụ Hàng hải hoặc Giám đốc Cảng vụ đường t
 
 ### Chương II. QUY ĐỊNH CỤ THỂ
 
-#### Mục 1. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THÔNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, TÀU BAY, TÀU BIỂN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH LÝ CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH QUỐC TẾ TẠI CẢNG BIỂN, CẢNG HÀNG KHÔNG VÀ CẢNG THỦY NỘI ĐỊA
+#### Mục 1. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THỄNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU, TÀU BAY, TÀU BIỂN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH Lí CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH QUỐC TẾ TẠI CẢNG BIỂN, CẢNG HÀNG KHỄNG VÀ CẢNG THỦY NỘI ĐỊA
 
 ##### Điều 8. Phối hợp cung cấp thông tin về chuyến bay quốc tế; hành khách xuất cảnh, nhập cảnh, quá cảnh và hành lý; hàng hóa xuất khẩu, nhập khẩu tại cảng hàng không
 
@@ -641,7 +641,7 @@ e) Chỉ cho phép vận chuyển hàng hóa ra, vào khu vực cảng, kho, bã
 
 g) Thực hiện quyết định của cơ quan có thẩm quyền về xử lý hàng hóa vi phạm.
 
-#### Mục 2. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THÔNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, TÀU HỎA LIÊN VẬN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH LÝ CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH TẠI GA ĐƯỜNG SẮT LIÊN VẬN QUỐC TẾ
+#### Mục 2. QUY ĐỊNH VỀ PHỐI HỢP CUNG CẤP THỄNG TIN, PHỐI HỢP XÂY DỰNG CƠ SỞ HẠ TẦNG; PHỐI HỢP KIỂM TRA, GIÁM SÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU, TÀU HỎA LIẤN VẬN XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH VÀ HÀNH Lí CỦA NGƯỜI XUẤT CẢNH, NHẬP CẢNH TẠI GA ĐƯỜNG SẮT LIẤN VẬN QUỐC TẾ
 
 ##### Điều 13. Phối hợp cung cấp trước thông tin về tàu liên vận xuất cảnh, nhập cảnh, quá cảnh; thông tin về hàng hóa xuất khẩu, nhập khẩu; thông tin về hành khách, hành lý của hành khách xuất cảnh, nhập cảnh
 

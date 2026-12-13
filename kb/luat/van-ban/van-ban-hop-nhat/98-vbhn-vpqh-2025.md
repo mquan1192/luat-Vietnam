@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T05:45:55.117032691+00:00
   - Điều 39. Cơ quan giải quyết bồi thường trong hoạt động thi hành án dân sự
   - Điều 40. Xác định cơ quan giải quyết bồi thường trong một số trường hợp cụ thể
 - **Chương V. THỦ TỤC GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG**
-- **Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ GÂY THIỆT HẠI**
+- **Mục 1**
   - Điều 41. Hồ sơ yêu cầu bồi thường
   - Điều 42. Thủ tục tiếp nhận và xử lý hồ sơ
   - Điều 43. Thụ lý hồ sơ và cử người giải quyết bồi thường
@@ -962,7 +962,11 @@ d) Trường hợp có sự ủy quyền hoặc ủy thác thực hiện công v
 
 ### Chương V. THỦ TỤC GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG
 
-#### Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ GÂY THIỆT HẠI
+#### Mục 1
+
+GIẢI QUYẾT YẤU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN Lí NGƯỜI THI HÀNH CỄNG VỤ
+
+GÂY THIỆT HẠI
 
 ##### Điều 41. Hồ sơ yêu cầu bồi thường
 

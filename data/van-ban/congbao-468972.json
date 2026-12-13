@@ -502,7 +502,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐĂNG KÝ THAM GIA VÀ QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN"
+      "noi_dung": [
+        "ĐĂNG Kí THAM GIA VÀ QUẢN Lí THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN"
+      ]
     },
     {
       "kind": "muc",

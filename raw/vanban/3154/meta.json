@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3154",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3154&classid=1",
+  "fetched_at": "2026-12-13T19:32:31.276528345Z",
+  "page_sha256": "4cdfcafc1768874565c9bdd67a75afe519532b0b8510792339eaedb4b7bafc72",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/08/1996",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "44/CP",
+    "Trích yếu": "Nghị định bổ sung Điều 1 của Nghị định số 89/CP ngày 17/8/94 của Chính phủ về việc thu tiền sử dụng đất và lệ phí địa chính"
+  },
+  "files": [
+    {
+      "name": "3154_nd44cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3154_nd44cp.rtf",
+      "path": "raw/vanban/3154/3154_nd44cp.rtf",
+      "sha256": "7dac28d98ae0e98fbb0e185efca765a5bacbff51b4afc09ef17e5f6520fde92c",
+      "bytes": 7485,
+      "content_type": "text/rtf"
+    }
+  ]
+}

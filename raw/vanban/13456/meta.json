@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13456",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13456&classid=1",
+  "fetched_at": "2026-12-13T19:11:31.392111062Z",
+  "page_sha256": "ad6bc3d39ae1717ec339c19644cac43b5c01d27dba5bf69c5d7c0c07d617d86c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "173/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về thủ tục, cưỡng chế và xử phạt vi phạm hành chính trong thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "13839_nd173cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13839_nd173cp.rtf",
+      "path": "raw/vanban/13456/13839_nd173cp.rtf",
+      "sha256": "7fc23505f2b46a32bdc1587fb04e6d8db8d7d85760fae9b56a15af887733969e",
+      "bytes": 125346,
+      "content_type": "text/rtf"
+    }
+  ]
+}

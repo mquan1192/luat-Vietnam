@@ -35,7 +35,7 @@ fetched_at: 2026-12-13T14:51:31.211954273+00:00
 - **Chương I. QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
-- **Chương II. QUẢN LÝ, SỬ DỤNG ĐẤT BÃI BỒI VEN SÔNG, ĐẤT BÃI BỒI VEN BIỂN, ĐẤT CÓ MẶT NƯỚC VEN BIỂN**
+- **Chương II. QUẢN Lí, SỬ DỤNG ĐẤT BÃI BỒI VEN SỄNG, ĐẤT BÃI BỒI VEN BIỂN, ĐẤT Cể MẶT NƯỚC VEN BIỂN**
   - Điều 3. Lập, điều chỉnh quy hoạch, kế hoạch sử dụng đối với đất bãi bồi ven sông, đất bãi bồi ven biển, đất có mặt nước ven biển
   - Điều 4. Giao, cho thuê đất bãi bồi ven sông, đất bãi bồi ven biển, đất có mặt nước ven biển
   - Điều 5. Thời hạn cho thuê đất bãi bồi ven sông, đất bãi bồi ven biển, đất có mặt nước ven biển
@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T14:51:31.211954273+00:00
   - Điều 8. Việc sử dụng đất đối với trường hợp chuyển đổi công ty
   - Điều 9. Việc sử dụng đất đối với trường hợp chia, tách doanh nghiệp
   - Điều 10. Việc sử dụng đất đối với trường hợp hợp nhất, sáp nhập doanh nghiệp
-- **Chương IV. QUY ĐỊNH XỬ LÝ ĐỐI VỚI MỘT SỐ TRƯỜNG HỢP LIÊN QUAN ĐẾN GIAO ĐẤT, CHO THUÊ ĐẤT, CHUYỂN MỤC ĐÍCH SỬ DỤNG ĐẤT, ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT, BẢN ĐỒ ĐỊA CHÍNH, THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI VÀ LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT, GIÁ ĐẤT**
+- **Chương IV. QUY ĐỊNH XỬ Lí ĐỐI VỚI MỘT SỐ TRƯỜNG HỢP LIẤN QUAN ĐẾN GIAO ĐẤT, CHO THUẤ ĐẤT, CHUYỂN MỤC ĐÍCH SỬ DỤNG ĐẤT, ĐĂNG Kí ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT, BẢN ĐỒ ĐỊA CHÍNH, THỐNG Kấ, KIỂM Kấ ĐẤT ĐAI VÀ LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT, GIÁ ĐẤT**
   - Điều 11. Đăng ký chuyển mục đích sử dụng đất
   - Điều 12. Việc lồng ghép thời gian thực hiện thủ tục cấp đổi Giấy chứng nhận
   - Điều 13. Trình tự, thủ tục chuyển nhượng giá trị quyền sử dụng đất theo quy định tại Điểm b Khoản 1 Điều 169 của Luật Đất đai và Điều 39 của Nghị định số 43/2014/NĐ-CP
@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T14:51:31.211954273+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -96,7 +96,7 @@ _02/2015/TT-BTNMT · Chương I_
 
 2. Người sử dụng đất, người được Nhà nước giao quản lý đất, chủ sở hữu tài sản gắn liền với đất và các tổ chức, cá nhân khác có liên quan.
 
-### Chương II. QUẢN LÝ, SỬ DỤNG ĐẤT BÃI BỒI VEN SÔNG, ĐẤT BÃI BỒI VEN BIỂN, ĐẤT CÓ MẶT NƯỚC VEN BIỂN
+### Chương II. QUẢN Lí, SỬ DỤNG ĐẤT BÃI BỒI VEN SỄNG, ĐẤT BÃI BỒI VEN BIỂN, ĐẤT Cể MẶT NƯỚC VEN BIỂN
 
 ##### Điều 3. Lập, điều chỉnh quy hoạch, kế hoạch sử dụng đối với đất bãi bồi ven sông, đất bãi bồi ven biển, đất có mặt nước ven biển
 
@@ -224,7 +224,7 @@ Giá đất để tính thu tiền thuê đất đối với trường hợp cô
 
 Đối với trường hợp chuyển mục đích sử dụng đất phải xin phép cơ quan nhà nước có thẩm quyền thì giá đất để tính thu tiền sử dụng đất, tiền thuê đất là giá đất cụ thể do Ủy ban nhân dân cấp tỉnh quyết định tại thời điểm có quyết định chuyển mục đích sử dụng đất của cơ quan nhà nước có thẩm quyền.
 
-### Chương IV. QUY ĐỊNH XỬ LÝ ĐỐI VỚI MỘT SỐ TRƯỜNG HỢP LIÊN QUAN ĐẾN GIAO ĐẤT, CHO THUÊ ĐẤT, CHUYỂN MỤC ĐÍCH SỬ DỤNG ĐẤT, ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT, BẢN ĐỒ ĐỊA CHÍNH, THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI VÀ LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT, GIÁ ĐẤT
+### Chương IV. QUY ĐỊNH XỬ Lí ĐỐI VỚI MỘT SỐ TRƯỜNG HỢP LIẤN QUAN ĐẾN GIAO ĐẤT, CHO THUẤ ĐẤT, CHUYỂN MỤC ĐÍCH SỬ DỤNG ĐẤT, ĐĂNG Kí ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT, BẢN ĐỒ ĐỊA CHÍNH, THỐNG Kấ, KIỂM Kấ ĐẤT ĐAI VÀ LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT, GIÁ ĐẤT
 
 ##### Điều 11. Đăng ký chuyển mục đích sử dụng đất
 

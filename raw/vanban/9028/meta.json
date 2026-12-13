@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9028",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9028&classid=1",
+  "fetched_at": "2026-12-13T19:30:16.540582292Z",
+  "page_sha256": "d9405c7af89e3a8365658e9a66408fccdc7227a4ac89bbfa75778ec6ddb988fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về việc sáp nhập xã Thạch Thượng và thị trấn Cày để thành lập thị trấn Thạch Hà thuộc huyện Thạch Hà, tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "9166_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9166_nd22cp.rtf",
+      "path": "raw/vanban/9028/9166_nd22cp.rtf",
+      "sha256": "7aec4c231daae7be1da08bc722c50935b8e109446b6898932ceaf40b4c59a80d",
+      "bytes": 10119,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11284",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11284&classid=1",
+  "fetched_at": "2026-12-13T19:25:03.257015610Z",
+  "page_sha256": "4dce1faf16b8b2228b909a4e14402c8a77cd2bbdd00bde51e5ab7869e722823a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "98/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Quy chế về tạm giữ, tạm giam ban hành kèm theo Nghị định số 89/1998/NĐ_CP ngày 07 tháng 11 năm 1998 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "11548_nd98cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11548_nd98cp.rtf",
+      "path": "raw/vanban/11284/11548_nd98cp.rtf",
+      "sha256": "26430d805326e5b1ce3e474e9c4eb20c2a4d6459e4f9039953a35d3097ca57ce",
+      "bytes": 20772,
+      "content_type": "text/rtf"
+    }
+  ]
+}

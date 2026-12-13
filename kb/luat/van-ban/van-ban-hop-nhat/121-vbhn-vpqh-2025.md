@@ -167,7 +167,7 @@ fetched_at: 2026-12-13T05:44:58.759975503+00:00
   - Điều 118. Chấm dứt nghĩa vụ cấp dưỡng
   - Điều 119. Người có quyền yêu cầu thực hiện nghĩa vụ cấp dưỡng
   - Điều 120. Khuyến khích việc trợ giúp của tổ chức, cá nhân
-- **Chương VIII. QUAN HỆ HÔN NHÂN VÀ GIA ĐÌNH CÓ YẾU TỐ NƯỚC NGOÀI**
+- **Chương VIII**
   - Điều 121. Bảo vệ quyền, lợi ích hợp pháp của các bên trong quan hệ hôn nhân và gia đình có yếu tố nước ngoài
   - Điều 122. Áp dụng pháp luật đối với quan hệ hôn nhân và gia đình có yếu tố nước ngoài
   - Điều 123. Thẩm quyền giải quyết các vụ việc hôn nhân và gia đình có yếu tố nước ngoài
@@ -1533,7 +1533,9 @@ _121/VBHN-VPQH · Chương VII_
 
 Nhà nước và xã hội khuyến khích tổ chức, cá nhân trợ giúp bằng tiền hoặc tài sản khác cho gia đình, cá nhân có hoàn cảnh đặc biệt khó khăn, túng thiếu.
 
-### Chương VIII. QUAN HỆ HÔN NHÂN VÀ GIA ĐÌNH CÓ YẾU TỐ NƯỚC NGOÀI
+### Chương VIII
+
+QUAN HỆ HỄN NHÂN VÀ GIA ĐÌNH Cể YẾU TỐ NƯỚC NGOÀI
 
 ##### Điều 121. Bảo vệ quyền, lợi ích hợp pháp của các bên trong quan hệ hôn nhân và gia đình có yếu tố nước ngoài
 

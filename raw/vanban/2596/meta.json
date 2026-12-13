@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2596",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2596&classid=1",
+  "fetched_at": "2026-12-13T19:35:14.930368992Z",
+  "page_sha256": "855e9c13a958741bc49c10a847980ab23a5d7f715d02322358ef19c9668dad7e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/01/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao"
+  },
+  "files": [
+    {
+      "name": "2596_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2596_nd5cp.rtf",
+      "path": "raw/vanban/2596/2596_nd5cp.rtf",
+      "sha256": "7a97f93aa2b71acf6666a91353b9ee0353a8b0783862f0d3db909fba7032135d",
+      "bytes": 29690,
+      "content_type": "text/rtf"
+    }
+  ]
+}

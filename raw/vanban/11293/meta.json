@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11293",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11293&classid=1",
+  "fetched_at": "2026-12-13T19:24:56.321707370Z",
+  "page_sha256": "64c3e3bbc0bb3bf465a8c1f2e880b01a1033514a0ae9481aa53c891a9b3c23ae",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "102/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chế độ trợ cấp đối với bệnh binh hoặc công nhân, viên chức nghỉ việc hưởng chế độ mất sức lao động đồng thời là thương binh, người hưởng chính sách như thương binh"
+  },
+  "files": [
+    {
+      "name": "11558_nd102cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11558_nd102cp.rtf",
+      "path": "raw/vanban/11293/11558_nd102cp.rtf",
+      "sha256": "9dcdd73a2d13d709f4ff40350ee73dd278bd096431a0d30e3833f4d8e29e4ac8",
+      "bytes": 12171,
+      "content_type": "text/rtf"
+    }
+  ]
+}

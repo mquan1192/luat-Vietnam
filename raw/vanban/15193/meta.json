@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15193",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15193&classid=1",
+  "fetched_at": "2026-12-13T19:03:28.178473799Z",
+  "page_sha256": "4823ec224e936470481a5905654c913eaa21dd9f6ec55182348cd1bacc2af616",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm"
+  },
+  "files": [
+    {
+      "name": "15706_nd32cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15706_nd32cp.rtf",
+      "path": "raw/vanban/15193/15706_nd32cp.rtf",
+      "sha256": "177947ec227db8838ba3e221d8d40b184b50144e00f29028b143dca966973f2a",
+      "bytes": 347648,
+      "content_type": "text/rtf"
+    }
+  ]
+}

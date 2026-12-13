@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2479",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2479&classid=1",
+  "fetched_at": "2026-12-13T19:38:24.328611178Z",
+  "page_sha256": "ad20267910097d081bcf3b0add20bdea2f98f82102da047f7e09d153a9cfe2b0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/03/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "100/TTg",
+    "Trích yếu": "Nghị định về việc thống nhất các đơn vị bộ đội quốc phòng, công an biên phòng, cảnh sát vũ trang thành Công an nhân dân vũ trang"
+  },
+  "files": [
+    {
+      "name": "2479_nd100cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2479_nd100cp.rtf",
+      "path": "raw/vanban/2479/2479_nd100cp.rtf",
+      "sha256": "177498e729d0cf319cf05544fdb95d442d9630e25b55b9c4c1ecc6c2e7db38c7",
+      "bytes": 9063,
+      "content_type": "text/rtf"
+    }
+  ]
+}

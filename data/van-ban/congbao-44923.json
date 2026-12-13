@@ -120,7 +120,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NỘI DUNG THÔNG TIN QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH VÀ QUẢN LÝ, KHAI THÁC, SỬ DỤNG CƠ SỞ DỮ LIỆU VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
+      "noi_dung": [
+        "NỘI DUNG THỄNG TIN QUẢN Lí NHÀ NƯỚC VỀ PHỀNG, CHỐNG BẠO LỰC GIA ĐÌNH VÀ QUẢN Lí, KHAI THÁC, SỬ DỤNG",
+        "CƠ SỞ DỮ LIỆU VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
+      ]
     },
     {
       "kind": "dieu",

@@ -724,7 +724,7 @@ a) Trường hợp không tham gia bảo hiểm y tế,nếu bị ốm đau, b�
 
 b) Trường hợp không tham gia bảo hiểm xã hội, nếu bị tai nạn làm suy giảm khả năng lao động theo kết luận của Hội đồng giám định y khoa thì được xét trợ cấp tùy theo mức độ suy giảm khả năng lao động; nếu chết thì được hưởng trợ cấp tiền tuất, tiền mai táng phí;
 
-c) Trường hợp bị thương thì được xét hưởng chính sách như thương binh, nếu hy sinh thì được xét công nhận là liệt sĩ theo quy định của pháp luật.
+c) Trường hợp bị thương thỡ được xột hưởng chớnh sỏch như thương binh, nếu hy sinh thỡ được xột cụng nhận là liệt sĩ theo quy định của phỏp luật.
 
 2. Dân quân khi thực hiện biện pháp triệt sản, dân quân nữ khi thực hiện biện pháp đặt vòng tránh thai, dân quân nam có vợ sinh con được nghỉ thực hiện nhiệm vụ Dân quân tự vệ; thời gian được nghỉ theo quy định của pháp luật về bảo hiểm xã hội.
 

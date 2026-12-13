@@ -74,7 +74,7 @@ fetched_at: 2026-12-13T15:03:27.976283175+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -688,7 +688,7 @@ Các Hội, Hiệp hội ở trung ương do Bộ Nông nghiệp và Phát tri�
 
 Khối Hiệp hội và khối Hội.
 
-VII. CÁC SỞ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+VII. CÁC SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Khối thi đua các Sở Nông nghiệp và Phát triển nông thôn phân chia theo 07 vùng kinh tế của đất nước, bao gồm:
 
@@ -726,7 +726,7 @@ Giấy khen đối với tập thể có thành tích xuất sắc trong thực 
 
 tỉnh, thành phố trực thuộc Trung ương; Giấy khen (cho tập thể, cá nhân có thành tích xuất sắc đột xuất) Mẫu số 9 Báo cáo thành tích đề nghị khen thưởng theo đợt thi đua hoặc theo chuyên đề (cho tập thể, cá nhân) Báo cáo thành tích đề nghị khen thưởng Huân chương Hữu nghị, Huy chương Hữu nghị, Huân chương, Bằng khen của Thủ tướng Mẫu số 10 Chính phủ, Bằng khen cấp Bộ, ban, ngành, đoàn thể Trung ương;
 
-tỉnh, thành phố trực thuộc Trung ương và Giấy khen (cho tập thể, cá nhân nước ngoài) Mẫu số 1 TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG ________ Số:
+tỉnh, thành phố trực thuộc Trung ương và Giấy khen (cho tập thể, cỏ nhõn nước ngoài) Mẫu số 1 TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG ________ Số:
 
 /TTr-
 
@@ -764,7 +764,7 @@ Xin gửi kèm Biên bản họp Hội đồng Thi đua khen thưởng (tên đ�
 
 - Đối với Kỷ niệm chương có hướng dẫn riêng.
 
-Mẫu số 2 TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG __________
+Mẫu số 2 TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG __________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -822,7 +822,7 @@ CHỦ TỊCH HỘI ĐỒNG
 
 Mẫu số 3: Báo cáo thành tích đề nghị tặng: Huân chương, Bằng khen của Thủ tướng Chính phủ, Cờ thi đua của Chính phủ; Cờ thi đua của Bộ và Bằng khen Bộ trưởng;
 
-Tập thể Lao động xuất sắc; Giấy khen đối với tập thể có thành tích xuất sắc trong thực hiện nhiệm vụ công tác. (1) TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG __________
+Tập thể Lao động xuất sắc; Giấy khen đối với tập thể cú thành tớch xuất sắc trong thực hiện nhiệm vụ cụng tỏc. (1) TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG __________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -874,7 +874,7 @@ THỦ TRƯỞNG ĐƠN VỊ
 
 (Ký, đóng dấu)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Đối với trình khen thưởng cấp nhà nước) Báo cáo thành tích 10 năm trước thời điểm đề nghị đối với Huân chương Sao vàng, Huân chương Hồ Chí Minh, 05 năm đối với Huân chương Độc lập, Huân chương Quân công, Huân chương Bảo vệ Tổ quốc, Huân chương Lao động, Huân chương Chiến công; 03 năm đối với Bằng khen của Thủ tướng Chính phủ; 01 năm đối với Cờ thi đua của Chính phủ, Cờ thi đua cấp Bộ, cấp tỉnh và Giấy khen; 02 năm đối với Tập thể lao động xuất sắc và Bằng khen cấp Bộ, cấp tỉnh.
 
@@ -902,7 +902,7 @@ Nêu các danh hiệu thi đua, các hình thức khen thưởng đã được �
 
 Lưu ý: Báo cáo thành tích đề nghị xét tặng cờ: ngoài các nội dung báo cáo theo mẫu và nội dung Quy định, trong báo cáo thành tích cần làm rõ nội dung “Có nhân tố mới, mô hình mới” tiêu biểu cho toàn ngành hoặc cả nước học tập.
 
-Mẫu số 4: Báo cáo thành tích đề nghị tặng Huân chương, Bằng khen của Thủ tướng Chính phủ, Chiến sỹ thi đua toàn quốc; Chiến sỹ thi đua cấp Bộ, Bằng khen Bộ trưởng và Giấy khen đối với cá nhân có thành tích thực hiện nhiệm vụ công tác. (1) TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+Mẫu số 4: Bỏo cỏo thành tớch đề nghị tặng Huõn chương, Bằng khen của Thủ tướng Chớnh phủ, Chiến sỹ thi đua toàn quốc; Chiến sỹ thi đua cấp Bộ, Bằng khen Bộ trưởng và Giấy khen đối với cỏ nhõn cú thành tớch thực hiện nhiệm vụ cụng tỏc. (1) TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -958,7 +958,7 @@ NGƯỜI BÁO CÁO THÀNH TÍCH
 
 THỦ TRƯỞNG ĐƠN VỊ CẤP TRÊN TRỰC TIẾP XÁC NHẬN
 
-(Ký, đóng dấu) XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Đối với trình khen thưởng cấp nhà nước) Báo cáo thành tích 05 năm trước thời điểm đề nghị đối với Huân chương Độc lập, Huân chương Quân công, Huân chương Lao động hạng nhất, hạng nhì, 07 năm đối với Huân chương Bảo vệ Tổ quốc, Huân chương Lao động hạng ba, Huân chương Chiến công; 05 năm đối với Bằng khen của Thủ tướng Chính phủ, 06 năm đối với danh hiệu Chiến sỹ thi đua toàn quốc, 03 năm đối với danh hiệu Chiến sỹ thi đua cấp bộ, cấp tỉnh; 02 năm đối với Bằng khen cấp bộ, cấp tỉnh; 01 năm đối với Chiến sĩ thi đua cơ sở và Giấy khen.
+(Ký, đóng dấu) XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Đối với trỡnh khen thưởng cấp nhà nước) Bỏo cỏo thành tớch 05 năm trước thời điểm đề nghị đối với Huõn chương Độc lập, Huõn chương Quõn cụng, Huõn chương Lao động hạng nhất, hạng nhỡ, 07 năm đối với Huõn chương Bảo vệ Tổ quốc, Huõn chương Lao động hạng ba, Huõn chương Chiến cụng; 05 năm đối với Bằng khen của Thủ tướng Chớnh phủ, 06 năm đối với danh hiệu Chiến sỹ thi đua toàn quốc, 03 năm đối với danh hiệu Chiến sỹ thi đua cấp bộ, cấp tỉnh; 02 năm đối với Bằng khen cấp bộ, cấp tỉnh; 01 năm đối với Chiến sĩ thi đua cơ sở và Giấy khen.
 
 Ghi rõ hình thức đề nghị khen thưởng.
 
@@ -1024,7 +1024,7 @@ Nam, nữ:
 
 - Năm nghỉ hưu (hoặc từ trần):
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác4.
 
@@ -1050,7 +1050,7 @@ NGƯỜI BÁO CÁO8
 
 (Ký, ghi rõ họ và tên)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Ký, ghi rõ họ và tên) ____________ Ghi hình thức đề nghị khen thưởng.
 
@@ -1070,7 +1070,7 @@ Ghi rõ hình thức kỷ luật từ cảnh cáo trở lên từ khi công tác
 
 Đối với cán bộ đã từ trần: Đơn vị quản lý cán bộ trước khi nghỉ hưu (hoặc từ trần) thì cơ quan quản lý cán bộ trước khi nghỉ hưu hoặc từ trần có trách nhiệm báo cáo, kê khai quá trình công tác (ghi rõ họ, tên, chức vụ người tóm tắt quá trình công tác).
 
-Mẫu số 6: Báo cáo thành tích đề nghị phong tặng danh hiệu Anh hùng cho tập thể có thành tích đặc biệt xuất sắc trong công tác. (1) TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+Mẫu số 6: Bỏo cỏo thành tớch đề nghị phong tặng danh hiệu Anh hựng cho tập thể cú thành tớch đặc biệt xuất sắc trong cụng tỏc. (1) TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1120,7 +1120,7 @@ THỦ TRƯỞNG ĐƠN VỊ
 
 (Ký tên, đóng dấu)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Ký tên, đóng dấu) Báo cáo thành tích 10 năm trước thời điểm đề nghị (trừ báo cáo thành tích đặc biệt xuất sắc, đột xuất hoặc thành tích đặc biệt khác).
 
@@ -1144,7 +1144,7 @@ Công tác xây dựng đảng, đoàn thể: Nêu vai trò, kết quả hoạt 
 
 Nêu các hình thức khen thưởng (từ Bằng khen, danh hiệu thi đua) đã được Đảng, Nhà nước, Bộ, ban, ngành, đoàn thể Trung ương, tỉnh, thành phố trực thuộc Trung ương tặng hoặc phong tặng (ghi rõ số Quyết định, ngày, tháng, năm ký quyết định).
 
-Mẫu số 7: Báo cáo thành tích đề nghị phong tặng (truy tặng) danh hiệu Anh hùng cho cá nhân có thành tích đặc biệt xuất sắc trong công tác. (1) TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+Mẫu số 7: Bỏo cỏo thành tớch đề nghị phong tặng (truy tặng) danh hiệu Anh hựng cho cỏ nhõn cú thành tớch đặc biệt xuất sắc trong cụng tỏc. (1) TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1204,7 +1204,7 @@ NGƯỜI BÁO CÁO8
 
 THỦ TRƯỞNG ĐƠN VỊ CẤP TRÊN TRỰC TIẾP XÁC NHẬN
 
-(Ký tên, đóng dấu) XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Ký tên, đóng dấu) Báo cáo thành tích 10 năm trước thời điểm đề nghị (trừ trường hợp đặc biệt, đột xuất).
+(Ký tờn, đóng dấu) XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Ký tờn, đóng dấu) Bỏo cỏo thành tớch 10 năm trước thời điểm đề nghị (trừ trường hợp đặc biệt, đột xuất).
 
 Ghi rõ danh hiệu đề nghị Nhà nước phong tặng (Anh hùng Lao động, Anh hùng Lực lượng vũ trang nhân dân).
 
@@ -1228,7 +1228,7 @@ Nêu các hình thức khen thưởng (từ Bằng khen, danh hiệu thi đua) �
 
 Mẫu số 8: Báo cáo thành tích đề nghị tặng Huân chương, Bằng khen của Thủ tướng Chính phủ, Bằng khen Bộ trưởng, Giấy khen (cho tập thể, cá nhân có thành tích xuất sắc đột xuất).
 
-TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1256,7 +1256,7 @@ THỦ TRƯỞNG ĐƠN VỊ3
 
 (Ký tên, đóng dấu)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Đối với trình khen thưởng cấp nhà nước) Ghi hình thức đề nghị khen thưởng.
 
@@ -1266,7 +1266,7 @@ XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
 
 Mẫu số 9: Báo cáo thành tích đề nghị tặng thưởng theo đợt thi đua hoặc theo chuyên đề (cho tập thể, cá nhân).
 
-TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1294,7 +1294,7 @@ THỦ TRƯỞNG ĐƠN VỊ4
 
 (Ký, đóng dấu)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Đối với trình khen thưởng cấp nhà nước) Ghi hình thức đề nghị khen thưởng. Chỉ áp dụng các hình thức khen thưởng thuộc thẩm quyền của Bộ, ngành, địa phương; trường hợp xuất sắc, tiêu biểu mới đề nghị Thủ tướng Chính phủ tặng Cờ thi đua của Chính phủ, Bằng khen của Thủ tướng Chính phủ, trường hợp đặc biệt xuất sắc trình Thủ tướng Chính phủ đề nghị Chủ tịch nước tặng Huân chương.
 
@@ -1306,7 +1306,7 @@ Nếu là tập thể hoặc thủ trưởng đơn vị sản xuất, kinh doanh
 
 Mẫu số 10: Báo cáo thành tích đề nghị khen thưởng Huân chương Hữu nghị, Huy chương Hữu nghị, Huân chương, Bằng khen của Thủ tướng Chính phủ, Bằng khen cấp Bộ và Giấy khen (cho tập thể, cá nhân người nước ngoài).
 
-TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1348,7 +1348,7 @@ THỦ TRƯỞNG ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG XÁC NHẬN
 
 (Ký tên, đóng dấu)
 
-XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Đối với trình khen thưởng cấp nhà nước) Ghi hình thức đề nghị khen thưởng.
 
@@ -1422,7 +1422,7 @@ TỔNG HỢP SÁNG KIẾN CỦA CÁC CÁ NHÂN
 
 Đề nghị xét tặng danh hiệu Chiến sĩ thi đua cấp..... năm....
 
-TÊN ĐƠN VỊ CẤP TRÊN TÊN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
+TẤN ĐƠN VỊ CẤP TRẤN TẤN ĐƠN VỊ ĐỀ NGHỊ KHEN THƯỞNG
 
 Mẫu số 2: Tổng hợp giải pháp, sáng kiến, đề tài nghiên cứu đề nghị xét tặng danh hiệu Chiến sĩ thi đua cấp Bộ/Chiến sĩ thi đua toàn quốc Mẫu số 3: Báo cáo sáng kiến Danh hiệu Chiến sĩ thi đua toàn quốc CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Tỉnh (thành phố), ngày... tháng... năm...
 
@@ -1460,4 +1460,4 @@ THỦ TRƯỞNG ĐƠN VỊ XÁC NHẬN, ĐỀ NGHỊ
 
 NGƯỜI BÁO CÁO THÀNH TÍCH
 
-(Ký, ghi rõ họ và tên) THỦ TRƯỞNG ĐƠN VỊ CẤP TRÊN TRỰC TIẾP XÁC NHẬN (nếu có) (Ký, đóng dấu) XÁC NHẬN CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Ký, đóng dấu)
+(Ký, ghi rừ họ và tờn) THỦ TRƯỞNG ĐƠN VỊ CẤP TRẤN TRỰC TIẾP XÁC NHẬN (nếu cú) (Ký, đóng dấu) XÁC NHẬN CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Ký, đóng dấu)

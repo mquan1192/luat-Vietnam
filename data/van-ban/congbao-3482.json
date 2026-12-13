@@ -171,7 +171,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH; CHẾ ĐỘ QUẢN LÝ, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHÒNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI HỌC SINH, TRẠI VIÊN"
+      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH;",
+      "noi_dung": [
+        "CHẾ ĐỘ QUẢN Lí, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHỀNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI HỌC SINH, TRẠI VIẤN"
+      ]
     },
     {
       "kind": "muc",
@@ -411,8 +414,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH; CHẾ ĐỘ QUẢN LÝ, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHÒNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI TRẠI VIÊN",
-      "vi_tri": "Chương II"
+      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH;",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "CHẾ ĐỘ QUẢN Lí, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHỀNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI TRẠI VIẤN"
+      ]
     },
     {
       "kind": "dieu",

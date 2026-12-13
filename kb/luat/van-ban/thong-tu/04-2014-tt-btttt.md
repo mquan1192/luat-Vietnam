@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T15:20:42.253780037+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -372,7 +372,7 @@ Chúng tôi cam kết tuân thủ đầy đủ các quy định pháp luật hi�
 
 Người đại diện theo pháp luật của cơ quan, tổ chức (Ký tên, đóng dấu) Mẫu 04/BTTTT (Ban hành kèm theo Thông tư số 04/2014/TT-BTTTT ngày 19/3/2014 của Bộ Thông tin và Truyền thông) TÊN CƠ QUAN, TỔ CHỨC ………, ngày… tháng… năm 20…
 
-ĐƠN ĐỀ NGHỊ XUẤT BẢN BĂNG ÂM THANH, ĐĨA ÂM THANH, BĂNG HÌNH, ĐĨA HÌNH, ẤN PHẨM THÔNG TIN KHÁC
+ĐƠN ĐỀ NGHỊ XUẤT BẢN BĂNG ÂM THANH, ĐĨA ÂM THANH, BĂNG HÈNH, ĐĨA HÈNH, ẤN PHẨM THỄNG TIN KHÁC
 
 Kính gửi:.........................................................
 
@@ -474,7 +474,7 @@ Chúng tôi cam kết tuân thủ đầy đủ các quy định pháp luật hi�
 
 Người đại diện theo pháp luật của cơ quan, tổ chức (Ký tên, đóng dấu) Mẫu 06/BTTTT (Ban hành kèm theo Thông tư số 04/2014/TT-BTTTT ngày 19/3/2014 của Bộ Thông tin và Truyền thông) TÊN CƠ QUAN, TỔ CHỨC ………, ngày… tháng… năm 20…
 
-ĐƠN ĐỀ NGHỊ TRƯNG BÀY TRANH, ẢNH VÀ CÁC HÌNH THỨC THÔNG TIN KHÁC BÊN NGOÀI TRỤ SỞ CƠ QUAN ĐẠI DIỆN NƯỚC NGOÀI, TỔ CHỨC NƯỚC NGOÀI
+ĐƠN ĐỀ NGHỊ TRƯNG BÀY TRANH, ẢNH VÀ CÁC HÈNH THỨC THỄNG TIN KHÁC BẤN NGOÀI TRỤ SỞ CƠ QUAN ĐẠI DIỆN NƯỚC NGOÀI, TỔ CHỨC NƯỚC NGOÀI
 
 Kính gửi:.........................................................
 

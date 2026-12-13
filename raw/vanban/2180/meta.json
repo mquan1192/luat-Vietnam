@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2180",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2180&classid=1",
+  "fetched_at": "2026-12-13T19:35:28.705080619Z",
+  "page_sha256": "baea82c19c62877b490175dc218bcb4988f8ab294c8e2867f588138de58bf169",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "198/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về hợp đồng lao động"
+  },
+  "files": [
+    {
+      "name": "2180_nd198cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2180_nd198cp.rtf",
+      "path": "raw/vanban/2180/2180_nd198cp.rtf",
+      "sha256": "49755106e254cabe9070a6552b8e6ecba9fbdb0b25a56b175838a217ee049b07",
+      "bytes": 34316,
+      "content_type": "text/rtf"
+    }
+  ]
+}

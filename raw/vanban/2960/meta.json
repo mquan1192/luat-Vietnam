@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2960",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2960&classid=1",
+  "fetched_at": "2026-12-13T19:34:21.115680618Z",
+  "page_sha256": "6ee7c8f1e6ff7726260892c4823cf3701a4d18e68004fd0d78f69ba2679aaaca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "95/CP",
+    "Trích yếu": "Nghị định về chế độ đãi ngộ đối với quân nhân, cán bộ đi chiến trường B,C,K trong thời kỳ chống Mĩ cứu nước không có thân nhân phải trực tiếp nuôi dưỡng và quân nhân, cán bộ được Đảng cử ở lại miền Nam sau Hiệp định Giơnevơ năm 1954"
+  },
+  "files": [
+    {
+      "name": "2960_nd95cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2960_nd95cp.rtf",
+      "path": "raw/vanban/2960/2960_nd95cp.rtf",
+      "sha256": "6451d200472395b6daeb30605aa8d7653cbee411e33fe4aca620e5ee0d5b4037",
+      "bytes": 6866,
+      "content_type": "text/rtf"
+    }
+  ]
+}

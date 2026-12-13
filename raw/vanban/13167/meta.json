@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13167",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13167&classid=1",
+  "fetched_at": "2026-12-13T19:12:13.888248325Z",
+  "page_sha256": "5a6c5e49663dc23aefdec2f9c0d8390f9c671100513a8fa7c50c58bc0408c244",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "153/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức, quản lý tổng công ty nhà nước và chuyển đổi tổng công ty nhà nước, công ty nhà nước độc lập theo mô hình công ty mẹ - công ty con"
+  },
+  "files": [
+    {
+      "name": "13547_nd153cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13547_nd153cp.rtf",
+      "path": "raw/vanban/13167/13547_nd153cp.rtf",
+      "sha256": "a0d5cdcb701de75ec08c5be583d39fdf5694ed71eb15ab0b3d0470d83e4dfbfd",
+      "bytes": 568800,
+      "content_type": "text/rtf"
+    }
+  ]
+}

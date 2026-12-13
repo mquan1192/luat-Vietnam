@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T06:07:05.407329247+00:00
 - **Mục 2. XÂY DỰNG VÀ THỰC HIỆN CÁC CHẾ ĐỘ, ĐỊNH MỨC, TIÊU CHUẨN**
   - Điều 34. Xây dựng, ban hành và thực hiện các chế độ, định mức, tiêu chuẩn
   - Điều 35. Kiểm tra và xử lý vi phạm quy định về chế độ, định mức, tiêu chuẩn
-- **Mục 3. QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP, VIỆC CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC**
+- **Mục 3. QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP, VIỆC CHUYỂN ĐỔI VỊ TRÍ CỄNG TÁC CỦA CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC**
   - Điều 36. Quy tắc ứng xử của cán bộ, công chức, viên chức
   - Điều 37. Những việc cán bộ, công chức, viên chức không được làm
   - Điều 38. Nghĩa vụ báo cáo và xử lý báo cáo về dấu hiệu tham nhũng
@@ -121,7 +121,7 @@ fetched_at: 2026-12-13T06:07:05.407329247+00:00
   - Điều 66. Trách nhiệm phối hợp của cơ quan, tổ chức, đơn vị, cá nhân
   - Điều 67. Khen thưởng người tố cáo
 - **Chương IV. XỬ LÝ HÀNH VI THAM NHŨNG VÀ CÁC HÀNH VI VI PHẠM PHÁP LUẬT KHÁC**
-- **Mục 1. XỬ LÝ KỶ LUẬT, XỬ LÝ HÌNH SỰ**
+- **Mục 1. XỬ Lí KỶ LUẬT, XỬ Lí HÈNH SỰ**
   - Điều 68. Đối tượng bị xử lý kỷ luật, xử lý hình sự
   - Điều 69. Xử lý đối với người có hành vi tham nhũng
 - **Mục 2. XỬ LÝ TÀI SẢN THAM NHŨNG**
@@ -797,7 +797,7 @@ _10/VBHN-VPQH · Chương II > Mục 2_
 
 4. Người cho phép thực hiện chế độ, định mức, tiêu chuẩn chuyên môn - kỹ thuật thấp hơn mức quy định phải bồi thường phần giá trị mà mình cho phép sử dụng thấp hơn; người hưởng lợi từ việc thực hiện chế độ, định mức, tiêu chuẩn chuyên môn - kỹ thuật thấp hơn có trách nhiệm liên đới bồi thường phần giá trị được hưởng lợi.
 
-#### Mục 3. QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP, VIỆC CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC
+#### Mục 3. QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP, VIỆC CHUYỂN ĐỔI VỊ TRÍ CỄNG TÁC CỦA CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC
 
 ##### Điều 36. Quy tắc ứng xử của cán bộ, công chức, viên chức
 
@@ -1231,7 +1231,7 @@ Người tố cáo trung thực, tích cực cộng tác với cơ quan, tổ ch
 
 ### Chương IV. XỬ LÝ HÀNH VI THAM NHŨNG VÀ CÁC HÀNH VI VI PHẠM PHÁP LUẬT KHÁC
 
-#### Mục 1. XỬ LÝ KỶ LUẬT, XỬ LÝ HÌNH SỰ
+#### Mục 1. XỬ Lí KỶ LUẬT, XỬ Lí HÈNH SỰ
 
 ##### Điều 68. Đối tượng bị xử lý kỷ luật, xử lý hình sự
 

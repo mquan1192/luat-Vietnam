@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9761&classid=1",
+  "fetched_at": "2026-12-13T19:29:23.410530789Z",
+  "page_sha256": "cc2563a4425380d54d1aac7b5401cd1a2648d00820134d97686c4ee0e76602dd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/09/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/2001/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 4/2000/NĐ-CP ngày 11 tháng 2 năm 2000 về thi hành Luật sửa đổi, bổ sung một số điều của Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "9923_nd66cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9923_nd66cp.rtf",
+      "path": "raw/vanban/9761/9923_nd66cp.rtf",
+      "sha256": "446fcad9cdb087ceae0a6403ca7792d2d33c22a122276142383b3af390bac525",
+      "bytes": 31513,
+      "content_type": "text/rtf"
+    }
+  ]
+}

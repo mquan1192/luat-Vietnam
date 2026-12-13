@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9756",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9756&classid=1",
+  "fetched_at": "2026-12-13T19:29:18.985349194Z",
+  "page_sha256": "d787a32f6ebd23f4a36dab01fb70fe2c2c9a0d5baf10ed72c0d8f8b7862d4e37",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "68/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về quy hoạch, kế hoạch sử dụng đất đai"
+  },
+  "files": [
+    {
+      "name": "9918_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9918_nd68cp.rtf",
+      "path": "raw/vanban/9756/9918_nd68cp.rtf",
+      "sha256": "e942f1bae781724afa5fe1f2f1551c0dc8b0271c679f270f3145ef8a5dff5e53",
+      "bytes": 33516,
+      "content_type": "text/rtf"
+    }
+  ]
+}

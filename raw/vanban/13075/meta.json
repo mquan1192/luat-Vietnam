@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13075&classid=1",
+  "fetched_at": "2026-12-13T19:12:37.888354220Z",
+  "page_sha256": "a01e35d43e9381337820ce24611fe52a7c45aadc0b4b7a6029ad3f180c233e49",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "142/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính về bưu chính, viễn thông và tần số vô tuyến điện"
+  },
+  "files": [
+    {
+      "name": "13453_nd142cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13453_nd142cp.rtf",
+      "path": "raw/vanban/13075/13453_nd142cp.rtf",
+      "sha256": "390a21dc08ab27262df3f90fde9319441f51ccaf39fca7f25f6c7574d18b9898",
+      "bytes": 165503,
+      "content_type": "text/rtf"
+    }
+  ]
+}

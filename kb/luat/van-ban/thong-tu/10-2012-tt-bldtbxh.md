@@ -111,7 +111,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Phạm Minh Huân
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -433,7 +433,7 @@ Vitamin B12 Tulathromycin Amoxycillin trihydrate, Clavulanate postasium, Cetiofu
 
 5; 10 kg Số đăng ký Trị viêm dạ dày - ruột, nhiễm trùng APC-181 đường hô hấp trên bê, dê, cừu, lợn, gia cầm Chai 10; 20; 50; 100ml Trị rối loạn phát triển và chuyển hóa APC-182 trên trâu, bò, ngựa, dê, cừu, heo Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh đường hô hấp trên trâu, bò, APC-185 heo Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh đường hô hấp, tiêu chảy, APC-186 viêm khớp, viêm tử cung ở heo, bò, trâu, chó, mèo Công dụng chính Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh đường hô hấp trên heo APC-187 Chai; ống 2; 5; 10; 20; 50; 100; 500ml Phòng và trị cầu trùng trên heo, bê, APC-188 nghé Ống, 2; 5; 10; 20; 50; 100ml Trị bệnh đường hô hấp, tiêu hóa trên APC-189 trâu, bò, dê, cừu, heo, chó, mèo, gà, chai, lọ vịt Chai; ống 2; 5; 10; 20; 50; 100; 500ml Phòng và trị bệnh trên heo, trâu, bò APC-190 Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh đường hô hấp, tiêu hóa trên APC-191 trâu, bò, lợn, dê, cừu Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh nhiễm khuẩn đường hô hấp APC-192 do các vi sinh vật mẫn cảm với Tilmicosin Chai; ống 2; 5; 10; 20; 50; 100; 500ml Trị bệnh đường hô hấp do Myco- APC-193 plasma gây ra 2 Cytasal Hoạt chất chính Gentamycin, Doxycycline
 
-B. DANH MỤC BỔ SUNG THUỐC ĐƯỢC PHÉP ĐÓNG GÓI LẠI
+B. DANH MỤC BỔ SUNG THUỐC ĐƯỢC PHẪP ĐÓNG GỂI LẠI
 
 1. Công ty TNHH ASIALAND Việt Nam TT Tên sản phẩm Hoạt chất chính 1 Suanovil 50 Spiramycine
 

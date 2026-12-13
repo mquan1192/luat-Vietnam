@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15168",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15168&classid=1",
+  "fetched_at": "2026-12-13T19:03:42.006349225Z",
+  "page_sha256": "883f237bf9ccf01fc0e1b8ea3cd0f0c0891274bf2790c9eaf43ce527992223cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về thi hành Luật Bảo vệ và phát triển rừng"
+  },
+  "files": [
+    {
+      "name": "15681_nd23cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15681_nd23cp.rtf",
+      "path": "raw/vanban/15168/15681_nd23cp.rtf",
+      "sha256": "c327d1bb837479e8a22fcb1b60e9915ff122529c5baa842c305c4e2721ccb08e",
+      "bytes": 465563,
+      "content_type": "text/rtf"
+    }
+  ]
+}

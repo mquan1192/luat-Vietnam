@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10853",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10853&classid=1",
+  "fetched_at": "2026-12-13T19:26:04.639978960Z",
+  "page_sha256": "42e9b476287de28421f726c8579b0cbb09f9fa95b5ff7400f62d4f37ee89c673",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/07/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "67/2002/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về sửa đổi, bổ sung Danh mục các doanh nghiệp không được đình công ban hành kèm theo Nghị định số 51/CP ngày 29 tháng 8 năm 1996 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "11078_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11078_nd67cp.rtf",
+      "path": "raw/vanban/10853/11078_nd67cp.rtf",
+      "sha256": "e26aeffd3f1b87325dbefdbcaf3553c7413f5e1d2b8572949c07bd69a98f9514",
+      "bytes": 20875,
+      "content_type": "text/rtf"
+    }
+  ]
+}

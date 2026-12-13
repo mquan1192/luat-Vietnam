@@ -227,7 +227,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ"
+      "noi_dung": [
+        "QUẢN Lí CHẤT LƯỢNG PHÁT XẠ Vễ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ Vễ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ"
+      ]
     },
     {
       "kind": "dieu",
@@ -541,7 +543,9 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN VÀ XỬ LÝ NHIỄU CÓ HẠI"
+      "noi_dung": [
+        "KIỂM TRA, KIỂM SOÁT TẦN SỐ Vễ TUYẾN ĐIỆN VÀ XỬ Lí NHIỄU Cể HẠI"
+      ]
     },
     {
       "kind": "dieu",

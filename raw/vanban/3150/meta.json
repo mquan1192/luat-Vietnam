@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3150",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3150&classid=1",
+  "fetched_at": "2026-12-13T19:33:52.712027052Z",
+  "page_sha256": "d5cd3e4eaf940a846cc372f87d48ceae7f8e954d3df92c89da0e46e7b11f1cad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động Công chứng Nhà nước"
+  },
+  "files": [
+    {
+      "name": "3150_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3150_nd31cp.rtf",
+      "path": "raw/vanban/3150/3150_nd31cp.rtf",
+      "sha256": "8fde834e6a190f2fba5b1d2f7a985a7c487aec0f04402a4cbf48677784eb56ed",
+      "bytes": 35875,
+      "content_type": "text/rtf"
+    }
+  ]
+}

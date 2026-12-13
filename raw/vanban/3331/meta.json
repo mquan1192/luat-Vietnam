@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3331",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3331&classid=1",
+  "fetched_at": "2026-12-13T19:31:42.519976974Z",
+  "page_sha256": "34823589ddfd729ac48171fc5b20c6a24048a7e2b42dd958d60bf57173536c68",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/CP",
+    "Trích yếu": "Nghị định về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban nhân dân các cấp đối với hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "3331_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3331_nd2cp.rtf",
+      "path": "raw/vanban/3331/3331_nd2cp.rtf",
+      "sha256": "ee0c35ee1e660df2e8e9cb3ac87f3a1a82059b440979bd1834162ed279187e58",
+      "bytes": 16529,
+      "content_type": "text/rtf"
+    }
+  ]
+}

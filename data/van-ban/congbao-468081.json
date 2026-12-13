@@ -1454,8 +1454,10 @@
     {
       "kind": "muc",
       "so": "14",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ CẢN TRỞ VIỆC THANH TRA, KIỂM TRA, KHÔNG THỰC HIỆN YÊU CẦU CỦA NGƯỜI CÓ THẨM QUYỀN",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "VI PHẠM QUY ĐỊNH VỀ CẢN TRỞ VIỆC THANH TRA, KIỂM TRA, KHỄNG THỰC HIỆN YẤU CẦU CỦA NGƯỜI Cể THẨM QUYỀN"
+      ]
     },
     {
       "kind": "dieu",

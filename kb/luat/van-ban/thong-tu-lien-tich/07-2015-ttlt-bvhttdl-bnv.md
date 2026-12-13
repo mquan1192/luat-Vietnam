@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T15:22:31.163373276+00:00
   - Điều 1. Vị trí và chức năng
   - Điều 2. Nhiệm vụ và quyền hạn
   - Điều 3. Tổ chức và biên chế
-- **Chương II. PHÒNG VĂN HÓA VÀ THÔNG TIN**
+- **Chương II. PHỀNG VĂN HỂA VÀ THỄNG TIN**
   - Điều 4. Vị trí và chức năng
   - Điều 5. Nhiệm vụ và quyền hạn
   - Điều 6. Tổ chức và biên chế
@@ -398,7 +398,7 @@ a) Biên chế công chức, số lượng người làm việc trong đơn vị
 
 b) Căn cứ chức năng, nhiệm vụ, cơ cấu tổ chức và danh mục vị trí việc làm, cơ cấu ngạch công chức, cơ cấu chức danh nghề nghiệp viên chức được cấp có thẩm quyền phê duyệt, hàng năm Sở Văn hóa, Thể thao và Du lịch xây dựng kế hoạch biên chế công chức, số lượng người làm việc trong các đơn vị sự nghiệp công lập trình Ủy ban nhân dân cấp tỉnh để trình cấp có thẩm quyền xem xét, quyết định theo quy định của pháp luật.
 
-### Chương II. PHÒNG VĂN HÓA VÀ THÔNG TIN
+### Chương II. PHỀNG VĂN HỂA VÀ THỄNG TIN
 
 ##### Điều 4. Vị trí và chức năng
 

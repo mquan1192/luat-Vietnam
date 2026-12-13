@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2721",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2721&classid=1",
+  "fetched_at": "2026-12-13T19:34:34.555124305Z",
+  "page_sha256": "5ad3db144ff949d165b13c59f6e58b1eb43c4c34a7d7ebb25fe0deac29639683",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/10/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "59/CP",
+    "Trích yếu": "Nghị định về việc chia huyện Điện Biên thuộc tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "2721_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2721_nd59cp.rtf",
+      "path": "raw/vanban/2721/2721_nd59cp.rtf",
+      "sha256": "59fc6d97a48ee3cd993c1ccace3e36e3b3e973a696b328e018b65769e3c73f2b",
+      "bytes": 6456,
+      "content_type": "text/rtf"
+    }
+  ]
+}

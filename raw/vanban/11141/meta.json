@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11141",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11141&classid=1",
+  "fetched_at": "2026-12-13T19:25:33.836212622Z",
+  "page_sha256": "fdf0932b635aceb5f602db435e5faf14bd61d027002be91b16c8c81f402279b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "83/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập xã, phường thuộc các huyện Châu Đức, Xuyên Mộc, thị xã Bà Rịa và thành phố Vũng Tàu, tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "11405_nd83cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11405_nd83cp.rtf",
+      "path": "raw/vanban/11141/11405_nd83cp.rtf",
+      "sha256": "5b50d50e6aea696c391a3821203ade8893de84260a6648e8df536916f0602d0f",
+      "bytes": 13314,
+      "content_type": "text/rtf"
+    }
+  ]
+}

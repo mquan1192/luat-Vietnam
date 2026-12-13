@@ -774,7 +774,7 @@ Ghi tên của người đã tiến hành tố tụng bị khiếu nại. Cần 
 
 Ghi tên của Tòa án cấp trên trực tiếp của Tòa án ban hành kết luận nội dung tố cáo. Nếu là Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương, thì ghi rõ Tòa án nhân dân tỉnh (thành phố) nào (ví dụ: Tòa án nhân dân thành phố Hà Nội).
 
-Mẫu số 04a (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với cá nhân bị thiệt hại) Kính gửi : ............................................................................................................
+Mẫu số 04a (Ban hành kốm theo Thụng tư liờn tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 thỏng 9 năm 2012 của Tũa ỏn nhõn dõn tối cao, Viện kiểm sỏt nhõn dõn tối cao, Bộ Tư phỏp hướng dẫn thực hiện trỏch nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dõn sự, tố tụng hành chớnh) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN YẤU CẦU TỀA ÁN BỒI THƯỜNG THIỆT HẠI (đối với cỏ nhõn bị thiệt hại) Kớnh gửi : ............................................................................................................
 
 Tôi tên là: .............................................................................................................
 
@@ -848,7 +848,7 @@ Ghi tên của Cơ quan có thẩm quyền (Cơ quan điều tra/Viện kiểm s
 
 Ghi trích yếu nội dung văn bản xác định hành vi trái pháp luật của người đã tiến hành tố tụng quy định tại Điều 3 Thông tư liên tịch số 01/2012/TTLT-TANDTCVKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính.
 
-Mẫu số 04b (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với tổ chức bị thiệt hại) (1) Kính gửi : ...........................................................................................................
+Mẫu số 04b (Ban hành kốm theo Thụng tư liờn tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 thỏng 9 năm 2012 của Tũa ỏn nhõn dõn tối cao, Viện kiểm sỏt nhõn dõn tối cao, Bộ Tư phỏp hướng dẫn thực hiện trỏch nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dõn sự, tố tụng hành chớnh) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN YẤU CẦU TỀA ÁN BỒI THƯỜNG THIỆT HẠI (đối với tổ chức bị thiệt hại) (1) Kớnh gửi : ...........................................................................................................
 
 Tên tổ chức: ........................................................................................................ .
 
@@ -938,7 +938,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số:...../TB-TA ........., ngày ... tháng .... năm......
 
-THÔNG BÁO VỀ VIỆC THỤ LÝ ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI
+THỄNG BÁO VỀ VIỆC THỤ Lí ĐƠN YẤU CẦU TỀA ÁN BỒI THƯỜNG THIỆT HẠI
 
 Kính gửi: (2) ...........................................................................................................
 
@@ -1024,7 +1024,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số:...../TB-TA ........, ngày...... tháng ...... năm......
 
-THÔNG BÁO TRẢ LẠI ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI
+THỄNG BÁO TRẢ LẠI ĐƠN YẤU CẦU TỀA ÁN BỒI THƯỜNG THIỆT HẠI
 
 Kính gửi :(2) ...........................................................................................................
 

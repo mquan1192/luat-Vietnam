@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T14:27:59.838116375+00:00
   - Điều 30. Hành vi vi phạm quy định về sử dụng chứng từ thu phí, lệ phí
   - Điều 31. Hành vi vi phạm quy định về quản lý chứng từ thu phí, lệ phí
   - Điều 32. Hành vi làm mất, cho, bán chứng từ thu phí, lệ phí 21
-- **Chương 4. HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT, BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢN LÝ HÓA ĐƠN**
+- **Chương 4. HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT, BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢN Lí HỂA ĐƠN**
   - Điều 33. Hành vi vi phạm quy định về tự in hóa đơn và khởi tạo hóa đơn điện tử
   - Điều 34
   - Điều 35. Hành vi vi phạm quy định về in hóa đơn đặt in
@@ -913,7 +913,7 @@ c) Phạt tiền từ 4.000.000 đồng đến dưới 8.000.000 đồng đối 
 
 7. Biện pháp khắc phục hậu quả: Buộc nộp vào ngân sách nhà nước toàn bộ số tiền có được do hành vi vi phạm quy định tại Khoản 1, 2, 3, 4, 5 và Khoản 6 Điều này.
 
-### Chương 4. HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT, BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢN LÝ HÓA ĐƠN
+### Chương 4. HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT, BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢN Lí HỂA ĐƠN
 
 ##### Điều 33. Hành vi vi phạm quy định về tự in hóa đơn và khởi tạo hóa đơn điện tử
 

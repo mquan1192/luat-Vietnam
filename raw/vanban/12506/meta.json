@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12506",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12506&classid=1",
+  "fetched_at": "2026-12-13T19:17:05.143087787Z",
+  "page_sha256": "30cc5a6f47c377df346d9902b1cfce755b2e105a706b72217a240c5917551e3a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại"
+  },
+  "files": [
+    {
+      "name": "12830_nd25cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12830_nd25cp.rtf",
+      "path": "raw/vanban/12506/12830_nd25cp.rtf",
+      "sha256": "ea38b235639c62ac00e3ff9d8caf05402a41e48d91993c78d91046859fab26e6",
+      "bytes": 43784,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3005",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3005&classid=1",
+  "fetched_at": "2026-12-13T19:34:26.022749241Z",
+  "page_sha256": "34d2045593a65ac5b1d6c7d4349e2905a2b40251445c98afb69929b48b8ad5b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "91/CP",
+    "Trích yếu": "Nghị định về ban hành danh mục hàng hoá để thực hiện Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 1996"
+  },
+  "files": [
+    {
+      "name": "3005_nd91cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3005_nd91cp.rtf",
+      "path": "raw/vanban/3005/3005_nd91cp.rtf",
+      "sha256": "7c0bb896387a52dd3a8d951f7c9436e9bade2e9a36de407b7b9575adbaf53786",
+      "bytes": 508640,
+      "content_type": "text/rtf"
+    }
+  ]
+}

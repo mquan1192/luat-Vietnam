@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9884",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9884&classid=1",
+  "fetched_at": "2026-12-13T19:29:01.431408484Z",
+  "page_sha256": "1e02a089dbb0a35d6e9d4bd725ca5e135e431bc6dd1e7686df9d1f2d01d595a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "83/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về đăng ký nghĩa vụ quân sự"
+  },
+  "files": [
+    {
+      "name": "10063_nd83cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10063_nd83cp.rtf",
+      "path": "raw/vanban/9884/10063_nd83cp.rtf",
+      "sha256": "f121c8be7362bcd18bf2f05de6dd5111bd38a2cba8a6346ef98c05a30764a5fd",
+      "bytes": 52117,
+      "content_type": "text/rtf"
+    }
+  ]
+}

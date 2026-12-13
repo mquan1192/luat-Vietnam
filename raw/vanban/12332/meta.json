@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12332",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12332&classid=1",
+  "fetched_at": "2026-12-13T19:19:33.482630300Z",
+  "page_sha256": "37739996a537f9961d4963599f3956f8a49a33362f361e3e6a138766bba3455d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "129/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Nghị quyết số 15/2003/QH11 ngày 17 tháng 6 năm 2003 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "12652_nd129cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12652_nd129cp.rtf",
+      "path": "raw/vanban/12332/12652_nd129cp.rtf",
+      "sha256": "7c4905c40692d22a5a90cba3030d5bf1606cfc0ea6a8d126836f9b3f23ed8720",
+      "bytes": 13967,
+      "content_type": "text/rtf"
+    }
+  ]
+}

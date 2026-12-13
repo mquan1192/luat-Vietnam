@@ -546,7 +546,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN LÝ THỰC HIỆN NHIỆM VỤ CHUẨN BỊ ĐẦU TƯ, NHIỆM VỤ QUY HOẠCH VÀ DỰ ÁN ĐẦU TƯ CÔNG KHÔNG CÓ CẤU PHẦN XÂY DỰNG"
+      "tieu_de": "QUẢN LÝ THỰC HIỆN NHIỆM VỤ CHUẨN BỊ ĐẦU TƯ, NHIỆM VỤ QUY HOẠCH VÀ DỰ ÁN ĐẦU TƯ",
+      "noi_dung": [
+        "CỄNG KHỄNG Cể CẤU PHẦN XÂY DỰNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -1103,7 +1106,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "MẪU TỜ TRÌNH THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG; BÁO CÁO KẾT QUẢ THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG; NGHỊ QUYẾT, QUYẾT ĐỊNH VỀ",
+      "tieu_de": "MẪU TỜ TRÈNH THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG; BÁO CÁO KẾT QUẢ THẨM ĐỊNH BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG; NGHỊ QUYẾT, QUYẾT ĐỊNH VỀ",
       "noi_dung": [
         "CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN",
         "(Kèm theo Nghị định số 40/2020/NĐ-CP",
@@ -1137,7 +1140,7 @@
         "6. Thời gian thực hiện:",
         "7. Cơ quan, đơn vị thực hiện chương trình/dự án:",
         "8. Các thông tin khác (nếu có):",
-        "II. QUÁ TRÌNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI DỰ ÁN NHÓM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN",
+        "II. QUÁ TRÈNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI DỰ ÁN NHỂM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN",
         "- Nêu đầy đủ quá trình triển khai xây dựng báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư chương trình, dự án.",
         "- Đánh giá tình hình thực hiện chương trình, dự án giai đoạn trước (nếu chuyển từ giai đoạn trước sang).",
         "- Việc thẩm định chủ trương đầu tư, thẩm định nguồn vốn và khả năng cân đối vốn chương trình/dự án.",
@@ -1275,7 +1278,7 @@
         "4. Hình thức thẩm định: Tổ chức họp hoặc lấy ý kiến bằng văn bản hoặc áp dụng cả hai hình thức (nếu cần thiết).",
         "Phần thứ hai",
         "Ý KIẾN THẨM ĐỊNH CHƯƠNG TRÌNH...........",
-        "I. MÔ TẢ THÔNG TIN CHUNG CHƯƠNG TRÌNH VÀ ĐỀ XUẤT",
+        "I. Mễ TẢ THỄNG TIN CHUNG CHƯƠNG TRÈNH VÀ ĐỀ XUẤT",
         "CỦA CHỦ CHƯƠNG TRÌNH",
         "1. Tên chương trình:",
         "2. Chủ chương trình:",

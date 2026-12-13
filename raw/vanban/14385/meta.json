@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14385",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14385&classid=1",
+  "fetched_at": "2026-12-13T19:09:03.029048199Z",
+  "page_sha256": "0efe1f7a76ba2c9c2d9c07fbfd59ee5b79717cbfdce6684cc9a0694fc93cf690",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2005/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành một số điều của Pháp lệnh tín ngưỡng, tôn giáo"
+  },
+  "files": [
+    {
+      "name": "14802_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14802_nd22cp.rtf",
+      "path": "raw/vanban/14385/14802_nd22cp.rtf",
+      "sha256": "c43eb11320ce9a5f2b357c66ce59494b4600de21e1c1d588f5d4cc9f8a5e2afb",
+      "bytes": 76353,
+      "content_type": "text/rtf"
+    }
+  ]
+}

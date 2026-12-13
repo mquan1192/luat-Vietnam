@@ -941,8 +941,9 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "CHỈ TIÊU ĐĂNG KÝ THÔNG TIN ĐỐI VỚI NGƯỜI SỬ DỤNG LÀ NGƯỜI KHAI",
       "noi_dung": [
+        "CHỈ TIẤU ĐĂNG Kí THỄNG TIN",
+        "ĐỐI VỚI NGƯỜI SỬ DỤNG LÀ NGƯỜI KHAI",
         "| STT | Tên tiêu chí | Bắt buộc | Danh mục | Lặp lại |",
         "| I | Thông tin chung |",
         "| 1 | Tên tổ chức (Tiếng Việt) | x |  |  |",
@@ -974,8 +975,9 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "CHỈ TIÊU ĐĂNG KÝ THÔNG TIN ĐỐI VỚI NGƯỜI SỬ DỤNG LÀ CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC THUỘC CÁC BỘ, NGÀNH",
       "noi_dung": [
+        "CHỈ TIẤU ĐĂNG Kí THỄNG TIN ĐỐI VỚI NGƯỜI SỬ DỤNG",
+        "LÀ CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC THUỘC CÁC BỘ, NGÀNH",
         "| STT | Tên tiêu chí | Bắt buộc | Danh mục | Lặp lại |",
         "| 1 | Đơn vị quản lý | x |  |  |",
         "| 2 | Họ và tên | x |  |  |",
@@ -990,7 +992,7 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "BẢN KHAI CHUNG CHỈ TIÊU THÔNG TIN ĐỐI VỚI CÁC THỦ TỤC THỰC HIỆN TRÊN CỔNG THÔNG TIN MỘT CỬA QUỐC GIA",
+      "tieu_de": "BẢN KHAI CHUNG CHỈ TIẤU THỄNG TIN ĐỐI VỚI CÁC THỦ TỤC THỰC HIỆN TRẤN CỔNG THỄNG TIN MỘT CỬA QUỐC GIA",
       "noi_dung": [
         "| STT | Mã chỉ tiêu | Tên chỉ tiêu | Mô tả |",
         "| PHẦN I. THÔNG TIN HỒ SƠ TRONG HỆ THỐNG |",
@@ -1092,7 +1094,7 @@
         "| 30 | IV.5 | Địa chỉ | Địa chỉ chi tiết |",
         "| 31 | IV.6 | Điện thoại | Điện thoại |",
         "| 32 | IV.7 | Thư điện tử | Thư điện tử |",
-        "| PHẦN V. THÔNG TIN HÀNG HÓA ĐƯỢC CẤP PHÉP (theo quy định chuyên ngành của các bộ, ngành) |",
+        "| PHẦN V. THỄNG TIN HÀNG HỂA ĐƯỢC CẤP PHẪP (theo quy định chuyờn ngành của cỏc bộ, ngành) |",
         "| 33 | V.1 | Số tờ khai (nếu có) | Số tờ khai (nếu có) |",
         "| 34 | V.2 | Mã HS | HS Code |",
         "| 35 | V.3 | Mã quản lý chuyên ngành | Nếu bộ, ngành có mã quản lý riêng |",

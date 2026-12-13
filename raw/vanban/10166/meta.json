@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10166",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10166&classid=1",
+  "fetched_at": "2026-12-13T19:28:29.555345615Z",
+  "page_sha256": "da1010aaffdbe6cba4839ecbd4e8800fda1b7b6bf99c6dc5d8662fcd67df0fa5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/2001/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Yên Bái thuộc tỉnh Yên Bái"
+  },
+  "files": [
+    {
+      "name": "10378_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10378_nd5cp.rtf",
+      "path": "raw/vanban/10166/10378_nd5cp.rtf",
+      "sha256": "b21bafb25c3f80a8fd08bfe524bab5a3ae50f03a67bdba1ef70a6fafdd6650aa",
+      "bytes": 11903,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10378_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10378_nd5cp.rtf",
+      "path": "raw/vanban/10166/10378_nd5cp.rtf",
+      "sha256": "b21bafb25c3f80a8fd08bfe524bab5a3ae50f03a67bdba1ef70a6fafdd6650aa",
+      "bytes": 11903,
+      "content_type": "text/rtf"
+    }
+  ]
+}

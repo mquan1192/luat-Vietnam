@@ -86,10 +86,10 @@ fetched_at: 2026-12-13T14:28:25.545108501+00:00
   - Điều 43. Thủ tục cưỡng chế
   - Điều 44. Tỷ lệ khấu trừ
   - Điều 45. Trách nhiệm của cơ quan, tổ chức, người sử dụng lao động đang quản lý tiền lương hoặc thu nhập của cá nhân bị cưỡng chế
-- **Mục 4. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU VÀ BIỆN PHÁP THÔNG BÁO HÓA ĐƠN KHÔNG CÒN GIÁ TRỊ SỬ DỤNG**
+- **Mục 4. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU VÀ BIỆN PHÁP THỄNG BÁO HỂA ĐƠN KHỄNG CỀN GIÁ TRỊ SỬ DỤNG**
   - Điều 46. Dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu
   - Điều 47. Thủ tục áp dụng cưỡng chế bằng biện pháp thông báo hóa đơn không còn giá trị sử dụng
-- **Mục 5. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP KÊ BIÊN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN KÊ BIÊN**
+- **Mục 5. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP Kấ BIẤN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN Kấ BIẤN**
   - Điều 48. Phạm vi và đối tượng bị áp dụng biện pháp cưỡng chế kê biên tài sản có giá trị để bán đấu giá
   - Điều 49. Những tài sản sau đây không được kê biên
   - Điều 50. Quyết định cưỡng chế bằng biện pháp kê biên tài sản
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T14:28:25.545108501+00:00
   - Điều 60. Nguyên tắc thu tiền, tài sản từ bên thứ ba đang giữ tài sản của đối tượng bị cưỡng chế
   - Điều 61. Trình tự, thủ tục cưỡng chế
   - Điều 62. Trách nhiệm của bên thứ ba đang có khoản nợ, đang giữ tiền, tài sản của đối tượng bị cưỡng chế
-- **Mục 7. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP HOẶC GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHÉP HÀNH NGHỀ**
+- **Mục 7. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP HOẶC GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHẪP HÀNH NGHỀ**
   - Điều 63. Phạm vi áp dụng biện pháp cưỡng chế
   - Điều 64. Cưỡng chế thu hồi giấy chứng nhận đăng ký kinh doanh, giấy chứng nhận đăng ký doanh nghiệp hoặc giấy phép thành lập và hoạt động, giấy phép hành nghề
 - **Mục 8. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH KHÁC TRONG LĨNH VỰC HẢI QUAN**
@@ -1423,7 +1423,7 @@ _10/VBHN-BTC · Chương II > Mục 3_
 
 3. Cơ quan, tổ chức, người sử dụng lao động đang quản lý tiền lương hoặc thu nhập của cá nhân bị cưỡng chế không thực hiện quyết định cưỡng chế thì bị xử phạt vi phạm hành chính theo quy định tại Điều 16 Nghị định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan.
 
-#### Mục 4. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU VÀ BIỆN PHÁP THÔNG BÁO HÓA ĐƠN KHÔNG CÒN GIÁ TRỊ SỬ DỤNG
+#### Mục 4. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU VÀ BIỆN PHÁP THỄNG BÁO HỂA ĐƠN KHỄNG CỀN GIÁ TRỊ SỬ DỤNG
 
 ##### Điều 46. Dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu
 
@@ -1453,7 +1453,7 @@ _10/VBHN-BTC · Chương II > Mục 4_
 
 3. Trong thời hạn 10 (mười) ngày kể từ ngày nhận được văn bản yêu cầu của cơ quan hải quan, cơ quan thuế quản lý trực tiếp phải ra thông báo hóa đơn không còn giá trị sử dụng. Trường hợp không thực hiện thì phải thông báo cho cơ quan hải quan và nêu rõ lý do.
 
-#### Mục 5. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP KÊ BIÊN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN KÊ BIÊN
+#### Mục 5. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP Kấ BIẤN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN Kấ BIẤN
 
 ##### Điều 48. Phạm vi và đối tượng bị áp dụng biện pháp cưỡng chế kê biên tài sản có giá trị để bán đấu giá
 
@@ -1695,7 +1695,7 @@ _10/VBHN-BTC · Chương II > Mục 6_
 
 3. Tổ chức, cá nhân đang có khoản nợ hoặc giữ tiền, tài sản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế không thực hiện nộp thay số tiền thuế bị cưỡng chế hoặc chuyển giao tài sản trong thời hạn 15 (mười lăm) ngày kể từ ngày nhận được yêu cầu của cơ quan hải quan thì bị áp dụng các biện pháp cưỡng chế theo quy định tại Điều 27 Nghị định này.
 
-#### Mục 7. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP HOẶC GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHÉP HÀNH NGHỀ
+#### Mục 7. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH THUẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP HOẶC GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHẪP HÀNH NGHỀ
 
 ##### Điều 63. Phạm vi áp dụng biện pháp cưỡng chế
 

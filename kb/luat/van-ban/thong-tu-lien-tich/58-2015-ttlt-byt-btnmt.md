@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T15:37:08.531599618+00:00
 
 ### Phần mở đầu
 
-BỘ Y TẾ - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ Y TẾ - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ Y TẾ - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ Y TẾ - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -809,9 +809,9 @@ B. Đối với các cơ sở y tế khác
 
 5. Dụng cụ, thiết bị lưu chứa chất thải phải thường xuyên vệ sinh sạch sẽ.
 
-Phụ lục số 04 MẪU SỔ THEO DÕI VÀ BÀN GIAO CHẤT THẢI PHỤC VỤ MỤC ĐÍCH TÁI CHẾ (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BYT-BTNMT ngày 31/12/2015 của Bộ trưởng Bộ Y tế và Bộ trưởng Bộ Tài nguyên và Môi trường) A. Mẫu số theo dõi chất thải y tế đã xử lý đạt quy chuẩn kỹ thuật môi trường phục vụ tái chế I. Bìa sổ TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ SỞ Y TẾ
+Phụ lục số 04 MẪU SỔ THEO DẾI VÀ BÀN GIAO CHẤT THẢI PHỤC VỤ MỤC ĐÍCH TÁI CHẾ (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BYT-BTNMT ngày 31/12/2015 của Bộ trưởng Bộ Y tế và Bộ trưởng Bộ Tài nguyờn và Mụi trường) A. Mẫu số theo dừi chất thải y tế đã xử lý đạt quy chuẩn kỹ thuật mụi trường phục vụ tỏi chế I. Bỡa sổ TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ SỞ Y TẾ
 
-SỔ THEO DÕI CHẤT THẢI LÂY NHIỄM ĐÃ XỬ LÝ ĐẠT QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG PHỤC VỤ MỤC ĐÍCH TÁI CHẾ
+SỔ THEO DẾI CHẤT THẢI LÂY NHIỄM ĐÃ XỬ Lí ĐẠT QUY CHUẨN KỸ THUẬT MỄI TRƯỜNG PHỤC VỤ MỤC ĐÍCH TÁI CHẾ
 
 II. Nội dung ghi trong Sổ Ngày tháng năm Mẻ số Giờ khử khuẩn
 

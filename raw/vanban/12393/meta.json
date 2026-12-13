@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12393",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12393&classid=1",
+  "fetched_at": "2026-12-13T19:18:35.683601813Z",
+  "page_sha256": "647ba4f44ef9132f4e1d9bef39bbbd05993dbf014964fdbbb598ae2c87de3bdc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "157/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập xã thuộc các huyện Châu Thành, Cầu Ngang, Càng Long và Trà Cú tỉnh Trà Vinh"
+  },
+  "files": [
+    {
+      "name": "12714_nd157cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12714_nd157cp.rtf",
+      "path": "raw/vanban/12393/12714_nd157cp.rtf",
+      "sha256": "058f551e749894e02b64298efda858f9f6665719f9d842b55b5dd1edbc4ab133",
+      "bytes": 12605,
+      "content_type": "text/rtf"
+    }
+  ]
+}

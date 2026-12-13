@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9601",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9601&classid=1",
+  "fetched_at": "2026-12-13T19:29:43.194151851Z",
+  "page_sha256": "192b0388946f612cf79b68eff7955cd654d045251981fcd23ff6c8f3f4de327a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/2001/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành hình phạt trục xuất"
+  },
+  "files": [
+    {
+      "name": "9762_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9762_nd54cp.rtf",
+      "path": "raw/vanban/9601/9762_nd54cp.rtf",
+      "sha256": "41becb6b7fd37e9a93e1d76879949c057286ebbd7481f068035d09f5ddfd6396",
+      "bytes": 26477,
+      "content_type": "text/rtf"
+    }
+  ]
+}

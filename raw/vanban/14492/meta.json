@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14492",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14492&classid=1",
+  "fetched_at": "2026-12-13T19:07:51.832196379Z",
+  "page_sha256": "a49b1f2fb1a1a02744347037309ab15fe861504b6f09594c942ea06f2dbdc499",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về chế độ thôi việc, chế độ bồi dưỡng chi phí đào tạo đối với cán bộ, công chức"
+  },
+  "files": [
+    {
+      "name": "14921_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14921_nd54cp.rtf",
+      "path": "raw/vanban/14492/14921_nd54cp.rtf",
+      "sha256": "aeffe734419981bca52bf1c5d9debf631b373eaa9de51560399fc5cf2f1e3b9c",
+      "bytes": 55485,
+      "content_type": "text/rtf"
+    }
+  ]
+}

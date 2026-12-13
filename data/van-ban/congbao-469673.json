@@ -216,7 +216,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHẾ ĐỘ HỖ TRỢ HẰNG THÁNG ĐỐI VỚI NHÂN VIÊN Y TẾ THÔN, TỔ DÂN PHỐ VÀ CÔ ĐỠ THÔN, BẢN"
+      "tieu_de": "CHẾ ĐỘ HỖ TRỢ HẰNG THÁNG ĐỐI VỚI",
+      "noi_dung": [
+        "NHÂN VIẤN Y TẾ THỄN, TỔ DÂN PHỐ VÀ Cễ ĐỠ THỄN, BẢN"
+      ]
     },
     {
       "kind": "dieu",

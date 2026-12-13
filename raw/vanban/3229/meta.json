@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3229",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3229&classid=1",
+  "fetched_at": "2026-12-13T19:33:21.097519960Z",
+  "page_sha256": "a2725968bd556c9f19882d91cd047aefb539fd053f85c61e5a365f62eb39001b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "74/CP",
+    "Trích yếu": "Nghị định về việc thành lập quận Thanh Xuân, quận Cầu Giấy, thành lập và đổi tên một số phường thuộc thành phố Hà Nội"
+  },
+  "files": [
+    {
+      "name": "3229_nd74cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3229_nd74cp.rtf",
+      "path": "raw/vanban/3229/3229_nd74cp.rtf",
+      "sha256": "07b530ad0647d8d473d62f060b80dc4e9aa8341daec9e68b714095e3b84518fb",
+      "bytes": 15142,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14925",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14925&classid=1",
+  "fetched_at": "2026-12-13T19:05:43.314713076Z",
+  "page_sha256": "edb2855e5e84736fc5a7a55e3662607ed587c763b97f72ec0a0d340319818086",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "128/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử lý vi phạm hành chính trong lĩnh vực thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "15425_nd128cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15425_nd128cp.rtf",
+      "path": "raw/vanban/14925/15425_nd128cp.rtf",
+      "sha256": "d0e23124b8542c6239735fcf61e8e91f460d6e706140115066e4b1a7c637845b",
+      "bytes": 158312,
+      "content_type": "text/rtf"
+    }
+  ]
+}

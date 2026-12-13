@@ -423,7 +423,7 @@ I commit to fully abide by the Vietnamese labour legislation and will bear all r
 
 Người đăng ký dự tuyển lao động Applicant (Ký và ghi rõ họ tên) (Signature and full name) MẪU SỐ 2: Ban hành kèm theo Thông tư số 31/2011/TT-BLĐTBXH ngày 03/11/2011 của Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành một số điều của Nghị định số 34/2008/NĐ-CP đã được sửa đổi, bổ sung PHƯƠNG ÁN SỬ DỤNG LAO ĐỘNG (trong hồ sơ mời thầu, hồ sơ yêu cầu) ......., ngày.....tháng.....năm.....
 
-TÊN CƠ QUAN CHỦ ĐẦU TƯ (TÊN DỰ ÁN/GÓI THẦU)
+TẤN CƠ QUAN CHỦ ĐẦU TƯ (TẤN DỰ ÁN/GỂI THẦU)
 
 I ....
 
@@ -443,7 +443,7 @@ Tổng số Số lượng (người) Trình độ chuyên môn Từ Đại học
 
 ĐẠI DIỆN CHỦ ĐẦU TƯ
 
-Số TT (Ký và ghi rõ họ tên, đóng dấu) Mẫu số 3: Ban hành kèm theo Thông tư số 31/2011/TT-BLĐTBXH ngày 03/11/2011 của Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành một số điều của Nghị định số 34/2008/NĐ-CP đã được sửa đổi, bổ sung TÊN CƠ QUAN CHỦ ĐẦU TƯ (TÊN DỰ ÁN/GÓI THẦU) Số:
+Số TT (Ký và ghi rừ họ tờn, đóng dấu) Mẫu số 3: Ban hành kốm theo Thụng tư số 31/2011/TT-BLĐTBXH ngày 03/11/2011 của Bộ Lao động - Thương binh và Xó hội hướng dẫn thi hành một số điều của Nghị định số 34/2008/NĐ-CP đã được sửa đổi, bổ sung TẤN CƠ QUAN CHỦ ĐẦU TƯ (TẤN DỰ ÁN/GỂI THẦU) Số:
 
 /
 
@@ -491,7 +491,7 @@ Nơi nhận:
 
 (Ký và ghi rõ họ tên, đóng dấu) MẪU SỐ 4: Ban hành kèm theo Thông tư số 31/2011/TT-BLĐTBXH ngày 03/11/2011 của Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành một số điều của Nghị định số 34/2008/NĐ-CP đã được sửa đổi, bổ sung CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
-TÊN CƠ QUAN CHỦ ĐẦU TƯ (TÊN DỰ ÁN/GÓI THẦU)
+TẤN CƠ QUAN CHỦ ĐẦU TƯ (TẤN DỰ ÁN/GỂI THẦU)
 
 Số:
 
@@ -597,7 +597,7 @@ SỐ:
 
 No:
 
-Trang 1 ¶nh mµu 3cm x 4cm Colour photo giÊy phĐp lao ®éng work permit Sè:
+Trang 1 ảnh màu 3cm x 4cm Colour photo giấy phĐp lao động work permit Số:
 
 No:
 
@@ -1037,7 +1037,7 @@ Số:
 
 /LĐTBXH-TB
 
-THÔNG BÁO TÌNH HÌNH CẤP GIẤY PHÉP LAO ĐỘNG THÁNG... NĂM...
+THỄNG BÁO TÈNH HÈNH CẤP GIẤY PHẪP LAO ĐỘNG THÁNG... NĂM...
 
 Kính gửi: Công an tỉnh................(Phòng Quản lý xuất nhập cảnh) Giới tính Số TT Tên người nước ngoài Nam Nữ
 
@@ -1227,7 +1227,7 @@ x x Nơi nhận: - Như trên;
 
 Đại diện chủ đầu tư (Ký và ghi rõ họ tên, đóng dấu)
 
-BÁO CÁO TÌNH HÌNH SỬ DỤNG NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI NHÀ THẦU.........QUÝ.... NĂM....
+BÁO CÁO TÈNH HÈNH SỬ DỤNG NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI NHÀ THẦU.........QUÝ.... NĂM....
 
 Mẫu số 17: Ban hành kèm theo Thông tư số 31/2011/TT-BLĐTBXH ngày 03/11/2011 của Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành một số điều của Nghị định số 34/2008/NĐ-CP đã được sửa đổi, bổ sung ỦY BAN NHÂN DÂN TỈNH....
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2115",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2115&classid=1",
+  "fetched_at": "2026-12-13T19:36:35.345821424Z",
+  "page_sha256": "1c09c16d071272b73aa0338d7847ed40eb0bf321d2b8365dbabcfe2390aeb5af",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "100/CP",
+    "Trích yếu": "Nghị định về việc thành lập quận Kiến An thuộc thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "2115_nd100cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2115_nd100cp.rtf",
+      "path": "raw/vanban/2115/2115_nd100cp.rtf",
+      "sha256": "f6c7b6b33b413acfcc4851bcbd9881dc21c3863572607f0b6508f82909f7a172",
+      "bytes": 10448,
+      "content_type": "text/rtf"
+    }
+  ]
+}

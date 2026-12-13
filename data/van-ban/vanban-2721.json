@@ -1,0 +1,66 @@
+{
+  "id": "vanban-2721",
+  "so_ky_hieu": "59/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-10-07",
+  "trich_yeu": "Nghị định về việc chia huyện Điện Biên thuộc tỉnh Lai Châu",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2721&classid=1",
+    "fetched_at": "2026-12-13T19:34:34.555124305Z",
+    "page_sha256": "5ad3db144ff949d165b13c59f6e58b1eb43c4c34a7d7ebb25fe0deac29639683",
+    "files": [
+      {
+        "name": "2721_nd59cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2721_nd59cp.rtf",
+        "path": "raw/vanban/2721/2721_nd59cp.rtf",
+        "sha256": "59fc6d97a48ee3cd993c1ccace3e36e3b3e973a696b328e018b65769e3c73f2b",
+        "bytes": 6456,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/59-cp-1995.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Chính phủ số 59/CP ngày 7 tháng 10 năm 1995 về việc chia huyện Điện Biên thuộc tỉnh Lai Châu",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Lai Châu và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "Nghị định:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay chia huyện Điện Biên thuộc tỉnh Lai Châu thành hai huyện Điện Biên và huyện Điện Biên Đông.",
+        "- Huyện Điện Biên có diện tích tự nhiên 180.161 hécta và 97.709 nhân khẩu gồm các xã: Mường Mươn, Mường Pồn, Nà Tấu, Mường Phăng, Thanh Nưa, Thanh Luông, Thanh Chăn, Thanh Hưng, Thanh Xương, Thanh An, Thanh Yên, Noong Hẹt, Noong Luống, Sam Mứn, Núa Ngam, Pa Thơm, Na Ư, Mường Nhà, Mường Lói và thị trấn nông trường Điện Biên.",
+        "Địa giới huyện Điện Biên: phía Đông giáp huyện Tuần Giáo; phía Tây giáp biên giới Việt - Lào; phía Nam giáp huyện Điện Biên Đông; phía Bắc giáp huyện Mường Lay.",
+        "- Huyện Điện Biên Đông có diện tích tự nhiên 121.799 hécta và 35.063 nhân khẩu, bao gồm các xã: Xa Dung, Pu Nhi, Na Son, Chiềng Sơ, Mường Luân, Keo Lôm, Phình Giàng, Háng Lìa, Luân Giới, Phì Nhừ.",
+        "Địa giới huyện Điện Biên Đông: phía Đông giáp tỉnh Sơn La; phía Tây giáp thị xã Điện Biên Phủ và huyện Điện Biên; phía Nam giáp huyện Điện Biên và tỉnh Sơn La; phía Bắc giáp huyện Tuần Giáo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực từ ngày ký. Những quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Lai Châu và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11994",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11994&classid=1",
+  "fetched_at": "2026-12-13T19:21:24.824598031Z",
+  "page_sha256": "787448db41d525c80ad7b1a86815f669c4af1b9c2205d2c631520e63bfc8e629",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "73/2003/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành quy chế xem xét, quyết định dự toán và phân bổ ngân sách địa phương, phê chuẩn quyết toán ngân sách địa phương"
+  },
+  "files": [
+    {
+      "name": "12305_nd73cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12305_nd73cp.rtf",
+      "path": "raw/vanban/11994/12305_nd73cp.rtf",
+      "sha256": "72694c535a966315f6b9dae0843a877c0c14f210d04c7150442624ea808a31ab",
+      "bytes": 45907,
+      "content_type": "text/rtf"
+    }
+  ]
+}

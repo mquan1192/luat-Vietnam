@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1484",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1484&classid=1",
+  "fetched_at": "2026-12-13T19:37:05.087088770Z",
+  "page_sha256": "e6529b04ec73198b2bf6207922ffd92ac5aebab5472897f241e6a4a3a268d401",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/1991",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "327/HĐBT",
+    "Trích yếu": "Nghị định ban hành quy định về việc thi hành Pháp lệnh chất lượng hàng hoá"
+  },
+  "files": [
+    {
+      "name": "1484_nd327cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1484_nd327cp.rtf",
+      "path": "raw/vanban/1484/1484_nd327cp.rtf",
+      "sha256": "262867f0aa0e05aff541d2916629f46eb12f18c96b1801c8fecb6d2e6903db70",
+      "bytes": 48754,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T14:50:42.185907191+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 Số: 03/2015/TT-BTTTT
 
@@ -325,7 +325,7 @@ Nguyễn Bắc Son
 
 - Báo cáo cuối năm của cơ sở kinh doanh nhập khẩu thiết bị in
 
-- Báo cáo cuối năm của cơ sở dịch vụ photocopy là doanh nghiệp Mẫu 1 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+- Bỏo cỏo cuối năm của cơ sở dịch vụ photocopy là doanh nghiệp Mẫu 1 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -379,7 +379,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 - Cơ sở in ở địa phương gửi hồ sơ đến Sở Thông tin và Truyền thông sở tại (2) Đối với cơ sở in phụ thuộc phải kèm theo văn bản xác nhận của cơ quan chủ quản của cơ sở in đề nghị cấp phép.
 
-Mẫu 2 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+Mẫu 2 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -439,7 +439,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (3) Khi đề nghị cấp lại có bổ sung thêm chức năng thì phải có hồ sơ tài liệu bổ sung tương ứng. Trường hợp báo mất, cơ quan cấp phép phải xác minh hồ sơ gốc để cấp lại.
 
-Mẫu 3 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+Mẫu 3 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -507,7 +507,7 @@ Tôi cam đoan những nội dung khai trong bản lý lịch này là đúng s�
 
 Xác nhận của địa phương hoặc cơ quan, đơn vị công tác (Ký, ghi rõ họ tên và đóng dấu) ................., ngày...... tháng........ năm..........
 
-Người khai ký tên (Ký và ghi rõ họ tên) Mẫu 5 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ SỞ IN ĐỀ NGHỊ
+Người khai ký tờn (Ký và ghi rừ họ tờn) Mẫu 5 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ SỞ IN ĐỀ NGHỊ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -573,7 +573,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 Cơ sở in gửi hồ sơ đến Cục Xuất bản, In và Phát hành hoặc Sở Thông tin và Truyền thông sở tại.
 
-Mẫu 6 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+Mẫu 6 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -635,7 +635,7 @@ Bao gồm cả máy photocopy màu (2) Đối với cơ sở in (3) Đối với
 
 Mới hoặc đã qua sử dụng (6) Ghi rõ công nghệ: offset, flexo, ống đồng, kỹ thuật số, lưới (lụa).....
 
-Mẫu 7 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ ĐĂNG KÝ
+Mẫu 7 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ ĐĂNG Kí
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -693,7 +693,7 @@ Giấy tờ chứng minh tính pháp lý của cơ quan, tổ chức.
 
 Đối với máy đã được cơ quan, tổ chức đăng ký sử dụng sau đó chuyển nhượng cho đơn vị khác.
 
-Mẫu 8 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CHUYỂN NHƯỢNG
+Mẫu 8 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CHUYỂN NHƯỢNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -759,7 +759,7 @@ Tùy theo loại máy để ghi (máy photocopy màu hoặc máy in có chức n
 
 Đánh dấu (x) vào ô vuông để xác nhận hoặc không xác nhận (4) Không đồng ý xác nhận việc chuyển nhượng phải có văn bản trả lời nêu rõ lý do.
 
-Mẫu 9 TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN QLNN CẤP PHÉP(2) Số
+Mẫu 9 TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN QLNN CẤP PHẪP(2) Số
 
 /GP-(3)
 
@@ -851,7 +851,7 @@ Giấy phép này có giá trị đến khi thực hiện xong thủ tục thôn
 
 CỤC TRƯỞNG
 
-(Ký, ghi rõ họ và tên, đóng dấu) Mẫu 11 TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN QLNN CẤP PHÉP (2) Số
+(Ký, ghi rừ họ và tờn, đóng dấu) Mẫu 11 TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN QLNN CẤP PHẪP (2) Số
 
 /GP-(3)
 
@@ -1025,7 +1025,7 @@ Phiếu đặt in chỉ dùng để áp dụng quy định tại Điểm b Kho�
 
 Đối với ấn phẩm của cơ quan, tổ chức thì phải có giấy tờ hợp pháp chứng minh kèm phiếu đặt in.
 
-Mẫu 14 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ ĐĂNG KÝ
+Mẫu 14 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ ĐĂNG Kí
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1097,7 +1097,7 @@ Tờ khai đăng ký chỉ sử dụng đối với cơ sở in không phải c�
 
 - Cơ sở in của cơ quan, tổ chức ở trung ương gửi tờ khai đến Cục Xuất bản, In và Phát hành
 
-- Cơ sở in ở địa phương gửi tờ khai đến Sở Thông tin và Truyền thông sở tại (3) Bằng tốt nghiệp cao đẳng chuyên ngành in trở lên hoặc giấy chứng nhận đã hoàn thành lớp bồi dưỡng về nghiệp vụ quản lý in (4) Đánh dấu (x) vào ô vuông để xác nhận đăng ký hoặc không xác nhận đăng ký (5) Không đăng ký phải có văn bản trả lời nêu rõ lý do Mẫu 15 TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ ĐĂNG KÝ
+- Cơ sở in ở địa phương gửi tờ khai đến Sở Thụng tin và Truyền thụng sở tại (3) Bằng tốt nghiệp cao đẳng chuyờn ngành in trở lờn hoặc giấy chứng nhận đã hoàn thành lớp bồi dưỡng về nghiệp vụ quản lý in (4) Đánh dấu (x) vào ụ vuụng để xỏc nhận đăng ký hoặc khụng xỏc nhận đăng ký (5) Khụng đăng ký phải cú văn bản trả lời nờu rừ lý do Mẫu 15 TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ ĐĂNG Kí
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1345,7 +1345,7 @@ TÊN CƠ SỞ CHẾ BẢN, IN VÀ GIA CÔNG SAU IN:............
 
 (Dùng cho cơ sở chế bản, in và gia công sau in)
 
-GHI CHÉP, QUẢN LÝ ẤN PHẨM NHẬN CHẾ BẢN, IN VÀ GIA CÔNG SAU IN
+GHI CHẪP, QUẢN Lí ẤN PHẨM NHẬN CHẾ BẢN, IN VÀ GIA CỄNG SAU IN
 
 SỔ
 
@@ -1469,7 +1469,7 @@ Kính gửi: Cục Xuất bản, In và Phát hành I. SƠ LƯỢC TÌNH HÌNH H
 
 ........................................................................................................................................
 
-II. TÌNH HÌNH THỰC HIỆN CÔNG TÁC QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG IN
+II. TÈNH HÈNH THỰC HIỆN CỄNG TÁC QUẢN Lí NHÀ NƯỚC VỀ HOẠT ĐỘNG IN
 
 1. Công tác xây dựng văn bản quy phạm pháp luật ........................................................................................................................................
 
@@ -1543,7 +1543,7 @@ Kính gửi: Cục Xuất bản, In và Phát hành I. SƠ LƯỢC TÌNH HÌNH H
 
 ........................................................................................................................................
 
-II. TÌNH HÌNH THỰC HIỆN CÔNG TÁC QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG IN
+II. TÈNH HÈNH THỰC HIỆN CỄNG TÁC QUẢN Lí NHÀ NƯỚC VỀ HOẠT ĐỘNG IN
 
 1. Công tác xây dựng văn bản quy phạm pháp luật ........................................................................................................................................
 

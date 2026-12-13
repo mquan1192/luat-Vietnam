@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12433",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12433&classid=1",
+  "fetched_at": "2026-12-13T19:18:27.236765922Z",
+  "page_sha256": "ec79f0fa9a44cbfc2f057a5ae137d9c034001b455cafda63feb445afee548f06",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "161/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về Quy chế khu vực biên giới biển"
+  },
+  "files": [
+    {
+      "name": "12754_nd161cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12754_nd161cp.rtf",
+      "path": "raw/vanban/12433/12754_nd161cp.rtf",
+      "sha256": "d80e866d0c62ad7ba3b2b5fe0804cadb5df8e20337cf02edec5ee5ec8a330560",
+      "bytes": 994233,
+      "content_type": "text/rtf"
+    }
+  ]
+}

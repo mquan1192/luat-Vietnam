@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10500",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10500&classid=1",
+  "fetched_at": "2026-12-13T19:26:48.474522582Z",
+  "page_sha256": "bc02e1dbfca09670a427804685a953c6a249b272a94df0358b98749cae5f6f0e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "46/2002/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập một số xã, thị trấn thuộc các huyện Phù Mỹ, Vân Canh, tỉnh Bình Định"
+  },
+  "files": [
+    {
+      "name": "10714_nd46cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10714_nd46cp.rtf",
+      "path": "raw/vanban/10500/10714_nd46cp.rtf",
+      "sha256": "e5394085a6dd6b2e1ef3d25eb5306d29975ca1378dcf80a9743a81a5c93419fd",
+      "bytes": 9531,
+      "content_type": "text/rtf"
+    }
+  ]
+}

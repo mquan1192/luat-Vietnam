@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2718",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2718&classid=1",
+  "fetched_at": "2026-12-13T19:35:21.481304795Z",
+  "page_sha256": "c7c635ffbad1e2a4ca472a4aac7402540a4859bf75ab89c2ab42bea5ee1835a0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/CP",
+    "Trích yếu": "Nghị định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục dự trữ Quốc gia"
+  },
+  "files": [
+    {
+      "name": "2718_nd66cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2718_nd66cp.rtf",
+      "path": "raw/vanban/2718/2718_nd66cp.rtf",
+      "sha256": "8214e06dc55268bd4df8f1413e6181a45e8cd50a16ccedc94e3d84f633c12133",
+      "bytes": 11671,
+      "content_type": "text/rtf"
+    }
+  ]
+}

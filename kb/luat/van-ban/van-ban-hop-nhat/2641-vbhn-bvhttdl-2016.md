@@ -248,7 +248,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số:......./BBGĐNPXK ......., ngày...... tháng...... năm.....
 
-BIÊN BẢN GIÁM ĐỊNH VÀ NIÊM PHONG VĂN HÓA PHẨM XUẤT KHẨU
+BIẤN BẢN GIÁM ĐỊNH VÀ NIẤM PHONG VĂN HỂA PHẨM XUẤT KHẨU
 
 Theo đề nghị của.................. (tên cơ quan, tổ chức, cá nhân đề nghị giám định) về việc.........................................................................................................................
 

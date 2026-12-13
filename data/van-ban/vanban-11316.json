@@ -1,0 +1,82 @@
+{
+  "id": "vanban-11316",
+  "so_ky_hieu": "105/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-12-20",
+  "trich_yeu": "Nghị định thành lập thị trấn Lăng Cô thuộc huyện Phú Lộc, tỉnh Thừa Thiên Huế",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11316&classid=1",
+    "fetched_at": "2026-12-13T19:24:49.716510649Z",
+    "page_sha256": "bcaf74171b6cf57583f4a2bf381b386e596a24e5acd7d0eb7afb82eef25b060b",
+    "files": [
+      {
+        "name": "11581_nd105cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11581_nd105cp.rtf",
+        "path": "raw/vanban/11316/11581_nd105cp.rtf",
+        "sha256": "2d93cedd050441fecb0fae9b1ba7f884f694d34c608cd9425092060d3c559f82",
+        "bytes": 7125,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/105-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _______ |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 105 /2002/NĐ-CP |  | ___________________________________________________ | B. |",
+        "|  |  | Hà Nội, ngày 20 tháng 12 năm 2002 |",
+        "nghị định của chính phủ",
+        "Về việc thành lập thị trấn Lăng Cô",
+        "thuộc huyện Phú Lộc, tỉnh Thừa Thiên Huế",
+        "_____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Thừa Thiên Huế và Bộ trưởng Bộ Nội vụ,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thị trấn Lăng Cô thuộc huyện Phú Lộc, tỉnh Thừa Thiên Huế trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Lộc Hải.",
+        "Thị trấn Lăng Cô có 10.550 ha diện tích tự nhiên (số liệu của ủy ban nhân dân tỉnh Thừa Thiên Huế) và 11.550 nhân khẩu.",
+        "Địa giới hành chính thị trấn Lăng Cô : Đông giáp biển Đông; Tây giáp xã Lộc Tiến; Nam giáp thành phố Đà Nẵng; Bắc giáp xã Lộc Vĩnh và biển Đông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Thừa Thiên Huế, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Thừa Thiên Huế,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Nội vụ, Công an, Quốc phòng,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "các Vụ : ĐP1, TCCB, TH, Phan Văn Khải - đã ký",
+        "- LƯU : NC (5), VT."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

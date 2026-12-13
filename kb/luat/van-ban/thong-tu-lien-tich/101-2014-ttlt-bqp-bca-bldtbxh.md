@@ -34,7 +34,7 @@ fetched_at: 2026-12-13T15:28:57.244439257+00:00
 
 ### Phần mở đầu
 
-BỘ QUỐC PHÒNG - BỘ CÔNG AN BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHÒNG - BỘ CÔNG AN - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BỘ QUỐC PHỀNG - BỘ CỄNG AN BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHỀNG - BỘ CỄNG AN - CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI Số: 101/2014/TTLT-BQP-BCABLĐTBXH Hà Nội, ngày 04 tháng 8 năm 2014
 

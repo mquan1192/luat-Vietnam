@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "4763",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=4763&classid=1",
+  "fetched_at": "2026-12-13T19:30:59.271201220Z",
+  "page_sha256": "4b5fd79aeb2d12feb2e78eb535e47df8428d99bf8900b4fe75b5e28f116c3770",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/04/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/1999/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về việc thành lập các phường, xã thuộc thị xã Tuy Hoà và huyện Sơn Hoà, tỉnh Phú Yên."
+  },
+  "files": [
+    {
+      "name": "4770_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/4770_nd31cp.rtf",
+      "path": "raw/vanban/4763/4770_nd31cp.rtf",
+      "sha256": "a4eb1ca2c9778849db781c31d8e8171ddf50d1d5764d81438a91ec61b1320d3f",
+      "bytes": 10190,
+      "content_type": "text/rtf"
+    }
+  ]
+}

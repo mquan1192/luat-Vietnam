@@ -172,8 +172,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "BỒI THƯỜNG VỀ ĐẤT Ở, ĐẤT KHÁC TRONG THỬA ĐẤT CÓ NHÀ Ở, NHÀ Ở VÀ CÔNG TRÌNH PHỤC VỤ ĐỜI SỐNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "BỒI THƯỜNG VỀ ĐẤT Ở, ĐẤT KHÁC TRONG THỬA ĐẤT Cể NHÀ Ở, NHÀ Ở VÀ CỄNG TRÈNH PHỤC VỤ ĐỜI SỐNG"
+      ]
     },
     {
       "kind": "dieu",

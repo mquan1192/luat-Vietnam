@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11598",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11598&classid=1",
+  "fetched_at": "2026-12-13T19:24:06.101168508Z",
+  "page_sha256": "948b4b81365a3f6d2ff4db0582766aa829f2e819a7c5be658e4ca9ee2b419f82",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định danh mục hàng nguy hiểm, vận chuyển hàng nguy hiểm bằng đường bộ"
+  },
+  "files": [
+    {
+      "name": "11881_nd13cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11881_nd13cp.rtf",
+      "path": "raw/vanban/11598/11881_nd13cp.rtf",
+      "sha256": "1a000ec344dc319d3f7b354d0c20bb06e86d2be3843b5766ce8542f72df171b7",
+      "bytes": 765118,
+      "content_type": "text/rtf"
+    }
+  ]
+}

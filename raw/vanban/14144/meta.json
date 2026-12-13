@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14144",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14144&classid=1",
+  "fetched_at": "2026-12-13T19:23:17.560841420Z",
+  "page_sha256": "2529b1d1e5423be3382a96c7edb44bb87b66acec202d0aff2e3a7833d5c5987a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "20/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính giữa xã Ba Liên, huyện Ba Tơ và xã Phổ Phong, huyện Đức Phổ, tỉnh Quảng Ngãi"
+  },
+  "files": [
+    {
+      "name": "14551_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14551_nd20cp.rtf",
+      "path": "raw/vanban/14144/14551_nd20cp.rtf",
+      "sha256": "edf651a338f75a62bbfdcd73afa542ed682f37bb9f47654fb1a36a3e436a59b5",
+      "bytes": 10245,
+      "content_type": "text/rtf"
+    }
+  ]
+}

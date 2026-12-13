@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3223",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3223&classid=1",
+  "fetched_at": "2026-12-13T19:33:34.366843009Z",
+  "page_sha256": "dd85c34a7093d41e3d3aa6fe19b76d20abb1145a13136e2b315bce9cb8ffcb25",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "61/CP",
+    "Trích yếu": "Nghị định về việc sửa đổi, bổ sung quy định cấp hiệu, phù hiệu và quân hàm của quân nhân chuyên nghiệp"
+  },
+  "files": [
+    {
+      "name": "3223_nd61cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3223_nd61cp.rtf",
+      "path": "raw/vanban/3223/3223_nd61cp.rtf",
+      "sha256": "945a37e67a0b6041b9e741ea20cd149ee7d4e2fd398a906f34b7f56115fc32aa",
+      "bytes": 8352,
+      "content_type": "text/rtf"
+    }
+  ]
+}

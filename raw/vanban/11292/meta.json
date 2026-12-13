@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11292",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11292&classid=1",
+  "fetched_at": "2026-12-13T19:24:58.581292048Z",
+  "page_sha256": "83b586f63f5db1fb10b8bae7ddf4db192391d5f2031403a38a2a5573f4172da2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "101/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra giáo dục"
+  },
+  "files": [
+    {
+      "name": "11557_nd101cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11557_nd101cp.rtf",
+      "path": "raw/vanban/11292/11557_nd101cp.rtf",
+      "sha256": "ff90c130777332c31e2c378fedb036cf288a7a9287113ececfc996f40daf7501",
+      "bytes": 39707,
+      "content_type": "text/rtf"
+    }
+  ]
+}

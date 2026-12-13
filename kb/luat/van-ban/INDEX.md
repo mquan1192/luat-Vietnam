@@ -14,13 +14,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 90 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 1 |
-| [Nghị định](#nghi-dinh) | 2759 |
+| [Nghị định](#nghi-dinh) | 3642 |
 | [Pháp lệnh](#phap-lenh) | 9 |
-| [Quyết định](#quyet-dinh) | 123 |
+| [Quyết định](#quyet-dinh) | 124 |
 | [Thông tư](#thong-tu) | 840 |
 | [Thông tư liên tịch](#thong-tu-lien-tich) | 103 |
 | [Văn bản hợp nhất](#van-ban-hop-nhat) | 631 |
-| [Đính chính](#dinh-chinh) | 2 |
+| [Đính chính](#dinh-chinh) | 3 |
 
 ## 
 
@@ -3543,6 +3543,889 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [70/2010/NĐ-CP](nghi-dinh/70-2010-nd-cp.md) | 22/06/2010 | 10/08/2010 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Năng lượng nguyên tử về Nhà máy điện hạt nhân. |
 | [69/2010/NĐ-CP](nghi-dinh/69-2010-nd-cp.md) | 21/06/2010 | 10/08/2010 | CHÍNH PHỦ | về an toàn sinh học đối với sinh vật biến đổi gen, mẫu vật di truyền và sản phẩm của sinh vật biến đổi gen. |
 | [68/2010/NĐ-CP](nghi-dinh/68-2010-nd-cp.md) | 15/06/2010 | 01/08/2010 | CHÍNH PHỦ | quy định về xử phạt vi phạm pháp luật trong lĩnh vực điện lực. |
+| [89/2006/NĐ-CP](nghi-dinh/89-2006-nd-cp.md) | 30/08/2006 |  | Chính phủ | Nghị định về nhãn hàng hoá |
+| [88/NĐ-CP](nghi-dinh/88-nd-cp-2006.md) | 29/08/2006 |  | Chính phủ | Nghị định về đăng ký kinh doanh |
+| [87/NĐ-CP](nghi-dinh/87-nd-cp-2006.md) | 28/08/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Khoa học và Công nghệ |
+| [86/2006/NĐ-CP](nghi-dinh/86-2006-nd-cp.md) | 21/08/2006 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 132/2005/NĐ-CP ngày 20 tháng 10 năm 2005 của Chính phủ về thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà nước đối với công ty nhà nước |
+| [78/NĐ-CP](nghi-dinh/78-nd-cp-2006.md) | 09/08/2006 |  | Chính phủ | Nghị định quy định về đầu tư trực tiếp ra nước ngoài |
+| [80/NĐ-CP](nghi-dinh/80-nd-cp-2006.md) | 09/08/2006 |  | Chính phủ | Nghị định về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ môi trường |
+| [77/NĐ-CP](nghi-dinh/77-nd-cp-2006.md) | 03/08/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Y tế |
+| [75/NĐ-CP](nghi-dinh/75-nd-cp-2006.md) | 02/08/2006 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục |
+| [71/NĐ-CP](nghi-dinh/71-nd-cp-2006.md) | 25/07/2006 |  | Chính phủ | Nghị định về quản lý cảng biển và luồng hàng hải |
+| [72/NĐ-CP](nghi-dinh/72-nd-cp-2006.md) | 25/07/2006 |  | Chính phủ | Nghị định Quy định chi tiết Luật Thương mại về Văn phòng đại diện, Chi nhánh của thương nhân nước ngoài tại Việt Nam |
+| [70/NĐ-CP](nghi-dinh/70-nd-cp-2006.md) | 24/07/2006 |  | Chính phủ | Nghị định quy định việc quản lý tang vật, phương tiện bị tạm giữ theo thủ tục hành chính |
+| [69/NĐ-CP](nghi-dinh/69-nd-cp-2006.md) | 21/07/2006 |  | Chính phủ | Nghị định Sửa đổi, bổ sung một số điều của Nghị định số 68/2002/NĐ-CP ngày 10 tháng 7 năm 2002 của Chính phủ quy định chi tiết thi hành một số điều của Luật Hôn nhân và gia đình về quan hệ hôn nhân và gia đình có yếu tố nước ngoài |
+| [68/NĐ-CP](nghi-dinh/68-nd-cp-2006.md) | 18/07/2006 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thực hành tiết kiệm, chống lãng phí |
+| [67/2006/NĐ-CP](nghi-dinh/67-2006-nd-cp.md) | 11/07/2006 |  | Chính phủ | Nghị định hướng dẫn việc áp dụng Luật Phá sản đối với doanh nghiệp đặc biệt và tổ chức, hoạt động của Tổ quản lý, thanh lý tài sản |
+| [63/NĐ-CP](nghi-dinh/63-nd-cp-2006.md) | 23/06/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động thanh tra Công an nhân dân |
+| [64/NĐ-CP](nghi-dinh/64-nd-cp-2006.md) | 23/06/2006 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính xã, phường của thị xã Hà Giang và huyện Vị Xuyên, tỉnh Hà Giang |
+| [62/2006/NĐ-CP](nghi-dinh/62-2006-nd-cp.md) | 21/06/2006 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực hàng hải |
+| [61/2006/NĐ-CP](nghi-dinh/61-2006-nd-cp.md) | 20/06/2006 |  | Chính phủ | Nghị định về chính sách đối với nhà giáo, cán bộ quản lý giáo dục công tác ở trường chuyên biệt, ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn |
+| [60/NĐ-CP](nghi-dinh/60-nd-cp-2006.md) | 19/06/2006 |  | Chính phủ | Nghị định Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường thuộc thị xã Tân An, tỉnh Long An |
+| [58/NĐ-CP](nghi-dinh/58-nd-cp-2006.md) | 12/06/2006 |  | Chính phủ | Nghị định Về việc điều chỉnh địa giới hành chính một số xã, phường, huyện; thành lập xã; mở rộng thị trấn thuộc các huyện: Yên Hưng, Tiên Yên, Đầm Hà, Hải Hà, thị xã Uông Bí và thành phố Hạ Long, tỉnh Quảng Ninh |
+| [59/NĐ-CP](nghi-dinh/59-nd-cp-2006.md) | 12/06/2006 |  | Chính phủ | Nghị định Quy định chi tiết Luật Thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện |
+| [57/NĐ-CP](nghi-dinh/57-nd-cp-2006.md) | 09/06/2006 |  | Chính phủ | Nghị định Về thương mại điện tử |
+| [56/2006/NĐ-CP](nghi-dinh/56-2006-nd-cp.md) | 06/06/2006 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong hoạt động văn hoá - thông tin |
+| [55/2006/NĐ-CP](nghi-dinh/55-2006-nd-cp.md) | 31/05/2006 |  | Chính phủ | Nghị định Quy định về tổ chức, nhiệm vụ, quyền hạn,trang thiết bị, trang phục, phù hiệu và công cụ hỗ trợ của lực lượng bảo vệ trên tàu hoả |
+| [54/2006/NĐ-CP](nghi-dinh/54-2006-nd-cp.md) | 26/05/2006 |  | Chính phủ | Nghị định Hướng dẫn thi hành một số điều của Pháp lệnh Ưu đãi người có công với cách mạng |
+| [53/2006/NĐ-CP](nghi-dinh/53-2006-nd-cp.md) | 25/05/2006 |  | Chính phủ | Nghị định về chính sách khuyến khích phát triển các cơ sở cung ứng dịch vụ ngoài công lập |
+| [50/2006/NĐ-CP](nghi-dinh/50-2006-nd-cp.md) | 19/05/2006 |  | Chính phủ | Nghị định Quy định mẫu Huân chương, Huy chương, Huy hiệu, Bằng Huân chương, Bằng Huy chương, Cờ Thi đua, Bằng khen, Giấy khen |
+| [51/2006/NĐ-CP](nghi-dinh/51-2006-nd-cp.md) | 19/05/2006 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ |
+| [49/2006/NĐ-CP](nghi-dinh/49-2006-nd-cp.md) | 18/05/2006 |  | Chính phủ | Nghị định về đăng ký và mua, bán tàu biển |
+| [48/2006/NĐ-CP](nghi-dinh/48-2006-nd-cp.md) | 17/05/2006 |  | Chính phủ | Nghị định về Học viện Chính trị quốc gia Hồ Chí Minh |
+| [46/2006/NĐ-CP](nghi-dinh/46-2006-nd-cp.md) | 16/05/2006 |  | Chính phủ | Nghị định về xử lý hàng hóa do người vận chuyển lưu giữ tại cảng biển Việt Nam |
+| [47/2006/NĐ-CP](nghi-dinh/47-2006-nd-cp.md) | 16/05/2006 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Ea Súp, Ea H'Leo, KRông Búk và Cư M'Ga, tỉnh Đắk Lắk |
+| [45/2006/NĐ-CP](nghi-dinh/45-2006-nd-cp.md) | 28/04/2006 |  | Chính phủ | Nghị định ban hành Điều lệ quản lý và sử dụng Quỹ Đền ơn đáp nghĩa |
+| [43/2006/NĐ-CP](nghi-dinh/43-2006-nd-cp.md) | 25/04/2006 |  | Chính phủ | Nghị định quy định quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính đối với đơn vị sự nghiệp công lập |
+| [44/2006/NĐ-CP](nghi-dinh/44-2006-nd-cp.md) | 25/04/2006 |  | Chính phủ | Nghị định về việc xử phạt vi phạm hành chính trong lĩnh vực giao thông vận tải đường sắt |
+| [40/2006/NĐ-CP](nghi-dinh/40-2006-nd-cp.md) | 21/04/2006 |  | Chính phủ | Nghị định về việc thành lập thị trấn Nhồi thuộc huyện Đông Sơn, tỉnh Thanh Hoá |
+| [41/2006/NĐ-CP](nghi-dinh/41-2006-nd-cp.md) | 21/04/2006 |  | Chính phủ | Nghị định về việc thành lập thị trấn Hoàng Mai thuộc huyện Quỳnh Lưu, tỉnh Nghệ An |
+| [36/2006/NĐ-CP](nghi-dinh/36-2006-nd-cp.md) | 03/04/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Dân số, Gia đình và Trẻ em |
+| [33/2006/NĐ-CP](nghi-dinh/33-2006-nd-cp.md) | 31/03/2006 |  | Chính phủ | Nghị định về bãi bỏ Nghị định số 19/1998/NĐ-CP ngày 26 tháng 3 năm 1998 của Chính phủ về việc thành lập xã Giao Hưng thuộc huyện Giao Thuỷ, tỉnh Nam Định |
+| [35/2006/NĐ-CP](nghi-dinh/35-2006-nd-cp.md) | 31/03/2006 |  | Chính phủ | Nghị định về quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại |
+| [32/2006/NĐ-CP](nghi-dinh/32-2006-nd-cp.md) | 30/03/2006 |  | Chính phủ | Nghị định về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm |
+| [30/2006/NĐ-CP](nghi-dinh/30-2006-nd-cp.md) | 29/03/2006 |  | Chính phủ | Nghị định về thống kê khoa học và công nghệ |
+| [28/2006/NĐ-CP](nghi-dinh/28-2006-nd-cp.md) | 22/03/2006 |  | Chính phủ | Nghị định về việc điều chỉnh nhân khẩu một số xã thuộc các huyện Sa Thầy, Đắk Hà và thị xã Kon Tum; điều chỉnh địa giới hành chính xã Sa Nhơn, thành lập xã Hơ Moong... |
+| [26/2006/NĐ-CP](nghi-dinh/26-2006-nd-cp.md) | 21/03/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra quốc phòng |
+| [27/2006/NĐ-CP](nghi-dinh/27-2006-nd-cp.md) | 21/03/2006 |  | Chính phủ | Nghị định về việc thành lập xã thuộc huyện Mường Nhé, tỉnh Điện Biên |
+| [24/2006/NĐ-CP24](nghi-dinh/24-2006-nd-cp24.md) | 06/03/2006 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh Phí và Lệ phí |
+| [23/2006/NĐ-CP](nghi-dinh/23-2006-nd-cp.md) | 03/03/2006 |  | Chính phủ | Nghị định về thi hành Luật Bảo vệ và phát triển rừng |
+| [22/2006/NĐ-CP](nghi-dinh/22-2006-nd-cp.md) | 28/02/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của chi nhánh ngân hàng nước ngoài, ngân hàng liên doanh, ngân hàng100% vốn nước ngoài, văn phòng đại diện tổ chức tín dụng nước ngoài tại Việt Nam |
+| [21/2006/NĐ-CP](nghi-dinh/21-2006-nd-cp.md) | 27/02/2006 |  | Chính phủ | Nghị định về việc kinh doanh và sử dụng các sản phẩm dinh dưỡng cho trẻ nhỏ |
+| [20/2006/NĐ-CP](nghi-dinh/20-2006-nd-cp.md) | 20/02/2006 |  | Chính phủ | Nghị định quy định chi tiết Luật Thương mại về kinh doanh dịch vụ giám định thương mại |
+| [18/2006/NĐ-CP](nghi-dinh/18-2006-nd-cp.md) | 10/02/2006 |  | Chính phủ | Nghị định về xử lý tài sản chìm đắm ở biển |
+| [17/2006/NĐ-CP](nghi-dinh/17-2006-nd-cp.md) | 27/01/2006 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của các Nghị định hướng dẫn thi hành Luật đất đai và Nghị định số 187/2004/NĐ-CP về việc chuyển công ty nhà nước thành công ty cổ phần |
+| [14/2006/NĐ-CP](nghi-dinh/14-2006-nd-cp.md) | 25/01/2006 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính một số xã, thị trấn thuộc huyện Na Hang, tỉnh Tuyên Quang |
+| [15/2006/NĐ-CP](nghi-dinh/15-2006-nd-cp.md) | 25/01/2006 |  | Chính phủ | Nghị định thành lập thành phố Bắc Ninh thuộc tỉnh Bắc Ninh |
+| [16/2006/NĐ-CP](nghi-dinh/16-2006-nd-cp.md) | 25/01/2006 |  | Chính phủ | Nghị định quy định về việc khôi phục danh dự, đền bù, trợ cấp cho cơ quan, tổ chức, cá nhân bị thiệt hại do tham gia bảo vệ an ninh quốc gia |
+| [13/2006/NĐ-CP](nghi-dinh/13-2006-nd-cp.md) | 24/01/2006 |  | Chính phủ | Nghị định về xác định giá trị quyền sử dụng đất để tính vào giá trị tài sản của các tổ chức được Nhà nước giao đất không thu tiền sử dụng đất |
+| [11/2006/NĐ-CP](nghi-dinh/11-2006-nd-cp.md) | 18/01/2006 |  | Chính phủ | Nghị định ban hành Quy chế hoạt động văn hoá và kinh doanh dịch vụ văn hoá công cộng |
+| [10/2006/NĐ-CP](nghi-dinh/10-2006-nd-cp.md) | 17/01/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra công tác dân tộc |
+| [08/2006/NĐ-CP](nghi-dinh/08-2006-nd-cp.md) | 16/01/2006 |  | Chính phủ | Nghị định quy định chi tiết một số điều của Pháp lệnh Phòng, chống lụt, bão đã được sửa đổi, bổ sung ngày 24 tháng 8 năm 2000 |
+| [09/2006/NĐ-CP](nghi-dinh/09-2006-nd-cp.md) | 16/01/2006 |  | Chính phủ | Nghị định quy định về phòng cháy và chữa cháy rừng |
+| [07/2006/NĐ-CP](nghi-dinh/07-2006-nd-cp.md) | 10/01/2006 |  | Chính phủ | Nghị định về chế độ tài chính của Ngân hàng Nhà nước Việt Nam |
+| [04/2006/NĐ-CP](nghi-dinh/04-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Hội đồng xử lý vụ việc chống bán phá giá, chống trợ cấp và tự vệ |
+| [05/2006/NĐ-CP](nghi-dinh/05-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Hội đồng cạnh tranh |
+| [06/2006/NĐ-CP](nghi-dinh/06-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Quản lý cạnh tranh |
+| [03/2005/ND-CP](nghi-dinh/03-2005-nd-cp-vanban-15100.md) | 06/01/2006 |  | Chính phủ | Nghị định quy định mức lương tối thiểu đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
+| [02/2006/ND-CP](nghi-dinh/02-2006-nd-cp.md) | 05/01/2006 |  | Chính phủ | Nghị định ban hành Quy chế khu đô thị mới |
+| [01/2005/ND-CP](nghi-dinh/01-2005-nd-cp-vanban-15093.md) | 04/01/2006 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây |
+| [159/2005/NĐ-CP](nghi-dinh/159-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định phân loại đơn vị hành chính xã, phường, thị trấn |
+| [160/2005/NĐ-CP](nghi-dinh/160-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khoáng sản và Luật sửa đổi, bổ sung một số điều của Luật Khoáng sản |
+| [161/2005/NĐ-CP](nghi-dinh/161-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ban bành văn bản quy phạm pháp luật và Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật |
+| [157/2005/NĐ-CP](nghi-dinh/157-2005-nd-cp.md) | 23/12/2005 |  | Chính phủ | Nghị định quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài |
+| [152/2005/NĐ-CP](nghi-dinh/152-2005-nd-cp.md) | 15/12/2005 |  | Chính phủ | Nghị định quy định về xử lý vi phạm hành chính trong lĩnh vực giao thông đường bộ |
+| [153/2005/NĐ-CP](nghi-dinh/153-2005-nd-cp.md) | 15/12/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Nông nghiệp và Phát triển nông thôn |
+| [154/2005/NĐ-CP](nghi-dinh/154-2005-nd-cp.md) | 15/12/2005 |  | Chính phủ | Nghị định quy định chi tiết một số điều của Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát hải quan |
+| [155/2005/NĐ-CP](nghi-dinh/155-2005-nd-cp.md) | 15/12/2005 |  | Chính phủ | Nghị định quy định về việc xác định trị giá hải quan đối với hàng hoá xuất khẩu, nhập khẩu |
+| [156/2005/NĐ-CP](nghi-dinh/156-2005-nd-cp.md) | 15/12/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung các Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt và Luật thuế giá trị gia tăng |
+| [149/2005/NĐ-CP](nghi-dinh/149-2005-nd-cp.md) | 14/12/2005 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật Thuế xuất khẩu, Thuế nhập khẩu |
+| [147/2005/NĐ-CP](nghi-dinh/147-2005-nd-cp.md) | 30/11/2005 |  | Chính phủ | Nghị định quy định về mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [148/2005/NĐ-CP](nghi-dinh/148-2005-nd-cp.md) | 30/11/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Kế hoạch và Đầu tư |
+| [146/2005/NĐ-CP](nghi-dinh/146-2005-nd-cp.md) | 23/11/2005 |  | Chính phủ | Nghị định về chế độ tài chính đối với các tổ chức tín dụng |
+| [145/2005/NĐ-CP](nghi-dinh/145-2005-nd-cp.md) | 21/11/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 63/2001/NĐ-CP ngày 14 tháng 9 năm 2001 của Chính phủ về chuyển đổi doanh nghiệp nhà nước, doanh nghiệp của tổ chức chính trị, tổ chức chính trị - xã hội thành công ty trách nhiệm hữu hạn một thành viên |
+| [144/2005/NĐ-CP](nghi-dinh/144-2005-nd-cp.md) | 16/11/2005 |  | Chính phủ | Nghị định quy định về công tác phối hợp giữa các cơ quan hành chính nhà nước trong xây dựng và kiểm tra việc thực hiện chính sách, chiến lược, quy hoạch, kế hoạch |
+| [143/2005/NĐ-CP](nghi-dinh/143-2005-nd-cp.md) | 15/11/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập xã, thị trấn thuộc huyện Vĩnh Thạnh, mở rộng thị trấn Phú Phong thuộc huyện Tây Sơn và mở rộng thành phố Quy Nhơn, tỉnh Bình Định |
+| [142/2005/NĐ-CP](nghi-dinh/142-2005-nd-cp.md) | 14/11/2005 |  | Chính phủ | Nghị định thu tiền thuê đất, thuê mặt nước |
+| [139/2005/NĐ-CP](nghi-dinh/139-2005-nd-cp.md) | 11/11/2005 |  | Chính phủ | Nghị định Ban hành Hợp đồng mẫu của Hợp đồng chia sản phẩm dầu khí |
+| [140/2005/NĐ-CP](nghi-dinh/140-2005-nd-cp.md) | 11/11/2005 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khai thác và bảo vệ công trình thuỷ lợi |
+| [141/CP](nghi-dinh/141-cp-2005.md) | 11/11/2005 |  | Chính phủ | Nghị định về quản lý lao động Việt Nam làm việc ở nước ngoài |
+| [137/2005/NĐ-CP](nghi-dinh/137-2005-nd-cp.md) | 09/11/2005 |  | Chính phủ | Nghị định về phí bảo vệ môi trường đối với khai thác khoáng sản |
+| [138/2005/NĐ-CP](nghi-dinh/138-2005-nd-cp.md) | 09/11/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra văn hoá - thông tin |
+| [135/2005/NĐ-CP](nghi-dinh/135-2005-nd-cp.md) | 08/11/2005 |  | Chính phủ | Nghị định giao khoán đất nông nghiệp, đất rừng sản xuất và đất có mặt nước nuôi trồng thuỷ sản trong các nông trường quốc doanh, lâm trường quốc doanh |
+| [136/2005/NĐ-CP](nghi-dinh/136-2005-nd-cp.md) | 08/11/2005 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương |
+| [134/2005/NĐ-CP](nghi-dinh/134-2005-nd-cp.md) | 01/11/2005 |  | Chính phủ | Nghị định ban hành Quy chế quản lý vay và trả nợ nước ngoài |
+| [133/2005/NĐ-CP](nghi-dinh/133-2005-nd-cp.md) | 31/10/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 về kiểm toán độc lập |
+| [132/2005/NĐ-CP](nghi-dinh/132-2005-nd-cp.md) | 20/10/2005 |  | Chính phủ | Nghị định thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà nước đối với công ty nhà nước |
+| [131/2005/NĐ-CP](nghi-dinh/131-2005-nd-cp.md) | 18/10/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 63/1998/NĐ-CP ngày 17 tháng 8 năm 1998 của Chính phủ về quản lý ngoại hối |
+| [129/2005/NĐ-CP](nghi-dinh/129-2005-nd-cp.md) | 17/10/2005 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thú y |
+| [130/2005/NĐ-CP](nghi-dinh/130-2005-nd-cp.md) | 17/10/2005 |  | Chính phủ | Nghị định quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước |
+| [128/2005/NĐ-CP](nghi-dinh/128-2005-nd-cp.md) | 11/10/2005 |  | Chính phủ | Nghị định quy định về xử lý vi phạm hành chính trong lĩnh vực thuỷ sản |
+| [124/2005/NĐ-CP](nghi-dinh/124-2005-nd-cp.md) | 06/10/2005 |  | Chính phủ | Nghị định quy định về biên lai thu tiền phạt và quản lý, sử dụng tiền nộp phạt vi phạm hành chính |
+| [123/2005/NĐ-CP](nghi-dinh/123-2005-nd-cp.md) | 05/10/2005 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy |
+| [120/2005/NĐ-CP](nghi-dinh/120-2005-nd-cp.md) | 30/09/2005 |  | Chính phủ | Nghị định quy định về xử lý vi phạm pháp luật trong lĩnh vực cạnh tranh |
+| [121/2005/NĐ-CP](nghi-dinh/121-2005-nd-cp.md) | 30/09/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, Khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, Khen thưởng |
+| [119/2005/NĐ-CP](nghi-dinh/119-2005-nd-cp.md) | 27/09/2005 |  | Chính phủ | Nghị định điều chỉnh trợ cấp đối với cán bộ xã đã nghỉ việc theo Quyết định số 130-CP ngày 20 tháng 6 năm 1975 của Hội đồng Chính phủ, Quyết định số 111-HĐBT ngày 13 tháng 10 năm 1981 của Hội đồng Bộ trưởng |
+| [117/2005/NĐ-CP](nghi-dinh/117-2005-nd-cp.md) | 15/09/2005 |  | Chính phủ | Nghị định điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội |
+| [118/2005/NĐ-CP](nghi-dinh/118-2005-nd-cp.md) | 15/09/2005 |  | Chính phủ | Nghị định điều chỉnh mức lương tối thiểu chung |
+| [113/2005/NĐ-CP](nghi-dinh/113-2005-nd-cp.md) | 05/09/2005 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Đàm Dơi, Trần Văn Thời, Thới Bình và Năm Căn, tỉnh Cà Mau |
+| [114/2005/NĐ-CP](nghi-dinh/114-2005-nd-cp.md) | 05/09/2005 |  | Chính phủ | Nghị định thành lập thị xã La Gi, tỉnh Bình Thuận |
+| [115/2005/NĐ-CP](nghi-dinh/115-2005-nd-cp.md) | 05/09/2005 |  | Chính phủ | Nghị định quy định cơ chế tự chủ, tự chịu trách nhiệm của tổ chức khoa học và công nghệ công lập |
+| [111/2005/NĐ-CP](nghi-dinh/111-2005-nd-cp.md) | 26/08/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xuất bản |
+| [112/2005/NĐ-CP](nghi-dinh/112-2005-nd-cp.md) | 26/08/2005 |  | Chính phủ | Nghị định thành lập thành phố Quảng Ngãi thuộc tỉnh Quảng Ngãi |
+| [109/2005/NĐ-CP](nghi-dinh/109-2005-nd-cp.md) | 24/08/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 89/1999/NĐ-CP ngày 01 tháng 9 năm 1999 của Chính phủ về bảo hiểm tiền gửi |
+| [110/2005/NĐ-CP](nghi-dinh/110-2005-nd-cp.md) | 24/08/2005 |  | Chính phủ | Nghị định quản lý hoạt động bán hàng đa cấp |
+| [108/2005/NĐ-CP](nghi-dinh/108-2005-nd-cp.md) | 19/08/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 51/CP ngày 10 tháng 5 năm 1997 của Chính phủ về đăng ký và quản lý hộ khẩu |
+| [105/2005/NĐ-CP](nghi-dinh/105-2005-nd-cp.md) | 17/08/2005 |  | Chính phủ | Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực |
+| [106/2005/NĐ-CP](nghi-dinh/106-2005-nd-cp.md) | 17/08/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực về bảo vệ an toàn công trình lưới điện cao áp |
+| [107/2005/NĐ-CP](nghi-dinh/107-2005-nd-cp.md) | 17/08/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra thuỷ sản |
+| [103/2005/NĐ-CP](nghi-dinh/103-2005-nd-cp.md) | 09/08/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính và thành lập thị trấn Cửa Việt thuộc huyện Gio Linh, tỉnh Quảng Trị |
+| [104/2005/NĐ-CP](nghi-dinh/104-2005-nd-cp.md) | 09/08/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Hà Giang và huyện Mèo Vạc, tỉnh Hà Giang |
+| [102/2005/NĐ-CP](nghi-dinh/102-2005-nd-cp.md) | 05/08/2005 |  | Chính phủ | Nghị định thành lập phường, xã thuộc quận Thanh Khê và huyện Hoà Vang; thành lập quận Cẩm Lệ, thành phố Đà Nẵng |
+| [100/2005/NĐ-CP](nghi-dinh/100-2005-nd-cp.md) | 03/08/2005 |  | Chính phủ | Nghị định về thực hiện Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá huỷ vũ khí hoá học |
+| [101/2005/NĐ-CP](nghi-dinh/101-2005-nd-cp.md) | 03/08/2005 |  | Chính phủ | Nghị định về thẩm định giá |
+| [82/2005/NĐ-CP](nghi-dinh/82-2005-nd-cp.md) | 27/06/2005 |  | Chính phủ | Nghị định thành lập thị xã Gia Nghĩa; thành lập các phường, xã thuộc thị xã Gia Nghĩa và đổi tên huyện Đắk Nông thành huyện Đắk Glong, tỉnh Đắk Nông |
+| [83/2005/NĐ-CP](nghi-dinh/83-2005-nd-cp.md) | 27/06/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính huyện Tân thành và thị xã Bà Rịa; điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Bà Rịa, tỉnh Bà Rịa - Vũng Tàu |
+| [80/2005/NĐ-CP](nghi-dinh/80-2005-nd-cp.md) | 22/06/2005 |  | Chính phủ | Nghị định về giao, bán, kinh doanh, cho thuê công ty nhà nước |
+| [81/2005/NĐ-CP](nghi-dinh/81-2005-nd-cp.md) | 22/06/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Tài chính |
+| [79/2005/NĐ-CP](nghi-dinh/79-2005-nd-cp.md) | 16/06/2005 |  | Chính phủ | Nghị định quy định về điều kiện đăng ký và hoạt động của đại lý làm thủ tục hải quan |
+| [78/2005/NĐ-CP](nghi-dinh/78-2005-nd-cp.md) | 10/06/2005 |  | Chính phủ | Nghị định quy định về tổ chức, nhiệm vụ, quyền hạn và sắc phục của lực lượng chuyên trách quản lý đê điều |
+| [76/2005/NĐ-CP](nghi-dinh/76-2005-nd-cp.md) | 09/06/2005 |  | Chính phủ | Nghị định thành lập xã thuộc huyện đắk Tô và thành lập huyện Tu Mơ Rông, tỉnh Kon Tum |
+| [77/2005/NĐ-CP](nghi-dinh/77-2005-nd-cp.md) | 09/06/2005 |  | Chính phủ | Nghị định ban hành Mẫu hướng dẫn xây dựng Điều lệ hợp tác xã |
+| [74/2005/NĐ-CP](nghi-dinh/74-2005-nd-cp.md) | 07/06/2005 |  | Chính phủ | Nghị định về phòng, chống rửa tiền |
+| [75/2005/NĐ-CP](nghi-dinh/75-2005-nd-cp.md) | 07/06/2005 |  | Chính phủ | Nghị định thành lập thành phố Bắc Giang thuộc tỉnh Bắc Giang |
+| [70/2005/NĐ-CP](nghi-dinh/70-2005-nd-cp.md) | 06/06/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính thành lập xã, đổi tên xã thuộc các huyện Đắk R'Lấp, Đắk Song, Đắk Mil và Krông Nô, tỉnh Đắk Nông |
+| [71/2005/NĐ-CP](nghi-dinh/71-2005-nd-cp.md) | 06/06/2005 |  | Chính phủ | Nghị định về quản lý đầu tư xây dựng công trình đặc thù |
+| [72/2005/NĐ-CP](nghi-dinh/72-2005-nd-cp.md) | 06/06/2005 |  | Chính phủ | Nghị định thành lập xã, thị trấn thuộc các huyện Điện Biên và Điện Biên Đông, tỉnh Điện Biên |
+| [73/2005/NĐ-CP](nghi-dinh/73-2005-nd-cp.md) | 06/06/2005 |  | Chính phủ | Nghị định về đào tạo cán bộ cho Quân đội nhân dân Việt Nam tại các trường ngoài quân đội |
+| [69/2005/NĐ-CP](nghi-dinh/69-2005-nd-cp.md) | 26/05/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 48/2001/NĐ-CP ngày 13 tháng 8 năm 2001 của Chính phủ về tổ chức và hoạt động của Quỹ tín dụng nhân dân |
+| [68/2005/NĐ-CP](nghi-dinh/68-2005-nd-cp.md) | 20/05/2005 |  | Chính phủ | Nghị định về an toàn hoá chất |
+| [65/2005/NĐ-CP](nghi-dinh/65-2005-nd-cp.md) | 19/05/2005 |  | Chính phủ | Nghị định Quy định về việc sửa đổi, bổ sung một số điều của Nghị định số 16/2001/NĐ-CP ngày 02 tháng 5 năm 2001 của Chính phủ về tổ chức và hoạt động của Công ty cho thuê tài chính |
+| [66/2005/NĐ-CP](nghi-dinh/66-2005-nd-cp.md) | 19/05/2005 |  | Chính phủ | Nghị định về đảo bảo an toàn cho người và tàu cá hoạt động thuỷ sản |
+| [67/2005/NĐ-CP](nghi-dinh/67-2005-nd-cp.md) | 19/05/2005 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Giám định tư pháp |
+| [60/2005/NĐ-CP](nghi-dinh/60-2005-nd-cp.md) | 16/05/2005 |  | Chính phủ | Nghị định thành lập xã, thị trấn thuộc các huyện Chơn Thành, Bình Long, Lộc Ninh, Bù Đăng và Bù Đốp, tỉnh Bình Phước |
+| [61/2005/NĐ-CP](nghi-dinh/61-2005-nd-cp.md) | 16/05/2005 |  | Chính phủ | Nghị định thành lập thị trấn thuộc các huyện Quỳnh Phụ, Hưng Hà và chia xã Bình Lăng thuộc huyện Hưng Hà, tỉnh Thái Bình |
+| [62/2005/NĐ-CP](nghi-dinh/62-2005-nd-cp.md) | 16/05/2005 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Tuy Hoà, Sông Cầu và chia huyện Tuy Hoà thành huyện Đông Hoà và huyện Tây Hoà, tỉnh Phú Yên |
+| [63/2005/NĐ-CP](nghi-dinh/63-2005-nd-cp.md) | 16/05/2005 |  | Chính phủ | Nghị định Ban hành Điều lệ Bảo hiểm Y tế |
+| [64/2005/NĐ-CP](nghi-dinh/64-2005-nd-cp.md) | 16/05/2005 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực quản lý vật liệu nổ công nghiệp |
+| [59/2005/NĐ-CP](nghi-dinh/59-2005-nd-cp.md) | 04/05/2005 |  | Chính phủ | Nghị định về điều kiện sản xuất, kinh doanh một số ngành nghề thuỷ sản |
+| [58/2005/NĐ-CP](nghi-dinh/58-2005-nd-cp.md) | 28/04/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính phường, xã và thành lập phường thuộc thị xã Ninh Bình, tỉnh Ninh Bình |
+| [57/2005/NĐ-CP](nghi-dinh/57-2005-nd-cp.md) | 27/04/2005 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng |
+| [56/2005/NĐ-CP](nghi-dinh/56-2005-nd-cp.md) | 26/04/2005 |  | Chính phủ | Nghị định về khuyến nông, khuyến ngư |
+| [55/2005/NĐ-CP](nghi-dinh/55-2005-nd-cp.md) | 25/04/2005 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thanh tra Chính phủ |
+| [53/2005/NĐ-CP](nghi-dinh/53-2005-nd-cp.md) | 19/04/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khiếu nại, tố cáo và Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo |
+| [54/2005/NĐ-CP](nghi-dinh/54-2005-nd-cp.md) | 19/04/2005 |  | Chính phủ | Nghị định về chế độ thôi việc, chế độ bồi dưỡng chi phí đào tạo đối với cán bộ, công chức |
+| [52/2005/NĐ-CP](nghi-dinh/52-2005-nd-cp.md) | 12/04/2005 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính để thành lập phường, xã, thị trấn thuộc thành phố Long Xuyên và các huyện Tịnh Biên, An Phú, Thoại Sơn, Tân Châu, tỉnh An Giang |
+| [49/2005/NĐ-CP](nghi-dinh/49-2005-nd-cp.md) | 11/04/2005 |  | Chính phủ | Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực giáo dục |
+| [50/2005/NĐ-CP](nghi-dinh/50-2005-nd-cp.md) | 11/04/2005 |  | Chính phủ | Nghị định về cơ quan quản lý thi hành án dân sự, cơ quan thi hành án dân sự và cán bộ, công chức làm công tác thi hành án dân sự |
+| [51/2005/NĐ-CP](nghi-dinh/51-2005-nd-cp.md) | 11/04/2005 |  | Chính phủ | Nghị định Quy định về nguồn tài chính và quản lý, sử dụng nguồn tài chính cho quản lý, bảo trì đường thuỷ nội địa |
+| [47/2005/NĐ-CP](nghi-dinh/47-2005-nd-cp.md) | 08/04/2005 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực giống vật nuôi |
+| [48/2005/NĐ-CP](nghi-dinh/48-2005-nd-cp.md) | 08/04/2005 |  | Chính phủ | Nghị định về giảm thuế suất thuế nhập khẩu một số mặt hàng để thực hiện thoả thuận giữa Việt Nam và Thái Lan liên quan đến việc Việt Nam hoãn thực hiện Hiệp định CEPT của các nước ASEAN đối với một số mặt hàng phụ tùng, linh kiện xe máy và xe ô tô tải nhẹ nguyên chiếc |
+| [46/2005/NĐ-CP](nghi-dinh/46-2005-nd-cp.md) | 06/04/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Xây dựng |
+| [43/2005/NĐ-CP](nghi-dinh/43-2005-nd-cp.md) | 05/04/2005 |  | Chính phủ | Nghị định quy định việc đưa người nghiện ma tuý, người bán dâm không có nơi cư trú nhất định vào lưu trú tạm thời tại cơ sở chữa bệnh |
+| [44/2005/NĐ-CP](nghi-dinh/44-2005-nd-cp.md) | 05/04/2005 |  | Chính phủ | Nghị định quy định nhóm chức vụ chuẩn và cấp bậc quân hàm cao nhất tương ứng của sĩ quan Quân đội nhân dân Việt Nam |
+| [42/2005/NĐ-CP](nghi-dinh/42-2005-nd-cp.md) | 29/03/2005 |  | Chính phủ | Nghị định quy định việc phát hành Công trái xây dựng Tổ quốc năm 2005 - Công trái giáo dục |
+| [41/2005/NĐ-CP](nghi-dinh/41-2005-nd-cp.md) | 25/03/2005 |  | Chính phủ | Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thanh tra |
+| [39/2005/NĐ-CP](nghi-dinh/39-2005-nd-cp.md) | 23/03/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thành phố Vinh và các huyện Tân Kỳ, Quế Phong, tỉnh Nghệ An |
+| [40/2005/NĐ-CP](nghi-dinh/40-2005-nd-cp.md) | 23/03/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Krông ân, Ea Kar, Krông Năng, tỉnh Đắk Lắk |
+| [37/2005/NĐ-CP](nghi-dinh/37-2005-nd-cp.md) | 18/03/2005 |  | Chính phủ | Nghị định quy định thủ tục áp dụng các biện pháp cưỡng chế thi hành quyết định xử phạt vi phạm hành chính |
+| [38/2005/NĐ-CP](nghi-dinh/38-2005-nd-cp.md) | 18/03/2005 |  | Chính phủ | Nghị định Quy định một số biện pháp bảo đảm trật tự công cộng |
+| [34/2005/NĐ-CP](nghi-dinh/34-2005-nd-cp.md) | 17/03/2005 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước |
+| [35/2005/NĐ-CP](nghi-dinh/35-2005-nd-cp.md) | 17/03/2005 |  | Chính phủ | Nghị định xử lý kỷ luật cán bộ, công chức |
+| [36/2005/NĐ-CP](nghi-dinh/36-2005-nd-cp.md) | 17/03/2005 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của luật Bảo vệ, chăm sóc và giáo dục trẻ em |
+| [33/2005/NĐ-CP](nghi-dinh/33-2005-nd-cp.md) | 15/03/2005 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh thú y |
+| [32/2005/NĐ-CP](nghi-dinh/32-2005-nd-cp.md) | 14/03/2005 |  | Chính phủ | Nghị định về quy chế cửa khẩu biên giới đất liền |
+| [30/2005/NĐ-CP](nghi-dinh/30-2005-nd-cp.md) | 11/03/2005 |  | Chính phủ | Nghị định xử phạt vi phạm hành chính trong hoạt động đo đạc và bản đồ |
+| [31/2005/NĐ-CP](nghi-dinh/31-2005-nd-cp.md) | 11/03/2005 |  | Chính phủ | Nghị định về sản xuất và cung ứng sản phẩm, dịch vụ công ích |
+| [29/2005/NĐ-CP](nghi-dinh/29-2005-nd-cp.md) | 10/03/2005 |  | Chính phủ | Nghị định Quy định danh mục hàng hoá nguy hiểm và việc vận tải hàng hoá nguy hiểm trên đường thuỷ nội địa |
+| [28/2005/NĐ-CP](nghi-dinh/28-2005-nd-cp.md) | 09/03/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt Nam |
+| [27/2005/NĐ-CP](nghi-dinh/27-2005-nd-cp.md) | 08/03/2005 |  | Chính phủ | Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuỷ sản |
+| [23/2005/NĐ-CP](nghi-dinh/23-2005-nd-cp.md) | 02/03/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, mở rộng thị trấn Chúc Sơn, huyện Chương Mỹ, tỉnh Hà Tây |
+| [24/2005/NĐ-CP](nghi-dinh/24-2005-nd-cp.md) | 02/03/2005 |  | Chính phủ | Nghị định thành lập phường thuộc các quận Hải Châu, Liên Chiểu và Ngũ Hành Sơn, thành phố Đà Nẵng |
+| [25/2005/NĐ-CP](nghi-dinh/25-2005-nd-cp.md) | 02/03/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính và đổi tên thị xã Lai Châu thành thị xã Mường Lay; đổi tên huyện Mường Lay và thị trấn Mường Lay thành huyện Mường chà và thị trấn Mường trà, tỉnh Điện Biên |
+| [26/2005/NĐ-CP](nghi-dinh/26-2005-nd-cp.md) | 02/03/2005 |  | Chính phủ | Nghị định về Hội đồng định giá tài sản trong tố tụng hình sự |
+| [21/2005/NĐ-CP](nghi-dinh/21-2005-nd-cp.md) | 01/03/2005 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Luật Giao thông đường thuỷ nội địa |
+| [22/2005/NĐ-CP](nghi-dinh/22-2005-nd-cp.md) | 01/03/2005 |  | Chính phủ | Nghị định hướng dẫn thi hành một số điều của Pháp lệnh tín ngưỡng, tôn giáo |
+| [19/2005/NĐ-CP](nghi-dinh/19-2005-nd-cp.md) | 28/02/2005 |  | Chính phủ | Nghị định quy định điều kiện, thủ tục thành lập và hoạt động của tổ chức giới thiệu việc làm |
+| [20/2005/NĐ-CP](nghi-dinh/20-2005-nd-cp.md) | 28/02/2005 |  | Chính phủ | Nghị định bổ sung danh mục dự án vay vốn tín dụng đầu tư phát triển của Nhà nước theo Nghị định số 106/2004/NĐ-CP |
+| [18/2005/NĐ-CP](nghi-dinh/18-2005-nd-cp.md) | 24/02/2005 |  | Chính phủ | Nghị định quy định việc thành lập, tổ chức và hoạt động của tổ chức bảo hiểm tương hỗ |
+| [17/2005/NĐ-CP](nghi-dinh/17-2005-nd-cp.md) | 16/02/2005 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Chư Sê, Kông Chro, Đak Đoa và Ia Grai, tỉnh Gia Lai |
+| [15/2005/NĐ-CP](nghi-dinh/15-2005-nd-cp.md) | 07/02/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Tân Hiệp, Kiên Lương, Hòn Đất và Châu Thành, tỉnh Kiên Giang |
+| [16/2005/NĐ-CP](nghi-dinh/16-2005-nd-cp.md) | 07/02/2005 |  | Chính phủ | Nghị định về quản lý dự án đầu tư xây dựng công trình |
+| [14/2005/NĐ-CP](nghi-dinh/14-2005-nd-cp.md) | 04/02/2005 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thống kê |
+| [12/2005/NĐ-CP](nghi-dinh/12-2005-nd-cp.md) | 03/02/2005 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Cơ yếu Chính phủ |
+| [13/2005/NĐ-CP](nghi-dinh/13-2005-nd-cp.md) | 03/02/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2005-2013 |
+| [11/2005/NĐ-CP](nghi-dinh/11-2005-nd-cp.md) | 02/02/2005 |  | Chính phủ | Nghị định quy định chi tiết về chuyển giao công nghệ (sửa đổi) |
+| [10/2005/NĐ-CP](nghi-dinh/10-2005-nd-cp.md) | 31/01/2005 |  | Chính phủ | Nghị định quy định về cờ truyền thống, cờ hiệu, biểu tượng, hải quan hiệu, phù hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan |
+| [09/2005/NĐ-CP](nghi-dinh/09-2005-nd-cp.md) | 27/01/2005 |  | Chính phủ | Nghị định Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thuỷ nội địa |
+| [07/2005/NĐ-CP](nghi-dinh/07-2005-nd-cp.md) | 24/01/2005 |  | Chính phủ | Nghị định sửa đổi, bổ sung Điều 12, Điều 13 của Điều lệ xây dựng và quản lý Quỹ "Đền ơn đáp nghĩa" ban hành kèm theo Nghị định số 91/1998/NĐ-CP ngày 09 tháng 11 năm 1998 của Chính phủ |
+| [08/2005/NĐ-CP](nghi-dinh/08-2005-nd-cp.md) | 24/01/2005 |  | Chính phủ | Nghị định về quy hoạch xây dựng |
+| [04/2005/NĐ-CP](nghi-dinh/04-2005-nd-cp.md) | 11/01/2005 |  | Chính phủ | Nghị định quy định và hướng dẫn thi hành một số điều của Bộ Luật Lao động về khiếu nại, tố cáo về lao động |
+| [01/2005/NĐ-CP](nghi-dinh/01-2005-nd-cp.md) | 05/01/2005 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thị xã Tam Kỳ; điều chỉnh địa giới hành chính thị xã Tam Kỳ để thành lập huyện Phú Ninh, tỉnh Quảng Nam |
+| [02/2005/NĐ-CP](nghi-dinh/02-2005-nd-cp.md) | 05/01/2005 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập phường thộc các quận Ba Đình, Cầu Giấy và thành lập thị trấn Trâu Quỳ, huyện Gia Lâm, thành phố Hà Nội |
+| [03/2005/NĐ-CP](nghi-dinh/03-2005-nd-cp.md) | 05/01/2005 |  | Chính phủ | Nghị định thành lập thành phố Tuy hoà thuộc tỉnh Phú Yên; điều chỉnh địa giới hành chính để mở rộng thành phố Tuy Hoà và thành lập phường Phú Lâm thuộc thành phố Tuy Hoà |
+| [212/2004/NĐ-CP](nghi-dinh/212-2004-nd-cp.md) | 24/12/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thành phố Vũng Tàu và huyện Châu Đức, tỉnh Bà Rịa - Vũng Tàu |
+| [213/2004/NĐ-CP](nghi-dinh/213-2004-nd-cp.md) | 24/12/2004 |  | Chính phủ | Nghị định bổ sung 19 mặt hàng vào Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2004-2006 |
+| [211/2004/ND-CP](nghi-dinh/211-2004-nd-cp.md) | 22/12/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Cơ yếu về tiêu chuẩn trang phục; chế độ nghỉ và thực hiện nghĩa vụ lao động công ích hàng năm đối với người đang làm công tác cơ yếu |
+| [210/2004/NĐ-CP](nghi-dinh/210-2004-nd-cp.md) | 20/12/2004 |  | Chính phủ | Nghị định quy định về chế độ trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [209/2004/NĐ-CP](nghi-dinh/209-2004-nd-cp.md) | 16/12/2004 |  | Chính phủ | Nghị định về quản lý chất lượng công trình xây dựng |
+| [203/2004/NĐ-CP](nghi-dinh/203-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định quy định mức lương tối thiểu |
+| [204/2004/NĐ-CP](nghi-dinh/204-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang |
+| [205/2004/NĐ-CP](nghi-dinh/205-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định quy định hệ thống thang lương, bảng lương và chế độ phụ cấp lương trong các công ty nhà nước |
+| [206/2004/NĐ-CP](nghi-dinh/206-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định quy định quản lý lao động, tiền lương và thu nhập trong các công ty nhà nước |
+| [207/2004/NĐ-CP](nghi-dinh/207-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định quy định chế độ tiền lương, tiền thưởng và chế độ phụ cấp trách nhiệm đối với các thành viên Hội đồng quản trị, Tổng giám đốc, Giám đốc công ty Nhà nước |
+| [208/2004/NĐ-CP](nghi-dinh/208-2004-nd-cp.md) | 14/12/2004 |  | Chính phủ | Nghị định điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội |
+| [201/2004/NĐ-CP](nghi-dinh/201-2004-nd-cp.md) | 10/12/2004 |  | Chính phủ | Nghị định về ban hành Quy chế quản lý hoạt động khoa học xã hội và nhân văn |
+| [202/2004/NĐ-CP](nghi-dinh/202-2004-nd-cp.md) | 10/12/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và hoạt động ngân hàng |
+| [197/2004/NĐ-CP](nghi-dinh/197-2004-nd-cp.md) | 03/12/2004 |  | Chính phủ | Nghị định về bồi thường thiệt hại và tái định cư khi Nhà nước thu hồi đất |
+| [198/2004/NĐ-CP](nghi-dinh/198-2004-nd-cp.md) | 03/12/2004 |  | Chính phủ | Nghị định về thu tiền sử dụng đất |
+| [199/2004/NĐ-CP](nghi-dinh/199-2004-nd-cp.md) | 03/12/2004 |  | Chính phủ | Nghị định Ban hành Quy chế quản lý tài chính của công ty nhà nước và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác |
+| [200/2004/NĐ-CP](nghi-dinh/200-2004-nd-cp.md) | 03/12/2004 |  | Chính phủ | Nghị định về sắp xếp, đổi mới và phát triển lâm trường quốc doanh |
+| [196/2004/NĐ-CP](nghi-dinh/196-2004-nd-cp.md) | 02/12/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia |
+| [194/2004/NĐ-CP](nghi-dinh/194-2004-nd-cp.md) | 30/11/2004 |  | Chính phủ | Nghị định thành lập các phường thuộc thị xã Cao Lãnh, Sa Đéc và mở rộng thị trấn Hồng Ngự, huyện Hồng Ngự, tỉnh Đồng Tháp |
+| [195/2004/NĐ-CP](nghi-dinh/195-2004-nd-cp.md) | 30/11/2004 |  | Chính phủ | Nghị định thành lập thành phố Lào Cai thuộc tỉnh Lào Cai; thành lập các phường thuộc thành phố Lào Cai |
+| [192/2004/NĐ-CP](nghi-dinh/192-2004-nd-cp.md) | 23/11/2004 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Cái Nước và Phú Tân, tỉnh Cà Mau |
+| [193/2004/NĐ-CP](nghi-dinh/193-2004-nd-cp.md) | 23/11/2004 |  | Chính phủ | Nghị định thành lập phường Khai Quang thuộc thị xã Vĩnh Yên, tỉnh Vĩnh Phúc |
+| [191/2004/NĐ-CP](nghi-dinh/191-2004-nd-cp.md) | 18/11/2004 |  | Chính phủ | Nghị định về quản lý hoạt động thuỷ sản của tàu cá nước ngoài trong vùng biển của Việt Nam |
+| [186/2004/NĐ-CP](nghi-dinh/186-2004-nd-cp.md) | 05/11/2004 |  | Chính phủ | Nghị định quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ |
+| [185/2004/NĐ-CP](nghi-dinh/185-2004-nd-cp.md) | 04/11/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực kế toán |
+| [184/2004/NĐ-CP](nghi-dinh/184-2004-nd-cp.md) | 02/11/2004 |  | Chính phủ | Nghị định quy định chi tiết việc thi hành Pháp lệnh Dân quân tự vệ |
+| [183/2004/NĐ-CP](nghi-dinh/183-2004-nd-cp.md) | 01/11/2004 |  | Chính phủ | Nghị định thành lập thị trấn Hùng Sơn thuộc huyện Lâm Thao, tỉnh Phú Thọ |
+| [181/2004/NĐ-CP](nghi-dinh/181-2004-nd-cp.md) | 29/10/2004 |  | Chính phủ | Nghị định về thi hành Luật Đất đai |
+| [182/2004/NĐ-CP](nghi-dinh/182-2004-nd-cp.md) | 29/10/2004 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực đất đai |
+| [180/2004/NĐ-CP](nghi-dinh/180-2004-nd-cp.md) | 28/10/2004 |  | Chính phủ | Nghị định về thành lập mới, tổ chức lại và giải thể công ty nhà nước |
+| [179/2004/NĐ-CP](nghi-dinh/179-2004-nd-cp.md) | 21/10/2004 |  | Chính phủ | Nghị định quy định quản lý nhà nước về chất lượng sản phẩm, hàng hoá |
+| [178/2004/NĐ-CP](nghi-dinh/178-2004-nd-cp.md) | 15/10/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh phòng, chống mại dâm |
+| [177/2004/NĐ-CP](nghi-dinh/177-2004-nd-cp.md) | 12/10/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Luật Hợp tác xã năm 2003 |
+| [175/2004/NĐ-CP](nghi-dinh/175-2004-nd-cp.md) | 10/10/2004 |  | Chính phủ | Nghị định xử phạt vi phạm hành chính trong lĩnh vực thương mại |
+| [176/2004/NĐ-CP](nghi-dinh/176-2004-nd-cp.md) | 10/10/2004 |  | Chính phủ | Nghị định thành lập thị xã Lai Châu và thành lập thị trấn thuộc các huyện Tam Đường, Phong Thổ, tỉnh Lai Châu |
+| [174/2004/NĐ-CP](nghi-dinh/174-2004-nd-cp.md) | 01/10/2004 |  | Chính phủ | Nghị định thành lập huyện đảo Cồn Cổ thuộc tỉnh Quảng Trị |
+| [173/2004/NĐ-CP](nghi-dinh/173-2004-nd-cp.md) | 30/09/2004 |  | Chính phủ | Nghị định Quy định về thủ tục, cưỡng chế và xử phạt vi phạm hành chính trong thi hành án dân sự |
+| [171/2004/NĐ-CP](nghi-dinh/171-2004-nd-cp.md) | 29/09/2004 |  | Chính phủ | Nghị định Quy định tổ chức các cơ quan chuyên môn thuộc Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương |
+| [172/2004/NĐ-CP](nghi-dinh/172-2004-nd-cp.md) | 29/09/2004 |  | Chính phủ | Nghị định Quy định tổ chức các cơ quan chuyên môn thuộc Uỷ ban nhân dân huyện, thị xã, thành phố thuộc tỉnh |
+| [169/2004/NĐ-CP](nghi-dinh/169-2004-nd-cp.md) | 22/09/2004 |  | Chính phủ | Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực giá |
+| [170/2004/NĐ-CP](nghi-dinh/170-2004-nd-cp.md) | 22/09/2004 |  | Chính phủ | Nghị định về sắp xếp, đổi mới và phát triển nông trường quốc doanh |
+| [168/2004/NĐ-CP](nghi-dinh/168-2004-nd-cp.md) | 20/09/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 07/2000/NĐ-CP ngày 09 tháng 3 năm 2000 của Chính phủ về chính sách cứu trợ xã hội |
+| [165/2004/NĐ-CP](nghi-dinh/165-2004-nd-cp.md) | 16/09/2004 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Luật Giáo dục về quản lý hợp tác quốc tế trong lĩnh vực giáo dục |
+| [166/2004/NĐ-CP](nghi-dinh/166-2004-nd-cp.md) | 16/09/2004 |  | Chính phủ | Nghị định quy định trách nhiệm quản lý nhà nước về giáo dục |
+| [164/2004/NĐ-CP](nghi-dinh/164-2004-nd-cp.md) | 14/09/2004 |  | Chính phủ | Nghị định về kê biên, đấu giá quyền sử dụng đất để bảo đảm thi hành án |
+| [161/2004/NĐ-CP](nghi-dinh/161-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán |
+| [162/2004/NĐ-CP](nghi-dinh/162-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định Ban hành Quy chế tạm giữ người theo thủ tục hành chính |
+| [163/2004/NĐ-CP](nghi-dinh/163-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Vệ sinh an toàn thực phẩm |
+| [160/21004/NĐ-CP](nghi-dinh/160-21004-nd-cp-2004.md) | 03/09/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về viễn thông |
+| [159/2004/NĐ-CP](nghi-dinh/159-2004-nd-cp.md) | 31/08/2004 |  | Chính phủ | Nghị định về hoạt động thông tin khoa học và công nghệ |
+| [158/2004/NĐ-CP](nghi-dinh/158-2004-nd-cp.md) | 25/08/2004 |  | Chính phủ | Nghị định thành lập Ban Thi đua - Khen thưởng Trung ương |
+| [157/2004/NĐ-CP](nghi-dinh/157-2004-nd-cp.md) | 18/08/2004 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về bưu chính |
+| [156/2004/NĐ-CP](nghi-dinh/156-2004-nd-cp.md) | 16/08/2004 |  | Chính phủ | Nghị định thành lập thành phố Đồng Hới thuộc tỉnh Quảng Bình |
+| [155/2004/NĐ-CP](nghi-dinh/155-2004-nd-cp.md) | 10/08/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 41/2002/NĐ-CP ngày 11 tháng 4 năm 2002 của Chính phủ về chính sách đối với lao động dôi dư do sắp xếp lại doanh nghiệp nhà nước |
+| [153/2004/NĐ-CP](nghi-dinh/153-2004-nd-cp.md) | 09/08/2004 |  | Chính phủ | Nghị định về tổ chức, quản lý tổng công ty nhà nước và chuyển đổi tổng công ty nhà nước, công ty nhà nước độc lập theo mô hình công ty mẹ - công ty con |
+| [154/2004/NĐ-CP](nghi-dinh/154-2004-nd-cp.md) | 09/08/2004 |  | Chính phủ | Nghị định về Nghi thức Nhà nước trong tổ chức mít tinh, lễ kỷ niệm; trao tặng và đón nhận danh hiệu vinh dự nhà nước, Huân chương, Huy chương, Cờ thi đua của Chính phủ, Bằng khen của Thủ tướng Chính phủ |
+| [152/2004/NĐ-CP](nghi-dinh/152-2004-nd-cp.md) | 06/08/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều Nghị định số 164/2003/NĐ-CP ngày 22 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp |
+| [151/2004/NĐ-CP](nghi-dinh/151-2004-nd-cp.md) | 05/08/2004 |  | Chính phủ | Nghị định sửa đổi thuế suất nhập khẩu một số mặt hàng thuộc Danh mục hàng hoá và thuế suất của Việt Nam thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2003-2006 đã ban hành kèm theo Nghị định số 78/2003/NĐ-CP ngày 01 tháng 7 năm 2003 của Chính phủ |
+| [150/2004/NĐ-CP](nghi-dinh/150-2004-nd-cp.md) | 29/07/2004 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khoáng sản |
+| [149/2004/NĐ-CP](nghi-dinh/149-2004-nd-cp.md) | 27/07/2004 |  | Chính phủ | Nghị định Quy định việc cấp phép thăm dò, khai thác, sử dụng tài nguyên nước, xả nước thải vào nguồn nước |
+| [147/2004/NĐ-CP](nghi-dinh/147-2004-nd-cp.md) | 23/07/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao |
+| [148/2004/NĐ-CP](nghi-dinh/148-2004-nd-cp.md) | 23/07/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung khoản 1 Điều 7 Nghị định số 158/2003/NĐ-CP ngày 10 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành Luật Thuế giá trị gia tăng và Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng |
+| [146/2004/NĐ-CP](nghi-dinh/146-2004-nd-cp.md) | 19/07/2004 |  | Chính phủ | Nghị định quy định thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý |
+| [144/2004/NĐ-CP](nghi-dinh/144-2004-nd-cp.md) | 14/07/2004 |  | Chính phủ | Nghị định về tổ chức, nhiệm vụ và quyền hạn của Thanh tra thể dục thể thao |
+| [145/2004/NĐ-CP](nghi-dinh/145-2004-nd-cp.md) | 14/07/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành Bộ Luật Lao động về việc Tổng Liên đoàn Lao động Việt Nam và đại diện của người sử dụng lao động tham gia với cơ quan nhà nước về chính sách, pháp luật và những vấn đề có liên quan đến quan hệ lao động |
+| [143/2004/NĐ-CP](nghi-dinh/143-2004-nd-cp.md) | 12/07/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung Điều 14 Nghị định số 175/CP ngày 18 táng 10 năm 1994 của Chính phủ về hướng dẫn thi hành Luật Bảo vệ môi trường |
+| [142/2004/NĐ-CP](nghi-dinh/142-2004-nd-cp.md) | 08/07/2004 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính về bưu chính, viễn thông và tần số vô tuyến điện |
+| [141/2004/NĐ-CP](nghi-dinh/141-2004-nd-cp.md) | 01/07/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thể dục, thể thao |
+| [139/2004/NĐ-CP](nghi-dinh/139-2004-nd-cp.md) | 25/06/2004 |  | Chính phủ | Nghị định của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản |
+| [140/2004/NĐ-CP](nghi-dinh/140-2004-nd-cp.md) | 25/06/2004 |  | Chính phủ | Nghị định của Chính phủ quy định chi tiết một số điều của Luật Biên giới quốc gia |
+| [138/2004/NĐ-CP](nghi-dinh/138-2004-nd-cp.md) | 17/06/2004 |  | Chính phủ | Nghị định Quy định việc xử phạt vi phạm hành chính trong lĩnh vực hải quan |
+| [136/2004/NĐ-CP](nghi-dinh/136-2004-nd-cp.md) | 16/06/2004 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra giao thông vận tải |
+| [137/2004/NĐ-CP](nghi-dinh/137-2004-nd-cp.md) | 16/06/2004 |  | Chính phủ | Nghị định Quy định về xử phạt vi phạm hành chính trên các vùng biển và thềm lục địa của nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [135/2004/NĐ-CP](nghi-dinh/135-2004-nd-cp.md) | 10/06/2004 |  | Chính phủ | Nghị định quy định chế độ áp dụng biện pháp đưa vào cơ sở chữa bệnh, tổ chức hoạt động của cơ sở chữa bệnh theo Pháp lệnh Xử lý vi phạm hành chính và chế độ áp dụng đối với người chưa thành niên, người tự nguyện vào cơ sở chữa bệnh |
+| [133/2004/NĐ-CP](nghi-dinh/133-2004-nd-cp.md) | 09/06/2004 |  | Chính phủ | Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, biên chế của Văn phòng Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương |
+| [134/2004/NĐ-CP](nghi-dinh/134-2004-nd-cp.md) | 09/06/2004 |  | Chính phủ | Nghị định về khuyến khích phát triển công nghiệp nông thôn |
+| [132/2004/NĐ-CP](nghi-dinh/132-2004-nd-cp.md) | 04/06/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Động viên công nghiệp |
+| [131/2004/NĐ-CP](nghi-dinh/131-2004-nd-cp.md) | 03/06/2004 |  | Chính phủ | Nghị định thành lập các thị trấn Minh Tân, Phú Thứ và đổi tên thị trấn An Lưu thành Kinh Môn, huyện Kinh Môn, tỉnh Hải Dương |
+| [130/2004/NĐ-CP](nghi-dinh/130-2004-nd-cp.md) | 01/06/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung Nghị định số 86/1998/NĐ-CP ngày 24 tháng 10 năm 1998 của Chính phủ quy định Cờ truyền thống, công an hiệu, cấp hiệu, phù hiệu và trang phục của lực lượng Công an nhân dân |
+| [127/2004/NĐ-CP](nghi-dinh/127-2004-nd-cp.md) | 31/05/2004 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong hoạt động khoa học công nghệ |
+| [128/2004/NĐ-CP](nghi-dinh/128-2004-nd-cp.md) | 31/05/2004 |  | Chính phủ | Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Kế toán áp dụng trong lĩnh vực kế toán nhà nước |
+| [129/2004/NĐ-CP](nghi-dinh/129-2004-nd-cp.md) | 31/05/2004 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Kế toán áp dụng trong hoạt động kinh doanh |
+| [126/2004/NĐ-CP](nghi-dinh/126-2004-nd-cp.md) | 26/05/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong hoạt động xây dựng, quản lý công trình hạ tầng đô thị và quản lý sử dụng nhà |
+| [125/2004/NĐ-CP](nghi-dinh/125-2004-nd-cp.md) | 19/05/2004 |  | Chính phủ | Nghị định về sửa đổi, bổ sung một số điều của Nghị định số 03/2000/NĐ-CP ngày 03 tháng 02 năm 2000 hướng dẫn thi hành một số điều của Luật Doanh nghiệp |
+| [122/2004/NĐ-CP](nghi-dinh/122-2004-nd-cp.md) | 18/05/2004 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và tổ chức pháp chế các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan chuyên môn thuộc Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương và doanh nghiệp nhà nước |
+| [123/2004/NĐ-CP](nghi-dinh/123-2004-nd-cp.md) | 18/05/2004 |  | Chính phủ | Nghị định quy định về một số cơ chế tài chính ngân sách đặc thù đối với Thủ đô Hà Nội |
+| [124/2004/NĐ-CP](nghi-dinh/124-2004-nd-cp.md) | 18/05/2004 |  | Chính phủ | Nghị định Quy định về một số cơ chế tài chính ngân sách đặc thù đối với thành phố Hồ Chí Minh |
+| [120/2004/NĐ-CP](nghi-dinh/120-2004-nd-cp.md) | 12/05/2004 |  | Chính phủ | Nghị định về quản lý giá thuốc phòng, chữa bệnh cho người |
+| [121/2004/NĐ-CP](nghi-dinh/121-2004-nd-cp.md) | 12/05/2004 |  | Chính phủ | Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường |
+| [119/2004/NĐ-CP](nghi-dinh/119-2004-nd-cp.md) | 11/05/2004 |  | Chính phủ | Nghị định về công tác quốc phòng ở các bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và các địa phương |
+| [118/2004/NĐ-CP](nghi-dinh/118-2004-nd-cp.md) | 10/05/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 54/1000/NĐ-CP ngày 08 tháng 7 năm 1999 của Chính phủ về bảo vệ an toàn lưới điện cao áp |
+| [117/2004/NĐ-CP](nghi-dinh/117-2004-nd-cp.md) | 29/04/2004 |  | Chính phủ | Nghị định thành lập thành phố Thái Bình thuộc tỉnh Thái Bình |
+| [116/2004/NĐ-CP](nghi-dinh/116-2004-nd-cp.md) | 23/04/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 81/CP ngày 23 tháng 11 năm 1995 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về lao động là người tàn tật |
+| [113/2004/NĐ-CP](nghi-dinh/113-2004-nd-cp.md) | 16/04/2004 |  | Chính phủ | Nghị định quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động |
+| [114/2004/NĐ-CP](nghi-dinh/114-2004-nd-cp.md) | 16/04/2004 |  | Chính phủ | Nghị định phê chuẩn số đại biểu Hội đồng nhân dân tỉnh được bầu ở đơn vị bầu cử số 02 và số lượng đại biểu Hội đồng nhân dân tỉnh Yên Bái nhiệm kỳ 2004-2009 |
+| [115/2004/NĐ-CP](nghi-dinh/115-2004-nd-cp.md) | 16/04/2004 |  | Chính phủ | Nghị định phê chuẩn số đại biểu Hội đồng nhân dân tỉnh được bầu ở đơn vị bầu cử số 01 và số lượng đại biểu Hội đồng nhân dân tỉnh Cao Bằng nhiệm kỳ 2004-2009 |
+| [110/2004/NĐ-CP](nghi-dinh/110-2004-nd-cp.md) | 08/04/2004 |  | Chính phủ | Nghị định về công tác văn thư |
+| [111/2004/NĐ-CP](nghi-dinh/111-2004-nd-cp.md) | 08/04/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Lưu trữ quốc gia |
+| [112/2004/NĐ-CP](nghi-dinh/112-2004-nd-cp.md) | 08/04/2004 |  | Chính phủ | Nghị định quy định cơ chế quản lý biên chế đối với đơn vị sự nghiệp của Nhà nước |
+| [109/2004/NĐ-CP](nghi-dinh/109-2004-nd-cp.md) | 02/04/2004 |  | Chính phủ | Nghị định về đăng ký kinh doanh |
+| [106/2004/NĐ-CP](nghi-dinh/106-2004-nd-cp.md) | 01/04/2004 |  | Chính phủ | Nghị định về tín dụng đầu tư phát triển của Nhà nước |
+| [107/2004/NĐ-CP](nghi-dinh/107-2004-nd-cp.md) | 01/04/2004 |  | Chính phủ | Nghị định quy định số lượng Phó Chủ tịch và cơ cấu thành viên Uỷ ban nhân dân các cấp |
+| [108/2004/NĐ-CP](nghi-dinh/108-2004-nd-cp.md) | 01/04/2004 |  | Chính phủ | Nghị định hướng dẫn kê khai tài sản đối với những người ứng cử đại biểu Hội đồng nhân dân các cấp |
+| [105/2004/NĐ-CP](nghi-dinh/105-2004-nd-cp.md) | 31/03/2004 |  | Chính phủ | Nghị định về kiểm toán độc lập |
+| [104/2004/NĐ-CP](nghi-dinh/104-2004-nd-cp.md) | 23/03/2004 |  | Chính phủ | Nghị định về Công báo nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [103/2004/NĐ-CP](nghi-dinh/103-2004-nd-cp.md) | 01/03/2004 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Điện lực |
+| [102/2004/NĐ-CP](nghi-dinh/102-2004-nd-cp.md) | 27/02/2004 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Cơ yếu về chế độ, chính sách đối với người làm công tác cơ yếu nghỉ hưu, chuyển ngành, thôi việc hoặc chuyển sang làm công tác khác trong tổ chức cơ yếu |
+| [100/2004/NĐ-CP](nghi-dinh/100-2004-nd-cp.md) | 25/02/2004 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực thuế |
+| [101/2004/NĐ-CP](nghi-dinh/101-2004-nd-cp.md) | 25/02/2004 |  | Chính phủ | Nghị định thành lập Sở Bưu chính, Viễn thông thuộc Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương |
+| [99/2004/NĐ-CP](nghi-dinh/99-2004-nd-cp.md) | 25/02/2004 |  | Chính phủ | Nghị định ban hành Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam cho các năm 2004-2008 để thực hiện Chương trình thu hoạch sớm của Hiệp định Khung về hợp tác kinh tế toàn diện ASEAN - Trung Quốc |
+| [94/2004/NĐ-CP](nghi-dinh/94-2004-nd-cp.md) | 23/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thái Nguyên nhiệm kỳ 2004-2009 |
+| [95/2004/NĐ-CP](nghi-dinh/95-2004-nd-cp.md) | 23/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Khánh Hoà nhiệm kỳ 2004-2009 |
+| [96/2004/NĐ-CP](nghi-dinh/96-2004-nd-cp.md) | 23/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bạc Liêu nhiệm kỳ 2004-2009 |
+| [97/2004/NĐ-CP](nghi-dinh/97-2004-nd-cp.md) | 23/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hậu Giang nhiệm kỳ 2004-2009 |
+| [98/2004/NĐ-CP](nghi-dinh/98-2004-nd-cp.md) | 23/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thanh Hoá nhiệm kỳ 2004-2009 |
+| [67/2004/NĐ-CP](nghi-dinh/67-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Yên Bái nhiệm kỳ 2004-2009 |
+| [68/2004/NĐ-CP](nghi-dinh/68-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Kon Tum nhiệm kỳ 2004-2009 |
+| [69/2004/NĐ-CP](nghi-dinh/69-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Lắk nhiệm kỳ 2004-2009 |
+| [70/2004/NĐ-CP](nghi-dinh/70-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Dương nhiệm kỳ 2004-2009 |
+| [71/2004/NĐ-CP](nghi-dinh/71-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Thuận nhiệm kỳ 2004-2009 |
+| [72/2004/NĐ-CP](nghi-dinh/72-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thừa Thiên Huế nhiệm kỳ 2004-2009 |
+| [73/2004/NĐ-CP](nghi-dinh/73-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Bình nhiệm kỳ 2004-2009 |
+| [74/2004/NĐ-CP](nghi-dinh/74-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Trị nhiệm kỳ 2004-2009 |
+| [75/2004/NĐ-CP](nghi-dinh/75-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Nam Định nhiệm kỳ 2004-2009 |
+| [76/2004/NĐ-CP](nghi-dinh/76-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Tĩnh nhiệm kỳ 2004-2009 |
+| [77/2004/NĐ-CP](nghi-dinh/77-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Sóc Trăng nhiệm kỳ 2004-2009 |
+| [78/2004/NĐ-CP](nghi-dinh/78-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Tuyên Quang nhiệm kỳ 2004-2009 |
+| [79/2004/NĐ-CP](nghi-dinh/79-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Nghệ An nhiệm kỳ 2004-2009 |
+| [80/2004/NĐ-CP](nghi-dinh/80-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Ninh nhiệm kỳ 2004-2009 |
+| [81/2004/NĐ-CP](nghi-dinh/81-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Tiền Giang nhiệm kỳ 2004-2009 |
+| [82/2004/NĐ-CP](nghi-dinh/82-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Tây Ninh nhiệm kỳ 2004-2009 |
+| [83/2004/NĐ-CP](nghi-dinh/83-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Vĩnh Long nhiệm kỳ 2004-2009 |
+| [84/2004/NĐ-CP](nghi-dinh/84-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Nam nhiệm kỳ 2004-2009 |
+| [85/2004/NĐ-CP](nghi-dinh/85-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Vĩnh Phúc nhiệm kỳ 2004-2009 |
+| [86/2004/NĐ-CP](nghi-dinh/86-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân TP Cần Thơ nhiệm kỳ 2004-2009 |
+| [87/2004/NĐ-CP](nghi-dinh/87-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Cao Bằng nhiệm kỳ 2004-2009 |
+| [88/2004/NĐ-CP](nghi-dinh/88-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bắc Giang nhiệm kỳ 2004-2009 |
+| [89/2004/NĐ-CP](nghi-dinh/89-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bắc Kạn nhiệm kỳ 2004-2009 |
+| [90/2004/NĐ-CP](nghi-dinh/90-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lào Cai nhiệm kỳ 2004-2009 |
+| [91/2004/NĐ-CP](nghi-dinh/91-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bắc Ninh nhiệm kỳ 2004-2009 |
+| [92/2004/NĐ-CP](nghi-dinh/92-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân TP Hải Phòng nhiệm kỳ 2004-2009 |
+| [93/2004/NĐ-CP](nghi-dinh/93-2004-nd-cp.md) | 21/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hải Dương nhiệm kỳ 2004-2009 |
+| [48/2004/NĐ-CP](nghi-dinh/48-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lai Châu nhiệm kỳ 2004-2009 |
+| [49/2004/NĐ-CP](nghi-dinh/49-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉn Điện Biên nhiệm kỳ 2004-2009 |
+| [50/2004/NĐ-CP](nghi-dinh/50-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004-2009 |
+| [51/2004/NĐ-CP](nghi-dinh/51-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân TP Đà Nẵng nhiệm kỳ 2004-2009 |
+| [52/2004/NĐ-CP](nghi-dinh/52-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân TP Hà Nội nhiệm kỳ 2004-2009 |
+| [53/2004/NĐ-CP](nghi-dinh/53-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định về kiện toàn tổ chức bộ máy làm công tác dân tộc thuộc Uỷ ban nhân dân các cấp |
+| [54/2004/NĐ-CP](nghi-dinh/54-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lâm Đồng nhiệm kỳ 2004-2009 |
+| [55/2004/NĐ-CP](nghi-dinh/55-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Gia Lai nhiệm kỳ 2004-2009 |
+| [56/2004/NĐ-CP](nghi-dinh/56-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bà Rịa - Vũng Tàu nhiệm kỳ 2004-2009 |
+| [57/2004/NĐ-CP](nghi-dinh/57-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Kiên Giang nhiệm kỳ 2004-2009 |
+| [58/2004/NĐ-CP](nghi-dinh/58-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Định nhiệm kỳ 2004-2009 |
+| [59/2004/NĐ-CP](nghi-dinh/59-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Ngãi nhiệm kỳ 2004-2009 |
+| [60/2004/NĐ-CP](nghi-dinh/60-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông nhiệm kỳ 2004-2009 |
+| [61/2004/NĐ-CP](nghi-dinh/61-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Cà Mau nhiệm kỳ 2004-2009 |
+| [62/2004/NĐ-CP](nghi-dinh/62-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bến Tre nhiệm kỳ 2004-2009 |
+| [63/2004/NĐ-CP](nghi-dinh/63-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Nam nhiệm kỳ 2004-2009 |
+| [64/2004/NĐ-CP](nghi-dinh/64-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hưng Yên nhiệm kỳ 2004-2009 |
+| [65/2004/NĐ-CP](nghi-dinh/65-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Sơn La nhiệm kỳ 2004-2009 |
+| [66/2004/NĐ-CP](nghi-dinh/66-2004-nd-cp.md) | 18/02/2004 |  | Chính phủ | Nghị định chuyển Uỷ ban Chứng khoán Nhà nước vào Bộ Tài chính |
+| [41/2004/NĐ-CP](nghi-dinh/41-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lạng Sơn nhiệm kỳ 2004-2009 |
+| [42/2004/NĐ-CP](nghi-dinh/42-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thái Bình nhiệm kỳ 2004-2009 |
+| [43/2004/NĐ-CP](nghi-dinh/43-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Phú Thọ nhiệm kỳ 2004-2009 |
+| [44/2004/NĐ-CP](nghi-dinh/44-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Ninh Thuận nhiệm kỳ 2004-2009 |
+| [45/2004/NĐ-CP](nghi-dinh/45-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Trà Vinh nhiệm kỳ 2004-2009 |
+| [46/2004/NĐ-CP](nghi-dinh/46-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Phú Yên nhiệm kỳ 2004-2009 |
+| [47/2004/NĐ-CP](nghi-dinh/47-2004-nd-cp.md) | 17/02/2004 |  | Chính phủ | Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đồng Nai nhiệm kỳ 2004-2009 |
+| [40/2004/NĐ-CP](nghi-dinh/40-2004-nd-cp.md) | 13/02/2004 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thống kê |
+| [32/2004/NĐ-CP](nghi-dinh/32-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Phước nhiệm kỳ 2004-2009 |
+| [33/2004/NĐ-CP](nghi-dinh/33-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Giang nhiệm kỳ 2004-2009 |
+| [34/2004/NĐ-CP](nghi-dinh/34-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Long An nhiệm kỳ 2004-2009 |
+| [35/2004/NĐ-CP](nghi-dinh/35-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đồng Tháp nhiệm kỳ 2004-2009 |
+| [36/2004/NĐ-CP](nghi-dinh/36-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Tây nhiệm kỳ 2004-2009 |
+| [37/2004/NĐ-CP](nghi-dinh/37-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh An Giang nhiệm kỳ 2004-2009 |
+| [38/2004/NĐ-CP](nghi-dinh/38-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Ninh Bình nhiệm kỳ 2004-2009 |
+| [39/2004/NĐ-CP](nghi-dinh/39-2004-nd-cp.md) | 11/02/2004 |  | Chính phủ | Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hoà Bình nhiệm kỳ 2004-2009 |
+| [31/2004/NĐ-CP](nghi-dinh/31-2004-nd-cp.md) | 19/01/2004 |  | Chính phủ | Nghị định điều chỉnh mức lương hưu của người nghỉ hưu trước tháng 4 năm 1993 |
+| [27/2004/NĐ-CP](nghi-dinh/27-2004-nd-cp.md) | 16/01/2004 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học và Công nghệ Việt Nam |
+| [28/2004/NĐ-CP](nghi-dinh/28-2004-nd-cp.md) | 16/01/2004 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 54/2003/NĐ-CP ngày 19 tháng 5 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ |
+| [29/2004/NĐ-CP](nghi-dinh/29-2004-nd-cp.md) | 16/01/2004 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thương mại |
+| [25/2004/NĐ-CP](nghi-dinh/25-2004-nd-cp.md) | 15/01/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại |
+| [26/2004/NĐ-CP](nghi-dinh/26-2004-nd-cp.md) | 15/01/2004 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học xã hội Việt Nam |
+| [24/2004/NĐ-CP](nghi-dinh/24-2004-nd-cp.md) | 14/01/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về tần số vô tuyến điện |
+| [23/2004/NĐ-CP](nghi-dinh/23-2004-nd-cp.md) | 13/01/2004 |  | Chính phủ | Nghị định quy định niên hạn sử dụng của ô tô tải và ô tô chở người |
+| [20/2004/NĐ-CP](nghi-dinh/20-2004-nd-cp.md) | 12/01/2004 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thị xã Hội An và các huyện Đại Lộc, Quế Sơn, tỉnh Quảng Nam |
+| [21/2004/NĐ-CP](nghi-dinh/21-2004-nd-cp.md) | 12/01/2004 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Châu Thành, Trảng Bàng và điều chỉnh địa giới hành chính các huyện Dương Minh Châu, Tân Châu, tỉnh Tây Ninh |
+| [22/2004/NĐ-CP](nghi-dinh/22-2004-nd-cp.md) | 12/01/2004 |  | Chính phủ | Nghị định về kiện toàn tổ chức bộ máy làm công tác tôn giáo thuộc UBND các cấp |
+| [18/2004/NĐ-CP](nghi-dinh/18-2004-nd-cp.md) | 10/01/2004 |  | Chính phủ | Nghị định thành lập phường thuộc quận Lê Chân; xã thuộc các huyện Thuỷ Nguyên, Kiến Thuỵ, thành phố Hải Phòng |
+| [19/2004/NĐ-CP](nghi-dinh/19-2004-nd-cp.md) | 10/01/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Luật Bẳuc đại biểu Hội đồng nhân dân năm 2003 |
+| [14/2004/NĐ-CP](nghi-dinh/14-2004-nd-cp.md) | 09/01/2004 |  | Chính phủ | Nghị định thành lập phường Thịnh Đán và đổi tên xã Thịnh Đán thành xã Quyết Thắng thuộc thành phố Thái Nguyên, tỉnh Thái Nguyên |
+| [15/2004/NĐ-CP](nghi-dinh/15-2004-nd-cp.md) | 09/01/2004 |  | Chính phủ | Nghị định giải thể thị trấn nông trường để thành lập xã, thị trấn thuộc các huyện Ngọc Lặc, Thạch Thành, Cẩm Thuỷ, Như Xuân, Nông Cống, tỉnh Thanh Hoá |
+| [16/2004/NĐ-CP](nghi-dinh/16-2004-nd-cp.md) | 09/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Ninh Bình, tỉnh Ninh Bình |
+| [17/2004/NĐ-CP](nghi-dinh/17-2004-nd-cp.md) | 09/01/2004 |  | Chính phủ | Nghị định thành lập phường thuộc thành phố Nam Định, tỉnh Nam Định |
+| [11/2004/NĐ-CP](nghi-dinh/11-2004-nd-cp.md) | 08/01/2004 |  | Chính phủ | Nghị định thành lập xã, phường, thị trấn thuộc các huyện Hòn Đất, An Biên, Tân Hiệp và thị xã Rạch Giá, tỉnh Kiên Giang |
+| [12/2004/NĐ-CP](nghi-dinh/12-2004-nd-cp.md) | 08/01/2004 |  | Chính phủ | Nghị định sáp nhập thị trấn Tế Tiêu và xã Đại Nghĩa để thành lập thị trấn Đại Nghĩa thuộc huyện Mỹ Đức, tỉnh Hà Tây |
+| [13/2004/NĐ-CP](nghi-dinh/13-2004-nd-cp.md) | 08/01/2004 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thị xã Kon Tum và các huyện Kon Rẫy, Ngọc Hồi, Kon Plông, tỉnh Kon Tum |
+| [01/2004/NĐ-CP](nghi-dinh/01-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính huyện Sìn Hồ và huyện Mường Tè, tỉnh Lai Châu |
+| [02/2004/NĐ-CP](nghi-dinh/02-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính huyện Mường Lay và thị xã Lai Châu, tỉnh Điện Biên |
+| [03/2004/NĐ-CP](nghi-dinh/03-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính huyện Krông Nô và huyện Cư Jút, tỉnh Đắk Nông |
+| [04/2004/NĐ-CP](nghi-dinh/04-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính huyện Lắk và thành phố Buôn Ma Thuột, tỉnh Đắk Lắk |
+| [05/2004/NĐ-CP](nghi-dinh/05-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định thành lập các quận Ninh Kiều, Bình Thuỷ, Cái Răng, Ô Môn, các huyện Phong Điền, Cờ Đỏ, Vĩnh Thạnh, Thốt Nốt và các xã, phường, thị trấn thuộc thành phố Cần Thơ trực thuộc Trung ương |
+| [06/2004/NĐ-CP](nghi-dinh/06-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính một số xã thuộc huyện Châu Thành và Châu Thành A trực thuộc tỉnh Hậu Giang |
+| [07/2004/NĐ-CP](nghi-dinh/07-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định thành lập phường thuộc thị xã Đồng Hới và đổi tên xã thuộc huyện Lệ thuỷ, tỉnh Quảng Bình |
+| [08/2004/NĐ-CP](nghi-dinh/08-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định thành lập xã, thị trấn các huyện Đăkrông và Hướng Hoá, tỉnh Quảng Trị |
+| [09/2004/NĐ-CP](nghi-dinh/09-2004-nd-cp.md) | 02/01/2004 |  | Chính phủ | Nghị định mở rộng thị xã và thành lập phường thuộc thị xã Hà Tĩnh, giải thể thị trấn nông trường và thành lập xã thuộc các huyện Thạch Hà, Hương Khê, Hương Sơn và Kỳ Anh, tỉnh Hà Tĩnh |
+| [170/2003/NĐ-CP](nghi-dinh/170-2003-nd-cp.md) | 25/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Giá |
+| [166/2003/NĐ-CP](nghi-dinh/166-2003-nd-cp.md) | 24/12/2003 |  | Chính phủ | Nghị định thành lập xã, phường thuộc các huyện Vĩnh Lợi, Phước Long, Hồng Dân, Giá Rai, Đông Hải và thị xã Bạc Liêu, tỉnh Bạc Liêu |
+| [167/2003/NĐ-CP](nghi-dinh/167-2003-nd-cp.md) | 24/12/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Nghĩa Lộ và thị trấn Yên Thế thuộc huyện Lục Yên, tỉnh Yên Bái |
+| [168/2003/NĐ-CP](nghi-dinh/168-2003-nd-cp.md) | 24/12/2003 |  | Chính phủ | Nghị định quy định về nguồn tài chính và quản lý, sử dụng nguồn tài chính cho quản lý, bảo trì đường bộ |
+| [169/2003/NĐ-CP](nghi-dinh/169-2003-nd-cp.md) | 24/12/2003 |  | Chính phủ | Nghị định về an toàn điện |
+| [164/2003/NĐ-CP](nghi-dinh/164-2003-nd-cp.md) | 22/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế thu nhập doanh nghiệp |
+| [165/2003/NĐ-CP](nghi-dinh/165-2003-nd-cp.md) | 22/12/2003 |  | Chính phủ | Nghị định biệt phái sĩ quan Quân đội nhân dân Việt Nam |
+| [162/2003/NĐ-CP](nghi-dinh/162-2003-nd-cp.md) | 19/12/2003 |  | Chính phủ | Nghị định Ban hành Quy chế thu thập, quản lý, khai thác sử dụng dữ liệu, thông tin về tài nguyên nước |
+| [163/2003/NĐ-CP](nghi-dinh/163-2003-nd-cp.md) | 19/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành biện pháp giáo dục tại xã, phường, thị trấn |
+| [160/2003/NĐ-CP](nghi-dinh/160-2003-nd-cp.md) | 18/12/2003 |  | Chính phủ | Nghị định về quản lý hoạt động hàng hải tại cảng biển và khu vực hàng hải của Việt Nam |
+| [161/2003/NĐ-CP](nghi-dinh/161-2003-nd-cp.md) | 18/12/2003 |  | Chính phủ | Nghị định về Quy chế khu vực biên giới biển |
+| [156/2003/NĐ-CP](nghi-dinh/156-2003-nd-cp.md) | 10/12/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thị xã Thủ Dầu Một và các huyện Dầu Tiếng, Phú giáo, Dĩ An tỉnh Bình Dương |
+| [157/2003/NĐ-CP](nghi-dinh/157-2003-nd-cp.md) | 10/12/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập xã thuộc các huyện Châu Thành, Cầu Ngang, Càng Long và Trà Cú tỉnh Trà Vinh |
+| [158/2003/NĐ-CP](nghi-dinh/158-2003-nd-cp.md) | 10/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế giá trị gia tăng và Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng |
+| [159/2003/NĐ-CP](nghi-dinh/159-2003-nd-cp.md) | 10/12/2003 |  | Chính phủ | Nghị định về cung ứng và sử dụng séc |
+| [151/2003/NĐ-CP](nghi-dinh/151-2003-nd-cp.md) | 09/12/2003 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quốc phòng |
+| [152/2003/NĐ-CP](nghi-dinh/152-2003-nd-cp.md) | 09/12/2003 |  | Chính phủ | Nghị định của Chính phủ về thành lập xã, phường thuộc thành phố Vũng Tàu và huyện Tân Thành, chia huyện Long Đất thành huyện Long Điền và huyện Đất Đỏ, tỉnh Bà Rịa - Vũng Tàu |
+| [153/2003/NĐ-CP](nghi-dinh/153-2003-nd-cp.md) | 09/12/2003 |  | Chính phủ | Nghị định thành lập thị xã Phúc Yên và huyện Tam Đảo, tỉnh Vĩnh Phúc |
+| [154/2003/NĐ-CP](nghi-dinh/154-2003-nd-cp.md) | 09/12/2003 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thành phố Mỹ Tho, thị xã Gò Công và huyện Cái Bè, tỉnh Tiền Giang |
+| [155/2003/NĐ-CP](nghi-dinh/155-2003-nd-cp.md) | 09/12/2003 |  | Chính phủ | Nghị định thành lập thị xã An Khê và huyện Đak Pơ, thành lập xã Đak Pơ thuộc huyện Đak Pơ, tỉnh Gia Lai |
+| [150/2003/NĐ-CP](nghi-dinh/150-2003-nd-cp.md) | 08/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh về tự vệ trong nhập khẩu hàng hoá nước ngoài vào Việt Nam |
+| [149/2003/NĐ-CP](nghi-dinh/149-2003-nd-cp.md) | 04/12/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt và Luật sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt |
+| [147/2003/NĐ-CP](nghi-dinh/147-2003-nd-cp.md) | 02/12/2003 |  | Chính phủ | Nghị định quy định về điều kiện, thủ tục cấp giấy phép và quản lý hoạt động của các cơ sở cai nghiện ma tuý tự nguyện |
+| [148/2003/NĐ-CP](nghi-dinh/148-2003-nd-cp.md) | 02/12/2003 |  | Chính phủ | Nghị định thành lập huyện Sốp Cộp và điều chỉnh địa giới hành chính các huyện Thuận Châu, Quỳnh Nhai, tỉnh Sơn La |
+| [145/2003/NĐ-CP](nghi-dinh/145-2003-nd-cp.md) | 01/12/2003 |  | Chính phủ | Nghị định thành lập huyện Tây Trà; mở rộng thị trấn, thành lập xã và đổi tên xã thuộc các huyện Bình Sơn, Lý Sơn, tỉnh Quảng Ngãi |
+| [146/2003/NĐ-CP](nghi-dinh/146-2003-nd-cp.md) | 01/12/2003 |  | Chính phủ | Nghị định thành lập xã thuộc huyện Bắc Quang và thành lập huyện Quang Bình, tỉnh Hà Giang |
+| [143/2003/NĐ-CP](nghi-dinh/143-2003-nd-cp.md) | 28/11/2003 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Khai thác và bảo vệ công trình thuỷ lợi |
+| [144/2003/NĐ-CP](nghi-dinh/144-2003-nd-cp.md) | 28/11/2003 |  | Chính phủ | Nghị định về chứng khoán và thị trường chứng khoán |
+| [142/2003/NĐ-CP](nghi-dinh/142-2003-nd-cp.md) | 24/11/2003 |  | Chính phủ | Nghị định quy định áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng |
+| [141/2003/NĐ-CP](nghi-dinh/141-2003-nd-cp.md) | 20/11/2003 |  | Chính phủ | Nghị định về phát hành trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu Chính quyền địa phương |
+| [139/2003/NĐ-CP](nghi-dinh/139-2003-nd-cp.md) | 18/11/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Hàm Tân và Đức Linh, tỉnh Bình Thuận |
+| [138/2003/NĐ-CP](nghi-dinh/138-2003-nd-cp.md) | 17/11/2003 |  | Chính phủ | Nghị định thành lập các huyện Năm Căn và Phú Tân, tỉnh Cà Mau |
+| [134/2003/Đ-CP](nghi-dinh/134-2003-d-cp.md) | 14/11/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002 |
+| [135/2003/NĐ-CP](nghi-dinh/135-2003-nd-cp.md) | 14/11/2003 |  | Chính phủ | Nghị định về kiểm tra và xử lý văn bản quy phạm pháp luật |
+| [137/2003/NĐ-CP](nghi-dinh/137-2003-nd-cp.md) | 14/11/2003 |  | Chính phủ | Nghị định thành lập thị trấn thuộc các huyện Nam Trực, Xuân Trường, Mỹ Lộc và Giao Thuỷ, tỉnh Nam Định |
+| [131/2003/NĐ-CP](nghi-dinh/131-2003-nd-cp.md) | 06/11/2003 |  | Chính phủ | Nghị định thành lập thị trấn thuộc các huyện Mường Lát, Quan Sơn và Hoằng Hoá, tỉnh Thanh Hoá |
+| [132/2003/ND-CP](nghi-dinh/132-2003-nd-cp.md) | 06/11/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập các quận Long Biên, Hoàng Mai, thành lập các phương trực thuộc quận Long Biên, quận Hoàng Mai, thành phố Hà Nội |
+| [133/2003/NĐ-CP](nghi-dinh/133-2003-nd-cp.md) | 06/11/2003 |  | Chính phủ | Nghị định bổ sung một số chất vào danh mục các chất ma tuý và tiền chất ban hành kèm theo Nghị định số 67/2001/NĐ-CP ngày 01 tháng 10 năm 2001 của Chính phủ |
+| [130/2003/NĐ-CP](nghi-dinh/130-2003-nd-cp.md) | 05/11/2003 |  | Chính phủ | Nghị định thành lập các quận Bình Tân, Tân Phú và các phường trực thuộc; điều chỉnh địa giới hành chính phường thuộc quận Tân Bình; thành lập xã, thị trấn thuộc các huyện Bình Chánh, Cần Giờ và Hóc Môn, thành phố Hồ Chí Minh |
+| [129/2003/NĐ-CP](nghi-dinh/129-2003-nd-cp.md) | 03/11/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành Nghị quyết số 15/2003/QH11 ngày 17 tháng 6 năm 2003 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp |
+| [127/2003/NĐ-CP](nghi-dinh/127-2003-nd-cp.md) | 31/10/2003 |  | Chính phủ | Nghị định thành lập huyện Ngã năm thuộc tỉnh Sóc Trăng |
+| [122/2003/NĐ-CP](nghi-dinh/122-2003-nd-cp.md) | 22/10/2003 |  | Chính phủ | Nghị định thành lập Quỹ phát triển khoa học và công nghệ quốc gia |
+| [123/2003/NĐ-CP](nghi-dinh/123-2003-nd-cp.md) | 22/10/2003 |  | Chính phủ | Nghị định quy định về tiêu chuẩn vật chất hậu cần đối với quân nhân tại ngũ |
+| [121/2003/NĐ-CP](nghi-dinh/121-2003-nd-cp.md) | 21/10/2003 |  | Chính phủ | Nghị định về chế độ, chính sách đối với cán bộ, công chức ở xã, phường, thị trấn |
+| [120/2003/NĐ-CP](nghi-dinh/120-2003-nd-cp.md) | 20/10/2003 |  | Chính phủ | Nghị định sửa đổi Điều 9 của Nghị định số 30/2002/NĐ-CP ngày 26 tháng 3 năm 2002 của Chính phủ quy định và hướng dẫn thi hành một số điều của Pháp lệnh Người cao tuổi |
+| [119/2003/NĐ-CP](nghi-dinh/119-2003-nd-cp.md) | 17/10/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập, thị trấn thuộc các huyện Chợ Mới, Tri Tôn, Tịnh Biên và Phú Tân, tỉnh An Giang |
+| [118/2003/NĐ-CP](nghi-dinh/118-2003-nd-cp.md) | 13/10/2003 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm |
+| [114/2003/NĐ-CP](nghi-dinh/114-2003-nd-cp.md) | 10/10/2003 |  | Chính phủ | Nghị định về cán bộ, công chức xã, phường, thị trấn |
+| [115/2003/NĐ-CP](nghi-dinh/115-2003-nd-cp.md) | 10/10/2003 |  | Chính phủ | Nghị định về chế độ công chức dự bị |
+| [116/2003/NĐ-CP](nghi-dinh/116-2003-nd-cp.md) | 10/10/2003 |  | Chính phủ | Nghị định về tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các đơn vị sự nghiệp của Nhà nước |
+| [117/2003/NĐ-CP](nghi-dinh/117-2003-nd-cp.md) | 10/10/2003 |  | Chính phủ | Nghị định về tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các cơ quan nhà nước |
+| [112/2003/NĐ-CP](nghi-dinh/112-2003-nd-cp.md) | 03/10/2003 |  | Chính phủ | Nghị định thành lập thị trấn thuộc các huyện Cẩm Xuyên và Vũ Quang, đổi tên xã Vũ Quang thành Hương Quang thuộc huyện Vũ Quang, tỉnh Hà Tĩnh |
+| [111/2003/NĐ-CP](nghi-dinh/111-2003-nd-cp.md) | 01/10/2003 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thành phố Hạ Long và thị xã Móng Cái, tỉnh Quảng Ninh |
+| [110/2003/NĐ-CP](nghi-dinh/110-2003-nd-cp.md) | 26/09/2003 |  | Chính phủ | Nghị định thành lập thành phố Điện Biên Phủ, điều chỉnh địa giới hành chính để mở rộng và thành lập các phường thuộc thành phố Điện Biên Phủ, tỉnh Lai Châu |
+| [106/2003/NĐ-CP](nghi-dinh/106-2003-nd-cp.md) | 23/09/2003 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực phí, lệ phí |
+| [107/2003/NĐ-CP](nghi-dinh/107-2003-nd-cp.md) | 23/09/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Hà Đông, thành lập phường thuộc thị xã Hà Đông và mở rộng thị trấn Vân Đình huyện ứng Hoà, tỉnh Hà Tây |
+| [108/2003/NĐ-CP](nghi-dinh/108-2003-nd-cp.md) | 23/09/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã, thành lập phường và điều chỉnh địa giới hành chính các phường, thuộc thị xã Hưng Yên, tỉnh Hưng Yên |
+| [109/2003/NĐ-CP](nghi-dinh/109-2003-nd-cp.md) | 23/09/2003 |  | Chính phủ | Nghị định về bảo tồn và phát triển bền vững các vùng đất ngập nước |
+| [105/2003/NĐ-CP](nghi-dinh/105-2003-nd-cp.md) | 17/09/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về tuyểndụng và quản lý lao động nước ngoài làm việc tại Việt Nam |
+| [104/2003/NĐ-CP](nghi-dinh/104-2003-nd-cp.md) | 16/09/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Dân số |
+| [103/2003/NĐ-CP](nghi-dinh/103-2003-nd-cp.md) | 12/09/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Hành nghề y, dược tư nhân |
+| [101/2003/NĐ-CP](nghi-dinh/101-2003-nd-cp.md) | 03/09/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thống kê |
+| [102/2003/NĐ-CP](nghi-dinh/102-2003-nd-cp.md) | 03/09/2003 |  | Chính phủ | Nghị định về sử dụng năng lượng tiết kiệm và hiệu quả |
+| [100/2003/NĐ-CP](nghi-dinh/100-2003-nd-cp.md) | 29/08/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính và thành lập xã thuộc các huyện Ea H'Leo, Krông Năng, Krông ân, Krông Nô và Đắk R'Lấp, tỉnh Đắk Lắk |
+| [99/2003/NĐ-CP](nghi-dinh/99-2003-nd-cp.md) | 28/08/2003 |  | Chính phủ | Nghị định ban hành Quy chế Khu công nghệ cao |
+| [98/2003/NĐ-CP](nghi-dinh/98-2003-nd-cp.md) | 25/08/2003 |  | Chính phủ | Nghị định thành lập các phường Vũ Ninh, Kinh Bắc, Đại Phúc thuộc thị xã Bắc Ninh, tỉnh Bắc Ninh |
+| [97/2003/NĐ-CP](nghi-dinh/97-2003-nd-cp.md) | 21/08/2003 |  | Chính phủ | Nghị định thành lập thị xã Long Khánh và các phường, xã trực thuộc; thành lập các huyện Cẩm Mỹ, Trảng Bom, tỉnh Đồng Nai |
+| [95/2003/NĐ-CP](nghi-dinh/95-2003-nd-cp.md) | 20/08/2003 |  | Chính phủ | Nghị định thành lập xã, phường thuộc các huyện Sông Hinh, Phú Hoà và thị xã Tuy Hoà, tỉnh Phú Yên |
+| [96/2003/NĐ-CP](nghi-dinh/96-2003-nd-cp.md) | 20/08/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam |
+| [94/2003/NĐ-CP](nghi-dinh/94-2003-nd-cp.md) | 19/08/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Du lịch |
+| [91/2003/NĐ-CP](nghi-dinh/91-2003-nd-cp.md) | 13/08/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Tôn giáo Chính phủ |
+| [92/2003/NĐ-CP](nghi-dinh/92-2003-nd-cp.md) | 13/08/2003 |  | Chính phủ | Nghị định sửa đổi, bổ sung khoản 3 Điều 41, Nghị định số 15/2003/NĐ-CP ngày 19 tháng 02 năm 2003 của Chính phủ |
+| [93/2003/NĐ-CP](nghi-dinh/93-2003-nd-cp.md) | 13/08/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Kiểm toán Nhà nước |
+| [90/2003/NĐ-CP](nghi-dinh/90-2003-nd-cp.md) | 12/08/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Chứng khoán Nhà nước |
+| [89/2003/NĐ-CP](nghi-dinh/89-2003-nd-cp.md) | 05/08/2003 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Điều lệ Bảo hiểm xã hội đối với sĩ quan, quân nhân chuyên nghiệp, hạ sĩ quan, binh sĩ Quân đội nhân dân và Công an nhân dân ban hành kèm theo Nghị định số 45/CP ngày 15 tháng 7 năm 1995 của Chính phủ |
+| [88/2003/NĐ-CP](nghi-dinh/88-2003-nd-cp.md) | 30/07/2003 |  | Chính phủ | Nghị định quy định về tổ chức, hoạt động và quản lý hội |
+| [87/2003/NĐ-CP](nghi-dinh/87-2003-nd-cp.md) | 22/07/2003 |  | Chính phủ | Nghị định về hành nghề của tổ chức luật sư nước ngoài, luật sư nước ngoài tại Việt Nam |
+| [82/2003/NĐ-CP](nghi-dinh/82-2003-nd-cp.md) | 18/07/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam |
+| [83/2003/NĐ-CP](nghi-dinh/83-2003-nd-cp.md) | 18/07/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam |
+| [84/2003/NĐ-CP](nghi-dinh/84-2003-nd-cp.md) | 18/07/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Tuy Phong, Bắc Bình và Hàm Thuận Bắc, tỉnh Bình Thuận |
+| [85/2003/NĐ-CP](nghi-dinh/85-2003-nd-cp.md) | 18/07/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo |
+| [86/2003/NĐ-CP](nghi-dinh/86-2003-nd-cp.md) | 18/07/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn |
+| [81/2003/NĐ-CP](nghi-dinh/81-2003-nd-cp.md) | 17/07/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Bộ Luật Lao động về người lao động Việt Nam làm việc ở nước ngoài |
+| [80/2003/NĐ-CP](nghi-dinh/80-2003-nd-cp.md) | 10/07/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr và thành lập xã Ya Tăng thuộc huyện Sa Thầy, tỉnh Kon Tum |
+| [79/2003/NĐ-CP](nghi-dinh/79-2003-nd-cp.md) | 07/07/2003 |  | Chính phủ | Nghị định ban hành Quy chế thực hiện dân chủ ở xã |
+| [77/2003/NĐ-CP](nghi-dinh/77-2003-nd-cp.md) | 01/07/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
+| [76/2003/NĐ-CP](nghi-dinh/76-2003-nd-cp.md) | 27/06/2003 |  | Chính phủ | Nghị định quy định và hướng dẫn cụ thể việc áp dụng biện pháp đưa vào cơ sở giáo dục |
+| [74/2003/NĐ-CP](nghi-dinh/74-2003-nd-cp.md) | 26/06/2003 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực điện lực |
+| [75/2003/NĐ-CP](nghi-dinh/75-2003-nd-cp.md) | 26/06/2003 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Bưu chính, Viễn thông và Công nghệ thông tin |
+| [73/2003/NĐ-CP](nghi-dinh/73-2003-nd-cp.md) | 23/06/2003 |  | Chính phủ | Nghị định ban hành quy chế xem xét, quyết định dự toán và phân bổ ngân sách địa phương, phê chuẩn quyết toán ngân sách địa phương |
+| [70/2003/NĐ-CP](nghi-dinh/70-2003-nd-cp.md) | 17/06/2003 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực thuỷ sản |
+| [67/2003/NĐ-CP](nghi-dinh/67-2003-nd-cp.md) | 13/06/2003 |  | Chính phủ | Nghị định về phí bảo vệ môi trường đối với nước thải |
+| [68/2003/NĐ-CP](nghi-dinh/68-2003-nd-cp.md) | 13/06/2003 |  | Chính phủ | Nghị định thành lập thị trấn Hương Sơn thuộc huyện Phú Bình, tỉnh Thái Nguyên |
+| [69/2003/NĐ-CP](nghi-dinh/69-2003-nd-cp.md) | 13/06/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Pháp lệnh số 01/2002/PL-UBTVQH ngày 04 tháng 10 năm 2002 sửa đổi Điều 22, Điều 23 của Pháp lệnh Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng |
+| [66/2003/NĐ-CP](nghi-dinh/66-2003-nd-cp.md) | 12/06/2003 |  | Chính phủ | Nghị định về sửa đổi, bổ sung một số điều của Quy chế Đấu thầu ban hành kèm theo Nghị định số 88/1999/NĐ-CP ngày 01 tháng 9 năm 1999 và Nghị định số 14/2000/NĐ-CP ngày 05 tháng 5 năm 2000 của Chính phủ |
+| [63/2003/NĐ-CP](nghi-dinh/63-2003-nd-cp.md) | 11/06/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hoá - Thông tin |
+| [64/2003/NĐ-CP](nghi-dinh/64-2003-nd-cp.md) | 11/06/2003 |  | Chính phủ | Nghị định sửa đổi, bổ sung Nghị định số 174/1999/NĐ-CP ngày 09 tháng 12 năm 1999 của Chính phủ về quản lý hoạt động kinh doanh vàng |
+| [65/2003/NĐ-CP](nghi-dinh/65-2003-nd-cp.md) | 11/06/2003 |  | Chính phủ | Nghị định về tổ chức, hoạt động tư vấn pháp luật |
+| [60/2003/NĐ-CP](nghi-dinh/60-2003-nd-cp.md) | 06/06/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Luật Ngân sách nhà nước |
+| [61/2003/NĐ-CP](nghi-dinh/61-2003-nd-cp.md) | 06/06/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Kế hoạch và Đầu tư |
+| [62/2003/NĐ-CP](nghi-dinh/62-2003-nd-cp.md) | 06/06/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp |
+| [59/2003/NĐ-CP](nghi-dinh/59-2003-nd-cp.md) | 04/06/2003 |  | Chính phủ | Nghị định Quy định chế độ trợ cấp một lần đối với thân nhân người có công với cách mạng đã chết trước ngày 01 tháng 01 năm 1995 |
+| [56/2003/NĐ-CP](nghi-dinh/56-2003-nd-cp.md) | 29/05/2003 |  | Chính phủ | Nghị định về thành lập huyện Pác Nặm thuộc tỉnh Bắc Kạn |
+| [58/2003/NĐ-CP](nghi-dinh/58-2003-nd-cp.md) | 29/05/2003 |  | Chính phủ | Nghị định quy định về kiểm soát nhập khẩu, xuất khẩu, vận chuỷen quá cảnh lãnh thổ Việt Nam chất ma tuý, tiền chất, thuốc gây nghiện, thuốc hướng thần |
+| [55/2003/NĐ-CP](nghi-dinh/55-2003-nd-cp.md) | 28/05/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công nghiệp |
+| [52/2003/NĐ-CP](nghi-dinh/52-2003-nd-cp.md) | 19/05/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam |
+| [53/2003/NĐ-CP](nghi-dinh/53-2003-nd-cp.md) | 19/05/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập xã, phường, thị trấn thuộc các huyện Thoại Sơn, Phú Tân, Tân Châu và thị xã Châu Đốc, tỉnh An Giang |
+| [54/2003/NĐ-CP](nghi-dinh/54-2003-nd-cp.md) | 19/05/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ |
+| [51/2003/NĐ-CP](nghi-dinh/51-2003-nd-cp.md) | 16/05/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Dân tộc |
+| [49/2003/NĐ-CP](nghi-dinh/49-2003-nd-cp.md) | 15/05/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế |
+| [50/2003/NĐ-CP](nghi-dinh/50-2003-nd-cp.md) | 15/05/2003 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Tân Hưng, Thạnh Hoá, Đức Huệ và Thủ Thừa, tỉnh Long An |
+| [47/2003/NĐ-CP](nghi-dinh/47-2003-nd-cp.md) | 12/05/2003 |  | Chính phủ | Nghị định sửa đổi, bổ sung Điều 6 Nghị định số 176/1999/NĐ-CP ngày 21 tháng 12 năm 1999 của Chính phủ về lệ phí trước bạ |
+| [48/2003/NĐ-CP](nghi-dinh/48-2003-nd-cp.md) | 12/05/2003 |  | Chính phủ | Nghị định thành lập xã, phường, thị trấn thuộc các huyện Châu Thành A, Ô Môn, Phụng Hiệp và thị xã Vị Thanh, tỉnh Cần Thơ |
+| [44/2003/NĐ-CP](nghi-dinh/44-2003-nd-cp.md) | 09/05/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về hợp đồng lao động |
+| [46/2003/NĐ-CP](nghi-dinh/46-2003-nd-cp.md) | 09/05/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thanh tra Nhà nước |
+| [45/2003/NĐ-CP](nghi-dinh/45-2003-nd-cp.md) | 08/05/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ |
+| [42/2003/NĐ-CP](nghi-dinh/42-2003-nd-cp.md) | 02/05/2003 |  | Chính phủ | Nghị định về bảo hộ quyền sở hữu công nghiệp đối với thiết kế bố trí mạch tích hợp bán dẫn |
+| [43/2003/NĐ-CP](nghi-dinh/43-2003-nd-cp.md) | 02/05/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thuỷ sản |
+| [41/2003/NĐ-CP](nghi-dinh/41-2003-nd-cp.md) | 22/04/2003 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Cái Nước và U Minh, tỉnh Cà Mau |
+| [40/2003/NĐ-CP](nghi-dinh/40-2003-nd-cp.md) | 21/04/2003 |  | Chính phủ | Nghị định về thành lập xã thuộc các huyện Minh Hoá và Tuyên Hoá, tỉnh Quảng Bình |
+| [39/2003/NĐ-CP](nghi-dinh/39-2003-nd-cp.md) | 18/04/2003 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về việc làm |
+| [38/2003/NĐ-CP](nghi-dinh/38-2003-nd-cp.md) | 15/04/2003 |  | Chính phủ | Nghị định về chuyển đổi một số doanh nghiệp có vốn đầu tư nước ngoài sang hoạt động theo hình thức Công ty cổ phần |
+| [37/2003/NĐ-CP](nghi-dinh/37-2003-nd-cp.md) | 10/04/2003 |  | Chính phủ | Nghị định Quy định xử phạt vi phạm hành chính về đăng ký kinh doanh |
+| [34/2003/NĐ-CP](nghi-dinh/34-2003-nd-cp.md) | 04/04/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải |
+| [35/2003/NĐ-CP](nghi-dinh/35-2003-nd-cp.md) | 04/04/2003 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Luật Phòng cháy và chữa cháy |
+| [36/2003/NĐ-CP](nghi-dinh/36-2003-nd-cp.md) | 04/04/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng |
+| [33/2003/NĐ-CP](nghi-dinh/33-2003-nd-cp.md) | 02/04/2003 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 41/CP ngày 06 tháng 7 năm 1995 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về kỷ luật lao động và trách nhiệm vật chất |
+| [30/2003/NĐ-CP](nghi-dinh/30-2003-nd-cp.md) | 01/04/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan thuộc Chính phủ |
+| [31/2003/NĐ-CP](nghi-dinh/31-2003-nd-cp.md) | 01/04/2003 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính thành lập xã thuộc huyện Thạnh Trị, tỉnh Sóc Trăng |
+| [32/2003/NĐ-CP](nghi-dinh/32-2003-nd-cp.md) | 01/04/2003 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Phú Thọ, thành lập xã, phường thuộc thị xã Phú Thọ và huyện Đoan Hùng, tỉnh Phú Thọ |
+| [28/2003/NĐ-CP](nghi-dinh/28-2003-nd-cp.md) | 31/03/2003 |  | Chính phủ | Nghị định Quy định việc phát hành công trái xây dựng tổ quốc năm 2003 - Công trái giáo dục |
+| [29/2003/NĐ-CP](nghi-dinh/29-2003-nd-cp.md) | 31/03/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn vàcơ cấu tổ chức của Bộ Lao động - Thương binh và xã hội |
+| [24/2003/NĐ-CP](nghi-dinh/24-2003-nd-cp.md) | 13/03/2003 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Pháp lệnh Quảng cáo |
+| [25/2003/NĐ-CP](nghi-dinh/25-2003-nd-cp.md) | 13/03/2003 |  | Chính phủ | Nghị định thành lập các xã Mã Đà, Hiếu Liêm thuộc huyện Vĩnh Cửu, tỉnh Đồng Nai |
+| [23/2003/NĐ-CP](nghi-dinh/23-2003-nd-cp.md) | 12/03/2003 |  | Chính phủ | Nghị định Ban hành Quy chế làm việc của Chính phủ |
+| [22/2003/NĐ-CP](nghi-dinh/22-2003-nd-cp.md) | 11/03/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Thể dục Thể thao |
+| [20/2003/NĐ-CP](nghi-dinh/20-2003-nd-cp.md) | 10/03/2003 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính giữa xã Ba Liên, huyện Ba Tơ và xã Phổ Phong, huyện Đức Phổ, tỉnh Quảng Ngãi |
+| [21/2003/NĐ-CP](nghi-dinh/21-2003-nd-cp.md) | 10/03/2003 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao |
+| [19/2003/NĐ-CP](nghi-dinh/19-2003-nd-cp.md) | 07/03/2003 |  | Chính phủ | Nghị định Quy định trách nhiệm của cơ quan hành chính nhà nước các cấp trong việc bảo đảm cho các cấp Hội Liên hiệp Phụ nữ Việt Nam tham gia quản lý Nhà nước |
+| [16/2003/NĐ-CP](nghi-dinh/16-2003-nd-cp.md) | 20/02/2003 |  | Chính phủ | Nghị định thành lập thị trấn thuộc các huyện Tân Yên và Việt Yên, tỉnh Bắc Giang |
+| [17/2003/NĐ-CP](nghi-dinh/17-2003-nd-cp.md) | 20/02/2003 |  | Chính phủ | Nghị định thành lập các huyện Chơn Thành, Bù Đốp thuộc tỉnh Bình Phước |
+| [18/2003/NĐ-CP](nghi-dinh/18-2003-nd-cp.md) | 20/02/2003 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Chính phủ |
+| [13/2003/NĐ-CP](nghi-dinh/13-2003-nd-cp.md) | 19/02/2003 |  | Chính phủ | Nghị định quy định danh mục hàng nguy hiểm, vận chuyển hàng nguy hiểm bằng đường bộ |
+| [14/2003/NĐ-CP](nghi-dinh/14-2003-nd-cp.md) | 19/02/2003 |  | Chính phủ | Nghị định chi tiết thi hành một số điều của Luật Giao thông đường bộ |
+| [15/2003/NĐ-CP](nghi-dinh/15-2003-nd-cp.md) | 19/02/2003 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính về giao thông đường bộ |
+| [12/2003/ND-CP](nghi-dinh/12-2003-nd-cp.md) | 12/02/2003 |  | Chính phủ | Nghị định về sinh con theo phương pháp khoa học |
+| [10/2003/NĐ-CP](nghi-dinh/10-2003-nd-cp.md) | 11/02/2003 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính thành lập xã, phường, thị trấn thuộc các huyện Vĩnh Thuận, Kiên Lương, Phú Quốc, Hòn Đất và thị xã Rạch Giá, tỉnh Kiên Giang |
+| [09/2003/NĐ-CP](nghi-dinh/09-2003-nd-cp.md) | 10/02/2003 |  | Chính phủ | Nghị định thành lập thị trấn Hợp Hoà, huyện Tam Dương, tỉnh Vĩnh Phúc |
+| [07/2003/NĐ-CP](nghi-dinh/07-2003-nd-cp.md) | 30/01/2003 |  | Chính phủ | Nghị định về sửa đổi, bổ sung một số điều của Quy chế quản lý đầu tư và xây dựng ban hành kèm theo Nghị định số 52/1999/NĐ-CP ngày 08 tháng 7 năm 1999 và Nghị định số 12/2000/NĐ-CP ngày 5 tháng 5 năm 2000 của Chính phủ |
+| [06/2003/NĐ-CP](nghi-dinh/06-2003-nd-cp.md) | 22/01/2003 |  | Chính phủ | Nghị định Quy định về việc phân loại hàng hoá xuất khẩu, nhập khẩu |
+| [05/2003/NĐ-CP](nghi-dinh/05-2003-nd-cp.md) | 21/01/2003 |  | Chính phủ | Nghị định về hợp tác quốc tế trong lĩnh vực phòng, chống ma tuý |
+| [04/2003/NĐ-CP](nghi-dinh/04-2003-nd-cp.md) | 16/01/2003 |  | Chính phủ | Nghị định quy định về khen thưởng đối với cá nhân, gia đình, cơ quan, tổ chức có thành tích trong phòng, chống ma tuý |
+| [02/2003/NĐ-CP](nghi-dinh/02-2003-nd-cp.md) | 14/01/2003 |  | Chính phủ | Nghị định về phát triển và quản lý chợ |
+| [01/2003/NĐ-CP](nghi-dinh/01-2003-nd-cp.md) | 09/01/2003 |  | Chính phủ | Nghị định về sửa đổi, bổ sung một số điều của Điều lệ Bảo hiểm xã hội ban hành kèm theo Nghị định số 12/CP ngày 26 tháng 01 năm 1995 của Chính phủ |
+| [111/2002/NĐ-CP](nghi-dinh/111-2002-nd-cp.md) | 31/12/2002 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Thể dục thể thao |
+| [112/2002/NĐ-CP](nghi-dinh/112-2002-nd-cp.md) | 31/12/2002 |  | Chính phủ | Nghị định về thành lập xã thuộc các huyện Lâm Hà, Đạ Huoai, Đạ Tẻh, Cát Tiên, tỉnh Lâm Đồng |
+| [113/2002/NĐ-CP](nghi-dinh/113-2002-nd-cp.md) | 31/12/2002 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Cư M'gan, Đắk R'Lấp, Krông Bông, Krông ana, Ea Kar, tỉnh Đắk Lắk |
+| [109/2002/NĐ-CP](nghi-dinh/109-2002-nd-cp.md) | 27/12/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 195/CP ngày 31 tháng 12 năm 1994 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều cuả Bộ luật Lao động về thời giờ làm việc, thời giờ nghỉ ngơi |
+| [110/2002/NĐ-CP](nghi-dinh/110-2002-nd-cp.md) | 27/12/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/CP ngày 20 tháng 01 năm 1995 của Chính phủ quy định chi tiết một số điều của Bộ luật Lao động về an toàn lao động, vệ sinh lao động |
+| [108/2002/NĐ-CP](nghi-dinh/108-2002-nd-cp.md) | 25/12/2002 |  | Chính phủ | Nghị định bãi bỏ quy định khấu trừ thuế giá trị gia tăng đầu vào theo tỷ lệ (%) đối với một số hàng hoá, dịch vụ |
+| [107/2002/NĐ-CP](nghi-dinh/107-2002-nd-cp.md) | 23/12/2002 |  | Chính phủ | Nghị định Quy định phạm vi địa bàn hoạt động hải quan; quan hệ phối hợp trong phòng, chống buôn lậu, vận chuyển trái phép hàng hoá qua biên giới và các hành vi khác vi phạm pháp luật hải quan |
+| [105/2002/NĐ-CP](nghi-dinh/105-2002-nd-cp.md) | 20/12/2002 |  | Chính phủ | Nghị định thành lập thị trấn Lăng Cô thuộc huyện Phú Lộc, tỉnh Thừa Thiên Huế |
+| [106/2002/NĐ-CP](nghi-dinh/106-2002-nd-cp.md) | 20/12/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính để thành lập quận Hải an và các phường trực thuộc, mở rộng và thành lập phường thuộc quận Lê Chân và đổi tên huyện An Hải thành huyện An Dương thuộc thành phố Hải Phòng |
+| [104/2002/NĐ-CP](nghi-dinh/104-2002-nd-cp.md) | 18/12/2002 |  | Chính phủ | Nghị định về chia tách huyện Ayun Pa thành hai huyện Ia Pa và Ayun Pa, tỉnh Gia Lai |
+| [103/2002/NĐ-CP](nghi-dinh/103-2002-nd-cp.md) | 17/12/2002 |  | Chính phủ | Nghị định Quy định chế độ đền bù và trợ cấp đối với cá nhân, gia đình, cơ quan, tổ chức tham gia phòng, chống ma tuý bị thiệt hại về tính mạng, sức khoẻ, tài sản |
+| [102/2002/NĐ-CP](nghi-dinh/102-2002-nd-cp.md) | 11/12/2002 |  | Chính phủ | Nghị định Quy định chế độ trợ cấp đối với bệnh binh hoặc công nhân, viên chức nghỉ việc hưởng chế độ mất sức lao động đồng thời là thương binh, người hưởng chính sách như thương binh |
+| [101/2002/NĐ-CP](nghi-dinh/101-2002-nd-cp.md) | 10/12/2002 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra giáo dục |
+| [100/2002/NĐ-CP](nghi-dinh/100-2002-nd-cp.md) | 06/12/2002 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam |
+| [98/2002/NĐ-CP](nghi-dinh/98-2002-nd-cp.md) | 27/11/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Quy chế về tạm giữ, tạm giam ban hành kèm theo Nghị định số 89/1998/NĐ_CP ngày 07 tháng 11 năm 1998 của Chính phủ |
+| [97/2002/NĐ-CP](nghi-dinh/97-2002-nd-cp.md) | 22/11/2002 |  | Chính phủ | Nghị định về việc thành lập các xã thuộc huyện Ninh Phước tỉnh Ninh Thuận. |
+| [90/2002/NĐ-CP](nghi-dinh/90-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Bưu chính, Viễn thông |
+| [91/2002/NĐ-CP](nghi-dinh/91-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường |
+| [92/2002/NĐ-CP](nghi-dinh/92-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Luật Di sản văn hoá |
+| [93/2002/NĐ-CP](nghi-dinh/93-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 196/CP ngày 31 tháng 12 năm 1994 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều cuả Bộ Luật Lao động về thoả ước lao động tập thể |
+| [94/2002/NĐ-CP](nghi-dinh/94-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Dân số, Gia đình và Trẻ em |
+| [95/2002/NĐ-CP](nghi-dinh/95-2002-nd-cp.md) | 11/11/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung khoản 3 Điều 1 Nghị định số 76/2002/NĐ-CP ngày 13 tháng 9 năm 2002 của Chính phủ về việc sửa đổi, bổ sung một số điều của Nghị định số 79/2000/NĐ-CP ngày 29 tháng 12 năm 2000 của Chính phủ quy định chi tiết thi hành Luật Thuế giá trị gia tăng |
+| [88/2002/NĐ-CP](nghi-dinh/88-2002-nd-cp.md) | 07/11/2002 |  | Chính phủ | Nghị định về quản lý xuất khẩu, nhập khẩu văn hoá phẩm không nhằm mục đích kinh doanh |
+| [89/2002/NĐ-CP](nghi-dinh/89-2002-nd-cp.md) | 07/11/2002 |  | Chính phủ | Nghị định Quy định về việc in, phát hành, sử dụng, quản lý hoá đơn |
+| [86/2002/NĐ-CP](nghi-dinh/86-2002-nd-cp.md) | 05/11/2002 |  | Chính phủ | Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của bộ, cơ quan ngang bộ |
+| [87/2002/NĐ-CP](nghi-dinh/87-2002-nd-cp.md) | 05/11/2002 |  | Chính phủ | Nghị định về hoạt động cung ứng và sử dụng dịch vụ tư vấn |
+| [85/2002/NĐ-CP](nghi-dinh/85-2002-nd-cp.md) | 25/10/2002 |  | Chính phủ | Nghị định về sửa đổi, bổ sung Nghị định số 178/1999/NĐ-CP ngày 29 tháng 12 năm 1999 về bảo đảm tiền vay của các tổ chức tín dụng |
+| [83/2002/NĐ-CP](nghi-dinh/83-2002-nd-cp.md) | 22/10/2002 |  | Chính phủ | Nghị định về việc thành lập xã, phường thuộc các huyện Châu Đức, Xuyên Mộc, thị xã Bà Rịa và thành phố Vũng Tàu, tỉnh Bà Rịa - Vũng Tàu |
+| [84/2002/NĐ-CP](nghi-dinh/84-2002-nd-cp.md) | 22/10/2002 |  | Chính phủ | Nghị định về việc thành lập các phường Thái Bình, Thịnh Lang thuộc thị xã Hoà Bình, tỉnh Hoà Bình |
+| [81/2002/NĐ-CP](nghi-dinh/81-2002-nd-cp.md) | 17/10/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Luật khoa học và công nghệ |
+| [82/2002/NĐ-CP](nghi-dinh/82-2002-nd-cp.md) | 17/10/2002 |  | Chính phủ | Nghị định thành lập thành phố Lạng Sơn, thuộc tỉnh Lạng Sơn |
+| [80/2002/NĐ-CP](nghi-dinh/80-2002-nd-cp.md) | 15/10/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 72/1998/NĐ-CP ngày 15 tháng 9 năm 1998 của Chính phủ |
+| [77/2002/NĐ-CP](nghi-dinh/77-2002-nd-cp.md) | 04/10/2002 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Cao Bằng, tỉnh Cao Bằng |
+| [78/2002/NĐ-CP](nghi-dinh/78-2002-nd-cp.md) | 04/10/2002 |  | Chính phủ | Nghị định về tín dụng đối với người nghèo và các đối tượng chính sách khác |
+| [79/2002/NĐ-CP](nghi-dinh/79-2002-nd-cp.md) | 04/10/2002 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Công ty Tài chính |
+| [76/2002/NĐ-CP](nghi-dinh/76-2002-nd-cp.md) | 13/09/2002 |  | Chính phủ | Nghị định về sửa đổi, bổ sung một số điều của Nghị định số 79/2000/NĐ-CP ngày 29 tháng 12 năm 2000/NĐ-CP ngày 29 tháng 12 năm 2000 của Chính phủ quy định chi tiết thi hành Luật Thuế giá trị gia tăng |
+| [75/2002/ND-CP](nghi-dinh/75-2002-nd-cp.md) | 30/08/2002 |  | Chính phủ | Nghị định về điều chỉnh mức thuế môn bài |
+| [73/2002/NĐ_CP](nghi-dinh/73-2002-nd-cp.md) | 20/08/2002 |  | Chính phủ | Nghị định bổ sung hàng hoá, dịch vụ thương mại vào Danh mục I về hàng hoá cấm lưu thông, dịch vụ thương mại cấm thực hiện; Danh mục 3 về hàng hoá, dịch vụ thương mại kinh doanh có điều kiện ban hành kèm theo Nghị định số 11/1999/NĐ-CP ngày 03 tháng 3 năm 1999 của Chính phủ |
+| [72/2002/NĐ-CP](nghi-dinh/72-2002-nd-cp.md) | 06/08/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Pháp lệnh Thư viện |
+| [71/2002/NĐ-CP](nghi-dinh/71-2002-nd-cp.md) | 23/07/2002 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh tình trạng khẩn cấp trong trường hợp có thảm hoạ lớn, dịch bệnh nguy hiểm |
+| [69/2002/NĐ-CP](nghi-dinh/69-2002-nd-cp.md) | 12/07/2002 |  | Chính phủ | Nghị định về quản lý và xử lý nợ tồn đọng đối với doanh nghiệp nhà nước |
+| [68/2002/NĐ-CP](nghi-dinh/68-2002-nd-cp.md) | 10/07/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Luật Hôn nhân và gia đình về quan hệ hôn nhân và gia đình có yếu tố nước ngoài |
+| [67/2002/NĐ-CP](nghi-dinh/67-2002-nd-cp.md) | 09/07/2002 |  | Chính phủ | Nghị định của Chính phủ về sửa đổi, bổ sung Danh mục các doanh nghiệp không được đình công ban hành kèm theo Nghị định số 51/CP ngày 29 tháng 8 năm 1996 của Chính phủ |
+| [66/2002/NĐ-CP](nghi-dinh/66-2002-nd-cp.md) | 01/07/2002 |  | Chính phủ | Nghị định quy định về định mức hành lý của người xuất cảnh, nhập cảnh và quà biếu, tặng nhập khẩu được miễn thuế |
+| [62/2002/NĐ-CP](nghi-dinh/62-2002-nd-cp.md) | 14/06/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 67/1999/NĐ-CP ngày 07 tháng 8 năm 1999 quy định chi tiết và hướng dẫn thi hành Luật Khiếu nại, tố cáo |
+| [61/2002/NĐ-CP](nghi-dinh/61-2002-nd-cp.md) | 11/06/2002 |  | Chính phủ | Nghị định về chế độ nhuận bút |
+| [60/2002/NĐ-CP](nghi-dinh/60-2002-nd-cp.md) | 06/06/2002 |  | Chính phủ | Nghị định quy định về việc xác định giá tính thuế đối với hàng hoá nhập khẩu theo nguyên tắc của Hiệp định thực hiện Điều 7 Hiệp định chung về thuế quan và thương mại |
+| [59/2002/NĐ-CP](nghi-dinh/59-2002-nd-cp.md) | 04/06/2002 |  | Chính phủ | Nghị định về bãi bỏ một số giấy phép và thay thế một số giấy phép bằng phương thức quản lý khác |
+| [57/2002/NĐ_CP](nghi-dinh/57-2002-nd-cp.md) | 03/06/2002 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh phí và lệ phí |
+| [58/2002/NĐ-CP](nghi-dinh/58-2002-nd-cp.md) | 03/06/2002 |  | Chính phủ | Nghị định Ban hành Điều lệ bảo vệ thực vật, Điều lệ kiểm dịch thực vật và Điều lệ quản lý thuốc bảo vệ thực vật |
+| [56/2002/NĐ-CP](nghi-dinh/56-2002-nd-cp.md) | 15/05/2002 |  | Chính phủ | Nghị định về tổ chức cai nghiện ma tuý tại gia đình và cộng đồng |
+| [53/2002/NĐ-CP](nghi-dinh/53-2002-nd-cp.md) | 13/05/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung mã số, tên gọi và thuế suất của một số mặt hàng thuộc Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2002 ban hành kèm theo Nghị định số 21/2002/NĐ-CP ngày 28 tháng 02 năm 2002 |
+| [54/2002/NĐ-CP](nghi-dinh/54-2002-nd-cp.md) | 13/05/2002 |  | Chính phủ | Nghị định về thành lập xã thuộc các huyện Chư Prông Ayun Pa và chuyển xã Ia Kệnh thuộc huyện Ia Grai về thành phố Pleiku, tỉnh Gia Lai |
+| [55/2002/NĐCP](nghi-dinh/55-2002-ndcp.md) | 13/05/2002 |  | Chính phủ | Nghị định thành lập phường, xã thuộc thị xã Bạc Liêu và huyện Vĩnh Lợi, tỉnh Bạc Liêu |
+| [52/2002/NĐ-CP](nghi-dinh/52-2002-nd-cp.md) | 29/04/2002 |  | Chính phủ | Nghị định quy định quân hiệu, cấp hiệu, phù hiệu và lễ phục của Quân đội nhân dân Việt Nam |
+| [51/2002/NĐ-CP](nghi-dinh/51-2002-nd-cp.md) | 26/04/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Luật Báo chí, Luật sửa đổi, bổ sung một số điều của Luật Báo chí |
+| [50/2002/NĐ-CP](nghi-dinh/50-2002-nd-cp.md) | 25/04/2002 |  | Chính phủ | Nghị định xử phạt vi phạm hành chính trong lĩnh vực du lịch |
+| [49/2002/NĐ-ND](nghi-dinh/49-2002-nd-nd.md) | 24/04/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 103/1999/NĐ-CP ngày 10 tháng 9 năm 1999 của Chính phủ về giao, bán, khoán kinh doanh, cho thuê doanh nghiệp nhà nước |
+| [48/2002/NĐ-CP](nghi-dinh/48-2002-nd-cp.md) | 22/04/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung Danh mục thực vật, động vật hoang dã quý hiếm ban hành kèm theo Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng quy định danh mục thực vật rừng, động vật rừng quý hiếm và chế độ quản lý, bảo vệ |
+| [46/2002/NĐ-CP](nghi-dinh/46-2002-nd-cp.md) | 19/04/2002 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính để thành lập một số xã, thị trấn thuộc các huyện Phù Mỹ, Vân Canh, tỉnh Bình Định |
+| [47/2002/NĐ-CP](nghi-dinh/47-2002-nd-cp.md) | 19/04/2002 |  | Chính phủ | Nghị định thành lập xã thuộc các huyện Ô Môn, Phụng Hiệp và Thốt Nốt, tỉnh Cần Thơ |
+| [45/2002/NĐ-CP](nghi-dinh/45-2002-nd-cp.md) | 12/04/2002 |  | Chính phủ | Nghị định về thành lập các phường thuộc thị xã Thái Bình và thị trấn Thanh Nê thuộc huyện Kiến Xương, tỉnh Thái Bình |
+| [41/2002/NĐ-CP](nghi-dinh/41-2002-nd-cp.md) | 11/04/2002 |  | Chính phủ | Nghị định về chính sách đối với lao động dôi dư do sắp xếp lại doanh nghiệp nhà nước |
+| [44/2002/NĐ-CP](nghi-dinh/44-2002-nd-cp.md) | 11/04/2002 |  | Chính phủ | Nghị định về thành lập các phường thuộc thành phố Thanh Hoá, thị xã Bỉm Sơn và thị trấn Bến Sung thuộc huyện Như Thanh, tỉnh Thanh Hoá |
+| [40/2002/NĐ-CP](nghi-dinh/40-2002-nd-cp.md) | 10/04/2002 |  | Chính phủ | Nghị định về thành lập xã thuộc các huyện Quỳnh Lưu, Thanh Chương và Nghi Lộc, tỉnh Nghệ An |
+| [37/2002/NĐ-CP](nghi-dinh/37-2002-nd-cp.md) | 08/04/2002 |  | Chính phủ | Nghị định về thành lập phường Suối Hoa, thị xã Bắc Ninh và thị trấn Gia Bình, huyện Gia Bình, tỉnh Bắc Ninh |
+| [38/2002/NĐ-CP](nghi-dinh/38-2002-nd-cp.md) | 08/04/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính để mở rộng thị trấn Phùng, huyện Đan Phượng, tỉnh Hà Tây |
+| [39/2002/NĐ-CP](nghi-dinh/39-2002-nd-cp.md) | 08/04/2002 |  | Chính phủ | Nghị định về thành lập các phường thuộc thành phố Việt Trì và đổi tên huyện Sông Thao thành huyện Cẩm Khê, tỉnh Phú Thọ |
+| [36/2002/NĐ-CP](nghi-dinh/36-2002-nd-cp.md) | 05/04/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Phước Long, Bù Đăng, Bình Long, Đồng Phú, tỉnh Bình Phước |
+| [33/2002/NĐ-CP](nghi-dinh/33-2002-nd-cp.md) | 28/03/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Pháp lệnh Bảo vệ bí mật nhà nước |
+| [34/2002/NĐ-CP](nghi-dinh/34-2002-nd-cp.md) | 28/03/2002 |  | Chính phủ | Nghị định quy định về trình tự, thủ tục và chế độ cai nghiện đối với người nghiện ma tuý đưa vào cơ sở cai nghiện bắt buộc |
+| [32/2002/NĐ-CP](nghi-dinh/32-2002-nd-cp.md) | 27/03/2002 |  | Chính phủ | Nghị định việc áp dụng Luật Hôn nhân và Gia đình đối với các dân tộc thiểu số |
+| [30/2002/NĐ-CP](nghi-dinh/30-2002-nd-cp.md) | 26/03/2002 |  | Chính phủ | Nghị định Quy định và hướng dẫn thi hành một số điều của Pháp lệnh người cao tuổi |
+| [28/2002/NĐ-CP](nghi-dinh/28-2002-nd-cp.md) | 22/03/2002 |  | Chính phủ | Nghị định về thành lập thị trấn Lương Bằng, huyện Kim Động, tỉnh Hưng Yên |
+| [29/2002/NĐ-CP](nghi-dinh/29-2002-nd-cp.md) | 22/03/2002 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính để thành lập phường Núi Sam, thị xã Châu Đốc, thị trấn Phú Hoà và đổi tên xã Phú Hoà thành xã Phú Thuận, huyện Thoại Sơn, tỉnh An Giang |
+| [27/2002/NĐ-CP](nghi-dinh/27-2002-nd-cp.md) | 21/03/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính để thành lập phường, xã thuộc thị xã Tam Kỳ, các huyện Trà My, Hiệp Đức, Phước Sơn, tỉnh Quảng Nam |
+| [22/2002/NĐ-CP](nghi-dinh/22-2002-nd-cp.md) | 15/03/2002 |  | Chính phủ | Nghị định của Chính phủ về việc điều chỉnh địa giới hành chính phường Vĩnh Hải để thành lập phường Vĩnh Hoà, thành phố Nha Trang, tỉnh Khánh Hoà |
+| [21/2002/NĐ-CP](nghi-dinh/21-2002-nd-cp.md) | 28/02/2002 |  | Chính phủ | Nghị định về ban hành Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2002 |
+| [20/2002/NĐ-CP](nghi-dinh/20-2002-nd-cp.md) | 20/02/2002 |  | Chính phủ | Nghị định về ký kết và thực hiện thoả thuận quốc tế của các tỉnh, thành phố trực thuộc Trung ương, các tổ chức chính trị - xã hội, tổ chức xã hội và tổ chức xã hội - nghề nghiệp của nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [18/2002/NĐ-CP](nghi-dinh/18-2002-nd-cp.md) | 18/02/2002 |  | Chính phủ | Nghị định ban hành Quy chế quản lý kho vật chứng |
+| [17/2002/NĐ-CP](nghi-dinh/17-2002-nd-cp.md) | 08/02/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 77/CP ngày 29/11/1996 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản |
+| [14/2002/NĐ-CP](nghi-dinh/14-2002-nd-cp.md) | 31/01/2002 |  | Chính phủ | Nghị định về chia huyện Kon Plông, tỉnh Kon Tum thành hai huyện Kon Plông và huyện Kon Rẫy; đổi tên thị trấn Kon Plông thành thị trấn Đắk Rve |
+| [15/2002/NĐ-CP](nghi-dinh/15-2002-nd-cp.md) | 31/01/2002 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính thị xã Tuy Hoà để thành lập huyện Phú Hoà và thị xã Tuy Hoà, tỉnh Phú Yên |
+| [16/2002/NĐ-CP](nghi-dinh/16-2002-nd-cp.md) | 31/01/2002 |  | Chính phủ | Nghị định về sáp nhập thị xã Lào Cai và thị xã Cam Đường thành thị xã Lào Cai thuộc tỉnh Lào Cai |
+| [13/2002/NĐ-CP](nghi-dinh/13-2002-nd-cp.md) | 30/01/2002 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của nghị định số 64/1998/ND-CP ngày 17 tháng 8 năm 1998 |
+| [11/2002/NĐ-CP](nghi-dinh/11-2002-nd-cp.md) | 22/01/2002 |  | Chính phủ | Nghị định về quản lý hoạt động xuất khẩu, nhập khẩu và quá cảnh các loài động vật, thực vật hoang dã |
+| [12/2002/NĐ-CP](nghi-dinh/12-2002-nd-cp.md) | 22/01/2002 |  | Chính phủ | Nghị định về hoạt động đo đạc và bản đồ |
+| [10/2002/NĐ-CP](nghi-dinh/10-2002-nd-cp.md) | 16/01/2002 |  | Chính phủ | Nghị định của Chính phủ về chế độ tài chính áp dụng cho đơn vị sự nghiệp có thu |
+| [06/2002/NĐ-CP](nghi-dinh/06-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Pháp lệnh Đo lường |
+| [07/2002/NĐ-CP](nghi-dinh/07-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc thành lập xã thuộc các huyện Gò Công Tây, Gò Công Đông, tỉnh Tiền Giang |
+| [08/2001/NĐ-CP](nghi-dinh/08-2001-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu |
+| [09/2002/NĐ-CP](nghi-dinh/09-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc giải thể thị trấn nông trường Chí Linh để thành lập thị trấn Bến Tắm thuộc huyện Chí Linh và đổi tên xã Ninh Thọ thành xã Hồng Phong, huyện Ninh Giang, tỉnh Hải Dương |
+| [04/2002/NĐ-CP](nghi-dinh/04-2002-nd-cp.md) | 11/01/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính huyện Long Phú để thành lập huyện Cù Lao Dung; thành lập xã, thị trấn thuộc huyện Cù Lao Dung, tỉnh Sóc Trăng |
+| [05/2001/NĐ-CP](nghi-dinh/05-2001-nd-cp.md) | 11/01/2002 |  | Chính phủ | Nghị định thành lập thành phố Yên Bái thuộc tỉnh Yên Bái |
+| [03/2002/NĐ-CP](nghi-dinh/03-2002-nd-cp.md) | 07/01/2002 |  | Chính phủ | Nghị định về an ninh, an toàn dầu khí |
+| [100/2001/NĐ-CP](nghi-dinh/100-2001-nd-cp.md) | 26/12/2001 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính thành lập xã thuộc các huyện Ia Grai, Chư Păh, tỉnh Gia Lai |
+| [99/2001/NĐ-CP](nghi-dinh/99-2001-nd-cp.md) | 25/12/2001 |  | Chính phủ | Nghị định về thành lập phường và điều chỉnh địa giới hành chính phường thuộc thị xã Phan Rang - Tháp Chàm, tỉnh Ninh Thuận |
+| [98/2001/NĐ-CP](nghi-dinh/98-2001-nd-cp.md) | 24/12/2001 |  | Chính phủ | Nghị định về việc chia huyện Giá Rai, tỉnh Bạc Liêu thành hai huyện Đông Hải và Giá Rai |
+| [97/2001/NĐ-CP](nghi-dinh/97-2001-nd-cp.md) | 17/12/2001 |  | Chính phủ | Nghị định về thành lập phường Nghĩa Chánh và phường QuảngPhú thuộc thị xã Quảng Ngãi, tỉnh Quảng Ngãi |
+| [96/2001/NĐ-CP](nghi-dinh/96-2001-nd-cp.md) | 13/12/2001 |  | Chính phủ | Nghị định về chia huyện QuảngHoà, tỉnh cao Bằng thành hai huyện Phục Hoà và Quảng Uyên |
+| [92/2001/NĐ-CP](nghi-dinh/92-2001-nd-cp.md) | 11/12/2001 |  | Chính phủ | Nghị định về điều kiện kinh doanh vận tải bằng ô tô |
+| [90/2001/NĐ-CP](nghi-dinh/90-2001-nd-cp.md) | 23/11/2001 |  | Chính phủ | Nghị định về trợ giúp phát triển doanh nghiệp nhỏ và vừa |
+| [84/2001/NĐ-CP](nghi-dinh/84-2001-nd-cp.md) | 14/11/2001 |  | Chính phủ | Nghị định về thành lập các xã, phường thuộc các huyện Gò Quao, An Minh, Tân Hiệp, Giồng Riềng và thị xã Rạch Giá, tỉnh Kiên Giang |
+| [85/CP](nghi-dinh/85-cp-2001.md) | 14/11/2001 |  | Chính phủ | Nghị định về thành lập xã Lâm Thuỷ thuộc huyện Lệ Thuỷ, tỉnh Quảng Bình |
+| [83/2001/NĐ-CP](nghi-dinh/83-2001-nd-cp.md) | 09/11/2001 |  | Chính phủ | Nghị định về đăng ký nghĩa vụ quân sự |
+| [82/2001/NĐ-CP](nghi-dinh/82-2001-nd-cp.md) | 06/11/2001 |  | Chính phủ | Nghị định Về nghi lễ Nhà nước và đón tiếp khách nước ngoài |
+| [76/2001/NĐ-CP](nghi-dinh/76-2001-nd-cp.md) | 22/10/2001 |  | Chính phủ | Nghị định về hoạt động sản xuất và kinh doanh thuốc lá |
+| [71/2001/NĐ-CP](nghi-dinh/71-2001-nd-cp.md) | 05/10/2001 |  | Chính phủ | Nghị định về ưu đãi đầu tư xây dựng nhà ở để bán và cho thuê |
+| [72/2001/NĐ-CP](nghi-dinh/72-2001-nd-cp.md) | 05/10/2001 |  | Chính phủ | Nghị định về phân loại đô thị và cấp quản lý đô thị |
+| [73/2001/NĐ-CP](nghi-dinh/73-2001-nd-cp.md) | 05/10/2001 |  | Chính phủ | Nghị định về hoạt động và tổ chức lực lượng bảo vệ cơ quan, doanh nghiệp |
+| [70/2001/NĐ-CP](nghi-dinh/70-2001-nd-cp.md) | 03/10/2001 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Luật Hôn nhân và gia đình |
+| [69/2001/NĐ-CP](nghi-dinh/69-2001-nd-cp.md) | 02/10/2001 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh bảo vệ quyền lợi người tiêu dùng |
+| [67/2001/NĐ-CP](nghi-dinh/67-2001-nd-cp.md) | 01/10/2001 |  | Chính phủ | Nghị định ban hành các danh mục chất ma tuý và tiền chất |
+| [68/2001/NĐ-CP](nghi-dinh/68-2001-nd-cp.md) | 01/10/2001 |  | Chính phủ | Nghị định về quy hoạch, kế hoạch sử dụng đất đai |
+| [65/2001/NĐ-CP](nghi-dinh/65-2001-nd-cp.md) | 28/09/2001 |  | Chính phủ | Nghị định ban hành hệ thống đơn vị đo lường hợp pháp của nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [66/2001/NĐ-CP](nghi-dinh/66-2001-nd-cp.md) | 28/09/2001 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 4/2000/NĐ-CP ngày 11 tháng 2 năm 2000 về thi hành Luật sửa đổi, bổ sung một số điều của Luật Đất đai |
+| [64/2001/NĐ-CP](nghi-dinh/64-2001-nd-cp.md) | 20/09/2001 |  | Chính phủ | Nghị định về hoạt động thanh toán qua các tổ chức cung ứng dịch vụ thanh toán |
+| [60/2001/NĐ-CP](nghi-dinh/60-2001-nd-cp.md) | 04/09/2001 |  | Chính phủ | Nghị định về sửa đổi Điều 3 Quy chế Trại giam (Ban hành kèm theo Nghị định số 60/CP ngày 16 tháng 9 năm 1993) |
+| [59/2001/NĐ-CP](nghi-dinh/59-2001-nd-cp.md) | 29/08/2001 |  | Chính phủ | Nghị định của Chính phủ về việc chia huyện Quảng Hà, tỉnh Quảng Ninh thành hai huyện Hải Hà và huyện Đầm Hà |
+| [56/2001/NĐ-CP](nghi-dinh/56-2001-nd-cp.md) | 24/08/2001 |  | Chính phủ | Nghị định về thành lập xã Mỹ An thuộc huyện Thạnh Phú, tỉnh Bến Tre |
+| [57/2001/NĐ-CP](nghi-dinh/57-2001-nd-cp.md) | 24/08/2001 |  | Chính phủ | Nghị định về điều kiện kinh doanh vận tải biển |
+| [58/2001/NĐ-CP](nghi-dinh/58-2001-nd-cp.md) | 24/08/2001 |  | Chính phủ | Nghị định về quản lý và sử dụng con dấu |
+| [52/2001/NĐ-CP](nghi-dinh/52-2001-nd-cp.md) | 23/08/2001 |  | Chính phủ | Nghị định hướng dẫn thi hành biện pháp tư pháp đưa vào trường giáo dưỡng |
+| [53/2001/NĐ-CP](nghi-dinh/53-2001-nd-cp.md) | 23/08/2001 |  | Chính phủ | Nghị định hướng dẫn thi hành các hình phạt cấm cư trú và quản chế |
+| [54/2001/NĐ-CP](nghi-dinh/54-2001-nd-cp.md) | 23/08/2001 |  | Chính phủ | Nghị định hướng dẫn thi hành hình phạt trục xuất |
+| [55/2001/NĐ-CP](nghi-dinh/55-2001-nd-cp.md) | 23/08/2001 |  | Chính phủ | Nghị định về quản lý, cung cấp và sử dụng dịch vụ Internet |
+| [49/2001/NĐ-CP](nghi-dinh/49-2001-nd-cp.md) | 15/08/2001 |  | Chính phủ | Nghị định thành lập các xã thuộc huyện Cư jút và huyện Buôn Đôn, tỉnh Đắk Lắk |
+| [45/2001/NĐ-CP](nghi-dinh/45-2001-nd-cp.md) | 02/08/2001 |  | Chính phủ | Nghị định về hoạt động điện lực và sử dụng điện |
+| [41/2001/NĐ-CP](nghi-dinh/41-2001-nd-cp.md) | 24/07/2001 |  | Chính phủ | Nghị định ban hành quy chế phối hợp thực hiện quản lý nhà nước về hoạt động của lực lượng Cảnh sát biển và việc phối hợp hoạt động giữa các lực lượng trên các vùng biển và thềm lục địa của nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [37/2001/NĐ-CP](nghi-dinh/37-2001-nd-cp.md) | 10/07/2001 |  | Chính phủ | Nghị định về thành lập xã, thị trấn thuộc các huyện Châu Thành và Châu Thành A, tỉnh Cần Thơ |
+| [35/2001/NĐ-CP](nghi-dinh/35-2001-nd-cp.md) | 09/07/2001 |  | Chính phủ | Nghị định về chính sách đối với nhà giáo, cán bộ quản lý giáo dục công tác ở trường chuyên biệt, ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn |
+| [33/2001/NĐ-CP](nghi-dinh/33-2001-nd-cp.md) | 06/07/2001 |  | Chính phủ | Nghị định về giấy chứng minh An ninh nhân dân và Giấy chứng nhận Cảnh sát nhân dân |
+| [34/2001/NĐ-CP](nghi-dinh/34-2001-nd-cp.md) | 06/07/2001 |  | Chính phủ | Nghị định ban hành Quy chế đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí |
+| [32/2001/NĐ-CP](nghi-dinh/32-2001-nd-cp.md) | 05/07/2001 |  | Chính phủ | Nghị định hướng dẫn chi tiết thi hành Pháp lệnh Thương phiếu |
+| [31/2001/NĐ-CP](nghi-dinh/31-2001-nd-cp.md) | 26/06/2001 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực văn hoá - thông tin |
+| [30/2001/NĐ-CP](nghi-dinh/30-2001-nd-cp.md) | 21/06/2001 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính huyện Đắk Nông và huyện Đắk Mil để thành lập huyện Đắk Song, tỉnh Đắk Lắk |
+| [26/2001/NĐ-CP](nghi-dinh/26-2001-nd-cp.md) | 04/06/2001 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 30/1998/NĐ-CP ngày 13 tháng 5 năm 1998 của Chính phủ quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp |
+| [25/2001/NĐ-CP](nghi-dinh/25-2001-nd-cp.md) | 31/05/2001 |  | Chính phủ | Nghị định ban hành Quy chế thành lập và hoạt động của cơ sở bảo trợ xã hội |
+| [21/2001/NĐ-CP](nghi-dinh/21-2001-nd-cp.md) | 28/05/2001 |  | Chính phủ | Nghị định Quy định chi tiết thi hành pháp lệnh nhập cảnh, xuất cảnh, cư trú của người nước ngoại tại Việt Nam |
+| [22/2001/NĐ-CP](nghi-dinh/22-2001-nd-cp.md) | 28/05/2001 |  | Chính phủ | Nghị định về việc sáp nhập xã Thạch Thượng và thị trấn Cày để thành lập thị trấn Thạch Hà thuộc huyện Thạch Hà, tỉnh Hà Tĩnh |
+| [20/2001/NĐ-CP](nghi-dinh/20-2001-nd-cp.md) | 22/05/2001 |  | Chính phủ | Nghị định quy định tiêu chuẩn, thủ tục bổ nhiệm và miễn nhiệm các chức danh giáo sư và phó giáo sư |
+| [19/2001/NĐ-CP](nghi-dinh/19-2001-nd-cp.md) | 11/05/2001 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ |
+| [17/2001/NĐ-CP](nghi-dinh/17-2001-nd-cp.md) | 04/05/2001 |  | Chính phủ | Nghị định về ban hành Quy chế Quản lý và sử dụng nguồn hỗ trợ phát triển chính thức |
+| [18/2001/NĐ-CP](nghi-dinh/18-2001-nd-cp.md) | 04/05/2001 |  | Chính phủ | Nghị định Quy định về lập và hoạt động của các cơ sở văn hoá, giáo dục nước ngoài tại Việt Nam |
+| [16/2001/NĐ-CP](nghi-dinh/16-2001-nd-cp.md) | 02/05/2001 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Công ty cho thuê tài chính |
+| [15/2001/NĐ-CP](nghi-dinh/15-2001-nd-cp.md) | 01/05/2001 |  | Chính phủ | Nghị định về Giáo dục quốc phòng |
+| [13/2001/NĐ-CP](nghi-dinh/13-2001-nd-cp.md) | 20/04/2001 |  | Chính phủ | Nghị định của Chính phủ về bảo hộ giống cây trồng mới |
+| [12/2001/NĐ-CP](nghi-dinh/12-2001-nd-cp.md) | 27/03/2001 |  | Chính phủ | Nghị định về tổ chức lại một số cơ quan chuyên môn thuộc Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Uỷ ban nhân dân quận, huyện, thị xã, thành phố thuộc tỉnh |
+| [09/2001/NĐ-CP](nghi-dinh/09-2001-nd-cp.md) | 02/03/2001 |  | Chính phủ | Nghị định sửa đổi Điều 21 Nghị định số 05/CP ngày 20 tháng 01 năm 1995 của Chính phủ quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao |
+| [06/2001/NĐ-CP](nghi-dinh/06-2001-nd-cp.md) | 01/02/2001 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 63/CP ngày 24/10/1996 của Chính phủ quy định chi tiết về sở hữu công nghiệp |
+| [02/2001/NĐ-CP](nghi-dinh/02-2001-nd-cp.md) | 09/01/2001 |  | Chính phủ | Nghị định quy định chi tiết thi hành Bộ Luật Lao động và Luật Giáo dục về dạy nghề |
+| [81/2000/NĐ-CP](nghi-dinh/81-2000-nd-cp.md) | 29/12/2000 |  | Chính phủ | Nghị định chi tiết và hướng dẫn thi hành Pháp lệnh Nghĩa vụ lao động công ích |
+| [32/1999/NĐ-CP](nghi-dinh/32-1999-nd-cp.md) | 05/05/1999 |  | Chính phủ | Nghị định của Chính phủ về khuyến mại, quảng cáo thương mại và hội chợ, triển lãm thương mại. |
+| [31/1999/NĐ-CP](nghi-dinh/31-1999-nd-cp.md) | 28/04/1999 |  | Chính phủ | Nghị định của Chính phủ về việc thành lập các phường, xã thuộc thị xã Tuy Hoà và huyện Sơn Hoà, tỉnh Phú Yên. |
+| [27/1999/NĐ-CP](nghi-dinh/27-1999-nd-cp.md) | 21/04/1999 |  | Chính phủ | Nghị định của Chính phủ sửa đổi, bổ sung Quy chế quản lý tài chính và hạch toán kinh doanh đối với doanh nghiệp nhà nước ban hành kèm theo Nghị định số 59/CP ngày 03 tháng 10 năm 1996 của Chính phủ. |
+| [84/1998/NĐ-CP](nghi-dinh/84-1998-nd-cp.md) | 12/10/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt |
+| [68/1998/NĐ-CP](nghi-dinh/68-1998-nd-cp.md) | 03/09/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Thuế tài nguyên (sửa đổi) |
+| [38/1998/NĐ-CP](nghi-dinh/38-1998-nd-cp.md) | 09/06/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh thực hành tiết kiệm, chống lãng phí |
+| [28/1998/NĐ-CP](nghi-dinh/28-1998-nd-cp.md) | 11/05/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế trị giá gia tăng |
+| [07/1998/NĐ-CP](nghi-dinh/07-1998-nd-cp.md) | 15/01/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật khuyến khích đầu tư trong nước (sửa đổi) |
+| [02/1998/NĐ-CP](nghi-dinh/02-1998-nd-cp.md) | 06/01/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bộ đội biên phòng |
+| [30/1998/NĐ-CP](nghi-dinh/30-1998-nd-cp.md) | 01/01/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế thu nhập doanh nghiệp |
+| [50/1998/NĐ-CP](nghi-dinh/50-1998-nd-cp.md) | 01/01/1998 |  | Chính phủ | Nghị định quy định chi tiết việc thi hành Pháp lệnh An toàn và Kiểm soát bức xạ |
+| [57/1998/NĐ-CP](nghi-dinh/57-1998-nd-cp.md) | 01/01/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật Thương mại về hoạt động xuất khẩu, nhập khẩu, gia công và đại lý mua bán hàng hoá với nước ngoài |
+| [94/1998/NĐ-CP](nghi-dinh/94-1998-nd-cp.md) | 01/01/1998 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật sửa đổi, bổ sung một số Điều của Luật thuế xuất khẩu, thuế nhập khẩu số 04/1998/QH10 ngày 20/5/1998 |
+| [114/1997/NĐ-CP](nghi-dinh/114-1997-nd-cp.md) | 16/12/1997 |  | Chính phủ | Nghị định sửa đổi Nghị định số 57/CP ngày 28/8/1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức |
+| [89/CP](nghi-dinh/89-cp-1997.md) | 07/08/1997 |  | Chính phủ | Nghị định ban hành Quy chế tổ chức tiếp công dân |
+| [51/CP](nghi-dinh/51-cp-1997.md) | 10/05/1997 |  | Chính phủ | Nghị định của Chính phủ về đăng ký và quản lý hộ khẩu |
+| [30/CP](nghi-dinh/30-cp-1997.md) | 05/04/1997 |  | Chính phủ | Nghị định sửa đổi một số điều của Nghị định số 05/CP ngày 20/1/95 của Chính phủ quy định chi tiết thi hành Pháp lệnh thuế thu nhập đối với người có thu nhập cao |
+| [02/CP](nghi-dinh/02-cp-1997.md) | 02/01/1997 |  | Chính phủ | Nghị định về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban nhân dân các cấp đối với hợp tác xã |
+| [07/CP](nghi-dinh/07-cp-1997.md) | 01/01/1997 |  | Chính phủ | Nghị định về việc thành lập đơn vị hành chính trực thuộc thành phố Đà Nẵng |
+| [11/CP](nghi-dinh/11-cp-1997.md) | 01/01/1997 |  | Chính phủ | Nghị định về việc chia lại các huyện Nam Thanh Kim Môn và Cẩm Bình; thành lập thị trấn Thanh Hà (thuộc huyện Thanh Hà), tỉnh Hải Dương |
+| [12/CP](nghi-dinh/12-cp-1997.md) | 01/01/1997 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật đầu tư nước ngoài tại Việt Nam |
+| [24/CP](nghi-dinh/24-cp-1997.md) | 01/01/1997 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Khai thác và Bảo vệ công trình khí tượng thủy văn |
+| [81/CP](nghi-dinh/81-cp-1996.md) | 06/12/1996 |  | Chính phủ | Nghị định về việc đổi tên huyện Thanh Hưng thuộc tỉnh Đồng Tháp thánh huyện Lấp Vò |
+| [80/CP](nghi-dinh/80-cp-1996.md) | 05/12/1996 |  | Chính phủ | Nghị định quy định tổ chức và hoạt động của Thanh tra chuyên ngành giao thông vận tải |
+| [79/CP](nghi-dinh/79-cp-1996.md) | 04/12/1996 |  | Chính phủ | Nghị định về việc thành lập Cục Địa chất và Khoáng sản Việt Nam |
+| [70/CP](nghi-dinh/70-cp-1996.md) | 11/11/1996 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính, thành lập một số xã, thị trấn và huyện Ia Grai thuộc tỉnh Gia Lai |
+| [69/CP](nghi-dinh/69-cp-1996.md) | 02/11/1996 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính thị xã Ninh Bình và huyện Hoa Lư, thành lập phường thuộc thị xã Ninh Bình; thành lập thị trấn huyện lỵ huyện Yên Khánh, tỉnh Ninh Bình |
+| [68/CP](nghi-dinh/68-cp-1996.md) | 01/11/1996 |  | Chính phủ | Nghị định quy định chi tiết việc thi hành Luật khoáng sản |
+| [60/CP](nghi-dinh/60-cp-1996.md) | 07/10/1996 |  | Chính phủ | Nghị định quy định về việc Chính phủ hướng dẫn và kiểm tra đối với Hội đồng nhân dân trong việc thực hiện các văn bản của cơ quan Nhà nước cấp trên |
+| [56/CP](nghi-dinh/56-cp-1996.md) | 02/10/1996 |  | Chính phủ | Nghị định về doanh nghiệp Nhà nước hoạt động công ích |
+| [55/CP](nghi-dinh/55-cp-1996.md) | 01/10/1996 |  | Chính phủ | Nghị định về hoạt động của tàu quân sự nước ngoài vào thăm nước Cộng hòa xã hội chủ nghĩa Việt Nam |
+| [52/CP](nghi-dinh/52-cp-1996.md) | 09/09/1996 |  | Chính phủ | Nghị định về việc điều chỉnh mức thuế môn bài |
+| [48/CP](nghi-dinh/48-cp-1996.md) | 12/08/1996 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực bảo vệ nguồn lợi thuỷ sản |
+| [44/CP](nghi-dinh/44-cp-1996.md) | 03/08/1996 |  | Chính phủ | Nghị định bổ sung Điều 1 của Nghị định số 89/CP ngày 17/8/94 của Chính phủ về việc thu tiền sử dụng đất và lệ phí địa chính |
+| [40/CP](nghi-dinh/40-cp-1996.md) | 05/07/1996 |  | Chính phủ | Nghị định về đảm bảo trật tự, an toàn giao thông đường thủy nội địa |
+| [29/CP](nghi-dinh/29-cp-1996.md) | 08/05/1996 |  | Chính phủ | Nghị định về chế độ nghỉ hưu do sắp xếp tổ chức và nhân sự |
+| [27/CP](nghi-dinh/27-cp-1996.md) | 06/05/1996 |  | Chính phủ | Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty than Việt Nam |
+| [19/CP](nghi-dinh/19-cp-1996.md) | 06/04/1996 |  | Chính phủ | Nghị định ban hành quy chế giáo dục tại xã, phường, thị trấn đối với những người vi phạm pháp luật |
+| [18/CP](nghi-dinh/18-cp-1996.md) | 04/04/1996 |  | Chính phủ | Nghị định về việc ban hành danh mục hàng hóa và thuế suất, thuế nhập khẩu để thực hiện chương trình giảm thuế hàng nhập khẩu từ các nước Cộng đồng Châu Âu (EU) cho năm 1996-1997 |
+| [09/CP](nghi-dinh/09-cp-1996.md) | 12/02/1996 |  | Chính phủ | Nghị định về chế độ quản lý, sử dụng đất quốc phòng, an ninh |
+| [08/CP](nghi-dinh/08-cp-1996.md) | 08/02/1996 |  | Chính phủ | Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Xi măng Việt Nam |
+| [01/CP](nghi-dinh/01-cp-1996.md) | 03/01/1996 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thương mại. |
+| [03/CP](nghi-dinh/03-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Thép Việt Nam |
+| [04/CP](nghi-dinh/04-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Hàng không Việt Nam |
+| [10/CP](nghi-dinh/10-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định ban hành quy chế quản lý dự trữ quốc gia |
+| [13/CP](nghi-dinh/13-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh về hàm, cấp ngoại giao |
+| [14/CP](nghi-dinh/14-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc quản lý giống vật nuôi |
+| [15/CP](nghi-dinh/15-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc quản lý thức ăn chăn nuôi |
+| [16/CP](nghi-dinh/16-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định việc xử phạt vi phạm hành chính trong lĩnh vực quản lý Nhà nước về hải quan |
+| [20/CP](nghi-dinh/20-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định ban hành Quy chế về cơ sở chữa bệnh theo Pháp lệnh xử lý vi phạm hành chính ngày 6-7-1995 |
+| [21/CP](nghi-dinh/21-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc sửa đổi, bổ sung Điều 5 và Điều 7 của Nghị định số 61/CP ngày 5-7-1994 của Chính phủ về mua bán và kinh doanh Nhà ở |
+| [23/CP](nghi-dinh/23-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về những quy định riêng đối với lao động nữ |
+| [25/CP](nghi-dinh/25-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định ban hành Quy chế Đại lý mua bán hàng hoá |
+| [26/CP](nghi-dinh/26-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định xử phạt vi phạm hành chính về bảo vệ môi trường |
+| [31/CP](nghi-dinh/31-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về tổ chức và hoạt động Công chứng Nhà nước |
+| [32/CP](nghi-dinh/32-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Phòng, chống lụt bão |
+| [33/CP](nghi-dinh/33-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định phê chuẩn Điều lệ về tổ chức và hoạt động của Tổng công ty Công nghiệp tàu thủy Việt Nam |
+| [36/CP](nghi-dinh/36-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc sửa đổi, bổ sung một số điều khoản của Quy chế ban hành kèm theo Nghị định 88/CP (14/12/1995) và Nghị định 194/CP (31/12/1994) của Chính phủ |
+| [38/CP](nghi-dinh/38-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động |
+| [49/CP](nghi-dinh/49-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự |
+| [50/CP](nghi-dinh/50-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về thành lập, tổ chức lại, giải thể và phá sản doanh nghiệp Nhà nước |
+| [54/CP](nghi-dinh/54-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc điều chỉnh mức thu lệ phí giao thông |
+| [61/CP](nghi-dinh/61-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc sửa đổi, bổ sung quy định cấp hiệu, phù hiệu và quân hàm của quân nhân chuyên nghiệp |
+| [62/CP](nghi-dinh/62-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc sửa đổi điểm 9 và điểm 10, Điều 4 Nghị định 96/CP ngày 27/12/1995 |
+| [63/CP](nghi-dinh/63-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết về sở hữu công nghiệp |
+| [64/CP](nghi-dinh/64-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc thành lập các phường mới thuộc thị xã Hải Dương, tỉnh Hải Hưng |
+| [72/CP](nghi-dinh/72-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính các huyện Quan Hoá, Như Xuân, Đông Sơn, Thiệu Yên thuộc tỉnh Thành Hoá |
+| [73/CP](nghi-dinh/73-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc thành lập các xã và thị trấn thuộc các huyện Kon Plông, Đắk Glei, Ngọc Hồi, Đắk Hà và thị xã Kon Tum, tỉnh Kon Tum |
+| [74/CP](nghi-dinh/74-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc thành lập quận Thanh Xuân, quận Cầu Giấy, thành lập và đổi tên một số phường thuộc thành phố Hà Nội |
+| [75/CP](nghi-dinh/75-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc thành lập Uỷ ban chứng khoán Nhà nước |
+| [76/CP](nghi-dinh/76-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định hướng dẫn thi hành một số quy định về quyền tác giả trong Bộ luật dân sự |
+| [77/CP](nghi-dinh/77-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản |
+| [78/CP](nghi-dinh/78-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ và kiểm dịch thực vật |
+| [82/CP](nghi-dinh/82-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định ban hành Danh mục hàng hoá của Việt Nam để thực hiện Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 1997 |
+| [83/CP](nghi-dinh/83-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định về việc thành lập huyện ĐaKrông thuộc tỉnh Quảng Trị |
+| [84/CP](nghi-dinh/84-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết việc thi hành Luật dầu khí |
+| [86/CP](nghi-dinh/86-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định ban hành Quy chế bán đấu giá tài sản |
+| [87/CP](nghi-dinh/87-cp-1996.md) | 01/01/1996 |  | Chính phủ | Nghị định quy định chi tiết việc phân cấp, quản lý, lập, chấp hành và quyết toán ngân sách Nhà nước |
+| [97/CP](nghi-dinh/97-cp-1995.md) | 27/12/1995 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế tiêu thụ đặc biệt và các luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt |
+| [98/CP](nghi-dinh/98-cp-1995.md) | 27/12/1995 |  | Chính phủ | Nghị định quy định việc thi hành Pháp lệnh khai thác và bảo vệ công trình thuỷ lợi |
+| [95/CP](nghi-dinh/95-cp-1995.md) | 23/12/1995 |  | Chính phủ | Nghị định về chế độ đãi ngộ đối với quân nhân, cán bộ đi chiến trường B,C,K trong thời kỳ chống Mĩ cứu nước không có thân nhân phải trực tiếp nuôi dưỡng và quân nhân, cán bộ được Đảng cử ở lại miền Nam sau Hiệp định Giơnevơ năm 1954 |
+| [92/CP](nghi-dinh/92-cp-1995.md) | 19/12/1995 |  | Chính phủ | Nghị định về giải quyết quyền lợi của người lao động ở doanh nghiệp bị tuyên bố phá sản |
+| [91/CP](nghi-dinh/91-cp-1995.md) | 18/12/1995 |  | Chính phủ | Nghị định về ban hành danh mục hàng hoá để thực hiện Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 1996 |
+| [88/CP](nghi-dinh/88-cp-1995.md) | 14/12/1995 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong các hoạt động văn hoá, dịch vụ văn hoá và phòng chống một số tệ nạn xã hội |
+| [71/CP](nghi-dinh/71-cp-1995.md) | 30/10/1995 |  | Chính phủ | Nghị định về việc thành lập thị trấn huyện lỵ huyện Xuyên Mộc, xã Lộc An thuộc Huyện Long Đất, tỉnh Bà Rịa - Vũng Tàu |
+| [65/CP](nghi-dinh/65-cp-1995.md) | 13/10/1995 |  | Chính phủ | Nghị định ban hành Quy chế quản lý các hoạt động trong lĩnh vực đá quý |
+| [58/CP](nghi-dinh/58-cp-1995.md) | 07/10/1995 |  | Chính phủ | Nghị định về việc thành lập và điều chỉnh địa giới thị trấn thuộc các huyện Quế Võ, Lục Ngạn, tỉnh Hà Bắc |
+| [59/CP](nghi-dinh/59-cp-1995.md) | 07/10/1995 |  | Chính phủ | Nghị định về việc chia huyện Điện Biên thuộc tỉnh Lai Châu |
+| [53/CP](nghi-dinh/53-cp-1995.md) | 07/08/1995 |  | Chính phủ | Nghị định về cơ cấu tổ chức của Tổng cục Du lịch |
+| [46/CP](nghi-dinh/46-cp-1995.md) | 17/07/1995 |  | Chính phủ | Nghị định phê chuẩn Điều lệ Tổ chức và hoạt động của Tổng công ty Lương thực miền Bắc |
+| [47/CP](nghi-dinh/47-cp-1995.md) | 17/07/1995 |  | Chính phủ | Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Lương thực miền Nam |
+| [45/CP](nghi-dinh/45-cp-1995.md) | 15/07/1995 |  | Chính phủ | Nghị định về việc ban hành Điều lệ Bảo hiểm xã hội đối với sĩ quan, quân nhân chuyên nghiệp, hạ sĩ quan, binh sĩ Quân đội nhân dân và Công an nhân dân |
+| [43/CP](nghi-dinh/43-cp-1995.md) | 13/07/1995 |  | Chính phủ | Nghị định về việc phê chuẩn Điều lệ Tổ chức và hoạt động của Tổng công ty Cao su Việt Nam |
+| [42/CP](nghi-dinh/42-cp-1995.md) | 08/07/1995 |  | Chính phủ | Nghị định ban hành quy chế hành nghề tư vấn pháp luật của tổ chức luật sư nước ngoài tại Việt Nam |
+| [41/CP](nghi-dinh/41-cp-1995.md) | 06/07/1995 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về kỷ luật lao động và trách nhiệm vật chất |
+| [37/CP](nghi-dinh/37-cp-1995.md) | 29/05/1995 |  | Chính phủ | Nghị định về tổ chức Tổng công ty Dầu mỏ và Khí đốt Việt Nam |
+| [34/CP](nghi-dinh/34-cp-1995.md) | 27/05/1995 |  | Chính phủ | Nghị định về nhiệm vụ, quyền hạn và tổ chức bộ máy Tổng cục Quản lý vốn và tài sản Nhà nước tại doanh nghiệp |
+| [35/CP](nghi-dinh/35-cp-1995.md) | 27/05/1995 |  | Chính phủ | Nghị định đặt Cục Dự trữ Quốc gia trực thuộc Chính phủ |
+| [28/CP](nghi-dinh/28-cp-1995.md) | 29/04/1995 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số Điều của Pháp lệnh ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng |
+| [22/CP](nghi-dinh/22-cp-1995.md) | 09/03/1995 |  | Chính phủ | Nghị định ban hành Bản quy định về phòng cháy, chữa cháy rừng |
+| [17/CP](nghi-dinh/17-cp-1995.md) | 06/02/1995 |  | Chính phủ | Nghị định ban hành Tiêu chuẩn hành lý miễn thuế của khách xuất nhập cảnh tại các cửa khẩu Việt Nam |
+| [05/CP](nghi-dinh/05-cp-1995.md) | 20/01/1995 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao |
+| [06/CP](nghi-dinh/06-cp-1995.md) | 20/01/1995 |  | Chính phủ | Nghị định quy định chi tiết một số Điều của Bộ Luật lao động về an toàn lao động, vệ sinh lao động |
+| [66/CP](nghi-dinh/66-cp-1995.md) | 01/01/1995 |  | Chính phủ | Nghị định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục dự trữ Quốc gia |
+| [67/CP](nghi-dinh/67-cp-1995.md) | 01/01/1995 |  | Chính phủ | Nghị định phê chuẩn Điều lệ về tổ chức và hoạt động của Tổng công ty Thuốc lá Việt Nam |
+| [96/CP](nghi-dinh/96-cp-1995.md) | 01/01/1995 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu |
+| [194/CP](nghi-dinh/194-cp-1994.md) | 31/12/1994 |  | Chính phủ | Nghị định về hoạt động quảng cáo trên lãnh thổ Việt Nam |
+| [195/CP](nghi-dinh/195-cp-1994.md) | 31/12/1994 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về thời giờ làm việc, thời giờ nghỉ ngơi |
+| [196/CP](nghi-dinh/196-cp-1994.md) | 31/12/1994 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về thỏa ước lao động tập thể |
+| [197/CP](nghi-dinh/197-cp-1994.md) | 31/12/1994 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về tiền lương |
+| [198/CP](nghi-dinh/198-cp-1994.md) | 31/12/1994 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về hợp đồng lao động |
+| [193/CP](nghi-dinh/193-cp-1994.md) | 29/12/1994 |  | Chính phủ | Nghị định quy định về lệ phí trước bạ |
+| [191/CP](nghi-dinh/191-cp-1994.md) | 28/12/1994 |  | Chính phủ | Nghị định về ban hành Quy chế Hình thành, thẩm định và thực hiện Dự án Đầu tư trực tiếp của nước ngoài |
+| [192/CP](nghi-dinh/192-cp-1994.md) | 28/12/1994 |  | Chính phủ | Nghị định về ban hành Quy chế Khu công nghiệp |
+| [190/CP](nghi-dinh/190-cp-1994.md) | 24/12/1994 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật Sửa đổi, bổ sung một số điều của Luật Nghĩa vụ quân sự về chế độ, chính sách đối với quân nhân chuyên nghiệp, hạ sĩ quan và binh sĩ |
+| [189/CP](nghi-dinh/189-cp-1994.md) | 23/12/1994 |  | Chính phủ | Nghị định hướng dẫn thi hành Luật Phá sản doanh nghiệp |
+| [188/CP](nghi-dinh/188-cp-1994.md) | 20/12/1994 |  | Chính phủ | Nghị định về việc thành lập Học viện Quốc phòng |
+| [187/CP](nghi-dinh/187-cp-1994.md) | 10/12/1994 |  | Chính phủ | Nghị định về nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Đầu tư phát triển trực thuộc Bộ Tài chính |
+| [186/CP](nghi-dinh/186-cp-1994.md) | 07/12/1994 |  | Chính phủ | Nghị định về việc thu lệ phí giao thông qua giá xăng dầu |
+| [184/CP](nghi-dinh/184-cp-1994.md) | 30/11/1994 |  | Chính phủ | Nghị định quy định về thủ tục kết hôn, nhận con ngoài giá thú, nuôi con nuôi, nhận đỡ đầu giữa công dân Việt Nam và người nước ngoài |
+| [182/CP](nghi-dinh/182-cp-1994.md) | 10/11/1994 |  | Chính phủ | Nghị định quy định chi tiết thi hành Nghị quyết số 216-NQ/UBTVQH9 ngày 30-8-1994 của UBTVQH về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số ngành nghề trong biểu thuế doanh thu |
+| [181/CP](nghi-dinh/181-cp-1994.md) | 09/11/1994 |  | Chính phủ | Nghị định về Chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Ban Tổ chức - Cán bộ Chính phủ |
+| [179/CP](nghi-dinh/179-cp-1994.md) | 02/11/1994 |  | Chính phủ | Nghị định sửa đổi, bổ sung Quy chế Đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam ban hành kèm theo Nghị định số 82-CP ngày 2-8-1994 |
+| [178/CP](nghi-dinh/178-cp-1994.md) | 28/10/1994 |  | Chính phủ | Nghị định về Nhiệm vụ, Quyền hạn và Tổ chức bộ máy Bộ Tài Chính |
+| [176/CP](nghi-dinh/176-cp-1994.md) | 20/10/1994 |  | Chính phủ | Nghị định về việc thi hành Pháp lệnh Quy định danh hiệu vinh dự Nhà nước "Bà mẹ Việt Nam anh hùng" |
+| [177/CP](nghi-dinh/177-cp-1994.md) | 20/10/1994 |  | Chính phủ | Nghị định về việc ban hành Điều lệ Quản lý đầu tư và xây dựng |
+| [175/CP](nghi-dinh/175-cp-1994.md) | 18/10/1994 |  | Chính phủ | Nghị định về hướng dẫn thi hành Luật Bảo vệ môi trường |
+| [174/CP](nghi-dinh/174-cp-1994.md) | 29/09/1994 |  | Chính phủ | Nghị định về quy định cơ cấu thành viên Uỷ ban Nhân dân và số Phó Chủ tịch Uỷ ban nhân dân các cấp |
+| [120/CP](nghi-dinh/120-cp-1994.md) | 17/09/1994 |  | Chính phủ | Nghị định ban hành Quy chế tạm thời về việc phát hành trái phiếu, cổ phiếu, cổ phiếu doanh nghiệp Nhà nước |
+| [119/CP](nghi-dinh/119-cp-1994.md) | 16/09/1994 |  | Chính phủ | Nghị định ban hành Quy định về việc quản lý, sử dụng hồ sơ địa giới, bản đồ địa giới và mốc địa giới hành chính các cấp |
+| [117/CP](nghi-dinh/117-cp-1994.md) | 07/09/1994 |  | Chính phủ | Nghị định về án phí, lệ phí Toà án |
+| [118/CP](nghi-dinh/118-cp-1994.md) | 07/09/1994 |  | Chính phủ | Nghị định về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam |
+| [114/CP](nghi-dinh/114-cp-1994.md) | 05/09/1994 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế chuyển quyền sử dụng đất |
+| [115/CP](nghi-dinh/115-cp-1994.md) | 05/09/1994 |  | Chính phủ | Nghị định ban hành Quy chế Hoạt động của Trường dạy nghề của nước ngoài tại Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [116/CP](nghi-dinh/116-cp-1994.md) | 05/09/1994 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Trọng tài kinh tế |
+| [100/CP](nghi-dinh/100-cp-1994.md) | 29/08/1994 |  | Chính phủ | Nghị định về việc thành lập quận Kiến An thuộc thành phố Hải Phòng |
+| [113/CP](nghi-dinh/113-cp-1994.md) | 29/08/1994 |  | Chính phủ | Nghị định về việc thành lập thị xã Cửa Lò thuộc tỉnh Nghệ An |
+| [94/CP](nghi-dinh/94-cp-1994.md) | 25/08/1994 |  | Chính phủ | Nghị định quy định chi tiết thi hành pháp lệnh về thuế nhà, đất và pháp lệnh sửa đổi, bổ xung một số điều của pháp lệnh về thuế nhà, đất |
+| [90/CP](nghi-dinh/90-cp-1994.md) | 17/08/1994 |  | Chính phủ | Nghị định ban hành Quy định về việc đền bù thiệt hại khi Nhà nước thu hồi đất để sử dụng vào mục đích quốc phòng, an ninh, lợi ích quốc gia, lợi ích công cộng |
+| [39/CP](nghi-dinh/39-cp-1994.md) | 18/05/1994 |  | Chính phủ | Nghị định về hệ thống tổ chức và nhiệm vụ, quyền hạn của Kiểm lâm |
+| [183/CP](nghi-dinh/183-cp-1994.md) | 01/01/1994 |  | Chính phủ | Nghị định quy định chi tiết thi hành Pháp lệnh về Cơ quan Đại diện nước Cộng hoà xã hội chủ nghĩa Việt Nam ở nước ngoài |
+| [102/CP](nghi-dinh/102-cp-1993.md) | 27/12/1993 |  | Chính phủ | Nghị định về việc thành lập thành phố Hạ Long thuộc tỉnh Quảng Ninh |
+| [93/CP](nghi-dinh/93-cp-1993.md) | 27/11/1993 |  | Chính phủ | Nghị định hướng dẫn thi hành Pháp lệnh Thú y |
+| [57/CP](nghi-dinh/57-cp-1993.md) | 01/01/1993 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức |
+| [339/HĐBT](nghi-dinh/339-hdbt-1992.md) | 22/09/1992 |  | Chính phủ | Nghị định về việc thi hành Pháp lệnh về thuế nhà, đất |
+| [05/CPb](nghi-dinh/05-cpb-1992.md) | 01/01/1992 |  | Chính phủ | Nghị định về việc thay chức danh người đứng đầu Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam |
+| [327/HĐBT](nghi-dinh/327-hdbt-1991.md) | 19/10/1991 |  | Chính phủ | Nghị định ban hành quy định về việc thi hành Pháp lệnh chất lượng hàng hoá |
+| [08/HĐBT](nghi-dinh/08-hdbt-1988.md) | 30/01/1988 |  | Chính phủ | Nghị định quy định chi tiết thi hành Luật thuế xuất khẩu, Thuế nhập khẩu hàng mậu dịch |
+| [161/HĐBT](nghi-dinh/161-hdbt-1987.md) | 27/08/1987 |  | Chính phủ | Nghị định quy định về việc nhập khẩu và tái xuất khẩu ô tô và các vật dụng cần thiết cho nhu cầu công tác và sinh hoạt của các cơ quan đại diện nước ngoài tại nước Cộng hoà xã hội chủ nghĩa Việt Nam |
+| [293/CP](nghi-dinh/293-cp-1981.md) | 04/07/1981 |  | Hội đồng Chính phủ | Nghị định về việc thi hành Pháp lệnh ngày 14/11/1979 về bảo vệ, chăm sóc và giáo dục trẻ em |
+| [150/CP](nghi-dinh/150-cp-1964.md) | 02/10/1964 |  | Hội đồng Chính phủ | Nghị định về việc cấp giấy chứng minh |
+| [104/CP](nghi-dinh/104-cp-1964.md) | 01/01/1964 |  | Hội đồng Chính phủ | Nghị định Ban hành Điều lệ đăng ký và quản lý hộ khẩu |
+| [331/TTg](nghi-dinh/331-ttg-1959.md) | 01/09/1959 |  | Chính phủ | Nghị định Quy định hệ thống cấp bậc hàm Công an nhân dân vũ trang và công an hiệu, cấp hiệu, phù hiệu của Công an nhân dân vũ trang |
+| [100/TTg](nghi-dinh/100-ttg-1959.md) | 03/03/1959 |  | Chính phủ | Nghị định về việc thống nhất các đơn vị bộ đội quốc phòng, công an biên phòng, cảnh sát vũ trang thành Công an nhân dân vũ trang |
+| [151/TTg](nghi-dinh/151-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định quy định tạm thời về trưng dụng ruộng đất |
+| [266/TTg](nghi-dinh/266-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Đổi tên Ban thi hành Hiệp định đình chiến trung ương là Ban thi hành Hiệp nghị Giơnevơ và quy định nhiệm vụ, tổ chức của Ban thi hành Hiệp định Giơnevơ |
+| [286/TTg](nghi-dinh/286-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Quy định việc người nước ngoài đăng ký khi đến Việt Nam |
+| [344/TTg](nghi-dinh/344-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Quy định thể lệ sử dụng, lắp đặt, dự trữ, vận chuyển, buôn bán, sửa chữa máy vô tuyến điện thu thanh, thu hình và khuếch đại phóng thanh |
+| [345/TTg](nghi-dinh/345-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Quy định thể lệ sử dụng tần số đối với các máy vô tuyến điện cố định hay lưu động |
+| [389/TTg](nghi-dinh/389-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Quy định việc cấp hộ chiếu |
+| [390/TTg](nghi-dinh/390-ttg-1959.md) | 01/01/1959 |  | Chính phủ | Nghị định Quy định việc thị thực hộ chiếu |
+| [246/TTg](nghi-dinh/246-ttg-1958.md) | 01/01/1958 |  | Chính phủ | Nghị định Ban hành thể lệ dùng súng săn |
+| [248/TTg](nghi-dinh/248-ttg-1958.md) | 01/01/1958 |  | Chính phủ | Nghị định Tổ chức việc kiểm dịch tại các hải cảng, sân bay, cửa khẩu quan trọng khác dọc theo biên giới nước Việt Nam dân chủ cộng hoà |
+| [301/TTg](nghi-dinh/301-ttg-1957.md) | 10/07/1957 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Luật số 103/SL-L005 ngày 20/5/1957 bảo đảm quyền tự do thân thể và quyền bất khả xâm phạm đối với nhà ở, đồ vật, thư tín của nhân dân |
+| [338/TTg](nghi-dinh/338-ttg-1957.md) | 01/01/1957 |  | Chính phủ | Nghị định ban hành Điều lệ tạm thời về huy động và sử dụng dân công trong thời kỳ kiến thiết hoà bình |
+| [519/TTg](nghi-dinh/519-ttg-1957.md) | 01/01/1957 |  | Chính phủ | Nghị định Quy định thể lệ về bảo tồn cổ tích |
+| [577/TTg](nghi-dinh/577-ttg-1957.md) | 01/01/1957 |  | Chính phủ | Nghị định Đặt giấy chứng minh và quy định thể lệ cấp phát giấy chứng minh |
+| [764/TTg](nghi-dinh/764-ttg-1956.md) | 08/05/1956 |  | Chính phủ | Nghị định Ban hành bản Điều lệ đăng ký hộ tịch |
+| [982/TTg](nghi-dinh/982-ttg-1956.md) | 01/01/1956 |  | Chính phủ | Nghị định Thành lập cục cảnh sát nhân dân thuộc Bộ Công an |
+| [532/TTg](nghi-dinh/532-ttg-1955.md) | 01/01/1955 |  | Chính phủ | Nghị định về việc thành lập Vụ quản lý nhân công |
 
 ## Pháp lệnh
 
@@ -3685,6 +4568,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [68/2010/QĐ-TTg](quyet-dinh/68-2010-qd-ttg.md) | 01/11/2010 | 20/12/2010 | THỦ TƯỚNG CHÍNH PHỦ | về việc quy định hội có tính chất đặc thù. |
 | [59/2010/QĐ-TTg](quyet-dinh/59-2010-qd-ttg.md) | 30/09/2010 | 15/11/2010 | THỦ TƯỚNG CHÍNH PHỦ | về việc ban hành định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2011. |
 | [53/2010/QĐ-TTg](quyet-dinh/53-2010-qd-ttg.md) | 20/08/2010 | 15/10/2010 | THỦ TƯỚNG CHÍNH PHỦ | quy định về chế độ đối với cán bộ, chiến sĩ Công an nhân dân tham gia kháng chiến chống Mỹ có dưới 20 năm công tác trong Công an nhân dân đã thôi việc, xuất ngũ về địa phương. |
+| [53/2002/QĐ-CP](quyet-dinh/53-2002-qd-cp.md) | 19/04/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khiếu nại, tố cáo và Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo |
 
 ## Thông tư
 
@@ -5281,3 +6165,4 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 |---|---|---|---|---|
 | [1346/BCA-C61](dinh-chinh/1346-bca-c61-2013.md) | 10/04/2013 | 10/04/2013 | BỘ CÔNG AN | Thông tư số 11/2013/TT- BCA ngày 01/3/2013 của Bộ Công an quy định chi tiết thi hành một số điều của Nghị định số 34/2010/NĐ-CP ngày 02/04/2010 và Nghị định số 71/2012/NĐ-CP ngày 19/9/2012 sửa đổi, bổ sung một số điều của Nghị định số 34/2010/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ. |
 | [79/CP-KGVX](dinh-chinh/79-cp-kgvx-2011.md) | 13/06/2011 | 13/06/2011 | CHÍNH PHỦ | về việc đính chính Nghị định số 29/2011/NĐ-CP ngày 18/4/2011 của Chính phủ quy định về đánh giá môi trường chiến lược, đánh giá tác động môi trường, cam kết bảo vệ môi trường. |
+| [181/ĐC-CP](dinh-chinh/181-dc-cp-2009.md) | 23/10/2009 |  | Chính phủ | Nghị định số 69/2009/NĐ-CP ngày 13 tháng 8 năm 2009 của Chính phủ Quy định bổ sung về quy hoạch sử dụng đất, giá đất, thu hồi đất, bồi thường, hỗ trợ và tái định cư |

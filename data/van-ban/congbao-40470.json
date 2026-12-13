@@ -529,7 +529,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT"
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT"
     },
     {
       "kind": "dieu",
@@ -623,7 +623,9 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "KHAI BÁO, ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN HÓA CHẤT"
+      "noi_dung": [
+        "KHAI BÁO, ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN HỂA CHẤT"
+      ]
     },
     {
       "kind": "dieu",

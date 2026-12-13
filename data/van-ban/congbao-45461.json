@@ -2357,7 +2357,9 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN"
+      "noi_dung": [
+        "QUẢN Lí CÁT, SỎI LỀNG SỄNG, LỀNG HỒ VÀ KHU VỰC BIỂN"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14416",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14416&classid=1",
+  "fetched_at": "2026-12-13T19:08:48.452856443Z",
+  "page_sha256": "46fba24f07cd31ced337de021d4611f941288b6fa3712adfd15a3e14cfa5bdbf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định danh mục hàng hoá nguy hiểm và việc vận tải hàng hoá nguy hiểm trên đường thuỷ nội địa"
+  },
+  "files": [
+    {
+      "name": "14841_nd29cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14841_nd29cp.rtf",
+      "path": "raw/vanban/14416/14841_nd29cp.rtf",
+      "sha256": "054086819c69398fb1a06303591531edb912d49143dee4b5f854ce071bc1e2a7",
+      "bytes": 3723773,
+      "content_type": "text/rtf"
+    }
+  ]
+}

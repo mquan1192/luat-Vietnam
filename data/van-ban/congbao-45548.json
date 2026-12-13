@@ -832,7 +832,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "MUA SẮM, THUÊ, KHOÁN KINH PHÍ SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP",
+      "tieu_de": "MUA SẮM, THUẤ, KHOÁN KINH PHÍ SỬ DỤNG TÀI SẢN CỄNG TẠI ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP",
       "vi_tri": "Chương III"
     },
     {
@@ -1198,8 +1198,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XỬ LÝ TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "XỬ Lí TÀI SẢN CỄNG TẠI ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP"
+      ]
     },
     {
       "kind": "dieu",
@@ -1897,7 +1899,10 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG HÓA ĐƠN BÁN TÀI SẢN CÔNG KHI XỬ LÝ TÀI SẢN CÔNG"
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG HỂA ĐƠN BÁN TÀI SẢN CỄNG",
+        "KHI XỬ LÝ TÀI SẢN CÔNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -2114,7 +2119,9 @@
     {
       "kind": "chuong",
       "so": "XIV",
-      "tieu_de": "CÔNG CỤ TÀI CHÍNH QUẢN LÝ RỦI RO ĐỐI VỚI TÀI SẢN CÔNG"
+      "noi_dung": [
+        "CỄNG CỤ TÀI CHÍNH QUẢN Lí RỦI RO ĐỐI VỚI TÀI SẢN CỄNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -2304,7 +2311,7 @@
         "1 Ghi rõ số, ngày, tháng, trích yếu của văn bản làm cơ sở cho việc bàn giao, tiếp nhận như: Quyết định của cơ quan, người có thẩm quyền về việc giao, khai thác, xử lý tài sản. Đối với trường hợp bàn giao, tiếp nhận do sáp nhập, hợp nhất, chia tách, giải thể thì ghi văn bản phê duyệt việc sáp nhập, hợp nhất, chia tách, giải thể của cơ quan, người có thẩm quyền. Đối với trường hợp bàn giao tài sản để phá dỡ hủy bỏ theo dự án được cơ quan, người có thẩm quyền phê duyệt, để giải phóng mặt bằng khi nhà nước thu hồi đất thì ghi Quyết định phê duyệt dự án, Quyết định thu hồi đất,...",
         "2 Căn cứ vào danh mục tài sản bàn giao, tiếp nhận cụ thể, bên giao, bên nhận bổ sung, chỉnh lý nội dung của các cột chỉ tiêu cho phù hợp. Ví dụ: khi bàn giao, tiếp nhận trụ sở làm việc, cơ sở hoạt động sự nghiệp bổ sung cột diện tích đất, diện tích sàn xây dựng nhà; khi bàn giao, tiếp nhận tài sản có quyết định xử lý gắn với việc chuyển đổi công năng sử dụng thì bổ sung cột mục đích sử dụng hiện tại, mục đích sử dụng sau khi chuyển đổi;...",
         "Mẫu số 03/TSC-ĐA",
-        "| TÊN CƠ QUAN CHỦ QUẢN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP Số:.../....-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày.... tháng.... năm..... |",
+        "| TẤN CƠ QUAN CHỦ QUẢN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP Số:.../....-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày.... tháng.... năm..... |",
         "ĐỀ ÁN",
         "Sử dụng tài sản công tại đơn vị sự nghiệp công lập vào mục đích",
         "kinh doanh/cho thuê/liên doanh, liên kết",
@@ -2452,7 +2459,7 @@
         "| (1) | (2) | (3) | (4) | (5) | (6) |",
         "| Cộng tiền bán tài sản: Số tiền viết bằng chữ: Người mua hàng (Ký, ghi rõ họ tên) Thủ trưởng đơn vị (Ký, ghi rõ họ tên) Các chỉ tiêu có dấu (*) chỉ áp dụng đối với tài sản là hàng hóa nhập khẩu bị tịch thu |",
         "Mẫu số 08a/TSC-QSDĐ",
-        "| CƠ QUAN QUẢN LÝ CẤP TRÊN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Số:... /........-...... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày....... tháng...... năm....... |",
+        "| CƠ QUAN QUẢN Lí CẤP TRẤN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN Lí, SỬ DỤNG ĐẤT Số:... /........-...... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày....... tháng...... năm....... |",
         "VĂN BẢN XÁC ĐỊNH GIÁ TRỊ QUYỀN SỬ DỤNG ĐẤT ĐỂ TÍNH VÀO",
         "GIÁ TRỊ TÀI SẢN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
         "Căn cứ Nghị định số 186/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công;",
@@ -2471,7 +2478,7 @@
         "2 Ghi cụ thể các hồ sơ pháp lý về đất như: Quyết định giao đất/cho thuê đất/công nhận quyền sử dụng đất; Hợp đồng thuê đất; các giấy tờ khác liên quan đến quyền sử dụng đất.",
         "3 Ghi tên cơ quan quản lý cấp trên trực tiếp của cơ quan/tổ chức/đơn vị.",
         "Mẫu số 08b/TSC-QSDĐ",
-        "| CƠ QUAN QUẢN LÝ CẤP TRÊN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Số:.../........-...... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày....... tháng...... năm....... |",
+        "| CƠ QUAN QUẢN Lí CẤP TRẤN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN Lí, SỬ DỤNG ĐẤT Số:.../........-...... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày....... tháng...... năm....... |",
         "VĂN BẢN ĐIỀU CHỈNH GIÁ TRỊ QUYỀN SỬ DỤNG ĐẤT ĐỂ TÍNH",
         "VÀO GIÁ TRỊ TÀI SẢN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
         "Căn cứ Nghị định số 186/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công;",

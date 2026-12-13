@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11376",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11376&classid=1",
+  "fetched_at": "2026-12-13T19:24:41.002404628Z",
+  "page_sha256": "f892e27c4376b66d7f52af38069a43d399dcb01f910d35896e9c6e41c527dd1c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "109/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 195/CP ngày 31 tháng 12 năm 1994 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều cuả Bộ luật Lao động về thời giờ làm việc, thời giờ nghỉ ngơi"
+  },
+  "files": [
+    {
+      "name": "11645_nd109cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11645_nd109cp.rtf",
+      "path": "raw/vanban/11376/11645_nd109cp.rtf",
+      "sha256": "57b2244d77cea74b33ed393b348fa1736487f254a7828504ad3582ada41d1ce0",
+      "bytes": 51643,
+      "content_type": "text/rtf"
+    }
+  ]
+}

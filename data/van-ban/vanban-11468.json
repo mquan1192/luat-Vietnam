@@ -1,0 +1,240 @@
+{
+  "id": "vanban-11468",
+  "so_ky_hieu": "06/2003/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2003-01-22",
+  "trich_yeu": "Nghị định Quy định về việc phân loại hàng hoá xuất khẩu, nhập khẩu",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11468&classid=1",
+    "fetched_at": "2026-12-13T19:24:16.618189614Z",
+    "page_sha256": "05b9007687e51677b2faf4b67f3c6b26914d21ea6f5331b45463ad2eca724148",
+    "files": [
+      {
+        "name": "11742_nd6cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11742_nd6cp.rtf",
+        "path": "raw/vanban/11468/11742_nd6cp.rtf",
+        "sha256": "4bbdae683c827c3ef0e04531964152386a2c1d282f9a74793da5d10ebda4cdab",
+        "bytes": 29280,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/06-2003-nd-cp.md",
+  "so_dieu": 12,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 06/2003/NĐ-CP |  |  | A.310 |",
+        "|  |  | Hà Nội, ngày 22 tháng 01 năm 2003 |",
+        "Nghị định của Chính phủ",
+        "Quy định về việc phân loại hàng hoá xuất khẩu, nhập khẩu",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Hải quan ngày 29 tháng 6 năm 2001;",
+        "Căn cứ Quyết định số 49/QĐ-CTN ngày 06 tháng 3 năm 1998 của Chủ tịch nước Cộng hoà xã hội chủ nghĩa Việt Nam;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh và đối tượng thực hiện",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nghị định này quy định về việc phân loại đối với hàng hoá xuất khẩu, nhập khẩu và hàng hoá khác có liên quan đến hoạt động xuất khẩu, nhập khẩu.",
+        "2. Đối tượng thực hiện Nghị định này bao gồm :",
+        "a) Tổ chức, cá nhân xuất khẩu, nhập khẩu hàng hoá;",
+        "b) Các cơ quan Nhà nước quản lý trong các lĩnh vực hải quan, thuế, thống kê, thương mại và các lĩnh vực quản lý nhà nước khác có liên quan đến hoạt động xuất khẩu, nhập khẩu hàng hoá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau :",
+        "1. \"Phân loại hàng hoá xuất khẩu, nhập khẩu\" là việc căn cứ vào tên gọi, mô tả về tính chất, thành phần, cấu tạo, công dụng, quy cách đóng gói và các thuộc tính khác của hàng hoá để xác định, sắp xếp hàng hoá vào một mã số nhất định theo Hệ thống hài hoà mô tả và mã hóa hàng hoá, Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam và các quy định khác của pháp luật có liên quan.",
+        "2. \"Công ước Quốc tế về Hệ thống hài hoà mô tả và mã hoá hàng hoá\" (International Convention on the Harmonized Commodity Description and Coding System) là Công ước do Hội đồng hợp tác Hải quan, nay gọi là Tổ chức Hải quan Thế giới (WCO) thông qua ngày 14 tháng 6 năm 1983 tại Bruxelles, Vương quốc Bỉ về \"Hệ thống hài hoà mô tả và mã hoá hàng hoá\", sau đây gọi tắt là Công ước HS.",
+        "3. \"Hệ thống hài hoà mô tả và mã hoá hàng hoá\", sau đây gọi tắt là Hệ thống hài hoà (viết tắt là HS) là hệ thống bao gồm các các quy tắc tổng quát, các chú giải bắt buộc và danh sách những nhóm hàng (mã 4 chữ số) và phân nhóm hàng (mã 6 chữ số) được sắp xếp một cách có hệ thống ứng với tên, mô tả và mã số hàng hóa.",
+        "Danh mục những nhóm hàng và phân nhóm hàng của Hệ thống hài hoà sau đây được gọi tắt là Danh mục HS.",
+        "4. \"Quy tắc tổng quát\" là 6 (sáu) quy tắc chung để giải thích Hệ thống hài hoà nhằm phân loại hàng hoá vào một nhóm, phân nhóm nhất định.",
+        "5. “Chú giải bắt buộc” là những nội dung giải thích các phần, chương và phân nhóm được gắn kèm ở đầu các phần, chương của Danh mục HS."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "Danh mục Hàng hoá xuất khẩu, nhập khẩu Việt nam",
+        "và phân loạI hàng hoá xuất khẩu, nhập khẩu"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam được xây dựng trên cơ sở áp dụng đầy đủ Hệ thống hài hoà và bao gồm :",
+        "a) Các quy tắc tổng quát, chú giải bắt buộc;",
+        "b) Danh mục hàng hoá được chi tiết ở cấp mã tối thiểu 8 (tám) chữ số; đơn vị tính và các nội dung giải thích kèm theo. Trong đó :",
+        "- 6 (sáu) chữ số đầu tuân thủ Danh mục HS;",
+        "- Các chữ số tiếp theo là mã chi tiết cấp quốc gia được mở rộng theo yêu cầu quản lý của Nhà nước.",
+        "2. Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.",
+        "3. Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam được sử dụng để :",
+        "a) Xây dựng Biểu thuế đối với hàng hoá xuất khẩu, nhập khẩu;",
+        "b) Phân loại hàng hoá xuất khẩu, nhập khẩu và các hàng hoá khác có liên quan đến hoạt động xuất khẩu, nhập khẩu;",
+        "c) Thống kê Nhà nước về hàng hoá xuất khẩu, nhập khẩu;",
+        "d) Phục vụ công tác quản lý nhà nước về hàng hoá xuất khẩu, nhập khẩu trong lĩnh vực thương mại và các lĩnh vực khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "áp dụng điều ước quốc tế",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Trường hợp điều ước quốc tế mà Cộng hoà xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác với Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam thì thực hiện theo quy định tại điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Phân loại hàng hoá xuất khẩu, nhập khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Việc phân loại hàng hoá xuất khẩu, nhập khẩu phải căn cứ vào Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam quy định tại Điều 3, Điều 4 Nghị định này; các quy định liên quan đến phân loại hàng hoá xuất khẩu, nhập khẩu do cơ quan nhà nước có thẩm quyền ban hành và hồ sơ, tài liệu kỹ thuật, các thông tin khác có liên quan đến hàng hoá xuất khẩu, nhập khẩu cần phân loại.",
+        "2. Trường hợp sau khi đã thực hiện việc phân loại hàng hoá theo quy định tại khoản 1 Điều này mà chưa xác định được tên gọi, mô tả và mã số của hàng hoá xuất khẩu, nhập khẩu thì phải lấy mẫu hàng hoá để phân tích, giám định phục vụ cho việc phân loại.",
+        "Việc lấy mẫu, phân tích, giám định hàng hoá xuất khẩu, nhập khẩu thực hiện theo quy định tại Điều 9 Nghị định số 101/2001/NĐ-CP ngày 31 tháng 12 năm 2001 của Chính phủ quy định chi tiết thi hành một số điều của Luật Hải quan về thủ tục hải quan, chế độ kiểm tra, giám sát hải quan.",
+        "3. Phân loại hàng hoá xuất khẩu, nhập khẩu được thực hiện trước khi xuất khẩu, nhập khẩu hàng hoá, trong quá trình thực hiện thủ tục hải quan và kiểm tra sau thông quan."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "Quyền và nghĩa vụ của người khai hải quan;",
+        "trách nhiệm, quyền hạn của các cơ quan nhà nước trong việc phân loại hàng hoá xuất khẩu, nhập khẩu"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Quyền và nghĩa vụ của người khai hải quan",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Quyền của người khai hải quan :",
+        "a) Được đề nghị xem xét hoặc lấy mẫu hàng hoá dưới sự giám sát của cán bộ, công chức hải quan trước khi tiến hành thủ tục hải quan để thực hiện việc phân loại hàng hoá xuất khẩu, nhập khẩu;",
+        "b) Được quyền khiếu nại về kết quả phân loại hàng hoá xuất khẩu, nhập khẩu theo quy định tại Điều 9 Nghị định này.",
+        "2. Nghĩa vụ của người khai hải quan :",
+        "a) Cung cấp các hồ sơ, tài liệu, thông tin có liên quan đến hàng hoá xuất khẩu, nhập khẩu để phục vụ cho việc phân loại, xác định mã số của hàng hoá; cung cấp mẫu hàng hoá để phân tích, giám định theo yêu cầu của cơ quan Hải quan;",
+        "b) Kê khai chính xác tên gọi, mô tả và mã số hàng hoá xuất khẩu, nhập khẩu trên tờ khai hải quan và chịu trách nhiệm trước pháp luật về tính chính xác của nội dung đã kê khai."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Trách nhiệm, quyền hạn của Bộ Tài chính",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chủ trì, phối hợp với cơ quan liên quan xây dựng và ban hành Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam;",
+        "2. Chỉ đạo và tổ chức thực hiện thống nhất việc phân loại hàng hoá xuất khẩu, nhập khẩu theo quy định tại Nghị định này;",
+        "3. Là cơ quan đầu mối của Chính phủ Việt Nam thực hiện quyền, nghĩa vụ của Việt Nam trong việc tham gia Công ước HS và thực hiện phân loại hàng hoá theo HS."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Trách nhiệm của các Bộ, ngành liên quan",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong phạm vi chức năng, quyền hạn của mình khi ban hành các quy định hoặc xem xét, giải quyết các vấn đề có liên quan đến hàng hoá xuất khẩu, nhập khẩu phải thực hiện theo đúng các quy định của Nghị định này; phối hợp với Bộ Tài chính trong việc triển khai thực hiện Công ước HS và xây dựng Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "Khiếu nại, giải quyết khiếu nại và xử lý vi phạm"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Khiếu nại và giải quyết khiếu nại",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Người khai hải quan nếu có căn cứ cho rằng việc phân loại hàng hoá xuất khẩu, nhập khẩu của cơ quan Hải quan không đúng với quy định tại Nghị định này thì có quyền khiếu nại đến người có thẩm quyền giải quyết khiếu nại lần đầu thuộc cấp hải quan trực tiếp làm thủ tục hải quan và phân loại hàng hoá xuất khẩu, nhập khẩu. Trong khi chờ giải quyết, người khai hải quan vẫn phải thực hiện theo quyết định của cơ quan Hải quan về phân loại hàng hoá xuất khẩu, nhập khẩu.",
+        "2. Trường hợp người khai hải quan không đồng ý với quyết định giải quyết khiếu nại của người có thẩm quyền giải quyết khiếu nại quy định tại khoản 1 Điều này hoặc quá thời hạn quy định mà khiếu nại chưa được giải quyết thì có quyền khiếu nại đến người có thẩm quyền giải quyết khiếu nại tiếp theo, hoặc khởi kiện ra Toà án theo quy định của pháp luật.",
+        "3. Thủ tục, thời hiệu khiếu nại; thời hạn, thủ tục và thẩm quyền giải quyết khiếu nại thực hiện theo quy định của pháp luật về khiếu nại và các quy định khác của pháp luật khác có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Xử lý vi phạm",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tổ chức, cá nhân vi phạm các quy định tại Nghị định này thì tuỳ theo tính chất, mức độ vi phạm mà bị xử phạt vi phạm hành chính, xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "noi_dung": [
+        "điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng công báo.",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Trước ngày 01 tháng 7 năm 2003 Bộ Tài chính ban hành Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam. Trong thời gian Bộ Tài chính chưa ban hành Danh mục hàng hoá xuất khẩu, nhập khẩu Việt Nam thì vẫn áp dụng Danh mục hiện hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Bộ Tài chính hướng dẫn thi hành Nghị định này.",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "TM. Chính phủ",
+        "Nơi nhận : Thủ tướng",
+        "- Ban Bí thư Trung ương Đảng,",
+        "- Thủ tướng, các Phó thủ tướng Chính phủ,",
+        "- Các Bộ, cơ quan ngang Bộ, cơ",
+        "quan thuộc Chính phủ,",
+        "- HĐND, UBND các tỉnh,",
+        "thành phố trực thuộc Trung ương,",
+        "- Văn phòng Quốc hội,",
+        "- Văn phòng Chủ tịch nước,",
+        "- Văn phòng TW và các Ban của Đảng,",
+        "- Viện Kiểm sát nhân dân tối cao",
+        "- Toà án nhân dân tối cao,",
+        "- Cơ quan TW của các đoàn thể, Phan Văn Khải đã ký",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN, CÁC CỤC, VỤ,",
+        "các đơn vị trực thuộc,",
+        "- Lưu : KTTH ( 5b ), Văn thư."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

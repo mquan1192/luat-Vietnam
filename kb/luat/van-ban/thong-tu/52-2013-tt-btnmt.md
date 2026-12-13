@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T15:25:31.513813429+00:00
   - Điều 9. Điều kiện đối với phương tiện giao thông đường sắt khi vận chuyển hàng nguy hiểm
   - Điều 10. Điều kiện đối với người điều khiển phương tiện vận chuyển và người áp tải hàng nguy hiểm
   - Điều 11. Thuê vận chuyển hàng nguy hiểm
-- **Chương III. TRÌNH TỰ, THỦ TỤC CẤP GIẤY PHÉP VẬN CHUYỂN HÀNG NGUY HIỂM BẰNG PHƯƠNG TIỆN GIAO THÔNG CƠ GIỚI ĐƯỜNG BỘ**
+- **Chương III. TRÈNH TỰ, THỦ TỤC CẤP GIẤY PHẪP VẬN CHUYỂN HÀNG NGUY HIỂM BẰNG PHƯƠNG TIỆN GIAO THỄNG CƠ GIỚI ĐƯỜNG BỘ**
   - Điều 12. Thẩm quyền cấp Giấy phép vận chuyển hàng nguy hiểm
   - Điều 13. Hồ sơ đề nghị cấp Giấy phép vận chuyển hàng nguy hiểm bằng phương tiện giao thông cơ giới đường bộ
   - Điều 14. Trình tự cấp Giấy phép vận chuyển hàng nguy hiểm
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T15:25:31.513813429+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -258,7 +258,7 @@ Chủ hàng nguy hiểm phải có hợp đồng kinh tế hoặc thỏa thuận
 
 3. Việc thuê vận chuyển hàng nguy hiểm phải phù hợp với quy định của Bộ luật Dân sự.
 
-### Chương III. TRÌNH TỰ, THỦ TỤC CẤP GIẤY PHÉP VẬN CHUYỂN HÀNG NGUY HIỂM BẰNG PHƯƠNG TIỆN GIAO THÔNG CƠ GIỚI ĐƯỜNG BỘ
+### Chương III. TRÈNH TỰ, THỦ TỤC CẤP GIẤY PHẪP VẬN CHUYỂN HÀNG NGUY HIỂM BẰNG PHƯƠNG TIỆN GIAO THỄNG CƠ GIỚI ĐƯỜNG BỘ
 
 ##### Điều 12. Thẩm quyền cấp Giấy phép vận chuyển hàng nguy hiểm
 
@@ -878,7 +878,7 @@ STT
 
 Hóa chất Không để lẫn với Đồng, chromium, thép, hầu hết các kim loại hoặc muối của nó, Hydro peroxide các loại cồn, acetone, các chất hữu cơ, aniline, nitromethane, dung dịch dễ cháy Fuming nitric acid, các axít khác, các khí ôxy hóa, acetylene, Hydrogen sulfide ammonia (dung dịch hoặc khan), hydrogen Hypochlorite Các loại axít, các bon hoạt tính I-ốt Acetylene, ammonia (dung dịch hoặc khan), hydro Thủy ngân Acetylene, fulminic acid, ammonia Nitrate Sulfuric acid Acetic acid, aniline, chromic acid, hydrocyanic acid, Nitric acid (nồng độ hydrogen sulfide, dung dịch dễ cháy, các khí dễ cháy, đồng, cao) đồng thau, các kim loại nặng khác Nitrites Các loại axít Nitroparaffins Bazơ vô cơ, amines Oxalic acid Bạc, thủy ngân Các loại dầu, mỡ, hydro; dung dịch dễ cháy, các chất rắn Oxygen hoặc các chất khí Acetic anhydride, bismuth và các hợp kim của nó, các loại Perchloric acid cồn, giấy, gỗ, mỡ và dầu Peroxides, hữu cơ Các loại axít (hữu cơ hoặc khoáng), tránh ma sát, để lạnh Phosphorus (trắng) Không khí, ôxy, kiềm, các chất khử Kali Carbon tetrachloride, carbon dioxide, nước Kali chlorate và Sulfuric và các axít khác, các kim loại kiềm, magiê và canxi perchlorate Kali permanganate Glycerin, ethylene glycol, benzaldehyde, sulfuric acid Selenic Các chất khử Acetylene, oxalic acid, tartaric acid, các hợp chất amoni, Bạc fulminic acid Natri Carbon tetrachloride, carbon dioxide, nước Natri nitrite Ammonium nitrate và các muối amoni khác Ethyl hoặc cồn metyl, glacial acetic acid, acetic anhydride, Natri peroxide benzaldehyde, carbon disulfide, glycerin, ethylene glycol, ethyl acetate, methyl acetate, furfural Sulfide Các loại axít Potassium chlorate, potassium perchlorate, potassium Axit Sulfuric permanganate (hoặc các hợp chất với các kim loại nhẹ tương tự, như là natri, lithium...) Tellurides Các chất khử Bột kẽm Lưu huỳnh
 
-Phụ lục 3 MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Ban hành kèm theo Thông tư số 52/2013/TT-BTNMT ngày 27 tháng 12 năm 2013 của Bộ trưởng Bộ Tài nguyên và Môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM Kính gửi:................................................................................
+Phụ lục 3 MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Ban hành kốm theo Thụng tư số 52/2013/TT-BTNMT ngày 27 thỏng 12 năm 2013 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM Kớnh gửi:................................................................................
 
 Tên tổ chức/cá nhân đề nghị cấp Giấy phép vận chuyển .....................................
 
@@ -916,7 +916,7 @@ Tôi cam kết bảo đảm an toàn khi tham gia giao thông và thực hiện 
 
 Đại diện tổ chức, cá nhân (Ký tên, đóng dấu)
 
-Phụ lục 4 MẪU BẢNG KÊ DANH MỤC, KHỐI LƯỢNG VÀ LỊCH TRÌNH VẬN CHUYỂN; DANH SÁCH PHƯƠNG TIỆN VẬN CHUYỂN, NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN VẬN CHUYỂN VÀ NGƯỜI ÁP TẢI HÀNG NGUY HIỂM (Ban hành kèm theo Thông tư số 52/2013/TT-BTNMT ngày 27 tháng 12 năm 2013 của Bộ trưởng Bộ Tài nguyên và Môi trường) DANH MỤC, KHỐI LƯỢNG VÀ LỊCH TRÌNH VẬN CHUYỂN;
+Phụ lục 4 MẪU BẢNG Kấ DANH MỤC, KHỐI LƯỢNG VÀ LỊCH TRÈNH VẬN CHUYỂN; DANH SÁCH PHƯƠNG TIỆN VẬN CHUYỂN, NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN VẬN CHUYỂN VÀ NGƯỜI ÁP TẢI HÀNG NGUY HIỂM (Ban hành kốm theo Thụng tư số 52/2013/TT-BTNMT ngày 27 thỏng 12 năm 2013 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) DANH MỤC, KHỐI LƯỢNG VÀ LỊCH TRÈNH VẬN CHUYỂN;
 
 DANH SÁCH PHƯƠNG TIỆN VẬN CHUYỂN, NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN VẬN CHUYỂN VÀ NGƯỜI ÁP TẢI HÀNG NGUY HIỂM
 
@@ -936,7 +936,7 @@ Lịch trình vận chuyển (6) Người Người Khối Thời điều Phươn
 
 (7, 8): Ghi rõ họ tên và số Giấy chứng minh nhân dân/Hộ chiếu, ngày cấp, nơi cấp.
 
-Phụ lục 5 MẪU KẾ HOẠCH PHÒNG NGỪA VÀ ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG TRONG VẬN CHUYỂN HÀNG NGUY HIỂM (Ban hành kèm theo Thông tư số 52/2013/TT-BTNMT ngày 27 tháng 12 năm 2013 của Bộ trưởng Bộ Tài nguyên và Môi trường) I. Thông tin về loại hàng nguy hiểm cần vận chuyển
+Phụ lục 5 MẪU KẾ HOẠCH PHỀNG NGỪA VÀ ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG TRONG VẬN CHUYỂN HÀNG NGUY HIỂM (Ban hành kốm theo Thụng tư số 52/2013/TT-BTNMT ngày 27 thỏng 12 năm 2013 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) I. Thụng tin về loại hàng nguy hiểm cần vận chuyển
 
 1. Tên hàng nguy hiểm, loại, nhóm hàng, số UN, mã số CAS, số hiệu nguy hiểm;
 
@@ -1096,7 +1096,7 @@ Biên bản lập xong hồi...... giờ.... phút, ngày.... tháng.... năm...
 
 Giấy đăng ký phương tiện vận chuyển Chủ phương tiện vận chuyển hàng nguy hiểm/Chủ hàng nguy hiểm (Ký tên, đóng dấu) Trưởng đoàn kiểm tra (Ký, ghi rõ họ tên)
 
-Phụ lục 9 MẪU GIẤY PHÉP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Ban hành kèm theo Thông tư số 52/2013/TT-BTNMT ngày 27 tháng 12 năm 2013 của Bộ trưởng Bộ Tài nguyên và Môi trường) BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG TỔNG CỤC MÔI TRƯỜNG
+Phụ lục 9 MẪU GIẤY PHẪP VẬN CHUYỂN HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Ban hành kốm theo Thụng tư số 52/2013/TT-BTNMT ngày 27 thỏng 12 năm 2013 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG TỔNG CỤC MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

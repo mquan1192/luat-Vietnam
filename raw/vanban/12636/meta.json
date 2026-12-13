@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12636",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12636&classid=1",
+  "fetched_at": "2026-12-13T19:15:41.620962722Z",
+  "page_sha256": "1017e99f171b5f6034b22a52f13d7567154b7fdd840915ea93362d27d27660ec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "61/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Cà Mau nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12965_nd61cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12965_nd61cp.rtf",
+      "path": "raw/vanban/12636/12965_nd61cp.rtf",
+      "sha256": "a4281c51c0dc90ae167bf33a69a4521a7961a2f4d1a61a0cf2b43f97e5acde96",
+      "bytes": 32849,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12526",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12526&classid=1",
+  "fetched_at": "2026-12-13T19:16:52.853405212Z",
+  "page_sha256": "910399a64edcf9a2c4cad8fa0113c6643b12eeedfa7a7fb069315788d6329e00",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh mức lương hưu của người nghỉ hưu trước tháng 4 năm 1993"
+  },
+  "files": [
+    {
+      "name": "12850_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12850_nd31cp.rtf",
+      "path": "raw/vanban/12526/12850_nd31cp.rtf",
+      "sha256": "62f585a259408139b168ad1045d8f4d6f18e563c9115fe0a18da986491397bb9",
+      "bytes": 12690,
+      "content_type": "text/rtf"
+    }
+  ]
+}

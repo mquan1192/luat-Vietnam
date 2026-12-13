@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11135&classid=1",
+  "fetched_at": "2026-12-13T19:25:36.013071504Z",
+  "page_sha256": "634e83805eec16fb08073a5f17587dc294f2d68b0df154dc2334f0a6a3fa9073",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "82/2002/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Lạng Sơn, thuộc tỉnh Lạng Sơn"
+  },
+  "files": [
+    {
+      "name": "11399_nd82cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11399_nd82cp.rtf",
+      "path": "raw/vanban/11135/11399_nd82cp.rtf",
+      "sha256": "181905b628e51d8c9dd68be1cb6ce3f1aba0b868391461fe05bf77ea3cabe377",
+      "bytes": 10874,
+      "content_type": "text/rtf"
+    }
+  ]
+}

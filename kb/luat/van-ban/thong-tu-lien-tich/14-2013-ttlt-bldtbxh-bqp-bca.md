@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T15:20:00.361001251+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHÒNG - BỘ CÔNG AN BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHÒNG BỘ CÔNG AN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHỀNG - BỘ CỄNG AN BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI BỘ QUỐC PHỀNG BỘ CỄNG AN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -143,7 +143,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..............., ngày...... tháng....... năm............
 
-THÔNG BÁO TÌNH HÌNH SỬ DỤNG LAO ĐỘNG TẠI THỜI ĐIỂM NGÀY 31/12/2013
+THỄNG BÁO TÈNH HÈNH SỬ DỤNG LAO ĐỘNG TẠI THỜI ĐIỂM NGÀY 31/12/2013
 
 Kính gửi: Bộ Lao động - Thương binh và Xã hội (Cục Việc làm) Thực hiện Thông tư liên tịch số 14/2013/TTLT-BLĐTBXH-BQP-BCA ngày 22/8/2013 của liên tịch Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Công an hướng dẫn thực hiện Khoản 2 Điều 10 của Nghị định số 127/2008/NĐ-CP đã được sửa đổi, bổ sung về việc thông báo với cơ quan lao động khi có biến động lao động làm việc tại các đơn vị thuộc lực lượng vũ trang, Bộ Quốc phòng/Bộ Công an thông báo tình hình sử dụng lao động tại thời điểm 31/12/2013 như sau:
 

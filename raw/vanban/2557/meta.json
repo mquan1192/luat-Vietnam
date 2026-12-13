@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2557",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2557&classid=1",
+  "fetched_at": "2026-12-13T19:42:30.788458921Z",
+  "page_sha256": "793b50c5120d52a1ca42323ac68f69e66772146eaefde1deacc0c74caa3c5e2b",
+  "attrs": {
+    "Cơ quan ban hành": "Hội đồng Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1964",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "104/CP",
+    "Trích yếu": "Nghị định Ban hành Điều lệ đăng ký và quản lý hộ khẩu"
+  },
+  "files": [
+    {
+      "name": "2557_nd104hdcp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2557_nd104hdcp.rtf",
+      "path": "raw/vanban/2557/2557_nd104hdcp.rtf",
+      "sha256": "ec6be8180b255014f6a7d1e2c2ccc99dae45a3be93c082cfd6252d54234d0aba",
+      "bytes": 21353,
+      "content_type": "text/rtf"
+    }
+  ]
+}

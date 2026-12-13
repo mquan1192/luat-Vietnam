@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14799",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14799&classid=1",
+  "fetched_at": "2026-12-13T19:06:29.792566221Z",
+  "page_sha256": "0beedd7e3efdcc2e31d388dc526ba405b3170b6d226d40953eed5e89abb56141",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "102/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc quận Thanh Khê và huyện Hoà Vang; thành lập quận Cẩm Lệ, thành phố Đà Nẵng"
+  },
+  "files": [
+    {
+      "name": "15281_nd102cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15281_nd102cp.rtf",
+      "path": "raw/vanban/14799/15281_nd102cp.rtf",
+      "sha256": "1379ace23b40a52a336c761ed936604874d5b91d481654c60bcf44039387d2b1",
+      "bytes": 22851,
+      "content_type": "text/rtf"
+    }
+  ]
+}

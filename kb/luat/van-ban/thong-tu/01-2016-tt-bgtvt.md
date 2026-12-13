@@ -120,13 +120,13 @@ fetched_at: 2026-12-13T05:35:52.577253487+00:00
   - Điều 77. Thu thập thông tin về nguy cơ uy hiếp an ninh hàng không
   - Điều 78. Phạm vi áp dụng kiểm soát an ninh hàng không tăng cường
   - Điều 79. Các biện pháp kiểm soát an ninh hàng không tăng cường
-- **Mục 7. CUNG CẤP, SỬ DỤNG THÔNG TIN VỀ HÀNH KHÁCH, HÀNG HÓA VÀ AN NINH HỆ THỐNG THÔNG TIN CHUYÊN NGÀNH HÀNG KHÔNG**
+- **Mục 7. CUNG CẤP, SỬ DỤNG THỄNG TIN VỀ HÀNH KHÁCH, HÀNG HỂA VÀ AN NINH HỆ THỐNG THỄNG TIN CHUYẤN NGÀNH HÀNG KHỄNG**
   - Điều 80. Nguyên tắc sử dụng, cung cấp thông tin về nhân thân hành khách, người gửi, người nhận hàng hóa
   - Điều 81. Bảo vệ hệ thống thông tin chuyên ngành hàng không
 - **Mục 8. KIỂM SOÁT AN NINH NỘI BỘ**
   - Điều 82. Nguyên tắc thực hiện kiểm soát an ninh nội bộ đối với nhân viên hàng không
   - Điều 83. Trách nhiệm của các cơ quan, đơn vị trong công tác kiểm soát an ninh nội bộ
-- **Chương III. XỬ LÝ VỤ VIỆC VI PHẠM AN NINH HÀNG KHÔNG VÀ ĐỐI PHÓ VỚI HÀNH VI CAN THIỆP BẤT HỢP PHÁP**
+- **Chương III. XỬ Lí VỤ VIỆC VI PHẠM AN NINH HÀNG KHỄNG VÀ ĐỐI PHỂ VỚI HÀNH VI CAN THIỆP BẤT HỢP PHÁP**
 - **Mục 1. XỬ LÝ VỤ VIỆC VI PHẠM AN NINH HÀNG KHÔNG**
   - Điều 84. Nguyên tắc xử lý vi phạm
   - Điều 85. Trách nhiệm, quy trình xử lý đối với vụ việc vi phạm an ninh hàng không
@@ -143,7 +143,7 @@ fetched_at: 2026-12-13T05:35:52.577253487+00:00
   - Điều 95. Tiêu chuẩn, nhiệm vụ của người đứng đầu tổ chức bảo đảm an ninh hàng không của người khai thác cảng hàng không, sân bay; hãng hàng không Việt Nam; doanh nghiệp cung cấp dịch vụ không lưu; doanh nghiệp sản xuất, bảo dưỡng, sửa chữa tàu bay, thiết bị tàu bay; doanh nghiệp kinh doanh hàng không chung
   - Điều 96. Cấp giấy phép, gia hạn, bổ sung, phục hồi năng định nhân viên kiểm soát an ninh hàng không
   - Điều 97. Đánh giá chất lượng nhân viên kiểm soát an ninh hàng không
-- **Chương V. CÔNG TRÌNH, TRANG BỊ, THIẾT BỊ, PHƯƠNG TIỆN VÀ VŨ KHÍ, CÔNG CỤ HỖ TRỢ PHỤC VỤ BẢO ĐẢM AN NINH HÀNG KHÔNG**
+- **Chương V. CỄNG TRÈNH, TRANG BỊ, THIẾT BỊ, PHƯƠNG TIỆN VÀ VŨ KHÍ, CỄNG CỤ HỖ TRỢ PHỤC VỤ BẢO ĐẢM AN NINH HÀNG KHỄNG**
   - Điều 98. Yêu cầu an ninh đối với việc thiết kế, xây dựng cảng hàng không, sân bay, công trình hàng không
   - Điều 99. Các công trình phục vụ bảo đảm an ninh hàng không
   - Điều 100. Thiết bị, phương tiện bảo đảm an ninh hàng không
@@ -184,7 +184,7 @@ fetched_at: 2026-12-13T05:35:52.577253487+00:00
 - **Chương 1. QUY ĐỊNH CHUNG**
 - **Chương 2. PHÂN PHỐI, KIỂM SOÁT, QUẢN LÝ VÀ SỬA ĐỔI, CẬP NHẬT QUY CHẾ**
 - **Chương 3. CƠ CẤU TỔ CHỨC, TRÁCH NHIỆM ĐẢM BẢO AN NINH HÀNG KHÔNG**
-- **Chương 4. RANH GIỚI KHU VỰC HẠN CHẾ CỦA CÔNG TY VÀ CÁC BIỆN PHÁP ĐẢM BẢO AN NINH A. ĐỐI VỚI DOANH NGHIỆP XỬ LÝ HÀNG HÓA, BƯU GỬI ĐỂ ĐƯA LÊN TÀU BAY**
+- **Chương 4. RANH GIỚI KHU VỰC HẠN CHẾ CỦA CỄNG TY VÀ CÁC BIỆN PHÁP ĐẢM BẢO AN NINH A. ĐỐI VỚI DOANH NGHIỆP XỬ Lí HÀNG HỂA, BƯU GỬI ĐỂ ĐƯA LẤN TÀU BAY**
 - **Chương 5. HỆ THỐNG THẺ, GIẤY PHÉP KIỂM SOÁT AN NINH VÀ NIÊM PHONG AN NINH NỘI BỘ**
 - **Chương 6. KIỂM SOÁT CHẤT LƯỢNG AN NINH NỘI BỘ**
 - **Chương 7. CÔNG TÁC HUẤN LUYỆN AN NINH HÀNG KHÔNG**
@@ -1828,7 +1828,7 @@ _01/2016/TT-BGTVT · Chương II > Mục 6_
 
 2. Cục Hàng không Việt Nam chỉ đạo triển khai thực hiện các biện pháp kiểm soát an ninh hàng không tăng cường tương ứng với cấp độ được áp dụng. Người khai thác cảng hàng không, sân bay, hãng hàng không, doanh nghiệp cung cấp dịch vụ không lưu và các cơ quan, đơn vị liên quan phải thực hiện ngay theo chỉ đạo của Cục Hàng không Việt Nam.
 
-#### Mục 7. CUNG CẤP, SỬ DỤNG THÔNG TIN VỀ HÀNH KHÁCH, HÀNG HÓA VÀ AN NINH HỆ THỐNG THÔNG TIN CHUYÊN NGÀNH HÀNG KHÔNG
+#### Mục 7. CUNG CẤP, SỬ DỤNG THỄNG TIN VỀ HÀNH KHÁCH, HÀNG HỂA VÀ AN NINH HỆ THỐNG THỄNG TIN CHUYẤN NGÀNH HÀNG KHỄNG
 
 ##### Điều 80. Nguyên tắc sử dụng, cung cấp thông tin về nhân thân hành khách, người gửi, người nhận hàng hóa
 
@@ -1896,7 +1896,7 @@ d) Có người hoặc bộ phận chuyên trách hoặc kiêm nhiệm bảo đ�
 
 đ) Doanh nghiệp quản lý, sử dụng nhân viên hàng không phải xây dựng các tiêu chí để tuyển dụng, bố trí sắp xếp phù hợp đối với từng loại nhân viên hàng không; phối hợp với cơ quan an ninh có thẩm quyền thuộc Bộ Công an để kiểm tra nhân thân đối với nhân viên hàng không là người nước ngoài.
 
-### Chương III. XỬ LÝ VỤ VIỆC VI PHẠM AN NINH HÀNG KHÔNG VÀ ĐỐI PHÓ VỚI HÀNH VI CAN THIỆP BẤT HỢP PHÁP
+### Chương III. XỬ Lí VỤ VIỆC VI PHẠM AN NINH HÀNG KHỄNG VÀ ĐỐI PHỂ VỚI HÀNH VI CAN THIỆP BẤT HỢP PHÁP
 
 #### Mục 1. XỬ LÝ VỤ VIỆC VI PHẠM AN NINH HÀNG KHÔNG
 
@@ -2272,7 +2272,7 @@ c) Trách nhiệm, thái độ phục vụ trong công việc.
 
 3. Văn bản đánh giá và xếp loại nhân viên kiểm soát an ninh hàng không phải được lưu giữ tại đơn vị chủ quản.
 
-### Chương V. CÔNG TRÌNH, TRANG BỊ, THIẾT BỊ, PHƯƠNG TIỆN VÀ VŨ KHÍ, CÔNG CỤ HỖ TRỢ PHỤC VỤ BẢO ĐẢM AN NINH HÀNG KHÔNG
+### Chương V. CỄNG TRÈNH, TRANG BỊ, THIẾT BỊ, PHƯƠNG TIỆN VÀ VŨ KHÍ, CỄNG CỤ HỖ TRỢ PHỤC VỤ BẢO ĐẢM AN NINH HÀNG KHỄNG
 
 ##### Điều 98. Yêu cầu an ninh đối với việc thiết kế, xây dựng cảng hàng không, sân bay, công trình hàng không
 
@@ -2934,7 +2934,7 @@ BỘ TRƯỞNG
 
 Đinh La Thăng
 
-Phụ lục I ĐỀ CƯƠNG CHƯƠNG TRÌNH AN NINH HÀNG KHÔNG CỦA NGƯỜI KHAI THÁC CẢNG HÀNG KHÔNG, SÂN BAY (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) CHƯƠNG TRÌNH AN NINH HÀNG KHÔNG CẢNG HÀNG KHÔNG ... (tên cảng hàng không)
+Phụ lục I ĐỀ CƯƠNG CHƯƠNG TRÈNH AN NINH HÀNG KHỄNG CỦA NGƯỜI KHAI THÁC CẢNG HÀNG KHỄNG, SÂN BAY (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) CHƯƠNG TRÈNH AN NINH HÀNG KHỄNG CẢNG HÀNG KHỄNG ... (tờn cảng hàng khụng)
 
 ### Chương I. QUY ĐỊNH CHUNG
 
@@ -3210,7 +3210,7 @@ Phụ lục I ĐỀ CƯƠNG CHƯƠNG TRÌNH AN NINH HÀNG KHÔNG CỦA NGƯỜI 
 
 ### Chương XII. DANH MỤC CÁC PHỤ LỤC
 
-Phụ lục II ĐỀ CƯƠNG CHƯƠNG TRÌNH AN NINH HÀNG KHÔNG CỦA HÃNG HÀNG KHÔNG, NGƯỜI KHAI THÁC TÀU BAY VIỆT NAM (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) CHƯƠNG TRÌNH AN NINH HÀNG KHÔNG HÃNG HÀNG KHÔNG/NGƯỜI KHAI THÁC TÀU BAY ... (tên hãng hàng không/người khai thác tàu bay) I. QUY ĐỊNH CHUNG
+Phụ lục II ĐỀ CƯƠNG CHƯƠNG TRÈNH AN NINH HÀNG KHỄNG CỦA HÃNG HÀNG KHỄNG, NGƯỜI KHAI THÁC TÀU BAY VIỆT NAM (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) CHƯƠNG TRÈNH AN NINH HÀNG KHỄNG HÃNG HÀNG KHÔNG/NGƯỜI KHAI THÁC TÀU BAY ... (tờn hóng hàng không/người khai thỏc tàu bay) I. QUY ĐỊNH CHUNG
 
 1. Mục đích, phạm vi áp dụng.
 
@@ -3284,7 +3284,7 @@ VI. BẢO VỆ TÀI LIỆU VII. AN NINH ĐỐI VỚI HÀNH KHÁCH, HÀNH LÝ XÁ
 
 4. Vận chuyển đối tượng tiềm ẩn uy hiếp an ninh hàng không.
 
-VIII. AN NINH ĐỐI VỚI HÀNH LÝ KÝ GỬI IX. ĐỒNG BỘ HÀNH KHÁCH VÀ HÀNH LÝ X. AN NINH ĐỐI VỚI SUẤT ĂN VÀ ĐỒ VẬT PHỤC VỤ TRÊN TÀU BAY XI. VỆ SINH TÀU BAY XII. AN NINH HÀNG HÓA, BƯU GỬI
+VIII. AN NINH ĐỐI VỚI HÀNH Lí Kí GỬI IX. ĐỒNG BỘ HÀNH KHÁCH VÀ HÀNH Lí X. AN NINH ĐỐI VỚI SUẤT ĂN VÀ ĐỒ VẬT PHỤC VỤ TRẤN TÀU BAY XI. VỆ SINH TÀU BAY XII. AN NINH HÀNG HỂA, BƯU GỬI
 
 1. Quy định chung.
 
@@ -3356,7 +3356,7 @@ XIX. BẢO VỆ TỔ BAY VÀ TRỤ SỞ XX. QUY CHẾ KIỂM SOÁT AN NINH NỘI
 
 XXI. PHỤ LỤC
 
-Phụ lục III ĐỀ CƯƠNG QUY CHẾ AN NINH HÀNG KHÔNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ KHÔNG LƯU (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) QUY CHẾ AN NINH HÀNG KHÔNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ KHÔNG LƯU
+Phụ lục III ĐỀ CƯƠNG QUY CHẾ AN NINH HÀNG KHỄNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ KHỄNG LƯU (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) QUY CHẾ AN NINH HÀNG KHỄNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ KHỄNG LƯU
 
 1. Quy định chung 1.1. Mục đích, phạm vi, đối tượng áp dụng.
 
@@ -3518,7 +3518,7 @@ k) Đào tạo, huấn luyện.
 
 9. Các phụ lục:
 
-Phụ lục IV ĐỀ CƯƠNG QUY CHẾ AN NINH HÀNG KHÔNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ HÀNG KHÔNG TẠI CẢNG HÀNG KHÔNG, SÂN BAY; DOANH NGHIỆP SẢN XUẤT, SỬA CHỮA, BẢO DƯỠNG TÀU BAY, THIẾT BỊ TÀU BAY; DOANH NGHIỆP XỬ LÝ HÀNG HÓA, BƯU GỬI ĐỂ ĐƯA LÊN TÀU BAY (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) QUY CHẾ AN NINH HÀNG KHÔNG CỦA... (tên đơn vị xây dựng quy chế)
+Phụ lục IV ĐỀ CƯƠNG QUY CHẾ AN NINH HÀNG KHỄNG CỦA DOANH NGHIỆP CUNG CẤP DỊCH VỤ HÀNG KHỄNG TẠI CẢNG HÀNG KHỄNG, SÂN BAY; DOANH NGHIỆP SẢN XUẤT, SỬA CHỮA, BẢO DƯỠNG TÀU BAY, THIẾT BỊ TÀU BAY; DOANH NGHIỆP XỬ Lí HÀNG HỂA, BƯU GỬI ĐỂ ĐƯA LẤN TÀU BAY (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) QUY CHẾ AN NINH HÀNG KHỄNG CỦA... (tờn đơn vị xõy dựng quy chế)
 
 ### Chương 1. QUY ĐỊNH CHUNG
 
@@ -3586,7 +3586,7 @@ b) Báo cáo định kỳ 6 tháng, năm.
 
 6.3. Sơ đồ khu vực hạn chế, cách ly.
 
-### Chương 4. RANH GIỚI KHU VỰC HẠN CHẾ CỦA CÔNG TY VÀ CÁC BIỆN PHÁP ĐẢM BẢO AN NINH A. ĐỐI VỚI DOANH NGHIỆP XỬ LÝ HÀNG HÓA, BƯU GỬI ĐỂ ĐƯA LÊN TÀU BAY
+### Chương 4. RANH GIỚI KHU VỰC HẠN CHẾ CỦA CỄNG TY VÀ CÁC BIỆN PHÁP ĐẢM BẢO AN NINH A. ĐỐI VỚI DOANH NGHIỆP XỬ Lí HÀNG HỂA, BƯU GỬI ĐỂ ĐƯA LẤN TÀU BAY
 
 1. Phạm vi quản lý và khu vực hạn chế, cách ly của doanh nghiệp.
 
@@ -4024,15 +4024,15 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-DANH SÁCH TRÍCH NGANG CÁN BỘ, NHÂN VIÊN CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG DÀI HẠN
+DANH SÁCH TRÍCH NGANG CÁN BỘ, NHÂN VIẤN CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHỄNG, SÂN BAY Cể GIÁ TRỊ SỬ DỤNG DÀI HẠN
 
 Đơn vị...............................
 
 ..........................................
 
-Phụ lục VI DANH SÁCH TRÍCH NGANG CÁN BỘ, NHÂN VIÊN CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG DÀI HẠN (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục VI DANH SÁCH TRÍCH NGANG CÁN BỘ, NHÂN VIẤN CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHỄNG, SÂN BAY Cể GIÁ TRỊ SỬ DỤNG DÀI HẠN (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải)
 
-Phụ lục VII MẪU TỜ KHAI CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG DÀI HẠN (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM SOCIALIST REPUBLIC OF VIETNAM Độc lập - Tự do - Hạnh phúc Independence - Freedom - Happiness ..., ngày... tháng... năm...
+Phụ lục VII MẪU TỜ KHAI CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHỄNG, SÂN BAY Cể GIÁ TRỊ SỬ DỤNG DÀI HẠN (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM SOCIALIST REPUBLIC OF VIETNAM Độc lập - Tự do - Hạnh phỳc Independence - Freedom - Happiness ..., ngày... thỏng... năm...
 
 Ảnh màu Color photo 04 cm x 06 cm (dấu giáp lai đóng kèm) (the joint-page-seal attached) ..., date... month... year...
 
@@ -4170,7 +4170,7 @@ Số:..........................
 
 Cổng ra
 
-Phụ lục VIII MẪU DANH SÁCH PHƯƠNG TIỆN ĐỀ NGHỊ CẤP GIẤY PHÉP KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG DÀI HẠN/NGẮN HẠN (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số Tên phương TT tiện Biển kiểm soát Cổng vào
+Phụ lục VIII MẪU DANH SÁCH PHƯƠNG TIỆN ĐỀ NGHỊ CẤP GIẤY PHẪP KIỂM SOÁT AN NINH CẢNG HÀNG KHỄNG, SÂN BAY Cể GIÁ TRỊ SỬ DỤNG DÀI HẠN/NGẮN HẠN (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Số Tờn phương TT tiện Biển kiểm soỏt Cổng vào
 
 THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ
 
@@ -4184,7 +4184,7 @@ Yêu cầu: Nộp kèm bản sao các tài liệu đã khai. Nếu danh sách ph
 
 Số Tên phương TT tiện Sổ chứng nhận kiểm Giấy đăng ký phương định ATKT và BVMT tiện(1)/Giấy phép khai giao thông(1)/Biên bản thác thiết bị hàng kiểm định đủ tiêu chuẩn (2) không khai thác an toàn, kỹ thuật, môi trường(2)
 
-Phụ lục IX MẪU DANH SÁCH ĐỀ NGHỊ CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG NGẮN HẠN (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày....... tháng....... năm.......
+Phụ lục IX MẪU DANH SÁCH ĐỀ NGHỊ CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHỄNG, SÂN BAY Cể GIÁ TRỊ SỬ DỤNG NGẮN HẠN (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ......., ngày....... thỏng....... năm.......
 
 DANH SÁCH ĐỀ NGHỊ CẤP THẺ KIỂM SOÁT AN NINH CẢNG HÀNG KHÔNG, SÂN BAY CÓ GIÁ TRỊ SỬ DỤNG NGẮN HẠN
 
@@ -4234,7 +4234,7 @@ THỦ TRƯỞNG ĐƠN VỊ
 
 - Lưu...
 
-Phụ lục XI CÁC YÊU CẦU ĐỐI VỚI HÀNG RÀO, CỔNG, CỬA, RÀO CHẮN, HỆ THỐNG CHIẾU SÁNG, CA-ME-RA GIÁM SÁT, VỌNG GÁC, ĐƯỜNG TUẦN TRA TẠI CẢNG HÀNG KHÔNG, SÂN BAY, CƠ SỞ CUNG CẤP DỊCH VỤ HÀNG KHÔNG (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục XI CÁC YẤU CẦU ĐỐI VỚI HÀNG RÀO, CỔNG, CỬA, RÀO CHẮN, HỆ THỐNG CHIẾU SÁNG, CA-ME-RA GIÁM SÁT, VỌNG GÁC, ĐƯỜNG TUẦN TRA TẠI CẢNG HÀNG KHỄNG, SÂN BAY, CƠ SỞ CUNG CẤP DỊCH VỤ HÀNG KHỄNG (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải)
 
 1. Yêu cầu chung về hàng rào 1.1. Hàng rào vành đai của cảng hàng không, sân bay, cơ sở cung cấp dịch vụ đảm bảo hoạt động bay; hàng rào bao quanh khu bay và khu vực hạn chế khác, trừ các khu vực hạn chế trong nhà ga phải được xây dựng phù hợp với quy hoạch tổng thể của cảng hàng không, sân bay, cơ sở cung cấp dịch vụ đảm bảo hoạt động bay.
 
@@ -4504,7 +4504,7 @@ Cán bộ, chiến sĩ cảnh vệ của Việt Nam thực hiện nhiệm vụ t
 
 Nhân viên an ninh trên không thực hiện nhiệm vụ bảo đảm an ninh trên chuyến bay.
 
-TÔI CAM KẾT THỰC HIỆN TRONG QUÁ TRÌNH CHỜ LÊN TÀU BAY VÀ TRONG SUỐT THỜI GIAN BAY:
+TỄI CAM KẾT THỰC HIỆN TRONG QUÁ TRÈNH CHỜ LẤN TÀU BAY VÀ TRONG SUỐT THỜI GIAN BAY:
 
 1. Không để lộ súng cho người khác biết.
 
@@ -4512,7 +4512,7 @@ TÔI CAM KẾT THỰC HIỆN TRONG QUÁ TRÌNH CHỜ LÊN TÀU BAY VÀ TRONG SU�
 
 3. Tuân thủ yêu cầu của người chỉ huy tàu bay khi ở trên tàu bay.
 
-TÔI ĐÃ XUẤT TRÌNH GIẤY TỜ CHỨNG MINH ĐƯỢC PHÉP MANG VŨ KHÍ VÀ ĐANG THỰC HIỆN NHIỆM VỤ CHO CƠ QUAN ĐƯỢC NÊU Ở TRÊN
+TỄI ĐÃ XUẤT TRÈNH GIẤY TỜ CHỨNG MINH ĐƯỢC PHẪP MANG VŨ KHÍ VÀ ĐANG THỰC HIỆN NHIỆM VỤ CHO CƠ QUAN ĐƯỢC NẤU Ở TRẤN
 
 ____________________________
 
@@ -4796,7 +4796,7 @@ KẾT QUẢ KIỂM TRA √ = BÁO ĐỘNG X = KHÔNG
 
 KHUYẾN NGHỊ HIỆU CHỈNH
 
-GHI CHÚ BỘ OTP PHẢI ĐẶT TRONG HÕM NHỎ Ở LƯNG VỚI ỐNG CHÚC XUỐNG DƯỚI VÀ TAY CẦM QUAY SANG BÊN PHẢI. NGƯỜI KIỂM TRA ĐI QUA CỔNG TỪ ÍT NHẤT 5 LẦN THEO HƯỚNG ĐI THÔNG THƯỜNG TÊN NGƯỜI GIÁM SẤT
+GHI CHÚ BỘ OTP PHẢI ĐẶT TRONG HẾM NHỎ Ở LƯNG VỚI ỐNG CHÚC XUỐNG DƯỚI VÀ TAY CẦM QUAY SANG BẤN PHẢI. NGƯỜI KIỂM TRA ĐI QUA CỔNG TỪ ÍT NHẤT 5 LẦN THEO HƯỚNG ĐI THỄNG THƯỜNG TẤN NGƯỜI GIÁM SẤT
 
 NGƯỜI GIÁM SÁT KÝ TÊN
 
@@ -5352,7 +5352,7 @@ Cơ quan
 
 - Báo cáo này được hoàn thành và gửi tới ICAO trong vòng sáu mươi ngày kể từ khi xảy ra sự cố với các thông tin liên quan.
 
-Phụ lục XXIV CÁC MẪU BIÊN BẢN VI PHẠM AN NINH HÀNG KHÔNG (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải) A. MẪU BIÊN BẢN VI PHẠM AN NINH HÀNG KHÔNG TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN LẬP BIÊN BẢN Độc lập - Tự do - Hạnh phúc Số:......../..........
+Phụ lục XXIV CÁC MẪU BIẤN BẢN VI PHẠM AN NINH HÀNG KHỄNG (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải) A. MẪU BIẤN BẢN VI PHẠM AN NINH HÀNG KHỄNG TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN LẬP BIẤN BẢN Độc lập - Tự do - Hạnh phỳc Số:......../..........
 
 (Địa danh........), ngày... tháng..... năm 20......
 
@@ -5422,7 +5422,7 @@ Người lập biên bản (Ký, ghi rõ họ tên) Bộ phận an ninh hàng kh
 
 Đơn vị nhận bàn giao không phải Cảng vụ, như Đồn Công an...., Hải quan cửa khẩu...., Công an Phường......
 
-B. MẪU BIÊN BẢN BÀN GIAO TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN LẬP BIÊN BẢN
+B. MẪU BIẤN BẢN BÀN GIAO TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN LẬP BIẤN BẢN
 
 Số:
 
@@ -5560,7 +5560,7 @@ Nơi nhận:
 
 - Lưu.....
 
-D. MẪU BÁO CÁO KẾT QUẢ XỬ LÝ CỤC HÀNG KHÔNG VIỆT NAM CẢNG VỤ HÀNG KHÔNG........
+D. MẪU BÁO CÁO KẾT QUẢ XỬ Lí CỤC HÀNG KHỄNG VIỆT NAM CẢNG VỤ HÀNG KHỄNG........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -5602,7 +5602,7 @@ Nơi nhận:
 
 - Lưu.....
 
-Phụ lục XXV TÚI ĐỰNG CHẤT LỎNG ĐƯỢC PHÉP MANG THEO NGƯỜI, HÀNH LÝ XÁCH TAY TRÊN CHUYẾN BAY QUỐC TẾ (Ban hành kèm theo Thông tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục XXV TÚI ĐỰNG CHẤT LỎNG ĐƯỢC PHẪP MANG THEO NGƯỜI, HÀNH Lí XÁCH TAY TRẤN CHUYẾN BAY QUỐC TẾ (Ban hành kốm theo Thụng tư số 01/2016/TT-BGTVT ngày 01/02/2016 của Bộ trưởng Bộ Giao thụng vận tải)
 
 1. Túi đựng 1000 mi-li-lít chất lỏng hành khách mua ngoài khu vực cách ly 1.1. Túi nhựa trong suốt; kích cỡ túi đựng đủ chứa không quá 10 lọ 100 mi-li-lít (không quá 25 cen-ti-mét x 20 cen-ti-mét).
 

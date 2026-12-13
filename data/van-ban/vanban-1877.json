@@ -1,0 +1,57 @@
+{
+  "id": "vanban-1877",
+  "so_ky_hieu": "102/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1993-12-27",
+  "trich_yeu": "Nghị định về việc thành lập thành phố Hạ Long thuộc tỉnh Quảng Ninh",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1877&classid=1",
+    "fetched_at": "2026-12-13T19:36:49.637420446Z",
+    "page_sha256": "823c37b778bff7ac5a9a3a11ee6d44aa5360997031b5e890558f9a0b5020975f",
+    "files": [
+      {
+        "name": "1877_nd102cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1877_nd102cp.rtf",
+        "path": "raw/vanban/1877/1877_nd102cp.rtf",
+        "sha256": "f7f7e442a2ac550b5699d2580c6cc44d5d0b19d8bcd5f4ca32c70be665ac08ab",
+        "bytes": 5397,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/102-cp-1993.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 102-CP NGÀY 27-12-1993",
+        "VỀ VIỆC THÀNH LẬP THÀNH PHỐ HẠ LONG THUỘC TỈNH QUẢNG NINH.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Uỷ ban nhân dân tỉnh Quảng Ninh và Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thành phố Hạ Long thuộc tỉnh Quảng Ninh trên cơ sở thị xã Hồng Gai.",
+        "Thành phố Hạ Long có các đơn vị hành chính cơ sở, diện tích, dân số và địa giới hành chính của thị xã Hồng Gai cũ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban nhân dân tỉnh Quảng Ninh và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

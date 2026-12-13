@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12362",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12362&classid=1",
+  "fetched_at": "2026-12-13T19:19:20.119347916Z",
+  "page_sha256": "50165f29eaa44c086806c3d485717c4fb806c35ff36a75fa31ba60749523915c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "135/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về kiểm tra và xử lý văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "12683_nd135cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12683_nd135cp.rtf",
+      "path": "raw/vanban/12362/12683_nd135cp.rtf",
+      "sha256": "0dd41b8d20f9324175ec1279cdce4352e41b10f6d63ec8eeed24c950130f597a",
+      "bytes": 125565,
+      "content_type": "text/rtf"
+    }
+  ]
+}

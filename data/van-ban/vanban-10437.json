@@ -1,0 +1,82 @@
+{
+  "id": "vanban-10437",
+  "so_ky_hieu": "28/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-03-22",
+  "trich_yeu": "Nghị định về thành lập thị trấn Lương Bằng, huyện Kim Động, tỉnh Hưng Yên",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10437&classid=1",
+    "fetched_at": "2026-12-13T19:27:19.446529734Z",
+    "page_sha256": "22b60e8ef5c505ede4a5cb5a1b8278de27eda1797135bff39b1b604a8e02931b",
+    "files": [
+      {
+        "name": "10651_nd28cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10651_nd28cp.rtf",
+        "path": "raw/vanban/10437/10651_nd28cp.rtf",
+        "sha256": "0c54331cd89d35d91fe71f4a8e87fb28d6e6bdc5b32f8d7bedddd4d20fbef466",
+        "bytes": 7800,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/28-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 28/2002/NĐ-CP |  | -------------------------------------------------------------- | HL32 |",
+        "|  |  | Hà Nội, ngày 22 tháng 3 năm 2002 |",
+        "nghị định của chính phủ",
+        "Về việc thành lập thị trấn Lương Bằng, huyện Kim Động,",
+        "tỉnh Hưng Yên",
+        "_____",
+        "chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Hưng Yên và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập thị trấn Lương Bằng, thị trấn huyện lỵ huyện Kim Động, tỉnh Hưng Yên trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Lương Bằng.",
+        "Thị trấn Lương Bằng có 755 ha diện tích tự nhiên và 9.173 nhân khẩu.",
+        "Địa giới hành chính thị trấn Lương Bằng : Đông giáp xã Vũ Xá; Tây giáp xã Song Mai; Nam giáp xã Hiệp Cường và huyện Tiên Lữ; Bắc giáp xã Chính Nghĩa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Hưng Yên, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "TM. Chính phủ",
+        "Thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Hưng Yên,",
+        "- Ban Tổ chức Trung ương,",
+        "- Ban Tổ chức - Cán bộ Chính phủ,",
+        "- Các Bộ : Công an, Quốc phòng,",
+        "- Các Tổng cục : Thống kê, Địa chính,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "các Vụ : ĐP1, TCCB, TH, Phan Văn Khải đã ký",
+        "- Lưu : NC (5b), Văn thư."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14834",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14834&classid=1",
+  "fetched_at": "2026-12-13T19:06:21.188022677Z",
+  "page_sha256": "eb7bbf1d9f09ca410b0c16e5062b9b99982f81d8c0955362bd6d4587ac578a44",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "106/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực về bảo vệ an toàn công trình lưới điện cao áp"
+  },
+  "files": [
+    {
+      "name": "15326_nd106cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15326_nd106cp.rtf",
+      "path": "raw/vanban/14834/15326_nd106cp.rtf",
+      "sha256": "e47768c997a54861701a20629845bcd85f15b9b66eef817985bddd13460b2abd",
+      "bytes": 108871,
+      "content_type": "text/rtf"
+    }
+  ]
+}

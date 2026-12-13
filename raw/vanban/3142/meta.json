@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3142",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3142&classid=1",
+  "fetched_at": "2026-12-13T19:33:48.190253850Z",
+  "page_sha256": "b843ecb31d78a2ad90f3be2d5170ad27aa62ac179250242a3b8f94be4d150afc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "33/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ về tổ chức và hoạt động của Tổng công ty Công nghiệp tàu thủy Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3142_nd33cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3142_nd33cp.rtf",
+      "path": "raw/vanban/3142/3142_nd33cp.rtf",
+      "sha256": "de8739038cb23b65fd52c9c0551c9e7cdd98d28f2e2b622d05cf9ec086768d25",
+      "bytes": 117464,
+      "content_type": "text/rtf"
+    }
+  ]
+}

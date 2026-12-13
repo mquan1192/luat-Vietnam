@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12304",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12304&classid=1",
+  "fetched_at": "2026-12-13T19:19:43.316273997Z",
+  "page_sha256": "f1a9e16fbef631da866480e9b9a25cc61e60aee45b4334127bc486dd6efb3e2b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/10/2003",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "121/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về chế độ, chính sách đối với cán bộ, công chức ở xã, phường, thị trấn"
+  },
+  "files": [
+    {
+      "name": "12624_nd121cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12624_nd121cp.rtf",
+      "path": "raw/vanban/12304/12624_nd121cp.rtf",
+      "sha256": "9758790510e2cc2ebcfbf52e1fdbaa055e884c17f3d74255f4d0dbdabcf92f2e",
+      "bytes": 25224,
+      "content_type": "text/rtf"
+    }
+  ]
+}

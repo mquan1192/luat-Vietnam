@@ -283,7 +283,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 206. Giải quyết tranh chấp lao động tập thể về lợi ích của Hội đồng trọng tài lao động
   - Điều 207. Thời hiệu yêu cầu giải quyết tranh chấp lao động tập thể về quyền
   - Điều 208. Cấm hành động đơn phương trong khi tranh chấp lao động tập thể đang được giải quyết
-- **Mục 4. ĐÌNH CÔNG VÀ GIẢI QUYẾT ĐÌNH CÔNG**
+- **Mục 4. ĐÌNH CỄNG VÀ GIẢI QUYẾT ĐÌNH CỄNG**
   - Điều 209. Đình công
   - Điều 210. Tổ chức và lãnh đạo đình công
   - Điều 211. Trình tự đình công
@@ -298,7 +298,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 220. Trường hợp không được đình công
   - Điều 221. Quyết định hoãn, ngừng đình công
   - Điều 222. Xử lý cuộc đình công không đúng trình tự, thủ tục
-- **Mục 5. TÒA ÁN XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG**
+- **Mục 5. TỀA ÁN XẪT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CỄNG**
   - Điều 223. (được bãi bỏ)
   - Điều 224. (được bãi bỏ)
   - Điều 225. (được bãi bỏ)
@@ -2929,7 +2929,7 @@ _52/VBHN-VPQH · Chương XIV > Mục 3_
 
 Khi vụ việc tranh chấp lao động tập thể đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia.
 
-#### Mục 4. ĐÌNH CÔNG VÀ GIẢI QUYẾT ĐÌNH CÔNG
+#### Mục 4. ĐÌNH CỄNG VÀ GIẢI QUYẾT ĐÌNH CỄNG
 
 ##### Điều 209. Đình công
 
@@ -3101,7 +3101,7 @@ _52/VBHN-VPQH · Chương XIV > Mục 4_
 
 2. Trong thời hạn 12 giờ, kể từ khi nhận được thông báo của Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện chủ trì, phối hợp với cơ quan quản lý nhà nước về lao động, công đoàn cùng cấp và các cơ quan, tổ chức có liên quan trực tiếp gặp gỡ người sử dụng lao động và Ban chấp hành công đoàn cơ sở hoặc công đoàn cấp trên để nghe ý kiến và hỗ trợ các bên tìm biện pháp giải quyết, đưa hoạt động sản xuất kinh doanh trở lại bình thường.
 
-#### Mục 5. TÒA ÁN XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG
+#### Mục 5. TỀA ÁN XẪT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CỄNG
 
 ##### Điều 223. (được bãi bỏ)
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12665",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12665&classid=1",
+  "fetched_at": "2026-12-13T19:14:38.636496670Z",
+  "page_sha256": "fab2c5e08e03c181eae58913ebacfcda5e75bf46f11412cf37e42e508da50b65",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "88/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bắc Giang nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12994_nd88cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12994_nd88cp.rtf",
+      "path": "raw/vanban/12665/12994_nd88cp.rtf",
+      "sha256": "deede8ba9547e55328262b09c2a483492fcad8fea687c6893ff05c735533dbc6",
+      "bytes": 15631,
+      "content_type": "text/rtf"
+    }
+  ]
+}

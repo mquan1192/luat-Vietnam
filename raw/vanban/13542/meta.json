@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13542",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13542&classid=1",
+  "fetched_at": "2026-12-13T19:11:04.687959544Z",
+  "page_sha256": "801c90ea1baf35cef5f96a9a10fc39162909fe383ed04fb32aedf42a68e65229",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "185/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực kế toán"
+  },
+  "files": [
+    {
+      "name": "13928_nd185cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13928_nd185cp.rtf",
+      "path": "raw/vanban/13542/13928_nd185cp.rtf",
+      "sha256": "513e31c867fbbd04ba1e5e37005b30780a537b19dc3013831826ebcb0c36509e",
+      "bytes": 75847,
+      "content_type": "text/rtf"
+    }
+  ]
+}

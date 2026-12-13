@@ -52,16 +52,16 @@ fetched_at: 2026-12-13T15:18:40.216346006+00:00
   - Điều 16. Đề nghị điều chỉnh chương trình xây dựng luật, pháp lệnh, nghị định
   - Điều 17. Trách nhiệm của các đơn vị thuộc Bộ trong việc bảo đảm thực hiện chương trình xây dựng văn bản quy phạm pháp luật
 - **Chương III. SOẠN THẢO VĂN BẢN QUY PHẠM PHÁP LUẬT**
-- **Mục 1. SOẠN THẢO LUẬT, PHÁP LỆNH, NGHỊ QUYẾT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI, NGHỊ ĐỊNH CỦA CHÍNH PHỦ, QUYẾT ĐỊNH CỦA THỦ TƯỚNG CHÍNH PHỦ MÀ BỘ THÔNG TIN VÀ TRUYỀN THÔNG ĐƯỢC GIAO NHIỆM VỤ CHỦ TRÌ SOẠN THẢO**
+- **Mục 1. SOẠN THẢO LUẬT, PHÁP LỆNH, NGHỊ QUYẾT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI, NGHỊ ĐỊNH CỦA CHÍNH PHỦ, QUYẾT ĐỊNH CỦA THỦ TƯỚNG CHÍNH PHỦ MÀ BỘ THỄNG TIN VÀ TRUYỀN THỄNG ĐƯỢC GIAO NHIỆM VỤ CHỦ TRÈ SOẠN THẢO**
   - Điều 18. Soạn thảo dự án luật, pháp lệnh, dự thảo nghị quyết, nghị định
   - Điều 19. Lấy ý kiến đối với dự án luật, pháp lệnh, dự thảo nghị quyết, nghị định
   - Điều 20. Soạn thảo quyết định của Thủ tướng Chính phủ
   - Điều 21. Lấy ý kiến đối với dự thảo quyết định của Thủ tướng Chính phủ
-- **Mục 2. SOẠN THẢO THÔNG TƯ, THÔNG TƯ LIÊN TỊCH CỦA BỘ TRƯỞNG**
+- **Mục 2. SOẠN THẢO THỄNG TƯ, THỄNG TƯ LIẤN TỊCH CỦA BỘ TRƯỞNG**
   - Điều 22. Soạn thảo thông tư của Bộ trưởng
   - Điều 23. Soạn thảo thông tư liên tịch của Bộ trưởng mà Bộ Thông tin và
   - Điều 24. Soạn thảo thông tư liên tịch của Bộ trưởng mà Bộ Thông tin và
-- **Chương IV. THẨM ĐỊNH, BAN HÀNH THÔNG TƯ, THÔNG TƯ LIÊN TỊCH**
+- **Chương IV. THẨM ĐỊNH, BAN HÀNH THỄNG TƯ, THỄNG TƯ LIẤN TỊCH**
   - Điều 25. Trách nhiệm của Vụ Pháp chế về thẩm định văn bản
   - Điều 26. Nội dung và thời hạn thẩm định
   - Điều 27. Hồ sơ gửi thẩm định
@@ -93,7 +93,7 @@ fetched_at: 2026-12-13T15:18:40.216346006+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -331,7 +331,7 @@ Việc thực hiện điều chỉnh chương trình xây dựng văn bản quy 
 
 ### Chương III. SOẠN THẢO VĂN BẢN QUY PHẠM PHÁP LUẬT
 
-#### Mục 1. SOẠN THẢO LUẬT, PHÁP LỆNH, NGHỊ QUYẾT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI, NGHỊ ĐỊNH CỦA CHÍNH PHỦ, QUYẾT ĐỊNH CỦA THỦ TƯỚNG CHÍNH PHỦ MÀ BỘ THÔNG TIN VÀ TRUYỀN THÔNG ĐƯỢC GIAO NHIỆM VỤ CHỦ TRÌ SOẠN THẢO
+#### Mục 1. SOẠN THẢO LUẬT, PHÁP LỆNH, NGHỊ QUYẾT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI, NGHỊ ĐỊNH CỦA CHÍNH PHỦ, QUYẾT ĐỊNH CỦA THỦ TƯỚNG CHÍNH PHỦ MÀ BỘ THỄNG TIN VÀ TRUYỀN THỄNG ĐƯỢC GIAO NHIỆM VỤ CHỦ TRÈ SOẠN THẢO
 
 ##### Điều 18. Soạn thảo dự án luật, pháp lệnh, dự thảo nghị quyết, nghị định
 
@@ -389,7 +389,7 @@ _27/2013/TT-BTTTT · Chương III > Mục 1_
 
 4. Đối với các dự thảo quyết định của Thủ tướng Chính phủ có quy định về thủ tục hành chính thì trước khi gửi thẩm định, đơn vị chủ trì phải gửi lấy ý kiến Bộ Tư pháp đối với quy định về thủ tục hành chính.
 
-#### Mục 2. SOẠN THẢO THÔNG TƯ, THÔNG TƯ LIÊN TỊCH CỦA BỘ TRƯỞNG
+#### Mục 2. SOẠN THẢO THỄNG TƯ, THỄNG TƯ LIẤN TỊCH CỦA BỘ TRƯỞNG
 
 ##### Điều 22. Soạn thảo thông tư của Bộ trưởng
 
@@ -441,7 +441,7 @@ Truyền thông không phải là cơ quan chủ trì soạn thảo
 
 2. Đơn vị thuộc Bộ chịu trách nhiệm chính trong việc phối hợp với đơn vị chủ trì soạn thảo thông tư liên tịch có trách nhiệm gửi dự thảo thông tư liên tịch đến Vụ Pháp chế để thẩm định theo quy trình chung trước khi trình Bộ trưởng tham gia ký đồng ban hành thông tư liên tịch.
 
-### Chương IV. THẨM ĐỊNH, BAN HÀNH THÔNG TƯ, THÔNG TƯ LIÊN TỊCH
+### Chương IV. THẨM ĐỊNH, BAN HÀNH THỄNG TƯ, THỄNG TƯ LIẤN TỊCH
 
 ##### Điều 25. Trách nhiệm của Vụ Pháp chế về thẩm định văn bản
 

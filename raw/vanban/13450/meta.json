@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13450",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13450&classid=1",
+  "fetched_at": "2026-12-13T19:11:33.584233606Z",
+  "page_sha256": "7fe62ebbb856d4cc2efc57ae3a6becb7832d800339ff15a7b4b0e6e96ebf056d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "172/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định tổ chức các cơ quan chuyên môn thuộc Uỷ ban nhân dân huyện, thị xã, thành phố thuộc tỉnh"
+  },
+  "files": [
+    {
+      "name": "13833_nd172cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13833_nd172cp.rtf",
+      "path": "raw/vanban/13450/13833_nd172cp.rtf",
+      "sha256": "6ad21e510cefc4b285e773f68d4d596efb1f7c5d3ae348e8baecd05f073dafc8",
+      "bytes": 36826,
+      "content_type": "text/rtf"
+    }
+  ]
+}

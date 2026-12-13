@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3145",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3145&classid=1",
+  "fetched_at": "2026-12-13T19:33:55.144915768Z",
+  "page_sha256": "a7fb12692b6d16543408dbbddca421ed7a9cf1d40f54634be34efb1c89a8e4a3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "26/CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính về bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "3145_nd26cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3145_nd26cp.rtf",
+      "path": "raw/vanban/3145/3145_nd26cp.rtf",
+      "sha256": "60aa03a5478fd6e325733df3ff6c0aeacb08a6bb66f97100c5e30cf62c4c1ec5",
+      "bytes": 61359,
+      "content_type": "text/rtf"
+    }
+  ]
+}

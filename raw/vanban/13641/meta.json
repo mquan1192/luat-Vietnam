@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13641",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13641&classid=1",
+  "fetched_at": "2026-12-13T19:10:09.523570978Z",
+  "page_sha256": "1a89801c5ab5f55403580b925256ead0edc33fe91fe05e36fede1c5967ce7bf8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "208/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "14029_nd208cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14029_nd208cp.rtf",
+      "path": "raw/vanban/13641/14029_nd208cp.rtf",
+      "sha256": "ed1ad839b0ae6775ce5eb15e77f96765970533344db9828785a40056b99203fe",
+      "bytes": 29972,
+      "content_type": "text/rtf"
+    }
+  ]
+}

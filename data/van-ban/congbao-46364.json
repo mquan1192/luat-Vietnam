@@ -212,7 +212,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN LÝ CÔNG VIÊN"
+      "noi_dung": [
+        "QUẢN Lí CỄNG VIẤN"
+      ]
     },
     {
       "kind": "muc",
@@ -288,8 +290,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ, VẬN HÀNH CÔNG VIÊN TẠI ĐÔ THỊ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "QUẢN Lí, VẬN HÀNH CỄNG VIẤN TẠI ĐÔ THỊ"
+      ]
     },
     {
       "kind": "dieu",
@@ -644,7 +648,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG CÔNG VIÊN, CÂY XANH DO NHÀ NƯỚC ĐẦU TƯ, QUẢN LÝ"
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG CỄNG VIẤN, CÂY XANH DO NHÀ NƯỚC ĐẦU TƯ, QUẢN Lí"
+      ]
     },
     {
       "kind": "dieu",

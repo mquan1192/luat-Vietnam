@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13670",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13670&classid=1",
+  "fetched_at": "2026-12-13T19:09:58.457536740Z",
+  "page_sha256": "40fbe4c63f29c015e7f6d7af89242284f0c9e3a01dd65816eb393a5723153f39",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "213/2004/NĐ-CP",
+    "Trích yếu": "Nghị định bổ sung 19 mặt hàng vào Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2004-2006"
+  },
+  "files": [
+    {
+      "name": "14069_nd213cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14069_nd213cp.rtf",
+      "path": "raw/vanban/13670/14069_nd213cp.rtf",
+      "sha256": "d8643b6c476a25e807fdf23cf4a83000c55d97f0fdb8d95ce288adeabc043b03",
+      "bytes": 60830,
+      "content_type": "text/rtf"
+    }
+  ]
+}

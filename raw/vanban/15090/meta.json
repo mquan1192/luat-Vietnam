@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15090",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15090&classid=1",
+  "fetched_at": "2026-12-13T19:04:40.087069175Z",
+  "page_sha256": "76f112ec2e977508dc1a5d31eed0bbd2c710b76c7306131a25479a23e2ef2eb3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "157/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "50118_nd157cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/50118_nd157cp.doc",
+      "path": "raw/vanban/15090/50118_nd157cp.doc",
+      "sha256": "270164d2ba6ee98d9e1cfe0d9507964c436af9351213ddf9bb21e8be001ea03a",
+      "bytes": 50688,
+      "content_type": "application/msword"
+    }
+  ]
+}

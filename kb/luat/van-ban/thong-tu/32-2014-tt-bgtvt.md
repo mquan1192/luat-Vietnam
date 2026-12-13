@@ -37,7 +37,7 @@ fetched_at: 2026-12-13T15:33:15.119310634+00:00
   - Điều 2. Giải thích từ ngữ
   - Điều 3. Yêu cầu đối với công tác quản lý, vận hành khai thác đường GTNT
   - Điều 4. Trách nhiệm quản lý, vận hành khai thác đường GTNT
-- **Chương II. HƯỚNG DẪN LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ SỬ DỤNG QUY TRÌNH QUẢN LÝ, VẬN HÀNH KHAI THÁC CÁC CÔNG TRÌNH ĐẶC BIỆT TRÊN ĐƯỜNG GTNT**
+- **Chương II. HƯỚNG DẪN LẬP, THẨM ĐỊNH, PHẤ DUYỆT VÀ SỬ DỤNG QUY TRÈNH QUẢN Lí, VẬN HÀNH KHAI THÁC CÁC CỄNG TRÈNH ĐẶC BIỆT TRẤN ĐƯỜNG GTNT**
   - Điều 5. Quy trình quản lý, vận hành khai thác công trình đặc biệt trên đường
   - Điều 6. Tổ chức lập, thẩm định và phê duyệt Quy trình quản lý, vận hành khai thác công trình đặc biệt trên đường GTNT
   - Điều 7. Nội dung Quy trình quản lý, vận hành khai thác công trình đặc biệt trên đường GTNT
@@ -160,7 +160,7 @@ c) Trường hợp đường GTNT được xây dựng bằng nhiều nguồn v�
 
 4. Đơn vị quản lý đường GTNT chịu trách nhiệm theo ủy quyền, văn bản giao nhiệm vụ, hợp đồng ký kết với Chủ quản lý sử dụng đường GTNT và chịu trách nhiệm trước pháp luật về việc quản lý, vận hành khai thác đường GTNT đúng với nội dung được giao và quy định tại Thông tư này.
 
-### Chương II. HƯỚNG DẪN LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ SỬ DỤNG QUY TRÌNH QUẢN LÝ, VẬN HÀNH KHAI THÁC CÁC CÔNG TRÌNH ĐẶC BIỆT TRÊN ĐƯỜNG GTNT
+### Chương II. HƯỚNG DẪN LẬP, THẨM ĐỊNH, PHẤ DUYỆT VÀ SỬ DỤNG QUY TRÈNH QUẢN Lí, VẬN HÀNH KHAI THÁC CÁC CỄNG TRÈNH ĐẶC BIỆT TRẤN ĐƯỜNG GTNT
 
 ##### Điều 5. Quy trình quản lý, vận hành khai thác công trình đặc biệt trên đường
 
@@ -682,7 +682,7 @@ BỘ TRƯỞNG
 
 Đinh La Thăng
 
-Phụ lục I NỘI DUNG BẢNG HƯỚNG DẪN TẠI CÁC CÔNG TRÌNH ĐẶC BIỆT TRÊN ĐƯỜNG GTNT (Ban hành kèm theo Thông tư số 32/2014/TT-BGTVT ngày 08 tháng 8 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) Bảng hướng dẫn khi tham gia giao thông trên các công trình đặc biệt trên đường GTNT những nội dung sau:
+Phụ lục I NỘI DUNG BẢNG HƯỚNG DẪN TẠI CÁC CỄNG TRÈNH ĐẶC BIỆT TRẤN ĐƯỜNG GTNT (Ban hành kốm theo Thụng tư số 32/2014/TT-BGTVT ngày 08 thỏng 8 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) Bảng hướng dẫn khi tham gia giao thụng trờn cỏc cụng trỡnh đặc biệt trờn đường GTNT những nội dung sau:
 
 1. Nghiêm chỉnh chấp hành báo hiệu đường bộ.
 
@@ -704,11 +704,11 @@ c) Vận tốc nước chảy đến 2,5 m/giây đồng thời chiều sâu ng�
 
 7. Các nội dung cần hướng dẫn khác.
 
-Phụ lục II MẪU NHẬT KÝ TUẦN TRA, THEO DÕI TÌNH TRẠNG ĐƯỜNG GTNT (Ban hành kèm theo Thông tư số 32/2014/TT-BGTVT ngày 08 tháng 8 năm 2014 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục II MẪU NHẬT Kí TUẦN TRA, THEO DẾI TÈNH TRẠNG ĐƯỜNG GTNT (Ban hành kốm theo Thụng tư số 32/2014/TT-BGTVT ngày 08 thỏng 8 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải)
 
 1. Trang bìa CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
-NHẬT KÝ TUẦN TRA, THEO DÕI TÌNH TRẠNG ĐƯỜNG GTNT
+NHẬT Kí TUẦN TRA, THEO DẾI TÈNH TRẠNG ĐƯỜNG GTNT
 
 Công trình:....... (ghi tên đường ) Địa điểm:..... (ghi tuyến đường, thôn, xã, huyện nơi có đường) Quyển số:...............
 
@@ -724,7 +724,7 @@ Hết quyển ngày:....................../..................../................
 
 2. Trang tiếp
 
-HƯỚNG DẪN GHI NHẬT KÝ TUẦN TRA, THEO DÕI TÌNH TRẠNG ĐƯỜNG GTNT
+HƯỚNG DẪN GHI NHẬT Kí TUẦN TRA, THEO DẾI TÈNH TRẠNG ĐƯỜNG GTNT
 
 Phần I MỤC ĐÍCH, YÊU CẦU
 

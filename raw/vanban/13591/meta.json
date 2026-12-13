@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13591",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13591&classid=1",
+  "fetched_at": "2026-12-13T19:10:38.322146756Z",
+  "page_sha256": "391084f4544808477717bc29349b97dffab332279c5fd056f00da008437c64d9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "201/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về ban hành Quy chế quản lý hoạt động khoa học xã hội và nhân văn"
+  },
+  "files": [
+    {
+      "name": "13979_nd201cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13979_nd201cp.rtf",
+      "path": "raw/vanban/13591/13979_nd201cp.rtf",
+      "sha256": "d23824f9c4c16f87fc09323b054650ea89d86addad614ef8d701e1e2b6de5757",
+      "bytes": 117801,
+      "content_type": "text/rtf"
+    }
+  ]
+}

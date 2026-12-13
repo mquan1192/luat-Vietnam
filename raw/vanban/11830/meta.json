@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11830",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11830&classid=1",
+  "fetched_at": "2026-12-13T19:22:13.150490219Z",
+  "page_sha256": "ec3ab6f33e1e4c51985abd444160d4a52c5cc690722ecb961e792877a79d38d5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "48/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, phường, thị trấn thuộc các huyện Châu Thành A, Ô Môn, Phụng Hiệp và thị xã Vị Thanh, tỉnh Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "12116_nd48cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12116_nd48cp.rtf",
+      "path": "raw/vanban/11830/12116_nd48cp.rtf",
+      "sha256": "00113ba93acd2d6ad255a66ae5798a61947e26f900c7ae2fad16b694aa22c842",
+      "bytes": 12353,
+      "content_type": "text/rtf"
+    }
+  ]
+}

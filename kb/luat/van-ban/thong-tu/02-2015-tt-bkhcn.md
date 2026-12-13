@@ -535,7 +535,7 @@ Phạm Công Tạc Danh mục CÁC PHỤ LỤC (Ban hành kèm theo Thông tư s
 
 - Phụ lục 11 - GXNĐGTĐ. Giấy xác nhận đánh giá và thẩm định kết quả thực hiện nhiệm vụ khoa học và công nghệ không sử dụng ngân sách nhà nước.
 
-Phụ lục 1 - GĐN 02/2015/TT-BKHCN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY ĐỀ NGHỊ ĐÁNH GIÁ, THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC Kính gửi: (Tên cơ quan có thẩm quyền đánh giá, thẩm định) Căn cứ Thông tư số....../2015/TT-BKHCN ngày... tháng... năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc đánh giá và thẩm định kết quả thực hiện nhiệm vụ khoa học và công nghệ không sử dụng ngân sách nhà nước;
+Phụ lục 1 - GĐN 02/2015/TT-BKHCN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc GIẤY ĐỀ NGHỊ ĐÁNH GIÁ, THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC Kớnh gửi: (Tờn cơ quan cú thẩm quyền đánh giỏ, thẩm định) Căn cứ Thụng tư số....../2015/TT-BKHCN ngày... thỏng... năm 2015 của Bộ trưởng Bộ Khoa học và Cụng nghệ quy định việc đánh giỏ và thẩm định kết quả thực hiện nhiệm vụ khoa học và cụng nghệ khụng sử dụng ngõn sỏch nhà nước;
 
 ............... (Tên tổ chức, cá nhân)..... đề nghị:
 
@@ -621,7 +621,7 @@ TỔ CHỨC/CÁ NHÂN CHỦ TRÌ NHIỆM VỤ
 
 (Họ, tên, chữ ký; đóng dấu nếu là tổ chức)
 
-Phụ lục 3a - BCKHXHNV 02/2015/TT-BKHCN BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC XÃ HỘI VÀ NHÂN VĂN I. THÔNG TIN CHUNG VỀ NHIỆM VỤ
+Phụ lục 3a - BCKHXHNV 02/2015/TT-BKHCN BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC XÃ HỘI VÀ NHÂN VĂN I. THỄNG TIN CHUNG VỀ NHIỆM VỤ
 
 1. Tên nhiệm vụ:.....................................................................................................
 
@@ -729,7 +729,7 @@ TỔ CHỨC/CÁ NHÂN ĐỀ NGHỊ
 
 (Họ và tên, chữ ký; đóng dấu nếu là tổ chức)
 
-Phụ lục 3b - BCKHKTCN 02/2015/TT-BKHCN BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CÔNG NGHỆ I. THÔNG TIN CHUNG VỀ NHIỆM VỤ
+Phụ lục 3b - BCKHKTCN 02/2015/TT-BKHCN BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CỄNG NGHỆ I. THỄNG TIN CHUNG VỀ NHIỆM VỤ
 
 1. Tên nhiệm vụ:....................................................................................................
 
@@ -801,13 +801,13 @@ Cơ quan chủ quản (nếu có): .............................................
 
 ...
 
-II. BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CÔNG NGHỆ
+II. BÁO CÁO KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CỄNG NGHỆ
 
 1. MỤC ĐÍCH, ĐỐI TƯỢNG VÀ PHẠM VI NGHIÊN CỨU
 
 1.1. Mục đích nghiên cứu 1.2. Đối tượng nghiên cứu 1.3. Phạm vi nghiên cứu
 
-2. QUÁ TRÌNH NGHIÊN CỨU VÀ HOÀN THIỆN CÔNG NGHỆ
+2. QUÁ TRÈNH NGHIẤN CỨU VÀ HOÀN THIỆN CỄNG NGHỆ
 
 2.1. Hoạt động nghiên cứu 2.1.1. Các hình thức nghiên cứu 2.1.2. Các phương pháp nghiên cứu, kỹ thuật sử dụng
 
@@ -923,7 +923,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..........., ngày... tháng... năm...
 
-PHIẾU ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CÔNG NGHỆ
+PHIẾU ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC TRONG LĨNH VỰC KHOA HỌC KỸ THUẬT VÀ CỄNG NGHỆ
 
 1. Họ và tên chuyên gia đánh giá:............................................................................
 
@@ -1001,7 +1001,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..........., ngày... tháng... năm...
 
-BIÊN BẢN HỌP HỘI ĐỒNG ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+BIẤN BẢN HỌP HỘI ĐỒNG ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 I. Thông tin chung:
 
@@ -1109,7 +1109,7 @@ THỦ TRƯỞNG CƠ QUAN THỰC HIỆN ĐÁNH GIÁ
 
 Đối với tổ chức: Tên tổ chức, địa chỉ trụ sở chính, điện thoại, fax.
 
-Phụ lục 7 - TMUDKQ 02/2015/TT-BKHCN THUYẾT MINH CHI TIẾT VIỆC ỨNG DỤNG KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC VÀO SẢN SUẤT VÀ ĐỜI SỐNG I. THÔNG TIN CHUNG 1 Tên kết quả nhiệm vụ:
+Phụ lục 7 - TMUDKQ 02/2015/TT-BKHCN THUYẾT MINH CHI TIẾT VIỆC ỨNG DỤNG KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC VÀO SẢN SUẤT VÀ ĐỜI SỐNG I. THỄNG TIN CHUNG 1 Tờn kết quả nhiệm vụ:
 
 ...........................................................................................................................
 
@@ -1449,7 +1449,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN HỌP HỘI ĐỒNG THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+BIẤN BẢN HỌP HỘI ĐỒNG THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 A. Thông tin chung
 
@@ -1527,7 +1527,7 @@ Phụ lục 10 - GXNTĐ 02/2015/TT-BKHCN CƠ QUAN THỰC HIỆN THẨM ĐỊNH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
-Độc lập - Tự do - Hạnh phúc Số:....../…..../GXNTĐ GIẤY XÁC NHẬN THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC CÓ TIỀM ẨN YẾU TỐ ẢNH HƯỞNG ĐẾN LỢI ÍCH QUỐC GIA, QUỐC PHÒNG, AN NINH, MÔI TRƯỜNG, TÍNH MẠNG, SỨC KHỎE CON NGƯỜI Trên cơ sở Biên bản họp Hội đồng thẩm định kết quả thực hiện nhiệm vụ khoa học và công nghệ được thành lập theo Quyết định số... ngày... tháng... năm...
+Độc lập - Tự do - Hạnh phỳc Số:....../…..../GXNTĐ GIẤY XÁC NHẬN THẨM ĐỊNH KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC Cể TIỀM ẨN YẾU TỐ ẢNH HƯỞNG ĐẾN LỢI ÍCH QUỐC GIA, QUỐC PHỀNG, AN NINH, MỄI TRƯỜNG, TÍNH MẠNG, SỨC KHỎE CON NGƯỜI Trờn cơ sở Biờn bản họp Hội đồng thẩm định kết quả thực hiện nhiệm vụ khoa học và cụng nghệ được thành lập theo Quyết định số... ngày... thỏng... năm...
 
 của.....
 

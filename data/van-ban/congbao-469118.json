@@ -291,12 +291,12 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
+      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "tieu_de": "CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN",
       "vi_tri": "Chương II"
     },
     {
@@ -676,7 +676,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "tieu_de": "LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN",
       "vi_tri": "Chương II"
     },
     {
@@ -721,7 +721,7 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "tieu_de": "THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN",
       "vi_tri": "Chương II"
     },
     {
@@ -814,7 +814,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
+      "tieu_de": "RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN"
     },
     {
       "kind": "dieu",
@@ -910,7 +910,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC QUẢN LÝ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
+      "noi_dung": [
+        "TỔ CHỨC QUẢN Lí QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN"
+      ]
     },
     {
       "kind": "dieu",

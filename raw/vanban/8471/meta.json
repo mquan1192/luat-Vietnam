@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8471",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8471&classid=1",
+  "fetched_at": "2026-12-13T19:30:42.864682591Z",
+  "page_sha256": "628fde1228b511766e9f2210a0713f13b5f3bd28cf7295b8cbbe666f17debcff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2001/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Bộ Luật Lao động và Luật Giáo dục về dạy nghề"
+  },
+  "files": [
+    {
+      "name": "8594_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8594_nd2cp.rtf",
+      "path": "raw/vanban/8471/8594_nd2cp.rtf",
+      "sha256": "e0ac2f6a373d32e2eecc97094bb7b55f38394cce51bab99a764302bc27015389",
+      "bytes": 144742,
+      "content_type": "text/rtf"
+    }
+  ]
+}

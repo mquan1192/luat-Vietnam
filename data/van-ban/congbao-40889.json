@@ -244,7 +244,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; ĐÌNH CHỈ, GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC, CƠ SỞ ĐÀO TẠO TÔN GIÁO; CÔNG TRÌNH TÍN NGƯỠNG, CÔNG TRÌNH TÔN GIÁO, CÔNG TRÌNH PHỤ TRỢ"
+      "tieu_de": "ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; ĐÌNH CHỈ, GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC, CƠ SỞ ĐÀO TẠO TỄN GIÁO; CỄNG TRÈNH TÍN NGƯỠNG, CỄNG TRÈNH TỄN GIÁO, CỄNG TRÈNH PHỤ TRỢ"
     },
     {
       "kind": "dieu",
@@ -488,7 +488,12 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HOẠT ĐỘNG QUYÊN GÓP; TIẾP NHẬN VÀ QUẢN LÝ CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI; HÌNH THỨC TỔ CHỨC HOẠT ĐỘNG TÔN GIÁO, HOẠT ĐỘNG QUYÊN GÓP, TIẾP NHẬN TÀI TRỢ"
+      "noi_dung": [
+        "HOẠT ĐỘNG QUYẤN GỂP; TIẾP NHẬN VÀ QUẢN Lí",
+        "CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI;",
+        "HÌNH THỨC TỔ CHỨC HOẠT ĐỘNG TÔN GIÁO,",
+        "HOẠT ĐỘNG QUYÊN GÓP, TIẾP NHẬN TÀI TRỢ"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14927",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14927&classid=1",
+  "fetched_at": "2026-12-13T19:05:38.731630669Z",
+  "page_sha256": "fcc4d0f6e4f1cd07a31e54b6b5777386a2ddf0b980f2df541dc43ca5fbdc2e45",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "130/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "15427_nd130cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15427_nd130cp.rtf",
+      "path": "raw/vanban/14927/15427_nd130cp.rtf",
+      "sha256": "8772ddca36e263cb5eec644953903c252f3ee3fce52ceb4c2f06abb1214067a8",
+      "bytes": 88117,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3131",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3131&classid=1",
+  "fetched_at": "2026-12-13T19:32:45.757362404Z",
+  "page_sha256": "0f952e820efeb3d9a15bff640d517fd10f3891d709f26d10daf623288fa125fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "09/CP",
+    "Trích yếu": "Nghị định về chế độ quản lý, sử dụng đất quốc phòng, an ninh"
+  },
+  "files": [
+    {
+      "name": "3131_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3131_nd9cp.rtf",
+      "path": "raw/vanban/3131/3131_nd9cp.rtf",
+      "sha256": "313d1a62949bad259256ef9a29bab9a4afb9e5b8dc73f4bd8b3e67c62905d2f3",
+      "bytes": 23066,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5381",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5381&classid=1",
+  "fetched_at": "2026-12-13T19:31:07.319951980Z",
+  "page_sha256": "23dd2e98c20f80b38b329a6d379d180a85db5b2fc80e463c5994c872e2485b81",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "84/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "5400_nd84cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5400_nd84cp.rtf",
+      "path": "raw/vanban/5381/5400_nd84cp.rtf",
+      "sha256": "887bf514f239500612b2c9c04f33d7abe82a0d486232feb22980a7cc2a3f523a",
+      "bytes": 58961,
+      "content_type": "text/rtf"
+    }
+  ]
+}

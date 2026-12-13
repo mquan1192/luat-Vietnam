@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13569",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13569&classid=1",
+  "fetched_at": "2026-12-13T19:10:55.878176320Z",
+  "page_sha256": "2a27636027d23213f90f149f5a47a3ffdecf0ae3f3dfc6b8ecb0b81810b53f37",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "193/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường Khai Quang thuộc thị xã Vĩnh Yên, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "13957_nd193cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13957_nd193cp.rtf",
+      "path": "raw/vanban/13569/13957_nd193cp.rtf",
+      "sha256": "2e45d47f0326323c23b0a073d33c8179989f4c86ed623254385a48ae814c146b",
+      "bytes": 9161,
+      "content_type": "text/rtf"
+    }
+  ]
+}

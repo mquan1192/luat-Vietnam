@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2461",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2461&classid=1",
+  "fetched_at": "2026-12-13T19:39:20.751211648Z",
+  "page_sha256": "e03287e952b3ddbdb445eb36cd6cc4905db74234e678066527dc41b28e5d87a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1958",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "246/TTg",
+    "Trích yếu": "Nghị định Ban hành thể lệ dùng súng săn"
+  },
+  "files": [
+    {
+      "name": "2461_nd246cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2461_nd246cp.rtf",
+      "path": "raw/vanban/2461/2461_nd246cp.rtf",
+      "sha256": "2889f8464010d69fd76c9ae98d6c404ba83ffd2678df2f64c7e7e658dc804b0e",
+      "bytes": 20150,
+      "content_type": "text/rtf"
+    }
+  ]
+}

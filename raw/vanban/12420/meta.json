@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12420",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12420&classid=1",
+  "fetched_at": "2026-12-13T19:18:22.189647098Z",
+  "page_sha256": "d6ab6f5eab51897d3c9c29dcfd8fb81b0cbf9e5583b752fcdb66304fcd8f0ae5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "163/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành biện pháp giáo dục tại xã, phường, thị trấn"
+  },
+  "files": [
+    {
+      "name": "12741_nd163cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12741_nd163cp.rtf",
+      "path": "raw/vanban/12420/12741_nd163cp.rtf",
+      "sha256": "6ef9602323a2e6c45f466897e512d34e8c9b325ce9a5aaafc367cffad202ff55",
+      "bytes": 67599,
+      "content_type": "text/rtf"
+    }
+  ]
+}

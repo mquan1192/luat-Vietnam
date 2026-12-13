@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3155&classid=1",
+  "fetched_at": "2026-12-13T19:32:29.482798133Z",
+  "page_sha256": "9abaee089ab4b734bc2210be98c99ee47499e146692ace98f96c516c11244326",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/08/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "48/CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực bảo vệ nguồn lợi thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "3155_nd48cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3155_nd48cp.rtf",
+      "path": "raw/vanban/3155/3155_nd48cp.rtf",
+      "sha256": "b7ab54dc968640a53626ecc8395f424cb7b4a8727a218dd0627a68dbfcd9d210",
+      "bytes": 35232,
+      "content_type": "text/rtf"
+    }
+  ]
+}

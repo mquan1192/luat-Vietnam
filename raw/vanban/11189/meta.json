@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11189",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11189&classid=1",
+  "fetched_at": "2026-12-13T19:25:22.843053064Z",
+  "page_sha256": "be5c5142cb6f6e4bc4924ee51802330680778545fa780e26e08b4eea99f89908",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "88/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý xuất khẩu, nhập khẩu văn hoá phẩm không nhằm mục đích kinh doanh"
+  },
+  "files": [
+    {
+      "name": "11453_nd88cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11453_nd88cp.rtf",
+      "path": "raw/vanban/11189/11453_nd88cp.rtf",
+      "sha256": "3f332cdf645d149117b44f78644fb1802e1e065fb9f381ae892b73771992f4da",
+      "bytes": 38805,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10449",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10449&classid=1",
+  "fetched_at": "2026-12-13T19:27:08.317249321Z",
+  "page_sha256": "290af15d84be76813e18c9cee1329bd49f3d3da28b73899a166ee6409beb2844",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "34/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về trình tự, thủ tục và chế độ cai nghiện đối với người nghiện ma tuý đưa vào cơ sở cai nghiện bắt buộc"
+  },
+  "files": [
+    {
+      "name": "10663_nd34cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10663_nd34cp.rtf",
+      "path": "raw/vanban/10449/10663_nd34cp.rtf",
+      "sha256": "f83f34c4b7fc24e964f4dece70dd8a799051ccf4a661e39a259a5baa0bbfcdd1",
+      "bytes": 31473,
+      "content_type": "text/rtf"
+    }
+  ]
+}

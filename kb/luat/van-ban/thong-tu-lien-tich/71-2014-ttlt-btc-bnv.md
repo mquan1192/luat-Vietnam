@@ -447,7 +447,7 @@ Trần Anh Tuấn Nguyễn Công Nghiệp
 
 ĐƠN VỊ..............
 
-Mẫu số 01 HƯỚNG DẪN NỘI DUNG XÂY DỰNG QUY CHẾ QUY CHI TIÊU NỘI BỘ, QUY CHẾ QUẢN LÝ VÀ SỬ DỤNG TÀI SẢN CÔNG CỦA CÁC CƠ QUAN THỰC HIỆN CHẾ ĐỘ TỰ CHỦ (Ban hành kèm theo Thông tư liên tịch số 71/2014/TTLT-BTC-BNV ngày 30 tháng 5 năm 2014 của Bộ Tài chính - Bộ Nội vụ) Bản quy chế chi tiêu nội bộ, quy chế quản lý sử dụng tài sản công do cơ quan thực hiện chế độ tự chủ xây dựng bao gồm các nội dung chính sau đây:
+Mẫu số 01 HƯỚNG DẪN NỘI DUNG XÂY DỰNG QUY CHẾ QUY CHI TIẤU NỘI BỘ, QUY CHẾ QUẢN Lí VÀ SỬ DỤNG TÀI SẢN CỄNG CỦA CÁC CƠ QUAN THỰC HIỆN CHẾ ĐỘ TỰ CHỦ (Ban hành kốm theo Thụng tư liờn tịch số 71/2014/TTLT-BTC-BNV ngày 30 thỏng 5 năm 2014 của Bộ Tài chớnh - Bộ Nội vụ) Bản quy chế chi tiờu nội bộ, quy chế quản lý sử dụng tài sản cụng do cơ quan thực hiện chế độ tự chủ xõy dựng bao gồm cỏc nội dung chớnh sau đây:
 
 1. Mục đích xây dựng quy chế:
 
