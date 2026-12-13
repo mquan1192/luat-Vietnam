@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79677",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79677&classid=1",
+  "fetched_at": "2026-12-13T09:00:40.617284092Z",
+  "page_sha256": "918eaa965db977a0fcd51e4b72ab88df787ef4e5e324542642f0c6f69ff37d62",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "11/2003/QH11",
+    "Trích yếu": "Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân"
+  },
+  "files": [
+    {
+      "name": "81976_l11qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81976_l11qh.doc",
+      "path": "raw/vanban/79677/81976_l11qh.doc",
+      "sha256": "2c76c92844407a5fc798d3ea259b7cc9c517dacfd7607055c4b210d0804815f6",
+      "bytes": 352256,
+      "content_type": "application/msword"
+    }
+  ]
+}

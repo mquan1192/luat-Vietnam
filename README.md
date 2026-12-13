@@ -56,6 +56,16 @@ cargo build --release
 ./target/release/luat build
 ```
 
+Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), để lấp các luật Công báo không có:
+
+```bash
+./target/release/luat vanban                 # luật của Quốc hội 1992 đến nay, bỏ qua số hiệu đã có
+./target/release/luat vanban --co-quan ubtvqh --tat-ca   # thêm pháp lệnh, nghị quyết của UBTVQH
+./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
+```
+
+File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, nhập tay.
+
 Văn bản được viện dẫn mà kho chưa có:
 
 ```bash

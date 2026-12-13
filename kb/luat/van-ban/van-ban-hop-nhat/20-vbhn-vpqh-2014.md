@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:35.371995527+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-3040.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 33 + 34 ngày 08/01/2015](https://congbao.chinhphu.vn/cong-bao/33-34-3031.htm)
 - Bản gốc `2015_33 + 34-20_VBHN-VPQH.pdf`: lưu tại `raw/congbao/3040/2015_33---34-20_VBHN-VPQH.pdf`, sha256 `0e71cfc66a605b751d36f3e224727d7801ac90be277e42e36157cb9ad7012ce8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

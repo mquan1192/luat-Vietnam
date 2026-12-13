@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:49.522619856+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-2941.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 23 + 24 ngày 06/01/2015](https://congbao.chinhphu.vn/cong-bao/23-24-2933.htm)
 - Bản gốc `2015_23 + 24-08_VBHN-VPQH.pdf`: lưu tại `raw/congbao/2941/2015_23---24-08_VBHN-VPQH.pdf`, sha256 `fb92f88d227b090c43a5314bfa8dc48c11f861afee33edf6df4e7201ddc35aee`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

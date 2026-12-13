@@ -27,6 +27,6 @@ fetched_at: 2026-12-13T06:27:48.473685503+00:00
 - Đăng trên: [Công báo số 1195 + 1196 ngày 26/11/2023](https://congbao.chinhphu.vn/cong-bao/1195-1196-40426.htm)
 - Bản gốc `2023_1195 + 1196_03-VBHN-VPQH.doc`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1195 + 1196_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).

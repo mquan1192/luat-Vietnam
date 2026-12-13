@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:54:15.067995680+00:00
 - Đăng trên: [Công báo số 1221 + 1222 ngày 27/11/2023](https://congbao.chinhphu.vn/cong-bao/1221-1222-40462.htm)
 - Bản gốc `2023_1221 + 1222_23-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1221 + 1222_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/40465/2023_1221---1222_23-VBHN-VPQH.doc`, sha256 `40228e80e6b3a157ecdf7111786e6918af432431a5ea9fa4deddb1400f323188`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

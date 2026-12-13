@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:23.128831239+00:00
 - Đăng trên: [Công báo số 1123 + 1124 ngày 03/09/2025](https://congbao.chinhphu.vn/cong-bao/1123-1124-45903.htm)
 - Bản gốc `2025_1123 + 1124_84-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1123 + 1124_84-VBHN-VPQH.doc`: lưu tại `raw/congbao/45908/2025_1123---1124_84-VBHN-VPQH.doc`, sha256 `ab53ba1ffdb235a642e93165eb63b1f75f3728a55d5a4ebc3473915f30ab6ea8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

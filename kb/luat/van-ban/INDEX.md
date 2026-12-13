@@ -5,7 +5,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | Loại | Số văn bản |
 |---|---|
 | [Chỉ thị](#chi-thi) | 3 |
-| [Luật](#luat) | 348 |
+| [Hiến pháp](#hien-phap) | 2 |
+| [Luật](#luat) | 574 |
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 13 |
 | [Nghị định](#nghi-dinh) | 9 |
@@ -22,6 +23,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [28/CT-TTg](chi-thi/28-ct-ttg-2015.md) | 19/11/2015 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc triển khai thi hành Luật ban hành văn bản quy phạm pháp luật. |
 | [06/CT-TTg](chi-thi/06-ct-ttg-2015.md) | 21/04/2015 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc tăng cường chỉ đạo điều hành thực hiện nhiệm vụ tài chính - ngân sách nhà nước năm 2015. |
 | [37/CT-TTg](chi-thi/37-ct-ttg-2014.md) | 30/12/2014 | 30/12/2014 | THỦ TƯỚNG CHÍNH PHỦ | về việc chấn chỉnh công tác quản lý đấu thầu, thương thảo, ký kết và thực hiện hợp đồng trong các dự án sử dụng nguồn hỗ trợ phát triển chính thức (ODA) và nguồn vốn vay ưu đãi của các nhà tài trợ. |
+
+## Hiến pháp
+
+| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
+|---|---|---|---|---|
+| [.](hien-phap/-2013.md) | 28/11/2013 |  | Quốc hội | Hiến pháp năm 2013 |
+| [68/LCT/HĐNN8](hien-phap/68-lct-hdnn8-1992.md) | 18/04/1992 |  | Quốc hội | Hiến pháp năm 1992 |
 
 ## Luật
 
@@ -126,6 +134,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [77/2025/QH15](luat/77-2025-qh15.md) | 18/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả. |
 | [78/2025/QH15](luat/78-2025-qh15.md) | 18/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa. |
 | [76/2025/QH15](luat/76-2025-qh15.md) | 17/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp. |
+| [72/2025/QH15](luat/72-2025-qh15.md) | 16/06/2025 | 16/06/2025 | Quốc hội | Luật Tổ chức chính quyền địa phương |
 | [73/2025/QH15](luat/73-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Nhà giáo. |
 | [74/2025/QH15](luat/74-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Việc làm. |
 | [75/2025/QH15](luat/75-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Quảng cáo. |
@@ -169,6 +178,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [38/2024/QH15](luat/38-2024-qh15.md) | 27/06/2024 | 01/07/2025 | QUỐC HỘI | luật Công nghiệp quốc phòng, an ninh và động viên công nghiệp. |
 | [34/2024/QH15](luat/34-2024-qh15.md) | 24/06/2024 | 01/01/2025 | QUỐC HỘI | luật Tổ chức Tòa án nhân dân. |
 | [33/2024/QH15](luat/33-2024-qh15.md) | 21/06/2024 | 01/07/2025 | QUỐC HỘI | luật Lưu trữ. |
+| [31/2024/QH15](luat/31-2024-qh15.md) | 18/01/2024 | 01/01/2025 | Quốc hội | Luật Đất đai |
 | [29/2023/QH15](luat/29-2023-qh15.md) | 28/11/2023 | 01/01/2025 | QUỐC HỘI | luật Kinh doanh bất động sản. |
 | [30/2023/QH15](luat/30-2023-qh15.md) | 28/11/2023 | 01/07/2024 | QUỐC HỘI | luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở. |
 | [26/2023/QH15](luat/26-2023-qh15.md) | 27/11/2023 | 01/07/2024 | QUỐC HỘI | luật Căn cước. |
@@ -196,7 +206,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [05/2022/QH15](luat/05-2022-qh15.md) | 15/06/2022 | 01/01/2023 | QUỐC HỘI | luật Điện ảnh. |
 | [06/2022/QH15](luat/06-2022-qh15.md) | 15/06/2022 | 01/01/2024 | QUỐC HỘI | luật Thi đua, khen thưởng. |
 | [04/2022/QH15](luat/04-2022-qh15.md) | 14/06/2022 | 01/01/2023 | QUỐC HỘI | luật Cảnh sát cơ động. |
+| [03/2022/QH15](luat/03-2022-qh15.md) | 11/01/2022 | 01/03/2022 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật đầu tư công, Luật đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật nhà ở, Luật đấu thầu, Luật điện lực, Luật doanh nghiệp, Luật thuế tiêu thụ đặc biệt và Luật thi hành án dân sự |
+| [01/2021/QH15](luat/01-2021-qh15.md) | 12/11/2021 | 01/01/2022 | Quốc hội | Luật sửa đổi, bổ sung một số điều và Phụ lục Danh mục chỉ tiêu thống kê quốc gia của Luật Thống kê |
+| [02/2021/QH15](luat/02-2021-qh15.md) | 12/11/2021 | 01/12/2021 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự |
+| [73/2021/QH14](luat/73-2021-qh14.md) | 30/03/2021 | 01/01/2022 | Quốc hội | Luật Phòng, chống ma túy |
 | [72/2020/QH14](luat/72-2020-qh14.md) | 17/11/2020 | 01/01/2022 | QUỐC HỘI | luật Bảo vệ môi trường. |
+| [71/2020/QH14](luat/71-2020-qh14.md) | 16/11/2020 | 01/07/2021 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) |
+| [67/2020/QH14](luat/67-2020-qh14.md) | 13/11/2020 | 01/01/2022 | Quốc hội | Luật Sửa đổi, bổ sung một số điều của Luật xử lý vi phạm hành chính |
 | [68/2020/QH14](luat/68-2020-qh14.md) | 13/11/2020 | 01/07/2021 | QUỐC HỘI | luật Cư trú. |
 | [69/2020/QH14](luat/69-2020-qh14.md) | 13/11/2020 | 01/01/2022 | QUỐC HỘI | luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng. |
 | [70/2020/QH14](luat/70-2020-qh14.md) | 13/11/2020 | 01/07/2021 | QUỐC HỘI | luật Thỏa thuận quốc tế. |
@@ -211,6 +227,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [57/2020/QH14](luat/57-2020-qh14.md) | 16/06/2020 | 01/01/2021 | QUỐC HỘI | luật Thanh niên. |
 | [58/2020/QH14](luat/58-2020-qh14.md) | 16/06/2020 | 01/01/2021 | QUỐC HỘI | luật Hòa giải, đối thoại tại Tòa án. |
 | [56/2020/QH14](luat/56-2020-qh14.md) | 10/06/2020 | 01/01/2021 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Giám định tư pháp. |
+| [53/2019/QH14](luat/53-2019-qh14.md) | 26/11/2019 | 01/07/2020 | Quốc hội | Luật Lực lượng dự bị động viên |
+| [54/2019/QH14](luat/54-2019-qh14.md) | 26/11/2019 | 01/01/2021 | Quốc hội | Luật Chứng khoán |
+| [55/2019/QH14](luat/55-2019-qh14.md) | 26/11/2019 | 01/07/2020 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật kiểm toán nhà nước |
+| [50/2019/QH14](luat/50-2019-qh14.md) | 25/11/2019 | 10/01/2020 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ |
+| [51/2019/QH14](luat/51-2019-qh14.md) | 25/11/2019 | 01/07/2020 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
+| [52/2019/QH14](luat/52-2019-qh14.md) | 25/11/2019 | 01/07/2020 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật cán bộ, công chức và Luật viên chức |
+| [47/2019/QH14](luat/47-2019-qh14.md) | 22/11/2019 | 01/07/2020 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương |
+| [48/2019/QH14](luat/48-2019-qh14.md) | 22/11/2019 | 01/07/2020 | Quốc hội | Luật Dân quân tự vệ |
+| [49/2019/QH14](luat/49-2019-qh14.md) | 22/11/2019 | 01/07/2020 | Quốc hội | Luật xuất cảnh, nhập cảnh của công dân Việt Nam |
+| [46/2019/QH14](luat/46-2019-qh14.md) | 21/11/2019 | 01/07/2020 | Quốc hội | Luật Thư viện |
+| [45/2019/QH14](luat/45-2019-qh14.md) | 20/11/2019 | 01/01/2021 | Quốc hội | Bộ Luật Lao động |
 | [41/2019/QH14](luat/41-2019-qh14.md) | 14/06/2019 | 01/01/1900 | QUỐC HỘI | luật Thi hành án hình sự. |
 | [42/2019/QH14](luat/42-2019-qh14.md) | 14/06/2019 | 01/11/2019 | QUỐC HỘI | luật Sửa đổi, bổ sung một số điều của Luật Kinh doanh bảo hiểm, Luật Sở hữu trí tuệ. |
 | [43/2019/QH14](luat/43-2019-qh14.md) | 14/06/2019 | 01/07/2020 | QUỐC HỘI | luật Giáo dục. |
@@ -218,6 +245,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [38/2019/QH14](luat/38-2019-qh14.md) | 13/06/2019 | 01/07/2020 | QUỐC HỘI | luật Quản lý thuế. |
 | [39/2019/QH14](luat/39-2019-qh14.md) | 13/06/2019 | 01/01/2020 | QUỐC HỘI | luật Đầu tư công. |
 | [40/2019/QH14](luat/40-2019-qh14.md) | 13/06/2019 | 01/07/2020 | QUỐC HỘI | luật Kiến trúc. |
+| [35/2018/QH14](luat/35-2018-qh14.md) | 20/11/2018 | 01/01/2019 | Quốc hội | Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch |
+| [36/2018/QH14](luat/36-2018-qh14.md) | 20/11/2018 | 01/07/2019 | Quốc hội | Luật phòng, chống tham nhũng |
+| [37/2018/QH14](luat/37-2018-qh14.md) | 20/11/2018 | 01/07/2019 | Quốc hội | Luật Công an nhân dân |
+| [30/2018/QH14](luat/30-2018-qh14.md) | 19/11/2018 | 01/07/2019 | Quốc hội | Luật Đặc xá |
+| [31/2018/QH14](luat/31-2018-qh14.md) | 19/11/2018 | 01/01/2020 | Quốc hội | Luật trồng trọt |
+| [32/2018/QH14](luat/32-2018-qh14.md) | 19/11/2018 | 01/01/2020 | Quốc hội | Luật chăn nuôi |
+| [33/2018/QH14](luat/33-2018-qh14.md) | 19/11/2018 | 01/07/2019 | Quốc hội | Luật Cảnh sát biển Việt Nam |
+| [34/2018/QH14](luat/34-2018-qh14.md) | 19/11/2018 | 01/07/2019 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học |
+| [29/2018/QH14](luat/29-2018-qh14.md) | 15/11/2018 | 01/07/2020 | Quốc hội | Luật Bảo vệ bí mật nhà nước |
 | [28/2018/QH14](luat/28-2018-qh14.md) | 15/06/2018 | 01/01/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của 11 luật có liên quan đến quy hoạch. |
 | [26/2018/QH14](luat/26-2018-qh14.md) | 14/06/2018 | 01/01/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao. |
 | [27/2018/QH14](luat/27-2018-qh14.md) | 14/06/2018 | 01/01/2019 | QUỐC HỘI | luật Đo đạc và bản đồ. |
@@ -375,6 +411,204 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [55/2010/QH12](luat/55-2010-qh12.md) | 17/06/2010 | 01/07/2011 | CHỦ TỊCH NƯỚC | Luật An toàn thực phẩm. |
 | [46/2010/QH12](luat/46-2010-qh12.md) | 16/06/2010 | 01/01/2011 | CHỦ TỊCH NƯỚC | Luật Ngân hàng Nhà nước Việt Nam. |
 | [47/2010/QH12](luat/47-2010-qh12.md) | 16/06/2010 | 01/01/2011 | CHỦ TỊCH NƯỚC | Luật Các tổ chức tín dụng. |
+| [39/2009/QH12](luat/39-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT NGƯỜI CAO TUỔI |
+| [40/2009/QH12](luat/40-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT KHÁM BỆNH, CHỮA BỆNH |
+| [41/2009/QH12](luat/41-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT VIỄN THÔNG |
+| [42/2009/QH12](luat/42-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT TẦN SỐ VÔ TUYẾN ĐIỆN |
+| [43/2009/QH12](luat/43-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT DÂN QUÂN TỰ VỆ |
+| [44/2009/QH12](luat/44-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT GIÁO DỤC |
+| [45/2009/QH12](luat/45-2009-qh12.md) | 04/12/2009 |  | Quốc hội | LUẬT THUẾ TÀI NGUYÊN |
+| [28/2009/QH12](luat/28-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT LÝ LỊCH TƯ PHÁP |
+| [29/2009/QH12](luat/29-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT QUẢN LÝ NỢ CÔNG |
+| [30/2009/QH12](luat/30-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT QUY HOẠCH ĐÔ THỊ |
+| [31/2009/QH12](luat/31-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT ĐIỆN ẢNH |
+| [32/2009/QH12](luat/32-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT DI SẢN VĂN HÓA |
+| [33/2009/QH12](luat/33-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI |
+| [34/2009/QH12](luat/34-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG ĐIỀU 126 CỦA LUẬT NHÀ Ở VÀ ĐIỀU 121 CỦA LUẬT ĐẤT ĐAI |
+| [35/2009/QH12](luat/35-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT TRÁCH NHIỆM BỒI THƯỜNG CỦA NHÀ NƯỚC |
+| [37/2009/QH12](luat/37-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA BỘ LUẬT HÌNH SỰ |
+| [38/2009/QH12](luat/38-2009-qh12.md) | 29/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT LIÊN QUAN ĐẾN ĐẦU TƯ XÂY DỰNG CƠ BẢN |
+| [36/2009/QH12](luat/36-2009-qh12.md) | 19/06/2009 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT SỞ HỮU TRÍ TUỆ |
+| [20/2008/QH12](luat/20-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT ĐA DẠNG SINH HỌC |
+| [21/2008/QH12](luat/21-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT CÔNG NGHỆ CAO |
+| [22/2008/QH12](luat/22-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT CÁN BỘ, CÔNG CHỨC |
+| [23/2008/QH12](luat/23-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT GIAO THÔNG ĐƯỜNG BỘ |
+| [24/2008/QH12](luat/24-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT QUỐC TỊCH VIỆT NAM |
+| [25/2008/QH12](luat/25-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT BẢO HIỂM Y TẾ |
+| [26/2008/QH12](luat/26-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT THI HÀNH ÁN DÂN SỰ |
+| [27/2008/QH12](luat/27-2008-qh12.md) | 28/11/2008 |  | Quốc hội | LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT |
+| [15/2008/QH12](luat/15-2008-qh12.md) | 19/06/2008 |  | Quốc hội | Luật Trưng mua, trưng dụng tài sản |
+| [09/2008/QH12](luat/09-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Quản lý, sử dụng tài sản nhà nước |
+| [10/2008/QH12](luat/10-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Sửa đổi, bổ sung một số điều của Luật dầu khí |
+| [11/2008/QH12](luat/11-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Hoạt động Chữ thập đỏ |
+| [12/2008/QH12](luat/12-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Xuất bản |
+| [13/2008/QH12](luat/13-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Thuế giá trị gia tăng |
+| [14/2008/QH12](luat/14-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Thuế thu nhập doanh nghiệp |
+| [16/2008/QH12](luat/16-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống ma túy |
+| [17/2008/QH12](luat/17-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Ban hành văn bản quy phạm pháp luật |
+| [18/2008/QH12](luat/18-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật Năng lượng nguyên tử |
+| [19/2008/QH12](luat/19-2008-qh12.md) | 12/06/2008 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam |
+| [02/2007/QH12](luat/02-2007-qh12.md) | 05/12/2007 |  | Quốc hội | LUẬT PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH |
+| [03/2007/QH12](luat/03-2007-qh12.md) | 05/12/2007 |  | Quốc hội | LUẬT PHÒNG, CHỐNG BỆNH TRUYỀN NHIỄM |
+| [04/2007/QH12](luat/04-2007-qh12.md) | 05/12/2007 |  | Quốc hội | LUẬT THUẾ THU NHẬP CÁ NHÂN |
+| [05/2007/QH12](luat/05-2007-qh12.md) | 05/12/2007 |  | Quốc hội | LUẬT CHẤT LƯỢNG SẢN PHẨM, HÀNG HOÁ |
+| [08/2007/QH12](luat/08-2007-qh12.md) | 05/12/2007 |  | Quốc hội | Luật TƯƠNG TRỢ TƯ PHÁP |
+| [06/2007/QH12](luat/06-2007-qh12.md) | 21/11/2007 |  | Quốc hội | LUẬT HÓA CHẤT |
+| [07/2007/QH12](luat/07-2007-qh12.md) | 21/11/2007 |  | Quốc hội | LUẬT ĐẶC XÁ |
+| [01/2007/QH12](luat/01-2007-qh12.md) | 17/08/2007 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT PHÒNG, CHỐNG THAM NHŨNG |
+| [83/2007/QH11](luat/83-2007-qh11.md) | 11/04/2007 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT TỔ CHỨC QUỐC HỘI CỦA QUỐC HỘI SỐ 83/2007/QH11 NGÀY 02 THÁNG 4 NĂM 2007 |
+| [84/2007/QH11](luat/84-2007-qh11.md) | 11/04/2007 |  | Quốc hội | Luật sửa đổi, bổ sung Điều 73 của Bộ luật Lao động |
+| [72/2006/QH11](luat/72-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật người lao động Việt Nam đi làm việc ở nước ngoài |
+| [73/2006/QH11](luat/73-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Bình đẳng giới |
+| [74/2006/QH11](luat/74-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Sửa đổi, bổ sung một số điều của Bộ luật Lao động |
+| [75/2006/QH11](luat/75-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
+| [76/2006/QH11](luat/76-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Dạy nghề |
+| [77/2006/QH11](luat/77-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Thể dục, Thể thao |
+| [78/2006/QH11](luat/78-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Quản lý thuế |
+| [79/2006/QH11](luat/79-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Đê điều |
+| [80/2006/QH11](luat/80-2006-qh11.md) | 12/12/2006 |  | Quốc hội | LUẬT CHUYỂN GIAO CÔNG NGHỆ |
+| [81/2006/QH11](luat/81-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Cư trú |
+| [82/2006/QH11](luat/82-2006-qh11.md) | 12/12/2006 |  | Quốc hội | Luật Công chứng |
+| [62/2006/QH11](luat/62-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Điện ảnh |
+| [63/2006/QH11](luat/63-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Kinh doanh bất động sản |
+| [64/2006/QH11](luat/64-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) |
+| [65/2006/QH11](luat/65-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Luật sư |
+| [66/2006/QH11](luat/66-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Hàng không dân dụng Việt Nam |
+| [68/2006/QH11](luat/68-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Tiêu chuẩn và Quy chuẩn kỹ thuật |
+| [69/2006/QH11](luat/69-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Trợ giúp pháp lý |
+| [70/2006/QH11](luat/70-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Chứng khoán |
+| [71/2006/QH11](luat/71-2006-qh11.md) | 12/07/2006 |  | Quốc hội | Luật Bảo hiểm Xã hội |
+| [67/2006/QH11](luat/67-2006-qh11.md) | 29/06/2006 |  | Quốc hội | Luật Công nghệ thông tin |
+| [50/2005/QH11](luat/50-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Sở hữu trí tuệ |
+| [52/2005/QH11](luat/52-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Bảo vệ môi trường |
+| [54/2005/QH11](luat/54-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Công an nhân dân |
+| [58/2005/QH11](luat/58-2005-qh11.md) | 12/12/2005 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT KHIẾU NẠI, TỐ CÁO |
+| [59/2005/QH11](luat/59-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Đầu tư |
+| [60/2005/QH11](luat/60-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Doanh nghiệp |
+| [61/2005/QH11](luat/61-2005-qh11.md) | 12/12/2005 |  | Quốc hội | Luật Đấu thầu |
+| [48/2005/QH11](luat/48-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Thực hành tiết kiệm, chống lãng phí |
+| [49/2005/QH11](luat/49-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Các công cụ chuyển nhượng |
+| [51/2005/QH11](luat/51-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Giao dịch điện tử |
+| [53/2005/QH11](luat/53-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Thanh niên |
+| [55/2005/QH11](luat/55-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Phòng, chống tham nhũng |
+| [56/2005/QH11](luat/56-2005-qh11.md) | 09/12/2005 |  | Quốc hội | Luật Nhà ở |
+| [57/2005/QH11](luat/57-2005-qh11.md) | 09/12/2005 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT VÀ LUẬT THUẾ GIÁ TRỊ GIA TĂNG |
+| [33/2005/QH11](luat/33-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Bộ luật Dân sự |
+| [34/2005/QH11](luat/34-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật Dược |
+| [35/2005/QH11](luat/35-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật Đường sắt |
+| [36/2005/QH11](luat/36-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật Thương mại |
+| [38/2005/QH11](luat/38-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật Giáo dục |
+| [39/2005/QH11](luat/39-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật Quốc phòng |
+| [40/2005/QH11](luat/40-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Bộ luật Hàng hải |
+| [44/2005/QH11](luat/44-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật du lịch |
+| [45/2005/QH11](luat/45-2005-qh11.md) | 27/06/2005 |  | Quốc hội | LUẬT THUẾ XUẤT KHẨU, THUẾ NHẬP KHẨU |
+| [46/2005/QH11](luat/46-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật khoáng sản |
+| [47/2005/QH11](luat/47-2005-qh11.md) | 27/06/2005 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng |
+| [37/2005/QH11](luat/37-2005-qh11.md) | 24/06/2005 |  | Quốc hội | Luật Kiểm toán nhà nước |
+| [41/2005/QH11](luat/41-2005-qh11.md) | 24/06/2005 |  | Quốc hội | Luật Ký kết, gia nhập và thực hiện điều ước quốc tế |
+| [42/2005/QH11](luat/42-2005-qh11.md) | 24/06/2005 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Hải quan |
+| [43/2005/QH11](luat/43-2005-qh11.md) | 24/06/2005 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Nghĩa vụ quân sự |
+| [27/2004/QH11](luat/27-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật Cạnh tranh |
+| [28/2004/QH11](luat/28-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật Điện lực |
+| [29/2004/QH11](luat/29-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật Bảo vệ và phát triển rừng |
+| [30/2004/QH11](luat/30-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật Xuất bản |
+| [31/2004/QH11](luat/31-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Uỷ ban nhân dân |
+| [32/2004/QH11](luat/32-2004-qh11.md) | 14/12/2004 |  | Quốc hội | Luật An ninh quốc gia |
+| [20/2004/QH11](luat/20-2004-qh11.md) | 24/06/2004 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT CÁC TỔ CHỨC TÍN DỤNG |
+| [21/2004/QH11](luat/21-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Luật Phá sản |
+| [22/2004/QH11](luat/22-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Luật Thanh tra |
+| [23/2004/QH11](luat/23-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Luật Giao thông đường thủy nội địa |
+| [24/2004/QH11](luat/24-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Bộ luật Tố tụng dân sự |
+| [25/2004/QH11](luat/25-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Luật Bảo vệ, chăm sóc và giáo dục trẻ em |
+| [26/2004/QH11](luat/26-2004-qh11.md) | 24/06/2004 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo |
+| [11/2003/QH11](luat/11-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân |
+| [12/2003/QH11](luat/12-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Bầu cử đại biểu Hội đồng nhân dân |
+| [13/2003/QH11](luat/13-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật đất đai |
+| [14/2003/QH11](luat/14-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Doanh nghiệp Nhà nước |
+| [15/2003/QH11](luat/15-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Thi đua, khen thưởng |
+| [16/2003/QH11](luat/16-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Xây dựng |
+| [18/2003/QH11](luat/18-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Luật Hợp tác xã |
+| [19/2003/QH11](luat/19-2003-qh11.md) | 10/12/2003 |  | Quốc hội | Bộ luật Tố tụng Hình sự |
+| [17/2003/QH11](luat/17-2003-qh11.md) | 26/11/2003 |  | Quốc hội | Luật Thủy sản |
+| [03/2003/QH11](luat/03-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT KẾ TOÁN |
+| [04/2003/QH11](luat/04-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT THỐNG KÊ |
+| [05/2003/QH11](luat/05-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT HOẠT ĐỘNG GIÁM SÁT CỦA QUỐC HỘI |
+| [06/2003/QH11](luat/06-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT BIÊN GIỚI QUỐC GIA |
+| [07/2003/QH11](luat/07-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ GIÁ TRỊ GIA TĂNG |
+| [08/2003/QH11](luat/08-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT |
+| [09/2003/QH11](luat/09-2003-qh11.md) | 26/06/2003 |  | Quốc hội | LUẬT THUẾ THU NHẬP DOANH NGHIỆP |
+| [10/2003/QH11](luat/10-2003-qh11.md) | 26/06/2003 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam |
+| [02/2002/QH11](luat/02-2002-qh11.md) | 27/12/2002 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật |
+| [33/2002-QH10](luat/33-2002-qh10.md) | 02/04/2002 |  | Quốc hội | Luật Tổ chức Tòa án nhân dân. |
+| [34/2002-QH10](luat/34-2002-qh10.md) | 02/04/2002 |  | Quốc hội | Luật Tổ chức Viện kiểm sát nhân dân. |
+| [35/2002-QH10](luat/35-2002-qh10.md) | 02/04/2002 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ Luật Lao động |
+| [30/2001/QH10](luat/30-2001-qh10.md) | 25/12/2001 |  | Quốc hội | Luật Tổ chức Quốc hội |
+| [31/2001/QH10](luat/31-2001-qh10.md) | 25/12/2001 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật bầu cử đại biểu Quốc hội |
+| [32/2001/QH10](luat/32-2001-qh10.md) | 25/12/2001 |  | Quốc hội | Luật Tổ chức Chính phủ |
+| [25/2001/QH10](luat/25-2001-qh10.md) | 29/06/2001 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đất đai |
+| [26/2001/QH10](luat/26-2001-qh10.md) | 29/06/2001 |  | Quốc hội | Luật Giao thông đường bộ |
+| [27/2001/QH10](luat/27-2001-qh10.md) | 29/06/2001 |  | Quốc hội | Luật Phòng cháy và Chữa cháy |
+| [29/2001/QH10](luat/29-2001-qh10.md) | 29/06/2001 |  | Quốc hội | Luật hải quan |
+| [23/2000/QH10](luat/23-2000-qh10.md) | 09/12/2000 |  | Quốc hội | Luật Phòng, Chống ma túy |
+| [18/2000/QH10](luat/18-2000-qh10.md) | 09/06/2000 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật đầu tư nước ngoài tại Việt Nam |
+| [19/2000/QH10](luat/19-2000-qh10.md) | 09/06/2000 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của luật dầu khí |
+| [20/2000/QH10](luat/20-2000-qh10.md) | 09/06/2000 |  | Quốc hội | luật sửa đổi, bổ sung một số điều của Bộ luật tố tụng hình sự |
+| [21/2000/QH10](luat/21-2000-qh10.md) | 09/06/2000 |  | Quốc hội | Luật Khoa học và công nghệ |
+| [22/2000/QH10](luat/22-2000-qh10.md) | 09/06/2000 |  | Quốc hội | Luật Hôn nhân và Gia đình |
+| [16/1999/QH10](luat/16-1999-qh10.md) | 21/12/1999 |  | Quốc hội | Luật sĩ quan quân đội nhân dân Việt Nam |
+| [17/1999/QH10](luat/17-1999-qh10.md) | 21/12/1999 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của luật thuế chuyển quyền sử dụng đất |
+| [14/1999/QH10](luat/14-1999-qh10.md) | 26/06/1999 |  | Quốc hội | Luật mặt trận tổ quốc việt nam |
+| [13/1999/QH10](luat/13-1999-qh10.md) | 12/06/1999 |  | Quốc hội | Luật doanh nghiệp |
+| [09/1998/QH](luat/09-1998-qh.md) | 02/12/1998 |  | Quốc hội | Luật Khiếu nại, tố cáo |
+| [09/1998/QH10](luat/09-1998-qh10.md) | 02/12/1998 |  | Quốc hội | Luật Khiếu nại, tố cáo |
+| [10/1998/QH](luat/10-1998-qh.md) | 02/12/1998 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật đất đai |
+| [10/1998/QH10](luat/10-1998-qh10.md) | 02/12/1998 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đất đai |
+| [11/1998/QH](luat/11-1998-qh.md) | 02/12/1998 |  | Quốc hội | Luật giáo dục |
+| [11/1998/QH10](luat/11-1998-qh10.md) | 02/12/1998 |  | Quốc hội | Luật Thương mại |
+| [03/1998/QH](luat/03-1998-qh.md) | 01/06/1998 |  | Quốc hội | Luật Khuyến khích đầu tư trong nước (sửa đổi) |
+| [04/1998/QH10](luat/04-1998-qh10.md) | 01/06/1998 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật thuế xuất khẩu, thuế nhập khẩu |
+| [06/1998/QH](luat/06-1998-qh.md) | 01/06/1998 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Ngân sách Nhà nước |
+| [08/1998/QH](luat/08-1998-qh.md) | 01/06/1998 |  | Quốc hội | Luật Tài nguyên nước |
+| [05/1998/QH10](luat/05-1998-qh10.md) | 20/05/1998 |  | Quốc hội | Luật thuế tiêu thụ đặc biệt |
+| [07/1998/QH10](luat/07-1998-qh10.md) | 20/05/1998 |  | Quốc hội | Luật Quốc Tịch |
+| [06/1997/QHX](luat/06-1997-qhx.md) | 31/12/1997 |  | Quốc hội | Luật Ngân hàng Nhà nước Việt Nam |
+| [07/1997/QHX](luat/07-1997-qhx.md) | 31/12/1997 |  | Quốc hội | Luật các tổ chức tín dụng |
+| [56/L/CTN](luat/56-l-ctn-1997.md) | 17/04/1997 |  | Quốc hội | Luật Bầu cử Đại biểu Quốc hội |
+| [01/1997/QHIX](luat/01-1997-qhix.md) | 01/01/1997 |  | Quốc hội | Luật ban hành văn bản quy phạm pháp luật - Quốc hội khóa IX, kỳ họp thứ 10 |
+| [02/1997/QHIX](luat/02-1997-qhix.md) | 01/01/1997 |  | Quốc hội | Luật hợp tác xã - Quốc hội khóa IX, kỳ họp thứ 9 |
+| [06/1997/QH](luat/06-1997-qh.md) | 01/01/1997 |  | Quốc hội | Luật Ngân hàng Nhà nước |
+| [07/1997/QH](luat/07-1997-qh.md) | 01/01/1997 |  | Quốc hội | Luật Tổ chức tín dụng |
+| [57/CTN](luat/57-ctn-1997.md) | 01/01/1997 |  | Quốc hội | Luật thuế thu nhập doanh nghiệp |
+| [58/CTN](luat/58-ctn-1997.md) | 01/01/1997 |  | Quốc hội | Luật Thương mại |
+| [01/1996/QHIX](luat/01-1996-qhix.md) | 12/11/1996 |  | Quốc hội | Luật đầu tư nước ngoài tại Việt Nam - Quốc hội khóa IX, kỳ họp thứ 10 |
+| [02/1996/QHIX](luat/02-1996-qhix.md) | 01/09/1996 |  | Quốc hội | Luật khoáng sản - Quốc hội khóa IX, kỳ họp thứ 9 |
+| [47/CTN](luat/47-ctn-1996.md) | 03/04/1996 |  | Quốc hội | Luật Hợp tác xã |
+| [03/1996/QHIX](luat/03-1996-qhix.md) | 20/03/1996 |  | Quốc hội | Luật ngân sách nhà nước - Quốc hội khóa IX, kỳ họp thứ 9 |
+| [52/CTN](luat/52-ctn-1996.md) | 01/01/1996 |  | Quốc hội | Luật Ban hành Văn bản quy phạm pháp luật |
+| [43/CTN](luat/43-ctn-1995.md) | 09/11/1995 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của luật tổ chức Toà án nhân dân |
+| [43/L/CTN](luat/43-l-ctn-1995.md) | 09/11/1995 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thuế Tiêu thụ đặc biệt |
+| [44/L/CTN](luat/44-l-ctn-1995.md) | 09/11/1995 |  | Quốc hội | Bộ luật Dân sự |
+| [39/L/CTN](luat/39-l-ctn-1995.md) | 30/04/1995 |  | Quốc hội | Luật Doanh nghiệp Nhà nước |
+| [35/L/CTN](luat/35-l-ctn-1994.md) | 05/07/1994 |  | Quốc hội | Luật Thuế Chuyển quyền sử dụng Đất |
+| [29/L/CTN](luat/29-l-ctn-1994.md) | 10/01/1994 |  | Quốc hội | Luật Bảo vệ môi trường |
+| [30/L/CTN](luat/30-l-ctn-1994.md) | 10/01/1994 |  | Quốc hội | Luật Phá sản doanh nghiệp |
+| [23/L/CTN](luat/23-l-ctn-1993.md) | 24/07/1993 |  | Quốc hội | Luật Thuế Sử dụng Đất Nông nghiệp |
+| [24/L/CTN](luat/24-l-ctn-1993.md) | 24/07/1993 |  | Quốc hội | Luật Đất đai |
+| [17/L/CTN](luat/17-l-ctn-1993.md) | 19/07/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thuế Xuất khẩu, thuế Nhập khẩu |
+| [18/L/CTN](luat/18-l-ctn-1993.md) | 19/07/1993 |  | Quốc hội | Luật Dầu khí |
+| [21/L/CTN](luat/21-l-ctn-1993.md) | 19/07/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thuế Tiêu thụ đặc biệt |
+| [22/L/CTN](luat/22-l-ctn-1993.md) | 19/07/1993 |  | Quốc hội | Luật Xuất bản |
+| [04/L/CTN](luat/04-l-ctn-1993.md) | 02/01/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự |
+| [05/L/CTN](luat/05-l-ctn-1993.md) | 02/01/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự |
+| [06/CTN](luat/06-ctn-1993.md) | 02/01/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư nước ngoài tại Việt Nam |
+| [06/L/CTN](luat/06-l-ctn-1993.md) | 02/01/1993 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư nước ngoài tại Việt Nam |
+| [02/L/CTN](luat/02-l-ctn-1992.md) | 10/10/1992 |  | Quốc hội | Luật Tổ chức Toà án nhân dân |
+| [03/L/CTN](luat/03-l-ctn-1992.md) | 10/10/1992 |  | Quốc hội | Luật Tổ chức Viện kiểm sát nhân dân |
+| [01/L/CTN](luat/01-l-ctn-1992.md) | 02/10/1992 |  | Quốc hội | Luật Tổ chức Chính phủ |
+| [66/LCT/HĐNN8](luat/66-lct-hdnn8-1992.md) | 18/04/1992 |  | Quốc hội | Luật Tổ chức Quốc hội |
+| [67/LCT/HĐNN8](luat/67-lct-hdnn8-1992.md) | 18/04/1992 |  | Quốc hội | Luật Bầu cử Đại biểu Quốc hội |
+| [63/LCT/HĐNN8](luat/63-lct-hdnn8-1992.md) | 04/01/1992 |  | Quốc hội | Luật Hàng không dân dụng |
+| [64/LCT/HĐNN8](luat/64-lct-hdnn8-1992.md) | 04/01/1992 |  | Quốc hội | Luật Thuế Xuất khẩu, Thuế Nhập khẩu |
 
 ## Lệnh
 

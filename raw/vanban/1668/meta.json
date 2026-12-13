@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1668",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1668&classid=1",
+  "fetched_at": "2026-12-13T09:04:18.311259421Z",
+  "page_sha256": "6308c8a2816113e13f44e79749370f18b0899d21d5947458745564f29865c7b1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/04/1992",
+    "Người ký": "Võ Chí Công",
+    "Số, ký hiệu": "66/LCT/HĐNN8",
+    "Trích yếu": "Luật Tổ chức Quốc hội"
+  },
+  "files": [
+    {
+      "name": "1668_l66qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1668_l66qh.rtf",
+      "path": "raw/vanban/1668/1668_l66qh.rtf",
+      "sha256": "43549462c6700f7712faecffee2b01032735811f84eb2ed7f82a1b7e98f750e7",
+      "bytes": 93704,
+      "content_type": "text/rtf"
+    }
+  ]
+}

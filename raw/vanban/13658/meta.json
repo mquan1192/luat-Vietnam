@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13658",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13658&classid=1",
+  "fetched_at": "2026-12-13T08:59:59.221057927Z",
+  "page_sha256": "e9fbc7f6e5b3bc7aaa622b29f9c638b7cd127282a6eca5d9c339156bb935e8ee",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "29/2004/QH11",
+    "Trích yếu": "Luật Bảo vệ và phát triển rừng"
+  },
+  "files": [
+    {
+      "name": "14057_l29qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14057_l29qh.rtf",
+      "path": "raw/vanban/13658/14057_l29qh.rtf",
+      "sha256": "9443b17fadeec9a38f6002883f6ebcbaec641099aee99da751956760a464f46f",
+      "bytes": 236390,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198547",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198547&classid=1",
+  "fetched_at": "2026-12-13T08:55:07.322191619Z",
+  "page_sha256": "212969d637e588e7a47ab22d79ae854726908b2b27859ae35c25cd195c133cac",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "46/2019/QH14",
+    "Trích yếu": "Luật Thư viện"
+  },
+  "files": [
+    {
+      "name": "46.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/46.signed.pdf",
+      "path": "raw/vanban/198547/46.signed.pdf",
+      "sha256": "720516e706dbb03a7f82dee6fa1a88197df1d42bb306bc197e3fe26d3076cb51",
+      "bytes": 1454696,
+      "content_type": "application/pdf"
+    }
+  ]
+}

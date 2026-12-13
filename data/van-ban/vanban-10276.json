@@ -1,0 +1,37 @@
+{
+  "id": "vanban-10276",
+  "so_ky_hieu": "32/2001/QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2001-12-25",
+  "trich_yeu": "Luật Tổ chức Chính phủ",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10276&classid=1",
+    "fetched_at": "2026-12-13T09:01:22.430626595Z",
+    "page_sha256": "440dc8e48453f6eebb75da98f17139675c37ebb2f34e32f6e35eb0d456b16665",
+    "files": [
+      {
+        "name": "10488_luat32qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10488_luat32qh.rtf",
+        "path": "raw/vanban/10276/10488_luat32qh.rtf",
+        "sha256": "9f4572ea38aae28fc1f32c6fdfe6576408a86ac0565ef078d930257531f999b6",
+        "bytes": 83232,
+        "content_type": "text/rtf"
+      },
+      {
+        "name": "10488_luat32qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10488_luat32qh.rtf",
+        "path": "raw/vanban/10276/10488_luat32qh.rtf",
+        "sha256": "9f4572ea38aae28fc1f32c6fdfe6576408a86ac0565ef078d930257531f999b6",
+        "bytes": 83232,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/32-2001-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

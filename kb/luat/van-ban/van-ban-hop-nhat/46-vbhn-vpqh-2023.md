@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:09.587159572+00:00
 - Đăng trên: [Công báo số 359 + 360 ngày 27/02/2024](https://congbao.chinhphu.vn/cong-bao/359-360-41317.htm)
 - Bản gốc `2024_359 + 360_46-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_359 + 360_46-VBHN-VPQH.doc`: lưu tại `raw/congbao/41319/2024_359---360_46-VBHN-VPQH.doc`, sha256 `58d9e6c76fdcf900d16fb16f4d269765ef99cdfdc68339ee9642e1acf613d467`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

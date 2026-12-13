@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206101",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206101&classid=1",
+  "fetched_at": "2026-12-13T08:55:20.496197816Z",
+  "page_sha256": "14762420e3119417b84c37f163701ca696025e44cf94e017a27dc81896054198",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "33/2018/QH14",
+    "Trích yếu": "Luật Cảnh sát biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "33-2018-qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/33-2018-qh14..pdf",
+      "path": "raw/vanban/206101/33-2018-qh14..pdf",
+      "sha256": "7dbb28884c0d8d5fac89cf215a5947d9bc0684389a7abc692f59629106c91e92",
+      "bytes": 425432,
+      "content_type": "application/pdf"
+    }
+  ]
+}

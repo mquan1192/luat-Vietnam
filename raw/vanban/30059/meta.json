@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30059",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30059&classid=1",
+  "fetched_at": "2026-12-13T08:58:05.408849986Z",
+  "page_sha256": "1921c94280e597aae592f1c3c660d3ca68d7dfc437484e461329dff244c7b562",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "69/2006/QH11",
+    "Trích yếu": "Luật Trợ giúp pháp lý"
+  },
+  "files": [
+    {
+      "name": "31098_l69qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31098_l69qh.doc",
+      "path": "raw/vanban/30059/31098_l69qh.doc",
+      "sha256": "ebad3ee6abf6c8dc8e220b8900f34da7dbcd3ebc83524dcad36394e2ec734104",
+      "bytes": 114176,
+      "content_type": "application/msword"
+    }
+  ]
+}

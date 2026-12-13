@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:32.983646516+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2015-tt-btnmt-7969.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 363 + 364 ngày 20/03/2015](https://congbao.chinhphu.vn/cong-bao/363-364-7953.htm)
 - Bản gốc `2015_363 + 364-03_2015_TT-BTNMT.pdf`: lưu tại `raw/congbao/7969/2015_363---364-03_2015_TT-BTNMT.pdf`, sha256 `a0cbf47526c3136cac1ec5575765966a1d4d362f61af684d11f5bec29ba8a5df`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13583",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13583&classid=1",
+  "fetched_at": "2026-12-13T09:00:23.308859832Z",
+  "page_sha256": "104d7084e13249a013c44cd2a22a3f8dd528685c8f46611e5532e6838b625650",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "19/2003/QH11",
+    "Trích yếu": "Bộ luật Tố tụng Hình sự"
+  },
+  "files": [
+    {
+      "name": "13971_l19qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13971_l19qh.rtf",
+      "path": "raw/vanban/13583/13971_l19qh.rtf",
+      "sha256": "f81952741acf21ac3c6237546b15c7531363e49f94f85a9a1938b4bfc976f456",
+      "bytes": 653578,
+      "content_type": "text/rtf"
+    }
+  ]
+}

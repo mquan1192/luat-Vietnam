@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80082",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80082&classid=1",
+  "fetched_at": "2026-12-13T08:58:02.990253024Z",
+  "page_sha256": "4e235b5c5ad4021e70f23f6d6d8ece9c3a63d10cb7382de59e9e5019d90def02",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "70/2006/QH11",
+    "Trích yếu": "Luật Chứng khoán"
+  },
+  "files": [
+    {
+      "name": "82440_l70qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82440_l70qh.doc",
+      "path": "raw/vanban/80082/82440_l70qh.doc",
+      "sha256": "e3fe9dd85ebcabcae62debf85061d6f8f5f53e1f3c00f15be05db8442635e89a",
+      "bytes": 378880,
+      "content_type": "application/msword"
+    }
+  ]
+}

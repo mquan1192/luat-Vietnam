@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
 - Đăng trên: [Công báo số 471 + 472 ngày 26/03/2021](https://congbao.chinhphu.vn/cong-bao/471-472-33449.htm)
 - Bản gốc `2021_471 + 472_30-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_471 + 472_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/33451/2021_471---472_30-VBHN-VPQH.doc`, sha256 `21577c821f5da1e60cf818bc72382b6847bfcf6adefb08e673ac6c78285e2c93`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

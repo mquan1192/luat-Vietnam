@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1666&classid=1",
+  "fetched_at": "2026-12-13T09:04:22.599366232Z",
+  "page_sha256": "83339bc419297f1c8cb83030d4c051beaf19157d7ff024d83b34167f23cd5ca4",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/01/1992",
+    "Người ký": "Võ Chí Công",
+    "Số, ký hiệu": "63/LCT/HĐNN8",
+    "Trích yếu": "Luật Hàng không dân dụng"
+  },
+  "files": [
+    {
+      "name": "1666_l63qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1666_l63qh.rtf",
+      "path": "raw/vanban/1666/1666_l63qh.rtf",
+      "sha256": "49df44cbe2cf5f60062b6a9b2087e43aa44581a173ab69513a27c453b36d4d06",
+      "bytes": 138154,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vanban-10795",
+  "so_ky_hieu": "33/2002-QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2002-04-02",
+  "trich_yeu": "Luật Tổ chức Tòa án nhân dân.",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10795&classid=1",
+    "fetched_at": "2026-12-13T09:01:17.831229812Z",
+    "page_sha256": "77cc05fe1c961cff4d8d707141cfced1d2ab1ef90de11cceaad221152938d10c",
+    "files": [
+      {
+        "name": "11015_luat33qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11015_luat33qh.rtf",
+        "path": "raw/vanban/10795/11015_luat33qh.rtf",
+        "sha256": "a6e0d629888e1bc8bc36a8aeffada21d8827b920edf19cc2b245653ffc793b3c",
+        "bytes": 1061033,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/33-2002-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

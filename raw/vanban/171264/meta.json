@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "171264",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=171264&classid=1",
+  "fetched_at": "2026-12-13T08:55:41.753771874Z",
+  "page_sha256": "09214e410b5a6fca8b90a808e6dfb3a127f33891013b35ba56dbe3ec79db3f5c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Hiến pháp",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2013",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": ".",
+    "Trích yếu": "Hiến pháp năm 2013"
+  },
+  "files": [
+    {
+      "name": "hp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/hp.pdf",
+      "path": "raw/vanban/171264/hp.pdf",
+      "sha256": "4036ec0b5843fbdd0596b75b6d6c99efa5e1b8c5936c27b9c829396a024767bb",
+      "bytes": 2042121,
+      "content_type": "application/pdf"
+    }
+  ]
+}

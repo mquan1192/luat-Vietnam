@@ -1,0 +1,29 @@
+{
+  "id": "vanban-9621",
+  "so_ky_hieu": "22/2000/QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2000-06-09",
+  "trich_yeu": "Luật Hôn nhân và Gia đình",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9621&classid=1",
+    "fetched_at": "2026-12-13T09:01:42.689268876Z",
+    "page_sha256": "1b52cd165126ff93795ece519b037b8e2e229c143db601095fc0fa4499b23bf7",
+    "files": [
+      {
+        "name": "9782_luat22qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9782_luat22qh.rtf",
+        "path": "raw/vanban/9621/9782_luat22qh.rtf",
+        "sha256": "4b2a2dd5fd8f5089c4b5ea8a4e54d48bb92d2943df065805029b61f8d04605e7",
+        "bytes": 126201,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/22-2000-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

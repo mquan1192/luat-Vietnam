@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206098",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206098&classid=1",
+  "fetched_at": "2026-12-13T08:55:29.359452956Z",
+  "page_sha256": "2c677638dd4f02cb861e075e976f290480ba145e4c752e7b1fdaa5cd544aaf21",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "29/2018/QH14",
+    "Trích yếu": "Luật Bảo vệ bí mật nhà nước"
+  },
+  "files": [
+    {
+      "name": "29.2018.qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/29.2018.qh14..pdf",
+      "path": "raw/vanban/206098/29.2018.qh14..pdf",
+      "sha256": "006e7f92e30470216696f64efd5d8d26ee1b64c84789a9deca0fa9689f2f77ac",
+      "bytes": 468110,
+      "content_type": "application/pdf"
+    }
+  ]
+}

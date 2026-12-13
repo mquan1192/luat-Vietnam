@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29935&classid=1",
+  "fetched_at": "2026-12-13T08:58:47.523559829Z",
+  "page_sha256": "89957e596d78dc6a8d737a803f4e46d2fe4b9cd5f0b947d6afc6a5b73e109a86",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "56/2005/QH11",
+    "Trích yếu": "Luật Nhà ở"
+  },
+  "files": [
+    {
+      "name": "30954_l56qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30954_l56qh.doc",
+      "path": "raw/vanban/29935/30954_l56qh.doc",
+      "sha256": "5fcb461bd885dcbb0c9155ce291f2294ef63e31afa2c6d61a0cacc43d040fcf4",
+      "bytes": 283136,
+      "content_type": "application/msword"
+    }
+  ]
+}

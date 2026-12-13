@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92521",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92521&classid=1",
+  "fetched_at": "2026-12-13T08:55:57.256681722Z",
+  "page_sha256": "e18dc6550d6e8e96a6ca707a058dcd93fa96d23850253b8a21a7e6361e84edf0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "42/2009/QH12",
+    "Trích yếu": "LUẬT TẦN SỐ VÔ TUYẾN ĐIỆN"
+  },
+  "files": [
+    {
+      "name": "96367_l42qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96367_l42qh.doc",
+      "path": "raw/vanban/92521/96367_l42qh.doc",
+      "sha256": "fbf971dc2f7ee15d3620e93f8095c0ebb97ffc653bebe53d3819f0ae714087c4",
+      "bytes": 172544,
+      "content_type": "application/msword"
+    }
+  ]
+}

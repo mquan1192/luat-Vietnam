@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:45.117521486+00:00
 - Đăng trên: [Công báo số 417 + 418 ngày 02/03/2018](https://congbao.chinhphu.vn/cong-bao/417-418-25953.htm)
 - Bản gốc `2018_417 + 418_09-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_417 + 418_09-VBHN-VPQH.doc`: lưu tại `raw/congbao/25955/2018_417---418_09-VBHN-VPQH.doc`, sha256 `aac13e894764c8130c2417978d4e76acf44307e267767f82efc5c5c16282bd78`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

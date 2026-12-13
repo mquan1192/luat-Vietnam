@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14763",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14763&classid=1",
+  "fetched_at": "2026-12-13T08:59:43.020105964Z",
+  "page_sha256": "19b349cc34d29981b687ca82276dff73873af2361b46eb820a4c4926f2a19109",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "42/2005/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Hải quan"
+  },
+  "files": [
+    {
+      "name": "15222_l42qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15222_l42qh.rtf",
+      "path": "raw/vanban/14763/15222_l42qh.rtf",
+      "sha256": "2ab640f58a30341ba0e49a8d70d93ec132f416b350e81c27b1a90fad7aca76ae",
+      "bytes": 119043,
+      "content_type": "text/rtf"
+    }
+  ]
+}

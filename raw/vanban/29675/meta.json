@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29675",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29675&classid=1",
+  "fetched_at": "2026-12-13T08:58:54.044857542Z",
+  "page_sha256": "88213d4b5cc00fdfcd402f1b56a5a92d325fb9616e6c062403e319f43d276765",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "51/2005/QH11",
+    "Trích yếu": "Luật Giao dịch điện tử"
+  },
+  "files": [
+    {
+      "name": "30694_l51qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30694_l51qh.doc",
+      "path": "raw/vanban/29675/30694_l51qh.doc",
+      "sha256": "7404b0b7c51565fd14a2fd19040246f88c5e7b518356f5b798331bce61db9b45",
+      "bytes": 133632,
+      "content_type": "application/msword"
+    }
+  ]
+}

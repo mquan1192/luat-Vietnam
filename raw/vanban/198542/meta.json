@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198542",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198542&classid=1",
+  "fetched_at": "2026-12-13T08:54:41.997455705Z",
+  "page_sha256": "c204546ac4528f52aa669a175a2fbb12b463968936884102b7acab1634aaa860",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "55/2019/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật kiểm toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "55.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/55.signed.pdf",
+      "path": "raw/vanban/198542/55.signed.pdf",
+      "sha256": "bfb70e8974b47948da62e1462924026b4642ee4ab56c829ff57ad8d752b9d605",
+      "bytes": 659517,
+      "content_type": "application/pdf"
+    }
+  ]
+}

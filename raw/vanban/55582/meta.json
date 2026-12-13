@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55582",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55582&classid=1",
+  "fetched_at": "2026-12-13T08:57:34.545282094Z",
+  "page_sha256": "d3df1f3cfba7d540a129c37f64094615e6be1e4eaf252d8341f153e82e37c67e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "83/2007/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT TỔ CHỨC QUỐC HỘI CỦA QUỐC HỘI SỐ 83/2007/QH11 NGÀY 02 THÁNG 4 NĂM 2007"
+  },
+  "files": [
+    {
+      "name": "57422_l83qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/57422_l83qh.doc",
+      "path": "raw/vanban/55582/57422_l83qh.doc",
+      "sha256": "93cef68a37f534c565a866fd766b1be063f0628d147206a67971bb15ab7fc1e0",
+      "bytes": 46592,
+      "content_type": "application/msword"
+    }
+  ]
+}

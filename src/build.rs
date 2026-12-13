@@ -31,7 +31,8 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
     for m in store.all_raw()? {
         for f in &m.files {
             let Some(p) = &f.path else { continue };
-            if !f.name.to_lowercase().ends_with(".doc") {
+            let low = f.name.to_lowercase();
+            if !(low.ends_with(".doc") || low.ends_with(".rtf")) {
                 continue;
             }
             let src = store.root.join(p);
@@ -192,12 +193,16 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         }
     }
     let mut doc_unconverted = false;
-    for f in m.files.iter().filter(|f| ext(f, ".doc")) {
+    for f in m.files.iter().filter(|f| ext(f, ".doc") || ext(f, ".rtf")) {
         if let Some(p) = local(f) {
             let conv = std::path::PathBuf::from(format!("{}{CONVERTED_SUFFIX}", p.display()));
             if conv.exists() {
                 let blocks = docx::extract_blocks(&fs::read(&conv)?)?;
-                let note = "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.";
+                let note = if ext(f, ".rtf") {
+                    "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+                } else {
+                    "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+                };
                 return Ok(finish(
                     structure::split(&nfc_blocks(blocks)),
                     Some(note.into()),
@@ -208,6 +213,21 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
     }
     for f in m.files.iter().filter(|f| ext(f, ".pdf")) {
         if let Some(p) = local(f) {
+            let ocr = crate::ocr::ocr_path(&p);
+            if ocr.exists() {
+                let blocks = join_pdf_lines(&crate::ocr::clean(&fs::read_to_string(&ocr)?))
+                    .into_iter()
+                    .map(|s| docx::Block::Para(nfc(&s)))
+                    .collect::<Vec<_>>();
+                let note = "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.";
+                return Ok(finish(structure::split(&blocks), Some(note.into())));
+            }
+            if crate::ocr::is_scanned(&p).unwrap_or(false) {
+                return Ok((
+                    vec![],
+                    Some("Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).".into()),
+                ));
+            }
             match pdf_text(&p) {
                 Ok(paras) => {
                     let blocks = paras
@@ -375,6 +395,32 @@ pub fn build(store: &Store) -> Result<BuildStats> {
         }
         docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
     }
+    // Cùng số hiệu từ nhiều nguồn: giữ một bản theo thứ tự Công báo (có Word) >
+    // vanban.chinhphu.vn (PDF) > nhập tay. Số hiệu không năm (VBHN) xét kèm năm ban hành.
+    let rank = |src: &str| match src {
+        "congbao" => 0,
+        "vanban" => 1,
+        _ => 2,
+    };
+    let key = |d: &VanBan| {
+        format!(
+            "{}|{}",
+            crate::thieu::norm(&d.so_ky_hieu),
+            d.ngay_ban_hanh
+                .map(|n| n.format("%Y").to_string())
+                .unwrap_or_default()
+        )
+    };
+    // Chỉ bỏ bản của nguồn kém ưu tiên hơn; trùng trong cùng một nguồn thì giữ cả (thêm hậu tố bên dưới).
+    let src_rank = |d: &VanBan| rank(d.id.split('-').next().unwrap_or(""));
+    let mut best: HashMap<String, usize> = HashMap::new();
+    for d in docs.iter().filter(|d| !d.so_ky_hieu.is_empty()) {
+        let e = best.entry(key(d)).or_insert(usize::MAX);
+        *e = (*e).min(src_rank(d));
+    }
+    docs.retain(|d| {
+        d.so_ky_hieu.is_empty() || best.get(&key(d)).is_some_and(|b| *b == src_rank(d))
+    });
     // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
     docs.sort_by(|a, b| a.id.cmp(&b.id));
     let mut used: HashMap<String, usize> = HashMap::new();
@@ -510,6 +556,9 @@ pub fn render_doc(d: &VanBan) -> String {
     }
     s.push('\n');
     s.push_str("## Nguồn\n\n");
+    if !d.id.starts_with("congbao-") {
+        let _ = writeln!(s, "- Nguồn: {}", d.nguon.ten);
+    }
     let _ = writeln!(
         s,
         "- Trang văn bản: <{}> (tải lúc {})",
@@ -530,7 +579,11 @@ pub fn render_doc(d: &VanBan) -> String {
             }
         }
     }
-    s.push_str("- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.\n\n");
+    if d.ghi_chu.is_none() {
+        s.push_str("- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.\n\n");
+    } else {
+        s.push_str("- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.\n\n");
+    }
     if let Some(g) = &d.ghi_chu {
         let _ = writeln!(s, "> {g}\n");
     }
@@ -720,7 +773,7 @@ fn write_tong_hop(
             );
         }
     }
-    s.push_str("\n## Nguồn dữ liệu\n\n- Công báo nước CHXHCN Việt Nam: <https://congbao.chinhphu.vn> (văn bản đăng công báo, kèm bản .docx/.pdf).\n- Bản gốc lưu trong `raw/`, mỗi văn bản có `meta.json` ghi URL, thời điểm tải và sha256.\n");
+    s.push_str("\n## Nguồn dữ liệu\n\n- Công báo nước CHXHCN Việt Nam: <https://congbao.chinhphu.vn> (văn bản đăng công báo, kèm bản .docx/.pdf).\n- Hệ thống văn bản Chính phủ: <https://vanban.chinhphu.vn> (bổ sung luật Công báo không có; file PDF, bản scan được nhận dạng chữ bằng OCR).\n- Bản gốc lưu trong `raw/`, mỗi văn bản có `meta.json` ghi URL, thời điểm tải và sha256.\n");
     write_if_changed(&store.root.join(KB_PART).join("TONG-HOP.md"), s.as_bytes())
 }
 
@@ -756,6 +809,7 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
         so_dieu: usize,
         kb_path: &'a str,
         nguon: &'a str,
+        nguon_ten: &'a str,
     }
     #[derive(Serialize)]
     struct Catalog<'a> {
@@ -779,6 +833,7 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
                 so_dieu: d.so_dieu,
                 kb_path: &d.kb_path,
                 nguon: &d.nguon.url,
+                nguon_ten: &d.nguon.ten,
             })
             .collect(),
     };

@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:04:30.418276936+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-24662.htm> (tải lúc 13/12/2026 13:04 (giờ VN))
 - Đăng trên: [Công báo số 725 + 726 ngày 01/08/2014](https://congbao.chinhphu.vn/cong-bao/725-726-24664.htm)
 - Bản gốc `2014_725 + 726_02-VBHN-VPQH.pdf`: lưu tại `raw/congbao/24662/2014_725---726_02-VBHN-VPQH.pdf`, sha256 `a285377d1f2bff49b575c0a51eb36933043abc205d59ce0fab30bc4ce9e0bd4f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

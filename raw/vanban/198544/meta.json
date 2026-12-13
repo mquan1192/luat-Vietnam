@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198544",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198544&classid=1",
+  "fetched_at": "2026-12-13T08:55:04.317072448Z",
+  "page_sha256": "c4f20861acde27965b9297c8ca56fd3b5cbe8f46e5ed469198964e90ade70b29",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "47/2019/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "47.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/47.signed.pdf",
+      "path": "raw/vanban/198544/47.signed.pdf",
+      "sha256": "0c896304733e523746ef1e202147edb7b4c5785cde5a205df914175171e261c2",
+      "bytes": 773939,
+      "content_type": "application/pdf"
+    }
+  ]
+}

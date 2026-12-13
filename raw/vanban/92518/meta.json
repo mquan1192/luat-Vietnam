@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92518",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92518&classid=1",
+  "fetched_at": "2026-12-13T08:55:59.888283013Z",
+  "page_sha256": "f33fb46e5b5c59bdd334c8ef36cce4da606a9b86141e5cfe8b9cceaeeaacb3d7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "41/2009/QH12",
+    "Trích yếu": "LUẬT VIỄN THÔNG"
+  },
+  "files": [
+    {
+      "name": "96364_l41qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96364_l41qh.doc",
+      "path": "raw/vanban/92518/96364_l41qh.doc",
+      "sha256": "a53f27e3a2f3b2c8735e13d0b7de4176c823629bc382ac6631ec1e8cbfce3889",
+      "bytes": 225792,
+      "content_type": "application/msword"
+    }
+  ]
+}

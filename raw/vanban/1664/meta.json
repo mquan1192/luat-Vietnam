@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1664",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1664&classid=1",
+  "fetched_at": "2026-12-13T09:04:16.312829784Z",
+  "page_sha256": "e03b9515d67b8c0e138c16167366e2f04b99ba651da3bdf5fe43f0b63c4ae538",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/04/1992",
+    "Người ký": "Võ Chí Công",
+    "Số, ký hiệu": "67/LCT/HĐNN8",
+    "Trích yếu": "Luật Bầu cử Đại biểu Quốc hội"
+  },
+  "files": [
+    {
+      "name": "1664_l67qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1664_l67qh.rtf",
+      "path": "raw/vanban/1664/1664_l67qh.rtf",
+      "sha256": "fdbaba058412951985d41a0fde581043b694179419e7ff3e8a806f1da640b757",
+      "bytes": 77321,
+      "content_type": "text/rtf"
+    }
+  ]
+}

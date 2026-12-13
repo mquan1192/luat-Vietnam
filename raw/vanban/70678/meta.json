@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70678",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70678&classid=1",
+  "fetched_at": "2026-12-13T08:57:01.734766432Z",
+  "page_sha256": "35d405c593891beaa9aa7353d35c381427ee2486ddbaaa95f7554e0e7062c286",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "14/2008/QH12",
+    "Trích yếu": "Luật Thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "72737_l14qh.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72737_l14qh.pdf",
+      "path": "raw/vanban/70678/72737_l14qh.pdf",
+      "sha256": "bc211695889c2b4937c4efed524e4e2668c694df87d42644246331b836d38221",
+      "bytes": 106260,
+      "content_type": "application/pdf"
+    }
+  ]
+}

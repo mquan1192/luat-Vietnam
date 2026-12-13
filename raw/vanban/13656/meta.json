@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13656&classid=1",
+  "fetched_at": "2026-12-13T09:00:03.581773152Z",
+  "page_sha256": "29f7bf60ebc1a15f9ec89a71ef1990ad0d6851f2c20f2f0690352deb0555cc45",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "27/2004/QH11",
+    "Trích yếu": "Luật Cạnh tranh"
+  },
+  "files": [
+    {
+      "name": "14055_l27qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14055_l27qh.rtf",
+      "path": "raw/vanban/13656/14055_l27qh.rtf",
+      "sha256": "68ca68eaf56855ef3cc99b98cf9d0e31dc21b906068af0a32b82c866dcf1adaa",
+      "bytes": 265654,
+      "content_type": "text/rtf"
+    }
+  ]
+}

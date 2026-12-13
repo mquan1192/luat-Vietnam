@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80181",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80181&classid=1",
+  "fetched_at": "2026-12-13T09:00:45.473045603Z",
+  "page_sha256": "0c8be01e0342cd165eef18fddf1c8e984fb936cedf3101b5064c71f1ce7098a6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "10/2003/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "82524_l10qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82524_l10qh.doc",
+      "path": "raw/vanban/80181/82524_l10qh.doc",
+      "sha256": "19bfab760b6864fd3df88ce3a77c3df59d24db492a105fba093ca22980eb1d7b",
+      "bytes": 49152,
+      "content_type": "application/msword"
+    }
+  ]
+}

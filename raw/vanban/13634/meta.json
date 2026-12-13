@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13634",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13634&classid=1",
+  "fetched_at": "2026-12-13T09:00:25.259385336Z",
+  "page_sha256": "00d4d1c333b41dab822e71f998fa09495e09e61b2ff78dea52179cc4c1497b68",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "18/2003/QH11",
+    "Trích yếu": "Luật Hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "14022_l18qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14022_l18qh.rtf",
+      "path": "raw/vanban/13634/14022_l18qh.rtf",
+      "sha256": "db48ab2ff7931d5be70518fd8bdcba8325cdc87030425a79e0a89a0dec5ff13a",
+      "bytes": 136447,
+      "content_type": "text/rtf"
+    }
+  ]
+}

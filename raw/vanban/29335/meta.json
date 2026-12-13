@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29335",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29335&classid=1",
+  "fetched_at": "2026-12-13T08:58:49.894749065Z",
+  "page_sha256": "5a4ea738a4f04ed1b15034dbd4446706b41034d5d63fe89c8269facfee98cf9d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "55/2005/QH11",
+    "Trích yếu": "Luật Phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "30334_l55qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30334_l55qh.doc",
+      "path": "raw/vanban/29335/30334_l55qh.doc",
+      "sha256": "a5b89e0a290af5aeff5da9620920df78ae15167305d7bb9715b90aa4723438ea",
+      "bytes": 192512,
+      "content_type": "application/msword"
+    }
+  ]
+}

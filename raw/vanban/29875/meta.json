@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29875",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29875&classid=1",
+  "fetched_at": "2026-12-13T08:58:13.104254864Z",
+  "page_sha256": "4c557fdd1652bee4ab7e2d8df6da99c9d273d6bd1b4b25c74531c4f3abc34bff",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "65/2006/QH11",
+    "Trích yếu": "Luật Luật sư"
+  },
+  "files": [
+    {
+      "name": "30894_l65qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30894_l65qh.doc",
+      "path": "raw/vanban/29875/30894_l65qh.doc",
+      "sha256": "b2da486ad9d11af6019acfeee62ad01720b781da4cdbc2c35f64c3b2e38fa075",
+      "bytes": 223744,
+      "content_type": "application/msword"
+    }
+  ]
+}

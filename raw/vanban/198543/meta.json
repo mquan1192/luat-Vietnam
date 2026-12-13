@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198543",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198543&classid=1",
+  "fetched_at": "2026-12-13T08:54:49.365775878Z",
+  "page_sha256": "6942a78a92aef997fbb3e98b6415fe1d67de81d72a2cd611184c0ed668a42223",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "52/2019/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật cán bộ, công chức và Luật viên chức"
+  },
+  "files": [
+    {
+      "name": "52.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/52.signed.pdf",
+      "path": "raw/vanban/198543/52.signed.pdf",
+      "sha256": "57c502f5b60cc765fa4cc056e970557ef9cb6874445abfb201b9fa755873b586",
+      "bytes": 966601,
+      "content_type": "application/pdf"
+    }
+  ]
+}

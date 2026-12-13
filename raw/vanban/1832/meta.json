@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1832",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1832&classid=1",
+  "fetched_at": "2026-12-13T09:03:34.876269110Z",
+  "page_sha256": "ed8a803ed251835052faf35a6c90a80e6a2259c00014c2d07c5e78faf910561a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "24/L/CTN",
+    "Trích yếu": "Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "1832_l24qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1832_l24qh.rtf",
+      "path": "raw/vanban/1832/1832_l24qh.rtf",
+      "sha256": "7e4bb0eaa4442a05ee8801cb2c322cbd4bab9701bb2e05629fb9a8bf411de027",
+      "bytes": 102595,
+      "content_type": "text/rtf"
+    }
+  ]
+}

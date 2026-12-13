@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:55:15.236605787+00:00
 - Đăng trên: [Công báo số 577 + 578 ngày 07/03/2023](https://congbao.chinhphu.vn/cong-bao/577-578-39015.htm)
 - Bản gốc `2023_577 + 578_25-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_577 + 578_25-VBHN-VPQH.doc`: lưu tại `raw/congbao/39020/2023_577---578_25-VBHN-VPQH.doc`, sha256 `6a1638edd44fc1c9db03c5bb5a2799b9d761c598a90b2cd22c19938600c46bb3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

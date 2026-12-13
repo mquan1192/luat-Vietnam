@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30058",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30058&classid=1",
+  "fetched_at": "2026-12-13T09:00:10.737786087Z",
+  "page_sha256": "cc9ed6733ea81a1e61685ed7c244ede1d21fbd1eded21721bb296692b4af56a2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "24/2004/QH11",
+    "Trích yếu": "Bộ luật Tố tụng dân sự"
+  },
+  "files": [
+    {
+      "name": "31097_l24qh_01.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/08/31097_l24qh_01.doc",
+      "path": "raw/vanban/30058/31097_l24qh_01.doc",
+      "sha256": "0906091248eadafa9750cbaf988093b3a19084eb0bf27a748ee0cc7d724610a1",
+      "bytes": 729600,
+      "content_type": "application/msword"
+    }
+  ]
+}

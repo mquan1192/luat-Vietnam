@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14759",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14759&classid=1",
+  "fetched_at": "2026-12-13T08:59:47.532189779Z",
+  "page_sha256": "c991ca4516b522e73d47777160f5b439ecb4b9f4f0c32a78bb03f6a968bcd76d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "37/2005/QH11",
+    "Trích yếu": "Luật Kiểm toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "15218_l37qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15218_l37qh.rtf",
+      "path": "raw/vanban/14759/15218_l37qh.rtf",
+      "sha256": "4643819dccc0b9993e07d08f9af441cb29bd1153ec1202a9e5b8fa0c6cc88ba9",
+      "bytes": 221432,
+      "content_type": "text/rtf"
+    }
+  ]
+}

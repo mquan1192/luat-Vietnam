@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:52:54.876937612+00:00
 - Đăng trên: [Công báo số 393 + 394 ngày 09/03/2024](https://congbao.chinhphu.vn/cong-bao/393-394-41393.htm)
 - Bản gốc `2024_393 + 394_43-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_393 + 394_43-VBHN-VPQH.doc`: lưu tại `raw/congbao/41395/2024_393---394_43-VBHN-VPQH.doc`, sha256 `27047c425ee786b55556b90aeb834e51648ae9f490669f8e54b4f3b36a7c687d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

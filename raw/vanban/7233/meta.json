@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "7233",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=7233&classid=1",
+  "fetched_at": "2026-12-13T09:01:54.038619147Z",
+  "page_sha256": "c99e489602c2a31893759d506ebb8bee4ec05eb30719d5676fd3316f4020a6f0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/1999",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "17/1999/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của luật thuế chuyển quyền sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "7288_l17qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/7288_l17qh.rtf",
+      "path": "raw/vanban/7233/7288_l17qh.rtf",
+      "sha256": "04c3abe1ba73db02d6ff58fbe01528fc8ac1deeb8a499dba8923443e2fac862b",
+      "bytes": 17514,
+      "content_type": "text/rtf"
+    }
+  ]
+}

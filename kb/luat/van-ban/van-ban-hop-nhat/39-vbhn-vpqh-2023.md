@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
 - Đăng trên: [Công báo số 389 + 390 ngày 09/03/2024](https://congbao.chinhphu.vn/cong-bao/389-390-41383.htm)
 - Bản gốc `2024_389 + 390_39-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_389 + 390_39-VBHN-VPQH.doc`: lưu tại `raw/congbao/41385/2024_389---390_39-VBHN-VPQH.doc`, sha256 `628e6a4fc76fb25c95341d691f8dc805058808d57301bd50de5c3608d978ea27`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

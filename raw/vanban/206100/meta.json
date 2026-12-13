@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206100",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206100&classid=1",
+  "fetched_at": "2026-12-13T08:55:22.503456714Z",
+  "page_sha256": "ea77a3db360bbb21b3d1ec28ff227ee8405bb2dbc402fb0180f8dac9e7a436d6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "32/2018/QH14",
+    "Trích yếu": "Luật chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "32.2018.qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/32.2018.qh14..pdf",
+      "path": "raw/vanban/206100/32.2018.qh14..pdf",
+      "sha256": "396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631",
+      "bytes": 622148,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73977",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73977&classid=1",
+  "fetched_at": "2026-12-13T08:56:53.656033226Z",
+  "page_sha256": "104f13f464e80aee20e7548bf108d4d0850a535158728c422d99efa1d628ba16",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "19/2008/QH12",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "76096_l19qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76096_l19qh.doc",
+      "path": "raw/vanban/73977/76096_l19qh.doc",
+      "sha256": "4e972c7efb5a0acacc9fd57430a5489076e630911a74d49a39ec286786d0c751",
+      "bytes": 136192,
+      "content_type": "application/msword"
+    }
+  ]
+}

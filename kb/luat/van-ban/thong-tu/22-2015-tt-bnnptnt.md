@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:36:09.633564936+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2015-tt-bnnptnt-13584.htm> (tải lúc 13/12/2026 12:36 (giờ VN))
 - Đăng trên: [Công báo số 633 + 634 ngày 28/06/2015](https://congbao.chinhphu.vn/cong-bao/633-634-13581.htm)
 - Bản gốc `2015_633 + 634-22_2015_TT-BNNPTNT.pdf`: lưu tại `raw/congbao/13584/2015_633---634-22_2015_TT-BNNPTNT.pdf`, sha256 `3ed9d5cf610c4a1e63ebfcbaaca32a94666962202eb352c029bb7565903d365b`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

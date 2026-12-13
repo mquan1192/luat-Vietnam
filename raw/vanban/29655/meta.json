@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29655",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29655&classid=1",
+  "fetched_at": "2026-12-13T08:58:18.866455913Z",
+  "page_sha256": "2f48dccb9a65d1553b815237b7ac37ba698fbe25993c55c9311d3ae7fa16595b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "62/2006/QH11",
+    "Trích yếu": "Luật Điện ảnh"
+  },
+  "files": [
+    {
+      "name": "30674_l62qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30674_l62qh.doc",
+      "path": "raw/vanban/29655/30674_l62qh.doc",
+      "sha256": "e902c677edcc9cde0f3deaa0bad727be6d53cd5a3d74b7ff273a12468f8d8cb8",
+      "bytes": 131584,
+      "content_type": "application/msword"
+    }
+  ]
+}

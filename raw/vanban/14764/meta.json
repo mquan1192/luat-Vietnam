@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14764",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14764&classid=1",
+  "fetched_at": "2026-12-13T08:59:41.096607024Z",
+  "page_sha256": "7db1c79e560cc4a36800baa417543d33ac3cabf765f7fa8c6851497f8156fc94",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "43/2005/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Nghĩa vụ quân sự"
+  },
+  "files": [
+    {
+      "name": "15223_l43qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15223_l43qh.rtf",
+      "path": "raw/vanban/14764/15223_l43qh.rtf",
+      "sha256": "ad66807e9fb03429a196b41e6d5966a5be061f38644705f607110745ee6f8d59",
+      "bytes": 33595,
+      "content_type": "text/rtf"
+    }
+  ]
+}

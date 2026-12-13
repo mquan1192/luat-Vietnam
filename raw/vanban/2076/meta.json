@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2076",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2076&classid=1",
+  "fetched_at": "2026-12-13T09:03:25.909677961Z",
+  "page_sha256": "65b9a65f1638a26d261f702871341bf4ed065fd01b9439b6592af121d0349009",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/01/1994",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "30/L/CTN",
+    "Trích yếu": "Luật Phá sản doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "2076_l30qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2076_l30qh.rtf",
+      "path": "raw/vanban/2076/2076_l30qh.rtf",
+      "sha256": "67b2fab4998f420a7d0d13a22f491488b1751dac5e2f7d8d58b6bc4c1e301d16",
+      "bytes": 79573,
+      "content_type": "text/rtf"
+    }
+  ]
+}

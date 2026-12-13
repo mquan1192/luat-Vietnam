@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:00.414404749+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-19602.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 337 + 338 ngày 17/05/2016](https://congbao.chinhphu.vn/cong-bao/337-338-19601.htm)
 - Bản gốc `03_VBHN-VPQH(14117).pdf`: lưu tại `raw/congbao/19602/03_VBHN-VPQH-14117-.pdf`, sha256 `26575cadadc36af55fc112bb461a932366a86aa20fa33afd35e40dd52aa5c9a4`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

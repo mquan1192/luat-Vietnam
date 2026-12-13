@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2015&classid=1",
+  "fetched_at": "2026-12-13T09:03:22.114304774Z",
+  "page_sha256": "bb386faf8c6d9d911454ead71a661f9e980e37dbc3f06e5ac7f235f78c238e3d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/07/1994",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "35/L/CTN",
+    "Trích yếu": "Luật Thuế Chuyển quyền sử dụng Đất"
+  },
+  "files": [
+    {
+      "name": "2015_l35qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2015_l35qh.rtf",
+      "path": "raw/vanban/2015/2015_l35qh.rtf",
+      "sha256": "b24710819fc6b602d791f1a6e10dd9afbd92d9bbf38e274fddda3f2ae8fe2517",
+      "bytes": 34748,
+      "content_type": "text/rtf"
+    }
+  ]
+}

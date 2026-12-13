@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:25.400856945+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-1256.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 41 + 42 ngày 08/01/2014](https://congbao.chinhphu.vn/cong-bao/41-42-1250.htm)
 - Bản gốc `2014_41 + 42-24_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1256/2014_41---42-24_VBHN-VPQH.pdf`, sha256 `ccafb6aa6b3c75ef83f271a1acc8407ce7b63ca0d32490502711ef173a9a1a3c`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

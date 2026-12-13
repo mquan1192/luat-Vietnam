@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93621",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93621&classid=1",
+  "fetched_at": "2026-12-13T09:00:51.144849333Z",
+  "page_sha256": "68e2a20d82b5998c9a4d41182e11b662ac70c2abb6eb9054f56c5a59c1bcc87b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "08/2003/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT"
+  },
+  "files": [
+    {
+      "name": "97864_l8qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97864_l8qh.doc",
+      "path": "raw/vanban/93621/97864_l8qh.doc",
+      "sha256": "abb87d01d193f3e57f5fa1180b3f9999c22193f9a4ab0ebb8c50d616af59ee1b",
+      "bytes": 67584,
+      "content_type": "application/msword"
+    }
+  ]
+}

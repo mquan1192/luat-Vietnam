@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:30.321028993+00:00
 - Đăng trên: [Công báo số 301 + 302 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm)
 - Bản gốc `2019_301 + 302_43-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_301 + 302_43-VBHN-VPQH.doc`: lưu tại `raw/congbao/28599/2019_301---302_43-VBHN-VPQH.doc`, sha256 `61a266639b449869fe27cea832794e53b757b5ad3c6ce94c53281317cfd4f937`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

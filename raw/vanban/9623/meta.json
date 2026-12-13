@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9623",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9623&classid=1",
+  "fetched_at": "2026-12-13T09:01:29.597475521Z",
+  "page_sha256": "cffb139cb7b23aec87f6814f67a436aa82ffd85b1896e87b22c55b46a45a22c1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2001",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "29/2001/QH10",
+    "Trích yếu": "Luật hải quan"
+  },
+  "files": [
+    {
+      "name": "9784_luat29qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9784_luat29qh.rtf",
+      "path": "raw/vanban/9623/9784_luat29qh.rtf",
+      "sha256": "9d71efee1780d23e89046f2055be931817dbc525eaf351a7bfca4b7053b4d60a",
+      "bytes": 460637,
+      "content_type": "text/rtf"
+    }
+  ]
+}

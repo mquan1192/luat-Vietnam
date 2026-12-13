@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3049",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3049&classid=1",
+  "fetched_at": "2026-12-13T09:03:17.835428136Z",
+  "page_sha256": "5648f51865978b0dbe1c3ba984f9e9fea5eb254f34a8f75c486961a80df96423",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/04/1995",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "39/L/CTN",
+    "Trích yếu": "Luật Doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "3049_l39qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3049_l39qh.rtf",
+      "path": "raw/vanban/3049/3049_l39qh.rtf",
+      "sha256": "9131f9773905a1141c2e7af7c0d9c8547aef13df830772f3cd131e5ee2ad51f6",
+      "bytes": 108547,
+      "content_type": "text/rtf"
+    }
+  ]
+}

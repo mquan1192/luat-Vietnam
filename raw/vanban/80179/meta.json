@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80179",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80179&classid=1",
+  "fetched_at": "2026-12-13T09:01:31.567748093Z",
+  "page_sha256": "09465f5fbe85ae5b89543db2d2cefffe60673533e80b5403c16138ead4b6440f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2001",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "27/2001/QH10",
+    "Trích yếu": "Luật Phòng cháy và Chữa cháy"
+  },
+  "files": [
+    {
+      "name": "82522_l27qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82522_l27qh.doc",
+      "path": "raw/vanban/80179/82522_l27qh.doc",
+      "sha256": "6d1756be3bef3d5fd01d73f1da68bcce8ab4e5221701c8b9ff3d1566057e3095",
+      "bytes": 166400,
+      "content_type": "application/msword"
+    }
+  ]
+}

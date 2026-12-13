@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29137&classid=1",
+  "fetched_at": "2026-12-13T08:58:20.634613970Z",
+  "page_sha256": "227887cbd6634ee0eef58d89fee13d27316444c2896c552d19176839cb12e343",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "67/2006/QH11",
+    "Trích yếu": "Luật Công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "31234_l67qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/31234_l67qh.doc",
+      "path": "raw/vanban/29137/31234_l67qh.doc",
+      "sha256": "a586f0a98e03bd3daad6a9cb897e5fd6b6136b9219b3f4485bcf0e76535dc485",
+      "bytes": 209920,
+      "content_type": "application/msword"
+    }
+  ]
+}

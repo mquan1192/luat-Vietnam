@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:36:56.926476409+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2013-ttlt-btp-bca-bqp-btc-vksndtc-tandtc-7068.htm> (tải lúc 13/12/2026 12:36 (giờ VN))
 - Đăng trên: [Công báo số 457 + 458 ngày 06/08/2013](https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm)
 - Bản gốc `2013_457 + 458-11_2013_TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC.pdf`: lưu tại `raw/congbao/7068/2013_457---458-11_2013_TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC.pdf`, sha256 `85bf60f73ea16d3809b8035addbf37cbd0833b4f6c14f79b6944d45feffcb152`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

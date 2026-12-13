@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:50:55.331896779+00:00
 - Bản gốc `2024_1177 + 1178_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/42964/2024_1177---1178_23-VBHN-VPQH.doc`, sha256 `1b296f45b04b2d3905c61eec59ba25fa41a3b5553dddaf99eed9a970f53948ef`
 - Bản gốc `2024_1179 + 1180_23-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1179 + 1180_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/42964/2024_1179---1180_23-VBHN-VPQH.doc`, sha256 `9136f7f9808084d6d554762b20afc4510b86c50fa2b52ccbf6c8466e80818054`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

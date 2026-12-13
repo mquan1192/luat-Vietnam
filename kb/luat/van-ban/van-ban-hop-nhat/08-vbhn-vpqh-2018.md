@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:15.707434488+00:00
 - Đăng trên: [Công báo số 829 + 830 ngày 04/08/2018](https://congbao.chinhphu.vn/cong-bao/829-830-27003.htm)
 - Bản gốc `2018_829 + 830_08-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_829 + 830_08-VBHN-VPQH.doc`: lưu tại `raw/congbao/27006/2018_829---830_08-VBHN-VPQH.doc`, sha256 `581408fdb5d4e8d49364dcf4a569ec4ee72c18fde4b4e312726f673bc40fe7c1`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

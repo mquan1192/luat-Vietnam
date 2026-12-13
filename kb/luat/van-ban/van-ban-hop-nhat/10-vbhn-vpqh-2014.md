@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:46.375585164+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-2975.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 25 + 26 ngày 07/01/2015](https://congbao.chinhphu.vn/cong-bao/25-26-2970.htm)
 - Bản gốc `2015_25 + 26-10_VBHN-VPQH.pdf`: lưu tại `raw/congbao/2975/2015_25---26-10_VBHN-VPQH.pdf`, sha256 `86c62a6bc2ba37d05416846e98e708bd6c491e0e64d349e14a69445340e9c4c4`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

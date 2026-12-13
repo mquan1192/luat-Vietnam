@@ -50,11 +50,23 @@ impl Fetcher {
     /// GET có thử lại: lỗi mạng và 429/5xx thử lại tối đa `retries` lần (2s, 4s, 8s, 16s).
     /// 4xx khác trả lỗi ngay (không cố vượt chặn).
     pub fn get(&mut self, url: &str) -> Result<Response> {
+        self.send(url, |c| c.get(url))
+    }
+
+    /// POST form (vd. trang ASP.NET dùng __VIEWSTATE), cùng chính sách giãn cách / thử lại.
+    pub fn post_form(&mut self, url: &str, form: &[(String, String)]) -> Result<Response> {
+        self.send(url, |c| c.post(url).form(form))
+    }
+
+    fn send<F>(&mut self, url: &str, mk: F) -> Result<Response>
+    where
+        F: Fn(&reqwest::blocking::Client) -> reqwest::blocking::RequestBuilder,
+    {
         let mut attempt = 0;
         loop {
             self.wait_turn();
             self.requests += 1;
-            let res = self.client.get(url).send();
+            let res = mk(&self.client).send();
             let retry_reason = match res {
                 Ok(r) => {
                     let status = r.status().as_u16();

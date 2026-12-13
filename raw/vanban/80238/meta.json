@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80238",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80238&classid=1",
+  "fetched_at": "2026-12-13T09:01:05.736588692Z",
+  "page_sha256": "a43520b5a7ac30d170a19d18c0afe7e21ee14d569bc0c778ac2b191caec46b55",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2002",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "02/2002/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "82577_l2qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82577_l2qh.doc",
+      "path": "raw/vanban/80238/82577_l2qh.doc",
+      "sha256": "05f679385d66a7f32d356f86c726a6545d743b2ddefe84bd1d7d209c3d9d11d8",
+      "bytes": 143360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51261",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51261&classid=1",
+  "fetched_at": "2026-12-13T08:57:26.274797666Z",
+  "page_sha256": "af88948221ae4e1d053fd3a9ca5e889889063f7a16e6c0633f04af4918bf0b69",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "07/2007/QH12",
+    "Trích yếu": "LUẬT ĐẶC XÁ"
+  },
+  "files": [
+    {
+      "name": "52940_l7qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52940_l7qh.doc",
+      "path": "raw/vanban/51261/52940_l7qh.doc",
+      "sha256": "e64673db2ee2f26769273cacf04a483d311eab052e6c71755105872403942da1",
+      "bytes": 95232,
+      "content_type": "application/msword"
+    }
+  ]
+}

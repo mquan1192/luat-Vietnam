@@ -1,0 +1,29 @@
+{
+  "id": "vanban-10796",
+  "so_ky_hieu": "34/2002-QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2002-04-02",
+  "trich_yeu": "Luật Tổ chức Viện kiểm sát nhân dân.",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10796&classid=1",
+    "fetched_at": "2026-12-13T09:01:14.063018088Z",
+    "page_sha256": "b250f6427538d5e4285cfe3c40f543b6b8cff7bf136b2e3417bbb60a48ae81d1",
+    "files": [
+      {
+        "name": "11016_luat34qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11016_luat34qh.rtf",
+        "path": "raw/vanban/10796/11016_luat34qh.rtf",
+        "sha256": "b60533e9e4bd15c2ad01ff1f38d757ec49d13ad799b2af674f71238e01e648d6",
+        "bytes": 1065788,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/34-2002-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

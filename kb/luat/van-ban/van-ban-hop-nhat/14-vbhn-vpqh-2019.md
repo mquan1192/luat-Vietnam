@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:35.968749672+00:00
 - Đăng trên: [Công báo số 709 + 710 ngày 03/09/2019](https://congbao.chinhphu.vn/cong-bao/709-710-29539.htm)
 - Bản gốc `2019_709 + 710_14-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_709 + 710_14-VBHN-VPQH.doc`: lưu tại `raw/congbao/29540/2019_709---710_14-VBHN-VPQH.doc`, sha256 `b0d3ef73981b9fefa06e3b08885f33fbdbc4498947735784c1999071fc9c1694`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

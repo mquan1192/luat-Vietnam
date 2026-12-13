@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51260",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51260&classid=1",
+  "fetched_at": "2026-12-13T08:57:28.581054129Z",
+  "page_sha256": "ea0188fc60344a25a7937719b10b8053e4e0b886e5e9679aae6b54a7c2a016f9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "06/2007/QH12",
+    "Trích yếu": "LUẬT HÓA CHẤT"
+  },
+  "files": [
+    {
+      "name": "52939_l6qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52939_l6qh.doc",
+      "path": "raw/vanban/51260/52939_l6qh.doc",
+      "sha256": "0c4a87ff134df26fb98bcc0e704f30909f954d62e01c53eedb886645f20716de",
+      "bytes": 190976,
+      "content_type": "application/msword"
+    }
+  ]
+}

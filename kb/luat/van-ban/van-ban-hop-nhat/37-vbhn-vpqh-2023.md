@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:03.016603478+00:00
 - Đăng trên: [Công báo số 387 + 388 ngày 08/03/2024](https://congbao.chinhphu.vn/cong-bao/387-388-41380.htm)
 - Bản gốc `2024_387 + 388_37-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_387 + 388_37-VBHN-VPQH.doc`: lưu tại `raw/congbao/41381/2024_387---388_37-VBHN-VPQH.doc`, sha256 `8225bd4d421187691b15d3039a8ba42fdea2d06ae549161238700ed2d35a34cd`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

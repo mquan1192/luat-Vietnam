@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93625",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93625&classid=1",
+  "fetched_at": "2026-12-13T08:59:22.069276969Z",
+  "page_sha256": "38e9ef592c09a4bef6d151e28ed5ec77529626dc44cf47aa6899558b98a40c4a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "45/2005/QH11",
+    "Trích yếu": "LUẬT THUẾ XUẤT KHẨU, THUẾ NHẬP KHẨU"
+  },
+  "files": [
+    {
+      "name": "97868_l45qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97868_l45qh.doc",
+      "path": "raw/vanban/93625/97868_l45qh.doc",
+      "sha256": "eddd0f6a65a780ecad458980c45e1442a7c9147f35066cb835f489591a162f5c",
+      "bytes": 96256,
+      "content_type": "application/msword"
+    }
+  ]
+}

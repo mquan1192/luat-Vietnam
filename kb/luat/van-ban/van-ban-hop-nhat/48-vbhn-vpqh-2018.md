@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:34.191855666+00:00
 - Đăng trên: [Công báo số 297 + 298 ngày 12/03/2019](https://congbao.chinhphu.vn/cong-bao/297-298-28591.htm)
 - Bản gốc `2019_297 + 298_48-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_297 + 298_48-VBHN-VPQH.doc`: lưu tại `raw/congbao/28593/2019_297---298_48-VBHN-VPQH.doc`, sha256 `43eeb7269ed3a07a95b1b48854262ed1de74050e4879d918073a66aa1f03790d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

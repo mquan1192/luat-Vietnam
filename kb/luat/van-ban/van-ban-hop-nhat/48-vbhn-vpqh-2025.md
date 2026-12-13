@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:54.757524611+00:00
 - Đăng trên: [Công báo số 615 + 616 ngày 02/04/2025](https://congbao.chinhphu.vn/cong-bao/615-616-44627.htm)
 - Bản gốc `2025_615 + 616_48-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_615 + 616_48-VBHN-VPQH.doc`: lưu tại `raw/congbao/44628/2025_615---616_48-VBHN-VPQH.doc`, sha256 `c2a69f56e6600c450e2b7522b2fede1289a5355c5de6c4e1ac47bbd2d330228b`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

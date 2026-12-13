@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29495",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29495&classid=1",
+  "fetched_at": "2026-12-13T08:57:39.037213136Z",
+  "page_sha256": "a2c3bd863e65c2c88faa9246ce6fc1e1a9c3809ed6765a3bdab6078726462378",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "82/2006/QH11",
+    "Trích yếu": "Luật Công chứng"
+  },
+  "files": [
+    {
+      "name": "30494_l82qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30494_l82qh.doc",
+      "path": "raw/vanban/29495/30494_l82qh.doc",
+      "sha256": "d35089ecb877010f3ea6a0e79cb3c1e71edbb71d2a50fb5d0de9f514e6c85dd5",
+      "bytes": 162304,
+      "content_type": "application/msword"
+    }
+  ]
+}

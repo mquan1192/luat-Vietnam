@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:34:47.210993295+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2016-ttlt-vksndtc-tandtc-21045.htm> (tải lúc 13/12/2026 12:34 (giờ VN))
 - Đăng trên: [Công báo số 1099+1100 ngày 12/10/2016](https://congbao.chinhphu.vn/cong-bao/10991100-21044.htm)
 - Bản gốc `02_2016_TTLT-VKSNDTC-TANDTC(15575).pdf`: lưu tại `raw/congbao/21045/02_2016_TTLT-VKSNDTC-TANDTC-15575-.pdf`, sha256 `315a9424faa9dd269d2a8f486e8fd3e639a1444775af7a1cc5a6ade34702f8f8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

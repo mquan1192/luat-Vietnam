@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:02.777384149+00:00
 - Đăng trên: [Công báo số 1041 + 1042 ngày 09/11/2020](https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm)
 - Bản gốc `2020_1041 + 1042_01-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1041 + 1042_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/32348/2020_1041---1042_01-VBHN-VPQH.doc`, sha256 `b5cf4ffd67bfbdd270b68648a8cdc86b5a3b393c8f2816505c69b4fcf1cd2e22`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

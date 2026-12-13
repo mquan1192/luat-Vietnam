@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5609",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5609&classid=1",
+  "fetched_at": "2026-12-13T09:02:08.295133316Z",
+  "page_sha256": "dd1282f6483767123ab816436d54d9611690842c08176112182718350e032299",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "11/1998/QH",
+    "Trích yếu": "Luật giáo dục"
+  },
+  "files": [
+    {
+      "name": "5632_l11qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5632_l11qh.rtf",
+      "path": "raw/vanban/5609/5632_l11qh.rtf",
+      "sha256": "721a780a67da490482655f7c72c0d5f215768989a2855b2a74beb01cb80af8ad",
+      "bytes": 165297,
+      "content_type": "text/rtf"
+    }
+  ]
+}

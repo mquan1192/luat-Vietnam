@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70677",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70677&classid=1",
+  "fetched_at": "2026-12-13T08:56:57.531474410Z",
+  "page_sha256": "96c26aff051b0645102ef534ef96b0c0e9afd1267ef4e93dc17a88e916ba86e6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "17/2008/QH12",
+    "Trích yếu": "Luật Ban hành văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "72736_l17qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72736_l17qh.doc",
+      "path": "raw/vanban/70677/72736_l17qh.doc",
+      "sha256": "6f6f002ec40c61894ae683c6194143927f28aebb190a072f3ead9e6a8bc3166f",
+      "bytes": 301568,
+      "content_type": "application/msword"
+    }
+  ]
+}

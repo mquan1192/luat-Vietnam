@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "32495",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=32495&classid=1",
+  "fetched_at": "2026-12-13T08:59:24.016090182Z",
+  "page_sha256": "8d9bd1e61a5761a1b8d1dac170f77aa8c97b99e86a41f097f028741681808aed",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "44/2005/QH11",
+    "Trích yếu": "Luật du lịch"
+  },
+  "files": [
+    {
+      "name": "33834_l44qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/33834_l44qh.doc",
+      "path": "raw/vanban/32495/33834_l44qh.doc",
+      "sha256": "ed16d72ee665a94abde8b611bc557d891b8b425fee1cf39b5c5248ed41f1a358",
+      "bytes": 390144,
+      "content_type": "application/msword"
+    }
+  ]
+}

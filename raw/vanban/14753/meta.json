@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14753",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14753&classid=1",
+  "fetched_at": "2026-12-13T08:59:26.597111367Z",
+  "page_sha256": "53883cc1a89ff983f81d2057e59ee342f2cf12fffb07c501b8368c65fb014f61",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "40/2005/QH11",
+    "Trích yếu": "Bộ luật Hàng hải"
+  },
+  "files": [
+    {
+      "name": "15212_l40qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15212_l40qh.rtf",
+      "path": "raw/vanban/14753/15212_l40qh.rtf",
+      "sha256": "7493198b45cb5f23d21f3410c3e8cbb047727e24fefeebcaf99f7d3fa2f92b0e",
+      "bytes": 478314,
+      "content_type": "text/rtf"
+    }
+  ]
+}

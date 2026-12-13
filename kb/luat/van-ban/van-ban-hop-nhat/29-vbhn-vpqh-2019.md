@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
 - Đăng trên: [Công báo số 343 + 344 ngày 04/04/2020](https://congbao.chinhphu.vn/cong-bao/343-344-31022.htm)
 - Bản gốc `2020_343 + 344_29-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_343 + 344_29-VBHN-VPQH.doc`: lưu tại `raw/congbao/31026/2020_343---344_29-VBHN-VPQH.doc`, sha256 `8906ac8ab2c44a044e1e628285d89d6f7353fc4c335b09cad511855001990d14`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

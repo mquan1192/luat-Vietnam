@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206105",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206105&classid=1",
+  "fetched_at": "2026-12-13T08:55:11.764576454Z",
+  "page_sha256": "c9f53c276452952537cbe09648a226cf432206934cd69e3ba2631a2b019da683",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "37/2018/QH14",
+    "Trích yếu": "Luật Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "37-2018-qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/37-2018-qh14..pdf",
+      "path": "raw/vanban/206105/37-2018-qh14..pdf",
+      "sha256": "eef4b26e420f7ba549c8dbd7200af0f6dbb0413dcbfcaaa86107e3b5f969cabb",
+      "bytes": 516755,
+      "content_type": "application/pdf"
+    }
+  ]
+}

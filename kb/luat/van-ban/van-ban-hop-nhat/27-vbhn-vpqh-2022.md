@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:55:32.717968810+00:00
 - Đăng trên: [Công báo số 487 + 488 ngày 19/02/2023](https://congbao.chinhphu.vn/cong-bao/487-488-38892.htm)
 - Bản gốc `2023_487 + 488_27-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_487 + 488_27-VBHN-VPQH.doc`: lưu tại `raw/congbao/38893/2023_487---488_27-VBHN-VPQH.doc`, sha256 `97df0de60801054e10f0ac89b23c7058256070d64758ad627a6a282555cfff65`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

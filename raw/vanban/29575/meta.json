@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29575",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29575&classid=1",
+  "fetched_at": "2026-12-13T08:57:51.006899752Z",
+  "page_sha256": "253f2077a07c85a7f00a4f36c0299962c62c168ee19e1bffb7a1dcae7fabf3e0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "76/2006/QH11",
+    "Trích yếu": "Luật Dạy nghề"
+  },
+  "files": [
+    {
+      "name": "30594_l76qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30594_l76qh.doc",
+      "path": "raw/vanban/29575/30594_l76qh.doc",
+      "sha256": "54e7e2bd1d581612c08e60bc78aa7c231f8c8052e88e37620b012b25a04ad6c3",
+      "bytes": 183296,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:05:56.501730767+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-12068.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
 - Đăng trên: [Công báo số 729 + 730 ngày 02/08/2014](https://congbao.chinhphu.vn/cong-bao/729-730-12066.htm)
 - Bản gốc `2014_729 + 730-05_VBHN-VPQH.pdf`: lưu tại `raw/congbao/12068/2014_729---730-05_VBHN-VPQH.pdf`, sha256 `a9cd7b09dbb31743a8464d46f3bba5139c0fd97b8fe94d884cc6cebe113ae4b5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

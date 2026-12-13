@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "4687",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=4687&classid=1",
+  "fetched_at": "2026-12-13T09:02:02.137914030Z",
+  "page_sha256": "2ed6a87565ce1308a9006c59bad705121bfa934b4e0576d351e6fa7ae5fcebed",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/1999",
+    "Người ký": "Nông đức mạnh",
+    "Số, ký hiệu": "13/1999/QH10",
+    "Trích yếu": "Luật doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "4693_l13qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/4693_l13qh.rtf",
+      "path": "raw/vanban/4687/4693_l13qh.rtf",
+      "sha256": "e7ef16e06c52254dbfcb0ec53d7f62cb7a485b1adb7120c64b341ecb27124359",
+      "bytes": 285660,
+      "content_type": "text/rtf"
+    }
+  ]
+}

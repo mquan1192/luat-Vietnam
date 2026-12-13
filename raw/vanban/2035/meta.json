@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2035&classid=1",
+  "fetched_at": "2026-12-13T09:03:30.212496018Z",
+  "page_sha256": "048f9a0ed94b3afc3b72df2e2cdcb26428fcea9fb90ce0db8174b074244311fe",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/01/1994",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "29/L/CTN",
+    "Trích yếu": "Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "2035_l29qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2035_l29qh.rtf",
+      "path": "raw/vanban/2035/2035_l29qh.rtf",
+      "sha256": "02c0032c65d5d35a6d40accbbb003897d60d677fee035f988345c1239abc97ec",
+      "bytes": 64780,
+      "content_type": "text/rtf"
+    }
+  ]
+}

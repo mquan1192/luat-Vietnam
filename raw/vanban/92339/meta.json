@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92339",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92339&classid=1",
+  "fetched_at": "2026-12-13T08:55:55.604217465Z",
+  "page_sha256": "65cfaf29f4a908ac5f875ed6f1b6a17d2136a0af8bcea2e50b3e57fd7069f1da",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "43/2009/QH12",
+    "Trích yếu": "LUẬT DÂN QUÂN TỰ VỆ"
+  },
+  "files": [
+    {
+      "name": "96156_l43qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96156_l43qh.doc",
+      "path": "raw/vanban/92339/96156_l43qh.doc",
+      "sha256": "b6e1d1cc36e6fcc478e4ead4facce0116250d08f7ab592a67c48c8209b32d080",
+      "bytes": 179712,
+      "content_type": "application/msword"
+    }
+  ]
+}

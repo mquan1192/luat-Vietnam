@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "50875",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=50875&classid=1",
+  "fetched_at": "2026-12-13T08:57:15.773047882Z",
+  "page_sha256": "893d22c1136553d581eb542a22cf4f951f440d5b3172c24c10b4b98a964d4a75",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "08/2007/QH12",
+    "Trích yếu": "Luật TƯƠNG TRỢ TƯ PHÁP"
+  },
+  "files": [
+    {
+      "name": "52554_l8qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52554_l8qh.doc",
+      "path": "raw/vanban/50875/52554_l8qh.doc",
+      "sha256": "0460c912f876f3b6d2dbf63883c5abccb305e5f249bf88e10f99845c0e6825db",
+      "bytes": 189952,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:35:52.577253487+00:00
 - Đăng trên: [Công báo số 207 + 208 ngày 03/03/2016](https://congbao.chinhphu.vn/cong-bao/207-208-19143.htm)
 - Bản gốc `01_2016_TT-BGTVT(13687).pdf`: lưu tại `raw/congbao/19144/01_2016_TT-BGTVT-13687-.pdf`, sha256 `e41660df10b3baa3f145248ef02b6356b451be33b9948838cae747c102bd60c8`
 - Bản gốc `01_2016_TT-BGTVT(13689).pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 
