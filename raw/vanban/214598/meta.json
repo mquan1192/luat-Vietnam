@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214598",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214598&classid=1",
+  "fetched_at": "2026-12-13T11:33:58.517271628Z",
+  "page_sha256": "a4b1e9f3b8df148c26b5291108d9254259a8dd60f7a435bf3248e22aabc27799",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "66/2025/QH15",
+    "Trích yếu": "Luật Thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "66qhm.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/66qhm.signed.pdf",
+      "path": "raw/vanban/214598/66qhm.signed.pdf",
+      "sha256": "1ea6a08f907728416e6dc68b2fc3b35cedb3488c03839f417cc0781154a80a2f",
+      "bytes": 528822,
+      "content_type": "application/pdf"
+    }
+  ]
+}

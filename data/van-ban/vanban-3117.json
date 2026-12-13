@@ -22,305 +22,748 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/01-1996-qhix.md",
-  "so_dieu": 0,
+  "so_dieu": 68,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "LuËt",
-        "§Çu t níc ngoµi t¹i ViÖt Nam",
-        "§Ó më réng hîp t¸c kinh tÕ víi níc ngoµi, phôc vô sù nghiÖp c«ng nghiÖp ho¸, hiÖn ®¹i ho¸, ph¸t triÓn kinh tÕ quèc d©n trªn c¬ së khai th¸c vµ sö dông cã hiÖu qu¶ c¸c nguån lùc cña ®Êt níc;",
-        "C¨n cø vµo HiÕn ph¸p níc Céng hoµ x· héi chñ nghÜa ViÖt Nam n¨m 1992;",
-        "LuËt nµy quy ®Þnh vÒ ®Çu t trùc tiÕp níc ngoµi t¹i níc Céng hoµ x· héi chñ nghÜa ViÖt Nam.",
-        "Ch¬ng I",
-        "Nh÷ng quy ®Þnh chung",
-        "§iÒu 1",
-        "Nhµ níc C«ng hoµ x· héi chñ nghÜa ViÖt Nam khuyÕn khÝch c¸c nhµ ®Çu t níc ngoµi ®Çu t vµo ViÖt Nam trªn cë së t«n träng ®éc lËp, chñ quyÒn vµ tu©n thñ ph¸p luËt cña ViÖt Nam, b×nh ®¼ng vµ c¸c bªn cïng cã lîi.",
-        "Nhµ níc Céng hoµ x· héi chñ nghÜa ViÖt Nam b¶o hé quyÒn së h÷u ®èi víi vèn ®Çu t vµ c¸c quyÒn lîi hîp ph¸p kh¸c cña nhµ ®Çu t níc ngoµi; t¹o ®iÒu kiÖn thuËn lîi vµ quy ®Þnh thñ tôc ®¬n gi¶n, nhanh chãng cho c¸c nhµ ®Çu t níc ngoµi ®Çu t vµo ViÖt Nam.",
-        "§iÒu 2",
-        "Trong luËt nµy, c¸c tõ ng÷ díi ®©y ®îc hiÓu nh sau:",
-        "1- \"§Çu t trùc tiÕp níc ngoµi\" lµ viÖc nhµ ®Çu t níc ngoµi ®a vµo ViÖt Nam vèn b»ng tiÒn hoÆc bÊt kú tµi s¶n nµo ®Ó tiÕn hµnh c¸c ho¹t ®éng ®Çu t theo quy ®Þnh cña LuËt nµy.",
-        "2- \"Nhµ ®Çu t níc ngoµi\" lµ tæ chøc kinh tÕ, c¸ nh©n níc ngoµi ®Çu t vµo ViÖt Nam.",
-        "3- \"Bªn níc ngoµi\" lµ mét bªn gåm mét hoÆc nhiÒu nhµ ®Çu t níc ngoµi.",
-        "4- \"Bªn ViÖt Nam\" lµ mét bªn gåm mét hoÆc nhiÒu doanh nghiÖp ViÖt Nam thuéc mäi thµnh phÇn kinh tÕ.",
-        "5- \"Hai bªn\" lµ Bªn ViÖt Nam vµ Bªn níc ngoµi.",
-        "\"NhiÒu bªn\" lµ Bªn ViÖt Nam vµ c¸c Bªn níc ngoµi hoÆc Bªn níc ngoµi vµ c¸c Bªn ViÖt Nam hoÆc c¸c Bªn ViÖt Nam vµ c¸c Bªn níc ngoµi. 6- \"Doanh nghiÖp cã vèn ®Çu t níc ngoµi\" gåm doanh nghiÖp liªn doanh, doanh nghiÖp 100% vèn ®Çu t níc ngoµi.",
-        "7- \"Doanh nghiÖp liªn doanh\" lµ doanh nghiÖp do hai bªn hoÆc nhiÒu bªn hîp t¸c thµnh lËp t¹i ViÖt Nam trªn c¬ së hîp ®ång liªn doanh hoÆc hiÖp ®Þnh ký gi÷a ChÝnh phñ níc Céng hoµ x· héi chñ nghÜa ViÖt Nam vµ ChÝnh phñ níc ngoµi hoÆc lµ doanh nghiÖp do doanh nghiÖp cã vèn ®Çu t níc ngoµi hîp t¸c víi doanh nghiÖp ViÖt Nam hoÆc do doanh nghiÖp liªn doanh hîp t¸c víi nhµ ®Çu t níc ngoµi trªn c¬ së hîp ®ång liªn doanh.",
-        "8- \"Doanh nghiÖp 100% vèn ®Çu t níc ngoµi\" lµ doanh nghiÖp do nhµ ®Çu t níc ngoµi ®Çu t 100% vèn t¹i ViÖt Nam.",
-        "9- \"Hîp ®ång hîp t¸c kinh doanh\" lµ v¨n b¶n ký kÕt gi÷a hai bªn hoÆc nhiÒu bªn ®Ó tiÕn hµnh ho¹t ®éng ®Çu t mµ kh«ng thµnh lËp ph¸p nh©n.",
-        "10- \"Hîp ®ång liªn doanh\" lµ v¨n b¶n ký kÕt gi÷a c¸c bªn nãi t¹i ®iÓm 7 §iÒu nµy ®Ó thµnh lËp doanh nghiÖp liªn doanh t¹i ViÖt Nam.",
-        "11- \"Hîp ®ång x©y dùng - kinh doanh - chuyÓn giao\" lµ v¨n b¶n ký kÕt gi÷a c¬ quan nhµ níc cã thÈm quyÒn cña ViÖt Nam vµ nhµ ®Çu t níc ngoµi ®Ó x©y dùng, kinh doanh c«ng tr×nh kÕt cÊu h¹ tÇng trong mét thêi h¹n nhÊt ®Þnh; hÕt thêi h¹n, nhµ ®Çu t níc ngoµi chuyÓn giao kh«ng båi hoµn c«ng tr×nh ®ã cho Nhµ níc ViÖt Nam.",
-        "12- \"Hîp ®ång x©y dùng - chuyÓn giao - kinh doanh\" lµ v¨n b¶n ký kÕt gi÷a c¬ quan nhµ níc cã thÈm quyÒn cña ViÖt Nam vµ nhµ ®Çu t níc ngoµi ®Ó x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng; sau khi x©y dùng ghi trong ®iÒu lÖ níc ngoµi ch ViÖt Nam, ChÝnh phñ ViÖt Nam dµnh cho nhµ ®Çu t quyÒn kinh doanh c«ng tr×nh ®ã trong mét thêi h¹n nhÊt ®Þnh ®Ó thu håi vèn ®Çu t vµ lîi nhuËn hîp lý.",
-        "13- \"Hîp ®ång x©y dùng - chuyÓn giao\" lµ v¨n b¶n ký kÕt gi÷a c¬ quan Nhµ níc cã thÈm quyÒn cña ViÖt Nam vµ nhµ ®Çu t níc ngoµi ®Ó x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng; sau khi x©y dùng xong, nhµ ®Çu t níc ngoµi chuyÓn giao c«ng tr×nh ®ã cho Nhµ níc ViÖt Nam, ChÝnh phñ ViÖt Nam t¹o ®iÒu kiÖn cho nhµ ®Çu t níc ngoµi thùc hiÖn dù ¸n kh¸c ®Ó thu håi vèn ®Çu t vµ lîi nhuËn hîp lý.",
-        "14- \"Khu chÕ xuÊt\" lµ khu c«ng nghiÖp chuyªn s¶n xuÊt hµng xuÊt khÈu, thùc hiÖn c¸c dÞch vô cho s¶n xuÊt hµng xuÊt khÈu vµ ho¹t ®éng xuÊt khÈu, cã ranh giíi ®Þa lý x¸c ®Þnh, do ChÝnh phñ thµnh lËp hoÆc cho phÐp thµnh lËp.",
-        "15- \"Doanh nghiÖp chÕ xuÊt\" lµ doanh nghiÖp chuyªn s¶n xuÊt hµng xuÊt khÈu, thùc hiÖn c¸c dÞch vô cho s¶n xuÊt hµng xuÊt khÈu vµ ho¹t ®éng xuÊt khÈu ®îc thµnh lËp vµ ho¹t ®éng theo quy ®Þnh cña ChÝnh phñ vÒ doanh nghiÖp chÕ xuÊt.",
-        "16- \"Khu c«ng nghiÖp\" lµ khu chuyªn s¶n xuÊt hµng c«ng nghiÖp vµ thùc hiÖn c¸c dÞch vô cho s¶n xuÊt c«ng nghiÖp, do ChÝnh phñ thµnh lËp hoÆc cho phÐp thµnh lËp.",
-        "17- \"Doanh nghiÖp khu c«ng nghiÖp\" lµ doanh nghiÖp ®îc thµnh lËp vµ ho¹t ®éng trong Khu c«ng nghiÖp.",
-        "18- \"Vèn ®Çu t\" lµ vèn ®Ó thùc hiÖn dù ¸n ®Çu t, bao gåm vèn ph¸p ®Þnh vµ vèn vay.",
-        "19- \"Vèn ph¸p ®Þnh\" cña doanh nghiÖp cã vèn ®Çu t níc ngoµi lµ møc vèn ph¶i cã ®Ó thµnh lËp doanh nghiÖp ®îc ghi trong ®iÒu lÖ doanh nghiÖp.",
-        "20- \"PhÇn vèn gãp\" lµ phÇn vèn cña mçi bªn gãp vµo vèn ph¸p ®Þnh cña doanh nghiÖp.",
-        "21- \"T¸i ®Çu t\" lµ viÖc dïng lîi nhuËn vµ c¸c kho¶n thu hîp ph¸p kh¸c tõ ho¹t ®éng ®Çu t ë ViÖt Nam ®Ó ®Çu t vµo dù ¸n ®ang thùc hiÖn hoÆc ®Ó ®Çu t míi ë ViÖt Nam theo c¸c h×nh thøc ®Çu t quy ®Þnh t¹i LuËt nµy.",
-        "§iÒu 3",
-        "C¸c nhµ ®Çu t níc ngoµi ®îc ®Çu t vµo ViÖt Nam trong c¸c lÜnh vùc cña nÒn kinh tÕ quèc d©n.",
-        "Nhµ níc ViÖt Nam khuyÕn khÝch c¸c nhµ ®Çu t níc ngoµi ®Çu t vµo nh÷ng lÜnh vùc vµ ®Þa bµn sau ®©y:",
-        "1- LÜnh vùc:",
-        "a) S¶n xuÊt hµng xuÊt khÈu;",
-        "b) Nu«i, trång, chÕ biÕn n«ng, l©m, thuû s¶n;",
-        "c) Sö dông c«ng nghÖ cao, kü thuËt hiÖn ®¹i, b¶o vÖ m«i trêng sinh th¸i, ®Çu t vµo nghiªn cøu vµ ph¸t triÓn;",
-        "d) Sö dông nhiÒu lao ®éng, chÕ biÕn nguyªn liÖu vµ sö dông cã hiÖu qu¶ tµi nguyªn thiªn nhiªn ë ViÖt Nam;",
-        "®) X©y dùng kÕt cÊu h¹ tÇng vµ c¸c c¬ së s¶n xuÊt c«ng nghiÖp quan träng.",
-        "2- §Þa bµn:",
-        "a) MiÒn nói, vïng s©u, vïng xa;",
-        "b) Nh÷ng vïng cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n.",
-        "Nhµ níc ViÖt Nam kh«ng cÊp phÐp ®Çu t níc ngoµi vµo c¸c lÜnh vùc vµ ®Þa bµn g©y thiÖt h¹i ®Õn quèc phßng, an ninh quèc gia, di tÝch lÞch sö, v¨n ho¸, thuÇn phong mü tôc vµ m«i trêng sinh th¸i.",
-        "C¨n cø vµo quy ho¹ch, ®Þnh híng ph¸t triÓn trong tõng thêi kú, ChÝnh phñ quy ®Þnh c¸c ®Þa bµn khuyÕn khÝch ®Çu t, ban hµnh danh môc dù ¸n khuyÒn khÝch, ®Æc biÖt khuyÕn khÝch ®Çu t, danh môc c¸c lÜnh vùc ®Çu t cã ®iÒu kiÖn, danh môc c¸c lÜnh vùc kh«ng cÊp phÐp ®Çu t.",
-        "C¸c tæ chøc kinh tÕ t nh©n ViÖt Nam ®îc hîp t¸c ®Çu t víi nhµ ®Çu t níc ngoµi trong lÜnh vùc vµ ®iÒu kiÖn do ChÝnh phñ quy ®Þnh.",
-        "Ch¬ng II",
-        "H×nh thøc ®Çu t",
-        "§iÒu 4",
-        "C¸c nhµ ®Çu t níc ngoµi ®îc ®Çu t vµo ViÖt Nam díi c¸c h×nh thøc sau ®©y:",
-        "1- Hîp t¸c kinh doanh trªn c¬ së hîp ®ång hîp t¸c kinh doanh;",
-        "2- Doanh nghiÖp liªn doanh;",
-        "3- Doanh nghiÖp 100% vèn ®Çu t níc ngoµi.",
-        "§iÒu 5",
-        "Hai bªn hoÆc nhiÒu bªn ®îc hîp t¸c kinh doanh trªn c¬ së hîp ®ång hîp t¸c kinh doanh nh hîp t¸c s¶n xuÊt ph©n chia lîi nhuËn, ph©n chia s¶n phÈm vµ c¸c h×nh thøc hîp t¸c kinh doanh kh¸c.",
-        "§èi tîng, néi dung, thêi h¹n kinh doanh, quyÒn lîi, nghÜa vô, tr¸ch nhiÖm cña mçi bªn, quan hÖ gi÷a c¸c bªn do c¸c bªn tho¶ thuËn vµ ghi trong hîp ®ång hîp t¸c kinh doanh.",
-        "§iÒu 6.",
-        "Hai bªn hoÆc nhiÒu bªn ®îc hîp t¸c víi nhau ®Ó thµnh lËp doanh nghiÖp liªn doanh t¹i ViÖt Nam trªn c¬ së hîp dång liªn doanh.",
-        "Doanh nghiÖp liªn doanh ®îc hîp t¸c víi nhµ ®Çu t níc ngoµi hoÆc víi doanh nghiÖp ViÖt Nam ®Ó thµnh lËp doanh nghiÖp liªn doanh míi t¹i ViÖt Nam.",
-        "Doanh nghiÖp liªn doanh ®îc thµnh lËp theo h×nh thøc c«ng ty tr¸ch nhiÖm h÷u h¹n, cã t c¸ch ph¸p nh©n theo ph¸p luËt ViÖt Nam.",
-        "§iÒu 7",
-        "1- Bªn níc ngoµi tham gia doanh nghiÖp liªn doanh gãp vèn ph¸p ®Þnh b»ng:",
-        "a) TiÒn níc ngoµi, tiÒn ViÖt Nam cã nguån gèc tõ ®Çu t t¹i ViÖt Nam;",
-        "b) ThiÕt bÞ, m¸y mãc, nhµ xëng, c«ng tr×nh x©y dùng kh¸c;",
-        "c) Gi¸ trÞ quyÒn së h÷u c«ng nghiÖp, bÝ quyÕt kü thuËt, quy tr×nh c«ng nghÖ, dÞch vô kü thuËt.",
-        "2- Bªn ViÖt Nam tham gia doanh nghiÖp liªn doanh gãp vèn ph¸p ®Þnh b»ng:",
-        "a) TiÒn ViÖt Nam, tiÒn níc ngoµi;",
-        "b) Gi¸ trÞ quyÒn sö dông ®Êt theo quy ®Þnh cña ph¸p luËt vÒ ®Êt ®ai;",
-        "c) C¸c nguån tµi nguyªn, gi¸ trÞ quyÒn sö dông mÆt níc, mÆt biÓn theo quy ®Þnh cña ph¸p luËt;",
-        "d) ThiÕt bÞ, m¸y mãc, nhµ xëng, c«ng tr×nh x©y dùng kh¸c;",
-        "®) Gi¸ trÞ quyÒn së h÷u c«ng nghiÖp, bÝ quyÕt kü thuËt, quy tr×nh c«ng nghÖ, dÞch vô kü thuËt.",
-        "3- ViÖc c¸c bªn gãp vèn b»ng c¸c h×nh thøc kh¸c víi c¸c h×nh thøc quy ®Þnh t¹i kho¶n 1 vµ kho¶n 2 §iÒu nµy ph¶i ®îc ChÝnh phñ chÊp thuËn.",
-        "§iÒu 8",
-        "PhÇn vèn gãp cña Bªn níc ngoµi hoÆc c¸c Bªn níc ngoµi vµo vèn ph¸p ®Þnh cña doanh nghiÖp liÖn doanh kh«ng bÞ h¹n chÕ vÒ møc cao nhÊt theo sù tho¶ thuËn cña c¸c bªn, nhng kh«ng díi 30% vèn ph¸p ®Þnh, trõ nh÷ng trêng hîp do ChÝnh phñ quy ®Þnh.",
-        "§èi víi doanh nghiÖp liªn doanh nhiÒu bªn, tû lÖ gãp vèn tèi thiÓu cña mçi Bªn ViÖt Nam do ChÝnh phñ quy ®Þnh.",
-        "§èi víi c¬ së kinh tÕ quan träng do ChÝnh phñ quyÕt ®Þnh, c¸c bªn tho¶ thuËn t¨ng dÇn tû träng gãp vèn cña Bªn ViÖt Nam trong vèn ph¸p ®Þnh cña doanh nghiÖp liªn doanh.",
-        "§iÒu 9",
-        "Gi¸ trÞ phÇn vèn cña mçi bªn trong doanh nghiÖp liªn doanh ®îc x¸c ®Þnh trªn c¬ së gi¸ thÞ trêng t¹i thêi ®iÓm gãp vèn. TiÕn ®é gãp vèn do c¸c bªn tho¶ thuËn ghi trong hîp ®ång liªn doanh vµ ®îc c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi chÊp thuËn.",
-        "Gi¸ trÞ thiÕt bÞ, m¸y mãc dïng ®Ó gãp vèn ph¶i ®îc tæ chøc gi¸m ®Þnh ®éc lËp cÊp chøng chØ gi¶m ®Þnh.",
-        "C¸c bªn chÞu tr¸ch nhiÖm vÒ tÝnh trung thùc, chÝnh x¸c ®èi víi gi¸ trÞ phÇn vèn gãp cña m×nh. Trong trêng hîp cÇn thiÕt, c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi cã quyÒn chØ ®Þnh tæ chøc gi¸m ®Þnh ®Ó gi¸m ®Þnh l¹i gi¸ trÞ c¸c kho¶n vèn gãp cña c¸c bªn.",
-        "§iÒu 10",
-        "C¸c bªn chia lîi nhuËn vµ chÞu rñi ro cña doanh nghiÖp liªn doanh theo tû lÖ gãp vèn cña mçi bªn, trõ trêng hîp c¸c bªn cã tho¶ thuËn kh¸c quy ®Þnh trong hîp ®ång liªn doanh.",
-        "§iÒu 11",
-        "Héi ®ång qu¶n trÞ lµ c¬ quan l·nh ®¹o cña doanh nghiÖp liªn doanh, gåm ®¹i diÖn cña c¸c bªn tham gia doanh nghiÖp liªn doanh.",
-        "C¸c bªn chØ ®Þnh ngêi cña m×nh tham gia Héi ®ång qu¶n trÞ theo tû lÖ t¬ng øng víi phÇn vèn gãp vµo vèn ph¸p ®Þnh cña doanh nghiÖp liªn doanh.",
-        "Trong trêng hîp liªn doanh hai bªn, th× mçi bªn cã Ýt nhÊt hai thµnh viªn trong Héi ®ång qu¶n trÞ.",
-        "Trong trêng hîp liªn doanh nhiÒu bªn, th× mçi bªn cã Ýt nhÊt mét thµnh viªn trong Héi ®ång qu¶n trÞ.",
-        "NÕu doanh nghiÖp liªn doanh cã mét Bªn ViÖt Nam vµ nhiÒu Bªn níc ngoµi hoÆc mét Bªn níc ngoµi vµ nhiÒu Bªn ViÖt Nam, th× Bªn ViÖt Nam hoÆc Bªn níc ngoµi ®ã cã quyÒn cö Ýt nhÊt hai thµnh viªn trong Héi ®ång qu¶n trÞ.",
-        "Trong Héi ®ång qu¶n trÞ cña doanh nghiÖp liªn doanh ®îc thµnh lËp gi÷a doanh nghiÖp liªn doanh ®ang ho¹t ®éng t¹i ViÖt Nam víi nhµ ®Çu t níc ngoµi hoÆc víi doanh nghiÖp ViÖt Nam, doanh nghiÖp liªn doanh ®ang ho¹t ®éng cã Ýt nhÊt hai thµnh viªn, trong ®ã cã Ýt nhÊt mét thµnh viªn lµ Bªn ViÖt Nam.",
-        "§iÒu 12",
-        "Chñ tÞch Héi ®ång qu¶n trÞ cña doanh nghiÖp liªn doanh do c¸c bªn liªn doanh tho¶ thuËn cö ra. Chñ tÞch Héi ®ång qu¶n trÞ cã tr¸ch nhiÖm triÖu tËp, chñ tr× c¸c cuéc häp cña Héi ®ång qu¶n trÞ, gi¸m s¸t viÖc thùc hiÖn c¸c nghÞ quyÕt cña Héi ®ång qu¶n trÞ.",
-        "Tæng Gi¸m ®èc vµ c¸c Phã Tæng Gi¸m ®èc do Héi ®ång qu¶n trÞ bæ nhiÖm, miÔn nhiÖm, chÞu tr¸ch nhiÖm tríc Héi ®ång qu¶n trÞ vµ tríc ph¸p luËt ViÖt Nam vÒ viÖc qu¶n lý, ®iÒu hµnh ho¹t ®éng cña doanh nghiÖp.",
-        "Tæng Gi¸m ®èc hoÆc Phã Tæng Gi¸m ®èc thø nhÊt lµ c«ng d©n ViÖt Nam.",
-        "NhiÖm vô, quyÒn h¹n cña Chñ tÞch Héi ®ång qu¶n trÞ, Tæng Gi¸m ®èc, Phã Tæng Gi¸m ®èc thø nhÊt ®îc ghi trong ®iÒu lÖ doanh nghiÖp.",
-        "§iÒu 13",
-        "C¸c cuéc häp thêng kú cña Héi ®ång qu¶n trÞ do Héi ®ång qu¶n trÞ quyÕt ®Þnh. Héi ®ång qu¶n trÞ cã thÓ häp bÊt thêng theo yªu cÇu cña Chñ tÞch Héi ®ång qu¶n trÞ hoÆc cña hai phÇn ba thµnh viªn Héi ®ång qu¶n trÞ hoÆc cña Tæng Gi¸m ®èc hoÆc Phã Tæng Gi¸m ®èc thø nhÊt. C¸c cuéc häp Héi ®ång qu¶n trÞ do Chñ tÞch Héi ®ång qu¶n trÞ triÖu tËp.",
-        "Cuéc häp Héi ®ång qu¶n trÞ ph¶i cã Ýt nhÊt hai phÇn ba thµnh viªn Héi ®ång qu¶n trÞ ®¹i diÖn cña c¸c bªn liªn doanh tham gia.",
-        "§iÒu 14",
-        "1- Nh÷ng vÊn ®Ò quan träng nhÊt trong tæ chøc vµ ho¹t ®éng cña doanh nghiÖp liªn doanh gåm: Bæ nhiÖm, miÔn nhiÖm Tæng Gi¸m ®èc, Phã Tæng Gi¸m ®èc thø nhÊt, KÕ to¸n trëng; söa ®æi, bæ sung ®iÒu lÖ doanh nghiÖp; duyÖt quyÕt to¸n thu chi tµi chÝnh hµng n¨m vµ quyÕt to¸n c«ng tr×nh; vay vèn ®Çu t do Héi ®ång qu¶n trÞ quyÕt ®Þnh theo nguyªn t¾c nhÊt trÝ gi÷a c¸c thµnh viªn Héi ®ång qu¶n trÞ cã mÆt t¹i cuéc häp.",
-        "C¸c bªn liªn doanh cã thÓ tho¶ thuËn trong §iÒu lÖ doanh nghiÖp c¸c vÊn ®Ò kh¸c cÇn ®îc quyÕt ®Þnh theo nguyªn t¾c nhÊt trÝ.",
-        "2- §èi víi nh÷ng vÊn ®Ò kh«ng quy ®Þnh t¹i kho¶n 1 §iÒu nµy, Héi ®ång qu¶n trÞ quyÕt ®Þnh theo nguyªn t¾c biÓu quyÕt qu¸ b¸n sè thµnh viªn Héi ®ång qu¶n trÞ cã mÆt t¹i cuéc häp.",
-        "§iÒu 15",
-        "C¸c nhµ ®Çu t níc ngoµi ®îc thµnh lËp t¹i ViÖt Nam doanh nghiÖp 100% vèn ®Çu t níc ngoµi.",
-        "Doanh nghiÖp 100% vèn ®Çu t níc ngoµi ®îc thµnh lËp theo h×nh thøc c«ng ty tr¸ch nhiÖm h÷u h¹n, cã t c¸ch ph¸p nh©n theo ph¸p luËt ViÖt Nam.",
-        "Doanh nghiÖp 100% vèn ®Çu t níc ngoµi ®îc hîp t¸c víi doanh nghiÖp ViÖt Nam ®Ó thµnh lËp doanh nghiÖp liªn doanh.",
-        "§èi víi c¬ së kinh tÕ quan träng do ChÝnh phñ quyÕt ®Þnh, c¸c doanh nghiÖp ViÖt Nam trªn c¬ së tho¶ thuËn víi chñ doanh nghiÖp, ®îc mua l¹i mét phÇn vèn cña doanh nghiÖp ®Ó h×nh thµnh doanh nghiÖp liªn doanh.",
-        "§iÒu 16",
-        "Vèn ph¸p ®Þnh cña doanh nghiÖp cã vèn ®Çu t níc ngoµi Ýt nhÊt ph¶i b»ng 30% vèn ®Çu t cña doanh nghiÖp. Trong trêng hîp ®Æc biÖt, tû lÖ nµy cã thÓ thÊp h¬n 30%, nhng ph¶i ®îc c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi chÊp thuËn.",
-        "Trong qu¸ tr×nh ho¹t ®éng, doanh nghiÖp cã vèn ®Çu t níc ngoµi kh«ng ®îc gi¶m vèn ph¸p ®Þnh.",
-        "§iÒu 17",
-        "Thêi h¹n ho¹t ®éng cña doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ thêi h¹n cña hîp ®ång hîp t¸c kinh doanh ®îc ghi trong GiÊy phÐp ®Çu t ®èi víi tõng dù ¸n theo quy ®Þnh cña ChÝnh phñ, nhng kh«ng qu¸ 50 n¨m.",
-        "C¨n cø vµo quy ®Þnh cña Uû ban thêng vô Quèc héi, ChÝnh phñ quyÕt ®Þnh thêi h¹n dµi h¬n ®èi víi tõng dù ¸n, nhng tèi ®a kh«ng qu¸ 70 n¨m.",
-        "§iÒu 18",
-        "C¸c nhµ ®Çu t níc ngoµi ®îc ®Çu t vµo Khu c«ng nghiÖp, Khu chÕ xuÊt díi c¸c h×nh thøc quy ®Þnh t¹i §iÒu 4 cña LuËt nµy.",
-        "Doanh nghiÖp ViÖt Nam thuéc c¸c thµnh phÇn kinh tÕ ®îc hîp t¸c víi nhµ ®Çu t níc ngoµi ®Çu t vµo Khu c«ng nghiÖp, Khu chÕ xuÊt díi h×nh thøc quy ®Þnh t¹i ®iÓm 1, ®iÓm 2 §iÒu 4 cña LuËt nµy hoÆc thµnh lËp doanh nghiÖp 100% vèn cña m×nh.",
-        "Quan hÖ trao ®æi hµng ho¸ gi÷a c¸c doanh nghiÖp trong thÞ trêng ViÖt Nam víi c¸c doanh nghiÖp chÕ xuÊt ®îc coi lµ quan hÖ xuÊt nhËp khÈu vµ ph¶i theo c¸c quy ®Þnh cña ph¸p luËt xuÊt nhËp khÈu. C¸c doanh nghiÖp chÕ xuÊt ®îc mua nguyªn liÖu, vËt t, hµng ho¸ tõ thÞ trêng néi ®Þa vµo Khu chÕ xuÊt theo thñ tôc ®¬n gi¶n, thuËn tiÖn do ChÝnh phñ quy ®Þnh.",
-        "ChÝnh phñ ban hµnh quy ®Þnh vÒ Khu c«ng nghiÖp, Khu chÕ xuÊt.",
-        "§iÒu 19",
-        "Nhµ ®Çu t níc ngoµi x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng cã thÓ ký kÕt víi c¬ quan nhµ níc cã thÈm quyÒn cña ViÖt Nam hîp ®ång x©y dùng - kinh doanh - chuyÓn giao, hîp ®ång x©y dùng - chuyÓn giao - kinh doanh, hîp ®ång x©y dùng - chuyÓn giao. Nhµ ®Çu t níc ngoµi ®îc hëng quyÒn lîi vµ thùc hiÖn nghÜa vô quy ®Þnh trong hîp ®ång.",
-        "ChÝnh phñ quy ®Þnh cô thÓ vÒ ®Çu t theo hîp ®ång x©y dùng - kinh doanh - chuyÓn giao, hîp ®ång x©y dùng - chuyÓn giao, kinh doanh, hîp ®ång x©y dùng - chuyÓn giao.",
-        "Ch¬ng III",
-        "BiÖn ph¸p b¶o ®¶m ®Çu t",
-        "§iÒu 20",
-        "Nhµ níc Céng hoµ x· héi chñ nghÜa ViÖt Nam b¶o ®¶m ®èi xö c«ng b»ng vµ tho¶ ®¸ng ®èi víi c¸c nhµ ®Çu t níc ngoµi ®Çu t vµo ViÖt Nam.",
-        "§iÒu 21",
-        "Trong qu¸ tr×nh ®Çu t vµo ViÖt Nam, vèn vµ tµi s¶n hîp ph¸p kh¸c cña nhµ ®Çu t níc ngoµi kh«ng bÞ trng dông hoÆc tÞch thu b»ng biÖn ph¸p hµnh chÝnh, doanh nghiÖp cã vèn ®Çu t níc ngoµi kh«ng bÞ quèc h÷u ho¸.",
-        "Nhµ níc Céng hoµ x· héi chñ nghÜa ViÖt Nam b¶o hé quyÒn së h÷u c«ng nghiÖp, b¶o ®¶m lîi Ých hîp ph¸p cña c¸c nhµ ®Çu t níc ngoµi trong ho¹t ®éng chuyÓn giao c«ng nghÖ t¹i ViÖt Nam.",
-        "Trong trêng hîp do thay ®æi quy ®Þnh cña ph¸p luËt ViÖt Nam mµ lµm thiÖt h¹i ®Õn lîi Ých cña doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ®· ®îc cÊp giÊy phÐp, th× Nhµ níc cã biÖn ph¸p gi¶i quyÕt tho¶ ®¸ng ®èi víi quyÒn lîi cña nhµ ®Çu t.",
-        "§iÒu 22",
-        "C¸c nhµ ®Çu t níc ngoµi ®Çu t vµo ViÖt Nam ®îc chuyÓn ra níc ngoµi:",
-        "1- Lîi nhuËn thu ®îc tõ ho¹t ®éng kinh doanh;",
-        "2- Nh÷ng kho¶n tiÒn tr¶ cho viÖc cung cÊp kü thuËt, dÞch vô;",
-        "3- TiÒn gèc vµ l·i cña c¸c kho¶n vay níc ngoµi trong qu¸ tr×nh ho¹t ®éng;",
-        "4- Vèn ®Çu t;",
-        "5- C¸c kho¶n tiÒn vµ tµi s¶n kh¸c thuéc quyÒn së h÷u hîp ph¸p cña m×nh.",
-        "§iÒu 23",
-        "Ngêi níc ngoµi lµm viÖc t¹i ViÖt Nam trong c¸c doanh nghiÖp cã vèn ®Çu t níc ngoµi hoÆc lµm viÖc cho c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh, sau khi nép thuÕ thu nhËp theo quy ®Þnh cña ph¸p luËt ®îc chuyÓn ra níc ngoµi thu nhËp hîp ph¸p cña m×nh.",
-        "§iÒu 24",
-        "C¸c tranh chÊp gi÷a c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh hoÆc gi÷a c¸c bªn liªn doanh còng nh c¸c tranh chÊp gi÷a c¸c doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh víi c¸c doanh nghiÖp ViÖt Nam tríc hÕt ph¶i ®îc gi¶i quyÕt th«ng qua th¬ng lîng, hoµ gi¶i.",
-        "Trong trêng hîp c¸c bªn kh«ng hoµ gi¶i ®îc th× vô tranh chÊp ®îc ®a ra gi¶i quyÕt t¹i tæ chøc träng tµi hoÆc Toµ ¸n ViÖt Nam theo ph¸p luËt ViÖt Nam.",
-        "§èi víi tranh chÊp gi÷a c¸c bªn tham gia doanh nghiÖp liªn doanh hoÆc hîp ®ång hîp t¸c kinh doanh, c¸c bªn cã thÓ tho¶ thuËn trong hîp ®ång viÖc lùa chän mét tæ chøc träng tµi kh¸c ®Ó gi¶i quyÕt vô tranh chÊp.",
-        "C¸c tranh chÊp gi÷a c¸c bªn ph¸t sinh tõ hîp ®ång x©y dùng - kinh doanh - chuyÓn giao, hîp ®ång x©y dùng - chuyÓn giao - kinh doanh vµ hîp ®ång x©y dùng - chuyÓn giao ®îc gi¶i quyÕt theo ph¬ng thøc do c¸c bªn tho¶ thuËn ghi trong hîp ®ång.",
-        "Ch¬ng IV",
-        "QuyÒn vµ nghÜa vô cña nhµ ®Çu t níc ngoµi vµ doanh nghiÖp cã vèn ®Çu t níc ngoµi",
-        "§iÒu 25",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ®îc tuyÓn dông lao ®éng theo nhu cÇu kinh doanh vµ ph¶i u tiªn tuyÓn dông c«ng d©n ViÖt Nam; chØ ®îc tuyÓn dông ngêi níc ngoµi lµm nh÷ng c«ng viÖc ®ßi hái tr×nh ®é kü thuËt vµ qu¶n lý mµ ViÖt Nam cha ®¸p øng ®îc, nhng ph¶i ®µo t¹o lao ®éng ViÖt Nam thay thÕ.",
-        "QuyÒn lîi vµ nghÜa vô cña ngêi lao ®éng lµm viÖc trong doanh nghiÖp cã vèn ®Çu t níc ngoµi ®îc b¶o ®¶m b»ng hîp ®ång lao ®éng, tho¶ íc lao ®éng tËp thÓ vµ c¸c quy ®Þnh cña ph¸p luËt vÒ lao ®éng.",
-        "§iÒu 26",
-        "Ngêi sö dông lao ®éng, ngêi lao ®éng ViÖt Nam vµ ngêi lao ®éng níc ngoµi ph¶i tu©n thñ c¸c quy ®Þnh cña ph¸p luËt lao ®éng vµ ph¸p luËt cã liªn quan; t«n träng danh dù, nh©n phÈm vµ phong tôc cña nhau.",
-        "§iÒu 27",
-        "C¸c doanh nghiÖp cã vèn ®Çu t níc ngoµi ph¶i t«n träng quyÒn cña ngêi lao ®éng ViÖt Nam tham gia tæ chøc chÝnh trÞ, tæ chøc chÝnh trÞ - x· héi theo quy ®Þnh cña ph¸p luËt ViÖt Nam.",
-        "§iÒu 28",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh b¶o hiÓm tµi s¶n vµ tr¸ch nhiÖm d©n sù t¹i c«ng ty b¶o hiÓm ViÖt Nam hoÆc t¹i c«ng ty b¶o hiÓm kh¸c ®îc phÐp ho¹t ®éng t¹i ViÖt Nam.",
-        "§iÒu 29",
-        "ViÖc chuyÓn giao c«ng nghÖ níc ngoµi vµo ViÖt Nam trong c¸c dù ¸n ®Çu t níc ngoµi ®îc thùc hiÖn díi d¹ng gãp vèn b»ng gi¸ trÞ c«ng nghÖ hoÆc mua c«ng nghÖ trªn c¬ së hîp ®ång, phï hîp víi ph¸p luËt vÒ chuyÓn giao c«ng nghª.",
-        "ChÝnh phñ ViÖt Nam khuyÕn khÝch viÖc chuyÓn giao nhanh c«ng nghÖ, ®Æc biÖt lµ c«ng nghÖ tiªn tiÕn.",
-        "§iÒu 30",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh sau khi hoµn thµnh x©y dùng c¬ b¶n h×nh thµnh doanh nghiÖp ph¶i nghiÖm thu, quyÕt to¸n c«ng tr×nh, cã x¸c nhËn cña tæ chøc gi¸m ®Þnh.",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh thùc hiÖn ®Êu thÇu theo quy ®Þnh cña ph¸p luËt vÒ ®Êu thÇu.",
-        "§iÒu 31",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh cã quyÒn tù chñ kinh doanh theo môc tiªu quy ®Þnh trong GiÊy phÐp ®Çu t; ®îc nhËp khÈu thiÕt bÞ, m¸y mãc, vËt t, ph¬ng tiÖn vËn t¶i; trùc tiÕp hoÆc uû quyÒn xuÊt khÈu vµ tiªu thô s¶n phÈm cña m×nh ®Ó thùc hiÖn dù ¸n ®Çu t theo quy ®Þnh cña ph¸p luËt.",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ph¶i u tiªn mua s¾m thiÕt bÞ, m¸y mãc, vËt t, ph¬ng tiÖn vËn t¶i t¹i ViÖt Nam trong ®iÒu kiÖn kü thuËt, th¬ng m¹i nh nhau.",
-        "§iÒu 32",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi ®îc më chi nh¸nh ngoµi tØnh, thµnh phè trùc thuéc Trung ¬ng n¬i doanh nghiÖp ®Æt trô së chÝnh ®Ó thùc hiÖn c¸c ho¹t ®éng kinh doanh trong ph¹m vi, môc tiªu quy ®Þnh trong GiÊy phÐp ®Çu t vµ ph¶i ®îc Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc Trung ¬ng, n¬i më chi nh¸nh chÊp thuËn.",
-        "§iÒu 33",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh tù b¶o ®¶m nhu cÇu vÒ tiÒn níc ngoµi cho ho¹t ®éng cña m×nh.",
-        "ChÝnh phñ ViÖt Nam b¶o ®¶m viÖc hç trî c©n ®èi ngo¹i tÖ ®èi víi c¸c dù ¸n x©y dùng c«ng tr×nh kÕt cÊu h¹ tÇng, s¶n xuÊt hµng thay thÕ hµng nhËp khÈu thiÕt yÕu vµ mét sè c«ng tr×nh quan träng kh¸c.",
-        "§iÒu 34",
-        "C¸c bªn trong doanh nghiÖp liªn doanh cã quyÒn chuyÓn nhîng gi¸ trÞ phÇn vèn cña m×nh trong doanh nghiÖp liªn doanh, nhng ph¶i u tiªn chuyÓn nhîng cho c¸c bªn trong doanh nghiÖp liªn doanh. Trong trêng hîp chuyÓn nhîng cho doanh nghiÖp ngoµi liªn doanh th× ®iÒu kiÖn chuyÓn nhîng kh«ng ®îc thuËn lîi h¬n so víi ®iÒu kiÖn ®· ®Æt ra cho c¸c bªn trong doanh nghiÖp liªn doanh. ViÖc chuyÓn nhîng ph¶i ®îc c¸c bªn trong doanh nghiÖp liªn doanh tho¶ thuËn.",
-        "Nh÷ng quy ®Þnh nµy còng ®îc ¸p dông ®èi víi viÖc chuyÓn nhîng quyÒn vµ nghÜa vô cña c¸c bªn trong hîp ®ång hîp t¸c kinh doanh.",
-        "Doanh nghiÖp 100% vèn ®Çu t níc ngoµi cã quyÒn chuyÓn nhîng vèn cña m×nh, nhng ph¶i u tiªn cho c¸c doanh nghiÖp ViÖt Nam.",
-        "ViÖc chuyÓn nhîng vèn chØ cã hiÖu lùc sau khi c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi chuÈn y hîp ®ång chuyÓn nhîng vèn.",
-        "Trong trêng hîp chuyÓn nhîng vèn cã ph¸t sinh lîi nhuËn th× bªn chuyÓn nhîng nép thuÕ lîi tøc víi thuÕ suÊt lµ 25% lîi nhuËn thu ®îc; trêng hîp chuyÓn nhîng cho c¸c doanh nghiÖp ViÖt Nam th× ®îc gi¶m hoÆc miÔn thuÕ.",
-        "§iÒu 35",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi më tµi kho¶n b»ng tiÒn ViÖt Nam vµ tiÒn níc ngoµi t¹i Ng©n hµng ViÖt Nam hoÆc t¹i Ng©n hµng liªn doanh hoÆc t¹i chi nh¸nh Ng©n hµng níc ngoµi ®Æt t¹i ViÖt Nam.",
-        "Trong trêng hîp ®Æc biÖt ®îc Ng©n hµng Nhµ níc ViÖt Nam chÊp thuËn, doanh nghiÖp cã vèn ®Çu t níc ngoµi ®îc phÐp më tµi kho¶n vèn vay t¹i Ng©n hµng ë níc ngoµi.",
-        "§iÒu 36",
-        "ViÖc chuyÓn ®æi gi÷a tiÒn ViÖt Nam vµ tiÒn níc ngoµi ®îc thùc hiÖn theo tû gi¸ hèi ®o¸i chÝnh thøc do Ng©n hµng Nhµ níc ViÖt Nam c«ng bè t¹i thêi ®iÓm chuyÓn ®æi.",
-        "§iÒu 37",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh ¸p dông chÕ ®é kÕ to¸n ViÖt Nam. Trêng hîp cÇn ¸p dông chÕ ®é kÕ to¸n th«ng dông kh¸c th× ph¶i ®îc Bé Tµi chÝnh chÊp thuËn.",
-        "ChÕ ®é khÊu hao tµi s¶n cè ®Þnh cña doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh ®îc thùc hiÖn theo quy ®Þnh cña ChÝnh phñ.",
-        "B¸o c¸o tµi chÝnh hµng n¨m cña doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh ®îc kiÓm to¸n bëi mét c«ng ty kiÓm to¸n ®éc lËp cña ViÖt Nam hoÆc c«ng ty kiÓm to¸n ®éc lËp kh¸c ®îc phÐp ho¹t ®éng t¹i ViÖt Nam theo quy ®Þnh cña ph¸p luËt vÒ kiÓm to¸n. B¸o c¸o tµi chÝnh hµng n¨m ph¶i göi cho c¬ quan tµi chÝnh vµ c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi.",
-        "§iÒu 38",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh nép thuÕ lîi tøc 25% lîi nhuËn thu ®îc; trong trêng hîp khuyÕn khÝch ®Çu t, møc thuÕ lîi tøc lµ 20% lîi nhuËn thu ®îc; trêng hîp cã nhiÒu tiªu chuÈn khuyÕn khÝch ®Çu t, th× møc thuÕ lîi tøc lµ 15% lîi nhuËn thu ®îc; trêng hîp ®Æc biÖt khuyÕn khÝch ®Çu t th× møc thuÕ lîi tøc lµ 10% lîi nhuËn thu ®îc.",
-        "§èi víi lÜnh vùc dÇu khÝ vµ mét sè tµi nguyªn quý hiÕm kh¸c th× møc thuÕ lîi tøc theo quy ®Þnh cña LuËt dÇu khÝ vµ ph¸p luËt cã liªn quan.",
-        "§iÒu 39",
-        "Tuú thuéc vµo lÜnh vùc ®Çu t, ®Þa bµn ®Çu t quy ®Þnh t¹i §iÒu 3 cña LuËt nµy, doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh cã thÓ ®îc miÔn thuÕ lîi tøc trong mét thêi gian tèi ®a lµ 2 n¨m, kÓ tõ khi b¾t ®Çu kinh doanh cã l·i vµ ®îc gi¶m 50% thuÕ lîi tøc trong mét thêi gian tèi ®a lµ 2 n¨m tiÕp theo.",
-        "Trêng hîp doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh thùc hiÖn dù ¸n cã nhiÒu tiªu chuÈn khuyÕn khÝch ®Çu t, th× ®îc miÔn thuÕ lîi tøc trong mét thêi gian tèi ®a lµ 4 n¨m, kÓ tõ khi b¾t ®Çu kinh doanh cã l·i vµ ®îc gi¶m 50% thuÕ lîi tøc trong mét thêi gian tèi ®a lµ 4 n¨m tiÕp theo.",
-        "§èi víi nh÷ng trêng hîp ®Æc biÖt khuyÕn khÝch ®Çu t, thêi gian miÔn thuÕ lîi tøc tèi ®a lµ 8 n¨m.",
-        "§iÒu 40",
-        "Trong qu¸ tr×nh ho¹t ®éng, doanh nghiÖp liªn doanh ®îc chuyÓn kho¶n lç cña bÊt kú n¨m thuÕ nµo sang n¨m tiÕp theo vµ ®îc bï kho¶n lç ®ã b»ng lîi nhuËn cña nh÷ng n¨m tiÕp theo, nhng kh«ng ®îc qu¸ 5 n¨m.",
-        "§iÒu 41",
-        "Sau khi nép thuÕ lîi tøc, doanh nghiÖp liªn doanh trÝch 5% lîi nhuËn cßn l¹i ®Ó lËp quü dù phßng. Quü dù phßng ®îc giíi h¹n ë møc 10% vèn ph¸p ®Þnh cña doanh nghiÖp. Tû lÖ lîi nhuËn dµnh ra ®Ó lËp quü phóc lîi vµ c¸c quü kh¸c do c¸c bªn tho¶ thuËn vµ ghi trong ®iÒu lÖ cña doanh nghiÖp.",
-        "§iÒu 42",
-        "Trêng hîp t¸i ®Çu t vµo c¸c dù ¸n khuyÕn khÝch ®Çu t sÏ ®îc hoµn l¹i mét phÇn hoÆc toµn bé thuÕ lîi tøc ®· nép cho sè lîi nhuËn t¸i ®Çu t. ChÝnh phñ quy ®Þnh tû lÖ hoµn thuÕ tuú thuéc vµo lÜnh vùc, ®Þa bµn, h×nh thøc vµ thêi h¹n t¸i ®Çu t.",
-        "§iÒu 43",
-        "Khi chuyÓn lîi nhuËn ra níc ngoµi, nhµ ®Çu t níc ngoµi ph¶i nép mét kho¶n thuÕ lµ 5%, 7%, 10% sè lîi nhuËn chuyÓn ra níc ngoµi, tuú thuéc vµo møc vèn gãp cña nhµ ®Çu t níc ngoµi vµo vèn ph¸p ®Þnh cña doanh nghiÖp cã vèn ®Çu t níc ngoµi hoÆc vèn thùc hiÖn hîp ®ång hîp t¸c kinh doanh.",
-        "§iÒu 44",
-        "Ngêi ViÖt Nam ®Þnh c ë níc ngoµi ®Çu t vÒ níc theo quy ®Þnh cña LuËt nµy ®îc gi¶m 20% thuÕ lîi tøc so víi c¸c dù ¸n cïng lo¹i, trõ trêng hîp ®îc hëng møc thuÕ lîi tøc lµ 10%; ®îc hëng møc thuÕ chuyÓn lîi nhuËn ra níc ngoµi lµ 5% sè lîi nhuËn chuyÓn ra níc ngoµi.",
-        "§iÒu 45",
-        "C¨n cø vµo quy ®Þnh cña ChÝnh phñ, c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi quyÕt ®Þnh ¸p dông thuÕ suÊt thuÕ lîi tøc, thêi h¹n miÔn, gi¶m thuÕ lîi tøc vµ thuÕ suÊt thuÕ chuyÓn lîi nhuËn ra níc ngoµi theo quy ®Þnh t¹i c¸c §iÒu 38, 39, 43 vµ 44 cña LuËt nµy. ThuÕ suÊt, thêi h¹n miÔn, gi¶m thuÕ ®îc ghi trong GiÊy phÐp ®Çu t.",
-        "Trong qu¸ tr×nh thùc hiÖn dù ¸n ®Çu t, nÕu cã thay ®æi vÒ ®iÒu kiÖn ®Çu t th× viÖc miÔn, gi¶m thuÕ cho doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh do Bé Tµi chÝnh quyÕt ®Þnh.",
-        "§iÒu 46",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh sö dông mÆt ®Êt, mÆt níc, mÆt biÓn ph¶i tr¶ tiÒn thuª; trong trêng hîp khai th¸c tµi nguyªn ph¶i nép thuÕ tµi nguyªn theo quy ®Þnh cña ph¸p luËt.",
-        "ChÝnh phñ quy ®Þnh viÖc miÔn hoÆc gi¶m tiÒn thuª ®Êt, mÆt níc, mÆt biÓn ®èi víi c¸c dù ¸n x©y dùng - kinh doanh - chuyÓn giao, x©y dùng - chuyÓn giao - kinh doanh, x©y dùng - chuyÓn giao; dù ¸n ®Çu t vµo miÒn nói, vïng s©u, vïng xa, vïng cã ®iÒu kiÖn kinh tÕ - x· héi khã kh¨n.",
-        "§iÒu 47",
-        "ThuÕ xuÊt khÈu, thuÕ nhËp khÈu ®èi víi hµng xuÊt khÈu vµ hµng nhËp khÈu cña doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ®îc ¸p dông theo LuËt thuÕ xuÊt khÈu, thuÕ nhËp khÈu.",
-        "ThiÕt bÞ, m¸y mãc, ph¬ng tiÖn vËn t¶i chuyªn dïng n»m trong d©y chuyÒn c«ng nghÖ nhËp khÈu vµo ViÖt Nam ®Ó t¹o tµi s¶n cè ®Þnh cña doanh nghiÖp cã vèn ®Çu t níc ngoµi hoÆc ®Ó t¹o tµi s¶n cè ®Þnh thùc hiÖn hîp ®ång hîp t¸c kinh doanh hoÆc më réng quy m« dù ¸n ®Çu t vµ ph¬ng tiÖn vËn chuyÓn nhËp khÈu dïng ®Ó ®a ®ãn c«ng nh©n ®îc miÔn thuÕ nhËp khÈu.",
-        "ChÝnh phñ quy ®Þnh viÖc miÔn, gi¶m thuÕ xuÊt khÈu, thuÕ nhËp khÈu ®èi víi c¸c hµng ho¸ ®Æc biÖt cÇn khuyÕn khÝch ®Çu t kh¸c.",
-        "§iÒu 48",
-        "Doanh nghiÖp chÕ xuÊt ®îc miÔn thuÕ xuÊt khÈu, thuÕ nhËp khÈu ®èi víi hµng ho¸ tõ Khu chÕ xuÊt xuÊt khÈu ra níc ngoµi vµ tõ níc ngoµi nhËp khÈu vµo Khu chÕ xuÊt.",
-        "Doanh nghiÖp chÕ xuÊt, doanh nghiÖp cã vèn ®Çu t níc ngoµi trong Khu c«ng nghiÖp ®îc hëng c¸c u ®·i vÒ thuÕ ®èi víi trêng hîp khuyÕn khÝch, ®Æc biÖt khuyÕn khÝch ®Çu t theo quy ®Þnh t¹i c¸c §iÒu 38, 39, 43 vµ 44 cña LuËt nµy. ChÝnh phñ quy ®Þnh cô thÓ møc thuÕ u ®·i ®èi víi tõng lo¹i doanh nghiÖp chÕ xuÊt, doanh nghiÖp cã vèn ®Çu t níc ngoµi trong Khu c«ng nghiÖp.",
-        "§iÒu 49",
-        "Ngoµi c¸c lo¹i thuÕ quy ®Þnh t¹i LuËt nµy, doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh ph¶i nép c¸c lo¹i thuÕ kh¸c theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 50",
-        "Ngêi níc ngoµi vµ ngêi ViÖt Nam lµm viÖc trong c¸c doanh nghiÖp cã vèn ®Çu t níc ngoµi hoÆc lµm viÖc cho c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ph¶i nép thuÕ thu nhËp theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 51",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi vµ Bªn níc ngoµi tham gia hîp ®ång hîp t¸c kinh doanh cã tr¸ch nhiÖm tu©n thñ nh÷ng quy ®Þnh cña ph¸p luËt vÒ b¶o vÖ m«i trêng.",
-        "§iÒu 52",
-        "Doanh nghiÖp cã vèn ®Çu t níc ngoµi, hîp ®ång hîp t¸c kinh doanh chÊm døt ho¹t ®éng trong nh÷ng trêng hîp sau ®©y:",
-        "1- HÕt thêi h¹n ho¹t ®éng ghi trong GiÊy phÐp ®Çu t;",
-        "2- Do ®Ò nghÞ cña mét hoÆc c¸c bªn vµ ®îc c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi chÊp thuËn;",
-        "3- Theo quyÕt ®Þnh cña c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi do vi ph¹m nghiªm träng ph¸p luËt vµ quy ®Þnh cña GiÊy phÐp ®Çu t;",
-        "4- Do bÞ tuyªn bè ph¸ s¶n;",
-        "5- Trong nh÷ng trêng hîp kh¸c theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 53",
-        "1- Khi chÊm døt ho¹t ®éng trong c¸c trêng hîp quy ®Þnh t¹i c¸c ®iÓm 1, 2, 3 vµ 5 §iÒu 52 cña LuËt nµy, doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh ph¶i tiÕn hµnh thanh lý tµi s¶n cña doanh nghiÖp, thanh lý hîp ®ång vµ thùc hiÖn c¸c nghÜa vô theo quy ®Þnh cña ph¸p luËt.",
-        "2- Doanh nghiÖp cã vèn ®Çu t níc ngoµi bÞ tuyªn bè ph¸ s¶n th× ®îc gi¶i quyÕt theo ph¸p luËt vÒ ph¸ s¶n doanh nghiÖp.",
-        "Ch¬ng V",
-        "Qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi",
-        "§iÒu 54",
-        "Néi dung qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi bao gåm:",
-        "1- X©y dùng chiÕn lîc, quy ho¹ch, kÕ ho¹ch vµ chÝnh s¸ch ®Çu t níc ngoµi;",
-        "2- Ban hµnh c¸c v¨n b¶n ph¸p luËt vÒ ho¹t ®éng ®Çu t níc ngoµi; 3- Híng dÉn c¸c ngµnh, ®Þa ph¬ng trong viÖc thùc hiÖn c¸c ho¹t ®éng liªn quan tíi hîp t¸c ®Çu t níc ngoµi;",
-        "4- CÊp, thu håi GiÊy phÐp ®Çu t;",
-        "5- Quy ®Þnh viÖc phèi hîp gi÷a c¸c c¬ quan nhµ níc trong viÖc qu¶n lý ho¹t ®éng ®Çu t níc ngoµi;",
-        "6- KiÓm tra, thanh tra vµ gi¸m s¸t c¸c ho¹t ®éng ®Çu t níc ngoµi.",
-        "§iÒu 55",
-        "ChÝnh phñ thèng nhÊt qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi t¹i ViÖt Nam.",
-        "ChÝnh phñ quy ®Þnh viÖc cÊp GiÊy phÐp ®Çu t cña Bé KÕ ho¹ch vµ §Çu t; c¨n cø vµo quy ho¹ch, kÕ ho¹ch ph¸t triÓn kinh tÕ - x· héi, lÜnh vùc, tÝnh chÊt, quy m« cña dù ¸n ®Çu t, quyÕt ®Þnh viÖc ph©n cÊp cÊp GiÊy phÐp ®Çu t cho Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc Trung ¬ng cã ®ñ ®iÒu kiÖn; quy ®Þnh viÖc cÊp GiÊy phÐp ®Çu t ®èi víi c¸c dù ¸n ®Çu t vµo Khu c«ng nghiÖp, Khu chÕ xuÊt.",
-        "§iÒu 56",
-        "Bé KÕ ho¹ch vµ §Çu t lµ c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi, gióp ChÝnh phñ qu¶n lý ho¹t ®éng ®Çu t níc ngoµi t¹i ViÖt Nam.",
-        "Bé KÕ ho¹ch vµ §Çu t cã nh÷ng nhiÖm vô vµ quyÒn h¹n sau ®©y:",
-        "1- Chñ tr× x©y dùng, tr×nh ChÝnh phñ chiÕn lîc, quy ho¹ch thu hót vèn ®Çu t níc ngoµi; so¹n th¶o c¸c dù ¸n ph¸p luËt, chÝnh s¸ch vÒ ®Çu t níc ngoµi; phèi hîp víi c¸c Bé, c¬ quan ngang Bé, c¬ quan thuéc ChÝnh phñ trong viÖc qu¶n lý Nhµ níc vÒ ®Çu t níc ngoµi; híng dÉn Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc Trung ¬ng trong viÖc thùc hiÖn ph¸p luËt, chÝnh s¸ch vÒ ®Çu t níc ngoµi;",
-        "2- X©y dùng, tæng hîp danh môc dù ¸n ®Çu t; híng dÉn vÒ thñ tôc ®Çu t; qu¶n lý nhµ níc ®èi víi c¸c ho¹t ®éng xóc tiÕn vµ t vÊn ®Çu t;",
-        "3- TiÕp nhËn dù ¸n ®Çu t vµ chñ tr× thÈm ®Þnh, cÊp GiÊy phÐp ®Çu t cho c¸c dù ¸n ®Çu t thuéc thÈm quyÒn;",
-        "4- Lµm ®Çu mèi gi¶i quyÕt nh÷ng vÊn ®Ò ph¸t sinh trong qu¸ tr×nh h×nh thµnh, triÓn khai vµ thùc hiÖn dù ¸n ®Çu t níc ngoµi;",
-        "5- §¸nh gi¸ hiÖu qu¶ kinh tÕ - x· héi cña ho¹t ®éng ®Çu t níc ngoµi;",
-        "6- KiÓm tra, thanh tra viÖc thùc hiÖn c¸c ho¹t ®éng ®Çu t níc ngoµi t¹i ViÖt Nam theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 57",
-        "C¸c Bé, c¬ quan ngang Bé, c¬ quan thuéc ChÝnh phñ thùc hiÖn viÖc qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi theo chøc n¨ng vµ thÈm quyÒn:",
-        "1- Phèi hîp víi Bé KÕ ho¹ch vµ §Çu t trong viÖc x©y dùng ph¸p luËt, chÝnh s¸ch, quy ho¹ch liªn quan ®Õn ®Çu t níc ngoµi;",
-        "2- X©y dùng kÕ ho¹ch, danh môc dù ¸n thu hót vèn ®Çu t níc ngoµi cña ngµnh; tæ chøc vËn ®éng, xóc tiÕn ®Çu t;",
-        "3- Tham gia thÈm ®Þnh c¸c dù ¸n ®Çu t;",
-        "4- Híng dÉn, gi¶i quyÕt c¸c thñ tôc liªn quan ®Õn triÓn khai, thùc hiÖn dù ¸n ®Çu t;",
-        "5- KiÓm tra, thanh tra ho¹t ®éng cña doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh thuéc lÜnh vùc phô tr¸ch;",
-        "6- Thùc hiÖn c¸c nhiÖm vô kh¸c thuéc thÈm quyÒn theo quy ®Þnh cña ph¸p luËt",
-        "§iÒu 58",
-        "Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc Trung ¬ng thùc hiÖn viÖc qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi trªn ®Þa bµn l·nh thæ theo chøc n¨ng vµ thÈm quyÒn:",
-        "1- C¨n cø vµo quy ho¹ch ph¸t triÓn kinh tÕ - x· héi ®· ®îc duyÖt, lËp vµ c«ng bè danh môc dù ¸n thu hót ®Çu t níc ngoµi t¹i ®Þa ph¬ng; tæ chøc vËn ®éng, xóc tiÕn ®Çu t;",
-        "2- Tham gia thÈm ®Þnh dù ¸n ®Çu t níc ngoµi t¹i ®Þa ph¬ng;",
-        "3- TiÕp nhËn dù ¸n ®Çu t, thÈm ®Þnh vµ cÊp GiÊy phÐp ®Çu t cho c¸c dù ¸n ®Çu t níc ngoµi t¹i ®Þa ph¬ng theo sù ph©n cÊp cña ChÝnh phñ;",
-        "4- Gi¶i quyÕt c¸c thñ tôc hµnh chÝnh liªn quan ®Õn h×nh thµnh, triÓn khai, thùc hiÖn dù ¸n ®Çu t thuéc thÈm quyÒn;",
-        "5- Qu¶n lý nhµ níc trªn ®Þa bµn l·nh thæ ®èi víi ho¹t ®éng s¶n xuÊt, kinh doanh cña doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh;",
-        "6- KiÓm tra, thanh tra ho¹t ®éng cña doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh.",
-        "§iÒu 59",
-        "C¸c bªn hoÆc mét trong c¸c bªn hoÆc nhµ ®Çu t níc ngoµi göi cho c¬ quan cÊp GiÊy phÐp ®Çu t hå s¬ xin cÊp GiÊy phÐp ®Çu t gåm: ®¬n xin cÊp GiÊy phÐp ®Çu t, hîp ®ång hîp t¸c kinh doanh, hîp ®ång liªn doanh, ®iÒu lÖ doanh nghiÖp, gi¶i tr×nh kinh tÕ - kü thuËt vµ nh÷ng tµi liÖu kh¸c cã liªn quan.",
-        "§iÒu 60",
-        "C¬ quan cÊp GiÊy phÐp ®Çu t xem xÐt ®¬n vµ th«ng b¸o quyÕt ®Þnh cho nhµ ®Çu t chËm nhÊt trong thêi h¹n 60 ngµy, kÓ tõ ngµy nhËn ®îc hå s¬ hîp lÖ. QuyÕt ®Þnh chÊp thuËn ®îc th«ng b¸o díi h×nh thøc GiÊy phÐp ®Çu t.",
-        "GiÊy phÐp ®Çu t cã gi¸ trÞ lµ GiÊy chøng nhËn ®¨ng ký kinh doanh.",
-        "§iÒu 61",
-        "Hîp ®ång liªn doanh, hîp ®ång hîp t¸c kinh doanh, ®iÒu lÖ doanh nghiÖp, viÖc thay ®æi môc tiªu kinh doanh, quy m« s¶n xuÊt, tû lÖ gãp vèn ph¸p ®Þnh ph¶i ®îc c¬ quan qu¶n lý nhµ níc vÒ ®Çu t níc ngoµi chuÈn y.",
-        "§iÒu 62",
-        "C¸c Bé, c¬ quan ngang Bé, c¬ quan thuéc ChÝnh phñ, Uû ban nh©n d©n tØnh, thµnh phè trùc thuéc Trung ¬ng cã tr¸ch nhiÖm gi¶i quyÕt c¸c thñ tôc liªn quan ®Õn viÖc triÓn khai thùc hiÖn dù ¸n ®Çu t trong thêi h¹n 30 ngµy, kÓ tõ ngµy nhËn ®îc hå s¬ hîp lÖ.",
-        "§iÒu 63",
-        "Nhµ ®Çu t níc ngoµi, doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh, tæ chøc, c¸ nh©n, viªn chøc, c¬ quan nhµ níc vi ph¹m c¸c quy ®Þnh cña ph¸p luËt vÒ ®Çu t níc ngoµi th× tuú theo møc ®é vi ph¹m sÏ bÞ xö lý theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 64",
-        "Nhµ ®Çu t níc ngoµi, doanh nghiÖp cã vèn ®Çu t níc ngoµi, c¸c bªn tham gia hîp ®ång hîp t¸c kinh doanh, tæ chøc, c¸ nh©n ®îc quyÒn khiÕu n¹i, khëi kiÖn ®èi víi c¸c quyÕt ®Þnh vµ hµnh vi tr¸i ph¸p luËt, g©y khã kh¨n, phiÒn hµ cña viªn chøc, c¬ quan nhµ níc. ViÖc khiÕu n¹i, khëi kiÖn vµ viÖc gi¶i quyÕt khiÕu n¹i, khëi kiÖn ®îc thùc hiÖn theo quy ®Þnh cña ph¸p luËt.",
-        "Ch¬ng VI",
-        "§iÒu kho¶n thi hµnh",
-        "§iÒu 65",
-        "C¨n cø vµo nh÷ng quy ®Þnh trong LuËt nµy, ChÝnh phñ quy ®Þnh viÖc bÖnh viÖn, trêng häc, viÖn nghiªn cøu trong lÜnh vùc c«ng nghÖ, khoa häc kü thuËt, khoa häc tù nhiªn hîp t¸c ®Çu t víi níc ngoµi.",
-        "§iÒu 66",
-        "C¨n cø vµo nh÷ng nguyªn t¾c quy ®Þnh trong LuËt nµy, ChÝnh phñ Céng hoµ x· héi chñ nghÜa ViÖt Nam cã thÓ ký víi ChÝnh phñ níc ngoµi nh÷ng HiÖp ®Þnh vÒ hîp t¸c vµ ®Çu t phï hîp víi quan hÖ kinh tÕ gi÷a ViÖt Nam víi mçi níc.",
-        "§iÒu 67",
-        "LuËt nµy cã hiÖu lùc kÓ tõ ngµy c«ng bè.",
-        "LuËt nµy thay thÕ LuËt ®Çu t níc ngo¹i t¹i ViÖt Nam ngµy 29 th¸ng 12 n¨m 1987, LuËt söa ®æi, bæ sung mét sè ®iÒu cña LuËt ®Çu t níc ngoµi t¹i ViÖt Nam ngµy 30 th¸ng 6 n¨m 1990, LuËt söa ®æi, bæ sung mét sè ®iÒu cña LuËt ®Çu t níc ngoµi t¹i ViÖt Nam ngµy 23 th¸ng 12 n¨m 1992.",
-        "§iÒu 68",
-        "ChÝnh phñ quy ®Þnh chi tiÕt thi hµnh LuËt nµy.",
-        "LuËt nµy ®· ®îc Quèc héi níc Céng hoµ x· héi chñ nghÜa ViÖt Nam kho¸ IX, kú häp thø 10 th«ng qua ngµy 12 th¸ng 11 n¨m 1996."
+        "Luật",
+        "Đầu tư nước ngoài tại Việt Nam",
+        "Để mở rộng hợp tác kinh tế với nước ngoài, phục vụ sự nghiệp công nghiệp hoá, hiện đại hoá, phát triển kinh tế quốc dân trên cơ sở khai thác và sử dụng có hiệu quả các nguồn lực của đất nước;",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Luật này quy định về đầu tư trực tiếp nước ngoài tại nước Cộng hoà xã hội chủ nghĩa Việt Nam."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nhà nước Công hoà xã hội chủ nghĩa Việt Nam khuyến khích các nhà đầu tư nước ngoài đầu tư vào Việt Nam trên cở sở tôn trọng độc lập, chủ quyền và tuân thủ pháp luật của Việt Nam, bình đẳng và các bên cùng có lợi.",
+        "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam bảo hộ quyền sở hữu đối với vốn đầu tư và các quyền lợi hợp pháp khác của nhà đầu tư nước ngoài; tạo điều kiện thuận lợi và quy định thủ tục đơn giản, nhanh chóng cho các nhà đầu tư nước ngoài đầu tư vào Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong luật này, các từ ngữ dưới đây được hiểu như sau:",
+        "1- \"Đầu tư trực tiếp nước ngoài\" là việc nhà đầu tư nước ngoài đưa vào Việt Nam vốn bằng tiền hoặc bất kỳ tài sản nào để tiến hành các hoạt động đầu tư theo quy định của Luật này.",
+        "2- \"Nhà đầu tư nước ngoài\" là tổ chức kinh tế, cá nhân nước ngoài đầu tư vào Việt Nam.",
+        "3- \"Bên nước ngoài\" là một bên gồm một hoặc nhiều nhà đầu tư nước ngoài.",
+        "4- \"Bên Việt Nam\" là một bên gồm một hoặc nhiều doanh nghiệp Việt Nam thuộc mọi thành phần kinh tế.",
+        "5- \"Hai bên\" là Bên Việt Nam và Bên nước ngoài.",
+        "\"Nhiều bên\" là Bên Việt Nam và các Bên nước ngoài hoặc Bên nước ngoài và các Bên Việt Nam hoặc các Bên Việt Nam và các Bên nước ngoài. 6- \"Doanh nghiệp có vốn đầu tư nước ngoài\" gồm doanh nghiệp liên doanh, doanh nghiệp 100% vốn đầu tư nước ngoài.",
+        "7- \"Doanh nghiệp liên doanh\" là doanh nghiệp do hai bên hoặc nhiều bên hợp tác thành lập tại Việt Nam trên cơ sở hợp đồng liên doanh hoặc hiệp định ký giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước ngoài hoặc là doanh nghiệp do doanh nghiệp có vốn đầu tư nước ngoài hợp tác với doanh nghiệp Việt Nam hoặc do doanh nghiệp liên doanh hợp tác với nhà đầu tư nước ngoài trên cơ sở hợp đồng liên doanh.",
+        "8- \"Doanh nghiệp 100% vốn đầu tư nước ngoài\" là doanh nghiệp do nhà đầu tư nước ngoài đầu tư 100% vốn tại Việt Nam.",
+        "9- \"Hợp đồng hợp tác kinh doanh\" là văn bản ký kết giữa hai bên hoặc nhiều bên để tiến hành hoạt động đầu tư mà không thành lập pháp nhân.",
+        "10- \"Hợp đồng liên doanh\" là văn bản ký kết giữa các bên nói tại điểm 7 Điều này để thành lập doanh nghiệp liên doanh tại Việt Nam.",
+        "11- \"Hợp đồng xây dựng - kinh doanh - chuyển giao\" là văn bản ký kết giữa cơ quan nhà nước có thẩm quyền của Việt Nam và nhà đầu tư nước ngoài để xây dựng, kinh doanh công trình kết cấu hạ tầng trong một thời hạn nhất định; hết thời hạn, nhà đầu tư nước ngoài chuyển giao không bồi hoàn công trình đó cho Nhà nước Việt Nam.",
+        "12- \"Hợp đồng xây dựng - chuyển giao - kinh doanh\" là văn bản ký kết giữa cơ quan nhà nước có thẩm quyền của Việt Nam và nhà đầu tư nước ngoài để xây dựng công trình kết cấu hạ tầng; sau khi xây dựng ghi trong điều lệ nước ngoài ch Việt Nam, Chính phủ Việt Nam dành cho nhà đầu tư quyền kinh doanh công trình đó trong một thời hạn nhất định để thu hồi vốn đầu tư và lợi nhuận hợp lý.",
+        "13- \"Hợp đồng xây dựng - chuyển giao\" là văn bản ký kết giữa cơ quan Nhà nước có thẩm quyền của Việt Nam và nhà đầu tư nước ngoài để xây dựng công trình kết cấu hạ tầng; sau khi xây dựng xong, nhà đầu tư nước ngoài chuyển giao công trình đó cho Nhà nước Việt Nam, Chính phủ Việt Nam tạo điều kiện cho nhà đầu tư nước ngoài thực hiện dự án khác để thu hồi vốn đầu tư và lợi nhuận hợp lý.",
+        "14- \"Khu chế xuất\" là khu công nghiệp chuyên sản xuất hàng xuất khẩu, thực hiện các dịch vụ cho sản xuất hàng xuất khẩu và hoạt động xuất khẩu, có ranh giới địa lý xác định, do Chính phủ thành lập hoặc cho phép thành lập.",
+        "15- \"Doanh nghiệp chế xuất\" là doanh nghiệp chuyên sản xuất hàng xuất khẩu, thực hiện các dịch vụ cho sản xuất hàng xuất khẩu và hoạt động xuất khẩu được thành lập và hoạt động theo quy định của Chính phủ về doanh nghiệp chế xuất.",
+        "16- \"Khu công nghiệp\" là khu chuyên sản xuất hàng công nghiệp và thực hiện các dịch vụ cho sản xuất công nghiệp, do Chính phủ thành lập hoặc cho phép thành lập.",
+        "17- \"Doanh nghiệp khu công nghiệp\" là doanh nghiệp được thành lập và hoạt động trong Khu công nghiệp.",
+        "18- \"Vốn đầu tư\" là vốn để thực hiện dự án đầu tư, bao gồm vốn pháp định và vốn vay.",
+        "19- \"Vốn pháp định\" của doanh nghiệp có vốn đầu tư nước ngoài là mức vốn phải có để thành lập doanh nghiệp được ghi trong điều lệ doanh nghiệp.",
+        "20- \"Phần vốn góp\" là phần vốn của mỗi bên góp vào vốn pháp định của doanh nghiệp.",
+        "21- \"Tái đầu tư\" là việc dùng lợi nhuận và các khoản thu hợp pháp khác từ hoạt động đầu tư ở Việt Nam để đầu tư vào dự án đang thực hiện hoặc để đầu tư mới ở Việt Nam theo các hình thức đầu tư quy định tại Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Các nhà đầu tư nước ngoài được đầu tư vào Việt Nam trong các lĩnh vực của nền kinh tế quốc dân.",
+        "Nhà nước Việt Nam khuyến khích các nhà đầu tư nước ngoài đầu tư vào những lĩnh vực và địa bàn sau đây:",
+        "1- Lĩnh vực:",
+        "a) Sản xuất hàng xuất khẩu;",
+        "b) Nuôi, trồng, chế biến nông, lâm, thuỷ sản;",
+        "c) Sử dụng công nghệ cao, kỹ thuật hiện đại, bảo vệ môi trường sinh thái, đầu tư vào nghiên cứu và phát triển;",
+        "d) Sử dụng nhiều lao động, chế biến nguyên liệu và sử dụng có hiệu quả tài nguyên thiên nhiên ở Việt Nam;",
+        "đ) Xây dựng kết cấu hạ tầng và các cơ sở sản xuất công nghiệp quan trọng.",
+        "2- Địa bàn:",
+        "a) Miền núi, vùng sâu, vùng xa;",
+        "b) Những vùng có điều kiện kinh tế - xã hội khó khăn.",
+        "Nhà nước Việt Nam không cấp phép đầu tư nước ngoài vào các lĩnh vực và địa bàn gây thiệt hại đến quốc phòng, an ninh quốc gia, di tích lịch sử, văn hoá, thuần phong mỹ tục và môi trường sinh thái.",
+        "Căn cứ vào quy hoạch, định hướng phát triển trong từng thời kỳ, Chính phủ quy định các địa bàn khuyến khích đầu tư, ban hành danh mục dự án khuyền khích, đặc biệt khuyến khích đầu tư, danh mục các lĩnh vực đầu tư có điều kiện, danh mục các lĩnh vực không cấp phép đầu tư.",
+        "Các tổ chức kinh tế tư nhân Việt Nam được hợp tác đầu tư với nhà đầu tư nước ngoài trong lĩnh vực và điều kiện do Chính phủ quy định."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "Hình thức đầu tư"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Các nhà đầu tư nước ngoài được đầu tư vào Việt Nam dưới các hình thức sau đây:",
+        "1- Hợp tác kinh doanh trên cơ sở hợp đồng hợp tác kinh doanh;",
+        "2- Doanh nghiệp liên doanh;",
+        "3- Doanh nghiệp 100% vốn đầu tư nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Hai bên hoặc nhiều bên được hợp tác kinh doanh trên cơ sở hợp đồng hợp tác kinh doanh như hợp tác sản xuất phân chia lợi nhuận, phân chia sản phẩm và các hình thức hợp tác kinh doanh khác.",
+        "Đối tượng, nội dung, thời hạn kinh doanh, quyền lợi, nghĩa vụ, trách nhiệm của mỗi bên, quan hệ giữa các bên do các bên thoả thuận và ghi trong hợp đồng hợp tác kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Hai bên hoặc nhiều bên được hợp tác với nhau để thành lập doanh nghiệp liên doanh tại Việt Nam trên cơ sở hợp dồng liên doanh.",
+        "Doanh nghiệp liên doanh được hợp tác với nhà đầu tư nước ngoài hoặc với doanh nghiệp Việt Nam để thành lập doanh nghiệp liên doanh mới tại Việt Nam.",
+        "Doanh nghiệp liên doanh được thành lập theo hình thức công ty trách nhiệm hữu hạn, có tư cách pháp nhân theo pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1- Bên nước ngoài tham gia doanh nghiệp liên doanh góp vốn pháp định bằng:",
+        "a) Tiền nước ngoài, tiền Việt Nam có nguồn gốc từ đầu tư tại Việt Nam;",
+        "b) Thiết bị, máy móc, nhà xưởng, công trình xây dựng khác;",
+        "c) Giá trị quyền sở hữu công nghiệp, bí quyết kỹ thuật, quy trình công nghệ, dịch vụ kỹ thuật.",
+        "2- Bên Việt Nam tham gia doanh nghiệp liên doanh góp vốn pháp định bằng:",
+        "a) Tiền Việt Nam, tiền nước ngoài;",
+        "b) Giá trị quyền sử dụng đất theo quy định của pháp luật về đất đai;",
+        "c) Các nguồn tài nguyên, giá trị quyền sử dụng mặt nước, mặt biển theo quy định của pháp luật;",
+        "d) Thiết bị, máy móc, nhà xưởng, công trình xây dựng khác;",
+        "đ) Giá trị quyền sở hữu công nghiệp, bí quyết kỹ thuật, quy trình công nghệ, dịch vụ kỹ thuật.",
+        "3- Việc các bên góp vốn bằng các hình thức khác với các hình thức quy định tại khoản 1 và khoản 2 Điều này phải được Chính phủ chấp thuận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Phần vốn góp của Bên nước ngoài hoặc các Bên nước ngoài vào vốn pháp định của doanh nghiệp liện doanh không bị hạn chế về mức cao nhất theo sự thoả thuận của các bên, nhưng không dưới 30% vốn pháp định, trừ những trường hợp do Chính phủ quy định.",
+        "Đối với doanh nghiệp liên doanh nhiều bên, tỷ lệ góp vốn tối thiểu của mỗi Bên Việt Nam do Chính phủ quy định.",
+        "Đối với cơ sở kinh tế quan trọng do Chính phủ quyết định, các bên thoả thuận tăng dần tỷ trọng góp vốn của Bên Việt Nam trong vốn pháp định của doanh nghiệp liên doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Giá trị phần vốn của mỗi bên trong doanh nghiệp liên doanh được xác định trên cơ sở giá thị trường tại thời điểm góp vốn. Tiến độ góp vốn do các bên thoả thuận ghi trong hợp đồng liên doanh và được cơ quan quản lý nhà nước về đầu tư nước ngoài chấp thuận.",
+        "Giá trị thiết bị, máy móc dùng để góp vốn phải được tổ chức giám định độc lập cấp chứng chỉ giảm định.",
+        "Các bên chịu trách nhiệm về tính trung thực, chính xác đối với giá trị phần vốn góp của mình. Trong trường hợp cần thiết, cơ quan quản lý nhà nước về đầu tư nước ngoài có quyền chỉ định tổ chức giám định để giám định lại giá trị các khoản vốn góp của các bên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Các bên chia lợi nhuận và chịu rủi ro của doanh nghiệp liên doanh theo tỷ lệ góp vốn của mỗi bên, trừ trường hợp các bên có thoả thuận khác quy định trong hợp đồng liên doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Hội đồng quản trị là cơ quan lãnh đạo của doanh nghiệp liên doanh, gồm đại diện của các bên tham gia doanh nghiệp liên doanh.",
+        "Các bên chỉ định người của mình tham gia Hội đồng quản trị theo tỷ lệ tương ứng với phần vốn góp vào vốn pháp định của doanh nghiệp liên doanh.",
+        "Trong trường hợp liên doanh hai bên, thì mỗi bên có ít nhất hai thành viên trong Hội đồng quản trị.",
+        "Trong trường hợp liên doanh nhiều bên, thì mỗi bên có ít nhất một thành viên trong Hội đồng quản trị.",
+        "Nếu doanh nghiệp liên doanh có một Bên Việt Nam và nhiều Bên nước ngoài hoặc một Bên nước ngoài và nhiều Bên Việt Nam, thì Bên Việt Nam hoặc Bên nước ngoài đó có quyền cử ít nhất hai thành viên trong Hội đồng quản trị.",
+        "Trong Hội đồng quản trị của doanh nghiệp liên doanh được thành lập giữa doanh nghiệp liên doanh đang hoạt động tại Việt Nam với nhà đầu tư nước ngoài hoặc với doanh nghiệp Việt Nam, doanh nghiệp liên doanh đang hoạt động có ít nhất hai thành viên, trong đó có ít nhất một thành viên là Bên Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Chủ tịch Hội đồng quản trị của doanh nghiệp liên doanh do các bên liên doanh thoả thuận cử ra. Chủ tịch Hội đồng quản trị có trách nhiệm triệu tập, chủ trì các cuộc họp của Hội đồng quản trị, giám sát việc thực hiện các nghị quyết của Hội đồng quản trị.",
+        "Tổng Giám đốc và các Phó Tổng Giám đốc do Hội đồng quản trị bổ nhiệm, miễn nhiệm, chịu trách nhiệm trước Hội đồng quản trị và trước pháp luật Việt Nam về việc quản lý, điều hành hoạt động của doanh nghiệp.",
+        "Tổng Giám đốc hoặc Phó Tổng Giám đốc thứ nhất là công dân Việt Nam.",
+        "Nhiệm vụ, quyền hạn của Chủ tịch Hội đồng quản trị, Tổng Giám đốc, Phó Tổng Giám đốc thứ nhất được ghi trong điều lệ doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Các cuộc họp thường kỳ của Hội đồng quản trị do Hội đồng quản trị quyết định. Hội đồng quản trị có thể họp bất thường theo yêu cầu của Chủ tịch Hội đồng quản trị hoặc của hai phần ba thành viên Hội đồng quản trị hoặc của Tổng Giám đốc hoặc Phó Tổng Giám đốc thứ nhất. Các cuộc họp Hội đồng quản trị do Chủ tịch Hội đồng quản trị triệu tập.",
+        "Cuộc họp Hội đồng quản trị phải có ít nhất hai phần ba thành viên Hội đồng quản trị đại diện của các bên liên doanh tham gia."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1- Những vấn đề quan trọng nhất trong tổ chức và hoạt động của doanh nghiệp liên doanh gồm: Bổ nhiệm, miễn nhiệm Tổng Giám đốc, Phó Tổng Giám đốc thứ nhất, Kế toán trưởng; sửa đổi, bổ sung điều lệ doanh nghiệp; duyệt quyết toán thu chi tài chính hàng năm và quyết toán công trình; vay vốn đầu tư do Hội đồng quản trị quyết định theo nguyên tắc nhất trí giữa các thành viên Hội đồng quản trị có mặt tại cuộc họp.",
+        "Các bên liên doanh có thể thoả thuận trong Điều lệ doanh nghiệp các vấn đề khác cần được quyết định theo nguyên tắc nhất trí.",
+        "2- Đối với những vấn đề không quy định tại khoản 1 Điều này, Hội đồng quản trị quyết định theo nguyên tắc biểu quyết quá bán số thành viên Hội đồng quản trị có mặt tại cuộc họp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Các nhà đầu tư nước ngoài được thành lập tại Việt Nam doanh nghiệp 100% vốn đầu tư nước ngoài.",
+        "Doanh nghiệp 100% vốn đầu tư nước ngoài được thành lập theo hình thức công ty trách nhiệm hữu hạn, có tư cách pháp nhân theo pháp luật Việt Nam.",
+        "Doanh nghiệp 100% vốn đầu tư nước ngoài được hợp tác với doanh nghiệp Việt Nam để thành lập doanh nghiệp liên doanh.",
+        "Đối với cơ sở kinh tế quan trọng do Chính phủ quyết định, các doanh nghiệp Việt Nam trên cơ sở thoả thuận với chủ doanh nghiệp, được mua lại một phần vốn của doanh nghiệp để hình thành doanh nghiệp liên doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Vốn pháp định của doanh nghiệp có vốn đầu tư nước ngoài ít nhất phải bằng 30% vốn đầu tư của doanh nghiệp. Trong trường hợp đặc biệt, tỷ lệ này có thể thấp hơn 30%, nhưng phải được cơ quan quản lý nhà nước về đầu tư nước ngoài chấp thuận.",
+        "Trong quá trình hoạt động, doanh nghiệp có vốn đầu tư nước ngoài không được giảm vốn pháp định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Thời hạn hoạt động của doanh nghiệp có vốn đầu tư nước ngoài và thời hạn của hợp đồng hợp tác kinh doanh được ghi trong Giấy phép đầu tư đối với từng dự án theo quy định của Chính phủ, nhưng không quá 50 năm.",
+        "Căn cứ vào quy định của Uỷ ban thường vụ Quốc hội, Chính phủ quyết định thời hạn dài hơn đối với từng dự án, nhưng tối đa không quá 70 năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Các nhà đầu tư nước ngoài được đầu tư vào Khu công nghiệp, Khu chế xuất dưới các hình thức quy định tại Điều 4 của Luật này.",
+        "Doanh nghiệp Việt Nam thuộc các thành phần kinh tế được hợp tác với nhà đầu tư nước ngoài đầu tư vào Khu công nghiệp, Khu chế xuất dưới hình thức quy định tại điểm 1, điểm 2 Điều 4 của Luật này hoặc thành lập doanh nghiệp 100% vốn của mình.",
+        "Quan hệ trao đổi hàng hoá giữa các doanh nghiệp trong thị trường Việt Nam với các doanh nghiệp chế xuất được coi là quan hệ xuất nhập khẩu và phải theo các quy định của pháp luật xuất nhập khẩu. Các doanh nghiệp chế xuất được mua nguyên liệu, vật tư, hàng hoá từ thị trường nội địa vào Khu chế xuất theo thủ tục đơn giản, thuận tiện do Chính phủ quy định.",
+        "Chính phủ ban hành quy định về Khu công nghiệp, Khu chế xuất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nhà đầu tư nước ngoài xây dựng công trình kết cấu hạ tầng có thể ký kết với cơ quan nhà nước có thẩm quyền của Việt Nam hợp đồng xây dựng - kinh doanh - chuyển giao, hợp đồng xây dựng - chuyển giao - kinh doanh, hợp đồng xây dựng - chuyển giao. Nhà đầu tư nước ngoài được hưởng quyền lợi và thực hiện nghĩa vụ quy định trong hợp đồng.",
+        "Chính phủ quy định cụ thể về đầu tư theo hợp đồng xây dựng - kinh doanh - chuyển giao, hợp đồng xây dựng - chuyển giao, kinh doanh, hợp đồng xây dựng - chuyển giao."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "Biện pháp bảo đảm đầu tư"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam bảo đảm đối xử công bằng và thoả đáng đối với các nhà đầu tư nước ngoài đầu tư vào Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Trong quá trình đầu tư vào Việt Nam, vốn và tài sản hợp pháp khác của nhà đầu tư nước ngoài không bị trưng dụng hoặc tịch thu bằng biện pháp hành chính, doanh nghiệp có vốn đầu tư nước ngoài không bị quốc hữu hoá.",
+        "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam bảo hộ quyền sở hữu công nghiệp, bảo đảm lợi ích hợp pháp của các nhà đầu tư nước ngoài trong hoạt động chuyển giao công nghệ tại Việt Nam.",
+        "Trong trường hợp do thay đổi quy định của pháp luật Việt Nam mà làm thiệt hại đến lợi ích của doanh nghiệp có vốn đầu tư nước ngoài và các bên tham gia hợp đồng hợp tác kinh doanh đã được cấp giấy phép, thì Nhà nước có biện pháp giải quyết thoả đáng đối với quyền lợi của nhà đầu tư."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Các nhà đầu tư nước ngoài đầu tư vào Việt Nam được chuyển ra nước ngoài:",
+        "1- Lợi nhuận thu được từ hoạt động kinh doanh;",
+        "2- Những khoản tiền trả cho việc cung cấp kỹ thuật, dịch vụ;",
+        "3- Tiền gốc và lãi của các khoản vay nước ngoài trong quá trình hoạt động;",
+        "4- Vốn đầu tư;",
+        "5- Các khoản tiền và tài sản khác thuộc quyền sở hữu hợp pháp của mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Người nước ngoài làm việc tại Việt Nam trong các doanh nghiệp có vốn đầu tư nước ngoài hoặc làm việc cho các bên tham gia hợp đồng hợp tác kinh doanh, sau khi nộp thuế thu nhập theo quy định của pháp luật được chuyển ra nước ngoài thu nhập hợp pháp của mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Các tranh chấp giữa các bên tham gia hợp đồng hợp tác kinh doanh hoặc giữa các bên liên doanh cũng như các tranh chấp giữa các doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh với các doanh nghiệp Việt Nam trước hết phải được giải quyết thông qua thương lượng, hoà giải.",
+        "Trong trường hợp các bên không hoà giải được thì vụ tranh chấp được đưa ra giải quyết tại tổ chức trọng tài hoặc Toà án Việt Nam theo pháp luật Việt Nam.",
+        "Đối với tranh chấp giữa các bên tham gia doanh nghiệp liên doanh hoặc hợp đồng hợp tác kinh doanh, các bên có thể thoả thuận trong hợp đồng việc lựa chọn một tổ chức trọng tài khác để giải quyết vụ tranh chấp.",
+        "Các tranh chấp giữa các bên phát sinh từ hợp đồng xây dựng - kinh doanh - chuyển giao, hợp đồng xây dựng - chuyển giao - kinh doanh và hợp đồng xây dựng - chuyển giao được giải quyết theo phương thức do các bên thoả thuận ghi trong hợp đồng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "Quyền và nghĩa vụ của nhà đầu tư nước ngoài và doanh nghiệp có vốn đầu tư nước ngoài"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh được tuyển dụng lao động theo nhu cầu kinh doanh và phải ưu tiên tuyển dụng công dân Việt Nam; chỉ được tuyển dụng người nước ngoài làm những công việc đòi hỏi trình độ kỹ thuật và quản lý mà Việt Nam chưa đáp ứng được, nhưng phải đào tạo lao động Việt Nam thay thế.",
+        "Quyền lợi và nghĩa vụ của người lao động làm việc trong doanh nghiệp có vốn đầu tư nước ngoài được bảo đảm bằng hợp đồng lao động, thoả ước lao động tập thể và các quy định của pháp luật về lao động."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Người sử dụng lao động, người lao động Việt Nam và người lao động nước ngoài phải tuân thủ các quy định của pháp luật lao động và pháp luật có liên quan; tôn trọng danh dự, nhân phẩm và phong tục của nhau."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Các doanh nghiệp có vốn đầu tư nước ngoài phải tôn trọng quyền của người lao động Việt Nam tham gia tổ chức chính trị, tổ chức chính trị - xã hội theo quy định của pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh bảo hiểm tài sản và trách nhiệm dân sự tại công ty bảo hiểm Việt Nam hoặc tại công ty bảo hiểm khác được phép hoạt động tại Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Việc chuyển giao công nghệ nước ngoài vào Việt Nam trong các dự án đầu tư nước ngoài được thực hiện dưới dạng góp vốn bằng giá trị công nghệ hoặc mua công nghệ trên cơ sở hợp đồng, phù hợp với pháp luật về chuyển giao công nghê.",
+        "Chính phủ Việt Nam khuyến khích việc chuyển giao nhanh công nghệ, đặc biệt là công nghệ tiên tiến."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh sau khi hoàn thành xây dựng cơ bản hình thành doanh nghiệp phải nghiệm thu, quyết toán công trình, có xác nhận của tổ chức giám định.",
+        "Doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh thực hiện đấu thầu theo quy định của pháp luật về đấu thầu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh có quyền tự chủ kinh doanh theo mục tiêu quy định trong Giấy phép đầu tư; được nhập khẩu thiết bị, máy móc, vật tư, phương tiện vận tải; trực tiếp hoặc uỷ quyền xuất khẩu và tiêu thụ sản phẩm của mình để thực hiện dự án đầu tư theo quy định của pháp luật.",
+        "Doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh phải ưu tiên mua sắm thiết bị, máy móc, vật tư, phương tiện vận tải tại Việt Nam trong điều kiện kỹ thuật, thương mại như nhau."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài được mở chi nhánh ngoài tỉnh, thành phố trực thuộc Trung ương nơi doanh nghiệp đặt trụ sở chính để thực hiện các hoạt động kinh doanh trong phạm vi, mục tiêu quy định trong Giấy phép đầu tư và phải được Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương, nơi mở chi nhánh chấp thuận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh tự bảo đảm nhu cầu về tiền nước ngoài cho hoạt động của mình.",
+        "Chính phủ Việt Nam bảo đảm việc hỗ trợ cân đối ngoại tệ đối với các dự án xây dựng công trình kết cấu hạ tầng, sản xuất hàng thay thế hàng nhập khẩu thiết yếu và một số công trình quan trọng khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Các bên trong doanh nghiệp liên doanh có quyền chuyển nhượng giá trị phần vốn của mình trong doanh nghiệp liên doanh, nhưng phải ưu tiên chuyển nhượng cho các bên trong doanh nghiệp liên doanh. Trong trường hợp chuyển nhượng cho doanh nghiệp ngoài liên doanh thì điều kiện chuyển nhượng không được thuận lợi hơn so với điều kiện đã đặt ra cho các bên trong doanh nghiệp liên doanh. Việc chuyển nhượng phải được các bên trong doanh nghiệp liên doanh thoả thuận.",
+        "Những quy định này cũng được áp dụng đối với việc chuyển nhượng quyền và nghĩa vụ của các bên trong hợp đồng hợp tác kinh doanh.",
+        "Doanh nghiệp 100% vốn đầu tư nước ngoài có quyền chuyển nhượng vốn của mình, nhưng phải ưu tiên cho các doanh nghiệp Việt Nam.",
+        "Việc chuyển nhượng vốn chỉ có hiệu lực sau khi cơ quan quản lý nhà nước về đầu tư nước ngoài chuẩn y hợp đồng chuyển nhượng vốn.",
+        "Trong trường hợp chuyển nhượng vốn có phát sinh lợi nhuận thì bên chuyển nhượng nộp thuế lợi tức với thuế suất là 25% lợi nhuận thu được; trường hợp chuyển nhượng cho các doanh nghiệp Việt Nam thì được giảm hoặc miễn thuế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài mở tài khoản bằng tiền Việt Nam và tiền nước ngoài tại Ngân hàng Việt Nam hoặc tại Ngân hàng liên doanh hoặc tại chi nhánh Ngân hàng nước ngoài đặt tại Việt Nam.",
+        "Trong trường hợp đặc biệt được Ngân hàng Nhà nước Việt Nam chấp thuận, doanh nghiệp có vốn đầu tư nước ngoài được phép mở tài khoản vốn vay tại Ngân hàng ở nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Việc chuyển đổi giữa tiền Việt Nam và tiền nước ngoài được thực hiện theo tỷ giá hối đoái chính thức do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm chuyển đổi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh áp dụng chế độ kế toán Việt Nam. Trường hợp cần áp dụng chế độ kế toán thông dụng khác thì phải được Bộ Tài chính chấp thuận.",
+        "Chế độ khấu hao tài sản cố định của doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh được thực hiện theo quy định của Chính phủ.",
+        "Báo cáo tài chính hàng năm của doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh được kiểm toán bởi một công ty kiểm toán độc lập của Việt Nam hoặc công ty kiểm toán độc lập khác được phép hoạt động tại Việt Nam theo quy định của pháp luật về kiểm toán. Báo cáo tài chính hàng năm phải gửi cho cơ quan tài chính và cơ quan quản lý nhà nước về đầu tư nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh nộp thuế lợi tức 25% lợi nhuận thu được; trong trường hợp khuyến khích đầu tư, mức thuế lợi tức là 20% lợi nhuận thu được; trường hợp có nhiều tiêu chuẩn khuyến khích đầu tư, thì mức thuế lợi tức là 15% lợi nhuận thu được; trường hợp đặc biệt khuyến khích đầu tư thì mức thuế lợi tức là 10% lợi nhuận thu được.",
+        "Đối với lĩnh vực dầu khí và một số tài nguyên quý hiếm khác thì mức thuế lợi tức theo quy định của Luật dầu khí và pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tuỳ thuộc vào lĩnh vực đầu tư, địa bàn đầu tư quy định tại Điều 3 của Luật này, doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh có thể được miễn thuế lợi tức trong một thời gian tối đa là 2 năm, kể từ khi bắt đầu kinh doanh có lãi và được giảm 50% thuế lợi tức trong một thời gian tối đa là 2 năm tiếp theo.",
+        "Trường hợp doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh thực hiện dự án có nhiều tiêu chuẩn khuyến khích đầu tư, thì được miễn thuế lợi tức trong một thời gian tối đa là 4 năm, kể từ khi bắt đầu kinh doanh có lãi và được giảm 50% thuế lợi tức trong một thời gian tối đa là 4 năm tiếp theo.",
+        "Đối với những trường hợp đặc biệt khuyến khích đầu tư, thời gian miễn thuế lợi tức tối đa là 8 năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Trong quá trình hoạt động, doanh nghiệp liên doanh được chuyển khoản lỗ của bất kỳ năm thuế nào sang năm tiếp theo và được bù khoản lỗ đó bằng lợi nhuận của những năm tiếp theo, nhưng không được quá 5 năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Sau khi nộp thuế lợi tức, doanh nghiệp liên doanh trích 5% lợi nhuận còn lại để lập quỹ dự phòng. Quỹ dự phòng được giới hạn ở mức 10% vốn pháp định của doanh nghiệp. Tỷ lệ lợi nhuận dành ra để lập quỹ phúc lợi và các quỹ khác do các bên thoả thuận và ghi trong điều lệ của doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Trường hợp tái đầu tư vào các dự án khuyến khích đầu tư sẽ được hoàn lại một phần hoặc toàn bộ thuế lợi tức đã nộp cho số lợi nhuận tái đầu tư. Chính phủ quy định tỷ lệ hoàn thuế tuỳ thuộc vào lĩnh vực, địa bàn, hình thức và thời hạn tái đầu tư."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Khi chuyển lợi nhuận ra nước ngoài, nhà đầu tư nước ngoài phải nộp một khoản thuế là 5%, 7%, 10% số lợi nhuận chuyển ra nước ngoài, tuỳ thuộc vào mức vốn góp của nhà đầu tư nước ngoài vào vốn pháp định của doanh nghiệp có vốn đầu tư nước ngoài hoặc vốn thực hiện hợp đồng hợp tác kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Người Việt Nam định cư ở nước ngoài đầu tư về nước theo quy định của Luật này được giảm 20% thuế lợi tức so với các dự án cùng loại, trừ trường hợp được hưởng mức thuế lợi tức là 10%; được hưởng mức thuế chuyển lợi nhuận ra nước ngoài là 5% số lợi nhuận chuyển ra nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Căn cứ vào quy định của Chính phủ, cơ quan quản lý nhà nước về đầu tư nước ngoài quyết định áp dụng thuế suất thuế lợi tức, thời hạn miễn, giảm thuế lợi tức và thuế suất thuế chuyển lợi nhuận ra nước ngoài theo quy định tại các Điều 38, 39, 43 và 44 của Luật này. Thuế suất, thời hạn miễn, giảm thuế được ghi trong Giấy phép đầu tư.",
+        "Trong quá trình thực hiện dự án đầu tư, nếu có thay đổi về điều kiện đầu tư thì việc miễn, giảm thuế cho doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh do Bộ Tài chính quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh sử dụng mặt đất, mặt nước, mặt biển phải trả tiền thuê; trong trường hợp khai thác tài nguyên phải nộp thuế tài nguyên theo quy định của pháp luật.",
+        "Chính phủ quy định việc miễn hoặc giảm tiền thuê đất, mặt nước, mặt biển đối với các dự án xây dựng - kinh doanh - chuyển giao, xây dựng - chuyển giao - kinh doanh, xây dựng - chuyển giao; dự án đầu tư vào miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Thuế xuất khẩu, thuế nhập khẩu đối với hàng xuất khẩu và hàng nhập khẩu của doanh nghiệp có vốn đầu tư nước ngoài và các bên tham gia hợp đồng hợp tác kinh doanh được áp dụng theo Luật thuế xuất khẩu, thuế nhập khẩu.",
+        "Thiết bị, máy móc, phương tiện vận tải chuyên dùng nằm trong dây chuyền công nghệ nhập khẩu vào Việt Nam để tạo tài sản cố định của doanh nghiệp có vốn đầu tư nước ngoài hoặc để tạo tài sản cố định thực hiện hợp đồng hợp tác kinh doanh hoặc mở rộng quy mô dự án đầu tư và phương tiện vận chuyển nhập khẩu dùng để đưa đón công nhân được miễn thuế nhập khẩu.",
+        "Chính phủ quy định việc miễn, giảm thuế xuất khẩu, thuế nhập khẩu đối với các hàng hoá đặc biệt cần khuyến khích đầu tư khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp chế xuất được miễn thuế xuất khẩu, thuế nhập khẩu đối với hàng hoá từ Khu chế xuất xuất khẩu ra nước ngoài và từ nước ngoài nhập khẩu vào Khu chế xuất.",
+        "Doanh nghiệp chế xuất, doanh nghiệp có vốn đầu tư nước ngoài trong Khu công nghiệp được hưởng các ưu đãi về thuế đối với trường hợp khuyến khích, đặc biệt khuyến khích đầu tư theo quy định tại các Điều 38, 39, 43 và 44 của Luật này. Chính phủ quy định cụ thể mức thuế ưu đãi đối với từng loại doanh nghiệp chế xuất, doanh nghiệp có vốn đầu tư nước ngoài trong Khu công nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "49",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Ngoài các loại thuế quy định tại Luật này, doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh phải nộp các loại thuế khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "50",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Người nước ngoài và người Việt Nam làm việc trong các doanh nghiệp có vốn đầu tư nước ngoài hoặc làm việc cho các bên tham gia hợp đồng hợp tác kinh doanh phải nộp thuế thu nhập theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "51",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài và Bên nước ngoài tham gia hợp đồng hợp tác kinh doanh có trách nhiệm tuân thủ những quy định của pháp luật về bảo vệ môi trường."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "52",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Doanh nghiệp có vốn đầu tư nước ngoài, hợp đồng hợp tác kinh doanh chấm dứt hoạt động trong những trường hợp sau đây:",
+        "1- Hết thời hạn hoạt động ghi trong Giấy phép đầu tư;",
+        "2- Do đề nghị của một hoặc các bên và được cơ quan quản lý nhà nước về đầu tư nước ngoài chấp thuận;",
+        "3- Theo quyết định của cơ quan quản lý nhà nước về đầu tư nước ngoài do vi phạm nghiêm trọng pháp luật và quy định của Giấy phép đầu tư;",
+        "4- Do bị tuyên bố phá sản;",
+        "5- Trong những trường hợp khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "53",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1- Khi chấm dứt hoạt động trong các trường hợp quy định tại các điểm 1, 2, 3 và 5 Điều 52 của Luật này, doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh phải tiến hành thanh lý tài sản của doanh nghiệp, thanh lý hợp đồng và thực hiện các nghĩa vụ theo quy định của pháp luật.",
+        "2- Doanh nghiệp có vốn đầu tư nước ngoài bị tuyên bố phá sản thì được giải quyết theo pháp luật về phá sản doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "noi_dung": [
+        "Quản lý nhà nước về đầu tư nước ngoài"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "54",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Nội dung quản lý nhà nước về đầu tư nước ngoài bao gồm:",
+        "1- Xây dựng chiến lược, quy hoạch, kế hoạch và chính sách đầu tư nước ngoài;",
+        "2- Ban hành các văn bản pháp luật về hoạt động đầu tư nước ngoài; 3- Hướng dẫn các ngành, địa phương trong việc thực hiện các hoạt động liên quan tới hợp tác đầu tư nước ngoài;",
+        "4- Cấp, thu hồi Giấy phép đầu tư;",
+        "5- Quy định việc phối hợp giữa các cơ quan nhà nước trong việc quản lý hoạt động đầu tư nước ngoài;",
+        "6- Kiểm tra, thanh tra và giám sát các hoạt động đầu tư nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "55",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Chính phủ thống nhất quản lý nhà nước về đầu tư nước ngoài tại Việt Nam.",
+        "Chính phủ quy định việc cấp Giấy phép đầu tư của Bộ Kế hoạch và Đầu tư; căn cứ vào quy hoạch, kế hoạch phát triển kinh tế - xã hội, lĩnh vực, tính chất, quy mô của dự án đầu tư, quyết định việc phân cấp cấp Giấy phép đầu tư cho Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương có đủ điều kiện; quy định việc cấp Giấy phép đầu tư đối với các dự án đầu tư vào Khu công nghiệp, Khu chế xuất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "56",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Bộ Kế hoạch và Đầu tư là cơ quan quản lý nhà nước về đầu tư nước ngoài, giúp Chính phủ quản lý hoạt động đầu tư nước ngoài tại Việt Nam.",
+        "Bộ Kế hoạch và Đầu tư có những nhiệm vụ và quyền hạn sau đây:",
+        "1- Chủ trì xây dựng, trình Chính phủ chiến lược, quy hoạch thu hút vốn đầu tư nước ngoài; soạn thảo các dự án pháp luật, chính sách về đầu tư nước ngoài; phối hợp với các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong việc quản lý Nhà nước về đầu tư nước ngoài; hướng dẫn Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong việc thực hiện pháp luật, chính sách về đầu tư nước ngoài;",
+        "2- Xây dựng, tổng hợp danh mục dự án đầu tư; hướng dẫn về thủ tục đầu tư; quản lý nhà nước đối với các hoạt động xúc tiến và tư vấn đầu tư;",
+        "3- Tiếp nhận dự án đầu tư và chủ trì thẩm định, cấp Giấy phép đầu tư cho các dự án đầu tư thuộc thẩm quyền;",
+        "4- Làm đầu mối giải quyết những vấn đề phát sinh trong quá trình hình thành, triển khai và thực hiện dự án đầu tư nước ngoài;",
+        "5- Đánh giá hiệu quả kinh tế - xã hội của hoạt động đầu tư nước ngoài;",
+        "6- Kiểm tra, thanh tra việc thực hiện các hoạt động đầu tư nước ngoài tại Việt Nam theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "57",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ thực hiện việc quản lý nhà nước về đầu tư nước ngoài theo chức năng và thẩm quyền:",
+        "1- Phối hợp với Bộ Kế hoạch và Đầu tư trong việc xây dựng pháp luật, chính sách, quy hoạch liên quan đến đầu tư nước ngoài;",
+        "2- Xây dựng kế hoạch, danh mục dự án thu hút vốn đầu tư nước ngoài của ngành; tổ chức vận động, xúc tiến đầu tư;",
+        "3- Tham gia thẩm định các dự án đầu tư;",
+        "4- Hướng dẫn, giải quyết các thủ tục liên quan đến triển khai, thực hiện dự án đầu tư;",
+        "5- Kiểm tra, thanh tra hoạt động của doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh thuộc lĩnh vực phụ trách;",
+        "6- Thực hiện các nhiệm vụ khác thuộc thẩm quyền theo quy định của pháp luật"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "58",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương thực hiện việc quản lý nhà nước về đầu tư nước ngoài trên địa bàn lãnh thổ theo chức năng và thẩm quyền:",
+        "1- Căn cứ vào quy hoạch phát triển kinh tế - xã hội đã được duyệt, lập và công bố danh mục dự án thu hút đầu tư nước ngoài tại địa phương; tổ chức vận động, xúc tiến đầu tư;",
+        "2- Tham gia thẩm định dự án đầu tư nước ngoài tại địa phương;",
+        "3- Tiếp nhận dự án đầu tư, thẩm định và cấp Giấy phép đầu tư cho các dự án đầu tư nước ngoài tại địa phương theo sự phân cấp của Chính phủ;",
+        "4- Giải quyết các thủ tục hành chính liên quan đến hình thành, triển khai, thực hiện dự án đầu tư thuộc thẩm quyền;",
+        "5- Quản lý nhà nước trên địa bàn lãnh thổ đối với hoạt động sản xuất, kinh doanh của doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh;",
+        "6- Kiểm tra, thanh tra hoạt động của doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "59",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Các bên hoặc một trong các bên hoặc nhà đầu tư nước ngoài gửi cho cơ quan cấp Giấy phép đầu tư hồ sơ xin cấp Giấy phép đầu tư gồm: đơn xin cấp Giấy phép đầu tư, hợp đồng hợp tác kinh doanh, hợp đồng liên doanh, điều lệ doanh nghiệp, giải trình kinh tế - kỹ thuật và những tài liệu khác có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "60",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Cơ quan cấp Giấy phép đầu tư xem xét đơn và thông báo quyết định cho nhà đầu tư chậm nhất trong thời hạn 60 ngày, kể từ ngày nhận được hồ sơ hợp lệ. Quyết định chấp thuận được thông báo dưới hình thức Giấy phép đầu tư.",
+        "Giấy phép đầu tư có giá trị là Giấy chứng nhận đăng ký kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "61",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Hợp đồng liên doanh, hợp đồng hợp tác kinh doanh, điều lệ doanh nghiệp, việc thay đổi mục tiêu kinh doanh, quy mô sản xuất, tỷ lệ góp vốn pháp định phải được cơ quan quản lý nhà nước về đầu tư nước ngoài chuẩn y."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "62",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm giải quyết các thủ tục liên quan đến việc triển khai thực hiện dự án đầu tư trong thời hạn 30 ngày, kể từ ngày nhận được hồ sơ hợp lệ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "63",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Nhà đầu tư nước ngoài, doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh, tổ chức, cá nhân, viên chức, cơ quan nhà nước vi phạm các quy định của pháp luật về đầu tư nước ngoài thì tuỳ theo mức độ vi phạm sẽ bị xử lý theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "64",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Nhà đầu tư nước ngoài, doanh nghiệp có vốn đầu tư nước ngoài, các bên tham gia hợp đồng hợp tác kinh doanh, tổ chức, cá nhân được quyền khiếu nại, khởi kiện đối với các quyết định và hành vi trái pháp luật, gây khó khăn, phiền hà của viên chức, cơ quan nhà nước. Việc khiếu nại, khởi kiện và việc giải quyết khiếu nại, khởi kiện được thực hiện theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "65",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Căn cứ vào những quy định trong Luật này, Chính phủ quy định việc bệnh viện, trường học, viện nghiên cứu trong lĩnh vực công nghệ, khoa học kỹ thuật, khoa học tự nhiên hợp tác đầu tư với nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "66",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Căn cứ vào những nguyên tắc quy định trong Luật này, Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam có thể ký với Chính phủ nước ngoài những Hiệp định về hợp tác và đầu tư phù hợp với quan hệ kinh tế giữa Việt Nam với mỗi nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "67",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Luật này có hiệu lực kể từ ngày công bố.",
+        "Luật này thay thế Luật đầu tư nước ngoại tại Việt Nam ngày 29 tháng 12 năm 1987, Luật sửa đổi, bổ sung một số điều của Luật đầu tư nước ngoài tại Việt Nam ngày 30 tháng 6 năm 1990, Luật sửa đổi, bổ sung một số điều của Luật đầu tư nước ngoài tại Việt Nam ngày 23 tháng 12 năm 1992."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "68",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Chính phủ quy định chi tiết thi hành Luật này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX, kỳ họp thứ 10 thông qua ngày 12 tháng 11 năm 1996."
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
 }

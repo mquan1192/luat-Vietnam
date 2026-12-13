@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/60-vbhn-vpqh-2025.md",
-  "so_dieu": 81,
+  "so_dieu": 82,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -960,9 +960,14 @@
     {
       "kind": "chuong",
       "so": "XI",
-      "tieu_de": "HỦY PHÁN QUYẾT TRỌNG TÀI",
+      "tieu_de": "HỦY PHÁN QUYẾT TRỌNG TÀI"
+    },
+    {
+      "kind": "dieu",
+      "so": "68",
+      "tieu_de": "Căn cứ hủy phán quyết trọng tài",
+      "vi_tri": "Chương XI",
       "noi_dung": [
-        "Ðiều 68. Căn cứ hủy phán quyết trọng tài",
         "1. Tòa án xem xét việc hủy phán quyết trọng tài khi có đơn yêu cầu của một bên.",
         "2. Phán quyết trọng tài bị hủy nếu thuộc một trong các trường hợp sau đây:",
         "a) Không có thỏa thuận trọng tài hoặc thỏa thuận trọng tài vô hiệu;",

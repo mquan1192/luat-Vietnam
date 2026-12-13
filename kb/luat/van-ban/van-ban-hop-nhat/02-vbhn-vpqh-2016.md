@@ -51,8 +51,6 @@ fetched_at: 2026-12-13T06:05:01.364447977+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.05.2016 09:42:12 +07:00 CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -80,8 +78,6 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016 có căn cứ ban hành như sau:
-
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -129,8 +125,6 @@ c) Kinh doanh ca-si-nô (casino); trò chơi điện tử có thưởng bao gồ
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 70/2014/QH13, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 và Luật số 71/2014/QH13.” Điểm này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
-
 d) Kinh doanh đặt cược;
 
 đ) Kinh doanh gôn (golf) bao gồm bán thẻ hội viên, vé chơi gôn;
@@ -169,7 +163,7 @@ Người nộp thuế tiêu thụ đặc biệt là tổ chức, cá nhân sản
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016 Trường hợp tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu mua hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt của cơ sở sản xuất để xuất khẩu nhưng không xuất khẩu mà tiêu thụ trong nước thì tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu là người nộp thuế tiêu thụ đặc biệt.
+Trường hợp tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu mua hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt của cơ sở sản xuất để xuất khẩu nhưng không xuất khẩu mà tiêu thụ trong nước thì tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu là người nộp thuế tiêu thụ đặc biệt.
 
 ### Chương II. CĂN CỨ TÍNH THUẾ
 
@@ -195,7 +189,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 2 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016 nhập khẩu thì giá tính thuế không bao gồm số thuế nhập khẩu được miễn, giảm.
+nhập khẩu thì giá tính thuế không bao gồm số thuế nhập khẩu được miễn, giảm.
 
 Hàng hóa chịu thuế tiêu thụ đặc biệt nhập khẩu được khấu trừ số thuế tiêu thụ đặc biệt đã nộp ở khâu nhập khẩu khi xác định số thuế tiêu thụ đặc biệt phải nộp bán ra;
 
@@ -227,8 +221,6 @@ Thuế suất thuế tiêu thụ đặc biệt đối với hàng hóa, dịch v
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
-
 BIỂU THUẾ TIÊU THỤ ĐẶC BIỆT STT
 
 Hàng hóa, dịch vụ
@@ -246,8 +238,6 @@ a) Xe ô tô chở người từ 9 chỗ trở xuống, trừ loại quy định
 - Loại có dung tích xi lanh từ 1.500 cm3 trở xuống
 
 + Từ ngày 01 tháng 7 năm 2016 đến hết ngày 31 tháng 12 năm 2017 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 2 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
-
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
 
 STT
 
@@ -289,7 +279,7 @@ d) Xe ô tô vừa chở người, vừa chở hàng, trừ loại quy định t
 
 - Loại có dung tích xi lanh trên 3.000 cm3 Bằng 70% mức thuế suất áp dụng cho xe cùng loại
 
-đ) Xe ô tô chạy bằng xăng kết hợp năng lượng điện, năng quy định tại các lượng sinh học, trong đó tỷ trọng xăng sử dụng không quá điểm 4a, 4b, 4c 70% số năng lượng sử dụng và 4d của Biểu thuế quy định tại Điều này CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
+đ) Xe ô tô chạy bằng xăng kết hợp năng lượng điện, năng quy định tại các lượng sinh học, trong đó tỷ trọng xăng sử dụng không quá điểm 4a, 4b, 4c 70% số năng lượng sử dụng và 4d của Biểu thuế quy định tại Điều này
 
 STT
 
@@ -321,7 +311,7 @@ c) Xăng E10 Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuố
 
 II
 
-Dịch vụ Kinh doanh vũ trường CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
+Dịch vụ Kinh doanh vũ trường
 
 STT
 
@@ -356,8 +346,6 @@ _02/VBHN-VPQH · Chương III_
 Người nộp thuế sản xuất hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, tai nạn bất ngờ được giảm thuế.
 
 Mức giảm thuế được xác định trên cơ sở tổn thất thực tế do thiên tai, tai nạn bất ngờ gây ra nhưng không quá 30% số thuế phải nộp của năm xảy ra thiệt hại và không vượt quá giá trị tài sản bị thiệt hại sau khi được bồi thường (nếu có).
-
-CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
 
 ### Chương IV. ĐIỀU KHOẢN THI HÀNH10
 
@@ -409,7 +397,7 @@ Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu
 
 2. Khoản 4 Điều 3 của Luật này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2016.
 
-3. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 335 + 336/Ngày 16-5-2016
+3. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.”
 
 Điều 1 của Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt và
 

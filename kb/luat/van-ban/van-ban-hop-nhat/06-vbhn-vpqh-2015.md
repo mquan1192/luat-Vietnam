@@ -163,8 +163,6 @@ fetched_at: 2026-12-13T06:05:14.487125706+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.02.2016 09:21:43 +07:00 CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -199,7 +197,7 @@ Luật phí và lệ phí số 97/2015/QH13 có căn cứ ban hành như sau:
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật phí và lệ phí.” CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
+Quốc hội ban hành Luật phí và lệ phí.”
 
 ##### Điều 3. Giải thích từ ngữ
 
@@ -236,8 +234,6 @@ Ga đường sắt có nhà ga, quảng trường, kho, bãi hàng, ke ga, tư�
 13. Ke ga là công trình đường sắt trong ga đường sắt để phục vụ hành khách lên, xuống tàu, xếp, dỡ hàng hóa.
 
 14. Kết cấu hạ tầng đường sắt là công trình đường sắt, phạm vi bảo vệ công trình đường sắt và hành lang an toàn giao thông đường sắt.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 15. Khổ đường sắt là khoảng cách ngắn nhất giữa hai má trong của đường ray.
 
@@ -277,8 +273,6 @@ _06/VBHN-VPQH · Chương I_
 
 2. Nhà nước khuyến khích tổ chức, cá nhân trong nước và nước ngoài đầu tư, kinh doanh kết cấu hạ tầng đường sắt và vận tải đường sắt; tham gia đấu thầu cung ứng sản phẩm, dịch vụ công ích đường sắt.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 3. Nhà nước bảo đảm môi trường cạnh tranh lành mạnh, không phân biệt đối xử; bảo hộ quyền, lợi ích hợp pháp của tổ chức, cá nhân thuộc mọi thành phần kinh tế tham gia đầu tư và kinh doanh đường sắt.
 
 4. Nhà nước khuyến khích việc nghiên cứu, ứng dụng khoa học, công nghệ tiên tiến và đào tạo nguồn nhân lực để phát triển đường sắt hiện đại.
@@ -310,8 +304,6 @@ _06/VBHN-VPQH · Chương I_
 5. Bộ Công nghiệp có trách nhiệm bảo đảm ưu tiên nguồn điện ổn định cho đường sắt điện khí hóa và hệ thống thông tin, tín hiệu đường sắt.
 
 6. Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Giao thông vận tải thực hiện quản lý nhà nước về hoạt động đường sắt.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 ##### Điều 8. Trách nhiệm quản lý nhà nước về hoạt động đường sắt của Ủy ban nhân dân cấp tỉnh
 
@@ -351,8 +343,6 @@ _06/VBHN-VPQH · Chương I_
 
 1. Khi xảy ra tai nạn giao thông đường sắt, lái tàu hoặc nhân viên đường sắt khác trên tàu phải thực hiện các thao tác dừng tàu khẩn cấp. Trưởng tàu có trách nhiệm tổ chức nhân viên đường sắt trên tàu và những người có mặt tại nơi xảy ra tai nạn cứu giúp người bị nạn, bảo vệ tài sản của Nhà nước và của người bị nạn, đồng thời phải báo ngay cho tổ chức điều hành giao thông đường sắt, cơ quan công an, Ủy ban nhân dân nơi gần nhất và thực hiện những công việc sau đây:
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 a) Trường hợp tàu, đường sắt bị hư hỏng phải lập biên bản báo cáo về vụ tai nạn và cung cấp thông tin liên quan đến vụ tai nạn theo yêu cầu của cơ quan nhà nước có thẩm quyền;
 
 b) Trường hợp tàu, đường sắt không bị hư hỏng phải tiếp tục cho tàu chạy sau khi đã lập biên bản báo cáo về vụ tai nạn và cử người thay mình ở lại làm việc với cơ quan nhà nước có thẩm quyền.
@@ -386,8 +376,6 @@ _06/VBHN-VPQH · Chương I_
 8. Để vật chướng ngại, đổ chất độc hại, chất phế thải lên đường sắt; chất dễ cháy, chất dễ nổ trong phạm vi bảo vệ công trình đường sắt và hành lang an toàn giao thông đường sắt.
 
 9. Chăn thả súc vật, họp chợ trên đường sắt, trong phạm vi bảo vệ công trình và hành lang an toàn giao thông đường sắt.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 10. Đi, đứng, nằm, ngồi trên nóc toa xe, đầu máy, bậc lên xuống toa xe; đu bám, đứng, ngồi hai bên thành toa xe, đầu máy, nơi nối giữa các toa xe, đầu máy; mở cửa lên, xuống tàu, đưa đầu, tay, chân và các vật khác ra ngoài thành toa xe khi tàu đang chạy, trừ nhân viên đường sắt, công an đang thi hành nhiệm vụ.
 
@@ -429,8 +417,6 @@ c) Đường sắt chuyên dùng phục vụ nhu cầu vận tải riêng của 
 
 2. Bộ trưởng Bộ Giao thông vận tải công bố đường sắt quốc gia, đường sắt đô thị, đường sắt chuyên dùng nối vào đường sắt quốc gia; công bố việc đóng mở tuyến, đoạn tuyến đường sắt, khu đoạn của đường sắt quốc gia.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 3. Ủy ban nhân dân cấp tỉnh công bố đường sắt đô thị do địa phương quản lý.
 
 4. Bộ, Ủy ban nhân dân cấp tỉnh công bố đường sắt chuyên dùng thuộc phạm vi quản lý không nối vào đường sắt quốc gia.
@@ -462,8 +448,6 @@ _06/VBHN-VPQH · Chương II > Mục 1_
 _06/VBHN-VPQH · Chương II > Mục 1_
 
 1. Kinh phí để thực hiện việc lập, thẩm định, công bố quy hoạch, cắm mốc chỉ giới phạm vi đất quy hoạch và điều chỉnh quy hoạch phát triển kết cấu hạ tầng đường sắt quốc gia do ngân sách trung ương cấp.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Kinh phí để thực hiện việc lập, thẩm định, công bố quy hoạch, cắm mốc chỉ giới phạm vi đất quy hoạch và điều chỉnh quy hoạch phát triển kết cấu hạ tầng đường sắt đô thị do ngân sách địa phương cấp.
 
@@ -504,8 +488,6 @@ c) Bảo đảm cảnh quan, bảo vệ môi trường.
 3. Chủ đầu tư xây dựng kết cấu hạ tầng đường sắt quốc gia, đường sắt đô thị được hưởng các ưu đãi sau đây:
 
 a) Được giao đất không thu tiền sử dụng đất đối với đất dùng để xây dựng tuyến đường sắt; được thuê đất với mức ưu đãi nhất đối với đất dùng để xây dựng các công trình khác của kết cấu hạ tầng đường sắt;
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 b) Hỗ trợ toàn bộ kinh phí giải phóng mặt bằng đối với đất dành cho đường sắt để xây dựng tuyến đường;
 
@@ -548,8 +530,6 @@ b) Ga hàng hóa là hệ thống công trình được xây dựng để giao, 
 c) Ga kỹ thuật là hệ thống công trình được xây dựng để thực hiện tác nghiệp kỹ thuật đầu máy, toa xe phục vụ cho việc chạy tàu;
 
 d) Ga hỗn hợp là ga đồng thời có chức năng của hai hoặc ba loại ga quy định tại các điểm a, b và c khoản này.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Ga đường sắt phải có tên ga, không được đặt tên ga trùng nhau. Tại ga có nhiều đường tàu khách phải có bảng tên ke ga và bảng chỉ dẫn đến ke ga. Các đường tàu trong ga phải có số hiệu riêng và không được trùng số hiệu.
 
@@ -595,8 +575,6 @@ c) Đường sắt đô thị giao nhau với đường bộ, trừ đường xe
 
 4. Trường hợp không thuộc quy định tại khoản 2 Điều này khi chưa có đủ điều kiện tổ chức giao khác mức thì Ủy ban nhân dân các cấp, chủ đầu tư dự án hoặc tổ chức, cá nhân có nhu cầu giao thông qua đường sắt phải tuân theo những quy định sau đây:
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 a) Nơi được phép xây dựng đường ngang phải thực hiện theo quy định của Bộ Giao thông vận tải;
 
 b) Nơi không được phép xây dựng đường ngang phải xây dựng đường gom nằm ngoài hành lang an toàn giao thông đường sắt để dẫn tới đường ngang hoặc nút giao khác mức gần nhất.
@@ -641,8 +619,6 @@ _06/VBHN-VPQH · Chương II > Mục 2_
 
 Phạm vi bảo vệ đường sắt bao gồm khoảng không phía trên, dải đất hai bên và phía dưới mặt đất của đường sắt được quy định như sau:
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 1. Phạm vi bảo vệ trên không của đường sắt tính từ đỉnh ray trở lên theo phương thẳng đứng đối với đường khổ 1000 milimét theo cấp kỹ thuật là 5,30 mét;
 
 đối với đường khổ 1435 milimét là 6,55 mét. Khoảng cách giữa đường sắt với đường tải điện đi ngang qua phía trên đường sắt được thực hiện theo quy định của Luật điện lực.
@@ -683,8 +659,6 @@ _06/VBHN-VPQH · Chương II > Mục 2_
 
 Phạm vi bảo vệ hầm đường sắt bao gồm vùng đất, khoảng không xung quanh hầm, tính từ điểm ngoài cùng của thành hầm trở ra về các phía là 50 mét; trường hợp phạm vi bảo vệ hầm không bảo đảm được quy định này thì phải có giải pháp kỹ thuật bảo đảm an toàn công trình hầm được Bộ trưởng Bộ Giao thông vận tải phê duyệt.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 ##### Điều 30. Phạm vi bảo vệ ga đường sắt
 
 _06/VBHN-VPQH · Chương II > Mục 2_
@@ -723,8 +697,6 @@ c) Khi hoàn thành công trình hoặc kết thúc hoạt động phải dỡ b
 
 3. Chủ đầu tư công trình hoặc tổ chức, cá nhân tiến hành hoạt động trong phạm vi bảo vệ công trình đường sắt phải bồi thường thiệt hại do lỗi của mình gây ra cho công trình đường sắt và an toàn giao thông vận tải đường sắt theo quy định của pháp luật.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 ##### Điều 34. Xây dựng công trình, khai thác tài nguyên và hoạt động khác ở vùng lân cận phạm vi bảo vệ công trình đường sắt
 
 _06/VBHN-VPQH · Chương II > Mục 2_
@@ -759,8 +731,6 @@ _06/VBHN-VPQH · Chương II > Mục 2_
 
 2. Tổ chức, cá nhân sử dụng kết cấu hạ tầng đường sắt để hoạt động giao thông vận tải phải thực hiện đúng các quy định về bảo đảm an toàn kết cấu hạ tầng đường sắt.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 3. Ủy ban nhân dân các cấp nơi có đường sắt đi qua có trách nhiệm tổ chức tuyên truyền, giáo dục nhân dân bảo vệ kết cấu hạ tầng đường sắt; tổ chức phòng ngừa, ngăn chặn và xử lý kịp thời hành vi xâm phạm kết cấu hạ tầng đường sắt và an toàn giao thông vận tải đường sắt trên địa bàn.
 
 4. Tổ chức, cá nhân có trách nhiệm bảo vệ kết cấu hạ tầng đường sắt, tham gia ứng cứu khi công trình đường sắt bị hư hỏng. Khi phát hiện công trình đường sắt bị hư hỏng hoặc hành vi xâm phạm kết cấu hạ tầng đường sắt phải kịp thời báo cho Ủy ban nhân dân, doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt hoặc cơ quan công an nơi gần nhất. Người nhận được tin báo phải kịp thời thực hiện các biện pháp xử lý để bảo đảm an toàn giao thông vận tải đường sắt.
@@ -788,8 +758,6 @@ _06/VBHN-VPQH · Chương II > Mục 2_
 _06/VBHN-VPQH · Chương III_
 
 Phương tiện giao thông đường sắt khi lưu hành phải có đủ giấy chứng nhận đăng ký; giấy chứng nhận đăng kiểm về tiêu chuẩn chất lượng, an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 ##### Điều 39. Đăng ký phương tiện giao thông đường sắt
 
@@ -829,8 +797,6 @@ _06/VBHN-VPQH · Chương III_
 
 5. Cơ quan đăng kiểm phải tuân theo quy trình, tiêu chuẩn Việt Nam và tiêu chuẩn ngành khi thực hiện đăng kiểm. Người đứng đầu cơ quan đăng kiểm và người trực tiếp thực hiện việc đăng kiểm phải chịu trách nhiệm về kết quả đăng kiểm.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 6. Bộ trưởng Bộ Giao thông vận tải quy định tiêu chuẩn chất lượng, an toàn kỹ thuật và bảo vệ môi trường của phương tiện; quy định tiêu chuẩn, điều kiện cơ sở vật chất, kỹ thuật của cơ quan đăng kiểm và tổ chức thực hiện thống nhất việc đăng kiểm phương tiện giao thông đường sắt.
 
 ##### Điều 41. Thông tin, chỉ dẫn cần thiết trên phương tiện giao thông đường sắt
@@ -866,8 +832,6 @@ _06/VBHN-VPQH · Chương III_
 3. Trên toa xe khách phải có thiết bị chiếu sáng; thiết bị làm mát, thông gió;
 
 thiết bị phục vụ người khuyết tật; thiết bị vệ sinh, trừ toa xe trên đường sắt đô thị.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 ##### Điều 44. Phương tiện giao thông đường sắt bị tạm đình chỉ tham gia giao thông đường sắt
 
@@ -919,8 +883,6 @@ i) Nhân viên gác đường ngang, cầu chung.
 
 a) Có bằng, chứng chỉ chuyên môn phù hợp với chức danh do cơ sở đào tạo được Bộ Giao thông vận tải công nhận cấp;
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 b) Có giấy chứng nhận đủ tiêu chuẩn sức khỏe theo định kỳ do Bộ Y tế quy định;
 
 c) Đối với lái tàu, ngoài các điều kiện quy định tại khoản này còn phải có giấy phép lái tàu.
@@ -961,8 +923,6 @@ _06/VBHN-VPQH · Chương IV_
 
 2. Trong thời gian hành trình của tàu, trưởng tàu có quyền bắt giữ người có hành vi phạm tội quả tang; tạm giữ theo thủ tục hành chính người có hành vi vi phạm trật tự, an toàn trên tàu theo quy định của pháp luật và phải chuyển giao người đó cho trưởng ga hoặc cơ quan công an, chính quyền địa phương khi tàu dừng tại ga gần nhất.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 3. Trong trường hợp cấp thiết, trưởng tàu có quyền ra mệnh lệnh đối với hành khách để thực hiện các biện pháp bảo đảm an toàn cho tàu và phải báo cáo ngay với điều độ chạy tàu hoặc nhà ga gần nhất về tình trạng cấp thiết.
 
 4. Trưởng tàu có quyền từ chối không cho tàu chạy khi thấy chưa đủ điều kiện an toàn chạy tàu; từ chối tiếp nhận nhân viên không đủ trình độ chuyên môn, sức khỏe làm việc theo chức danh trên tàu; tạm đình chỉ công việc của nhân viên trên tàu vi phạm kỷ luật. Trưởng tàu có trách nhiệm báo cáo ngay với cấp có thẩm quyền để giải quyết khi thực hiện quyền từ chối quy định tại khoản này.
@@ -992,8 +952,6 @@ _06/VBHN-VPQH · Chương IV_
 5. Trong khi chạy tàu, lái tàu có trách nhiệm kiểm tra trạng thái kỹ thuật đầu máy và các vấn đề khác có liên quan đến an toàn đầu máy và an toàn chạy tàu theo quy định.
 
 6. Trong khi thực hiện nhiệm vụ, lái tàu và phụ lái tàu phải tỉnh táo theo dõi và thực hiện đúng chỉ dẫn của các biển báo, biển hiệu, mốc hiệu trên đường, quan sát tình hình cầu đường và biểu thị của tín hiệu.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 7. Trong quá trình chạy tàu, lái tàu phải kiểm tra tác dụng của phanh tự động theo quy trình, quy phạm, đặc biệt trong trường hợp khi tàu lên, xuống dốc cao và dài.
 
@@ -1030,8 +988,6 @@ _06/VBHN-VPQH · Chương IV_
 _06/VBHN-VPQH · Chương IV_
 
 1. Trưởng dồn là người chịu sự chỉ huy, điều hành của trực ban chạy tàu ga để tổ chức và thực hiện công tác dồn, ghép nối đầu máy, toa xe phục vụ cho công tác tổ chức chạy tàu, xếp, dỡ hàng hóa, vận tải hành khách của ga theo mệnh lệnh chỉ huy chạy tàu, quy trình, quy phạm, quy tắc quản lý kỹ thuật ga.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Nhân viên ghép nối đầu máy, toa xe là người chịu sự chỉ huy và điều hành trực tiếp của trưởng dồn để thực hiện công việc dồn, ghép nối đầu máy, toa xe theo quy trình, quy phạm, quy tắc quản lý kỹ thuật ga.
 
@@ -1070,8 +1026,6 @@ _06/VBHN-VPQH · Chương V_
 _06/VBHN-VPQH · Chương V_
 
 1. Nhà nước huy động các nguồn lực để phát triển đường sắt đô thị thành một trong những loại hình giao thông chủ yếu ở các đô thị lớn.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Ủy ban nhân dân cấp tỉnh đề xuất chủ trương đầu tư xây dựng, chính sách ưu đãi nhằm thu hút các nguồn lực để đầu tư xây dựng và khai thác đường sắt đô thị.
 
@@ -1113,8 +1067,6 @@ Khi xây dựng kết cấu hạ tầng đường sắt đô thị phải bảo 
 
 4. Bảo vệ môi trường, không phá vỡ cảnh quan đô thị.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 ##### Điều 59. Cầu, hầm, ga, bến đỗ của đường sắt đô thị
 
 _06/VBHN-VPQH · Chương V_
@@ -1155,8 +1107,6 @@ _06/VBHN-VPQH · Chương V_
 
 4. Doanh nghiệp kinh doanh vận tải đường sắt đô thị phải mua bảo hiểm trách nhiệm dân sự theo quy định của pháp luật về kinh doanh bảo hiểm.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 ### Chương VI. TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT VÀ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT
 
 #### Mục 1. TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT
@@ -1196,8 +1146,6 @@ _06/VBHN-VPQH · Chương VI > Mục 1_
 3. Trên tàu, trưởng tàu là người chỉ huy để bảo đảm chạy tàu an toàn.
 
 4. Trên đầu máy đơn, tàu đường sắt đô thị, lái tàu là người chỉ huy chạy tàu.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 ##### Điều 65. Tốc độ chạy tàu
 
@@ -1255,7 +1203,7 @@ _06/VBHN-VPQH · Chương VI > Mục 1_
 
 _06/VBHN-VPQH · Chương VI > Mục 1_
 
-Lái tàu phải dừng tàu khi thấy có tín hiệu dừng; khi phát hiện tình huống đe dọa đến an toàn chạy tàu hoặc nhận được tín hiệu dừng tàu khẩn cấp thì được CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016 phép dừng tàu hoặc lùi tàu khẩn cấp. Trường hợp dừng, lùi tàu khẩn cấp, trưởng tàu, lái tàu có trách nhiệm thông báo cho nhà ga theo quy định của quy trình chạy tàu.
+Lái tàu phải dừng tàu khi thấy có tín hiệu dừng; khi phát hiện tình huống đe dọa đến an toàn chạy tàu hoặc nhận được tín hiệu dừng tàu khẩn cấp thì được phép dừng tàu hoặc lùi tàu khẩn cấp. Trường hợp dừng, lùi tàu khẩn cấp, trưởng tàu, lái tàu có trách nhiệm thông báo cho nhà ga theo quy định của quy trình chạy tàu.
 
 ##### Điều 71. Giao thông tại đường ngang, cầu chung, trong hầm
 
@@ -1297,8 +1245,6 @@ b) Bảo đảm điều hành tập trung, thống nhất hoạt động giao th
 
 3. Hành vi vi phạm trật tự, an toàn giao thông vận tải đường sắt phải được phát hiện kịp thời, xử lý nghiêm minh, đúng pháp luật.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 4. Tổ chức, cá nhân tham gia hoạt động giao thông vận tải đường sắt, lực lượng bảo vệ đường sắt có trách nhiệm bảo đảm trật tự, an toàn giao thông vận tải đường sắt. Lực lượng công an và chính quyền địa phương các cấp nơi có nhà ga và tuyến đường sắt đi qua, trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm bảo đảm an ninh, trật tự, an toàn giao thông vận tải đường sắt.
 
 ##### Điều 74. Nội dung điều hành giao thông vận tải đường sắt
@@ -1327,7 +1273,7 @@ h) Phối hợp điều hành giao thông vận tải đường sắt với các
 
 2. Nguồn tài chính cho hoạt động điều hành giao thông vận tải đường sắt quốc gia, đường sắt đô thị bao gồm:
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016 a)2 (được bãi bỏ)
+a)2 (được bãi bỏ)
 
 b) Các nguồn thu khác theo quy định của pháp luật.
 
@@ -1360,8 +1306,6 @@ a) Nhu cầu của doanh nghiệp vận tải về thời gian vận tải, kh�
 b) Năng lực của kết cấu hạ tầng đường sắt và của phương tiện vận tải đường sắt;
 
 Điểm này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 23 của Luật phí và lệ phí số 97/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 c) Yêu cầu về thời gian cho việc bảo trì, sửa chữa kết cấu hạ tầng đường sắt;
 
@@ -1403,8 +1347,6 @@ _06/VBHN-VPQH · Chương VI > Mục 2_
 
 3. Tổ chức, cá nhân có hành vi gây sự cố cản trở, mất an toàn giao thông vận tải đường sắt phải bị xử lý và bồi thường thiệt hại theo quy định của pháp luật.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 ##### Điều 80. Trách nhiệm bảo vệ trật tự, an toàn trong hoạt động đường sắt của doanh nghiệp kinh doanh đường sắt
 
 _06/VBHN-VPQH · Chương VI > Mục 2_
@@ -1432,8 +1374,6 @@ Lực lượng công an trong phạm vi nhiệm vụ, quyền hạn của mình 
 _06/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức thực hiện quy định tại khoản 2 Điều 10 của Luật này để nâng cao ý thức của nhân dân trong việc bảo đảm an ninh, trật tự, an toàn giao thông đường sắt.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Ủy ban nhân dân các cấp nơi có ga đường sắt, tuyến đường sắt đi qua có trách nhiệm sau đây:
 
@@ -1473,7 +1413,7 @@ Trong kinh doanh đường sắt không được có các hành vi phân biệt 
 
 _06/VBHN-VPQH · Chương VII_
 
-1. Kinh doanh kết cấu hạ tầng đường sắt là hoạt động đầu tư, quản lý, bảo trì kết cấu hạ tầng đường sắt để bán, khoán, cho thuê hoặc thu phí sử dụng kết cấu hạ CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016 tầng đường sắt, cung ứng dịch vụ phục vụ giao thông vận tải đường sắt và các dịch vụ khác trên cơ sở khai thác năng lực kết cấu hạ tầng đường sắt do doanh nghiệp quản lý.
+1. Kinh doanh kết cấu hạ tầng đường sắt là hoạt động đầu tư, quản lý, bảo trì kết cấu hạ tầng đường sắt để bán, khoán, cho thuê hoặc thu phí sử dụng kết cấu hạ tầng đường sắt, cung ứng dịch vụ phục vụ giao thông vận tải đường sắt và các dịch vụ khác trên cơ sở khai thác năng lực kết cấu hạ tầng đường sắt do doanh nghiệp quản lý.
 
 2. Tổ chức, cá nhân sử dụng kết cấu hạ tầng đường sắt của Nhà nước hoặc của tổ chức, cá nhân khác để hoạt động kinh doanh phải trả tiền thuê hoặc phí sử dụng kết cấu hạ tầng đường sắt.
 
@@ -1515,8 +1455,6 @@ a) Kinh doanh kết cấu hạ tầng đường sắt theo nội dung giấy ch�
 
 b) Yêu cầu tổ chức, cá nhân có hoạt động liên quan đến kết cấu hạ tầng đường sắt trong phạm vi mình quản lý phải thực hiện đúng quy trình, quy phạm kỹ thuật về kết cấu hạ tầng đường sắt;
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 c) Được Nhà nước đặt hàng, giao kế hoạch đối với hoạt động quản lý, bảo trì kết cấu hạ tầng đường sắt do Nhà nước đầu tư trong phạm vi quản lý của mình;
 
 d) Tham gia đấu thầu, thực hiện đầu tư các dự án kết cấu hạ tầng đường sắt không do mình làm chủ đầu tư;
@@ -1550,8 +1488,6 @@ g) Thông báo kịp thời sự cố đe dọa an toàn chạy tàu và việc 
 h) Bồi thường thiệt hại do lỗi của mình gây ra theo quy định của pháp luật;
 
 i) Các nghĩa vụ khác theo quy định của pháp luật.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 ##### Điều 89. Kinh doanh vận tải đường sắt
 
@@ -1599,8 +1535,6 @@ c) Bảo đảm đủ điều kiện an toàn chạy tàu trong quá trình khai
 
 d) Phải thông báo kịp thời cho nhân viên điều hành giao thông vận tải đường sắt về việc tạm đình chỉ chạy tàu của doanh nghiệp;
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 đ) Chịu sự chỉ đạo, điều phối lực lượng của tổ chức điều hành giao thông vận tải đường sắt và của tổ chức phòng, chống thiên tai, xử lý tai nạn giao thông đường sắt theo quy định;
 
 e) Bồi thường thiệt hại do lỗi của mình gây ra theo quy định của pháp luật;
@@ -1627,7 +1561,7 @@ _06/VBHN-VPQH · Chương VII_
 
 2. Hóa đơn gửi hàng hóa là bộ phận của hợp đồng vận tải do doanh nghiệp kinh doanh vận tải đường sắt phát hành theo mẫu đã đăng ký với cơ quan quản lý nhà nước có thẩm quyền. Doanh nghiệp kinh doanh vận tải đường sắt có trách nhiệm lập hóa đơn và giao cho người thuê vận tải sau khi người thuê vận tải giao hàng hóa; có chữ ký của người thuê vận tải hoặc người được người thuê vận tải ủy quyền. Hóa đơn gửi hàng hóa là chứng từ giao nhận hàng hóa giữa doanh nghiệp kinh doanh vận tải đường sắt và người thuê vận tải, là chứng cứ để giải quyết tranh chấp.
 
-3. Hóa đơn gửi hàng hóa phải ghi rõ loại hàng hóa; ký hiệu, mã hiệu hàng hóa; số lượng, trọng lượng hàng hóa; nơi giao hàng hóa, nơi nhận hàng hóa, tên và địa chỉ của người gửi hàng, tên và địa chỉ của người nhận hàng; cước phí vận CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016 tải và các chi phí phát sinh; các chi tiết khác mà doanh nghiệp kinh doanh vận tải đường sắt và người thuê vận tải thỏa thuận ghi vào hóa đơn gửi hàng hóa;
+3. Hóa đơn gửi hàng hóa phải ghi rõ loại hàng hóa; ký hiệu, mã hiệu hàng hóa; số lượng, trọng lượng hàng hóa; nơi giao hàng hóa, nơi nhận hàng hóa, tên và địa chỉ của người gửi hàng, tên và địa chỉ của người nhận hàng; cước phí vận tải và các chi phí phát sinh; các chi tiết khác mà doanh nghiệp kinh doanh vận tải đường sắt và người thuê vận tải thỏa thuận ghi vào hóa đơn gửi hàng hóa;
 
 xác nhận của doanh nghiệp kinh doanh vận tải đường sắt về tình trạng hàng hóa nhận vận tải.
 
@@ -1675,8 +1609,6 @@ Dịch vụ hỗ trợ vận tải đường sắt bao gồm:
 
 5. Đại lý vận tải.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 6. Thuê, mua phương tiện, sửa chữa phương tiện.
 
 7. Các dịch vụ khác liên quan đến việc tổ chức và thực hiện chuyên chở hành khách, hành lý, bao gửi và hàng hóa bằng đường sắt.
@@ -1718,8 +1650,6 @@ h) Các nghĩa vụ quy định tại khoản 2 Điều 90 của Luật này.
 _06/VBHN-VPQH · Chương VII_
 
 1. Doanh nghiệp kinh doanh vận tải hành khách phải mua bảo hiểm cho hành khách; phí bảo hiểm được tính trong giá vé hành khách.
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 2. Vé hành khách, giấy tờ đi tàu là bằng chứng để chi trả tiền bảo hiểm khi xảy ra sự kiện bảo hiểm.
 
@@ -1767,8 +1697,6 @@ c) Yêu cầu người thuê vận tải thanh toán đủ cước phí vận t�
 
 d) Yêu cầu người thuê vận tải bồi thường thiệt hại do lỗi của người thuê vận tải gây ra;
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 đ) Yêu cầu giám định hàng hóa khi cần thiết;
 
 e) Lưu giữ hàng hóa trong trường hợp người thuê vận tải không thanh toán đủ cước phí vận tải và chi phí phát sinh theo thỏa thuận trong hợp đồng;
@@ -1808,8 +1736,6 @@ c) Được bồi thường thiệt hại khi hàng hóa bị mất mát, giảm
 2. Người thuê vận tải có các nghĩa vụ sau đây:
 
 a) Kê khai hàng hóa trung thực và chịu trách nhiệm về việc kê khai đó;
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 b) Trả tiền cước vận tải đúng thời hạn, hình thức thanh toán đã thỏa thuận trong hợp đồng;
 
@@ -1853,8 +1779,6 @@ _06/VBHN-VPQH · Chương VII_
 
 2. Thi hài, hài cốt chỉ được vận chuyển trên đường sắt khi có đủ giấy tờ theo quy định của pháp luật và phải làm thủ tục vận chuyển ít nhất hai mươi bốn giờ trước giờ tàu chạy. Thi hài phải đặt trong quan tài, hài cốt phải được đóng gói theo quy định của pháp luật về vệ sinh phòng dịch và bảo vệ môi trường.
 
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
-
 3. Thi hài, hài cốt phải được chuyển đi khỏi ga trong thời gian không quá hai giờ kể từ khi tàu đến ga đến, trường hợp vi phạm quy định này thì doanh nghiệp kinh doanh vận tải đường sắt có biện pháp xử lý kịp thời và có quyền yêu cầu chủ của thi hài, hài cốt thanh toán mọi chi phí phát sinh.
 
 ##### Điều 105. Vận tải hàng siêu trường, siêu trọng
@@ -1884,8 +1808,6 @@ Doanh nghiệp kinh doanh vận tải đường sắt được miễn trách nhi
 1. Do đặc tính tự nhiên hoặc khuyết tật vốn có của hàng hóa, hành lý ký gửi, bao gửi;
 
 2. Do bắt giữ hoặc quyết định cưỡng chế của cơ quan nhà nước có thẩm quyền đối với hàng hóa, hành lý ký gửi, bao gửi;
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 3. Do xảy ra sự kiện bất khả kháng theo quy định của pháp luật về dân sự;
 
@@ -1926,8 +1848,6 @@ _06/VBHN-VPQH · Chương VII_
 a) Ba mươi ngày, kể từ ngày xảy ra thiệt hại về tính mạng, sức khỏe của hành khách;
 
 b) Sáu mươi ngày đối với hàng hóa bị mất mát, hư hỏng, kể từ ngày hàng hóa được giao cho người nhận hoặc ngày mà lẽ ra phải được giao cho người nhận;
-
-CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
 
 c) Ba mươi ngày đối với hành lý ký gửi bao gửi bị mất mát, hư hỏng, kể từ ngày hành lý ký gửi, bao gửi được giao cho người nhận hoặc ngày mà lẽ ra phải được giao cho người nhận.
 
@@ -1971,7 +1891,7 @@ Chính phủ quy định cụ thể cơ quan có thẩm quyền quy định giá
 
 Điều 25. Quy định chi tiết
 
-Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 149 + 150/Ngày 02-02-2016
+Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.”
 
 ##### Điều 112. Quy định đối với tổ chức, cá nhân hoạt động đường sắt
 

@@ -93,7 +93,9 @@ fetched_at: 2026-12-13T06:05:56.501730767+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 13.08.2014 10:09:09 +07:00 CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT QUỐC TỊCH VIỆT NAM
 
@@ -133,7 +135,7 @@ Luật số 56/2014/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật quốc tịch Việt Nam số 24/2008/QH12.” CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật quốc tịch Việt Nam số 24/2008/QH12.”
 
 2. Người không quốc tịch là người không có quốc tịch Việt Nam và cũng không có quốc tịch nước ngoài.
 
@@ -183,8 +185,6 @@ _05/VBHN-VPQH · Chương I_
 
 Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam tạo điều kiện cho trẻ em sinh ra trên lãnh thổ Việt Nam đều có quốc tịch và những người không quốc tịch thường trú ở Việt Nam được nhập quốc tịch Việt Nam theo quy định của Luật này.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
-
 ##### Điều 9. Giữ quốc tịch khi kết hôn, ly hôn, hủy việc kết hôn trái pháp luật
 
 _05/VBHN-VPQH · Chương I_
@@ -230,8 +230,6 @@ _05/VBHN-VPQH · Chương II > Mục 1_
 1. Người có quốc tịch Việt Nam bao gồm người đang có quốc tịch Việt Nam cho đến ngày Luật này có hiệu lực và người có quốc tịch Việt Nam theo quy định của Luật này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 56/2014/QH13 sửa đổi, bổ sung một số điều của Luật quốc tịch Việt Nam, có hiệu lực kể từ ngày 26 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
 
 2. Người Việt Nam định cư ở nước ngoài mà chưa mất quốc tịch Việt Nam theo quy định của pháp luật Việt Nam trước ngày Luật này có hiệu lực thì vẫn còn quốc tịch Việt Nam.
 
@@ -285,8 +283,6 @@ Việt Nam
 
 1. Trẻ sơ sinh bị bỏ rơi, trẻ em được tìm thấy trên lãnh thổ Việt Nam mà không rõ cha mẹ là ai thì có quốc tịch Việt Nam.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
-
 2. Trẻ em quy định tại khoản 1 Điều này chưa đủ 15 tuổi không còn quốc tịch Việt Nam trong các trường hợp sau đây:
 
 a) Tìm thấy cha mẹ mà cha mẹ chỉ có quốc tịch nước ngoài;
@@ -335,8 +331,6 @@ _05/VBHN-VPQH · Chương II > Mục 2_
 
 a) Đơn xin nhập quốc tịch Việt Nam;
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
-
 b) Bản sao Giấy khai sinh, Hộ chiếu hoặc giấy tờ khác có giá trị thay thế;
 
 c) Bản khai lý lịch;
@@ -373,7 +367,7 @@ Trong thời hạn 10 ngày làm việc, kể từ ngày nhận được đề n
 
 3. Trong thời hạn 20 ngày, kể từ ngày nhận được đề xuất của Chủ tịch Ủy ban nhân dân cấp tỉnh, Bộ Tư pháp có trách nhiệm kiểm tra lại hồ sơ, nếu xét thấy có đủ điều kiện nhập quốc tịch Việt Nam thì gửi thông báo bằng văn bản cho người xin nhập quốc tịch Việt Nam để làm thủ tục xin thôi quốc tịch nước ngoài, trừ trường hợp người xin nhập quốc tịch Việt Nam xin giữ quốc tịch nước ngoài hoặc là người không quốc tịch. Trong thời hạn 10 ngày làm việc, kể từ ngày nhận được giấy cho thôi quốc tịch nước ngoài của người xin nhập quốc tịch Việt Nam, Bộ trưởng Bộ Tư pháp báo cáo Thủ tướng Chính phủ trình Chủ tịch nước xem xét, quyết định.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 Trường hợp người xin nhập quốc tịch Việt Nam xin giữ quốc tịch nước ngoài, người xin nhập quốc tịch Việt Nam là người không quốc tịch thì trong thời hạn 20 ngày, kể từ ngày nhận được đề xuất của Chủ tịch Ủy ban nhân dân cấp tỉnh, Bộ Tư pháp có trách nhiệm kiểm tra lại hồ sơ, nếu xét thấy người xin nhập quốc tịch Việt Nam có đủ điều kiện được nhập quốc tịch Việt Nam thì báo cáo Thủ tướng Chính phủ trình Chủ tịch nước xem xét, quyết định.
+Trường hợp người xin nhập quốc tịch Việt Nam xin giữ quốc tịch nước ngoài, người xin nhập quốc tịch Việt Nam là người không quốc tịch thì trong thời hạn 20 ngày, kể từ ngày nhận được đề xuất của Chủ tịch Ủy ban nhân dân cấp tỉnh, Bộ Tư pháp có trách nhiệm kiểm tra lại hồ sơ, nếu xét thấy người xin nhập quốc tịch Việt Nam có đủ điều kiện được nhập quốc tịch Việt Nam thì báo cáo Thủ tướng Chính phủ trình Chủ tịch nước xem xét, quyết định.
 
 4. Trong thời hạn 30 ngày, kể từ ngày nhận được đề nghị của Thủ tướng Chính phủ, Chủ tịch nước xem xét, quyết định.
 
@@ -408,8 +402,6 @@ e) Đã thôi quốc tịch Việt Nam để nhập quốc tịch nước ngoài
 3. Trường hợp người bị tước quốc tịch Việt Nam xin trở lại quốc tịch Việt Nam thì phải sau ít nhất 5 năm, kể từ ngày bị tước quốc tịch mới được xem xét cho trở lại quốc tịch Việt Nam.
 
 4. Người xin trở lại quốc tịch Việt Nam phải lấy lại tên gọi Việt Nam trước đây, tên gọi này phải được ghi rõ trong Quyết định cho trở lại quốc tịch Việt Nam.
-
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
 
 5. Người được trở lại quốc tịch Việt Nam thì phải thôi quốc tịch nước ngoài, trừ những người sau đây, trong trường hợp đặc biệt, nếu được Chủ tịch nước cho phép:
 
@@ -453,7 +445,7 @@ Trong thời hạn 20 ngày, kể từ ngày nhận được đề nghị của 
 
 Trong thời gian này, Sở Tư pháp phải tiến hành thẩm tra giấy tờ trong hồ sơ xin trở lại quốc tịch Việt Nam.Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được kết quả xác minh, Sở Tư pháp có trách nhiệm hoàn tất hồ sơ trình Chủ tịch Ủy ban nhân dân cấp tỉnh.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được đề nghị của Sở Tư pháp, Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm xem xét, kết luận và đề xuất ý kiến gửi Bộ Tư pháp.
+Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được đề nghị của Sở Tư pháp, Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm xem xét, kết luận và đề xuất ý kiến gửi Bộ Tư pháp.
 
 3. Trong thời hạn 20 ngày, kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm thẩm tra và chuyển hồ sơ kèm theo ý kiến đề xuất về việc xin trở lại quốc tịch Việt Nam về Bộ Ngoại giao để chuyển đến Bộ Tư pháp.
 
@@ -479,7 +471,7 @@ _05/VBHN-VPQH · Chương III > Mục 1_
 
 2. Bị tước quốc tịch Việt Nam.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 3.3 (được bãi bỏ)
+3.3 (được bãi bỏ)
 
 4. Theo quy định tại khoản 2 Điều 18 và Điều 35 của Luật này.
 
@@ -527,8 +519,6 @@ d) Phiếu lý lịch tư pháp do cơ quan có thẩm quyền của Việt Nam 
 
 Khoản này được bãi bỏ theo quy định tại khoản 2 Điều 1 của Luật số 56/2014/QH13 sửa đổi, bổ sung một số điều của Luật quốc tịch Việt Nam, có hiệu lực kể từ ngày 26 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
-
 đ) Giấy tờ xác nhận về việc người đó đang làm thủ tục nhập quốc tịch nước ngoài, trừ trường hợp pháp luật nước đó không quy định về việc cấp giấy này;
 
 e) Giấy xác nhận không nợ thuế do Cục thuế nơi người xin thôi quốc tịch Việt Nam cư trú cấp;
@@ -557,7 +547,7 @@ Trong thời gian này, Sở Tư pháp phải tiến hành thẩm tra giấy t�
 
 Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được kết quả xác minh, Sở Tư pháp có trách nhiệm hoàn tất hồ sơ trình Chủ tịch Ủy ban nhân dân cấp tỉnh.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được đề nghị của Sở Tư pháp, Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm xem xét, kết luận và đề xuất ý kiến gửi Bộ Tư pháp.
+Trong thời hạn 5 ngày làm việc, kể từ ngày nhận được đề nghị của Sở Tư pháp, Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm xem xét, kết luận và đề xuất ý kiến gửi Bộ Tư pháp.
 
 4. Trong thời hạn 20 ngày, kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm thẩm tra và chuyển hồ sơ kèm theo ý kiến đề xuất về việc xin thôi quốc tịch Việt Nam về Bộ Ngoại giao để chuyển đến Bộ Tư pháp.
 
@@ -595,7 +585,7 @@ _05/VBHN-VPQH · Chương III > Mục 3_
 
 _05/VBHN-VPQH · Chương III > Mục 3_
 
-1. Trong thời hạn 15 ngày, kể từ ngày phát hiện hoặc nhận được đơn, thư tố cáo về hành vi quy định tại khoản 1 Điều 31 của Luật này, Ủy ban nhân dân cấp tỉnh, CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm xác minh, nếu có đầy đủ căn cứ thì lập hồ sơ kiến nghị Chủ tịch nước tước quốc tịch Việt Nam của người có hành vi đó.
+1. Trong thời hạn 15 ngày, kể từ ngày phát hiện hoặc nhận được đơn, thư tố cáo về hành vi quy định tại khoản 1 Điều 31 của Luật này, Ủy ban nhân dân cấp tỉnh, cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm xác minh, nếu có đầy đủ căn cứ thì lập hồ sơ kiến nghị Chủ tịch nước tước quốc tịch Việt Nam của người có hành vi đó.
 
 Tòa án đã xét xử đối với bị cáo có hành vi quy định tại khoản 1 Điều 31 của Luật này lập hồ sơ kiến nghị Chủ tịch nước tước quốc tịch Việt Nam của người có hành vi đó.
 
@@ -627,7 +617,7 @@ Chính phủ quy định cụ thể các giấy tờ trong hồ sơ kiến ngh�
 
 2. Hồ sơ kiến nghị về việc hủy bỏ Quyết định cho nhập quốc tịch Việt Nam được gửi đến Bộ Tư pháp.
 
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 Trong thời hạn 15 ngày, kể từ ngày nhận được hồ sơ kiến nghị của Ủy ban nhân dân cấp tỉnh hoặc của Tòa án, Bộ Tư pháp có trách nhiệm thẩm tra hồ sơ kiến nghị hủy bỏ Quyết định cho nhập quốc tịch Việt Nam và báo cáo Thủ tướng Chính phủ trình Chủ tịch nước xem xét, quyết định.
+Trong thời hạn 15 ngày, kể từ ngày nhận được hồ sơ kiến nghị của Ủy ban nhân dân cấp tỉnh hoặc của Tòa án, Bộ Tư pháp có trách nhiệm thẩm tra hồ sơ kiến nghị hủy bỏ Quyết định cho nhập quốc tịch Việt Nam và báo cáo Thủ tướng Chính phủ trình Chủ tịch nước xem xét, quyết định.
 
 3. Trong thời hạn 20 ngày, kể từ ngày nhận được đề nghị của Thủ tướng Chính phủ, Chủ tịch nước xem xét, quyết định.
 
@@ -662,8 +652,6 @@ _05/VBHN-VPQH · Chương IV_
 3. Trẻ em là người nước ngoài được cha mẹ mà một người là công dân Việt Nam, còn người kia là người nước ngoài nhận làm con nuôi thì được nhập quốc tịch Việt Nam theo đơn xin nhập quốc tịch Việt Nam của cha mẹ nuôi và được miễn các điều kiện quy định tại khoản 1 Điều 19 của Luật này.
 
 4. Sự thay đổi quốc tịch của con nuôi từ đủ 15 tuổi đến chưa đủ 18 tuổi phải được sự đồng ý bằng văn bản của người đó.
-
-CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014
 
 ### Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH
 
@@ -703,7 +691,7 @@ _05/VBHN-VPQH · Chương V_
 
 4. Ủy ban nhân dân cấp tỉnh có trách nhiệm xem xét và đề xuất ý kiến về các trường hợp xin nhập quốc tịch Việt Nam, xin trở lại quốc tịch Việt Nam, xin thôi quốc tịch Việt Nam, tước quốc tịch Việt Nam và hủy bỏ Quyết định cho nhập quốc tịch Việt Nam theo quy định của Luật này; hàng năm, thống kê các việc đã giải quyết về quốc tịch Việt Nam để báo cáo với Bộ Tư pháp.
 
-5. Cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm xem xét và đề xuất ý kiến về các trường hợp xin trở lại quốc tịch Việt Nam, xin thôi quốc tịch Việt Nam, CÔNG BÁO/Số 729 + 730/Ngày 02-8-2014 tước quốc tịch Việt Nam; hàng năm, thống kê các việc đã giải quyết về quốc tịch Việt Nam để báo cáo với Bộ Ngoại giao và Bộ Tư pháp.
+5. Cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm xem xét và đề xuất ý kiến về các trường hợp xin trở lại quốc tịch Việt Nam, xin thôi quốc tịch Việt Nam, tước quốc tịch Việt Nam; hàng năm, thống kê các việc đã giải quyết về quốc tịch Việt Nam để báo cáo với Bộ Ngoại giao và Bộ Tư pháp.
 
 ##### Điều 41. Thông báo và đăng tải kết quả giải quyết các việc về quốc tịch
 

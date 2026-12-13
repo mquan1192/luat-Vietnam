@@ -27,11 +27,19 @@
     },
     {
       "name": "2014_409 + 410-22_2014_TT-BTC.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxykD_gtUEdiKoTBA199HI8lQN9izQYyY1yRTRCxA25mlYN91_sut_-jNPMyoejjY&file_name=2014_409+%2b+410-22_2014_TT-BTC.pdf"
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxykD_gtUEdiKoTBA199HI8lQN9izQYyY1yRTRCxA25mlYN91_sut_-jNPMyoejjY&file_name=2014_409+%2b+410-22_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8109/2014_409---410-22_2014_TT-BTC.pdf",
+      "sha256": "9562e7bcf027737070cdf0914d9d5063e86602580d6c3855914b10612b108339",
+      "bytes": 1333269,
+      "content_type": "application/octet-stream"
     },
     {
       "name": "2014_411 + 412-22_2014_TT-BTC.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI6XeG0yCp_hb3HDw3afcI-3l14bVtkSyXMaV9fHCDwwgcPVwj93JAPBj_H8n5Qzd&file_name=2014_411+%2b+412-22_2014_TT-BTC.pdf"
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI6XeG0yCp_hb3HDw3afcI-3l14bVtkSyXMaV9fHCDwwgcPVwj93JAPBj_H8n5Qzd&file_name=2014_411+%2b+412-22_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8109/2014_411---412-22_2014_TT-BTC.pdf",
+      "sha256": "28bc47eab6597495c6f8484ffcc0b446e83e0b5ab3e3fabed9c8aa967a7e4bf2",
+      "bytes": 19291081,
+      "content_type": "application/octet-stream"
     }
   ]
 }

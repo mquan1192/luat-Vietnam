@@ -155,6 +155,99 @@ fetched_at: 2026-12-13T05:55:29.744016960+00:00
   - Điều 94. Cơ sở dữ liệu quốc gia về biến đổi khí hậu
   - Điều 95. Báo cáo quốc gia ứng phó với biến đổi khí hậu
   - Điều 96. Thực hiện cam kết quốc tế về biến đổi khí hậu và bảo vệ tầng ô-dôn
+- **Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG**
+  - Điều 97. Hệ thống quy chuẩn kỹ thuật môi trường
+  - Điều 98. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh; quy chuẩn kỹ thuật môi trường về giới hạn các chất ô nhiễm khó phân hủy trong nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị
+  - Điều 99. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất
+  - Điều 100. Yêu cầu đối với quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh
+  - Điều 101. Yêu cầu đối với quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất
+  - Điều 102. Xây dựng, thẩm định, ban hành quy chuẩn kỹ thuật môi trường
+  - Điều 103. Tiêu chuẩn môi trường
+  - Điều 104. Xây dựng, thẩm định và công bố tiêu chuẩn môi trường
+  - Điều 105. Áp dụng kỹ thuật hiện có tốt nhất
+- **Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG**
+- **Mục 1. QUAN TRẮC MÔI TRƯỜNG**
+  - Điều 106. Quy định chung về quan trắc môi trường
+  - Điều 107. Hệ thống quan trắc môi trường
+  - Điều 108. Đối tượng quan trắc môi trường
+  - Điều 109. Trách nhiệm quan trắc môi trường
+  - Điều 110. Điều kiện hoạt động quan trắc môi trường
+  - Điều 111. Quan trắc nước thải
+  - Điều 112. Quan trắc bụi, khí thải công nghiệp
+  - Điều 113. Quản lý số liệu quan trắc môi trường
+- **Mục 2. HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU VỀ MÔI TRƯỜNG**
+  - Điều 114. Thông tin về môi trường
+  - Điều 115. Hệ thống thông tin, cơ sở dữ liệu môi trường
+  - Điều 116. Dịch vụ công trực tuyến về môi trường
+- **Mục 3. BÁO CÁO MÔI TRƯỜNG**
+  - Điều 117. Chỉ tiêu thống kê về môi trường
+  - Điều 118. Báo cáo công tác bảo vệ môi trường
+  - Điều 119. Báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ
+  - Điều 120. Báo cáo hiện trạng môi trường
+- **Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
+- **Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG**
+  - Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
+  - Điều 122. Trách nhiệm phòng ngừa sự cố môi trường
+  - Điều 123. Phân cấp sự cố môi trường và các giai đoạn ứng phó sự cố môi trường
+  - Điều 124. Chuẩn bị ứng phó sự cố môi trường
+  - Điều 125. Tổ chức ứng phó sự cố môi trường
+  - Điều 126. Phục hồi môi trường sau sự cố môi trường
+  - Điều 127. Trách nhiệm về phòng ngừa, ứng phó sự cố môi trường của Bộ, cơ quan ngang Bộ và cơ quan chuyên môn các cấp
+  - Điều 128. Tài chính cho ứng phó sự cố môi trường
+  - Điều 129. Công khai thông tin và sự tham gia của cộng đồng dân cư trong phòng ngừa, ứng phó sự cố môi trường
+- **Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
+  - Điều 130. Thiệt hại do ô nhiễm, suy thoái môi trường và nguyên tắc xác định trách nhiệm bồi thường thiệt hại về môi trường
+  - Điều 131. Trách nhiệm yêu cầu bồi thường thiệt hại và xác định thiệt hại về môi trường
+  - Điều 132. Xác định thiệt hại do ô nhiễm, suy thoái môi trường
+  - Điều 133. Giải quyết bồi thường thiệt hại về môi trường
+  - Điều 134. Chi phí bồi thường thiệt hại về môi trường
+  - Điều 135. Giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường
+- **Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC BẢO VỆ MÔI TRƯỜNG**
+- **Mục 1. CÔNG CỤ KINH TẾ CHO BẢO VỆ MÔI TRƯỜNG**
+  - Điều 136. Chính sách thuế, phí về bảo vệ môi trường
+  - Điều 137. Ký quỹ bảo vệ môi trường
+  - Điều 138. Chi trả dịch vụ hệ sinh thái tự nhiên
+  - Điều 139. Tổ chức và phát triển thị trường các-bon
+  - Điều 140. Bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường
+- **Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ VÀ PHÁT TRIỂN KINH TẾ MÔI TRƯỜNG**
+  - Điều 141. Ưu đãi, hỗ trợ về bảo vệ môi trường
+  - Điều 142. Kinh tế tuần hoàn
+  - Điều 143. Phát triển ngành công nghiệp môi trường
+  - Điều 144. Phát triển dịch vụ môi trường
+  - Điều 145. Sản phẩm, dịch vụ thân thiện môi trường
+  - Điều 146. Mua sắm xanh
+  - Điều 147. Khai thác, sử dụng và phát triển vốn tự nhiên
+- **Mục 3. NGUỒN LỰC VỀ BẢO VỆ MÔI TRƯỜNG**
+  - Điều 148. Nguồn lực cho bảo vệ môi trường
+  - Điều 149. Tín dụng xanh
+  - Điều 150. Trái phiếu xanh
+  - Điều 151. Quỹ bảo vệ môi trường
+  - Điều 152. Nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ về bảo vệ môi trường
+- **Mục 4. GIÁO DỤC VÀ TRUYỀN THÔNG VỀ BẢO VỆ MÔI TRƯỜNG**
+  - Điều 153. Giáo dục, đào tạo và bồi dưỡng về bảo vệ môi trường
+  - Điều 154. Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường
+- **Chương XII. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ BẢO VỆ MÔI TRƯỜNG**
+  - Điều 155. Nguyên tắc hội nhập và hợp tác quốc tế về bảo vệ môi trường
+  - Điều 156. Trách nhiệm trong hội nhập và hợp tác quốc tế về bảo vệ môi trường
+- **Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI, TỔ CHỨC CHÍNH TRỊ XÃ HỘI - NGHỀ NGHIỆP, TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VÀ CỘNG ĐỒNG DÂN CƯ TRONG BẢO VỆ MÔI TRƯỜNG**
+  - Điều 157. Trách nhiệm và quyền hạn của Mặt trận Tổ quốc Việt Nam
+  - Điều 158. Trách nhiệm và quyền hạn của tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp
+  - Điều 159. Quyền và nghĩa vụ của cộng đồng dân cư
+- **Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM, TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ MÔI TRƯỜNG**
+  - Điều 160. Kiểm tra, thanh tra về bảo vệ môi trường, kiểm toán trong lĩnh vực môi trường
+  - Điều 161. Xử lý vi phạm
+  - Điều 162. Tranh chấp về môi trường
+  - Điều 163. Khiếu nại, tố cáo về môi trường
+- **Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ MÔI TRƯỜNG**
+  - Điều 164. Nội dung quản lý nhà nước về bảo vệ môi trường
+  - Điều 165. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Chính phủ
+  - Điều 166. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Bộ Tài nguyên và Môi trường
+  - Điều 167. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Bộ, cơ quan ngang Bộ
+  - Điều 168. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Ủy ban nhân dân các cấp
+- **Chương XVI. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 169. Sửa đổi, bổ sung một số luật có liên quan đến bảo vệ môi trường
+  - Điều 170. Hiệu lực thi hành
+  - Điều 171. Điều khoản chuyển tiếp
 
 ## Toàn văn
 
@@ -2692,4 +2785,1721 @@ c) Xây dựng cơ chế, chính sách huy động và quản lý nguồn lực 
 
 2. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm tham gia triển khai thực hiện cam kết quốc tế về biến đổi khí hậu và bảo vệ tầng ô-dôn theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; báo cáo kết quả thực hiện gửi Bộ Tài nguyên và Môi trường tổng hợp, báo cáo theo quy định.
 
-(Xem tiếp Công báo số 493 + 494)
+### Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG
+
+##### Điều 97. Hệ thống quy chuẩn kỹ thuật môi trường
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh bao gồm:
+
+a) Nhóm quy chuẩn kỹ thuật môi trường về chất lượng đất, trầm tích;
+
+b) Nhóm quy chuẩn kỹ thuật môi trường về chất lượng nước mặt, nước dưới đất và nước biển;
+
+c) Nhóm quy chuẩn kỹ thuật môi trường về chất lượng không khí;
+
+d) Nhóm quy chuẩn kỹ thuật môi trường về ánh sáng, bức xạ;
+
+đ) Nhóm quy chuẩn kỹ thuật môi trường về tiếng ồn, độ rung.
+
+2. Quy chuẩn kỹ thuật môi trường về chất thải bao gồm:
+
+a) Nhóm quy chuẩn kỹ thuật môi trường về nước thải;
+
+b) Nhóm quy chuẩn kỹ thuật môi trường về khí thải của hoạt động sản xuất, kinh doanh, dịch vụ và khí thải của phương tiện giao thông vận tải.
+
+3. Quy chuẩn kỹ thuật môi trường về quản lý chất thải bao gồm:
+
+a) Nhóm quy chuẩn kỹ thuật môi trường về chất thải nguy hại;
+
+b) Nhóm quy chuẩn kỹ thuật môi trường về bãi chôn lấp chất thải rắn;
+
+c) Nhóm quy chuẩn kỹ thuật môi trường về công trình, thiết bị xử lý nước thải tại chỗ;
+
+d) Nhóm quy chuẩn kỹ thuật môi trường về lò đốt chất thải;
+
+đ) Nhóm quy chuẩn kỹ thuật môi trường về đồng xử lý chất thải;
+
+e) Nhóm quy chuẩn kỹ thuật môi trường khác về thiết bị xử lý, tái chế chất thải.
+
+4. Quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất.
+
+5. Quy chuẩn kỹ thuật môi trường về giới hạn các chất ô nhiễm khó phân hủy trong nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị.
+
+6. Quy chuẩn kỹ thuật môi trường khác theo yêu cầu về bảo vệ môi trường.
+
+##### Điều 98. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh; quy chuẩn kỹ thuật môi trường về giới hạn các chất ô nhiễm khó phân hủy trong nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Việc xây dựng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh phải bảo đảm các nguyên tắc sau đây:
+
+a) Đáp ứng mục tiêu bảo vệ, cải thiện chất lượng môi trường sống nhằm bảo đảm sức khỏe của con người, phát triển của các loài sinh vật và phát triển bền vững các hệ sinh thái; phục vụ hoạt động quy hoạch, phân vùng môi trường, đánh giá chất lượng môi trường;
+
+b) Bảo đảm tương đương với các quốc gia phát triển và phù hợp với điều kiện tự nhiên, kinh tế - xã hội của đất nước và từng vùng.
+
+2. Việc áp dụng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh phải bảo đảm các nguyên tắc sau đây:
+
+a) Làm căn cứ để phân loại, đánh giá chất lượng môi trường tại một vị trí hoặc một khu vực;
+
+b) Làm căn cứ để thực hiện phân vùng môi trường phù hợp với mục đích quản lý và sử dụng;
+
+c) Làm căn cứ để xây dựng kế hoạch quản lý chất lượng môi trường, xem xét, cấp phép môi trường cho đối tượng có hoạt động xả thải vào môi trường, bảo đảm việc xả thải phù hợp với mục đích quản lý chất lượng môi trường tại khu vực đã được quy hoạch, phân vùng hoặc phân loại.
+
+3. Quy chuẩn kỹ thuật môi trường về giới hạn các chất ô nhiễm khó phân hủy trong nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị phải bảo đảm mục tiêu bảo vệ sức khỏe con người, ngăn ngừa ô nhiễm môi trường theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+##### Điều 99. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Việc xây dựng quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất phải bảo đảm các nguyên tắc sau đây:
+
+a) Quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải phải phù hợp với trình độ kỹ thuật, công nghệ, mức độ phát triển kinh tế - xã hội của đất nước trong từng thời kỳ; hài hòa với quy định của các quốc gia trong khu vực và trên thế giới; khuyến khích cơ sở sản xuất, kinh doanh, dịch vụ chuyển đổi và áp dụng công nghệ mới, kỹ thuật hiện có tốt nhất, công nghệ sạch, công nghệ thân thiện môi trường;
+
+b) Quy chuẩn kỹ thuật môi trường về chất thải phải phù hợp với vùng, khu vực môi trường tiếp nhận; được xây dựng căn cứ vào quy hoạch, phân vùng môi trường; duy trì mục đích quản lý chất lượng môi trường và cải thiện chất lượng môi trường;
+
+c) Quy chuẩn kỹ thuật môi trường về quản lý chất thải phải phù hợp với mục đích, yêu cầu trong thu gom, lưu giữ, xử lý của từng loại chất thải;
+
+d) Quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất phải bảo đảm phòng ngừa từ xa và ngăn chặn việc lợi dụng để đưa chất thải vào Việt Nam;
+
+đ) Quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất phải được rà soát, cập nhật, điều chỉnh định kỳ 05 năm một lần hoặc khi cần thiết, theo hướng nghiêm ngặt hơn trong trường hợp chất lượng môi trường không bảo đảm duy trì mục đích quản lý chất lượng môi trường;
+
+e) Quy chuẩn kỹ thuật môi trường địa phương về chất thải, quản lý chất thải phải được xây dựng theo hướng nghiêm ngặt hơn so với quy chuẩn kỹ thuật môi trường quốc gia.
+
+2. Việc áp dụng quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải phải bảo đảm các nguyên tắc sau đây:
+
+a) Quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải phải được áp dụng để kiểm soát các chất ô nhiễm phát sinh từ cơ sở sản xuất, kinh doanh, dịch vụ; bảo đảm không gây ô nhiễm môi trường;
+
+b) Quy chuẩn kỹ thuật môi trường về chất thải phải được áp dụng theo mục đích quản lý chất lượng môi trường của vùng, khu vực môi trường tiếp nhận và quy mô, lưu lượng thải;
+
+c) Dự án đầu tư mới, dự án đầu tư mở rộng phải đáp ứng yêu cầu mới nhất quy định trong quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải;
+
+d) Cơ sở sản xuất, kinh doanh, dịch vụ đang hoạt động phải có kế hoạch thực hiện lộ trình áp dụng của quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải hoặc kế hoạch di dời nếu không đáp ứng được yêu cầu;
+
+đ) Trường hợp chưa có quy chuẩn kỹ thuật môi trường quốc gia liên quan đến công nghệ, thiết bị có phát sinh chất thải, thông số về chất lượng môi trường hoặc chất ô nhiễm có trong chất thải thì áp dụng tiêu chuẩn quốc gia về bảo vệ môi trường của một trong các nước thuộc Nhóm các nước công nghiệp phát triển.
+
+3. Việc áp dụng quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất phải bảo đảm các nguyên tắc sau đây:
+
+a) Quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất là một trong các căn cứ để thông quan lô hàng phế liệu nhập khẩu. Trường hợp không đáp ứng yêu cầu, phải tái xuất theo quy định của pháp luật;
+
+b) Quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất được áp dụng đối với từng lô hàng phế liệu nhập khẩu đăng ký kiểm tra, trừ trường hợp được miễn kiểm tra theo quy định của pháp luật.
+
+##### Điều 100. Yêu cầu đối với quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh phải quy định mức giá trị giới hạn cho phép của các thông số môi trường phù hợp với mục đích sử dụng của thành phần môi trường tương ứng, bao gồm:
+
+a) Giá trị tối thiểu của các thông số môi trường bảo đảm sự sống và phát triển bình thường của con người, sinh vật;
+
+b) Giá trị tối đa cho phép của các thông số môi trường trong thành phần môi trường bảo đảm không gây tác động xấu đến sự sống và phát triển bình thường của con người, sinh vật.
+
+2. Quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh phải chỉ dẫn phương pháp chuẩn về đo đạc, lấy mẫu, phân tích để xác định thông số môi trường.
+
+##### Điều 101. Yêu cầu đối với quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Quy chuẩn kỹ thuật môi trường về chất thải phải quy định mức giá trị giới hạn cho phép của các chất ô nhiễm có trong chất thải. Giá trị giới hạn cho phép của các chất ô nhiễm có trong chất thải phải được xác định căn cứ vào tính chất độc hại của chất ô nhiễm, quy mô xả thải, phân vùng môi trường.
+
+2. Quy chuẩn kỹ thuật môi trường về quản lý chất thải phải quy định các yêu cầu kỹ thuật và quản lý trong thu gom, lưu giữ, xử lý bảo đảm không gây ô nhiễm môi trường.
+
+3. Quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất phải quy định yêu cầu kỹ thuật, quản lý và tỷ lệ tạp chất tối đa được phép có trong lô hàng phế liệu nhập khẩu.
+
+4. Quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải phải có quy định về lộ trình áp dụng phù hợp.
+
+5. Quy chuẩn kỹ thuật môi trường quy định tại Điều này phải có chỉ dẫn phương pháp chuẩn về lấy mẫu, đo đạc và phân tích để xác định các chỉ tiêu, thông số kỹ thuật.
+
+##### Điều 102. Xây dựng, thẩm định, ban hành quy chuẩn kỹ thuật môi trường
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Thẩm quyền, trình tự, thủ tục xây dựng, ban hành quy chuẩn kỹ thuật môi trường quốc gia, quy chuẩn kỹ thuật môi trường địa phương thực hiện theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+
+2. Bộ Tài nguyên và Môi trường có trách nhiệm sau đây:
+
+a) Xây dựng và ban hành quy chuẩn kỹ thuật môi trường quốc gia;
+
+b) Chủ trì, phối hợp với Bộ Giao thông vận tải trình Thủ tướng Chính phủ ban hành lộ trình áp dụng tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về khí thải của phương tiện giao thông cơ giới đường bộ lưu hành ở Việt Nam.
+
+3. Bộ, cơ quan ngang Bộ ban hành tiêu chuẩn, quy chuẩn kỹ thuật hoặc hướng dẫn kỹ thuật về tái sử dụng, tái chế và sử dụng chất thải làm nguyên liệu, vật liệu cho hoạt động sản xuất, kinh doanh, dịch vụ thuộc phạm vi quản lý sau khi có ý kiến của Bộ Tài nguyên và Môi trường.
+
+4. Bộ Khoa học và Công nghệ tổ chức thẩm định các quy chuẩn kỹ thuật môi trường theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+
+5. Trường hợp chất lượng môi trường xung quanh không bảo đảm duy trì mục tiêu bảo vệ chất lượng môi trường, Ủy ban nhân dân cấp tỉnh có trách nhiệm ban hành quy chuẩn kỹ thuật môi trường về chất thải của địa phương trong thời hạn tối đa là 02 năm kể từ ngày ban hành quy chuẩn kỹ thuật môi trường quốc gia.
+
+##### Điều 103. Tiêu chuẩn môi trường
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Tiêu chuẩn môi trường gồm tiêu chuẩn chất lượng môi trường xung quanh, tiêu chuẩn môi trường đối với quản lý chất thải và các tiêu chuẩn môi trường khác.
+
+2. Toàn bộ hoặc một phần tiêu chuẩn môi trường trở thành bắt buộc áp dụng khi được viện dẫn trong văn bản quy phạm pháp luật, quy chuẩn kỹ thuật môi trường.
+
+3. Tiêu chuẩn môi trường cơ sở áp dụng trong phạm vi quản lý của tổ chức công bố tiêu chuẩn.
+
+##### Điều 104. Xây dựng, thẩm định và công bố tiêu chuẩn môi trường
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Thẩm quyền, trình tự, thủ tục xây dựng, thẩm định tiêu chuẩn môi trường thực hiện theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+
+2. Bộ Tài nguyên và Môi trường tổ chức xây dựng và đề nghị thẩm định tiêu chuẩn quốc gia về môi trường.
+
+3. Bộ Khoa học và Công nghệ tổ chức thẩm định và công bố tiêu chuẩn quốc gia về môi trường.
+
+4. Cơ quan, tổ chức xây dựng và công bố tiêu chuẩn cơ sở về môi trường theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+
+##### Điều 105. Áp dụng kỹ thuật hiện có tốt nhất
+
+_21/VBHN-VPQH · Chương VIII_
+
+1. Chủ dự án đầu tư, cơ sở thuộc loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường có trách nhiệm nghiên cứu, áp dụng kỹ thuật hiện có tốt nhất theo lộ trình do Chính phủ quy định; cung cấp thông tin theo yêu cầu để phục vụ xây dựng hướng dẫn kỹ thuật áp dụng kỹ thuật hiện có tốt nhất.
+
+2. Tiêu chí xác định kỹ thuật hiện có tốt nhất bao gồm:
+
+a) Khả năng giảm lượng chất ô nhiễm;
+
+b) Khả năng tăng lượng chất thải có thể tái chế;
+
+c) Chi phí cho việc áp dụng và vận hành kỹ thuật hiện có tốt nhất;
+
+d) Khả năng tiết kiệm năng lượng;
+
+đ) Tính chủ động trong phòng ngừa, kiểm soát ô nhiễm.
+
+3. Bộ Tài nguyên và Môi trường chủ trì, phối hợp với Bộ Khoa học và Công nghệ và các Bộ, cơ quan ngang Bộ có liên quan xây dựng, ban hành hướng dẫn kỹ thuật về áp dụng kỹ thuật hiện có tốt nhất hoặc xem xét công nhận kỹ thuật hiện có tốt nhất đã được áp dụng tại Nhóm các nước công nghiệp phát triển được phép áp dụng tại Việt Nam; rà soát, cập nhật, bổ sung danh mục kỹ thuật hiện có tốt nhất bảo đảm sự phù hợp với thực tế và mức độ phát triển của khoa học và công nghệ; hướng dẫn áp dụng kỹ thuật hiện có tốt nhất đối với từng loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường.
+
+### Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
+
+#### Mục 1. QUAN TRẮC MÔI TRƯỜNG
+
+##### Điều 106. Quy định chung về quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Quan trắc môi trường bao gồm quan trắc chất thải và quan trắc môi trường, được thực hiện thông qua quan trắc tự động, liên tục, quan trắc định kỳ, quan trắc theo yêu cầu của cơ quan nhà nước có thẩm quyền.
+
+2. Dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp có phát sinh chất thải ra môi trường phải thực hiện quan trắc theo quy định tại Điều 111 và Điều 112 của Luật này, bảo đảm tuân thủ quy chuẩn kỹ thuật môi trường.
+
+3. Khuyến khích tổ chức, cá nhân tham gia quan trắc môi trường và công bố thông tin về chất lượng môi trường cho cộng đồng theo quy định của pháp luật. Tổ chức, cá nhân quan trắc môi trường và công bố thông tin về chất lượng môi trường cho cộng đồng chịu trách nhiệm trước pháp luật về tính chính xác của thông tin.
+
+4. Hoạt động quan trắc môi trường phải bảo đảm chất lượng và kiểm soát chất lượng, cung cấp kết quả quan trắc chính xác, tin cậy.
+
+5. Phương tiện, thiết bị quan trắc môi trường phải được kiểm định, hiệu chuẩn theo quy định của pháp luật về đo lường.
+
+##### Điều 107. Hệ thống quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Hệ thống quan trắc môi trường bao gồm:
+
+a) Quan trắc môi trường quốc gia là mạng lưới các trạm, vị trí quan trắc môi trường nền và môi trường tác động phục vụ việc quan trắc, cung cấp thông tin chất lượng môi trường nền và môi trường tác động tại các khu vực có tính chất liên vùng, liên tỉnh, xuyên biên giới;
+
+b) Quan trắc môi trường cấp tỉnh là mạng lưới các trạm, vị trí quan trắc môi trường nền và môi trường tác động phục vụ việc quan trắc, cung cấp thông tin chất lượng môi trường nền và môi trường tác động tại các khu vực trên địa bàn;
+
+c) Quan trắc môi trường phục vụ quản lý ngành, lĩnh vực quy định tại Điều 109 của Luật này;
+
+d) Quan trắc môi trường tại dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp;
+
+đ) Quan trắc đa dạng sinh học tại khu bảo tồn thiên nhiên.
+
+2. Các tổ chức tham gia hệ thống quan trắc môi trường bao gồm:
+
+a) Cơ quan quản lý nhà nước về quan trắc môi trường;
+
+b) Tổ chức lấy mẫu, đo đạc mẫu môi trường tại hiện trường;
+
+c) Phòng thí nghiệm, phân tích mẫu môi trường;
+
+d) Tổ chức kiểm định, hiệu chuẩn thiết bị quan trắc môi trường;
+
+đ) Tổ chức quản lý, xử lý số liệu và lập báo cáo kết quả quan trắc môi trường.
+
+3. Hệ thống quan trắc môi trường phải được quy hoạch đồng bộ, có tính liên kết, tạo thành mạng lưới thống nhất và toàn diện trên phạm vi cả nước.
+
+4. Quy hoạch tổng thể quan trắc môi trường quốc gia là quy hoạch có tính chất kỹ thuật, chuyên ngành bao gồm các nội dung chủ yếu sau đây:
+
+a) Phân tích, đánh giá hiện trạng mạng lưới quan trắc môi trường quốc gia; hệ thống phòng thí nghiệm, phân tích môi trường và hệ thống quản lý số liệu, dữ liệu quan trắc môi trường;
+
+b) Quan điểm, mục tiêu, lựa chọn phương án quy hoạch tổng thể quan trắc môi trường quốc gia phù hợp với phân vùng môi trường, định hướng quan trắc và cảnh báo môi trường trong quy hoạch bảo vệ môi trường;
+
+c) Bố trí mạng lưới quan trắc môi trường quốc gia gồm định hướng các điểm, thông số, tần suất quan trắc các thành phần môi trường trên phạm vi cả nước và các trạm quan trắc tự động; định hướng phát triển hệ thống phòng thí nghiệm, phân tích môi trường và hệ thống quản lý số liệu, dữ liệu quan trắc môi trường;
+
+d) Danh mục dự án quan trắc môi trường quốc gia;
+
+đ) Định hướng liên kết mạng lưới, cơ sở dữ liệu, số liệu quan trắc môi trường quốc gia với mạng lưới, cơ sở dữ liệu, số liệu quan trắc môi trường cấp tỉnh và kết nối mạng lưới quan trắc môi trường;
+
+e) Lộ trình và nguồn lực thực hiện quy hoạch.
+
+##### Điều 108. Đối tượng quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Thành phần môi trường phải được quan trắc bao gồm:
+
+a) Môi trường nước gồm nước mặt, nước dưới đất, nước biển;
+
+b) Môi trường không khí xung quanh;
+
+c) Môi trường đất, trầm tích;
+
+d) Đa dạng sinh học;
+
+đ) Tiếng ồn, độ rung, bức xạ, ánh sáng.
+
+2. Nguồn thải, chất thải, chất ô nhiễm phải được quan trắc bao gồm:
+
+a) Nước thải, khí thải;
+
+b) Chất thải công nghiệp phải kiểm soát để phân định chất thải nguy hại theo quy định của pháp luật;
+
+c) Phóng xạ;
+
+d) Chất ô nhiễm khó phân hủy phát thải và tích tụ trong môi trường;
+
+đ) Các chất ô nhiễm khác.
+
+##### Điều 109. Trách nhiệm quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Bộ Tài nguyên và Môi trường có trách nhiệm sau đây:
+
+a) Chỉ đạo, hướng dẫn và kiểm tra hoạt động quan trắc môi trường trên phạm vi cả nước; tổ chức thực hiện chương trình quan trắc môi trường quốc gia gồm chương trình quan trắc môi trường sông và hồ liên tỉnh, biển, vùng kinh tế trọng điểm, các khu vực có tính chất liên vùng, liên tỉnh, môi trường xuyên biên giới và môi trường tại các vùng có tính đặc thù; thực hiện quan trắc đa dạng sinh học tại khu bảo tồn thiên nhiên;
+
+b) Lập, thẩm định và trình Thủ tướng Chính phủ phê duyệt Quy hoạch tổng thể quan trắc môi trường quốc gia theo quy định của pháp luật về quy hoạch;
+
+c) Hướng dẫn kỹ thuật xây dựng hệ thống quan trắc môi trường quốc gia và cấp tỉnh; quan trắc đa dạng sinh học.
+
+2. Bộ Khoa học và Công nghệ tổ chức thực hiện chương trình quan trắc phóng xạ gồm các chương trình quan trắc thành phần phóng xạ trong môi trường.
+
+3. Bộ Nông nghiệp và Phát triển nông thôn tổ chức thực hiện chương trình quan trắc môi trường phục vụ quản lý nông nghiệp gồm các chương trình quan trắc nước, đất, trầm tích phục vụ mục đích thủy lợi, khai thác và nuôi trồng thủy sản, nông nghiệp, lâm nghiệp, diêm nghiệp.
+
+4. Bộ Y tế tổ chức thực hiện chương trình quan trắc môi trường lao động trong khu vực làm việc.
+
+5. Bộ Quốc phòng tham gia hoạt động quan trắc nước biển xa bờ, môi trường xuyên biên giới.
+
+6. Ủy ban nhân dân cấp tỉnh tổ chức thực hiện các chương trình quan trắc môi trường trên địa bàn, báo cáo Hội đồng nhân dân cùng cấp, Bộ Tài nguyên và Môi trường về kết quả quan trắc môi trường hằng năm.
+
+##### Điều 110. Điều kiện hoạt động quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Chương trình quan trắc môi trường quốc gia, chương trình quan trắc môi trường địa phương, chương trình quan trắc môi trường của tổ chức kinh doanh, dịch vụ theo yêu cầu của pháp luật về bảo vệ môi trường và hoạt động quan trắc khác phục vụ quản lý nhà nước về bảo vệ môi trường theo quy định về quan trắc môi trường phải được thực hiện bởi các tổ chức được chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường.
+
+2. Tổ chức đáp ứng yêu cầu về nhân lực quan trắc môi trường, trang thiết bị quan trắc môi trường, điều kiện kỹ thuật của phòng thí nghiệm và có quy trình phương pháp về quan trắc môi trường được cấp giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường. Tổ chức được cấp giấy chứng nhận phải bảo đảm hoạt động phù hợp với năng lực và phạm vi đã được chứng nhận.
+
+3. Cơ quan, tổ chức, cá nhân thực hiện quan trắc môi trường định kỳ, thường xuyên, liên tục nhằm cung cấp, công bố thông tin về chất lượng môi trường cho cộng đồng phải đáp ứng yêu cầu kỹ thuật về quan trắc môi trường theo quy định của pháp luật.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 111. Quan trắc nước thải
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Đối tượng phải quan trắc nước thải tự động, liên tục bao gồm:
+
+a) Khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp xả nước thải ra môi trường;
+
+b) Dự án đầu tư, cơ sở thuộc loại hình có nguy cơ gây ô nhiễm môi trường với lưu lượng xả nước thải trung bình trở lên ra môi trường;
+
+c) Dự án đầu tư, cơ sở không thuộc loại hình có nguy cơ gây ô nhiễm môi trường với lưu lượng xả nước thải lớn ra môi trường.
+
+2. Đối tượng phải quan trắc nước thải định kỳ bao gồm:
+
+a) Khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp xả nước thải ra môi trường;
+
+b) Dự án đầu tư, cơ sở có lưu lượng xả nước thải lớn ra môi trường.
+
+3. Việc quan trắc nước thải tự động, liên tục phải đáp ứng quy định kỹ thuật về quan trắc môi trường. Dữ liệu của hệ thống quan trắc được truyền trực tiếp đến cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh.
+
+4. Việc quan trắc nước thải định kỳ phải bảo đảm thời gian, tần suất, thông số theo quy định của pháp luật. Đối với các thông số đã được quan trắc tự động, liên tục thì không phải quan trắc định kỳ.
+
+5. Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh có trách nhiệm sau đây:
+
+a) Giám sát dữ liệu quan trắc nước thải tự động, liên tục; đánh giá kết quả quan trắc nước thải tự động, liên tục và so sánh với giá trị tối đa cho phép các thông số ô nhiễm theo quy chuẩn kỹ thuật môi trường về nước thải; theo dõi, kiểm tra việc khắc phục trong trường hợp dữ liệu quan trắc bị gián đoạn; phát hiện thông số giám sát vượt quy chuẩn kỹ thuật môi trường và đề xuất biện pháp xử lý theo quy định;
+
+b) Tổng hợp, truyền số liệu quan trắc nước thải tự động, liên tục trên địa bàn về Bộ Tài nguyên và Môi trường theo quy định.
+
+6. Khuyến khích đối tượng không thuộc quy định tại khoản 1 và khoản 2 Điều này thực hiện quan trắc nước thải để tự theo dõi, giám sát hệ thống, thiết bị xử lý nước thải của mình.
+
+7. Chính phủ quy định chi tiết đối tượng phải quan trắc nước thải; thông số, lộ trình thực hiện quan trắc nước thải tự động, liên tục; thời gian và tần suất quan trắc nước thải định kỳ.
+
+8. Bộ trưởng Bộ Tài nguyên và Môi trường ban hành quy định kỹ thuật về quan trắc nước thải.
+
+##### Điều 112. Quan trắc bụi, khí thải công nghiệp
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Đối tượng phải quan trắc bụi, khí thải công nghiệp tự động, liên tục gồm dự án đầu tư, cơ sở có nguy cơ gây ô nhiễm môi trường không khí với lưu lượng xả bụi, khí thải lớn ra môi trường.
+
+2. Đối tượng phải quan trắc bụi, khí thải công nghiệp định kỳ gồm dự án đầu tư, cơ sở có lưu lượng xả thải lớn ra môi trường.
+
+3. Việc quan trắc bụi, khí thải công nghiệp tự động, liên tục phải đáp ứng quy định kỹ thuật về quan trắc môi trường. Dữ liệu của hệ thống quan trắc được truyền trực tiếp đến cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh.
+
+4. Việc quan trắc bụi, khí thải công nghiệp định kỳ phải bảo đảm thời gian, tần suất, thông số theo quy định của pháp luật. Đối với các thông số đã được quan trắc tự động, liên tục thì không phải quan trắc định kỳ.
+
+5. Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh có trách nhiệm sau đây:
+
+a) Giám sát dữ liệu quan trắc khí thải công nghiệp tự động, liên tục; đánh giá kết quả quan trắc khí thải công nghiệp tự động, liên tục và so sánh với giá trị tối đa cho phép đối với các thông số ô nhiễm theo quy chuẩn kỹ thuật môi trường về khí thải; theo dõi, kiểm tra việc khắc phục trong trường hợp dữ liệu quan trắc bị gián đoạn; phát hiện thông số giám sát vượt mức cho phép theo quy chuẩn kỹ thuật môi trường và đề xuất biện pháp xử lý theo quy định;
+
+b) Tổng hợp, truyền số liệu quan trắc khí thải công nghiệp tự động, liên tục trên địa bàn về Bộ Tài nguyên và Môi trường theo quy định.
+
+6. Khuyến khích đối tượng không thuộc quy định tại khoản 1 và khoản 2 Điều này thực hiện quan trắc bụi, khí thải công nghiệp để tự theo dõi, giám sát hệ thống, thiết bị xử lý bụi, khí thải của mình.
+
+7. Chính phủ quy định chi tiết đối tượng phải quan trắc bụi, khí thải công nghiệp; thông số, lộ trình thực hiện quan trắc khí thải công nghiệp tự động, liên tục; thời gian và tần suất quan trắc bụi, khí thải công nghiệp định kỳ.
+
+8. Bộ trưởng Bộ Tài nguyên và Môi trường ban hành quy định kỹ thuật về quan trắc bụi, khí thải công nghiệp.
+
+##### Điều 113. Quản lý số liệu quan trắc môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Bộ Tài nguyên và Môi trường quản lý số liệu quan trắc môi trường quốc gia; xây dựng cơ sở dữ liệu về quan trắc môi trường trong hệ thống thông tin, cơ sở dữ liệu môi trường quốc gia; tích hợp các dữ liệu quan trắc môi trường của các Bộ, cơ quan ngang Bộ và địa phương, công bố thông tin về chất lượng môi trường quốc gia; hướng dẫn chuyên môn, nghiệp vụ và hỗ trợ kỹ thuật quản lý số liệu quan trắc môi trường của địa phương.
+
+2. Bộ, cơ quan ngang Bộ xây dựng cơ sở dữ liệu về quan trắc môi trường theo thẩm quyền và tích hợp vào cơ sở dữ liệu môi trường quốc gia.
+
+3. Ủy ban nhân dân cấp tỉnh quản lý số liệu quan trắc môi trường; xây dựng cơ sở dữ liệu quan trắc môi trường trên địa bàn bảo đảm thống nhất, đồng bộ và liên thông với hệ thống thông tin, cơ sở dữ liệu môi trường quốc gia và công bố thông tin về chất lượng môi trường của địa phương trên cơ sở kết quả quan trắc môi trường địa phương.
+
+4. Dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp quản lý số liệu quan trắc chất thải và công bố công khai kết quả quan trắc chất thải theo quy định của pháp luật.
+
+#### Mục 2. HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU VỀ MÔI TRƯỜNG
+
+##### Điều 114. Thông tin về môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Thông tin về môi trường bao gồm:
+
+a) Thông tin về chất ô nhiễm, dòng thải các chất ô nhiễm ra môi trường, nguồn ô nhiễm; công tác bảo vệ môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp;
+
+b) Thông tin về chất thải rắn, chất thải nguy hại, nước thải, khí thải và các loại chất thải khác theo quy định của pháp luật;
+
+c) Thông tin về quyết định phê duyệt kết quả thẩm định, báo cáo đánh giá tác động môi trường, trừ bí mật thương mại, bí mật kinh doanh, thông tin thuộc bí mật nhà nước; nội dung cấp phép, đăng ký, chứng nhận, xác nhận; kết quả kiểm tra, thanh tra về bảo vệ môi trường đối với dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp theo quy định;
+
+d) Thông tin về chỉ tiêu thống kê môi trường, chất lượng môi trường, ô nhiễm môi trường;
+
+đ) Thông tin về di sản thiên nhiên, hệ sinh thái tự nhiên, loài sinh vật và nguồn gen; khu bảo tồn thiên nhiên và cơ sở bảo tồn đa dạng sinh học; vùng đất ngập nước quan trọng.
+
+2. Việc thu nhận, lưu trữ, quản lý thông tin về môi trường được quy định như sau:
+
+a) Thông tin về môi trường được thu nhận bảo đảm chính xác, đầy đủ, kịp thời;
+
+b) Chủ dự án đầu tư, cơ sở chịu trách nhiệm thường xuyên thu nhận, lưu trữ và quản lý thông tin về môi trường quy định tại các điểm a, b và c khoản 1 Điều này;
+
+c) Bộ, cơ quan ngang Bộ thu nhận, lưu trữ và quản lý thông tin về môi trường thuộc phạm vi quản lý quy định tại điểm d và điểm đ khoản 1 Điều này;
+
+d) Ủy ban nhân dân các cấp thu nhận, lưu trữ và quản lý thông tin về môi trường trên địa bàn và theo phân cấp quản lý;
+
+đ) Bộ Tài nguyên và Môi trường thu nhận, tổng hợp thông tin về môi trường quốc gia.
+
+3. Việc cung cấp, công khai thông tin về môi trường được quy định như sau:
+
+a) Nhà nước khuyến khích tổ chức, cá nhân tham gia cung cấp thông tin về môi trường;
+
+b) Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm cung cấp thông tin về môi trường thuộc trách nhiệm thu nhận, lưu trữ và quản lý cho Bộ Tài nguyên và Môi trường thông qua hệ thống thông tin, cơ sở dữ liệu môi trường quốc gia hoặc báo cáo theo quy định của pháp luật;
+
+c) Chủ dự án đầu tư, cơ sở có trách nhiệm cung cấp thông tin về môi trường quy định tại các điểm a, b và c khoản 1 Điều này cho cơ quan quản lý nhà nước về bảo vệ môi trường thông qua hệ thống thông tin, cơ sở dữ liệu môi trường quốc gia hoặc báo cáo theo quy định của pháp luật;
+
+d) Các cơ quan, tổ chức, cá nhân công khai thông tin về môi trường theo quy định trên cổng thông tin của cơ quan, tổ chức hoặc bằng hình thức khác, bảo đảm thuận tiện cho đối tượng có liên quan tiếp nhận thông tin. Việc công khai thông tin về môi trường phải tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+4. Chính phủ quy định chi tiết nội dung và việc quản lý thông tin về môi trường; trình tự, thủ tục, thời điểm và hình thức cung cấp, công khai thông tin về môi trường.
+
+##### Điều 115. Hệ thống thông tin, cơ sở dữ liệu môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Hệ thống thông tin môi trường được quy định như sau:
+
+a) Nhà nước có chính sách đầu tư xây dựng, vận hành hệ thống thông tin môi trường, hướng tới phát triển nền tảng số, kinh tế số về môi trường;
+
+b) Bộ Tài nguyên và Môi trường có trách nhiệm xây dựng, quản lý, khai thác hệ thống thông tin môi trường quốc gia; hướng dẫn triển khai hệ thống thông tin môi trường Bộ, ngành, cấp tỉnh;
+
+c) Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng, quản lý, khai thác hệ thống thông tin môi trường Bộ, ngành, cấp tỉnh, bảo đảm đồng bộ với hệ thống thông tin môi trường quốc gia.
+
+2. Cơ sở dữ liệu môi trường được quy định như sau:
+
+a) Cơ sở dữ liệu môi trường là tập hợp thông tin về môi trường được xây dựng, cập nhật, lưu trữ và quản lý đáp ứng yêu cầu truy nhập, cung cấp, sử dụng thống nhất từ trung ương đến địa phương, phục vụ công tác quản lý nhà nước về bảo vệ môi trường, cung cấp dịch vụ công về môi trường;
+
+b) Bộ Tài nguyên và Môi trường xây dựng, quản lý cơ sở dữ liệu môi trường quốc gia; hướng dẫn các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức triển khai cơ sở dữ liệu về môi trường của mình;
+
+c) Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai cơ sở dữ liệu môi trường của mình; bảo đảm tích hợp, kết nối, liên thông với cơ sở dữ liệu môi trường quốc gia.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 116. Dịch vụ công trực tuyến về môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Dịch vụ công trực tuyến về môi trường gồm dịch vụ hành chính công về môi trường, dịch vụ cung cấp thông tin về môi trường và dịch vụ công khác về môi trường theo quy định của pháp luật.
+
+2. Việc cung cấp dịch vụ công trực tuyến về môi trường được quy định như sau:
+
+a) Cơ quan quản lý nhà nước có thẩm quyền cung cấp dịch vụ công trực tuyến về môi trường theo quy định của Chính phủ bảo đảm kết nối, liên thông, thuận tiện, đơn giản, an toàn cho cơ quan, tổ chức, cá nhân và phục vụ công tác quản lý nhà nước về môi trường;
+
+b) Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng, tổ chức, hướng dẫn triển khai dịch vụ công trực tuyến về môi trường, bảo đảm tính đồng bộ, kết nối, liên thông theo quy định của pháp luật.
+
+#### Mục 3. BÁO CÁO MÔI TRƯỜNG
+
+##### Điều 117. Chỉ tiêu thống kê về môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Chỉ tiêu thống kê về môi trường là một bộ phận của hệ thống chỉ tiêu thống kê Việt Nam, nhằm đo lường, đánh giá hoạt động bảo vệ môi trường để hướng tới phát triển bền vững, phù hợp với hệ thống chỉ tiêu phát triển bền vững của Liên hợp quốc.
+
+2. Chỉ tiêu thống kê về môi trường bao gồm chỉ tiêu thống kê môi trường quốc gia và chỉ tiêu thống kê môi trường của ngành tài nguyên và môi trường, được thực hiện theo quy định của Luật này và pháp luật về thống kê.
+
+3. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức công tác thống kê chỉ tiêu môi trường thuộc ngành, lĩnh vực, địa bàn quản lý; hằng năm báo cáo Bộ Tài nguyên và Môi trường các chỉ tiêu thống kê về môi trường.
+
+4. Bộ trưởng Bộ Tài nguyên và Môi trường xây dựng, hướng dẫn và tổ chức thực hiện công tác thống kê về môi trường; ban hành bộ chỉ tiêu thống kê về môi trường của ngành tài nguyên và môi trường.
+
+##### Điều 118. Báo cáo công tác bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Hằng năm, việc báo cáo công tác bảo vệ môi trường của năm trước đó được thực hiện theo quy định sau đây:
+
+a) Ủy ban nhân dân cấp huyện báo cáo Hội đồng nhân dân cùng cấp và Ủy ban nhân dân cấp tỉnh trước ngày 31 tháng 01;
+
+b) Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế báo cáo Ủy ban nhân dân cấp tỉnh trước ngày 31 tháng 01;
+
+c) Ủy ban nhân dân cấp tỉnh báo cáo Hội đồng nhân dân cấp tỉnh và Bộ Tài nguyên và Môi trường trước ngày 15 tháng 02;
+
+d) Bộ, cơ quan ngang Bộ gửi báo cáo về tình hình thực hiện nhiệm vụ bảo vệ môi trường của Bộ, cơ quan ngang Bộ đến Bộ Tài nguyên và Môi trường trước ngày 15 tháng 02;
+
+đ) Bộ Tài nguyên và Môi trường xây dựng báo cáo về công tác bảo vệ môi trường trên phạm vi cả nước trình Chính phủ để báo cáo Quốc hội tại kỳ họp đầu tiên trong năm của Quốc hội.
+
+2. Nội dung chính của báo cáo công tác bảo vệ môi trường bao gồm:
+
+a) Hiện trạng và diễn biến chất lượng môi trường đất, nước, không khí; di sản thiên nhiên và đa dạng sinh học;
+
+b) Bối cảnh chung kinh tế - xã hội và các tác động đến môi trường;
+
+c) Kết quả hoạt động bảo vệ môi trường gồm kiểm soát nguồn ô nhiễm; quản lý chất thải rắn, chất thải nguy hại; quản lý chất lượng môi trường đất, nước, không khí; xử lý ô nhiễm, cải thiện chất lượng môi trường; phòng ngừa, ứng phó sự cố môi trường; bảo vệ môi trường di sản thiên nhiên, đa dạng sinh học;
+
+d) Hệ thống quan trắc và cảnh báo về môi trường;
+
+đ) Xây dựng chính sách, pháp luật, giải quyết thủ tục hành chính, giám sát, kiểm tra, thanh tra, xử lý vi phạm pháp luật, giải quyết khiếu nại, tố cáo về môi trường;
+
+e) Điều kiện và nguồn lực về bảo vệ môi trường;
+
+g) Kết quả thực hiện các chỉ tiêu thống kê về môi trường;
+
+h) Đánh giá chung;
+
+i) Phương hướng, nhiệm vụ và giải pháp bảo vệ môi trường thời gian tới.
+
+3. Kỳ báo cáo công tác bảo vệ môi trường tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 của năm báo cáo.
+
+4. Báo cáo công tác bảo vệ môi trường được gửi bằng bản giấy hoặc bản điện tử theo quy định của pháp luật.
+
+5. Bộ trưởng Bộ Tài nguyên và Môi trường hướng dẫn việc xây dựng báo cáo công tác bảo vệ môi trường; hướng dẫn, tổ chức đánh giá kết quả công tác bảo vệ môi trường của các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh.
+
+##### Điều 119. Báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ
+
+_21/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Chủ dự án đầu tư, cơ sở có trách nhiệm lập và gửi báo cáo công tác bảo vệ môi trường đến các cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.
+
+2. Báo cáo công tác bảo vệ môi trường bao gồm:
+
+a) Báo cáo công tác bảo vệ môi trường định kỳ hằng năm. Kỳ báo cáo tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 của năm báo cáo;
+
+b) Báo cáo công tác bảo vệ môi trường đột xuất theo yêu cầu của cơ quan nhà nước có thẩm quyền.
+
+3. Nội dung chính của báo cáo công tác bảo vệ môi trường định kỳ bao gồm:
+
+a) Kết quả hoạt động của các công trình, biện pháp bảo vệ môi trường đối với chất thải;
+
+b) Kết quả khắc phục các yêu cầu về bảo vệ môi trường của cơ quan thanh tra, kiểm tra và cơ quan nhà nước có thẩm quyền (nếu có);
+
+c) Kết quả quan trắc và giám sát môi trường định kỳ, quan trắc tự động, liên tục;
+
+d) Công tác quản lý chất thải rắn, quản lý chất thải nguy hại;
+
+đ) Công tác quản lý phế liệu nhập khẩu (nếu có);
+
+e) Hoạt động dịch vụ quan trắc môi trường (nếu có);
+
+g) Các kết quả, hoạt động, biện pháp bảo vệ môi trường khác.
+
+4. Báo cáo công tác bảo vệ môi trường được gửi bằng bản giấy hoặc bản điện tử theo quy định của pháp luật.
+
+5. Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết nội dung, biểu mẫu, hình thức và thời gian gửi báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ.
+
+##### Điều 120. Báo cáo hiện trạng môi trường
+
+_21/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Báo cáo hiện trạng môi trường gồm báo cáo tổng quan về hiện trạng môi trường và báo cáo chuyên đề về hiện trạng môi trường.
+
+2. Trách nhiệm lập báo cáo hiện trạng môi trường được quy định như sau:
+
+a) Bộ Tài nguyên và Môi trường lập báo cáo tổng quan về hiện trạng môi trường quốc gia 05 năm một lần để phục vụ đánh giá kết quả thực hiện kế hoạch phát triển kinh tế - xã hội; hằng năm, lập báo cáo chuyên đề về hiện trạng môi trường quốc gia;
+
+b) Ủy ban nhân dân cấp tỉnh lập báo cáo tổng quan về hiện trạng môi trường của địa phương 05 năm một lần; hằng năm, lập báo cáo chuyên đề về hiện trạng môi trường theo hướng dẫn của Bộ Tài nguyên và Môi trường; căn cứ các vấn đề bức xúc về môi trường của địa phương, Ủy ban nhân dân cấp tỉnh có thể quyết định lập thêm báo cáo chuyên đề về hiện trạng môi trường trên địa bàn.
+
+3. Nội dung chính của báo cáo hiện trạng môi trường bao gồm:
+
+a) Tổng quan về tự nhiên, kinh tế, xã hội;
+
+b) Các tác động môi trường;
+
+c) Hiện trạng và diễn biến chất lượng môi trường;
+
+d) Các vấn đề bức xúc về môi trường và nguyên nhân;
+
+đ) Tác động của môi trường đối với kinh tế, xã hội;
+
+e) Kết quả thực hiện chính sách, pháp luật và các hoạt động bảo vệ môi trường; hợp tác quốc tế về bảo vệ môi trường;
+
+g) Dự báo thách thức về môi trường;
+
+h) Phương hướng và giải pháp bảo vệ môi trường.
+
+4. Hình thức báo cáo hiện trạng môi trường được quy định như sau:
+
+a) Báo cáo tổng quan về hiện trạng môi trường quốc gia được trình Quốc hội tại kỳ họp trước kỳ họp cuối năm của năm cuối cùng của nhiệm kỳ; báo cáo tổng quan về hiện trạng môi trường cấp tỉnh được trình Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ cuối năm của năm cuối cùng của nhiệm kỳ;
+
+b) Báo cáo chuyên đề về hiện trạng môi trường quốc gia được công bố trên trang thông tin điện tử của Bộ Tài nguyên và Môi trường trước kỳ họp Quốc hội đầu tiên của năm tiếp theo; báo cáo chuyên đề về hiện trạng môi trường địa phương được công bố trên trang thông tin điện tử của Ủy ban nhân dân cấp tỉnh trước kỳ họp thường lệ đầu tiên của Hội đồng nhân dân cấp tỉnh của năm tiếp theo.
+
+5. Bộ trưởng Bộ Tài nguyên và Môi trường hướng dẫn việc lập báo cáo hiện trạng môi trường; hướng dẫn việc triển khai thực hiện, lập báo cáo hiện trạng môi trường của các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh.
+
+### Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
+
+#### Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG
+
+##### Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Việc phòng ngừa, ứng phó sự cố môi trường phải tuân thủ quy trình, quy chuẩn kỹ thuật về an toàn, môi trường.
+
+2. Ứng phó sự cố môi trường thực hiện theo phương châm chỉ huy tại chỗ, lực lượng tại chỗ, phương tiện, vật tư tại chỗ, hậu cần tại chỗ.
+
+3. Tổ chức, cá nhân gây ra sự cố môi trường có trách nhiệm ứng phó sự cố môi trường, chi trả chi phí ứng phó sự cố môi trường.
+
+4. Sự cố môi trường xảy ra ở cơ sở, địa phương nào thì người đứng đầu cơ sở, địa phương đó có trách nhiệm chỉ đạo, tổ chức ứng phó sự cố môi trường. Ứng phó sự cố môi trường phải theo sự phân công, phân cấp, chỉ huy thống nhất và phối hợp chặt chẽ giữa các lực lượng, phương tiện, thiết bị tham gia hoạt động ứng phó sự cố môi trường.
+
+5. Nhà nước khuyến khích, tạo điều kiện cho tổ chức, cá nhân đầu tư cung cấp dịch vụ ứng phó sự cố môi trường.
+
+6. Việc phòng ngừa sự cố môi trường do rò rỉ, tràn đổ, phát tán chất thải (sau đây gọi chung là sự cố chất thải) được thực hiện theo quy định của Luật này. Việc phòng ngừa sự cố môi trường do hóa chất, phóng xạ, dầu tràn, dịch bệnh và do nguyên nhân khác được thực hiện theo quy định của pháp luật có liên quan.
+
+7. Chính phủ quy định chi tiết việc phòng ngừa, ứng phó sự cố môi trường.
+
+##### Điều 122. Trách nhiệm phòng ngừa sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Chủ dự án đầu tư, cơ sở có trách nhiệm thực hiện các nội dung sau đây:
+
+a) Thực hiện yêu cầu về kế hoạch, biện pháp, trang thiết bị phòng ngừa, ứng phó sự cố môi trường theo quy định của pháp luật;
+
+b) Thực hiện chế độ kiểm tra thường xuyên, áp dụng phương án, biện pháp quản lý, kỹ thuật nhằm loại trừ, giảm thiểu nguy cơ xảy ra sự cố môi trường.
+
+2. Ủy ban nhân dân cấp tỉnh có trách nhiệm sau đây:
+
+a) Điều tra, thống kê, đánh giá nguy cơ sự cố môi trường có thể xảy ra trên địa bàn;
+
+b) Xây dựng cơ sở dữ liệu và lập, công khai thông tin về các nguồn có nguy cơ gây ra sự cố môi trường trên địa bàn theo quy định của pháp luật;
+
+c) Xây dựng và chỉ đạo Ủy ban nhân dân cấp huyện, cấp xã xây dựng năng lực phòng ngừa, cảnh báo nguy cơ sự cố môi trường trên địa bàn.
+
+3. Bộ, cơ quan ngang Bộ có trách nhiệm phòng ngừa sự cố môi trường theo quy định tại điểm a khoản 1 Điều 127 của Luật này.
+
+##### Điều 123. Phân cấp sự cố môi trường và các giai đoạn ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Việc phân cấp sự cố môi trường được căn cứ vào phạm vi ô nhiễm, suy thoái môi trường tại thời điểm phát hiện sự cố để xác định cơ quan có trách nhiệm chỉ đạo ứng phó, bao gồm các cấp sau đây:
+
+a) Sự cố môi trường cấp cơ sở là sự cố môi trường có phạm vi ô nhiễm, suy thoái môi trường trong cơ sở sản xuất, kinh doanh, dịch vụ;
+
+b) Sự cố môi trường cấp huyện là sự cố môi trường vượt quá phạm vi sự cố cấp cơ sở và có phạm vi ô nhiễm, suy thoái môi trường trong địa bàn của một đơn vị hành chính cấp huyện;
+
+c) Sự cố môi trường cấp tỉnh là sự cố môi trường vượt quá phạm vi sự cố môi trường cấp huyện và có phạm vi ô nhiễm, suy thoái môi trường trong địa bàn của một đơn vị hành chính cấp tỉnh;
+
+d) Sự cố môi trường cấp quốc gia là sự cố môi trường có phạm vi ô nhiễm, suy thoái môi trường trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên hoặc có phạm vi ô nhiễm, suy thoái môi trường xuyên quốc gia.
+
+2. Ứng phó sự cố môi trường gồm các giai đoạn sau đây:
+
+a) Chuẩn bị ứng phó sự cố môi trường;
+
+b) Tổ chức ứng phó sự cố môi trường;
+
+c) Phục hồi môi trường sau sự cố môi trường.
+
+##### Điều 124. Chuẩn bị ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Người có trách nhiệm chỉ đạo ứng phó sự cố môi trường quy định tại khoản 4 Điều 125 của Luật này có trách nhiệm chỉ đạo xây dựng, phê duyệt kế hoạch ứng phó sự cố môi trường thuộc thẩm quyền, trách nhiệm của mình; chỉ đạo tổ chức diễn tập ứng phó sự cố môi trường theo kế hoạch ứng phó sự cố môi trường do mình phê duyệt.
+
+2. Bộ Quốc phòng chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh hướng dẫn, xây dựng lực lượng và bố trí nguồn lực, trang thiết bị ứng phó sự cố môi trường cho Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn; Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp tỉnh, cấp huyện.
+
+3. Chủ dự án đầu tư, cơ sở phải có công trình, trang thiết bị, phương tiện ứng phó sự cố môi trường theo quy định của pháp luật; xây dựng, huấn luyện lực lượng tại chỗ cho ứng phó sự cố môi trường.
+
+4. Việc ban hành, thực hiện kế hoạch ứng phó sự cố môi trường được quy định như sau:
+
+a) Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn ban hành và thực hiện Kế hoạch ứng phó sự cố môi trường cấp quốc gia; kiểm tra việc thực hiện kế hoạch ứng phó sự cố môi trường do Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp tỉnh ban hành;
+
+b) Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp tỉnh ban hành và thực hiện kế hoạch ứng phó sự cố môi trường cấp tỉnh; kiểm tra việc thực hiện kế hoạch ứng phó sự cố môi trường do Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện ban hành;
+
+c) Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện ban hành và thực hiện kế hoạch ứng phó sự cố môi trường cấp huyện;
+
+d) Chủ dự án đầu tư, cơ sở ban hành và tổ chức thực hiện kế hoạch ứng phó sự cố môi trường của cơ sở mình.
+
+5. Kế hoạch ứng phó sự cố môi trường phải có kịch bản sự cố để có phương án ứng phó tương ứng và phải được công khai theo quy định của pháp luật.
+
+6. Việc lồng ghép, tích hợp kế hoạch ứng phó sự cố môi trường được quy định như sau:
+
+a) Kế hoạch ứng phó sự cố môi trường quy định tại các điểm a, b và c khoản 4 Điều này có thể được lồng ghép, tích hợp với các kế hoạch phòng thủ dân sự hoặc kế hoạch ứng phó sự cố khác;
+
+b) Kế hoạch ứng phó sự cố môi trường quy định tại điểm d khoản 4 Điều này được lồng ghép, tích hợp và phê duyệt cùng kế hoạch ứng phó sự cố khác.
+
+7. Tổ chức diễn tập ứng phó sự cố môi trường được quy định như sau:
+
+a) Diễn tập ứng phó sự cố môi trường cấp cơ sở được thực hiện ít nhất 02 năm một lần, trừ trường hợp pháp luật có quy định khác;
+
+b) Diễn tập ứng phó sự cố môi trường cấp huyện, cấp tỉnh, cấp quốc gia được thực hiện theo kế hoạch ứng phó sự cố môi trường đã được cơ quan có thẩm quyền phê duyệt;
+
+c) Diễn tập ứng phó sự cố môi trường phải có sự tham gia của các cơ quan, tổ chức, lực lượng có liên quan, đại diện đầu mối liên lạc của cộng đồng dân cư, các cơ sở xung quanh có khả năng bị ảnh hưởng do sự cố gây ra.
+
+##### Điều 125. Tổ chức ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Thông tin về sự cố môi trường phải được thông báo kịp thời đến Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện và Ủy ban nhân dân cấp xã nơi xảy ra sự cố.
+
+2. Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện phối hợp với Ủy ban nhân dân cấp xã nơi xảy ra sự cố trực tiếp xác minh, tổ chức ứng phó sự cố kịp thời và báo cáo Ủy ban nhân dân cấp huyện để công bố sự cố môi trường hoặc thông báo cấp có thẩm quyền để tổ chức ứng phó theo phân cấp quy định tại khoản 1 Điều 123 của Luật này.
+
+3. Ứng phó sự cố môi trường bao gồm các nội dung chủ yếu sau đây:
+
+a) Xác định nguyên nhân sự cố môi trường; loại, số lượng, khối lượng chất ô nhiễm bị phát tán, thải ra môi trường;
+
+b) Đánh giá sơ bộ về phạm vi, đối tượng và mức độ tác động đối với môi trường đất, nước, không khí, con người và sinh vật;
+
+c) Thực hiện các biện pháp cô lập, giới hạn phạm vi, đối tượng và mức độ tác động; thực hiện khẩn cấp các biện pháp bảo đảm an toàn cho con người, tài sản, sinh vật và môi trường;
+
+d) Thu hồi, xử lý, loại bỏ chất ô nhiễm hoặc nguyên nhân gây ô nhiễm;
+
+đ) Thông báo, cung cấp thông tin về sự cố môi trường cho cộng đồng để phòng, tránh các tác động xấu từ sự cố môi trường.
+
+4. Trách nhiệm ứng phó sự cố môi trường được quy định như sau:
+
+a) Chủ dự án đầu tư, cơ sở có trách nhiệm tổ chức ứng phó sự cố môi trường trong phạm vi cơ sở; trường hợp vượt quá khả năng ứng phó, phải kịp thời báo cáo Ủy ban nhân dân cấp xã nơi xảy ra sự cố và Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện để phối hợp ứng phó;
+
+b) Chủ tịch Ủy ban nhân dân, Trưởng Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện chỉ đạo ứng phó sự cố, huy động lực lượng, thiết bị, phương tiện ứng phó sự cố, chỉ định người chỉ huy và người phát ngôn về sự cố môi trường cấp huyện xảy ra trên địa bàn;
+
+c) Chủ tịch Ủy ban nhân dân, Trưởng Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp tỉnh chỉ đạo ứng phó sự cố, huy động lực lượng, thiết bị, phương tiện ứng phó sự cố, chỉ định người chỉ huy và người phát ngôn về sự cố môi trường cấp tỉnh xảy ra trên địa bàn;
+
+d) Chủ tịch Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn chỉ đạo ứng phó sự cố, huy động lực lượng, thiết bị, phương tiện ứng phó sự cố, chỉ định người chỉ huy và người phát ngôn về sự cố môi trường cấp quốc gia.
+
+5. Trường hợp vượt quá khả năng ứng phó, người có thẩm quyền chỉ đạo ứng phó sự cố môi trường phải báo cáo cấp trên trực tiếp. Các cơ quan, tổ chức, cá nhân có trách nhiệm phối hợp, hỗ trợ ứng phó sự cố môi trường khi được yêu cầu.
+
+6. Trường hợp phạm vi ô nhiễm, suy thoái môi trường của sự cố môi trường vượt ra ngoài phạm vi cơ sở, đơn vị hành chính thì người có thẩm quyền chỉ đạo ứng phó sự cố môi trường phải báo cáo cấp trên trực tiếp để chỉ đạo ứng phó sự cố.
+
+7. Người có trách nhiệm chỉ đạo ứng phó sự cố môi trường quy định tại khoản 4 Điều này quyết định thành lập sở chỉ huy ứng phó sự cố môi trường và tổ công tác xác định nguyên nhân sự cố môi trường trong trường hợp cần thiết.
+
+8. Bộ Y tế, Ủy ban nhân dân các cấp đánh giá phạm vi, đối tượng, mức độ tác động của sự cố môi trường đến sức khỏe con người và thực hiện các biện pháp phòng ngừa, hạn chế tác động.
+
+##### Điều 126. Phục hồi môi trường sau sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Chủ dự án đầu tư, cơ sở gây ra sự cố môi trường phải thực hiện phục hồi môi trường sau sự cố môi trường trong phạm vi cơ sở. Ủy ban nhân dân cấp xã nơi xảy ra sự cố môi trường có trách nhiệm kiểm tra, giám sát hoạt động phục hồi môi trường.
+
+2. Việc phục hồi môi trường sau sự cố môi trường cấp huyện, cấp tỉnh, cấp quốc gia được thực hiện như sau:
+
+a) Ủy ban nhân dân cấp huyện tổ chức khảo sát, đánh giá hiện trạng môi trường, xây dựng, phê duyệt và chỉ đạo tổ chức thực hiện kế hoạch phục hồi môi trường đối với sự cố môi trường cấp huyện; trong thời hạn 30 ngày kể từ ngày công bố kết thúc giai đoạn tổ chức ứng phó sự cố môi trường, Ủy ban nhân dân cấp huyện phải phê duyệt kế hoạch phục hồi môi trường;
+
+b) Ủy ban nhân dân cấp tỉnh tổ chức khảo sát, đánh giá hiện trạng môi trường, xây dựng, phê duyệt và chỉ đạo tổ chức thực hiện kế hoạch phục hồi môi trường đối với sự cố môi trường cấp tỉnh; trong thời hạn 60 ngày kể từ ngày công bố kết thúc giai đoạn tổ chức ứng phó sự cố môi trường, Ủy ban nhân dân cấp tỉnh phải phê duyệt kế hoạch phục hồi môi trường;
+
+c) Bộ Tài nguyên và Môi trường tổ chức khảo sát, đánh giá hiện trạng môi trường, xây dựng, phê duyệt và chỉ đạo tổ chức thực hiện kế hoạch phục hồi môi trường đối với sự cố môi trường cấp quốc gia; trong thời hạn 90 ngày kể từ ngày công bố kết thúc giai đoạn tổ chức ứng phó sự cố môi trường, Bộ Tài nguyên và Môi trường phải phê duyệt kế hoạch phục hồi môi trường.
+
+3. Nội dung kế hoạch phục hồi môi trường bao gồm:
+
+a) Mô tả, đánh giá hiện trạng môi trường sau sự cố gồm mức độ, phạm vi, tính chất ô nhiễm môi trường của từng khu vực; hiện trạng môi trường, mặt bằng, hệ sinh thái trước khi có sự cố môi trường (nếu có); yêu cầu xử lý môi trường theo quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh, khôi phục mặt bằng, phục hồi một số đặc điểm chính của hệ sinh thái;
+
+b) Các giải pháp phục hồi môi trường; phân tích, đánh giá, lựa chọn giải pháp tốt nhất để cải tạo, phục hồi môi trường;
+
+c) Danh mục, khối lượng các hạng mục phục hồi môi trường đối với giải pháp lựa chọn;
+
+d) Kế hoạch thực hiện; phân chia kế hoạch thực hiện theo từng giai đoạn phục hồi môi trường; chương trình quản lý, quan trắc, giám sát trong thời gian phục hồi môi trường; kế hoạch nghiệm thu kết quả phục hồi môi trường.
+
+4. Việc kiểm tra, giám sát, nghiệm thu hoàn thành kế hoạch phục hồi môi trường quy định tại khoản 2 Điều này được thực hiện như sau:
+
+a) Trường hợp tổ chức, cá nhân gây ra sự cố môi trường tự mình thực hiện kế hoạch đã được phê duyệt; cơ quan phê duyệt kế hoạch có trách nhiệm kiểm tra, giám sát việc phục hồi môi trường theo kế hoạch đã được phê duyệt;
+
+b) Trường hợp cơ quan phê duyệt kế hoạch tổ chức thực hiện kế hoạch thì tổ chức, cá nhân gây ra sự cố có quyền tham gia giám sát, thẩm định, kiểm tra, nghiệm thu hoàn thành việc phục hồi môi trường.
+
+5. Việc phục hồi môi trường sau sự cố môi trường phải bảo đảm đáp ứng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh.
+
+6. Cơ quan phê duyệt kế hoạch phục hồi môi trường có trách nhiệm công bố kết thúc giai đoạn phục hồi môi trường cho cộng đồng dân cư, cơ quan báo chí, truyền thông.
+
+7. Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết Điều này.
+
+##### Điều 127. Trách nhiệm về phòng ngừa, ứng phó sự cố môi trường của Bộ, cơ quan ngang Bộ và cơ quan chuyên môn các cấp
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Bộ, cơ quan ngang Bộ có trách nhiệm sau đây:
+
+a) Hướng dẫn, kiểm tra và xây dựng năng lực phòng ngừa, cảnh báo nguy cơ sự cố môi trường thuộc ngành, lĩnh vực quản lý; các hoạt động chuẩn bị ứng phó sự cố môi trường, tổ chức ứng phó sự cố môi trường thuộc phạm vi quản lý theo quy định của pháp luật;
+
+b) Hướng dẫn nội dung kế hoạch ứng phó sự cố môi trường thuộc phạm vi quản lý nhà nước; quy trình, kỹ thuật ứng phó sự cố môi trường, kịch bản sự cố môi trường thuộc phạm vi quản lý theo quy định của pháp luật;
+
+c) Xây dựng, đề nghị Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn ban hành kế hoạch ứng phó sự cố môi trường cấp quốc gia thuộc phạm vi quản lý;
+
+d) Tham gia ứng phó sự cố môi trường cấp quốc gia thuộc phạm vi quản lý theo phân công của Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn.
+
+2. Cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, cấp huyện theo chức năng, nhiệm vụ, quyền hạn được giao có trách nhiệm tham mưu cho Ủy ban nhân dân cùng cấp, Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cùng cấp xây dựng, ban hành kế hoạch ứng phó sự cố môi trường; hướng dẫn thực hiện hoạt động chuẩn bị, tổ chức ứng phó sự cố môi trường trên địa bàn.
+
+3. Bộ Tài nguyên và Môi trường có trách nhiệm sau đây:
+
+a) Xây dựng, trình Thủ tướng Chính phủ ban hành Quy chế ứng phó sự cố chất thải; hướng dẫn kỹ thuật về phòng ngừa, ứng phó sự cố chất thải;
+
+b) Tham gia tổ chức ứng phó sự cố môi trường cấp quốc gia theo phân công của Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn;
+
+c) Chỉ đạo tổ chức thực hiện phục hồi môi trường sau sự cố môi trường cấp quốc gia; hướng dẫn kỹ thuật phục hồi môi trường sau sự cố môi trường.
+
+4. Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh, cấp huyện có trách nhiệm tham mưu Ủy ban nhân dân cùng cấp thực hiện phục hồi môi trường sau sự cố môi trường trên địa bàn.
+
+##### Điều 128. Tài chính cho ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Tổ chức, cá nhân gây ra sự cố môi trường có trách nhiệm chi trả kịp thời, toàn bộ các chi phí tổ chức ứng phó sự cố môi trường, phục hồi môi trường; trường hợp Nhà nước tổ chức ứng phó sự cố môi trường và phục hồi môi trường thì tổ chức, cá nhân gây ra sự cố môi trường có trách nhiệm thanh toán chi phí tổ chức ứng phó sự cố môi trường, phục hồi môi trường cho Nhà nước theo quy định của pháp luật.
+
+2. Sự cố môi trường không xác định được nguyên nhân hoặc không xác định được tổ chức, cá nhân gây ra sự cố môi trường thì chi phí tổ chức ứng phó sự cố môi trường và phục hồi môi trường do Nhà nước chi trả.
+
+3. Nguồn kinh phí tổ chức ứng phó sự cố môi trường và phục hồi môi trường quy định tại khoản 2 Điều này được bố trí từ ngân sách nhà nước và các nguồn kinh phí khác theo quy định của pháp luật.
+
+4. Nhân công, vật tư, phương tiện được sử dụng, huy động để ứng phó sự cố môi trường được bồi hoàn và thanh toán theo quy định của pháp luật.
+
+##### Điều 129. Công khai thông tin và sự tham gia của cộng đồng dân cư trong phòng ngừa, ứng phó sự cố môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 1_
+
+1. Tổ chức, cá nhân, cộng đồng dân cư có khả năng bị ảnh hưởng từ sự cố môi trường phải được thông báo về nguy cơ sự cố và biện pháp ứng phó sự cố môi trường của các cơ sở xung quanh; được thông tin, tham gia và giám sát hoạt động ứng phó sự cố môi trường.
+
+2. Chủ dự án đầu tư, cơ sở có trách nhiệm thông báo cho Ủy ban nhân dân cấp xã về nguy cơ sự cố môi trường và biện pháp ứng phó sự cố môi trường để thông tin cho tổ chức, cá nhân, cộng đồng dân cư xung quanh.
+
+3. Thời điểm bắt đầu và kết thúc giai đoạn tổ chức ứng phó sự cố môi trường và giai đoạn phục hồi môi trường phải được cơ quan, người có thẩm quyền công bố công khai trên các phương tiện thông tin đại chúng để tổ chức, cá nhân, cộng đồng dân cư biết, tham gia và giám sát.
+
+4. Người có trách nhiệm chỉ đạo ứng phó sự cố môi trường và người phát ngôn về sự cố môi trường có trách nhiệm cung cấp, cập nhật thông tin kịp thời về sự cố môi trường cho cơ quan truyền thông, báo chí, cộng đồng dân cư. Thông tin về sự cố môi trường do người có trách nhiệm chỉ đạo ứng phó sự cố môi trường và người phát ngôn về sự cố môi trường cung cấp, công bố là thông tin chính thức.
+
+5. Cơ quan truyền thông, báo chí có trách nhiệm thông tin chính xác, trung thực, đầy đủ và kịp thời về sự cố môi trường và ứng phó sự cố môi trường.
+
+#### Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
+
+##### Điều 130. Thiệt hại do ô nhiễm, suy thoái môi trường và nguyên tắc xác định trách nhiệm bồi thường thiệt hại về môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Thiệt hại do ô nhiễm, suy thoái môi trường bao gồm:
+
+a) Suy giảm chức năng, tính hữu ích của môi trường;
+
+b) Thiệt hại về tính mạng, sức khỏe của con người, tài sản và lợi ích hợp pháp của tổ chức, cá nhân do hậu quả của việc suy giảm chức năng, tính hữu ích của môi trường gây ra.
+
+2. Việc xác định tổ chức, cá nhân gây thiệt hại về môi trường phải bảo đảm kịp thời, khách quan và công bằng. Tổ chức, cá nhân gây thiệt hại về môi trường phải bồi thường toàn bộ thiệt hại do mình gây ra, đồng thời phải chi trả toàn bộ chi phí xác định thiệt hại và thực hiện thủ tục yêu cầu bồi thường thiệt hại theo quy định.
+
+3. Trường hợp có từ 02 tổ chức, cá nhân trở lên gây thiệt hại về môi trường, việc bồi thường thiệt hại được quy định như sau:
+
+a) Trách nhiệm bồi thường thiệt hại về môi trường của từng đối tượng được xác định theo loại chất ô nhiễm, lượng phát thải và các yếu tố khác;
+
+b) Trách nhiệm bồi thường thiệt hại về môi trường, chi trả chi phí xác định thiệt hại và thực hiện thủ tục yêu cầu bồi thường thiệt hại đối với từng đối tượng được xác định tương ứng với tỷ lệ gây thiệt hại trong tổng thiệt hại về môi trường; trường hợp các bên liên quan hoặc cơ quan quản lý nhà nước về môi trường không xác định được tỷ lệ chịu trách nhiệm thì cơ quan trọng tài hoặc Tòa án quyết định theo thẩm quyền.
+
+4. Tổ chức, cá nhân tuân thủ đầy đủ các quy định của pháp luật về bảo vệ môi trường, có hệ thống xử lý chất thải đạt yêu cầu và chứng minh được rằng không gây thiệt hại về môi trường thì không phải bồi thường thiệt hại về môi trường, không phải chịu các chi phí liên quan đến xác định thiệt hại và thực hiện thủ tục yêu cầu bồi thường thiệt hại.
+
+##### Điều 131. Trách nhiệm yêu cầu bồi thường thiệt hại và xác định thiệt hại về môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Ủy ban nhân dân các cấp, tổ chức, cá nhân phát hiện môi trường có dấu hiệu bị ô nhiễm, suy thoái thông báo cho cơ quan có trách nhiệm yêu cầu bồi thường và tổ chức thu thập, thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái quy định tại khoản 2 Điều này.
+
+2. Trách nhiệm yêu cầu bồi thường và tổ chức thu thập, thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái được quy định như sau:
+
+a) Ủy ban nhân dân cấp xã có trách nhiệm yêu cầu bồi thường thiệt hại về môi trường gây ra trên địa bàn thuộc phạm vi quản lý của mình. Trong trường hợp này, Ủy ban nhân dân cấp xã đề nghị Ủy ban nhân dân cấp huyện tổ chức thu thập và thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái;
+
+b) Ủy ban nhân dân cấp huyện có trách nhiệm yêu cầu bồi thường thiệt hại và tổ chức thu thập, thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái gây ra trên địa bàn từ 02 đơn vị hành chính cấp xã trở lên; tổ chức thu thập và thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái theo đề nghị của Ủy ban nhân dân cấp xã;
+
+c) Ủy ban nhân dân cấp tỉnh có trách nhiệm yêu cầu bồi thường thiệt hại và tổ chức thu thập, thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái gây ra trên địa bàn từ 02 đơn vị hành chính cấp huyện trở lên;
+
+d) Bộ Tài nguyên và Môi trường có trách nhiệm yêu cầu bồi thường thiệt hại và chủ trì, phối hợp với Ủy ban nhân dân cấp tỉnh tổ chức thu thập và thẩm định dữ liệu, chứng cứ để xác định thiệt hại đối với môi trường do ô nhiễm, suy thoái gây ra trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên.
+
+3. Tổ chức, cá nhân bị thiệt hại về tính mạng, sức khỏe của con người, tài sản và lợi ích hợp pháp do suy giảm chức năng, tính hữu ích của môi trường tự mình hoặc ủy quyền cho cơ quan nhà nước, tổ chức, cá nhân khác xác định thiệt hại và yêu cầu bồi thường thiệt hại về môi trường theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 132. Xác định thiệt hại do ô nhiễm, suy thoái môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Việc xác định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường bao gồm các nội dung sau đây:
+
+a) Xác định phạm vi, diện tích, khu vực môi trường bị ô nhiễm, suy thoái;
+
+b) Xác định số lượng thành phần môi trường bị suy giảm, các loại hình hệ sinh thái, các loài bị thiệt hại;
+
+c) Xác định mức độ thiệt hại của từng thành phần môi trường, hệ sinh thái, các loài.
+
+2. Việc xác định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường được tiến hành độc lập hoặc có sự phối hợp giữa bên gây thiệt hại và bên bị thiệt hại. Trường hợp mỗi bên hoặc các bên có yêu cầu thì cơ quan chuyên môn về bảo vệ môi trường có trách nhiệm tham gia hướng dẫn cách tính xác định thiệt hại hoặc chứng kiến việc xác định thiệt hại.
+
+3. Việc xác định thiệt hại đối với sức khỏe, tính mạng của con người, tài sản và lợi ích hợp pháp của tổ chức, cá nhân do suy giảm chức năng, tính hữu ích của môi trường gây ra được thực hiện theo quy định của pháp luật.
+
+4. Chính phủ quy định chi tiết việc xác định thiệt hại do ô nhiễm, suy thoái môi trường.
+
+##### Điều 133. Giải quyết bồi thường thiệt hại về môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Bồi thường thiệt hại về môi trường được giải quyết thông qua thương lượng giữa các bên. Trong trường hợp không thương lượng được, các bên có thể lựa chọn giải quyết thông qua các hình thức sau đây:
+
+a) Hòa giải;
+
+b) Giải quyết tranh chấp bằng trọng tài;
+
+c) Giải quyết tranh chấp bằng Tòa án.
+
+2. Việc giải quyết tại Tòa án được thực hiện theo quy định về bồi thường thiệt hại dân sự ngoài hợp đồng và pháp luật về tố tụng dân sự, trừ các quy định về việc chứng minh mối quan hệ nhân quả giữa hành vi vi phạm pháp luật và thiệt hại xảy ra. Việc chứng minh mối quan hệ nhân quả giữa hành vi vi phạm pháp luật về môi trường và thiệt hại xảy ra thuộc trách nhiệm của tổ chức, cá nhân vi phạm, gây ô nhiễm về môi trường.
+
+##### Điều 134. Chi phí bồi thường thiệt hại về môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Chi phí bồi thường thiệt hại về môi trường quy định tại điểm a khoản 1 Điều 130 của Luật này được tính căn cứ vào các nội dung sau đây:
+
+a) Chi phí thiệt hại trước mắt và lâu dài do sự suy giảm chức năng, tính hữu ích của môi trường;
+
+b) Chi phí xử lý, cải tạo môi trường;
+
+c) Chi phí giảm thiểu, triệt tiêu nguồn gây thiệt hại hoặc tổ chức ứng phó sự cố môi trường;
+
+d) Chi phí xác định thiệt hại và thực hiện thủ tục bồi thường thiệt hại về môi trường;
+
+đ) Tùy điều kiện cụ thể có thể áp dụng quy định tại các điểm a, b, c và d khoản này để tính chi phí thiệt hại về môi trường, làm căn cứ để bồi thường và giải quyết bồi thường thiệt hại về môi trường.
+
+2. Chi phí bồi thường thiệt hại do tổ chức, cá nhân chi trả trực tiếp hoặc nộp về Quỹ bảo vệ môi trường Việt Nam hoặc quỹ bảo vệ môi trường cấp tỉnh để tổ chức chi trả.
+
+##### Điều 135. Giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường
+
+_21/VBHN-VPQH · Chương X > Mục 2_
+
+1. Giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường được thực hiện theo yêu cầu của tổ chức, cá nhân bị thiệt hại hoặc cơ quan giải quyết việc bồi thường thiệt hại về môi trường.
+
+2. Căn cứ giám định thiệt hại gồm hồ sơ yêu cầu bồi thường thiệt hại, thông tin, số liệu, chứng cứ và căn cứ khác có liên quan đến bồi thường thiệt hại và đối tượng gây thiệt hại.
+
+3. Tổ chức giám định thiệt hại do bên yêu cầu giám định thiệt hại lựa chọn; trường hợp không có sự thống nhất của các bên thì việc chọn tổ chức giám định thiệt hại do cơ quan giải quyết bồi thường thiệt hại quyết định.
+
+4. Chính phủ quy định chi tiết về giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường.
+
+### Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC BẢO VỆ MÔI TRƯỜNG
+
+#### Mục 1. CÔNG CỤ KINH TẾ CHO BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 136. Chính sách thuế, phí về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 1_
+
+1. Thuế bảo vệ môi trường được quy định như sau:
+
+a) Thuế bảo vệ môi trường áp dụng đối với các sản phẩm, hàng hóa mà việc sử dụng gây tác động xấu đến môi trường hoặc chất ô nhiễm môi trường;
+
+b) Mức thuế bảo vệ môi trường được xác định căn cứ vào mức độ gây tác động xấu đến môi trường;
+
+c) Việc ban hành, tổ chức thực hiện quy định về thuế bảo vệ môi trường được thực hiện theo quy định của pháp luật về thuế.
+
+2. Phí bảo vệ môi trường được quy định như sau:
+
+a) Phí bảo vệ môi trường áp dụng đối với hoạt động xả thải ra môi trường; khai thác khoáng sản hoặc làm phát sinh tác động xấu đối với môi trường; dịch vụ công thuộc lĩnh vực bảo vệ môi trường theo quy định của pháp luật về phí, lệ phí;
+
+b) Mức phí bảo vệ môi trường được xác định trên cơ sở khối lượng, mức độ độc hại của chất ô nhiễm thải ra môi trường, đặc điểm của môi trường tiếp nhận chất thải; mức độ tác động xấu đến môi trường của hoạt động khai thác khoáng sản; tính chất dịch vụ công thuộc lĩnh vực bảo vệ môi trường;
+
+c) Việc ban hành, tổ chức thực hiện quy định về phí bảo vệ môi trường được thực hiện theo quy định của pháp luật về phí, lệ phí.
+
+3. Bộ Tài nguyên và Môi trường chủ trì đánh giá mức độ gây ô nhiễm môi trường, hiệu ứng nhà kính của chất thải hoặc sản phẩm, hàng hóa khi sử dụng gây tác động xấu đến môi trường để đề xuất danh mục cụ thể các đối tượng chịu thuế, phí bảo vệ môi trường, biểu khung, mức thuế, phí bảo vệ môi trường đối với từng đối tượng chịu thuế, phí bảo vệ môi trường và phương pháp tính phí bảo vệ môi trường, gửi Bộ Tài chính tổng hợp, báo cáo cơ quan có thẩm quyền xem xét, quyết định.
+
+##### Điều 137. Ký quỹ bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 1_
+
+1. Ký quỹ bảo vệ môi trường nhằm bảo đảm các tổ chức, cá nhân chịu trách nhiệm phục hồi môi trường, xử lý rủi ro, nguy cơ ô nhiễm môi trường phát sinh từ hoạt động quy định tại khoản 2 Điều này.
+
+2. Tổ chức, cá nhân có hoạt động dưới đây phải thực hiện ký quỹ bảo vệ môi trường:
+
+a) Khai thác khoáng sản;
+
+b) Chôn lấp chất thải;
+
+c) Nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất.
+
+3. Việc ký quỹ bảo vệ môi trường được thực hiện bằng tiền, kim khí quý, đá quý hoặc giấy tờ có giá theo quy định của pháp luật.
+
+4. Tổ chức, cá nhân thực hiện ký quỹ như sau:
+
+a) Tổ chức, cá nhân có hoạt động quy định tại điểm a và điểm b khoản 2 Điều này thực hiện ký quỹ tại Quỹ bảo vệ môi trường Việt Nam hoặc quỹ bảo vệ môi trường cấp tỉnh;
+
+b) Tổ chức, cá nhân có hoạt động quy định tại điểm c khoản 2 Điều này thực hiện ký quỹ tại Quỹ bảo vệ môi trường Việt Nam hoặc quỹ bảo vệ môi trường cấp tỉnh hoặc tổ chức tài chính, tín dụng theo quy định của pháp luật.
+
+5. Chính phủ quy định chi tiết Điều này và mức ký quỹ, hình thức ký quỹ, nguyên tắc áp dụng lãi suất ký quỹ, hoàn trả ký quỹ bảo vệ môi trường.
+
+##### Điều 138. Chi trả dịch vụ hệ sinh thái tự nhiên
+
+_21/VBHN-VPQH · Chương XI > Mục 1_
+
+1. Chi trả dịch vụ hệ sinh thái tự nhiên là việc tổ chức, cá nhân sử dụng dịch vụ hệ sinh thái tự nhiên trả tiền cho tổ chức, cá nhân cung ứng giá trị môi trường, cảnh quan do hệ sinh thái tự nhiên tạo ra để bảo vệ, duy trì và phát triển hệ sinh thái tự nhiên.
+
+2. Các dịch vụ hệ sinh thái tự nhiên được chi trả bao gồm:
+
+a) Dịch vụ môi trường rừng của hệ sinh thái rừng theo quy định của pháp luật về lâm nghiệp;
+
+b) Dịch vụ hệ sinh thái đất ngập nước phục vụ mục đích kinh doanh du lịch, giải trí, nuôi trồng thủy sản;
+
+c) Dịch vụ hệ sinh thái biển phục vụ mục đích kinh doanh du lịch, giải trí, nuôi trồng thủy sản;
+
+d) Dịch vụ hệ sinh thái núi đá, hang động và công viên địa chất phục vụ mục đích kinh doanh du lịch, giải trí;
+
+đ) Dịch vụ hệ sinh thái tự nhiên phục vụ mục đích hấp thụ và lưu trữ các-bon, trừ trường hợp quy định tại điểm a khoản này.
+
+3. Nguyên tắc chi trả dịch vụ hệ sinh thái tự nhiên được quy định như sau:
+
+a) Tổ chức, cá nhân sử dụng một hoặc một số dịch vụ hệ sinh thái tự nhiên phải chi trả tiền dịch vụ hệ sinh thái tự nhiên;
+
+b) Việc chi trả tiền dịch vụ hệ sinh thái tự nhiên được thực hiện bằng hình thức trả tiền trực tiếp hoặc chi trả gián tiếp thông qua ủy thác;
+
+c) Tiền chi trả dịch vụ hệ sinh thái tự nhiên được hạch toán vào giá thành sản phẩm, dịch vụ của bên sử dụng dịch vụ hệ sinh thái tự nhiên, phải bảo đảm bù đắp chi phí cho hoạt động bảo vệ, duy trì và phát triển hệ sinh thái tự nhiên;
+
+d) Tổ chức, cá nhân cung ứng dịch vụ hệ sinh thái tự nhiên phải sử dụng tiền thu được từ chi trả dịch vụ hệ sinh thái tự nhiên để bảo vệ, duy trì và phát triển hệ sinh thái tự nhiên.
+
+4. Tổ chức, cá nhân phải trả tiền dịch vụ hệ sinh thái tự nhiên khi có hoạt động sau đây:
+
+a) Khai thác, sử dụng mặt nước, mặt biển của hệ sinh thái cho nuôi trồng thủy sản, dịch vụ giải trí dưới nước;
+
+b) Khai thác, sử dụng cảnh quan của hệ sinh thái cho dịch vụ du lịch, giải trí;
+
+c) Sản xuất, kinh doanh có phát thải khí nhà kính phải sử dụng dịch vụ hấp thụ và lưu trữ các-bon của hệ sinh thái để thực hiện giảm nhẹ phát thải khí nhà kính.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 139. Tổ chức và phát triển thị trường các-bon
+
+_21/VBHN-VPQH · Chương XI > Mục 1_
+
+1. Thị trường các-bon trong nước gồm các hoạt động trao đổi hạn ngạch phát thải khí nhà kính và tín chỉ các-bon thu được từ cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+2. Các cơ sở phát thải khí nhà kính phải thực hiện kiểm kê khí nhà kính thuộc danh mục quy định tại khoản 3 Điều 91 của Luật này được phân bổ hạn ngạch phát thải khí nhà kính và có quyền trao đổi, mua bán trên thị trường các-bon trong nước.
+
+3. Căn cứ xác định hạn ngạch phát thải khí nhà kính bao gồm:
+
+a) Chiến lược quốc gia về biến đổi khí hậu và chiến lược, quy hoạch phát triển khác có liên quan;
+
+b) Kết quả kiểm kê khí nhà kính cấp quốc gia, lĩnh vực và cơ sở thuộc danh mục quy định tại khoản 3 Điều 91 của Luật này;
+
+c) Lộ trình, phương thức giảm nhẹ phát thải khí nhà kính phù hợp với điều kiện của đất nước và cam kết quốc tế.
+
+4. Cơ sở phát thải khí nhà kính chỉ được phát thải khí nhà kính trong hạn ngạch đã được phân bổ; trường hợp có nhu cầu phát thải vượt hạn ngạch được phân bổ thì mua hạn ngạch của đối tượng khác thông qua thị trường các-bon trong nước.
+
+5. Cơ sở phát thải khí nhà kính thực hiện giảm phát thải khí nhà kính hoặc không sử dụng hết hạn ngạch phát thải được phân bổ thì được bán lại cho đối tượng khác có nhu cầu thông qua thị trường các-bon trong nước.
+
+6. Cơ sở phát thải khí nhà kính tham gia các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên được phép trao đổi tín chỉ các-bon trên thị trường các-bon trong nước.
+
+7. Cơ sở phát thải khí nhà kính tham gia thị trường các-bon trong nước thực hiện trao đổi, đấu giá, vay mượn, nộp trả, chuyển giao hạn ngạch, tín chỉ các-bon; thực hiện các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước, quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+8. Bộ Tài nguyên và Môi trường trình Thủ tướng Chính phủ phê duyệt tổng hạn ngạch phát thải khí nhà kính theo giai đoạn và hằng năm.
+
+9. Bộ Tài chính chủ trì, phối hợp với Bộ Tài nguyên và Môi trường và các Bộ, cơ quan ngang Bộ có liên quan thành lập thị trường các-bon trong nước.
+
+10. Bộ Tài nguyên và Môi trường tổ chức phân bổ hạn ngạch phát thải khí nhà kính cho các đối tượng theo quy định tại khoản 2 Điều này; tổ chức vận hành thị trường các-bon trong nước và tham gia thị trường các-bon thế giới.
+
+11. Chính phủ quy định chi tiết Điều này, chi phí phân bổ hạn ngạch phát thải khí nhà kính, lộ trình, thời điểm triển khai thị trường các-bon trong nước phù hợp với điều kiện kinh tế - xã hội của đất nước và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+##### Điều 140. Bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 1_
+
+1. Khuyến khích doanh nghiệp kinh doanh bảo hiểm thực hiện bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường.
+
+2. Căn cứ nhóm dự án đầu tư được phân loại theo quy định tại Điều 28 của Luật này, Chính phủ quy định chi tiết đối tượng phải mua bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường.
+
+3. Khuyến khích đối tượng không thuộc quy định tại khoản 2 Điều này mua bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường.
+
+#### Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ VÀ PHÁT TRIỂN KINH TẾ MÔI TRƯỜNG
+
+##### Điều 141. Ưu đãi, hỗ trợ về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Chính sách ưu đãi, hỗ trợ về bảo vệ môi trường được quy định như sau:
+
+a) Nhà nước thực hiện ưu đãi, hỗ trợ về đất đai, vốn; miễn, giảm thuế, phí đối với hoạt động bảo vệ môi trường; trợ giá, trợ cước vận chuyển đối với sản phẩm thân thiện môi trường và các ưu đãi, hỗ trợ khác đối với hoạt động bảo vệ môi trường theo quy định của pháp luật;
+
+b) Tổ chức, cá nhân thực hiện nhiều hoạt động bảo vệ môi trường được ưu đãi, hỗ trợ thì được hưởng ưu đãi, hỗ trợ tương ứng đối với các hoạt động đó;
+
+c) Trường hợp hoạt động bảo vệ môi trường cùng được ưu đãi, hỗ trợ theo quy định của Luật này và quy định khác của pháp luật có liên quan thì được hưởng ưu đãi, hỗ trợ theo văn bản có quy định mức ưu đãi, hỗ trợ cao hơn;
+
+d) Mức độ và phạm vi ưu đãi, hỗ trợ hoạt động bảo vệ môi trường được điều chỉnh bảo đảm phù hợp với chính sách về bảo vệ môi trường từng thời kỳ.
+
+2. Các hoạt động đầu tư kinh doanh về bảo vệ môi trường được ưu đãi, hỗ trợ bao gồm:
+
+a) Dự án đầu tư thuộc ngành, nghề thu gom, xử lý, tái chế hoặc tái sử dụng chất thải;
+
+b) Doanh nghiệp sản xuất, cung cấp công nghệ, thiết bị, sản phẩm và dịch vụ phục vụ các yêu cầu về bảo vệ môi trường gồm công nghệ xử lý chất thải kết hợp thu hồi năng lượng; công nghệ tiết kiệm năng lượng; dịch vụ xử lý nước thải sinh hoạt tập trung; dịch vụ quan trắc môi trường xung quanh; dịch vụ vận tải công cộng sử dụng năng lượng điện, nhiên liệu tái tạo; sản xuất năng lượng sạch, năng lượng tái tạo; sản xuất, cung cấp thiết bị quan trắc môi trường, thiết bị xử lý nước thải sinh hoạt tại chỗ, sản phẩm, dịch vụ thân thiện môi trường được chứng nhận Nhãn sinh thái Việt Nam.
+
+3. Các hoạt động bảo vệ môi trường không phải là hoạt động đầu tư kinh doanh được hưởng ưu đãi, hỗ trợ bao gồm:
+
+a) Hoạt động đổi mới công nghệ, cải tạo, nâng cấp công trình xử lý chất thải theo lộ trình do pháp luật về bảo vệ môi trường quy định;
+
+b) Hoạt động di dời hộ gia đình ra khỏi khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp hoặc di dời cơ sở đang hoạt động để đáp ứng khoảng cách an toàn về môi trường;
+
+c) Hoạt động đầu tư phát triển vốn tự nhiên, bảo vệ di sản thiên nhiên.
+
+4. Hoạt động nghiên cứu khoa học và phát triển công nghệ, chuyển giao công nghệ về bảo vệ môi trường được ưu đãi, hỗ trợ theo quy định của pháp luật về khoa học, công nghệ, chuyển giao công nghệ.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 142. Kinh tế tuần hoàn
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Kinh tế tuần hoàn là mô hình kinh tế trong đó các hoạt động thiết kế, sản xuất, tiêu dùng và dịch vụ nhằm giảm khai thác nguyên liệu, vật liệu, kéo dài vòng đời sản phẩm, hạn chế chất thải phát sinh và giảm thiểu tác động xấu đến môi trường.
+
+2. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh thực hiện lồng ghép kinh tế tuần hoàn ngay từ giai đoạn xây dựng chiến lược, quy hoạch, kế hoạch, chương trình, đề án phát triển; quản lý, tái sử dụng, tái chế chất thải.
+
+3. Cơ sở sản xuất, kinh doanh, dịch vụ có trách nhiệm thiết lập hệ thống quản lý và thực hiện biện pháp để giảm khai thác tài nguyên, giảm chất thải, nâng cao mức độ tái sử dụng và tái chế chất thải ngay từ giai đoạn xây dựng dự án, thiết kế sản phẩm, hàng hóa đến giai đoạn sản xuất, phân phối.
+
+4. Chính phủ quy định tiêu chí, lộ trình, cơ chế khuyến khích thực hiện kinh tế tuần hoàn phù hợp với điều kiện kinh tế - xã hội của đất nước.
+
+##### Điều 143. Phát triển ngành công nghiệp môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Công nghiệp môi trường là ngành kinh tế trong hệ thống ngành kinh tế Việt Nam cung cấp công nghệ, thiết bị và sản phẩm phục vụ yêu cầu về bảo vệ môi trường.
+
+2. Nhà nước đầu tư và có chính sách hỗ trợ tổ chức, cá nhân phát triển công nghiệp môi trường, thực hiện lộ trình mở cửa thị trường hàng hóa môi trường phù hợp với cam kết quốc tế.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 144. Phát triển dịch vụ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Dịch vụ môi trường là ngành kinh tế cung cấp dịch vụ đo lường, kiểm soát, hạn chế, phòng ngừa và giảm thiểu ô nhiễm môi trường nước, không khí, đất và sử dụng hiệu quả tài nguyên thiên nhiên; xử lý chất thải, các chất ô nhiễm khác; bảo tồn đa dạng sinh học và các dịch vụ khác có liên quan.
+
+2. Nhà nước có chính sách phát triển thị trường dịch vụ môi trường; thúc đẩy tự do hóa thương mại đối với dịch vụ môi trường theo lộ trình phù hợp với cam kết quốc tế; khuyến khích tổ chức, cá nhân đầu tư nghiên cứu, cung cấp dịch vụ môi trường.
+
+3. Khuyến khích tổ chức, cá nhân tham gia cung cấp dịch vụ môi trường trong các lĩnh vực sau đây:
+
+a) Thu gom, vận chuyển, tái chế, xử lý chất thải;
+
+b) Quan trắc, phân tích môi trường, đánh giá tác động môi trường;
+
+c) Cải tạo, phục hồi môi trường, hệ sinh thái các khu vực bị ô nhiễm, suy thoái;
+
+d) Tư vấn, chuyển giao công nghệ sản xuất thân thiện môi trường, công nghệ môi trường; công nghệ tiết kiệm năng lượng, sản xuất năng lượng sạch, năng lượng tái tạo;
+
+đ) Tư vấn, đào tạo, cung cấp thông tin về môi trường; năng lượng sạch, năng lượng tái tạo, tiết kiệm năng lượng;
+
+e) Giám định về môi trường đối với hàng hóa, máy móc, thiết bị, công nghệ;
+
+g) Giám định thiệt hại về môi trường, đa dạng sinh học; giám định các chất ô nhiễm có tác động trực tiếp đến sức khỏe con người;
+
+h) Các dịch vụ khác về bảo vệ môi trường.
+
+4. Giá cung cấp dịch vụ môi trường được thực hiện theo quy định của pháp luật về giá.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 145. Sản phẩm, dịch vụ thân thiện môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Sản phẩm, dịch vụ thân thiện môi trường là sản phẩm, dịch vụ được tạo ra từ các nguyên liệu, vật liệu, công nghệ sản xuất và quản lý thân thiện môi trường, giảm tác động tiêu cực đến môi trường trong quá trình sử dụng, thải bỏ, bảo đảm an toàn cho môi trường, sức khỏe con người và được cơ quan có thẩm quyền chứng nhận hoặc công nhận.
+
+2. Nhãn sinh thái Việt Nam là nhãn được cơ quan có thẩm quyền của Việt Nam chứng nhận cho sản phẩm, dịch vụ thân thiện môi trường. Việc quan trắc, phân tích, đánh giá sự phù hợp để đối chứng với tiêu chí Nhãn sinh thái Việt Nam đối với sản phẩm, dịch vụ phải được thực hiện bởi tổ chức quan trắc môi trường theo quy định của Luật này và tổ chức đánh giá sự phù hợp theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa, pháp luật về đo lường và pháp luật khác có liên quan.
+
+3. Việt Nam công nhận sản phẩm, dịch vụ thân thiện môi trường đã được tổ chức quốc tế, quốc gia ký thỏa thuận công nhận lẫn nhau với Việt Nam chứng nhận.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 146. Mua sắm xanh
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Mua sắm xanh là việc mua sắm các sản phẩm, dịch vụ thân thiện môi trường được chứng nhận Nhãn sinh thái Việt Nam hoặc được công nhận theo quy định của pháp luật.
+
+2. Ưu tiên thực hiện mua sắm xanh đối với dự án đầu tư, nhiệm vụ có sử dụng ngân sách nhà nước theo quy định của Chính phủ.
+
+##### Điều 147. Khai thác, sử dụng và phát triển vốn tự nhiên
+
+_21/VBHN-VPQH · Chương XI > Mục 2_
+
+1. Vốn tự nhiên là các nguồn tài nguyên thiên nhiên, gồm đất, nước, rừng, nguồn lợi thủy sản, khoáng sản, nhiên liệu hóa thạch, các nguồn năng lượng tự nhiên và các dịch vụ hệ sinh thái tự nhiên.
+
+2. Việc khai thác, sử dụng và phát triển vốn tự nhiên được thực hiện theo nguyên tắc sau đây:
+
+a) Vốn tự nhiên được kiểm kê, đánh giá phục vụ phát triển kinh tế - xã hội theo quy định của pháp luật;
+
+b) Nhà nước ưu tiên đầu tư duy trì, phát triển vốn tự nhiên có khả năng tái tạo, cung cấp dịch vụ hệ sinh thái tự nhiên;
+
+c) Nguồn thu từ vốn tự nhiên được ưu tiên tái đầu tư duy trì, phát triển vốn tự nhiên.
+
+3. Nhà nước khuyến khích tổ chức, cá nhân khai thác, sử dụng, phát huy lợi thế, đầu tư duy trì, phát triển vốn tự nhiên.
+
+4. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh thực hiện lồng ghép đầu tư phát triển vốn tự nhiên trong chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội.
+
+#### Mục 3. NGUỒN LỰC VỀ BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 148. Nguồn lực cho bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 3_
+
+1. Nhà nước bố trí nguồn lực thực hiện hoạt động bảo vệ môi trường sau đây:
+
+a) Quản lý chất thải, hỗ trợ xử lý chất thải;
+
+b) Xử lý, cải tạo, phục hồi chất lượng môi trường;
+
+c) Xây dựng hạ tầng kỹ thuật bảo vệ môi trường; trang thiết bị để bảo vệ môi trường; quan trắc môi trường;
+
+d) Kiểm tra, thanh tra, giám sát về bảo vệ môi trường;
+
+đ) Bảo tồn thiên nhiên, đa dạng sinh học; bảo vệ môi trường di sản thiên nhiên; ứng phó với biến đổi khí hậu;
+
+e) Nghiên cứu khoa học, phát triển, chuyển giao công nghệ môi trường;
+
+g) Truyền thông, nâng cao ý thức bảo vệ môi trường; giáo dục môi trường; phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường;
+
+h) Hoạt động hội nhập quốc tế và hợp tác quốc tế về bảo vệ môi trường;
+
+i) Các hoạt động quản lý nhà nước khác về bảo vệ môi trường theo quy định của pháp luật.
+
+2. Nguồn lực để thực hiện hoạt động bảo vệ môi trường quy định tại khoản 1 Điều này bao gồm:
+
+a) Ngân sách nhà nước chi thường xuyên, chi đầu tư phát triển cho bảo vệ môi trường;
+
+b) Nguồn vốn xã hội hóa cho bảo vệ môi trường.
+
+3. Ngân sách nhà nước có mục chi riêng cho hoạt động bảo vệ môi trường và bố trí tăng dần trong từng giai đoạn, phù hợp với khả năng ngân sách và yêu cầu, nhiệm vụ về bảo vệ môi trường.
+
+4. Chủ dự án đầu tư, cơ sở có trách nhiệm bảo đảm kinh phí cho các hoạt động bảo vệ môi trường sau đây:
+
+a) Đầu tư đổi mới công nghệ xử lý chất thải theo quy định của pháp luật;
+
+b) Đầu tư xây dựng, vận hành công trình bảo vệ môi trường theo quy định của pháp luật;
+
+c) Thực hiện chương trình quan trắc, giám sát môi trường (nếu có);
+
+d) Thực hiện kế hoạch phòng ngừa, ứng phó sự cố môi trường (nếu có);
+
+đ) Các hoạt động bảo vệ môi trường khác theo quy định của pháp luật.
+
+5. Kinh phí cho hoạt động bảo vệ môi trường quy định tại khoản 4 Điều này phải được thống kê, hạch toán và công khai trên hệ thống kế toán của cơ sở và báo cáo theo quy định của pháp luật.
+
+6. Bộ Tài nguyên và Môi trường hướng dẫn việc thống kê, theo dõi và công bố nguồn lực cho hoạt động bảo vệ môi trường.
+
+7. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này.
+
+##### Điều 149. Tín dụng xanh
+
+_21/VBHN-VPQH · Chương XI > Mục 3_
+
+1. Tín dụng xanh là tín dụng được cấp cho dự án đầu tư sau đây:
+
+a) Sử dụng hiệu quả tài nguyên thiên nhiên;
+
+b) Ứng phó với biến đổi khí hậu;
+
+c) Quản lý chất thải;
+
+d) Xử lý ô nhiễm, cải thiện chất lượng môi trường;
+
+đ) Phục hồi hệ sinh thái tự nhiên;
+
+e) Bảo tồn thiên nhiên và đa dạng sinh học;
+
+g) Tạo ra lợi ích khác về môi trường.
+
+2. Hoạt động cho vay của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Việt Nam đối với dự án đầu tư phải phù hợp với quy định về quản lý rủi ro môi trường trong hoạt động cho vay.
+
+3. Khuyến khích các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Việt Nam tài trợ, cho vay ưu đãi đối với dự án quy định tại khoản 1 Điều này.
+
+4. Thống đốc Ngân hàng Nhà nước hướng dẫn quản lý rủi ro về môi trường trong hoạt động cấp tín dụng của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Việt Nam.
+
+5. Chính phủ ban hành lộ trình thực hiện và cơ chế khuyến khích cấp tín dụng xanh.
+
+##### Điều 150. Trái phiếu xanh
+
+_21/VBHN-VPQH · Chương XI > Mục 3_
+
+1. Trái phiếu xanh là trái phiếu do Chính phủ, chính quyền địa phương, doanh nghiệp phát hành theo quy định của pháp luật về trái phiếu để huy động vốn cho hoạt động bảo vệ môi trường, dự án đầu tư mang lại lợi ích về môi trường.
+
+2. Nguồn tiền thu được từ phát hành trái phiếu xanh phải được hạch toán, theo dõi theo quy định của pháp luật về trái phiếu và sử dụng cho dự án đầu tư thuộc lĩnh vực bảo vệ môi trường, dự án đầu tư mang lại lợi ích về môi trường bao gồm:
+
+a) Cải tạo, nâng cấp công trình bảo vệ môi trường;
+
+b) Thay đổi công nghệ theo hướng áp dụng kỹ thuật hiện có tốt nhất;
+
+c) Áp dụng kinh tế tuần hoàn, kinh tế xanh, phát thải ít các-bon;
+
+d) Ngăn chặn và giảm thiểu ô nhiễm môi trường;
+
+đ) Cải tạo, phục hồi môi trường sau sự cố môi trường;
+
+e) Sử dụng hiệu quả tài nguyên thiên nhiên, tài nguyên đất, tiết kiệm năng lượng, phát triển nguồn năng lượng tái tạo;
+
+g) Xây dựng hạ tầng đa mục tiêu, thân thiện môi trường;
+
+h) Quản lý hiệu quả nguồn nước và xử lý nước thải;
+
+i) Thích ứng với biến đổi khí hậu, đầu tư phát triển vốn tự nhiên;
+
+k) Dự án đầu tư khác theo quy định.
+
+3. Chủ thể phát hành trái phiếu xanh phải cung cấp thông tin về đánh giá tác động môi trường, giấy phép môi trường của dự án đầu tư và sử dụng nguồn vốn huy động từ phát hành trái phiếu xanh cho nhà đầu tư.
+
+4. Chủ thể phát hành và nhà đầu tư mua trái phiếu xanh được hưởng các ưu đãi theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 151. Quỹ bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 3_
+
+1. Quỹ Bảo vệ môi trường Việt Nam, quỹ bảo vệ môi trường cấp tỉnh là tổ chức tài chính nhà nước, được thành lập ở trung ương, tỉnh, thành phố trực thuộc Trung ương để cho vay ưu đãi, nhận ký quỹ, tài trợ, hỗ trợ, đóng góp tài chính đầu tư cho hoạt động bảo vệ môi trường.
+
+Nhà nước khuyến khích doanh nghiệp, tổ chức, cá nhân thành lập quỹ bảo vệ môi trường.
+
+2. Thẩm quyền thành lập quỹ bảo vệ môi trường được quy định như sau:
+
+a) Thủ tướng Chính phủ quyết định việc thành lập, tổ chức và hoạt động của Quỹ Bảo vệ môi trường Việt Nam;
+
+b) Ủy ban nhân dân cấp tỉnh quyết định việc thành lập, tổ chức và hoạt động của quỹ bảo vệ môi trường cấp tỉnh;
+
+c) Tổ chức, doanh nghiệp, cá nhân thành lập quỹ bảo vệ môi trường và hoạt động theo quy định của pháp luật.
+
+3. Chính phủ quy định nguồn vốn hoạt động của Quỹ Bảo vệ môi trường Việt Nam, quỹ bảo vệ môi trường cấp tỉnh.
+
+##### Điều 152. Nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 3_
+
+1. Tổ chức, cá nhân đầu tư nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ về bảo vệ môi trường được hưởng ưu đãi và hỗ trợ của Nhà nước.
+
+2. Hoạt động nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ về bảo vệ môi trường được Nhà nước ưu đãi và hỗ trợ bao gồm:
+
+a) Sử dụng hiệu quả tài nguyên thiên nhiên, tiết kiệm năng lượng, bảo tồn thiên nhiên, đa dạng sinh học và thân thiện môi trường;
+
+b) Tái sử dụng, tái chế chất thải, xử lý chất thải, cải tạo và phục hồi môi trường;
+
+c) Kiểm soát, giảm thiểu ô nhiễm môi trường; quan trắc, dự báo các biến đổi môi trường;
+
+d) Nghiên cứu xây dựng các giải pháp ứng phó với biến đổi khí hậu.
+
+#### Mục 4. GIÁO DỤC VÀ TRUYỀN THÔNG VỀ BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 153. Giáo dục, đào tạo và bồi dưỡng về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 4_
+
+1. Nội dung, chương trình giáo dục của hệ thống giáo dục quốc dân được tích hợp, lồng ghép kiến thức, pháp luật về bảo vệ môi trường.
+
+2. Nhà nước ưu tiên đào tạo, bồi dưỡng nguồn nhân lực bảo vệ môi trường; đầu tư đào tạo, bồi dưỡng cán bộ, công chức lãnh đạo, quản lý, người làm công tác kỹ thuật về bảo vệ môi trường; khuyến khích tổ chức, cá nhân tham gia giáo dục về bảo vệ môi trường và đào tạo, bồi dưỡng nguồn nhân lực về bảo vệ môi trường.
+
+3. Bộ trưởng Bộ Giáo dục và Đào tạo chủ trì, phối hợp với Bộ trưởng Bộ Tài nguyên và Môi trường quy định nội dung, chương trình giáo dục, đào tạo về bảo vệ môi trường và phát triển nguồn nhân lực bảo vệ môi trường.
+
+##### Điều 154. Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XI > Mục 4_
+
+1. Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường được thực hiện thường xuyên và rộng rãi.
+
+2. Bộ Tài nguyên và Môi trường chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ, tổ chức chính trị - xã hội, cơ quan truyền thông, báo chí có trách nhiệm truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường.
+
+3. Bộ, cơ quan ngang Bộ chủ trì, phối hợp với Bộ Tài nguyên và Môi trường, các cơ quan truyền thông, báo chí có trách nhiệm truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường thuộc lĩnh vực quản lý.
+
+4. Ủy ban nhân dân cấp tỉnh chủ trì, phối hợp với các cơ quan truyền thông, báo chí có trách nhiệm truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường trên địa bàn.
+
+### Chương XII. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 155. Nguyên tắc hội nhập và hợp tác quốc tế về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XII_
+
+1. Hội nhập và hợp tác quốc tế về bảo vệ môi trường được thực hiện trên cơ sở bình đẳng, cùng có lợi, tăng cường sức mạnh tổng hợp và nâng cao vị thế, uy tín của quốc gia, tôn trọng độc lập chủ quyền và toàn vẹn lãnh thổ, tuân thủ pháp luật của mỗi bên, pháp luật quốc tế và cam kết trong các điều ước quốc tế, thỏa thuận quốc tế có liên quan đến môi trường.
+
+2. Điều ước quốc tế, thỏa thuận quốc tế có lợi cho việc bảo vệ môi trường của quốc gia, khu vực và toàn cầu, phù hợp với lợi ích và năng lực của Việt Nam được ưu tiên xem xét để ký kết.
+
+3. Tranh chấp quốc tế liên quan đến môi trường được giải quyết thông qua các biện pháp hòa bình, theo thông lệ, pháp luật quốc tế và pháp luật của các bên liên quan.
+
+##### Điều 156. Trách nhiệm trong hội nhập và hợp tác quốc tế về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XII_
+
+1. Nhà nước khuyến khích việc chủ động hội nhập quốc tế về bảo vệ môi trường, tập trung cho các lĩnh vực quản lý và bảo vệ các thành phần môi trường, bảo tồn đa dạng sinh học, tăng trưởng xanh, phát triển bền vững và ứng phó với biến đổi khí hậu; bảo đảm về nguồn lực và thực hiện đầy đủ nghĩa vụ đã cam kết trong điều ước quốc tế, thỏa thuận quốc tế có liên quan đến môi trường, đáp ứng xu thế hội nhập quốc tế, hỗ trợ cho hội nhập quốc tế về kinh tế.
+
+2. Nhà nước khuyến khích đầu tư, hợp tác và hỗ trợ quốc tế cho công tác quản lý nhà nước, đào tạo nguồn nhân lực, chia sẻ thông tin và dữ liệu môi trường, nghiên cứu khoa học, chuyển giao công nghệ tiên tiến, bảo tồn thiên nhiên, đa dạng sinh học và các hoạt động khác về bảo vệ môi trường; ứng phó, giải quyết sự cố môi trường và các vấn đề liên quan đến môi trường ở phạm vi quốc gia, khu vực, toàn cầu và xuyên biên giới.
+
+3. Tổ chức, cá nhân chủ động thực hiện các yêu cầu, điều kiện và tiêu chuẩn quốc tế liên quan đến môi trường được quốc tế công nhận và áp dụng rộng rãi để nâng cao năng lực cạnh tranh trong thương mại quốc tế; phòng ngừa và hạn chế tác động tiêu cực đến môi trường.
+
+4. Bộ Tài nguyên và Môi trường là cơ quan đầu mối tổng hợp các hoạt động hội nhập và hợp tác quốc tế về bảo vệ môi trường. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức thực hiện hội nhập và hợp tác quốc tế về bảo vệ môi trường trong phạm vi quản lý.
+
+### Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI, TỔ CHỨC CHÍNH TRỊ XÃ HỘI - NGHỀ NGHIỆP, TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VÀ CỘNG ĐỒNG DÂN CƯ TRONG BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 157. Trách nhiệm và quyền hạn của Mặt trận Tổ quốc Việt Nam
+
+_21/VBHN-VPQH · Chương XIII_
+
+1. Mặt trận Tổ quốc Việt Nam, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tuyên truyền, vận động các tổ chức thành viên và Nhân dân tham gia hoạt động bảo vệ môi trường.
+
+2. Mặt trận Tổ quốc Việt Nam thực hiện tư vấn, phản biện, giám sát việc thực hiện chính sách, pháp luật về bảo vệ môi trường theo quy định của pháp luật. Cơ quan quản lý nhà nước các cấp có trách nhiệm tạo điều kiện để Mặt trận Tổ quốc Việt Nam tham gia bảo vệ môi trường.
+
+##### Điều 158. Trách nhiệm và quyền hạn của tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp
+
+_21/VBHN-VPQH · Chương XIII_
+
+1. Tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp có trách nhiệm sau đây:
+
+a) Tuân thủ pháp luật về bảo vệ môi trường;
+
+b) Tham gia các hoạt động bảo vệ môi trường.
+
+2. Tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp có quyền sau đây:
+
+a) Được cung cấp và yêu cầu cung cấp thông tin về bảo vệ môi trường theo quy định của pháp luật;
+
+b) Tham vấn đối với dự án đầu tư có liên quan đến chức năng, nhiệm vụ, quyền hạn của mình;
+
+c) Tư vấn, phản biện về bảo vệ môi trường với cơ quan quản lý nhà nước và chủ dự án đầu tư, cơ sở có liên quan theo quy định của pháp luật;
+
+d) Tham gia hoạt động kiểm tra về bảo vệ môi trường tại dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp có liên quan đến chức năng, nhiệm vụ, quyền hạn của mình;
+
+đ) Kiến nghị cơ quan nhà nước có thẩm quyền xử lý hành vi vi phạm pháp luật về bảo vệ môi trường.
+
+3. Cơ quan quản lý nhà nước về môi trường các cấp có trách nhiệm tạo điều kiện để tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp thực hiện các quyền quy định tại khoản 2 Điều này.
+
+4. Chính phủ quy định chi tiết khoản 3 Điều này.
+
+##### Điều 159. Quyền và nghĩa vụ của cộng đồng dân cư
+
+_21/VBHN-VPQH · Chương XIII_
+
+1. Đại diện cộng đồng dân cư trên địa bàn chịu tác động môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp có quyền yêu cầu chủ dự án đầu tư, cơ sở cung cấp thông tin về bảo vệ môi trường thông qua đối thoại trực tiếp hoặc bằng văn bản; tổ chức tìm hiểu thực tế về công tác bảo vệ môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp; thu thập, cung cấp thông tin cho cơ quan có thẩm quyền và chịu trách nhiệm về thông tin cung cấp.
+
+2. Đại diện cộng đồng dân cư trên địa bàn chịu tác động môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp có quyền yêu cầu cơ quan quản lý nhà nước có liên quan cung cấp kết quả thanh tra, kiểm tra, xử lý đối với dự án đầu tư, cơ sở đó, trừ trường hợp các thông tin này thuộc bí mật nhà nước, bí mật của doanh nghiệp theo quy định của pháp luật.
+
+3. Đại diện cộng đồng dân cư có quyền tham gia đánh giá kết quả bảo vệ môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp; thực hiện biện pháp để bảo vệ quyền và lợi ích của cộng đồng dân cư theo quy định của pháp luật.
+
+4. Chủ dự án đầu tư, cơ sở phải thực hiện yêu cầu của đại diện cộng đồng dân cư phù hợp với quy định của pháp luật.
+
+5. Cơ quan quản lý nhà nước về môi trường các cấp có trách nhiệm xây dựng hệ thống trực tuyến tiếp nhận, xử lý, trả lời phản ánh, kiến nghị của tổ chức, cá nhân và cộng đồng dân cư về bảo vệ môi trường.
+
+### Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM, TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ MÔI TRƯỜNG
+
+##### Điều 160. Kiểm tra, thanh tra về bảo vệ môi trường, kiểm toán trong lĩnh vực môi trường
+
+_21/VBHN-VPQH · Chương XIV_
+
+1. Trách nhiệm tổ chức và chỉ đạo thực hiện kiểm tra, thanh tra về bảo vệ môi trường được quy định như sau:
+
+a) Bộ trưởng Bộ Tài nguyên và Môi trường tổ chức kiểm tra, thanh tra về bảo vệ môi trường trên phạm vi cả nước;
+
+b) Bộ trưởng Bộ Quốc phòng tổ chức kiểm tra, thanh tra về bảo vệ môi trường đối với dự án đầu tư, cơ sở thuộc bí mật nhà nước về quốc phòng;
+
+c) Bộ trưởng Bộ Công an tổ chức kiểm tra, thanh tra về bảo vệ môi trường đối với dự án đầu tư, cơ sở thuộc bí mật nhà nước về an ninh; chỉ đạo lực lượng Cảnh sát phòng, chống tội phạm về môi trường kiểm tra việc thực hiện pháp luật về bảo vệ môi trường;
+
+d) Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức kiểm tra, thanh tra về bảo vệ môi trường trên địa bàn; chỉ đạo việc tham gia phối hợp kiểm tra, thanh tra về bảo vệ môi trường đối với các trường hợp quy định tại điểm a khoản này hoặc theo yêu cầu của cơ quan có thẩm quyền;
+
+đ) Chủ tịch Ủy ban nhân dân cấp huyện tổ chức kiểm tra, thanh tra về bảo vệ môi trường trên địa bàn; chỉ đạo việc tham gia phối hợp kiểm tra, thanh tra về bảo vệ môi trường đối với các trường hợp quy định tại điểm d khoản này hoặc theo yêu cầu của cơ quan có thẩm quyền;
+
+e) Chủ tịch Ủy ban nhân dân cấp xã tổ chức kiểm tra về bảo vệ môi trường đối với hộ gia đình, cá nhân và đối tượng thuộc thẩm quyền tiếp nhận đăng ký môi trường trên địa bàn; chỉ đạo việc tham gia phối hợp kiểm tra, thanh tra về bảo vệ môi trường đối với các trường hợp quy định tại điểm đ khoản này hoặc theo yêu cầu của cơ quan có thẩm quyền.
+
+2. Thẩm quyền, tổ chức và hoạt động thanh tra chuyên ngành về bảo vệ môi trường được thực hiện theo quy định của pháp luật về thanh tra và các quy định đặc thù trong lĩnh vực bảo vệ môi trường như sau:
+
+a) Thanh tra theo kế hoạch;
+
+b) Thanh tra đột xuất được tiến hành theo quy định khi phát hiện cơ quan, tổ chức, cá nhân có dấu hiệu vi phạm pháp luật về bảo vệ môi trường; theo yêu cầu của việc giải quyết khiếu nại, tố cáo, phòng, chống tham nhũng hoặc do Bộ trưởng Bộ Tài nguyên và Môi trường, Chủ tịch Ủy ban nhân dân cấp tỉnh giao. Việc thanh tra đột xuất không được công bố trước trong trường hợp cần thiết;
+
+c) Trừ trường hợp thanh tra đột xuất theo quy định tại Luật này, số lần thanh tra về bảo vệ môi trường không quá một lần trong một năm đối với một tổ chức, cá nhân;
+
+d) Trong quá trình kiểm tra, thanh tra, cơ quan quản lý nhà nước về bảo vệ môi trường các cấp có trách nhiệm chuyển hồ sơ trường hợp có dấu hiệu tội phạm về môi trường cho cơ quan có thẩm quyền để điều tra, xử lý theo quy định của pháp luật; phối hợp với lực lượng Cảnh sát phòng, chống tội phạm về môi trường kiểm tra việc chấp hành pháp luật về bảo vệ môi trường đối với tổ chức, cá nhân khi có yêu cầu.
+
+3. Kiểm tra việc chấp hành pháp luật về bảo vệ môi trường là hoạt động kiểm tra của cơ quan nhà nước có thẩm quyền đối với tổ chức, cá nhân, trừ trường hợp kiểm tra để giải quyết các thủ tục hành chính quy định tại Luật này, được thực hiện như sau:
+
+a) Việc kiểm tra đột xuất không báo trước của cơ quan quản lý nhà nước về bảo vệ môi trường được thực hiện khi có căn cứ cho rằng tổ chức, cá nhân có dấu hiệu vi phạm pháp luật về bảo vệ môi trường hoặc do Bộ trưởng Bộ Tài nguyên và Môi trường, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định;
+
+b) Lực lượng Cảnh sát phòng, chống tội phạm về môi trường tiến hành kiểm tra đối với tổ chức, cá nhân khi có dấu hiệu hoạt động phạm tội, vi phạm pháp luật có liên quan đến tội phạm môi trường; khi có tố giác, tin báo về tội phạm, kiến nghị khởi tố hoặc có tin báo, phản ánh về vi phạm pháp luật liên quan đến tội phạm môi trường và thông tin cho cơ quan quản lý nhà nước về bảo vệ môi trường cùng cấp để phối hợp; phối hợp kiểm tra việc chấp hành quy định của pháp luật về bảo vệ môi trường trong các trường hợp khác đối với tổ chức, cá nhân theo kế hoạch được Bộ trưởng Bộ Tài nguyên và Môi trường hoặc Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt. Hằng năm, gửi văn bản thông báo kết quả kiểm tra, xử lý vi phạm pháp luật về bảo vệ môi trường đến cơ quan quản lý nhà nước về bảo vệ môi trường cùng cấp để tổng hợp, theo dõi.
+
+4. Hoạt động kiểm tra, thanh tra về bảo vệ môi trường bảo đảm không chồng chéo, không làm ảnh hưởng đến hoạt động sản xuất, kinh doanh, dịch vụ bình thường của tổ chức, cá nhân; có sự phối hợp của cơ quan quản lý nhà nước về bảo vệ môi trường, lực lượng Cảnh sát phòng, chống tội phạm về môi trường và các cơ quan khác có liên quan.
+
+5. Kiểm toán nhà nước thực hiện kiểm toán trong lĩnh vực môi trường theo quy định của Luật Kiểm toán nhà nước và quy định khác của pháp luật có liên quan.
+
+6. Chính phủ quy định chi tiết các khoản 2, 3 và 4 Điều này.
+
+##### Điều 161. Xử lý vi phạm
+
+_21/VBHN-VPQH · Chương XIV_
+
+1. Tổ chức, cá nhân vi phạm pháp luật về bảo vệ môi trường, gây ô nhiễm, suy thoái, sự cố môi trường, gây thiệt hại cho Nhà nước, tổ chức và cá nhân phải có trách nhiệm khắc phục ô nhiễm, phục hồi môi trường, bồi thường thiệt hại và bị xử lý theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+2. Người đứng đầu cơ quan, tổ chức, cán bộ, công chức, viên chức, nhân sự phụ trách về bảo vệ môi trường lợi dụng chức vụ, quyền hạn gây phiền hà, nhũng nhiễu cho tổ chức, cá nhân, bao che cho tổ chức, cá nhân vi phạm pháp luật về bảo vệ môi trường hoặc thiếu trách nhiệm để xảy ra ô nhiễm, sự cố môi trường thì tùy tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; trường hợp gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+
+##### Điều 162. Tranh chấp về môi trường
+
+_21/VBHN-VPQH · Chương XIV_
+
+1. Nội dung tranh chấp về môi trường bao gồm:
+
+a) Tranh chấp về quyền, trách nhiệm bảo vệ môi trường trong khai thác, sử dụng thành phần môi trường;
+
+b) Tranh chấp về xác định nguyên nhân gây ô nhiễm, suy thoái, sự cố môi trường;
+
+c) Tranh chấp về trách nhiệm xử lý, khắc phục hậu quả, bồi thường thiệt hại về môi trường.
+
+2. Việc giải quyết tranh chấp về môi trường được thực hiện theo quy định của pháp luật về dân sự, quy định của Luật này và quy định khác của pháp luật có liên quan. Giải quyết tranh chấp bồi thường thiệt hại về môi trường được thực hiện theo Điều 133 của Luật này và quy định khác của pháp luật có liên quan.
+
+3. Thời điểm để tính thời hiệu khởi kiện về môi trường là ngày tổ chức, cá nhân bị thiệt hại có quyền yêu cầu biết hoặc phải biết thiệt hại do hành vi vi phạm pháp luật về môi trường của tổ chức, cá nhân khác.
+
+4. Tranh chấp về môi trường trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam mà một hoặc các bên là tổ chức, cá nhân nước ngoài được giải quyết theo pháp luật của nước Cộng hòa xã hội chủ nghĩa Việt Nam, trừ trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác.
+
+##### Điều 163. Khiếu nại, tố cáo về môi trường
+
+_21/VBHN-VPQH · Chương XIV_
+
+1. Tổ chức, cá nhân có quyền khiếu nại về hành vi vi phạm pháp luật về bảo vệ môi trường của cơ quan, tổ chức, cá nhân theo quy định của pháp luật.
+
+2. Cá nhân có quyền tố cáo hành vi vi phạm pháp luật về bảo vệ môi trường với cơ quan, người có thẩm quyền theo quy định của pháp luật về tố cáo.
+
+### Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ MÔI TRƯỜNG
+
+##### Điều 164. Nội dung quản lý nhà nước về bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XV_
+
+1. Ban hành và tổ chức thực hiện chính sách, pháp luật; tiêu chuẩn, quy chuẩn kỹ thuật, hướng dẫn kỹ thuật; chiến lược, quy hoạch, kế hoạch; chương trình, đề án, dự án về bảo vệ môi trường.
+
+2. Thẩm định, phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường; cấp, cấp đổi, điều chỉnh, cấp lại, thu hồi giấy phép môi trường; đăng ký môi trường; cấp, cấp lại, thu hồi giấy chứng nhận về môi trường.
+
+3. Kiểm soát nguồn ô nhiễm; quản lý chất thải, chất lượng môi trường; cải tạo và phục hồi môi trường; bảo vệ môi trường di sản thiên nhiên, bảo tồn thiên nhiên và đa dạng sinh học; phòng ngừa, ứng phó sự cố môi trường.
+
+4. Xây dựng, quản lý hệ thống quan trắc môi trường; tổ chức quan trắc môi trường.
+
+5. Xây dựng, cập nhật hệ thống thông tin, cơ sở dữ liệu về môi trường, báo cáo về môi trường.
+
+6. Xây dựng và triển khai hệ thống giám sát và đánh giá các hoạt động thích ứng với biến đổi khí hậu; hệ thống đo đạc, báo cáo, thẩm định giảm nhẹ phát thải khí nhà kính.
+
+7. Kiểm kê khí nhà kính; xây dựng và cập nhật kịch bản, cơ sở dữ liệu về biến đổi khí hậu, nước biển dâng và ngập lụt đô thị; đánh giá khí hậu quốc gia; hướng dẫn việc sử dụng thông tin, dữ liệu về biến đổi khí hậu và lồng ghép nội dung ứng phó với biến đổi khí hậu vào chiến lược, quy hoạch.
+
+8. Tổ chức thực hiện thị trường các-bon trong nước; thực hiện cơ chế trao đổi tín chỉ, cam kết quốc tế về giảm nhẹ phát thải khí nhà kính.
+
+9. Thanh tra, kiểm tra; giải quyết khiếu nại, tố cáo; xử lý vi phạm pháp luật về bảo vệ môi trường; xác định thiệt hại và yêu cầu bồi thường thiệt hại về môi trường.
+
+10. Truyền thông, giáo dục môi trường, nâng cao nhận thức, ý thức về bảo vệ môi trường; đào tạo, bồi dưỡng chuyên môn, nghiệp vụ quản lý về bảo vệ môi trường.
+
+11. Tổ chức nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ, hội nhập và hợp tác quốc tế về bảo vệ môi trường.
+
+12. Bố trí kinh phí ngân sách nhà nước để thực hiện nhiệm vụ bảo vệ môi trường theo phân cấp ngân sách hiện hành; thống kê, theo dõi và công bố các nguồn chi cho bảo vệ môi trường.
+
+##### Điều 165. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Chính phủ
+
+_21/VBHN-VPQH · Chương XV_
+
+1. Thống nhất quản lý nhà nước về bảo vệ môi trường trong phạm vi cả nước; ban hành hoặc trình cấp có thẩm quyền ban hành văn bản quy phạm pháp luật, cơ chế, chính sách về bảo vệ môi trường.
+
+2. Quyết định chính sách về bảo vệ, cải thiện và giữ gìn môi trường; chỉ đạo tập trung giải quyết, khắc phục tình trạng ô nhiễm môi trường, suy thoái môi trường, cải thiện chất lượng môi trường ở các khu vực trọng điểm; kiểm soát ô nhiễm, ứng phó và khắc phục sự cố môi trường; phát triển năng lượng sạch, sản xuất và tiêu dùng bền vững; phát triển ngành công nghiệp môi trường, dịch vụ môi trường.
+
+3. Kiện toàn hệ thống cơ quan quản lý nhà nước về bảo vệ môi trường đáp ứng yêu cầu quản lý; phân công, phân cấp thực hiện quản lý nhà nước về bảo vệ môi trường; bố trí nguồn lực cho hoạt động bảo vệ môi trường; chỉ đạo nghiên cứu ứng dụng khoa học, công nghệ; hội nhập và hợp tác quốc tế về bảo vệ môi trường.
+
+4. Hằng năm, báo cáo Quốc hội về công tác bảo vệ môi trường.
+
+##### Điều 166. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Bộ Tài nguyên và Môi trường
+
+_21/VBHN-VPQH · Chương XV_
+
+Bộ Tài nguyên và Môi trường chịu trách nhiệm trước Chính phủ thống nhất quản lý nhà nước về bảo vệ môi trường và có trách nhiệm sau đây:
+
+1. Chủ trì xây dựng, ban hành hoặc trình cấp có thẩm quyền ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về bảo vệ môi trường; tiêu chuẩn, quy chuẩn kỹ thuật môi trường quốc gia; chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án về bảo vệ môi trường;
+
+2. Có ý kiến về nội dung đánh giá môi trường chiến lược; tổ chức thẩm định báo cáo đánh giá tác động môi trường; cấp, cấp đổi, điều chỉnh, cấp lại, thu hồi giấy phép môi trường; cấp, cấp đổi, cấp lại giấy chứng nhận về môi trường theo thẩm quyền;
+
+3. Chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện kiểm soát nguồn ô nhiễm; quản lý chất thải, chất lượng môi trường; cải tạo và phục hồi môi trường; bảo vệ môi trường di sản thiên nhiên, bảo tồn thiên nhiên và đa dạng sinh học; phòng ngừa, ứng phó sự cố môi trường theo quy định của pháp luật;
+
+4. Tổ chức xây dựng, quản lý mạng lưới quan trắc môi trường quốc gia; phê duyệt và tổ chức thực hiện các chương trình quan trắc môi trường; thông tin, cảnh báo về ô nhiễm môi trường theo quy định của pháp luật;
+
+5. Tổ chức xây dựng nội dung bảo vệ môi trường trong quy hoạch vùng; hướng dẫn việc xây dựng nội dung bảo vệ môi trường trong quy hoạch tỉnh, quy hoạch đơn vị hành chính - kinh tế đặc biệt;
+
+6. Tổ chức thống kê, xây dựng, duy trì và vận hành hệ thống thông tin, cơ sở dữ liệu về môi trường, báo cáo môi trường theo quy định của pháp luật;
+
+7. Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường, giáo dục, nâng cao nhận thức, ý thức về bảo vệ môi trường; đào tạo, bồi dưỡng chuyên môn, nghiệp vụ quản lý về bảo vệ môi trường theo quy định của pháp luật;
+
+8. Đề xuất chính sách về thuế, phí bảo vệ môi trường, phát hành trái phiếu xanh và các công cụ kinh tế khác để huy động, sử dụng nguồn lực cho bảo vệ môi trường theo quy định của pháp luật;
+
+9. Tổ chức xây dựng và triển khai hệ thống giám sát, đánh giá hoạt động thích ứng với biến đổi khí hậu cấp quốc gia; hệ thống đo đạc, báo cáo, thẩm định hoạt động giảm nhẹ phát thải khí nhà kính cấp quốc gia;
+
+10. Tổ chức thực hiện kiểm kê khí nhà kính cấp quốc gia; xây dựng, cập nhật cơ sở dữ liệu quốc gia, kịch bản biến đổi khí hậu; hướng dẫn việc sử dụng thông tin, dữ liệu về biến đổi khí hậu và lồng ghép nội dung ứng phó với biến đổi khí hậu vào chiến lược, quy hoạch;
+
+11. Tổng hợp để đề xuất phân bổ dự toán ngân sách nhà nước cho hoạt động bảo vệ môi trường của các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh và hướng dẫn việc thực hiện theo quy định của pháp luật về ngân sách nhà nước; hướng dẫn việc thống kê, theo dõi và công bố nguồn chi cho bảo vệ môi trường;
+
+12. Trình Chính phủ việc tham gia tổ chức quốc tế, ký kết điều ước quốc tế, thỏa thuận quốc tế về môi trường; thực hiện hội nhập và hợp tác quốc tế về bảo vệ môi trường trong các lĩnh vực thuộc phạm vi quản lý;
+
+13. Thanh tra, kiểm tra việc chấp hành pháp luật, trách nhiệm quản lý nhà nước về bảo vệ môi trường; giải quyết khiếu nại, tố cáo về môi trường; xác định thiệt hại và yêu cầu bồi thường thiệt hại về môi trường; xử lý vi phạm pháp luật về bảo vệ môi trường theo quy định của pháp luật;
+
+14. Tổ chức nghiên cứu khoa học, phát triển công nghệ, ứng dụng chuyển giao công nghệ trong lĩnh vực bảo vệ môi trường theo quy định của pháp luật;
+
+15. Phối hợp với Mặt trận Tổ quốc Việt Nam và cơ quan trung ương của tổ chức chính trị - xã hội trong việc tổ chức thực hiện chủ trương, chính sách, pháp luật của Nhà nước về bảo vệ môi trường, giám sát hoạt động về bảo vệ môi trường;
+
+16. Thực hiện nhiệm vụ bảo vệ môi trường khác do Chính phủ, Thủ tướng Chính phủ giao.
+
+##### Điều 167. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Bộ, cơ quan ngang Bộ
+
+_21/VBHN-VPQH · Chương XV_
+
+1. Bộ Quốc phòng có trách nhiệm tổ chức thực hiện pháp luật bảo vệ môi trường trong lĩnh vực quốc phòng; xây dựng, tổ chức lực lượng, phương tiện tham gia ứng phó, khắc phục sự cố môi trường; tham gia quan trắc môi trường xuyên biên giới, nước biển xa bờ theo quy định của pháp luật.
+
+2. Bộ Công an có trách nhiệm tổ chức thực hiện pháp luật về bảo vệ môi trường trong hoạt động của lực lượng Công an nhân dân; chỉ đạo, tổ chức hoạt động phòng, chống tội phạm và các hành vi vi phạm pháp luật có liên quan đến tội phạm về môi trường; bảo đảm an ninh, trật tự, an toàn xã hội trong lĩnh vực môi trường theo quy định của pháp luật; huy động lực lượng tham gia ứng phó, khắc phục sự cố môi trường theo quy định của pháp luật.
+
+3. Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm phối hợp với Bộ Tài nguyên và Môi trường thực hiện nhiệm vụ quản lý nhà nước về bảo vệ môi trường.
+
+4. Chính phủ quy định chi tiết trách nhiệm của các Bộ, cơ quan ngang Bộ trong thực hiện nhiệm vụ quản lý nhà nước về bảo vệ môi trường theo quy định của Luật này.
+
+##### Điều 168. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Ủy ban nhân dân các cấp
+
+_21/VBHN-VPQH · Chương XV_
+
+1. Ủy ban nhân dân cấp tỉnh, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:
+
+a) Xây dựng, ban hành hoặc trình Hội đồng nhân dân cùng cấp ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về bảo vệ môi trường; tiêu chuẩn, quy chuẩn kỹ thuật môi trường địa phương; chiến lược, kế hoạch, chương trình, đề án, dự án về bảo vệ môi trường của địa phương; nội dung về bảo vệ môi trường trong quy hoạch tỉnh;
+
+b) Tổ chức thẩm định, phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường; cấp, cấp đổi, điều chỉnh, cấp lại thu hồi giấy phép môi trường theo thẩm quyền;
+
+c) Chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện kiểm soát nguồn ô nhiễm; phòng ngừa, ứng phó sự cố môi trường trên địa bàn theo quy định của pháp luật; tổ chức quản lý các nguồn thải trên địa bàn theo phân công, phân cấp; chịu trách nhiệm trước Chính phủ về việc để xảy ra ô nhiễm môi trường trên địa bàn;
+
+d) Tổ chức theo dõi, giám sát, cảnh báo, quản lý chất lượng môi trường và quản lý chất thải trên địa bàn theo thẩm quyền và theo hướng dẫn của Bộ Tài nguyên và Môi trường; cải tạo, phục hồi môi trường; bảo vệ môi trường di sản thiên nhiên, bảo tồn thiên nhiên và đa dạng sinh học;
+
+đ) Đầu tư xây dựng, quản lý, vận hành mạng lưới quan trắc môi trường theo quy hoạch tổng thể quan trắc môi trường quốc gia; xây dựng, phê duyệt và tổ chức thực hiện chương trình quan trắc môi trường của địa phương; thông tin, cảnh báo về ô nhiễm môi trường theo quy định của pháp luật;
+
+e) Tổ chức điều tra, thống kê, cập nhật hệ thống thông tin, cơ sở dữ liệu về môi trường, báo cáo môi trường theo quy định của pháp luật;
+
+g) Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường; giáo dục, nâng cao nhận thức, ý thức về bảo vệ môi trường; đào tạo, bồi dưỡng chuyên môn, nghiệp vụ quản lý về bảo vệ môi trường theo quy định của pháp luật;
+
+h) Thanh tra, kiểm tra việc chấp hành pháp luật, trách nhiệm quản lý nhà nước về bảo vệ môi trường trên địa bàn; giải quyết khiếu nại, tố cáo về môi trường; đánh giá, yêu cầu bồi thường thiệt hại về môi trường; xử lý vi phạm pháp luật về bảo vệ môi trường theo quy định của pháp luật;
+
+i) Huy động và sử dụng nguồn lực cho công tác bảo vệ môi trường theo quy định của pháp luật; trình Hội đồng nhân dân cùng cấp bố trí kinh phí để thực hiện nhiệm vụ bảo vệ môi trường theo phân cấp ngân sách hiện hành; hướng dẫn, phân bổ, kiểm tra việc thực hiện chi ngân sách nhà nước cho hoạt động bảo vệ môi trường của địa phương;
+
+k) Tổ chức nghiên cứu, áp dụng tiến bộ khoa học, công nghệ; tham gia hoạt động hợp tác quốc tế về bảo vệ môi trường theo quy định của pháp luật;
+
+l) Thực hiện nhiệm vụ bảo vệ môi trường khác do Chính phủ, Thủ tướng Chính phủ giao.
+
+2. Ủy ban nhân dân cấp huyện, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:
+
+a) Xây dựng, ban hành hoặc trình cấp có thẩm quyền ban hành văn bản quy phạm pháp luật về bảo vệ môi trường, kế hoạch, chương trình, đề án, dự án về bảo vệ môi trường của địa phương;
+
+b) Cấp, cấp đổi, điều chỉnh, cấp lại, thu hồi giấy phép môi trường theo thẩm quyền;
+
+c) Chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện kiểm soát nguồn ô nhiễm; phòng ngừa, ứng phó sự cố môi trường trên địa bàn theo quy định của pháp luật; tổ chức quản lý các nguồn thải trên địa bàn theo phân công, phân cấp; chịu trách nhiệm trước Ủy ban nhân dân cấp tỉnh về việc để xảy ra ô nhiễm môi trường trên địa bàn;
+
+d) Tổ chức theo dõi, giám sát, cảnh báo, quản lý chất lượng môi trường và quản lý chất thải trên địa bàn theo thẩm quyền hoặc theo phân cấp của Ủy ban nhân dân cấp tỉnh; cải tạo, phục hồi môi trường; bảo tồn thiên nhiên và đa dạng sinh học;
+
+đ) Thanh tra, kiểm tra, xử lý vi phạm pháp luật về bảo vệ môi trường theo thẩm quyền hoặc chuyển người có thẩm quyền xử lý theo quy định của pháp luật; giải quyết khiếu nại, tố cáo, kiến nghị về bảo vệ môi trường;
+
+e) Truyền thông, phổ biến kiến thức, tuyên truyền pháp luật về bảo vệ môi trường; giáo dục, nâng cao nhận thức, ý thức về bảo vệ môi trường trong cộng đồng;
+
+g) Thông tin về môi trường, báo cáo môi trường theo quy định của pháp luật;
+
+h) Huy động và sử dụng nguồn lực cho công tác bảo vệ môi trường theo quy định của pháp luật; trình Hội đồng nhân dân cùng cấp hoặc cấp có thẩm quyền bố trí kinh phí để thực hiện nhiệm vụ bảo vệ môi trường theo phân cấp ngân sách hiện hành;
+
+i) Thực hiện nhiệm vụ bảo vệ môi trường khác do Ủy ban nhân dân cấp tỉnh giao.
+
+3. Ủy ban nhân dân cấp xã, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:
+
+a) Xây dựng, ban hành theo thẩm quyền và tổ chức thực hiện văn bản quy phạm pháp luật, quy chế, quy ước về giữ gìn vệ sinh, bảo vệ môi trường; xây dựng và tổ chức thực hiện dự án, nhiệm vụ về bảo vệ môi trường;
+
+b) Chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện kiểm soát nguồn ô nhiễm; tiếp nhận đăng ký môi trường; phòng ngừa, ứng phó sự cố môi trường trên địa bàn theo quy định của pháp luật; tổ chức quản lý các nguồn thải trên địa bàn theo phân công, phân cấp; chịu trách nhiệm trước Ủy ban nhân dân cấp huyện về việc để xảy ra ô nhiễm môi trường trên địa bàn;
+
+c) Tổ chức theo dõi, giám sát, cảnh báo, quản lý chất lượng môi trường và quản lý chất thải trên địa bàn theo thẩm quyền hoặc theo phân cấp của Ủy ban nhân dân cấp huyện; cải tạo, phục hồi môi trường; bảo tồn thiên nhiên và đa dạng sinh học;
+
+d) Truyền thông nâng cao nhận thức, xây dựng ý thức về bảo vệ môi trường trong cộng đồng; vận động người dân tham gia giữ gìn vệ sinh, bảo vệ môi trường; hướng dẫn cộng đồng dân cư trên địa bàn đưa nội dung bảo vệ môi trường vào hương ước, quy ước, xây dựng nông thôn mới, gia đình văn hóa;
+
+đ) Kiểm tra, xử lý vi phạm pháp luật về bảo vệ môi trường theo thẩm quyền hoặc chuyển người có thẩm quyền xử lý theo quy định của pháp luật; giải quyết khiếu nại, tố cáo, kiến nghị về bảo vệ môi trường theo thẩm quyền;
+
+e) Huy động và sử dụng nguồn lực cho công tác bảo vệ môi trường theo quy định của pháp luật;
+
+g) Tổ chức thu thập thông tin về môi trường, báo cáo môi trường theo quy định của pháp luật;
+
+h) Thực hiện nhiệm vụ bảo vệ môi trường khác do Ủy ban nhân dân cấp huyện giao.
+
+4. Trách nhiệm bảo vệ môi trường của chính quyền địa phương tại đơn vị hành chính - kinh tế đặc biệt do Quốc hội quy định khi thành lập đơn vị hành chính - kinh tế đặc biệt đó, trừ trường hợp pháp luật về đơn vị hành chính - kinh tế đặc biệt đã quy định.
+
+### Chương XVI. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 169. Sửa đổi, bổ sung một số luật có liên quan đến bảo vệ môi trường
+
+_21/VBHN-VPQH · Chương XVI_
+
+1. Bãi bỏ, sửa đổi, bổ sung một số điều của Luật Tài nguyên nước số 17/2012/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 08/2017/QH14 và Luật số 35/2018/QH14 như sau:
+
+a) Bãi bỏ Điều 37 và điểm đ khoản 1 Điều 38;
+
+b) Sửa đổi, bổ sung khoản 1 Điều 73 như sau:
+
+“1. Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh thực hiện việc cấp, gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép về tài nguyên nước.
+
+Việc cấp giấy phép môi trường trong đó có nội dung xả nước thải vào nguồn nước được thực hiện theo quy định của pháp luật về bảo vệ môi trường.”.
+
+2. Bãi bỏ điểm d khoản 1 Điều 44 và Điều 58 của Luật Thủy lợi số 08/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14 và Luật số 59/2020/QH14.
+
+3. Sửa đổi, bổ sung một số điều của Luật Đầu tư công số 39/2019/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 64/2020/QH14 như sau:
+
+a) Sửa đổi, bổ sung điểm g khoản 2 Điều 30 như sau:
+
+“g) Phân tích, đánh giá sơ bộ tác động xã hội; đánh giá sơ bộ tác động môi trường (nếu có) theo quy định của pháp luật về bảo vệ môi trường;”;
+
+b) Sửa đổi, bổ sung khoản 6 Điều 31 như sau:
+
+“6. Phân tích, đánh giá sơ bộ tác động xã hội; đánh giá sơ bộ tác động môi trường (nếu có) theo quy định của pháp luật về bảo vệ môi trường; xác định sơ bộ hiệu quả đầu tư về kinh tế - xã hội;”.
+
+4. Bãi bỏ, sửa đổi, bổ sung một số điểm trong Mục IX - Phí thuộc lĩnh vực tài nguyên và môi trường thuộc Phụ lục số 01 - Danh mục Phí, lệ phí ban hành kèm theo Luật Phí và lệ phí số 97/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 09/2017/QH14 và Luật số 23/2018/QH14 như sau:
+
+a) Sửa đổi, bổ sung điểm 1.4 như sau:
+
+| 1.4 | Phí thẩm định báo cáo đánh giá tác động môi trường | * Bộ Tài chính quy định đối với hoạt động thẩm định do cơ quan trung ương thực hiện; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động thẩm định do cơ quan địa phương thực hiện. |
+|---|---|---|
+
+b) Bổ sung điểm 1.6 vào sau điểm 1.5 như sau:
+
+| 1.6 | Phí thẩm định cấp, cấp lại, điều chỉnh giấy phép môi trường | * Bộ Tài chính quy định đối với hoạt động thẩm định do cơ quan trung ương thực hiện; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động thẩm định do cơ quan địa phương thực hiện. |
+|---|---|---|
+
+c) Bãi bỏ điểm 5.4, điểm 6.3 và tiểu mục 9.
+
+##### Điều 170. Hiệu lực thi hành
+
+_21/VBHN-VPQH · Chương XVI_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2022, trừ trường hợp quy định tại khoản 2 Điều này.
+
+2. Khoản 3 Điều 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2021.
+
+3. Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14, Luật số 39/2019/QH14 và Luật số 61/2020/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.
+
+##### Điều 171. Điều khoản chuyển tiếp
+
+_21/VBHN-VPQH · Chương XVI_
+
+1. Hồ sơ đầy đủ, hợp lệ đã được cơ quan nhà nước có thẩm quyền tiếp nhận để giải quyết theo thủ tục hành chính về môi trường trước ngày Luật này có hiệu lực thi hành được xử lý theo quy định của pháp luật tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Luật này.
+
+2. Quyết định phê duyệt báo cáo đánh giá tác động môi trường, báo cáo đánh giá tác động môi trường sơ bộ, báo cáo đánh giá tác động môi trường chi tiết, báo cáo đánh giá tác động môi trường bổ sung, báo cáo đánh giá tác động môi trường lập lại, đề án bảo vệ môi trường chi tiết và văn bản xác nhận đề án bảo vệ môi trường đơn giản, bản đăng ký đạt tiêu chuẩn môi trường, cam kết bảo vệ môi trường, kế hoạch bảo vệ môi trường đã được cơ quan nhà nước có thẩm quyền ban hành trước ngày Luật này có hiệu lực thi hành là văn bản tương đương với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường khi xem xét, cấp giấy phép môi trường.
+
+3. Quyết định phê duyệt đề án ký quỹ, cải tạo, phục hồi môi trường; dự án cải tạo, phục hồi môi trường; phương án cải tạo, phục hồi môi trường; phương án cải tạo, phục hồi môi trường bổ sung đã được cơ quan nhà nước có thẩm quyền ban hành trước ngày Luật này có hiệu lực thi hành là một phần của quyết định phê duyệt, văn bản xác nhận quy định tại khoản 2 Điều này đối với dự án khai thác khoáng sản khi xem xét, cấp giấy phép môi trường.
+
+4. Giấy chứng nhận, xác nhận có thời hạn về môi trường đã được cơ quan có thẩm quyền cấp trước ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại điểm d khoản 2 Điều 42 của Luật này, được tiếp tục sử dụng đến hết thời hạn.
+
+5. Giấy phép xả nước thải vào nguồn nước, giấy phép xả nước thải vào công trình thủy lợi đã được cấp theo quy định của Luật Tài nguyên nước và Luật Thủy lợi được tiếp tục sử dụng đến hết thời hạn của giấy phép và là một phần của giấy phép môi trường quy định tại Luật này. Tổ chức, cá nhân đã được cấp giấy phép xả nước thải vào nguồn nước, giấy phép xả nước thải vào công trình thủy lợi được đề nghị cơ quan có thẩm quyền cấp giấy phép môi trường trong trường hợp đã hoàn thành công trình, thiết bị xử lý khí thải, quản lý chất thải rắn theo quy định của Luật này.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+| VĂN PHÒNG QUỐC HỘI Số: 21/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 12 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
+|---|---|

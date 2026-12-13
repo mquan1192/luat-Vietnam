@@ -94,8 +94,6 @@ fetched_at: 2026-12-13T06:07:01.533545750+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 30.01.2015 09:21:42 +07:00 CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 VĂN PHÒNG QUỐC HỘI VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -126,7 +124,7 @@ Sĩ quan Quân đội nhân dân Việt Nam (sau đây gọi chung là sĩ quan)
 
 Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam số 16/1999/QH10.” Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013 hoạt động trong lĩnh vực quân sự, được Nhà nước phong quân hàm cấp Úy, cấp Tá, cấp Tướng.
+hoạt động trong lĩnh vực quân sự, được Nhà nước phong quân hàm cấp Úy, cấp Tá, cấp Tướng.
 
 Quân phục, cấp hiệu, phù hiệu, giấy chứng minh sĩ quan do Chính phủ quy định.
 
@@ -172,8 +170,6 @@ _01/VBHN-VPQH · Chương I_
 
 2. Sĩ quan được Nhà nước bảo đảm về chính sách, chế độ ưu đãi phù hợp với tính chất hoạt động đặc thù quân sự.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 ##### Điều 7. Giải thích từ ngữ
 
 _01/VBHN-VPQH · Chương I_
@@ -208,7 +204,7 @@ Khoản này được sắp xếp lại theo quy định tại Điều 2 của L
 
 Khoản này được sắp xếp lại và sửa lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013 9.9 Phong cấp bậc quân hàm sĩ quan là quyết định trao cấp bậc quân hàm cho người trở thành sĩ quan.
+9.9 Phong cấp bậc quân hàm sĩ quan là quyết định trao cấp bậc quân hàm cho người trở thành sĩ quan.
 
 10.10 Thăng cấp bậc quân hàm sĩ quan là quyết định đề bạt sĩ quan lên cấp bậc quân hàm cao hơn.
 
@@ -243,8 +239,6 @@ Khoản này được sắp xếp lại theo quy định tại Điều 2 của L
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 ##### Điều 9. Nhóm ngành sĩ quan
 
@@ -308,8 +302,6 @@ c) Tiểu đoàn trưởng, Chính trị viên Tiểu đoàn;
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 d) Trung đoàn trưởng, Chính ủy Trung đoàn; Chỉ huy trưởng Ban chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là cấp huyện), Chính trị viên Ban chỉ huy quân sự cấp huyện;
 
 đ) Lữ đoàn trưởng, Chính ủy Lữ đoàn;
@@ -343,8 +335,6 @@ gương mẫu chấp hành đường lối, chủ trương của Đảng, chính
 c) Có trình độ chính trị, khoa học quân sự và khả năng vận dụng sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đường lối, quan điểm, chủ trương của Đảng và Nhà nước vào nhiệm vụ xây dựng nền quốc phòng toàn dân, xây dựng quân đội nhân dân; có kiến thức về văn hóa, kinh tế, xã hội, pháp luật và các lĩnh vực khác; có năng lực hoạt động thực tiễn đáp ứng yêu cầu nhiệm vụ được giao;
 
 tốt nghiệp chương trình đào tạo theo quy định đối với từng chức vụ;
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 d) Có lý lịch rõ ràng, tuổi đời và sức khỏe phù hợp với chức vụ, cấp bậc quân hàm mà sĩ quan đảm nhiệm.
 
@@ -392,8 +382,6 @@ Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 1. Cấp bậc quân hàm cao nhất đối với chức vụ cơ bản của sĩ quan được quy định như sau:
 
 a) Trung đội trưởng: Thượng úy;
@@ -430,7 +418,7 @@ _01/VBHN-VPQH · Chương II_
 
 tốt nghiệp loại giỏi, loại khá ở những ngành đào tạo có tính chất đặc thù hoặc có Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013 thành tích xuất sắc trong công tác được phong quân hàm Trung úy, trường hợp đặc biệt được phong quân hàm cao hơn theo quy định của Bộ trưởng Bộ Quốc phòng.
+thành tích xuất sắc trong công tác được phong quân hàm Trung úy, trường hợp đặc biệt được phong quân hàm cao hơn theo quy định của Bộ trưởng Bộ Quốc phòng.
 
 2. Hạ sĩ quan, binh sỹ trong thời chiến; quân nhân chuyên nghiệp và công chức quốc phòng tại ngũ; cán bộ, công chức ngoài quân đội và những người tốt nghiệp đại học trở lên vào phục vụ tại ngũ được bổ nhiệm giữ chức vụ của sĩ quan thì được phong cấp bậc quân hàm sĩ quan tương xứng.
 
@@ -482,8 +470,6 @@ Sĩ quan được xét thăng quân hàm trước thời hạn quy định tại
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 2. Hoàn thành tốt chức trách, nhiệm vụ mà cấp bậc quân hàm hiện tại thấp hơn cấp bậc quân hàm cao nhất quy định đối với chức vụ mà sĩ quan đang đảm nhiệm từ hai bậc trở lên hoặc cấp bậc quân hàm hiện tại thấp hơn cấp bậc quân hàm cao nhất đối với chức vụ chỉ huy, quản lý.
 
 ##### Điều 19. Kéo dài thời hạn xét thăng quân hàm sĩ quan22
@@ -530,8 +516,6 @@ c) Điều chỉnh để phù hợp với năng lực, sức khỏe của sĩ qu
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 ##### Điều 22. Quan hệ cấp bậc, chức vụ của sĩ quan
 
 _01/VBHN-VPQH · Chương II_
@@ -572,8 +556,6 @@ d) Việc bổ nhiệm các chức vụ thuộc ngành Kiểm sát, Tòa án, Th
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 ### Chương III. NGHĨA VỤ, TRÁCH NHIỆM VÀ QUYỀN LỢI CỦA SĨ QUAN
 
 ##### Điều 26. Nghĩa vụ của sĩ quan
@@ -609,8 +591,6 @@ Sĩ quan có trách nhiệm sau đây:
 _01/VBHN-VPQH · Chương III_
 
 Sĩ quan không được làm những việc trái với pháp luật, kỷ luật quân đội và những việc mà pháp luật quy định cán bộ, công chức không được làm.
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 ##### Điều 29. Nghĩa vụ, trách nhiệm và quyền lợi của sĩ quan biệt phái24
 
@@ -649,8 +629,6 @@ Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 5. Khi có quyết định miễn nhiệm chức vụ thì được hưởng các quyền lợi theo cương vị mới;
 
@@ -697,8 +675,6 @@ d) Không còn đủ tiêu chuẩn quy định đối với sĩ quan tại ngũ.
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 2. Sĩ quan thôi phục vụ tại ngũ theo một trong các hình thức sau đây:
 
@@ -748,8 +724,6 @@ a) Nhà nước bảo đảm đào tạo về chuyên môn, nghiệp vụ cần 
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 b) Bảo lưu mức lương sĩ quan tại thời điểm chuyển ngành trong thời gian tối thiểu là 18 tháng;
 
 c) Khi nghỉ hưu được hưởng phụ cấp thâm niên tính theo thời gian phục vụ tại ngũ và cấp bậc quân hàm tại thời điểm chuyển ngành; trường hợp mức lương hiện hưởng thấp hơn mức lương sĩ quan tại thời điểm chuyển ngành thì được lấy mức lương sĩ quan tại thời điểm chuyển ngành để tính lương hưu;
@@ -790,7 +764,7 @@ Hạn tuổi cao nhất của sĩ quan dự bị quy định như sau:
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013 Cấp Úy:
+Cấp Úy:
 
 51;
 
@@ -846,8 +820,6 @@ a) Bộ trưởng Bộ Quốc phòng quyết định đối với sĩ quan dự 
 
 Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 b) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đối với sĩ quan dự bị giữ chức vụ chỉ huy Trung đoàn và tương đương, sĩ quan dự bị có cấp bậc quân hàm Thượng tá; Chủ tịch Ủy ban nhân dân cấp huyện quyết định đối với sĩ quan dự bị giữ chức vụ từ chỉ huy Tiểu đoàn và tương đương trở xuống, sĩ quan dự bị có cấp bậc quân hàm Trung tá trở xuống.
 
 3. Gọi sĩ quan dự bị làm nhiệm vụ khẩn cấp nhưng chưa đến mức động viên cục bộ và gọi sĩ quan dự bị vào phục vụ tại ngũ trong thời bình thời hạn là 2 năm do Bộ trưởng Bộ Quốc phòng quyết định.
@@ -881,8 +853,6 @@ Sĩ quan dự bị có trách nhiệm sau đây:
 3. Hoàn thành chức trách, nhiệm vụ được giao trong lực lượng dự bị động viên;
 
 4. Vào phục vụ tại ngũ theo quy định tại khoản 2 Điều 40 của Luật này.
-
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
 
 ##### Điều 43. Quyền lợi của sĩ quan dự bị
 
@@ -926,7 +896,7 @@ _01/VBHN-VPQH · Chương V_
 
 2. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện việc quản lý nhà nước về sĩ quan; chủ trì phối hợp với các bộ, cơ quan ngang bộ, cơ quan thuộc Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013 Chính phủ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương để thực hiện việc quản lý nhà nước về sĩ quan.
+Chính phủ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương để thực hiện việc quản lý nhà nước về sĩ quan.
 
 3. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Quốc phòng thực hiện việc quản lý nhà nước về sĩ quan; đào tạo, cung cấp cho quân đội những cán bộ phù hợp với yêu cầu quân sự; ưu tiên tiếp nhận, bố trí việc làm cho sĩ quan đã hoàn thành nhiệm vụ trong quân đội, có đủ điều kiện chuyển ngành theo kế hoạch của Chính phủ; bảo đảm điều kiện để thực hiện chính sách, chế độ đối với sĩ quan tại ngũ, sĩ quan thôi phục vụ tại ngũ và gia đình sĩ quan.
 
@@ -964,8 +934,6 @@ sĩ quan bị phạt tù thì đương nhiên bị tước quân hàm khi bản 
 
 3. Cơ quan, tổ chức, cá nhân vi phạm Luật này thì bị xử lý theo quy định của pháp luật.
 
-CÔNG BÁO/Số 195 + 196/Ngày 17-04-2013
-
 ### Chương VII. ĐIỀU KHOẢN THI HÀNH31
 
 ##### Điều 50. Hiệu lực thi hành
@@ -1001,8 +969,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -66,8 +66,6 @@ fetched_at: 2026-12-13T05:37:32.983646516+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 02.04.2015 10:00:03 +07:00 CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -112,8 +110,6 @@ a) Tài nguyên xác định;
 
 b) Tài nguyên dự báo.
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 2. Nhóm tài nguyên xác định phân thành 2 loại: trữ lượng và tài nguyên
 
 a) Loại trữ lượng được phân thành 3 cấp, gồm: cấp trữ lượng 111, cấp trữ lượng 121 và cấp trữ lượng 122;
@@ -156,7 +152,7 @@ _03/2015/TT-BTNMT · Chương II_
 
 1. Mức độ đánh giá địa chất:
 
-a) Xác định được các thông số cơ bản về hình dạng, kích thước, thế nằm, quy luật biến đổi hình thái, cấu tạo bên trong và sự biến đổi chiều dày của các thân CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015 quặng vàng gốc. Số lượng và kích thước các lớp, thấu kính đá kẹp không đạt chỉ tiêu tính trữ lượng bên trong thân quặng;
+a) Xác định được các thông số cơ bản về hình dạng, kích thước, thế nằm, quy luật biến đổi hình thái, cấu tạo bên trong và sự biến đổi chiều dày của các thân quặng vàng gốc. Số lượng và kích thước các lớp, thấu kính đá kẹp không đạt chỉ tiêu tính trữ lượng bên trong thân quặng;
 
 b) Phân chia được các kiểu quặng tự nhiên, hạng quặng công nghiệp trên cơ sở đặc điểm về thành phần khoáng vật, cấu tạo, kiến trúc, thành phần hóa học, tính chất cơ lý và tính chất công nghệ của quặng;
 
@@ -198,8 +194,6 @@ a) Xác định được những nét cơ bản về hình dạng, thế nằm, 
 
 b) Xác định sơ bộ được chiều dày, cấu tạo và mức độ ổn định của thân quặng vàng gốc;
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 c) Chất lượng quặng vàng gốc được xác định sơ bộ theo kết quả lấy mẫu ở các vết lộ tự nhiên, công trình dọn sạch, hào, giếng, khoan hoặc ngoại suy theo tài liệu của khoảnh liền kề có mức độ đánh giá địa chất chi tiết hơn;
 
 d) Các yếu tố tự nhiên quyết định điều kiện khai thác mỏ chưa bắt buộc đánh giá chi tiết, chủ yếu được tìm hiểu sơ bộ và lấy tương tự ở các vùng liền kề đã được đánh giá chi tiết hơn;
@@ -238,7 +232,7 @@ d) Nhóm mỏ rất phức tạp (IV).
 
 a) Nhóm mỏ đơn giản (I):
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015 Gồm những mỏ hoặc một phần mỏ có cấu trúc địa chất đơn giản với các thân quặng dạng mạch, thấu kính lớn có thế nằm ngang hoặc dốc thoải, các thân quặng có hình dạng đơn giản; chiều dày thân quặng ổn định, hệ số biến đổi chiều dày theo công trình không lớn hơn 40%; hàm lượng các thành phần có ích chính phân bố đồng đều, hệ số biến đổi hàm lượng theo mẫu đơn không lớn hơn 40% và hệ số chứa quặng từ 0,8 - 1,0;
+Gồm những mỏ hoặc một phần mỏ có cấu trúc địa chất đơn giản với các thân quặng dạng mạch, thấu kính lớn có thế nằm ngang hoặc dốc thoải, các thân quặng có hình dạng đơn giản; chiều dày thân quặng ổn định, hệ số biến đổi chiều dày theo công trình không lớn hơn 40%; hàm lượng các thành phần có ích chính phân bố đồng đều, hệ số biến đổi hàm lượng theo mẫu đơn không lớn hơn 40% và hệ số chứa quặng từ 0,8 - 1,0;
 
 b) Nhóm mỏ tương đối phức tạp (II):
 
@@ -265,8 +259,6 @@ _03/2015/TT-BTNMT · Chương III_
 3. Trình tự thăm dò được xây dựng trên cơ sở phù hợp với mức độ phức tạp về cấu trúc địa chất, quy mô trữ lượng và giá trị kinh tế mỏ.
 
 4. Thực hiện công tác thăm dò trên toàn bộ diện tích và chiều sâu tồn tại của thân quặng trong ranh giới được lựa chọn trong đề án thăm dò khoáng sản.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 ##### Điều 11. Yêu cầu về cơ sở địa hình và công tác trắc địa
 
@@ -306,8 +298,6 @@ e) Các thân quặng có góc dốc lớn, cần áp dụng phương pháp khoa
 
 g) Công trình thăm dò phải cắt qua hết chiều dày thân quặng.
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 2. Bố trí công trình và lựa chọn mật độ mạng lưới thăm dò:
 
 a) Bố trí công trình thăm dò bảo đảm đánh giá toàn diện đặc điểm về cấu tạo địa chất, hình thái, kích thước, điều kiện thế nằm, mức độ ổn định về chiều dày và chất lượng các thân quặng;
@@ -345,8 +335,6 @@ _03/2015/TT-BTNMT · Chương III_
 1. Toàn bộ mẫu được đập, nghiền đến cỡ hạt có kích thước nhỏ hơn 1mm, việc gia công và rút gọn tiếp theo được thực hiện theo sơ đồ gia công cho từng mỏ.
 
 2. Chất lượng gia công mẫu phải được kiểm tra một cách có hệ thống ở các công đoạn, phải kiểm tra sự tuân thủ sơ đồ gia công mẫu.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 3. Trường hợp quặng chứa vàng tự sinh cần rửa đãi thu hồi các hạt vàng tự sinh trước khi đập nghiền ở các cỡ rây 0,1mm.
 
@@ -388,8 +376,6 @@ a) Thu thập tài liệu khí tượng thủy văn khu vực thăm dò tối th
 
 b) Kết quả thăm dò phải đánh giá được các tầng chứa nước chính có thể làm ngập lụt mỏ, đặc biệt ở phần mỏ có nhiều khả năng ngập lụt nhất để giải quyết vấn đề thoát nước, tháo khô mỏ;
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 c) Đối với các tầng chứa nước phải xác định chiều dày, thành phần thạch học, điều kiện cấp nước; phải xác định quan hệ giữa các tầng chứa nước với nhau; quan hệ giữa nước mặt, mực nước ngầm và các thông số liên quan khác;
 
 d) Phải nghiên cứu thành phần hóa học và vi sinh của nước, đánh giá khả năng ăn mòn bê tông, kim loại, hàm lượng các thành phần có ích, có hại trong nước;
@@ -427,8 +413,6 @@ _03/2015/TT-BTNMT · Chương III_
 _03/2015/TT-BTNMT · Chương III_
 
 1. Việc tính trữ lượng, tài nguyên quặng vàng gốc phải căn cứ vào chỉ tiêu tính trữ lượng được luận giải chi tiết trong Báo cáo kết quả thăm dò khoáng sản cho từng mỏ.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 2. Phương pháp tính trữ lượng và tài nguyên quặng vàng gốc phải được lựa chọn phù hợp với đặc điểm cấu trúc thân quặng trong từng mỏ. Khuyến khích áp dụng các phần mềm chuyên dụng để tính trữ lượng.
 
@@ -470,7 +454,7 @@ _03/2015/TT-BTNMT · Chương IV_
 
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
-Trần Hồng Hà CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
+Trần Hồng Hà
 
 Phụ lục 1 Bảng phân cấp trữ lượng và cấp tài nguyên khoáng sản rắn (Ban hành kèm theo Thông tư số 03/2015/TT-BTNMT ngày 13 tháng 02 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định về thăm dò và phân cấp trữ lượng, cấp tài nguyên khoáng sản vàng gốc) Mức độ nghiên cứu địa chất Dự báo Chắc chắn Tin cậy Dự tính Mức độ hiệu quả kinh tế Có hiệu quả kinh tế Chưa rõ hiệu quả kinh tế Phỏng đoán Trữ lượng 111 c Trữ lượng 121 Có tiềm năng hiệu quả kinh tế Suy đoán Trữ lượng 122 Tài nguyên 211 c Tài nguyên 221 Tài nguyên 222 Tài nguyên 331 e Tài nguyên 332 e c - Nghiên cứu khả thi.
 
@@ -478,7 +462,7 @@ Phụ lục 1 Bảng phân cấp trữ lượng và cấp tài nguyên khoáng s
 
 e - Nghiên cứu khái quát.
 
-Tài nguyên 333 e Tài Tài nguyên nguyên 334a 334b CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
+Tài nguyên 333 e Tài Tài nguyên nguyên 334a 334b
 
 Phụ lục 2 Mạng lưới định hướng các công trình thăm dò mỏ vàng gốc (Ban hành kèm theo Thông tư số 03/2015/TT-BTNMT ngày 13 tháng 02 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định về thăm dò và phân cấp trữ lượng, cấp tài nguyên khoáng sản vàng gốc) Nhóm mỏ
 

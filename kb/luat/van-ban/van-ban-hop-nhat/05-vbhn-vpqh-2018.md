@@ -33,7 +33,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
 
 ## Mục lục
 
-- **Chương I. NHỮNG QUY ÐỊNH CHUNG**
+- **Chương I. NHỮNG QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
   - Điều 2. Giải thích từ ngữ
   - Điều 3. Dự trữ quốc gia về thuốc, nguyên liệu làm thuốc
@@ -173,7 +173,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
   - Điều 113. Trách nhiệm của Bảo hiểm xã hội Việt Nam trong quản lý giá thuốc
   - Điều 114. Trách nhiệm của các cơ sở thực hiện đầu thầu thuốc
 - **Chương XIV. ĐIỀU KHOẢN THI HÀNH**
-  - Điều 115. Ðiều khoản chuyển tiếp
+  - Điều 115. Điều khoản chuyển tiếp
   - Điều 116. Hiệu lực thi hành
 
 ## Toàn văn
@@ -198,7 +198,7 @@ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 Quốc hội ban hành Luật Dược.
 
-### Chương I. NHỮNG QUY ÐỊNH CHUNG
+### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
 ##### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
 
@@ -960,7 +960,7 @@ d) Cơ sở y tế thuộc lực lượng vũ trang nhân dân có hoạt độn
 
 2. Điều kiện hoạt động của các cơ sở tại khoản 1 Điều này được quy định như sau:
 
-a) Cơ sở quy định tại điểm a khoản 1 Điều này phải tuân thủ điều kiện kinh doanh quy định tại khoản 1 Ðiều 33 của Luật này;
+a) Cơ sở quy định tại điểm a khoản 1 Điều này phải tuân thủ điều kiện kinh doanh quy định tại khoản 1 Điều 33 của Luật này;
 
 b) Cơ sở quy định tại điểm b khoản 1 Điều này phải là cơ sở có đăng ký kinh doanh, có điều kiện bảo quản thuốc phù hợp với điều kiện bảo quản ghi trên nhãn thuốc, có người chịu trách nhiệm chuyên môn có văn bằng chuyên môn sơ cấp dược trở lên và chỉ được bán thuốc thuộc Danh mục thuốc được bán tại kệ thuốc do Bộ trưởng Bộ Y tế quy định;
 
@@ -2630,7 +2630,7 @@ _05/VBHN-VPQH · Chương XIII_
 
 ### Chương XIV. ĐIỀU KHOẢN THI HÀNH
 
-##### Điều 115. Ðiều khoản chuyển tiếp
+##### Điều 115. Điều khoản chuyển tiếp
 
 _05/VBHN-VPQH · Chương XIV_
 

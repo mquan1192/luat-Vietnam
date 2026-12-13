@@ -45,8 +45,6 @@ fetched_at: 2026-12-13T06:07:09.411535086+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 28.09.2015 14:59:24 +07:00 CÔNG BÁO/Số 651 + 652/Ngày 11-11-2012
-
 VĂN PHÒNG QUỐC HỘI VĂN BẢN HỢP NHẤT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -78,8 +76,6 @@ Pháp lệnh số 05/2012/UBTVQH13 sửa đổi, bổ sung một số điều c�
 Căn cứ Nghị quyết số 23/2012/QH13 ngày 12 tháng 6 năm 2012 của Quốc hội về chương trình xây dựng luật, pháp lệnh năm 2013, điều chỉnh chương trình xây dựng luật, pháp lệnh năm 2012 và nhiệm kỳ Quốc hội khóa XIII;
 
 Ủy ban thường vụ Quốc hội ban hành Pháp lệnh Sửa đổi, bổ sung một số điều của Pháp lệnh quy định danh hiệu vinh dự Nhà nước “Bà mẹ Việt Nam anh hùng””.
-
-CÔNG BÁO/Số 651 + 652/Ngày 11-11-2012
 
 ##### Điều 1
 
@@ -127,8 +123,6 @@ Nhà nước “Bà mẹ Việt Nam anh hùng”, có hiệu lực kể từ ng�
 
 Nhà nước “Bà mẹ Việt Nam anh hùng”, có hiệu lực kể từ ngày 01 tháng 01 năm 2013.
 
-CÔNG BÁO/Số 651 + 652/Ngày 11-11-2012
-
 ##### Điều 6
 
 Những người đã được tặng danh hiệu “Bà mẹ Việt Nam anh hùng” nếu tỏ ra không còn xứng đáng với danh hiệu ấy nữa, thì Chính phủ xem xét, đề nghị Chủ tịch nước quyết định xóa bỏ danh hiệu đã được tặng, thu hồi Bằng, Huy hiệu “Bà mẹ Việt Nam anh hùng”4.
@@ -162,8 +156,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

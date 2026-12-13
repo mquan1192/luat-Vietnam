@@ -88,8 +88,6 @@ fetched_at: 2026-12-13T06:05:17.504749639+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 01.02.2016 15:25:19 +07:00 CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -134,7 +132,7 @@ Luật tổ chức cơ quan điều tra hình sự số 99/2015/QH13 có căn c�
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật tổ chức cơ quan điều tra hình sự.” CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
+Quốc hội ban hành Luật tổ chức cơ quan điều tra hình sự.”
 
 4. Sĩ quan, hạ sĩ quan chuyên môn kỹ thuật là công dân Việt Nam, có trình độ chuyên môn kỹ thuật, hoạt động trong Công an nhân dân được phong, thăng cấp bậc hàm cấp tá, cấp úy, hạ sĩ quan.
 
@@ -173,8 +171,6 @@ _04/VBHN-VPQH · Chương I_
 1. Công dân có đủ tiêu chuẩn về chính trị, phẩm chất đạo đức, trình độ học vấn, sức khỏe, có nguyện vọng và năng khiếu phù hợp với công tác công an thì có thể được tuyển chọn vào Công an nhân dân.
 
 2. Công an nhân dân được ưu tiên tuyển chọn sinh viên, học sinh xuất sắc tốt nghiệp ở các học viện, trường đại học, cao đẳng, trung cấp chuyên nghiệp, dạy nghề có đủ tiêu chuẩn để đào tạo, bổ sung vào Công an nhân dân.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 ##### Điều 8. Nghĩa vụ tham gia Công an nhân dân
 
@@ -218,8 +214,6 @@ Công an nhân dân
 
 2. Việc phối hợp giữa Quân đội nhân dân, Dân quân tự vệ với Công an nhân dân do Chính phủ quy định.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 ##### Điều 13. Trách nhiệm và chế độ, chính sách đối với cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, giúp đỡ Công an nhân dân
 
 _04/VBHN-VPQH · Chương I_
@@ -246,8 +240,6 @@ _04/VBHN-VPQH · Chương II_
 
 1. Thu thập thông tin, phân tích, đánh giá, dự báo tình hình và đề xuất với Đảng, Nhà nước ban hành, chỉ đạo thực hiện đường lối, chính sách, pháp luật, chiến lược bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm; tham gia thẩm định, đánh giá tác động về an ninh quốc gia, trật tự, an toàn xã hội đối với quy hoạch, kế hoạch, dự án phát triển kinh tế - xã hội; kết hợp chặt chẽ nhiệm vụ bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm với nhiệm vụ xây dựng, phát triển kinh tế, văn hóa, xã hội; phối hợp có hiệu quả hoạt động an ninh với hoạt động quốc phòng và đối ngoại.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 2. Chủ động phòng ngừa, phát hiện, ngăn chặn, đấu tranh làm thất bại âm mưu, hoạt động xâm phạm an ninh quốc gia, loại trừ nguy cơ đe dọa an ninh quốc gia;
 
 bảo vệ Đảng, Nhà nước và chế độ xã hội chủ nghĩa, bảo vệ độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc; bảo vệ an ninh chính trị, an ninh trong các lĩnh vực tư tưởng - văn hóa, kinh tế, quốc phòng, đối ngoại, thông tin, xã hội, môi trường và các lợi ích khác của quốc gia; bảo vệ khối đại đoàn kết toàn dân tộc; bảo vệ tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản, quyền tự do, dân chủ của công dân, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.
@@ -264,8 +256,6 @@ Chủ động phòng ngừa, phát hiện, ngăn chặn, đấu tranh chống t�
 
 7. Thực hiện quản lý về thi hành án hình sự; quản lý trại giam, cơ sở giáo dục bắt buộc, trường giáo dưỡng, trại tạm giam, nhà tạm giữ; tổ chức thi hành bản án, quyết định về hình sự, biện pháp tư pháp, thực hiện nhiệm vụ hỗ trợ hoạt động tư pháp theo quy định của pháp luật.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 8. Thực hiện quản lý về xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; xử phạt vi phạm hành chính và áp dụng các biện pháp xử lý hành chính theo quy định của pháp luật; bảo đảm an ninh, trật tự trong việc thực hiện quyết định cưỡng chế khi có yêu cầu của cơ quan có thẩm quyền.
 
 9. Thực hiện quản lý về cư trú, cơ sở dữ liệu quốc gia về dân cư, căn cước công dân, con dấu, trật tự, an toàn giao thông, trật tự công cộng, vũ khí, vật liệu nổ, công cụ hỗ trợ, phòng cháy, chữa cháy theo quy định của pháp luật; cấp thẻ Căn cước công dân; đăng ký, cấp biển số phương tiện giao thông cơ giới đường bộ; thực hiện công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ; thực hiện quản lý về an ninh, trật tự các ngành, nghề kinh doanh có điều kiện và dịch vụ bảo vệ theo quy định của pháp luật.
@@ -281,8 +271,6 @@ CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 14. Được sử dụng vũ khí, vật liệu nổ, công cụ hỗ trợ để tấn công, truy bắt tội phạm, ngăn chặn người đang thực hiện hành vi phạm tội hoặc hành vi vi phạm pháp luật khác và để phòng vệ chính đáng theo quy định của luật.
 
 15. Quyết định hoặc kiến nghị tạm đình chỉ, đình chỉ hoạt động của cơ quan, tổ chức, cá nhân có hành vi gây nguy hại hoặc đe dọa gây nguy hại đến an ninh quốc gia, trật tự, an toàn xã hội; yêu cầu cơ quan, tổ chức, cá nhân cung cấp thông tin, tài liệu, đồ vật khi có căn cứ xác định liên quan đến hoạt động xâm phạm an ninh quốc gia, trật tự, an toàn xã hội theo quy định của pháp luật. Huy động, trưng dụng theo quy định của pháp luật phương tiện thông tin, phương tiện giao thông, phương tiện khác và người đang sử dụng, điều khiển phương tiện đó trong trường hợp cấp bách để bảo vệ an ninh quốc gia, trật tự, an toàn xã hội hoặc để ngăn chặn hậu quả thiệt hại cho xã hội đang xảy ra hoặc có nguy cơ xảy ra.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 16. Thực hiện các biện pháp bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội khi có tình trạng chiến tranh, tình trạng khẩn cấp hoặc khi có nguy cơ đe dọa an ninh quốc gia, trật tự, an toàn xã hội nhưng chưa đến mức ban bố tình trạng khẩn cấp theo quy định của pháp luật.
 
@@ -315,8 +303,6 @@ d) Công an xã, phường, thị trấn.
 3. Công an xã là lực lượng nòng cốt trong phong trào toàn dân bảo vệ an ninh Tổ quốc, bảo đảm an ninh, trật tự, an toàn xã hội ở cơ sở. Chức năng, nhiệm vụ, quyền hạn, tổ chức, hoạt động và chế độ, chính sách đối với Công an xã do luật quy định.
 
 4. Căn cứ yêu cầu bảo đảm an ninh, trật tự, trong phạm vi nhiệm vụ, quyền hạn của mình, Bộ trưởng Bộ Công an quyết định thành lập các đồn, trạm Công an và các đơn vị độc lập bố trí tại những địa bàn cần thiết; quy định việc điều động sĩ quan, hạ sĩ quan Công an nhân dân đảm nhiệm các chức danh Công an xã.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 ##### Điều 17. Thẩm quyền quy định cụ thể chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức trong Công an nhân dân
 
@@ -368,7 +354,7 @@ a) Sĩ quan cấp tướng có bốn bậc:
 
 Thượng tướng;
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 Trung tướng;
+Trung tướng;
 
 Thiếu tướng;
 
@@ -434,7 +420,7 @@ a) Hạ sĩ quan có ba bậc:
 
 Thượng sĩ;
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 Trung sĩ;
+Trung sĩ;
 
 Hạ sĩ;
 
@@ -498,7 +484,7 @@ Trung úy lên Thượng úy:
 
 3 năm;
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 Thượng úy lên Đại úy:
+Thượng úy lên Đại úy:
 
 3 năm;
 
@@ -547,8 +533,6 @@ _04/VBHN-VPQH · Chương IV_
 1. Chức vụ cơ bản của sĩ quan gồm có:
 
 a) Bộ trưởng Bộ Công an;
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 b) Tổng cục trưởng, Tư lệnh;
 
@@ -600,7 +584,7 @@ Trợ lý Bộ trưởng Bộ Công an;
 
 Cục trưởng các cục: Cơ yếu; Tài chính; Kế hoạch và Đầu tư;
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 Cục trưởng các cục về tham mưu, chính trị, nghiệp vụ thuộc Tổng cục An ninh, trừ Cục trưởng Cục Hậu cần, Chánh Văn phòng thường trực Ban chỉ đạo về nhân quyền và Chánh Thanh tra Tổng cục;
+Cục trưởng các cục về tham mưu, chính trị, nghiệp vụ thuộc Tổng cục An ninh, trừ Cục trưởng Cục Hậu cần, Chánh Văn phòng thường trực Ban chỉ đạo về nhân quyền và Chánh Thanh tra Tổng cục;
 
 Cục trưởng các cục về tham mưu, chính trị, nghiệp vụ thuộc Tổng cục Tình báo, trừ Cục trưởng Cục Hậu cần;
 
@@ -626,7 +610,7 @@ Giám đốc Học viện Tình báo; Hiệu trưởng các trường đại h�
 
 Các tên gọi “Cảnh sát kinh tế” và “Cảnh sát điều tra tội phạm về tham nhũng” được thay thế bằng các tên gọi “Cảnh sát điều tra tội phạm về tham nhũng, kinh tế và chức vụ” và “Cảnh sát điều tra tội phạm về buôn lậu, vận chuyển trái phép hàng hóa qua biên giới, sản xuất, buôn bán hàng giả, hàng cấm, xâm phạm sở hữu trí tuệ (gọi tắt là Cảnh sát điều tra tội phạm về buôn lậu)” theo quy định tại khoản 1 Điều 72 của Luật tổ chức cơ quan điều tra hình sự số 99/2015/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 Giám đốc Cảnh sát phòng cháy và chữa cháy thành phố Hà Nội; Giám đốc Cảnh sát phòng cháy và chữa cháy thành phố Hồ Chí Minh;
+Giám đốc Cảnh sát phòng cháy và chữa cháy thành phố Hà Nội; Giám đốc Cảnh sát phòng cháy và chữa cháy thành phố Hồ Chí Minh;
 
 Chức vụ cấp phó của cấp trưởng quy định tại điểm c khoản này có cấp bậc hàm cao nhất là Thiếu tướng, số lượng như sau: của Tổng cục trưởng không quá năm; của Tư lệnh Bộ Tư lệnh Cảnh sát cơ động không quá bốn; của Chính ủy Bộ Tư lệnh Cảnh sát cơ động là một; của Tư lệnh Bộ Tư lệnh Cảnh vệ không quá bốn;
 
@@ -656,7 +640,7 @@ k) Thượng úy: Tiểu đội trưởng.
 
 2. Phó Chủ nhiệm thường trực, Phó Chủ nhiệm chuyên trách Ủy ban Kiểm tra Đảng ủy Công an Trung ương có cấp bậc hàm cấp tướng thực hiện theo quy định của cơ quan có thẩm quyền.
 
-3. Sĩ quan Công an nhân dân biệt phái là Ủy viên thường trực Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Tổng cục trưởng hoặc tương đương có cấp bậc hàm cao nhất là Thiếu tướng; sĩ quan Công an nhân dân biệt phái là Phó Chủ nhiệm Ủy ban Quốc phòng và An ninh của Quốc hội hoặc CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016 được bổ nhiệm chức vụ Thứ trưởng hoặc tương đương có cấp bậc hàm cao nhất là Trung tướng; sĩ quan Công an nhân dân biệt phái có chức vụ cao hơn được phong, thăng cấp bậc hàm cấp tướng theo quy định của cơ quan có thẩm quyền.
+3. Sĩ quan Công an nhân dân biệt phái là Ủy viên thường trực Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Tổng cục trưởng hoặc tương đương có cấp bậc hàm cao nhất là Thiếu tướng; sĩ quan Công an nhân dân biệt phái là Phó Chủ nhiệm Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Thứ trưởng hoặc tương đương có cấp bậc hàm cao nhất là Trung tướng; sĩ quan Công an nhân dân biệt phái có chức vụ cao hơn được phong, thăng cấp bậc hàm cấp tướng theo quy định của cơ quan có thẩm quyền.
 
 4. Cấp bậc hàm cao nhất là cấp tướng đối với chức vụ của sĩ quan ở đơn vị thành lập mới do Ủy ban thường vụ Quốc hội quyết định.
 
@@ -689,8 +673,6 @@ Việc phong, thăng, giáng, tước cấp bậc hàm cấp tướng của sĩ 
 _04/VBHN-VPQH · Chương IV_
 
 1. Người có thẩm quyền bổ nhiệm chức vụ nào thì có quyền điều động người giữ chức vụ đó.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 2. Sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân phục tùng sự điều động của cấp có thẩm quyền.
 
@@ -726,8 +708,6 @@ d) Đại tá: nam 60, nữ 55;
 
 4. Sĩ quan Công an nhân dân được nghỉ hưu khi có đủ điều kiện theo quy định của pháp luật; trường hợp chưa đủ điều kiện nghỉ hưu theo quy định của pháp luật mà Công an nhân dân không còn nhu cầu bố trí hoặc không chuyển ngành được hoặc sĩ quan tự nguyện xin nghỉ nếu nam sĩ quan có đủ hai mươi lăm năm, nữ sĩ quan có đủ hai mươi năm phục vụ trong Công an nhân dân thì được nghỉ hưu trước hạn tuổi quy định tại khoản 1 Điều này.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 ##### Điều 30. Nghĩa vụ, trách nhiệm của sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân
 
 _04/VBHN-VPQH · Chương IV_
@@ -762,8 +742,6 @@ _04/VBHN-VPQH · Chương V_
 
 1. Nhà nước bảo đảm điều kiện về ngân sách và cơ sở vật chất cho hoạt động bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm và xây dựng lực lượng Công an nhân dân bao gồm: đầu tư tài chính, trang bị vũ khí, công cụ hỗ trợ, trang bị, thiết bị, phương tiện kỹ thuật nghiệp vụ, đất đai, trụ sở, công trình, cơ sở công nghiệp và các điều kiện vật chất kỹ thuật khác.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 2. Trường hợp cần thiết để bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm, Nhà nước huy động thành tựu khoa học, công nghệ phục vụ hoạt động của Công an nhân dân bao gồm: chuyển giao công nghệ, kết quả nghiên cứu khoa học và phát triển công nghệ; bảo đảm cơ sở vật chất kỹ thuật cho các cơ sở đào tạo, huấn luyện và nghiên cứu khoa học của Công an nhân dân; bảo đảm tiềm lực thông tin, cơ sở dữ liệu, tư liệu khoa học và công nghệ; bổ sung lực lượng, đào tạo, bồi dưỡng nhân lực khoa học và công nghệ phục vụ hoạt động bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm.
 
 3. Đối với vũ khí, công cụ hỗ trợ, trang bị, thiết bị, phương tiện kỹ thuật nghiệp vụ phục vụ cho hoạt động của Công an nhân dân mà trong nước chưa sản xuất được hoặc chưa đáp ứng đủ nhu cầu thì Bộ trưởng Bộ Công an trình Thủ tướng Chính phủ quyết định nhập khẩu theo quy định của pháp luật
@@ -792,8 +770,6 @@ _04/VBHN-VPQH · Chương V_
 
 2. Nhà nước có chính sách ưu tiên đào tạo, bồi dưỡng sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân là người dân tộc thiểu số.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 ##### Điều 36. Tiền lương, phụ cấp, nhà ở và điều kiện làm việc đối với sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân
 
 _04/VBHN-VPQH · Chương V_
@@ -819,8 +795,6 @@ _04/VBHN-VPQH · Chương V_
 2. Bố, mẹ, người nuôi dưỡng hợp pháp của chồng và của vợ, vợ hoặc chồng và con dưới 18 tuổi của sĩ quan, hạ sĩ quan, chiến sĩ, sinh viên, học sinh Công an nhân dân không có chế độ bảo hiểm y tế thì được Công an nhân dân mua bảo hiểm y tế, được khám bệnh, chữa bệnh tại các cơ sở y tế theo quy định của pháp luật.
 
 3. Nhà nước bảo đảm kinh phí để thực hiện quy định tại khoản 1 và khoản 2 Điều này.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 ##### Điều 38. Chế độ nghỉ ngơi của sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân
 
@@ -860,8 +834,6 @@ d) Trường hợp do yêu cầu điều động trở lại phục vụ trong C
 
 đ) Khi nghỉ hưu được hưởng phụ cấp thâm niên tính theo thời gian phục vụ trong Công an nhân dân và mức lương hiện hưởng; trường hợp mức lương hiện hưởng thấp hơn mức lương tại thời điểm chuyển ngành thì được lấy mức lương tại thời điểm chuyển ngành để tính lương hưu theo quy định của pháp luật.
 
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
-
 3. Sĩ quan, hạ sĩ quan xuất ngũ được hưởng các quyền lợi sau đây:
 
 a) Trợ cấp tạo việc làm và trợ cấp một lần theo quy định của Chính phủ;
@@ -893,8 +865,6 @@ _04/VBHN-VPQH · Chương V_
 3. Hạ sĩ quan, chiến sĩ nghĩa vụ và thân nhân được hưởng các chế độ, chính sách quy định đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ trong lực lượng vũ trang;
 
 khi hết thời hạn phục vụ được trợ cấp học nghề hoặc trợ cấp tạo việc làm và được ưu tiên thi tuyển vào các trường Công an nhân dân, được hưởng chế độ, chính sách khác theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
 
 ### Chương VI. KHEN THƯỞNG VÀ XỬ LÝ VI PHẠM
 
@@ -932,7 +902,7 @@ Các quy định về phong, thăng, giáng, tước cấp bậc hàm cấp tư�
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016.
 
-2. Pháp lệnh tổ chức điều tra hình sự số 23/2004/PL-UBTVQH11 đã được sửa đổi, bổ sung một số điều theo Pháp lệnh số 30/2006/PL-UBTVQH11 và Pháp lệnh số 09/2009/PL-UBTVQH12 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.” CÔNG BÁO/Số 139 + 140/Ngày 31-01-2016
+2. Pháp lệnh tổ chức điều tra hình sự số 23/2004/PL-UBTVQH11 đã được sửa đổi, bổ sung một số điều theo Pháp lệnh số 30/2006/PL-UBTVQH11 và Pháp lệnh số 09/2009/PL-UBTVQH12 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.”
 
 2. Luật Công an nhân dân số 54/2005/QH11 ngày 29 tháng 11 năm 2005 hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành.
 

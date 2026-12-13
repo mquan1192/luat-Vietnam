@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214577",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214577&classid=1",
+  "fetched_at": "2026-12-13T11:33:54.238074478Z",
+  "page_sha256": "a975ab6bf0de0b88888f622ec9fc5702f9705da8b5894b39dfbb7ceaeb64f282",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "81/2025/QH15",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân"
+  },
+  "files": [
+    {
+      "name": "81qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/81qh.signed.pdf",
+      "path": "raw/vanban/214577/81qh.signed.pdf",
+      "sha256": "8dde2d587feabb8ec6431f1399c18c1671c6bd88cd15ebdfa885d8e0a60a087a",
+      "bytes": 1165057,
+      "content_type": "application/pdf"
+    }
+  ]
+}

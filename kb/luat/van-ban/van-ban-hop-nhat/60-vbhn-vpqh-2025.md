@@ -111,6 +111,7 @@ fetched_at: 2026-12-13T05:47:17.594138985+00:00
   - Điều 66. Quyền yêu cầu thi hành phán quyết trọng tài
   - Điều 67. Thi hành phán quyết trọng tài
 - **Chương XI. HỦY PHÁN QUYẾT TRỌNG TÀI**
+  - Điều 68. Căn cứ hủy phán quyết trọng tài
   - Điều 69. Quyền yêu cầu hủy phán quyết trọng tài
   - Điều 70. Đơn yêu cầu hủy phán quyết trọng tài
   - Điều 71. Tòa án xét đơn yêu cầu hủy phán quyết trọng tài
@@ -1090,7 +1091,9 @@ Phán quyết trọng tài được thi hành theo quy định của pháp luậ
 
 ### Chương XI. HỦY PHÁN QUYẾT TRỌNG TÀI
 
-Ðiều 68. Căn cứ hủy phán quyết trọng tài
+##### Điều 68. Căn cứ hủy phán quyết trọng tài
+
+_60/VBHN-VPQH · Chương XI_
 
 1. Tòa án xem xét việc hủy phán quyết trọng tài khi có đơn yêu cầu của một bên.
 

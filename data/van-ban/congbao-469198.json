@@ -29,7 +29,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/68-vbhn-vpqh-2026.md",
-  "so_dieu": 10,
+  "so_dieu": 11,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -1137,9 +1137,14 @@
       "kind": "muc",
       "so": "1",
       "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ LÂM NGHIỆP",
-      "vi_tri": "Chương XI",
+      "vi_tri": "Chương XI"
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Nguyên tắc tổ chức hệ thống cơ quan quản lý nhà nước về lâm nghiệp",
+      "vi_tri": "Chương XI > Mục 1",
       "noi_dung": [
-        "Điều 100. Nguyên tắc tổ chức hệ thống cơ quan quản lý nhà nước về lâm nghiệp",
         "1. Hệ thống cơ quan quản lý nhà nước về lâm nghiệp được tổ chức thống nhất, phù hợp với yêu cầu nhiệm vụ quản lý nhà nước về lâm nghiệp.",
         "2. Cơ quan quản lý chuyên ngành về lâm nghiệp được tổ chức ở trung ương, cấp tỉnh; nhiệm vụ quản lý chuyên ngành về lâm nghiệp ở cấp xã được tổ chức theo quy định của Chính phủ.",
         "3. Phân định rõ nhiệm vụ, quyền hạn, không chồng chéo chức năng quản lý; công khai, minh bạch.",

@@ -51,8 +51,6 @@ fetched_at: 2026-12-13T06:05:48.508713314+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 08:58:46 +07:00 CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -83,7 +81,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ tính thuế, hoàn thuế, khấu trừ thuế và giảm thuế tiêu thụ đặc biệt.
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ tính thuế, hoàn thuế, khấu trừ thuế và giảm thuế tiêu thụ đặc biệt.
 
 ##### Điều 2. Đối tượng chịu thuế
 
@@ -135,8 +133,6 @@ Hàng hóa quy định tại khoản 1 Điều 2 của Luật này không thuộ
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 2. Hàng hóa nhập khẩu bao gồm:
 
 a) Hàng viện trợ nhân đạo, viện trợ không hoàn lại; quà tặng cho cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, đơn vị vũ trang nhân dân, quà biếu, quà tặng cho cá nhân tại Việt Nam theo mức quy định của Chính phủ;
@@ -162,8 +158,6 @@ Người nộp thuế tiêu thụ đặc biệt là tổ chức, cá nhân sản
 Trường hợp tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu mua hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt của cơ sở sản xuất để xuất khẩu nhưng không xuất khẩu mà tiêu thụ trong nước thì tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu là người nộp thuế tiêu thụ đặc biệt.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ### Chương II. CĂN CỨ TÍNH THUẾ
 
@@ -199,8 +193,6 @@ Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu,
 
 Đoạn này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 6. Đối với hàng hóa, dịch vụ dùng để trao đổi hoặc tiêu dùng nội bộ, biếu, tặng cho là giá tính thuế tiêu thụ đặc biệt của hàng hóa, dịch vụ cùng loại hoặc tương đương tại thời điểm phát sinh các hoạt động này.
 
 Giá tính thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm, được thu (nếu có) mà cơ sở kinh doanh được hưởng.
@@ -225,8 +217,6 @@ Hàng hóa Thuốc lá điếu, xì gà và các chế phẩm khác từ cây th
 
 a) Rượu từ 20 độ trở lên Từ ngày 01 tháng 01 năm 2016 đến hết ngày 31 tháng 12 năm 2016 Từ ngày 01 tháng 01 năm 2017 đến hết ngày 31 tháng 12 năm 2017 Từ ngày 01 tháng 01 năm 2018 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
 
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
-
 STT
 
 Hàng hóa, dịch vụ Thuế suất (%)
@@ -243,7 +233,7 @@ d) Xe ô tô vừa chở người, vừa chở hàng, trừ loại quy định t
 
 đ) Xe ô tô chạy bằng xăng kết hợp năng lượng điện, năng lượng sinh học, trong đó tỷ trọng xăng sử dụng không quá áp dụng cho xe cùng loại 70% số năng lượng sử dụng.
 
-quy định tại điểm 4a, 4b, CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+quy định tại điểm 4a, 4b,
 
 STT
 
@@ -257,7 +247,7 @@ a) Xăng
 
 b) Xăng E5
 
-c) Xăng E10 Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống Bài lá Vàng mã, hàng mã CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+c) Xăng E10 Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống Bài lá Vàng mã, hàng mã
 
 STT
 
@@ -288,8 +278,6 @@ Việc hoàn thuế tiêu thụ đặc biệt theo quy định tại điểm a v
 2. Người nộp thuế sản xuất hàng hóa thuộc đối tượng chịu thuế tiêu thụ đặc biệt bằng nguyên liệu đã nộp thuế tiêu thụ đặc biệt nếu có chứng từ hợp pháp thì được khấu trừ số thuế đã nộp đối với nguyên liệu khi xác định số thuế tiêu thụ đặc biệt phải nộp ở khâu sản xuất.
 
 Chính phủ quy định cụ thể Điều này.
-
-CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
 
 ##### Điều 9. Giảm thuế
 
@@ -335,7 +323,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
 
-5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”
 
 2. Bãi bỏ các quy định tại Luật thuế tiêu thụ đặc biệt số 05/1998/QH10; Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt số 08/2003/QH11;
 

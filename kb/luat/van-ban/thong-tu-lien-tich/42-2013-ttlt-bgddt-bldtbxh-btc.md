@@ -49,8 +49,6 @@ fetched_at: 2026-12-13T05:37:44.862536456+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 02.03.2015 16:39:32 +07:00 CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
-
 PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI - BỘ TÀI CHÍNH BỘ GIÁO DỤC VÀ ĐÀO TẠO BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI - BỘ TÀI CHÍNH
 
 Số: 42/2013/TTLT-BGDĐTBLĐTBXH-BTC
@@ -79,7 +77,7 @@ Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động
 
 ##### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
 
-1. Thông tư liên tịch này quy định chính sách về giáo dục đối với người khuyết tật, bao gồm: ưu tiên nhập học và tuyển sinh; miễn, giảm một số nội dung môn học, môn học hoặc hoạt động giáo dục trong chương trình giáo dục; đánh giá kết CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014 quả giáo dục; chính sách về học phí; chính sách về học bổng và hỗ trợ phương tiện, đồ dùng học tập.
+1. Thông tư liên tịch này quy định chính sách về giáo dục đối với người khuyết tật, bao gồm: ưu tiên nhập học và tuyển sinh; miễn, giảm một số nội dung môn học, môn học hoặc hoạt động giáo dục trong chương trình giáo dục; đánh giá kết quả giáo dục; chính sách về học phí; chính sách về học bổng và hỗ trợ phương tiện, đồ dùng học tập.
 
 2. Thông tư liên tịch này áp dụng đối với người khuyết tật học tập trong các cơ sở giáo dục có dạy người khuyết tật, các trung tâm hỗ trợ phát triển giáo dục hòa nhập (sau đây gọi chung là cơ sở giáo dục), các tổ chức và cá nhân khác có liên quan. Thông tư liên tịch này không áp dụng đối với người khuyết tật học tập tại các cơ sở dạy nghề.
 
@@ -103,8 +101,6 @@ Người khuyết tật nặng được hưởng chính sách ưu tiên theo đ�
 
 1. Người khuyết tật học tập theo phương thức giáo dục hòa nhập học theo chương trình giáo dục chung. Trường hợp người khuyết tật không có khả năng đáp ứng các yêu cầu của chương trình giáo dục chung, người đứng đầu cơ sở giáo dục quyết định điều chỉnh, miễn, giảm, thay thế một số nội dung môn học hoặc một số môn học, hoạt động giáo dục cho phù hợp và được thể hiện trong Kế hoạch giáo dục cá nhân.
 
-CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
-
 2. Người khuyết tật học tập theo phương thức giáo dục chuyên biệt ở cơ sở giáo dục chuyên biệt hoặc lớp chuyên biệt trong các cơ sở giáo dục học theo chương trình giáo dục chuyên biệt đã được Bộ Giáo dục và Đào tạo quy định đối với từng dạng khuyết tật. Trường hợp người khuyết tật không có khả năng đáp ứng các yêu cầu của chương trình giáo dục chuyên biệt, người đứng đầu cơ sở giáo dục quyết định điều chỉnh, miễn, giảm, thay thế một số nội dung môn học, môn học hoặc hoạt động giáo dục cho phù hợp và được thể hiện trong Kế hoạch giáo dục cá nhân.
 
 ##### Điều 4. Đánh giá kết quả giáo dục
@@ -120,8 +116,6 @@ CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
 1. Đối với giáo dục phổ thông Người đứng đầu cơ sở giáo dục, cơ quan quản lý giáo dục theo phân cấp căn cứ kết quả học tập các môn học, hoạt động giáo dục của người khuyết tật để xét lên lớp hoặc xác nhận hoàn thành chương trình tiểu học, cấp bằng tốt nghiệp trung học cơ sở, cấp bằng tốt nghiệp trung học phổ thông đối với người khuyết tật học theo chương trình giáo dục chung hoặc căn cứ vào kết quả thực hiện Kế hoạch giáo dục cá nhân đối với người khuyết tật không đáp ứng được chương trình giáo dục chung để xét lên lớp hoặc xác nhận hoàn thành chương trình tiểu học, cấp bằng tốt nghiệp trung học cơ sở, cấp bằng tốt nghiệp trung học phổ thông.
 
 2. Đối với giáo dục đại học, trung cấp chuyên nghiệp Người đứng đầu cơ sở giáo dục đại học, trung cấp chuyên nghiệp, căn cứ vào kết quả học tập, hoạt động giáo dục của người khuyết tật đáp ứng được các yêu cầu chuẩn đầu ra của chương trình đào tạo để xét và cấp bằng tốt nghiệp.
-
-CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
 
 ##### Điều 6. Chính sách về học phí
 
@@ -143,8 +137,6 @@ Người khuyết tật thuộc đối tượng được hưởng chính sách h
 
 Hàng năm, vào thời điểm lập dự toán ngân sách của năm kế hoạch, cơ sở giáo dục căn cứ vào số người khuyết tật đang học, các dạng tật để lập phương án mua sắm (tài liệu học tập, đồ dùng học tập đặc thù dùng chung) và dự toán kinh phí chi tiết gửi cơ quan chủ quản phê duyệt để tổng hợp gửi cơ quan tài chính trình cấp có thẩm quyền xem xét, phê duyệt. Trên cơ sở dự toán kinh phí được phê duyệt và căn cứ vào đặc điểm thực tế của cơ sở giáo dục, người đứng đầu cơ sở giáo dục thực hiện mua sắm theo quy định.
 
-CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
-
 ##### Điều 8. Trình tự, thủ tục hồ sơ và phương thức chi trả học bổng và hỗ trợ mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật quy định tại khoản 1 và khoản 2 Điều 7 Thông tư liên tịch này
 
 1. Đối với người khuyết tập học tại các cơ sở giáo dục công lập
@@ -165,7 +157,7 @@ Căn cứ vào dự toán kinh phí sự nghiệp giáo dục đã được phê
 
 Việc phân bổ dự toán kinh phí thực hiện chính sách học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật được thực hiện đồng thời với thời điểm phân bổ dự toán ngân sách Nhà nước hàng năm, trong đó khi giao dự toán cho các cơ sở giáo dục công lập phải ghi rõ dự toán kinh phí thực hiện chính sách học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật đang học tại cơ sở giáo dục công lập;
 
-Khi rút dự toán kinh phí thực hiện chính sách học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật, cơ sở giáo dục công lập phải gửi cơ quan Kho bạc Nhà nước nơi đơn vị giao dịch bản tổng hợp đề nghị chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật (gồm các nội dung: họ tên người khuyết tật, mức học bổng, CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014 mức hỗ trợ chi phí mua phương tiện và tổng nhu cầu kinh phí đề nghị chi trả kèm theo đầy đủ các hồ sơ (bản photo) về việc xác nhận đối tượng theo quy định tại điểm a khoản 1 Điều này).
+Khi rút dự toán kinh phí thực hiện chính sách học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật, cơ sở giáo dục công lập phải gửi cơ quan Kho bạc Nhà nước nơi đơn vị giao dịch bản tổng hợp đề nghị chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật (gồm các nội dung: họ tên người khuyết tật, mức học bổng, mức hỗ trợ chi phí mua phương tiện và tổng nhu cầu kinh phí đề nghị chi trả kèm theo đầy đủ các hồ sơ (bản photo) về việc xác nhận đối tượng theo quy định tại điểm a khoản 1 Điều này).
 
 c) Thời gian cấp học bổng và hỗ trợ chi phí: việc chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật được thực hiện 2 lần trong năm: lần 1 chi trả vào tháng 9 hoặc tháng 10, tháng 11; lần 2 chi trả vào tháng 3 hoặc tháng 4, tháng 5. Việc chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập phải đảm bảo thuận tiện cho người khuyết tật đi học.
 
@@ -197,8 +189,6 @@ b) Phương thức chi trả:
 
 - Phòng giáo dục và đào tạo chịu trách nhiệm quản lý, tổ chức thực hiện chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật học tại các cơ sở giáo dục trực thuộc cấp huyện quản lý;
 
-CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
-
 - Sở giáo dục và đào tạo chịu trách nhiệm quản lý, tổ chức thực hiện chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật đang học tại các cơ sở giáo dục trực thuộc cấp tỉnh quản lý;
 
 - Phòng lao động - thương binh và xã hội chịu trách nhiệm quản lý, tổ chức thực hiện chi trả học bổng và hỗ trợ chi phí mua phương tiện, đồ dùng học tập dùng riêng cho người khuyết tật có hộ khẩu thường trú trên địa bàn huyện, đang học tại các cơ sở giáo dục đại học, trung cấp chuyên nghiệp ngoài công lập trong phạm vi cả nước.
@@ -219,7 +209,7 @@ Trường hợp người khuyết tật đã nhận học bổng và kinh phí h
 
 ##### Điều 10. Nguồn kinh phí thực hiện
 
-Nguồn kinh phí thực hiện chi trả học bổng và hỗ trợ mua phương tiện, đồ dùng học tập cho người khuyết tật được cân đối trong dự toán chi sự nghiệp giáo dục CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014 đào tạo hàng năm của địa phương, của các bộ, ngành và cơ quan trung ương theo nguyên tắc sau đây:
+Nguồn kinh phí thực hiện chi trả học bổng và hỗ trợ mua phương tiện, đồ dùng học tập cho người khuyết tật được cân đối trong dự toán chi sự nghiệp giáo dục đào tạo hàng năm của địa phương, của các bộ, ngành và cơ quan trung ương theo nguyên tắc sau đây:
 
 1. Kinh phí chi trả học bổng và hỗ trợ mua phương tiện, đồ dùng học tập cho người khuyết tật đang học tại các cơ sở giáo dục công lập thuộc địa phương quản lý và các cơ sở giáo dục ngoài công lập được cân đối trong dự toán chi sự nghiệp giáo dục và đào tạo hàng năm của ngân sách địa phương. Ngân sách trung ương hỗ trợ theo nguyên tắc:
 
@@ -245,8 +235,6 @@ a) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp 
 
 b) Các Bộ, ngành, cơ quan trung ương quyết định phân bổ kinh phí cho các cơ sở giáo dục trực thuộc.
 
-CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
-
 3. Việc chấp hành dự toán và quyết toán kinh phí chi trả học bổng và hỗ trợ mua phương tiện, đồ dùng học tập cho người khuyết tật quy định tại Điều 7 Thông tư liên tịch này thực hiện theo quy định hiện hành của Luật Ngân sách Nhà nước, các văn bản hướng dẫn Luật và Mục lục Ngân sách Nhà nước hiện hành.
 
 4. Hàng năm, các bộ, ngành, cơ quan trung ương, Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương có trách nhiệm tổng hợp và báo cáo Bộ Giáo dục và Đào tạo, Bộ Tài chính kết quả thực hiện việc cấp học bổng, hỗ trợ kinh phí mua phương tiện, đồ dùng học tập cho người khuyết tật vào thời điểm kết thúc năm học.
@@ -265,7 +253,7 @@ Nguyễn Thị Minh
 
 KT. BỘ TRƯỞNG KT. BỘ TRƯỞNG BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI BỘ GIÁO DỤC VÀ ĐÀO TẠO THỨ TRƯỞNG THỨ TRƯỞNG
 
-Nguyễn Trọng Đàm Nguyễn Thị Nghĩa CÔNG BÁO/Số 219 + 220/Ngày 23-02-2014
+Nguyễn Trọng Đàm Nguyễn Thị Nghĩa
 
 Phụ lục (Kèm theo Thông tư liên tịch số 42/2013/TTLT-BGDĐT-BTC-BLĐTBXH ngày 31 tháng 12 năm 2013 Liên Bộ Giáo dục và Đào tạo, Bộ Tài chính và Bộ Lao động - Thương binh và Xã hội) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ Cấp tiền học bổng và hỗ trợ kinh phí mua phương tiện, đồ dùng học tập dùng riêng (Dùng cho người khuyết tật học tại các cơ sở giáo dục ngoài công lập) Kính gửi:............................................................................
 

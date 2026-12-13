@@ -90,6 +90,13 @@ Quy tắc thu thập:
 - Chạy tăng dần: một loại đã thu đủ một lần thì lần sau dừng ở trang danh sách đầu tiên không còn văn bản mới. `--full` để đi lại toàn bộ.
 - Văn bản chỉ được coi là đã tải khi có `meta.json`; lần chạy bị ngắt giữa chừng sẽ tải lại văn bản dở.
 
+## Văn bản dài, phông cũ và kiểm tra độ đầy đủ
+
+- Văn bản dài bị Công báo chia qua nhiều số ("Xem tiếp Công báo số ..."), mỗi số một file. `luat` tải và ghép mọi phần theo thứ tự trên trang nguồn, bỏ đoạn nối giữa hai số (chữ ký số, đầu trang). Kho cũ thiếu phần thì chạy `luat bo-sung-pdf`.
+- Văn bản cũ gõ phông TCVN3 (.VnTime) được chuyển sang Unicode khi dựng (`src/tcvn3.rs`). File .rtf của nguồn thiếu ngoặc đóng được sửa trên bản sao trước khi LibreOffice chuyển.
+- Mỗi lần `luat build` sinh `docs/KIEM_TRA.md` và `data/kiem-tra.json`: văn bản thiếu phần, còn dòng "Xem tiếp", luật không tách được điều là **lỗi**; điều nhảy cóc, không bắt đầu từ Điều 1, thiếu câu "... thông qua", nguồn chỉ có trang bìa là **cảnh báo** để rà tay (phần lớn đến từ bản PDF scan đọc bằng OCR).
+- `luat kiem-tra` thoát mã 1 khi còn lỗi; CI chạy lệnh này.
+
 ## "Tổng hợp đến ngày" được tính thế nào
 
 Mỗi loại văn bản ghi `checked_at` vào `data/manifest.json` khi lần chạy đi tới phần dữ liệu đã có (hoặc hết danh sách) mà không có lỗi. Mốc "tổng hợp đến ngày" của cả kho là `checked_at` sớm nhất trong các loại đã thu. Lần chạy dừng sớm vì `--limit`, `--max-pages` hay lỗi chỉ cập nhật "lần chạy gần nhất", không đẩy mốc này lên.
@@ -135,5 +142,6 @@ Nội dung trong `kb/` và `data/` trích tự động từ file của nguồn, 
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
-./target/release/luat build && git diff --exit-code kb data   # KB khớp với dữ liệu
+./target/release/luat build && git diff --exit-code kb data docs/KIEM_TRA.md   # KB khớp với dữ liệu
+./target/release/luat kiem-tra   # không còn văn bản bị cắt, thiếu điều
 ```

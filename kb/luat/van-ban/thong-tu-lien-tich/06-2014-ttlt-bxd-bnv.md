@@ -45,8 +45,6 @@ fetched_at: 2026-12-13T05:37:35.853836797+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 06.05.2015 16:09:36 +07:00 CÔNG BÁO/Số 563 + 564/Ngày 05-6-2014
-
 BỘ XÂY DỰNG - BỘ NỘI VỤ BỘ XÂY DỰNG - BỘ NỘI VỤ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -73,7 +71,7 @@ Bộ trưởng Bộ Xây dựng và Bộ trưởng Bộ Nội vụ ban hành Th�
 
 ##### Điều 2. Nhiệm vụ, quyền hạn của Thanh tra sở
 
-1. Thanh tra sở thực hiện các nhiệm vụ, quyền hạn theo quy định tại Điều 24 Luật Thanh tra số 56/2010/QH12, Điều 13 Nghị định số 86/2011/NĐ-CP ngày 22 tháng 9 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn một số điều của Luật Thanh tra, Điều 8 Nghị định số 26/2013/NĐ-CP ngày 29 tháng 3 năm 2013 CÔNG BÁO/Số 563 + 564/Ngày 05-6-2014 của Chính phủ về tổ chức và hoạt động của thanh tra ngành Xây dựng (sau đây gọi tắt là Nghị định số 26/2013/NĐ-CP) và các quy định pháp luật có liên quan.
+1. Thanh tra sở thực hiện các nhiệm vụ, quyền hạn theo quy định tại Điều 24 Luật Thanh tra số 56/2010/QH12, Điều 13 Nghị định số 86/2011/NĐ-CP ngày 22 tháng 9 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn một số điều của Luật Thanh tra, Điều 8 Nghị định số 26/2013/NĐ-CP ngày 29 tháng 3 năm 2013 của Chính phủ về tổ chức và hoạt động của thanh tra ngành Xây dựng (sau đây gọi tắt là Nghị định số 26/2013/NĐ-CP) và các quy định pháp luật có liên quan.
 
 2. Chánh Thanh tra sở chỉ đạo, phân công công chức, thanh tra viên của Thanh tra sở thực hiện nhiệm vụ quản lý trật tự xây dựng theo quy định tại Điều 11 Nghị định số 180/2007/NĐ-CP ngày 07 tháng 12 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về xử lý vi phạm trật tự xây dựng đô thị (sau đây gọi tắt là Nghị định số 180/2007/NĐ-CP).
 
@@ -102,8 +100,6 @@ Giám đốc Sở Xây dựng có trách nhiệm chủ trì, phối hợp với 
 5. Kinh phí hoạt động.
 
 6. Trách nhiệm của Giám đốc Sở Xây dựng, các cơ quan liên quan đối với tổ chức, hoạt động của Thanh tra sở Xây dựng.
-
-CÔNG BÁO/Số 563 + 564/Ngày 05-6-2014
 
 ##### Điều 5. Biên chế Thanh tra sở
 
@@ -140,8 +136,6 @@ NĐ-CP và xử lý vi phạm theo thẩm quyền.
 2. Giám đốc Sở Xây dựng có trách nhiệm xây dựng đề án kiện toàn cơ cấu tổ chức, hoạt động của Thanh tra sở trình Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt sau khi có ý kiến thống nhất của Sở Nội vụ.
 
 3. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân phản ánh về Bộ Xây dựng để kịp thời xem xét, giải quyết.
-
-CÔNG BÁO/Số 563 + 564/Ngày 05-6-2014
 
 ##### Điều 8. Hiệu lực thi hành
 

@@ -101,7 +101,9 @@ fetched_at: 2026-12-13T06:06:00.375301946+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 11.08.2014 14:45:30 +07:00 CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT BẢO HIỂM Y TẾ
 
@@ -137,7 +139,7 @@ Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế số 25/2008/QH12.” CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 1.2 Bảo hiểm y tế là hình thức bảo hiểm bắt buộc được áp dụng đối với các đối tượng theo quy định của Luật này để chăm sóc sức khỏe, không vì mục đích lợi nhuận do Nhà nước tổ chức thực hiện.
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế số 25/2008/QH12.” 1.2 Bảo hiểm y tế là hình thức bảo hiểm bắt buộc được áp dụng đối với các đối tượng theo quy định của Luật này để chăm sóc sức khỏe, không vì mục đích lợi nhuận do Nhà nước tổ chức thực hiện.
 
 2. Bảo hiểm y tế toàn dân là việc các đối tượng quy định trong Luật này đều tham gia bảo hiểm y tế.
 
@@ -165,7 +167,7 @@ Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 2.5 Mức đóng bảo hiểm y tế được xác định theo tỷ lệ phần trăm của tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc theo quy định của Luật bảo hiểm xã hội (sau đây gọi chung là tiền lương tháng), tiền lương hưu, tiền trợ cấp hoặc mức lương cơ sở.
+2.5 Mức đóng bảo hiểm y tế được xác định theo tỷ lệ phần trăm của tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc theo quy định của Luật bảo hiểm xã hội (sau đây gọi chung là tiền lương tháng), tiền lương hưu, tiền trợ cấp hoặc mức lương cơ sở.
 
 3.6 Mức hưởng bảo hiểm y tế theo mức độ bệnh tật, nhóm đối tượng trong phạm vi quyền lợi và thời gian tham gia bảo hiểm y tế.
 
@@ -200,8 +202,6 @@ _01/VBHN-VPQH · Chương I_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 ##### Điều 6. Trách nhiệm của Bộ Y tế về bảo hiểm y tế
 
@@ -249,8 +249,6 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của
 
 Điều này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 2. Thanh tra, kiểm tra việc thực hiện quy định của pháp luật về trách nhiệm tham gia bảo hiểm y tế của người sử dụng lao động, người lao động quy định tại khoản 1 Điều 12 của Luật này và đối tượng do Bộ Lao động - Thương binh và Xã hội quản lý quy định tại các điểm d, e, g, h, i và k khoản 3 và khoản 4 Điều 12 của Luật này.
 
 ##### Điều 7b. Trách nhiệm của Bộ Giáo dục và Đào tạo10
@@ -280,8 +278,6 @@ _01/VBHN-VPQH · Chương I_
 Điều này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Điều này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 ##### Điều 8. Trách nhiệm của Ủy ban nhân dân các cấp về bảo hiểm y tế
 
@@ -320,8 +316,6 @@ Trường hợp Quốc hội, Ủy ban thường vụ Quốc hội hoặc Chính
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 ##### Điều 11. Các hành vi bị nghiêm cấm
 
@@ -365,7 +359,7 @@ d) Người đang hưởng trợ cấp thất nghiệp.
 
 a) Sỹ quan, quân nhân chuyên nghiệp, hạ sỹ quan, binh sỹ quân đội đang tại ngũ; sỹ quan, hạ sỹ quan nghiệp vụ và sỹ quan, hạ sỹ quan chuyên môn, kỹ thuật Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 đang công tác trong lực lượng công an nhân dân, học viên công an nhân dân, hạ sỹ quan, chiến sỹ phục vụ có thời hạn trong công an nhân dân; người làm công tác cơ yếu hưởng lương như đối với quân nhân; học viên cơ yếu được hưởng chế độ, chính sách theo chế độ, chính sách đối với học viên ở các trường quân đội, công an;
+đang công tác trong lực lượng công an nhân dân, học viên công an nhân dân, hạ sỹ quan, chiến sỹ phục vụ có thời hạn trong công an nhân dân; người làm công tác cơ yếu hưởng lương như đối với quân nhân; học viên cơ yếu được hưởng chế độ, chính sách theo chế độ, chính sách đối với học viên ở các trường quân đội, công an;
 
 b) Cán bộ xã, phường, thị trấn đã nghỉ việc đang hưởng trợ cấp hàng tháng từ ngân sách nhà nước;
 
@@ -401,8 +395,6 @@ b) Học sinh, sinh viên.
 
 6. Chính phủ quy định các đối tượng khác ngoài các đối tượng quy định tại các khoản 3, 4 và 5 Điều này; quy định việc cấp thẻ bảo hiểm y tế đối với đối tượng do Bộ Quốc phòng, Bộ Công an quản lý và đối tượng quy định tại điểm l khoản 3 Điều này; quy định lộ trình thực hiện bảo hiểm y tế, phạm vi quyền lợi, mức hưởng bảo hiểm y tế, khám bệnh, chữa bệnh bảo hiểm y tế, quản lý, sử dụng phần kinh phí dành cho khám bệnh, chữa bệnh bảo hiểm y tế, giám định bảo hiểm y tế, thanh toán, quyết toán bảo hiểm y tế đối với các đối tượng quy định tại điểm a khoản 3 Điều này.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 ##### Điều 13. Mức đóng và trách nhiệm đóng bảo hiểm y tế15
 
 _01/VBHN-VPQH · Chương II_
@@ -430,8 +422,6 @@ h) Mức đóng hàng tháng của đối tượng quy định tại điểm n k
 i) Mức đóng hàng tháng của đối tượng quy định tại khoản 4 Điều 12 của Luật này tối đa bằng 6% mức lương cơ sở do đối tượng tự đóng và được ngân sách nhà nước hỗ trợ một phần mức đóng;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 k) Mức đóng hàng tháng của đối tượng quy định tại khoản 5 Điều 12 của Luật này tối đa bằng 6% mức lương cơ sở và do đối tượng đóng theo hộ gia đình.
 
@@ -461,7 +451,7 @@ _01/VBHN-VPQH · Chương II_
 
 3. Đối với người hưởng lương hưu, trợ cấp mất sức lao động, trợ cấp thất nghiệp hàng tháng thì căn cứ để đóng bảo hiểm y tế là tiền lương hưu, trợ cấp mất sức lao động, trợ cấp thất nghiệp hàng tháng.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 4.16 Đối với các đối tượng khác thì căn cứ để đóng bảo hiểm y tế là mức lương cơ sở.
+4.16 Đối với các đối tượng khác thì căn cứ để đóng bảo hiểm y tế là mức lương cơ sở.
 
 5.17 Mức tiền lương tháng tối đa để tính số tiền đóng bảo hiểm y tế là 20 lần mức lương cơ sở.
 
@@ -497,7 +487,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 3.19 Thời điểm thẻ bảo hiểm y tế có giá trị sử dụng được quy định như sau:
+3.19 Thời điểm thẻ bảo hiểm y tế có giá trị sử dụng được quy định như sau:
 
 a) Đối tượng quy định tại các khoản 1, 2 và 3 Điều 12 của Luật này tham gia bảo hiểm y tế lần đầu, thẻ bảo hiểm y tế có giá trị sử dụng kể từ ngày đóng bảo hiểm y tế;
 
@@ -539,7 +529,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 Danh sách tham gia bảo hiểm y tế của các đối tượng do Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội quản lý theo quy định tại các điểm n khoản 3 và điểm b khoản 4 Điều 12 của Luật này do các cơ sở giáo dục và đào tạo, cơ sở dạy nghề lập.
+Danh sách tham gia bảo hiểm y tế của các đối tượng do Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội quản lý theo quy định tại các điểm n khoản 3 và điểm b khoản 4 Điều 12 của Luật này do các cơ sở giáo dục và đào tạo, cơ sở dạy nghề lập.
 
 Danh sách tham gia bảo hiểm y tế của các đối tượng do Bộ Quốc phòng, Bộ Công an quản lý quy định tại các điểm a khoản 1, điểm a và điểm n khoản 3, điểm b khoản 4 Điều 12 của Luật này và danh sách của các đối tượng quy định tại điểm l khoản 3 Điều 12 của Luật này do Bộ Quốc phòng và Bộ Công an lập.
 
@@ -574,8 +564,6 @@ c) Thông tin ghi trong thẻ không đúng.
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 2. Hồ sơ đổi thẻ bảo hiểm y tế bao gồm:
 
@@ -619,7 +607,7 @@ b)25 (được bãi bỏ) b)26 Vận chuyển người bệnh từ tuyến huy�
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 2.27 Bộ trưởng Bộ Y tế chủ trì, phối hợp với các bộ, ngành liên quan ban hành danh mục và tỷ lệ, điều kiện thanh toán đối với thuốc, hóa chất, vật tư y tế, dịch vụ kỹ thuật y tế thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế.
+2.27 Bộ trưởng Bộ Y tế chủ trì, phối hợp với các bộ, ngành liên quan ban hành danh mục và tỷ lệ, điều kiện thanh toán đối với thuốc, hóa chất, vật tư y tế, dịch vụ kỹ thuật y tế thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế.
 
 ##### Điều 22. Mức hưởng bảo hiểm y tế 28
 
@@ -649,8 +637,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 b) Tại bệnh viện tuyến tỉnh là 60% chi phí điều trị nội trú từ ngày Luật này có hiệu lực đến ngày 31 tháng 12 năm 2020; 100% chi phí điều trị nội trú từ ngày 01 tháng 01 năm 2021 trong phạm vi cả nước;
 
 c) Tại bệnh viện tuyến huyện là 70% chi phí khám bệnh, chữa bệnh từ ngày Luật này có hiệu lực đến ngày 31 tháng 12 năm 2015; 100% chi phí khám bệnh, chữa bệnh từ ngày 01 tháng 01 năm 2016.
@@ -679,7 +665,7 @@ _01/VBHN-VPQH · Chương IV_
 
 6. Sử dụng dịch vụ thẩm mỹ.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 7.29 Điều trị lác, cận thị và tật khúc xạ của mắt, trừ trường hợp trẻ em dưới 6 tuổi.
+7.29 Điều trị lác, cận thị và tật khúc xạ của mắt, trừ trường hợp trẻ em dưới 6 tuổi.
 
 8. Sử dụng vật tư y tế thay thế bao gồm chân tay giả, mắt giả, răng giả, kính mắt, máy trợ thính, phương tiện trợ giúp vận động trong khám bệnh, chữa bệnh và phục hồi chức năng.
 
@@ -719,8 +705,6 @@ Khoản này được bãi bỏ theo quy định tại khoản 16 Điều 1 củ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 2. Hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế gồm các nội dung chủ yếu sau đây:
 
 a)34 Đối tượng phục vụ và yêu cầu về phạm vi cung ứng dịch vụ; dự kiến số lượng thẻ và cơ cấu nhóm đối tượng tham gia bảo hiểm y tế đối với cơ sở khám bệnh, chữa bệnh bảo hiểm y tế ban đầu;
@@ -754,8 +738,6 @@ Trường hợp người tham gia bảo hiểm y tế phải làm việc lưu đ
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 ##### Điều 27. Chuyển tuyến điều trị
 
@@ -801,7 +783,7 @@ _01/VBHN-VPQH · Chương VI_
 
 1. Việc thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế được thực hiện theo các phương thức sau đây:
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 a)36 Thanh toán theo định suất là thanh toán theo mức phí được xác định trước theo phạm vi dịch vụ cho một đầu thẻ đăng ký tại cơ sở cung ứng dịch vụ y tế trong một khoảng thời gian nhất định;
+a)36 Thanh toán theo định suất là thanh toán theo mức phí được xác định trước theo phạm vi dịch vụ cho một đầu thẻ đăng ký tại cơ sở cung ứng dịch vụ y tế trong một khoảng thời gian nhất định;
 
 b) Thanh toán theo giá dịch vụ là thanh toán dựa trên chi phí của thuốc, hóa chất, vật tư, thiết bị y tế, dịch vụ kỹ thuật y tế được sử dụng cho người bệnh;
 
@@ -835,8 +817,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 
 
 Khoản này được bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 ##### Điều 32. Tạm ứng, thanh toán, quyết toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế39
 
 _01/VBHN-VPQH · Chương VI_
@@ -856,8 +836,6 @@ a) Trong thời hạn 15 ngày đầu mỗi tháng, cơ sở khám bệnh, chữ
 b) Trong thời hạn 30 ngày, kể từ ngày nhận được báo cáo quyết toán quý trước của cơ sở khám bệnh, chữa bệnh, tổ chức bảo hiểm y tế có trách nhiệm thông báo kết quả giám định và số quyết toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế bao gồm chi phí khám bệnh, chữa bệnh thực tế trong phạm vi quyền lợi và mức hưởng bảo hiểm y tế cho cơ sở khám bệnh, chữa bệnh;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
 
 c) Trong thời hạn 10 ngày, kể từ ngày thông báo số quyết toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế, tổ chức bảo hiểm y tế phải hoàn thành việc thanh toán với cơ sở khám bệnh, chữa bệnh;
 
@@ -905,8 +883,6 @@ Khoản này được bổ sung theo quy định tại khoản 22 Điều 1 củ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 a) 90% số tiền đóng bảo hiểm y tế dành cho khám bệnh, chữa bệnh;
 
 b) 10% số tiền đóng bảo hiểm y tế dành cho quỹ dự phòng, chi phí quản lý quỹ bảo hiểm y tế, trong đó dành tối thiểu 5% số tiền đóng bảo hiểm y tế cho quỹ dự phòng.
@@ -939,7 +915,7 @@ _01/VBHN-VPQH · Chương VIII_
 
 1. Được cấp thẻ bảo hiểm y tế khi đóng bảo hiểm y tế.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 2.43 Được đóng bảo hiểm y tế theo hộ gia đình tại đại lý bảo hiểm y tế trong phạm vi cả nước; được lựa chọn cơ sở khám bệnh, chữa bệnh bảo hiểm y tế ban đầu theo quy định tại khoản 1 Điều 26 của Luật này.
+2.43 Được đóng bảo hiểm y tế theo hộ gia đình tại đại lý bảo hiểm y tế trong phạm vi cả nước; được lựa chọn cơ sở khám bệnh, chữa bệnh bảo hiểm y tế ban đầu theo quy định tại khoản 1 Điều 26 của Luật này.
 
 3. Được khám bệnh, chữa bệnh.
 
@@ -985,8 +961,6 @@ _01/VBHN-VPQH · Chương VIII_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 5. Chấp hành việc thanh tra, kiểm tra về việc thực hiện các quy định của pháp luật về bảo hiểm y tế.
 
 ##### Điều 40. Quyền của tổ chức bảo hiểm y tế
@@ -1023,8 +997,6 @@ Rà soát, tổng hợp, xác nhận danh sách tham gia bảo hiểm y tế đ�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
-
 6. Thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế.
 
 7. Cung cấp thông tin về các cơ sở khám bệnh, chữa bệnh bảo hiểm y tế và hướng dẫn người tham gia bảo hiểm y tế lựa chọn cơ sở khám bệnh, chữa bệnh ban đầu.
@@ -1059,7 +1031,7 @@ _01/VBHN-VPQH · Chương VIII_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 tế có trách nhiệm cung cấp hồ sơ bệnh án, tài liệu liên quan đến khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế.
+tế có trách nhiệm cung cấp hồ sơ bệnh án, tài liệu liên quan đến khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế.
 
 3. Bảo đảm điều kiện cần thiết cho tổ chức bảo hiểm y tế thực hiện công tác giám định; phối hợp với tổ chức bảo hiểm y tế trong việc tuyên truyền, giải thích về chế độ bảo hiểm y tế cho người tham gia bảo hiểm y tế.
 
@@ -1093,7 +1065,7 @@ Khoản này được bổ sung theo quy định tại khoản 26 Điều 1 củ
 
 Khoản này được bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 3.49 Tham gia giám sát việc thi hành pháp luật về bảo hiểm y tế, đôn đốc người sử dụng lao động đóng bảo hiểm y tế cho người lao động và tham gia giải quyết các trường hợp trốn đóng, nợ đóng bảo hiểm y tế.
+3.49 Tham gia giám sát việc thi hành pháp luật về bảo hiểm y tế, đôn đốc người sử dụng lao động đóng bảo hiểm y tế cho người lao động và tham gia giải quyết các trường hợp trốn đóng, nợ đóng bảo hiểm y tế.
 
 ### Chương IX. THANH TRA, KHIẾU NẠI, TỐ CÁO, GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM Y TẾ
 
@@ -1137,7 +1109,7 @@ _01/VBHN-VPQH · Chương IX_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 46/2014/QH13 sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014 lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 2. Cơ quan, tổ chức có hành vi vi phạm quy định của Luật này và quy định khác của pháp luật có liên quan đến bảo hiểm y tế thì bị xử phạt vi phạm hành chính, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
@@ -1167,7 +1139,7 @@ b) Đến hết ngày 31 tháng 12 năm 2009 trong trường hợp thẻ ghi gi�
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015.
 
-2. Chính phủ quy định chi tiết những điều, khoản được giao trong Luật.” CÔNG BÁO/Số 723 + 724/Ngày 31-7-2014
+2. Chính phủ quy định chi tiết những điều, khoản được giao trong Luật.”
 
 3. Đối tượng quy định tại các khoản 21, 22, 23, 24 và 25 Điều 12 của Luật này khi chưa thực hiện quy định tại các điểm b, c, d và đ khoản 2 Điều 51 của Luật này thì có quyền tự nguyện tham gia bảo hiểm y tế theo quy định của Chính phủ.
 

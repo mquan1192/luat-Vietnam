@@ -131,6 +131,8 @@ fetched_at: 2026-12-13T06:00:27.087585394+00:00
   - Điều 86. Thanh tra đường bộ
   - Điều 87. Tuần tra, kiểm soát của cảnh sát giao thông đường bộ
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH12**
+  - Điều 88. Hiệu lực thi hành
+  - Điều 89. Quy định chi tiết và hướng dẫn thi hành
 
 ## Toàn văn
 
@@ -1826,13 +1828,17 @@ Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019.”
 
 2. Kể từ ngày Luật này có hiệu lực đến ngày 01 tháng 01 năm 2022, việc cấp phép sản xuất rượu thủ công quy định tại khoản 2 Điều 15 của Luật này và việc đăng ký sản xuất rượu thủ công quy định tại khoản 3 Điều 15 của Luật này không phải nộp phí, lệ phí".
 
-Điều 88. Hiệu lực thi hành
+##### Điều 88. Hiệu lực thi hành
+
+_15/VBHN-VPQH · Chương VIII_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2009.
 
 2. Luật này thay thế Luật Giao thông đường bộ ngày 29 tháng 6 năm 2001.
 
-Điều 89. Quy định chi tiết và hướng dẫn thi hành
+##### Điều 89. Quy định chi tiết và hướng dẫn thi hành
+
+_15/VBHN-VPQH · Chương VIII_
 
 Chính phủ và cơ quan có thẩm quyền quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước.
 

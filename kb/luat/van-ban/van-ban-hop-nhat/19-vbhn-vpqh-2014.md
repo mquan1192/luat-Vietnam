@@ -72,8 +72,6 @@ fetched_at: 2026-12-13T06:05:36.500810280+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:09:25 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -100,7 +98,7 @@ Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các l
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.”
 
 ##### Điều 2. Đối tượng chịu thuế
 
@@ -148,8 +146,6 @@ quan hệ mua bán, trao đổi hàng hóa giữa khu này với bên ngoài là
 
 4. Thuế tuyệt đối là thuế được ấn định bằng số tiền nhất định tính trên một đơn vị hàng hóa xuất khẩu, nhập khẩu.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 5. Tài sản di chuyển là đồ dùng, vật dụng phục vụ sinh hoạt, làm việc của cá nhân, gia đình, tổ chức mang theo khi thôi cư trú, chấm dứt hoạt động ở Việt Nam hoặc ở nước ngoài.
 
 6. Hàng hóa mua bán, trao đổi của cư dân biên giới là hàng hóa phục vụ sản xuất, sinh hoạt thường ngày của cư dân biên giới.
@@ -190,7 +186,7 @@ _19/VBHN-VPQH · Chương II_
 
 2. Giá tính thuế đối với hàng hóa nhập khẩu là giá thực tế phải trả tính đến cửa khẩu nhập đầu tiên theo hợp đồng, phù hợp với cam kết quốc tế.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 3.2 Tỷ giá giữa đồng Việt Nam với đồng tiền nước ngoài dùng để xác định giá tính thuế là tỷ giá hối đoái do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm tính thuế.
+3.2 Tỷ giá giữa đồng Việt Nam với đồng tiền nước ngoài dùng để xác định giá tính thuế là tỷ giá hối đoái do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm tính thuế.
 
 Chính phủ quy định cụ thể việc xác định giá tính thuế quy định tại Điều này.
 
@@ -222,7 +218,7 @@ Ngoài việc chịu thuế theo quy định tại khoản 2 Điều 10 của Lu
 
 4. Thuế chống phân biệt đối xử đối với hàng hóa được nhập khẩu vào Việt Nam có xuất xứ từ nước, nhóm nước hoặc vùng lãnh thổ mà ở đó có sự phân biệt đối xử về Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại khoản này theo quy định tại điểm đ khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 thuế nhập khẩu hoặc có biện pháp phân biệt đối xử khác theo quy định của pháp luật về đối xử tối huệ quốc và đối xử quốc gia trong thương mại quốc tế.
+thuế nhập khẩu hoặc có biện pháp phân biệt đối xử khác theo quy định của pháp luật về đối xử tối huệ quốc và đối xử quốc gia trong thương mại quốc tế.
 
 ##### Điều 12. Thẩm quyền ban hành biểu thuế, thuế suất
 
@@ -258,7 +254,7 @@ Thời điểm tính thuế xuất khẩu, thuế nhập khẩu là thời đi�
 
 Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại Điều này theo quy định tại điểm đ khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Thuế xuất khẩu, thuế nhập khẩu được tính theo thuế suất, giá tính thuế và tỷ giá dùng để tính thuế theo tỷ giá hối đoái do Ngân hàng Nhà nước Việt nam công bố tại thời điểm tính thuế.
+Thuế xuất khẩu, thuế nhập khẩu được tính theo thuế suất, giá tính thuế và tỷ giá dùng để tính thuế theo tỷ giá hối đoái do Ngân hàng Nhà nước Việt nam công bố tại thời điểm tính thuế.
 
 ##### Điều 15. Thời hạn nộp thuế
 
@@ -283,8 +279,6 @@ a) Có hoạt động xuất khẩu, nhập khẩu trong thời gian ít nhất 
 b) Được tổ chức tín dụng hoặc tổ chức khác hoạt động theo quy định của Luật các tổ chức tín dụng bảo lãnh về số tiền thuế phải nộp. Trong trường hợp được bảo lãnh thì thời hạn nộp thuế thực hiện theo thời hạn bảo lãnh, nhưng không quá thời hạn quy định tại các điểm c, d và đ khoản 1 Điều này. Hết thời hạn bảo lãnh hoặc thời hạn nộp thuế mà đối tượng nộp thuế chưa nộp thuế thì tổ chức bảo lãnh có trách nhiệm nộp số tiền thuế và tiền phạt chậm nộp thay cho đối tượng nộp thuế.
 
 Trường hợp đối tượng nộp thuế không có đủ điều kiện quy định tại khoản này thì phải nộp xong thuế trước khi nhận hàng.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ### Chương IV. MIỄN THUẾ, GIẢM THUẾ, HOÀN THUẾ VÀ TRUY THU THUẾ
 
@@ -318,7 +312,7 @@ d) Nguyên liệu, vật tư dùng để chế tạo thiết bị, máy móc n�
 
 e) Hàng hóa là trang thiết bị nhập khẩu lần đầu theo danh mục do Chính phủ quy định của dự án đầu tư về khách sạn, văn phòng, căn hộ cho thuê, nhà ở, trung tâm thương mại, dịch vụ kỹ thuật, siêu thị, sân golf, khu du lịch, khu thể thao, khu vui chơi giải trí, cơ sở khám chữa bệnh, đào tạo, văn hóa, tài chính, ngân hàng, bảo hiểm, kiểm toán, dịch vụ tư vấn.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Việc miễn thuế nhập khẩu đối với hàng hóa nhập khẩu quy định tại các điểm a, b, c, d và đ khoản này được áp dụng cho cả trường hợp mở rộng quy mô dự án, thay thế, đổi mới công nghệ;
+Việc miễn thuế nhập khẩu đối với hàng hóa nhập khẩu quy định tại các điểm a, b, c, d và đ khoản này được áp dụng cho cả trường hợp mở rộng quy mô dự án, thay thế, đổi mới công nghệ;
 
 7. Hàng hóa nhập khẩu để phục vụ hoạt động dầu khí, bao gồm:
 
@@ -358,8 +352,6 @@ _19/VBHN-VPQH · Chương IV_
 
 1. Đối tượng nộp thuế được hoàn thuế trong các trường hợp sau đây:
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 a) Hàng hóa nhập khẩu đã nộp thuế nhập khẩu nhưng còn lưu kho, lưu bãi tại cửa khẩu đang chịu sự giám sát của cơ quan hải quan, được tái xuất;
 
 b) Hàng hóa xuất khẩu, nhập khẩu đã nộp thuế xuất khẩu, thuế nhập khẩu nhưng không xuất khẩu, nhập khẩu;
@@ -396,8 +388,6 @@ _19/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định cụ thể các trường hợp phải truy thu thuế, căn cứ để tính truy thu thuế và thời hạn kê khai nộp số thuế truy thu quy định tại Điều này.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 ### Chương V. KHIẾU NẠI VÀ XỬ LÝ VI PHẠM
 
 ##### Điều 22. Khiếu nại và giải quyết khiếu nại
@@ -426,7 +416,7 @@ b) Cơ quan hải quan nơi đăng ký tờ khai hải quan được quyền t�
 
 c) Cơ quan hải quan không làm thủ tục nhập khẩu cho chuyến hàng tiếp theo của đối tượng nộp thuế cho đến khi đối tượng đó nộp đủ tiền thuế, tiền phạt.
 
-5. Khi phát hiện có sự gian lận, trốn thuế, cơ quan hải quan có trách nhiệm truy thu tiền thuế, tiền phạt trong thời hạn năm năm trở về trước, kể từ ngày kiểm tra CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 phát hiện có sự gian lận, trốn thuế; trường hợp nhầm lẫn về thuế, cơ quan hải quan có trách nhiệm truy thu hoặc hoàn trả tiền thuế đó trong thời hạn ba trăm sáu mươi lăm ngày trở về trước, kể từ ngày kiểm tra phát hiện có sự nhầm lẫn đó. Trong thời hạn sáu mươi ngày, kể từ ngày đăng ký tờ khai hải quan mà đối tượng nộp thuế tự phát hiện ra những sai sót, nhầm lẫn và chủ động nộp số tiền thuế còn thiếu vào ngân sách nhà nước thì được miễn áp dụng các hình thức xử phạt.
+5. Khi phát hiện có sự gian lận, trốn thuế, cơ quan hải quan có trách nhiệm truy thu tiền thuế, tiền phạt trong thời hạn năm năm trở về trước, kể từ ngày kiểm tra phát hiện có sự gian lận, trốn thuế; trường hợp nhầm lẫn về thuế, cơ quan hải quan có trách nhiệm truy thu hoặc hoàn trả tiền thuế đó trong thời hạn ba trăm sáu mươi lăm ngày trở về trước, kể từ ngày kiểm tra phát hiện có sự nhầm lẫn đó. Trong thời hạn sáu mươi ngày, kể từ ngày đăng ký tờ khai hải quan mà đối tượng nộp thuế tự phát hiện ra những sai sót, nhầm lẫn và chủ động nộp số tiền thuế còn thiếu vào ngân sách nhà nước thì được miễn áp dụng các hình thức xử phạt.
 
 6. Người có hành vi trốn thuế với số lượng lớn hoặc đã bị xử phạt vi phạm hành chính về hành vi trốn thuế mà còn vi phạm thì bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
@@ -461,8 +451,6 @@ _19/VBHN-VPQH · Chương VI_
 _19/VBHN-VPQH · Chương VI_
 
 Cơ quan hải quan có trách nhiệm kiểm tra và thu thuế theo quy định của Luật này và Luật hải quan.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ### Chương VII. ĐIỀU KHOẢN THI HÀNH4
 
@@ -500,7 +488,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
 
-5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”
 
 ##### Điều 29. Quy định chi tiết và hướng dẫn thi hành
 

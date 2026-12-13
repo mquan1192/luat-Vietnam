@@ -151,8 +151,6 @@ fetched_at: 2026-12-13T06:07:04.412240416+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.10.2015 16:34:28 +07:00 CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -184,8 +182,6 @@ Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
 Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Luật sư số 65/2006/QH11.” Cụm từ “quản lý hành nghề luật sư” được thay bằng cụm từ “quản lý luật sư và hành nghề luật sư” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 3. Chức năng xã hội của luật sư3
 
@@ -233,8 +229,6 @@ Cụm từ “Quy tắc đạo đức và ứng xử nghề nghiệp luật sư�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 7. Tổ chức xã hội - nghề nghiệp của luật sư
 
 _12/VBHN-VPQH · Chương I_
@@ -275,8 +269,6 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 e) Móc nối, quan hệ với người tiến hành tố tụng, người tham gia tố tụng, cán bộ, công chức, viên chức khác để làm trái quy định của pháp luật trong việc giải quyết vụ, việc;
 
 g) Lợi dụng việc hành nghề luật sư, danh nghĩa luật sư để gây ảnh hưởng xấu đến an ninh quốc gia, trật tự, an toàn xã hội, xâm phạm lợi ích của Nhà nước, lợi ích công cộng, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;
@@ -310,8 +302,6 @@ _12/VBHN-VPQH · Chương II_
 1. Người có Bằng cử nhân luật được tham dự khóa đào tạo nghề luật sư tại cơ sở đào tạo nghề luật sư.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 2. Thời gian đào tạo nghề luật sư là mười hai tháng.
 
@@ -349,8 +339,6 @@ Tổ chức hành nghề luật sư phân công luật sư hướng dẫn ngư�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 3. Người tập sự hành nghề luật sư được giúp luật sư hướng dẫn trong hoạt động nghề nghiệp nhưng không được đại diện, bào chữa, bảo vệ quyền và lợi ích hợp pháp cho khách hàng tại phiên tòa, không được ký văn bản tư vấn pháp luật.
 
 Người tập sự hành nghề luật sư được đi cùng với luật sư hướng dẫn gặp gỡ người bị tạm giữ, bị can, bị cáo, người bị hại, nguyên đơn dân sự, bị đơn dân sự và người có quyền lợi, nghĩa vụ liên quan đến vụ án hình sự, nguyên đơn, bị đơn và các đương sự khác trong vụ việc dân sự, vụ án hành chính khi được người đó đồng ý; giúp luật sư hướng dẫn nghiên cứu hồ sơ vụ, việc, thu thập tài liệu, đồ vật, tình tiết liên quan đến vụ, việc và các hoạt động nghề nghiệp khác; được tư vấn pháp luật, đại diện ngoài tố tụng và thực hiện các dịch vụ pháp lý khác theo sự phân công của luật sư hướng dẫn khi được khách hàng đồng ý.
@@ -376,8 +364,6 @@ Người đạt yêu cầu kiểm tra kết quả tập sự hành nghề luật
 3. Bộ Tư pháp có trách nhiệm hướng dẫn và giám sát việc tổ chức kiểm tra kết quả tập sự hành nghề luật sư.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 16. Người được miễn, giảm thời gian tập sự hành nghề luật sư13
 
@@ -415,7 +401,7 @@ Trong thời hạn bảy ngày làm việc, kể từ ngày nhận đủ hồ s�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Hồ sơ gồm có:
+Hồ sơ gồm có:
 
 a) Các giấy tờ quy định tại các điểm a, b và c khoản 1 Điều này;
 
@@ -444,8 +430,6 @@ d) Đang bị truy cứu trách nhiệm hình sự; đã bị kết án mà chư
 e) Mất năng lực hành vi dân sự hoặc bị hạn chế năng lực hành vi dân sự;
 
 g) Những người quy định tại điểm b khoản này bị buộc thôi việc mà chưa hết thời hạn ba năm, kể từ ngày quyết định buộc thôi việc có hiệu lực.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 18. Thu hồi Chứng chỉ hành nghề luật sư15
 
@@ -483,7 +467,7 @@ _12/VBHN-VPQH · Chương II_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 luật sư khi đáp ứng đủ các tiêu chuẩn luật sư quy định tại Luật này và lý do bị thu hồi Chứng chỉ không còn.
+luật sư khi đáp ứng đủ các tiêu chuẩn luật sư quy định tại Luật này và lý do bị thu hồi Chứng chỉ không còn.
 
 2. Người đã bị thu hồi Chứng chỉ hành nghề luật sư quy định tại điểm d và điểm đ khoản 1 Điều 18 của Luật này được xem xét cấp lại Chứng chỉ hành nghề luật sư khi có đề nghị cấp lại Chứng chỉ hành nghề luật sư.
 
@@ -513,8 +497,6 @@ a) Giấy đề nghị gia nhập Đoàn luật sư theo mẫu do Liên đoàn l
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 b) Phiếu lý lịch tư pháp đối với trường hợp nộp hồ sơ gia nhập Đoàn luật sư quá sáu tháng, kể từ ngày được cấp Chứng chỉ hành nghề luật sư;
 
 c) Bản sao Chứng chỉ hành nghề luật sư.
@@ -532,8 +514,6 @@ Thẻ luật sư có giá trị không thời hạn, được đổi khi luật 
 Trong thời hạn năm ngày làm việc, kể từ ngày nhận được giấy đề nghị, Ban chủ nhiệm Đoàn luật sư ra quyết định xóa tên đối với luật sư rút khỏi danh sách luật sư của Đoàn, đồng thời gửi giấy giới thiệu của Đoàn kèm theo hồ sơ của luật sư đó đến Đoàn luật sư nơi luật sư dự định gia nhập.
 
 Thủ tục gia nhập Đoàn luật sư và đổi Thẻ luật sư được thực hiện theo quy định tại khoản 3 và khoản 4 Điều này. Trong thời gian chờ đổi Thẻ luật sư, luật sư tiếp tục dùng Thẻ luật sư đang sử dụng để hành nghề và phải nộp lại ngay khi được đổi Thẻ luật sư.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 21. Quyền, nghĩa vụ của luật sư18
 
@@ -579,8 +559,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Tham gia tố tụng với tư cách là người đại diện hoặc là người bảo vệ quyền, lợi ích hợp pháp của nguyên đơn, bị đơn, người có quyền lợi, nghĩa vụ liên quan trong các vụ án về tranh chấp dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động, hành chính, việc về yêu cầu dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động và các vụ, việc khác theo quy định của pháp luật.
 
 3. Thực hiện tư vấn pháp luật.
@@ -621,8 +599,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 26. Thực hiện dịch vụ pháp lý theo hợp đồng dịch vụ pháp lý
 
 _12/VBHN-VPQH · Chương III > Mục 1_
@@ -655,7 +631,7 @@ Trong trường hợp người tập sự hành nghề luật sư đi cùng vớ
 
 3. Khi tham gia tố tụng hình sự với tư cách là người bào chữa, luật sư được cơ quan tiến hành tố tụng cấp Giấy chứng nhận người bào chữa. Giấy chứng nhận Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 người bào chữa có giá trị trong các giai đoạn tố tụng, trừ trường hợp người bị tạm giữ, bị can, bị cáo từ chối hoặc yêu cầu thay đổi luật sư hoặc luật sư không được tham gia tố tụng theo quy định của pháp luật.
+người bào chữa có giá trị trong các giai đoạn tố tụng, trừ trường hợp người bị tạm giữ, bị can, bị cáo từ chối hoặc yêu cầu thay đổi luật sư hoặc luật sư không được tham gia tố tụng theo quy định của pháp luật.
 
 Khi đề nghị cấp Giấy chứng nhận người bào chữa, luật sư xuất trình các giấy tờ sau đây:
 
@@ -680,8 +656,6 @@ c) Luật sư đã tham gia trong vụ án đó với tư cách là người là
 d) Luật sư là người đã tiến hành tố tụng trong vụ án đó.
 
 5. Cơ quan tiến hành tố tụng, cơ quan nhà nước khác và tổ chức, cá nhân có trách nhiệm tạo điều kiện thuận lợi cho luật sư thực hiện quyền và nghĩa vụ của luật sư khi hành nghề, không được cản trở hoạt động hành nghề của luật sư.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 28. Hoạt động tư vấn pháp luật của luật sư
 
@@ -725,8 +699,6 @@ Cụm từ “trợ giúp pháp lý miễn phí” được thay bằng cụm t�
 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 #### Mục 2. TỔ CHỨC HÀNH NGHỀ LUẬT SƯ
 
 ##### Điều 32. Hình thức tổ chức hành nghề luật sư, điều kiện thành lập tổ chức hành nghề luật sư25
@@ -761,8 +733,6 @@ Luật sư thành lập văn phòng luật sư là Trưởng văn phòng và ph�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Tên của văn phòng luật sư do luật sư lựa chọn và theo quy định của Luật doanh nghiệp nhưng phải bao gồm cụm từ “văn phòng luật sư”, không được trùng hoặc gây nhầm lẫn với tên của tổ chức hành nghề luật sư khác đã được đăng ký hoạt động, không được sử dụng từ ngữ, ký hiệu vi phạm truyền thống lịch sử, văn hóa, đạo đức và thuần phong mỹ tục của dân tộc.
 
 3. Văn phòng luật sư có con dấu, tài khoản theo quy định của pháp luật.
@@ -795,8 +765,6 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 
 Hồ sơ đăng ký hoạt động của tổ chức hành nghề luật sư gồm có:
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 a) Giấy đề nghị đăng ký hoạt động theo mẫu thống nhất;
 
 b) Dự thảo Điều lệ của công ty luật;
@@ -825,7 +793,7 @@ Trong thời hạn mười ngày làm việc, kể từ ngày thay đổi hoặc
 
 _12/VBHN-VPQH · Chương III > Mục 2_
 
-1. Trong thời hạn bảy ngày làm việc, kể từ ngày cấp Giấy đăng ký hoạt động hoặc thay đổi nội dung đăng ký hoạt động của tổ chức hành nghề luật sư, Sở Tư pháp phải thông báo bằng văn bản cho cơ quan thuế, cơ quan thống kê, cơ quan CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 nhà nước khác có thẩm quyền, Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, Ủy ban nhân dân xã, phường, thị trấn và Đoàn luật sư nơi tổ chức hành nghề luật sư đặt trụ sở.
+1. Trong thời hạn bảy ngày làm việc, kể từ ngày cấp Giấy đăng ký hoạt động hoặc thay đổi nội dung đăng ký hoạt động của tổ chức hành nghề luật sư, Sở Tư pháp phải thông báo bằng văn bản cho cơ quan thuế, cơ quan thống kê, cơ quan nhà nước khác có thẩm quyền, Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, Ủy ban nhân dân xã, phường, thị trấn và Đoàn luật sư nơi tổ chức hành nghề luật sư đặt trụ sở.
 
 2. Tổ chức, cá nhân được quyền yêu cầu Sở Tư pháp cung cấp thông tin về nội dung đăng ký hoạt động; cấp bản sao Giấy đăng ký hoạt động, chứng nhận thay đổi nội dung đăng ký hoạt động hoặc trích lục nội dung đăng ký hoạt động của tổ chức hành nghề luật sư và phải trả phí theo quy định của pháp luật.
 
@@ -862,8 +830,6 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 4. Tham gia xây dựng chính sách, pháp luật của Nhà nước; tham gia tư vấn, giải quyết các vụ việc của cá nhân, cơ quan, tổ chức khi được yêu cầu.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 5. Hợp tác với tổ chức hành nghề luật sư nước ngoài.
 
@@ -907,7 +873,7 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 
 1. Chi nhánh của tổ chức hành nghề luật sư được thành lập ở trong hoặc ngoài phạm vi tỉnh, thành phố trực thuộc Trung ương nơi tổ chức hành nghề luật Điều này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 sư đăng ký hoạt động. Chi nhánh là đơn vị phụ thuộc của tổ chức hành nghề luật sư, hoạt động theo sự ủy quyền của tổ chức hành nghề luật sư phù hợp với lĩnh vực hành nghề ghi trong Giấy đăng ký hoạt động. Tổ chức hành nghề luật sư phải chịu trách nhiệm về hoạt động của chi nhánh do mình thành lập. Tổ chức hành nghề luật sư cử một luật sư làm Trưởng chi nhánh. Trưởng chi nhánh và thành viên của tổ chức hành nghề luật sư làm việc tại chi nhánh có thể là luật sư của Đoàn luật sư ở địa phương nơi tổ chức hành nghề luật sư đăng ký hoạt động hoặc nơi có trụ sở của chi nhánh.
+sư đăng ký hoạt động. Chi nhánh là đơn vị phụ thuộc của tổ chức hành nghề luật sư, hoạt động theo sự ủy quyền của tổ chức hành nghề luật sư phù hợp với lĩnh vực hành nghề ghi trong Giấy đăng ký hoạt động. Tổ chức hành nghề luật sư phải chịu trách nhiệm về hoạt động của chi nhánh do mình thành lập. Tổ chức hành nghề luật sư cử một luật sư làm Trưởng chi nhánh. Trưởng chi nhánh và thành viên của tổ chức hành nghề luật sư làm việc tại chi nhánh có thể là luật sư của Đoàn luật sư ở địa phương nơi tổ chức hành nghề luật sư đăng ký hoạt động hoặc nơi có trụ sở của chi nhánh.
 
 2. Chi nhánh của tổ chức hành nghề luật sư phải đăng ký hoạt động tại Sở Tư pháp ở địa phương nơi có trụ sở của chi nhánh. Tổ chức hành nghề luật sư phải có hồ sơ đăng ký hoạt động của chi nhánh gửi Sở Tư pháp. Trong thời hạn bảy ngày làm việc, kể từ ngày nhận đủ hồ sơ, Sở Tư pháp cấp Giấy đăng ký hoạt động cho chi nhánh; trường hợp từ chối thì phải thông báo bằng văn bản và nêu rõ lý do.
 
@@ -935,7 +901,7 @@ d) Bản sao Chứng chỉ hành nghề luật sư và bản sao Thẻ luật s�
 
 _12/VBHN-VPQH · Chương III > Mục 2_
 
-Văn phòng giao dịch của tổ chức hành nghề luật sư được thành lập trong phạm vi tỉnh, thành phố trực thuộc Trung ương nơi tổ chức hành nghề luật sư đăng ký CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 hoạt động. Văn phòng giao dịch là nơi tiếp nhận vụ, việc, yêu cầu của khách hàng.
+Văn phòng giao dịch của tổ chức hành nghề luật sư được thành lập trong phạm vi tỉnh, thành phố trực thuộc Trung ương nơi tổ chức hành nghề luật sư đăng ký hoạt động. Văn phòng giao dịch là nơi tiếp nhận vụ, việc, yêu cầu của khách hàng.
 
 Văn phòng giao dịch không được phép thực hiện việc cung cấp dịch vụ pháp lý.
 
@@ -973,7 +939,7 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Công ty luật trách nhiệm hữu hạn một thành viên được chuyển đổi thành công ty luật trách nhiệm hữu hạn hai thành viên trở lên và ngược lại; công ty luật trách nhiệm hữu hạn được chuyển đổi thành công ty luật hợp danh và ngược lại.
+Công ty luật trách nhiệm hữu hạn một thành viên được chuyển đổi thành công ty luật trách nhiệm hữu hạn hai thành viên trở lên và ngược lại; công ty luật trách nhiệm hữu hạn được chuyển đổi thành công ty luật hợp danh và ngược lại.
 
 Công ty luật được chuyển đổi kế thừa toàn bộ quyền và nghĩa vụ của công ty luật bị chuyển đổi.
 
@@ -1007,8 +973,6 @@ e) Báo cáo về việc thanh toán nợ, giải quyết các hợp đồng d�
 
 5. Trong trường hợp tổ chức hành nghề luật sư tạm ngừng hoạt động thì các chi nhánh, văn phòng giao dịch của tổ chức hành nghề luật sư đó cũng phải tạm ngừng hoạt động.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 47. Chấm dứt hoạt động của tổ chức hành nghề luật sư
 
 _12/VBHN-VPQH · Chương III > Mục 2_
@@ -1032,8 +996,6 @@ Trước thời điểm chấm dứt hoạt động, tổ chức hành nghề lu
 3. Trong trường hợp chấm dứt hoạt động theo quy định tại điểm b và điểm c khoản 1 Điều này thì trong thời hạn bảy ngày làm việc, kể từ ngày thu hồi Giấy đăng ký hoạt động, Chứng chỉ hành nghề luật sư, Sở Tư pháp có trách nhiệm thông báo bằng văn bản với Đoàn luật sư, cơ quan thuế ở địa phương nơi đăng ký hoạt động và nơi có trụ sở của chi nhánh về việc thu hồi Giấy đăng ký hoạt động của tổ chức hành nghề luật sư, Chứng chỉ hành nghề luật sư.
 
 Trong thời hạn sáu mươi ngày, kể từ ngày bị thu hồi Giấy đăng ký hoạt động, Chứng chỉ hành nghề luật sư, tổ chức hành nghề luật sư phải nộp đủ số thuế còn nợ; thanh toán xong các khoản nợ khác; làm xong thủ tục chấm dứt hợp đồng lao động đã ký với luật sư, nhân viên của tổ chức hành nghề luật sư; đối với hợp đồng dịch vụ pháp lý đã ký với khách hàng nhưng chưa thực hiện xong thì phải thỏa thuận với khách hàng về việc thực hiện hợp đồng dịch vụ pháp lý đó.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 4. Trong trường hợp chấm dứt hoạt động theo quy định tại điểm đ khoản 1 Điều này thì trong thời hạn bảy ngày làm việc, kể từ ngày Trưởng văn phòng luật sư, Giám đốc công ty luật trách nhiệm hữu hạn một thành viên chết, Sở Tư pháp ra quyết định thu hồi Giấy đăng ký hoạt động.
 
@@ -1064,8 +1026,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 2. Trường hợp hợp đồng lao động có thỏa thuận thì luật sư hành nghề với tư cách cá nhân phải mua bảo hiểm trách nhiệm cho hoạt động hành nghề của mình theo quy định của pháp luật về kinh doanh bảo hiểm.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 3. Luật sư hành nghề với tư cách cá nhân không được cung cấp dịch vụ pháp lý cho cá nhân, cơ quan, tổ chức khác ngoài cơ quan, tổ chức mình đã ký hợp đồng lao động, trừ trường hợp được cơ quan nhà nước yêu cầu hoặc tham gia tố tụng trong vụ án hình sự theo yêu cầu của cơ quan tiến hành tố tụng và thực hiện trợ giúp pháp lý theo sự phân công của Đoàn luật sư mà luật sư là thành viên.
 
@@ -1098,8 +1058,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 Việc thay đổi nội dung đăng ký hành nghề luật sư, cung cấp thông tin về nội dung đăng ký hành nghề luật sư của luật sư hành nghề với tư cách cá nhân được thực hiện theo quy định tại Điều 36 và Điều 37 của Luật này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 52. 31 (được bãi bỏ)
 
@@ -1145,8 +1103,6 @@ d) Hợp đồng dài hạn với mức thù lao cố định.
 
 Điều này được bãi bỏ theo quy định tại khoản 36 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 56. Thù lao, chi phí trong trường hợp luật sư cung cấp dịch vụ pháp lý theo hợp đồng dịch vụ pháp lý
 
 _12/VBHN-VPQH · Chương IV_
@@ -1187,8 +1143,6 @@ _12/VBHN-VPQH · Chương V > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 1. Đoàn luật sư là tổ chức xã hội - nghề nghiệp của luật sư ở tỉnh, thành phố trực thuộc Trung ương, tổ chức và hoạt động theo Luật này và Điều lệ của Liên đoàn luật sư Việt Nam. Đoàn luật sư có tư cách pháp nhân, có con dấu và tài khoản riêng, hoạt động theo nguyên tắc tự trang trải bằng nguồn thu từ phí thành viên, các khoản đóng góp của thành viên và các nguồn thu hợp pháp khác.
 
 2. Tại mỗi tỉnh, thành phố trực thuộc Trung ương có từ ba người có Chứng chỉ hành nghề luật sư trở lên thì được thành lập Đoàn luật sư. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương cho phép thành lập Đoàn luật sư sau khi có ý kiến thống nhất của Bộ trưởng Bộ Tư pháp.
@@ -1214,8 +1168,6 @@ _12/VBHN-VPQH · Chương V > Mục 1_
 5. Nhận hồ sơ đề nghị cấp Chứng chỉ hành nghề luật sư và gửi Sở Tư pháp; đề nghị Bộ Tư pháp thu hồi Chứng chỉ hành nghề luật sư.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 6. Tổ chức đăng ký việc gia nhập Đoàn luật sư, tổ chức việc chuyển, tiếp nhận luật sư; đề nghị Liên đoàn luật sư Việt Nam cấp, đổi, thu hồi Thẻ luật sư.
 
@@ -1253,8 +1205,6 @@ _12/VBHN-VPQH · Chương V > Mục 1_
 
 2. Ban chủ nhiệm Đoàn luật sư là cơ quan chấp hành của Đại hội toàn thể hoặc Đại hội đại biểu luật sư của Đoàn luật sư, do Đại hội toàn thể hoặc Đại hội đại biểu luật sư bầu ra.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 3. Hội đồng khen thưởng, kỷ luật của Đoàn luật sư do Đại hội toàn thể hoặc Đại hội đại biểu luật sư của Đoàn luật sư bầu ra theo nhiệm kỳ của Ban chủ nhiệm Đoàn luật sư.
 
 ##### Điều 63. 34 (được bãi bỏ)
@@ -1285,7 +1235,7 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Quyền, nghĩa vụ của thành viên Liên đoàn luật sư Việt Nam40 do Điều lệ của Liên đoàn luật sư Việt Nam41 quy định.
+Quyền, nghĩa vụ của thành viên Liên đoàn luật sư Việt Nam40 do Điều lệ của Liên đoàn luật sư Việt Nam41 quy định.
 
 ##### Điều 65. Nhiệm vụ, quyền hạn của Liên đoàn luật sư Việt Nam42
 
@@ -1316,8 +1266,6 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 11. Cho ý kiến về đề án tổ chức đại hội, phương án xây dựng nhân sự Ban chủ nhiệm, Hội đồng khen thưởng, kỷ luật của Đoàn luật sư; chỉ đạo đại hội của Đoàn luật sư.
 
@@ -1350,8 +1298,6 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 b) Hội đồng luật sư toàn quốc là cơ quan lãnh đạo của Liên đoàn luật sư Việt Nam46 giữa hai kỳ Đại hội đại biểu luật sư toàn quốc;
 
@@ -1389,8 +1335,6 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 d) Thủ tục gia nhập Đoàn luật sư, rút tên khỏi danh sách luật sư của Đoàn luật sư, chuyển Đoàn luật sư của luật sư;
 
 đ) Nghĩa vụ trợ giúp pháp lý của luật sư;
@@ -1423,7 +1367,7 @@ _12/VBHN-VPQH · Chương VI > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Tổ chức hành nghề luật sư nước ngoài đã được thành lập và đang hành nghề luật sư hợp pháp tại nước ngoài được phép hành nghề tại Việt Nam theo quy định của Luật này khi có đủ các điều kiện sau đây:
+Tổ chức hành nghề luật sư nước ngoài đã được thành lập và đang hành nghề luật sư hợp pháp tại nước ngoài được phép hành nghề tại Việt Nam theo quy định của Luật này khi có đủ các điều kiện sau đây:
 
 1. Cam kết và bảo đảm tuân thủ Hiến pháp và pháp luật của nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
@@ -1453,7 +1397,7 @@ Chi nhánh, công ty luật nước ngoài hành nghề tại Việt Nam đượ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 27 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 luật sư Việt Nam trong tổ chức hành nghề của mình tham gia tố tụng với tư cách là người đại diện, người bào chữa, người bảo vệ quyền và lợi ích hợp pháp của đương sự trước Tòa án Việt Nam hoặc thực hiện các dịch vụ về giấy tờ pháp lý và công chứng liên quan tới pháp luật Việt Nam, được cử luật sư Việt Nam trong tổ chức hành nghề của mình tư vấn pháp luật Việt Nam.
+luật sư Việt Nam trong tổ chức hành nghề của mình tham gia tố tụng với tư cách là người đại diện, người bào chữa, người bảo vệ quyền và lợi ích hợp pháp của đương sự trước Tòa án Việt Nam hoặc thực hiện các dịch vụ về giấy tờ pháp lý và công chứng liên quan tới pháp luật Việt Nam, được cử luật sư Việt Nam trong tổ chức hành nghề của mình tư vấn pháp luật Việt Nam.
 
 ##### Điều 71. Chi nhánh
 
@@ -1493,8 +1437,6 @@ c) Thuê luật sư nước ngoài, luật sư Việt Nam, lao động nước n
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 d) Nhận người tập sự hành nghề luật sư Việt Nam vào tập sự hành nghề luật sư;
 
 đ) Chuyển thu nhập từ hoạt động hành nghề ra nước ngoài theo quy định của pháp luật Việt Nam;
@@ -1532,8 +1474,6 @@ Luật sư nước ngoài đáp ứng đủ các điều kiện sau đây thì �
 3. Cam kết tuân thủ Hiến pháp, pháp luật của nước Cộng hòa xã hội chủ nghĩa Việt Nam và Quy tắc đạo đức và ứng xử nghề nghiệp luật sư Việt Nam;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 29 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 4. Được tổ chức hành nghề luật sư nước ngoài cử vào hành nghề tại Việt Nam hoặc được chi nhánh, công ty luật nước ngoài tại Việt Nam, tổ chức hành nghề luật sư của Việt Nam đồng ý tuyển dụng vào làm việc tại các tổ chức đó.
 
@@ -1579,8 +1519,6 @@ Cụm từ “Quy tắc đạo đức và ứng xử nghề nghiệp luật sư�
 
 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 c) Có mặt thường xuyên tại Việt Nam;
 
 d) Các nghĩa vụ khác theo quy định của Luật này và quy định khác của pháp luật có liên quan.
@@ -1620,8 +1558,6 @@ d) Danh sách luật sư nước ngoài dự kiến làm việc tại công ty; 
 Cụm từ “bản sao Chứng chỉ hành nghề luật sư” được bỏ theo quy định tại khoản 35
 
 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 đ) Dự thảo Điều lệ công ty luật nước ngoài; hợp đồng liên doanh đối với hình thức liên doanh.
 
@@ -1671,7 +1607,7 @@ c) Trưởng chi nhánh, Giám đốc công ty luật nước ngoài;
 
 d) Lĩnh vực hành nghề.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Trong thời hạn ba mươi ngày, kể từ ngày nhận được đơn đề nghị thay đổi, Bộ Tư pháp xem xét và ra văn bản chấp thuận; trường hợp từ chối phải thông báo bằng văn bản.
+Trong thời hạn ba mươi ngày, kể từ ngày nhận được đơn đề nghị thay đổi, Bộ Tư pháp xem xét và ra văn bản chấp thuận; trường hợp từ chối phải thông báo bằng văn bản.
 
 2. Trong thời hạn ba mươi ngày, kể từ ngày nhận được văn bản chấp thuận thay đổi nội dung Giấy phép thành lập chi nhánh, công ty luật nước ngoài thì chi nhánh, công ty luật nước ngoài phải đăng ký việc thay đổi tại Sở Tư pháp ở địa phương nơi đặt trụ sở; trường hợp thay đổi trụ sở quy định tại điểm b khoản 1 Điều này thì còn phải thông báo bằng văn bản với Sở Tư pháp ở địa phương nơi đặt trụ sở cũ.
 
@@ -1707,8 +1643,6 @@ d) Bản sao Giấy phép hành nghề của luật sư được ủy quyền l�
 
 6. Trong thời hạn mười ngày làm việc, kể từ ngày nhận được Giấy phép thành lập chi nhánh, công ty luật nước ngoài phải đăng ký hoạt động của chi nhánh tại Sở Tư pháp ở địa phương nơi đặt trụ sở của chi nhánh.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 82. Cấp, gia hạn Giấy phép hành nghề luật sư tại Việt Nam cho luật sư nước ngoài61
 
 _12/VBHN-VPQH · Chương VI > Mục 3_
@@ -1738,8 +1672,6 @@ c) Ý kiến của Sở Tư pháp về quá trình hành nghề của luật sư
 Trong thời hạn bảy ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Tư pháp quyết định việc gia hạn Giấy phép hành nghề luật sư tại Việt Nam cho luật sư nước ngoài; trường hợp từ chối gia hạn phải thông báo bằng văn bản và nêu rõ lý do.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 31 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ### Chương VII. QUẢN LÝ LUẬT SƯ VÀ HÀNH NGHỀ LUẬT SƯ62
 
@@ -1777,8 +1709,6 @@ Cụm từ “quản lý hành nghề luật sư” được thay bằng cụm t
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 32 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 l) Đình chỉ việc kiểm tra, hủy bỏ kết quả kiểm tra tập sự hành nghề luật sư khi phát hiện vi phạm pháp luật nghiêm trọng theo quy định của Luật này và các quy định khác của pháp luật có liên quan;
 
 m) Đình chỉ thi hành và yêu cầu sửa đổi nghị quyết, quyết định, quy định của Liên đoàn luật sư Việt Nam trái với quy định của Luật này;
@@ -1814,8 +1744,6 @@ _12/VBHN-VPQH · Chương VII_
 Tổ chức xã hội - nghề nghiệp của luật sư thực hiện tự quản luật sư và hành nghề luật sư theo quy định của Luật này và Điều lệ của mình.
 
 Tổ chức xã hội - nghề nghiệp của luật sư phối hợp với các cơ quan quản lý nhà nước trong việc quản lý luật sư và hành nghề luật sư.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ### Chương VIII. XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP
 
@@ -1857,8 +1785,6 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Trong trường hợp không đồng ý với quyết định giải quyết khiếu nại của Ban thường vụ Liên đoàn luật sư Việt Nam67 đối với hình thức kỷ luật quy định tại điểm c và điểm d khoản 1 Điều 85 của Luật này, luật sư có quyền khiếu nại đến Bộ trưởng Bộ Tư pháp. Thời hạn giải quyết khiếu nại của Bộ trưởng Bộ Tư pháp là ba mươi ngày, kể từ ngày nhận được khiếu nại.
 
 ##### Điều 87. Khiếu nại đối với quyết định, hành vi của Ban chủ nhiệm Đoàn luật sư, các cơ quan của Liên đoàn luật sư Việt Nam68
@@ -1883,7 +1809,7 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm từ “Liên đoàn luật sư Việt Nam” theo quy định tại khoản 37 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Ban thường vụ Liên đoàn luật sư Việt Nam72 có thẩm quyền giải quyết khiếu nại đối với quyết định, hành vi của các cơ quan của Liên đoàn luật sư Việt Nam73.
+Ban thường vụ Liên đoàn luật sư Việt Nam72 có thẩm quyền giải quyết khiếu nại đối với quyết định, hành vi của các cơ quan của Liên đoàn luật sư Việt Nam73.
 
 ##### Điều 88. Giải quyết tranh chấp
 
@@ -1913,7 +1839,7 @@ Cụm từ “tổ chức luật sư toàn quốc” được thay bằng cụm 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý hành chính theo quy định của pháp luật về xử lý vi phạm hành chính; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý hành chính theo quy định của pháp luật về xử lý vi phạm hành chính; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 ##### Điều 91. Xử lý vi phạm đối với các hành vi xâm phạm quyền, lợi ích hợp pháp của luật sư, tổ chức hành nghề luật sư
 
@@ -1940,8 +1866,6 @@ Các Đoàn luật sư có trách nhiệm tạo điều kiện thuận lợi cho
 Điều này được bổ sung theo quy định tại khoản 34 Điều 1 của Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 2. Trong thời hạn hai năm, kể từ ngày Luật này77 có hiệu lực, luật sư hành nghề với tư cách cá nhân theo quy định của Luật Luật sư số 65/2006/QH11 phải chuyển đổi sang hành nghề dưới hình thức thành lập, tham gia thành lập tổ chức hành nghề luật sư hoặc làm việc theo hợp đồng lao động cho tổ chức hành nghề luật sư hoặc làm việc theo hợp đồng lao động cho cơ quan, tổ chức và thực hiện việc đăng ký hoạt động theo quy định của Luật này. Luật sư đăng ký hoạt động theo quy định tại khoản này không phải nộp lệ phí đăng ký hoạt động.
 
@@ -1984,8 +1908,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

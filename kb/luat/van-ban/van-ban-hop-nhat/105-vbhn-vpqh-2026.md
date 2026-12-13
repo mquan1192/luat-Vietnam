@@ -2661,7 +2661,7 @@ _105/VBHN-VPQH · Phần thứ ba > Chương VII > Mục 1_
 
 1. Tuổi, mức độ phát triển về thể chất và tinh thần, mức độ nhận thức về hành vi phạm tội của người chưa thành niên.
 
-2. Ðiều kiện sinh sống và giáo dục.
+2. Điều kiện sinh sống và giáo dục.
 
 3. Có hay không có người thành niên xúi giục.
 

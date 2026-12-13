@@ -1179,6 +1179,8 @@ d) Thực hiện nghĩa vụ tài chính đối với Nhà nước theo quy đ�
 
 ### Chương VI. HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN
 
+
+
 #### Mục 1. CÁC LOẠI HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN, SỬ DỤNG HỢP ĐỒNG KINH DOANH BẤT ĐỘNG SẢN
 
 ##### Điều 44. Hợp đồng trong kinh doanh bất động sản

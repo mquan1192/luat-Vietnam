@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "190507",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190507&classid=1",
+  "fetched_at": "2026-12-13T11:34:23.339403117Z",
+  "page_sha256": "b22f7b3977fd337cf90f70994b6ab6b074f1e73992dc5b682e262c257ea5407a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "12/2017/QH14",
+    "Trích yếu": "Luật Sửa đổi, bổ sung một số điều của Bộ Luật hình sự số 100/2015/QH13"
+  },
+  "files": [
+    {
+      "name": "12.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/08/12.signed.pdf",
+      "path": "raw/vanban/190507/12.signed.pdf",
+      "sha256": "f05d9bf3537edf81f0c9a678f29837beac96a9bc4fc3f4865b7d1560049ed2f8",
+      "bytes": 5389381,
+      "content_type": "application/pdf"
+    }
+  ]
+}

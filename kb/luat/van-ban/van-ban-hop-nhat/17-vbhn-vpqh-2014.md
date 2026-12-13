@@ -170,12 +170,12 @@ fetched_at: 2026-12-13T06:05:40.371094354+00:00
   - Điều 117. Khởi kiện
   - Điều 118. Trách nhiệm và quyền hạn của cơ quan quản lý thuế trong việc giải quyết khiếu nại, tố cáo về thuế
 - **Chương XIV. ĐIỀU KHOẢN THI HÀNH103**
+  - Điều 119. Hiệu lực thi hành
+  - Điều 120. Quy định chi tiết và hướng dẫn thi hành
 
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:13:59 +07:00 CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -205,7 +205,7 @@ Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các l
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.”
 
 ##### Điều 1. Phạm vi điều chỉnh
 
@@ -263,8 +263,6 @@ _17/VBHN-VPQH · Chương I_
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Việc quản lý thuế được thực hiện theo quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
 3. Việc quản lý thuế phải bảo đảm công khai, minh bạch, bình đẳng; bảo đảm quyền và lợi ích hợp pháp của người nộp thuế.
@@ -303,7 +301,7 @@ Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 nơi sản xuất, nơi để hàng hóa, nơi để tài sản dùng cho sản xuất, kinh doanh; nơi cư trú hoặc nơi phát sinh nghĩa vụ thuế đối với người nộp thuế không có hoạt động kinh doanh.
+nơi sản xuất, nơi để hàng hóa, nơi để tài sản dùng cho sản xuất, kinh doanh; nơi cư trú hoặc nơi phát sinh nghĩa vụ thuế đối với người nộp thuế không có hoạt động kinh doanh.
 
 3. Mã số thuế là một dãy số, chữ cái hoặc ký tự khác do cơ quan quản lý thuế cấp cho người nộp thuế dùng để quản lý thuế.
 
@@ -329,7 +327,7 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 
 Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 11.10 Thỏa thuận trước về phương pháp xác định giá tính thuế là thỏa thuận bằng văn bản giữa cơ quan thuế với người nộp thuế hoặc giữa cơ quan thuế với người nộp thuế và cơ quan thuế các nước, vùng lãnh thổ mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế thu nhập cho một thời hạn nhất định, trong đó xác định cụ thể các căn cứ tính thuế, phương pháp xác định giá tính thuế hoặc giá tính thuế theo giá thị trường. Thỏa thuận trước về phương pháp xác định giá tính thuế được xác lập trước khi người nộp thuế nộp hồ sơ khai thuế.
+11.10 Thỏa thuận trước về phương pháp xác định giá tính thuế là thỏa thuận bằng văn bản giữa cơ quan thuế với người nộp thuế hoặc giữa cơ quan thuế với người nộp thuế và cơ quan thuế các nước, vùng lãnh thổ mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế thu nhập cho một thời hạn nhất định, trong đó xác định cụ thể các căn cứ tính thuế, phương pháp xác định giá tính thuế hoặc giá tính thuế theo giá thị trường. Thỏa thuận trước về phương pháp xác định giá tính thuế được xác lập trước khi người nộp thuế nộp hồ sơ khai thuế.
 
 12.11 Xác định trước mã số, trị giá hải quan, xác nhận trước xuất xứ hàng hóa xuất khẩu, nhập khẩu là việc cơ quan hải quan ban hành văn bản xác định mã số, trị giá hải quan, xác nhận xuất xứ của hàng hóa xuất khẩu, nhập khẩu trước khi làm thủ tục hải quan.
 
@@ -360,8 +358,6 @@ Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 8. Yêu cầu cơ quan quản lý thuế xác nhận việc thực hiện nghĩa vụ nộp thuế của mình.
 
@@ -397,7 +393,7 @@ Chính phủ quy định chi tiết khoản này.
 
 Khoản này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 11.15 Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thể việc người nộp thuế không phải nộp các chứng từ trong hồ sơ khai, nộp thuế, hồ sơ hoàn thuế và các hồ sơ thuế khác mà cơ quan quản lý nhà nước đã có.
+11.15 Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thể việc người nộp thuế không phải nộp các chứng từ trong hồ sơ khai, nộp thuế, hồ sơ hoàn thuế và các hồ sơ thuế khác mà cơ quan quản lý nhà nước đã có.
 
 ##### Điều 8. Trách nhiệm của cơ quan quản lý thuế
 
@@ -430,8 +426,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 9. Quyền hạn của cơ quan quản lý thuế
 
@@ -477,8 +471,6 @@ _17/VBHN-VPQH · Chương I_
 
 Khoản này được bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm:
 
 a) Chỉ đạo các cơ quan có liên quan tại địa phương phối hợp với cơ quan quản lý thuế lập dự toán thu ngân sách nhà nước và tổ chức thực hiện nhiệm vụ thu ngân sách nhà nước trên địa bàn;
@@ -516,8 +508,6 @@ _17/VBHN-VPQH · Chương I_
 tạo điều kiện thuận lợi cho người nộp thuế thực hiện nghĩa vụ thuế.
 
 2. Cơ quan điều tra, Viện kiểm sát, Tòa án trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm khởi tố, điều tra, truy tố, xét xử kịp thời, nghiêm minh tội phạm vi phạm pháp luật về thuế theo quy định của pháp luật và thông báo tiến độ, kết quả xử lý vụ việc cho cơ quan quản lý thuế.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 14. Trách nhiệm của Mặt trận Tổ quốc Việt Nam, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp trong việc tham gia quản lý thuế
 
@@ -565,8 +555,6 @@ Theo chức năng và quy định của pháp luật, trong phạm vi thẩm quy
 
 3. Tổ chức khai thác, trao đổi thông tin và hợp tác nghiệp vụ với cơ quan quản lý thuế các nước, các tổ chức quốc tế có liên quan.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 ##### Điều 18. Xây dựng lực lượng quản lý thuế
 
 _17/VBHN-VPQH · Chương I_
@@ -603,8 +591,6 @@ a) Được thực hiện các thủ tục về thuế theo hợp đồng với 
 
 b) Được thực hiện các quyền của người nộp thuế theo quy định của Luật này và theo hợp đồng với người nộp thuế.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 3. Nghĩa vụ của tổ chức kinh doanh dịch vụ làm thủ tục về thuế:
 
 a) Thông báo với cơ quan quản lý thuế quản lý trực tiếp người nộp thuế về hợp đồng dịch vụ làm thủ tục thuế;
@@ -638,8 +624,6 @@ _17/VBHN-VPQH · Chương II_
 1. Tổ chức, hộ gia đình, cá nhân kinh doanh.
 
 Cụm từ “hoặc giấy chứng nhận đăng ký doanh nghiệp” được bổ sung theo quy định tại khoản 37 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 2. Cá nhân có thu nhập thuộc diện chịu thuế thu nhập cá nhân.
 
@@ -689,8 +673,6 @@ _17/VBHN-VPQH · Chương II_
 
 3. Cá nhân đăng ký thuế tại cơ quan thuế nơi phát sinh thu nhập chịu thuế, nơi đăng ký hộ khẩu thường trú hoặc nơi tạm trú.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 ##### Điều 25. Trách nhiệm của cơ quan thuế, công chức thuế trong việc tiếp nhận hồ sơ đăng ký thuế
 
 _17/VBHN-VPQH · Chương II_
@@ -733,8 +715,6 @@ _17/VBHN-VPQH · Chương II_
 
 1. Khi có thay đổi thông tin trong hồ sơ đăng ký thuế đã nộp thì người nộp thuế phải thông báo với cơ quan thuế trong thời hạn mười ngày làm việc, kể từ ngày có sự thay đổi thông tin.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Chính phủ quy định chi tiết việc đăng ký thuế đối với các trường hợp có thay đổi thông tin trong hồ sơ đăng ký thuế.
 
 ##### Điều 28. Sử dụng mã số thuế
@@ -773,7 +753,7 @@ _17/VBHN-VPQH · Chương III_
 
 2. Người nộp thuế tự tính số thuế phải nộp, trừ trường hợp việc tính thuế do cơ quan quản lý thuế thực hiện theo quy định của Chính phủ.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 3.21 Việc áp dụng cơ chế thỏa thuận trước về phương pháp xác định giá tính thuế được thực hiện trên cơ sở đề nghị của người nộp thuế và sự thống nhất giữa cơ quan thuế và người nộp thuế theo thỏa thuận đơn phương, song phương và đa phương giữa cơ quan thuế, người nộp thuế và cơ quan thuế các nước, vùng lãnh thổ có liên quan.
+3.21 Việc áp dụng cơ chế thỏa thuận trước về phương pháp xác định giá tính thuế được thực hiện trên cơ sở đề nghị của người nộp thuế và sự thống nhất giữa cơ quan thuế và người nộp thuế theo thỏa thuận đơn phương, song phương và đa phương giữa cơ quan thuế, người nộp thuế và cơ quan thuế các nước, vùng lãnh thổ có liên quan.
 
 Chính phủ quy định chi tiết khoản này.
 
@@ -815,8 +795,6 @@ c) Bảng kê hóa đơn hàng hóa, dịch vụ mua vào (nếu có);
 
 d) Tài liệu khác có liên quan đến số thuế phải nộp.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 1 Điều 5 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 4. Đối với hàng hóa xuất khẩu, nhập khẩu thì hồ sơ hải quan được sử dụng làm hồ sơ khai thuế.
 
 5. Hồ sơ khai thuế đối với trường hợp chấm dứt hoạt động, chấm dứt hợp đồng, chuyển đổi hình thức sở hữu doanh nghiệp, tổ chức lại doanh nghiệp bao gồm:
@@ -853,8 +831,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 c) Chậm nhất là ngày thứ chín mươi, kể từ ngày kết thúc năm dương lịch hoặc năm tài chính đối với hồ sơ quyết toán thuế năm.
 
 3.27 Chậm nhất là ngày thứ mười, kể từ ngày phát sinh nghĩa vụ thuế đối với loại thuế khai và nộp theo từng lần phát sinh nghĩa vụ thuế.
@@ -885,7 +861,7 @@ người nộp thuế có nhiều hoạt động sản xuất, kinh doanh; ngư�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 vụ thuế đối với các loại thuế khai và nộp theo từng lần phát sinh; người nộp thuế có phát sinh nghĩa vụ thuế đối với các khoản thu từ đất đai; người nộp thuế thực hiện khai thuế thông qua giao dịch điện tử và các trường hợp cần thiết khác.
+vụ thuế đối với các loại thuế khai và nộp theo từng lần phát sinh; người nộp thuế có phát sinh nghĩa vụ thuế đối với các khoản thu từ đất đai; người nộp thuế thực hiện khai thuế thông qua giao dịch điện tử và các trường hợp cần thiết khác.
 
 ##### Điều 33. Gia hạn nộp hồ sơ khai thuế
 
@@ -914,8 +890,6 @@ b) Người nộp thuế tự phát hiện những sai sót ảnh hưởng đế
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 35. Trách nhiệm của cơ quan quản lý thuế, công chức quản lý thuế trong việc tiếp nhận hồ sơ khai thuế
 
@@ -950,8 +924,6 @@ _17/VBHN-VPQH · Chương IV_
 a) Không đăng ký thuế;
 
 b) Không nộp hồ sơ khai thuế; nộp hồ sơ khai thuế sau mười ngày, kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc ngày hết thời hạn gia hạn nộp hồ sơ khai thuế;
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 c) Không khai thuế, không nộp bổ sung hồ sơ thuế theo yêu cầu của cơ quan thuế hoặc khai thuế không chính xác, trung thực, đầy đủ về căn cứ tính thuế;
 
@@ -988,8 +960,6 @@ b) Hộ kinh doanh, cá nhân kinh doanh không có đăng ký kinh doanh, khôn
 3. Mức thuế khoán được tính theo năm dương lịch và phải được công khai trong địa bàn xã, phường, thị trấn. Trường hợp có thay đổi ngành, nghề, quy mô kinh doanh, người nộp thuế phải khai báo với cơ quan thuế để điều chỉnh mức thuế khoán.
 
 4. Bộ Tài chính hướng dẫn cụ thể việc xác định mức thuế khoán đối với hộ kinh doanh, cá nhân kinh doanh.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 39. Ấn định thuế đối với hàng hóa xuất khẩu, nhập khẩu
 
@@ -1031,8 +1001,6 @@ _17/VBHN-VPQH · Chương V_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Trường hợp cơ quan thuế tính thuế hoặc ấn định thuế, thời hạn nộp thuế là thời hạn ghi trên thông báo của cơ quan thuế.
 
 Đối với các khoản thu từ đất đai, lệ phí trước bạ thì thời hạn nộp thuế theo quy định của Chính phủ và pháp luật có liên quan.
@@ -1060,8 +1028,6 @@ Trường hợp được tổ chức tín dụng bảo lãnh số thuế phải 
 c) Hàng hóa không thuộc điểm a và điểm b khoản này thì phải nộp thuế trước khi thông quan hoặc giải phóng hàng hóa.
 
 Trường hợp được tổ chức tín dụng bảo lãnh số thuế phải nộp thì được thông quan hoặc giải phóng hàng hóa nhưng phải nộp tiền chậm nộp kể từ ngày được thông quan hoặc giải phóng hàng hóa đến ngày nộp thuế theo quy định tại Điều 106 của Luật này. Thời hạn bảo lãnh tối đa là ba mươi ngày, kể từ ngày đăng ký tờ khai hải quan;
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 d) Các trường hợp đã được tổ chức tín dụng bảo lãnh nhưng hết thời hạn bảo lãnh mà người nộp thuế chưa nộp thuế và tiền chậm nộp (nếu có), thì tổ chức nhận bảo lãnh có trách nhiệm nộp đủ thuế và tiền chậm nộp thay cho người nộp thuế.
 
@@ -1103,7 +1069,7 @@ _17/VBHN-VPQH · Chương V_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 Trường hợp người nộp thuế vừa có số tiền thuế nợ, tiền thuế truy thu, tiền thuế phát sinh, tiền chậm nộp, tiền phạt thì việc thanh toán được thực hiện theo thứ tự sau đây:
+Trường hợp người nộp thuế vừa có số tiền thuế nợ, tiền thuế truy thu, tiền thuế phát sinh, tiền chậm nộp, tiền phạt thì việc thanh toán được thực hiện theo thứ tự sau đây:
 
 1. Đối với các loại thuế do cơ quan thuế quản lý:
 
@@ -1147,7 +1113,7 @@ _17/VBHN-VPQH · Chương V_
 
 1. Người nộp thuế có số tiền thuế, tiền chậm nộp, tiền phạt đã nộp lớn hơn số tiền thuế, tiền chậm nộp, tiền phạt phải nộp đối với từng loại thuế trong thời hạn mười năm, kể từ ngày nộp tiền vào ngân sách nhà nước thì được bù trừ số tiền thuế, tiền chậm nộp, tiền phạt nộp thừa với số tiền thuế, tiền chậm nộp, tiền phạt còn nợ, kể cả việc bù trừ giữa các loại thuế với nhau; hoặc trừ vào số tiền thuế, tiền Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 chậm nộp, tiền phạt phải nộp của lần nộp thuế tiếp theo; hoặc hoàn trả số tiền thuế, tiền chậm nộp, tiền phạt nộp thừa khi người nộp thuế không còn nợ tiền thuế, tiền chậm nộp, tiền phạt.
+chậm nộp, tiền phạt phải nộp của lần nộp thuế tiếp theo; hoặc hoàn trả số tiền thuế, tiền chậm nộp, tiền phạt nộp thừa khi người nộp thuế không còn nợ tiền thuế, tiền chậm nộp, tiền phạt.
 
 2. Trường hợp người nộp thuế yêu cầu trả lại số tiền thuế, tiền chậm nộp, tiền phạt nộp thừa thì cơ quan quản lý thuế phải ra quyết định trả lại số tiền thuế, tiền chậm nộp, tiền phạt nộp thừa hoặc có văn bản trả lời nêu rõ lý do không hoàn trả trong thời hạn năm ngày làm việc, kể từ ngày nhận được văn bản yêu cầu.
 
@@ -1178,8 +1144,6 @@ d) Không có khả năng nộp thuế đúng hạn do gặp khó khăn đặc b
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Điểm này được bãi bỏ theo quy định tại khoản 3 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 3. Thời gian gia hạn nộp thuế không quá hai năm, kể từ ngày hết thời hạn nộp thuế quy định tại Điều 42 của Luật này.
 
@@ -1223,8 +1187,6 @@ Cụm từ “và không phải nộp tiền” được bổ sung theo quy đ�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 4. Cơ quan quản lý thuế phải thông báo bằng văn bản về việc cho phép gia hạn nộp thuế cho người nộp thuế biết trong thời hạn mười ngày làm việc, kể từ ngày nhận đủ hồ sơ.
 
 Trường hợp hồ sơ gia hạn nộp thuế chưa đầy đủ theo quy định, trong thời hạn ba ngày làm việc, kể từ ngày tiếp nhận hồ sơ, cơ quan quản lý thuế phải thông báo bằng văn bản cho người nộp thuế hoàn chỉnh hồ sơ. Người nộp thuế phải hoàn chỉnh hồ sơ trong thời hạn năm ngày làm việc, kể từ ngày nhận được thông báo bổ sung hồ sơ của cơ quan quản lý thuế; nếu người nộp thuế không hoàn chỉnh hồ sơ theo yêu cầu của cơ quan quản lý thuế thì không được gia hạn nộp thuế theo quy định tại khoản này.
@@ -1255,7 +1217,7 @@ _17/VBHN-VPQH · Chương VI_
 
 1. Doanh nghiệp bị chia có trách nhiệm hoàn thành nghĩa vụ nộp thuế trước khi thực hiện chia doanh nghiệp. Trường hợp doanh nghiệp bị chia chưa hoàn Khoản này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 thành nghĩa vụ nộp thuế thì các doanh nghiệp mới được thành lập từ doanh nghiệp bị chia có trách nhiệm hoàn thành nghĩa vụ nộp thuế.
+thành nghĩa vụ nộp thuế thì các doanh nghiệp mới được thành lập từ doanh nghiệp bị chia có trách nhiệm hoàn thành nghĩa vụ nộp thuế.
 
 2. Doanh nghiệp bị tách, bị hợp nhất, bị sáp nhập có trách nhiệm hoàn thành nghĩa vụ nộp thuế trước khi tách, hợp nhất, sáp nhập doanh nghiệp; nếu chưa hoàn thành nghĩa vụ nộp thuế thì doanh nghiệp bị tách và các doanh nghiệp mới được thành lập từ doanh nghiệp bị tách, doanh nghiệp hợp nhất, doanh nghiệp nhận sáp nhập có trách nhiệm hoàn thành nghĩa vụ nộp thuế.
 
@@ -1274,8 +1236,6 @@ _17/VBHN-VPQH · Chương VI_
 3. Trường hợp cơ quan nhà nước có thẩm quyền hủy bỏ quyết định tuyên bố một người là đã chết, mất tích hoặc mất năng lực hành vi dân sự thì số tiền thuế nợ đã xóa theo quy định tại Điều 65 của Luật này được phục hồi lại, nhưng không bị tính tiền chậm nộp40 cho thời gian bị coi là đã chết, mất tích hoặc mất năng lực hành vi dân sự.
 
 Từ “phạt” trong cụm từ “tiền phạt chậm nộp” được bỏ theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ### Chương VII. THỦ TỤC HOÀN THUẾ
 
@@ -1321,8 +1281,6 @@ _17/VBHN-VPQH · Chương VII_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 ##### Điều 60. Trách nhiệm của cơ quan quản lý thuế trong việc giải quyết hồ sơ hoàn thuế42
 
 _17/VBHN-VPQH · Chương VII_
@@ -1354,8 +1312,6 @@ b) Các trường hợp thuộc diện kiểm tra trước, hoàn thuế sau:
 a) Việc kiểm tra sau hoàn thuế phải được thực hiện trong thời hạn một năm, kể từ ngày có quyết định hoàn thuế đối với các trường hợp sau đây:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 - Cơ sở kinh doanh kê khai lỗ hai năm liên tục hoặc có số lỗ vượt quá vốn chủ sở hữu;
 
@@ -1393,8 +1349,6 @@ b) Tài liệu liên quan đến việc xác định số thuế được miễn
 
 2. Trường hợp cơ quan quản lý thuế quyết định miễn thuế, giảm thuế thì hồ sơ miễn thuế, giảm thuế gồm có:
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 a) Văn bản đề nghị miễn thuế, giảm thuế trong đó nêu rõ loại thuế đề nghị miễn, giảm; lý do miễn thuế, giảm thuế; số tiền thuế được miễn, giảm;
 
 b) Tài liệu liên quan đến việc xác định số thuế được miễn, số thuế được giảm.
@@ -1429,7 +1383,7 @@ _17/VBHN-VPQH · Chương VIII > Mục 1_
 
 1. Trong thời hạn ba mươi ngày, kể từ ngày nhận đủ hồ sơ, cơ quan quản lý thuế ra quyết định miễn thuế, giảm thuế hoặc thông báo cho người nộp thuế lý do không thuộc diện được miễn thuế, giảm thuế.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 2.43 Trường hợp cần kiểm tra thực tế để có đủ căn cứ giải quyết hồ sơ miễn thuế, giảm thuế thì trong thời hạn sáu mươi ngày, kể từ ngày nhận đủ hồ sơ, cơ quan quản lý thuế có trách nhiệm ra quyết định miễn thuế, giảm thuế hoặc thông báo bằng văn bản cho người nộp thuế lý do không được miễn thuế, giảm thuế.
+2.43 Trường hợp cần kiểm tra thực tế để có đủ căn cứ giải quyết hồ sơ miễn thuế, giảm thuế thì trong thời hạn sáu mươi ngày, kể từ ngày nhận đủ hồ sơ, cơ quan quản lý thuế có trách nhiệm ra quyết định miễn thuế, giảm thuế hoặc thông báo bằng văn bản cho người nộp thuế lý do không được miễn thuế, giảm thuế.
 
 #### Mục 2. XÓA NỢ TIỀN THUẾ, TIỀN CHẬM NỘP,44 TIỀN PHẠT
 
@@ -1454,8 +1408,6 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 66. Hồ sơ xóa nợ tiền thuế, tiền chậm nộp,49 tiền phạt
 
@@ -1493,8 +1445,6 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 b) Bộ trưởng Bộ Tài chính xóa nợ đối với trường hợp người nộp thuế nợ tiền thuế, tiền chậm nộp, tiền phạt từ năm tỷ đồng đến dưới mười tỷ đồng;
 
 c) Tổng cục trưởng Tổng cục thuế, Tổng cục trưởng Tổng cục hải quan xóa nợ đối với trường hợp người nộp thuế nợ tiền thuế, tiền chậm nộp, tiền phạt dưới năm tỷ đồng.
@@ -1531,8 +1481,6 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Thông tin về người nộp thuế là cơ sở để thực hiện quản lý thuế, đánh giá mức độ chấp hành pháp luật của người nộp thuế, ngăn ngừa, phát hiện vi phạm pháp luật về thuế.
 
 3. Nghiêm cấm hành vi làm sai lệch, sử dụng sai mục đích, truy cập trái phép, phá hủy hệ thống thông tin về người nộp thuế.
@@ -1567,8 +1515,6 @@ _17/VBHN-VPQH · Chương IX_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 a) Cơ quan cấp giấy chứng nhận đăng ký kinh doanh hoặc giấy chứng nhận đăng ký doanh nghiệp62, cơ quan cấp giấy phép thành lập và hoạt động có trách nhiệm cung cấp thông tin về nội dung giấy chứng nhận đăng ký kinh doanh hoặc giấy chứng nhận đăng ký doanh nghiệp63, giấy phép thành lập và hoạt động hoặc giấy chứng nhận thay đổi nội dung đăng ký kinh doanh của tổ chức, cá nhân cho cơ quan quản lý thuế trong thời hạn bảy ngày làm việc, kể từ ngày cấp giấy chứng nhận đăng ký kinh doanh hoặc giấy chứng nhận đăng ký doanh nghiệp64, giấy phép thành lập và hoạt động hoặc giấy chứng nhận thay đổi đăng ký kinh doanh; cung cấp thông tin khác theo yêu cầu của cơ quan quản lý thuế;
 
 b) Kho bạc Nhà nước có trách nhiệm cung cấp thông tin cho cơ quan quản lý thuế về số tiền thuế đã nộp, đã hoàn của người nộp thuế.
@@ -1590,8 +1536,6 @@ Cụm từ “hoặc giấy chứng nhận đăng ký doanh nghiệp” được
 Cụm từ “hoặc giấy chứng nhận đăng ký doanh nghiệp” được bổ sung theo quy định tại khoản 37 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “hoặc giấy chứng nhận đăng ký doanh nghiệp” được bổ sung theo quy định tại khoản 37 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 3. Cơ quan nhà nước, tổ chức, cá nhân khác có trách nhiệm cung cấp thông tin liên quan về người nộp thuế theo yêu cầu của cơ quan quản lý thuế.
 
@@ -1637,8 +1581,6 @@ _17/VBHN-VPQH · Chương X > Mục 1_
 
 1. Thực hiện trên cơ sở phân tích thông tin, dữ liệu liên quan đến người nộp thuế, đánh giá việc chấp hành pháp luật của người nộp thuế, xác minh và thu thập chứng cứ để xác định hành vi vi phạm pháp luật về thuế.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Không cản trở hoạt động bình thường của cơ quan, tổ chức, cá nhân là người nộp thuế.
 
 3. Tuân thủ quy định của Luật này và các quy định khác của pháp luật có liên quan.
@@ -1667,8 +1609,6 @@ a) Trường hợp kiểm tra trong quá trình làm thủ tục hải quan phá
 
 b) Trường hợp hồ sơ thuế có nội dung cần làm rõ liên quan đến số tiền thuế phải nộp, số tiền thuế được miễn, số tiền thuế được giảm, số tiền thuế được hoàn, cơ quan quản lý thuế thông báo yêu cầu người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu. Trường hợp người nộp thuế đã giải trình và bổ sung thông tin, tài liệu chứng minh số thuế đã khai là đúng thì hồ sơ thuế được chấp nhận; nếu sau khi giải trình và bổ sung hồ sơ mà không đủ căn cứ chứng minh số thuế đã khai là đúng thì cơ quan quản lý thuế yêu cầu người nộp thuế khai bổ sung;
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 c) Trường hợp hết thời hạn theo thông báo của cơ quan quản lý thuế mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu hoặc không khai bổ sung hồ sơ thuế hoặc giải trình, khai bổ sung hồ sơ thuế không đúng thì thủ trưởng cơ quan quản lý thuế quản lý trực tiếp ấn định số tiền thuế phải nộp hoặc ra quyết định kiểm tra thuế tại trụ sở của người nộp thuế;
 
 d) Đối với hàng hóa xuất khẩu, nhập khẩu đã được thông quan nếu cơ quan hải quan phát hiện hồ sơ thuế có nội dung cần làm rõ liên quan đến nghĩa vụ thuế, số tiền thuế được miễn, số tiến thuế được giảm, số tiến thuế được hoàn thì cơ quan hải quan yêu cầu người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu. Trường hợp người nộp thuế đã giải trình và bổ sung thông tin, tài liệu chứng minh số thuế là đúng thì hồ sơ thuế được chấp nhận. Trường hợp không chứng minh được số thuế đã khai là đúng hoặc quá thời hạn mà không giải trình được thì thủ trưởng cơ quan hải quan ấn định số tiền thuế phải nộp hoặc ra quyết định kiểm tra thuế tại trụ sở của người nộp thuế.
@@ -1692,8 +1632,6 @@ c) Các trường hợp xác định đối tượng kiểm tra theo tiêu chí 
 Điểm này được bãi bỏ theo quy định tại khoản 38 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Điều này được sửa đổi theo quy định tại khoản 24 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 2. Quyết định kiểm tra thuế phải được gửi cho người nộp thuế trong thời hạn ba ngày làm việc, kể từ ngày ký. Trong thời hạn năm ngày làm việc, kể từ ngày nhận được quyết định kiểm tra thuế mà người nộp thuế chứng minh được số thuế đã khai là đúng hoặc nộp đủ số tiền thuế phải nộp thì cơ quan quản lý thuế bãi bỏ quyết định kiểm tra thuế.
 
@@ -1735,8 +1673,6 @@ e) Tố cáo hành vi vi phạm pháp luật trong quá trình kiểm tra thuế
 
 a) Chấp hành quyết định kiểm tra thuế của cơ quan quản lý thuế;
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 b) Cung cấp kịp thời, đầy đủ, chính xác các thông tin, tài liệu liên quan đến nội dung kiểm tra theo yêu cầu của đoàn kiểm tra thuế; chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của thông tin, tài liệu đã cung cấp;
 
 c) Ký biên bản kiểm tra thuế trong thời hạn năm ngày làm việc, kể từ ngày kết thúc kiểm tra;
@@ -1776,8 +1712,6 @@ d) Xử phạt vi phạm hành chính theo thẩm quyền hoặc kiến nghị v
 _17/VBHN-VPQH · Chương X > Mục 3_
 
 1. Đối với doanh nghiệp có ngành nghề kinh doanh đa dạng, phạm vi kinh doanh rộng thì thanh tra định kỳ một năm không quá một lần.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 2. Khi có dấu hiệu vi phạm pháp luật về thuế.
 
@@ -1825,8 +1759,6 @@ c) Áp dụng các biện pháp quy định tại các điều 89, 90 và 91 c�
 
 d) Trưng cầu giám định về những vấn đề liên quan đến nội dung thanh tra thuế;
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 đ) Tạm đình chỉ hoặc kiến nghị người có thẩm quyền đình chỉ việc làm khi xét thấy việc làm đó gây thiệt hại nghiêm trọng đến lợi ích của Nhà nước, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;
 
 e) Xử lý theo thẩm quyền hoặc kiến nghị người có thẩm quyền xử lý vi phạm pháp luật về thuế; kiểm tra, đôn đốc việc thực hiện quyết định xử lý về thanh tra thuế;
@@ -1862,8 +1794,6 @@ a) Thực hiện nhiệm vụ theo sự phân công của trưởng đoàn thanh
 b) Kiến nghị xử lý những vấn đề liên quan đến nội dung thanh tra thuế;
 
 c) Báo cáo kết quả thực hiện nhiệm vụ được giao với trưởng đoàn thanh tra thuế.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 3. Khi thực hiện nhiệm vụ, quyền hạn quy định tại Điều này, trưởng đoàn thanh tra thuế, thành viên đoàn thanh tra thuế phải chịu trách nhiệm trước pháp luật về quyết định và hành vi của mình.
 
@@ -1905,8 +1835,6 @@ Kết luận thanh tra thuế phải có các nội dung sau đây:
 
 a) Đánh giá việc thực hiện pháp luật về thuế của đối tượng thanh tra thuộc nội dung thanh tra thuế;
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 b) Kết luận về nội dung được thanh tra thuế;
 
 c) Xác định rõ tính chất, mức độ vi phạm, nguyên nhân, trách nhiệm của cơ quan, tổ chức, cá nhân có hành vi vi phạm (nếu có);
@@ -1943,8 +1871,6 @@ _17/VBHN-VPQH · Chương X > Mục 4_
 
 1. Thủ trưởng cơ quan quản lý thuế, Trưởng đoàn thanh tra thuế có quyền quyết định tạm giữ tài liệu, tang vật liên quan đến hành vi trốn thuế, gian lận thuế.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Việc tạm giữ tài liệu, tang vật liên quan đến hành vi trốn thuế, gian lận thuế được áp dụng khi cần xác minh tình tiết làm căn cứ để có quyết định xử lý hoặc ngăn chặn ngay hành vi trốn thuế, gian lận thuế.
 
 3. Trong quá trình thanh tra thuế, nếu đối tượng thanh tra có biểu hiện tẩu tán, tiêu hủy tài liệu, tang vật liên quan đến hành vi trốn thuế, gian lận thuế thì thanh tra viên thuế đang thi hành nhiệm vụ được quyền tạm giữ tài liệu, tang vật đó.
@@ -1962,8 +1888,6 @@ tang vật là hàng hóa, vật phẩm dễ bị hư hỏng thì người ra qu
 6. Trong thời hạn mười ngày làm việc, kể từ ngày tạm giữ, người ra quyết định tạm giữ phải xử lý tài liệu, tang vật bị tạm giữ theo những biện pháp trong quyết định xử lý hoặc trả lại cho cá nhân, tổ chức nếu không áp dụng hình thức phạt tịch thu đối với tài liệu, tang vật bị tạm giữ. Thời hạn tạm giữ tài liệu, tang vật có thể được kéo dài đối với những vụ việc phức tạp, cần tiến hành xác minh, nhưng tối đa không quá sáu mươi ngày, kể từ ngày tạm giữ tài liệu, tang vật. Việc kéo dài thời hạn tạm giữ tài liệu, tang vật phải do người có thẩm quyền theo quy định tại khoản 1 Điều này quyết định.
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 7. Cơ quan quản lý thuế phải giao một bản quyết định tạm giữ, biên bản tạm giữ, quyết định xử lý tài liệu, tang vật liên quan đến hành vi trốn thuế, gian lận thuế cho tổ chức, cá nhân có tài liệu, tang vật bị tạm giữ.
 
@@ -1994,8 +1918,6 @@ _17/VBHN-VPQH · Chương XI_
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 2. Người nộp thuế nợ tiền thuế, tiền chậm nộp,70 tiền phạt vi phạm pháp luật về thuế khi đã hết thời hạn gia hạn nộp tiền thuế.
 
@@ -2035,8 +1957,6 @@ Khoản này được bổ sung theo quy định tại khoản 25 Điều 1 củ
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Các biện pháp cưỡng chế thi hành quyết định hành chính thuế quy định tại khoản 1 Điều này chấm dứt hiệu lực, kể từ khi tiền thuế, tiền chậm nộp,74 tiền phạt đã được nộp đủ vào ngân sách nhà nước.
 
 3.75 Việc áp dụng các biện pháp cưỡng chế quy định tại khoản 1 Điều này thực hiện theo quy định tại các điều 97, 98, 98a, 99, 100, 101 và 102 của Luật này và quy định khác của các văn bản pháp luật có liên quan. Trong trường hợp người nộp thuế có hành vi bỏ trốn, tẩu tán tài sản thì người có thẩm quyền ra quyết định cưỡng chế quy định tại Điều 94 của Luật này quyết định việc áp dụng biện pháp cưỡng chế phù hợp để đảm bảo thu hồi nợ thuế kịp thời cho ngân sách nhà nước.
@@ -2063,7 +1983,7 @@ Khoản này được bổ sung theo quy định tại khoản 26 Điều 1 củ
 
 Cụm từ “hoặc giấy chứng nhận đăng ký doanh nghiệp” được bổ sung theo quy định tại khoản 37 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 chính thuế; cơ quan có trách nhiệm phối hợp; chữ ký của người ra quyết định; dấu của cơ quan ra quyết định.
+chính thuế; cơ quan có trách nhiệm phối hợp; chữ ký của người ra quyết định; dấu của cơ quan ra quyết định.
 
 3. Quyết định cưỡng chế thi hành quyết định hành chính thuế phải được gửi cho đối tượng bị cưỡng chế thi hành quyết định hành chính thuế, tổ chức, cá nhân có liên quan trong thời hạn năm ngày làm việc trước khi thực hiện cưỡng chế; quyết định cưỡng chế phải được gửi cho cơ quan quản lý thuế cấp trên trực tiếp; trường hợp cưỡng chế bằng biện pháp quy định tại điểm c khoản 1 Điều 93 của Luật này thì quyết định phải được gửi cho Chủ tịch Ủy ban nhân dân xã, phường, thị trấn nơi thực hiện cưỡng chế thi hành quyết định hành chính thuế trước khi thực hiện.
 
@@ -2085,7 +2005,7 @@ _17/VBHN-VPQH · Chương XI_
 
 2. Khi nhận được quyết định cưỡng chế thi hành quyết định hành chính thuế, Kho bạc Nhà nước, ngân hàng thương mại, tổ chức tín dụng khác có trách nhiệm trích số tiền ghi trong quyết định cưỡng chế thi hành quyết định hành chính thuế từ tài khoản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế và chuyển sang tài khoản ngân sách nhà nước tại Kho bạc Nhà nước, đồng thời thông báo bằng văn bản cho người ra quyết định cưỡng chế thi hành quyết định hành chính thuế và đối tượng bị cưỡng chế thi hành quyết định hành chính thuế biết.
 
-3. Quyết định cưỡng chế thi hành quyết định hành chính thuế bằng biện pháp trích tiền từ tài khoản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế có hiệu lực trong thời hạn ba mươi ngày, kể từ ngày ra quyết định. Khi quyết định cưỡng chế thi hành quyết định hành chính thuế đã hết hiệu lực mà Kho bạc Nhà nước, ngân hàng thương mại, tổ chức tín dụng khác chưa trích đủ tiền thuế CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 theo quyết định cưỡng chế thi hành quyết định hành chính thuế thì phải thông báo bằng văn bản cho người ra quyết định cưỡng chế thi hành quyết định hành chính thuế biết.
+3. Quyết định cưỡng chế thi hành quyết định hành chính thuế bằng biện pháp trích tiền từ tài khoản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế có hiệu lực trong thời hạn ba mươi ngày, kể từ ngày ra quyết định. Khi quyết định cưỡng chế thi hành quyết định hành chính thuế đã hết hiệu lực mà Kho bạc Nhà nước, ngân hàng thương mại, tổ chức tín dụng khác chưa trích đủ tiền thuế theo quyết định cưỡng chế thi hành quyết định hành chính thuế thì phải thông báo bằng văn bản cho người ra quyết định cưỡng chế thi hành quyết định hành chính thuế biết.
 
 4. Trong thời hạn quyết định cưỡng chế thi hành quyết định hành chính thuế có hiệu lực, nếu trong tài khoản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế còn số dư mà Kho bạc Nhà nước, ngân hàng thương mại, tổ chức tín dụng khác không thực hiện việc trích tiền của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế để nộp vào ngân sách nhà nước theo quyết định cưỡng chế thi hành quyết định hành chính thuế thì bị xử phạt vi phạm hành chính theo quy định tại Chương XII của Luật này.
 
@@ -2105,7 +2025,7 @@ b) Trong trường hợp chưa khấu trừ đủ số tiền thuế, số tiề
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 chấm dứt, cơ quan, tổ chức sử dụng lao động phải thông báo cho người ra quyết định cưỡng chế thi hành quyết định hành chính thuế biết trong thời hạn năm ngày làm việc, kể từ ngày chấm dứt hợp đồng lao động;
+chấm dứt, cơ quan, tổ chức sử dụng lao động phải thông báo cho người ra quyết định cưỡng chế thi hành quyết định hành chính thuế biết trong thời hạn năm ngày làm việc, kể từ ngày chấm dứt hợp đồng lao động;
 
 c) Cơ quan, tổ chức sử dụng lao động đang quản lý tiền lương hoặc thu nhập của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế cố tình không thực hiện quyết định cưỡng chế thi hành quyết định hành chính thuế thì bị xử phạt vi phạm hành chính theo quy định tại Chương XII của Luật này.
 
@@ -2139,8 +2059,6 @@ b) Công cụ lao động;
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 c) Nhà ở, đồ dùng sinh hoạt thiết yếu cho đối tượng bị cưỡng chế thi hành quyết định hành chính thuế và gia đình họ;
 
 d) Đồ dùng thờ cúng; di vật, huân chương, huy chương, bằng khen;
@@ -2173,7 +2091,7 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 quyết phá sản thì việc thu tiền, tài sản khác từ bên thứ ba được thực hiện theo quy định của pháp luật;
+quyết phá sản thì việc thu tiền, tài sản khác từ bên thứ ba được thực hiện theo quy định của pháp luật;
 
 c) Số tiền bên thứ ba nộp vào ngân sách nhà nước thay cho đối tượng bị cưỡng chế được xác định là số tiền đã thanh toán cho đối tượng bị cưỡng chế.
 
@@ -2198,8 +2116,6 @@ Khoản này được bổ sung theo quy định tại khoản 29 Điều 1 củ
 Tên Điều này được sửa đổi theo quy định tại khoản 30 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Khoản này được sửa đổi theo quy định tại khoản 30 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 Điều 93 của Luật này nhưng vẫn chưa thu đủ số tiền thuế nợ, tiền chậm nộp, tiền phạt.
 
@@ -2234,8 +2150,6 @@ _17/VBHN-VPQH · Chương XII_
 Khoản này được bổ sung theo quy định tại khoản 30 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 31 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 3. Khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được hoàn.
 
@@ -2281,8 +2195,6 @@ d) Khai không đầy đủ các nội dung trong hồ sơ thuế, trừ trườ
 
 đ) Vi phạm các quy định về cung cấp thông tin liên quan đến xác định nghĩa vụ thuế;
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 e) Vi phạm các quy định về chấp hành quyết định kiểm tra thuế, thanh tra thuế, cưỡng chế thi hành quyết định hành chính thuế.
 
 2. Không xử lý vi phạm thủ tục thuế trong trường hợp người nộp thuế được gia hạn thời hạn nộp hồ sơ khai thuế, gia hạn thời hạn nộp thuế.
@@ -2307,8 +2219,6 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 “Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức luỹ tiến 0,05%/ngày tính trên số tiền thuế chậm nộp đối với số ngày chậm nộp không quá chín mươi ngày; 0,07%/ngày tính trên số tiền thuế chậm nộp đối với số ngày chậm nộp vượt quá thời hạn chín mươi ngày.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 4 Điều 5 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 3. Người nộp thuế tự xác định số tiền chậm nộp căn cứ vào số tiền thuế chậm nộp, số ngày chậm nộp và mức tiền chậm nộp theo quy định tại khoản 1 Điều này.
 
 Trường hợp người nộp thuế không tự xác định hoặc xác định không đúng số tiền chậm nộp thì cơ quan quản lý thuế xác định số tiền chậm nộp và thông báo cho người nộp thuế biết.
@@ -2330,8 +2240,6 @@ a) Phạt 10% số tiền thuế khai thiếu, số tiền thuế được miễ
 b) Phạt 20% số tiền thuế khai thiếu, số tiền thuế được miễn, giảm, hoàn cao hơn đối với trường hợp không thuộc quy định tại điểm a khoản này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 108. Xử phạt đối với hành vi trốn thuế, gian lận thuế
 
@@ -2367,7 +2275,7 @@ _17/VBHN-VPQH · Chương XII_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 34 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015 trưởng Cục kiểm tra sau thông quan thuộc Tổng cục Hải quan có thẩm quyền ra quyết định xử phạt vi phạm pháp luật về thuế.
+trưởng Cục kiểm tra sau thông quan thuộc Tổng cục Hải quan có thẩm quyền ra quyết định xử phạt vi phạm pháp luật về thuế.
 
 ##### Điều 110. Thời hiệu xử phạt vi phạm pháp luật về thuế95
 
@@ -2405,8 +2313,6 @@ _17/VBHN-VPQH · Chương XII_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 35 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
-
 2. Công chức quản lý thuế thiếu tinh thần trách nhiệm hoặc xử lý sai quy định của pháp luật về thuế thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự, nếu gây thiệt hại cho người nộp thuế thì phải bồi thường theo quy định của pháp luật.
 
 3. Công chức quản lý thuế lợi dụng chức vụ, quyền hạn để thông đồng, bao che cho người nộp thuế, tổ chức kinh doanh dịch vụ làm thủ tục về thuế thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.
@@ -2428,8 +2334,6 @@ Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 b) Ngân hàng thương mại, tổ chức tín dụng khác bị xử lý vi phạm trong trường hợp tại thời điểm đó tài khoản tiền gửi của người nộp thuế có số dư đủ hoặc thừa so với số tiền thuế, tiền chậm nộp,100 tiền phạt vi phạm pháp luật về thuế mà người nộp thuế phải nộp nhưng ngân hàng thương mại, tổ chức tín dụng khác không thực hiện trích toàn bộ hoặc một phần tương ứng số tiền phải nộp của người nộp thuế thì ngân hàng thương mại hoặc các tổ chức tín dụng đó bị phạt số tiền tương ứng với số tiền không trích chuyển vào tài khoản của ngân sách nhà nước.
 
@@ -2458,8 +2362,6 @@ _17/VBHN-VPQH · Chương XIII_
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
 Cụm từ “tiền chậm nộp,” được bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
 
 ##### Điều 117. Khởi kiện
 
@@ -2499,15 +2401,19 @@ b) Tiền thuế nợ, tiền phạt của doanh nghiệp nhà nước đã có 
 
 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015 quy định như sau:
 
-“Điều 6 CÔNG BÁO/Số 35 + 36/Ngày 08-01-2015
+“Điều 6
 
-Điều 119. Hiệu lực thi hành
+##### Điều 119. Hiệu lực thi hành
+
+_17/VBHN-VPQH · Chương XIV_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2007.
 
 2. Bãi bỏ các quy định về quản lý thuế trong các luật, pháp lệnh về thuế và Luật hải quan mà Luật này có quy định.
 
-Điều 120. Quy định chi tiết và hướng dẫn thi hành
+##### Điều 120. Quy định chi tiết và hướng dẫn thi hành
+
+_17/VBHN-VPQH · Chương XIV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các điều 9, 19, 27, 30, 31, 32, 42, 43, 49, 60, 62, 72, 76, 89, 90, 91, 99, 104, 105, 111 của Luật này và các nội dung cần thiết khác theo yêu cầu quản lý thuế để thi hành Luật này./.
 

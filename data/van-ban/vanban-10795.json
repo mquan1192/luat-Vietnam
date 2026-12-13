@@ -23,7 +23,596 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/33-2002-qh10.md",
-  "so_dieu": 0,
-  "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+  "so_dieu": 48,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "chủ tịch nước",
+        "Lệnh số 06/2002/L-CTN ngày 12/4/2002",
+        "về việc công bố Luật Tổ chức Tòa án nhân dân.",
+        "chủ tịch",
+        "nước Cộng hòa xã hội chủ nghĩa việt nam",
+        "Căn cứ Điều 103 và Điều 106 của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội Khóa X, Kỳ họp thứ 10;",
+        "Căn cứ vào Điều 91 của Luật Tổ chức Quốc hội;",
+        "Căn cứ vào Điều 50 của Luật Ban hành các văn bản quy phạm pháp luật,",
+        "Nay công bố:",
+        "Luật Tổ chức Tòa án nhân dân",
+        "Đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam Khóa X, kỳ họp thứ 11 thông qua ngày 02 tháng 4 năm 2002./.",
+        "Chủ tịch",
+        "nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "trần đức lương",
+        "Luật",
+        "Tổ chức Tòa án nhân dân",
+        "(Luật số 33/2002/QH10)",
+        "Căn cứ vào Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khóa X, kỳ họp thứ 10;",
+        "Luật này quy định về tổ chức và hoạt động của Tòa án nhân dân."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án nhân dân tối cao, các Tòa án nhân dân địa phương, các Tòa án quân sự và các Tòa án khác do luật định là các cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+        "Tòa án xét xử những vụ án hình sự, dân sự, hôn nhân và gia đình, lao động, kinh tế, hành chính và giải quyết những việc khác theo quy định của pháp luật.",
+        "Trong phạm vi chức năng của mình, Tòa án có nhiệm vụ bảo vệ pháp chế xã hội chủ nghĩa; bảo vệ chế độ xã hội chủ nghĩa và quyền làm chủ của nhân dân; bảo vệ tài sản của Nhà nước, của tập thể; bảo vệ tính mạng, tài sản, tự do, danh dự và nhân phẩm của công dân.",
+        "Bằng hoạt động của mình, Tòa án góp phần giáo dục công dân trung thành với Tổ quốc, chấp hành nghiêm chỉnh pháp luật, tôn trọng những quy tắc của cuộc sống xã hội, ý thức đấu tranh phòng ngừa và chống tội phạm, các vi phạm pháp luật khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "ở nước Cộng hòa xã hội chủ nghĩa Việt Nam có các Tòa án sau đây:",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Tòa án nhân dân tối cao;",
+        "2. Các Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương;",
+        "3. Các Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh;",
+        "4. Các Tòa án quân sự;",
+        "5. Các Tòa án khác do luật định.",
+        "Trong tình hình đặc biệt, Quốc hội có thể quyết định thành lập Tòa án đặc biệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Chế độ bổ nhiệm Thẩm phán được thực hiện đối với các Tòa án các cấp.",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Chế độ bầu Hội thẩm nhân dân được thực hiện đối với các Tòa án nhân dân địa phương. Chế độ cử Hội thẩm quân nhân được thực hiện đối với các Tòa án quân sự quân khu và tương đương, các Tòa án quân sự khu vực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Việc xét xử của Tòa án nhân dân có Hội thẩm nhân dân tham gia, việc xét xử của Tòa án quân sự có Hội thẩm quân nhân tham gia theo quy định của pháp luật tố tụng. Khi xét xử, Hội thẩm ngang quyền với Thẩm phán."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Khi xét xử, Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật.",
+      "vi_tri": "Chương I"
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Tòa án xét xử tập thể và quyết định theo đa số.",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Thành phần Hội đồng xét xử ở mỗi cấp xét xử do pháp luật tố tụng quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án xét xử công khai, trừ trường hợp cần xét xử kín để giữ gìn bí mật nhà nước, thuần phong mỹ tục của dân tộc hoặc để giữ bí mật của các đương sự theo yêu cầu chính đáng của họ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án xét xử theo nguyên tắc mọi công dân đều bình đẳng trước pháp luật, không phân biệt nam, nữ, dân tộc, tín ngưỡng, tôn giáo, thành phần xã hội, địa vị xã hội; cá nhân, cơ quan, tổ chức, đơn vị vũ trang nhân dân và các cơ sở sản xuất, kinh doanh thuộc mọi thành phần kinh tế đều bình đẳng trước pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án bảo đảm quyền bào chữa của bị cáo, quyền bảo vệ quyền và lợi ích hợp pháp của đương sự."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án bảo đảm cho những người tham gia tố tụng quyền dùng tiếng nói, chữ viết của dân tộc mình trước Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Tòa án thực hiện chế độ hai cấp xét xử.",
+        "Bản án, quyết định sơ thẩm của Tòa án có thể bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng.",
+        "Bản án, quyết định sơ thẩm không bị kháng cáo, kháng nghị trong thời hạn do pháp luật quy định thì có hiệu lực pháp luật. Đối với bản án, quyết định sơ thẩm bị kháng cáo, kháng nghị thì vụ án phải được xét xử phúc thẩm. Bản án, quyết định phúc thẩm có hiệu lực pháp luật.",
+        "2. Đối với bản án, quyết định của Tòa án đã có hiệu lực pháp luật mà phát hiện có vi phạm pháp luật hoặc có tình tiết mới thì được xem xét lại theo trình tự giám đốc thẩm hoặc tái thẩm do pháp luật tố tụng quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Bản án, quyết định của Tòa án đã có hiệu lực pháp luật phải được các cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức kinh tế, đơn vị vũ trang nhân dân và mọi người tôn trọng.",
+        "Cá nhân, cơ quan, tổ chức có nghĩa vụ chấp hành bản án, quyết định của Tòa án phải nghiêm chỉnh chấp hành.",
+        "Trong phạm vi chức năng của mình, Tòa án nhân dân và các cơ quan, tổ chức được giao nhiệm vụ thi hành bản án, quyết định của Tòa án phải nghiêm chỉnh thi hành và chịu trách nhiệm trước pháp luật về việc thực hiện nhiệm vụ đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong trường hợp cần thiết, cùng với việc ra bản án, quyết định, Tòa án ra kiến nghị yêu cầu cơ quan, tổ chức hữu quan áp dụng biện pháp khắc phục nguyên nhân, điều kiện phát sinh tội phạm hoặc vi phạm pháp luật tại cơ quan, tổ chức đó. Cơ quan, tổ chức nhận được kiến nghị có trách nhiệm nghiên cứu thực hiện và trong thời hạn ba mươi ngày, kể từ ngày nhận được kiến nghị phải thông báo cho Tòa án về việc đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án phối hợp với cơ quan nhà nước, ủy ban Mặt trận Tổ quốc và các tổ chức thành viên của Mặt trận, các tổ chức xã hội khác, tổ chức kinh tế, đơn vị vũ trang nhân dân trong việc phát huy tác dụng giáo dục của phiên Tòa và tạo điều kiện thuận lợi cho việc thi hành bản án, quyết định của Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tòa án cùng với Viện kiểm sát, các cơ quan Công an, Thanh tra, Tư pháp, cơ quan hữu quan khác, ủy ban Mặt trận Tổ quốc và các tổ chức thành viên của Mặt trận, đơn vị vũ trang nhân dân nghiên cứu và thực hiện những chủ trương, biện pháp nhằm phòng ngừa và chống tội phạm, các vi phạm pháp luật khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Chánh án Tòa án nhân dân tối cao chịu trách nhiệm và báo cáo công tác trước Quốc hội; trong thời gian Quốc hội không họp thì chịu trách nhiệm và báo cáo công tác trước ủy ban Thường vụ Quốc hội và Chủ tịch nước; trả lời chất vấn của đại biểu Quốc hội.",
+        "Chánh án Tòa án nhân dân địa phương chịu trách nhiệm và báo cáo công tác trước Hội đồng nhân dân cùng cấp; trả lời chất vấn của đại biểu Hội đồng nhân dân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Tòa án nhân dân tối cao quản lý các Tòa án nhân dân địa phương về tổ chức có sự phối hợp chặt chẽ với Hội đồng nhân dân địa phương.",
+        "2. Tòa án nhân dân tối cao quản lý các Tòa án quân sự về tổ chức có sự phối hợp chặt chẽ với Bộ quốc phòng.",
+        "3. Quy chế phối hợp giữa Tòa án nhân dân tối cao và Hội đồng nhân dân địa phương, giữa Tòa án nhân dân tối cao và Bộ Quốc phòng trong việc quản lý các Tòa án nhân dân địa phương, các Tòa án quân sự về tổ chức do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "TÒA ÁN NHÂN DÂN TỐI CAO"
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Tòa án nhân dân tối cao là cơ quan xét xử cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+        "2. Cơ cấu tổ chức của Tòa án nhân dân tối cao gồm có:",
+        "a) Hội đồng Thẩm phán Tòa án nhân dân tối cao;",
+        "b) Tòa án quân sự Trung ương, Tòa hình sự, Tòa dân sự, Tòa kinh tế, Tòa lao động, Tòa hành chính và các Tòa phúc thẩm Tòa án nhân dân tối cao; trong trường hợp cần thiết, ủy ban Thường vụ Quốc hội quyết định thành lập các Tòa chuyên trách khác theo đề nghị của Chánh án Tòa án nhân dân tối cao;",
+        "c) Bộ máy giúp việc.",
+        "3. Tòa án nhân dân tối cao có Chánh án, các Phó Chánh án, Thẩm phán, Thư ký Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Tòa án nhân dân tối cao có những nhiệm vụ và quyền hạn sau đây:",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Hướng dẫn các Tòa án áp dụng thống nhất pháp luật, tổng kết kinh nghiệm xét xử của các Tòa án;",
+        "2. Giám đốc việc xét xử của các Tòa án các cấp; giám đốc việc xét xử của Tòa án đặc biệt và các Tòa án khác, trừ trường hợp có quy định khác khi thành lập các Tòa án đó;",
+        "3. Trình Quốc hội dự án luật và trình ủy ban Thường vụ Quốc hội dự án pháp lệnh theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Tòa án nhân dân tối cao có thẩm quyền xét xử:",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Giám đốc thẩm, tái thẩm những vụ án mà bản án, quyết định đã có hiệu lực pháp luật bị kháng nghị theo quy định của pháp luật tố tụng;",
+        "2. Phúc thẩm những vụ án mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới trực tiếp bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Hội đồng Thẩm phán Tòa án nhân dân tối cao là cơ quan xét xử cao nhất theo thủ tục giám đốc thẩm, tái thẩm và là cơ quan hướng dẫn các Tòa án áp dụng thống nhất pháp luật.",
+        "2. Hội đồng Thẩm phán Tòa án nhân dân tối cao gồm có:",
+        "a) Chánh án, các Phó Chánh án Tòa án nhân dân tối cao;",
+        "b) Một số Thẩm phán Tòa án nhân dân tối cao do ủy ban Thường vụ Quốc hội quyết định theo đề nghị của Chánh án Tòa án nhân dân tối cao.",
+        "3. Tổng số thành viên Hội đồng Thẩm phán Tòa án nhân dân tối cao không quá mười bảy người."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Hội đồng Thẩm phán Tòa án nhân dân tối cao có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Giám đốc thẩm, tái thẩm những vụ án mà bản án, quyết định đã có hiệu lực pháp luật bị kháng nghị theo quy định của pháp luật tố tụng;",
+        "b) Hướng dẫn các Tòa án áp dụng thống nhất pháp luật;",
+        "c) Tổng kết kinh nghiệm xét xử;",
+        "d) Thông qua báo cáo của Chánh án Tòa án nhân dân tối cao về công tác của các Tòa án để trình Quốc hội, ủy ban Thường vụ Quốc hội và Chủ tịch nước;",
+        "đ) Chuẩn bị dự án luật để trình Quốc hội, dự án pháp lệnh để trình ủy ban thường vụ Quốc hội.",
+        "2. Phiên họp của Hội đồng Thẩm phán Tòa án nhân dân tối cao phải có ít nhất hai phần ba tổng số thành viên tham gia. Quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao phải được quá nửa tổng số thành viên biểu quyết tán thành.",
+        "Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ trưởng Bộ tư pháp có trách nhiệm tham dự các phiên họp của Hội đồng Thẩm phán Tòa án nhân dân tối cao khi thảo luận việc hướng dẫn áp dụng pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Tòa hình sự, Tòa dân sự, Tòa kinh tế, Tòa lao động và Tòa hành chính Tòa án nhân dân tối cao có Chánh Tòa, các Phó Chánh Tòa, Thẩm phán, Thư ký Tòa án.",
+        "2. Tòa hình sự, Tòa dân sự, Tòa kinh tế, Tòa lao động và Tòa hành chính Tòa án nhân dân tối cao giám đốc thẩm, tái thẩm những vụ án mà bản án, quyết định đã có hiệu lực pháp luật bị kháng nghị theo quy định của pháp luật tố tụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Các Tòa phúc thẩm Tòa án nhân dân tối cao có Chánh Tòa, các Phó Chánh Tòa, Thẩm phán, Thư ký Tòa án.",
+        "2. Các Tòa phúc thẩm Tòa án nhân dân tối cao có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Phúc thẩm những vụ án mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới trực tiếp bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng;",
+        "b) Giải quyết khiếu nại đối với các quyết định của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương về tuyên bố phá sản theo quy định của pháp luật;",
+        "c) Giải quyết khiếu nại đối với các quyết định của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương về việc giải quyết các cuộc đình công theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Chánh án Tòa án nhân dân tối cao có những nhiệm vụ và quyền hạn sau đây:",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Tổ chức công tác xét xử của Tòa án nhân dân tối cao;",
+        "2. Chủ tọa các phiên họp của Hội đồng Thẩm phán Tòa án nhân dân tối cao;",
+        "3. Kháng nghị theo thủ tục giám đốc thẩm, tái thẩm bản án, quyết định đã có hiệu lực pháp luật của các Tòa án các cấp theo quy định của pháp luật tố tụng;",
+        "4. Trình Chủ tịch nước ý kiến của mình về những trường hợp người bị kết án xin ân giảm án tử hình;",
+        "5. Bổ nhiệm, miễn nhiệm, cách chức Chánh Tòa, Phó Chánh Tòa các Tòa chuyên trách, Vụ trưởng, Phó Vụ trưởng và các chức vụ khác trong Tòa án nhân dân tối cao, trừ Phó Chánh án, Thẩm phán;",
+        "6. Bổ nhiệm, miễn nhiệm, cách chức Thẩm phán các Tòa án nhân dân địa phương, Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực theo đề nghị của Hội đồng tuyển chọn Thẩm phán;",
+        "7. Bổ nhiệm, miễn nhiệm, cách chức Chánh án, Phó Chánh án các Tòa án nhân dân địa phương sau khi thống nhất với Thường trực Hội đồng nhân dân địa phương; bổ nhiệm, miễn nhiệm, cách chức Chánh án, Phó Chánh án Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực sau khi thống nhất với Bộ trưởng Bộ Quốc phòng;",
+        "8. Tổ chức bồi dưỡng nghiệp vụ cho Thẩm phán, Hội thẩm và cán bộ của các Tòa án;",
+        "9. Báo cáo công tác của các Tòa án trước Quốc hội, ủy ban Thường vụ Quốc hội và Chủ tịch nước;",
+        "10. Chỉ đạo việc soạn thảo các dự án luật, pháp lệnh do Tòa án nhân dân tối cao trình Quốc hội và ủy ban Thường vụ Quốc hội;",
+        "11. Quy định bộ máy giúp việc của Tòa án nhân dân tối cao, các Tòa án nhân dân địa phương và trình ủy ban Thường vụ Quốc hội phê chuẩn; quy định bộ máy giúp việc của các Tòa án quân sự sau khi thống nhất với Bộ trưởng Bộ quốc phòng và trình ủy ban Thường vụ Quốc hội phê chuẩn;",
+        "12. Tổ chức kiểm tra việc quản lý và sử dụng kinh phí trong phạm vi trách nhiệm của ngành Tòa án bảo đảm đúng quy định của pháp luật về ngân sách; thực hiện các công tác khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Phó Chánh án Tòa án nhân dân tối cao giúp Chánh án làm nhiệm vụ theo sự phân công của Chánh án. Khi Chánh án vắng mặt, một Phó Chánh án được Chánh án ủy nhiệm thay mặt lãnh đạo công tác Tòa án. Phó Chánh án chịu trách nhiệm trước Chánh án về nhiệm vụ được giao."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "TÒA ÁN NHÂN DÂN ĐỊA PHƯƠNG MỤC A CÁC TÒA ÁN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Cơ cấu tổ chức của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương gồm có:",
+        "a) ủy ban Thẩm phán;",
+        "b) Tòa hình sự, Tòa dân sự, Tòa kinh tế, Tòa lao động, Tòa hành chính; trong trường hợp cần thiết ủy ban Thường vụ Quốc hội quyết định thành lập các Tòa chuyên trách khác theo đề nghị của Chánh án Tòa án nhân dân tối cao;",
+        "c) Bộ máy giúp việc.",
+        "2. Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có Chánh án, các Phó Chánh án, Thẩm phán, Hội thẩm nhân dân, Thư ký Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có thẩm quyền:",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Sơ thẩm những vụ án theo quy định của pháp luật tố tụng;",
+        "2. Phúc thẩm những vụ án mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng;",
+        "3. Giám đốc thẩm, tái thẩm những vụ án mà bản án, quyết định đã có hiệu lực pháp luật của Tòa án cấp dưới bị kháng nghị theo quy định của pháp luật tố tụng;",
+        "4. Giải quyết những việc khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. ủy ban Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương gồm có:",
+        "a) Chánh án, các Phó Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương;",
+        "b) Một số Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương do Chánh án Tòa án nhân dân tối cao quyết định theo đề nghị của Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương.",
+        "Tổng số thành viên ủy ban Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương không quá chín người.",
+        "2. ủy ban Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Giám đốc thẩm, tái thẩm những vụ án mà bản án, quyết định đã có hiệu lực pháp luật của Tòa án cấp dưới bị kháng nghị;",
+        "b) Bảo đảm việc áp dụng thống nhất pháp luật tại Tòa án cấp mình và các Tòa án cấp dưới;",
+        "c) Tổng kết kinh nghiệm xét xử;",
+        "d) Thông qua báo cáo của Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương về công tác của các Tòa án ở địa phương để báo cáo trước Hội đồng nhân dân cùng cấp và với Tòa án nhân dân tối cao.",
+        "3. Phiên họp của ủy ban Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương phải có ít nhất hai phần ba tổng số thành viên tham gia. Quyết định của ủy ban Thẩm phán Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương phải được quá nửa tổng số thành viên biểu quyết tán thành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Các Tòa chuyên trách của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có Chánh Tòa, Phó Chánh Tòa, Thẩm phán, Thư ký Tòa án.",
+        "2. Tòa hình sự, Tòa dân sự và Tòa hành chính Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Sơ thẩm những vụ án theo quy định của pháp luật tố tụng;",
+        "b) Phúc thẩm những vụ án mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng.",
+        "3. Tòa kinh tế Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Sơ thẩm những vụ án kinh tế theo quy định của pháp luật tố tụng;",
+        "b) Phúc thẩm những vụ án kinh tế mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng;",
+        "c) Giải quyết việc phá sản theo quy định của pháp luật.",
+        "4. Tòa lao động Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Sơ thẩm những vụ án lao động theo quy định của pháp luật tố tụng;",
+        "b) Phúc thẩm những vụ án lao động mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới bị kháng cáo, kháng nghị theo quy định của pháp luật tố tụng;",
+        "c) Giải quyết các cuộc đình công theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Tổ chức công tác xét xử;",
+        "b) Chủ tọa các phiên họp của ủy ban Thẩm phán;",
+        "c) Kháng nghị theo thủ tục giám đốc thẩm, tái thẩm bản án, quyết định đã có hiệu lực pháp luật của các Tòa án cấp dưới theo quy định của pháp luật tố tụng;",
+        "d) Bổ nhiệm, miễn nhiệm, cách chức Chánh Tòa, Phó Chánh Tòa các Tòa chuyên trách và các chức vụ khác trong Tòa án cấp mình, trừ Phó Chánh án, Thẩm phán;",
+        "đ) Tổ chức bồi dưỡng nghiệp vụ cho Thẩm phán, Hội thẩm và cán bộ Tòa án cấp mình và cấp dưới;",
+        "e) Báo cáo công tác của các Tòa án địa phương trước Hội đồng nhân dân cùng cấp và với Tòa án nhân dân tối cao;",
+        "g) Thực hiện các công tác khác theo quy định của pháp luật.",
+        "2. Phó Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương giúp Chánh án làm nhiệm vụ theo sự phân công của Chánh án. Khi Chánh án vắng mặt, một Phó Chánh án được Chánh án ủy nhiệm thay mặt lãnh đạo công tác Tòa án địa phương. Phó Chánh án chịu trách nhiệm trước Chánh án về nhiệm vụ được giao.",
+        "Mục B",
+        "TOÀ ÁN NHÂN DÂN HUYỆN, QUẬN,",
+        "THỊ XÃ, THÀNH PHỐ THUỘC TỈNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh có Chánh án, một hoặc hai Phó Chánh án, Thẩm phán, Hội thẩm nhân dân, Thư ký Tòa án.",
+        "Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh có bộ máy giúp việc.",
+        "2. Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh có thẩm quyền sơ thẩm những vụ án theo quy định của pháp luật tố tụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chánh án Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh có những nhiệm vụ và quyền hạn sau đây:",
+        "a) Tổ chức công tác xét xử và các công tác khác theo quy định của pháp luật;",
+        "b) Báo cáo công tác của Tòa án trước Hội đồng nhân dân cùng cấp và với Tòa án cấp trên trực tiếp.",
+        "2. Phó Chánh án giúp Chánh án làm nhiệm vụ theo sự phân công của Chánh án và chịu trách nhiệm trước Chánh án về nhiệm vụ được giao."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "TÒA ÁN QUÂN SỰ"
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Các Tòa án quân sự được tổ chức trong Quân đội nhân dân Việt Nam để xét xử những vụ án mà bị cáo là quân nhân tại ngũ và những vụ án khác theo quy định của pháp luật.",
+        "2. Các Tòa án quân sự gồm có:",
+        "a) Tòa án quân sự Trung ương;",
+        "b) Các Tòa án quân sự quân khu và tương đương;",
+        "c) Các Tòa án quân sự khu vực.",
+        "3. Quân nhân, công chức và công nhân quốc phòng làm việc tại Tòa án quân sự có các quyền và nghĩa vụ theo chế độ của quân đội; được hưởng chế độ phụ cấp đối với ngành Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tòa án quân sự Trung ương có Chánh án, các Phó Chánh án, Thẩm phán, Thư ký Tòa án.",
+        "Chánh án Tòa án quân sự Trung ương là Phó Chánh án Tòa án nhân dân tối cao, Thẩm phán Tòa án quân sự Trung ương là Thẩm phán Tòa án nhân dân tối cao.",
+        "2. Tòa án quân sự quân khu và tương đương có Chánh án, các Phó Chánh án, Thẩm phán, Hội thẩm quân nhân, Thư ký Tòa án.",
+        "3. Tòa án quân sự khu vực có Chánh án, Phó Chánh án, Thẩm phán, Hội thẩm quân nhân, Thư ký Tòa án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tổ chức và hoạt động của các Tòa án quân sự do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "THẨM PHÁN VÀ HỘI THẨM"
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Công dân Việt Nam trung thành với Tổ quốc và Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có phẩm chất, đạo đức tốt, liêm khiết và trung thực, có tinh thần kiên quyết bảo vệ pháp chế xã hội chủ nghĩa, có trình độ cử nhân luật và đã được đào tạo về nghiệp vụ xét xử, có thời gian làm công tác thực tiễn theo quy định của pháp luật, có năng lực làm công tác xét xử, có sức khỏe bảo đảm hoàn thành nhiệm vụ được giao thì có thể được tuyển chọn và bổ nhiệm làm Thẩm phán.",
+        "2. Công dân Việt Nam trung thành với Tổ quốc và Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam, có phẩm chất, đạo đức tốt, liêm khiết và trung thực, có kiến thức pháp lý, có tinh thần kiên quyết bảo vệ pháp chế xã hội chủ nghĩa, có sức khoẻ bảo đảm hoàn thành nhiệm vụ được giao, thì có thể được bầu hoặc cử làm Hội thẩm.",
+        "3. Thẩm phán, Hội thẩm chịu trách nhiệm trước pháp luật về việc thực hiện nhiệm vụ, quyền hạn của mình và phải giữ bí mật công tác theo quy định của pháp luật; nếu có hành vi vi phạm pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.",
+        "4. Thẩm phán, Hội thẩm trong khi thực hiện nhiệm vụ, quyền hạn của mình mà gây thiệt hại, thì Tòa án nơi Thẩm phán, Hội thẩm đó thực hiện nhiệm vụ xét xử phải có trách nhiệm bồi thường và Thẩm phán, Hội thẩm đã gây thiệt hại có trách nhiệm bồi hoàn cho Tòa án theo quy định của pháp luật.",
+        "5. Tiêu chuẩn cụ thể của Thẩm phán, Hội thẩm của Tòa án mỗi cấp, thủ tục tuyển chọn, bổ nhiệm, miễn nhiệm, cách chức Thẩm phán, bầu hoặc cử, miễn nhiệm, bãi nhiệm Hội thẩm, quyền và nghĩa vụ của Thẩm phán, Hội thẩm do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "tieu_de": "Thẩm phán, Hội thẩm phải tôn trọng nhân dân và chịu sự giám sát của nhân dân.",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Khi thực hiện nhiệm vụ, quyền hạn của mình, Thẩm phán, Hội thẩm có quyền liên hệ với cơ quan nhà nước, ủy ban Mặt trận Tổ quốc và các tổ chức thành viên của Mặt trận, các tổ chức xã hội khác, tổ chức kinh tế, đơn vị vũ trang nhân dân và công dân. Trong phạm vi chức năng, nhiệm vụ của mình, các cơ quan, tổ chức và công dân có trách nhiệm tạo điều kiện để Thẩm phán, Hội thẩm làm nhiệm vụ.",
+        "Nghiêm cấm mọi hành vi cản trở Thẩm phán, Hội thẩm thực hiện nhiệm vụ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Người có đủ các tiêu chuẩn quy định tại khoản 1 Điều 37 của Luật này để được bổ nhiệm làm Thẩm phán phải được Hội đồng tuyển chọn Thẩm phán tuyển chọn và đề nghị.",
+        "Tổ chức và hoạt động của Hội đồng tuyển chọn Thẩm phán, quan hệ giữa Hội đồng tuyển chọn Thẩm phán với Chánh án Tòa án nhân dân tối cao do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Chánh án Tòa án nhân dân tối cao do Quốc hội bầu, miễn nhiệm và bãi nhiệm theo đề nghị của Chủ tịch nước.",
+        "Nhiệm kỳ của Chánh án Tòa án nhân dân tối cao theo nhiệm kỳ của Quốc hội. Khi Quốc hội hết nhiệm kỳ, Chánh án Tòa án nhân dân tối cao tiếp tục làm nhiệm vụ cho đến khi Quốc hội khoá mới bầu Chánh án mới.",
+        "2. Phó Chánh án và Thẩm phán Tòa án nhân dân tối cao, Chánh án, Phó Chánh án, Thẩm phán Tòa án quân sự Trung ương do Chủ tịch nước bổ nhiệm, miễn nhiệm, cách chức.",
+        "3. Thẩm phán các Tòa án nhân dân địa phương, Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực do Chánh án Tòa án nhân dân tối cao bổ nhiệm, miễn nhiệm, cách chức theo đề nghị của các Hội đồng tuyển chọn Thẩm phán.",
+        "4. Chánh án, Phó Chánh án các Tòa án nhân dân địa phương do Chánh án Tòa án nhân dân tối cao bổ nhiệm, miễn nhiệm, cách chức sau khi thống nhất với Thường trực Hội đồng nhân dân địa phương; Chánh án, Phó Chánh án Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực do Chánh án Tòa án nhân dân tối cao bổ nhiệm, miễn nhiệm, cách chức sau khi thống nhất với Bộ trưởng Bộ quốc phòng.",
+        "5. Nhiệm kỳ của Phó Chánh án và Thẩm phán Tòa án nhân dân tối cao, Chánh án, Phó Chánh án và Thẩm phán Tòa án nhân dân địa phương, Tòa án quân sự là năm năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Hội thẩm nhân dân Tòa án nhân dân địa phương do Hội đồng nhân dân cùng cấp bầu theo sự giới thiệu của ủy ban Mặt trận Tổ quốc cùng cấp và do Hội đồng nhân dân cùng cấp miễn nhiệm, bãi nhiệm theo đề nghị của Chánh án Tòa án nhân dân cùng cấp sau khi thống nhất với ủy ban Mặt trận Tổ quốc cùng cấp.",
+        "2. Hội thẩm quân nhân Tòa án quân sự quân khu và tương đương do Chủ nhiệm Tổng cục chính trị Quân đội nhân dân Việt Nam cử theo sự giới thiệu của cơ quan chính trị quân khu, quân đoàn, quân chủng, tổng cục hoặc cấp tương đương và do Chủ nhiệm Tổng cục chính trị Quân đội nhân dân Việt Nam miễn nhiệm, bãi nhiệm theo đề nghị của Chánh án Tòa án quân sự quân khu và tương đương sau khi thống nhất với cơ quan chính trị quân khu, quân đoàn, quân chủng, tổng cục hoặc cấp tương đương.",
+        "3. Hội thẩm quân nhân Tòa án quân sự khu vực do Chủ nhiệm chính trị quân khu, quân đoàn, quân chủng, tổng cục hoặc cấp tương đương cử theo sự giới thiệu của cơ quan chính trị sư đoàn hoặc cấp tương đương và do Chủ nhiệm chính trị quân khu, quân đoàn, quân chủng, tổng cục hoặc cấp tương đương miễn nhiệm, bãi nhiệm theo đề nghị của Chánh án Tòa án quân sự khu vực sau khi thống nhất với cơ quan chính trị sư đoàn hoặc cấp tương đương.",
+        "4. Nhiệm kỳ của Hội thẩm quân nhân là năm năm.",
+        "5. Nhiệm kỳ của Hội thẩm nhân dân Tòa án nhân dân địa phương theo nhiệm kỳ của Hội đồng nhân dân cùng cấp.",
+        "6. Việc quản lý Hội thẩm nhân dân và Hội thẩm quân nhân do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Số lượng Thẩm phán của Tòa án nhân dân tối cao, số lượng Thẩm phán và Hội thẩm nhân dân của các Tòa án nhân dân địa phương do ủy ban Thường vụ Quốc hội quyết định theo đề nghị của Chánh án Tòa án nhân dân tối cao.",
+        "2. Số lượng Thẩm phán và Hội thẩm quân nhân của các Tòa án quân sự do ủy ban Thường vụ Quốc hội quyết định theo đề nghị của Chánh án Tòa án nhân dân tối cao sau khi thống nhất với Bộ trưởng Bộ Quốc phòng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Các cơ quan nhà nước, đơn vị vũ trang nhân dân, tổ chức kinh tế, tổ chức xã hội có người được bầu hoặc cử làm Hội thẩm có trách nhiệm tạo điều kiện cho Hội thẩm làm nhiệm vụ xét xử.",
+        "Hội thẩm được bồi dưỡng về nghiệp vụ, được cấp trang phục và được hưởng phụ cấp khi làm nhiệm vụ xét xử."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG CỦA TÒA ÁN"
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Chế độ tiền lương, phụ cấp, giấy chứng minh, trang phục đối với cán bộ, công chức ngành Tòa án và chế độ ưu tiên đối với Thẩm phán do ủy ban Thường vụ Quốc hội quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Tổng biên chế của Tòa án nhân dân tối cao và các Tòa án nhân dân địa phương do ủy ban Thường vụ Quốc hội quyết định theo đề nghị của Chánh án Tòa án nhân dân tối cao.",
+        "2. Tổng biên chế của Tòa án quân sự Trung ương và các Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực do ủy ban Thường vụ Quốc hội quyết định theo đề nghị của Chánh án Tòa án nhân dân tối cao sau khi thống nhất với Bộ trưởng Bộ Quốc phòng.",
+        "Chánh án Tòa án nhân dân tối cao phối hợp chặt chẽ với Bộ trưởng Bộ Quốc phòng quy định biên chế cho từng Tòa án quân sự quân khu và tương đương, Tòa án quân sự khu vực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Kinh phí hoạt động của Tòa án nhân dân tối cao, của các Tòa án nhân dân địa phương do Tòa án nhân dân tối cao lập dự toán và đề nghị Chính phủ trình Quốc hội quyết định.",
+        "2. Kinh phí hoạt động của các Tòa án quân sự do Bộ quốc phòng phối hợp với Tòa án nhân dân tối cao lập dự toán và đề nghị Chính phủ trình Quốc hội quyết định.",
+        "3. Việc quản lý, cấp và sử dụng kinh phí được thực hiện theo pháp luật về ngân sách nhà nước.",
+        "4. Nhà nước ưu tiên đầu tư phát triển công nghệ thông tin và các phương tiện khác để bảo đảm cho ngành Tòa án nhân dân thực hiện tốt chức năng, nhiệm vụ của mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Cơ quan Công an có nhiệm vụ áp giải bị cáo và bảo vệ phiên Tòa của Tòa án nhân dân tối cao và Tòa án nhân dân địa phương.",
+        "Lực lượng cảnh vệ trong quân đội có nhiệm vụ áp giải bị cáo và bảo vệ phiên Tòa của Tòa án quân sự."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Luật này thay thế Luật Tổ chức Tòa án nhân dân ngày 06 tháng 10 năm 1992 đã được sửa đổi, bổ sung theo các luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân ngày 28 tháng 12 năm 1993 và ngày 28 tháng 10 năm 1995.",
+        "Những quy định trước đây trái với Luật này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Luật này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa X, kỳ họp thứ 11 thông qua ngày 02 tháng 4 năm 2002./.",
+        "Chủ tịch Quốc hội",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
 }

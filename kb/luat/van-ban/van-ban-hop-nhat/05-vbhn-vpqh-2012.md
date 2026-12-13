@@ -95,6 +95,7 @@ fetched_at: 2026-12-13T06:07:10.451204085+00:00
   - Điều 56
   - Điều 57
 - **Mục 3. DANH HIỆU VINH DỰ NHÀ NƯỚC**
+  - Điều 58
   - Điều 59. Danh hiệu “Bà mẹ Việt Nam Anh hùng” để tặng hoặc truy tặng cho những Bà mẹ có nhiều cống hiến, hy sinh vì sự nghiệp giải phóng dân tộc, xây dựng, bảo vệ
   - Điều 60
   - Điều 61
@@ -156,7 +157,7 @@ fetched_at: 2026-12-13T06:07:10.451204085+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 18.09.2015 14:42:07 +07:00 CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 VĂN PHÒNG QUỐC HỘI
+VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -196,7 +197,7 @@ Luật số 47/2005/QH11 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ vào Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khóa X, kỳ họp thứ 10;
 
-Luật này sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 26 tháng 11 năm 2003.” CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
+Luật này sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 26 tháng 11 năm 2003.”
 
 1. Thi đua là hoạt động có tổ chức với sự tham gia tự nguyện của cá nhân, tập thể nhằm phấn đấu đạt được thành tích tốt nhất trong xây dựng và bảo vệ Tổ quốc.
 
@@ -253,8 +254,6 @@ Danh hiệu thi đua gồm:
 _05/VBHN-VPQH · Chương I_
 
 Các hình thức khen thưởng gồm:
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 1. Huân chương;
 
@@ -316,8 +315,6 @@ Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt t
 
 1. Tuyên truyền, động viên các thành viên của mình và tham gia với các cơ quan chức năng tuyên truyền, động viên nhân dân thực hiện pháp luật về thi đua, khen thưởng;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 2. Tổ chức hoặc phối hợp với cơ quan nhà nước tổ chức các cuộc vận động, các phong trào thi đua;
 
 3. Giám sát việc thực hiện pháp luật về thi đua, khen thưởng.
@@ -374,8 +371,6 @@ Nội dung tổ chức phong trào thi đua gồm:
 
 2. Xác định chỉ tiêu, khẩu hiệu và thời hạn thi đua;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 3. Xác định biện pháp tổ chức phong trào thi đua;
 
 4. Phát động, chỉ đạo thực hiện phong trào thi đua;
@@ -423,8 +418,6 @@ Cơ quan làm công tác thi đua, khen thưởng có trách nhiệm:
 3. Hướng dẫn tổ chức thi đua và kiểm tra thực hiện;
 
 4. Tham mưu việc sơ kết, tổng kết, đề xuất khen thưởng và kiến nghị đổi mới công tác thi đua, khen thưởng.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 20
 
@@ -484,8 +477,6 @@ _05/VBHN-VPQH · Chương II_
 
 1. Danh hiệu “Lao động tiên tiến” được xét tặng cho cán bộ, công chức, công nhân, viên chức đạt các tiêu chuẩn sau:
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 a) Hoàn thành tốt nhiệm vụ được giao, đạt năng suất và chất lượng cao;
 
 b) Chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước, có tinh thần tự lực, tự cường; đoàn kết, tương trợ, tích cực tham gia các phong trào thi đua;
@@ -525,8 +516,6 @@ là tập thể tiêu biểu xuất sắc của cấp bộ, ngành, tỉnh, đo�
 2. Có nhân tố mới, mô hình mới để các tập thể khác thuộc bộ, ngành, cơ quan ngang bộ, cơ quan thuộc Chính phủ, đoàn thể trung ương, tỉnh, thành phố trực thuộc Trung ương học tập;
 
 3. Nội bộ đoàn kết, tích cực thực hành tiết kiệm, chống lãng phí, chống tham nhũng và các tệ nạn xã hội khác.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 27
 
@@ -569,8 +558,6 @@ _05/VBHN-VPQH · Chương II_
 Danh hiệu “Gia đình văn hóa” ở xã, phường, thị trấn được xét tặng cho hộ gia đình đạt các tiêu chuẩn sau:
 
 1. Gương mẫu chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước; tích cực tham gia các phong trào thi đua của địa phương nơi cư trú;
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 2. Gia đình hòa thuận, hạnh phúc, tiến bộ; tương trợ giúp đỡ mọi người trong cộng đồng;
 
@@ -616,8 +603,6 @@ _05/VBHN-VPQH · Chương III > Mục 1_
 
 1. Huân chương gồm:
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 a) “Huân chương Sao vàng”;
 
 b) “Huân chương Hồ Chí Minh”;
@@ -660,8 +645,6 @@ b) Có quá trình xây dựng và phát triển từ 50 năm trở lên; trư�
 
 4. Tập thể có thành tích đặc biệt xuất sắc và có quá trình xây dựng và phát triển là 20 năm kể từ khi được tặng thưởng “Huân chương Sao vàng” lần thứ nhất thì được xét tặng “Huân chương Sao vàng” lần thứ hai.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 35
 
 _05/VBHN-VPQH · Chương III > Mục 1_
@@ -698,8 +681,6 @@ a) Lập được thành tích xuất sắc liên tục từ 5 năm trở lên t
 
 b) Có quá trình xây dựng và phát triển từ 25 năm trở lên; trường hợp đã được tặng thưởng “Huân chương Độc lập” hạng ba phải có quá trình xây dựng và phát triển từ 20 năm trở lên.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 38
 
 _05/VBHN-VPQH · Chương III > Mục 1_
@@ -734,7 +715,7 @@ _05/VBHN-VPQH · Chương III > Mục 1_
 
 a) Lập được thành tích xuất sắc liên tục từ 5 năm trở lên trước thời điểm đề nghị; nội bộ đoàn kết, tổ chức Đảng, đoàn thể trong sạch, vững mạnh;
 
-b) Có quá trình chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng và trưởng thành từ 25 năm trở lên; trường hợp đã được tặng thưởng “Huân chương Quân CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 công” hạng ba phải có quá trình chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng và trưởng thành từ 20 năm trở lên.
+b) Có quá trình chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng và trưởng thành từ 25 năm trở lên; trường hợp đã được tặng thưởng “Huân chương Quân công” hạng ba phải có quá trình chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng và trưởng thành từ 20 năm trở lên.
 
 ##### Điều 41
 
@@ -767,8 +748,6 @@ c) Lập được thành tích đặc biệt xuất sắc đột xuất hoặc c
 a) Đã được tặng “Huân chương Lao động” hạng nhì, 5 năm tiếp theo liên tục đạt danh hiệu “Tập thể Lao động xuất sắc” hoặc “Đơn vị quyết thắng” và có ba lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc hai lần được tặng “Cờ thi đua của Chính phủ”;
 
 b) Lập được thành tích đặc biệt xuất sắc đột xuất.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 43
 
@@ -806,8 +785,6 @@ a) Có 5 năm liên tục đạt danh hiệu “Tập thể Lao động xuất s
 
 b) Lập được thành tích xuất sắc đột xuất.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 45
 
 _05/VBHN-VPQH · Chương III > Mục 1_
@@ -842,7 +819,7 @@ c) Lập được thành tích xuất sắc đột xuất hoặc có quá trình
 
 2. “Huân chương Bảo vệ Tổ quốc” hạng nhì để tặng cho tập thể đạt một trong các tiêu chuẩn sau:
 
-a) Đã được tặng “Huân chương Bảo vệ Tổ quốc” hạng ba, 5 năm tiếp theo liên tục đạt danh hiệu “Tập thể Lao động xuất sắc” hoặc “Đơn vị quyết thắng” và có CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 hai lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng “Cờ thi đua của Chính phủ”;
+a) Đã được tặng “Huân chương Bảo vệ Tổ quốc” hạng ba, 5 năm tiếp theo liên tục đạt danh hiệu “Tập thể Lao động xuất sắc” hoặc “Đơn vị quyết thắng” và có hai lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng “Cờ thi đua của Chính phủ”;
 
 b) Lập được thành tích xuất sắc đột xuất.
 
@@ -879,8 +856,6 @@ _05/VBHN-VPQH · Chương III > Mục 1_
 _05/VBHN-VPQH · Chương III > Mục 1_
 
 “Huân chương Đại đoàn kết dân tộc” để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến, có công lao to lớn, thành tích đặc biệt xuất sắc trong sự nghiệp xây dựng khối đại đoàn kết dân tộc.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 50
 
@@ -932,8 +907,6 @@ _05/VBHN-VPQH · Chương III > Mục 2_
 
 “Huy chương Vì an ninh Tổ quốc” để tặng cho sĩ quan, hạ sĩ quan chuyên nghiệp có thời gian phục vụ liên tục trong Công an nhân dân từ 25 năm trở lên.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 56
 
 _05/VBHN-VPQH · Chương III > Mục 2_
@@ -958,7 +931,9 @@ Việt Nam, có nhiều đóng góp vào công cuộc xây dựng và bảo vệ
 
 #### Mục 3. DANH HIỆU VINH DỰ NHÀ NƯỚC
 
-Điều 582.
+##### Điều 58
+
+_05/VBHN-VPQH · Chương III > Mục 3_
 
 1. Danh hiệu vinh dự nhà nước để tặng hoặc truy tặng cho cá nhân, tặng cho tập thể có những đóng góp đặc biệt xuất sắc vào sự nghiệp xây dựng và bảo vệ
 
@@ -975,8 +950,6 @@ c) “Anh hùng Lực lượng vũ trang nhân dân”;
 d) “Anh hùng Lao động”;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 47/2005/QH11 sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng, có hiệu lực kể từ ngày 27 tháng 6 năm 2005.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 đ) “Nhà giáo nhân dân”, “Nhà giáo ưu tú”;
 
@@ -1014,8 +987,6 @@ _05/VBHN-VPQH · Chương III > Mục 3_
 
 Điều này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 47/2005/QH11 sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng, có hiệu lực kể từ ngày 27 tháng 6 năm 2005.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 2. Danh hiệu “Anh hùng Lực lượng vũ trang nhân dân” để tặng cho tập thể có thành tích đặc biệt xuất sắc trong chiến đấu, phục vụ chiến đấu, giữ gìn an ninh, trật tự, an toàn xã hội; trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa; nội bộ đoàn kết tốt; tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
 ##### Điều 61
@@ -1048,8 +1019,6 @@ b) Có phẩm chất đạo đức tốt, tận tụy với nghề, thương yê
 
 c) Có thời gian trực tiếp nuôi dạy, giảng dạy từ 15 năm trở lên; đối với cán bộ quản lý giáo dục thì phải có thời gian công tác trong ngành từ 20 năm trở lên trong đó có 10 năm trở lên trực tiếp nuôi dạy, giảng dạy.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 4. Danh hiệu “Nhà giáo nhân dân”, “Nhà giáo ưu tú” được xét và công bố hai năm một lần vào dịp kỷ niệm ngày Nhà giáo Việt Nam 20-11.
 
 ##### Điều 63
@@ -1080,9 +1049,7 @@ c) Có thời gian trực tiếp làm công tác chuyên môn kỹ thuật trong
 
 _05/VBHN-VPQH · Chương III > Mục 3_
 
-1. Đối tượng được xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú” gồm diễn viên, đạo diễn, chỉ đạo nghệ thuật, chỉ huy dàn nhạc, biên đạo, quay
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 phim, nhạc sĩ, họa sĩ, phát thanh viên hoạt động trong các lĩnh vực văn hóa, nghệ thuật.
+1. Đối tượng được xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú” gồm diễn viên, đạo diễn, chỉ đạo nghệ thuật, chỉ huy dàn nhạc, biên đạo, quay phim, nhạc sĩ, họa sĩ, phát thanh viên hoạt động trong các lĩnh vực văn hóa, nghệ thuật.
 
 2. Danh hiệu “Nghệ sĩ nhân dân” được xét tặng cho đối tượng quy định tại khoản 1 Điều này đạt các tiêu chuẩn sau:
 
@@ -1117,8 +1084,6 @@ b) Có phẩm chất đạo đức tốt, có tài năng xuất sắc, tay ngh�
 c) Có công lớn trong việc giữ gìn, truyền nghề, dạy nghề, sáng tạo và phát triển ngành nghề thủ công mỹ nghệ truyền thống;
 
 d) Được đồng nghiệp, quần chúng mến mộ, kính trọng, tiêu biểu cho các nghề thủ công mỹ nghệ trong cả nước.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 3. Danh hiệu “Nghệ nhân ưu tú” được xét tặng cho cá nhân đạt các tiêu chuẩn sau:
 
@@ -1156,8 +1121,6 @@ a) Đặc biệt xuất sắc;
 
 b) Có giá trị rất cao về khoa học, văn học, nghệ thuật, về nội dung tư tưởng;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 c) Có tác dụng lớn phục vụ sự nghiệp cách mạng, có ảnh hưởng rộng lớn và lâu dài trong đời sống nhân dân, góp phần quan trọng vào sự nghiệp phát triển nền kinh tế quốc dân, khoa học, công nghệ, giáo dục, văn học, nghệ thuật.
 
 2. “Giải thưởng Hồ Chí Minh” được xét và công bố 5 năm một lần vào dịp Quốc khánh 2-9.
@@ -1185,8 +1148,6 @@ _05/VBHN-VPQH · Chương III > Mục 5_
 Kỷ niệm chương hoặc Huy hiệu để tặng cho cá nhân có đóng góp vào quá trình phát triển của bộ, ban, ngành, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội.
 
 Tên Kỷ niệm chương, tên Huy hiệu, đối tượng và tiêu chuẩn tặng Kỷ niệm chương, Huy hiệu do bộ, ban, ngành, cơ quan trung ương của tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội quy định. Kỷ niệm chương, Huy hiệu phải được đăng ký với cơ quan quản lý nhà nước về thi đua, khen thưởng ở Trung ương.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 #### Mục 6. BẰNG KHEN
 
@@ -1235,8 +1196,6 @@ c) Tích cực học tập nâng cao trình độ chuyên môn, nghiệp vụ.
 a) Hoàn thành xuất sắc nhiệm vụ;
 
 b) Nội bộ đoàn kết, thực hiện tốt quy chế dân chủ ở cơ sở, tích cực hưởng ứng các phong trào thi đua;
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 c) Bảo đảm đời sống vật chất, tinh thần trong tập thể; thực hành tiết kiệm;
 
@@ -1288,8 +1247,6 @@ a) Hoàn thành tốt nhiệm vụ;
 
 b) Nội bộ đoàn kết; thực hiện tốt quy chế dân chủ ở cơ sở, tổ chức tốt các phong trào thi đua;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 c) Chăm lo đời sống vật chất, tinh thần trong tập thể; thực hành tiết kiệm;
 
 d) Thực hiện đầy đủ các chế độ, chính sách đối với mọi thành viên trong tập thể.
@@ -1334,9 +1291,9 @@ Toà án nhân dân tối cao, Viện trưởng Viện Kiểm sát nhân dân t�
 
 _05/VBHN-VPQH · Chương IV > Mục 1_
 
-1. Thủ trưởng cơ quan, tổ chức thuộc bộ, ban, ngành, cơ quan ngang bộ, cơ quan thuộc Chính phủ; Chủ tịch Hội đồng quản trị, Tổng giám đốc, Giám đốc các
+1. Thủ trưởng cơ quan, tổ chức thuộc bộ, ban, ngành, cơ quan ngang bộ, cơ quan thuộc Chính phủ; Chủ tịch Hội đồng quản trị, Tổng giám đốc, Giám đốc các doanh nghiệp nhà nước; Thủ trưởng cơ quan chuyên môn và tương đương thuộc
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 doanh nghiệp nhà nước; Thủ trưởng cơ quan chuyên môn và tương đương thuộc Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện quyết định tặng danh hiệu “Chiến sỹ thi đua cấp cơ sở”, danh hiệu “Lao động tiên tiến”, “Chiến sỹ tiên tiến”, “Tập thể lao động tiên tiến”, “Đơn vị tiên tiến” và giấy khen.
+Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện quyết định tặng danh hiệu “Chiến sỹ thi đua cấp cơ sở”, danh hiệu “Lao động tiên tiến”, “Chiến sỹ tiên tiến”, “Tập thể lao động tiên tiến”, “Đơn vị tiên tiến” và giấy khen.
 
 2. Chủ tịch Ủy ban nhân dân cấp huyện quyết định tặng danh hiệu thôn, làng, ấp, bản, tổ dân phố văn hóa.
 
@@ -1365,8 +1322,6 @@ _05/VBHN-VPQH · Chương IV > Mục 2_
 1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chánh án Toà án nhân dân tối cao, Viện trưởng Viện Kiểm sát nhân dân tối cao, lãnh đạo cơ quan trung ương của đoàn thể, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, trình Thủ tướng Chính phủ để đề nghị Chủ tịch nước quyết định tặng thưởng huân chương, huy chương, “Giải thưởng Hồ Chí Minh”, “Giải thưởng nhà nước”, danh hiệu vinh dự nhà nước.
 
 2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, lãnh đạo cơ quan trung ương của đoàn thể, Chủ tịch Ủy ban nhân dân cấp tỉnh đề nghị Chính phủ quyết định tặng “Cờ thi đua của Chính phủ”; đề nghị Thủ tướng Chính phủ quyết định tặng “Bằng khen của Thủ tướng Chính phủ”, danh hiệu "Chiến sỹ thi đua toàn quốc”.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 3. Các danh hiệu thi đua, hình thức khen thưởng khác do cấp dưới trực tiếp của người có thẩm quyền quyết định danh hiệu thi đua, hình thức khen thưởng đề nghị.
 
@@ -1414,8 +1369,6 @@ _05/VBHN-VPQH · Chương IV > Mục 2_
 
 Chính phủ quy định thủ tục, quy trình, thời gian xét đối với các danh hiệu thi đua và hình thức khen thưởng.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ### Chương V. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, TẬP THỂ ĐƯỢC KHEN THƯỞNG
 
 ##### Điều 87
@@ -1461,8 +1414,6 @@ Nội dung quản lý nhà nước về thi đua, khen thưởng bao gồm:
 7. Thanh tra, kiểm tra việc thực hiện các quy định pháp luật về thi đua, khen thưởng;
 
 8. Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về thi đua, khen thưởng.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 91
 
@@ -1510,9 +1461,7 @@ Chính phủ quy định mẫu, màu sắc, số sao, số vạch cho từng lo�
 
 _05/VBHN-VPQH · Chương VII_
 
-1. Người nào gian dối trong việc kê khai thành tích để được khen thưởng thì bị hủy bỏ quyết định khen thưởng và bị thu hồi hiện vật và tiền thưởng đã nhận; tùy
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 theo tính chất, mức độ vi phạm mà còn bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+1. Người nào gian dối trong việc kê khai thành tích để được khen thưởng thì bị hủy bỏ quyết định khen thưởng và bị thu hồi hiện vật và tiền thưởng đã nhận; tùy theo tính chất, mức độ vi phạm mà còn bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 2. Cá nhân xác nhận sai sự thật hoặc làm giả hồ sơ, giấy tờ cho người khác để đề nghị khen thưởng; người lợi dụng chức vụ quyền hạn quyết định khen thưởng trái pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
@@ -1550,7 +1499,7 @@ _05/VBHN-VPQH · Chương VIII_
 
 Điều 2 của Luật số 47/2005/QH11 sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng, có hiệu lực kể từ ngày 27 tháng 6 năm 2005 quy định như sau:
 
-“Điều 2 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.” CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 nước Cộng hòa xã hội chủ nghĩa Việt Nam đồng ý hoặc theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập.
+“Điều 2 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.” nước Cộng hòa xã hội chủ nghĩa Việt Nam đồng ý hoặc theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập.
 
 ##### Điều 101
 
@@ -1585,8 +1534,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

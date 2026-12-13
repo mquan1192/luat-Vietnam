@@ -80,8 +80,6 @@ fetched_at: 2026-12-13T06:06:52.831548606+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:54:48 +07:00 CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -114,7 +112,7 @@ Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều c�
 
 Căn cứ Nghị quyết số 534/NQ-UBTVQH13 điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2012 và nhiệm kỳ Quốc hội khóa XIII;
 
-Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ số 16/2011/UBTVQH12.” CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
+Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ số 16/2011/UBTVQH12.”
 
 ##### Điều 2. Đối tượng áp dụng
 
@@ -155,8 +153,6 @@ d) Vũ khí không thuộc danh mục vũ khí do Chính phủ ban hành nhưng 
 9. Công cụ hỗ trợ gồm:
 
 a) Các loại súng dùng để bắn đạn nhựa, đạn cao su, hơi cay, hơi ngạt, chất độc, chất gây mê, từ trường, la-de, pháo hiệu và các loại đạn sử dụng cho các loại súng này;
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 b) Các loại phương tiện xịt hơi cay, hơi ngạt, chất độc, chất gây mê, chất gây ngứa;
 
@@ -200,8 +196,6 @@ _09/VBHN-VPQH · Chương I_
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 6. Cho, tặng, gửi, mượn, cho mượn, thuê, cho thuê, cầm cố, thế chấp vũ khí, vật liệu nổ, công cụ hỗ trợ.
 
 7. Mang vũ khí, vật liệu nổ, công cụ hỗ trợ vào, ra khỏi lãnh thổ Việt Nam trái phép.
@@ -231,8 +225,6 @@ _09/VBHN-VPQH · Chương I_
 _09/VBHN-VPQH · Chương I_
 
 1. Chịu trách nhiệm trong việc quản lý, sử dụng vũ khí, vật liệu nổ, công cụ hỗ trợ.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Phân công người có đủ tiêu chuẩn bảo quản kho, nơi cất giữ vũ khí, vật liệu nổ, công cụ hỗ trợ theo quy định tại Điều 9 của Pháp lệnh này.
 
@@ -272,7 +264,7 @@ _09/VBHN-VPQH · Chương I_
 
 1. Vũ khí vật liệu nổ, công cụ hỗ trợ phải được quản lý, bảo quản chặt chẽ theo quy định.
 
-2. Kho, nơi cất giữ vũ khí, vật liệu nổ, công cụ hỗ trợ phải được thiết kế, xây dựng đúng tiêu chuẩn kỹ thuật, an toàn về phòng, chống cháy, nổ và bảo đảm môi CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 trường theo quy định; có nội quy, phương án bảo vệ, phương án phòng, chống cháy, nổ, phương tiện bảo đảm an toàn được cơ quan chủ quản và cơ quan chức năng phê duyệt.
+2. Kho, nơi cất giữ vũ khí, vật liệu nổ, công cụ hỗ trợ phải được thiết kế, xây dựng đúng tiêu chuẩn kỹ thuật, an toàn về phòng, chống cháy, nổ và bảo đảm môi trường theo quy định; có nội quy, phương án bảo vệ, phương án phòng, chống cháy, nổ, phương tiện bảo đảm an toàn được cơ quan chủ quản và cơ quan chức năng phê duyệt.
 
 3. Bộ trưởng Bộ Quốc phòng quy định việc bảo quản vũ khí, vật liệu nổ, công cụ hỗ trợ đối với Quân đội nhân dân và Dân quân tự vệ. Bộ trưởng Bộ Công an quy định việc bảo quản vũ khí, vật liệu nổ, công cụ hỗ trợ đối với các đối tượng khác.
 
@@ -303,8 +295,6 @@ _09/VBHN-VPQH · Chương II_
 1. Việc nghiên cứu, chế tạo, sản xuất, sửa chữa vũ khí thực hiện theo quy định của pháp luật về công nghiệp quốc phòng.
 
 2. Việc nghiên cứu, chế tạo, sản xuất, sửa chữa vũ khí tại các cơ sở, doanh nghiệp thuộc Bộ Công an thực hiện theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ##### Điều 13. Đối tượng được trang bị vũ khí quân dụng
 
@@ -350,7 +340,7 @@ a) Văn bản đề nghị trang bị vũ khí quân dụng nêu rõ nhu cầu, 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 cơ quan, tổ chức, đơn vị có nhu cầu trang bị ở trung ương hoặc do lãnh đạo ban, ngành ở tỉnh, thành phố trực thuộc Trung ương ký nếu cơ quan, tổ chức, đơn vị có nhu cầu trang bị ở địa phương;
+cơ quan, tổ chức, đơn vị có nhu cầu trang bị ở trung ương hoặc do lãnh đạo ban, ngành ở tỉnh, thành phố trực thuộc Trung ương ký nếu cơ quan, tổ chức, đơn vị có nhu cầu trang bị ở địa phương;
 
 b) Văn bản đề nghị trang bị vũ khí quân dụng của các bộ, ngành ở trung ương gửi Bộ Công an. Văn bản đề nghị trang bị vũ khí quân dụng của các ban, ngành ở tỉnh, thành phố trực thuộc Trung ương gửi Công an tỉnh, thành phố trực thuộc Trung ương; sau khi tiếp nhận văn bản đề nghị trang bị vũ khí quân dụng thì Công an tỉnh, thành phố trực thuộc Trung ương xem xét báo cáo Bộ Công an quyết định;
 
@@ -367,8 +357,6 @@ _09/VBHN-VPQH · Chương II_
 a) Trong thời hạn 10 ngày làm việc, kể từ ngày được cung cấp hoặc chuyển nhượng vũ khí quân dụng, cơ quan, tổ chức, đơn vị được trang bị phải làm thủ tục đề nghị cấp giấy phép sử dụng vũ khí quân dụng. Hồ sơ đề nghị cấp giấy phép sử dụng vũ khí quân dụng gồm có văn bản đề nghị cấp giấy phép sử dụng vũ khí quân dụng của cơ quan, tổ chức, đơn vị được trang bị; giấy phép được trang bị vũ khí quân dụng của Bộ Công an; hóa đơn kiêm phiếu xuất kho của cơ quan cung cấp, chuyển nhượng vũ khí quân dụng, trong đó ghi rõ số lượng, chủng loại, số hiệu, ký hiệu của từng vũ khí quân dụng; giấy giới thiệu và Chứng minh nhân dân hoặc Chứng minh Công an nhân dân của người được cơ quan, tổ chức, đơn vị cử đến làm thủ tục;
 
 b) Cơ quan, tổ chức, đơn vị ở trung ương được trang bị vũ khí quân dụng nộp hồ sơ đề nghị cấp giấy phép sử dụng vũ khí quân dụng tại Bộ Công an Cơ quan tổ chức, đơn vị ở địa phương được trang bị vũ khí quân dụng nộp hồ sơ đề nghị cấp giấy phép sử dụng vũ khí quân dụng tại Công an tỉnh, thành phố trực thuộc Trung ương;
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 c) Trong thời hạn 10 ngày làm việc, kể từ ngày nhận được hồ sơ đề nghị, cơ quan Công an có thẩm quyền phải xem xét, cấp giấy phép sử dụng vũ khí quân dụng cho cơ quan, tổ chức, đơn vị được trang bị;
 
@@ -406,8 +394,6 @@ a) Tổ chức, đơn vị ở địa phương có yêu cầu trang bị vũ kh�
 
 b) Tổ chức, đơn vị ở trung ương có yêu cầu trang bị vũ khí thể thao nộp hồ sơ đề nghị trang bị vũ khí thể thao tại Bộ Văn hóa, Thể thao và Du lịch.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 3. Trong thời hạn 10 ngày làm việc, kể từ ngày nhận được báo cáo đề xuất của Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương về trang bị vũ khí thể thao và hồ sơ đề nghị trang bị vũ khí thể thao của tổ chức, đơn vị ở trung ương, Bộ Văn hóa, Thể thao và Du lịch phải xem xét, quyết định cho phép trang bị vũ khí thể thao, trong đó ghi rõ số lượng, chủng loại, ký hiệu, số hiệu của từng vũ khí thể thao; trường hợp không đồng ý trang bị phải có văn bản trả lời, nêu rõ lý do.
 
 ##### Điều 19. Cấp, thu hồi giấy phép sử dụng vũ khí thể thao
@@ -433,8 +419,6 @@ d) Giấy phép sử dụng vũ khí thể thao có giá trị 05 năm, chỉ c�
 _09/VBHN-VPQH · Chương II_
 
 1. Việc nhập khẩu vũ khí quân dụng, vũ khí thể thao phải căn cứ vào nhu cầu, mục đích sử dụng. Vũ khí quân dụng, vũ khí thể thao được nhập khẩu phải bảo đảm các yêu cầu về kỹ thuật, có số hiệu, ký hiệu, chủng loại, tên nước sản xuất, năm sản xuất.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Thẩm quyền quyết định nhập khẩu vũ khí quân dụng, vũ khí thể thao:
 
@@ -466,7 +450,7 @@ Trường hợp cần nghỉ qua đêm hoặc do sự cố, khi không đủ l�
 
 3. Cơ quan Công an có thẩm quyền cấp giấy phép vận chuyển vũ khí quân dụng, vũ khí thể thao cho các đối tượng không thuộc phạm vi quản lý của Bộ Quốc phòng theo thủ tục sau đây:
 
-a) Hồ sơ đề nghị cấp giấy phép vận chuyển vũ khí quân dụng, vũ khí thể thao gồm có văn bản đề nghị của cơ quan, tổ chức, đơn vị nêu rõ số lượng, chủng loại vũ khí quân dụng, vũ khí thể thao cần vận chuyển; nơi đi, nơi đến, thời gian và tuyến đường vận chuyển; họ và tên, địa chỉ của người chịu trách nhiệm vận chuyển, người điều khiển phương tiện; biển kiểm soát của phương tiện; giấy giới CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 thiệu và Chứng minh nhân dân hoặc Chứng minh Công an nhân dân của người được cơ quan, tổ chức đơn vị cử đến làm thủ tục;
+a) Hồ sơ đề nghị cấp giấy phép vận chuyển vũ khí quân dụng, vũ khí thể thao gồm có văn bản đề nghị của cơ quan, tổ chức, đơn vị nêu rõ số lượng, chủng loại vũ khí quân dụng, vũ khí thể thao cần vận chuyển; nơi đi, nơi đến, thời gian và tuyến đường vận chuyển; họ và tên, địa chỉ của người chịu trách nhiệm vận chuyển, người điều khiển phương tiện; biển kiểm soát của phương tiện; giấy giới thiệu và Chứng minh nhân dân hoặc Chứng minh Công an nhân dân của người được cơ quan, tổ chức đơn vị cử đến làm thủ tục;
 
 b) Cơ quan, tổ chức, đơn vị ở trung ương nộp hồ sơ đề nghị cấp giấy phép vận chuyển vũ khí quân dụng, vũ khí thể thao tại Bộ Công an. Cơ quan, tổ chức, đơn vị ở địa phương nộp hồ sơ đề nghị cấp giấy phép vận chuyển vũ khí quân dụng, vũ khí thể thao tại công an tỉnh, thành phố trực thuộc Trung ương;
 
@@ -493,8 +477,6 @@ d) Trong mọi trường hợp nổ súng, người sử dụng súng cần hạ
 a) Đối tượng đang sử dụng vũ lực, vũ khí, vật liệu nổ trực tiếp đe dọa đến tính mạng người thi hành công vụ hoặc người khác;
 
 b) Đối tượng đang sử dụng vũ khí, vật liệu nổ tấn công hoặc đe dọa sự an toàn của công trình quan trọng liên quan đến an ninh quốc gia, mục tiêu quan trọng được bảo vệ theo quy định của pháp luật;
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 c) Đối tượng đang thực hiện hành vi cướp súng của người thi hành công vụ;
 
@@ -526,8 +508,6 @@ _09/VBHN-VPQH · Chương II_
 
 4. Bộ trưởng Bộ Quốc phòng quy định việc trang bị vũ khí thô sơ đối với Quân đội nhân dân và Dân quân tự vệ. Bộ trưởng Bộ Công an quy định việc trang bị vũ khí thô sơ đối với Công an nhân dân, chủ trì phối hợp với Bộ trưởng, Thủ trưởng cơ quan ngang bộ có liên quan quy định việc trang bị vũ khí thô sơ đối với các đối tượng khác.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 ##### Điều 24. Sử dụng vũ khí thô sơ
 
 _09/VBHN-VPQH · Chương II_
@@ -558,7 +538,7 @@ b) Chủng loại sản phẩm, quy mô sản xuất phải phù hợp với quy
 
 c) Nhà xưởng, kho chứa vật liệu nổ công nghiệp phải bảo đảm các điều kiện về an ninh, trật tự, bảo đảm khoảng cách an toàn đối với các công trình, đối tượng cần Điểm này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 bảo vệ. Nhà xưởng, kho chứa công nghệ, thiết bị, phương tiện phục vụ sản xuất phải được thiết kế, xây dựng phù hợp, đáp ứng các yêu cầu về phòng cháy và chữa cháy, phòng nổ, chống sét, kiểm soát tĩnh điện, an toàn và bảo vệ môi trường;
+bảo vệ. Nhà xưởng, kho chứa công nghệ, thiết bị, phương tiện phục vụ sản xuất phải được thiết kế, xây dựng phù hợp, đáp ứng các yêu cầu về phòng cháy và chữa cháy, phòng nổ, chống sét, kiểm soát tĩnh điện, an toàn và bảo vệ môi trường;
 
 d) Người quản lý, công nhân, người phục vụ liên quan đến sản xuất vật liệu nổ công nghiệp phải đáp ứng các yêu cầu về an ninh, trật tự; có trình độ chuyên môn phù hợp và được huấn luyện về kỹ thuật an toàn, phòng cháy và chữa cháy, ứng phó sự cố trong các hoạt động liên quan đến sản xuất vật liệu nổ công nghiệp;
 
@@ -582,7 +562,7 @@ d) Người quản lý, công nhân, người phục vụ liên quan đến kinh
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 cháy và chữa cháy, ứng phó với sự cố trong hoạt động liên quan đến kinh doanh vật liệu nổ công nghiệp;
+cháy và chữa cháy, ứng phó với sự cố trong hoạt động liên quan đến kinh doanh vật liệu nổ công nghiệp;
 
 đ) Tổ chức kinh doanh vật liệu nổ công nghiệp chỉ được bán vật liệu nổ công nghiệp đã có trong Danh mục vật liệu nổ Việt Nam cho tổ chức có giấy phép sử dụng vật liệu nổ công nghiệp; phải mua lại vật liệu nổ công nghiệp thừa, không sử dụng hết của các tổ chức được phép sử dụng vật liệu nổ công nghiệp;
 
@@ -614,8 +594,6 @@ b) Kiểm tra tình trạng hàng hóa trước khi xuất phát hoặc sau mỗ
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 c) Có phương án bảo đảm vận chuyển an toàn, an ninh, trật tự, phòng cháy và chữa cháy; có biện pháp ứng phó sự cố khẩn cấp;
 
 d) Thực hiện đầy đủ thủ tục giao, nhận về hàng hóa, tài liệu liên quan đến vật liệu nổ công nghiệp;
@@ -641,8 +619,6 @@ _09/VBHN-VPQH · Chương III_
 1. Tổ chức, đơn vị sử dụng vật liệu nổ công nghiệp phải có đủ các điều kiện sau đây:
 
 a) Được thành lập theo quy định của pháp luật, có đăng ký kinh doanh hoạt động ngành nghề, lĩnh vực cần sử dụng vật liệu nổ công nghiệp;
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 b) Có hoạt động khai thác khoáng sản, dầu khí hoặc công trình xây dựng, nghiên cứu, thử nghiệm cần sử dụng vật liệu nổ công nghiệp;
 
@@ -678,8 +654,6 @@ c) Vận chuyển với số lượng lớn hoặc loại nguy hiểm phải có
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Pháp lệnh số 07/2013/UBTVQH13 sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, có hiệu lực kể từ ngày 01 tháng 3 năm 2014.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 d) Không được chở vật liệu nổ quân dụng và chở người trên cùng một phương tiện, trừ người có trách nhiệm trong việc vận chuyển;
 
 đ) Không dừng, đỗ phương tiện ở nơi đông người, khu vực dân cư, nơi có công trình quan trọng về quốc phòng, an ninh, kinh tế, văn hóa, ngoại giao.
@@ -711,8 +685,6 @@ _09/VBHN-VPQH · Chương IV_
 2. Các đối tượng khác có nhu cầu trang bị công cụ hỗ trợ thì căn cứ vào tính chất, yêu cầu nhiệm vụ, Bộ trưởng Bộ Công an chủ trì phối hợp với Bộ trưởng, Thủ trưởng cơ quan ngang bộ có liên quan trình Thủ tướng Chính phủ quyết định.
 
 3. Bộ trưởng Bộ Quốc phòng quy định việc trang bị công cụ hỗ trợ đối với Quân đội nhân dân và Dân quân tự vệ. Bộ trưởng Bộ Công an quy định việc trang bị công cụ hỗ trợ đối với công an nhân dân; chủ trì phối hợp với Bộ trưởng, Thủ trưởng cơ quan ngang bộ có liên quan quy định việc trang bị công cụ hỗ trợ đối với các đối tượng khác.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ##### Điều 31. Vận chuyển công cụ hỗ trợ
 
@@ -753,8 +725,6 @@ Việc xuất khẩu công cụ hỗ trợ do Bộ trưởng Bộ Quốc phòng,
 3. Kinh doanh công cụ hỗ trợ:
 
 a) Cơ sở, doanh nghiệp, tổ chức kinh doanh công cụ hỗ trợ phải bảo đảm các điều kiện về an ninh, trật tự;
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 b) Chỉ được nhượng, bán công cụ hỗ trợ cho các đối tượng được trang bị công cụ hỗ trợ theo quy định của Pháp lệnh này.
 
@@ -798,8 +768,6 @@ _09/VBHN-VPQH · Chương V_
 
 9. Tuyên truyền, phổ biến, giáo dục pháp luật về công tác quản lý vũ khí vật liệu nổ và công cụ hỗ trợ.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 10. Hợp tác quốc tế về công tác quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ.
 
 11. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo; khen thưởng và xử lý vi phạm pháp luật về quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ.
@@ -825,8 +793,6 @@ _09/VBHN-VPQH · Chương V_
 2. Cơ quan, tổ chức, cá nhân có hành vi vi phạm các quy định của Pháp lệnh này và các quy định khác của pháp luật có liên quan về quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, thì tùy theo tính chất, mức độ vi phạm mà bị xử lý vi phạm hành chính, nếu gây thiệt hại thì phải bồi thường; cá nhân vi phạm còn có thể bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
 3. Cơ quan, tổ chức, cá nhân bao che cho người vi phạm pháp luật về quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ hoặc thiếu trách nhiệm trong việc quản lý, sử dụng vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng thì tùy theo tính chất, mức độ vi phạm mà bị xử lý vi phạm hành chính, nếu gây thiệt hại thì phải bồi thường; cá nhân vi phạm còn có thể bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ### Chương VI. ĐIỀU KHOẢN THI HÀNH10
 
@@ -865,8 +831,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

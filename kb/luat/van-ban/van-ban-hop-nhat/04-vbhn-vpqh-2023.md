@@ -278,6 +278,158 @@ fetched_at: 2026-12-13T05:54:46.473340560+00:00
   - Điều 212. Lưu giữ hành lý
   - Điều 213. Thông báo mất mát, hư hỏng hành lý
   - Điều 214. Thời hiệu khởi kiện về vận chuyển hành khách và hành lý
+- **Chương IX. HỢP ĐỒNG THUÊ TÀU**
+- **Mục 1. QUY ĐỊNH CHUNG**
+  - Điều 215. Hợp đồng thuê tàu
+  - Điều 216. Hình thức hợp đồng thuê tàu
+  - Điều 217. Cho thuê lại tàu
+  - Điều 218. Nguyên tắc áp dụng quy định pháp luật trong hợp đồng thuê tàu
+  - Điều 219. Thời hiệu khởi kiện liên quan đến hợp đồng thuê tàu
+- **Mục 2. THUÊ TÀU ĐỊNH HẠN**
+  - Điều 220. Hợp đồng thuê tàu định hạn
+  - Điều 221. Nghĩa vụ của chủ tàu trong thuê tàu định hạn
+  - Điều 222. Quyền của người thuê tàu định hạn
+  - Điều 223. Nghĩa vụ của người thuê tàu định hạn
+  - Điều 224. Quan hệ giữa chủ tàu, người thuê tàu và thuyền bộ của tàu trong thuê tàu định hạn
+  - Điều 225. Chia tiền công cứu hộ trong thuê tàu định hạn
+  - Điều 226. Quá thời hạn thuê tàu định hạn
+  - Điều 227. Thanh toán tiền thuê tàu định hạn
+  - Điều 228. Chấm dứt hợp đồng thuê tàu định hạn
+- **Mục 3. THUÊ TÀU TRẦN**
+  - Điều 229. Hợp đồng thuê tàu trần
+  - Điều 230. Nghĩa vụ của chủ tàu trong thuê tàu trần
+  - Điều 231. Nghĩa vụ của người thuê tàu trần
+  - Điều 232. Nghĩa vụ trả tàu, quá thời hạn thuê tàu và chấm dứt hợp đồng thuê tàu trần
+  - Điều 233. Thanh toán tiền thuê tàu trần
+  - Điều 234. Thuê mua tàu
+- **Chương X. ĐẠI LÝ TÀU BIỂN VÀ MÔI GIỚI HÀNG HẢI**
+- **Mục 1. ĐẠI LÝ TÀU BIỂN**
+  - Điều 235. Đại lý tàu biển
+  - Điều 236. Người đại lý tàu biển
+  - Điều 237. Hợp đồng đại lý tàu biển
+  - Điều 238. Trách nhiệm của người đại lý tàu biển
+  - Điều 239. Trách nhiệm của người ủy thác
+  - Điều 240. Giá dịch vụ đại lý tàu biển
+  - Điều 241. Thời hiệu khởi kiện về việc thực hiện hợp đồng đại lý tàu biển
+  - Điều 242. Điều kiện kinh doanh dịch vụ đại lý tàu biển
+  - Điều 243. Đại lý tàu biển đối với tàu công vụ, tàu cá, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài đến Việt Nam
+- **Mục 2. MÔI GIỚI HÀNG HẢI**
+  - Điều 244. Môi giới hàng hải và người môi giới hàng hải
+  - Điều 245. Quyền và nghĩa vụ của người môi giới hàng hải
+  - Điều 246. Thời hiệu khởi kiện về việc thực hiện hợp đồng môi giới hàng hải
+- **Chương XI. HOA TIÊU HÀNG HẢI**
+  - Điều 247. Chế độ hoa tiêu hàng hải tại Việt Nam
+  - Điều 248. Tổ chức hoa tiêu hàng hải
+  - Điều 249. Địa vị pháp lý của hoa tiêu hàng hải
+  - Điều 250. Điều kiện hành nghề của hoa tiêu hàng hải
+  - Điều 251. Quyền và nghĩa vụ của hoa tiêu hàng hải khi dẫn tàu
+  - Điều 252. Nghĩa vụ của thuyền trưởng và chủ tàu khi sử dụng hoa tiêu hàng hải
+  - Điều 253. Trách nhiệm của hoa tiêu hàng hải khi xảy ra tổn thất do lỗi dẫn tàu
+  - Điều 254. Quy định chi tiết về hoa tiêu hàng hải
+  - Điều 255. Hoa tiêu đối với tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài
+- **Chương XII. LAI DẮT TÀU BIỂN**
+  - Điều 256. Lai dắt tàu biển
+  - Điều 257. Điều kiện kinh doanh dịch vụ lai dắt tàu biển
+  - Điều 258. Hợp đồng lai dắt tàu biển
+  - Điều 259. Quyền chỉ huy lai dắt tàu biển
+  - Điều 260. Nghĩa vụ của các bên trong hợp đồng lai dắt tàu biển
+  - Điều 261. Trách nhiệm bồi thường tổn thất trong lai dắt tàu biển
+  - Điều 262. Thời hiệu khởi kiện về việc thực hiện hợp đồng lai dắt tàu biển
+  - Điều 263. Lai dắt tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, ụ nổi và thủy phi cơ
+- **Chương XIII. CỨU HỘ HÀNG HẢI**
+  - Điều 264. Cứu hộ hàng hải
+  - Điều 265. Nghĩa vụ của người cứu hộ, chủ tàu và thuyền trưởng
+  - Điều 266. Quyền hưởng tiền công cứu hộ
+  - Điều 267. Nguyên tắc xác định tiền công cứu hộ
+  - Điều 268. Tiền công đặc biệt trong cứu hộ hàng hải
+  - Điều 269. Nguyên tắc xác định giá trị của tàu biển hoặc tài sản cứu được
+  - Điều 270. Tiền thưởng cứu người trong tiền công cứu hộ
+  - Điều 271. Tiền thưởng công cứu hộ trong các trường hợp khác
+  - Điều 272. Phân chia tiền công cứu hộ hàng hải
+  - Điều 273. Quyền giữ tàu biển hoặc tài sản cứu được
+  - Điều 274. Thời hiệu khởi kiện về việc thực hiện hợp đồng cứu hộ hàng hải
+  - Điều 275. Cứu hộ hàng hải đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động
+- **Chương XIV. TRỤC VỚT TÀI SẢN CHÌM ĐẮM**
+  - Điều 276. Tài sản chìm đắm
+  - Điều 277. Nghĩa vụ của chủ sở hữu tài sản chìm đắm
+  - Điều 278. Thời hạn thông báo và trục vớt tài sản chìm đắm
+  - Điều 279. Trục vớt tài sản chìm đắm gây nguy hiểm
+  - Điều 280. Quyền ưu tiên trục vớt tài sản chìm đắm
+  - Điều 281. Mất quyền sở hữu đối với tài sản chìm đắm
+  - Điều 282. Xử lý tài sản chìm đắm ngẫu nhiên trục vớt được
+  - Điều 283. Xử lý tài sản trôi nổi trên biển, dạt vào bờ biển
+  - Điều 284. Thẩm quyền xử lý tài sản chìm đắm
+- **Chương XV. TAI NẠN ĐÂM VA**
+  - Điều 285. Tai nạn đâm va
+  - Điều 286. Nghĩa vụ của thuyền trưởng khi xảy ra tai nạn đâm va
+  - Điều 287. Nguyên tắc xác định lỗi và bồi thường tổn thất trong tai nạn đâm va
+  - Điều 288. Đâm va do bất khả kháng, ngẫu nhiên, không xác định được lỗi
+  - Điều 289. Đâm va không trực tiếp
+  - Điều 290. Thời hiệu khởi kiện về tai nạn đâm va
+  - Điều 291. Tai nạn đâm va đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động
+- **Chương XVI. TỔN THẤT CHUNG**
+  - Điều 292. Tổn thất chung
+  - Điều 293. Phân bổ tổn thất chung
+  - Điều 294. Phân bổ tổn thất chung cho hàng hóa bốc lậu lên tàu
+  - Điều 295. Tổn thất riêng
+  - Điều 296. Tuyên bố tổn thất chung và chỉ định người phân bổ tổn thất chung
+  - Điều 297. Thời hiệu khởi kiện về tổn thất chung
+- **Chương XVII. GIỚI HẠN TRÁCH NHIỆM DÂN SỰ ĐỐI VỚI CÁC KHIẾU NẠI HÀNG HẢI**
+  - Điều 298. Người được quyền giới hạn trách nhiệm dân sự
+  - Điều 299. Các khiếu nại hàng hải áp dụng giới hạn trách nhiệm dân sự
+  - Điều 300. Các khiếu nại hàng hải không áp dụng giới hạn trách nhiệm dân sự
+  - Điều 301. Mức giới hạn trách nhiệm dân sự
+  - Điều 302. Quỹ bảo đảm bồi thường
+- **Chương XVIII. HỢP ĐỒNG BẢO HIỂM HÀNG HẢI**
+- **Mục 1. QUY ĐỊNH CHUNG**
+  - Điều 303. Hợp đồng bảo hiểm hàng hải
+  - Điều 304. Đối tượng bảo hiểm hàng hải
+  - Điều 305. Xác định quyền lợi có thể được bảo hiểm
+  - Điều 306. Tái bảo hiểm
+  - Điều 307. Đơn bảo hiểm, giấy chứng nhận bảo hiểm
+  - Điều 308. Nghĩa vụ của người được bảo hiểm
+  - Điều 309. Đương nhiên chấm dứt hiệu lực hợp đồng bảo hiểm hàng hải
+  - Điều 310. Quyền chấm dứt hợp đồng bảo hiểm
+- **Mục 2. GIÁ TRỊ BẢO HIỂM VÀ SỐ TIỀN BẢO HIỂM**
+  - Điều 311. Giá trị bảo hiểm
+  - Điều 312. Số tiền bảo hiểm
+  - Điều 313. Bảo hiểm trùng
+- **Mục 3. CHUYỂN NHƯỢNG THEO HỢP ĐỒNG BẢO HIỂM HÀNG HẢI**
+  - Điều 314. Chuyển nhượng đơn bảo hiểm hàng hải
+  - Điều 315. Cách thức chuyển nhượng đơn bảo hiểm hàng hải
+- **Mục 4. BẢO HIỂM BAO**
+  - Điều 316. Bảo hiểm bao
+  - Điều 317. Thực hiện hợp đồng bảo hiểm bao
+  - Điều 318. Chấm dứt hợp đồng bảo hiểm bao
+- **Mục 5. THỰC HIỆN HỢP ĐỒNG BẢO HIỂM HÀNG HẢI**
+  - Điều 319. Nộp phí bảo hiểm
+  - Điều 320. Thông báo rủi ro gia tăng
+  - Điều 321. Nghĩa vụ của người được bảo hiểm khi xảy ra tổn thất
+  - Điều 322. Trách nhiệm bồi hoàn của người bảo hiểm
+  - Điều 323. Trách nhiệm bồi thường tổn thất của người bảo hiểm
+  - Điều 324. Bồi thường tổn thất xảy ra kế tiếp nhau
+  - Điều 325. Miễn trách nhiệm đối với người bảo hiểm
+- **Mục 6. CHUYỂN QUYỀN ĐÒI BỒI THƯỜNG**
+  - Điều 326. Chuyển quyền đòi bồi thường
+  - Điều 327. Nghĩa vụ của người được bảo hiểm trong việc đòi người thứ ba
+  - Điều 328. Bảo lãnh đóng góp tổn thất chung
+- **Mục 7. TỪ BỎ ĐỐI TƯỢNG BẢO HIỂM**
+  - Điều 329. Quyền từ bỏ đối tượng bảo hiểm
+  - Điều 330. Cách thức và thời hạn thực hiện quyền từ bỏ đối tượng bảo hiểm
+  - Điều 331. Nghĩa vụ của người được bảo hiểm khi tuyên bố từ bỏ đối tượng bảo hiểm
+  - Điều 332. Thời hạn chấp nhận hoặc từ chối việc từ bỏ đối tượng bảo hiểm của người bảo hiểm
+  - Điều 333. Bồi thường tổn thất toàn bộ
+  - Điều 334. Hoàn trả tiền bảo hiểm
+- **Mục 8. GIẢI QUYẾT BỒI THƯỜNG**
+  - Điều 335. Trách nhiệm giải quyết bồi thường
+  - Điều 336. Thời hiệu khởi kiện liên quan đến hợp đồng bảo hiểm hàng hải
+- **Chương XIX. GIẢI QUYẾT TRANH CHẤP HÀNG HẢI**
+  - Điều 337. Tranh chấp hàng hải
+  - Điều 338. Nguyên tắc giải quyết tranh chấp hàng hải
+  - Điều 339. Giải quyết tranh chấp hàng hải có ít nhất một bên là tổ chức, cá nhân nước ngoài
+- **Chương XX. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 340. Hiệu lực thi hành
+  - Điều 341. Quy định chi tiết
 
 ## Toàn văn
 
@@ -3374,4 +3526,1329 @@ c) Trường hợp mất mát, hư hỏng hành lý thì tính từ ngày hành 
 
 3. Mặc dù có việc tạm đình chỉ hoặc gián đoạn thời hiệu khởi kiện đòi bồi thường quy định tại khoản 1 Điều này thì thời hiệu khởi kiện cũng không được quá 03 năm kể từ ngày hành khách rời tàu hoặc ngày lẽ ra hành khách rời tàu, tùy thuộc vào thời điểm nào muộn hơn.
 
-(Xem tiếp Công báo số 1199 + 1200)
+### Chương IX. HỢP ĐỒNG THUÊ TÀU
+
+#### Mục 1. QUY ĐỊNH CHUNG
+
+##### Điều 215. Hợp đồng thuê tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 1_
+
+Hợp đồng thuê tàu là hợp đồng được giao kết giữa chủ tàu và người thuê tàu, theo đó chủ tàu giao quyền sử dụng tàu biển của mình cho người thuê tàu trong một thời hạn nhất định với mục đích cụ thể được thỏa thuận trong hợp đồng và nhận tiền thuê tàu do người thuê tàu trả.
+
+##### Điều 216. Hình thức hợp đồng thuê tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Hợp đồng thuê tàu được giao kết theo hình thức hợp đồng thuê tàu định hạn hoặc hợp đồng thuê tàu trần.
+
+2. Hợp đồng thuê tàu phải được giao kết bằng văn bản.
+
+##### Điều 217. Cho thuê lại tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 1_
+
+1. Trường hợp có thỏa thuận trong hợp đồng thì người thuê tàu có thể cho người thứ ba thuê lại tàu, nhưng vẫn có nghĩa vụ thực hiện hợp đồng đã giao kết với chủ tàu.
+
+2. Các quyền và nghĩa vụ của chủ tàu quy định tại Chương này cũng được áp dụng đối với người cho thuê lại tàu.
+
+##### Điều 218. Nguyên tắc áp dụng quy định pháp luật trong hợp đồng thuê tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 1_
+
+Các quy định liên quan đến quyền và nghĩa vụ của chủ tàu và người thuê tàu quy định tại Chương này chỉ áp dụng khi chủ tàu và người thuê tàu không có thỏa thuận khác.
+
+##### Điều 219. Thời hiệu khởi kiện liên quan đến hợp đồng thuê tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 1_
+
+Thời hiệu khởi kiện đối với vụ việc liên quan đến hợp đồng thuê tàu là 02 năm kể từ ngày chấm dứt hợp đồng.
+
+#### Mục 2. THUÊ TÀU ĐỊNH HẠN
+
+##### Điều 220. Hợp đồng thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Hợp đồng thuê tàu định hạn là hợp đồng thuê tàu, theo đó chủ tàu cung cấp một tàu cụ thể cùng với thuyền bộ cho người thuê tàu.
+
+2. Hợp đồng thuê tàu định hạn có các nội dung sau đây:
+
+a) Tên chủ tàu, tên người thuê tàu;
+
+b) Tên, quốc tịch, cấp tàu; trọng tải, công suất máy, dung tích, tốc độ và mức tiêu thụ nhiên liệu của tàu;
+
+c) Vùng hoạt động của tàu, mục đích sử dụng, thời hạn hợp đồng;
+
+d) Thời gian, địa điểm và điều kiện của việc giao và trả tàu;
+
+đ) Tiền thuê tàu, phương thức thanh toán;
+
+e) Các nội dung liên quan khác.
+
+##### Điều 221. Nghĩa vụ của chủ tàu trong thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Chủ tàu có nghĩa vụ giao tàu biển cho người thuê tàu đúng địa điểm, thời điểm với trạng thái an toàn kỹ thuật cần thiết, có đủ dự trữ phù hợp với mục đích sử dụng đã thỏa thuận trong hợp đồng và duy trì như vậy trong suốt thời gian thuê tàu.
+
+2. Chủ tàu có nghĩa vụ cung cấp thuyền bộ có năng lực phù hợp với mục đích sử dụng tàu đã thỏa thuận trong hợp đồng, trả lương và bảo đảm các quyền lợi hợp pháp khác cho thuyền viên trong thời gian thuê tàu.
+
+##### Điều 222. Quyền của người thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Người thuê tàu có toàn quyền sử dụng các khu vực chuyên dùng ở trên tàu để vận chuyển hàng hóa, hành khách, hành lý.
+
+2. Người thuê tàu không có quyền sử dụng khu vực khác ở trên tàu để vận chuyển hàng hóa, hành khách, hành lý, trừ trường hợp được chủ tàu đồng ý.
+
+##### Điều 223. Nghĩa vụ của người thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Người thuê tàu có nghĩa vụ sử dụng tàu đúng mục đích đã thỏa thuận trong hợp đồng và phải quan tâm thích đáng các quyền lợi của chủ tàu.
+
+2. Người thuê tàu có nghĩa vụ bảo đảm tàu chỉ được sử dụng để vận chuyển hàng hóa, hành khách và hành lý hợp pháp.
+
+3. Sau khi hết hạn cho thuê tàu, người thuê tàu có nghĩa vụ trả tàu cho chủ tàu đúng địa điểm, thời điểm và trạng thái kỹ thuật đã thỏa thuận trong hợp đồng, trừ những hao mòn tự nhiên của tàu.
+
+##### Điều 224. Quan hệ giữa chủ tàu, người thuê tàu và thuyền bộ của tàu trong thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Trong thời gian tàu cho thuê định hạn, thuyền trưởng và các thuyền viên khác trong thuyền bộ của tàu vẫn thuộc quyền quản lý về lao động của chủ tàu. Chủ tàu hoàn toàn chịu trách nhiệm về các vấn đề liên quan đến thuyền bộ.
+
+2. Trong hoạt động khai thác tàu, thuyền trưởng là người đại diện của người thuê tàu và phải thực hiện các chỉ thị của người thuê tàu phù hợp với hợp đồng thuê tàu định hạn.
+
+3. Chủ tàu chịu trách nhiệm liên đới với người thuê tàu về việc thuyền trưởng thực hiện quyền hạn quy định tại khoản 2 Điều này, trừ trường hợp thuyền trưởng đã ghi rõ trong cam kết của mình là thực hiện quyền hạn đó nhân danh người thuê tàu.
+
+##### Điều 225. Chia tiền công cứu hộ trong thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+Trường hợp tàu cho thuê định hạn tham gia cứu hộ trong thời gian cho thuê thì tiền công cứu hộ được chia đều giữa chủ tàu và người thuê tàu sau khi đã trừ các chi phí liên quan đến hoạt động cứu hộ và tiền thưởng công cứu hộ cho thuyền bộ.
+
+##### Điều 226. Quá thời hạn thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+Trên cơ sở của việc tính toán hợp lý, nếu tàu hoàn thành chuyến đi cuối cùng vượt quá thời gian trả tàu được xác định trong hợp đồng thuê tàu thì người thuê tàu có quyền tiếp tục sử dụng tàu để hoàn thành chuyến đi đó; người thuê tàu phải trả tiền thuê cho thời gian vượt quá đó theo mức giá được xác định trong hợp đồng thuê tàu; nếu giá thuê tàu trên thị trường cao hơn so với giá được xác định trong hợp đồng thuê tàu thì người thuê tàu phải trả tiền thuê theo giá thị trường tại thời điểm đó.
+
+##### Điều 227. Thanh toán tiền thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Người thuê tàu có trách nhiệm trả tiền thuê tàu từ ngày nhận tàu đến ngày trả tàu cho chủ tàu.
+
+2. Người thuê tàu không phải trả tiền thuê tàu cho thời gian tàu không đủ khả năng khai thác do hư hỏng, thiếu phụ tùng dự trữ hoặc do thuyền bộ không đủ năng lực cần thiết. Trường hợp này, người thuê tàu được miễn trách nhiệm đối với các chi phí để duy trì tàu.
+
+3. Trường hợp tàu không đủ khả năng khai thác do lỗi của người thuê tàu thì chủ tàu vẫn được hưởng tiền thuê tàu và được bồi thường các thiệt hại liên quan.
+
+4. Trường hợp tàu thuê mất tích thì tiền thuê tàu được tính đến ngày thực tế nhận được tin tức cuối cùng về tàu đó.
+
+5. Trường hợp người thuê tàu không trả tiền thuê tàu theo thỏa thuận trong hợp đồng thuê tàu thì chủ tàu có quyền giữ hàng hóa, tài sản trên tàu, nếu hàng hóa, tài sản đó thuộc sở hữu của người thuê tàu.
+
+##### Điều 228. Chấm dứt hợp đồng thuê tàu định hạn
+
+_04/VBHN-VPQH · Chương IX > Mục 2_
+
+1. Người thuê tàu có quyền chấm dứt hợp đồng và được đòi bồi thường thiệt hại liên quan, nếu chủ tàu có lỗi trong khi thực hiện nghĩa vụ quy định tại Điều 221 của Bộ luật này.
+
+2. Cả hai bên có quyền chấm dứt hợp đồng mà không phải bồi thường, nếu xảy ra chiến tranh, bạo loạn hoặc do thực hiện các biện pháp cưỡng chế của cơ quan nhà nước có thẩm quyền làm cản trở việc thực hiện hợp đồng mà các sự kiện đó không thể chấm dứt sau một thời gian chờ đợi hợp lý.
+
+3. Hợp đồng thuê tàu đương nhiên chấm dứt, nếu tàu mất tích, chìm đắm, phá hủy, bị coi là hư hỏng không sửa chữa được hoặc việc sửa chữa là không có hiệu quả kinh tế.
+
+#### Mục 3. THUÊ TÀU TRẦN
+
+##### Điều 229. Hợp đồng thuê tàu trần
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Hợp đồng thuê tàu trần là hợp đồng thuê tàu, theo đó chủ tàu cung cấp cho người thuê tàu một tàu cụ thể không bao gồm thuyền bộ.
+
+2. Hợp đồng thuê tàu trần có các nội dung sau đây:
+
+a) Tên chủ tàu, tên người thuê tàu;
+
+b) Tên, quốc tịch, cấp tàu; trọng tải và công suất máy của tàu;
+
+c) Vùng hoạt động của tàu, mục đích sử dụng tàu và thời gian thuê tàu;
+
+d) Thời gian, địa điểm và điều kiện của việc giao và trả tàu;
+
+đ) Kiểm tra, bảo dưỡng và sửa chữa tàu;
+
+e) Tiền thuê tàu, phương thức thanh toán;
+
+g) Bảo hiểm tàu;
+
+h) Thời gian, điều kiện chấm dứt hợp đồng thuê tàu;
+
+i) Các nội dung liên quan khác.
+
+##### Điều 230. Nghĩa vụ của chủ tàu trong thuê tàu trần
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Chủ tàu phải mẫn cán trong việc thực hiện nghĩa vụ của mình để giao tàu đủ khả năng đi biển và các giấy tờ của tàu cho người thuê tàu trần tại địa điểm và thời gian được thỏa thuận trong hợp đồng thuê tàu.
+
+2. Trong thời gian cho thuê tàu trần, chủ tàu không được thế chấp tàu nếu không có sự đồng ý bằng văn bản của người thuê tàu; trường hợp chủ tàu làm trái với quy định này thì phải bồi thường thiệt hại gây ra cho người thuê tàu.
+
+3. Trường hợp tàu bị bắt giữ vì các tranh chấp liên quan đến quyền sở hữu hoặc các khoản nợ của chủ tàu, chủ tàu phải bảo đảm lợi ích của người thuê tàu không bị ảnh hưởng và phải bồi thường thiệt hại gây ra cho người thuê tàu.
+
+##### Điều 231. Nghĩa vụ của người thuê tàu trần
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Người thuê tàu có nghĩa vụ bảo dưỡng tàu và các trang thiết bị của tàu trong thời gian thuê tàu trần.
+
+2. Người thuê tàu có nghĩa vụ sửa chữa các hư hỏng của tàu trong thời gian thuê tàu và phải thông báo cho chủ tàu biết. Chủ tàu chịu trách nhiệm trả tiền sửa chữa, nếu các tổn thất phát sinh ngoài phạm vi trách nhiệm của người thuê tàu.
+
+3. Trong thời gian thuê tàu trần, người thuê tàu phải chịu chi phí bảo hiểm cho tàu với giá trị và cách thức đã được thỏa thuận trong hợp đồng thuê tàu.
+
+4. Trong thời gian thuê tàu trần, nếu việc sử dụng, khai thác tàu của người thuê tàu gây ra thiệt hại cho chủ tàu thì người thuê tàu có nghĩa vụ khắc phục hoặc bồi thường thiệt hại đó.
+
+##### Điều 232. Nghĩa vụ trả tàu, quá thời hạn thuê tàu và chấm dứt hợp đồng thuê tàu trần
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+Nghĩa vụ trả tàu, quá thời hạn thuê tàu và chấm dứt hợp đồng thuê tàu trần được thực hiện theo quy định tại khoản 3 Điều 223, Điều 226 và Điều 228 của Bộ luật này.
+
+##### Điều 233. Thanh toán tiền thuê tàu trần
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+Người thuê tàu trần phải trả tiền thuê tàu theo thỏa thuận trong hợp đồng thuê tàu. Trường hợp tàu bị tổn thất toàn bộ hoặc mất tích, việc thanh toán tiền thuê tàu chấm dứt từ ngày tàu bị tổn thất toàn bộ hoặc từ ngày nhận được thông tin cuối cùng về tàu. Tiền thuê tàu trả trước phải được trả lại tương ứng với thời gian chưa sử dụng tàu.
+
+##### Điều 234. Thuê mua tàu
+
+_04/VBHN-VPQH · Chương IX > Mục 3_
+
+1. Khi hợp đồng thuê tàu trần có điều khoản về thuê mua tàu, quyền sở hữu tàu theo hợp đồng thuê tàu trần được chuyển cho người thuê tàu theo thỏa thuận trong hợp đồng.
+
+2. Người cho thuê mua tàu, người cho thuê tài chính tàu biển chỉ giữ bản sao Giấy chứng nhận đăng ký của tàu biển đó.
+
+### Chương X. ĐẠI LÝ TÀU BIỂN VÀ MÔI GIỚI HÀNG HẢI
+
+#### Mục 1. ĐẠI LÝ TÀU BIỂN
+
+##### Điều 235. Đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+Đại lý tàu biển là dịch vụ mà người đại lý tàu biển nhân danh chủ tàu hoặc người khai thác tàu tiến hành các dịch vụ liên quan đến tàu biển hoạt động tại cảng, bao gồm: việc thực hiện các thủ tục tàu biển đến, rời cảng; ký kết hợp đồng vận chuyển, hợp đồng bảo hiểm hàng hải, hợp đồng bốc dỡ hàng hóa, hợp đồng thuê tàu, hợp đồng thuê thuyền viên; ký phát vận đơn hoặc chứng từ vận chuyển tương đương; cung ứng vật tư, nhiên liệu, thực phẩm, nước sinh hoạt cho tàu biển; trình kháng nghị hàng hải; thông tin liên lạc với chủ tàu hoặc người khai thác tàu; dịch vụ liên quan đến thuyền viên; thu, chi các khoản tiền liên quan đến hoạt động khai thác tàu; giải quyết tranh chấp về hợp đồng vận chuyển hoặc về tai nạn hàng hải và dịch vụ khác liên quan đến tàu biển.
+
+##### Điều 236. Người đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+1. Người đại lý tàu biển là người được người ủy thác chỉ định làm đại diện để tiến hành dịch vụ đại lý tàu biển theo ủy thác của người ủy thác tại cảng biển.
+
+2. Người đại lý tàu biển có thể thực hiện dịch vụ đại lý tàu biển cho người thuê vận chuyển, người thuê tàu hoặc những người khác có quan hệ hợp đồng với chủ tàu hoặc người khai thác tàu, nếu được chủ tàu hoặc người khai thác tàu đồng ý.
+
+##### Điều 237. Hợp đồng đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+Hợp đồng đại lý tàu biển là hợp đồng được giao kết bằng văn bản giữa người ủy thác và người đại lý tàu biển, theo đó người ủy thác ủy thác cho người đại lý tàu biển thực hiện các dịch vụ đại lý tàu biển đối với từng chuyến tàu hoặc trong một thời hạn cụ thể.
+
+##### Điều 238. Trách nhiệm của người đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+1. Người đại lý tàu biển có trách nhiệm tiến hành các hoạt động cần thiết để bảo vệ chu đáo quyền và lợi ích hợp pháp của người ủy thác; phải chấp hành các yêu cầu và chỉ dẫn của người ủy thác; nhanh chóng thông báo cho người ủy thác về các sự kiện liên quan đến công việc được ủy thác; tính toán chính xác các khoản thu, chi liên quan đến công việc được ủy thác.
+
+2. Người đại lý tàu biển có trách nhiệm bồi thường cho người ủy thác thiệt hại do lỗi của mình gây ra.
+
+##### Điều 239. Trách nhiệm của người ủy thác
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+1. Người ủy thác có trách nhiệm hướng dẫn người đại lý tàu biển thực hiện dịch vụ đã ủy thác khi cần thiết và phải ứng trước theo yêu cầu của người đại lý tàu biển khoản tiền dự chi cho dịch vụ được ủy thác.
+
+2. Trường hợp người đại lý tàu biển có hành động vượt quá phạm vi ủy thác thì người ủy thác vẫn phải chịu trách nhiệm về hành động đó, nếu ngay sau khi nhận được thông tin này mà người ủy thác đã không thông báo cho những người liên quan biết là mình không công nhận hành động này của người đại lý tàu biển.
+
+##### Điều 240. Giá dịch vụ đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+Giá dịch vụ đại lý tàu biển do các bên thỏa thuận, trừ trường hợp pháp luật có quy định khác.
+
+##### Điều 241. Thời hiệu khởi kiện về việc thực hiện hợp đồng đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+Thời hiệu khởi kiện về việc thực hiện hợp đồng đại lý tàu biển là 02 năm kể từ ngày phát sinh tranh chấp.
+
+##### Điều 242. Điều kiện kinh doanh dịch vụ đại lý tàu biển
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+1. Doanh nghiệp kinh doanh dịch vụ đại lý tàu biển tại Việt Nam phải được thành lập theo quy định của pháp luật; trường hợp là doanh nghiệp có vốn đầu tư nước ngoài phải bảo đảm phần vốn góp theo quy định.
+
+2. Có người chuyên trách thực hiện khai thác dịch vụ đại lý tàu biển và người chuyên trách công tác pháp chế.
+
+3. Nhân viên đại lý tàu biển phải là công dân Việt Nam và có chứng chỉ chuyên môn về đại lý tàu biển.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 243. Đại lý tàu biển đối với tàu công vụ, tàu cá, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài đến Việt Nam
+
+_04/VBHN-VPQH · Chương X > Mục 1_
+
+Các quy định về đại lý tàu biển tại Mục này được áp dụng đối với tàu công vụ, tàu cá, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài đến Việt Nam.
+
+#### Mục 2. MÔI GIỚI HÀNG HẢI
+
+##### Điều 244. Môi giới hàng hải và người môi giới hàng hải
+
+_04/VBHN-VPQH · Chương X > Mục 2_
+
+1. Môi giới hàng hải là dịch vụ làm trung gian cho các bên liên quan trong việc giao dịch, đàm phán, ký kết hợp đồng vận chuyển, hợp đồng bảo hiểm hàng hải, hợp đồng thuê tàu, hợp đồng mua bán tàu biển, hợp đồng lai dắt tàu biển, hợp đồng thuê thuyền viên và các hợp đồng khác liên quan đến hoạt động hàng hải theo hợp đồng môi giới hàng hải.
+
+2. Người môi giới hàng hải là người thực hiện dịch vụ môi giới hàng hải.
+
+##### Điều 245. Quyền và nghĩa vụ của người môi giới hàng hải
+
+_04/VBHN-VPQH · Chương X > Mục 2_
+
+1. Có quyền phục vụ các bên tham gia hợp đồng với điều kiện phải thông báo cho tất cả các bên biết việc đó và có nghĩa vụ quan tâm thích đáng đến quyền và lợi ích hợp pháp của các bên liên quan.
+
+2. Được hưởng hoa hồng môi giới khi hợp đồng được ký kết do hoạt động trung gian của mình. Người môi giới và người được môi giới thỏa thuận về hoa hồng môi giới; nếu không có thỏa thuận trước thì hoa hồng môi giới được xác định trên cơ sở tập quán địa phương.
+
+3. Có nghĩa vụ thực hiện công việc môi giới một cách trung thực.
+
+4. Chịu trách nhiệm về tư cách pháp lý của các bên được môi giới trong thời gian môi giới.
+
+5. Trách nhiệm của người môi giới hàng hải chấm dứt khi hợp đồng giữa các bên được giao kết, trừ trường hợp có thỏa thuận khác.
+
+##### Điều 246. Thời hiệu khởi kiện về việc thực hiện hợp đồng môi giới hàng hải
+
+_04/VBHN-VPQH · Chương X > Mục 2_
+
+Thời hiệu khởi kiện về việc thực hiện hợp đồng môi giới hàng hải là 02 năm kể từ ngày phát sinh tranh chấp.
+
+### Chương XI. HOA TIÊU HÀNG HẢI
+
+##### Điều 247. Chế độ hoa tiêu hàng hải tại Việt Nam
+
+_04/VBHN-VPQH · Chương XI_
+
+1. Việc sử dụng hoa tiêu hàng hải tại Việt Nam nhằm bảo đảm an toàn hàng hải, an ninh hàng hải và phòng ngừa ô nhiễm môi trường; góp phần bảo vệ chủ quyền, thực hiện quyền chủ quyền và quyền tài phán của quốc gia.
+
+2. Tàu thuyền Việt Nam và tàu thuyền nước ngoài khi hoạt động trong vùng hoa tiêu hàng hải bắt buộc của Việt Nam phải sử dụng hoa tiêu hàng hải Việt Nam dẫn tàu và trả chi phí dịch vụ hoa tiêu.
+
+3. Các trường hợp không bắt buộc phải sử dụng dịch vụ hoa tiêu hàng hải:
+
+a) Vùng hoa tiêu hàng hải không bắt buộc;
+
+b) Tàu thuyền Việt Nam chở hành khách, chở dầu, khí hóa lỏng, xô hóa chất dưới 1.000 GT; các loại tàu thuyền khác của Việt Nam dưới 2.000 GT;
+
+c) Tàu thuyền nước ngoài dưới 100 GT;
+
+d) Tàu thuyền có thuyền trưởng là công dân Việt Nam đã được cấp giấy chứng nhận chuyên môn hoa tiêu hàng hải, giấy chứng nhận vùng hoạt động hoa tiêu hàng hải phù hợp với loại tàu thuyền và vùng hoa tiêu hàng hải bắt buộc mà tàu thuyền hoạt động được phép tự dẫn tàu.
+
+4. Thuyền trưởng của tàu thuyền quy định tại khoản 3 Điều này có thể yêu cầu hoa tiêu dẫn tàu nếu thấy cần thiết.
+
+##### Điều 248. Tổ chức hoa tiêu hàng hải
+
+_04/VBHN-VPQH · Chương XI_
+
+Tổ chức hoa tiêu hàng hải là doanh nghiệp cung cấp dịch vụ dẫn tàu thuyền đến, rời cảng biển, hoạt động trong vùng hoa tiêu hàng hải bắt buộc của Việt Nam.
+
+##### Điều 249. Địa vị pháp lý của hoa tiêu hàng hải
+
+_04/VBHN-VPQH · Chương XI_
+
+1. Hoa tiêu hàng hải là người cố vấn cho thuyền trưởng điều khiển tàu phù hợp với điều kiện hàng hải ở khu vực dẫn tàu của hoa tiêu hàng hải. Việc sử dụng hoa tiêu hàng hải không miễn trách nhiệm chỉ huy tàu của thuyền trưởng.
+
+2. Trong thời gian dẫn tàu, hoa tiêu hàng hải thuộc quyền chỉ huy của thuyền trưởng tàu được dẫn.
+
+3. Thuyền trưởng có quyền lựa chọn hoa tiêu hàng hải hoặc đình chỉ hoạt động của hoa tiêu hàng hải và yêu cầu thay thế hoa tiêu hàng hải khác.
+
+##### Điều 250. Điều kiện hành nghề của hoa tiêu hàng hải
+
+_04/VBHN-VPQH · Chương XI_
+
+1. Là công dân Việt Nam.
+
+2. Đủ tiêu chuẩn sức khỏe.
+
+3. Có chứng chỉ chuyên môn hoa tiêu hàng hải.
+
+4. Chỉ được phép dẫn tàu trong vùng hoa tiêu hàng hải phù hợp với giấy chứng nhận vùng hoa tiêu hàng hải được cấp.
+
+5. Chịu sự quản lý của một tổ chức hoa tiêu hàng hải.
+
+##### Điều 251. Quyền và nghĩa vụ của hoa tiêu hàng hải khi dẫn tàu
+
+_04/VBHN-VPQH · Chương XI_
+
+1. Hoa tiêu hàng hải có quyền từ chối dẫn tàu, đồng thời phải thông báo ngay cho Cảng vụ hàng hải và tổ chức hoa tiêu hàng hải khi thuyền trưởng cố ý không thực hiện chỉ dẫn hoặc khuyến cáo hợp lý của mình.
+
+2. Hoa tiêu hàng hải có nghĩa vụ thường xuyên chỉ dẫn cho thuyền trưởng biết về điều kiện hàng hải ở khu vực dẫn tàu; khuyến cáo thuyền trưởng về các hành động không phù hợp với quy định bảo đảm an toàn hàng hải và quy định khác của pháp luật có liên quan.
+
+3. Hoa tiêu hàng hải có nghĩa vụ thông báo cho Cảng vụ hàng hải về tình hình dẫn tàu và những thay đổi có tính chất nguy hiểm về hàng hải mà mình phát hiện được trong khi dẫn tàu.
+
+4. Hoa tiêu hàng hải phải thực hiện mẫn cán nghĩa vụ của mình. Việc dẫn tàu của hoa tiêu hàng hải kết thúc sau khi tàu đã thả neo, cập cầu cảng, đến vị trí thỏa thuận an toàn hoặc khi có hoa tiêu hàng hải khác thay thế. Hoa tiêu hàng hải không được phép rời tàu, nếu không có sự đồng ý của thuyền trưởng.
+
+##### Điều 252. Nghĩa vụ của thuyền trưởng và chủ tàu khi sử dụng hoa tiêu hàng hải
+
+_04/VBHN-VPQH · Chương XI_
+
+1. Thuyền trưởng có nghĩa vụ thông báo chính xác cho hoa tiêu hàng hải tính năng và đặc điểm riêng của tàu; bảo đảm an toàn cho hoa tiêu hàng hải khi lên và rời tàu; cung cấp cho hoa tiêu hàng hải các tiện nghi làm việc, phục vụ sinh hoạt trong suốt thời gian hoa tiêu hàng hải ở trên tàu.
+
+2. Trường hợp xảy ra tổn thất do lỗi dẫn tàu của hoa tiêu hàng hải thì chủ tàu phải chịu trách nhiệm bồi thường tổn thất đó như đối với tổn thất xảy ra do lỗi của thuyền viên.
+
+3. Trường hợp vì lý do bảo đảm an toàn, hoa tiêu hàng hải không thể rời tàu sau khi kết thúc nhiệm vụ thì thuyền trưởng phải ghé vào cảng gần nhất để hoa tiêu hàng hải rời tàu. Chủ tàu hoặc người khai thác tàu có trách nhiệm thu xếp đưa hoa tiêu hàng hải trở về nơi đã tiếp nhận và thanh toán chi phí liên quan.
+
+##### Điều 253. Trách nhiệm của hoa tiêu hàng hải khi xảy ra tổn thất do lỗi dẫn tàu
+
+_04/VBHN-VPQH · Chương XI_
+
+Hoa tiêu hàng hải chỉ chịu trách nhiệm hành chính, hình sự theo quy định của pháp luật mà không phải chịu trách nhiệm dân sự trong trường hợp xảy ra tổn thất do lỗi dẫn tàu của hoa tiêu.
+
+##### Điều 254. Quy định chi tiết về hoa tiêu hàng hải
+
+_04/VBHN-VPQH · Chương XI_
+
+Bộ trưởng Bộ Giao thông vận tải quy định vùng hoa tiêu hàng hải bắt buộc; tiêu chuẩn đào tạo hoa tiêu hàng hải; cấp, thu hồi chứng chỉ chuyên môn hoa tiêu hàng hải và giấy chứng nhận vùng hoạt động hoa tiêu hàng hải.
+
+##### Điều 255. Hoa tiêu đối với tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài
+
+_04/VBHN-VPQH · Chương XI_
+
+Các quy định của Chương này được áp dụng đối với tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, thủy phi cơ và tàu quân sự nước ngoài đến Việt Nam.
+
+### Chương XII. LAI DẮT TÀU BIỂN
+
+##### Điều 256. Lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Lai dắt tàu biển là việc lai, kéo, đẩy hoặc túc trực bên cạnh tàu biển, các phương tiện nổi khác trên biển và trong vùng nước cảng biển bằng tàu lai.
+
+2. Lai dắt tàu biển bao gồm lai dắt trên biển và lai dắt hỗ trợ trong vùng nước cảng biển.
+
+##### Điều 257. Điều kiện kinh doanh dịch vụ lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Doanh nghiệp kinh doanh dịch vụ lai dắt tàu biển tại Việt Nam phải được thành lập theo quy định của pháp luật; trường hợp là doanh nghiệp có vốn đầu tư nước ngoài phải bảo đảm phần vốn góp theo quy định.
+
+2. Có người chuyên trách thực hiện khai thác dịch vụ lai dắt tàu biển và người chuyên trách công tác pháp chế.
+
+3. Có số lượng tàu lai dắt theo quy định. Tàu lai dắt phải là tàu thuyền Việt Nam.
+
+4. Chính phủ quy định chi tiết Điều này và việc lai dắt tại Việt Nam của tàu không thuộc quy định tại khoản 1 Điều này.
+
+##### Điều 258. Hợp đồng lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Hợp đồng lai dắt tàu biển là hợp đồng được giao kết bằng văn bản giữa chủ tàu lai và bên thuê lai dắt, trừ trường hợp lai dắt hỗ trợ trong vùng nước cảng biển.
+
+2. Giá dịch vụ lai dắt tàu biển do các bên thỏa thuận, trừ trường hợp pháp luật có quy định khác.
+
+##### Điều 259. Quyền chỉ huy lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Tàu lai và tàu biển hoặc các phương tiện được lai dắt khác hợp thành đoàn tàu lai dắt. Đoàn tàu lai dắt được hình thành kể từ khi tàu lai và các thành viên khác của đoàn tàu lai dắt đã sẵn sàng thực hiện các tác nghiệp cần thiết theo lệnh của người chỉ huy đoàn tàu lai dắt và được giải tán khi tác nghiệp cuối cùng được thực hiện xong, các thành viên của đoàn tàu lai dắt đã rời xa nhau một khoảng cách an toàn.
+
+2. Các bên tham gia hợp đồng lai dắt tàu biển thỏa thuận về người có quyền chỉ huy đoàn tàu lai dắt; nếu không có thỏa thuận thì xác định theo tập quán địa phương.
+
+3. Quyền chỉ huy lai dắt hỗ trợ trong vùng nước cảng biển thuộc thuyền trưởng tàu được lai. Trong trường hợp tàu được lai dắt không có thuyền trưởng hoặc đại phó thì quyền chỉ huy do người được Giám đốc Cảng vụ hàng hải chỉ định.
+
+##### Điều 260. Nghĩa vụ của các bên trong hợp đồng lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Chủ tàu lai có nghĩa vụ cung cấp tàu lai đúng địa điểm, thời điểm với điều kiện kỹ thuật thỏa thuận trong hợp đồng lai dắt tàu biển.
+
+2. Bên thuê lai dắt có nghĩa vụ chuẩn bị đầy đủ các điều kiện bảo đảm an toàn đối với tàu theo thỏa thuận trong hợp đồng lai dắt tàu biển.
+
+##### Điều 261. Trách nhiệm bồi thường tổn thất trong lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+1. Chủ tàu của tàu có thuyền trưởng giữ quyền chỉ huy đoàn tàu lai dắt phải chịu trách nhiệm về các tổn thất đối với tàu, người và tài sản trên tàu của các thành viên khác trong đoàn tàu lai dắt, nếu không chứng minh được rằng các tổn thất đó xảy ra ngoài phạm vi trách nhiệm của mình.
+
+2. Các tàu dưới quyền chỉ huy của thuyền trưởng tàu khác không được miễn, giảm trách nhiệm quan tâm đến sự an toàn chung của đoàn tàu lai dắt; chủ tàu chịu trách nhiệm về các tổn thất đối với tàu, người và tài sản trên tàu của các thành viên khác, nếu tàu của mình có lỗi gây ra tổn thất.
+
+3. Trong quá trình thực hiện hợp đồng lai dắt tàu biển, nếu gây thiệt hại cho bên thứ ba thì các bên của hợp đồng phải chịu trách nhiệm bồi thường theo mức độ lỗi của mỗi bên.
+
+##### Điều 262. Thời hiệu khởi kiện về việc thực hiện hợp đồng lai dắt tàu biển
+
+_04/VBHN-VPQH · Chương XII_
+
+Thời hiệu khởi kiện về việc thực hiện hợp đồng lai dắt tàu biển là 02 năm kể từ ngày phát sinh tranh chấp.
+
+##### Điều 263. Lai dắt tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, ụ nổi và thủy phi cơ
+
+_04/VBHN-VPQH · Chương XII_
+
+Các quy định của Chương này được áp dụng đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, kho chứa nổi, giàn di động, ụ nổi và thủy phi cơ.
+
+### Chương XIII. CỨU HỘ HÀNG HẢI
+
+##### Điều 264. Cứu hộ hàng hải
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Cứu hộ hàng hải là hành động cứu tàu biển hoặc các tài sản trên tàu biển thoát khỏi nguy hiểm hoặc hành động cứu trợ tàu biển đang bị nguy hiểm trên biển, trong vùng nước cảng biển, được thực hiện trên cơ sở hợp đồng cứu hộ hàng hải.
+
+2. Hợp đồng cứu hộ hàng hải là hợp đồng được giao kết giữa người cứu hộ và người được cứu hộ về việc thực hiện cứu hộ. Thuyền trưởng của tàu biển bị nạn được thay mặt chủ tàu giao kết hợp đồng cứu hộ. Thuyền trưởng hoặc chủ tàu của tàu biển bị nạn được thay mặt chủ tài sản chở trên tàu giao kết hợp đồng cứu hộ tài sản đó.
+
+3. Hợp đồng cứu hộ hàng hải được giao kết bằng hình thức do các bên thỏa thuận.
+
+4. Các bên tham gia hợp đồng cứu hộ hàng hải có quyền yêu cầu hủy bỏ hoặc thay đổi những thỏa thuận không hợp lý trong hợp đồng, nếu các thỏa thuận này được giao kết trong tình trạng nguy cấp và bị tác động bởi tình trạng đó hoặc chứng minh được là bị lừa dối, lợi dụng khi giao kết hoặc khi tiền công cứu hộ quá thấp hoặc quá cao so với thực tế được cung cấp.
+
+##### Điều 265. Nghĩa vụ của người cứu hộ, chủ tàu và thuyền trưởng
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Trong quá trình cứu hộ, người cứu hộ có nghĩa vụ sau đây:
+
+a) Tiến hành việc cứu hộ một cách mẫn cán;
+
+b) Áp dụng các biện pháp thích hợp để ngăn ngừa hoặc giảm thiệt hại cho môi trường;
+
+c) Phải yêu cầu sự hỗ trợ của những người cứu hộ khác trong trường hợp cần thiết;
+
+d) Chấp nhận hành động cứu hộ của những người cứu hộ khác khi có yêu cầu hợp lý của chủ tàu, thuyền trưởng của tàu biển hoặc chủ của tài sản đang gặp nguy hiểm. Trong trường hợp này, số tiền công của người cứu hộ đó không bị ảnh hưởng, nếu việc cứu hộ của những người cứu hộ khác là bất hợp lý.
+
+2. Chủ tàu, thuyền trưởng của tàu biển hoặc chủ của tài sản đang gặp nguy hiểm có nghĩa vụ sau đây:
+
+a) Hợp tác với người cứu hộ trong suốt quá trình thực hiện cứu hộ;
+
+b) Phải hành động mẫn cán để ngăn ngừa hoặc giảm thiệt hại cho môi trường khi đang được cứu hộ;
+
+c) Khi tàu biển hoặc các tài sản khác được cứu hộ được đưa đến địa điểm an toàn, phải giao lại tàu biển hoặc tài sản đó cho người cứu hộ, nếu người cứu hộ yêu cầu hợp lý.
+
+##### Điều 266. Quyền hưởng tiền công cứu hộ
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Mọi hành động cứu hộ hàng hải mang lại kết quả có ích đều được hưởng tiền công cứu hộ hợp lý.
+
+2. Tiền công cứu hộ bao gồm tiền trả công cứu hộ, chi phí cứu hộ, chi phí vận chuyển, bảo quản tàu biển hoặc tài sản được cứu hộ và tiền thưởng công cứu hộ.
+
+3. Tiền công cứu hộ được trả cả trong trường hợp người cứu hộ có hành động trực tiếp hoặc gián tiếp giúp người được cứu hộ bảo vệ các quyền lợi liên quan đến giá dịch vụ vận chuyển hàng hóa, hành khách, hành lý; cứu hộ tàu biển thuộc cùng một chủ tàu.
+
+4. Hành động cứu hộ trái với sự chỉ định rõ ràng và hợp lý của thuyền trưởng tàu biển được cứu thì không được trả tiền công cứu hộ.
+
+##### Điều 267. Nguyên tắc xác định tiền công cứu hộ
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Tiền công cứu hộ được thỏa thuận trong hợp đồng, nhưng phải hợp lý và không được vượt quá giá trị của tàu biển hoặc tài sản được cứu hộ.
+
+2. Trong trường hợp tiền công cứu hộ không được thỏa thuận trong hợp đồng hoặc không hợp lý thì tiền công cứu hộ được xác định trên cơ sở sau đây:
+
+a) Giá trị của tàu biển và tài sản cứu được;
+
+b) Kỹ năng và nỗ lực của người cứu hộ trong việc ngăn ngừa hoặc giảm thiểu thiệt hại ô nhiễm môi trường;
+
+c) Hiệu quả cứu hộ của người cứu hộ;
+
+d) Tính chất và mức độ nguy hiểm của tai nạn;
+
+đ) Kỹ năng và nỗ lực của người cứu hộ trong việc cứu hộ tàu biển, người và tài sản trên tàu biển;
+
+e) Thời gian, chi phí và các tổn thất liên quan của người cứu hộ;
+
+g) Rủi ro về trách nhiệm và rủi ro khác đối với người cứu hộ hoặc thiết bị cứu hộ;
+
+h) Tính kịp thời của hoạt động cứu hộ do người cứu hộ thực hiện;
+
+i) Tính sẵn sàng, năng lực của tàu và các thiết bị khác sử dụng trong việc cứu hộ;
+
+k) Tính sẵn sàng, hiệu quả và giá trị của các thiết bị cứu hộ.
+
+3. Tiền công cứu hộ có thể bị giảm hoặc không được công nhận, nếu người cứu hộ đã tự gây ra tình trạng phải cứu hộ hoặc có hành động trộm cắp, lừa đảo, gian lận khi thực hiện hợp đồng cứu hộ.
+
+##### Điều 268. Tiền công đặc biệt trong cứu hộ hàng hải
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Trường hợp người cứu hộ đã thực hiện hoạt động cứu hộ liên quan đến tàu biển hoặc hàng hóa trên tàu biển đe dọa gây thiệt hại cho môi trường mà không được hưởng số tiền công xác định theo khoản 1 và khoản 2 Điều 267 của Bộ luật này thì người cứu hộ có quyền được hưởng một khoản tiền công đặc biệt từ chủ tàu.
+
+2. Khoản tiền công đặc biệt quy định tại khoản 1 Điều này mà chủ tàu trả cho người cứu hộ không quá 30% chi phí phát sinh của người cứu hộ. Trường hợp có khiếu kiện, nếu thấy hợp lý và căn cứ vào các quy định tại khoản 2 Điều 267 của Bộ luật này thì Tòa án hoặc Trọng tài có thể quyết định tăng thêm mức tiền công đặc biệt, nhưng không quá 100% chi phí phát sinh của người cứu hộ.
+
+3. Chi phí phát sinh của người cứu hộ quy định tại khoản 1 và khoản 2 Điều này là các chi phí hợp lý mà người cứu hộ trực tiếp chi trả và các chi phí hợp lý khác phát sinh từ thực tế sử dụng thiết bị, nhân viên cứu hộ trong hoạt động cứu hộ. Khi xác định chi phí phát sinh của người cứu hộ phải căn cứ quy định tại các điểm h, i và k khoản 2 Điều 267 của Bộ luật này.
+
+4. Trong mọi trường hợp, toàn bộ khoản tiền công đặc biệt quy định tại Điều này chỉ được trả khi khoản tiền đó lớn hơn khoản tiền công cứu hộ mà người cứu hộ có thể được hưởng theo quy định tại Điều 267 của Bộ luật này và là phần chênh lệch giữa khoản tiền công đặc biệt và tiền công cứu hộ.
+
+5. Trường hợp do cẩu thả của người cứu hộ mà không ngăn ngừa hoặc giảm thiểu được thiệt hại ô nhiễm môi trường thì người cứu hộ có thể bị mất một phần hoặc toàn bộ quyền hưởng khoản tiền công đặc biệt đó.
+
+6. Các quy định tại Điều này không ảnh hưởng đến quyền truy đòi của chủ tàu đối với các bên được cứu hộ.
+
+##### Điều 269. Nguyên tắc xác định giá trị của tàu biển hoặc tài sản cứu được
+
+_04/VBHN-VPQH · Chương XIII_
+
+Giá trị của tàu biển hoặc tài sản cứu được là giá trị thực tế tính tại nơi để tàu biển, tài sản sau khi được cứu hộ hoặc tiền bán, định giá tài sản, sau khi đã trừ chi phí gửi, bảo quản, tổ chức bán đấu giá và chi phí liên quan khác.
+
+##### Điều 270. Tiền thưởng cứu người trong tiền công cứu hộ
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Người được cứu tính mạng không có nghĩa vụ trả bất cứ khoản tiền nào cho người đã cứu mình.
+
+2. Người cứu tính mạng được hưởng một khoản tiền thưởng hợp lý trong tiền công cứu hộ hoặc tiền công đặc biệt, nếu hành động đó liên quan đến cùng một tai nạn làm phát sinh hành động cứu hộ tài sản.
+
+##### Điều 271. Tiền thưởng công cứu hộ trong các trường hợp khác
+
+_04/VBHN-VPQH · Chương XIII_
+
+Người đang thực hiện nhiệm vụ hoa tiêu hàng hải hoặc lai dắt tàu biển được hưởng tiền thưởng công cứu hộ, nếu có sự giúp đỡ đặc biệt ngoài phạm vi trách nhiệm theo hợp đồng để cứu hộ tàu biển mà mình đang phục vụ.
+
+##### Điều 272. Phân chia tiền công cứu hộ hàng hải
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Tiền công cứu hộ được chia đều giữa chủ tàu và thuyền bộ của tàu cứu hộ, sau khi trừ chi phí, tổn thất của tàu và chi phí, tổn thất của chủ tàu hoặc của thuyền bộ liên quan đến hành động cứu hộ.
+
+Nguyên tắc này không áp dụng đối với tàu cứu hộ chuyên dùng.
+
+2. Trong trường hợp có nhiều tàu cùng tham gia cứu hộ thì việc phân chia tiền công cứu hộ thực hiện theo quy định tại khoản 2 Điều 267 của Bộ luật này.
+
+3. Bộ trưởng Bộ Giao thông vận tải quy định cách thức phân chia tiền công cứu hộ của thuyền bộ tàu biển Việt Nam.
+
+##### Điều 273. Quyền giữ tàu biển hoặc tài sản cứu được
+
+_04/VBHN-VPQH · Chương XIII_
+
+1. Tàu biển hoặc tài sản cứu được có thể bị giữ để bảo đảm việc thanh toán tiền công cứu hộ và các chi phí khác liên quan đến việc định giá, tổ chức bán đấu giá.
+
+2. Người cứu hộ không được thực hiện quyền giữ tàu biển hoặc tài sản cứu được, khi đã được chủ tàu hoặc chủ tài sản đó bảo đảm thỏa đáng đối với khiếu kiện đòi thanh toán tiền công cứu hộ, bao gồm cả lợi nhuận và các chi phí liên quan.
+
+##### Điều 274. Thời hiệu khởi kiện về việc thực hiện hợp đồng cứu hộ hàng hải
+
+_04/VBHN-VPQH · Chương XIII_
+
+Thời hiệu khởi kiện về việc thực hiện hợp đồng cứu hộ hàng hải là 02 năm kể từ ngày kết thúc hành động cứu hộ.
+
+##### Điều 275. Cứu hộ hàng hải đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động
+
+_04/VBHN-VPQH · Chương XIII_
+
+Các quy định của Chương này được áp dụng đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động.
+
+### Chương XIV. TRỤC VỚT TÀI SẢN CHÌM ĐẮM
+
+##### Điều 276. Tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Tài sản chìm đắm là tàu thuyền, hàng hóa hoặc vật thể khác chìm đắm hoặc trôi nổi trong vùng nước cảng biển, vùng biển Việt Nam hoặc dạt vào bờ biển Việt Nam.
+
+2. Tài sản chìm đắm gây nguy hiểm là tài sản chìm đắm làm cản trở hoặc gây nguy hiểm cho hoạt động hàng hải, đe dọa tính mạng và sức khỏe con người, ảnh hưởng tới tài nguyên, gây ô nhiễm môi trường.
+
+##### Điều 277. Nghĩa vụ của chủ sở hữu tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Chủ sở hữu tài sản chìm đắm có nghĩa vụ trục vớt tài sản chìm đắm và chịu mọi chi phí liên quan đến việc trục vớt, trừ trường hợp quy định tại khoản 2 Điều này. Trường hợp chủ tài sản chìm đắm không thực hiện việc trục vớt hoặc trục vớt không đúng thời hạn yêu cầu thì cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này quyết định việc trục vớt tài sản đó.
+
+2. Trường hợp tài sản chìm đắm là tàu thuyền, hàng hóa hoặc vật thể khác từ tàu thuyền thì chủ tàu có nghĩa vụ trục vớt tài sản chìm đắm và chịu chi phí liên quan. Người quản lý tàu, người khai thác tàu chịu trách nhiệm liên đới trong việc trục vớt tài sản chìm đắm và thanh toán chi phí liên quan đến việc trục vớt tài sản.
+
+3. Trường hợp tài sản chìm đắm gây ô nhiễm môi trường, chủ tài sản chìm đắm phải áp dụng mọi biện pháp phòng ngừa, hạn chế thiệt hại xảy ra và bồi thường thiệt hại ô nhiễm môi trường theo quy định của pháp luật.
+
+##### Điều 278. Thời hạn thông báo và trục vớt tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+Trừ trường hợp quy định tại Điều 279 của Bộ luật này, thời hạn thông báo và trục vớt tài sản chìm đắm được quy định như sau:
+
+1. Trong thời hạn 30 ngày kể từ ngày tài sản bị chìm đắm, chủ sở hữu tài sản chìm đắm phải thông báo cho cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này về việc trục vớt và dự kiến thời hạn kết thúc trục vớt;
+
+2. Trong thời hạn 30 ngày kể từ ngày nhận được thông báo trên, căn cứ vào tình hình thực tế, cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này quyết định thời hạn dự kiến kết thúc hoạt động trục vớt hoặc quy định cụ thể thời hạn chủ sở hữu tài sản phải kết thúc hoạt động trục vớt.
+
+##### Điều 279. Trục vớt tài sản chìm đắm gây nguy hiểm
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Chủ sở hữu tài sản chìm đắm gây nguy hiểm có nghĩa vụ thông báo ngay cho Giám đốc Cảng vụ hàng hải nơi gần nhất biết sự cố xảy ra và phải tiến hành trục vớt tài sản đó trong thời hạn theo quy định của Chính phủ. Trong trường hợp chủ sở hữu tài sản không trục vớt hoặc không có khả năng bảo đảm trục vớt tài sản đúng thời hạn thì cơ quan có thẩm quyền tổ chức trục vớt và quyết định thời hạn chủ sở hữu tài sản phải thanh toán các chi phí liên quan.
+
+Chủ sở hữu tài sản phải bồi thường các tổn thất liên quan và bị xử phạt theo quy định của pháp luật, ngay cả khi bị mất quyền sở hữu đối với tài sản bị chìm đắm quy định tại khoản 1 Điều 281 của Bộ luật này.
+
+2. Sau 30 ngày kể từ ngày nhận thông báo về việc tài sản đã được trục vớt, nếu chủ sở hữu tài sản không yêu cầu nhận lại tài sản hoặc không thanh toán các chi phí liên quan trong thời hạn quy định thì cơ quan nhà nước có thẩm quyền quyết định bán đấu giá tài sản. Trường hợp tài sản chìm đắm gây nguy hiểm thuộc loại tài sản mau hỏng hoặc chi phí cho việc bảo quản lớn hơn so với giá trị của tài sản đó thì cơ quan nhà nước có thẩm quyền quyết định việc bán đấu giá tài sản ngay sau khi trục vớt. Việc tổ chức bán đấu giá được thực hiện theo quy định của pháp luật.
+
+3. Sau khi thanh toán các chi phí trục vớt, bảo quản, bán đấu giá và chi phí hợp lý khác có liên quan đến tài sản quy định tại khoản 2 Điều này, nếu còn tiền bán đấu giá thì phải được gửi vào ngân hàng và thông báo cho chủ sở hữu tài sản biết; sau 180 ngày kể từ ngày thông báo, nếu chủ sở hữu tài sản không nhận số tiền còn lại thì số tiền này cùng với tiền lãi được sung vào công quỹ nhà nước, trừ trường hợp chủ sở hữu đã mất quyền sở hữu đối với tài sản chìm đắm theo quy định tại Điều 281 của Bộ luật này.
+
+4. Trường hợp số tiền bán đấu giá tài sản chìm đắm theo quy định tại khoản 3 Điều này không đủ để bù đắp chi phí thì chủ sở hữu tài sản chìm đắm phải hoàn trả đủ số tiền còn thiếu trong thời hạn do cơ quan quyết định trục vớt tài sản chìm đắm đó xác định; nếu chủ sở hữu tài sản chìm đắm không có khả năng chi trả hoặc không xác định được chủ sở hữu tài sản chìm đắm thì số tiền còn thiếu được lấy từ ngân sách nhà nước.
+
+##### Điều 280. Quyền ưu tiên trục vớt tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+Tổ chức, cá nhân Việt Nam được quyền ưu tiên trong việc giao kết hợp đồng trục vớt tài sản chìm đắm tại nội thủy, lãnh hải Việt Nam.
+
+##### Điều 281. Mất quyền sở hữu đối với tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Chủ sở hữu tài sản mất quyền sở hữu đối với tài sản chìm đắm trong trường hợp không thông báo hoặc không trục vớt tài sản trong thời hạn quy định tại Điều 278 và Điều 279 của Bộ luật này và tài sản chìm đắm đó đương nhiên trở thành tài sản của Nhà nước Việt Nam.
+
+2. Trong trường hợp quy định tại khoản 1 Điều này, cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này quyết định việc xử lý tài sản chìm đắm.
+
+3. Chủ sở hữu tài sản chìm đắm gây nguy hiểm bị mất quyền sở hữu quy định tại khoản 1 Điều này vẫn phải chịu trách nhiệm bồi thường thiệt hại và bị xử phạt theo quy định của pháp luật.
+
+##### Điều 282. Xử lý tài sản chìm đắm ngẫu nhiên trục vớt được
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Trường hợp ngẫu nhiên trục vớt được tài sản trong nội thuỷ, lãnh hải Việt Nam hoặc khi đưa tài sản ngẫu nhiên trục vớt được vào nội thuỷ, lãnh hải Việt Nam, người trục vớt phải thông báo ngay cho cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này về thời điểm, địa điểm và các sự kiện liên quan khác; bảo vệ tài sản đó đến khi giao lại cho chủ sở hữu tài sản hoặc cơ quan nhà nước có thẩm quyền và thông báo cho chủ sở hữu tài sản biết, nếu có điều kiện.
+
+2. Trường hợp tài sản trục vớt quy định tại khoản 1 Điều này thuộc loại mau hỏng hoặc khi chi phí cho việc bảo quản tài sản là quá lớn thì người trục vớt có quyền xử lý tài sản theo quy định tại khoản 2 và khoản 3 Điều 279 của Bộ luật này.
+
+3. Trong thời hạn 15 ngày kể từ ngày thông báo mà chủ sở hữu tài sản không yêu cầu nhận lại tài sản hoặc không thanh toán các khoản nợ thì người trục vớt có nghĩa vụ giao nộp tài sản đó cho cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này.
+
+4. Trong thời hạn 60 ngày kể từ ngày thông báo mà chủ tài sản quy định tại khoản 3 Điều này không có hành động gì để bảo vệ quyền lợi của mình thì cơ quan nhà nước có thẩm quyền quy định tại Điều 284 của Bộ luật này có quyền xử lý tài sản theo quy định tại khoản 2 và khoản 3 Điều 279 của Bộ luật này.
+
+5. Trường hợp quy định tại khoản 1 Điều này, người trục vớt được hưởng tiền công trục vớt và nhận lại chi phí liên quan khác theo các nguyên tắc tương tự về tiền công cứu hộ hàng hải.
+
+6. Trường hợp không xác định được chủ sở hữu tài sản chìm đắm thì xử lý theo quy định của pháp luật.
+
+##### Điều 283. Xử lý tài sản trôi nổi trên biển, dạt vào bờ biển
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Việc xử lý tài sản trôi nổi trên biển, dạt vào bờ biển được áp dụng theo quy định tại các khoản 1, 2, 3, 4 và 6 Điều 282 của Bộ luật này.
+
+2. Người tìm thấy, cứu hoặc tham gia cứu được tài sản của người khác đang trôi nổi trên biển được hưởng tiền công theo nguyên tắc tương tự về tiền công cứu hộ hàng hải, nếu đã thông báo cho chủ sở hữu tài sản biết chậm nhất là khi giao tài sản về yêu cầu của mình.
+
+3. Người tìm thấy, bảo quản tài sản dạt vào bờ biển được hưởng một khoản tiền thưởng và bồi hoàn chi phí bảo quản không quá 30% giá thị trường của tài sản đó, nếu đã thông báo cho chủ sở hữu tài sản biết chậm nhất là khi giao tài sản về yêu cầu của mình.
+
+##### Điều 284. Thẩm quyền xử lý tài sản chìm đắm
+
+_04/VBHN-VPQH · Chương XIV_
+
+1. Bộ Giao thông vận tải chủ trì tổ chức xử lý tài sản chìm đắm gây nguy hiểm.
+
+2. Bộ Văn hóa, Thể thao và Du lịch chủ trì tổ chức xử lý tài sản chìm đắm là di sản văn hóa.
+
+3. Bộ Quốc phòng chủ trì tổ chức xử lý tài sản chìm đắm liên quan đến quốc phòng và tài sản chìm đắm trong khu vực quân sự.
+
+4. Bộ Công an chủ trì tổ chức xử lý tài sản chìm đắm liên quan đến an ninh quốc gia.
+
+5. Ủy ban nhân dân cấp tỉnh chủ trì tổ chức xử lý tài sản chìm đắm không thuộc tài sản quy định tại các khoản 1, 2, 3 và 4 Điều này.
+
+6. Chính phủ quy định chi tiết việc xử lý tài sản chìm đắm.
+
+### Chương XV. TAI NẠN ĐÂM VA
+
+##### Điều 285. Tai nạn đâm va
+
+_04/VBHN-VPQH · Chương XV_
+
+Tai nạn đâm va là tai nạn xảy ra do đâm va giữa tàu biển với tàu biển, tàu biển với phương tiện thủy nội địa, tàu biển với thủy phi cơ hoặc giữa các phương tiện khác trên biển, trong vùng nước cảng biển.
+
+##### Điều 286. Nghĩa vụ của thuyền trưởng khi xảy ra tai nạn đâm va
+
+_04/VBHN-VPQH · Chương XV_
+
+1. Khi xảy ra tai nạn đâm va, thuyền trưởng của tàu liên quan đến tai nạn đâm va có nghĩa vụ tiến hành cứu người, tàu và tài sản trên tàu khác, nếu hành động đó không gây ra sự nguy hiểm đặc biệt cho người, tàu và tài sản trên tàu của mình.
+
+2. Ngay sau khi đâm va, thuyền trưởng các tàu liên quan đến tai nạn đâm va có nghĩa vụ trao đổi cho nhau biết tên tàu, hô hiệu, nơi đăng ký, cảng rời cuối cùng và cảng định đến.
+
+3. Chủ tàu không chịu trách nhiệm về việc thuyền trưởng không thực hiện nghĩa vụ quy định tại khoản 1 và khoản 2 Điều này.
+
+##### Điều 287. Nguyên tắc xác định lỗi và bồi thường tổn thất trong tai nạn đâm va
+
+_04/VBHN-VPQH · Chương XV_
+
+1. Tàu có lỗi gây ra tai nạn đâm va là tàu gây ra sự đâm va do có hành động hoặc sự sơ suất trong việc trang bị, điều khiển, quản lý tàu; trong việc chấp hành quy tắc phòng ngừa đâm va trên biển và quy định bảo đảm an toàn hàng hải; do không thực hiện những tập quán nghề nghiệp cần thiết.
+
+2. Tàu có lỗi gây ra tai nạn đâm va phải bồi thường tổn thất về tàu, người và tài sản liên quan đến tai nạn đâm va đó. Trường hợp có hai hoặc nhiều tàu cùng có lỗi trong một tai nạn đâm va thì trách nhiệm bồi thường được phân bổ tùy theo mức độ lỗi của mỗi bên; nếu mức độ lỗi bằng nhau hoặc khi không xác định cụ thể mức độ lỗi của mỗi bên thì trách nhiệm bồi thường được phân bổ đều cho tất cả các bên.
+
+3. Khi chưa xác định được lỗi một cách rõ ràng thì không tàu nào bị coi là đã có lỗi gây ra tai nạn đâm va.
+
+4. Trong trường hợp bồi thường tính mạng, thương tích hoặc tổn hại khác về sức khỏe con người, các tàu có lỗi phải chịu trách nhiệm liên đới. Tàu đã bồi thường vượt quá trách nhiệm của mình có quyền đòi các tàu liên quan hoàn trả số tiền quá mức đó.
+
+5. Tàu quân sự chỉ được miễn trách nhiệm bồi thường nếu có lỗi gây ra tai nạn đâm va khi đang làm nhiệm vụ ở vùng diễn tập quân sự và vùng cấm hoạt động hàng hải đã được công bố, nhưng thuyền trưởng vẫn phải thực hiện nghĩa vụ quy định tại khoản 1 và khoản 2 Điều 286 của Bộ luật này nếu điều kiện thực tế cho phép.
+
+6. Trên cơ sở quy định tại các khoản 1, 2, 3, 4 và 5 Điều này, các bên liên quan đến tai nạn đâm va được quyền tự thỏa thuận để xác định mức độ lỗi và trách nhiệm bồi thường tổn thất xảy ra đối với tai nạn đâm va đó; nếu không thỏa thuận được thì có quyền khởi kiện tại Trọng tài hoặc Tòa án có thẩm quyền.
+
+##### Điều 288. Đâm va do bất khả kháng, ngẫu nhiên, không xác định được lỗi
+
+_04/VBHN-VPQH · Chương XV_
+
+Trường hợp tai nạn đâm va xảy ra do các nguyên nhân bất khả kháng, ngẫu nhiên hoặc khi không xác định được tàu có lỗi thì thiệt hại của tàu nào tàu đó chịu, kể cả trường hợp tàu đang được neo, buộc hoặc cập mạn một tàu khác thì xảy ra đâm va.
+
+##### Điều 289. Đâm va không trực tiếp
+
+_04/VBHN-VPQH · Chương XV_
+
+Các quy định của Chương này được áp dụng khi tàu có lỗi gây ra tổn thất cho tàu, người và tài sản trên tàu khác mà không có sự đâm va trực tiếp.
+
+##### Điều 290. Thời hiệu khởi kiện về tai nạn đâm va
+
+_04/VBHN-VPQH · Chương XV_
+
+1. Thời hiệu khởi kiện về tai nạn đâm va là 02 năm kể từ ngày xảy ra tai nạn.
+
+2. Thời hiệu khởi kiện về việc đòi hoàn trả số tiền quá mức quy định tại khoản 4 Điều 287 của Bộ luật này là 01 năm kể từ ngày trả tiền bồi thường.
+
+##### Điều 291. Tai nạn đâm va đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động
+
+_04/VBHN-VPQH · Chương XV_
+
+Các quy định của Chương này được áp dụng đối với tàu quân sự, tàu công vụ, tàu cá, phương tiện thủy nội địa, tàu ngầm, tàu lặn, thủy phi cơ, ụ nổi, kho chứa nổi và giàn di động.
+
+### Chương XVI. TỔN THẤT CHUNG
+
+##### Điều 292. Tổn thất chung
+
+_04/VBHN-VPQH · Chương XVI_
+
+1. Tổn thất chung là những hy sinh và chi phí bất thường được thực hiện một cách có ý thức và hợp lý vì sự an toàn chung nhằm cứu tàu, hàng hóa, hành lý, giá dịch vụ vận chuyển hàng hóa, hành khách thoát khỏi hiểm họa chung.
+
+2. Chỉ những mất mát, hư hỏng và chi phí là hậu quả trực tiếp của hành động gây ra tổn thất chung mới được tính vào tổn thất chung.
+
+3. Mọi mất mát, hư hỏng và chi phí liên quan đến các thiệt hại đối với môi trường hoặc là hậu quả của việc rò rỉ hoặc thải các chất gây ô nhiễm từ tài sản trên tàu trong hành trình chung trên biển không được tính vào tổn thất chung trong bất kỳ trường hợp nào.
+
+4. Tiền phạt do dỡ hàng chậm và bất kỳ tổn thất hay thiệt hại phải chịu hoặc các chi phí phải trả do chậm trễ dù trong hay sau hành trình và bất kỳ thiệt hại gián tiếp nào khác không được tính vào tổn thất chung.
+
+5. Chi phí đặc biệt vượt quá mức cần thiết chỉ được tính vào tổn thất chung trong giới hạn hợp lý đối với từng trường hợp cụ thể.
+
+##### Điều 293. Phân bổ tổn thất chung
+
+_04/VBHN-VPQH · Chương XVI_
+
+1. Tổn thất chung được phân bổ theo tỷ lệ trên cơ sở giá trị phần tổn thất trong hành động gây ra tổn thất chung và phần cứu được tại thời điểm và nơi tàu kết thúc hành trình ngay sau khi xảy ra tổn thất chung.
+
+2. Các quy định tại khoản 1 Điều này cũng được áp dụng đối với trường hợp hiểm họa phát sinh do lỗi của người cùng có lợi ích trong tổn thất chung hoặc của người thứ ba.
+
+3. Việc phân bổ tổn thất chung không loại trừ quyền của người liên quan đòi người có lỗi phải bồi thường cho mình.
+
+4. Các nguyên tắc dùng để xác định cụ thể giá trị tổn thất và giá trị phân bổ tổn thất chung do các bên thỏa thuận trong hợp đồng. Trường hợp không có thỏa thuận trong hợp đồng thì người phân bổ tổn thất chung căn cứ vào các quy định của Chương này và tập quán quốc tế để giải quyết.
+
+##### Điều 294. Phân bổ tổn thất chung cho hàng hóa bốc lậu lên tàu
+
+_04/VBHN-VPQH · Chương XVI_
+
+Tổn thất của hàng hóa bốc lậu lên tàu hoặc khai sai về chủng loại và giá trị không được tính vào tổn thất chung; nếu hàng hóa đó cũng được cứu thoát khỏi hiểm họa chung thì cũng phải chịu một giá trị phân bổ tương ứng.
+
+##### Điều 295. Tổn thất riêng
+
+_04/VBHN-VPQH · Chương XVI_
+
+Mọi tổn thất về tàu, hàng hóa, hành lý, giá dịch vụ vận chuyển hàng hóa, hành khách không được tính vào tổn thất chung theo nguyên tắc quy định tại Điều 292 của Bộ luật này được gọi là tổn thất riêng. Người bị thiệt hại không được bồi thường, nếu không chứng minh được tổn thất xảy ra do lỗi của người khác.
+
+##### Điều 296. Tuyên bố tổn thất chung và chỉ định người phân bổ tổn thất chung
+
+_04/VBHN-VPQH · Chương XVI_
+
+1. Việc xác định tổn thất chung, giá trị tổn thất và phân bổ tổn thất chung do người phân bổ tổn thất chung thực hiện theo chỉ định của chủ tàu.
+
+2. Chủ tàu là người duy nhất có quyền tuyên bố tổn thất chung và chỉ định người phân bổ tổn thất chung của mình chậm nhất là 30 ngày kể từ ngày tuyên bố tổn thất chung.
+
+##### Điều 297. Thời hiệu khởi kiện về tổn thất chung
+
+_04/VBHN-VPQH · Chương XVI_
+
+Thời hiệu khởi kiện về tổn thất chung là 02 năm kể từ ngày xảy ra tổn thất chung. Thời gian tiến hành phân bổ tổn thất chung không tính vào thời hiệu khởi kiện về tổn thất chung.
+
+### Chương XVII. GIỚI HẠN TRÁCH NHIỆM DÂN SỰ ĐỐI VỚI CÁC KHIẾU NẠI HÀNG HẢI
+
+##### Điều 298. Người được quyền giới hạn trách nhiệm dân sự
+
+_04/VBHN-VPQH · Chương XVII_
+
+1. Chủ tàu được quyền giới hạn trách nhiệm dân sự đối với các khiếu nại hàng hải quy định tại Điều 299 của Bộ luật này.
+
+2. Quyền được giới hạn trách nhiệm dân sự của chủ tàu cũng áp dụng theo nguyên tắc tương tự đối với người cứu hộ, người khai thác tàu, người thuê tàu và người quản lý tàu mà chủ tàu hoặc những người đó phải chịu trách nhiệm về hành động, sự sơ suất hoặc sai lầm của mình.
+
+3. Trong trường hợp người được bảo hiểm có quyền giới hạn trách nhiệm của mình đối với các khiếu nại hàng hải thì người bảo hiểm chịu trách nhiệm đối với các khiếu nại hàng hải đó cũng có quyền được giới hạn trách nhiệm của mình tương tự như người được bảo hiểm.
+
+4. Việc sử dụng quyền giới hạn trách nhiệm không có nghĩa là người được quyền giới hạn trách nhiệm đã thừa nhận mọi trách nhiệm về mình.
+
+5. Người được quyền giới hạn trách nhiệm dân sự theo quy định của Chương này mất quyền giới hạn trách nhiệm dân sự của mình, nếu tổn thất được chứng minh là hậu quả của việc người đó đã có lỗi trong việc gây ra tổn thất đó.
+
+##### Điều 299. Các khiếu nại hàng hải áp dụng giới hạn trách nhiệm dân sự
+
+_04/VBHN-VPQH · Chương XVII_
+
+1. Khiếu nại về chết, bị thương hoặc các tổn hại khác về sức khỏe con người; mất mát, hư hỏng đối với tài sản, kể cả hư hỏng công trình cảng, vùng neo đậu, luồng hàng hải, hệ thống trợ giúp hàng hải, đã xảy ra trên tàu biển hoặc có liên quan trực tiếp đến hoạt động của tàu biển hoặc hoạt động cứu hộ và những tổn thất là hậu quả phát sinh từ các hoạt động đó.
+
+2. Khiếu nại về tổn thất là hậu quả từ việc chậm trễ trong quá trình vận chuyển hàng hóa, hành khách và hành lý bằng đường biển.
+
+3. Khiếu nại về những tổn thất khác là hậu quả từ vi phạm quyền lợi ngoài hợp đồng đã xảy ra có liên quan trực tiếp đến hoạt động của tàu biển hoặc hoạt động cứu hộ.
+
+4. Khiếu nại về việc trục vớt, di chuyển, phá bỏ hoặc làm vô hại tàu biển bị chìm đắm, phá hủy hoặc bị bỏ lại, kể cả các tài sản hiện còn hoặc đã từng ở trên tàu.
+
+5. Khiếu nại về việc di chuyển, tiêu hủy hoặc làm cho vô hại hàng hóa vận chuyển trên tàu biển.
+
+6. Khiếu nại của người không phải là người chịu trách nhiệm dân sự về những biện pháp mà người này đã thực hiện để ngăn ngừa hoặc hạn chế các tổn thất mà người chịu trách nhiệm dân sự có quyền giới hạn trách nhiệm của mình và những tổn thất phát sinh thêm từ việc thực hiện các biện pháp đó.
+
+##### Điều 300. Các khiếu nại hàng hải không áp dụng giới hạn trách nhiệm dân sự
+
+_04/VBHN-VPQH · Chương XVII_
+
+1. Khiếu nại về tiền công cứu hộ hoặc chi phí đóng góp tổn thất chung.
+
+2. Khiếu nại về thiệt hại do ô nhiễm dầu.
+
+3. Khiếu nại về thiệt hại do ô nhiễm phóng xạ hạt nhân.
+
+4. Khiếu nại của những người làm công cho chủ tàu, cho người cứu hộ mà nhiệm vụ của họ có liên quan đến hoạt động của tàu biển hoặc đến hoạt động cứu hộ; khiếu nại của những người thừa kế của họ, những người mà họ có trách nhiệm nuôi dưỡng hoặc của người khác được quyền khiếu nại tương tự, nếu theo luật điều chỉnh hợp đồng lao động giữa chủ tàu hoặc người cứu hộ với những người này, chủ tàu hoặc người cứu hộ không được phép giới hạn trách nhiệm dân sự đối với những khiếu nại đó hay chỉ được giới hạn trách nhiệm dân sự ở mức cao hơn so với mức giới hạn quy định tại Điều 301 của Bộ luật này.
+
+##### Điều 301. Mức giới hạn trách nhiệm dân sự
+
+_04/VBHN-VPQH · Chương XVII_
+
+1. Mức giới hạn trách nhiệm dân sự đối với các khiếu nại hàng hải trong trường hợp chết, bị thương hoặc tổn hại khác về sức khỏe xảy ra cho hành khách và mất mát, hư hỏng hành lý được vận chuyển bằng đường biển áp dụng theo quy định tại Điều 209 của Bộ luật này.
+
+2. Mức giới hạn trách nhiệm dân sự đối với các khiếu nại hàng hải khác trong trường hợp chết, bị thương hoặc tổn hại khác về sức khỏe xảy ra cho những người không phải là hành khách được quy định như sau:
+
+a) 167.000 đơn vị tính toán đối với tàu biển đến 300 GT;
+
+b) 333.000 đơn vị tính toán đối với tàu biển từ trên 300 GT đến 500 GT;
+
+c) Đối với tàu biển từ trên 500 GT thì ngoài quy định tại điểm b khoản này áp dụng cho 500 GT đầu tiên, giới hạn trách nhiệm sẽ được tính thêm như sau: 500 đơn vị tính toán cho mỗi GT, từ GT thứ 501 đến GT thứ 3.000; 333 đơn vị tính toán cho mỗi GT, từ GT thứ 3.001 đến GT thứ 30.000; 250 đơn vị tính toán cho mỗi GT, từ GT thứ 30.001 đến GT thứ 70.000; 167 đơn vị tính toán cho mỗi GT, từ GT thứ 70.001 trở lên.
+
+3. Mức giới hạn trách nhiệm dân sự đối với các khiếu nại hàng hải khác được quy định như sau:
+
+a) 83.000 đơn vị tính toán đối với tàu biển không quá 300 GT;
+
+b) 167.000 đơn vị tính toán đối với tàu biển từ trên 300 GT đến 500 GT;
+
+c) Đối với tàu biển từ trên 500 GT thì ngoài quy định tại điểm b khoản này áp dụng cho 500 GT đầu tiên, giới hạn trách nhiệm sẽ được tính thêm như sau: 167 đơn vị tính toán cho mỗi GT, từ GT thứ 501 đến GT thứ 30.000; 125 đơn vị tính toán cho mỗi GT, từ GT thứ 30.001 đến GT thứ 70.000; 83 đơn vị tính toán cho mỗi GT, từ GT thứ 70.001 trở lên.
+
+4. Trường hợp tổng số tiền được tính theo khoản 2 Điều này không đủ để trả cho các khiếu nại hàng hải đó thì tổng số tiền được tính theo khoản 3 Điều này sẽ được sử dụng để trả cho những khoản tiền thiếu đối với khiếu nại hàng hải theo khoản 2 Điều này và khoản tiền thiếu này được tính theo tỷ lệ tương ứng với các khiếu nại hàng hải khác tại khoản 2 Điều này.
+
+5. Khiếu nại hàng hải quy định tại khoản 3 Điều này liên quan đến thiệt hại xảy ra đối với các công trình cảng, vùng neo đậu, luồng hàng hải, hệ thống trợ giúp hàng hải được ưu tiên giải quyết trước.
+
+6. Giới hạn trách nhiệm đối với người cứu hộ không hoạt động trên một tàu biển nào hoặc chỉ hoạt động trên chính tàu biển mà người đó đang cung cấp các dịch vụ cứu hộ hoặc liên quan đến nó được tính tương đương với một tàu 1.500 GT.
+
+7. Các giới hạn trách nhiệm quy định tại Điều này được áp dụng cho tổng giá trị các khiếu nại phát sinh trong cùng một vụ việc riêng biệt.
+
+8. Mức giới hạn trách nhiệm dân sự quy định tại Điều này được chuyển đổi thành tiền Việt Nam theo tỷ giá hối đoái do Ngân hàng Nhà nước công bố tại thời điểm thanh toán.
+
+##### Điều 302. Quỹ bảo đảm bồi thường
+
+_04/VBHN-VPQH · Chương XVII_
+
+1. Người được quyền giới hạn trách nhiệm dân sự theo quy định của Bộ luật này có thể lập Quỹ bảo đảm bồi thường để giải quyết các khiếu nại hàng hải mà mình được quyền giới hạn trách nhiệm. Quỹ bảo đảm bồi thường được lập với giá trị bằng tổng các khoản quy định tại Điều 301 của Bộ luật này cộng với lãi suất kể từ ngày xảy ra vụ việc dẫn đến khiếu nại hàng hải cho tới ngày lập Quỹ bảo đảm bồi thường.
+
+2. Quỹ bảo đảm bồi thường chỉ để giải quyết cho những người khiếu nại hàng hải theo tỷ lệ tương ứng giữa các khiếu nại hàng hải đã xác lập so với tổng giá trị Quỹ bảo đảm bồi thường.
+
+3. Quỹ bảo đảm bồi thường được lập bằng cách chủ tàu ký quỹ hoặc bằng hình thức bảo đảm tài chính khác được Tòa án đã thụ lý vụ việc chấp thuận.
+
+4. Sau khi Quỹ bảo đảm bồi thường được lập, không ai có quyền xâm phạm quyền lợi hoặc tài sản của người có trách nhiệm bồi thường. Tòa án có quyền ra lệnh giải phóng tài sản đã bị giữ của người có trách nhiệm bồi thường hoặc chấm dứt các bảo đảm tương tự mà người có trách nhiệm bồi thường đã cung cấp.
+
+5. Trường hợp trước khi Quỹ bảo đảm bồi thường được phân bổ và người có trách nhiệm bồi thường hoặc những người khác được quyền giới hạn trách nhiệm dân sự theo quy định của Bộ luật này đã thực hiện giải quyết khiếu nại hàng hải thuộc phạm vi Quỹ bảo đảm bồi thường phải chi trả thì những người này được hưởng mọi quyền lợi từ Quỹ bảo đảm bồi thường đối với khiếu nại hàng hải đã giải quyết, trong phạm vi tổng số tiền đã trả theo nguyên tắc thế quyền.
+
+6. Việc lập Quỹ bảo đảm bồi thường không có nghĩa là chủ tàu đã thừa nhận mọi trách nhiệm về mình.
+
+### Chương XVIII. HỢP ĐỒNG BẢO HIỂM HÀNG HẢI
+
+#### Mục 1. QUY ĐỊNH CHUNG
+
+##### Điều 303. Hợp đồng bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Hợp đồng bảo hiểm hàng hải là hợp đồng bảo hiểm các rủi ro hàng hải, theo đó người được bảo hiểm phải nộp phí bảo hiểm theo thỏa thuận và người bảo hiểm cam kết bồi thường cho người được bảo hiểm những tổn thất hàng hải thuộc trách nhiệm bảo hiểm theo cách thức và điều kiện đã thỏa thuận trong hợp đồng.
+
+Rủi ro hàng hải là những rủi ro xảy ra liên quan đến hành trình đường biển, bao gồm các rủi ro của biển, cháy, nổ, chiến tranh, cướp biển, trộm cắp, kê biên, quản thúc, giam giữ, ném hàng xuống biển, trưng thu, trưng dụng, trưng mua, hành vi bất hợp pháp và các rủi ro tương tự hoặc những rủi ro khác được thỏa thuận trong hợp đồng bảo hiểm.
+
+2. Hợp đồng bảo hiểm hàng hải có thể mở rộng theo những điều kiện cụ thể hoặc theo tập quán thương mại để bảo vệ quyền lợi của người được bảo hiểm đối với những tổn thất xảy ra trên đường thủy nội địa, đường bộ, đường sắt hoặc đường hàng không thuộc cùng một hành trình đường biển.
+
+3. Hợp đồng bảo hiểm hàng hải phải được giao kết bằng văn bản.
+
+##### Điều 304. Đối tượng bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Đối tượng bảo hiểm hàng hải là bất kỳ quyền lợi vật chất nào có thể quy ra tiền liên quan đến hoạt động hàng hải.
+
+2. Đối tượng bảo hiểm hàng hải bao gồm:
+
+a) Tàu biển, tàu biển đang đóng, hàng hóa hay các tài sản khác bị đe dọa bởi các rủi ro hàng hải;
+
+b) Giá dịch vụ vận chuyển hàng hóa, tiền thuê tàu, tiền thuê mua tàu, tiền lãi ước tính của hàng hóa, các khoản hoa hồng, các khoản tiền cho vay, bảo đảm tiền ứng trước, chi phí bị nguy hiểm khi tàu biển, tàu biển đang đóng, hàng hóa hay các tài sản khác bị đe dọa bởi các rủi ro hàng hải;
+
+c) Trách nhiệm dân sự phát sinh do các rủi ro hàng hải.
+
+##### Điều 305. Xác định quyền lợi có thể được bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Người có quyền lợi có thể được bảo hiểm là người có quyền lợi đối với đối tượng bảo hiểm trong hành trình đường biển.
+
+2. Người có quyền lợi trong một hành trình đường biển khi có bằng chứng chứng minh là có liên quan đến hành trình này hoặc bất kỳ đối tượng có thể bảo hiểm nào gặp rủi ro trong hành trình mà hậu quả là người đó thu được lợi nhuận khi đối tượng bảo hiểm đến cảng an toàn hoặc không thu được lợi nhuận khi đối tượng bảo hiểm bị tổn thất, hư hỏng, bị lưu giữ hoặc phát sinh trách nhiệm.
+
+3. Người được bảo hiểm phải có quyền lợi trong đối tượng bảo hiểm tại thời điểm xảy ra tổn thất và có thể không có quyền lợi trong đối tượng bảo hiểm tại thời điểm tham gia bảo hiểm. Khi đối tượng bảo hiểm được bảo hiểm theo điều kiện có tổn thất hoặc không có tổn thất thì người được bảo hiểm vẫn có thể được bồi thường mặc dù sau khi tổn thất xảy ra mới có quyền lợi bảo hiểm, trừ trường hợp người được bảo hiểm biết tổn thất đã xảy ra, còn người bảo hiểm không biết việc đó.
+
+Trường hợp người được bảo hiểm không có quyền lợi trong đối tượng bảo hiểm tại thời điểm xảy ra tổn thất thì không thể có được quyền đó bằng bất kỳ hành động hay sự lựa chọn nào sau khi người được bảo hiểm biết tổn thất đã xảy ra.
+
+4. Trường hợp người mua hàng đã mua bảo hiểm cho hàng hóa thì có quyền lợi bảo hiểm mặc dù có thể đã từ chối nhận hàng hoặc đã xử lý hàng hóa đó như đối với hàng hóa thuộc rủi ro của người bán hàng do giao hàng chậm hoặc vì những lý do khác.
+
+5. Một phần quyền lợi của tàu biển, tàu biển đang đóng, hàng hóa hay các tài sản khác là quyền lợi có thể được bảo hiểm.
+
+##### Điều 306. Tái bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Người bảo hiểm có thể tái bảo hiểm đối tượng bảo hiểm mà mình đã nhận bảo hiểm cho người khác.
+
+2. Hợp đồng tái bảo hiểm độc lập với hợp đồng bảo hiểm gốc, người bảo hiểm gốc vẫn phải chịu trách nhiệm đối với người được bảo hiểm.
+
+##### Điều 307. Đơn bảo hiểm, giấy chứng nhận bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Theo yêu cầu của người được bảo hiểm, người bảo hiểm có nghĩa vụ cấp đơn bảo hiểm hoặc giấy chứng nhận bảo hiểm cho người được bảo hiểm. Đơn bảo hiểm, giấy chứng nhận bảo hiểm là bằng chứng về việc giao kết hợp đồng bảo hiểm hàng hải.
+
+2. Đơn bảo hiểm có thể cấp theo các hình thức sau đây:
+
+a) Đơn bảo hiểm chuyến là đơn bảo hiểm cấp cho đối tượng bảo hiểm từ một địa điểm này đến một hoặc nhiều địa điểm khác;
+
+b) Đơn bảo hiểm thời hạn là đơn bảo hiểm cấp cho đối tượng bảo hiểm trong một thời gian nhất định;
+
+c) Đơn bảo hiểm định giá là đơn bảo hiểm trong đó người bảo hiểm đồng ý trước giá trị của đối tượng bảo hiểm ghi trong đơn bảo hiểm, phù hợp với giá trị được bảo hiểm và được sử dụng khi giải quyết bồi thường tổn thất toàn bộ hoặc bồi thường tổn thất bộ phận.
+
+Việc xác định tổn thất toàn bộ ước tính phải căn cứ vào giá trị ghi trong hợp đồng và quy định tại khoản 1 Điều 333 của Bộ luật này, trừ trường hợp đơn bảo hiểm có thỏa thuận khác;
+
+d) Đơn bảo hiểm không định giá là đơn bảo hiểm không ghi giá trị của đối tượng bảo hiểm, nhưng số tiền bảo hiểm phải ghi rõ trong đơn bảo hiểm.
+
+3. Đơn bảo hiểm phải có những nội dung cơ bản sau đây:
+
+a) Tên người được bảo hiểm hoặc tên người đại diện của người được bảo hiểm;
+
+b) Đối tượng bảo hiểm;
+
+c) Điều kiện bảo hiểm;
+
+d) Thời hạn bảo hiểm;
+
+đ) Số tiền bảo hiểm;
+
+e) Nơi, ngày, tháng và giờ cấp đơn;
+
+g) Chữ ký xác nhận của người bảo hiểm.
+
+4. Hình thức và nội dung cơ bản của đơn bảo hiểm được áp dụng đối với giấy chứng nhận bảo hiểm.
+
+##### Điều 308. Nghĩa vụ của người được bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Người được bảo hiểm có nghĩa vụ cung cấp cho người bảo hiểm biết tất cả thông tin mà mình biết hoặc phải biết liên quan đến việc giao kết hợp đồng bảo hiểm có thể ảnh hưởng đến việc xác định khả năng xảy ra rủi ro hoặc quyết định của người bảo hiểm về việc nhận bảo hiểm và các điều kiện bảo hiểm, trừ thông tin mà mọi người biết hoặc người bảo hiểm đã biết hoặc phải biết.
+
+2. Nghĩa vụ của người được bảo hiểm quy định tại khoản 1 Điều này được áp dụng đối với người đại diện của người được bảo hiểm.
+
+##### Điều 309. Đương nhiên chấm dứt hiệu lực hợp đồng bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+Hợp đồng bảo hiểm hàng hải đương nhiên chấm dứt hiệu lực, nếu vào thời điểm giao kết hợp đồng, rủi ro được bảo hiểm đã xảy ra hoặc không có khả năng xảy ra trong thực tế; trong trường hợp này, người bảo hiểm không phải bồi thường nhưng vẫn có quyền thu phí bảo hiểm theo hợp đồng, trừ trường hợp trước khi giao kết, người bảo hiểm đã biết về sự kiện đó.
+
+##### Điều 310. Quyền chấm dứt hợp đồng bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 1_
+
+1. Trường hợp người được bảo hiểm cố ý vi phạm nghĩa vụ quy định tại Điều 308 của Bộ luật này thì người bảo hiểm có quyền chấm dứt hợp đồng. Trường hợp người được bảo hiểm không có lỗi trong việc khai báo không chính xác hoặc không khai báo theo quy định tại Điều 308 của Bộ luật này thì người bảo hiểm không có quyền chấm dứt hợp đồng, nhưng có quyền thu thêm phí bảo hiểm ở mức hợp lý.
+
+2. Trước khi trách nhiệm bảo hiểm bắt đầu, người được bảo hiểm có thể yêu cầu chấm dứt hợp đồng bảo hiểm hàng hải, nhưng phải trả cho người bảo hiểm các chi phí hành chính và người bảo hiểm phải hoàn trả phí bảo hiểm cho người được bảo hiểm.
+
+3. Người bảo hiểm và người được bảo hiểm không được chấm dứt hợp đồng sau khi trách nhiệm bảo hiểm đã bắt đầu, trừ trường hợp có thỏa thuận khác trong hợp đồng.
+
+Trường hợp trong hợp đồng có thỏa thuận về việc hợp đồng có thể bị chấm dứt sau khi trách nhiệm bảo hiểm bắt đầu và người được bảo hiểm yêu cầu chấm dứt hợp đồng thì người bảo hiểm có quyền thu phí kể từ ngày trách nhiệm bảo hiểm bắt đầu cho đến ngày chấm dứt hợp đồng và việc hoàn phí được tính tương ứng với thời gian còn lại. Trường hợp người bảo hiểm yêu cầu chấm dứt hợp đồng thì phí bảo hiểm của thời gian còn lại được hoàn trả cho người được bảo hiểm kể từ ngày yêu cầu chấm dứt đến ngày hết hạn hợp đồng.
+
+4. Các quy định tại khoản 2 Điều này không áp dụng trong trường hợp người được bảo hiểm yêu cầu chấm dứt hợp đồng bảo hiểm hàng hóa và hợp đồng bảo hiểm chuyến đối với tàu biển sau khi trách nhiệm bảo hiểm bắt đầu.
+
+#### Mục 2. GIÁ TRỊ BẢO HIỂM VÀ SỐ TIỀN BẢO HIỂM
+
+##### Điều 311. Giá trị bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 2_
+
+Giá trị bảo hiểm là giá trị thực tế của đối tượng bảo hiểm và được xác định như sau:
+
+1. Giá trị bảo hiểm của tàu biển là tổng giá trị của tàu biển vào thời điểm bắt đầu bảo hiểm. Giá trị này còn bao gồm giá trị của máy móc, trang thiết bị, phụ tùng dự trữ của tàu cộng với toàn bộ phí bảo hiểm. Giá trị của tàu biển còn có thể bao gồm cả tiền lương ứng trước cho thuyền bộ và chi phí chuẩn bị chuyến đi được thỏa thuận trong hợp đồng;
+
+2. Giá trị bảo hiểm của hàng hóa là giá trị hàng hóa ghi trên hóa đơn ở nơi bốc hàng hoặc giá thị trường ở nơi và thời điểm bốc hàng cộng với phí bảo hiểm, giá dịch vụ vận chuyển và có thể cả tiền lãi ước tính;
+
+3. Giá trị bảo hiểm đối với giá dịch vụ vận chuyển là tổng số tiền bao gồm giá dịch vụ vận chuyển cộng với phí bảo hiểm. Trường hợp người thuê vận chuyển mua bảo hiểm cho giá dịch vụ vận chuyển thì giá dịch vụ vận chuyển này được tính gộp vào giá trị bảo hiểm của hàng hóa;
+
+4. Giá trị bảo hiểm của đối tượng bảo hiểm khác, trừ trách nhiệm dân sự, là giá trị của đối tượng bảo hiểm ở nơi và thời điểm bắt đầu bảo hiểm cộng với phí bảo hiểm.
+
+##### Điều 312. Số tiền bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 2_
+
+1. Khi giao kết hợp đồng bảo hiểm, người được bảo hiểm phải kê khai số tiền cần bảo hiểm cho đối tượng bảo hiểm.
+
+Số tiền bảo hiểm là số tiền mà người bảo hiểm phải trả cho người được bảo hiểm khi xảy ra sự kiện bảo hiểm.
+
+2. Trường hợp số tiền bảo hiểm ghi trong hợp đồng bảo hiểm thấp hơn giá trị bảo hiểm thì người bảo hiểm chịu trách nhiệm bồi thường tổn thất theo tỷ lệ giữa số tiền bảo hiểm và giá trị bảo hiểm, kể cả các chi phí khác thuộc phạm vi bảo hiểm.
+
+3. Trường hợp số tiền bảo hiểm ghi trong hợp đồng bảo hiểm lớn hơn giá trị bảo hiểm thì phần tiền vượt quá giá trị bảo hiểm không được thừa nhận.
+
+##### Điều 313. Bảo hiểm trùng
+
+_04/VBHN-VPQH · Chương XVIII > Mục 2_
+
+1. Trường hợp có hai hoặc nhiều đơn bảo hiểm do người được bảo hiểm, người đại diện của người được bảo hiểm giao kết về cùng đối tượng bảo hiểm và cùng một rủi ro hàng hải mà tổng số tiền bảo hiểm vượt quá giá trị bảo hiểm thì người được bảo hiểm được coi là đã bảo hiểm vượt quá giá trị bằng cách bảo hiểm trùng.
+
+2. Trong trường hợp bảo hiểm trùng quy định tại khoản 1 Điều này thì tất cả những người bảo hiểm chỉ chịu trách nhiệm bồi thường trong phạm vi giá trị bảo hiểm và mỗi người chỉ chịu trách nhiệm tương ứng với số tiền bảo hiểm mà mình đã nhận bảo hiểm.
+
+#### Mục 3. CHUYỂN NHƯỢNG THEO HỢP ĐỒNG BẢO HIỂM HÀNG HẢI
+
+##### Điều 314. Chuyển nhượng đơn bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 3_
+
+1. Đơn bảo hiểm hàng hải có thể được chuyển nhượng, trừ trường hợp trong đơn bảo hiểm có thỏa thuận về cấm chuyển nhượng. Đơn bảo hiểm có thể chuyển nhượng trước hoặc sau khi tổn thất xảy ra với đối tượng bảo hiểm.
+
+2. Người không có quyền lợi trong đối tượng bảo hiểm thì không được chuyển nhượng đơn bảo hiểm.
+
+##### Điều 315. Cách thức chuyển nhượng đơn bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 3_
+
+Đơn bảo hiểm hàng hải có thể chuyển nhượng bằng cách người được bảo hiểm ký bổ sung trên đơn hoặc theo tập quán thương mại.
+
+#### Mục 4. BẢO HIỂM BAO
+
+##### Điều 316. Bảo hiểm bao
+
+_04/VBHN-VPQH · Chương XVIII > Mục 4_
+
+1. Bảo hiểm bao là loại bảo hiểm trọn gói, được áp dụng đối với đối tượng bảo hiểm là một loại hàng hóa hoặc một số hàng hóa mà người được bảo hiểm gửi đi hoặc nhận được trong một thời hạn nhất định.
+
+2. Người bảo hiểm trong hợp đồng bảo hiểm bao có nghĩa vụ cấp đơn bảo hiểm hoặc giấy chứng nhận bảo hiểm cho mỗi chuyến hàng hoặc cho từng đơn vị hàng hóa theo yêu cầu của người được bảo hiểm.
+
+##### Điều 317. Thực hiện hợp đồng bảo hiểm bao
+
+_04/VBHN-VPQH · Chương XVIII > Mục 4_
+
+1. Người được bảo hiểm trong hợp đồng bảo hiểm bao có nghĩa vụ thông báo ngay cho người bảo hiểm biết sau khi nhận được các thông tin liên quan đến việc gửi hàng hoặc nhận hàng và mỗi lần đều phải thông báo tên tàu biển, tuyến hành trình, hàng hóa và số tiền bảo hiểm, kể cả trường hợp người bảo hiểm nhận được thông báo thì có thể hàng đã được gửi hoặc đã đến cảng trả hàng.
+
+2. Trường hợp người được bảo hiểm cố ý hoặc do cẩu thả mà không thực hiện nghĩa vụ quy định tại khoản 1 Điều này thì người bảo hiểm có quyền chấm dứt hợp đồng bảo hiểm bao và vẫn được hưởng phí bảo hiểm tương tự như trong trường hợp hợp đồng được thực hiện.
+
+##### Điều 318. Chấm dứt hợp đồng bảo hiểm bao
+
+_04/VBHN-VPQH · Chương XVIII > Mục 4_
+
+Các bên có quyền yêu cầu chấm dứt hợp đồng bảo hiểm bao với điều kiện phải thông báo cho nhau biết trước 90 ngày.
+
+#### Mục 5. THỰC HIỆN HỢP ĐỒNG BẢO HIỂM HÀNG HẢI
+
+##### Điều 319. Nộp phí bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+Người được bảo hiểm có nghĩa vụ nộp phí bảo hiểm cho người bảo hiểm ngay sau khi ký kết hợp đồng hoặc ngay sau khi được cấp đơn bảo hiểm, giấy chứng nhận bảo hiểm, trừ trường hợp các bên có thỏa thuận khác.
+
+##### Điều 320. Thông báo rủi ro gia tăng
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+1. Sau khi hợp đồng bảo hiểm được giao kết mà có bất kỳ thay đổi nào về rủi ro được bảo hiểm làm tăng mức độ rủi ro thì người được bảo hiểm có trách nhiệm thông báo cho người bảo hiểm về sự thay đổi đó ngay khi họ biết.
+
+2. Trường hợp người được bảo hiểm vi phạm các quy định tại khoản 1 Điều này, người bảo hiểm có quyền từ chối bồi thường một phần hoặc toàn bộ số tiền bảo hiểm.
+
+##### Điều 321. Nghĩa vụ của người được bảo hiểm khi xảy ra tổn thất
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+1. Trường hợp xảy ra tổn thất liên quan đến rủi ro hàng hải đã được bảo hiểm, người được bảo hiểm có nghĩa vụ tiến hành mọi biện pháp cần thiết để ngăn ngừa, hạn chế tổn thất và bảo đảm cho việc thực hiện quyền khiếu nại của người bảo hiểm với người có lỗi gây ra tổn thất. Khi thực hiện nghĩa vụ này, người được bảo hiểm phải thực hiện theo chỉ dẫn hợp lý của người bảo hiểm.
+
+2. Người bảo hiểm không chịu trách nhiệm đối với tổn thất xảy ra do người được bảo hiểm quá cẩu thả hoặc cố ý không thực hiện nghĩa vụ quy định tại khoản 1 Điều này.
+
+##### Điều 322. Trách nhiệm bồi hoàn của người bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+Người bảo hiểm có trách nhiệm bồi hoàn cho người được bảo hiểm mọi chi phí hợp lý và cần thiết do người được bảo hiểm sử dụng để ngăn ngừa, hạn chế tổn thất thuộc trách nhiệm bảo hiểm; những chi phí để thực hiện các chỉ dẫn của người bảo hiểm quy định tại Điều 321 của Bộ luật này hoặc chi phí xác định nguyên nhân, mức độ tổn thất thuộc phạm vi trách nhiệm của người bảo hiểm và chi phí đóng góp vào tổn thất chung. Các chi phí này phải được bồi hoàn theo tỷ lệ giữa số tiền bảo hiểm và giá trị bảo hiểm.
+
+##### Điều 323. Trách nhiệm bồi thường tổn thất của người bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+1. Người bảo hiểm chịu trách nhiệm bồi thường cho những tổn thất là hậu quả trực tiếp của rủi ro được bảo hiểm trong phạm vi số tiền bảo hiểm và bồi hoàn những chi phí quy định tại Điều 322 của Bộ luật này, mặc dù tổng số tiền phải trả cho người được bảo hiểm có thể vượt quá số tiền bảo hiểm.
+
+2. Người bảo hiểm không chịu trách nhiệm đối với những tổn thất xảy ra do hành động cố ý hoặc quá cẩu thả của người được bảo hiểm, nhưng vẫn phải chịu trách nhiệm bồi thường các tổn thất phát sinh do sơ suất hoặc sai lầm của thuyền trưởng đồng thời cũng là người được bảo hiểm trong việc điều khiển, quản trị tàu và các tổn thất do lỗi của thuyền bộ, hoa tiêu hàng hải.
+
+3. Hợp đồng bảo hiểm thân tàu có thể mở rộng để bồi thường thêm các tổn thất liên quan đến các trách nhiệm trong tai nạn đâm va thì ngoài trách nhiệm bồi thường các tổn thất của đối tượng bảo hiểm, người bảo hiểm còn có trách nhiệm bồi thường tổn thất của người thứ ba, nếu người được bảo hiểm phải chịu trách nhiệm về tổn thất do tai nạn đâm va, mặc dù tổng số tiền bồi thường có thể vượt quá số tiền bảo hiểm.
+
+4. Trường hợp xảy ra rủi ro hàng hải thuộc phạm vi bảo hiểm của hợp đồng bảo hiểm thì người bảo hiểm có thể bồi thường toàn bộ số tiền bảo hiểm để được miễn mọi trách nhiệm khác theo các điều kiện đã thỏa thuận trong hợp đồng. Trong trường hợp này, người bảo hiểm phải thông báo ý định của mình cho người được bảo hiểm trong thời hạn 07 ngày kể từ ngày nhận được thông báo của người được bảo hiểm về rủi ro hàng hải đã xảy ra và hậu quả của nó; người bảo hiểm không được đòi quyền sở hữu đối tượng bảo hiểm, nếu toàn bộ số tiền bảo hiểm thấp hơn giá trị bảo hiểm.
+
+Ngoài việc bồi thường toàn bộ số tiền bảo hiểm, người bảo hiểm còn phải bồi hoàn những chi phí nhằm mục đích ngăn ngừa, hạn chế tổn thất hoặc để sửa chữa, khôi phục đối tượng bảo hiểm mà người được bảo hiểm đã chi trước khi nhận được thông báo của người bảo hiểm.
+
+##### Điều 324. Bồi thường tổn thất xảy ra kế tiếp nhau
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+1. Người bảo hiểm phải chịu trách nhiệm đối với các tổn thất xảy ra kế tiếp nhau, mặc dù tổng giá trị tổn thất có thể vượt quá số tiền bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng.
+
+2. Trường hợp đối tượng bảo hiểm bị tổn thất bộ phận mà vẫn chưa được sửa chữa hoặc bồi thường và tiếp sau đó lại xảy ra tổn thất toàn bộ thì người được bảo hiểm chỉ được bồi thường tổn thất toàn bộ.
+
+3. Quy định tại khoản 1 và khoản 2 Điều này không loại trừ trách nhiệm của người bảo hiểm đối với việc bồi hoàn chi phí liên quan đến việc thực hiện trách nhiệm quy định tại Điều 323 của Bộ luật này.
+
+##### Điều 325. Miễn trách nhiệm đối với người bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 5_
+
+1. Trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm, khi bảo hiểm tàu biển và bảo hiểm đối với giá dịch vụ vận chuyển, người bảo hiểm không chịu trách nhiệm về các tổn thất phát sinh trong trường hợp sau đây:
+
+a) Tàu biển không đủ khả năng an toàn đi biển vào lúc bắt đầu chuyến đi, trừ trường hợp tàu biển có khuyết tật ẩn tỳ hoặc khi xảy ra các tình huống không thể tránh khỏi mặc dù người được bảo hiểm đã có sự quan tâm thích đáng;
+
+b) Bốc lên tàu biển các chất hoặc vật liệu dễ nổ, dễ cháy hoặc những hàng hóa nguy hiểm khác không phù hợp với những quy định về việc vận chuyển loại hàng hóa này, nếu người được bảo hiểm biết nhưng người bảo hiểm không biết.
+
+2. Trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm, khi bảo hiểm hàng hóa, người bảo hiểm không chịu trách nhiệm về các tổn thất phát sinh trong trường hợp sau đây:
+
+a) Tính chất tự nhiên của hàng hóa;
+
+b) Hàng hóa rò rỉ, hao hụt hoặc hao mòn tự nhiên;
+
+c) Đóng gói không đúng quy cách hoặc không thích hợp;
+
+d) Chậm trễ trong việc cung ứng hàng hóa.
+
+3. Trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm, người bảo hiểm không chịu trách nhiệm đối với tổn thất của đối tượng bảo hiểm xảy ra do chiến tranh hoặc những hoạt động quân sự với bất kỳ tính chất nào và hậu quả của nó; bị cưỡng đoạt; gây rối; đình công hoặc những tổn thất xảy ra do hành động trưng thu, trưng dụng, trưng mua, bắt giữ, phá hủy tàu biển hoặc hàng hóa theo mệnh lệnh quân sự hoặc quyết định của cơ quan nhà nước có thẩm quyền.
+
+#### Mục 6. CHUYỂN QUYỀN ĐÒI BỒI THƯỜNG
+
+##### Điều 326. Chuyển quyền đòi bồi thường
+
+_04/VBHN-VPQH · Chương XVIII > Mục 6_
+
+Khi đã trả tiền bồi thường cho người được bảo hiểm, người bảo hiểm được quyền truy đòi người có lỗi gây ra tổn thất đó (sau đây gọi là người thứ ba) trong phạm vi số tiền đã trả. Người bảo hiểm thực hiện quyền này theo quy định đối với người được bảo hiểm.
+
+##### Điều 327. Nghĩa vụ của người được bảo hiểm trong việc đòi người thứ ba
+
+_04/VBHN-VPQH · Chương XVIII > Mục 6_
+
+1. Người được bảo hiểm có nghĩa vụ cung cấp cho người bảo hiểm mọi tin tức, tài liệu, bằng chứng mà mình có và phải áp dụng những biện pháp cần thiết để người bảo hiểm có thể thực hiện quyền truy đòi người thứ ba.
+
+2. Trường hợp người được bảo hiểm không thực hiện nghĩa vụ quy định tại khoản 1 Điều này hoặc có lỗi làm cho quyền truy đòi của người bảo hiểm không thể thực hiện được thì người bảo hiểm được miễn trả toàn bộ tiền bồi thường hoặc được giảm ở mức hợp lý.
+
+3. Trường hợp người được bảo hiểm đã nhận tiền bồi thường tổn thất do bên thứ ba trả thì người bảo hiểm chỉ có nghĩa vụ trả phần tiền chênh lệch giữa số tiền phải bồi thường theo hợp đồng bảo hiểm và số tiền mà người được bảo hiểm đã nhận từ người thứ ba.
+
+##### Điều 328. Bảo lãnh đóng góp tổn thất chung
+
+_04/VBHN-VPQH · Chương XVIII > Mục 6_
+
+1. Người bảo hiểm phải ký bảo lãnh đóng góp tổn thất chung trong phạm vi số tiền bảo hiểm trên cơ sở cam kết đóng góp tổn thất chung của người được bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm.
+
+2. Khi phân bổ tổn thất chung, người được bảo hiểm có nghĩa vụ quan tâm thích đáng các quyền lợi của người bảo hiểm.
+
+#### Mục 7. TỪ BỎ ĐỐI TƯỢNG BẢO HIỂM
+
+##### Điều 329. Quyền từ bỏ đối tượng bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+1. Người được bảo hiểm có quyền từ bỏ đối tượng bảo hiểm và chuyển cho người bảo hiểm quyền và nghĩa vụ của mình liên quan đến đối tượng bảo hiểm để nhận tiền bồi thường tổn thất toàn bộ, nếu đối tượng bảo hiểm bị tổn thất toàn bộ là không thể tránh khỏi hoặc việc ngăn ngừa tổn thất đó gây ra chi phí quá cao so với giá trị của đối tượng bảo hiểm.
+
+2. Quyền từ bỏ đối tượng bảo hiểm có thể được áp dụng trong trường hợp tàu biển bị chìm đắm, bị cưỡng đoạt, bị hư hỏng do tai nạn mà không thể sửa chữa được hoặc chi phí sửa chữa, phục hồi, chuộc tàu biển là không có hiệu quả kinh tế.
+
+3. Quyền từ bỏ đối tượng bảo hiểm quy định tại khoản 2 Điều này cũng được áp dụng đối với hàng hóa, kể cả trường hợp chi phí sửa chữa, vận chuyển hàng hóa đến cảng trả hàng là quá cao so với giá thị trường của hàng hóa đó tại cảng trả hàng.
+
+##### Điều 330. Cách thức và thời hạn thực hiện quyền từ bỏ đối tượng bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+1. Việc thực hiện quyền từ bỏ đối tượng bảo hiểm phải được tuyên bố bằng văn bản ghi rõ căn cứ áp dụng quyền từ bỏ đối tượng bảo hiểm.
+
+2. Tuyên bố từ bỏ đối tượng bảo hiểm phải được gửi cho người bảo hiểm trong thời hạn hợp lý, nhưng không được quá 180 ngày kể từ ngày người được bảo hiểm biết về các sự kiện làm căn cứ để áp dụng quyền từ bỏ hoặc trong thời hạn 60 ngày kể từ ngày kết thúc thời hạn bảo hiểm trong trường hợp tàu biển hoặc hàng hóa bị cưỡng đoạt hoặc bị mất quyền chiếm hữu vì những nguyên nhân khác; sau thời hạn quy định tại khoản này, người được bảo hiểm bị mất quyền từ bỏ đối tượng bảo hiểm, nhưng vẫn có quyền đòi bồi thường tổn thất.
+
+3. Việc từ bỏ đối tượng bảo hiểm không được kèm theo bất kỳ điều kiện nào; nếu việc từ bỏ đã được chấp nhận thì người bảo hiểm và người được bảo hiểm không được quyền thay đổi quyết định của mình.
+
+##### Điều 331. Nghĩa vụ của người được bảo hiểm khi tuyên bố từ bỏ đối tượng bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+Khi tuyên bố từ bỏ đối tượng bảo hiểm, người được bảo hiểm có nghĩa vụ cung cấp cho người bảo hiểm những thông tin liên quan đến quyền về tài sản đối với đối tượng bảo hiểm, các khoản bảo hiểm và hạn chế khác mà người được bảo hiểm biết.
+
+##### Điều 332. Thời hạn chấp nhận hoặc từ chối việc từ bỏ đối tượng bảo hiểm của người bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+1. Trong thời hạn 30 ngày kể từ ngày nhận được tuyên bố từ bỏ đối tượng bảo hiểm, người bảo hiểm có nghĩa vụ thông báo bằng văn bản cho người được bảo hiểm biết là chấp nhận hoặc từ chối việc từ bỏ; sau thời hạn này, người bảo hiểm mất quyền từ chối.
+
+2. Quyền và nghĩa vụ liên quan đến đối tượng bảo hiểm được chuyển cho người bảo hiểm ngay sau khi người bảo hiểm thông báo chấp nhận việc từ bỏ; người bảo hiểm có thể không đòi quyền này.
+
+3. Trường hợp việc tuyên bố từ bỏ đối tượng bảo hiểm được thực hiện đúng quy định mà người bảo hiểm không chấp nhận việc từ bỏ thì người được bảo hiểm vẫn có quyền đòi bồi thường.
+
+##### Điều 333. Bồi thường tổn thất toàn bộ
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+1. Tổn thất toàn bộ ước tính là tổn thất do tàu biển, hàng hóa bị hư hỏng mà xét thấy không thể tránh khỏi tổn thất toàn bộ hoặc chi phí sửa chữa, phục hồi vượt quá giá trị của tàu biển sau khi sửa chữa hoặc vượt quá giá thị trường của hàng hóa đó tại cảng trả hàng; trong trường hợp này, người được bảo hiểm phải gửi tuyên bố từ bỏ đối tượng bảo hiểm đến người bảo hiểm trước khi yêu cầu trả tiền bảo hiểm.
+
+2. Tổn thất toàn bộ thực tế là tổn thất do tàu biển, hàng hóa bị phá hủy, hư hỏng toàn bộ mà không phục hồi được hoặc tàu biển mất tích cùng hàng hóa; trong trường hợp này, người được bảo hiểm có thể đòi người bảo hiểm bồi thường toàn bộ số tiền bảo hiểm mà không phải tuyên bố từ bỏ đối tượng bảo hiểm.
+
+3. Trường hợp tàu biển mất tích là tàu biển được bảo hiểm có thời hạn, người bảo hiểm chỉ chịu trách nhiệm bồi thường nếu đã nhận được tin cuối cùng về tàu biển trước khi kết thúc thời hạn bảo hiểm. Người bảo hiểm không chịu trách nhiệm bồi thường nếu chứng minh được tàu biển mất tích sau khi thời hạn bảo hiểm kết thúc.
+
+##### Điều 334. Hoàn trả tiền bảo hiểm
+
+_04/VBHN-VPQH · Chương XVIII > Mục 7_
+
+Trường hợp người bảo hiểm đã trả tiền bồi thường mà sau đó tàu biển lại thoát khỏi rủi ro hàng hải thì người bảo hiểm có quyền yêu cầu người được bảo hiểm tiếp tục sở hữu tàu biển đó và hoàn lại số tiền đã được bồi thường sau khi khấu trừ tiền bồi thường tổn thất bộ phận của tàu biển với điều kiện tổn thất bộ phận đó là hậu quả trực tiếp của rủi ro hàng hải được bảo hiểm.
+
+#### Mục 8. GIẢI QUYẾT BỒI THƯỜNG
+
+##### Điều 335. Trách nhiệm giải quyết bồi thường
+
+_04/VBHN-VPQH · Chương XVIII > Mục 8_
+
+Khi thanh toán tiền bồi thường tổn thất của đối tượng bảo hiểm, người bảo hiểm có quyền yêu cầu người được bảo hiểm trình bày về sự kiện liên quan, xuất trình tài liệu, bằng chứng cần thiết cho việc đánh giá sự kiện và mức độ tổn thất.
+
+##### Điều 336. Thời hiệu khởi kiện liên quan đến hợp đồng bảo hiểm hàng hải
+
+_04/VBHN-VPQH · Chương XVIII > Mục 8_
+
+Thời hiệu khởi kiện liên quan đến hợp đồng bảo hiểm hàng hải là 02 năm kể từ ngày phát sinh tranh chấp.
+
+### Chương XIX. GIẢI QUYẾT TRANH CHẤP HÀNG HẢI
+
+##### Điều 337. Tranh chấp hàng hải
+
+_04/VBHN-VPQH · Chương XIX_
+
+Tranh chấp hàng hải là các tranh chấp phát sinh liên quan đến hoạt động hàng hải.
+
+##### Điều 338. Nguyên tắc giải quyết tranh chấp hàng hải
+
+_04/VBHN-VPQH · Chương XIX_
+
+1. Các bên liên quan có thể giải quyết tranh chấp hàng hải bằng thương lượng, thỏa thuận hoặc khởi kiện tại Trọng tài hoặc Tòa án có thẩm quyền.
+
+2. Tranh chấp hàng hải được Trọng tài hoặc Tòa án giải quyết theo thẩm quyền, thủ tục do pháp luật quy định.
+
+##### Điều 339. Giải quyết tranh chấp hàng hải có ít nhất một bên là tổ chức, cá nhân nước ngoài
+
+_04/VBHN-VPQH · Chương XIX_
+
+1. Trường hợp hợp đồng có ít nhất một bên là tổ chức, cá nhân nước ngoài thì các bên tham gia hợp đồng có thể thỏa thuận đưa tranh chấp ra giải quyết tại Trọng tài hoặc Tòa án ở nước ngoài.
+
+2. Trường hợp các bên liên quan đến tranh chấp hàng hải đều là tổ chức, cá nhân nước ngoài và có thỏa thuận bằng văn bản giải quyết tranh chấp bằng Trọng tài Việt Nam thì Trọng tài Việt Nam có quyền giải quyết đối với tranh chấp hàng hải đó, ngay cả khi nơi xảy ra tranh chấp ngoài lãnh thổ Việt Nam.
+
+3. Tranh chấp hàng hải quy định tại khoản 2 Điều này cũng có thể được giải quyết tại Tòa án Việt Nam nếu căn cứ xác lập, thay đổi, chấm dứt quan hệ giữa các bên liên quan đến tranh chấp hàng hải theo pháp luật Việt Nam hoặc tài sản liên quan đến quan hệ đó ở Việt Nam.
+
+### Chương XX. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 340. Hiệu lực thi hành
+
+_04/VBHN-VPQH · Chương XX_
+
+1. Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017.
+
+2. Bộ luật Hàng hải Việt Nam năm 2005 hết hiệu lực kể từ ngày Bộ luật này có hiệu lực thi hành.
+
+##### Điều 341. Quy định chi tiết
+
+_04/VBHN-VPQH · Chương XX_
+
+Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Bộ luật./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 04/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
+|---|---|

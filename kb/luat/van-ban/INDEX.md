@@ -118,7 +118,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [98/2025/QH15](luat/98-2025-qh15.md) | 27/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của 11 luật về quân sự, quốc phòng. |
 | [99/2025/QH15](luat/99-2025-qh15.md) | 27/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự. |
 | [91/2025/QH15](luat/91-2025-qh15.md) | 26/06/2025 | 01/01/2026 | QUỐC HỘI | luật Bảo vệ dữ liệu cá nhân. |
-| [92/2025/QH15](luat/92-2025-qh15.md) | 26/06/2025 | 01/01/2026 | QUỐC HỘI | Luật Tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc. |
+| [92/2025/QH15](luat/92-2025-qh15.md) | 26/06/2025 | 01/01/2026 | Quốc hội | Luật Tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc |
 | [84/2025/QH15](luat/84-2025-qh15.md) | 25/06/2025 | 01/07/2025 | QUỐC HỘI | luật Thanh tra. |
 | [85/2025/QH15](luat/85-2025-qh15.md) | 25/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án. |
 | [86/2025/QH15](luat/86-2025-qh15.md) | 25/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự. |
@@ -128,7 +128,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [90/2025/QH15](luat/90-2025-qh15.md) | 25/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công. |
 | [79/2025/QH15](luat/79-2025-qh15.md) | 24/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam. |
 | [80/2025/QH15](luat/80-2025-qh15.md) | 24/06/2025 | 01/07/2025 | QUỐC HỘI | luật Cán bộ, công chức. |
-| [81/2025/QH15](luat/81-2025-qh15.md) | 24/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân. |
+| [81/2025/QH15](luat/81-2025-qh15.md) | 24/06/2025 | 01/07/2025 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân |
 | [82/2025/QH15](luat/82-2025-qh15.md) | 24/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Tổ chức Viện Kiểm sát nhân dân. |
 | [83/2025/QH15](luat/83-2025-qh15.md) | 24/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân. |
 | [77/2025/QH15](luat/77-2025-qh15.md) | 18/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả. |
@@ -138,10 +138,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [73/2025/QH15](luat/73-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Nhà giáo. |
 | [74/2025/QH15](luat/74-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Việc làm. |
 | [75/2025/QH15](luat/75-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Quảng cáo. |
-| [66/2025/QH15](luat/66-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật Thuế tiêu thụ đặc biệt. |
+| [66/2025/QH15](luat/66-2025-qh15.md) | 14/06/2025 | 01/01/2026 | Quốc hội | Luật Thuế tiêu thụ đặc biệt |
 | [67/2025/QH15](luat/67-2025-qh15.md) | 14/06/2025 | 01/10/2025 | QUỐC HỘI | luật Thuế thu nhập doanh nghiệp. |
 | [68/2025/QH15](luat/68-2025-qh15.md) | 14/06/2025 | 01/08/2025 | QUỐC HỘI | luật Quản lý đầu tư vốn nhà nước tại doanh nghiệp. |
-| [69/2025/QH15](luat/69-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật Hóa chất. |
+| [69/2025/QH15](luat/69-2025-qh15.md) | 14/06/2025 | 01/01/2026 | Quốc hội | Luật Hóa chất |
 | [70/2025/QH15](luat/70-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật. |
 | [71/2025/QH15](luat/71-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật Công nghiệp công nghệ số. |
 | [64/2025/QH15](luat/64-2025-qh15.md) | 19/02/2025 | 19/02/2025 | QUỐC HỘI | ban hành văn bản quy phạm pháp luật. |
@@ -270,7 +270,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [15/2017/QH14](luat/15-2017-qh14.md) | 21/06/2017 | 01/01/2018 | QUỐC HỘI | luật Quản lý, sử dụng tài sản công. |
 | [10/2017/QH14](luat/10-2017-qh14.md) | 20/06/2017 | 01/07/2018 | QUỐC HỘI | luật Trách nhiệm bồi thường của Nhà nước. |
 | [11/2017/QH14](luat/11-2017-qh14.md) | 20/06/2017 | 01/01/2018 | QUỐC HỘI | luật Trợ giúp pháp lý. |
-| [12/2017/QH14](luat/12-2017-qh14.md) | 20/06/2017 | 01/01/2018 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 100/2015/QH13. |
+| [12/2017/QH14](luat/12-2017-qh14.md) | 20/06/2017 | 01/01/2018 | Quốc hội | Luật Sửa đổi, bổ sung một số điều của Bộ Luật hình sự số 100/2015/QH13 |
 | [13/2017/QH14](luat/13-2017-qh14.md) | 20/06/2017 | 01/07/2018 | QUỐC HỘI | luật Cảnh vệ. |
 | [14/2017/QH14](luat/14-2017-qh14.md) | 20/06/2017 | 01/07/2018 | QUỐC HỘI | luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
 | [07/2017/QH14](luat/07-2017-qh14.md) | 19/06/2017 | 01/07/2018 | QUỐC HỘI | luật Chuyển giao công nghệ. |

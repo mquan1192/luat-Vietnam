@@ -97,6 +97,57 @@ fetched_at: 2026-12-13T05:51:08.969395881+00:00
   - Điều 54. Vốn chuẩn bị đầu tư, vốn thực hiện nhiệm vụ quy hoạch và vốn thực hiện dự án trong kế hoạch đầu tư công trung hạn và hằng năm
   - Điều 55. Trình tự lập, thẩm định kế hoạch đầu tư công trung hạn
   - Điều 56. Trình tự lập, thẩm định kế hoạch đầu tư công hằng năm
+- **Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
+  - Điều 57. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước
+  - Điều 58. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương
+  - Điều 59. Lập, thẩm định, phê duyệt, giao kế hoạch vốn trung hạn và hằng năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
+  - Điều 60. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách nhà nước
+  - Điều 61. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước
+  - Điều 62. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách địa phương
+  - Điều 63. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách địa phương
+- **Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
+- **Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG**
+  - Điều 64. Tổ chức điều hành kế hoạch đầu tư công
+  - Điều 65. Chấp hành kế hoạch đầu tư công
+  - Điều 66. Triển khai kế hoạch đầu tư công
+  - Điều 67. Điều chỉnh kế hoạch đầu tư công
+  - Điều 68. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công trung hạn và hằng năm
+- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
+  - Điều 69. Theo dõi, kiểm tra kế hoạch đầu tư công
+  - Điều 70. Đánh giá kế hoạch đầu tư công
+  - Điều 71. Theo dõi, kiểm tra chương trình, dự án
+  - Điều 72. Đánh giá chương trình, dự án
+  - Điều 73. Nội dung đánh giá chương trình, dự án
+  - Điều 74. Giám sát đầu tư của cộng đồng
+  - Điều 75. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
+  - Điều 76. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án
+  - Điều 77. Thanh tra đầu tư công
+- **Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG**
+  - Điều 78. Nhiệm vụ, quyền hạn của Quốc hội
+  - Điều 79. Nhiệm vụ, quyền hạn của Chính phủ
+  - Điều 80. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
+  - Điều 81. Nhiệm vụ, quyền hạn của Bộ Tài chính
+  - Điều 82. Nhiệm vụ, quyền hạn của Bộ, cơ quan trung ương
+  - Điều 83. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
+  - Điều 84. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh
+  - Điều 85. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện, cấp xã
+  - Điều 86. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
+  - Điều 87. Nhiệm vụ, quyền hạn của Mặt trận Tổ quốc Việt Nam
+  - Điều 88. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân trong việc đề xuất chủ trương đầu tư
+  - Điều 89. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến quyết định chủ trương đầu tư
+  - Điều 90. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư liên quan đến lập chương trình, dự án
+  - Điều 91. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân quyết định đầu tư chương trình, dự án
+  - Điều 92. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến tư vấn thiết kế chương trình, dự án
+  - Điều 93. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến thẩm định kế hoạch, chương trình, dự án
+  - Điều 94. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư trong quản lý, thực hiện chương trình, dự án
+  - Điều 95. Quyền và trách nhiệm của Ban quản lý chương trình, dự án
+  - Điều 96. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân thực hiện theo dõi, đánh giá và kiểm tra kế hoạch, chương trình, dự án
+  - Điều 97. Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công
+  - Điều 98. Xử lý vi phạm
+- **Chương VI. ĐIỀU KHOẢN THI HÀNH14**
+  - Điều 99. Sửa đổi điểm a khoản 2 Điều 25 của Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14
+  - Điều 100. Hiệu lực thi hành
+  - Điều 101. Quy định chuyển tiếp
 
 ## Toàn văn
 
@@ -1373,4 +1424,717 @@ _20/VBHN-VPQH · Chương III > Mục 1_
 
 9. Trước ngày 31 tháng 8 hằng năm, Bộ Kế hoạch và Đầu tư tổng hợp kế hoạch đầu tư công năm sau của quốc gia báo cáo Chính phủ.
 
-(Xem tiếp Công báo số 1175 + 1176)
+#### Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+
+##### Điều 57. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Thực hiện theo quy định tại các điều 51, 52, 53 và 54 của Luật này.
+
+2. Phù hợp với khả năng cân đối vốn ngân sách nhà nước trong kế hoạch đầu tư công trung hạn và hằng năm, dự kiến khả năng huy động các nguồn vốn đầu tư khác đối với các dự án sử dụng nhiều nguồn vốn đầu tư.
+
+3. Thuộc chương trình, nhiệm vụ chi đầu tư phát triển của ngân sách nhà nước đã được phê duyệt.
+
+4. Phù hợp nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư phát triển nguồn ngân sách nhà nước trong kỳ kế hoạch.
+
+5. Mức vốn bố trí cho từng chương trình, dự án không vượt quá tổng mức vốn của chương trình, dự án đã được phê duyệt.
+
+##### Điều 58. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Thực hiện theo quy định tại các điều 51, 52, 53 và 54, khoản 4 và khoản 5 Điều 57 của Luật này.
+
+2. Phù hợp với khả năng cân đối thu, chi ngân sách địa phương, kế hoạch đầu tư công trung hạn và hằng năm, khả năng huy động các nguồn vốn đầu tư khác đối với các dự án sử dụng nhiều nguồn vốn đầu tư.
+
+3. Thuộc chương trình, nhiệm vụ chi đầu tư phát triển nguồn ngân sách địa phương đã được phê duyệt.
+
+##### Điều 59. Lập, thẩm định, phê duyệt, giao kế hoạch vốn trung hạn và hằng năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Các cơ quan nhà nước, đơn vị sự nghiệp công lập sử dụng vốn từ nguồn thu hợp pháp dành để đầu tư phải lập kế hoạch đầu tư trung hạn và hằng năm trình Bộ, cơ quan trung ương, Ủy ban nhân dân các cấp trực tiếp quản lý.
+
+2. Các Bộ, cơ quan trung ương, Ủy ban nhân dân các cấp có trách nhiệm thẩm định, phê duyệt, giao kế hoạch vốn hằng năm, phê duyệt điều chỉnh kế hoạch hằng năm nguồn vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư phù hợp với khả năng thực tế cho đầu tư phát triển theo quy định của pháp luật có liên quan.
+
+3. Kế hoạch đầu tư trung hạn và hằng năm đối với vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư không thuộc kế hoạch đầu tư công trung hạn và hằng năm từ nguồn vốn ngân sách nhà nước.
+
+4. Các Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổng hợp kế hoạch trung hạn và hằng năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư gửi Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, báo cáo Chính phủ, Quốc hội.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 60. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách nhà nước
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Tại kỳ họp cuối năm của năm thứ năm nhiệm kỳ Quốc hội, Chính phủ trình Quốc hội kế hoạch đầu tư công trung hạn giai đoạn sau để Quốc hội cho ý kiến về các nội dung theo quy định tại Điều 49 của Luật này; riêng kế hoạch đầu tư công năm đầu tiên của giai đoạn sau, căn cứ vào dự toán chi ngân sách nhà nước cho đầu tư phát triển của năm đầu tiên, Chính phủ trình Quốc hội xem xét, quyết định tại kỳ họp này.
+
+2. Trên cơ sở ý kiến của Quốc hội khóa trước, Chính phủ trình Quốc hội khóa mới tại kỳ họp thứ nhất các nội dung theo quy định tại Điều 49 của Luật này. Quốc hội xem xét, quyết định kế hoạch đầu tư công trung hạn bao gồm các nội dung sau đây:
+
+a) Mục tiêu, định hướng đầu tư công trung hạn vốn ngân sách nhà nước của cả nước;
+
+b) Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách nhà nước, bao gồm vốn ngân sách trung ương, vốn ngân sách từng địa phương;
+
+c) Tổng mức vốn kế hoạch đầu tư công trung hạn vốn ngân sách trung ương chi tiết theo từng ngành, lĩnh vực, dự kiến mức phân bổ cho từng Bộ, cơ quan trung ương và mức vốn bổ sung có mục tiêu từ ngân sách trung ương cho ngân sách từng địa phương;
+
+d) Danh mục và mức vốn của các dự án quan trọng quốc gia, chương trình mục tiêu quốc gia;
+
+đ) Giải pháp, chính sách chủ yếu để thực hiện kế hoạch đầu tư công trung hạn.
+
+3. Thủ tướng Chính phủ giao kế hoạch đầu tư công trung hạn, bao gồm tổng số vốn và cơ cấu vốn ngân sách nhà nước cho các Bộ, cơ quan trung ương và địa phương; danh mục, mức vốn của các chương trình, dự án đầu tư công, mức vốn cho nhiệm vụ quy hoạch, nhiệm vụ chuẩn bị đầu tư và đối tượng đầu tư công khác nguồn vốn ngân sách trung ương.
+
+##### Điều 61. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Trước ngày 20 tháng 9 hằng năm, Chính phủ trình Ủy ban Thường vụ Quốc hội cho ý kiến về kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước.
+
+2. Trước ngày 20 tháng 10 hằng năm, Chính phủ trình Quốc hội kế hoạch đầu tư công vốn ngân sách nhà nước năm sau.
+
+3. Trước ngày 15 tháng 11 hằng năm, Quốc hội quyết định kế hoạch đầu tư công vốn ngân sách nhà nước năm sau.
+
+4. Trước ngày 30 tháng 11 hằng năm, Thủ tướng Chính phủ giao kế hoạch đầu tư công vốn ngân sách nhà nước năm sau theo tổng mức vốn và cơ cấu vốn đã được Quốc hội quyết định cho các Bộ, cơ quan trung ương và địa phương.
+
+5. Trước ngày 31 tháng 12 hằng năm, các Bộ, cơ quan trung ương và địa phương phân bổ chi tiết mức vốn kế hoạch đầu tư vốn ngân sách trung ương năm sau, danh mục, mức vốn bố trí của từng dự án cho các cơ quan, đơn vị trực thuộc và Ủy ban nhân dân cấp dưới, gửi phương án phân bổ chi tiết cho Bộ Kế hoạch và Đầu tư để tổng hợp, báo cáo Chính phủ và theo dõi thực hiện.
+
+##### Điều 62. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách địa phương
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Trước ngày 05 tháng 12 năm thứ năm của kế hoạch đầu tư công trung hạn giai đoạn trước, Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp cho ý kiến về các nội dung theo quy định tại Điều 49 của Luật này; riêng kế hoạch đầu tư công năm đầu tiên của giai đoạn sau, căn cứ vào dự toán chi ngân sách địa phương cho đầu tư phát triển, Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp xem xét, quyết định.
+
+2. Căn cứ nghị quyết của Quốc hội về kế hoạch đầu tư công trung hạn giai đoạn mới và nghị quyết của Hội đồng nhân dân cấp tỉnh về kế hoạch phát triển kinh tế xã hội 05 năm, Hội đồng nhân dân cấp tỉnh quyết định kế hoạch đầu tư công trung hạn của địa phương, bao gồm tổng mức vốn kế hoạch đầu tư công trung hạn, danh mục, mức vốn bố trí cho từng dự án sử dụng nguồn vốn ngân sách cấp tỉnh và mức vốn bổ sung có mục tiêu cho ngân sách cấp dưới, gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, báo cáo Chính phủ.
+
+3. Căn cứ nghị quyết của Hội đồng nhân dân cấp tỉnh về kế hoạch đầu tư công trung hạn, Hội đồng nhân dân cấp huyện quyết định kế hoạch đầu tư công trung hạn của cấp mình, bao gồm tổng mức vốn kế hoạch đầu tư công trung hạn, danh mục, mức vốn ngân sách địa phương bố trí cho từng dự án và mức vốn bổ sung có mục tiêu cho ngân sách cấp dưới.
+
+4. Căn cứ nghị quyết của Hội đồng nhân dân cấp huyện về kế hoạch đầu tư công trung hạn, Hội đồng nhân dân cấp xã quyết định kế hoạch đầu tư công trung hạn của cấp mình, bao gồm tổng mức vốn kế hoạch đầu tư công trung hạn, danh mục và mức vốn ngân sách địa phương bố trí cho từng dự án.
+
+5. Trong thời hạn 30 ngày kể từ ngày Hội đồng nhân dân các cấp ban hành nghị quyết về kế hoạch đầu tư công trung hạn, Ủy ban nhân dân cùng cấp giao kế hoạch đầu tư công trung hạn cho các đơn vị thực hiện, bao gồm tổng mức vốn, danh mục chương trình, dự án và mức vốn bố trí cho từng dự án.
+
+##### Điều 63. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách địa phương
+
+_20/VBHN-VPQH · Chương III > Mục 2_
+
+1. Trước ngày 05 tháng 12 hằng năm, Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp kế hoạch đầu tư công năm sau, bao gồm danh mục và mức vốn bố trí cho từng dự án.
+
+2. Trước ngày 10 tháng 12 hằng năm, Hội đồng nhân dân cấp tỉnh quyết định kế hoạch đầu tư công năm sau của cấp mình, bao gồm danh mục và mức vốn bố trí cho từng dự án.
+
+3. Trước ngày 20 tháng 12 hằng năm, Hội đồng nhân dân cấp huyện, cấp xã quyết định kế hoạch đầu tư công năm sau của cấp mình, bao gồm danh mục và mức vốn bố trí cho từng dự án.
+
+4. Trước ngày 31 tháng 12 hằng năm, Ủy ban nhân dân các cấp giao kế hoạch đầu tư công năm sau cho các đơn vị thực hiện.
+
+### Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+
+#### Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
+
+##### Điều 64. Tổ chức điều hành kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Căn cứ nghị quyết của Quốc hội về kế hoạch đầu tư công trung hạn và hằng năm, Chính phủ quy định các giải pháp tổ chức, thực hiện.
+
+2. Căn cứ nghị quyết của Quốc hội, quyết định giao kế hoạch của cấp có thẩm quyền, nghị quyết của Hội đồng nhân dân các cấp về kế hoạch đầu tư công trung hạn và hằng năm, Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã và các cơ quan, đơn vị sử dụng vốn đầu tư công quyết định các giải pháp tổ chức điều hành kế hoạch đầu tư công thuộc nguồn vốn do cấp mình quản lý.
+
+3. Thủ tướng Chính phủ điều phối, lồng ghép các nguồn vốn thực hiện các chương trình đầu tư sử dụng vốn ngân sách nhà nước của các Bộ, cơ quan trung ương và địa phương, cơ quan, đơn vị sử dụng vốn đầu tư công nhưng không làm thay đổi mục tiêu thực hiện của chương trình, dự án.
+
+4. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định việc điều phối, lồng ghép các nguồn vốn thực hiện các chương trình, dự án sử dụng vốn ngân sách địa phương, các khoản vốn vay khác của ngân sách địa phương để đầu tư nhưng không làm thay đổi mục tiêu thực hiện chương trình, dự án.
+
+##### Điều 65. Chấp hành kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã có trách nhiệm:
+
+a) Thông báo hoặc quyết định giao kế hoạch đầu tư công cho các cơ quan, đơn vị sử dụng vốn đầu tư công;
+
+b) Báo cáo cấp có thẩm quyền về việc giao kế hoạch đầu tư công.
+
+2. Cơ quan, đơn vị sử dụng vốn đầu tư công báo cáo cấp có thẩm quyền tình hình thực hiện kế hoạch theo quy định của Chính phủ.
+
+3. Bộ Kế hoạch và Đầu tư, cơ quan chuyên môn quản lý đầu tư công có trách nhiệm kiểm tra, đôn đốc để bảo đảm việc giao, chấp hành kế hoạch đầu tư công theo quyết định của cấp có thẩm quyền.
+
+##### Điều 66. Triển khai kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã, cơ quan, đơn vị sử dụng vốn đầu tư công có trách nhiệm:
+
+a) Tổ chức thực hiện kế hoạch đầu tư công đúng mục tiêu đã được cấp có thẩm quyền quyết định;
+
+b) Triển khai thực hiện dự án theo đúng tiến độ và kế hoạch vốn đã được cấp có thẩm quyền quyết định;
+
+c) Lập kế hoạch và tổ chức lựa chọn nhà thầu đối với gói thầu thuộc dự án được bố trí vốn theo kế hoạch đầu tư công đã được cấp có thẩm quyền quyết định;
+
+d) Tổ chức nghiệm thu và thanh toán, quyết toán theo đúng hợp đồng đối với gói thầu đã hoàn thành và bàn giao đưa vào sử dụng;
+
+đ) Cân đối các nguồn vốn để thanh toán nợ đọng xây dựng cơ bản theo quy định tại khoản 4 Điều 101 của Luật này;
+
+e) Bảo đảm phạm vi, quy mô đầu tư của từng dự án thực hiện theo đúng mục tiêu, lĩnh vực, chương trình đã được phê duyệt và theo kế hoạch vốn đã được bố trí;
+
+g) Theo dõi, kiểm tra, đánh giá việc thực hiện kế hoạch đầu tư công.
+
+2. Bộ Kế hoạch và Đầu tư hướng dẫn, theo dõi, kiểm tra, thanh tra việc thực hiện kế hoạch đầu tư công trung hạn và hằng năm của các Bộ, cơ quan trung ương và Ủy ban nhân dân cấp tỉnh.
+
+3. Bộ Tài chính bảo đảm thanh toán đủ vốn ngân sách trung ương theo kế hoạch đầu tư công đã được cấp có thẩm quyền quyết định.
+
+4. Chính phủ quy định chi tiết việc triển khai thực hiện kế hoạch đầu tư công.
+
+##### Điều 67. Điều chỉnh kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Quốc hội quyết định điều chỉnh tổng thể kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước trong các trường hợp sau đây:
+
+a) Do điều chỉnh mục tiêu của chiến lược, kế hoạch phát triển kinh tế - xã hội của quốc gia;
+
+b) Do thay đổi đột biến về cân đối ngân sách nhà nước hoặc khả năng huy động các nguồn vốn.
+
+2. Ủy ban Thường vụ Quốc hội quyết định điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách trung ương giữa các Bộ, cơ quan trung ương và địa phương trong trường hợp không thay đổi tổng mức vốn trung hạn và hằng năm đã được Quốc hội quyết định.
+
+3. Thủ tướng Chính phủ căn cứ tình hình cụ thể trong kỳ kế hoạch quyết định điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương của các Bộ, cơ quan trung ương và địa phương được giao theo quy định tại khoản 3 Điều 60 của Luật này trong tổng mức vốn của từng Bộ, cơ quan trung ương và địa phương đã được Quốc hội quyết định.
+
+4. Bộ Kế hoạch và Đầu tư có trách nhiệm:
+
+a) Chủ trì thẩm định phương án điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương giữa các Bộ, cơ quan trung ương và địa phương, báo cáo Chính phủ trình Ủy ban Thường vụ Quốc hội xem xét, quyết định;
+
+b) Chủ trì thẩm định phương án điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương trong nội bộ và giữa các ngành, lĩnh vực, chương trình của các Bộ, cơ quan trung ương và địa phương, báo cáo Thủ tướng Chính phủ xem xét, quyết định.
+
+5. Người đứng đầu Bộ, cơ quan trung ương có thẩm quyền và trách nhiệm sau đây:
+
+a) Điều chỉnh kế hoạch đầu tư công hằng năm vốn ngân sách trung ương giữa các dự án thuộc danh mục đã được cấp có thẩm quyền quyết định nhưng không vượt quá tổng mức vốn đã được cấp có thẩm quyền giao kế hoạch;
+
+b) Gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, theo dõi đối với vốn ngân sách trung ương.
+
+6. Ủy ban nhân dân cấp tỉnh có thẩm quyền và trách nhiệm sau đây:
+
+a) Điều chỉnh kế hoạch đầu tư công hằng năm đối với vốn ngân sách trung ương bổ sung có mục tiêu thuộc quản lý của cấp mình nhưng không vượt quá tổng mức vốn đã được cấp có thẩm quyền giao kế hoạch;
+
+b) Gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, theo dõi đối với vốn ngân sách trung ương bổ sung có mục tiêu.
+
+7. Hội đồng nhân dân các cấp điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương trong các trường hợp sau đây:
+
+a) Do điều chỉnh mục tiêu của kế hoạch phát triển kinh tế - xã hội của địa phương;
+
+b) Do thay đổi đột biến về cân đối thu ngân sách địa phương hoặc khả năng huy động các nguồn vốn của địa phương;
+
+c) Do thay đổi nhu cầu sử dụng hoặc khả năng triển khai thực hiện vốn kế hoạch hằng năm giữa các cơ quan, đơn vị của địa phương.
+
+8. Ủy ban nhân dân các cấp quyết định điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương để đầu tư giữa các ngành, lĩnh vực, chương trình và trong nội bộ các ngành, lĩnh vực, chương trình của các đơn vị sử dụng các nguồn vốn này và báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp gần nhất.
+
+9. Chính phủ quy định chi tiết trình tự, thủ tục điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước.
+
+##### Điều 68. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công trung hạn và hằng năm
+
+_20/VBHN-VPQH · Chương IV > Mục 1_
+
+1. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công trung hạn giai đoạn trước đến hết ngày 31 tháng 01 năm đầu tiên của kế hoạch đầu tư công trung hạn giai đoạn sau.
+
+2. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm đến ngày 31 tháng 01 năm sau. Trường hợp bất khả kháng, Thủ tướng Chính phủ quyết định đối với vốn ngân sách trung ương, Hội đồng nhân dân cấp tỉnh quyết định đối với vốn ngân sách địa phương cho phép kéo dài thời gian thực hiện nhưng không quá 31 tháng 12 năm sau.
+
+3. Đối với chương trình, dự án sử dụng vốn ODA viện trợ không hoàn lại chưa được dự toán hoặc vượt dự toán được giao, Chính phủ báo cáo Ủy ban Thường vụ Quốc hội cho ý kiến trước khi thực hiện và báo cáo Quốc hội tại kỳ họp gần nhất.
+
+#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+
+##### Điều 69. Theo dõi, kiểm tra kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Cơ quan chuyên môn quản lý đầu tư công tổ chức theo dõi, kiểm tra kế hoạch đầu tư công thuộc cơ quan, đơn vị quản lý.
+
+2. Nội dung theo dõi, kiểm tra kế hoạch đầu tư công bao gồm:
+
+a) Tình hình thực hiện quy định của pháp luật về đầu tư công;
+
+b) Việc lập, thẩm định, phê duyệt, giao kế hoạch đầu tư công;
+
+c) Việc lập, thẩm định, phê duyệt và thực hiện các chương trình, dự án được bố trí trong kế hoạch đầu tư công;
+
+d) Tình hình thực hiện kế hoạch đầu tư công;
+
+đ) Tình hình nợ đọng xây dựng cơ bản, lãng phí, thất thoát trong đầu tư công.
+
+##### Điều 70. Đánh giá kế hoạch đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Kế hoạch đầu tư công trung hạn được đánh giá giữa kỳ và khi kết thúc kế hoạch.
+
+2. Kế hoạch đầu tư công hằng năm được đánh giá định kỳ hằng quý và hằng năm.
+
+3. Nội dung đánh giá kế hoạch đầu tư công bao gồm:
+
+a) Mức độ đạt được so với kế hoạch được cấp có thẩm quyền phê duyệt;
+
+b) Tác động của kế hoạch đầu tư công trong việc thu hút đầu tư từ các nguồn vốn khác và kết quả phát triển kinh tế - xã hội;
+
+c) Tính khả thi của kế hoạch đầu tư công;
+
+d) Tình hình quản lý đầu tư công;
+
+đ) Tồn tại, hạn chế; nguyên nhân của tồn tại, hạn chế trong việc thực hiện kế hoạch đầu tư công và các giải pháp xử lý.
+
+##### Điều 71. Theo dõi, kiểm tra chương trình, dự án
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Cơ quan chủ quản, chủ chương trình và chủ đầu tư, người có thẩm quyền quyết định đầu tư chương trình, dự án và cơ quan quản lý nhà nước về đầu tư công thực hiện theo dõi, kiểm tra toàn bộ quá trình đầu tư chương trình, dự án theo nội dung và các chỉ tiêu đã được phê duyệt nhằm bảo đảm mục tiêu và hiệu quả đầu tư.
+
+2. Việc kiểm tra chương trình, dự án thực hiện như sau:
+
+a) Chủ chương trình và chủ đầu tư kiểm tra chương trình, dự án được giao quản lý;
+
+b) Cơ quan chủ quản, người có thẩm quyền quyết định đầu tư tổ chức kiểm tra ít nhất một lần đối với chương trình, dự án có thời gian thực hiện trên 12 tháng;
+
+c) Cơ quan chủ quản, người có thẩm quyền quyết định đầu tư tổ chức kiểm tra khi điều chỉnh chương trình, dự án làm thay đổi địa điểm, mục tiêu, quy mô, tăng tổng mức đầu tư và trường hợp cần thiết khác;
+
+d) Cơ quan quản lý nhà nước về đầu tư công quyết định tổ chức kiểm tra chương trình, dự án theo kế hoạch hoặc đột xuất.
+
+##### Điều 72. Đánh giá chương trình, dự án
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Đánh giá chương trình, dự án bao gồm đánh giá ban đầu, đánh giá giữa kỳ hoặc giai đoạn, đánh giá kết thúc, đánh giá tác động và đánh giá đột xuất.
+
+2. Đối với chương trình đầu tư công, phải thực hiện đánh giá giữa kỳ hoặc giai đoạn, đánh giá kết thúc và đánh giá tác động.
+
+3. Đối với dự án quan trọng quốc gia, dự án nhóm A phải thực hiện đánh giá ban đầu, đánh giá giữa kỳ, đánh giá kết thúc và đánh giá tác động.
+
+4. Đối với dự án nhóm B, nhóm C phải thực hiện đánh giá kết thúc và đánh giá tác động.
+
+5. Ngoài quy định tại các khoản 2, 3 và 4 Điều này, cơ quan chủ quản, người có thẩm quyền quyết định đầu tư và cơ quan quản lý nhà nước về đầu tư công quyết định thực hiện đánh giá khác quy định tại khoản 1 Điều này khi cần thiết.
+
+##### Điều 73. Nội dung đánh giá chương trình, dự án
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Nội dung đánh giá ban đầu bao gồm:
+
+a) Công tác chuẩn bị, tổ chức, huy động các nguồn lực để thực hiện chương trình, dự án bảo đảm đúng mục tiêu, tiến độ đã được phê duyệt;
+
+b) Những vướng mắc, phát sinh mới xuất hiện so với thời điểm phê duyệt chương trình, dự án;
+
+c) Đề xuất các biện pháp giải quyết các vấn đề vướng mắc, phát sinh phù hợp với điều kiện thực tế.
+
+2. Nội dung đánh giá giữa kỳ hoặc đánh giá giai đoạn bao gồm:
+
+a) Sự phù hợp của kết quả thực hiện chương trình, dự án so với mục tiêu đầu tư;
+
+b) Mức độ hoàn thành khối lượng công việc đến thời điểm đánh giá so với kế hoạch được phê duyệt;
+
+c) Đề xuất các giải pháp cần thiết, kể cả việc điều chỉnh chương trình, dự án.
+
+3. Nội dung đánh giá kết thúc bao gồm:
+
+a) Quá trình thực hiện chương trình, dự án: hoạt động quản lý thực hiện chương trình, dự án; kết quả thực hiện các mục tiêu của chương trình, dự án; các nguồn lực đã huy động; các lợi ích do chương trình, dự án mang lại cho những đối tượng thụ hưởng; các tác động, tính bền vững của chương trình, dự án;
+
+b) Bài học rút ra sau quá trình thực hiện chương trình, dự án và đề xuất các khuyến nghị cần thiết; trách nhiệm của tổ chức tư vấn, cơ quan chủ quản, chủ chương trình, chủ đầu tư, người có thẩm quyền quyết định chủ trương đầu tư, quyết định đầu tư và cơ quan, tổ chức, cá nhân có liên quan.
+
+4. Nội dung đánh giá tác động của chương trình, dự án bao gồm:
+
+a) Thực trạng kinh tế - kỹ thuật vận hành;
+
+b) Tác động kinh tế - xã hội;
+
+c) Tác động môi trường, sinh thái;
+
+d) Tính bền vững của dự án;
+
+đ) Bài học rút ra từ chủ trương đầu tư, quyết định đầu tư, thực hiện, vận hành chương trình, dự án; trách nhiệm của tổ chức tư vấn, cơ quan chủ quản, chủ chương trình, chủ đầu tư, người có thẩm quyền quyết định chủ trương đầu tư, quyết định đầu tư và cơ quan, tổ chức, cá nhân có liên quan.
+
+5. Nội dung đánh giá đột xuất bao gồm:
+
+a) Sự phù hợp của kết quả thực hiện chương trình, dự án đến thời điểm đánh giá so với mục tiêu đầu tư;
+
+b) Mức độ hoàn thành khối lượng công việc đến thời điểm đánh giá so với kế hoạch được phê duyệt;
+
+c) Xác định những phát sinh ngoài dự kiến (nếu có), nguyên nhân phát sinh ngoài dự kiến và trách nhiệm của các cơ quan, tổ chức, cá nhân có liên quan;
+
+d) Ảnh hưởng và mức độ ảnh hưởng của những phát sinh ngoài dự án đến việc thực hiện chương trình, dự án, khả năng hoàn thành các mục tiêu của chương trình, dự án;
+
+đ) Đề xuất các giải pháp cần thiết.
+
+6. Chính phủ quy định phương pháp, tiêu chí đánh giá hiệu quả đầu tư các chương trình, dự án đầu tư công.
+
+##### Điều 74. Giám sát đầu tư của cộng đồng
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Các chương trình, dự án chịu sự giám sát của cộng đồng. Mặt trận Tổ quốc Việt Nam các cấp chủ trì tổ chức thực hiện giám sát đầu tư của cộng đồng và phản biện xã hội.
+
+2. Cơ quan chủ quản tham khảo, giải trình, tiếp thu ý kiến cộng đồng dân cư nơi thực hiện dự án đối với việc quyết định đầu tư dự án quan trọng quốc gia, dự án nhóm A, dự án có quy mô di dân, tái định canh, định cư lớn, dự án có nguy cơ tác động lớn đến môi trường, dự án có ảnh hưởng trực tiếp tới đời sống kinh tế - xã hội của cộng đồng dân cư nơi thực hiện dự án về chủ trương, chính sách đầu tư, xây dựng, đất đai, xử lý chất thải và bảo vệ môi trường, đền bù, giải phóng mặt bằng và phương án tái định canh, định cư theo quy định của pháp luật.
+
+3. Nội dung giám sát đầu tư của cộng đồng bao gồm:
+
+a) Việc chấp hành quy định của pháp luật về đầu tư, xây dựng, đất đai, xử lý chất thải và bảo vệ môi trường;
+
+b) Công tác đền bù, giải phóng mặt bằng và phương án tái định canh, định cư bảo đảm quyền lợi của Nhân dân;
+
+c) Các chương trình, dự án sử dụng một phần vốn đóng góp của người dân;
+
+d) Tình hình triển khai và tiến độ thực hiện các chương trình, dự án;
+
+đ) Việc thực hiện công khai, minh bạch trong đầu tư công theo quy định tại Điều 14 của Luật này;
+
+e) Phát hiện những việc làm tổn hại đến lợi ích của cộng đồng; những tác động tiêu cực của dự án đến môi trường sinh sống của cộng đồng trong quá trình thực hiện đầu tư và vận hành dự án; những việc làm gây lãng phí, thất thoát vốn, tài sản thuộc dự án.
+
+##### Điều 75. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Mặt trận Tổ quốc Việt Nam chủ trì, phối hợp với các tổ chức chính trị - xã hội và các cơ quan liên quan thực hiện các nội dung sau đây:
+
+a) Lập kế hoạch giám sát đầu tư của cộng đồng đối với chương trình, dự án hằng năm trên địa bàn theo các nội dung quy định tại khoản 3 Điều 74 của Luật này;
+
+b) Thành lập Ban giám sát đầu tư của cộng đồng cho từng chương trình, dự án;
+
+c) Thông báo cho chủ chương trình, chủ đầu tư và Ban quản lý chương trình, dự án về kế hoạch giám sát và thành phần Ban giám sát đầu tư của cộng đồng chậm nhất 45 ngày trước ngày thực hiện.
+
+2. Chủ chương trình, chủ đầu tư và Ban quản lý chương trình, dự án có trách nhiệm:
+
+a) Cung cấp đầy đủ, trung thực, kịp thời tài liệu liên quan đến việc triển khai thực hiện chương trình, dự án quy định tại khoản 2 Điều 74 của Luật này cho Ban giám sát đầu tư của cộng đồng;
+
+b) Tạo điều kiện thuận lợi cho Ban giám sát đầu tư của cộng đồng thực hiện việc giám sát theo quy định của pháp luật;
+
+c) Tiếp thu ý kiến giám sát và tăng cường các biện pháp thực hiện dự án.
+
+##### Điều 76. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Chủ chương trình và chủ đầu tư chịu trách nhiệm tổ chức thực hiện theo dõi, kiểm tra và đánh giá ban đầu, giữa kỳ và kết thúc chương trình, dự án.
+
+2. Cơ quan chủ quản, người quyết định đầu tư và cơ quan quản lý nhà nước về đầu tư công tổ chức thực hiện theo dõi, kiểm tra và đánh giá tác động, đánh giá đột xuất chương trình, dự án được giao quản lý.
+
+3. Cơ quan, tổ chức thực hiện đánh giá tự đánh giá hoặc thuê chuyên gia, tổ chức tư vấn có đủ điều kiện, năng lực để đánh giá.
+
+4. Chính phủ quy định chi tiết việc theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án và giám sát đầu tư của cộng đồng.
+
+##### Điều 77. Thanh tra đầu tư công
+
+_20/VBHN-VPQH · Chương IV > Mục 2_
+
+1. Hoạt động thanh tra việc quản lý và sử dụng vốn đầu tư công thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+2. Thanh tra hoạt động đầu tư công phải gắn với việc thực hiện chức năng, nhiệm vụ thanh tra của các cơ quan, tổ chức và phải đúng trình tự, thủ tục thanh tra theo quy định của pháp luật về thanh tra.
+
+3. Kết luận thanh tra về hoạt động đầu tư công được công khai theo quy định của pháp luật. Trường hợp phát hiện hành vi vi phạm pháp luật về đầu tư công, cơ quan thanh tra xử lý theo thẩm quyền hoặc chuyển hồ sơ tới cơ quan nhà nước có thẩm quyền để xử lý.
+
+### Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
+
+##### Điều 78. Nhiệm vụ, quyền hạn của Quốc hội
+
+_20/VBHN-VPQH · Chương V_
+
+1. Ban hành luật, nghị quyết về đầu tư công.
+
+2. Quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia sử dụng vốn đầu tư công.
+
+3. Quyết định và điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm.
+
+4. Điều chỉnh tiêu chí phân loại dự án quan trọng quốc gia.
+
+5. Giám sát việc thực hiện kế hoạch đầu tư công, chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; giám sát việc thực hiện pháp luật về đầu tư công.
+
+##### Điều 79. Nhiệm vụ, quyền hạn của Chính phủ
+
+_20/VBHN-VPQH · Chương V_
+
+1. Thống nhất quản lý nhà nước về đầu tư công.
+
+2. Trình Quốc hội ban hành luật, nghị quyết; trình Ủy ban Thường vụ Quốc hội ban hành pháp lệnh, nghị quyết về đầu tư công.
+
+3. Ban hành văn bản pháp luật về quản lý đầu tư công.
+
+4. Trình Quốc hội quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia.
+
+5. Quyết định chủ trương đầu tư chương trình đầu tư công theo quy định tại khoản 2 Điều 17 của Luật này.
+
+6. Lập và trình Quốc hội quyết định, điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm.
+
+7. Tổ chức thực hiện kế hoạch đầu tư công trung hạn và hằng năm.
+
+8. Báo cáo Quốc hội về tình hình thực hiện kế hoạch đầu tư công trung hạn và hằng năm, chương trình mục tiêu quốc gia, dự án quan trọng quốc gia.
+
+9. Tổ chức kiểm tra, thanh tra việc thực hiện kế hoạch đầu tư công trung hạn và hằng năm; kiểm tra thực hiện chương trình, dự án sử dụng vốn ngân sách trung ương, vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư, kiểm tra việc thực hiện các mục tiêu, chính sách đầu tư công của các địa phương.
+
+##### Điều 80. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
+
+_20/VBHN-VPQH · Chương V_
+
+Bộ Kế hoạch và Đầu tư là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước về đầu tư công và có nhiệm vụ, quyền hạn sau đây:
+
+1. Ban hành hoặc trình cấp có thẩm quyền ban hành văn bản pháp luật liên quan đến đầu tư công, các nguyên tắc, tiêu chí, định mức phân bổ và sử dụng vốn đầu tư công;
+
+2. Chủ trì, phối hợp với Bộ Tài chính báo cáo Chính phủ xác định vốn đầu tư ngân sách nhà nước chi cho đầu tư phát triển của quốc gia theo từng ngành, lĩnh vực trong kế hoạch đầu tư công trung hạn và hằng năm;
+
+3. Tổng hợp trình Chính phủ, Thủ tướng Chính phủ kế hoạch đầu tư công trung hạn và hằng năm của quốc gia;
+
+4. Tổng hợp trình Chính phủ, Thủ tướng Chính phủ xem xét, báo cáo Quốc hội, Ủy ban Thường vụ Quốc hội điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm của quốc gia;
+
+5. Chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và khả năng cân đối vốn theo quy định tại Điều 33 của Luật này;
+
+6. Chịu trách nhiệm trước Chính phủ thực hiện thống nhất quản lý nhà nước về các chương trình mục tiêu quốc gia;
+
+7. Tổ chức thực hiện, theo dõi, kiểm tra, đánh giá, thanh tra kế hoạch, chương trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công.
+
+##### Điều 81. Nhiệm vụ, quyền hạn của Bộ Tài chính
+
+_20/VBHN-VPQH · Chương V_
+
+1. Phối hợp với Bộ Kế hoạch và Đầu tư lập kế hoạch đầu tư công trung hạn và hằng năm.
+
+2. Phối hợp với Bộ Kế hoạch và Đầu tư báo cáo Chính phủ xác định vốn đầu tư nguồn ngân sách nhà nước chi cho đầu tư phát triển của quốc gia theo từng ngành, lĩnh vực trong kế hoạch đầu tư công trung hạn và hằng năm.
+
+3. Chủ trì, phối hợp với Bộ Kế hoạch và Đầu tư hướng dẫn cơ quan tài chính của địa phương cân đối kinh phí thường xuyên để thanh toán các chi phí lập, thẩm định, quyết định chủ trương đầu tư, phê duyệt quyết định đầu tư chương trình và bảo trì, vận hành dự án đưa vào sử dụng.
+
+4. Chủ trì trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công.
+
+5. Báo cáo Chính phủ tình hình giải ngân, quyết toán kế hoạch, chương trình, dự án.
+
+##### Điều 82. Nhiệm vụ, quyền hạn của Bộ, cơ quan trung ương
+
+_20/VBHN-VPQH · Chương V_
+
+1. Thực hiện chức năng quản lý nhà nước về đầu tư công theo quy định của pháp luật.
+
+2. Ban hành, hướng dẫn, kiểm tra, giám sát việc thực hiện tiêu chuẩn, quy chuẩn, định mức kinh tế - kỹ thuật.
+
+3. Chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và khả năng cân đối vốn các dự án theo quy định tại Điều 33 của Luật này.
+
+4.12 Quyết định chủ trương đầu tư dự án theo quy định tại khoản 5 và khoản 5a Điều 17 của Luật này, quyết định đầu tư dự án theo quy định tại khoản 2 Điều 35 của Luật này.
+
+5. Tổ chức lập kế hoạch đầu tư công.
+
+6. Theo dõi, đánh giá, giám sát, kiểm tra, thanh tra tình hình thực hiện kế hoạch, chương trình, dự án thuộc phạm vi quản lý.
+
+7. Báo cáo tình hình và kết quả thực hiện kế hoạch, chương trình, dự án.
+
+8. Phối hợp với Bộ, cơ quan trung ương và địa phương thực hiện kế hoạch, chương trình, dự án theo chức năng, nhiệm vụ được giao.
+
+##### Điều 83. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
+
+_20/VBHN-VPQH · Chương V_
+
+1.13 Quyết định chủ trương đầu tư chương trình, dự án theo quy định tại các khoản 5a, 6 và 7 Điều 17 của Luật này.
+
+2. Xem xét, cho ý kiến về kế hoạch đầu tư công trung hạn và hằng năm của địa phương, bao gồm danh mục và mức vốn bố trí cho từng dự án sử dụng vốn ngân sách trung ương bổ sung có mục tiêu.
+
+3. Quyết định kế hoạch đầu tư công trung hạn và hằng năm của địa phương, bao gồm toàn bộ danh mục và mức vốn bố trí cho từng dự án sử dụng vốn ngân sách địa phương.
+
+4. Giám sát các dự án sử dụng vốn đầu tư công được giao cho địa phương quản lý, bao gồm vốn ngân sách trung ương, vốn ngân sách địa phương, vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do địa phương quản lý.
+
+##### Điều 84. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh
+
+_20/VBHN-VPQH · Chương V_
+
+1. Thực hiện quản lý nhà nước về đầu tư công trên địa bàn theo quy định của pháp luật.
+
+2. Trình Hội đồng nhân dân cấp tỉnh các nội dung sau đây:
+
+a) Quyết định chủ trương đầu tư chương trình, dự án đầu tư công sử dụng vốn ngân sách địa phương;
+
+b) Xem xét, có ý kiến về chủ trương đầu tư dự án thuộc thẩm quyền quyết định chủ trương đầu tư của Thủ tướng Chính phủ theo quy định tại khoản 4 Điều 17 của Luật này;
+
+c) Xem xét, quyết định kế hoạch đầu tư công trung hạn và hằng năm theo danh mục và mức vốn bố trí cho từng dự án do địa phương quản lý.
+
+3. Chủ tịch Ủy ban nhân dân cấp tỉnh được ủy quyền cho cấp phó hoặc người đứng đầu cơ quan chuyên môn quyết định đầu tư đối với dự án nhóm B, nhóm C thuộc cấp tỉnh quản lý, trừ dự án quy định tại điểm c khoản 1 Điều 35 của Luật này.
+
+4. Tổ chức thực hiện và theo dõi, đánh giá kế hoạch đầu tư công thuộc nguồn vốn đầu tư công do cấp mình quản lý.
+
+5. Phối hợp với Bộ, cơ quan trung ương tổ chức thực hiện, theo dõi, kiểm tra, đánh giá chương trình, dự án trên địa bàn tỉnh.
+
+##### Điều 85. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện, cấp xã
+
+_20/VBHN-VPQH · Chương V_
+
+1. Tổ chức lập kế hoạch đầu tư công trung hạn và hằng năm thuộc cấp mình quản lý.
+
+2. Tổ chức thẩm định chương trình, dự án thuộc cấp mình quản lý.
+
+3. Trình Hội đồng nhân dân cùng cấp các nội dung sau đây:
+
+a) Quyết định chủ trương đầu tư chương trình, dự án đầu tư công sử dụng vốn ngân sách địa phương, bao gồm vốn bổ sung có mục tiêu từ ngân sách cấp trên;
+
+b) Tham gia ý kiến về chủ trương đầu tư dự án thuộc thẩm quyền quyết định chủ trương đầu tư của Thủ tướng Chính phủ theo quy định tại khoản 4 Điều 17 của Luật này và của Hội đồng nhân dân cấp trên;
+
+c) Quyết định kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương do cấp mình quản lý.
+
+4. Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã quyết định đầu tư chương trình, dự án theo quy định tại khoản 4 Điều 35 của Luật này.
+
+5. Tổ chức thực hiện, theo dõi, đánh giá, kiểm tra, thanh tra kế hoạch, chương trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công theo phân cấp quản lý.
+
+6. Phối hợp với cơ quan, tổ chức có liên quan triển khai thực hiện, theo dõi, kiểm tra, đánh giá chương trình, dự án trên địa bàn.
+
+##### Điều 86. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
+
+_20/VBHN-VPQH · Chương V_
+
+1. Quyết định kế hoạch kiểm toán hằng năm về kế hoạch, chương trình, dự án và báo cáo Quốc hội trước khi thực hiện.
+
+2. Tổ chức thực hiện kế hoạch kiểm toán hằng năm, kiểm toán chuyên đề và thực hiện kiểm toán về kế hoạch, chương trình, dự án theo yêu cầu của Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước, Chính phủ, Thủ tướng Chính phủ.
+
+3. Báo cáo Quốc hội, Ủy ban Thường vụ Quốc hội kết quả kiểm toán năm, kiểm toán chuyên đề và kết quả thực hiện kiến nghị kiểm toán về kế hoạch, chương trình, dự án.
+
+4. Tổ chức công bố, công khai báo cáo kiểm toán về kế hoạch, chương trình, dự án theo quy định của pháp luật.
+
+##### Điều 87. Nhiệm vụ, quyền hạn của Mặt trận Tổ quốc Việt Nam
+
+_20/VBHN-VPQH · Chương V_
+
+1. Chủ trì tổ chức giám sát đầu tư của cộng đồng và phản biện xã hội đối với các chương trình, dự án theo quy định tại khoản 1 và khoản 3 Điều 74 của Luật này và quy định khác của pháp luật có liên quan.
+
+2. Tổ chức lấy ý kiến cộng đồng về chủ trương đầu tư các chương trình, dự án trên địa bàn theo quy định tại khoản 2 Điều 74 của Luật này và theo quy định của pháp luật về thực hiện dân chủ ở xã, phường, thị trấn.
+
+##### Điều 88. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân trong việc đề xuất chủ trương đầu tư
+
+_20/VBHN-VPQH · Chương V_
+
+1. Đề xuất chương trình, dự án phù hợp với chiến lược, kế hoạch phát triển kinh tế - xã hội và quy hoạch có liên quan theo quy định của pháp luật về quy hoạch trong từng thời kỳ.
+
+2. Bảo đảm huy động và cân đối được nguồn lực để thực hiện chương trình, dự án hoàn thành đúng tiến độ, thời gian quy định.
+
+3. Đề xuất cấp có thẩm quyền xem xét, quyết định chủ trương đầu tư khi chương trình không trùng lặp với chương trình khác và với nhiệm vụ thường xuyên theo chức năng, nhiệm vụ được giao.
+
+4. Chịu trách nhiệm về thông tin, số liệu liên quan đến chương trình, dự án đề xuất.
+
+##### Điều 89. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến quyết định chủ trương đầu tư
+
+_20/VBHN-VPQH · Chương V_
+
+1. Cơ quan, tổ chức, cá nhân và người đứng đầu tổ chức quyết định chủ trương đầu tư chương trình, dự án đáp ứng quy định tại Điều 18 của Luật này.
+
+2. Cơ quan, tổ chức, cá nhân và người đứng đầu tổ chức quyết định chủ trương đầu tư chương trình, dự án có thời gian thực hiện trong 02 kỳ kế hoạch đầu tư công trung hạn liên tiếp phải bảo đảm tổng số giá trị tổng mức đầu tư của các chương trình, dự án phải thực hiện trong kế hoạch đầu tư công trung hạn giai đoạn sau không vượt quá 20% tổng số vốn kế hoạch đầu tư công trung hạn giai đoạn trước của Bộ, cơ quan trung ương, địa phương đó.
+
+##### Điều 90. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư liên quan đến lập chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Chịu trách nhiệm trước pháp luật về nội dung của hồ sơ trình cấp có thẩm quyền thẩm định, thẩm tra, quyết định.
+
+2. Cung cấp các tài liệu cần thiết cho các cơ quan thẩm định, thẩm tra chương trình, dự án.
+
+3. Đề xuất các giải pháp huy động các nguồn vốn để thực hiện chương trình, dự án theo đúng tiến độ, thời gian quy định.
+
+4. Chịu trách nhiệm trước pháp luật về lập chương trình, dự án.
+
+##### Điều 91. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân quyết định đầu tư chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Quyết định đầu tư chương trình, dự án đúng chủ trương đầu tư đã được cấp có thẩm quyền quyết định, phù hợp với khả năng cân đối vốn thuộc nguồn vốn cấp mình quản lý, theo đúng tiêu chuẩn, quy chuẩn trong đầu tư và kết quả thẩm định.
+
+2. Tổ chức thẩm định chương trình, dự án trước khi phê duyệt, bao gồm thẩm định nguồn vốn và khả năng cân đối vốn.
+
+3. Cân đối vốn để thanh toán các chi phí lập, thẩm định chương trình, dự án thuộc cấp mình quản lý.
+
+4. Chỉ đạo chủ chương trình, chủ đầu tư thực hiện chương trình, dự án đúng tiến độ, bảo đảm chất lượng trong phạm vi kế hoạch đầu tư được duyệt.
+
+5. Quyết định việc điều chỉnh, tạm ngừng, hủy bỏ chương trình, dự án.
+
+6. Tổ chức theo dõi, kiểm tra, đánh giá chương trình, dự án và hoạt động của chủ chương trình, chủ đầu tư trong quá trình thực hiện chương trình, dự án.
+
+7. Chịu trách nhiệm trước pháp luật về hành vi vi phạm quy định về thẩm quyền trong quá trình lựa chọn chủ chương trình, chủ đầu tư.
+
+##### Điều 92. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến tư vấn thiết kế chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Tổ chức tư vấn thiết kế có quyền yêu cầu chủ chương trình, chủ đầu tư cung cấp thông tin, tài liệu liên quan đến việc thiết kế chương trình, dự án.
+
+2. Thiết kế chương trình, dự án theo đúng quy chuẩn, tiêu chuẩn, định mức và giải pháp kỹ thuật bảo đảm chất lượng; không được thiết kế vượt quá quy chuẩn, tiêu chuẩn, định mức quy định.
+
+3. Chịu trách nhiệm về kết quả thiết kế chương trình, dự án.
+
+##### Điều 93. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến thẩm định kế hoạch, chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Cơ quan, tổ chức, cá nhân liên quan đến thẩm định kế hoạch, chương trình, dự án thực hiện việc thẩm định theo quy định của pháp luật, chịu trách nhiệm về kết quả thẩm định và những kiến nghị của mình.
+
+2. Việc thẩm định cần bảo đảm tính độc lập, trung thực, khách quan, tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+##### Điều 94. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư trong quản lý, thực hiện chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Tổ chức quản lý, thực hiện chương trình, dự án, bảo đảm đúng mục tiêu, tiến độ, chất lượng và hiệu quả của chương trình, dự án.
+
+2. Báo cáo, cung cấp thông tin cho các cơ quan quản lý, cơ quan Mặt trận Tổ quốc Việt Nam các cấp về việc thực hiện chương trình, dự án theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+##### Điều 95. Quyền và trách nhiệm của Ban quản lý chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Đề xuất các phương án, giải pháp và tổ chức quản lý, thực hiện chương trình, dự án bảo đảm đúng mục tiêu, tiến độ, chất lượng theo ủy quyền của chủ chương trình, chủ đầu tư.
+
+2. Báo cáo chủ chương trình, chủ đầu tư về tình hình triển khai thực hiện chương trình, dự án.
+
+##### Điều 96. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân thực hiện theo dõi, đánh giá và kiểm tra kế hoạch, chương trình, dự án
+
+_20/VBHN-VPQH · Chương V_
+
+1. Người đứng đầu Bộ, cơ quan trung ương và địa phương, Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã, chủ chương trình, chủ đầu tư chịu trách nhiệm về hậu quả do không tổ chức thực hiện theo dõi, đánh giá, kiểm tra kế hoạch, chương trình, dự án hoặc không báo cáo theo quy định.
+
+2. Cơ quan, tổ chức, cá nhân được giao nhiệm vụ thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án phải chịu trách nhiệm về nội dung các báo cáo của mình.
+
+3. Chủ chương trình, chủ đầu tư chịu trách nhiệm về nội dung báo cáo và chịu trách nhiệm theo quy định của pháp luật do báo cáo, cung cấp thông tin không chính xác về tình hình thực hiện đầu tư trong phạm vi quản lý.
+
+##### Điều 97. Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công
+
+_20/VBHN-VPQH · Chương V_
+
+1. Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công được xây dựng, triển khai thống nhất trên phạm vi cả nước phục vụ cho hoạt động quản lý nhà nước về đầu tư công, bao gồm việc tổng hợp, báo cáo, giao, điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm; theo dõi, đánh giá chương trình, dự án đầu tư công; quản lý, lưu trữ, công khai dữ liệu theo quy định.
+
+2. Trách nhiệm xây dựng, quản lý, triển khai và ứng dụng Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công được quy định như sau:
+
+a) Bộ Kế hoạch và Đầu tư tổ chức xây dựng, quản lý, triển khai Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công;
+
+b) Bộ, cơ quan trung ương và địa phương triển khai ứng dụng Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công trong phạm vi quản lý.
+
+3. Thông tin, dữ liệu thuộc Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công là thông tin, dữ liệu gốc của các chương trình, dự án và kế hoạch đầu tư công.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 98. Xử lý vi phạm
+
+_20/VBHN-VPQH · Chương V_
+
+Cơ quan, tổ chức, cá nhân có hành vi vi phạm quy định của Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+
+### Chương VI. ĐIỀU KHOẢN THI HÀNH14
+
+##### Điều 99. Sửa đổi điểm a khoản 2 Điều 25 của Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14
+
+_20/VBHN-VPQH · Chương VI_
+
+Sửa đổi điểm a khoản 2 Điều 25 của Luật Bảo vệ môi trường như sau:
+
+“a) Quyết định chủ trương đầu tư dự án đối với các đối tượng quy định tại Điều 18 của Luật này trong trường hợp pháp luật quy định dự án phải quyết định chủ trương đầu tư.
+
+Đối với dự án đầu tư công, cấp có thẩm quyền căn cứ đánh giá sơ bộ tác động môi trường để quyết định chủ trương đầu tư; căn cứ đánh giá tác động môi trường để quyết định đầu tư đối với các đối tượng quy định tại Điều 18 của Luật này. Chính phủ quy định chi tiết đối tượng, nội dung đánh giá sơ bộ tác động môi trường;”.
+
+##### Điều 100. Hiệu lực thi hành
+
+_20/VBHN-VPQH · Chương VI_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2020.
+
+2. Luật Đầu tư công số 49/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 3 và khoản 5 Điều 101 của Luật này.
+
+##### Điều 101. Quy định chuyển tiếp
+
+_20/VBHN-VPQH · Chương VI_
+
+1. Đối với chương trình, dự án đã được bố trí vốn trong kế hoạch đầu tư được cấp có thẩm quyền quyết định đầu tư trước ngày 01 tháng 01 năm 2015 mà không được bố trí vốn trong kế hoạch đầu tư công trung hạn giai đoạn 2016 - 2020 thì việc điều chỉnh quyết định đầu tư chương trình, dự án được thực hiện theo quy định của Luật này.
+
+2. Đối với chương trình, dự án đã được quyết định chủ trương đầu tư, quyết định đầu tư theo quy định của Luật Đầu tư công số 49/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14 mà chưa có trong kế hoạch đầu tư công được cấp có thẩm quyền quyết định thì việc điều chỉnh quyết định chủ trương đầu tư, quyết định đầu tư chương trình, dự án được thực hiện theo quy định của Luật này.
+
+3. Chương trình, dự án đã hoàn thành thủ tục lập, thẩm định trước ngày Luật này có hiệu lực thì tiếp tục thủ tục trình cấp có thẩm quyền xem xét, quyết định theo quy định của Luật Đầu tư công số 49/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14 và các văn bản quy định chi tiết, hướng dẫn thi hành.
+
+4. Chỉ bố trí vốn kế hoạch đầu tư công để thanh toán nợ đọng xây dựng cơ bản phát sinh trước ngày 01 tháng 01 năm 2015.
+
+5. Đối với kế hoạch vốn đầu tư công năm 2019 và năm 2020, các Bộ, cơ quan trung ương, địa phương được phép thực hiện và giải ngân theo quy định của Luật Đầu tư công số 49/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14 và các văn bản quy định chi tiết, hướng dẫn thi hành./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 20/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
+|---|---|

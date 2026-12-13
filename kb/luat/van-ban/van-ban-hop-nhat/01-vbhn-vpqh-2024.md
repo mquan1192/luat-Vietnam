@@ -1568,7 +1568,7 @@ a) Hoạt động thủy sản trong vùng biển Việt Nam theo nội dung ghi
 
 b) Được cung cấp thông tin liên quan đến hoạt động thủy sản theo quy định của pháp luật Việt Nam khi có yêu cầu;
 
-c) Ðược Nhà nước Việt Nam bảo vệ quyền và lợi ích hợp pháp trong quá trình hoạt động thủy sản tại Việt Nam.
+c) Được Nhà nước Việt Nam bảo vệ quyền và lợi ích hợp pháp trong quá trình hoạt động thủy sản tại Việt Nam.
 
 2. Tổ chức, cá nhân nước ngoài có tàu hoạt động thủy sản trong vùng biển Việt Nam có nghĩa vụ sau đây:
 

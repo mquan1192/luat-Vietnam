@@ -29,11 +29,129 @@ fetched_at: 2026-12-13T06:06:34.400890467+00:00
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 
+## Mục lục
+
+- **Chương I. NHỮNG QUY ĐỊNH CHUNG**
+  - Điều 1
+  - Điều 2
+  - Điều 3. Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+  - Điều 4
+  - Điều 5
+  - Điều 6
+  - Điều 7. Danh hiệu thi đua gồm:
+  - Điều 8. Các hình thức khen thưởng gồm:
+  - Điều 9
+  - Điều 10
+  - Điều 11
+  - Điều 12
+  - Điều 13
+  - Điều 14. Nghiêm cấm các hành vi sau đây:
+- **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA**
+  - Điều 15
+  - Điều 16. Nội dung tổ chức phong trào thi đua gồm:
+  - Điều 17. Cơ quan, tổ chức, đơn vị phát động phong trào thi đua có trách nhiệm:
+  - Điều 18
+  - Điều 19. Cơ quan làm công tác thi đua, khen thưởng có trách nhiệm:
+  - Điều 20
+  - Điều 21
+  - Điều 22
+  - Điều 23
+  - Điều 24
+  - Điều 25
+  - Điều 26
+  - Điều 27
+  - Điều 28
+  - Điều 29
+  - Điều 30
+  - Điều 31
+- **Chương III. HÌNH THỨC, ĐỐI TƯỢNG, TIÊU CHUẨN KHEN THƯỞNG**
+- **Mục 1. HUÂN CHƯƠNG**
+  - Điều 32
+  - Điều 33
+  - Điều 34
+  - Điều 35
+  - Điều 36
+  - Điều 37
+  - Điều 38
+  - Điều 39
+  - Điều 40
+  - Điều 41
+  - Điều 42
+  - Điều 43
+  - Điều 44
+  - Điều 45
+  - Điều 46
+  - Điều 47
+  - Điều 48
+  - Điều 49
+  - Điều 50
+  - Điều 51
+- **Mục 2. HUY CHƯƠNG**
+  - Điều 52
+  - Điều 53
+  - Điều 54
+  - Điều 55
+  - Điều 56
+  - Điều 57
+- **Mục 3. DANH HIỆU VINH DỰ NHÀ NƯỚC**
+  - Điều 58
+  - Điều 59. Danh hiệu “Bà mẹ Việt Nam Anh hùng” để tặng hoặc truy tặng cho những Bà mẹ có nhiều cống hiến, hy sinh vì sự nghiệp giải phóng dân tộc, xây dựng, bảo vệ
+  - Điều 60
+  - Điều 61
+  - Điều 64
+  - Điều 65
+- **Mục 4. “GIẢI THƯỞNG HỒ CHÍ MINH”, “GIẢI THƯỞNG NHÀ NƯỚC”**
+  - Điều 66
+  - Điều 67
+  - Điều 68
+- **Mục 5. KỶ NIỆM CHƯƠNG, HUY HIỆU**
+  - Điều 69
+- **Mục 6. BẰNG KHEN**
+  - Điều 70
+  - Điều 71
+  - Điều 72
+  - Điều 73
+- **Mục 7. GIẤY KHEN**
+  - Điều 74
+  - Điều 75
+  - Điều 76
+- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG, THỦ TỤC, HỒ SƠ XÉT ĐỀ NGHỊ DANH HIỆU THI ĐUA VÀ KHEN THƯỞNG63**
+- **Mục 1. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG**
+  - Điều 77. Chủ tịch nước quyết định tặng huân chương, huy chương, “Giải thưởng Hồ
+  - Điều 78. Chính phủ quyết định tặng “Cờ thi đua của Chính phủ”.
+  - Điều 79. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chánh án
+  - Điều 81
+  - Điều 82. Việc tổ chức lễ trao tặng các danh hiệu thi đua và hình thức khen thưởng do
+- **Mục 2. THỦ TỤC VÀ HỒ SƠ ĐỀ NGHỊ**
+  - Điều 83
+  - Điều 84
+  - Điều 85
+  - Điều 86
+- **Chương V. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, TẬP THỂ ĐƯỢC TẶNG DANH HIỆU THI ĐUA VÀ KHEN THƯỞNG70**
+  - Điều 87
+  - Điều 88
+  - Điều 89
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CÔNG TÁC THI ĐUA, KHEN THƯỞNG**
+  - Điều 90. Nội dung quản lý nhà nước về thi đua, khen thưởng bao gồm:
+  - Điều 91
+  - Điều 92
+  - Điều 93
+  - Điều 94
+  - Điều 95
+- **Chương VII. XỬ LÝ VI PHẠM**
+  - Điều 96
+  - Điều 97
+  - Điều 98
+- **Chương VIII. ĐIỀU KHOẢN THI HÀNH72**
+  - Điều 99
+  - Điều 100
+  - Điều 101
+  - Điều 102. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2004.
+  - Điều 103
+
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 08.01.2015 10:44:47 +07:00 CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -63,15 +181,23 @@ Luật này sửa đổi, bổ sung một số điều của Luật thi đua, kh
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật di sản văn hóa số 28/2001/QH10.” Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng có căn cứ ban hành như sau:
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
-Điều 1 Luật này quy định về đối tượng, phạm vi, nguyên tắc, hình thức, tiêu chuẩn, thẩm quyền và trình tự, thủ tục thi đua, khen thưởng.
+##### Điều 1
 
-Điều 2 Luật này áp dụng đối với cá nhân, tập thể người Việt Nam, người Việt Nam ở nước ngoài và cá nhân, tập thể người nước ngoài.
+_16/VBHN-VPQH · Chương I_
 
-Điều 3 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+Luật này quy định về đối tượng, phạm vi, nguyên tắc, hình thức, tiêu chuẩn, thẩm quyền và trình tự, thủ tục thi đua, khen thưởng.
+
+##### Điều 2
+
+_16/VBHN-VPQH · Chương I_
+
+Luật này áp dụng đối với cá nhân, tập thể người Việt Nam, người Việt Nam ở nước ngoài và cá nhân, tập thể người nước ngoài.
+
+##### Điều 3. Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+
+_16/VBHN-VPQH · Chương I_
 
 1. Thi đua là hoạt động có tổ chức với sự tham gia tự nguyện của cá nhân, tập thể nhằm phấn đấu đạt được thành tích tốt nhất trong xây dựng và bảo vệ Tổ quốc.
 
@@ -79,17 +205,23 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 3. Danh hiệu thi đua là hình thức ghi nhận, biểu dương, tôn vinh cá nhân, tập thể có thành tích trong phong trào thi đua.
 
-Điều 42 Nhà nước thực hiện khen thưởng qua tổng kết thành tích các giai đoạn cách mạng, khen thưởng theo công trạng và thành tích đạt được, khen thưởng quá trình cống hiến và khen thưởng đối ngoại.
+##### Điều 4
 
-Điều 53 Mục tiêu của thi đua nhằm tạo động lực động viên, lôi cuốn, khuyến khích mọi cá nhân, tập thể phát huy truyền thống yêu nước, năng động, sáng tạo vươn lên hoàn thành tốt nhiệm vụ được giao vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.
+_16/VBHN-VPQH · Chương I_
+
+Nhà nước thực hiện khen thưởng qua tổng kết thành tích các giai đoạn cách mạng, khen thưởng theo công trạng và thành tích đạt được, khen thưởng quá trình cống hiến và khen thưởng đối ngoại.
+
+##### Điều 5
+
+_16/VBHN-VPQH · Chương I_
+
+Mục tiêu của thi đua nhằm tạo động lực động viên, lôi cuốn, khuyến khích mọi cá nhân, tập thể phát huy truyền thống yêu nước, năng động, sáng tạo vươn lên hoàn thành tốt nhiệm vụ được giao vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng số 15/2003/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 47/2005/QH11 và Luật số 32/2009/QH12.” Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 ##### Điều 6
 
@@ -113,7 +245,9 @@ d) Kết hợp chặt chẽ động viên tinh thần với khuyến khích bằ
 
 3.5 Bảo đảm nguyên tắc bình đẳng giới trong thi đua, khen thưởng.
 
-Điều 7 Danh hiệu thi đua gồm:
+##### Điều 7. Danh hiệu thi đua gồm:
+
+_16/VBHN-VPQH · Chương I_
 
 1. Danh hiệu thi đua đối với cá nhân;
 
@@ -121,7 +255,9 @@ d) Kết hợp chặt chẽ động viên tinh thần với khuyến khích bằ
 
 3. Danh hiệu thi đua đối với hộ gia đình.
 
-Điều 8 Các hình thức khen thưởng gồm:
+##### Điều 8. Các hình thức khen thưởng gồm:
+
+_16/VBHN-VPQH · Chương I_
 
 1. Huân chương;
 
@@ -137,15 +273,19 @@ d) Kết hợp chặt chẽ động viên tinh thần với khuyến khích bằ
 
 7. Giấy khen.
 
-Điều 9 Cơ quan, tổ chức, cá nhân có thẩm quyền có trách nhiệm chỉ đạo, tổ chức thực hiện công tác thi đua, khen thưởng theo quy định của pháp luật.
+##### Điều 9
+
+_16/VBHN-VPQH · Chương I_
+
+Cơ quan, tổ chức, cá nhân có thẩm quyền có trách nhiệm chỉ đạo, tổ chức thực hiện công tác thi đua, khen thưởng theo quy định của pháp luật.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 10
 
-Điều 10
+_16/VBHN-VPQH · Chương I_
 
 1. Căn cứ xét tặng danh hiệu thi đua:
 
@@ -165,13 +305,21 @@ b) Phạm vi, mức độ ảnh hưởng của thành tích;
 
 c) Trách nhiệm và hoàn cảnh cụ thể lập được thành tích.
 
-Điều 11 Nhà nước bảo đảm mọi quyền lợi về tinh thần và vật chất của cá nhân, tập thể được khen thưởng theo quy định của pháp luật.
+##### Điều 11
+
+_16/VBHN-VPQH · Chương I_
+
+Nhà nước bảo đảm mọi quyền lợi về tinh thần và vật chất của cá nhân, tập thể được khen thưởng theo quy định của pháp luật.
 
 Nhà nước dành ngân sách thích đáng cho công tác thi đua, khen thưởng;
 
 khuyến khích mọi cá nhân, tập thể người Việt Nam và nước ngoài tham gia đóng góp vào Quỹ thi đua, khen thưởng của Nhà nước.
 
-Điều 12 Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và các tổ chức xã hội khác trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm:
+##### Điều 12
+
+_16/VBHN-VPQH · Chương I_
+
+Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và các tổ chức xã hội khác trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm:
 
 1. Tuyên truyền, động viên các thành viên của mình và tham gia với các cơ quan chức năng tuyên truyền, động viên nhân dân thực hiện pháp luật về thi đua, khen thưởng;
 
@@ -179,9 +327,15 @@ khuyến khích mọi cá nhân, tập thể người Việt Nam và nước ngo
 
 3. Giám sát việc thực hiện pháp luật về thi đua, khen thưởng.
 
-Điều 13 Các cơ quan thông tin đại chúng có trách nhiệm thường xuyên tuyên truyền, phổ biến, nêu gương các điển hình tiên tiến, người tốt, việc tốt, cổ động phong trào thi đua, khen thưởng.
+##### Điều 13
 
-Điều 14 Nghiêm cấm các hành vi sau đây:
+_16/VBHN-VPQH · Chương I_
+
+Các cơ quan thông tin đại chúng có trách nhiệm thường xuyên tuyên truyền, phổ biến, nêu gương các điển hình tiên tiến, người tốt, việc tốt, cổ động phong trào thi đua, khen thưởng.
+
+##### Điều 14. Nghiêm cấm các hành vi sau đây:
+
+_16/VBHN-VPQH · Chương I_
 
 1. Tổ chức thi đua, khen thưởng trái với chính sách, pháp luật của Nhà nước;
 
@@ -195,11 +349,11 @@ lợi dụng thi đua, khen thưởng để vụ lợi;
 
 5. Lãng phí tài sản của Nhà nước, của tập thể trong thi đua, khen thưởng.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 ### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
 
-Điều 15
+##### Điều 15
+
+_16/VBHN-VPQH · Chương II_
 
 1. Hình thức tổ chức thi đua gồm:
 
@@ -213,7 +367,9 @@ a) Toàn quốc;
 
 b) Bộ, ban, ngành, đoàn thể, địa phương và cơ sở.
 
-Điều 16 Nội dung tổ chức phong trào thi đua gồm:
+##### Điều 16. Nội dung tổ chức phong trào thi đua gồm:
+
+_16/VBHN-VPQH · Chương II_
 
 1. Xác định mục tiêu, phạm vi, đối tượng và nội dung thi đua;
 
@@ -225,7 +381,9 @@ b) Bộ, ban, ngành, đoàn thể, địa phương và cơ sở.
 
 5. Sơ kết, tổng kết và khen thưởng thi đua.
 
-Điều 17 Cơ quan, tổ chức, đơn vị phát động phong trào thi đua có trách nhiệm:
+##### Điều 17. Cơ quan, tổ chức, đơn vị phát động phong trào thi đua có trách nhiệm:
+
+_16/VBHN-VPQH · Chương II_
 
 1. Tổ chức phong trào thi đua gắn với lao động, sản xuất, học tập, công tác và chiến đấu;
 
@@ -237,19 +395,21 @@ b) Bộ, ban, ngành, đoàn thể, địa phương và cơ sở.
 
 5. Thực hiện tốt chính sách khen thưởng nhằm động viên mọi người tích cực thi đua lao động, sản xuất, học tập, công tác và chiến đấu.
 
-Điều 18
+##### Điều 18
+
+_16/VBHN-VPQH · Chương II_
 
 1. Chủ tịch nước, Thủ tướng Chính phủ phát động, chỉ đạo phong trào thi đua trong phạm vi cả nước.
 
 2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ; lãnh đạo ban, ngành, cơ quan, tổ chức ở trung ương phát động, chỉ đạo phong trào thi đua trong ngành và lĩnh vực do mình phụ trách.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 3. Chủ tịch Ủy ban nhân dân các cấp phát động, chỉ đạo phong trào thi đua trong phạm vi địa phương.
 
 4. Lãnh đạo các cơ quan, tổ chức, đơn vị phát động, chỉ đạo phong trào thi đua trong phạm vi cơ quan, tổ chức, đơn vị.
 
-Điều 19 Cơ quan làm công tác thi đua, khen thưởng có trách nhiệm:
+##### Điều 19. Cơ quan làm công tác thi đua, khen thưởng có trách nhiệm:
+
+_16/VBHN-VPQH · Chương II_
 
 1. Tham mưu, đề xuất chủ trương trong công tác thi đua.
 
@@ -259,7 +419,9 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 4. Tham mưu việc sơ kết, tổng kết, đề xuất khen thưởng và kiến nghị đổi mới công tác thi đua, khen thưởng.
 
-Điều 20
+##### Điều 20
+
+_16/VBHN-VPQH · Chương II_
 
 1. Danh hiệu thi đua đối với cá nhân gồm:
 
@@ -287,21 +449,33 @@ d) “Tập thể lao động tiên tiến”, “Đơn vị tiên tiến”;
 
 4. Các danh hiệu thi đua được xét tặng hàng năm hoặc theo đợt.
 
-Điều 216 Danh hiệu “Chiến sĩ thi đua toàn quốc” được xét tặng cho cá nhân có thành tích tiêu biểu xuất sắc nhất được lựa chọn trong số những cá nhân có hai lần liên tục đạt danh hiệu Chiến sĩ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương.
+##### Điều 21
+
+_16/VBHN-VPQH · Chương II_
+
+Danh hiệu “Chiến sĩ thi đua toàn quốc” được xét tặng cho cá nhân có thành tích tiêu biểu xuất sắc nhất được lựa chọn trong số những cá nhân có hai lần liên tục đạt danh hiệu Chiến sĩ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 22
 
-Điều 22 Danh hiệu Chiến sĩ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương được xét tặng cho cá nhân có thành tích tiêu biểu xuất sắc trong số những cá nhân có ba lần liên tục đạt danh hiệu “Chiến sĩ thi đua cơ sở”.
+_16/VBHN-VPQH · Chương II_
 
-Điều 23 Danh hiệu “Chiến sĩ thi đua cơ sở” được xét tặng cho cá nhân đạt các tiêu chuẩn sau:
+Danh hiệu Chiến sĩ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương được xét tặng cho cá nhân có thành tích tiêu biểu xuất sắc trong số những cá nhân có ba lần liên tục đạt danh hiệu “Chiến sĩ thi đua cơ sở”.
+
+##### Điều 23
+
+_16/VBHN-VPQH · Chương II_
+
+Danh hiệu “Chiến sĩ thi đua cơ sở” được xét tặng cho cá nhân đạt các tiêu chuẩn sau:
 
 1. Đạt các tiêu chuẩn của danh hiệu “Lao động tiên tiến” hoặc “Chiến sĩ tiên tiến”;
 
 2.7 Có sáng kiến là giải pháp kỹ thuật, giải pháp quản lý, giải pháp tác nghiệp hoặc giải pháp ứng dụng tiến bộ kỹ thuật để tăng năng suất lao động, tăng hiệu quả công tác được cơ sở công nhận hoặc có đề tài nghiên cứu khoa học đã nghiệm thu được áp dụng hoặc mưu trí, sáng tạo trong chiến đấu, phục vụ chiến đấu, hoàn thành xuất sắc nhiệm vụ được đơn vị công nhận.
 
-Điều 248
+##### Điều 24
+
+_16/VBHN-VPQH · Chương II_
 
 1. Danh hiệu “Lao động tiên tiến” được xét tặng cho cán bộ, công chức, viên chức đạt các tiêu chuẩn sau:
 
@@ -327,9 +501,9 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 25
 
-Điều 25
+_16/VBHN-VPQH · Chương II_
 
 “Cờ thi đua của Chính phủ” được xét tặng cho tập thể đạt các tiêu chuẩn sau:
 
@@ -339,7 +513,11 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 3. Nội bộ đoàn kết, đi đầu trong việc thực hành tiết kiệm, chống lãng phí, chống tham nhũng và các tệ nạn xã hội khác.
 
-Điều 26 Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương được xét tặng cho tập thể thuộc bộ, ngành, cơ quan ngang bộ, cơ quan thuộc Chính phủ, đoàn thể trung ương, tỉnh, thành phố trực thuộc Trung ương đạt các tiêu chuẩn sau:
+##### Điều 26
+
+_16/VBHN-VPQH · Chương II_
+
+Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương được xét tặng cho tập thể thuộc bộ, ngành, cơ quan ngang bộ, cơ quan thuộc Chính phủ, đoàn thể trung ương, tỉnh, thành phố trực thuộc Trung ương đạt các tiêu chuẩn sau:
 
 1. Hoàn thành vượt mức các chỉ tiêu thi đua và nhiệm vụ được giao trong năm;
 
@@ -349,7 +527,9 @@ là tập thể tiêu biểu xuất sắc của cấp bộ, ngành, tỉnh, đo�
 
 3. Nội bộ đoàn kết, tích cực thực hành tiết kiệm, chống lãng phí, chống tham nhũng và các tệ nạn xã hội khác.
 
-Điều 27
+##### Điều 27
+
+_16/VBHN-VPQH · Chương II_
 
 1. Danh hiệu “Tập thể lao động xuất sắc” được xét tặng cho tập thể đạt các tiêu chuẩn sau:
 
@@ -365,9 +545,11 @@ d) Có cá nhân đạt danh hiệu “Chiến sĩ thi đua cơ sở” và khô
 
 2. Tập thể thuộc lực lượng vũ trang nhân dân đạt các tiêu chuẩn quy định tại các điểm a, b, d và đ khoản 1 Điều này có 100% cá nhân trong tập thể hoàn thành Khoản này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 nhiệm vụ được giao, trong đó có ít nhất 70% cá nhân đạt danh hiệu “Chiến sĩ tiên tiến” thì được xét tặng danh hiệu “Đơn vị quyết thắng”.
+nhiệm vụ được giao, trong đó có ít nhất 70% cá nhân đạt danh hiệu “Chiến sĩ tiên tiến” thì được xét tặng danh hiệu “Đơn vị quyết thắng”.
 
-Điều 28
+##### Điều 28
+
+_16/VBHN-VPQH · Chương II_
 
 1. Danh hiệu “Tập thể lao động tiên tiến” được xét tặng cho tập thể đạt các tiêu chuẩn sau:
 
@@ -381,7 +563,11 @@ d) Nội bộ đoàn kết, chấp hành tốt chủ trương, chính sách củ
 
 2. Tập thể thuộc lực lượng vũ trang nhân dân đạt các tiêu chuẩn quy định tại các điểm a, b và d khoản 1 Điều này có trên 50% cá nhân trong tập thể đạt danh hiệu “Chiến sĩ tiên tiến” thì được xét tặng danh hiệu “Đơn vị tiên tiến”.
 
-Điều 29 Danh hiệu “Gia đình văn hóa” ở xã, phường, thị trấn được xét tặng cho hộ gia đình đạt các tiêu chuẩn sau:
+##### Điều 29
+
+_16/VBHN-VPQH · Chương II_
+
+Danh hiệu “Gia đình văn hóa” ở xã, phường, thị trấn được xét tặng cho hộ gia đình đạt các tiêu chuẩn sau:
 
 1. Gương mẫu chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước; tích cực tham gia các phong trào thi đua của địa phương nơi cư trú;
 
@@ -389,7 +575,11 @@ d) Nội bộ đoàn kết, chấp hành tốt chủ trương, chính sách củ
 
 3. Tổ chức lao động, sản xuất, kinh doanh, công tác, học tập đạt năng suất, chất lượng và hiệu quả.
 
-Điều 30 Danh hiệu thôn, làng, ấp, bản, tổ dân phố văn hóa được xét tặng cho thôn, làng, ấp, bản, tổ dân phố và tương đương đạt các tiêu chuẩn sau:
+##### Điều 30
+
+_16/VBHN-VPQH · Chương II_
+
+Danh hiệu thôn, làng, ấp, bản, tổ dân phố văn hóa được xét tặng cho thôn, làng, ấp, bản, tổ dân phố và tương đương đạt các tiêu chuẩn sau:
 
 1. Đời sống kinh tế ổn định và từng bước phát triển;
 
@@ -401,11 +591,13 @@ d) Nội bộ đoàn kết, chấp hành tốt chủ trương, chính sách củ
 
 5. Có tinh thần đoàn kết, tương trợ, giúp đỡ lẫn nhau trong cộng đồng.
 
-Điều 31
+##### Điều 31
+
+_16/VBHN-VPQH · Chương II_
 
 1. Danh hiệu, tiêu chuẩn danh hiệu thi đua của tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội do cơ quan trung ương của các tổ chức này quy định và được đăng ký với cơ quan quản lý nhà nước về thi đua, khen thưởng ở trung ương.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 2.10 Danh hiệu, tiêu chuẩn danh hiệu thi đua đối với cá nhân, tập thể những người đang học tập tại nhà trường, cơ sở giáo dục khác theo quy định của pháp luật về giáo dục do Bộ Giáo dục và Đào tạo hoặc bộ, ngành, tổ chức quản lý nhà trường, cơ sở giáo dục quy định.
+2.10 Danh hiệu, tiêu chuẩn danh hiệu thi đua đối với cá nhân, tập thể những người đang học tập tại nhà trường, cơ sở giáo dục khác theo quy định của pháp luật về giáo dục do Bộ Giáo dục và Đào tạo hoặc bộ, ngành, tổ chức quản lý nhà trường, cơ sở giáo dục quy định.
 
 3.11 Cờ thi đua cấp quân khu, quân chủng, quân đoàn, binh chủng, tổng cục và tương đương thuộc Bộ Quốc phòng, Bộ Công an do Bộ Quốc phòng, Bộ Công an quy định.
 
@@ -415,9 +607,15 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 2.10 Danh hiệu, tiêu chuẩn danh hi
 
 #### Mục 1. HUÂN CHƯƠNG
 
-Điều 3213 Huân chương để tặng cho tập thể có nhiều thành tích; tặng hoặc truy tặng cho cá nhân có công trạng, lập được thành tích hoặc có quá trình cống hiến trong cơ quan, tổ chức, đoàn thể.
+##### Điều 32
 
-Điều 33
+_16/VBHN-VPQH · Chương III > Mục 1_
+
+Huân chương để tặng cho tập thể có nhiều thành tích; tặng hoặc truy tặng cho cá nhân có công trạng, lập được thành tích hoặc có quá trình cống hiến trong cơ quan, tổ chức, đoàn thể.
+
+##### Điều 33
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. Huân chương gồm:
 
@@ -435,8 +633,6 @@ Khoản này được bổ sung theo quy định tại khoản 8 Điều 1 của
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 d) “Huân chương Quân công” hạng nhất, hạng nhì, hạng ba;
 
 đ) “Huân chương Lao động” hạng nhất, hạng nhì, hạng ba;
@@ -453,7 +649,9 @@ k) “Huân chương Hữu nghị”.
 
 2. Hình thức các loại, hạng huân chương được phân biệt bằng màu sắc, số sao, số vạch trên dải và cuống huân chương.
 
-Điều 34
+##### Điều 34
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Sao vàng” là huân chương cao quý nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
@@ -467,7 +665,9 @@ b) Có công lao to lớn, đặc biệt xuất sắc đối với đất nướ
 
 4.15 “Huân chương Sao vàng” để tặng cho Nguyên thủ quốc gia nước ngoài có công lao to lớn đối với đất nước Việt Nam.
 
-Điều 35
+##### Điều 35
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Hồ Chí Minh” để tặng hoặc truy tặng cho cá nhân có công lao to lớn, có nhiều thành tích xuất sắc ở một trong các lĩnh vực chính trị, kinh tế, xã hội, văn học, nghệ thuật, khoa học, công nghệ, quốc phòng, an ninh, ngoại giao hoặc các lĩnh vực khác.
 
@@ -475,11 +675,13 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 2.16 “Huân chương Hồ Chí Minh” để tặng cho tập thể đã được tặng thưởng “Huân chương Độc lập” hạng nhất hoặc “Huân chương Quân công” hạng nhất và 10 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
+2.16 “Huân chương Hồ Chí Minh” để tặng cho tập thể đã được tặng thưởng “Huân chương Độc lập” hạng nhất hoặc “Huân chương Quân công” hạng nhất và 10 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
 3.17 Tập thể đã được tặng thưởng “Huân chương Hồ Chí Minh” lần thứ nhất và 15 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, tổ chức Đảng, đoàn thể trong sạch, vững mạnh thì được xét tặng “Huân chương Hồ Chí Minh” lần thứ hai.
 
-Điều 3618
+##### Điều 36
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Độc lập” hạng nhất để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong cơ quan, tổ chức, đoàn thể và lập được thành tích đặc biệt xuất sắc có phạm vi ảnh hưởng và nêu gương trong toàn quốc ở một trong các lĩnh vực chính trị, kinh tế, xã hội, văn học, nghệ thuật, khoa học, công nghệ, ngoại giao hoặc các lĩnh vực khác.
 
@@ -487,7 +689,9 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 2.16 “Huân chương Hồ Chí Minh�
 
 “Huân chương Độc lập” hạng nhì và 10 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
-Điều 3719
+##### Điều 37
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Độc lập” hạng nhì để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong cơ quan, tổ chức, đoàn thể và lập được nhiều thành tích xuất sắc có phạm vi ảnh hưởng và nêu gương trong toàn quốc ở một trong các lĩnh vực chính trị, kinh tế, xã hội, văn học, nghệ thuật, khoa học, công nghệ, ngoại giao hoặc các lĩnh vực khác.
 
@@ -503,9 +707,9 @@ Khoản này được bổ sung theo quy định tại khoản 11 Điều 1 củ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 38
 
-Điều 3820
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Độc lập” hạng ba để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong cơ quan, tổ chức, đoàn thể và lập được thành tích xuất sắc có phạm vi ảnh hưởng và nêu gương trong toàn quốc ở một trong các lĩnh vực chính trị, kinh tế, xã hội, văn học, nghệ thuật, khoa học, công nghệ, ngoại giao hoặc các lĩnh vực khác.
 
@@ -515,13 +719,17 @@ a) Đã được tặng thưởng “Huân chương Lao động” hạng nhất
 
 b) Có quá trình xây dựng và phát triển từ 30 năm trở lên.
 
-Điều 3921
+##### Điều 39
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Quân công” hạng nhất để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong Quân đội nhân dân, Công an nhân dân, lập được chiến công xuất sắc, quả cảm trong chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng lực lượng, củng cố nền quốc phòng toàn dân, an ninh nhân dân hoặc hy sinh anh dũng, được Nhà nước ghi nhận và nêu gương trong toàn quốc.
 
 2. “Huân chương Quân công” hạng nhất để tặng cho tập thể trong Quân đội nhân dân, Công an nhân dân đã được tặng thưởng “Huân chương Quân công” hạng nhì và 10 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
-Điều 4022
+##### Điều 40
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Quân công” hạng nhì để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong Quân đội nhân dân, Công an nhân dân, lập được chiến công xuất sắc, quả cảm trong chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng lực lượng, củng cố nền quốc phòng toàn dân, an ninh nhân dân hoặc hy sinh anh dũng, được Nhà nước ghi nhận và nêu gương trong toàn quân, toàn lực lượng
 
@@ -533,11 +741,11 @@ Công an nhân dân.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 2. “Huân chương Quân công” hạng nhì để tặng cho tập thể trong Quân đội nhân dân, Công an nhân dân đã được tặng thưởng “Huân chương Quân công” hạng ba và 10 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
-Điều 4123
+##### Điều 41
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Quân công” hạng ba để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến lâu dài trong Quân đội nhân dân, Công an nhân dân, lập được chiến công xuất sắc, quả cảm trong chiến đấu, phục vụ chiến đấu, huấn luyện, xây dựng lực lượng, củng cố nền quốc phòng toàn dân, an ninh nhân dân hoặc hy sinh anh dũng, được Nhà nước ghi nhận và nêu gương trong toàn quân khu, quân chủng, quân đoàn, binh chủng, tổng cục và tương đương.
 
@@ -547,7 +755,9 @@ a) Đã được tặng thưởng “Huân chương Bảo vệ Tổ quốc” h�
 
 b) Có quá trình xây dựng và trưởng thành từ 30 năm trở lên.
 
-Điều 42
+##### Điều 42
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Lao động” để tặng hoặc truy tặng cho cá nhân, tặng cho tập thể có thành tích xuất sắc trong lao động, sáng tạo, xây dựng Tổ quốc.
 
@@ -563,13 +773,15 @@ có công trình khoa học hoặc tác phẩm xuất sắc tiêu biểu cấp n
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 3.25 “Huân chương Lao động” hạng nhất để tặng cho tập thể đạt một trong các tiêu chuẩn sau:
+3.25 “Huân chương Lao động” hạng nhất để tặng cho tập thể đạt một trong các tiêu chuẩn sau:
 
 a) Lập được thành tích xuất sắc có phạm vi ảnh hưởng và nêu gương trong toàn quốc;
 
 b) Đã được tặng thưởng “Huân chương Lao động” hạng nhì và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước.
 
-Điều 4326
+##### Điều 43
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Lao động” hạng nhì để tặng hoặc truy tặng cho cá nhân gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước và đạt một trong các tiêu chuẩn sau:
 
@@ -583,13 +795,15 @@ a) Lập được thành tích xuất sắc có phạm vi ảnh hưởng và nê
 
 b) Đã được tặng thưởng “Huân chương Lao động” hạng ba và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước.
 
-Điều 4427 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
+##### Điều 44
+
+_16/VBHN-VPQH · Chương III > Mục 1_
+
+Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 1. “Huân chương Lao động” hạng ba để tặng hoặc truy tặng cho cá nhân gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước và đạt một trong các tiêu chuẩn sau:
 
@@ -603,7 +817,9 @@ a) Lập được thành tích xuất sắc có phạm vi ảnh hưởng và nê
 
 b) Đã được tặng “Bằng khen của Thủ tướng Chính phủ” và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; nội bộ đoàn kết, gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước; có quá trình xây dựng và phát triển từ 10 năm trở lên.
 
-Điều 45
+##### Điều 45
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Bảo vệ Tổ quốc” để tặng hoặc truy tặng cho cá nhân, tặng cho tập thể có thành tích trong huấn luyện, xây dựng lực lượng, củng cố nền quốc phòng toàn dân và an ninh nhân dân.
 
@@ -615,13 +831,15 @@ b) Có thành tích đặc biệt xuất sắc đột xuất hoặc có phát mi
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 3.29 “Huân chương Bảo vệ Tổ quốc” hạng nhất để tặng cho tập thể thuộc lực lượng vũ trang nhân dân đạt một trong các tiêu chuẩn sau:
+3.29 “Huân chương Bảo vệ Tổ quốc” hạng nhất để tặng cho tập thể thuộc lực lượng vũ trang nhân dân đạt một trong các tiêu chuẩn sau:
 
 a) Lập được thành tích xuất sắc trong công tác huấn luyện, sẵn sàng chiến đấu, xây dựng lực lượng, củng cố nền quốc phòng toàn dân, an ninh nhân dân, có phạm vi ảnh hưởng và nêu gương trong toàn quốc;
 
 b) Đã được tặng thưởng “Huân chương Bảo vệ Tổ quốc” hạng nhì và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
-Điều 4630
+##### Điều 46
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Bảo vệ Tổ quốc” hạng nhì để tặng hoặc truy tặng cho cá nhân thuộc lực lượng vũ trang nhân dân đạt một trong các tiêu chuẩn sau:
 
@@ -635,7 +853,9 @@ a) Lập được thành tích xuất sắc trong công tác huấn luyện, s�
 
 b) Đã được tặng thưởng “Huân chương Bảo vệ Tổ quốc” hạng ba và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; tổ chức Đảng, đoàn thể trong sạch, vững mạnh.
 
-Điều 4731
+##### Điều 47
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Bảo vệ Tổ quốc” hạng ba để tặng hoặc truy tặng cho cá nhân thuộc lực lượng vũ trang nhân dân đạt một trong các tiêu chuẩn sau:
 
@@ -644,8 +864,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 21 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 a) Lập được thành tích xuất sắc trong công tác huấn luyện, sẵn sàng chiến đấu, xây dựng lực lượng, củng cố nền quốc phòng toàn dân, an ninh nhân dân có phạm vi ảnh hưởng, nêu gương trong toàn quân khu, quân chủng, quân đoàn, binh chủng, tổng cục và tương đương hoặc có quá trình cống hiến lâu dài trong lực lượng vũ trang nhân dân;
 
@@ -657,7 +875,9 @@ a) Lập được thành tích xuất sắc trong công tác huấn luyện, s�
 
 b) Đã được tặng “Bằng khen của Thủ tướng Chính phủ” và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ; tổ chức Đảng, đoàn thể trong sạch, vững mạnh; có quá trình xây dựng và phát triển từ 10 năm trở lên.
 
-Điều 4832
+##### Điều 48
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 1. “Huân chương Chiến công” hạng nhất để tặng cho tập thể, tặng hoặc truy tặng cho cá nhân lập được chiến công đặc biệt xuất sắc trong chiến đấu, phục vụ chiến đấu, có tác dụng động viên, giáo dục, nêu gương trong toàn quốc.
 
@@ -665,27 +885,37 @@ b) Đã được tặng “Bằng khen của Thủ tướng Chính phủ” và 
 
 3. “Huân chương Chiến công” hạng ba để tặng cho tập thể, tặng hoặc truy tặng cho cá nhân lập được chiến công xuất sắc trong chiến đấu, phục vụ chiến đấu, có tác dụng động viên, giáo dục, nêu gương trong toàn quân khu, quân chủng, quân đoàn, binh chủng, tổng cục và tương đương.
 
-Điều 49
+##### Điều 49
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 “Huân chương Đại đoàn kết dân tộc” để tặng hoặc truy tặng cho cá nhân có quá trình cống hiến, có công lao to lớn, thành tích đặc biệt xuất sắc trong sự nghiệp xây dựng khối đại đoàn kết dân tộc.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 50
 
-Điều 50
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 “Huân chương Dũng cảm” để tặng hoặc truy tặng cho cá nhân có hành động dũng cảm cứu người, cứu tài sản của Nhà nước, của nhân dân.
 
-Điều 51
+##### Điều 51
+
+_16/VBHN-VPQH · Chương III > Mục 1_
 
 “Huân chương Hữu nghị” để tặng hoặc truy tặng cho người nước ngoài, tặng cho tập thể người nước ngoài có những đóng góp to lớn trong xây dựng, củng cố và phát triển tình hữu nghị giữa Việt Nam và các nước trên thế giới.
 
 #### Mục 2. HUY CHƯƠNG
 
-Điều 5233 Huy chương để tặng hoặc truy tặng cho sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp, chiến sĩ, công chức, viên chức, công nhân quốc phòng làm việc trong cơ quan, đơn vị thuộc Quân đội nhân dân; sĩ quan, hạ sĩ quan, chiến sĩ, công chức, viên chức, công nhân làm việc trong cơ quan, đơn vị thuộc Công an nhân dân có thời gian cống hiến, đóng góp và người nước ngoài có nhiều đóng góp cho sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam.
+##### Điều 52
 
-Điều 53
+_16/VBHN-VPQH · Chương III > Mục 2_
+
+Huy chương để tặng hoặc truy tặng cho sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp, chiến sĩ, công chức, viên chức, công nhân quốc phòng làm việc trong cơ quan, đơn vị thuộc Quân đội nhân dân; sĩ quan, hạ sĩ quan, chiến sĩ, công chức, viên chức, công nhân làm việc trong cơ quan, đơn vị thuộc Công an nhân dân có thời gian cống hiến, đóng góp và người nước ngoài có nhiều đóng góp cho sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam.
+
+##### Điều 53
+
+_16/VBHN-VPQH · Chương III > Mục 2_
 
 1. Huy chương gồm:
 
@@ -699,7 +929,9 @@ d) “Huy chương Hữu nghị”.
 
 2. Hình thức các loại, hạng huy chương được phân biệt bằng màu sắc, số vạch trên dải và cuống huy chương.
 
-Điều 5434
+##### Điều 54
+
+_16/VBHN-VPQH · Chương III > Mục 2_
 
 “Huy chương Quân kỳ quyết thắng” để tặng hoặc truy tặng cho sĩ quan, quân nhân chuyên nghiệp, công chức, viên chức, công nhân quốc phòng làm việc trong cơ quan, đơn vị thuộc Quân đội nhân dân, có quá trình cống hiến liên tục từ 25 năm trở lên, hoàn thành tốt nhiệm vụ được giao.
 
@@ -707,13 +939,15 @@ d) “Huy chương Hữu nghị”.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 55
 
-Điều 5535
+_16/VBHN-VPQH · Chương III > Mục 2_
 
 “Huy chương Vì an ninh Tổ quốc” để tặng hoặc truy tặng cho sĩ quan, hạ sĩ quan, công chức, viên chức, công nhân làm việc trong cơ quan, đơn vị thuộc Công an nhân dân, có quá trình cống hiến liên tục từ 25 năm trở lên, hoàn thành tốt nhiệm vụ được giao.
 
-Điều 5636
+##### Điều 56
+
+_16/VBHN-VPQH · Chương III > Mục 2_
 
 1. “Huy chương Chiến sĩ vẻ vang” để tặng hoặc truy tặng cho sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp, chiến sĩ, công chức, viên chức, công nhân quốc phòng làm việc trong cơ quan, đơn vị thuộc Quân đội nhân dân; sĩ quan, hạ sĩ quan, chiến sĩ, công chức, viên chức, công nhân làm việc trong cơ quan, đơn vị thuộc Công an nhân dân, có thành tích, hoàn thành tốt nhiệm vụ được giao góp phần vào sự nghiệp xây dựng Quân đội nhân dân, Công an nhân dân.
 
@@ -727,7 +961,9 @@ c) “Huy chương Chiến sĩ vẻ vang” hạng ba để tặng hoặc truy t
 
 3. Tiêu chuẩn xét tặng hoặc truy tặng “Huy chương Chiến sĩ vẻ vang” đối với đối tượng quy định tại khoản 1 Điều này có thời gian làm nhiệm vụ ở vùng biển, đảo, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn do Chính phủ quy định.
 
-Điều 5737
+##### Điều 57
+
+_16/VBHN-VPQH · Chương III > Mục 2_
 
 “Huy chương Hữu nghị” để tặng cho người nước ngoài có nhiều đóng góp vào công cuộc xây dựng và bảo vệ Tổ quốc Việt Nam.
 
@@ -737,11 +973,11 @@ c) “Huy chương Chiến sĩ vẻ vang” hạng ba để tặng hoặc truy t
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 29 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 #### Mục 3. DANH HIỆU VINH DỰ NHÀ NƯỚC
 
-Điều 5838
+##### Điều 58
+
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 1. Danh hiệu vinh dự nhà nước để tặng hoặc truy tặng cho cá nhân, tặng cho tập thể có những đóng góp đặc biệt xuất sắc vào sự nghiệp xây dựng và bảo vệ Tổ quốc.
 
@@ -779,15 +1015,17 @@ Danh hiệu “Tỉnh Anh hùng”, “Thành phố Anh hùng” để tặng ch
 
 Điều này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 47/2005/QH11 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 27 tháng 6 năm 2005.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 59. Danh hiệu “Bà mẹ Việt Nam Anh hùng” để tặng hoặc truy tặng cho những Bà mẹ có nhiều cống hiến, hy sinh vì sự nghiệp giải phóng dân tộc, xây dựng, bảo vệ
 
-Điều 59 Danh hiệu “Bà mẹ Việt Nam Anh hùng” để tặng hoặc truy tặng cho những Bà mẹ có nhiều cống hiến, hy sinh vì sự nghiệp giải phóng dân tộc, xây dựng, bảo vệ
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 Tổ quốc và làm nghĩa vụ quốc tế.
 
 Việc xét tặng hoặc truy tặng danh hiệu “Bà mẹ Việt Nam Anh hùng” thực hiện theo quy định của Ủy ban thường vụ Quốc hội.
 
-Điều 6040
+##### Điều 60
+
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 1. Danh hiệu “Anh hùng Lực lượng vũ trang nhân dân” để tặng hoặc truy tặng cho cá nhân đạt các tiêu chuẩn sau:
 
@@ -811,8 +1049,6 @@ c) Dẫn đầu toàn quân, toàn lực lượng Công an nhân dân trong phon
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 30 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 d) Dẫn đầu trong việc bồi dưỡng, đào tạo về kỹ thuật, chiến thuật, về chuyên môn, nghiệp vụ và chính trị cho cán bộ, chiến sỹ; quản lý tốt vũ khí và cơ sở vật chất kỹ thuật, an toàn tuyệt đối về người và tài sản;
 
 đ) Dẫn đầu trong việc chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước; gương mẫu chấp hành kỷ luật, điều lệnh, điều lệ của Quân đội nhân dân và Công an nhân dân; nêu cao tinh thần đoàn kết nội bộ, hợp tác, giúp đỡ và đoàn kết quân dân, chăm lo tốt đời sống vật chất, tinh thần của cán bộ, chiến sĩ;
@@ -821,7 +1057,9 @@ e) Tích cực tham gia các phong trào ở địa phương, được nhân dâ
 
 3. Danh hiệu “Anh hùng Lực lượng vũ trang nhân dân” 5 năm xét một lần, trừ trường hợp có thành tích đặc biệt xuất sắc đột xuất.
 
-Điều 6141
+##### Điều 61
+
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 1. Danh hiệu “Anh hùng Lao động” để tặng hoặc truy tặng cho cá nhân đạt các tiêu chuẩn sau:
 
@@ -840,8 +1078,6 @@ d) Có công lớn trong việc bồi dưỡng, đào tạo cho đồng nghiệp
 a) Có thành tích đặc biệt xuất sắc trong lao động sáng tạo vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh, trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 31 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 b) Là tập thể tiêu biểu dẫn đầu toàn quốc về năng suất, chất lượng, hiệu quả, đóng góp vào sự phát triển kinh tế - xã hội của địa phương, ngành và đất nước trong thời gian từ 10 năm trở lên;
 
@@ -869,8 +1105,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 32 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 32 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 3. Danh hiệu “Nhà giáo ưu tú” được xét tặng cho đối tượng quy định tại khoản 1 Điều này đạt các tiêu chuẩn sau:
 
 a) Trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa;
@@ -897,8 +1131,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 33 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 3. Danh hiệu “Thầy thuốc ưu tú” được xét tặng cho đối tượng quy định tại khoản 1 Điều này đạt các tiêu chuẩn sau:
 
 a) Trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa;
@@ -909,7 +1141,9 @@ c) Có thời gian trực tiếp làm công tác chuyên môn kỹ thuật trong
 
 4.47 Danh hiệu “Thầy thuốc nhân dân”, “Thầy thuốc ưu tú” được xét và công bố 3 năm một lần vào dịp kỷ niệm ngày Thầy thuốc Việt Nam 27 tháng 2.
 
-Điều 64
+##### Điều 64
+
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 1. Đối tượng được xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú” gồm diễn viên, đạo diễn, chỉ đạo nghệ thuật, chỉ huy dàn nhạc, biên đạo, quay phim, nhạc sĩ, hoạ sĩ, phát thanh viên hoạt động trong các lĩnh vực văn hóa, nghệ thuật.
 
@@ -927,7 +1161,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 33 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 34 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 3.49 Danh hiệu “Nghệ sĩ ưu tú” được xét tặng cho đối tượng quy định tại khoản 1 Điều này đạt các tiêu chuẩn sau:
+3.49 Danh hiệu “Nghệ sĩ ưu tú” được xét tặng cho đối tượng quy định tại khoản 1 Điều này đạt các tiêu chuẩn sau:
 
 a) Trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa;
 
@@ -937,7 +1171,9 @@ c) Có thời gian hoạt động nghệ thuật từ 15 năm trở lên, riêng
 
 4.50 Danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú” được xét và công bố 3 năm một lần vào dịp kỷ niệm ngày Quốc khánh 2 tháng 9.
 
-Điều 6551
+##### Điều 65
+
+_16/VBHN-VPQH · Chương III > Mục 3_
 
 1. Danh hiệu “Nghệ nhân nhân dân”, “Nghệ nhân ưu tú” để tặng cho cá nhân có công bảo vệ và phát huy giá trị di sản văn hóa phi vật thể.
 
@@ -965,8 +1201,6 @@ c) Có công lớn trong việc bảo vệ và phát huy giá trị di sản vă
 
 d) Được đồng nghiệp và quần chúng mến mộ, kính trọng; tiêu biểu cho sự nghiệp bảo vệ và phát huy giá trị di sản văn hóa phi vật thể trong cả nước.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 35 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 a) Trung thành với Tổ quốc Việt Nam xã hội chủ nghĩa;
 
 b) Có phẩm chất đạo đức tốt, có tri thức, kỹ năng đặc biệt xuất sắc; có thời gian hoạt động trong nghề từ 20 năm trở lên;
@@ -989,7 +1223,9 @@ d) Được đồng nghiệp, quần chúng mến mộ; tiêu biểu cho sự ng
 
 #### Mục 4. “GIẢI THƯỞNG HỒ CHÍ MINH”, “GIẢI THƯỞNG NHÀ NƯỚC”
 
-Điều 66
+##### Điều 66
+
+_16/VBHN-VPQH · Chương III > Mục 4_
 
 1. “Giải thưởng Hồ Chí Minh”, “Giải thưởng nhà nước” để tặng cho tác giả của một hoặc nhiều công trình, tác phẩm đã được công bố, sử dụng kể từ ngày thành lập nước Việt Nam dân chủ cộng hòa, bao gồm:
 
@@ -1007,15 +1243,15 @@ d) Được đồng nghiệp, quần chúng mến mộ; tiêu biểu cho sự ng
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 35 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 a) Công trình nghiên cứu khoa học, công nghệ, sách giáo khoa, giáo trình sử dụng trong nhà trường và các cở sở giáo dục khác;
 
 b) Tác phẩm văn học, nghệ thuật, công trình nghiên cứu lý luận phê bình dưới các hình thức xuất bản, kiến trúc, triển lãm, sân khấu, điện ảnh, phát thanh, truyền hình, giảng dạy, đĩa hát hoặc các hình thức khác.
 
 2. “Giải thưởng Hồ Chí Minh”, “Giải thưởng nhà nước” cũng được tặng cho người nước ngoài có tác phẩm, công trình nghiên cứu về Việt Nam.
 
-Điều 67
+##### Điều 67
+
+_16/VBHN-VPQH · Chương III > Mục 4_
 
 1. “Giải thưởng Hồ Chí Minh” được xét tặng cho tác giả của một hoặc nhiều tác phẩm, công trình nghiên cứu khoa học, công nghệ, giáo dục và văn học, nghệ thuật đạt các tiêu chuẩn sau:
 
@@ -1027,7 +1263,9 @@ c) Có tác dụng lớn phục vụ sự nghiệp cách mạng, có ảnh hư�
 
 2. “Giải thưởng Hồ Chí Minh” được xét và công bố 5 năm một lần vào dịp kỷ niệm ngày Quốc khánh 2 tháng 9.
 
-Điều 68
+##### Điều 68
+
+_16/VBHN-VPQH · Chương III > Mục 4_
 
 1. “Giải thưởng nhà nước” được xét tặng cho tác giả của một hoặc nhiều công trình nghiên cứu khoa học, công nghệ, giáo dục, những tác phẩm văn học, nghệ thuật có giá trị cao về khoa học, văn học, nghệ thuật, về nội dung tư tưởng, có tác dụng và ảnh hưởng lớn trong xã hội theo tiêu chuẩn sau:
 
@@ -1041,11 +1279,13 @@ c) Các tác phẩm văn học, nghệ thuật có giá trị cao về nội dun
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 36 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 #### Mục 5. KỶ NIỆM CHƯƠNG, HUY HIỆU
 
-Điều 6956 Kỷ niệm chương hoặc Huy hiệu để tặng cho cá nhân có đóng góp vào quá trình phát triển của bộ, ban, ngành, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội.
+##### Điều 69
+
+_16/VBHN-VPQH · Chương III > Mục 5_
+
+Kỷ niệm chương hoặc Huy hiệu để tặng cho cá nhân có đóng góp vào quá trình phát triển của bộ, ban, ngành, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội.
 
 Huy hiệu để tặng cho cá nhân có đóng góp vào quá trình phát triển của tỉnh, thành phố trực thuộc Trung ương.
 
@@ -1053,7 +1293,9 @@ Tên Kỷ niệm chương, tên Huy hiệu, đối tượng và tiêu chuẩn t�
 
 #### Mục 6. BẰNG KHEN
 
-Điều 70
+##### Điều 70
+
+_16/VBHN-VPQH · Chương III > Mục 6_
 
 1. Bằng khen để tặng cho cá nhân, tập thể lập được thành tích thường xuyên hoặc đột xuất.
 
@@ -1063,7 +1305,9 @@ a) “Bằng khen của Thủ tướng Chính phủ”;
 
 b) Bằng khen cấp bộ, ngành, tỉnh, đoàn thể trung ương.
 
-Điều 7157
+##### Điều 71
+
+_16/VBHN-VPQH · Chương III > Mục 6_
 
 1. “Bằng khen của Thủ tướng Chính phủ” được tặng cho cá nhân gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước và đạt một trong các tiêu chuẩn sau:
 
@@ -1075,8 +1319,6 @@ b) Đã được tặng Bằng khen cấp bộ, ngành, tỉnh, đoàn thể tru
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 38 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 c) Lập được nhiều thành tích hoặc thành tích đột xuất có phạm vi ảnh hưởng trong cấp bộ, ngành, tỉnh, thành phố trực thuộc trung ương, đoàn thể trung ương; đối với công nhân, nông dân, người lao động lập được nhiều thành tích trong lao động sản xuất có phạm vi ảnh hưởng trong cấp huyện hoặc tương đương.
 
 2. “Bằng khen của Thủ tướng Chính phủ” được tặng cho tập thể gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước, nội bộ đoàn kết và đạt một trong các tiêu chuẩn sau:
@@ -1087,7 +1329,9 @@ b) Có thành tích xuất sắc tiêu biểu, được bình xét trong phong t
 
 c) Đã được tặng Bằng khen cấp bộ, ngành, tỉnh, đoàn thể trung ương và 5 năm tiếp theo liên tục hoàn thành xuất sắc nhiệm vụ.
 
-Điều 7258
+##### Điều 72
+
+_16/VBHN-VPQH · Chương III > Mục 6_
 
 1. Bằng khen của cấp bộ, ngành, tỉnh, đoàn thể trung ương để tặng cho cá nhân gương mẫu chấp hành tốt chủ trương, chính sách của Đảng, pháp luật của Nhà nước và đạt một trong các tiêu chuẩn sau:
 
@@ -1103,11 +1347,13 @@ b) Lập được thành tích xuất sắc đột xuất có phạm vi ảnh h�
 
 c) 2 năm liên tục hoàn thành xuất sắc nhiệm vụ, nội bộ đoàn kết, thực hiện tốt quy chế dân chủ ở cơ sở, tổ chức tốt các phong trào thi đua; chăm lo đời sống vật chất, tinh thần trong tập thể; thực hành tiết kiệm; thực hiện đầy đủ các chế độ, chính sách đối với mọi thành viên trong tập thể.
 
-Điều 7359 Điều này được sửa đổi, bổ sung theo quy định tại khoản 39 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
+##### Điều 73
+
+_16/VBHN-VPQH · Chương III > Mục 6_
+
+Điều này được sửa đổi, bổ sung theo quy định tại khoản 39 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 40 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 1. Việc khen thưởng bằng hình thức bằng khen của tổ chức chính trị, tổ chức chính trị - xã hội ở cấp tỉnh do cơ quan trung ương của các tổ chức này quy định.
 
@@ -1117,7 +1363,9 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 #### Mục 7. GIẤY KHEN
 
-Điều 74
+##### Điều 74
+
+_16/VBHN-VPQH · Chương III > Mục 7_
 
 1. Giấy khen để tặng cho cá nhân, tập thể lập được thành tích thường xuyên hoặc đột xuất.
 
@@ -1133,7 +1381,9 @@ d) Giấy khen của Chủ tịch Ủy ban nhân dân cấp huyện;
 
 đ) Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã.
 
-Điều 7561
+##### Điều 75
+
+_16/VBHN-VPQH · Chương III > Mục 7_
 
 1. Giấy khen để tặng cho cá nhân đạt một trong các tiêu chuẩn sau:
 
@@ -1147,8 +1397,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 41 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 42 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 2. Giấy khen để tặng cho tập thể đạt một trong các tiêu chuẩn sau:
 
 a) Có thành tích xuất sắc được bình xét trong phong trào thi đua;
@@ -1157,7 +1405,9 @@ b) Lập được thành tích đột xuất;
 
 c) Hoàn thành tốt nhiệm vụ; nội bộ đoàn kết, gương mẫu chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước, thực hiện tốt quy chế dân chủ ở cơ sở, thực hành tiết kiệm, chống lãng phí.
 
-Điều 76
+##### Điều 76
+
+_16/VBHN-VPQH · Chương III > Mục 7_
 
 1. Việc khen thưởng bằng hình thức giấy khen của tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội do cơ quan trung ương của các tổ chức này quy định.
 
@@ -1171,11 +1421,15 @@ c) Hoàn thành tốt nhiệm vụ; nội bộ đoàn kết, gương mẫu chấ
 
 #### Mục 1. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG
 
-Điều 77 Chủ tịch nước quyết định tặng huân chương, huy chương, “Giải thưởng Hồ
+##### Điều 77. Chủ tịch nước quyết định tặng huân chương, huy chương, “Giải thưởng Hồ
+
+_16/VBHN-VPQH · Chương IV > Mục 1_
 
 Chí Minh”, “Giải thưởng nhà nước”, danh hiệu vinh dự nhà nước.
 
-Điều 78 Chính phủ quyết định tặng “Cờ thi đua của Chính phủ”.
+##### Điều 78. Chính phủ quyết định tặng “Cờ thi đua của Chính phủ”.
+
+_16/VBHN-VPQH · Chương IV > Mục 1_
 
 Thủ tướng Chính phủ quyết định tặng danh hiệu “Chiến sỹ thi đua toàn quốc”,
 
@@ -1185,9 +1439,9 @@ Khoản này được bổ sung theo quy định tại khoản 43 Điều 1 củ
 
 Tên chương này được sửa đổi, bổ sung theo quy định tại khoản 44 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 79. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chánh án
 
-Điều 7964 Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chánh án
+_16/VBHN-VPQH · Chương IV > Mục 1_
 
 Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Chủ nhiệm Văn phòng Quốc hội, Chủ nhiệm Văn phòng Chủ tịch nước, Chánh Văn phòng Trung ương Đảng, Trưởng các Ban của Đảng và tương đương ở trung ương, Tổng Kiểm toán nhà nước, lãnh đạo cơ quan trung ương của Mặt trận Tổ quốc Việt Nam và các đoàn thể, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định tặng bằng khen, cờ thi đua, danh hiệu “Tập thể lao động xuất sắc”, “Đơn vị quyết thắng”, Chiến sĩ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương.
 
@@ -1203,7 +1457,9 @@ Thẩm quyền công nhận danh hiệu “Đơn vị quyết thắng”, “T�
 
 4.67 Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc, Giám đốc doanh nghiệp, hợp tác xã quyết định tặng danh hiệu “Chiến sĩ thi đua cơ sở”, “Lao động tiên tiến”, “Tập thể lao động tiên tiến” và giấy khen.
 
-Điều 81
+##### Điều 81
+
+_16/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Người có thẩm quyền quyết định tặng hình thức khen thưởng nào thì trực tiếp trao tặng hoặc ủy quyền trao tặng hình thức khen thưởng đó.
 
@@ -1215,17 +1471,19 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 46 
 
 Khoản này được bổ sung theo quy định tại khoản 46 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 2. Đại sứ hoặc người đứng đầu cơ quan đại diện ngoại giao nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài được uỷ quyền trao tặng các hình thức khen thưởng của Nhà nước Việt Nam cho tập thể, cá nhân ở nước sở tại.
 
-Điều 82 Việc tổ chức lễ trao tặng các danh hiệu thi đua và hình thức khen thưởng do
+##### Điều 82. Việc tổ chức lễ trao tặng các danh hiệu thi đua và hình thức khen thưởng do
+
+_16/VBHN-VPQH · Chương IV > Mục 1_
 
 Chính phủ quy định.
 
 #### Mục 2. THỦ TỤC VÀ HỒ SƠ ĐỀ NGHỊ
 
-Điều 8368
+##### Điều 83
+
+_16/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Danh hiệu thi đua được bình xét và đề nghị từ đơn vị cơ sở thuộc cơ quan, đơn vị, tổ chức, doanh nghiệp, hợp tác xã. Cấp quản lý về tổ chức, cán bộ, công chức, viên chức, người lao động hoặc người đứng đầu doanh nghiệp, hợp tác xã,
 
@@ -1239,13 +1497,13 @@ Chủ nhiệm Văn phòng Quốc hội trình khen thưởng huân chương, huy
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 47 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 4. Người đứng đầu cấp có thẩm quyền chịu trách nhiệm về quyết định khen thưởng của cấp mình và việc trình cấp trên khen thưởng; có trách nhiệm phát hiện, xây dựng điển hình tiên tiến là công nhân, nông dân, người lao động ở các thành phần kinh tế để khen thưởng hoặc trình cấp trên khen thưởng.
 
 5. Cơ quan chức năng về thi đua, khen thưởng tiếp nhận, xem xét, thẩm định hồ sơ và trình cấp có thẩm quyền quyết định việc khen thưởng.
 
-Điều 8469
+##### Điều 84
+
+_16/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Hồ sơ xét danh hiệu thi đua gồm:
 
@@ -1277,13 +1535,13 @@ d) Chứng nhận của cơ quan quản lý có thẩm quyền đối với phá
 
 6. Cơ quan quản lý nhà nước về thi đua, khen thưởng thực hiện việc áp dụng công nghệ thông tin, hiện đại hóa quản lý công tác thi đua, khen thưởng.
 
-Điều 85
+##### Điều 85
+
+_16/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Những trường hợp có đủ các điều kiện sau đây được đề nghị khen thưởng theo thủ tục đơn giản:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 48 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 a) Việc khen thưởng phục vụ yêu cầu chính trị, kịp thời động viên, khích lệ quần chúng;
 
@@ -1293,29 +1551,45 @@ c) Thành tích, công trạng rõ ràng.
 
 2. Việc khen thưởng theo thủ tục đơn giản do Chính phủ quy định.
 
-Điều 86 Chính phủ quy định thủ tục, quy trình, thời gian xét đối với các danh hiệu thi đua và hình thức khen thưởng.
+##### Điều 86
+
+_16/VBHN-VPQH · Chương IV > Mục 2_
+
+Chính phủ quy định thủ tục, quy trình, thời gian xét đối với các danh hiệu thi đua và hình thức khen thưởng.
 
 ### Chương V. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, TẬP THỂ ĐƯỢC TẶNG DANH HIỆU THI ĐUA VÀ KHEN THƯỞNG70
 
-Điều 87 Cá nhân, tập thể được khen thưởng, tùy từng hình thức khen thưởng, được tặng hiện vật khen thưởng và được hưởng lợi ích khác theo quy định của pháp luật.
+##### Điều 87
 
-Điều 88 Cá nhân được tặng các danh hiệu thi đua và hình thức khen thưởng có quyền lưu giữ, trưng bày và sử dụng hiện vật khen thưởng.
+_16/VBHN-VPQH · Chương V_
+
+Cá nhân, tập thể được khen thưởng, tùy từng hình thức khen thưởng, được tặng hiện vật khen thưởng và được hưởng lợi ích khác theo quy định của pháp luật.
+
+##### Điều 88
+
+_16/VBHN-VPQH · Chương V_
+
+Cá nhân được tặng các danh hiệu thi đua và hình thức khen thưởng có quyền lưu giữ, trưng bày và sử dụng hiện vật khen thưởng.
 
 Tập thể được tặng các hình thức khen thưởng có quyền lưu giữ, trưng bày, được sử dụng biểu tượng của các hình thức khen thưởng đó trên các văn bản, tài liệu chính thức của tập thể.
 
-Điều 89 Cá nhân, tập thể được khen thưởng có nghĩa vụ bảo quản các hiện vật khen thưởng, không được cho người khác mượn để thực hiện hành vi vi phạm pháp luật.
+##### Điều 89
+
+_16/VBHN-VPQH · Chương V_
+
+Cá nhân, tập thể được khen thưởng có nghĩa vụ bảo quản các hiện vật khen thưởng, không được cho người khác mượn để thực hiện hành vi vi phạm pháp luật.
 
 ### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CÔNG TÁC THI ĐUA, KHEN THƯỞNG
 
-Điều 90 Nội dung quản lý nhà nước về thi đua, khen thưởng bao gồm:
+##### Điều 90. Nội dung quản lý nhà nước về thi đua, khen thưởng bao gồm:
+
+_16/VBHN-VPQH · Chương VI_
 
 1. Ban hành các văn bản pháp luật về thi đua, khen thưởng.
 
 2. Xây dựng chính sách về thi đua, khen thưởng.
 
 Tên chương này được sửa đổi, bổ sung theo quy định tại khoản 49 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 3. Tuyên truyền, phổ biến, hướng dẫn và tổ chức thực hiện các quy định của pháp luật về thi đua, khen thưởng.
 
@@ -1329,7 +1603,9 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 8. Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về thi đua, khen thưởng.
 
-Điều 91
+##### Điều 91
+
+_16/VBHN-VPQH · Chương VI_
 
 1. Chính phủ thống nhất quản lý nhà nước về thi đua, khen thưởng trong phạm vi cả nước.
 
@@ -1355,8 +1631,6 @@ a) Thực hiện sự phối hợp giữa các cơ quan Đảng, Nhà nước, M
 
 Điều này được bổ sung theo quy định tại khoản 50 Điều 1 của Luật số 39/2013/QH13 sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, có hiệu lực kể từ ngày 01 tháng 6 năm 2014.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 b) Tham mưu, tư vấn cho cấp có thẩm quyền quyết định phong tặng danh hiệu thi đua và hình thức khen thưởng;
 
 c) Định kỳ đánh giá phong trào thi đua và công tác khen thưởng; kiến nghị, đề xuất chủ trương, biện pháp đẩy mạnh phong trào thi đua yêu nước; tham mưu tổng kết công tác thi đua, khen thưởng; đề xuất sửa đổi, bổ sung chế độ, chính sách về thi đua, khen thưởng; kiểm tra, giám sát công tác thi đua, khen thưởng.
@@ -1367,27 +1641,45 @@ c) Định kỳ đánh giá phong trào thi đua và công tác khen thưởng; 
 
 6. Tổ chức và hoạt động của Hội đồng thi đua, khen thưởng do Chính phủ quy định.
 
-Điều 92 Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quản lý thi đua, khen thưởng trong phạm vi ngành.
+##### Điều 92
 
-Điều 93 Tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội căn cứ vào quy định của Luật này và các văn bản khác có liên quan thực hiện quản lý thi đua, khen thưởng trong phạm vi tổ chức mình.
+_16/VBHN-VPQH · Chương VI_
 
-Điều 94 Quỹ thi đua, khen thưởng được hình thành trên cơ sở ngân sách nhà nước, sự đóng góp của cá nhân, tổ chức trong nước, cá nhân, tổ chức nước ngoài và các nguồn thu khác theo quy định của pháp luật.
+Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quản lý thi đua, khen thưởng trong phạm vi ngành.
+
+##### Điều 93
+
+_16/VBHN-VPQH · Chương VI_
+
+Tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội căn cứ vào quy định của Luật này và các văn bản khác có liên quan thực hiện quản lý thi đua, khen thưởng trong phạm vi tổ chức mình.
+
+##### Điều 94
+
+_16/VBHN-VPQH · Chương VI_
+
+Quỹ thi đua, khen thưởng được hình thành trên cơ sở ngân sách nhà nước, sự đóng góp của cá nhân, tổ chức trong nước, cá nhân, tổ chức nước ngoài và các nguồn thu khác theo quy định của pháp luật.
 
 Chính phủ quy định việc thành lập, quản lý và sử dụng Quỹ thi đua, khen thưởng.
 
-Điều 95 Chính phủ quy định mẫu, màu sắc, số sao, số vạch cho từng loại, hạng huân chương, huy chương, huy hiệu; chất liệu, kích thước, khung các loại huân chương, huy chương, cờ thi đua, bằng khen, giấy khen và các hiện vật khen thưởng khác.
+##### Điều 95
+
+_16/VBHN-VPQH · Chương VI_
+
+Chính phủ quy định mẫu, màu sắc, số sao, số vạch cho từng loại, hạng huân chương, huy chương, huy hiệu; chất liệu, kích thước, khung các loại huân chương, huy chương, cờ thi đua, bằng khen, giấy khen và các hiện vật khen thưởng khác.
 
 ### Chương VII. XỬ LÝ VI PHẠM
 
-Điều 96
+##### Điều 96
+
+_16/VBHN-VPQH · Chương VII_
 
 1. Người nào gian dối trong việc kê khai thành tích để được khen thưởng thì bị hủy bỏ quyết định khen thưởng và bị thu hồi hiện vật và tiền thưởng đã nhận; tùy theo tính chất, mức độ vi phạm mà còn bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 2. Cá nhân xác nhận sai sự thật hoặc làm giả hồ sơ, giấy tờ cho người khác để đề nghị khen thưởng; người lợi dụng chức vụ quyền hạn quyết định khen thưởng trái pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-Điều 97
+##### Điều 97
+
+_16/VBHN-VPQH · Chương VII_
 
 1. Cá nhân được tặng thưởng danh hiệu vinh dự nhà nước mà vi phạm pháp luật thì có thể bị tước danh hiệu vinh dự nhà nước đó theo đề nghị của Thủ tướng
 
@@ -1395,7 +1687,9 @@ Chính phủ.
 
 2. Việc tước danh hiệu vinh dự nhà nước do Chủ tịch nước quyết định.
 
-Điều 98
+##### Điều 98
+
+_16/VBHN-VPQH · Chương VII_
 
 1. Cá nhân có quyền khiếu nại, tố cáo về thi đua, khen thưởng theo quy định của pháp luật về khiếu nại, tố cáo.
 
@@ -1427,13 +1721,23 @@ hướng dẫn những nội dung cần thiết khác của Luật này để đ
 
 Trước ngày 01 tháng 6 năm 2014, các cá nhân có đủ điều kiện, tiêu chuẩn về niên hạn để xét khen thưởng theo quy định của Luật thi đua, khen thưởng mà chưa đủ điều kiện, tiêu chuẩn về niên hạn theo quy định của Luật này sẽ được xem xét, quyết định khen thưởng theo quy định của Luật thi đua, khen thưởng số 15/2003/QH11. Việc xem xét, quyết định khen thưởng cho các đối tượng này được thực hiện trước ngày 31 tháng 12 năm 2014.
 
-2. Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.” CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+2. Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.”
 
-Điều 99 Nhà nước bảo hộ các danh hiệu thi đua và hình thức khen thưởng đã được tặng hoặc truy tặng trước khi Luật này có hiệu lực.
+##### Điều 99
 
-Điều 100 Cá nhân, tập thể người Việt Nam ở trong nước, ở nước ngoài nhận các hình thức khen thưởng của nước ngoài phải được cơ quan nhà nước có thẩm quyền của nước Cộng hòa xã hội chủ nghĩa Việt Nam đồng ý hoặc theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập.
+_16/VBHN-VPQH · Chương VIII_
 
-Điều 101
+Nhà nước bảo hộ các danh hiệu thi đua và hình thức khen thưởng đã được tặng hoặc truy tặng trước khi Luật này có hiệu lực.
+
+##### Điều 100
+
+_16/VBHN-VPQH · Chương VIII_
+
+Cá nhân, tập thể người Việt Nam ở trong nước, ở nước ngoài nhận các hình thức khen thưởng của nước ngoài phải được cơ quan nhà nước có thẩm quyền của nước Cộng hòa xã hội chủ nghĩa Việt Nam đồng ý hoặc theo quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc gia nhập.
+
+##### Điều 101
+
+_16/VBHN-VPQH · Chương VIII_
 
 1. Nhà nước tiếp tục xem xét và thực hiện việc khen thưởng tổng kết thành tích kháng chiến cho những cá nhân, gia đình, địa phương và cơ sở có công lao, thành tích.
 
@@ -1441,9 +1745,15 @@ Chính phủ hướng dẫn thể thức và thời hạn kết thúc việc khe
 
 2. Ngoài các hình thức khen thưởng được quy định tại Luật này, các cơ quan, tổ chức, cá nhân có thẩm quyền có thể thực hiện các hình thức động viên phù hợp đối với cá nhân, tập thể để kịp thời nêu gương tốt trong lao động, sản xuất, công tác và động viên phong trào thi đua, phù hợp với các nguyên tắc do Luật này quy định.
 
-Điều 102 Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2004.
+##### Điều 102. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2004.
 
-Điều 103 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
+_16/VBHN-VPQH · Chương VIII_
+
+##### Điều 103
+
+_16/VBHN-VPQH · Chương VIII_
+
+Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
 VĂN PHÒNG QUỐC HỘI
 

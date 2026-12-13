@@ -49,12 +49,12 @@ fetched_at: 2026-12-13T06:05:38.406541809+00:00
   - Điều 13. Các trường hợp hoàn thuế23
   - Điều 14. Hóa đơn, chứng từ
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH24**
+  - Điều 15. Hiệu lực thi hành
+  - Điều 16. Hướng dẫn thi hành
 
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:08:37 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -86,7 +86,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ và phương pháp tính thuế, khấu trừ và hoàn thuế giá trị gia tăng.
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ và phương pháp tính thuế, khấu trừ và hoàn thuế giá trị gia tăng.
 
 ##### Điều 2. Thuế giá trị gia tăng
 
@@ -128,7 +128,7 @@ Khoản này được bổ sung theo quy định tại khoản 1 Điều 3 của
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 7.4 Bảo hiểm nhân thọ, bảo hiểm sức khỏe, bảo hiểm người học, các dịch vụ bảo hiểm khác liên quan đến con người; bảo hiểm vật nuôi, bảo hiểm cây trồng, các dịch vụ bảo hiểm nông nghiệp khác; bảo hiểm tàu, thuyền, trang thiết bị và các dụng cụ cần thiết khác phục vụ trực tiếp đánh bắt thủy sản; tái bảo hiểm.
+7.4 Bảo hiểm nhân thọ, bảo hiểm sức khỏe, bảo hiểm người học, các dịch vụ bảo hiểm khác liên quan đến con người; bảo hiểm vật nuôi, bảo hiểm cây trồng, các dịch vụ bảo hiểm nông nghiệp khác; bảo hiểm tàu, thuyền, trang thiết bị và các dụng cụ cần thiết khác phục vụ trực tiếp đánh bắt thủy sản; tái bảo hiểm.
 
 8.5 Các dịch vụ tài chính, ngân hàng, kinh doanh chứng khoán sau đây:
 
@@ -160,7 +160,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 11.6 Dịch vụ duy trì vườn thú, vườn hoa, công viên, cây xanh đường phố, chiếu sáng công cộng; dịch vụ tang lễ.
+11.6 Dịch vụ duy trì vườn thú, vườn hoa, công viên, cây xanh đường phố, chiếu sáng công cộng; dịch vụ tang lễ.
 
 12. Duy tu, sửa chữa, xây dựng bằng nguồn vốn đóng góp của nhân dân, vốn viện trợ nhân đạo đối với các công trình văn hóa, nghệ thuật, công trình phục vụ công cộng, cơ sở hạ tầng và nhà ở cho đối tượng chính sách xã hội.
 
@@ -185,8 +185,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 20. Hàng hóa chuyển khẩu, quá cảnh qua lãnh thổ Việt Nam; hàng tạm nhập khẩu, tái xuất khẩu; hàng tạm xuất khẩu, tái nhập khẩu; nguyên liệu nhập khẩu để sản xuất, gia công hàng hóa xuất khẩu theo hợp đồng sản xuất, gia công xuất khẩu ký kết với bên nước ngoài; hàng hóa, dịch vụ được mua bán giữa nước ngoài với các khu phi thuế quan và giữa các khu phi thuế quan với nhau.
 
@@ -226,7 +224,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 hàng hóa chịu thuế bảo vệ môi trường là giá bán đã có thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng; đối với hàng hóa chịu thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường là giá bán đã có thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng;
+hàng hóa chịu thuế bảo vệ môi trường là giá bán đã có thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng; đối với hàng hóa chịu thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường là giá bán đã có thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng;
 
 b)12 Đối với hàng hóa nhập khẩu là giá nhập tại cửa khẩu cộng với thuế nhập khẩu (nếu có), cộng với thuế tiêu thụ đặc biệt (nếu có) và cộng với thuế bảo vệ môi trường (nếu có). Giá nhập tại cửa khẩu được xác định theo quy định về giá tính thuế hàng nhập khẩu;
 
@@ -252,7 +250,7 @@ k) Đối với hàng hóa, dịch vụ được sử dụng chứng từ thanh 
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Giá chưa có thuế giá trị gia tăng
+Giá chưa có thuế giá trị gia tăng
 
 =
 
@@ -292,7 +290,7 @@ Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu,
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 b)16 Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;
+b)16 Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;
 
 c)17 (được bãi bỏ)
 
@@ -326,7 +324,7 @@ p) Dịch vụ khoa học, công nghệ theo quy định của Luật khoa học
 
 Điểm này được bãi bỏ theo quy định tại khoản 3 Điều 3 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 q)19 Bán, cho thuê, cho thuê mua nhà ở xã hội theo quy định của Luật nhà ở.
+q)19 Bán, cho thuê, cho thuê mua nhà ở xã hội theo quy định của Luật nhà ở.
 
 3. Mức thuế suất 10% áp dụng đối với hàng hóa, dịch vụ không quy định tại khoản 1 và khoản 2 Điều này.
 
@@ -363,8 +361,6 @@ b) Cơ sở kinh doanh đăng ký tự nguyện áp dụng phương pháp khấu
 Điểm này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 11. Phương pháp tính trực tiếp trên giá trị gia tăng21
 
@@ -406,8 +402,6 @@ _16/VBHN-VPQH · Chương III_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 1. Cơ sở kinh doanh nộp thuế giá trị gia tăng theo phương pháp khấu trừ thuế được khấu trừ thuế giá trị gia tăng đầu vào như sau:
 
 a) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử dụng cho sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng được khấu trừ toàn bộ, kể cả thuế giá trị gia tăng đầu vào không được bồi thường của hàng hóa, dịch vụ chịu thuế giá trị gia tăng bị tổn thất;
@@ -429,8 +423,6 @@ b) Có chứng từ thanh toán không dùng tiền mặt đối với hàng hó
 c) Đối với hàng hóa, dịch vụ xuất khẩu, ngoài các điều kiện quy định tại điểm a và điểm b khoản này còn phải có: hợp đồng ký kết với bên nước ngoài về việc bán, gia công hàng hóa, cung ứng dịch vụ; hóa đơn bán hàng hóa, dịch vụ; chứng từ thanh toán không dùng tiền mặt; tờ khai hải quan đối với hàng hóa xuất khẩu.
 
 Việc thanh toán tiền hàng hóa, dịch vụ xuất khẩu dưới hình thức thanh toán bù trừ giữa hàng hóa, dịch vụ xuất khẩu với hàng hóa, dịch vụ nhập khẩu, trả nợ thay Nhà nước được coi là thanh toán không dùng tiền mặt.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 13. Các trường hợp hoàn thuế23
 
@@ -454,7 +446,7 @@ b) Tổ chức ở Việt Nam sử dụng tiền viện trợ không hoàn lại
 
 6. Đối tượng được hưởng quyền ưu đãi miễn trừ ngoại giao theo quy định của pháp luật về ưu đãi miễn trừ ngoại giao mua hàng hóa, dịch vụ tại Việt Nam để Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 sử dụng được hoàn số thuế giá trị gia tăng đã trả ghi trên hóa đơn giá trị gia tăng hoặc trên chứng từ thanh toán ghi giá thanh toán đã có thuế giá trị gia tăng.
+sử dụng được hoàn số thuế giá trị gia tăng đã trả ghi trên hóa đơn giá trị gia tăng hoặc trên chứng từ thanh toán ghi giá thanh toán đã có thuế giá trị gia tăng.
 
 7. Cơ sở kinh doanh có quyết định hoàn thuế giá trị gia tăng của cơ quan có thẩm quyền theo quy định của pháp luật và trường hợp hoàn thuế giá trị gia tăng theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
@@ -492,9 +484,9 @@ b) Cơ sở kinh doanh nộp thuế theo phương pháp tính trực tiếp trê
 
 2. Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại:
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+##### Điều 15. Hiệu lực thi hành
 
-Điều 15. Hiệu lực thi hành
+_16/VBHN-VPQH · Chương IV_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009.
 
@@ -506,7 +498,9 @@ b) Luật sửa đổi, bổ sung một số điều của Luật thuế giá tr
 
 3. Bãi bỏ Điều 2 của Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt và Luật thuế giá trị gia tăng số 57/2005/QH11.
 
-Điều 16. Hướng dẫn thi hành
+##### Điều 16. Hướng dẫn thi hành
+
+_16/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các điều 5, 7, 8, 12, 13 và các nội dung cần thiết khác của Luật này theo yêu cầu quản lý./.
 

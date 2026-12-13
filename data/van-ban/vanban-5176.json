@@ -23,219 +23,444 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/05-1998-qh10.md",
-  "so_dieu": 0,
+  "so_dieu": 28,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "| Quèc héi _____ LuËt sè 05/1998/QH10 |  | Céng hßa x· héi chñ nghÜa ViÖt Nam §éc lËp - Tù do - H¹nh phóc _________________________________________________ |",
-        "quèc héi",
-        "níc céng hßa x· héi chñ nghÜa ViÖt Nam",
-        "Khãa X, kú häp thø 3",
-        "(Tõ ngµy 21 th¸ng 4 ®Õn ngµy 20 th¸ng 5 n¨m 1998)",
+        "| Quốc hội _____ Luật số 05/1998/QH10 |  | Cộng hòa xã hội chủ nghĩa Việt Nam Độc lập - Tự do - Hạnh phúc _________________________________________________ |",
+        "quốc hội",
+        "nước cộng hòa xã hội chủ nghĩa Việt Nam",
+        "Khóa X, kỳ họp thứ 3",
+        "(Từ ngày 21 tháng 4 đến ngày 20 tháng 5 năm 1998)",
         "____",
-        "LuËt thuÕ tiªu thô §ÆC BIÖT",
-        "§Ó híng dÉn s¶n xuÊt, tiªu dïng cña x· héi, ®iÒu tiÕt thu nhËp cña ngêi tiªu dïng cho ng©n s¸ch nhµ níc mét c¸ch hîp lý, t¨ng cêng qu¶n lý s¶n xuÊt, kinh doanh ®èi víi mét sè hµng hãa, dÞch vô;",
-        "C¨n cø vµo HiÕn ph¸p níc Céng hßa x· héi chñ nghÜa ViÖt Nam n¨m 1992;",
-        "LuËt nµy quy ®Þnh thuÕ tiªu thô ®Æc biÖt.",
-        "Ch¬ng I",
-        "NH÷NG QUY §ÞNH CHUNG",
-        "§iÒu 1. §èi tîng chÞu thuÕ",
-        "Hµng hãa, dÞch vô sau ®©y lµ ®èi tîng chÞu thuÕ tiªu thô ®Æc biÖt :",
-        "1. Hµng hãa :",
-        "a) Thuèc l¸ ®iÕu, x× gµ;",
-        "b) Rîu;",
+        "Luật thuế tiêu thụ ĐặC BIệT",
+        "Để hướng dẫn sản xuất, tiêu dùng của xã hội, điều tiết thu nhập của người tiêu dùng cho ngân sách nhà nước một cách hợp lý, tăng cường quản lý sản xuất, kinh doanh đối với một số hàng hóa, dịch vụ;",
+        "Căn cứ vào Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Luật này quy định thuế tiêu thụ đặc biệt."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "NHỮNG QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Đối tượng chịu thuế",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Hàng hóa, dịch vụ sau đây là đối tượng chịu thuế tiêu thụ đặc biệt :",
+        "1. Hàng hóa :",
+        "a) Thuốc lá điếu, xì gà;",
+        "b) Rượu;",
         "c) Bia;",
-        "d) ¤ t« díi 24 chç ngåi;",
-        "®) X¨ng c¸c lo¹i, nap-ta (naphtha), chÕ phÈm t¸i hîp (refonnade component) vµ c¸c chÕ phÈm kh¸c ®Ó pha chÕ x¨ng;",
-        "e) §iÒu hßa nhiÖt ®é c«ng suÊt tõ 90.000 BTU trë xuèng;",
-        "g) Bµi l¸;",
-        "h) Vµng m·, hµng m·;",
-        "2. DÞch vô :",
-        "a) Kinh doanh vò trêng, m¸t-xa, ka-ra-«-kª;",
-        "b) Kinh doanh ca-si-n« (casino), trß ch¬i b»ng m¸y gi¾c-pãt (jackpot);",
-        "c) kinh doanh vÐ ®Æt cîc ®ua ngùa, ®ua xe;",
-        "d) Kinh doanh g«n (golf) : b¸n thÎ héi viªn, vÐ ch¬i g«n.",
-        "§iÒu 2. §èi tîng nép thuÕ",
-        "Tæ chøc, c¸ nh©n (gäi chung lµ c¬ së) s¶n xuÊt, nhËp khÈu hµng hãa vµ kinh doanh dÞch vô thuéc ®èi tîng chÞu thuÕ tiªu thô ®Æc biÖt lµ ®èi tîng nép thuÕ tiªu thô ®Æc biÖt.",
-        "§iÒu 3. §èi tîng kh«ng thuéc diÖn chÞu thuÕ",
-        "Hµng hãa quy ®Þnh t¹i kho¶n 1 §iÒu 1 cña LuËt nµy kh«ng thuéc diÖn chÞu thuÕ tiªu thô ®Æc biÖt trong c¸c trêng hîp sau ®©y :",
-        "1. Hµng hãa do c¸c c¬ së s¶n xuÊt, gia c«ng trùc tiÕp xuÊt khÈu hoÆc b¸n, ñy th¸c cho c¸c c¬ së kinh doanh xuÊt khÈu ®Ó xuÊt khÈu;",
-        "2. Hµng hãa nhËp khÈu trong c¸c trêng hîp sau :",
-        "a) Hµng viÖn trî nh©n ®¹o, viÖn trî kh«ng hoµn l¹i; quµ tÆng cho c¸c c¬ quan nhµ níc, tæ chøc chÝnh trÞ, tæ chøc chÝnh trÞ - x· héi, tæ chøc x· héi, tæ chøc x· héi - nghÒ nghiÖp, ®¬n vÞ vò trang nh©n d©n; ®å dïng cña c¸c tæ chøc, c¸ nh©n níc ngoµi theo tiªu chuÈn miÔn trõ ngo¹i giao, hµng mang theo ngêi trong tiªu chuÈn hµnh lý miÔn thuÕ;",
-        "b) Hµng hãa chuyÓn khÈu, qu¸ c¶nh, mîn ®êng qua ViÖt Nam;",
-        "c) Hµng t¹m nhËp khÈu, t¸i xuÊt khÈu vµ t¹m xuÊt khÈu, t¸i nhËp khÈu trong thêi h¹n cha ph¶i nép thuÕ;",
-        "d) Hµng nhËp khÈu ®Ó b¸n miÔn thuÕ theo chÕ ®é quy ®Þnh.",
-        "§iÒu 4. NghÜa vô, tr¸ch nhiÖm thùc hiÖn LuËt thuÕ tiªu thô ®Æc biÖt",
-        "1. §èi tîng nép thuÕ tiªu thô ®Æc biÖt cã nghÜa vô nép thuÕ ®Çy ®ñ, ®óng thêi h¹n theo quy ®Þnh cña LuËt nµy.",
-        "2. C¬ quan thuÕ trong ph¹m vi nhiÖm vô, quyÒn h¹n cña m×nh cã tr¸ch nhiÖm thùc hiÖn ®óng c¸c quy ®Þnh cña luËt nµy.",
-        "3. C¬ quan nhµ níc, tæ chøc chÝnh trÞ, tæ chøc chÝnh trÞ - x· héi, tæ chøc x· héi, tæ chøc x· héi - nghÒ nghiÖp, ®¬n vÞ vò trang nh©n d©n trong ph¹m vi chøc n¨ng, quyÒn h¹n cña m×nh gi¸m s¸t, phèi hîp víi c¬ quan thuÕ trong viÖc thi hµnh LuËt nµy.",
-        "4. C«ng d©n ViÖt Nam cã tr¸ch nhiÖm gióp c¬ quan thuÕ, c¸n bé thuÕ trong viÖc thi hµnh LuËt nµy.",
-        "Ch¬ng II",
-        "c¨n Cø TÝNH THUÕ Vµ THUÕ SUÊT",
-        "§iÒu 5. C¨n cø tÝnh thuÕ",
-        "C¨n cø tÝnh thuÕ tiªu thô ®Æc biÖt lµ gi¸ tÝnh thuÕ cña hµng hãa, dÞch vô chÞu thuÕ vµ thuÕ suÊt.",
-        "§iÒu 6. Gi¸ tÝnh thuÕ",
-        "1. §èi víi hµng hãa s¶n xuÊt trong níc lµ gi¸ do c¬ së s¶n xuÊt b¸n ra t¹i n¬i s¶n xuÊt cha cã thuÕ tiªu thô ®Æc biÖt.",
-        "2. §èi víi hµng hãa nhËp khÈu lµ gi¸ tÝnh thuÕ nhËp khÈu céng thuÕ nhËp khÈu.",
-        "3. §èi víi hµng hãa gia c«ng lµ gi¸ tÝnh thuÕ cña hµng hãa s¶n xuÊt cïng lo¹i hoÆc t¬ng ®¬ng t¹i cïng thêi ®iÓm giao hµng.",
-        "4. §èi víi dÞch vô lµ gi¸ cung øng dÞch vô cha cã thuÕ tiªu thô ®Æc biÖt.",
-        "5. §èi víi hµng hãa, dÞch vô dïng ®Ó trao ®æi hoÆc tiªu dïng néi bé, biÕu, tÆng lµ gi¸ tÝnh thuÕ tiªu thô ®Æc biÖt cña hµng hãa, dÞch vô cïng lo¹i hoÆc t¬ng ®¬ng t¹i thêi ®iÓm ph¸t sinh c¸c ho¹t ®éng nµy.",
-        "6. §èi víi rîu s¶n xuÊt trong níc, kinh doanh ca-si-n«, trß ch¬i b»ng m¸y gi¾c-pãt, kinh doanh g«n, gi¸ tÝnh thuÕ tiªu thô ®Æc biÖt do ChÝnh phñ quy ®Þnh cô thÓ.",
-        "Gi¸ tÝnh thuÕ tiªu thô ®Æc biÖt ®èi víi hµng hãa, dÞch vô quy ®Þnh t¹i §iÒu nµy bao gåm c¶ kho¶n thu thªm mµ c¬ së ®îc hëng.",
-        "Trêng hîp c¬ së s¶n xuÊt, kinh doanh cã mua, b¸n hµng hãa, dÞch vô b»ng ngo¹i tÖ th× ph¶i quy ®æi ra ®ång ViÖt Nam theo tû gi¸ do Ng©n hµng nhµ níc ViÖt Nam c«ng bè t¹i thêi ®iÓm ph¸t sinh doanh sè ®Ó x¸c ®Þnh gi¸ tÝnh thuÕ tiªu thô ®Æc biÖt.",
-        "§iÒu 7. ThuÕ suÊt",
-        "ThuÕ suÊt thuÕ tiªu thô ®Æc biÖt ®èi víi hµng hãa, dÞch vô ®îc quy ®Þnh theo BiÓu thuÕ tiªu thô ®Æc biÖt sau ®©y :",
-        "BIÓu THUÕ TIªu THô §Æc BiÖt",
-        "| STT | Hµng hãa, dÞch vô | ThuÕ suÊt (%) |",
-        "| I. | Hµng hãa |  |",
-        "| 1. | Thuèc l¸ ®iÕu, x× gµ |  |",
-        "|  | a) Thuèc l¸ ®iÕu cã ®Çu läc s¶n xuÊt chñ yÕu b»ng nguyªn liÖu nhËp khÈu, x× gµ | 65 |",
-        "|  | b) Thuèc l¸ ®iÕu cã ®Çu läc s¶n xuÊt chñ yÕu b»ng nguyªn liÖu trong níc | 45 |",
-        "|  | c) Thuèc l¸ ®iÕu kh«ng cã ®Çu läc | 25 |",
-        "| 2. | Rîu |  |",
-        "|  | a) Rîu trªn 40 o | 70 |",
-        "|  | b) Rîu tõ 30 o ®Õn 40 o | 55 |",
-        "|  | c) Rîu tõ 20 o ®Õn 30 o | 25 |",
-        "|  | d) Rîu díi 20 o, kÓ c¶ rîu chÕ biÕn tõ hoa qu¶ | 20 |",
-        "|  | ®) Rîu thuèc | 15 |",
+        "d) Ô tô dưới 24 chỗ ngồi;",
+        "đ) Xăng các loại, nap-ta (naphtha), chế phẩm tái hợp (refonnade component) và các chế phẩm khác để pha chế xăng;",
+        "e) Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống;",
+        "g) Bài lá;",
+        "h) Vàng mã, hàng mã;",
+        "2. Dịch vụ :",
+        "a) Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê;",
+        "b) Kinh doanh ca-si-nô (casino), trò chơi bằng máy giắc-pót (jackpot);",
+        "c) kinh doanh vé đặt cược đua ngựa, đua xe;",
+        "d) Kinh doanh gôn (golf) : bán thẻ hội viên, vé chơi gôn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng nộp thuế",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tổ chức, cá nhân (gọi chung là cơ sở) sản xuất, nhập khẩu hàng hóa và kinh doanh dịch vụ thuộc đối tượng chịu thuế tiêu thụ đặc biệt là đối tượng nộp thuế tiêu thụ đặc biệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Đối tượng không thuộc diện chịu thuế",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Hàng hóa quy định tại khoản 1 Điều 1 của Luật này không thuộc diện chịu thuế tiêu thụ đặc biệt trong các trường hợp sau đây :",
+        "1. Hàng hóa do các cơ sở sản xuất, gia công trực tiếp xuất khẩu hoặc bán, ủy thác cho các cơ sở kinh doanh xuất khẩu để xuất khẩu;",
+        "2. Hàng hóa nhập khẩu trong các trường hợp sau :",
+        "a) Hàng viện trợ nhân đạo, viện trợ không hoàn lại; quà tặng cho các cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, đơn vị vũ trang nhân dân; đồ dùng của các tổ chức, cá nhân nước ngoài theo tiêu chuẩn miễn trừ ngoại giao, hàng mang theo người trong tiêu chuẩn hành lý miễn thuế;",
+        "b) Hàng hóa chuyển khẩu, quá cảnh, mượn đường qua Việt Nam;",
+        "c) Hàng tạm nhập khẩu, tái xuất khẩu và tạm xuất khẩu, tái nhập khẩu trong thời hạn chưa phải nộp thuế;",
+        "d) Hàng nhập khẩu để bán miễn thuế theo chế độ quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nghĩa vụ, trách nhiệm thực hiện Luật thuế tiêu thụ đặc biệt",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Đối tượng nộp thuế tiêu thụ đặc biệt có nghĩa vụ nộp thuế đầy đủ, đúng thời hạn theo quy định của Luật này.",
+        "2. Cơ quan thuế trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện đúng các quy định của luật này.",
+        "3. Cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, đơn vị vũ trang nhân dân trong phạm vi chức năng, quyền hạn của mình giám sát, phối hợp với cơ quan thuế trong việc thi hành Luật này.",
+        "4. Công dân Việt Nam có trách nhiệm giúp cơ quan thuế, cán bộ thuế trong việc thi hành Luật này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "CĂN CỨ TÍNH THUẾ VÀ THUẾ SUẤT"
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Căn cứ tính thuế",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Căn cứ tính thuế tiêu thụ đặc biệt là giá tính thuế của hàng hóa, dịch vụ chịu thuế và thuế suất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Giá tính thuế",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Đối với hàng hóa sản xuất trong nước là giá do cơ sở sản xuất bán ra tại nơi sản xuất chưa có thuế tiêu thụ đặc biệt.",
+        "2. Đối với hàng hóa nhập khẩu là giá tính thuế nhập khẩu cộng thuế nhập khẩu.",
+        "3. Đối với hàng hóa gia công là giá tính thuế của hàng hóa sản xuất cùng loại hoặc tương đương tại cùng thời điểm giao hàng.",
+        "4. Đối với dịch vụ là giá cung ứng dịch vụ chưa có thuế tiêu thụ đặc biệt.",
+        "5. Đối với hàng hóa, dịch vụ dùng để trao đổi hoặc tiêu dùng nội bộ, biếu, tặng là giá tính thuế tiêu thụ đặc biệt của hàng hóa, dịch vụ cùng loại hoặc tương đương tại thời điểm phát sinh các hoạt động này.",
+        "6. Đối với rượu sản xuất trong nước, kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót, kinh doanh gôn, giá tính thuế tiêu thụ đặc biệt do Chính phủ quy định cụ thể.",
+        "Giá tính thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm mà cơ sở được hưởng.",
+        "Trường hợp cơ sở sản xuất, kinh doanh có mua, bán hàng hóa, dịch vụ bằng ngoại tệ thì phải quy đổi ra đồng Việt Nam theo tỷ giá do Ngân hàng nhà nước Việt Nam công bố tại thời điểm phát sinh doanh số để xác định giá tính thuế tiêu thụ đặc biệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Thuế suất",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Thuế suất thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ được quy định theo Biểu thuế tiêu thụ đặc biệt sau đây :",
+        "BIểu THUế TIêu THụ Đặc Biệt",
+        "| STT | Hàng hóa, dịch vụ | Thuế suất (%) |",
+        "| I. | Hàng hóa |  |",
+        "| 1. | Thuốc lá điếu, xì gà |  |",
+        "|  | a) Thuốc lá điếu có đầu lọc sản xuất chủ yếu bằng nguyên liệu nhập khẩu, xì gà | 65 |",
+        "|  | b) Thuốc lá điếu có đầu lọc sản xuất chủ yếu bằng nguyên liệu trong nước | 45 |",
+        "|  | c) Thuốc lá điếu không có đầu lọc | 25 |",
+        "| 2. | Rượu |  |",
+        "|  | a) Rượu trên 40 o | 70 |",
+        "|  | b) Rượu từ 30 o đến 40 o | 55 |",
+        "|  | c) Rượu từ 20 o đến 30 o | 25 |",
+        "|  | d) Rượu dưới 20 o, kể cả rượu chế biến từ hoa quả | 20 |",
+        "|  | đ) Rượu thuốc | 15 |",
         "| 3. | Bia |  |",
-        "|  | a) Bia chai, bia t¬i | 75 |",
-        "|  | b) Bia hép | 65 |",
-        "|  | c) Bia h¬i | 50 |",
-        "| 4. | ¤ t« |  |",
-        "|  | a) ¤ t« tõ 5 chç ngåi trë xuèng | 100 |",
-        "|  | b) ¤ t« tõ 6 ®Õn 15 chç ngåi | 60 |",
-        "|  | c) ¤ t« tõ 16 ®Õn 24 chç ngåi | 30 |",
-        "| 5. | X¨ng c¸c lo¹i, nap-ta (naptha), chÕ phÈm t¸i hîp (reoformade component) vµ c¸c chÕ phÈm kh¸c ®Ó pha chÕ x¨ng | 15 |",
-        "| 6. | §iÒu hßa nhiÖt ®é c«ng suÊt tõ 90.000 BTU trë xuèng | 20 |",
-        "| 7. | Bµi l¸ | 30 |",
-        "| 8. | Vµng m·, hµng m· | 60 |",
-        "| II. | DÞch vô |  |",
-        "| 1. | Kinh doanh vò trêng, m¸t-xa, ka-ra-«-kª | 20 |",
-        "| 2. | Kinh doanh ca-si-n« (casino), trß ch¬i b»ng m¸y gi¾c-pãt (jackpot) | 25 |",
-        "| 3. | Kinh doanh vÐ ®Æt cîc ®ua ngùa, ®ua xe | 20 |",
-        "| 4. | Kinh doanh g«n (golf): b¸n thÎ héi viªn, vÐ ch¬i g«n | 20 |",
-        "Trong trêng hîp cÇn thiÕt, ñy ban thêng vô Quèc héi quyÕt ®Þnh söa ®æi, bæ sung danh môc hµng hãa, dÞch vô chÞu thuÕ tiªu thô ®Æc biÖt, thuÕ suÊt thuÕ tiªu thô ®Æc biÖt vµ b¸o c¸o ®Ó Quèc héi phª chuÈn trong kú häp gÇn nhÊt.",
-        "Ch¬ng III",
-        "®¨ng Ký, Kª KHAI nép THUÕ, QUYÕT TO¸N THUÕ",
-        "§iÒu 8. §¨ng ký thuÕ",
-        "C¬ së s¶n xuÊt hµng hãa, kinh doanh dÞch vô chÞu thuÕ tiªu thô ®Æc biÖt ph¶i ®¨ng ký nép thuÕ víi c¬ quan thuÕ n¬i s¶n xuÊt, kinh doanh theo quy ®Þnh vÒ ®¨ng ký thuÕ vµ híng dÉn cña c¬ quan thuÕ.",
-        "Thêi h¹n ®¨ng ký thuÕ chËm nhÊt lµ mêi ngµy kÓ tõ ngµy ®îc cÊp giÊy chøng nhËn ®¨ng ký kinh doanh.",
-        "Trong trêng hîp s¸p nhËp, hîp nhÊt, chia, t¸ch, gi¶i thÓ, ph¸ s¶n, thay ®æi ngµnh nghÒ kinh doanh hoÆc ngõng kinh doanh, c¬ së s¶n xuÊt, kinh doanh ph¶i khai b¸o víi c¬ quan thuÕ chËm nhÊt lµ n¨m ngµy tríc khi cã nh÷ng thay ®æi trªn.",
-        "§iÒu 9. §¨ng ký sö dông nh·n hiÖu hµng hãa vµ hãa ®¬n, chøng tõ",
-        "1. C¬ së s¶n xuÊt mÆt hµng thuéc diÖn chÞu thuÕ tiªu thô ®Æc biÖt cã sö dông nh·n hiÖu hµng hãa ph¶i ®¨ng ký mÉu nh·n hiÖu hµng hãa víi c¬ quan thuÕ n¬i s¶n xuÊt, kinh doanh chËm nhÊt kh«ng qu¸ n¨m ngµy kÓ tõ khi sö dông nh·n hiÖu. Khi thay ®æi nh·n hiÖu hµng hãa, c¬ së ph¶i khai b¸o víi c¬ quan thuÕ chËm nhÊt lµ n¨m ngµy kÓ tõ ngµy thay ®æi nh·n hiÖu.",
-        "2. ViÖc mua, b¸n hµng hãa, dÞch vô vµ vËn chuyÓn hµng hãa chÞu thuÕ tiªu thô ®Æc biÖt ph¶i cã hãa ®¬n, chøng tõ theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 10. Kª khai thuÕ",
-        "1. C¬ së s¶n xuÊt hµng hãa, kinh doanh dÞch vô chÞu thuÕ tiªu thô ®Æc biÖt ph¶i kª khai thuÕ tiªu thô ®Æc biÖt hµng th¸ng vµ nép tê khai thuÕ cho c¬ quan thuÕ trong thêi h¹n chËm nhÊt kh«ng qu¸ mêi ngµy ®Çu cña th¸ng tiÕp theo. §èi víi c¬ së s¶n xuÊt, kinh doanh cã sè thuÕ tiªu thô ®Æc biÖt lín th× kª khai nép thuÕ tiªu thô ®Æc biÖt ®Þnh kú n¨m ngµy hoÆc mêi ngµy mét lÇn theo quy ®Þnh cña c¬ quan thuÕ.",
-        "Trêng hîp trong th¸ng kh«ng ph¸t sinh thuÕ tiªu thô ®Æc biÖt th× c¬ së s¶n xuÊt, kinh doanh vÉn ph¶i kª khai vµ nép tê khai thuÕ cho c¬ quan thuÕ.",
-        "2. C¬ së nhËp khÈu hµng hãa ph¶i kª khai vµ nép tê khai thuÕ tiªu thô ®Æc biÖt theo tõng lÇn nhËp khÈu cïng víi viÖc kª khai thuÕ nhËp khÈu víi c¬ quan thu thuÕ nhËp khÈu.",
-        "3. C¬ së s¶n xuÊt mÆt hµng chÞu thuÕ tiªu thô ®Æc biÖt b»ng nguyªn liÖu ®· nép thuÕ tiªu thô ®Æc biÖt th× khi kª khai thuÕ tiªu thô ®Æc biÖt ë kh©u s¶n xuÊt ®îc khÊu trõ sè thuÕ tiªu thô ®Æc biÖt ®· nép ®èi víi nguyªn liÖu nÕu cã chøng tõ hîp ph¸p.",
-        "4. C¬ së s¶n xuÊt, kinh doanh nhiÒu lo¹i hµng hãa, dÞch vô thuéc diÖn chÞu thuÕ tiªu thô ®Æc biÖt cã thuÕ suÊt kh¸c nhau th× ph¶i kª khai thuÕ tiªu thô ®Æc biÖt theo tõng møc thuÕ suÊt quy ®Þnh ®èi víi tõng lo¹i hµng hãa, dÞch vô; nÕu c¬ së s¶n xuÊt, kinh doanh hµng hãa, dÞch vô kh«ng x¸c ®Þnh ®îc theo tõng møc thuÕ suÊt, th× ph¶i tÝnh theo møc thuÕ suÊt cao nhÊt cña hµng hãa, dÞch vô mµ c¬ së cã s¶n xuÊt, kinh doanh.",
-        "C¬ së s¶n xuÊt, nhËp khÈu hµng hãa, kinh doanh dÞch vô chiu thuÕ tiªu thô ®Æc biÖt ph¶i kª khai ®Çy ®ñ, ®óng mÉu tê khai thuÕ vµ chÞu tr¸ch nhiÖm vÒ tÝnh chÝnh x¸c cña viÖc kª khai.",
-        "Bé Tµi chÝnh quy ®Þnh mÉu tê khai thuÕ vµ híng dÉn viÖc kª khai.",
-        "§iÒu 11. Nép thuÕ",
-        "ThuÕ tiªu thô ®Æc biÖt ®îc nép vµo ng©n s¸ch nhµ níc theo quy ®Þnh sau ®©y :",
-        "1. C¬ së s¶n xuÊt hµng hãa, kinh doanh dÞch vô chÞu thuÕ tiªu thô ®Æc biÖt ph¶i nép thuÕ tiªu thô ®Æc biÖt vµo ng©n s¸ch nhµ níc t¹i n¬i s¶n xuÊt, kinh doanh theo th«ng b¸o nép thuÕ cña c¬ quan thuÕ.",
-        "Thêi h¹n nép thuÕ cña th¸ng ®îc ghi trong th«ng b¸o thuÕ chËm nhÊt kh«ng qu¸ ngµy hai m¬i cña th¸ng tiÕp theo;",
-        "2. C¬ së nhËp khÈu hµng hãa chÞu thuÕ tiªu thô ®Æc biÖt ph¶i nép thuÕ tiªu thô ®Æc biÖt theo tõng lÇn nhËp khÈu.",
-        "Thêi h¹n th«ng b¸o vµ thêi h¹n nép thuÕ tiªu thô ®Æc biÖt ®èi víi hµng hãa nhËp khÈu thùc hiÖn theo thêi h¹n th«ng b¸o vµ nép thuÕ nhËp khÈu;",
-        "3. ThuÕ tiªu thô ®Æc biÖt nép vµo ng©n s¸ch nhµ níc b»ng ®ång ViÖt Nam.",
-        "§iÒu 12. QuyÕt to¸n thuÕ",
-        "C¬ së s¶n xuÊt hµng hãa, kinh doanh, dÞch vô chÞu thuÕ tiªu thô ®Æc biÖt ph¶i thùc hiÖn quyÕt to¸n thuÕ tiªu thô ®Æc biÖt hµng n¨m víi c¬ quan thuÕ. N¨m quyÕt to¸n thuÕ tÝnh theo n¨m d¬ng lÞch. Trong thêi h¹n s¸u m¬i ngµy, kÓ tõ ngµy kÕt thóc n¨m, c¬ së ph¶i nép b¸o c¸o quyÕt to¸n thuÕ cho c¬ quan thuÕ vµ ph¶i nép ®Çy ®ñ sè thuÕ cßn thiÕu vµo ng©n s¸ch nhµ níc trong thêi h¹n mêi ngµy, kÓ tõ ngµy nép b¸o c¸o quyÕt to¸n; nÕu nép thõa th× ®îc trõ vµo sè thuÕ ph¶i nép cña kú tiÕp theo.",
-        "Trong trêng hîp s¸p nhËp, hîp nhÊt, chia, t¸ch, gi¶i thÓ, ph¸ s¶n, thay ®æi ngµnh nghÒ kinh doanh, c¬ së ph¶i thùc hiÖn quyÕt to¸n thuÕ víi c¬ quan thuÕ vµ göi b¸o c¸o quyÕt to¸n thuÕ cho c¬ quan thuÕ trong thêi h¹n bèn m¬i l¨m ngµy, kÓ tõ ngµy cã quyÕt ®Þnh s¸p nhËp, hîp nhÊt, chia, t¸ch, gi¶i thÓ ph¸ s¶n vµ ph¶i nép ®Çy ®ñ sè thuÕ cßn thiÕu vµo ng©n s¸ch nhµ níc trong thêi h¹n mêi ngµy, kÓ tõ ngµy nép b¸o c¸o quyÕt to¸n; nÕu nép thõa th× ®îc trõ vµo sè thuÕ ph¶i nép cña kú tiÕp theo hoÆc ®îc hoµn thuÕ theo quy ®Þnh t¹i §iÒu 13 cña LuËt nµy.",
-        "§iÒu 13. Hoµn thuÕ",
-        "C¬ së s¶n xuÊt, nhËp khÈu hµng hãa chÞu thuÕ tiªu thô ®Æc biÖt ®îc hoµn thuÕ tiªu thô ®Æc biÖt ®· nép trong c¸c trêng hîp sau ®©y :",
-        "1. Hµng hãa t¹m nhËp khÈu, t¸i xuÊt khÈu;",
-        "2 Hµng hãa lµ nguyªn liÖu nhËp khÈu ®Ó s¶n xuÊt, gia c«ng hµng xuÊt khÈu;",
-        "3. QuyÕt to¸n thuÕ khi s¸p nhËp, hîp nhÊt, chia, t¸ch, gi¶i thÓ ph¸ s¶n cã sè thuÕ nép thõa;",
-        "4. QuyÕt ®Þnh xö lý hoµn thuÕ cña c¬ quan cã thÈm quyÒn theo quy ®Þnh cña ph¸p luËt.",
-        "Bé Tµi chÝnh quy ®Þnh cô thÓ thñ tôc vµ thÈm quyÒn gi¶i quyÕt hoµn thuÕ theo quy ®Þnh t¹i §iÒu nµy.",
-        "§iÒu 14. NhiÖm vô, quyÒn h¹n vµ tr¸ch nhiÖm cña c¬ quan thuÕ",
-        "C¬ quan thuÕ cã nh÷ng nhiÖm vô, quyÒn h¹n vµ tr¸ch nhiÖm sau ®©y :",
-        "1. Híng dÉn ®èi tîng nép thuÕ thùc hiÖn chÕ ®é ®¨ng ký, kª khai, nép thuÕ theo ®óng quy ®Þnh cña LuËt nµy;",
-        "2. Th«ng b¸o cho ®èi tîng nép thuÕ vÒ sè thuÕ ph¶i nép vµ thêi h¹n nép thuÕ theo ®óng quy ®Þnh; nÕu qu¸ thêi h¹n nép thuÕ ghi trong th«ng b¸o mµ ®èi tîng nép thuÕ cha nép th× tiÕp tôc ra th«ng b¸o vÒ sè thuÕ ph¶i nép vµ sè tiÒn ph¹t chËm nép theo quy ®Þnh t¹i c¸c kho¶n 2 vµ 3 §iÒu 17 cña LuËt nµy; nÕu ®èi tîng nép thuÕ vÉn kh«ng nép ®ñ sè thuÕ, sè tiÒn ph¹t theo th«ng b¸o th× cã quyÒn ¸p dông c¸c biÖn ph¸p cìng chÕ quy ®Þnh t¹i kho¶n 4 §iÒu 17 cña LuËt nµy ®Ó b¶o ®¶m thu ®ñ sè thuÕ, sè tiÒn ph¹t; nÕu ®· thùc hiÖn c¸c biÖn ph¸p cìng chÕ nãi trªn mµ ®èi tîng nép thuÕ vÉn kh«ng nép ®ñ sè thuÕ, sè tiÒn ph¹t th× chuyÓn hå s¬ sang c¬ quan nhµ níc cã thÈm quyÒn ®Ó xö lý theo quy ®Þnh cña ph¸p luËt;",
-        "3. KiÓm tra, thanh tra viÖc kª khai, nép thuÕ, quyÕt to¸n thuÕ cña ®èi tîng nép thuÕ ®Ó b¶o ®¶m thùc hiÖn ®óng quy ®inh cña ph¸p luËt;",
-        "4. Xö lý vi ph¹m hµnh chÝnh vÒ thuÕ vµ gi¶i quyÕt khiÕu n¹i vÒ thuÕ;",
-        "5. Yªu cÇu ®èi tîng nép thuÕ cung cÊp sæ kÕ to¸n, hãa ®¬n, chøng tõ vµ hå s¬ tµi liÖu kh¸c cã liªn quan tíi viÖc tÝnh thuÕ vµ nép thuÕ;",
-        "6. Lu gi÷ vµ sö dông sè liÖu, tµi liÖu mµ ®èi tîng nép thuÕ vµ ®èi tîng kh¸c cung cÊp theo chÕ ®é quy ®Þnh.",
-        "§iÒu 15. QuyÒn Ên ®Þnh thuÕ",
-        "1. C¬ quan thuÕ Ên ®Þnh sè thuÕ tiªu thô ®Æc biÖt ph¶i nép ®èi víi ®èi tîng nép thuÕ trong c¸c trêng hîp sau ®©y :",
-        "a) Kh«ng thùc hiÖn hoÆc thùc hiÖn kh«ng ®óng chÕ ®é kÕ to¸n, hãa ®¬n, chøng tõ;",
-        "b) Kh«ng kª khai hoÆc nép tê khai qu¸ thêi h¹n quy ®Þnh ®· ®îc th«ng b¸o; ®· nép tê khai nhng kª khai kh«ng ®óng c¸c c¨n cø ®Ó x¸c ®Þnh sè thuÕ tiªu thô ®Æc biÖt;",
-        "c) Tõ chèi viÖc xuÊt tr×nh sæ kÕ to¸n, hãa ®¬n, chøng tõ vµ c¸c tµi liÖu cÇn thiÕt liªn quan ®Õn viÖc tÝnh thuÕ tiªu thô ®Æc biÖt;",
-        "d) Kinh doanh kh«ng cã ®¨ng ký kinh doanh mµ bÞ ph¸t hiÖn.",
-        "2 C¬ quan thuÕ c¨n cø vµo tµi liÖu ®iÒu tra vÒ t×nh h×nh ho¹t ®éng s¶n xuÊt, kinh doanh cña ®èi tîng nép thuÕ hoÆc c¨n cø vµo sè thuÕ ph¶i nép cña c¬ së s¶n xuÊt, kinh doanh cïng ngµnh nghÒ cã quy m« kinh doanh t¬ng ®¬ng ®Ó Ên ®Þnh sè thuÕ ph¶i nép.",
-        "Ch¬ng IV",
-        "GI¶M THUÕ, MIÔN THUÕ tiªu THô §Æc BIÖT",
-        "§iÒu 16. Nh÷ng trêng hîp ®îc xÐt gi¶m thuÕ, miÔn thuª tiªu thô ®Æc biÖt",
-        "1. C¬ së s¶n xuÊt hµng hãa thuéc diÖn chÞu thuÕ tiªu thô ®Æc biÖt gÆp khã kh¨n do thiªn tai, ®Þch häa, tai n¹n bÊt ngê th× ®îc xÐt gi¶m thuÕ, miÔn thuÕ.",
-        "2. C¬ së s¶n xuÊt bia quy m« nhá ®ang ho¹t ®éng nÕu nép ®ñ thuÕ theo BiÓu thuÕ tiªu thô ®Æc biÖt quy ®Þnh t¹i §iÒu 7 cña LuËt nµy mµ bÞ lç, th× ®îc xÐt gi¶m thuÕ tiªu thô ®Æc biÖt t¬ng øng víi sè lç trong n¨m xÐt gi¶m thuÕ vµ thêi h¹n xÐt gi¶m thuÕ kh«ng qu¸ n¨m n¨m, kÓ tõ khi LuËt nµy cã hiÖu lùc.",
-        "3. §èi víi c¬ së l¾p r¸p, s¶n xuÊt « t« trong níc ®îc gi¶m tõ 60% ®Õn 100% møc thuÕ suÊt theo BiÓu thuÕ tiªu thô ®Æc biÖt quy ®Þnh t¹i §iÒu 7 cña LuËt nµy trong thêi h¹n n¨m n¨m ®Çu, kÓ tõ khi LuËt nµy cã hiÖu lùc; nÕu cßn tiÕp tôc bÞ lç th× cã thÓ kÐo dµi thªm thêi gian gi¶m thuÕ tõ mét ®Õn n¨m n¨m.",
-        "4. C¬ së kinh doanh g«n ®îc gi¶m 30% møc thuÕ suÊt theo BiÓu thuÕ tiªu thô ®Æc biÖt quy ®Þnh t¹i §iÒu 7 cña LuËt nµy trong thêi h¹n ba n¨m, kÓ tõ khi LuËt nµy cã hiÖu lùc.",
-        "ChÝnh phñ quy ®Þnh cô thÓ viÖc gi¶m thuÕ, miÔn thuÕ t¹i §iÒu nµy.",
-        "Ch¬ng V",
-        "xö lý VI PH¹M, KHEN thëng",
-        "§iÒu 17. Xö lý vi ph¹m ®èi víi ®èi tîng nép thuÕ",
-        "§èi tîng nép thuÕ vi ph¹m LuËt thuÕ tiªu thô ®Æc biÖt th× bÞ xö lý nh sau:",
-        "1. Kh«ng thùc hiÖn ®óng nh÷ng quy ®Þnh vÒ ®¨ng ký, kª khai, nép thuÕ, quyÕt to¸n thuÕ, chÕ ®é kÕ to¸n vµ lu gi÷ hãa ®¬n, chøng tõ theo quy ®Þnh t¹i c¸c §iÒu 8, 9, 10, 11 vµ 12 cña LuËt nµy th× tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö ph¹t vi ph¹m hµnh chÝnh vÒ thuÕ;",
-        "2. Nép chËm tiÒn thuÕ, tiÒn ph¹t so víi ngµy quy ®Þnh ph¶i nép hoÆc quyÕt ®Þnh xö ph¹t vÒ thuÕ th× ngoµi viÖc nép ®ñ sè thuÕ, sè tiÒn ph¹t, mçi ngµy nép chËm cßn ph¶i nép ph¹t b»ng 0,1 % (mét phÇn ngh×n) sè tiÒn chËm nép;",
-        "3. Khai man thuÕ, trèn thuÕ th× ngoµi viÖc ph¶i nép ®ñ sè thuÕ theo quy ®Þnh cña LuËt nµy, tïy theo tÝnh chÊt, møc ®é vi ph¹m cßn bÞ ph¹t tiÒn tõ mét ®Õn n¨m lÇn sè tiÒn thuÕ gian lËn; trèn thuÕ víi sè lîng lín hoÆc ®· bÞ xö ph¹t vi ph¹m hµnh chÝnh vÒ thuÕ mµ cßn vi ph¹m hoÆc cã hµnh vi vi ph¹m nghiªm träng kh¸c th× bÞ truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt;",
-        "4. Kh«ng nép thuÕ, nép ph¹t theo th«ng b¸o hoÆc quyÕt ®Þnh xö ph¹t vÒ thuÕ th× bÞ cìng chÕ b»ng c¸c biÖn ph¸p sau :",
-        "a) TrÝch tiÒn göi cña ®èi tîng nép thuÕ t¹i ng©n hµng, tæ chøc tÝn dông kh¸c, kho b¹c ®Ó nép thuÕ, nép ph¹t.",
-        "Ng©n hµng, tæ chøc tÝn dông kh¸c, kho b¹c cã tr¸ch nhiÖm trÝch tiÒn tõ tµi kho¶n tiÒn göi cña ®èi tîng nép thuÕ ®Ó nép thuÕ, nép ph¹t vµo ng©n s¸ch nhµ níc theo quyÕt ®Þnh xö lý vÒ thuÕ cña c¬ quan thuÕ hoÆc c¬ quan nhµ níc cã thÈm quyÒn tríc khi thu nî;",
-        "b) Gi÷ hµng hãa, tang vËt ®Ó b¶o ®¶m thu ®ñ sè thuÕ, sè tiÒn ph¹t;",
-        "c) Kª biªn tµi s¶n theo quy ®Þnh cña ph¸p luËt ®Ó b¶o ®¶m thu ®ñ sè thuÕ, sè tiÒn ph¹t cßn thiÕu.",
-        "§iÒu 18. ThÈm quyÒn cña c¬ quan thuÕ trong viÖc xö lý vi ph¹m vÒ thuÕ",
-        "1. Thñ trëng c¬ quan thuÕ trùc tiÕp qu¶n lý thu thuÕ ®îc quyÒn xö lý ®èi víi c¸c vi ph¹m cña ®èi tîng nép thuÕ quy ®Þnh t¹i c¸c kho¶n 1, 2 vµ 3 §iÒu 17 cña LuËt nµy.",
-        "2. Côc trëng, Chi côc trëng c¬ quan thuÕ trùc tiÕp qu¶n lý thu thuÕ ®îc ¸p dông c¸c biÖn ph¸p xö lý quy ®Þnh t¹i kho¶n 4 §iÒu 17 cña LuËt nµy vµ chuyÓn hå s¬ sang c¬ quan cã thÈm quyÒn ®Ó xö lý theo quy ®Þnh cña ph¸p luËt h×nh sù ®èi víi trêng hîp vi ph¹m quy ®Þnh t¹i kho¶n 3 §iÒu 17 cña LuËt nµy.",
-        "§iÒu 19. Xö lý vi ph¹m ®èi víi c¸n bé thuÕ vµ c¸ nh©n kh¸c",
-        "1. C¸n bé thuÕ, c¸ nh©n kh¸c lîi dông chøc vô, quyÒn h¹n ®Ó sö dông tr¸i phÐp, chiÕm ®o¹t tiÒn thuÕ, tiÒn ph¹t th× ph¶i hoµn tr¶ ®Çy ®ñ cho Nhµ níc toµn bé sè tiÒn thuÕ, tiÒn ph¹t ®· sö dông tr¸i phÐp, chiÕm ®o¹t vµ tïy theo tÝnh chÊt møc ®é vi ph¹m mµ bÞ xö lý kû luËt hoÆc truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt.",
-        "2. C¸n bé thuÕ, c¸ nh©n kh¸c thiÕu tinh thÇn tr¸ch nhiÖm hoÆc xö lý sai g©y thiÖt h¹i cho ngêi nép thuÕ th× viÖc båi thêng thiÖt h¹i ®îc thùc hiÖn theo quy ®Þnh cña ph¸p luËt d©n sù. C¸n bé thuÕ, c¸ nh©n kh¸c g©y ra thiÖt h¹i th× tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö lý kû luËt hoÆc truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt.",
-        "3. C¸n bé thuÕ, c¸ nh©n kh¸c lîi dông chøc vô, quyÒn h¹n ®Ó th«ng ®ång, bao che cho ngêi vi ph¹m LuËt thuÕ tiªu thô ®Æc biÖt hoÆc cã hµnh vi kh¸c vi ph¹m c¸c quy ®Þnh cña LuËt nµy th× tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö lý kû luËt hoÆc truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt.",
-        "4. Ngêi c¶n trë hoÆc xói giôc ngêi kh¸c c¶n trë viÖc thi hµnh LuËt thuÕ tiªu thô ®Æc biÖt th× tïy theo tÝnh chÊt, møc ®é vi ph¹m mµ bÞ xö lý hµnh chÝnh hoÆc truy cøu tr¸ch nhiÖm h×nh sù theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 20. Khen thëng",
-        "C¬ quan thuÕ, c¸n bé thuÕ hoµn thµnh tèt nhiÖm vô ®îc giao; tæ chøc, c¸ nh©n cã thµnh tÝch trong viÖc thùc hiÖn LuËt thuÕ tiªu thô ®Æc biÖt; ®èi tîng nép thuÕ thùc hiÖn tèt nghÜa vô nép thuÕ th× ®îc khen thëng.",
-        "ChÝnh phñ quy ®Þnh cô thÓ viÖc khen thëng.",
-        "Ch¬ng VI",
-        "KHIÕU N¹I, KHëI KIÖN Vµ thêi HIÖU",
-        "§iÒu 21. QuyÒn vµ tr¸ch nhiÖm cña ®èi tîng nép thuÕ trong viÖc khiÕu n¹i vÒ thuÕ",
-        "1. §èi tîng nép thuÕ cã quyÒn khiÕu n¹i viÖc c¸n bé thuÕ, c¬ quan thuÕ thi hµnh kh«ng ®óng LuËt thuÕ tiªu thô ®Æc biÖt.",
-        "§¬n khiÕu n¹i ®îc göi ®Õn c¬ quan thuÕ trùc tiÕp qu¶n lý thu thuÕ trong thêi h¹n ba m¬i ngµy kÓ tõ ngµy nhËn ®îc th«ng b¸o hoÆc quyÕt ®Þnh xö lý cña c¸n bé thuÕ, c¬ quan thuÕ.",
-        "Trong khi chê gi¶i quyÕt ®èi tîng nép thuÕ vÉn ph¶i thùc hiÖn theo ®óng th«ng b¸o hoÆc quyÕt ®Þnh xö lý cña c¸n bé thuÕ, c¬ quan thuÕ.",
-        "2. Trêng hîp ngêi khiÕu n¹i kh«ng ®ång ý víi quyÕt ®Þnh cña c¬ quan gi¶i quyÕt khiÕu n¹i hoÆc qu¸ thêi h¹n quy ®Þnh t¹i §iÒu 22 cña LuËt nµy mµ cha ®îc gi¶i quyÕt th× cã quyÒn khiÕu n¹i lªn c¬ quan thuÕ cÊp trªn trùc tiÕp hoÆc khëi kiÖn t¹i Toµ ¸n theo quy ®Þnh cña ph¸p luËt.",
-        "§iÒu 22. Tr¸ch nhiÖm vµ quyÒn h¹n cña c¬ quan thuÕ trong viÖc gi¶i quyÕt khiÕu n¹i vÒ thuÕ",
-        "1. C¬ quan thuÕ nhËn ®îc khiÕu n¹i vÒ thuÕ ph¶i gi¶i quyÕt trong thêi h¹n mêi l¨m ngµy, kÓ tõ ngµy nhËn ®îc khiÕu n¹i; ®èi víi nh÷ng vô viÖc phøc",
-        "t¹p th× thêi h¹n ®ã cã thÓ kÐo dµi nhng kh«ng qu¸ ba m¬i ngµy; nÕu vô viÖc kh«ng thuéc thÈm quyÒn gi¶i quyÕt cña m×nh th× ph¶i chuyÓn hå s¬ hoÆc b¸o c¸o c¬ quan cã thÈm quyÒn gi¶i quyÕt vµ th«ng b¸o cho ngêi khiÕu n¹i biÕt trong thêi h¹n mêi ngµy, kÓ tõ ngµy nhËn ®îc khiÕu n¹i.",
-        "2. C¬ quan thuÕ nhËn khiÕu n¹i cã quyÒn yªu cÇu ngêi khiÕu n¹i cung cÊp c¸c hå s¬, tµi liÖu liªn quan ®Õn viÖc khiÕu n¹i; nÕu ngêi khiÕu n¹i tõ chèi cung cÊp hå s¬, tµi liÖu th× cã quyÒn tõ chèi xem xÐt gi¶i quyÕt khiÕu n¹i.",
-        "3. C¬ quan thuÕ ph¶i hoµn tr¶ sè tiÒn thuÕ, sè tiÒn ph¹t thu kh«ng ®óng cho ®èi tîng nép thuÕ trong thêi h¹n mêi l¨m ngµy, kÓ tõ ngµy nhËn ®îc quyÕt ®Þnh cña c¬ quan thuÕ cÊp trªn hoÆc c¬ quan cã thÈm quyÒn theo quy ®Þnh cña ph¸p luËt.",
-        "4. NÕu ph¸t hiÖn vµ kÕt luËn cã sù khai man, trèn thuÕ hoÆc nhÇm lÉn vÒ thuÕ, c¬ quan thuÕ cã tr¸ch nhiÖm truy thu tiÒn thuÕ, tiÒn ph¹t hoÆc hoµn tr¶ tiÒn thuÕ trong thêi h¹n n¨m n¨m trë vÒ tríc, kÓ tõ ngµy ph¸t hiÖn cã sù khai man, trèn thuÕ hoÆc nhÇm lÉn vÒ thuÕ. Trêng hîp ®èi tîng nép thuÕ kh«ng ®¨ng ký kª khai nép thuÕ th× thêi h¹n truy thu tiÒn thuÕ, tiÒn ph¹t kÓ tõ khi ®èi tîng nép thuÕ b¾t ®Çu ho¹t ®éng.",
-        "5. Thñ trëng c¬ quan thuÕ cÊp trªn cã tr¸ch nhiÖm gi¶i quyÕt c¸c khiÕu n¹i vÒ thuÕ cña ®èi tîng nép thuÕ ®èi víi c¬ quan thuÕ cÊp díi.",
-        "QuyÕt ®Þnh cña Bé trëng Bé tµi chÝnh gi¶i quyÕt khiÕu n¹i vÒ thuÕ lµ quyÕt ®Þnh cuèi cïng.",
-        "Ch¬ng VII",
-        "Tæ chøc thùc hiÖn",
-        "§iÒu 23",
-        "ChÝnh phñ chØ ®¹o viÖc tæ chøc thùc hiÖn LuËt thuÕ tiªu thô ®Æc biÖt trong c¶ níc.",
-        "§iÒu 24",
-        "Bé trëng Bé Tµi chÝnh cã tr¸ch nhiÖm tæ chøc thùc hiÖn vµ kiÓm tra viÖc thùc hiÖn LuËt thuÕ tiªu thô ®Æc biÖt trong c¶ níc.",
-        "§iÒu 25",
-        "ñy ban nh©n d©n c¸c cÊp trong ph¹m vi nhiÖm vô, quyÒn h¹n cña m×nh chØ ®¹o viÖc thùc hiÖn vµ kiÓm tra viÖc chÊp hµnh LuËt thuÕ tiªu thô ®Æc biÖt ë ®Þa ph¬ng m×nh.",
-        "Ch¬ng VIII",
-        "§iÒu kho¶n thi hµnh",
-        "§iÒu 26",
-        "LuËt nµy cã hiÖu lùc thi hµnh kÓ tõ ngµy 01 th¸ng 01 n¨m 1999.",
-        "LuËt nµy thay thÕ LuËt thuÕ tiªu thô ®Æc biÖt ngµy 30 th¸ng 6 n¨m 1990, LuËt söa ®æi, bæ sung mét sè ®iÒu cña LuËt thuÕ tiªu thô ®Æc biÖt ngµy 05 th¸ng 7 n¨m 1993 vµ LuËt söa ®æi, bæ sung mét sè ®iÒu cña LuËt thuÕ tiªu thô ®Æc biÖt ngµy 28 th¸ng 10 n¨m 1995.",
-        "B·i bá c¸c quy ®Þnh vÒ thuÕ tiªu thô ®Æc biÖt trong c¸c v¨n b¶n quy ph¹m ph¸p luËt kh¸c kÓ tõ ngµy LuËt nµy cã hiÖu lùc thi hµnh.",
-        "ViÖc gi¶i quyÕt nh÷ng tån t¹i vÒ thuÕ, quyÕt to¸n thuÕ, miÔn gi¶m thuÕ vµ xö lý c¸c vi ph¹m vÒ thuÕ tiªu thô ®Æc biÖt tríc ngµy 01 th¸ng 01 n¨m 1999 ®îc thùc hiÖn theo c¸c quy ®Þnh t¬ng øng cña LuËt thuÕ tiªu thô ®Æc biÖt, c¸c luËt söa ®æi, bæ sung mét sè ®iÒu cña LuËt thuÕ tiªu thô ®Æc biÖt vµ c¸c qui ®Þnh vÒ thuÕ tiªu thô ®Æc biÖt trong c¸c v¨n b¶n qui ph¹m ph¸p luËt kh¸c.",
-        "§iÒu 27",
-        "Trong trêng hîp ®iÒu íc quèc tÕ mµ Céng hßa x· héi chñ nghÜa ViÖt Nam ký kÕt hoÆc tham gia cã quy ®Þnh kh¸c víi LuËt nµy th× thuÕ tiªu thô ®Æc biÖt ®îc thùc hiÖn theo quy ®Þnh t¹i ®iÒu íc quèc tÕ ®ã.",
-        "§iÒu 28",
-        "ChÝnh phñ quy ®Þnh chi tiÕt vµ híng dÉn thi hµnh LuËt nµy.",
-        "LuËt nµy ®· ®îc Quèc héi níc céng hßa x· héi chñ nghÜa ViÖt Nam khãa X, kú häp thø 3 th«ng qua ngµy 20 th¸ng 5 n¨m 1998.",
-        "|  | Chñ tÞch Quèc héi §· ký: N«NG §øc M¹NH |",
+        "|  | a) Bia chai, bia tươi | 75 |",
+        "|  | b) Bia hộp | 65 |",
+        "|  | c) Bia hơi | 50 |",
+        "| 4. | Ô tô |  |",
+        "|  | a) Ô tô từ 5 chỗ ngồi trở xuống | 100 |",
+        "|  | b) Ô tô từ 6 đến 15 chỗ ngồi | 60 |",
+        "|  | c) Ô tô từ 16 đến 24 chỗ ngồi | 30 |",
+        "| 5. | Xăng các loại, nap-ta (naptha), chế phẩm tái hợp (reoformade component) và các chế phẩm khác để pha chế xăng | 15 |",
+        "| 6. | Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống | 20 |",
+        "| 7. | Bài lá | 30 |",
+        "| 8. | Vàng mã, hàng mã | 60 |",
+        "| II. | Dịch vụ |  |",
+        "| 1. | Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê | 20 |",
+        "| 2. | Kinh doanh ca-si-nô (casino), trò chơi bằng máy giắc-pót (jackpot) | 25 |",
+        "| 3. | Kinh doanh vé đặt cược đua ngựa, đua xe | 20 |",
+        "| 4. | Kinh doanh gôn (golf): bán thẻ hội viên, vé chơi gôn | 20 |",
+        "Trong trường hợp cần thiết, ủy ban thường vụ Quốc hội quyết định sửa đổi, bổ sung danh mục hàng hóa, dịch vụ chịu thuế tiêu thụ đặc biệt, thuế suất thuế tiêu thụ đặc biệt và báo cáo để Quốc hội phê chuẩn trong kỳ họp gần nhất."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "ĐĂNG KÝ, KÊ KHAI NỘP THUẾ, QUYẾT TOÁN THUẾ"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Đăng ký thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Cơ sở sản xuất hàng hóa, kinh doanh dịch vụ chịu thuế tiêu thụ đặc biệt phải đăng ký nộp thuế với cơ quan thuế nơi sản xuất, kinh doanh theo quy định về đăng ký thuế và hướng dẫn của cơ quan thuế.",
+        "Thời hạn đăng ký thuế chậm nhất là mười ngày kể từ ngày được cấp giấy chứng nhận đăng ký kinh doanh.",
+        "Trong trường hợp sáp nhập, hợp nhất, chia, tách, giải thể, phá sản, thay đổi ngành nghề kinh doanh hoặc ngừng kinh doanh, cơ sở sản xuất, kinh doanh phải khai báo với cơ quan thuế chậm nhất là năm ngày trước khi có những thay đổi trên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Đăng ký sử dụng nhãn hiệu hàng hóa và hóa đơn, chứng từ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Cơ sở sản xuất mặt hàng thuộc diện chịu thuế tiêu thụ đặc biệt có sử dụng nhãn hiệu hàng hóa phải đăng ký mẫu nhãn hiệu hàng hóa với cơ quan thuế nơi sản xuất, kinh doanh chậm nhất không quá năm ngày kể từ khi sử dụng nhãn hiệu. Khi thay đổi nhãn hiệu hàng hóa, cơ sở phải khai báo với cơ quan thuế chậm nhất là năm ngày kể từ ngày thay đổi nhãn hiệu.",
+        "2. Việc mua, bán hàng hóa, dịch vụ và vận chuyển hàng hóa chịu thuế tiêu thụ đặc biệt phải có hóa đơn, chứng từ theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Kê khai thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Cơ sở sản xuất hàng hóa, kinh doanh dịch vụ chịu thuế tiêu thụ đặc biệt phải kê khai thuế tiêu thụ đặc biệt hàng tháng và nộp tờ khai thuế cho cơ quan thuế trong thời hạn chậm nhất không quá mười ngày đầu của tháng tiếp theo. Đối với cơ sở sản xuất, kinh doanh có số thuế tiêu thụ đặc biệt lớn thì kê khai nộp thuế tiêu thụ đặc biệt định kỳ năm ngày hoặc mười ngày một lần theo quy định của cơ quan thuế.",
+        "Trường hợp trong tháng không phát sinh thuế tiêu thụ đặc biệt thì cơ sở sản xuất, kinh doanh vẫn phải kê khai và nộp tờ khai thuế cho cơ quan thuế.",
+        "2. Cơ sở nhập khẩu hàng hóa phải kê khai và nộp tờ khai thuế tiêu thụ đặc biệt theo từng lần nhập khẩu cùng với việc kê khai thuế nhập khẩu với cơ quan thu thuế nhập khẩu.",
+        "3. Cơ sở sản xuất mặt hàng chịu thuế tiêu thụ đặc biệt bằng nguyên liệu đã nộp thuế tiêu thụ đặc biệt thì khi kê khai thuế tiêu thụ đặc biệt ở khâu sản xuất được khấu trừ số thuế tiêu thụ đặc biệt đã nộp đối với nguyên liệu nếu có chứng từ hợp pháp.",
+        "4. Cơ sở sản xuất, kinh doanh nhiều loại hàng hóa, dịch vụ thuộc diện chịu thuế tiêu thụ đặc biệt có thuế suất khác nhau thì phải kê khai thuế tiêu thụ đặc biệt theo từng mức thuế suất quy định đối với từng loại hàng hóa, dịch vụ; nếu cơ sở sản xuất, kinh doanh hàng hóa, dịch vụ không xác định được theo từng mức thuế suất, thì phải tính theo mức thuế suất cao nhất của hàng hóa, dịch vụ mà cơ sở có sản xuất, kinh doanh.",
+        "Cơ sở sản xuất, nhập khẩu hàng hóa, kinh doanh dịch vụ chiu thuế tiêu thụ đặc biệt phải kê khai đầy đủ, đúng mẫu tờ khai thuế và chịu trách nhiệm về tính chính xác của việc kê khai.",
+        "Bộ Tài chính quy định mẫu tờ khai thuế và hướng dẫn việc kê khai."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Nộp thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Thuế tiêu thụ đặc biệt được nộp vào ngân sách nhà nước theo quy định sau đây :",
+        "1. Cơ sở sản xuất hàng hóa, kinh doanh dịch vụ chịu thuế tiêu thụ đặc biệt phải nộp thuế tiêu thụ đặc biệt vào ngân sách nhà nước tại nơi sản xuất, kinh doanh theo thông báo nộp thuế của cơ quan thuế.",
+        "Thời hạn nộp thuế của tháng được ghi trong thông báo thuế chậm nhất không quá ngày hai mươi của tháng tiếp theo;",
+        "2. Cơ sở nhập khẩu hàng hóa chịu thuế tiêu thụ đặc biệt phải nộp thuế tiêu thụ đặc biệt theo từng lần nhập khẩu.",
+        "Thời hạn thông báo và thời hạn nộp thuế tiêu thụ đặc biệt đối với hàng hóa nhập khẩu thực hiện theo thời hạn thông báo và nộp thuế nhập khẩu;",
+        "3. Thuế tiêu thụ đặc biệt nộp vào ngân sách nhà nước bằng đồng Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Quyết toán thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Cơ sở sản xuất hàng hóa, kinh doanh, dịch vụ chịu thuế tiêu thụ đặc biệt phải thực hiện quyết toán thuế tiêu thụ đặc biệt hàng năm với cơ quan thuế. Năm quyết toán thuế tính theo năm dương lịch. Trong thời hạn sáu mươi ngày, kể từ ngày kết thúc năm, cơ sở phải nộp báo cáo quyết toán thuế cho cơ quan thuế và phải nộp đầy đủ số thuế còn thiếu vào ngân sách nhà nước trong thời hạn mười ngày, kể từ ngày nộp báo cáo quyết toán; nếu nộp thừa thì được trừ vào số thuế phải nộp của kỳ tiếp theo.",
+        "Trong trường hợp sáp nhập, hợp nhất, chia, tách, giải thể, phá sản, thay đổi ngành nghề kinh doanh, cơ sở phải thực hiện quyết toán thuế với cơ quan thuế và gửi báo cáo quyết toán thuế cho cơ quan thuế trong thời hạn bốn mươi lăm ngày, kể từ ngày có quyết định sáp nhập, hợp nhất, chia, tách, giải thể phá sản và phải nộp đầy đủ số thuế còn thiếu vào ngân sách nhà nước trong thời hạn mười ngày, kể từ ngày nộp báo cáo quyết toán; nếu nộp thừa thì được trừ vào số thuế phải nộp của kỳ tiếp theo hoặc được hoàn thuế theo quy định tại Điều 13 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Hoàn thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Cơ sở sản xuất, nhập khẩu hàng hóa chịu thuế tiêu thụ đặc biệt được hoàn thuế tiêu thụ đặc biệt đã nộp trong các trường hợp sau đây :",
+        "1. Hàng hóa tạm nhập khẩu, tái xuất khẩu;",
+        "2 Hàng hóa là nguyên liệu nhập khẩu để sản xuất, gia công hàng xuất khẩu;",
+        "3. Quyết toán thuế khi sáp nhập, hợp nhất, chia, tách, giải thể phá sản có số thuế nộp thừa;",
+        "4. Quyết định xử lý hoàn thuế của cơ quan có thẩm quyền theo quy định của pháp luật.",
+        "Bộ Tài chính quy định cụ thể thủ tục và thẩm quyền giải quyết hoàn thuế theo quy định tại Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Nhiệm vụ, quyền hạn và trách nhiệm của cơ quan thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Cơ quan thuế có những nhiệm vụ, quyền hạn và trách nhiệm sau đây :",
+        "1. Hướng dẫn đối tượng nộp thuế thực hiện chế độ đăng ký, kê khai, nộp thuế theo đúng quy định của Luật này;",
+        "2. Thông báo cho đối tượng nộp thuế về số thuế phải nộp và thời hạn nộp thuế theo đúng quy định; nếu quá thời hạn nộp thuế ghi trong thông báo mà đối tượng nộp thuế chưa nộp thì tiếp tục ra thông báo về số thuế phải nộp và số tiền phạt chậm nộp theo quy định tại các khoản 2 và 3 Điều 17 của Luật này; nếu đối tượng nộp thuế vẫn không nộp đủ số thuế, số tiền phạt theo thông báo thì có quyền áp dụng các biện pháp cưỡng chế quy định tại khoản 4 Điều 17 của Luật này để bảo đảm thu đủ số thuế, số tiền phạt; nếu đã thực hiện các biện pháp cưỡng chế nói trên mà đối tượng nộp thuế vẫn không nộp đủ số thuế, số tiền phạt thì chuyển hồ sơ sang cơ quan nhà nước có thẩm quyền để xử lý theo quy định của pháp luật;",
+        "3. Kiểm tra, thanh tra việc kê khai, nộp thuế, quyết toán thuế của đối tượng nộp thuế để bảo đảm thực hiện đúng quy đinh của pháp luật;",
+        "4. Xử lý vi phạm hành chính về thuế và giải quyết khiếu nại về thuế;",
+        "5. Yêu cầu đối tượng nộp thuế cung cấp sổ kế toán, hóa đơn, chứng từ và hồ sơ tài liệu khác có liên quan tới việc tính thuế và nộp thuế;",
+        "6. Lưu giữ và sử dụng số liệu, tài liệu mà đối tượng nộp thuế và đối tượng khác cung cấp theo chế độ quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Quyền ấn định thuế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Cơ quan thuế ấn định số thuế tiêu thụ đặc biệt phải nộp đối với đối tượng nộp thuế trong các trường hợp sau đây :",
+        "a) Không thực hiện hoặc thực hiện không đúng chế độ kế toán, hóa đơn, chứng từ;",
+        "b) Không kê khai hoặc nộp tờ khai quá thời hạn quy định đã được thông báo; đã nộp tờ khai nhưng kê khai không đúng các căn cứ để xác định số thuế tiêu thụ đặc biệt;",
+        "c) Từ chối việc xuất trình sổ kế toán, hóa đơn, chứng từ và các tài liệu cần thiết liên quan đến việc tính thuế tiêu thụ đặc biệt;",
+        "d) Kinh doanh không có đăng ký kinh doanh mà bị phát hiện.",
+        "2 Cơ quan thuế căn cứ vào tài liệu điều tra về tình hình hoạt động sản xuất, kinh doanh của đối tượng nộp thuế hoặc căn cứ vào số thuế phải nộp của cơ sở sản xuất, kinh doanh cùng ngành nghề có quy mô kinh doanh tương đương để ấn định số thuế phải nộp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "GIẢM THUẾ, MIỄN THUẾ TIÊU THỤ ĐẶC BIỆT"
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Những trường hợp được xét giảm thuế, miễn thuê tiêu thụ đặc biệt",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Cơ sở sản xuất hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, địch họa, tai nạn bất ngờ thì được xét giảm thuế, miễn thuế.",
+        "2. Cơ sở sản xuất bia quy mô nhỏ đang hoạt động nếu nộp đủ thuế theo Biểu thuế tiêu thụ đặc biệt quy định tại Điều 7 của Luật này mà bị lỗ, thì được xét giảm thuế tiêu thụ đặc biệt tương ứng với số lỗ trong năm xét giảm thuế và thời hạn xét giảm thuế không quá năm năm, kể từ khi Luật này có hiệu lực.",
+        "3. Đối với cơ sở lắp ráp, sản xuất ô tô trong nước được giảm từ 60% đến 100% mức thuế suất theo Biểu thuế tiêu thụ đặc biệt quy định tại Điều 7 của Luật này trong thời hạn năm năm đầu, kể từ khi Luật này có hiệu lực; nếu còn tiếp tục bị lỗ thì có thể kéo dài thêm thời gian giảm thuế từ một đến năm năm.",
+        "4. Cơ sở kinh doanh gôn được giảm 30% mức thuế suất theo Biểu thuế tiêu thụ đặc biệt quy định tại Điều 7 của Luật này trong thời hạn ba năm, kể từ khi Luật này có hiệu lực.",
+        "Chính phủ quy định cụ thể việc giảm thuế, miễn thuế tại Điều này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "noi_dung": [
+        "xử lý VI PHạM, KHEN thưởng"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Xử lý vi phạm đối với đối tượng nộp thuế",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Đối tượng nộp thuế vi phạm Luật thuế tiêu thụ đặc biệt thì bị xử lý như sau:",
+        "1. Không thực hiện đúng những quy định về đăng ký, kê khai, nộp thuế, quyết toán thuế, chế độ kế toán và lưu giữ hóa đơn, chứng từ theo quy định tại các Điều 8, 9, 10, 11 và 12 của Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử phạt vi phạm hành chính về thuế;",
+        "2. Nộp chậm tiền thuế, tiền phạt so với ngày quy định phải nộp hoặc quyết định xử phạt về thuế thì ngoài việc nộp đủ số thuế, số tiền phạt, mỗi ngày nộp chậm còn phải nộp phạt bằng 0,1 % (một phần nghìn) số tiền chậm nộp;",
+        "3. Khai man thuế, trốn thuế thì ngoài việc phải nộp đủ số thuế theo quy định của Luật này, tùy theo tính chất, mức độ vi phạm còn bị phạt tiền từ một đến năm lần số tiền thuế gian lận; trốn thuế với số lượng lớn hoặc đã bị xử phạt vi phạm hành chính về thuế mà còn vi phạm hoặc có hành vi vi phạm nghiêm trọng khác thì bị truy cứu trách nhiệm hình sự theo quy định của pháp luật;",
+        "4. Không nộp thuế, nộp phạt theo thông báo hoặc quyết định xử phạt về thuế thì bị cưỡng chế bằng các biện pháp sau :",
+        "a) Trích tiền gửi của đối tượng nộp thuế tại ngân hàng, tổ chức tín dụng khác, kho bạc để nộp thuế, nộp phạt.",
+        "Ngân hàng, tổ chức tín dụng khác, kho bạc có trách nhiệm trích tiền từ tài khoản tiền gửi của đối tượng nộp thuế để nộp thuế, nộp phạt vào ngân sách nhà nước theo quyết định xử lý về thuế của cơ quan thuế hoặc cơ quan nhà nước có thẩm quyền trước khi thu nợ;",
+        "b) Giữ hàng hóa, tang vật để bảo đảm thu đủ số thuế, số tiền phạt;",
+        "c) Kê biên tài sản theo quy định của pháp luật để bảo đảm thu đủ số thuế, số tiền phạt còn thiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Thẩm quyền của cơ quan thuế trong việc xử lý vi phạm về thuế",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Thủ trưởng cơ quan thuế trực tiếp quản lý thu thuế được quyền xử lý đối với các vi phạm của đối tượng nộp thuế quy định tại các khoản 1, 2 và 3 Điều 17 của Luật này.",
+        "2. Cục trưởng, Chi cục trưởng cơ quan thuế trực tiếp quản lý thu thuế được áp dụng các biện pháp xử lý quy định tại khoản 4 Điều 17 của Luật này và chuyển hồ sơ sang cơ quan có thẩm quyền để xử lý theo quy định của pháp luật hình sự đối với trường hợp vi phạm quy định tại khoản 3 Điều 17 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Xử lý vi phạm đối với cán bộ thuế và cá nhân khác",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Cán bộ thuế, cá nhân khác lợi dụng chức vụ, quyền hạn để sử dụng trái phép, chiếm đoạt tiền thuế, tiền phạt thì phải hoàn trả đầy đủ cho Nhà nước toàn bộ số tiền thuế, tiền phạt đã sử dụng trái phép, chiếm đoạt và tùy theo tính chất mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.",
+        "2. Cán bộ thuế, cá nhân khác thiếu tinh thần trách nhiệm hoặc xử lý sai gây thiệt hại cho người nộp thuế thì việc bồi thường thiệt hại được thực hiện theo quy định của pháp luật dân sự. Cán bộ thuế, cá nhân khác gây ra thiệt hại thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.",
+        "3. Cán bộ thuế, cá nhân khác lợi dụng chức vụ, quyền hạn để thông đồng, bao che cho người vi phạm Luật thuế tiêu thụ đặc biệt hoặc có hành vi khác vi phạm các quy định của Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.",
+        "4. Người cản trở hoặc xúi giục người khác cản trở việc thi hành Luật thuế tiêu thụ đặc biệt thì tùy theo tính chất, mức độ vi phạm mà bị xử lý hành chính hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Khen thưởng",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Cơ quan thuế, cán bộ thuế hoàn thành tốt nhiệm vụ được giao; tổ chức, cá nhân có thành tích trong việc thực hiện Luật thuế tiêu thụ đặc biệt; đối tượng nộp thuế thực hiện tốt nghĩa vụ nộp thuế thì được khen thưởng.",
+        "Chính phủ quy định cụ thể việc khen thưởng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "KHIẾU NẠI, KHỞI KIỆN VÀ THỜI HIỆU"
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Quyền và trách nhiệm của đối tượng nộp thuế trong việc khiếu nại về thuế",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Đối tượng nộp thuế có quyền khiếu nại việc cán bộ thuế, cơ quan thuế thi hành không đúng Luật thuế tiêu thụ đặc biệt.",
+        "Đơn khiếu nại được gửi đến cơ quan thuế trực tiếp quản lý thu thuế trong thời hạn ba mươi ngày kể từ ngày nhận được thông báo hoặc quyết định xử lý của cán bộ thuế, cơ quan thuế.",
+        "Trong khi chờ giải quyết đối tượng nộp thuế vẫn phải thực hiện theo đúng thông báo hoặc quyết định xử lý của cán bộ thuế, cơ quan thuế.",
+        "2. Trường hợp người khiếu nại không đồng ý với quyết định của cơ quan giải quyết khiếu nại hoặc quá thời hạn quy định tại Điều 22 của Luật này mà chưa được giải quyết thì có quyền khiếu nại lên cơ quan thuế cấp trên trực tiếp hoặc khởi kiện tại Toà án theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Trách nhiệm và quyền hạn của cơ quan thuế trong việc giải quyết khiếu nại về thuế",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Cơ quan thuế nhận được khiếu nại về thuế phải giải quyết trong thời hạn mười lăm ngày, kể từ ngày nhận được khiếu nại; đối với những vụ việc phức",
+        "tạp thì thời hạn đó có thể kéo dài nhưng không quá ba mươi ngày; nếu vụ việc không thuộc thẩm quyền giải quyết của mình thì phải chuyển hồ sơ hoặc báo cáo cơ quan có thẩm quyền giải quyết và thông báo cho người khiếu nại biết trong thời hạn mười ngày, kể từ ngày nhận được khiếu nại.",
+        "2. Cơ quan thuế nhận khiếu nại có quyền yêu cầu người khiếu nại cung cấp các hồ sơ, tài liệu liên quan đến việc khiếu nại; nếu người khiếu nại từ chối cung cấp hồ sơ, tài liệu thì có quyền từ chối xem xét giải quyết khiếu nại.",
+        "3. Cơ quan thuế phải hoàn trả số tiền thuế, số tiền phạt thu không đúng cho đối tượng nộp thuế trong thời hạn mười lăm ngày, kể từ ngày nhận được quyết định của cơ quan thuế cấp trên hoặc cơ quan có thẩm quyền theo quy định của pháp luật.",
+        "4. Nếu phát hiện và kết luận có sự khai man, trốn thuế hoặc nhầm lẫn về thuế, cơ quan thuế có trách nhiệm truy thu tiền thuế, tiền phạt hoặc hoàn trả tiền thuế trong thời hạn năm năm trở về trước, kể từ ngày phát hiện có sự khai man, trốn thuế hoặc nhầm lẫn về thuế. Trường hợp đối tượng nộp thuế không đăng ký kê khai nộp thuế thì thời hạn truy thu tiền thuế, tiền phạt kể từ khi đối tượng nộp thuế bắt đầu hoạt động.",
+        "5. Thủ trưởng cơ quan thuế cấp trên có trách nhiệm giải quyết các khiếu nại về thuế của đối tượng nộp thuế đối với cơ quan thuế cấp dưới.",
+        "Quyết định của Bộ trưởng Bộ tài chính giải quyết khiếu nại về thuế là quyết định cuối cùng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "noi_dung": [
+        "Tổ chức thực hiện"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Chính phủ chỉ đạo việc tổ chức thực hiện Luật thuế tiêu thụ đặc biệt trong cả nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Bộ trưởng Bộ Tài chính có trách nhiệm tổ chức thực hiện và kiểm tra việc thực hiện Luật thuế tiêu thụ đặc biệt trong cả nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình chỉ đạo việc thực hiện và kiểm tra việc chấp hành Luật thuế tiêu thụ đặc biệt ở địa phương mình."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VIII",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Luật này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 1999.",
+        "Luật này thay thế Luật thuế tiêu thụ đặc biệt ngày 30 tháng 6 năm 1990, Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 05 tháng 7 năm 1993 và Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 28 tháng 10 năm 1995.",
+        "Bãi bỏ các quy định về thuế tiêu thụ đặc biệt trong các văn bản quy phạm pháp luật khác kể từ ngày Luật này có hiệu lực thi hành.",
+        "Việc giải quyết những tồn tại về thuế, quyết toán thuế, miễn giảm thuế và xử lý các vi phạm về thuế tiêu thụ đặc biệt trước ngày 01 tháng 01 năm 1999 được thực hiện theo các quy định tương ứng của Luật thuế tiêu thụ đặc biệt, các luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt và các qui định về thuế tiêu thụ đặc biệt trong các văn bản qui phạm pháp luật khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Trong trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác với Luật này thì thuế tiêu thụ đặc biệt được thực hiện theo quy định tại điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Luật này đã được Quốc hội nước cộng hòa xã hội chủ nghĩa Việt Nam khóa X, kỳ họp thứ 3 thông qua ngày 20 tháng 5 năm 1998.",
+        "|  | Chủ tịch Quốc hội Đã ký: NôNG Đức MạNH |",
         "_________________________________________________________"
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
 }

@@ -95,8 +95,6 @@ fetched_at: 2026-12-13T06:05:49.522619856+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.01.2015 10:14:07 +07:00 CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -129,7 +127,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật giáo dục nghề nghiệp.” CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
+Quốc hội ban hành Luật giáo dục nghề nghiệp.”
 
 ##### Điều 2. Mục tiêu giáo dục
 
@@ -173,8 +171,6 @@ _08/VBHN-VPQH · Chương I_
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 ##### Điều 6. Chương trình giáo dục
 
 _08/VBHN-VPQH · Chương I_
@@ -199,7 +195,7 @@ _08/VBHN-VPQH · Chương I_
 
 2. Nhà nước tạo điều kiện để người dân tộc thiểu số được học tiếng nói, chữ viết của dân tộc mình nhằm giữ gìn và phát huy bản sắc văn hóa dân tộc, giúp cho Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 học sinh người dân tộc thiểu số dễ dàng tiếp thu kiến thức khi học tập trong nhà trường và cơ sở giáo dục khác. Việc dạy và học tiếng nói, chữ viết của dân tộc thiểu số được thực hiện theo quy định của Chính phủ.
+học sinh người dân tộc thiểu số dễ dàng tiếp thu kiến thức khi học tập trong nhà trường và cơ sở giáo dục khác. Việc dạy và học tiếng nói, chữ viết của dân tộc thiểu số được thực hiện theo quy định của Chính phủ.
 
 3. Ngoại ngữ quy định trong chương trình giáo dục là ngôn ngữ được sử dụng phổ biến trong giao dịch quốc tế. Việc tổ chức dạy ngoại ngữ trong nhà trường và cơ sở giáo dục khác cần bảo đảm để người học được học liên tục và có hiệu quả.
 
@@ -232,8 +228,6 @@ Mọi công dân không phân biệt dân tộc, tôn giáo, tín ngưỡng, nam
 Nhà nước thực hiện công bằng xã hội trong giáo dục, tạo điều kiện để ai cũng được học hành. Nhà nước và cộng đồng giúp đỡ để người nghèo được học tập, tạo điều kiện để những người có năng khiếu phát triển tài năng.
 
 Nhà nước ưu tiên, tạo điều kiện cho con em dân tộc thiểu số, con em gia đình ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, đối tượng được hưởng chính sách ưu đãi, người tàn tật, khuyết tật và đối tượng được hưởng chính sách xã hội khác thực hiện quyền và nghĩa vụ học tập của mình.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 ##### Điều 11
 
@@ -273,7 +267,7 @@ Nhà nước thống nhất quản lý hệ thống giáo dục quốc dân về
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 văn bằng, chứng chỉ; tập trung quản lý chất lượng giáo dục, thực hiện phân công, phân cấp quản lý giáo dục, tăng cường quyền tự chủ, tự chịu trách nhiệm của cơ sở giáo dục.
+văn bằng, chứng chỉ; tập trung quản lý chất lượng giáo dục, thực hiện phân công, phân cấp quản lý giáo dục, tăng cường quyền tự chủ, tự chịu trách nhiệm của cơ sở giáo dục.
 
 ##### Điều 15. Vai trò và trách nhiệm của nhà giáo
 
@@ -313,8 +307,6 @@ _08/VBHN-VPQH · Chương I_
 
 2. Nhà trường và cơ sở giáo dục khác phối hợp với tổ chức nghiên cứu khoa học, cơ sở sản xuất, kinh doanh, dịch vụ trong việc đào tạo, nghiên cứu khoa học và chuyển giao công nghệ, phục vụ phát triển kinh tế - xã hội.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 3. Nhà nước có chính sách ưu tiên phát triển nghiên cứu, ứng dụng và phổ biến khoa học giáo dục. Các chủ trương, chính sách về giáo dục phải được xây dựng trên cơ sở kết quả nghiên cứu khoa học phù hợp với thực tiễn Việt Nam.
 
 ##### Điều 19. Không truyền bá tôn giáo trong nhà trường, cơ sở giáo dục khác
@@ -353,8 +345,6 @@ _08/VBHN-VPQH · Chương II > Mục 1_
 
 1. Nội dung giáo dục mầm non phải bảo đảm phù hợp với sự phát triển tâm sinh lý của trẻ em, hài hòa giữa nuôi dưỡng, chăm sóc và giáo dục; giúp trẻ em phát triển cơ thể cân đối, khỏe mạnh, nhanh nhẹn; biết kính trọng, yêu mến, lễ phép với ông, bà, cha, mẹ, thầy giáo, cô giáo và người trên; yêu quý anh, chị, em, bạn bè; thật thà, mạnh dạn, hồn nhiên, yêu thích cái đẹp; ham hiểu biết, thích đi học.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 2. Phương pháp giáo dục mầm non chủ yếu là thông qua việc tổ chức các hoạt động vui chơi để giúp trẻ em phát triển toàn diện; chú trọng việc nêu gương, động viên, khích lệ.
 
 ##### Điều 24. Chương trình giáo dục mầm non
@@ -391,7 +381,7 @@ b) Giáo dục trung học cơ sở được thực hiện trong bốn năm họ
 
 c) Giáo dục trung học phổ thông được thực hiện trong ba năm học, từ lớp mười đến lớp mười hai. Học sinh vào học lớp mười phải có bằng tốt nghiệp trung học cơ sở, có tuổi là mười lăm tuổi.
 
-2. Bộ trưởng Bộ Giáo dục và Đào tạo quy định những trường hợp có thể học trước tuổi đối với học sinh phát triển sớm về trí tuệ; học ở tuổi cao hơn tuổi quy định CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 đối với học sinh ở những vùng có điều kiện kinh tế - xã hội khó khăn, học sinh người dân tộc thiểu số, học sinh bị tàn tật, khuyết tật, học sinh kém phát triển về thể lực và trí tuệ, học sinh mồ côi không nơi nương tựa, học sinh trong diện hộ đói nghèo theo quy định của Nhà nước, học sinh ở nước ngoài về nước; những trường hợp học sinh học vượt lớp, học lưu ban; việc học tiếng Việt của trẻ em người dân tộc thiểu số trước khi vào học lớp một.
+2. Bộ trưởng Bộ Giáo dục và Đào tạo quy định những trường hợp có thể học trước tuổi đối với học sinh phát triển sớm về trí tuệ; học ở tuổi cao hơn tuổi quy định đối với học sinh ở những vùng có điều kiện kinh tế - xã hội khó khăn, học sinh người dân tộc thiểu số, học sinh bị tàn tật, khuyết tật, học sinh kém phát triển về thể lực và trí tuệ, học sinh mồ côi không nơi nương tựa, học sinh trong diện hộ đói nghèo theo quy định của Nhà nước, học sinh ở nước ngoài về nước; những trường hợp học sinh học vượt lớp, học lưu ban; việc học tiếng Việt của trẻ em người dân tộc thiểu số trước khi vào học lớp một.
 
 ##### Điều 27. Mục tiêu của giáo dục phổ thông
 
@@ -415,7 +405,7 @@ Giáo dục tiểu học phải bảo đảm cho học sinh có hiểu biết đ
 
 Giáo dục trung học cơ sở phải củng cố, phát triển những nội dung đã học ở tiểu học, bảo đảm cho học sinh có những hiểu biết phổ thông cơ bản về tiếng Việt, toán, lịch sử dân tộc; kiến thức khác về khoa học xã hội, khoa học tự nhiên, pháp luật, tin học, ngoại ngữ; có những hiểu biết cần thiết tối thiểu về kỹ thuật và hướng nghiệp.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Giáo dục trung học phổ thông phải củng cố, phát triển những nội dung đã học ở trung học cơ sở, hoàn thành nội dung giáo dục phổ thông; ngoài nội dung chủ yếu nhằm bảo đảm chuẩn kiến thức phổ thông, cơ bản, toàn diện và hướng nghiệp cho mọi học sinh còn có nội dung nâng cao ở một số môn học để phát triển năng lực, đáp ứng nguyện vọng của học sinh.
+Giáo dục trung học phổ thông phải củng cố, phát triển những nội dung đã học ở trung học cơ sở, hoàn thành nội dung giáo dục phổ thông; ngoài nội dung chủ yếu nhằm bảo đảm chuẩn kiến thức phổ thông, cơ bản, toàn diện và hướng nghiệp cho mọi học sinh còn có nội dung nâng cao ở một số môn học để phát triển năng lực, đáp ứng nguyện vọng của học sinh.
 
 2. Phương pháp giáo dục phổ thông phải phát huy tính tích cực, tự giác, chủ động, sáng tạo của học sinh; phù hợp với đặc điểm của từng lớp học, môn học; bồi dưỡng phương pháp tự học, khả năng làm việc theo nhóm; rèn luyện kỹ năng vận dụng kiến thức vào thực tiễn; tác động đến tình cảm, đem lại niềm vui, hứng thú học tập cho học sinh.
 
@@ -442,8 +432,6 @@ Cơ sở giáo dục phổ thông bao gồm:
 2. Trường trung học cơ sở;
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 3. Trường trung học phổ thông;
 
@@ -479,7 +467,7 @@ Mục này bao gồm các Điều 32, 33, 34, 35, 36 và 37 được bãi bỏ t
 
 Khoản này được bãi bỏ theo quy định tại khoản 6 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 tốt nghiệp trung cấp cùng chuyên ngành; từ một năm rưỡi đến hai năm học đối với người có bằng tốt nghiệp cao đẳng cùng chuyên ngành;
+tốt nghiệp trung cấp cùng chuyên ngành; từ một năm rưỡi đến hai năm học đối với người có bằng tốt nghiệp cao đẳng cùng chuyên ngành;
 
 3. Đào tạo trình độ thạc sĩ được thực hiện từ một đến hai năm học đối với người có bằng tốt nghiệp đại học;
 
@@ -507,7 +495,7 @@ Khoản này được bổ sung theo quy định tại khoản 7 Điều 1 của
 
 Khoản này được bãi bỏ theo quy định tại khoản 6 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 vấn đề mới về khoa học, công nghệ, hướng dẫn nghiên cứu khoa học và hoạt động chuyên môn.
+vấn đề mới về khoa học, công nghệ, hướng dẫn nghiên cứu khoa học và hoạt động chuyên môn.
 
 Điều 40. Yêu cầu về nội dung, phương pháp giáo dục đại học
 
@@ -528,8 +516,6 @@ Phương pháp đào tạo trình độ tiến sĩ được thực hiện chủ 
 Đoạn này được bãi bỏ theo quy định tại khoản 6 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
 Cụm từ “trình độ cao đẳng,” được bãi bỏ theo quy định tại điểm a khoản 5 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 Điều 41. Chương trình, giáo trình giáo dục đại học
 
@@ -552,8 +538,6 @@ Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tạ
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Cụm từ “các trường cao đẳng và” được bãi bỏ theo quy định tại điểm c khoản 5 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 Điều 42. Cơ sở giáo dục đại học
 
@@ -585,7 +569,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 
 
 Khoản này được bãi bỏ theo quy định tại khoản 6 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Bằng tốt nghiệp đại học của ngành kỹ thuật được gọi là bằng kỹ sư; của ngành kiến trúc là bằng kiến trúc sư; của ngành y, dược là bằng bác sĩ, bằng dược sĩ, bằng cử nhân; của các ngành khoa học cơ bản, sư phạm, luật, kinh tế là bằng cử nhân;
+Bằng tốt nghiệp đại học của ngành kỹ thuật được gọi là bằng kỹ sư; của ngành kiến trúc là bằng kiến trúc sư; của ngành y, dược là bằng bác sĩ, bằng dược sĩ, bằng cử nhân; của các ngành khoa học cơ bản, sư phạm, luật, kinh tế là bằng cử nhân;
 
 đối với các ngành còn lại là bằng tốt nghiệp đại học.
 
@@ -612,8 +596,6 @@ Nhà nước có chính sách phát triển giáo dục thường xuyên, thực
 a) Chương trình xóa mù chữ và giáo dục tiếp tục sau khi biết chữ;
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 b) Chương trình giáo dục đáp ứng yêu cầu của người học; cập nhật kiến thức, kỹ năng, chuyển giao công nghệ;
 
@@ -649,7 +631,7 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 c)26 Trung tâm ngoại ngữ, tin học do tổ chức, cá nhân thành lập.
+c)26 Trung tâm ngoại ngữ, tin học do tổ chức, cá nhân thành lập.
 
 2. Chương trình giáo dục thường xuyên còn được thực hiện tại các cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học và thông qua các phương tiện truyền thông đại chúng.
 
@@ -674,8 +656,6 @@ a) Đăng ký tại một cơ sở giáo dục có thẩm quyền đào tạo �
 Điểm này được bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 b) Học hết chương trình, thực hiện đủ các yêu cầu về kiểm tra kết quả học tập trong chương trình và được cơ sở giáo dục nơi đăng ký xác nhận đủ điều kiện dự thi theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo.
 
@@ -705,8 +685,6 @@ c) Trường tư thục do các tổ chức xã hội, tổ chức xã hội - n
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 Điều 49. Trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, lực lượng vũ trang nhân dân29
 
 1. Trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội có nhiệm vụ đào tạo, bồi dưỡng cán bộ, công chức. Trường của lực lượng vũ trang nhân dân có nhiệm vụ đào tạo, bồi dưỡng sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp và công nhân quốc phòng; bồi dưỡng cán bộ lãnh đạo, cán bộ quản lý nhà nước về nhiệm vụ và kiến thức quốc phòng, an ninh.
@@ -732,8 +710,6 @@ b) Có đất đai, trường sở, cơ sở vật chất, thiết bị đáp �
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 c) Địa điểm xây dựng trường bảo đảm môi trường giáo dục, an toàn cho người học, người dạy và người lao động;
 
@@ -773,8 +749,6 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 
 Điều này được bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 2. Quyết định đình chỉ hoạt động giáo dục đối với nhà trường phải xác định rõ lý do đình chỉ, thời hạn đình chỉ, biện pháp bảo đảm quyền lợi của nhà giáo, người học và người lao động trong trường. Quyết định đình chỉ hoạt động giáo dục đối với nhà trường phải được công bố công khai trên các phương tiện thông tin đại chúng.
 
 3. Sau thời hạn đình chỉ, nếu nguyên nhân dẫn đến việc đình chỉ được khắc phục thì người có thẩm quyền quyết định đình chỉ ra quyết định cho phép nhà trường hoạt động giáo dục trở lại.
@@ -803,8 +777,6 @@ a) Chủ tịch Ủy ban nhân dân cấp huyện quyết định đối với t
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 b) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đối với trường trung học phổ thông, trường phổ thông dân tộc nội trú, trường trung cấp thuộc tỉnh;
 
 c) Bộ trưởng, Thủ trưởng cơ quan ngang bộ quyết định đối với trường trung cấp trực thuộc;
@@ -832,8 +804,6 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề” được thay bằng cụm từ
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 Điều 52. Điều lệ nhà trường
 
@@ -877,8 +847,6 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 Điều 54. Hiệu trưởng
 
 1. Hiệu trưởng là người chịu trách nhiệm quản lý các hoạt động của nhà trường, do cơ quan nhà nước có thẩm quyền bổ nhiệm, công nhận.
@@ -911,7 +879,7 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 1.41 Công bố công khai mục tiêu, chương trình giáo dục, nguồn lực và tài chính, kết quả đánh giá chất lượng giáo dục và hệ thống văn bằng, chứng chỉ của nhà trường.
+1.41 Công bố công khai mục tiêu, chương trình giáo dục, nguồn lực và tài chính, kết quả đánh giá chất lượng giáo dục và hệ thống văn bằng, chứng chỉ của nhà trường.
 
 Tổ chức giảng dạy, học tập và các hoạt động giáo dục khác theo mục tiêu, chương trình giáo dục; xác nhận hoặc cấp văn bằng, chứng chỉ theo thẩm quyền;
 
@@ -943,8 +911,6 @@ b) Thực hiện dịch vụ khoa học, sản xuất kinh doanh theo quy địn
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 a) Được Nhà nước giao hoặc cho thuê đất, giao hoặc cho thuê cơ sở vật chất;
 
 được miễn, giảm thuế, vay tín dụng theo quy định của pháp luật;
@@ -975,8 +941,6 @@ Trường trung cấp, trường cao đẳng, trường đại học được qu
 
 2. Trường phổ thông dân tộc nội trú, trường phổ thông dân tộc bán trú, trường dự bị đại học được ưu tiên bố trí giáo viên, cơ sở vật chất, thiết bị và ngân sách.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 Điều 62. Trường chuyên, trường năng khiếu
 
 1. Trường chuyên được thành lập ở cấp trung học phổ thông dành cho những học sinh đạt kết quả xuất sắc trong học tập nhằm phát triển năng khiếu của các em về một số môn học trên cơ sở bảo đảm giáo dục phổ thông toàn diện.
@@ -1005,8 +969,6 @@ Trường năng khiếu nghệ thuật, thể dục, thể thao được thành 
 
 1. Trường dân lập, trường tư thục có nhiệm vụ và quyền hạn như trường công lập trong việc thực hiện mục tiêu, nội dung, chương trình, phương pháp giáo dục và các quy định liên quan đến tuyển sinh, giảng dạy, học tập, thi cử, kiểm tra, công nhận tốt nghiệp, cấp văn bằng, chứng chỉ.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 2. Trường dân lập, trường tư thục tự chủ và tự chịu trách nhiệm về quy hoạch, kế hoạch phát triển nhà trường, tổ chức các hoạt động giáo dục, xây dựng và phát triển đội ngũ nhà giáo, huy động, sử dụng và quản lý các nguồn lực để thực hiện mục tiêu giáo dục.
 
 3. Văn bằng, chứng chỉ do trường dân lập, trường tư thục, trường công lập cấp có giá trị pháp lý như nhau.
@@ -1032,8 +994,6 @@ Việc rút vốn và chuyển nhượng vốn đối với trường tư thục
 Trường dân lập, trường tư thục được Nhà nước giao hoặc cho thuê đất, giao hoặc cho thuê cơ sở vật chất, hỗ trợ ngân sách khi thực hiện nhiệm vụ do Nhà nước giao theo đơn đặt hàng, được hưởng các chính sách ưu đãi về thuế và tín dụng. Trường dân lập, trường tư thục được Nhà nước bảo đảm kinh phí để thực hiện chính sách đối với người học quy định tại Điều 89 của Luật này.
 
 Chính phủ quy định cụ thể chính sách ưu đãi đối với trường dân lập, trường tư thục.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 #### Mục 5. TỔ CHỨC VÀ HOẠT ĐỘNG CỦA CÁC CƠ SỞ GIÁO DỤC KHÁC
 
@@ -1064,8 +1024,6 @@ Cụm từ “Trung tâm kỹ thuật tổng hợp - hướng nghiệp; trung t�
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 ### Chương IV. NHÀ GIÁO
 
@@ -1105,8 +1063,6 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 “Nhà giáo giảng dạy ở cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục nghề nghiệp trình độ sơ cấp nghề, trung cấp nghề, trung cấp chuyên nghiệp gọi là giáo viên. Nhà giáo giảng dạy ở cơ sở giáo dục đại học, trường cao đẳng nghề gọi là giảng viên.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 3 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 3. Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo; tôn trọng nhân cách của người học, đối xử công bằng với người học, bảo vệ các quyền, lợi ích chính đáng của người học.
 
 4. Không ngừng học tập, rèn luyện để nâng cao phẩm chất đạo đức, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp giảng dạy, nêu gương tốt cho người học.
@@ -1142,8 +1098,6 @@ Nhà giáo không được có các hành vi sau đây:
 1. Xúc phạm danh dự, nhân phẩm, xâm phạm thân thể của người học;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 2. Gian lận trong tuyển sinh, thi cử, cố ý đánh giá sai kết quả học tập, rèn luyện của người học;
 
@@ -1181,8 +1135,6 @@ Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 Điều 78. Cơ sở giáo dục thực hiện nhiệm vụ đào tạo, bồi dưỡng nhà giáo và cán bộ quản lý giáo dục51
 
 1. Cơ sở giáo dục thực hiện nhiệm vụ đào tạo, bồi dưỡng nhà giáo bao gồm trường sư phạm, cơ sở giáo dục có khoa sư phạm, cơ sở giáo dục được phép đào tạo, bồi dưỡng nhà giáo.
@@ -1211,7 +1163,7 @@ Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tạ
 
 Cụm từ “trường cao đẳng,” được bãi bỏ theo quy định tại điểm b khoản 5 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Nhà giáo được cử đi học nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ được hưởng lương và phụ cấp theo quy định của Chính phủ.
+Nhà giáo được cử đi học nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ được hưởng lương và phụ cấp theo quy định của Chính phủ.
 
 Điều 81. Tiền lương54
 
@@ -1234,8 +1186,6 @@ Nhà giáo được hưởng tiền lương, phụ cấp ưu đãi theo nghề, 
 1. Người học là người đang học tập tại cơ sở giáo dục của hệ thống giáo dục quốc dân. Người học bao gồm:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 26 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 a) Trẻ em của cơ sở giáo dục mầm non;
 
@@ -1273,7 +1223,7 @@ Người học có những nhiệm vụ sau đây:
 
 3. Tham gia lao động và hoạt động xã hội, hoạt động bảo vệ môi trường phù hợp với lứa tuổi, sức khỏe và năng lực.
 
-Cụm từ “lớp dạy nghề” được thay bằng cụm từ “lớp đào tạo nghề” theo quy định tại điểm b khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 Cụm từ “trung tâm dạy nghề” được thay bằng cụm từ “trung tâm giáo dục nghề nghiệp” theo quy định tại điểm a khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
+Cụm từ “lớp dạy nghề” được thay bằng cụm từ “lớp đào tạo nghề” theo quy định tại điểm b khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015 Cụm từ “trung tâm dạy nghề” được thay bằng cụm từ “trung tâm giáo dục nghề nghiệp” theo quy định tại điểm a khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015
 
 4. Giữ gìn, bảo vệ tài sản của nhà trường, cơ sở giáo dục khác.
 
@@ -1311,8 +1261,6 @@ Người học không được có các hành vi sau đây:
 
 2. Gian lận trong học tập, kiểm tra, thi cử, tuyển sinh.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
-
 3. Hút thuốc, uống rượu, bia trong giờ học; gây rối an ninh, trật tự trong cơ sở giáo dục và nơi công cộng.
 
 #### Mục 2. CHÍNH SÁCH ĐỐI VỚI NGƯỜI HỌC
@@ -1335,7 +1283,7 @@ Nhà nước dành riêng chỉ tiêu cử tuyển đối với những dân t�
 
 2. Ủy ban nhân dân cấp tỉnh, căn cứ vào nhu cầu của địa phương, có trách nhiệm đề xuất chỉ tiêu cử tuyển, phân bổ chỉ tiêu cử tuyển theo ngành nghề phù hợp, Cụm từ “trường dạy nghề” được thay bằng cụm từ “cơ sở giáo dục nghề nghiệp” theo quy định tại điểm đ khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 cử người đi học cử tuyển theo đúng chỉ tiêu được duyệt và tiêu chuẩn quy định, phân công công tác cho người được cử đi học sau khi tốt nghiệp.
+cử người đi học cử tuyển theo đúng chỉ tiêu được duyệt và tiêu chuẩn quy định, phân công công tác cho người được cử đi học sau khi tốt nghiệp.
 
 3. Người được cử đi học theo chế độ cử tuyển phải chấp hành sự phân công công tác sau khi tốt nghiệp.
 
@@ -1366,8 +1314,6 @@ Các quy định có liên quan đến nhà trường trong Chương này đư�
 Điều 95. Quyền của cha mẹ hoặc người giám hộ của học sinh
 
 Cha mẹ hoặc người giám hộ của học sinh có những quyền sau đây:
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 1. Yêu cầu nhà trường thông báo về kết quả học tập, rèn luyện của con em hoặc người được giám hộ.
 
@@ -1402,8 +1348,6 @@ d) Hỗ trợ về tài lực, vật lực cho sự nghiệp phát triển giáo
 Điều 98. Quỹ khuyến học, Quỹ bảo trợ giáo dục
 
 Nhà nước khuyến khích tổ chức, cá nhân thành lập Quỹ khuyến học, Quỹ bảo trợ giáo dục. Quỹ khuyến học, Quỹ bảo trợ giáo dục hoạt động theo quy định của pháp luật.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 ### Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC
 
@@ -1443,7 +1387,7 @@ tiêu chuẩn cơ sở vật chất và thiết bị trường học; việc bi�
 
 1. Chính phủ thống nhất quản lý nhà nước về giáo dục.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Chính phủ trình Quốc hội trước khi quyết định những chủ trương lớn có ảnh hưởng đến quyền và nghĩa vụ học tập của công dân trong phạm vi cả nước, những chủ trương về cải cách nội dung chương trình của một cấp học; hàng năm báo cáo Quốc hội về hoạt động giáo dục và việc thực hiện ngân sách giáo dục.
+Chính phủ trình Quốc hội trước khi quyết định những chủ trương lớn có ảnh hưởng đến quyền và nghĩa vụ học tập của công dân trong phạm vi cả nước, những chủ trương về cải cách nội dung chương trình của một cấp học; hàng năm báo cáo Quốc hội về hoạt động giáo dục và việc thực hiện ngân sách giáo dục.
 
 2. Bộ Giáo dục và Đào tạo chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về giáo dục.
 
@@ -1466,8 +1410,6 @@ Nhà nước khuyến khích các tổ chức, cá nhân tài trợ, ủng hộ 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 27 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 28 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 Điều 102. Ngân sách nhà nước chi cho giáo dục
 
@@ -1495,7 +1437,7 @@ Bộ, cơ quan ngang bộ, Hội đồng nhân dân và Ủy ban nhân dân các
 
 1. Học phí, lệ phí tuyển sinh là khoản tiền của gia đình người học hoặc người học phải nộp để góp phần bảo đảm chi phí cho các hoạt động giáo dục.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Học sinh tiểu học trường công lập không phải đóng học phí. Ngoài học phí và lệ phí tuyển sinh, người học hoặc gia đình người học không phải đóng góp khoản tiền nào khác.
+Học sinh tiểu học trường công lập không phải đóng học phí. Ngoài học phí và lệ phí tuyển sinh, người học hoặc gia đình người học không phải đóng góp khoản tiền nào khác.
 
 2. Chính phủ quy định cơ chế thu và sử dụng học phí đối với tất cả các loại hình nhà trường và cơ sở giáo dục khác.
 
@@ -1523,7 +1465,7 @@ Nhà nước mở rộng, phát triển hợp tác quốc tế về giáo dục 
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 bằng kinh phí do tổ chức, cá nhân trong nước cấp hoặc do tổ chức, cá nhân nước ngoài tài trợ.
+bằng kinh phí do tổ chức, cá nhân trong nước cấp hoặc do tổ chức, cá nhân nước ngoài tài trợ.
 
 3. Nhà nước dành ngân sách cử người có đủ tiêu chuẩn về phẩm chất, đạo đức và trình độ đi học tập, nghiên cứu ở nước ngoài về những ngành nghề và lĩnh vực then chốt để phục vụ cho sự nghiệp xây dựng và bảo vệ Tổ quốc.
 
@@ -1554,8 +1496,6 @@ d) Các hình thức hợp tác khác.
 Khoản này được bổ sung theo quy định tại khoản 29 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 30 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 2. Bộ trưởng Bộ Giáo dục và Đào tạo ký hiệp định về tương đương văn bằng hoặc công nhận lẫn nhau về văn bằng với các nước, các tổ chức quốc tế.
 
@@ -1594,8 +1534,6 @@ b) Tổ chức kiểm định chất lượng giáo dục do tổ chức, cá nh
 Mục này bao gồm các điều 110a, 110b và 110c được bổ sung theo quy định tại khoản 31
 
 Điều 1 của Luật số 44/2009/QH12 sửa đổi, bổ sung một số điều của Luật giáo dục, có hiệu lực kể từ ngày 01 tháng 7 năm 2010.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 #### Mục 4. THANH TRA GIÁO DỤC
 
@@ -1637,7 +1575,7 @@ b) Thanh tra sở giáo dục và đào tạo.
 
 Hoạt động thanh tra giáo dục ở cấp huyện do Trưởng phòng giáo dục và đào tạo trực tiếp phụ trách theo sự chỉ đạo nghiệp vụ của thanh tra sở giáo dục và đào tạo.
 
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015 Hoạt động thanh tra giáo dục trong cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học do thủ trưởng cơ sở trực tiếp phụ trách theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo, Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương64.
+Hoạt động thanh tra giáo dục trong cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học do thủ trưởng cơ sở trực tiếp phụ trách theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo, Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương64.
 
 ### Chương VIII. KHEN THƯỞNG VÀ XỬ LÝ VI PHẠM
 
@@ -1674,8 +1612,6 @@ d) Xuất bản, in, phát hành sách giáo khoa trái phép;
 Cụm từ “Thủ trưởng cơ quan quản lý nhà nước về dạy nghề” được thay bằng cụm từ
 
 “Thủ trưởng cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương” theo quy định tại điểm c khoản 4 Điều 76 của Luật giáo dục nghề nghiệp số 74/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 23 + 24/Ngày 06-01-2015
 
 e) Xâm phạm nhân phẩm, thân thể nhà giáo; ngược đãi, hành hạ người học;
 

@@ -50,27 +50,44 @@ fetched_at: 2026-12-13T06:06:50.405013787+00:00
   - Điều 15
   - Điều 16
 - **Chương III. BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA PHI VẬT THỂ**
+  - Điều 17
+  - Điều 18
   - Điều 19. Thủ tướng Chính phủ xem xét quyết định việc đề nghị Tổ chức Giáo dục, Khoa học và Văn hóa của Liên hợp quốc (UNESCO) công nhận di sản văn hóa phi vật thể tiêu biểu của Việt Nam là Di sản văn hóa thế giới, theo đề nghị của Bộ trưởng
   - Điều 20
+  - Điều 21
   - Điều 22
   - Điều 23
   - Điều 24
+  - Điều 25
+  - Điều 26
   - Điều 27
 - **Chương IV. BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA VẬT THỂ**
 - **Mục 1. DI TÍCH LỊCH SỬ - VĂN HÓA, DANH LAM THẮNG CẢNH**
   - Điều 28
+  - Điều 29
   - Điều 30
+  - Điều 31
+  - Điều 32
   - Điều 33
+  - Điều 34
+  - Điều 35. (được bãi bỏ)
   - Điều 36
+  - Điều 37
+  - Điều 38
   - Điều 39
   - Điều 40
 - **Mục 2. DI VẬT, CỔ VẬT, BẢO VẬT QUỐC GIA**
+  - Điều 41
+  - Điều 42
   - Điều 43
   - Điều 44
   - Điều 45
   - Điều 46
 - **Mục 3. BẢO TÀNG**
+  - Điều 47
+  - Điều 48
   - Điều 49
+  - Điều 50
   - Điều 51
   - Điều 52
   - Điều 53
@@ -87,7 +104,7 @@ fetched_at: 2026-12-13T06:06:50.405013787+00:00
   - Điều 61
   - Điều 62
 - **Mục 3. HỢP TÁC QUỐC TẾ VỀ DI SẢN VĂN HÓA**
-  - Điều 63. Nhà nước có chính sách và biện pháp đẩy mạnh quan hệ hợp tác với các nước, tổ chức, cá nhân nước ngoài trong việc bảo vệ và phát huy giá trị di sản văn hóa
+  - Điều 63
   - Điều 64. Nhà nước khuyến khích người Việt Nam định cư ở nước ngoài và tổ chức, cá nhân nước ngoài tham gia các hoạt động bảo vệ và phát huy giá trị di sản văn hóa
   - Điều 65
 - **Mục 4. THANH TRA VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VỀ DI SẢN VĂN HÓA**
@@ -106,8 +123,6 @@ fetched_at: 2026-12-13T06:06:50.405013787+00:00
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:58:20 +07:00 CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -141,7 +156,7 @@ Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật di sản văn hóa số 28/2001/QH10.” CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật di sản văn hóa số 28/2001/QH10.”
 
 ##### Điều 2
 
@@ -183,8 +198,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 9. Sưu tập là một tập hợp các di vật, cổ vật, bảo vật quốc gia hoặc di sản văn hóa phi vật thể, được thu thập, gìn giữ, sắp xếp có hệ thống theo những dấu hiệu chung về hình thức, nội dung và chất liệu để đáp ứng nhu cầu tìm hiểu lịch sử tự nhiên và xã hội.
 
 10. Thăm dò, khai quật khảo cổ là hoạt động khoa học nhằm phát hiện, thu thập, nghiên cứu di vật, cổ vật, bảo vật quốc gia và địa điểm khảo cổ.
@@ -206,8 +219,6 @@ Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của
 Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Khoản này được bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 5
 
@@ -252,8 +263,6 @@ Cụm từ “sở hữu toàn dân” được thay thế bằng cụm từ “
 Cụm từ “sở hữu toàn dân” được thay thế bằng cụm từ “sở hữu nhà nước” theo quy định tại khoản 3 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Cụm từ “sở hữu toàn dân” được thay thế bằng cụm từ “sở hữu nhà nước” theo quy định tại khoản 3 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 3. Nhà nước đầu tư cho công tác đào tạo, bồi dưỡng đội ngũ cán bộ, nghiên cứu, ứng dụng khoa học và công nghệ trong việc bảo vệ và phát huy giá trị di sản văn hóa.
 
@@ -302,8 +311,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN ĐỐI VỚI DI SẢN VĂN HÓA
 
@@ -355,11 +362,11 @@ Tổ chức, cá nhân quản lý trực tiếp di sản văn hóa có các quy�
 
 5. Thực hiện các quyền và nghĩa vụ khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ### Chương III. BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA PHI VẬT THỂ
 
-Điều 1712.
+##### Điều 17
+
+_10/VBHN-VPQH · Chương III_
 
 Nhà nước bảo vệ và phát huy giá trị di sản văn hóa phi vật thể thông qua các biện pháp sau đây:
 
@@ -373,7 +380,9 @@ Nhà nước bảo vệ và phát huy giá trị di sản văn hóa phi vật th
 
 5. Đầu tư kinh phí cho hoạt động bảo vệ và phát huy giá trị di sản văn hóa phi vật thể, ngăn ngừa nguy cơ làm mai một, thất truyền di sản văn hóa phi vật thể.
 
-Điều 1813.
+##### Điều 18
+
+_10/VBHN-VPQH · Chương III_
 
 1. Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là cấp tỉnh) tổ chức kiểm kê di sản văn hóa phi vật thể ở địa phương và lựa chọn, lập hồ sơ khoa học để đề nghị Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch đưa vào Danh mục di sản văn hóa phi vật thể quốc gia.
 
@@ -386,8 +395,6 @@ Trong trường hợp di sản văn hóa phi vật thể đã được đưa và
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 19. Thủ tướng Chính phủ xem xét quyết định việc đề nghị Tổ chức Giáo dục, Khoa học và Văn hóa của Liên hợp quốc (UNESCO) công nhận di sản văn hóa phi vật thể tiêu biểu của Việt Nam là Di sản văn hóa thế giới, theo đề nghị của Bộ trưởng
 
@@ -403,7 +410,9 @@ _10/VBHN-VPQH · Chương III_
 
 Cơ quan nhà nước có thẩm quyền phải áp dụng các biện pháp cần thiết để bảo vệ di sản văn hóa phi vật thể, ngăn chặn nguy cơ làm sai lệch, bị mai một hoặc thất truyền.
 
-Điều 2115.
+##### Điều 21
+
+_10/VBHN-VPQH · Chương III_
 
 Nhà nước bảo vệ và phát triển tiếng nói, chữ viết của các dân tộc Việt Nam thông qua các biện pháp sau đây:
 
@@ -425,8 +434,6 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ##### Điều 23
 
 _10/VBHN-VPQH · Chương III_
@@ -439,7 +446,9 @@ _10/VBHN-VPQH · Chương III_
 
 Nhà nước có chính sách khuyến khích việc duy trì, phục hồi và phát triển các nghề thủ công truyền thống có giá trị tiêu biểu; nghiên cứu và ứng dụng những tri thức về y, dược học cổ truyền; duy trì và phát huy giá trị văn hóa ẩm thực, giá trị về trang phục truyền thống dân tộc và các tri thức dân gian khác.
 
-Điều 2516.
+##### Điều 25
+
+_10/VBHN-VPQH · Chương III_
 
 Nhà nước tạo điều kiện duy trì và phát huy giá trị văn hóa của lễ hội truyền thống thông qua các biện pháp sau đây:
 
@@ -451,7 +460,9 @@ Nhà nước tạo điều kiện duy trì và phát huy giá trị văn hóa c�
 
 4. Khuyến khích việc hướng dẫn, phổ biến rộng rãi ở trong nước và nước ngoài về nguồn gốc, nội dung giá trị truyền thống tiêu biểu, độc đáo của lễ hội.
 
-Điều 2617.
+##### Điều 26
+
+_10/VBHN-VPQH · Chương III_
 
 1. Nhà nước tôn vinh và có chính sách đãi ngộ đối với nghệ nhân có tài năng xuất sắc, nắm giữ và có công bảo vệ và phát huy giá trị di sản văn hóa phi vật thể thông qua các biện pháp sau đây:
 
@@ -464,8 +475,6 @@ c) Trợ cấp sinh hoạt hàng tháng và ưu đãi khác đối với nghệ 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 2. Chính phủ ban hành chính sách đãi ngộ đối với nghệ nhân quy định tại điểm b và điểm c khoản 1 Điều này.
 
@@ -501,9 +510,9 @@ b) Khu vực thiên nhiên có giá trị khoa học về địa chất, địa 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+##### Điều 29
 
-Điều 2919.
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 Di tích lịch sử - văn hóa, danh lam thắng cảnh (sau đây gọi chung là di tích) được xếp hạng như sau:
 
@@ -535,8 +544,6 @@ b) Công trình kiến trúc, nghệ thuật, quần thể kiến trúc, tổng 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 c) Địa điểm khảo cổ có giá trị nổi bật đánh dấu các giai đoạn phát triển văn hóa khảo cổ quan trọng của Việt Nam và thế giới;
 
 d) Cảnh quan thiên nhiên nổi tiếng hoặc địa điểm có sự kết hợp giữa cảnh quan thiên nhiên với công trình kiến trúc, nghệ thuật có giá trị đặc biệt của quốc gia hoặc khu vực thiên nhiên có giá trị về địa chất, địa mạo, địa lý, đa dạng sinh học và hệ sinh thái đặc thù nổi tiếng của Việt Nam và thế giới.
@@ -555,7 +562,9 @@ c) Thủ tướng Chính phủ quyết định xếp hạng di tích quốc gia 
 
 2. Trong trường hợp di tích đã được xếp hạng mà sau đó có đủ căn cứ xác định là không đủ tiêu chuẩn hoặc bị hủy hoại không có khả năng phục hồi thì người có thẩm quyền quyết định xếp hạng di tích nào có quyền ra quyết định hủy bỏ xếp hạng đối với di tích đó.
 
-Điều 3121.
+##### Điều 31
+
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 Thủ tục xếp hạng di tích được quy định như sau:
 
@@ -569,9 +578,9 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+##### Điều 32
 
-Điều 3222.
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Các khu vực bảo vệ di tích bao gồm:
 
@@ -601,8 +610,6 @@ _10/VBHN-VPQH · Chương IV > Mục 1_
 
 Cụm từ “văn hóa - thông tin” được thay bằng cụm từ “văn hóa, thể thao và du lịch” theo quy định tại khoản 2 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 2. Ủy ban nhân dân địa phương hoặc cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch24 khi nhận được thông báo về di tích bị hủy hoại hoặc có nguy cơ bị hủy hoại phải kịp thời áp dụng các biện pháp ngăn chặn, bảo vệ và báo cáo ngay với cơ quan cấp trên trực tiếp.
 
 3. Bộ Văn hóa, Thể thao và Du lịch25 khi nhận được thông báo về di tích bị hủy hoại hoặc có nguy cơ bị hủy hoại phải kịp thời chỉ đạo và hướng dẫn cơ quan nhà nước có thẩm quyền ở địa phương, chủ sở hữu di tích áp dụng ngay các biện pháp ngăn chặn, bảo vệ; đối với di tích quốc gia đặc biệt phải báo cáo với Thủ tướng Chính phủ.
@@ -611,7 +618,9 @@ CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 Ít nhất 5 năm một lần, Ủy ban nhân dân cấp tỉnh tổ chức rà soát và quyết định đưa ra khỏi danh mục kiểm kê di tích của địa phương các công trình xây dựng, địa điểm, cảnh quan thiên nhiên, khu vực thiên nhiên không đủ tiêu chuẩn xếp hạng di tích.
 
-Điều 3427.
+##### Điều 34
+
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Việc bảo quản, tu bổ, phục hồi di tích phải bảo đảm các yêu cầu sau đây:
 
@@ -627,8 +636,6 @@ Khoản này được bổ sung theo quy định tại khoản 14 Điều 1 củ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 c) Công bố công khai quy hoạch, dự án đã được phê duyệt tại địa phương nơi có di tích.
 
 2. Tổ chức, cá nhân chủ trì lập quy hoạch, dự án hoặc chủ trì tổ chức thi công, giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích phải có giấy chứng nhận đủ điều kiện hành nghề đối với tổ chức và chứng chỉ hành nghề đối với cá nhân.
@@ -637,7 +644,9 @@ c) Công bố công khai quy hoạch, dự án đã được phê duyệt tại 
 
 Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch ban hành quy chế bảo quản, tu bổ, phục hồi di tích và quy chế cấp giấy chứng nhận đủ điều kiện hành nghề, chứng chỉ hành nghề cho các đối tượng quy định tại khoản 2 Điều này.
 
-Điều 3528. (được bãi bỏ)
+##### Điều 35. (được bãi bỏ)
+
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 ##### Điều 36
 
@@ -657,9 +666,9 @@ Cụm từ “văn hóa - thông tin” được thay bằng cụm từ “văn 
 
 Khoản này được bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+##### Điều 37
 
-Điều 3732.
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức việc lập quy hoạch khảo cổ ở địa phương; phê duyệt và công bố quy hoạch sau khi được sự đồng ý bằng văn bản của
 
@@ -681,7 +690,9 @@ b) Đối với công trình được cải tạo, xây dựng không phải b�
 
 Bộ trưởng Bộ Tài chính chủ trì phối hợp với Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch hướng dẫn thủ tục và cấp kinh phí thăm dò, khai quật đối với các trường hợp quy định tại khoản này.
 
-Điều 3833.
+##### Điều 38
+
+_10/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Việc thăm dò, khai quật khảo cổ chỉ được tiến hành sau khi có giấy phép của
 
@@ -690,8 +701,6 @@ Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch.
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 2. Trong trường hợp địa điểm khảo cổ đang bị hủy hoại hoặc có nguy cơ bị hủy hoại, Chủ tịch Ủy ban nhân dân cấp tỉnh cấp giấy phép khai quật khẩn cấp và báo cáo ngay cho Bộ Văn hóa, Thể thao và Du lịch. Thời hạn cấp giấy phép khai quật khẩn cấp không quá 3 ngày, kể từ ngày nhận được văn bản đề nghị; trường hợp không cấp giấy phép, phải nêu rõ lý do bằng văn bản.
 
@@ -731,13 +740,13 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại khoản 1 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 2. Tổ chức có chức năng nghiên cứu khảo cổ của Việt Nam được hợp tác với tổ chức, cá nhân nước ngoài tiến hành thăm dò, khai quật khảo cổ tại Việt Nam theo quy định của pháp luật.
 
 #### Mục 2. DI VẬT, CỔ VẬT, BẢO VẬT QUỐC GIA
 
-Điều 4139.
+##### Điều 41
+
+_10/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Mọi di vật, cổ vật thu được trong quá trình thăm dò, khai quật khảo cổ hoặc do tổ chức, cá nhân phát hiện, giao nộp phải được tạm nhập vào bảo tàng cấp tỉnh nơi phát hiện. Bảo tàng cấp tỉnh có trách nhiệm tiếp nhận, quản lý và báo cáo Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch.
 
@@ -761,7 +770,7 @@ hoặc là tác phẩm nghệ thuật nổi tiếng về giá trị tư tưởng
 
 Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 bảo vật quốc gia, tổ chức, cá nhân sở hữu bảo vật quốc gia phải thông báo cho cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch về chủ sở hữu mới trong thời hạn 15 ngày, kể từ ngày chuyển quyền sở hữu.
+bảo vật quốc gia, tổ chức, cá nhân sở hữu bảo vật quốc gia phải thông báo cho cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch về chủ sở hữu mới trong thời hạn 15 ngày, kể từ ngày chuyển quyền sở hữu.
 
 3. Bảo vật quốc gia được bảo vệ và bảo quản theo chế độ đặc biệt.
 
@@ -771,7 +780,9 @@ CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 bảo vật quốc gia, tổ chức, c
 
 6. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định trình tự, thủ tục công nhận bảo vật quốc gia.
 
-Điều 4241.
+##### Điều 42
+
+_10/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Nhà nước khuyến khích tổ chức, cá nhân đăng ký di vật, cổ vật thuộc sở hữu của mình với cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch.
 
@@ -795,7 +806,7 @@ _10/VBHN-VPQH · Chương IV > Mục 2_
 
 Cụm từ “sở hữu toàn dân” được thay thế bằng cụm từ “sở hữu nhà nước” theo quy định tại khoản 3 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 Việc mang di vật, cổ vật ra nước ngoài phải có giấy phép của cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch43.
+Việc mang di vật, cổ vật ra nước ngoài phải có giấy phép của cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch43.
 
 2. Việc mua bán di vật, cổ vật, bảo vật quốc gia được thực hiện theo giá thỏa thuận hoặc tổ chức đấu giá. Nhà nước được ưu tiên mua di vật, cổ vật, bảo vật quốc gia.
 
@@ -837,13 +848,13 @@ Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại khoản 1 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 5. Có giấy phép của cơ quan nhà nước có thẩm quyền về văn hóa, thể thao và du lịch47.
 
 #### Mục 3. BẢO TÀNG
 
-Điều 4748.
+##### Điều 47
+
+_10/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Hệ thống bảo tàng bao gồm bảo tàng công lập và bảo tàng ngoài công lập.
 
@@ -859,7 +870,9 @@ d) Bảo tàng cấp tỉnh.
 
 3. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch ban hành quy chế về tổ chức và hoạt động của bảo tàng.
 
-Điều 4849.
+##### Điều 48
+
+_10/VBHN-VPQH · Chương IV > Mục 3_
 
 Bảo tàng có các nhiệm vụ sau đây:
 
@@ -881,8 +894,6 @@ Cụm từ “văn hóa - thông tin” được thay bằng cụm từ “văn 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 7. Tổ chức hoạt động dịch vụ phục vụ khách tham quan phù hợp với nhiệm vụ của bảo tàng.
 
 8. Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
@@ -899,7 +910,9 @@ _10/VBHN-VPQH · Chương IV > Mục 3_
 
 3. Có người am hiểu chuyên môn phù hợp với hoạt động bảo tàng.
 
-Điều 5050.
+##### Điều 50
+
+_10/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Thẩm quyền quyết định thành lập bảo tàng được quy định như sau:
 
@@ -918,8 +931,6 @@ Hồ sơ gồm văn bản đề nghị thành lập hoặc văn bản đề ngh�
 b) Trong thời hạn 30 ngày, kể từ ngày nhận được hồ sơ, người có thẩm quyền quyết định thành lập hoặc cấp giấy phép hoạt động bảo tàng có trách nhiệm xem xét, quyết định; trường hợp từ chối phải nêu rõ lý do bằng văn bản.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 25 Điều 1 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 51
 
@@ -967,8 +978,6 @@ Nội dung quản lý nhà nước về di sản văn hóa bao gồm:
 
 Cụm từ “văn hóa - thông tin” được thay bằng cụm từ “văn hóa, thể thao và du lịch” theo quy định tại khoản 2 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 2. Ban hành và tổ chức thực hiện các văn bản quy phạm pháp luật về di sản văn hóa.
 
 3. Tổ chức, chỉ đạo các hoạt động bảo vệ và phát huy giá trị di sản văn hóa;
@@ -1010,8 +1019,6 @@ Thủ tướng Chính phủ quy định tổ chức và hoạt động của H�
 Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại khoản 1 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
 
 Cụm từ “Bộ Văn hóa - Thông tin” được thay bằng cụm từ “Bộ Văn hóa, Thể thao và Du lịch” theo quy định tại khoản 1 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 #### Mục 2. NGUỒN LỰC CHO CÁC HOẠT ĐỘNG BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA
 
@@ -1063,11 +1070,11 @@ Nguồn tài chính dành cho việc bảo vệ và phát huy giá trị di sả
 
 #### Mục 3. HỢP TÁC QUỐC TẾ VỀ DI SẢN VĂN HÓA
 
-##### Điều 63. Nhà nước có chính sách và biện pháp đẩy mạnh quan hệ hợp tác với các nước, tổ chức, cá nhân nước ngoài trong việc bảo vệ và phát huy giá trị di sản văn hóa
+##### Điều 63
 
 _10/VBHN-VPQH · Chương V > Mục 3_
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 trên cơ sở tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi, phù hợp với quy định của pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia; góp phần phát huy giá trị di sản văn hóa thế giới, tăng cường quan hệ hợp tác hữu nghị và hiểu biết lẫn nhau giữa các dân tộc.
+Nhà nước có chính sách và biện pháp đẩy mạnh quan hệ hợp tác với các nước, tổ chức, cá nhân nước ngoài trong việc bảo vệ và phát huy giá trị di sản văn hóa trên cơ sở tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi, phù hợp với quy định của pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia; góp phần phát huy giá trị di sản văn hóa thế giới, tăng cường quan hệ hợp tác hữu nghị và hiểu biết lẫn nhau giữa các dân tộc.
 
 ##### Điều 64. Nhà nước khuyến khích người Việt Nam định cư ở nước ngoài và tổ chức, cá nhân nước ngoài tham gia các hoạt động bảo vệ và phát huy giá trị di sản văn hóa
 
@@ -1106,8 +1113,6 @@ Thanh tra nhà nước về văn hóa, thể thao và du lịch54 thực hiện 
 2. Thanh tra việc thực hiện quy hoạch, kế hoạch về bảo vệ và phát huy giá trị di sản văn hóa.
 
 Cụm từ “văn hóa - thông tin” được thay bằng cụm từ “văn hóa, thể thao và du lịch” theo quy định tại khoản 2 Điều 2 của Luật số 32/2009/QH12 sửa đổi, bổ sung một số điều của Luật di sản văn hóa, có hiệu lực kể từ ngày 01 tháng 01 năm 2010.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 3. Phát hiện, ngăn chặn và xử lý theo thẩm quyền đối với các hành vi vi phạm pháp luật về di sản văn hóa.
 
@@ -1152,8 +1157,6 @@ Tổ chức, cá nhân có thành tích trong việc bảo vệ và phát huy gi
 _10/VBHN-VPQH · Chương VI_
 
 Người nào phát hiện được di sản văn hóa mà không tự giác khai báo, cố tình chiếm đoạt hoặc có hành vi gây hư hại, hủy hoại thì tùy theo tính chất, mức độ vi phạm mà bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật; di sản văn hóa đó bị Nhà nước thu hồi.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 71
 

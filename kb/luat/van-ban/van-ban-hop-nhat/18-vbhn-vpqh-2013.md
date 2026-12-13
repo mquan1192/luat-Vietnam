@@ -29,11 +29,57 @@ fetched_at: 2026-12-13T06:06:32.572142869+00:00
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 
+## Mục lục
+
+- **Chương I. NHỮNG QUY ĐỊNH CHUNG**
+  - Điều 1. Toàn bộ tài nguyên dầu khí trong lòng đất thuộc đất liền, hải đảo, nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa
+  - Điều 2
+  - Điều 3. Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+- **Chương II. HOẠT ĐỘNG DẦU KHÍ**
+  - Điều 4
+  - Điều 5
+  - Điều 6
+  - Điều 7
+  - Điều 8
+  - Điều 9
+  - Điều 10
+  - Điều 11
+  - Điều 12
+  - Điều 13. Trong quá trình tiến hành hoạt động dầu khí, sau khi kết thúc từng công đoạn hoặc từng giai đoạn hoặc kết thúc hợp đồng dầu khí, tổ chức, cá nhân tiến hành
+  - Điều 14. Tập đoàn dầu khí Việt Nam - Công ty mẹ, tên giao dịch quốc tế là VIETNAM
+- **Chương III. HỢP ĐỒNG DẦU KHÍ**
+  - Điều 15
+  - Điều 16
+  - Điều 17
+  - Điều 18. Diện tích tìm kiếm thăm dò đối với một hợp đồng dầu khí không quá hai lô.
+  - Điều 19
+  - Điều 20
+  - Điều 21. Ngay sau khi phát hiện thấy dầu khí, Nhà thầu và Tập đoàn dầu khí Việt
+  - Điều 22
+  - Điều 23
+  - Điều 24
+  - Điều 25. Tập đoàn dầu khí Việt Nam24 được quyền tham gia vốn vào hợp đồng dầu khí.
+  - Điều 26
+  - Điều 27
+- **Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA NHÀ THẦU**
+  - Điều 28
+  - Điều 29. Nhà thầu phụ được hưởng các quyền quy định tại các điểm a, c và đ khoản 1
+  - Điều 30. Nhà thầu có các nghĩa vụ sau đây:
+  - Điều 31
+- **Chương V. THUẾ VÀ LỆ PHÍ**
+  - Điều 32
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG DẦU KHÍ**
+- **Chương VII. THANH TRA CÁC HOẠT ĐỘNG DẦU KHÍ**
+- **Chương VIII. XỬ LÝ VI PHẠM**
+- **Chương IX. ĐIỀU KHOẢN THI HÀNH43**
+
 ## Toàn văn
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 08.01.2015 10:45:07 +07:00 CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT
 
@@ -51,7 +97,9 @@ Luật này quy định về hoạt động tìm kiếm thăm dò và khai thác
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
-Điều 1 Toàn bộ tài nguyên dầu khí trong lòng đất thuộc đất liền, hải đảo, nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa
+##### Điều 1. Toàn bộ tài nguyên dầu khí trong lòng đất thuộc đất liền, hải đảo, nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa
+
+_18/VBHN-VPQH · Chương I_
 
 Việt Nam thuộc sở hữu toàn dân, do Nhà nước Việt Nam thống nhất quản lý.
 
@@ -63,9 +111,13 @@ Luật này sửa đổi, bổ sung một số điều của Luật dầu khí �
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật dầu khí năm 1993 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật dầu khí số 19/2000/QH10.” CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật dầu khí năm 1993 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật dầu khí số 19/2000/QH10.”
 
-Điều 2 Nhà nước Việt Nam khuyến khích các tổ chức, cá nhân Việt Nam và nước ngoài đầu tư vốn, công nghệ để tiến hành các hoạt động dầu khí trên cơ sở tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ, an ninh quốc gia của Việt Nam và tuân thủ pháp luật Việt Nam.
+##### Điều 2
+
+_18/VBHN-VPQH · Chương I_
+
+Nhà nước Việt Nam khuyến khích các tổ chức, cá nhân Việt Nam và nước ngoài đầu tư vốn, công nghệ để tiến hành các hoạt động dầu khí trên cơ sở tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ, an ninh quốc gia của Việt Nam và tuân thủ pháp luật Việt Nam.
 
 Nhà nước Việt Nam bảo hộ quyền sở hữu đối với vốn đầu tư, tài sản và các quyền lợi hợp pháp khác của các tổ chức, cá nhân Việt Nam và nước ngoài tiến hành các hoạt động dầu khí ở Việt Nam.
 
@@ -77,7 +129,9 @@ Trong trường hợp có sự khác nhau giữa quy định của Luật dầu 
 
 Trong trường hợp Luật dầu khí và các quy định khác của pháp luật Việt Nam chưa quy định về vấn đề cụ thể liên quan đến hoạt động dầu khí thì các bên ký kết hợp đồng dầu khí có thể thỏa thuận áp dụng pháp luật quốc tế, tập quán quốc tế trong hoạt động dầu khí hoặc luật của nước ngoài về dầu khí, nếu pháp luật quốc tế, tập quán quốc tế hoặc luật của nước ngoài đó không trái với những nguyên tắc cơ bản của pháp luật Việt Nam.
 
-Điều 3 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+##### Điều 3. Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+
+_18/VBHN-VPQH · Chương I_
 
 1.3 Dầu khí gồm dầu thô, khí thiên nhiên và hydrocarbon ở thể khí, lỏng, rắn hoặc nửa rắn trong trạng thái tự nhiên, kể cả khí than, sulphur và các chất tương tự khác kèm theo hydrocarbon nhưng không bao gồm than, đá phiến sét, bitum hoặc các khoáng sản khác có thể chiết xuất được dầu.
 
@@ -88,8 +142,6 @@ Trong trường hợp Luật dầu khí và các quy định khác của pháp l
 Điều này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 4. Hoạt động dầu khí là hoạt động tìm kiếm thăm dò, phát triển mỏ và khai thác dầu khí, kể cả các hoạt động phục vụ trực tiếp cho các hoạt động này.
 
@@ -117,7 +169,7 @@ Khoản này được bổ sung lần thứ nhất theo quy định tại khoả
 
 “12. Dự án khuyến khích đầu tư dầu khí là dự án tiến hành các hoạt động dầu khí tại vùng nước sâu, xa bờ và khu vực có điều kiện địa lý, địa chất đặc biệt khó khăn theo danh mục các lô do Thủ tướng Chính phủ quyết định.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 2 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 13.7 Khí than là hydrocarbon, thành phần chính là methane ở thể khí hoặc lỏng, được chứa trong các vỉa than hoặc trong các vỉa chứa lân cận.
+13.7 Khí than là hydrocarbon, thành phần chính là methane ở thể khí hoặc lỏng, được chứa trong các vỉa than hoặc trong các vỉa chứa lân cận.
 
 14.8 Công trình cố định là công trình được xây dựng, lắp đặt cố định và sử dụng để phục vụ hoạt động dầu khí.
 
@@ -125,13 +177,29 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 13.7 Khí than là hydrocarbon, thành 
 
 ### Chương II. HOẠT ĐỘNG DẦU KHÍ
 
-Điều 4 Tổ chức, cá nhân tiến hành hoạt động dầu khí phải sử dụng kỹ thuật, công nghệ tiên tiến, tuân thủ các quy định của pháp luật Việt Nam về bảo vệ tài nguyên, bảo vệ môi trường, an toàn cho người và tài sản.
+##### Điều 4
 
-Điều 5 Tổ chức, cá nhân tiến hành hoạt động dầu khí phải có đề án bảo vệ môi trường, thực hiện tất cả các biện pháp để ngăn ngừa ô nhiễm, loại trừ ngay các nguyên nhân gây ra ô nhiễm và có trách nhiệm khắc phục hậu quả do sự cố ô nhiễm môi trường gây ra.
+_18/VBHN-VPQH · Chương II_
 
-Điều 6 Tổ chức, cá nhân tiến hành hoạt động dầu khí phải thiết lập vùng an toàn cho các công trình phục vụ hoạt động dầu khí theo quy định của Chính phủ Việt Nam.
+Tổ chức, cá nhân tiến hành hoạt động dầu khí phải sử dụng kỹ thuật, công nghệ tiên tiến, tuân thủ các quy định của pháp luật Việt Nam về bảo vệ tài nguyên, bảo vệ môi trường, an toàn cho người và tài sản.
 
-Điều 7 Tổ chức, cá nhân tiến hành hoạt động dầu khí phải mua bảo hiểm đối với các phương tiện, công trình phục vụ hoạt động dầu khí, bảo hiểm môi trường và các bảo hiểm khác theo quy định của pháp luật Việt Nam, phù hợp với thông lệ trong công nghiệp dầu khí quốc tế.
+##### Điều 5
+
+_18/VBHN-VPQH · Chương II_
+
+Tổ chức, cá nhân tiến hành hoạt động dầu khí phải có đề án bảo vệ môi trường, thực hiện tất cả các biện pháp để ngăn ngừa ô nhiễm, loại trừ ngay các nguyên nhân gây ra ô nhiễm và có trách nhiệm khắc phục hậu quả do sự cố ô nhiễm môi trường gây ra.
+
+##### Điều 6
+
+_18/VBHN-VPQH · Chương II_
+
+Tổ chức, cá nhân tiến hành hoạt động dầu khí phải thiết lập vùng an toàn cho các công trình phục vụ hoạt động dầu khí theo quy định của Chính phủ Việt Nam.
+
+##### Điều 7
+
+_18/VBHN-VPQH · Chương II_
+
+Tổ chức, cá nhân tiến hành hoạt động dầu khí phải mua bảo hiểm đối với các phương tiện, công trình phục vụ hoạt động dầu khí, bảo hiểm môi trường và các bảo hiểm khác theo quy định của pháp luật Việt Nam, phù hợp với thông lệ trong công nghiệp dầu khí quốc tế.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
@@ -139,37 +207,63 @@ Khoản này được bổ sung theo quy định tại khoản 4 Điều 1 của
 
 Khoản này được bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 8
 
-Điều 810 Diện tích tìm kiếm, thăm dò đối với một hợp đồng dầu khí được xác định trên cơ sở các lô do Thủ tướng Chính phủ quyết định.
+_18/VBHN-VPQH · Chương II_
 
-Điều 9 Không được tiến hành hoạt động dầu khí tại khu vực mà Nhà nước Việt Nam tuyên bố cấm hoặc tạm thời cấm vì lý do quốc phòng, an ninh quốc gia hoặc lợi ích công cộng.
+Diện tích tìm kiếm, thăm dò đối với một hợp đồng dầu khí được xác định trên cơ sở các lô do Thủ tướng Chính phủ quyết định.
+
+##### Điều 9
+
+_18/VBHN-VPQH · Chương II_
+
+Không được tiến hành hoạt động dầu khí tại khu vực mà Nhà nước Việt Nam tuyên bố cấm hoặc tạm thời cấm vì lý do quốc phòng, an ninh quốc gia hoặc lợi ích công cộng.
 
 Trong trường hợp hoạt động dầu khí đã được phép tiến hành mà bị cấm hoặc tạm thời cấm, Chính phủ Việt Nam giải quyết thỏa đáng những thiệt hại cho tổ chức, cá nhân do việc cấm hoặc tạm thời cấm gây ra.
 
-Điều 10 Chính phủ Việt Nam cho phép tổ chức, cá nhân tiến hành các hoạt động nghiên cứu khoa học, tìm kiếm thăm dò và khai thác khoáng sản, tài nguyên thiên nhiên khác ngoài dầu khí trong diện tích hợp đồng dầu khí theo quy định của pháp luật Việt Nam. Các hoạt động này không được gây cản trở và làm thiệt hại cho các hoạt động dầu khí.
+##### Điều 10
 
-Điều 11 Toàn bộ mẫu vật, số liệu, thông tin thu được trong quá trình tiến hành các hoạt động dầu khí thuộc sở hữu của Nhà nước Việt Nam. Việc quản lý và sử dụng các mẫu vật, số liệu, thông tin này phải tuân thủ các quy định của pháp luật Việt Nam.
+_18/VBHN-VPQH · Chương II_
 
-Điều 12 Tổ chức, cá nhân tiến hành hoạt động dầu khí được phép lắp đặt, vận hành, bảo dưỡng các công trình cố định và thiết bị phục vụ các hoạt động dầu khí; được xây dựng, sử dụng đường giao thông, đường ống, kho chứa phục vụ vận chuyển và tàng trữ dầu khí theo quy định của pháp luật Việt Nam.
+Chính phủ Việt Nam cho phép tổ chức, cá nhân tiến hành các hoạt động nghiên cứu khoa học, tìm kiếm thăm dò và khai thác khoáng sản, tài nguyên thiên nhiên khác ngoài dầu khí trong diện tích hợp đồng dầu khí theo quy định của pháp luật Việt Nam. Các hoạt động này không được gây cản trở và làm thiệt hại cho các hoạt động dầu khí.
+
+##### Điều 11
+
+_18/VBHN-VPQH · Chương II_
+
+Toàn bộ mẫu vật, số liệu, thông tin thu được trong quá trình tiến hành các hoạt động dầu khí thuộc sở hữu của Nhà nước Việt Nam. Việc quản lý và sử dụng các mẫu vật, số liệu, thông tin này phải tuân thủ các quy định của pháp luật Việt Nam.
+
+##### Điều 12
+
+_18/VBHN-VPQH · Chương II_
+
+Tổ chức, cá nhân tiến hành hoạt động dầu khí được phép lắp đặt, vận hành, bảo dưỡng các công trình cố định và thiết bị phục vụ các hoạt động dầu khí; được xây dựng, sử dụng đường giao thông, đường ống, kho chứa phục vụ vận chuyển và tàng trữ dầu khí theo quy định của pháp luật Việt Nam.
 
 Các công trình cố định, thiết bị trên đây thuộc sở hữu của Nhà nước Việt Nam kể từ thời điểm do các bên ký kết hợp đồng dầu khí thỏa thuận.
 
-Điều 1311 Trong quá trình tiến hành hoạt động dầu khí, sau khi kết thúc từng công đoạn hoặc từng giai đoạn hoặc kết thúc hợp đồng dầu khí, tổ chức, cá nhân tiến hành
+##### Điều 13. Trong quá trình tiến hành hoạt động dầu khí, sau khi kết thúc từng công đoạn hoặc từng giai đoạn hoặc kết thúc hợp đồng dầu khí, tổ chức, cá nhân tiến hành
+
+_18/VBHN-VPQH · Chương II_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 hoạt động dầu khí phải thu dọn các công trình cố định, thiết bị và phương tiện phục vụ hoạt động dầu khí không còn sử dụng và phục hồi môi trường theo quy định của pháp luật.
+hoạt động dầu khí phải thu dọn các công trình cố định, thiết bị và phương tiện phục vụ hoạt động dầu khí không còn sử dụng và phục hồi môi trường theo quy định của pháp luật.
 
-Điều 1412 Tập đoàn dầu khí Việt Nam - Công ty mẹ, tên giao dịch quốc tế là VIETNAM
+##### Điều 14. Tập đoàn dầu khí Việt Nam - Công ty mẹ, tên giao dịch quốc tế là VIETNAM
+
+_18/VBHN-VPQH · Chương II_
 
 OIL AND GAS GROUP, gọi tắt là PETROVIETNAM, viết tắt là PVN (sau đây gọi là Tập đoàn dầu khí Việt Nam) là công ty nhà nước được tiến hành các hoạt động dầu khí và ký kết hợp đồng dầu khí với tổ chức, cá nhân tiến hành hoạt động dầu khí theo quy định của pháp luật.
 
 ### Chương III. HỢP ĐỒNG DẦU KHÍ
 
-Điều 1513 Hợp đồng dầu khí được ký kết dưới các hình thức hợp đồng chia sản phẩm, hợp đồng liên doanh hoặc các hình thức khác.
+##### Điều 15
+
+_18/VBHN-VPQH · Chương III_
+
+Hợp đồng dầu khí được ký kết dưới các hình thức hợp đồng chia sản phẩm, hợp đồng liên doanh hoặc các hình thức khác.
 
 Hợp đồng dầu khí phải tuân thủ Hợp đồng mẫu do Chính phủ Việt Nam ban hành, trong đó có những nội dung chính sau đây:
 
@@ -199,8 +293,6 @@ quyền của Tập đoàn dầu khí Việt Nam14 được tham gia vốn đầ
 
 Cụm từ “Tổng Công ty dầu khí Việt Nam” được thay thế bởi cụm từ “Tập đoàn dầu khí Việt Nam” theo quy định tại khoản 19 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 10. Cam kết đào tạo và ưu tiên sử dụng lao động, dịch vụ Việt Nam.
 
 11. Trách nhiệm bảo vệ môi trường và bảo đảm an toàn trong khi tiến hành hoạt động dầu khí.
@@ -213,11 +305,19 @@ Các bên ký kết hợp đồng dầu khí có thể thỏa thuận cử một
 
 Trong trường hợp được Thủ tướng Chính phủ chấp thuận, các bên ký kết hợp đồng dầu khí có thể thỏa thuận không áp dụng Hợp đồng mẫu nhưng hợp đồng ký kết vẫn phải bao gồm các nội dung chính theo quy định tại Điều này.
 
-Điều 1615 Tổ chức, cá nhân muốn ký kết hợp đồng dầu khí phải thông qua đấu thầu theo quy định riêng về đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí do Chính phủ Việt Nam ban hành.
+##### Điều 16
+
+_18/VBHN-VPQH · Chương III_
+
+Tổ chức, cá nhân muốn ký kết hợp đồng dầu khí phải thông qua đấu thầu theo quy định riêng về đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí do Chính phủ Việt Nam ban hành.
 
 Trong trường hợp đặc biệt, Thủ tướng Chính phủ có thể chỉ định thầu để chọn đối tác ký kết hợp đồng dầu khí.
 
-Điều 1716 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
+##### Điều 17
+
+_18/VBHN-VPQH · Chương III_
+
+Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
 
 Điều này được sửa đổi, bổ sung lần thứ nhất theo quy định tại khoản 5 Điều 1 của
 
@@ -229,7 +329,7 @@ Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật
 
 Thời hạn hợp đồng dầu khí có thể được kéo dài thêm, nhưng không quá năm năm (5 năm) và thời hạn của giai đoạn tìm kiếm thăm dò có thể được kéo dài thêm, nhưng không quá hai năm (2 năm).
 
-Nếu phát hiện khí có khả năng thương mại nhưng chưa có thị trường tiêu thụ và chưa có các điều kiện về đường ống, phương tiện xử lý thích hợp, Nhà thầu được giữ lại CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+Nếu phát hiện khí có khả năng thương mại nhưng chưa có thị trường tiêu thụ và chưa có các điều kiện về đường ống, phương tiện xử lý thích hợp, Nhà thầu được giữ lại
 
 1. Thời hạn hợp đồng dầu khí không quá hai mươi lăm năm, trong đó giai đoạn tìm kiếm thăm dò không quá năm năm.
 
@@ -251,7 +351,7 @@ Thời hạn kéo dài thêm giai đoạn tìm kiếm thăm dò, thời hạn gi
 
 Hợp đồng dầu khí có thể kết thúc trước thời hạn với điều kiện Nhà thầu phải hoàn thành các nghĩa vụ đã cam kết và được các bên ký kết hợp đồng thỏa thuận.” Điều này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 9 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 hiện một số quyền và nghĩa vụ trong hợp đồng dầu khí. Thời hạn tạm dừng do nguyên nhân bất khả kháng được kéo dài cho tới khi sự kiện bất khả kháng chấm dứt. Thời hạn tạm dừng trong trường hợp đặc biệt khác do Thủ tướng Chính phủ quyết định, nhưng không quá ba năm.
+hiện một số quyền và nghĩa vụ trong hợp đồng dầu khí. Thời hạn tạm dừng do nguyên nhân bất khả kháng được kéo dài cho tới khi sự kiện bất khả kháng chấm dứt. Thời hạn tạm dừng trong trường hợp đặc biệt khác do Thủ tướng Chính phủ quyết định, nhưng không quá ba năm.
 
 5. Thời hạn kéo dài thêm giai đoạn tìm kiếm thăm dò, thời hạn giữ lại diện tích phát hiện khí đã được tuyên bố phát hiện thương mại và thời hạn tạm dừng việc thực hiện một số quyền và nghĩa vụ trong hợp đồng dầu khí trong trường hợp bất khả kháng hoặc trong trường hợp đặc biệt khác không tính vào thời hạn hợp đồng dầu khí.
 
@@ -259,15 +359,25 @@ CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 hiện một số quyền và nghĩa v�
 
 7. Chính phủ quy định điều kiện tạm dừng việc thực hiện một số quyền và nghĩa vụ của hợp đồng dầu khí trong trường hợp đặc biệt; điều kiện và thủ tục kéo dài thời hạn tìm kiếm thăm dò hoặc kéo dài thời hạn hợp đồng dầu khí.
 
-Điều 1817 Diện tích tìm kiếm thăm dò đối với một hợp đồng dầu khí không quá hai lô.
+##### Điều 18. Diện tích tìm kiếm thăm dò đối với một hợp đồng dầu khí không quá hai lô.
+
+_18/VBHN-VPQH · Chương III_
 
 Trong trường hợp đặc biệt, Chính phủ Việt Nam có thể cho phép diện tích tìm kiếm thăm dò đối với một hợp đồng dầu khí trên hai lô.
 
-Điều 1918 Nhà thầu phải hoàn trả diện tích tìm kiếm thăm dò theo quy định của Chính phủ Việt Nam.
+##### Điều 19
+
+_18/VBHN-VPQH · Chương III_
+
+Nhà thầu phải hoàn trả diện tích tìm kiếm thăm dò theo quy định của Chính phủ Việt Nam.
 
 Diện tích đang thực hiện thỏa thuận tạm dừng theo quy định tại Điều 17 của Luật này không phải hoàn trả trong thời hạn tạm dừng.
 
-Điều 20 Nhà thầu và Tập đoàn dầu khí Việt Nam19 phải thỏa thuận trong hợp đồng dầu khí tiến độ công việc và cam kết đầu tư tài chính tối thiểu trong gian đoạn tìm kiếm thăm dò.
+##### Điều 20
+
+_18/VBHN-VPQH · Chương III_
+
+Nhà thầu và Tập đoàn dầu khí Việt Nam19 phải thỏa thuận trong hợp đồng dầu khí tiến độ công việc và cam kết đầu tư tài chính tối thiểu trong gian đoạn tìm kiếm thăm dò.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
 
@@ -275,21 +385,29 @@ Diện tích đang thực hiện thỏa thuận tạm dừng theo quy định t�
 
 Cụm từ “Tổng Công ty dầu khí Việt Nam” được thay thế bởi cụm từ “Tập đoàn dầu khí Việt Nam” theo quy định tại khoản 19 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 21. Ngay sau khi phát hiện thấy dầu khí, Nhà thầu và Tập đoàn dầu khí Việt
 
-Điều 21 Ngay sau khi phát hiện thấy dầu khí, Nhà thầu và Tập đoàn dầu khí Việt
+_18/VBHN-VPQH · Chương III_
 
 Nam20 phải báo cáo và cung cấp mọi thông tin cần thiết về việc phát hiện thấy dầu khí cho cơ quan quản lý Nhà nước có thẩm quyền.
 
 Nếu xét thấy dầu khí đã phát hiện có giá trị thương mại, Nhà thầu phải tiến hành ngay chương trình thẩm lượng, lập báo cáo trữ lượng, sơ đồ phát triển mỏ và khai thác trình cơ quan quản lý Nhà nước có thẩm quyền phê duyệt.
 
-Điều 22 Ngôn ngữ của hợp đồng dầu khí ký kết với tổ chức, cá nhân nước ngoài và các văn bản kèm theo hợp đồng phải là tiếng Việt và một thứ tiếng nước ngoài thông dụng do Tập đoàn dầu khí Việt Nam21 và tổ chức, cá nhân nước ngoài thỏa thuận.
+##### Điều 22
+
+_18/VBHN-VPQH · Chương III_
+
+Ngôn ngữ của hợp đồng dầu khí ký kết với tổ chức, cá nhân nước ngoài và các văn bản kèm theo hợp đồng phải là tiếng Việt và một thứ tiếng nước ngoài thông dụng do Tập đoàn dầu khí Việt Nam21 và tổ chức, cá nhân nước ngoài thỏa thuận.
 
 Bản bằng tiếng Việt và bản bằng tiếng nước ngoài đều có giá trị như nhau.
 
-Điều 2322 Hợp đồng dầu khí phải được Thủ tướng Chính phủ phê duyệt và có hiệu lực theo quy định tại Giấy chứng nhận đầu tư.
+##### Điều 23
 
-##### Điều 2423
+_18/VBHN-VPQH · Chương III_
+
+Hợp đồng dầu khí phải được Thủ tướng Chính phủ phê duyệt và có hiệu lực theo quy định tại Giấy chứng nhận đầu tư.
+
+##### Điều 24
 
 _18/VBHN-VPQH · Chương III_
 
@@ -309,13 +427,13 @@ Cụm từ “Tổng Công ty dầu khí Việt Nam” được thay thế bởi
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 2. Tập đoàn dầu khí Việt Nam được quyền ưu tiên mua lại một phần hoặc toàn bộ hợp đồng dầu khí được chuyển nhượng.
 
 3. Bên chuyển nhượng có nghĩa vụ nộp thuế, lệ phí theo quy định của pháp luật về thuế, phí và lệ phí.
 
-Điều 25 Tập đoàn dầu khí Việt Nam24 được quyền tham gia vốn vào hợp đồng dầu khí.
+##### Điều 25. Tập đoàn dầu khí Việt Nam24 được quyền tham gia vốn vào hợp đồng dầu khí.
+
+_18/VBHN-VPQH · Chương III_
 
 Tỷ lệ, thời gian tham gia vốn, việc hoàn lại chi phí cho Nhà thầu và thỏa thuận về điều hành được quy định trong hợp đồng dầu khí phù hợp với thông lệ trong công nghiệp dầu khí quốc tế.
 
@@ -323,13 +441,21 @@ Tỷ lệ, thời gian tham gia vốn, việc hoàn lại chi phí cho Nhà th�
 
 Các bên tham gia hợp đồng dầu khí có thể thỏa thuận mức thu hồi chi phí tìm kiếm thăm dò, phát triển mỏ và khai thác dầu khí tới bảy mươi phần trăm sản lượng dầu khí khai thác được hàng năm đối với các dự án khuyến khích đầu tư dầu khí và tới năm mươi phần trăm đối với các dự án khác cho tới khi thu hồi xong.
 
-Điều 2626 Nhà thầu được quyền ký kết hợp đồng về dịch vụ dầu khí, nhưng phải ưu tiên ký kết hợp đồng đó với tổ chức, cá nhân Việt Nam.
+##### Điều 26
+
+_18/VBHN-VPQH · Chương III_
+
+Nhà thầu được quyền ký kết hợp đồng về dịch vụ dầu khí, nhưng phải ưu tiên ký kết hợp đồng đó với tổ chức, cá nhân Việt Nam.
 
 Việc đấu thầu và ký kết hợp đồng cung cấp dịch vụ dầu khí liên quan trực tiếp đến hoạt động tìm kiếm thăm dò, phát triển mỏ và khai thác dầu khí được thực hiện theo quy định riêng do Chính phủ ban hành.
 
 Việt Nam tự đảm nhiệm dịch vụ bay hoặc ký kết hợp đồng liên doanh với nước ngoài để thực hiện các dịch vụ bay phục vụ hoạt động dầu khí.
 
-Điều 2727 Các tranh chấp phát sinh từ hợp đồng dầu khí trước hết phải được giải quyết thông qua thương lượng và hòa giải.
+##### Điều 27
+
+_18/VBHN-VPQH · Chương III_
+
+Các tranh chấp phát sinh từ hợp đồng dầu khí trước hết phải được giải quyết thông qua thương lượng và hòa giải.
 
 Cụm từ “Tổng Công ty dầu khí Việt Nam” được thay thế bởi cụm từ “Tập đoàn dầu khí Việt Nam” theo quy định tại khoản 19 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
@@ -339,11 +465,13 @@ Cụm từ “Tổng Công ty dầu khí Việt Nam” được thay thế bởi
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 Trong trường hợp thương lượng, hòa giải không đạt kết quả, nếu các bên tranh chấp là tổ chức, cá nhân Việt Nam, thì vụ tranh chấp được giải quyết tại trọng tài hoặc Tòa án Việt Nam theo quy định của pháp luật Việt Nam; nếu một trong các bên tranh chấp là tổ chức, cá nhân nước ngoài, thì vụ tranh chấp được giải quyết theo phương thức được ghi trong hợp đồng dầu khí; nếu các bên thỏa thuận giải quyết tranh chấp tại trọng tài quốc tế, trọng tài của nước thứ ba hoặc trọng tài do các bên thỏa thuận lựa chọn, thì vụ tranh chấp được tiến hành theo các thủ tục tố tụng của các trọng tài này.
+Trong trường hợp thương lượng, hòa giải không đạt kết quả, nếu các bên tranh chấp là tổ chức, cá nhân Việt Nam, thì vụ tranh chấp được giải quyết tại trọng tài hoặc Tòa án Việt Nam theo quy định của pháp luật Việt Nam; nếu một trong các bên tranh chấp là tổ chức, cá nhân nước ngoài, thì vụ tranh chấp được giải quyết theo phương thức được ghi trong hợp đồng dầu khí; nếu các bên thỏa thuận giải quyết tranh chấp tại trọng tài quốc tế, trọng tài của nước thứ ba hoặc trọng tài do các bên thỏa thuận lựa chọn, thì vụ tranh chấp được tiến hành theo các thủ tục tố tụng của các trọng tài này.
 
 ### Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA NHÀ THẦU
 
-Điều 2828
+##### Điều 28
+
+_18/VBHN-VPQH · Chương IV_
 
 1. Nhà thầu có các quyền sau đây:
 
@@ -365,7 +493,7 @@ e) Được quyền sở hữu phần dầu khí của mình sau khi hoàn thàn
 
 “đ) Được miễn thuế nhập khẩu, thuế xuất khẩu theo quy định tại Điều 34 của Luật này;” Điểm này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 13 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 g)30 Được xuất khẩu phần dầu khí của mình theo thỏa thuận trong hợp đồng dầu khí mà không cần xin giấy phép xuất khẩu, trừ trường hợp quy định tại khoản 9
+g)30 Được xuất khẩu phần dầu khí của mình theo thỏa thuận trong hợp đồng dầu khí mà không cần xin giấy phép xuất khẩu, trừ trường hợp quy định tại khoản 9
 
 Điều 30 của Luật này;
 
@@ -375,7 +503,9 @@ h) Được thu hồi vốn đầu tư theo thỏa thuận trong hợp đồng d
 
 3. Nhà thầu là tổ chức, cá nhân nước ngoài được phép mua ngoại tệ tại ngân hàng thương mại để đáp ứng cho các giao dịch vãng lai và các giao dịch được phép khác theo các quy định của pháp luật về quản lý ngoại hối; được bảo đảm cân đối ngoại tệ đối với các dự án quan trọng.
 
-Điều 2931 Nhà thầu phụ được hưởng các quyền quy định tại các điểm a, c và đ khoản 1
+##### Điều 29. Nhà thầu phụ được hưởng các quyền quy định tại các điểm a, c và đ khoản 1
+
+_18/VBHN-VPQH · Chương IV_
 
 Điều 28 của Luật này.
 
@@ -395,9 +525,9 @@ Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật
 
 Nhà thầu phụ là tổ chức, cá nhân nước ngoài được chuyển phần thu hồi chi phí và lợi nhuận thu được trong quá trình hoạt động dịch vụ dầu khí ra nước ngoài.” Điều này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 15 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+##### Điều 30. Nhà thầu có các nghĩa vụ sau đây:
 
-Điều 3032 Nhà thầu có các nghĩa vụ sau đây:
+_18/VBHN-VPQH · Chương IV_
 
 1. Tuân thủ pháp luật Việt Nam.
 
@@ -421,7 +551,11 @@ a) Khí thiên nhiên thuộc sở hữu của mình trên cơ sở thỏa thu�
 
 b) Phần dầu thô thuộc sở hữu của mình theo giá cạnh tranh quốc tế.
 
-Điều 31 Nhà thầu phụ có các nghĩa vụ quy định tại các điểm 1, 2, 3, 4, 5 và 7 Điều 30 của Luật này.
+##### Điều 31
+
+_18/VBHN-VPQH · Chương IV_
+
+Nhà thầu phụ có các nghĩa vụ quy định tại các điểm 1, 2, 3, 4, 5 và 7 Điều 30 của Luật này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 19/2000/QH10 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000.
 
@@ -431,11 +565,11 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 “9. Bán tại thị trường Việt Nam một phần dầu thô thuộc quyền sở hữu của mình theo giá cạnh tranh quốc tế khi Chính phủ Việt Nam yêu cầu và bán khí thiên nhiên trên cơ sở thỏa thuận tại các dự án phát triển, khai thác khí.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 16 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 ### Chương V. THUẾ VÀ LỆ PHÍ
 
-Điều 3235
+##### Điều 32
+
+_18/VBHN-VPQH · Chương V_
 
 1. Tổ chức, cá nhân tiến hành các hoạt động dầu khí, người nước ngoài, người
 
@@ -466,8 +600,6 @@ Tổ chức, cá nhân tiến hành tìm kiếm thăm dò và khai thác dầu k
 Tổ chức, cá nhân tiến hành tìm kiếm thăm dò và khai thác dầu khí có thể được miễn thuế thu nhập doanh nghiệp trong thời gian tối đa là hai năm (2 năm) và được giảm năm mươi phần trăm (50%) thuế thu nhập doanh nghiệp trong thời gian tối đa là hai năm (2 năm) tiếp theo. Việc miễn hoặc giảm thuế thu nhập doanh nghiệp do Chính phủ Việt Nam quy định.
 
 Lợi nhuận tái đầu tư không thuộc đối tượng hoàn thuế thu nhập doanh nghiệp.” Điều này được bãi bỏ theo quy định tại khoản 20 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
-
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
 
 Điều 3437(được bãi bỏ)
 
@@ -505,7 +637,7 @@ Tổ chức, cá nhân nước ngoài tiến hành hoạt động dầu khí ph�
 
 Điều này được bãi bỏ theo quy định tại khoản 20 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014 Theo thỏa thuận trong hợp đồng dầu khí, thuế tài nguyên và các khoản thuế mà Nhà thầu hoặc Xí nghiệp liên doanh dầu khí phải nộp có thể được tính gộp vào phần chia sản phẩm của Tổng công ty dầu khí Việt Nam, với điều kiện Tổng công ty dầu khí Việt Nam cam kết nộp thuế tài nguyên và các khoản thuế đó thay cho Nhà thầu hoặc Xí nghiệp liên doanh dầu khí.
+Theo thỏa thuận trong hợp đồng dầu khí, thuế tài nguyên và các khoản thuế mà Nhà thầu hoặc Xí nghiệp liên doanh dầu khí phải nộp có thể được tính gộp vào phần chia sản phẩm của Tổng công ty dầu khí Việt Nam, với điều kiện Tổng công ty dầu khí Việt Nam cam kết nộp thuế tài nguyên và các khoản thuế đó thay cho Nhà thầu hoặc Xí nghiệp liên doanh dầu khí.
 
 ### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG DẦU KHÍ
 
@@ -531,8 +663,6 @@ g) Quản lý việc đào tạo, bồi dưỡng, phát triển nguồn nhân l�
 
 Điều này được sửa đổi, bổ sung tại khoản 18 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
 h) Thực hiện hợp tác quốc tế trong lĩnh vực dầu khí;
 
 i) Tuyên truyền, phổ biến giáo dục pháp luật về dầu khí;
@@ -549,9 +679,9 @@ l) Thực hiện các nhiệm vụ khác về quản lý nhà nước đối v�
 
 ### Chương VII. THANH TRA CÁC HOẠT ĐỘNG DẦU KHÍ
 
-Điều 40 Thanh tra các hoạt động dầu khí là thanh tra chuyên ngành nhằm bảo đảm việc chấp hành các quy định của Luật này, các quy chế, quy trình, quy phạm kỹ thuật, bảo vệ tài nguyên dầu khí, bảo vệ môi trường, an toàn kỹ thuật và việc thực hiện các nghĩa vụ đối với Nhà nước Việt Nam của tổ chức, cá nhân tiến hành các hoạt động dầu khí.
+Điều 40. Thanh tra các hoạt động dầu khí là thanh tra chuyên ngành nhằm bảo đảm việc chấp hành các quy định của Luật này, các quy chế, quy trình, quy phạm kỹ thuật, bảo vệ tài nguyên dầu khí, bảo vệ môi trường, an toàn kỹ thuật và việc thực hiện các nghĩa vụ đối với Nhà nước Việt Nam của tổ chức, cá nhân tiến hành các hoạt động dầu khí.
 
-Điều 41 Cơ quan quản lý Nhà nước về dầu khí tổ chức thực hiện chức năng thanh tra các hoạt động dầu khí.
+Điều 41. Cơ quan quản lý Nhà nước về dầu khí tổ chức thực hiện chức năng thanh tra các hoạt động dầu khí.
 
 Khi tiến hành thanh tra các hoạt động dầu khí, đoàn thanh tra có quyền:
 
@@ -565,23 +695,21 @@ Khi tiến hành thanh tra các hoạt động dầu khí, đoàn thanh tra có 
 
 Điều này được bãi bỏ theo quy định tại khoản 20 Điều 1 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009.
 
-CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
-
-Điều 42 Tổ chức, cá nhân tiến hành các hoạt động dầu khí phải tạo điều kiện thuận lợi cho đoàn thanh tra thi hành nhiệm vụ và phải chấp hành nghiêm chỉnh mọi quyết định của đoàn thanh tra.
+Điều 42. Tổ chức, cá nhân tiến hành các hoạt động dầu khí phải tạo điều kiện thuận lợi cho đoàn thanh tra thi hành nhiệm vụ và phải chấp hành nghiêm chỉnh mọi quyết định của đoàn thanh tra.
 
 Tổ chức, cá nhân được quyền khiếu nại quyết định của đoàn thanh tra theo quy định của pháp luật Việt Nam.
 
 ### Chương VIII. XỬ LÝ VI PHẠM
 
-Điều 43 Tổ chức, cá nhân vi phạm các quy định của Luật này thì tùy theo mức độ vi phạm mà bị cảnh cáo, phạt tiền, tịch thu phương tiện hoặc bị áp dụng các hình thức, biện pháp xử phạt hành chính khác.
+Điều 43. Tổ chức, cá nhân vi phạm các quy định của Luật này thì tùy theo mức độ vi phạm mà bị cảnh cáo, phạt tiền, tịch thu phương tiện hoặc bị áp dụng các hình thức, biện pháp xử phạt hành chính khác.
 
 Cá nhân vi phạm có hành vi cấu thành tội phạm thì bị truy cứu trách nhiệm hình sự theo quy định của pháp luật Việt Nam.
 
-Điều 44 Tổ chức, cá nhân tiến hành các hoạt động dầu khí gây thiệt hại đối với tài nguyên dầu khí, tài nguyên thiên nhiên khác, môi trường hoặc tài sản của Nhà nước, của tổ chức, cá nhân, thì phải bồi thường thiệt hại theo quy định của pháp luật Việt Nam.
+Điều 44. Tổ chức, cá nhân tiến hành các hoạt động dầu khí gây thiệt hại đối với tài nguyên dầu khí, tài nguyên thiên nhiên khác, môi trường hoặc tài sản của Nhà nước, của tổ chức, cá nhân, thì phải bồi thường thiệt hại theo quy định của pháp luật Việt Nam.
 
-Điều 45 Tổ chức, cá nhân cản trở bất hợp pháp các hoạt động dầu khí bị xử lý vi phạm theo quy định của pháp luật Việt Nam.
+Điều 45. Tổ chức, cá nhân cản trở bất hợp pháp các hoạt động dầu khí bị xử lý vi phạm theo quy định của pháp luật Việt Nam.
 
-Điều 46 Tổ chức, cá nhân được quyền khiếu nại các quyết định xử lý vi phạm theo quy định của pháp luật Việt Nam.
+Điều 46. Tổ chức, cá nhân được quyền khiếu nại các quyết định xử lý vi phạm theo quy định của pháp luật Việt Nam.
 
 ### Chương IX. ĐIỀU KHOẢN THI HÀNH43
 
@@ -591,27 +719,27 @@ Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 7 năm 2000 quy đ
 
 “Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2000.
 
-Điều 3 Chính phủ sửa đổi, bổ sung các văn bản quy định chi tiết thi hành Luật dầu khí cho phù hợp với Luật này.”
+Điều 3. Chính phủ sửa đổi, bổ sung các văn bản quy định chi tiết thi hành Luật dầu khí cho phù hợp với Luật này.”
 
 Điều 2 của Luật số 10/2008/QH12 sửa đổi, bổ sung một số điều của Luật dầu khí, có hiệu lực kể từ ngày 01 tháng 01 năm 2009 quy định như sau:
 
-“Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009.” CÔNG BÁO/Số 31 + 32/Ngày 06-01-2014
+“Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009.”
 
-Điều 47 Luật này và các quy định khác của pháp luật Việt Nam cũng được áp dụng:
+Điều 47. Luật này và các quy định khác của pháp luật Việt Nam cũng được áp dụng:
 
 1. Trên các công trình, phương tiện, thiết bị phục vụ cho các hoạt động dầu khí trong vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
 2. Trên các công trình, phương tiện, thiết bị của tổ chức, cá nhân Việt Nam phục vụ cho các hoạt động dầu khí trên cơ sở hợp tác với nước ngoài tại các vùng không thuộc quyền tài phán của nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
-Điều 48 Chính phủ Việt Nam bảo đảm các quyền lợi về kinh tế của các bên đã ký kết các Hiệp định, hợp đồng dầu khí và đã được Chính phủ Việt Nam chuẩn y trước ngày Luật này có hiệu lực.
+Điều 48. Chính phủ Việt Nam bảo đảm các quyền lợi về kinh tế của các bên đã ký kết các Hiệp định, hợp đồng dầu khí và đã được Chính phủ Việt Nam chuẩn y trước ngày Luật này có hiệu lực.
 
-Điều 4944 Trong trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác với quy định của Luật này, thì áp dụng quy định của điều ước quốc tế đó.
+Điều 4944. Trong trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác với quy định của Luật này, thì áp dụng quy định của điều ước quốc tế đó.
 
-Điều 50 Những quy định trước đây trái với Luật này đều bãi bỏ.
+Điều 50. Những quy định trước đây trái với Luật này đều bãi bỏ.
 
 Chính phủ Việt Nam quy định chi tiết thi hành Luật này.
 
-Điều 51 Luật này có hiệu lực từ ngày 01 tháng 9 năm 1993./.
+Điều 51. Luật này có hiệu lực từ ngày 01 tháng 9 năm 1993./.
 
 VĂN PHÒNG QUỐC HỘI
 
@@ -626,8 +754,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -62,8 +62,6 @@ fetched_at: 2026-12-13T05:36:56.926476409+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:52:27 +07:00 CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ TƯ PHÁP - BỘ CÔNG AN - BỘ QUỐC PHÒNG BỘ TÀI CHÍNH - VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO TÒA ÁN NHÂN DÂN TỐI CAO BỘ TƯ PHÁP - BỘ CÔNG AN BỘ QUỐC PHÒNG - BỘ TÀI CHÍNH VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO TÒA ÁN NHÂN DÂN TỐI CAO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -92,8 +90,6 @@ Thông tư liên tịch này áp dụng đối với các tổ chức và cá nh
 
 1. Cơ quan điều tra, Viện kiểm sát, Tòa án; Thủ trưởng, Phó Thủ trưởng cơ quan điều tra, Điều tra viên; Viện trưởng, Phó Viện trưởng Viện kiểm sát, Kiểm sát viên; Chánh án, Phó Chánh án, Thẩm phán, Thư ký Tòa án.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 2. Trại tạm giam, Nhà tạm giữ; Giám thị, Phó Giám thị Trại tạm giam, Quản giáo;
 
 Trưởng Nhà tạm giữ, Phó trưởng Nhà tạm giữ.
@@ -121,8 +117,6 @@ _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương II_
 4. Thông báo danh sách Trợ giúp viên pháp lý, Luật sư cộng tác viên của Trung tâm, Chi nhánh cho cơ quan tiến hành tố tụng, Trại tạm giam, Nhà tạm giữ.
 
 5. Thông tin đầy đủ các quy định của pháp luật về trợ giúp pháp lý trong trường hợp có sửa đổi, bổ sung, thay thế cho cơ quan tiến hành tố tụng, Trại tạm giam, Nhà tạm giữ.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 6. Nghiệm thu hồ sơ vụ việc trợ giúp pháp lý và chi trả bồi dưỡng cho Luật sư cộng tác viên, phụ cấp cho Trợ giúp viên pháp lý thực hiện vụ việc trợ giúp pháp lý trong hoạt động tố tụng theo quy định của pháp luật; giải quyết khiếu nại của Trợ giúp viên pháp lý, Luật sư cộng tác viên theo thẩm quyền.
 
@@ -158,8 +152,6 @@ d) Đã tham gia vụ án đó với tư cách là người làm chứng, ngư�
 
 3. Trong lĩnh vực tố tụng dân sự, người thực hiện trợ giúp pháp lý phải từ chối tham gia tố tụng trong các trường hợp:
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 a) Đồng thời là đương sự, người đại diện, người thân thích của đương sự;
 
 b) Thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều này.
@@ -192,8 +184,6 @@ Người thực hiện trợ giúp pháp lý tham gia tố tụng bị thay th�
 
 Trong thời hạn không quá 02 ngày làm việc, kể từ ngày nhận được văn bản từ chối cấp giấy chứng nhận tham gia tố tụng, tổ chức thực hiện trợ giúp pháp lý có trách nhiệm cử người thực hiện trợ giúp pháp lý thay thế. Trường hợp không đồng ý với việc từ chối của cơ quan tiến hành tố tụng thì tổ chức thực hiện trợ giúp pháp lý, người thực hiện trợ giúp pháp lý có quyền khiếu nại theo quy định của pháp luật tố tụng nhưng vẫn phải cử người thay thế.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 2. Cơ quan tiến hành tố tụng thu hồi giấy chứng nhận tham gia tố tụng theo
 
 Điều 13 Thông tư liên tịch này.
@@ -218,8 +208,6 @@ _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương III_
 
 5. Đối với việc xét xử, Tòa án thông báo lịch xét xử bằng văn bản cho tổ chức thực hiện trợ giúp pháp lý và người thực hiện trợ giúp pháp lý đã được cấp giấy chứng nhận tham gia tố tụng ít nhất 10 ngày trước ngày xét xử. Đối với vụ án xét xử theo thủ tục rút gọn, Tòa án thông báo lịch xét xử bằng văn bản cho tổ chức thực hiện trợ giúp pháp lý và người thực hiện trợ giúp pháp lý đã được cấp giấy chứng nhận tham gia tố tụng ít nhất 7 ngày trước ngày xét xử. Tòa án ghi rõ trong bản án, quyết định tên và chức danh của người thực hiện trợ giúp pháp lý do tổ chức thực hiện trợ giúp pháp lý cử tham gia tố tụng và ghi rõ ý kiến hoặc quan điểm của họ khi bào chữa, đại diện, bảo vệ quyền lợi của người được trợ giúp pháp lý.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 6. Bảo đảm cho người thực hiện trợ giúp pháp lý khi tham gia tố tụng theo
 
 Điều 29 Luật Trợ giúp pháp lý thực hiện đầy đủ các quyền và nghĩa vụ của người bào chữa, người bảo vệ quyền lợi của đương sự trong vụ án hình sự;
@@ -239,8 +227,6 @@ b) Trong lĩnh vực tố tụng dân sự, tố tụng hành chính, Tòa án g
 _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương III_
 
 1. Thực hiện các hoạt động theo quy định tại khoản 2 và khoản 3 Điều 7 Thông tư liên tịch này.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Niêm yết Tờ thông tin về trợ giúp pháp lý trong Buồng tạm giam, tạm giữ và nơi sinh hoạt chung của người bị tạm giam, tạm giữ.
 
@@ -264,8 +250,6 @@ b) Tạo điều kiện thuận lợi cho người thực hiện trợ giúp ph�
 
 c) Xác nhận về thời gian người thực hiện trợ giúp pháp lý tiếp xúc với người bị tạm giữ, tạm giam.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 ### Chương IV. CẤP, TỪ CHỐI, THU HỒI VÀ HIỆU LỰC CỦA GIẤY CHỨNG NHẬN THAM GIA TỐ TỤNG
 
 ##### Điều 10. Cấp giấy chứng nhận tham gia tố tụng
@@ -286,8 +270,6 @@ b) Khi đề nghị cấp Giấy chứng nhận tham gia tố tụng, luật sư
 
 - Thẻ luật sư;
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 - Giấy yêu cầu luật sư của người bị tạm giữ, bị can, bị cáo hoặc của người khác hoặc văn bản cử luật sư của tổ chức tham gia trợ giúp pháp lý nơi luật sư đó hành nghề.
 
 Trong thời hạn 03 ngày làm việc hoặc 24 giờ đối với trường hợp tạm giữ, kể từ khi nhận đủ giấy tờ hợp lệ, cơ quan tiến hành tố tụng cấp giấy chứng nhận tham gia tố tụng cho luật sư; trong trường hợp từ chối phải thông báo bằng văn bản và nêu rõ lý do.
@@ -306,7 +288,7 @@ d) Luật sư cộng tác viên, Luật sư tham gia tố tụng với tư cách
 
 a) Trợ giúp viên pháp lý, Luật sư cộng tác viên được Trung tâm, Chi nhánh cử tham gia tố tụng có trách nhiệm trực tiếp đến cơ quan tiến hành tố tụng để nhận giấy chứng nhận tham gia tố tụng. Khi đến nhận, Trợ giúp viên pháp lý, Luật sư cộng tác viên phải xuất trình: Thẻ Trợ giúp viên pháp lý đối với Trợ giúp viên pháp lý; Thẻ cộng tác viên trợ giúp pháp lý và Thẻ luật sư đối với Luật sư cộng tác viên;
 
-Nếu Trợ giúp viên pháp lý, Luật sư cộng tác viên vì lý do khách quan không trực tiếp đến cơ quan tiến hành tố tụng để nhận giấy chứng nhận tham gia tố tụng CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 thì họ phải gửi bổ sung bản sao có chứng thực Thẻ Trợ giúp viên pháp lý, Thẻ cộng tác viên và Thẻ luật sư đến cơ quan tiến hành tố tụng;
+Nếu Trợ giúp viên pháp lý, Luật sư cộng tác viên vì lý do khách quan không trực tiếp đến cơ quan tiến hành tố tụng để nhận giấy chứng nhận tham gia tố tụng thì họ phải gửi bổ sung bản sao có chứng thực Thẻ Trợ giúp viên pháp lý, Thẻ cộng tác viên và Thẻ luật sư đến cơ quan tiến hành tố tụng;
 
 Trường hợp Trợ giúp viên pháp lý, Luật sư cộng tác viên không đến trực tiếp cơ quan tiến hành tố tụng theo quy định tại đoạn 2 điểm a khoản 1 và đoạn 2 điểm a khoản 3 Điều này thì cơ quan tiến hành tố tụng có trách nhiệm gửi giấy chứng nhận tham gia tố tụng cho họ bằng thư bảo đảm hoặc chuyển phát nhanh.
 
@@ -327,8 +309,6 @@ Trong trường hợp phục hồi điều tra vụ án, tách, nhập vụ án 
 Trường hợp tách, nhập vụ án thì người thực hiện trợ giúp pháp lý tiếp tục tham gia tố tụng cho đến khi kết thúc vụ án. Trường hợp vụ án xét xử lại thì phải cấp lại giấy chứng nhận tham gia tố tụng theo thủ tục quy định tại Điều 10 Thông tư liên tịch này.
 
 3. Trường hợp người thực hiện trợ giúp pháp lý bị thay thế theo quy định của pháp luật tố tụng và pháp luật trợ giúp pháp lý thì việc cấp giấy chứng nhận tham gia tố tụng cho người thay thế được thực hiện theo quy định tại Điều 10 Thông tư liên tịch này.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 ##### Điều 12. Từ chối cấp giấy chứng nhận tham gia tố tụng
 
@@ -364,8 +344,6 @@ c) Thuộc trường hợp quy định tại điểm b, điểm d và điểm đ
 
 d) Luật sư bị thu hồi giấy chứng nhận tham gia tố tụng khi tổ chức tham gia trợ giúp pháp lý chấm dứt tham gia trợ giúp pháp lý theo quy định tại Điều 19 Luật Trợ giúp pháp lý.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 3. Cơ quan tiến hành tố tụng đã cấp giấy chứng nhận tham gia tố tụng cho người thực hiện trợ giúp pháp lý có quyền thu hồi giấy chứng nhận tham gia tố tụng đó. Văn bản thu hồi được gửi cho người bị thu hồi giấy chứng nhận tham gia tố tụng và tổ chức thực hiện trợ giúp pháp lý.
 
 4. Nếu cơ quan tiến hành tố tụng ở giai đoạn sau phát hiện người thực hiện trợ giúp pháp lý đã được cấp giấy chứng nhận tham gia tố tụng ở giai đoạn trước đó không đủ điều kiện tham gia tố tụng thì thu hồi giấy chứng nhận tham gia tố tụng và thông báo cho cơ quan tiến hành tố tụng đã cấp giấy chứng nhận tham gia tố tụng, tổ chức thực hiện trợ giúp pháp lý, người được trợ giúp pháp lý.
@@ -383,8 +361,6 @@ Việc bảo lưu kết quả tham gia tố tụng trong vụ án hình sự c�
 _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương V_
 
 1. Thành lập Hội đồng phối hợp liên ngành về trợ giúp pháp lý trong hoạt động tố tụng ở Trung ương (sau đây viết tắt là Hội đồng phối hợp liên ngành Trung ương) để giúp Bộ trưởng Bộ Tư pháp, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Quốc phòng, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao thống nhất chỉ đạo công tác phối hợp thực hiện trợ giúp pháp lý trong hoạt động tố tụng.
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
 
 2. Bộ trưởng Bộ Tư pháp quyết định thành lập Hội đồng phối hợp liên ngành Trung ương sau khi có ý kiến thống nhất về nhân sự của liên ngành ở Trung ương.
 
@@ -406,8 +382,6 @@ _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương V_
 
 1. Thành lập Hội đồng phối hợp liên ngành về trợ giúp pháp lý trong hoạt động tố tụng ở tỉnh, thành phố trực thuộc Trung ương (sau đây gọi tắt là Hội đồng phối hợp liên ngành địa phương) để giúp Giám đốc Sở Tư pháp, Giám đốc Công an, Giám đốc Sở Tài chính, Viện trưởng Viện kiểm sát nhân dân cấp tỉnh, Chánh án Tòa án nhân dân cấp tỉnh và Tư lệnh Quân khu nơi đặt trụ sở hoặc Bộ chỉ huy quân sự cấp tỉnh (đối với nơi không có Bộ Tư lệnh quân khu) thống nhất chỉ đạo công tác phối hợp thực hiện trợ giúp pháp lý trong hoạt động tố tụng ở địa phương.
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 2. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng phối hợp liên ngành địa phương trên cơ sở đề nghị của Giám đốc Sở Tư pháp sau khi có ý kiến thống nhất của lãnh đạo liên ngành ở địa phương;
 
 Hội đồng phối hợp liên ngành địa phương gồm đại diện lãnh đạo các cơ quan:
@@ -422,7 +396,7 @@ Các phiên họp của Hội đồng phối hợp liên ngành địa phương 
 
 Chủ tịch Hội đồng phối hợp liên ngành địa phương quyết định thành lập Tổ giúp việc. Tổ giúp việc cho Hội đồng phối hợp liên ngành địa phương gồm có lãnh đạo Trung tâm, đại diện cấp Phòng của các cơ quan: Công an, Tài chính, Viện kiểm sát nhân dân, Tòa án nhân dân cấp tỉnh, Văn phòng Bộ Tư lệnh Quân khu nơi đặt trụ sở hoặc Bộ Chỉ huy quân sự cấp tỉnh (đối với nơi không có Bộ Tư lệnh quân khu).
 
-5. Hàng năm, các ngành là thành viên Hội đồng phối hợp liên ngành địa phương có trách nhiệm tổng hợp báo cáo theo mẫu gửi cơ quan thường trực của Hội đồng phối hợp liên ngành địa phương chậm nhất vào ngày 25 tháng 10. Cơ quan thường trực của Hội đồng phối hợp liên ngành địa phương có trách nhiệm tổng hợp báo CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 cáo theo mẫu (mẫu TT-TGPL ban hành kèm theo Thông tư liên tịch này) gửi cơ quan thường trực Hội đồng phối hợp liên ngành Trung ương chậm nhất vào ngày 05 tháng 11. Thời điểm lấy số liệu báo cáo được tính từ ngày 01 tháng 10 năm trước đến ngày 30 tháng 9 năm sau.
+5. Hàng năm, các ngành là thành viên Hội đồng phối hợp liên ngành địa phương có trách nhiệm tổng hợp báo cáo theo mẫu gửi cơ quan thường trực của Hội đồng phối hợp liên ngành địa phương chậm nhất vào ngày 25 tháng 10. Cơ quan thường trực của Hội đồng phối hợp liên ngành địa phương có trách nhiệm tổng hợp báo cáo theo mẫu (mẫu TT-TGPL ban hành kèm theo Thông tư liên tịch này) gửi cơ quan thường trực Hội đồng phối hợp liên ngành Trung ương chậm nhất vào ngày 05 tháng 11. Thời điểm lấy số liệu báo cáo được tính từ ngày 01 tháng 10 năm trước đến ngày 30 tháng 9 năm sau.
 
 ### Chương VI. TỔ CHỨC THỰC HIỆN
 
@@ -448,8 +422,6 @@ c) Kinh phí chi trả phụ cấp vụ việc cho Trợ giúp viên pháp lý, 
 
 d) Kinh phí kiểm tra, đánh giá công tác phối hợp về trợ giúp pháp lý; sao chụp tài liệu, sơ kết, tổng kết, đánh giá phối hợp ở Trung ương và địa phương của từng ngành được lập dự toán trong kinh phí ngân sách hàng năm của ngành đó;
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013
-
 đ) Kinh phí chi khen thưởng cho tập thể và cá nhân được thực hiện theo quy định của pháp luật về thi đua khen thưởng.
 
 2. Thành viên Hội đồng phối hợp liên ngành và thành viên Tổ giúp việc cho Hội đồng được hưởng bồi dưỡng. Mức bồi dưỡng của thành viên Hội đồng phối hợp liên ngành và thành viên tổ giúp việc là 0,3 mức lương tối thiểu/người/tháng.
@@ -470,7 +442,7 @@ Trong thời hạn 03 tháng kể từ ngày Thông tư liên tịch này có hi
 
 _11/2013/TTLT-BTP-BCA-BQP-BTC-VKSNDTC-TANDTC · Chương VI_
 
-1. Thông tư liên tịch này có hiệu lực thi hành kể từ ngày 21 tháng 8 năm 2013 và thay thế Thông tư liên tịch số 10/2007/TTLT-BTP-BCA-BQP-BTC-VKSNDTCTANDTC ngày 28/12/2007 của Bộ Tư pháp, Bộ Công an, Bộ Quốc phòng, Bộ Tài CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 chính, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao hướng dẫn áp dụng một số quy định về trợ giúp pháp lý trong hoạt động tố tụng.
+1. Thông tư liên tịch này có hiệu lực thi hành kể từ ngày 21 tháng 8 năm 2013 và thay thế Thông tư liên tịch số 10/2007/TTLT-BTP-BCA-BQP-BTC-VKSNDTCTANDTC ngày 28/12/2007 của Bộ Tư pháp, Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao hướng dẫn áp dụng một số quy định về trợ giúp pháp lý trong hoạt động tố tụng.
 
 2. Trong quá trình triển khai thực hiện, nếu có khó khăn, vướng mắc hoặc có vấn đề mới phát sinh, các cơ quan, tổ chức và cá nhân liên quan có trách nhiệm phản ánh với liên ngành Bộ Tư pháp, Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao để xem xét, hướng dẫn thực hiện hoặc sửa đổi, bổ sung cho phù hợp./.
 
@@ -510,7 +482,7 @@ BIỂU MẪU BÁO CÁO SỐ LIỆU NĂM ……….(5)
 
 ………...........….(1) ………...............………….(2)
 
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013 Dân sự Hành chính Ghi chú:
+Dân sự Hành chính Ghi chú:
 
 (1): Ghi rõ tên cơ quan chủ quản của cơ quan ban hành.
 
@@ -533,5 +505,3 @@ CHỨC DANH
 (Ký, ghi rõ họ tên, đóng dấu) Chia theo lượt người được TGPL Các hình thức Người già Nạn nhân TGPL Người Các lĩnh Tổng (từ đủ 60 theo quy định STT trong có công Người Người vực số Người tuổi), sống Trẻ của pháp luật hoạt Nữ Nam với khuyết dân tộc Khác nghèo cô đơn, em phòng chống động tố cách tật thiểu số không nơi mua bán tụng mạng nương tựa người Chia theo giới tính
 
 II. KẾT QUẢ LƯỢT NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ TRONG HOẠT ĐỘNG TỐ TỤNG
-
-CÔNG BÁO/Số 457 + 458/Ngày 06-8-2013

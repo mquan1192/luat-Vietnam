@@ -59,8 +59,6 @@ fetched_at: 2026-12-13T06:06:57.552823797+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 17.03.2015 15:25:49 +07:00 CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc LUẬT Thuế thu nhập doanh nghiệp Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 ngày 03 tháng 6 năm 2008 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2009, được sửa đổi, bổ sung bởi:
@@ -95,7 +93,7 @@ Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12.” CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12.”
 
 d) Đơn vị sự nghiệp được thành lập theo quy định của pháp luật Việt Nam;
 
@@ -131,7 +129,7 @@ _04/VBHN-VPQH · Chương I_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 2.3 Thu nhập khác bao gồm thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xóa nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác, kể cả thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam.
+2.3 Thu nhập khác bao gồm thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xóa nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác, kể cả thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam.
 
 ##### Điều 4
 
@@ -150,8 +148,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 5. Thu nhập từ hoạt động dạy nghề dành riêng cho người dân tộc thiểu số, người tàn tật, trẻ em có hoàn cảnh đặc biệt khó khăn, đối tượng tệ nạn xã hội.
 
@@ -180,8 +176,6 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 2. Kỳ tính thuế thu nhập doanh nghiệp theo từng lần phát sinh thu nhập áp dụng đối với doanh nghiệp nước ngoài được quy định tại điểm c và điểm d khoản 2
 
@@ -216,8 +210,6 @@ Doanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền cung ứng 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 ##### Điều 9. Các khoản chi được trừ và không được trừ khi xác định thu nhập chịu thuế11
 
@@ -255,8 +247,6 @@ l) Phần thuế giá trị gia tăng đầu vào đã được khấu trừ, th
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 m) Phần chi quảng cáo, tiếp thị, khuyến mại, hoa hồng môi giới, tiếp tân, khánh tiết, hội nghị, hỗ trợ tiếp thị, hỗ trợ chi phí liên quan trực tiếp đến hoạt động sản xuất, kinh doanh vượt quá 15% tổng số chi được trừ. Tổng số chi được trừ không bao gồm các khoản chi quy định tại điểm này; đối với hoạt động thương mại, tổng số chi được trừ không bao gồm giá mua của hàng hóa bán ra;
 
 n) Khoản tài trợ, trừ khoản tài trợ cho giáo dục, y tế, nghiên cứu khoa học, khắc phục hậu quả thiên tai, làm nhà đại đoàn kết, nhà tình nghĩa, nhà cho các đối tượng chính sách theo quy định của pháp luật, khoản tài trợ theo chương trình của Nhà nước dành cho các địa phương thuộc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn;
@@ -288,8 +278,6 @@ Doanh thu làm căn cứ xác định doanh nghiệp thuộc đối tượng đ�
 Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 ##### Điều 11. Phương pháp tính thuế
 
@@ -323,8 +311,6 @@ b) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới,
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 c) Thu nhập của doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao theo quy định của Luật công nghệ cao;
 
 d) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới trong lĩnh vực sản xuất (trừ dự án sản xuất mặt hàng thuộc diện chịu thuế tiêu thụ đặc biệt, dự án khai thác khoáng sản) đáp ứng một trong hai tiêu chí sau:
@@ -355,7 +341,7 @@ sản xuất thiết bị tưới tiêu; sản xuất, tinh chế thức ăn gia
 
 phát triển ngành nghề truyền thống.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 Từ ngày 01 tháng 01 năm 2016, thu nhập của doanh nghiệp quy định tại khoản này được áp dụng thuế suất 17%.
+Từ ngày 01 tháng 01 năm 2016, thu nhập của doanh nghiệp quy định tại khoản này được áp dụng thuế suất 17%.
 
 4. Áp dụng thuế suất 20% đối với thu nhập của Quỹ tín dụng nhân dân và tổ chức tài chính vi mô.
 
@@ -378,8 +364,6 @@ _04/VBHN-VPQH · Chương III_
 3. Thời gian miễn thuế, giảm thuế đối với thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới quy định tại khoản 1 và khoản 2 Điều này được tính từ năm đầu tiên có thu nhập chịu thuế từ dự án đầu tư, trường hợp không có thu nhập chịu thuế trong ba năm đầu, kể từ năm đầu tiên có doanh thu từ dự án thì thời gian miễn thuế, giảm thuế được tính từ năm thứ tư. Thời gian miễn thuế, giảm thuế đối với doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao quy định tại điểm c khoản 1 Điều 13 của Luật này được tính từ ngày được cấp giấy chứng nhận là doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 4. Doanh nghiệp có dự án đầu tư phát triển dự án đầu tư đang hoạt động thuộc lĩnh vực, địa bàn ưu đãi thuế thu nhập doanh nghiệp theo quy định của Luật này mở rộng quy mô sản xuất, nâng cao công suất, đổi mới công nghệ sản xuất (đầu tư mở rộng) nếu đáp ứng một trong ba tiêu chí quy định tại khoản này thì được lựa chọn hưởng ưu đãi thuế theo dự án đang hoạt động cho thời gian còn lại (nếu có) hoặc được miễn thuế, giảm thuế đối với phần thu nhập tăng thêm do đầu tư mở rộng.
 
@@ -409,8 +393,6 @@ _04/VBHN-VPQH · Chương III_
 
 1. Doanh nghiệp sản xuất, xây dựng, vận tải sử dụng nhiều lao động nữ được giảm thuế thu nhập doanh nghiệp bằng số chi thêm cho lao động nữ.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 2. Doanh nghiệp sử dụng nhiều lao động là người dân tộc thiểu số được giảm thuế thu nhập doanh nghiệp bằng số chi thêm cho lao động là người dân tộc thiểu số.
 
 3.15 Doanh nghiệp thực hiện chuyển giao công nghệ thuộc lĩnh vực ưu tiên chuyển giao cho tổ chức, cá nhân ở địa bàn có điều kiện kinh tế - xã hội khó khăn được giảm 50% số thuế thu nhập doanh nghiệp tính trên phần thu nhập từ chuyển giao công nghệ.
@@ -437,7 +419,7 @@ Nam được trích tối đa 10% thu nhập tính thuế hàng năm để lập
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 dụng hoặc sử dụng không đúng mục đích và phần lãi phát sinh từ số thuế thu nhập doanh nghiệp đó.
+dụng hoặc sử dụng không đúng mục đích và phần lãi phát sinh từ số thuế thu nhập doanh nghiệp đó.
 
 Thuế suất thuế thu nhập doanh nghiệp dùng để tính số thuế thu hồi là thuế suất áp dụng cho doanh nghiệp trong thời gian trích lập quỹ.
 
@@ -465,7 +447,7 @@ _04/VBHN-VPQH · Chương III_
 
 a) Thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, trừ nhà ở xã hội quy định tại Điều 13 của Luật này; thu nhập từ chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 án đầu tư, chuyển nhượng quyền thăm dò, khai thác khoáng sản; thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam;
+án đầu tư, chuyển nhượng quyền thăm dò, khai thác khoáng sản; thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam;
 
 b) Thu nhập từ hoạt động tìm kiếm, thăm dò, khai thác dầu, khí, tài nguyên quý hiếm khác và thu nhập từ hoạt động khai thác khoáng sản;
 
@@ -498,8 +480,6 @@ ____________________
 3. Doanh nghiệp có dự án đầu tư mà tính đến hết kỳ tính thuế năm 2013 còn đang trong thời gian hưởng ưu đãi thuế thu nhập doanh nghiệp (thuế suất, thời gian miễn, giảm thuế) theo quy định của các văn bản quy phạm pháp luật về thuế thu nhập doanh nghiệp trước thời điểm Luật này có hiệu lực thi hành thì tiếp tục được hưởng cho thời gian còn lại theo quy định của các văn bản đó. Trường hợp đáp ứng điều kiện ưu đãi thuế theo quy định của Luật này thì được lựa chọn ưu đãi đang hưởng hoặc ưu đãi theo quy định của Luật này theo diện ưu đãi đối với đầu tư mới cho thời gian còn lại nếu đang hưởng theo diện doanh nghiệp thành lập mới từ dự án đầu tư hoặc theo diện ưu đãi đối với đầu tư mở rộng cho thời gian còn lại nếu đang hưởng theo diện đầu tư mở rộng.
 
 Tính đến hết kỳ tính thuế năm 2015, trường hợp doanh nghiệp có dự án đầu tư đang được áp dụng thuế suất ưu đãi 20% quy định tại khoản 3 Điều 13 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 được sửa đổi, bổ sung tại khoản 7 Điều 1 của Luật này thì kể từ ngày 01 tháng 01 năm 2016 được chuyển sang áp dụng mức thuế suất 17% cho thời gian còn lại.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 3. Doanh nghiệp đang hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của Luật thuế thu nhập doanh nghiệp số 09/2003/QH11 tiếp tục được hưởng các ưu đãi này cho thời gian còn lại theo quy định của Luật thuế thu nhập doanh nghiệp số 09/2003/QH11; trường hợp mức ưu đãi về thuế thu nhập doanh nghiệp bao gồm cả thuế suất ưu đãi và thời gian miễn thuế, giảm thuế thấp hơn mức ưu đãi theo quy định của Luật này thì được áp dụng ưu đãi thuế theo quy định của Luật này cho thời gian còn lại.
 
