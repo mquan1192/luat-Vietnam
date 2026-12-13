@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:45:10.759971902+00:00
   - Điều 9. Trách nhiệm của cơ quan báo chí
   - Điều 10. Trách nhiệm của Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và tổ chức khác
   - Điều 11. Cơ quan chuyên trách phòng, chống tội phạm về ma túy
-- **Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP**
+- **Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP LIÊN QUAN ĐẾN MA TÚY**
   - Điều 12. Các hoạt động hợp pháp liên quan đến ma túy
   - Điều 13. Kiểm soát hoạt động nghiên cứu, giám định, sản xuất chất ma túy, tiền chất
   - Điều 14. Kiểm soát hoạt động vận chuyển chất ma túy, tiền chất
@@ -289,9 +289,7 @@ b) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc B�
 
 5. Chính phủ quy định việc phối hợp của các cơ quan chuyên trách phòng, chống tội phạm về ma túy.
 
-### Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP
-
-LIÊN QUAN ĐẾN MA TÚY
+### Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP LIÊN QUAN ĐẾN MA TÚY
 
 ##### Điều 12. Các hoạt động hợp pháp liên quan đến ma túy
 

@@ -396,11 +396,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA CƠ QUAN NHÀ NƯỚC"
-      ]
+      "tieu_de": "ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -827,19 +824,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG",
-      "noi_dung": [
-        "VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN"
-      ]
+      "tieu_de": "BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN"
-      ]
+      "tieu_de": "CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

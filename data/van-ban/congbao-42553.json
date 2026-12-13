@@ -311,11 +311,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "THEO THẨM QUYỀN XÉT XỬ"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN THEO THẨM QUYỀN XÉT XỬ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -785,11 +782,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TÒA ÁN NHÂN DÂN TỈNH, THÀNH PHỐ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRỰC THUỘC TRUNG ƯƠNG"
-      ]
+      "tieu_de": "TÒA ÁN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -851,12 +845,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TÒA ÁN NHÂN DÂN HUYỆN, QUẬN, THỊ XÃ, THÀNH PHỐ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "THUỘC TỈNH, THÀNH PHỐ THUỘC THÀNH PHỐ",
-        "TRỰC THUỘC TRUNG ƯƠNG"
-      ]
+      "tieu_de": "TÒA ÁN NHÂN DÂN HUYỆN, QUẬN, THỊ XÃ, THÀNH PHỐ THUỘC TỈNH, THÀNH PHỐ THUỘC THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1069,10 +1059,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC",
-      "noi_dung": [
-        "VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN"
-      ]
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN"
     },
     {
       "kind": "muc",

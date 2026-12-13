@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:43:53.552286515+00:00
   - Điều 12. Thôi thực hiện nghĩa vụ tham gia Dân quân tự vệ trước thời hạn, đưa ra khỏi danh sách Dân quân tự vệ
   - Điều 13. Hoàn thành nghĩa vụ tham gia Dân quân tự vệ
   - Điều 14. Các hành vi bị nghiêm cấm về Dân quân tự vệ
-- **Chương II. TỔ CHỨC, BIÊN CHẾ, VŨ KHÍ, TRANG BỊ**
+- **Chương II. TỔ CHỨC, BIÊN CHẾ, VŨ KHÍ, TRANG BỊ CỦA DÂN QUÂN TỰ VỆ**
   - Điều 15. Tổ chức Dân quân tự vệ
   - Điều 16. Mở rộng lực lượng Dân quân tự vệ
   - Điều 17. Điều kiện tổ chức tự vệ trong doanh nghiệp
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:43:53.552286515+00:00
   - Điều 23. Bổ nhiệm, miễn nhiệm các chức vụ chỉ huy Dân quân tự vệ
   - Điều 24. Trang phục, sao mũ, phù hiệu của Dân quân tự vệ
   - Điều 25. Trang bị vũ khí, vật liệu nổ quân dụng, công cụ hỗ trợ, trang thiết bị, phương tiện kỹ thuật, phương tiện cơ động cho Dân quân tự vệ
-- **Chương III. ĐÀO TẠO CHỈ HUY TRƯỞNG BAN CHỈ HUY QUÂN SỰ CẤP XÃ;**
+- **Chương III. ĐÀO TẠO CHỈ HUY TRƯỞNG BAN CHỈ HUY QUÂN SỰ CẤP XÃ; TẬP HUẤN, BỒI DƯỠNG CÁC CHỨC VỤ CHỈ HUY; HUẤN LUYỆN DÂN QUÂN TỰ VỆ**
   - Điều 26. Đào tạo Chỉ huy trưởng Ban chỉ huy quân sự cấp xã
   - Điều 27. Tập huấn, bồi dưỡng các chức vụ chỉ huy Dân quân tự vệ
   - Điều 28. Huấn luyện quân sự, giáo dục chính trị, pháp luật, hội thi, hội thao, diễn tập cho Dân quân tự vệ
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:43:53.552286515+00:00
   - Điều 30. Hoạt động chiến đấu, phục vụ chiến đấu
   - Điều 31. Hoạt động phối hợp của Dân quân tự vệ
   - Điều 32. Thẩm quyền điều động Dân quân tự vệ
-- **Chương V. CHẾ ĐỘ, CHÍNH SÁCH VÀ NHIỆM VỤ CHI**
+- **Chương V. CHẾ ĐỘ, CHÍNH SÁCH VÀ NHIỆM VỤ CHI CHO DÂN QUÂN TỰ VỆ**
   - Điều 33. Chế độ phụ cấp, bảo hiểm xã hội, bảo hiểm y tế đối với các chức vụ chỉ huy Dân quân tự vệ
   - Điều 34. Chế độ, chính sách đối với Dân quân tự vệ khi làm nhiệm vụ
   - Điều 35. Chế độ, chính sách đối với Dân quân tự vệ bị ốm đau, bị tai nạn, chết, bị thương, hy sinh
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:43:53.552286515+00:00
   - Điều 37. Nhiệm vụ chi của Bộ Quốc phòng
   - Điều 38. Nhiệm vụ chi của địa phương
   - Điều 39. Nhiệm vụ chi của cơ quan, tổ chức
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ DÂN QUÂN TỰ VỆ**
   - Điều 40. Trách nhiệm của Chính phủ
   - Điều 41. Trách nhiệm của Bộ Quốc phòng
   - Điều 42. Trách nhiệm của Bộ Công an
@@ -358,9 +358,7 @@ _141/VBHN-VPQH · Chương I_
 
 6. Phân biệt đối xử về giới trong công tác Dân quân tự vệ.
 
-### Chương II. TỔ CHỨC, BIÊN CHẾ, VŨ KHÍ, TRANG BỊ
-
-CỦA DÂN QUÂN TỰ VỆ
+### Chương II. TỔ CHỨC, BIÊN CHẾ, VŨ KHÍ, TRANG BỊ CỦA DÂN QUÂN TỰ VỆ
 
 ##### Điều 15. Tổ chức Dân quân tự vệ
 
@@ -572,11 +570,7 @@ _141/VBHN-VPQH · Chương II_
 
 2. Bộ trưởng Bộ Quốc phòng quy định việc trang bị, đăng ký, quản lý, sử dụng vũ khí, vật liệu nổ quân dụng, công cụ hỗ trợ, trang thiết bị, phương tiện kỹ thuật, phương tiện cơ động cho Dân quân tự vệ.
 
-### Chương III. ĐÀO TẠO CHỈ HUY TRƯỞNG BAN CHỈ HUY QUÂN SỰ CẤP XÃ;
-
-TẬP HUẤN, BỒI DƯỠNG CÁC CHỨC VỤ CHỈ HUY;
-
-HUẤN LUYỆN DÂN QUÂN TỰ VỆ
+### Chương III. ĐÀO TẠO CHỈ HUY TRƯỞNG BAN CHỈ HUY QUÂN SỰ CẤP XÃ; TẬP HUẤN, BỒI DƯỠNG CÁC CHỨC VỤ CHỈ HUY; HUẤN LUYỆN DÂN QUÂN TỰ VỆ
 
 ##### Điều 26. Đào tạo Chỉ huy trưởng Ban chỉ huy quân sự cấp xã
 
@@ -682,9 +676,7 @@ i) Người đứng đầu doanh nghiệp quân đội điều động tự vệ
 
 3. Chủ tịch Ủy ban nhân dân, người đứng đầu cơ quan, tổ chức nơi có Dân quân tự vệ được điều động phải chấp hành nghiêm quyết định điều động của cấp có thẩm quyền; tiếp nhận, bố trí công việc cho tự vệ sau khi hoàn thành nhiệm vụ.
 
-### Chương V. CHẾ ĐỘ, CHÍNH SÁCH VÀ NHIỆM VỤ CHI
-
-CHO DÂN QUÂN TỰ VỆ
+### Chương V. CHẾ ĐỘ, CHÍNH SÁCH VÀ NHIỆM VỤ CHI CHO DÂN QUÂN TỰ VỆ
 
 ##### Điều 33. Chế độ phụ cấp, bảo hiểm xã hội, bảo hiểm y tế đối với các chức vụ chỉ huy Dân quân tự vệ
 
@@ -828,9 +820,7 @@ _141/VBHN-VPQH · Chương V_
 
 7. Các nhiệm vụchi khác cho tự vệ của cơ quan, đơn vị theo quy định của pháp luật.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-VỀ DÂN QUÂN TỰ VỆ
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ DÂN QUÂN TỰ VỆ
 
 ##### Điều 40. Trách nhiệm của Chính phủ
 

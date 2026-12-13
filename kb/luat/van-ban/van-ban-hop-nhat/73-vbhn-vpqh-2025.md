@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:46:47.592250215+00:00
   - Điều 17. Yêu cầu cơ bản đối với phương tiện đo
   - Điều 18. Yêu cầu đối với phương tiện đo nhóm 1
   - Điều 19. Yêu cầu đối với phương tiện đo nhóm 2
-- **Chương IV. PHÊ DUYỆT MẪU, KIỂM ĐỊNH, HIỆU CHUẨN,**
+- **Chương IV. PHÊ DUYỆT MẪU, KIỂM ĐỊNH, HIỆU CHUẨN, THỬ NGHIỆM PHƯƠNG TIỆN ĐO, CHUẨN ĐO LƯỜNG**
   - Điều 20. Phê duyệt mẫu phương tiện đo
   - Điều 21. Kiểm định phương tiện đo
   - Điều 22. Hiệu chuẩn phương tiện đo, chuẩn đo lường
@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T05:46:47.592250215+00:00
   - Điều 32. Yêu cầu cơ bản đối với lượng của hàng đóng gói sẵn
   - Điều 33. Yêu cầu về đo lường đối với lượng của hàng đóng gói sẵn nhóm 1
   - Điều 34. Yêu cầu về đo lường đối với lượng của hàng đóng gói sẵn nhóm 2
-- **Chương VI. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương VI. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐO LƯỜNG**
   - Điều 35. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất, kinh doanh phương tiện đo, chuẩn đo lường
   - Điều 36. Quyền và nghĩa vụ của tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường
   - Điều 37. Quyền và nghĩa vụ của tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường được chỉ định
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:46:47.592250215+00:00
   - Điều 39. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất, kinh doanh hàng đóng gói sẵn
   - Điều 40. Quyền và nghĩa vụ của người tiêu dùng liên quan đến hoạt động đo lường
   - Điều 41. Quyền và nghĩa vụ của tổ chức xã hội - nghề nghiệp về đo lường
-- **Chương VII. KIỂM TRA, THANH TRA,**
+- **Chương VII. KIỂM TRA, THANH TRA, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐO LƯỜNG**
 - **Mục 1. KIỂM TRA NHÀ NƯỚC VỀ ĐO LƯỜNG**
   - Điều 42. Đối tượng kiểm tra nhà nước về đo lường
   - Điều 43. Nội dung kiểm tra nhà nước về đo lường
@@ -463,9 +463,7 @@ d) Kiểm định sau sửa chữa.
 
 5. Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết các khoản 2, 3 và 4 của Điều này.
 
-### Chương IV. PHÊ DUYỆT MẪU, KIỂM ĐỊNH, HIỆU CHUẨN,
-
-THỬ NGHIỆM PHƯƠNG TIỆN ĐO, CHUẨN ĐO LƯỜNG
+### Chương IV. PHÊ DUYỆT MẪU, KIỂM ĐỊNH, HIỆU CHUẨN, THỬ NGHIỆM PHƯƠNG TIỆN ĐO, CHUẨN ĐO LƯỜNG
 
 ##### Điều 20. Phê duyệt mẫu phương tiện đo
 
@@ -645,9 +643,7 @@ _73/VBHN-VPQH · Chương V > Mục 2_
 
 3. Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết yêu cầu kỹ thuật đo lường đối với lượng của hàng đóng gói sẵn nhóm 2; quy định dấu định lượng và việc cấp giấy chứng nhận đủ điều kiện sử dụng dấu định lượng trên nhãn hàng hóa quy định tại khoản 2 Điều này.
 
-### Chương VI. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-TRONG HOẠT ĐỘNG ĐO LƯỜNG
+### Chương VI. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐO LƯỜNG
 
 ##### Điều 35. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất, kinh doanh phương tiện đo, chuẩn đo lường
 
@@ -803,9 +799,7 @@ _73/VBHN-VPQH · Chương VI_
 
 5. Kiến nghị cơ quan thanh tra, kiểm tra, cơ quan nhà nước có thẩm quyền xử lý, giải quyết vi phạm pháp luật về đo lường.
 
-### Chương VII. KIỂM TRA, THANH TRA,
-
-XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐO LƯỜNG
+### Chương VII. KIỂM TRA, THANH TRA, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐO LƯỜNG
 
 #### Mục 1. KIỂM TRA NHÀ NƯỚC VỀ ĐO LƯỜNG
 

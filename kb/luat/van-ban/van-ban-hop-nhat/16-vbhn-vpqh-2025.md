@@ -54,14 +54,14 @@ fetched_at: 2026-12-13T05:49:34.922478947+00:00
   - Điều 16. Phân loại và phân cấp công trình thủy lợi
   - Điều 17. Yêu cầu trong đầu tư xây dựng công trình thủy lợi
   - Điều 18. Đầu tư xây dựng đập, hồ chứa nước
-- **Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ**
+- **Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI**
 - **Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THUỶ LỢI**
   - Điều 19. Nguyên tắc quản lý, khai thác công trình thủy lợi
   - Điều 20. Nội dung quản lý, khai thác công trình thủy lợi
   - Điều 21. Trách nhiệm quản lý công trình thủy lợi
   - Điều 22. Trách nhiệm của chủ sở hữu, chủ quản lý công trình thủy lợi
   - Điều 23. Tổ chức và phương thức khai thác công trình thủy lợi
-- **Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA**
+- **Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI**
   - Điều 24. Quy trình vận hành công trình thủy lợi
   - Điều 25. Vận hành công trình thủy lợi phục vụ sản xuất nông nghiệp
   - Điều 26. Vận hành công trình thủy lợi khi xảy ra hạn hán, thiếu nước, xâm nhập mặn, lũ, ngập lụt, úng
@@ -94,7 +94,7 @@ fetched_at: 2026-12-13T05:49:34.922478947+00:00
   - Điều 50. Quản lý, khai thác công trình thủy lợi nhỏ, thủy lợi nội đồng
   - Điều 51. Kinh phí hoạt động thủy lợi nhỏ, thủy lợi nội đồng
   - Điều 52. Chuyển giao, thu hồi quyền quản lý, khai thác công trình thủy lợi nhỏ, thủy lợi nội đồng được đầu tư xây dựng sử dụng vốn nhà nước
-- **Chương VIII. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương VIII. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THỦY LỢI**
   - Điều 53. Quyền, trách nhiệm của tổ chức, cá nhân trong hoạt động thủy lợi
   - Điều 54. Quyền, trách nhiệm của tổ chức, cá nhân khai thác công trình thủy lợi
   - Điều 55. Quyền, trách nhiệm của tổ chức, cá nhân sử dụng sản phẩm, dịch vụ thủy lợi
@@ -490,9 +490,7 @@ d) Đối với đập, hồ chứa nước lớn có tràn tự do phải lắp
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ
-
-VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+### Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
 
 #### Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THUỶ LỢI
 
@@ -602,9 +600,7 @@ b) Công trình thủy lợi không thuộc trường hợp quy định tại đ
 
 4. Đối với công trình thủy lợi do tổ chức, cá nhân tự đầu tư xây dựng thì tổ chức, cá nhân đó quyết định phương thức khai thác.
 
-#### Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA
-
-THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+#### Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
 
 ##### Điều 24. Quy trình vận hành công trình thủy lợi
 
@@ -1172,9 +1168,7 @@ _16/VBHN-VPQH · Chương VII_
 
 3. Ưu tiên chuyển giao quyền quản lý, khai thác công trình thủy lợi nhỏ, thủy lợi nội đồng được đầu tư xây dựng sử dụng vốn nhà nước cho tổ chức thủy lợi cơ sở.
 
-### Chương VIII. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
-
-TRONG HOẠT ĐỘNG THỦY LỢI
+### Chương VIII. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THỦY LỢI
 
 ##### Điều 53. Quyền, trách nhiệm của tổ chức, cá nhân trong hoạt động thủy lợi
 

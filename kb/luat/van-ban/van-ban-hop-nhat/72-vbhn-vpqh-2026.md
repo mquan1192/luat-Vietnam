@@ -80,8 +80,8 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 44. Cơ sở giáo dục thường xuyên
   - Điều 45. Đánh giá, công nhận kết quả học tập
   - Điều 46. Chính sách phát triển giáo dục thường xuyên
-- **Chương III. NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT**
-- **Mục 1. TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN**
+- **Chương III. NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT VÀ CƠ SỞ GIÁO DỤC KHÁC**
+- **Mục 1. TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA NHÀ TRƯỜNG**
   - Điều 47. Loại hình nhà trường trong hệ thống giáo dục quốc dân
   - Điều 48. Trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, lực lượng vũ trang nhân dân
   - Điều 49. (được bãi bỏ)
@@ -102,12 +102,12 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 63. Trường, lớp dành cho người khuyết tật
   - Điều 64. Trường giáo dưỡng
   - Điều 65. Cơ sở giáo dục khác
-- **Chương IV. NHÀ GIÁO, CÁN BỘ QUẢN LÝ,**
+- **Chương IV. NHÀ GIÁO, CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC**
 - **Mục 1. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA NHÀ GIÁO**
   - Điều 66. Nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân
   - Điều 67. (được bãi bỏ)
   - Điều 68. (được bãi bỏ)
-- **Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ,**
+- **Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC**
   - Điều 69. (được bãi bỏ)
   - Điều 70. (được bãi bỏ)
   - Điều 71. (được bãi bỏ)
@@ -133,7 +133,7 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 86. Miễn, giảm giá vé dịch vụ công cộng cho học sinh, sinh viên
   - Điều 87. Chế độ cử tuyển
   - Điều 88. Khen thưởng đối với người học
-- **Chương VI. TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI**
+- **Chương VI. TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI TRONG GIÁO DỤC**
   - Điều 89. Trách nhiệm của nhà trường
   - Điều 90. Trách nhiệm của gia đình
   - Điều 91. Trách nhiệm của cha mẹ hoặc người giám hộ của học sinh
@@ -151,7 +151,7 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 102. Quyền sở hữu tài sản, chuyển nhượng vốn đối với trường dân lập, trường tư thục
   - Điều 103. Chính sách ưu đãi đối với trường dân lập, trường tư thục
 - **Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC**
-- **Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC**
+- **Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC**
   - Điều 104. Nội dung quản lý nhà nước về giáo dục
   - Điều 105. Cơ quan quản lý nhà nước về giáo dục
 - **Mục 2. HỢP TÁC QUỐC TẾ VỀ GIÁO DỤC**
@@ -159,7 +159,7 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 107. Hợp tác về giáo dục với nước ngoài
   - Điều 108. Hợp tác, đầu tư của nước ngoài về giáo dục
   - Điều 109. Công nhận văn bằng nước ngoài
-- **Mục 3. BẢO ĐẢM CHẤT LƯỢNG VÀ**
+- **Mục 3. BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC**
   - Điều 110. Bảo đảm chất lượng và kiểm định chất lượng giáo dục
   - Điều 111. (được bãi bỏ)
   - Điều 112. Tổ chức kiểm định chất lượng giáo dục
@@ -790,13 +790,9 @@ _72/VBHN-VPQH · Chương II > Mục 2_
 
 3. Cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học có trách nhiệm phối hợp với cơ sở giáo dục thường xuyên trong việc cung cấp nguồn học liệu cho cơ sở giáo dục thường xuyên để đáp ứng nhu cầu học tập của người học; cơ sở giáo dục đào tạo nhà giáo có trách nhiệm nghiên cứu về khoa học giáo dục, đào tạo, bồi dưỡng đội ngũ nhà giáo của các cơ sở giáo dục thường xuyên.
 
-### Chương III. NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT
+### Chương III. NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT VÀ CƠ SỞ GIÁO DỤC KHÁC
 
-VÀ CƠ SỞ GIÁO DỤC KHÁC
-
-#### Mục 1. TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN
-
-CỦA NHÀ TRƯỜNG
+#### Mục 1. TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA NHÀ TRƯỜNG
 
 ##### Điều 47. Loại hình nhà trường trong hệ thống giáo dục quốc dân
 
@@ -1064,9 +1060,7 @@ c) Viện Hàn lâm, viện do Thủ tướng Chính phủ thành lập theo quy
 
 3. Chính phủ quy định chi tiết điều kiện, thẩm quyền thành lập, cho phép thành lập, sáp nhập, chia, tách, giải thể, đình chỉ hoạt động của cơ sở giáo dục quy định tại điểm a và điểm b khoản 1 Điều này. Bộ trưởng Bộ Giáo dục và Đào tạo, trong phạm vi nhiệm vụ, quyền hạn của mình, quy định quy chế tổ chức và hoạt động của cơ sở giáo dục quy định tại điểm a và điểm b khoản 1 Điều này.
 
-### Chương IV. NHÀ GIÁO, CÁN BỘ QUẢN LÝ,
-
-NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
+### Chương IV. NHÀ GIÁO, CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
 
 #### Mục 1. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA NHÀ GIÁO
 
@@ -1096,9 +1090,7 @@ _72/VBHN-VPQH · Chương IV > Mục 1_
 
 _72/VBHN-VPQH · Chương IV > Mục 1_
 
-#### Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ,
-
-NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
+#### Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
 
 Điều 66a. Cán bộ quản lý giáo dục và cán bộ quản lý cơ sở giáo dục
 
@@ -1334,9 +1326,7 @@ _72/VBHN-VPQH · Chương V > Mục 2_
 
 Người học có thành tích trong học tập, rèn luyện được cơ sở giáo dục, cơ quan quản lý giáo dục khen thưởng; trường hợp có thành tích đặc biệt xuất sắc được khen thưởng theo quy định của pháp luật.
 
-### Chương VI. TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI
-
-TRONG GIÁO DỤC
+### Chương VI. TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI TRONG GIÁO DỤC
 
 ##### Điều 89. Trách nhiệm của nhà trường
 
@@ -1508,9 +1498,7 @@ _72/VBHN-VPQH · Chương VII_
 
 ### Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC
 
-#### Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC
-
-VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC
+#### Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC
 
 ##### Điều 104. Nội dung quản lý nhà nước về giáo dục
 
@@ -1608,9 +1596,7 @@ _72/VBHN-VPQH · Chương VIII > Mục 2_
 
 2. Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết điều kiện, trình tự, thủ tục, thẩm quyền công nhận văn bằng do cơ sở giáo dục nước ngoài cấp.
 
-#### Mục 3. BẢO ĐẢM CHẤT LƯỢNG VÀ
-
-KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC
+#### Mục 3. BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC
 
 ##### Điều 110. Bảo đảm chất lượng và kiểm định chất lượng giáo dục
 

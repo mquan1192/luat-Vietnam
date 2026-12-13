@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:45:06.760068315+00:00
   - Điều 31. Phát triển đô thị theo định hướng giao thông công cộng
   - Điều 32. Phát triển nông nghiệp, nông thôn
   - Điều 33. Biện pháp bảo đảm trật tự, an toàn xã hội
-- **Chương IV. TÀI CHÍNH, NGÂN SÁCH VÀ HUY ĐỘNG NGUỒN LỰC**
+- **Chương IV. TÀI CHÍNH, NGÂN SÁCH VÀ HUY ĐỘNG NGUỒN LỰC PHÁT TRIỂN THỦ ĐÔ**
   - Điều 34. Huy động nguồn lực tài chính, ngân sách cho phát triển Thủ đô
   - Điều 35. Sử dụng nguồn lực tài chính, ngân sách cho phát triển Thủ đô
   - Điều 36. Đầu tư mạo hiểm có sử dụng ngân sách nhà nước
@@ -957,9 +957,7 @@ g) Công trình thuộc trường hợp phải phá dỡ và đã có quyết đ
 
 4. Hội đồng nhân dân Thành phố quy định chi tiết trường hợp áp dụng, thẩm quyền áp dụng và việc thực hiện biện pháp yêu cầu ngừng cung cấp dịch vụ điện, nước quy định tại khoản 2 và khoản 3 Điều này.
 
-### Chương IV. TÀI CHÍNH, NGÂN SÁCH VÀ HUY ĐỘNG NGUỒN LỰC
-
-PHÁT TRIỂN THỦ ĐÔ
+### Chương IV. TÀI CHÍNH, NGÂN SÁCH VÀ HUY ĐỘNG NGUỒN LỰC PHÁT TRIỂN THỦ ĐÔ
 
 ##### Điều 34. Huy động nguồn lực tài chính, ngân sách cho phát triển Thủ đô
 

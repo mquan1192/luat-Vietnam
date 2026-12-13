@@ -37,7 +37,7 @@ fetched_at: 2026-12-13T05:39:34.199532380+00:00
   - Điều 4. Giải thích từ ngữ
   - Điều 5. Nguyên tắc quản lý và phát triển nhà giáo
   - Điều 6. Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo
-- **Chương II. HOẠT ĐỘNG NGHỀ NGHIỆP, QUYỀN VÀ NGHĨA VỤ**
+- **Chương II. HOẠT ĐỘNG NGHỀ NGHIỆP, QUYỀN VÀ NGHĨA VỤ CỦA NHÀ GIÁO**
   - Điều 7. Hoạt động nghề nghiệp của nhà giáo
   - Điều 8. Quyền của nhà giáo
   - Điều 9. Nghĩa vụ của nhà giáo
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:39:34.199532380+00:00
   - Điều 29. Đào tạo, bồi dưỡng nhà giáo
   - Điều 30. Trách nhiệm và quyền của nhà giáo khi tham gia đào tạo, bồi dưỡng
   - Điều 31. Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo
-- **Chương VII. TÔN VINH, KHEN THƯỞNG, KỶ LUẬT**
+- **Chương VII. TÔN VINH, KHEN THƯỞNG, KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO**
   - Điều 32. Ngày Nhà giáo Việt Nam
   - Điều 33. Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú
   - Điều 34. Khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo
@@ -189,9 +189,7 @@ _87/VBHN-VPQH · Chương I_
 
 9. Huy động các nguồn lực xã hội cho việc xây dựng và phát triển đội ngũ nhà giáo.
 
-### Chương II. HOẠT ĐỘNG NGHỀ NGHIỆP, QUYỀN VÀ NGHĨA VỤ
-
-CỦA NHÀ GIÁO
+### Chương II. HOẠT ĐỘNG NGHỀ NGHIỆP, QUYỀN VÀ NGHĨA VỤ CỦA NHÀ GIÁO
 
 ##### Điều 7. Hoạt động nghề nghiệp của nhà giáo
 
@@ -669,9 +667,7 @@ e) Nhà giáo là công dân Việt Nam ra nước ngoài và nhà giáo là ng�
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương VII. TÔN VINH, KHEN THƯỞNG, KỶ LUẬT
-
-VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO
+### Chương VII. TÔN VINH, KHEN THƯỞNG, KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO
 
 ##### Điều 32. Ngày Nhà giáo Việt Nam
 

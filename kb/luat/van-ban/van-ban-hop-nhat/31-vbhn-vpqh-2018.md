@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T06:01:46.185345247+00:00
   - Điều 37. Trách nhiệm áp dụng quy chuẩn kỹ thuật
   - Điều 38. Nguyên tắc, phương thức áp dụng quy chuẩn kỹ thuật
   - Điều 39. Nguồn kinh phí xây dựng quy chuẩn kỹ thuật
-- **Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN**
+- **Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN VÀ QUY CHUẨN KỸ THUẬT**
 - **Mục 1. QUY ĐỊNH CHUNG VỀ ĐÁNH GIÁ SỰ PHÙ HỢP**
   - Điều 40. Yêu cầu cơ bản đối với đánh giá sự phù hợp
   - Điều 41. Hình thức đánh giá sự phù hợp
@@ -99,14 +99,14 @@ fetched_at: 2026-12-13T06:01:46.185345247+00:00
   - Điều 55. Quyền và nghĩa vụ của tổ chức công nhận
   - Điều 56. Quyền và nghĩa vụ của tổ chức được công nhận
   - Điều 57. Thỏa thuận thừa nhận lẫn nhau
-- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT**
   - Điều 58. Trách nhiệm của Chính phủ
   - Điều 59. Trách nhiệm của Bộ Khoa học và Công nghệ
   - Điều 60. Trách nhiệm của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
   - Điều 61. Trách nhiệm của Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương
   - Điều 62. Trách nhiệm của tổ chức, cá nhân sản xuất, kinh doanh
   - Điều 63. Trách nhiệm của hội, hiệp hội
-- **Chương VI. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO**
+- **Chương VI. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP VỀ HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT**
   - Điều 64. Thanh tra về hoạt động trong lĩnh vực tiêu chuẩn và lĩnh vực quy chuẩn kỹ thuật
   - Điều 65. Xử lý vi phạm pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật
   - Điều 66. Khiếu nại, tố cáo về hoạt động trong lĩnh vực tiêu chuẩn và lĩnh vực quy chuẩn kỹ thuật
@@ -693,9 +693,7 @@ b) Các khoản hỗ trợ tự nguyện của tổ chức, cá nhân trong nư�
 
 2. Chính phủ quy định việc quản lý, sử dụng kinh phí xây dựng quy chuẩn kỹ thuật.
 
-### Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN
-
-VÀ QUY CHUẨN KỸ THUẬT
+### Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN VÀ QUY CHUẨN KỸ THUẬT
 
 #### Mục 1. QUY ĐỊNH CHUNG VỀ ĐÁNH GIÁ SỰ PHÙ HỢP
 
@@ -973,11 +971,7 @@ b) Việc tổ chức đánh giá sự phù hợp của Việt Nam và tổ ch�
 
 2. Bộ Khoa học và Công nghệ chủ trì, phối hợp với bộ, cơ quan ngang bộ có liên quan tổ chức thực hiện các thỏa thuận thừa nhận lẫn nhau quy định tại khoản 1 Điều này.
 
-### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN
-
-VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
+### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
 
 ##### Điều 58. Trách nhiệm của Chính phủ
 
@@ -1093,11 +1087,7 @@ _31/VBHN-VPQH · Chương V_
 
 2. Phổ biến, tuyên truyền, tập huấn kiến thức cho hội viên; cung cấp thông tin cần thiết về hoạt động trong lĩnh vực tiêu chuẩn và lĩnh vực quy chuẩn kỹ thuật cho hội viên và cho cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.
 
-### Chương VI. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO
-
-VÀ TRANH CHẤP VỀ HOẠT ĐỘNG TRONG LĨNH VỰC
-
-TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
+### Chương VI. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP VỀ HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
 
 ##### Điều 64. Thanh tra về hoạt động trong lĩnh vực tiêu chuẩn và lĩnh vực quy chuẩn kỹ thuật
 

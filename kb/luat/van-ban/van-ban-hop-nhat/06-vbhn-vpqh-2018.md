@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T06:03:13.720368450+00:00
   - Điều 33. Hồ sơ, trình tự, thủ tục quyết định chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh
   - Điều 34. Hồ sơ, trình tự, thủ tục quyết định chủ trương đầu tư của Thủ tướng Chính phủ
   - Điều 35. Hồ sơ, trình tự, thủ tục quyết định chủ trương đầu tư của Quốc hội
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ**
   - Điều 36. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 37. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 38. Thẩm quyền cấp, điều chỉnh và thu hồi Giấy chứng nhận đăng ký đầu tư
@@ -98,11 +98,11 @@ fetched_at: 2026-12-13T06:03:13.720368450+00:00
   - Điều 51. Nguyên tắc thực hiện hoạt động đầu tư ra nước ngoài
   - Điều 52. Hình thức đầu tư ra nước ngoài
   - Điều 53. Nguồn vốn đầu tư ra nước ngoài
-- **Mục 2. THỦ TỤC QUYẾT ĐỊNH CHỦ TRƯƠNG**
+- **Mục 2. THỦ TỤC QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ RA NƯỚC NGOÀI**
   - Điều 54. Thẩm quyền quyết định chủ trương đầu tư ra nước ngoài
   - Điều 55. Hồ sơ, trình tự, thủ tục Thủ tướng Chính phủ quyết định chủ trương đầu tư ra nước ngoài
   - Điều 56. Hồ sơ, trình tự, thủ tục Quốc hội quyết định chủ trương đầu tư ra nước ngoài
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI**
   - Điều 57. Thẩm quyền quyết định đầu tư ra nước ngoài
   - Điều 58. Điều kiện cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
   - Điều 59. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
@@ -126,10 +126,10 @@ fetched_at: 2026-12-13T06:03:13.720368450+00:00
   - Điều 74. Điều khoản chuyển tiếp
   - Điều 75. Sửa đổi, bổ sung khoản 1 Điều 18 của Luật Công nghệ cao số 21/2008/QH12
   - Điều 76. Hiệu lực thi hành
-- **Phụ lục 1. DANH MỤC**
-- **Phụ lục 2. DANH MỤC**
-- **Phụ lục 3. DANH MỤC**
-- **Phụ lục 4. DANH MỤC**
+- **Phụ lục 1. DANH MỤC CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH**
+- **Phụ lục 2. DANH MỤC HÓA CHẤT, KHOÁNG VẬT**
+- **Phụ lục 3. DANH MỤC CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM**
+- **Phụ lục 4. DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN**
 
 ## Toàn văn
 
@@ -869,9 +869,7 @@ g) Thời hạn hiệu lực của Nghị quyết về chủ trương đầu tư
 
 9. Chính phủ quy định chi tiết hồ sơ, trình tự, thủ tục thực hiện thẩm định hồ sơ dự án đầu tư của Hội đồng thẩm định Nhà nước.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI
-
-GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
 
 ##### Điều 36. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
 
@@ -1179,9 +1177,7 @@ _06/VBHN-VPQH · Chương V > Mục 1_
 
 2. Căn cứ mục tiêu của chính sách tiền tệ, chính sách quản lý ngoại hối trong từng thời kỳ, Ngân hàng Nhà nước Việt Nam quy định việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Việt Nam cho nhà đầu tư vay vốn bằng ngoại tệ theo quy định tại khoản 1 Điều này để thực hiện hoạt động đầu tư ra nước ngoài.
 
-#### Mục 2. THỦ TỤC QUYẾT ĐỊNH CHỦ TRƯƠNG
-
-ĐẦU TƯ RA NƯỚC NGOÀI
+#### Mục 2. THỦ TỤC QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 54. Thẩm quyền quyết định chủ trương đầu tư ra nước ngoài
 
@@ -1269,9 +1265,7 @@ d) Tài liệu khác có liên quan.
 
 5. Quốc hội xem xét, thông qua Nghị quyết về chủ trương đầu tư ra nước ngoài bao gồm các nội dung quy định tại khoản 5 Điều 55 của Luật này.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC
-
-CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 57. Thẩm quyền quyết định đầu tư ra nước ngoài
 
@@ -1696,9 +1690,7 @@ _06/VBHN-VPQH · Chương VII_
 | VĂN PHÒNG QUỐC HỘI Số: 06/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 6 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|
 
-### Phụ lục 1. DANH MỤC
-
-CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH
+### Phụ lục 1. DANH MỤC CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH
 
 | TT | Tên chất | Tên khoa học | Mã thông tin CAS |
 |---|---|---|---|
@@ -1750,9 +1742,7 @@ CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH
 
 Danh mục này bao gồm tất cả các muối bất kỳ khi nào có thể tồn tại của các chất thuộc danh mục nêu trên.
 
-### Phụ lục 2. DANH MỤC
-
-HÓA CHẤT, KHOÁNG VẬT
+### Phụ lục 2. DANH MỤC HÓA CHẤT, KHOÁNG VẬT
 
 | STT | Tên hóa chất | Số CAS | Mã số HS |
 |---|---|---|---|
@@ -1780,9 +1770,7 @@ HÓA CHẤT, KHOÁNG VẬT
 | C | Khoáng vật |  |  |
 | 1 | Amiang màu thuộc nhóm Amphibol |  |  |
 
-### Phụ lục 3. DANH MỤC
-
-CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM
+### Phụ lục 3. DANH MỤC CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM
 
 NHÓM I: Các loài hoang dã nguy cấp, quý, hiếm nghiêm
 
@@ -1978,9 +1966,7 @@ I B. Động vật
 |  | Họ cá đao | Pristidae |
 |  | Cá đao nước ngọt | Pristis microdon |
 
-### Phụ lục 4. DANH MỤC
-
-NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN
+### Phụ lục 4. DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN
 
 | STT | NGÀNH, NGHỀ |
 |---|---|

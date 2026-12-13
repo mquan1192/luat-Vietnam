@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 35. Sử dụng Giấy phép
   - Điều 36. Thu hồi Giấy phép
   - Điều 37. Những thay đổi phải được Ngân hàng Nhà nước chấp thuận
-- **Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,**
+- **Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 38. Chi nhánh, văn phòng đại diện, đơn vị sự nghiệp, hiện diện thương mại của tổ chức tín dụng
   - Điều 39. Điều lệ của tổ chức tín dụng
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 47. Đình chỉ, tạm đình chỉ việc thực hiện quyền, nghĩa vụ của thành viên Hội đồng quản trị, Hội đồng thành viên, Ban kiểm soát và người điều hành tổ chức tín dụng
   - Điều 48. Quyền, nghĩa vụ của người quản lý, người điều hành tổ chức tín dụng
   - Điều 49. Cung cấp, công bố công khai thông tin
-- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG**
+- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN**
   - Điều 50. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
   - Điều 51. Ban kiểm soát
   - Điều 52. Nhiệm vụ, quyền hạn của Ban kiểm soát
@@ -109,12 +109,12 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 70. Nhiệm vụ, quyền hạn của Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
   - Điều 71. Quyền, nghĩa vụ của Chủ tịch Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
   - Điều 72. Quyền, nghĩa vụ của thành viên Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
-- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY**
+- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN**
   - Điều 73. Quyền, nghĩa vụ của chủ sở hữu của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
   - Điều 74. Nhiệm vụ, quyền hạn của Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
   - Điều 75. Quyền, nghĩa vụ của Chủ tịch Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
   - Điều 76. Quyền, nghĩa vụ của thành viên Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
-- **Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN**
+- **Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
   - Điều 77. Quyền, nghĩa vụ của thành viên góp vốn
   - Điều 78. Chuyển nhượng phần vốn góp
   - Điều 79. Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn hai thành viên trở lên
@@ -139,8 +139,8 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
 - **Mục 7. CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
   - Điều 97. Cơ cấu tổ chức quản lý của chi nhánh ngân hàng nước ngoài
   - Điều 98. Tổng giám đốc (Giám đốc) chi nhánh ngân hàng nước ngoài
-- **Chương V. HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG,**
-- **Mục 1. QUY ĐỊNH CHUNG**
+- **Chương V. HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG**
   - Điều 99. Nội dung hoạt động được phép của tổ chức tín dụng
   - Điều 100. Lãi suất, phí trong hoạt động kinh doanh của tổ chức tín dụng
   - Điều 101. Quy định nội bộ
@@ -183,7 +183,7 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
 - **Chương VI. VĂN PHÒNG ĐẠI DIỆN NƯỚC NGOÀI**
   - Điều 132. Thành lập văn phòng đại diện nước ngoài
   - Điều 133. Hoạt động của văn phòng đại diện nước ngoài
-- **Chương VII. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN**
+- **Chương VII. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
   - Điều 134. Những trường hợp không được cấp tín dụng
   - Điều 135. Hạn chế cấp tín dụng
   - Điều 136. Giới hạn cấp tín dụng
@@ -207,7 +207,7 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 153. Báo cáo của công ty kiểm soát
   - Điều 154. Công khai báo cáo tài chính
   - Điều 155. Chuyển lợi nhuận, chuyển tài sản ra nước ngoài
-- **Chương IX. CAN THIỆP SỚM TỔ CHỨC TÍN DỤNG,**
+- **Chương IX. CAN THIỆP SỚM TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
   - Điều 156. Thực hiện can thiệp sớm tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
   - Điều 157. Các yêu cầu, biện pháp hạn chế đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài được can thiệp sớm
   - Điều 158. Xây dựng, cập nhật, thông qua phương án khắc phục
@@ -223,19 +223,19 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 166. Quản trị, điều hành và hoạt động của tổ chức tín dụng được kiểm soát đặc biệt
   - Điều 167. Đánh giá thực trạng tổ chức tín dụng được kiểm soát đặc biệt
   - Điều 168. Chấm dứt kiểm soát đặc biệt
-- **Mục 2. PHƯƠNG ÁN PHỤC HỒI TỔ CHỨC TÍN DỤNG**
+- **Mục 2. PHƯƠNG ÁN PHỤC HỒI TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT**
   - Điều 169. Xây dựng và phê duyệt phương án phục hồi
   - Điều 170. Nội dung phương án phục hồi
   - Điều 171. Biện pháp hỗ trợ thực hiện phương án phục hồi
   - Điều 172. Tổ chức thực hiện phương án phục hồi
   - Điều 173. Điều kiện đối với tổ chức tín dụng hỗ trợ
   - Điều 174. Quyền, nghĩa vụ của tổ chức tín dụng hỗ trợ
-- **Mục 3. PHƯƠNG ÁN SÁP NHẬP, HỢP NHẤT, CHUYỂN NHƯỢNG**
+- **Mục 3. PHƯƠNG ÁN SÁP NHẬP, HỢP NHẤT, CHUYỂN NHƯỢNG TOÀN BỘ CỔ PHẦN, PHẦN VỐN GÓP CỦA TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT**
   - Điều 175. Sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp của tổ chức tín dụng được kiểm soát đặc biệt
   - Điều 176. Xây dựng và phê duyệt phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp
   - Điều 177. Nội dung phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp
   - Điều 178. Tổ chức thực hiện phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp
-- **Mục 4. PHƯƠNG ÁN CHUYỂN GIAO BẮT BUỘC**
+- **Mục 4. PHƯƠNG ÁN CHUYỂN GIAO BẮT BUỘC NGÂN HÀNG THƯƠNG MẠI ĐƯỢC KIỂM SOÁT ĐẶC BIỆT**
   - Điều 179. Xây dựng, phê duyệt phương án chuyển giao bắt buộc ngân hàng thương mại được kiểm soát đặc biệt trong trường hợp có văn bản đề nghị của bên nhận chuyển giao bắt buộc
   - Điều 180. Xây dựng, phê duyệt phương án chuyển giao bắt buộc ngân hàng thương mại được kiểm soát đặc biệt trong trường hợp chỉ định bên nhận chuyển giao bắt buộc
   - Điều 181. Nội dung phương án chuyển giao bắt buộc
@@ -244,12 +244,12 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 184. Bên nhận chuyển giao bắt buộc
   - Điều 185. Quyền, nghĩa vụ của bên nhận chuyển giao bắt buộc
   - Điều 186. Xử lý cổ phần, phần vốn góp vượt giới hạn
-- **Mục 5. GIẢI THỂ, PHÁ SẢN TỔ CHỨC TÍN DỤNG**
+- **Mục 5. GIẢI THỂ, PHÁ SẢN TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT**
   - Điều 187. Giải thể tổ chức tín dụng được kiểm soát đặc biệt
   - Điều 188. Phá sản tổ chức tín dụng được kiểm soát đặc biệt
   - Điều 189. Nội dung phương án phá sản
   - Điều 190. Tổ chức thực hiện phương án phá sản
-- **Chương XI. XỬ LÝ TRƯỜNG HỢP TỔ CHỨC TÍN DỤNG**
+- **Chương XI. XỬ LÝ TRƯỜNG HỢP TỔ CHỨC TÍN DỤNG BỊ RÚT TIỀN HÀNG LOẠT; VAY, CHO VAY ĐẶC BIỆT**
   - Điều 191. Xử lý trường hợp tổ chức tín dụng bị rút tiền hàng loạt
   - Điều 192. Các trường hợp được vay đặc biệt
   - Điều 193. Thẩm quyền quyết định cho vay, lãi suất và tài sản bảo đảm của khoản vay đặc biệt
@@ -264,7 +264,7 @@ fetched_at: 2026-12-13T05:39:05.194690765+00:00
   - Điều 198c. Hoàn trả tài sản bảo đảm là vật chứng trong vụ án hình sự
   - Điều 199. Thứ tự ưu tiên thanh toán khi xử lý tài sản bảo đảm của khoản nợ xấu
   - Điều 200. Chuyển nhượng tài sản bảo đảm
-- **Chương XIII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN,**
+- **Chương XIII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ, PHONG TỎA VỐN, TÀI SẢN**
   - Điều 201. Tổ chức lại tổ chức tín dụng
   - Điều 202. Trường hợp giải thể, chấm dứt hoạt động tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
   - Điều 203. Phá sản tổ chức tín dụng
@@ -892,9 +892,7 @@ a) Sửa đổi, bổ sung Điều lệ của tổ chức tín dụng phù hợp
 
 b) Công bố nội dung thay đổi quy định tại các điểm a, b, c và d khoản 1 Điều này trong thời hạn 07 ngày làm việc kể từ ngày được Ngân hàng Nhà nước chấp thuận trên 01 phương tiện truyền thông của Ngân hàng Nhà nước và 01 tờ báo in trong 03 số liên tiếp hoặc trên 01 báo điện tử của Việt Nam.
 
-### Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,
-
-CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -1226,9 +1224,7 @@ d) Số lượng, tỷ lệ sở hữu cổ phần của người có liên quan
 
 6. Đối tượng cung cấp, công bố công khai thông tin phải bảo đảm thông tin cung cấp, công bố công khai trung thực, chính xác, đầy đủ, kịp thời và phải chịu trách nhiệm về việc cung cấp, công bố công khai thông tin đó.
 
-#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG
-
-LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
+#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
 ##### Điều 50. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
 
@@ -1746,9 +1742,7 @@ Trường hợp nội dung biểu quyết có xung đột lợi ích với thàn
 
 8. Quyền, nghĩa vụ khác theo quy định của pháp luật và Điều lệ của tổ chức tín dụng.
 
-#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY
-
-TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN
+#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN
 
 ##### Điều 73. Quyền, nghĩa vụ của chủ sở hữu của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
 
@@ -1866,9 +1860,7 @@ Trường hợp nội dung biểu quyết có xung đột lợi ích với thàn
 
 7. Quyền, nghĩa vụ khác theo quy định của pháp luật và Điều lệ của tổ chức tín dụng.
 
-#### Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN
-
-HAI THÀNH VIÊN TRỞ LÊN
+#### Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
 
 ##### Điều 77. Quyền, nghĩa vụ của thành viên góp vốn
 
@@ -2336,13 +2328,9 @@ _100/VBHN-VPQH · Chương IV > Mục 7_
 
 Hồ sơ, thủ tục chấp thuận người dự kiến được bổ nhiệm làm Tổng giám đốc (Giám đốc) chi nhánh ngân hàng nước ngoài, thông báo người được bổ nhiệm thực hiện theo quy định tại khoản 2 và khoản 3 Điều 44 của Luật này.
 
-### Chương V. HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG,
+### Chương V. HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
-CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
-
-#### Mục 1. QUY ĐỊNH CHUNG
-
-VỀ HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG
+#### Mục 1. QUY ĐỊNH CHUNG VỀ HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG
 
 ##### Điều 99. Nội dung hoạt động được phép của tổ chức tín dụng
 
@@ -2940,11 +2928,7 @@ Văn phòng đại diện nước ngoài được thực hiện các hoạt đ�
 
 5. Hoạt động khác theo quy định của pháp luật Việt Nam.
 
-### Chương VII. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN
-
-TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG,
-
-CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Chương VII. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 ##### Điều 134. Những trường hợp không được cấp tín dụng
 
@@ -3348,9 +3332,7 @@ _100/VBHN-VPQH · Chương VIII_
 
 4. Việc chuyển tiền và tài sản khác ra nước ngoài quy định tại các khoản 1, 2 và 3 Điều này được thực hiện theo quy định của pháp luật Việt Nam.
 
-### Chương IX. CAN THIỆP SỚM TỔ CHỨC TÍN DỤNG,
-
-CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Chương IX. CAN THIỆP SỚM TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 ##### Điều 156. Thực hiện can thiệp sớm tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
 
@@ -3636,9 +3618,7 @@ Ngân hàng Nhà nước xem xét, quyết định chấm dứt kiểm soát đ�
 
 4. Thẩm phán chỉ định Quản tài viên hoặc doanh nghiệp quản lý, thanh lý tài sản để tiến hành thủ tục phá sản tổ chức tín dụng được kiểm soát đặc biệt.
 
-#### Mục 2. PHƯƠNG ÁN PHỤC HỒI TỔ CHỨC TÍN DỤNG
-
-ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
+#### Mục 2. PHƯƠNG ÁN PHỤC HỒI TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
 
 ##### Điều 169. Xây dựng và phê duyệt phương án phục hồi
 
@@ -3772,9 +3752,7 @@ _100/VBHN-VPQH · Chương X > Mục 2_
 
 11. Áp dụng biện pháp hỗ trợ khác do Ngân hàng Nhà nước quyết định theo thẩm quyền.
 
-#### Mục 3. PHƯƠNG ÁN SÁP NHẬP, HỢP NHẤT, CHUYỂN NHƯỢNG
-
-TOÀN BỘ CỔ PHẦN, PHẦN VỐN GÓP CỦA TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
+#### Mục 3. PHƯƠNG ÁN SÁP NHẬP, HỢP NHẤT, CHUYỂN NHƯỢNG TOÀN BỘ CỔ PHẦN, PHẦN VỐN GÓP CỦA TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
 
 ##### Điều 175. Sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp của tổ chức tín dụng được kiểm soát đặc biệt
 
@@ -3834,9 +3812,7 @@ _100/VBHN-VPQH · Chương X > Mục 3_
 
 6. Trường hợp phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp của tổ chức tín dụng được kiểm soát đặc biệt không được Ngân hàng Nhà nước phê duyệt hoặc hết thời hạn thực hiện phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp mà tổ chức tín dụng được kiểm soát đặc biệt không thực hiện được phương án đó, Ban kiểm soát đặc biệt yêu cầu tổ chức tín dụng đề xuất và xây dựng phương án chuyển giao bắt buộc ngân hàng thương mại hoặc phương án giải thể hoặc phương án phá sản theo quy định của Luật này.
 
-#### Mục 4. PHƯƠNG ÁN CHUYỂN GIAO BẮT BUỘC
-
-NGÂN HÀNG THƯƠNG MẠI ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
+#### Mục 4. PHƯƠNG ÁN CHUYỂN GIAO BẮT BUỘC NGÂN HÀNG THƯƠNG MẠI ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
 
 ##### Điều 179. Xây dựng, phê duyệt phương án chuyển giao bắt buộc ngân hàng thương mại được kiểm soát đặc biệt trong trường hợp có văn bản đề nghị của bên nhận chuyển giao bắt buộc
 
@@ -4050,9 +4026,7 @@ a) Hoàn thành việc tăng vốn điều lệ theo phương án chuyển giao 
 
 b) Sau 01 năm, kể từ thời điểm quyết định chuyển giao bắt buộc có hiệu lực.
 
-#### Mục 5. GIẢI THỂ, PHÁ SẢN TỔ CHỨC TÍN DỤNG
-
-ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
+#### Mục 5. GIẢI THỂ, PHÁ SẢN TỔ CHỨC TÍN DỤNG ĐƯỢC KIỂM SOÁT ĐẶC BIỆT
 
 ##### Điều 187. Giải thể tổ chức tín dụng được kiểm soát đặc biệt
 
@@ -4130,9 +4104,7 @@ Tổ chức bảo hiểm tiền gửi xây dựng phương án tăng phí bảo 
 
 5. Trình tự, thủ tục phá sản tổ chức tín dụng thực hiện theo quy định tại Điều 203 của Luật này và pháp luật về phục hồi, phá sản.
 
-### Chương XI. XỬ LÝ TRƯỜNG HỢP TỔ CHỨC TÍN DỤNG
-
-BỊ RÚT TIỀN HÀNG LOẠT; VAY, CHO VAY ĐẶC BIỆT
+### Chương XI. XỬ LÝ TRƯỜNG HỢP TỔ CHỨC TÍN DỤNG BỊ RÚT TIỀN HÀNG LOẠT; VAY, CHO VAY ĐẶC BIỆT
 
 ##### Điều 191. Xử lý trường hợp tổ chức tín dụng bị rút tiền hàng loạt
 
@@ -4340,9 +4312,7 @@ _100/VBHN-VPQH · Chương XII_
 
 tín dụng Việt Nam thành lập và hoạt động theo quy định của pháp luật về các tổ chức tín dụng được quyền chuyển nhượng toàn bộ hoặc một phần dự án bất động sản là tài sản bảo đảm để thu hồi nợ theo quy định về chuyển nhượng toàn bộ hoặc một phần dự án bất động sản của Luật Kinh doanh bất động sản và quy định khác của pháp luật có liên quan nhưng không phải áp dụng quy định về điều kiện chủ thể kinh doanh bất động sản đối với bên chuyển nhượng dự án bất động sản của Luật Kinh doanh bất động sản.
 
-### Chương XIII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN,
-
-THANH LÝ, PHONG TỎA VỐN, TÀI SẢN
+### Chương XIII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ, PHONG TỎA VỐN, TÀI SẢN
 
 ##### Điều 201. Tổ chức lại tổ chức tín dụng
 

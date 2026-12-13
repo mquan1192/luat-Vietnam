@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:58:16.204217164+00:00
   - Điều 17. Các trường hợp hủy thầu
   - Điều 18. Trách nhiệm khi hủy thầu
   - Điều 19. Đào tạo, bồi dưỡng về đấu thầu
-- **Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU,**
+- **Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ VÀ TỔ CHỨC ĐẤU THẦU CHUYÊN NGHIỆP**
 - **Mục 1. HÌNH THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ**
   - Điều 20. Đấu thầu rộng rãi
   - Điều 21. Đấu thầu hạn chế
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:58:16.204217164+00:00
   - Điều 36. Trình duyệt kế hoạch lựa chọn nhà thầu
   - Điều 37. Thẩm định và phê duyệt kế hoạch lựa chọn nhà thầu
   - Điều 38. Quy trình lựa chọn nhà thầu
-- **Chương IV. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU, HỒ SƠ ĐỀ XUẤT;**
+- **Chương IV. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU, HỒ SƠ ĐỀ XUẤT; XÉT DUYỆT TRÚNG THẦU**
   - Điều 39. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
   - Điều 40. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ tư vấn
   - Điều 41. Phương pháp đánh giá hồ sơ đề xuất
@@ -122,7 +122,7 @@ fetched_at: 2026-12-13T05:58:16.204217164+00:00
   - Điều 70. Điều kiện ký kết hợp đồng
   - Điều 71. Hợp đồng với nhà đầu tư được lựa chọn
   - Điều 72. Bảo đảm thực hiện hợp đồng
-- **Chương IX. TRÁCH NHIỆM CỦA CÁC BÊN**
+- **Chương IX. TRÁCH NHIỆM CỦA CÁC BÊN TRONG LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ**
   - Điều 73. Trách nhiệm của người có thẩm quyền
   - Điều 74. Trách nhiệm của chủ đầu tư
   - Điều 75. Trách nhiệm của bên mời thầu
@@ -671,9 +671,7 @@ d) Định kỳ hàng năm báo cáo hoặc báo cáo theo yêu cầu của cơ 
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU,
-
-NHÀ ĐẦU TƯ VÀ TỔ CHỨC ĐẤU THẦU CHUYÊN NGHIỆP
+### Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ VÀ TỔ CHỨC ĐẤU THẦU CHUYÊN NGHIỆP
 
 #### Mục 1. HÌNH THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
 
@@ -1055,9 +1053,7 @@ d) Hoàn thiện, ký kết hợp đồng.
 
 8. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU, HỒ SƠ ĐỀ XUẤT;
-
-XÉT DUYỆT TRÚNG THẦU
+### Chương IV. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU, HỒ SƠ ĐỀ XUẤT; XÉT DUYỆT TRÚNG THẦU
 
 ##### Điều 39. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
 
@@ -1601,9 +1597,7 @@ b) Vi phạm thỏa thuận trong hợp đồng;
 
 c) Thực hiện hợp đồng chậm tiến độ do lỗi của mình nhưng từ chối gia hạn hiệu lực của bảo đảm thực hiện hợp đồng.
 
-### Chương IX. TRÁCH NHIỆM CỦA CÁC BÊN
-
-TRONG LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
+### Chương IX. TRÁCH NHIỆM CỦA CÁC BÊN TRONG LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
 
 ##### Điều 73. Trách nhiệm của người có thẩm quyền
 

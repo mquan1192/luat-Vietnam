@@ -306,11 +306,8 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN"
-      ]
+      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -528,10 +525,7 @@
     {
       "kind": "phan",
       "so": "hai",
-      "tieu_de": "XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI",
-      "noi_dung": [
-        "NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI"
-      ]
+      "tieu_de": "XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI"
     },
     {
       "kind": "chuong",

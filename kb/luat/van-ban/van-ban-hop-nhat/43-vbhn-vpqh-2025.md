@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:48:10.846050993+00:00
 - **Mục 1. QUY ĐỊNH CHUNG**
 - **Mục 2. LẬP, THẨM ĐỊNH DỰ ÁN VÀ QUYẾT ĐỊNH ĐẦU TƯ XÂY DỰNG**
 - **Mục 3. QUẢN LÝ THỰC HIỆN DỰ ÁN ĐẦU TƯ XÂY DỰNG**
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ**
 - **Chương IV. KHẢO SÁT XÂY DỰNG VÀ THIẾT KẾ XÂY DỰNG**
 - **Mục 1. KHẢO SÁT XÂY DỰNG**
 - **Mục 2. THIẾT KẾ XÂY DỰNG**
@@ -747,11 +747,7 @@ b) Bàn giao công trình cho cơ quan, đơn vị quản lý vận hành, khai 
 
 4. Khuyến khích chủ đầu tư, nhà thầu xây dựng đề xuất và áp dụng các giải pháp kỹ thuật, công nghệ và tổ chức quản lý hợp lý để rút ngắn thời gian xây dựng công trình.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,
-
-BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG,
-
-NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
 
 Điều 68. Quyền và nghĩa vụ của chủ đầu tư trong việc lập và quản lý thực hiện dự án đầu tư xây dựng
 

@@ -602,10 +602,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT",
-      "noi_dung": [
-        "AN TOÀN THÔNG TIN MẠNG"
-      ]
+      "tieu_de": "TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT AN TOÀN THÔNG TIN MẠNG"
     },
     {
       "kind": "dieu",
@@ -659,11 +656,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "AN TOÀN THÔNG TIN MẠNG"
-      ]
+      "tieu_de": "CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ AN TOÀN THÔNG TIN MẠNG",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -804,11 +798,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ NHẬP KHẨU SẢN PHẨM",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "AN TOÀN THÔNG TIN MẠNG"
-      ]
+      "tieu_de": "QUẢN LÝ NHẬP KHẨU SẢN PHẨM AN TOÀN THÔNG TIN MẠNG",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -839,10 +830,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHÁT TRIỂN NGUỒN NHÂN LỰC",
-      "noi_dung": [
-        "AN TOÀN THÔNG TIN MẠNG"
-      ]
+      "tieu_de": "PHÁT TRIỂN NGUỒN NHÂN LỰC AN TOÀN THÔNG TIN MẠNG"
     },
     {
       "kind": "dieu",

@@ -37,7 +37,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 4. Nguyên tắc bảo vệ môi trường
   - Điều 5. Chính sách của Nhà nước về bảo vệ môi trường
   - Điều 6. Các hành vi bị nghiêm cấm trong hoạt động bảo vệ môi trường
-- **Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG,**
+- **Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG, DI SẢN THIÊN NHIÊN**
 - **Mục 1. BẢO VỆ MÔI TRƯỜNG NƯỚC**
   - Điều 7. Quy định chung về bảo vệ môi trường nước mặt
   - Điều 8. Hoạt động bảo vệ môi trường nước mặt
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
 - **Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN**
   - Điều 20. Di sản thiên nhiên
   - Điều 21. Nội dung bảo vệ môi trường di sản thiên nhiên
-- **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH**
+- **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH**
   - Điều 22. Chiến lược bảo vệ môi trường quốc gia
   - Điều 23. Quy hoạch bảo vệ môi trường
   - Điều 24. Nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 25. Đối tượng phải thực hiện đánh giá môi trường chiến lược
   - Điều 26. Thực hiện đánh giá môi trường chiến lược
   - Điều 27. Nội dung đánh giá môi trường chiến lược
-- **Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ,**
+- **Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ, ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG**
   - Điều 28. Tiêu chí về môi trường để phân loại dự án đầu tư
   - Điều 29. Đánh giá sơ bộ tác động môi trường
 - **Mục 3. ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG**
@@ -91,8 +91,8 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 47. Quyền, nghĩa vụ của chủ dự án đầu tư, cơ sở được cấp giấy phép môi trường
   - Điều 48. Trách nhiệm của cơ quan cấp giấy phép môi trường
   - Điều 49. Đăng ký môi trường
-- **Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,**
-- **Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,**
+- **Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC**
+- **Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ**
   - Điều 50. Bảo vệ môi trường đối với khu kinh tế
   - Điều 51. Bảo vệ môi trường đối với khu sản xuất, kinh doanh, dịch vụ tập trung
   - Điều 52. Bảo vệ môi trường đối với cụm công nghiệp
@@ -117,7 +117,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 69. Bảo vệ môi trường trong quản lý chất ô nhiễm khó phân hủy và nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị có chứa chất ô nhiễm khó phân hủy
   - Điều 70. Bảo vệ môi trường trong nhập khẩu, tạm nhập, tái xuất, quá cảnh hàng hóa
   - Điều 71. Bảo vệ môi trường trong nhập khẩu phế liệu từ nước ngoài
-- **Chương VI. QUẢN LÝ CHẤT THẢI VÀ**
+- **Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT Ô NHIỄM KHÁC**
 - **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ CHẤT THẢI**
   - Điều 72. Yêu cầu về quản lý chất thải
   - Điều 73. Giảm thiểu, tái sử dụng, tái chế và xử lý chất thải nhựa, phòng, chống ô nhiễm rác thải nhựa đại dương
@@ -150,7 +150,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 94. Cơ sở dữ liệu quốc gia về biến đổi khí hậu
   - Điều 95. Báo cáo quốc gia ứng phó với biến đổi khí hậu
   - Điều 96. Thực hiện cam kết quốc tế về biến đổi khí hậu và bảo vệ tầng ô-dôn
-- **Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG,**
+- **Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG**
   - Điều 97. Hệ thống quy chuẩn kỹ thuật môi trường
   - Điều 98. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất lượng môi trường xung quanh; quy chuẩn kỹ thuật môi trường về giới hạn các chất ô nhiễm khó phân hủy trong nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hoá, thiết bị
   - Điều 99. Nguyên tắc xây dựng và áp dụng quy chuẩn kỹ thuật môi trường về chất thải, quản lý chất thải, quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất
@@ -160,7 +160,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 103. Tiêu chuẩn môi trường
   - Điều 104. Xây dựng, thẩm định và công bố tiêu chuẩn môi trường
   - Điều 105. Áp dụng kỹ thuật hiện có tốt nhất
-- **Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU**
+- **Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG**
 - **Mục 1. QUAN TRẮC MÔI TRƯỜNG**
   - Điều 106. Quy định chung về quan trắc môi trường
   - Điều 107. Hệ thống quan trắc môi trường
@@ -179,7 +179,7 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 118. Báo cáo công tác bảo vệ môi trường
   - Điều 119. Báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ
   - Điều 120. Báo cáo hiện trạng môi trường
-- **Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG**
+- **Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
 - **Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG**
   - Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
   - Điều 122. Trách nhiệm phòng ngừa sự cố môi trường
@@ -197,14 +197,14 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
   - Điều 133. Giải quyết bồi thường thiệt hại về môi trường
   - Điều 134. Chi phí bồi thường thiệt hại về môi trường
   - Điều 135. Giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường
-- **Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ**
+- **Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC BẢO VỆ MÔI TRƯỜNG**
 - **Mục 1. CÔNG CỤ KINH TẾ CHO BẢO VỆ MÔI TRƯỜNG**
   - Điều 136. Chính sách thuế, phí về bảo vệ môi trường
   - Điều 137. Ký quỹ bảo vệ môi trường
   - Điều 138. Chi trả dịch vụ hệ sinh thái tự nhiên
   - Điều 139. Tổ chức và phát triển thị trường các-bon
   - Điều 140. Bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường
-- **Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ**
+- **Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ VÀ PHÁT TRIỂN KINH TẾ MÔI TRƯỜNG**
   - Điều 141. Ưu đãi, hỗ trợ về bảo vệ môi trường
   - Điều 142. Kinh tế tuần hoàn
   - Điều 143. Phát triển ngành công nghiệp môi trường
@@ -224,16 +224,16 @@ fetched_at: 2026-12-13T05:39:10.195526827+00:00
 - **Chương XII. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ BẢO VỆ MÔI TRƯỜNG**
   - Điều 155. Nguyên tắc hội nhập và hợp tác quốc tế về bảo vệ môi trường
   - Điều 156. Trách nhiệm trong hội nhập và hợp tác quốc tế về bảo vệ môi trường
-- **Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC**
+- **Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI, TỔ CHỨC CHÍNH TRỊ XÃ HỘI - NGHỀ NGHIỆP, TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VÀ CỘNG ĐỒNG DÂN CƯ TRONG BẢO VỆ MÔI TRƯỜNG**
   - Điều 157. Trách nhiệm và quyền hạn của Mặt trận Tổ quốc Việt Nam
   - Điều 158. Trách nhiệm và quyền hạn của tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp
   - Điều 159. Quyền và nghĩa vụ của cộng đồng dân cư
-- **Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM,**
+- **Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM, TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ MÔI TRƯỜNG**
   - Điều 160. Kiểm tra chuyên ngành, thanh tra về bảo vệ môi trường, kiểm toán trong lĩnh vực môi trường
   - Điều 161. Xử lý vi phạm
   - Điều 162. Tranh chấp về môi trường
   - Điều 163. Khiếu nại, tố cáo về môi trường
-- **Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ MÔI TRƯỜNG**
   - Điều 164. Nội dung quản lý nhà nước về bảo vệ môi trường
   - Điều 165. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Chính phủ
   - Điều 166. Trách nhiệm quản lý nhà nước về bảo vệ môi trường của Bộ Nông nghiệp và Môi trường
@@ -446,9 +446,7 @@ _98/VBHN-VPQH · Chương I_
 
 14. Lợi dụng chức vụ, quyền hạn để làm trái quy định của pháp luật về bảo vệ môi trường.
 
-### Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG,
-
-DI SẢN THIÊN NHIÊN
+### Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG, DI SẢN THIÊN NHIÊN
 
 #### Mục 1. BẢO VỆ MÔI TRƯỜNG NƯỚC
 
@@ -742,11 +740,7 @@ _98/VBHN-VPQH · Chương II > Mục 4_
 
 4. Chính phủ quy định chi tiết khoản 1 Điều này.
 
-### Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH
-
-BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ
-
-MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH
+### Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH
 
 ##### Điều 22. Chiến lược bảo vệ môi trường quốc gia
 
@@ -864,9 +858,7 @@ l) Vấn đề cần lưu ý về bảo vệ môi trường (nếu có), kiến 
 
 3. Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết Điều này.
 
-#### Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ,
-
-ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG
+#### Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ, ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG
 
 ##### Điều 28. Tiêu chí về môi trường để phân loại dự án đầu tư
 
@@ -1424,15 +1416,9 @@ d) Cập nhật dữ liệu về đăng ký môi trường vào hệ thống th�
 
 9. Bộ trưởng Bộ Nông nghiệp và Môi trường quy định mẫu đăng ký môi trường và hướng dẫn việc tiếp nhận đăng ký môi trường.
 
-### Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,
+### Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC
 
-KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN;
-
-TRONG MỘT SỐ LĨNH VỰC
-
-#### Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,
-
-KINH DOANH, DỊCH VỤ
+#### Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ
 
 ##### Điều 50. Bảo vệ môi trường đối với khu kinh tế
 
@@ -2092,9 +2078,7 @@ d) Có văn bản cam kết về việc tái xuất hoặc xử lý phế liệu
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. QUẢN LÝ CHẤT THẢI VÀ
-
-KIỂM SOÁT CÁC CHẤT Ô NHIỄM KHÁC
+### Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT Ô NHIỄM KHÁC
 
 #### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ CHẤT THẢI
 
@@ -2720,9 +2704,7 @@ c) Xây dựng cơ chế, chính sách huy động và quản lý nguồn lực 
 
 2. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm tham gia triển khai thực hiện cam kết quốc tế về biến đổi khí hậu và bảo vệ tầng ô-dôn theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; báo cáo kết quả thực hiện gửi Bộ Nông nghiệp và Môi trường tổng hợp, báo cáo theo quy định.
 
-### Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG,
-
-TIÊU CHUẨN MÔI TRƯỜNG
+### Chương VIII. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG
 
 ##### Điều 97. Hệ thống quy chuẩn kỹ thuật môi trường
 
@@ -2908,9 +2890,7 @@ d) Khả năng tiết kiệm năng lượng;
 
 3. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với Bộ Khoa học và Công nghệ và các Bộ, cơ quan ngang Bộ có liên quan xây dựng, ban hành hướng dẫn kỹ thuật về áp dụng kỹ thuật hiện có tốt nhất hoặc xem xét công nhận kỹ thuật hiện có tốt nhất đã được áp dụng tại Nhóm các nước công nghiệp phát triển được phép áp dụng tại Việt Nam; rà soát, cập nhật, bổ sung danh mục kỹ thuật hiện có tốt nhất bảo đảm sự phù hợp với thực tế và mức độ phát triển của khoa học và công nghệ; hướng dẫn áp dụng kỹ thuật hiện có tốt nhất đối với từng loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường.
 
-### Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU
-
-MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
+### Chương IX. QUAN TRẮC MÔI TRƯỜNG, THÔNG TIN, CƠ SỞ DỮ LIỆU MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
 
 #### Mục 1. QUAN TRẮC MÔI TRƯỜNG
 
@@ -3294,9 +3274,7 @@ b) Báo cáo chuyên đề về hiện trạng môi trường quốc gia đượ
 
 5. Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn việc lập báo cáo hiện trạng môi trường; hướng dẫn việc triển khai thực hiện, lập báo cáo hiện trạng môi trường của các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh.
 
-### Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG
-
-VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
+### Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
 
 #### Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG
 
@@ -3626,9 +3604,7 @@ _98/VBHN-VPQH · Chương X > Mục 2_
 
 4. Chính phủ quy định chi tiết về giám định thiệt hại do suy giảm chức năng, tính hữu ích của môi trường.
 
-### Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ
-
-NGUỒN LỰC BẢO VỆ MÔI TRƯỜNG
+### Chương XI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC BẢO VỆ MÔI TRƯỜNG
 
 #### Mục 1. CÔNG CỤ KINH TẾ CHO BẢO VỆ MÔI TRƯỜNG
 
@@ -3758,9 +3734,7 @@ _98/VBHN-VPQH · Chương XI > Mục 1_
 
 3. Khuyến khích đối tượng không thuộc quy định tại khoản 2 Điều này mua bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường.
 
-#### Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ
-
-VÀ PHÁT TRIỂN KINH TẾ MÔI TRƯỜNG
+#### Mục 2. CHÍNH SÁCH ƯU ĐÃI, HỖ TRỢ VÀ PHÁT TRIỂN KINH TẾ MÔI TRƯỜNG
 
 ##### Điều 141. Ưu đãi, hỗ trợ về bảo vệ môi trường
 
@@ -4080,13 +4054,7 @@ _98/VBHN-VPQH · Chương XII_
 
 4. Bộ Nông nghiệp và Môi trường là cơ quan đầu mối tổng hợp các hoạt động hội nhập và hợp tác quốc tế về bảo vệ môi trường. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức thực hiện hội nhập và hợp tác quốc tế về bảo vệ môi trường trong phạm vi quản lý.
 
-### Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC
-
-CHÍNH TRỊ - XÃ HỘI, TỔ CHỨC CHÍNH TRỊ XÃ HỘI - NGHỀ NGHIỆP,
-
-TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VÀ CỘNG ĐỒNG DÂN CƯ
-
-TRONG BẢO VỆ MÔI TRƯỜNG
+### Chương XIII. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI, TỔ CHỨC CHÍNH TRỊ XÃ HỘI - NGHỀ NGHIỆP, TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VÀ CỘNG ĐỒNG DÂN CƯ TRONG BẢO VỆ MÔI TRƯỜNG
 
 ##### Điều 157. Trách nhiệm và quyền hạn của Mặt trận Tổ quốc Việt Nam
 
@@ -4136,9 +4104,7 @@ _98/VBHN-VPQH · Chương XIII_
 
 5. Cơ quan quản lý nhà nước về môi trường các cấp có trách nhiệm xây dựng hệ thống trực tuyến tiếp nhận, xử lý, trả lời phản ánh, kiến nghị của tổ chức, cá nhân và cộng đồng dân cư về bảo vệ môi trường.
 
-### Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM,
-
-TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ MÔI TRƯỜNG
+### Chương XIV. KIỂM TRA, THANH TRA, KIỂM TOÁN, XỬ LÝ VI PHẠM, TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ MÔI TRƯỜNG
 
 ##### Điều 160. Kiểm tra chuyên ngành, thanh tra về bảo vệ môi trường, kiểm toán trong lĩnh vực môi trường
 
@@ -4206,9 +4172,7 @@ _98/VBHN-VPQH · Chương XIV_
 
 2. Cá nhân có quyền tố cáo hành vi vi phạm pháp luật về bảo vệ môi trường với cơ quan, người có thẩm quyền theo quy định của pháp luật về tố cáo.
 
-### Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ BẢO VỆ MÔI TRƯỜNG
+### Chương XV. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ MÔI TRƯỜNG
 
 ##### Điều 164. Nội dung quản lý nhà nước về bảo vệ môi trường
 

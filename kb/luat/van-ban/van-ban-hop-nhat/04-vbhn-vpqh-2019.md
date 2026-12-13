@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T06:01:12.541041522+00:00
   - Điều 3
   - Điều 4
   - Điều 5
-- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN**
   - Điều 6
   - Điều 7
   - Điều 8
@@ -154,9 +154,7 @@ c) Xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, xúc phạm
 
 4. Lợi dụng hoạt động nghiệp vụ thư viện để truyền bá trái phép những nội dung quy định tại Điều này.
 
-### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
-
-TRONG HOẠT ĐỘNG THƯ VIỆN
+### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN
 
 ##### Điều 6
 

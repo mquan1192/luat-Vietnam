@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T05:47:29.595240791+00:00
   - Điều 36. Xây dựng, vận hành, bảo trì công trình hạ tầng đo đạc
   - Điều 37. Sử dụng mốc đo đạc
   - Điều 38. Bảo vệ công trình hạ tầng đo đạc
-- **Chương VI. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ;**
+- **Chương VI. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ; HẠ TẦNG DỮ LIỆU KHÔNG GIAN ĐỊA LÝ QUỐC GIA**
 - **Mục 1. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ**
   - Điều 39. Hệ thống thông tin, dữ liệu, sản phẩm đo đạc và bản đồ
   - Điều 40. Cơ sở dữ liệu đo đạc và bản đồ
@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T05:47:29.595240791+00:00
 - **Mục 3. XUẤT BẢN BẢN ĐỒ**
   - Điều 49. Yêu cầu đối với xuất bản bản đồ
   - Điều 50. Hoạt động xuất bản bản đồ
-- **Chương VII. ĐIỀU KIỆN KINH DOANH DỊCH VỤ ĐO ĐẠC VÀ BẢN ĐỒ;**
+- **Chương VII. ĐIỀU KIỆN KINH DOANH DỊCH VỤ ĐO ĐẠC VÀ BẢN ĐỒ; QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỒ**
   - Điều 51. Giấy phép hoạt động đo đạc và bản đồ
   - Điều 52. Điều kiện cấp giấy phép hoạt động đo đạc và bản đồ
   - Điều 53. Chứng chỉ hành nghề đo đạc và bản đồ
@@ -811,9 +811,7 @@ d) Tổ chức, cá nhân tổ chức bảo vệ công trình hạ tầng đo đ
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ;
-
-HẠ TẦNG DỮ LIỆU KHÔNG GIAN ĐỊA LÝ QUỐC GIA
+### Chương VI. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ; HẠ TẦNG DỮ LIỆU KHÔNG GIAN ĐỊA LÝ QUỐC GIA
 
 #### Mục 1. THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỒ
 
@@ -1079,11 +1077,7 @@ _55/VBHN-VPQH · Chương VI > Mục 3_
 
 3. Tổ chức, cá nhân xuất bản sản phẩm bản đồ không thuộc quy định tại khoản 1 và khoản 2 Điều này.
 
-### Chương VII. ĐIỀU KIỆN KINH DOANH DỊCH VỤ ĐO ĐẠC VÀ BẢN ĐỒ;
-
-QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG
-
-ĐO ĐẠC VÀ BẢN ĐỒ
+### Chương VII. ĐIỀU KIỆN KINH DOANH DỊCH VỤ ĐO ĐẠC VÀ BẢN ĐỒ; QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỒ
 
 ##### Điều 51. Giấy phép hoạt động đo đạc và bản đồ
 

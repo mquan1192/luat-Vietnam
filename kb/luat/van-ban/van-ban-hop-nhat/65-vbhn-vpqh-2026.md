@@ -39,8 +39,8 @@ fetched_at: 2026-12-13T05:40:21.207945367+00:00
   - Điều 6. Tuyên truyền, phổ biến, giáo dục về phòng, chống tham nhũng
   - Điều 7. Giám sát công tác phòng, chống tham nhũng
   - Điều 8. Các hành vi bị nghiêm cấm
-- **Chương II. PHÒNG NGỪA THAM NHŨNG**
-- **Mục 1. CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG**
+- **Chương II. PHÒNG NGỪA THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
+- **Mục 1. CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 9. Nguyên tắc công khai, minh bạch
   - Điều 10. Nội dung công khai, minh bạch
   - Điều 11. Hình thức công khai
@@ -50,19 +50,19 @@ fetched_at: 2026-12-13T05:40:21.207945367+00:00
   - Điều 15. Trách nhiệm giải trình
   - Điều 16. Báo cáo, công khai báo cáo về công tác phòng, chống tham nhũng
   - Điều 17. Tiêu chí đánh giá về công tác phòng, chống tham nhũng
-- **Mục 2. XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ**
+- **Mục 2. XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 18. Xây dựng, ban hành và thực hiện định mức, tiêu chuẩn, chế độ
   - Điều 19. Kiểm tra, thanh tra và xử lý vi phạm pháp luật về định mức, tiêu chuẩn, chế độ
-- **Mục 3. THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ,**
+- **Mục 3. THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 20. Quy tắc ứng xử của người có chức vụ, quyền hạn
   - Điều 21. Thẩm quyền ban hành quy tắc ứng xử của người có chức vụ, quyền hạn trong cơ quan, tổ chức, đơn vị
   - Điều 22. Tặng quà và nhận quà tặng
   - Điều 23. Kiểm soát xung đột lợi ích
-- **Mục 4. CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ,**
+- **Mục 4. CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 24. Nguyên tắc chuyển đổi vị trí công tác
   - Điều 25. Vị trí công tác và thời hạn phải định kỳ chuyển đổi
   - Điều 26. Kế hoạch chuyển đổi vị trí công tác
-- **Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ**
+- **Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT**
   - Điều 27. Cải cách hành chính
   - Điều 28. Ứng dụng khoa học, công nghệ, chuyển đổi số trong quản lý
   - Điều 29. Thanh toán không dùng tiền mặt
@@ -93,12 +93,12 @@ fetched_at: 2026-12-13T05:40:21.207945367+00:00
   - Điều 53. Trách nhiệm xây dựng, quản lý cơ sở dữ liệu quốc gia về kiểm soát tài sản, thu nhập
   - Điều 54. Bảo vệ, lưu trữ, khai thác, cung cấp thông tin cơ sở dữ liệu quốc gia về kiểm soát tài sản, thu nhập
 - **Chương III. PHÁT HIỆN THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
-- **Mục 1. CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA**
+- **Mục 1. CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 55. Công tác kiểm tra của cơ quan quản lý nhà nước
   - Điều 56. Công tác tự kiểm tra của cơ quan, tổ chức, đơn vị
   - Điều 57. Kiểm tra hoạt động chống tham nhũng trong Cơ quan thanh tra, Kiểm toán nhà nước, Cơ quan điều tra, Viện kiểm sát nhân dân, Tòa án nhân dân
   - Điều 58. Hình thức kiểm tra
-- **Mục 2. PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG**
+- **Mục 2. PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG GIÁM SÁT, THANH TRA, KIỂM TOÁN**
   - Điều 59. Phát hiện tham nhũng thông qua hoạt động giám sát của cơ quan dân cử, đại biểu dân cử và xử lý đề nghị của cơ quan dân cử, đại biểu dân cử
   - Điều 60. Phát hiện tham nhũng thông qua hoạt động thanh tra, kiểm toán
   - Điều 61. Thẩm quyền của Cơ quan thanh tra, Kiểm toán nhà nước trong thanh tra, kiểm toán vụ việc có dấu hiệu tham nhũng
@@ -111,25 +111,25 @@ fetched_at: 2026-12-13T05:40:21.207945367+00:00
   - Điều 67. Bảo vệ người phản ánh, tố cáo, báo cáo về hành vi tham nhũng
   - Điều 68. Khen thưởng người phản ánh, tố cáo, báo cáo về hành vi tham nhũng
   - Điều 69. Trách nhiệm của người phản ánh, tố cáo, báo cáo về hành vi tham nhũng
-- **Chương IV. CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN,**
+- **Chương IV. CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG**
   - Điều 70. Trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị trong phòng, chống tham nhũng
   - Điều 71. Trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị trong việc áp dụng biện pháp tạm đình chỉ công tác, tạm thời chuyển sang vị trí công tác khác
   - Điều 72. Trách nhiệm của người đứng đầu, cấp phó của người đứng đầu cơ quan, tổ chức, đơn vị khi để xảy ra tham nhũng trong cơ quan, tổ chức, đơn vị do mình quản lý, phụ trách
   - Điều 73. Xử lý trách nhiệm của người đứng đầu, cấp phó của người đứng đầu cơ quan, tổ chức, đơn vị khi để xảy ra tham nhũng trong cơ quan, tổ chức, đơn vị do mình quản lý, phụ trách
-- **Chương V. TRÁCH NHIỆM CỦA XÃ HỘI**
+- **Chương V. TRÁCH NHIỆM CỦA XÃ HỘI TRONG PHÒNG, CHỐNG THAM NHŨNG**
   - Điều 74. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận
   - Điều 75. Trách nhiệm của cơ quan báo chí, nhà báo
   - Điều 76. Trách nhiệm của doanh nghiệp, hiệp hội doanh nghiệp, hiệp hội ngành nghề
   - Điều 77. Trách nhiệm của công dân, Ban thanh tra nhân dân, Ban giám sát đầu tư của cộng đồng
-- **Chương VI. PHÒNG, CHỐNG THAM NHŨNG TRONG**
-- **Mục 1. XÂY DỰNG VĂN HÓA KINH DOANH**
+- **Chương VI. PHÒNG, CHỐNG THAM NHŨNG TRONG DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC**
+- **Mục 1. XÂY DỰNG VĂN HÓA KINH DOANH LÀNH MẠNH, KHÔNG THAM NHŨNG**
   - Điều 78. Quy tắc đạo đức nghề nghiệp, quy tắc đạo đức kinh doanh
   - Điều 79. Xây dựng quy tắc ứng xử, cơ chế kiểm soát nội bộ nhằm phòng ngừa tham nhũng
-- **Mục 2. ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI**
+- **Mục 2. ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC**
   - Điều 80. Áp dụng các biện pháp phòng, chống tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước
   - Điều 81. Thanh tra việc thực hiện pháp luật về phòng, chống tham nhũng đối với doanh nghiệp, tổ chức khu vực ngoài nhà nước
   - Điều 82. Phát hiện tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG THAM NHŨNG**
   - Điều 83. Đơn vị chuyên trách về chống tham nhũng
   - Điều 84. Trách nhiệm của Chính phủ, Bộ, cơ quan ngang Bộ
   - Điều 85. Trách nhiệm của Ủy ban nhân dân các cấp
@@ -140,11 +140,11 @@ fetched_at: 2026-12-13T05:40:21.207945367+00:00
   - Điều 89. Nguyên tắc chung về hợp tác quốc tế
   - Điều 90. Trách nhiệm thực hiện hợp tác quốc tế
   - Điều 91. Hợp tác quốc tế về thu hồi tài sản tham nhũng
-- **Chương IX. XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC**
+- **Chương IX. XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG**
 - **Mục 1. XỬ LÝ THAM NHŨNG**
   - Điều 92. Xử lý người có hành vi tham nhũng
   - Điều 93. Xử lý tài sản tham nhũng
-- **Mục 2. XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT**
+- **Mục 2. XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG**
   - Điều 94. Xử lý hành vi khác vi phạm pháp luật về phòng, chống tham nhũng trong cơ quan, tổ chức, đơn vị
   - Điều 95. Xử lý hành vi khác vi phạm pháp luật về phòng, chống tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước
 - **Chương X. ĐIỀU KHOẢN THI HÀNH**
@@ -330,13 +330,9 @@ d) Thực hiện không đúng quy định, phân biệt đối xử, đề ra t
 
 4. Bao che hành vi tham nhũng; cản trở, can thiệp trái pháp luật vào việc phát hiện, xử lý tham nhũng và các hành vi khác vi phạm pháp luật về phòng, chống tham nhũng quy định tại Mục 2 Chương IX của Luật này.
 
-### Chương II. PHÒNG NGỪA THAM NHŨNG
+### Chương II. PHÒNG NGỪA THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
-TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
-
-#### Mục 1. CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG
-
-CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 1. CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 9. Nguyên tắc công khai, minh bạch
 
@@ -464,9 +460,7 @@ d) Việc xử lý tham nhũng và thu hồi tài sản tham nhũng.
 
 2. Chính phủ quy định chi tiết tiêu chí đánh giá về công tác phòng, chống tham nhũng và trách nhiệm đánh giá về công tác phòng, chống tham nhũng của các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh.
 
-#### Mục 2. XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ
-
-TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 2. XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 18. Xây dựng, ban hành và thực hiện định mức, tiêu chuẩn, chế độ
 
@@ -496,9 +490,7 @@ a) Người cho phép sử dụng trái quy định về định mức, tiêu ch
 
 b) Người tự ý sử dụng trái quy định về định mức, tiêu chuẩn, chế độ phải hoàn trả phần giá trị mình sử dụng trái quy định và bồi thường thiệt hại.
 
-#### Mục 3. THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ,
-
-QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 3. THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 20. Quy tắc ứng xử của người có chức vụ, quyền hạn
 
@@ -566,9 +558,7 @@ c) Tạm thời chuyển người có xung đột lợi ích sang vị trí côn
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 4. CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ,
-
-QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 4. CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 24. Nguyên tắc chuyển đổi vị trí công tác
 
@@ -610,9 +600,7 @@ _65/VBHN-VPQH · Chương II > Mục 4_
 
 2. Kế hoạch chuyển đổi vị trí công tác phải nêu rõ mục đích, yêu cầu, trường hợp cụ thể phải chuyển đổi vị trí công tác, thời gian thực hiện chuyển đổi, quyền, nghĩa vụ của người phải chuyển đổi vị trí công tác và biện pháp tổ chức thực hiện.
 
-#### Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ
-
-TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT
+#### Mục 5. CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT
 
 ##### Điều 27. Cải cách hành chính
 
@@ -1096,9 +1084,7 @@ Cơ quan kiểm soát tài sản, thu nhập có trách nhiệm cung cấp bản
 
 ### Chương III. PHÁT HIỆN THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
-#### Mục 1. CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA
-
-CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 1. CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 55. Công tác kiểm tra của cơ quan quản lý nhà nước
 
@@ -1134,9 +1120,7 @@ _65/VBHN-VPQH · Chương III > Mục 1_
 
 2. Kiểm tra đột xuất được tiến hành khi phát hiện có dấu hiệu tham nhũng.
 
-#### Mục 2. PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG
-
-GIÁM SÁT, THANH TRA, KIỂM TOÁN
+#### Mục 2. PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG GIÁM SÁT, THANH TRA, KIỂM TOÁN
 
 ##### Điều 59. Phát hiện tham nhũng thông qua hoạt động giám sát của cơ quan dân cử, đại biểu dân cử và xử lý đề nghị của cơ quan dân cử, đại biểu dân cử
 
@@ -1246,9 +1230,7 @@ _65/VBHN-VPQH · Chương III > Mục 3_
 
 2. Người tố cáo hành vi tham nhũng phải chịu trách nhiệm về việc tố cáo của mình theo quy định của Luật Tố cáo.
 
-### Chương IV. CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN,
-
-TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG
+### Chương IV. CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG
 
 ##### Điều 70. Trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị trong phòng, chống tham nhũng
 
@@ -1300,9 +1282,7 @@ d) Bị xem xét tăng trách nhiệm trong trường hợp phát hiện hành v
 
 4. Người đứng đầu, cấp phó của người đứng đầu trong tổ chức chính trị, tổ chức chính trị - xã hội và tổ chức xã hội để xảy ra tham nhũng trong tổ chức mình ngoài việc bị xử lý theo quy định của Điều này còn bị xử lý theo điều lệ, quy chế, quy định của tổ chức đó.
 
-### Chương V. TRÁCH NHIỆM CỦA XÃ HỘI
-
-TRONG PHÒNG, CHỐNG THAM NHŨNG
+### Chương V. TRÁCH NHIỆM CỦA XÃ HỘI TRONG PHÒNG, CHỐNG THAM NHŨNG
 
 ##### Điều 74. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận
 
@@ -1348,13 +1328,9 @@ _65/VBHN-VPQH · Chương V_
 
 2. Ban thanh tra nhân dân, Ban giám sát đầu tư của cộng đồng, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện pháp luật về phòng, chống tham nhũng.
 
-### Chương VI. PHÒNG, CHỐNG THAM NHŨNG TRONG
+### Chương VI. PHÒNG, CHỐNG THAM NHŨNG TRONG DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC
 
-DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC
-
-#### Mục 1. XÂY DỰNG VĂN HÓA KINH DOANH
-
-LÀNH MẠNH, KHÔNG THAM NHŨNG
+#### Mục 1. XÂY DỰNG VĂN HÓA KINH DOANH LÀNH MẠNH, KHÔNG THAM NHŨNG
 
 ##### Điều 78. Quy tắc đạo đức nghề nghiệp, quy tắc đạo đức kinh doanh
 
@@ -1372,9 +1348,7 @@ _65/VBHN-VPQH · Chương VI > Mục 1_
 
 2. Hiệp hội doanh nghiệp, hiệp hội ngành nghề có trách nhiệm tổ chức, động viên, khuyến khích thành viên, hội viên xây dựng môi trường kinh doanh lành mạnh, không tham nhũng; giám sát việc chấp hành pháp luật về phòng, chống tham nhũng của thành viên, hội viên, tích cực tham gia vào việc hoàn thiện chính sách, pháp luật.
 
-#### Mục 2. ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI
-
-DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC
+#### Mục 2. ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC
 
 ##### Điều 80. Áp dụng các biện pháp phòng, chống tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước
 
@@ -1412,9 +1386,7 @@ _65/VBHN-VPQH · Chương VI > Mục 2_
 
 3. Cơ quan, tổ chức, đơn vị, cá nhân khi phát hiện hành vi tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước có trách nhiệm phản ánh, tố cáo, báo cáo theo quy định tại Mục 3 Chương III của Luật này.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC
-
-TRONG PHÒNG, CHỐNG THAM NHŨNG
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG THAM NHŨNG
 
 ##### Điều 83. Đơn vị chuyên trách về chống tham nhũng
 
@@ -1516,9 +1488,7 @@ _65/VBHN-VPQH · Chương VIII_
 
 3. Thanh tra Chính phủ, Bộ Tư pháp, Bộ Ngoại giao và cơ quan nhà nước có liên quan, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm phối hợp với Viện kiểm sát nhân dân tối cao trong hợp tác quốc tế về thu hồi tài sản tham nhũng.
 
-### Chương IX. XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC
-
-VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG
+### Chương IX. XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG
 
 #### Mục 1. XỬ LÝ THAM NHŨNG
 
@@ -1544,9 +1514,7 @@ _65/VBHN-VPQH · Chương IX > Mục 1_
 
 2. Thiệt hại do hành vi tham nhũng gây ra phải được khắc phục; người có hành vi tham nhũng gây thiệt hại phải bồi thường theo quy định của pháp luật.
 
-#### Mục 2. XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT
-
-VỀ PHÒNG, CHỐNG THAM NHŨNG
+#### Mục 2. XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG
 
 ##### Điều 94. Xử lý hành vi khác vi phạm pháp luật về phòng, chống tham nhũng trong cơ quan, tổ chức, đơn vị
 

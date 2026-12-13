@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T05:42:20.232453686+00:00
   - Điều 19. (được bãi bỏ)
   - Điều 20. Trách nhiệm của Bộ Tư pháp trong việc thẩm định điều ước quốc tế
   - Điều 21. Hồ sơ đề nghị kiểm tra, thẩm định điều ước quốc tế
-- **Mục 3. ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ,**
+- **Mục 3. ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ, ỦY NHIỆM THAM DỰ HỘI NGHỊ QUỐC TẾ**
   - Điều 22. Ủy quyền, ủy nhiệm
 - **Mục 4. TỔ CHỨC KÝ ĐIỀU ƯỚC QUỐC TẾ**
   - Điều 23. Rà soát, đối chiếu văn bản điều ước quốc tế
@@ -91,13 +91,13 @@ fetched_at: 2026-12-13T05:42:20.232453686+00:00
   - Điều 49. Thẩm quyền quyết định chấp nhận hoặc phản đối bảo lưu của bên ký kết nước ngoài
   - Điều 50. Trình tự, thủ tục quyết định chấp nhận hoặc phản đối bảo lưu của bên ký kết nước ngoài
   - Điều 51. Rút bảo lưu hoặc rút phản đối bảo lưu
-- **Chương IV. HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN**
+- **Chương IV. HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN ĐIỀU ƯỚC QUỐC TẾ**
   - Điều 52. Hiệu lực của điều ước quốc tế
   - Điều 53. Áp dụng tạm thời điều ước quốc tế
   - Điều 54. Sửa đổi, bổ sung, gia hạn điều ước quốc tế
   - Điều 55. Chấm dứt hiệu lực, từ bỏ, rút khỏi, tạm đình chỉ thực hiện điều ước quốc tế
   - Điều 56. Thông báo liên quan đến hiệu lực của điều ước quốc tế
-- **Chương V. LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI**
+- **Chương V. LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI ĐIỀU ƯỚC QUỐC TẾ**
   - Điều 57. Lưu chiểu điều ước quốc tế nhiều bên
   - Điều 58. Lưu trữ điều ước quốc tế
   - Điều 59. Sao lục điều ước quốc tế
@@ -472,9 +472,7 @@ b) Dự thảo hồ sơ trình về đề xuất ký điều ước quốc tế 
 
 3. Bộ Ngoại giao, Bộ Tư pháp tiếp nhận và kiểm tra hồ sơ đề nghị kiểm tra, thẩm định. Trường hợp hồ sơ không đúng theo quy định tại khoản 1 Điều này thì chậm nhất là 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Ngoại giao, Bộ Tư pháp đề nghị cơ quan đề xuất bổ sung, hoàn thiện hồ sơ.
 
-#### Mục 3. ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ,
-
-ỦY NHIỆM THAM DỰ HỘI NGHỊ QUỐC TẾ
+#### Mục 3. ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ, ỦY NHIỆM THAM DỰ HỘI NGHỊ QUỐC TẾ
 
 ##### Điều 22. Ủy quyền, ủy nhiệm
 
@@ -824,9 +822,7 @@ b) Văn bản điều ước quốc tế;
 
 c) Ý kiến của Bộ Ngoại giao, Bộ Tư pháp và cơ quan, tổ chức có liên quan.
 
-### Chương IV. HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN
-
-ĐIỀU ƯỚC QUỐC TẾ
+### Chương IV. HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN ĐIỀU ƯỚC QUỐC TẾ
 
 ##### Điều 52. Hiệu lực của điều ước quốc tế
 
@@ -916,9 +912,7 @@ Bộ Ngoại giao thông báo cho các cơ quan nhà nước có liên quan các
 
 3. Thông báo về ngày chấm dứt áp dụng tạm thời điều ước quốc tế, về việc sửa đổi, bổ sung, gia hạn điều ước quốc tế, việc chấm dứt hiệu lực, từ bỏ, rút khỏi, tạm đình chỉ thực hiện điều ước quốc tế trong thời hạn 10 ngày kể từ ngày việc chấm dứt áp dụng tạm thời, sửa đổi, bổ sung, gia hạn, chấm dứt hiệu lực, từ bỏ, rút khỏi, tạm đình chỉ thực hiện điều ước quốc tế có hiệu lực.
 
-### Chương V. LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI
-
-ĐIỀU ƯỚC QUỐC TẾ
+### Chương V. LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI ĐIỀU ƯỚC QUỐC TẾ
 
 ##### Điều 57. Lưu chiểu điều ước quốc tế nhiều bên
 

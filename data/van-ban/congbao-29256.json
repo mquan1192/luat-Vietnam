@@ -290,10 +290,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN,",
-      "noi_dung": [
-        "TỔ CHỨC, CÁ NHÂN TRONG QUẢN LÝ THUẾ"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG QUẢN LÝ THUẾ"
     },
     {
       "kind": "dieu",
@@ -1322,10 +1319,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "KHÔNG THU THUẾ, MIỄN THUẾ, GIẢM THUẾ; KHOANH TIỀN",
-      "noi_dung": [
-        "THUẾ NỢ; XÓA NỢ TIỀN THUẾ, TIỀN CHẬM NỘP, TIỀN PHẠT"
-      ]
+      "tieu_de": "KHÔNG THU THUẾ, MIỄN THUẾ, GIẢM THUẾ; KHOANH TIỀN THUẾ NỢ; XÓA NỢ TIỀN THUẾ, TIỀN CHẬM NỘP, TIỀN PHẠT"
     },
     {
       "kind": "muc",
@@ -1660,10 +1654,7 @@
     {
       "kind": "chuong",
       "so": "XII",
-      "tieu_de": "TỔ CHỨC KINH DOANH DỊCH VỤ LÀM THỦ TỤC VỀ THUẾ,",
-      "noi_dung": [
-        "LÀM THỦ TỤC HẢI QUAN"
-      ]
+      "tieu_de": "TỔ CHỨC KINH DOANH DỊCH VỤ LÀM THỦ TỤC VỀ THUẾ, LÀM THỦ TỤC HẢI QUAN"
     },
     {
       "kind": "dieu",
@@ -2022,11 +2013,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "BIỆN PHÁP ÁP DỤNG TRONG THANH TRA THUẾ ĐỐI VỚI",
-      "vi_tri": "Chương XIII",
-      "noi_dung": [
-        "TRƯỜNG HỢP CÓ DẤU HIỆU TRỐN THUẾ"
-      ]
+      "tieu_de": "BIỆN PHÁP ÁP DỤNG TRONG THANH TRA THUẾ ĐỐI VỚI TRƯỜNG HỢP CÓ DẤU HIỆU TRỐN THUẾ",
+      "vi_tri": "Chương XIII"
     },
     {
       "kind": "dieu",
@@ -2072,10 +2060,7 @@
     {
       "kind": "chuong",
       "so": "XIV",
-      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH",
-      "noi_dung": [
-        "VỀ QUẢN LÝ THUẾ"
-      ]
+      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN LÝ THUẾ"
     },
     {
       "kind": "dieu",

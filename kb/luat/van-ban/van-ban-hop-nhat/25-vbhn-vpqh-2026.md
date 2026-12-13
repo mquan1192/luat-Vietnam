@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T05:41:47.219932227+00:00
   - Điều 5. Nguyên tắc quản lý, điều tiết giá của Nhà nước
   - Điều 6. Công khai thông tin về giá, thẩm định giá
   - Điều 7. Các hành vi bị nghiêm cấm trong lĩnh vực giá, thẩm định giá
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ**
   - Điều 8. Quyền của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
   - Điều 9. Nghĩa vụ của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
   - Điều 10. Quyền của người tiêu dùng
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:41:47.219932227+00:00
   - Điều 31. Mục đích, yêu cầu kiểm tra yếu tố hình thành giá
   - Điều 32. Thẩm quyền, trách nhiệm kiểm tra yếu tố hình thành giá
   - Điều 33. Thực hiện kiểm tra yếu tố hình thành giá
-- **Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG,**
+- **Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG, CƠ SỞ DỮ LIỆU VỀ GIÁ**
   - Điều 34. Hoạt động tổng hợp, phân tích, dự báo giá thị trường
   - Điều 35. Nguyên tắc tổng hợp, phân tích, dự báo giá thị trường
   - Điều 36. Báo cáo tổng hợp, phân tích, dự báo giá thị trường
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:41:47.219932227+00:00
   - Điều 64. Thông báo kết quả thẩm định giá và báo cáo thẩm định giá
   - Điều 65. Chi phí thẩm định giá
   - Điều 66. Hồ sơ thẩm định giá của Nhà nước
-- **Chương VII. THANH TRA TRONG LĨNH VỰC GIÁ, KIỂM TRA VIỆC**
+- **Chương VII. THANH TRA TRONG LĨNH VỰC GIÁ, KIỂM TRA VIỆC CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ**
   - Điều 67. Mục đích của thanh tra, kiểm tra
   - Điều 68. Nguyên tắc thanh tra, kiểm tra
   - Điều 69. Thời hạn thanh tra, kiểm tra
@@ -366,11 +366,7 @@ c) Mua chuộc, hối lộ; câu kết, thỏa thuận để làm sai lệch m�
 
 8. Cơ quan, tổ chức, cá nhân ban hành văn bản có các hình thức, điều kiện nhằm hạn chế hoạt động của doanh nghiệp thẩm định giá và thẩm định viên về giá trái quy định của Luật này.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-KINH DOANH HÀNG HÓA, DỊCH VỤ
-
-VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
+### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
 
 ##### Điều 8. Quyền của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
 
@@ -906,9 +902,7 @@ d) Kết thúc kiểm tra, cơ quan kiểm tra có báo cáo kết quả kiểm 
 
 3. Trong quá trình kiểm tra, trường hợp phát hiện hành vi vi phạm, cơ quan kiểm tra có trách nhiệm xử lý hoặc chuyển cơ quan có thẩm quyền xử lý theo quy định của pháp luật.
 
-### Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG,
-
-CƠ SỞ DỮ LIỆU VỀ GIÁ
+### Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG, CƠ SỞ DỮ LIỆU VỀ GIÁ
 
 ##### Điều 34. Hoạt động tổng hợp, phân tích, dự báo giá thị trường
 
@@ -1478,9 +1472,7 @@ e) Tài liệu khác có liên quan đến việc thẩm định giá (nếu có
 
 2. Hội đồng thẩm định giá có trách nhiệm bàn giao hồ sơ, tài liệu liên quan đến hoạt động thẩm định giá của hội đồng thẩm định giá cho cơ quan, tổ chức, người có thẩm quyền thành lập hội đồng thẩm định giá để phục vụ lưu trữ.
 
-### Chương VII. THANH TRA TRONG LĨNH VỰC GIÁ, KIỂM TRA VIỆC
-
-CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ
+### Chương VII. THANH TRA TRONG LĨNH VỰC GIÁ, KIỂM TRA VIỆC CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ
 
 ##### Điều 67. Mục đích của thanh tra, kiểm tra
 

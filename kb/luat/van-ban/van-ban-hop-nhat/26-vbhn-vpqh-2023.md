@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:53:35.054389362+00:00
   - Điều 29. Trách nhiệm của Thủ tướng Chính phủ
   - Điều 30. Thẩm quyền ban hành văn bản
   - Điều 31. Phó Thủ tướng Chính phủ
-- **Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG,**
+- **Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG, THỦ TRƯỞNG CƠ QUAN NGANG BỘ**
   - Điều 32. Bộ trưởng, Thủ trưởng cơ quan ngang bộ
   - Điều 33. Nhiệm vụ và quyền hạn của Bộ trưởng, Thủ trưởng cơ quan ngang bộ với tư cách là thành viên Chính phủ
   - Điều 34. Nhiệm vụ và quyền hạn của Bộ trưởng, Thủ trưởng cơ quan ngang bộ với tư cách là người đứng đầu bộ, cơ quan ngang bộ
@@ -548,9 +548,7 @@ _26/VBHN-VPQH · Chương III_
 
 2. Khi Thủ tướng Chính phủ vắng mặt, một Phó Thủ tướng Chính phủ được Thủ tướng Chính phủ ủy nhiệm thay mặt Thủ tướng Chính phủ lãnh đạo công tác của Chính phủ.
 
-### Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG,
-
-THỦ TRƯỞNG CƠ QUAN NGANG BỘ
+### Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG, THỦ TRƯỞNG CƠ QUAN NGANG BỘ
 
 ##### Điều 32. Bộ trưởng, Thủ trưởng cơ quan ngang bộ
 

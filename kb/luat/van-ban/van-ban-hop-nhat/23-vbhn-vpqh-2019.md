@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T06:00:05.418383378+00:00
   - Điều 8. Chức vụ, cấp bậc quân hàm của hạ sĩ quan, binh sĩ
   - Điều 9. Quyền và nghĩa vụ của hạ sĩ quan, binh sĩ
   - Điều 10. Các hành vi bị nghiêm cấm
-- **Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN**
+- **Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ**
   - Điều 11. Nguyên tắc đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự
   - Điều 12. Đối tượng đăng ký nghĩa vụ quân sự
   - Điều 13. Đối tượng không được đăng ký nghĩa vụ quân sự
@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T06:00:05.418383378+00:00
   - Điều 18. Đăng ký phục vụ trong ngạch dự bị
   - Điều 19. Đưa ra khỏi danh sách đăng ký nghĩa vụ quân sự
   - Điều 20. Trách nhiệm, quyền hạn của cơ quan, tổ chức, cá nhân trong đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự
-- **Chương III. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ**
+- **Chương III. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ VÀ HẠ SĨ QUAN, BINH SĨ DỰ BỊ**
 - **Mục 1. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ**
   - Điều 21. Thời hạn phục vụ tại ngũ của hạ sĩ quan, binh sĩ
   - Điều 22. Cách tính thời gian phục vụ tại ngũ của hạ sĩ quan, binh sĩ
@@ -87,11 +87,11 @@ fetched_at: 2026-12-13T06:00:05.418383378+00:00
   - Điều 43. Điều kiện xuất ngũ
   - Điều 44. Thẩm quyền, trách nhiệm giải quyết xuất ngũ
   - Điều 45. Trách nhiệm của hạ sĩ quan, binh sĩ xuất ngũ
-- **Chương V. NHẬP NGŨ THEO LỆNH ĐỘNG VIÊN, XUẤT NGŨ**
+- **Chương V. NHẬP NGŨ THEO LỆNH ĐỘNG VIÊN, XUẤT NGŨ KHI BÃI BỎ TÌNH TRẠNG CHIẾN TRANH HOẶC TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG**
   - Điều 46. Gọi nhập ngũ khi có lệnh động viên
   - Điều 47. Trách nhiệm của cơ quan, tổ chức, cá nhân trong thực hiện lệnh động viên
   - Điều 48. Xuất ngũ khi có lệnh bãi bỏ tình trạng chiến tranh hoặc tình trạng khẩn cấp về quốc phòng
-- **Chương VI. CHẾ ĐỘ, CHÍNH SÁCH VÀ NGÂN SÁCH BẢO ĐẢM**
+- **Chương VI. CHẾ ĐỘ, CHÍNH SÁCH VÀ NGÂN SÁCH BẢO ĐẢM TRONG VIỆC THỰC HIỆN NGHĨA VỤ QUÂN SỰ**
   - Điều 49. Chế độ chính sách của công dân trong thời gian đăng ký nghĩa vụ quân sự, khám, kiểm tra sức khỏe
   - Điều 50. Chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân
   - Điều 51. Chế độ, chính sách đối với hạ sĩ quan, binh sĩ dự bị
@@ -284,9 +284,7 @@ _23/VBHN-VPQH · Chương I_
 
 6. Xâm phạm thân thể, sức khỏe; xúc phạm danh dự, nhân phẩm của hạ sĩ quan, binh sĩ.
 
-### Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN
-
-TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
+### Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
 
 ##### Điều 11. Nguyên tắc đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự
 
@@ -422,9 +420,7 @@ c) Phối hợp với cơ quan quân sự địa phương và cơ quan liên qua
 
 6. Cơ quan, tổ chức có trách nhiệm phối hợp với cơ quan quân sự cùng cấp thực hiện quy định về đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự.
 
-### Chương III. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ
-
-VÀ HẠ SĨ QUAN, BINH SĨ DỰ BỊ
+### Chương III. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ VÀ HẠ SĨ QUAN, BINH SĨ DỰ BỊ
 
 #### Mục 1. PHỤC VỤ CỦA HẠ SĨ QUAN, BINH SĨ TẠI NGŨ
 
@@ -770,11 +766,7 @@ _23/VBHN-VPQH · Chương IV > Mục 3_
 
 Hạ sĩ quan, binh sĩ xuất ngũ; hạ sĩ quan, chiến sĩ hoàn thành thực hiện nghĩa vụ tham gia Công an nhân dân khi về nơi cư trú hoặc nơi làm việc, học tập trong thời hạn 15 ngày làm việc phải đến cơ quan đăng ký nghĩa vụ quân sự để đăng ký phục vụ trong ngạch dự bị.
 
-### Chương V. NHẬP NGŨ THEO LỆNH ĐỘNG VIÊN, XUẤT NGŨ
-
-KHI BÃI BỎ TÌNH TRẠNG CHIẾN TRANH
-
-HOẶC TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG
+### Chương V. NHẬP NGŨ THEO LỆNH ĐỘNG VIÊN, XUẤT NGŨ KHI BÃI BỎ TÌNH TRẠNG CHIẾN TRANH HOẶC TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG
 
 ##### Điều 46. Gọi nhập ngũ khi có lệnh động viên
 
@@ -802,9 +794,7 @@ _23/VBHN-VPQH · Chương V_
 
 2. Thẩm quyền, trách nhiệm giải quyết cụ thể việc xuất ngũ đối với hạ sĩ quan, binh sĩ được thực hiện theo quy định tại Điều 44 của Luật này.
 
-### Chương VI. CHẾ ĐỘ, CHÍNH SÁCH VÀ NGÂN SÁCH BẢO ĐẢM
-
-TRONG VIỆC THỰC HIỆN NGHĨA VỤ QUÂN SỰ
+### Chương VI. CHẾ ĐỘ, CHÍNH SÁCH VÀ NGÂN SÁCH BẢO ĐẢM TRONG VIỆC THỰC HIỆN NGHĨA VỤ QUÂN SỰ
 
 ##### Điều 49. Chế độ chính sách của công dân trong thời gian đăng ký nghĩa vụ quân sự, khám, kiểm tra sức khỏe
 

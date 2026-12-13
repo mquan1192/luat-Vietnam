@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:38:30.843158759+00:00
   - Điều 13. Trách nhiệm của cơ quan, tổ chức, đơn vị trong công tác thi đua, khen thưởng
   - Điều 14. Trách nhiệm của cá nhân, tổ chức Việt Nam khi nhận hình thức khen thưởng của cá nhân, tổ chức nước ngoài
   - Điều 15. Hành vi bị nghiêm cấm trong thi đua, khen thưởng
-- **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA**
+- **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA**
   - Điều 16. Hình thức, phạm vi tổ chức thi đua
   - Điều 17. Nội dung tổ chức phong trào thi đua
   - Điều 18. Thẩm quyền phát động, chỉ đạo phong trào thi đua
@@ -114,8 +114,8 @@ fetched_at: 2026-12-13T05:38:30.843158759+00:00
   - Điều 74. Bằng khen của Bộ, ban, ngành, tỉnh
   - Điều 75. Giấy khen
   - Điều 76. Hình thức bằng khen, giấy khen khác
-- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG;**
-- **Mục 1. THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG,**
+- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG; THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA VÀ HÌNH THỨC KHEN THƯỞNG**
+- **Mục 1. THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG, TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG**
   - Điều 77. Thẩm quyền của Chủ tịch nước
   - Điều 78. Thẩm quyền của Chính phủ, Thủ tướng Chính phủ
   - Điều 79. Thẩm quyền của Ủy ban Thường vụ Quốc hội, Bộ trưởng, Thủ trưởng các Bộ, ban, ngành, Chủ tịch Ủy ban nhân dân cấp tỉnh
@@ -367,9 +367,7 @@ _115/VBHN-VPQH · Chương I_
 
 6. Sử dụng quỹ thi đua, khen thưởng trái quy định của pháp luật.
 
-### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA
-
-VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
+### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
 
 ##### Điều 16. Hình thức, phạm vi tổ chức thi đua
 
@@ -1639,15 +1637,9 @@ _115/VBHN-VPQH · Chương III > Mục 5_
 
 4. Việc khen thưởng bằng hình thức giấy khen đối với cá nhân, tập thể người đang học tập tại cơ sở giáo dục thuộc hệ thống giáo dục quốc dân do Bộ trưởng Bộ Giáo dục và Đào tạo hoặc người đứng đầu Bộ, ngành, tổ chức quản lý cơ sở giáo dục quy định.
 
-### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG;
+### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG; THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA VÀ HÌNH THỨC KHEN THƯỞNG
 
-THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA
-
-VÀ HÌNH THỨC KHEN THƯỞNG
-
-#### Mục 1. THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG,
-
-TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG
+#### Mục 1. THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG, TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG
 
 ##### Điều 77. Thẩm quyền của Chủ tịch nước
 

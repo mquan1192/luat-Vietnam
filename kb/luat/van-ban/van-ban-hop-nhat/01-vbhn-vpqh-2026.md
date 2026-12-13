@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T05:42:39.234912131+00:00
 - **Chương IV. CHẤT LƯỢNG VÀ GIÁ CƯỚC DỊCH VỤ BƯU CHÍNH**
   - Điều 27. Chất lượng dịch vụ bưu chính
   - Điều 28. Giá cước dịch vụ bưu chính
-- **Chương V. QUYỀN VÀ NGHĨA VỤ CỦA DOANH NGHIỆP CUNG ỨNG**
+- **Chương V. QUYỀN VÀ NGHĨA VỤ CỦA DOANH NGHIỆP CUNG ỨNG DỊCH VỤ BƯU CHÍNH, NGƯỜI SỬ DỤNG DỊCH VỤ BƯU CHÍNH**
   - Điều 29. Quyền và nghĩa vụ của doanh nghiệp cung ứng dịch vụ bưu chính
   - Điều 30. Quyền và nghĩa vụ của người sử dụng dịch vụ bưu chính
 - **Chương VI. HOẠT ĐỘNG BƯU CHÍNH CÔNG ÍCH**
@@ -74,13 +74,13 @@ fetched_at: 2026-12-13T05:42:39.234912131+00:00
   - Điều 35. Tem Bưu chính Việt Nam
   - Điều 36. Sử dụng tem bưu chính để thanh toán trước giá cước dịch vụ bưu chính
   - Điều 37. Sử dụng tem bưu chính để kinh doanh, sưu tập
-- **Chương VIII. GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI**
+- **Chương VIII. GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI TRONG CUNG ỨNG VÀ SỬ DỤNG DỊCH VỤ BƯU CHÍNH**
   - Điều 38. Khiếu nại trong cung ứng và sử dụng dịch vụ bưu chính
   - Điều 39. Giải quyết tranh chấp trong cung ứng và sử dụng dịch vụ bưu chính
   - Điều 40. Nguyên tắc bồi thường thiệt hại trong cung ứng và sử dụng dịch vụ bưu chính
   - Điều 41. Trách nhiệm bồi thường thiệt hại của doanh nghiệp cung ứng dịch vụ bưu chính
   - Điều 42. Trách nhiệm bồi thường thiệt hại của người sử dụng dịch vụ bưu chính
-- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ**
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG BƯU CHÍNH**
   - Điều 43. Trách nhiệm quản lý nhà nước về hoạt động bưu chính
   - Điều 44. Trách nhiệm của Bộ Thông tin và Truyền thông
 - **Chương X. ĐIỀU KHOẢN THI HÀNH**
@@ -578,9 +578,7 @@ c) Thông báo với cơ quan nhà nước có thẩm quyền về bưu chính g
 
 d) Niêm yết công khai giá cước dịch vụ bưu chính.
 
-### Chương V. QUYỀN VÀ NGHĨA VỤ CỦA DOANH NGHIỆP CUNG ỨNG
-
-DỊCH VỤ BƯU CHÍNH, NGƯỜI SỬ DỤNG DỊCH VỤ BƯU CHÍNH
+### Chương V. QUYỀN VÀ NGHĨA VỤ CỦA DOANH NGHIỆP CUNG ỨNG DỊCH VỤ BƯU CHÍNH, NGƯỜI SỬ DỤNG DỊCH VỤ BƯU CHÍNH
 
 ##### Điều 29. Quyền và nghĩa vụ của doanh nghiệp cung ứng dịch vụ bưu chính
 
@@ -762,9 +760,7 @@ c) Tem bưu chính đã có quyết định thu hồi của cơ quan nhà nướ
 
 d) Tem bưu chính nước ngoài có nội dung và nguồn gốc xuất xứ không phù hợp theo thông báo của cơ quan bưu chính các nước thành viên Liên minh Bưu chính Thế giới và các hiệp hội sưu tập tem.
 
-### Chương VIII. GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI
-
-TRONG CUNG ỨNG VÀ SỬ DỤNG DỊCH VỤ BƯU CHÍNH
+### Chương VIII. GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI TRONG CUNG ỨNG VÀ SỬ DỤNG DỊCH VỤ BƯU CHÍNH
 
 ##### Điều 38. Khiếu nại trong cung ứng và sử dụng dịch vụ bưu chính
 
@@ -854,9 +850,7 @@ b) Bưu gửi đã được chấp nhận đúng thỏa thuận trong hợp đ�
 
 c) Doanh nghiệp cung ứng dịch vụ bưu chính không thực hiện các quy định về khiếu nại, giải quyết tranh chấp quy định tại Điều 38 và Điều 39 của Luật này.
 
-### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ
-
-HOẠT ĐỘNG BƯU CHÍNH
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG BƯU CHÍNH
 
 ##### Điều 43. Trách nhiệm quản lý nhà nước về hoạt động bưu chính
 

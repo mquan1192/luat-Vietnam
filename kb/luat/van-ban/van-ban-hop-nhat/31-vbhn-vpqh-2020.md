@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:57:37.983360491+00:00
   - Điều 19. Giám sát công tác xử lý vi phạm hành chính
   - Điều 20. Áp dụng Luật xử lý vi phạm hành chính đối với hành vi vi phạm hành chính ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - **Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH**
-- **Chương I. CÁC HÌNH THỨC XỬ PHẠT**
+- **Chương I. CÁC HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
 - **Mục 1. CÁC HÌNH THỨC XỬ PHẠT**
   - Điều 21. Các hình thức xử phạt và nguyên tắc áp dụng
   - Điều 22. Cảnh cáo
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:57:37.983360491+00:00
   - Điều 35. Buộc loại bỏ yếu tố vi phạm trên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm
   - Điều 36. Buộc thu hồi sản phẩm, hàng hóa không bảo đảm chất lượng
   - Điều 37. Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật
-- **Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH**
+- **Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
   - Điều 39. Thẩm quyền của Công an nhân dân
   - Điều 40. Thẩm quyền của Bộ đội biên phòng
@@ -98,7 +98,7 @@ fetched_at: 2026-12-13T05:57:37.983360491+00:00
   - Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả
   - Điều 53. Thay đổi tên gọi, nhiệm vụ, quyền hạn của chức danh có thẩm quyền xử phạt vi phạm hành chính
   - Điều 54. Giao quyền xử phạt
-- **Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT**
+- **Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT**
 - **Mục 1. THỦ TỤC XỬ PHẠT**
   - Điều 55. Buộc chấm dứt hành vi vi phạm hành chính
   - Điều 56. Xử phạt vi phạm hành chính không lập biên bản
@@ -517,9 +517,7 @@ Công dân, tổ chức Việt Nam vi phạm pháp luật hành chính của nư
 
 ### Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH
 
-### Chương I. CÁC HÌNH THỨC XỬ PHẠT
-
-VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+### Chương I. CÁC HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 #### Mục 1. CÁC HÌNH THỨC XỬ PHẠT
 
@@ -727,9 +725,7 @@ _31/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
 
 Cá nhân, tổ chức vi phạm phải nộp lại số lợi bất hợp pháp là tiền, tài sản, giấy tờ và vật có giá có được từ vi phạm hành chính mà cá nhân, tổ chức đó đã thực hiện để sung vào ngân sách nhà nước hoặc hoàn trả cho đối tượng bị chiếm đoạt; phải nộp lại số tiền bằng với giá trị tang vật, phương tiện vi phạm hành chính nếu tang vật, phương tiện đó đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
 
-### Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH
-
-VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+### Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
 
@@ -1457,9 +1453,7 @@ _31/VBHN-VPQH · Phần thứ hai > Chương II_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
-
-VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
+### Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
 
 #### Mục 1. THỦ TỤC XỬ PHẠT
 

@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T06:03:59.777544101+00:00
   - Điều 23. Sử dụng ngôn ngữ trong khám bệnh, chữa bệnh tại Việt Nam của người nước ngoài, người Việt Nam định cư ở nước ngoài
   - Điều 24. Xác nhận quá trình thực hành
   - Điều 25. Chứng chỉ hành nghề
-- **Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC**
+- **Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI VÀ THU HỒI CHỨNG CHỈ HÀNH NGHỀ**
   - Điều 26. Thẩm quyền cấp, cấp lại và thu hồi chứng chỉ hành nghề
   - Điều 27. Hồ sơ cấp, cấp lại chứng chỉ hành nghề
   - Điều 28. Thủ tục cấp, cấp lại chứng chỉ hành nghề
@@ -83,24 +83,24 @@ fetched_at: 2026-12-13T06:03:59.777544101+00:00
   - Điều 39. Nghĩa vụ đối với xã hội
   - Điều 40. Nghĩa vụ thực hiện đạo đức nghề nghiệp
 - **Chương IV. CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
-- **Mục 1. HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN**
+- **Mục 1. HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN HOẠT ĐỘNG CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 41. Các hình thức tổ chức của cơ sở khám bệnh, chữa bệnh
   - Điều 42. Điều kiện hoạt động của cơ sở khám bệnh, chữa bệnh
   - Điều 43. Điều kiện cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 44. Giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
-- **Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI,**
+- **Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI, ĐIỀU CHỈNH VÀ THU HỒI GIẤY PHÉP HOẠT ĐỘNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 45. Thẩm quyền cấp, cấp lại, điều chỉnh và thu hồi giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 46. Hồ sơ đề nghị cấp, cấp lại hoặc điều chỉnh giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 47. Thủ tục cấp, cấp lại, điều chỉnh giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 48. Thu hồi và đình chỉ giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 49. Lệ phí cấp, cấp lại, điều chỉnh giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
-- **Mục 3. CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI**
+- **Mục 3. CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 50. Chứng nhận chất lượng đối với cơ sở khám bệnh, chữa bệnh
   - Điều 51. Các tổ chức chứng nhận chất lượng đối với cơ sở khám bệnh, chữa bệnh
-- **Mục 4. QUYỀN VÀ TRÁCH NHIỆM CỦA**
+- **Mục 4. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 52. Quyền của cơ sở khám bệnh, chữa bệnh
   - Điều 53. Trách nhiệm của cơ sở khám bệnh, chữa bệnh
-- **Chương V. CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT**
+- **Chương V. CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 54. Cấp cứu
   - Điều 55. Chẩn đoán bệnh, chỉ định phương pháp điều trị và kê đơn thuốc
   - Điều 56. Hội chẩn
@@ -116,23 +116,23 @@ fetched_at: 2026-12-13T06:03:59.777544101+00:00
   - Điều 66. Bắt buộc chữa bệnh
   - Điều 67. Trực khám bệnh, chữa bệnh
   - Điều 68. Kết hợp y học cổ truyền với y học hiện đại trong quá trình khám bệnh, chữa bệnh
-- **Chương VI. ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI**
+- **Chương VI. ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 69. Kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh
   - Điều 70. Điều kiện áp dụng kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh tại Việt Nam
   - Điều 71. Thẩm quyền cho phép áp dụng kỹ thuật, phương pháp mới
   - Điều 72. Hồ sơ, thủ tục cho phép cơ sở khám bệnh, chữa bệnh áp dụng kỹ thuật, phương pháp mới
-- **Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI,**
-- **Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT**
+- **Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH**
+- **Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 73. Xác định người hành nghề có sai sót hoặc không có sai sót chuyên môn kỹ thuật
   - Điều 74. Thành lập hội đồng chuyên môn
   - Điều 75. Thành phần, nguyên tắc hoạt động và nhiệm vụ của hội đồng chuyên môn
   - Điều 76. Trách nhiệm của người hành nghề, cơ sở khám bệnh, chữa bệnh khi xảy ra tai biến trong khám bệnh, chữa bệnh
   - Điều 77. Xác định mức bồi thường thiệt hại do sai sót chuyên môn kỹ thuật gây ra tai biến trong khám bệnh, chữa bệnh
   - Điều 78. Bảo hiểm trách nhiệm trong khám bệnh, chữa bệnh
-- **Mục 2. KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP**
+- **Mục 2. KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP VỀ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 79. Khiếu nại, tố cáo về khám bệnh, chữa bệnh
   - Điều 80. Tranh chấp về khám bệnh, chữa bệnh
-- **Chương VIII. CÁC ĐIỀU KIỆN BẢO ĐẢM**
+- **Chương VIII. CÁC ĐIỀU KIỆN BẢO ĐẢM CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH**
   - Điều 81. Hệ thống tổ chức cơ sở khám bệnh, chữa bệnh
   - Điều 82. Quy hoạch hệ thống cơ sở khám bệnh, chữa bệnh
   - Điều 83. Đào tạo, bồi dưỡng người hành nghề
@@ -512,9 +512,7 @@ c) Phạm vi hoạt động chuyên môn.
 
 6. Chính phủ quy định lộ trình cấp chứng chỉ hành nghề để bảo đảm đến ngày 01 tháng 01 năm 2016, tất cả đối tượng đang tham gia khám bệnh, chữa bệnh ở các cơ sở khám bệnh, chữa bệnh của Nhà nước vào thời điểm Luật này có hiệu lực phải có chứng chỉ hành nghề.
 
-#### Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC
-
-CẤP, CẤP LẠI VÀ THU HỒI CHỨNG CHỈ HÀNH NGHỀ
+#### Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI VÀ THU HỒI CHỨNG CHỈ HÀNH NGHỀ
 
 ##### Điều 26. Thẩm quyền cấp, cấp lại và thu hồi chứng chỉ hành nghề
 
@@ -736,9 +734,7 @@ Người hành nghề có nghĩa vụ thực hiện đạo đức nghề nghiệ
 
 ### Chương IV. CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
-#### Mục 1. HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN
-
-HOẠT ĐỘNG CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 1. HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN HOẠT ĐỘNG CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 41. Các hình thức tổ chức của cơ sở khám bệnh, chữa bệnh
 
@@ -814,11 +810,7 @@ c) Thời gian làm việc hàng ngày.
 
 6. Chính phủ quy định lộ trình cấp giấy phép hoạt động để bảo đảm đến ngày 01 tháng 01 năm 2016, tất cả cơ sở khám bệnh, chữa bệnh của Nhà nước đang hoạt động vào thời điểm Luật này có hiệu lực phải có giấy phép hoạt động.
 
-#### Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI,
-
-ĐIỀU CHỈNH VÀ THU HỒI GIẤY PHÉP HOẠT ĐỘNG
-
-ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI, ĐIỀU CHỈNH VÀ THU HỒI GIẤY PHÉP HOẠT ĐỘNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 45. Thẩm quyền cấp, cấp lại, điều chỉnh và thu hồi giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh
 
@@ -906,9 +898,7 @@ _12/VBHN-VPQH · Chương IV > Mục 2_
 
 2. Bộ trưởng Bộ Tài chính quy định mức thu lệ phí cấp, cấp lại, điều chỉnh giấy phép hoạt động.
 
-#### Mục 3. CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI
-
-CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 3. CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 50. Chứng nhận chất lượng đối với cơ sở khám bệnh, chữa bệnh
 
@@ -930,9 +920,7 @@ _12/VBHN-VPQH · Chương IV > Mục 3_
 
 3. Chính phủ quy định chi tiết việc thành lập, tổ chức và hoạt động của tổ chức chứng nhận chất lượng đối với cơ sở khám bệnh, chữa bệnh.
 
-#### Mục 4. QUYỀN VÀ TRÁCH NHIỆM CỦA
-
-CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 4. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 52. Quyền của cơ sở khám bệnh, chữa bệnh
 
@@ -966,9 +954,7 @@ _12/VBHN-VPQH · Chương IV > Mục 4_
 
 8. Trường hợp dừng hoạt động, cơ sở khám bệnh, chữa bệnh có trách nhiệm chuyển người bệnh, hồ sơ bệnh án đến cơ sở khám bệnh, chữa bệnh phù hợp và quyết toán chi phí khám bệnh, chữa bệnh với người bệnh.
 
-### Chương V. CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
+### Chương V. CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 54. Cấp cứu
 
@@ -1290,9 +1276,7 @@ b) Sử dụng phương tiện kỹ thuật của y học hiện đại để ch
 
 4. Bộ trưởng Bộ Y tế quy định chi tiết khoản 2 và khoản 3 Điều này và việc kết hợp y học cổ truyền với y học hiện đại trong khám bệnh, chữa bệnh tại cơ sở khám bệnh, chữa bệnh khác.
 
-### Chương VI. ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
+### Chương VI. ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 69. Kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh
 
@@ -1354,13 +1338,9 @@ e) Chậm nhất 05 ngày làm việc, kể từ ngày nhận được biên b�
 
 3. Bộ trưởng Bộ Y tế quy định chi tiết điều kiện, thủ tục cho phép áp dụng kỹ thuật, phương pháp mới trong khám bệnh, chữa bệnh.
 
-### Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI,
+### Chương VII. SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH
 
-TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH
-
-#### Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
+#### Mục 1. SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 73. Xác định người hành nghề có sai sót hoặc không có sai sót chuyên môn kỹ thuật
 
@@ -1446,9 +1426,7 @@ _12/VBHN-VPQH · Chương VII > Mục 1_
 
 2. Chính phủ quy định chi tiết về bảo hiểm trách nhiệm trong khám bệnh, chữa bệnh và lộ trình để tiến tới tất cả người hành nghề và cơ sở khám bệnh, chữa bệnh tham gia bảo hiểm trách nhiệm trong khám bệnh, chữa bệnh.
 
-#### Mục 2. KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP
-
-VỀ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP VỀ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 79. Khiếu nại, tố cáo về khám bệnh, chữa bệnh
 
@@ -1476,9 +1454,7 @@ b) Trường hợp hòa giải không thành thì các bên tranh chấp có quy
 
 3. Thời hiệu yêu cầu giải quyết tranh chấp về khám bệnh, chữa bệnh là 05 năm, kể từ khi sự việc xảy ra.
 
-### Chương VIII. CÁC ĐIỀU KIỆN BẢO ĐẢM
-
-CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH
+### Chương VIII. CÁC ĐIỀU KIỆN BẢO ĐẢM CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 81. Hệ thống tổ chức cơ sở khám bệnh, chữa bệnh
 

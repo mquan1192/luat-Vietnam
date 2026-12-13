@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:47:17.594138985+00:00
   - Điều 70. Đơn yêu cầu hủy phán quyết trọng tài
   - Điều 71. Tòa án xét đơn yêu cầu hủy phán quyết trọng tài
   - Điều 72. Lệ phí tòa án liên quan đến Trọng tài
-- **Chương XII. TỔ CHỨC VÀ HOẠT ĐỘNG**
+- **Chương XII. TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRỌNG TÀI NƯỚC NGOÀI TẠI VIỆT NAM**
   - Điều 73. Điều kiện hoạt động của Tổ chức trọng tài nước ngoài tại Việt Nam
   - Điều 74. Hình thức hoạt động của Tổ chức trọng tài nước ngoài tại Việt Nam
   - Điều 75. Chi nhánh
@@ -1172,9 +1172,7 @@ _60/VBHN-VPQH · Chương XI_
 
 Lệ phí về yêu cầu Tòa án chỉ định Trọng tài viên, áp dụng biện pháp khẩn cấp tạm thời, yêu cầu hủy phán quyết trọng tài, đăng ký phán quyết trọng tài và những lệ phí khác được thực hiện theo quy định của pháp luật về án phí và lệ phí tòa án.
 
-### Chương XII. TỔ CHỨC VÀ HOẠT ĐỘNG
-
-CỦA TRỌNG TÀI NƯỚC NGOÀI TẠI VIỆT NAM
+### Chương XII. TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRỌNG TÀI NƯỚC NGOÀI TẠI VIỆT NAM
 
 ##### Điều 73. Điều kiện hoạt động của Tổ chức trọng tài nước ngoài tại Việt Nam
 

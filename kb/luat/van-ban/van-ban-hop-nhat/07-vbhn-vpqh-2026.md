@@ -51,8 +51,8 @@ fetched_at: 2026-12-13T05:42:26.226962725+00:00
   - Điều 17. Phát triển điện ở vùng nông thôn, đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn
   - Điều 18. Lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực
   - Điều 19. Đấu thầu lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực
-- **Chương III. PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO,**
-- **Mục 1. QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO,**
+- **Chương III. PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI**
+- **Mục 1. QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI**
   - Điều 20. Quy định chung trong phát triển điện năng lượng tái tạo, điện năng lượng mới
   - Điều 21. Điều tra cơ bản về tài nguyên điện năng lượng tái tạo, điện năng lượng mới
   - Điều 22. Phát triển điện tự sản xuất, tự tiêu thụ từ nguồn năng lượng tái tạo, năng lượng mới
@@ -81,7 +81,7 @@ fetched_at: 2026-12-13T05:42:26.226962725+00:00
   - Điều 41. Mua bán điện trên thị trường điện cạnh tranh theo các cấp độ
   - Điều 42. Hoạt động, điều hành giao dịch trên thị trường điện cạnh tranh theo các cấp độ
   - Điều 43. Tạm ngừng, khôi phục hoạt động của thị trường điện giao ngay trong thị trường điện cạnh tranh các cấp độ
-- **Mục 2. HỢP ĐỒNG MUA BÁN ĐIỆN**
+- **Mục 2. HỢP ĐỒNG MUA BÁN ĐIỆN VÀ HỢP ĐỒNG CUNG CẤP DỊCH VỤ ĐIỆN**
   - Điều 44. Hợp đồng mua bán điện, hợp đồng cung cấp dịch vụ điện
   - Điều 45. Hợp đồng kỳ hạn điện, hợp đồng quyền chọn mua điện hoặc bán điện, hợp đồng tương lai điện
   - Điều 46. Mua bán điện với nước ngoài
@@ -98,7 +98,7 @@ fetched_at: 2026-12-13T05:42:26.226962725+00:00
   - Điều 55. Tiết kiệm trong phát điện, truyền tải điện, phân phối điện và sử dụng điện
   - Điều 56. Đo đếm điện
   - Điều 57. Bảo đảm chất lượng điện năng
-- **Chương VII. QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC**
+- **Chương VII. QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN**
   - Điều 58. Quyền và nghĩa vụ của đơn vị điện lực được cấp giấy phép hoạt động điện lực
   - Điều 59. Quyền và nghĩa vụ của đơn vị phát điện
   - Điều 60. Quyền và nghĩa vụ của đơn vị truyền tải điện
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:42:26.226962725+00:00
   - Điều 64. Quyền và nghĩa vụ của đơn vị điều độ hệ thống điện quốc gia
   - Điều 65. Quyền và nghĩa vụ của đơn vị điều hành giao dịch thị trường điện
   - Điều 66. Quyền và nghĩa vụ của khách hàng sử dụng điện
-- **Chương VIII. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN**
+- **Chương VIII. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN TRONG LĨNH VỰC ĐIỆN LỰC**
 - **Mục 1. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN ĐIỆN**
   - Điều 67. Bảo vệ an toàn công trình điện lực
   - Điều 68. Hành lang bảo vệ an toàn công trình điện lực
@@ -666,13 +666,9 @@ b) Yêu cầu đặc thù của dự án đầu tư kinh doanh điện lực t�
 
 c) Việc đàm phán, giao kết hợp đồng dự án đầu tư kinh doanh, hợp đồng mua bán điện với nhà đầu tư trúng thầu trên cơ sở bảo đảm quyền lợi của các bên.
 
-### Chương III. PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO,
+### Chương III. PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI
 
-ĐIỆN NĂNG LƯỢNG MỚI
-
-#### Mục 1. QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO,
-
-ĐIỆN NĂNG LƯỢNG MỚI
+#### Mục 1. QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI
 
 ##### Điều 20. Quy định chung trong phát triển điện năng lượng tái tạo, điện năng lượng mới
 
@@ -1266,9 +1262,7 @@ c) Sự kiện bất khả kháng khác ảnh hưởng đến hoạt động gia
 
 3. Bộ trưởng Bộ Công Thương quy định chi tiết Điều này.
 
-#### Mục 2. HỢP ĐỒNG MUA BÁN ĐIỆN
-
-VÀ HỢP ĐỒNG CUNG CẤP DỊCH VỤ ĐIỆN
+#### Mục 2. HỢP ĐỒNG MUA BÁN ĐIỆN VÀ HỢP ĐỒNG CUNG CẤP DỊCH VỤ ĐIỆN
 
 ##### Điều 44. Hợp đồng mua bán điện, hợp đồng cung cấp dịch vụ điện
 
@@ -1668,9 +1662,7 @@ _07/VBHN-VPQH · Chương VI_
 
 2. Bên mua điện có trách nhiệm bảo đảm các thiết bị sử dụng điện của mình hoạt động an toàn để không gây ra sự cố cho hệ thống điện, không làm ảnh hưởng đến chất lượng điện áp, tần số của lưới điện.
 
-### Chương VII. QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC
-
-VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN
+### Chương VII. QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN
 
 ##### Điều 58. Quyền và nghĩa vụ của đơn vị điện lực được cấp giấy phép hoạt động điện lực
 
@@ -2010,9 +2002,7 @@ a) Nghĩa vụ quy định tại khoản 2 Điều này;
 
 b) Thực hiện chế độ sử dụng điện theo yêu cầu của cấp điều độ có quyền điều khiển, biện pháp bảo đảm yêu cầu chất lượng điện năng, an toàn điện và nội dung khác đã được thỏa thuận trong hợp đồng mua bán điện, hợp đồng ký với đơn vị truyền tải điện, phân phối điện.
 
-### Chương VIII. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN
-
-TRONG LĨNH VỰC ĐIỆN LỰC
+### Chương VIII. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN TRONG LĨNH VỰC ĐIỆN LỰC
 
 #### Mục 1. BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN ĐIỆN
 

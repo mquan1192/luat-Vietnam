@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T05:46:04.118531589+00:00
   - Điều 2. Đối tượng chịu thuế
   - Điều 3. Người nộp thuế
   - Điều 4. Giải thích từ ngữ
-- **Chương II. CĂN CỨ TÍNH THUẾ,**
+- **Chương II. CĂN CỨ TÍNH THUẾ, THỜI ĐIỂM TÍNH THUẾ VÀ BIỂU THUẾ**
   - Điều 5. Căn cứ tính thuế xuất khẩu, thuế nhập khẩu đối với hàng hóa áp dụng phương pháp tính thuế theo tỷ lệ phần trăm
   - Điều 6. Căn cứ tính thuế xuất khẩu, thuế nhập khẩu đối với hàng hóa áp dụng phương pháp tính thuế tuyệt đối, phương pháp tính thuế hỗn hợp
   - Điều 7. Thuế đối với hàng hóa nhập khẩu áp dụng hạn ngạch thuế quan
@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:46:04.118531589+00:00
   - Điều 9. Thời hạn nộp thuế
   - Điều 10. Nguyên tắc ban hành biểu thuế, thuế suất
   - Điều 11. Thẩm quyền ban hành biểu thuế, thuế suất
-- **Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ,**
+- **Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ, THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ**
   - Điều 12. Thuế chống bán phá giá
   - Điều 13. Thuế chống trợ cấp
   - Điều 14. Thuế tự vệ
@@ -161,9 +161,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 7. Thuế tự vệ là thuế nhập khẩu bổ sung được áp dụng trong trường hợp nhập khẩu hàng hóa quá mức vào Việt Nam gây thiệt hại nghiêm trọng hoặc đe dọa gây ra thiệt hại nghiêm trọng cho ngành sản xuất trong nước hoặc ngăn cản sự hình thành của ngành sản xuất trong nước.
 
-### Chương II. CĂN CỨ TÍNH THUẾ,
-
-THỜI ĐIỂM TÍNH THUẾ VÀ BIỂU THUẾ
+### Chương II. CĂN CỨ TÍNH THUẾ, THỜI ĐIỂM TÍNH THUẾ VÀ BIỂU THUẾ
 
 ##### Điều 5. Căn cứ tính thuế xuất khẩu, thuế nhập khẩu đối với hàng hóa áp dụng phương pháp tính thuế theo tỷ lệ phần trăm
 
@@ -253,9 +251,7 @@ c) Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, th
 
 3. Thẩm quyền áp dụng thuế chống bán phá giá, thuế chống trợ cấp, thuế tự vệ thực hiện theo quy định tại Chương III của Luật này.
 
-### Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ,
-
-THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ
+### Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ, THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ
 
 ##### Điều 12. Thuế chống bán phá giá
 

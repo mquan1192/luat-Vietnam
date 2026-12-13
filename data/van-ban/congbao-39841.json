@@ -300,11 +300,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA"
-      ]
+      "tieu_de": "HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -337,11 +334,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "KHI XẢY RA SỰ CỐ, THẢM HỌA"
-      ]
+      "tieu_de": "HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI XẢY RA SỰ CỐ, THẢM HỌA",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -592,10 +586,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ"
-      ]
+      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ"
     },
     {
       "kind": "dieu",
@@ -657,10 +648,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH",
-      "noi_dung": [
-        "ĐỐI VỚI LỰC LƯỢNG PHÒNG THỦ DÂN SỰ"
-      ]
+      "tieu_de": "NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG PHÒNG THỦ DÂN SỰ"
     },
     {
       "kind": "dieu",

@@ -583,11 +583,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "SỬ DỤNG DỮ LIỆU HÀNH CHÍNH",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CHO HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
-      ]
+      "tieu_de": "SỬ DỤNG DỮ LIỆU HÀNH CHÍNH CHO HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -742,10 +739,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,",
-      "noi_dung": [
-        "CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
-      ]
+      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -822,10 +816,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,",
-      "noi_dung": [
-        "CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
-      ]
+      "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -889,10 +880,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ",
-      "noi_dung": [
-        "VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
-      ]
+      "tieu_de": "SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1070,10 +1058,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ",
-      "noi_dung": [
-        "NGOÀI THỐNG KÊ NHÀ NƯỚC"
-      ]
+      "tieu_de": "HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",

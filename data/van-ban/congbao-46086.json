@@ -505,10 +505,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HÌNH THỨC, PHƯƠNG THỨC",
-      "noi_dung": [
-        "LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ"
-      ]
+      "tieu_de": "HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ"
     },
     {
       "kind": "muc",
@@ -1202,19 +1199,13 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU",
-      "noi_dung": [
-        "VÀ XÉT DUYỆT TRÚNG THẦU"
-      ]
+      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU"
-      ]
+      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1295,11 +1286,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ"
-      ]
+      "tieu_de": "PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1811,11 +1799,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG ĐẤU THẦU"
-      ]
+      "tieu_de": "XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ TRONG HOẠT ĐỘNG ĐẤU THẦU",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",

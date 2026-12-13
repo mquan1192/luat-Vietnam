@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:53:51.394321428+00:00
   - Điều 10. Kiểm soát hạt nhân
   - Điều 11. Hợp tác quốc tế trong lĩnh vực năng lượng nguyên tử
   - Điều 12. Những hành vi bị nghiêm cấm
-- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,**
+- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ**
   - Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
   - Điều 13a. Quy hoạch phát triển điện hạt nhân
   - Điều 14. Quy hoạch thăm dò, khai thác, chế biến và sử dụng quặng phóng xạ
@@ -274,9 +274,7 @@ _20/VBHN-VPQH · Chương I_
 
 14. Sử dụng sai mục đích, tiết lộ thông tin bí mật trong lĩnh vực năng lượng nguyên tử.
 
-### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,
-
-ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
+### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
 
 ##### Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
 

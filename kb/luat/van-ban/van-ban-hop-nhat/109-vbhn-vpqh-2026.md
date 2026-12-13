@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T05:38:44.824973068+00:00
   - Điều 52. Sửa lỗi kỹ thuật trong văn bản công chứng
   - Điều 53. Công chứng việc sửa đổi, bổ sung, chấm dứt, hủy bỏ giao dịch
   - Điều 54. Người có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu
-- **Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ GIAO DỊCH,**
+- **Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ GIAO DỊCH, NHẬN LƯU GIỮ DI CHÚC**
   - Điều 55. Nguyên tắc thực hiện thủ tục công chứng
   - Điều 56. Công chứng hợp đồng thế chấp bất động sản
   - Điều 57. Công chứng hợp đồng ủy quyền trong trường hợp bên ủy quyền và bên được ủy quyền không thể cùng đến 01 tổ chức hành nghề công chứng
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:38:44.824973068+00:00
   - Điều 67. Hồ sơ công chứng
   - Điều 68. Lưu trữ hồ sơ công chứng
   - Điều 69. Cấp bản sao văn bản công chứng
-- **Chương VII. PHÍ CÔNG CHỨNG; PHÍ, GIÁ DỊCH VỤ THEO YÊU CẦU**
+- **Chương VII. PHÍ CÔNG CHỨNG; PHÍ, GIÁ DỊCH VỤ THEO YÊU CẦU LIÊN QUAN ĐẾN VIỆC CÔNG CHỨNG VÀ CHI PHÍ KHÁC**
   - Điều 70. Phí công chứng
   - Điều 71. Phí, giá dịch vụ theo yêu cầu liên quan đến việc công chứng
   - Điều 72. Chi phí khác
@@ -1123,9 +1123,7 @@ _109/VBHN-VPQH · Chương V > Mục 1_
 
 Công chứng viên đã thực hiện việc công chứng, người yêu cầu công chứng, người làm chứng, người phiên dịch, người có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu khi có căn cứ cho rằng việc công chứng có vi phạm pháp luật.
 
-#### Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ GIAO DỊCH,
-
-NHẬN LƯU GIỮ DI CHÚC
+#### Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ GIAO DỊCH, NHẬN LƯU GIỮ DI CHÚC
 
 ##### Điều 55. Nguyên tắc thực hiện thủ tục công chứng
 
@@ -1353,9 +1351,7 @@ Việc cấp bản sao văn bản công chứng theo yêu cầu của người c
 
 3. Việc cấp bản sao văn bản công chứng đang được lưu trữ tại tổ chức hành nghề công chứng tạm ngừng hoạt động được thực hiện theo quy định tại khoản 4 Điều 32 của Luật này.
 
-### Chương VII. PHÍ CÔNG CHỨNG; PHÍ, GIÁ DỊCH VỤ THEO YÊU CẦU
-
-LIÊN QUAN ĐẾN VIỆC CÔNG CHỨNG VÀ CHI PHÍ KHÁC
+### Chương VII. PHÍ CÔNG CHỨNG; PHÍ, GIÁ DỊCH VỤ THEO YÊU CẦU LIÊN QUAN ĐẾN VIỆC CÔNG CHỨNG VÀ CHI PHÍ KHÁC
 
 ##### Điều 70. Phí công chứng
 

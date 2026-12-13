@@ -786,11 +786,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CÔNG CHỨNG BẢN DỊCH, NHẬN LƯU GIỮ DI CHÚC"
-      ]
+      "tieu_de": "THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH, CÔNG CHỨNG BẢN DỊCH, NHẬN LƯU GIỮ DI CHÚC",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -899,10 +896,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CƠ SỞ DỮ LIỆU CÔNG CHỨNG VÀ",
-      "noi_dung": [
-        "LƯU TRỮ HỒ SƠ CÔNG CHỨNG"
-      ]
+      "tieu_de": "CƠ SỞ DỮ LIỆU CÔNG CHỨNG VÀ LƯU TRỮ HỒ SƠ CÔNG CHỨNG"
     },
     {
       "kind": "dieu",
@@ -955,10 +949,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "PHÍ CÔNG CHỨNG, GIÁ DỊCH VỤ THEO YÊU CẦU",
-      "noi_dung": [
-        "LIÊN QUAN ĐẾN CÔNG CHỨNG VÀ CHI PHÍ KHÁC"
-      ]
+      "tieu_de": "PHÍ CÔNG CHỨNG, GIÁ DỊCH VỤ THEO YÊU CẦU LIÊN QUAN ĐẾN CÔNG CHỨNG VÀ CHI PHÍ KHÁC"
     },
     {
       "kind": "dieu",

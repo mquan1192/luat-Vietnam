@@ -148,10 +148,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH",
-      "noi_dung": [
-        "ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
     },
     {
       "kind": "dieu",
@@ -427,12 +424,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN",
-      "noi_dung": [
-        "HOẶC MIỄN CHẤP HÀNH; GIẢM THỜI HẠN, TẠM ĐÌNH CHỈ",
-        "HOẶC MIỄN CHẤP HÀNH PHẦN THỜI GIAN ÁP DỤNG",
-        "BIỆN PHÁP XỬ LÝ HÀNH CHÍNH CÒN LẠI"
-      ]
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN HOẶC MIỄN CHẤP HÀNH; GIẢM THỜI HẠN, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH PHẦN THỜI GIAN ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH CÒN LẠI"
     },
     {
       "kind": "dieu",
@@ -516,21 +508,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ;",
-      "noi_dung": [
-        "GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ",
-        "TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN",
-        "TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -664,12 +648,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC",
-        "ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

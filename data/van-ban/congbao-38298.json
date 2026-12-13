@@ -157,10 +157,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN",
-      "noi_dung": [
-        "THỰC HIỆN CHỨC NĂNG THANH TRA"
-      ]
+      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN THỰC HIỆN CHỨC NĂNG THANH TRA"
     },
     {
       "kind": "dieu",
@@ -607,11 +604,8 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "CƠ QUAN ĐƯỢC GIAO THỰC HIỆN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CHỨC NĂNG THANH TRA CHUYÊN NGÀNH"
-      ]
+      "tieu_de": "CƠ QUAN ĐƯỢC GIAO THỰC HIỆN CHỨC NĂNG THANH TRA CHUYÊN NGÀNH",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -638,10 +632,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THANH TRA VIÊN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ",
-      "noi_dung": [
-        "THANH TRA CHUYÊN NGÀNH"
-      ]
+      "tieu_de": "THANH TRA VIÊN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ THANH TRA CHUYÊN NGÀNH"
     },
     {
       "kind": "dieu",
@@ -1433,12 +1424,8 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐỐI TƯỢNG THANH TRA;",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH",
-        "TRONG HOẠT ĐỘNG THANH TRA"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐỐI TƯỢNG THANH TRA; GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH TRONG HOẠT ĐỘNG THANH TRA",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1639,10 +1626,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG THANH TRA,",
-      "noi_dung": [
-        "KIỂM TOÁN NHÀ NƯỚC, ĐIỀU TRA"
-      ]
+      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG THANH TRA, KIỂM TOÁN NHÀ NƯỚC, ĐIỀU TRA"
     },
     {
       "kind": "dieu",

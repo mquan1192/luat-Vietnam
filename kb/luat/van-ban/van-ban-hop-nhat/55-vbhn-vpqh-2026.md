@@ -88,7 +88,7 @@ fetched_at: 2026-12-13T05:40:42.215110782+00:00
   - Điều 53. Bảo đảm trật tự, an toàn giao thông đường bộ đối với xe vận chuyển hàng siêu trường, siêu trọng
   - Điều 54. Bảo đảm trật tự, an toàn giao thông đường bộ đối với xe cứu hộ giao thông đường bộ
   - Điều 55. Bảo đảm trật tự, an toàn giao thông đường bộ đối với trường hợp xe ô tô của người nước ngoài đăng ký tại nước ngoài có tay lái ở bên phải tham gia giao thông tại Việt Nam; xe cơ giới nước ngoài do người nước ngoài đưa vào Việt Nam du lịch
-- **Chương IV. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN**
+- **Chương IV. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 56. Điều kiện của người điều khiển phương tiện tham gia giao thông đường bộ
   - Điều 57. Giấy phép lái xe
   - Điều 58. Điểm của giấy phép lái xe
@@ -98,7 +98,7 @@ fetched_at: 2026-12-13T05:40:42.215110782+00:00
   - Điều 62. Cấp, đổi, cấp lại và thu hồi giấy phép lái xe
   - Điều 63. Đào tạo, kiểm tra cấp chứng chỉ bồi dưỡng kiến thức pháp luật về giao thông đường bộ cho người điều khiển xe máy chuyên dùng
   - Điều 64. Thời gian làm việc của người lái xe ô tô kinh doanh vận tải và vận tải nội bộ
-- **Chương V. TUẦN TRA, KIỂM SOÁT VỀ TRẬT TỰ,**
+- **Chương V. TUẦN TRA, KIỂM SOÁT VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 65. Hoạt động tuần tra, kiểm soát về trật tự, an toàn giao thông đường bộ
   - Điều 66. Căn cứ dừng phương tiện tham gia giao thông đường bộ để kiểm tra, kiểm soát
   - Điều 67. Biện pháp phát hiện vi phạm pháp luật về trật tự, an toàn giao thông đường bộ
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:40:42.215110782+00:00
   - Điều 71. Hệ thống giám sát bảo đảm an ninh, trật tự, an toàn giao thông đường bộ; hệ thống quản lý dữ liệu thiết bị giám sát hành trình, thiết bị ghi nhận hình ảnh người lái xe, thiết bị ghi nhận hình ảnh khoang chở khách; hệ thống thiết bị kỹ thuật nghiệp vụ kiểm tra tải trọng xe cơ giới
   - Điều 72. Quyền và trách nhiệm của người điều khiển phương tiện tham gia giao thông đường bộ
   - Điều 73. Ngăn chặn hành vi không chấp hành yêu cầu kiểm tra, kiểm soát, cản trở, chống người thi hành công vụ
-- **Chương VI. CHỈ HUY, ĐIỀU KHIỂN GIAO THÔNG ĐƯỜNG BỘ BẢO ĐẢM**
+- **Chương VI. CHỈ HUY, ĐIỀU KHIỂN GIAO THÔNG ĐƯỜNG BỘ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 74. Chỉ huy, điều khiển giao thông đường bộ
   - Điều 75. Trung tâm chỉ huy giao thông
   - Điều 76. Giải quyết tình huống đột xuất gây mất trật tự, an toàn giao thông trên đường bộ
@@ -122,7 +122,7 @@ fetched_at: 2026-12-13T05:40:42.215110782+00:00
   - Điều 83. Điều tra, giải quyết tai nạn giao thông đường bộ
   - Điều 84. Thống kê tai nạn giao thông đường bộ
   - Điều 85. Quỹ giảm thiểu thiệt hại tai nạn giao thông đường bộ
-- **Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ TRẬT TỰ,**
+- **Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 86. Nội dung quản lý nhà nước về trật tự, an toàn giao thông đường bộ
   - Điều 87. Trách nhiệm quản lý nhà nước về trật tự, an toàn giao thông đường bộ
 - **Chương IX. ĐIỀU KHOẢN THI HÀNH**
@@ -1483,9 +1483,7 @@ d) Tổ chức, cá nhân đưa xe có tay lái ở bên phải vào Việt Nam 
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN
-
-THAM GIA GIAO THÔNG ĐƯỜNG BỘ
+### Chương IV. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 56. Điều kiện của người điều khiển phương tiện tham gia giao thông đường bộ
 
@@ -1757,9 +1755,7 @@ _55/VBHN-VPQH · Chương IV_
 
 2. Đơn vị kinh doanh vận tải, đơn vị hoạt động vận tải nội bộ và người lái xe ô tô kinh doanh vận tải và vận tải nội bộ chịu trách nhiệm thực hiện các quy định tại Điều này.
 
-### Chương V. TUẦN TRA, KIỂM SOÁT VỀ TRẬT TỰ,
-
-AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
+### Chương V. TUẦN TRA, KIỂM SOÁT VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 65. Hoạt động tuần tra, kiểm soát về trật tự, an toàn giao thông đường bộ
 
@@ -1957,9 +1953,7 @@ c) Trường hợp người vi phạm có hành vi chống người thi hành c�
 
 2. Trường hợp người điều khiển phương tiện tham gia giao thông đường bộ không chấp hành tín hiệu, hiệu lệnh dừng phương tiện và bỏ chạy thì người thi hành công vụ được thực hiện quyền truy đuổi để ngăn chặn và xử lý hành vi vi phạm.
 
-### Chương VI. CHỈ HUY, ĐIỀU KHIỂN GIAO THÔNG ĐƯỜNG BỘ BẢO ĐẢM
-
-TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
+### Chương VI. CHỈ HUY, ĐIỀU KHIỂN GIAO THÔNG ĐƯỜNG BỘ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 74. Chỉ huy, điều khiển giao thông đường bộ
 
@@ -2209,9 +2203,7 @@ c) Chỉ được chi hỗ trợ cho các hoạt động quy định tại kho�
 
 5. Chính phủ quy định chi tiết khoản 2 và khoản 3 Điều này; quy định việc thành lập, quản lý, sử dụng Quỹ giảm thiểu thiệt hại tai nạn giao thông đường bộ.
 
-### Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ TRẬT TỰ,
-
-AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
+### Chương VIII. QUẢN LÝ NHÀ NƯỚC VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 86. Nội dung quản lý nhà nước về trật tự, an toàn giao thông đường bộ
 

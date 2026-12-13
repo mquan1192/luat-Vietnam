@@ -54,7 +54,7 @@ fetched_at: 2026-12-13T05:44:23.071823108+00:00
   - Điều 13. Nhà ở thuộc tài sản công
   - Điều 14. Đại diện chủ sở hữu nhà ở thuộc tài sản công
   - Điều 15. Trách nhiệm của đại diện chủ sở hữu nhà ở thuộc tài sản công
-- **Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM**
+- **Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI**
   - Điều 16. Khu vực tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
   - Điều 17. Tổ chức, cá nhân nước ngoài được sở hữu nhà ở và hình thức được sở hữu nhà ở tại Việt Nam
   - Điều 18. Điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
@@ -62,12 +62,12 @@ fetched_at: 2026-12-13T05:44:23.071823108+00:00
   - Điều 20. Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
   - Điều 21. Nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
   - Điều 22. Các trường hợp tổ chức, cá nhân nước ngoài không được cấp Giấy chứng nhận đối với nhà ở
-- **Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA,**
+- **Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA, CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH**
 - **Mục 1. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA**
   - Điều 23. Căn cứ xây dựng Chiến lược phát triển nhà ở quốc gia
   - Điều 24. Nội dung Chiến lược phát triển nhà ở quốc gia
   - Điều 25. Kỳ Chiến lược phát triển nhà ở quốc gia và thẩm quyền phê duyệt Chiến lược phát triển nhà ở quốc gia
-- **Mục 2. CHƯƠNG TRÌNH,**
+- **Mục 2. CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH**
   - Điều 26. Căn cứ xây dựng và kỳ chương trình, kế hoạch phát triển nhà ở cấp tỉnh
   - Điều 27. Nội dung chương trình, kế hoạch phát triển nhà ở cấp tỉnh
   - Điều 28. Điều chỉnh chương trình, kế hoạch phát triển nhà ở cấp tỉnh
@@ -114,11 +114,11 @@ fetched_at: 2026-12-13T05:44:23.071823108+00:00
   - Điều 61. Kiểm định, đánh giá chất lượng nhà chung cư
   - Điều 62. Các hình thức cải tạo, xây dựng lại nhà chung cư
   - Điều 63. Cơ chế ưu đãi để thực hiện dự án đầu tư cải tạo, xây dựng lại nhà chung cư
-- **Mục 2. QUY HOẠCH, KẾ HOẠCH**
+- **Mục 2. QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
   - Điều 64. Yêu cầu về quy hoạch để cải tạo, xây dựng lại nhà chung cư
   - Điều 65. Yêu cầu về kế hoạch cải tạo, xây dựng lại nhà chung cư
   - Điều 66. Nội dung kế hoạch cải tạo, xây dựng lại nhà chung cư
-- **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN**
+- **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦTRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
   - Điều 67. Quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư
   - Điều 68. Chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư
   - Điều 69. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư
@@ -497,9 +497,7 @@ h) Trách nhiệm khác theo quy định của pháp luật.
 
 4. Chính phủ quy định chi tiết trách nhiệm của cơ quan quản lý nhà ở, đơn vị quản lý vận hành trong việc quản lý, sử dụng nhà ở thuộc tài sản công.
 
-#### Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM
-
-CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
+#### Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
 
 ##### Điều 16. Khu vực tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
 
@@ -611,9 +609,7 @@ a) Để cho tổ chức, cá nhân thuộc trường hợp được sở hữu 
 
 b) Tặng cho hoặc bán nhà ở này cho tổ chức, cá nhân thuộc trường hợp được sở hữu nhà ở tại Việt Nam để hưởng giá trị.
 
-### Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA,
-
-CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
+### Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA, CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
 
 #### Mục 1. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA
 
@@ -659,9 +655,7 @@ _132/VBHN-VPQH · Chương III > Mục 1_
 
 4. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức xây dựng và phê duyệt chương trình, kế hoạch phát triển nhà ở cấp tỉnh theo quy định của Luật này để triển khai thực hiện Chiến lược phát triển nhà ở quốc gia.
 
-#### Mục 2. CHƯƠNG TRÌNH,
-
-KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
+#### Mục 2. CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
 
 ##### Điều 26. Căn cứ xây dựng và kỳ chương trình, kế hoạch phát triển nhà ở cấp tỉnh
 
@@ -1487,9 +1481,7 @@ d) Được hỗ trợ kinh phí từ ngân sách địa phương để xây d�
 
 3. Chính phủ quy định chi tiết điểm a và điểm b khoản 1 Điều này.
 
-#### Mục 2. QUY HOẠCH, KẾ HOẠCH
-
-CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
+#### Mục 2. QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
 
 ##### Điều 64. Yêu cầu về quy hoạch để cải tạo, xây dựng lại nhà chung cư
 
@@ -1533,11 +1525,7 @@ Trường hợp cải tạo, xây dựng lại khu chung cư thì phải dự ki
 
 3. Trách nhiệm của cơ quan chức năng và Ủy ban nhân dân các cấp trong việc thực hiện kế hoạch cải tạo, xây dựng lại nhà chung cư.
 
-#### Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN
-
-CHỦTRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO,
-
-XÂY DỰNG LẠI NHÀ CHUNG CƯ
+#### Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦTRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
 
 ##### Điều 67. Quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư
 

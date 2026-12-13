@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T06:03:08.569821253+00:00
   - Điều 24. Xuất khẩu, nhập khẩu, tạm nhập tái xuất, vận chuyển quá cảnh hóa chất
   - Điều 25. Xử lý, thải bỏ hóa chất tồn dư, chất thải và dụng cụ chứa hóa chất
   - Điều 26. Quảng cáo hóa chất
-- **Chương IV. PHÂN LOẠI, GHI NHÃN, BAO GÓI**
+- **Chương IV. PHÂN LOẠI, GHI NHÃN, BAO GÓI VÀ PHIẾU AN TOÀN HÓA CHẤT**
   - Điều 27. Phân loại, ghi nhãn hóa chất
   - Điều 28. Bao gói hóa chất
   - Điều 29. Phiếu an toàn hóa chất
@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T06:03:08.569821253+00:00
   - Điều 59. Trách nhiệm xử lý hóa chất độc tồn dư, hóa chất, sản phẩm chứa hóa chất độc bị tịch thu
   - Điều 60. Trách nhiệm xử lý hóa chất độc tồn dư của chiến tranh
   - Điều 61. Bảo hiểm trách nhiệm bồi thường thiệt hại trong hoạt động hóa chất
-- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG HÓA CHẤT**
   - Điều 62. Trách nhiệm quản lý nhà nước về hoạt động hóa chất
   - Điều 63. Trách nhiệm quản lý nhà nước về hoạt động hóa chất của Bộ Công thương
   - Điều 64. Trách nhiệm quản lý của bộ, cơ quan ngang bộ liên quan trực tiếp đến hoạt động hóa chất
@@ -483,9 +483,7 @@ _10/VBHN-VPQH · Chương III_
 
 2. Việc quảng cáo sản phẩm, hàng hóa có chứa hóa chất độc, hóa chất nguy hiểm phải kèm theo cảnh báo về đặc tính nguy hiểm, độc hại của hóa chất và chỉ dẫn phòng ngừa tác hại của sản phẩm, hàng hóa đó.
 
-### Chương IV. PHÂN LOẠI, GHI NHÃN, BAO GÓI
-
-VÀ PHIẾU AN TOÀN HÓA CHẤT
+### Chương IV. PHÂN LOẠI, GHI NHÃN, BAO GÓI VÀ PHIẾU AN TOÀN HÓA CHẤT
 
 ##### Điều 27. Phân loại, ghi nhãn hóa chất
 
@@ -969,9 +967,7 @@ _10/VBHN-VPQH · Chương VIII_
 
 3. Căn cứ vào tình hình phát triển kinh tế - xã hội, yêu cầu bảo đảm an toàn hoạt động hóa chất theo quy định của Luật Kinh doanh bảo hiểm, Chính phủ trình Ủy ban Thường vụ Quốc hội xem xét, quy định bảo hiểm bắt buộc đối với hoạt động hóa chất nguy hiểm, hóa chất độc.
 
-### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ HOẠT ĐỘNG HÓA CHẤT
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG HÓA CHẤT
 
 ##### Điều 62. Trách nhiệm quản lý nhà nước về hoạt động hóa chất
 

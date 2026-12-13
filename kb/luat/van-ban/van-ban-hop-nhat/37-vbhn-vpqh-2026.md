@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
   - Điều 33. Quyền và nghĩa vụ của tổ chức, cá nhân được điều tra thống kê
   - Điều 34. Quyền và nghĩa vụ của điều tra viên thống kê
   - Điều 35. Trách nhiệm của cơ quan tiến hành điều tra thống kê
-- **Mục 2. SỬ DỤNG DỮ LIỆU HÀNH CHÍNH**
+- **Mục 2. SỬ DỤNG DỮ LIỆU HÀNH CHÍNH CHO HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC**
   - Điều 36. Sử dụng dữ liệu hành chính cho hoạt động thống kê nhà nước
   - Điều 37. Cung cấp dữ liệu trong cơ sở dữ liệu cho hoạt động thống kê nhà nước
   - Điều 38. Nhiệm vụ và quyền hạn của cơ quan quản lý cơ sở dữ liệu hành chính
@@ -81,18 +81,18 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
   - Điều 42a. Chế độ báo cáo thống kê cấp tỉnh, cấp xã
   - Điều 43. Thẩm định chế độ báo cáo thống kê cấp bộ, ngành
   - Điều 44. Quyền và nghĩa vụ của cơ quan, tổ chức thực hiện chế độ báo cáo thống kê
-- **Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,**
+- **Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC**
   - Điều 45. Phân tích và dự báo thống kê
   - Điều 46. Trách nhiệm của bộ, ngành đối với các chỉ tiêu thống kê thuộc hệ thống chỉ tiêu thống kê quốc gia
   - Điều 47. Thẩm định số liệu thống kê của bộ, ngành trong hệ thống chỉ tiêu thống kê quốc gia
   - Điều 48. Công bố thông tin thống kê nhà nước
   - Điều 49. Phổ biến thông tin thống kê nhà nước
-- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,**
+- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC**
   - Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
   - Điều 51. Phát triển, ứng dụng công nghệ thông tin và chuyển đổi số
   - Điều 51a. Cơ sở dữ liệu thống kê quốc gia
   - Điều 52. Hợp tác quốc tế về thống kê
-- **Chương VI. SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ**
+- **Chương VI. SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC**
   - Điều 53. Sử dụng cơ sở dữ liệu thống kê do cơ quan thống kê trung ương quản lý
   - Điều 54. Nhiệm vụ và quyền hạn của cơ quan thống kê trung ương trong quản lý, sử dụng cơ sở dữ liệu thống kê
   - Điều 55. Quyền và nghĩa vụ của cơ quan, tổ chức, cá nhân trong việc sử dụng cơ sở dữ liệu thống kê
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
   - Điều 64. Hoạt động thống kê tại đơn vị hành chính cấp xã
   - Điều 65. Hoạt động thống kê tại cơ quan nhà nước, đơn vị sự nghiệp công lập
   - Điều 66. Người làm công tác thống kê
-- **Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ**
+- **Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC**
   - Điều 67. Phạm vi của hoạt động thống kê ngoài thống kê nhà nước
   - Điều 68. Yêu cầu đối với hoạt động thống kê ngoài thống kê nhà nước
   - Điều 69. Giá trị của thông tin thống kê ngoài thống kê nhà nước
@@ -756,9 +756,7 @@ a) Cơ quan thực hiện điều tra thống kê quy định tại điểm a v�
 
 b) Cơ quan thực hiện điều tra thống kê quy định tại điểm c khoản 1 Điều 30 của Luật này có trách nhiệm báo cáo kết quả điều tra thống kê cho cơ quan thống kê cấp tỉnh.
 
-#### Mục 2. SỬ DỤNG DỮ LIỆU HÀNH CHÍNH
-
-CHO HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
+#### Mục 2. SỬ DỤNG DỮ LIỆU HÀNH CHÍNH CHO HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 36. Sử dụng dữ liệu hành chính cho hoạt động thống kê nhà nước
 
@@ -930,9 +928,7 @@ d) Chịu sự kiểm tra về nghiệp vụ của cơ quan nhận báo cáo;
 
 đ) (được bãi bỏ)
 
-### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,
-
-CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC
+### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 45. Phân tích và dự báo thống kê
 
@@ -1018,9 +1014,7 @@ d) Xuất bản ấn phẩm, các hình thức lưu giữ thông tin điện t�
 
 5. Chính phủ quy định chi tiết về việc phổ biến thông tin thống kê nhà nước.
 
-### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,
-
-CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
+### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
 
@@ -1092,9 +1086,7 @@ e) Ứng dụng khoa học và công nghệ.
 
 3. Bộ trưởng Bộ Tài chính tổ chức, điều phối hoạt động hợp tác quốc tế trong hoạt động thống kê nhà nước. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện hoạt động hợp tác quốc tế về thống kê đối với ngành, lĩnh vực, địa bàn mình quản lý.
 
-### Chương VI. SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ
-
-VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC
+### Chương VI. SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 53. Sử dụng cơ sở dữ liệu thống kê do cơ quan thống kê trung ương quản lý
 
@@ -1266,9 +1258,7 @@ b) Có trình độ chuyên môn, nghiệp vụ thống kê.
 
 4. Người làm công tác thống kê phải tuân thủ các quy định của pháp luật về thống kê, thực hiện và chịu trách nhiệm về công việc được phân công.
 
-### Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ
-
-NGOÀI THỐNG KÊ NHÀ NƯỚC
+### Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 67. Phạm vi của hoạt động thống kê ngoài thống kê nhà nước
 

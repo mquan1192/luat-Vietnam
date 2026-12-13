@@ -158,7 +158,7 @@ fetched_at: 2026-12-13T05:54:46.473340560+00:00
   - Điều 102. Quy hoạch phát triển hệ thống cảng cạn
   - Điều 103. Đầu tư xây dựng, quản lý khai thác cảng cạn
   - Điều 104. Thẩm quyền công bố mở, tạm dừng, đóng cảng cạn và trách nhiệm của cơ quan quản lý nhà nước tại cảng cạn
-- **Chương V. AN TOÀN HÀNG HẢI, AN NINH HÀNG HẢI,**
+- **Chương V. AN TOÀN HÀNG HẢI, AN NINH HÀNG HẢI, LAO ĐỘNG HÀNG HẢI VÀ BẢO VỆ MÔI TRƯỜNG**
   - Điều 105. Bảo đảm an toàn hàng hải, an ninh hàng hải, lao động hàng hải và bảo vệ môi trường
   - Điều 106. An ninh tàu biển và an ninh cảng biển
   - Điều 107. Truyền phát thông tin an ninh hàng hải
@@ -195,7 +195,7 @@ fetched_at: 2026-12-13T05:54:46.473340560+00:00
   - Điều 136. Nghĩa vụ của chủ tài sản trong thời gian tàu biển bị bắt giữ
   - Điều 137. Thả tàu biển sau khi bị bắt giữ
   - Điều 138. Áp dụng pháp luật trong việc bắt giữ tàu biển
-- **Mục 2. BẮT GIỮ TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT**
+- **Mục 2. BẮT GIỮ TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI**
   - Điều 139. Khiếu nại hàng hải làm phát sinh quyền bắt giữ tàu biển
   - Điều 140. Điều kiện bắt giữ tàu biển để bảo đảm giải quyết khiếu nại hàng hải
   - Điều 141. Thời hạn bắt giữ tàu biển để bảo đảm giải quyết khiếu nại hàng hải
@@ -229,7 +229,7 @@ fetched_at: 2026-12-13T05:54:46.473340560+00:00
   - Điều 167. Xử lý hàng hóa bị lưu giữ
   - Điều 168. Tiền bán đấu giá hàng hóa
   - Điều 169. Thời hiệu khởi kiện về hư hỏng, mất mát hàng hóa
-- **Mục 2. HỢP ĐỒNG VẬN CHUYỂN HÀNG HÓA**
+- **Mục 2. HỢP ĐỒNG VẬN CHUYỂN HÀNG HÓA THEO CHỨNG TỪ VẬN CHUYỂN**
   - Điều 170. Thời điểm phát sinh và chấm dứt trách nhiệm của người vận chuyển
   - Điều 171. Nghĩa vụ của người vận chuyển hàng hóa theo chứng từ vận chuyển
   - Điều 172. Hàng hóa chở trên boong
@@ -262,7 +262,7 @@ fetched_at: 2026-12-13T05:54:46.473340560+00:00
   - Điều 197. Trách nhiệm của người kinh doanh vận tải đa phương thức
   - Điều 198. Giới hạn trách nhiệm của người kinh doanh vận tải đa phương thức
   - Điều 199. Quy định chi tiết về vận tải đa phương thức
-- **Chương VIII. HỢP ĐỒNG VẬN CHUYỂN HÀNH KHÁCH**
+- **Chương VIII. HỢP ĐỒNG VẬN CHUYỂN HÀNH KHÁCH VÀ HÀNH LÝ BẰNG ĐƯỜNG BIỂN**
   - Điều 200. Vận chuyển hành khách và hành lý
   - Điều 201. Chứng từ vận chuyển hành khách và hành lý
   - Điều 202. Quyền và nghĩa vụ của hành khách
@@ -1964,9 +1964,7 @@ _04/VBHN-VPQH · Chương IV > Mục 4_
 
 3. Cơ quan quản lý nhà nước hoạt động thường xuyên tại cảng cạn được đặt trụ sở làm việc trong cảng cạn. Doanh nghiệp cảng cạn có trách nhiệm tạo điều kiện thuận lợi cho các cơ quan này thực hiện nhiệm vụ, quyền hạn của mình.
 
-### Chương V. AN TOÀN HÀNG HẢI, AN NINH HÀNG HẢI,
-
-LAO ĐỘNG HÀNG HẢI VÀ BẢO VỆ MÔI TRƯỜNG
+### Chương V. AN TOÀN HÀNG HẢI, AN NINH HÀNG HẢI, LAO ĐỘNG HÀNG HẢI VÀ BẢO VỆ MÔI TRƯỜNG
 
 ##### Điều 105. Bảo đảm an toàn hàng hải, an ninh hàng hải, lao động hàng hải và bảo vệ môi trường
 
@@ -2408,9 +2406,7 @@ _04/VBHN-VPQH · Chương VI > Mục 1_
 
 2. Việc bắt giữ tàu biển trong trường hợp áp dụng biện pháp khẩn cấp tạm thời, để bảo đảm thi hành án dân sự và thực hiện tương trợ tư pháp được thực hiện theo pháp luật về tố tụng dân sự, về thủ tục bắt giữ tàu biển và quy định khác của pháp luật có liên quan.
 
-#### Mục 2. BẮT GIỮ TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT
-
-KHIẾU NẠI HÀNG HẢI
+#### Mục 2. BẮT GIỮ TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI
 
 ##### Điều 139. Khiếu nại hàng hải làm phát sinh quyền bắt giữ tàu biển
 
@@ -2864,9 +2860,7 @@ _04/VBHN-VPQH · Chương VII > Mục 1_
 
 Thời hiệu khởi kiện về hư hỏng, mất mát hàng hóa là 01 năm kể từ ngày trả hàng hoặc lẽ ra phải trả hàng cho người nhận hàng.
 
-#### Mục 2. HỢP ĐỒNG VẬN CHUYỂN HÀNG HÓA
-
-THEO CHỨNG TỪ VẬN CHUYỂN
+#### Mục 2. HỢP ĐỒNG VẬN CHUYỂN HÀNG HÓA THEO CHỨNG TỪ VẬN CHUYỂN
 
 ##### Điều 170. Thời điểm phát sinh và chấm dứt trách nhiệm của người vận chuyển
 
@@ -3186,9 +3180,7 @@ _04/VBHN-VPQH · Chương VII > Mục 4_
 
 Chính phủ quy định chi tiết về vận tải đa phương thức.
 
-### Chương VIII. HỢP ĐỒNG VẬN CHUYỂN HÀNH KHÁCH
-
-VÀ HÀNH LÝ BẰNG ĐƯỜNG BIỂN
+### Chương VIII. HỢP ĐỒNG VẬN CHUYỂN HÀNH KHÁCH VÀ HÀNH LÝ BẰNG ĐƯỜNG BIỂN
 
 ##### Điều 200. Vận chuyển hành khách và hành lý
 

@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:43:43.555947208+00:00
   - Điều 10. Thi hành quyết định bắt giữ tàu bay, quyết định thả tàu bay đang bị bắt giữ, quyết định hủy quyết định bắt giữ tàu bay, quyết định hủy quyết định thả tàu bay đang bị bắt giữ
   - Điều 11. Thông báo việc thực hiện quyết định bắt giữ tàu bay, quyết định thả tàu bay đang bị bắt giữ, quyết định hủy quyết định bắt giữ tàu bay, quyết định hủy quyết định thả tàu bay đang bị bắt giữ
   - Điều 12. Trách nhiệm cung cấp thông tin của cơ quan, tổ chức có thẩm quyền
-- **Chương II. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ**
+- **Chương II. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BAY THEO YÊU CẦU CỦA NGƯỜI CÓ QUYỀN, LỢI ÍCH ĐỐI VỚI TÀU BAY**
   - Điều 13. Các trường hợp bắt giữ tàu bay theo yêu cầu của người có quyền, lợi ích đối với tàu bay
   - Điều 14. Thời hạn bắt giữ tàu bay theo yêu cầu của người có quyền, lợi ích đối với tàu bay
   - Điều 15. Đơn yêu cầu bắt giữ tàu bay của người có quyền, lợi ích đối với tàu bay
@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:43:43.555947208+00:00
   - Điều 28. Khiếu nại và giải quyết khiếu nại về quyết định thả tàu bay đang bị bắt giữ theo yêu cầu của người có quyền, lợi ích đối với tàu bay
   - Điều 29. Kiến nghị và giải quyết kiến nghị về quyết định thả tàu bay đang bị bắt giữ theo yêu cầu của người có quyền, lợi ích đối với tàu bay
   - Điều 30. Bắt giữ lại tàu bay theo yêu cầu của người có quyền, lợi ích đối với tàu bay
-- **Chương III. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY**
+- **Chương III. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN DÂN SỰ**
   - Điều 31. Quyền yêu cầu bắt giữ tàu bay để thi hành án
   - Điều 32. Căn cứ bắt giữ tàu bay để thi hành án
   - Điều 33. Đơn yêu cầu bắt giữ tàu bay để thi hành án
@@ -235,11 +235,7 @@ _146/VBHN-VPQH · Chương I_
 
 Cục Hàng không Việt Nam trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm cung cấp cho cơ quan, tổ chức, cá nhân các thông tin cần thiết về tàu bay khi có yêu cầu làm căn cứ cho việc đề nghị Tòa án có thẩm quyền ra quyết định bắt giữ tàu bay.
 
-### Chương II. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ
-
-VÀ BẮT GIỮ LẠI TÀU BAY THEO YÊU CẦU CỦA NGƯỜI
-
-CÓ QUYỀN, LỢI ÍCH ĐỐI VỚI TÀU BAY
+### Chương II. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BAY THEO YÊU CẦU CỦA NGƯỜI CÓ QUYỀN, LỢI ÍCH ĐỐI VỚI TÀU BAY
 
 ##### Điều 13. Các trường hợp bắt giữ tàu bay theo yêu cầu của người có quyền, lợi ích đối với tàu bay
 
@@ -519,9 +515,7 @@ b) Người bảo lãnh thực hiện nghĩa vụ tài sản thay cho chủ sở
 
 3. Thủ tục bắt giữ lại tàu bay theo yêu cầu của người có quyền, lợi ích đối với tàu bay được thực hiện theo thủ tục bắt giữ tàu bay quy định tại Chương này.
 
-### Chương III. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY
-
-ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN DÂN SỰ
+### Chương III. THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN DÂN SỰ
 
 ##### Điều 31. Quyền yêu cầu bắt giữ tàu bay để thi hành án
 

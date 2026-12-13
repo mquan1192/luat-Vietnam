@@ -439,11 +439,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TỔ CHỨC KIỂM TRA ĐÁNH GIÁ",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "NĂNG LỰC HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "TỔ CHỨC KIỂM TRA ĐÁNH GIÁ NĂNG LỰC HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1068,11 +1065,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐÁNH GIÁ CHẤT LƯỢNG CƠ SỞ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "ĐÁNH GIÁ CHẤT LƯỢNG CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1118,11 +1112,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1555,10 +1546,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN",
-      "noi_dung": [
-        "VÀ KẾT HỢP Y HỌC CỔ TRUYỀN VỚI Y HỌC HIỆN ĐẠI"
-      ]
+      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN VÀ KẾT HỢP Y HỌC CỔ TRUYỀN VỚI Y HỌC HIỆN ĐẠI"
     },
     {
       "kind": "dieu",
@@ -1606,20 +1594,13 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH,",
-      "noi_dung": [
-        "CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO",
-        "KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN, CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH,",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN"
-      ]
+      "tieu_de": "KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -1653,11 +1634,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "VỀ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -1682,19 +1660,13 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI",
-      "noi_dung": [
-        "TRONG KHÁM BỆNH, CHỮA BỆNH VÀ THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH VÀ THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1728,11 +1700,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH,",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "CHỮA BỆNH"
-      ]
+      "tieu_de": "THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1891,10 +1860,7 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM",
-      "noi_dung": [
-        "HOẠT ĐỘNG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "muc",
@@ -2117,12 +2083,7 @@
     {
       "kind": "chuong",
       "so": "XI",
-      "tieu_de": "HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC",
-      "noi_dung": [
-        "KHÁM BỆNH, CHỮA BỆNH TRONG TRƯỜNG HỢP XẢY RA",
-        "THIÊN TAI, THẢM HỌA, DỊCH BỆNH TRUYỀN NHIỄM",
-        "THUỘC NHÓM A HOẶC TÌNH TRẠNG KHẨN CẤP"
-      ]
+      "tieu_de": "HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH TRONG TRƯỜNG HỢP XẢY RA THIÊN TAI, THẢM HỌA, DỊCH BỆNH TRUYỀN NHIỄM THUỘC NHÓM A HOẶC TÌNH TRẠNG KHẨN CẤP"
     },
     {
       "kind": "dieu",

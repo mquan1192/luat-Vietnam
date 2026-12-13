@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:54:09.006869478+00:00
   - Điều 34. Kiến nghị Quốc hội bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn
   - Điều 35. Thẩm quyền của Ủy ban Thường vụ Quốc hội trong việc xem xét kết quả giám sát
   - Điều 36. Thẩm quyền của Ủy ban Thường vụ Quốc hội trong việc chỉ đạo, điều hòa, phối hợp hoạt động giám sát
-- **Mục 3. HOẠT ĐỘNG GIÁM SÁT CỦA HỘI ĐỒNG DÂN TỘC,**
+- **Mục 3. HOẠT ĐỘNG GIÁM SÁT CỦA HỘI ĐỒNG DÂN TỘC, ỦY BAN CỦA QUỐC HỘI**
   - Điều 37. Các hoạt động giám sát của Hội đồng Dân tộc, Ủy ban của Quốc hội
   - Điều 38. Chương trình giám sát của Hội đồng Dân tộc, Ủy ban của Quốc hội
   - Điều 39. Thẩm tra báo cáo
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:54:09.006869478+00:00
   - Điều 44. Giám sát việc giải quyết khiếu nại, tố cáo, kiến nghị của công dân
   - Điều 45. Kiến nghị Ủy ban Thường vụ Quốc hội xem xét trình Quốc hội bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn
   - Điều 46. Thẩm quyền của Hội đồng Dân tộc, Ủy ban của Quốc hội trong việc xem xét kết quả giám sát
-- **Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU QUỐC HỘI**
+- **Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU QUỐC HỘI VÀ ĐOÀN ĐẠI BIỂU QUỐC HỘI**
   - Điều 47. Các hoạt động giám sát của đại biểu Quốc hội
   - Điều 48. Các hoạt động giám sát của Đoàn đại biểu Quốc hội
   - Điều 49. Chương trình giám sát của đại biểu Quốc hội, Đoàn đại biểu Quốc hội
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:54:09.006869478+00:00
   - Điều 63. Hội đồng nhân dân lấy phiếu tín nhiệm
   - Điều 64. Hội đồng nhân dân bỏ phiếu tín nhiệm
   - Điều 65. Thẩm quyền của Hội đồng nhân dân trong việc xem xét kết quả giám sát
-- **Mục 2. HOẠT ĐỘNG GIÁM SÁT CỦA**
+- **Mục 2. HOẠT ĐỘNG GIÁM SÁT CỦA THƯỜNG TRỰC HỘI ĐỒNG NHÂN DÂN**
   - Điều 66. Các hoạt động giám sát của Thường trực Hội đồng nhân dân
   - Điều 67. Chương trình giám sát của Thường trực Hội đồng nhân dân
   - Điều 68. Xem xét quyết định của Ủy ban nhân dân cùng cấp, nghị quyết của Hội đồng nhân dân cấp dưới trực tiếp có dấu hiệu trái với Hiến pháp, luật, văn bản quy phạm pháp luật của cơ quan nhà nước cấp trên, nghị quyết của Hội đồng nhân dân cùng cấp
@@ -125,7 +125,7 @@ fetched_at: 2026-12-13T05:54:09.006869478+00:00
   - Điều 80. Giám sát chuyên đề của Ban của Hội đồng nhân dân
   - Điều 81. Xem xét báo cáo của Đoàn giám sát
   - Điều 82. Giám sát việc giải quyết khiếu nại, tố cáo, kiến nghị của công dân
-- **Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN,**
+- **Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN, TỔ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN**
   - Điều 83. Hoạt động giám sát của đại biểu Hội đồng nhân dân, Tổ đại biểu Hội đồng nhân dân
   - Điều 84. Chất vấn của đại biểu Hội đồng nhân dân
   - Điều 85. Giám sát văn bản quy phạm pháp luật
@@ -1019,9 +1019,7 @@ _33/VBHN-VPQH · Chương II > Mục 2_
 
 4. Yêu cầu Hội đồng Dân tộc, Ủy ban của Quốc hội phối hợp thực hiện hoạt động giám sát ở cùng một địa phương, cơ quan, đơn vị để bảo đảm chất lượng và hiệu quả hoạt động giám sát.
 
-#### Mục 3. HOẠT ĐỘNG GIÁM SÁT CỦA HỘI ĐỒNG DÂN TỘC,
-
-ỦY BAN CỦA QUỐC HỘI
+#### Mục 3. HOẠT ĐỘNG GIÁM SÁT CỦA HỘI ĐỒNG DÂN TỘC, ỦY BAN CỦA QUỐC HỘI
 
 ##### Điều 37. Các hoạt động giám sát của Hội đồng Dân tộc, Ủy ban của Quốc hội
 
@@ -1225,9 +1223,7 @@ Căn cứ vào kết quả giám sát, Hội đồng Dân tộc, Ủy ban của 
 
 3. Yêu cầu cơ quan, tổ chức, cá nhân có thẩm quyền áp dụng các biện pháp cần thiết để kịp thời chấm dứt hành vi vi phạm pháp luật, xem xét trách nhiệm, xử lý người vi phạm, khôi phục lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân bị vi phạm.
 
-#### Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU QUỐC HỘI
-
-VÀ ĐOÀN ĐẠI BIỂU QUỐC HỘI
+#### Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU QUỐC HỘI VÀ ĐOÀN ĐẠI BIỂU QUỐC HỘI
 
 ##### Điều 47. Các hoạt động giám sát của đại biểu Quốc hội
 
@@ -1617,9 +1613,7 @@ Căn cứ vào kết quả giám sát, Hội đồng nhân dân có thẩm quy�
 
 4. Giải tán Hội đồng nhân dân cấp dưới trực tiếp trong trường hợp Hội đồng nhân dân đó làm thiệt hại nghiêm trọng đến lợi ích của Nhân dân.
 
-#### Mục 2. HOẠT ĐỘNG GIÁM SÁT CỦA
-
-THƯỜNG TRỰC HỘI ĐỒNG NHÂN DÂN
+#### Mục 2. HOẠT ĐỘNG GIÁM SÁT CỦA THƯỜNG TRỰC HỘI ĐỒNG NHÂN DÂN
 
 ##### Điều 66. Các hoạt động giám sát của Thường trực Hội đồng nhân dân
 
@@ -1965,9 +1959,7 @@ _33/VBHN-VPQH · Chương III > Mục 3_
 
 Cơ quan, tổ chức, cá nhân có trách nhiệm thực hiện yêu cầu của Ban của Hội đồng nhân dân và phải báo cáo Ban của Hội đồng nhân dân trong thời hạn 10 ngày kể từ ngày ra quyết định giải quyết.
 
-#### Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN,
-
-TỔ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
+#### Mục 4. HOẠT ĐỘNG GIÁM SÁT CỦA ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN, TỔ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
 
 ##### Điều 83. Hoạt động giám sát của đại biểu Hội đồng nhân dân, Tổ đại biểu Hội đồng nhân dân
 

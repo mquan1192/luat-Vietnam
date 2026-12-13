@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 24. Gây thiệt hại trong khi bắt giữ người phạm tội
   - Điều 25. Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ khoa học, kỹ thuật và công nghệ
   - Điều 26. Thi hành mệnh lệnh của người chỉ huy hoặc của cấp trên
-- **Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ,**
+- **Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ, MIỄN TRÁCH NHIỆM HÌNH SỰ**
   - Điều 27. Thời hiệu truy cứu trách nhiệm hình sự
   - Điều 28. Không áp dụng thời hiệu truy cứu trách nhiệm hình sự
   - Điều 29. Căn cứ miễn trách nhiệm hình sự
@@ -125,7 +125,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 71. Xóa án tích theo quyết định của Tòa án
   - Điều 72. Xóa án tích trong trường hợp đặc biệt
   - Điều 73. Cách tính thời hạn để xóa án tích
-- **Chương XI. NHỮNG QUY ĐỊNH ĐỐI VỚI**
+- **Chương XI. NHỮNG QUY ĐỊNH ĐỐI VỚI PHÁP NHÂN THƯƠNG MẠI PHẠM TỘI**
   - Điều 74. Áp dụng quy định của Bộ luật Hình sự đối với pháp nhân thương mại phạm tội
   - Điều 75. Điều kiện chịu trách nhiệm hình sự của pháp nhân thương mại
   - Điều 76. Phạm vi chịu trách nhiệm hình sự của pháp nhân thương mại
@@ -143,7 +143,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 88. Miễn hình phạt
   - Điều 89. Xóa án tích
 - **Chương XII. NHỮNG QUY ĐỊNH ĐỐI VỚI NGƯỜI DƯỚI 18 TUỔI PHẠM TỘI**
-- **Mục 1. QUY ĐỊNH CHUNG VỀ XỬ LÝ HÌNH SỰ**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ XỬ LÝ HÌNH SỰ ĐỐI VỚI NGƯỜI DƯỚI 18 TUỔI PHẠM TỘI**
   - Điều 90. Áp dụng Bộ luật Hình sự đối với người dưới 18 tuổi phạm tội
   - Điều 91. Nguyên tắc xử lý đối với người dưới 18 tuổi phạm tội
 - **Mục 2. CÁC BIỆN PHÁP GIÁM SÁT, GIÁO DỤC ÁP DỤNG TRONG TRƯỜNG HỢP ĐƯỢC MIỄN TRÁCH NHIỆM HÌNH SỰ**
@@ -151,7 +151,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 93. Khiển trách
   - Điều 94. Hòa giải tại cộng đồng
   - Điều 95. Giáo dục tại xã, phường, thị trấn
-- **Mục 3. BIỆN PHÁP TƯ PHÁP**
+- **Mục 3. BIỆN PHÁP TƯ PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG**
   - Điều 96. Giáo dục tại trường giáo dưỡng
   - Điều 97. Chấm dứt trước thời hạn biện pháp giáo dục tại trường giáo dưỡng
 - **Mục 4. HÌNH PHẠT**
@@ -159,7 +159,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 99. Phạt tiền
   - Điều 100. Cải tạo không giam giữ
   - Điều 101. Tù có thời hạn
-- **Mục 5. QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT,**
+- **Mục 5. QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT, MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH**
   - Điều 102. Quyết định hình phạt trong trường hợp chuẩn bị phạm tội, phạm tội chưa đạt
   - Điều 103. Tổng hợp hình phạt trong trường hợp phạm nhiều tội
   - Điều 104. Tổng hợp hình phạt của nhiều bản án
@@ -183,7 +183,7 @@ fetched_at: 2026-12-13T06:04:22.055772030+00:00
   - Điều 120. Tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân
   - Điều 121. Tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân
   - Điều 122. Hình phạt bổ sung
-- **Chương XIV. CÁC TỘI XÂM PHẠM TÍNH MẠNG,**
+- **Chương XIV. CÁC TỘI XÂM PHẠM TÍNH MẠNG, SỨC KHỎE, NHÂN PHẨM, DANH DỰ CỦA CON NGƯỜI**
   - Điều 123. Tội giết người
   - Điều 124. Tội giết hoặc vứt bỏ con mới đẻ
   - Điều 125. Tội giết người trong trạng thái tinh thần bị kích động mạnh
@@ -523,9 +523,7 @@ Người thực hiện hành vi gây thiệt hại trong khi thi hành mệnh l�
 
 Quy định này không áp dụng đối với các trường hợp quy định tại khoản 2 Điều 421, khoản 2 Điều 422 và khoản 2 Điều 423 của Bộ luật này.
 
-### Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ,
-
-MIỄN TRÁCH NHIỆM HÌNH SỰ
+### Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ, MIỄN TRÁCH NHIỆM HÌNH SỰ
 
 ##### Điều 27. Thời hiệu truy cứu trách nhiệm hình sự
 
@@ -1265,9 +1263,7 @@ _01/VBHN-VPQH · Phần thứ nhất > Chương X_
 
 4. Người được miễn chấp hành phần hình phạt còn lại cũng được coi như đã chấp hành xong hình phạt.
 
-### Chương XI. NHỮNG QUY ĐỊNH ĐỐI VỚI
-
-PHÁP NHÂN THƯƠNG MẠI PHẠM TỘI
+### Chương XI. NHỮNG QUY ĐỊNH ĐỐI VỚI PHÁP NHÂN THƯƠNG MẠI PHẠM TỘI
 
 ##### Điều 74. Áp dụng quy định của Bộ luật Hình sự đối với pháp nhân thương mại phạm tội
 
@@ -1477,9 +1473,7 @@ Pháp nhân thương mại bị kết án đương nhiên được xóa án tíc
 
 ### Chương XII. NHỮNG QUY ĐỊNH ĐỐI VỚI NGƯỜI DƯỚI 18 TUỔI PHẠM TỘI
 
-#### Mục 1. QUY ĐỊNH CHUNG VỀ XỬ LÝ HÌNH SỰ
-
-ĐỐI VỚI NGƯỜI DƯỚI 18 TUỔI PHẠM TỘI
+#### Mục 1. QUY ĐỊNH CHUNG VỀ XỬ LÝ HÌNH SỰ ĐỐI VỚI NGƯỜI DƯỚI 18 TUỔI PHẠM TỘI
 
 ##### Điều 90. Áp dụng Bộ luật Hình sự đối với người dưới 18 tuổi phạm tội
 
@@ -1589,9 +1583,7 @@ d) Các nghĩa vụ theo quy định tại khoản 3 Điều 93 của Bộ luậ
 
 3. Nếu người được giáo dục tại xã, phường, thị trấn đã chấp hành một phần hai thời hạn và có nhiều tiến bộ thì theo đề nghị của Ủy ban nhân dân cấp xã được giao trách nhiệm giám sát, giáo dục, cơ quan đã áp dụng biện pháp này có thể quyết định chấm dứt thời hạn giáo dục tại xã, phường, thị trấn.
 
-#### Mục 3. BIỆN PHÁP TƯ PHÁP
-
-GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG
+#### Mục 3. BIỆN PHÁP TƯ PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG
 
 ##### Điều 96. Giáo dục tại trường giáo dưỡng
 
@@ -1651,9 +1643,7 @@ Mức phạt tù có thời hạn áp dụng đối với người dưới 18 tu
 
 2. Đối với người từ đủ 14 tuổi đến dưới 16 tuổi khi phạm tội, nếu điều luật được áp dụng quy định hình phạt tù chung thân hoặc tử hình, thì mức hình phạt cao nhất được áp dụng không quá 12 năm tù; nếu là tù có thời hạn thì mức hình phạt cao nhất được áp dụng không quá một phần hai mức phạt tù mà điều luật quy định.
 
-#### Mục 5. QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT,
-
-MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH
+#### Mục 5. QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT, MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH
 
 ##### Điều 102. Quyết định hình phạt trong trường hợp chuẩn bị phạm tội, phạm tội chưa đạt
 
@@ -1935,9 +1925,7 @@ _01/VBHN-VPQH · Phần thứ hai > Chương XIII_
 
 Người phạm tội quy định tại Chương này còn có thể bị tước một số quyền công dân, phạt quản chế, cấm cư trú từ 01 năm đến 05 năm hoặc tịch thu một phần hoặc toàn bộ tài sản.
 
-### Chương XIV. CÁC TỘI XÂM PHẠM TÍNH MẠNG,
-
-SỨC KHỎE, NHÂN PHẨM, DANH DỰ CỦA CON NGƯỜI
+### Chương XIV. CÁC TỘI XÂM PHẠM TÍNH MẠNG, SỨC KHỎE, NHÂN PHẨM, DANH DỰ CỦA CON NGƯỜI
 
 ##### Điều 123. Tội giết người
 

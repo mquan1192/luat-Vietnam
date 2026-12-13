@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:46:17.160661334+00:00
   - Điều 12. Nguyên tắc tập hợp, xây dựng khối đại đoàn kết toàn dân tộc
   - Điều 13. Phương thức tập hợp, xây dựng khối đại đoàn kết toàn dân tộc
   - Điều 14. Phối hợp xây dựng khối đại đoàn kết toàn dân tộc
-- **Chương III. ĐẠI DIỆN, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP,**
+- **Chương III. ĐẠI DIỆN, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP, CHÍNH ĐÁNG CỦA NHÂN DÂN**
   - Điều 15. Phản ánh ý kiến, kiến nghị của cử tri và Nhân dân
   - Điều 16. Phối hợp tổ chức tiếp xúc cử tri của đại biểu Quốc hội, đại biểu Hội đồng nhân dân các cấp
   - Điều 17. Tuyên truyền, vận động Nhân dân thực hiện quyền làm chủ, thực hiện chính sách, pháp luật
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:46:17.160661334+00:00
   - Điều 34. Hình thức phản biện xã hội
   - Điều 35. Quyền và trách nhiệm của Mặt trận Tổ quốc Việt Nam trong hoạt động phản biện xã hội
   - Điều 36. Quyền và trách nhiệm của cơ quan, tổ chức chủ trì soạn thảo dự thảo văn bản được phản biện
-- **Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG**
+- **Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM**
   - Điều 37. Bộ máy giúp việc; đào tạo, bồi dưỡng nghiệp vụ công tác Mặt trận
   - Điều 38. Kinh phí hoạt động, tài sản và cơ sở vật chất của Mặt trận Tổ quốc Việt Nam
   - Điều 39. Trách nhiệm của cơ quan, tổ chức
@@ -273,9 +273,7 @@ c) Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam tổ 
 
 d) Ủy ban Mặt trận Tổ quốc Việt Nam tổ chức các hình thức thích hợp nhằm huy động và phát huy vai trò nòng cốt của thành viên là cá nhân tiêu biểu trong hoạt động của Mặt trận Tổ quốc Việt Nam.
 
-### Chương III. ĐẠI DIỆN, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP,
-
-CHÍNH ĐÁNG CỦA NHÂN DÂN
+### Chương III. ĐẠI DIỆN, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP, CHÍNH ĐÁNG CỦA NHÂN DÂN
 
 ##### Điều 15. Phản ánh ý kiến, kiến nghị của cử tri và Nhân dân
 
@@ -537,9 +535,7 @@ _89/VBHN-VPQH · Chương VI_
 
 3. Trả lời bằng văn bản đối với kiến nghị của Mặt trận Tổ quốc Việt Nam, trường hợp không tiếp thu kiến nghị thì phải giải trình; báo cáo ý kiến phản biện xã hội của Mặt trận Tổ quốc Việt Nam với cơ quan, tổ chức có thẩm quyền ban hành văn bản.
 
-### Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG
-
-CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM
+### Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM
 
 ##### Điều 37. Bộ máy giúp việc; đào tạo, bồi dưỡng nghiệp vụ công tác Mặt trận
 

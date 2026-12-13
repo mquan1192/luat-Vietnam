@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:48:23.224222566+00:00
   - Điều 4. Cơ quan quản lý nhà nước về dược
   - Điều 5. Hội về dược
   - Điều 6. Những hành vi bị nghiêm cấm
-- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC**
+- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC**
   - Điều 7. Chính sách của Nhà nước về dược
   - Điều 8. Chính sách ưu đãi, hỗ trợ đầu tư trong phát triển công nghiệp dược
   - Điều 9. (được bãi bỏ)
@@ -363,9 +363,7 @@ c) Thuốc thuộc Danh mục thuốc hạn chế bán lẻ.
 
 19. Kinh doanh thuốc, nguyên liệu làm thuốc theo phương thức thương mại điện tử thông qua các phương tiện không phải là sàn giao dịch thương mại điện tử, ứng dụng thương mại điện tử bán hàng, trang thông tin điện tử (còn gọi là website thương mại điện tử) bán hàng có chức năng đặt hàng trực tuyến.
 
-### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC
-
-VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
+### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
 
 ##### Điều 7. Chính sách của Nhà nước về dược
 

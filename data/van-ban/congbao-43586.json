@@ -425,19 +425,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO,",
-      "noi_dung": [
-        "ĐIỆN NĂNG LƯỢNG MỚI"
-      ]
+      "tieu_de": "PHÁT TRIỂN ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐIỆN NĂNG LƯỢNG MỚI"
-      ]
+      "tieu_de": "QUY ĐỊNH VỀ ĐIỆN NĂNG LƯỢNG TÁI TẠO, ĐIỆN NĂNG LƯỢNG MỚI",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -900,11 +894,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỢP ĐỒNG MUA BÁN ĐIỆN",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "VÀ HỢP ĐỒNG CUNG CẤP DỊCH VỤ ĐIỆN"
-      ]
+      "tieu_de": "HỢP ĐỒNG MUA BÁN ĐIỆN VÀ HỢP ĐỒNG CUNG CẤP DỊCH VỤ ĐIỆN",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1201,10 +1192,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC",
-      "noi_dung": [
-        "VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN"
     },
     {
       "kind": "dieu",
@@ -1432,10 +1420,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN",
-      "noi_dung": [
-        "TRONG LĨNH VỰC ĐIỆN LỰC"
-      ]
+      "tieu_de": "BẢO VỆ CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN TRONG LĨNH VỰC ĐIỆN LỰC"
     },
     {
       "kind": "muc",

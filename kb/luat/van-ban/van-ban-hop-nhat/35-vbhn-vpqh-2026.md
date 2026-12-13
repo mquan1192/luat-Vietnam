@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:41:26.216005156+00:00
   - Điều 31. Quy định chung về hóa chất nguy hiểm trong sản phẩm, hàng hóa
   - Điều 32. Công bố thông tin về hàm lượng hóa chất nguy hiểm trong sản phẩm, hàng hóa
 - **Chương VI. AN TOÀN, AN NINH HÓA CHẤT**
-- **Mục 1. YÊU CẦU BẢO ĐẢM AN TOÀN, AN NINH**
+- **Mục 1. YÊU CẦU BẢO ĐẢM AN TOÀN, AN NINH TRONG HOẠT ĐỘNG HÓA CHẤT**
   - Điều 33. Bảo đảm an toàn, an ninh trong hoạt động hóa chất
   - Điều 34. Nghĩa vụ của tổ chức, cá nhân về bảo đảm an toàn, an ninh hóa chất
   - Điều 35. Khoảng cách an toàn
@@ -792,9 +792,7 @@ _35/VBHN-VPQH · Chương V_
 
 ### Chương VI. AN TOÀN, AN NINH HÓA CHẤT
 
-#### Mục 1. YÊU CẦU BẢO ĐẢM AN TOÀN, AN NINH
-
-TRONG HOẠT ĐỘNG HÓA CHẤT
+#### Mục 1. YÊU CẦU BẢO ĐẢM AN TOÀN, AN NINH TRONG HOẠT ĐỘNG HÓA CHẤT
 
 ##### Điều 33. Bảo đảm an toàn, an ninh trong hoạt động hóa chất
 

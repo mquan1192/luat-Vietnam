@@ -48,15 +48,15 @@ fetched_at: 2026-12-13T05:40:04.204370760+00:00
 - **Mục 1. KHU BẢO TỒN**
 - **Mục 2. PHÁT TRIỂN BỀN VỮNG CÁC HỆ SINH THÁI TỰ NHIÊN**
 - **Chương IV. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT**
-- **Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI**
+- **Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI NGUY CẤP, QUÝ, HIẾM ĐƯỢC ƯU TIÊN BẢO VỆ**
 - **Mục 2. PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT**
 - **Mục 3. KIỂM SOÁT LOÀI NGOẠI LAI XÂM HẠI**
 - **Chương V. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN**
-- **Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN**
-- **Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ**
-- **Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN,**
+- **Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN**
+- **Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN**
+- **Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC**
 - **Chương VI. HỢP TÁC QUỐC TẾ VỀ ĐA DẠNG SINH HỌC**
-- **Chương VII. CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ**
+- **Chương VII. CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG ĐA DẠNG SINH HỌC**
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH**
 
 ## Toàn văn
@@ -537,9 +537,7 @@ d) Hiện trạng sử dụng đất trong khu bảo tồn.
 
 ### Chương IV. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT
 
-#### Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI
-
-NGUY CẤP, QUÝ, HIẾM ĐƯỢC ƯU TIÊN BẢO VỆ
+#### Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI NGUY CẤP, QUÝ, HIẾM ĐƯỢC ƯU TIÊN BẢO VỆ
 
 Điều 37. Loài được đưa vào Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ
 
@@ -739,9 +737,7 @@ Việc trao đổi, xuất khẩu, nhập khẩu, mua, bán, tặng cho, lưu gi
 
 ### Chương V. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN
 
-#### Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN
-
-VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN
+#### Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN
 
 Điều 55. Quản lý nguồn gen
 
@@ -835,11 +831,7 @@ c) Tổ chức, cá nhân được cấp giấy phép tiếp cận nguồn gen v
 
 3. Chính phủ quy định cụ thể việc quản lý, chia sẻ lợi ích thu được từ việc tiếp cận nguồn gen.
 
-#### Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ
-
-NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN;
-
-BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN
+#### Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN
 
 Điều 62. Lưu giữ và bảo quản mẫu vật di truyền
 
@@ -865,11 +857,7 @@ Bộ Nông nghiệp và Môi trường thống nhất quản lý cơ sở dữ l
 
 2. Bộ Khoa học và Công nghệ chủ trì phối hợp với bộ, cơ quan ngang bộ có liên quan hướng dẫn thủ tục đăng ký bản quyền tri thức truyền thống về nguồn gen.
 
-#### Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN,
-
-MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA
-
-ĐỐI VỚI ĐA DẠNG SINH HỌC
+#### Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC
 
 Điều 65. Quản lý sinh vật biến đổi gen, mẫu vật di truyền của sinh vật biến đổi gen và sinh vật chỉnh sửa gen
 
@@ -937,9 +925,7 @@ Nhà nước ưu tiên hợp tác với các nước có chung biên giới vớ
 
 3. Tham gia các chương trình bảo tồn và phát triển bền vững đa dạng sinh học, các chương trình, dự án bảo vệ các loài di cư và bảo vệ hành lang đa dạng sinh học.
 
-### Chương VII. CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ
-
-PHÁT TRIỂN BỀN VỮNG ĐA DẠNG SINH HỌC
+### Chương VII. CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG ĐA DẠNG SINH HỌC
 
 Điều 71. Điều tra cơ bản, nghiên cứu khoa học, quản lý thông tin, số liệu về đa dạng sinh học
 

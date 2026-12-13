@@ -51,12 +51,12 @@ fetched_at: 2026-12-13T05:40:59.219828259+00:00
   - Điều 16. Đối với cá nhân tiêu biểu, người có uy tín trong cộng đồng dân cư
   - Điều 17. Thẩm quyền triệu tập, quy định cơ sở bồi dưỡng kiến thức quốc phòng và an ninh
   - Điều 18. Chế độ, quyền lợi đối với đối tượng bồi dưỡng kiến thức quốc phòng và an ninh
-- **Chương IV. PHỔ BIẾN KIẾN THỨC QUỐC PHÒNG**
+- **Chương IV. PHỔ BIẾN KIẾN THỨC QUỐC PHÒNG VÀ AN NINH CHO TOÀN DÂN**
   - Điều 19. Nội dung phổ biến kiến thức quốc phòng và an ninh
   - Điều 20. Hình thức phổ biến kiến thức quốc phòng và an ninh
   - Điều 21. Phổ biến kiến thức quốc phòng và an ninh cho người dân ở khu vực biên giới, hải đảo, miền núi, vùng sâu, vùng xa
   - Điều 22. Phổ biến kiến thức quốc phòng và an ninh trong doanh nghiệp, đơn vị sự nghiệp
-- **Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN,**
+- **Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH**
   - Điều 23. Giáo viên, giảng viên
   - Điều 24. Đào tạo, bồi dưỡng, tập huấn, tuyển dụng giáo viên, giảng viên
   - Điều 25. Trách nhiệm và quyền lợi của giáo viên, giảng viên
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:40:59.219828259+00:00
   - Điều 29. Nguồn kinh phí
   - Điều 30. Nội dung chi
   - Điều 31. Lập dự toán, chấp hành và quyết toán
-- **Chương VII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC VỀ GIÁO DỤC QUỐC PHÒNG VÀ AN NINH**
   - Điều 32. Nội dung quản lý nhà nước về giáo dục quốc phòng và an ninh
   - Điều 33. Cơ quan quản lý nhà nước về giáo dục quốc phòng và an ninh
   - Điều 34. Nhiệm vụ, quyền hạn của Bộ Quốc phòng
@@ -310,9 +310,7 @@ _48/VBHN-VPQH · Chương III_
 
 4. Người hoàn thành chương trình bồi dưỡng kiến thức quốc phòng và an ninh được cấp giấy chứng nhận.
 
-### Chương IV. PHỔ BIẾN KIẾN THỨC QUỐC PHÒNG
-
-VÀ AN NINH CHO TOÀN DÂN
+### Chương IV. PHỔ BIẾN KIẾN THỨC QUỐC PHÒNG VÀ AN NINH CHO TOÀN DÂN
 
 ##### Điều 19. Nội dung phổ biến kiến thức quốc phòng và an ninh
 
@@ -358,9 +356,7 @@ _48/VBHN-VPQH · Chương IV_
 
 3. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan quân sự, công an, Hội đồng phổ biến, giáo dục pháp luật cùng cấp phối hợp tổ chức phổ biến kiến thức quốc phòng và an ninh cho đối tượng quy định tại khoản 1 Điều này.
 
-### Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN,
-
-TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
+### Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
 
 ##### Điều 23. Giáo viên, giảng viên
 
@@ -466,9 +462,7 @@ _48/VBHN-VPQH · Chương VI_
 
 2. Hằng năm, doanh nghiệp, đơn vị sự nghiệp có kế hoạch bảo đảm kinh phí thực hiện nhiệm vụ giáo dục quốc phòng và an ninh.
 
-### Chương VII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC
-
-VỀ GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
+### Chương VII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC VỀ GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
 
 ##### Điều 32. Nội dung quản lý nhà nước về giáo dục quốc phòng và an ninh
 

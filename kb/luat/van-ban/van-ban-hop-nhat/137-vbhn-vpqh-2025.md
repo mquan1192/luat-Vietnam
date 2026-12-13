@@ -41,16 +41,16 @@ fetched_at: 2026-12-13T05:44:00.551746335+00:00
   - Điều 5. Thời điểm đặc xá
   - Điều 6. Chính sách của Nhà nước trong đặc xá
   - Điều 7. Các hành vi bị nghiêm cấm trong thực hiện đặc xá
-- **Chương II. ĐẶC XÁ NHÂN SỰ KIỆN TRỌNG ĐẠI,**
-- **Mục 1. TRÌNH TỰ, THỦ TỤC TRÌNH CHỦ TỊCH NƯỚC**
+- **Chương II. ĐẶC XÁ NHÂN SỰ KIỆN TRỌNG ĐẠI, NGÀY LỄ LỚN CỦA ĐẤT NƯỚC**
+- **Mục 1. TRÌNH TỰ, THỦ TỤC TRÌNH CHỦ TỊCH NƯỚC BAN HÀNH, CÔNG BỐ QUYẾT ĐỊNH VỀ ĐẶC XÁ; THÀNH LẬP HỘI ĐỒNG TƯ VẤN ĐẶC XÁ, TỔ THẨM ĐỊNH LIÊN NGÀNH**
   - Điều 8. Trình tự, thủ tục trình Chủ tịch nước ban hành Quyết định về đặc xá
   - Điều 9. Công bố, thông báo, niêm yết Quyết định về đặc xá
   - Điều 10. Thành lập Hội đồng tư vấn đặc xá, Tổ thẩm định liên ngành
-- **Mục 2. ĐIỀU KIỆN, QUYỀN VÀ NGHĨA VỤ**
+- **Mục 2. ĐIỀU KIỆN, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐƯỢC ĐỀ NGHỊ ĐẶC XÁ**
   - Điều 11. Điều kiện của người được đề nghị đặc xá
   - Điều 12. Các trường hợp không được đề nghị đặc xá
   - Điều 13. Quyền và nghĩa vụ của người được đề nghị đặc xá
-- **Mục 3. TRÌNH TỰ, THỦ TỤC ĐỀ NGHỊ ĐẶC XÁ,**
+- **Mục 3. TRÌNH TỰ, THỦ TỤC ĐỀ NGHỊ ĐẶC XÁ, THỰC HIỆN QUYẾT ĐỊNH ĐẶC XÁ**
   - Điều 14. Hồ sơ đề nghị đặc xá
   - Điều 15. Trình tự, thủ tục lập hồ sơ, danh sách người đủ điều kiện được đề nghị đặc xá
   - Điều 16. Thẩm định hồ sơ đề nghị đặc xá
@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T05:44:00.551746335+00:00
   - Điều 22. Người được đặc xá trong trường hợp đặc biệt
   - Điều 23. Trình tự, thủ tục lập hồ sơ đề nghị đặc xá trong trường hợp đặc biệt
   - Điều 24. Thực hiện Quyết định đặc xá trong trường hợp đặc biệt
-- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG VIỆC THỰC HIỆN ĐẶC XÁ**
   - Điều 25. Trách nhiệm của Chính phủ
   - Điều 26. Trách nhiệm của Văn phòng Chủ tịch nước
   - Điều 27. Trách nhiệm của Bộ Công an
@@ -171,15 +171,9 @@ _137/VBHN-VPQH · Chương I_
 
 5. Giả mạo giấy tờ, tài liệu liên quan đến người được đề nghị đặc xá.
 
-### Chương II. ĐẶC XÁ NHÂN SỰ KIỆN TRỌNG ĐẠI,
+### Chương II. ĐẶC XÁ NHÂN SỰ KIỆN TRỌNG ĐẠI, NGÀY LỄ LỚN CỦA ĐẤT NƯỚC
 
-NGÀY LỄ LỚN CỦA ĐẤT NƯỚC
-
-#### Mục 1. TRÌNH TỰ, THỦ TỤC TRÌNH CHỦ TỊCH NƯỚC
-
-BAN HÀNH, CÔNG BỐ QUYẾT ĐỊNH VỀ ĐẶC XÁ; THÀNH LẬP
-
-HỘI ĐỒNG TƯ VẤN ĐẶC XÁ, TỔ THẨM ĐỊNH LIÊN NGÀNH
+#### Mục 1. TRÌNH TỰ, THỦ TỤC TRÌNH CHỦ TỊCH NƯỚC BAN HÀNH, CÔNG BỐ QUYẾT ĐỊNH VỀ ĐẶC XÁ; THÀNH LẬP HỘI ĐỒNG TƯ VẤN ĐẶC XÁ, TỔ THẨM ĐỊNH LIÊN NGÀNH
 
 ##### Điều 8. Trình tự, thủ tục trình Chủ tịch nước ban hành Quyết định về đặc xá
 
@@ -241,9 +235,7 @@ e) Bộ Tư pháp;
 
 g) Cơ quan, tổ chức khác có liên quan do Hội đồng tư vấn đặc xá quyết định khi thấy cần thiết.
 
-#### Mục 2. ĐIỀU KIỆN, QUYỀN VÀ NGHĨA VỤ
-
-CỦA NGƯỜI ĐƯỢC ĐỀ NGHỊ ĐẶC XÁ
+#### Mục 2. ĐIỀU KIỆN, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐƯỢC ĐỀ NGHỊ ĐẶC XÁ
 
 ##### Điều 11. Điều kiện của người được đề nghị đặc xá
 
@@ -335,9 +327,7 @@ _137/VBHN-VPQH · Chương II > Mục 2_
 
 5. Khiếu nại, tố cáo theo quy định tại Chương V của Luật này.
 
-#### Mục 3. TRÌNH TỰ, THỦ TỤC ĐỀ NGHỊ ĐẶC XÁ,
-
-THỰC HIỆN QUYẾT ĐỊNH ĐẶC XÁ
+#### Mục 3. TRÌNH TỰ, THỦ TỤC ĐỀ NGHỊ ĐẶC XÁ, THỰC HIỆN QUYẾT ĐỊNH ĐẶC XÁ
 
 ##### Điều 14. Hồ sơ đề nghị đặc xá
 
@@ -507,9 +497,7 @@ _137/VBHN-VPQH · Chương III_
 
 3. Người được đặc xá trong trường hợp đặc biệt có các quyền và nghĩa vụ quy định tại Điều 20 của Luật này.
 
-### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-TRONG VIỆC THỰC HIỆN ĐẶC XÁ
+### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG VIỆC THỰC HIỆN ĐẶC XÁ
 
 ##### Điều 25. Trách nhiệm của Chính phủ
 

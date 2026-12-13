@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:54:24.206029335+00:00
   - Điều 5. Nguyên tắc hoạt động trong lĩnh vực đê điều
   - Điều 6. Chính sách của Nhà nước trong lĩnh vực đê điều
   - Điều 7. Các hành vi bị nghiêm cấm
-- **Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ,**
+- **Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU**
 - **Mục 1. QUY HOẠCH PHÒNG, CHỐNG LŨ CỦA TUYẾN SÔNG CÓ ĐÊ**
   - Điều 8. Nguyên tắc và căn cứ để lập quy hoạch phòng, chống lũ của tuyến sông có đê
   - Điều 9. Nội dung quy hoạch phòng, chống lũ của tuyến sông có đê
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:54:24.206029335+00:00
   - Điều 17. Thẩm quyền tổ chức lập, phê duyệt, điều chỉnh quy hoạch đê điều
   - Điều 18. (được bãi bỏ)
   - Điều 19. Công bố và thực hiện quy hoạch đê điều
-- **Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP**
+- **Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU**
   - Điều 20. Hoạt động xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
   - Điều 21. Quy định đối với đất sử dụng cho xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
   - Điều 22. Đầu tư xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
@@ -260,9 +260,7 @@ _18/VBHN-VPQH · Chương I_
 
 11. Sử dụng sai mục đích ngân sách đầu tư cho xây dựng, tu bổ, nâng cấp, kiên cố hóa và bảo vệ đê điều.
 
-### Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ,
-
-NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
+### Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
 
 #### Mục 1. QUY HOẠCH PHÒNG, CHỐNG LŨ CỦA TUYẾN SÔNG CÓ ĐÊ
 
@@ -436,9 +434,7 @@ a) Bộ Nông nghiệp và Phát triển nông thôn chủ trì phối hợp v�
 
 b) Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức lập, rà soát nội dung phương án phát triển hệ thống đê điều trong quy hoạch tỉnh theo quy định của pháp luật về quy hoạch; chỉ đạo tổ chức cắm mốc chỉ giới xây dựng và phạm vi bảo vệ đê điều.
 
-#### Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP
-
-VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
+#### Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
 
 ##### Điều 20. Hoạt động xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
 

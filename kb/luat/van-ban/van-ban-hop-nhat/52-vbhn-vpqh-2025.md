@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:47:40.596071508+00:00
   - Điều 11
   - Điều 12
   - Điều 13
-- **Chương II. QUYỀN CON NGƯỜI,**
+- **Chương II. QUYỀN CON NGƯỜI, QUYỀN VÀ NGHĨA VỤ CƠ BẢN CỦA CÔNG DÂN**
   - Điều 14
   - Điều 15
   - Điều 16
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:47:40.596071508+00:00
   - Điều 47
   - Điều 48
   - Điều 49
-- **Chương III. KINH TẾ, XÃ HỘI, VĂN HÓA, GIÁO DỤC,**
+- **Chương III. KINH TẾ, XÃ HỘI, VĂN HÓA, GIÁO DỤC, KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG**
   - Điều 50
   - Điều 51
   - Điều 52
@@ -158,10 +158,10 @@ fetched_at: 2026-12-13T05:47:40.596071508+00:00
   - Điều 114
   - Điều 115
   - Điều 116
-- **Chương X. HỘI ĐỒNG BẦU CỬ QUỐC GIA,**
+- **Chương X. HỘI ĐỒNG BẦU CỬ QUỐC GIA, KIỂM TOÁN NHÀ NƯỚC**
   - Điều 117
   - Điều 118
-- **Chương XI. HIỆU LỰC CỦA HIẾN PHÁP**
+- **Chương XI. HIỆU LỰC CỦA HIẾN PHÁP VÀ VIỆC SỬA ĐỔI HIẾN PHÁP**
   - Điều 119
   - Điều 120
 
@@ -304,9 +304,7 @@ _52/VBHN-VPQH · Chương I_
 
 5. Thủ đô nước Cộng hòa xã hội chủ nghĩa Việt Nam là Hà Nội.
 
-### Chương II. QUYỀN CON NGƯỜI,
-
-QUYỀN VÀ NGHĨA VỤ CƠ BẢN CỦA CÔNG DÂN
+### Chương II. QUYỀN CON NGƯỜI, QUYỀN VÀ NGHĨA VỤ CƠ BẢN CỦA CÔNG DÂN
 
 ##### Điều 14
 
@@ -596,9 +594,7 @@ _52/VBHN-VPQH · Chương II_
 
 Người nước ngoài đấu tranh vì tự do và độc lập dân tộc, vì chủ nghĩa xã hội, dân chủ và hòa bình hoặc vì sự nghiệp khoa học mà bị bức hại thì được Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam xem xét cho cư trú.
 
-### Chương III. KINH TẾ, XÃ HỘI, VĂN HÓA, GIÁO DỤC,
-
-KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
+### Chương III. KINH TẾ, XÃ HỘI, VĂN HÓA, GIÁO DỤC, KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 ##### Điều 50
 
@@ -1284,9 +1280,7 @@ _52/VBHN-VPQH · Chương IX_
 
 2. Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam và người đứng đầu tổ chức chính trị - xã hội ở địa phương được mời tham dự các kỳ họp Hội đồng nhân dân và được mời tham dự hội nghị Ủy ban nhân dân cùng cấp khi bàn các vấn đề có liên quan.
 
-### Chương X. HỘI ĐỒNG BẦU CỬ QUỐC GIA,
-
-KIỂM TOÁN NHÀ NƯỚC
+### Chương X. HỘI ĐỒNG BẦU CỬ QUỐC GIA, KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 117
 
@@ -1310,9 +1304,7 @@ Tổng Kiểm toán nhà nước chịu trách nhiệm và báo cáo kết quả
 
 3. Tổ chức, nhiệm vụ, quyền hạn cụ thể của Kiểm toán nhà nước do luật định.
 
-### Chương XI. HIỆU LỰC CỦA HIẾN PHÁP
-
-VÀ VIỆC SỬA ĐỔI HIẾN PHÁP
+### Chương XI. HIỆU LỰC CỦA HIẾN PHÁP VÀ VIỆC SỬA ĐỔI HIẾN PHÁP
 
 ##### Điều 119
 

@@ -94,7 +94,7 @@ fetched_at: 2026-12-13T05:49:30.887832218+00:00
   - Điều 51. Hồ sơ, tài liệu về dịch vụ liên quan
 - **Mục 4. KIỂM SOÁT CHẤT LƯỢNG DỊCH VỤ KIỂM TOÁN**
   - Điều 52. Kiểm soát chất lượng dịch vụ kiểm toán
-- **Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA**
+- **Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG**
   - Điều 53. Đơn vị có lợi ích công chúng
   - Điều 54. Chấp thuận doanh nghiệp được kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng
   - Điều 55. Công khai thông tin của doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam, kiểm toán viên hành nghề được chấp thuận kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng
@@ -1122,9 +1122,7 @@ _17/VBHN-VPQH · Chương V > Mục 4_
 
 5. Bộ Tài chính quy định quy chế kiểm soát chất lượng dịch vụ quy định tại khoản 1 Điều 40 của Luật này.
 
-### Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA
-
-ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG
+### Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG
 
 ##### Điều 53. Đơn vị có lợi ích công chúng
 

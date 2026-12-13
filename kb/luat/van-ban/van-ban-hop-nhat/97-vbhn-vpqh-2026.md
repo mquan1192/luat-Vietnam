@@ -50,10 +50,10 @@ fetched_at: 2026-12-13T05:39:12.237815423+00:00
   - Điều 15. Hoạt động theo dõi, giám sát nguy cơ về sự cố, thảm họa
   - Điều 16. Tuyên truyền, giáo dục về phòng thủ dân sự
   - Điều 17. Đào tạo, huấn luyện, bồi dưỡng, diễn tập phòng thủ dân sự
-- **Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
+- **Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA**
   - Điều 18. Biện pháp được áp dụng khi có nguy cơ xảy ra sự cố, thảm họa
   - Điều 19. Chuẩn bị lực lượng, trang thiết bị
-- **Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
+- **Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI XẢY RA SỰ CỐ, THẢM HỌA**
   - Điều 20. Thẩm quyền ban bố, bãi bỏ cấp độ phòng thủ dân sự
   - Điều 21. Thẩm quyền điều động, huy động lực lượng, trang thiết bị, tài sản
   - Điều 22. Biện pháp được áp dụng trong phòng thủ dân sự cấp độ 1
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:39:12.237815423+00:00
   - Điều 33. Chỉ huy lực lượng phòng thủ dân sự
   - Điều 34. Cơ quan chỉ đạo quốc gia, cơ quan chỉ huy phòng thủ dân sự
   - Điều 35. Lực lượng phòng thủ dân sự
-- **Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN**
+- **Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
   - Điều 36. Quyền và nghĩa vụ của cá nhân
   - Điều 37. Quyền và nghĩa vụ của cơ quan, tổ chức
   - Điều 38. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế
@@ -398,9 +398,7 @@ a) Cơ quan quân sự các cấp tham mưu cho Ủy ban nhân dân cùng cấp 
 
 b) Các Bộ chỉ đạo cơ quan, đơn vị trực thuộc phối hợp với các địa phương trên địa bàn thực hiện diễn tập phòng thủ dân sự theo kế hoạch của địa phương.
 
-#### Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
-
-KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA
+#### Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA
 
 ##### Điều 18. Biện pháp được áp dụng khi có nguy cơ xảy ra sự cố, thảm họa
 
@@ -434,9 +432,7 @@ Công tác chuẩn bị lực lượng, trang thiết bị bao gồm:
 
 5. Tăng cường lực lượng trực, triển khai trước một bộ phận ở khu vực có nguy cơ cao xảy ra sự cố, thảm họa để sẵn sàng thực hiện nhiệm vụ.
 
-#### Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
-
-KHI XẢY RA SỰ CỐ, THẢM HỌA
+#### Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI XẢY RA SỰ CỐ, THẢM HỌA
 
 ##### Điều 20. Thẩm quyền ban bố, bãi bỏ cấp độ phòng thủ dân sự
 
@@ -722,9 +718,7 @@ b) Lực lượng chuyên trách, kiêm nhiệm của Quân đội nhân dân, C
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN
-
-TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
+### Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
 
 ##### Điều 36. Quyền và nghĩa vụ của cá nhân
 

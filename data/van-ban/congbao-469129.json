@@ -277,19 +277,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC,",
-      "noi_dung": [
-        "QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI"
-      ]
+      "tieu_de": "QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC, QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI"
-      ]
+      "tieu_de": "QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -625,11 +619,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -714,11 +705,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -776,13 +764,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ",
-        "Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ",
-        "NƯỚC NGOÀI SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -872,11 +855,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỦA NGƯỜI SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -990,11 +970,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT"
-      ]
+      "tieu_de": "ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1835,10 +1812,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ",
-      "noi_dung": [
-        "KHI NHÀ NƯỚC THU HỒI ĐẤT"
-      ]
+      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ KHI NHÀ NƯỚC THU HỒI ĐẤT"
     },
     {
       "kind": "muc",
@@ -2511,10 +2485,7 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,",
-      "noi_dung": [
-        "QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT"
-      ]
+      "tieu_de": "ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT"
     },
     {
       "kind": "muc",
@@ -2632,11 +2603,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,",
-      "vi_tri": "Chương X",
-      "noi_dung": [
-        "QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT"
-      ]
+      "tieu_de": "CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT",
+      "vi_tri": "Chương X"
     },
     {
       "kind": "dieu",
@@ -3263,10 +3231,7 @@
     {
       "kind": "chuong",
       "so": "XII",
-      "tieu_de": "HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI",
-      "noi_dung": [
-        "VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ ĐẤT ĐAI"
-      ]
+      "tieu_de": "HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ ĐẤT ĐAI"
     },
     {
       "kind": "dieu",
@@ -4418,21 +4383,13 @@
     {
       "kind": "chuong",
       "so": "XV",
-      "tieu_de": "GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ,",
-      "noi_dung": [
-        "SỬ DỤNG ĐẤT ĐAI; THANH TRA, KIỂM TRA, KIỂM TOÁN;",
-        "GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ",
-        "XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI"
-      ]
+      "tieu_de": "GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI; THANH TRA, KIỂM TRA, KIỂM TOÁN; GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ",
-      "vi_tri": "Chương XV",
-      "noi_dung": [
-        "ĐỐI VỚI QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI"
-      ]
+      "tieu_de": "GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ ĐỐI VỚI QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI",
+      "vi_tri": "Chương XV"
     },
     {
       "kind": "dieu",
@@ -4507,11 +4464,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP,",
-      "vi_tri": "Chương XV",
-      "noi_dung": [
-        "KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI"
-      ]
+      "tieu_de": "THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI",
+      "vi_tri": "Chương XV"
     },
     {
       "kind": "dieu",
@@ -4661,11 +4615,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT,",
-      "vi_tri": "Chương XVI",
-      "noi_dung": [
-        "NGHỊ QUYẾT CỦA QUỐC HỘI CÓ LIÊN QUAN ĐẾN ĐẤT ĐAI"
-      ]
+      "tieu_de": "SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI CÓ LIÊN QUAN ĐẾN ĐẤT ĐAI",
+      "vi_tri": "Chương XVI"
     },
     {
       "kind": "dieu",

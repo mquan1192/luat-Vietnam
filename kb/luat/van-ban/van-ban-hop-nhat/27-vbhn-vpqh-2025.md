@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 19. Giám sát công tác xử lý vi phạm hành chính
   - Điều 20. Áp dụng Luật xử lý vi phạm hành chính đối với hành vi vi phạm hành chính ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - **Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH**
-- **Chương I. CÁC HÌNH THỨC XỬ PHẠT**
+- **Chương I. CÁC HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
 - **Mục 1. CÁC HÌNH THỨC XỬ PHẠT**
   - Điều 21. Các hình thức xử phạt và nguyên tắc áp dụng
   - Điều 22. Cảnh cáo
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 35. Buộc loại bỏ yếu tố vi phạm trên hàng hoá, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm
   - Điều 36. Buộc thu hồi sản phẩm, hàng hóa không bảo đảm chất lượng
   - Điều 37. Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật
-- **Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH**
+- **Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
   - Điều 39. Thẩm quyền của Công an nhân dân
   - Điều 40. Thẩm quyền của Bộ đội biên phòng
@@ -98,7 +98,7 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả
   - Điều 53. Thay đổi tên gọi, nhiệm vụ, quyền hạn của chức danh có thẩm quyền xử phạt vi phạm hành chính
   - Điều 54. Giao quyền xử phạt
-- **Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT**
+- **Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT**
 - **Mục 1. THỦ TỤC XỬ PHẠT**
   - Điều 55. Buộc chấm dứt hành vi vi phạm hành chính
   - Điều 56. Xử phạt vi phạm hành chính không lập biên bản
@@ -132,7 +132,7 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 83. Quản lý tiền thu từ xử phạt vi phạm hành chính, chứng từ thu, nộp tiền phạt
   - Điều 84. Thủ tục trục xuất
   - Điều 85. Thi hành biện pháp khắc phục hậu quả
-- **Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH**
+- **Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH**
   - Điều 86. Cưỡng chế thi hành quyết định xử phạt vi phạm hành chính
   - Điều 87. Thẩm quyền quyết định cưỡng chế
   - Điều 88. Thi hành quyết định cưỡng chế
@@ -146,7 +146,7 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 94. Đối tượng áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc
   - Điều 95. Biện pháp đưa vào cơ sở cai nghiện bắt buộc
   - Điều 96. Đối tượng áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc
-- **Chương II. THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ**
+- **Chương II. THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 97. Lập hồ sơ đề nghị áp dụng biện pháp giáo dục tại xã, phường, thị trấn
   - Điều 98. Quyết định áp dụng biện pháp giáo dục tại xã, phường, thị trấn
   - Điều 99. Lập hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng
@@ -155,10 +155,10 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
   - Điều 102. Xem xét, quyết định việc chuyển hồ sơ đề nghị Tòa án nhân dân cấp huyện áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc
   - Điều 103. Lập hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc
   - Điều 104. Xem xét, quyết định việc chuyển hồ sơ đề nghị Tòa án nhân dân cấp huyện áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc
-- **Chương III. THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH**
+- **Chương III. THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 105. Thẩm quyền quyết định áp dụng các biện pháp xử lý hành chính
   - Điều 106. Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính
-- **Chương IV. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG**
+- **Chương IV. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 107. Gửi quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc để thi hành
   - Điều 108. Thời hiệu thi hành quyết định áp dụng biện pháp xử lý hành chính
   - Điều 109. Thi hành quyết định áp dụng biện pháp giáo dục tại xã, phường, thị trấn
@@ -580,9 +580,7 @@ Công dân, tổ chức Việt Nam vi phạm pháp luật hành chính của nư
 
 ### Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH
 
-### Chương I. CÁC HÌNH THỨC XỬ PHẠT
-
-VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+### Chương I. CÁC HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 #### Mục 1. CÁC HÌNH THỨC XỬ PHẠT
 
@@ -790,9 +788,7 @@ _27/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
 
 Cá nhân, tổ chức vi phạm phải nộp lại số lợi bất hợp pháp là tiền, tài sản, giấy tờ và vật có giá có được từ vi phạm hành chính mà cá nhân, tổ chức đó đã thực hiện để sung vào ngân sách nhà nước hoặc hoàn trả cho đối tượng bị chiếm đoạt; phải nộp lại số tiền bằng với giá trị tang vật, phương tiện vi phạm hành chính nếu tang vật, phương tiện đó đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
 
-### Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH
-
-VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+### Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
 
@@ -1520,9 +1516,7 @@ _27/VBHN-VPQH · Phần thứ hai > Chương II_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
-
-VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
+### Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
 
 #### Mục 1. THỦ TỤC XỬ PHẠT
 
@@ -2026,9 +2020,7 @@ Chi phí cho việc tổ chức thi hành biện pháp khắc phục hậu quả
 
 5. Trong trường hợp khẩn cấp, cần khắc phục ngay hậu quả để kịp thời bảo vệ môi trường, bảo đảm giao thông thì cơ quan nơi người có thẩm quyền xử phạt đang thụ lý hồ sơ vụ vi phạm hành chính tổ chức thi hành biện pháp khắc phục hậu quả. Cá nhân, tổ chức vi phạm hành chính phải hoàn trả kinh phí cho cơ quan đã thực hiện biện pháp khắc phục hậu quả, nếu không hoàn trả thì bị cưỡng chế thực hiện.
 
-#### Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH
-
-XỬ PHẠT VI PHẠM HÀNH CHÍNH
+#### Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH
 
 ##### Điều 86. Cưỡng chế thi hành quyết định xử phạt vi phạm hành chính
 
@@ -2228,9 +2220,7 @@ b) Người đang mang thai có chứng nhận của cơ sở khám bệnh, ch�
 
 c) Phụ nữ hoặc người duy nhất đang nuôi con nhỏ dưới 36 tháng tuổi được Ủy ban nhân dân cấp xã nơi người đó cư trú xác nhận.
 
-### Chương II. THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ
-
-ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+### Chương II. THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 97. Lập hồ sơ đề nghị áp dụng biện pháp giáo dục tại xã, phường, thị trấn
 
@@ -2370,9 +2360,7 @@ b) Văn bản của Trưởng phòng Lao động - Thương binh và Xã hội c
 
 3. Hồ sơ đề nghị áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc phải được đánh bút lục và được lưu trữ theo quy định của pháp luật về lưu trữ.
 
-### Chương III. THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH
-
-ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+### Chương III. THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 105. Thẩm quyền quyết định áp dụng các biện pháp xử lý hành chính
 
@@ -2388,9 +2376,7 @@ _27/VBHN-VPQH · Phần thứ ba > Chương III_
 
 Ủy ban thường vụ Quốc hội quy định trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc áp dụng các biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc.
 
-### Chương IV. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG
-
-BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+### Chương IV. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 107. Gửi quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc để thi hành
 

@@ -398,11 +398,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THẨM QUYỀN, HỒ SƠ, THỦ TỤC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CẤP, CẤP LẠI VÀ THU HỒI CHỨNG CHỈ HÀNH NGHỀ"
-      ]
+      "tieu_de": "THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI VÀ THU HỒI CHỨNG CHỈ HÀNH NGHỀ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -621,11 +618,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "HOẠT ĐỘNG CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "HÌNH THỨC TỔ CHỨC VÀ ĐIỀU KIỆN HOẠT ĐỘNG CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -691,12 +685,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐIỀU CHỈNH VÀ THU HỒI GIẤY PHÉP HOẠT ĐỘNG",
-        "ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP, CẤP LẠI, ĐIỀU CHỈNH VÀ THU HỒI GIẤY PHÉP HOẠT ĐỘNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -774,11 +764,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CƠ SỞ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "CHỨNG NHẬN NÂNG CAO CHẤT LƯỢNG ĐỐI VỚI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -805,11 +792,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CƠ SỞ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -842,10 +826,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT",
-      "noi_dung": [
-        "TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "CÁC QUY ĐỊNH CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "dieu",
@@ -1100,10 +1081,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI",
-      "noi_dung": [
-        "TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "ÁP DỤNG KỸ THUẬT, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "dieu",
@@ -1162,19 +1140,13 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI,",
-      "noi_dung": [
-        "TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "TRONG KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -1257,11 +1229,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "VỀ KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "KHIẾU NẠI, TỐ CÁO VÀ GIẢI QUYẾT TRANH CHẤP VỀ KHÁM BỆNH, CHỮA BỆNH",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -1291,10 +1260,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "CÁC ĐIỀU KIỆN BẢO ĐẢM",
-      "noi_dung": [
-        "CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH"
-      ]
+      "tieu_de": "CÁC ĐIỀU KIỆN BẢO ĐẢM CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "dieu",

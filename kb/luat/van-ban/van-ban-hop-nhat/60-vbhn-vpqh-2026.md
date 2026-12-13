@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
   - Điều 16. Thẩm quyền đầu tư vốn nhà nước vào doanh nghiệp
   - Điều 17. Trình tự, thủ tục đầu tư vốn nhà nước vào doanh nghiệp
 - **Chương III. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
-- **Mục 1. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
+- **Mục 1. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ 100% VỐN ĐIỀU LỆ**
   - Điều 18. Chiến lược phát triển và kế hoạch kinh doanh hằng năm của doanh nghiệp
   - Điều 19. Nguyên tắc huy động vốn, cho vay vốn
   - Điều 20. Hoạt động đầu tư của doanh nghiệp
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
   - Điều 24. Tiền lương, thù lao, tiền thưởng
   - Điều 25. Phân phối lợi nhuận sau thuế
   - Điều 26. Bảo toàn và phát triển vốn của doanh nghiệp
-- **Mục 2. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
+- **Mục 2. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ DƯỚI 100% VỐN ĐIỀU LỆ**
   - Điều 27. Quản lý vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ
   - Điều 28. Quản lý vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở xuống
 - **Chương IV. CƠ CẤU LẠI VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
   - Điều 32. Chuyển giao quyền đại diện chủ sở hữu phần vốn nhà nước tại doanh nghiệp
   - Điều 33. Chuyển giao dự án đầu tư, vốn, tài sản của doanh nghiệp; chuyển giao quyền mua cổ phần, quyền ưu tiên mua cổ phần, quyền mua phần vốn góp
   - Điều 34. Giải thể, phá sản doanh nghiệp
-- **Chương V. ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN**
+- **Chương V. ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN PHẦN VỐN CỦA DOANH NGHIỆP, KIỂM SOÁT VIÊN**
   - Điều 35. Quyền, trách nhiệm của Chính phủ
   - Điều 36. Quyền, trách nhiệm của Hội đồng thành viên, Chủ tịch công ty tại doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ
   - Điều 37. Tiêu chuẩn người đại diện phần vốn nhà nước, người đại diện phần vốn của doanh nghiệp
@@ -79,8 +79,8 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
   - Điều 40. Quyền, trách nhiệm của người đại diện phần vốn của doanh nghiệp
   - Điều 41. Tiền lương, thù lao, tiền thưởng và quyền lợi khác của người đại diện phần vốn nhà nước
   - Điều 42. Kiểm soát viên tại doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ, kiểm soát viên của doanh nghiệp do nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ
-- **Chương VI. GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ**
-- **Mục 1. GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ**
+- **Chương VI. GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
+- **Mục 1. GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP**
   - Điều 43. Nội dung giám sát, kiểm tra, thanh tra hoạt động đầu tư vốn nhà nước vào doanh nghiệp
   - Điều 44. Nội dung giám sát, kiểm tra, thanh tra hoạt động quản lý vốn nhà nước tại doanh nghiệp
   - Điều 45. Giám sát của Quốc hội
@@ -88,7 +88,7 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
   - Điều 47. Giám sát, kiểm tra của cơ quan đại diện chủ sở hữu
   - Điều 48. Giám sát nội bộ của doanh nghiệp
   - Điều 49. Trách nhiệm giải trình
-- **Mục 2. ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU**
+- **Mục 2. ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC, KIỂM SOÁT VIÊN**
   - Điều 50. Giao chỉ tiêu để đánh giá doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ
   - Điều 51. Đánh giá, xếp loại doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ
   - Điều 52. Đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ
@@ -380,9 +380,7 @@ c) Đánh giá về hiệu quả kinh tế - xã hội; sự cấp thiết hoặ
 
 ### Chương III. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
 
-#### Mục 1. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
-
-DO NHÀ NƯỚC NẮM GIỮ 100% VỐN ĐIỀU LỆ
+#### Mục 1. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ 100% VỐN ĐIỀU LỆ
 
 ##### Điều 18. Chiến lược phát triển và kế hoạch kinh doanh hằng năm của doanh nghiệp
 
@@ -584,9 +582,7 @@ _60/VBHN-VPQH · Chương III > Mục 1_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
-
-DO NHÀ NƯỚC NẮM GIỮ DƯỚI 100% VỐN ĐIỀU LỆ
+#### Mục 2. QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ DƯỚI 100% VỐN ĐIỀU LỆ
 
 ##### Điều 27. Quản lý vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ
 
@@ -740,9 +736,7 @@ d) Chính phủ quy định thẩm quyền, trình tự, thủ tục, việc x�
 
 2. Việc phá sản doanh nghiệp thực hiện theo quy định của pháp luật về phá sản và pháp luật khác có liên quan.
 
-### Chương V. ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN
-
-PHẦN VỐN CỦA DOANH NGHIỆP, KIỂM SOÁT VIÊN
+### Chương V. ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN PHẦN VỐN CỦA DOANH NGHIỆP, KIỂM SOÁT VIÊN
 
 ##### Điều 35. Quyền, trách nhiệm của Chính phủ
 
@@ -898,15 +892,9 @@ _60/VBHN-VPQH · Chương V_
 
 3. Tiêu chuẩn, điều kiện, chế độ làm việc, quyền, trách nhiệm của Kiểm soát viên thực hiện theo quy định của pháp luật về doanh nghiệp, quy định khác của pháp luật có liên quan và quy chế hoạt động của Kiểm soát viên do cơ quan đại diện chủ sở hữu ban hành.
 
-### Chương VI. GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ
+### Chương VI. GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
 
-HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ
-
-ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
-
-#### Mục 1. GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ
-
-VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
+#### Mục 1. GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
 
 ##### Điều 43. Nội dung giám sát, kiểm tra, thanh tra hoạt động đầu tư vốn nhà nước vào doanh nghiệp
 
@@ -1034,11 +1022,7 @@ Hội đồng thành viên, Chủ tịch công ty, Hội đồng quản trị, n
 
 tra, kiểm toán, cơ quan đại diện chủ sở hữu và cơ quan có thẩm quyền khác; chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của thông tin, tài liệu đã cung cấp.
 
-#### Mục 2. ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU
-
-TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC,
-
-KIỂM SOÁT VIÊN
+#### Mục 2. ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC, KIỂM SOÁT VIÊN
 
 ##### Điều 50. Giao chỉ tiêu để đánh giá doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ
 

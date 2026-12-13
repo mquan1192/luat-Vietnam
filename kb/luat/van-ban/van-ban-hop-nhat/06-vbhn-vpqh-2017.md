@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T06:04:30.866730257+00:00
   - Điều 55. Chuyển nước lưu vực sông
   - Điều 56. Bổ sung nhân tạo nước dưới đất
   - Điều 57. Gây mưa nhân tạo
-- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ**
+- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA**
   - Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
   - Điều 59. Phòng, chống và khắc phục hậu quả tác hại của nước do thiên tai gây ra
   - Điều 60. Phòng, chống hạn hán, lũ, lụt, ngập úng nhân tạo
@@ -1235,9 +1235,7 @@ _06/VBHN-VPQH · Chương IV > Mục 3_
 
 Việc gây mưa nhân tạo phải căn cứ vào nhu cầu về nước của vùng thiếu nước và điều kiện cho phép để quyết định biện pháp, quy mô hợp lý và phải được phép của cơ quan nhà nước có thẩm quyền.
 
-### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ
-
-TÁC HẠI DO NƯỚC GÂY RA
+### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA
 
 ##### Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
 

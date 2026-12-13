@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:55:09.276405185+00:00
   - Điều 36. Nguyên tắc hợp tác quốc tế
   - Điều 37. Nội dung, trách nhiệm hợp tác quốc tế
   - Điều 38. Hợp tác quốc tế giải quyết vụ khủng bố
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG KHỦNG BỐ**
   - Điều 39. Cơ quan quản lý nhà nước về phòng, chống khủng bố
   - Điều 40. Trách nhiệm của Bộ Công an
   - Điều 41. Trách nhiệm của Bộ Quốc phòng
@@ -544,9 +544,7 @@ _26/VBHN-VPQH · Chương VI_
 
 Hợp tác quốc tế giải quyết vụ khủng bố được thực hiện trên nguyên tắc quy định tại Điều 4 và Điều 36 của Luật này và các điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. Trường hợp nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước có liên quan không cùng tham gia điều ước quốc tế đa phương hoặc chưa ký kết điều ước quốc tế song phương thì các cơ quan có thẩm quyền của Việt Nam thực hiện hợp tác quốc tế để giải quyết vụ khủng bố trên nguyên tắc quy định tại Điều 4 và Điều 36 của Luật này, phù hợp với nhu cầu và khả năng thực tế của mình.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC
-
-TRONG PHÒNG, CHỐNG KHỦNG BỐ
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG KHỦNG BỐ
 
 ##### Điều 39. Cơ quan quản lý nhà nước về phòng, chống khủng bố
 

@@ -352,20 +352,14 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ",
-      "vi_tri": "Phần thứ hai > Chương II",
-      "noi_dung": [
-        "QUYỀN TÁC GIẢ"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ",
+      "vi_tri": "Phần thứ hai > Chương II"
     },
     {
       "kind": "dieu",
@@ -551,11 +545,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN",
-      "vi_tri": "Phần thứ hai > Chương II",
-      "noi_dung": [
-        "BẢO HỘ QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai > Chương II"
     },
     {
       "kind": "dieu",
@@ -798,20 +789,14 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHUYỂN GIAO QUYỀN TÁC GIẢ,",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "CHUYỂN GIAO QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ,",
-      "vi_tri": "Phần thứ hai > Chương IV",
-      "noi_dung": [
-        "QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai > Chương IV"
     },
     {
       "kind": "dieu",
@@ -842,11 +827,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ,",
-      "vi_tri": "Phần thứ hai > Chương IV",
-      "noi_dung": [
-        "QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai > Chương IV"
     },
     {
       "kind": "dieu",
@@ -879,11 +861,8 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ,",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "dieu",
@@ -977,11 +956,8 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TỔ CHỨC ĐẠI DIỆN TẬP THỂ,",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "TỔ CHỨC ĐẠI DIỆN TẬP THỂ, TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "dieu",
@@ -1425,21 +1401,14 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ,",
-        "NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ"
-      ]
+      "tieu_de": "XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,",
-      "vi_tri": "Phần thứ ba > Chương VIII",
-      "noi_dung": [
-        "THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ"
-      ]
+      "tieu_de": "ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ",
+      "vi_tri": "Phần thứ ba > Chương VIII"
     },
     {
       "kind": "dieu",

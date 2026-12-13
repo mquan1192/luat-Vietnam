@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:44:50.759441757+00:00
   - Điều 9. Thời hiệu khiếu nại
   - Điều 10. Rút khiếu nại
   - Điều 11. Các khiếu nại không được thụ lý giải quyết
-- **Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI,**
+- **Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ**
   - Điều 12. Quyền, nghĩa vụ của người khiếu nại
   - Điều 13. Quyền, nghĩa vụ của người bị khiếu nại
   - Điều 14. Quyền, nghĩa vụ của người giải quyết khiếu nại lần đầu
@@ -84,11 +84,11 @@ fetched_at: 2026-12-13T05:44:50.759441757+00:00
   - Điều 41. Gửi, công bố quyết định giải quyết khiếu nại
   - Điều 42. Khởi kiện vụ án hành chính
   - Điều 43. Hồ sơ giải quyết khiếu nại lần hai
-- **Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI**
+- **Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI CÓ HIỆU LỰC PHÁP LUẬT**
   - Điều 44. Quyết định giải quyết khiếu nại có hiệu lực pháp luật
   - Điều 45. Người có trách nhiệm thực hiện quyết định giải quyết khiếu nại có hiệu lực pháp luật
   - Điều 46. Thi hành quyết định giải quyết khiếu nại có hiệu lực pháp luật
-- **Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI**
+- **Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI QUYẾTĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC**
   - Điều 47. Khiếu nại quyết định kỷ luật
   - Điều 48. Thời hiệu khiếu nại
   - Điều 49. Hình thức khiếu nại
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:44:50.759441757+00:00
   - Điều 60. Quyền, nghĩa vụ của người khiếu nại, tố cáo, kiến nghị, phản ánh tại trụ sở tiếp công dân, địa điểm tiếp công dân
   - Điều 61. Trách nhiệm tiếp công dân của người đứng đầu cơ quan, tổ chức
   - Điều 62. Trách nhiệm của cán bộ tiếp công dân, người phụ trách trụ sở, địa điểm tiếp công dân
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI**
   - Điều 63. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết khiếu nại
   - Điều 64. Trách nhiệm của Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán Nhà nước, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, các cơ quan khác của Nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội
   - Điều 65. Trách nhiệm phối hợp trong công tác giải quyết khiếu nại
@@ -318,11 +318,7 @@ Khiếu nại thuộc một trong các trường hợp sau đây không được
 
 9. Việc khiếu nại đã được Tòa án thụ lý hoặc đã được giải quyết bằng bản án, quyết định của Tòa án, trừ quyết định đình chỉ giải quyết vụ án hành chính của Tòa án.
 
-#### Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI,
-
-NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI
-
-VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ
+#### Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ
 
 ##### Điều 12. Quyền, nghĩa vụ của người khiếu nại
 
@@ -800,9 +796,7 @@ _120/VBHN-VPQH · Chương III > Mục 3_
 
 Việc giải quyết khiếu nại lần hai phải được lập thành hồ sơ theo quy định tại Điều 34 của Luật này, kèm theo ý kiến bằng văn bản của Hội đồng tư vấn (nếu có).
 
-#### Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI
-
-CÓ HIỆU LỰC PHÁP LUẬT
+#### Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI CÓ HIỆU LỰC PHÁP LUẬT
 
 ##### Điều 44. Quyết định giải quyết khiếu nại có hiệu lực pháp luật
 
@@ -848,9 +842,7 @@ c) Chấp hành quyết định xử lý của cơ quan có thẩm quyền để
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI
-
-QUYẾTĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC
+### Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI QUYẾTĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC
 
 ##### Điều 47. Khiếu nại quyết định kỷ luật
 
@@ -1082,11 +1074,7 @@ b) Người vi phạm quy chế tiếp công dân.
 
 4. Người phụ trách trụ sở, địa điểm tiếp công dân trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm theo dõi, kiểm tra, đôn đốc việc giải quyết khiếu nại, tố cáo của người có thẩm quyền; xử lý theo thẩm quyền hoặc kiến nghị cơ quan có thẩm quyền xử lý hành vi vi phạm pháp luật về khiếu nại, tố cáo của người có trách nhiệm trong giải quyết khiếu nại, tố cáo.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ
-
-CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI
 
 ##### Điều 63. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết khiếu nại
 

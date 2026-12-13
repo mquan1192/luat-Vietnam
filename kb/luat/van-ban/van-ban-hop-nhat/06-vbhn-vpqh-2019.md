@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T06:00:52.018261872+00:00
   - Điều 74. Chuyển giao hợp đồng bảo hiểm
   - Điều 75. Điều kiện chuyển giao hợp đồng bảo hiểm
   - Điều 76. Thủ tục chuyển giao hợp đồng bảo hiểm
-- **Mục 4. KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ,**
+- **Mục 4. KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ, PHÁ SẢN DOANH NGHIỆP BẢO HIỂM**
   - Điều 77. Khả năng thanh toán
   - Điều 78. Báo cáo nguy cơ mất khả năng thanh toán
   - Điều 79. Trách nhiệm của doanh nghiệp bảo hiểm trong trường hợp có nguy cơ mất khả năng thanh toán
@@ -127,7 +127,7 @@ fetched_at: 2026-12-13T06:00:52.018261872+00:00
   - Điều 81. Chấm dứt việc áp dụng các biện pháp khôi phục khả năng thanh toán
   - Điều 82. Giải thể doanh nghiệp bảo hiểm
   - Điều 83. Phá sản doanh nghiệp bảo hiểm
-- **Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,**
+- **Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, DỊCH VỤ PHỤ TRỢ BẢO HIỂM**
 - **Mục 1. ĐẠI LÝ BẢO HIỂM**
   - Điều 84. Đại lý bảo hiểm
   - Điều 85. Nội dung hoạt động đại lý bảo hiểm
@@ -155,7 +155,7 @@ fetched_at: 2026-12-13T06:00:52.018261872+00:00
   - Điều 102. Kiểm toán
   - Điều 103. Báo cáo tài chính
   - Điều 104. Công khai báo cáo tài chính
-- **Chương VI. DOANH NGHIỆP BẢO HIỂM VÀ**
+- **Chương VI. DOANH NGHIỆP BẢO HIỂM VÀ DOANH NGHIỆP MÔI GIỚI BẢO HIỂM CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI; CUNG CẤP DỊCH VỤ QUA BIÊN GIỚI**
   - Điều 105. Hình thức hoạt động
   - Điều 106. Điều kiện để được cấp giấy phép thành lập và hoạt động
   - Điều 107. Điều kiện để được cấp giấy phép đặt văn phòng đại diện tại Việt Nam
@@ -1183,9 +1183,7 @@ Việc chuyển giao hợp đồng bảo hiểm được thực hiện theo th�
 
 2. Trong thời hạn 30 ngày, kể từ ngày Bộ Tài chính chấp thuận việc chuyển giao hợp đồng bảo hiểm, doanh nghiệp chuyển giao hợp đồng bảo hiểm phải công bố về việc chuyển giao và thông báo cho bên mua bảo hiểm bằng văn bản.
 
-#### Mục 4. KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ,
-
-PHÁ SẢN DOANH NGHIỆP BẢO HIỂM
+#### Mục 4. KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ, PHÁ SẢN DOANH NGHIỆP BẢO HIỂM
 
 ##### Điều 77. Khả năng thanh toán
 
@@ -1283,9 +1281,7 @@ _06/VBHN-VPQH · Chương III > Mục 4_
 
 Trong trường hợp doanh nghiệp bảo hiểm không có khả năng thanh toán các khoản nợ đến hạn, sau khi áp dụng các biện pháp khôi phục khả năng thanh toán mà vẫn mất khả năng thanh toán thì việc phá sản doanh nghiệp bảo hiểm được thực hiện theo quy định của pháp luật về phá sản doanh nghiệp.
 
-### Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,
-
-DỊCH VỤ PHỤ TRỢ BẢO HIỂM
+### Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, DỊCH VỤ PHỤ TRỢ BẢO HIỂM
 
 #### Mục 1. ĐẠI LÝ BẢO HIỂM
 
@@ -1571,11 +1567,7 @@ _06/VBHN-VPQH · Chương V_
 
 Sau khi kết thúc năm tài chính, doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm phải công bố các báo cáo tài chính theo quy định của pháp luật.
 
-### Chương VI. DOANH NGHIỆP BẢO HIỂM VÀ
-
-DOANH NGHIỆP MÔI GIỚI BẢO HIỂM CÓ VỐN ĐẦU TƯ
-
-NƯỚC NGOÀI; CUNG CẤP DỊCH VỤ QUA BIÊN GIỚI
+### Chương VI. DOANH NGHIỆP BẢO HIỂM VÀ DOANH NGHIỆP MÔI GIỚI BẢO HIỂM CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI; CUNG CẤP DỊCH VỤ QUA BIÊN GIỚI
 
 ##### Điều 105. Hình thức hoạt động
 

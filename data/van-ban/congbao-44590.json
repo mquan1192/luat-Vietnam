@@ -144,11 +144,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC ĐƠN VỊ HÀNH CHÍNH VÀ",
-      "noi_dung": [
-        "THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA ĐƠN VỊ HÀNH CHÍNH,",
-        "ĐIỀU CHỈNH ĐỊA GIỚI VÀ ĐỔI TÊN ĐƠN VỊ HÀNH CHÍNH"
-      ]
+      "tieu_de": "TỔ CHỨC ĐƠN VỊ HÀNH CHÍNH VÀ THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA ĐƠN VỊ HÀNH CHÍNH, ĐIỀU CHỈNH ĐỊA GIỚI VÀ ĐỔI TÊN ĐƠN VỊ HÀNH CHÍNH"
     },
     {
       "kind": "dieu",
@@ -203,10 +199,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHÂN ĐỊNH THẨM QUYỀN CỦA",
-      "noi_dung": [
-        "CHÍNH QUYỀN ĐỊA PHƯƠNG CÁC CẤP"
-      ]
+      "tieu_de": "PHÂN ĐỊNH THẨM QUYỀN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CÁC CẤP"
     },
     {
       "kind": "dieu",
@@ -281,11 +274,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐỊA PHƯƠNG CẤP TỈNH"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP TỈNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -376,11 +366,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐỊA PHƯƠNG CẤP HUYỆN"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP HUYỆN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -468,11 +455,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐỊA PHƯƠNG CẤP XÃ"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP XÃ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -555,11 +539,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "Ở HẢI ĐẢO VÀ ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HẢI ĐẢO VÀ ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -848,11 +829,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP",
-      "noi_dung": [
-        "THAY ĐỔI ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH VÀ",
-        "CÁC TRƯỜNG HỢP ĐẶC BIỆT KHÁC"
-      ]
+      "tieu_de": "TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP THAY ĐỔI ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH VÀ CÁC TRƯỜNG HỢP ĐẶC BIỆT KHÁC"
     },
     {
       "kind": "dieu",

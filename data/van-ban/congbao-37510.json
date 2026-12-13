@@ -545,11 +545,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỢP ĐỒNG BẢO HIỂM NHÂN THỌ,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "HỢP ĐỒNG BẢO HIỂM SỨC KHỎE"
-      ]
+      "tieu_de": "HỢP ĐỒNG BẢO HIỂM NHÂN THỌ, HỢP ĐỒNG BẢO HIỂM SỨC KHỎE",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -678,11 +675,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HỢP ĐỒNG BẢO HIỂM TÀI SẢN,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "HỢP ĐỒNG BẢO HIỂM THIỆT HẠI"
-      ]
+      "tieu_de": "HỢP ĐỒNG BẢO HIỂM TÀI SẢN, HỢP ĐỒNG BẢO HIỂM THIỆT HẠI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -892,10 +886,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM,",
-      "noi_dung": [
-        "CHI NHÁNH NƯỚC NGOÀI TẠI VIỆT NAM"
-      ]
+      "tieu_de": "DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM, CHI NHÁNH NƯỚC NGOÀI TẠI VIỆT NAM"
     },
     {
       "kind": "muc",
@@ -1896,11 +1887,8 @@
     {
       "kind": "muc",
       "so": "9",
-      "tieu_de": "ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "PHÒNG, CHỐNG GIAN LẬN BẢO HIỂM"
-      ]
+      "tieu_de": "ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT, PHÒNG, CHỐNG GIAN LẬN BẢO HIỂM",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1942,10 +1930,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,",
-      "noi_dung": [
-        "TỔ CHỨC, CÁ NHÂN CUNG CẤP DỊCH VỤ PHỤ TRỢ BẢO HIỂM"
-      ]
+      "tieu_de": "ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, TỔ CHỨC, CÁ NHÂN CUNG CẤP DỊCH VỤ PHỤ TRỢ BẢO HIỂM"
     },
     {
       "kind": "muc",

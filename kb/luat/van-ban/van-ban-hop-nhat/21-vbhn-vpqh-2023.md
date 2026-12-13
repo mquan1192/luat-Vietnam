@@ -73,18 +73,18 @@ fetched_at: 2026-12-13T05:53:49.391699093+00:00
   - Điều 31. Trách nhiệm thống kê, đánh giá thiệt hại do thiên tai
   - Điều 32. Hình thức, đối tượng và nguồn lực cứu trợ, hỗ trợ
   - Điều 33. Huy động, quyên góp và phân bổ nguồn lực cứu trợ, hỗ trợ
-- **Chương III. QUYỀN VÀ NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH**
+- **Chương III. QUYỀN VÀ NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH VÀ CÁ NHÂN TRONG PHÒNG, CHỐNG THIÊN TAI**
   - Điều 34. Quyền và nghĩa vụ của hộ gia đình, cá nhân
   - Điều 35. Quyền và nghĩa vụ của tổ chức kinh tế
   - Điều 36. Quyền và nghĩa vụ của cơ quan, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp
   - Điều 37. Quyền và nghĩa vụ của tổ chức nước ngoài, tổ chức quốc tế đang hoạt động tại Việt Nam
-- **Chương IV. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ**
+- **Chương IV. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ TRONG PHÒNG, CHỐNG THIÊN TAI**
   - Điều 38. Nguyên tắc hợp tác quốc tế trong phòng, chống thiên tai
   - Điều 39. Nội dung hợp tác quốc tế về phòng, chống thiên tai
   - Điều 39a. Khoa học và công nghệ trong phòng, chống thiên tai
   - Điều 40. Cơ quan đầu mối và cơ quan có thẩm quyền hợp tác quốc tế về phòng, chống thiên tai
   - Điều 41. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại Việt Nam
-- **Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG THIÊN TAI**
   - Điều 42. Trách nhiệm quản lý nhà nước của Chính phủ, bộ và cơ quan ngang bộ
   - Điều 43. Trách nhiệm của Ủy ban nhân dân các cấp
   - Điều 44. (được bãi bỏ)
@@ -955,9 +955,7 @@ d) Tổ chức, cá nhân được phép quyên góp từ cộng đồng theo qu
 
 3. Chính phủ quy định cụ thể việc huy động, quyên góp và phân bổ nguồn lực cứu trợ, hỗ trợ khắc phục hậu quả thiên tai.
 
-### Chương III. QUYỀN VÀ NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH
-
-VÀ CÁ NHÂN TRONG PHÒNG, CHỐNG THIÊN TAI
+### Chương III. QUYỀN VÀ NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH VÀ CÁ NHÂN TRONG PHÒNG, CHỐNG THIÊN TAI
 
 ##### Điều 34. Quyền và nghĩa vụ của hộ gia đình, cá nhân
 
@@ -1077,9 +1075,7 @@ b) Hoạt động đúng nội dung đã đăng ký theo quy định;
 
 c) Tuân thủ pháp luật Việt Nam.
 
-### Chương IV. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ
-
-TRONG PHÒNG, CHỐNG THIÊN TAI
+### Chương IV. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ TRONG PHÒNG, CHỐNG THIÊN TAI
 
 ##### Điều 38. Nguyên tắc hợp tác quốc tế trong phòng, chống thiên tai
 
@@ -1161,9 +1157,7 @@ b) Hoạt động đúng mục đích đã đăng ký, tuân thủ pháp luật 
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ PHÒNG, CHỐNG THIÊN TAI
+### Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG THIÊN TAI
 
 ##### Điều 42. Trách nhiệm quản lý nhà nước của Chính phủ, bộ và cơ quan ngang bộ
 

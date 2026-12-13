@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
   - Điều 4. Cơ quan quản lý nhà nước về dược
   - Điều 5. Hội về dược
   - Điều 6. Những hành vi bị nghiêm cấm
-- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC**
+- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC**
   - Điều 7. Chính sách của Nhà nước về dược
   - Điều 8. Lĩnh vực ưu tiên trong phát triển công nghiệp dược
   - Điều 9. (được bãi bỏ)
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
   - Điều 51. Quyền và trách nhiệm của cơ sở kinh doanh dịch vụ kiểm nghiệm thuốc, nguyên liệu làm thuốc
   - Điều 52. Quyền và trách nhiệm của cơ sở kinh doanh dịch vụ thử thuốc trên lâm sàng
   - Điều 53. Quyền và trách nhiệm của cơ sở kinh doanh dịch vụ thử tương đương sinh học của thuốc
-- **Chương V. ĐĂNG KÝ, LƯU HÀNH, THU HỒI THUỐC**
+- **Chương V. ĐĂNG KÝ, LƯU HÀNH, THU HỒI THUỐC VÀ NGUYÊN LIỆU LÀM THUỐC**
 - **Mục 1. ĐĂNG KÝ THUỐC, NGUYÊN LIỆU LÀM THUỐC**
   - Điều 54. Đối tượng và yêu cầu đăng ký thuốc, nguyên liệu làm thuốc
   - Điều 55. Hình thức đăng ký thuốc, nguyên liệu làm thuốc
@@ -138,7 +138,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
 - **Chương X. QUẢN LÝ THUỐC TRONG CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 84. Cung ứng, bảo quản, cấp phát và sử dụng thuốc
   - Điều 85. Sản xuất, pha chế thuốc trong cơ sở khám bệnh, chữa bệnh
-- **Chương XI. THỬ THUỐC TRÊN LÂM SÀNG,**
+- **Chương XI. THỬ THUỐC TRÊN LÂM SÀNG, THỬ TƯƠNG ĐƯƠNG SINH HỌC CỦA THUỐC**
 - **Mục 1. THỬ THUỐC TRÊN LÂM SÀNG**
   - Điều 86. Các giai đoạn thử thuốc trên lâm sàng
   - Điều 87. Thử thuốc trên lâm sàng để đăng ký lưu hành thuốc
@@ -157,7 +157,7 @@ fetched_at: 2026-12-13T06:03:27.662410040+00:00
   - Điều 99. Quyền và trách nhiệm của cơ sở nhận thử tương đương sinh học của thuốc
   - Điều 100. Nguyên tắc phê duyệt việc thử tương đương sinh học của thuốc
   - Điều 101. Hồ sơ, quy trình thử tương đương sinh học của thuốc
-- **Chương XII. QUY CHUẨN, TIÊU CHUẨN CHẤT LƯỢNG**
+- **Chương XII. QUY CHUẨN, TIÊU CHUẨN CHẤT LƯỢNG VÀ VIỆC KIỂM NGHIỆM THUỐC, NGUYÊN LIỆU LÀM THUỐC, BAO BÌ TIẾP XÚC TRỰC TIẾP VỚI THUỐC**
   - Điều 102. Quy chuẩn, tiêu chuẩn chất lượng thuốc, nguyên liệu làm thuốc, bao bì tiếp xúc trực tiếp với thuốc
   - Điều 103. Kiểm nghiệm thuốc, nguyên liệu làm thuốc, bao bì tiếp xúc trực tiếp với thuốc
   - Điều 104. Cơ sở kiểm nghiệm thuốc, nguyên liệu làm thuốc
@@ -436,9 +436,7 @@ c) Sử dụng kết quả nghiên cứu lâm sàng, kết quả nghiên cứu t
 
 16. Xuất khẩu dược liệu thuộc danh mục loài, chủng loại dược liệu quý, hiếm, đặc hữu phải kiểm soát khi chưa được phép của cơ quan quản lý nhà nước có thẩm quyền.
 
-### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC
-
-VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
+### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
 
 ##### Điều 7. Chính sách của Nhà nước về dược
 
@@ -1382,9 +1380,7 @@ d) Bảo đảm trung thực, khách quan trong thử tương đương sinh họ
 
 đ) Độc lập về kinh tế, tổ chức nhân sự đối với cơ quan, tổ chức, cá nhân có thuốc thử tương đương sinh học.
 
-### Chương V. ĐĂNG KÝ, LƯU HÀNH, THU HỒI THUỐC
-
-VÀ NGUYÊN LIỆU LÀM THUỐC
+### Chương V. ĐĂNG KÝ, LƯU HÀNH, THU HỒI THUỐC VÀ NGUYÊN LIỆU LÀM THUỐC
 
 #### Mục 1. ĐĂNG KÝ THUỐC, NGUYÊN LIỆU LÀM THUỐC
 
@@ -2130,9 +2126,7 @@ _05/VBHN-VPQH · Chương X_
 
 Thuốc sản xuất, pha chế theo quy định tại khoản này được cung cấp cho cơ sở khám bệnh, chữa bệnh khác theo quy định của Bộ trưởng Bộ Y tế.
 
-### Chương XI. THỬ THUỐC TRÊN LÂM SÀNG,
-
-THỬ TƯƠNG ĐƯƠNG SINH HỌC CỦA THUỐC
+### Chương XI. THỬ THUỐC TRÊN LÂM SÀNG, THỬ TƯƠNG ĐƯƠNG SINH HỌC CỦA THUỐC
 
 #### Mục 1. THỬ THUỐC TRÊN LÂM SÀNG
 
@@ -2432,11 +2426,7 @@ d) Phê duyệt kết quả thử tương đương sinh học của thuốc.
 
 3. Bộ trưởng Bộ Y tế quy định chi tiết Điều này.
 
-### Chương XII. QUY CHUẨN, TIÊU CHUẨN CHẤT LƯỢNG
-
-VÀ VIỆC KIỂM NGHIỆM THUỐC, NGUYÊN LIỆU LÀM THUỐC,
-
-BAO BÌ TIẾP XÚC TRỰC TIẾP VỚI THUỐC
+### Chương XII. QUY CHUẨN, TIÊU CHUẨN CHẤT LƯỢNG VÀ VIỆC KIỂM NGHIỆM THUỐC, NGUYÊN LIỆU LÀM THUỐC, BAO BÌ TIẾP XÚC TRỰC TIẾP VỚI THUỐC
 
 ##### Điều 102. Quy chuẩn, tiêu chuẩn chất lượng thuốc, nguyên liệu làm thuốc, bao bì tiếp xúc trực tiếp với thuốc
 

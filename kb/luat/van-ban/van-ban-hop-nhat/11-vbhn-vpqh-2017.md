@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T06:04:09.647471948+00:00
   - Điều 46. Bán chỉ định, bán trực tiếp rộng rãi cho mọi đối tượng
   - Điều 47. Thanh lý hàng dự trữ quốc gia
   - Điều 48. Thẩm quyền quyết định phương thức mua, bán hàng dự trữ quốc gia
-- **Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ**
+- **Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA**
   - Điều 49. Giá mua, giá bán hàng dự trữ quốc gia
   - Điều 50. Định mức chi phí nhập, chi phí xuất, chi phí bảo quản hàng dự trữ quốc gia
 - **Mục 4. BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA**
@@ -832,9 +832,7 @@ _11/VBHN-VPQH · Chương IV > Mục 2_
 
 Thủ trưởng bộ, ngành quản lý hàng dự trữ quốc gia căn cứ vào quy định của Luật này, quyết định phương thức mua, bán hàng dự trữ quốc gia và chịu trách nhiệm về quyết định của mình.
 
-#### Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ
-
-BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
+#### Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
 
 ##### Điều 49. Giá mua, giá bán hàng dự trữ quốc gia
 

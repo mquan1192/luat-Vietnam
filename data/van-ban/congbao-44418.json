@@ -273,10 +273,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ",
-      "noi_dung": [
-        "VÀ CHẤP HÀNH VIÊN"
-      ]
+      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ VÀ CHẤP HÀNH VIÊN"
     },
     {
       "kind": "dieu",
@@ -1772,11 +1769,8 @@
     {
       "kind": "muc",
       "so": "9",
-      "tieu_de": "CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1841,11 +1835,8 @@
     {
       "kind": "muc",
       "so": "10",
-      "tieu_de": "CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH"
-      ]
+      "tieu_de": "CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1898,12 +1889,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN,",
-        "TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ"
-      ]
+      "tieu_de": "THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -2007,11 +1994,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "BIỆN PHÁP KHẨN CẤP TẠM THỜI"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP KHẨN CẤP TẠM THỜI",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",

@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:49:03.707385858+00:00
   - Điều 9. Giám sát của cộng đồng đối với tài sản công
   - Điều 10. Các hành vi bị nghiêm cấm trong quản lý, sử dụng tài sản công
   - Điều 11. Xử lý vi phạm pháp luật về quản lý, sử dụng tài sản công
-- **Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG**
+- **Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TÀI SẢN CÔNG**
   - Điều 12. Nội dung quản lý nhà nước về tài sản công
   - Điều 13. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 14. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
@@ -56,18 +56,18 @@ fetched_at: 2026-12-13T05:49:03.707385858+00:00
   - Điều 17. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
   - Điều 18. Nhiệm vụ, quyền hạn của Ủy ban nhân dân các cấp
   - Điều 19. Thực hiện nhiệm vụ quản lý tài sản công
-- **Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
-- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 20. Tài sản công tại cơ quan, tổ chức, đơn vị
   - Điều 21. Cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
   - Điều 22. Quyền và nghĩa vụ của cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
   - Điều 23. Quyền và nghĩa vụ của người đứng đầu cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
-- **Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 24. Tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 25. Nguyên tắc ban hành tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 26. Thẩm quyền ban hành tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 27. Trách nhiệm kiểm tra việc tuân thủ tiêu chuẩn, định mức sử dụng tài sản công
-- **Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC**
   - Điều 28. Hình thành tài sản công tại cơ quan nhà nước
   - Điều 29. Nhà nước giao tài sản bằng hiện vật cho cơ quan nhà nước
   - Điều 30. Đầu tư xây dựng trụ sở làm việc của cơ quan nhà nước
@@ -91,7 +91,7 @@ fetched_at: 2026-12-13T05:49:03.707385858+00:00
   - Điều 47. Xử lý tài sản công trong trường hợp bị mất, bị hủy hoại
   - Điều 48. Quản lý, sử dụng số tiền thu được từ xử lý tài sản công tại cơ quan nhà nước
   - Điều 49. Quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài
-- **Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP**
   - Điều 50. Hình thành tài sản công tại đơn vị sự nghiệp công lập
   - Điều 51. Đầu tư xây dựng cơ sở hoạt động sự nghiệp
   - Điều 52. Mua sắm tài sản công phục vụ hoạt động của đơn vị sự nghiệp công lập
@@ -360,11 +360,7 @@ _23/VBHN-VPQH · Chương I_
 
 2. Người đứng đầu cơ quan, tổ chức, đơn vị có trách nhiệm giải trình và phải chịu trách nhiệm hoặc liên đới chịu trách nhiệm nếu để xảy ra vi phạm pháp luật về quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị mình; tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-### Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG
-
-VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC
-
-ĐỐI VỚI TÀI SẢN CÔNG
+### Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TÀI SẢN CÔNG
 
 ##### Điều 12. Nội dung quản lý nhà nước về tài sản công
 
@@ -518,13 +514,9 @@ b) Trực tiếp quản lý, xử lý đối với một số loại tài sản 
 
 4. Các cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện giúp Ủy ban nhân dân cùng cấp thực hiện nhiệm vụ quản lý nhà nước đối với tài sản công, trực tiếp quản lý, xử lý đối với một số loại tài sản công theo quy định của pháp luật.
 
-### Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
+### Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
-
-#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 20. Tài sản công tại cơ quan, tổ chức, đơn vị
 
@@ -612,9 +604,7 @@ d) Giải quyết khiếu nại, tố cáo theo thẩm quyền và chịu trách
 
 đ) Nghĩa vụ khác theo quy định của pháp luật.
 
-#### Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 24. Tiêu chuẩn, định mức sử dụng tài sản công
 
@@ -678,9 +668,7 @@ _23/VBHN-VPQH · Chương III > Mục 2_
 
 4. Trong quá trình kiểm tra, nếu phát hiện có hành vi vi phạm tiêu chuẩn, định mức sử dụng tài sản công, cơ quan, tổ chức, đơn vị quy định tại khoản 1 và khoản 2 Điều này phải kịp thời xử lý theo thẩm quyền hoặc kiến nghị cơ quan, người có thẩm quyền xử lý theo quy định của pháp luật.
 
-#### Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN NHÀ NƯỚC
+#### Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 28. Hình thành tài sản công tại cơ quan nhà nước
 
@@ -1128,9 +1116,7 @@ c) Pháp luật của Việt Nam.
 
 3. Chính phủ quy định chi tiết chế độ quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài.
 
-#### Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+#### Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
 
 ##### Điều 50. Hình thành tài sản công tại đơn vị sự nghiệp công lập
 

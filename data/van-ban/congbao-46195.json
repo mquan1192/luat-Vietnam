@@ -83,10 +83,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA",
-      "noi_dung": [
-        "VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
-      ]
+      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
     },
     {
       "kind": "dieu",
@@ -219,10 +216,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HÌNH THỨC, ĐỐI TƯỢNG",
-      "noi_dung": [
-        "VÀ TIÊU CHUẨN KHEN THƯỞNG"
-      ]
+      "tieu_de": "HÌNH THỨC, ĐỐI TƯỢNG VÀ TIÊU CHUẨN KHEN THƯỞNG"
     },
     {
       "kind": "dieu",
@@ -266,11 +260,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THẨM QUYỀN ĐỀ NGHỊ TẶNG,",
-      "noi_dung": [
-        "HỒ SƠ, THỦ TỤC XÉT TẶNG, QUYẾT ĐỊNH TẶNG",
-        "DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THẨM QUYỀN ĐỀ NGHỊ TẶNG, HỒ SƠ, THỦ TỤC XÉT TẶNG, QUYẾT ĐỊNH TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG"
     },
     {
       "kind": "dieu",
@@ -384,10 +374,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG,",
-      "noi_dung": [
-        "HỘI ĐỒNG SÁNG KIẾN"
-      ]
+      "tieu_de": "HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG, HỘI ĐỒNG SÁNG KIẾN"
     },
     {
       "kind": "dieu",

@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:53:05.054591677+00:00
   - Điều 11. Các loại quy hoạch tần số vô tuyến điện; thẩm quyền phê duyệt và thực hiện quy hoạch tần số vô tuyến điện
   - Điều 11a. Trường hợp đặc biệt được sử dụng tần số vô tuyến điện ngoài quy hoạch
   - Điều 12. Thu hồi quyền sử dụng tần số vô tuyến điện để thực hiện quy hoạch
-- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN,**
+- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ**
   - Điều 13. Quản lý chất lượng phát xạ vô tuyến điện
   - Điều 14. Quản lý an toàn bức xạ vô tuyến điện
   - Điều 15. Quản lý tương thích điện từ
@@ -328,9 +328,7 @@ b) Mục đích, đối tượng sử dụng tần số vô tuyến điện khô
 
 5. Tổ chức, cá nhân bị thu hồi quyền sử dụng tần số vô tuyến điện quy định tại khoản 2 Điều này được bồi thường theo quy định của pháp luật.
 
-### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN,
-
-AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ
+### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ
 
 ##### Điều 13. Quản lý chất lượng phát xạ vô tuyến điện
 

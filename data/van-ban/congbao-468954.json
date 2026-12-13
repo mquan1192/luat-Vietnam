@@ -348,11 +348,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "ỦY NHIỆM THAM DỰ HỘI NGHỊ QUỐC TẾ"
-      ]
+      "tieu_de": "ỦY QUYỀN ĐÀM PHÁN, KÝ ĐIỀU ƯỚC QUỐC TẾ, ỦY NHIỆM THAM DỰ HỘI NGHỊ QUỐC TẾ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -735,10 +732,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN",
-      "noi_dung": [
-        "ĐIỀU ƯỚC QUỐC TẾ"
-      ]
+      "tieu_de": "HIỆU LỰC, SỬA ĐỔI, BỔ SUNG, GIA HẠN ĐIỀU ƯỚC QUỐC TẾ"
     },
     {
       "kind": "dieu",
@@ -817,10 +811,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI",
-      "noi_dung": [
-        "ĐIỀU ƯỚC QUỐC TẾ"
-      ]
+      "tieu_de": "LƯU CHIỂU, LƯU TRỮ, SAO LỤC, ĐĂNG TẢI ĐIỀU ƯỚC QUỐC TẾ"
     },
     {
       "kind": "dieu",

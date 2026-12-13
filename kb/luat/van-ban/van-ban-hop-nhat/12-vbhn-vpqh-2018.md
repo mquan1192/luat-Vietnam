@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T06:03:04.703555095+00:00
   - Điều 11. Kê khai, nộp phí, lệ phí
   - Điều 12. Thu, nộp, quản lý và sử dụng phí
   - Điều 13. Thu, nộp lệ phí
-- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU**
+- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ**
   - Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
   - Điều 15. Quyền, trách nhiệm của người nộp phí, lệ phí
   - Điều 16. Hành vi nghiêm cấm và xử lý vi phạm
@@ -207,9 +207,7 @@ _12/VBHN-VPQH · Chương III_
 
 2. Nguồn chi phí trang trải cho việc thu lệ phí do ngân sách nhà nước bố trí trong dự toán của tổ chức thu theo chế độ, định mức chi ngân sách nhà nước theo quy định của pháp luật.
 
-### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU
-
-VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
+### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
 
 ##### Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
 

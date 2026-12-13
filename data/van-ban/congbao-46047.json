@@ -317,11 +317,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "THEO THẨM QUYỀN XÉT XỬ"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN THEO THẨM QUYỀN XÉT XỬ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -883,10 +880,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC",
-      "noi_dung": [
-        "VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN"
-      ]
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN"
     },
     {
       "kind": "muc",

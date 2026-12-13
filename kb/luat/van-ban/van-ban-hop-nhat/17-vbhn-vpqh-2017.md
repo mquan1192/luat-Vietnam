@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T06:03:49.151681928+00:00
   - Điều 48. Phân bổ, sử dụng, hoàn trả kho số viễn thông, tài nguyên Internet
   - Điều 49. Chuyển nhượng kho số viễn thông, tài nguyên Internet
   - Điều 50. Thu hồi kho số viễn thông, tài nguyên Internet
-- **Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,**
+- **Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG**
   - Điều 51. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
   - Điều 52. Quản lý tiêu chuẩn, quy chuẩn kỹ thuật viễn thông, chất lượng mạng và dịch vụ viễn thông
   - Điều 53. Giá cước viễn thông
@@ -1073,9 +1073,7 @@ c) Tổ chức, cá nhân đã được phân bổ kho số viễn thông, tài 
 
 4. Nhà nước bồi thường cho tổ chức, cá nhân bị thu hồi kho số viễn thông, tài nguyên Internet quy định tại điểm a và điểm b khoản 2 Điều này.
 
-### Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,
-
-CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG
+### Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG
 
 ##### Điều 51. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
 

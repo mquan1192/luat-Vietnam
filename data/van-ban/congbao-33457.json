@@ -359,10 +359,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ",
-      "noi_dung": [
-        "VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI"
-      ]
+      "tieu_de": "QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI"
     },
     {
       "kind": "muc",
@@ -456,11 +453,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "THỦY ĐIỆN PHỤC VỤ THỦY LỢI"
-      ]
+      "tieu_de": "VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T05:45:44.948843159+00:00
   - Điều 4. Hợp tác quốc tế về bảo vệ bí mật nhà nước
   - Điều 5. Các hành vi bị nghiêm cấm trong bảo vệ bí mật nhà nước
   - Điều 6. Kinh phí, cơ sở vật chất phục vụ bảo vệ bí mật nhà nước
-- **Chương II. PHẠM VI, PHÂN LOẠI,**
+- **Chương II. PHẠM VI, PHÂN LOẠI, BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC**
   - Điều 7. Phạm vi bí mật nhà nước
   - Điều 8. Phân loại bí mật nhà nước
   - Điều 9. Ban hành danh mục bí mật nhà nước
@@ -173,9 +173,7 @@ _100/VBHN-VPQH · Chương I_
 
 2. Việc quản lý, sử dụng kinh phí, cơ sở vật chất phục vụ bảo vệ bí mật nhà nước thực hiện theo quy định của pháp luật.
 
-### Chương II. PHẠM VI, PHÂN LOẠI,
-
-BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC
+### Chương II. PHẠM VI, PHÂN LOẠI, BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC
 
 ##### Điều 7. Phạm vi bí mật nhà nước
 

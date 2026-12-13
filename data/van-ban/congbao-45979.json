@@ -866,11 +866,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN"
-      ]
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1330,10 +1327,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TỔ CHỨC THỰC HIỆN PHÁP LUẬT",
-      "noi_dung": [
-        "VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ"
-      ]
+      "tieu_de": "TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ"
     },
     {
       "kind": "dieu",

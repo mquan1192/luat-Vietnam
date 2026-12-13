@@ -291,19 +291,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT",
-      "noi_dung": [
-        "QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
-      ]
+      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
-      ]
+      "tieu_de": "CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -641,12 +635,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "LẬP QUY HOẠCH KHÔNG GIAN NGẦM",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT",
-        "ĐỐI VỚI THÀNH PHỐ"
-      ]
+      "tieu_de": "LẬP QUY HOẠCH KHÔNG GIAN NGẦM VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT ĐỐI VỚI THÀNH PHỐ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -686,11 +676,8 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
-      ]
+      "tieu_de": "LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -734,11 +721,8 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
-      ]
+      "tieu_de": "THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -830,10 +814,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "RÀ SOÁT, ĐIỀU CHỈNH",
-      "noi_dung": [
-        "QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
-      ]
+      "tieu_de": "RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN"
     },
     {
       "kind": "dieu",

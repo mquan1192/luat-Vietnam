@@ -46,14 +46,14 @@ fetched_at: 2026-12-13T06:00:28.968159585+00:00
   - Điều 7. Nghĩa vụ đăng ký kinh doanh của thương nhân
   - Điều 8. Cơ quan quản lý nhà nước về hoạt động thương mại
   - Điều 9. Hiệp hội thương mại
-- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG**
+- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI**
   - Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
   - Điều 11. Nguyên tắc tự do, tự nguyện thỏa thuận trong hoạt động thương mại
   - Điều 12. Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên
   - Điều 13. Nguyên tắc áp dụng tập quán trong hoạt động thương mại
   - Điều 14. Nguyên tắc bảo vệ lợi ích chính đáng của người tiêu dùng
   - Điều 15. Nguyên tắc thừa nhận giá trị pháp lý của thông điệp dữ liệu trong hoạt động thương mại
-- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI**
+- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM**
   - Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
   - Điều 17. Quyền của Văn phòng đại diện
   - Điều 18. Nghĩa vụ của Văn phòng đại diện
@@ -209,9 +209,7 @@ _17/VBHN-VPQH · Chương I > Mục 1_
 
 2. Hiệp hội thương mại được tổ chức và hoạt động theo quy định của pháp luật về hội.
 
-#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG
-
-HOẠT ĐỘNG THƯƠNG MẠI
+#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI
 
 ##### Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
 
@@ -253,9 +251,7 @@ _17/VBHN-VPQH · Chương I > Mục 2_
 
 Trong hoạt động thương mại, các thông điệp dữ liệu đáp ứng các điều kiện, tiêu chuẩn kỹ thuật theo quy định của pháp luật thì được thừa nhận có giá trị pháp lý tương đương văn bản.
 
-#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI
-
-HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
+#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
 
 ##### Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
 

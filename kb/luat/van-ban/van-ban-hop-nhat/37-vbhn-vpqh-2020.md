@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:57:26.602772491+00:00
   - Điều 5. Áp dụng Luật Phí và lệ phí, các luật có liên quan và điều ước quốc tế
   - Điều 6. Người nộp phí, lệ phí
   - Điều 7. Tổ chức thu phí, lệ phí
-- **Chương II. NGUYÊN TẮC XÁC ĐỊNH MỨC THU, MIỄN,**
+- **Chương II. NGUYÊN TẮC XÁC ĐỊNH MỨC THU, MIỄN, GIẢM PHÍ, LỆ PHÍ**
   - Điều 8. Nguyên tắc xác định mức thu phí
   - Điều 9. Nguyên tắc xác định mức thu lệ phí
   - Điều 10. Miễn, giảm phí, lệ phí
@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:57:26.602772491+00:00
   - Điều 11. Kê khai, nộp phí, lệ phí
   - Điều 12. Thu, nộp, quản lý và sử dụng phí
   - Điều 13. Thu, nộp lệ phí
-- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU**
+- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ**
   - Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
   - Điều 15. Quyền, trách nhiệm của người nộp phí, lệ phí
   - Điều 16. Hành vi nghiêm cấm và xử lý vi phạm
@@ -143,9 +143,7 @@ _37/VBHN-VPQH · Chương I_
 
 Tổ chức thu phí, lệ phí bao gồm cơ quan nhà nước, đơn vị sự nghiệp công lập và tổ chức được cơ quan nhà nước có thẩm quyền giao cung cấp dịch vụ công, phục vụ công việc quản lý nhà nước được thu phí, lệ phí theo quy định của Luật này.
 
-### Chương II. NGUYÊN TẮC XÁC ĐỊNH MỨC THU, MIỄN,
-
-GIẢM PHÍ, LỆ PHÍ
+### Chương II. NGUYÊN TẮC XÁC ĐỊNH MỨC THU, MIỄN, GIẢM PHÍ, LỆ PHÍ
 
 ##### Điều 8. Nguyên tắc xác định mức thu phí
 
@@ -213,9 +211,7 @@ _37/VBHN-VPQH · Chương III_
 
 2. Nguồn chi phí trang trải cho việc thu lệ phí do ngân sách nhà nước bố trí trong dự toán của tổ chức thu theo chế độ, định mức chi ngân sách nhà nước theo quy định của pháp luật.
 
-### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU
-
-VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
+### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
 
 ##### Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
 

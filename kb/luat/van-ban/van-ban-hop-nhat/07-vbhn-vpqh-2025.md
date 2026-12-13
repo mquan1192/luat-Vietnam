@@ -89,16 +89,16 @@ fetched_at: 2026-12-13T05:50:10.181891919+00:00
   - Điều 46. Những nội dung người đứng đầu cơ quan, đơn vị phải công khai
   - Điều 47. Hình thức và thời điểm công khai thông tin ở cơ quan, đơn vị
   - Điều 48. Trách nhiệm tổ chức thực hiện việc công khai thông tin ở cơ quan, đơn vị
-- **Mục 2. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG BÀN**
+- **Mục 2. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG BÀN VÀ QUYẾT ĐỊNH**
   - Điều 49. Những nội dung cán bộ, công chức, viên chức, người lao động bàn và quyết định
   - Điều 50. Hình thức cán bộ, công chức, viên chức, người lao động bàn và quyết định
   - Điều 51. Tổ chức hội nghị cán bộ, công chức, viên chức, người lao động
   - Điều 52. Trách nhiệm trong việc tổ chức để cán bộ, công chức, viên chức, người lao động bàn, quyết định và thực hiện quyết định của tập thể cán bộ, công chức, viên chức, người lao động
-- **Mục 3. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG**
+- **Mục 3. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN**
   - Điều 53. Những nội dung cán bộ, công chức, viên chức, người lao động tham gia ý kiến trước khi người đứng đầu cơ quan, đơn vị quyết định
   - Điều 54. Hình thức cán bộ, công chức, viên chức, người lao động tham gia ý kiến
   - Điều 55. Trách nhiệm trong việc tổ chức để cán bộ, công chức, viên chức, người lao động tham gia ý kiến
-- **Mục 4. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG**
+- **Mục 4. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG KIỂM TRA, GIÁM SÁT**
   - Điều 56. Nội dung cán bộ, công chức, viên chức, người lao động kiểm tra, giám sát
   - Điều 57. Hình thức cán bộ, công chức, viên chức, người lao động kiểm tra, giám sát
   - Điều 58. Xử lý kết quả kiểm tra, giám sát của cán bộ, công chức, viên chức, người lao động
@@ -127,9 +127,9 @@ fetched_at: 2026-12-13T05:50:10.181891919+00:00
   - Điều 79. Hoạt động của Ban Thanh tra nhân dân ở doanh nghiệp nhà nước
   - Điều 80. Xử lý kết quả kiểm tra, giám sát của người lao động
   - Điều 81. Trách nhiệm trong việc bảo đảm để người lao động thực hiện kiểm tra, giám sát
-- **Mục 2. THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC**
+- **Mục 2. THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC CÓ THUÊ MƯỚN, SỬ DỤNG LAO ĐỘNG THEO HỢP ĐỒNG LAO ĐỘNG THUỘC KHU VỰC NGOÀI NHÀ NƯỚC**
   - Điều 82. Thực hiện dân chủ ở doanh nghiệp, tổ chức khác có thuê mướn, sử dụng lao động theo hợp đồng lao động thuộc khu vực ngoài Nhà nước
-- **Chương V. TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN**
+- **Chương V. TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ**
   - Điều 83. Trách nhiệm của Chính phủ, Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
   - Điều 84. Trách nhiệm của các cơ quan khác trong bộ máy nhà nước
   - Điều 85. Trách nhiệm của Ủy ban nhân dân cấp tỉnh và Ủy ban nhân dân cấp huyện
@@ -993,9 +993,7 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 6. Trường hợp pháp luật có quy định khác về hình thức, cách thức thực hiện công khai đối với nội dung thông tin cụ thể thì áp dụng theo quy định đó.
 
-#### Mục 2. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG BÀN
-
-VÀ QUYẾT ĐỊNH
+#### Mục 2. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG BÀN VÀ QUYẾT ĐỊNH
 
 ##### Điều 49. Những nội dung cán bộ, công chức, viên chức, người lao động bàn và quyết định
 
@@ -1087,9 +1085,7 @@ _07/VBHN-VPQH · Chương III > Mục 2_
 
 4. Đảng viên, cán bộ, công chức, viên chức, người lao động trong cơ quan, đơn vị có trách nhiệm tích cực, gương mẫu tham gia bàn và quyết định các nội dung quy định tại Điều 49 của Luật này và nghiêm túc thực hiện các quyết định đã được tập thể thống nhất; trường hợp nhận thấy quyết định của tập thể cán bộ, công chức, viên chức, người lao động không bảo đảm trình tự, thủ tục hoặc có nội dung trái với quy định của pháp luật, trái đạo đức xã hội thì có quyền kiến nghị, phản ánh đến Ban Chấp hành Công đoàn cấp trên, lãnh đạo cấp trên trực tiếp của cơ quan, đơn vị hoặc cơ quan khác có thẩm quyền.
 
-#### Mục 3. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG
-
-THAM GIA Ý KIẾN
+#### Mục 3. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN
 
 ##### Điều 53. Những nội dung cán bộ, công chức, viên chức, người lao động tham gia ý kiến trước khi người đứng đầu cơ quan, đơn vị quyết định
 
@@ -1145,9 +1141,7 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 
 3. Đảng viên, cán bộ, công chức, viên chức, người lao động trong cơ quan, đơn vị có trách nhiệm tích cực, gương mẫu đóng góp, tham gia ý kiến làm cơ sở cho cấp có thẩm quyền quyết định; theo dõi, đánh giá, giám sát việc tổng hợp, giải trình, tiếp thu ý kiến đối với các nội dung đã được đưa ra lấy ý kiến cán bộ, công chức, viên chức, người lao động và quá trình tổ chức thực hiện quyết định về các nội dung này.
 
-#### Mục 4. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG
-
-KIỂM TRA, GIÁM SÁT
+#### Mục 4. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG KIỂM TRA, GIÁM SÁT
 
 Tiểu mục 1
 
@@ -1599,9 +1593,7 @@ d) Vận động người lao động phối hợp và tích cực hỗ trợ ho
 
 4. Chính phủ quy định chi tiết tổ chức và hoạt động của Ban Thanh tra nhân dân ở doanh nghiệp nhà nước.
 
-#### Mục 2. THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC
-
-CÓ THUÊ MƯỚN, SỬ DỤNG LAO ĐỘNG THEO HỢP ĐỒNG LAO ĐỘNG THUỘC KHU VỰC NGOÀI NHÀ NƯỚC
+#### Mục 2. THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC CÓ THUÊ MƯỚN, SỬ DỤNG LAO ĐỘNG THEO HỢP ĐỒNG LAO ĐỘNG THUỘC KHU VỰC NGOÀI NHÀ NƯỚC
 
 ##### Điều 82. Thực hiện dân chủ ở doanh nghiệp, tổ chức khác có thuê mướn, sử dụng lao động theo hợp đồng lao động thuộc khu vực ngoài Nhà nước
 
@@ -1613,9 +1605,7 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 
 3. Trong quá trình xây dựng và ban hành quy chế thực hiện dân chủ tại nơi làm việc của doanh nghiệp, tổ chức khác có thuê mướn, sử dụng lao động theo hợp đồng lao động thuộc khu vực ngoài Nhà nước, khuyến khích các doanh nghiệp, tổ chức mở rộng hơn phạm vi, nội dung, cách thức thực hiện dân chủ mà pháp luật quy định nhưng không được trái hoặc hạn chế quyền thực hiện dân chủ của người lao động được quy định trong Luật này và pháp luật khác có liên quan.
 
-### Chương V. TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN
-
-DÂN CHỦ Ở CƠ SỞ
+### Chương V. TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ
 
 ##### Điều 83. Trách nhiệm của Chính phủ, Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
 

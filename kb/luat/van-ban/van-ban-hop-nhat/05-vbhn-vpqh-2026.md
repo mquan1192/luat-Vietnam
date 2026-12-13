@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 12. Tạp chí khoa học
   - Điều 13. Trách nhiệm quản lý nhà nước về khoa học, công nghệ và đổi mới sáng tạo
   - Điều 14. Các hành vi bị nghiêm cấm
-- **Chương II. BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG**
+- **Chương II. BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
 - **Mục 1. CHIẾN LƯỢC, KẾ HOẠCH, NHIỆM VỤ VÀ CHƯƠNG TRÌNH**
   - Điều 15. Chiến lược phát triển khoa học, công nghệ và đổi mới sáng tạo; kế hoạch về khoa học, công nghệ và đổi mới sáng tạo
   - Điều 16. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách nhà nước
@@ -53,11 +53,11 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 18. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt; chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt
   - Điều 19. Đánh giá hoạt động khoa học, công nghệ và đổi mới sáng tạo
   - Điều 20. Chuyển đổi số trong hoạt động khoa học, công nghệ và đổi mới sáng tạo
-- **Mục 2. THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ,**
+- **Mục 2. THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ, QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ, MÔ HÌNH KINH DOANH MỚI**
   - Điều 21. Yêu cầu chung đối với thử nghiệm có kiểm soát công nghệ, quy trình, giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh mới
   - Điều 22. Miễn, loại trừ trách nhiệm trong hoạt động thử nghiệm có kiểm soát
   - Điều 23. Bảo vệ người tham gia thử nghiệm có kiểm soát
-- **Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ**
+- **Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 24. Xử lý tài sản trang bị thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
   - Điều 25. Quyền quản lý, sử dụng, quyền sở hữu kết quả nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo
   - Điều 26. Kiểm soát chuyển giao kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách nhà nước cho tổ chức, cá nhân nước ngoài
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 31. Cơ chế đặc biệt trong giải mã công nghệ, mua bí quyết công nghệ
   - Điều 32. Thúc đẩy hợp tác, chia sẻ trong nghiên cứu khoa học
   - Điều 33. Ứng dụng khoa học và công nghệ trong dự án đầu tư, chương trình phát triển kinh tế - xã hội
-- **Chương IV. THÚC ĐẨY ĐỔI MỚI SÁNG TẠO**
+- **Chương IV. THÚC ĐẨY ĐỔI MỚI SÁNG TẠO TRONG DOANH NGHIỆP VÀ NỀN KINH TẾ**
   - Điều 34. Thúc đẩy phát triển hệ thống đổi mới sáng tạo lấy doanh nghiệp làm trung tâm
   - Điều 35. Khuyến khích hoạt động nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo trong doanh nghiệp
   - Điều 36. Hỗ trợ doanh nghiệp đầu tư phát triển công nghệ chiến lược
@@ -78,8 +78,8 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 39. Doanh nghiệp khoa học và công nghệ
   - Điều 40. Quỹ đầu tư mạo hiểm quốc gia và quỹ đầu tư mạo hiểm của địa phương
   - Điều 41. Tổ chức thị trường giao dịch chứng khoán chuyên biệt cho doanh nghiệp khởi nghiệp sáng tạo
-- **Chương V. XÂY DỰNG TIỀM LỰC**
-- **Mục 1. TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC**
+- **Chương V. XÂY DỰNG TIỀM LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
+- **Mục 1. TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 42. Phát triển tổ chức có hoạt động trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo
   - Điều 43. Tổ chức khoa học và công nghệ
   - Điều 44. Trách nhiệm của cơ quan chủ quản của tổ chức khoa học và công nghệ
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 46. Tổ chức khoa học và công nghệ công lập đặc thù
   - Điều 47. Trung tâm nghiên cứu và phát triển, trung tâm đổi mới sáng tạo, trung tâm hỗ trợ khởi nghiệp sáng tạo
   - Điều 48. Đơn vị sự nghiệp công lập trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo
-- **Mục 2. PHÁT TRIỂN NGUỒN NHÂN LỰC**
+- **Mục 2. PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 49. Nhân lực hoạt động khoa học, công nghệ và đổi mới sáng tạo
   - Điều 50. Chức danh khoa học, chức danh công nghệ
   - Điều 51. Quyền của cá nhân hoạt động khoa học, công nghệ và đổi mới sáng tạo
@@ -98,10 +98,10 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 56. Danh hiệu vinh dự Nhà nước, khen thưởng và giải thưởng về khoa học, công nghệ và đổi mới sáng tạo
   - Điều 57. Cá nhân, nhóm cá nhân, doanh nghiệp khởi nghiệp sáng tạo, nhà đầu tư, chuyên gia hỗ trợ đổi mới sáng tạo, khởi nghiệp sáng tạo
   - Điều 58. Viên chức tham gia góp vốn, làm việc, quản lý, điều hành tại doanh nghiệp để thương mại hóa kết quả nghiên cứu
-- **Mục 3. HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ**
+- **Mục 3. HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 59. Xây dựng, phát triển hạ tầng phục vụ nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo
   - Điều 60. Xây dựng hạ tầng thông tin, thống kê khoa học, công nghệ và đổi mới sáng tạo
-- **Mục 4. TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ**
+- **Mục 4. TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 61. Ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo
   - Điều 62. Nội dung chi ngân sách nhà nước cho khoa học, công nghệ và đổi mới sáng tạo
   - Điều 63. Lập dự toán, phân bổ, quản lý, sử dụng, quyết toán ngân sách nhà nước cho khoa học, công nghệ và đổi mới sáng tạo
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
   - Điều 65. Quỹ phát triển khoa học, công nghệ và đổi mới sáng tạo của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tỉnh
   - Điều 66. Quỹ phát triển khoa học và công nghệ của doanh nghiệp, tổ chức, đơn vị sự nghiệp
   - Điều 67. Ưu đãi trong mua sắm sử dụng ngân sách nhà nước đối với sản phẩm, hàng hóa của tổ chức, doanh nghiệp có hoạt động trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo
-- **Chương VI. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ**
+- **Chương VI. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
   - Điều 68. Nguyên tắc hội nhập, hợp tác quốc tế về khoa học, công nghệ và đổi mới sáng tạo
   - Điều 69. Hoạt động hội nhập, hợp tác quốc tế về khoa học, công nghệ và đổi mới sáng tạo
   - Điều 70. Thúc đẩy hội nhập, hợp tác quốc tế về khoa học, công nghệ và đổi mới sáng tạo
@@ -389,9 +389,7 @@ c) Chiếm đoạt, sử dụng trái phép kết quả nghiên cứu khoa học
 
 5. Tiết lộ hoặc sử dụng trái phép dữ liệu nhạy cảm thu thập trong quá trình nghiên cứu và phát triển, gây ảnh hưởng đến quyền về đời sống riêng tư, bí mật cá nhân, bí mật gia đình hoặc an ninh quốc gia.
 
-### Chương II. BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG
-
-HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+### Chương II. BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 #### Mục 1. CHIẾN LƯỢC, KẾ HOẠCH, NHIỆM VỤ VÀ CHƯƠNG TRÌNH
 
@@ -533,11 +531,7 @@ c) Việc khai thác và sử dụng cơ sở vật chất dùng chung cho khoa 
 
 7. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ,
-
-QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ,
-
-MÔ HÌNH KINH DOANH MỚI
+#### Mục 2. THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ, QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ, MÔ HÌNH KINH DOANH MỚI
 
 ##### Điều 21. Yêu cầu chung đối với thử nghiệm có kiểm soát công nghệ, quy trình, giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh mới
 
@@ -625,9 +619,7 @@ _05/VBHN-VPQH · Chương II > Mục 2_
 
 6. Trách nhiệm khác theo quy định của pháp luật.
 
-#### Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ
-
-NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 3. XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 24. Xử lý tài sản trang bị thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
 
@@ -837,9 +829,7 @@ _05/VBHN-VPQH · Chương III_
 
 2. Nhà nước ưu tiên hỗ trợ kinh phí triển khai nội dung nghiên cứu, phát triển khoa học lý luận chính trị, khoa học xã hội và nhân văn để phục vụ xây dựng luận cứ và giải quyết vấn đề phát sinh trong quá trình thực hiện đối với dự án đầu tư xây dựng thể chế, phát triển văn hóa, xã hội và con người.
 
-### Chương IV. THÚC ĐẨY ĐỔI MỚI SÁNG TẠO
-
-TRONG DOANH NGHIỆP VÀ NỀN KINH TẾ
+### Chương IV. THÚC ĐẨY ĐỔI MỚI SÁNG TẠO TRONG DOANH NGHIỆP VÀ NỀN KINH TẾ
 
 ##### Điều 34. Thúc đẩy phát triển hệ thống đổi mới sáng tạo lấy doanh nghiệp làm trung tâm
 
@@ -961,13 +951,9 @@ _05/VBHN-VPQH · Chương IV_
 
 3. Chính phủ quy định chi tiết Điều này; quy định điều kiện đặc thù cho đăng ký giao dịch, niêm yết cổ phiếu của doanh nghiệp khởi nghiệp sáng tạo.
 
-### Chương V. XÂY DỰNG TIỀM LỰC
+### Chương V. XÂY DỰNG TIỀM LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
-KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
-
-#### Mục 1. TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC
-
-KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 1. TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 42. Phát triển tổ chức có hoạt động trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo
 
@@ -1097,9 +1083,7 @@ _05/VBHN-VPQH · Chương V > Mục 1_
 
 4. Tổ chức khác do cơ quan nhà nước có thẩm quyền thành lập để cung cấp dịch vụ công, phục vụ quản lý nhà nước trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo.
 
-#### Mục 2. PHÁT TRIỂN NGUỒN NHÂN LỰC
-
-KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 2. PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 49. Nhân lực hoạt động khoa học, công nghệ và đổi mới sáng tạo
 
@@ -1283,9 +1267,7 @@ _05/VBHN-VPQH · Chương V > Mục 2_
 
 2. Trường hợp viên chức quản lý là người đứng đầu tổ chức khoa học và công nghệ công lập thì phải được sự đồng ý của cấp trên quản lý trực tiếp.
 
-#### Mục 3. HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ
-
-VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 3. HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 59. Xây dựng, phát triển hạ tầng phục vụ nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo
 
@@ -1323,9 +1305,7 @@ _05/VBHN-VPQH · Chương V > Mục 3_
 
 3. Khuyến khích tổ chức, cá nhân tài trợ và tham gia các hoạt động quy định khoản 1 và khoản 2 Điều này.
 
-#### Mục 4. TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ
-
-VÀ ĐỔI MỚI SÁNG TẠO
+#### Mục 4. TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 61. Ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo
 
@@ -1505,9 +1485,7 @@ b) Sản phẩm của tổ chức, doanh nghiệp là kết quả tạo ra từ 
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ
-
-VỀ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
+### Chương VI. HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
 
 ##### Điều 68. Nguyên tắc hội nhập, hợp tác quốc tế về khoa học, công nghệ và đổi mới sáng tạo
 

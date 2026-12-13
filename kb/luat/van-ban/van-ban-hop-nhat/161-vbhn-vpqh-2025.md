@@ -37,7 +37,7 @@ fetched_at: 2026-12-13T05:43:26.408930657+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Kinh phí phục vụ công tác thi đua, khen thưởng
   - Điều 3. Danh hiệu thi đua, hình thức khen thưởng cấp Nhà nước
-- **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA**
+- **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA**
   - Điều 4. Phạm vi tổ chức thi đua
   - Điều 5. Thẩm quyền phát động, chỉ đạo, triển khai phong trào thi đua
   - Điều 6. Thi đua đối với đại biểu Quốc hội, cán bộ, công chức thuộc thẩm quyền quản lý của Ủy ban Thường vụ Quốc hội, công chức chuyên trách trong các cơ quan tham mưu, giúp việc của Đảng ủy Quốc hội, công chức các Vụ chuyên môn trực thuộc Hội đồng Dân tộc, Ủy ban của Quốc hội
@@ -48,11 +48,11 @@ fetched_at: 2026-12-13T05:43:26.408930657+00:00
   - Điều 11. Danh hiệu “Cờ thi đua cơ quan của Quốc hội”
   - Điều 12. Danh hiệu “Tập thể lao động xuất sắc”
   - Điều 13. Danh hiệu “Tập thể lao động tiên tiến”
-- **Chương III. HÌNH THỨC, ĐỐI TƯỢNG**
+- **Chương III. HÌNH THỨC, ĐỐI TƯỢNG VÀ TIÊU CHUẨN KHEN THƯỞNG**
   - Điều 14. Các hình thức khen thưởng của Ủy ban Thường vụ Quốc hội
   - Điều 15. Kỷ niệm chương “Vì sự nghiệp Quốc hội Việt Nam”
   - Điều 16. Bằng khen
-- **Chương IV. THẨM QUYỀN ĐỀ NGHỊ TẶNG,**
+- **Chương IV. THẨM QUYỀN ĐỀ NGHỊ TẶNG, HỒ SƠ, THỦ TỤC XÉT TẶNG, QUYẾT ĐỊNH TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG**
   - Điều 17. Thẩm quyền của Ủy ban Thường vụ Quốc hội
   - Điều 18. Thẩm quyền của Thường trực Hội đồng Dân tộc, Thường trực các Ủy ban của Quốc hội, các cơ quan tham mưu, giúp việc của Đảng ủy Quốc hội
   - Điều 19. Thủ tục xét tặng, đề nghị xét tặng danh hiệu thi đua, hình thức khen thưởng
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:43:26.408930657+00:00
   - Điều 21. Thời hạn gửi hồ sơ xét tặng danh hiệu thi đua cấp Nhà nước
   - Điều 22. Trao tặng danh hiệu thi đua, hình thức khen thưởng
   - Điều 23. Quản lý hồ sơ, tài liệu liên quan đến công tác thi đua, khen thưởng
-- **Chương V. HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG,**
+- **Chương V. HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG, HỘI ĐỒNG SÁNG KIẾN**
   - Điều 24. Tổ chức, nhiệm vụ, quyền hạn của Hội đồng Thi đua - Khen thưởng
   - Điều 25. Hội đồng sáng kiến
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH**
@@ -113,9 +113,7 @@ _161/VBHN-VPQH · Chương I_
 
 Các danh hiệu thi đua, hình thức khen thưởng cấp Nhà nước thực hiện theo quy định của pháp luật về thi đua, khen thưởng.
 
-### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA
-
-VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
+### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
 
 ##### Điều 4. Phạm vi tổ chức thi đua
 
@@ -253,9 +251,7 @@ Danh hiệu “Tập thể lao động tiên tiến” để tặng hằng năm 
 
 4. Nội bộ đoàn kết, chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.
 
-### Chương III. HÌNH THỨC, ĐỐI TƯỢNG
-
-VÀ TIÊU CHUẨN KHEN THƯỞNG
+### Chương III. HÌNH THỨC, ĐỐI TƯỢNG VÀ TIÊU CHUẨN KHEN THƯỞNG
 
 ##### Điều 14. Các hình thức khen thưởng của Ủy ban Thường vụ Quốc hội
 
@@ -299,11 +295,7 @@ d) Có 02 năm liên tục được công nhận hoàn thành xuất sắc nhi�
 
 4. Trường hợp khác do Ủy ban Thường vụ Quốc hội quyết định.
 
-### Chương IV. THẨM QUYỀN ĐỀ NGHỊ TẶNG,
-
-HỒ SƠ, THỦ TỤC XÉT TẶNG, QUYẾT ĐỊNH TẶNG
-
-DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG
+### Chương IV. THẨM QUYỀN ĐỀ NGHỊ TẶNG, HỒ SƠ, THỦ TỤC XÉT TẶNG, QUYẾT ĐỊNH TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG
 
 ##### Điều 17. Thẩm quyền của Ủy ban Thường vụ Quốc hội
 
@@ -439,9 +431,7 @@ _161/VBHN-VPQH · Chương IV_
 
 2. Thường trực Hội đồng Dân tộc, Thường trực Ủy ban của Quốc hội, Văn phòng Quốc hội, Đoàn đại biểu Quốc hội; các cơ quan tham mưu, giúp việc của Đảng ủy Quốc hội, các Vụ chuyên môn trực thuộc Hội đồng Dân tộc, Ủy ban của Quốc hội có trách nhiệm quản lý, lưu trữ hồ sơ, tài liệu liên quan đến công tác thi đua, khen thưởng của cơ quan mình theo quy định của pháp luật về thi đua, khen thưởng.
 
-### Chương V. HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG,
-
-HỘI ĐỒNG SÁNG KIẾN
+### Chương V. HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG, HỘI ĐỒNG SÁNG KIẾN
 
 ##### Điều 24. Tổ chức, nhiệm vụ, quyền hạn của Hội đồng Thi đua - Khen thưởng
 

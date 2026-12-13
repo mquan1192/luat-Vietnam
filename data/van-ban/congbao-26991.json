@@ -171,10 +171,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN",
-      "noi_dung": [
-        "TRONG BẢO ĐẢM AN TOÀN THỰC PHẨM"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG BẢO ĐẢM AN TOÀN THỰC PHẨM"
     },
     {
       "kind": "dieu",
@@ -360,19 +357,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM",
-      "noi_dung": [
-        "TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM"
-      ]
+      "tieu_de": "ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -437,11 +428,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM TƯƠI SỐNG"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM TƯƠI SỐNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -474,12 +462,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CHẾ BIẾN THỰC PHẨM, KINH DOANH THỰC PHẨM",
-        "ĐÃ QUA CHẾ BIẾN"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ, CHẾ BIẾN THỰC PHẨM, KINH DOANH THỰC PHẨM ĐÃ QUA CHẾ BIẾN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -521,11 +505,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KINH DOANH DỊCH VỤ ĂN UỐNG"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH DỊCH VỤ ĂN UỐNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -568,11 +549,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRONG KINH DOANH THỨC ĂN ĐƯỜNG PHỐ"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH THỨC ĂN ĐƯỜNG PHỐ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -611,10 +589,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM",
-      "noi_dung": [
-        "TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM"
-      ]
+      "tieu_de": "CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM"
     },
     {
       "kind": "dieu",
@@ -673,11 +648,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "ĐỐI VỚI THỰC PHẨM NHẬP KHẨU"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM NHẬP KHẨU",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -722,11 +694,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "ĐỐI VỚI THỰC PHẨM XUẤT KHẨU"
-      ]
+      "tieu_de": "ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM XUẤT KHẨU",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -784,11 +753,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ",
-      "noi_dung": [
-        "ĐỐI VỚI AN TOÀN THỰC PHẨM, PHÒNG NGỪA, NGĂN CHẶN",
-        "VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM"
-      ]
+      "tieu_de": "KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ ĐỐI VỚI AN TOÀN THỰC PHẨM, PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM"
     },
     {
       "kind": "muc",
@@ -896,11 +861,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "PHÒNG NGỪA, NGĂN CHẶN",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM"
-      ]
+      "tieu_de": "PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -944,11 +906,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "ĐỐI VỚI THỰC PHẨM KHÔNG BẢO ĐẢM AN TOÀN"
-      ]
+      "tieu_de": "TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ ĐỐI VỚI THỰC PHẨM KHÔNG BẢO ĐẢM AN TOÀN",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1000,10 +959,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG",
-      "noi_dung": [
-        "VỀ AN TOÀN THỰC PHẨM"
-      ]
+      "tieu_de": "THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ AN TOÀN THỰC PHẨM"
     },
     {
       "kind": "dieu",
@@ -1078,11 +1034,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC",
-      "vi_tri": "Chương X",
-      "noi_dung": [
-        "VỀ AN TOÀN THỰC PHẨM"
-      ]
+      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THỰC PHẨM",
+      "vi_tri": "Chương X"
     },
     {
       "kind": "dieu",

@@ -243,10 +243,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA",
-      "noi_dung": [
-        "VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
-      ]
+      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
     },
     {
       "kind": "dieu",
@@ -1280,20 +1277,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG;",
-      "noi_dung": [
-        "THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA",
-        "VÀ HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG; THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA VÀ HÌNH THỨC KHEN THƯỞNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG, TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

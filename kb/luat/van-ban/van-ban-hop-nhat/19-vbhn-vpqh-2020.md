@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:58:06.677984273+00:00
   - Điều 8. Thẩm quyền quản lý nhà nước trong lĩnh vực giá
   - Điều 9. Thanh tra chuyên ngành về giá
   - Điều 10. Hành vi bị cấm trong lĩnh vực giá
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT,**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ**
   - Điều 11. Quyền của tổ chức, cá nhân sản xuất, kinh doanh
   - Điều 12. Nghĩa vụ của tổ chức, cá nhân sản xuất, kinh doanh
   - Điều 13. Quyền của người tiêu dùng
@@ -307,9 +307,7 @@ b) Cung cấp không chính xác, không trung thực, không đầy đủ, khô
 
 c) Mua chuộc, hối lộ, thông đồng với thẩm định viên về giá, doanh nghiệp thẩm định giá để làm sai lệch kết quả thẩm định giá.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT,
-
-KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
+### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
 
 ##### Điều 11. Quyền của tổ chức, cá nhân sản xuất, kinh doanh
 

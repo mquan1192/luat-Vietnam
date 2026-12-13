@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T05:50:22.594237621+00:00
   - Điều 24. Xóa đăng ký thường trú
   - Điều 25. Tách hộ
   - Điều 26. Điều chỉnh thông tin về cư trú trong Cơ sở dữ liệu về cư trú
-- **Chương V. ĐĂNG KÝ TẠM TRÚ, THÔNG BÁO LƯU TRÚ,**
+- **Chương V. ĐĂNG KÝ TẠM TRÚ, THÔNG BÁO LƯU TRÚ, KHAI BÁO TẠM VẮNG**
   - Điều 27. Điều kiện đăng ký tạm trú
   - Điều 28. Hồ sơ, thủ tục đăng ký tạm trú, gia hạn tạm trú
   - Điều 29. Xóa đăng ký tạm trú
@@ -561,9 +561,7 @@ Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ
 
 c) Đối với trường hợp quy định tại điểm c khoản 1 Điều này, cơ quan đăng ký cư trú có trách nhiệm điều chỉnh, cập nhật việc thay đổi thông tin trong Cơ sở dữ liệu về cư trú.
 
-### Chương V. ĐĂNG KÝ TẠM TRÚ, THÔNG BÁO LƯU TRÚ,
-
-KHAI BÁO TẠM VẮNG
+### Chương V. ĐĂNG KÝ TẠM TRÚ, THÔNG BÁO LƯU TRÚ, KHAI BÁO TẠM VẮNG
 
 ##### Điều 27. Điều kiện đăng ký tạm trú
 

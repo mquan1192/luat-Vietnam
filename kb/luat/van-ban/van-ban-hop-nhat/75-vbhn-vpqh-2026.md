@@ -54,7 +54,7 @@ fetched_at: 2026-12-13T05:40:00.203295785+00:00
   - Điều 19. Quy hoạch đường sắt
   - Điều 20. Đầu tư xây dựng công trình đường sắt
   - Điều 21. Đầu tư xây dựng công trình hạ tầng kỹ thuật sử dụng chung với đường sắt
-- **Mục 2. ĐẦU TƯ XÂY DỰNG TUYẾN ĐƯỜNG SẮT QUỐC GIA,**
+- **Mục 2. ĐẦU TƯ XÂY DỰNG TUYẾN ĐƯỜNG SẮT QUỐC GIA, TUYẾN ĐƯỜNG SẮT ĐỊA PHƯƠNG**
   - Điều 22. Điều chỉnh quy hoạch
   - Điều 23. Phân chia dự án đường sắt
   - Điều 24. Đầu tư dự án đường sắt bằng nguồn vốn ngoài nhà nước
@@ -511,9 +511,7 @@ c) Tuân thủ quy định của Luật này, quy định của pháp luật v�
 
 4. Tổ chức được giao quản lý, sử dụng tài sản kết cấu hạ tầng đường sắt khai thác, cho thuê hạ tầng kỹ thuật sử dụng chung theo quy định của pháp luật.
 
-#### Mục 2. ĐẦU TƯ XÂY DỰNG TUYẾN ĐƯỜNG SẮT QUỐC GIA,
-
-TUYẾN ĐƯỜNG SẮT ĐỊA PHƯƠNG
+#### Mục 2. ĐẦU TƯ XÂY DỰNG TUYẾN ĐƯỜNG SẮT QUỐC GIA, TUYẾN ĐƯỜNG SẮT ĐỊA PHƯƠNG
 
 ##### Điều 22. Điều chỉnh quy hoạch
 

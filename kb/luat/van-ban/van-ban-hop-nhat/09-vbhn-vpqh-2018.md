@@ -112,7 +112,7 @@ fetched_at: 2026-12-13T06:03:10.570152155+00:00
   - Điều 66. Nhân lực cho phát triển thể dục, thể thao
   - Điều 67. Quỹ hỗ trợ phát triển tài năng thể thao
   - Điều 67a. Đặt cược thể thao
-- **Chương VI. ỦY BAN Ô-LIM-PÍCH VIỆT NAM**
+- **Chương VI. ỦY BAN Ô-LIM-PÍCH VIỆT NAM VÀ TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VỀ THỂ THAO**
 - **Mục 1. ỦY BAN Ô-LIM-PÍCH VIỆT NAM**
   - Điều 68. Ủy ban Ô-lim-pích Việt Nam
   - Điều 69. Nhiệm vụ, quyền hạn của Ủy ban Ô-lim-pích Việt Nam
@@ -1127,9 +1127,7 @@ d) Đồng tiền sử dụng để đặt cược thể thao, trả thưởng t
 
 3. Chính phủ quyết định Danh mục các hoạt động thể thao được phép kinh doanh đặt cược thể thao, quy định chi tiết về kinh doanh đặt cược thể thao.
 
-### Chương VI. ỦY BAN Ô-LIM-PÍCH VIỆT NAM
-
-VÀ TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VỀ THỂ THAO
+### Chương VI. ỦY BAN Ô-LIM-PÍCH VIỆT NAM VÀ TỔ CHỨC XÃ HỘI - NGHỀ NGHIỆP VỀ THỂ THAO
 
 #### Mục 1. ỦY BAN Ô-LIM-PÍCH VIỆT NAM
 

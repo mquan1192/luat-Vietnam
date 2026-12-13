@@ -37,15 +37,15 @@ fetched_at: 2026-12-13T05:42:07.240576561+00:00
   - Điều 4. Nguyên tắc tổ chức và hoạt động của Cảnh sát phòng, chống tội phạm về môi trường
   - Điều 5. Xây dựng Cảnh sát phòng, chống tội phạm về môi trường
   - Điều 6. Các hành vi bị nghiêm cấm
-- **Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC**
+- **Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC CỦA CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG**
   - Điều 7. Nhiệm vụ, quyền hạn của Cảnh sát phòng, chống tội phạm về môi trường
   - Điều 8. Lực lượng Cảnh sát phòng, chống tội phạm về môi trường
-- **Chương III. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH**
+- **Chương III. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG**
   - Điều 9. Trang bị của Cảnh sát phòng, chống tội phạm về môi trường
   - Điều 10. Chế độ, chính sách đối với cán bộ, chiến sĩ Cảnh sát phòng, chống tội phạm về môi trường
   - Điều 11. Chế độ, chính sách đối với cơ quan, tổ chức, cá nhân
   - Điều 12. Kinh phí hoạt động của Cảnh sát phòng, chống tội phạm về môi trường
-- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG**
   - Điều 13. Trách nhiệm của Bộ Công an
   - Điều 14. Trách nhiệm của Bộ Nông nghiệp và Môi trường
   - Điều 15. Trách nhiệm của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
@@ -142,9 +142,7 @@ c) Mua chuộc, hối lộ hoặc có hành vi xúi giục, lôi kéo, ép buộ
 
 d) Trả thù, đe dọa trả thù, cản trở người làm chứng, người tố giác, người tố cáo hoặc người thân thích của họ trong việc tố giác, tố cáo, khai báo và xử lý tội phạm, vi phạm hành chính về môi trường, tài nguyên, an toàn thực phẩm.
 
-### Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC
-
-CỦA CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
+### Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC CỦA CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
 
 ##### Điều 7. Nhiệm vụ, quyền hạn của Cảnh sát phòng, chống tội phạm về môi trường
 
@@ -194,9 +192,7 @@ a) Sĩ quan, hạ sĩ quan, chiến sĩ của các đơn vị Công an nhân dâ
 
 b) Sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân được giao trực tiếp phụ trách, chỉ huy, thực hiện nhiệm vụ phòng, chống tội phạm về môi trường ở công an cấp xã, đồn công an.
 
-### Chương III. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH
-
-ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
+### Chương III. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
 
 ##### Điều 9. Trang bị của Cảnh sát phòng, chống tội phạm về môi trường
 
@@ -224,9 +220,7 @@ _16/VBHN-VPQH · Chương III_
 
 Kinh phí hoạt động của Cảnh sát phòng, chống tội phạm về môi trường do ngân sách nhà nước bảo đảm.
 
-### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
+### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI CẢNH SÁT PHÒNG, CHỐNG TỘI PHẠM VỀ MÔI TRƯỜNG
 
 ##### Điều 13. Trách nhiệm của Bộ Công an
 

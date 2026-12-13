@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:57:46.948177458+00:00
   - Điều 12
   - Điều 13
   - Điều 14
-- **Chương II. CHẾ ĐỘ PHÁP LÝ VỀ**
+- **Chương II. CHẾ ĐỘ PHÁP LÝ VỀ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI**
   - Điều 15
   - Điều 16
   - Điều 17
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:57:46.948177458+00:00
   - Điều 22
   - Điều 23
   - Điều 24
-- **Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ**
+- **Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI**
   - Điều 25
   - Điều 26
   - Điều 27
@@ -250,9 +250,7 @@ Các hành vi bị nghiêm cấm:
 
 6. Các hành vi khác vi phạm pháp luật về biên giới quốc gia.
 
-### Chương II. CHẾ ĐỘ PHÁP LÝ VỀ
-
-BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
+### Chương II. CHẾ ĐỘ PHÁP LÝ VỀ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
 
 ##### Điều 15
 
@@ -328,9 +326,7 @@ _26/VBHN-VPQH · Chương II_
 
 2. Quy chế khu vực biên giới do Chính phủ quy định.
 
-### Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ
-
-BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
+### Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
 
 ##### Điều 25
 

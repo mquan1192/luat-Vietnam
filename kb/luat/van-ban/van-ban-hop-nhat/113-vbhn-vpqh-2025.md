@@ -44,14 +44,14 @@ fetched_at: 2026-12-13T05:45:08.760321315+00:00
   - Điều 7. Nghĩa vụ đăng ký kinh doanh của thương nhân
   - Điều 8. Cơ quan quản lý nhà nước về hoạt động thương mại
   - Điều 9. Hiệp hội thương mại
-- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG**
+- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI**
   - Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
   - Điều 11. Nguyên tắc tự do, tự nguyện thỏa thuận trong hoạt động thương mại
   - Điều 12. Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên
   - Điều 13. Nguyên tắc áp dụng tập quán trong hoạt động thương mại
   - Điều 14. Nguyên tắc bảo vệ lợi ích chính đáng của người tiêu dùng
   - Điều 15. Nguyên tắc thừa nhận giá trị pháp lý của thông điệp dữ liệu trong hoạt động thương mại
-- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI**
+- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM**
   - Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
   - Điều 17. Quyền của Văn phòng đại diện
   - Điều 18. Nghĩa vụ của Văn phòng đại diện
@@ -61,7 +61,7 @@ fetched_at: 2026-12-13T05:45:08.760321315+00:00
   - Điều 22. Thẩm quyền cho phép thương nhân nước ngoài hoạt động thương mại tại Việt Nam
   - Điều 23. Chấm dứt hoạt động tại Việt Nam của thương nhân nước ngoài
 - **Chương II. MUA BÁN HÀNG HÓA**
-- **Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG**
+- **Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG MUA BÁN HÀNG HÓA**
   - Điều 24. Hình thức hợp đồng mua bán hàng hóa
   - Điều 25. Hàng hóa cấm kinh doanh, hàng hóa hạn chế kinh doanh, hàng hóa kinh doanh có điều kiện
   - Điều 26. Áp dụng biện pháp khẩn cấp đối với hàng hóa lưu thông trong nước
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:45:08.760321315+00:00
   - Điều 31. (được bãi bỏ)
   - Điều 32. Nhãn hàng hóa lưu thông trong nước và hàng hóa xuất khẩu, nhập khẩu
   - Điều 33. (được bãi bỏ)
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN TRONG HỢP ĐỒNG MUA BÁN HÀNG HÓA**
   - Điều 34. Giao hàng và chứng từ liên quan đến hàng hóa
   - Điều 35. Địa điểm giao hàng
   - Điều 36. Trách nhiệm khi giao hàng có liên quan đến người vận chuyển
@@ -115,12 +115,12 @@ fetched_at: 2026-12-13T05:45:08.760321315+00:00
   - Điều 72. Thực hiện biện pháp quản lý trong trường hợp khẩn cấp
   - Điều 73. Quyền hoạt động mua bán hàng hóa qua Sở Giao dịch hàng hóa ở nước ngoài
 - **Chương III. CUNG ỨNG DỊCH VỤ**
-- **Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI**
+- **Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG CUNG ỨNG DỊCH VỤ**
   - Điều 74. Hình thức hợp đồng dịch vụ
   - Điều 75. Quyền cung ứng và sử dụng dịch vụ của thương nhân
   - Điều 76. Dịch vụ cấm kinh doanh, dịch vụ hạn chế kinh doanh và dịch vụ kinh doanh có điều kiện
   - Điều 77. Áp dụng các biện pháp khẩn cấp đối với hoạt động cung ứng hoặc sử dụng dịch vụ
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN TRONG HỢP ĐỒNG DỊCH VỤ**
   - Điều 78. Nghĩa vụ của bên cung ứng dịch vụ
   - Điều 79. Nghĩa vụ của bên cung ứng dịch vụ theo kết quả công việc
   - Điều 80. Nghĩa vụ của bên cung ứng dịch vụ theo nỗ lực và khả năng cao nhất
@@ -160,11 +160,11 @@ fetched_at: 2026-12-13T05:45:08.760321315+00:00
 - **Mục 2. ĐẤU GIÁ HÀNG HÓA**
 - **Mục 3. ĐẤU THẦU HÀNG HÓA, DỊCH VỤ**
 - **Mục 4. DỊCH VỤ LOGISTICS**
-- **Mục 5. QUÁ CẢNH HÀNG HÓA QUA LÃNH THỔ VIỆT NAM**
+- **Mục 5. QUÁ CẢNH HÀNG HÓA QUA LÃNH THỔ VIỆT NAM VÀ DỊCH VỤ QUÁ CẢNH HÀNG HÓA**
 - **Mục 6. DỊCH VỤ GIÁM ĐỊNH**
 - **Mục 7. CHO THUÊ HÀNG HÓA**
 - **Mục 8. NHƯỢNG QUYỀN THƯƠNG MẠI**
-- **Chương VII. CHẾ TÀI TRONG THƯƠNG MẠI**
+- **Chương VII. CHẾ TÀI TRONG THƯƠNG MẠI VÀ GIẢI QUYẾT TRANH CHẤP TRONG THƯƠNG MẠI**
 - **Mục 1. CHẾ TÀI TRONG THƯƠNG MẠI**
 - **Mục 2. GIẢI QUYẾT TRANH CHẤP TRONG THƯƠNG MẠI**
 - **Chương VIII. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ THƯƠNG MẠI**
@@ -327,9 +327,7 @@ _113/VBHN-VPQH · Chương I > Mục 1_
 
 2. Hiệp hội thương mại được tổ chức và hoạt động theo quy định của pháp luật về hội.
 
-#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG
-
-HOẠT ĐỘNG THƯƠNG MẠI
+#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI
 
 ##### Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
 
@@ -371,9 +369,7 @@ _113/VBHN-VPQH · Chương I > Mục 2_
 
 Trong hoạt động thương mại, các thông điệp dữ liệu đáp ứng các điều kiện, tiêu chuẩn kỹ thuật theo quy định của pháp luật thì được thừa nhận có giá trị pháp lý tương đương văn bản.
 
-#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI
-
-HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
+#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
 
 ##### Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
 
@@ -489,9 +485,7 @@ e) Các trường hợp khác theo quy định của pháp luật.
 
 ### Chương II. MUA BÁN HÀNG HÓA
 
-#### Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG
-
-MUA BÁN HÀNG HÓA
+#### Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG MUA BÁN HÀNG HÓA
 
 ##### Điều 24. Hình thức hợp đồng mua bán hàng hóa
 
@@ -583,9 +577,7 @@ _113/VBHN-VPQH · Chương II > Mục 1_
 
 _113/VBHN-VPQH · Chương II > Mục 1_
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN
-
-TRONG HỢP ĐỒNG MUA BÁN HÀNG HÓA
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN TRONG HỢP ĐỒNG MUA BÁN HÀNG HÓA
 
 ##### Điều 34. Giao hàng và chứng từ liên quan đến hàng hóa
 
@@ -985,9 +977,7 @@ Thương nhân Việt Nam được quyền hoạt động mua bán hàng hóa qu
 
 ### Chương III. CUNG ỨNG DỊCH VỤ
 
-#### Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI
-
-HOẠT ĐỘNG CUNG ỨNG DỊCH VỤ
+#### Mục 1. CÁC QUY ĐỊNH CHUNG ĐỐI VỚI HOẠT ĐỘNG CUNG ỨNG DỊCH VỤ
 
 ##### Điều 74. Hình thức hợp đồng dịch vụ
 
@@ -1037,9 +1027,7 @@ _113/VBHN-VPQH · Chương III > Mục 1_
 
 Trong trường hợp cần thiết, để bảo vệ an ninh quốc gia và các lợi ích quốc gia khác phù hợp với pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, Thủ tướng Chính phủ quyết định áp dụng các biện pháp khẩn cấp đối với hoạt động cung ứng hoặc sử dụng dịch vụ, bao gồm việc tạm thời cấm cung ứng hoặc sử dụng đối với một hoặc một số loại dịch vụ hoặc các biện pháp khẩn cấp khác đối với một hoặc một số thị trường cụ thể trong một thời gian nhất định.
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN
-
-TRONG HỢP ĐỒNG DỊCH VỤ
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CÁC BÊN TRONG HỢP ĐỒNG DỊCH VỤ
 
 ##### Điều 78. Nghĩa vụ của bên cung ứng dịch vụ
 
@@ -2411,9 +2399,7 @@ Khi chưa thực hiện quyền định đoạt hàng hóa theo quy định tạ
 
 4. Bồi thường thiệt hại cho bên có hàng hóa bị cầm giữ nếu làm mất mát hoặc hư hỏng hàng hóa cầm giữ.
 
-#### Mục 5. QUÁ CẢNH HÀNG HÓA QUA LÃNH THỔ VIỆT NAM
-
-VÀ DỊCH VỤ QUÁ CẢNH HÀNG HÓA
+#### Mục 5. QUÁ CẢNH HÀNG HÓA QUA LÃNH THỔ VIỆT NAM VÀ DỊCH VỤ QUÁ CẢNH HÀNG HÓA
 
 Điều 241. Quá cảnh hàng hóa
 
@@ -2827,9 +2813,7 @@ Trừ trường hợp có thỏa thuận khác, thương nhân nhận quyền c�
 
 2. Chính phủ quy định chi tiết điều kiện kinh doanh theo phương thức nhượng quyền thương mại và trình tự, thủ tục đăng ký nhượng quyền thương mại.
 
-### Chương VII. CHẾ TÀI TRONG THƯƠNG MẠI
-
-VÀ GIẢI QUYẾT TRANH CHẤP TRONG THƯƠNG MẠI
+### Chương VII. CHẾ TÀI TRONG THƯƠNG MẠI VÀ GIẢI QUYẾT TRANH CHẤP TRONG THƯƠNG MẠI
 
 #### Mục 1. CHẾ TÀI TRONG THƯƠNG MẠI
 

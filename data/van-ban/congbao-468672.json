@@ -270,11 +270,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHIẾN LƯỢC QUỐC GIA VỀ PHÒNG, CHỐNG LÃNG PHÍ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ"
-      ]
+      "tieu_de": "CHIẾN LƯỢC QUỐC GIA VỀ PHÒNG, CHỐNG LÃNG PHÍ VÀ CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -356,11 +353,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN, GIÁM SÁT",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VỀ TIẾT KIỆM, CHỐNG LÃNG PHÍ"
-      ]
+      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN, GIÁM SÁT VỀ TIẾT KIỆM, CHỐNG LÃNG PHÍ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -416,10 +410,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH VÀ TIÊU DÙNG CỦA DOANH NGHIỆP, TỔ CHỨC,",
-      "noi_dung": [
-        "HỘ GIA ĐÌNH, CÁ NHÂN"
-      ]
+      "tieu_de": "TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH VÀ TIÊU DÙNG CỦA DOANH NGHIỆP, TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN"
     },
     {
       "kind": "dieu",
@@ -451,10 +442,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN,",
-      "noi_dung": [
-        "TỔ CHỨC, CÁ NHÂN TRONG TIẾT KIỆM, CHỐNG LÃNG PHÍ"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG TIẾT KIỆM, CHỐNG LÃNG PHÍ"
     },
     {
       "kind": "dieu",

@@ -169,6 +169,8 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
                 } else {
                     n.tieu_de = format!("{} {}", n.tieu_de, line);
                 }
+                // Tiêu đề in hoa có thể xuống nhiều dòng.
+                expect_title = n.tieu_de.chars().count() < 300;
                 continue;
             }
         }
@@ -270,7 +272,8 @@ mod tests {
             p("QUỐC HỘI"),
             p("Căn cứ Hiến pháp"),
             p("Chương I"),
-            p("NHỮNG QUY ĐỊNH CHUNG"),
+            p("NHỮNG QUY ĐỊNH"),
+            p("CHUNG"),
             p("Điều 1. Phạm vi điều chỉnh"),
             p("Luật này quy định..."),
             p("Điều 2. Sửa đổi Điều 6"),

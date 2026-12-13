@@ -96,17 +96,17 @@ fetched_at: 2026-12-13T05:39:49.202651685+00:00
   - Điều 56. Kiểm dịch động vật, sản phẩm động vật thủy sản xuất khẩu không dùng làm thực phẩm
   - Điều 57. Kiểm dịch động vật, sản phẩm động vật thủy sản xuất khẩu dùng làm thực phẩm
   - Điều 58. Kiểm dịch động vật, sản phẩm động vật thủy sản nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam; động vật thủy sản tham gia hội chợ, triển lãm, thi đấu thể thao, biểu diễn nghệ thuật; sản phẩm động vật thủy sản tham gia hội chợ, triển lãm; vận chuyển mẫu bệnh phẩm thủy sản
-- **Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN**
+- **Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT**
   - Điều 59. Trách nhiệm và quyền hạn của Cơ quan quản lý chuyên ngành thú y trung ương
   - Điều 60. Trách nhiệm và quyền hạn của cơ quan quản lý chuyên ngành thú y địa phương
   - Điều 61. Tạm ngừng xuất khẩu, nhập khẩu; cấm xuất khẩu, nhập khẩu động vật, sản phẩm động vật
   - Điều 62. Trách nhiệm và quyền hạn của kiểm dịch viên động vật
   - Điều 63. Quyền và nghĩa vụ của chủ hàng
-- **Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN**
+- **Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y**
 - **Mục 1. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN**
   - Điều 64. Yêu cầu đối với giết mổ động vật trên cạn để kinh doanh
   - Điều 65. Nội dung kiểm soát giết mổ động vật trên cạn
-- **Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN**
+- **Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT**
   - Điều 66. Yêu cầu vệ sinh thú y đối với sơ chế, chế biến động vật, sản phẩm động vật
   - Điều 67. Nội dung kiểm soát sơ chế, chế biến động vật, sản phẩm động vật
 - **Mục 3. KIỂM TRA VỆ SINH THÚ Y**
@@ -116,7 +116,7 @@ fetched_at: 2026-12-13T05:39:49.202651685+00:00
   - Điều 71. Yêu cầu vệ sinh thú y đối với chợ kinh doanh, cơ sở thu gom động vật
   - Điều 72. Yêu cầu vệ sinh thú y đối với cơ sở kinh doanh sản phẩm động vật
   - Điều 73. Yêu cầu vệ sinh thú y đối với cơ sở xét nghiệm, chẩn đoán, phẫu thuật động vật
-- **Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN;**
+- **Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y**
   - Điều 74. Trách nhiệm của Bộ trưởng Bộ Nông nghiệp và Môi trường
   - Điều 75. Trách nhiệm của cơ quan quản lý chuyên ngành thú y
   - Điều 76. Trách nhiệm của Ủy ban nhân dân các cấp
@@ -1508,9 +1508,7 @@ _80/VBHN-VPQH · Chương III > Mục 2_
 
 Kiểm dịch động vật, sản phẩm động vật thủy sản nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam; động vật thủy sản tham gia hội chợ, triển lãm, thi đấu thể thao, biểu diễn nghệ thuật; sản phẩm động vật thủy sản tham gia hội chợ, triển lãm; vận chuyển mẫu bệnh phẩm thủy sản được thực hiện theo quy định tại các điều 44, 46, 47, 49, 50, 51 và 52 của Luật này.
 
-#### Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN
-
-VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
+#### Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
 
 ##### Điều 59. Trách nhiệm và quyền hạn của Cơ quan quản lý chuyên ngành thú y trung ương
 
@@ -1604,9 +1602,7 @@ h) Trả kinh phí xử lý, bồi thường thiệt hại do hành vi vi phạm
 
 i) Nộp phí, lệ phí, chi phí kiểm dịch động vật, sản phẩm động vật theo quy định của pháp luật.
 
-### Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN
-
-ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
+### Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
 
 #### Mục 1. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN
 
@@ -1638,9 +1634,7 @@ _80/VBHN-VPQH · Chương IV > Mục 1_
 
 6. Đóng dấu hoặc đánh dấu kiểm soát giết mổ trên thân thịt hoặc dán tem vệ sinh thú y; cấp Giấy chứng nhận kiểm dịch sản phẩm động vật vận chuyển ra khỏi địa bàn cấp tỉnh.
 
-#### Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN
-
-ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
+#### Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
 
 ##### Điều 66. Yêu cầu vệ sinh thú y đối với sơ chế, chế biến động vật, sản phẩm động vật
 
@@ -1832,11 +1826,7 @@ b) (được bãi bỏ)
 
 c) Có biện pháp thu gom, xử lý nước thải, chất thải bảo đảm an toàn dịch bệnh và theo quy định của pháp luật về bảo vệ môi trường.
 
-#### Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN;
-
-SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT;
-
-KIỂM TRA VỆ SINH THÚ Y
+#### Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
 
 ##### Điều 74. Trách nhiệm của Bộ trưởng Bộ Nông nghiệp và Môi trường
 

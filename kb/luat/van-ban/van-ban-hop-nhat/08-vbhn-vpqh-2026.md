@@ -108,9 +108,7 @@ d) Có cam kết hỗ trợ Thành phố về phần mềm, phần cứng, đào
 
 ### Chương II. (được bãi bỏ)
 
-### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ
-
-PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
+### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
 
 Điều 9. Về quản lý đầu tư
 

@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:38:42.824136905+00:00
   - Điều 19. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận tham gia phòng ngừa mua bán người
   - Điều 20. Trách nhiệm của Hội Liên hiệp Phụ nữ Việt Nam tham gia phòng ngừa mua bán người
   - Điều 21. Trách nhiệm của Đoàn Thanh niên Cộng sản Hồ Chí Minh tham gia phòng ngừa mua bán người
-- **Chương III. PHÁT HIỆN, XỬ LÝ HÀNH VI VI PHẠM PHÁP LUẬT**
+- **Chương III. PHÁT HIỆN, XỬ LÝ HÀNH VI VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG MUA BÁN NGƯỜI**
   - Điều 22. Tố cáo, tố giác, báo tin, kiến nghị khởi tố về hành vi vi phạm
   - Điều 23. Phát hiện hành vi vi phạm thông qua hoạt động kiểm tra, thanh tra
   - Điều 24. Phát hiện, ngăn chặn, xử lý hành vi vi phạm thông qua hoạt động nghiệp vụ phòng, chống tội phạm
@@ -66,14 +66,14 @@ fetched_at: 2026-12-13T05:38:42.824136905+00:00
   - Điều 29. Giải cứu, tiếp nhận, xác minh nạn nhân đang ở nước ngoài
   - Điều 30. Tiếp nhận, xác minh nạn nhân từ nước ngoài trở về
   - Điều 31. Tiếp nhận, xác minh, giải cứu và trao trả người nước ngoài bị mua bán tại Việt Nam
-- **Mục 2. CĂN CỨ ĐỂ XÁC ĐỊNH NẠN NHÂN;**
+- **Mục 2. CĂN CỨ ĐỂ XÁC ĐỊNH NẠN NHÂN; GIẤY TỜ, TÀI LIỆU XÁC NHẬN NẠN NHÂN**
   - Điều 32. Căn cứ để xác định nạn nhân
   - Điều 33. Giấy tờ, tài liệu xác nhận nạn nhân và thẩm quyền cấp giấy tờ, tài liệu xác nhận nạn nhân
-- **Mục 3. BẢO VỆ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH**
+- **Mục 3. BẢO VỆ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH XÁC ĐỊNH LÀ NẠN NHÂN VÀ NGƯỜI THÂN THÍCH CỦA HỌ**
   - Điều 34. Điều kiện và đối tượng được bảo vệ
   - Điều 35. Biện pháp bảo vệ và thẩm quyền áp dụng
   - Điều 36. Bảo vệ bí mật thông tin về nạn nhân, người đang trong quá trình xác định là nạn nhân và người dưới 18 tuổi đi cùng
-- **Chương V. HỖ TRỢ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH**
+- **Chương V. HỖ TRỢ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH XÁC ĐỊNH LÀ NẠN NHÂN**
   - Điều 37. Đối tượng và chế độ hỗ trợ
   - Điều 38. Hỗ trợ nhu cầu thiết yếu
   - Điều 39. Hỗ trợ y tế
@@ -465,9 +465,7 @@ _110/VBHN-VPQH · Chương II_
 
 3. Thực hiện trách nhiệm quy định tại Điều 19 của Luật này trong phạm vi chức năng, nhiệm vụ của mình.
 
-### Chương III. PHÁT HIỆN, XỬ LÝ HÀNH VI VI PHẠM PHÁP LUẬT
-
-VỀ PHÒNG, CHỐNG MUA BÁN NGƯỜI
+### Chương III. PHÁT HIỆN, XỬ LÝ HÀNH VI VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG MUA BÁN NGƯỜI
 
 ##### Điều 22. Tố cáo, tố giác, báo tin, kiến nghị khởi tố về hành vi vi phạm
 
@@ -617,9 +615,7 @@ Khi có đủ căn cứ xác định người được giải cứu, người t�
 
 7. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. CĂN CỨ ĐỂ XÁC ĐỊNH NẠN NHÂN;
-
-GIẤY TỜ, TÀI LIỆU XÁC NHẬN NẠN NHÂN
+#### Mục 2. CĂN CỨ ĐỂ XÁC ĐỊNH NẠN NHÂN; GIẤY TỜ, TÀI LIỆU XÁC NHẬN NẠN NHÂN
 
 ##### Điều 32. Căn cứ để xác định nạn nhân
 
@@ -679,9 +675,7 @@ d) Cơ quan đại diện Việt Nam ở nước ngoài quy định tại khoả
 
 3. Trường hợp đã cấp giấy xác nhận quy định tại điểm a khoản 1 Điều này nhưng sau đó cơ quan có thẩm quyền quy định tại khoản 2 Điều này chứng minh được việc cấp giấy xác nhận chưa đúng thì có trách nhiệm hủy và cấp lại giấy xác nhận.
 
-#### Mục 3. BẢO VỆ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH
-
-XÁC ĐỊNH LÀ NẠN NHÂN VÀ NGƯỜI THÂN THÍCH CỦA HỌ
+#### Mục 3. BẢO VỆ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH XÁC ĐỊNH LÀ NẠN NHÂN VÀ NGƯỜI THÂN THÍCH CỦA HỌ
 
 ##### Điều 34. Điều kiện và đối tượng được bảo vệ
 
@@ -725,9 +719,7 @@ _110/VBHN-VPQH · Chương IV > Mục 3_
 
 2. Tòa án xem xét, quyết định việc xét xử kín đối với vụ án mua bán người theo yêu cầu của nạn nhân hoặc người đại diện hợp pháp của nạn nhân theo quy định của pháp luật.
 
-### Chương V. HỖ TRỢ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH
-
-XÁC ĐỊNH LÀ NẠN NHÂN
+### Chương V. HỖ TRỢ NẠN NHÂN, NGƯỜI ĐANG TRONG QUÁ TRÌNH XÁC ĐỊNH LÀ NẠN NHÂN
 
 ##### Điều 37. Đối tượng và chế độ hỗ trợ
 

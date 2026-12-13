@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T05:44:39.722154827+00:00
   - Điều 6. Ủy ban nhân dân Thành phố, Chủ tịch Ủy ban nhân dân Thành phố
   - Điều 7. (được bãi bỏ)
   - Điều 8. (được bãi bỏ)
-- **Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ**
+- **Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG**
   - Điều 9. Về quản lý đầu tư
   - Điều 10. Về quản lý tài chính, ngân sách nhà nước
   - Điều 11. Về quản lý quy hoạch, đô thị, tài nguyên, môi trường
@@ -202,9 +202,7 @@ _127/VBHN-VPQH · Chương II_
 
 _127/VBHN-VPQH · Chương II_
 
-### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ
-
-PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
+### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
 
 ##### Điều 9. Về quản lý đầu tư
 

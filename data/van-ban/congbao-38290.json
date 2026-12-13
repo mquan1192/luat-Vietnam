@@ -787,11 +787,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "NGƯỜI LAO ĐỘNG BÀN VÀ QUYẾT ĐỊNH"
-      ]
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG BÀN VÀ QUYẾT ĐỊNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -865,11 +862,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN"
-      ]
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG THAM GIA Ý KIẾN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -919,10 +913,9 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC,",
+      "tieu_de": "CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NGƯỜI LAO ĐỘNG KIỂM TRA, GIÁM SÁT",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "NGƯỜI LAO ĐỘNG KIỂM TRA, GIÁM SÁT",
         "Tiểu mục 1",
         "NỘI DUNG, HÌNH THỨC KIỂM TRA, GIÁM SÁT"
       ]
@@ -1320,11 +1313,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CÓ THUÊ MƯỚN, SỬ DỤNG LAO ĐỘNG THEO HỢP ĐỒNG LAO ĐỘNG THUỘC KHU VỰC NGOÀI NHÀ NƯỚC"
-      ]
+      "tieu_de": "THỰC HIỆN DÂN CHỦ Ở DOANH NGHIỆP, TỔ CHỨC KHÁC CÓ THUÊ MƯỚN, SỬ DỤNG LAO ĐỘNG THEO HỢP ĐỒNG LAO ĐỘNG THUỘC KHU VỰC NGOÀI NHÀ NƯỚC",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1340,10 +1330,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TỔ CHỨC THỰC HIỆN PHÁP LUẬT",
-      "noi_dung": [
-        "VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ"
-      ]
+      "tieu_de": "TỔ CHỨC THỰC HIỆN PHÁP LUẬT VỀ THỰC HIỆN DÂN CHỦ Ở CƠ SỞ"
     },
     {
       "kind": "dieu",

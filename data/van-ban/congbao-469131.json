@@ -205,11 +205,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUY HOẠCH CÔNG NGHIỆP AN NINH"
-      ]
+      "tieu_de": "QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG, QUY HOẠCH CÔNG NGHIỆP AN NINH",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -268,11 +265,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUỐC PHÒNG, AN NINH"
-      ]
+      "tieu_de": "QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT QUỐC PHÒNG, AN NINH",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1084,11 +1078,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐỘNG VIÊN CÔNG NGHIỆP"
-      ]
+      "tieu_de": "NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO ĐỘNG VIÊN CÔNG NGHIỆP",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1135,19 +1126,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG,",
-      "noi_dung": [
-        "AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP"
-      ]
+      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN"
-      ]
+      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1222,11 +1207,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN"
-      ]
+      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1291,12 +1273,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
-        "PHỤC VỤ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH"
-      ]
+      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO PHỤC VỤ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1344,10 +1322,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ",
-      "noi_dung": [
-        "VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH"
-      ]
+      "tieu_de": "HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH"
     },
     {
       "kind": "dieu",
@@ -1477,10 +1452,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP",
-      "noi_dung": [
-        "QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",

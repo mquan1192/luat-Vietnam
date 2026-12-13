@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:55:27.369632480+00:00
   - Điều 26. Thủ tục đầu tư theo hình thức góp vốn, mua cổ phần, mua phần vốn góp
   - Điều 27. Đầu tư theo hình thức hợp đồng BCC
   - Điều 28. Nội dung hợp đồng BCC
-- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ**
+- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
   - Điều 30. Thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 31. Thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
@@ -698,9 +698,7 @@ g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tra
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
 
-#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ
-
-VÀ LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
 

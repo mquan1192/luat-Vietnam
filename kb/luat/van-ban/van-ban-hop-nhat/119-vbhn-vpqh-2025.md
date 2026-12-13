@@ -162,7 +162,7 @@ fetched_at: 2026-12-13T05:44:56.767016302+00:00
   - Điều 116. Người tham gia thủ tục phá sản là người nước ngoài
   - Điều 117. Ủy thác tư pháp của Tòa án nhân dân Việt Nam đối với cơ quan có thẩm quyền của nước ngoài
   - Điều 118. Thủ tục công nhận và cho thi hành quyết định giải quyết phá sản của Tòa án nước ngoài
-- **Chương XII. THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ**
+- **Chương XII. THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ DOANH NGHIỆP, HỢP TÁC XÃ PHÁ SẢN**
   - Điều 119. Thẩm quyền thi hành quyết định tuyên bố phá sản
   - Điều 120. Thủ tục thi hành quyết định tuyên bố phá sản
   - Điều 121. Yêu cầu Quản tài viên, doanh nghiệp quản lý, thanh lý tài sản tổ chức thực hiện thanh lý tài sản
@@ -2001,9 +2001,7 @@ _119/VBHN-VPQH · Chương XI_
 
 Việc công nhận và cho thi hành quyết định giải quyết phá sản của Tòa án nước ngoài được thực hiện theo quy định của hiệp định tương trợ tư pháp mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định khác của pháp luật về tương trợ tư pháp.
 
-### Chương XII. THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ
-
-DOANH NGHIỆP, HỢP TÁC XÃ PHÁ SẢN
+### Chương XII. THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ DOANH NGHIỆP, HỢP TÁC XÃ PHÁ SẢN
 
 ##### Điều 119. Thẩm quyền thi hành quyết định tuyên bố phá sản
 

@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:43:51.551891479+00:00
   - Điều 21. Nhiệm vụ, quyền hạn của lực lượng thuộc Bộ Quốc phòng bảo vệ công trình quốc phòng và khu quân sự
   - Điều 22. Nhiệm vụ, quyền hạn của lực lượng thuộc Bộ Công an phối hợp tham gia bảo vệ công trình quốc phòng và khu quân sự
   - Điều 23. Nhiệm vụ, quyền hạn của lực lượng thuộc cơ quan, tổ chức được giao bảo vệ công trình quốc phòng
-- **Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN**
+- **Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ**
   - Điều 24. Quyền, nghĩa vụ của tổ chức, hộ gia đình, cá nhân trong quản lý, bảo vệ công trình quốc phòng và khu quân sự
   - Điều 25. Chế độ, chính sách đối với cơ quan, đơn vị, cá nhân trong hoạt động quản lý, bảo vệ công trình quốc phòng và khu quân sự
   - Điều 26. Chế độ, chính sách đối với địa phương, tổ chức, hộ gia đình, cá nhân bị tác động bởi hoạt động quản lý, bảo vệ công trình quốc phòng và khu quân sự
@@ -692,13 +692,7 @@ c) Sử dụng công cụ hỗ trợ, phương tiện kỹ thuật nghiệp vụ
 
 d) Ngăn chặn người, phương tiện ra, vào khu vực cấm, khu vực bảo vệ; tạm giữ đồ vật, phương tiện khi có căn cứ cho rằng người, đồ vật, phương tiện đó có nguy cơ gây nguy hại đến an toàn của công trình quốc phòng.
 
-### Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN
-
-VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG
-
-HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG
-
-VÀ KHU QUÂN SỰ
+### Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ
 
 ##### Điều 24. Quyền, nghĩa vụ của tổ chức, hộ gia đình, cá nhân trong quản lý, bảo vệ công trình quốc phòng và khu quân sự
 

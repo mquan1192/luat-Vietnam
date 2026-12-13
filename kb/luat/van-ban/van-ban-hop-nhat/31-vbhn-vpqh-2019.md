@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T06:00:01.348791026+00:00
   - Điều 8. Cơ quan quản lý nhà nước về bảo hiểm tiền gửi
   - Điều 9. Trách nhiệm quản lý nhà nước về bảo hiểm tiền gửi của Ngân hàng Nhà nước Việt Nam
   - Điều 10. Các hành vi bị cấm
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA NGƯỜI ĐƯỢC BẢO HIỂM TIỀN GỬI,**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA NGƯỜI ĐƯỢC BẢO HIỂM TIỀN GỬI, TỔ CHỨC THAM GIA BẢO HIỂM TIỀN GỬI, TỔ CHỨC BẢO HIỂM TIỀN GỬI**
   - Điều 11. Quyền và nghĩa vụ của người được bảo hiểm tiền gửi
   - Điều 12. Quyền và nghĩa vụ của tổ chức tham gia bảo hiểm tiền gửi
   - Điều 13. Quyền và nghĩa vụ của tổ chức bảo hiểm tiền gửi
@@ -204,11 +204,7 @@ _31/VBHN-VPQH · Chương I_
 
 5. Lợi dụng chức vụ, quyền hạn làm trái các quy định của pháp luật về bảo hiểm tiền gửi.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA NGƯỜI ĐƯỢC BẢO HIỂM TIỀN GỬI,
-
-TỔ CHỨC THAM GIA BẢO HIỂM TIỀN GỬI,
-
-TỔ CHỨC BẢO HIỂM TIỀN GỬI
+### Chương II. QUYỀN, NGHĨA VỤ CỦA NGƯỜI ĐƯỢC BẢO HIỂM TIỀN GỬI, TỔ CHỨC THAM GIA BẢO HIỂM TIỀN GỬI, TỔ CHỨC BẢO HIỂM TIỀN GỬI
 
 ##### Điều 11. Quyền và nghĩa vụ của người được bảo hiểm tiền gửi
 

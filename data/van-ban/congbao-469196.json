@@ -363,11 +363,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THIẾT LẬP MẠNG VIỄN THÔNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ CUNG CẤP DỊCH VỤ VIỄN THÔNG"
-      ]
+      "tieu_de": "THIẾT LẬP MẠNG VIỄN THÔNG VÀ CUNG CẤP DỊCH VỤ VIỄN THÔNG",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -506,11 +503,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "DỊCH VỤ TRUNG TÂM DỮ LIỆU, DỊCH VỤ ĐIỆN TOÁN ĐÁM MÂY"
-      ]
+      "tieu_de": "CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ DỊCH VỤ TRUNG TÂM DỮ LIỆU, DỊCH VỤ ĐIỆN TOÁN ĐÁM MÂY",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1003,10 +997,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,",
-      "noi_dung": [
-        "CHẤT LƯỢNG VÀ GIÁ DỊCH VỤ VIỄN THÔNG"
-      ]
+      "tieu_de": "QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ DỊCH VỤ VIỄN THÔNG"
     },
     {
       "kind": "dieu",

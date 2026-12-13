@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:39:03.194400231+00:00
   - Điều 14. Công bố thông tin cho thành viên hợp tác xã, liên hiệp hợp tác xã
   - Điều 15. Sổ đăng ký thành viên của hợp tác xã, liên hiệp hợp tác xã
   - Điều 16. Phân loại hợp tác xã
-- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ PHÁT TRIỂN**
+- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ PHÁT TRIỂN TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ**
   - Điều 17. Nguyên tắc thực hiện chính sách
   - Điều 18. Tiêu chí thụ hưởng chính sách
   - Điều 19. Nguồn vốn thực hiện chính sách
@@ -132,7 +132,7 @@ fetched_at: 2026-12-13T05:39:03.194400231+00:00
   - Điều 89. Xử lý các khoản lỗ, khoản nợ của hợp tác xã, liên hiệp hợp tác xã
   - Điều 90. Trả lại, thừa kế phần vốn góp
   - Điều 91. Chế độ kế toán
-- **Chương VII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN**
+- **Chương VII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ**
   - Điều 92. Chia hợp tác xã, liên hiệp hợp tác xã
   - Điều 93. Tách hợp tác xã, liên hiệp hợp tác xã
   - Điều 94. Hợp nhất hợp tác xã, liên hiệp hợp tác xã
@@ -153,10 +153,10 @@ fetched_at: 2026-12-13T05:39:03.194400231+00:00
   - Điều 107. Thành lập, hoạt động của tổ hợp tác
   - Điều 108. Chuyển đổi tổ hợp tác thành hợp tác xã
   - Điều 109. Chính sách hỗ trợ tổ hợp tác chuyển đổi thành hợp tác xã
-- **Chương X. TỔ CHỨC ĐẠI DIỆN CỦA TỔ HỢP TÁC, HỢP TÁC XÃ,**
+- **Chương X. TỔ CHỨC ĐẠI DIỆN CỦA TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ**
   - Điều 110. Tổ chức đại diện của tổ hợp tác, hợp tác xã, liên hiệp hợp tác xã
   - Điều 111. Hệ thống Liên minh hợp tác xã Việt Nam
-- **Chương XI. QUẢN LÝ NHÀ NƯỚC ĐỐI VỚI TỔ HỢP TÁC, HỢP TÁC XÃ,**
+- **Chương XI. QUẢN LÝ NHÀ NƯỚC ĐỐI VỚI TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ**
   - Điều 112. Nội dung chủ yếu về quản lý nhà nước
   - Điều 113. Trách nhiệm của các cơ quan quản lý nhà nước
 - **Chương XII. ĐIỀU KHOẢN THI HÀNH**
@@ -538,9 +538,7 @@ b) Tổng nguồn vốn.
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ PHÁT TRIỂN
-
-TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
+### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ PHÁT TRIỂN TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
 
 ##### Điều 17. Nguyên tắc thực hiện chính sách
 
@@ -2150,9 +2148,7 @@ _101/VBHN-VPQH · Chương VI_
 
 3. Bộ trưởng Bộ Tài chính quy định chế độ kế toán đối với hợp tác xã, liên hiệp hợp tác xã.
 
-### Chương VII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN
-
-HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
+### Chương VII. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
 
 ##### Điều 92. Chia hợp tác xã, liên hiệp hợp tác xã
 
@@ -2530,9 +2526,7 @@ _101/VBHN-VPQH · Chương IX_
 
 5. Miễn, giảm tiền sử dụng đất đối với hợp tác xã chuyển đổi từ tổ hợp tác theo quy định của pháp luật về đất đai.
 
-### Chương X. TỔ CHỨC ĐẠI DIỆN CỦA TỔ HỢP TÁC, HỢP TÁC XÃ,
-
-LIÊN HIỆP HỢP TÁC XÃ
+### Chương X. TỔ CHỨC ĐẠI DIỆN CỦA TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
 
 ##### Điều 110. Tổ chức đại diện của tổ hợp tác, hợp tác xã, liên hiệp hợp tác xã
 
@@ -2580,9 +2574,7 @@ c) Nhiệm vụ khác được Nhà nước giao.
 
 4. Nhà nước hỗ trợ, tạo điều kiện để hệ thống Liên minh hợp tác xã Việt Nam thực hiện các hoạt động được giao.
 
-### Chương XI. QUẢN LÝ NHÀ NƯỚC ĐỐI VỚI TỔ HỢP TÁC, HỢP TÁC XÃ,
-
-LIÊN HIỆP HỢP TÁC XÃ
+### Chương XI. QUẢN LÝ NHÀ NƯỚC ĐỐI VỚI TỔ HỢP TÁC, HỢP TÁC XÃ, LIÊN HIỆP HỢP TÁC XÃ
 
 ##### Điều 112. Nội dung chủ yếu về quản lý nhà nước
 

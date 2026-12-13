@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:43:32.410767731+00:00
   - Điều 13. Danh mục dự kiến các dự án quan trọng quốc gia và thứ tự ưu tiên thực hiện
   - Điều 14. Giải pháp, nguồn lực thực hiện quy hoạch
   - Điều 15. Tổ chức thực hiện quy hoạch
-- **Phụ lục. DANH MỤC DỰ KIẾN CÁC DỰ ÁN QUAN TRỌNG QUỐC GIA**
+- **Phụ lục. DANH MỤC DỰ KIẾN CÁC DỰ ÁN QUAN TRỌNG QUỐC GIA THỜI KỲ 2021 - 2030, TẦM NHÌN ĐẾN NĂM 2050**
 
 ## Toàn văn
 
@@ -631,9 +631,7 @@ Quy định về việc thi hành:
 | VĂN PHÒNG QUỐC HỘI Số: 151/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|
 
-### Phụ lục. DANH MỤC DỰ KIẾN CÁC DỰ ÁN QUAN TRỌNG QUỐC GIA
-
-THỜI KỲ 2021 - 2030, TẦM NHÌN ĐẾN NĂM 2050
+### Phụ lục. DANH MỤC DỰ KIẾN CÁC DỰ ÁN QUAN TRỌNG QUỐC GIA THỜI KỲ 2021 - 2030, TẦM NHÌN ĐẾN NĂM 2050
 
 (Kèm theo Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023
 

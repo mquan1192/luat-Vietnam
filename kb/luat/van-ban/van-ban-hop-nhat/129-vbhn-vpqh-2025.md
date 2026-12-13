@@ -40,13 +40,13 @@ fetched_at: 2026-12-13T05:44:32.246321191+00:00
   - Điều 3. Yêu cầu về tổ chức kỳ họp không thường lệ
   - Điều 4. Xử lý yêu cầu về tổ chức kỳ họp không thường lệ
   - Điều 5. Xem xét, quyết định nội dung tại kỳ họp không thường lệ
-- **Chương III. TỔ CHỨC KỲ HỌP QUỐC HỘI THEO HÌNH THỨC**
+- **Chương III. TỔ CHỨC KỲ HỌP QUỐC HỘI THEO HÌNH THỨC HỌP TRỰC TUYẾN HOẶC KẾT HỢP GIỮA HỌP TRỰC TIẾP VỚI HỌP TRỰC TUYẾN**
   - Điều 6. Các hình thức tổ chức kỳ họp Quốc hội
   - Điều 7. Đại biểu Quốc hội tham dự kỳ họp tại các điểm cầu họp trực tuyến
   - Điều 8. Người được mời tham dự, dự thính tại kỳ họp Quốc hội tổ chức theo hình thức họp trực tuyến
   - Điều 9. Trách nhiệm của Trưởng Đoàn đại biểu Quốc hội trong việc chuẩn bị tổ chức kỳ họp theo hình thức họp trực tuyến
   - Điều 10. Điều kiện bảo đảm cho kỳ họp tổ chức theo hình thức họp trực tuyến
-- **Chương IV. HỒ SƠ NHÂN SỰ, TRÁCH NHIỆM TỔNG HỢP Ý KIẾN**
+- **Chương IV. HỒ SƠ NHÂN SỰ, TRÁCH NHIỆM TỔNG HỢP Ý KIẾN CỦA ĐẠI BIỂU QUỐC HỘI ĐỐI VỚI CÔNG TÁC NHÂN SỰ, THỂ LỆ BỎ PHIẾU KÍN, MẪU PHIẾU, BIÊN BẢN KIỂM PHIẾU, BIÊN BẢN NIÊM PHONG PHIẾU**
   - Điều 11. Hồ sơ về nhân sự trình Quốc hội quyết định
   - Điều 11a. Tổng hợp ý kiến của đại biểu Quốc hội đối với nội dung về công tác nhân sự
   - Điều 12. Thể lệ bỏ phiếu kín
@@ -130,11 +130,7 @@ _129/VBHN-VPQH · Chương II_
 
 Trình tự, thủ tục tiến hành xem xét, quyết định các nội dung tại kỳ họp không thường lệ; hồ sơ, tài liệu của kỳ họp không thường lệ; thông tin về kỳ họp không thường lệ được thực hiện theo các quy định về kỳ họp của Luật Tổ chức Quốc hội, Luật Ban hành văn bản quy phạm pháp luật, Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân, Nội quy kỳ họp Quốc hội và quy định khác của pháp luật có liên quan.
 
-### Chương III. TỔ CHỨC KỲ HỌP QUỐC HỘI THEO HÌNH THỨC
-
-HỌP TRỰC TUYẾN HOẶC KẾT HỢP GIỮA HỌP TRỰC TIẾP
-
-VỚI HỌP TRỰC TUYẾN
+### Chương III. TỔ CHỨC KỲ HỌP QUỐC HỘI THEO HÌNH THỨC HỌP TRỰC TUYẾN HOẶC KẾT HỢP GIỮA HỌP TRỰC TIẾP VỚI HỌP TRỰC TUYẾN
 
 ##### Điều 6. Các hình thức tổ chức kỳ họp Quốc hội
 
@@ -194,13 +190,7 @@ _129/VBHN-VPQH · Chương III_
 
 2. Việc trang trí khánh tiết của phòng họp trực tuyến thực hiện theo Mẫu 1 của Phụ lục kèm theo Nghị quyết này.
 
-### Chương IV. HỒ SƠ NHÂN SỰ, TRÁCH NHIỆM TỔNG HỢP Ý KIẾN
-
-CỦA ĐẠI BIỂU QUỐC HỘI ĐỐI VỚI CÔNG TÁC NHÂN SỰ,
-
-THỂ LỆ BỎ PHIẾU KÍN, MẪU PHIẾU, BIÊN BẢN KIỂM PHIẾU,
-
-BIÊN BẢN NIÊM PHONG PHIẾU
+### Chương IV. HỒ SƠ NHÂN SỰ, TRÁCH NHIỆM TỔNG HỢP Ý KIẾN CỦA ĐẠI BIỂU QUỐC HỘI ĐỐI VỚI CÔNG TÁC NHÂN SỰ, THỂ LỆ BỎ PHIẾU KÍN, MẪU PHIẾU, BIÊN BẢN KIỂM PHIẾU, BIÊN BẢN NIÊM PHONG PHIẾU
 
 ##### Điều 11. Hồ sơ về nhân sự trình Quốc hội quyết định
 

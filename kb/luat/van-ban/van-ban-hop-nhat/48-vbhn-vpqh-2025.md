@@ -33,7 +33,7 @@ fetched_at: 2026-12-13T05:47:54.757524611+00:00
 
 ## Mục lục
 
-- **Chương I. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN**
+- **Chương I. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN CỦA QUỐC HỘI**
   - Điều 1. Vị trí, chức năng của Quốc hội
   - Điều 2. Nhiệm kỳ Quốc hội
   - Điều 3. Nguyên tắc và hiệu quả hoạt động của Quốc hội
@@ -170,9 +170,7 @@ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 Quốc hội ban hành Luật tổ chức Quốc hội.
 
-### Chương I. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN
-
-CỦA QUỐC HỘI
+### Chương I. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN CỦA QUỐC HỘI
 
 ##### Điều 1. Vị trí, chức năng của Quốc hội
 

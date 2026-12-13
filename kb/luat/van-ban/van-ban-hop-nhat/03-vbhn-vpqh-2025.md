@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:50:11.516252188+00:00
   - Điều 26. Nội dung quy hoạch vùng
   - Điều 27. Nội dung quy hoạch tỉnh
   - Điều 28. (được bãi bỏ)
-- **Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ**
+- **Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH**
 - **Mục 1. THẨM ĐỊNH QUY HOẠCH**
   - Điều 29. Thẩm quyền thành lập Hội đồng thẩm định quy hoạch
   - Điều 30. Hội đồng thẩm định quy hoạch
@@ -109,8 +109,8 @@ fetched_at: 2026-12-13T05:50:11.516252188+00:00
   - Điều 59. Quy định chuyển tiếp
 - **Phụ lục**
 - **Phụ lục I. DANH MỤC CÁC QUY HOẠCH NGÀNH QUỐC GIA**
-- **Phụ lục II. DANH MỤC CÁC QUY HOẠCH**
-- **Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH**
+- **Phụ lục II. DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH**
+- **Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG**
 
 ## Toàn văn
 
@@ -777,9 +777,7 @@ Việc lập, thẩm định, phê duyệt và điều chỉnh quy hoạch có t
 
 _03/VBHN-VPQH · Chương II > Mục 2_
 
-### Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ
-
-VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
+### Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
 
 #### Mục 1. THẨM ĐỊNH QUY HOẠCH
 
@@ -1482,9 +1480,7 @@ d) Các quy hoạch về đầu tư phát triển hàng hóa, dịch vụ, sản
 | IV | BẢO TỒN ĐA DẠNG SINH HỌC |
 | 39. | Quy hoạch tổng thể bảo tồn đa dạng sinh học |
 
-### Phụ lục II. DANH MỤC CÁC QUY HOẠCH
-
-CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
+### Phụ lục II. DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
 
 | STT | TÊN QUY HOẠCH | VĂN BẢN QUY ĐỊNH |
 |---|---|---|
@@ -1529,9 +1525,7 @@ CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
 | 38. | Quy hoạch hệ thống kiểm nghiệm của Nhà nước | Luật Dược số 105/2016/QH13 |
 | 39. | Quy hoạch khác có tính chất kỹ thuật, chuyên ngành để tích hợp vào hệ thống quy hoạch quốc gia |  |
 
-### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH
-
-LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
+### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
 
 | TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |
 |---|---|---|

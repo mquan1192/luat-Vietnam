@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:43:39.404647842+00:00
   - Điều 8. Tài liệu, chứng cứ kèm theo đơn yêu cầu bắt giữ tàu biển hoặc văn bản yêu cầu thả tàu biển đang bị bắt giữ
   - Điều 9. Thi hành quyết định bắt giữ tàu biển, quyết định thả tàu biển đang bị bắt giữ
   - Điều 10. Thông báo việc thực hiện quyết định bắt giữ tàu biển, quyết định thả tàu biển đang bị bắt giữ
-- **Chương II. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ**
+- **Chương II. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI**
   - Điều 11. Khiếu nại hàng hải làm phát sinh quyền yêu cầu bắt giữ tàu biển
   - Điều 12. Quyền yêu cầu bắt giữ tàu biển để bảo đảm giải quyết khiếu nại hàng hải
   - Điều 13. Điều kiện bắt giữ tàu biển để bảo đảm giải quyết khiếu nại hàng hải
@@ -61,7 +61,7 @@ fetched_at: 2026-12-13T05:43:39.404647842+00:00
   - Điều 24. Gửi văn bản yêu cầu thả tàu biển đang bị bắt giữ để bảo đảm giải quyết khiếu nại hàng hải
   - Điều 25. Quyết định thả tàu biển đang bị bắt giữ để bảo đảm giải quyết khiếu nại hàng hải
   - Điều 26. Bắt giữ lại tàu biển để bảo đảm giải quyết khiếu nại hàng hải
-- **Chương III. THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP**
+- **Chương III. THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP TẠM THỜI BẮT GIỮ TÀU BIỂN**
   - Điều 27. Biện pháp khẩn cấp tạm thời bắt giữ tàu biển
   - Điều 28. Quyền yêu cầu áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển
   - Điều 29. Điều kiện áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển
@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T05:43:39.404647842+00:00
   - Điều 40. Giải quyết văn bản yêu cầu hủy quyết định áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển
   - Điều 41. Quyết định hủy quyết định áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển
   - Điều 42. Việc áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển trong trường hợp Trọng tài giải quyết vụ tranh chấp
-- **Chương IV. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN**
+- **Chương IV. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN**
   - Điều 43. Quyền yêu cầu bắt giữ tàu biển để thi hành án
   - Điều 44. Điều kiện bắt giữ tàu biển để thi hành án
   - Điều 45. Đơn yêu cầu bắt giữ tàu biển để thi hành án
@@ -92,12 +92,12 @@ fetched_at: 2026-12-13T05:43:39.404647842+00:00
   - Điều 53. Yêu cầu thả tàu biển đang bị bắt giữ để thi hành án
   - Điều 54. Gửi văn bản yêu cầu thả tàu biển đang bị bắt giữ để thi hành án
   - Điều 55. Quyết định thả tàu biển đang bị bắt giữ để thi hành án
-- **Chương V. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ**
+- **Chương V. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THỰC HIỆN TƯƠNG TRỢ TƯ PHÁP**
 - **Mục 1. ỦY THÁC TƯ PHÁP CHO TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN**
   - Điều 56. Thực hiện ủy thác tư pháp cho Tòa án nước ngoài bắt giữ tàu biển
   - Điều 57. Văn bản ủy thác tư pháp
   - Điều 58. Thủ tục ủy thác tư pháp về bắt giữ tàu biển
-- **Mục 2. THỰC HIỆN ỦY THÁC TƯ PHÁP**
+- **Mục 2. THỰC HIỆN ỦY THÁC TƯ PHÁP CỦA TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN**
   - Điều 59. Nguyên tắc tương trợ tư pháp về việc bắt giữ tàu biển
   - Điều 60. Nguyên tắc thực hiện ủy thác tư pháp về việc bắt giữ tàu biển
   - Điều 61. Thủ tục ủy thác tư pháp về việc bắt giữ tàu biển
@@ -248,11 +248,7 @@ _145/VBHN-VPQH · Chương I_
 
 2. Thuyền trưởng có trách nhiệm thông báo cho chủ tàu, người thuê tàu, người khai thác tàu và những người có lợi ích liên quan biết về việc tàu biển bị bắt giữ hoặc được thả.
 
-### Chương II. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ
-
-VÀ BẮT GIỮ LẠI TÀU BIỂN ĐỂ BẢO ĐẢM
-
-GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI
+### Chương II. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI
 
 ##### Điều 11. Khiếu nại hàng hải làm phát sinh quyền yêu cầu bắt giữ tàu biển
 
@@ -552,9 +548,7 @@ d) Người yêu cầu bắt giữ tàu biển không thể ngăn cản được
 
 3. Thủ tục bắt giữ lại tàu biển để bảo đảm giải quyết khiếu nại hàng hải được thực hiện theo thủ tục bắt giữ tàu biển để bảo đảm giải quyết khiếu nại hàng hải quy định tại Chương này.
 
-### Chương III. THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP
-
-TẠM THỜI BẮT GIỮ TÀU BIỂN
+### Chương III. THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP TẠM THỜI BẮT GIỮ TÀU BIỂN
 
 ##### Điều 27. Biện pháp khẩn cấp tạm thời bắt giữ tàu biển
 
@@ -798,9 +792,7 @@ _145/VBHN-VPQH · Chương III_
 
 Trong quá trình Trọng tài giải quyết vụ tranh chấp, đương sự, người đại diện hợp pháp của đương sự có quyền yêu cầu Tòa án có thẩm quyền quy định tại khoản 2 Điều 3 của Pháp lệnh này quyết định áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển. Thủ tục quyết định áp dụng biện pháp khẩn cấp tạm thời bắt giữ tàu biển được thực hiện theo quy định tại Chương này.
 
-### Chương IV. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN
-
-ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN
+### Chương IV. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN
 
 ##### Điều 43. Quyền yêu cầu bắt giữ tàu biển để thi hành án
 
@@ -1016,9 +1008,7 @@ i) Các quyết định của Tòa án.
 
 5. Tòa án phải giao hai bản quyết định thả tàu biển đang bị bắt giữ để thi hành án cho Giám đốc Cảng Vụ để thi hành theo quy định tại Điều 9 của Pháp lệnh này; gửi ngay quyết định đó cho Viện kiểm sát cùng cấp; cấp hoặc gửi ngay quyết định đó cho người yêu cầu thả tàu biển đang bị bắt giữ để thi hành án, cơ quan thi hành án dân sự có thẩm quyền; gửi ngay quyết định đó cho Cục Lãnh sự Bộ Ngoại giao Việt Nam trong trường hợp tàu biển bị bắt giữ được thả có yếu tố nước ngoài.
 
-### Chương V. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ
-
-ĐỂ THỰC HIỆN TƯƠNG TRỢ TƯ PHÁP
+### Chương V. THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THỰC HIỆN TƯƠNG TRỢ TƯ PHÁP
 
 #### Mục 1. ỦY THÁC TƯ PHÁP CHO TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN
 
@@ -1070,9 +1060,7 @@ c) Giấy tờ khác theo yêu cầu của Tòa án có thẩm quyền của nư
 
 3. Trong thời hạn năm ngày làm việc kể từ ngày nhận được văn bản của Tòa án có thẩm quyền của nước ngoài thông báo kết quả thực hiện ủy thác tư pháp, Bộ Tư pháp chuyển văn bản đó cho Tòa án có thẩm quyền của Việt Nam đã gửi hồ sơ ủy thác tư pháp về bắt giữ tàu biển.
 
-#### Mục 2. THỰC HIỆN ỦY THÁC TƯ PHÁP
-
-CỦA TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN
+#### Mục 2. THỰC HIỆN ỦY THÁC TƯ PHÁP CỦA TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN
 
 ##### Điều 59. Nguyên tắc tương trợ tư pháp về việc bắt giữ tàu biển
 

@@ -55,8 +55,8 @@ fetched_at: 2026-12-13T06:00:46.977127801+00:00
 - **Mục 2. ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 16. Tổ chức, cá nhân được bảo hộ quyền liên quan
   - Điều 17. Các đối tượng quyền liên quan được bảo hộ
-- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
-- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
+- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ**
   - Điều 18. Quyền tác giả
   - Điều 19. Quyền nhân thân
   - Điều 20. Quyền tài sản
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T06:00:46.977127801+00:00
   - Điều 26. Các trường hợp sử dụng tác phẩm đã công bố không phải xin phép nhưng phải trả tiền nhuận bút, thù lao
   - Điều 27. Thời hạn bảo hộ quyền tác giả
   - Điều 28. Hành vi xâm phạm quyền tác giả
-- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN**
+- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 29. Quyền của người biểu diễn
   - Điều 30. Quyền của nhà sản xuất bản ghi âm, ghi hình
   - Điều 31. Quyền của tổ chức phát sóng
@@ -382,13 +382,9 @@ b) Chương trình phát sóng, tín hiệu vệ tinh mang chương trình đư�
 
 4. Cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hóa chỉ được bảo hộ theo quy định tại các khoản 1, 2 và 3 Điều này với điều kiện không gây phương hại đến quyền tác giả.
 
-### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
+### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
-
-#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
-
-QUYỀN TÁC GIẢ
+#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ
 
 ##### Điều 18. Quyền tác giả
 
@@ -570,9 +566,7 @@ _07/VBHN-VPQH · Chương II > Mục 1_
 
 16. Xuất khẩu, nhập khẩu, phân phối bản sao tác phẩm mà không được phép của chủ sở hữu quyền tác giả.
 
-#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN
-
-BẢO HỘ QUYỀN LIÊN QUAN
+#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN
 
 ##### Điều 29. Quyền của người biểu diễn
 

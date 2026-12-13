@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:49:09.896885615+00:00
   - Điều 9. Cơ quan thực hiện bảo hiểm y tế
   - Điều 10. Kiểm toán quỹ bảo hiểm y tế
   - Điều 11. Các hành vi bị nghiêm cấm
-- **Chương II. ĐỐI TƯỢNG, MỨC ĐÓNG, TRÁCH NHIỆM**
+- **Chương II. ĐỐI TƯỢNG, MỨC ĐÓNG, TRÁCH NHIỆM VÀ PHƯƠNG THỨC ĐÓNG BẢO HIỂM Y TẾ**
   - Điều 12. Đối tượng tham gia bảo hiểm y tế
   - Điều 13. Mức đóng và trách nhiệm đóng bảo hiểm y tế
   - Điều 14. Tiền lương, tiền công, tiền trợ cấp làm căn cứ đóng bảo hiểm y tế
@@ -63,14 +63,14 @@ fetched_at: 2026-12-13T05:49:09.896885615+00:00
   - Điều 21. Phạm vi được hưởng của người tham gia bảo hiểm y tế
   - Điều 22. Mức hưởng bảo hiểm y tế của người tham gia bảo hiểm y tế
   - Điều 23. Các trường hợp không được hưởng bảo hiểm y tế
-- **Chương V. TỔ CHỨC KHÁM BỆNH, CHỮA BỆNH**
+- **Chương V. TỔ CHỨC KHÁM BỆNH, CHỮA BỆNH CHO NGƯỜI THAM GIA BẢO HIỂM Y TẾ**
   - Điều 24. Cơ sở khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 25. Hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 26. Đăng ký khám bệnh, chữa bệnh bảo hiểm y tế ban đầu
   - Điều 27. Chuyển người bệnh giữa các cơ sở khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 28. Thủ tục khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 29. Giám định bảo hiểm y tế
-- **Chương VI. THANH TOÁN CHI PHÍ KHÁM BỆNH,**
+- **Chương VI. THANH TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIỂM Y TẾ**
   - Điều 30. Phương thức thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 31. Thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 32. Tạm ứng, thanh toán, quyết toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế
@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T05:49:09.896885615+00:00
   - Điều 33. Nguồn hình thành quỹ bảo hiểm y tế
   - Điều 34. Quản lý quỹ bảo hiểm y tế
   - Điều 35. Phân bổ và sử dụng quỹ bảo hiểm y tế
-- **Chương VIII. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC BÊN**
+- **Chương VIII. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC BÊN LIÊN QUAN ĐẾN BẢO HIỂM Y TẾ**
   - Điều 36. Quyền của người tham gia bảo hiểm y tế
   - Điều 37. Nghĩa vụ của người tham gia bảo hiểm y tế
   - Điều 38. Quyền của tổ chức, cá nhân đóng bảo hiểm y tế
@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:49:09.896885615+00:00
   - Điều 43. Trách nhiệm của cơ sở khám bệnh, chữa bệnh bảo hiểm y tế
   - Điều 44. Quyền của tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động
   - Điều 45. Trách nhiệm của tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động
-- **Chương IX. THANH TRA, KHIẾU NẠI, TỐ CÁO, GIẢI QUYẾT TRANH CHẤP**
+- **Chương IX. THANH TRA, KHIẾU NẠI, TỐ CÁO, GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM Y TẾ**
   - Điều 46. Thanh tra bảo hiểm y tế
   - Điều 47. Khiếu nại, tố cáo về bảo hiểm y tế
   - Điều 48. Tranh chấp về bảo hiểm y tế
@@ -328,9 +328,7 @@ _22/VBHN-VPQH · Chương I_
 
 6. Lợi dụng chức vụ, quyền hạn, chuyên môn, nghiệp vụ để làm trái với quy định của pháp luật về bảo hiểm y tế.
 
-### Chương II. ĐỐI TƯỢNG, MỨC ĐÓNG, TRÁCH NHIỆM
-
-VÀ PHƯƠNG THỨC ĐÓNG BẢO HIỂM Y TẾ
+### Chương II. ĐỐI TƯỢNG, MỨC ĐÓNG, TRÁCH NHIỆM VÀ PHƯƠNG THỨC ĐÓNG BẢO HIỂM Y TẾ
 
 ##### Điều 12. Đối tượng tham gia bảo hiểm y tế
 
@@ -762,9 +760,7 @@ _22/VBHN-VPQH · Chương IV_
 
 14. Tham gia thử nghiệm lâm sàng, nghiên cứu khoa học.
 
-### Chương V. TỔ CHỨC KHÁM BỆNH, CHỮA BỆNH
-
-CHO NGƯỜI THAM GIA BẢO HIỂM Y TẾ
+### Chương V. TỔ CHỨC KHÁM BỆNH, CHỮA BỆNH CHO NGƯỜI THAM GIA BẢO HIỂM Y TẾ
 
 ##### Điều 24. Cơ sở khám bệnh, chữa bệnh bảo hiểm y tế
 
@@ -846,9 +842,7 @@ c) Kiểm tra, xác định chi phí khám bệnh, chữa bệnh bảo hiểm y 
 
 3. Cơ quan bảo hiểm xã hội thực hiện việc giám định bảo hiểm y tế và chịu trách nhiệm trước pháp luật về kết quả giám định.
 
-### Chương VI. THANH TOÁN CHI PHÍ KHÁM BỆNH,
-
-CHỮA BỆNH BẢO HIỂM Y TẾ
+### Chương VI. THANH TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIỂM Y TẾ
 
 ##### Điều 30. Phương thức thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế
 
@@ -960,9 +954,7 @@ b) 8% số tiền đóng bảo hiểm y tế dành cho quỹ dự phòng, chi t�
 
 5. Chính phủ quy định chi tiết Điều này và quy định về chi tổ chức và hoạt động bảo hiểm y tế.
 
-### Chương VIII. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC BÊN
-
-LIÊN QUAN ĐẾN BẢO HIỂM Y TẾ
+### Chương VIII. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC BÊN LIÊN QUAN ĐẾN BẢO HIỂM Y TẾ
 
 ##### Điều 36. Quyền của người tham gia bảo hiểm y tế
 
@@ -1110,9 +1102,7 @@ _22/VBHN-VPQH · Chương VIII_
 
 3. Tham gia giám sát việc thi hành pháp luật về bảo hiểm y tế, đôn đốc người sử dụng lao động đóng bảo hiểm y tế cho người lao động và tham gia giải quyết các trường hợp trốn đóng, nợ đóng bảo hiểm y tế.
 
-### Chương IX. THANH TRA, KHIẾU NẠI, TỐ CÁO, GIẢI QUYẾT TRANH CHẤP
-
-VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM Y TẾ
+### Chương IX. THANH TRA, KHIẾU NẠI, TỐ CÁO, GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM Y TẾ
 
 ##### Điều 46. Thanh tra bảo hiểm y tế
 

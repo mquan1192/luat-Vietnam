@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T05:40:13.205393829+00:00
   - Điều 70. Quảng cáo thuốc bảo vệ thực vật
   - Điều 71. Bao gói, nhãn thuốc bảo vệ thực vật
   - Điều 72. Quyền và nghĩa vụ của tổ chức, cá nhân sử dụng thuốc bảo vệ thực vật
-- **Mục 4. THU HỒI, TIÊU HỦY, THU GOM VÀ XỬ LÝ**
+- **Mục 4. THU HỒI, TIÊU HỦY, THU GOM VÀ XỬ LÝ BAO GÓI THUỐC BẢO VỆ THỰC VẬT SAU SỬ DỤNG**
   - Điều 73. Thu hồi thuốc bảo vệ thực vật trên thị trường, xử lý thuốc bảo vệ thực vật bị thu hồi
   - Điều 74. Tiêu hủy thuốc bảo vệ thực vật
   - Điều 75. Thu gom và xử lý bao gói thuốc bảo vệ thực vật sau sử dụng
@@ -1463,9 +1463,7 @@ d) Phải bảo quản thuốc, thu gom bao gói thuốc sau khi sử dụng đ�
 
 e) Bồi thường thiệt hại do sử dụng thuốc bảo vệ thực vật không đúng quy định gây ra.
 
-#### Mục 4. THU HỒI, TIÊU HỦY, THU GOM VÀ XỬ LÝ
-
-BAO GÓI THUỐC BẢO VỆ THỰC VẬT SAU SỬ DỤNG
+#### Mục 4. THU HỒI, TIÊU HỦY, THU GOM VÀ XỬ LÝ BAO GÓI THUỐC BẢO VỆ THỰC VẬT SAU SỬ DỤNG
 
 ##### Điều 73. Thu hồi thuốc bảo vệ thực vật trên thị trường, xử lý thuốc bảo vệ thực vật bị thu hồi
 

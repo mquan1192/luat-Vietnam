@@ -341,9 +341,7 @@ CÔNG BÁO/Số 39 + 40/Ngày 07-01-2014
 
 5. Nhiệm kỳ của Phó Chánh án Tòa án nhân dân tối cao, Chánh án, Phó Chánh án Tòa án nhân dân địa phương, Tòa án quân sự là năm năm, kể từ ngày được bổ nhiệm.
 
-### Chương IV. NHIỆM VỤ, QUYỀN HẠN CỦA HỘI THẨM. CHẾ ĐỘ ĐỐI VỚI HỘI THẨM. TIÊU CHUẨN HỘI THẨM.
-
-THỦ TỤC BẦU, CỬ, MIỄN NHIỆM, BÃI NHIỆM HỘI THẨM
+### Chương IV. NHIỆM VỤ, QUYỀN HẠN CỦA HỘI THẨM. CHẾ ĐỘ ĐỐI VỚI HỘI THẨM. TIÊU CHUẨN HỘI THẨM. THỦ TỤC BẦU, CỬ, MIỄN NHIỆM, BÃI NHIỆM HỘI THẨM
 
 Điều 32
 

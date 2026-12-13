@@ -116,10 +116,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CĂN CỨ TÍNH THUẾ,",
-      "noi_dung": [
-        "THỜI ĐIỂM TÍNH THUẾ VÀ BIỂU THUẾ"
-      ]
+      "tieu_de": "CĂN CỨ TÍNH THUẾ, THỜI ĐIỂM TÍNH THUẾ VÀ BIỂU THUẾ"
     },
     {
       "kind": "dieu",
@@ -210,10 +207,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THUẾ CHỐNG BÁN PHÁ GIÁ,",
-      "noi_dung": [
-        "THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ"
-      ]
+      "tieu_de": "THUẾ CHỐNG BÁN PHÁ GIÁ, THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ"
     },
     {
       "kind": "dieu",

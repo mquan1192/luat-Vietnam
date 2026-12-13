@@ -51,20 +51,20 @@ fetched_at: 2026-12-13T05:55:40.089571716+00:00
 - **Mục 3. TIÊU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH Ở HẢI ĐẢO**
   - Điều 11. Tiêu chuẩn của đơn vị hành chính ở hải đảo
 - **Chương II. PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH**
-- **Mục 1. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM**
+- **Mục 1. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH NÔNG THÔN**
   - Điều 12. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính tỉnh
   - Điều 13. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính huyện
   - Điều 14. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính xã
-- **Mục 2. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM**
+- **Mục 2. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH ĐÔ THỊ**
   - Điều 15. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính thành phố trực thuộc Trung ương
   - Điều 16. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính quận
   - Điều 17. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương
   - Điều 18. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính thị xã
   - Điều 19. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính phường
   - Điều 20. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính thị trấn
-- **Mục 3. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM**
+- **Mục 3. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH Ở HẢI ĐẢO**
   - Điều 21. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính ở hải đảo
-- **Mục 4. KHUNG ĐIỂM, THẨM QUYỀN VÀ**
+- **Mục 4. KHUNG ĐIỂM, THẨM QUYỀN VÀ THỦ TỤC PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH**
   - Điều 22. Đơn vị hành chính loại đặc biệt
   - Điều 23. Khung điểm phân loại đơn vị hành chính
   - Điều 24. Thẩm quyền quyết định phân loại đơn vị hành chính
@@ -321,9 +321,7 @@ _19/VBHN-VPQH · Chương I > Mục 3_
 
 ### Chương II. PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH
 
-#### Mục 1. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM
-
-PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH NÔNG THÔN
+#### Mục 1. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH NÔNG THÔN
 
 ##### Điều 12. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính tỉnh
 
@@ -449,9 +447,7 @@ c) Xã an toàn khu được tính 1 điểm;
 
 d) Có di tích quốc gia đặc biệt hoặc có di sản được UNESCO công nhận được tính 1 điểm.
 
-#### Mục 2. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM
-
-PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH ĐÔ THỊ
+#### Mục 2. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH ĐÔ THỊ
 
 ##### Điều 15. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính thành phố trực thuộc Trung ương
 
@@ -681,9 +677,7 @@ d) Có từ 20% đến 30% dân số là người dân tộc thiểu số đư�
 
 đ) Có di tích quốc gia đặc biệt hoặc có di sản được UNESCO công nhận được tính 1 điểm.
 
-#### Mục 3. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM
-
-PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH Ở HẢI ĐẢO
+#### Mục 3. TIÊU CHUẨN PHÂN LOẠI VÀ CÁCH TÍNH ĐIỂM PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH Ở HẢI ĐẢO
 
 ##### Điều 21. Tiêu chuẩn phân loại và cách tính điểm phân loại đơn vị hành chính ở hải đảo
 
@@ -695,9 +689,7 @@ _19/VBHN-VPQH · Chương II > Mục 3_
 
 3. Tiêu chuẩn yếu tố đặc thù của đơn vị hành chính ở hải đảo được tính 5 điểm.
 
-#### Mục 4. KHUNG ĐIỂM, THẨM QUYỀN VÀ
-
-THỦ TỤC PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH
+#### Mục 4. KHUNG ĐIỂM, THẨM QUYỀN VÀ THỦ TỤC PHÂN LOẠI ĐƠN VỊ HÀNH CHÍNH
 
 ##### Điều 22. Đơn vị hành chính loại đặc biệt
 

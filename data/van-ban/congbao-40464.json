@@ -185,21 +185,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC,",
-      "noi_dung": [
-        "CÁ NHÂN VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM",
-        "ĐI LÀM VIỆC Ở NƯỚC NGOÀI"
-      ]
+      "tieu_de": "DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC",
-        "Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
-      ]
+      "tieu_de": "DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -548,12 +540,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CÔNG TRÌNH, DỰ ÁN Ở NƯỚC NGOÀI ĐƯA",
-        "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI"
-      ]
+      "tieu_de": "DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU CÔNG TRÌNH, DỰ ÁN Ở NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -600,11 +588,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI"
-      ]
+      "tieu_de": "TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -652,12 +637,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "ĐI ĐÀO TẠO, NÂNG CAO TRÌNH ĐỘ, KỸ NĂNG NGHỀ",
-        "Ở NƯỚC NGOÀI"
-      ]
+      "tieu_de": "DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI ĐÀO TẠO, NÂNG CAO TRÌNH ĐỘ, KỸ NĂNG NGHỀ Ở NƯỚC NGOÀI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -760,11 +741,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
-      ]
+      "tieu_de": "ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -806,20 +784,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC",
-      "noi_dung": [
-        "Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
-      ]
+      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "THEO HỢP ĐỒNG VỚI DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP,",
-        "TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI"
-      ]
+      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG VỚI DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -904,11 +875,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "THEO HỢP ĐỒNG LAO ĐỘNG TRỰC TIẾP GIAO KẾT"
-      ]
+      "tieu_de": "NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG LAO ĐỘNG TRỰC TIẾP GIAO KẾT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -988,11 +956,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
-      ]
+      "tieu_de": "BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1079,10 +1044,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ,",
-      "noi_dung": [
-        "GIÁO DỤC ĐỊNH HƯỚNG CHO NGƯỜI LAO ĐỘNG"
-      ]
+      "tieu_de": "BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ, GIÁO DỤC ĐỊNH HƯỚNG CHO NGƯỜI LAO ĐỘNG"
     },
     {
       "kind": "dieu",
@@ -1184,10 +1146,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM",
-      "noi_dung": [
-        "ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
-      ]
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG"
     },
     {
       "kind": "dieu",

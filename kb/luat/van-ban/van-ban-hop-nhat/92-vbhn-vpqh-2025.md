@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:46:06.159382608+00:00
   - Điều 28. Đoàn Thanh niên Cộng sản Hồ Chí Minh
   - Điều 29. Hội Liên hiệp Thanh niên Việt Nam và Hội Sinh viên Việt Nam
   - Điều 30. Chính sách của Nhà nước đối với tổ chức thanh niên
-- **Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM,**
+- **Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH**
   - Điều 31. Trách nhiệm của Mặt trận Tổ quốc Việt Nam
   - Điều 32. Trách nhiệm của tổ chức xã hội
   - Điều 33. Trách nhiệm của tổ chức kinh tế
@@ -454,9 +454,7 @@ _92/VBHN-VPQH · Chương IV_
 
 4. Cơ quan, tổ chức, đơn vị của Nhà nước có trách nhiệm tạo điều kiện để Đoàn Thanh niên Cộng sản Hồ Chí Minh tổ chức hoạt động giám sát, phản biện xã hội trong việc xây dựng và thực hiện chính sách, pháp luật đối với thanh niên.
 
-### Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM,
-
-TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH
+### Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH
 
 ##### Điều 31. Trách nhiệm của Mặt trận Tổ quốc Việt Nam
 

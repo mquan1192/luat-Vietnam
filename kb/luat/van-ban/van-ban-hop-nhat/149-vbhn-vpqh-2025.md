@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:43:34.411308080+00:00
   - Điều 5. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc xem xét, quyết định áp dụng biện pháp xử lý hành chính
   - Điều 6. Trách nhiệm quản lý công tác xem xét, quyết định áp dụng biện pháp xử lý hành chính
   - Điều 7. Chi phí, lệ phí trong việc xem xét, quyết định áp dụng biện pháp xử lý hành chính
-- **Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH**
+- **Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 8. Thời hạn xem xét, quyết định áp dụng biện pháp xử lý hành chính
   - Điều 9. Nhận, thụ lý hồ sơ đề nghị áp dụng biện pháp xử lý hành chính
   - Điều 10. Phân công Thẩm phán xem xét, quyết định áp dụng biện pháp xử lý hành chính
@@ -61,12 +61,12 @@ fetched_at: 2026-12-13T05:43:34.411308080+00:00
   - Điều 24. Hiệu lực các quyết định của Tòa án
   - Điều 25. Việc gửi quyết định của Tòa án
   - Điều 26. Quản lý hồ sơ xem xét, quyết định áp dụng biện pháp xử lý hành chính
-- **Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN**
+- **Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN HOẶC MIỄN CHẤP HÀNH; GIẢM THỜI HẠN, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH PHẦN THỜI GIAN ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH CÒN LẠI**
   - Điều 27. Nhận, thụ lý hồ sơ đề nghị hoãn hoặc miễn áp dụng biện pháp xử lý hành chính
   - Điều 28. Giảm thời hạn, tạm đình chỉ hoặc miễn chấp hành phần thời gian áp dụng biện pháp xử lý hành chính còn lại
   - Điều 29. Hủy bỏ quyết định hoãn hoặc tạm đình chỉ chấp hành quyết định áp dụng biện pháp xử lý hành chính
-- **Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ;**
-- **Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,**
+- **Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
+- **Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 30. Các quyết định của Tòa án có thể bị khiếu nại, kiến nghị, kháng nghị
   - Điều 31. Người có quyền khiếu nại, kiến nghị, kháng nghị đối với quyết định của Tòa án
   - Điều 32. Thời hạn khiếu nại, kiến nghị, kháng nghị quyết định của Tòa án
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:43:34.411308080+00:00
   - Điều 35. Phiên họp xem xét, giải quyết khiếu nại, kiến nghị, kháng nghị đối với quyết định của Tòa án
   - Điều 36. Thẩm quyền của Thẩm phán giải quyết khiếu nại, kiến nghị, kháng nghị đối với quyết định của Tòa án nhân dân cấp huyện
   - Điều 37. Nội dung và hiệu lực của quyết định giải quyết khiếu nại, kiến nghị, kháng nghị
-- **Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI**
+- **Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH**
   - Điều 38. Hành vi có thể bị khiếu nại trong việc xem xét, quyết định áp dụng biện pháp xử lý hành chính
   - Điều 39. Quyền, nghĩa vụ của người khiếu nại
   - Điều 40. Quyền, nghĩa vụ của người bị khiếu nại
@@ -213,9 +213,7 @@ c) Chi phí quy định tại điểm b khoản 1 Điều này cho trợ giúp v
 
 4. Lệ phí cấp bản sao giấy tờ, sao chụp tài liệu tại Tòa án được thực hiện theo quy định của pháp luật về án phí và lệ phí Tòa án.
 
-### Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH
-
-ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+### Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 8. Thời hạn xem xét, quyết định áp dụng biện pháp xử lý hành chính
 
@@ -531,13 +529,7 @@ _149/VBHN-VPQH · Chương II_
 
 Tài liệu, văn bản trong quá trình xem xét, quyết định áp dụng biện pháp xử lý hành chính phải được lập thành hồ sơ, đánh số bút lục và được lưu trữ theo quy định của pháp luật.
 
-### Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN
-
-HOẶC MIỄN CHẤP HÀNH; GIẢM THỜI HẠN, TẠM ĐÌNH CHỈ
-
-HOẶC MIỄN CHẤP HÀNH PHẦN THỜI GIAN ÁP DỤNG
-
-BIỆN PHÁP XỬ LÝ HÀNH CHÍNH CÒN LẠI
+### Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN HOẶC MIỄN CHẤP HÀNH; GIẢM THỜI HẠN, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH PHẦN THỜI GIAN ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH CÒN LẠI
 
 ##### Điều 27. Nhận, thụ lý hồ sơ đề nghị hoãn hoặc miễn áp dụng biện pháp xử lý hành chính
 
@@ -661,17 +653,9 @@ k) Nơi nhận quyết định.
 
 4. Quyết định buộc chấp hành quyết định áp dụng biện pháp xử lý hành chính có hiệu lực pháp luật và phải được thi hành ngay, được gửi cho Trưởng Công an cấp xã, Viện kiểm sát cùng cấp, người phải chấp hành quyết định áp dụng biện pháp xử lý hành chính và cơ quan hữu quan trong thời hạn 02 ngày làm việc kể từ ngày ra quyết định.
 
-### Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ;
+### Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
-GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ
-
-TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
-
-#### Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,
-
-KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN
-
-TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+#### Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 30. Các quyết định của Tòa án có thể bị khiếu nại, kiến nghị, kháng nghị
 
@@ -835,11 +819,7 @@ Trong thời hạn 02 ngày làm việc kể từ ngày công bố quyết đị
 
 3. Quyết định giải quyết khiếu nại, kiến nghị, kháng nghị và các tài liệu, văn bản do Tòa án thu thập, ban hành trong quá trình xem xét, giải quyết khiếu nại, kiến nghị, kháng nghị phải được đánh số bút lục và được lưu trữ theo quy định của pháp luật.
 
-#### Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI
-
-CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC
-
-ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
+#### Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH
 
 ##### Điều 38. Hành vi có thể bị khiếu nại trong việc xem xét, quyết định áp dụng biện pháp xử lý hành chính
 

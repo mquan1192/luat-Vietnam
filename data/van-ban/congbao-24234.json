@@ -166,10 +166,9 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CẤM XUẤT KHẨU, CẤM NHẬP KHẨU,",
+      "tieu_de": "CẤM XUẤT KHẨU, CẤM NHẬP KHẨU, TẠM NGỪNG XUẤT KHẨU, TẠM NGỪNG NHẬP KHẨU",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "TẠM NGỪNG XUẤT KHẨU, TẠM NGỪNG NHẬP KHẨU",
         "Tiểu mục 1",
         "CẤM XUẤT KHẨU, CẤM NHẬP KHẨU"
       ]
@@ -424,11 +423,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUẢN LÝ THEO GIẤY PHÉP, THEO ĐIỀU KIỆN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "XUẤT KHẨU, NHẬP KHẨU"
-      ]
+      "tieu_de": "QUẢN LÝ THEO GIẤY PHÉP, THEO ĐIỀU KIỆN XUẤT KHẨU, NHẬP KHẨU",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -742,11 +738,8 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "HOẠT ĐỘNG NGOẠI THƯƠNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VỚI CÁC NƯỚC CÓ CHUNG BIÊN GIỚI"
-      ]
+      "tieu_de": "HOẠT ĐỘNG NGOẠI THƯƠNG VỚI CÁC NƯỚC CÓ CHUNG BIÊN GIỚI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -915,11 +908,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ÁP DỤNG BIỆN PHÁP KIỂM TRA ĐỐI VỚI HÀNG HÓA",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "XUẤT KHẨU, NHẬP KHẨU"
-      ]
+      "tieu_de": "ÁP DỤNG BIỆN PHÁP KIỂM TRA ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1119,11 +1109,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHỐNG BÁN PHÁ GIÁ ĐỐI VỚI HÀNG HÓA",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NHẬP KHẨU VÀO VIỆT NAM"
-      ]
+      "tieu_de": "CHỐNG BÁN PHÁ GIÁ ĐỐI VỚI HÀNG HÓA NHẬP KHẨU VÀO VIỆT NAM",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1230,11 +1217,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHỐNG TRỢ CẤP ĐỐI VỚI HÀNG HÓA",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NHẬP KHẨU VÀO VIỆT NAM"
-      ]
+      "tieu_de": "CHỐNG TRỢ CẤP ĐỐI VỚI HÀNG HÓA NHẬP KHẨU VÀO VIỆT NAM",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1378,11 +1362,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TỰ VỆ TRONG NHẬP KHẨU HÀNG HÓA",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NƯỚC NGOÀI VÀO VIỆT NAM"
-      ]
+      "tieu_de": "TỰ VỆ TRONG NHẬP KHẨU HÀNG HÓA NƯỚC NGOÀI VÀO VIỆT NAM",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1510,10 +1491,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BIỆN PHÁP KIỂM SOÁT KHẨN CẤP",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG NGOẠI THƯƠNG"
-      ]
+      "tieu_de": "BIỆN PHÁP KIỂM SOÁT KHẨN CẤP TRONG HOẠT ĐỘNG NGOẠI THƯƠNG"
     },
     {
       "kind": "dieu",
@@ -1632,10 +1610,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "GIẢI QUYẾT TRANH CHẤP VỀ ÁP DỤNG BIỆN PHÁP",
-      "noi_dung": [
-        "QUẢN LÝ NGOẠI THƯƠNG"
-      ]
+      "tieu_de": "GIẢI QUYẾT TRANH CHẤP VỀ ÁP DỤNG BIỆN PHÁP QUẢN LÝ NGOẠI THƯƠNG"
     },
     {
       "kind": "dieu",

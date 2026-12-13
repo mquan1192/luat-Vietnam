@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:45:39.965858891+00:00
   - Điều 18. Bảo đảm hiệu lực của quyết định áp dụng biện pháp xử lý chuyển hướng
   - Điều 19. Bảo đảm việc thi hành biện pháp giáo dục tại trường giáo dưỡng và thi hành án phạt tù phù hợp
   - Điều 20. Bảo đảm việc tái hòa nhập cộng đồng
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN**
   - Điều 21. Quyền và nghĩa vụ của người chưa thành niên là người bị tố giác, người bị kiến nghị khởi tố, người bị giữ trong trường hợp khẩn cấp, người bị buộc tội
   - Điều 22. Quyền và nghĩa vụ của người chưa thành niên là bị hại, người làm chứng
   - Điều 23. Quyền và nghĩa vụ của người chấp hành biện pháp xử lý chuyển hướng
@@ -71,7 +71,7 @@ fetched_at: 2026-12-13T05:45:39.965858891+00:00
   - Điều 31. Trách nhiệm của cơ quan, tổ chức, cá nhân khác
   - Điều 32. Người làm công tác xã hội
   - Điều 33. Trách nhiệm của gia đình
-- **Phần hai. XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI**
+- **Phần hai. XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI**
 - **Chương III. CÁC BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG**
   - Điều 34. Mục đích xử lý chuyển hướng
   - Điều 35. Nguyên tắc áp dụng biện pháp xử lý chuyển hướng
@@ -346,9 +346,7 @@ _107/VBHN-VPQH · Phần thứ nhất > Chương I_
 
 3. Nghiêm cấm kỳ thị, phân biệt đối xử đối với người chưa thành niên chấp hành xong biện pháp giáo dục tại trường giáo dưỡng, chấp hành xong án phạt tù.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-TRONG HOẠT ĐỘNG TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN
+### Chương II. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN
 
 ##### Điều 21. Quyền và nghĩa vụ của người chưa thành niên là người bị tố giác, người bị kiến nghị khởi tố, người bị giữ trong trường hợp khẩn cấp, người bị buộc tội
 
@@ -620,9 +618,7 @@ c) Chấp hành quyết định, biện pháp, quy định của cơ quan, ngư�
 
 3. Cha, mẹ hoặc người giám hộ của người chưa thành niên phạm tội có trách nhiệm bồi thường thiệt hại và thực hiện các trách nhiệm khác theo quy định của pháp luật.
 
-### Phần hai. XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI
-
-NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI
+### Phần hai. XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI
 
 ### Chương III. CÁC BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG
 

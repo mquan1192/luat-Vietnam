@@ -1,0 +1,66 @@
+//! Máy chủ web tra cứu luật. Ví dụ: `luat-web --data . --listen 127.0.0.1:8090 --base /luat`
+
+use anyhow::Result;
+use clap::Parser;
+use luat::web::{router, search, App, Config};
+use std::path::PathBuf;
+use std::sync::Arc;
+
+#[derive(Parser)]
+#[command(
+    name = "luat-web",
+    version,
+    about = "Web tra cứu văn bản pháp luật (axum + Tantivy)"
+)]
+struct Cli {
+    /// Thư mục repo dữ liệu (chứa data/).
+    #[arg(long, default_value = ".", env = "LUAT_DATA")]
+    data: PathBuf,
+    /// Thư mục chỉ mục tìm kiếm (tự dựng lại khi dữ liệu đổi). Mặc định <data>/.index
+    #[arg(long, env = "LUAT_INDEX")]
+    index: Option<PathBuf>,
+    #[arg(long, default_value = "127.0.0.1:8090", env = "LUAT_LISTEN")]
+    listen: String,
+    /// Tiền tố đường dẫn khi chạy sau reverse proxy, vd. /luat
+    #[arg(long, default_value = "", env = "LUAT_BASE")]
+    base: String,
+    /// Gốc URL kho bản gốc, vd. https://goc.example.com (file = <gốc>/<đường dẫn trong raw/>)
+    #[arg(long, env = "LUAT_GOC_BASE")]
+    goc_base: Option<String>,
+    /// Số luồng xử lý (mặc định 2: đủ cho máy nhà, RAM thấp).
+    #[arg(long, default_value_t = 2, env = "LUAT_THREADS")]
+    threads: usize,
+}
+
+fn main() -> Result<()> {
+    let cli = Cli::parse();
+    let index_dir = cli
+        .index
+        .clone()
+        .unwrap_or_else(|| search::default_index_dir(&cli.data));
+    let app = Arc::new(App::load(Config {
+        data_root: cli.data.clone(),
+        index_dir,
+        base: cli.base.clone(),
+        goc_base: cli.goc_base.clone().filter(|s| !s.is_empty()),
+    })?);
+    let rt = tokio::runtime::Builder::new_multi_thread()
+        .worker_threads(cli.threads.max(1))
+        .max_blocking_threads(cli.threads.max(1) * 2)
+        .enable_all()
+        .build()?;
+    rt.block_on(async move {
+        let listener = tokio::net::TcpListener::bind(&cli.listen).await?;
+        eprintln!(
+            "Đang phục vụ http://{}{}/",
+            cli.listen,
+            cli.base.trim_end_matches('/')
+        );
+        axum::serve(listener, router(app))
+            .with_graceful_shutdown(async {
+                let _ = tokio::signal::ctrl_c().await;
+            })
+            .await?;
+        Ok(())
+    })
+}

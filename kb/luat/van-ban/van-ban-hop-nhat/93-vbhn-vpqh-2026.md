@@ -41,11 +41,11 @@ fetched_at: 2026-12-13T05:39:21.196628345+00:00
   - Điều 8. Cơ sở dữ liệu quốc gia về trồng trọt
   - Điều 9. Các hành vi bị nghiêm cấm trong hoạt động trồng trọt
 - **Chương II. GIỐNG CÂY TRỒNG**
-- **Mục 1. NGHIÊN CỨU, KHAI THÁC, SỬ DỤNG VÀ**
+- **Mục 1. NGHIÊN CỨU, KHAI THÁC, SỬ DỤNG VÀ BẢO TỒN NGUỒN GEN GIỐNG CÂY TRỒNG**
   - Điều 10. Nghiên cứu chọn, tạo và chuyển giao công nghệ về nguồn gen giống cây trồng
   - Điều 11. Khai thác, sử dụng nguồn gen giống cây trồng
   - Điều 12. Bảo tồn nguồn gen giống cây trồng
-- **Mục 2. CÔNG NHẬN LƯU HÀNH VÀ**
+- **Mục 2. CÔNG NHẬN LƯU HÀNH VÀ TỰ CÔNG BỐ LƯU HÀNH GIỐNG CÂY TRỒNG**
   - Điều 13. Yêu cầu chung về việc công nhận lưu hành và tự công bố lưu hành giống cây trồng
   - Điều 14. Tên giống cây trồng
   - Điều 15. Cấp, cấp lại, gia hạn, đình chỉ, phục hồi, hủy bỏ Quyết định công nhận lưu hành giống cây trồng
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:39:21.196628345+00:00
 - **Mục 6. XUẤT KHẨU VÀ NHẬP KHẨU GIỐNG CÂY TRỒNG**
   - Điều 28. Xuất khẩu giống cây trồng
   - Điều 29. Nhập khẩu giống cây trồng
-- **Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG VỀ GIỐNG CÂY TRỒNG**
   - Điều 30. Quyền và nghĩa vụ của tổ chức, cá nhân nghiên cứu, chọn, tạo giống cây trồng
   - Điều 31. Quyền và nghĩa vụ của tổ chức, cá nhân đứng tên đăng ký cấp quyết định công nhận lưu hành hoặc tự công bố lưu hành giống cây trồng
   - Điều 32. Quyền và nghĩa vụ của tổ chức, cá nhân sử dụng giống cây trồng
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:39:21.196628345+00:00
   - Điều 34. Quyền và nghĩa vụ của tổ chức khảo nghiệm giống cây trồng
   - Điều 35. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất, buôn bán giống cây trồng
 - **Chương III. PHÂN BÓN**
-- **Mục 1. CÔNG NHẬN PHÂN BÓN LƯU HÀNH**
+- **Mục 1. CÔNG NHẬN PHÂN BÓN LƯU HÀNH VÀ KHẢO NGHIỆM PHÂN BÓN**
   - Điều 36. Yêu cầu về công nhận phân bón lưu hành, phân loại phân bón
   - Điều 37. Cấp, cấp lại, gia hạn Quyết định công nhận phân bón lưu hành tại Việt Nam
   - Điều 38. Hủy bỏ Quyết định công nhận phân bón lưu hành tại Việt Nam
@@ -87,13 +87,13 @@ fetched_at: 2026-12-13T05:39:21.196628345+00:00
 - **Mục 3. XUẤT KHẨU VÀ NHẬP KHẨU PHÂN BÓN**
   - Điều 43. Xuất khẩu phân bón
   - Điều 44. Nhập khẩu phân bón
-- **Mục 4. QUẢN LÝ CHẤT LƯỢNG, TÊN, NHÃN,**
+- **Mục 4. QUẢN LÝ CHẤT LƯỢNG, TÊN, NHÃN, QUẢNG CÁO PHÂN BÓN**
   - Điều 45. Quản lý chất lượng phân bón
   - Điều 46. Kiểm tra nhà nước về chất lượng phân bón nhập khẩu
   - Điều 47. Tên phân bón
   - Điều 48. Ghi nhãn phân bón
   - Điều 49. (được bãi bỏ)
-- **Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC PHÂN BÓN**
   - Điều 50. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất phân bón
   - Điều 51. Quyền và nghĩa vụ của tổ chức, cá nhân buôn bán phân bón
   - Điều 52. Quyền và nghĩa vụ của tổ chức khảo nghiệm phân bón
@@ -106,28 +106,28 @@ fetched_at: 2026-12-13T05:39:21.196628345+00:00
   - Điều 57. (được bãi bỏ)
   - Điều 58. Sử dụng nước tưới
   - Điều 59. Sử dụng sinh vật có ích
-- **Mục 2. SỬ DỤNG TRANG THIẾT BỊ VÀ**
+- **Mục 2. SỬ DỤNG TRANG THIẾT BỊ VÀ VẬT TƯ NÔNG NGHIỆP TRONG CANH TÁC**
   - Điều 60. Trang thiết bị và vật tư nông nghiệp trong canh tác
   - Điều 61. Yêu cầu về sử dụng trang thiết bị và vật tư nông nghiệp trong canh tác
-- **Mục 3. PHÁT TRIỂN VÙNG SẢN XUẤT**
+- **Mục 3. PHÁT TRIỂN VÙNG SẢN XUẤT HÀNG HÓA TẬP TRUNG VÀ LIÊN KẾT SẢN XUẤT**
   - Điều 62. Phát triển vùng sản xuất hàng hóa tập trung
   - Điều 63. Hợp tác, liên kết sản xuất
   - Điều 64. Mã số vùng trồng, mã số cơ sở đóng gói
-- **Mục 4. QUY TRÌNH SẢN XUẤT, ỨNG DỤNG CÔNG NGHỆ CAO**
+- **Mục 4. QUY TRÌNH SẢN XUẤT, ỨNG DỤNG CÔNG NGHỆ CAO VÀ CƠ GIỚI HÓA TRONG CANH TÁC**
   - Điều 65. Quy trình sản xuất
   - Điều 66. Ứng dụng công nghệ cao trong canh tác
   - Điều 67. Cơ giới hóa trong canh tác
 - **Mục 5. CANH TÁC HỮU CƠ**
   - Điều 68. Phát triển và bảo vệ vùng canh tác hữu cơ
   - Điều 69. Yêu cầu đối với canh tác hữu cơ
-- **Mục 6. CANH TÁC THÍCH ỨNG VỚI BIẾN ĐỔI KHÍ HẬU**
+- **Mục 6. CANH TÁC THÍCH ỨNG VỚI BIẾN ĐỔI KHÍ HẬU VÀ BẢO VỆ MÔI TRƯỜNG**
   - Điều 70. Canh tác thích ứng với biến đổi khí hậu
   - Điều 71. Canh tác trên vùng đất dốc, đất trũng, đất phèn, đất mặn, đất cát ven biển, đất có nguy cơ sa mạc hóa, hoang mạc hóa
   - Điều 72. Bảo vệ môi trường trong canh tác
-- **Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA**
+- **Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN CANH TÁC**
   - Điều 73. Quyền của tổ chức, cá nhân canh tác
   - Điều 74. Nghĩa vụ của tổ chức, cá nhân canh tác
-- **Chương V. THU HOẠCH, SƠ CHẾ, BẢO QUẢN, CHẾ BIẾN, THƯƠNG MẠI**
+- **Chương V. THU HOẠCH, SƠ CHẾ, BẢO QUẢN, CHẾ BIẾN, THƯƠNG MẠI VÀ QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM CÂY TRỒNG**
   - Điều 75. Thu hoạch, sơ chế, bảo quản, chế biến sản phẩm cây trồng
   - Điều 76. Thu gom, xử lý, sử dụng phụ phẩm cây trồng
   - Điều 77. Phát triển thị trường và thương mại sản phẩm cây trồng
@@ -371,9 +371,7 @@ _93/VBHN-VPQH · Chương I_
 
 ### Chương II. GIỐNG CÂY TRỒNG
 
-#### Mục 1. NGHIÊN CỨU, KHAI THÁC, SỬ DỤNG VÀ
-
-BẢO TỒN NGUỒN GEN GIỐNG CÂY TRỒNG
+#### Mục 1. NGHIÊN CỨU, KHAI THÁC, SỬ DỤNG VÀ BẢO TỒN NGUỒN GEN GIỐNG CÂY TRỒNG
 
 ##### Điều 10. Nghiên cứu chọn, tạo và chuyển giao công nghệ về nguồn gen giống cây trồng
 
@@ -405,9 +403,7 @@ c) Thiết lập và chia sẻ dữ liệu, hệ thống thông tin tư liệu v
 
 2. Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết việc bảo tồn nguồn gen giống cây trồng và ban hành Danh mục nguồn gen giống cây trồng cấm xuất khẩu.
 
-#### Mục 2. CÔNG NHẬN LƯU HÀNH VÀ
-
-TỰ CÔNG BỐ LƯU HÀNH GIỐNG CÂY TRỒNG
+#### Mục 2. CÔNG NHẬN LƯU HÀNH VÀ TỰ CÔNG BỐ LƯU HÀNH GIỐNG CÂY TRỒNG
 
 ##### Điều 13. Yêu cầu chung về việc công nhận lưu hành và tự công bố lưu hành giống cây trồng
 
@@ -727,9 +723,7 @@ d) Giống cây trồng gửi kho ngoại quan.
 
 5. (được bãi bỏ)
 
-#### Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-HOẠT ĐỘNG VỀ GIỐNG CÂY TRỒNG
+#### Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG VỀ GIỐNG CÂY TRỒNG
 
 ##### Điều 30. Quyền và nghĩa vụ của tổ chức, cá nhân nghiên cứu, chọn, tạo giống cây trồng
 
@@ -847,9 +841,7 @@ e) Thực hiện dán nhãn đối với giống cây trồng biến đổi gen 
 
 ### Chương III. PHÂN BÓN
 
-#### Mục 1. CÔNG NHẬN PHÂN BÓN LƯU HÀNH
-
-VÀ KHẢO NGHIỆM PHÂN BÓN
+#### Mục 1. CÔNG NHẬN PHÂN BÓN LƯU HÀNH VÀ KHẢO NGHIỆM PHÂN BÓN
 
 ##### Điều 36. Yêu cầu về công nhận phân bón lưu hành, phân loại phân bón
 
@@ -1015,9 +1007,7 @@ h) (được bãi bỏ)
 
 3. Bộ trưởng Bộ Nông nghiệp và Môi trường quy định hồ sơ, trình tự, thủ tục, thẩm quyền cấp Giấy phép nhập khẩu phân bón.
 
-#### Mục 4. QUẢN LÝ CHẤT LƯỢNG, TÊN, NHÃN,
-
-QUẢNG CÁO PHÂN BÓN
+#### Mục 4. QUẢN LÝ CHẤT LƯỢNG, TÊN, NHÃN, QUẢNG CÁO PHÂN BÓN
 
 ##### Điều 45. Quản lý chất lượng phân bón
 
@@ -1075,9 +1065,7 @@ c) Đối với phân bón lá phải ghi rõ cụm từ “Phân bón lá”.
 
 _93/VBHN-VPQH · Chương III > Mục 4_
 
-#### Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-HOẠT ĐỘNG TRONG LĨNH VỰC PHÂN BÓN
+#### Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC PHÂN BÓN
 
 ##### Điều 50. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất phân bón
 
@@ -1261,9 +1249,7 @@ _93/VBHN-VPQH · Chương IV > Mục 1_
 
 3. Bộ trưởng Bộ Nông nghiệp và Môi trường tổ chức điều tra, đánh giá nguồn sinh vật có ích để có biện pháp bảo vệ và khai thác phù hợp; ban hành Danh mục các loài, chủng sinh vật có ích sử dụng trong canh tác.
 
-#### Mục 2. SỬ DỤNG TRANG THIẾT BỊ VÀ
-
-VẬT TƯ NÔNG NGHIỆP TRONG CANH TÁC
+#### Mục 2. SỬ DỤNG TRANG THIẾT BỊ VÀ VẬT TƯ NÔNG NGHIỆP TRONG CANH TÁC
 
 ##### Điều 60. Trang thiết bị và vật tư nông nghiệp trong canh tác
 
@@ -1297,9 +1283,7 @@ _93/VBHN-VPQH · Chương IV > Mục 2_
 
 4. Tổ chức, cá nhân sử dụng thuốc bảo vệ thực vật phải tuân thủ quy định của pháp luật về bảo vệ và kiểm dịch thực vật.
 
-#### Mục 3. PHÁT TRIỂN VÙNG SẢN XUẤT
-
-HÀNG HÓA TẬP TRUNG VÀ LIÊN KẾT SẢN XUẤT
+#### Mục 3. PHÁT TRIỂN VÙNG SẢN XUẤT HÀNG HÓA TẬP TRUNG VÀ LIÊN KẾT SẢN XUẤT
 
 ##### Điều 62. Phát triển vùng sản xuất hàng hóa tập trung
 
@@ -1331,9 +1315,7 @@ _93/VBHN-VPQH · Chương IV > Mục 3_
 
 3. Chính phủ quy định về mã số vùng trồng, mã số cơ sở đóng gói.
 
-#### Mục 4. QUY TRÌNH SẢN XUẤT, ỨNG DỤNG CÔNG NGHỆ CAO
-
-VÀ CƠ GIỚI HÓA TRONG CANH TÁC
+#### Mục 4. QUY TRÌNH SẢN XUẤT, ỨNG DỤNG CÔNG NGHỆ CAO VÀ CƠ GIỚI HÓA TRONG CANH TÁC
 
 ##### Điều 65. Quy trình sản xuất
 
@@ -1399,9 +1381,7 @@ _93/VBHN-VPQH · Chương IV > Mục 5_
 
 5. Chính phủ quy định chi tiết về canh tác hữu cơ.
 
-#### Mục 6. CANH TÁC THÍCH ỨNG VỚI BIẾN ĐỔI KHÍ HẬU
-
-VÀ BẢO VỆ MÔI TRƯỜNG
+#### Mục 6. CANH TÁC THÍCH ỨNG VỚI BIẾN ĐỔI KHÍ HẬU VÀ BẢO VỆ MÔI TRƯỜNG
 
 ##### Điều 70. Canh tác thích ứng với biến đổi khí hậu
 
@@ -1445,9 +1425,7 @@ c) Thu gom, xử lý, sử dụng phụ phẩm cây trồng theo quy định t�
 
 2. Tổ chức, cá nhân kịp thời thông báo cho Ủy ban nhân dân cấp xã khi phát hiện dấu hiệu bất thường về ô nhiễm môi trường có nguy cơ ảnh hưởng đến hoạt động canh tác.
 
-#### Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA
-
-TỔ CHỨC, CÁ NHÂN CANH TÁC
+#### Mục 7. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN CANH TÁC
 
 ##### Điều 73. Quyền của tổ chức, cá nhân canh tác
 
@@ -1483,9 +1461,7 @@ _93/VBHN-VPQH · Chương IV > Mục 7_
 
 6. Thực hiện đầy đủ các cam kết trong hợp đồng.
 
-### Chương V. THU HOẠCH, SƠ CHẾ, BẢO QUẢN, CHẾ BIẾN, THƯƠNG MẠI
-
-VÀ QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM CÂY TRỒNG
+### Chương V. THU HOẠCH, SƠ CHẾ, BẢO QUẢN, CHẾ BIẾN, THƯƠNG MẠI VÀ QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM CÂY TRỒNG
 
 ##### Điều 75. Thu hoạch, sơ chế, bảo quản, chế biến sản phẩm cây trồng
 

@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T06:01:53.315769442+00:00
   - Điều 7. Cơ quan quản lý nhà nước về báo chí
   - Điều 8. Hội Nhà báo Việt Nam
   - Điều 9. Các hành vi bị nghiêm cấm
-- **Chương II. QUYỀN TỰ DO BÁO CHÍ, QUYỀN TỰ DO NGÔN LUẬN**
+- **Chương II. QUYỀN TỰ DO BÁO CHÍ, QUYỀN TỰ DO NGÔN LUẬN TRÊN BÁO CHÍ CỦA CÔNG DÂN**
   - Điều 10. Quyền tự do báo chí của công dân
   - Điều 11. Quyền tự do ngôn luận trên báo chí của công dân
   - Điều 12. Trách nhiệm của cơ quan báo chí đối với quyền tự do báo chí, quyền tự do ngôn luận trên báo chí của công dân
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T06:01:53.315769442+00:00
   - Điều 27. Điều kiện, tiêu chuẩn được xét cấp thẻ nhà báo
   - Điều 28. Cấp, đổi, thu hồi thẻ nhà báo
 - **Chương IV. HOẠT ĐỘNG BÁO CHÍ**
-- **Mục 1. THỰC HIỆN THÊM LOẠI HÌNH, SẢN PHẨM BÁO CHÍ;**
+- **Mục 1. THỰC HIỆN THÊM LOẠI HÌNH, SẢN PHẨM BÁO CHÍ; LIÊN KẾT TRONG HOẠT ĐỘNG BÁO CHÍ**
   - Điều 29. Thực hiện thêm loại hình báo chí
   - Điều 30. Điều kiện xuất bản thêm ấn phẩm báo chí, phụ trương; sản xuất thêm kênh phát thanh, kênh truyền hình; mở chuyên trang của báo điện tử
   - Điều 31. Cấp giấy phép xuất bản thêm ấn phẩm báo chí, phụ trương; sản xuất thêm kênh phát thanh, kênh truyền hình; mở chuyên trang của báo điện tử
@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T06:01:53.315769442+00:00
   - Điều 54. Xuất khẩu, nhập khẩu báo in
   - Điều 55. Hoạt động hợp tác của cơ quan báo chí Việt Nam với nước ngoài
   - Điều 56. Hoạt động báo chí của báo chí nước ngoài, cơ quan đại diện nước ngoài, tổ chức nước ngoài tại Việt Nam
-- **Chương V. KHEN THƯỞNG, THANH TRA VÀ XỬ LÝ VI PHẠM**
+- **Chương V. KHEN THƯỞNG, THANH TRA VÀ XỬ LÝ VI PHẠM TRONG HOẠT ĐỘNG BÁO CHÍ**
   - Điều 57. Khen thưởng trong hoạt động báo chí
   - Điều 58. Thanh tra chuyên ngành báo chí
   - Điều 59. Xử lý vi phạm trong lĩnh vực báo chí
@@ -328,9 +328,7 @@ d) Phá hoại việc thực hiện chính sách đoàn kết quốc tế.
 
 13. Đăng, phát trên sản phẩm thông tin có tính chất báo chí thông tin quy định tại các khoản 1, 2, 3, 4, 5, 6, 7, 8, 9 và 10 của Điều này.
 
-### Chương II. QUYỀN TỰ DO BÁO CHÍ, QUYỀN TỰ DO NGÔN LUẬN
-
-TRÊN BÁO CHÍ CỦA CÔNG DÂN
+### Chương II. QUYỀN TỰ DO BÁO CHÍ, QUYỀN TỰ DO NGÔN LUẬN TRÊN BÁO CHÍ CỦA CÔNG DÂN
 
 ##### Điều 10. Quyền tự do báo chí của công dân
 
@@ -706,9 +704,7 @@ d) Thôi việc nhưng không nộp lại thẻ nhà báo.
 
 ### Chương IV. HOẠT ĐỘNG BÁO CHÍ
 
-#### Mục 1. THỰC HIỆN THÊM LOẠI HÌNH, SẢN PHẨM BÁO CHÍ;
-
-LIÊN KẾT TRONG HOẠT ĐỘNG BÁO CHÍ
+#### Mục 1. THỰC HIỆN THÊM LOẠI HÌNH, SẢN PHẨM BÁO CHÍ; LIÊN KẾT TRONG HOẠT ĐỘNG BÁO CHÍ
 
 ##### Điều 29. Thực hiện thêm loại hình báo chí
 
@@ -1328,9 +1324,7 @@ g) Đối với những trường hợp họp báo khẩn cấp, sau khi có đ�
 
 12. Hồ sơ, trình tự, thủ tục quy định tại các khoản 2, 4, 5, 6, 7 và 8 Điều này do Chính phủ quy định.
 
-### Chương V. KHEN THƯỞNG, THANH TRA VÀ XỬ LÝ VI PHẠM
-
-TRONG HOẠT ĐỘNG BÁO CHÍ
+### Chương V. KHEN THƯỞNG, THANH TRA VÀ XỬ LÝ VI PHẠM TRONG HOẠT ĐỘNG BÁO CHÍ
 
 ##### Điều 57. Khen thưởng trong hoạt động báo chí
 

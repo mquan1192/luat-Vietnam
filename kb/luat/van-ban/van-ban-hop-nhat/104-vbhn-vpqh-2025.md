@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T05:45:34.588129772+00:00
 ## Mục lục
 
 - **Phần nhất. NHỮNG QUY ĐỊNH CHUNG**
-- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC**
+- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Nhiệm vụ của Bộ luật Tố tụng hình sự
   - Điều 3. Hiệu lực của Bộ luật Tố tụng hình sự
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:45:34.588129772+00:00
   - Điều 31. Bảo đảm quyền được bồi thường của người bị thiệt hại trong hoạt động tố tụng hình sự
   - Điều 32. Bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự
   - Điều 33. Kiểm tra, giám sát trong tố tụng hình sự
-- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,**
+- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG**
   - Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
   - Điều 35. Cơ quan và người được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 36. Nhiệm vụ, quyền hạn và trách nhiệm của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra
@@ -113,7 +113,7 @@ fetched_at: 2026-12-13T05:45:34.588129772+00:00
   - Điều 69. Người định giá tài sản
   - Điều 70. Người phiên dịch, người dịch thuật
   - Điều 71. Trách nhiệm thông báo, giải thích và bảo đảm thực hiện quyền và nghĩa vụ của người tham gia tố tụng
-- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP**
+- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ**
   - Điều 72. Người bào chữa
   - Điều 73. Quyền và nghĩa vụ của người bào chữa
   - Điều 74. Thời điểm người bào chữa tham gia tố tụng
@@ -175,7 +175,7 @@ fetched_at: 2026-12-13T05:45:34.588129772+00:00
   - Điều 128. Kê biên tài sản
   - Điều 129. Phong tỏa tài khoản
   - Điều 130. Hủy bỏ biện pháp kê biên tài sản, phong tỏa tài khoản
-- **Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG,**
+- **Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG**
   - Điều 131. Hồ sơ vụ án
   - Điều 132. Văn bản tố tụng
   - Điều 133. Biên bản
@@ -221,9 +221,7 @@ Quốc hội ban hành Bộ luật Tố tụng hình sự,
 
 ### Phần nhất. NHỮNG QUY ĐỊNH CHUNG
 
-### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC
-
-CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
+### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
 
 ##### Điều 1. Phạm vi điều chỉnh
 
@@ -553,9 +551,7 @@ _104/VBHN-VPQH · Phần thứ nhất > Chương II_
 
 Nếu phát hiện hành vi trái pháp luật của cơ quan, người có thẩm quyền tiến hành tố tụng thì cơ quan nhà nước, đại biểu dân cử có quyền yêu cầu, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận có quyền kiến nghị với cơ quan có thẩm quyền tiến hành tố tụng xem xét, giải quyết theo quy định của Bộ luật này. Cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, giải quyết và trả lời kiến nghị, yêu cầu đó theo quy định của pháp luật.
 
-### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,
-
-NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
 
@@ -1703,9 +1699,7 @@ Trường hợp người bị buộc tội, người bị hại thuộc diện �
 
 2. Việc thông báo, giải thích phải ghi vào biên bản.
 
-### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP
-
-CỦA BỊ HẠI, ĐƯƠNG SỰ
+### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ
 
 ##### Điều 72. Người bào chữa
 
@@ -2677,9 +2671,7 @@ d) Bị cáo không bị phạt tiền, tịch thu tài sản và bồi thườn
 
 Đối với biện pháp kê biên tài sản, phong tỏa tài khoản trong giai đoạn điều tra, truy tố thì việc hủy bỏ hoặc thay thế phải thông báo cho Viện kiểm sát trước khi quyết định.
 
-### Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG,
-
-THỜI HẠN VÀ CHI PHÍ TỐ TỤNG
+### Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG
 
 ##### Điều 131. Hồ sơ vụ án
 

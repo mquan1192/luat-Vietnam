@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:51:58.908389372+00:00
   - Điều 12. Lập, lấy ý kiến, thẩm định, phê duyệt và điều chỉnh quy hoạch lâm nghiệp cấp quốc gia
   - Điều 13. Tổ chức tư vấn lập quy hoạch lâm nghiệp
 - **Chương III. QUẢN LÝ RỪNG**
-- **Mục 1. GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG,**
+- **Mục 1. GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG, CHUYỂN MỤC ĐÍCH SỬ DỤNG RỪNG SANG MỤC ĐÍCH KHÁC, THU HỒI RỪNG**
   - Điều 14. Nguyên tắc giao rừng, cho thuê rừng, chuyển mục đích sử dụng rừng sang mục đích khác, thu hồi rừng
   - Điều 15. Căn cứ giao rừng, cho thuê rừng, chuyển mục đích sử dụng rừng sang mục đích khác
   - Điều 16. Giao rừng
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:51:58.908389372+00:00
   - Điều 30. Trường hợp đóng, mở cửa rừng tự nhiên
   - Điều 31. Thẩm quyền, trình tự, thủ tục, công bố quyết định đóng, mở cửa rừng tự nhiên
   - Điều 32. Trách nhiệm của Nhà nước khi đóng cửa rừng tự nhiên
-- **Mục 5. ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN,**
+- **Mục 5. ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN, CƠ SỞ DỮ LIỆU RỪNG**
   - Điều 33. Điều tra rừng
   - Điều 34. Kiểm kê rừng
   - Điều 35. Theo dõi diễn biến rừng
@@ -127,7 +127,7 @@ fetched_at: 2026-12-13T05:51:58.908389372+00:00
 - **Mục 1. QUYỀN VÀ NGHĨA VỤ CHUNG CỦA CHỦ RỪNG**
   - Điều 73. Quyền chung của chủ rừng
   - Điều 74. Nghĩa vụ chung của chủ rừng
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ RỪNG ĐẶC DỤNG, BAN QUẢN LÝ RỪNG PHÒNG HỘ**
   - Điều 75. Quyền và nghĩa vụ của ban quản lý rừng đặc dụng
   - Điều 76. Quyền và nghĩa vụ của ban quản lý rừng phòng hộ
 - **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ TỔ CHỨC KINH TẾ**
@@ -135,14 +135,14 @@ fetched_at: 2026-12-13T05:51:58.908389372+00:00
   - Điều 78. Quyền và nghĩa vụ của tổ chức kinh tế được Nhà nước giao rừng phòng hộ, rừng đặc dụng là khu bảo vệ cảnh quan
   - Điều 79. Quyền và nghĩa vụ của tổ chức kinh tế được Nhà nước cho thuê rừng sản xuất
   - Điều 80. Quyền và nghĩa vụ của tổ chức kinh tế được Nhà nước giao đất, cho thuê đất để trồng rừng
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH,**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH, CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ**
   - Điều 81. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước giao rừng phòng hộ
   - Điều 82. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước giao rừng sản xuất
   - Điều 83. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước cho thuê rừng sản xuất
   - Điều 84. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước giao đất để trồng rừng sản xuất, rừng phòng hộ
   - Điều 85. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước cho thuê đất để trồng rừng sản xuất
   - Điều 86. Quyền và nghĩa vụ của cộng đồng dân cư được Nhà nước giao rừng tín ngưỡng, rừng phòng hộ và rừng sản xuất
-- **Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ VŨ TRANG;**
+- **Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ VŨ TRANG; TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ, ĐÀO TẠO, GIÁO DỤC NGHỀ NGHIỆP; DOANH NGHIỆP CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI**
   - Điều 87. Quyền và nghĩa vụ của đơn vị vũ trang được Nhà nước giao rừng đặc dụng là khu bảo vệ cảnh quan, rừng phòng hộ, rừng sản xuất
   - Điều 88. Quyền và nghĩa vụ của tổ chức khoa học và công nghệ, đào tạo, giáo dục nghề nghiệp về lâm nghiệp được Nhà nước giao khu rừng nghiên cứu, thực nghiệm khoa học; vườn thực vật quốc gia; rừng giống quốc gia
   - Điều 89. Quyền và nghĩa vụ của doanh nghiệp có vốn đầu tư nước ngoài được Nhà nước cho thuê đất để trồng rừng sản xuất
@@ -155,7 +155,7 @@ fetched_at: 2026-12-13T05:51:58.908389372+00:00
   - Điều 93. Những hoạt động lâm nghiệp được sử dụng ngân sách nhà nước
   - Điều 94. Chính sách đầu tư bảo vệ và phát triển rừng
   - Điều 95. Quỹ bảo vệ và phát triển rừng
-- **Chương X. KHOA HỌC VÀ CÔNG NGHỆ,**
+- **Chương X. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP**
   - Điều 96. Hoạt động khoa học và công nghệ về lâm nghiệp
   - Điều 97. Chính sách khoa học và công nghệ về lâm nghiệp
   - Điều 98. Hoạt động hợp tác quốc tế về lâm nghiệp
@@ -503,11 +503,7 @@ _04/VBHN-VPQH · Chương II_
 
 ### Chương III. QUẢN LÝ RỪNG
 
-#### Mục 1. GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG,
-
-CHUYỂN MỤC ĐÍCH SỬ DỤNG RỪNG SANG
-
-MỤC ĐÍCH KHÁC, THU HỒI RỪNG
+#### Mục 1. GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG, CHUYỂN MỤC ĐÍCH SỬ DỤNG RỪNG SANG MỤC ĐÍCH KHÁC, THU HỒI RỪNG
 
 ##### Điều 14. Nguyên tắc giao rừng, cho thuê rừng, chuyển mục đích sử dụng rừng sang mục đích khác, thu hồi rừng
 
@@ -823,9 +819,7 @@ _04/VBHN-VPQH · Chương III > Mục 4_
 
 3. Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp xem xét, quyết định hỗ trợ cho chủ rừng khi thực hiện quyết định đóng cửa rừng tự nhiên của Chủ tịch Ủy ban nhân dân cấp tỉnh.
 
-#### Mục 5. ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN,
-
-CƠ SỞ DỮ LIỆU RỪNG
+#### Mục 5. ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN, CƠ SỞ DỮ LIỆU RỪNG
 
 ##### Điều 33. Điều tra rừng
 
@@ -1577,9 +1571,7 @@ _04/VBHN-VPQH · Chương VIII > Mục 1_
 
 7. Thực hiện nghĩa vụ tài chính và các nghĩa vụ khác theo quy định của pháp luật.
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ
-
-RỪNG ĐẶC DỤNG, BAN QUẢN LÝ RỪNG PHÒNG HỘ
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ RỪNG ĐẶC DỤNG, BAN QUẢN LÝ RỪNG PHÒNG HỘ
 
 ##### Điều 75. Quyền và nghĩa vụ của ban quản lý rừng đặc dụng
 
@@ -1723,9 +1715,7 @@ c) Khai thác lâm sản trong rừng sản xuất là rừng trồng theo quy �
 
 d) Được chuyển nhượng, cho thuê rừng sản xuất là rừng trồng; thế chấp, góp vốn bằng giá trị rừng sản xuất là rừng trồng.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH,
-
-CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH, CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ
 
 ##### Điều 81. Quyền và nghĩa vụ của hộ gia đình, cá nhân được Nhà nước giao rừng phòng hộ
 
@@ -1837,11 +1827,7 @@ d) Không được phân chia rừng cho các thành viên trong cộng đồng 
 
 đ) Không được chuyển nhượng, cho thuê, tặng cho quyền sử dụng rừng; thế chấp, góp vốn bằng giá trị quyền sử dụng rừng.
 
-#### Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ VŨ TRANG;
-
-TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ, ĐÀO TẠO, GIÁO DỤC
-
-NGHỀ NGHIỆP; DOANH NGHIỆP CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI
+#### Mục 5. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ VŨ TRANG; TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ, ĐÀO TẠO, GIÁO DỤC NGHỀ NGHIỆP; DOANH NGHIỆP CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI
 
 ##### Điều 87. Quyền và nghĩa vụ của đơn vị vũ trang được Nhà nước giao rừng đặc dụng là khu bảo vệ cảnh quan, rừng phòng hộ, rừng sản xuất
 
@@ -2039,9 +2025,7 @@ d) Các nguồn tài chính hợp pháp khác ngoài ngân sách nhà nước.
 
 6. Chính phủ quy định chi tiết về nhiệm vụ, cơ cấu tổ chức, nguồn tài chính, cơ chế quản lý, sử dụng tài chính của quỹ bảo vệ và phát triển rừng.
 
-### Chương X. KHOA HỌC VÀ CÔNG NGHỆ,
-
-HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP
+### Chương X. KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP
 
 ##### Điều 96. Hoạt động khoa học và công nghệ về lâm nghiệp
 

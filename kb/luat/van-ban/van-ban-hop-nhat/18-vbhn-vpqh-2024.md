@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:51:45.971884885+00:00
   - Điều 12. Trách nhiệm của Chính phủ và Bộ, ngành trung ương đối với hoạt động bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm, vi phạm pháp luật và xây dựng Công an nhân dân
   - Điều 13. Trách nhiệm của Hội đồng nhân dân và Ủy ban nhân dân các cấp đối với hoạt động bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội và xây dựng Công an nhân dân
   - Điều 14. Trách nhiệm và chế độ, chính sách đối với cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, hỗ trợ Công an nhân dân
-- **Chương II. CHỨC NĂNG, NHIỆM VỤ VÀ**
+- **Chương II. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA CÔNG AN NHÂN DÂN**
   - Điều 15. Chức năng của Công an nhân dân
   - Điều 16. Nhiệm vụ và quyền hạn của Công an nhân dân
 - **Chương III. TỔ CHỨC CỦA CÔNG AN NHÂN DÂN**
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:51:45.971884885+00:00
   - Điều 30. Hạn tuổi phục vụ của hạ sĩ quan, sĩ quan Công an nhân dân
   - Điều 31. Nghĩa vụ, trách nhiệm của sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân
   - Điều 32. Những việc sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân không được làm
-- **Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ,**
+- **Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN**
   - Điều 33. Bảo đảm kinh phí và cơ sở vật chất, kỹ thuật phục vụ hoạt động của Công an nhân dân
   - Điều 34. Công nghiệp an ninh
   - Điều 35. Trang bị vũ khí, vật liệu nổ, công cụ hỗ trợ, thiết bị, phương tiện kỹ thuật nghiệp vụ, phương tiện khác
@@ -281,9 +281,7 @@ _18/VBHN-VPQH · Chương I_
 
 3. Cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, hỗ trợ Công an nhân dân trong bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng, chống tội phạm và vi phạm pháp luật có thành tích thì được khen thưởng; bị tổn hại về danh dự thì được khôi phục, bị thiệt hại về tài sản thì được đền bù; người bị thương tích, tổn hại về sức khỏe, tính mạng thì bản thân, gia đình được hưởng chế độ, chính sách theo quy định của pháp luật.
 
-### Chương II. CHỨC NĂNG, NHIỆM VỤ VÀ
-
-QUYỀN HẠN CỦA CÔNG AN NHÂN DÂN
+### Chương II. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA CÔNG AN NHÂN DÂN
 
 ##### Điều 15. Chức năng của Công an nhân dân
 
@@ -745,9 +743,7 @@ _18/VBHN-VPQH · Chương IV_
 
 2. Những việc trái với pháp luật, điều lệnh Công an nhân dân và những việc mà pháp luật quy định cán bộ, công chức, viên chức không được làm.
 
-### Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ,
-
-CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN
+### Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN
 
 ##### Điều 33. Bảo đảm kinh phí và cơ sở vật chất, kỹ thuật phục vụ hoạt động của Công an nhân dân
 

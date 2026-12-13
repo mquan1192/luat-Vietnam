@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T05:42:22.225228020+00:00
   - Điều 5. Quyền, nghĩa vụ của công dân Việt Nam và người gốc Việt Nam chưa xác định được quốc tịch về căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước
   - Điều 6. Trách nhiệm của cơ quan quản lý căn cước
   - Điều 7. Các hành vi bị nghiêm cấm
-- **Chương II. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ,**
+- **Chương II. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC**
 - **Mục 1. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ**
   - Điều 8. Yêu cầu xây dựng và quản lý Cơ sở dữ liệu quốc gia về dân cư
   - Điều 9. Thông tin trong Cơ sở dữ liệu quốc gia về dân cư
@@ -70,13 +70,13 @@ fetched_at: 2026-12-13T05:42:22.225228020+00:00
   - Điều 32. Kết nối, chia sẻ, khai thác, sử dụng thông tin trong hệ thống định danh và xác thực điện tử
   - Điều 33. Giá trị sử dụng của căn cước điện tử
   - Điều 34. Khóa, mở khóa căn cước điện tử
-- **Chương V. BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN LÝ CĂN CƯỚC,**
+- **Chương V. BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN LÝ CĂN CƯỚC, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC, HỆ THỐNG ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ**
   - Điều 35. Bảo đảm cơ sở hạ tầng thông tin Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử
   - Điều 36. Người làm công tác quản lý căn cước
   - Điều 37. Bảo đảm kinh phí và cơ sở vật chất phục vụ hoạt động quản lý căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử
   - Điều 38. Phí khai thác, sử dụng thông tin trong Cơ sở dữ liệu quốc gia về dân cư và lệ phí cấp, cấp đổi, cấp lại thẻ căn cước, giấy chứng nhận căn cước
   - Điều 39. Bảo vệ Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước
-- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CĂN CƯỚC,**
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CĂN CƯỚC, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC, ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ**
   - Điều 40. Trách nhiệm quản lý nhà nước về căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, định danh và xác thực điện tử
   - Điều 41. Trách nhiệm của Bộ Công an
   - Điều 42. Trách nhiệm của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
@@ -272,9 +272,7 @@ _09/VBHN-VPQH · Chương I_
 
 10. Yêu cầu công dân xuất trình giấy tờ đã được tích hợp vào căn cước điện tử, ứng dụng định danh quốc gia để giải quyết thủ tục hành chính, trừ trường hợp thông tin công dân cung cấp không thống nhất với thông tin đã được tích hợp hoặc pháp luật có quy định khác.
 
-### Chương II. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ,
-
-CƠ SỞ DỮ LIỆU CĂN CƯỚC
+### Chương II. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC
 
 #### Mục 1. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ
 
@@ -896,11 +894,7 @@ d) Khi cơ quan tiến hành tố tụng hoặc cơ quan khác có thẩm quyề
 
 5. Chính phủ quy định trình tự, thủ tục khóa, mở khóa căn cước điện tử.
 
-### Chương V. BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN LÝ CĂN CƯỚC,
-
-CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU
-
-CĂN CƯỚC, HỆ THỐNG ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ
+### Chương V. BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN LÝ CĂN CƯỚC, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC, HỆ THỐNG ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ
 
 ##### Điều 35. Bảo đảm cơ sở hạ tầng thông tin Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử
 
@@ -960,11 +954,7 @@ c) Bảo vệ dữ liệu cá nhân, an ninh thông tin về dân cư và căn c
 
 2. Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước được lưu trữ trên thiết bị lưu trữ đã được thực hiện các biện pháp chống truy nhập trái phép thông qua hệ thống bảo mật của hệ quản trị cơ sở dữ liệu và hệ điều hành mạng.
 
-### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CĂN CƯỚC,
-
-CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU
-
-CĂN CƯỚC, ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ
+### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ CĂN CƯỚC, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ, CƠ SỞ DỮ LIỆU CĂN CƯỚC, ĐỊNH DANH VÀ XÁC THỰC ĐIỆN TỬ
 
 ##### Điều 40. Trách nhiệm quản lý nhà nước về căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, định danh và xác thực điện tử
 

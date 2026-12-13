@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 10. Trách nhiệm bồi thường thiệt hại
   - Điều 11. Trách nhiệm phối hợp của cơ quan, tổ chức, cá nhân với cơ quan thi hành án dân sự, Chấp hành viên
   - Điều 12. Giám sát và kiểm sát việc thi hành án
-- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ**
+- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ VÀ CHẤP HÀNH VIÊN**
   - Điều 13. Hệ thống tổ chức thi hành án dân sự
   - Điều 14. Nhiệm vụ, quyền hạn của cơ quan thi hành án dân sự cấp tỉnh
   - Điều 15. Nhiệm vụ, quyền hạn của cơ quan thi hành án cấp quân khu
@@ -161,18 +161,18 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 111. Kê biên quyền sử dụng đất
   - Điều 112. Tạm giao quản lý, khai thác, sử dụng diện tích đất đã kê biên
   - Điều 113. Xử lý tài sản gắn liền với đất đã kê biên
-- **Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ,**
+- **Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT**
   - Điều 114. Thủ tục cưỡng chế trả vật
   - Điều 115. Cưỡng chế trả nhà, giao nhà
   - Điều 116. Cưỡng chế giao, trả giấy tờ
   - Điều 117. Cưỡng chế chuyển giao quyền sử dụng đất
-- **Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN**
+- **Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH**
   - Điều 118. Cưỡng chế thi hành nghĩa vụ buộc thực hiện công việc nhất định
   - Điều 119. Cưỡng chế thi hành nghĩa vụ không được thực hiện công việc nhất định
   - Điều 120. Cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định
   - Điều 121. Cưỡng chế buộc nhận người lao động trở lại làm việc
 - **Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ**
-- **Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;**
+- **Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ**
   - Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
   - Điều 123. Thủ tục tiếp nhận vật chứng, tài sản tạm giữ
   - Điều 124. Xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, sung quỹ nhà nước
@@ -181,7 +181,7 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 127. Xử lý tài sản mà bản án, quyết định tuyên kê biên để bảo đảm thi hành án
   - Điều 128. Thu án phí, tiền phạt và các khoản phải thu khác đối với người phải thi hành án đang chấp hành hình phạt tù
   - Điều 129. Thủ tục trả lại tiền, tài sản cho người được thi hành án đang chấp hành hình phạt tù
-- **Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG**
+- **Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP KHẨN CẤP TẠM THỜI**
   - Điều 130. Thủ tục thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
   - Điều 131. Thi hành quyết định thay đổi, áp dụng bổ sung biện pháp khẩn cấp tạm thời
   - Điều 132. Đình chỉ thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
@@ -194,8 +194,8 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 137. Tạm đình chỉ, đình chỉ và khôi phục thi hành án đối với người phải thi hành án là doanh nghiệp, hợp tác xã bị lâm vào tình trạng phá sản
   - Điều 138. (được bãi bỏ)
   - Điều 139. (được bãi bỏ)
-- **Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ**
-- **Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI**
+- **Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ**
+- **Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI VỀ THI HÀNH ÁN DÂN SỰ**
   - Điều 140. Quyền khiếu nại về thi hành án
   - Điều 141. Những trường hợp khiếu nại không được thụ lý giải quyết
   - Điều 142. Thẩm quyền giải quyết khiếu nại về thi hành án
@@ -210,14 +210,14 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 151. Nội dung quyết định giải quyết khiếu nại lần đầu
   - Điều 152. Thủ tục giải quyết khiếu nại lần hai
   - Điều 153. Nội dung quyết định giải quyết khiếu nại lần hai
-- **Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO**
+- **Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO TRONG THI HÀNH ÁN DÂN SỰ**
   - Điều 154. Người có quyền tố cáo
   - Điều 155. Quyền và nghĩa vụ của người tố cáo
   - Điều 156. Quyền và nghĩa vụ của người bị tố cáo
   - Điều 157. Thẩm quyền, thời hạn và thủ tục giải quyết tố cáo
   - Điều 158. Trách nhiệm của người có thẩm quyền giải quyết tố cáo
   - Điều 159. Kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự
-- **Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ**
+- **Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ**
   - Điều 160. Quyền kháng nghị của Viện kiểm sát
   - Điều 161. Trả lời kháng nghị của Viện kiểm sát
 - **Chương VII. XỬ LÝ VI PHẠM**
@@ -225,7 +225,7 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 163. Thẩm quyền xử phạt vi phạm hành chính
   - Điều 164. Xử phạt vi phạm và giải quyết khiếu nại, tố cáo về xử phạt vi phạm hành chính trong thi hành án dân sự
   - Điều 165. Xử lý vi phạm
-- **Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC TRONG THI HÀNH ÁN DÂN SỰ**
   - Điều 166. Nhiệm vụ, quyền hạn của Chính phủ trong thi hành án dân sự
   - Điều 167. Nhiệm vụ, quyền hạn của Bộ Tư pháp trong thi hành án dân sự
   - Điều 168. Nhiệm vụ, quyền hạn của Bộ Quốc phòng trong thi hành án dân sự
@@ -494,9 +494,7 @@ d) Tham gia phiên họp của Tòa án xét miễn, giảm nghĩa vụ thi hàn
 
 e) Kháng nghị hành vi, quyết định của Thủ trưởng, Chấp hành viên cơ quan thi hành án dân sự cùng cấp, cấp dưới có vi phạm pháp luật nghiêm trọng xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân; yêu cầu đình chỉ việc thi hành, thu hồi, sửa đổi, bổ sung hoặc hủy bỏ quyết định có vi phạm pháp luật trong việc thi hành án, chấm dứt hành vi vi phạm pháp luật.
 
-### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ
-
-VÀ CHẤP HÀNH VIÊN
+### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ VÀ CHẤP HÀNH VIÊN
 
 ##### Điều 13. Hệ thống tổ chức thi hành án dân sự
 
@@ -2148,9 +2146,7 @@ c) Người có tài sản gắn liền với đất của người phải thi h
 
 3. Đối với tài sản là cây trồng, vật nuôi ngắn ngày chưa đến mùa thu hoạch hoặc tài sản đang trong quy trình sản xuất khép kín chưa kết thúc thì sau khi kê biên, Chấp hành viên chỉ tiến hành xử lý khi đến mùa thu hoạch hoặc khi kết thúc quy trình sản xuất khép kín.
 
-#### Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ,
-
-CHUYỂN QUYỀN SỬ DỤNG ĐẤT
+#### Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT
 
 ##### Điều 114. Thủ tục cưỡng chế trả vật
 
@@ -2224,9 +2220,7 @@ b) Trường hợp tài sản gắn liền với đất có trước khi có b�
 
 3. Việc cưỡng chế giao quyền sử dụng đất cho người trúng đấu giá hoặc cho người nhận quyền sử dụng đất để trừ vào số tiền được thi hành án được thực hiện theo quy định tại khoản 2 Điều này.
 
-#### Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN
-
-HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH
+#### Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH
 
 ##### Điều 118. Cưỡng chế thi hành nghĩa vụ buộc thực hiện công việc nhất định
 
@@ -2268,11 +2262,7 @@ Trường hợp người lao động không chấp nhận công việc được 
 
 ### Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ
 
-#### Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;
-
-TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN,
-
-TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
+#### Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
 
 ##### Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
 
@@ -2376,9 +2366,7 @@ Trường hợp người được thi hành án ủy quyền cho người khác 
 
 3. Trường hợp người được thi hành án đang chấp hành hình phạt tù từ chối nhận lại tiền, tài sản bằng văn bản có xác nhận của Giám thị trại giam, trại tạm giam thì Chấp hành viên xử lý tiền, tài sản để sung quỹ nhà nước hoặc tiêu hủy theo quy định của Luật này.
 
-#### Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG
-
-BIỆN PHÁP KHẨN CẤP TẠM THỜI
+#### Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP KHẨN CẤP TẠM THỜI
 
 ##### Điều 130. Thủ tục thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
 
@@ -2484,13 +2472,9 @@ _13/VBHN-VPQH · Chương V > Mục 4_
 
 _13/VBHN-VPQH · Chương V > Mục 4_
 
-### Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ
+### Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ
 
-VỀ THI HÀNH ÁN DÂN SỰ
-
-#### Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI
-
-VỀ THI HÀNH ÁN DÂN SỰ
+#### Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI VỀ THI HÀNH ÁN DÂN SỰ
 
 ##### Điều 140. Quyền khiếu nại về thi hành án
 
@@ -2744,9 +2728,7 @@ _13/VBHN-VPQH · Chương VI > Mục 1_
 
 8. Việc bồi thường thiệt hại, khắc phục hậu quả do quyết định, hành vi trái pháp luật gây ra.
 
-#### Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO
-
-TRONG THI HÀNH ÁN DÂN SỰ
+#### Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO TRONG THI HÀNH ÁN DÂN SỰ
 
 ##### Điều 154. Người có quyền tố cáo
 
@@ -2828,9 +2810,7 @@ _13/VBHN-VPQH · Chương VI > Mục 2_
 
 Viện kiểm sát kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự theo quy định của pháp luật. Viện kiểm sát có quyền yêu cầu, kiến nghị đối với cơ quan thi hành án dân sự cùng cấp và cấp dưới, cơ quan, tổ chức và cá nhân có trách nhiệm để bảo đảm việc giải quyết khiếu nại, tố cáo có căn cứ, đúng pháp luật.
 
-#### Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ
-
-VỀ THI HÀNH ÁN DÂN SỰ
+#### Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ
 
 ##### Điều 160. Quyền kháng nghị của Viện kiểm sát
 
@@ -2920,9 +2900,7 @@ _13/VBHN-VPQH · Chương VII_
 
 4. Thủ trưởng cơ quan thi hành án dân sự cố ý không ra quyết định thi hành án hoặc ra quyết định về thi hành án trái pháp luật; Chấp hành viên không thi hành đúng bản án, quyết định, trì hoãn việc thi hành án, áp dụng biện pháp cưỡng chế thi hành án trái pháp luật; vi phạm quy chế đạo đức của Chấp hành viên thì bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-### Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC
-
-TRONG THI HÀNH ÁN DÂN SỰ
+### Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC TRONG THI HÀNH ÁN DÂN SỰ
 
 ##### Điều 166. Nhiệm vụ, quyền hạn của Chính phủ trong thi hành án dân sự
 

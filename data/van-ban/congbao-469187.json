@@ -131,10 +131,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA",
-      "noi_dung": [
-        "BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ"
-      ]
+      "tieu_de": "NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ"
     },
     {
       "kind": "dieu",
@@ -204,11 +201,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG",
-      "noi_dung": [
-        "ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ",
-        "AN NINH, TRẬT TỰ Ở CƠ SỞ"
-      ]
+      "tieu_de": "XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ"
     },
     {
       "kind": "muc",
@@ -302,11 +295,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ"
-      ]
+      "tieu_de": "BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",

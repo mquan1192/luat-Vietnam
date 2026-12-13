@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:48:44.247646242+00:00
   - Điều 15. Quyền, nghĩa vụ của người sử dụng dịch vụ viễn thông, thuê bao viễn thông
   - Điều 16. Hoạt động bán buôn trong viễn thông
   - Điều 17. Doanh nghiệp viễn thông có vị trí thống lĩnh thị trường, nhóm doanh nghiệp viễn thông có vị trí thống lĩnh thị trường
-- **Mục 2. THIẾT LẬP MẠNG VIỄN THÔNG**
+- **Mục 2. THIẾT LẬP MẠNG VIỄN THÔNG VÀ CUNG CẤP DỊCH VỤ VIỄN THÔNG**
   - Điều 18. Thiết bị đầu cuối, mạng nội bộ
   - Điều 19. Thiết lập mạng viễn thông
   - Điều 20. Cung cấp dịch vụ viễn thông
@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T05:48:44.247646242+00:00
   - Điều 25. Dịch vụ viễn thông khẩn cấp
   - Điều 26. Dịch vụ trợ giúp tra cứu số thuê bao điện thoại cố định
   - Điều 27. Dịch vụ báo hỏng dịch vụ viễn thông
-- **Mục 3. CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ**
+- **Mục 3. CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ DỊCH VỤ TRUNG TÂM DỮ LIỆU, DỊCH VỤ ĐIỆN TOÁN ĐÁM MÂY**
   - Điều 28. Cung cấp dịch vụ viễn thông cơ bản trên Internet
   - Điều 29. Cung cấp và sử dụng dịch vụ trung tâm dữ liệu, dịch vụ điện toán đám mây
 - **Chương III. VIỄN THÔNG CÔNG ÍCH**
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T05:48:44.247646242+00:00
   - Điều 51. Chuyển nhượng quyền sử dụng mã, số viễn thông, tài nguyên Internet Việt Nam
   - Điều 52. Giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn”
   - Điều 53. Thu hồi mã, số viễn thông, tài nguyên Internet
-- **Chương VII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,**
+- **Chương VII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ DỊCH VỤ VIỄN THÔNG**
   - Điều 54. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
   - Điều 55. Quản lý tiêu chuẩn, quy chuẩn kỹ thuật viễn thông, chất lượng mạng và dịch vụ viễn thông
   - Điều 56. Giá dịch vụ viễn thông
@@ -560,9 +560,7 @@ c) Không cung cấp dịch vụ viễn thông với giá dịch vụ thấp hơ
 
 d) Xây dựng thỏa thuận mẫu khi thực hiện hoạt động bán buôn trong viễn thông theo quy định của Bộ trưởng Bộ Thông tin và Truyền thông.
 
-#### Mục 2. THIẾT LẬP MẠNG VIỄN THÔNG
-
-VÀ CUNG CẤP DỊCH VỤ VIỄN THÔNG
+#### Mục 2. THIẾT LẬP MẠNG VIỄN THÔNG VÀ CUNG CẤP DỊCH VỤ VIỄN THÔNG
 
 ##### Điều 18. Thiết bị đầu cuối, mạng nội bộ
 
@@ -712,9 +710,7 @@ _33/VBHN-VPQH · Chương II > Mục 2_
 
 2. Doanh nghiệp viễn thông có trách nhiệm bảo đảm khả năng truy nhập và cung cấp miễn phí dịch vụ báo hỏng dịch vụ viễn thông cho người sử dụng dịch vụ viễn thông.
 
-#### Mục 3. CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ
-
-DỊCH VỤ TRUNG TÂM DỮ LIỆU, DỊCH VỤ ĐIỆN TOÁN ĐÁM MÂY
+#### Mục 3. CUNG CẤP DỊCH VỤ VIỄN THÔNG CƠ BẢN TRÊN INTERNET VÀ DỊCH VỤ TRUNG TÂM DỮ LIỆU, DỊCH VỤ ĐIỆN TOÁN ĐÁM MÂY
 
 ##### Điều 28. Cung cấp dịch vụ viễn thông cơ bản trên Internet
 
@@ -1348,9 +1344,7 @@ a) Đối với mã, số viễn thông, tài nguyên Internet được phân b�
 
 b) Đối với mã, số viễn thông, tài nguyên Internet được phân bổ, cấp theo phương thức đấu giá quyền sử dụng, mức bồi thường được xác định bằng số tiền trúng đấu giá.
 
-### Chương VII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,
-
-CHẤT LƯỢNG VÀ GIÁ DỊCH VỤ VIỄN THÔNG
+### Chương VII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ DỊCH VỤ VIỄN THÔNG
 
 ##### Điều 54. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
 

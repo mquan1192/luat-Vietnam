@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:41:10.221775226+00:00
   - Điều 8. Quản lý nhà nước về dữ liệu
   - Điều 9. Xây dựng, phát triển dữ liệu trong các cơ quan Đảng, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội
   - Điều 10. Các hành vi bị nghiêm cấm
-- **Chương II. XÂY DỰNG, PHÁT TRIỂN, BẢO VỆ, QUẢN TRỊ, XỬ LÝ, SỬ SỤNG**
+- **Chương II. XÂY DỰNG, PHÁT TRIỂN, BẢO VỆ, QUẢN TRỊ, XỬ LÝ, SỬ SỤNG DỮ LIỆU; QUỸ PHÁT TRIỂN DỮ LIỆU QUỐC GIA**
   - Điều 11. Thu thập, tạo lập dữ liệu
   - Điều 12. Bảo đảm chất lượng dữ liệu
   - Điều 13. Phân loại dữ liệu
@@ -61,7 +61,7 @@ fetched_at: 2026-12-13T05:41:10.221775226+00:00
   - Điều 27. Bảo vệ dữ liệu
   - Điều 28. Tiêu chuẩn, quy chuẩn kỹ thuật về dữ liệu
   - Điều 29. Quỹ phát triển dữ liệu quốc gia
-- **Chương III. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA;**
+- **Chương III. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA; CƠ SỞ DỮ LIỆU TỔNG HỢP QUỐC GIA**
 - **Mục 1. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA**
   - Điều 30. Cơ sở hạ tầng của Trung tâm dữ liệu quốc gia
   - Điều 31. Trách nhiệm của Trung tâm dữ liệu quốc gia
@@ -263,9 +263,7 @@ _42/VBHN-VPQH · Chương I_
 
 4. Cố ý cung cấp dữ liệu sai lệch hoặc không cung cấp dữ liệu theo quy định của pháp luật.
 
-### Chương II. XÂY DỰNG, PHÁT TRIỂN, BẢO VỆ, QUẢN TRỊ, XỬ LÝ, SỬ SỤNG
-
-DỮ LIỆU; QUỸ PHÁT TRIỂN DỮ LIỆU QUỐC GIA
+### Chương II. XÂY DỰNG, PHÁT TRIỂN, BẢO VỆ, QUẢN TRỊ, XỬ LÝ, SỬ SỤNG DỮ LIỆU; QUỸ PHÁT TRIỂN DỮ LIỆU QUỐC GIA
 
 ##### Điều 11. Thu thập, tạo lập dữ liệu
 
@@ -581,9 +579,7 @@ d) Được chi cho các hoạt động khi ngân sách nhà nước bố trí c
 
 4. Chính phủ quy định việc thành lập, quản lý, sử dụng Quỹ phát triển dữ liệu quốc gia.
 
-### Chương III. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA;
-
-CƠ SỞ DỮ LIỆU TỔNG HỢP QUỐC GIA
+### Chương III. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA; CƠ SỞ DỮ LIỆU TỔNG HỢP QUỐC GIA
 
 #### Mục 1. XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA
 

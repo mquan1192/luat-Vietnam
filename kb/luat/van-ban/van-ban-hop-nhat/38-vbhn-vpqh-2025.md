@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:48:35.684172961+00:00
   - Điều 30. Hạn tuổi phục vụ của hạ sĩ quan, sĩ quan Công an nhân dân
   - Điều 31. Nghĩa vụ, trách nhiệm của sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân
   - Điều 32. Những việc sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân không được làm
-- **Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ,**
+- **Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN**
   - Điều 33. Bảo đảm kinh phí và cơ sở vật chất, kỹ thuật phục vụ hoạt động của Công an nhân dân
   - Điều 34. Công nghiệp an ninh
   - Điều 35. Trang bị vũ khí, vật liệu nổ, công cụ hỗ trợ, thiết bị, phương tiện kỹ thuật nghiệp vụ, phương tiện khác
@@ -705,9 +705,7 @@ _38/VBHN-VPQH · Chương IV_
 
 2. Những việc trái với pháp luật, điều lệnh Công an nhân dân và những việc mà pháp luật quy định cán bộ, công chức, viên chức không được làm.
 
-### Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ,
-
-CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN
+### Chương V. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÔNG AN NHÂN DÂN
 
 ##### Điều 33. Bảo đảm kinh phí và cơ sở vật chất, kỹ thuật phục vụ hoạt động của Công an nhân dân
 

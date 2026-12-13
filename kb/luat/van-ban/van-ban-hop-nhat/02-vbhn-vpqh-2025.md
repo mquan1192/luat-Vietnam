@@ -46,14 +46,14 @@ fetched_at: 2026-12-13T05:50:20.616508316+00:00
   - Điều 10. Kiểm soát hạt nhân
   - Điều 11. Hợp tác quốc tế trong lĩnh vực năng lượng nguyên tử
   - Điều 12. Những hành vi bị nghiêm cấm
-- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,**
+- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ**
   - Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
   - Điều 13a. Quy hoạch phát triển điện hạt nhân
   - Điều 14. (được bãi bỏ)
   - Điều 15. Điều chỉnh quy hoạch phát triển, ứng dụng năng lượng nguyên tử, quy hoạch phát triển điện hạt nhân
   - Điều 16. Phát triển nguồn nhân lực
   - Điều 17. Nghiên cứu, phát triển, ứng dụng năng lượng nguyên tử
-- **Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN**
+- **Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN**
   - Điều 18. Công việc bức xạ
   - Điều 19. Báo cáo đánh giá an toàn đối với công việc bức xạ
   - Điều 20. Báo cáo thực trạng an toàn tiến hành công việc bức xạ
@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T05:50:20.616508316+00:00
 - **Chương VI. THĂM DÒ, KHAI THÁC, CHẾ BIẾN QUẶNG PHÓNG XẠ**
   - Điều 58. Báo cáo đánh giá an toàn đối với cơ sở thăm dò, khai thác, chế biến quặng phóng xạ
   - Điều 59. Trách nhiệm của cơ sở thăm dò, khai thác, chế biến quặng phóng xạ trong việc phục hồi môi trường
-- **Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU**
+- **Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN**
 - **Mục 1. VẬN CHUYỂN**
   - Điều 60. Yêu cầu đối với tổ chức, cá nhân vận chuyển vật liệu phóng xạ
   - Điều 61. Đóng gói các kiện hàng phóng xạ để vận chuyển
@@ -366,9 +366,7 @@ _02/VBHN-VPQH · Chương I_
 
 14. Sử dụng sai mục đích, tiết lộ thông tin bí mật trong lĩnh vực năng lượng nguyên tử.
 
-### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,
-
-ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
+### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
 
 ##### Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
 
@@ -422,9 +420,7 @@ _02/VBHN-VPQH · Chương II_
 
 2. Nhà nước khuyến khích tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế tham gia thực hiện chương trình nghiên cứu khoa học và phát triển công nghệ quy định tại khoản 1 Điều này.
 
-### Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN
-
-PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN
+### Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN
 
 ##### Điều 18. Công việc bức xạ
 
@@ -1242,9 +1238,7 @@ _02/VBHN-VPQH · Chương VI_
 
 2. Báo cáo cơ quan quản lý nhà nước có thẩm quyền cấp giấy phép về kết quả thực hiện các biện pháp quy định tại khoản 1 Điều này.
 
-### Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU
-
-PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
+### Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
 
 #### Mục 1. VẬN CHUYỂN
 

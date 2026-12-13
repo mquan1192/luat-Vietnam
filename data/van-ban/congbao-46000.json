@@ -271,10 +271,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA,",
-      "noi_dung": [
-        "GIÁM SÁT HẢI QUAN"
-      ]
+      "tieu_de": "THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA, GIÁM SÁT HẢI QUAN"
     },
     {
       "kind": "muc",
@@ -742,11 +739,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -964,12 +958,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ,",
-        "ĐỊA ĐIỂM THU GOM HÀNG LẺ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ, ĐỊA ĐIỂM THU GOM HÀNG LẺ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1053,11 +1043,8 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI"
-      ]
+      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1140,12 +1127,8 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU",
-        "CÓ LIÊN QUAN ĐẾN QUYỀN SỞ HỮU TRÍ TUỆ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU CÓ LIÊN QUAN ĐẾN QUYỀN SỞ HỮU TRÍ TUỆ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",

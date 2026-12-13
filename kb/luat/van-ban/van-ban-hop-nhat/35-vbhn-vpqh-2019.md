@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:59:41.690932710+00:00
   - Điều 36. Hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch đối với người khuyết tật
   - Điều 37. Tổ chức hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật
   - Điều 38. Trách nhiệm của cơ sở văn hóa, thể dục, thể thao, giải trí và du lịch
-- **Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG,**
+- **Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG**
   - Điều 39. Nhà chung cư và công trình công cộng
   - Điều 40. Lộ trình cải tạo nhà chung cư, công trình công cộng
   - Điều 41. Tham gia giao thông của người khuyết tật
@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:59:41.690932710+00:00
   - Điều 46. Chế độ mai táng phí
   - Điều 47. Cơ sở chăm sóc người khuyết tật
   - Điều 48. Trách nhiệm của cơ sở chăm sóc người khuyết tật
-- **Chương IX. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC**
+- **Chương IX. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VỀ CÔNG TÁC NGƯỜI KHUYẾT TẬT**
   - Điều 49. Cơ quan quản lý nhà nước về công tác người khuyết tật
   - Điều 50. Trách nhiệm của bộ, cơ quan ngang bộ và Ủy ban nhân dân các cấp
 - **Chương X. ĐIỀU KHOẢN THI HÀNH**
@@ -673,9 +673,7 @@ _35/VBHN-VPQH · Chương VI_
 
 3. Dụng cụ, trang thiết bị phục vụ cho hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật phải bảo đảm an toàn, thuận tiện và phù hợp với đặc điểm của người khuyết tật.
 
-### Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG,
-
-CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG
+### Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG
 
 ##### Điều 39. Nhà chung cư và công trình công cộng
 
@@ -823,9 +821,7 @@ _35/VBHN-VPQH · Chương VIII_
 
 2. Thực hiện cải tạo, nâng cấp cơ sở vật chất chưa bảo đảm điều kiện tiếp cận đối với người khuyết tật.
 
-### Chương IX. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC
-
-VỀ CÔNG TÁC NGƯỜI KHUYẾT TẬT
+### Chương IX. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VỀ CÔNG TÁC NGƯỜI KHUYẾT TẬT
 
 ##### Điều 49. Cơ quan quản lý nhà nước về công tác người khuyết tật
 

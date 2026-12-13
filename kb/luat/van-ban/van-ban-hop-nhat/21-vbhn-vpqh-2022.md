@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:55:29.744016960+00:00
   - Điều 4. Nguyên tắc bảo vệ môi trường
   - Điều 5. Chính sách của Nhà nước về bảo vệ môi trường
   - Điều 6. Các hành vi bị nghiêm cấm trong hoạt động bảo vệ môi trường
-- **Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG,**
+- **Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG, DI SẢN THIÊN NHIÊN**
 - **Mục 1. BẢO VỆ MÔI TRƯỜNG NƯỚC**
   - Điều 7. Quy định chung về bảo vệ môi trường nước mặt
   - Điều 8. Hoạt động bảo vệ môi trường nước mặt
@@ -62,16 +62,16 @@ fetched_at: 2026-12-13T05:55:29.744016960+00:00
 - **Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN**
   - Điều 20. Di sản thiên nhiên
   - Điều 21. Nội dung bảo vệ môi trường di sản thiên nhiên
-- **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH**
+- **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH**
   - Điều 22. Chiến lược bảo vệ môi trường quốc gia
   - Điều 23. Quy hoạch bảo vệ môi trường quốc gia
   - Điều 24. Nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
-- **Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC,**
+- **Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG**
 - **Mục 1. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC**
   - Điều 25. Đối tượng phải thực hiện đánh giá môi trường chiến lược
   - Điều 26. Thực hiện đánh giá môi trường chiến lược
   - Điều 27. Nội dung đánh giá môi trường chiến lược
-- **Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ,**
+- **Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ, ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG**
   - Điều 28. Tiêu chí về môi trường để phân loại dự án đầu tư
   - Điều 29. Đánh giá sơ bộ tác động môi trường
 - **Mục 3. ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG**
@@ -96,8 +96,8 @@ fetched_at: 2026-12-13T05:55:29.744016960+00:00
   - Điều 47. Quyền, nghĩa vụ của chủ dự án đầu tư, cơ sở được cấp giấy phép môi trường
   - Điều 48. Trách nhiệm của cơ quan cấp giấy phép môi trường
   - Điều 49. Đăng ký môi trường
-- **Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,**
-- **Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,**
+- **Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC**
+- **Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ**
   - Điều 50. Bảo vệ môi trường đối với khu kinh tế
   - Điều 51. Bảo vệ môi trường đối với khu sản xuất, kinh doanh, dịch vụ tập trung
   - Điều 52. Bảo vệ môi trường đối với cụm công nghiệp
@@ -122,7 +122,7 @@ fetched_at: 2026-12-13T05:55:29.744016960+00:00
   - Điều 69. Bảo vệ môi trường trong quản lý chất ô nhiễm khó phân hủy và nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị có chứa chất ô nhiễm khó phân hủy
   - Điều 70. Bảo vệ môi trường trong nhập khẩu, tạm nhập, tái xuất, quá cảnh hàng hóa
   - Điều 71. Bảo vệ môi trường trong nhập khẩu phế liệu từ nước ngoài
-- **Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT**
+- **Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT Ô NHIỄM KHÁC**
 - **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ CHẤT THẢI**
   - Điều 72. Yêu cầu về quản lý chất thải
   - Điều 73. Giảm thiểu, tái sử dụng, tái chế và xử lý chất thải nhựa, phòng, chống ô nhiễm rác thải nhựa đại dương
@@ -360,9 +360,7 @@ _21/VBHN-VPQH · Chương I_
 
 14. Lợi dụng chức vụ, quyền hạn để làm trái quy định của pháp luật về bảo vệ môi trường.
 
-### Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG,
-
-DI SẢN THIÊN NHIÊN
+### Chương II. BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG, DI SẢN THIÊN NHIÊN
 
 #### Mục 1. BẢO VỆ MÔI TRƯỜNG NƯỚC
 
@@ -658,11 +656,7 @@ _21/VBHN-VPQH · Chương II > Mục 4_
 
 4. Chính phủ quy định chi tiết khoản 1 Điều này.
 
-### Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH
-
-BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ
-
-MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH
+### Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH
 
 ##### Điều 22. Chiến lược bảo vệ môi trường quốc gia
 
@@ -712,11 +706,7 @@ _21/VBHN-VPQH · Chương III_
 
 3. Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh xây dựng nội dung bảo vệ môi trường trong quy hoạch tỉnh.
 
-### Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC,
-
-ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG,
-
-GIẤY PHÉP MÔI TRƯỜNG
+### Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG
 
 #### Mục 1. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC
 
@@ -784,9 +774,7 @@ l) Vấn đề cần lưu ý về bảo vệ môi trường (nếu có), kiến 
 
 3. Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết Điều này.
 
-#### Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ,
-
-ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG
+#### Mục 2. TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ, ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG
 
 ##### Điều 28. Tiêu chí về môi trường để phân loại dự án đầu tư
 
@@ -1418,15 +1406,9 @@ d) Cập nhật dữ liệu về đăng ký môi trường vào hệ thống th�
 
 9. Bộ trưởng Bộ Tài nguyên và Môi trường quy định mẫu đăng ký môi trường và hướng dẫn việc tiếp nhận đăng ký môi trường.
 
-### Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,
+### Chương V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC
 
-KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN;
-
-TRONG MỘT SỐ LĨNH VỰC
-
-#### Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,
-
-KINH DOANH, DỊCH VỤ
+#### Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ
 
 ##### Điều 50. Bảo vệ môi trường đối với khu kinh tế
 
@@ -2078,9 +2060,7 @@ d) Có văn bản cam kết về việc tái xuất hoặc xử lý phế liệu
 
 3. Chính phủ quy định chi tiết khoản 2 Điều này.
 
-### Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT
-
-Ô NHIỄM KHÁC
+### Chương VI. QUẢN LÝ CHẤT THẢI VÀ KIỂM SOÁT CÁC CHẤT Ô NHIỄM KHÁC
 
 #### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ CHẤT THẢI
 

@@ -599,11 +599,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUYỀN SỬ DỤNG ĐẤT"
-      ]
+      "tieu_de": "CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI QUYỀN SỬ DỤNG ĐẤT",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -762,11 +759,8 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "CHUYỂN NHƯỢNG TOÀN BỘ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "HOẶC MỘT PHẦN DỰ ÁN BẤT ĐỘNG SẢN"
-      ]
+      "tieu_de": "CHUYỂN NHƯỢNG TOÀN BỘ HOẶC MỘT PHẦN DỰ ÁN BẤT ĐỘNG SẢN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -871,10 +865,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH",
-      "noi_dung": [
-        "TRONG TƯƠNG LAI"
-      ]
+      "tieu_de": "KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH TRONG TƯƠNG LAI"
     },
     {
       "kind": "dieu",

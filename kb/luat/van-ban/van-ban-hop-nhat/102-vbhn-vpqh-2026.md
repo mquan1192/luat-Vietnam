@@ -111,8 +111,8 @@ fetched_at: 2026-12-13T05:39:01.193325454+00:00
   - Điều 67. Quỹ bù trừ
   - Điều 68. Tạm ngừng, đình chỉ, khôi phục hoạt động đăng ký, lưu ký, bù trừ, thanh toán chứng khoán của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam và công ty con
   - Điều 69. Ngân hàng thanh toán
-- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ**
-- **Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG**
+- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
+- **Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN**
   - Điều 70. Thẩm quyền cấp, cấp lại, điều chỉnh, thu hồi Giấy phép thành lập và hoạt động kinh doanh chứng khoán
   - Điều 71. Đăng ký doanh nghiệp, đăng ký kinh doanh
   - Điều 72. Nghiệp vụ kinh doanh của công ty chứng khoán
@@ -128,7 +128,7 @@ fetched_at: 2026-12-13T05:39:01.193325454+00:00
   - Điều 82. Tên của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
   - Điều 83. Công bố thông tin hoạt động
   - Điều 84. Ngày chính thức hoạt động
-- **Mục 2. HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN,**
+- **Mục 2. HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
   - Điều 85. Duy trì các điều kiện cấp Giấy phép thành lập và hoạt động kinh doanh chứng khoán
   - Điều 86. Hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán và chi nhánh, văn phòng đại diện công ty chứng khoán, công ty quản lý quỹ nước ngoài tại Việt Nam
   - Điều 87. Những hoạt động phải được Ủy ban Chứng khoán Nhà nước chấp thuận
@@ -137,7 +137,7 @@ fetched_at: 2026-12-13T05:39:01.193325454+00:00
   - Điều 90. Nghĩa vụ của công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty quản lý quỹ nước ngoài tại Việt Nam
   - Điều 91. Hạn chế đối với công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán và công ty quản lý quỹ nước ngoài tại Việt Nam
   - Điều 92. An toàn tài chính
-- **Mục 3. TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI**
+- **Mục 3. TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN**
   - Điều 93. Tổ chức lại công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
   - Điều 94. Đình chỉ hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán và công ty quản lý quỹ nước ngoài tại Việt Nam
   - Điều 95. Thu hồi Giấy phép thành lập và hoạt động kinh doanh chứng khoán của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán và công ty quản lý quỹ nước ngoài tại Việt Nam
@@ -181,7 +181,7 @@ fetched_at: 2026-12-13T05:39:01.193325454+00:00
   - Điều 126. Công bố thông tin của Sở giao dịch chứng khoán Việt Nam và công ty con, Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam
   - Điều 127. Công bố thông tin của cổ đông lớn, nhóm người có liên quan sở hữu từ 5% trở lên số cổ phiếu có quyền biểu quyết của công ty đại chúng; nhà đầu tư, nhóm người có liên quan sở hữu từ 5% trở lên chứng chỉ quỹ của quỹ đóng; nhóm nhà đầu tư nước ngoài có liên quan sở hữu từ 5% trở lên số cổ phiếu có quyền biểu quyết của 01 tổ chức phát hành hoặc từ 5% trở lên chứng chỉ quỹ của quỹ đóng
   - Điều 128. Công bố thông tin của người nội bộ và người có liên quan của người nội bộ
-- **Chương IX. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP**
+- **Chương IX. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI**
   - Điều 129. Thanh tra chứng khoán
   - Điều 130. Nhiệm vụ, quyền hạn của Ủy ban Chứng khoán Nhà nước trong thanh tra, kiểm tra, xử lý vi phạm pháp luật về chứng khoán và thị trường chứng khoán
   - Điều 131. Trách nhiệm phối hợp của các cơ quan, tổ chức, cá nhân trong thanh tra, kiểm tra, xử lý vi phạm pháp luật về chứng khoán và thị trường chứng khoán
@@ -1903,13 +1903,9 @@ c) Ngân hàng thương mại được lựa chọn là ngân hàng thanh toán 
 
 4. Chính phủ quy định hồ sơ, trình tự, thủ tục đăng ký làm ngân hàng thanh toán.
 
-### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ
+### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
-QUỸ ĐẦU TƯ CHỨNG KHOÁN
-
-#### Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG
-
-KINH DOANH CHỨNG KHOÁN
+#### Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN
 
 ##### Điều 70. Thẩm quyền cấp, cấp lại, điều chỉnh, thu hồi Giấy phép thành lập và hoạt động kinh doanh chứng khoán
 
@@ -2221,9 +2217,7 @@ c) Điều lệ đã được Đại hội đồng cổ đông, Hội đồng th
 
 5. Công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán và công ty quản lý quỹ nước ngoài tại Việt Nam được cấp giấy phép phải thông báo cho Ủy ban Chứng khoán Nhà nước về việc đáp ứng quy định tại khoản 3 và khoản 4 Điều này ít nhất là 15 ngày trước ngày chính thức hoạt động. Ủy ban Chứng khoán Nhà nước đình chỉ việc chính thức hoạt động khi công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán và công ty quản lý quỹ nước ngoài tại Việt Nam không đáp ứng quy định tại khoản 3 và khoản 4 Điều này.
 
-#### Mục 2. HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN,
-
-CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
+#### Mục 2. HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
 ##### Điều 85. Duy trì các điều kiện cấp Giấy phép thành lập và hoạt động kinh doanh chứng khoán
 
@@ -2383,11 +2377,7 @@ _102/VBHN-VPQH · Chương VI > Mục 2_
 
 Ủy ban Chứng khoán Nhà nước đưa vào diện cảnh báo, kiểm soát, kiểm soát đặc biệt và áp dụng các biện pháp xử lý đối với trường hợp không đáp ứng chỉ tiêu an toàn tài chính.
 
-#### Mục 3. TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI
-
-GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG
-
-KINH DOANH CHỨNG KHOÁN
+#### Mục 3. TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN
 
 ##### Điều 93. Tổ chức lại công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
 
@@ -3163,9 +3153,7 @@ _102/VBHN-VPQH · Chương VIII_
 
 2. Quy định tại khoản 1 Điều này không áp dụng đối với trường hợp quỹ hoán đổi danh mục thực hiện giao dịch hoán đổi hoặc giá trị chứng khoán giao dịch chưa đạt giá trị tối thiểu phải công bố thông tin và các trường hợp khác theo quy định của pháp luật.
 
-### Chương IX. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP
-
-VÀ BỒI THƯỜNG THIỆT HẠI
+### Chương IX. THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI
 
 ##### Điều 129. Thanh tra chứng khoán
 

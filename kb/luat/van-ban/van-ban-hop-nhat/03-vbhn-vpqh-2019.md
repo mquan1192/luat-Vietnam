@@ -40,20 +40,20 @@ fetched_at: 2026-12-13T06:01:06.978410430+00:00
   - Điều 4. Quản lý nhà nước đối với lực lượng Quản lý thị trường
   - Điều 5. Nguyên tắc hoạt động của lực lượng Quản lý thị trường
   - Điều 6. Xây dựng lực lượng Quản lý thị trường
-- **Chương II. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN,**
+- **Chương II. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN, VÀ TỔ CHỨC CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 7. Vị trí, chức năng của lực lượng Quản lý thị trường
   - Điều 8. Nhiệm vụ và quyền hạn của lực lượng Quản lý thị trường
   - Điều 9. Tổ chức của lực lượng Quản lý thị trường
   - Điều 10. Công chức Quản lý thị trường
   - Điều 11. Những việc công chức Quản lý thị trường không được làm
-- **Chương III. THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA,**
+- **Chương III. THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA QUẢN LÝ THỊ TRƯỜNG VÀ QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA**
 - **Mục 1. THẺ KIỂM TRA THỊ TRƯỜNG**
   - Điều 12. Thẻ kiểm tra thị trường
   - Điều 13. Cấp lần đầu thẻ kiểm tra thị trường
   - Điều 14. Cấp lại thẻ kiểm tra thị trường
   - Điều 15. Thu hồi, tạm đình chỉ sử dụng thẻ kiểm tra thị trường
   - Điều 16. Thẩm quyền cấp lần đầu, cấp lại, thu hồi, tạm đình chỉ sử dụng thẻ kiểm tra thị trường
-- **Mục 2. HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH**
+- **Mục 2. HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 17. Phạm vi kiểm tra
   - Điều 18. Hình thức kiểm tra
   - Điều 19. Quyết định kiểm tra
@@ -67,22 +67,22 @@ fetched_at: 2026-12-13T06:01:06.978410430+00:00
   - Điều 27. Xử lý kết quả kiểm tra
   - Điều 28. Quản lý, lưu trữ hồ sơ kiểm tra
   - Điều 29. Hoạt động thanh tra chuyên ngành của lực lượng Quản lý thị trường
-- **Mục 3. QUYỀN, TRÁCH NHIỆM CỦA**
+- **Mục 3. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA**
   - Điều 30. Quyền của tổ chức, cá nhân được kiểm tra
   - Điều 31. Trách nhiệm của tổ chức, cá nhân được kiểm tra
-- **Chương IV. CÁC BIỆN PHÁP NGHIỆP VỤ**
+- **Chương IV. CÁC BIỆN PHÁP NGHIỆP VỤ CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 32. Các biện pháp nghiệp vụ
   - Điều 33. Nội dung hoạt động của các biện pháp nghiệp vụ
-- **Chương V. PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA**
+- **Chương V. PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 34. Nguyên tắc phối hợp
   - Điều 35. Nội dung phối hợp
   - Điều 36. Cơ quan chủ trì kiểm tra
   - Điều 37. Trách nhiệm của cơ quan chủ trì, cơ quan phối hợp
-- **Chương VI. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH**
+- **Chương VI. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 38. Bảo đảm hoạt động của lực lượng Quản lý thị trường
   - Điều 39. Phương tiện làm việc, trang phục của lực lượng Quản lý thị trường
   - Điều 40. Chế độ, chính sách đối với công chức Quản lý thị trường
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI HOẠT ĐỘNG CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG**
   - Điều 41. Trách nhiệm của Bộ Công Thương
   - Điều 42. Trách nhiệm của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
   - Điều 43. Trách nhiệm của Ủy ban nhân dân các cấp
@@ -197,9 +197,7 @@ _03/VBHN-VPQH · Chương I_
 
 3. Nhà nước tuyển chọn, đào tạo nguồn nhân lực và đầu tư cơ sở vật chất hiện đại để bảo đảm lực lượng Quản lý thị trường đáp ứng yêu cầu nhiệm vụ được giao.
 
-### Chương II. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN,
-
-VÀ TỔ CHỨC CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+### Chương II. VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN, VÀ TỔ CHỨC CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 7. Vị trí, chức năng của lực lượng Quản lý thị trường
 
@@ -271,11 +269,7 @@ _03/VBHN-VPQH · Chương II_
 
 5. Những việc công chức không được làm theo quy định của pháp luật về cán bộ, công chức.
 
-### Chương III. THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA,
-
-THANH TRA CHUYÊN NGÀNH CỦA QUẢN LÝ THỊ TRƯỜNG VÀ
-
-QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA
+### Chương III. THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA QUẢN LÝ THỊ TRƯỜNG VÀ QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA
 
 #### Mục 1. THẺ KIỂM TRA THỊ TRƯỜNG
 
@@ -359,9 +353,7 @@ Người đứng đầu cơ quan Quản lý thị trường ở trung ương có
 
 3. Người đứng đầu cơ quan Quản lý thị trường các cấp, Trưởng đoàn kiểm tra nội bộ có quyền kiến nghị cấp có thẩm quyền quyết định thu hồi, tạm đình chỉ sử dụng thẻ kiểm tra thị trường nếu phát hiện có hành vi vi phạm của công chức quản lý thị trường.
 
-#### Mục 2. HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH
-
-CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+#### Mục 2. HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 17. Phạm vi kiểm tra
 
@@ -577,9 +569,7 @@ _03/VBHN-VPQH · Chương III > Mục 2_
 
 2. Hoạt động thanh tra chuyên ngành của lực lượng Quản lý thị trường được thực hiện theo quy định của pháp luật về thanh tra chuyên ngành.
 
-#### Mục 3. QUYỀN, TRÁCH NHIỆM CỦA
-
-TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA
+#### Mục 3. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA
 
 ##### Điều 30. Quyền của tổ chức, cá nhân được kiểm tra
 
@@ -613,9 +603,7 @@ _03/VBHN-VPQH · Chương III > Mục 3_
 
 6. Không được trốn tránh, cản trở, trì hoãn, chống đối việc kiểm tra hợp pháp hoặc đe dọa, lăng mạ, dụ dỗ, mua chuộc, hối lộ dưới mọi hình thức đối với thành viên Đoàn kiểm tra.
 
-### Chương IV. CÁC BIỆN PHÁP NGHIỆP VỤ
-
-CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+### Chương IV. CÁC BIỆN PHÁP NGHIỆP VỤ CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 32. Các biện pháp nghiệp vụ
 
@@ -681,9 +669,7 @@ b) Xây dựng, phân loại, quản lý và sử dụng cơ sở cung cấp th�
 
 c) Thẩm tra, xác minh bằng văn bản theo quy định đối với tin tức và tài liệu do cộng tác viên cung cấp.
 
-### Chương V. PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA
-
-CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+### Chương V. PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 34. Nguyên tắc phối hợp
 
@@ -745,9 +731,7 @@ b) Cử người tham gia, hỗ trợ phương tiện hoặc có ý kiến chuy�
 
 d) Tổ chức triển khai thực hiện các yêu cầu phối hợp của cơ quan chủ trì.
 
-### Chương VI. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH
-
-ĐỐI VỚI LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+### Chương VI. BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 38. Bảo đảm hoạt động của lực lượng Quản lý thị trường
 
@@ -777,9 +761,7 @@ _03/VBHN-VPQH · Chương VI_
 
 3. Công chức Quản lý thị trường bị thương hoặc hy sinh trong khi thi hành công vụ được hưởng chế độ, chính sách theo quy định của pháp luật về ưu đãi người có công với cách mạng.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI
-
-HOẠT ĐỘNG CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI HOẠT ĐỘNG CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG
 
 ##### Điều 41. Trách nhiệm của Bộ Công Thương
 

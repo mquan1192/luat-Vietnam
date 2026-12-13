@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 9. Giám sát của cộng đồng đối với tài sản công
   - Điều 10. Các hành vi bị nghiêm cấm trong quản lý, sử dụng tài sản công
   - Điều 11. Xử lý vi phạm pháp luật về quản lý, sử dụng tài sản công
-- **Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG**
+- **Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TÀI SẢN CÔNG**
   - Điều 12. Nội dung quản lý nhà nước về tài sản công
   - Điều 13. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 14. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
@@ -54,18 +54,18 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 17. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
   - Điều 18. Nhiệm vụ, quyền hạn của Ủy ban nhân dân các cấp
   - Điều 19. Thực hiện nhiệm vụ quản lý tài sản công
-- **Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
-- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 20. Tài sản công tại cơ quan, tổ chức, đơn vị
   - Điều 21. Cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
   - Điều 22. Quyền và nghĩa vụ của cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
   - Điều 23. Quyền và nghĩa vụ của người đứng đầu cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công
-- **Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ**
   - Điều 24. Tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 25. Nguyên tắc ban hành tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 26. Thẩm quyền ban hành tiêu chuẩn, định mức sử dụng tài sản công
   - Điều 27. Trách nhiệm kiểm tra việc tuân thủ tiêu chuẩn, định mức sử dụng tài sản công
-- **Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC**
   - Điều 28. Hình thành tài sản công tại cơ quan nhà nước
   - Điều 29. Nhà nước giao tài sản bằng hiện vật cho cơ quan nhà nước
   - Điều 30. Đầu tư xây dựng trụ sở làm việc của cơ quan nhà nước
@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 47. Xử lý tài sản công trong trường hợp bị mất, bị hủy hoại
   - Điều 48. Quản lý, sử dụng số tiền thu được từ xử lý tài sản công tại cơ quan nhà nước
   - Điều 49. Quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài
-- **Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP**
   - Điều 50. Hình thành tài sản công tại đơn vị sự nghiệp công lập
   - Điều 51. Đầu tư xây dựng cơ sở hoạt động sự nghiệp
   - Điều 52. Mua sắm tài sản công phục vụ hoạt động của đơn vị sự nghiệp công lập
@@ -104,7 +104,7 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 61. Khấu hao và hao mòn tài sản cố định tại đơn vị sự nghiệp công lập
   - Điều 62. Xử lý tài sản công tại đơn vị sự nghiệp công lập
   - Điều 63. Xử lý tài sản công trong trường hợp chuyển đổi mô hình hoạt động của đơn vị sự nghiệp công lập
-- **Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN**
   - Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
   - Điều 65. Quản lý, sử dụng tài sản đặc biệt, tài sản chuyên dùng tại đơn vị lực lượng vũ trang nhân dân
   - Điều 66. Quản lý, sử dụng tài sản phục vụ công tác quản lý tại đơn vị lực lượng vũ trang nhân dân
@@ -113,17 +113,17 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 68. Quản lý, sử dụng tài sản công tại Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội
   - Điều 69. Quản lý, sử dụng tài sản công tại tổ chức chính trị xã hội - nghề nghiệp
   - Điều 70. Quản lý, sử dụng tài sản công tại tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội
-- **Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC**
   - Điều 71. Tài sản công tại cơ quan dự trữ nhà nước
   - Điều 72. Quản lý, sử dụng tài sản công phục vụ hoạt động của cơ quan dự trữ nhà nước
   - Điều 73. Quản lý, sử dụng hàng hóa, vật tư thuộc Danh mục hàng dự trữ quốc gia
 - **Chương IV. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG**
-- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG**
   - Điều 74. Quản lý, sử dụng tài sản kết cấu hạ tầng
   - Điều 75. Đối tượng được giao quản lý tài sản kết cấu hạ tầng
   - Điều 76. Quyền và nghĩa vụ của đối tượng được giao quản lý tài sản kết cấu hạ tầng
   - Điều 77. Tài sản kết cấu hạ tầng giao cho đối tượng quản lý
-- **Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI,**
+- **Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI, BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG**
   - Điều 78. Hồ sơ, thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản kết cấu hạ tầng
   - Điều 79. Bảo trì tài sản kết cấu hạ tầng
 - **Mục 3. KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG**
@@ -144,22 +144,22 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 92. Thanh lý tài sản kết cấu hạ tầng
   - Điều 93. Xử lý tài sản kết cấu hạ tầng trong trường hợp bị mất, bị hủy hoại
   - Điều 94. Quản lý, sử dụng số tiền thu được từ xử lý tài sản kết cấu hạ tầng
-- **Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG**
+- **Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ**
   - Điều 95. Đầu tư xây dựng, quản lý, khai thác tài sản kết cấu hạ tầng theo hình thức đối tác công tư
   - Điều 96. Chuyển giao tài sản được hình thành thông qua quá trình thực hiện dự án theo hình thức đối tác công tư cho Nhà nước
-- **Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG**
+- **Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI DOANH NGHIỆP**
   - Điều 97. Tài sản công tại doanh nghiệp
   - Điều 98. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý và đã được tính thành phần vốn nhà nước tại doanh nghiệp
   - Điều 99. Quản lý, sử dụng tài sản công do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp
-- **Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN**
-- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN**
+- **Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC, TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN**
+- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC**
   - Điều 100. Tài sản của dự án sử dụng vốn nhà nước
   - Điều 101. Hình thành tài sản của dự án
   - Điều 102. Sử dụng tài sản phục vụ hoạt động của dự án
   - Điều 103. Xử lý tài sản phục vụ hoạt động của dự án
   - Điều 104. Xử lý tài sản là kết quả của dự án
   - Điều 105. (Được bãi bỏ)
-- **Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP**
+- **Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN**
   - Điều 106. Tài sản được xác lập quyền sở hữu toàn dân
   - Điều 107. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân
   - Điều 108. Bảo quản tài sản được xác lập quyền sở hữu toàn dân
@@ -167,22 +167,22 @@ fetched_at: 2026-12-13T05:45:57.118923801+00:00
   - Điều 110. Trình tự, thủ tục xử lý tài sản được xác lập quyền sở hữu toàn dân
   - Điều 111. Tổ chức xử lý tài sản được xác lập quyền sở hữu toàn dân
   - Điều 112. Quản lý số tiền thu được từ việc xử lý tài sản được xác lập quyền sở hữu toàn dân
-- **Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC**
-- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC**
+- **Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN**
+- **Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI**
   - Điều 113. Quản lý, sử dụng, khai thác nguồn lực tài chính từ đất đai
   - Điều 114. Khai thác nguồn lực tài chính từ đất đai
   - Điều 115. Thu tiền sử dụng đất, tiền thuê đất, thuê mặt nước
   - Điều 116. Thu thuế, phí, lệ phí liên quan đến đất đai
   - Điều 117. Sử dụng giá trị quyền sử dụng đất để thanh toán cho nhà đầu tư khi thực hiện dự án đầu tư xây dựng công trình theo hình thức hợp đồng xây dựng - chuyển giao
   - Điều 118. (được bãi bỏ)
-- **Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC**
+- **Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN**
   - Điều 119. Tài nguyên
   - Điều 120. Quản lý, sử dụng, khai thác nguồn lực tài chính từ tài nguyên
   - Điều 121. Khai thác nguồn lực tài chính từ tài nguyên
   - Điều 122. Thu tiền cấp quyền khai thác tài nguyên, thu tiền sử dụng tài nguyên, tiền thuê tài nguyên
   - Điều 123. Thu thuế tài nguyên, phí, lệ phí trong quản lý, sử dụng, khai thác tài nguyên
   - Điều 124. Quản lý, sử dụng các khoản thu từ khai thác tài nguyên
-- **Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG**
+- **Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG**
   - Điều 125. Hệ thống thông tin về tài sản công
   - Điều 126. Trách nhiệm xây dựng Hệ thống thông tin về tài sản công
   - Điều 127. Cơ sở dữ liệu quốc gia về tài sản công
@@ -459,11 +459,7 @@ _97/VBHN-VPQH · Chương I_
 
 2. Người đứng đầu cơ quan, tổ chức, đơn vị có trách nhiệm giải trình và phải chịu trách nhiệm hoặc liên đới chịu trách nhiệm nếu để xảy ra vi phạm pháp luật về quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị mình; tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-### Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG
-
-VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC
-
-ĐỐI VỚI TÀI SẢN CÔNG
+### Chương II. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TÀI SẢN CÔNG
 
 ##### Điều 12. Nội dung quản lý nhà nước về tài sản công
 
@@ -605,13 +601,9 @@ b) Trực tiếp quản lý, xử lý đối với một số loại tài sản 
 
 4. Các cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp xã giúp Ủy ban nhân dân cùng cấp thực hiện nhiệm vụ quản lý nhà nước, trực tiếp quản lý, xử lý đối với tài sản công thuộc ngành, lĩnh vực theo quy định của pháp luật.
 
-### Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
+### Chương III. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
-
-#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 20. Tài sản công tại cơ quan, tổ chức, đơn vị
 
@@ -699,9 +691,7 @@ d) Giải quyết khiếu nại, tố cáo theo thẩm quyền và chịu trách
 
 đ) Nghĩa vụ khác theo quy định của pháp luật.
 
-#### Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+#### Mục 2. TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
 
 ##### Điều 24. Tiêu chuẩn, định mức sử dụng tài sản công
 
@@ -765,9 +755,7 @@ _97/VBHN-VPQH · Chương III > Mục 2_
 
 4. Trong quá trình kiểm tra, nếu phát hiện có hành vi vi phạm tiêu chuẩn, định mức sử dụng tài sản công, cơ quan, tổ chức, đơn vị quy định tại khoản 1 và khoản 2 Điều này phải kịp thời xử lý theo thẩm quyền hoặc kiến nghị cơ quan, người có thẩm quyền xử lý theo quy định của pháp luật.
 
-#### Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN NHÀ NƯỚC
+#### Mục 3. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 28. Hình thành tài sản công tại cơ quan nhà nước
 
@@ -1197,9 +1185,7 @@ c) Pháp luật của Việt Nam.
 
 3. Chính phủ quy định chi tiết chế độ quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài.
 
-#### Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+#### Mục 4. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
 
 ##### Điều 50. Hình thành tài sản công tại đơn vị sự nghiệp công lập
 
@@ -1471,9 +1457,7 @@ e) Sau khi nhận bàn giao, doanh nghiệp được chuyển đổi từ đơn 
 
 2. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN
+#### Mục 5. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN
 
 ##### Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
 
@@ -1625,9 +1609,7 @@ Việc sử dụng tài sản công được giao vào mục đích kinh doanh, 
 
 3. Việc quản lý, sử dụng đối với tài sản không thuộc trường hợp quy định tại khoản 2 Điều này được thực hiện theo quy định của pháp luật về dân sự, pháp luật có liên quan và Điều lệ của tổ chức.
 
-#### Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC
+#### Mục 7. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC
 
 ##### Điều 71. Tài sản công tại cơ quan dự trữ nhà nước
 
@@ -1665,9 +1647,7 @@ Việc quản lý, sử dụng hàng hóa, vật tư thuộc Danh mục hàng d�
 
 ### Chương IV. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG
 
-#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG
-
-TÀI SẢN KẾT CẤU HẠ TẦNG
+#### Mục 1. QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG
 
 ##### Điều 74. Quản lý, sử dụng tài sản kết cấu hạ tầng
 
@@ -1747,9 +1727,7 @@ _97/VBHN-VPQH · Chương IV > Mục 1_
 
 5. Tài sản kết cấu hạ tầng khác theo quy định của pháp luật.
 
-#### Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI,
-
-BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG
+#### Mục 2. HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI, BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG
 
 ##### Điều 78. Hồ sơ, thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản kết cấu hạ tầng
 
@@ -2061,9 +2039,7 @@ d) Chi phí tổ chức bán;
 
 đ) Chi phí hợp lý khác có liên quan.
 
-#### Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG
-
-ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ
+#### Mục 5. QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ
 
 ##### Điều 95. Đầu tư xây dựng, quản lý, khai thác tài sản kết cấu hạ tầng theo hình thức đối tác công tư
 
@@ -2099,9 +2075,7 @@ Cơ quan nhà nước có thẩm quyền tổ chức quản lý, vận hành tà
 
 c) Trường hợp chuyển giao tài sản theo hợp đồng nhưng sau đó nhà đầu tư được quyền kinh doanh hoặc được quyền cung cấp dịch vụ trên cơ sở vận hành, khai thác tài sản đó trong một thời gian nhất định theo hợp đồng thì việc quản lý, khai thác tài sản được thực hiện theo quy định tại các khoản 3, 4 và 5 Điều 95 của Luật này.
 
-### Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG
-
-TẠI DOANH NGHIỆP
+### Chương V. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI DOANH NGHIỆP
 
 ##### Điều 97. Tài sản công tại doanh nghiệp
 
@@ -2139,13 +2113,9 @@ d) Số tiền thu được từ khai thác tài sản công được sử dụn
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN
+### Chương VI. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC, TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN
 
-NHÀ NƯỚC, TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN
-
-#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN
-
-CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC
+#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC
 
 ##### Điều 100. Tài sản của dự án sử dụng vốn nhà nước
 
@@ -2235,9 +2205,7 @@ d) Giao doanh nghiệp quản lý, sử dụng;
 
 _97/VBHN-VPQH · Chương VI > Mục 1_
 
-#### Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP
-
-QUYỀN SỞ HỮU TOÀN DÂN
+#### Mục 2. CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN
 
 ##### Điều 106. Tài sản được xác lập quyền sở hữu toàn dân
 
@@ -2365,13 +2333,9 @@ _97/VBHN-VPQH · Chương VI > Mục 2_
 
 Số tiền thu được từ việc xử lý tài sản được xác lập quyền sở hữu toàn dân được nộp vào tài khoản tạm giữ tại Kho bạc Nhà nước, sau khi trừ đi các chi phí có liên quan, phần còn lại được nộp toàn bộ vào ngân sách nhà nước.
 
-### Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC
+### Chương VII. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN
 
-NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN
-
-#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC
-
-NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI
+#### Mục 1. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI
 
 ##### Điều 113. Quản lý, sử dụng, khai thác nguồn lực tài chính từ đất đai
 
@@ -2425,9 +2389,7 @@ Việc sử dụng giá trị quyền sử dụng đất để thanh toán cho n
 
 _97/VBHN-VPQH · Chương VII > Mục 1_
 
-#### Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC
-
-NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN
+#### Mục 2. CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN
 
 ##### Điều 119. Tài nguyên
 
@@ -2489,9 +2451,7 @@ _97/VBHN-VPQH · Chương VII > Mục 2_
 
 Việc quản lý, sử dụng các khoản thu từ khai thác tài nguyên được thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về phí và lệ phí và pháp luật có liên quan.
 
-### Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG
-
-VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG
+### Chương VIII. HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG
 
 ##### Điều 125. Hệ thống thông tin về tài sản công
 

@@ -33,7 +33,7 @@ fetched_at: 2026-12-13T05:39:17.196274852+00:00
 - **Chương I. QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
-- **Chương II. NGUYÊN TẮC, TIÊU CHÍ VÀ ĐỊNH MỨC PHÂN BỔ**
+- **Chương II. NGUYÊN TẮC, TIÊU CHÍ VÀ ĐỊNH MỨC PHÂN BỔ VỐN ĐẦU TƯ CÔNG NGUỒN NGÂN SÁCH NHÀ NƯỚC GIAI ĐOẠN 2026 - 2030**
   - Điều 3. Nguyên tắc chung về phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030
   - Điều 4. Nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư công nguồn vốn trong nước thuộc ngân sách trung ương giai đoạn 2026 - 2030
   - Điều 5. Nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư công nguồn vốn nước ngoài thuộc ngân sách trung ương giai đoạn 2026 - 2030
@@ -91,11 +91,7 @@ _95/VBHN-VPQH · Chương I_
 
 2. Cơ quan, đơn vị, tổ chức, cá nhân tham gia hoặc có liên quan đến xây dựng, lập, thẩm định, phân bổ, giao, triển khai, thực hiện kế hoạch đầu tư công trung hạn và hằng năm nguồn ngân sách nhà nước giai đoạn 2026 - 2030.
 
-### Chương II. NGUYÊN TẮC, TIÊU CHÍ VÀ ĐỊNH MỨC PHÂN BỔ
-
-VỐN ĐẦU TƯ CÔNG NGUỒN NGÂN SÁCH NHÀ NƯỚC
-
-GIAI ĐOẠN 2026 - 2030
+### Chương II. NGUYÊN TẮC, TIÊU CHÍ VÀ ĐỊNH MỨC PHÂN BỔ VỐN ĐẦU TƯ CÔNG NGUỒN NGÂN SÁCH NHÀ NƯỚC GIAI ĐOẠN 2026 - 2030
 
 ##### Điều 3. Nguyên tắc chung về phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030
 

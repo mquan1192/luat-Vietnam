@@ -239,10 +239,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA",
-      "noi_dung": [
-        "VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
-      ]
+      "tieu_de": "TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA"
     },
     {
       "kind": "dieu",
@@ -945,11 +942,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐỐI TƯỢNG, TIÊU CHUẨN KHEN THƯỞNG DANH HIỆU",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VINH DỰ NHÀ NƯỚC"
-      ]
+      "tieu_de": "ĐỐI TƯỢNG, TIÊU CHUẨN KHEN THƯỞNG DANH HIỆU VINH DỰ NHÀ NƯỚC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1119,11 +1113,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ĐỐI TƯỢNG, TIÊU CHUẨN KHEN THƯỞNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "“GIẢI THƯỞNG HỒ CHÍ MINH”, “GIẢI THƯỞNG NHÀ NƯỚC”"
-      ]
+      "tieu_de": "ĐỐI TƯỢNG, TIÊU CHUẨN KHEN THƯỞNG “GIẢI THƯỞNG HỒ CHÍ MINH”, “GIẢI THƯỞNG NHÀ NƯỚC”",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1274,20 +1265,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG;",
-      "noi_dung": [
-        "THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA",
-        "VÀ HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG; THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA VÀ HÌNH THỨC KHEN THƯỞNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THẨM QUYỀN QUYẾT ĐỊNH KHEN THƯỞNG, TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1361,11 +1345,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "HÌNH THỨC KHEN THƯỞNG"
-      ]
+      "tieu_de": "THỦ TỤC, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1449,10 +1430,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ THI ĐUA,",
-      "noi_dung": [
-        "KHEN THƯỞNG"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ THI ĐUA, KHEN THƯỞNG"
     },
     {
       "kind": "dieu",

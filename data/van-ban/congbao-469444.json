@@ -1363,19 +1363,13 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ",
-      "noi_dung": [
-        "QUỸ ĐẦU TƯ CHỨNG KHOÁN"
-      ]
+      "tieu_de": "CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "KINH DOANH CHỨNG KHOÁN"
-      ]
+      "tieu_de": "GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1625,11 +1619,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN,",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN"
-      ]
+      "tieu_de": "HOẠT ĐỘNG CỦA CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1761,12 +1752,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG",
-        "KINH DOANH CHỨNG KHOÁN"
-      ]
+      "tieu_de": "TỔ CHỨC LẠI, ĐÌNH CHỈ VÀ THU HỒI GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG KINH DOANH CHỨNG KHOÁN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -2407,10 +2394,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP",
-      "noi_dung": [
-        "VÀ BỒI THƯỜNG THIỆT HẠI"
-      ]
+      "tieu_de": "THANH TRA, XỬ LÝ VI PHẠM, GIẢI QUYẾT TRANH CHẤP VÀ BỒI THƯỜNG THIỆT HẠI"
     },
     {
       "kind": "dieu",

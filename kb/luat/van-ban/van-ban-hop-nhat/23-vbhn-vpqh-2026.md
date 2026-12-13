@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T05:41:51.221987829+00:00
 - **Mục 2. CHĂM SÓC SỨC KHOẺ NGƯỜI CAO TUỔI**
   - Điều 12. Khám bệnh, chữa bệnh
   - Điều 13. Chăm sóc sức khoẻ ban đầu tại nơi cư trú
-- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG**
+- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG**
   - Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
   - Điều 15. Công trình công cộng, giao thông công cộng
   - Điều 16. Giảm giá vé, giá dịch vụ
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:41:51.221987829+00:00
   - Điều 25. Hội Người cao tuổi Việt Nam
   - Điều 26. Kinh phí hoạt động của Hội Người cao tuổi Việt Nam
   - Điều 27. Nhiệm vụ của Hội Người cao tuổi Việt Nam
-- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC**
+- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VỀ CÔNG TÁC NGƯỜI CAO TUỔI**
   - Điều 28. Cơ quan quản lý nhà nước về công tác người cao tuổi
   - Điều 29. Trách nhiệm của bộ, cơ quan ngang bộ
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH**
@@ -300,11 +300,7 @@ d) Phối hợp với cơ sở khám bệnh, chữa bệnh tuyến trên tổ ch
 
 4. Kinh phí để thực hiện các quy định tại điểm a, b và d khoản 1 và khoản 2 Điều này do ngân sách nhà nước bảo đảm.
 
-#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG
-
-VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA
-
-GIAO THÔNG CÔNG CỘNG
+#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG
 
 ##### Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
 
@@ -508,9 +504,7 @@ _23/VBHN-VPQH · Chương IV_
 
 5. Đại diện cho người cao tuổi Việt Nam tham gia các tổ chức quốc tế, các hoạt động đối ngoại nhân dân vì lợi ích của người cao tuổi và của Tổ quốc.
 
-### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC
-
-VỀ CÔNG TÁC NGƯỜI CAO TUỔI
+### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VỀ CÔNG TÁC NGƯỜI CAO TUỔI
 
 ##### Điều 28. Cơ quan quản lý nhà nước về công tác người cao tuổi
 

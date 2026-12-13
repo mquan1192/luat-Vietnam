@@ -437,11 +437,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VÀ VIÊN CHỨC QUỐC PHÒNG"
-      ]
+      "tieu_de": "TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -488,11 +485,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG"
-      ]
+      "tieu_de": "PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",

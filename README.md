@@ -12,7 +12,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. |
-| Web tra cứu | Giai đoạn 2: Rust (axum + Tantivy), HTML dựng sẵn ở máy chủ. Xem [docs/KE_HOACH.md](docs/KE_HOACH.md). |
+| Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục và nguồn. Xem mục "Web tra cứu". |
 
 ## Cấu trúc thư mục
 
@@ -67,6 +67,21 @@ Quy tắc thu thập:
 
 Mỗi loại văn bản ghi `checked_at` vào `data/manifest.json` khi lần chạy đi tới phần dữ liệu đã có (hoặc hết danh sách) mà không có lỗi. Mốc "tổng hợp đến ngày" của cả kho là `checked_at` sớm nhất trong các loại đã thu. Lần chạy dừng sớm vì `--limit`, `--max-pages` hay lỗi chỉ cập nhật "lần chạy gần nhất", không đẩy mốc này lên.
 
+## Web tra cứu
+
+```bash
+cargo build --release
+./target/release/luat-web --data . --listen 127.0.0.1:8090            # http://127.0.0.1:8090/
+./target/release/luat-web --data . --base /luat \
+  --goc-base https://goc.example.com                                    # chạy sau reverse proxy, link bản gốc về R2
+```
+
+- Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
+- Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
+- Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>`, `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.
+- Không dùng JavaScript; HTML dựng ở máy chủ, nén gzip; giao diện sáng / tối theo máy, in được.
+- Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
+
 ## Tra cứu KB
 
 Trong Claude Code: `/kb-search <câu hỏi>`. Bằng dòng lệnh:
@@ -89,5 +104,5 @@ Nội dung trong `kb/` và `data/` trích tự động từ file của nguồn, 
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
-./target/release/luat build && git diff --exit-code kb data   # KB khớp với raw/
+./target/release/luat build && git diff --exit-code kb data   # KB khớp với dữ liệu
 ```

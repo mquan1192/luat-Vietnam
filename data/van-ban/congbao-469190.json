@@ -290,11 +290,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "DO NHÀ NƯỚC NẮM GIỮ 100% VỐN ĐIỀU LỆ"
-      ]
+      "tieu_de": "QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ 100% VỐN ĐIỀU LỆ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -453,11 +450,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "DO NHÀ NƯỚC NẮM GIỮ DƯỚI 100% VỐN ĐIỀU LỆ"
-      ]
+      "tieu_de": "QUẢN LÝ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP DO NHÀ NƯỚC NẮM GIỮ DƯỚI 100% VỐN ĐIỀU LỆ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -590,10 +584,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN",
-      "noi_dung": [
-        "PHẦN VỐN CỦA DOANH NGHIỆP, KIỂM SOÁT VIÊN"
-      ]
+      "tieu_de": "ĐẠI DIỆN CHỦ SỞ HỮU NHÀ NƯỚC, NGƯỜI ĐẠI DIỆN PHẦN VỐN CỦA DOANH NGHIỆP, KIỂM SOÁT VIÊN"
     },
     {
       "kind": "dieu",
@@ -723,20 +714,13 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ",
-      "noi_dung": [
-        "HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ",
-        "ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
-      ]
+      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
-      ]
+      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -846,12 +830,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC,",
-        "KIỂM SOÁT VIÊN"
-      ]
+      "tieu_de": "ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC, KIỂM SOÁT VIÊN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",

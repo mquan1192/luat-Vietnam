@@ -177,10 +177,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ",
-      "noi_dung": [
-        "KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI ĐỊA"
-      ]
+      "tieu_de": "QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI ĐỊA"
     },
     {
       "kind": "dieu",
@@ -726,11 +723,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "ĐƯỜNG THỦY NỘI ĐỊA"
-      ]
+      "tieu_de": "TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG THỦY NỘI ĐỊA",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1054,10 +1048,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ",
-      "noi_dung": [
-        "VÀ HOA TIÊU ĐƯỜNG THỦY NỘI ĐỊA"
-      ]
+      "tieu_de": "HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ VÀ HOA TIÊU ĐƯỜNG THỦY NỘI ĐỊA"
     },
     {
       "kind": "dieu",

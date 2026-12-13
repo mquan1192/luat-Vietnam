@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
   - Điều 5. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 6. Trách nhiệm quản lý công tác xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 7. Chi phí, lệ phí trong việc xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
-- **Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH**
+- **Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
   - Điều 8. Thời hạn xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 9. Nhận, thụ lý hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc
   - Điều 10. Phân công Thẩm phán xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
@@ -61,8 +61,8 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
   - Điều 24. Hiệu lực các quyết định của Tòa án
   - Điều 25. Việc gửi quyết định của Tòa án
   - Điều 26. Quản lý hồ sơ xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
-- **Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN**
-- **Mục 1. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN**
+- **Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
+- **Mục 1. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
   - Điều 27. Hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 28. Người có quyền đề nghị hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 29. Nhận, thụ lý đơn đề nghị hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
@@ -72,8 +72,8 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
   - Điều 32. Thẩm quyền đề nghị tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 33. Nhận, thụ lý hồ sơ đề nghị tạm đình chỉ hoặc miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 34. Hủy bỏ quyết định tạm đình chỉ chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
-- **Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,**
-- **Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,**
+- **Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
+- **Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
   - Điều 35. Các quyết định của Tòa án có thể bị khiếu nại, kiến nghị, kháng nghị
   - Điều 36. Người có quyền khiếu nại, kiến nghị, kháng nghị đối với quyết định của Tòa án
   - Điều 37. Thời hạn khiếu nại, kiến nghị, kháng nghị quyết định của Tòa án
@@ -82,7 +82,7 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
   - Điều 40. Phiên họp xem xét, giải quyết khiếu nại, kiến nghị, kháng nghị đối với quyết định của Tòa án
   - Điều 41. Thẩm quyền của Thẩm phán giải quyết khiếu nại, kiến nghị, kháng nghị
   - Điều 42. Nội dung và hiệu lực của quyết định giải quyết khiếu nại, kiến nghị, kháng nghị
-- **Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI**
+- **Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC XEM XÉT, QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC**
   - Điều 43. Hành vi có thể bị khiếu nại trong việc xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
   - Điều 44. Quyền, nghĩa vụ của người khiếu nại
   - Điều 45. Quyền, nghĩa vụ của người bị khiếu nại
@@ -215,9 +215,7 @@ b) Chi phí quy định tại điểm a và điểm b khoản 1 Điều này n�
 
 4. Lệ phí cấp bản sao giấy tờ, sao chụp tài liệu tại Tòa án được thực hiện theo quy định của pháp luật về án phí và lệ phí Tòa án.
 
-### Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH
-
-VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
+### Chương II. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
 ##### Điều 8. Thời hạn xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
 
@@ -521,17 +519,9 @@ _147/VBHN-VPQH · Chương II_
 
 Tài liệu, văn bản trong quá trình xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc phải được lập thành hồ sơ, đánh bút lục và được lưu trữ theo quy định của pháp luật.
 
-### Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN
+### Chương III. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
-CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC,
-
-TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI
-
-TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
-
-#### Mục 1. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN
-
-CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
+#### Mục 1. TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
 ##### Điều 27. Hoãn, miễn chấp hành quyết định đưa vào cơ sở cai nghiện bắt buộc
 
@@ -733,17 +723,9 @@ h) Hiệu lực của quyết định;
 
 i) Nơi nhận quyết định.
 
-### Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,
+### Chương IV. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
-KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ĐƯA VÀO
-
-CƠ SỞ CAI NGHIỆN BẮT BUỘC
-
-#### Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,
-
-KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN
-
-TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
+#### Mục 1. KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
 ##### Điều 35. Các quyết định của Tòa án có thể bị khiếu nại, kiến nghị, kháng nghị
 
@@ -893,11 +875,7 @@ Trong thời hạn 02 ngày làm việc, kể từ ngày công bố quyết đ�
 
 3. Quyết định giải quyết khiếu nại, kiến nghị, kháng nghị và các tài liệu, văn bản trong quá trình xem xét, giải quyết khiếu nại, kiến nghị, kháng nghị phải được đánh bút lục và được lưu trữ theo quy định của pháp luật.
 
-#### Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI
-
-CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC
-
-XEM XÉT, QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
+#### Mục 2. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC XEM XÉT, QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC
 
 ##### Điều 43. Hành vi có thể bị khiếu nại trong việc xem xét, quyết định đưa vào cơ sở cai nghiện bắt buộc
 

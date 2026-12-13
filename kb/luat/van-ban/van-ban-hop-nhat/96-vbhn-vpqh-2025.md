@@ -51,7 +51,7 @@ fetched_at: 2026-12-13T05:45:59.121200342+00:00
   - Điều 15. Công khai, minh bạch trong đầu tư công
   - Điều 16. Chi phí lập, thẩm định, theo dõi, kiểm tra, đánh giá, kế hoạch, chương trình, nhiệm vụ, dự án đầu tư công
   - Điều 17. Các hành vi bị nghiêm cấm trong đầu tư công
-- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ**
+- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
 - **Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ**
   - Điều 18. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án
   - Điều 19. Điều kiện quyết định chủ trương đầu tư chương trình, dự án
@@ -74,7 +74,7 @@ fetched_at: 2026-12-13T05:45:59.121200342+00:00
   - Điều 36. Phân cấp thẩm định, đánh giá nguồn vốn, khả năng cân đối vốn chương trình, dự án
   - Điều 36a. Hạn mức để thẩm định nguồn vốn và khả năng cân đối vốn
   - Điều 37. Điều chỉnh, dừng chủ trương đầu tư
-- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ**
+- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 38. Thẩm quyền quyết định đầu tư chương trình, dự án
   - Điều 39. Căn cứ lập, thẩm định, quyết định đầu tư chương trình, dự án
   - Điều 40. Trình tự lập, thẩm định, quyết định đầu tư chương trình mục tiêu quốc gia
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:45:59.121200342+00:00
   - Điều 46. Điều chỉnh chương trình, dự án
   - Điều 47. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án
   - Điều 48. Hồ sơ, nội dung, thời gian thẩm định, quyết định chương trình, dự án
-- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
+- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 49. Phân loại kế hoạch đầu tư công
   - Điều 50. Căn cứ lập kế hoạch đầu tư công trung hạn và hằng năm
   - Điều 51. Nguyên tắc lập kế hoạch đầu tư công trung hạn và hằng năm
@@ -108,14 +108,14 @@ fetched_at: 2026-12-13T05:45:59.121200342+00:00
   - Điều 65. Quyết định đầu tư chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
   - Điều 66. Trình tự, thủ tục dừng sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
   - Điều 67. Nguyên tắc, điều kiện, trình tự, thủ tục lập, thẩm định, phê duyệt và giao kế hoạch đầu tư công; thời gian bố trí kế hoạch vốn; phương thức giải ngân đối với chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
-- **Chương V. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT**
+- **Chương V. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
 - **Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 68. Tổ chức điều hành kế hoạch đầu tư công
   - Điều 69. Chấp hành kế hoạch đầu tư công
   - Điều 70. Triển khai kế hoạch đầu tư công
   - Điều 71. Điều chỉnh kế hoạch đầu tư công
   - Điều 72. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm
-- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH,**
+- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
   - Điều 74. Đánh giá kế hoạch đầu tư công
   - Điều 75. Theo dõi, kiểm tra chương trình, dự án
@@ -124,7 +124,7 @@ fetched_at: 2026-12-13T05:45:59.121200342+00:00
   - Điều 78. Giám sát đầu tư của cộng đồng
   - Điều 79. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
   - Điều 80. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án
-- **Chương VI. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN,**
+- **Chương VI. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG**
   - Điều 81. Nhiệm vụ, quyền hạn của Quốc hội
   - Điều 82. Nhiệm vụ, quyền hạn của Ủy ban Thường vụ Quốc hội
   - Điều 83. Nhiệm vụ, quyền hạn của Chính phủ
@@ -580,9 +580,7 @@ _96/VBHN-VPQH · Chương I_
 
 11. Cản trở việc phát hiện hành vi vi phạm pháp luật về đầu tư công.
 
-### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 #### Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ
 
@@ -998,9 +996,7 @@ d) Đối với dự án thực hiện trên địa bàn từ 02 đơn vị hàn
 
 4. Chính phủ quy định về hồ sơ, trình tự, thủ tục, nội dung điều chỉnh chủ trương đầu tư chương trình, dự án; các trường hợp dừng chủ trương đầu tư chương trình, dự án và trình tự, thủ tục thực hiện.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 38. Thẩm quyền quyết định đầu tư chương trình, dự án
 
@@ -1278,9 +1274,7 @@ c) Các tài liệu khác có liên quan.
 
 2. Chính phủ quy định hồ sơ quyết định chương trình, dự án, nội dung, thời gian thẩm định, quyết định chương trình, dự án.
 
-### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
-
-VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
 
 ##### Điều 49. Phân loại kế hoạch đầu tư công
 
@@ -1734,9 +1728,7 @@ _96/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết khoản này.
 
-### Chương V. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT
-
-KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+### Chương V. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 #### Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
 
@@ -1850,9 +1842,7 @@ Người đứng đầu Bộ, cơ quan trung ương, Hội đồng nhân dân c�
 
 4. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp quyết định việc kéo dài thời gian thực hiện và giải ngân đối với vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do Bộ, cơ quan trung ương, Ủy ban nhân dân cấp mình quản lý, trừ các đơn vị sự nghiệp công lập quy định tại khoản 3 Điều này.
 
-#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH,
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
 
@@ -2030,9 +2020,7 @@ _96/VBHN-VPQH · Chương V > Mục 2_
 
 4. Chính phủ quy định chi tiết việc theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án và giám sát đầu tư của cộng đồng.
 
-### Chương VI. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN,
-
-TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
+### Chương VI. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
 
 ##### Điều 81. Nhiệm vụ, quyền hạn của Quốc hội
 

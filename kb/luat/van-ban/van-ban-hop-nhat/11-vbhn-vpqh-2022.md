@@ -58,8 +58,8 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
 - **Mục 2. ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 16. Tổ chức, cá nhân được bảo hộ quyền liên quan
   - Điều 17. Các đối tượng quyền liên quan được bảo hộ
-- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
-- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
+- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ**
   - Điều 18. Quyền tác giả
   - Điều 19. Quyền nhân thân
   - Điều 20. Quyền tài sản
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
   - Điều 26. Giới hạn quyền tác giả
   - Điều 27. Thời hạn bảo hộ quyền tác giả
   - Điều 28. Hành vi xâm phạm quyền tác giả
-- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN**
+- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 29. Quyền của người biểu diễn
   - Điều 30. Quyền của nhà sản xuất bản ghi âm, ghi hình
   - Điều 31. Quyền của tổ chức phát sóng
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
   - Điều 53. Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan
   - Điều 54. Đăng bạ và công bố đăng ký quyền tác giả, quyền liên quan
   - Điều 55. Cấp lại, cấp đổi, hủy bỏ hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan
-- **Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ,**
+- **Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ, TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
   - Điều 56. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan
   - Điều 57. Tổ chức tư vấn, dịch vụ quyền tác giả, quyền liên quan
 - **Phần ba. QUYỀN SỞ HỮU CÔNG NGHIỆP**
@@ -146,8 +146,8 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
 - **Mục 7. ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI BÍ MẬT KINH DOANH**
   - Điều 84. Điều kiện chung đối với bí mật kinh doanh được bảo hộ
   - Điều 85. Đối tượng không được bảo hộ với danh nghĩa bí mật kinh doanh
-- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI**
-- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,**
+- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
+- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
   - Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
   - Điều 86a. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
   - Điều 87. Quyền đăng ký nhãn hiệu
@@ -173,7 +173,7 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
   - Điều 105. Yêu cầu đối với đơn đăng ký nhãn hiệu
   - Điều 106. Yêu cầu đối với đơn đăng ký chỉ dẫn địa lý
   - Điều 107. Ủy quyền đại diện trong các thủ tục liên quan đến quyền sở hữu công nghiệp
-- **Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP**
+- **Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ**
   - Điều 108. Tiếp nhận đơn đăng ký sở hữu công nghiệp, ngày nộp đơn
   - Điều 109. Thẩm định hình thức đơn đăng ký sở hữu công nghiệp
   - Điều 110. Công khai đơn đăng ký nhãn hiệu, công bố đơn đăng ký sở hữu công nghiệp
@@ -188,7 +188,7 @@ fetched_at: 2026-12-13T05:56:03.658448879+00:00
   - Điều 118. Cấp văn bằng bảo hộ, đăng bạ
   - Điều 119. Thời hạn xử lý đơn đăng ký sở hữu công nghiệp
   - Điều 119a. Khiếu nại và giải quyết khiếu nại liên quan đến các thủ tục về sở hữu công nghiệp
-- **Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ**
+- **Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ**
   - Điều 120. Đơn quốc tế và xử lý đơn quốc tế
   - Điều 120a. Đề nghị quốc tế và xử lý đề nghị quốc tế về chỉ dẫn địa lý
 
@@ -538,13 +538,9 @@ b) Chương trình phát sóng, tín hiệu vệ tinh mang chương trình đư�
 
 4. Cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hóa chỉ được bảo hộ theo quy định tại các khoản 1, 2 và 3 Điều này với điều kiện không gây phương hại đến quyền tác giả.
 
-### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
+### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
-
-#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
-
-QUYỀN TÁC GIẢ
+#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ
 
 ##### Điều 18. Quyền tác giả
 
@@ -764,9 +760,7 @@ _11/VBHN-VPQH · Phần thứ hai > Chương II > Mục 1_
 
 8. Không thực hiện hoặc thực hiện không đầy đủ quy định để được miễn trừ trách nhiệm pháp lý của doanh nghiệp cung cấp dịch vụ trung gian quy định tại khoản 3 Điều 198b của Luật này.
 
-#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN
-
-BẢO HỘ QUYỀN LIÊN QUAN
+#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN
 
 ##### Điều 29. Quyền của người biểu diễn
 
@@ -1192,9 +1186,7 @@ b) Văn bản của tổ chức, cá nhân đã được cấp Giấy chứng nh
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ,
-
-TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
+### Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ, TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
 ##### Điều 56. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan
 
@@ -1626,15 +1618,9 @@ Các thông tin bí mật sau đây không được bảo hộ với danh nghĩa
 
 4. Thông tin bí mật khác không liên quan đến kinh doanh.
 
-### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI
+### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
-SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ,
-
-NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
-
-#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,
-
-THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
+#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
 ##### Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
 
@@ -2090,9 +2076,7 @@ d) Ngày lập giấy ủy quyền;
 
 3. Giấy ủy quyền không có thời hạn ủy quyền được coi là có hiệu lực vô thời hạn và chỉ chấm dứt hiệu lực khi bên ủy quyền tuyên bố chấm dứt ủy quyền.
 
-#### Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP
-
-VÀ CẤP VĂN BẰNG BẢO HỘ
+#### Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ
 
 ##### Điều 108. Tiếp nhận đơn đăng ký sở hữu công nghiệp, ngày nộp đơn
 
@@ -2342,9 +2326,7 @@ Thời hạn thẩm định lại được áp dụng theo quy định tại kho
 
 6. Việc khiếu nại và giải quyết khiếu nại không quy định tại Điều này được thực hiện theo quy định của pháp luật về khiếu nại.
 
-#### Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
-
-VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
+#### Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
 
 ##### Điều 120. Đơn quốc tế và xử lý đơn quốc tế
 

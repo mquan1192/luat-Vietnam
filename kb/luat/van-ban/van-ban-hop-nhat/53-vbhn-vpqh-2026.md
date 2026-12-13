@@ -57,24 +57,24 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 21. Quyền và nghĩa vụ của tổ chức thực hiện điều tra địa chất về khoáng sản
   - Điều 22. Quy định về tham gia điều tra địa chất về khoáng sản của tổ chức, cá nhân
   - Điều 23. Đăng ký hoạt động điều tra cơ bản địa chất, điều tra địa chất về khoáng sản
-- **Chương V. KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC,**
+- **Chương V. KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN**
 - **Mục 1. KHU VỰC KHOÁNG SẢN**
   - Điều 24. Phân loại khu vực khoáng sản
   - Điều 25. Khu vực hoạt động khoáng sản, khu vực quy hoạch hoạt động khoáng sản
   - Điều 26. Khu vực cấm hoạt động khoáng sản, khu vực tạm thời cấm hoạt động khoáng sản
   - Điều 27. Khu vực có khoáng sản phân tán, nhỏ lẻ
   - Điều 28. Khu vực dự trữ khoáng sản quốc gia
-- **Mục 2. QUẢN LÝ KHOÁNG SẢN**
+- **Mục 2. QUẢN LÝ KHOÁNG SẢN TRONG KHU VỰC DỰ TRỮ KHOÁNG SẢN QUỐC GIA**
   - Điều 29. Khoanh định khu vực dự trữ khoáng sản quốc gia
   - Điều 30. Điều chỉnh khu vực dự trữ khoáng sản quốc gia
   - Điều 31. Thời gian dự trữ khoáng sản tại khu vực dự trữ khoáng sản quốc gia
   - Điều 32. Quản lý, bảo vệ khoáng sản tại khu vực dự trữ khoáng sản quốc gia
   - Điều 33. Thực hiện dự án đầu tư tại khu vực dự trữ khoáng sản quốc gia
   - Điều 34. Bồi thường thiệt hại khi dự án đầu tư bị chấm dứt hoạt động tại khu vực dự trữ khoáng sản quốc gia
-- **Mục 3. SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ**
+- **Mục 3. SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN**
   - Điều 35. Sử dụng đất, khu vực biển, hạ tầng kỹ thuật trong hoạt động khoáng sản
   - Điều 36. Sử dụng nước, xả thải vào nguồn nước trong hoạt động khoáng sản
-- **Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN,**
+- **Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN, CHẾ BIẾN KHOÁNG SẢN**
 - **Mục 1. THĂM DÒ KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III**
   - Điều 37. Tổ chức, cá nhân thăm dò khoáng sản
   - Điều 38. Điều kiện của tổ chức kinh doanh dịch vụ thăm dò khoáng sản
@@ -123,7 +123,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
 - **Mục 6. CHẾ BIẾN KHOÁNG SẢN**
   - Điều 77. Tổ chức, cá nhân chế biến khoáng sản
   - Điều 78. Quy định chung về chế biến khoáng sản
-- **Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN;**
+- **Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN; ĐÓNG CỬA MỎ KHOÁNG SẢN**
 - **Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN**
   - Điều 79. Yêu cầu chung về bảo vệ môi trường trong khai thác khoáng sản
   - Điều 80. Nội dung bảo vệ môi trường trong khai thác khoáng sản
@@ -137,7 +137,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 85b. Quy hoạch khoáng sản, chiến lược quốc gia về đất hiếm
   - Điều 85c. Dự trữ, bảo vệ khoáng sản đất hiếm
   - Điều 85d. Thăm dò, khai thác khoáng sản đất hiếm
-- **Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ**
+- **Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN**
   - Điều 86. Nguyên tắc hoạt động thăm dò, khai thác, thu hồi cát, sỏi lòng sông, lòng hồ và khu vực biển
   - Điều 87. Nguyên tắc cấp giấy phép thăm dò, khai thác cát, sỏi lòng sông, lòng hồ, khu vực biển
   - Điều 88. Quyền và nghĩa vụ của tổ chức, cá nhân khai thác, cát, sỏi lòng sông, lòng hồ, khu vực biển
@@ -163,7 +163,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 104. Quyền và nghĩa vụ của tổ chức, cá nhân trúng đấu giá quyền khai thác khoáng sản
   - Điều 105. Phương pháp xác định, phương thức thu, nộp, quản lý tiền cấp quyền khai thác khoáng sản ở khu vực trúng đấu giá quyền khai thác khoáng sản
   - Điều 106. Hủy quyết định phê duyệt kết quả trúng đấu giá quyền khai thác khoáng sản
-- **Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ ĐỊA CHẤT, KHOÁNG SẢN**
   - Điều 107. Trách nhiệm quản lý nhà nước về địa chất, khoáng sản
   - Điều 108. Thẩm quyền cấp giấy phép thăm dò khoáng sản, giấy phép khai thác khoáng sản
 - **Chương XII. ĐIỀU KHOẢN THI HÀNH**
@@ -744,11 +744,7 @@ _53/VBHN-VPQH · Chương IV_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC,
-
-KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT
-
-TRONG HOẠT ĐỘNG KHOÁNG SẢN
+### Chương V. KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN
 
 #### Mục 1. KHU VỰC KHOÁNG SẢN
 
@@ -848,9 +844,7 @@ Khu vực dự trữ khoáng sản quốc gia là khu vực có khoáng sản nh
 
 3. Khu vực có khoáng sản nhưng chưa đủ điều kiện để khai thác hiệu quả hoặc có đủ điều kiện khai thác nhưng chưa có các giải pháp khắc phục tác động xấu đến môi trường.
 
-#### Mục 2. QUẢN LÝ KHOÁNG SẢN
-
-TRONG KHU VỰC DỰ TRỮ KHOÁNG SẢN QUỐC GIA
+#### Mục 2. QUẢN LÝ KHOÁNG SẢN TRONG KHU VỰC DỰ TRỮ KHOÁNG SẢN QUỐC GIA
 
 ##### Điều 29. Khoanh định khu vực dự trữ khoáng sản quốc gia
 
@@ -972,9 +966,7 @@ _53/VBHN-VPQH · Chương V > Mục 2_
 
 2. Nhà nước không chịu trách nhiệm bồi thường thiệt hại cho chủ đầu tư dự án tại khu vực dự trữ khoáng sản quốc gia khi đã hết thời gian dự trữ khoáng sản theo quyết định của Bộ trưởng Bộ Nông nghiệp và Môi trường.
 
-#### Mục 3. SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ
-
-HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN
+#### Mục 3. SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN
 
 ##### Điều 35. Sử dụng đất, khu vực biển, hạ tầng kỹ thuật trong hoạt động khoáng sản
 
@@ -994,9 +986,7 @@ _53/VBHN-VPQH · Chương V > Mục 3_
 
 2. Việc xả nước thải trong hoạt động khoáng sản phải thực hiện theo quy định của pháp luật về bảo vệ môi trường và quy định khác của pháp luật có liên quan.
 
-### Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN,
-
-CHẾ BIẾN KHOÁNG SẢN
+### Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN, CHẾ BIẾN KHOÁNG SẢN
 
 #### Mục 1. THĂM DÒ KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III
 
@@ -2032,9 +2022,7 @@ c) Khoáng sản đưa vào chế biến có nguồn gốc hợp pháp theo quy 
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN;
-
-ĐÓNG CỬA MỎ KHOÁNG SẢN
+### Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN; ĐÓNG CỬA MỎ KHOÁNG SẢN
 
 #### Mục 1. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN
 
@@ -2244,9 +2232,7 @@ _53/VBHN-VPQH · Chương VII > Mục 2_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ
-
-VÀ KHU VỰC BIỂN
+### Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN
 
 ##### Điều 86. Nguyên tắc hoạt động thăm dò, khai thác, thu hồi cát, sỏi lòng sông, lòng hồ và khu vực biển
 
@@ -2676,9 +2662,7 @@ b) Giấy phép thăm dò khoáng sản bị thu hồi theo quy định tại c�
 
 c) Các loại giấy phép khai thác khoáng sản, giấy phép khai thác tận thu khoáng sản bị thu hồi, chấm dứt hiệu lực theo quy định của Luật này, trừ trường hợp giấy phép cấp không đúng thẩm quyền.
 
-### Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ ĐỊA CHẤT, KHOÁNG SẢN
+### Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ ĐỊA CHẤT, KHOÁNG SẢN
 
 ##### Điều 107. Trách nhiệm quản lý nhà nước về địa chất, khoáng sản
 

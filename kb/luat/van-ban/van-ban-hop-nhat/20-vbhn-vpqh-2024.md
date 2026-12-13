@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:51:08.969395881+00:00
   - Điều 14. Công khai, minh bạch trong đầu tư công
   - Điều 15. Chi phí lập, thẩm định, theo dõi, kiểm tra, đánh giá, thanh tra kế hoạch, chương trình, dự án đầu tư công
   - Điều 16. Các hành vi bị nghiêm cấm trong đầu tư công
-- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ**
+- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
 - **Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ**
   - Điều 17. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án
   - Điều 18. Điều kiện quyết định chủ trương đầu tư chương trình, dự án
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:51:08.969395881+00:00
   - Điều 32. Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư chương trình, dự án
   - Điều 33. Phân cấp thẩm định nguồn vốn và khả năng cân đối vốn chương trình, dự án
   - Điều 34. Điều chỉnh chủ trương đầu tư
-- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ**
+- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 35. Thẩm quyền quyết định đầu tư chương trình, dự án
   - Điều 36. Căn cứ lập, thẩm định, quyết định đầu tư chương trình, dự án
   - Điều 37. Trình tự lập, thẩm định, quyết định đầu tư chương trình mục tiêu quốc gia
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:51:08.969395881+00:00
   - Điều 43. Điều chỉnh chương trình, dự án
   - Điều 44. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án
   - Điều 45. Hồ sơ, nội dung, thời gian thẩm định, quyết định chương trình, dự án
-- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
+- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 46. Phân loại kế hoạch đầu tư công
   - Điều 47. Căn cứ lập kế hoạch đầu tư công trung hạn và hằng năm
@@ -475,9 +475,7 @@ _20/VBHN-VPQH · Chương I_
 
 11. Cản trở việc phát hiện hành vi vi phạm pháp luật về đầu tư công.
 
-### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 #### Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ
 
@@ -859,9 +857,7 @@ d) Đối với dự án nhóm B, nhóm C, thực hiện theo quy định tại 
 
 3. Hồ sơ trình cấp có thẩm quyền quyết định điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện theo quy định của Chính phủ.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 35. Thẩm quyền quyết định đầu tư chương trình, dự án
 
@@ -1127,9 +1123,7 @@ c) Các tài liệu khác có liên quan.
 
 2. Hồ sơ quyết định chương trình, dự án, nội dung, thời gian thẩm định, quyết định chương trình, dự án thực hiện theo quy định của Chính phủ.
 
-### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
-
-VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
 
 #### Mục 1. QUY ĐỊNH CHUNG
 

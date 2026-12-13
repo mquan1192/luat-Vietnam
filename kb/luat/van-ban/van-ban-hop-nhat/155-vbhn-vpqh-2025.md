@@ -58,8 +58,8 @@ fetched_at: 2026-12-13T05:43:10.954333797+00:00
 - **Mục 2. ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 16. Tổ chức, cá nhân được bảo hộ quyền liên quan
   - Điều 17. Các đối tượng quyền liên quan được bảo hộ
-- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
-- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
+- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ**
   - Điều 18. Quyền tác giả
   - Điều 19. Quyền nhân thân
   - Điều 20. Quyền tài sản
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:43:10.954333797+00:00
   - Điều 26. Giới hạn quyền tác giả
   - Điều 27. Thời hạn bảo hộ quyền tác giả
   - Điều 28. Hành vi xâm phạm quyền tác giả
-- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN**
+- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 29. Quyền của người biểu diễn
   - Điều 30. Quyền của nhà sản xuất bản ghi âm, ghi hình
   - Điều 31. Quyền của tổ chức phát sóng
@@ -91,14 +91,14 @@ fetched_at: 2026-12-13T05:43:10.954333797+00:00
   - Điều 43. Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng thuộc về công chúng
   - Điều 44. Chủ sở hữu quyền liên quan
   - Điều 44a. Nguyên tắc xác định và phân chia tiền bản quyền
-- **Chương IV. CHUYỂN GIAO QUYỀN TÁC GIẢ,**
-- **Mục 1. CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ,**
+- **Chương IV. CHUYỂN GIAO QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
   - Điều 45. Quy định chung về chuyển nhượng quyền tác giả, quyền liên quan
   - Điều 46. Hợp đồng chuyển nhượng quyền tác giả, quyền liên quan
-- **Mục 2. CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ,**
+- **Mục 2. CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
   - Điều 47. Quy định chung về chuyển quyền sử dụng quyền tác giả, quyền liên quan
   - Điều 48. Hợp đồng sử dụng quyền tác giả, quyền liên quan
-- **Chương V. CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ,**
+- **Chương V. CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
   - Điều 49. Đăng ký quyền tác giả, đăng ký quyền liên quan
   - Điều 50. Hồ sơ đăng ký quyền tác giả, đăng ký quyền liên quan
   - Điều 51. Thẩm quyền cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:43:10.954333797+00:00
   - Điều 53. Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan
   - Điều 54. Đăng bạ và công bố đăng ký quyền tác giả, quyền liên quan
   - Điều 55. Cấp lại, cấp đổi, hủy bỏ hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan
-- **Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ,**
+- **Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ, TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
   - Điều 56. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan
   - Điều 57. Tổ chức tư vấn, dịch vụ quyền tác giả, quyền liên quan
 - **Phần ba. QUYỀN SỞ HỮU CÔNG NGHIỆP**
@@ -146,8 +146,8 @@ fetched_at: 2026-12-13T05:43:10.954333797+00:00
 - **Mục 7. ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI BÍ MẬT KINH DOANH**
   - Điều 84. Điều kiện chung đối với bí mật kinh doanh được bảo hộ
   - Điều 85. Đối tượng không được bảo hộ với danh nghĩa bí mật kinh doanh
-- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI**
-- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,**
+- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
+- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
   - Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
   - Điều 86a. (được bãi bỏ)
   - Điều 87. Quyền đăng ký nhãn hiệu
@@ -511,13 +511,9 @@ b) Chương trình phát sóng, tín hiệu vệ tinh mang chương trình đư�
 
 4. Cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hóa chỉ được bảo hộ theo quy định tại các khoản 1, 2 và 3 Điều này với điều kiện không gây phương hại đến quyền tác giả.
 
-### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
+### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
-
-#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
-
-QUYỀN TÁC GIẢ
+#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ
 
 ##### Điều 18. Quyền tác giả
 
@@ -737,9 +733,7 @@ _155/VBHN-VPQH · Phần thứ hai > Chương II > Mục 1_
 
 8. Không thực hiện hoặc thực hiện không đầy đủ quy định để được miễn trừ trách nhiệm pháp lý của doanh nghiệp cung cấp dịch vụ trung gian quy định tại khoản 3 Điều 198b của Luật này.
 
-#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN
-
-BẢO HỘ QUYỀN LIÊN QUAN
+#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN
 
 ##### Điều 29. Quyền của người biểu diễn
 
@@ -1003,13 +997,9 @@ _155/VBHN-VPQH · Phần thứ hai > Chương III_
 
 3. Tiền bản quyền được xác định theo khung và biểu mức căn cứ vào loại hình, hình thức, chất lượng, số lượng hoặc tần suất khai thác, sử dụng; hài hòa lợi ích của người sáng tạo, tổ chức, cá nhân khai thác, sử dụng và công chúng hưởng thụ, phù hợp với điều kiện kinh tế - xã hội theo thời gian và địa điểm diễn ra hành vi khai thác, sử dụng đó.
 
-### Chương IV. CHUYỂN GIAO QUYỀN TÁC GIẢ,
+### Chương IV. CHUYỂN GIAO QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN LIÊN QUAN
-
-#### Mục 1. CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ,
-
-QUYỀN LIÊN QUAN
+#### Mục 1. CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
 ##### Điều 45. Quy định chung về chuyển nhượng quyền tác giả, quyền liên quan
 
@@ -1039,9 +1029,7 @@ d) Quyền và nghĩa vụ của các bên;
 
 2. Việc thực hiện, sửa đổi, chấm dứt, hủy bỏ hợp đồng chuyển nhượng quyền tác giả, quyền liên quan được áp dụng theo quy định của Bộ luật Dân sự.
 
-#### Mục 2. CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ,
-
-QUYỀN LIÊN QUAN
+#### Mục 2. CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
 ##### Điều 47. Quy định chung về chuyển quyền sử dụng quyền tác giả, quyền liên quan
 
@@ -1075,9 +1063,7 @@ e) Trách nhiệm do vi phạm hợp đồng.
 
 2. Việc thực hiện, sửa đổi, chấm dứt, hủy bỏ hợp đồng sử dụng quyền tác giả, quyền liên quan được áp dụng theo quy định của Bộ luật Dân sự.
 
-### Chương V. CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ,
-
-QUYỀN LIÊN QUAN
+### Chương V. CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
 ##### Điều 49. Đăng ký quyền tác giả, đăng ký quyền liên quan
 
@@ -1173,9 +1159,7 @@ b) Văn bản của tổ chức, cá nhân đã được cấp Giấy chứng nh
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ,
-
-TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
+### Chương VI. TỔ CHỨC ĐẠI DIỆN TẬP THỂ, TƯ VẤN, DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
 ##### Điều 56. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan
 
@@ -1607,15 +1591,9 @@ Các thông tin bí mật sau đây không được bảo hộ với danh nghĩa
 
 4. Thông tin bí mật khác không liên quan đến kinh doanh.
 
-### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI
+### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
-SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ,
-
-NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
-
-#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,
-
-THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
+#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
 ##### Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
 

@@ -74,7 +74,7 @@ fetched_at: 2026-12-13T05:45:21.034050329+00:00
   - Điều 33. Xác định thẩm quyền trong trường hợp vừa có đơn khiếu nại, vừa có đơn khởi kiện
   - Điều 34. Chuyển vụ án cho Tòa án khác, giải quyết tranh chấp về thẩm quyền
   - Điều 35. Nhập hoặc tách vụ án hành chính
-- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG**
+- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG**
   - Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
   - Điều 37. Nhiệm vụ, quyền hạn của Chánh án Tòa án
   - Điều 38. Nhiệm vụ, quyền hạn của Thẩm phán
@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T05:45:21.034050329+00:00
   - Điều 50. Những trường hợp Kiểm sát viên, Kiểm tra viên phải từ chối tiến hành tố tụng hoặc bị thay đổi
   - Điều 51. Thủ tục từ chối tiến hành tố tụng hoặc đề nghị thay đổi Kiểm sát viên, Kiểm tra viên
   - Điều 52. Quyết định việc thay đổi Kiểm sát viên, Kiểm tra viên
-- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG,**
+- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG**
   - Điều 53. Người tham gia tố tụng
   - Điều 54. Năng lực pháp luật tố tụng hành chính và năng lực hành vi tố tụng hành chính của đương sự
   - Điều 55. Quyền, nghĩa vụ của đương sự
@@ -154,7 +154,7 @@ fetched_at: 2026-12-13T05:45:21.034050329+00:00
   - Điều 108. Thủ tục niêm yết công khai
   - Điều 109. Thủ tục thông báo trên phương tiện thông tin đại chúng
   - Điều 110. Thông báo kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng
-- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG**
+- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
   - Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 112. Thẩm quyền kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 113. Trách nhiệm giải quyết đề nghị về việc kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
@@ -629,9 +629,7 @@ b) Việc nhập hai hay nhiều vụ án hành chính thành một vụ án hà
 
 3. Khi nhập hoặc tách vụ án quy định tại khoản 1 và khoản 2 Điều này, Tòa án đã thụ lý vụ án phải ra quyết định và gửi ngay cho đương sự, Viện kiểm sát cùng cấp.
 
-### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG
-
-VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
 
@@ -925,9 +923,7 @@ Trường hợp phải thay đổi Kiểm sát viên thì Hội đồng xét x�
 
 3. Trong thời hạn 03 ngày làm việc kể từ ngày hoãn phiên tòa, Viện trưởng Viện kiểm sát phải cử người khác thay thế và thông báo bằng văn bản cho Tòa án.
 
-### Chương IV. NGƯỜI THAM GIA TỐ TỤNG,
-
-QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
+### Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
 
 ##### Điều 53. Người tham gia tố tụng
 
@@ -1835,11 +1831,7 @@ _109/VBHN-VPQH · Chương VII_
 
 Trường hợp người thực hiện việc cấp, tống đạt hoặc thông báo văn bản tố tụng không phải là người tiến hành tố tụng, người của cơ quan ban hành văn bản tố tụng thì người thực hiện phải thông báo ngay bằng văn bản kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng cho Tòa án hoặc cơ quan ban hành văn bản tố tụng đó.
 
-### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG
-
-HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
+### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
 
 ##### Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
 

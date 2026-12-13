@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:41:16.214962578+00:00
   - Điều 15. Thư viện cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp và cơ sở giáo dục khác
   - Điều 16. Thư viện cộng đồng và thư viện tư nhân có phục vụ cộng đồng
   - Điều 17. Thư viện của tổ chức, cá nhân nước ngoài có phục vụ người Việt Nam
-- **Mục 2. THÀNH LẬP, SÁP NHẬP, HỢP NHẤT,**
+- **Mục 2. THÀNH LẬP, SÁP NHẬP, HỢP NHẤT, CHIA, TÁCH, GIẢI THỂ THƯ VIỆN**
   - Điều 18. Điều kiện thành lập thư viện
   - Điều 19. Thành lập thư viện công lập
   - Điều 20. Thành lập thư viện ngoài công lập
@@ -72,8 +72,8 @@ fetched_at: 2026-12-13T05:41:16.214962578+00:00
   - Điều 35. Nguồn tài chính của thư viện
   - Điều 36. Hợp tác quốc tế về thư viện
   - Điều 37. Đánh giá hoạt động thư viện
-- **Chương IV. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN,**
-- **Mục 1. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN,**
+- **Chương IV. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN**
+- **Mục 1. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN, NGƯỜI LÀM CÔNG TÁC THƯ VIỆN, NGƯỜI SỬ DỤNG THƯ VIỆN**
   - Điều 38. Quyền của thư viện
   - Điều 39. Trách nhiệm của thư viện
   - Điều 40. Quyền của người làm công tác thư viện
@@ -81,7 +81,7 @@ fetched_at: 2026-12-13T05:41:16.214962578+00:00
   - Điều 42. Quyền của người sử dụng thư viện
   - Điều 43. Nghĩa vụ của người sử dụng thư viện
   - Điều 44. Quyền của người sử dụng thư viện đặc thù
-- **Mục 2. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Mục 2. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN**
   - Điều 45. Trách nhiệm của cơ quan, tổ chức, cá nhân thành lập thư viện
   - Điều 46. Trách nhiệm của cơ quan, tổ chức, cá nhân trực tiếp quản lý thư viện
   - Điều 47. Trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan
@@ -449,9 +449,7 @@ a) Tổ chức hoạt động thư viện theo nội dung đã thông báo cho c
 
 b) Tham gia phát triển văn hóa đọc.
 
-#### Mục 2. THÀNH LẬP, SÁP NHẬP, HỢP NHẤT,
-
-CHIA, TÁCH, GIẢI THỂ THƯ VIỆN
+#### Mục 2. THÀNH LẬP, SÁP NHẬP, HỢP NHẤT, CHIA, TÁCH, GIẢI THỂ THƯ VIỆN
 
 ##### Điều 18. Điều kiện thành lập thư viện
 
@@ -827,13 +825,9 @@ c) Cơ quan quản lý nhà nước về thư viện đánh giá.
 
 5. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định chi tiết Điều này.
 
-### Chương IV. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN,
+### Chương IV. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN
 
-TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN
-
-#### Mục 1. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN,
-
-NGƯỜI LÀM CÔNG TÁC THƯ VIỆN, NGƯỜI SỬ DỤNG THƯ VIỆN
+#### Mục 1. QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN, NGƯỜI LÀM CÔNG TÁC THƯ VIỆN, NGƯỜI SỬ DỤNG THƯ VIỆN
 
 ##### Điều 38. Quyền của thư viện
 
@@ -957,9 +951,7 @@ _39/VBHN-VPQH · Chương IV > Mục 1_
 
 6. Người đang chấp hành hình phạt tù, học tập, cải tạo tại trại giam, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở cai nghiện bắt buộc được tạo điều kiện sử dụng tài nguyên thông tin của thư viện tại nơi giam giữ, học tập và chữa bệnh.
 
-#### Mục 2. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-CÓ LIÊN QUAN
+#### Mục 2. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN
 
 ##### Điều 45. Trách nhiệm của cơ quan, tổ chức, cá nhân thành lập thư viện
 

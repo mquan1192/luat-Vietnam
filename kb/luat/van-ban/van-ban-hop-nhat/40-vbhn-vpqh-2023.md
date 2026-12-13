@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:52:56.835234943+00:00
   - Điều 26. Thủ tục đầu tư theo hình thức góp vốn, mua cổ phần, mua phần vốn góp
   - Điều 27. Đầu tư theo hình thức hợp đồng BCC
   - Điều 28. Nội dung hợp đồng BCC
-- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ**
+- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
   - Điều 30. Thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 31. Thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:52:56.835234943+00:00
   - Điều 34. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 35. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
   - Điều 36. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ**
   - Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 38. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 39. Thẩm quyền cấp, điều chỉnh và thu hồi Giấy chứng nhận đăng ký đầu tư
@@ -722,9 +722,7 @@ g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tra
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
 
-#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ
-
-VÀ LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
 
@@ -964,9 +962,7 @@ Trong thời hạn 35 ngày kể từ ngày nhận được hồ sơ, cơ quan �
 
 6. Ủy ban nhân dân cấp tỉnh xem xét chấp thuận chủ trương đầu tư gồm các nội dung quy định tại khoản 1 Điều 3 của Luật này.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI
-
-GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
 
 ##### Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
 

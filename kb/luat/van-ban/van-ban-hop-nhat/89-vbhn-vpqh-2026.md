@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:39:30.198615301+00:00
   - Điều 16. Giám sát ngân sách nhà nước của cộng đồng
   - Điều 17. Kế hoạch tài chính 05 năm
   - Điều 18. Các hành vi bị cấm trong lĩnh vực ngân sách nhà nước
-- **Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ**
+- **Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC**
   - Điều 19. Nhiệm vụ, quyền hạn của Quốc hội
   - Điều 20. Nhiệm vụ, quyền hạn của Ủy ban Thường vụ Quốc hội
   - Điều 21. Nhiệm vụ, quyền hạn của Ủy ban Kinh tế và Tài chính của Quốc hội
@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:39:30.198615301+00:00
   - Điều 62. Báo cáo tình hình chấp hành ngân sách nhà nước
   - Điều 63. Quản lý, sử dụng ngân sách của đơn vị sử dụng ngân sách
   - Điều 64. Quản lý ngân quỹ nhà nước
-- **Chương VI. KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN**
+- **Chương VI. KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC**
   - Điều 65. Kế toán, quyết toán ngân sách nhà nước
   - Điều 66. Xử lý thu, chi ngân sách nhà nước cuối năm
   - Điều 67. Yêu cầu quyết toán ngân sách nhà nước
@@ -515,11 +515,7 @@ _89/VBHN-VPQH · Chương I_
 
 12. Hành vi bị cấm khác trong lĩnh vực ngân sách nhà nước theo quy định của pháp luật khác có liên quan.
 
-### Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ
-
-TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-VỀ NGÂN SÁCH NHÀ NƯỚC
+### Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC
 
 ##### Điều 19. Nhiệm vụ, quyền hạn của Quốc hội
 
@@ -1569,9 +1565,7 @@ _89/VBHN-VPQH · Chương V_
 
 3. Việc quản lý, sử dụng ngân quỹ nhà nước được thực hiện theo quy định của Chính phủ.
 
-### Chương VI. KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN
-
-NGÂN SÁCH NHÀ NƯỚC
+### Chương VI. KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC
 
 ##### Điều 65. Kế toán, quyết toán ngân sách nhà nước
 

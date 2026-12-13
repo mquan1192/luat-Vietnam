@@ -99,12 +99,12 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 56. Quyền và nghĩa vụ của doanh nghiệp cho thuê lại lao động
   - Điều 57. Quyền và nghĩa vụ của bên thuê lại lao động
   - Điều 58. Quyền và nghĩa vụ của người lao động thuê lại
-- **Chương IV. HỌC NGHỀ, ĐÀO TẠO, BỒI DƯỠNG NÂNG CAO**
+- **Chương IV. HỌC NGHỀ, ĐÀO TẠO, BỒI DƯỠNG NÂNG CAO TRÌNH ĐỘ KỸ NĂNG NGHỀ**
   - Điều 59. Học nghề và dạy nghề
   - Điều 60. Trách nhiệm của người sử dụng lao động về đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề
   - Điều 61. Học nghề, tập nghề để làm việc cho người sử dụng lao động
   - Điều 62. Hợp đồng đào tạo nghề giữa người sử dụng lao động, người lao động và chi phí đào tạo nghề
-- **Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ,**
+- **Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ, THỎA ƯỚC LAO ĐỘNG TẬP THỂ**
 - **Mục 1. ĐỐI THOẠI TẠI NƠI LÀM VIỆC**
   - Điều 63. Mục đích, hình thức đối thoại tại nơi làm việc
   - Điều 64. Nội dung đối thoại tại nơi làm việc
@@ -169,7 +169,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
 - **Mục 3. NGHỈ LỄ, NGHỈ VIỆC RIÊNG, NGHỈ KHÔNG HƯỞNG LƯƠNG**
   - Điều 115. Nghỉ lễ, tết
   - Điều 116. Nghỉ việc riêng, nghỉ không hưởng lương
-- **Mục 4. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI**
+- **Mục 4. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT**
   - Điều 117. Thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt
 - **Chương VIII. KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT**
 - **Mục 1. KỶ LUẬT LAO ĐỘNG**
@@ -190,7 +190,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 131. Nguyên tắc và trình tự, thủ tục xử lý bồi thường thiệt hại
   - Điều 132. Khiếu nại về kỷ luật lao động, trách nhiệm vật chất
 - **Chương IX. AN TOÀN LAO ĐỘNG, VỆ SINH LAO ĐỘNG**
-- **Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ**
+- **Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ AN TOÀN LAO ĐỘNG, VỆ SINH LAO ĐỘNG**
   - Điều 133. Tuân thủ pháp luật về an toàn lao động, vệ sinh lao động
   - Điều 134. Chính sách của Nhà nước về an toàn lao động, vệ sinh lao động
   - Điều 135. Chương trình an toàn lao động, vệ sinh lao động
@@ -222,7 +222,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 158. Bảo đảm việc làm cho lao động nữ nghỉ thai sản
   - Điều 159. Trợ cấp khi nghỉ để chăm sóc con ốm, khám thai, thực hiện các biện pháp tránh thai
   - Điều 160. Công việc không được sử dụng lao động nữ
-- **Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG**
+- **Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG CHƯA THÀNH NIÊN VÀ MỘT SỐ LOẠI LAO ĐỘNG KHÁC**
 - **Mục 1. LAO ĐỘNG CHƯA THÀNH NIÊN**
   - Điều 161. Lao động chưa thành niên
   - Điều 162. Sử dụng người lao động chưa thành niên
@@ -232,7 +232,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
 - **Mục 2. NGƯỜI LAO ĐỘNG CAO TUỔI**
   - Điều 166. Người lao động cao tuổi
   - Điều 167. Sử dụng người lao động cao tuổi
-- **Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI,**
+- **Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI, LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM, LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM**
   - Điều 168. Người lao động Việt Nam đi làm việc ở nước ngoài, lao động cho các tổ chức, cá nhân nước ngoài tại Việt Nam
   - Điều 169. Điều kiện của lao động là công dân nước ngoài vào làm việc tại Việt Nam
   - Điều 170. Điều kiện tuyển dụng lao động là công dân nước ngoài
@@ -265,18 +265,18 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
   - Điều 192. Trách nhiệm của người sử dụng lao động đối với tổ chức công đoàn
   - Điều 193. Bảo đảm điều kiện hoạt động công đoàn tại doanh nghiệp, cơ quan, tổ chức
 - **Chương XIV. GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG**
-- **Mục 1. NHỮNG QUY ĐỊNH CHUNG**
+- **Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG**
   - Điều 194. Nguyên tắc giải quyết tranh chấp lao động
   - Điều 195. Trách nhiệm của cơ quan, tổ chức, cá nhân trong giải quyết tranh chấp lao động
   - Điều 196. Quyền và nghĩa vụ của hai bên trong giải quyết tranh chấp lao động
   - Điều 197. Quyền của cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động
   - Điều 198. Hòa giải viên lao động
   - Điều 199. Hội đồng trọng tài lao động
-- **Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT**
+- **Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG CÁ NHÂN**
   - Điều 200. Cơ quan, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá nhân
   - Điều 201. Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa giải viên lao động
   - Điều 202. Thời hiệu yêu cầu giải quyết tranh chấp lao động cá nhân
-- **Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT**
+- **Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ**
   - Điều 203. Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động tập thể
   - Điều 204. Trình tự giải quyết tranh chấp lao động tập thể tại cơ sở
   - Điều 205. Giải quyết tranh chấp lao động tập thể về quyền của Chủ tịch Ủy ban nhân dân cấp huyện
@@ -314,7 +314,7 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
 - **Chương XV. QUẢN LÝ NHÀ NƯỚC VỀ LAO ĐỘNG**
   - Điều 235. Nội dung quản lý nhà nước về lao động
   - Điều 236. Thẩm quyền quản lý nhà nước về lao động
-- **Chương XVI. THANH TRA LAO ĐỘNG,**
+- **Chương XVI. THANH TRA LAO ĐỘNG, XỬ PHẠT VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG**
   - Điều 237. Nhiệm vụ thanh tra nhà nước về lao động
   - Điều 238. Thanh tra lao động
   - Điều 239. Xử lý vi phạm trong lĩnh vực lao động
@@ -1119,9 +1119,7 @@ _52/VBHN-VPQH · Chương III > Mục 5_
 
 6. Thỏa thuận để giao kết hợp đồng lao động với bên thuê lại lao động sau khi chấm dứt hợp đồng lao động với doanh nghiệp cho thuê lại lao động.
 
-### Chương IV. HỌC NGHỀ, ĐÀO TẠO, BỒI DƯỠNG NÂNG CAO
-
-TRÌNH ĐỘ KỸ NĂNG NGHỀ
+### Chương IV. HỌC NGHỀ, ĐÀO TẠO, BỒI DƯỠNG NÂNG CAO TRÌNH ĐỘ KỸ NĂNG NGHỀ
 
 ##### Điều 59. Học nghề và dạy nghề
 
@@ -1179,9 +1177,7 @@ e) Trách nhiệm của người sử dụng lao động.
 
 3. Chi phí đào tạo bao gồm các khoản chi có chứng từ hợp lệ về chi phí trả cho người dạy, tài liệu học tập, trường, lớp, máy, thiết bị, vật liệu thực hành, các chi phí khác hỗ trợ cho người học và tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế cho người học trong thời gian đi học. Trường hợp người lao động được gửi đi đào tạo ở nước ngoài thì chi phí đào tạo còn bao gồm chi phí đi lại, chi phí sinh hoạt trong thời gian ở nước ngoài.
 
-### Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ,
-
-THỎA ƯỚC LAO ĐỘNG TẬP THỂ
+### Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ, THỎA ƯỚC LAO ĐỘNG TẬP THỂ
 
 #### Mục 1. ĐỐI THOẠI TẠI NƠI LÀM VIỆC
 
@@ -1793,9 +1789,7 @@ c) Bố đẻ, mẹ đẻ, bố vợ, mẹ vợ hoặc bố chồng, mẹ chồn
 
 3. Ngoài quy định tại khoản 1 và khoản 2 Điều này người lao động có thể thỏa thuận với người sử dụng lao động để nghỉ không hưởng lương.
 
-#### Mục 4. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI
-
-ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT
+#### Mục 4. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT
 
 ##### Điều 117. Thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt
 
@@ -1993,9 +1987,7 @@ Người bị xử lý kỷ luật lao động, bị tạm đình chỉ công vi
 
 ### Chương IX. AN TOÀN LAO ĐỘNG, VỆ SINH LAO ĐỘNG
 
-#### Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ
-
-AN TOÀN LAO ĐỘNG, VỆ SINH LAO ĐỘNG
+#### Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ AN TOÀN LAO ĐỘNG, VỆ SINH LAO ĐỘNG
 
 ##### Điều 133. Tuân thủ pháp luật về an toàn lao động, vệ sinh lao động
 
@@ -2305,9 +2297,7 @@ _52/VBHN-VPQH · Chương X_
 
 3. Công việc làm thường xuyên dưới hầm mỏ.
 
-### Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG
-
-CHƯA THÀNH NIÊN VÀ MỘT SỐ LOẠI LAO ĐỘNG KHÁC
+### Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG CHƯA THÀNH NIÊN VÀ MỘT SỐ LOẠI LAO ĐỘNG KHÁC
 
 #### Mục 1. LAO ĐỘNG CHƯA THÀNH NIÊN
 
@@ -2417,13 +2407,7 @@ _52/VBHN-VPQH · Chương XI > Mục 2_
 
 4. Người sử dụng lao động có trách nhiệm quan tâm chăm sóc sức khỏe của người lao động cao tuổi tại nơi làm việc.
 
-#### Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI,
-
-LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
-
-TẠI VIỆT NAM, LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI
-
-LÀM VIỆC TẠI VIỆT NAM
+#### Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI, LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM, LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM
 
 ##### Điều 168. Người lao động Việt Nam đi làm việc ở nước ngoài, lao động cho các tổ chức, cá nhân nước ngoài tại Việt Nam
 
@@ -2731,9 +2715,7 @@ _52/VBHN-VPQH · Chương XIII_
 
 ### Chương XIV. GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
 
-#### Mục 1. NHỮNG QUY ĐỊNH CHUNG
-
-VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
+#### Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
 
 ##### Điều 194. Nguyên tắc giải quyết tranh chấp lao động
 
@@ -2811,9 +2793,7 @@ b) Tranh chấp lao động tập thể xảy ra tại các đơn vị sử dụ
 
 4. Ủy ban nhân dân cấp tỉnh bảo đảm điều kiện cần thiết cho hoạt động của Hội đồng trọng tài lao động.
 
-#### Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT
-
-TRANH CHẤP LAO ĐỘNG CÁ NHÂN
+#### Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG CÁ NHÂN
 
 ##### Điều 200. Cơ quan, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá nhân
 
@@ -2863,9 +2843,7 @@ _52/VBHN-VPQH · Chương XIV > Mục 2_
 
 2. Thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động cá nhân là 01 năm, kể từ ngày phát hiện ra hành vi mà mỗi bên tranh chấp cho rằng quyền, lợi ích hợp pháp của mình bị vi phạm.
 
-#### Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT
-
-TRANH CHẤP LAO ĐỘNG TẬP THỂ
+#### Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ
 
 ##### Điều 203. Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động tập thể
 
@@ -3211,9 +3189,7 @@ Bộ, cơ quan ngang bộ trong phạm vi nhiệm vụ, quyền hạn của mìn
 
 3. Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về lao động trong phạm vi địa phương mình.
 
-### Chương XVI. THANH TRA LAO ĐỘNG,
-
-XỬ PHẠT VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG
+### Chương XVI. THANH TRA LAO ĐỘNG, XỬ PHẠT VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG
 
 ##### Điều 237. Nhiệm vụ thanh tra nhà nước về lao động
 

@@ -245,11 +245,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHAI THUẾ, KHOẢN THU KHÁC;",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TÍNH THUẾ, KHOẢN THU KHÁC; KHẤU TRỪ THUẾ"
-      ]
+      "tieu_de": "KHAI THUẾ, KHOẢN THU KHÁC; TÍNH THUẾ, KHOẢN THU KHÁC; KHẤU TRỪ THUẾ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1105,11 +1102,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "VỀ QUẢN LÝ THUẾ"
-      ]
+      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN LÝ THUẾ",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",

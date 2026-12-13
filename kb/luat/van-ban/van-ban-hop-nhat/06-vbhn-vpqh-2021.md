@@ -48,27 +48,27 @@ fetched_at: 2026-12-13T05:56:52.482655636+00:00
   - Điều 12. Trách nhiệm của cơ quan, tổ chức và cá nhân trong hoạt động điều tra hình sự
   - Điều 13. Giám sát của cơ quan, tổ chức, đại biểu dân cử đối với hoạt động điều tra hình sự
   - Điều 14. Những hành vi bị nghiêm cấm
-- **Chương II. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN**
-- **Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN**
+- **Chương II. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA CÔNG AN NHÂN DÂN**
+- **Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA**
   - Điều 15. Tổ chức bộ máy của Cơ quan An ninh điều tra
   - Điều 16. Nhiệm vụ, quyền hạn của Cơ quan An ninh điều tra Bộ Công an
   - Điều 17. Nhiệm vụ, quyền hạn của Cơ quan An ninh điều tra Công an cấp tỉnh
-- **Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN**
+- **Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CẢNH SÁT ĐIỀU TRA**
   - Điều 18. Tổ chức bộ máy của Cơ quan Cảnh sát điều tra
   - Điều 19. Nhiệm vụ, quyền hạn của Cơ quan Cảnh sát điều tra Bộ Công an
   - Điều 20. Nhiệm vụ, quyền hạn của Cơ quan Cảnh sát điều tra Công an cấp tỉnh
   - Điều 21. Nhiệm vụ, quyền hạn của Cơ quan Cảnh sát điều tra Công an cấp huyện
-- **Chương III. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN**
-- **Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA**
+- **Chương III. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN**
+- **Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN**
   - Điều 22. Tổ chức bộ máy của Cơ quan An ninh điều tra trong Quân đội nhân dân
   - Điều 23. Nhiệm vụ, quyền hạn của Cơ quan An ninh điều tra Bộ Quốc phòng
   - Điều 24. Nhiệm vụ, quyền hạn của Cơ quan An ninh điều tra quân khu và tương đương
-- **Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN**
+- **Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA HÌNH SỰ TRONG QUÂN ĐỘI NHÂN DÂN**
   - Điều 25. Tổ chức bộ máy của Cơ quan điều tra hình sự trong Quân đội nhân dân
   - Điều 26. Nhiệm vụ, quyền hạn của Cơ quan điều tra hình sự Bộ Quốc phòng
   - Điều 27. Nhiệm vụ, quyền hạn của Cơ quan điều tra hình sự quân khu và tương đương
   - Điều 28. Nhiệm vụ, quyền hạn của Cơ quan điều tra hình sự khu vực
-- **Chương IV. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA**
+- **Chương IV. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO**
   - Điều 29. Tổ chức bộ máy Cơ quan điều tra của Viện kiểm sát nhân dân tối cao
   - Điều 30. Nhiệm vụ, quyền hạn của Cơ quan điều tra Viện kiểm sát nhân dân tối cao
   - Điều 31. Nhiệm vụ, quyền hạn của Cơ quan điều tra Viện kiểm sát quân sự trung ương
@@ -81,13 +81,13 @@ fetched_at: 2026-12-13T05:56:52.482655636+00:00
   - Điều 37. Nhiệm vụ, quyền hạn điều tra của các cơ quan thuộc lực lượng An ninh trong Công an nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 38. Nhiệm vụ, quyền hạn điều tra của các cơ quan thuộc lực lượng Cảnh sát trong Công an nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 39. Nhiệm vụ, quyền hạn điều tra của các cơ quan khác trong Quân đội nhân dân được giao nhiệm vụ tiến hành một số hoạt động điều tra
-- **Chương VI. QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP**
+- **Chương VI. QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP TRONG HOẠT ĐỘNG ĐIỀU TRA HÌNH SỰ**
   - Điều 40. Quan hệ giữa các cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 41. Ủy thác điều tra
   - Điều 42. Quan hệ giữa đơn vị điều tra và đơn vị trinh sát
   - Điều 43. Trách nhiệm của Thủ trưởng cơ quan Công an, Quân đội các cấp đối với hoạt động điều tra hình sự
   - Điều 44. Trách nhiệm của Công an xã, phường, thị trấn, Đồn Công an
-- **Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN**
+- **Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA**
   - Điều 45. Điều tra viên
   - Điều 46. Tiêu chuẩn chung của Điều tra viên
   - Điều 47. Tiêu chuẩn bổ nhiệm Điều tra viên sơ cấp
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:56:52.482655636+00:00
   - Điều 61. Bảo đảm biên chế, đào tạo, bồi dưỡng trong công tác điều tra hình sự
   - Điều 62. Bảo đảm cơ sở vật chất phục vụ hoạt động điều tra hình sự
   - Điều 63. Bảo đảm kinh phí cho hoạt động điều tra hình sự
-- **Chương IX. TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH**
+- **Chương IX. TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH VÀ ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG TRONG CÔNG TÁC ĐIỀU TRA HÌNH SỰ**
   - Điều 64. Trách nhiệm quản lý về công tác điều tra hình sự
   - Điều 65. Trách nhiệm của Bộ trưởng Bộ Công an
   - Điều 66. Trách nhiệm của Bộ trưởng Bộ Quốc phòng
@@ -281,13 +281,9 @@ _06/VBHN-VPQH · Chương I_
 
 5. Chống đối, cản trở hoặc tổ chức, lôi kéo, xúi giục, kích động, cưỡng bức người khác chống đối, cản trở hoạt động điều tra hình sự; xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người thi hành công vụ trong điều tra hình sự.
 
-### Chương II. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN
+### Chương II. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA CÔNG AN NHÂN DÂN
 
-CỦA CƠ QUAN ĐIỀU TRA CỦA CÔNG AN NHÂN DÂN
-
-#### Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN
-
-CỦA CƠ QUAN AN NINH ĐIỀU TRA
+#### Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA
 
 ##### Điều 15. Tổ chức bộ máy của Cơ quan An ninh điều tra
 
@@ -329,9 +325,7 @@ _06/VBHN-VPQH · Chương II > Mục 1_
 
 6. Giải quyết khiếu nại, tố cáo theo quy định Bộ luật Tố tụng hình sự.
 
-#### Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN
-
-CỦA CƠ QUAN CẢNH SÁT ĐIỀU TRA
+#### Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CẢNH SÁT ĐIỀU TRA
 
 ##### Điều 18. Tổ chức bộ máy của Cơ quan Cảnh sát điều tra
 
@@ -421,13 +415,9 @@ _06/VBHN-VPQH · Chương II > Mục 2_
 
 6. Giải quyết khiếu nại, tố cáo theo quy định của Bộ luật Tố tụng hình sự.
 
-### Chương III. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN
+### Chương III. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
 
-CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
-
-#### Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA
-
-CƠ QUAN AN NINH ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
+#### Mục 1. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN
 
 ##### Điều 22. Tổ chức bộ máy của Cơ quan An ninh điều tra trong Quân đội nhân dân
 
@@ -469,9 +459,7 @@ _06/VBHN-VPQH · Chương III > Mục 1_
 
 5. Giải quyết khiếu nại, tố cáo theo quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN
-
-ĐIỀU TRA HÌNH SỰ TRONG QUÂN ĐỘI NHÂN DÂN
+#### Mục 2. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA HÌNH SỰ TRONG QUÂN ĐỘI NHÂN DÂN
 
 ##### Điều 25. Tổ chức bộ máy của Cơ quan điều tra hình sự trong Quân đội nhân dân
 
@@ -531,9 +519,7 @@ _06/VBHN-VPQH · Chương III > Mục 2_
 
 5. Giải quyết khiếu nại, tố cáo theo quy định của Bộ luật Tố tụng hình sự.
 
-### Chương IV. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA
-
-CƠ QUAN ĐIỀU TRA CỦA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO
+### Chương IV. TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO
 
 ##### Điều 29. Tổ chức bộ máy Cơ quan điều tra của Viện kiểm sát nhân dân tối cao
 
@@ -729,9 +715,7 @@ Khi Thủ trưởng đơn vị độc lập cấp trung đoàn và tương đư�
 
 3. Giám thị, Phó Giám thị Trại giam, Thủ trưởng, Phó Thủ trưởng đơn vị độc lập cấp trung đoàn và tương đương phải chịu trách nhiệm trước pháp luật về hành vi và quyết định của mình.
 
-### Chương VI. QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP
-
-TRONG HOẠT ĐỘNG ĐIỀU TRA HÌNH SỰ
+### Chương VI. QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP TRONG HOẠT ĐỘNG ĐIỀU TRA HÌNH SỰ
 
 ##### Điều 40. Quan hệ giữa các cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra
 
@@ -811,9 +795,7 @@ _06/VBHN-VPQH · Chương VI_
 
 2. Trường hợp Công an xã, phường, thị trấn, Đồn Công an phát hiện, bắt giữ, tiếp nhận người phạm tội quả tang, người đang bị truy nã thì thu giữ, tạm giữ vũ khí, hung khí và bảo quản tài liệu, đồ vật có liên quan, lập biên bản bắt người, lấy lời khai ban đầu, bảo vệ hiện trường theo quy định của pháp luật; giải ngay người bị bắt lên cơ quan Công an cấp trên trực tiếp hoặc báo ngay cho Cơ quan điều tra có thẩm quyền.
 
-### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN
-
-ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA
+### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA
 
 ##### Điều 45. Điều tra viên
 
@@ -1083,11 +1065,7 @@ _06/VBHN-VPQH · Chương VIII_
 
 Nhà nước bảo đảm kinh phí cho hoạt động điều tra hình sự. Việc lập dự toán, sử dụng và quyết toán kinh phí cho hoạt động điều tra hình sự được thực hiện theo Luật Ngân sách nhà nước.
 
-### Chương IX. TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH
-
-VÀ ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC
-
-TRUNG ƯƠNG TRONG CÔNG TÁC ĐIỀU TRA HÌNH SỰ
+### Chương IX. TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH VÀ ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG TRONG CÔNG TÁC ĐIỀU TRA HÌNH SỰ
 
 ##### Điều 64. Trách nhiệm quản lý về công tác điều tra hình sự
 

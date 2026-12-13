@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T06:01:34.191855666+00:00
   - Điều 19. Kinh phí cho công tác lập quy hoạch xây dựng
   - Điều 20. Trình tự lập, phê duyệt quy hoạch xây dựng
   - Điều 21. Lưu trữ hồ sơ đồ án quy hoạch xây dựng
-- **Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN,**
+- **Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN, QUY HOẠCH XÂY DỰNG VÙNG HUYỆN**
   - Điều 22. Trách nhiệm tổ chức lập quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
   - Điều 23. Nhiệm vụ và nội dung đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
 - **Mục 3. QUY HOẠCH XÂY DỰNG KHU CHỨC NĂNG**
@@ -114,7 +114,7 @@ fetched_at: 2026-12-13T06:01:34.191855666+00:00
   - Điều 65. Thuê tư vấn quản lý dự án đầu tư xây dựng
   - Điều 66. Nội dung quản lý dự án đầu tư xây dựng
   - Điều 67. Quản lý tiến độ thực hiện dự án đầu tư xây dựng
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ**
   - Điều 68. Quyền và nghĩa vụ của chủ đầu tư trong việc lập và quản lý thực hiện dự án đầu tư xây dựng
   - Điều 69. Quyền và nghĩa vụ của ban quản lý dự án đầu tư xây dựng
   - Điều 70. Quyền và nghĩa vụ của nhà thầu tư vấn lập dự án, quản lý dự án đầu tư xây dựng
@@ -174,7 +174,7 @@ fetched_at: 2026-12-13T06:01:34.191855666+00:00
   - Điều 117. Di dời công trình xây dựng
   - Điều 118. Phá dỡ công trình xây dựng
   - Điều 119. Sự cố công trình xây dựng
-- **Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU,**
+- **Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG**
   - Điều 120. Giám sát thi công xây dựng công trình
   - Điều 121. Quyền và nghĩa vụ của chủ đầu tư trong việc giám sát thi công xây dựng công trình
   - Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
@@ -221,7 +221,7 @@ fetched_at: 2026-12-13T06:01:34.191855666+00:00
   - Điều 157. Điều kiện của tổ chức thi công xây dựng công trình
   - Điều 158. Điều kiện của cá nhân hành nghề độc lập
   - Điều 159. Quản lý và giám sát năng lực hoạt động xây dựng
-- **Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG**
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG CỦA CÁC CƠ QUAN NHÀ NƯỚC**
   - Điều 160. Nội dung quản lý nhà nước về hoạt động đầu tư xây dựng
   - Điều 161. Trách nhiệm của Chính phủ
   - Điều 162. Trách nhiệm của Bộ Xây dựng
@@ -665,9 +665,7 @@ _48/VBHN-VPQH · Chương II > Mục 1_
 
 2. Cơ quan quản lý nhà nước về quy hoạch xây dựng, cơ quan quản lý đất đai các cấp có trách nhiệm lưu giữ hồ sơ quy hoạch xây dựng và cung cấp tài liệu lưu giữ này cho cá nhân, tổ chức, cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.
 
-#### Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN,
-
-QUY HOẠCH XÂY DỰNG VÙNG HUYỆN
+#### Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN, QUY HOẠCH XÂY DỰNG VÙNG HUYỆN
 
 ##### Điều 22. Trách nhiệm tổ chức lập quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
 
@@ -1465,11 +1463,7 @@ _48/VBHN-VPQH · Chương III > Mục 3_
 
 4. Khuyến khích chủ đầu tư, nhà thầu xây dựng đề xuất và áp dụng các giải pháp kỹ thuật, công nghệ và tổ chức quản lý hợp lý để rút ngắn thời gian xây dựng công trình.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,
-
-BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG,
-
-NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
 
 ##### Điều 68. Quyền và nghĩa vụ của chủ đầu tư trong việc lập và quản lý thực hiện dự án đầu tư xây dựng
 
@@ -2613,9 +2607,7 @@ b) Cơ quan nhà nước có thẩm quyền tổ chức giám định nguyên nh
 
 4. Tổ chức, cá nhân gây ra sự cố công trình có trách nhiệm bồi thường thiệt hại và chịu chi phí có liên quan, bị xử lý vi phạm hành chính; cá nhân bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-#### Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU,
-
-BÀN GIAO CÔNG TRÌNH XÂY DỰNG
+#### Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 120. Giám sát thi công xây dựng công trình
 
@@ -3317,9 +3309,7 @@ _48/VBHN-VPQH · Chương VIII_
 
 4. Chủ đầu tư có trách nhiệm kiểm tra, đánh giá việc kê khai năng lực hoạt động xây dựng, năng lực hành nghề xây dựng của nhà thầu dự thầu phù hợp với yêu cầu của gói thầu và thông tin về năng lực hoạt động xây dựng đã được đăng ký theo quy định tại Điều này.
 
-### Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG
-
-CỦA CÁC CƠ QUAN NHÀ NƯỚC
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG CỦA CÁC CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 160. Nội dung quản lý nhà nước về hoạt động đầu tư xây dựng
 

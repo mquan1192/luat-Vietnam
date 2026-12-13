@@ -330,11 +330,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THÀNH LẬP, SÁP NHẬP, HỢP NHẤT,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CHIA, TÁCH, GIẢI THỂ THƯ VIỆN"
-      ]
+      "tieu_de": "THÀNH LẬP, SÁP NHẬP, HỢP NHẤT, CHIA, TÁCH, GIẢI THỂ THƯ VIỆN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -650,19 +647,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN,",
-      "noi_dung": [
-        "TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN"
-      ]
+      "tieu_de": "QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NGƯỜI LÀM CÔNG TÁC THƯ VIỆN, NGƯỜI SỬ DỤNG THƯ VIỆN"
-      ]
+      "tieu_de": "QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA THƯ VIỆN, NGƯỜI LÀM CÔNG TÁC THƯ VIỆN, NGƯỜI SỬ DỤNG THƯ VIỆN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -770,11 +761,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CÓ LIÊN QUAN"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

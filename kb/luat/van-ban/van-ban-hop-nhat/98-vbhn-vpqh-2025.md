@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T05:45:55.117032691+00:00
   - Điều 39. Cơ quan giải quyết bồi thường trong hoạt động thi hành án dân sự
   - Điều 40. Xác định cơ quan giải quyết bồi thường trong một số trường hợp cụ thể
 - **Chương V. THỦ TỤC GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG**
-- **Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ**
+- **Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ GÂY THIỆT HẠI**
   - Điều 41. Hồ sơ yêu cầu bồi thường
   - Điều 42. Thủ tục tiếp nhận và xử lý hồ sơ
   - Điều 43. Thụ lý hồ sơ và cử người giải quyết bồi thường
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T05:45:55.117032691+00:00
   - Điều 49. Hoãn giải quyết yêu cầu bồi thường
   - Điều 50. Tạm đình chỉ giải quyết yêu cầu bồi thường
   - Điều 51. Đình chỉ giải quyết yêu cầu bồi thường
-- **Mục 2. GIẢI QUYẾT VỤ ÁN DÂN SỰ VỀ YÊU CẦU BỒI THƯỜNG,**
+- **Mục 2. GIẢI QUYẾT VỤ ÁN DÂN SỰ VỀ YÊU CẦU BỒI THƯỜNG, GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TRONG QUÁ TRÌNH TỐ TỤNG HÌNH SỰ, TỐ TỤNG HÀNH CHÍNH TẠI TÒA ÁN**
   - Điều 52. Khởi kiện và thủ tục giải quyết yêu cầu bồi thường tại Tòa án
   - Điều 53. Xác định Tòa án có thẩm quyền giải quyết vụ án dân sự về yêu cầu bồi thường
   - Điều 54. Thi hành bản án, quyết định của Tòa án về giải quyết yêu cầu bồi thường
@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:45:55.117032691+00:00
   - Điều 70. Trách nhiệm thu tiền hoàn trả trong trường hợp người thi hành công vụ chuyển sang cơ quan, tổ chức khác
   - Điều 71. Trách nhiệm thu tiền hoàn trả trong trường hợp người thi hành công vụ gây thiệt hại đã nghỉ hưu, nghỉ việc
   - Điều 72. Trách nhiệm hoàn trả trong trường hợp người thi hành công vụ gây thiệt hại chết
-- **Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC**
+- **Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC TRONG CÔNG TÁC BỒI THƯỜNG NHÀ NƯỚC**
   - Điều 73. Trách nhiệm quản lý nhà nước về công tác bồi thường nhà nước
   - Điều 74. Trách nhiệm của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao
   - Điều 75. Trách nhiệm của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
@@ -962,9 +962,7 @@ d) Trường hợp có sự ủy quyền hoặc ủy thác thực hiện công v
 
 ### Chương V. THỦ TỤC GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG
 
-#### Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ
-
-GÂY THIỆT HẠI
+#### Mục 1. GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ GÂY THIỆT HẠI
 
 ##### Điều 41. Hồ sơ yêu cầu bồi thường
 
@@ -1290,11 +1288,7 @@ Trường hợp quy định tại điểm b khoản 1 Điều này mà trong vă
 
 4. Trường hợp đã tạm ứng kinh phí bồi thường cho người yêu cầu bồi thường thì cơ quan giải quyết bồi thường có trách nhiệm thu hồi số tiền đã tạm ứng khi có quyết định đình chỉ giải quyết bồi thường, trừ trường hợp quy định tại điểm b khoản 1 Điều này.
 
-#### Mục 2. GIẢI QUYẾT VỤ ÁN DÂN SỰ VỀ YÊU CẦU BỒI THƯỜNG,
-
-GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TRONG QUÁ TRÌNH
-
-TỐ TỤNG HÌNH SỰ, TỐ TỤNG HÀNH CHÍNH TẠI TÒA ÁN
+#### Mục 2. GIẢI QUYẾT VỤ ÁN DÂN SỰ VỀ YÊU CẦU BỒI THƯỜNG, GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TRONG QUÁ TRÌNH TỐ TỤNG HÌNH SỰ, TỐ TỤNG HÀNH CHÍNH TẠI TÒA ÁN
 
 ##### Điều 52. Khởi kiện và thủ tục giải quyết yêu cầu bồi thường tại Tòa án
 
@@ -1600,9 +1594,7 @@ _98/VBHN-VPQH · Chương VII_
 
 Trường hợp người thi hành công vụ gây thiệt hại chết thì quyết định hoàn trả chấm dứt hiệu lực tại thời điểm người đó chết.
 
-### Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC
-
-TRONG CÔNG TÁC BỒI THƯỜNG NHÀ NƯỚC
+### Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC TRONG CÔNG TÁC BỒI THƯỜNG NHÀ NƯỚC
 
 ##### Điều 73. Trách nhiệm quản lý nhà nước về công tác bồi thường nhà nước
 

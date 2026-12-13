@@ -162,11 +162,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -334,10 +331,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ,",
-      "noi_dung": [
-        "PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ, PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -454,10 +448,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN",
-      "noi_dung": [
-        "NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "muc",
@@ -516,11 +507,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHƯƠNG THỨC THỰC HIỆN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "PHƯƠNG THỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -650,11 +638,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -707,11 +692,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ"
-      ]
+      "tieu_de": "QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -753,11 +735,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU",
-      "noi_dung": [
-        "KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ,",
-        "PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ, PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -821,10 +799,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "ĐẦU TƯ, TÀI CHÍNH",
-      "noi_dung": [
-        "PHỤC VỤ PHÁT TRIỂN KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "ĐẦU TƯ, TÀI CHÍNH PHỤC VỤ PHÁT TRIỂN KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "muc",
@@ -974,11 +949,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUỸ HỖ TRỢ, ĐẦU TƯ",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "QUỸ HỖ TRỢ, ĐẦU TƯ CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1042,11 +1014,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ƯU ĐÃI THUẾ VÀ TÍN DỤNG",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "ƯU ĐÃI THUẾ VÀ TÍN DỤNG CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1082,10 +1051,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "XÂY DỰNG KẾT CẤU HẠ TẦNG",
-      "noi_dung": [
-        "VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "XÂY DỰNG KẾT CẤU HẠ TẦNG VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -1188,10 +1154,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC",
-      "noi_dung": [
-        "VỀ KHOA HỌC VÀ CÔNG NGHỆ"
-      ]
+      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",

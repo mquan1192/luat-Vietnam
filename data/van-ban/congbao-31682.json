@@ -530,11 +530,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "VÀ LỰA CHỌN NHÀ ĐẦU TƯ"
-      ]
+      "tieu_de": "CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -703,11 +700,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ"
-      ]
+      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1041,11 +1035,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "QUYẾT ĐỊNH ĐẦU TƯ RA NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ RA NƯỚC NGOÀI",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1133,11 +1124,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1651,9 +1639,8 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG, THỦY SẢN NGUY CẤP, QUÝ, HIẾM NHÓM I",
+      "tieu_de": "DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG, THỦY SẢN NGUY CẤP, QUÝ, HIẾM NHÓM I DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM",
       "noi_dung": [
-        "DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM",
         "IA",
         "| STT | Tên Việt Nam | Tên khoa học |",
         "|  | LỚP THÔNG | PINOSIDA |",

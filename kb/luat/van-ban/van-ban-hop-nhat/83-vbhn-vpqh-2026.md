@@ -37,13 +37,13 @@ fetched_at: 2026-12-13T05:39:43.200780386+00:00
   - Điều 4. Trách nhiệm của cơ quan, tổ chức trong công tác bầu cử
   - Điều 5. Ngày bầu cử
   - Điều 6. Kinh phí tổ chức bầu cử
-- **Chương II. DỰ KIẾN CƠ CẤU, THÀNH PHẦN VÀ PHÂN BỔ**
+- **Chương II. DỰ KIẾN CƠ CẤU, THÀNH PHẦN VÀ PHÂN BỔ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN; ĐƠN VỊ BẦU CỬ VÀ KHU VỰC BỎ PHIẾU**
   - Điều 7. Dự kiến và phân bổ số lượng đại biểu Quốc hội được bầu
   - Điều 8. Dự kiến cơ cấu, thành phần những người được giới thiệu ứng cử đại biểu Quốc hội
   - Điều 9. Dự kiến cơ cấu, thành phần và phân bổ số lượng người được giới thiệu ứng cử đại biểu Hội đồng nhân dân
   - Điều 10. Đơn vị bầu cử
   - Điều 11. Khu vực bỏ phiếu
-- **Chương III. HỘI ĐỒNG BẦU CỬ QUỐC GIA VÀ CÁC TỔ CHỨC**
+- **Chương III. HỘI ĐỒNG BẦU CỬ QUỐC GIA VÀ CÁC TỔ CHỨC PHỤ TRÁCH BẦU CỬ Ở ĐỊA PHƯƠNG**
 - **Mục 1. HỘI ĐỒNG BẦU CỬ QUỐC GIA**
   - Điều 12. Cơ cấu, tổ chức của Hội đồng Bầu cử quốc gia
   - Điều 13. Nguyên tắc hoạt động của Hội đồng Bầu cử quốc gia
@@ -70,12 +70,12 @@ fetched_at: 2026-12-13T05:39:43.200780386+00:00
   - Điều 32. Niêm yết danh sách cử tri
   - Điều 33. Khiếu nại về danh sách cử tri
   - Điều 34. Bỏ phiếu ở nơi khác
-- **Chương V. ỨNG CỬ VÀ HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ**
+- **Chương V. ỨNG CỬ VÀ HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN**
 - **Mục 1. ỨNG CỬ**
   - Điều 35. Hồ sơ ứng cử và thời gian nộp hồ sơ ứng cử
   - Điều 36. Nộp hồ sơ ứng cử
   - Điều 37. Những trường hợp không được ứng cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân
-- **Mục 2. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI**
+- **Mục 2. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI VÀ ĐIỀU CHỈNH CƠ CẤU, THÀNH PHẦN, SỐ LƯỢNG NGƯỜI ĐƯỢC GIỚI THIỆU ỨNG CỬ ĐẠI BIỂU QUỐC HỘI**
   - Điều 38. Hội nghị hiệp thương lần thứ nhất ở trung ương
   - Điều 39. Hội nghị hiệp thương lần thứ nhất ở tỉnh, thành phố
   - Điều 40. Ủy ban Thường vụ Quốc hội điều chỉnh lần thứ nhất
@@ -88,7 +88,7 @@ fetched_at: 2026-12-13T05:39:43.200780386+00:00
   - Điều 47. Ủy ban Thường vụ Quốc hội điều chỉnh lần thứ hai
   - Điều 48. Hội nghị hiệp thương lần thứ ba ở trung ương
   - Điều 49. Hội nghị hiệp thương lần thứ ba ở tỉnh, thành phố
-- **Mục 3. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ**
+- **Mục 3. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN VÀ ĐIỀU CHỈNH CƠ CẤU, THÀNH PHẦN, SỐ LƯỢNG NGƯỜI ĐƯỢC GIỚI THIỆU ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN**
   - Điều 50. Hội nghị hiệp thương lần thứ nhất
   - Điều 51. Thường trực Hội đồng nhân dân điều chỉnh cơ cấu, thành phần, số lượng người được giới thiệu ứng cử đại biểu Hội đồng nhân dân
   - Điều 52. Giới thiệu người của cơ quan, tổ chức, đơn vị ứng cử đại biểu Hội đồng nhân dân
@@ -136,14 +136,14 @@ fetched_at: 2026-12-13T05:39:43.200780386+00:00
   - Điều 86. Công bố kết quả bầu cử và danh sách những người trúng cử
   - Điều 87. Giải quyết khiếu nại về kết quả bầu cử
   - Điều 88. Xác nhận tư cách của người trúng cử đại biểu Quốc hội, đại biểu Hội đồng nhân dân
-- **Chương IX. BẦU CỬ BỔ SUNG ĐẠI BIỂU QUỐC HỘI,**
+- **Chương IX. BẦU CỬ BỔ SUNG ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN**
   - Điều 89. Bầu cử bổ sung
   - Điều 90. Tổ chức phụ trách bầu cử bổ sung
   - Điều 91. Danh sách cử tri trong bầu cử bổ sung
   - Điều 92. Ứng cử và hiệp thương, giới thiệu người ứng cử trong bầu cử bổ sung
   - Điều 93. Trình tự bầu cử và xác định kết quả trong bầu cử bổ sung
   - Điều 94. Khiếu nại, tố cáo, kiến nghị về bầu cử bổ sung
-- **Chương X. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BẦU CỬ**
+- **Chương X. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BẦU CỬ VÀ ĐIỀU KHOẢN THI HÀNH**
   - Điều 95. Xử lý vi phạm
   - Điều 96. (được bãi bỏ)
   - Điều 97. Hiệu lực thi hành
@@ -229,11 +229,7 @@ _83/VBHN-VPQH · Chương I_
 
 Kinh phí tổ chức bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân do ngân sách nhà nước bảo đảm.
 
-### Chương II. DỰ KIẾN CƠ CẤU, THÀNH PHẦN VÀ PHÂN BỔ
-
-ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN;
-
-ĐƠN VỊ BẦU CỬ VÀ KHU VỰC BỎ PHIẾU
+### Chương II. DỰ KIẾN CƠ CẤU, THÀNH PHẦN VÀ PHÂN BỔ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN; ĐƠN VỊ BẦU CỬ VÀ KHU VỰC BỎ PHIẾU
 
 ##### Điều 7. Dự kiến và phân bổ số lượng đại biểu Quốc hội được bầu
 
@@ -303,9 +299,7 @@ c) Cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc, trại
 
 4. Việc xác định khu vực bỏ phiếu do Ủy ban nhân dân cấp xã quyết định và báo cáo Ủy ban nhân dân cấp tỉnh. Trường hợp cần thiết, Ủy ban nhân dân cấp tỉnh điều chỉnh việc xác định khu vực bỏ phiếu. Việc xác định khu vực bỏ phiếu được thực hiện trước khi thành lập Tổ bầu cử.
 
-### Chương III. HỘI ĐỒNG BẦU CỬ QUỐC GIA VÀ CÁC TỔ CHỨC
-
-PHỤ TRÁCH BẦU CỬ Ở ĐỊA PHƯƠNG
+### Chương III. HỘI ĐỒNG BẦU CỬ QUỐC GIA VÀ CÁC TỔ CHỨC PHỤ TRÁCH BẦU CỬ Ở ĐỊA PHƯƠNG
 
 #### Mục 1. HỘI ĐỒNG BẦU CỬ QUỐC GIA
 
@@ -661,9 +655,7 @@ _83/VBHN-VPQH · Chương IV_
 
 Từ khi niêm yết danh sách cử tri cho đến ngày bầu cử, nếu cử tri nào vì đi nơi khác, không thể tham gia bỏ phiếu ở nơi đã được ghi tên vào danh sách cử tri thì có quyền xin giấy chứng nhận của Ủy ban nhân dân cấp xã nơi mình đã có tên trong danh sách cử tri để được bổ sung tên vào danh sách cử tri và tham gia bỏ phiếu bầu đại biểu Quốc hội, đại biểu Hội đồng nhân dân cấp tỉnh ở nơi mình có thể tham gia bỏ phiếu. Khi cấp giấy chứng nhận, Ủy ban nhân dân cấp xã phải ghi ngay vào danh sách cử tri tại khu vực bỏ phiếu thuộc địa phương mình bên cạnh tên cử tri cụm từ “Bỏ phiếu ở nơi khác”.
 
-### Chương V. ỨNG CỬ VÀ HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ
-
-ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
+### Chương V. ỨNG CỬ VÀ HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
 
 #### Mục 1. ỨNG CỬ
 
@@ -721,11 +713,7 @@ _83/VBHN-VPQH · Chương V > Mục 1_
 
 5. Người đang chấp hành biện pháp xử lý hành chính đưa vào cơ sở giáo dục bắt buộc, đưa vào cơ sở cai nghiện bắt buộc hoặc giáo dục tại xã, phường, đặc khu.
 
-#### Mục 2. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI
-
-VÀ ĐIỀU CHỈNH CƠ CẤU, THÀNH PHẦN, SỐ LƯỢNG NGƯỜI
-
-ĐƯỢC GIỚI THIỆU ỨNG CỬ ĐẠI BIỂU QUỐC HỘI
+#### Mục 2. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI VÀ ĐIỀU CHỈNH CƠ CẤU, THÀNH PHẦN, SỐ LƯỢNG NGƯỜI ĐƯỢC GIỚI THIỆU ỨNG CỬ ĐẠI BIỂU QUỐC HỘI
 
 ##### Điều 38. Hội nghị hiệp thương lần thứ nhất ở trung ương
 
@@ -863,13 +851,7 @@ _83/VBHN-VPQH · Chương V > Mục 2_
 
 3. Biên bản hội nghị hiệp thương phải ghi rõ thành phần, số lượng người tham dự, diễn biến, kết quả hội nghị và được gửi ngay đến Hội đồng Bầu cử quốc gia, Ủy ban Thường vụ Quốc hội, Ban Thường trực Ủy ban trung ương Mặt trận Tổ quốc Việt Nam và Ủy ban bầu cử ở tỉnh.
 
-#### Mục 3. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ
-
-ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN VÀ ĐIỀU CHỈNH CƠ CẤU,
-
-THÀNH PHẦN, SỐ LƯỢNG NGƯỜI ĐƯỢC GIỚI THIỆU
-
-ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
+#### Mục 3. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN VÀ ĐIỀU CHỈNH CƠ CẤU, THÀNH PHẦN, SỐ LƯỢNG NGƯỜI ĐƯỢC GIỚI THIỆU ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
 
 ##### Điều 50. Hội nghị hiệp thương lần thứ nhất
 
@@ -1471,9 +1453,7 @@ _83/VBHN-VPQH · Chương VIII > Mục 4_
 
 2. Căn cứ vào kết quả tổng kết bầu cử đại biểu Hội đồng nhân dân, kết quả giải quyết khiếu nại, tố cáo liên quan đến người trúng cử đại biểu Hội đồng nhân dân, Ủy ban bầu cử tiến hành xác nhận tư cách của người trúng cử đại biểu Hội đồng nhân dân cấp mà mình chịu trách nhiệm tổ chức bầu cử, cấp giấy chứng nhận đại biểu Hội đồng nhân dân khóa mới cho người trúng cử và báo cáo Hội đồng nhân dân khóa mới về kết quả xác nhận tư cách đại biểu Hội đồng nhân dân tại kỳ họp đầu tiên.
 
-### Chương IX. BẦU CỬ BỔ SUNG ĐẠI BIỂU QUỐC HỘI,
-
-ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
+### Chương IX. BẦU CỬ BỔ SUNG ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
 
 ##### Điều 89. Bầu cử bổ sung
 
@@ -1535,9 +1515,7 @@ _83/VBHN-VPQH · Chương IX_
 
 Khiếu nại, tố cáo, kiến nghị về bầu cử bổ sung và việc giải quyết khiếu nại, tố cáo, kiến nghị được áp dụng theo các quy định tương ứng của Luật này.
 
-### Chương X. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BẦU CỬ
-
-VÀ ĐIỀU KHOẢN THI HÀNH
+### Chương X. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BẦU CỬ VÀ ĐIỀU KHOẢN THI HÀNH
 
 ##### Điều 95. Xử lý vi phạm
 

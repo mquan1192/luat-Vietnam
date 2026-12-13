@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:46:08.119383565+00:00
   - Điều 8. Hệ thống tổ chức của Công đoàn Việt Nam
   - Điều 9. Hợp tác quốc tế về công đoàn
   - Điều 10. Các hành vi bị nghiêm cấm
-- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN**
+- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN VÀ ĐOÀN VIÊN CÔNG ĐOÀN**
 - **Mục 1. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN**
   - Điều 11. Đại diện, chăm lo và bảo vệ quyền, lợi ích hợp pháp, chính đáng của đoàn viên công đoàn và người lao động
   - Điều 12. Tham gia quản lý nhà nước, quản lý kinh tế - xã hội
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:46:08.119383565+00:00
 - **Mục 2. QUYỀN, TRÁCH NHIỆM CỦA ĐOÀN VIÊN CÔNG ĐOÀN**
   - Điều 21. Quyền của đoàn viên công đoàn
   - Điều 22. Trách nhiệm của đoàn viên công đoàn
-- **Chương III. TRÁCH NHIỆM CỦA NHÀ NƯỚC,**
+- **Chương III. TRÁCH NHIỆM CỦA NHÀ NƯỚC, NGƯỜI SỬ DỤNG LAO ĐỘNG ĐỐI VỚI CÔNG ĐOÀN**
   - Điều 23. Trách nhiệm của Nhà nước đối với Công đoàn
   - Điều 24. Quan hệ giữa Công đoàn với Nhà nước, với người sử dụng lao động
   - Điều 25. Trách nhiệm của người sử dụng lao động đối với Công đoàn
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:46:08.119383565+00:00
   - Điều 32. Tài sản công đoàn
   - Điều 33. Kiểm tra, thanh tra, kiểm toán, giám sát tài chính công đoàn
   - Điều 34. Công khai tài chính công đoàn
-- **Chương V. GIẢI QUYẾT TRANH CHẤP VỀ QUYỀN CÔNG ĐOÀN,**
+- **Chương V. GIẢI QUYẾT TRANH CHẤP VỀ QUYỀN CÔNG ĐOÀN, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CÔNG ĐOÀN**
   - Điều 35. Giải quyết tranh chấp về quyền công đoàn
   - Điều 36. Xử lý vi phạm pháp luật về công đoàn
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH**
@@ -279,9 +279,7 @@ h) Hành vi khác theo quy định của pháp luật.
 
 8. Thông tin không đúng sự thật, kích động, xuyên tạc, phỉ báng về tổ chức và hoạt động công đoàn.
 
-### Chương II. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN
-
-VÀ ĐOÀN VIÊN CÔNG ĐOÀN
+### Chương II. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN VÀ ĐOÀN VIÊN CÔNG ĐOÀN
 
 #### Mục 1. QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN
 
@@ -531,9 +529,7 @@ _90/VBHN-VPQH · Chương II > Mục 2_
 
 3. Đoàn kết, giúp đỡ đồng nghiệp trong lao động và trong cuộc sống; nâng cao năng suất, chất lượng, hiệu quả lao động; bảo vệ quyền, lợi ích hợp pháp, chính đáng của người lao động và tổ chức Công đoàn; tham gia xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định.
 
-### Chương III. TRÁCH NHIỆM CỦA NHÀ NƯỚC,
-
-NGƯỜI SỬ DỤNG LAO ĐỘNG ĐỐI VỚI CÔNG ĐOÀN
+### Chương III. TRÁCH NHIỆM CỦA NHÀ NƯỚC, NGƯỜI SỬ DỤNG LAO ĐỘNG ĐỐI VỚI CÔNG ĐOÀN
 
 ##### Điều 23. Trách nhiệm của Nhà nước đối với Công đoàn
 
@@ -749,9 +745,7 @@ Công đoàn các cấp thực hiện công khai tài chính hằng năm tại h
 
 4. Đăng tải trên trang thông tin điện tử của cơ quan, tổ chức, đơn vị, doanh nghiệp.
 
-### Chương V. GIẢI QUYẾT TRANH CHẤP VỀ QUYỀN CÔNG ĐOÀN,
-
-XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CÔNG ĐOÀN
+### Chương V. GIẢI QUYẾT TRANH CHẤP VỀ QUYỀN CÔNG ĐOÀN, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CÔNG ĐOÀN
 
 ##### Điều 35. Giải quyết tranh chấp về quyền công đoàn
 
