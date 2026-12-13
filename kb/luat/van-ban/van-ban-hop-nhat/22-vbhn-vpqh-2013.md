@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:27.556212408+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-1248.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 39 + 40 ngày 07/01/2014](https://congbao.chinhphu.vn/cong-bao/39-40-1241.htm)
 - Bản gốc `2014_39 + 40-22_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1248/2014_39---40-22_VBHN-VPQH.pdf`, sha256 `30b16dcd7dcc3c71cc28aa98f74bc40f991e259d92cc5c48598cc64a679fe85a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 
@@ -341,9 +341,7 @@ CÔNG BÁO/Số 39 + 40/Ngày 07-01-2014
 
 5. Nhiệm kỳ của Phó Chánh án Tòa án nhân dân tối cao, Chánh án, Phó Chánh án Tòa án nhân dân địa phương, Tòa án quân sự là năm năm, kể từ ngày được bổ nhiệm.
 
-### Chương IV. NHIỆM VỤ, QUYỀN HẠN CỦA HỘI THẨM. CHẾ ĐỘ ĐỐI VỚI HỘI THẨM. TIÊU CHUẨN HỘI THẨM.
-
-THỦ TỤC BẦU, CỬ, MIỄN NHIỆM, BÃI NHIỆM HỘI THẨM
+### Chương IV. NHIỆM VỤ, QUYỀN HẠN CỦA HỘI THẨM. CHẾ ĐỘ ĐỐI VỚI HỘI THẨM. TIÊU CHUẨN HỘI THẨM. THỦ TỤC BẦU, CỬ, MIỄN NHIỆM, BÃI NHIỆM HỘI THẨM
 
 Điều 32
 

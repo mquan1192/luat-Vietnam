@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:12.197228107+00:00
 - Đăng trên: [Công báo số 1071 + 1072 ngày 13/11/2020](https://congbao.chinhphu.vn/cong-bao/1071-1072-32405.htm)
 - Bản gốc `2020_1071 + 1072_21-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1071 + 1072_21-VBHN-VPQH.doc`: lưu tại `raw/congbao/32408/2020_1071---1072_21-VBHN-VPQH.doc`, sha256 `7f1313844bd61632192482f5dcd805b8cbcd2a34da2cb3115e6ffb7942a2c37a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:58:12.197228107+00:00
   - Điều 6. Phổ biến, giáo dục pháp luật, tuyên truyền, nâng cao nhận thức về hoạt động khí tượng thủy văn
   - Điều 7. Truyền thông về hoạt động khí tượng thủy văn
   - Điều 8. Những hành vi bị nghiêm cấm
-- **Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM**
+- **Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM KHÍ TƯỢNG THỦY VĂN**
   - Điều 9. Nội dung quản lý, khai thác mạng lưới trạm khí tượng thủy văn
   - Điều 10. Mạng lưới trạm khí tượng thủy văn
   - Điều 11. Quy hoạch mạng lưới trạm khí tượng thủy văn quốc gia
@@ -281,9 +281,7 @@ _21/VBHN-VPQH · Chương I_
 
 14. Lợi dụng hoạt động hợp tác quốc tế về khí tượng thủy văn, giám sát biến đổi khí hậu để thực hiện hành vi vi phạm pháp luật.
 
-### Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM
-
-KHÍ TƯỢNG THỦY VĂN
+### Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM KHÍ TƯỢNG THỦY VĂN
 
 ##### Điều 9. Nội dung quản lý, khai thác mạng lưới trạm khí tượng thủy văn
 

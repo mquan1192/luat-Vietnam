@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29475&classid=1",
+  "fetched_at": "2026-12-13T08:58:38.962610536Z",
+  "page_sha256": "fb56a8b246d43ab2f78b9c04dda84d93d6015f3ce8afd9d4cc0a5debde447203",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "54/2005/QH11",
+    "Trích yếu": "Luật Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "31595_l54qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31595_l54qh.doc",
+      "path": "raw/vanban/29475/31595_l54qh.doc",
+      "sha256": "77852c8a2692a455da7beccb445b86c7537fae9d0371258eb731d3deb41db1fe",
+      "bytes": 133632,
+      "content_type": "application/msword"
+    }
+  ]
+}

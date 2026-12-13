@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:53:51.394321428+00:00
 - Bản gốc `2023_1227 + 1228_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/40478/2023_1227---1228_20-VBHN-VPQH.doc`, sha256 `652ddd1c0a48292a229a328b22a8b22bb97d79838a0a3d61a7603e43fbd87d34`
 - Bản gốc `2023_1229 + 1230_20-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1229 + 1230_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/40478/2023_1229---1230_20-VBHN-VPQH.doc`, sha256 `774ecf4f909d194c5b4f686925e81634ccca38066b06bfcf554d8d13b15aee1a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:53:51.394321428+00:00
   - Điều 10. Kiểm soát hạt nhân
   - Điều 11. Hợp tác quốc tế trong lĩnh vực năng lượng nguyên tử
   - Điều 12. Những hành vi bị nghiêm cấm
-- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,**
+- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ**
   - Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
   - Điều 13a. Quy hoạch phát triển điện hạt nhân
   - Điều 14. Quy hoạch thăm dò, khai thác, chế biến và sử dụng quặng phóng xạ
@@ -274,9 +274,7 @@ _20/VBHN-VPQH · Chương I_
 
 14. Sử dụng sai mục đích, tiết lộ thông tin bí mật trong lĩnh vực năng lượng nguyên tử.
 
-### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN,
-
-ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
+### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
 
 ##### Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
 

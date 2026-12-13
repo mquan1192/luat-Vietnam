@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28955",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28955&classid=1",
+  "fetched_at": "2026-12-13T08:58:00.948174287Z",
+  "page_sha256": "2f5904d3415b1da1118ffd6beff05a542ed24fa52d723694a5ae5639733b4ff8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "71/2006/QH11",
+    "Trích yếu": "Luật Bảo hiểm Xã hội"
+  },
+  "files": [
+    {
+      "name": "29954_l71qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29954_l71qh.doc",
+      "path": "raw/vanban/28955/29954_l71qh.doc",
+      "sha256": "71bf446e8b4dbe833b03b7f4d72d994a09b619a9058e1e3eb797e1dd419c8260",
+      "bytes": 244224,
+      "content_type": "application/msword"
+    }
+  ]
+}

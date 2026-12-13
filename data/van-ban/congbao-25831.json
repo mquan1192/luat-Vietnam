@@ -1166,11 +1166,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT"
-      ]
+      "tieu_de": "TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1251,10 +1248,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN",
-      "noi_dung": [
-        "ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y"
-      ]
+      "tieu_de": "KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y"
     },
     {
       "kind": "muc",
@@ -1291,11 +1285,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "SẢN PHẨM ĐỘNG VẬT"
-      ]
+      "tieu_de": "KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1448,12 +1439,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN;",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT;",
-        "KIỂM TRA VỆ SINH THÚ Y"
-      ]
+      "tieu_de": "TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1718,11 +1705,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "THUỐC THÚ Y"
-      ]
+      "tieu_de": "SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU THUỐC THÚ Y",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",

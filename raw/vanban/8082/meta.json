@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8082",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8082&classid=1",
+  "fetched_at": "2026-12-13T09:01:47.566122389Z",
+  "page_sha256": "bdf355f394b4944a21693ca66ef55a9be69fd0c03495482a528cd76f48305f87",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2000",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "19/2000/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của luật dầu khí"
+  },
+  "files": [
+    {
+      "name": "8172_l19qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/8172_l19qh.rtf",
+      "path": "raw/vanban/8082/8172_l19qh.rtf",
+      "sha256": "b2324dbd71fb26dc587e82f9b48f016722a9bcb9b13b310edd405e7dcfeb7da1",
+      "bytes": 32264,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29855&classid=1",
+  "fetched_at": "2026-12-13T08:57:59.350958182Z",
+  "page_sha256": "a65f2d89b1922a9453f8c9a2d1f5b7daf7c536d1fd468f5616dc5333df8b58f1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "72/2006/QH11",
+    "Trích yếu": "Luật người lao động Việt Nam đi làm việc ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "30874_l72qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30874_l72qh.doc",
+      "path": "raw/vanban/29855/30874_l72qh.doc",
+      "sha256": "ffe0103dfa03ddb6245fc2899426679ae01336b13d4e46a297aff57926dad0e9",
+      "bytes": 247808,
+      "content_type": "application/msword"
+    }
+  ]
+}

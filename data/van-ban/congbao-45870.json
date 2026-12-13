@@ -266,10 +266,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG,",
-      "noi_dung": [
-        "ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO"
-      ]
+      "tieu_de": "ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG, ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO"
     },
     {
       "kind": "dieu",
@@ -357,11 +354,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỘC"
-      ]
+      "tieu_de": "CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH, SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỘC",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -530,12 +524,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "THUYÊN CHUYỂN, CÁCH CHỨC, BÃI NHIỆM CHỨC SẮC,",
-        "CHỨC VIỆC, NHÀ TU HÀNH"
-      ]
+      "tieu_de": "PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYỂN, CÁCH CHỨC, BÃI NHIỆM CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -699,11 +689,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC,",
-      "noi_dung": [
-        "Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO",
-        "CỦA TỔ CHỨC TÔN GIÁO"
-      ]
+      "tieu_de": "HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO CỦA TỔ CHỨC TÔN GIÁO"
     },
     {
       "kind": "muc",
@@ -882,11 +868,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC,",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO"
-      ]
+      "tieu_de": "HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -956,10 +939,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT",
-      "noi_dung": [
-        "TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO"
-      ]
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO"
     },
     {
       "kind": "muc",
@@ -1013,11 +993,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ LÝ VI PHẠM PHÁP LUẬT",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO"
-      ]
+      "tieu_de": "XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",

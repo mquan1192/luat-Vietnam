@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81141",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81141&classid=1",
+  "fetched_at": "2026-12-13T08:56:36.428374462Z",
+  "page_sha256": "ec71861057b7078bdb3b85ec1284aa78eaebd6b22533de4aa6aa7e876bf8bbee",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "24/2008/QH12",
+    "Trích yếu": "LUẬT QUỐC TỊCH VIỆT NAM"
+  },
+  "files": [
+    {
+      "name": "83560_l24qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83560_l24qh.doc",
+      "path": "raw/vanban/81141/83560_l24qh.doc",
+      "sha256": "dac250c1d6b8c8d2355fba081fa4a304cf87720c56147dde269790a2adab0796",
+      "bytes": 135168,
+      "content_type": "application/msword"
+    }
+  ]
+}

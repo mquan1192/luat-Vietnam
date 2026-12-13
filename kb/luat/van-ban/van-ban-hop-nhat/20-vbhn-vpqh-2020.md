@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:14.197765830+00:00
 - Đăng trên: [Công báo số 1071 + 1072 ngày 13/11/2020](https://congbao.chinhphu.vn/cong-bao/1071-1072-32405.htm)
 - Bản gốc `2020_1071 + 1072_20-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1071 + 1072_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/32407/2020_1071---1072_20-VBHN-VPQH.doc`, sha256 `dc643f1e1bd52a08ad034aa793e1f8ba0bbf959a32e69b96d6e5813a09abd953`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -51,13 +51,13 @@ fetched_at: 2026-12-13T05:58:14.197765830+00:00
   - Điều 13. Hỗ trợ mở rộng thị trường
   - Điều 14. Hỗ trợ thông tin, tư vấn và pháp lý
   - Điều 15. Hỗ trợ phát triển nguồn nhân lực
-- **Mục 2. HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ HỘ**
+- **Mục 2. HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ HỘ KINH DOANH, KHỞI NGHIỆP SÁNG TẠO, THAM GIA CỤM LIÊN KẾT NGÀNH, CHUỖI GIÁ TRỊ**
   - Điều 16. Hỗ trợ doanh nghiệp nhỏ và vừa chuyển đổi từ hộ kinh doanh
   - Điều 17. Hỗ trợ doanh nghiệp nhỏ và vừa khởi nghiệp sáng tạo
   - Điều 18. Đầu tư cho doanh nghiệp nhỏ và vừa khởi nghiệp sáng tạo
   - Điều 19. Hỗ trợ doanh nghiệp nhỏ và vừa tham gia cụm liên kết ngành, chuỗi giá trị
   - Điều 20. Quỹ phát triển doanh nghiệp nhỏ và vừa
-- **Chương III. TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ**
+- **Chương III. TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA**
   - Điều 21. Trách nhiệm của Chính phủ
   - Điều 22. Trách nhiệm của Bộ Kế hoạch và Đầu tư
   - Điều 23. Trách nhiệm của Bộ Tài chính
@@ -309,11 +309,7 @@ _20/VBHN-VPQH · Chương II > Mục 1_
 
 3. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ HỘ
-
-KINH DOANH, KHỞI NGHIỆP SÁNG TẠO, THAM GIA CỤM
-
-LIÊN KẾT NGÀNH, CHUỖI GIÁ TRỊ
+#### Mục 2. HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ HỘ KINH DOANH, KHỞI NGHIỆP SÁNG TẠO, THAM GIA CỤM LIÊN KẾT NGÀNH, CHUỖI GIÁ TRỊ
 
 ##### Điều 16. Hỗ trợ doanh nghiệp nhỏ và vừa chuyển đổi từ hộ kinh doanh
 
@@ -427,9 +423,7 @@ b) Tiếp nhận và quản lý nguồn vốn vay, tài trợ, viện trợ, đ�
 
 2. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ
-
-DOANH NGHIỆP NHỎ VÀ VỪA
+### Chương III. TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA
 
 ##### Điều 21. Trách nhiệm của Chính phủ
 

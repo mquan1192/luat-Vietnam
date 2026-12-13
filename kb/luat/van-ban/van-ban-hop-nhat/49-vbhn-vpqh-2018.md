@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:24.540707849+00:00
 - Đăng trên: [Công báo số 301 + 302 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm)
 - Bản gốc `2019_301 + 302_49-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_301 + 302_49-VBHN-VPQH.doc`: lưu tại `raw/congbao/28601/2019_301---302_49-VBHN-VPQH.doc`, sha256 `e91ec8b09c2b018b0ae73284df7ce6042646b2f6334f7c39b2b9eaf494897de0`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T06:01:24.540707849+00:00
   - Điều 36. Đối tượng của quy hoạch hạ tầng kỹ thuật đô thị
   - Điều 37. Nội dung quy hoạch hạ tầng kỹ thuật đô thị
   - Điều 38. Đồ án quy hoạch chuyên ngành hạ tầng kỹ thuật
-- **Mục 6. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC**
+- **Mục 6. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC TRONG QUY HOẠCH ĐÔ THỊ**
   - Điều 39. Nội dung đánh giá môi trường chiến lược
   - Điều 40. Thẩm định nội dung đánh giá môi trường chiến lược
 - **Chương III. THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ**
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T06:01:24.540707849+00:00
   - Điều 50. Trình tự tiến hành điều chỉnh tổng thể quy hoạch đô thị
   - Điều 51. Trình tự tiến hành điều chỉnh cục bộ quy hoạch đô thị
   - Điều 52. Điều chỉnh đối với một lô đất trong khu vực quy hoạch
-- **Chương V. TỔ CHỨC THỰC HIỆN VÀ QUẢN LÝ**
+- **Chương V. TỔ CHỨC THỰC HIỆN VÀ QUẢN LÝ PHÁT TRIỂN ĐÔ THỊ THEO QUY HOẠCH**
 - **Mục 1. TỔ CHỨC THỰC HIỆN QUY HOẠCH ĐÔ THỊ**
   - Điều 53. Công bố công khai quy hoạch đô thị
   - Điều 54. Trách nhiệm công bố công khai quy hoạch đô thị
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T06:01:24.540707849+00:00
 - **Mục 3. QUẢN LÝ VÀ SỬ DỤNG ĐẤT ĐÔ THỊ THEO QUY HOẠCH**
   - Điều 61. Nguyên tắc quản lý và sử dụng đất đô thị
   - Điều 62. Chuẩn bị quỹ đất để phát triển đô thị theo quy hoạch
-- **Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG**
+- **Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH**
   - Điều 63. Quản lý đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật đô thị
   - Điều 64. Quản lý xây dựng hệ thống hạ tầng kỹ thuật đô thị đối với các đô thị cũ, đô thị cải tạo
   - Điều 65. Quản lý xây dựng hệ thống hạ tầng kỹ thuật đô thị trong đô thị mới, khu đô thị mới
@@ -734,9 +734,7 @@ _49/VBHN-VPQH · Chương II > Mục 5_
 
 4. Đồ án quy hoạch chuyên ngành hạ tầng kỹ thuật đã được phê duyệt là cơ sở để lập dự án đầu tư xây dựng hệ thống hạ tầng kỹ thuật khung đô thị.
 
-#### Mục 6. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC
-
-TRONG QUY HOẠCH ĐÔ THỊ
+#### Mục 6. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC TRONG QUY HOẠCH ĐÔ THỊ
 
 ##### Điều 39. Nội dung đánh giá môi trường chiến lược
 
@@ -936,9 +934,7 @@ Chính phủ quy định chi tiết khoản này.
 
 2. Việc điều chỉnh ranh giới hoặc một số chỉ tiêu sử dụng đất quy hoạch đô thị của lô đất phải bảo đảm không làm ảnh hưởng đến tính chất, không gian kiến trúc, cảnh quan, môi trường và khả năng cung cấp hạ tầng kỹ thuật, hạ tầng xã hội của đô thị và khu vực.
 
-### Chương V. TỔ CHỨC THỰC HIỆN VÀ QUẢN LÝ
-
-PHÁT TRIỂN ĐÔ THỊ THEO QUY HOẠCH
+### Chương V. TỔ CHỨC THỰC HIỆN VÀ QUẢN LÝ PHÁT TRIỂN ĐÔ THỊ THEO QUY HOẠCH
 
 #### Mục 1. TỔ CHỨC THỰC HIỆN QUY HOẠCH ĐÔ THỊ
 
@@ -1084,9 +1080,7 @@ _49/VBHN-VPQH · Chương V > Mục 3_
 
 7. Sau khi quy hoạch chi tiết được phê duyệt và công bố, nếu Nhà nước chưa thực hiện việc thu hồi thì các tổ chức, cá nhân trong khu vực quy hoạch được phép tiếp tục khai thác sử dụng, cải tạo, sửa chữa và xây dựng tạm theo quy định của pháp luật về xây dựng.
 
-#### Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG
-
-VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH
+#### Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH
 
 ##### Điều 63. Quản lý đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật đô thị
 

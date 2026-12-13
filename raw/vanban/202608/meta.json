@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "202608",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202608&classid=1",
+  "fetched_at": "2026-12-13T08:54:35.602786572Z",
+  "page_sha256": "5b82d159223c1399c859bf919be871927ca9e9af39cd74dd096c117329b04f9d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "67/2020/QH14",
+    "Trích yếu": "Luật Sửa đổi, bổ sung một số điều của Luật xử lý vi phạm hành chính"
+  },
+  "files": [
+    {
+      "name": "67.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/02/67.signed.pdf",
+      "path": "raw/vanban/202608/67.signed.pdf",
+      "sha256": "f8d06eeab469fd8a11f162cb8ed139db859029e44c02bf1d760fd38132b0c715",
+      "bytes": 1417217,
+      "content_type": "application/pdf"
+    }
+  ]
+}

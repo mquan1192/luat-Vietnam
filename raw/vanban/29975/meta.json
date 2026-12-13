@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29975",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29975&classid=1",
+  "fetched_at": "2026-12-13T08:57:46.828474922Z",
+  "page_sha256": "36f816c776a6213c9de3e54bd787fb7a7b30f6f919ff570061062fbd241b8542",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "78/2006/QH11",
+    "Trích yếu": "Luật Quản lý thuế"
+  },
+  "files": [
+    {
+      "name": "31014_l78qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31014_l78qh.doc",
+      "path": "raw/vanban/29975/31014_l78qh.doc",
+      "sha256": "4821cc09ad1ff990f5062e7ccdae0e852ae3584980b9373b0923f58cea9938ec",
+      "bytes": 306688,
+      "content_type": "application/msword"
+    }
+  ]
+}

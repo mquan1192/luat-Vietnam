@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 24. Bảo đảm tranh tụng trong xét xử
   - Điều 25. Bảo đảm quyền khiếu nại, tố cáo trong tố tụng dân sự
 - **Chương III. THẨM QUYỀN CỦA TÒA ÁN**
-- **Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN**
+- **Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA TÒA ÁN**
   - Điều 26. Những tranh chấp về dân sự thuộc thẩm quyền giải quyết của Tòa án
   - Điều 27. Những yêu cầu về dân sự thuộc thẩm quyền giải quyết của Tòa án
   - Điều 28. Những tranh chấp về hôn nhân và gia đình thuộc thẩm quyền giải quyết của Tòa án
@@ -78,11 +78,11 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 40. Thẩm quyền của Tòa án theo sự lựa chọn của nguyên đơn, người yêu cầu
   - Điều 41. Chuyển vụ việc dân sự cho Tòa án khác; giải quyết tranh chấp về thẩm quyền
   - Điều 42. Nhập hoặc tách vụ án
-- **Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP**
+- **Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG**
   - Điều 43. Nguyên tắc xác định thẩm quyền của Tòa án trong trường hợp chưa có điều luật để áp dụng
   - Điều 44. Trình tự, thủ tục thụ lý, giải quyết vụ việc dân sự trong trường hợp chưa có điều luật để áp dụng
   - Điều 45. Nguyên tắc giải quyết vụ việc dân sự trong trường hợp chưa có điều luật để áp dụng
-- **Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG**
+- **Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG**
   - Điều 46. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
   - Điều 47. Nhiệm vụ, quyền hạn của Chánh án Tòa án
   - Điều 48. Nhiệm vụ, quyền hạn của Thẩm phán
@@ -327,7 +327,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 268. Sửa chữa, bổ sung bản án
   - Điều 269. Cấp trích lục bản án; giao, gửi bản án
 - **Phần ba. THỦ TỤC GIẢI QUYẾT VỤ ÁN TẠI TÒA ÁN CẤP PHÚC THẨM**
-- **Chương XV. TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO,**
+- **Chương XV. TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO, KHÁNG NGHỊ BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN CẤP SƠ THẨM**
   - Điều 270. Tính chất của xét xử phúc thẩm
   - Điều 271. Người có quyền kháng cáo
   - Điều 272. Đơn kháng cáo
@@ -379,18 +379,18 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 314. Thủ tục phúc thẩm đối với quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị
   - Điều 315. Gửi bản án, quyết định phúc thẩm
 - **Phần tư. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN**
-- **Chương XVIII. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN**
+- **Chương XVIII. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM**
   - Điều 316. Phạm vi áp dụng thủ tục rút gọn
   - Điều 317. Điều kiện áp dụng thủ tục rút gọn
   - Điều 318. Quyết định đưa vụ án ra xét xử theo thủ tục rút gọn
   - Điều 319. Khiếu nại, kiến nghị và giải quyết khiếu nại, kiến nghị về quyết định đưa vụ án ra xét xử theo thủ tục rút gọn
   - Điều 320. Phiên tòa xét xử theo thủ tục rút gọn
   - Điều 321. Hiệu lực của bản án, quyết định theo thủ tục rút gọn
-- **Chương XIX. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN**
+- **Chương XIX. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM**
   - Điều 322. Thời hạn kháng cáo, kháng nghị đối với bản án, quyết định theo thủ tục rút gọn
   - Điều 323. Thời hạn chuẩn bị xét xử phúc thẩm theo thủ tục rút gọn
   - Điều 324. Thủ tục phúc thẩm rút gọn đối với bản án, quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị
-- **Phần năm. THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH**
+- **Phần năm. THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT**
 - **Chương XX. THỦ TỤC GIÁM ĐỐC THẨM**
   - Điều 325. Tính chất của giám đốc thẩm
   - Điều 326. Căn cứ, điều kiện để kháng nghị theo thủ tục giám đốc thẩm
@@ -426,7 +426,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 355. Thời hạn kháng nghị theo thủ tục tái thẩm
   - Điều 356. Thẩm quyền của Hội đồng xét xử tái thẩm
   - Điều 357. Áp dụng các quy định về thủ tục giám đốc thẩm
-- **Chương XXII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA**
+- **Chương XXII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO**
   - Điều 358. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 359. Thủ tục xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 360. Thẩm quyền xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
@@ -447,38 +447,38 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 373. Chuẩn bị xét kháng cáo, kháng nghị
   - Điều 374. Những người tham gia phiên họp phúc thẩm giải quyết việc dân sự
   - Điều 375. Thủ tục tiến hành phiên họp phúc thẩm giải quyết việc dân sự
-- **Chương XXIV. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ**
+- **Chương XXIV. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT NĂNG LỰC HÀNH VI DÂN SỰ, BỊ HẠN CHẾ NĂNG LỰC HÀNH VI DÂN SỰ HOẶC CÓ KHÓ KHĂN TRONG NHẬN THỨC, LÀM CHỦ HÀNH VI**
   - Điều 376. Quyền yêu cầu tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi
   - Điều 377. Chuẩn bị xét đơn yêu cầu
   - Điều 378. Quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi
   - Điều 379. Quyền yêu cầu hủy bỏ quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi
   - Điều 380. Quyết định của Tòa án trong trường hợp chấp nhận yêu cầu hủy bỏ quyết định tuyên bố mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi
-- **Chương XXV. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO**
+- **Chương XXV. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ**
   - Điều 381. Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 382. Chuẩn bị xét đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 383. Quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 384. Thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 385. Công bố thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 386. Hiệu lực của quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú
-- **Chương XXVI. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ**
+- **Chương XXVI. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT TÍCH**
   - Điều 387. Đơn yêu cầu tuyên bố một người mất tích
   - Điều 388. Chuẩn bị xét đơn yêu cầu tuyên bố một người mất tích
   - Điều 389. Quyết định tuyên bố một người mất tích
   - Điều 390. Hủy bỏ quyết định tuyên bố một người mất tích
-- **Chương XXVII. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ**
+- **Chương XXVII. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI LÀ ĐÃ CHẾT**
   - Điều 391. Quyền yêu cầu tuyên bố một người là đã chết
   - Điều 392. Chuẩn bị xét đơn yêu cầu tuyên bố một người là đã chết
   - Điều 393. Quyết định tuyên bố một người là đã chết
   - Điều 394. Đơn yêu cầu hủy bỏ quyết định tuyên bố một người là đã chết
   - Điều 395. Quyết định hủy bỏ quyết định tuyên bố một người là đã chết
-- **Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH**
+- **Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN**
   - Điều 396. Đơn yêu cầu công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
   - Điều 397. Hòa giải và công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
-- **Chương XXIX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ**
+- **Chương XXIX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ VĂN BẢN CÔNG CHỨNG VÔ HIỆU**
   - Điều 398. Đơn yêu cầu tuyên bố văn bản công chứng vô hiệu
   - Điều 399. Chuẩn bị xét đơn yêu cầu tuyên bố văn bản công chứng vô hiệu
   - Điều 400. Quyết định tuyên bố văn bản công chứng vô hiệu
-- **Chương XXX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG**
+- **Chương XXX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU**
   - Điều 401. Yêu cầu tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu
   - Điều 402. Xem xét yêu cầu tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu
 - **Chương XXXI. THỦ TỤC XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG**
@@ -493,20 +493,20 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 411. Trình tự phiên họp xét tính hợp pháp của cuộc đình công
   - Điều 412. Quyết định về tính hợp pháp của cuộc đình công
   - Điều 413. Trình tự, thủ tục giải quyết kháng cáo, kháng nghị quyết định về tính hợp pháp của cuộc đình công
-- **Chương XXXII. THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN**
+- **Chương XXXII. THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN HOẠT ĐỘNG TRỌNG TÀI THƯƠNG MẠI VIỆT NAM**
   - Điều 414. Những việc dân sự liên quan đến hoạt động Trọng tài thương mại Việt Nam thuộc thẩm quyền giải quyết của Tòa án
   - Điều 415. Thủ tục giải quyết
-- **Chương XXXIII. THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH**
+- **Chương XXXIII. THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH NGOÀI TÒA ÁN**
   - Điều 416. Công nhận kết quả hòa giải thành ngoài Tòa án
   - Điều 417. Điều kiện công nhận kết quả hòa giải thành ngoài Tòa án
   - Điều 418. Đơn yêu cầu công nhận kết quả hòa giải thành ngoài Tòa án
   - Điều 419. Thủ tục công nhận kết quả hòa giải thành ngoài Tòa án
-- **Chương XXXIV. THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC**
+- **Chương XXXIV. THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC BẮT GIỮ TÀU BAY, TÀU BIỂN**
   - Điều 420. Quyền yêu cầu Tòa án bắt giữ tàu bay, tàu biển
   - Điều 421. Thẩm quyền của Tòa án bắt giữ tàu bay, tàu biển
   - Điều 422. Thủ tục bắt giữ tàu bay, tàu biển
-- **Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC**
-- **Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH**
+- **Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
+- **Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
   - Điều 423. Bản án, quyết định dân sự của Tòa án nước ngoài được công nhận và cho thi hành tại Việt Nam
   - Điều 424. Phán quyết của Trọng tài nước ngoài được công nhận và cho thi hành tại Việt Nam
   - Điều 425. Quyền yêu cầu công nhận và cho thi hành hoặc không công nhận bản án, quyết định dân sự của Tòa án nước ngoài; công nhận và cho thi hành phán quyết của Trọng tài nước ngoài
@@ -517,7 +517,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 430. Lệ phí, chi phí xét đơn yêu cầu công nhận và cho thi hành hoặc không công nhận bản án, quyết định dân sự của Tòa án nước ngoài; công nhận và cho thi hành phán quyết của Trọng tài nước ngoài
   - Điều 431. Bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của cơ quan khác có thẩm quyền của nước ngoài đương nhiên được công nhận tại Việt Nam
 - **Chương XXXVI. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
-- **Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH**
+- **Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
   - Điều 432. Thời hiệu yêu cầu công nhận và cho thi hành
   - Điều 433. Đơn yêu cầu công nhận và cho thi hành
   - Điều 434. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
@@ -534,12 +534,12 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 444. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
   - Điều 445. Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
   - Điều 446. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu; thủ tục xét đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
-- **Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN,**
+- **Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM**
   - Điều 447. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 448. Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 449. Thủ tục thụ lý, giải quyết đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 450. Gửi quyết định của Tòa án và việc kháng cáo, kháng nghị
-- **Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH**
+- **Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
   - Điều 451. Thời hạn gửi đơn yêu cầu công nhận và cho thi hành
   - Điều 452. Đơn yêu cầu công nhận và cho thi hành tại Việt Nam phán quyết của Trọng tài nước ngoài
   - Điều 453. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
@@ -554,7 +554,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 462. Xét kháng cáo, kháng nghị
   - Điều 463. Tạm đình chỉ thi hành, hủy quyết định công nhận và cho thi hành phán quyết của Trọng tài nước ngoài
 - **Phần tám. THỦ TỤC GIẢI QUYẾT VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI**
-- **Chương XXXVIII. QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT**
+- **Chương XXXVIII. QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI**
   - Điều 464. Nguyên tắc áp dụng
   - Điều 465. Quyền, nghĩa vụ tố tụng của người nước ngoài, cơ quan, tổ chức nước ngoài, chi nhánh, văn phòng đại diện tại Việt Nam của cơ quan, tổ chức nước ngoài và tổ chức quốc tế, cơ quan đại diện của tổ chức quốc tế tại Việt Nam, Nhà nước nước ngoài
   - Điều 466. Năng lực pháp luật tố tụng dân sự và năng lực hành vi tố tụng dân sự của người nước ngoài
@@ -582,7 +582,7 @@ fetched_at: 2026-12-13T05:41:56.222215826+00:00
   - Điều 486. Giải thích, sửa chữa bản án, quyết định của Tòa án
   - Điều 487. Giải quyết yêu cầu, kiến nghị đối với bản án, quyết định của Tòa án
   - Điều 488. Thẩm quyền, thủ tục xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước của Tòa án
-- **Phần mười. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ;**
+- **Phần mười. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ; KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG DÂN SỰ**
 - **Chương XL. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ**
   - Điều 489. Xử lý hành vi cản trở hoạt động xác minh, thu thập chứng cứ của người tiến hành tố tụng
   - Điều 490. Xử lý hành vi cố ý không có mặt theo giấy triệu tập của Tòa án
@@ -884,9 +884,7 @@ Cơ quan, tổ chức, cá nhân có thẩm quyền phải tiếp nhận, xem x�
 
 ### Chương III. THẨM QUYỀN CỦA TÒA ÁN
 
-#### Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN
-
-GIẢI QUYẾT CỦA TÒA ÁN
+#### Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA TÒA ÁN
 
 ##### Điều 26. Những tranh chấp về dân sự thuộc thẩm quyền giải quyết của Tòa án
 
@@ -1260,9 +1258,7 @@ _21/VBHN-VPQH · Phần thứ nhất > Chương III > Mục 2_
 
 3. Khi nhập hoặc tách vụ án quy định tại khoản 1 và khoản 2 Điều này, Tòa án đã thụ lý vụ án phải ra quyết định và gửi ngay cho Viện kiểm sát cùng cấp, đương sự, cơ quan, tổ chức, cá nhân có liên quan.
 
-#### Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP
-
-CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG
+#### Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG
 
 ##### Điều 43. Nguyên tắc xác định thẩm quyền của Tòa án trong trường hợp chưa có điều luật để áp dụng
 
@@ -1306,9 +1302,7 @@ Các nguyên tắc cơ bản của pháp luật dân sự là những nguyên t�
 
 Lẽ công bằng được xác định trên cơ sở lẽ phải được mọi người trong xã hội thừa nhận, phù hợp với nguyên tắc nhân đạo, không thiên vị và bình đẳng về quyền và nghĩa vụ của các đương sự trong vụ việc dân sự đó.
 
-### Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG
-
-VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+### Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 46. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
 
@@ -4406,9 +4400,7 @@ Thời hạn niêm yết, công bố, gửi bản án, thông báo quy định t
 
 ### Phần ba. THỦ TỤC GIẢI QUYẾT VỤ ÁN TẠI TÒA ÁN CẤP PHÚC THẨM
 
-### Chương XV. TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO,
-
-KHÁNG NGHỊ BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN CẤP SƠ THẨM
+### Chương XV. TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO, KHÁNG NGHỊ BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN CẤP SƠ THẨM
 
 ##### Điều 270. Tính chất của xét xử phúc thẩm
 
@@ -4984,9 +4976,7 @@ Bản án, quyết định phúc thẩm có liên quan đến việc thay đổi
 
 ### Phần tư. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN
 
-### Chương XVIII. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN
-
-TẠI TÒA ÁN CẤP SƠ THẨM
+### Chương XVIII. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM
 
 ##### Điều 316. Phạm vi áp dụng thủ tục rút gọn
 
@@ -5098,9 +5088,7 @@ _21/VBHN-VPQH · Phần thứ tư > Chương XVIII_
 
 2. Bản án, quyết định theo thủ tục rút gọn có thể bị kháng nghị theo thủ tục giám đốc thẩm, tái thẩm theo quy định của Bộ luật này.
 
-### Chương XIX. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN
-
-TẠI TÒA ÁN CẤP PHÚC THẨM
+### Chương XIX. GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM
 
 ##### Điều 322. Thời hạn kháng cáo, kháng nghị đối với bản án, quyết định theo thủ tục rút gọn
 
@@ -5162,9 +5150,7 @@ d) Hủy bản án sơ thẩm và đình chỉ giải quyết vụ án;
 
 7. Bản án, quyết định phúc thẩm có hiệu lực pháp luật kể từ ngày ra bản án, quyết định.
 
-### Phần năm. THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH
-
-ĐÃ CÓ HIỆU LỰC PHÁP LUẬT
+### Phần năm. THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT
 
 ### Chương XX. THỦ TỤC GIÁM ĐỐC THẨM
 
@@ -5552,9 +5538,7 @@ _21/VBHN-VPQH · Phần thứ năm > Chương XXI_
 
 Các quy định khác về thủ tục tái thẩm được thực hiện như các quy định của Bộ luật này về thủ tục giám đốc thẩm.
 
-### Chương XXII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA
-
-HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
+### Chương XXII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
 
 ##### Điều 358. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
 
@@ -5928,13 +5912,7 @@ d) Hủy quyết định giải quyết việc dân sự của Tòa án cấp s�
 
 5. Quyết định phúc thẩm giải quyết việc dân sự có hiệu lực pháp luật được công bố trên Cổng thông tin điện tử của Tòa án (nếu có), trừ quyết định có chứa thông tin quy định tại khoản 2 Điều 109 của Bộ luật này.
 
-### Chương XXIV. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ
-
-MỘT NGƯỜI MẤT NĂNG LỰC HÀNH VI DÂN SỰ,
-
-BỊ HẠN CHẾ NĂNG LỰC HÀNH VI DÂN SỰ HOẶC
-
-CÓ KHÓ KHĂN TRONG NHẬN THỨC, LÀM CHỦ HÀNH VI
+### Chương XXIV. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT NĂNG LỰC HÀNH VI DÂN SỰ, BỊ HẠN CHẾ NĂNG LỰC HÀNH VI DÂN SỰ HOẶC CÓ KHÓ KHĂN TRONG NHẬN THỨC, LÀM CHỦ HÀNH VI
 
 ##### Điều 376. Quyền yêu cầu tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi
 
@@ -5972,9 +5950,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXIV_
 
 Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định hủy bỏ quyết định tuyên bố mất năng lực hành vi dân sự hoặc bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi.
 
-### Chương XXV. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO
-
-TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ
+### Chương XXV. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ
 
 ##### Điều 381. Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú
 
@@ -6028,9 +6004,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXV_
 
 Quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú quy định tại Điều 383 của Bộ luật này đương nhiên hết hiệu lực trong trường hợp người cần tìm kiếm trở về.
 
-### Chương XXVI. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ
-
-MỘT NGƯỜI MẤT TÍCH
+### Chương XXVI. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT TÍCH
 
 ##### Điều 387. Đơn yêu cầu tuyên bố một người mất tích
 
@@ -6066,9 +6040,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXVI_
 
 2. Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định hủy bỏ quyết định tuyên bố một người mất tích, trong đó phải quyết định về hậu quả pháp lý của việc hủy bỏ quyết định tuyên bố một người mất tích theo quy định của Bộ luật Dân sự.
 
-### Chương XXVII. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ
-
-MỘT NGƯỜI LÀ ĐÃ CHẾT
+### Chương XXVII. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI LÀ ĐÃ CHẾT
 
 ##### Điều 391. Quyền yêu cầu tuyên bố một người là đã chết
 
@@ -6110,9 +6082,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXVII_
 
 Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định hủy bỏ quyết định tuyên bố một người là đã chết; trong quyết định này, Tòa án phải quyết định về hậu quả pháp lý của việc hủy bỏ quyết định tuyên bố một người là đã chết theo quy định của Bộ luật Dân sự.
 
-### Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH
-
-LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN
+### Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN
 
 ##### Điều 396. Đơn yêu cầu công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
 
@@ -6144,9 +6114,7 @@ c) Sự thỏa thuận phải bảo đảm quyền lợi chính đáng của v�
 
 5. Trường hợp hòa giải đoàn tụ không thành và các đương sự không thỏa thuận được về việc chia tài sản, việc trông nom, nuôi dưỡng, chăm sóc, giáo dục con thì Tòa án đình chỉ giải quyết việc dân sự về công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn và thụ lý vụ án để giải quyết. Tòa án không phải thông báo về việc thụ lý vụ án, không phải phân công lại Thẩm phán giải quyết vụ án. Việc giải quyết vụ án được thực hiện theo thủ tục chung do Bộ luật này quy định.
 
-### Chương XXIX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ
-
-VĂN BẢN CÔNG CHỨNG VÔ HIỆU
+### Chương XXIX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ VĂN BẢN CÔNG CHỨNG VÔ HIỆU
 
 ##### Điều 398. Đơn yêu cầu tuyên bố văn bản công chứng vô hiệu
 
@@ -6178,9 +6146,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXIX_
 
 2. Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định tuyên bố văn bản công chứng vô hiệu. Trong quyết định này, Tòa án phải quyết định về hậu quả pháp lý của việc tuyên bố văn bản công chứng vô hiệu theo quy định của pháp luật.
 
-### Chương XXX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG
-
-LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU
+### Chương XXX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU
 
 ##### Điều 401. Yêu cầu tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu
 
@@ -6332,9 +6298,7 @@ Trong thời hạn 05 ngày làm việc, kể từ ngày Tòa án nhân dân c�
 
 Quyết định của Hội đồng phúc thẩm xét tính hợp pháp của cuộc đình công của Tòa án nhân dân cấp tỉnh là quyết định cuối cùng.
 
-### Chương XXXII. THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN
-
-HOẠT ĐỘNG TRỌNG TÀI THƯƠNG MẠI VIỆT NAM
+### Chương XXXII. THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN HOẠT ĐỘNG TRỌNG TÀI THƯƠNG MẠI VIỆT NAM
 
 ##### Điều 414. Những việc dân sự liên quan đến hoạt động Trọng tài thương mại Việt Nam thuộc thẩm quyền giải quyết của Tòa án
 
@@ -6362,9 +6326,7 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXXII_
 
 Thủ tục giải quyết các việc dân sự liên quan đến hoạt động của Trọng tài thương mại Việt Nam được thực hiện theo quy định của pháp luật về Trọng tài thương mại Việt Nam.
 
-### Chương XXXIII. THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH
-
-NGOÀI TÒA ÁN
+### Chương XXXIII. THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH NGOÀI TÒA ÁN
 
 ##### Điều 416. Công nhận kết quả hòa giải thành ngoài Tòa án
 
@@ -6432,9 +6394,7 @@ Việc không công nhận kết quả hòa giải thành ngoài Tòa án không
 
 9. Quyết định công nhận kết quả hòa giải thành ngoài Tòa án được thi hành theo pháp luật về thi hành án dân sự.
 
-### Chương XXXIV. THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC
-
-BẮT GIỮ TÀU BAY, TÀU BIỂN
+### Chương XXXIV. THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC BẮT GIỮ TÀU BAY, TÀU BIỂN
 
 ##### Điều 420. Quyền yêu cầu Tòa án bắt giữ tàu bay, tàu biển
 
@@ -6458,21 +6418,9 @@ _21/VBHN-VPQH · Phần thứ sáu > Chương XXXIV_
 
 Thủ tục giải quyết việc dân sự liên quan đến việc bắt giữ tàu bay, tàu biển được thực hiện theo quy định của pháp luật về bắt giữ tàu bay, tàu biển.
 
-### Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC
+### Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
-KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN
-
-NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT
-
-CỦA TRỌNG TÀI NƯỚC NGOÀI
-
-### Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH
-
-TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH
-
-DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO
-
-THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
+### Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
 ##### Điều 423. Bản án, quyết định dân sự của Tòa án nước ngoài được công nhận và cho thi hành tại Việt Nam
 
@@ -6558,11 +6506,7 @@ _21/VBHN-VPQH · Phần thứ bảy > Chương XXXV_
 
 ### Chương XXXVI. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
-#### Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH
-
-TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ
-
-CỦA TÒA ÁN NƯỚC NGOÀI
+#### Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
 ##### Điều 432. Thời hiệu yêu cầu công nhận và cho thi hành
 
@@ -6810,11 +6754,7 @@ _21/VBHN-VPQH · Phần thứ bảy > Chương XXXVI > Mục 2_
 
 3. Thủ tục xét đơn yêu cầu, việc gửi quyết định của Tòa án, việc kháng cáo, kháng nghị và xét kháng cáo, kháng nghị được thực hiện theo quy định tại các điều tương ứng tại Mục 1 Chương này.
 
-#### Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN,
-
-QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
-
-KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM
+#### Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM
 
 ##### Điều 447. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
 
@@ -6858,9 +6798,7 @@ _21/VBHN-VPQH · Phần thứ bảy > Chương XXXVI > Mục 3_
 
 Việc gửi quyết định của Tòa án; việc kháng cáo, kháng nghị và xét kháng cáo, kháng nghị được thực hiện theo quy định tại các điều 441, 442 và 443 của Bộ luật này.
 
-### Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH
-
-TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
+### Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
 ##### Điều 451. Thời hạn gửi đơn yêu cầu công nhận và cho thi hành
 
@@ -7082,9 +7020,7 @@ Ngay sau khi nhận được quyết định của Tòa án, Thủ trưởng cơ
 
 ### Phần tám. THỦ TỤC GIẢI QUYẾT VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI
 
-### Chương XXXVIII. QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT
-
-VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI
+### Chương XXXVIII. QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI
 
 ##### Điều 464. Nguyên tắc áp dụng
 
@@ -7456,9 +7392,7 @@ d) Tòa án nhân dân tối cao có thẩm quyền xem xét theo thủ tục t�
 
 2. Trình tự, thủ tục xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước được thực hiện theo quy định của Luật Thi hành án dân sự.
 
-### Phần mười. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ;
-
-KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG DÂN SỰ
+### Phần mười. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ; KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG DÂN SỰ
 
 ### Chương XL. XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ
 

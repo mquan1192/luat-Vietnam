@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:42:49.232529066+00:00
 - Đăng trên: [Công báo số 1683 + 1684 ngày 14/12/2025](https://congbao.chinhphu.vn/cong-bao/1683-1684-46742.htm)
 - Bản gốc `2025_1683 + 1684_162-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1683 + 1684_162-VBHN-VPQH.doc`: lưu tại `raw/congbao/46748/2025_1683---1684_162-VBHN-VPQH.doc`, sha256 `922db1c4d0a84644ec95fface714033f98404b91f5939ac8dc067c8a0fda11a7`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -37,7 +37,7 @@ fetched_at: 2026-12-13T05:42:49.232529066+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Giải thích từ ngữ
   - Điều 3. Nguyên tắc tiếp xúc cử tri
-- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC**
+- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC CÁ NHÂN TRONG VIỆC TIẾP XÚC CỬ TRI**
   - Điều 4. Quyền và trách nhiệm của đại biểu Quốc hội và đại biểu Hội đồng nhân dân
   - Điều 5. Quyền và trách nhiệm của cử tri
   - Điều 6. Trách nhiệm của Đoàn đại biểu Quốc hội trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội
@@ -80,7 +80,7 @@ fetched_at: 2026-12-13T05:42:49.232529066+00:00
   - Điều 41. Tập hợp, tổng hợp, chuyển ý kiến, kiến nghị của cử tri thông qua hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân
   - Điều 42. Báo cáo tổng hợp ý kiến, kiến nghị của cử tri của Thường trực Hội đồng nhân dân
   - Điều 43. Tổng hợp nhận xét của cử tri thông qua hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân
-- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN GIẢI QUYẾT, TRẢ LỜI KIẾN NGHỊ CỦA CỬ TRI**
   - Điều 44. Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Quốc hội
   - Điều 45. Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Hội đồng nhân dân
   - Điều 46. Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Chính phủ, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân, các cơ quan chuyên môn thuộc Ủy ban nhân dân
@@ -182,9 +182,7 @@ _162/VBHN-VPQH · Chương I_
 
 7. Không làm cản trở đến hoạt động bình thường của cơ quan, tổ chức, cá nhân ở địa phương.
 
-### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC
-
-CÁ NHÂN TRONG VIỆC TIẾP XÚC CỬ TRI
+### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC CÁ NHÂN TRONG VIỆC TIẾP XÚC CỬ TRI
 
 ##### Điều 4. Quyền và trách nhiệm của đại biểu Quốc hội và đại biểu Hội đồng nhân dân
 
@@ -790,9 +788,7 @@ _162/VBHN-VPQH · Chương IV_
 
 Tổ đại biểu Hội đồng nhân dân và Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam cùng cấp có trách nhiệm tổng hợp và báo cáo Thường trực Hội đồng nhân dân cùng cấp về nhận xét của cử tri đối với hoạt động của Hội đồng nhân dân, Thường trực Hội đồng nhân dân, các Ban của Hội đồng nhân dân, đại biểu Hội đồng nhân dân.
 
-### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-GIẢI QUYẾT, TRẢ LỜI KIẾN NGHỊ CỦA CỬ TRI
+### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN GIẢI QUYẾT, TRẢ LỜI KIẾN NGHỊ CỦA CỬ TRI
 
 ##### Điều 44. Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Quốc hội
 

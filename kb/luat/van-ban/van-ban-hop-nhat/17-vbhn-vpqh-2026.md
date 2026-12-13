@@ -31,7 +31,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
 ## Mục lục
 
 - **Phần nhất. NHỮNG QUY ĐỊNH CHUNG**
-- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC**
+- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Nhiệm vụ của Bộ luật Tố tụng hình sự
   - Điều 3. Hiệu lực của Bộ luật Tố tụng hình sự
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 31. Bảo đảm quyền được bồi thường của người bị thiệt hại trong hoạt động tố tụng hình sự
   - Điều 32. Bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự
   - Điều 33. Kiểm tra, giám sát trong tố tụng hình sự
-- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,**
+- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG**
   - Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
   - Điều 35. Cơ quan và người được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 36. Nhiệm vụ, quyền hạn và trách nhiệm của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 69. Người định giá tài sản
   - Điều 70. Người phiên dịch, người dịch thuật
   - Điều 71. Trách nhiệm thông báo, giải thích và bảo đảm thực hiện quyền và nghĩa vụ của người tham gia tố tụng
-- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP**
+- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ**
   - Điều 72. Người bào chữa
   - Điều 73. Quyền và nghĩa vụ của người bào chữa
   - Điều 74. Thời điểm người bào chữa tham gia tố tụng
@@ -168,7 +168,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 128. Kê biên tài sản
   - Điều 129. Phong tỏa tài khoản
   - Điều 130. Hủy bỏ biện pháp kê biên tài sản, phong tỏa tài khoản
-- **Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG,**
+- **Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG**
   - Điều 131. Hồ sơ vụ án
   - Điều 132. Văn bản tố tụng
   - Điều 133. Biên bản
@@ -227,7 +227,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 182. Triệu tập bị can
   - Điều 183. Hỏi cung bị can
   - Điều 184. Biên bản hỏi cung bị can
-- **Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,**
+- **Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG**
   - Điều 185. Triệu tập người làm chứng
   - Điều 186. Lấy lời khai người làm chứng
   - Điều 187. Biên bản ghi lời khai của người làm chứng
@@ -245,7 +245,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 198. Tạm giữ tài liệu, đồ vật khi khám xét
   - Điều 199. Trách nhiệm bảo quản phương tiện, tài liệu, đồ vật, dữ liệu điện tử, thư tín, điện tín, bưu kiện, bưu phẩm bị thu giữ, tạm giữ hoặc bị niêm phong
   - Điều 200. Trách nhiệm của người ra lệnh, người thi hành lệnh khám xét, thu giữ, tạm giữ
-- **Chương XIV. KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI,**
+- **Chương XIV. KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI, XEM XÉT DẤU VẾT TRÊN THÂN THỂ, THỰC NGHIỆM ĐIỀU TRA**
   - Điều 201. Khám nghiệm hiện trường
   - Điều 202. Khám nghiệm tử thi
   - Điều 203. Xem xét dấu vết trên thân thể
@@ -418,17 +418,17 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 360. Điều tra lại hoặc xét xử lại vụ án hình sự
   - Điều 361. Thẩm quyền của Hội đồng phúc thẩm đối với quyết định sơ thẩm
   - Điều 362. Thủ tục phúc thẩm đối với quyết định sơ thẩm
-- **Phần năm. MỘT SỐ QUY ĐỊNH VỀ THI HÀNH**
-- **Chương XXIII. BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY**
+- **Phần năm. MỘT SỐ QUY ĐỊNH VỀ THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN**
+- **Chương XXIII. BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY VÀ THẨM QUYỀN RA QUYẾT ĐỊNH THI HÀNH ÁN**
   - Điều 363. Bản án, quyết định của Tòa án được thi hành ngay
   - Điều 364. Thẩm quyền và thủ tục ra quyết định thi hành án
   - Điều 365. Giải thích, sửa chữa bản án, quyết định của Tòa án
   - Điều 366. Giải quyết kiến nghị đối với bản án, quyết định của Tòa án
-- **Chương XXIV. MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ**
+- **Chương XXIV. MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ TRƯỚC THỜI HẠN CÓ ĐIỀU KIỆN, XÓA ÁN TÍCH**
   - Điều 367. Thủ tục xem xét bản án tử hình trước khi thi hành
   - Điều 368. Thủ tục xét tha tù trước thời hạn có điều kiện
   - Điều 369. Thủ tục xóa án tích
-- **Phần sáu. XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH**
+- **Phần sáu. XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT**
 - **Chương XXV. THỦ TỤC GIÁM ĐỐC THẨM**
   - Điều 370. Tính chất của giám đốc thẩm
   - Điều 371. Căn cứ để kháng nghị theo thủ tục giám đốc thẩm
@@ -465,7 +465,7 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 401. Thời hạn kháng nghị theo thủ tục tái thẩm
   - Điều 402. Thẩm quyền của Hội đồng tái thẩm
   - Điều 403. Các thủ tục khác về tái thẩm
-- **Chương XXVII. THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA**
+- **Chương XXVII. THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO**
   - Điều 404. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 405. Thành phần tham dự phiên họp của Hội đồng Thẩm phán Tòa án nhân dân tối cao để xem xét kiến nghị, đề nghị
   - Điều 406. Chuẩn bị mở phiên họp xem xét kiến nghị, đề nghị
@@ -477,12 +477,12 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
   - Điều 412. Gửi quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao về việc xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
 - **Phần bảy. THỦ TỤC ĐẶC BIỆT**
 - **Chương XXVIII. (được bãi bỏ)**
-- **Chương XXIX. THỦ TỤC TỐ TỤNG TRUY CỨU**
+- **Chương XXIX. THỦ TỤC TỐ TỤNG TRUY CỨU TRÁCH NHIỆM HÌNH SỰ PHÁP NHÂN**
 - **Chương XXX. THỦ TỤC ÁP DỤNG BIỆN PHÁP BẮT BUỘC CHỮA BỆNH**
 - **Chương XXXI. THỦ TỤC RÚT GỌN**
 - **Chương XXXII. XỬ LÝ CÁC HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÌNH SỰ**
 - **Chương XXXIII. KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG HÌNH SỰ**
-- **Chương XXXIV. BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG,**
+- **Chương XXXIV. BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG, BỊ HẠI VÀ NGƯỜI THAM GIA TỐ TỤNG KHÁC**
 - **Phần tám. HỢP TÁC QUỐC TẾ**
 - **Chương XXXV. NHỮNG QUY ĐỊNH CHUNG**
 - **Chương XXXVI. MỘT SỐ HOẠT ĐỘNG HỢP TÁC QUỐC TẾ**
@@ -524,9 +524,7 @@ Quốc hội ban hành Bộ luật Tố tụng hình sự,
 
 ### Phần nhất. NHỮNG QUY ĐỊNH CHUNG
 
-### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC
-
-CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
+### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
 
 ##### Điều 1. Phạm vi điều chỉnh
 
@@ -856,9 +854,7 @@ _17/VBHN-VPQH · Phần thứ nhất > Chương II_
 
 Nếu phát hiện hành vi trái pháp luật của cơ quan, người có thẩm quyền tiến hành tố tụng thì cơ quan nhà nước, đại biểu dân cử có quyền yêu cầu, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận có quyền kiến nghị với cơ quan có thẩm quyền tiến hành tố tụng xem xét, giải quyết theo quy định của Bộ luật này. Cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, giải quyết và trả lời kiến nghị, yêu cầu đó theo quy định của pháp luật.
 
-### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,
-
-NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
 
@@ -2008,9 +2004,7 @@ Trường hợp người bị buộc tội, người bị hại thuộc diện �
 
 2. Việc thông báo, giải thích phải ghi vào biên bản.
 
-### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP
-
-CỦA BỊ HẠI, ĐƯƠNG SỰ
+### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ
 
 ##### Điều 72. Người bào chữa
 
@@ -2982,9 +2976,7 @@ d) Bị cáo không bị phạt tiền, tịch thu tài sản và bồi thườn
 
 Đối với biện pháp kê biên tài sản, phong tỏa tài khoản trong giai đoạn điều tra, truy tố thì việc hủy bỏ hoặc thay thế phải thông báo cho Viện kiểm sát trước khi quyết định.
 
-### Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG,
-
-THỜI HẠN VÀ CHI PHÍ TỐ TỤNG
+### Chương VIII. HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG
 
 ##### Điều 131. Hồ sơ vụ án
 
@@ -3876,11 +3868,7 @@ Trường hợp hỏi cung bị can có mặt người bào chữa, người đ�
 
 4. Trường hợp Kiểm sát viên hỏi cung bị can thì biên bản được thực hiện theo quy định của Điều này. Biên bản hỏi cung bị can được chuyển ngay cho Điều tra viên để đưa vào hồ sơ vụ án.
 
-### Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,
-
-NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI,
-
-NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG
+### Chương XII. LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG
 
 ##### Điều 185. Triệu tập người làm chứng
 
@@ -4102,9 +4090,7 @@ _17/VBHN-VPQH · Phần thứ hai > Chương XIII_
 
 Người ra lệnh, người thi hành lệnh khám xét, thu giữ, tạm giữ trái pháp luật thì tùy tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của luật.
 
-### Chương XIV. KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI,
-
-XEM XÉT DẤU VẾT TRÊN THÂN THỂ, THỰC NGHIỆM ĐIỀU TRA
+### Chương XIV. KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI, XEM XÉT DẤU VẾT TRÊN THÂN THỂ, THỰC NGHIỆM ĐIỀU TRA
 
 ##### Điều 201. Khám nghiệm hiện trường
 
@@ -6292,13 +6278,9 @@ Trong thời hạn 10 ngày kể từ ngày ra quyết định mở phiên họp
 
 Kiểm sát viên Viện kiểm sát cùng cấp phải có mặt tại phiên họp và phát biểu quan điểm của Viện kiểm sát về việc giải quyết kháng cáo, kháng nghị trước khi Hội đồng xét xử phúc thẩm ra quyết định.
 
-### Phần năm. MỘT SỐ QUY ĐỊNH VỀ THI HÀNH
+### Phần năm. MỘT SỐ QUY ĐỊNH VỀ THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN
 
-BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN
-
-### Chương XXIII. BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY
-
-VÀ THẨM QUYỀN RA QUYẾT ĐỊNH THI HÀNH ÁN
+### Chương XXIII. BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY VÀ THẨM QUYỀN RA QUYẾT ĐỊNH THI HÀNH ÁN
 
 ##### Điều 363. Bản án, quyết định của Tòa án được thi hành ngay
 
@@ -6336,9 +6318,7 @@ _17/VBHN-VPQH · Phần thứ năm > Chương XXIII_
 
 Trường hợp cơ quan thi hành án hình sự, cơ quan thi hành án dân sự kiến nghị về việc xem xét lại bản án, quyết định của Tòa án theo thủ tục giám đốc thẩm, tái thẩm thì Tòa án có thẩm quyền có trách nhiệm trả lời trong thời hạn 90 ngày kể từ ngày nhận được văn bản kiến nghị. Trường hợp vụ án phức tạp thì thời hạn trả lời có thể kéo dài nhưng không quá 120 ngày kể từ ngày nhận được văn bản kiến nghị.
 
-### Chương XXIV. MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ
-
-TRƯỚC THỜI HẠN CÓ ĐIỀU KIỆN, XÓA ÁN TÍCH
+### Chương XXIV. MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ TRƯỚC THỜI HẠN CÓ ĐIỀU KIỆN, XÓA ÁN TÍCH
 
 ##### Điều 367. Thủ tục xem xét bản án tử hình trước khi thi hành
 
@@ -6440,9 +6420,7 @@ Nếu xét thấy đủ điều kiện thì trong thời hạn 05 ngày kể t�
 
 Trong thời hạn 05 ngày kể từ ngày ra quyết định xóa án tích hoặc quyết định bác đơn xin xóa án tích, Tòa án đã ra quyết định phải gửi quyết định này cho người bị kết án, Viện kiểm sát cùng cấp, Ủy ban nhân dân cấp xã nơi họ cư trú hoặc cơ quan, tổ chức nơi họ làm việc, học tập.
 
-### Phần sáu. XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH
-
-ĐÃ CÓ HIỆU LỰC PHÁP LUẬT
+### Phần sáu. XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT
 
 ### Chương XXV. THỦ TỤC GIÁM ĐỐC THẨM
 
@@ -6816,9 +6794,7 @@ _17/VBHN-VPQH · Phần thứ sáu > Chương XXVI_
 
 Các thủ tục khác về tái thẩm được thực hiện theo các quy định về thủ tục giám đốc thẩm quy định tại Bộ luật này.
 
-### Chương XXVII. THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA
-
-HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
+### Chương XXVII. THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
 
 ##### Điều 404. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
 
@@ -6926,9 +6902,7 @@ Sau khi Hội đồng Thẩm phán Tòa án nhân dân tối cao ra một trong 
 
 ### Chương XXVIII. (được bãi bỏ)
 
-### Chương XXIX. THỦ TỤC TỐ TỤNG TRUY CỨU
-
-TRÁCH NHIỆM HÌNH SỰ PHÁP NHÂN
+### Chương XXIX. THỦ TỤC TỐ TỤNG TRUY CỨU TRÁCH NHIỆM HÌNH SỰ PHÁP NHÂN
 
 Điều 431. Phạm vi áp dụng
 
@@ -7604,9 +7578,7 @@ d) Trực tiếp kiểm sát việc giải quyết khiếu nại, tố cáo tạ
 
 3. Viện kiểm sát cấp trên có trách nhiệm thanh tra, kiểm tra việc giải quyết khiếu nại, tố cáo của Viện kiểm sát cấp dưới. Viện kiểm sát nhân dân tối cao thanh tra, kiểm tra việc giải quyết khiếu nại, tố cáo của Viện kiểm sát các cấp.
 
-### Chương XXXIV. BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG,
-
-BỊ HẠI VÀ NGƯỜI THAM GIA TỐ TỤNG KHÁC
+### Chương XXXIV. BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG, BỊ HẠI VÀ NGƯỜI THAM GIA TỐ TỤNG KHÁC
 
 Điều 484. Người được bảo vệ
 

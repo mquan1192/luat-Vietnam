@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
 - Đăng trên: [Công báo số 925 + 926 ngày 20/12/2022](https://congbao.chinhphu.vn/cong-bao/925-926-38324.htm)
 - Bản gốc `2022_925 + 926_01-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_925 + 926_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/38325/2022_925---926_01-VBHN-VPQH.doc`, sha256 `65f99dc3a5be985ac9c95e1bbb7cd5e08d0166d4f83801bac760c81527392aba`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
   - Điều 14. Công khai, minh bạch trong đầu tư công
   - Điều 15. Chi phí lập, thẩm định, theo dõi, kiểm tra, đánh giá, thanh tra kế hoạch, chương trình, dự án đầu tư công
   - Điều 16. Các hành vi bị nghiêm cấm trong đầu tư công
-- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ**
+- **Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
 - **Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ**
   - Điều 17. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án
   - Điều 18. Điều kiện quyết định chủ trương đầu tư chương trình, dự án
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
   - Điều 32. Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư chương trình, dự án
   - Điều 33. Phân cấp thẩm định nguồn vốn và khả năng cân đối vốn chương trình, dự án
   - Điều 34. Điều chỉnh chủ trương đầu tư
-- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ**
+- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 35. Thẩm quyền quyết định đầu tư chương trình, dự án
   - Điều 36. Căn cứ lập, thẩm định, quyết định đầu tư chương trình, dự án
   - Điều 37. Trình tự lập, thẩm định, quyết định đầu tư chương trình mục tiêu quốc gia
@@ -82,7 +82,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
   - Điều 43. Điều chỉnh chương trình, dự án
   - Điều 44. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án
   - Điều 45. Hồ sơ, nội dung, thời gian thẩm định, quyết định chương trình, dự án
-- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
+- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 46. Phân loại kế hoạch đầu tư công
   - Điều 47. Căn cứ lập kế hoạch đầu tư công trung hạn và hằng năm
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
   - Điều 54. Vốn chuẩn bị đầu tư, vốn thực hiện nhiệm vụ quy hoạch và vốn thực hiện dự án trong kế hoạch đầu tư công trung hạn và hằng năm
   - Điều 55. Trình tự lập, thẩm định kế hoạch đầu tư công trung hạn
   - Điều 56. Trình tự lập, thẩm định kế hoạch đầu tư công hằng năm
-- **Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
+- **Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 57. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước
   - Điều 58. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa phương
   - Điều 59. Lập, thẩm định, phê duyệt, giao kế hoạch vốn trung hạn và hằng năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
@@ -120,7 +120,7 @@ fetched_at: 2026-12-13T05:56:41.616159626+00:00
   - Điều 75. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
   - Điều 76. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án
   - Điều 77. Thanh tra đầu tư công
-- **Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN,**
+- **Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG**
   - Điều 78. Nhiệm vụ, quyền hạn của Quốc hội
   - Điều 79. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 80. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
@@ -526,9 +526,7 @@ _01/VBHN-VPQH · Chương I_
 
 11. Cản trở việc phát hiện hành vi vi phạm pháp luật về đầu tư công.
 
-### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+### Chương II. CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 #### Mục 1. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ
 
@@ -910,9 +908,7 @@ d) Đối với dự án nhóm B, nhóm C, thực hiện theo quy định tại 
 
 3. Hồ sơ trình cấp có thẩm quyền quyết định điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện theo quy định của Chính phủ.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 35. Thẩm quyền quyết định đầu tư chương trình, dự án
 
@@ -1178,9 +1174,7 @@ c) Các tài liệu khác có liên quan.
 
 2. Hồ sơ quyết định chương trình, dự án, nội dung, thời gian thẩm định, quyết định chương trình, dự án thực hiện theo quy định của Chính phủ.
 
-### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
-
-VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -1430,9 +1424,7 @@ _01/VBHN-VPQH · Chương III > Mục 1_
 
 9. Trước ngày 31 tháng 8 hằng năm, Bộ Kế hoạch và Đầu tư tổng hợp kế hoạch đầu tư công năm sau của quốc gia báo cáo Chính phủ.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
-
-VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+#### Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
 
 ##### Điều 57. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước
 
@@ -1828,9 +1820,7 @@ _01/VBHN-VPQH · Chương IV > Mục 2_
 
 3. Kết luận thanh tra về hoạt động đầu tư công được công khai theo quy định của pháp luật. Trường hợp phát hiện hành vi vi phạm pháp luật về đầu tư công, cơ quan thanh tra xử lý theo thẩm quyền hoặc chuyển hồ sơ tới cơ quan nhà nước có thẩm quyền để xử lý.
 
-### Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN,
-
-TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
+### Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
 
 ##### Điều 78. Nhiệm vụ, quyền hạn của Quốc hội
 

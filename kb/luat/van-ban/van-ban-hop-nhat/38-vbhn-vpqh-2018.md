@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:42.323188495+00:00
 - Đăng trên: [Công báo số 293 + 294 ngày 11/03/2019](https://congbao.chinhphu.vn/cong-bao/293-294-28583.htm)
 - Bản gốc `2019_293 + 294_38-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_293 + 294_38-VBHN-VPQH.doc`: lưu tại `raw/congbao/28585/2019_293---294_38-VBHN-VPQH.doc`, sha256 `20aa74434054bd7acafc106d2261b1673280ad3d2a0493ac4526a701a6ea7027`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -46,14 +46,14 @@ fetched_at: 2026-12-13T06:01:42.323188495+00:00
   - Điều 10. Kiểm soát hạt nhân
   - Điều 11. Hợp tác quốc tế trong lĩnh vực năng lượng nguyên tử
   - Điều 12. Những hành vi bị nghiêm cấm
-- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG**
+- **Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ**
   - Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
   - Điều 13a. Quy hoạch phát triển điện hạt nhân
   - Điều 14. Quy hoạch thăm dò, khai thác, chế biến và sử dụng quặng phóng xạ
   - Điều 15. Điều chỉnh quy hoạch phát triển, ứng dụng năng lượng nguyên tử, quy hoạch phát triển điện hạt nhân
   - Điều 16. Phát triển nguồn nhân lực
   - Điều 17. Nghiên cứu, phát triển, ứng dụng năng lượng nguyên tử
-- **Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN**
+- **Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN**
   - Điều 18. Công việc bức xạ
   - Điều 19. Báo cáo đánh giá an toàn đối với công việc bức xạ
   - Điều 20. Báo cáo thực trạng an toàn tiến hành công việc bức xạ
@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T06:01:42.323188495+00:00
 - **Chương VI. THĂM DÒ, KHAI THÁC, CHẾ BIẾN QUẶNG PHÓNG XẠ**
   - Điều 58. Báo cáo đánh giá an toàn đối với cơ sở thăm dò, khai thác, chế biến quặng phóng xạ
   - Điều 59. Trách nhiệm của cơ sở thăm dò, khai thác, chế biến quặng phóng xạ trong việc phục hồi môi trường
-- **Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU**
+- **Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN**
 - **Mục 1. VẬN CHUYỂN**
   - Điều 60. Yêu cầu đối với tổ chức, cá nhân vận chuyển vật liệu phóng xạ
   - Điều 61. Đóng gói các kiện hàng phóng xạ để vận chuyển
@@ -361,9 +361,7 @@ _38/VBHN-VPQH · Chương I_
 
 14. Sử dụng sai mục đích, tiết lộ thông tin bí mật trong lĩnh vực năng lượng nguyên tử.
 
-### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG
-
-NĂNG LƯỢNG NGUYÊN TỬ
+### Chương II. CÁC BIỆN PHÁP ĐẨY MẠNH PHÁT TRIỂN, ỨNG DỤNG NĂNG LƯỢNG NGUYÊN TỬ
 
 ##### Điều 13. Quy hoạch phát triển, ứng dụng năng lượng nguyên tử
 
@@ -421,9 +419,7 @@ _38/VBHN-VPQH · Chương II_
 
 2. Nhà nước khuyến khích tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế tham gia thực hiện chương trình nghiên cứu khoa học và phát triển công nghệ quy định tại khoản 1 Điều này.
 
-### Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN
-
-PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN
+### Chương III. AN TOÀN BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH NGUỒN PHÓNG XẠ, VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN
 
 ##### Điều 18. Công việc bức xạ
 
@@ -1241,9 +1237,7 @@ _38/VBHN-VPQH · Chương VI_
 
 2. Báo cáo cơ quan quản lý nhà nước có thẩm quyền cấp giấy phép về kết quả thực hiện các biện pháp quy định tại khoản 1 Điều này.
 
-### Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU
-
-PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
+### Chương VII. VẬN CHUYỂN VÀ NHẬP KHẨU, XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
 
 #### Mục 1. VẬN CHUYỂN
 

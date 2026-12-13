@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14765",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14765&classid=1",
+  "fetched_at": "2026-12-13T08:59:32.979659060Z",
+  "page_sha256": "2fc655c0ee9047094cab9f4d2e9a25d4aee75bd1769faea3401fecb5585df0c2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "36/2005/QH11",
+    "Trích yếu": "Luật Thương mại"
+  },
+  "files": [
+    {
+      "name": "15224_l36qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15224_l36qh.rtf",
+      "path": "raw/vanban/14765/15224_l36qh.rtf",
+      "sha256": "b26e236b4f970674f3124435b468dae5a8e7e9820e473fd131fe68cd22ff3e51",
+      "bytes": 524316,
+      "content_type": "text/rtf"
+    }
+  ]
+}

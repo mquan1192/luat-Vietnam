@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:38.491087705+00:00
 - Đăng trên: [Công báo số 1119 + 1120 ngày 02/09/2025](https://congbao.chinhphu.vn/cong-bao/1119-1120-45893.htm)
 - Bản gốc `2025_1119 + 1120_79-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1119 + 1120_79-VBHN-VPQH.doc`: lưu tại `raw/congbao/45895/2025_1119---1120_79-VBHN-VPQH.doc`, sha256 `53d4ecdc5ed5e7a7a1aa869895a8bba47cade40d111fbcc2a7206a2102e4ad89`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -81,11 +81,11 @@ fetched_at: 2026-12-13T05:46:38.491087705+00:00
   - Điều 37. Quản lý, bảo vệ trận địa phòng không
   - Điều 38. Quản lý chướng ngại vật phòng không
   - Điều 39. Tiêu chí bảo đảm an toàn phòng không
-- **Chương V. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC,**
+- **Chương V. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, DOANH NGHIỆP, CÁ NHÂN**
   - Điều 40. Quyền và nghĩa vụ của cơ quan, tổ chức, doanh nghiệp đối với phòng không nhân dân
   - Điều 41. Quyền và nghĩa vụ của cá nhân đối với phòng không nhân dân
   - Điều 42. Quyền, nghĩa vụ của cơ quan, tổ chức, doanh nghiệp và cá nhân trong quản lý tàu bay không người lái, phương tiện bay khác
-- **Chương VI. NGUỒN LỰC, CHẾ ĐỘ, CHÍNH SÁCH**
+- **Chương VI. NGUỒN LỰC, CHẾ ĐỘ, CHÍNH SÁCH CHO PHÒNG KHÔNG NHÂN DÂN**
   - Điều 43. Nguồn lực cho hoạt động phòng không nhân dân
   - Điều 44. Chế độ, chính sách đối với người được huy động, tham gia hoạt động phòng không nhân dân
   - Điều 45. Bảo đảm trang bị cho lực lượng phòng không nhân dân
@@ -865,9 +865,7 @@ _79/VBHN-VPQH · Chương IV > Mục 2_
 
 2. Bộ trưởng Bộ Quốc phòng quy định tiêu chí bảo đảm an toàn phòng không đối với từng loại vũ khí, khí tài, trang bị kỹ thuật của trận địa phòng không.
 
-### Chương V. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC,
-
-DOANH NGHIỆP, CÁ NHÂN
+### Chương V. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC, DOANH NGHIỆP, CÁ NHÂN
 
 ##### Điều 40. Quyền và nghĩa vụ của cơ quan, tổ chức, doanh nghiệp đối với phòng không nhân dân
 
@@ -939,9 +937,7 @@ d) Tuân thủ quy định của pháp luật về tần số vô tuyến điệ
 
 đ) Bảo đảm an ninh, an toàn trong tổ chức các hoạt động bay đối với tàu bay không người lái, phương tiện bay khác.
 
-### Chương VI. NGUỒN LỰC, CHẾ ĐỘ, CHÍNH SÁCH
-
-CHO PHÒNG KHÔNG NHÂN DÂN
+### Chương VI. NGUỒN LỰC, CHẾ ĐỘ, CHÍNH SÁCH CHO PHÒNG KHÔNG NHÂN DÂN
 
 ##### Điều 43. Nguồn lực cho hoạt động phòng không nhân dân
 

@@ -127,10 +127,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN",
-      "noi_dung": [
-        "CỦA CƠ QUAN THANH TRA"
-      ]
+      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN THANH TRA"
     },
     {
       "kind": "dieu",
@@ -236,11 +233,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THANH TRA BỘ QUỐC PHÒNG, THANH TRA BỘ CÔNG AN,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "THANH TRA NGÂN HÀNG NHÀ NƯỚC"
-      ]
+      "tieu_de": "THANH TRA BỘ QUỐC PHÒNG, THANH TRA BỘ CÔNG AN, THANH TRA NGÂN HÀNG NHÀ NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -837,11 +831,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐỐI TƯỢNG THANH TRA;",
-      "noi_dung": [
-        "GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH",
-        "TRONG HOẠT ĐỘNG THANH TRA"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA ĐỐI TƯỢNG THANH TRA; GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH TRONG HOẠT ĐỘNG THANH TRA"
     },
     {
       "kind": "dieu",
@@ -937,10 +927,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG THANH TRA,",
-      "noi_dung": [
-        "KIỂM TOÁN NHÀ NƯỚC, ĐIỀU TRA, KIỂM SÁT, KIỂM TRA"
-      ]
+      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG THANH TRA, KIỂM TOÁN NHÀ NƯỚC, ĐIỀU TRA, KIỂM SÁT, KIỂM TRA"
     },
     {
       "kind": "dieu",

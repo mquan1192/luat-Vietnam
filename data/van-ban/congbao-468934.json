@@ -260,10 +260,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG",
-      "noi_dung": [
-        "HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
     },
     {
       "kind": "muc",
@@ -379,12 +376,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ,",
-        "MÔ HÌNH KINH DOANH MỚI"
-      ]
+      "tieu_de": "THỬ NGHIỆM CÓ KIỂM SOÁT CÔNG NGHỆ, QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ, MÔ HÌNH KINH DOANH MỚI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -450,11 +443,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -627,10 +617,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THÚC ĐẨY ĐỔI MỚI SÁNG TẠO",
-      "noi_dung": [
-        "TRONG DOANH NGHIỆP VÀ NỀN KINH TẾ"
-      ]
+      "tieu_de": "THÚC ĐẨY ĐỔI MỚI SÁNG TẠO TRONG DOANH NGHIỆP VÀ NỀN KINH TẾ"
     },
     {
       "kind": "dieu",
@@ -743,19 +730,13 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "XÂY DỰNG TIỀM LỰC",
-      "noi_dung": [
-        "KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "XÂY DỰNG TIỀM LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "TỔ CHỨC CÓ HOẠT ĐỘNG TRONG LĨNH VỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -866,11 +847,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÁT TRIỂN NGUỒN NHÂN LỰC",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1026,11 +1004,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1065,11 +1040,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1205,10 +1177,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ",
-      "noi_dung": [
-        "VỀ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
-      ]
+      "tieu_de": "HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ VỀ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO"
     },
     {
       "kind": "dieu",

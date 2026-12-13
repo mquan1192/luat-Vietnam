@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:48:23.224222566+00:00
 - Bản gốc `2025_559 + 560_39-VBHN-VPQH.doc`: lưu tại `raw/congbao/44498/2025_559---560_39-VBHN-VPQH.doc`, sha256 `ec14cfc4dc30a0799510bd99f49543da618ae1326f842ac6597c7d437c44794a`
 - Bản gốc `2025_561 + 562_39-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_561 + 562_39-VBHN-VPQH.doc`: lưu tại `raw/congbao/44498/2025_561---562_39-VBHN-VPQH.doc`, sha256 `969ee3213327793fed90bec8914b2e3e1d84690cedf16a988c6822339ee6529d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:48:23.224222566+00:00
   - Điều 4. Cơ quan quản lý nhà nước về dược
   - Điều 5. Hội về dược
   - Điều 6. Những hành vi bị nghiêm cấm
-- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC**
+- **Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC**
   - Điều 7. Chính sách của Nhà nước về dược
   - Điều 8. Chính sách ưu đãi, hỗ trợ đầu tư trong phát triển công nghiệp dược
   - Điều 9. (được bãi bỏ)
@@ -363,9 +363,7 @@ c) Thuốc thuộc Danh mục thuốc hạn chế bán lẻ.
 
 19. Kinh doanh thuốc, nguyên liệu làm thuốc theo phương thức thương mại điện tử thông qua các phương tiện không phải là sàn giao dịch thương mại điện tử, ứng dụng thương mại điện tử bán hàng, trang thông tin điện tử (còn gọi là website thương mại điện tử) bán hàng có chức năng đặt hàng trực tuyến.
 
-### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC
-
-VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
+### Chương II. CHÍNH SÁCH CỦA NHÀ NƯỚC VỀ DƯỢC VÀ PHÁT TRIỂN CÔNG NGHIỆP DƯỢC
 
 ##### Điều 7. Chính sách của Nhà nước về dược
 

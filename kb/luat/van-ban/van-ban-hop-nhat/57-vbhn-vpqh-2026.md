@@ -37,14 +37,14 @@ fetched_at: 2026-12-13T05:40:38.210142175+00:00
   - Điều 4. Nguyên tắc tổ chức, hoạt động của lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 5. Quan hệ công tác, phối hợp, hỗ trợ trong tổ chức, hoạt động, thực hiện nhiệm vụ của lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 6. Hành vi bị nghiêm cấm
-- **Chương II. NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA**
+- **Chương II. NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ**
   - Điều 7. Hỗ trợ nắm tình hình về an ninh, trật tự
   - Điều 8. Hỗ trợ xây dựng phong trào toàn dân bảo vệ an ninh Tổ quốc
   - Điều 9. Hỗ trợ phòng cháy, chữa cháy, cứu nạn, cứu hộ
   - Điều 10. Hỗ trợ quản lý hành chính về trật tự xã hội
   - Điều 11. Hỗ trợ vận động, giáo dục người đã có hành vi vi phạm pháp luật đang cư trú tại cơ sở
   - Điều 12. Hỗ trợ tuần tra bảo đảm an ninh, trật tự, an toàn giao thông; thực hiện nhiệm vụ bảo vệ an ninh, trật tự khi được điều động
-- **Chương III. XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG**
+- **Chương III. XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ**
 - **Mục 1. XÂY DỰNG LỰC LƯỢNG**
   - Điều 13. Tiêu chuẩn, điều kiện tham gia lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 14. Bố trí lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:40:38.210142175+00:00
   - Điều 16. Tổ bảo vệ an ninh, trật tự; thành viên Tổ bảo vệ an ninh, trật tự
   - Điều 17. Điều chỉnh số lượng thành viên, số lượng Tổ bảo vệ an ninh, trật tự, cho thôi tham gia lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 18. Huấn luyện, bồi dưỡng lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
-- **Mục 2. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG**
+- **Mục 2. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ**
   - Điều 19. Bảo đảm kinh phí hoạt động và trang bị cơ sở vật chất đối với lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 20. Địa điểm, nơi làm việc đối với lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
   - Điều 21. Trang bị, quản lý, sử dụng công cụ hỗ trợ của lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
@@ -179,9 +179,7 @@ _57/VBHN-VPQH · Chương I_
 
 5. Sản xuất, mua bán, tàng trữ, sử dụng, chiếm giữ trái phép, làm giả, cầm cố trang phục, huy hiệu, phù hiệu, biển hiệu, giấy chứng nhận của lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở.
 
-### Chương II. NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA
-
-BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ
+### Chương II. NHIỆM VỤ CỦA LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ
 
 ##### Điều 7. Hỗ trợ nắm tình hình về an ninh, trật tự
 
@@ -241,11 +239,7 @@ _57/VBHN-VPQH · Chương II_
 
 4. Trường hợp xảy ra tình huống phức tạp về an ninh, trật tự ngoài địa bàn phụ trách, lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở có thể được cấp có thẩm quyền điều động để thực hiện nhiệm vụ bảo vệ an ninh, trật tự. Việc sử dụng lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở trong trường hợp điều động được thực hiện theo quy định của pháp luật có liên quan.
 
-### Chương III. XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG
-
-ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ
-
-AN NINH, TRẬT TỰ Ở CƠ SỞ
+### Chương III. XÂY DỰNG LỰC LƯỢNG, BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ
 
 #### Mục 1. XÂY DỰNG LỰC LƯỢNG
 
@@ -343,9 +337,7 @@ _57/VBHN-VPQH · Chương III > Mục 1_
 
 Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở được huấn luyện, bồi dưỡng về chính trị, pháp luật, nghiệp vụ, tham gia diễn tập, hội thi theo quy định của Bộ trưởng Bộ Công an.
 
-#### Mục 2. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG
-
-THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ
+#### Mục 2. BẢO ĐẢM ĐIỀU KIỆN HOẠT ĐỘNG ĐỐI VỚI LỰC LƯỢNG THAM GIA BẢO VỆ AN NINH, TRẬT TỰ Ở CƠ SỞ
 
 ##### Điều 19. Bảo đảm kinh phí hoạt động và trang bị cơ sở vật chất đối với lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
 

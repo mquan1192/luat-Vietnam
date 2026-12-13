@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3118",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3118&classid=1",
+  "fetched_at": "2026-12-13T09:02:58.276026642Z",
+  "page_sha256": "e14d5862ee7ce7ed8ece11719bce713f41fe57d2ef7d8b946acc06abe56b25ce",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/09/1996",
+    "Số, ký hiệu": "02/1996/QHIX",
+    "Trích yếu": "Luật khoáng sản - Quốc hội khóa IX, kỳ họp thứ 9"
+  },
+  "files": [
+    {
+      "name": "3118_l2qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3118_l2qh.rtf",
+      "path": "raw/vanban/3118/3118_l2qh.rtf",
+      "sha256": "f718d343adb6093a8d437e037f9e7c674c63826f292d0a70a6f7628ca9a273ab",
+      "bytes": 113615,
+      "content_type": "text/rtf"
+    }
+  ]
+}

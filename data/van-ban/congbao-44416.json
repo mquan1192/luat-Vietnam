@@ -717,11 +717,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA"
-      ]
+      "tieu_de": "GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -842,10 +839,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ",
-      "noi_dung": [
-        "ỨNG DỤNG CÔNG NGHỆ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA"
-      ]
+      "tieu_de": "KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ ỨNG DỤNG CÔNG NGHỆ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA"
     },
     {
       "kind": "dieu",

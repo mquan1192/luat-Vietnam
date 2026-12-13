@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:48.331168627+00:00
 - Đăng trên: [Công báo số 291 + 292 ngày 11/03/2019](https://congbao.chinhphu.vn/cong-bao/291-292-28578.htm)
 - Bản gốc `2019_291 + 292_29-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_291 + 292_29-VBHN-VPQH.doc`: lưu tại `raw/congbao/28580/2019_291---292_29-VBHN-VPQH.doc`, sha256 `77d6e3cffc89d512c1ffa60196b087af28302160b9cafeee0e579497b79a707a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -76,12 +76,12 @@ fetched_at: 2026-12-13T06:01:48.331168627+00:00
   - Điều 34. Xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
   - Điều 35. Trách nhiệm của doanh nghiệp kinh doanh sản phẩm, dịch vụ mật mã dân sự
   - Điều 36. Trách nhiệm của tổ chức, cá nhân sử dụng sản phẩm, dịch vụ mật mã dân sự
-- **Chương IV. TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT**
+- **Chương IV. TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT AN TOÀN THÔNG TIN MẠNG**
   - Điều 37. Tiêu chuẩn, quy chuẩn kỹ thuật an toàn thông tin mạng
   - Điều 38. Quản lý tiêu chuẩn, quy chuẩn kỹ thuật an toàn thông tin mạng
   - Điều 39. Đánh giá hợp chuẩn, hợp quy về an toàn thông tin mạng
 - **Chương V. KINH DOANH TRONG LĨNH VỰC AN TOÀN THÔNG TIN MẠNG**
-- **Mục 1. CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ**
+- **Mục 1. CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ AN TOÀN THÔNG TIN MẠNG**
   - Điều 40. Kinh doanh trong lĩnh vực an toàn thông tin mạng
   - Điều 41. Sản phẩm, dịch vụ trong lĩnh vực an toàn thông tin mạng
   - Điều 42. Điều kiện cấp Giấy phép kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng
@@ -89,10 +89,10 @@ fetched_at: 2026-12-13T06:01:48.331168627+00:00
   - Điều 44. Thẩm định hồ sơ và cấp Giấy phép kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng
   - Điều 45. Sửa đổi, bổ sung, gia hạn, tạm đình chỉ, thu hồi và cấp lại Giấy phép kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng
   - Điều 46. Trách nhiệm của doanh nghiệp kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng
-- **Mục 2. QUẢN LÝ NHẬP KHẨU SẢN PHẨM**
+- **Mục 2. QUẢN LÝ NHẬP KHẨU SẢN PHẨM AN TOÀN THÔNG TIN MẠNG**
   - Điều 47. Nguyên tắc quản lý nhập khẩu sản phẩm an toàn thông tin mạng
   - Điều 48. Sản phẩm nhập khẩu theo giấy phép trong lĩnh vực an toàn thông tin mạng
-- **Chương VI. PHÁT TRIỂN NGUỒN NHÂN LỰC**
+- **Chương VI. PHÁT TRIỂN NGUỒN NHÂN LỰC AN TOÀN THÔNG TIN MẠNG**
   - Điều 49. Đào tạo, bồi dưỡng nghiệp vụ về an toàn thông tin mạng
   - Điều 50. Văn bằng, chứng chỉ đào tạo về an toàn thông tin mạng
 - **Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THÔNG TIN MẠNG**
@@ -734,9 +734,7 @@ _29/VBHN-VPQH · Chương III_
 
 4. Tổ chức, cá nhân sử dụng sản phẩm mật mã dân sự không do doanh nghiệp được cấp phép kinh doanh sản phẩm mật mã dân sự cung cấp phải khai báo với Ban Cơ yếu Chính phủ, trừ cơ quan đại diện ngoại giao, cơ quan lãnh sự của nước ngoài và cơ quan đại diện của tổ chức quốc tế liên Chính phủ tại Việt Nam.
 
-### Chương IV. TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT
-
-AN TOÀN THÔNG TIN MẠNG
+### Chương IV. TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT AN TOÀN THÔNG TIN MẠNG
 
 ##### Điều 37. Tiêu chuẩn, quy chuẩn kỹ thuật an toàn thông tin mạng
 
@@ -792,9 +790,7 @@ b) Phục vụ hoạt động quản lý nhà nước về an toàn thông tin m
 
 ### Chương V. KINH DOANH TRONG LĨNH VỰC AN TOÀN THÔNG TIN MẠNG
 
-#### Mục 1. CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ
-
-AN TOÀN THÔNG TIN MẠNG
+#### Mục 1. CẤP GIẤY PHÉP KINH DOANH SẢN PHẨM, DỊCH VỤ AN TOÀN THÔNG TIN MẠNG
 
 ##### Điều 40. Kinh doanh trong lĩnh vực an toàn thông tin mạng
 
@@ -984,9 +980,7 @@ _29/VBHN-VPQH · Chương V > Mục 1_
 
 6. Phối hợp, tạo điều kiện cho cơ quan nhà nước có thẩm quyền thực hiện các biện pháp nghiệp vụ khi có yêu cầu.
 
-#### Mục 2. QUẢN LÝ NHẬP KHẨU SẢN PHẨM
-
-AN TOÀN THÔNG TIN MẠNG
+#### Mục 2. QUẢN LÝ NHẬP KHẨU SẢN PHẨM AN TOÀN THÔNG TIN MẠNG
 
 ##### Điều 47. Nguyên tắc quản lý nhập khẩu sản phẩm an toàn thông tin mạng
 
@@ -1016,9 +1010,7 @@ c) Đối tượng và mục đích sử dụng sản phẩm an toàn thông tin
 
 4. Bộ Thông tin và Truyền thông quy định chi tiết về trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng theo giấy phép.
 
-### Chương VI. PHÁT TRIỂN NGUỒN NHÂN LỰC
-
-AN TOÀN THÔNG TIN MẠNG
+### Chương VI. PHÁT TRIỂN NGUỒN NHÂN LỰC AN TOÀN THÔNG TIN MẠNG
 
 ##### Điều 49. Đào tạo, bồi dưỡng nghiệp vụ về an toàn thông tin mạng
 

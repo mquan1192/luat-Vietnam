@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81143",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81143&classid=1",
+  "fetched_at": "2026-12-13T08:56:32.850648495Z",
+  "page_sha256": "2e3d9819541951eb220c8bad2798c16cbe4a65a9c225c28b4ab4cb101c03c73d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "26/2008/QH12",
+    "Trích yếu": "LUẬT THI HÀNH ÁN DÂN SỰ"
+  },
+  "files": [
+    {
+      "name": "83562_l26qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83562_l26qh.doc",
+      "path": "raw/vanban/81143/83562_l26qh.doc",
+      "sha256": "e3f7f462e385a12b623b30094cb196c1e01affa58d252f28a15a3bd81ce010c9",
+      "bytes": 461312,
+      "content_type": "application/msword"
+    }
+  ]
+}

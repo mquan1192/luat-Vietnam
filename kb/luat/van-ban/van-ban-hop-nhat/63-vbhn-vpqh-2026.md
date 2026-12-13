@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:40:25.207355111+00:00
   - Điều 15. Trao đổi nguồn gen giống vật nuôi quý, hiếm
   - Điều 16. (được bãi bỏ)
   - Điều 17. Vật nuôi biến đổi gen và nhân bản vô tính vật nuôi
-- **Mục 2. SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI**
+- **Mục 2. SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI VÀ SẢN PHẨM GIỐNG VẬT NUÔI**
   - Điều 18. Yêu cầu đối với giống vật nuôi và sản phẩm giống vật nuôi lưu thông trên thị trường
   - Điều 19. Danh mục giống vật nuôi cần bảo tồn và cấm xuất khẩu
   - Điều 20. Nhập khẩu giống vật nuôi và sản phẩm giống vật nuôi
@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T05:40:25.207355111+00:00
   - Điều 61. Xử lý tiếng ồn trong hoạt động chăn nuôi
   - Điều 62. Quản lý sản phẩm xử lý chất thải chăn nuôi
   - Điều 63. Quản lý cơ sở sản xuất sản phẩm xử lý chất thải chăn nuôi
-- **Chương V. CHĂN NUÔI ĐỘNG VẬT KHÁC**
+- **Chương V. CHĂN NUÔI ĐỘNG VẬT KHÁC VÀ ĐỐI XỬ NHÂN ĐẠO VỚI VẬT NUÔI**
 - **Mục 1. CHĂN NUÔI ĐỘNG VẬT KHÁC**
   - Điều 64. Quản lý nuôi chim yến
   - Điều 65. Quản lý nuôi ong mật
@@ -465,9 +465,7 @@ _63/VBHN-VPQH · Chương II > Mục 1_
 
 4. Tổ chức, cá nhân được nghiên cứu về nhân bản vô tính vật nuôi theo quy định của pháp luật.
 
-#### Mục 2. SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI
-
-VÀ SẢN PHẨM GIỐNG VẬT NUÔI
+#### Mục 2. SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI VÀ SẢN PHẨM GIỐNG VẬT NUÔI
 
 ##### Điều 18. Yêu cầu đối với giống vật nuôi và sản phẩm giống vật nuôi lưu thông trên thị trường
 
@@ -1315,9 +1313,7 @@ e) Người phụ trách kỹ thuật có trình độ từ đại học trở l
 
 2. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. CHĂN NUÔI ĐỘNG VẬT KHÁC
-
-VÀ ĐỐI XỬ NHÂN ĐẠO VỚI VẬT NUÔI
+### Chương V. CHĂN NUÔI ĐỘNG VẬT KHÁC VÀ ĐỐI XỬ NHÂN ĐẠO VỚI VẬT NUÔI
 
 #### Mục 1. CHĂN NUÔI ĐỘNG VẬT KHÁC
 

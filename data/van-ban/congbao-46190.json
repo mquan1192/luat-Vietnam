@@ -146,10 +146,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH",
-      "noi_dung": [
-        "VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
     },
     {
       "kind": "dieu",
@@ -419,21 +416,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN",
-      "noi_dung": [
-        "CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC,",
-        "TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI",
-        "TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC, TẠM ĐÌNH CHỈ HOẶC MIỄN CHẤP HÀNH THỜI GIAN CÒN LẠI TRONG QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH VIỆC HOÃN, MIỄN CHẤP HÀNH QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -591,21 +580,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,",
-      "noi_dung": [
-        "KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ĐƯA VÀO",
-        "CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN",
-        "TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ; GIẢI QUYẾT KHIẾU NẠI, KIẾN NGHỊ, KHÁNG NGHỊ CÁC QUYẾT ĐỊNH CỦA TÒA ÁN TRONG VIỆC ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -732,12 +713,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC",
-        "XEM XÉT, QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC"
-      ]
+      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI HÀNH VI CỦA NGƯỜI CÓ THẨM QUYỀN CỦA TÒA ÁN TRONG VIỆC XEM XÉT, QUYẾT ĐỊNH ĐƯA VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",

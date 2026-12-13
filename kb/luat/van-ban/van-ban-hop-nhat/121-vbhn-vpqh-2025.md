@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:58.759975503+00:00
 - Đăng trên: [Công báo số 1299 + 1300 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1299-1300-46056.htm)
 - Bản gốc `2025_1299 + 1300_121-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1299 + 1300_121-VBHN-VPQH.doc`: lưu tại `raw/congbao/46059/2025_1299---1300_121-VBHN-VPQH.doc`, sha256 `137c89bb45936cfdb05e91292c8fbb0f1ac44b23a81b0f66e2d1a7c52f90654a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -105,7 +105,7 @@ fetched_at: 2026-12-13T05:44:58.759975503+00:00
   - Điều 62. Chia quyền sử dụng đất của vợ chồng khi ly hôn
   - Điều 63. Quyền lưu cư của vợ hoặc chồng khi ly hôn
   - Điều 64. Chia tài sản chung của vợ chồng đưa vào kinh doanh
-- **Mục 2. HÔN NHÂN CHẤM DỨT DO VỢ, CHỒNG CHẾT**
+- **Mục 2. HÔN NHÂN CHẤM DỨT DO VỢ, CHỒNG CHẾT HOẶC BỊ TÒA ÁN TUYÊN BỐ LÀ ĐÃ CHẾT**
   - Điều 65. Thời điểm chấm dứt hôn nhân
   - Điều 66. Giải quyết tài sản của vợ chồng trong trường hợp một bên chết hoặc bị Tòa án tuyên bố là đã chết
   - Điều 67. Quan hệ nhân thân, tài sản khi vợ, chồng bị tuyên bố là đã chết mà trở về
@@ -917,9 +917,7 @@ _121/VBHN-VPQH · Chương IV > Mục 1_
 
 Vợ, chồng đang thực hiện hoạt động kinh doanh liên quan đến tài sản chung có quyền được nhận tài sản đó và phải thanh toán cho bên kia phần giá trị tài sản mà họ được hưởng, trừ trường hợp pháp luật về kinh doanh có quy định khác.
 
-#### Mục 2. HÔN NHÂN CHẤM DỨT DO VỢ, CHỒNG CHẾT
-
-HOẶC BỊ TÒA ÁN TUYÊN BỐ LÀ ĐÃ CHẾT
+#### Mục 2. HÔN NHÂN CHẤM DỨT DO VỢ, CHỒNG CHẾT HOẶC BỊ TÒA ÁN TUYÊN BỐ LÀ ĐÃ CHẾT
 
 ##### Điều 65. Thời điểm chấm dứt hôn nhân
 

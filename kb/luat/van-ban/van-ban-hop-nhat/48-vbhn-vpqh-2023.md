@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:52:42.837463411+00:00
 - Đăng trên: [Công báo số 401 + 402 ngày 11/03/2024](https://congbao.chinhphu.vn/cong-bao/401-402-41408.htm)
 - Bản gốc `2024_401 + 402_48-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_401 + 402_48-VBHN-VPQH.doc`: lưu tại `raw/congbao/41409/2024_401---402_48-VBHN-VPQH.doc`, sha256 `ecdbee59889562102faba74adf8b231361d9fc39ccefe9430778576bddab9384`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -100,7 +100,7 @@ fetched_at: 2026-12-13T05:52:42.837463411+00:00
   - Điều 60. Thủ tục cấp Giấy phép sửa chữa công cụ hỗ trợ
   - Điều 61. Sử dụng công cụ hỗ trợ
   - Điều 62. Trách nhiệm của tổ chức, doanh nghiệp nghiên cứu, chế tạo, sản xuất, kinh doanh, vận chuyển, sửa chữa công cụ hỗ trợ
-- **Chương VI. TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ,**
+- **Chương VI. TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ, CÔNG CỤ HỖ TRỢ**
   - Điều 63. Nguyên tắc tiếp nhận, thu gom, phân loại, bảo quản, thanh lý, tiêu hủy vũ khí, vật liệu nổ, công cụ hỗ trợ
   - Điều 64. Tiếp nhận, thu gom vũ khí, vật liệu nổ, công cụ hỗ trợ
   - Điều 65. Đào bới, tìm kiếm vũ khí, vật liệu nổ
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:52:42.837463411+00:00
   - Điều 69. Bảo quản vũ khí, vật liệu nổ, công cụ hỗ trợ tiếp nhận, thu gom
   - Điều 70. Trình tự, thủ tục phân loại, thanh lý, tiêu hủy vũ khí, vật liệu nổ, công cụ hỗ trợ
   - Điều 71. Kinh phí bảo đảm cho việc tiếp nhận, thu gom, phân loại, bảo quản, thanh lý, tiêu hủy vũ khí, vật liệu nổ, công cụ hỗ trợ
-- **Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ,**
+- **Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ, VẬT LIỆU NỔ, TIỀN CHẤT THUỐC NỔ, CÔNG CỤ HỖ TRỢ**
   - Điều 72. Nội dung quản lý nhà nước về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ
   - Điều 73. Trách nhiệm quản lý nhà nước về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ
   - Điều 74. Cập nhật, khai thác, quản lý, sử dụng cơ sở dữ liệu về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ
@@ -1638,9 +1638,7 @@ _48/VBHN-VPQH · Chương V_
 
 2. Tổ chức, doanh nghiệp sản xuất, kinh doanh công cụ hỗ trợ chỉ mua, bán, xuất khẩu, nhập khẩu và sửa chữa công cụ hỗ trợ theo giấy phép do cơ quan có thẩm quyền cấp.
 
-### Chương VI. TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ,
-
-TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ, CÔNG CỤ HỖ TRỢ
+### Chương VI. TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ, CÔNG CỤ HỖ TRỢ
 
 ##### Điều 63. Nguyên tắc tiếp nhận, thu gom, phân loại, bảo quản, thanh lý, tiêu hủy vũ khí, vật liệu nổ, công cụ hỗ trợ
 
@@ -1786,9 +1784,7 @@ c) Các nguồn kinh phí khác theo quy định của pháp luật.
 
 2. Việc quản lý, sử dụng kinh phí bảo đảm cho việc tiếp nhận, thu gom, phân loại, bảo quản, thanh lý, tiêu hủy vũ khí, vật liệu nổ, công cụ hỗ trợ thực hiện theo quy định của Luật Ngân sách nhà nước và quy định khác của pháp luật có liên quan.
 
-### Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ,
-
-VẬT LIỆU NỔ, TIỀN CHẤT THUỐC NỔ, CÔNG CỤ HỖ TRỢ
+### Chương VII. QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ, VẬT LIỆU NỔ, TIỀN CHẤT THUỐC NỔ, CÔNG CỤ HỖ TRỢ
 
 ##### Điều 72. Nội dung quản lý nhà nước về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ
 

@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:07:01.533545750+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-4057.htm> (tải lúc 13/12/2026 13:07 (giờ VN))
 - Đăng trên: [Công báo số 195 + 196 ngày 17/04/2013](https://congbao.chinhphu.vn/cong-bao/195-196-4038.htm)
 - Bản gốc `2013_195 + 196-01_VBHN-VPQH.pdf`: lưu tại `raw/congbao/4057/2013_195---196-01_VBHN-VPQH.pdf`, sha256 `87eef972c187403db938842ba4988b25d84a8a4898be59d36d283492c2cac5d8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:46.948177458+00:00
 - Đăng trên: [Công báo số 469 + 470 ngày 25/03/2021](https://congbao.chinhphu.vn/cong-bao/469-470-33440.htm)
 - Bản gốc `2021_469 + 470_26-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_469 + 470_26-VBHN-VPQH.doc`: lưu tại `raw/congbao/33442/2021_469---470_26-VBHN-VPQH.doc`, sha256 `40272dee27f26b9b23e8eb4d3e3c9f24366c6bee4acf18e9d37f2533540a59e9`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:57:46.948177458+00:00
   - Điều 12
   - Điều 13
   - Điều 14
-- **Chương II. CHẾ ĐỘ PHÁP LÝ VỀ**
+- **Chương II. CHẾ ĐỘ PHÁP LÝ VỀ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI**
   - Điều 15
   - Điều 16
   - Điều 17
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:57:46.948177458+00:00
   - Điều 22
   - Điều 23
   - Điều 24
-- **Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ**
+- **Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI**
   - Điều 25
   - Điều 26
   - Điều 27
@@ -250,9 +250,7 @@ Các hành vi bị nghiêm cấm:
 
 6. Các hành vi khác vi phạm pháp luật về biên giới quốc gia.
 
-### Chương II. CHẾ ĐỘ PHÁP LÝ VỀ
-
-BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
+### Chương II. CHẾ ĐỘ PHÁP LÝ VỀ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
 
 ##### Điều 15
 
@@ -328,9 +326,7 @@ _26/VBHN-VPQH · Chương II_
 
 2. Quy chế khu vực biên giới do Chính phủ quy định.
 
-### Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ
-
-BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
+### Chương III. XÂY DỰNG, QUẢN LÝ, BẢO VỆ BIÊN GIỚI QUỐC GIA, KHU VỰC BIÊN GIỚI
 
 ##### Điều 25
 

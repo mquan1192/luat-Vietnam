@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
 - Đăng trên: [Công báo số 1309 + 1310 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1309-1310-46083.htm)
 - Bản gốc `2025_1309 + 1310_125-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1309 + 1310_125-VBHN-VPQH.doc`: lưu tại `raw/congbao/46084/2025_1309---1310_125-VBHN-VPQH.doc`, sha256 `9cfba3fafaf066c7b99050133fbc8839d0ffee27ce57f77712c811c7564791d6`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -104,7 +104,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 60. Trách nhiệm của người sử dụng lao động về đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề
   - Điều 61. Học nghề, tập nghề để làm việc cho người sử dụng lao động
   - Điều 62. Hợp đồng đào tạo nghề giữa người sử dụng lao động, người lao động và chi phí đào tạo nghề
-- **Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ,**
+- **Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ, THỎA ƯỚC LAO ĐỘNG TẬP THỂ**
 - **Mục 1. ĐỐI THOẠI TẠI NƠI LÀM VIỆC**
   - Điều 63. Tổ chức đối thoại tại nơi làm việc
   - Điều 64. Nội dung đối thoại tại nơi làm việc
@@ -165,7 +165,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 113. Nghỉ hằng năm
   - Điều 114. Ngày nghỉ hằng năm tăng thêm theo thâm niên làm việc
   - Điều 115. Nghỉ việc riêng, nghỉ không hưởng lương
-- **Mục 3. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI**
+- **Mục 3. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT**
   - Điều 116. Thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt
 - **Chương VIII. KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT**
 - **Mục 1. KỶ LUẬT LAO ĐỘNG**
@@ -189,7 +189,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 132. Tuân thủ pháp luật về an toàn, vệ sinh lao động
   - Điều 133. Chương trình an toàn, vệ sinh lao động
   - Điều 134. Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc
-- **Chương X. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG NỮ**
+- **Chương X. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG NỮ VÀ BẢO ĐẢM BÌNH ĐẲNG GIỚI**
   - Điều 135. Chính sách của Nhà nước
   - Điều 136. Trách nhiệm của người sử dụng lao động
   - Điều 137. Bảo vệ thai sản
@@ -198,7 +198,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 140. Bảo đảm việc làm cho lao động nghỉ thai sản
   - Điều 141. Trợ cấp trong thời gian chăm sóc con ốm đau, thai sản và thực hiện các biện pháp tránh thai
   - Điều 142. Nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con
-- **Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG**
+- **Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG CHƯA THÀNH NIÊN VÀ MỘT SỐ LAO ĐỘNG KHÁC**
 - **Mục 1. LAO ĐỘNG CHƯA THÀNH NIÊN**
   - Điều 143. Lao động chưa thành niên
   - Điều 144. Nguyên tắc sử dụng lao động chưa thành niên
@@ -208,7 +208,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
 - **Mục 2. NGƯỜI LAO ĐỘNG CAO TUỔI**
   - Điều 148. Người lao động cao tuổi
   - Điều 149. Sử dụng người lao động cao tuổi
-- **Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI,**
+- **Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI, LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM, LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM**
   - Điều 150. Người lao động Việt Nam đi làm việc ở nước ngoài, lao động cho các tổ chức, cá nhân nước ngoài tại Việt Nam
   - Điều 151. Điều kiện người lao động nước ngoài làm việc tại Việt Nam
   - Điều 152. Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam
@@ -244,7 +244,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 177. Nghĩa vụ của người sử dụng lao động đối với tổ chức đại diện người lao động tại cơ sở
   - Điều 178. Quyền và nghĩa vụ của tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động
 - **Chương XIV. GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG**
-- **Mục 1. NHỮNG QUY ĐỊNH CHUNG**
+- **Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG**
   - Điều 179. Tranh chấp lao động
   - Điều 180. Nguyên tắc giải quyết tranh chấp lao động
   - Điều 181. Trách nhiệm của cơ quan, tổ chức trong giải quyết tranh chấp lao động
@@ -253,17 +253,17 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
   - Điều 184. Hòa giải viên lao động
   - Điều 185. Hội đồng trọng tài lao động
   - Điều 186. Cấm hành động đơn phương trong khi tranh chấp lao động đang được giải quyết
-- **Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT**
+- **Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG CÁ NHÂN**
   - Điều 187. Thẩm quyền giải quyết tranh chấp lao động cá nhân
   - Điều 188. Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa giải viên lao động
   - Điều 189. Giải quyết tranh chấp lao động cá nhân của Hội đồng trọng tài lao động
   - Điều 190. Thời hiệu yêu cầu giải quyết tranh chấp lao động cá nhân
-- **Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT**
+- **Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ QUYỀN**
   - Điều 191. Thẩm quyền giải quyết tranh chấp lao động tập thể về quyền
   - Điều 192. Trình tự, thủ tục giải quyết tranh chấp lao động tập thể về quyền
   - Điều 193. Giải quyết tranh chấp lao động tập thể về quyền của Hội đồng trọng tài lao động
   - Điều 194. Thời hiệu yêu cầu giải quyết tranh chấp lao động tập thể về quyền
-- **Mục 4. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT**
+- **Mục 4. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ LỢI ÍCH**
   - Điều 195. Thẩm quyền giải quyết tranh chấp lao động tập thể về lợi ích
   - Điều 196. Trình tự, thủ tục giải quyết tranh chấp lao động tập thể về lợi ích
   - Điều 197. Giải quyết tranh chấp lao động tập thể về lợi ích của Hội đồng trọng tài lao động
@@ -285,7 +285,7 @@ fetched_at: 2026-12-13T05:44:46.758163543+00:00
 - **Chương XV. QUẢN LÝ NHÀ NƯỚC VỀ LAO ĐỘNG**
   - Điều 212. Nội dung quản lý nhà nước về lao động
   - Điều 213. Thẩm quyền quản lý nhà nước về lao động
-- **Chương XVI. THANH TRA LAO ĐỘNG,**
+- **Chương XVI. THANH TRA LAO ĐỘNG, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG**
   - Điều 214. Nội dung thanh tra lao động
   - Điều 215. Thanh tra chuyên ngành về lao động
   - Điều 216. Quyền của thanh tra lao động
@@ -1245,9 +1245,7 @@ e) Trách nhiệm của người lao động.
 
 3. Chi phí đào tạo bao gồm các khoản chi có chứng từ hợp lệ về chi phí trả cho người dạy, tài liệu học tập, trường, lớp, máy, thiết bị, vật liệu thực hành, các chi phí khác hỗ trợ cho người học và tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người học trong thời gian đi học. Trường hợp người lao động được gửi đi đào tạo ở nước ngoài thì chi phí đào tạo còn bao gồm chi phí đi lại, chi phí sinh hoạt trong thời gian đào tạo.
 
-### Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ,
-
-THỎA ƯỚC LAO ĐỘNG TẬP THỂ
+### Chương V. ĐỐI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THỂ, THỎA ƯỚC LAO ĐỘNG TẬP THỂ
 
 #### Mục 1. ĐỐI THOẠI TẠI NƠI LÀM VIỆC
 
@@ -1909,9 +1907,7 @@ c) Cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; cha đẻ, mẹ đẻ, cha nuô
 
 3. Ngoài quy định tại khoản 1 và khoản 2 Điều này, người lao động có thể thỏa thuận với người sử dụng lao động để nghỉ không hưởng lương.
 
-#### Mục 3. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI
-
-ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT
+#### Mục 3. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI ĐỐI VỚI NGƯỜI LÀM CÔNG VIỆC CÓ TÍNH CHẤT ĐẶC BIỆT
 
 ##### Điều 116. Thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt
 
@@ -2151,9 +2147,7 @@ _125/VBHN-VPQH · Chương IX_
 
 2. Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.
 
-### Chương X. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG NỮ
-
-VÀ BẢO ĐẢM BÌNH ĐẲNG GIỚI
+### Chương X. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG NỮ VÀ BẢO ĐẢM BÌNH ĐẲNG GIỚI
 
 ##### Điều 135. Chính sách của Nhà nước
 
@@ -2247,9 +2241,7 @@ _125/VBHN-VPQH · Chương X_
 
 2. Người sử dụng lao động phải cung cấp đầy đủ thông tin về tính chất nguy hiểm, nguy cơ, yêu cầu của công việc để người lao động lựa chọn và phải bảo đảm điều kiện an toàn, vệ sinh lao động cho người lao động theo quy định khi sử dụng họ làm công việc thuộc danh mục quy định tại khoản 1 Điều này.
 
-### Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG
-
-CHƯA THÀNH NIÊN VÀ MỘT SỐ LAO ĐỘNG KHÁC
+### Chương XI. NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG CHƯA THÀNH NIÊN VÀ MỘT SỐ LAO ĐỘNG KHÁC
 
 #### Mục 1. LAO ĐỘNG CHƯA THÀNH NIÊN
 
@@ -2365,11 +2357,7 @@ _125/VBHN-VPQH · Chương XI > Mục 2_
 
 4. Người sử dụng lao động có trách nhiệm quan tâm chăm sóc sức khỏe của người lao động cao tuổi tại nơi làm việc.
 
-#### Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI,
-
-LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM,
-
-LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM
+#### Mục 3. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI, LAO ĐỘNG CHO CÁC TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI TẠI VIỆT NAM, LAO ĐỘNG LÀ NGƯỜI NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM
 
 ##### Điều 150. Người lao động Việt Nam đi làm việc ở nước ngoài, lao động cho các tổ chức, cá nhân nước ngoài tại Việt Nam
 
@@ -2747,9 +2735,7 @@ _125/VBHN-VPQH · Chương XIII_
 
 ### Chương XIV. GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
 
-#### Mục 1. NHỮNG QUY ĐỊNH CHUNG
-
-VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
+#### Mục 1. NHỮNG QUY ĐỊNH CHUNG VỀ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
 
 ##### Điều 179. Tranh chấp lao động
 
@@ -2873,9 +2859,7 @@ _125/VBHN-VPQH · Chương XIV > Mục 1_
 
 Khi tranh chấp lao động đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia.
 
-#### Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT
-
-TRANH CHẤP LAO ĐỘNG CÁ NHÂN
+#### Mục 2. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG CÁ NHÂN
 
 ##### Điều 187. Thẩm quyền giải quyết tranh chấp lao động cá nhân
 
@@ -2955,9 +2939,7 @@ _125/VBHN-VPQH · Chương XIV > Mục 2_
 
 4. Trường hợp người yêu cầu chứng minh được vì sự kiện bất khả kháng, trở ngại khách quan hoặc lý do khác theo quy định của pháp luật mà không thể yêu cầu đúng thời hạn quy định tại Điều này thì thời gian có sự kiện bất khả kháng, trở ngại khách quan hoặc lý do đó không tính vào thời hiệu yêu cầu giải quyết tranh chấp lao động cá nhân.
 
-#### Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT
-
-TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ QUYỀN
+#### Mục 3. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ QUYỀN
 
 ##### Điều 191. Thẩm quyền giải quyết tranh chấp lao động tập thể về quyền
 
@@ -3015,9 +2997,7 @@ _125/VBHN-VPQH · Chương XIV > Mục 3_
 
 3. Thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động tập thể về quyền là 01 năm kể từ ngày phát hiện ra hành vi mà bên tranh chấp cho rằng quyền hợp pháp của mình bị vi phạm.
 
-#### Mục 4. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT
-
-TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ LỢI ÍCH
+#### Mục 4. THẨM QUYỀN VÀ TRÌNH TỰ GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ LỢI ÍCH
 
 ##### Điều 195. Thẩm quyền giải quyết tranh chấp lao động tập thể về lợi ích
 
@@ -3261,9 +3241,7 @@ _125/VBHN-VPQH · Chương XV_
 
 4. Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về lao động trong phạm vi địa phương mình.
 
-### Chương XVI. THANH TRA LAO ĐỘNG,
-
-XỬ LÝ VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG
+### Chương XVI. THANH TRA LAO ĐỘNG, XỬ LÝ VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG
 
 ##### Điều 214. Nội dung thanh tra lao động
 

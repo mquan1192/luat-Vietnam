@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:56.639763852+00:00
 - Đăng trên: [Công báo số 355 + 356 ngày 07/02/2018](https://congbao.chinhphu.vn/cong-bao/355-356-25816.htm)
 - Bản gốc `2018_355 + 356_13-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_355 + 356_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/25822/2018_355---356_13-VBHN-VPQH.doc`, sha256 `668e46a1be0013274085b4c557fbc39790bf73c845bdeac6705ea1cce0cc062d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -44,15 +44,15 @@ fetched_at: 2026-12-13T06:03:56.639763852+00:00
   - Điều 8. Trách nhiệm của cán bộ, công chức, viên chức
   - Điều 9. Phát hiện lãng phí và trách nhiệm xử lý thông tin phát hiện lãng phí
   - Điều 10. Kiểm tra, thanh tra, kiểm soát chi, kiểm toán nhà nước
-- **Chương II. QUY ĐỊNH VỀ THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ**
-- **Mục 1. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG VIỆC**
+- **Chương II. QUY ĐỊNH VỀ THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MỘT SỐ LĨNH VỰC**
+- **Mục 1. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG VIỆC BAN HÀNH, THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ**
   - Điều 11. Hệ thống định mức, tiêu chuẩn, chế độ
   - Điều 12. Nguyên tắc ban hành định mức, tiêu chuẩn, chế độ
   - Điều 13. Trách nhiệm ban hành định mức, tiêu chuẩn, chế độ
   - Điều 14. Trách nhiệm thực hiện định mức, tiêu chuẩn, chế độ
   - Điều 15. Trách nhiệm kiểm tra việc thực hiện định mức, tiêu chuẩn, chế độ
   - Điều 16. Hành vi vi phạm trong ban hành, thực hiện và kiểm tra định mức, tiêu chuẩn, chế độ
-- **Mục 2. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG**
+- **Mục 2. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ TOÁN, QUYẾT TOÁN, QUẢN LÝ, SỬ DỤNG KINH PHÍ NGÂN SÁCH NHÀ NƯỚC**
   - Điều 17. Lập, thẩm định, phê duyệt, phân bổ dự toán, quyết toán ngân sách nhà nước
   - Điều 18. Quản lý kinh phí ngân sách nhà nước
   - Điều 19. Sử dụng kinh phí ngân sách nhà nước
@@ -64,13 +64,13 @@ fetched_at: 2026-12-13T06:03:56.639763852+00:00
   - Điều 25. Thực hành tiết kiệm, chống lãng phí trong một số trường hợp sử dụng ngân sách nhà nước
   - Điều 26. Giao tự chủ, tự chịu trách nhiệm về tài chính cho các cơ quan, tổ chức
   - Điều 27. Hành vi gây lãng phí trong lập, thẩm định, phê duyệt, phân bổ, giao dự toán, quyết toán, quản lý, sử dụng kinh phí ngân sách nhà nước
-- **Mục 3. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MUA SẮM,**
+- **Mục 3. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MUA SẮM, SỬ DỤNG PHƯƠNG TIỆN ĐI LẠI VÀ PHƯƠNG TIỆN, THIẾT BỊ LÀM VIỆC CỦA CƠ QUAN, TỔ CHỨC TRONG KHU VỰC NHÀ NƯỚC**
   - Điều 28. Mua sắm, trang bị, sửa chữa phương tiện đi lại
   - Điều 29. Quản lý, sử dụng phương tiện đi lại
   - Điều 30. Mua sắm, trang bị, quản lý, sử dụng phương tiện, thiết bị làm việc
   - Điều 31. Mua sắm, trang bị, quản lý, sử dụng phương tiện thông tin, liên lạc
   - Điều 32. Hành vi gây lãng phí trong mua sắm, trang bị, quản lý, sử dụng phương tiện đi lại, phương tiện, thiết bị làm việc và phương tiện thông tin, liên lạc
-- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG**
+- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG**
   - Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
   - Điều 34. Lập, thẩm định, phê duyệt dự án đầu tư
   - Điều 35. Khảo sát, thiết kế xây dựng công trình
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T06:03:56.639763852+00:00
   - Điều 43. Quản lý, sử dụng nhà ở công vụ
   - Điều 44. Quản lý, sử dụng công trình phúc lợi công cộng
   - Điều 45. Hành vi gây lãng phí trong đầu tư xây dựng, quản lý, sử dụng trụ sở làm việc, nhà ở công vụ và công trình phúc lợi công cộng
-- **Mục 5. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ**
+- **Mục 5. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ, KHAI THÁC, SỬ DỤNG TÀI NGUYÊN**
   - Điều 46. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong quản lý, khai thác, sử dụng tài nguyên
   - Điều 47. Quản lý, sử dụng đất
   - Điều 48. Quản lý, khai thác, sử dụng tài nguyên nước
@@ -93,23 +93,23 @@ fetched_at: 2026-12-13T06:03:56.639763852+00:00
   - Điều 51. Quản lý, khai thác, sử dụng tài nguyên khác
   - Điều 52. Sử dụng tài nguyên tái chế và các nguồn năng lượng tái tạo
   - Điều 53. Hành vi gây lãng phí trong quản lý, khai thác, sử dụng tài nguyên
-- **Mục 6. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG**
+- **Mục 6. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG TỔ CHỨC BỘ MÁY, QUẢN LÝ, SỬ DỤNG LAO ĐỘNG VÀ THỜI GIAN LAO ĐỘNG TRONG KHU VỰC NHÀ NƯỚC**
   - Điều 54. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong quản lý, sử dụng lao động và thời gian lao động
   - Điều 55. Quản lý, sử dụng lao động và thời gian lao động trong cơ quan nhà nước
   - Điều 56. Quản lý, sử dụng lao động và thời gian lao động trong đơn vị sự nghiệp công lập
   - Điều 57. Quản lý, sử dụng lao động và thời gian lao động trong các cơ quan, tổ chức khác
   - Điều 58. Hành vi gây lãng phí trong quản lý, sử dụng lao động, thời gian lao động trong khu vực nhà nước
-- **Mục 7. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ,**
+- **Mục 7. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ, SỬ DỤNG VỐN VÀ TÀI SẢN NHÀ NƯỚC TẠI DOANH NGHIỆP**
   - Điều 59. Quản lý, sử dụng vốn nhà nước tại doanh nghiệp
   - Điều 60. Quản lý, sử dụng đất và tài sản nhà nước tại doanh nghiệp
   - Điều 61. Thực hành tiết kiệm, chống lãng phí tại doanh nghiệp nhà nước
   - Điều 62. Hành vi gây lãng phí trong quản lý, sử dụng vốn nhà nước tại doanh nghiệp
-- **Mục 8. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ**
+- **Mục 8. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH VÀ TIÊU DÙNG CỦA NHÂN DÂN**
   - Điều 63. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong hoạt động sản xuất, kinh doanh và tiêu dùng của Nhân dân
   - Điều 64. Thực hành tiết kiệm, chống lãng phí trong đầu tư xây dựng, sản xuất, kinh doanh và tiêu dùng của Nhân dân
   - Điều 65. Thực hành tiết kiệm, chống lãng phí trong tổ chức lễ hội và các hoạt động khác có sử dụng nguồn lực đóng góp của cộng đồng
   - Điều 66. Tổ chức thực hiện quy định về thực hành tiết kiệm, chống lãng phí trong hoạt động sản xuất, kinh doanh và tiêu dùng của Nhân dân
-- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ**
   - Điều 67. Trách nhiệm của Chính phủ
   - Điều 68. Trách nhiệm của Bộ Tài chính
   - Điều 69. Trách nhiệm của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
@@ -327,13 +327,9 @@ _13/VBHN-VPQH · Chương I_
 
 5. Cơ quan nhà nước có thẩm quyền khi thực hiện kiểm tra, thanh tra, kiểm soát chi và kiểm toán có trách nhiệm phát hiện, ngăn chặn và kịp thời xử lý theo thẩm quyền hoặc kiến nghị cấp có thẩm quyền xử lý các vi phạm về thực hành tiết kiệm, chống lãng phí; xác định rõ nguyên nhân và kiến nghị biện pháp khắc phục.
 
-### Chương II. QUY ĐỊNH VỀ THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ
+### Chương II. QUY ĐỊNH VỀ THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MỘT SỐ LĨNH VỰC
 
-TRONG MỘT SỐ LĨNH VỰC
-
-#### Mục 1. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG VIỆC
-
-BAN HÀNH, THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ
+#### Mục 1. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG VIỆC BAN HÀNH, THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ
 
 ##### Điều 11. Hệ thống định mức, tiêu chuẩn, chế độ
 
@@ -427,11 +423,7 @@ c) Không tổ chức kiểm tra thực hiện định mức, tiêu chuẩn, ch�
 
 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, người đứng đầu cơ quan, tổ chức khác theo chức năng, nhiệm vụ của mình không thực hiện hoặc thực hiện không đúng quy định tại các điều 12, 13, 14 và 15 của Luật này hoặc có hành vi vi phạm quy định tại khoản 1 Điều này thì bị xử lý kỷ luật theo quy định của pháp luật.
 
-#### Mục 2. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG
-
-LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ TOÁN, QUYẾT TOÁN,
-
-QUẢN LÝ, SỬ DỤNG KINH PHÍ NGÂN SÁCH NHÀ NƯỚC
+#### Mục 2. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ TOÁN, QUYẾT TOÁN, QUẢN LÝ, SỬ DỤNG KINH PHÍ NGÂN SÁCH NHÀ NƯỚC
 
 ##### Điều 17. Lập, thẩm định, phê duyệt, phân bổ dự toán, quyết toán ngân sách nhà nước
 
@@ -615,11 +607,7 @@ _13/VBHN-VPQH · Chương II > Mục 2_
 
 10. Cấp phép thành lập trường học, cơ sở khám bệnh, chữa bệnh không phù hợp với chiến lược, quy hoạch, kế hoạch phát triển giáo dục, y tế và quy định khác của pháp luật có liên quan.
 
-#### Mục 3. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MUA SẮM,
-
-SỬ DỤNG PHƯƠNG TIỆN ĐI LẠI VÀ PHƯƠNG TIỆN, THIẾT BỊ
-
-LÀM VIỆC CỦA CƠ QUAN, TỔ CHỨC TRONG KHU VỰC NHÀ NƯỚC
+#### Mục 3. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG MUA SẮM, SỬ DỤNG PHƯƠNG TIỆN ĐI LẠI VÀ PHƯƠNG TIỆN, THIẾT BỊ LÀM VIỆC CỦA CƠ QUAN, TỔ CHỨC TRONG KHU VỰC NHÀ NƯỚC
 
 ##### Điều 28. Mua sắm, trang bị, sửa chữa phương tiện đi lại
 
@@ -701,11 +689,7 @@ _13/VBHN-VPQH · Chương II > Mục 3_
 
 6. Không xây dựng biện pháp để thực hiện mục tiêu, chỉ tiêu tiết kiệm và yêu cầu chống lãng phí trong cơ quan, tổ chức.
 
-#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG
-
-ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC,
-
-NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG
+#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG
 
 ##### Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
 
@@ -869,9 +853,7 @@ _13/VBHN-VPQH · Chương II > Mục 4_
 
 10. Không xây dựng các biện pháp và tổ chức thực hiện mục tiêu, chỉ tiêu tiết kiệm và yêu cầu chống lãng phí trong đầu tư xây dựng, quản lý, sử dụng trụ sở làm việc, nhà ở công vụ và công trình phúc lợi công cộng.
 
-#### Mục 5. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ
-
-TRONG QUẢN LÝ, KHAI THÁC, SỬ DỤNG TÀI NGUYÊN
+#### Mục 5. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ, KHAI THÁC, SỬ DỤNG TÀI NGUYÊN
 
 ##### Điều 46. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong quản lý, khai thác, sử dụng tài nguyên
 
@@ -1013,11 +995,7 @@ _13/VBHN-VPQH · Chương II > Mục 5_
 
 6. Cấp phép khai thác, chế biến tài nguyên không đáp ứng được yêu cầu sử dụng tiến bộ khoa học, công nghệ.
 
-#### Mục 6. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG
-
-TỔ CHỨC BỘ MÁY, QUẢN LÝ, SỬ DỤNG LAO ĐỘNG
-
-VÀ THỜI GIAN LAO ĐỘNG TRONG KHU VỰC NHÀ NƯỚC
+#### Mục 6. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG TỔ CHỨC BỘ MÁY, QUẢN LÝ, SỬ DỤNG LAO ĐỘNG VÀ THỜI GIAN LAO ĐỘNG TRONG KHU VỰC NHÀ NƯỚC
 
 ##### Điều 54. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong quản lý, sử dụng lao động và thời gian lao động
 
@@ -1079,9 +1057,7 @@ _13/VBHN-VPQH · Chương II > Mục 6_
 
 7. Giao biên chế cao hơn so với nhu cầu thực tế, không phù hợp với tiến bộ khoa học, trình độ tay nghề của người lao động.
 
-#### Mục 7. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ,
-
-SỬ DỤNG VỐN VÀ TÀI SẢN NHÀ NƯỚC TẠI DOANH NGHIỆP
+#### Mục 7. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG QUẢN LÝ, SỬ DỤNG VỐN VÀ TÀI SẢN NHÀ NƯỚC TẠI DOANH NGHIỆP
 
 ##### Điều 59. Quản lý, sử dụng vốn nhà nước tại doanh nghiệp
 
@@ -1155,11 +1131,7 @@ b) Bồi thường một phần hoặc toàn bộ thiệt hại theo quy định
 
 c) Tùy theo mức độ vi phạm bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-#### Mục 8. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ
-
-TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH
-
-VÀ TIÊU DÙNG CỦA NHÂN DÂN
+#### Mục 8. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH VÀ TIÊU DÙNG CỦA NHÂN DÂN
 
 ##### Điều 63. Nguyên tắc thực hành tiết kiệm, chống lãng phí trong hoạt động sản xuất, kinh doanh và tiêu dùng của Nhân dân
 
@@ -1203,9 +1175,7 @@ _13/VBHN-VPQH · Chương II > Mục 8_
 
 4. Cơ quan thông tin đại chúng kịp thời tuyên truyền, cổ vũ, biểu dương gương người tốt, việc tốt trong việc thực hành tiết kiệm, chống lãng phí, lên án, phê phán hành vi lãng phí.
 
-### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-TRONG THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ
+### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ
 
 ##### Điều 67. Trách nhiệm của Chính phủ
 

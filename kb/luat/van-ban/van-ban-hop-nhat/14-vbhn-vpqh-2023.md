@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:54:17.045303827+00:00
 - Đăng trên: [Công báo số 1221 + 1222 ngày 27/11/2023](https://congbao.chinhphu.vn/cong-bao/1221-1222-40462.htm)
 - Bản gốc `2023_1221 + 1222_14-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1221 + 1222_14-VBHN-VPQH.doc`: lưu tại `raw/congbao/40464/2023_1221---1222_14-VBHN-VPQH.doc`, sha256 `ba86e10e1d06855097ad8b8f8ba6fa31839fe5c2ac43d206baa6a091d68f03e2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -41,8 +41,8 @@ fetched_at: 2026-12-13T05:54:17.045303827+00:00
   - Điều 5. Các hình thức người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 6. Quyền, nghĩa vụ của người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 7. Các hành vi bị nghiêm cấm trong lĩnh vực người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
-- **Chương II. DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC,**
-- **Mục 1. DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ**
+- **Chương II. DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI**
+- **Mục 1. DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG**
   - Điều 8. Hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 9. Nội dung hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 10. Điều kiện cấp Giấy phép hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
@@ -65,39 +65,39 @@ fetched_at: 2026-12-13T05:54:17.045303827+00:00
   - Điều 27. Trách nhiệm của doanh nghiệp dịch vụ trong trường hợp nộp lại Giấy phép hoặc bị thu hồi Giấy phép
   - Điều 28. Trách nhiệm của doanh nghiệp dịch vụ trong trường hợp giải thể
   - Điều 29. Trách nhiệm của doanh nghiệp dịch vụ trong trường hợp phá sản
-- **Mục 2. DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU**
+- **Mục 2. DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU CÔNG TRÌNH, DỰ ÁN Ở NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI**
   - Điều 30. Điều kiện của doanh nghiệp Việt Nam trúng thầu, nhận thầu công trình, dự án ở nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
   - Điều 31. Báo cáo đưa người lao động Việt Nam đi làm việc ở nước ngoài của doanh nghiệp trúng thầu, nhận thầu công trình, dự án ở nước ngoài
   - Điều 32. Quyền, nghĩa vụ của doanh nghiệp trúng thầu, nhận thầu công trình, dự án ở nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
-- **Mục 3. TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA**
+- **Mục 3. TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI**
   - Điều 33. Điều kiện của tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
   - Điều 34. Báo cáo đưa người lao động Việt Nam đi làm việc ở nước ngoài của tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài
   - Điều 35. Quyền, nghĩa vụ của tổ chức, cá nhân đầu tư ra nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
-- **Mục 4. DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM**
+- **Mục 4. DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI ĐÀO TẠO, NÂNG CAO TRÌNH ĐỘ, KỸ NĂNG NGHỀ Ở NƯỚC NGOÀI**
   - Điều 36. Điều kiện của doanh nghiệp Việt Nam đưa người lao động Việt Nam đi đào tạo, nâng cao trình độ, kỹ năng nghề ở nước ngoài
   - Điều 37. Hợp đồng nhận lao động thực tập
   - Điều 38. Hợp đồng đào tạo nghề ở nước ngoài
   - Điều 39. Đăng ký hợp đồng nhận lao động thực tập
   - Điều 40. Hồ sơ đăng ký hợp đồng nhận lao động thực tập
   - Điều 41. Quyền, nghĩa vụ của doanh nghiệp Việt Nam đưa người lao động Việt Nam đi đào tạo, nâng cao trình độ, kỹ năng nghề ở nước ngoài
-- **Mục 5. ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM**
+- **Mục 5. ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG**
   - Điều 42. Điều kiện của đơn vị sự nghiệp đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 43. Quyền, nghĩa vụ của đơn vị sự nghiệp đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
-- **Chương III. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC**
-- **Mục 1. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI**
+- **Chương III. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG**
+- **Mục 1. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG VỚI DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI**
   - Điều 44. Điều kiện của người lao động do doanh nghiệp, đơn vị sự nghiệp, tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài đưa đi làm việc ở nước ngoài
   - Điều 45. Hồ sơ của người lao động đi làm việc ở nước ngoài
   - Điều 46. Quyền, nghĩa vụ của người lao động do doanh nghiệp dịch vụ đưa đi làm việc ở nước ngoài
   - Điều 47. Quyền, nghĩa vụ của người lao động do doanh nghiệp Việt Nam trúng thầu, nhận thầu công trình, dự án ở nước ngoài hoặc tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài đưa đi làm việc ở nước ngoài
   - Điều 48. Quyền, nghĩa vụ của người lao động đi đào tạo, nâng cao trình độ, kỹ năng nghề ở nước ngoài
   - Điều 49. Quyền, nghĩa vụ của người lao động do đơn vị sự nghiệp đưa đi làm việc ở nước ngoài
-- **Mục 2. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI**
+- **Mục 2. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG LAO ĐỘNG TRỰC TIẾP GIAO KẾT**
   - Điều 50. Điều kiện của người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng lao động trực tiếp giao kết
   - Điều 51. Quyền, nghĩa vụ của người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng lao động trực tiếp giao kết
   - Điều 52. Hợp đồng lao động trực tiếp giao kết
   - Điều 53. Đăng ký hợp đồng lao động
   - Điều 54. Giao kết hợp đồng lao động sau khi xuất cảnh
-- **Mục 3. BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM**
+- **Mục 3. BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG**
   - Điều 55. Điều kiện của bên bảo lãnh
   - Điều 56. Trường hợp, phạm vi bảo lãnh
   - Điều 57. Thời hạn thực hiện nghĩa vụ bảo lãnh
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:54:17.045303827+00:00
 - **Mục 4. HỖ TRỢ NGƯỜI LAO ĐỘNG SAU KHI VỀ NƯỚC**
   - Điều 60. Hỗ trợ tạo việc làm và khởi nghiệp
   - Điều 61. Hỗ trợ hòa nhập xã hội
-- **Chương IV. BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ,**
+- **Chương IV. BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ, GIÁO DỤC ĐỊNH HƯỚNG CHO NGƯỜI LAO ĐỘNG**
   - Điều 62. Mục đích bồi dưỡng kỹ năng nghề, ngoại ngữ, giáo dục định hướng
   - Điều 63. Bồi dưỡng kỹ năng nghề, ngoại ngữ
   - Điều 64. Hỗ trợ đối với cơ sở giáo dục nghề nghiệp
@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:54:17.045303827+00:00
   - Điều 66. Quỹ Hỗ trợ việc làm ngoài nước
   - Điều 67. Nhiệm vụ của Quỹ Hỗ trợ việc làm ngoài nước
   - Điều 68. Nguồn hình thành Quỹ Hỗ trợ việc làm ngoài nước
-- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM**
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG**
   - Điều 69. Nội dung quản lý nhà nước về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 70. Trách nhiệm quản lý nhà nước về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
   - Điều 71. Trách nhiệm của cơ quan đại diện Việt Nam ở nước ngoài
@@ -327,17 +327,9 @@ d) Khu vực đang có dịch bệnh đặc biệt nguy hiểm.
 
 17. Sử dụng Quỹ Hỗ trợ việc làm ngoài nước không đúng quy định của pháp luật.
 
-### Chương II. DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC,
+### Chương II. DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
 
-CÁ NHÂN VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM
-
-ĐI LÀM VIỆC Ở NƯỚC NGOÀI
-
-#### Mục 1. DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ
-
-ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC
-
-Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
+#### Mục 1. DOANH NGHIỆP VIỆT NAM HOẠT ĐỘNG DỊCH VỤ ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
 
 ##### Điều 8. Hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
 
@@ -763,11 +755,7 @@ b) Trường hợp doanh nghiệp dịch vụ không thỏa thuận được vi�
 
 Trong thời hạn 05 ngày làm việc kể từ ngày nhận bàn giao, Bộ Lao động - Thương binh và Xã hội thông báo cho bên nước ngoài tiếp nhận lao động và người lao động theo hồ sơ đã tiếp nhận.
 
-#### Mục 2. DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU
-
-CÔNG TRÌNH, DỰ ÁN Ở NƯỚC NGOÀI ĐƯA
-
-NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
+#### Mục 2. DOANH NGHIỆP VIỆT NAM TRÚNG THẦU, NHẬN THẦU CÔNG TRÌNH, DỰ ÁN Ở NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
 
 ##### Điều 30. Điều kiện của doanh nghiệp Việt Nam trúng thầu, nhận thầu công trình, dự án ở nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
 
@@ -817,9 +805,7 @@ _14/VBHN-VPQH · Chương II > Mục 2_
 
 9. Thực hiện yêu cầu của cơ quan có thẩm quyền và phối hợp với cơ quan, tổ chức có liên quan của nước mà người lao động đến làm việc để giải quyết tranh chấp liên quan đến người lao động làm việc ở nước ngoài; giải quyết vấn đề phát sinh trong trường hợp người lao động chết, bị tai nạn hoặc bị xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản hoặc trong trường hợp thiên tai, dịch bệnh, chiến tranh, bất ổn chính trị, suy thoái kinh tế, tình trạng khẩn cấp hoặc vì lý do bất khả kháng khác.
 
-#### Mục 3. TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA
-
-NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
+#### Mục 3. TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
 
 ##### Điều 33. Điều kiện của tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài
 
@@ -871,11 +857,7 @@ Trường hợp tuyển dụng lao động mới thì phải ký kết hợp đ�
 
 9. Thực hiện yêu cầu của cơ quan có thẩm quyền và phối hợp với cơ quan, tổ chức có liên quan của nước mà người lao động đến làm việc để giải quyết tranh chấp liên quan đến người lao động làm việc ở nước ngoài; giải quyết vấn đề phát sinh trong trường hợp người lao động chết, bị tai nạn hoặc bị xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản hoặc trong trường hợp thiên tai, dịch bệnh, chiến tranh, bất ổn chính trị, suy thoái kinh tế, tình trạng khẩn cấp hoặc vì lý do bất khả kháng khác.
 
-#### Mục 4. DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM
-
-ĐI ĐÀO TẠO, NÂNG CAO TRÌNH ĐỘ, KỸ NĂNG NGHỀ
-
-Ở NƯỚC NGOÀI
+#### Mục 4. DOANH NGHIỆP VIỆT NAM ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI ĐÀO TẠO, NÂNG CAO TRÌNH ĐỘ, KỸ NĂNG NGHỀ Ở NƯỚC NGOÀI
 
 ##### Điều 36. Điều kiện của doanh nghiệp Việt Nam đưa người lao động Việt Nam đi đào tạo, nâng cao trình độ, kỹ năng nghề ở nước ngoài
 
@@ -1001,9 +983,7 @@ l) Báo cáo về tình hình thực hiện đưa người lao động đi đào
 
 m) Thực hiện yêu cầu của cơ quan có thẩm quyền và phối hợp với cơ quan, tổ chức có liên quan của nước mà người lao động đến đào tạo, nâng cao trình độ, kỹ năng nghề giải quyết tranh chấp liên quan đến người lao động; giải quyết vấn đề phát sinh trong trường hợp người lao động chết, bị tai nạn hoặc bị xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản hoặc trong trường hợp thiên tai, dịch bệnh, chiến tranh, bất ổn chính trị, suy thoái kinh tế, tình trạng khẩn cấp hoặc vì lý do bất khả kháng khác.
 
-#### Mục 5. ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM
-
-ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
+#### Mục 5. ĐƠN VỊ SỰ NGHIỆP ĐƯA NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
 
 ##### Điều 42. Điều kiện của đơn vị sự nghiệp đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
 
@@ -1055,15 +1035,9 @@ h) Thực hiện yêu cầu của cơ quan có thẩm quyền và phối hợp v
 
 i) Bồi thường cho người lao động theo hợp đồng và quy định của pháp luật về những thiệt hại do đơn vị sự nghiệp gây ra.
 
-### Chương III. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC
+### Chương III. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
 
-Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
-
-#### Mục 1. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
-
-THEO HỢP ĐỒNG VỚI DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP,
-
-TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI
+#### Mục 1. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG VỚI DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP, TỔ CHỨC, CÁ NHÂN VIỆT NAM ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 44. Điều kiện của người lao động do doanh nghiệp, đơn vị sự nghiệp, tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài đưa đi làm việc ở nước ngoài
 
@@ -1153,9 +1127,7 @@ _14/VBHN-VPQH · Chương III > Mục 1_
 
 5. Thanh lý hợp đồng đưa người lao động Việt Nam đi làm việc ở nước ngoài với đơn vị sự nghiệp trong thời hạn 180 ngày kể từ ngày chấm dứt hợp đồng lao động.
 
-#### Mục 2. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI
-
-THEO HỢP ĐỒNG LAO ĐỘNG TRỰC TIẾP GIAO KẾT
+#### Mục 2. NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG LAO ĐỘNG TRỰC TIẾP GIAO KẾT
 
 ##### Điều 50. Điều kiện của người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng lao động trực tiếp giao kết
 
@@ -1247,9 +1219,7 @@ _14/VBHN-VPQH · Chương III > Mục 2_
 
 2. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 3. BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM
-
-ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
+#### Mục 3. BẢO LÃNH CHO NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
 
 ##### Điều 55. Điều kiện của bên bảo lãnh
 
@@ -1321,9 +1291,7 @@ _14/VBHN-VPQH · Chương III > Mục 4_
 
 Khuyến khích tổ chức, cá nhân tham gia thực hiện hỗ trợ người lao động sau khi về nước tiếp cận dịch vụ tư vấn tâm lý xã hội tự nguyện nhằm hòa nhập xã hội.
 
-### Chương IV. BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ,
-
-GIÁO DỤC ĐỊNH HƯỚNG CHO NGƯỜI LAO ĐỘNG
+### Chương IV. BỒI DƯỠNG KỸ NĂNG NGHỀ, NGOẠI NGỮ, GIÁO DỤC ĐỊNH HƯỚNG CHO NGƯỜI LAO ĐỘNG
 
 ##### Điều 62. Mục đích bồi dưỡng kỹ năng nghề, ngoại ngữ, giáo dục định hướng
 
@@ -1427,9 +1395,7 @@ _14/VBHN-VPQH · Chương V_
 
 3. Các nguồn thu hợp pháp khác.
 
-### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM
-
-ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
+### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ NGƯỜI LAO ĐỘNG VIỆT NAM ĐI LÀM VIỆC Ở NƯỚC NGOÀI THEO HỢP ĐỒNG
 
 ##### Điều 69. Nội dung quản lý nhà nước về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
 

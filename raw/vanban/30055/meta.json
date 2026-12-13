@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30055",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30055&classid=1",
+  "fetched_at": "2026-12-13T08:59:06.391607623Z",
+  "page_sha256": "27d43a119a045e591940123825f2ad261ce6810ccd53a8c6d8ea57990f01bc90",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "48/2005/QH11",
+    "Trích yếu": "Luật Thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "31094_l48qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31094_l48qh.doc",
+      "path": "raw/vanban/30055/31094_l48qh.doc",
+      "sha256": "b8a2796576515a2dfe56527336cac6ec37170084d481a9c4df77affde8ca4709",
+      "bytes": 207360,
+      "content_type": "application/msword"
+    }
+  ]
+}

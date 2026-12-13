@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
 - Đăng trên: [Công báo số 841 + 842 ngày 06/08/2018](https://congbao.chinhphu.vn/cong-bao/841-842-27031.htm)
 - Bản gốc `2018_841 + 842_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_841 + 842_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/27034/2018_841---842_15-VBHN-VPQH.doc`, sha256 `e44c4ec0984d5e26573faec07f0bf82316375f1721e28dfe7cc87d1d4017e5f3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -74,7 +74,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 36. Nội dung Báo cáo đề xuất chủ trương đầu tư dự án nhóm B, nhóm C
   - Điều 37. Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư chương trình, dự án
   - Điều 38. Phân cấp thẩm định nguồn vốn và khả năng cân đối vốn chương trình, dự án
-- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ**
+- **Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 39. Thẩm quyền quyết định đầu tư chương trình, dự án
   - Điều 40. Căn cứ lập, thẩm định, quyết định chương trình, dự án
   - Điều 41. Trình tự lập, thẩm định, quyết định chương trình mục tiêu quốc gia
@@ -85,7 +85,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 46. Điều chỉnh chương trình, dự án
   - Điều 47. Nội dung Báo cáo nghiên cứu khả thi chương trình, dự án
   - Điều 48. Hồ sơ, nội dung, thời gian thẩm định chương trình, dự án
-- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ**
+- **Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 49. Phân loại kế hoạch đầu tư công
   - Điều 50. Căn cứ lập kế hoạch đầu tư công trung hạn và hàng năm
@@ -98,7 +98,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 57. Vốn chuẩn bị đầu tư, vốn lập quy hoạch và vốn thực hiện dự án trong kế hoạch đầu tư công trung hạn và hàng năm
   - Điều 58. Trình tự lập, thẩm định kế hoạch đầu tư công trung hạn
   - Điều 59. Trình tự lập, thẩm định kế hoạch đầu tư công hàng năm
-- **Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ**
+- **Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ VỐN NGÂN SÁCH NHÀ NƯỚC, VỐN CÔNG TRÁI QUỐC GIA, VỐN TRÁI PHIẾU CHÍNH PHỦ, VỐN TRÁI PHIẾU CHÍNH QUYỀN ĐỊA PHƯƠNG, VỐN TỪ NGUỒN THU ĐỂ LẠI CHO ĐẦU TƯ NHƯNG CHƯA ĐƯA VÀO CÂN ĐỐI NGÂN SÁCH NHÀ NƯỚC VÀ CÁC KHOẢN VỐN VAY CỦA NGÂN SÁCH ĐỊA PHƯƠNG ĐỂ ĐẦU TƯ**
   - Điều 60. Nguyên tắc lựa chọn danh mục dự án và dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư trung hạn và hàng năm vốn ngân sách nhà nước
   - Điều 61. Nguyên tắc lựa chọn danh mục dự án và dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư trung hạn và hàng năm vốn cân đối ngân sách địa phương
   - Điều 62. Nguyên tắc lựa chọn danh mục dự án và dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư trung hạn và hàng năm vốn từ nguồn thu để lại cho đầu tư nhưng chưa đưa vào cân đối ngân sách địa phương
@@ -112,7 +112,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 69. Lập, thẩm định, phê duyệt và giao kế hoạch đầu tư vốn tín dụng đầu tư phát triển của Nhà nước
   - Điều 70. Nguyên tắc lập kế hoạch đầu tư trung hạn và hàng năm vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài
   - Điều 71. Lập, thẩm định, phê duyệt kế hoạch đầu tư vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài
-- **Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ,**
+- **Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH ĐẦU TƯ CÔNG**
 - **Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 72. Tổ chức điều hành kế hoạch đầu tư công
   - Điều 73. Chấp hành kế hoạch đầu tư công
@@ -129,7 +129,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 83. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
   - Điều 84. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án
   - Điều 85. Thanh tra đầu tư công
-- **Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN,**
+- **Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG**
   - Điều 86. Nhiệm vụ, quyền hạn của Quốc hội
   - Điều 87. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 88. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
@@ -1043,9 +1043,7 @@ b) Trước khi gửi Ủy ban nhân dân cấp tỉnh tổ chức thẩm địn
 
 c) Dự án sử dụng vốn tín dụng đầu tư phát triển của Nhà nước.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ
-
-CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 39. Thẩm quyền quyết định đầu tư chương trình, dự án
 
@@ -1283,9 +1281,7 @@ c) Các tài liệu khác có liên quan.
 
 2. Nội dung, thời gian thẩm định chương trình, dự án theo quy định của Chính phủ.
 
-### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ
-
-GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+### Chương III. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -1549,11 +1545,7 @@ b) Vốn từ nguồn thu để lại cho đầu tư nhưng chưa đưa vào câ
 
 11. Trình tự lập, thẩm định kế hoạch đầu tư công hàng năm do cấp huyện, cấp xã quản lý thực hiện theo quy định của Chính phủ.
 
-#### Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ
-
-VỐN NGÂN SÁCH NHÀ NƯỚC, VỐN CÔNG TRÁI QUỐC GIA,
-
-VỐN TRÁI PHIẾU CHÍNH PHỦ, VỐN TRÁI PHIẾU CHÍNH QUYỀN ĐỊA PHƯƠNG, VỐN TỪ NGUỒN THU ĐỂ LẠI CHO ĐẦU TƯ NHƯNG CHƯA ĐƯA VÀO CÂN ĐỐI NGÂN SÁCH NHÀ NƯỚC VÀ CÁC KHOẢN VỐN VAY CỦA NGÂN SÁCH ĐỊA PHƯƠNG ĐỂ ĐẦU TƯ
+#### Mục 2. LẬP, THẨM ĐỊNH, PHÊ DUYỆT VÀ GIAO KẾ HOẠCH ĐẦU TƯ VỐN NGÂN SÁCH NHÀ NƯỚC, VỐN CÔNG TRÁI QUỐC GIA, VỐN TRÁI PHIẾU CHÍNH PHỦ, VỐN TRÁI PHIẾU CHÍNH QUYỀN ĐỊA PHƯƠNG, VỐN TỪ NGUỒN THU ĐỂ LẠI CHO ĐẦU TƯ NHƯNG CHƯA ĐƯA VÀO CÂN ĐỐI NGÂN SÁCH NHÀ NƯỚC VÀ CÁC KHOẢN VỐN VAY CỦA NGÂN SÁCH ĐỊA PHƯƠNG ĐỂ ĐẦU TƯ
 
 ##### Điều 60. Nguyên tắc lựa chọn danh mục dự án và dự kiến mức vốn bố trí cho từng dự án trong kế hoạch đầu tư trung hạn và hàng năm vốn ngân sách nhà nước
 
@@ -1755,9 +1747,7 @@ a) Trình, phê duyệt và giao kế hoạch đầu tư vốn ODA và vốn vay
 
 b) Trình, phê duyệt và giao kế hoạch đầu tư vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài áp dụng cơ chế tài chính trong nước theo hình thức cho vay lại thực hiện theo quy định tại Điều 69 của Luật này.
 
-### Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ,
-
-THANH TRA KẾ HOẠCH ĐẦU TƯ CÔNG
+### Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH ĐẦU TƯ CÔNG
 
 #### Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
 
@@ -2057,9 +2047,7 @@ _15/VBHN-VPQH · Chương IV > Mục 2_
 
 3. Kết luận thanh tra về hoạt động đầu tư công được công khai theo quy định của pháp luật. Trường hợp phát hiện hành vi vi phạm pháp luật về đầu tư công, cơ quan thanh tra xử lý theo thẩm quyền hoặc chuyển hồ sơ tới cơ quan nhà nước có thẩm quyền để xử lý.
 
-### Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN,
-
-TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
+### Chương V. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
 
 ##### Điều 86. Nhiệm vụ, quyền hạn của Quốc hội
 

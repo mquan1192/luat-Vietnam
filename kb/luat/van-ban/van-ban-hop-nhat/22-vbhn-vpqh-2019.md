@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
 - Đăng trên: [Công báo số 341 + 342 ngày 03/04/2020](https://congbao.chinhphu.vn/cong-bao/341-342-31020.htm)
 - Bản gốc `2020_341 + 342_22-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_341 + 342_22-VBHN-VPQH.doc`: lưu tại `raw/congbao/31021/2020_341---342_22-VBHN-VPQH.doc`, sha256 `9373a581b88ed44f18e6ea7e6b083ff040f6964874c7580e0c231476c7e12f95`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 14. Ủy quyền cho cơ quan hành chính nhà nước ở địa phương
   - Điều 15. Quan hệ công tác giữa chính quyền địa phương với Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội ở địa phương
 - **Chương II. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở NÔNG THÔN**
-- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH**
   - Điều 16. Chính quyền địa phương ở tỉnh
   - Điều 17. Nhiệm vụ, quyền hạn của chính quyền địa phương ở tỉnh
   - Điều 18. Cơ cấu tổ chức của Hội đồng nhân dân tỉnh
@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 20. Cơ cấu tổ chức của Ủy ban nhân dân tỉnh
   - Điều 21. Nhiệm vụ, quyền hạn của Ủy ban nhân dân tỉnh
   - Điều 22. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân tỉnh
-- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN**
   - Điều 23. Chính quyền địa phương ở huyện
   - Điều 24. Nhiệm vụ, quyền hạn của chính quyền địa phương ở huyện
   - Điều 25. Cơ cấu tổ chức của Hội đồng nhân dân huyện
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 27. Cơ cấu tổ chức của Ủy ban nhân dân huyện
   - Điều 28. Nhiệm vụ, quyền hạn của Ủy ban nhân dân huyện
   - Điều 29. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân huyện
-- **Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ**
   - Điều 30. Chính quyền địa phương ở xã
   - Điều 31. Nhiệm vụ, quyền hạn của chính quyền địa phương ở xã
   - Điều 32. Cơ cấu tổ chức của Hội đồng nhân dân xã
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 35. Nhiệm vụ, quyền hạn của Ủy ban nhân dân xã
   - Điều 36. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân xã
 - **Chương III. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐÔ THỊ**
-- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG**
   - Điều 37. Chính quyền địa phương ở thành phố trực thuộc Trung ương
   - Điều 38. Nhiệm vụ, quyền hạn của chính quyền địa phương ở thành phố trực thuộc Trung ương
   - Điều 39. Cơ cấu tổ chức của Hội đồng nhân dân thành phố trực thuộc Trung ương
@@ -83,7 +83,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 41. Cơ cấu tổ chức của Ủy ban nhân dân thành phố trực thuộc Trung ương
   - Điều 42. Nhiệm vụ, quyền hạn của Ủy ban nhân dân thành phố trực thuộc Trung ương
   - Điều 43. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân thành phố trực thuộc Trung ương
-- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN**
   - Điều 44. Chính quyền địa phương ở quận
   - Điều 45. Nhiệm vụ, quyền hạn của chính quyền địa phương ở quận
   - Điều 46. Cơ cấu tổ chức của Hội đồng nhân dân quận
@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 55. Cơ cấu tổ chức của Ủy ban nhân dân thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương
   - Điều 56. Nhiệm vụ, quyền hạn của Ủy ban nhân dân thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương
   - Điều 57. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương
-- **Mục 4. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 4. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở PHƯỜNG**
   - Điều 58. Chính quyền địa phương ở phường
   - Điều 59. Nhiệm vụ, quyền hạn của chính quyền địa phương ở phường
   - Điều 60. Cơ cấu tổ chức của Hội đồng nhân dân phường
@@ -107,7 +107,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 62. Cơ cấu tổ chức của Ủy ban nhân dân phường
   - Điều 63. Nhiệm vụ, quyền hạn của Ủy ban nhân dân phường
   - Điều 64. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân phường
-- **Mục 5. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 5. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở THỊ TRẤN**
   - Điều 65. Chính quyền địa phương ở thị trấn
   - Điều 66. Nhiệm vụ, quyền hạn của chính quyền địa phương ở thị trấn
   - Điều 67. Cơ cấu tổ chức của Hội đồng nhân dân thị trấn
@@ -118,7 +118,7 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
 - **Chương IV. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HẢI ĐẢO**
   - Điều 72. Chính quyền địa phương ở hải đảo
   - Điều 73. Nhiệm vụ, quyền hạn của chính quyền địa phương ở hải đảo
-- **Chương V. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐƠN VỊ**
+- **Chương V. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT**
   - Điều 74. Đơn vị hành chính - kinh tế đặc biệt
   - Điều 75. Tổ chức chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt
   - Điều 76. Trình tự, thủ tục quyết định thành lập đơn vị hành chính - kinh tế đặc biệt
@@ -174,18 +174,18 @@ fetched_at: 2026-12-13T05:59:28.190082036+00:00
   - Điều 123. Phạm vi, trách nhiệm giải quyết công việc của Ủy viên Ủy ban nhân dân
   - Điều 124. Điều động, cách chức Chủ tịch Ủy ban nhân dân, Phó Chủ tịch Ủy ban nhân dân
   - Điều 125. Tổ chức hội nghị trao đổi, đối thoại giữa Ủy ban nhân dân cấp xã với Nhân dân
-- **Mục 3. TRỤ SỞ, KINH PHÍ HOẠT ĐỘNG, BỘ MÁY GIÚP VIỆC**
+- **Mục 3. TRỤ SỞ, KINH PHÍ HOẠT ĐỘNG, BỘ MÁY GIÚP VIỆC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG**
   - Điều 126. Trụ sở, kinh phí hoạt động của chính quyền địa phương
   - Điều 127. Bộ máy giúp việc của chính quyền địa phương
-- **Chương VII. THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH**
-- **Mục 1. NGUYÊN TẮC, TRÌNH TỰ, THỦ TỤC THÀNH LẬP, GIẢI THỂ,**
+- **Chương VII. THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH**
+- **Mục 1. NGUYÊN TẮC, TRÌNH TỰ, THỦ TỤC THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH**
   - Điều 128. Nguyên tắc thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
   - Điều 129. Thẩm quyền quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính, đặt tên, đổi tên đơn vị hành chính, giải quyết tranh chấp liên quan đến địa giới đơn vị hành chính
   - Điều 130. Xây dựng đề án thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
   - Điều 131. Lấy ý kiến Nhân dân địa phương về việc thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
   - Điều 132. Hội đồng nhân dân thông qua đề nghị thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
   - Điều 133. Thẩm tra đề án thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
-- **Mục 2. TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP**
+- **Mục 2. TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP THAY ĐỔI ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH VÀ CÁC TRƯỜNG HỢP ĐẶC BIỆT KHÁC**
   - Điều 134. Tổ chức chính quyền địa phương khi nhập các đơn vị hành chính cùng cấp
   - Điều 135. Tổ chức chính quyền địa phương khi chia một đơn vị hành chính thành nhiều đơn vị hành chính cùng cấp
   - Điều 136. Tổ chức chính quyền địa phương khi thành lập mới một đơn vị hành chính trên cơ sở điều chỉnh một phần địa giới của các đơn vị hành chính khác
@@ -416,9 +416,7 @@ _22/VBHN-VPQH · Chương I_
 
 ### Chương II. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở NÔNG THÔN
 
-#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH
+#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH
 
 ##### Điều 16. Chính quyền địa phương ở tỉnh
 
@@ -614,9 +612,7 @@ Chủ tịch Ủy ban nhân dân tỉnh là người đứng đầu Ủy ban nh�
 
 11. Thực hiện nhiệm vụ, quyền hạn do cơ quan nhà nước ở trung ương phân cấp, ủy quyền.
 
-#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN
+#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN
 
 ##### Điều 23. Chính quyền địa phương ở huyện
 
@@ -756,9 +752,7 @@ Chủ tịch Ủy ban nhân dân huyện là người đứng đầu Ủy ban nh
 
 10. Thực hiện nhiệm vụ, quyền hạn do cơ quan nhà nước cấp trên phân cấp, ủy quyền.
 
-#### Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ
+#### Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ
 
 ##### Điều 30. Chính quyền địa phương ở xã
 
@@ -860,11 +854,7 @@ Chủ tịch Ủy ban nhân dân xã là người đứng đầu Ủy ban nhân 
 
 ### Chương III. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐÔ THỊ
 
-#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở
-
-THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG
+#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG
 
 ##### Điều 37. Chính quyền địa phương ở thành phố trực thuộc Trung ương
 
@@ -968,9 +958,7 @@ _22/VBHN-VPQH · Chương III > Mục 1_
 
 8. Thực hiện các biện pháp quản lý, bảo vệ không gian, kiến trúc và cảnh quan đô thị; tổ chức, chỉ đạo thực hiện nhiệm vụ bảo đảm trật tự công cộng, an toàn giao thông, chống ùn tắc giao thông.
 
-#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN
+#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN
 
 ##### Điều 44. Chính quyền địa phương ở quận
 
@@ -1170,9 +1158,7 @@ _22/VBHN-VPQH · Chương III > Mục 3_
 
 5. Chỉ đạo và tổ chức thực hiện nhiệm vụ bảo đảm trật tự công cộng, an toàn giao thông; phòng, chống cháy, nổ, ùn tắc giao thông trên địa bàn.
 
-#### Mục 4. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở PHƯỜNG
+#### Mục 4. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở PHƯỜNG
 
 ##### Điều 58. Chính quyền địa phương ở phường
 
@@ -1258,9 +1244,7 @@ _22/VBHN-VPQH · Chương III > Mục 4_
 
 3. Quản lý dân cư trên địa bàn phường theo quy định của pháp luật.
 
-#### Mục 5. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở THỊ TRẤN
+#### Mục 5. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở THỊ TRẤN
 
 ##### Điều 65. Chính quyền địa phương ở thị trấn
 
@@ -1366,9 +1350,7 @@ _22/VBHN-VPQH · Chương IV_
 
 3. Việc quy định nhiệm vụ, quyền hạn cụ thể cho chính quyền địa phương tại các đơn vị hành chính ở hải đảo trong các văn bản quy phạm pháp luật khác phải bảo đảm tăng cường quyền tự chủ, tự chịu trách nhiệm của các cơ quan nhà nước tại địa phương, bảo đảm linh hoạt, chủ động ứng phó khi có sự kiện, tình huống đột xuất, bất ngờ xảy ra nhằm bảo vệ vững chắc độc lập, chủ quyền, toàn vẹn lãnh thổ quốc gia trên các vùng biển, hải đảo, phát huy lợi thế, tiềm năng kinh tế biển, hội nhập kinh tế quốc tế, bảo đảm thu hút người dân ra sinh sống, bảo vệ và phát triển hải đảo.
 
-### Chương V. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐƠN VỊ
-
-HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT
+### Chương V. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT
 
 ##### Điều 74. Đơn vị hành chính - kinh tế đặc biệt
 
@@ -2028,9 +2010,7 @@ _22/VBHN-VPQH · Chương VI > Mục 2_
 
 Hằng năm, Ủy ban nhân dân cấp xã có trách nhiệm tổ chức ít nhất một lần hội nghị trao đổi, đối thoại với Nhân dân ở địa phương về tình hình hoạt động của Ủy ban nhân dân và những vấn đề liên quan đến quyền và nghĩa vụ của công dân ở địa phương; trường hợp quy mô đơn vị hành chính cấp xã quá lớn, có thể tổ chức trao đổi, đối thoại với Nhân dân theo từng cụm thôn, tổ dân phố. Ủy ban nhân dân phải thông báo trên các phương tiện thông tin đại chúng và thông báo đến Trưởng thôn, Tổ trưởng tổ dân phố về thời gian, địa điểm, nội dung của hội nghị trao đổi, đối thoại với Nhân dân chậm nhất là 07 ngày trước ngày tổ chức hội nghị.
 
-#### Mục 3. TRỤ SỞ, KINH PHÍ HOẠT ĐỘNG, BỘ MÁY GIÚP VIỆC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG
+#### Mục 3. TRỤ SỞ, KINH PHÍ HOẠT ĐỘNG, BỘ MÁY GIÚP VIỆC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG
 
 ##### Điều 126. Trụ sở, kinh phí hoạt động của chính quyền địa phương
 
@@ -2048,13 +2028,9 @@ _22/VBHN-VPQH · Chương VI > Mục 3_
 
 2. Chính phủ quy định cụ thể nhiệm vụ, quyền hạn, tổ chức, biên chế của cơ quan tham mưu, giúp việc, phục vụ hoạt động của Hội đồng nhân dân và Ủy ban nhân dân cấp tỉnh, cấp huyện; quy định việc tổ chức công tác tham mưu, giúp việc, phục vụ hoạt động của Hội đồng nhân dân và Ủy ban nhân dân cấp xã.
 
-### Chương VII. THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH
+### Chương VII. THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH
 
-ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH
-
-#### Mục 1. NGUYÊN TẮC, TRÌNH TỰ, THỦ TỤC THÀNH LẬP, GIẢI THỂ,
-
-NHẬP, CHIA, ĐIỀU CHỈNH ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH
+#### Mục 1. NGUYÊN TẮC, TRÌNH TỰ, THỦ TỤC THÀNH LẬP, GIẢI THỂ, NHẬP, CHIA, ĐIỀU CHỈNH ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH
 
 ##### Điều 128. Nguyên tắc thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính
 
@@ -2176,11 +2152,7 @@ d) Báo cáo tổng hợp ý kiến của cử tri, của Hội đồng nhân d�
 
 đ) Dự thảo nghị quyết thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính.
 
-#### Mục 2. TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP
-
-THAY ĐỔI ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH
-
-VÀ CÁC TRƯỜNG HỢP ĐẶC BIỆT KHÁC
+#### Mục 2. TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG TRONG TRƯỜNG HỢP THAY ĐỔI ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH VÀ CÁC TRƯỜNG HỢP ĐẶC BIỆT KHÁC
 
 ##### Điều 134. Tổ chức chính quyền địa phương khi nhập các đơn vị hành chính cùng cấp
 

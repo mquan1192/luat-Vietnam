@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:41:01.213690680+00:00
   - Điều 11. Yêu cầu cơ quan nhà nước xử lý vi phạm pháp luật có liên quan đến quyền lợi người tiêu dùng
   - Điều 12. Hợp tác quốc tế trong bảo vệ quyền lợi người tiêu dùng
   - Điều 13. Ngày Quyền của người tiêu dùng Việt Nam
-- **Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH**
+- **Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH ĐỐI VỚI NGƯỜI TIÊU DÙNG**
   - Điều 14. Bảo đảm an toàn, đo lường, số lượng, khối lượng, chất lượng, công dụng sản phẩm, hàng hóa, dịch vụ bán, cung cấp cho người tiêu dùng
   - Điều 15. Bảo vệ thông tin của người tiêu dùng
   - Điều 16. Xây dựng quy tắc bảo vệ thông tin của người tiêu dùng
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:41:01.213690680+00:00
   - Điều 34. Bồi thường thiệt hại do sản phẩm, hàng hóa có khuyết tật gây ra
   - Điều 35. Miễn trách nhiệm bồi thường thiệt hại do sản phẩm, hàng hóa có khuyết tật gây ra
   - Điều 36. Trách nhiệm trong việc cung cấp dịch vụ không đúng nội dung đã đăng ký, thông báo, công bố, niêm yết, quảng cáo, giới thiệu, giao kết, cam kết
-- **Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH**
+- **Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH ĐỐI VỚI NGƯỜI TIÊU DÙNG TRONG GIAO DỊCH ĐẶC THÙ**
 - **Mục 1. GIAO DỊCH TỪ XA**
   - Điều 37. Trách nhiệm của tổ chức, cá nhân kinh doanh trong giao dịch từ xa
   - Điều 38. Giao kết hợp đồng trong giao dịch từ xa
@@ -83,14 +83,14 @@ fetched_at: 2026-12-13T05:41:01.213690680+00:00
   - Điều 45. Trách nhiệm của tổ chức, cá nhân bán hàng đa cấp
   - Điều 46. Hợp đồng tham gia bán hàng đa cấp
   - Điều 47. Trách nhiệm của tổ chức, cá nhân kinh doanh trong hoạt động bán hàng không tại địa điểm giao dịch thường xuyên
-- **Chương IV. HOẠT ĐỘNG BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG**
+- **Chương IV. HOẠT ĐỘNG BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI VÀ TỔ CHỨC XÃ HỘI**
   - Điều 48. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và tổ chức chính trị - xã hội
   - Điều 49. Tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
   - Điều 50. Hoạt động của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
   - Điều 51. Quyền của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
   - Điều 52. Trách nhiệm của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
   - Điều 53. Tổ chức xã hội có tôn chỉ, mục đích tham gia bảo vệ quyền lợi người tiêu dùng
-- **Chương V. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG**
+- **Chương V. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC, CÁ NHÂN KINH DOANH**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 54. Phương thức giải quyết tranh chấp giữa người tiêu dùng và tổ chức, cá nhân kinh doanh
   - Điều 55. Trách nhiệm cung cấp thông tin, tài liệu trong quá trình giải quyết tranh chấp giữa người tiêu dùng và tổ chức, cá nhân kinh doanh
@@ -116,7 +116,7 @@ fetched_at: 2026-12-13T05:41:01.213690680+00:00
   - Điều 71. Án phí đối với vụ án dân sự về bảo vệ quyền lợi người tiêu dùng
   - Điều 72. Công khai thông tin về vụ án dân sự về bảo vệ quyền lợi người tiêu dùng vì lợi ích công cộng do tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng khởi kiện
   - Điều 73. Tiền bồi thường thiệt hại trong vụ án dân sự về bảo vệ quyền lợi người tiêu dùng vì lợi ích công cộng do tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng khởi kiện
-- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ**
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG**
   - Điều 74. Trách nhiệm quản lý nhà nước về bảo vệ quyền lợi người tiêu dùng
   - Điều 75. Trách nhiệm của Bộ Công Thương
   - Điều 76. Trách nhiệm của các Bộ, cơ quan ngang Bộ
@@ -455,9 +455,7 @@ _47/VBHN-VPQH · Chương I_
 
 2. Chính phủ quy định việc tổ chức thực hiện các hoạt động hưởng ứng Ngày Quyền của người tiêu dùng Việt Nam.
 
-### Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH
-
-ĐỐI VỚI NGƯỜI TIÊU DÙNG
+### Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH ĐỐI VỚI NGƯỜI TIÊU DÙNG
 
 ##### Điều 14. Bảo đảm an toàn, đo lường, số lượng, khối lượng, chất lượng, công dụng sản phẩm, hàng hóa, dịch vụ bán, cung cấp cho người tiêu dùng
 
@@ -883,9 +881,7 @@ d) Biện pháp khác theo thỏa thuận của các bên.
 
 5. Việc bồi thường thiệt hại được thực hiện theo quy định của pháp luật về dân sự và quy định khác của pháp luật có liên quan.
 
-### Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH
-
-ĐỐI VỚI NGƯỜI TIÊU DÙNG TRONG GIAO DỊCH ĐẶC THÙ
+### Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH ĐỐI VỚI NGƯỜI TIÊU DÙNG TRONG GIAO DỊCH ĐẶC THÙ
 
 #### Mục 1. GIAO DỊCH TỪ XA
 
@@ -1153,11 +1149,7 @@ g) Trường hợp hợp đồng cung cấp sản phẩm, hàng hóa, dịch v�
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. HOẠT ĐỘNG BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
-
-CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM,
-
-TỔ CHỨC CHÍNH TRỊ - XÃ HỘI VÀ TỔ CHỨC XÃ HỘI
+### Chương IV. HOẠT ĐỘNG BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC CHÍNH TRỊ - XÃ HỘI VÀ TỔ CHỨC XÃ HỘI
 
 ##### Điều 48. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và tổ chức chính trị - xã hội
 
@@ -1255,9 +1247,7 @@ _47/VBHN-VPQH · Chương IV_
 
 3. Tổ chức xã hội có tôn chỉ, mục đích tham gia bảo vệ quyền lợi người tiêu dùng không được từ chối tư vấn, hỗ trợ những khiếu nại chính đáng của người tiêu dùng.
 
-### Chương V. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG
-
-VÀ TỔ CHỨC, CÁ NHÂN KINH DOANH
+### Chương V. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC, CÁ NHÂN KINH DOANH
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -1535,9 +1525,7 @@ _47/VBHN-VPQH · Chương V > Mục 5_
 
 2. Trong trường hợp không xác định được đối tượng thụ hưởng, tiền bồi thường thiệt hại trong vụ án dân sự về bảo vệ quyền lợi người tiêu dùng vì lợi ích công cộng do tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng khởi kiện được sử dụng để phục vụ cho các hoạt động chung vì quyền lợi người tiêu dùng theo quy định của Chính phủ.
 
-### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ
-
-BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
+### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
 
 ##### Điều 74. Trách nhiệm quản lý nhà nước về bảo vệ quyền lợi người tiêu dùng
 

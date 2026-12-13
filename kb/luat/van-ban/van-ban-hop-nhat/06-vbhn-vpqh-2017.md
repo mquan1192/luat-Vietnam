@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:30.866730257+00:00
 - Đăng trên: [Công báo số 695 + 696 ngày 21/09/2017](https://congbao.chinhphu.vn/cong-bao/695-696-24637.htm)
 - Bản gốc `2017_695 + 696_06-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2017_695 + 696_06-VBHN-VPQH.doc`: lưu tại `raw/congbao/24642/2017_695---696_06-VBHN-VPQH.doc`, sha256 `9c7e0de30688ff2b9a465240f3f3eef032f903e9c29e0795f4339ad9b6ce5dd3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T06:04:30.866730257+00:00
   - Điều 55. Chuyển nước lưu vực sông
   - Điều 56. Bổ sung nhân tạo nước dưới đất
   - Điều 57. Gây mưa nhân tạo
-- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ**
+- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA**
   - Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
   - Điều 59. Phòng, chống và khắc phục hậu quả tác hại của nước do thiên tai gây ra
   - Điều 60. Phòng, chống hạn hán, lũ, lụt, ngập úng nhân tạo
@@ -1235,9 +1235,7 @@ _06/VBHN-VPQH · Chương IV > Mục 3_
 
 Việc gây mưa nhân tạo phải căn cứ vào nhu cầu về nước của vùng thiếu nước và điều kiện cho phép để quyết định biện pháp, quy mô hợp lý và phải được phép của cơ quan nhà nước có thẩm quyền.
 
-### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ
-
-TÁC HẠI DO NƯỚC GÂY RA
+### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA
 
 ##### Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
 

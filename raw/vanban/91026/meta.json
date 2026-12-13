@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91026",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91026&classid=1",
+  "fetched_at": "2026-12-13T08:56:19.330421177Z",
+  "page_sha256": "d77abe1e4cd422769cbfc7e1f0eb2c432bbe10e1121a140a2634dfa7b6cc0d40",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "30/2009/QH12",
+    "Trích yếu": "LUẬT QUY HOẠCH ĐÔ THỊ"
+  },
+  "files": [
+    {
+      "name": "94508_l30qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94508_l30qh.doc",
+      "path": "raw/vanban/91026/94508_l30qh.doc",
+      "sha256": "20cb7be85b79eba3c603ea852b52577337ec99060cc78045c7afa5f77b66b4af",
+      "bytes": 220160,
+      "content_type": "application/msword"
+    }
+  ]
+}

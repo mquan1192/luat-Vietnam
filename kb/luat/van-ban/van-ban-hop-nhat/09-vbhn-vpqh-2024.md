@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:44.569644153+00:00
 - Đăng trên: [Công báo số 1153 + 1154 ngày 27/10/2024](https://congbao.chinhphu.vn/cong-bao/1153-1154-42932.htm)
 - Bản gốc `2024_1153 + 1154_09-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1153 + 1154_09-VBHN-VPQH.doc`: lưu tại `raw/congbao/42933/2024_1153---1154_09-VBHN-VPQH.doc`, sha256 `c4960f432bfefb6eaa9092d29463b66f9115b54004d602ca9311e0b47e6a21ae`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -49,11 +49,11 @@ fetched_at: 2026-12-13T05:51:44.569644153+00:00
   - Điều 11. Kê khai, nộp phí, lệ phí
   - Điều 12. Thu, nộp, quản lý và sử dụng phí
   - Điều 13. Thu, nộp lệ phí
-- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU**
+- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ**
   - Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
   - Điều 15. Quyền, trách nhiệm của người nộp phí, lệ phí
   - Điều 16. Hành vi nghiêm cấm và xử lý vi phạm
-- **Chương V. THẨM QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN**
+- **Chương V. THẨM QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUẢN LÝ PHÍ VÀ LỆ PHÍ**
   - Điều 17. Thẩm quyền của Ủy ban Thường vụ Quốc hội
   - Điều 18. Thẩm quyền và trách nhiệm của Chính phủ
   - Điều 19. Thẩm quyền và trách nhiệm của Bộ Tài chính
@@ -223,9 +223,7 @@ _09/VBHN-VPQH · Chương III_
 
 2. Nguồn chi phí trang trải cho việc thu lệ phí do ngân sách nhà nước bố trí trong dự toán của tổ chức thu theo chế độ, định mức chi ngân sách nhà nước theo quy định của pháp luật.
 
-### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU
-
-VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
+### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
 
 ##### Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
 
@@ -261,9 +259,7 @@ b) Thu, nộp, quản lý và sử dụng khoản thu phí, lệ phí trái vớ
 
 2. Trường hợp vi phạm các quy định của pháp luật về phí, lệ phí thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-### Chương V. THẨM QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN
-
-NHÀ NƯỚC VỀ QUẢN LÝ PHÍ VÀ LỆ PHÍ
+### Chương V. THẨM QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUẢN LÝ PHÍ VÀ LỆ PHÍ
 
 ##### Điều 17. Thẩm quyền của Ủy ban Thường vụ Quốc hội
 

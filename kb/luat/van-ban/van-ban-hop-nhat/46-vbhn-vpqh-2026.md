@@ -40,12 +40,12 @@ fetched_at: 2026-12-13T05:41:03.213256767+00:00
   - Điều 7. Ban chỉ đạo Nhà nước về công nghiệp quốc phòng, an ninh
   - Điều 8. Các hành vi bị nghiêm cấm
 - **Chương II. CÔNG NGHIỆP QUỐC PHÒNG, AN NINH**
-- **Mục 1. QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG,**
+- **Mục 1. QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG, QUY HOẠCH CÔNG NGHIỆP AN NINH**
   - Điều 9. Nguyên tắc lập quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh
   - Điều 10. Căn cứ lập quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh
   - Điều 11. Nội dung quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh
   - Điều 12. Quy trình lập, thẩm định, phê duyệt, công bố, điều chỉnh quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh
-- **Mục 2. QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT**
+- **Mục 2. QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT QUỐC PHÒNG, AN NINH**
   - Điều 13. Yêu cầu quản lý hoạt động sản xuất quốc phòng, an ninh
   - Điều 14. Nội dung quản lý hoạt động sản xuất quốc phòng, an ninh
   - Điều 15. Giao nhiệm vụ sản xuất sản phẩm quốc phòng, an ninh đối với cơ sở công nghiệp quốc phòng do Bộ Quốc phòng quản lý, cơ sở công nghiệp an ninh do Bộ Công an quản lý
@@ -104,24 +104,24 @@ fetched_at: 2026-12-13T05:41:03.213256767+00:00
   - Điều 55. Quyết định động viên công nghiệp
   - Điều 56. Tổ chức di chuyển địa điểm đối với cơ sở công nghiệp động viên
   - Điều 57. Trách nhiệm của cơ sở công nghiệp động viên trong thực hành động viên công nghiệp
-- **Mục 3. NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO**
+- **Mục 3. NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO ĐỘNG VIÊN CÔNG NGHIỆP**
   - Điều 58. Ngân sách bảo đảm cho động viên công nghiệp
   - Điều 59. Nhiệm vụ chi cho động viên công nghiệp
   - Điều 60. Dự trữ vật tư cho động viên công nghiệp
-- **Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG,**
-- **Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG,**
+- **Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP**
+- **Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN**
   - Điều 61. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 62. Chính sách đối với cơ sở công nghiệp quốc phòng khác, cơ sở công nghiệp an ninh khác
   - Điều 63. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt nghiên cứu, sản xuất vũ khí trang bị kỹ thuật có ý nghĩa chiến lược, cơ sở công nghiệp an ninh nòng cốt nghiên cứu, sản xuất phương tiện kỹ thuật nghiệp vụ đặc biệt
   - Điều 64. Chính sách đối với cơ sở công nghiệp động viên trong chuẩn bị, thực hành và kết thúc thực hành động viên công nghiệp
-- **Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG**
+- **Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN**
   - Điều 65. Chế độ, chính sách đối với người lao động trong cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 66. Chế độ, chính sách đối với chuyên gia, nhà khoa học đầu ngành, tổng công trình sư tham gia hoạt động công nghiệp quốc phòng, an ninh tại cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 67. Chế độ, chính sách đối với người lao động trực tiếp thực hiện nhiệm vụ động viên công nghiệp
-- **Mục 3. CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG**
+- **Mục 3. CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO PHỤC VỤ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH**
   - Điều 68. Chính sách đối với hoạt động khoa học, công nghệ và đổi mới sáng tạo phục vụ công nghiệp quốc phòng, an ninh
   - Điều 69. Chính sách phát triển vũ khí trang bị kỹ thuật có ý nghĩa chiến lược, phương tiện kỹ thuật nghiệp vụ đặc biệt
-- **Chương V. HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ**
+- **Chương V. HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH**
   - Điều 70. Yêu cầu, nội dung hợp tác quốc tế và thương mại quốc tế về công nghiệp quốc phòng, an ninh
   - Điều 71. Đào tạo, nghiên cứu khoa học và trao đổi chuyên gia phục vụ công nghiệp quốc phòng, an ninh
   - Điều 72. Liên doanh, liên kết trong hoạt động công nghiệp quốc phòng, an ninh
@@ -129,7 +129,7 @@ fetched_at: 2026-12-13T05:41:03.213256767+00:00
   - Điều 74. Xuất khẩu sản phẩm, dịch vụ công nghiệp quốc phòng, an ninh
   - Điều 75. Hợp tác quốc tế về chuyển giao công nghệ
   - Điều 76. Hoạt động xúc tiến thương mại sản phẩm quốc phòng, an ninh
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP**
   - Điều 77. Quản lý nhà nước về công nghiệp quốc phòng, an ninh và động viên công nghiệp
   - Điều 78. Trách nhiệm của Bộ Quốc phòng
   - Điều 79. Trách nhiệm của Bộ Công an
@@ -367,9 +367,7 @@ _46/VBHN-VPQH · Chương I_
 
 ### Chương II. CÔNG NGHIỆP QUỐC PHÒNG, AN NINH
 
-#### Mục 1. QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG,
-
-QUY HOẠCH CÔNG NGHIỆP AN NINH
+#### Mục 1. QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG, QUY HOẠCH CÔNG NGHIỆP AN NINH
 
 ##### Điều 9. Nguyên tắc lập quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh
 
@@ -431,9 +429,7 @@ d) Nghiên cứu, giải trình, tiếp thu ý kiến thẩm định để chỉ
 
 4. Việc điều chỉnh quy hoạch công nghiệp quốc phòng, quy hoạch công nghiệp an ninh khi có sự thay đổi về căn cứ lập quy hoạch và được thực hiện theo quy định của pháp luật về quy hoạch.
 
-#### Mục 2. QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT
-
-QUỐC PHÒNG, AN NINH
+#### Mục 2. QUẢN LÝ HOẠT ĐỘNG SẢN XUẤT QUỐC PHÒNG, AN NINH
 
 ##### Điều 13. Yêu cầu quản lý hoạt động sản xuất quốc phòng, an ninh
 
@@ -1373,9 +1369,7 @@ _46/VBHN-VPQH · Chương III > Mục 2_
 
 5. Báo cáo Bộ chỉ huy quân sự cấp tỉnh, Ủy ban nhân dân cấp tỉnh về những thay đổi trong quá trình thực hiện nhiệm vụ động viên công nghiệp.
 
-#### Mục 3. NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO
-
-ĐỘNG VIÊN CÔNG NGHIỆP
+#### Mục 3. NGÂN SÁCH BẢO ĐẢM VÀ DỰ TRỮ VẬT TƯ CHO ĐỘNG VIÊN CÔNG NGHIỆP
 
 ##### Điều 58. Ngân sách bảo đảm cho động viên công nghiệp
 
@@ -1425,13 +1419,9 @@ _46/VBHN-VPQH · Chương III > Mục 3_
 
 2. Bộ Quốc phòng chịu trách nhiệm dự trữ vật tư kỹ thuật phục vụ sản xuất vũ khí trang bị kỹ thuật. Bộ Tài chính chịu trách nhiệm dự trữ vật tư thông dụng theo quyết định của Thủ tướng Chính phủ.
 
-### Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG,
+### Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
 
-AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
-
-#### Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG,
-
-CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
+#### Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
 
 ##### Điều 61. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
 
@@ -1525,9 +1515,7 @@ a) Bảo đảm phương tiện còn thiếu khi di chuyển dây chuyền độ
 
 b) Hỗ trợ kinh phí theo quy định của pháp luật.
 
-#### Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG
-
-CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
+#### Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
 
 ##### Điều 65. Chế độ, chính sách đối với người lao động trong cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
 
@@ -1613,11 +1601,7 @@ b) Người chưa tham gia bảo hiểm xã hội mà bị tai nạn làm suy gi
 
 5. Chính phủ quy định chi tiết khoản 2 và khoản 3 Điều này.
 
-#### Mục 3. CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG
-
-KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO
-
-PHỤC VỤ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH
+#### Mục 3. CHÍNH SÁCH ĐỐI VỚI HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO PHỤC VỤ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH
 
 ##### Điều 68. Chính sách đối với hoạt động khoa học, công nghệ và đổi mới sáng tạo phục vụ công nghiệp quốc phòng, an ninh
 
@@ -1681,9 +1665,7 @@ h) Được hưởng cơ chế đầu tư đặc biệt thực hiện nhiệm v�
 
 4. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này.
 
-### Chương V. HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ
-
-VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH
+### Chương V. HỢP TÁC QUỐC TẾ VÀ THƯƠNG MẠI QUỐC TẾ VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH
 
 ##### Điều 70. Yêu cầu, nội dung hợp tác quốc tế và thương mại quốc tế về công nghiệp quốc phòng, an ninh
 
@@ -1851,9 +1833,7 @@ _46/VBHN-VPQH · Chương V_
 
 5. Cơ quan đại diện Việt Nam ở nước ngoài tham gia hỗ trợ hoạt động xúc tiến thương mại sản phẩm quốc phòng, an ninh.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP
-
-QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
 
 ##### Điều 77. Quản lý nhà nước về công nghiệp quốc phòng, an ninh và động viên công nghiệp
 

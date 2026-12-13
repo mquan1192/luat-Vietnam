@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:52:56.835234943+00:00
 - Bản gốc `2024_389 + 390_40-VBHN-VPQH.doc`: lưu tại `raw/congbao/41386/2024_389---390_40-VBHN-VPQH.doc`, sha256 `6226e3c1b5519366f3f51be35b1088af11f581cb9297396dff624be3426c3463`
 - Bản gốc `2024_391 + 392_40-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_391 + 392_40-VBHN-VPQH.doc`: lưu tại `raw/congbao/41386/2024_391---392_40-VBHN-VPQH.doc`, sha256 `3639f0200c3b4832516a4d3f6c1ddf07b76b5f45776778e7f04829cb798dad56`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:52:56.835234943+00:00
   - Điều 26. Thủ tục đầu tư theo hình thức góp vốn, mua cổ phần, mua phần vốn góp
   - Điều 27. Đầu tư theo hình thức hợp đồng BCC
   - Điều 28. Nội dung hợp đồng BCC
-- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ**
+- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
   - Điều 30. Thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 31. Thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:52:56.835234943+00:00
   - Điều 34. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 35. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
   - Điều 36. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ**
   - Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 38. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 39. Thẩm quyền cấp, điều chỉnh và thu hồi Giấy chứng nhận đăng ký đầu tư
@@ -722,9 +722,7 @@ g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tra
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
 
-#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ
-
-VÀ LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
 
@@ -964,9 +962,7 @@ Trong thời hạn 35 ngày kể từ ngày nhận được hồ sơ, cơ quan �
 
 6. Ủy ban nhân dân cấp tỉnh xem xét chấp thuận chủ trương đầu tư gồm các nội dung quy định tại khoản 1 Điều 3 của Luật này.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI
-
-GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
 
 ##### Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
 

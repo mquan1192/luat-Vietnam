@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29515",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29515&classid=1",
+  "fetched_at": "2026-12-13T08:57:40.669199358Z",
+  "page_sha256": "b95a19562a3662a17eb2ead419787cd0bd5dab00429aa5f52283af73a3cb15de",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "81/2006/QH11",
+    "Trích yếu": "Luật Cư trú"
+  },
+  "files": [
+    {
+      "name": "31114_l81qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31114_l81qh.doc",
+      "path": "raw/vanban/29515/31114_l81qh.doc",
+      "sha256": "9f6a0fa72a92e38d4723164f793bb6c5275d0b8c9bdfcf54fb83b50171a57483",
+      "bytes": 121344,
+      "content_type": "application/msword"
+    }
+  ]
+}

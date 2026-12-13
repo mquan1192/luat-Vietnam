@@ -1,0 +1,29 @@
+{
+  "id": "vanban-9619",
+  "so_ky_hieu": "21/2000/QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2000-06-09",
+  "trich_yeu": "Luật Khoa học và công nghệ",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9619&classid=1",
+    "fetched_at": "2026-12-13T09:01:45.290252639Z",
+    "page_sha256": "65131e75ce4bb8fc6fb38f79f035c4f78e37aa3b4fb5f8fb6d251c60d9ef52eb",
+    "files": [
+      {
+        "name": "9780_luat21qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9780_luat21qh.rtf",
+        "path": "raw/vanban/9619/9780_luat21qh.rtf",
+        "sha256": "8315309de25613cbf7f46f40ace8805b2e6e4acf1c9905a2a25bbb4f00a852a3",
+        "bytes": 95321,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/21-2000-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

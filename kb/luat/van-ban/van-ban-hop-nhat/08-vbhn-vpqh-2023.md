@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:54:32.511126926+00:00
 - Bản gốc `2023_1215 + 1216_08-VBHN-VPQH.doc`: lưu tại `raw/congbao/40454/2023_1215---1216_08-VBHN-VPQH.doc`, sha256 `953627a8b4893ee790c7822c52171dd6f683505317d36297d7d4dbc42feb1d78`
 - Bản gốc `2023_1217 + 1218_08-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1217 + 1218_08-VBHN-VPQH.doc`: lưu tại `raw/congbao/40454/2023_1217---1218_08-VBHN-VPQH.doc`, sha256 `29b429f6d6fd8ea42c6b6708b5d43c0c945ca5c787e14c6ee31386ea577a46a7`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T05:54:32.511126926+00:00
   - Điều 55. Bảo đảm quy định về chất lượng an toàn kỹ thuật và bảo vệ môi trường của xe cơ giới tham gia giao thông đường bộ
   - Điều 56. Điều kiện tham gia giao thông của xe thô sơ
   - Điều 57. Điều kiện tham gia giao thông của xe máy chuyên dùng
-- **Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN**
+- **Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 58. Điều kiện của người lái xe tham gia giao thông
   - Điều 59. Giấy phép lái xe
   - Điều 60. Tuổi, sức khỏe của người lái xe
@@ -1247,9 +1247,7 @@ e) Bảo đảm khí thải, tiếng ồn theo quy chuẩn môi trường.
 
 6. Bộ trưởng Bộ Giao thông vận tải quy định cụ thể về chất lượng an toàn kỹ thuật và bảo vệ môi trường, cấp, thu hồi đăng ký, biển số; quy định danh mục xe máy chuyên dùng phải kiểm định và tổ chức việc kiểm định; Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quy định và tổ chức việc cấp, thu hồi đăng ký, biển số và kiểm định xe máy chuyên dùng của quân đội, công an sử dụng vào mục đích quốc phòng, an ninh.
 
-### Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN
-
-THAM GIA GIAO THÔNG ĐƯỜNG BỘ
+### Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 58. Điều kiện của người lái xe tham gia giao thông
 

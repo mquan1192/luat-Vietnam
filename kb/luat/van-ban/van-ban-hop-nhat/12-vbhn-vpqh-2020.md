@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:58:34.220162652+00:00
 - Đăng trên: [Công báo số 1061 + 1062 ngày 12/11/2020](https://congbao.chinhphu.vn/cong-bao/1061-1062-32385.htm)
 - Bản gốc `2020_1061 + 1062_12-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1061 + 1062_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/32386/2020_1061---1062_12-VBHN-VPQH.doc`, sha256 `4c7b36ee1a9f1418d3060841f64cc2f022b70929a304cc89967b52f9f1609d65`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:58:34.220162652+00:00
   - Điều 34. Quyền của bên thuê mua nhà, công trình xây dựng
   - Điều 35. Nghĩa vụ của bên thuê mua nhà, công trình xây dựng
   - Điều 36. Chuyển nhượng hợp đồng thuê mua nhà, công trình xây dựng
-- **Mục 5. CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI**
+- **Mục 5. CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI QUYỀN SỬ DỤNG ĐẤT**
   - Điều 37. Nguyên tắc chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng đất
   - Điều 38. Quyền của bên chuyển nhượng quyền sử dụng đất
   - Điều 39. Nghĩa vụ của bên chuyển nhượng quyền sử dụng đất
@@ -87,14 +87,14 @@ fetched_at: 2026-12-13T05:58:34.220162652+00:00
   - Điều 45. Nghĩa vụ của bên thuê quyền sử dụng đất
   - Điều 46. Quyền và nghĩa vụ của các bên trong việc cho thuê lại quyền sử dụng đất
   - Điều 47. Nội dung hợp đồng chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng đất
-- **Mục 6. CHUYỂN NHƯỢNG TOÀN BỘ**
+- **Mục 6. CHUYỂN NHƯỢNG TOÀN BỘ HOẶC MỘT PHẦN DỰ ÁN BẤT ĐỘNG SẢN**
   - Điều 48. Nguyên tắc chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
   - Điều 49. Điều kiện chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
   - Điều 50. Thẩm quyền cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
   - Điều 51. Thủ tục chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
   - Điều 52. Quyền và nghĩa vụ của các bên trong chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
   - Điều 53. Nội dung hợp đồng chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
-- **Chương III. KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH**
+- **Chương III. KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH TRONG TƯƠNG LAI**
   - Điều 54. Quyền kinh doanh bất động sản hình thành trong tương lai
   - Điều 55. Điều kiện của bất động sản hình thành trong tương lai được đưa vào kinh doanh
   - Điều 56. Bảo lãnh trong bán, cho thuê mua nhà ở hình thành trong tương lai
@@ -767,9 +767,7 @@ _12/VBHN-VPQH · Chương II > Mục 4_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 5. CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI
-
-QUYỀN SỬ DỤNG ĐẤT
+#### Mục 5. CHUYỂN NHƯỢNG, CHO THUÊ, CHO THUÊ LẠI QUYỀN SỬ DỤNG ĐẤT
 
 ##### Điều 37. Nguyên tắc chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng đất
 
@@ -947,9 +945,7 @@ Hợp đồng chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng
 
 13. Các trường hợp chấm dứt, hủy bỏ hợp đồng và biện pháp xử lý.
 
-#### Mục 6. CHUYỂN NHƯỢNG TOÀN BỘ
-
-HOẶC MỘT PHẦN DỰ ÁN BẤT ĐỘNG SẢN
+#### Mục 6. CHUYỂN NHƯỢNG TOÀN BỘ HOẶC MỘT PHẦN DỰ ÁN BẤT ĐỘNG SẢN
 
 ##### Điều 48. Nguyên tắc chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
 
@@ -1079,9 +1075,7 @@ Hợp đồng chuyển nhượng toàn bộ hoặc một phần dự án bất �
 
 13. Thời điểm có hiệu lực của hợp đồng.
 
-### Chương III. KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH
-
-TRONG TƯƠNG LAI
+### Chương III. KINH DOANH BẤT ĐỘNG SẢN HÌNH THÀNH TRONG TƯƠNG LAI
 
 ##### Điều 54. Quyền kinh doanh bất động sản hình thành trong tương lai
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:51.310523769+00:00
 - Đăng trên: [Công báo số 289 + 290 ngày 11/03/2019](https://congbao.chinhphu.vn/cong-bao/289-290-28571.htm)
 - Bản gốc `2019_289 + 290_28-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_289 + 290_28-VBHN-VPQH.doc`: lưu tại `raw/congbao/28577/2019_289---290_28-VBHN-VPQH.doc`, sha256 `8a4705e77eacf09d5893d72063db331b627a981f1170f2c78699ce7432da7ff3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

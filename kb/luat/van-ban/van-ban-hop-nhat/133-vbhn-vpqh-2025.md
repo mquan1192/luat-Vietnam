@@ -31,7 +31,7 @@ fetched_at: 2026-12-13T05:44:18.224094232+00:00
 - Bản gốc `2025_1339 + 1340_133-VBHN-VPQH.doc`: lưu tại `raw/congbao/46142/2025_1339---1340_133-VBHN-VPQH.doc`, sha256 `7e0223636edc0b4feba4399f55bb58fa8d6daf47a880f0bdaa925c45628ee5c4`
 - Bản gốc `2025_1341 + 1342_133-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1341 + 1342_133-VBHN-VPQH.doc`: lưu tại `raw/congbao/46142/2025_1341---1342_133-VBHN-VPQH.doc`, sha256 `db9843f2ce4afb96ec2d30f2911a7f71bb8311189a293f727cd911963bbecbf9`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -49,8 +49,8 @@ fetched_at: 2026-12-13T05:44:18.224094232+00:00
   - Điều 9. Phân loại đất
   - Điều 10. Xác định loại đất
   - Điều 11. Hành vi bị nghiêm cấm trong lĩnh vực đất đai
-- **Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC,**
-- **Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC**
+- **Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC, QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI**
+- **Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI**
   - Điều 12. Sở hữu đất đai
   - Điều 13. Quyền của Nhà nước là đại diện chủ sở hữu về đất đai
   - Điều 14. Nhà nước thực hiện quyền đại diện chủ sở hữu về đất đai
@@ -75,23 +75,23 @@ fetched_at: 2026-12-13T05:44:18.224094232+00:00
   - Điều 29. Quyền đối với thửa đất liền kề
   - Điều 30. Quyền lựa chọn hình thức trả tiền thuê đất
   - Điều 31. Nghĩa vụ chung của người sử dụng đất
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT**
   - Điều 32. Quyền và nghĩa vụ của tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước giao đất không thu tiền sử dụng đất
   - Điều 33. Quyền và nghĩa vụ của tổ chức trong nước được Nhà nước giao đất có thu tiền sử dụng đất, cho thuê đất thu tiền thuê đất một lần cho cả thời gian thuê
   - Điều 34. Quyền và nghĩa vụ của tổ chức kinh tế, đơn vị sự nghiệp công lập, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc sử dụng đất do Nhà nước cho thuê đất thu tiền hằng năm
   - Điều 35. Quyền và nghĩa vụ của tổ chức kinh tế nhận chuyển nhượng quyền sử dụng đất, chuyển mục đích sử dụng đất
   - Điều 36. Quyền và nghĩa vụ của tổ chức kinh tế nhận góp vốn bằng quyền sử dụng đất; quyền sử dụng đất của tổ chức kinh tế khi giải thể, phá sản
-- **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN,**
+- **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT**
   - Điều 37. Quyền và nghĩa vụ của cá nhân sử dụng đất
   - Điều 38. Quyền và nghĩa vụ của cá nhân chuyển mục đích sử dụng đất từ đất không thu tiền sử dụng đất sang đất có thu tiền sử dụng đất hoặc thuê đất
   - Điều 39. Quyền và nghĩa vụ của cộng đồng dân cư sử dụng đất
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI SỬ DỤNG ĐẤT**
   - Điều 40. Quyền và nghĩa vụ của tổ chức nước ngoài có chức năng ngoại giao
   - Điều 41. Quyền và nghĩa vụ của người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài sử dụng đất để thực hiện dự án đầu tư tại Việt Nam
   - Điều 42. Quyền và nghĩa vụ của tổ chức kinh tế có vốn đầu tư nước ngoài đang sử dụng đất do nhận góp vốn bằng quyền sử dụng đất
   - Điều 43. Quyền và nghĩa vụ của người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài sử dụng đất trong khu công nghiệp, cụm công nghiệp, khu công nghệ cao
   - Điều 44. Quyền và nghĩa vụ về sử dụng đất ở của người gốc Việt Nam định cư ở nước ngoài được sở hữu nhà ở tại Việt Nam; người nước ngoài hoặc người gốc Việt Nam định cư ở nước ngoài không thuộc đối tượng được sở hữu nhà ở gắn liền với quyền sử dụng đất ở tại Việt Nam
-- **Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN**
+- **Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT**
   - Điều 45. Điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất; nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất
   - Điều 46. Điều kiện bán tài sản gắn liền với đất, quyền thuê trong hợp đồng thuê đất được Nhà nước cho thuê đất thu tiền thuê đất hằng năm
   - Điều 47. Điều kiện chuyển đổi quyền sử dụng đất nông nghiệp
@@ -100,7 +100,7 @@ fetched_at: 2026-12-13T05:44:18.224094232+00:00
 - **Mục 1. ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH, BẢN ĐỒ ĐỊA CHÍNH**
   - Điều 49. Địa giới đơn vị hành chính
   - Điều 50. Đo đạc lập bản đồ địa chính
-- **Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ**
+- **Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT**
   - Điều 51. Nguyên tắc điều tra, đánh giá đất đai và bảo vệ, cải tạo, phục hồi đất
   - Điều 52. Các hoạt động điều tra, đánh giá đất đai
   - Điều 53. Nội dung điều tra, đánh giá đất đai
@@ -463,13 +463,9 @@ _133/VBHN-VPQH · Chương I_
 
 11. Phân biệt đối xử về giới trong quản lý, sử dụng đất đai.
 
-### Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC,
+### Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC, QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI
 
-QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI
-
-#### Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC
-
-LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI
+#### Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI
 
 ##### Điều 12. Sở hữu đất đai
 
@@ -855,9 +851,7 @@ _133/VBHN-VPQH · Chương III > Mục 1_
 
 7. Bàn giao lại đất khi Nhà nước có quyết định thu hồi đất theo quy định của pháp luật.
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC
-
-TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT
 
 ##### Điều 32. Quyền và nghĩa vụ của tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước giao đất không thu tiền sử dụng đất
 
@@ -959,9 +953,7 @@ b) Đối với đất được Nhà nước giao đất có thu tiền sử d�
 
 3. Quyền sử dụng đất của tổ chức kinh tế là doanh nghiệp khi giải thể, phá sản được xử lý theo quy định của pháp luật về doanh nghiệp, pháp luật về phá sản và quy định khác của pháp luật có liên quan.
 
-#### Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN,
-
-CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT
+#### Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT
 
 ##### Điều 37. Quyền và nghĩa vụ của cá nhân sử dụng đất
 
@@ -1033,13 +1025,7 @@ _133/VBHN-VPQH · Chương III > Mục 3_
 
 Trường hợp cộng đồng dân cư được Nhà nước giao đất không thu tiền sử dụng đất, công nhận quyền sử dụng đất theo hình thức giao đất không thu tiền sử dụng đất thì không có quyền chuyển đổi, chuyển nhượng, tặng cho, cho thuê quyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI
-
-CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ
-
-Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ
-
-NƯỚC NGOÀI SỬ DỤNG ĐẤT
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI SỬ DỤNG ĐẤT
 
 ##### Điều 40. Quyền và nghĩa vụ của tổ chức nước ngoài có chức năng ngoại giao
 
@@ -1151,9 +1137,7 @@ Sau khi giải quyết xong việc phân chia thừa kế thì cấp Giấy ch�
 
 5. Người nhận thừa kế trong các trường hợp quy định tại điểm c khoản 3 và khoản 4 Điều này được ủy quyền bằng văn bản cho người khác trông nom hoặc tạm sử dụng đất và thực hiện nghĩa vụ theo quy định của pháp luật về đất đai và quy định khác của pháp luật có liên quan.
 
-#### Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN
-
-CỦA NGƯỜI SỬ DỤNG ĐẤT
+#### Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT
 
 ##### Điều 45. Điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất; nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất
 
@@ -1283,9 +1267,7 @@ _133/VBHN-VPQH · Chương IV > Mục 1_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ
-
-BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT
+#### Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT
 
 ##### Điều 51. Nguyên tắc điều tra, đánh giá đất đai và bảo vệ, cải tạo, phục hồi đất
 

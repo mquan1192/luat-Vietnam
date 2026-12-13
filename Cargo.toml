@@ -3,6 +3,7 @@ name = "luat"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.87"
+default-run = "luat"
 description = "Thu thập văn bản pháp luật Việt Nam từ nguồn chính thống và tổng hợp thành KB tra cứu"
 license = "Apache-2.0"
 publish = false
@@ -13,8 +14,9 @@ path = "src/main.rs"
 
 [dependencies]
 anyhow = "1"
+axum = "0.8"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
-clap = { version = "4", features = ["derive"] }
+clap = { version = "4", features = ["derive", "env"] }
 quick-xml = "0.37"
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots", "gzip"] }
@@ -22,6 +24,9 @@ scraper = "0.21"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
+tantivy = "0.26.2"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "signal"] }
+tower-http = { version = "0.7.1", features = ["compression-gzip"] }
 unicode-normalization = "0.1"
 url = "2"
 zip = { version = "2", default-features = false, features = ["deflate"] }

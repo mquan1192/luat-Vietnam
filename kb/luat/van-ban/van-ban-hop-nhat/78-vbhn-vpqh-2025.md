@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:40.490038510+00:00
 - Đăng trên: [Công báo số 1117 + 1118 ngày 01/09/2025](https://congbao.chinhphu.vn/cong-bao/1117-1118-45887.htm)
 - Bản gốc `2025_1117 + 1118_78-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1117 + 1118_78-VBHN-VPQH.doc`: lưu tại `raw/congbao/45892/2025_1117---1118_78-VBHN-VPQH.doc`, sha256 `3592a05f33e571b42f24800af849d21e17b3ce91134cc27b388a8a4de7b65c62`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:46:40.490038510+00:00
   - Điều 22. Trang bị của Bộ đội Biên phòng
   - Điều 23. Ngày truyền thống, tên giao dịch quốc tế, con dấu của Bộ đội Biên phòng
   - Điều 24. Trang phục, màu sắc, cờ hiệu, phù hiệu và dấu hiệu nhận biết phương tiện của Bộ đội Biên phòng
-- **Chương IV. BẢO ĐẢM BIÊN PHÒNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI**
+- **Chương IV. BẢO ĐẢM BIÊN PHÒNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG THỰC THI NHIỆM VỤ BIÊN PHÒNG**
   - Điều 25. Bảo đảm nguồn nhân lực
   - Điều 26. Bảo đảm nguồn lực tài chính
   - Điều 27. Chế độ, chính sách đối với lực lượng thực thi nhiệm vụ biên phòng
@@ -545,9 +545,7 @@ _78/VBHN-VPQH · Chương III_
 
 2. Tàu thuyền, tàu bay, ô tô và phương tiện khác của Bộ đội Biên phòng có màu sắc, cờ hiệu, phù hiệu và dấu hiệu nhận biết riêng theo quy định của Bộ Quốc phòng. Khi làm nhiệm vụ, tàu thuyền phải treo quốc kỳ Việt Nam và cờ hiệu Bộ đội Biên phòng.
 
-### Chương IV. BẢO ĐẢM BIÊN PHÒNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI
-
-LỰC LƯỢNG THỰC THI NHIỆM VỤ BIÊN PHÒNG
+### Chương IV. BẢO ĐẢM BIÊN PHÒNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG THỰC THI NHIỆM VỤ BIÊN PHÒNG
 
 ##### Điều 25. Bảo đảm nguồn nhân lực
 

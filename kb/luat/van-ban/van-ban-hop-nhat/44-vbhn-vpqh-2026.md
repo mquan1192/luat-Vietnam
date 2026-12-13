@@ -42,8 +42,8 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 9. Phân loại đất
   - Điều 10. Xác định loại đất
   - Điều 11. Hành vi bị nghiêm cấm trong lĩnh vực đất đai
-- **Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC,**
-- **Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC**
+- **Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC, QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI**
+- **Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI**
   - Điều 12. Sở hữu đất đai
   - Điều 13. Quyền của Nhà nước là đại diện chủ sở hữu về đất đai
   - Điều 14. Nhà nước thực hiện quyền đại diện chủ sở hữu về đất đai
@@ -68,23 +68,23 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 29. Quyền đối với thửa đất liền kề
   - Điều 30. Quyền lựa chọn hình thức trả tiền thuê đất
   - Điều 31. Nghĩa vụ chung của người sử dụng đất
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT**
   - Điều 32. Quyền và nghĩa vụ của tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước giao đất không thu tiền sử dụng đất
   - Điều 33. Quyền và nghĩa vụ của tổ chức trong nước được Nhà nước giao đất có thu tiền sử dụng đất, cho thuê đất thu tiền thuê đất một lần cho cả thời gian thuê
   - Điều 34. Quyền và nghĩa vụ của tổ chức kinh tế, đơn vị sự nghiệp công lập, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc sử dụng đất do Nhà nước cho thuê đất thu tiền hằng năm
   - Điều 35. Quyền và nghĩa vụ của tổ chức kinh tế nhận chuyển nhượng quyền sử dụng đất, chuyển mục đích sử dụng đất
   - Điều 36. Quyền và nghĩa vụ của tổ chức kinh tế nhận góp vốn bằng quyền sử dụng đất; quyền sử dụng đất của tổ chức kinh tế khi giải thể, phá sản
-- **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN,**
+- **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT**
   - Điều 37. Quyền và nghĩa vụ của cá nhân sử dụng đất
   - Điều 38. Quyền và nghĩa vụ của cá nhân chuyển mục đích sử dụng đất từ đất không thu tiền sử dụng đất sang đất có thu tiền sử dụng đất hoặc thuê đất
   - Điều 39. Quyền và nghĩa vụ của cộng đồng dân cư sử dụng đất
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI SỬ DỤNG ĐẤT**
   - Điều 40. Quyền và nghĩa vụ của tổ chức nước ngoài có chức năng ngoại giao
   - Điều 41. Quyền và nghĩa vụ của người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài sử dụng đất để thực hiện dự án đầu tư tại Việt Nam
   - Điều 42. Quyền và nghĩa vụ của tổ chức kinh tế có vốn đầu tư nước ngoài đang sử dụng đất do nhận góp vốn bằng quyền sử dụng đất
   - Điều 43. Quyền và nghĩa vụ của người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài sử dụng đất trong khu công nghiệp, cụm công nghiệp, khu công nghệ cao
   - Điều 44. Quyền và nghĩa vụ về sử dụng đất ở của người gốc Việt Nam định cư ở nước ngoài được sở hữu nhà ở tại Việt Nam; người nước ngoài hoặc người gốc Việt Nam định cư ở nước ngoài không thuộc đối tượng được sở hữu nhà ở gắn liền với quyền sử dụng đất ở tại Việt Nam
-- **Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN**
+- **Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT**
   - Điều 45. Điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất; nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất
   - Điều 46. Điều kiện bán tài sản gắn liền với đất, quyền thuê trong hợp đồng thuê đất được Nhà nước cho thuê đất thu tiền thuê đất hằng năm
   - Điều 47. Điều kiện chuyển đổi quyền sử dụng đất nông nghiệp
@@ -93,7 +93,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
 - **Mục 1. ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH, BẢN ĐỒ ĐỊA CHÍNH**
   - Điều 49. Địa giới đơn vị hành chính
   - Điều 50. Đo đạc lập bản đồ địa chính
-- **Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ**
+- **Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT**
   - Điều 51. Nguyên tắc điều tra, đánh giá đất đai và bảo vệ, cải tạo, phục hồi đất
   - Điều 52. Các hoạt động điều tra, đánh giá đất đai
   - Điều 53. Nội dung điều tra, đánh giá đất đai
@@ -137,7 +137,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 88. Cưỡng chế thực hiện quyết định kiểm đếm bắt buộc
   - Điều 89. Cưỡng chế thực hiện quyết định thu hồi đất
   - Điều 90. Trưng dụng đất
-- **Chương VII. BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ**
+- **Chương VII. BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ KHI NHÀ NƯỚC THU HỒI ĐẤT**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 91. Nguyên tắc bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất
   - Điều 92. Bồi thường, hỗ trợ, tái định cư đối với các trường hợp đặc biệt
@@ -182,7 +182,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 125. Giao đất, cho thuê đất thông qua đấu giá quyền sử dụng đất
   - Điều 126. Giao đất, cho thuê đất thông qua đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất
   - Điều 127. Sử dụng đất để thực hiện dự án phát triển kinh tế - xã hội thông qua thỏa thuận về nhận quyền sử dụng đất hoặc đang có quyền sử dụng đất
-- **Chương X. ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,**
+- **Chương X. ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT**
 - **Mục 1. HỒ SƠ ĐỊA CHÍNH**
   - Điều 128. Nguyên tắc lập, chỉnh lý, cập nhật hồ sơ địa chính
   - Điều 129. Hồ sơ địa chính
@@ -191,7 +191,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 131. Nguyên tắc đăng ký đất đai, tài sản gắn liền với đất
   - Điều 132. Đăng ký lần đầu
   - Điều 133. Đăng ký biến động
-- **Mục 3. CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,**
+- **Mục 3. CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT**
   - Điều 134. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
   - Điều 135. Nguyên tắc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
   - Điều 136. Thẩm quyền cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
@@ -224,7 +224,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 160. Giá đất cụ thể
   - Điều 161. Hội đồng thẩm định bảng giá đất, Hội đồng thẩm định giá đất cụ thể
   - Điều 162. Quyền và nghĩa vụ của tổ chức tư vấn xác định giá đất
-- **Chương XII. HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI**
+- **Chương XII. HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ ĐẤT ĐAI**
   - Điều 163. Hệ thống thông tin quốc gia về đất đai
   - Điều 164. Hạ tầng kỹ thuật công nghệ thông tin và phần mềm của Hệ thống thông tin quốc gia về đất đai
   - Điều 165. Cơ sở dữ liệu quốc gia về đất đai
@@ -296,13 +296,13 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 227. Trình tự, thủ tục cho phép chuyển mục đích sử dụng đất
   - Điều 228. Trình tự, thủ tục giao đất, cho thuê đất đối với trường hợp giao đất, cho thuê đất không đấu giá quyền sử dụng đất, không đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất và trường hợp giao đất, cho thuê đất thông qua đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất
   - Điều 229. Trình tự, thủ tục giao đất, cho thuê đất thông qua đấu giá quyền sử dụng đất
-- **Chương XV. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ,**
-- **Mục 1. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ**
+- **Chương XV. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI; THANH TRA, KIỂM TRA, KIỂM TOÁN; GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI**
+- **Mục 1. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ ĐỐI VỚI QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI**
   - Điều 230. Giám sát của Quốc hội, Mặt trận Tổ quốc Việt Nam, Hội đồng nhân dân các cấp đối với việc quản lý, sử dụng đất đai
   - Điều 231. Giám sát của công dân đối với việc quản lý, sử dụng đất đai
   - Điều 232. Theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai
   - Điều 233. Hệ thống theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai
-- **Mục 2. THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP,**
+- **Mục 2. THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI**
   - Điều 234. Thanh tra, kiểm tra chuyên ngành đất đai, kiểm toán đất đai
   - Điều 235. Hòa giải tranh chấp đất đai
   - Điều 236. Thẩm quyền giải quyết tranh chấp đất đai
@@ -314,7 +314,7 @@ fetched_at: 2026-12-13T05:41:08.217076026+00:00
   - Điều 241. Trách nhiệm trong việc phát hiện, ngăn chặn và xử lý vi phạm pháp luật về quản lý, sử dụng đất đai
   - Điều 242. Tiếp nhận và xử lý vi phạm của thủ trưởng, công chức, viên chức thuộc cơ quan quản lý đất đai các cấp và công chức làm công tác địa chính ở cấp xã
 - **Chương XVI. ĐIỀU KHOẢN THI HÀNH**
-- **Mục 1. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT,**
+- **Mục 1. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI CÓ LIÊN QUAN ĐẾN ĐẤT ĐAI**
   - Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 15/2023/QH15, Luật số 16/2023/QH15 và Luật số 28/2023/QH15
   - Điều 244. Sửa đổi, bổ sung khoản 4 Điều 44 của Luật Thủy sản số 18/2017/QH14
   - Điều 245. Sửa đổi, bổ sung một số điều của Luật Tổ chức chính quyền địa phương số 77/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14, Luật số 47/2019/QH14 và Nghị quyết số 96/2023/QH15
@@ -675,13 +675,9 @@ _44/VBHN-VPQH · Chương I_
 
 11. Phân biệt đối xử về giới trong quản lý, sử dụng đất đai.
 
-### Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC,
+### Chương II. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC, QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI
 
-QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN ĐỐI VỚI ĐẤT ĐAI
-
-#### Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC
-
-LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI
+#### Mục 1. QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU VỀ ĐẤT ĐAI
 
 ##### Điều 12. Sở hữu đất đai
 
@@ -1067,9 +1063,7 @@ _44/VBHN-VPQH · Chương III > Mục 1_
 
 7. Bàn giao lại đất khi Nhà nước có quyết định thu hồi đất theo quy định của pháp luật.
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC
-
-TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT
 
 ##### Điều 32. Quyền và nghĩa vụ của tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước giao đất không thu tiền sử dụng đất
 
@@ -1171,9 +1165,7 @@ b) Đối với đất được Nhà nước giao đất có thu tiền sử d�
 
 3. Quyền sử dụng đất của tổ chức kinh tế là doanh nghiệp khi giải thể, phá sản được xử lý theo quy định của pháp luật về doanh nghiệp, pháp luật về phục hồi, phá sản và quy định khác của pháp luật có liên quan.
 
-#### Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN,
-
-CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT
+#### Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT
 
 ##### Điều 37. Quyền và nghĩa vụ của cá nhân sử dụng đất
 
@@ -1245,13 +1237,7 @@ _44/VBHN-VPQH · Chương III > Mục 3_
 
 Trường hợp cộng đồng dân cư được Nhà nước giao đất không thu tiền sử dụng đất, công nhận quyền sử dụng đất theo hình thức giao đất không thu tiền sử dụng đất thì không có quyền chuyển đổi, chuyển nhượng, tặng cho, cho thuê quyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI
-
-CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ
-
-Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ
-
-NƯỚC NGOÀI SỬ DỤNG ĐẤT
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI, TỔ CHỨC KINH TẾ CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI SỬ DỤNG ĐẤT
 
 ##### Điều 40. Quyền và nghĩa vụ của tổ chức nước ngoài có chức năng ngoại giao
 
@@ -1363,9 +1349,7 @@ Sau khi giải quyết xong việc phân chia thừa kế thì cấp Giấy ch�
 
 5. Người nhận thừa kế trong các trường hợp quy định tại điểm c khoản 3 và khoản 4 Điều này được ủy quyền bằng văn bản cho người khác trông nom hoặc tạm sử dụng đất và thực hiện nghĩa vụ theo quy định của pháp luật về đất đai và quy định khác của pháp luật có liên quan.
 
-#### Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN
-
-CỦA NGƯỜI SỬ DỤNG ĐẤT
+#### Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT
 
 ##### Điều 45. Điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất; nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất
 
@@ -1495,9 +1479,7 @@ _44/VBHN-VPQH · Chương IV > Mục 1_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ
-
-BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT
+#### Mục 2. ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT
 
 ##### Điều 51. Nguyên tắc điều tra, đánh giá đất đai và bảo vệ, cải tạo, phục hồi đất
 
@@ -2665,9 +2647,7 @@ d) Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân d�
 
 8. Chính phủ quy định chi tiết Điều này.
 
-### Chương VII. BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ
-
-KHI NHÀ NƯỚC THU HỒI ĐẤT
+### Chương VII. BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ KHI NHÀ NƯỚC THU HỒI ĐẤT
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -3495,9 +3475,7 @@ Trường hợp người đang có quyền sử dụng đất ở hoặc đất 
 
 7. Chính phủ quy định chi tiết Điều này.
 
-### Chương X. ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,
-
-QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
+### Chương X. ĐĂNG KÝ ĐẤT ĐAI, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
 
 #### Mục 1. HỒ SƠ ĐỊA CHÍNH
 
@@ -3633,9 +3611,7 @@ q) Bán tài sản, điều chuyển, chuyển nhượng quyền sử dụng đ�
 
 3. Các trường hợp đăng ký biến động quy định tại các điểm a, b, i, k, l, m và q khoản 1 Điều này thì trong thời hạn 30 ngày kể từ ngày có biến động, người sử dụng đất phải đăng ký biến động tại cơ quan có thẩm quyền; trường hợp thi hành án thì thời hạn đăng ký biến động được tính từ ngày bàn giao tài sản thi hành án, tài sản bán đấu giá; trường hợp thừa kế quyền sử dụng đất thì thời hạn đăng ký biến động được tính từ ngày phân chia xong quyền sử dụng đất là di sản thừa kế theo quy định của pháp luật về dân sự hoặc kể từ ngày bản án, quyết định của Tòa án có hiệu lực pháp luật.
 
-#### Mục 3. CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,
-
-QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
+#### Mục 3. CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
 
 ##### Điều 134. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
 
@@ -4505,9 +4481,7 @@ a) Tổ chức có đăng ký hoạt động kinh doanh dịch vụ xác định
 
 b) Có ít nhất 03 định giá viên đủ điều kiện hành nghề tư vấn xác định giá đất hoặc 03 thẩm định viên về giá theo quy định của Chính phủ.
 
-### Chương XII. HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI
-
-VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ ĐẤT ĐAI
+### Chương XII. HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ ĐẤT ĐAI
 
 ##### Điều 163. Hệ thống thông tin quốc gia về đất đai
 
@@ -5963,17 +5937,9 @@ c) Ký hợp đồng thuê đất đối với trường hợp thuê đất.
 
 6. Cơ quan có chức năng quản lý đất đai chủ trì, phối hợp với đơn vị tổ chức thực hiện việc đấu giá quyền sử dụng đất và Ủy ban nhân dân cấp xã nơi có đất tổ chức bàn giao đất trên thực địa và trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho người trúng đấu giá quyền sử dụng đất.
 
-### Chương XV. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ,
+### Chương XV. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ VIỆC QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI; THANH TRA, KIỂM TRA, KIỂM TOÁN; GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI
 
-SỬ DỤNG ĐẤT ĐAI; THANH TRA, KIỂM TRA, KIỂM TOÁN;
-
-GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ
-
-XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI
-
-#### Mục 1. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ
-
-ĐỐI VỚI QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI
+#### Mục 1. GIÁM SÁT, THEO DÕI VÀ ĐÁNH GIÁ ĐỐI VỚI QUẢN LÝ, SỬ DỤNG ĐẤT ĐAI
 
 ##### Điều 230. Giám sát của Quốc hội, Mặt trận Tổ quốc Việt Nam, Hội đồng nhân dân các cấp đối với việc quản lý, sử dụng đất đai
 
@@ -6067,9 +6033,7 @@ d) Thông tin cần thiết phải thu nhận bằng các giải pháp công ngh
 
 3. Hệ thống theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai được công khai để các tổ chức, cá nhân tìm hiểu thông tin theo quy định của pháp luật.
 
-#### Mục 2. THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP,
-
-KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI
+#### Mục 2. THANH TRA, KIỂM TRA, KIỂM TOÁN, GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI
 
 ##### Điều 234. Thanh tra, kiểm tra chuyên ngành đất đai, kiểm toán đất đai
 
@@ -6235,9 +6199,7 @@ c) Đối với vi phạm của thủ trưởng cơ quan quản lý đất đai 
 
 ### Chương XVI. ĐIỀU KHOẢN THI HÀNH
 
-#### Mục 1. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT,
-
-NGHỊ QUYẾT CỦA QUỐC HỘI CÓ LIÊN QUAN ĐẾN ĐẤT ĐAI
+#### Mục 1. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI CÓ LIÊN QUAN ĐẾN ĐẤT ĐAI
 
 ##### Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 15/2023/QH15, Luật số 16/2023/QH15 và Luật số 28/2023/QH15
 

@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T06:00:28.968159585+00:00
 - Bản gốc `2019_719 + 720_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/29561/2019_719---720_17-VBHN-VPQH.doc`, sha256 `6d05585e86ad46f51750473e86f5f66766851e8cacf93cfe47154d6008dc354a`
 - Bản gốc `2019_721 + 722_17-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_721 + 722_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/29561/2019_721---722_17-VBHN-VPQH.doc`, sha256 `01e798036a6848dbd3e7a588f92cde8d44240ad64bb8d884b3c9702abaab7c61`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -46,14 +46,14 @@ fetched_at: 2026-12-13T06:00:28.968159585+00:00
   - Điều 7. Nghĩa vụ đăng ký kinh doanh của thương nhân
   - Điều 8. Cơ quan quản lý nhà nước về hoạt động thương mại
   - Điều 9. Hiệp hội thương mại
-- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG**
+- **Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI**
   - Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
   - Điều 11. Nguyên tắc tự do, tự nguyện thỏa thuận trong hoạt động thương mại
   - Điều 12. Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên
   - Điều 13. Nguyên tắc áp dụng tập quán trong hoạt động thương mại
   - Điều 14. Nguyên tắc bảo vệ lợi ích chính đáng của người tiêu dùng
   - Điều 15. Nguyên tắc thừa nhận giá trị pháp lý của thông điệp dữ liệu trong hoạt động thương mại
-- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI**
+- **Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM**
   - Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
   - Điều 17. Quyền của Văn phòng đại diện
   - Điều 18. Nghĩa vụ của Văn phòng đại diện
@@ -209,9 +209,7 @@ _17/VBHN-VPQH · Chương I > Mục 1_
 
 2. Hiệp hội thương mại được tổ chức và hoạt động theo quy định của pháp luật về hội.
 
-#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG
-
-HOẠT ĐỘNG THƯƠNG MẠI
+#### Mục 2. NHỮNG NGUYÊN TẮC CƠ BẢN TRONG HOẠT ĐỘNG THƯƠNG MẠI
 
 ##### Điều 10. Nguyên tắc bình đẳng trước pháp luật của thương nhân trong hoạt động thương mại
 
@@ -253,9 +251,7 @@ _17/VBHN-VPQH · Chương I > Mục 2_
 
 Trong hoạt động thương mại, các thông điệp dữ liệu đáp ứng các điều kiện, tiêu chuẩn kỹ thuật theo quy định của pháp luật thì được thừa nhận có giá trị pháp lý tương đương văn bản.
 
-#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI
-
-HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
+#### Mục 3. THƯƠNG NHÂN NƯỚC NGOÀI HOẠT ĐỘNG THƯƠNG MẠI TẠI VIỆT NAM
 
 ##### Điều 16. Thương nhân nước ngoài hoạt động thương mại tại Việt Nam
 

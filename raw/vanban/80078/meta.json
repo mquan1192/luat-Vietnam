@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80078",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80078&classid=1",
+  "fetched_at": "2026-12-13T09:00:05.622353676Z",
+  "page_sha256": "d3607c1297770d0c2cf006b596bd31b335fe0ed8710bb85e93d1edbdbc31fa8d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "26/2004/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo"
+  },
+  "files": [
+    {
+      "name": "82437_l26qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82437_l26qh.doc",
+      "path": "raw/vanban/80078/82437_l26qh.doc",
+      "sha256": "e52b650a667930caa2a7ff501890721b5b88d87fc38856c8ebff62f4d3b32bbb",
+      "bytes": 54272,
+      "content_type": "application/msword"
+    }
+  ]
+}

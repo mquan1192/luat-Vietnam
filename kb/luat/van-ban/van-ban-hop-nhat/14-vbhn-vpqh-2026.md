@@ -42,36 +42,36 @@ fetched_at: 2026-12-13T05:42:11.224025391+00:00
   - Điều 9. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân đối với hoạt động của Viện kiểm sát nhân dân
   - Điều 10. Giám sát hoạt động của Viện kiểm sát nhân dân
   - Điều 11. Ngày truyền thống, phù hiệu của Viện kiểm sát nhân dân
-- **Chương II. CÁC CÔNG TÁC THỰC HIỆN CHỨC NĂNG, NHIỆM VỤ CỦA**
-- **Mục 1. THỰC HÀNH QUYỀN CÔNG TỐ, KIỂM SÁT VIỆC TIẾP NHẬN,**
+- **Chương II. CÁC CÔNG TÁC THỰC HIỆN CHỨC NĂNG, NHIỆM VỤ CỦA VIỆN KIỂM SÁT NHÂN DÂN**
+- **Mục 1. THỰC HÀNH QUYỀN CÔNG TỐ, KIỂM SÁT VIỆC TIẾP NHẬN, GIẢI QUYẾT TỐ GIÁC, TIN BÁOVỀ TỘI PHẠM VÀ KIẾN NGHỊ KHỞI TỐ**
   - Điều 12. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong việc giải quyết tố giác, tin báo về tội phạm và kiến nghị khởi tố
   - Điều 13. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc tiếp nhận, giải quyết tố giác, tin báo về tội phạm và kiến nghị khởi tố
-- **Mục 2. THỰC HÀNH QUYỀN CÔNG TỐ**
+- **Mục 2. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT ĐIỀU TRA VỤ ÁN HÌNH SỰ**
   - Điều 14. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn điều tra vụ án hình sự
   - Điều 15. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát điều tra vụ án hình sự
-- **Mục 3. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT**
+- **Mục 3. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT HOẠT ĐỘNG TƯ PHÁP TRONG GIAI ĐOẠN TRUY TỐ**
   - Điều 16. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn truy tố
   - Điều 17. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát hoạt động tư pháp trong giai đoạn truy tố
-- **Mục 4. THỰC HÀNH QUYỀN CÔNG TỐ**
+- **Mục 4. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT XÉT XỬ VỤ ÁN HÌNH SỰ**
   - Điều 18. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn xét xử vụ án hình sự
   - Điều 19. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát xét xử vụ án hình sự
-- **Mục 5. CÔNG TÁC ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA**
+- **Mục 5. CÔNG TÁC ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA VIỆN KIỂM SÁT NHÂN DÂN**
   - Điều 20. Thẩm quyền điều tra của Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Cơ quan điều tra Viện kiểm sát quân sự trung ương
   - Điều 21. Thực hành quyền công tố và kiểm sát việc tuân theo pháp luật của Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Cơ quan điều tra Viện kiểm sát quân sự trung ương
-- **Mục 6. KIỂM SÁT VIỆC TẠM GIỮ, TẠM GIAM,**
+- **Mục 6. KIỂM SÁT VIỆC TẠM GIỮ, TẠM GIAM, THI HÀNH ÁN HÌNH SỰ**
   - Điều 22. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc tạm giữ, tạm giam
   - Điều 23. Giải quyết khiếu nại, tố cáo trong hoạt động tạm giữ, tạm giam
   - Điều 24. Trách nhiệm thực hiện yêu cầu, kiến nghị, kháng nghị, quyết định của Viện kiểm sát nhân dân trong việc tạm giữ, tạm giam
   - Điều 25. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc thi hành án hình sự
   - Điều 26. Trách nhiệm thực hiện yêu cầu, kiến nghị, kháng nghị, quyết định của Viện kiểm sát nhân dân trong việc thi hành án hình sự
-- **Mục 7. KIỂM SÁT VIỆC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH, VỤ VIỆC**
+- **Mục 7. KIỂM SÁT VIỆC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH, VỤ VIỆC DÂN SỰ, HÔN NHÂN VÀ GIA ĐÌNH, KINH DOANH, THƯƠNG MẠI, LAO ĐỘNG VÀ NHỮNG VIỆC KHÁC THEO QUY ĐỊNH CỦA PHÁP LUẬT; KIỂM SÁT THI HÀNH ÁN DÂN SỰ, THI HÀNH ÁN HÀNH CHÍNH**
   - Điều 27. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc giải quyết vụ án hành chính, vụ việc dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động và những việc khác theo quy định của pháp luật
   - Điều 28. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát thi hành án dân sự, thi hành án hành chính
-- **Mục 8. GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ KIỂM SÁT VIỆC**
+- **Mục 8. GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ KIỂM SÁT VIỆC GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO TRONG HOẠT ĐỘNG TƯ PHÁP**
   - Điều 29. Giải quyết khiếu nại, tố cáo trong hoạt động tư pháp thuộc thẩm quyền của Viện kiểm sát nhân dân
   - Điều 30. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc giải quyết khiếu nại, tố cáo trong hoạt động tư pháp
   - Điều 31. Trách nhiệm báo cáo công tác giải quyết khiếu nại, tố cáo về hoạt động tư pháp của Viện kiểm sát nhân dân tối cao
-- **Mục 9. THỰC HÀNH QUYỀN CÔNG TỐ VÀ**
+- **Mục 9. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT HOẠT ĐỘNG TƯƠNG TRỢ TƯ PHÁP**
   - Điều 32. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong hoạt động tương trợ tư pháp về hình sự
   - Điều 33. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát hoạt động tương trợ tư pháp
 - **Mục 10. THỐNG KÊ TỘI PHẠM VÀ CÁC CÔNG TÁC KHÁC**
@@ -100,13 +100,13 @@ fetched_at: 2026-12-13T05:42:11.224025391+00:00
   - Điều 55. Ủy ban kiểm sát Viện kiểm sát quân sự quân khu và tương đương
   - Điều 56. Cơ cấu tổ chức của Viện kiểm sát quân sự khu vực
   - Điều 57. Thành lập, giải thể Viện kiểm sát quân sự
-- **Chương IV. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ**
+- **Chương IV. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG KHÁC CỦA VIỆN KIỂM SÁT NHÂN DÂN**
 - **Mục 1. NHỮNG QUY ĐỊNH CHUNG**
   - Điều 58. Cán bộ, công chức, viên chức và người lao động khác của Viện kiểm sát nhân dân
   - Điều 59. Trách nhiệm của cán bộ, công chức, viên chức và người lao động khác của Viện kiểm sát nhân dân
   - Điều 60. Điều động, luân chuyển, biệt phái công chức, viên chức của Viện kiểm sát nhân dân
   - Điều 61. Quản lý công chức, viên chức và người lao động khác của Viện kiểm sát nhân dân
-- **Mục 2. VIỆN TRƯỞNG, PHÓ VIỆN TRƯỞNG**
+- **Mục 2. VIỆN TRƯỞNG, PHÓ VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN CÁC CẤP**
   - Điều 62. Viện trưởng Viện kiểm sát nhân dân tối cao
   - Điều 63. Nhiệm vụ, quyền hạn của Viện trưởng Viện kiểm sát nhân dân tối cao
   - Điều 64. Phó Viện trưởng Viện kiểm sát nhân dân tối cao
@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T05:42:11.224025391+00:00
   - Điều 71. Viện trưởng Viện kiểm sát quân sự khu vực
   - Điều 72. Phó Viện trưởng Viện kiểm sát quân sự trung ương, Viện kiểm sát quân sự quân khu và tương đương, Viện kiểm sát quân sự khu vực
   - Điều 73. Trách nhiệm của Viện trưởng, Phó Viện trưởng Viện kiểm sát nhân dân các cấp trong thực hành quyền công tố, kiểm sát hoạt động tư pháp
-- **Mục 3. KIỂM SÁT VIÊN, KIỂM TRA VIÊN**
+- **Mục 3. KIỂM SÁT VIÊN, KIỂM TRA VIÊN CỦA VIỆN KIỂM SÁT NHÂN DÂN**
   - Điều 74. Kiểm sát viên
   - Điều 75. Tiêu chuẩn chung của Kiểm sát viên
   - Điều 76. Ngạch Kiểm sát viên
@@ -138,7 +138,7 @@ fetched_at: 2026-12-13T05:42:11.224025391+00:00
   - Điều 88. Miễn nhiệm Kiểm sát viên
   - Điều 89. Cách chức Kiểm sát viên
   - Điều 90. Kiểm tra viên
-- **Mục 4. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG, ĐIỀU TRA VIÊN VÀ**
+- **Mục 4. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG, ĐIỀU TRA VIÊN VÀ CÁC CHỨC DANH KHÁC CỦA CƠ QUAN ĐIỀU TRA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO, VIỆN KIỂM SÁT QUÂN SỰ TRUNG ƯƠNG**
   - Điều 91. Thủ trưởng, Phó thủ trưởng Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Viện kiểm sát quân sự trung ương
   - Điều 92. Điều tra viên và các chức danh khác của Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Viện kiểm sát quân sự trung ương
 - **Chương V. BẢO ĐẢM HOẠT ĐỘNG CỦA VIỆN KIỂM SÁT NHÂN DÂN**
@@ -348,15 +348,9 @@ _14/VBHN-VPQH · Chương I_
 
 2. Phù hiệu của Viện kiểm sát nhân dân hình tròn, nền đỏ, viền vàng, có tia chìm ly tâm; ở giữa có hình ngôi sao năm cánh nổi màu vàng; hai bên có hình bông lúa; ở dưới có hình thanh kiếm lá chắn; trên nền lá chắn có nửa bánh xe răng màu xanh thẫm và các chữ “KS” màu bạch kim; nửa dưới phù hiệu có hình dải lụa đỏ bao quanh, phía trước có dòng chữ “Cộng hòa xã hội chủ nghĩa Việt Nam”.
 
-### Chương II. CÁC CÔNG TÁC THỰC HIỆN CHỨC NĂNG, NHIỆM VỤ CỦA
+### Chương II. CÁC CÔNG TÁC THỰC HIỆN CHỨC NĂNG, NHIỆM VỤ CỦA VIỆN KIỂM SÁT NHÂN DÂN
 
-VIỆN KIỂM SÁT NHÂN DÂN
-
-#### Mục 1. THỰC HÀNH QUYỀN CÔNG TỐ, KIỂM SÁT VIỆC TIẾP NHẬN,
-
-GIẢI QUYẾT TỐ GIÁC, TIN BÁOVỀ TỘI PHẠM
-
-VÀ KIẾN NGHỊ KHỞI TỐ
+#### Mục 1. THỰC HÀNH QUYỀN CÔNG TỐ, KIỂM SÁT VIỆC TIẾP NHẬN, GIẢI QUYẾT TỐ GIÁC, TIN BÁOVỀ TỘI PHẠM VÀ KIẾN NGHỊ KHỞI TỐ
 
 ##### Điều 12. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong việc giải quyết tố giác, tin báo về tội phạm và kiến nghị khởi tố
 
@@ -396,9 +390,7 @@ d) Khắc phục vi phạm pháp luật và xử lý nghiêm người vi phạm.
 
 6. Thực hiện nhiệm vụ, quyền hạn khác trong kiểm sát việc tiếp nhận, giải quyết tố giác, tin báo về tội phạm và kiến nghị khởi tố theo quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 2. THỰC HÀNH QUYỀN CÔNG TỐ
-
-VÀ KIỂM SÁT ĐIỀU TRA VỤ ÁN HÌNH SỰ
+#### Mục 2. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT ĐIỀU TRA VỤ ÁN HÌNH SỰ
 
 ##### Điều 14. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn điều tra vụ án hình sự
 
@@ -446,9 +438,7 @@ _14/VBHN-VPQH · Chương II > Mục 2_
 
 8. Thực hiện nhiệm vụ, quyền hạn khác trong kiểm sát điều tra vụ án hình sự theo quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 3. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT
-
-HOẠT ĐỘNG TƯ PHÁP TRONG GIAI ĐOẠN TRUY TỐ
+#### Mục 3. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT HOẠT ĐỘNG TƯ PHÁP TRONG GIAI ĐOẠN TRUY TỐ
 
 ##### Điều 16. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn truy tố
 
@@ -482,9 +472,7 @@ _14/VBHN-VPQH · Chương II > Mục 3_
 
 3. Thực hiện nhiệm vụ, quyền hạn khác trong kiểm sát hoạt động tư pháp theo quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 4. THỰC HÀNH QUYỀN CÔNG TỐ
-
-VÀ KIỂM SÁT XÉT XỬ VỤ ÁN HÌNH SỰ
+#### Mục 4. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT XÉT XỬ VỤ ÁN HÌNH SỰ
 
 ##### Điều 18. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong giai đoạn xét xử vụ án hình sự
 
@@ -514,9 +502,7 @@ _14/VBHN-VPQH · Chương II > Mục 4_
 
 6. Thực hiện quyền yêu cầu, kiến nghị và nhiệm vụ, quyền hạn khác trong kiểm sát xét xử vụ án hình sự theo quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 5. CÔNG TÁC ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA
-
-VIỆN KIỂM SÁT NHÂN DÂN
+#### Mục 5. CÔNG TÁC ĐIỀU TRA CỦA CƠ QUAN ĐIỀU TRA VIỆN KIỂM SÁT NHÂN DÂN
 
 ##### Điều 20. Thẩm quyền điều tra của Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Cơ quan điều tra Viện kiểm sát quân sự trung ương
 
@@ -530,9 +516,7 @@ _14/VBHN-VPQH · Chương II > Mục 5_
 
 Viện kiểm sát nhân dân tối cao, Viện kiểm sát quân sự trung ương thực hành quyền công tố và kiểm sát việc tuân theo pháp luật trong việc tiếp nhận, giải quyết tố giác, tin báo về tội phạm và kiến nghị khởi tố; việc khởi tố, điều tra của Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Cơ quan điều tra Viện kiểm sát quân sự trung ương theo quy định tại các điều 12, 13, 14 và 15 của Luật này và quy định của Bộ luật Tố tụng hình sự.
 
-#### Mục 6. KIỂM SÁT VIỆC TẠM GIỮ, TẠM GIAM,
-
-THI HÀNH ÁN HÌNH SỰ
+#### Mục 6. KIỂM SÁT VIỆC TẠM GIỮ, TẠM GIAM, THI HÀNH ÁN HÌNH SỰ
 
 ##### Điều 22. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc tạm giữ, tạm giam
 
@@ -620,13 +604,7 @@ _14/VBHN-VPQH · Chương II > Mục 6_
 
 3. Đối với kiến nghị, kháng nghị, quyết định, yêu cầu khác của Viện kiểm sát nhân dân trong việc thi hành án hình sự thì cơ quan, tổ chức, cá nhân có thẩm quyền phải xem xét, giải quyết, trả lời hoặc thi hành theo quy định của Luật Thi hành án hình sự.
 
-#### Mục 7. KIỂM SÁT VIỆC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH, VỤ VIỆC
-
-DÂN SỰ, HÔN NHÂN VÀ GIA ĐÌNH, KINH DOANH, THƯƠNG MẠI,
-
-LAO ĐỘNG VÀ NHỮNG VIỆC KHÁC THEO QUY ĐỊNH CỦA PHÁP LUẬT;
-
-KIỂM SÁT THI HÀNH ÁN DÂN SỰ, THI HÀNH ÁN HÀNH CHÍNH
+#### Mục 7. KIỂM SÁT VIỆC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH, VỤ VIỆC DÂN SỰ, HÔN NHÂN VÀ GIA ĐÌNH, KINH DOANH, THƯƠNG MẠI, LAO ĐỘNG VÀ NHỮNG VIỆC KHÁC THEO QUY ĐỊNH CỦA PHÁP LUẬT; KIỂM SÁT THI HÀNH ÁN DÂN SỰ, THI HÀNH ÁN HÀNH CHÍNH
 
 ##### Điều 27. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi kiểm sát việc giải quyết vụ án hành chính, vụ việc dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động và những việc khác theo quy định của pháp luật
 
@@ -680,9 +658,7 @@ Yêu cầu quy định tại các điểm a, b và d khoản này phải đượ
 
 9. Thực hiện nhiệm vụ, quyền hạn khác trong kiểm sát thi hành án dân sự, thi hành án hành chính theo quy định của pháp luật.
 
-#### Mục 8. GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ KIỂM SÁT VIỆC
-
-GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO TRONG HOẠT ĐỘNG TƯ PHÁP
+#### Mục 8. GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ KIỂM SÁT VIỆC GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO TRONG HOẠT ĐỘNG TƯ PHÁP
 
 ##### Điều 29. Giải quyết khiếu nại, tố cáo trong hoạt động tư pháp thuộc thẩm quyền của Viện kiểm sát nhân dân
 
@@ -746,9 +722,7 @@ _14/VBHN-VPQH · Chương II > Mục 8_
 
 Viện kiểm sát nhân dân tối cao chủ trì, phối hợp với Tòa án nhân dân tối cao, Bộ Công an, Bộ Quốc phòng, Bộ Tư pháp hướng dẫn thực hiện quy định tại khoản này.
 
-#### Mục 9. THỰC HÀNH QUYỀN CÔNG TỐ VÀ
-
-KIỂM SÁT HOẠT ĐỘNG TƯƠNG TRỢ TƯ PHÁP
+#### Mục 9. THỰC HÀNH QUYỀN CÔNG TỐ VÀ KIỂM SÁT HOẠT ĐỘNG TƯƠNG TRỢ TƯ PHÁP
 
 ##### Điều 32. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân khi thực hành quyền công tố trong hoạt động tương trợ tư pháp về hình sự
 
@@ -1078,9 +1052,7 @@ _14/VBHN-VPQH · Chương III_
 
 Việc thành lập, giải thể Viện kiểm sát quân sự quân khu và tương đương, Viện kiểm sát quân sự khu vực do Viện trưởng Viện kiểm sát nhân dân tối cao thống nhất với Bộ trưởng Bộ Quốc phòng trình Ủy ban Thường vụ Quốc hội quyết định.
 
-### Chương IV. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ
-
-NGƯỜI LAO ĐỘNG KHÁC CỦA VIỆN KIỂM SÁT NHÂN DÂN
+### Chương IV. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG KHÁC CỦA VIỆN KIỂM SÁT NHÂN DÂN
 
 #### Mục 1. NHỮNG QUY ĐỊNH CHUNG
 
@@ -1152,9 +1124,7 @@ _14/VBHN-VPQH · Chương IV > Mục 1_
 
 2. Viện trưởng các Viện kiểm sát nhân dân khác trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm quản lý công chức và người lao động khác của Viện kiểm sát theo quy định của Luật này và theo sự phân công, phân cấp của Viện trưởng Viện kiểm sát nhân dân tối cao.
 
-#### Mục 2. VIỆN TRƯỞNG, PHÓ VIỆN TRƯỞNG
-
-VIỆN KIỂM SÁT NHÂN DÂN CÁC CẤP
+#### Mục 2. VIỆN TRƯỞNG, PHÓ VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN CÁC CẤP
 
 ##### Điều 62. Viện trưởng Viện kiểm sát nhân dân tối cao
 
@@ -1308,9 +1278,7 @@ _14/VBHN-VPQH · Chương IV > Mục 2_
 
 Khi thực hành quyền công tố, kiểm sát hoạt động tư pháp, Viện trưởng, Phó Viện trưởng Viện kiểm sát nhân dân phải nghiêm chỉnh chấp hành Hiến pháp, pháp luật và phải chịu trách nhiệm trước pháp luật về những hành vi, quyết định của mình trong việc khởi tố, bắt, giam, giữ, truy tố, tranh tụng, kháng nghị và các hành vi, quyết định khác thuộc thẩm quyền; nếu làm trái pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường, bồi hoàn theo quy định của pháp luật.
 
-#### Mục 3. KIỂM SÁT VIÊN, KIỂM TRA VIÊN
-
-CỦA VIỆN KIỂM SÁT NHÂN DÂN
+#### Mục 3. KIỂM SÁT VIÊN, KIỂM TRA VIÊN CỦA VIỆN KIỂM SÁT NHÂN DÂN
 
 ##### Điều 74. Kiểm sát viên
 
@@ -1586,9 +1554,7 @@ d) Thực hiện các nhiệm vụ, quyền hạn khác theo sự phân công c�
 
 5. Kiểm tra viên chịu trách nhiệm trước pháp luật, trước Kiểm sát viên và trước Viện trưởng Viện kiểm sát nhân dân về việc thực hiện nhiệm vụ, quyền hạn của mình; nếu có hành vi vi phạm pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý hành chính hoặc bị truy cứu trách nhiệm hình sự.
 
-#### Mục 4. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG, ĐIỀU TRA VIÊN VÀ
-
-CÁC CHỨC DANH KHÁC CỦA CƠ QUAN ĐIỀU TRA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO, VIỆN KIỂM SÁT QUÂN SỰ TRUNG ƯƠNG
+#### Mục 4. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG, ĐIỀU TRA VIÊN VÀ CÁC CHỨC DANH KHÁC CỦA CƠ QUAN ĐIỀU TRA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO, VIỆN KIỂM SÁT QUÂN SỰ TRUNG ƯƠNG
 
 ##### Điều 91. Thủ trưởng, Phó thủ trưởng Cơ quan điều tra Viện kiểm sát nhân dân tối cao, Viện kiểm sát quân sự trung ương
 

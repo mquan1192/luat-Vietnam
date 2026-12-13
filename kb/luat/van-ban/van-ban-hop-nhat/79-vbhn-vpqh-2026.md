@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 13. Nhà ở thuộc tài sản công
   - Điều 14. Đại diện chủ sở hữu nhà ở thuộc tài sản công
   - Điều 15. Trách nhiệm của đại diện chủ sở hữu nhà ở thuộc tài sản công
-- **Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM**
+- **Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI**
   - Điều 16. Khu vực tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
   - Điều 17. Tổ chức, cá nhân nước ngoài được sở hữu nhà ở và hình thức được sở hữu nhà ở tại Việt Nam
   - Điều 18. Điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
@@ -57,12 +57,12 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 20. Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
   - Điều 21. Nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
   - Điều 22. Các trường hợp tổ chức, cá nhân nước ngoài không được cấp Giấy chứng nhận đối với nhà ở
-- **Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA,**
+- **Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA, CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH**
 - **Mục 1. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA**
   - Điều 23. Căn cứ xây dựng Chiến lược phát triển nhà ở quốc gia
   - Điều 24. Nội dung Chiến lược phát triển nhà ở quốc gia
   - Điều 25. Kỳ Chiến lược phát triển nhà ở quốc gia và thẩm quyền phê duyệt Chiến lược phát triển nhà ở quốc gia
-- **Mục 2. CHƯƠNG TRÌNH,**
+- **Mục 2. CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH**
   - Điều 26. Căn cứ xây dựng và kỳ chương trình, kế hoạch phát triển nhà ở cấp tỉnh
   - Điều 27. Nội dung chương trình, kế hoạch phát triển nhà ở cấp tỉnh
   - Điều 28. Điều chỉnh chương trình, kế hoạch phát triển nhà ở cấp tỉnh
@@ -109,11 +109,11 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 61. Kiểm định, đánh giá chất lượng nhà chung cư
   - Điều 62. Các hình thức cải tạo, xây dựng lại nhà chung cư
   - Điều 63. Cơ chế ưu đãi để thực hiện dự án đầu tư cải tạo, xây dựng lại nhà chung cư
-- **Mục 2. QUY HOẠCH, KẾ HOẠCH**
+- **Mục 2. QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
   - Điều 64. Yêu cầu về quy hoạch để cải tạo, xây dựng lại nhà chung cư
   - Điều 65. Yêu cầu về kế hoạch cải tạo, xây dựng lại nhà chung cư
   - Điều 66. Nội dung kế hoạch cải tạo, xây dựng lại nhà chung cư
-- **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN**
+- **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
   - Điều 67. Quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư
   - Điều 68. Chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư
   - Điều 69. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư
@@ -131,7 +131,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 77. Hình thức thực hiện chính sách hỗ trợ về nhà ở xã hội
   - Điều 78. Điều kiện được hưởng chính sách hỗ trợ về nhà ở xã hội
   - Điều 79. Nguyên tắc thực hiện chính sách hỗ trợ về nhà ở xã hội
-- **Mục 2. PHÁT TRIỂN NHÀ Ở XÃ HỘI**
+- **Mục 2. PHÁT TRIỂN NHÀ Ở XÃ HỘI ĐỂ BÁN, CHO THUÊ MUA, CHO THUÊ**
   - Điều 80. Hình thức phát triển nhà ở xã hội
   - Điều 81. Loại hình dự án và yêu cầu đối với dự án đầu tư xây dựng nhà ở xã hội
   - Điều 82. Loại nhà và tiêu chuẩn diện tích nhà ở xã hội
@@ -143,7 +143,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 88. Nguyên tắc bán, cho thuê mua, cho thuê nhà ở xã hội
   - Điều 89. Bán, cho thuê mua, cho thuê nhà ở xã hội
   - Điều 90. Quản lý vận hành nhà ở xã hội
-- **Mục 3. PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN**
+- **Mục 3. PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN TRONG KHU CÔNG NGHIỆP**
   - Điều 91. Đối tượng được hưởng chính sách hỗ trợ về nhà lưu trú công nhân trong khu công nghiệp
   - Điều 92. Hình thức phát triển nhà lưu trú công nhân trong khu công nghiệp
   - Điều 93. Điều kiện thuê nhà lưu trú công nhân trong khu công nghiệp
@@ -164,7 +164,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 107. Ưu đãi chủ đầu tư dự án đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân
   - Điều 108. Xác định giá bán, giá thuê mua, giá thuê nhà ở cho lực lượng vũ trang nhân dân
   - Điều 109. Nguyên tắc bán, cho thuê mua, cho thuê nhà ở cho lực lượng vũ trang nhân dân và quản lý vận hành nhà ở cho lực lượng vũ trang nhân dân
-- **Mục 5. CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH,**
+- **Mục 5. CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH, CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA NHÀ Ở**
   - Điều 110. Chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa nhà ở
   - Điều 111. Hình thức thực hiện chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa nhà ở
 - **Chương VII. TÀI CHÍNH ĐỂ PHÁT TRIỂN NHÀ Ở**
@@ -208,7 +208,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 142. Phần sở hữu riêng và phần sở hữu chung trong nhà chung cư
   - Điều 143. Cách xác định diện tích sử dụng căn hộ, phần diện tích khác trong nhà chung cư; phân hạng nhà chung cư
   - Điều 144. Chỗ để xe của nhà chung cư
-- **Mục 2. HỘI NGHỊ NHÀ CHUNG CƯ**
+- **Mục 2. HỘI NGHỊ NHÀ CHUNG CƯ VÀ BAN QUẢN TRỊ NHÀ CHUNG CƯ**
   - Điều 145. Hội nghị nhà chung cư
   - Điều 146. Ban quản trị nhà chung cư
   - Điều 147. Quyền của Ban quản trị nhà chung cư
@@ -217,12 +217,12 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 149. Đơn vị quản lý vận hành nhà chung cư
   - Điều 150. Điều kiện của đơn vị quản lý vận hành nhà chung cư
   - Điều 151. Giá dịch vụ quản lý vận hành nhà chung cư
-- **Mục 4. QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ**
+- **Mục 4. QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ CỦA NHÀ CHUNG CƯ CÓ NHIỀU CHỦ SỞ HỮU**
   - Điều 152. Kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
   - Điều 153. Quản lý, bàn giao kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
   - Điều 154. Cưỡng chế bàn giao kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
   - Điều 155. Sử dụng kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
-- **Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG**
+- **Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ**
   - Điều 156. Công trình hạ tầng kỹ thuật khu vực có nhà chung cư phải bàn giao và thời điểm bàn giao
   - Điều 157. Bàn giao, tiếp nhận và quản lý công trình hạ tầng kỹ thuật khu vực có nhà chung cư
   - Điều 158. Quản lý, khai thác, sử dụng công trình hạ tầng kỹ thuật khu vực có nhà chung cư sau khi bàn giao
@@ -249,7 +249,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 174. Thuê mua nhà ở
   - Điều 175. Quyền và nghĩa vụ của bên thuê mua nhà ở
   - Điều 176. Các trường hợp chấm dứt hợp đồng thuê mua và thu hồi nhà ở cho thuê mua
-- **Mục 5. TẶNG CHO, ĐỔI, GÓP VỐN,**
+- **Mục 5. TẶNG CHO, ĐỔI, GÓP VỐN, CHO MƯỢN, CHO Ở NHỜ NHÀ Ở**
   - Điều 177. Tặng cho nhà ở
   - Điều 178. Đổi nhà ở
   - Điều 179. Góp vốn bằng nhà ở
@@ -270,7 +270,7 @@ fetched_at: 2026-12-13T05:39:51.202059860+00:00
   - Điều 191. Trách nhiệm của Bộ Xây dựng
   - Điều 192. (được bãi bỏ)
   - Điều 193. Đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở
-- **Chương XII. GIẢI QUYẾT TRANH CHẤP**
+- **Chương XII. GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở**
   - Điều 194. Giải quyết tranh chấp về nhà ở
   - Điều 195. Xử lý vi phạm pháp luật về nhà ở
 - **Chương XIII. ĐIỀU KHOẢN THI HÀNH**
@@ -646,9 +646,7 @@ h) Trách nhiệm khác theo quy định của pháp luật.
 
 4. Chính phủ quy định chi tiết trách nhiệm của cơ quan quản lý nhà ở, đơn vị quản lý vận hành trong việc quản lý, sử dụng nhà ở thuộc tài sản công.
 
-#### Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM
-
-CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
+#### Mục 3. SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
 
 ##### Điều 16. Khu vực tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
 
@@ -760,9 +758,7 @@ a) Để cho tổ chức, cá nhân thuộc trường hợp được sở hữu 
 
 b) Tặng cho hoặc bán nhà ở này cho tổ chức, cá nhân thuộc trường hợp được sở hữu nhà ở tại Việt Nam để hưởng giá trị.
 
-### Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA,
-
-CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
+### Chương III. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA, CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
 
 #### Mục 1. CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA
 
@@ -808,9 +804,7 @@ _79/VBHN-VPQH · Chương III > Mục 1_
 
 4. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức xây dựng và phê duyệt chương trình, kế hoạch phát triển nhà ở cấp tỉnh theo quy định của Luật này để triển khai thực hiện Chiến lược phát triển nhà ở quốc gia.
 
-#### Mục 2. CHƯƠNG TRÌNH,
-
-KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
+#### Mục 2. CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH
 
 ##### Điều 26. Căn cứ xây dựng và kỳ chương trình, kế hoạch phát triển nhà ở cấp tỉnh
 
@@ -1636,9 +1630,7 @@ d) Được hỗ trợ kinh phí từ ngân sách địa phương để xây d�
 
 3. Chính phủ quy định chi tiết điểm a và điểm b khoản 1 Điều này.
 
-#### Mục 2. QUY HOẠCH, KẾ HOẠCH
-
-CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
+#### Mục 2. QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
 
 ##### Điều 64. Yêu cầu về quy hoạch để cải tạo, xây dựng lại nhà chung cư
 
@@ -1682,11 +1674,7 @@ Trường hợp cải tạo, xây dựng lại khu chung cư thì phải dự ki
 
 3. Trách nhiệm của cơ quan chức năng và Ủy ban nhân dân các cấp trong việc thực hiện kế hoạch cải tạo, xây dựng lại nhà chung cư.
 
-#### Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN
-
-CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO,
-
-XÂY DỰNG LẠI NHÀ CHUNG CƯ
+#### Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
 
 ##### Điều 67. Quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư
 
@@ -2064,9 +2052,7 @@ e) Trường hợp hộ gia đình có nhiều đối tượng được hưởng
 
 3. Quy định tại Mục 2 Chương này không áp dụng cho việc phát triển nhà lưu trú công nhân trong khu công nghiệp, việc phát triển nhà ở cho lực lượng vũ trang nhân dân, cá nhân tự xây dựng hoặc cải tạo, sửa chữa nhà ở, trừ trường hợp các mục 3, 4 và 5 Chương này có quy định dẫn chiếu áp dụng quy định tại Mục 2 Chương này.
 
-#### Mục 2. PHÁT TRIỂN NHÀ Ở XÃ HỘI
-
-ĐỂ BÁN, CHO THUÊ MUA, CHO THUÊ
+#### Mục 2. PHÁT TRIỂN NHÀ Ở XÃ HỘI ĐỂ BÁN, CHO THUÊ MUA, CHO THUÊ
 
 ##### Điều 80. Hình thức phát triển nhà ở xã hội
 
@@ -2332,9 +2318,7 @@ c) Nhà ở xã hội để bán thì người mua nhà ở tự thực hiện v
 
 4. Đơn vị quản lý vận hành nhà ở xã hội được quyền kinh doanh các dịch vụ khác trong khu nhà ở xã hội mà không bị luật cấm để giảm giá dịch vụ quản lý vận hành nhà ở.
 
-#### Mục 3. PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN
-
-TRONG KHU CÔNG NGHIỆP
+#### Mục 3. PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN TRONG KHU CÔNG NGHIỆP
 
 ##### Điều 91. Đối tượng được hưởng chính sách hỗ trợ về nhà lưu trú công nhân trong khu công nghiệp
 
@@ -2522,9 +2506,7 @@ _79/VBHN-VPQH · Chương VI > Mục 4_
 
 3. Chính phủ quy định trình tự, thủ tục bán, cho thuê mua, cho thuê nhà ở cho lực lượng vũ trang nhân dân.
 
-#### Mục 5. CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH,
-
-CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA NHÀ Ở
+#### Mục 5. CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH, CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA NHÀ Ở
 
 ##### Điều 110. Chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa nhà ở
 
@@ -3206,9 +3188,7 @@ c) Chủ đầu tư dự án đầu tư xây dựng nhà ở phải bàn giao ch
 
 4. Việc quản lý vận hành chỗ để xe được thực hiện theo Quy chế quản lý, sử dụng nhà chung cư.
 
-#### Mục 2. HỘI NGHỊ NHÀ CHUNG CƯ
-
-VÀ BAN QUẢN TRỊ NHÀ CHUNG CƯ
+#### Mục 2. HỘI NGHỊ NHÀ CHUNG CƯ VÀ BAN QUẢN TRỊ NHÀ CHUNG CƯ
 
 ##### Điều 145. Hội nghị nhà chung cư
 
@@ -3380,9 +3360,7 @@ a) Thu kinh phí quản lý vận hành nhà chung cư thuộc tài sản công 
 
 b) Làm cơ sở để các bên tham khảo khi thỏa thuận giá dịch vụ quản lý vận hành đối với nhà ở không thuộc tài sản công hoặc trong trường hợp có tranh chấp về giá dịch vụ giữa đơn vị quản lý vận hành nhà chung cư với chủ sở hữu, người sử dụng nhà chung cư; trường hợp không thỏa thuận được giá dịch vụ quản lý vận hành nhà chung cư thì áp dụng mức giá trong khung giá dịch vụ do Ủy ban nhân dân cấp tỉnh ban hành.
 
-#### Mục 4. QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ
-
-CỦA NHÀ CHUNG CƯ CÓ NHIỀU CHỦ SỞ HỮU
+#### Mục 4. QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ CỦA NHÀ CHUNG CƯ CÓ NHIỀU CHỦ SỞ HỮU
 
 ##### Điều 152. Kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
 
@@ -3460,9 +3438,7 @@ b) Đối với phần kinh phí bảo trì của khu kinh doanh dịch vụ th�
 
 6. Đối với nhà chung cư không bắt buộc thành lập Ban quản trị nhà chung cư theo quy định của Luật này thì chủ sở hữu, người sử dụng nhà chung cư thống nhất cử người đại diện quản lý tài khoản kinh phí bảo trì, việc sử dụng kinh phí bảo trì.
 
-#### Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG
-
-KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
+#### Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
 
 ##### Điều 156. Công trình hạ tầng kỹ thuật khu vực có nhà chung cư phải bàn giao và thời điểm bàn giao
 
@@ -3808,9 +3784,7 @@ g) Trường hợp khác quy định tại khoản 3 Điều này.
 
 3. Bên thuê mua nhà ở không thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều này được chấm dứt hợp đồng thuê mua theo thỏa thuận trong hợp đồng; trường hợp đã nhận bàn giao nhà ở thì phải trả lại nhà ở này cho bên cho thuê mua.
 
-#### Mục 5. TẶNG CHO, ĐỔI, GÓP VỐN,
-
-CHO MƯỢN, CHO Ở NHỜ NHÀ Ở
+#### Mục 5. TẶNG CHO, ĐỔI, GÓP VỐN, CHO MƯỢN, CHO Ở NHỜ NHÀ Ở
 
 ##### Điều 177. Tặng cho nhà ở
 
@@ -4072,9 +4046,7 @@ _79/VBHN-VPQH · Chương XI_
 
 2. Bộ trưởng Bộ Xây dựng ban hành chương trình, nội dung đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở cho công chức, viên chức làm việc trong lĩnh vực nhà ở trên phạm vi cả nước.
 
-### Chương XII. GIẢI QUYẾT TRANH CHẤP
-
-VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở
+### Chương XII. GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở
 
 ##### Điều 194. Giải quyết tranh chấp về nhà ở
 

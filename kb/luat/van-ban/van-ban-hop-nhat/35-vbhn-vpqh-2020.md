@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:57:33.079562400+00:00
 - Bản gốc `2021_475 + 476_35-VBHN-VPQH.doc`: lưu tại `raw/congbao/33457/2021_475---476_35-VBHN-VPQH.doc`, sha256 `b6d7d9029cf302c8370c144890518bb2740988603c41f2d3cbae4199937e6903`
 - Bản gốc `2021_477 + 478_35-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_477 + 478_35-VBHN-VPQH.doc`: lưu tại `raw/congbao/33457/2021_477---478_35-VBHN-VPQH.doc`, sha256 `5c5a3e46240e8838a23cde673d564056ee49894e3e70ba6d90b1529b7b8757e5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -56,14 +56,14 @@ fetched_at: 2026-12-13T05:57:33.079562400+00:00
   - Điều 16. Phân loại và phân cấp công trình thủy lợi
   - Điều 17. Yêu cầu trong đầu tư xây dựng công trình thủy lợi
   - Điều 18. Đầu tư xây dựng đập, hồ chứa nước
-- **Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ**
+- **Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI**
 - **Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI**
   - Điều 19. Nguyên tắc quản lý, khai thác công trình thủy lợi
   - Điều 20. Nội dung quản lý, khai thác công trình thủy lợi
   - Điều 21. Trách nhiệm quản lý công trình thủy lợi
   - Điều 22. Trách nhiệm của chủ sở hữu, chủ quản lý công trình thủy lợi
   - Điều 23. Tổ chức và phương thức khai thác công trình thủy lợi
-- **Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA**
+- **Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI**
   - Điều 24. Quy trình vận hành công trình thủy lợi
   - Điều 25. Vận hành công trình thủy lợi phục vụ sản xuất nông nghiệp
   - Điều 26. Vận hành công trình thủy lợi khi xảy ra hạn hán, thiếu nước, xâm nhập mặn, lũ, ngập lụt, úng
@@ -451,9 +451,7 @@ d) Đối với đập, hồ chứa nước lớn có tràn tự do phải lắp
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ
-
-VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+### Chương IV. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
 
 #### Mục 1. QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI
 
@@ -563,9 +561,7 @@ b) Công trình thủy lợi không thuộc trường hợp quy định tại đ
 
 4. Đối với công trình thủy lợi do tổ chức, cá nhân tự đầu tư xây dựng thì tổ chức, cá nhân đó quyết định phương thức khai thác.
 
-#### Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA
-
-THỦY ĐIỆN PHỤC VỤ THỦY LỢI
+#### Mục 2. VẬN HÀNH CÔNG TRÌNH THỦY LỢI, HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
 
 ##### Điều 24. Quy trình vận hành công trình thủy lợi
 

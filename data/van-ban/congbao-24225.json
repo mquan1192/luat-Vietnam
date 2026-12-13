@@ -253,12 +253,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "HỘ KINH DOANH, KHỞI NGHIỆP SÁNG TẠO, THAM GIA CỤM",
-        "LIÊN KẾT NGÀNH, CHUỖI GIÁ TRỊ"
-      ]
+      "tieu_de": "HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA CHUYỂN ĐỔI TỪ HỘ KINH DOANH, KHỞI NGHIỆP SÁNG TẠO, THAM GIA CỤM LIÊN KẾT NGÀNH, CHUỖI GIÁ TRỊ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -349,10 +345,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ",
-      "noi_dung": [
-        "DOANH NGHIỆP NHỎ VÀ VỪA"
-      ]
+      "tieu_de": "TRÁCH NHIỆM TRONG HOẠT ĐỘNG HỖ TRỢ DOANH NGHIỆP NHỎ VÀ VỪA"
     },
     {
       "kind": "dieu",

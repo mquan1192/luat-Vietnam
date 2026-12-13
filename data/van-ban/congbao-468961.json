@@ -59,11 +59,8 @@
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ"
-      ]
+      "tieu_de": "PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -435,11 +432,8 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG"
-      ]
+      "tieu_de": "CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -1251,11 +1245,8 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "CỦA BỊ HẠI, ĐƯƠNG SỰ"
-      ]
+      "tieu_de": "BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -2111,11 +2102,8 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG,",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "THỜI HẠN VÀ CHI PHÍ TỐ TỤNG"
-      ]
+      "tieu_de": "HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -2908,12 +2896,8 @@
     {
       "kind": "chuong",
       "so": "XII",
-      "tieu_de": "LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI,",
-        "NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG"
-      ]
+      "tieu_de": "LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "dieu",
@@ -3129,11 +3113,8 @@
     {
       "kind": "chuong",
       "so": "XIV",
-      "tieu_de": "KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI,",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "XEM XÉT DẤU VẾT TRÊN THÂN THỂ, THỰC NGHIỆM ĐIỀU TRA"
-      ]
+      "tieu_de": "KHÁM NGHIỆM HIỆN TRƯỜNG, KHÁM NGHIỆM TỬ THI, XEM XÉT DẤU VẾT TRÊN THÂN THỂ, THỰC NGHIỆM ĐIỀU TRA",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "dieu",
@@ -5255,19 +5236,13 @@
     {
       "kind": "phan",
       "so": "năm",
-      "tieu_de": "MỘT SỐ QUY ĐỊNH VỀ THI HÀNH",
-      "noi_dung": [
-        "BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN"
-      ]
+      "tieu_de": "MỘT SỐ QUY ĐỊNH VỀ THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN"
     },
     {
       "kind": "chuong",
       "so": "XXIII",
-      "tieu_de": "BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY",
-      "vi_tri": "Phần thứ năm",
-      "noi_dung": [
-        "VÀ THẨM QUYỀN RA QUYẾT ĐỊNH THI HÀNH ÁN"
-      ]
+      "tieu_de": "BẢN ÁN, QUYẾT ĐỊNH ĐƯỢC THI HÀNH NGAY VÀ THẨM QUYỀN RA QUYẾT ĐỊNH THI HÀNH ÁN",
+      "vi_tri": "Phần thứ năm"
     },
     {
       "kind": "dieu",
@@ -5314,11 +5289,8 @@
     {
       "kind": "chuong",
       "so": "XXIV",
-      "tieu_de": "MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ",
-      "vi_tri": "Phần thứ năm",
-      "noi_dung": [
-        "TRƯỚC THỜI HẠN CÓ ĐIỀU KIỆN, XÓA ÁN TÍCH"
-      ]
+      "tieu_de": "MỘT SỐ THỦ TỤC VỀ THI HÀNH ÁN TỬ HÌNH, XÉT THA TÙ TRƯỚC THỜI HẠN CÓ ĐIỀU KIỆN, XÓA ÁN TÍCH",
+      "vi_tri": "Phần thứ năm"
     },
     {
       "kind": "dieu",
@@ -5391,10 +5363,7 @@
     {
       "kind": "phan",
       "so": "sáu",
-      "tieu_de": "XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH",
-      "noi_dung": [
-        "ĐÃ CÓ HIỆU LỰC PHÁP LUẬT"
-      ]
+      "tieu_de": "XÉT LẠI BẢN ÁN VÀ QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT"
     },
     {
       "kind": "chuong",
@@ -5799,11 +5768,8 @@
     {
       "kind": "chuong",
       "so": "XXVII",
-      "tieu_de": "THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO"
-      ]
+      "tieu_de": "THỦ TỤC XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5924,10 +5890,9 @@
     {
       "kind": "chuong",
       "so": "XXIX",
-      "tieu_de": "THỦ TỤC TỐ TỤNG TRUY CỨU",
+      "tieu_de": "THỦ TỤC TỐ TỤNG TRUY CỨU TRÁCH NHIỆM HÌNH SỰ PHÁP NHÂN",
       "vi_tri": "Phần thứ bảy",
       "noi_dung": [
-        "TRÁCH NHIỆM HÌNH SỰ PHÁP NHÂN",
         "Điều 431. Phạm vi áp dụng",
         "Thủ tục tố tụng đối với pháp nhân bị tố giác, báo tin về tội phạm, kiến nghị khởi tố, bị điều tra, truy tố, xét xử, thi hành án được tiến hành theo quy định của Chương này, đồng thời theo những quy định khác của Bộ luật này không trái với quy định của Chương này.",
         "Điều 432. Khởi tố vụ án, thay đổi, bổ sung quyết định khởi tố vụ án hình sự",
@@ -6298,10 +6263,9 @@
     {
       "kind": "chuong",
       "so": "XXXIV",
-      "tieu_de": "BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG,",
+      "tieu_de": "BẢO VỆ NGƯỜI TỐ GIÁC TỘI PHẠM, NGƯỜI LÀM CHỨNG, BỊ HẠI VÀ NGƯỜI THAM GIA TỐ TỤNG KHÁC",
       "vi_tri": "Phần thứ bảy",
       "noi_dung": [
-        "BỊ HẠI VÀ NGƯỜI THAM GIA TỐ TỤNG KHÁC",
         "Điều 484. Người được bảo vệ",
         "1. Những người được bảo vệ gồm:",
         "a) Người tố giác tội phạm;",

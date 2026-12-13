@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:39.722154827+00:00
 - Đăng trên: [Công báo số 1307 + 1308 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1307-1308-46087.htm)
 - Bản gốc `2025_1307 + 1308_127-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1307 + 1308_127-VBHN-VPQH.doc`: lưu tại `raw/congbao/46091/2025_1307---1308_127-VBHN-VPQH.doc`, sha256 `84167b45e3a7de3d7fe41f909681de94836d1bbd2003fda683104ca25ae654d9`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T05:44:39.722154827+00:00
   - Điều 6. Ủy ban nhân dân Thành phố, Chủ tịch Ủy ban nhân dân Thành phố
   - Điều 7. (được bãi bỏ)
   - Điều 8. (được bãi bỏ)
-- **Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ**
+- **Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG**
   - Điều 9. Về quản lý đầu tư
   - Điều 10. Về quản lý tài chính, ngân sách nhà nước
   - Điều 11. Về quản lý quy hoạch, đô thị, tài nguyên, môi trường
@@ -202,9 +202,7 @@ _127/VBHN-VPQH · Chương II_
 
 _127/VBHN-VPQH · Chương II_
 
-### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ
-
-PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
+### Chương III. THÍ ĐIỂM MỘT SỐ CƠ CHẾ, CHÍNH SÁCH ĐẶC THÙ PHÁT TRIỂN THÀNH PHỐ ĐÀ NẴNG
 
 ##### Điều 9. Về quản lý đầu tư
 

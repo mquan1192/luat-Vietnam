@@ -520,10 +520,7 @@
     {
       "kind": "phan",
       "so": "hai",
-      "tieu_de": "XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI",
-      "noi_dung": [
-        "NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI"
-      ]
+      "tieu_de": "XỬ LÝ CHUYỂN HƯỚNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI"
     },
     {
       "kind": "chuong",
@@ -778,11 +775,8 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG"
-      ]
+      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
@@ -919,11 +913,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai > Chương IV",
-      "noi_dung": [
-        "BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG TẠI CỘNG ĐỒNG"
-      ]
+      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG TẠI CỘNG ĐỒNG",
+      "vi_tri": "Phần thứ hai > Chương IV"
     },
     {
       "kind": "dieu",
@@ -1038,11 +1029,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai > Chương IV",
-      "noi_dung": [
-        "BIỆN PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG"
-      ]
+      "tieu_de": "THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG",
+      "vi_tri": "Phần thứ hai > Chương IV"
     },
     {
       "kind": "dieu",
@@ -1148,11 +1136,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ QUYẾT ĐỊNH VỀ VIỆC",
-      "vi_tri": "Phần thứ hai > Chương IV",
-      "noi_dung": [
-        "ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG"
-      ]
+      "tieu_de": "KHIẾU NẠI, KIẾN NGHỊ QUYẾT ĐỊNH VỀ VIỆC ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG",
+      "vi_tri": "Phần thứ hai > Chương IV"
     },
     {
       "kind": "dieu",
@@ -1211,20 +1196,14 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai > Chương V",
-      "noi_dung": [
-        "BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG TẠI CỘNG ĐỒNG"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ CHUYỂN HƯỚNG TẠI CỘNG ĐỒNG",
+      "vi_tri": "Phần thứ hai > Chương V"
     },
     {
       "kind": "dieu",
@@ -1582,11 +1561,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ hai > Chương V",
-      "noi_dung": [
-        "BIỆN PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP GIÁO DỤC TẠI TRƯỜNG GIÁO DƯỠNG",
+      "vi_tri": "Phần thứ hai > Chương V"
     },
     {
       "kind": "dieu",
@@ -1929,10 +1905,7 @@
     {
       "kind": "phan",
       "so": "ba",
-      "tieu_de": "HÌNH PHẠT VÀ THỦ TỤC TỐ TỤNG",
-      "noi_dung": [
-        "ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN"
-      ]
+      "tieu_de": "HÌNH PHẠT VÀ THỦ TỤC TỐ TỤNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN"
     },
     {
       "kind": "chuong",
@@ -2016,11 +1989,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT,",
-      "vi_tri": "Phần thứ ba > Chương VI",
-      "noi_dung": [
-        "MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH"
-      ]
+      "tieu_de": "QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT, MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH",
+      "vi_tri": "Phần thứ ba > Chương VI"
     },
     {
       "kind": "dieu",
@@ -2127,11 +2097,8 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "THỦ TỤC TỐ TỤNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN LÀ",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "NGƯỜI BỊ TỐ GIÁC, NGƯỜI BỊ KIẾN NGHỊ KHỞI TỐ, NGƯỜI BỊ GIỮ TRONG TRƯỜNG HỢP KHẨN CẤP, NGƯỜI BỊ BUỘC TỘI"
-      ]
+      "tieu_de": "THỦ TỤC TỐ TỤNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN LÀ NGƯỜI BỊ TỐ GIÁC, NGƯỜI BỊ KIẾN NGHỊ KHỞI TỐ, NGƯỜI BỊ GIỮ TRONG TRƯỜNG HỢP KHẨN CẤP, NGƯỜI BỊ BUỘC TỘI",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "muc",
@@ -2522,11 +2489,8 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "THỦ TỤC TỐ TỤNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "LÀ BỊ HẠI, NGƯỜI LÀM CHỨNG"
-      ]
+      "tieu_de": "THỦ TỤC TỐ TỤNG ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN LÀ BỊ HẠI, NGƯỜI LÀM CHỨNG",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",

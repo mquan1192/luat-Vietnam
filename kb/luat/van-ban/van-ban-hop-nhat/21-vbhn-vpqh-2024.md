@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
 - Đăng trên: [Công báo số 1175 + 1176 ngày 29/10/2024](https://congbao.chinhphu.vn/cong-bao/1175-1176-42953.htm)
 - Bản gốc `2024_1175 + 1176_21-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1175 + 1176_21-VBHN-VPQH.doc`: lưu tại `raw/congbao/42955/2024_1175---1176_21-VBHN-VPQH.doc`, sha256 `90d3da4aadd8afc4bf2a204314e0cbd0a7da89e8ab75bfafd0568e537a7df0c0`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -80,11 +80,11 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
   - Điều 38. Đàm phán cạnh tranh
   - Điều 39. Chỉ định nhà đầu tư
   - Điều 40. Lựa chọn nhà đầu tư trong trường hợp đặc biệt
-- **Mục 3. PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ**
+- **Mục 3. PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ HỒ SƠ DỰ SƠ TUYỂN, HỒ SƠ DỰ THẦU**
   - Điều 41. Phương pháp và tiêu chuẩn đánh giá hồ sơ dự sơ tuyển
   - Điều 42. Phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu
   - Điều 43. Xét duyệt kết quả lựa chọn nhà đầu tư
-- **Chương IV. THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP;**
+- **Chương IV. THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP; HỢP ĐỒNG DỰ ÁN PPP**
   - Điều 44. Thành lập và hoạt động của doanh nghiệp dự án PPP
   - Điều 45. Phân loại hợp đồng dự án PPP
   - Điều 46. Hồ sơ hợp đồng dự án PPP
@@ -105,13 +105,13 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
   - Điều 59. Quản lý, giám sát chất lượng công trình, hệ thống cơ sở hạ tầng
   - Điều 60. Quyết toán vốn đầu tư công trình, hệ thống cơ sở hạ tầng
   - Điều 61. Xác nhận hoàn thành công trình, hệ thống cơ sở hạ tầng
-- **Mục 2. QUẢN LÝ, VẬN HÀNH, KINH DOANH**
+- **Mục 2. QUẢN LÝ, VẬN HÀNH, KINH DOANH CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG**
   - Điều 62. Quản lý dự án PPP
   - Điều 63. Điều kiện vận hành, kinh doanh công trình, hệ thống cơ sở hạ tầng
   - Điều 64. Cung cấp sản phẩm, dịch vụ công
   - Điều 65. Giá, phí sản phẩm, dịch vụ công
   - Điều 66. Giám sát chất lượng sản phẩm, dịch vụ công
-- **Mục 3. CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG,**
+- **Mục 3. CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG, THANH LÝ HỢP ĐỒNG DỰ ÁN PPP**
   - Điều 67. Chuyển giao công trình, hệ thống cơ sở hạ tầng
   - Điều 68. Thanh lý hợp đồng dự án PPP
 - **Chương VI. NGUỒN VỐN THỰC HIỆN DỰ ÁN PPP**
@@ -123,7 +123,7 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
   - Điều 73. Chi phí của cơ quan có thẩm quyền, cơ quan ký kết hợp đồng, đơn vị chuẩn bị dự án PPP, bên mời thầu, Hội đồng thẩm định dự án PPP, đơn vị được giao nhiệm vụ thẩm định dự án PPP
   - Điều 74. Lập kế hoạch vốn đầu tư công sử dụng trong dự án PPP
   - Điều 75. Lập dự toán nguồn vốn chi thường xuyên và nguồn thu hợp pháp dành để chi thường xuyên của các cơ quan nhà nước, đơn vị sự nghiệp công lập
-- **Mục 2. VỐN THỰC HIỆN DỰ ÁN PPP**
+- **Mục 2. VỐN THỰC HIỆN DỰ ÁN PPP CỦA NHÀ ĐẦU TƯ, DOANH NGHIỆP DỰ ÁN PPP**
   - Điều 76. Thu xếp tài chính thực hiện dự án PPP
   - Điều 77. Góp vốn chủ sở hữu
   - Điều 78. Phát hành trái phiếu của doanh nghiệp dự án PPP
@@ -133,7 +133,7 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
   - Điều 81. Bảo đảm cân đối ngoại tệ đối với dự án PPP quan trọng
   - Điều 82. Cơ chế chia sẻ phần tăng, giảm doanh thu
 - **Chương VIII. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC VÀ GIÁM SÁT HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP**
-- **Mục 1. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC**
+- **Mục 1. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC TRONG HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP**
   - Điều 83. Kiểm tra hoạt động đầu tư theo phương thức PPP
   - Điều 84. Thanh tra hoạt động đầu tư theo phương thức PPP
   - Điều 85. Kiểm toán nhà nước trong hoạt động đầu tư theo phương thức PPP
@@ -141,14 +141,14 @@ fetched_at: 2026-12-13T05:51:06.968948599+00:00
   - Điều 86. Giám sát của cơ quan quản lý nhà nước về đầu tư theo phương thức PPP
   - Điều 87. Nội dung giám sát của cơ quan quản lý nhà nước về đầu tư theo phương thức PPP
   - Điều 88. Giám sát của Mặt trận Tổ quốc Việt Nam và cộng đồng
-- **Chương IX. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN**
+- **Chương IX. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC TRONG ĐẦU TƯ THEO PHƯƠNG THỨC PPP**
   - Điều 89. Nhiệm vụ, quyền hạn của Chính phủ, Thủ tướng Chính phủ
   - Điều 90. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
   - Điều 91. Nhiệm vụ, quyền hạn của Bộ Tài chính
   - Điều 92. Nhiệm vụ, quyền hạn của các Bộ, cơ quan trung ương, cơ quan khác
   - Điều 93. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh
   - Điều 94. Trách nhiệm của cơ quan có thẩm quyền
-- **Chương X. GIẢI QUYẾT KIẾN NGHỊ, TRANH CHẤP**
+- **Chương X. GIẢI QUYẾT KIẾN NGHỊ, TRANH CHẤP VÀ XỬ LÝ VI PHẠM**
   - Điều 95. Giải quyết kiến nghị trong lựa chọn nhà đầu tư
   - Điều 96. Quy trình giải quyết kiến nghị trong lựa chọn nhà đầu tư
   - Điều 97. Giải quyết tranh chấp
@@ -1110,9 +1110,7 @@ b) Thuyết minh về điều kiện đặc thù, riêng biệt của dự án;
 
 c) Phương án lựa chọn nhà đầu tư trong trường hợp đặc biệt, bao gồm: các bước thực hiện lựa chọn nhà đầu tư; giải pháp cụ thể để giải quyết được tính đặc thù, riêng biệt của dự án được đề xuất để bảo đảm hiệu quả đầu tư của dự án.
 
-#### Mục 3. PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ
-
-HỒ SƠ DỰ SƠ TUYỂN, HỒ SƠ DỰ THẦU
+#### Mục 3. PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ HỒ SƠ DỰ SƠ TUYỂN, HỒ SƠ DỰ THẦU
 
 ##### Điều 41. Phương pháp và tiêu chuẩn đánh giá hồ sơ dự sơ tuyển
 
@@ -1164,9 +1162,7 @@ Nhà đầu tư được đề nghị lựa chọn khi đáp ứng các điều 
 
 5. Có hồ sơ dự thầu được xếp thứ nhất.
 
-### Chương IV. THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP;
-
-HỢP ĐỒNG DỰ ÁN PPP
+### Chương IV. THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP; HỢP ĐỒNG DỰ ÁN PPP
 
 ##### Điều 44. Thành lập và hoạt động của doanh nghiệp dự án PPP
 
@@ -1500,9 +1496,7 @@ _21/VBHN-VPQH · Chương V > Mục 1_
 
 3. Chính phủ quy định hồ sơ, thời hạn xác nhận hoàn thành công trình, hệ thống cơ sở hạ tầng.
 
-#### Mục 2. QUẢN LÝ, VẬN HÀNH, KINH DOANH
-
-CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG
+#### Mục 2. QUẢN LÝ, VẬN HÀNH, KINH DOANH CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG
 
 ##### Điều 62. Quản lý dự án PPP
 
@@ -1564,9 +1558,7 @@ _21/VBHN-VPQH · Chương V > Mục 2_
 
 4. Cơ quan ký kết hợp đồng được thuê tư vấn hỗ trợ thực hiện trách nhiệm quy định tại khoản 2 Điều này. Chi phí thuê tư vấn được thanh toán theo quy định tại khoản 4 Điều 59 của Luật này.
 
-#### Mục 3. CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG,
-
-THANH LÝ HỢP ĐỒNG DỰ ÁN PPP
+#### Mục 3. CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG, THANH LÝ HỢP ĐỒNG DỰ ÁN PPP
 
 ##### Điều 67. Chuyển giao công trình, hệ thống cơ sở hạ tầng
 
@@ -1688,9 +1680,7 @@ _21/VBHN-VPQH · Chương VI > Mục 1_
 
 2. Đối với khoản chi thường xuyên quy định tại khoản 3 Điều 73 của Luật này, cơ quan có thẩm quyền, cơ quan ký kết hợp đồng lập dự toán ngân sách hằng năm, trình cấp có thẩm quyền phê duyệt theo quy định của pháp luật về ngân sách nhà nước.
 
-#### Mục 2. VỐN THỰC HIỆN DỰ ÁN PPP
-
-CỦA NHÀ ĐẦU TƯ, DOANH NGHIỆP DỰ ÁN PPP
+#### Mục 2. VỐN THỰC HIỆN DỰ ÁN PPP CỦA NHÀ ĐẦU TƯ, DOANH NGHIỆP DỰ ÁN PPP
 
 ##### Điều 76. Thu xếp tài chính thực hiện dự án PPP
 
@@ -1798,9 +1788,7 @@ d) Đã được Kiểm toán nhà nước thực hiện kiểm toán phần gi�
 
 ### Chương VIII. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC VÀ GIÁM SÁT HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP
 
-#### Mục 1. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC
-
-TRONG HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP
+#### Mục 1. KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC TRONG HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP
 
 ##### Điều 83. Kiểm tra hoạt động đầu tư theo phương thức PPP
 
@@ -1866,9 +1854,7 @@ _21/VBHN-VPQH · Chương VIII > Mục 2_
 
 Mặt trận Tổ quốc Việt Nam các cấp chủ trì tổ chức giám sát và hướng dẫn giám sát đầu tư của cộng đồng nơi thực hiện dự án PPP theo quy định của pháp luật về Mặt trận Tổ quốc Việt Nam và pháp luật về giám sát đầu tư của cộng đồng.
 
-### Chương IX. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN
-
-QUẢN LÝ NHÀ NƯỚC TRONG ĐẦU TƯ THEO PHƯƠNG THỨC PPP
+### Chương IX. NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC TRONG ĐẦU TƯ THEO PHƯƠNG THỨC PPP
 
 ##### Điều 89. Nhiệm vụ, quyền hạn của Chính phủ, Thủ tướng Chính phủ
 
@@ -1958,9 +1944,7 @@ _21/VBHN-VPQH · Chương IX_
 
 8. Thực hiện trách nhiệm khác theo quy định của Luật này.
 
-### Chương X. GIẢI QUYẾT KIẾN NGHỊ, TRANH CHẤP
-
-VÀ XỬ LÝ VI PHẠM
+### Chương X. GIẢI QUYẾT KIẾN NGHỊ, TRANH CHẤP VÀ XỬ LÝ VI PHẠM
 
 ##### Điều 95. Giải quyết kiến nghị trong lựa chọn nhà đầu tư
 

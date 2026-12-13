@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70937",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70937&classid=1",
+  "fetched_at": "2026-12-13T08:57:05.629144351Z",
+  "page_sha256": "a2b1a8cb5edf17a6736861f558b49975546f45f4dac18847f6df4bc29514863e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "12/2008/QH12",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Xuất bản"
+  },
+  "files": [
+    {
+      "name": "72976_l12qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72976_l12qh.doc",
+      "path": "raw/vanban/70937/72976_l12qh.doc",
+      "sha256": "b412c1af806dd27d5812aaf53f5e1cfa3a7804d3c0938d51dbb357f424ee8ad1",
+      "bytes": 72704,
+      "content_type": "application/msword"
+    }
+  ]
+}

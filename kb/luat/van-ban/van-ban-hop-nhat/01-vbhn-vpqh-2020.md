@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:02.777384149+00:00
 - Đăng trên: [Công báo số 1041 + 1042 ngày 09/11/2020](https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm)
 - Bản gốc `2020_1041 + 1042_01-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1041 + 1042_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/32348/2020_1041---1042_01-VBHN-VPQH.doc`, sha256 `b5cf4ffd67bfbdd270b68648a8cdc86b5a3b393c8f2816505c69b4fcf1cd2e22`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T05:59:02.777384149+00:00
   - Điều 15. Điều kiện thành lập Văn phòng giám định tư pháp
   - Điều 16. Cấp phép thành lập Văn phòng giám định tư pháp
   - Điều 17. Đăng ký hoạt động của Văn phòng giám định tư pháp
-- **Chương IV. NGƯỜI GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC,**
+- **Chương IV. NGƯỜI GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC, TỔ CHỨC GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC**
   - Điều 18. Người giám định tư pháp theo vụ việc
   - Điều 19. Tổ chức giám định tư pháp theo vụ việc
   - Điều 20. Công nhận và đăng tải danh sách người giám định tư pháp theo vụ việc, tổ chức giám định tư pháp theo vụ việc
@@ -76,11 +76,11 @@ fetched_at: 2026-12-13T05:59:02.777384149+00:00
   - Điều 33. Hồ sơ giám định tư pháp
   - Điều 34. Các trường hợp không được thực hiện giám định tư pháp
   - Điều 35. Tương trợ tư pháp về giám định tư pháp
-- **Chương VI. CHI PHÍ GIÁM ĐỊNH TƯ PHÁP, CHẾ ĐỘ,**
+- **Chương VI. CHI PHÍ GIÁM ĐỊNH TƯ PHÁP, CHẾ ĐỘ, CHÍNH SÁCH TRONG HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP**
   - Điều 36. Chi phí giám định tư pháp
   - Điều 37. Chế độ đối với người giám định tư pháp và người tham gia giám định tư pháp
   - Điều 38. Chính sách đối với hoạt động giám định tư pháp
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TỔ CHỨC, HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP**
   - Điều 39. Cơ quan quản lý nhà nước về giám định tư pháp
   - Điều 40. Nhiệm vụ, quyền hạn của Bộ Tư pháp
   - Điều 41. Nhiệm vụ, quyền hạn của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
@@ -445,9 +445,7 @@ d) Bản sao quyết định cho phép thành lập Văn phòng giám định t�
 
 4. Văn phòng giám định tư pháp được hoạt động kể từ ngày được cấp Giấy đăng ký hoạt động.
 
-### Chương IV. NGƯỜI GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC,
-
-TỔ CHỨC GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC
+### Chương IV. NGƯỜI GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC, TỔ CHỨC GIÁM ĐỊNH TƯ PHÁP THEO VỤ VIỆC
 
 ##### Điều 18. Người giám định tư pháp theo vụ việc
 
@@ -839,9 +837,7 @@ _01/VBHN-VPQH · Chương V_
 
 3. Trình tự, thủ tục, chi phí thực hiện tương trợ tư pháp về giám định tư pháp giữa Việt Nam và nước ngoài theo quy định của pháp luật về tương trợ tư pháp.
 
-### Chương VI. CHI PHÍ GIÁM ĐỊNH TƯ PHÁP, CHẾ ĐỘ,
-
-CHÍNH SÁCH TRONG HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP
+### Chương VI. CHI PHÍ GIÁM ĐỊNH TƯ PHÁP, CHẾ ĐỘ, CHÍNH SÁCH TRONG HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP
 
 ##### Điều 36. Chi phí giám định tư pháp
 
@@ -875,9 +871,7 @@ _01/VBHN-VPQH · Chương VI_
 
 3. Bộ, cơ quan ngang bộ, Hội đồng nhân dân cấp tỉnh căn cứ vào khả năng, điều kiện thực tế và thẩm quyền của mình quy định chế độ, chính sách khác để thu hút chuyên gia, tổ chức có năng lực tham gia hoạt động giám định tư pháp.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC
-
-ĐỐI VỚI TỔ CHỨC, HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TỔ CHỨC, HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP
 
 ##### Điều 39. Cơ quan quản lý nhà nước về giám định tư pháp
 

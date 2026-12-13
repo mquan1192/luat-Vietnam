@@ -189,11 +189,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "BẢO VỆ DỮ LIỆU CÁ NHÂN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TRONG QUÁ TRÌNH XỬ LÝ DỮ LIỆU CÁ NHÂN"
-      ]
+      "tieu_de": "BẢO VỆ DỮ LIỆU CÁ NHÂN TRONG QUÁ TRÌNH XỬ LÝ DỮ LIỆU CÁ NHÂN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -617,10 +614,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
-      "noi_dung": [
-        "VỀ BẢO VỆ DỮ LIỆU CÁ NHÂN"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO VỆ DỮ LIỆU CÁ NHÂN"
     },
     {
       "kind": "dieu",

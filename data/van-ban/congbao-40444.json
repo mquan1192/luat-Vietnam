@@ -195,10 +195,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG,",
-      "noi_dung": [
-        "DI SẢN THIÊN NHIÊN"
-      ]
+      "tieu_de": "BẢO VỆ CÁC THÀNH PHẦN MÔI TRƯỜNG, DI SẢN THIÊN NHIÊN"
     },
     {
       "kind": "muc",
@@ -460,12 +457,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH",
-      "noi_dung": [
-        "BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ",
-        "MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG,",
-        "QUY HOẠCH TỈNH"
-      ]
+      "tieu_de": "CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH"
     },
     {
       "kind": "dieu",
@@ -512,10 +504,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG",
-      "noi_dung": [
-        "MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG"
-      ]
+      "tieu_de": "ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
@@ -576,11 +565,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG"
-      ]
+      "tieu_de": "TIÊU CHÍ VỀ MÔI TRƯỜNG ĐỂ PHÂN LOẠI DỰ ÁN ĐẦU TƯ, ĐÁNH GIÁ SƠ BỘ TÁC ĐỘNG MÔI TRƯỜNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1042,20 +1028,13 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,",
-      "noi_dung": [
-        "KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN;",
-        "TRONG MỘT SỐ LĨNH VỰC"
-      ]
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "KINH DOANH, DỊCH VỤ"
-      ]
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -2031,10 +2010,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG,",
-      "noi_dung": [
-        "TIÊU CHUẨN MÔI TRƯỜNG"
-      ]
+      "tieu_de": "QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG"
     },
     {
       "kind": "dieu",

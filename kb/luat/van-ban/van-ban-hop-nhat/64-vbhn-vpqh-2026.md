@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 11. Phát triển nguồn nhân lực trong lĩnh vực năng lượng nguyên tử
   - Điều 12. Xây dựng tiềm lực khoa học và công nghệ phát triển, ứng dụng năng lượng nguyên tử
   - Điều 13. Xã hội hóa các hoạt động trong lĩnh vực năng lượng nguyên tử
-- **Chương III. AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ,**
+- **Chương III. AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH HẠT NHÂN**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 14. Công việc bức xạ
   - Điều 15. Hoạt động dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử
@@ -59,10 +59,10 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 23. Quan trắc phóng xạ môi trường
   - Điều 24. Yêu cầu về bảo đảm an toàn bức xạ trong y tế
   - Điều 25. Trách nhiệm của tổ chức, cá nhân trong việc bảo đảm an toàn bức xạ, bảo vệ bức xạ, bảo đảm an ninh nguồn phóng xạ, vật liệu hạt nhân
-- **Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN,**
+- **Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ**
   - Điều 26. Yêu cầu đối với hoạt động thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
   - Điều 27. Trách nhiệm bảo vệ môi trường của tổ chức, cá nhân thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
-- **Mục 3. VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU**
+- **Mục 3. VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN**
   - Điều 28. Kế hoạch bảo đảm an toàn, an ninh và kế hoạch ứng phó sự cố trong vận chuyển vật liệu phóng xạ
   - Điều 29. Hoạt động quá cảnh của tàu biển, phương tiện khác có động cơ chạy bằng năng lượng nguyên tử; vận chuyển, vận chuyển quá cảnh lãnh thổ Việt Nam vật liệu phóng xạ, thiết bị hạt nhân
   - Điều 30. Kiểm soát nhập khẩu, xuất khẩu vật liệu phóng xạ, thiết bị hạt nhân
@@ -72,13 +72,13 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 33. Yêu cầu về an toàn và an ninh cơ sở hạt nhân
   - Điều 34. Trách nhiệm của người đứng đầu cơ sở hạt nhân
   - Điều 35. Thông tin, tuyên truyền
-- **Mục 5. CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG**
+- **Mục 5. CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG VÀ NHIÊN LIỆU HẠT NHÂN ĐÃ QUA SỬ DỤNG**
   - Điều 36. Yêu cầu chung về quản lý chất thải phóng xạ, nguồn phóng xạ đã qua sử dụng và nhiên liệu hạt nhân đã qua sử dụng
   - Điều 37. Trách nhiệm của tổ chức, cá nhân làm phát sinh chất thải phóng xạ, nguồn phóng xạ đã qua sử dụng hoặc nhiên liệu hạt nhân đã qua sử dụng
   - Điều 38. Tổ chức xử lý, lưu giữ, chôn cất chất thải phóng xạ, nguồn phóng xạ đã qua sử dụng và nhiên liệu hạt nhân đã qua sử dụng
   - Điều 39. Xuất khẩu chất thải phóng xạ, nhiên liệu hạt nhân đã qua sử dụng, xuất khẩu và nhập khẩu nguồn phóng xạ đã qua sử dụng
   - Điều 40. Quản lý vật thể bị nhiễm bẩn phóng xạ và thanh lý vật thể bị nhiễm bẩn phóng xạ, nguồn phóng xạ đã qua sử dụng
-- **Chương IV. NHÀ MÁY ĐIỆN HẠT NHÂN,**
+- **Chương IV. NHÀ MÁY ĐIỆN HẠT NHÂN, LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU**
 - **Mục 1. NHÀ MÁY ĐIỆN HẠT NHÂN**
   - Điều 41. Yêu cầu chung
   - Điều 42. Chủ trương đầu tư dự án đầu tư xây dựng nhà máy điện hạt nhân
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 52. Yêu cầu chung
   - Điều 53. Chủ trương đầu tư, địa điểm, thiết kế, quyết định dự án đầu tư và xây dựng lò phản ứng hạt nhân nghiên cứu
   - Điều 54. Vận hành thử, vận hành và chấm dứt hoạt động lò phản ứng hạt nhân nghiên cứu
-- **Chương V. THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA,**
+- **Chương V. THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA, KIỂM TRA VÀ XỬ LÝ VI PHẠM**
 - **Mục 1. THÔNG BÁO, KHAI BÁO, CẤP PHÉP**
   - Điều 55. Thông báo và khai báo
   - Điều 56. Cấp giấy phép tiến hành công việc bức xạ và giấy đăng ký hoạt động dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 62. Yêu cầu chung
   - Điều 63. Trách nhiệm của tổ chức, cá nhân chịu thanh sát hạt nhân
   - Điều 64. Thanh sát viên quốc tế
-- **Chương VII. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ**
+- **Chương VII. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ BỒI THƯỜNG THIỆT HẠI BỨC XẠ, THIỆT HẠI HẠT NHÂN**
 - **Mục 1. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN**
   - Điều 65. Yêu cầu chung
   - Điều 66. Kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân
@@ -420,9 +420,7 @@ i) Hình thức khác theo quy định của pháp luật.
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ,
-
-AN TOÀN HẠT NHÂN VÀ AN NINH HẠT NHÂN
+### Chương III. AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH HẠT NHÂN
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -678,9 +676,7 @@ d) Thực hiện biện pháp khắc phục sự cố bức xạ, sự cố hạ
 
 4. Chính phủ quy định trách nhiệm của Bộ, cơ quan ngang Bộ hướng dẫn về an toàn bức xạ, bảo vệ bức xạ, an ninh các nguồn phóng xạ, vật liệu hạt nhân.
 
-#### Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN,
-
-ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ
+#### Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ
 
 ##### Điều 26. Yêu cầu đối với hoạt động thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
 
@@ -724,9 +720,7 @@ b) Báo cáo cơ quan quản lý nhà nước có thẩm quyền về khoáng s�
 
 2. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 3. VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU
-
-VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
+#### Mục 3. VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN
 
 ##### Điều 28. Kế hoạch bảo đảm an toàn, an ninh và kế hoạch ứng phó sự cố trong vận chuyển vật liệu phóng xạ
 
@@ -888,9 +882,7 @@ d) Thiết lập cơ chế tiếp nhận, xử lý ý kiến phản ánh và gi�
 
 2. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 5. CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG
-
-VÀ NHIÊN LIỆU HẠT NHÂN ĐÃ QUA SỬ DỤNG
+#### Mục 5. CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG VÀ NHIÊN LIỆU HẠT NHÂN ĐÃ QUA SỬ DỤNG
 
 ##### Điều 36. Yêu cầu chung về quản lý chất thải phóng xạ, nguồn phóng xạ đã qua sử dụng và nhiên liệu hạt nhân đã qua sử dụng
 
@@ -998,9 +990,7 @@ b) Đề nghị cơ quan an toàn bức xạ và hạt nhân quốc gia cho phé
 
 4. Chính phủ quy định chi tiết khoản 2 và khoản 3 Điều này.
 
-### Chương IV. NHÀ MÁY ĐIỆN HẠT NHÂN,
-
-LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU
+### Chương IV. NHÀ MÁY ĐIỆN HẠT NHÂN, LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU
 
 #### Mục 1. NHÀ MÁY ĐIỆN HẠT NHÂN
 
@@ -1320,9 +1310,7 @@ _64/VBHN-VPQH · Chương IV > Mục 2_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA,
-
-KIỂM TRA VÀ XỬ LÝ VI PHẠM
+### Chương V. THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA, KIỂM TRA VÀ XỬ LÝ VI PHẠM
 
 #### Mục 1. THÔNG BÁO, KHAI BÁO, CẤP PHÉP
 
@@ -1508,9 +1496,7 @@ _64/VBHN-VPQH · Chương VI_
 
 3. Trong thời gian thực hiện thanh sát tại Việt Nam, thanh sát viên quốc tế phải tuân thủ pháp luật và được hưởng quyền ưu đãi, miễn trừ theo quy định của pháp luật Việt Nam và điều ước quốc tế liên quan mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-### Chương VII. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ
-
-BỒI THƯỜNG THIỆT HẠI BỨC XẠ, THIỆT HẠI HẠT NHÂN
+### Chương VII. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ BỒI THƯỜNG THIỆT HẠI BỨC XẠ, THIỆT HẠI HẠT NHÂN
 
 #### Mục 1. ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN
 

@@ -329,11 +329,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "SỞ HỮU NHÀ Ở TẠI VIỆT NAM",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI"
-      ]
+      "tieu_de": "SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -435,10 +432,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA,",
-      "noi_dung": [
-        "CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH"
-      ]
+      "tieu_de": "CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA, CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH"
     },
     {
       "kind": "muc",
@@ -488,11 +482,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHƯƠNG TRÌNH,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH"
-      ]
+      "tieu_de": "CHƯƠNG TRÌNH, KẾ HOẠCH PHÁT TRIỂN NHÀ Ở CẤP TỈNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1175,11 +1166,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY HOẠCH, KẾ HOẠCH",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ"
-      ]
+      "tieu_de": "QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1223,12 +1211,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO,",
-        "XÂY DỰNG LẠI NHÀ CHUNG CƯ"
-      ]
+      "tieu_de": "QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1518,11 +1502,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÁT TRIỂN NHÀ Ở XÃ HỘI",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "ĐỂ BÁN, CHO THUÊ MUA, CHO THUÊ"
-      ]
+      "tieu_de": "PHÁT TRIỂN NHÀ Ở XÃ HỘI ĐỂ BÁN, CHO THUÊ MUA, CHO THUÊ",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1725,11 +1706,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "TRONG KHU CÔNG NGHIỆP"
-      ]
+      "tieu_de": "PHÁT TRIỂN NHÀ LƯU TRÚ CÔNG NHÂN TRONG KHU CÔNG NGHIỆP",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1946,11 +1924,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH,",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA NHÀ Ở"
-      ]
+      "tieu_de": "CHÍNH SÁCH HỖ TRỢ VỀ NHÀ Ở CHO HỘ GIA ĐÌNH, CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA NHÀ Ở",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -2542,11 +2517,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỘI NGHỊ NHÀ CHUNG CƯ",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "VÀ BAN QUẢN TRỊ NHÀ CHUNG CƯ"
-      ]
+      "tieu_de": "HỘI NGHỊ NHÀ CHUNG CƯ VÀ BAN QUẢN TRỊ NHÀ CHUNG CƯ",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",
@@ -2683,11 +2655,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "CỦA NHÀ CHUNG CƯ CÓ NHIỀU CHỦ SỞ HỮU"
-      ]
+      "tieu_de": "QUẢN LÝ, SỬ DỤNG KINH PHÍ BẢO TRÌ CỦA NHÀ CHUNG CƯ CÓ NHIỀU CHỦ SỞ HỮU",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",
@@ -2754,11 +2723,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ"
-      ]
+      "tieu_de": "QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",
@@ -3085,11 +3051,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TẶNG CHO, ĐỔI, GÓP VỐN,",
-      "vi_tri": "Chương X",
-      "noi_dung": [
-        "CHO MƯỢN, CHO Ở NHỜ NHÀ Ở"
-      ]
+      "tieu_de": "TẶNG CHO, ĐỔI, GÓP VỐN, CHO MƯỢN, CHO Ở NHỜ NHÀ Ở",
+      "vi_tri": "Chương X"
     },
     {
       "kind": "dieu",
@@ -3338,10 +3301,7 @@
     {
       "kind": "chuong",
       "so": "XII",
-      "tieu_de": "GIẢI QUYẾT TRANH CHẤP",
-      "noi_dung": [
-        "VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở"
-      ]
+      "tieu_de": "GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở"
     },
     {
       "kind": "dieu",

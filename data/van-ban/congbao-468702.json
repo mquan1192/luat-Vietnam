@@ -505,11 +505,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HOẠT ĐỘNG CỦA DOANH NGHIỆP, HỢP TÁC XÃ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "SAU KHI TÒA ÁN THỤ LÝ ĐƠN YÊU CẦU"
-      ]
+      "tieu_de": "HOẠT ĐỘNG CỦA DOANH NGHIỆP, HỢP TÁC XÃ SAU KHI TÒA ÁN THỤ LÝ ĐƠN YÊU CẦU",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1352,12 +1349,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "YÊU CẦU NƯỚC NGOÀI HỖ TRỢ VỤ VIỆC PHỤC HỒI, PHÁ SẢN;",
-      "noi_dung": [
-        "HỖ TRỢ VỤ VIỆC PHỤC HỒI, PHÁ SẢN CỦA NƯỚC NGOÀI;",
-        "CÔNG NHẬN VÀ CHO THI HÀNH BẢN ÁN, QUYẾT ĐỊNH",
-        "VỀ PHỤC HỒI, PHÁ SẢN CỦA NƯỚC NGOÀI"
-      ]
+      "tieu_de": "YÊU CẦU NƯỚC NGOÀI HỖ TRỢ VỤ VIỆC PHỤC HỒI, PHÁ SẢN; HỖ TRỢ VỤ VIỆC PHỤC HỒI, PHÁ SẢN CỦA NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH BẢN ÁN, QUYẾT ĐỊNH VỀ PHỤC HỒI, PHÁ SẢN CỦA NƯỚC NGOÀI"
     },
     {
       "kind": "dieu",
@@ -1429,10 +1421,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ",
-      "noi_dung": [
-        "DOANH NGHIỆP, HỢP TÁC XÃ PHÁ SẢN"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH TUYÊN BỐ DOANH NGHIỆP, HỢP TÁC XÃ PHÁ SẢN"
     },
     {
       "kind": "dieu",
@@ -1536,10 +1525,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÁCH NHIỆM CỦA CÁC BÊN CÓ LIÊN QUAN, XỬ LÝ VI PHẠM",
-      "noi_dung": [
-        "VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC BÊN CÓ LIÊN QUAN, XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO"
     },
     {
       "kind": "dieu",

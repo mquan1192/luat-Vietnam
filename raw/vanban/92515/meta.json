@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92515",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92515&classid=1",
+  "fetched_at": "2026-12-13T08:55:53.110457234Z",
+  "page_sha256": "3f05f3c4fa9f3d208baf64fc1ffe02d3768d891b08cf15df9c97b4ed5ddbcdaf",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "44/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT GIÁO DỤC"
+  },
+  "files": [
+    {
+      "name": "96360_l44qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96360_l44qh.doc",
+      "path": "raw/vanban/92515/96360_l44qh.doc",
+      "sha256": "0e600c0a0353c345ed321b62f4a6ab1dc683fb9b4dd242a3ad5ea2bdc4483a0e",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

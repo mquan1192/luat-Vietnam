@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:26.116450510+00:00
 - Đăng trên: [Công báo số 1123 + 1124 ngày 03/09/2025](https://congbao.chinhphu.vn/cong-bao/1123-1124-45903.htm)
 - Bản gốc `2025_1123 + 1124_82-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1123 + 1124_82-VBHN-VPQH.doc`: lưu tại `raw/congbao/45907/2025_1123---1124_82-VBHN-VPQH.doc`, sha256 `5f9de261877cc70f08a60076e37ee5ad3f967f62e6e79dae6f4da15a1c92fd8a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -51,7 +51,7 @@ fetched_at: 2026-12-13T05:46:26.116450510+00:00
   - Điều 14. Đối ngoại quốc phòng
   - Điều 15. Kết hợp quốc phòng với kinh tế - xã hội và kinh tế - xã hội với quốc phòng
   - Điều 16. Công tác quốc phòng ở Bộ, ngành trung ương, địa phương
-- **Chương III. TÌNH TRẠNG CHIẾN TRANH, TÌNH TRẠNG KHẨN CẤP**
+- **Chương III. TÌNH TRẠNG CHIẾN TRANH, TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG, THIẾT QUÂN LUẬT, GIỚI NGHIÊM**
   - Điều 17. Tuyên bố, công bố, bãi bỏ tình trạng chiến tranh
   - Điều 18. Ban bố, công bố, bãi bỏ tình trạng khẩn cấp về quốc phòng
   - Điều 19. Tổng động viên, động viên cục bộ
@@ -71,7 +71,7 @@ fetched_at: 2026-12-13T05:46:26.116450510+00:00
   - Điều 31. Bảo đảm tài sản phục vụ quốc phòng
   - Điều 32. Bảo đảm phục vụ quốc phòng trong lĩnh vực kinh tế - xã hội và đối ngoại
   - Điều 33. Bảo đảm hoạt động của lực lượng vũ trang nhân dân
-- **Chương VI. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN,**
+- **Chương VI. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC VỀ QUỐC PHÒNG**
   - Điều 34. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 35. Nhiệm vụ, quyền hạn của Bộ Quốc phòng
   - Điều 36. Nhiệm vụ, quyền hạn của Bộ, ngành trung ương
@@ -408,9 +408,7 @@ _82/VBHN-VPQH · Chương II_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. TÌNH TRẠNG CHIẾN TRANH, TÌNH TRẠNG KHẨN CẤP
-
-VỀ QUỐC PHÒNG, THIẾT QUÂN LUẬT, GIỚI NGHIÊM
+### Chương III. TÌNH TRẠNG CHIẾN TRANH, TÌNH TRẠNG KHẨN CẤP VỀ QUỐC PHÒNG, THIẾT QUÂN LUẬT, GIỚI NGHIÊM
 
 ##### Điều 17. Tuyên bố, công bố, bãi bỏ tình trạng chiến tranh
 
@@ -666,9 +664,7 @@ _82/VBHN-VPQH · Chương V_
 
 Nhà nước bảo đảm nhu cầu tài chính, tài sản sử dụng vào mục đích quốc phòng, an ninh và các chế độ, chính sách đãi ngộ phù hợp với tính chất hoạt động đặc thù của lực lượng vũ trang nhân dân.
 
-### Chương VI. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN,
-
-TỔ CHỨC VỀ QUỐC PHÒNG
+### Chương VI. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC VỀ QUỐC PHÒNG
 
 ##### Điều 34. Nhiệm vụ, quyền hạn của Chính phủ
 

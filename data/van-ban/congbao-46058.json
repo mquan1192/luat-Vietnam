@@ -174,19 +174,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "PHÒNG NGỪA THAM NHŨNG",
-      "noi_dung": [
-        "TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "PHÒNG NGỪA THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "CÔNG KHAI, MINH BẠCH VỀ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -308,11 +302,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "XÂY DỰNG VÀ THỰC HIỆN ĐỊNH MỨC, TIÊU CHUẨN, CHẾ ĐỘ TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -343,11 +334,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "THỰC HIỆN QUY TẮC ỨNG XỬ CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -409,11 +397,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -497,10 +482,9 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "KIỂM SOÁT TÀI SẢN, THU NHẬP CỦA NGƯỜI CÓ CHỨC VỤ,",
+      "tieu_de": "KIỂM SOÁT TÀI SẢN, THU NHẬP CỦA NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "QUYỀN HẠN TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
         "Tiểu mục 1",
         "THẨM QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, CÁ NHÂN TRONG KIỂM SOÁT TÀI SẢN, THU NHẬP"
       ]
@@ -877,11 +861,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "CÔNG TÁC KIỂM TRA VÀ TỰ KIỂM TRA CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -927,11 +908,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "GIÁM SÁT, THANH TRA, KIỂM TOÁN"
-      ]
+      "tieu_de": "PHÁT HIỆN THAM NHŨNG THÔNG QUA HOẠT ĐỘNG GIÁM SÁT, THANH TRA, KIỂM TOÁN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1060,10 +1038,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN,",
-      "noi_dung": [
-        "TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG"
-      ]
+      "tieu_de": "CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG"
     },
     {
       "kind": "dieu",
@@ -1117,10 +1092,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRÁCH NHIỆM CỦA XÃ HỘI",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG THAM NHŨNG"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA XÃ HỘI TRONG PHÒNG, CHỐNG THAM NHŨNG"
     },
     {
       "kind": "dieu",
@@ -1171,19 +1143,13 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHÒNG, CHỐNG THAM NHŨNG TRONG",
-      "noi_dung": [
-        "DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC"
-      ]
+      "tieu_de": "PHÒNG, CHỐNG THAM NHŨNG TRONG DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "XÂY DỰNG VĂN HÓA KINH DOANH",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "LÀNH MẠNH, KHÔNG THAM NHŨNG"
-      ]
+      "tieu_de": "XÂY DỰNG VĂN HÓA KINH DOANH LÀNH MẠNH, KHÔNG THAM NHŨNG",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1208,11 +1174,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC"
-      ]
+      "tieu_de": "ÁP DỤNG LUẬT PHÒNG, CHỐNG THAM NHŨNG ĐỐI VỚI DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1253,10 +1216,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG THAM NHŨNG"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG THAM NHŨNG"
     },
     {
       "kind": "dieu",
@@ -1369,10 +1329,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC",
-      "noi_dung": [
-        "VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG"
-      ]
+      "tieu_de": "XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG"
     },
     {
       "kind": "muc",
@@ -1406,11 +1363,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "VỀ PHÒNG, CHỐNG THAM NHŨNG"
-      ]
+      "tieu_de": "XỬ LÝ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",

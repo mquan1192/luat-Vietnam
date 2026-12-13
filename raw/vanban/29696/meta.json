@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29696",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29696&classid=1",
+  "fetched_at": "2026-12-13T09:00:12.343888063Z",
+  "page_sha256": "dd350b9fc3fc26c1c6ad75c5e953352d46c8c05497cbe5875f1325f895e4e831",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "23/2004/QH11",
+    "Trích yếu": "Luật Giao thông đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "30715_l23qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30715_l23qh.doc",
+      "path": "raw/vanban/29696/30715_l23qh.doc",
+      "sha256": "505b1bfd02b6c6832229a4458b48a40a8d6bb46f98dd43c7c24df3b66ac50b43",
+      "bytes": 257024,
+      "content_type": "application/msword"
+    }
+  ]
+}

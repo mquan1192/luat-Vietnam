@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30037",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30037&classid=1",
+  "fetched_at": "2026-12-13T08:58:51.342681096Z",
+  "page_sha256": "60b74f65fa5662cb7391e17aaf28398f371e493c07f00a6b5f67398c1ffd585b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "53/2005/QH11",
+    "Trích yếu": "Luật Thanh niên"
+  },
+  "files": [
+    {
+      "name": "31076_l53qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31076_l53qh.doc",
+      "path": "raw/vanban/30037/31076_l53qh.doc",
+      "sha256": "eedeb71d84c9700482afa4c16ba41452611535e15c10b085fffc74b7783b9771",
+      "bytes": 104448,
+      "content_type": "application/msword"
+    }
+  ]
+}

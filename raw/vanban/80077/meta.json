@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80077",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80077&classid=1",
+  "fetched_at": "2026-12-13T09:00:27.324341697Z",
+  "page_sha256": "260d2a4d1b80302efe08cca6696d4738cf1b856dd9606c838e180e3253431413",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "16/2003/QH11",
+    "Trích yếu": "Luật Xây dựng"
+  },
+  "files": [
+    {
+      "name": "82436_l16qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82436_l16qh.doc",
+      "path": "raw/vanban/80077/82436_l16qh.doc",
+      "sha256": "ab3431ac420821e2f35d3a4cbd7547cbfbe40cf0ba4bf031a8b0375830d3c0b5",
+      "bytes": 402432,
+      "content_type": "application/msword"
+    }
+  ]
+}

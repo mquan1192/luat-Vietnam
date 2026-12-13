@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198550",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198550&classid=1",
+  "fetched_at": "2026-12-13T08:55:00.270510119Z",
+  "page_sha256": "6bcaa69d52e64548423c05835e3c1c949f51b5602e6d4d0b6e8b8e5c13a2865e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "48/2019/QH14",
+    "Trích yếu": "Luật Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "48.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/48.signed.pdf",
+      "path": "raw/vanban/198550/48.signed.pdf",
+      "sha256": "961891c3f2d7464f33ba69c68e8cfea0dc842644b4d90b105b8f0d567cea68c9",
+      "bytes": 1623787,
+      "content_type": "application/pdf"
+    }
+  ]
+}

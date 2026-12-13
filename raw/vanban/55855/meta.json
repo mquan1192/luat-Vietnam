@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55855&classid=1",
+  "fetched_at": "2026-12-13T08:58:45.676587967Z",
+  "page_sha256": "ad481a4af0274a8b712690ffcfcc6bcdb365fa2b6d814edfc980871fa97bf044",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "57/2005/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT VÀ LUẬT THUẾ GIÁ TRỊ GIA TĂNG"
+  },
+  "files": [
+    {
+      "name": "57754_l57qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/57754_l57qh.doc",
+      "path": "raw/vanban/55855/57754_l57qh.doc",
+      "sha256": "0e353f29b3100dbf2fd8f0c926ae06aac65974888917d4303bd808adf5f254a3",
+      "bytes": 65024,
+      "content_type": "application/msword"
+    }
+  ]
+}

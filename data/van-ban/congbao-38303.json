@@ -191,11 +191,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHẬN BIẾT KHÁCH HÀNG, THU THẬP, CẬP NHẬT,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "XÁC MINH THÔNG TIN NHẬN BIẾT KHÁCH HÀNG"
-      ]
+      "tieu_de": "NHẬN BIẾT KHÁCH HÀNG, THU THẬP, CẬP NHẬT, XÁC MINH THÔNG TIN NHẬN BIẾT KHÁCH HÀNG",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -405,12 +402,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TRÁCH NHIỆM XÂY DỰNG QUY ĐỊNH NỘI BỘ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ BÁO CÁO, CUNG CẤP, LƯU TRỮ THÔNG TIN,",
-        "HỒ SƠ VỀ PHÒNG, CHỐNG RỬA TIỀN"
-      ]
+      "tieu_de": "TRÁCH NHIỆM XÂY DỰNG QUY ĐỊNH NỘI BỘ VÀ BÁO CÁO, CUNG CẤP, LƯU TRỮ THÔNG TIN, HỒ SƠ VỀ PHÒNG, CHỐNG RỬA TIỀN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -657,11 +650,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THU THẬP, XỬ LÝ, PHÂN TÍCH, TRAO ĐỔI, CUNG CẤP",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ CHUYỂN GIAO THÔNG TIN VỀ PHÒNG, CHỐNG RỬA TIỀN"
-      ]
+      "tieu_de": "THU THẬP, XỬ LÝ, PHÂN TÍCH, TRAO ĐỔI, CUNG CẤP VÀ CHUYỂN GIAO THÔNG TIN VỀ PHÒNG, CHỐNG RỬA TIỀN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -742,10 +732,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG RỬA TIỀN"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG RỬA TIỀN"
     },
     {
       "kind": "dieu",

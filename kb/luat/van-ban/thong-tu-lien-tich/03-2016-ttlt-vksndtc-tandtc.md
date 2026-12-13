@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:34:46.213900049+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2016-ttlt-vksndtc-tandtc-21046.htm> (tải lúc 13/12/2026 12:34 (giờ VN))
 - Đăng trên: [Công báo số 1099+1100 ngày 12/10/2016](https://congbao.chinhphu.vn/cong-bao/10991100-21044.htm)
 - Bản gốc `03_2016_TTLT-VKSNDTC-TANDTC(15576).pdf`: lưu tại `raw/congbao/21046/03_2016_TTLT-VKSNDTC-TANDTC-15576-.pdf`, sha256 `6f659439332a924e4af7a19793ab2d1c439a71b2406d33ff5f9d0738128851d8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

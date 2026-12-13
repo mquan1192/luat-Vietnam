@@ -33,7 +33,7 @@ fetched_at: 2026-12-13T05:44:05.553077892+00:00
 - Bản gốc `2025_1355 + 1356_135-VBHN-VPQH.doc`: lưu tại `raw/congbao/46165/2025_1355---1356_135-VBHN-VPQH.doc`, sha256 `1344921bb621cfbc55adc0976cb63ebe5e31c1cc27366ab9514f4dd337852ff8`
 - Bản gốc `2025_1357 + 1358_135-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1357 + 1358_135-VBHN-VPQH.doc`: lưu tại `raw/congbao/46165/2025_1357---1358_135-VBHN-VPQH.doc`, sha256 `52b51f47877b22e6dc01167529e90db3f1db6130a84138143868cb9a73542c0f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:44:05.553077892+00:00
   - Điều 24. Gây thiệt hại trong khi bắt giữ người phạm tội
   - Điều 25. Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ khoa học, kỹ thuật và công nghệ
   - Điều 26. Thi hành mệnh lệnh của người chỉ huy hoặc của cấp trên
-- **Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ,**
+- **Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ, MIỄN TRÁCH NHIỆM HÌNH SỰ**
   - Điều 27. Thời hiệu truy cứu trách nhiệm hình sự
   - Điều 28. Không áp dụng thời hiệu truy cứu trách nhiệm hình sự
   - Điều 29. Căn cứ miễn trách nhiệm hình sự
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T05:44:05.553077892+00:00
   - Điều 57. Quyết định hình phạt trong trường hợp chuẩn bị phạm tội, phạm tội chưa đạt
   - Điều 58. Quyết định hình phạt trong trường hợp đồng phạm
   - Điều 59. Miễn hình phạt
-- **Chương IX. THỜI HIỆU THI HÀNH BẢN ÁN, MIỄN CHẤP HÀNH HÌNH PHẠT,**
+- **Chương IX. THỜI HIỆU THI HÀNH BẢN ÁN, MIỄN CHẤP HÀNH HÌNH PHẠT, GIẢM THỜI HẠN CHẤP HÀNH HÌNH PHẠT**
   - Điều 60. Thời hiệu thi hành bản án
   - Điều 61. Không áp dụng thời hiệu thi hành bản án
   - Điều 62. Miễn chấp hành hình phạt
@@ -426,9 +426,7 @@ Người thực hiện hành vi gây thiệt hại trong khi thi hành mệnh l�
 
 Quy định này không áp dụng đối với các trường hợp quy định tại khoản 2 Điều 421, khoản 2 Điều 422 và khoản 2 Điều 423 của Bộ luật này.
 
-### Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ,
-
-MIỄN TRÁCH NHIỆM HÌNH SỰ
+### Chương V. THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ, MIỄN TRÁCH NHIỆM HÌNH SỰ
 
 ##### Điều 27. Thời hiệu truy cứu trách nhiệm hình sự
 
@@ -944,9 +942,7 @@ _135/VBHN-VPQH · Phần thứ nhất > Chương VIII > Mục 2_
 
 Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.
 
-### Chương IX. THỜI HIỆU THI HÀNH BẢN ÁN, MIỄN CHẤP HÀNH HÌNH PHẠT,
-
-GIẢM THỜI HẠN CHẤP HÀNH HÌNH PHẠT
+### Chương IX. THỜI HIỆU THI HÀNH BẢN ÁN, MIỄN CHẤP HÀNH HÌNH PHẠT, GIẢM THỜI HẠN CHẤP HÀNH HÌNH PHẠT
 
 ##### Điều 60. Thời hiệu thi hành bản án
 

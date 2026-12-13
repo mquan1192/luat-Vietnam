@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1671",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1671&classid=1",
+  "fetched_at": "2026-12-13T09:04:13.838465236Z",
+  "page_sha256": "eb9472f93d02d241712249355c11378e0523c092a3b45392ed080d8fe5822cd1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Hiến pháp",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/04/1992",
+    "Người ký": "Võ Chí Công",
+    "Số, ký hiệu": "68/LCT/HĐNN8",
+    "Trích yếu": "Hiến pháp năm 1992"
+  },
+  "files": [
+    {
+      "name": "89146_hp68qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/89146_hp68qh.doc",
+      "path": "raw/vanban/1671/89146_hp68qh.doc",
+      "sha256": "cff7b3bd16c6070cdb59b4acb2942be7ed5b4ac40c3cee4644e2525c2110630b",
+      "bytes": 128822,
+      "content_type": "application/msword"
+    }
+  ]
+}

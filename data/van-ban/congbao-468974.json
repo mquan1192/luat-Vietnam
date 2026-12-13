@@ -340,11 +340,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN",
-      "vi_tri": "Phần thứ nhất > Chương III",
-      "noi_dung": [
-        "GIẢI QUYẾT CỦA TÒA ÁN"
-      ]
+      "tieu_de": "NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA TÒA ÁN",
+      "vi_tri": "Phần thứ nhất > Chương III"
     },
     {
       "kind": "dieu",
@@ -642,11 +639,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP",
-      "vi_tri": "Phần thứ nhất > Chương III",
-      "noi_dung": [
-        "CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG",
+      "vi_tri": "Phần thứ nhất > Chương III"
     },
     {
       "kind": "dieu",
@@ -690,11 +684,8 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG",
-      "vi_tri": "Phần thứ nhất",
-      "noi_dung": [
-        "VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG"
-      ]
+      "tieu_de": "CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG",
+      "vi_tri": "Phần thứ nhất"
     },
     {
       "kind": "dieu",
@@ -3689,11 +3680,8 @@
     {
       "kind": "chuong",
       "so": "XV",
-      "tieu_de": "TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO,",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "KHÁNG NGHỊ BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN CẤP SƠ THẨM"
-      ]
+      "tieu_de": "TÍNH CHẤT CỦA XÉT XỬ PHÚC THẨM VÀ KHÁNG CÁO, KHÁNG NGHỊ BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN CẤP SƠ THẨM",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",
@@ -4285,11 +4273,8 @@
     {
       "kind": "chuong",
       "so": "XVIII",
-      "tieu_de": "GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN",
-      "vi_tri": "Phần thứ tư",
-      "noi_dung": [
-        "TẠI TÒA ÁN CẤP SƠ THẨM"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM",
+      "vi_tri": "Phần thứ tư"
     },
     {
       "kind": "dieu",
@@ -4385,11 +4370,8 @@
     {
       "kind": "chuong",
       "so": "XIX",
-      "tieu_de": "GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN",
-      "vi_tri": "Phần thứ tư",
-      "noi_dung": [
-        "TẠI TÒA ÁN CẤP PHÚC THẨM"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ ÁN DÂN SỰ THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM",
+      "vi_tri": "Phần thứ tư"
     },
     {
       "kind": "dieu",
@@ -4442,10 +4424,7 @@
     {
       "kind": "phan",
       "so": "năm",
-      "tieu_de": "THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH",
-      "noi_dung": [
-        "ĐÃ CÓ HIỆU LỰC PHÁP LUẬT"
-      ]
+      "tieu_de": "THỦ TỤC XÉT LẠI BẢN ÁN, QUYẾT ĐỊNH ĐÃ CÓ HIỆU LỰC PHÁP LUẬT"
     },
     {
       "kind": "chuong",
@@ -4851,11 +4830,8 @@
     {
       "kind": "chuong",
       "so": "XXII",
-      "tieu_de": "THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA",
-      "vi_tri": "Phần thứ năm",
-      "noi_dung": [
-        "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO"
-      ]
+      "tieu_de": "THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+      "vi_tri": "Phần thứ năm"
     },
     {
       "kind": "dieu",
@@ -5163,13 +5139,8 @@
     {
       "kind": "chuong",
       "so": "XXIV",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "MỘT NGƯỜI MẤT NĂNG LỰC HÀNH VI DÂN SỰ,",
-        "BỊ HẠN CHẾ NĂNG LỰC HÀNH VI DÂN SỰ HOẶC",
-        "CÓ KHÓ KHĂN TRONG NHẬN THỨC, LÀM CHỦ HÀNH VI"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT NĂNG LỰC HÀNH VI DÂN SỰ, BỊ HẠN CHẾ NĂNG LỰC HÀNH VI DÂN SỰ HOẶC CÓ KHÓ KHĂN TRONG NHẬN THỨC, LÀM CHỦ HÀNH VI",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5222,11 +5193,8 @@
     {
       "kind": "chuong",
       "so": "XXV",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5293,11 +5261,8 @@
     {
       "kind": "chuong",
       "so": "XXVI",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "MỘT NGƯỜI MẤT TÍCH"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI MẤT TÍCH",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5343,11 +5308,8 @@
     {
       "kind": "chuong",
       "so": "XXVII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "MỘT NGƯỜI LÀ ĐÃ CHẾT"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ MỘT NGƯỜI LÀ ĐÃ CHẾT",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5402,11 +5364,8 @@
     {
       "kind": "chuong",
       "so": "XXVIII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5438,11 +5397,8 @@
     {
       "kind": "chuong",
       "so": "XXIX",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "VĂN BẢN CÔNG CHỨNG VÔ HIỆU"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ VĂN BẢN CÔNG CHỨNG VÔ HIỆU",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5480,11 +5436,8 @@
     {
       "kind": "chuong",
       "so": "XXX",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5647,11 +5600,8 @@
     {
       "kind": "chuong",
       "so": "XXXII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "HOẠT ĐỘNG TRỌNG TÀI THƯƠNG MẠI VIỆT NAM"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT CÁC VIỆC DÂN SỰ LIÊN QUAN ĐẾN HOẠT ĐỘNG TRỌNG TÀI THƯƠNG MẠI VIỆT NAM",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5681,11 +5631,8 @@
     {
       "kind": "chuong",
       "so": "XXXIII",
-      "tieu_de": "THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "NGOÀI TÒA ÁN"
-      ]
+      "tieu_de": "THỦ TỤC CÔNG NHẬN KẾT QUẢ HÒA GIẢI THÀNH NGOÀI TÒA ÁN",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5747,11 +5694,8 @@
     {
       "kind": "chuong",
       "so": "XXXIV",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC",
-      "vi_tri": "Phần thứ sáu",
-      "noi_dung": [
-        "BẮT GIỮ TÀU BAY, TÀU BIỂN"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT VIỆC DÂN SỰ LIÊN QUAN ĐẾN VIỆC BẮT GIỮ TÀU BAY, TÀU BIỂN",
+      "vi_tri": "Phần thứ sáu"
     },
     {
       "kind": "dieu",
@@ -5785,23 +5729,13 @@
     {
       "kind": "phan",
       "so": "bảy",
-      "tieu_de": "THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC",
-      "noi_dung": [
-        "KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN",
-        "NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT",
-        "CỦA TRỌNG TÀI NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI"
     },
     {
       "kind": "chuong",
       "so": "XXXV",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH",
-      "vi_tri": "Phần thứ bảy",
-      "noi_dung": [
-        "TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH",
-        "DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO",
-        "THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI",
+      "vi_tri": "Phần thứ bảy"
     },
     {
       "kind": "dieu",
@@ -5907,12 +5841,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH",
-      "vi_tri": "Phần thứ bảy > Chương XXXVI",
-      "noi_dung": [
-        "TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ",
-        "CỦA TÒA ÁN NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
+      "vi_tri": "Phần thứ bảy > Chương XXXVI"
     },
     {
       "kind": "dieu",
@@ -6135,12 +6065,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN,",
-      "vi_tri": "Phần thứ bảy > Chương XXXVI",
-      "noi_dung": [
-        "QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
-        "KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM"
-      ]
+      "tieu_de": "THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM",
+      "vi_tri": "Phần thứ bảy > Chương XXXVI"
     },
     {
       "kind": "dieu",
@@ -6190,11 +6116,8 @@
     {
       "kind": "chuong",
       "so": "XXXVII",
-      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH",
-      "vi_tri": "Phần thứ bảy",
-      "noi_dung": [
-        "TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI",
+      "vi_tri": "Phần thứ bảy"
     },
     {
       "kind": "dieu",
@@ -6391,11 +6314,8 @@
     {
       "kind": "chuong",
       "so": "XXXVIII",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT",
-      "vi_tri": "Phần thứ tám",
-      "noi_dung": [
-        "VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ THỦ TỤC GIẢI QUYẾT VỤ VIỆC DÂN SỰ CÓ YẾU TỐ NƯỚC NGOÀI",
+      "vi_tri": "Phần thứ tám"
     },
     {
       "kind": "dieu",
@@ -6744,10 +6664,7 @@
     {
       "kind": "phan",
       "so": "mười",
-      "tieu_de": "XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ;",
-      "noi_dung": [
-        "KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG DÂN SỰ"
-      ]
+      "tieu_de": "XỬ LÝ HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ; KHIẾU NẠI, TỐ CÁO TRONG TỐ TỤNG DÂN SỰ"
     },
     {
       "kind": "chuong",

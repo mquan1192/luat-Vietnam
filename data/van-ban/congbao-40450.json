@@ -294,12 +294,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CHUYỂN MỤC ĐÍCH SỬ DỤNG RỪNG SANG MỤC ĐÍCH KHÁC,",
-        "THU HỒI RỪNG"
-      ]
+      "tieu_de": "GIAO RỪNG, CHO THUÊ RỪNG, CHUYỂN LOẠI RỪNG, CHUYỂN MỤC ĐÍCH SỬ DỤNG RỪNG SANG MỤC ĐÍCH KHÁC, THU HỒI RỪNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -590,11 +586,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CƠ SỞ DỮ LIỆU RỪNG"
-      ]
+      "tieu_de": "ĐIỀU TRA, KIỂM KÊ, THEO DÕI DIỄN BIẾN, CƠ SỞ DỮ LIỆU RỪNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1273,11 +1266,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "RỪNG ĐẶC DỤNG, BAN QUẢN LÝ RỪNG PHÒNG HỘ"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ BAN QUẢN LÝ RỪNG ĐẶC DỤNG, BAN QUẢN LÝ RỪNG PHÒNG HỘ",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1394,11 +1384,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH,",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ HỘ GIA ĐÌNH, CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1494,13 +1481,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "VŨ TRANG; TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ,",
-        "ĐÀO TẠO, GIÁO DỤC NGHỀ NGHIỆP; DOANH NGHIỆP",
-        "CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ RỪNG LÀ ĐƠN VỊ VŨ TRANG; TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ, ĐÀO TẠO, GIÁO DỤC NGHỀ NGHIỆP; DOANH NGHIỆP CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1671,10 +1653,7 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "KHOA HỌC VÀ CÔNG NGHỆ,",
-      "noi_dung": [
-        "HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP"
-      ]
+      "tieu_de": "KHOA HỌC VÀ CÔNG NGHỆ, HỢP TÁC QUỐC TẾ VỀ LÂM NGHIỆP"
     },
     {
       "kind": "dieu",

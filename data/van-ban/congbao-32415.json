@@ -233,11 +233,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG",
-      "noi_dung": [
-        "VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC",
-        "ĐỐI VỚI TÀI SẢN CÔNG"
-      ]
+      "tieu_de": "NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ TÀI SẢN CÔNG VÀ NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC ĐỐI VỚI TÀI SẢN CÔNG"
     },
     {
       "kind": "dieu",
@@ -366,19 +362,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "noi_dung": [
-        "TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -450,11 +440,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ"
-      ]
+      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -514,11 +501,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI CƠ QUAN NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -870,11 +854,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1105,11 +1086,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1235,11 +1213,8 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CƠ QUAN DỰ TRỮ NHÀ NƯỚC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1284,11 +1259,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TÀI SẢN KẾT CẤU HẠ TẦNG"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1356,11 +1328,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG"
-      ]
+      "tieu_de": "HỒ SƠ, THỐNG KÊ, KẾ TOÁN, KIỂM KÊ, ĐÁNH GIÁ LẠI, BÁO CÁO, BẢO TRÌ TÀI SẢN KẾT CẤU HẠ TẦNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1628,11 +1597,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ"
-      ]
+      "tieu_de": "QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỢC ĐẦU TƯ THEO HÌNH THỨC ĐỐI TÁC CÔNG TƯ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1666,10 +1632,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG",
-      "noi_dung": [
-        "TẠI DOANH NGHIỆP"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI DOANH NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -1715,11 +1678,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1814,11 +1774,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "QUYỀN SỞ HỮU TOÀN DÂN"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, XỬ LÝ TÀI SẢN ĐƯỢC XÁC LẬP QUYỀN SỞ HỮU TOÀN DÂN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1921,19 +1878,13 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH",
-      "noi_dung": [
-        "TỪ ĐẤT ĐAI, TÀI NGUYÊN"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI, TÀI NGUYÊN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ ĐẤT ĐAI",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -2007,11 +1958,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN"
-      ]
+      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -2081,10 +2029,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG",
-      "noi_dung": [
-        "VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG"
-      ]
+      "tieu_de": "HỆ THỐNG THÔNG TIN VỀ TÀI SẢN CÔNG VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ TÀI SẢN CÔNG"
     },
     {
       "kind": "dieu",

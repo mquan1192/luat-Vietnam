@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
 - Bản gốc `2020_1043 + 1044_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/32362/2020_1043---1044_02-VBHN-VPQH.doc`, sha256 `1a136b6dd00bbc67da13bda80cfb17d463c9ad993707cae0614b0cfa8f4ad0b1`
 - Bản gốc `2020_1045 + 1046_02-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1045 + 1046_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/32362/2020_1045---1046_02-VBHN-VPQH.doc`, sha256 `ba6f518a91f099b6d424d4926ffdbc8dcf3ab520a4e4dd7ba5149cb178689c03`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
   - Điều 19. Kinh phí cho công tác lập quy hoạch xây dựng
   - Điều 20. Trình tự lập, phê duyệt quy hoạch xây dựng
   - Điều 21. Lưu trữ hồ sơ đồ án quy hoạch xây dựng
-- **Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN,**
+- **Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN, QUY HOẠCH XÂY DỰNG VÙNG HUYỆN**
   - Điều 22. Trách nhiệm tổ chức lập quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
   - Điều 23. Nhiệm vụ và nội dung đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
 - **Mục 3. QUY HOẠCH XÂY DỰNG KHU CHỨC NĂNG**
@@ -116,7 +116,7 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
   - Điều 65. Thuê tư vấn quản lý dự án đầu tư xây dựng
   - Điều 66. Nội dung quản lý dự án đầu tư xây dựng
   - Điều 67. Quản lý tiến độ thực hiện dự án đầu tư xây dựng
-- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,**
+- **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ**
   - Điều 68. Quyền và nghĩa vụ của chủ đầu tư trong việc lập và quản lý thực hiện dự án đầu tư xây dựng
   - Điều 69. Quyền và nghĩa vụ của ban quản lý dự án đầu tư xây dựng
   - Điều 70. Quyền và nghĩa vụ của nhà thầu tư vấn lập dự án, quản lý dự án đầu tư xây dựng
@@ -613,9 +613,7 @@ _02/VBHN-VPQH · Chương II > Mục 1_
 
 2. Cơ quan quản lý nhà nước về quy hoạch xây dựng, cơ quan quản lý đất đai các cấp có trách nhiệm lưu giữ hồ sơ quy hoạch xây dựng và cung cấp tài liệu lưu giữ này cho cá nhân, tổ chức, cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.
 
-#### Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN,
-
-QUY HOẠCH XÂY DỰNG VÙNG HUYỆN
+#### Mục 2. QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN, QUY HOẠCH XÂY DỰNG VÙNG HUYỆN
 
 ##### Điều 22. Trách nhiệm tổ chức lập quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng huyện
 
@@ -1463,11 +1461,7 @@ _02/VBHN-VPQH · Chương III > Mục 3_
 
 4. Khuyến khích chủ đầu tư, nhà thầu xây dựng đề xuất và áp dụng các giải pháp kỹ thuật, công nghệ và tổ chức quản lý hợp lý để rút ngắn thời gian xây dựng công trình.
 
-#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,
-
-BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG,
-
-NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
+#### Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
 
 ##### Điều 68. Quyền và nghĩa vụ của chủ đầu tư trong việc lập và quản lý thực hiện dự án đầu tư xây dựng
 

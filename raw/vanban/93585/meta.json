@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93585",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93585&classid=1",
+  "fetched_at": "2026-12-13T09:00:18.217093151Z",
+  "page_sha256": "06f901a660e97d171e76cba210b339060420e50ffef3d7c7c68c082a72b832e4",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "20/2004/QH11",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT CÁC TỔ CHỨC TÍN DỤNG"
+  },
+  "files": [
+    {
+      "name": "97804_l20qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97804_l20qh.doc",
+      "path": "raw/vanban/93585/97804_l20qh.doc",
+      "sha256": "98b31ba29f1b03262bae75e6b83b1623123da5c02d0a96735413ad39c0eb8e08",
+      "bytes": 80384,
+      "content_type": "application/msword"
+    }
+  ]
+}

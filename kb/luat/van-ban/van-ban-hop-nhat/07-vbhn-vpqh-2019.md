@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T06:00:46.977127801+00:00
 - Bản gốc `2019_693 + 694_07-VBHN-VPQH.doc`: lưu tại `raw/congbao/29525/2019_693---694_07-VBHN-VPQH.doc`, sha256 `1a0815b01fe01fdb7cb56323e879d81e4a8859663134d6c88a492c665c7a0cc4`
 - Bản gốc `2019_695 + 696_07-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_695 + 696_07-VBHN-VPQH.doc`: lưu tại `raw/congbao/29525/2019_695---696_07-VBHN-VPQH.doc`, sha256 `fc60a1abc3baceab7b46861841b21c39ecb04015aa10e88507e779b13ffee145`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -55,8 +55,8 @@ fetched_at: 2026-12-13T06:00:46.977127801+00:00
 - **Mục 2. ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 16. Tổ chức, cá nhân được bảo hộ quyền liên quan
   - Điều 17. Các đối tượng quyền liên quan được bảo hộ
-- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
-- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
+- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ**
   - Điều 18. Quyền tác giả
   - Điều 19. Quyền nhân thân
   - Điều 20. Quyền tài sản
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T06:00:46.977127801+00:00
   - Điều 26. Các trường hợp sử dụng tác phẩm đã công bố không phải xin phép nhưng phải trả tiền nhuận bút, thù lao
   - Điều 27. Thời hạn bảo hộ quyền tác giả
   - Điều 28. Hành vi xâm phạm quyền tác giả
-- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN**
+- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 29. Quyền của người biểu diễn
   - Điều 30. Quyền của nhà sản xuất bản ghi âm, ghi hình
   - Điều 31. Quyền của tổ chức phát sóng
@@ -382,13 +382,9 @@ b) Chương trình phát sóng, tín hiệu vệ tinh mang chương trình đư�
 
 4. Cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hóa chỉ được bảo hộ theo quy định tại các khoản 1, 2 và 3 Điều này với điều kiện không gây phương hại đến quyền tác giả.
 
-### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
+### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
-
-#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
-
-QUYỀN TÁC GIẢ
+#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ
 
 ##### Điều 18. Quyền tác giả
 
@@ -570,9 +566,7 @@ _07/VBHN-VPQH · Chương II > Mục 1_
 
 16. Xuất khẩu, nhập khẩu, phân phối bản sao tác phẩm mà không được phép của chủ sở hữu quyền tác giả.
 
-#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN
-
-BẢO HỘ QUYỀN LIÊN QUAN
+#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN
 
 ##### Điều 29. Quyền của người biểu diễn
 

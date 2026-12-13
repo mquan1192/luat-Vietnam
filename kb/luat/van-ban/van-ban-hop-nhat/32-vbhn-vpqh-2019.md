@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:55.288104403+00:00
 - Đăng trên: [Công báo số 313 + 314 ngày 28/03/2020](https://congbao.chinhphu.vn/cong-bao/313-314-30923.htm)
 - Bản gốc `2020_313 + 314_32-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_313 + 314_32-VBHN-VPQH.doc`: lưu tại `raw/congbao/30927/2020_313---314_32-VBHN-VPQH.doc`, sha256 `f61b6d310281e7c1c85dc0e156fa64ab5637c0bfbebe122f653c32875f255e09`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:59:55.288104403+00:00
   - Điều 12. Biện pháp thúc đẩy nghiên cứu và phát triển công nghệ cao
   - Điều 13. Khuyến khích chuyển giao công nghệ cao
   - Điều 14. Phát triển thị trường công nghệ cao, thông tin, dịch vụ hỗ trợ hoạt động công nghệ cao
-- **Chương III. PHÁT TRIỂN CÔNG NGHỆ CAO**
+- **Chương III. PHÁT TRIỂN CÔNG NGHỆ CAO TRONG CÁC NGÀNH KINH TẾ - KỸ THUẬT**
   - Điều 15. Phát triển công nghiệp công nghệ cao
   - Điều 16. Phát triển công nghệ cao trong nông nghiệp
   - Điều 17. Sản xuất sản phẩm công nghệ cao
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:59:55.288104403+00:00
   - Điều 27. Đào tạo nhân lực công nghệ cao
   - Điều 28. Cơ sở đào tạo nhân lực công nghệ cao
   - Điều 29. Thu hút, sử dụng nhân lực công nghệ cao
-- **Chương V. CƠ SỞ HẠ TẦNG KỸ THUẬT PHỤC VỤ**
+- **Chương V. CƠ SỞ HẠ TẦNG KỸ THUẬT PHỤC VỤ HOẠT ĐỘNG CÔNG NGHỆ CAO**
   - Điều 30. Phát triển cơ sở hạ tầng kỹ thuật công nghệ cao
   - Điều 31. Khu công nghệ cao
   - Điều 32. Khu nông nghiệp ứng dụng công nghệ cao
@@ -305,9 +305,7 @@ _32/VBHN-VPQH · Chương II_
 
 3. Bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có biện pháp hỗ trợ, tạo điều kiện thuận lợi cho tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài tổ chức, tham gia chợ, hội chợ, triển lãm công nghệ cao.
 
-### Chương III. PHÁT TRIỂN CÔNG NGHỆ CAO
-
-TRONG CÁC NGÀNH KINH TẾ - KỸ THUẬT
+### Chương III. PHÁT TRIỂN CÔNG NGHỆ CAO TRONG CÁC NGÀNH KINH TẾ - KỸ THUẬT
 
 ##### Điều 15. Phát triển công nghiệp công nghệ cao
 
@@ -593,9 +591,7 @@ e) Tôn vinh, khen thưởng người có thành tích xuất sắc.
 
 2. Bộ Khoa học và Công nghệ chủ trì phối hợp với Bộ Tài chính và bộ, cơ quan ngang bộ có liên quan trình Thủ tướng Chính phủ ban hành cơ chế, chính sách cụ thể quy định tại khoản 1 Điều này.
 
-### Chương V. CƠ SỞ HẠ TẦNG KỸ THUẬT PHỤC VỤ
-
-HOẠT ĐỘNG CÔNG NGHỆ CAO
+### Chương V. CƠ SỞ HẠ TẦNG KỸ THUẬT PHỤC VỤ HOẠT ĐỘNG CÔNG NGHỆ CAO
 
 ##### Điều 30. Phát triển cơ sở hạ tầng kỹ thuật công nghệ cao
 

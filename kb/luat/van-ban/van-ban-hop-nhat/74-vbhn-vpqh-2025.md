@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
 - Đăng trên: [Công báo số 1109 + 1110 ngày 31/08/2025](https://congbao.chinhphu.vn/cong-bao/1109-1110-45868.htm)
 - Bản gốc `2025_1109 + 1110_74-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1109 + 1110_74-VBHN-VPQH.doc`: lưu tại `raw/congbao/45870/2025_1109---1110_74-VBHN-VPQH.doc`, sha256 `4490681695d15f1daa833b6aae2102227abfa25abdbe4c4e9111ee60202256e1`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -51,14 +51,14 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
   - Điều 13. Tổ chức lễ hội tín ngưỡng định kỳ
   - Điều 14. Tổ chức lễ hội tín ngưỡng lần đầu, lễ hội tín ngưỡng được khôi phục hoặc lễ hội tín ngưỡng định kỳ nhưng có thay đổi
   - Điều 15. Quản lý, sử dụng khoản thu từ việc tổ chức lễ hội tín ngưỡng
-- **Chương IV. ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG,**
+- **Chương IV. ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG, ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO**
   - Điều 16. Điều kiện đăng ký sinh hoạt tôn giáo tập trung
   - Điều 17. Trình tự, thủ tục, thẩm quyền chấp thuận đăng ký sinh hoạt tôn giáo tập trung
   - Điều 18. Điều kiện để tổ chức được cấp chứng nhận đăng ký hoạt động tôn giáo
   - Điều 19. Trình tự, thủ tục, thẩm quyền cấp chứng nhận đăng ký hoạt động tôn giáo
   - Điều 20. Hoạt động của tổ chức sau khi được cấp chứng nhận đăng ký hoạt động tôn giáo
 - **Chương V. TỔ CHỨC TÔN GIÁO**
-- **Mục 1. CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH,**
+- **Mục 1. CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH, SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỘC**
   - Điều 21. Điều kiện công nhận tổ chức tôn giáo
   - Điều 22. Trình tự, thủ tục, thẩm quyền công nhận tổ chức tôn giáo
   - Điều 23. Hiến chương của tổ chức tôn giáo
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
   - Điều 29. Trình tự, thủ tục, thẩm quyền chấp thuận thành lập, chia, tách, sáp nhập, hợp nhất tổ chức tôn giáo trực thuộc
   - Điều 30. Tư cách pháp nhân của tổ chức tôn giáo, tổ chức tôn giáo trực thuộc
   - Điều 31. Giải thể tổ chức tôn giáo, tổ chức tôn giáo trực thuộc
-- **Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ,**
+- **Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYỂN, CÁCH CHỨC, BÃI NHIỆM CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH**
   - Điều 32. Phong phẩm, bổ nhiệm, bầu cử, suy cử chức sắc, chức việc
   - Điều 33. Thông báo người được phong phẩm hoặc suy cử làm chức sắc
   - Điều 34. Đăng ký người được bổ nhiệm, bầu cử, suy cử làm chức việc
@@ -83,7 +83,7 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
   - Điều 40. Hướng dẫn chương trình, nội dung giảng dạy môn học về lịch sử Việt Nam và pháp luật Việt Nam
   - Điều 41. Mở lớp bồi dưỡng về tôn giáo
   - Điều 42. Giải thể cơ sở đào tạo tôn giáo
-- **Chương VI. HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC,**
+- **Chương VI. HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO CỦA TỔ CHỨC TÔN GIÁO**
 - **Mục 1. HOẠT ĐỘNG TÔN GIÁO**
   - Điều 43. Thông báo danh mục hoạt động tôn giáo
   - Điều 44. Hội nghị của tổ chức tôn giáo, tổ chức tôn giáo trực thuộc
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
   - Điều 51. Phong phẩm, bổ nhiệm, bầu cử, suy cử có yếu tố nước ngoài
   - Điều 52. Hoạt động quan hệ quốc tế của tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, chức sắc, chức việc, nhà tu hành, tín đồ
   - Điều 53. Gia nhập tổ chức tôn giáo nước ngoài
-- **Mục 3. HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC,**
+- **Mục 3. HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO**
   - Điều 54. Hoạt động xuất bản, sản xuất, xuất khẩu, nhập khẩu văn hóa phẩm
   - Điều 55. Hoạt động giáo dục, y tế, bảo trợ xã hội, từ thiện, nhân đạo
 - **Chương VII. TÀI SẢN CỦA CƠ SỞ TÍN NGƯỠNG, TỔ CHỨC TÔN GIÁO**
@@ -105,13 +105,13 @@ fetched_at: 2026-12-13T05:46:51.628849640+00:00
   - Điều 57. Đất cơ sở tín ngưỡng, đất cơ sở tôn giáo
   - Điều 58. Cải tạo, nâng cấp, xây dựng mới công trình tín ngưỡng, công trình tôn giáo
   - Điều 59. Di dời công trình tín ngưỡng, công trình tôn giáo
-- **Chương VIII. QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT**
+- **Chương VIII. QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO**
 - **Mục 1. QUẢN LÝ NHÀ NƯỚC VỀ TÍN NGƯỠNG, TÔN GIÁO**
   - Điều 60. Nội dung quản lý nhà nước về tín ngưỡng, tôn giáo
   - Điều 61. Trách nhiệm quản lý nhà nước về tín ngưỡng, tôn giáo
   - Điều 62. (được bãi bỏ)
   - Điều 63. Khiếu nại, tố cáo, khởi kiện về tín ngưỡng, tôn giáo
-- **Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT**
+- **Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO**
   - Điều 64. Xử lý vi phạm pháp luật về tín ngưỡng, tôn giáo
   - Điều 65. Xử lý cán bộ, công chức vi phạm pháp luật về tín ngưỡng, tôn giáo khi thi hành công vụ
 - **Chương IX. ĐIỀU KHOẢN THI HÀNH**
@@ -371,9 +371,7 @@ _74/VBHN-VPQH · Chương III_
 
 2. Chậm nhất là 20 ngày kể từ ngày kết thúc lễ hội, người đại diện hoặc ban quản lý cơ sở tín ngưỡng có trách nhiệm thông báo bằng văn bản về khoản thu, mục đích sử dụng khoản thu đến cơ quan nhà nước có thẩm quyền quy định tại khoản 1 Điều 13 của Luật này.
 
-### Chương IV. ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG,
-
-ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO
+### Chương IV. ĐĂNG KÝ SINH HOẠT TÔN GIÁO TẬP TRUNG, ĐĂNG KÝ HOẠT ĐỘNG TÔN GIÁO
 
 ##### Điều 16. Điều kiện đăng ký sinh hoạt tôn giáo tập trung
 
@@ -473,9 +471,7 @@ d) Tham gia hoạt động từ thiện, nhân đạo;
 
 ### Chương V. TỔ CHỨC TÔN GIÁO
 
-#### Mục 1. CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH,
-
-SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỘC
+#### Mục 1. CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH, SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỘC
 
 ##### Điều 21. Điều kiện công nhận tổ chức tôn giáo
 
@@ -673,11 +669,7 @@ Tổ chức tôn giáo, tổ chức tôn giáo trực thuộc có trách nhiệm
 
 4. Chính phủ quy định chi tiết trình tự, thủ tục giải thể tổ chức tôn giáo, tổ chức tôn giáo trực thuộc.
 
-#### Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ,
-
-THUYÊN CHUYỂN, CÁCH CHỨC, BÃI NHIỆM CHỨC SẮC,
-
-CHỨC VIỆC, NHÀ TU HÀNH
+#### Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYỂN, CÁCH CHỨC, BÃI NHIỆM CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH
 
 ##### Điều 32. Phong phẩm, bổ nhiệm, bầu cử, suy cử chức sắc, chức việc
 
@@ -855,11 +847,7 @@ Tổ chức tôn giáo có trách nhiệm thông báo về việc giải thể c
 
 3. Chính phủ quy định chi tiết trình tự, thủ tục giải thể cơ sở đào tạo tôn giáo.
 
-### Chương VI. HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC,
-
-Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO
-
-CỦA TỔ CHỨC TÔN GIÁO
+### Chương VI. HOẠT ĐỘNG TÔN GIÁO; HOẠT ĐỘNG XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO CỦA TỔ CHỨC TÔN GIÁO
 
 #### Mục 1. HOẠT ĐỘNG TÔN GIÁO
 
@@ -1057,9 +1045,7 @@ b) Văn bản chấp thuận hoặc văn bản mời gia nhập của tổ chứ
 
 Văn bản thông báo nêu rõ tên tổ chức tôn giáo, tên tổ chức tôn giáo nước ngoài đã gia nhập, lý do chấm dứt, thời điểm bắt đầu chấm dứt.
 
-#### Mục 3. HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC,
-
-Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO
+#### Mục 3. HOẠT ĐỘNG TRONG LĨNH VỰC XUẤT BẢN, GIÁO DỤC, Y TẾ, BẢO TRỢ XÃ HỘI, TỪ THIỆN, NHÂN ĐẠO
 
 ##### Điều 54. Hoạt động xuất bản, sản xuất, xuất khẩu, nhập khẩu văn hóa phẩm
 
@@ -1111,9 +1097,7 @@ _74/VBHN-VPQH · Chương VII_
 
 Việc di dời công trình tín ngưỡng, công trình tôn giáo vì mục đích quốc phòng, an ninh, phát triển kinh tế - xã hội, vì lợi ích quốc gia, công cộng thực hiện theo quy định của pháp luật về đất đai và pháp luật về xây dựng.
 
-### Chương VIII. QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT
-
-TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO
+### Chương VIII. QUẢN LÝ NHÀ NƯỚC VÀ XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO
 
 #### Mục 1. QUẢN LÝ NHÀ NƯỚC VỀ TÍN NGƯỠNG, TÔN GIÁO
 
@@ -1159,9 +1143,7 @@ _74/VBHN-VPQH · Chương VIII > Mục 1_
 
 2. Cá nhân có quyền tố cáo hành vi vi phạm pháp luật về tín ngưỡng, tôn giáo. Việc giải quyết tố cáo vi phạm pháp luật về tín ngưỡng, tôn giáo thực hiện theo quy định của pháp luật về tố cáo.
 
-#### Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT
-
-TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO
+#### Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT TRONG LĨNH VỰC TÍN NGƯỠNG, TÔN GIÁO
 
 ##### Điều 64. Xử lý vi phạm pháp luật về tín ngưỡng, tôn giáo
 

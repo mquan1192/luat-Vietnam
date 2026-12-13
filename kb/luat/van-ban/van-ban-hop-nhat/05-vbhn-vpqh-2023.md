@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:54:44.508365745+00:00
 - Đăng trên: [Công báo số 1207 + 1208 ngày 27/11/2023](https://congbao.chinhphu.vn/cong-bao/1207-1208-40437.htm)
 - Bản gốc `2023_1207 + 1208_05-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1207 + 1208_05-VBHN-VPQH.doc`: lưu tại `raw/congbao/40442/2023_1207---1208_05-VBHN-VPQH.doc`, sha256 `b4478de10dd06866fe2a88225214d478a51d5ee2aed034e24369bf22621a9ae0`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -56,7 +56,7 @@ fetched_at: 2026-12-13T05:54:44.508365745+00:00
   - Điều 17. Đường sắt giao nhau với đường sắt hoặc với đường bộ
   - Điều 18. Đường sắt và đường bộ chạy song song gần nhau
   - Điều 19. Hệ thống báo hiệu cố định trên đường sắt
-- **Mục 2. ĐẦU TƯ XÂY DỰNG, QUẢN LÝ,**
+- **Mục 2. ĐẦU TƯ XÂY DỰNG, QUẢN LÝ, BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT**
   - Điều 20. Đầu tư xây dựng kết cấu hạ tầng đường sắt
   - Điều 21. Quản lý, bảo trì kết cấu hạ tầng đường sắt
   - Điều 22. Nguồn tài chính cho quản lý, bảo trì kết cấu hạ tầng đường sắt
@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T05:54:44.508365745+00:00
   - Điều 23. Bảo vệ kết cấu hạ tầng đường sắt
   - Điều 24. Trách nhiệm bảo vệ kết cấu hạ tầng đường sắt
   - Điều 25. Phòng, chống, khắc phục hậu quả sự cố, thiên tai đối với kết cấu hạ tầng đường sắt
-- **Chương III. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT,**
+- **Chương III. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT, PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG SẮT**
 - **Mục 1. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT**
   - Điều 26. Công nghiệp đường sắt
   - Điều 27. Yêu cầu về phát triển công nghiệp đường sắt
@@ -79,12 +79,12 @@ fetched_at: 2026-12-13T05:54:44.508365745+00:00
 - **Chương IV. NHÂN VIÊN ĐƯỜNG SẮT TRỰC TIẾP PHỤC VỤ CHẠY TÀU**
   - Điều 35. Nhân viên đường sắt trực tiếp phục vụ chạy tàu
   - Điều 36. Giấy phép lái tàu
-- **Chương V. TÍN HIỆU, QUY TẮC GIAO THÔNG VÀ BẢO ĐẢM TRẬT TỰ,**
+- **Chương V. TÍN HIỆU, QUY TẮC GIAO THÔNG VÀ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT**
 - **Mục 1. TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT**
   - Điều 37. Tín hiệu giao thông đường sắt
   - Điều 38. Quy tắc giao thông đường sắt
   - Điều 39. Giao thông tại đường ngang, cầu chung, trong hầm
-- **Mục 2. BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG**
+- **Mục 2. BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT**
   - Điều 40. Hoạt động bảo đảm trật tự, an toàn giao thông vận tải đường sắt
   - Điều 41. Điều hành giao thông vận tải đường sắt
   - Điều 42. Tải trọng, công lệnh tải trọng, công lệnh tốc độ chạy tàu
@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:54:44.508365745+00:00
   - Điều 63. Vận tải động vật sống
   - Điều 64. Vận tải thi hài, hài cốt trên đường sắt quốc gia
   - Điều 65. Vận tải hàng siêu trường, siêu trọng
-- **Mục 4. QUẢN LÝ TÀI CHÍNH TRONG HOẠT ĐỘNG**
+- **Mục 4. QUẢN LÝ TÀI CHÍNH TRONG HOẠT ĐỘNG KINH DOANH ĐƯỜNG SẮT**
   - Điều 66. Phí, giá sử dụng kết cấu hạ tầng đường sắt
   - Điều 67. Giá dịch vụ điều hành giao thông vận tải đường sắt
   - Điều 68. Hỗ trợ đối với doanh nghiệp kinh doanh đường sắt trong việc thực hiện phục vụ nhiệm vụ đặc biệt, an sinh xã hội
@@ -582,9 +582,7 @@ e) Các báo hiệu khác.
 
 2. Hệ thống báo hiệu cố định trên đường sắt phải được xây dựng, lắp đặt đầy đủ phù hợp với cấp kỹ thuật và loại đường sắt; bảo đảm thường xuyên hoạt động tốt.
 
-#### Mục 2. ĐẦU TƯ XÂY DỰNG, QUẢN LÝ,
-
-BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT
+#### Mục 2. ĐẦU TƯ XÂY DỰNG, QUẢN LÝ, BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT
 
 ##### Điều 20. Đầu tư xây dựng kết cấu hạ tầng đường sắt
 
@@ -704,9 +702,7 @@ b) Thực hiện trách nhiệm khác theo quy định của pháp luật về p
 
 5. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện phòng, chống, khắc phục hậu quả sự cố, thiên tai trong hoạt động đường sắt theo quy định của pháp luật.
 
-### Chương III. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT,
-
-PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG SẮT
+### Chương III. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT, PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG SẮT
 
 #### Mục 1. PHÁT TRIỂN CÔNG NGHIỆP ĐƯỜNG SẮT
 
@@ -902,9 +898,7 @@ d) Đã qua kỳ sát hạch đối với loại phương tiện giao thông đ�
 
 4. Bộ trưởng Bộ Giao thông vận tải quy định điều kiện, nội dung, quy trình sát hạch và cấp, cấp lại, thu hồi giấy phép lái tàu.
 
-### Chương V. TÍN HIỆU, QUY TẮC GIAO THÔNG VÀ BẢO ĐẢM TRẬT TỰ,
-
-AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT
+### Chương V. TÍN HIỆU, QUY TẮC GIAO THÔNG VÀ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT
 
 #### Mục 1. TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT
 
@@ -988,9 +982,7 @@ _05/VBHN-VPQH · Chương V > Mục 1_
 
 4. Tại đường ngang, cầu chung có người gác, khi đèn tín hiệu không hoạt động hoặc báo hiệu sai quy định, chắn đường bộ bị hỏng thì nhân viên gác đường ngang, nhân viên gác cầu chung phải điều hành giao thông.
 
-#### Mục 2. BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG
-
-VẬN TẢI ĐƯỜNG SẮT
+#### Mục 2. BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT
 
 ##### Điều 40. Hoạt động bảo đảm trật tự, an toàn giao thông vận tải đường sắt
 
@@ -1420,9 +1412,7 @@ _05/VBHN-VPQH · Chương VI > Mục 3_
 
 2. Bộ trưởng Bộ Giao thông vận tải quy định về vận tải hàng siêu trường, siêu trọng trên đường sắt.
 
-#### Mục 4. QUẢN LÝ TÀI CHÍNH TRONG HOẠT ĐỘNG
-
-KINH DOANH ĐƯỜNG SẮT
+#### Mục 4. QUẢN LÝ TÀI CHÍNH TRONG HOẠT ĐỘNG KINH DOANH ĐƯỜNG SẮT
 
 ##### Điều 66. Phí, giá sử dụng kết cấu hạ tầng đường sắt
 

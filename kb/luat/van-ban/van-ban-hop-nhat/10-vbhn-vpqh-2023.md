@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
 - Đăng trên: [Công báo số 1217 + 1218 ngày 27/11/2023](https://congbao.chinhphu.vn/cong-bao/1217-1218-40455.htm)
 - Bản gốc `2023_1217 + 1218_10-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1217 + 1218_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/40456/2023_1217---1218_10-VBHN-VPQH.doc`, sha256 `8b314c273f25d22facee23bc2b1f51555e69307344f12864a6e442540cbdb203`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -48,19 +48,19 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
   - Điều 10. Chi phí lập, thẩm định, phê duyệt, công bố, điều chỉnh và đánh giá thực hiện quy hoạch phát triển điện lực
   - Điều 11. Đầu tư phát triển điện lực
   - Điều 12. Sử dụng đất cho các công trình điện lực
-- **Chương III. TIẾT KIỆM TRONG PHÁT ĐIỆN, TRUYỀN TẢI,**
+- **Chương III. TIẾT KIỆM TRONG PHÁT ĐIỆN, TRUYỀN TẢI, PHÂN PHỐI VÀ SỬ DỤNG ĐIỆN**
   - Điều 13. Chính sách và biện pháp khuyến khích, thúc đẩy tiết kiệm điện
   - Điều 14. Tiết kiệm trong phát điện
   - Điều 15. Tiết kiệm trong truyền tải, phân phối điện
   - Điều 16. Tiết kiệm trong sử dụng điện
 - **Chương IV. THỊ TRƯỜNG ĐIỆN LỰC**
-- **Mục 1. NGUYÊN TẮC, ĐỐI TƯỢNG, HÌNH THỨC**
+- **Mục 1. NGUYÊN TẮC, ĐỐI TƯỢNG, HÌNH THỨC VÀ NỘI DUNG HOẠT ĐỘNG CỦA THỊ TRƯỜNG ĐIỆN LỰC**
   - Điều 17. Nguyên tắc hoạt động
   - Điều 18. Hình thành và phát triển thị trường điện lực
   - Điều 19. Đối tượng tham gia thị trường điện lực
   - Điều 20. Mua bán điện trên thị trường điện lực
   - Điều 21. Hoạt động, điều hành giao dịch trên thị trường điện lực
-- **Mục 2. MUA BÁN ĐIỆN VÀ DỊCH VỤ CUNG CẤP ĐIỆN**
+- **Mục 2. MUA BÁN ĐIỆN VÀ DỊCH VỤ CUNG CẤP ĐIỆN THEO HỢP ĐỒNG CÓ THỜI HẠN**
   - Điều 22. Hợp đồng mua bán điện có thời hạn
   - Điều 23. Thanh toán tiền điện
   - Điều 24. Đo đếm điện
@@ -80,7 +80,7 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
   - Điều 36. Thời hạn cấp, sửa đổi, bổ sung giấy phép hoạt động điện lực
   - Điều 37. Thu hồi giấy phép hoạt động điện lực
   - Điều 38. Thẩm quyền cấp, sửa đổi, bổ sung, thu hồi giấy phép hoạt động điện lực
-- **Chương VI. QUYỀN, NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC**
+- **Chương VI. QUYỀN, NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN**
   - Điều 39. Quyền và nghĩa vụ của đơn vị phát điện
   - Điều 40. Quyền và nghĩa vụ của đơn vị truyền tải điện
   - Điều 41. Quyền và nghĩa vụ của đơn vị phân phối điện
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
   - Điều 45. Quyền và nghĩa vụ của đơn vị tư vấn chuyên ngành điện lực
   - Điều 46. Quyền và nghĩa vụ của khách hàng sử dụng điện
   - Điều 47. Quyền và nghĩa vụ của khách hàng sử dụng điện lớn
-- **Chương VII. BẢO VỆ TRANG THIẾT BỊ ĐIỆN,**
+- **Chương VII. BẢO VỆ TRANG THIẾT BỊ ĐIỆN, CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN ĐIỆN**
   - Điều 48. Trách nhiệm bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện
   - Điều 49. Trách nhiệm phối hợp thực hiện khi xây dựng, cải tạo, kết thúc sử dụng công trình điện lực và các công trình khác
   - Điều 50. Hành lang bảo vệ an toàn lưới điện cao áp
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
   - Điều 62. Giá bán điện ở nông thôn, miền núi, biên giới, hải đảo
   - Điều 63. Thanh toán tiền điện thủy nông
   - Điều 64. An toàn điện ở nông thôn, miền núi, biên giới, hải đảo
-- **Chương IX. QUẢN LÝ NHÀ NƯỚC VỀ**
+- **Chương IX. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG ĐIỆN LỰC VÀ SỬ DỤNG ĐIỆN**
   - Điều 65. Trách nhiệm quản lý nhà nước về hoạt động điện lực và sử dụng điện
   - Điều 66. Điều tiết hoạt động điện lực
   - Điều 67. Thanh tra chuyên ngành điện lực
@@ -327,9 +327,7 @@ _10/VBHN-VPQH · Chương II_
 
 4. Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm chủ trì, phối hợp với chủ đầu tư dự án điện lực lập và thực hiện kế hoạch giải phóng mặt bằng, di dân, tái định cư; bồi thường thiệt hại về đất đai, tài sản; bảo vệ diện tích đất dành cho dự án và hành lang an toàn của công trình điện lực.
 
-### Chương III. TIẾT KIỆM TRONG PHÁT ĐIỆN, TRUYỀN TẢI,
-
-PHÂN PHỐI VÀ SỬ DỤNG ĐIỆN
+### Chương III. TIẾT KIỆM TRONG PHÁT ĐIỆN, TRUYỀN TẢI, PHÂN PHỐI VÀ SỬ DỤNG ĐIỆN
 
 ##### Điều 13. Chính sách và biện pháp khuyến khích, thúc đẩy tiết kiệm điện
 
@@ -387,9 +385,7 @@ d) Bảo đảm hệ số công suất theo tiêu chuẩn kỹ thuật và hạn
 
 ### Chương IV. THỊ TRƯỜNG ĐIỆN LỰC
 
-#### Mục 1. NGUYÊN TẮC, ĐỐI TƯỢNG, HÌNH THỨC
-
-VÀ NỘI DUNG HOẠT ĐỘNG CỦA THỊ TRƯỜNG ĐIỆN LỰC
+#### Mục 1. NGUYÊN TẮC, ĐỐI TƯỢNG, HÌNH THỨC VÀ NỘI DUNG HOẠT ĐỘNG CỦA THỊ TRƯỜNG ĐIỆN LỰC
 
 ##### Điều 17. Nguyên tắc hoạt động
 
@@ -499,9 +495,7 @@ e) Báo cáo về hoạt động giao dịch mua bán điện trên thị trư�
 
 3. Bộ Công Thương quy định các nội dung tại khoản 1 và hướng dẫn các nội dung tại khoản 2 Điều này phù hợp với từng cấp độ phát triển của thị trường điện lực; quy định về tổ chức, nhiệm vụ, quyền hạn cụ thể của đơn vị điều hành giao dịch thị trường điện lực.
 
-#### Mục 2. MUA BÁN ĐIỆN VÀ DỊCH VỤ CUNG CẤP ĐIỆN
-
-THEO HỢP ĐỒNG CÓ THỜI HẠN
+#### Mục 2. MUA BÁN ĐIỆN VÀ DỊCH VỤ CUNG CẤP ĐIỆN THEO HỢP ĐỒNG CÓ THỜI HẠN
 
 ##### Điều 22. Hợp đồng mua bán điện có thời hạn
 
@@ -759,9 +753,7 @@ _10/VBHN-VPQH · Chương V_
 
 4. Việc cấp giấy phép hoạt động điện lực về phát điện, truyền tải, phân phối điện phải phù hợp với quy hoạch phát triển điện lực đã được phê duyệt.
 
-### Chương VI. QUYỀN, NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC
-
-VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN
+### Chương VI. QUYỀN, NGHĨA VỤ CỦA ĐƠN VỊ ĐIỆN LỰC VÀ KHÁCH HÀNG SỬ DỤNG ĐIỆN
 
 ##### Điều 39. Quyền và nghĩa vụ của đơn vị phát điện
 
@@ -1077,9 +1069,7 @@ c) Bảo đảm trang thiết bị sử dụng điện, trang thiết bị đấ
 
 d) Thực hiện các lệnh thao tác của đơn vị điều độ hệ thống điện quốc gia.
 
-### Chương VII. BẢO VỆ TRANG THIẾT BỊ ĐIỆN,
-
-CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN ĐIỆN
+### Chương VII. BẢO VỆ TRANG THIẾT BỊ ĐIỆN, CÔNG TRÌNH ĐIỆN LỰC VÀ AN TOÀN ĐIỆN
 
 ##### Điều 48. Trách nhiệm bảo vệ trang thiết bị điện, công trình điện lực và an toàn điện
 
@@ -1355,9 +1345,7 @@ d) Có thẻ an toàn do cơ quan quản lý nhà nước về hoạt động đ
 
 4. Bộ Công Thương quy định tiêu chuẩn kỹ thuật an toàn điện, cấp thẻ an toàn và hướng dẫn các biện pháp an toàn điện ở nông thôn, miền núi, biên giới, hải đảo.
 
-### Chương IX. QUẢN LÝ NHÀ NƯỚC VỀ
-
-HOẠT ĐỘNG ĐIỆN LỰC VÀ SỬ DỤNG ĐIỆN
+### Chương IX. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG ĐIỆN LỰC VÀ SỬ DỤNG ĐIỆN
 
 ##### Điều 65. Trách nhiệm quản lý nhà nước về hoạt động điện lực và sử dụng điện
 

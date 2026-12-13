@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:45:12.798055261+00:00
 - Đăng trên: [Công báo số 1291 + 1292 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1291-1292-46046.htm)
 - Bản gốc `2025_1291 + 1292_111-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1291 + 1292_111-VBHN-VPQH.doc`: lưu tại `raw/congbao/46047/2025_1291---1292_111-VBHN-VPQH.doc`, sha256 `255bd640f0bbde2842da88ac6be7d789e4c1be5c240aca8c2885afc1b45eeba5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:45:12.798055261+00:00
   - Điều 21. Tòa án chịu sự giám sát của Nhân dân, Quốc hội, Hội đồng nhân dân, Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận
   - Điều 22. Ngày truyền thống, biểu trưng của Tòa án nhân dân
 - **Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC TÒA ÁN**
-- **Mục 1. NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN**
+- **Mục 1. NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN THEO THẨM QUYỀN XÉT XỬ**
   - Điều 23. Nhiệm vụ, quyền hạn của Tòa án cấp sơ thẩm
   - Điều 24. Nhiệm vụ, quyền hạn của Toà án cấp phúc thẩm
   - Điều 25. Nhiệm vụ, quyền hạn của Tòa án xét lại bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm, tái thẩm
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T05:45:12.798055261+00:00
 - **Mục 4. TÒA ÁN NHÂN DÂN KHU VỰC**
 - **Mục 5. TÒA ÁN CHUYÊN BIỆT**
 - **Mục 6. TÒA ÁN QUÂN SỰ**
-- **Chương V. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC**
+- **Chương V. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN**
 - **Mục 1. NHỮNG QUY ĐỊNH CHUNG**
 - **Mục 2. CHÁNH ÁN, PHÓ CHÁNH ÁN TÒA ÁN NHÂN DÂN**
 - **Mục 3. THẨM PHÁN**
@@ -383,9 +383,7 @@ _111/VBHN-VPQH · Chương I_
 
 ### Chương II. NHIỆM VỤ, QUYỀN HẠN CỦA CÁC TÒA ÁN
 
-#### Mục 1. NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN
-
-THEO THẨM QUYỀN XÉT XỬ
+#### Mục 1. NHIỆM VỤ, QUYỀN HẠN CỦA TÒA ÁN THEO THẨM QUYỀN XÉT XỬ
 
 ##### Điều 23. Nhiệm vụ, quyền hạn của Tòa án cấp sơ thẩm
 
@@ -1063,9 +1061,7 @@ c) Thực hiện nhiệm vụ, quyền hạn khác theo quy định của pháp 
 
 3. Chánh án Tòa án nhân dân tối cao quyết định thành lập và quy định nhiệm vụ, quyền hạn của bộ máy giúp việc của Tòa án quân sự khu vực sau khi thống nhất với Bộ trưởng Bộ Quốc phòng.
 
-### Chương V. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC
-
-VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN
+### Chương V. CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ NGƯỜI LAO ĐỘNG TRONG TÒA ÁN NHÂN DÂN
 
 #### Mục 1. NHỮNG QUY ĐỊNH CHUNG
 

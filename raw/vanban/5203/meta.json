@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5203",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5203&classid=1",
+  "fetched_at": "2026-12-13T09:02:21.008716868Z",
+  "page_sha256": "2700dff1a8d352d43520305de8f7e7e015fd3e9763518f88bd7f327255146d46",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "06/1998/QH",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "5222_l6qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5222_l6qh.rtf",
+      "path": "raw/vanban/5203/5222_l6qh.rtf",
+      "sha256": "0b72a09f6546180f884105713f355d5a89caadd379800b714aaa7a1192709eb1",
+      "bytes": 36469,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -37,11 +37,11 @@ fetched_at: 2026-12-13T05:38:50.826641279+00:00
   - Điều 4. Chính sách của Nhà nước về trợ giúp pháp lý
   - Điều 5. Nguồn tài chính cho công tác trợ giúp pháp lý
   - Điều 6. Các hành vi bị nghiêm cấm trong hoạt động trợ giúp pháp lý
-- **Chương II. NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ,**
+- **Chương II. NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ**
   - Điều 7. Người được trợ giúp pháp lý
   - Điều 8. Quyền của người được trợ giúp pháp lý
   - Điều 9. Nghĩa vụ của người được trợ giúp pháp lý
-- **Chương III. TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ,**
+- **Chương III. TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ, QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ**
   - Điều 10. Tổ chức thực hiện trợ giúp pháp lý
   - Điều 11. Trung tâm trợ giúp pháp lý nhà nước
   - Điều 12. Tổ chức tham gia trợ giúp pháp lý
@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T05:38:50.826641279+00:00
   - Điều 14. Hợp đồng thực hiện trợ giúp pháp lý
   - Điều 15. Đăng ký tham gia thực hiện trợ giúp pháp lý
   - Điều 16. Chấm dứt thực hiện trợ giúp pháp lý của tổ chức tham gia trợ giúp pháp lý
-- **Chương IV. NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ,**
+- **Chương IV. NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ, QUYỀN, NGHĨA VỤ CỦA NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ**
   - Điều 17. Người thực hiện trợ giúp pháp lý
   - Điều 18. Quyền và nghĩa vụ của người thực hiện trợ giúp pháp lý
   - Điều 19. Tiêu chuẩn trợ giúp viên pháp lý
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:38:50.826641279+00:00
   - Điều 23. (được bãi bỏ)
   - Điều 24. Cộng tác viên trợ giúp pháp lý
   - Điều 25. Các trường hợp không được tiếp tục thực hiện hoặc phải từ chối thực hiện trợ giúp pháp lý
-- **Chương V. PHẠM VI, LĨNH VỰC, HÌNH THỨC**
+- **Chương V. PHẠM VI, LĨNH VỰC, HÌNH THỨC VÀ HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ**
   - Điều 26. Phạm vi thực hiện trợ giúp pháp lý
   - Điều 27. Lĩnh vực, hình thức trợ giúp pháp lý
   - Điều 28. Địa điểm tiếp người được trợ giúp pháp lý
@@ -74,7 +74,7 @@ fetched_at: 2026-12-13T05:38:50.826641279+00:00
   - Điều 37. Không tiếp tục thực hiện vụ việc trợ giúp pháp lý
   - Điều 38. Hồ sơ vụ việc trợ giúp pháp lý
   - Điều 39. Lưu trữ hồ sơ vụ việc trợ giúp pháp lý
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ**
   - Điều 40. Trách nhiệm quản lý nhà nước về trợ giúp pháp lý
   - Điều 41. Trách nhiệm của các cơ quan có liên quan đến hoạt động trợ giúp pháp lý trong tố tụng
   - Điều 42. Trách nhiệm của Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và các cơ quan nhà nước có liên quan
@@ -187,9 +187,7 @@ b) Cố tình cung cấp thông tin, tài liệu sai sự thật về vụ việ
 
 c) Đe dọa, cản trở, can thiệp trái pháp luật vào hoạt động trợ giúp pháp lý; gây rối, làm mất trật tự, vi phạm nghiêm trọng nội quy nơi thực hiện trợ giúp pháp lý.
 
-### Chương II. NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ,
-
-QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ
+### Chương II. NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐƯỢC TRỢ GIÚP PHÁP LÝ
 
 ##### Điều 7. Người được trợ giúp pháp lý
 
@@ -257,9 +255,7 @@ _106/VBHN-VPQH · Chương II_
 
 5. Chấp hành pháp luật về trợ giúp pháp lý và nội quy nơi thực hiện trợ giúp pháp lý.
 
-### Chương III. TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ,
-
-QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ
+### Chương III. TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ, QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC THỰC HIỆN TRỢ GIÚP PHÁP LÝ
 
 ##### Điều 10. Tổ chức thực hiện trợ giúp pháp lý
 
@@ -403,9 +399,7 @@ d) Thực hiện trợ giúp pháp lý gây hậu quả nghiêm trọng;
 
 3. Khi chấm dứt thực hiện trợ giúp pháp lý, tổ chức tham gia trợ giúp pháp lý có trách nhiệm thông báo bằng văn bản cho Sở Tư pháp về việc chấm dứt thực hiện trợ giúp pháp lý và chuyển hồ sơ vụ việc chưa hoàn thành đến tổ chức thực hiện trợ giúp pháp lý được Sở Tư pháp giao để tiếp tục thực hiện.
 
-### Chương IV. NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ,
-
-QUYỀN, NGHĨA VỤ CỦA NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ
+### Chương IV. NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ, QUYỀN, NGHĨA VỤ CỦA NGƯỜI THỰC HIỆN TRỢ GIÚP PHÁP LÝ
 
 ##### Điều 17. Người thực hiện trợ giúp pháp lý
 
@@ -601,9 +595,7 @@ c) Có lý do cho thấy không thể thực hiện vụ việc trợ giúp phá
 
 3. Tổ chức thực hiện trợ giúp pháp lý phải thông báo bằng văn bản và nêu rõ lý do cho người được trợ giúp pháp lý và cử người khác thực hiện trợ giúp pháp lý trong trường hợp quy định tại khoản 1 và khoản 2 Điều này.
 
-### Chương V. PHẠM VI, LĨNH VỰC, HÌNH THỨC
-
-VÀ HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ
+### Chương V. PHẠM VI, LĨNH VỰC, HÌNH THỨC VÀ HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ
 
 ##### Điều 26. Phạm vi thực hiện trợ giúp pháp lý
 
@@ -763,9 +755,7 @@ _106/VBHN-VPQH · Chương V_
 
 3. Hồ sơ điện tử của từng vụ việc trợ giúp pháp lý được số hóa, cập nhật vào hệ thống quản lý vụ việc trợ giúp pháp lý và lưu trữ tại cơ sở dữ liệu về trợ giúp pháp lý.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-ĐỐI VỚI HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI HOẠT ĐỘNG TRỢ GIÚP PHÁP LÝ
 
 ##### Điều 40. Trách nhiệm quản lý nhà nước về trợ giúp pháp lý
 

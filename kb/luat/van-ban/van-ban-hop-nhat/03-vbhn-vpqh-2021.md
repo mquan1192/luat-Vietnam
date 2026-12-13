@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
 - Đăng trên: [Công báo số 611 + 612 ngày 22/07/2022](https://congbao.chinhphu.vn/cong-bao/611-612-37549.htm)
 - Bản gốc `2022_611 + 612_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_611 + 612_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/37552/2022_611---612_03-VBHN-VPQH.doc`, sha256 `9fbac179ea539c0042e387c418bfd1d8e096706ec854891b27138caec51b6e40`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -40,14 +40,14 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
   - Điều 4. Nguyên tắc khiếu nại và giải quyết khiếu nại
   - Điều 5. Trách nhiệm giải quyết khiếu nại và phối hợp giải quyết khiếu nại
   - Điều 6. Các hành vi bị nghiêm cấm
-- **Chương II. KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH,**
+- **Chương II. KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH, HÀNH VI HÀNH CHÍNH**
 - **Mục 1. KHIẾU NẠI**
   - Điều 7. Trình tự khiếu nại
   - Điều 8. Hình thức khiếu nại
   - Điều 9. Thời hiệu khiếu nại
   - Điều 10. Rút khiếu nại
   - Điều 11. Các khiếu nại không được thụ lý giải quyết
-- **Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI,**
+- **Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ**
   - Điều 12. Quyền, nghĩa vụ của người khiếu nại
   - Điều 13. Quyền, nghĩa vụ của người bị khiếu nại
   - Điều 14. Quyền, nghĩa vụ của người giải quyết khiếu nại lần đầu
@@ -84,11 +84,11 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
   - Điều 41. Gửi, công bố quyết định giải quyết khiếu nại
   - Điều 42. Khởi kiện vụ án hành chính
   - Điều 43. Hồ sơ giải quyết khiếu nại lần hai
-- **Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI**
+- **Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI CÓ HIỆU LỰC PHÁP LUẬT**
   - Điều 44. Quyết định giải quyết khiếu nại có hiệu lực pháp luật
   - Điều 45. Người có trách nhiệm thực hiện quyết định giải quyết khiếu nại có hiệu lực pháp luật
   - Điều 46. Thi hành quyết định giải quyết khiếu nại có hiệu lực pháp luật
-- **Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI**
+- **Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI QUYẾT ĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC**
   - Điều 47. Khiếu nại quyết định kỷ luật
   - Điều 48. Thời hiệu khiếu nại
   - Điều 49. Hình thức khiếu nại
@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
   - Điều 60. Quyền, nghĩa vụ của người khiếu nại, tố cáo, kiến nghị, phản ánh tại trụ sở tiếp công dân, địa điểm tiếp công dân
   - Điều 61. Trách nhiệm tiếp công dân của người đứng đầu cơ quan, tổ chức
   - Điều 62. Trách nhiệm của cán bộ tiếp công dân, người phụ trách trụ sở, địa điểm tiếp công dân
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI**
   - Điều 63. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết khiếu nại
   - Điều 64. Trách nhiệm của Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán Nhà nước, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, các cơ quan khác của Nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội
   - Điều 65. Trách nhiệm phối hợp trong công tác giải quyết khiếu nại
@@ -229,9 +229,7 @@ _03/VBHN-VPQH · Chương I_
 
 9. Vi phạm các quy định khác của pháp luật về khiếu nại và giải quyết khiếu nại.
 
-### Chương II. KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH,
-
-HÀNH VI HÀNH CHÍNH
+### Chương II. KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH, HÀNH VI HÀNH CHÍNH
 
 #### Mục 1. KHIẾU NẠI
 
@@ -315,11 +313,7 @@ Khiếu nại thuộc một trong các trường hợp sau đây không được
 
 9. Việc khiếu nại đã được Tòa án thụ lý hoặc đã được giải quyết bằng bản án, quyết định của Tòa án, trừ quyết định đình chỉ giải quyết vụ án hành chính của Tòa án.
 
-#### Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI,
-
-NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI
-
-VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ
+#### Mục 2. QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ
 
 ##### Điều 12. Quyền, nghĩa vụ của người khiếu nại
 
@@ -797,9 +791,7 @@ _03/VBHN-VPQH · Chương III > Mục 3_
 
 Việc giải quyết khiếu nại lần hai phải được lập thành hồ sơ theo quy định tại Điều 34 của Luật này, kèm theo ý kiến bằng văn bản của Hội đồng tư vấn (nếu có).
 
-#### Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI
-
-CÓ HIỆU LỰC PHÁP LUẬT
+#### Mục 4. THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI CÓ HIỆU LỰC PHÁP LUẬT
 
 ##### Điều 44. Quyết định giải quyết khiếu nại có hiệu lực pháp luật
 
@@ -845,9 +837,7 @@ c) Chấp hành quyết định xử lý của cơ quan có thẩm quyền để
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI
-
-QUYẾT ĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC
+### Chương IV. KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI QUYẾT ĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC
 
 ##### Điều 47. Khiếu nại quyết định kỷ luật
 
@@ -1079,11 +1069,7 @@ b) Người vi phạm quy chế tiếp công dân.
 
 4. Người phụ trách trụ sở, địa điểm tiếp công dân trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm theo dõi, kiểm tra, đôn đốc việc giải quyết khiếu nại, tố cáo của người có thẩm quyền; xử lý theo thẩm quyền hoặc kiến nghị cơ quan có thẩm quyền xử lý hành vi vi phạm pháp luật về khiếu nại, tố cáo của người có trách nhiệm trong giải quyết khiếu nại, tố cáo.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ
-
-CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI
 
 ##### Điều 63. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết khiếu nại
 

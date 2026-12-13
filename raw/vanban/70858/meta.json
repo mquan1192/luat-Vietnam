@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70858",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70858&classid=1",
+  "fetched_at": "2026-12-13T08:57:07.739550237Z",
+  "page_sha256": "624d2f44da0090904080056565697e9d8c08dc2570f7883950b9bb71dadd0f36",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "11/2008/QH12",
+    "Trích yếu": "Luật Hoạt động Chữ thập đỏ"
+  },
+  "files": [
+    {
+      "name": "72897_l11qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72897_l11qh.doc",
+      "path": "raw/vanban/70858/72897_l11qh.doc",
+      "sha256": "3b305c3f3d52f511b392828849c06100bda22950ef0d5e11b26fdc0b54e8a396",
+      "bytes": 103424,
+      "content_type": "application/msword"
+    }
+  ]
+}

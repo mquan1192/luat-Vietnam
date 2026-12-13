@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14755&classid=1",
+  "fetched_at": "2026-12-13T08:59:28.734496355Z",
+  "page_sha256": "52049f345ade2a68840ba2c581c8d8212825745235e6e14dc7d743bc4d7efa44",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "39/2005/QH11",
+    "Trích yếu": "Luật Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "15214_l39qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15214_l39qh.rtf",
+      "path": "raw/vanban/14755/15214_l39qh.rtf",
+      "sha256": "74f129eb519a68ac4a611e5d14d931c9bfe1f8a228de4105e95b1ce9cc387d30",
+      "bytes": 165864,
+      "content_type": "text/rtf"
+    }
+  ]
+}

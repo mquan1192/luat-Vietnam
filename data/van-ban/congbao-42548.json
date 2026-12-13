@@ -156,10 +156,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN LÝ TÀI LIỆU LƯU TRỮ",
-      "noi_dung": [
-        "VÀ CƠ SỞ DỮ LIỆU TÀI LIỆU LƯU TRỮ"
-      ]
+      "tieu_de": "QUẢN LÝ TÀI LIỆU LƯU TRỮ VÀ CƠ SỞ DỮ LIỆU TÀI LIỆU LƯU TRỮ"
     },
     {
       "kind": "dieu",
@@ -478,11 +475,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VÀ TÀI LIỆU TRÊN VẬT MANG TIN KHÁC"
-      ]
+      "tieu_de": "NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY VÀ TÀI LIỆU TRÊN VẬT MANG TIN KHÁC",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -641,10 +635,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT",
-      "noi_dung": [
-        "VÀ PHÁT HUY GIÁ TRỊ TÀI LIỆU LƯU TRỮ"
-      ]
+      "tieu_de": "TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT VÀ PHÁT HUY GIÁ TRỊ TÀI LIỆU LƯU TRỮ"
     },
     {
       "kind": "muc",

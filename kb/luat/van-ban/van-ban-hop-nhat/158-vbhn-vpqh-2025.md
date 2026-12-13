@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:43:01.709381593+00:00
 - Bản gốc `2025_1391 + 1392_158-VBHN-VPQH.doc`: lưu tại `raw/congbao/46225/2025_1391---1392_158-VBHN-VPQH.doc`, sha256 `1747fe9bb117f46ff74291ea34e3d9749b57fe5fa4d2c4f8d9252fba40d44f05`
 - Bản gốc `2025_1393 + 1394_158-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1393 + 1394_158-VBHN-VPQH.doc`: lưu tại `raw/congbao/46225/2025_1393---1394_158-VBHN-VPQH.doc`, sha256 `d0766bcbb83252fa72122f18d658388a2eadb86e985e2c9cf2e35a13875663e4`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:43:01.709381593+00:00
   - Điều 35. Sử dụng Giấy phép
   - Điều 36. Thu hồi Giấy phép
   - Điều 37. Những thay đổi phải được Ngân hàng Nhà nước chấp thuận
-- **Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,**
+- **Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 38. Chi nhánh, văn phòng đại diện, đơn vị sự nghiệp, hiện diện thương mại của tổ chức tín dụng
   - Điều 39. Điều lệ của tổ chức tín dụng
@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:43:01.709381593+00:00
   - Điều 47. Đình chỉ, tạm đình chỉ việc thực hiện quyền, nghĩa vụ của thành viên Hội đồng quản trị, Hội đồng thành viên, Ban kiểm soát và người điều hành tổ chức tín dụng
   - Điều 48. Quyền, nghĩa vụ của người quản lý, người điều hành tổ chức tín dụng
   - Điều 49. Cung cấp, công bố công khai thông tin
-- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG**
+- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN**
   - Điều 50. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
   - Điều 51. Ban kiểm soát
   - Điều 52. Nhiệm vụ, quyền hạn của Ban kiểm soát
@@ -114,7 +114,7 @@ fetched_at: 2026-12-13T05:43:01.709381593+00:00
   - Điều 70. Nhiệm vụ, quyền hạn của Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
   - Điều 71. Quyền, nghĩa vụ của Chủ tịch Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
   - Điều 72. Quyền, nghĩa vụ của thành viên Hội đồng quản trị của tổ chức tín dụng là công ty cổ phần
-- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY**
+- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN**
   - Điều 73. Quyền, nghĩa vụ của chủ sở hữu của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
   - Điều 74. Nhiệm vụ, quyền hạn của Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
   - Điều 75. Quyền, nghĩa vụ của Chủ tịch Hội đồng thành viên của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
@@ -734,9 +734,7 @@ a) Sửa đổi, bổ sung Điều lệ của tổ chức tín dụng phù hợp
 
 b) Công bố nội dung thay đổi quy định tại các điểm a, b, c và d khoản 1 Điều này trong thời hạn 07 ngày làm việc kể từ ngày được Ngân hàng Nhà nước chấp thuận trên 01 phương tiện truyền thông của Ngân hàng Nhà nước và 01 tờ báo in trong 03 số liên tiếp hoặc trên 01 báo điện tử của Việt Nam.
 
-### Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,
-
-CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Chương IV. TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -1068,9 +1066,7 @@ d) Số lượng, tỷ lệ sở hữu cổ phần của người có liên quan
 
 6. Đối tượng cung cấp, công bố công khai thông tin phải bảo đảm thông tin cung cấp, công bố công khai trung thực, chính xác, đầy đủ, kịp thời và phải chịu trách nhiệm về việc cung cấp, công bố công khai thông tin đó.
 
-#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG
-
-LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
+#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
 ##### Điều 50. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
 
@@ -1588,9 +1584,7 @@ Trường hợp nội dung biểu quyết có xung đột lợi ích với thàn
 
 8. Quyền, nghĩa vụ khác theo quy định của pháp luật và Điều lệ của tổ chức tín dụng.
 
-#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY
-
-TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN
+#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN
 
 ##### Điều 73. Quyền, nghĩa vụ của chủ sở hữu của tổ chức tín dụng là công ty trách nhiệm hữu hạn một thành viên
 

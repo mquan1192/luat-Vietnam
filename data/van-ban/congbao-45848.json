@@ -232,19 +232,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ",
-      "noi_dung": [
-        "BẢO HIỂM XÃ HỘI VÀ TỔ CHỨC THỰC HIỆN BẢO HIỂM XÃ HỘI"
-      ]
+      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI VÀ TỔ CHỨC THỰC HIỆN BẢO HIỂM XÃ HỘI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI"
-      ]
+      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -514,11 +508,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "BẢO HIỂM XÃ HỘI TỰ NGUYỆN"
-      ]
+      "tieu_de": "ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -584,11 +575,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN"
-      ]
+      "tieu_de": "QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -2074,10 +2062,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM",
-      "noi_dung": [
-        "VỀ BẢO HIỂM XÃ HỘI"
-      ]
+      "tieu_de": "KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM XÃ HỘI"
     },
     {
       "kind": "dieu",

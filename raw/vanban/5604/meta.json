@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5604",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5604&classid=1",
+  "fetched_at": "2026-12-13T09:02:19.261347592Z",
+  "page_sha256": "229a95a14655f35716991d83f428987e16706ccdcfc0c8cf628c4e7e4d87352f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "08/1998/QH",
+    "Trích yếu": "Luật Tài nguyên nước"
+  },
+  "files": [
+    {
+      "name": "5627_l8qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5627_l8qh.rtf",
+      "path": "raw/vanban/5604/5627_l8qh.rtf",
+      "sha256": "50a9368a3d9ed993d6a081440f990d21f5dc8a3273160835bc6ad80e9b9cd97c",
+      "bytes": 327181,
+      "content_type": "text/rtf"
+    }
+  ]
+}

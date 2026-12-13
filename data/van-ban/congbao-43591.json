@@ -485,10 +485,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN",
-      "noi_dung": [
-        "VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN"
-      ]
+      "tieu_de": "KHU VỰC KHOÁNG SẢN; SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN"
     },
     {
       "kind": "muc",
@@ -577,11 +574,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ KHOÁNG SẢN TRONG KHU VỰC",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "DỰ TRỮ KHOÁNG SẢN QUỐC GIA"
-      ]
+      "tieu_de": "QUẢN LÝ KHOÁNG SẢN TRONG KHU VỰC DỰ TRỮ KHOÁNG SẢN QUỐC GIA",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -682,11 +676,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG KHOÁNG SẢN"
-      ]
+      "tieu_de": "SỬ DỤNG ĐẤT, NƯỚC, KHU VỰC BIỂN VÀ HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -712,10 +703,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN,",
-      "noi_dung": [
-        "CHẾ BIẾN KHOÁNG SẢN"
-      ]
+      "tieu_de": "HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN, CHẾ BIẾN KHOÁNG SẢN"
     },
     {
       "kind": "muc",
@@ -1503,10 +1491,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN;",
-      "noi_dung": [
-        "ĐÓNG CỬA MỎ KHOÁNG SẢN"
-      ]
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC KHOÁNG SẢN; ĐÓNG CỬA MỎ KHOÁNG SẢN"
     },
     {
       "kind": "muc",

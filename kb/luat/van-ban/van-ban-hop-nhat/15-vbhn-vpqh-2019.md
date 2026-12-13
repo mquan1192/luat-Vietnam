@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:27.087585394+00:00
 - Đăng trên: [Công báo số 729 + 730 ngày 05/09/2019](https://congbao.chinhphu.vn/cong-bao/729-730-29573.htm)
 - Bản gốc `2019_729 + 730_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_729 + 730_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/29577/2019_729---730_15-VBHN-VPQH.doc`, sha256 `de84da11159c2e68a41b47318d6f53d7ca2f215ae1b6c2dd530f7f9a217b0189`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T06:00:27.087585394+00:00
   - Điều 55. Bảo đảm quy định về chất lượng an toàn kỹ thuật và bảo vệ môi trường của xe cơ giới tham gia giao thông đường bộ
   - Điều 56. Điều kiện tham gia giao thông của xe thô sơ
   - Điều 57. Điều kiện tham gia giao thông của xe máy chuyên dùng
-- **Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN**
+- **Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ**
   - Điều 58. Điều kiện của người lái xe tham gia giao thông
   - Điều 59. Giấy phép lái xe
   - Điều 60. Tuổi, sức khỏe của người lái xe
@@ -1274,9 +1274,7 @@ e) Bảo đảm khí thải, tiếng ồn theo quy chuẩn môi trường.
 
 6. Bộ trưởng Bộ Giao thông vận tải quy định cụ thể về chất lượng an toàn kỹ thuật và bảo vệ môi trường, cấp, thu hồi đăng ký, biển số; quy định danh mục xe máy chuyên dùng phải kiểm định và tổ chức việc kiểm định; Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quy định và tổ chức việc cấp, thu hồi đăng ký, biển số và kiểm định xe máy chuyên dùng của quân đội, công an sử dụng vào mục đích quốc phòng, an ninh.
 
-### Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN
-
-THAM GIA GIAO THÔNG ĐƯỜNG BỘ
+### Chương V. NGƯỜI ĐIỀU KHIỂN PHƯƠNG TIỆN THAM GIA GIAO THÔNG ĐƯỜNG BỘ
 
 ##### Điều 58. Điều kiện của người lái xe tham gia giao thông
 

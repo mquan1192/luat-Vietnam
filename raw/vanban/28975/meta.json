@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28975",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28975&classid=1",
+  "fetched_at": "2026-12-13T08:57:56.818552798Z",
+  "page_sha256": "0788f8588aa9ab6f1487f05b0510d2e7aeb0f7d819b03932e0c1ad250b4579f3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "73/2006/QH11",
+    "Trích yếu": "Luật Bình đẳng giới"
+  },
+  "files": [
+    {
+      "name": "29974_l73qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29974_l73qh.doc",
+      "path": "raw/vanban/28975/29974_l73qh.doc",
+      "sha256": "cf10ed7b9948fd6d26991004c74bf982883a9637ffe587d9a67945c3d745d982",
+      "bytes": 130048,
+      "content_type": "application/msword"
+    }
+  ]
+}

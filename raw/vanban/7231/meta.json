@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "7231",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=7231&classid=1",
+  "fetched_at": "2026-12-13T09:01:58.206149175Z",
+  "page_sha256": "9b7dbfe7188e8433a8609fe2690d0eabe7326859679408bf017d95732f25c434",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/1999",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "16/1999/QH10",
+    "Trích yếu": "Luật sĩ quan quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "7286_l16qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/7286_l16qh.rtf",
+      "path": "raw/vanban/7231/7286_l16qh.rtf",
+      "sha256": "890aeed7f604e258b342dcf71ab554f12db5d9f17b26f009020166b8b1ee4aa5",
+      "bytes": 77003,
+      "content_type": "text/rtf"
+    }
+  ]
+}

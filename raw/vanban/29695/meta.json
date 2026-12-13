@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29695",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29695&classid=1",
+  "fetched_at": "2026-12-13T08:59:45.540214131Z",
+  "page_sha256": "65d3e459d20c8c77243b0e2ec475537fd95939d96daaa913477c144b30498b1c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "41/2005/QH11",
+    "Trích yếu": "Luật Ký kết, gia nhập và thực hiện điều ước quốc tế"
+  },
+  "files": [
+    {
+      "name": "30714_41qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/30714_41qh.doc",
+      "path": "raw/vanban/29695/30714_41qh.doc",
+      "sha256": "6796fc44c87ab4f96f47363188b877760f7e39207fa1217f5723f07e47d755be",
+      "bytes": 303104,
+      "content_type": "application/msword"
+    }
+  ]
+}

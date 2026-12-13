@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:35.968749672+00:00
 - Đăng trên: [Công báo số 709 + 710 ngày 03/09/2019](https://congbao.chinhphu.vn/cong-bao/709-710-29539.htm)
 - Bản gốc `2019_709 + 710_14-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_709 + 710_14-VBHN-VPQH.doc`: lưu tại `raw/congbao/29540/2019_709---710_14-VBHN-VPQH.doc`, sha256 `b0d3ef73981b9fefa06e3b08885f33fbdbc4498947735784c1999071fc9c1694`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -82,7 +82,7 @@ fetched_at: 2026-12-13T06:00:35.968749672+00:00
   - Điều 40. Kiểm kê tài sản
   - Điều 41. Bảo quản, lưu trữ tài liệu kế toán
   - Điều 42. Trách nhiệm của đơn vị kế toán trong trường hợp tài liệu kế toán bị mất hoặc bị hủy hoại
-- **Mục 6. CÔNG VIỆC KẾ TOÁN TRONG TRƯỜNG HỢP**
+- **Mục 6. CÔNG VIỆC KẾ TOÁN TRONG TRƯỜNG HỢP ĐƠN VỊ KẾ TOÁN CHIA, TÁCH, HỢP NHẤT, SÁP NHẬP, CHUYỂN ĐỔI LOẠI HÌNH HOẶC HÌNH THỨC SỞ HỮU, GIẢI THỂ, CHẤM DỨT HOẠT ĐỘNG, PHÁ SẢN**
   - Điều 43. Công việc kế toán trong trường hợp chia đơn vị kế toán
   - Điều 44. Công việc kế toán trong trường hợp tách đơn vị kế toán
   - Điều 45. Công việc kế toán trong trường hợp hợp nhất các đơn vị kế toán
@@ -910,13 +910,7 @@ Khi phát hiện tài liệu kế toán bị mất hoặc bị hủy hoại, đ�
 
 4. Đối với tài liệu kế toán có liên quan đến tài sản nhưng không thể phục hồi bằng các biện pháp quy định tại khoản 2 và khoản 3 Điều này thì phải kiểm kê tài sản để lập lại tài liệu kế toán bị mất hoặc bị hủy hoại.
 
-#### Mục 6. CÔNG VIỆC KẾ TOÁN TRONG TRƯỜNG HỢP
-
-ĐƠN VỊ KẾ TOÁN CHIA, TÁCH, HỢP NHẤT, SÁP NHẬP,
-
-CHUYỂN ĐỔI LOẠI HÌNH HOẶC HÌNH THỨC SỞ HỮU,
-
-GIẢI THỂ, CHẤM DỨT HOẠT ĐỘNG, PHÁ SẢN
+#### Mục 6. CÔNG VIỆC KẾ TOÁN TRONG TRƯỜNG HỢP ĐƠN VỊ KẾ TOÁN CHIA, TÁCH, HỢP NHẤT, SÁP NHẬP, CHUYỂN ĐỔI LOẠI HÌNH HOẶC HÌNH THỨC SỞ HỮU, GIẢI THỂ, CHẤM DỨT HOẠT ĐỘNG, PHÁ SẢN
 
 ##### Điều 43. Công việc kế toán trong trường hợp chia đơn vị kế toán
 

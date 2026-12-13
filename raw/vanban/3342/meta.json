@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3342",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3342&classid=1",
+  "fetched_at": "2026-12-13T09:02:44.505337403Z",
+  "page_sha256": "1e3eaa1c3f1b50f8c8a096d7f87ce30456db1a8fb7d5801651eb014e549e058f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "07/1997/QH",
+    "Trích yếu": "Luật Tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "3342_l7qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3342_l7qh.rtf",
+      "path": "raw/vanban/3342/3342_l7qh.rtf",
+      "sha256": "f5f923e27d61fcd1d4278e03982592134c9e1956cc2c5f7b3ea4f127fd50d415",
+      "bytes": 176843,
+      "content_type": "text/rtf"
+    }
+  ]
+}

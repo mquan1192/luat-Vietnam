@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:23.128831239+00:00
 - Đăng trên: [Công báo số 1123 + 1124 ngày 03/09/2025](https://congbao.chinhphu.vn/cong-bao/1123-1124-45903.htm)
 - Bản gốc `2025_1123 + 1124_84-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1123 + 1124_84-VBHN-VPQH.doc`: lưu tại `raw/congbao/45908/2025_1123---1124_84-VBHN-VPQH.doc`, sha256 `ab53ba1ffdb235a642e93165eb63b1f75f3728a55d5a4ebc3473915f30ab6ea8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -67,11 +67,11 @@ fetched_at: 2026-12-13T05:46:23.128831239+00:00
   - Điều 26. Phong, thăng quân hàm quân nhân chuyên nghiệp dự bị
   - Điều 27. Giải ngạch quân nhân chuyên nghiệp dự bị
 - **Chương III. CHẾ ĐỘ PHỤC VỤ CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG**
-- **Mục 1. TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN**
+- **Mục 1. TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG**
   - Điều 28. Tuyển chọn, tuyển dụng công nhân và viên chức quốc phòng
   - Điều 29. Xếp loại, nâng loại, nâng bậc công nhân quốc phòng
   - Điều 30. Chức danh nghề nghiệp, bổ nhiệm, thay đổi chức danh nghề nghiệp của viên chức quốc phòng
-- **Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI**
+- **Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG**
   - Điều 31. Hạn tuổi phục vụ cao nhất của công nhân và viên chức quốc phòng
   - Điều 32. Trường hợp thôi phục vụ trong quân đội của công nhân và viên chức quốc phòng
   - Điều 33. Hình thức thôi phục vụ trong quân đội của công nhân và viên chức quốc phòng
@@ -509,9 +509,7 @@ Quân nhân chuyên nghiệp dự bị hết hạn tuổi quy định tại Đi�
 
 ### Chương III. CHẾ ĐỘ PHỤC VỤ CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
 
-#### Mục 1. TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN
-
-VÀ VIÊN CHỨC QUỐC PHÒNG
+#### Mục 1. TUYỂN CHỌN, TUYỂN DỤNG CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
 
 ##### Điều 28. Tuyển chọn, tuyển dụng công nhân và viên chức quốc phòng
 
@@ -561,9 +559,7 @@ Bộ trưởng Bộ Quốc phòng quy định danh mục, tiêu chuẩn và mã 
 
 2. Việc bổ nhiệm, thay đổi chức danh nghề nghiệp của viên chức quốc phòng thực hiện theo yêu cầu, nhiệm vụ của quân đội và quy định của pháp luật về viên chức.
 
-#### Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI
-
-CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
+#### Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
 
 ##### Điều 31. Hạn tuổi phục vụ cao nhất của công nhân và viên chức quốc phòng
 

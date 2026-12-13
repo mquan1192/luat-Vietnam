@@ -1,0 +1,29 @@
+{
+  "id": "vanban-10484",
+  "so_ky_hieu": "31/2001/QH10",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2001-12-25",
+  "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật bầu cử đại biểu Quốc hội",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10484&classid=1",
+    "fetched_at": "2026-12-13T09:01:24.583668496Z",
+    "page_sha256": "f7cb23a7da3f452ead58b54738f893f24bffebc59333f2ecae70476dd8836324",
+    "files": [
+      {
+        "name": "10698_luat31qh.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10698_luat31qh.rtf",
+        "path": "raw/vanban/10484/10698_luat31qh.rtf",
+        "sha256": "76dcaba9ef8342e1dd8f013b85f1476a37ca23302256a0ad84e75503ed1104ca",
+        "bytes": 29923,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/31-2001-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

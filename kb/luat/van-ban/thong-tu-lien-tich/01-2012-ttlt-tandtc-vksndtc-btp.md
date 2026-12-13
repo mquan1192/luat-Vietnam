@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:24.749929684+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2012-ttlt-tandtc-vksndtc-btp-4915.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 631 + 632 ngày 20/10/2012](https://congbao.chinhphu.vn/cong-bao/631-632-16936.htm)
 - Bản gốc `2012_631 + 632-01_2012_TTLT-TANDTC-VKSNDTC-BTP.pdf`: lưu tại `raw/congbao/4915/2012_631---632-01_2012_TTLT-TANDTC-VKSNDTC-BTP.pdf`, sha256 `86bc25e9b12610c970b4c46621f1d04ff3698cb2cba0c931034e91677016f809`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:31.034323677+00:00
 - Đăng trên: [Công báo số 1241 + 1242 ngày 28/11/2023](https://congbao.chinhphu.vn/cong-bao/1241-1242-40492.htm)
 - Bản gốc `2023_1241 + 1242_31-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1241 + 1242_31-VBHN-VPQH.doc`: lưu tại `raw/congbao/40494/2023_1241---1242_31-VBHN-VPQH.doc`, sha256 `849fd75ad2a6997b3467d3417a6fe9bf8cf97d048b54b7d4ebe21fc0010ba0e8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -135,7 +135,7 @@ fetched_at: 2026-12-13T05:53:31.034323677+00:00
   - Điều 95. Trách nhiệm chủ tọa các phiên họp Quốc hội
   - Điều 96. Biểu quyết tại phiên họp toàn thể
   - Điều 97. Tài liệu phục vụ kỳ họp Quốc hội
-- **Chương VI. TỔNG THƯ KÝ QUỐC HỘI, VĂN PHÒNG QUỐC HỘI,**
+- **Chương VI. TỔNG THƯ KÝ QUỐC HỘI, VĂN PHÒNG QUỐC HỘI, CÁC CƠ QUAN THUỘC ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ KINH PHÍ HOẠT ĐỘNG CỦA QUỐC HỘI**
   - Điều 98. Tổng thư ký Quốc hội
   - Điều 99. Văn phòng Quốc hội
   - Điều 100. Các cơ quan thuộc Ủy ban thường vụ Quốc hội
@@ -1334,11 +1334,7 @@ _31/VBHN-VPQH · Chương V_
 
 4. Tổng thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội quyết định những tài liệu tham khảo phục vụ đại biểu Quốc hội tại kỳ họp.
 
-### Chương VI. TỔNG THƯ KÝ QUỐC HỘI, VĂN PHÒNG QUỐC HỘI,
-
-CÁC CƠ QUAN THUỘC ỦY BAN THƯỜNG VỤ QUỐC HỘI
-
-VÀ KINH PHÍ HOẠT ĐỘNG CỦA QUỐC HỘI
+### Chương VI. TỔNG THƯ KÝ QUỐC HỘI, VĂN PHÒNG QUỐC HỘI, CÁC CƠ QUAN THUỘC ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ KINH PHÍ HOẠT ĐỘNG CỦA QUỐC HỘI
 
 ##### Điều 98. Tổng thư ký Quốc hội
 

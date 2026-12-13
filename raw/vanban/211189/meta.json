@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "211189",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211189&classid=1",
+  "fetched_at": "2026-12-13T08:54:07.491455284Z",
+  "page_sha256": "0364a5e9d1d9dc99a4580e7e16508309e830f4582964a55801c191b329e35c61",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/01/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "31/2024/QH15",
+    "Trích yếu": "Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "31-2024-qh15_1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_1.pdf",
+      "path": "raw/vanban/211189/31-2024-qh15_1.pdf",
+      "sha256": "2558044082ee768192a311aee548eb9fae4daada546013aa5181eb91c8842637",
+      "bytes": 1338272,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "31-2024-qh15_2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_2.pdf",
+      "path": "raw/vanban/211189/31-2024-qh15_2.pdf",
+      "sha256": "651797458d2399fd70cd5b4d3edb3845d223540fa34d82f826718c248aca619e",
+      "bytes": 1310044,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "31-2024-qh15_3.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_3.pdf",
+      "path": "raw/vanban/211189/31-2024-qh15_3.pdf",
+      "sha256": "6f679f5043ac94fec88ec6f565131faf7aacc819290191069f80799b60d294d0",
+      "bytes": 905865,
+      "content_type": "application/pdf"
+    }
+  ]
+}

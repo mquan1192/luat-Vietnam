@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:36.297642894+00:00
 - Đăng trên: [Công báo số 295 + 296 ngày 12/03/2019](https://congbao.chinhphu.vn/cong-bao/295-296-28587.htm)
 - Bản gốc `2019_295 + 296_41-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_295 + 296_41-VBHN-VPQH.doc`: lưu tại `raw/congbao/28590/2019_295---296_41-VBHN-VPQH.doc`, sha256 `227f5056d8272ce49699b7983007a570b6ef583cde6c9435ecd9392325e1f7d8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T06:01:36.297642894+00:00
   - Điều 56. Bảo vệ tài sản của khách hàng
   - Điều 57. Bảo mật
   - Điều 58. Quỹ hỗ trợ thanh toán
-- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ**
+- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
   - Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
   - Điều 60. Nghiệp vụ kinh doanh của công ty chứng khoán
   - Điều 61. Nghiệp vụ kinh doanh của công ty quản lý quỹ
@@ -121,7 +121,7 @@ fetched_at: 2026-12-13T06:01:36.297642894+00:00
   - Điều 79. Chứng chỉ hành nghề chứng khoán
   - Điều 80. Thu hồi chứng chỉ hành nghề chứng khoán
   - Điều 81. Trách nhiệm của người hành nghề chứng khoán
-- **Chương VII. QUỸ ĐẦU TƯ CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ**
+- **Chương VII. QUỸ ĐẦU TƯ CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ CHỨNG KHOÁN VÀ NGÂN HÀNG GIÁM SÁT**
 - **Mục 1. QUY ĐỊNH CHUNG VỀ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
   - Điều 82. Các loại hình quỹ đầu tư chứng khoán
   - Điều 83. Thành lập quỹ đầu tư chứng khoán
@@ -179,7 +179,7 @@ fetched_at: 2026-12-13T06:01:36.297642894+00:00
   - Điều 128. Xử lý hành vi vi phạm quy định về công bố thông tin
   - Điều 129. Xử lý hành vi vi phạm quy định về báo cáo
   - Điều 130. Xử lý hành vi cản trở việc thanh tra
-- **Chương X. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO**
+- **Chương X. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ BỒI THƯỜNG THIỆT HẠI**
   - Điều 131. Giải quyết tranh chấp
   - Điều 132. Bồi thường thiệt hại
   - Điều 133. Khiếu nại, tố cáo, khởi kiện
@@ -1271,9 +1271,7 @@ _41/VBHN-VPQH · Chương V_
 
 3. Mức đóng góp vào quỹ hỗ trợ thanh toán, phương thức hỗ trợ thanh toán, phương thức quản lý và sử dụng quỹ hỗ trợ thanh toán thực hiện theo quy chế của Trung tâm Lưu ký Chứng khoán.
 
-### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ
-
-QUỸ ĐẦU TƯ CHỨNG KHOÁN
+### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
 ##### Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
 
@@ -1655,9 +1653,7 @@ c) Đồng thời làm Giám đốc hoặc Tổng giám đốc của một tổ 
 
 4. Người hành nghề chứng khoán phải tham gia các khóa tập huấn về pháp luật, hệ thống giao dịch, loại chứng khoán mới do Ủy ban Chứng khoán Nhà nước, Sở Giao dịch Chứng khoán, Trung tâm Giao dịch Chứng khoán tổ chức.
 
-### Chương VII. QUỸ ĐẦU TƯ CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ
-
-CHỨNG KHOÁN VÀ NGÂN HÀNG GIÁM SÁT
+### Chương VII. QUỸ ĐẦU TƯ CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ CHỨNG KHOÁN VÀ NGÂN HÀNG GIÁM SÁT
 
 #### Mục 1. QUY ĐỊNH CHUNG VỀ QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
@@ -2483,9 +2479,7 @@ _41/VBHN-VPQH · Chương IX > Mục 2_
 
 Tổ chức phát hành, tổ chức niêm yết, công ty chứng khoán, công ty quản lý quỹ, công ty đầu tư chứng khoán, ngân hàng giám sát, Sở Giao dịch Chứng khoán, Trung tâm Giao dịch Chứng khoán, Trung tâm Lưu ký Chứng khoán, thành viên lưu ký và các tổ chức, cá nhân khác có liên quan đến hoạt động chứng khoán và thị trường chứng khoán có hành vi trì hoãn, trốn tránh hoặc đối phó, không cung cấp đầy đủ, kịp thời thông tin, tài liệu, dữ liệu điện tử theo yêu cầu của Đoàn thanh tra và thanh tra viên, gây cản trở hoạt động thanh tra, sử dụng bạo lực, uy hiếp thành viên Đoàn thanh tra trong khi thực hiện nhiệm vụ thanh tra thì bị phạt cảnh cáo, phạt tiền hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-### Chương X. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO
-
-VÀ BỒI THƯỜNG THIỆT HẠI
+### Chương X. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ BỒI THƯỜNG THIỆT HẠI
 
 ##### Điều 131. Giải quyết tranh chấp
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93603",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93603&classid=1",
+  "fetched_at": "2026-12-13T09:00:57.117562450Z",
+  "page_sha256": "5e3e9ac3e386555074975e9177c8791745ad4057d5f3acbda8dd8061eb154393",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "05/2003/QH11",
+    "Trích yếu": "LUẬT HOẠT ĐỘNG GIÁM SÁT CỦA QUỐC HỘI"
+  },
+  "files": [
+    {
+      "name": "97822_l5qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/97822_l5qh.doc",
+      "path": "raw/vanban/93603/97822_l5qh.doc",
+      "sha256": "e508dc90598580e092fd89f6c79c15de1355459157c36c9b26d4d9753119b294",
+      "bytes": 174592,
+      "content_type": "application/msword"
+    }
+  ]
+}

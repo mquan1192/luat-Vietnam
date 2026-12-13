@@ -219,19 +219,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ",
-      "noi_dung": [
-        "THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP"
-      ]
+      "tieu_de": "CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CUNG CẤP, TIẾP NHẬN THÔNG TIN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH"
-      ]
+      "tieu_de": "CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -368,11 +362,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH"
-      ]
+      "tieu_de": "LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -493,12 +484,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "QUẢN LÝ DOANH NGHIỆP, HỢP TÁC XÃ THEO",
-        "QUYẾT ĐỊNH TUYÊN BỐ PHÁ SẢN"
-      ]
+      "tieu_de": "THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP, QUẢN LÝ DOANH NGHIỆP, HỢP TÁC XÃ THEO QUYẾT ĐỊNH TUYÊN BỐ PHÁ SẢN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -552,10 +539,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CẤP PHIẾU LÝ LỊCH TƯ PHÁP CHO CÁ NHÂN VÀ CUNG CẤP",
-      "noi_dung": [
-        "THÔNG TIN LÝ LỊCH TƯ PHÁP CHO CƠ QUAN, TỔ CHỨC"
-      ]
+      "tieu_de": "CẤP PHIẾU LÝ LỊCH TƯ PHÁP CHO CÁ NHÂN VÀ CUNG CẤP THÔNG TIN LÝ LỊCH TƯ PHÁP CHO CƠ QUAN, TỔ CHỨC"
     },
     {
       "kind": "muc",
@@ -702,11 +686,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CUNG CẤP THÔNG TIN LÝ LỊCH TƯ PHÁP",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "THEO YÊU CẦU CỦA CƠ QUAN, TỔ CHỨC"
-      ]
+      "tieu_de": "CUNG CẤP THÔNG TIN LÝ LỊCH TƯ PHÁP THEO YÊU CẦU CỦA CƠ QUAN, TỔ CHỨC",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -731,10 +712,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO",
-      "noi_dung": [
-        "VỀ LÝ LỊCH TƯ PHÁP"
-      ]
+      "tieu_de": "XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VỀ LÝ LỊCH TƯ PHÁP"
     },
     {
       "kind": "dieu",

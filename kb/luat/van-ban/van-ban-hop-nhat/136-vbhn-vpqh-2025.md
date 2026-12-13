@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:44:02.555229431+00:00
 - Bản gốc `2025_1359 + 1360_136-VBHN-VPQH.doc`: lưu tại `raw/congbao/46170/2025_1359---1360_136-VBHN-VPQH.doc`, sha256 `07415682d95b8fcc902962f2efb90eac839f32b3ed9b3ef36a2734bf88888168`
 - Bản gốc `2025_1361 + 1362_136-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1361 + 1362_136-VBHN-VPQH.doc`: lưu tại `raw/congbao/46170/2025_1361---1362_136-VBHN-VPQH.doc`, sha256 `84c4fd4a45c944b8ffa1bfc362d0700de66c711e39d6b84e5a430f8eaa96a2d1`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:44:02.555229431+00:00
   - Điều 8. Phổ biến, giáo dục pháp luật về thi hành án hình sự
   - Điều 9. Hợp tác quốc tế trong thi hành án hình sự
   - Điều 10. Các hành vi bị nghiêm cấm trong thi hành án hình sự
-- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ,**
+- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ**
   - Điều 11. Hệ thống tổ chức thi hành án hình sự
   - Điều 12. Nhiệm vụ, quyền hạn của cơ quan quản lý thi hành án hình sự thuộc Bộ Công an
   - Điều 13. Nhiệm vụ, quyền hạn của cơ quan quản lý thi hành án hình sự thuộc Bộ Quốc phòng
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:44:02.555229431+00:00
   - Điều 20. Nhiệm vụ, quyền hạn của đơn vị quân đội trong thi hành án hình sự
   - Điều 21. Nhiệm vụ, quyền hạn của Tòa án trong thi hành án hình sự
 - **Chương III. THI HÀNH ÁN PHẠT TÙ**
-- **Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ**
+- **Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN**
   - Điều 22. Quyết định thi hành án phạt tù
   - Điều 23. Thi hành quyết định thi hành án phạt tù
   - Điều 24. Thủ tục hoãn chấp hành án phạt tù
@@ -86,7 +86,7 @@ fetched_at: 2026-12-13T05:44:02.555229431+00:00
   - Điều 45. Tái hòa nhập cộng đồng
   - Điều 46. Trả tự do cho phạm nhân
   - Điều 47. Thi hành quyết định tiếp nhận, chuyển giao đối với người đang chấp hành án phạt tù
-- **Mục 2. CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT,**
+- **Mục 2. CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT, CHĂM SÓC Y TẾ ĐỐI VỚI PHẠM NHÂN**
   - Điều 48. Chế độ ăn, ở đối với phạm nhân
   - Điều 49. Chế độ mặc và tư trang của phạm nhân
   - Điều 50. Chế độ hoạt động thể dục, thể thao, sinh hoạt văn hóa, văn nghệ và sử dụng kinh sách, bày tỏ niềm tin tín ngưỡng, tôn giáo của phạm nhân
@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:44:02.555229431+00:00
   - Điều 72. Trách nhiệm của gia đình người được tha tù trước thời hạn có điều kiện
 - **Mục 4. (được bãi bỏ)**
 - **Chương IV. THI HÀNH ÁN TỬ HÌNH**
-- **Chương V. THI HÀNH ÁN TREO,**
+- **Chương V. THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ**
 - **Mục 1. THI HÀNH ÁN TREO**
 - **Mục 2. THI HÀNH ÁN PHẠT CẢNH CÁO**
 - **Mục 3. THI HÀNH ÁN PHẠT CẢI TẠO KHÔNG GIAM GIỮ**
@@ -305,11 +305,7 @@ _136/VBHN-VPQH · Chương I_
 
 11. Làm sai lệch hồ sơ, sổ sách về thi hành án hình sự.
 
-### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ,
-
-NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN
-
-TRONG THI HÀNH ÁN HÌNH SỰ
+### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ
 
 ##### Điều 11. Hệ thống tổ chức thi hành án hình sự
 
@@ -585,9 +581,7 @@ _136/VBHN-VPQH · Chương II_
 
 ### Chương III. THI HÀNH ÁN PHẠT TÙ
 
-#### Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ
-
-QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN
+#### Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN
 
 ##### Điều 22. Quyết định thi hành án phạt tù
 
@@ -1203,9 +1197,7 @@ b) Cảnh sát thi hành án hình sự và hỗ trợ tư pháp có nhiệm v�
 
 3. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT,
-
-CHĂM SÓC Y TẾ ĐỐI VỚI PHẠM NHÂN
+#### Mục 2. CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT, CHĂM SÓC Y TẾ ĐỐI VỚI PHẠM NHÂN
 
 ##### Điều 48. Chế độ ăn, ở đối với phạm nhân
 
@@ -1781,9 +1773,7 @@ h) Trong thời hạn 03 ngày làm việc kể từ ngày thi hành án, cơ qu
 
 7. Trường hợp cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu tổ chức việc mai táng người bị thi hành án tử hình thì sau 03 năm kể từ ngày thi hành án, thân nhân hoặc người đại diện của người đã bị thi hành án được làm đơn đề nghị cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu nơi đã thi hành án cho nhận hài cốt. Đơn phải ghi rõ họ, tên, địa chỉ người nhận hài cốt; quan hệ với người đã bị thi hành án; cam kết bảo đảm yêu cầu về an ninh, trật tự, vệ sinh môi trường và tự chịu chi phí. Đơn phải có xác nhận của Ủy ban nhân dân cấp xã nơi cư trú, trường hợp người bị thi hành án là người nước ngoài thì đơn đề nghị phải có xác nhận của cơ quan có thẩm quyền hoặc cơ quan đại diện của nước mà người đó mang quốc tịch và phải được dịch ra tiếng Việt. Trong thời hạn 07 ngày kể từ ngày nhận được đơn, cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu có trách nhiệm xem xét giải quyết.
 
-### Chương V. THI HÀNH ÁN TREO,
-
-ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ
+### Chương V. THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ
 
 #### Mục 1. THI HÀNH ÁN TREO
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:49.151681928+00:00
 - Đăng trên: [Công báo số 363 + 364 ngày 08/02/2018](https://congbao.chinhphu.vn/cong-bao/363-364-25836.htm)
 - Bản gốc `2018_363 + 364_17-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_363 + 364_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/25839/2018_363---364_17-VBHN-VPQH.doc`, sha256 `5ca125feddd0025df2223452d4a6e033869959da7f8496deb95bd74c781db6e8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T06:03:49.151681928+00:00
   - Điều 48. Phân bổ, sử dụng, hoàn trả kho số viễn thông, tài nguyên Internet
   - Điều 49. Chuyển nhượng kho số viễn thông, tài nguyên Internet
   - Điều 50. Thu hồi kho số viễn thông, tài nguyên Internet
-- **Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,**
+- **Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG**
   - Điều 51. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
   - Điều 52. Quản lý tiêu chuẩn, quy chuẩn kỹ thuật viễn thông, chất lượng mạng và dịch vụ viễn thông
   - Điều 53. Giá cước viễn thông
@@ -1073,9 +1073,7 @@ c) Tổ chức, cá nhân đã được phân bổ kho số viễn thông, tài 
 
 4. Nhà nước bồi thường cho tổ chức, cá nhân bị thu hồi kho số viễn thông, tài nguyên Internet quy định tại điểm a và điểm b khoản 2 Điều này.
 
-### Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT,
-
-CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG
+### Chương VIII. QUẢN LÝ TIÊU CHUẨN, QUY CHUẨN KỸ THUẬT, CHẤT LƯỢNG VÀ GIÁ CƯỚC VIỄN THÔNG
 
 ##### Điều 51. Tiêu chuẩn, quy chuẩn kỹ thuật viễn thông
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:45.600742030+00:00
 - Đăng trên: [Công báo số 1367 + 1368 ngày 22/09/2025](https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm)
 - Bản gốc `2025_1367 + 1368_143-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1367 + 1368_143-VBHN-VPQH.doc`: lưu tại `raw/congbao/46184/2025_1367---1368_143-VBHN-VPQH.doc`, sha256 `d738f19976321a01a7b5bc2a3d1e662637921bf1eb22a7f6f7942fa3c3a65c0e`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -41,8 +41,8 @@ fetched_at: 2026-12-13T05:43:45.600742030+00:00
   - Điều 5. Quyền và nghĩa vụ của chủ phương tiện kỹ thuật dự bị, người vận hành, điều khiển phương tiện kỹ thuật dự bị
   - Điều 6. Bồi thường thiệt hại do việc huy động, điều động phương tiện kỹ thuật dự bị gây ra
   - Điều 7. Các hành vi bị nghiêm cấm trong xây dựng, huy động lực lượng dự bị động viên
-- **Chương II. XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN**
-- **Mục 1. KẾ HOẠCH XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN**
+- **Chương II. XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN**
+- **Mục 1. KẾ HOẠCH XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN**
   - Điều 8. Thẩm quyền lập kế hoạch
   - Điều 9. Nội dung kế hoạch
   - Điều 10. Thẩm định và phê duyệt kế hoạch
@@ -66,14 +66,14 @@ fetched_at: 2026-12-13T05:43:45.600742030+00:00
   - Điều 26. Huy động lực lượng dự bị động viên khi chưa đến mức tổng động viên hoặc động viên cục bộ
   - Điều 27. Thông báo quyết định, lệnh huy động lực lượng dự bị động viên
   - Điều 28. Tập trung, vận chuyển, giao nhận lực lượng dự bị động viên
-- **Chương III. CHẾ ĐỘ, CHÍNH SÁCH VÀ KINH PHÍ BẢO ĐẢM CHO**
+- **Chương III. CHẾ ĐỘ, CHÍNH SÁCH VÀ KINH PHÍ BẢO ĐẢM CHO XÂY DỰNG, HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN**
   - Điều 29. Phụ cấp đối với quân nhân dự bị được xếp, bổ nhiệm chức vụ chỉ huy đơn vị dự bị động viên
   - Điều 30. Chế độ, chính sách đối với quân nhân dự bị trong thời gian tập trung huấn luyện, diễn tập, kiểm tra sẵn sàng động viên, sẵn sàng chiến đấu và huy động khi chưa đến mức tổng động viên hoặc động viên cục bộ
   - Điều 31. Chế độ trợ cấp đối với gia đình quân nhân dự bị
   - Điều 32. Chế độ, chính sách đối với người vận hành, điều khiển phương tiện kỹ thuật dự bị trong thời gian được huy động
   - Điều 33. Nguồn kinh phí
   - Điều 34. Nội dung chi cho xây dựng, huy động lực lượng dự bị động viên
-- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG XÂY DỰNG,**
+- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG XÂY DỰNG, HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN**
   - Điều 35. Trách nhiệm của Chính phủ
   - Điều 36. Trách nhiệm của Bộ Quốc phòng
   - Điều 37. Trách nhiệm của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
@@ -209,13 +209,9 @@ _143/VBHN-VPQH · Chương I_
 
 5. Phân biệt đối xử về giới trong xây dựng, huy động lực lượng dự bị động viên.
 
-### Chương II. XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN
+### Chương II. XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
 
-LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
-
-#### Mục 1. KẾ HOẠCH XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN
-
-LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
+#### Mục 1. KẾ HOẠCH XÂY DỰNG, HUY ĐỘNG, TIẾP NHẬN LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
 
 ##### Điều 8. Thẩm quyền lập kế hoạch
 
@@ -535,9 +531,7 @@ _143/VBHN-VPQH · Chương II > Mục 3_
 
 4. Bộ trưởng Bộ Quốc phòng quy định chi tiết Điều này.
 
-### Chương III. CHẾ ĐỘ, CHÍNH SÁCH VÀ KINH PHÍ BẢO ĐẢM CHO
-
-XÂY DỰNG, HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
+### Chương III. CHẾ ĐỘ, CHÍNH SÁCH VÀ KINH PHÍ BẢO ĐẢM CHO XÂY DỰNG, HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
 
 ##### Điều 29. Phụ cấp đối với quân nhân dự bị được xếp, bổ nhiệm chức vụ chỉ huy đơn vị dự bị động viên
 
@@ -663,9 +657,7 @@ c) Tập trung, vận chuyển, giao nhận quân nhân dự bị, phương ti�
 
 5. Cơ quan, tổ chức chi cho việc đăng ký, quản lý, sinh hoạt và kiểm tra sức khỏe quân nhân dự bị; quản lý phương tiện kỹ thuật dự bị; tập trung, vận chuyển, giao nhận quân nhân dự bị, phương tiện kỹ thuật dự bị.
 
-### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG XÂY DỰNG,
-
-HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
+### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG XÂY DỰNG, HUY ĐỘNG LỰC LƯỢNG DỰ BỊ ĐỘNG VIÊN
 
 ##### Điều 35. Trách nhiệm của Chính phủ
 

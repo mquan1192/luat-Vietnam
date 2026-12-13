@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
 - Đăng trên: [Công báo số 471 + 472 ngày 26/03/2021](https://congbao.chinhphu.vn/cong-bao/471-472-33449.htm)
 - Bản gốc `2021_471 + 472_30-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_471 + 472_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/33451/2021_471---472_30-VBHN-VPQH.doc`, sha256 `21577c821f5da1e60cf818bc72382b6847bfcf6adefb08e673ac6c78285e2c93`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -49,8 +49,8 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
   - Điều 12. Nhiệm vụ của Trung tâm lý lịch tư pháp quốc gia trong quản lý cơ sở dữ liệu lý lịch tư pháp
   - Điều 13. Nhiệm vụ của Sở Tư pháp trong quản lý cơ sở dữ liệu lý lịch tư pháp
   - Điều 14. Bảo vệ, lưu trữ cơ sở dữ liệu lý lịch tư pháp
-- **Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ**
-- **Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN**
+- **Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP**
+- **Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH**
   - Điều 15. Nguồn thông tin lý lịch tư pháp về án tích
   - Điều 16. Nhiệm vụ của Tòa án trong việc cung cấp thông tin lý lịch tư pháp về án tích
   - Điều 17. Nhiệm vụ của Viện kiểm sát nhân dân tối cao trong việc cung cấp thông tin lý lịch tư pháp về án tích
@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
   - Điều 23. Nhiệm vụ của Sở Tư pháp trong việc tiếp nhận, cung cấp thông tin lý lịch tư pháp về án tích
   - Điều 24. Bổ sung, đính chính thông tin lý lịch tư pháp
   - Điều 25. Hình thức cung cấp thông tin lý lịch tư pháp về án tích
-- **Mục 2. LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ**
+- **Mục 2. LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH**
   - Điều 26. Lập Lý lịch tư pháp
   - Điều 27. Cập nhật thông tin lý lịch tư pháp về án tích trong trường hợp miễn chấp hành hình phạt, giảm thời hạn chấp hành hình phạt, hoãn chấp hành hình phạt tù, tạm đình chỉ chấp hành hình phạt tù
   - Điều 28. Cập nhật thông tin lý lịch tư pháp về án tích trong trường hợp giám đốc thẩm hoặc tái thẩm
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
   - Điều 33. Cập nhật thông tin lý lịch tư pháp trong trường hợp người bị kết án được xóa án tích
   - Điều 34. Cập nhật thông tin lý lịch tư pháp bổ sung
   - Điều 35. Xử lý thông tin lý lịch tư pháp khi tội phạm được xóa bỏ
-- **Mục 3. THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP,**
+- **Mục 3. THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP, QUẢN LÝ DOANH NGHIỆP, HỢP TÁC XÃ THEO QUYẾT ĐỊNH TUYÊN BỐ PHÁ SẢN**
   - Điều 36. Nguồn thông tin lý lịch tư pháp về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã
   - Điều 37. Cung cấp, tiếp nhận thông tin lý lịch tư pháp về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã
   - Điều 38. Lập Lý lịch tư pháp và cập nhật thông tin về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã
@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
   - Điều 48. Thời hạn cấp Phiếu lý lịch tư pháp
   - Điều 49. Từ chối cấp Phiếu lý lịch tư pháp
   - Điều 50. Bổ sung, đính chính, thu hồi, hủy bỏ Phiếu lý lịch tư pháp
-- **Chương V. XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI,**
+- **Chương V. XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VỀ LÝ LỊCH TƯ PHÁP**
   - Điều 51. Xử lý vi phạm
   - Điều 52. Quyền khiếu nại
   - Điều 53. Thẩm quyền giải quyết khiếu nại
@@ -321,13 +321,9 @@ Chỉ người có thẩm quyền mới được tiếp cận, khai thác cơ s�
 
 Chính phủ quy định cụ thể việc bảo vệ và lưu trữ cơ sở dữ liệu lý lịch tư pháp.
 
-### Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ
+### Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP
 
-THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP
-
-#### Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN
-
-LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
+#### Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
 
 ##### Điều 15. Nguồn thông tin lý lịch tư pháp về án tích
 
@@ -485,9 +481,7 @@ _30/VBHN-VPQH · Chương III > Mục 1_
 
 Thông tin lý lịch tư pháp về án tích được gửi trực tiếp, qua bưu điện hoặc mạng Internet, mạng máy tính.
 
-#### Mục 2. LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ
-
-THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
+#### Mục 2. LẬP LÝ LỊCH TƯ PHÁP, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
 
 ##### Điều 26. Lập Lý lịch tư pháp
 
@@ -589,11 +583,7 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 
 Trường hợp người bị kết án về một tội nhưng tội phạm này được xoá bỏ theo quy định của Bộ luật hình sự thì thông tin về tội đó được xóa bỏ trong Lý lịch tư pháp của người đó.
 
-#### Mục 3. THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP,
-
-QUẢN LÝ DOANH NGHIỆP, HỢP TÁC XÃ THEO
-
-QUYẾT ĐỊNH TUYÊN BỐ PHÁ SẢN
+#### Mục 3. THÔNG TIN VỀ CẤM ĐẢM NHIỆM CHỨC VỤ, THÀNH LẬP, QUẢN LÝ DOANH NGHIỆP, HỢP TÁC XÃ THEO QUYẾT ĐỊNH TUYÊN BỐ PHÁ SẢN
 
 ##### Điều 36. Nguồn thông tin lý lịch tư pháp về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã
 
@@ -797,9 +787,7 @@ _30/VBHN-VPQH · Chương IV > Mục 2_
 
 Cơ quan cấp Phiếu lý lịch tư pháp có trách nhiệm bổ sung, đính chính, thu hồi, hủy bỏ Phiếu lý lịch tư pháp trong trường hợp Phiếu lý lịch tư pháp được cấp có nội dung không chính xác hoặc trái pháp luật.
 
-### Chương V. XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI,
-
-TỐ CÁO VỀ LÝ LỊCH TƯ PHÁP
+### Chương V. XỬ LÝ VI PHẠM VÀ GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VỀ LÝ LỊCH TƯ PHÁP
 
 ##### Điều 51. Xử lý vi phạm
 

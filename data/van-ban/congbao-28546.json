@@ -258,10 +258,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA,",
-      "noi_dung": [
-        "GIÁM SÁT HẢI QUAN"
-      ]
+      "tieu_de": "THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA, GIÁM SÁT HẢI QUAN"
     },
     {
       "kind": "muc",
@@ -726,11 +723,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -904,12 +898,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐỐI VỚI HÀNG HÓA NHẬP KHẨU ĐỂ GIA CÔNG,",
-        "SẢN XUẤT HÀNG HÓA XUẤT KHẨU"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU ĐỂ GIA CÔNG, SẢN XUẤT HÀNG HÓA XUẤT KHẨU",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -941,12 +931,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ,",
-        "ĐỊA ĐIỂM THU GOM HÀNG LẺ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ, ĐỊA ĐIỂM THU GOM HÀNG LẺ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1001,12 +987,8 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HẢI QUAN ĐỐI VỚI HÀNG HÓA VẬN CHUYỂN",
-        "CHỊU SỰ GIÁM SÁT HẢI QUAN"
-      ]
+      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA VẬN CHUYỂN CHỊU SỰ GIÁM SÁT HẢI QUAN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1034,11 +1016,8 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI"
-      ]
+      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1121,12 +1100,8 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU",
-        "CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ"
-      ]
+      "tieu_de": "KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1303,10 +1278,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC THU THUẾ VÀ CÁC KHOẢN THU KHÁC",
-      "noi_dung": [
-        "ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU"
-      ]
+      "tieu_de": "TỔ CHỨC THU THUẾ VÀ CÁC KHOẢN THU KHÁC ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU"
     },
     {
       "kind": "dieu",
@@ -1355,10 +1327,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN",
-      "noi_dung": [
-        "TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI"
-      ]
+      "tieu_de": "PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI"
     },
     {
       "kind": "dieu",
@@ -1441,10 +1410,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "THÔNG TIN HẢI QUAN VÀ THỐNG KÊ",
-      "noi_dung": [
-        "HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU"
-      ]
+      "tieu_de": "THÔNG TIN HẢI QUAN VÀ THỐNG KÊ HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU"
     },
     {
       "kind": "muc",

@@ -96,10 +96,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "LẬP KẾ HOẠCH TÀI CHÍNH 05 NĂM QUỐC GIA, KẾ HOẠCH ĐẦU TƯ CÔNG TRUNG HẠN 05 NĂM QUỐC GIA VỐN NGÂN SÁCH NHÀ NƯỚC, KẾ HOẠCH TÀI CHÍNH - NGÂN SÁCH NHÀ NƯỚC 03 NĂM QUỐC GIA,",
-      "noi_dung": [
-        "DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC, PHƯƠNG ÁN PHÂN BỔ NGÂN SÁCH TRUNG ƯƠNG VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM"
-      ]
+      "tieu_de": "LẬP KẾ HOẠCH TÀI CHÍNH 05 NĂM QUỐC GIA, KẾ HOẠCH ĐẦU TƯ CÔNG TRUNG HẠN 05 NĂM QUỐC GIA VỐN NGÂN SÁCH NHÀ NƯỚC, KẾ HOẠCH TÀI CHÍNH - NGÂN SÁCH NHÀ NƯỚC 03 NĂM QUỐC GIA, DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC, PHƯƠNG ÁN PHÂN BỔ NGÂN SÁCH TRUNG ƯƠNG VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM"
     },
     {
       "kind": "dieu",
@@ -320,10 +317,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ỦY BAN THƯỜNG VỤ QUỐC HỘI QUYẾT ĐỊNH HOẶC",
-      "noi_dung": [
-        "CHO Ý KIẾN ĐỐI VỚI CÁC BÁO CÁO DO CHÍNH PHỦ TRÌNH"
-      ]
+      "tieu_de": "ỦY BAN THƯỜNG VỤ QUỐC HỘI QUYẾT ĐỊNH HOẶC CHO Ý KIẾN ĐỐI VỚI CÁC BÁO CÁO DO CHÍNH PHỦ TRÌNH"
     },
     {
       "kind": "dieu",

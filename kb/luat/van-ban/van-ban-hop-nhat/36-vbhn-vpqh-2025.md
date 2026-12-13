@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:48:32.315317947+00:00
 - Đăng trên: [Công báo số 555 + 556 ngày 19/03/2025](https://congbao.chinhphu.vn/cong-bao/555-556-44487.htm)
 - Bản gốc `2025_555 + 556_36-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_555 + 556_36-VBHN-VPQH.doc`: lưu tại `raw/congbao/44490/2025_555---556_36-VBHN-VPQH.doc`, sha256 `c02e3c0a5fe8d94e905e6f5c03a53be9d9a008041c8b3bc25e97208b4a5d5013`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -41,12 +41,12 @@ fetched_at: 2026-12-13T05:48:32.315317947+00:00
   - Điều 5. Nguyên tắc quản lý, điều tiết giá của Nhà nước
   - Điều 6. Công khai thông tin về giá, thẩm định giá
   - Điều 7. Các hành vi bị nghiêm cấm trong lĩnh vực giá, thẩm định giá
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ**
   - Điều 8. Quyền của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
   - Điều 9. Nghĩa vụ của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
   - Điều 10. Quyền của người tiêu dùng
   - Điều 11. Nghĩa vụ của người tiêu dùng
-- **Chương III. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC**
+- **Chương III. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁ, THẨM ĐỊNH GIÁ**
   - Điều 12. Nội dung quản lý nhà nước về giá, thẩm định giá
   - Điều 13. Nhiệm vụ, quyền hạn của Chính phủ
   - Điều 14. Nhiệm vụ, quyền hạn của Bộ Tài chính
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:48:32.315317947+00:00
   - Điều 31. Mục đích, yêu cầu kiểm tra yếu tố hình thành giá
   - Điều 32. Thẩm quyền, trách nhiệm kiểm tra yếu tố hình thành giá
   - Điều 33. Thực hiện kiểm tra yếu tố hình thành giá
-- **Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG,**
+- **Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG, CƠ SỞ DỮ LIỆU VỀ GIÁ**
   - Điều 34. Hoạt động tổng hợp, phân tích, dự báo giá thị trường
   - Điều 35. Nguyên tắc tổng hợp, phân tích, dự báo giá thị trường
   - Điều 36. Báo cáo tổng hợp, phân tích, dự báo giá thị trường
@@ -113,7 +113,7 @@ fetched_at: 2026-12-13T05:48:32.315317947+00:00
   - Điều 64. Thông báo kết quả thẩm định giá và báo cáo thẩm định giá
   - Điều 65. Chi phí thẩm định giá
   - Điều 66. Hồ sơ thẩm định giá của Nhà nước
-- **Chương VII. THANH TRA CHUYÊN NGÀNH VỀ GIÁ, KIỂM TRA VIỆC**
+- **Chương VII. THANH TRA CHUYÊN NGÀNH VỀ GIÁ, KIỂM TRA VIỆC CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ**
   - Điều 67. Mục đích của thanh tra, kiểm tra
   - Điều 68. Nguyên tắc thanh tra, kiểm tra
   - Điều 69. Thời hạn thanh tra, kiểm tra
@@ -367,11 +367,7 @@ c) Mua chuộc, hối lộ; câu kết, thỏa thuận để làm sai lệch m�
 
 8. Cơ quan, tổ chức, cá nhân ban hành văn bản có các hình thức, điều kiện nhằm hạn chế hoạt động của doanh nghiệp thẩm định giá và thẩm định viên về giá trái quy định của Luật này.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-KINH DOANH HÀNG HÓA, DỊCH VỤ
-
-VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
+### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
 
 ##### Điều 8. Quyền của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
 
@@ -443,9 +439,7 @@ _36/VBHN-VPQH · Chương II_
 
 2. Thông tin cho cơ quan quản lý nhà nước về giá, tổ chức, cá nhân có liên quan khi phát hiện hành vi có dấu hiệu vi phạm pháp luật về giá.
 
-### Chương III. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC
-
-VỀ GIÁ, THẨM ĐỊNH GIÁ
+### Chương III. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁ, THẨM ĐỊNH GIÁ
 
 ##### Điều 12. Nội dung quản lý nhà nước về giá, thẩm định giá
 
@@ -909,9 +903,7 @@ d) Kết thúc kiểm tra, cơ quan kiểm tra có báo cáo kết quả kiểm 
 
 3. Trong quá trình kiểm tra, trường hợp phát hiện hành vi vi phạm, cơ quan kiểm tra có trách nhiệm xử lý hoặc chuyển cơ quan có thẩm quyền xử lý theo quy định của pháp luật.
 
-### Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG,
-
-CƠ SỞ DỮ LIỆU VỀ GIÁ
+### Chương V. TỔNG HỢP, PHÂN TÍCH, DỰ BÁO GIÁ THỊ TRƯỜNG, CƠ SỞ DỮ LIỆU VỀ GIÁ
 
 ##### Điều 34. Hoạt động tổng hợp, phân tích, dự báo giá thị trường
 
@@ -1481,9 +1473,7 @@ e) Tài liệu khác có liên quan đến việc thẩm định giá (nếu có
 
 2. Hội đồng thẩm định giá có trách nhiệm bàn giao hồ sơ, tài liệu liên quan đến hoạt động thẩm định giá của hội đồng thẩm định giá cho cơ quan, tổ chức, người có thẩm quyền thành lập hội đồng thẩm định giá để phục vụ lưu trữ.
 
-### Chương VII. THANH TRA CHUYÊN NGÀNH VỀ GIÁ, KIỂM TRA VIỆC
-
-CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ
+### Chương VII. THANH TRA CHUYÊN NGÀNH VỀ GIÁ, KIỂM TRA VIỆC CHẤP HÀNH PHÁP LUẬT VỀ GIÁ, THẨM ĐỊNH GIÁ
 
 ##### Điều 67. Mục đích của thanh tra, kiểm tra
 

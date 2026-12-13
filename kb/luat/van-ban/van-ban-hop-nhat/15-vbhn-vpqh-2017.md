@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:52.530148885+00:00
 - Đăng trên: [Công báo số 359 + 360 ngày 08/02/2018](https://congbao.chinhphu.vn/cong-bao/359-360-25829.htm)
 - Bản gốc `2018_359 + 360_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_359 + 360_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/25831/2018_359---360_15-VBHN-VPQH.doc`, sha256 `3114c2fb5086179f1159ccfaa39be61a340a55ce27a47a2390fcc62a9a9ab9d5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -99,17 +99,17 @@ fetched_at: 2026-12-13T06:03:52.530148885+00:00
   - Điều 56. Trình tự, nội dung kiểm dịch động vật, sản phẩm động vật thủy sản xuất khẩu không dùng làm thực phẩm
   - Điều 57. Trình tự kiểm dịch động vật, sản phẩm động vật thủy sản xuất khẩu dùng làm thực phẩm
   - Điều 58. Trình tự, nội dung kiểm dịch động vật, sản phẩm động vật thủy sản nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam; động vật thủy sản tham gia hội chợ, triển lãm, thi đấu thể thao, biểu diễn nghệ thuật; sản phẩm động vật thủy sản tham gia hội chợ, triển lãm; vận chuyển mẫu bệnh phẩm thủy sản
-- **Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN**
+- **Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT**
   - Điều 59. Trách nhiệm và quyền hạn của Cục Thú y
   - Điều 60. Trách nhiệm và quyền hạn của cơ quan quản lý chuyên ngành thú y địa phương
   - Điều 61. Tạm ngừng xuất khẩu, nhập khẩu; cấm xuất khẩu, nhập khẩu động vật, sản phẩm động vật
   - Điều 62. Trách nhiệm và quyền hạn của kiểm dịch viên động vật
   - Điều 63. Quyền và nghĩa vụ của chủ hàng
-- **Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN**
+- **Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y**
 - **Mục 1. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN**
   - Điều 64. Yêu cầu đối với giết mổ động vật trên cạn để kinh doanh
   - Điều 65. Nội dung kiểm soát giết mổ động vật trên cạn
-- **Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT,**
+- **Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT**
   - Điều 66. Yêu cầu vệ sinh thú y đối với sơ chế, chế biến động vật, sản phẩm động vật
   - Điều 67. Nội dung kiểm soát sơ chế, chế biến động vật, sản phẩm động vật
 - **Mục 3. KIỂM TRA VỆ SINH THÚ Y**
@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T06:03:52.530148885+00:00
   - Điều 71. Yêu cầu vệ sinh thú y đối với chợ kinh doanh, cơ sở thu gom động vật
   - Điều 72. Yêu cầu vệ sinh thú y đối với cơ sở kinh doanh sản phẩm động vật
   - Điều 73. Yêu cầu vệ sinh thú y đối với cơ sở xét nghiệm, chẩn đoán, phẫu thuật động vật
-- **Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN;**
+- **Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y**
   - Điều 74. Trách nhiệm của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
   - Điều 75. Trách nhiệm của cơ quan quản lý chuyên ngành thú y
   - Điều 76. Trách nhiệm của Ủy ban nhân dân các cấp
@@ -139,7 +139,7 @@ fetched_at: 2026-12-13T06:03:52.530148885+00:00
   - Điều 87. Thu hồi Giấy phép khảo nghiệm thuốc thú y
   - Điều 88. Yêu cầu đối với tổ chức khảo nghiệm thuốc thú y
   - Điều 89. Quyền và nghĩa vụ của tổ chức khảo nghiệm thuốc thú y
-- **Mục 3. SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU**
+- **Mục 3. SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU THUỐC THÚ Y**
   - Điều 90. Điều kiện sản xuất thuốc thú y
   - Điều 91. Quyền và nghĩa vụ của cơ sở sản xuất thuốc thú y
   - Điều 92. Điều kiện buôn bán thuốc thú y
@@ -1657,9 +1657,7 @@ _15/VBHN-VPQH · Chương III > Mục 2_
 
 Trình tự, nội dung kiểm dịch động vật, sản phẩm động vật thủy sản nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam; động vật thủy sản tham gia hội chợ, triển lãm, thi đấu thể thao, biểu diễn nghệ thuật; sản phẩm động vật thủy sản tham gia hội chợ, triển lãm; vận chuyển mẫu bệnh phẩm thủy sản được thực hiện theo quy định tại các điều 44, 45, 46, 47, 48, 49, 50, 51 và 52 của Luật này.
 
-#### Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN
-
-VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
+#### Mục 3. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA TỔ CHỨC, CÁ NHÂN VỀ KIỂM DỊCH ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
 
 ##### Điều 59. Trách nhiệm và quyền hạn của Cục Thú y
 
@@ -1753,9 +1751,7 @@ h) Trả kinh phí xử lý, bồi thường thiệt hại do hành vi vi phạm
 
 i) Nộp phí, lệ phí, chi phí kiểm dịch động vật, sản phẩm động vật theo quy định của pháp luật.
 
-### Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN
-
-ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
+### Chương IV. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
 
 #### Mục 1. KIỂM SOÁT GIẾT MỔ ĐỘNG VẬT TRÊN CẠN
 
@@ -1787,9 +1783,7 @@ _15/VBHN-VPQH · Chương IV > Mục 1_
 
 6. Đóng dấu hoặc đánh dấu kiểm soát giết mổ trên thân thịt hoặc dán tem vệ sinh thú y; cấp Giấy chứng nhận kiểm dịch sản phẩm động vật vận chuyển ra khỏi địa bàn cấp tỉnh.
 
-#### Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT,
-
-SẢN PHẨM ĐỘNG VẬT
+#### Mục 2. KIỂM SOÁT SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT
 
 ##### Điều 66. Yêu cầu vệ sinh thú y đối với sơ chế, chế biến động vật, sản phẩm động vật
 
@@ -1981,11 +1975,7 @@ b) Có nơi nuôi giữ động vật trước và sau phẫu thuật;
 
 c) Có biện pháp thu gom, xử lý nước thải, chất thải bảo đảm an toàn dịch bệnh và theo quy định của pháp luật về bảo vệ môi trường.
 
-#### Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN;
-
-SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT;
-
-KIỂM TRA VỆ SINH THÚ Y
+#### Mục 4. TRÁCH NHIỆM TRONG QUẢN LÝ GIẾT MỔ ĐỘNG VẬT TRÊN CẠN; SƠ CHẾ, CHẾ BIẾN ĐỘNG VẬT, SẢN PHẨM ĐỘNG VẬT; KIỂM TRA VỆ SINH THÚ Y
 
 ##### Điều 74. Trách nhiệm của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
 
@@ -2287,9 +2277,7 @@ d) Lưu giữ tài liệu liên quan đến việc thực hiện khảo nghiệm
 
 e) Bồi thường thiệt hại theo quy định của pháp luật.
 
-#### Mục 3. SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU
-
-THUỐC THÚ Y
+#### Mục 3. SẢN XUẤT, BUÔN BÁN, NHẬP KHẨU, XUẤT KHẨU THUỐC THÚ Y
 
 ##### Điều 90. Điều kiện sản xuất thuốc thú y
 

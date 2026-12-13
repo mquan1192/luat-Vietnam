@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
 - Đăng trên: [Công báo số 1243 + 1244 ngày 05/09/2025](https://congbao.chinhphu.vn/cong-bao/1243-1244-45972.htm)
 - Bản gốc `2025_1243 + 1244_88-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1243 + 1244_88-VBHN-VPQH.doc`: lưu tại `raw/congbao/45976/2025_1243---1244_88-VBHN-VPQH.doc`, sha256 `a8158629ce9fc5bc643fdc0481deedfaf2b0a5b0f7106307aa3ca909fe304d1f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
   - Điều 9. Hội đồng thẩm định sản phẩm quảng cáo
   - Điều 10. Tổ chức nghề nghiệp về quảng cáo
   - Điều 11. Xử lý vi phạm trong hoạt động quảng cáo
-- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC,**
+- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG QUẢNG CÁO**
   - Điều 12. Quyền và nghĩa vụ của người quảng cáo
   - Điều 13. Quyền và nghĩa vụ của người kinh doanh dịch vụ quảng cáo
   - Điều 14. Quyền và nghĩa vụ của người phát hành quảng cáo
@@ -53,20 +53,20 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
   - Điều 15a. Quyền và nghĩa vụ của người chuyển tải sản phẩm quảng cáo
   - Điều 16. Quyền và nghĩa vụ của người tiếp nhận quảng cáo
 - **Chương III. HOẠT ĐỘNG QUẢNG CÁO**
-- **Mục 1. PHƯƠNG TIỆN QUẢNG CÁO;**
+- **Mục 1. PHƯƠNG TIỆN QUẢNG CÁO; YÊU CẦU VỀ NỘI DUNG, ĐIỀU KIỆN QUẢNG CÁO**
   - Điều 17. Phương tiện quảng cáo
   - Điều 18. Tiếng nói, chữ viết trong quảng cáo
   - Điều 19. Yêu cầu đối với nội dung quảng cáo
   - Điều 20. Điều kiện quảng cáo
-- **Mục 2. QUẢNG CÁO TRÊN BÁO CHÍ, PHƯƠNG TIỆN ĐIỆN TỬ,**
+- **Mục 2. QUẢNG CÁO TRÊN BÁO CHÍ, PHƯƠNG TIỆN ĐIỆN TỬ, THIẾT BỊ ĐẦU CUỐI VÀ CÁC THIẾT BỊ VIỄN THÔNG KHÁC**
   - Điều 21. Quảng cáo trên báo in
   - Điều 22. Quảng cáo trên báo nói, báo hình
   - Điều 23. Quảng cáo trên mạng
   - Điều 24. Quảng cáo trên phương tiện điện tử, thiết bị đầu cuối và các thiết bị viễn thông khác
-- **Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM,**
+- **Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM, GHI HÌNH VÀ CÁC THIẾT BỊ CÔNG NGHỆ KHÁC**
   - Điều 25. Quảng cáo trên các sản phẩm in
   - Điều 26. Quảng cáo trong bản ghi âm, ghi hình, quảng cáo trong nội dung phim
-- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN,**
+- **Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG**
   - Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
   - Điều 28. Quảng cáo trên màn hình chuyên quảng cáo
   - Điều 29. Hồ sơ thông báo sản phẩm quảng cáo trên bảng quảng cáo, băng-rôn
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
   - Điều 32. Quảng cáo trên phương tiện giao thông
   - Điều 33. Quảng cáo bằng loa phóng thanh và hình thức tương tự
   - Điều 34. Biển hiệu của tổ chức, cá nhân hoạt động sản xuất, kinh doanh
-- **Mục 5. QUẢNG CÁO TRONG CHƯƠNG TRÌNH VĂN HÓA, THỂ THAO,**
+- **Mục 5. QUẢNG CÁO TRONG CHƯƠNG TRÌNH VĂN HÓA, THỂ THAO, HỘI NGHỊ, HỘI THẢO, HỘI CHỢ, TRIỂN LÃM, TỔ CHỨC SỰ KIỆN, ĐOÀN NGƯỜI THỰC HIỆN QUẢNG CÁO, VẬT THỂ QUẢNG CÁO**
   - Điều 35. Quảng cáo trong chương trình văn hóa, thể thao
   - Điều 36. Đoàn người thực hiện quảng cáo, hội thảo, hội nghị, hội chợ, triển lãm, tổ chức sự kiện, vật thể quảng cáo
 - **Mục 6. QUY HOẠCH QUẢNG CÁO NGOÀI TRỜI**
@@ -314,9 +314,7 @@ _88/VBHN-VPQH · Chương I_
 
 2. Cơ quan, người có thẩm quyền phải chịu trách nhiệm về quyết định xử lý của mình; trường hợp quyết định sai, gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC,
-
-CÁ NHÂN TRONG HOẠT ĐỘNG QUẢNG CÁO
+### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG QUẢNG CÁO
 
 ##### Điều 12. Quyền và nghĩa vụ của người quảng cáo
 
@@ -442,9 +440,7 @@ _88/VBHN-VPQH · Chương II_
 
 ### Chương III. HOẠT ĐỘNG QUẢNG CÁO
 
-#### Mục 1. PHƯƠNG TIỆN QUẢNG CÁO;
-
-YÊU CẦU VỀ NỘI DUNG, ĐIỀU KIỆN QUẢNG CÁO
+#### Mục 1. PHƯƠNG TIỆN QUẢNG CÁO; YÊU CẦU VỀ NỘI DUNG, ĐIỀU KIỆN QUẢNG CÁO
 
 ##### Điều 17. Phương tiện quảng cáo
 
@@ -528,9 +524,7 @@ i) Quảng cáo phân bón phải có quyết định công nhận phân bón l�
 
 5. Chính phủ quy định điều kiện quảng cáo đối với sản phẩm, hàng hóa, dịch vụ đặc biệt khác khi có phát sinh trên thực tế.
 
-#### Mục 2. QUẢNG CÁO TRÊN BÁO CHÍ, PHƯƠNG TIỆN ĐIỆN TỬ,
-
-THIẾT BỊ ĐẦU CUỐI VÀ CÁC THIẾT BỊ VIỄN THÔNG KHÁC
+#### Mục 2. QUẢNG CÁO TRÊN BÁO CHÍ, PHƯƠNG TIỆN ĐIỆN TỬ, THIẾT BỊ ĐẦU CUỐI VÀ CÁC THIẾT BỊ VIỄN THÔNG KHÁC
 
 ##### Điều 21. Quảng cáo trên báo in
 
@@ -664,9 +658,7 @@ c) Tổ chức, cá nhân quảng cáo phải bảo đảm cho người nhận c
 
 2. Quảng cáo bằng các hình thức khác trên phương tiện điện tử, thiết bị đầu cuối và các thiết bị viễn thông khác phải tuân theo các quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
-#### Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM,
-
-GHI HÌNH VÀ CÁC THIẾT BỊ CÔNG NGHỆ KHÁC
+#### Mục 3. QUẢNG CÁO TRÊN CÁC SẢN PHẨM IN, BẢN GHI ÂM, GHI HÌNH VÀ CÁC THIẾT BỊ CÔNG NGHỆ KHÁC
 
 ##### Điều 25. Quảng cáo trên các sản phẩm in
 
@@ -692,11 +684,7 @@ _88/VBHN-VPQH · Chương III > Mục 3_
 
 2. Việc quảng cáo trong nội dung phim thực hiện theo quy định của Chính phủ.
 
-#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN,
-
-BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO
-
-VÀ PHƯƠNG TIỆN GIAO THÔNG
+#### Mục 4. QUẢNG CÁO TRÊN BẢNG QUẢNG CÁO, BĂNG-RÔN, BIỂN HIỆU, HỘP ĐÈN, MÀN HÌNH CHUYÊN QUẢNG CÁO VÀ PHƯƠNG TIỆN GIAO THÔNG
 
 ##### Điều 27. Quảng cáo trên bảng quảng cáo, băng-rôn
 
@@ -842,11 +830,7 @@ b) Đối với biển hiệu dọc thì chiều ngang tối đa là 01 mét (m)
 
 5. Việc đặt biển hiệu phải tuân thủ các quy định của Luật này và quy chuẩn kỹ thuật do cơ quan có thẩm quyền ban hành.
 
-#### Mục 5. QUẢNG CÁO TRONG CHƯƠNG TRÌNH VĂN HÓA, THỂ THAO,
-
-HỘI NGHỊ, HỘI THẢO, HỘI CHỢ, TRIỂN LÃM, TỔ CHỨC SỰ KIỆN,
-
-ĐOÀN NGƯỜI THỰC HIỆN QUẢNG CÁO, VẬT THỂ QUẢNG CÁO
+#### Mục 5. QUẢNG CÁO TRONG CHƯƠNG TRÌNH VĂN HÓA, THỂ THAO, HỘI NGHỊ, HỘI THẢO, HỘI CHỢ, TRIỂN LÃM, TỔ CHỨC SỰ KIỆN, ĐOÀN NGƯỜI THỰC HIỆN QUẢNG CÁO, VẬT THỂ QUẢNG CÁO
 
 ##### Điều 35. Quảng cáo trong chương trình văn hóa, thể thao
 

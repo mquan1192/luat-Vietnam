@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:00.570891033+00:00
 - Đăng trên: [Công báo số 839 + 840 ngày 06/08/2018](https://congbao.chinhphu.vn/cong-bao/839-840-27027.htm)
 - Bản gốc `2018_839 + 840_14-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_839 + 840_14-VBHN-VPQH.doc`: lưu tại `raw/congbao/27030/2018_839---840_14-VBHN-VPQH.doc`, sha256 `a572e9ed6b90e354f83a6203bb60f9e5901900eb88077b2fc3b05171ff0bb043`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -111,7 +111,7 @@ fetched_at: 2026-12-13T06:03:00.570891033+00:00
   - Điều 67. Đưa trẻ em vào cơ sở trợ giúp xã hội
   - Điều 68. Theo dõi, đánh giá trẻ em được nhận chăm sóc thay thế
   - Điều 69. Chấm dứt việc chăm sóc thay thế
-- **Mục 4. CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG,**
+- **Mục 4. CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG, XỬ LÝ VI PHẠM HÀNH CHÍNH, PHỤC HỒI VÀ TÁI HÒA NHẬP CỘNG ĐỒNG**
   - Điều 70. Các yêu cầu bảo vệ trẻ em trong quá trình tố tụng, xử lý vi phạm hành chính, phục hồi và tái hòa nhập cộng đồng
   - Điều 71. Các biện pháp bảo vệ trẻ em vi phạm pháp luật, trẻ em là người bị hại, trẻ em là người làm chứng
   - Điều 72. Trách nhiệm của người làm công tác bảo vệ trẻ em cấp xã trong quá trình tố tụng, xử lý vi phạm hành chính, phục hồi và tái hòa nhập cộng đồng cho trẻ em
@@ -122,7 +122,7 @@ fetched_at: 2026-12-13T06:03:00.570891033+00:00
   - Điều 76. Bảo đảm sự tham gia của trẻ em trong nhà trường và cơ sở giáo dục khác
   - Điều 77. Tổ chức đại diện tiếng nói, nguyện vọng của trẻ em
   - Điều 78. Bảo đảm để trẻ em tham gia vào các vấn đề về trẻ em
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC,**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC, GIA ĐÌNH, CÁ NHÂN TRONG VIỆC THỰC HIỆN QUYỀN VÀ BỔN PHẬN CỦA TRẺ EM**
 - **Mục 1. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
   - Điều 79. Quốc hội, Hội đồng nhân dân các cấp
   - Điều 80. Chính phủ
@@ -141,7 +141,7 @@ fetched_at: 2026-12-13T06:03:00.570891033+00:00
   - Điều 93. Tổ chức kinh tế
   - Điều 94. Tổ chức phối hợp liên ngành về trẻ em
   - Điều 95. Quỹ Bảo trợ trẻ em
-- **Mục 2. TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN**
+- **Mục 2. TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN VÀ CƠ SỞ GIÁO DỤC**
   - Điều 96. Bảo đảm cho trẻ em được sống với cha, mẹ
   - Điều 97. Khai sinh cho trẻ em
   - Điều 98. Chăm sóc, nuôi dưỡng, giáo dục trẻ em
@@ -1005,11 +1005,7 @@ d) Trẻ em đang được chăm sóc thay thế có hành vi cố ý xâm phạ
 
 4. Người ra quyết định chăm sóc thay thế có thẩm quyền quyết định chấm dứt việc chăm sóc thay thế.
 
-#### Mục 4. CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG,
-
-XỬ LÝ VI PHẠM HÀNH CHÍNH, PHỤC HỒI
-
-VÀ TÁI HÒA NHẬP CỘNG ĐỒNG
+#### Mục 4. CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG, XỬ LÝ VI PHẠM HÀNH CHÍNH, PHỤC HỒI VÀ TÁI HÒA NHẬP CỘNG ĐỒNG
 
 ##### Điều 70. Các yêu cầu bảo vệ trẻ em trong quá trình tố tụng, xử lý vi phạm hành chính, phục hồi và tái hòa nhập cộng đồng
 
@@ -1185,11 +1181,7 @@ d) Bảo đảm để trẻ em tham gia tự nguyện, chủ động, phù hợp
 
 3. Chính phủ quy định chi tiết trách nhiệm của cơ quan, tổ chức, cơ sở giáo dục, gia đình, cá nhân trong việc bảo đảm để trẻ em được tham gia vào các vấn đề về trẻ em.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC,
-
-GIA ĐÌNH, CÁ NHÂN TRONG VIỆC THỰC HIỆN
-
-QUYỀN VÀ BỔN PHẬN CỦA TRẺ EM
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC, GIA ĐÌNH, CÁ NHÂN TRONG VIỆC THỰC HIỆN QUYỀN VÀ BỔN PHẬN CỦA TRẺ EM
 
 #### Mục 1. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
 
@@ -1413,9 +1405,7 @@ _14/VBHN-VPQH · Chương VI > Mục 1_
 
 2. Việc vận động, quản lý và sử dụng Quỹ Bảo trợ trẻ em phải đúng mục đích, theo quy định của pháp luật.
 
-#### Mục 2. TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN
-
-VÀ CƠ SỞ GIÁO DỤC
+#### Mục 2. TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN VÀ CƠ SỞ GIÁO DỤC
 
 ##### Điều 96. Bảo đảm cho trẻ em được sống với cha, mẹ
 

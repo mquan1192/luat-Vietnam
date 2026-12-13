@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:02:00.217416445+00:00
 - Đăng trên: [Công báo số 283 + 284 ngày 10/03/2019](https://congbao.chinhphu.vn/cong-bao/283-284-28562.htm)
 - Bản gốc `2019_283 + 284_22-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_283 + 284_22-VBHN-VPQH.doc`: lưu tại `raw/congbao/28565/2019_283---284_22-VBHN-VPQH.doc`, sha256 `a597e8ad4527ebe796e425a34fd91a20f816df5c540727ac33ebc3b99f330676`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T06:02:00.217416445+00:00
   - Điều 7. Danh mục lưu vực sông, danh mục nguồn nước
   - Điều 8. Lưu trữ, sử dụng thông tin về tài nguyên nước
   - Điều 9. Các hành vi bị nghiêm cấm
-- **Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC,**
+- **Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ TÀI NGUYÊN NƯỚC**
 - **Mục 1. ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC**
   - Điều 10. Trách nhiệm của Nhà nước trong điều tra cơ bản tài nguyên nước
   - Điều 11. Quy hoạch tổng thể điều tra cơ bản tài nguyên nước
@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T06:02:00.217416445+00:00
   - Điều 55. Chuyển nước lưu vực sông
   - Điều 56. Bổ sung nhân tạo nước dưới đất
   - Điều 57. Gây mưa nhân tạo
-- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ**
+- **Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA**
   - Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
   - Điều 59. Phòng, chống và khắc phục hậu quả tác hại của nước do thiên tai gây ra
   - Điều 60. Phòng, chống hạn hán, lũ, lụt, ngập úng nhân tạo
@@ -120,7 +120,7 @@ fetched_at: 2026-12-13T06:02:00.217416445+00:00
   - Điều 72. Điều phối, giám sát hoạt động khai thác, sử dụng, bảo vệ tài nguyên nước, phòng, chống và khắc phục hậu quả tác hại do nước gây ra trên lưu vực sông
   - Điều 73. Thẩm quyền cấp, gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép về tài nguyên nước
   - Điều 74. Hội đồng quốc gia về tài nguyên nước
-- **Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC,**
+- **Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYÊN NƯỚC**
   - Điều 75. Thanh tra chuyên ngành tài nguyên nước
   - Điều 76. Giải quyết tranh chấp về tài nguyên nước
 - **Chương X. ĐIỀU KHOẢN THI HÀNH**
@@ -342,9 +342,7 @@ _22/VBHN-VPQH · Chương I_
 
 10. Xây dựng hồ chứa, đập, công trình khai thác nước trái quy hoạch về tài nguyên nước.
 
-### Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC,
-
-QUY HOẠCH VỀ TÀI NGUYÊN NƯỚC
+### Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ TÀI NGUYÊN NƯỚC
 
 #### Mục 1. ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC
 
@@ -1208,9 +1206,7 @@ _22/VBHN-VPQH · Chương IV > Mục 3_
 
 Việc gây mưa nhân tạo phải căn cứ vào nhu cầu về nước của vùng thiếu nước và điều kiện cho phép để quyết định biện pháp, quy mô hợp lý và phải được phép của cơ quan nhà nước có thẩm quyền.
 
-### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ
-
-TÁC HẠI DO NƯỚC GÂY RA
+### Chương V. PHÒNG, CHỐNG VÀ KHẮC PHỤC HẬU QUẢ TÁC HẠI DO NƯỚC GÂY RA
 
 ##### Điều 58. Trách nhiệm, nghĩa vụ phòng, chống và khắc phục hậu quả tác hại do nước gây ra
 
@@ -1488,9 +1484,7 @@ _22/VBHN-VPQH · Chương VIII_
 
 2. Thủ tướng Chính phủ quy định nhiệm vụ, quyền hạn của Hội đồng quốc gia về tài nguyên nước.
 
-### Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC,
-
-GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYÊN NƯỚC
+### Chương IX. THANH TRA CHUYÊN NGÀNH TÀI NGUYÊN NƯỚC, GIẢI QUYẾT TRANH CHẤP VỀ TÀI NGUYÊN NƯỚC
 
 ##### Điều 75. Thanh tra chuyên ngành tài nguyên nước
 

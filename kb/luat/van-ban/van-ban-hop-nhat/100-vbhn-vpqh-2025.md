@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:45:44.948843159+00:00
 - Đăng trên: [Công báo số 1267 + 1268 ngày 10/09/2025](https://congbao.chinhphu.vn/cong-bao/1267-1268-46015.htm)
 - Bản gốc `2025_1267 + 1268_100-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1267 + 1268_100-VBHN-VPQH.doc`: lưu tại `raw/congbao/46016/2025_1267---1268_100-VBHN-VPQH.doc`, sha256 `406bd1163c77f866ac36b24380a6b4c1075807b6fc686e0acb4ccc9c3dd74527`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T05:45:44.948843159+00:00
   - Điều 4. Hợp tác quốc tế về bảo vệ bí mật nhà nước
   - Điều 5. Các hành vi bị nghiêm cấm trong bảo vệ bí mật nhà nước
   - Điều 6. Kinh phí, cơ sở vật chất phục vụ bảo vệ bí mật nhà nước
-- **Chương II. PHẠM VI, PHÂN LOẠI,**
+- **Chương II. PHẠM VI, PHÂN LOẠI, BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC**
   - Điều 7. Phạm vi bí mật nhà nước
   - Điều 8. Phân loại bí mật nhà nước
   - Điều 9. Ban hành danh mục bí mật nhà nước
@@ -173,9 +173,7 @@ _100/VBHN-VPQH · Chương I_
 
 2. Việc quản lý, sử dụng kinh phí, cơ sở vật chất phục vụ bảo vệ bí mật nhà nước thực hiện theo quy định của pháp luật.
 
-### Chương II. PHẠM VI, PHÂN LOẠI,
-
-BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC
+### Chương II. PHẠM VI, PHÂN LOẠI, BAN HÀNH DANH MỤC BÍ MẬT NHÀ NƯỚC
 
 ##### Điều 7. Phạm vi bí mật nhà nước
 

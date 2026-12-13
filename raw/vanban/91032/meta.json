@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91032",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91032&classid=1",
+  "fetched_at": "2026-12-13T08:56:07.202007506Z",
+  "page_sha256": "9ba4e2eced1a26caf4427127808b7e1738a28c09355f9f90e4895ba92db80266",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "37/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA BỘ LUẬT HÌNH SỰ"
+  },
+  "files": [
+    {
+      "name": "94514_l37qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94514_l37qh.doc",
+      "path": "raw/vanban/91032/94514_l37qh.doc",
+      "sha256": "65747963ac616d34f23e809ba12f2b13112a0bc20c8050243b35f0952d9dced1",
+      "bytes": 120320,
+      "content_type": "application/msword"
+    }
+  ]
+}

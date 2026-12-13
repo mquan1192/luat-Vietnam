@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
 - Đăng trên: [Công báo số 1083 + 1084 ngày 23/08/2025](https://congbao.chinhphu.vn/cong-bao/1083-1084-45817.htm)
 - Bản gốc `2025_1083 + 1084_54-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1083 + 1084_54-VBHN-VPQH.doc`: lưu tại `raw/congbao/45821/2025_1083---1084_54-VBHN-VPQH.doc`, sha256 `cad046b2333e29f317a25d89dbf60a5236baaa0e595326681fd90c3a214cf75a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
   - Điều 7. Ngôn ngữ, thể thức, kỹ thuật trình bày và dịch văn bản quy phạm pháp luật ra tiếng dân tộc thiểu số, tiếng nước ngoài
   - Điều 8. Sửa đổi, bổ sung, thay thế, bãi bỏ hoặc đình chỉ việc thi hành văn bản quy phạm pháp luật
   - Điều 9. Gửi, lưu trữ văn bản quy phạm pháp luật
-- **Chương II. THẨM QUYỀN BAN HÀNH,**
+- **Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT**
   - Điều 10. Luật, nghị quyết của Quốc hội
   - Điều 11. Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
   - Điều 12. Lệnh, quyết định của Chủ tịch nước
@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
   - Điều 21. Nghị quyết của Hội đồng nhân dân cấp tỉnh, quyết định của Ủy ban nhân dân cấp tỉnh, quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh
   - Điều 22. Văn bản quy phạm pháp luật của chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt và cấp xã
 - **Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI**
-- **Mục 1. ĐỊNH HƯỚNG LẬP PHÁP NHIỆM KỲ VÀ CHƯƠNG TRÌNH**
+- **Mục 1. ĐỊNH HƯỚNG LẬP PHÁP NHIỆM KỲ VÀ CHƯƠNG TRÌNH LẬP PHÁP HẰNG NĂM CỦA QUỐC HỘI**
   - Điều 23. Định hướng lập pháp nhiệm kỳ của Quốc hội
   - Điều 24. Chương trình lập pháp hằng năm của Quốc hội
   - Điều 25. Thông qua Chương trình lập pháp hằng năm
@@ -70,12 +70,12 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
   - Điều 30. Lấy ý kiến, tham vấn chính sách
   - Điều 31. Thẩm định chính sách của luật, nghị quyết của Quốc hội, pháp lệnh của Ủy ban Thường vụ Quốc hội do Chính phủ trình
   - Điều 32. Thông qua chính sách
-- **Mục 3. SOẠN THẢO LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH,**
+- **Mục 3. SOẠN THẢO LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH, NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
   - Điều 33. Soạn thảo luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
   - Điều 34. Thẩm định dự án luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội do Chính phủ trình
   - Điều 35. Cho ý kiến đối với dự án luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội không do Chính phủ trình
   - Điều 36. Xem xét, quyết định việc trình dự án luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
-- **Mục 4. THẨM TRA, THÔNG QUA, CÔNG BỐ**
+- **Mục 4. THẨM TRA, THÔNG QUA, CÔNG BỐ LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH, NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
   - Điều 37. Thẩm tra dự án
   - Điều 38. Ủy ban Thường vụ Quốc hội cho ý kiến về dự án luật, nghị quyết của Quốc hội
   - Điều 39. Xem xét, thông qua dự thảo luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
@@ -83,18 +83,18 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
   - Điều 41. Trình tự xem xét, thông qua dự thảo luật, nghị quyết tại kỳ họp tiếp theo
   - Điều 42. Trình tự xem xét, thông qua dự thảo pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
   - Điều 43. Công bố luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
-- **Chương IV. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT**
+- **Chương IV. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA CÁC CƠ QUAN KHÁC**
   - Điều 44. Xây dựng, ban hành lệnh, quyết định của Chủ tịch nước
   - Điều 45. Xây dựng, ban hành văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, chính quyền địa phương
   - Điều 46. Xây dựng, ban hành nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao, thông tư của Chánh án Tòa án nhân dân tối cao
   - Điều 47. Xây dựng, ban hành thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao
   - Điều 48. Xây dựng, ban hành thông tư của Tổng Kiểm toán nhà nước
   - Điều 49. Xây dựng, ban hành văn bản quy phạm pháp luật liên tịch
-- **Chương V. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT**
+- **Chương V. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT THEO TRÌNH TỰ, THỦ TỤC RÚT GỌN VÀ TRONG TRƯỜNG HỢP ĐẶC BIỆT**
   - Điều 50. Trường hợp và thẩm quyền quyết định xây dựng, ban hành văn bản quy phạm pháp luật theo trình tự, thủ tục rút gọn
   - Điều 51. Trình tự, thủ tục rút gọn trong xây dựng văn bản quy phạm pháp luật
   - Điều 52. Xây dựng, ban hành văn bản quy phạm pháp luật trong trường hợp đặc biệt
-- **Chương VI. HIỆU LỰC VÀ NGUYÊN TẮC ÁP DỤNG**
+- **Chương VI. HIỆU LỰC VÀ NGUYÊN TẮC ÁP DỤNG VĂN BẢN QUY PHẠM PHÁP LUẬT**
   - Điều 53. Thời điểm có hiệu lực của văn bản quy phạm pháp luật
   - Điều 54. Hiệu lực về không gian
   - Điều 55. Hiệu lực trở về trước của văn bản quy phạm pháp luật
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
   - Điều 64. Rà soát, hệ thống hóa văn bản quy phạm pháp luật
   - Điều 65. Hợp nhất văn bản quy phạm pháp luật, pháp điển hệ thống quy phạm pháp luật
   - Điều 66. Cơ sở dữ liệu quốc gia về pháp luật và ứng dụng công nghệ số, chuyển đổi số
-- **Chương VIII. TRÁCH NHIỆM VÀ NGUỒN LỰC TRONG XÂY DỰNG, BAN HÀNH**
+- **Chương VIII. TRÁCH NHIỆM VÀ NGUỒN LỰC TRONG XÂY DỰNG, BAN HÀNH VÀ TỔ CHỨC THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT**
   - Điều 67. Trách nhiệm xin ý kiến các cơ quan có thẩm quyền của Đảng
   - Điều 68. Trách nhiệm của cơ quan, tổ chức, người có thẩm quyền trong xây dựng, ban hành và tổ chức thi hành văn bản quy phạm pháp luật
   - Điều 69. Nhân lực cho công tác xây dựng pháp luật
@@ -291,9 +291,7 @@ _54/VBHN-VPQH · Chương I_
 
 4. Văn bản quy phạm pháp luật đăng tải trên công báo điện tử có giá trị như văn bản gốc.
 
-### Chương II. THẨM QUYỀN BAN HÀNH,
-
-NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT
+### Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT
 
 ##### Điều 10. Luật, nghị quyết của Quốc hội
 
@@ -485,9 +483,7 @@ c) Biện pháp thực hiện chức năng quản lý nhà nước ở địa ph
 
 ### Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
-#### Mục 1. ĐỊNH HƯỚNG LẬP PHÁP NHIỆM KỲ VÀ CHƯƠNG TRÌNH
-
-LẬP PHÁP HẰNG NĂM CỦA QUỐC HỘI
+#### Mục 1. ĐỊNH HƯỚNG LẬP PHÁP NHIỆM KỲ VÀ CHƯƠNG TRÌNH LẬP PHÁP HẰNG NĂM CỦA QUỐC HỘI
 
 ##### Điều 23. Định hướng lập pháp nhiệm kỳ của Quốc hội
 
@@ -691,9 +687,7 @@ _54/VBHN-VPQH · Chương III > Mục 2_
 
 2. Đối với luật, nghị quyết của Quốc hội, pháp lệnh của Ủy ban Thường vụ Quốc hội không do Chính phủ trình, cơ quan trình ban hành văn bản thông qua chính sách làm cơ sở cho việc soạn thảo.
 
-#### Mục 3. SOẠN THẢO LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH,
-
-NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
+#### Mục 3. SOẠN THẢO LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH, NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 ##### Điều 33. Soạn thảo luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
 
@@ -811,11 +805,7 @@ _54/VBHN-VPQH · Chương III > Mục 3_
 
 2. Đối với luật, pháp lệnh, nghị quyết không do Chính phủ trình, cơ quan trình xem xét, quyết định việc trình sau khi đã tiếp thu, giải trình ý kiến của Chính phủ.
 
-#### Mục 4. THẨM TRA, THÔNG QUA, CÔNG BỐ
-
-LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH,
-
-NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
+#### Mục 4. THẨM TRA, THÔNG QUA, CÔNG BỐ LUẬT, NGHỊ QUYẾT CỦA QUỐC HỘI, PHÁP LỆNH, NGHỊ QUYẾT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 ##### Điều 37. Thẩm tra dự án
 
@@ -1031,9 +1021,7 @@ _54/VBHN-VPQH · Chương III > Mục 4_
 
 Đối với nghị quyết được xây dựng, ban hành theo trình tự, thủ tục rút gọn và trong trường hợp đặc biệt thì Tổng Thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội công bố nghị quyết chậm nhất là 05 ngày kể từ ngày nghị quyết được thông qua.
 
-### Chương IV. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-CỦA CÁC CƠ QUAN KHÁC
+### Chương IV. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA CÁC CƠ QUAN KHÁC
 
 ##### Điều 44. Xây dựng, ban hành lệnh, quyết định của Chủ tịch nước
 
@@ -1161,11 +1149,7 @@ d) Cơ quan chủ trì soạn thảo có trách nhiệm nghiên cứu ý kiến 
 
 e) Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ cùng ký ban hành thông tư liên tịch.
 
-### Chương V. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-THEO TRÌNH TỰ, THỦ TỤC RÚT GỌN
-
-VÀ TRONG TRƯỜNG HỢP ĐẶC BIỆT
+### Chương V. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT THEO TRÌNH TỰ, THỦ TỤC RÚT GỌN VÀ TRONG TRƯỜNG HỢP ĐẶC BIỆT
 
 ##### Điều 50. Trường hợp và thẩm quyền quyết định xây dựng, ban hành văn bản quy phạm pháp luật theo trình tự, thủ tục rút gọn
 
@@ -1267,9 +1251,7 @@ _54/VBHN-VPQH · Chương V_
 
 4. Hồ sơ xây dựng văn bản quy phạm pháp luật thuộc trường hợp quy định tại khoản 2 và khoản 3 Điều này bao gồm tờ trình, dự thảo văn bản và các tài liệu khác (nếu có).
 
-### Chương VI. HIỆU LỰC VÀ NGUYÊN TẮC ÁP DỤNG
-
-VĂN BẢN QUY PHẠM PHÁP LUẬT
+### Chương VI. HIỆU LỰC VÀ NGUYÊN TẮC ÁP DỤNG VĂN BẢN QUY PHẠM PHÁP LUẬT
 
 ##### Điều 53. Thời điểm có hiệu lực của văn bản quy phạm pháp luật
 
@@ -1501,9 +1483,7 @@ _54/VBHN-VPQH · Chương VII_
 
 Ủy ban Thường vụ Quốc hội, Chính phủ quy định việc ứng dụng công nghệ số, chuyển đổi số trong xây dựng, ban hành và tổ chức thi hành văn bản quy phạm pháp luật thuộc thẩm quyền.
 
-### Chương VIII. TRÁCH NHIỆM VÀ NGUỒN LỰC TRONG XÂY DỰNG, BAN HÀNH
-
-VÀ TỔ CHỨC THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
+### Chương VIII. TRÁCH NHIỆM VÀ NGUỒN LỰC TRONG XÂY DỰNG, BAN HÀNH VÀ TỔ CHỨC THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
 
 ##### Điều 67. Trách nhiệm xin ý kiến các cơ quan có thẩm quyền của Đảng
 

@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T05:39:32.204420632+00:00
   - Điều 6. Phổ biến, giáo dục pháp luật, tuyên truyền, nâng cao nhận thức về hoạt động khí tượng thủy văn
   - Điều 7. Truyền thông về hoạt động khí tượng thủy văn
   - Điều 8. Những hành vi bị nghiêm cấm
-- **Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM**
+- **Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM KHÍ TƯỢNG THỦY VĂN**
   - Điều 9. Nội dung quản lý, khai thác mạng lưới trạm khí tượng thủy văn
   - Điều 10. Mạng lưới trạm khí tượng thủy văn
   - Điều 11. Quy hoạch mạng lưới trạm khí tượng thủy văn
@@ -280,9 +280,7 @@ _88/VBHN-VPQH · Chương I_
 
 14. Lợi dụng hoạt động hợp tác quốc tế về khí tượng thủy văn, giám sát biến đổi khí hậu để thực hiện hành vi vi phạm pháp luật.
 
-### Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM
-
-KHÍ TƯỢNG THỦY VĂN
+### Chương II. QUẢN LÝ, KHAI THÁC MẠNG LƯỚI TRẠM KHÍ TƯỢNG THỦY VĂN
 
 ##### Điều 9. Nội dung quản lý, khai thác mạng lưới trạm khí tượng thủy văn
 

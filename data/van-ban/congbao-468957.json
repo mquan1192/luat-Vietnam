@@ -483,10 +483,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG",
-      "noi_dung": [
-        "VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG"
-      ]
+      "tieu_de": "CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG"
     },
     {
       "kind": "dieu",
@@ -739,10 +736,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NGƯỜI THAM GIA TỐ TỤNG,",
-      "noi_dung": [
-        "QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG"
-      ]
+      "tieu_de": "NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG"
     },
     {
       "kind": "dieu",
@@ -1560,11 +1554,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG",
-      "noi_dung": [
-        "HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT",
-        "TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH"
-      ]
+      "tieu_de": "PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH"
     },
     {
       "kind": "dieu",
@@ -3347,19 +3337,13 @@
     {
       "kind": "chuong",
       "so": "XIV",
-      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH",
-      "noi_dung": [
-        "THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH",
-      "vi_tri": "Chương XIV",
-      "noi_dung": [
-        "THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM",
+      "vi_tri": "Chương XIV"
     },
     {
       "kind": "dieu",
@@ -3451,11 +3435,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH",
-      "vi_tri": "Chương XIV",
-      "noi_dung": [
-        "THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM"
-      ]
+      "tieu_de": "GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM",
+      "vi_tri": "Chương XIV"
     },
     {
       "kind": "dieu",
@@ -3907,10 +3888,7 @@
     {
       "kind": "chuong",
       "so": "XVII",
-      "tieu_de": "THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA",
-      "noi_dung": [
-        "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO"
-      ]
+      "tieu_de": "THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO"
     },
     {
       "kind": "dieu",
@@ -4044,10 +4022,7 @@
     {
       "kind": "chuong",
       "so": "XVIII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH",
-      "noi_dung": [
-        "CÓ YẾU TỐ NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH CÓ YẾU TỐ NƯỚC NGOÀI"
     },
     {
       "kind": "dieu",
@@ -4200,10 +4175,7 @@
     {
       "kind": "chuong",
       "so": "XIX",
-      "tieu_de": "THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH",
-      "noi_dung": [
-        "CỦA TÒA ÁN VỀ VỤ ÁN HÀNH CHÍNH"
-      ]
+      "tieu_de": "THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN VỀ VỤ ÁN HÀNH CHÍNH"
     },
     {
       "kind": "dieu",
@@ -4303,10 +4275,7 @@
     {
       "kind": "chuong",
       "so": "XX",
-      "tieu_de": "XỬ LÝ CÁC HÀNH VI CẢN TRỞ",
-      "noi_dung": [
-        "HOẠT ĐỘNG TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "XỬ LÝ CÁC HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÀNH CHÍNH"
     },
     {
       "kind": "dieu",

@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:06:31.402116851+00:00
 - Đăng trên: [Công báo số 33 + 34 ngày 07/01/2014](https://congbao.chinhphu.vn/cong-bao/33-34-1200.htm)
 - Bản gốc `2014_33 + 34-19_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1209/2014_33---34-19_VBHN-VPQH.pdf`, sha256 `9875d59daf874befe01d5b2609220a4f660ea8553aed928a067a3b3193e51e05`
 - Bản gốc `2014_35 + 36-19_VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

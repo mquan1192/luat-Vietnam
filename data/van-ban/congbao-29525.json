@@ -318,19 +318,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ",
-      "noi_dung": [
-        "QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUYỀN TÁC GIẢ"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -491,11 +485,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "BẢO HỘ QUYỀN LIÊN QUAN"
-      ]
+      "tieu_de": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",

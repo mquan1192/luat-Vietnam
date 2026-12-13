@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80237",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80237&classid=1",
+  "fetched_at": "2026-12-13T09:02:12.879322628Z",
+  "page_sha256": "0cee98abc927ffb775046ea6cd06a363a3f515253a4c036a9204d2169b728a77",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "10/1998/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "82576_l10qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82576_l10qh.doc",
+      "path": "raw/vanban/80237/82576_l10qh.doc",
+      "sha256": "5e0a9bd87c3e2d9d7c3fd368340b76d8e33cd58abfb398cc125a677a8a6df3cf",
+      "bytes": 72192,
+      "content_type": "application/msword"
+    }
+  ]
+}

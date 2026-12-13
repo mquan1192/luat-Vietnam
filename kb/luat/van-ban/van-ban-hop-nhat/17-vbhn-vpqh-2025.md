@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:49:30.887832218+00:00
 - Đăng trên: [Công báo số 505 + 506 ngày 16/03/2025](https://congbao.chinhphu.vn/cong-bao/505-506-44419.htm)
 - Bản gốc `2025_505 + 506_17-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_505 + 506_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/44420/2025_505---506_17-VBHN-VPQH.doc`, sha256 `24b5534a828d1be3a189f548d793d7537c5b73d9f341d3e81aaa7fadcb1256cc`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -94,7 +94,7 @@ fetched_at: 2026-12-13T05:49:30.887832218+00:00
   - Điều 51. Hồ sơ, tài liệu về dịch vụ liên quan
 - **Mục 4. KIỂM SOÁT CHẤT LƯỢNG DỊCH VỤ KIỂM TOÁN**
   - Điều 52. Kiểm soát chất lượng dịch vụ kiểm toán
-- **Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA**
+- **Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG**
   - Điều 53. Đơn vị có lợi ích công chúng
   - Điều 54. Chấp thuận doanh nghiệp được kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng
   - Điều 55. Công khai thông tin của doanh nghiệp kiểm toán, chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam, kiểm toán viên hành nghề được chấp thuận kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng
@@ -1122,9 +1122,7 @@ _17/VBHN-VPQH · Chương V > Mục 4_
 
 5. Bộ Tài chính quy định quy chế kiểm soát chất lượng dịch vụ quy định tại khoản 1 Điều 40 của Luật này.
 
-### Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA
-
-ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG
+### Chương VI. KIỂM TOÁN BÁO CÁO TÀI CHÍNH CỦA ĐƠN VỊ CÓ LỢI ÍCH CÔNG CHÚNG
 
 ##### Điều 53. Đơn vị có lợi ích công chúng
 

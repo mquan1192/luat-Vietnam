@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:35.853836797+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-06-2014-ttlt-bxd-bnv-10332.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 563 + 564 ngày 05/06/2014](https://congbao.chinhphu.vn/cong-bao/563-564-10327.htm)
 - Bản gốc `2014_563 + 564-06_2014_TTLT-BXD-BNV.pdf`: lưu tại `raw/congbao/10332/2014_563---564-06_2014_TTLT-BXD-BNV.pdf`, sha256 `444200b6d7e7af772f1e78878da86c84bd79dcee8e904e649d2b9408b78a3cd7`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

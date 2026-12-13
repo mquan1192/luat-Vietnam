@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91027",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91027&classid=1",
+  "fetched_at": "2026-12-13T08:56:21.762275340Z",
+  "page_sha256": "4ef44d75ce0fba5aa9b516f53b04401b4a1447718df18ee88f9ecd7b041b82af",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "29/2009/QH12",
+    "Trích yếu": "LUẬT QUẢN LÝ NỢ CÔNG"
+  },
+  "files": [
+    {
+      "name": "94509_l29qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94509_l29qh.doc",
+      "path": "raw/vanban/91027/94509_l29qh.doc",
+      "sha256": "306a1351a55e5270d14923e31fd0eeeedf924d2ccffc01ae1012fa80f765a443",
+      "bytes": 172032,
+      "content_type": "application/msword"
+    }
+  ]
+}

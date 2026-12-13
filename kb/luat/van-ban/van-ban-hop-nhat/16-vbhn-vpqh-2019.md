@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:24.521367012+00:00
 - Đăng trên: [Công báo số 731 + 732 ngày 05/09/2019](https://congbao.chinhphu.vn/cong-bao/731-732-29578.htm)
 - Bản gốc `2019_731 + 732_16-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_731 + 732_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/29581/2019_731---732_16-VBHN-VPQH.doc`, sha256 `2bcf8dcda2565700e4407101e6a2bb92de7e1eaf11fbbbfac6823b87bc1454d1`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T06:00:24.521367012+00:00
   - Điều 6. Tuyên truyền, phổ biến, giáo dục pháp luật về giao thông đường thủy nội địa
   - Điều 7. (được bãi bỏ)
   - Điều 8. Các hành vi bị cấm
-- **Chương II. QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ**
+- **Chương II. QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI ĐỊA**
   - Điều 9. Kết cấu hạ tầng đường thủy nội địa
   - Điều 10. Quy hoạch kết cấu hạ tầng đường thủy nội địa
   - Điều 11. Xây dựng mới, cải tạo, nâng cấp kết cấu hạ tầng đường thủy nội địa
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T06:00:24.521367012+00:00
   - Điều 42. Phương tiện vượt nhau
   - Điều 43. Phương tiện đi qua khoang thông thuyền của cầu, cống
   - Điều 44. Neo đậu phương tiện
-- **Mục 2. TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG**
+- **Mục 2. TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG THỦY NỘI ĐỊA**
   - Điều 45. Tín hiệu của phương tiện
   - Điều 46. Tín hiệu điều động
   - Điều 47. Âm hiệu thông báo
@@ -109,7 +109,7 @@ fetched_at: 2026-12-13T06:00:24.521367012+00:00
   - Điều 66. Tín hiệu gọi phương tiện để kiểm soát giao thông
   - Điều 67. Tín hiệu trên phương tiện làm nhiệm vụ đặc biệt
   - Điều 68. Tín hiệu trên phương tiện đưa đón hoa tiêu
-- **Chương VI. HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ**
+- **Chương VI. HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ VÀ HOA TIÊU ĐƯỜNG THỦY NỘI ĐỊA**
   - Điều 69. Quản lý hoạt động của cảng, bến thủy nội địa
   - Điều 70. Hoạt động của phương tiện, tàu biển tại cảng, bến thủy nội địa
   - Điều 71. Cảng vụ đường thủy nội địa
@@ -338,9 +338,7 @@ _16/VBHN-VPQH · Chương I_
 
 13. Các hành vi khác vi phạm pháp luật về giao thông đường thủy nội địa.
 
-### Chương II. QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ
-
-KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI ĐỊA
+### Chương II. QUY HOẠCH, XÂY DỰNG VÀ BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI ĐỊA
 
 ##### Điều 9. Kết cấu hạ tầng đường thủy nội địa
 
@@ -924,9 +922,7 @@ Phương tiện neo đậu ở phía bờ phải để thuyền viên của các
 
 4. Phương tiện không được neo đậu ở giữa luồng, khu vực luồng giao nhau, luồng cong gấp, luồng hẹp, luồng bị hạn chế trong hành lang bảo vệ cầu hoặc các công trình khác và những nơi có báo hiệu cấm neo đậu.
 
-#### Mục 2. TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG
-
-ĐƯỜNG THỦY NỘI ĐỊA
+#### Mục 2. TÍN HIỆU CỦA PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG THỦY NỘI ĐỊA
 
 ##### Điều 45. Tín hiệu của phương tiện
 
@@ -1278,9 +1274,7 @@ _16/VBHN-VPQH · Chương V > Mục 2_
 
 2. Ban ngày, trên cột đèn treo cờ hiệu “Cờ chữ H”.
 
-### Chương VI. HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ
-
-VÀ HOA TIÊU ĐƯỜNG THỦY NỘI ĐỊA
+### Chương VI. HOẠT ĐỘNG CỦA CẢNG, BẾN THỦY NỘI ĐỊA, CẢNG VỤ VÀ HOA TIÊU ĐƯỜNG THỦY NỘI ĐỊA
 
 ##### Điều 69. Quản lý hoạt động của cảng, bến thủy nội địa
 

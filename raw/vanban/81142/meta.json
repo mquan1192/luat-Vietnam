@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81142",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81142&classid=1",
+  "fetched_at": "2026-12-13T08:56:34.769926414Z",
+  "page_sha256": "89854a1fde8ff48d0134ca48b682d296d9c39ba90221cb9faf04cf519cfb20b8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "25/2008/QH12",
+    "Trích yếu": "LUẬT BẢO HIỂM Y TẾ"
+  },
+  "files": [
+    {
+      "name": "83561_l25qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83561_l25qh.doc",
+      "path": "raw/vanban/81142/83561_l25qh.doc",
+      "sha256": "890c0f3445657341fc8b454128a6d1cff4dec1d893ecc721f23a50a8b49345a2",
+      "bytes": 142848,
+      "content_type": "application/msword"
+    }
+  ]
+}

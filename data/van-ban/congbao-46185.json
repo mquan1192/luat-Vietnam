@@ -188,11 +188,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ",
-      "noi_dung": [
-        "VÀ BẮT GIỮ LẠI TÀU BAY THEO YÊU CẦU CỦA NGƯỜI",
-        "CÓ QUYỀN, LỢI ÍCH ĐỐI VỚI TÀU BAY"
-      ]
+      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BAY THEO YÊU CẦU CỦA NGƯỜI CÓ QUYỀN, LỢI ÍCH ĐỐI VỚI TÀU BAY"
     },
     {
       "kind": "dieu",
@@ -444,10 +440,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY",
-      "noi_dung": [
-        "ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN DÂN SỰ"
-      ]
+      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BAY, THẢ TÀU BAY ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN DÂN SỰ"
     },
     {
       "kind": "dieu",

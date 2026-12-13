@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91028",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91028&classid=1",
+  "fetched_at": "2026-12-13T08:56:23.234335979Z",
+  "page_sha256": "71a8a72de2ee405c9e1aa8443b9a7421ff3243089dfc6ed9231e7030f1c1d34d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "28/2009/QH12",
+    "Trích yếu": "LUẬT LÝ LỊCH TƯ PHÁP"
+  },
+  "files": [
+    {
+      "name": "luat_lylich.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/luat_lylich.doc",
+      "path": "raw/vanban/91028/luat_lylich.doc",
+      "sha256": "658b42e4968d72bf32abc6ce8d3c449ba8741e5ebb5d4b43d05698a70a0737e6",
+      "bytes": 134656,
+      "content_type": "application/msword"
+    }
+  ]
+}

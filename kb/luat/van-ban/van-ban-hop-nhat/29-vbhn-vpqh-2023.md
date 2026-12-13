@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:24.468257168+00:00
 - Đăng trên: [Công báo số 1245 + 1246 ngày 29/11/2023](https://congbao.chinhphu.vn/cong-bao/1245-1246-40498.htm)
 - Bản gốc `2023_1245 + 1246_29-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1245 + 1246_29-VBHN-VPQH.doc`: lưu tại `raw/congbao/40499/2023_1245---1246_29-VBHN-VPQH.doc`, sha256 `9b815fe016ec9b36ad9d343717d22d60465a722bd686100722ea9efb355b22dd`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T05:53:24.468257168+00:00
 - **Mục 5. CHƯA CẤP GIẤY TỜ XUẤT NHẬP CẢNH**
   - Điều 21. Trường hợp chưa cấp giấy tờ xuất nhập cảnh
   - Điều 22. Thời hạn chưa cấp giấy tờ xuất nhập cảnh
-- **Chương IV. QUẢN LÝ, SỬ DỤNG, THU HỒI, HỦY, KHÔI PHỤC**
+- **Chương IV. QUẢN LÝ, SỬ DỤNG, THU HỒI, HỦY, KHÔI PHỤC GIẤY TỜ XUẤT NHẬP CẢNH**
 - **Mục 1. QUẢN LÝ, SỬ DỤNG GIẤY TỜ XUẤT NHẬP CẢNH**
   - Điều 23. Trách nhiệm của người được cấp giấy tờ xuất nhập cảnh
   - Điều 24. Quản lý hộ chiếu ngoại giao, hộ chiếu công vụ
@@ -85,12 +85,12 @@ fetched_at: 2026-12-13T05:53:24.468257168+00:00
   - Điều 37. Thẩm quyền quyết định tạm hoãn xuất cảnh, gia hạn, hủy bỏ tạm hoãn xuất cảnh
   - Điều 38. Thời hạn tạm hoãn xuất cảnh, gia hạn tạm hoãn xuất cảnh
   - Điều 39. Trình tự, thủ tục thực hiện tạm hoãn xuất cảnh, gia hạn, hủy bỏ tạm hoãn xuất cảnh
-- **Chương VI. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ XUẤT CẢNH,**
+- **Chương VI. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ XUẤT CẢNH, NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM**
   - Điều 40. Yêu cầu xây dựng và quản lý Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam
   - Điều 41. Thông tin trong Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam
   - Điều 42. Thu thập, cập nhật thông tin vào Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam
   - Điều 43. Quản lý, khai thác Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam
-- **Chương VII. TRÁCH NHIỆM QUẢN LÝ XUẤT CẢNH,**
+- **Chương VII. TRÁCH NHIỆM QUẢN LÝ XUẤT CẢNH, NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM**
   - Điều 44. Trách nhiệm quản lý nhà nước về xuất cảnh, nhập cảnh của công dân Việt Nam
   - Điều 45. Trách nhiệm của Bộ Công an
   - Điều 46. Trách nhiệm của Bộ Ngoại giao
@@ -617,9 +617,7 @@ _29/VBHN-VPQH · Chương III > Mục 5_
 
 3. Trường hợp quy định tại khoản 3 Điều 21 của Luật này, thời hạn chưa cấp giấy tờ xuất nhập cảnh được tính đến khi không còn ảnh hưởng đến quốc phòng, an ninh theo quyết định của Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an.
 
-### Chương IV. QUẢN LÝ, SỬ DỤNG, THU HỒI, HỦY, KHÔI PHỤC
-
-GIẤY TỜ XUẤT NHẬP CẢNH
+### Chương IV. QUẢN LÝ, SỬ DỤNG, THU HỒI, HỦY, KHÔI PHỤC GIẤY TỜ XUẤT NHẬP CẢNH
 
 #### Mục 1. QUẢN LÝ, SỬ DỤNG GIẤY TỜ XUẤT NHẬP CẢNH
 
@@ -887,9 +885,7 @@ _29/VBHN-VPQH · Chương V_
 
 5. Cơ quan Quản lý xuất nhập cảnh Bộ Công an có trách nhiệm tổ chức thực hiện ngay việc tạm hoãn xuất cảnh, gia hạn, hủy bỏ tạm hoãn xuất cảnh sau khi tiếp nhận quyết định của người có thẩm quyền quy định tại Điều 37 của Luật này.
 
-### Chương VI. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ XUẤT CẢNH,
-
-NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM
+### Chương VI. CƠ SỞ DỮ LIỆU QUỐC GIA VỀ XUẤT CẢNH, NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM
 
 ##### Điều 40. Yêu cầu xây dựng và quản lý Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam
 
@@ -977,9 +973,7 @@ b) Cơ quan cấp giấy tờ xuất nhập cảnh, cơ quan quản lý cửa kh
 
 3. Chính phủ quy định chi tiết việc quản lý, khai thác thông tin trong Cơ sở dữ liệu quốc gia về xuất cảnh, nhập cảnh của công dân Việt Nam cho các cơ quan, tổ chức, cá nhân.
 
-### Chương VII. TRÁCH NHIỆM QUẢN LÝ XUẤT CẢNH,
-
-NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM
+### Chương VII. TRÁCH NHIỆM QUẢN LÝ XUẤT CẢNH, NHẬP CẢNH CỦA CÔNG DÂN VIỆT NAM
 
 ##### Điều 44. Trách nhiệm quản lý nhà nước về xuất cảnh, nhập cảnh của công dân Việt Nam
 

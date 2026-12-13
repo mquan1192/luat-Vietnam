@@ -361,11 +361,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC",
-      "noi_dung": [
-        "VÀ TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC,",
-        "CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1144,10 +1140,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "KẾ TOÁN, KIỂM TOÁN VÀ",
-      "noi_dung": [
-        "QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC"
-      ]
+      "tieu_de": "KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC"
     },
     {
       "kind": "dieu",

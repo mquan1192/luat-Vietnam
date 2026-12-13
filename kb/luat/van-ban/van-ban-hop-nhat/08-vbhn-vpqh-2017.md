@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:12.979204337+00:00
 - Đăng trên: [Công báo số 351 + 352 ngày 07/02/2018](https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm)
 - Bản gốc `2018_351 + 352_08-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_351 + 352_08-VBHN-VPQH.doc`: lưu tại `raw/congbao/25809/2018_351---352_08-VBHN-VPQH.doc`, sha256 `843e2a832b2b48be93c04e912aa3cd73117b57e6279a86b2c00a8fa5d048eb31`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T06:04:12.979204337+00:00
   - Điều 10. Thống nhất quản lý hoạt động đối ngoại
   - Điều 11. Quản lý cán bộ và cơ sở vật chất của cơ quan đại diện
   - Điều 12. Phân công thực hiện chức năng, nhiệm vụ giữa các cơ quan đại diện
-- **Chương III. TỔ CHỨC BỘ MÁY, BIÊN CHẾ, KINH PHÍ**
+- **Chương III. TỔ CHỨC BỘ MÁY, BIÊN CHẾ, KINH PHÍ VÀ TRỤ SỞ CỦA CƠ QUAN ĐẠI DIỆN**
   - Điều 13. Thành lập, tạm đình chỉ, chấm dứt hoạt động
   - Điều 14. Tổ chức bộ máy và biên chế
   - Điều 15. Kinh phí
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T06:04:12.979204337+00:00
   - Điều 27. Nhiệm kỳ công tác
   - Điều 28. Lãnh sự danh dự
   - Điều 29. Nhân viên hợp đồng
-- **Chương V. CHỈ ĐẠO, QUẢN LÝ, GIÁM SÁT VÀ PHỐI HỢP CÔNG TÁC**
+- **Chương V. CHỈ ĐẠO, QUẢN LÝ, GIÁM SÁT VÀ PHỐI HỢP CÔNG TÁC ĐỐI VỚI CƠ QUAN ĐẠI DIỆN**
   - Điều 30. Chỉ đạo và quản lý cơ quan đại diện
   - Điều 31. Giám sát cơ quan đại diện
   - Điều 32. Trách nhiệm của Bộ trưởng Bộ Ngoại giao
@@ -291,9 +291,7 @@ Cơ quan đại diện lãnh sự có trách nhiệm thống nhất quản lý h
 
 4. Cơ quan đại diện tại tổ chức quốc tế có thể thực hiện chức năng, nhiệm vụ đại diện tại một hay nhiều tổ chức quốc tế và có thể thực hiện một số nhiệm vụ lãnh sự tại quốc gia nơi đặt trụ sở của tổ chức quốc tế theo thỏa thuận giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và quốc gia đó.
 
-### Chương III. TỔ CHỨC BỘ MÁY, BIÊN CHẾ, KINH PHÍ
-
-VÀ TRỤ SỞ CỦA CƠ QUAN ĐẠI DIỆN
+### Chương III. TỔ CHỨC BỘ MÁY, BIÊN CHẾ, KINH PHÍ VÀ TRỤ SỞ CỦA CƠ QUAN ĐẠI DIỆN
 
 ##### Điều 13. Thành lập, tạm đình chỉ, chấm dứt hoạt động
 
@@ -549,9 +547,7 @@ _08/VBHN-VPQH · Chương IV_
 
 2. Quyền và nghĩa vụ của nhân viên hợp đồng được quy định tại hợp đồng tuyển dụng.
 
-### Chương V. CHỈ ĐẠO, QUẢN LÝ, GIÁM SÁT VÀ PHỐI HỢP CÔNG TÁC
-
-ĐỐI VỚI CƠ QUAN ĐẠI DIỆN
+### Chương V. CHỈ ĐẠO, QUẢN LÝ, GIÁM SÁT VÀ PHỐI HỢP CÔNG TÁC ĐỐI VỚI CƠ QUAN ĐẠI DIỆN
 
 ##### Điều 30. Chỉ đạo và quản lý cơ quan đại diện
 

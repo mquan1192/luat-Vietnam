@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9620",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9620&classid=1",
+  "fetched_at": "2026-12-13T09:01:49.517386802Z",
+  "page_sha256": "cfe8fd465af5646594867c0fcfef262cb6ed93dd4bb3cc0f4a9fa0d5ace0badb",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2000",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "18/2000/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật đầu tư nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "9781_luat18qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9781_luat18qh.rtf",
+      "path": "raw/vanban/9620/9781_luat18qh.rtf",
+      "sha256": "0605aa5cfe717161781990398a77d70d8a1f5f11b4ba733ade23a919b265e0b5",
+      "bytes": 31220,
+      "content_type": "text/rtf"
+    }
+  ]
+}

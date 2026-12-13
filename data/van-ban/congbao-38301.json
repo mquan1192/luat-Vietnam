@@ -317,19 +317,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO VỆ, HỖ TRỢ, XỬ LÝ VI PHẠM TRONG",
-      "noi_dung": [
-        "PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
-      ]
+      "tieu_de": "BẢO VỆ, HỖ TRỢ, XỬ LÝ VI PHẠM TRONG PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "BÁO TIN VÀ XỬ LÝ TIN BÁO, TỐ GIÁC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VỀ HÀNH VI BẠO LỰC GIA ĐÌNH"
-      ]
+      "tieu_de": "BÁO TIN VÀ XỬ LÝ TIN BÁO, TỐ GIÁC VỀ HÀNH VI BẠO LỰC GIA ĐÌNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -378,12 +372,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NGĂN CHẶN HÀNH VI BẠO LỰC GIA ĐÌNH; BẢO VỆ,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HỖ TRỢ NGƯỜI BỊ BẠO LỰC GIA ĐÌNH, NGƯỜI THAM GIA",
-        "PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
-      ]
+      "tieu_de": "NGĂN CHẶN HÀNH VI BẠO LỰC GIA ĐÌNH; BẢO VỆ, HỖ TRỢ NGƯỜI BỊ BẠO LỰC GIA ĐÌNH, NGƯỜI THAM GIA PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -667,11 +657,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "XỬ LÝ VI PHẠM PHÁP LUẬT VỀ PHÒNG,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CHỐNG BẠO LỰC GIA ĐÌNH"
-      ]
+      "tieu_de": "XỬ LÝ VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -741,10 +728,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VÀ TRÁCH NHIỆM CỦA CƠ QUAN,",
-      "noi_dung": [
-        "TỔ CHỨC VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
-      ]
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ PHÒNG, CHỐNG BẠO LỰC GIA ĐÌNH"
     },
     {
       "kind": "dieu",

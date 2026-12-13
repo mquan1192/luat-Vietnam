@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:34.993209831+00:00
 - Đăng trên: [Công báo số 823 + 824 ngày 02/08/2018](https://congbao.chinhphu.vn/cong-bao/823-824-26988.htm)
 - Bản gốc `2018_823 + 824_01-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_823 + 824_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/26990/2018_823---824_01-VBHN-VPQH.doc`, sha256 `b87acbf48b5fbf6359f524ad91b49a6c7e11e820190e8c9fdf8d8c9761452fc2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,36 +42,36 @@ fetched_at: 2026-12-13T06:03:34.993209831+00:00
   - Điều 6. Chiến lược phát triển năng lượng quốc gia, quy hoạch tổng thể về năng lượng, chương trình sử dụng năng lượng
   - Điều 7. Thống kê về sử dụng năng lượng
   - Điều 8. Các hành vi bị cấm
-- **Chương II. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
+- **Chương II. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG SẢN XUẤT CÔNG NGHIỆP**
   - Điều 9. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả của cơ sở sản xuất công nghiệp
   - Điều 10. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong cơ sở sản xuất, chế biến, gia công sản phẩm hàng hóa
   - Điều 11. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong cơ sở chế tạo, sửa chữa phương tiện, thiết bị
   - Điều 12. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong cơ sở khai thác mỏ
   - Điều 13. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong cơ sở sản xuất, cung cấp năng lượng
   - Điều 14. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả trong cơ sở sản xuất tiểu thủ công nghiệp
-- **Chương III. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
+- **Chương III. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG XÂY DỰNG, CHIẾU SÁNG CÔNG CỘNG**
   - Điều 15. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động xây dựng
   - Điều 16. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động xây dựng
   - Điều 17. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả trong chiếu sáng công cộng
   - Điều 18. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả trong chiếu sáng công cộng
-- **Chương IV. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
+- **Chương IV. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG GIAO THÔNG VẬN TẢI**
   - Điều 19. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động giao thông vận tải
   - Điều 20. Trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu thiết bị, phương tiện vận tải
   - Điều 21. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động giao thông vận tải
-- **Chương V. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
+- **Chương V. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG SẢN XUẤT NÔNG NGHIỆP**
   - Điều 22. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong sản xuất nông nghiệp
   - Điều 23. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong thủy lợi
   - Điều 24. Giảm tổn thất điện năng và sử dụng năng lượng tái tạo trong sản xuất nông nghiệp, nông thôn
   - Điều 25. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả trong sản xuất nông nghiệp
-- **Chương VI. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
+- **Chương VI. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG HOẠT ĐỘNG DỊCH VỤ VÀ HỘ GIA ĐÌNH**
   - Điều 26. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động dịch vụ
   - Điều 27. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong hộ gia đình
   - Điều 28. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động dịch vụ, hộ gia đình
-- **Chương VII. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM**
+- **Chương VII. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG DỰ ÁN ĐẦU TƯ, CƠ QUAN, ĐƠN VỊ SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC**
   - Điều 29. Sử dụng năng lượng tiết kiệm và hiệu quả trong dự án đầu tư từ vốn nhà nước
   - Điều 30. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong cơ quan, đơn vị sử dụng ngân sách nhà nước
   - Điều 31. Trách nhiệm của người đứng đầu cơ quan, đơn vị sử dụng ngân sách nhà nước về thực hiện kế hoạch sử dụng năng lượng tiết kiệm và hiệu quả
-- **Chương VIII. QUẢN LÝ VIỆC SỬ DỤNG NĂNG LƯỢNG**
+- **Chương VIII. QUẢN LÝ VIỆC SỬ DỤNG NĂNG LƯỢNG CỦA CƠ SỞ SỬ DỤNG NĂNG LƯỢNG TRỌNG ĐIỂM**
   - Điều 32. Cơ sở sử dụng năng lượng trọng điểm
   - Điều 33. Trách nhiệm của cơ sở sử dụng năng lượng trọng điểm
   - Điều 34. Kiểm toán năng lượng đối với cơ sở sử dụng năng lượng trọng điểm
@@ -82,11 +82,11 @@ fetched_at: 2026-12-13T06:03:34.993209831+00:00
   - Điều 38. Xây dựng, công bố tiêu chuẩn hiệu suất năng lượng, mức hiệu suất năng lượng tối thiểu
   - Điều 39. Dán nhãn năng lượng
   - Điều 40. Quản lý phương tiện, thiết bị dưới mức hiệu suất năng lượng tối thiểu
-- **Chương X. BIỆN PHÁP THÚC ĐẨY SỬ DỤNG**
+- **Chương X. BIỆN PHÁP THÚC ĐẨY SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
   - Điều 41. Ưu đãi đối với hoạt động sử dụng năng lượng tiết kiệm và hiệu quả
   - Điều 42. Phát triển khoa học và công nghệ sử dụng năng lượng tiết kiệm và hiệu quả
   - Điều 43. Tuyên truyền, giáo dục, phát triển dịch vụ tư vấn sử dụng năng lượng tiết kiệm và hiệu quả
-- **Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ**
+- **Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ**
   - Điều 44. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả
   - Điều 45. Trách nhiệm của Bộ Công thương về sử dụng năng lượng tiết kiệm và hiệu quả
   - Điều 46. Trách nhiệm của Ủy ban nhân dân cấp tỉnh về sử dụng năng lượng tiết kiệm và hiệu quả
@@ -224,9 +224,7 @@ _01/VBHN-VPQH · Chương I_
 
 5. Sản xuất, nhập khẩu, lưu thông phương tiện, thiết bị sử dụng năng lượng thuộc Danh mục phương tiện, thiết bị phải loại bỏ do cơ quan nhà nước có thẩm quyền ban hành.
 
-### Chương II. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
-
-TRONG SẢN XUẤT CÔNG NGHIỆP
+### Chương II. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG SẢN XUẤT CÔNG NGHIỆP
 
 ##### Điều 9. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả của cơ sở sản xuất công nghiệp
 
@@ -326,9 +324,7 @@ _01/VBHN-VPQH · Chương II_
 
 Cơ sở sản xuất tiểu thủ công nghiệp có trách nhiệm lựa chọn, áp dụng biện pháp công nghệ và quản lý để sử dụng năng lượng tiết kiệm và hiệu quả quy định tại các điều 9, 10 và 11 của Luật này phù hợp với quy mô và ngành nghề sản xuất.
 
-### Chương III. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
-
-TRONG XÂY DỰNG, CHIẾU SÁNG CÔNG CỘNG
+### Chương III. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG XÂY DỰNG, CHIẾU SÁNG CÔNG CỘNG
 
 ##### Điều 15. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động xây dựng
 
@@ -380,9 +376,7 @@ _01/VBHN-VPQH · Chương III_
 
 3. Ủy ban nhân dân cấp tỉnh có trách nhiệm áp dụng đồng bộ các biện pháp quản lý, kiểm soát chặt chẽ việc thực hiện quy định về tiết kiệm điện trong chiếu sáng công cộng; Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, Ủy ban nhân dân xã, phường, thị trấn thực hiện quản lý chiếu sáng công cộng theo thẩm quyền được phân cấp.
 
-### Chương IV. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
-
-TRONG GIAO THÔNG VẬN TẢI
+### Chương IV. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG GIAO THÔNG VẬN TẢI
 
 ##### Điều 19. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động giao thông vận tải
 
@@ -446,9 +440,7 @@ b) Tổ chức phân làn, phân luồng giao thông hợp lý; quy định gi�
 
 c) Thực hiện các nhiệm vụ khác về sử dụng năng lượng tiết kiệm và hiệu quả trong giao thông vận tải được phân cấp.
 
-### Chương V. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
-
-TRONG SẢN XUẤT NÔNG NGHIỆP
+### Chương V. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG SẢN XUẤT NÔNG NGHIỆP
 
 ##### Điều 22. Biện pháp sử dụng năng lượng tiết kiệm và hiệu quả trong sản xuất nông nghiệp
 
@@ -502,9 +494,7 @@ b) (được bãi bỏ)
 
 c) Tăng cường quản lý, kiểm tra việc thực hiện các quy định về sử dụng năng lượng tiết kiệm và hiệu quả trong sản xuất nông nghiệp.
 
-### Chương VI. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
-
-TRONG HOẠT ĐỘNG DỊCH VỤ VÀ HỘ GIA ĐÌNH
+### Chương VI. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG HOẠT ĐỘNG DỊCH VỤ VÀ HỘ GIA ĐÌNH
 
 ##### Điều 26. Trách nhiệm sử dụng năng lượng tiết kiệm và hiệu quả trong hoạt động dịch vụ
 
@@ -546,11 +536,7 @@ b) Quản lý việc thực hiện các quy định về sử dụng năng lư�
 
 c) Vận động hộ gia đình thực hiện mô hình hộ gia đình sử dụng năng lượng tiết kiệm và hiệu quả; hưởng ứng các hoạt động về sử dụng năng lượng tiết kiệm.
 
-### Chương VII. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM
-
-VÀ HIỆU QUẢ TRONG DỰ ÁN ĐẦU TƯ, CƠ QUAN,
-
-ĐƠN VỊ SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+### Chương VII. SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ TRONG DỰ ÁN ĐẦU TƯ, CƠ QUAN, ĐƠN VỊ SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 ##### Điều 29. Sử dụng năng lượng tiết kiệm và hiệu quả trong dự án đầu tư từ vốn nhà nước
 
@@ -578,9 +564,7 @@ _01/VBHN-VPQH · Chương VII_
 
 3. Tổ chức kiểm tra, đánh giá và áp dụng hình thức khen thưởng, kỷ luật đối với cán bộ, công chức, viên chức trực thuộc cơ quan, đơn vị trong việc thực hiện kế hoạch sử dụng năng lượng.
 
-### Chương VIII. QUẢN LÝ VIỆC SỬ DỤNG NĂNG LƯỢNG
-
-CỦA CƠ SỞ SỬ DỤNG NĂNG LƯỢNG TRỌNG ĐIỂM
+### Chương VIII. QUẢN LÝ VIỆC SỬ DỤNG NĂNG LƯỢNG CỦA CƠ SỞ SỬ DỤNG NĂNG LƯỢNG TRỌNG ĐIỂM
 
 ##### Điều 32. Cơ sở sử dụng năng lượng trọng điểm
 
@@ -730,9 +714,7 @@ _01/VBHN-VPQH · Chương IX_
 
 3. Bộ Khoa học và Công nghệ chủ trì, phối hợp với Bộ Công thương và các bộ, cơ quan ngang bộ có liên quan xây dựng, trình Thủ tướng Chính phủ ban hành danh mục và lộ trình phương tiện, thiết bị phải loại bỏ phù hợp với điều kiện phát triển kinh tế - xã hội, trình độ khoa học và công nghệ của đất nước theo từng thời kỳ.
 
-### Chương X. BIỆN PHÁP THÚC ĐẨY SỬ DỤNG
-
-NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
+### Chương X. BIỆN PHÁP THÚC ĐẨY SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
 
 ##### Điều 41. Ưu đãi đối với hoạt động sử dụng năng lượng tiết kiệm và hiệu quả
 
@@ -798,9 +780,7 @@ d) Tư vấn thực hiện biện pháp tiết kiệm năng lượng đối vớ
 
 e) Các dịch vụ khác về sử dụng năng lượng tiết kiệm và hiệu quả.
 
-### Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ
-
-SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
+### Chương XI. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ SỬ DỤNG NĂNG LƯỢNG TIẾT KIỆM VÀ HIỆU QUẢ
 
 ##### Điều 44. Trách nhiệm quản lý nhà nước về sử dụng năng lượng tiết kiệm và hiệu quả
 

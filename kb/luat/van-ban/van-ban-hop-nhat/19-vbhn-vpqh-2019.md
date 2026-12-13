@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:59:38.718673469+00:00
 - Bản gốc `2020_329 + 330_19-VBHN-VPQH.doc`: lưu tại `raw/congbao/30971/2020_329---330_19-VBHN-VPQH.doc`, sha256 `8445a1a91c3df9aff875d4bb2c868d76fa2130d20de3e78e3ae7de1912976444`
 - Bản gốc `2020_331 + 332_19-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_331 + 332_19-VBHN-VPQH.doc`: lưu tại `raw/congbao/30971/2020_331---332_19-VBHN-VPQH.doc`, sha256 `2482815501c2f96ef3e98eaa13dd749381fa859c4b20dbd2ac9f879999cb9587`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:59:38.718673469+00:00
   - Điều 15. Quyền và trách nhiệm của tổ chức đại diện người sử dụng lao động
   - Điều 16. Chế độ báo cáo, kiểm toán
   - Điều 17. Các hành vi bị nghiêm cấm
-- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG,**
+- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG, NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI**
   - Điều 18. Quyền của người lao động
   - Điều 19. Trách nhiệm của người lao động
   - Điều 20. Quyền của người sử dụng lao động
@@ -427,9 +427,7 @@ _19/VBHN-VPQH · Chương I_
 
 8. Báo cáo sai sự thật; cung cấp thông tin, số liệu không chính xác về bảo hiểm xã hội, bảo hiểm thất nghiệp.
 
-### Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG,
-
-NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI
+### Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG, NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI
 
 ##### Điều 18. Quyền của người lao động
 

@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T05:41:28.217005530+00:00
   - Điều 6. Ngày Lưu trữ Việt Nam
   - Điều 7. Giá trị của tài liệu lưu trữ
   - Điều 8. Các hành vi bị nghiêm cấm
-- **Chương II. QUẢN LÝ TÀI LIỆU LƯU TRỮ**
+- **Chương II. QUẢN LÝ TÀI LIỆU LƯU TRỮ VÀ CƠ SỞ DỮ LIỆU TÀI LIỆU LƯU TRỮ**
   - Điều 9. Phông lưu trữ quốc gia Việt Nam
   - Điều 10. Thẩm quyền quản lý tài liệu lưu trữ và cơ sở dữ liệu tài liệu lưu trữ
   - Điều 11. Xây dựng và cập nhật cơ sở dữ liệu tài liệu lưu trữ
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:41:28.217005530+00:00
   - Điều 24. Mang tài liệu lưu trữ ra ngoài lưu trữ hiện hành, lưu trữ lịch sử
   - Điều 25. Tiếp cận thông tin trong tài liệu lưu trữ
   - Điều 26. Quyền và nghĩa vụ của cơ quan, tổ chức, cá nhân trong việc tiếp cận và sử dụng thông tin trong tài liệu lưu trữ
-- **Mục 2. NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY**
+- **Mục 2. NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY VÀ TÀI LIỆU TRÊN VẬT MANG TIN KHÁC**
   - Điều 27. Phạm vi áp dụng nghiệp vụ lưu trữ tài liệu giấy và tài liệu trên vật mang tin khác
   - Điều 28. Thu nộp tài liệu giấy
   - Điều 29. Tài liệu lưu trữ giấy được chuyển đổi từ tài liệu lưu trữ số
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:41:28.217005530+00:00
   - Điều 35. Kho lưu trữ số
   - Điều 36. Thu nộp, bảo quản, sử dụng tài liệu lưu trữ số và hủy tài liệu lưu trữ số hết giá trị
   - Điều 37. Lưu trữ tài liệu lưu trữ điện tử khác
-- **Chương IV. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT**
+- **Chương IV. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT VÀ PHÁT HUY GIÁ TRỊ TÀI LIỆU LƯU TRỮ**
 - **Mục 1. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT**
   - Điều 38. Tài liệu lưu trữ có giá trị đặc biệt
   - Điều 39. Trình tự, thủ tục công nhận tài liệu lưu trữ có giá trị đặc biệt
@@ -246,9 +246,7 @@ _34/VBHN-VPQH · Chương I_
 
 5. Mang tài liệu lưu trữ ra nước ngoài, ra ngoài lưu trữ hiện hành, lưu trữ lịch sử trái quy định của pháp luật.
 
-### Chương II. QUẢN LÝ TÀI LIỆU LƯU TRỮ
-
-VÀ CƠ SỞ DỮ LIỆU TÀI LIỆU LƯU TRỮ
+### Chương II. QUẢN LÝ TÀI LIỆU LƯU TRỮ VÀ CƠ SỞ DỮ LIỆU TÀI LIỆU LƯU TRỮ
 
 ##### Điều 9. Phông lưu trữ quốc gia Việt Nam
 
@@ -644,9 +642,7 @@ b) Trả phí sử dụng tài liệu lưu trữ theo quy định của pháp lu
 
 c) Tuân thủ quy định của Luật này, quy chế của cơ quan, tổ chức quản lý tài liệu lưu trữ và quy định khác của pháp luật có liên quan.
 
-#### Mục 2. NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY
-
-VÀ TÀI LIỆU TRÊN VẬT MANG TIN KHÁC
+#### Mục 2. NGHIỆP VỤ LƯU TRỮ TÀI LIỆU GIẤY VÀ TÀI LIỆU TRÊN VẬT MANG TIN KHÁC
 
 ##### Điều 27. Phạm vi áp dụng nghiệp vụ lưu trữ tài liệu giấy và tài liệu trên vật mang tin khác
 
@@ -814,9 +810,7 @@ _34/VBHN-VPQH · Chương III > Mục 3_
 
 2. Tài liệu lưu trữ điện tử khác được chuyển đổi sang tài liệu lưu trữ số để thuận tiện cho quá trình quản lý, sử dụng và phát huy giá trị.
 
-### Chương IV. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT
-
-VÀ PHÁT HUY GIÁ TRỊ TÀI LIỆU LƯU TRỮ
+### Chương IV. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT VÀ PHÁT HUY GIÁ TRỊ TÀI LIỆU LƯU TRỮ
 
 #### Mục 1. TÀI LIỆU LƯU TRỮ CÓ GIÁ TRỊ ĐẶC BIỆT
 

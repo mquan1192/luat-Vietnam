@@ -164,10 +164,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "BIỆN PHÁP PHÒNG, CHỐNG PHỔ BIẾN VÀ",
-      "noi_dung": [
-        "TÀI TRỢ PHỔ BIẾN VŨ KHÍ HỦY DIỆT HÀNG LOẠT"
-      ]
+      "tieu_de": "BIỆN PHÁP PHÒNG, CHỐNG PHỔ BIẾN VÀ TÀI TRỢ PHỔ BIẾN VŨ KHÍ HỦY DIỆT HÀNG LOẠT"
     },
     {
       "kind": "muc",
@@ -386,11 +383,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ, KIỂM SOÁT TÀI TRỢ PHỔ BIẾN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VŨ KHÍ HỦY DIỆT HÀNG LOẠT"
-      ]
+      "tieu_de": "QUẢN LÝ, KIỂM SOÁT TÀI TRỢ PHỔ BIẾN VŨ KHÍ HỦY DIỆT HÀNG LOẠT",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",

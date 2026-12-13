@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:30.536791288+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-1225.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 35 + 36 ngày 07/01/2014](https://congbao.chinhphu.vn/cong-bao/35-36-1224.htm)
 - Bản gốc `2014_35 + 36-21_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1225/2014_35---36-21_VBHN-VPQH.pdf`, sha256 `fd13edee091764c4f013c517973f4a6106d85baf39c8893894012df9eb42a336`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

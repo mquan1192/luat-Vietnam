@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30035&classid=1",
+  "fetched_at": "2026-12-13T08:58:07.295443884Z",
+  "page_sha256": "d39f2e6bc574305436e5f69fdc29cef8590916ec0bff77e959fbfd6a3a7cbc26",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "68/2006/QH11",
+    "Trích yếu": "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "31074_l68qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31074_l68qh.doc",
+      "path": "raw/vanban/30035/31074_l68qh.doc",
+      "sha256": "18d8c81f6f4fd79ec3762fc1e6f7eb60c95eb639ebcf15f1907577e5850dcc69",
+      "bytes": 169984,
+      "content_type": "application/msword"
+    }
+  ]
+}

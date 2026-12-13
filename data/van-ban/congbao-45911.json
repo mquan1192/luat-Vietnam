@@ -628,11 +628,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "NHIỆM VỤ, QUYỀN HẠN CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI"
-      ]
+      "tieu_de": "HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN NHIỆM VỤ, QUYỀN HẠN CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -706,10 +703,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC",
-      "noi_dung": [
-        "CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI"
-      ]
+      "tieu_de": "QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI"
     },
     {
       "kind": "muc",
@@ -1569,10 +1563,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN",
-      "noi_dung": [
-        "ỦY BAN THƯỜNG VỤ QUỐC HỘI"
-      ]
+      "tieu_de": "CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI"
     },
     {
       "kind": "dieu",
@@ -1624,11 +1615,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG",
-      "noi_dung": [
-        "PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI",
-        "VÀ CÁC VẤN ĐỀ KHÁC"
-      ]
+      "tieu_de": "CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC"
     },
     {
       "kind": "dieu",

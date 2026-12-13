@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:51.551891479+00:00
 - Đăng trên: [Công báo số 1365 + 1366 ngày 22/09/2025](https://congbao.chinhphu.vn/cong-bao/1365-1366-46178.htm)
 - Bản gốc `2025_1365 + 1366_142-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1365 + 1366_142-VBHN-VPQH.doc`: lưu tại `raw/congbao/46180/2025_1365---1366_142-VBHN-VPQH.doc`, sha256 `c4fdf43c07f43a4c7a3aff9861aad787cb5ceb602f50799d7e120ff58f9e41fe`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:43:51.551891479+00:00
   - Điều 21. Nhiệm vụ, quyền hạn của lực lượng thuộc Bộ Quốc phòng bảo vệ công trình quốc phòng và khu quân sự
   - Điều 22. Nhiệm vụ, quyền hạn của lực lượng thuộc Bộ Công an phối hợp tham gia bảo vệ công trình quốc phòng và khu quân sự
   - Điều 23. Nhiệm vụ, quyền hạn của lực lượng thuộc cơ quan, tổ chức được giao bảo vệ công trình quốc phòng
-- **Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN**
+- **Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ**
   - Điều 24. Quyền, nghĩa vụ của tổ chức, hộ gia đình, cá nhân trong quản lý, bảo vệ công trình quốc phòng và khu quân sự
   - Điều 25. Chế độ, chính sách đối với cơ quan, đơn vị, cá nhân trong hoạt động quản lý, bảo vệ công trình quốc phòng và khu quân sự
   - Điều 26. Chế độ, chính sách đối với địa phương, tổ chức, hộ gia đình, cá nhân bị tác động bởi hoạt động quản lý, bảo vệ công trình quốc phòng và khu quân sự
@@ -692,13 +692,7 @@ c) Sử dụng công cụ hỗ trợ, phương tiện kỹ thuật nghiệp vụ
 
 d) Ngăn chặn người, phương tiện ra, vào khu vực cấm, khu vực bảo vệ; tạm giữ đồ vật, phương tiện khi có căn cứ cho rằng người, đồ vật, phương tiện đó có nguy cơ gây nguy hại đến an toàn của công trình quốc phòng.
 
-### Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN
-
-VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG
-
-HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG
-
-VÀ KHU QUÂN SỰ
+### Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ
 
 ##### Điều 24. Quyền, nghĩa vụ của tổ chức, hộ gia đình, cá nhân trong quản lý, bảo vệ công trình quốc phòng và khu quân sự
 

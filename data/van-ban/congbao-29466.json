@@ -1040,11 +1040,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "PHÁ SẢN DOANH NGHIỆP BẢO HIỂM"
-      ]
+      "tieu_de": "KHÔI PHỤC KHẢ NĂNG THANH TOÁN, GIẢI THỂ, PHÁ SẢN DOANH NGHIỆP BẢO HIỂM",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1139,10 +1136,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,",
-      "noi_dung": [
-        "DỊCH VỤ PHỤ TRỢ BẢO HIỂM"
-      ]
+      "tieu_de": "ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, DỊCH VỤ PHỤ TRỢ BẢO HIỂM"
     },
     {
       "kind": "muc",
@@ -1446,11 +1440,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "DOANH NGHIỆP BẢO HIỂM VÀ",
-      "noi_dung": [
-        "DOANH NGHIỆP MÔI GIỚI BẢO HIỂM CÓ VỐN ĐẦU TƯ",
-        "NƯỚC NGOÀI; CUNG CẤP DỊCH VỤ QUA BIÊN GIỚI"
-      ]
+      "tieu_de": "DOANH NGHIỆP BẢO HIỂM VÀ DOANH NGHIỆP MÔI GIỚI BẢO HIỂM CÓ VỐN ĐẦU TƯ NƯỚC NGOÀI; CUNG CẤP DỊCH VỤ QUA BIÊN GIỚI"
     },
     {
       "kind": "dieu",

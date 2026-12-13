@@ -360,11 +360,8 @@
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "CÁC HÌNH THỨC XỬ PHẠT",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ"
-      ]
+      "tieu_de": "CÁC HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
@@ -581,11 +578,8 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ"
-      ]
+      "tieu_de": "THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "dieu",
@@ -1009,11 +1003,8 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT",
-      "vi_tri": "Phần thứ hai",
-      "noi_dung": [
-        "VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT"
-      ]
+      "tieu_de": "THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT",
+      "vi_tri": "Phần thứ hai"
     },
     {
       "kind": "muc",
@@ -1439,11 +1430,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH",
-      "vi_tri": "Phần thứ hai > Chương III",
-      "noi_dung": [
-        "XỬ PHẠT VI PHẠM HÀNH CHÍNH"
-      ]
+      "tieu_de": "CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH",
+      "vi_tri": "Phần thứ hai > Chương III"
     },
     {
       "kind": "dieu",
@@ -1607,11 +1595,8 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",
@@ -1736,11 +1721,8 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "THẨM QUYỀN, THỦ TỤC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",
@@ -1764,11 +1746,8 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",
@@ -1876,11 +1855,8 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÁC QUY ĐỊNH KHÁC LIÊN QUAN ĐẾN",
-      "vi_tri": "Phần thứ ba",
-      "noi_dung": [
-        "VIỆC ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH"
-      ]
+      "tieu_de": "CÁC QUY ĐỊNH KHÁC LIÊN QUAN ĐẾN VIỆC ÁP DỤNG CÁC BIỆN PHÁP XỬ LÝ HÀNH CHÍNH",
+      "vi_tri": "Phần thứ ba"
     },
     {
       "kind": "dieu",
@@ -1928,19 +1904,13 @@
     {
       "kind": "phan",
       "so": "tư",
-      "tieu_de": "CÁC BIỆN PHÁP NGĂN CHẶN",
-      "noi_dung": [
-        "VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP NGĂN CHẶN VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH"
     },
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ CÁC BIỆN PHÁP NGĂN CHẶN",
-      "vi_tri": "Phần thứ tư",
-      "noi_dung": [
-        "VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ CÁC BIỆN PHÁP NGĂN CHẶN VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH",
+      "vi_tri": "Phần thứ tư"
     },
     {
       "kind": "dieu",
@@ -1985,11 +1955,8 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THẨM QUYỀN, THỦ TỤC ÁP DỤNG CÁC BIỆN PHÁP NGĂN CHẶN",
-      "vi_tri": "Phần thứ tư",
-      "noi_dung": [
-        "VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH"
-      ]
+      "tieu_de": "THẨM QUYỀN, THỦ TỤC ÁP DỤNG CÁC BIỆN PHÁP NGĂN CHẶN VÀ BẢO ĐẢM XỬ LÝ VI PHẠM HÀNH CHÍNH",
+      "vi_tri": "Phần thứ tư"
     },
     {
       "kind": "dieu",
@@ -2185,19 +2152,13 @@
     {
       "kind": "phan",
       "so": "năm",
-      "tieu_de": "NHỮNG QUY ĐỊNH ĐỐI VỚI",
-      "noi_dung": [
-        "NGƯỜI CHƯA THÀNH NIÊN VI PHẠM HÀNH CHÍNH"
-      ]
+      "tieu_de": "NHỮNG QUY ĐỊNH ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN VI PHẠM HÀNH CHÍNH"
     },
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "QUY ĐỊNH CHUNG VỀ XỬ LÝ VI PHẠM HÀNH CHÍNH",
-      "vi_tri": "Phần thứ năm",
-      "noi_dung": [
-        "ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ XỬ LÝ VI PHẠM HÀNH CHÍNH ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN",
+      "vi_tri": "Phần thứ năm"
     },
     {
       "kind": "dieu",
@@ -2265,11 +2226,8 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CÁC BIỆN PHÁP THAY THẾ XỬ LÝ VI PHẠM HÀNH CHÍNH",
-      "vi_tri": "Phần thứ năm",
-      "noi_dung": [
-        "ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP THAY THẾ XỬ LÝ VI PHẠM HÀNH CHÍNH ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN",
+      "vi_tri": "Phần thứ năm"
     },
     {
       "kind": "dieu",

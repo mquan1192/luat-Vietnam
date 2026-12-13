@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:19.462677265+00:00
 - Đăng trên: [Công báo số 735 + 736 ngày 05/09/2019](https://congbao.chinhphu.vn/cong-bao/735-736-29585.htm)
 - Bản gốc `2019_735 + 736_18-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_735 + 736_18-VBHN-VPQH.doc`: lưu tại `raw/congbao/29589/2019_735---736_18-VBHN-VPQH.doc`, sha256 `18dbf73c4c0d88e0da670fa091052745fa1e085788085e176d6dc48e5257d577`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T06:00:19.462677265+00:00
   - Điều 29. Học phí
   - Điều 30. Cơ sở vật chất, thiết bị đào tạo
   - Điều 31. Quản lý và sử dụng tài chính, tài sản của cơ sở giáo dục nghề nghiệp
-- **Chương III. HOẠT ĐỘNG ĐÀO TẠO VÀ HỢP TÁC QUỐC TẾ**
+- **Chương III. HOẠT ĐỘNG ĐÀO TẠO VÀ HỢP TÁC QUỐC TẾ TRONG GIÁO DỤC NGHỀ NGHIỆP**
 - **Mục 1. ĐÀO TẠO CHÍNH QUY**
   - Điều 32. Tuyển sinh đào tạo
   - Điều 33. Thời gian đào tạo
@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T06:00:19.462677265+00:00
   - Điều 48. Liên kết đào tạo với nước ngoài
   - Điều 49. Văn phòng đại diện
   - Điều 50. Chính sách phát triển hợp tác quốc tế trong giáo dục nghề nghiệp
-- **Chương IV. QUYỀN VÀ TRÁCH NHIỆM CỦA DOANH NGHIỆP**
+- **Chương IV. QUYỀN VÀ TRÁCH NHIỆM CỦA DOANH NGHIỆP TRONG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP**
   - Điều 51. Quyền của doanh nghiệp trong hoạt động giáo dục nghề nghiệp
   - Điều 52. Trách nhiệm của doanh nghiệp trong hoạt động giáo dục nghề nghiệp
 - **Chương V. NHÀ GIÁO VÀ NGƯỜI HỌC**
@@ -807,9 +807,7 @@ Cơ sở giáo dục nghề nghiệp công lập được quyền quyết địn
 
 5. Cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương, các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh kiểm tra, thanh tra việc quản lý và sử dụng đúng mục đích nguồn tài chính tại cơ sở giáo dục nghề nghiệp; quản lý và sử dụng tài sản nhà nước của cơ sở giáo dục nghề nghiệp theo quy định của Chính phủ.
 
-### Chương III. HOẠT ĐỘNG ĐÀO TẠO VÀ HỢP TÁC QUỐC TẾ
-
-TRONG GIÁO DỤC NGHỀ NGHIỆP
+### Chương III. HOẠT ĐỘNG ĐÀO TẠO VÀ HỢP TÁC QUỐC TẾ TRONG GIÁO DỤC NGHỀ NGHIỆP
 
 #### Mục 1. ĐÀO TẠO CHÍNH QUY
 
@@ -1133,9 +1131,7 @@ _18/VBHN-VPQH · Chương III > Mục 3_
 
 3. Chính phủ quy định cụ thể việc hợp tác quốc tế về giáo dục nghề nghiệp.
 
-### Chương IV. QUYỀN VÀ TRÁCH NHIỆM CỦA DOANH NGHIỆP
-
-TRONG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP
+### Chương IV. QUYỀN VÀ TRÁCH NHIỆM CỦA DOANH NGHIỆP TRONG HOẠT ĐỘNG GIÁO DỤC NGHỀ NGHIỆP
 
 ##### Điều 51. Quyền của doanh nghiệp trong hoạt động giáo dục nghề nghiệp
 

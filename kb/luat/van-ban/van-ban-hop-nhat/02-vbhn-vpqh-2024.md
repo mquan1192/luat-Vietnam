@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:52:01.994969+00:00
 - Bản gốc `2024_1143 + 1144_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/42911/2024_1143---1144_02-VBHN-VPQH.doc`, sha256 `a94f72d573f917869c9edc01f28e91b25efb6ae4befd4d6ac1258f2dcd717b9b`
 - Bản gốc `2024_1145 + 1146_02-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1145 + 1146_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/42911/2024_1145---1146_02-VBHN-VPQH.doc`, sha256 `c87ec697ebdbab868912b9af7fcc37edfef1be917c08b603dde9f9b830447ec1`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:52:01.994969+00:00
   - Điều 10. Trách nhiệm bồi thường thiệt hại
   - Điều 11. Trách nhiệm phối hợp của cơ quan, tổ chức, cá nhân với cơ quan thi hành án dân sự, Chấp hành viên
   - Điều 12. Giám sát và kiểm sát việc thi hành án
-- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ**
+- **Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ VÀ CHẤP HÀNH VIÊN**
   - Điều 13. Hệ thống tổ chức thi hành án dân sự
   - Điều 14. Nhiệm vụ, quyền hạn của cơ quan thi hành án dân sự cấp tỉnh
   - Điều 15. Nhiệm vụ, quyền hạn của cơ quan thi hành án cấp quân khu
@@ -321,9 +321,7 @@ d) Tham gia phiên họp của Tòa án xét miễn, giảm nghĩa vụ thi hàn
 
 e) Kháng nghị hành vi, quyết định của Thủ trưởng, Chấp hành viên cơ quan thi hành án dân sự cùng cấp, cấp dưới có vi phạm pháp luật nghiêm trọng xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân; yêu cầu đình chỉ việc thi hành, thu hồi, sửa đổi, bổ sung hoặc hủy bỏ quyết định có vi phạm pháp luật trong việc thi hành án, chấm dứt hành vi vi phạm pháp luật.
 
-### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ
-
-VÀ CHẤP HÀNH VIÊN
+### Chương II. HỆ THỐNG TỔ CHỨC THI HÀNH ÁN DÂN SỰ VÀ CHẤP HÀNH VIÊN
 
 ##### Điều 13. Hệ thống tổ chức thi hành án dân sự
 

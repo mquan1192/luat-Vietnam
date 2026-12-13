@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198549",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198549&classid=1",
+  "fetched_at": "2026-12-13T08:54:47.686935671Z",
+  "page_sha256": "0b7804ae09fd62806a162facbbaacab81e533ff0284855df8f3ac902087cb516",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "53/2019/QH14",
+    "Trích yếu": "Luật Lực lượng dự bị động viên"
+  },
+  "files": [
+    {
+      "name": "53.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/53.signed.pdf",
+      "path": "raw/vanban/198549/53.signed.pdf",
+      "sha256": "87c95608d3a819a92dfd249d304222b47c96ce4153fabee56b9360ae28dd5ce6",
+      "bytes": 1238315,
+      "content_type": "application/pdf"
+    }
+  ]
+}

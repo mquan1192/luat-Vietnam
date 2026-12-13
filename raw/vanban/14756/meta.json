@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14756",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14756&classid=1",
+  "fetched_at": "2026-12-13T08:59:30.822939814Z",
+  "page_sha256": "ff9d391d42b27395a00a5d085174359e4d0cb589cad19331a1d8d0c16ffd9d96",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "38/2005/QH11",
+    "Trích yếu": "Luật Giáo dục"
+  },
+  "files": [
+    {
+      "name": "15215_l38qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15215_l38qh.rtf",
+      "path": "raw/vanban/14756/15215_l38qh.rtf",
+      "sha256": "00882ca25b0b04b3292338e44372460ab4ccdb1e82816a952a1bc8c6dcfda98a",
+      "bytes": 237135,
+      "content_type": "text/rtf"
+    }
+  ]
+}

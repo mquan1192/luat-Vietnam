@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
 - Bản gốc `2020_1065 + 1066_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/32396/2020_1065---1066_13-VBHN-VPQH.doc`, sha256 `1a4b83b205b40be335bfb4f99f1a43b846348bc396ea1903b7a5d8cada9bdb7d`
 - Bản gốc `2020_1067 + 1068_13-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1067 + 1068_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/32396/2020_1067---1068_13-VBHN-VPQH.doc`, sha256 `0e1a6b06a32e75c49f8259a0b32be26c2c7ea4deabb2b6a476481f89e617d388`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 5. Chính sách của Nhà nước về bảo vệ môi trường
   - Điều 6. Những hoạt động bảo vệ môi trường được khuyến khích
   - Điều 7. Những hành vi bị nghiêm cấm
-- **Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG**
+- **Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG**
 - **Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG**
   - Điều 8. Căn cứ lập và thời kỳ quy hoạch bảo vệ môi trường
   - Điều 9. Quy hoạch bảo vệ môi trường và nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 32. Trách nhiệm tổ chức thực hiện việc xác nhận kế hoạch bảo vệ môi trường
   - Điều 33. Trách nhiệm của chủ dự án, chủ cơ sở sản xuất, kinh doanh, dịch vụ sau khi kế hoạch bảo vệ môi trường được xác nhận
   - Điều 34. Trách nhiệm của cơ quan xác nhận kế hoạch bảo vệ môi trường
-- **Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG**
+- **Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN**
   - Điều 35. Bảo vệ môi trường trong điều tra, đánh giá, lập quy hoạch sử dụng tài nguyên thiên nhiên và đa dạng sinh học
   - Điều 36. Bảo vệ và phát triển bền vững tài nguyên rừng
   - Điều 37. Bảo vệ môi trường trong điều tra cơ bản, thăm dò, khai thác, sử dụng tài nguyên thiên nhiên
@@ -113,7 +113,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 62. Quy định chung về bảo vệ môi trường không khí
   - Điều 63. Quản lý chất lượng môi trường không khí xung quanh
   - Điều 64. Kiểm soát ô nhiễm môi trường không khí
-- **Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG**
+- **Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ**
   - Điều 65. Bảo vệ môi trường khu kinh tế
   - Điều 66. Bảo vệ môi trường khu công nghiệp, khu chế xuất, khu công nghệ cao
   - Điều 67. Bảo vệ môi trường cụm công nghiệp, khu kinh doanh, dịch vụ tập trung
@@ -157,7 +157,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 99. Quy định chung về quản lý nước thải
   - Điều 100. Thu gom, xử lý nước thải
   - Điều 101. Hệ thống xử lý nước thải
-- **Mục 5. QUẢN LÝ VÀ KIỂM SOÁT BỤI, KHÍ THẢI,**
+- **Mục 5. QUẢN LÝ VÀ KIỂM SOÁT BỤI, KHÍ THẢI, TIẾNG ỒN, ĐỘ RUNG, ÁNH SÁNG, BỨC XẠ**
   - Điều 102. Quản lý và kiểm soát bụi, khí thải
   - Điều 103. Quản lý và kiểm soát tiếng ồn, độ rung, ánh sáng, bức xạ
 - **Chương X. XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG**
@@ -167,13 +167,13 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 105. Quy định chung về khắc phục ô nhiễm môi trường và phân loại khu vực ô nhiễm
   - Điều 106. Khắc phục ô nhiễm và phục hồi môi trường
   - Điều 107. Trách nhiệm trong khắc phục ô nhiễm và phục hồi môi trường
-- **Mục 3. PHÒNG NGỪA, ỨNG PHÓ, KHẮC PHỤC**
+- **Mục 3. PHÒNG NGỪA, ỨNG PHÓ, KHẮC PHỤC VÀ XỬ LÝ SỰ CỐ MÔI TRƯỜNG**
   - Điều 108. Phòng ngừa sự cố môi trường
   - Điều 109. Ứng phó sự cố môi trường
   - Điều 110. Xây dựng lực lượng ứng phó sự cố môi trường
   - Điều 111. Xác định thiệt hại do sự cố môi trường
   - Điều 112. Trách nhiệm khắc phục sự cố môi trường
-- **Chương XI. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG,**
+- **Chương XI. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG**
   - Điều 113. Hệ thống quy chuẩn kỹ thuật môi trường
   - Điều 114. Nguyên tắc xây dựng quy chuẩn kỹ thuật môi trường
   - Điều 115. Ký hiệu quy chuẩn kỹ thuật môi trường
@@ -191,7 +191,7 @@ fetched_at: 2026-12-13T05:58:22.341581808+00:00
   - Điều 125. Trách nhiệm quan trắc môi trường
   - Điều 126. Điều kiện hoạt động quan trắc môi trường
   - Điều 127. Quản lý số liệu quan trắc môi trường
-- **Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG,**
+- **Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG, THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG**
 - **Mục 1. THÔNG TIN MÔI TRƯỜNG**
   - Điều 128. Thông tin môi trường
   - Điều 129. Thu thập và quản lý thông tin môi trường
@@ -423,9 +423,7 @@ _13/VBHN-VPQH · Chương I_
 
 16. Lợi dụng chức vụ, quyền hạn, vượt quá quyền hạn hoặc thiếu trách nhiệm của người có thẩm quyền để làm trái quy định về quản lý môi trường.
 
-### Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG
-
-VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
+### Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
 
 #### Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG
 
@@ -775,9 +773,7 @@ _13/VBHN-VPQH · Chương II > Mục 4_
 
 3. Phối hợp với chủ đầu tư dự án, chủ cơ sở sản xuất, kinh doanh, dịch vụ và cơ quan, tổ chức, cá nhân có liên quan xử lý sự cố môi trường xảy ra trong quá trình thực hiện dự án, phương án sản xuất, kinh doanh, dịch vụ.
 
-### Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG
-
-TÀI NGUYÊN THIÊN NHIÊN
+### Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN
 
 ##### Điều 35. Bảo vệ môi trường trong điều tra, đánh giá, lập quy hoạch sử dụng tài nguyên thiên nhiên và đa dạng sinh học
 
@@ -1149,9 +1145,7 @@ _13/VBHN-VPQH · Chương VI > Mục 4_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG
-
-SẢN XUẤT, KINH DOANH, DỊCH VỤ
+### Chương VII. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ
 
 ##### Điều 65. Bảo vệ môi trường khu kinh tế
 
@@ -1769,9 +1763,7 @@ d) Cửa xả nước thải vào hệ thống tiêu thoát phải đặt ở v�
 
 4. Cơ sở sản xuất, kinh doanh, dịch vụ có quy mô xả thải lớn và có nguy cơ tác hại đến môi trường phải tổ chức quan trắc môi trường nước thải tự động và chuyển số liệu cho cơ quan quản lý nhà nước có thẩm quyền theo quy định của Bộ Tài nguyên và Môi trường.
 
-#### Mục 5. QUẢN LÝ VÀ KIỂM SOÁT BỤI, KHÍ THẢI,
-
-TIẾNG ỒN, ĐỘ RUNG, ÁNH SÁNG, BỨC XẠ
+#### Mục 5. QUẢN LÝ VÀ KIỂM SOÁT BỤI, KHÍ THẢI, TIẾNG ỒN, ĐỘ RUNG, ÁNH SÁNG, BỨC XẠ
 
 ##### Điều 102. Quản lý và kiểm soát bụi, khí thải
 
@@ -1889,9 +1881,7 @@ c) Điều tra, đánh giá và tổ chức thực hiện các hoạt động kh
 
 4. Trường hợp môi trường bị ô nhiễm do thiên tai gây ra hoặc chưa xác định được nguyên nhân thì bộ, ngành và Ủy ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm huy động nguồn lực để tổ chức khắc phục ô nhiễm, cải thiện môi trường.
 
-#### Mục 3. PHÒNG NGỪA, ỨNG PHÓ, KHẮC PHỤC
-
-VÀ XỬ LÝ SỰ CỐ MÔI TRƯỜNG
+#### Mục 3. PHÒNG NGỪA, ỨNG PHÓ, KHẮC PHỤC VÀ XỬ LÝ SỰ CỐ MÔI TRƯỜNG
 
 ##### Điều 108. Phòng ngừa sự cố môi trường
 
@@ -1993,9 +1983,7 @@ d) Bồi thường thiệt hại theo quy định của Luật này và quy đ�
 
 4. Trường hợp sự cố môi trường xảy ra trên địa bàn liên tỉnh thì việc khắc phục ô nhiễm và phục hồi môi trường thực hiện theo chỉ đạo của Thủ tướng Chính phủ.
 
-### Chương XI. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG,
-
-TIÊU CHUẨN MÔI TRƯỜNG
+### Chương XI. QUY CHUẨN KỸ THUẬT MÔI TRƯỜNG, TIÊU CHUẨN MÔI TRƯỜNG
 
 ##### Điều 113. Hệ thống quy chuẩn kỹ thuật môi trường
 
@@ -2213,9 +2201,7 @@ _13/VBHN-VPQH · Chương XII_
 
 3. Khu công nghiệp, khu chế xuất, khu công nghệ cao, cụm công nghiệp, cơ sở sản xuất, kinh doanh, dịch vụ quản lý số liệu quan trắc môi trường và công bố kết quả quan trắc môi trường theo quy định của pháp luật.
 
-### Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG,
-
-THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
+### Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG, THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
 
 #### Mục 1. THÔNG TIN MÔI TRƯỜNG
 

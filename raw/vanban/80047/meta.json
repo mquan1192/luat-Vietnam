@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80047",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80047&classid=1",
+  "fetched_at": "2026-12-13T09:00:43.960927515Z",
+  "page_sha256": "905277e6b9a73d87c14de0323ec4dccb893659a4b3055127e935ffbd71bb7b35",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "17/2003/QH11",
+    "Trích yếu": "Luật Thủy sản"
+  },
+  "files": [
+    {
+      "name": "82406_l17qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82406_l17qh.doc",
+      "path": "raw/vanban/80047/82406_l17qh.doc",
+      "sha256": "902c246b0d9de9d716b31a4b4e31bf553d02d944fdae86d4b6b56bbf7ab97bf3",
+      "bytes": 179712,
+      "content_type": "application/msword"
+    }
+  ]
+}

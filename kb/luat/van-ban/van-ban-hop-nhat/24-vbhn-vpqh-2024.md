@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:13.969353843+00:00
 - Đăng trên: [Công báo số 1171 + 1172 ngày 29/10/2024](https://congbao.chinhphu.vn/cong-bao/1171-1172-42950.htm)
 - Bản gốc `2024_1171 + 1172_24-VBHN-VPQH.doc`: lưu tại `raw/congbao/42951/2024_1171---1172_24-VBHN-VPQH.doc`, sha256 `af2a4329a1e8fd7b2a0d9cad10db21d5f4c6d128c47445aeaf4ec89687db4ca0`
 - Bản gốc `2024_1171 + 1172_24-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:51:13.969353843+00:00
   - Điều 13. Biện pháp cảnh vệ đối với khu vực trọng yếu
   - Điều 14. Biện pháp cảnh vệ đối với sự kiện đặc biệt quan trọng
   - Điều 15. Quyền và trách nhiệm của người là đối tượng cảnh vệ
-- **Chương III. LỰC LƯỢNG CẢNH VỆ; NHIỆM VỤ, QUYỀN HẠN,**
+- **Chương III. LỰC LƯỢNG CẢNH VỆ; NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA LỰC LƯỢNG CẢNH VỆ VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÁN BỘ, CHIẾN SĨ CẢNH VỆ**
   - Điều 16. Lực lượng Cảnh vệ
   - Điều 17. Điều kiện, tiêu chuẩn tuyển chọn người vào lực lượng Cảnh vệ
   - Điều 18. Nhiệm vụ của lực lượng Cảnh vệ
@@ -62,7 +62,7 @@ fetched_at: 2026-12-13T05:51:13.969353843+00:00
   - Điều 21. Quy định nổ súng khi thi hành nhiệm vụ
   - Điều 22. Huy động người, phương tiện để thực hiện công tác cảnh vệ
   - Điều 23. Chế độ, chính sách đối với cán bộ, chiến sĩ cảnh vệ
-- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI CÔNG TÁC CẢNH VỆ**
   - Điều 24. Trách nhiệm của Chính phủ
   - Điều 25. Trách nhiệm của Bộ Công an
   - Điều 26. Trách nhiệm của Bộ Quốc phòng
@@ -457,11 +457,7 @@ Người là đối tượng cảnh vệ quy định tại khoản 1 và khoản
 
 2. Có trách nhiệm thực hiện yêu cầu về biện pháp, chế độ cảnh vệ theo quy định của Luật này.
 
-### Chương III. LỰC LƯỢNG CẢNH VỆ; NHIỆM VỤ, QUYỀN HẠN,
-
-TRÁCH NHIỆM CỦA LỰC LƯỢNG CẢNH VỆ VÀ CHẾ ĐỘ,
-
-CHÍNH SÁCH ĐỐI VỚI CÁN BỘ, CHIẾN SĨ CẢNH VỆ
+### Chương III. LỰC LƯỢNG CẢNH VỆ; NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA LỰC LƯỢNG CẢNH VỆ VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÁN BỘ, CHIẾN SĨ CẢNH VỆ
 
 ##### Điều 16. Lực lượng Cảnh vệ
 
@@ -617,9 +613,7 @@ _24/VBHN-VPQH · Chương III_
 
 Cán bộ, chiến sĩ cảnh vệ được hưởng chế độ, chính sách theo quy định của pháp luật và được hưởng phụ cấp đặc thù, trợ cấp, hỗ trợ theo quy định của Chính phủ.
 
-### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-ĐỐI VỚI CÔNG TÁC CẢNH VỆ
+### Chương IV. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI CÔNG TÁC CẢNH VỆ
 
 ##### Điều 24. Trách nhiệm của Chính phủ
 

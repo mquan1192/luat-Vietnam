@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:00.596487079+00:00
 - Đăng trên: [Công báo số 1103 + 1104 ngày 31/08/2025](https://congbao.chinhphu.vn/cong-bao/1103-1104-45862.htm)
 - Bản gốc `2025_1103 + 1104_72-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1103 + 1104_72-VBHN-VPQH.doc`: lưu tại `raw/congbao/45863/2025_1103---1104_72-VBHN-VPQH.doc`, sha256 `d1fbf387ef1dfe2a1609cf8d911df90e999bb40fc9e1d38b8b6ffcc331fd4548`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:47:00.596487079+00:00
   - Điều 6. Phát triển khoa học, công nghệ trong quản lý, bảo vệ, điều hòa, phân phối, phục hồi, phát triển, khai thác, sử dụng tài nguyên nước, phòng, chống và khắc phục tác hại do nước gây ra
   - Điều 7. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia
   - Điều 8. Các hành vi bị nghiêm cấm
-- **Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ**
+- **Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ TÀI NGUYÊN NƯỚC**
 - **Mục 1. ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC**
   - Điều 9. Hoạt động điều tra cơ bản tài nguyên nước
   - Điều 10. Tổ chức thực hiện điều tra cơ bản tài nguyên nước
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:47:00.596487079+00:00
   - Điều 32. Phòng, chống suy thoái, cạn kiệt, ô nhiễm nguồn nước
   - Điều 33. Phòng, chống ô nhiễm nước biển
   - Điều 34. Phục hồi nguồn nước bị suy thoái, cạn kiệt, ô nhiễm và ứng phó, khắc phục sự cố ô nhiễm nguồn nước
-- **Chương IV. ĐIỀU HÒA, PHÂN PHỐI VÀ KHAI THÁC, SỬ DỤNG**
+- **Chương IV. ĐIỀU HÒA, PHÂN PHỐI VÀ KHAI THÁC, SỬ DỤNG TÀI NGUYÊN NƯỚC**
 - **Mục 1. ĐIỀU HÒA, PHÂN PHỐI TÀI NGUYÊN NƯỚC**
   - Điều 35. Điều hòa, phân phối tài nguyên nước
   - Điều 36. Điều hòa, phân phối tài nguyên nước khi xảy ra hạn hán, thiếu nước
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:47:00.596487079+00:00
   - Điều 64. Phòng, chống xâm nhập mặn
   - Điều 65. Phòng, chống sụt, lún đất
   - Điều 66. Phòng, chống sạt lở lòng, bờ, bãi sông, hồ
-- **Chương VI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC CHO**
+- **Chương VI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC CHO TÀI NGUYÊN NƯỚC**
   - Điều 67. Nguồn thu ngân sách nhà nước từ hoạt động tài nguyên nước
   - Điều 68. Thuế, phí về tài nguyên nước
   - Điều 69. Tiền cấp quyền khai thác tài nguyên nước
@@ -378,9 +378,7 @@ _72/VBHN-VPQH · Chương I_
 
 10. Xây dựng đập, hồ chứa, công trình điều tiết, tích trữ nước, phát triển nguồn nước trái quy hoạch về tài nguyên nước, quy hoạch tỉnh và các quy hoạch khác có liên quan.
 
-### Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ
-
-TÀI NGUYÊN NƯỚC
+### Chương II. ĐIỀU TRA CƠ BẢN, CHIẾN LƯỢC, QUY HOẠCH VỀ TÀI NGUYÊN NƯỚC
 
 #### Mục 1. ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC
 
@@ -1000,9 +998,7 @@ a) Ủy ban nhân dân cấp tỉnh nơi có nguồn nước liên quốc gia ph
 
 b) Bộ Tài nguyên và Môi trường chủ trì, phối hợp với Bộ Ngoại giao, các Bộ, tổ chức lưu vực sông, cơ quan có liên quan phối hợp với cơ quan có thẩm quyền tại quốc gia xảy ra sự cố ô nhiễm nguồn nước liên quốc gia để tiến hành ngay các biện pháp ngăn chặn và khắc phục hậu quả phù hợp với pháp luật quốc tế và các thỏa thuận quốc tế, điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-### Chương IV. ĐIỀU HÒA, PHÂN PHỐI VÀ KHAI THÁC, SỬ DỤNG
-
-TÀI NGUYÊN NƯỚC
+### Chương IV. ĐIỀU HÒA, PHÂN PHỐI VÀ KHAI THÁC, SỬ DỤNG TÀI NGUYÊN NƯỚC
 
 #### Mục 1. ĐIỀU HÒA, PHÂN PHỐI TÀI NGUYÊN NƯỚC
 
@@ -1668,9 +1664,7 @@ Việc đánh giá tác động và thẩm định phương án thực hiện đ
 
 6. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này.
 
-### Chương VI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC CHO
-
-TÀI NGUYÊN NƯỚC
+### Chương VI. CÔNG CỤ KINH TẾ, CHÍNH SÁCH VÀ NGUỒN LỰC CHO TÀI NGUYÊN NƯỚC
 
 ##### Điều 67. Nguồn thu ngân sách nhà nước từ hoạt động tài nguyên nước
 

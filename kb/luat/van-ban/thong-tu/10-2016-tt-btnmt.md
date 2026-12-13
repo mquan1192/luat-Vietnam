@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:36:01.597363492+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-btnmt-20003.htm> (tải lúc 13/12/2026 12:36 (giờ VN))
 - Đăng trên: [Công báo số 467 + 468 ngày 11/07/2016](https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm)
 - Bản gốc `10_2016_TT-BTNMT(14480).pdf`: lưu tại `raw/congbao/20003/10_2016_TT-BTNMT-14480-.pdf`, sha256 `b21a732047ce1118447d87efc71b85117f29ca98a467a2072e6350091d7b7c77`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

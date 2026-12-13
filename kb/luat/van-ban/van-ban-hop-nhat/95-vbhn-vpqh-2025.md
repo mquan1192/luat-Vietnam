@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:46:01.121013266+00:00
 - Bản gốc `2025_1253 + 1254_95-VBHN-VPQH.doc`: lưu tại `raw/congbao/46000/2025_1253---1254_95-VBHN-VPQH.doc`, sha256 `bde4f9042908afa2f733c2867f93e9452a7e6eeebcc68b745be98d2dca3b06fc`
 - Bản gốc `2025_1255 + 1256_95-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1255 + 1256_95-VBHN-VPQH.doc`: lưu tại `raw/congbao/46000/2025_1255---1256_95-VBHN-VPQH.doc`, sha256 `e52f4b80055a893967c540f6531dacd41efe45e941372f722ceca894791f8e26`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:46:01.121013266+00:00
   - Điều 13. Nguyên tắc tổ chức và hoạt động của Hải quan
   - Điều 14. Hệ thống tổ chức Hải quan
   - Điều 15. Công chức hải quan
-- **Chương III. THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA,**
+- **Chương III. THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA, GIÁM SÁT HẢI QUAN**
 - **Mục 1. QUY ĐỊNH CHUNG**
   - Điều 16. Nguyên tắc tiến hành thủ tục hải quan, kiểm tra, giám sát hải quan
   - Điều 17. Quản lý rủi ro trong hoạt động nghiệp vụ hải quan
@@ -85,7 +85,7 @@ fetched_at: 2026-12-13T05:46:01.121013266+00:00
   - Điều 43. Chế độ ưu tiên đối với doanh nghiệp
   - Điều 44. Trách nhiệm của cơ quan hải quan trong việc thực hiện chế độ ưu tiên
   - Điều 45. Trách nhiệm của doanh nghiệp được áp dụng chế độ ưu tiên
-- **Mục 3. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI**
+- **Mục 3. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ**
   - Điều 46. Kiểm tra, giám sát hải quan đối với hàng hóa kinh doanh tạm nhập, tái xuất
   - Điều 47. Kiểm tra, giám sát hải quan đối với hàng hóa bán tại cửa hàng miễn thuế
   - Điều 47a. Kiểm tra, giám sát hải quan đối với hàng hóa xuất khẩu, nhập khẩu tại chỗ
@@ -103,14 +103,14 @@ fetched_at: 2026-12-13T05:46:01.121013266+00:00
 - **Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU ĐỂ GIA CÔNG, SẢN XUẤT HÀNG HÓA XUẤT KHẨU**
   - Điều 59. Trách nhiệm của cơ quan hải quan trong kiểm tra, giám sát hải quan đối với hàng hóa nhập khẩu để gia công, sản xuất hàng hóa xuất khẩu
   - Điều 60. Trách nhiệm của tổ chức, cá nhân gia công, sản xuất hàng hóa xuất khẩu
-- **Mục 5. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI**
+- **Mục 5. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ, ĐỊA ĐIỂM THU GOM HÀNG LẺ**
   - Điều 61. Hàng hóa gửi tại kho ngoại quan, kho bảo thuế, địa điểm thu gom hàng lẻ
   - Điều 62. Điều kiện thành lập kho ngoại quan, kho bảo thuế, địa điểm thu gom hàng lẻ
   - Điều 63. Quyền và nghĩa vụ của doanh nghiệp kinh doanh kho ngoại quan, doanh nghiệp kinh doanh địa điểm thu gom hàng lẻ, doanh nghiệp kinh doanh dịch vụ thu gom hàng lẻ, chủ hàng hóa, chủ kho bảo thuế
 - **Mục 6. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA VẬN CHUYỂN CHỊU SỰ GIÁM SÁT HẢI QUAN**
   - Điều 64. Thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan
   - Điều 65. Tuyến đường, thời gian vận chuyển
-- **Mục 7. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN**
+- **Mục 7. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI**
   - Điều 66. Thông báo thông tin phương tiện vận tải
   - Điều 67. Địa điểm làm thủ tục hải quan đối với phương tiện vận tải
   - Điều 68. Tuyến đường, thời gian chịu sự giám sát hải quan đối với phương tiện vận tải
@@ -118,7 +118,7 @@ fetched_at: 2026-12-13T05:46:01.121013266+00:00
   - Điều 70. Chuyển tải, sang toa, cắt toa, xếp dỡ hàng hóa, hành lý trên phương tiện vận tải
   - Điều 71. Vận chuyển quốc tế kết hợp vận chuyển nội địa, vận chuyển nội địa kết hợp vận chuyển hàng hóa xuất khẩu, nhập khẩu
   - Điều 72. Trách nhiệm của người đứng đầu tại sân bay, cảng biển, ga đường sắt liên vận quốc tế
-- **Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC**
+- **Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU CÓ LIÊN QUAN ĐẾN QUYỀN SỞ HỮU TRÍ TUỆ**
   - Điều 73. Nguyên tắc kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
   - Điều 74. Thủ tục đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
   - Điều 75. Tiếp nhận, xử lý đơn đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
@@ -377,9 +377,7 @@ _95/VBHN-VPQH · Chương II_
 
 2. Chế độ phục vụ, chức danh, tiêu chuẩn, lương, phụ cấp thâm niên, chế độ đãi ngộ khác đối với công chức hải quan, hải quan hiệu, cờ hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan theo quy định của Chính phủ.
 
-### Chương III. THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA,
-
-GIÁM SÁT HẢI QUAN
+### Chương III. THỦ TỤC HẢI QUAN, CHẾ ĐỘ KIỂM TRA, GIÁM SÁT HẢI QUAN
 
 #### Mục 1. QUY ĐỊNH CHUNG
 
@@ -927,9 +925,7 @@ _95/VBHN-VPQH · Chương III > Mục 2_
 
 3. Thông báo cho cơ quan hải quan quyết định xử lý vi phạm pháp luật về thuế, kế toán của cơ quan có thẩm quyền đối với doanh nghiệp.
 
-#### Mục 3. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI
-
-HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ
+#### Mục 3. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA, TÀI SẢN DI CHUYỂN, HÀNH LÝ
 
 ##### Điều 46. Kiểm tra, giám sát hải quan đối với hàng hóa kinh doanh tạm nhập, tái xuất
 
@@ -1155,11 +1151,7 @@ _95/VBHN-VPQH · Chương III > Mục 4_
 
 5. Thực hiện báo cáo quyết toán việc quản lý, sử dụng nguyên liệu, vật tư nhập khẩu, hàng hóa xuất khẩu theo quy định của pháp luật về hải quan.
 
-#### Mục 5. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI
-
-HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ,
-
-ĐỊA ĐIỂM THU GOM HÀNG LẺ
+#### Mục 5. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ, ĐỊA ĐIỂM THU GOM HÀNG LẺ
 
 ##### Điều 61. Hàng hóa gửi tại kho ngoại quan, kho bảo thuế, địa điểm thu gom hàng lẻ
 
@@ -1249,9 +1241,7 @@ _95/VBHN-VPQH · Chương III > Mục 6_
 
 3. Tuyến đường vận chuyển hàng hóa chuyển cửa khẩu do người khai hải quan đăng ký và được cơ quan hải quan nơi tiếp nhận và xử lý hồ sơ chấp nhận.
 
-#### Mục 7. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN
-
-ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI
+#### Mục 7. THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI PHƯƠNG TIỆN VẬN TẢI
 
 ##### Điều 66. Thông báo thông tin phương tiện vận tải
 
@@ -1325,11 +1315,7 @@ _95/VBHN-VPQH · Chương III > Mục 7_
 
 Người đứng đầu cơ quan, tổ chức có thẩm quyền tại sân bay, cảng biển, ga đường sắt liên vận quốc tế có trách nhiệm thông báo với cơ quan hải quan thông tin liên quan đến thời gian đến và đi, địa điểm đỗ của tàu biển, tàu bay, tàu hỏa liên vận quốc tế; thời gian xếp dỡ hàng hóa lên, xuống tàu biển, tàu bay, tàu hỏa liên vận quốc tế.
 
-#### Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC
-
-HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU
-
-CÓ LIÊN QUAN ĐẾN QUYỀN SỞ HỮU TRÍ TUỆ
+#### Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU CÓ LIÊN QUAN ĐẾN QUYỀN SỞ HỮU TRÍ TUỆ
 
 ##### Điều 73. Nguyên tắc kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
 

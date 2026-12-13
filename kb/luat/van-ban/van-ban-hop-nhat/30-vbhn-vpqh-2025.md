@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:49:33.023445924+00:00
 - Đăng trên: [Công báo số 501 + 502 ngày 16/03/2025](https://congbao.chinhphu.vn/cong-bao/501-502-44415.htm)
 - Bản gốc `2025_501 + 502_30-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_501 + 502_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/44416/2025_501---502_30-VBHN-VPQH.doc`, sha256 `ba2f1498dc8b2c5ad8df9778322ce9442dbfd54e32644c20ede40581a8b63a0a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:49:33.023445924+00:00
   - Điều 46. Bán chỉ định, bán trực tiếp rộng rãi cho mọi đối tượng
   - Điều 47. Thanh lý hàng dự trữ quốc gia
   - Điều 48. Thẩm quyền quyết định phương thức mua, bán hàng dự trữ quốc gia
-- **Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ**
+- **Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA**
   - Điều 49. Giá mua, giá bán hàng dự trữ quốc gia
   - Điều 50. Định mức chi phí nhập, chi phí xuất, chi phí bảo quản hàng dự trữ quốc gia
 - **Mục 4. BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA**
@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:49:33.023445924+00:00
   - Điều 55. Nguyên tắc sử dụng hàng dự trữ quốc gia
   - Điều 56. Trách nhiệm xuất cấp, tiếp nhận hàng dự trữ quốc gia
   - Điều 57. Quản lý, sử dụng hàng dự trữ quốc gia
-- **Chương V. KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ**
+- **Chương V. KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ ỨNG DỤNG CÔNG NGHỆ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA**
   - Điều 58. Quy hoạch tổng thể hệ thống kho dự trữ quốc gia
   - Điều 59. Quy hoạch chi tiết mạng lưới kho dự trữ quốc gia
   - Điều 60. Quy hoạch quỹ đất sử dụng xây dựng kho dự trữ quốc gia
@@ -841,9 +841,7 @@ _30/VBHN-VPQH · Chương IV > Mục 2_
 
 Thủ trưởng bộ, ngành quản lý hàng dự trữ quốc gia căn cứ vào quy định của Luật này, quyết định phương thức mua, bán hàng dự trữ quốc gia và chịu trách nhiệm về quyết định của mình.
 
-#### Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ
-
-BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
+#### Mục 3. GIÁ MUA, GIÁ BÁN, CHI PHÍ NHẬP, CHI PHÍ XUẤT VÀ CHI PHÍ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
 
 ##### Điều 49. Giá mua, giá bán hàng dự trữ quốc gia
 
@@ -949,9 +947,7 @@ Bộ, ngành, Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức sau khi nh
 
 2. Lập hồ sơ theo dõi, hạch toán, báo cáo tình hình quản lý và sử dụng đối với hàng dự trữ quốc gia được cấp theo quy định của pháp luật về kế toán, thống kê. Đối với hàng dự trữ quốc gia được sử dụng nhiều lần phải mở sổ theo dõi chi tiết theo quy định của pháp luật.
 
-### Chương V. KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ
-
-ỨNG DỤNG CÔNG NGHỆ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
+### Chương V. KHO DỰ TRỮ QUỐC GIA, NGHIÊN CỨU KHOA HỌC VÀ ỨNG DỤNG CÔNG NGHỆ BẢO QUẢN HÀNG DỰ TRỮ QUỐC GIA
 
 ##### Điều 58. Quy hoạch tổng thể hệ thống kho dự trữ quốc gia
 

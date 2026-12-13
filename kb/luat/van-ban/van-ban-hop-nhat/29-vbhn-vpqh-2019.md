@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
 - Đăng trên: [Công báo số 343 + 344 ngày 04/04/2020](https://congbao.chinhphu.vn/cong-bao/343-344-31022.htm)
 - Bản gốc `2020_343 + 344_29-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_343 + 344_29-VBHN-VPQH.doc`: lưu tại `raw/congbao/31026/2020_343---344_29-VBHN-VPQH.doc`, sha256 `8906ac8ab2c44a044e1e628285d89d6f7353fc4c335b09cad511855001990d14`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,8 +42,8 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
   - Điều 6. Chuẩn mực kiểm toán nhà nước
   - Điều 7. Giá trị pháp lý của báo cáo kiểm toán
   - Điều 8. Các hành vi bị nghiêm cấm
-- **Chương II. CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC**
-- **Mục 1. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN**
+- **Chương II. CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC CỦA KIỂM TOÁN NHÀ NƯỚC**
+- **Mục 1. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA KIỂM TOÁN NHÀ NƯỚC**
   - Điều 9. Chức năng của Kiểm toán nhà nước
   - Điều 10. Nhiệm vụ của Kiểm toán nhà nước
   - Điều 11. Quyền hạn của Kiểm toán nhà nước
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
 - **Mục 3. HỘI ĐỒNG KIỂM TOÁN NHÀ NƯỚC**
   - Điều 18. Thành lập và giải thể Hội đồng Kiểm toán nhà nước
   - Điều 19. Nguyên tắc làm việc của Hội đồng Kiểm toán nhà nước
-- **Chương III. KIỂM TOÁN VIÊN NHÀ NƯỚC**
+- **Chương III. KIỂM TOÁN VIÊN NHÀ NƯỚC VÀ CỘNG TÁC VIÊN KIỂM TOÁN NHÀ NƯỚC**
   - Điều 20. Các ngạch Kiểm toán viên nhà nước
   - Điều 21. Tiêu chuẩn chung của Kiểm toán viên nhà nước
   - Điều 22. Trách nhiệm của Kiểm toán viên nhà nước
@@ -94,7 +94,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
   - Điều 48. Lập và gửi báo cáo kiểm toán quyết toán ngân sách nhà nước và báo cáo tổng hợp kết quả kiểm toán năm của Kiểm toán nhà nước
   - Điều 49. Kiểm tra việc thực hiện kết luận và kiến nghị kiểm toán
   - Điều 49a. Kiểm soát chất lượng kiểm toán
-- **Mục 5. CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN**
+- **Mục 5. CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN KẾT LUẬN, KIẾN NGHỊ KIỂM TOÁN**
   - Điều 50. Công khai báo cáo kiểm toán
   - Điều 51. Công khai báo cáo tổng hợp kết quả kiểm toán năm và báo cáo kết quả thực hiện kết luận, kiến nghị kiểm toán
 - **Mục 6. HỒ SƠ KIỂM TOÁN**
@@ -111,7 +111,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
   - Điều 60. Biên chế của Kiểm toán nhà nước
   - Điều 61. Đầu tư hiện đại hóa hoạt động của Kiểm toán nhà nước
   - Điều 62. Chế độ đối với cán bộ, công chức của Kiểm toán nhà nước
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC**
   - Điều 63. Quốc hội với Kiểm toán nhà nước
   - Điều 64. Chính phủ với Kiểm toán nhà nước
   - Điều 64a. Cơ quan thanh tra và Kiểm toán nhà nước
@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
   - Điều 66. Trách nhiệm của Hội đồng nhân dân
   - Điều 67. Trách nhiệm của Ủy ban nhân dân
   - Điều 68. Trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan đến hoạt động kiểm toán nhà nước
-- **Chương VIII. KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM**
+- **Chương VIII. KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM TRONG HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC**
   - Điều 69. Khiếu nại và giải quyết khiếu nại trong hoạt động kiểm toán nhà nước
   - Điều 69a. Khởi kiện quyết định giải quyết khiếu nại trong hoạt động kiểm toán nhà nước
   - Điều 70. Tố cáo và giải quyết tố cáo về hoạt động kiểm toán nhà nước
@@ -269,13 +269,9 @@ d) Mua chuộc, đưa hối lộ cho Kiểm toán viên nhà nước và cộng 
 
 3. Nghiêm cấm mọi cơ quan, tổ chức, cá nhân can thiệp trái pháp luật vào hoạt động kiểm toán, kết quả kiểm toán của Kiểm toán nhà nước và Kiểm toán viên nhà nước, cộng tác viên Kiểm toán nhà nước.
 
-### Chương II. CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC
+### Chương II. CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC CỦA KIỂM TOÁN NHÀ NƯỚC
 
-CỦA KIỂM TOÁN NHÀ NƯỚC
-
-#### Mục 1. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN
-
-CỦA KIỂM TOÁN NHÀ NƯỚC
+#### Mục 1. CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 9. Chức năng của Kiểm toán nhà nước
 
@@ -469,9 +465,7 @@ _29/VBHN-VPQH · Chương II > Mục 3_
 
 3. Biên bản và các tài liệu của Hội đồng Kiểm toán nhà nước được bảo quản, lưu giữ trong hồ sơ kiểm toán của Kiểm toán nhà nước.
 
-### Chương III. KIỂM TOÁN VIÊN NHÀ NƯỚC
-
-VÀ CỘNG TÁC VIÊN KIỂM TOÁN NHÀ NƯỚC
+### Chương III. KIỂM TOÁN VIÊN NHÀ NƯỚC VÀ CỘNG TÁC VIÊN KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 20. Các ngạch Kiểm toán viên nhà nước
 
@@ -945,9 +939,7 @@ _29/VBHN-VPQH · Chương IV > Mục 4_
 
 3. Tổng Kiểm toán nhà nước quy định cụ thể về tổ chức thực hiện kiểm soát chất lượng kiểm toán.
 
-#### Mục 5. CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN
-
-KẾT LUẬN, KIẾN NGHỊ KIỂM TOÁN
+#### Mục 5. CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN KẾT LUẬN, KIẾN NGHỊ KIỂM TOÁN
 
 ##### Điều 50. Công khai báo cáo kiểm toán
 
@@ -1115,9 +1107,7 @@ _29/VBHN-VPQH · Chương VI_
 
 Chế độ tiền lương, phụ cấp, trang phục và chế độ ưu tiên đối với cán bộ, công chức của Kiểm toán nhà nước do Ủy ban Thường vụ Quốc hội quy định.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI
-
-HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 63. Quốc hội với Kiểm toán nhà nước
 
@@ -1173,9 +1163,7 @@ _29/VBHN-VPQH · Chương VII_
 
 3. Bộ Tài chính, Bộ Kế hoạch và Đầu tư, cơ quan khác của Chính phủ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm cung cấp đầy đủ, kịp thời các thông tin, tài liệu để phục vụ cho Kiểm toán nhà nước thực hiện nhiệm vụ quy định tại khoản 4 Điều 10 của Luật này.
 
-### Chương VIII. KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM
-
-TRONG HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC
+### Chương VIII. KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM TRONG HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 69. Khiếu nại và giải quyết khiếu nại trong hoạt động kiểm toán nhà nước
 

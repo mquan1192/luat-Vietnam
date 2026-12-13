@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:52.799624526+00:00
 - Đăng trên: [Công báo số 1301 + 1302 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1301-1302-46063.htm)
 - Bản gốc `2025_1301 + 1302_116-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1301 + 1302_116-VBHN-VPQH.doc`: lưu tại `raw/congbao/46065/2025_1301---1302_116-VBHN-VPQH.doc`, sha256 `d4fd22354cc0c8230e115ad3ff87af7207970d5588ac02fa17849f555b6b4680`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -48,8 +48,8 @@ fetched_at: 2026-12-13T05:44:52.799624526+00:00
   - Điều 12. Trách nhiệm của cơ quan quản lý nhà nước về quy hoạch đô thị và nông thôn
   - Điều 13. Hợp tác quốc tế trong hoạt động quy hoạch đô thị và nông thôn
   - Điều 14. Các hành vi bị nghiêm cấm trong hoạt động quy hoạch đô thị và nông thôn
-- **Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
-- **Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM**
+- **Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
+- **Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 15. Căn cứ lập quy hoạch đô thị và nông thôn
   - Điều 16. Trình tự lập, thẩm định, phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 17. Trách nhiệm tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
@@ -72,13 +72,13 @@ fetched_at: 2026-12-13T05:44:52.799624526+00:00
   - Điều 31. Quy hoạch chung khu kinh tế, khu du lịch quốc gia
   - Điều 32. Quy hoạch phân khu khu chức năng
   - Điều 33. Quy hoạch chi tiết khu chức năng
-- **Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM**
+- **Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT ĐỐI VỚI THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG**
   - Điều 34. Quy hoạch không gian ngầm đối với thành phố trực thuộc Trung ương
   - Điều 35. Quy hoạch chuyên ngành hạ tầng kỹ thuật đối với thành phố trực thuộc Trung ương
-- **Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,**
+- **Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 36. Lấy ý kiến về nhiệm vụ quy hoạch đô thị và nông thôn
   - Điều 37. Lấy ý kiến về quy hoạch đô thị và nông thôn
-- **Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,**
+- **Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 38. Cơ quan thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 39. Hội đồng thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 40. Thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
@@ -431,13 +431,9 @@ _116/VBHN-VPQH · Chương I_
 
 4. Tiếp nhận, quản lý, sử dụng nguồn kinh phí hỗ trợ hoạt động quy hoạch đô thị và nông thôn không đúng quy định tại Luật này.
 
-### Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
+### Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
-
-#### Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM
-
-TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 15. Căn cứ lập quy hoạch đô thị và nông thôn
 
@@ -891,11 +887,7 @@ d) Bố trí công trình công cộng ngầm, công trình giao thông ngầm (
 
 4. Trường hợp dự án đầu tư xây dựng đã được cơ quan có thẩm quyền chấm dứt theo quy định của pháp luật có liên quan thì quy hoạch chi tiết của dự án đầu tư xây dựng hết hiệu lực.
 
-#### Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM
-
-VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT
-
-ĐỐI VỚI THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG
+#### Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT ĐỐI VỚI THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG
 
 ##### Điều 34. Quy hoạch không gian ngầm đối với thành phố trực thuộc Trung ương
 
@@ -943,9 +935,7 @@ d) Xác định vị trí, quy mô công suất, hướng tuyến, phạm vi ph�
 
 4. Thời hạn của quy hoạch chuyên ngành hạ tầng kỹ thuật được xác định trên cơ sở quy hoạch chung thành phố trực thuộc Trung ương.
 
-#### Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,
-
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 36. Lấy ý kiến về nhiệm vụ quy hoạch đô thị và nông thôn
 
@@ -1001,9 +991,7 @@ c) Trình tự, thủ tục lấy ý kiến cộng đồng dân cư được th�
 
 8. Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn tổng hợp, tiếp thu, giải trình và hoàn thiện hồ sơ quy hoạch trước khi trình thẩm định, trình phê duyệt. Nội dung báo cáo tiếp thu, giải trình phải được công bố công khai, minh bạch.
 
-#### Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,
-
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 38. Cơ quan thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
 

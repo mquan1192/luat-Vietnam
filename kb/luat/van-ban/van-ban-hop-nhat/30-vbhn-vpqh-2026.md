@@ -38,34 +38,34 @@ fetched_at: 2026-12-13T05:41:36.220541700+00:00
   - Điều 4. Trách nhiệm tiếp công dân
   - Điều 5. Quản lý công tác tiếp công dân
   - Điều 6. Các hành vi bị nghiêm cấm
-- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐẾN KHIẾU NẠI,**
+- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐẾN KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH; TRÁCH NHIỆM CỦA NGƯỜI TIẾP CÔNG DÂN**
   - Điều 7. Quyền và nghĩa vụ của người đến khiếu nại, tố cáo, kiến nghị, phản ánh
   - Điều 8. Trách nhiệm của người tiếp công dân
   - Điều 9. Những trường hợp được từ chối tiếp công dân
-- **Chương III. TIẾP CÔNG DÂN TẠI TRỤ SỞ TIẾP CÔNG DÂN Ở TRUNG ƯƠNG,**
+- **Chương III. TIẾP CÔNG DÂN TẠI TRỤ SỞ TIẾP CÔNG DÂN Ở TRUNG ƯƠNG, TRỤ SỞ TIẾP CÔNG DÂN CẤP TỈNH; VIỆC TIẾP CÔNG DÂN Ở CẤP XÃ**
   - Điều 10. Trụ sở tiếp công dân
   - Điều 11. Tiếp công dân tại Trụ sở tiếp công dân ở trung ương
   - Điều 12. Tiếp công dân tại Trụ sở tiếp công dân cấp tỉnh
   - Điều 13. (được bãi bỏ)
   - Điều 14. Nhiệm vụ, quyền hạn của Trưởng Ban tiếp công dân
   - Điều 15. Việc tiếp công dân ở xã, phường, đặc khu
-- **Chương IV. TIẾP CÔNG DÂN TẠI CƠ QUAN HÀNH CHÍNH NHÀ NƯỚC;**
+- **Chương IV. TIẾP CÔNG DÂN TẠI CƠ QUAN HÀNH CHÍNH NHÀ NƯỚC; TẠI TÒA ÁN NHÂN DÂN, VIỆN KIỂM SÁT NHÂN DÂN, KIỂM TOÁN NHÀ NƯỚC**
   - Điều 16. Việc tổ chức tiếp công dân tại cơ quan hành chính nhà nước
   - Điều 17. Việc tổ chức tiếp công dân tại Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán nhà nước
   - Điều 18. Trách nhiệm của người đứng đầu cơ quan trong việc tiếp công dân
   - Điều 19. Địa điểm tiếp công dân
-- **Chương V. TIẾP CÔNG DÂN CỦA CÁC CƠ QUAN CỦA QUỐC HỘI,**
+- **Chương V. TIẾP CÔNG DÂN CỦA CÁC CƠ QUAN CỦA QUỐC HỘI, ĐẠI BIỂU QUỐC HỘI, CỦA HỘI ĐỒNG NHÂN DÂN VÀ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN CÁC CẤP**
   - Điều 20. Tiếp công dân của các cơ quan của Quốc hội
   - Điều 21. Tiếp công dân của đại biểu Quốc hội
   - Điều 22. Tiếp công dân của Hội đồng nhân dân, đại biểu Hội đồng nhân dân các cấp
   - Điều 23. Quy định chi tiết việc tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân, đại biểu Hội đồng nhân dân các cấp
-- **Chương VI. HOẠT ĐỘNG TIẾP CÔNG DÂN CỦA**
+- **Chương VI. HOẠT ĐỘNG TIẾP CÔNG DÂN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, CÁ NHÂN**
   - Điều 24. Công bố thông tin về việc tiếp công dân của cơ quan, tổ chức, đơn vị, cá nhân
   - Điều 25. Tiếp nhận và xử lý bước đầu khiếu nại, tố cáo, kiến nghị, phản ánh
   - Điều 26. Phân loại, chuyển nội dung khiếu nại, tố cáo, kiến nghị, phản ánh đến cơ quan, người có thẩm quyền thụ lý, giải quyết
   - Điều 27. Trách nhiệm thông báo cho Ban tiếp công dân, người tiếp công dân về việc giải quyết khiếu nại, tố cáo, kiến nghị, phản ánh được chuyển đến
   - Điều 28. Thông báo kết quả xử lý khiếu nại, tố cáo, kiến nghị, phản ánh
-- **Chương VII. TRÁCH NHIỆM TIẾP VÀ XỬ LÝ TRƯỜNG HỢP**
+- **Chương VII. TRÁCH NHIỆM TIẾP VÀ XỬ LÝ TRƯỜNG HỢP NHIỀU NGƯỜI CÙNG KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH VỀ MỘT NỘI DUNG**
   - Điều 29. Cử người đại diện khiếu nại, tố cáo, kiến nghị, phản ánh về một nội dung
   - Điều 30. Tiếp và xử lý trường hợp nhiều người cùng khiếu nại, tố cáo, kiến nghị, phản ánh về một nội dung tại nơi tiếp công dân
   - Điều 31. Trách nhiệm phối hợp của người đứng đầu cơ quan, tổ chức, đơn vị trong việc tiếp và xử lý trường hợp nhiều người cùng khiếu nại, tố cáo, kiến nghị, phản ánh
@@ -205,11 +205,7 @@ _30/VBHN-VPQH · Chương I_
 
 8. Vi phạm các quy định khác trong nội quy, quy chế tiếp công dân.
 
-### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐẾN KHIẾU NẠI,
-
-TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH;
-
-TRÁCH NHIỆM CỦA NGƯỜI TIẾP CÔNG DÂN
+### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI ĐẾN KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH; TRÁCH NHIỆM CỦA NGƯỜI TIẾP CÔNG DÂN
 
 ##### Điều 7. Quyền và nghĩa vụ của người đến khiếu nại, tố cáo, kiến nghị, phản ánh
 
@@ -275,11 +271,7 @@ Người tiếp công dân được từ chối tiếp người đến nơi ti�
 
 Chính phủ quy định chi tiết khoản này.
 
-### Chương III. TIẾP CÔNG DÂN TẠI TRỤ SỞ TIẾP CÔNG DÂN Ở TRUNG ƯƠNG,
-
-TRỤ SỞ TIẾP CÔNG DÂN CẤP TỈNH;
-
-VIỆC TIẾP CÔNG DÂN Ở CẤP XÃ
+### Chương III. TIẾP CÔNG DÂN TẠI TRỤ SỞ TIẾP CÔNG DÂN Ở TRUNG ƯƠNG, TRỤ SỞ TIẾP CÔNG DÂN CẤP TỈNH; VIỆC TIẾP CÔNG DÂN Ở CẤP XÃ
 
 ##### Điều 10. Trụ sở tiếp công dân
 
@@ -415,11 +407,7 @@ d) Theo dõi, đôn đốc việc giải quyết khiếu nại, tố cáo, kiế
 
 đ) Tổng hợp tình hình, kết quả công tác tiếp công dân, xử lý đơn thuộc phạm vi trách nhiệm của Chủ tịch Ủy ban nhân dân cấp xã.
 
-### Chương IV. TIẾP CÔNG DÂN TẠI CƠ QUAN HÀNH CHÍNH NHÀ NƯỚC;
-
-TẠI TÒA ÁN NHÂN DÂN, VIỆN KIỂM SÁT NHÂN DÂN,
-
-KIỂM TOÁN NHÀ NƯỚC
+### Chương IV. TIẾP CÔNG DÂN TẠI CƠ QUAN HÀNH CHÍNH NHÀ NƯỚC; TẠI TÒA ÁN NHÂN DÂN, VIỆN KIỂM SÁT NHÂN DÂN, KIỂM TOÁN NHÀ NƯỚC
 
 ##### Điều 16. Việc tổ chức tiếp công dân tại cơ quan hành chính nhà nước
 
@@ -483,11 +471,7 @@ Tại địa điểm tiếp công dân, phải niêm yết rõ ràng nội quy t
 
 2. Chính phủ quy định chi tiết việc bố trí cơ sở vật chất của địa điểm tiếp công dân.
 
-### Chương V. TIẾP CÔNG DÂN CỦA CÁC CƠ QUAN CỦA QUỐC HỘI,
-
-ĐẠI BIỂU QUỐC HỘI, CỦA HỘI ĐỒNG NHÂN DÂN
-
-VÀ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN CÁC CẤP
+### Chương V. TIẾP CÔNG DÂN CỦA CÁC CƠ QUAN CỦA QUỐC HỘI, ĐẠI BIỂU QUỐC HỘI, CỦA HỘI ĐỒNG NHÂN DÂN VÀ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN CÁC CẤP
 
 ##### Điều 20. Tiếp công dân của các cơ quan của Quốc hội
 
@@ -531,9 +515,7 @@ _30/VBHN-VPQH · Chương V_
 
 Ủy ban Thường vụ Quốc hội quy định chi tiết việc tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân, đại biểu Hội đồng nhân dân các cấp.
 
-### Chương VI. HOẠT ĐỘNG TIẾP CÔNG DÂN CỦA
-
-CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, CÁ NHÂN
+### Chương VI. HOẠT ĐỘNG TIẾP CÔNG DÂN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, CÁ NHÂN
 
 ##### Điều 24. Công bố thông tin về việc tiếp công dân của cơ quan, tổ chức, đơn vị, cá nhân
 
@@ -613,11 +595,7 @@ d) Nội dung khiếu nại, tố cáo, kiến nghị, phản ánh đã được
 
 Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được thông báo quy định tại khoản 2 Điều 27 của Luật này, cơ quan của Quốc hội, đại biểu Quốc hội, đại biểu Hội đồng nhân dân, Ban tiếp công dân có trách nhiệm thông báo cho người khiếu nại, tố cáo về kết quả giải quyết khiếu nại, tố cáo trong trường hợp người đó đã có yêu cầu trước đó.
 
-### Chương VII. TRÁCH NHIỆM TIẾP VÀ XỬ LÝ TRƯỜNG HỢP
-
-NHIỀU NGƯỜI CÙNG KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ,
-
-PHẢN ÁNH VỀ MỘT NỘI DUNG
+### Chương VII. TRÁCH NHIỆM TIẾP VÀ XỬ LÝ TRƯỜNG HỢP NHIỀU NGƯỜI CÙNG KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH VỀ MỘT NỘI DUNG
 
 ##### Điều 29. Cử người đại diện khiếu nại, tố cáo, kiến nghị, phản ánh về một nội dung
 

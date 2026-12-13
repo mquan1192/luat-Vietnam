@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:41:05.215730652+00:00
   - Điều 8. Nội dung quản lý nhà nước về bình đẳng giới
   - Điều 9. Cơ quan quản lý nhà nước về bình đẳng giới
   - Điều 10. Các hành vi bị nghiêm cấm
-- **Chương II. BÌNH ĐẲNG GIỚI TRONG CÁC LĨNH VỰC**
+- **Chương II. BÌNH ĐẲNG GIỚI TRONG CÁC LĨNH VỰC CỦA ĐỜI SỐNG XÃ HỘI VÀ GIA ĐÌNH**
   - Điều 11. Bình đẳng giới trong lĩnh vực chính trị
   - Điều 12. Bình đẳng giới trong lĩnh vực kinh tế
   - Điều 13. Bình đẳng giới trong lĩnh vực lao động
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:41:05.215730652+00:00
   - Điều 32. Trách nhiệm của cơ quan, tổ chức khác trong việc thực hiện bình đẳng giới tại cơ quan, tổ chức mình
   - Điều 33. Trách nhiệm của gia đình
   - Điều 34. Trách nhiệm của công dân
-- **Chương V. THANH TRA, GIÁM SÁT VÀ**
+- **Chương V. THANH TRA, GIÁM SÁT VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BÌNH ĐẲNG GIỚI**
   - Điều 35. Thanh tra việc thực hiện pháp luật về bình đẳng giới
   - Điều 36. Giám sát việc thực hiện pháp luật về bình đẳng giới
   - Điều 37. Khiếu nại và giải quyết khiếu nại hành vi vi phạm pháp luật về bình đẳng giới
@@ -227,9 +227,7 @@ _45/VBHN-VPQH · Chương I_
 
 4. Các hành vi khác bị nghiêm cấm theo quy định của pháp luật.
 
-### Chương II. BÌNH ĐẲNG GIỚI TRONG CÁC LĨNH VỰC
-
-CỦA ĐỜI SỐNG XÃ HỘI VÀ GIA ĐÌNH
+### Chương II. BÌNH ĐẲNG GIỚI TRONG CÁC LĨNH VỰC CỦA ĐỜI SỐNG XÃ HỘI VÀ GIA ĐÌNH
 
 ##### Điều 11. Bình đẳng giới trong lĩnh vực chính trị
 
@@ -597,9 +595,7 @@ Công dân nam, nữ có trách nhiệm sau đây:
 
 4. Giám sát việc thực hiện và bảo đảm bình đẳng giới của cộng đồng, của cơ quan, tổ chức và công dân.
 
-### Chương V. THANH TRA, GIÁM SÁT VÀ
-
-XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BÌNH ĐẲNG GIỚI
+### Chương V. THANH TRA, GIÁM SÁT VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ BÌNH ĐẲNG GIỚI
 
 ##### Điều 35. Thanh tra việc thực hiện pháp luật về bình đẳng giới
 

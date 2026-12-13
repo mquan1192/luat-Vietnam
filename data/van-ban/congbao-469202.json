@@ -642,19 +642,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT",
-      "noi_dung": [
-        "VÀ CƠ SỞ GIÁO DỤC KHÁC"
-      ]
+      "tieu_de": "NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT VÀ CƠ SỞ GIÁO DỤC KHÁC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỦA NHÀ TRƯỜNG"
-      ]
+      "tieu_de": "TỔ CHỨC, HOẠT ĐỘNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA NHÀ TRƯỜNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -905,10 +899,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NHÀ GIÁO, CÁN BỘ QUẢN LÝ,",
-      "noi_dung": [
-        "NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC"
-      ]
+      "tieu_de": "NHÀ GIÁO, CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC"
     },
     {
       "kind": "muc",
@@ -946,10 +937,9 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ,",
+      "tieu_de": "VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC",
         "Điều 66a. Cán bộ quản lý giáo dục và cán bộ quản lý cơ sở giáo dục",
         "1. Cán bộ quản lý giáo dục được quy định như sau:",
         "a) Cán bộ quản lý giáo dục là công chức và thực hiện các quyền, nghĩa vụ theo quy định của pháp luật về công chức;",
@@ -1198,10 +1188,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
-      "noi_dung": [
-        "TRONG GIÁO DỤC"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI TRONG GIÁO DỤC"
     },
     {
       "kind": "dieu",
@@ -1389,11 +1376,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC"
-      ]
+      "tieu_de": "NỘI DUNG QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1487,11 +1471,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO ĐẢM CHẤT LƯỢNG VÀ",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC"
-      ]
+      "tieu_de": "BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",

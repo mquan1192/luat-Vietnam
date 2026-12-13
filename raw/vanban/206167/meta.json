@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206167",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206167&classid=1",
+  "fetched_at": "2026-12-13T08:54:15.302136338Z",
+  "page_sha256": "3974b556bcb032f771d12b4207638661f44731c8ed29c0ec8e38da537fa4c6ba",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2022",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "03/2022/QH15",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật đầu tư công, Luật đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật nhà ở, Luật đấu thầu, Luật điện lực, Luật doanh nghiệp, Luật thuế tiêu thụ đặc biệt và Luật thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "03-2022-qh15..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/03-2022-qh15..pdf",
+      "path": "raw/vanban/206167/03-2022-qh15..pdf",
+      "sha256": "14792c27460670aa54ec9d512d30a4e653d2ea53e6295a32a06dd8ce7d797666",
+      "bytes": 399232,
+      "content_type": "application/pdf"
+    }
+  ]
+}

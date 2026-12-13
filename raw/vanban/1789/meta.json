@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1789",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1789&classid=1",
+  "fetched_at": "2026-12-13T09:03:51.369592489Z",
+  "page_sha256": "a8ddc16e2210a24e50f52193fec41ffb225c67954b2dd65397f5011a65b0f7ae",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "06/L/CTN",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "1789_l6qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1789_l6qh.rtf",
+      "path": "raw/vanban/1789/1789_l6qh.rtf",
+      "sha256": "375530938a4c965eafb5184dd0a924a69f2bea5eed1a9a9456b97039dc6fcdfc",
+      "bytes": 18265,
+      "content_type": "text/rtf"
+    }
+  ]
+}

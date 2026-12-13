@@ -1181,10 +1181,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ,",
-      "noi_dung": [
-        "TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ, CÔNG CỤ HỖ TRỢ"
-      ]
+      "tieu_de": "TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ, CÔNG CỤ HỖ TRỢ"
     },
     {
       "kind": "dieu",
@@ -1315,10 +1312,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ,",
-      "noi_dung": [
-        "VẬT LIỆU NỔ, TIỀN CHẤT THUỐC NỔ, CÔNG CỤ HỖ TRỢ"
-      ]
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ VŨ KHÍ, VẬT LIỆU NỔ, TIỀN CHẤT THUỐC NỔ, CÔNG CỤ HỖ TRỢ"
     },
     {
       "kind": "dieu",

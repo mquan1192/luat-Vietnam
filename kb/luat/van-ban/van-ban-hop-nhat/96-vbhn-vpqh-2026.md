@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T05:39:15.195079224+00:00
   - Điều 9. Thời hạn nộp thuế
   - Điều 10. Nguyên tắc ban hành biểu thuế, thuế suất
   - Điều 11. Thẩm quyền ban hành biểu thuế, thuế suất
-- **Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ,**
+- **Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ, THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ**
   - Điều 12. Thuế chống bán phá giá
   - Điều 13. Thuế chống trợ cấp
   - Điều 14. Thuế tự vệ
@@ -250,9 +250,7 @@ c) Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, th
 
 3. Thẩm quyền áp dụng thuế chống bán phá giá, thuế chống trợ cấp, thuế tự vệ thực hiện theo quy định tại Chương III của Luật này.
 
-### Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ,
-
-THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ
+### Chương III. THUẾ CHỐNG BÁN PHÁ GIÁ, THUẾ CHỐNG TRỢ CẤP, THUẾ TỰ VỆ
 
 ##### Điều 12. Thuế chống bán phá giá
 

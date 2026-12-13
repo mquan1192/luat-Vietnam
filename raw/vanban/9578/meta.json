@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9578",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9578&classid=1",
+  "fetched_at": "2026-12-13T09:01:36.577455108Z",
+  "page_sha256": "0f025c56b7f22859b3a9fc648517f7a403ea9954d622132f7c881c63cadc03af",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2001",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "25/2001/QH10",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai"
+  },
+  "files": [
+    {
+      "name": "9739_l25qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9739_l25qh.rtf",
+      "path": "raw/vanban/9578/9739_l25qh.rtf",
+      "sha256": "169c3eda0137fd82f051a3304e03662bc959b412468fceb860ddbdbca103195f",
+      "bytes": 281856,
+      "content_type": "text/rtf"
+    }
+  ]
+}

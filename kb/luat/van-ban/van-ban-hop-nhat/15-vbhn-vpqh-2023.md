@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:54:19.009523244+00:00
 - Đăng trên: [Công báo số 1219 + 1220 ngày 27/11/2023](https://congbao.chinhphu.vn/cong-bao/1219-1220-40458.htm)
 - Bản gốc `2023_1219 + 1220_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1219 + 1220_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/40461/2023_1219---1220_15-VBHN-VPQH.doc`, sha256 `c121566055bca225c26391ff3c00fad2f4be9c9ebaf7e576b0187e94ae244fe8`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T05:54:19.009523244+00:00
   - Điều 25. Bán thuốc lá
   - Điều 26. Các biện pháp phòng, chống thuốc lá nhập lậu, thuốc lá giả
   - Điều 27. Trách nhiệm phòng, chống thuốc lá nhập lậu, thuốc lá giả
-- **Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ**
+- **Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ**
   - Điều 28. Thành lập Quỹ phòng, chống tác hại của thuốc lá
   - Điều 29. Mục đích và nhiệm vụ của Quỹ
   - Điều 30. Nguồn hình thành và nguyên tắc sử dụng Quỹ
@@ -542,9 +542,7 @@ _15/VBHN-VPQH · Chương III_
 
 3. Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm bảo đảm kinh phí cho công tác phòng, chống thuốc lá nhập lậu, thuốc lá giả.
 
-### Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ
-
-PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ
+### Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ
 
 ##### Điều 28. Thành lập Quỹ phòng, chống tác hại của thuốc lá
 

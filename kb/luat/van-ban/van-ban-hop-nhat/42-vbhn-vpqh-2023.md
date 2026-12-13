@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:52:52.839597450+00:00
 - Đăng trên: [Công báo số 395 + 396 ngày 10/03/2024](https://congbao.chinhphu.vn/cong-bao/395-396-41396.htm)
 - Bản gốc `2024_395 + 396_42-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_395 + 396_42-VBHN-VPQH.doc`: lưu tại `raw/congbao/41397/2024_395---396_42-VBHN-VPQH.doc`, sha256 `aade5d328fca5f2a604bcc9932a77084701939e8fa649da0e04d908137895565`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:52:52.839597450+00:00
   - Điều 26. Nội dung quy hoạch vùng
   - Điều 27. Nội dung quy hoạch tỉnh
   - Điều 28. Nội dung quy hoạch đô thị, quy hoạch nông thôn
-- **Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ**
+- **Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH**
 - **Mục 1. THẨM ĐỊNH QUY HOẠCH**
   - Điều 29. Thẩm quyền thành lập Hội đồng thẩm định quy hoạch
   - Điều 30. Hội đồng thẩm định quy hoạch
@@ -108,8 +108,8 @@ fetched_at: 2026-12-13T05:52:52.839597450+00:00
   - Điều 59. Quy định chuyển tiếp
 - **Phụ lục**
 - **Phụ lục I. DANH MỤC CÁC QUY HOẠCH NGÀNH QUỐC GIA**
-- **Phụ lục II. DANH MỤC CÁC QUY HOẠCH**
-- **Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH**
+- **Phụ lục II. DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH**
+- **Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG**
 
 ## Toàn văn
 
@@ -752,9 +752,7 @@ Nội dung quy hoạch đô thị, quy hoạch nông thôn và việc lập, th�
 
 Việc công bố, công khai quy hoạch đô thị, quy hoạch nông thôn thực hiện theo quy định của Luật này, pháp luật về quy hoạch đô thị và pháp luật về xây dựng.
 
-### Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ
-
-VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
+### Chương III. THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
 
 #### Mục 1. THẨM ĐỊNH QUY HOẠCH
 
@@ -1423,9 +1421,7 @@ d) Các quy hoạch về đầu tư phát triển hàng hóa, dịch vụ, sản
 | IV | BẢO TỒN ĐA DẠNG SINH HỌC |
 | 39 | Quy hoạch tổng thể bảo tồn đa dạng sinh học |
 
-### Phụ lục II. DANH MỤC CÁC QUY HOẠCH
-
-CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
+### Phụ lục II. DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
 
 | STT | TÊN QUY HOẠCH | VĂN BẢN QUY ĐỊNH |
 |---|---|---|
@@ -1469,9 +1465,7 @@ CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH
 | 38 | Quy hoạch hệ thống kiểm nghiệm của Nhà nước | Luật Dược số 105/2016/QH13 |
 | 39 | Quy hoạch khác có tính chất kỹ thuật, chuyên ngành để tích hợp vào hệ thống quy hoạch quốc gia |  |
 
-### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH
-
-LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
+### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
 
 | TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |
 |---|---|---|

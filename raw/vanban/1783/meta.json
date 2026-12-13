@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1783",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1783&classid=1",
+  "fetched_at": "2026-12-13T09:04:04.210585531Z",
+  "page_sha256": "79b765fa927bc3c8d2b2c41a8b3f818e4963fb8cbf964117ae0758c254d53851",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/1993",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "04/L/CTN",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự"
+  },
+  "files": [
+    {
+      "name": "1783_l4qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1783_l4qh.rtf",
+      "path": "raw/vanban/1783/1783_l4qh.rtf",
+      "sha256": "acd244fcef354bd5498931d5da2b8d23475c46b2c931f3745cfc3225011dc62b",
+      "bytes": 31037,
+      "content_type": "text/rtf"
+    }
+  ]
+}

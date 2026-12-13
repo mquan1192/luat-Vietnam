@@ -12,7 +12,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. |
-| Web tra cứu | Giai đoạn 2: Rust (axum + Tantivy), HTML dựng sẵn ở máy chủ. Xem [docs/KE_HOACH.md](docs/KE_HOACH.md). |
+| Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục và nguồn. Xem mục "Web tra cứu". |
 
 ## Cấu trúc thư mục
 
@@ -56,6 +56,33 @@ cargo build --release
 ./target/release/luat build
 ```
 
+Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), để lấp các luật Công báo không có:
+
+```bash
+./target/release/luat vanban                 # luật của Quốc hội 1992 đến nay, bỏ qua số hiệu đã có
+./target/release/luat vanban --co-quan ubtvqh --tat-ca   # thêm pháp lệnh, nghị quyết của UBTVQH
+./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
+```
+
+File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, nhập tay.
+
+Văn bản được viện dẫn mà kho chưa có:
+
+```bash
+./target/release/luat thieu   # ghi docs/CAN_BO_SUNG.md và data/can-bo-sung.json
+```
+
+Nhập file anh tự tải về (Word, PDF):
+
+```bash
+./target/release/luat nhap nhap/                      # cả thư mục, nguồn mặc định "thuvienphapluat.vn (nhập tay)"
+./target/release/luat nhap nhap/a.docx --url "<link trang đã tải>" --so 35/2018/QH14
+```
+
+Công cụ tự nhận số hiệu, loại, ngày, trích yếu, cơ quan từ phần đầu và khối ký cuối văn bản; không nhận ra số hiệu thì báo và yêu cầu `--so`. Số hiệu đã có trong kho thì bỏ qua. File lưu ở `raw/nhap/<12 ký tự đầu SHA-256>/`, trang web và KB ghi tên nguồn này; `deploy/r2-dong-bo.sh` không đưa `raw/nhap/` lên R2 công khai.
+
+Bảng trong `docs/CAN_BO_SUNG.md` xếp theo số văn bản trong kho nhắc tới. Dòng thuộc loại có trên Công báo mà kho chưa thu thập ghi sẵn lệnh `luat crawl --loai ...`. Các dòng khác có link tìm trên Công báo, vbpl.vn và thuvienphapluat để người dùng tự mở và tự tải; công cụ không tải tự động từ trang thương mại.
+
 Quy tắc thu thập:
 
 - Tối đa 1 yêu cầu mỗi giây (`--delay-ms`, không cho đặt dưới 1000).
@@ -66,6 +93,21 @@ Quy tắc thu thập:
 ## "Tổng hợp đến ngày" được tính thế nào
 
 Mỗi loại văn bản ghi `checked_at` vào `data/manifest.json` khi lần chạy đi tới phần dữ liệu đã có (hoặc hết danh sách) mà không có lỗi. Mốc "tổng hợp đến ngày" của cả kho là `checked_at` sớm nhất trong các loại đã thu. Lần chạy dừng sớm vì `--limit`, `--max-pages` hay lỗi chỉ cập nhật "lần chạy gần nhất", không đẩy mốc này lên.
+
+## Web tra cứu
+
+```bash
+cargo build --release
+./target/release/luat-web --data . --listen 127.0.0.1:8090            # http://127.0.0.1:8090/
+./target/release/luat-web --data . --base /luat \
+  --goc-base https://goc.example.com                                    # chạy sau reverse proxy, link bản gốc về R2
+```
+
+- Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
+- Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
+- Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>`, `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.
+- Không dùng JavaScript; HTML dựng ở máy chủ, nén gzip; giao diện sáng / tối theo máy, in được.
+- Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
 
 ## Tra cứu KB
 
@@ -89,5 +131,5 @@ Nội dung trong `kb/` và `data/` trích tự động từ file của nguồn, 
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
-./target/release/luat build && git diff --exit-code kb data   # KB khớp với raw/
+./target/release/luat build && git diff --exit-code kb data   # KB khớp với dữ liệu
 ```

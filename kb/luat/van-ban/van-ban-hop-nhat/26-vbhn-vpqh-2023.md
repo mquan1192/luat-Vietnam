@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:35.054389362+00:00
 - Đăng trên: [Công báo số 1239 + 1240 ngày 28/11/2023](https://congbao.chinhphu.vn/cong-bao/1239-1240-40489.htm)
 - Bản gốc `2023_1239 + 1240_26-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1239 + 1240_26-VBHN-VPQH.doc`: lưu tại `raw/congbao/40490/2023_1239---1240_26-VBHN-VPQH.doc`, sha256 `2f51912578cb0d7b306937df5af5b558462485370bc777e90a4e3c5044a1fe84`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:53:35.054389362+00:00
   - Điều 29. Trách nhiệm của Thủ tướng Chính phủ
   - Điều 30. Thẩm quyền ban hành văn bản
   - Điều 31. Phó Thủ tướng Chính phủ
-- **Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG,**
+- **Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG, THỦ TRƯỞNG CƠ QUAN NGANG BỘ**
   - Điều 32. Bộ trưởng, Thủ trưởng cơ quan ngang bộ
   - Điều 33. Nhiệm vụ và quyền hạn của Bộ trưởng, Thủ trưởng cơ quan ngang bộ với tư cách là thành viên Chính phủ
   - Điều 34. Nhiệm vụ và quyền hạn của Bộ trưởng, Thủ trưởng cơ quan ngang bộ với tư cách là người đứng đầu bộ, cơ quan ngang bộ
@@ -548,9 +548,7 @@ _26/VBHN-VPQH · Chương III_
 
 2. Khi Thủ tướng Chính phủ vắng mặt, một Phó Thủ tướng Chính phủ được Thủ tướng Chính phủ ủy nhiệm thay mặt Thủ tướng Chính phủ lãnh đạo công tác của Chính phủ.
 
-### Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG,
-
-THỦ TRƯỞNG CƠ QUAN NGANG BỘ
+### Chương IV. NHIỆM VỤ VÀ QUYỀN HẠN CỦA BỘ TRƯỞNG, THỦ TRƯỞNG CƠ QUAN NGANG BỘ
 
 ##### Điều 32. Bộ trưởng, Thủ trưởng cơ quan ngang bộ
 

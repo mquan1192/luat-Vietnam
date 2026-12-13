@@ -133,10 +133,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH,",
-      "noi_dung": [
-        "HÀNH VI HÀNH CHÍNH"
-      ]
+      "tieu_de": "KHIẾU NẠI QUYẾT ĐỊNH HÀNH CHÍNH, HÀNH VI HÀNH CHÍNH"
     },
     {
       "kind": "muc",
@@ -217,12 +214,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI",
-        "VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ"
-      ]
+      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI VÀ CỦA LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -676,11 +669,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CÓ HIỆU LỰC PHÁP LUẬT"
-      ]
+      "tieu_de": "THI HÀNH QUYẾT ĐỊNH GIẢI QUYẾT KHIẾU NẠI CÓ HIỆU LỰC PHÁP LUẬT",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -725,10 +715,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI",
-      "noi_dung": [
-        "QUYẾT ĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC"
-      ]
+      "tieu_de": "KHIẾU NẠI, GIẢI QUYẾT KHIẾU NẠI QUYẾT ĐỊNH KỶ LUẬT CÁN BỘ, CÔNG CHỨC"
     },
     {
       "kind": "dieu",
@@ -948,11 +935,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
-      "noi_dung": [
-        "CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ",
-        "CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI"
     },
     {
       "kind": "dieu",

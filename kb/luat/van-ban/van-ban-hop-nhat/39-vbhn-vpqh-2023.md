@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
 - Đăng trên: [Công báo số 389 + 390 ngày 09/03/2024](https://congbao.chinhphu.vn/cong-bao/389-390-41383.htm)
 - Bản gốc `2024_389 + 390_39-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_389 + 390_39-VBHN-VPQH.doc`: lưu tại `raw/congbao/41385/2024_389---390_39-VBHN-VPQH.doc`, sha256 `628e6a4fc76fb25c95341d691f8dc805058808d57301bd50de5c3608d978ea27`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
   - Điều 21. Thu thập, xử lý và sử dụng thông tin cá nhân trên môi trường mạng
   - Điều 22. Lưu trữ, cung cấp thông tin cá nhân trên môi trường mạng
   - Điều 23. Thiết lập trang thông tin điện tử
-- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN**
+- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC**
   - Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 25. Điều kiện để triển khai ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 26. Nội dung ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
@@ -71,7 +71,7 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
   - Điều 31. Cung cấp thông tin cho việc giao kết hợp đồng trên môi trường mạng
   - Điều 32. Giải quyết hậu quả do lỗi nhập sai thông tin thương mại trên môi trường mạng
   - Điều 33. Thanh toán trên môi trường mạng
-- **Mục 4. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN**
+- **Mục 4. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG MỘT SỐ LĨNH VỰC**
   - Điều 34. Ứng dụng công nghệ thông tin trong lĩnh vực giáo dục và đào tạo
   - Điều 35. Ứng dụng công nghệ thông tin trong lĩnh vực y tế
   - Điều 36. Ứng dụng công nghệ thông tin trong lĩnh vực văn hóa - thông tin
@@ -97,8 +97,8 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
 - **Mục 4. PHÁT TRIỂN DỊCH VỤ CÔNG NGHỆ THÔNG TIN**
   - Điều 52. Loại hình dịch vụ công nghệ thông tin
   - Điều 53. Chính sách phát triển dịch vụ công nghệ thông tin
-- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG**
-- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG**
+- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
+- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
   - Điều 54. Nguyên tắc phát triển cơ sở hạ tầng thông tin
   - Điều 55. Bảo đảm cơ sở hạ tầng thông tin phục vụ việc ứng dụng và phát triển công nghệ thông tin
   - Điều 56. Cơ sở hạ tầng thông tin phục vụ cơ quan nhà nước
@@ -114,7 +114,7 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
 - **Mục 3. HỢP TÁC QUỐC TẾ VỀ CÔNG NGHỆ THÔNG TIN**
   - Điều 65. Nguyên tắc hợp tác quốc tế về công nghệ thông tin
   - Điều 66. Nội dung hợp tác quốc tế về công nghệ thông tin
-- **Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ**
+- **Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN**
   - Điều 67. Trách nhiệm bảo vệ quyền, lợi ích hợp pháp của người sử dụng sản phẩm, dịch vụ công nghệ thông tin
   - Điều 68. Bảo vệ tên miền quốc gia Việt Nam “.vn”
   - Điều 69. Bảo vệ quyền sở hữu trí tuệ trong lĩnh vực công nghệ thông tin
@@ -555,9 +555,7 @@ d) Số điện thoại, số fax, địa chỉ thư điện tử;
 
 5. Trang thông tin điện tử được sử dụng cho hoạt động kinh tế - xã hội, đối ngoại, quốc phòng, an ninh phải thực hiện quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
-#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN
-
-TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC
+#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
 
@@ -727,9 +725,7 @@ _39/VBHN-VPQH · Chương II > Mục 3_
 
 2. Điều kiện, quy trình, thủ tục thanh toán trên môi trường mạng do cơ quan nhà nước có thẩm quyền quy định.
 
-#### Mục 4. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN
-
-TRONG MỘT SỐ LĨNH VỰC
+#### Mục 4. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG MỘT SỐ LĨNH VỰC
 
 ##### Điều 34. Ứng dụng công nghệ thông tin trong lĩnh vực giáo dục và đào tạo
 
@@ -977,13 +973,9 @@ _39/VBHN-VPQH · Chương III > Mục 4_
 
 2. Chính phủ quy định cụ thể chế độ ưu đãi và các điều kiện khác cho một số loại hình dịch vụ công nghệ thông tin.
 
-### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG
+### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
-
-#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG
-
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
+#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
 ##### Điều 54. Nguyên tắc phát triển cơ sở hạ tầng thông tin
 
@@ -1135,9 +1127,7 @@ _39/VBHN-VPQH · Chương IV > Mục 3_
 
 8. Tiếp thu công nghệ của nước ngoài chuyển giao vào Việt Nam.
 
-#### Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ
-
-NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN
+#### Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN
 
 ##### Điều 67. Trách nhiệm bảo vệ quyền, lợi ích hợp pháp của người sử dụng sản phẩm, dịch vụ công nghệ thông tin
 

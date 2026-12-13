@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91038",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91038&classid=1",
+  "fetched_at": "2026-12-13T08:56:25.530441347Z",
+  "page_sha256": "8eed3bb61f932378b498035f7474c86c8fa4bedfb8d9a0b438e52bbc914b9026",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "36/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT SỞ HỮU TRÍ TUỆ"
+  },
+  "files": [
+    {
+      "name": "94520_l36qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94520_l36qh.doc",
+      "path": "raw/vanban/91038/94520_l36qh.doc",
+      "sha256": "0a7123ef0fdc673663eca5a65717cf782d5f7e2a4ee4d1e4d5036a3b19b33383",
+      "bytes": 148480,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:44.862536456+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-42-2013-ttlt-bgddt-bldtbxh-btc-5484.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 219 + 220 ngày 23/02/2014](https://congbao.chinhphu.vn/cong-bao/219-220-5483.htm)
 - Bản gốc `2014_219 + 220-42_2013_TTLT-BGDĐT-BLĐTBXH-BTC.pdf`: lưu tại `raw/congbao/5484/2014_219---220-42_2013_TTLT-BGDĐT-BLĐTBXH-BTC.pdf`, sha256 `5e5b04cde6758f01594d542d7e8b142a8e10ac1f36a01ed283ee296bdc00b4b3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

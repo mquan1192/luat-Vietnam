@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:48:37.678579113+00:00
 - Bản gốc `2025_551 + 552_35-VBHN-VPQH.doc`: lưu tại `raw/congbao/44483/2025_551---552_35-VBHN-VPQH.doc`, sha256 `3db8bef52f24fba9810c3778c353eee45947cc7f4c9c7f8c98d31ac48d228b58`
 - Bản gốc `2025_553 + 554_35-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_553 + 554_35-VBHN-VPQH.doc`: lưu tại `raw/congbao/44483/2025_553---554_35-VBHN-VPQH.doc`, sha256 `edf644f1974e47c67dfdd6a0b32b48ef76239820530e74346436ed6a603421b4`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:48:37.678579113+00:00
   - Điều 14. Ủy quyền cho cơ quan hành chính nhà nước ở địa phương
   - Điều 15. Quan hệ công tác giữa chính quyền địa phương với Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội ở địa phương
 - **Chương II. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở NÔNG THÔN**
-- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH**
   - Điều 16. Chính quyền địa phương ở tỉnh
   - Điều 17. Nhiệm vụ, quyền hạn của chính quyền địa phương ở tỉnh
   - Điều 18. Cơ cấu tổ chức của Hội đồng nhân dân tỉnh
@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:48:37.678579113+00:00
   - Điều 20. Cơ cấu tổ chức của Ủy ban nhân dân tỉnh
   - Điều 21. Nhiệm vụ, quyền hạn của Ủy ban nhân dân tỉnh
   - Điều 22. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân tỉnh
-- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN**
   - Điều 23. Chính quyền địa phương ở huyện
   - Điều 24. Nhiệm vụ, quyền hạn của chính quyền địa phương ở huyện
   - Điều 25. Cơ cấu tổ chức của Hội đồng nhân dân huyện
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:48:37.678579113+00:00
   - Điều 27. Cơ cấu tổ chức của Ủy ban nhân dân huyện
   - Điều 28. Nhiệm vụ, quyền hạn của Ủy ban nhân dân huyện
   - Điều 29. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân huyện
-- **Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ**
   - Điều 30. Chính quyền địa phương ở xã
   - Điều 31. Nhiệm vụ, quyền hạn của chính quyền địa phương ở xã
   - Điều 32. Cơ cấu tổ chức của Hội đồng nhân dân xã
@@ -85,7 +85,7 @@ fetched_at: 2026-12-13T05:48:37.678579113+00:00
   - Điều 41. Cơ cấu tổ chức của Ủy ban nhân dân thành phố trực thuộc Trung ương
   - Điều 42. Nhiệm vụ, quyền hạn của Ủy ban nhân dân thành phố trực thuộc Trung ương
   - Điều 43. Nhiệm vụ, quyền hạn của Chủ tịch Ủy ban nhân dân thành phố trực thuộc Trung ương
-- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC**
+- **Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN**
   - Điều 44. Chính quyền địa phương ở quận
   - Điều 45. Nhiệm vụ, quyền hạn của chính quyền địa phương ở quận
   - Điều 46. Cơ cấu tổ chức của Hội đồng nhân dân quận
@@ -322,9 +322,7 @@ _35/VBHN-VPQH · Chương I_
 
 ### Chương II. CHÍNH QUYỀN ĐỊA PHƯƠNG Ở NÔNG THÔN
 
-#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH
+#### Mục 1. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở TỈNH
 
 ##### Điều 16. Chính quyền địa phương ở tỉnh
 
@@ -522,9 +520,7 @@ Chủ tịch Ủy ban nhân dân tỉnh là người đứng đầu Ủy ban nh�
 
 11. Thực hiện nhiệm vụ, quyền hạn do cơ quan nhà nước ở trung ương phân cấp, ủy quyền.
 
-#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN
+#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HUYỆN
 
 ##### Điều 23. Chính quyền địa phương ở huyện
 
@@ -666,9 +662,7 @@ Chủ tịch Ủy ban nhân dân huyện là người đứng đầu Ủy ban nh
 
 10. Thực hiện nhiệm vụ, quyền hạn do cơ quan nhà nước cấp trên phân cấp, ủy quyền.
 
-#### Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ
+#### Mục 3. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở XÃ
 
 ##### Điều 30. Chính quyền địa phương ở xã
 
@@ -878,9 +872,7 @@ _35/VBHN-VPQH · Chương III > Mục 1_
 
 8. Thực hiện các biện pháp quản lý, bảo vệ không gian, kiến trúc và cảnh quan đô thị; tổ chức, chỉ đạo thực hiện nhiệm vụ bảo đảm trật tự công cộng, an toàn giao thông, chống ùn tắc giao thông.
 
-#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC
-
-CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN
+#### Mục 2. NHIỆM VỤ, QUYỀN HẠN VÀ CƠ CẤU TỔ CHỨC CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở QUẬN
 
 ##### Điều 44. Chính quyền địa phương ở quận
 

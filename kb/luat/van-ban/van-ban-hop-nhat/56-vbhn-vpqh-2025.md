@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:27.597513748+00:00
 - Đăng trên: [Công báo số 1091 + 1092 ngày 29/08/2025](https://congbao.chinhphu.vn/cong-bao/1091-1092-45842.htm)
 - Bản gốc `2025_1091 + 1092_56-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1091 + 1092_56-VBHN-VPQH.doc`: lưu tại `raw/congbao/45845/2025_1091---1092_56-VBHN-VPQH.doc`, sha256 `4b21c4fdf37a3236d1c3b2758c3fe2c9ae5cb734fad478b89905605b8fc9e0fd`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:47:27.597513748+00:00
   - Điều 37. Trách nhiệm áp dụng quy chuẩn kỹ thuật
   - Điều 38. (được bãi bỏ)
   - Điều 39. Nguồn kinh phí xây dựng quy chuẩn kỹ thuật
-- **Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN**
+- **Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN VÀ QUY CHUẨN KỸ THUẬT**
 - **Mục 1. QUY ĐỊNH CHUNG VỀ ĐÁNH GIÁ SỰ PHÙ HỢP**
   - Điều 40. Yêu cầu cơ bản đối với đánh giá sự phù hợp
   - Điều 41. Hình thức đánh giá sự phù hợp
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:47:27.597513748+00:00
   - Điều 55. Quyền và nghĩa vụ của tổ chức công nhận
   - Điều 56. Quyền và nghĩa vụ của tổ chức được công nhận
   - Điều 57. Thỏa thuận thừa nhận lẫn nhau, thừa nhận đơn phương kết quả đánh giá sự phù hợp
-- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT**
   - Điều 58. Trách nhiệm của Chính phủ
   - Điều 59. Trách nhiệm của Bộ Khoa học và Công nghệ
   - Điều 60. Trách nhiệm của bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ
@@ -866,9 +866,7 @@ c) Nguồn khác theo quy định của pháp luật.
 
 2. Chính phủ quy định việc quản lý, sử dụng kinh phí xây dựng quy chuẩn kỹ thuật; định mức kinh tế - kỹ thuật xây dựng quy chuẩn kỹ thuật.
 
-### Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN
-
-VÀ QUY CHUẨN KỸ THUẬT
+### Chương IV. ĐÁNH GIÁ SỰ PHÙ HỢP VỚI TIÊU CHUẨN VÀ QUY CHUẨN KỸ THUẬT
 
 #### Mục 1. QUY ĐỊNH CHUNG VỀ ĐÁNH GIÁ SỰ PHÙ HỢP
 
@@ -1190,11 +1188,7 @@ Theo yêu cầu thực tiễn của quản lý chuyên ngành, Bộ, cơ quan ng
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN
-
-VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
+### Chương V. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN HOẠT ĐỘNG TRONG LĨNH VỰC TIÊU CHUẨN VÀ LĨNH VỰC QUY CHUẨN KỸ THUẬT
 
 ##### Điều 58. Trách nhiệm của Chính phủ
 

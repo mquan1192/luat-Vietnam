@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:58:49.672662726+00:00
 - Bản gốc `2020_1047 + 1048_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/32367/2020_1047---1048_03-VBHN-VPQH.doc`, sha256 `88ebb70f7df67eb0cde01721e4f039fd41f5ab131a7e0529438a7866eb222bae`
 - Bản gốc `2020_1049 + 1050_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1049 + 1050_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/32367/2020_1049---1050_03-VBHN-VPQH.doc`, sha256 `7c06bd349584598e929ac2a3d6fa16359990dd7a7ca4a73ca74e24307824b4b9`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T05:58:49.672662726+00:00
   - Điều 50. Hình thức thực hiện chính sách hỗ trợ về nhà ở xã hội
   - Điều 51. Điều kiện được hưởng chính sách hỗ trợ về nhà ở xã hội
   - Điều 52. Nguyên tắc thực hiện chính sách hỗ trợ về nhà ở xã hội
-- **Mục 2. CHÍNH SÁCH PHÁT TRIỂN VÀ QUẢN LÝ NHÀ Ở XÃ HỘI**
+- **Mục 2. CHÍNH SÁCH PHÁT TRIỂN VÀ QUẢN LÝ NHÀ Ở XÃ HỘI ĐỂ CHO THUÊ, CHO THUÊ MUA, ĐỂ BÁN**
   - Điều 53. Các hình thức phát triển nhà ở xã hội
   - Điều 54. Yêu cầu đối với dự án đầu tư xây dựng nhà ở xã hội
   - Điều 55. Loại nhà và tiêu chuẩn diện tích nhà ở xã hội
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:58:49.672662726+00:00
   - Điều 62. Nguyên tắc cho thuê, cho thuê mua, bán nhà ở xã hội
   - Điều 63. Bán, cho thuê, cho thuê mua nhà ở xã hội
   - Điều 64. Quản lý, sử dụng nhà ở xã hội
-- **Mục 3. CHÍNH SÁCH NHÀ Ở XÃ HỘI CHO HỘ GIA ĐÌNH, CÁ NHÂN**
+- **Mục 3. CHÍNH SÁCH NHÀ Ở XÃ HỘI CHO HỘ GIA ĐÌNH, CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA ĐỂ Ở**
   - Điều 65. Chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa để ở
   - Điều 66. Hình thức thực hiện chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa để ở
 - **Chương V. TÀI CHÍNH CHO PHÁT TRIỂN NHÀ Ở**
@@ -1042,9 +1042,7 @@ d) Trường hợp một đối tượng được hưởng nhiều chính sách 
 
 2. Ủy ban nhân dân cấp tỉnh chịu trách nhiệm tổ chức thực hiện và kiểm tra, thanh tra việc thực hiện chính sách hỗ trợ về nhà ở xã hội trên địa bàn.
 
-#### Mục 2. CHÍNH SÁCH PHÁT TRIỂN VÀ QUẢN LÝ NHÀ Ở XÃ HỘI
-
-ĐỂ CHO THUÊ, CHO THUÊ MUA, ĐỂ BÁN
+#### Mục 2. CHÍNH SÁCH PHÁT TRIỂN VÀ QUẢN LÝ NHÀ Ở XÃ HỘI ĐỂ CHO THUÊ, CHO THUÊ MUA, ĐỂ BÁN
 
 ##### Điều 53. Các hình thức phát triển nhà ở xã hội
 
@@ -1244,9 +1242,7 @@ c) Nhà ở xã hội để bán thì người mua nhà ở tự thực hiện v
 
 4. Đơn vị quản lý vận hành nhà ở xã hội được quyền kinh doanh các dịch vụ khác trong khu nhà ở xã hội mà không bị luật cấm để giảm giá dịch vụ quản lý vận hành nhà ở.
 
-#### Mục 3. CHÍNH SÁCH NHÀ Ở XÃ HỘI CHO HỘ GIA ĐÌNH, CÁ NHÂN
-
-TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA ĐỂ Ở
+#### Mục 3. CHÍNH SÁCH NHÀ Ở XÃ HỘI CHO HỘ GIA ĐÌNH, CÁ NHÂN TỰ XÂY DỰNG HOẶC CẢI TẠO, SỬA CHỮA ĐỂ Ở
 
 ##### Điều 65. Chính sách hỗ trợ về nhà ở cho hộ gia đình, cá nhân tự xây dựng hoặc cải tạo, sửa chữa để ở
 

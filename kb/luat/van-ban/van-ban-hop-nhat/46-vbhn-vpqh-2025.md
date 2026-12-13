@@ -31,14 +31,14 @@ fetched_at: 2026-12-13T05:47:58.675931305+00:00
 - Bản gốc `2025_575 + 576_46-VBHN-VPQH.doc`: lưu tại `raw/congbao/44513/2025_575---576_46-VBHN-VPQH.doc`, sha256 `1c2f237cc4d8eef70c630970eb0ceb5aece78115a6e1a8ff839f251d6ff49381`
 - Bản gốc `2025_577 + 578_46-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_577 + 578_46-VBHN-VPQH.doc`: lưu tại `raw/congbao/44513/2025_577---578_46-VBHN-VPQH.doc`, sha256 `f45bc1aae3a3156521f1368a0c0aa0e845b378cddf4534a8f45037511a449dbd`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
 ## Mục lục
 
 - **Phần nhất. NHỮNG QUY ĐỊNH CHUNG**
-- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC**
+- **Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Nhiệm vụ của Bộ luật Tố tụng hình sự
   - Điều 3. Hiệu lực của Bộ luật Tố tụng hình sự
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:47:58.675931305+00:00
   - Điều 31. Bảo đảm quyền được bồi thường của người bị thiệt hại trong hoạt động tố tụng hình sự
   - Điều 32. Bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự
   - Điều 33. Kiểm tra, giám sát trong tố tụng hình sự
-- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,**
+- **Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG**
   - Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
   - Điều 35. Cơ quan và người được giao nhiệm vụ tiến hành một số hoạt động điều tra
   - Điều 36. Nhiệm vụ, quyền hạn và trách nhiệm của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra
@@ -113,7 +113,7 @@ fetched_at: 2026-12-13T05:47:58.675931305+00:00
   - Điều 69. Người định giá tài sản
   - Điều 70. Người phiên dịch, người dịch thuật
   - Điều 71. Trách nhiệm thông báo, giải thích và bảo đảm thực hiện quyền và nghĩa vụ của người tham gia tố tụng
-- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP**
+- **Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ**
   - Điều 72. Người bào chữa
   - Điều 73. Quyền và nghĩa vụ của người bào chữa
   - Điều 74. Thời điểm người bào chữa tham gia tố tụng
@@ -158,9 +158,7 @@ Quốc hội ban hành Bộ luật Tố tụng hình sự,
 
 ### Phần nhất. NHỮNG QUY ĐỊNH CHUNG
 
-### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC
-
-CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
+### Chương I. PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
 
 ##### Điều 1. Phạm vi điều chỉnh
 
@@ -484,9 +482,7 @@ _46/VBHN-VPQH · Phần thứ nhất > Chương II_
 
 Nếu phát hiện hành vi trái pháp luật của cơ quan, người có thẩm quyền tiến hành tố tụng thì cơ quan nhà nước, đại biểu dân cử có quyền yêu cầu, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận có quyền kiến nghị với cơ quan có thẩm quyền tiến hành tố tụng xem xét, giải quyết theo quy định của Bộ luật này. Cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, giải quyết và trả lời kiến nghị, yêu cầu đó theo quy định của pháp luật.
 
-### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG,
-
-NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 34. Cơ quan tiến hành tố tụng và người tiến hành tố tụng
 
@@ -1610,9 +1606,7 @@ Trường hợp người bị buộc tội, người bị hại thuộc diện �
 
 2. Việc thông báo, giải thích phải ghi vào biên bản.
 
-### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP
-
-CỦA BỊ HẠI, ĐƯƠNG SỰ
+### Chương V. BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ
 
 ##### Điều 72. Người bào chữa
 

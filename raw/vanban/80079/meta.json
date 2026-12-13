@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80079",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80079&classid=1",
+  "fetched_at": "2026-12-13T09:00:29.318448321Z",
+  "page_sha256": "246fe0f40bf181fe4283781b1b6da2b828ff3e9b0111fd855b61b48f55d1a517",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "15/2003/QH11",
+    "Trích yếu": "Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "82438_l15qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82438_l15qh.doc",
+      "path": "raw/vanban/80079/82438_l15qh.doc",
+      "sha256": "ab8019a8617390f6fe854f7cd06bb9304989eac5c70aa09cbcebd6433ac0da0c",
+      "bytes": 207872,
+      "content_type": "application/msword"
+    }
+  ]
+}

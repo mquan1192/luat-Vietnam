@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:58:00.092906126+00:00
 - Bản gốc `2020_1093 + 1094_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/32450/2020_1093---1094_23-VBHN-VPQH.doc`, sha256 `641e05e07cc16b84eb3f3cab44b589303fe69c0ab6c2313bd2ce9e2268650624`
 - Bản gốc `2020_1095 + 1096_23-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_1095 + 1096_23-VBHN-VPQH.doc`: lưu tại `raw/congbao/32450/2020_1095---1096_23-VBHN-VPQH.doc`, sha256 `769b1359485687263b01c04a1b6487f78f2855fe1f02ca200e9cc3a72ccee1f6`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:58:00.092906126+00:00
   - Điều 12. Sửa đổi, bổ sung, thay thế, bãi bỏ hoặc đình chỉ việc thi hành văn bản quy phạm pháp luật
   - Điều 13. Gửi văn bản quy phạm pháp luật, hồ sơ dự án, dự thảo văn bản quy phạm pháp luật
   - Điều 14. Những hành vi bị nghiêm cấm
-- **Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG**
+- **Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT**
   - Điều 15. Luật, nghị quyết của Quốc hội
   - Điều 16. Pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội
   - Điều 17. Lệnh, quyết định của Chủ tịch nước
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:58:00.092906126+00:00
   - Điều 28. Quyết định của Ủy ban nhân dân cấp tỉnh
   - Điều 29. Văn bản quy phạm pháp luật của chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt
   - Điều 30. Nghị quyết của Hội đồng nhân dân, quyết định của Ủy ban nhân dân cấp huyện, cấp xã
-- **Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT**
+- **Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI**
 - **Mục 1. LẬP CHƯƠNG TRÌNH XÂY DỰNG LUẬT, PHÁP LỆNH**
   - Điều 31. Chương trình xây dựng luật, pháp lệnh
   - Điều 32. Đề nghị xây dựng luật, pháp lệnh của cơ quan, tổ chức
@@ -327,9 +327,7 @@ _23/VBHN-VPQH · Chương I_
 
 4. Quy định thủ tục hành chính trong thông tư, thông tư liên tịch, quyết định của Tổng Kiểm toán nhà nước, nghị quyết của Hội đồng nhân dân, quyết định của Ủy ban nhân dân, văn bản quy phạm pháp luật của chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt, trừ trường hợp được luật, nghị quyết của Quốc hội giao hoặc trường hợp cần thiết phải quy định thủ tục hành chính trong nghị quyết của Hội đồng nhân dân cấp tỉnh quy định tại khoản 4 Điều 27 của Luật này.
 
-### Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG
-
-VĂN BẢN QUY PHẠM PHÁP LUẬT
+### Chương II. THẨM QUYỀN BAN HÀNH, NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT
 
 ##### Điều 15. Luật, nghị quyết của Quốc hội
 
@@ -511,9 +509,7 @@ _23/VBHN-VPQH · Chương II_
 
 2. Hội đồng nhân dân cấp xã ban hành nghị quyết, Ủy ban nhân dân cấp xã ban hành quyết định để quy định những vấn đề được luật, nghị quyết của Quốc hội giao.
 
-### Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI
+### Chương III. XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 #### Mục 1. LẬP CHƯƠNG TRÌNH XÂY DỰNG LUẬT, PHÁP LỆNH
 

@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:01.752908186+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-bnnptnt-19996.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 465 + 466 ngày 10/07/2016](https://congbao.chinhphu.vn/cong-bao/465-466-19990.htm)
 - Bản gốc `15_2016_TT-BNNPTNT(14468).pdf`: lưu tại `raw/congbao/19996/15_2016_TT-BNNPTNT-14468-.pdf`, sha256 `124e7bb079dfc286ecc400217a50094ce5fb3abedd51fde8725f51bd75d678d5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -524,11 +524,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "QUYẾT ĐỊNH CHO TRỞ LẠI QUỐC TỊCH VIỆT NAM"
-      ]
+      "tieu_de": "HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM, QUYẾT ĐỊNH CHO TRỞ LẠI QUỐC TỊCH VIỆT NAM",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -559,10 +556,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THAY ĐỔI QUỐC TỊCH",
-      "noi_dung": [
-        "CỦA NGƯỜI CHƯA THÀNH NIÊN VÀ CỦA CON NUÔI"
-      ]
+      "tieu_de": "THAY ĐỔI QUỐC TỊCH CỦA NGƯỜI CHƯA THÀNH NIÊN VÀ CỦA CON NUÔI"
     },
     {
       "kind": "dieu",
@@ -601,10 +595,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRÁCH NHIỆM CỦA",
-      "noi_dung": [
-        "CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH"
     },
     {
       "kind": "dieu",

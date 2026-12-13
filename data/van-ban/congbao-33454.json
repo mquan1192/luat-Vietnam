@@ -186,11 +186,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VỀ PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ PHÒNG, CHỐNG HIV/AIDS",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -263,11 +260,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG PHÒNG, CHỐNG HIV/AIDS",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -382,11 +376,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÁC BIỆN PHÁP XÃ HỘI KHÁC",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP XÃ HỘI KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -430,10 +421,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ TRONG PHÒNG, CHỐNG HIV/AIDS"
     },
     {
       "kind": "muc",
@@ -547,11 +535,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TRONG PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -701,10 +686,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN",
-      "noi_dung": [
-        "BIỆN PHÁP PHÒNG, CHỐNG HIV/AIDS"
-      ]
+      "tieu_de": "CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN BIỆN PHÁP PHÒNG, CHỐNG HIV/AIDS"
     },
     {
       "kind": "dieu",

@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:41:32.221632963+00:00
   - Điều 32. Hiệu lực Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng ký chuyển giao công nghệ
   - Điều 33. Gia hạn, sửa đổi, bổ sung nội dung chuyển giao công nghệ
   - Điều 34. Nghĩa vụ bảo mật trong việc cấp Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng ký chuyển giao công nghệ
-- **Chương IV. BIỆN PHÁP KHUYẾN KHÍCH CHUYỂN GIAO CÔNG NGHỆ,**
+- **Chương IV. BIỆN PHÁP KHUYẾN KHÍCH CHUYỂN GIAO CÔNG NGHỆ, PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ**
 - **Mục 1. THÚC ĐẨY ỨNG DỤNG, ĐỔI MỚI CÔNG NGHỆ**
   - Điều 35. Hỗ trợ, khuyến khích tổ chức, cá nhân ứng dụng, đổi mới công nghệ
   - Điều 35a. Nhà nước mua và phổ biến công nghệ
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:41:32.221632963+00:00
   - Điều 46. Quyền của tổ chức, cá nhân kinh doanh dịch vụ chuyển giao công nghệ
   - Điều 47. Nghĩa vụ của tổ chức, cá nhân kinh doanh dịch vụ chuyển giao công nghệ
   - Điều 48. Tổ chức thực hiện hoạt động đánh giá, thẩm định giá, giám định công nghệ
-- **Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NÔNG THÔN,**
+- **Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NÔNG THÔN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN**
   - Điều 49. Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
   - Điều 50. Trách nhiệm của tổ chức, cá nhân trong hoạt động chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
   - Điều 51. Trách nhiệm của cơ quan quản lý nhà nước trong hoạt động chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
@@ -783,9 +783,7 @@ _32/VBHN-VPQH · Chương III_
 
 Cơ quan, cá nhân có trách nhiệm trong việc cấp Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng ký chuyển giao công nghệ có trách nhiệm giữ bí mật thông tin hồ sơ.
 
-### Chương IV. BIỆN PHÁP KHUYẾN KHÍCH CHUYỂN GIAO CÔNG NGHỆ,
-
-PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ
+### Chương IV. BIỆN PHÁP KHUYẾN KHÍCH CHUYỂN GIAO CÔNG NGHỆ, PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ
 
 #### Mục 1. THÚC ĐẨY ỨNG DỤNG, ĐỔI MỚI CÔNG NGHỆ
 
@@ -999,11 +997,7 @@ _32/VBHN-VPQH · Chương IV > Mục 3_
 
 3. Chính phủ quy định cụ thể thẩm quyền, trình tự, thủ tục, điều kiện cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ; điều kiện đặc thù về nhân lực, cơ sở vật chất - kỹ thuật đối với tổ chức thực hiện hoạt động thẩm định giá công nghệ.
 
-#### Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NÔNG THÔN,
-
-MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI
-
-KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN
+#### Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NÔNG THÔN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN
 
 ##### Điều 49. Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
 

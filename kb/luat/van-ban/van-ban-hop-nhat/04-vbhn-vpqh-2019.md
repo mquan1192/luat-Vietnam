@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:12.541041522+00:00
 - Đăng trên: [Công báo số 303 + 304 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/303-304-28602.htm)
 - Bản gốc `2019_303 + 304_04-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_303 + 304_04-VBHN-VPQH.doc`: lưu tại `raw/congbao/28606/2019_303---304_04-VBHN-VPQH.doc`, sha256 `54e5a0be3c5fc39cc2fe6f2d973e0be5d1be692f63a59515b8062c984426f07d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T06:01:12.541041522+00:00
   - Điều 3
   - Điều 4
   - Điều 5
-- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN**
   - Điều 6
   - Điều 7
   - Điều 8
@@ -154,9 +154,7 @@ c) Xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, xúc phạm
 
 4. Lợi dụng hoạt động nghiệp vụ thư viện để truyền bá trái phép những nội dung quy định tại Điều này.
 
-### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
-
-TRONG HOẠT ĐỘNG THƯ VIỆN
+### Chương II. QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THƯ VIỆN
 
 ##### Điều 6
 

@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:36:26.690431078+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2015-tt-bldtbxh-16345.htm> (tải lúc 13/12/2026 12:36 (giờ VN))
 - Đăng trên: [Công báo số 969 + 970 ngày 04/09/2015](https://congbao.chinhphu.vn/cong-bao/969-970-16344.htm)
 - Bản gốc `2015_969 + 970-28_2015_TT-BLĐTBXH.pdf`: lưu tại `raw/congbao/16345/2015_969---970-28_2015_TT-BLĐTBXH.pdf`, sha256 `bcb7af7542ca0507f0f5707bffba00e108f6d4d1e9e61a1593d9d5953219c8d5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:56:09.804005728+00:00
 - Đăng trên: [Công báo số 355 + 356 ngày 08/02/2023](https://congbao.chinhphu.vn/cong-bao/355-356-38773.htm)
 - Bản gốc `2023_355 + 356_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_355 + 356_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/38776/2023_355---356_15-VBHN-VPQH.doc`, sha256 `94bdce717cefb539d3ca95d4b4647d6ad2aeb4841f90b8c37f1d0c6c4d50be51`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:56:09.804005728+00:00
   - Điều 8. Thẩm quyền quản lý nhà nước trong lĩnh vực giá
   - Điều 9. Thanh tra chuyên ngành về giá
   - Điều 10. Hành vi bị cấm trong lĩnh vực giá
-- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT,**
+- **Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ**
   - Điều 11. Quyền của tổ chức, cá nhân sản xuất, kinh doanh
   - Điều 12. Nghĩa vụ của tổ chức, cá nhân sản xuất, kinh doanh
   - Điều 13. Quyền của người tiêu dùng
@@ -311,9 +311,7 @@ b) Cung cấp không chính xác, không trung thực, không đầy đủ, khô
 
 c) Mua chuộc, hối lộ, thông đồng với thẩm định viên về giá, doanh nghiệp thẩm định giá để làm sai lệch kết quả thẩm định giá.
 
-### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT,
-
-KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
+### Chương II. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH VÀ NGƯỜI TIÊU DÙNG TRONG LĨNH VỰC GIÁ
 
 ##### Điều 11. Quyền của tổ chức, cá nhân sản xuất, kinh doanh
 

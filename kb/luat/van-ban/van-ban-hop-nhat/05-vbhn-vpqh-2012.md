@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T06:07:10.451204085+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-16808.htm> (tải lúc 13/12/2026 13:07 (giờ VN))
 - Đăng trên: [Công báo số 605 + 606 ngày 27/09/2012](https://congbao.chinhphu.vn/cong-bao/605-606-16805.htm)
 - Bản gốc `2012_605 + 606-05_VBHN-VPQH.pdf`: lưu tại `raw/congbao/16808/2012_605---606-05_VBHN-VPQH.pdf`, sha256 `c41eda001bebab0fd245317b5da9ed08c2a198e58ed0c4662b5d9ea0dc5e0df3`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

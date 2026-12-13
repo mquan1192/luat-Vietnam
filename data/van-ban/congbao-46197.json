@@ -223,20 +223,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ",
-      "noi_dung": [
-        "TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH;",
-        "CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ"
-      ]
+      "tieu_de": "CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH; CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -335,11 +328,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -482,11 +472,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -674,10 +661,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ,",
-      "noi_dung": [
-        "BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ"
-      ]
+      "tieu_de": "CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ, BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ"
     },
     {
       "kind": "dieu",
@@ -712,11 +696,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ,",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -775,11 +756,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN",
-      "vi_tri": "Chương VII",
-      "noi_dung": [
-        "TRONG TỐ TỤNG HÌNH SỰ"
-      ]
+      "tieu_de": "CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN TRONG TỐ TỤNG HÌNH SỰ",
+      "vi_tri": "Chương VII"
     },
     {
       "kind": "dieu",
@@ -812,11 +790,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ CHO NGƯỜI PHIÊN DỊCH",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH"
-      ]
+      "tieu_de": "CHI PHÍ CHO NGƯỜI PHIÊN DỊCH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -856,11 +831,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "TRONG TỐ TỤNG HÌNH SỰ"
-      ]
+      "tieu_de": "CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT TRONG TỐ TỤNG HÌNH SỰ",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -888,12 +860,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
-        "THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP"
-      ]
+      "tieu_de": "CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",
@@ -956,13 +924,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA",
-      "vi_tri": "Chương IX",
-      "noi_dung": [
-        "NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH",
-        "THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI",
-        "CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI"
-      ]
+      "tieu_de": "CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI",
+      "vi_tri": "Chương IX"
     },
     {
       "kind": "dieu",
@@ -995,10 +958,7 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP",
-      "noi_dung": [
-        "GIẢI QUYẾT VỤ VIỆC, VỤ ÁN"
-      ]
+      "tieu_de": "CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN"
     },
     {
       "kind": "dieu",

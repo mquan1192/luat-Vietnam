@@ -706,11 +706,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ",
-      "noi_dung": [
-        "HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC",
-        "TẠI DOANH NGHIỆP"
-      ]
+      "tieu_de": "GIÁM SÁT, KIỂM TRA, THANH TRA, ĐÁNH GIÁ HIỆU QUẢ HOẠT ĐỘNG QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
     },
     {
       "kind": "muc",
@@ -825,12 +821,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC,",
-        "KIỂM SOÁT VIÊN"
-      ]
+      "tieu_de": "ĐÁNH GIÁ DOANH NGHIỆP, NGƯỜI ĐẠI DIỆN CHỦ SỞ HỮU TRỰC TIẾP, NGƯỜI ĐẠI DIỆN PHẦN VỐN NHÀ NƯỚC, KIỂM SOÁT VIÊN",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",

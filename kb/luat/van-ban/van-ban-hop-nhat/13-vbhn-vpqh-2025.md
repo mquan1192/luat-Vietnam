@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:49:44.179023929+00:00
 - Bản gốc `2025_521 + 522_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/44436/2025_521---522_13-VBHN-VPQH.doc`, sha256 `60a5602cf8273a278c7d2106be41aa4686c0130f73f00b1e468092dc129f412f`
 - Bản gốc `2025_523 + 524_13-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_523 + 524_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/44436/2025_523---524_13-VBHN-VPQH.doc`, sha256 `6141576473020611d2aa19179cde68f16e3bd78aaf2d539aebdc58e8fbbb8302`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:49:44.179023929+00:00
   - Điều 20. Nhiệm vụ, quyền hạn của đơn vị quân đội trong thi hành án hình sự
   - Điều 21. Nhiệm vụ, quyền hạn của Tòa án trong thi hành án hình sự
 - **Chương III. THI HÀNH ÁN PHẠT TÙ**
-- **Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ**
+- **Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN**
   - Điều 22. Quyết định thi hành án phạt tù
   - Điều 23. Thi hành quyết định thi hành án phạt tù
   - Điều 24. Thủ tục hoãn chấp hành án phạt tù
@@ -115,7 +115,7 @@ fetched_at: 2026-12-13T05:49:44.179023929+00:00
   - Điều 72. Trách nhiệm của gia đình người được tha tù trước thời hạn có điều kiện
 - **Mục 4. (được bãi bỏ)**
 - **Chương IV. THI HÀNH ÁN TỬ HÌNH**
-- **Chương V. THI HÀNH ÁN TREO,**
+- **Chương V. THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ**
 - **Mục 1. THI HÀNH ÁN TREO**
 - **Mục 2. THI HÀNH ÁN PHẠT CẢNH CÁO**
 - **Mục 3. THI HÀNH ÁN PHẠT CẢI TẠO KHÔNG GIAM GIỮ**
@@ -579,9 +579,7 @@ _13/VBHN-VPQH · Chương II_
 
 ### Chương III. THI HÀNH ÁN PHẠT TÙ
 
-#### Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ
-
-QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN
+#### Mục 1. THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN
 
 ##### Điều 22. Quyết định thi hành án phạt tù
 
@@ -1773,9 +1771,7 @@ h) Trong thời hạn 03 ngày làm việc kể từ ngày thi hành án, cơ qu
 
 7. Trường hợp cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu tổ chức việc mai táng người bị thi hành án tử hình thì sau 03 năm kể từ ngày thi hành án, thân nhân hoặc người đại diện của người đã bị thi hành án được làm đơn đề nghị cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu nơi đã thi hành án cho nhận hài cốt. Đơn phải ghi rõ họ, tên, địa chỉ người nhận hài cốt; quan hệ với người đã bị thi hành án; cam kết bảo đảm yêu cầu về an ninh, trật tự, vệ sinh môi trường và tự chịu chi phí. Đơn phải có xác nhận của Ủy ban nhân dân cấp xã nơi cư trú, trường hợp người bị thi hành án là người nước ngoài thì đơn đề nghị phải có xác nhận của cơ quan có thẩm quyền hoặc cơ quan đại diện của nước mà người đó mang quốc tịch và phải được dịch ra tiếng Việt. Trong thời hạn 07 ngày kể từ ngày nhận được đơn, cơ quan thi hành án hình sự Công an cấp tỉnh, cơ quan thi hành án hình sự cấp quân khu có trách nhiệm xem xét giải quyết.
 
-### Chương V. THI HÀNH ÁN TREO,
-
-ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ
+### Chương V. THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ
 
 #### Mục 1. THI HÀNH ÁN TREO
 

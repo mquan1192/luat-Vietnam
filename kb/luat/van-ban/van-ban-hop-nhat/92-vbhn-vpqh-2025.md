@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:06.159382608+00:00
 - Đăng trên: [Công báo số 1251 + 1252 ngày 08/09/2025](https://congbao.chinhphu.vn/cong-bao/1251-1252-45991.htm)
 - Bản gốc `2025_1251 + 1252_92-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1251 + 1252_92-VBHN-VPQH.doc`: lưu tại `raw/congbao/45995/2025_1251---1252_92-VBHN-VPQH.doc`, sha256 `a99038133f232b0ad36b98e843aad351c28246aef0b6d77b13f2c3bc95e15080`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:46:06.159382608+00:00
   - Điều 28. Đoàn Thanh niên Cộng sản Hồ Chí Minh
   - Điều 29. Hội Liên hiệp Thanh niên Việt Nam và Hội Sinh viên Việt Nam
   - Điều 30. Chính sách của Nhà nước đối với tổ chức thanh niên
-- **Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM,**
+- **Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH**
   - Điều 31. Trách nhiệm của Mặt trận Tổ quốc Việt Nam
   - Điều 32. Trách nhiệm của tổ chức xã hội
   - Điều 33. Trách nhiệm của tổ chức kinh tế
@@ -454,9 +454,7 @@ _92/VBHN-VPQH · Chương IV_
 
 4. Cơ quan, tổ chức, đơn vị của Nhà nước có trách nhiệm tạo điều kiện để Đoàn Thanh niên Cộng sản Hồ Chí Minh tổ chức hoạt động giám sát, phản biện xã hội trong việc xây dựng và thực hiện chính sách, pháp luật đối với thanh niên.
 
-### Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM,
-
-TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH
+### Chương V. TRÁCH NHIỆM CỦA MẶT TRẬN TỔ QUỐC VIỆT NAM, TỔ CHỨC XÃ HỘI, TỔ CHỨC KINH TẾ, CƠ SỞ GIÁO DỤC, GIA ĐÌNH
 
 ##### Điều 31. Trách nhiệm của Mặt trận Tổ quốc Việt Nam
 

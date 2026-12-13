@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:54.772466831+00:00
 - Đăng trên: [Công báo số 1303 + 1304 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1303-1304-46060.htm)
 - Bản gốc `2025_1303 + 1304_122-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1303 + 1304_122-VBHN-VPQH.doc`: lưu tại `raw/congbao/46062/2025_1303---1304_122-VBHN-VPQH.doc`, sha256 `970c38a590efb9b67bf79c0defa5b71e6d9fc97901a391b64e0491a47c986560`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:44:54.772466831+00:00
   - Điều 13. Miễn nhiệm Hòa giải viên
   - Điều 14. Quyền, nghĩa vụ của Hòa giải viên
   - Điều 15. Khen thưởng, xử lý vi phạm đối với Hòa giải viên
-- **Chương III. TRÌNH TỰ, THỦ TỤC HÒA GIẢI, ĐỐI THOẠI**
+- **Chương III. TRÌNH TỰ, THỦ TỤC HÒA GIẢI, ĐỐI THOẠI VÀ CÔNG NHẬN KẾT QUẢ HÒA GIẢI, ĐỐI THOẠI TẠI TÒA ÁN**
   - Điều 16. Trình tự nhận, xử lý đơn khởi kiện, đơn yêu cầu tại Tòa án và chỉ định Hòa giải viên
   - Điều 17. Lựa chọn, chỉ định Hòa giải viên
   - Điều 18. Từ chối hòa giải, đối thoại, thay đổi Hòa giải viên
@@ -459,9 +459,7 @@ Trường hợp không đồng ý với quyết định giải quyết khiếu n
 
 6. Chánh án Tòa án nhân dân tối cao quy định chi tiết Điều này.
 
-### Chương III. TRÌNH TỰ, THỦ TỤC HÒA GIẢI, ĐỐI THOẠI
-
-VÀ CÔNG NHẬN KẾT QUẢ HÒA GIẢI, ĐỐI THOẠI TẠI TÒA ÁN
+### Chương III. TRÌNH TỰ, THỦ TỤC HÒA GIẢI, ĐỐI THOẠI VÀ CÔNG NHẬN KẾT QUẢ HÒA GIẢI, ĐỐI THOẠI TẠI TÒA ÁN
 
 ##### Điều 16. Trình tự nhận, xử lý đơn khởi kiện, đơn yêu cầu tại Tòa án và chỉ định Hòa giải viên
 

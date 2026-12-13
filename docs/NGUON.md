@@ -8,6 +8,20 @@ Kiểm tra truy cập ngày 13/12/2026 từ môi trường thu thập (máy ch�
 | CSDL quốc gia về pháp luật, <https://vbpl.vn> | Nguồn đầy đủ nhất, có tình trạng hiệu lực, cấu trúc tới điều / khoản / điểm; vận hành bản mới từ 23/4/2026 | HTTP 403 kèm trang kiểm tra JavaScript chống bot | Chưa dùng |
 | Bộ pháp điển, <https://phapdien.moj.gov.vn> | Pháp điển theo chủ đề | Máy chủ ngắt kết nối (connection reset) | Chưa dùng |
 
+## Độ phủ của Công báo (ghi nhận 13/12/2026)
+
+Danh sách loại "Luật" trên Công báo đã đi hết (435 văn bản) nhưng thiếu nhiều năm: 2018 có 7 luật, 2019 có 7, 2021 không có. `luat thieu` cho thấy 181 số hiệu luật được viện dẫn mà kho chưa có, ví dụ 35/2018/QH14 (120 văn bản nhắc tới). Vậy Công báo không đủ làm nguồn duy nhất.
+
+Nguồn bổ sung: Hệ thống văn bản Chính phủ, <https://vanban.chinhphu.vn> (Công báo cũng liên kết tới). Kiểm ngày 13/12/2026: HTTP 200, `robots.txt` cho phép mọi đường dẫn.
+
+Ghi nhận khi đọc (bộ đọc `luat vanban`):
+
+- Danh sách văn bản quy phạm: `/he-thong-van-ban?classid=1&mode=1`, trang ASP.NET. Lọc cơ quan (Quốc hội mã 1, UBTVQH 163, Chủ tịch nước 169) và năm bằng POST kèm `__VIEWSTATE`; sang trang bằng `__doPostBack(grvDocument, Page$N)`, 50 dòng mỗi trang dù chọn 500.
+- Trang văn bản: `/?pageid=27160&docid=<mã>&classid=1`, thuộc tính trong bảng `div.Content` (Số ký hiệu, Ngày ban hành dạng dd-mm-yyyy, Ngày có hiệu lực, Loại, Cơ quan, Người ký, Trích yếu), file ở `.rp-file a.view-file` (datafiles.chinhphu.vn).
+- File: PDF (văn bản gần đây có lớp chữ; năm 2018–2021 nhiều bản là scan), văn bản cũ là `.doc` hoặc `.rtf`.
+- Lần thu 13/12/2026: luật của Quốc hội 1992–2026, 228 văn bản mới (352 số hiệu đã có từ Công báo được bỏ qua), 0 lỗi, khoảng 620 yêu cầu HTTP. 32 file PDF scan được OCR. Trích yếu ghi "Bộ Luật" viết hoa chữ L, bộ lọc so không phân biệt hoa thường.
+- Chất lượng OCR: đúng phần lớn chữ, sai rải rác dấu và số (vd. "QH!2" thay "QH12"); Bộ luật Lao động 45/2019/QH14 tách được 216/220 điều. Trang KB của văn bản OCR có cảnh báo.
+
 ## Hướng xử lý vbpl.vn
 
 Không viết mã để vượt lớp chống bot. Hai hướng hợp lệ, theo thứ tự đề xuất:

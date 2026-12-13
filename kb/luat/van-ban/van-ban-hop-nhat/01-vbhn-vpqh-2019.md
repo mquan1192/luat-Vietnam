@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:14.530986640+00:00
 - Đăng trên: [Công báo số 303 + 304 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/303-304-28602.htm)
 - Bản gốc `2019_303 + 304_01-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_303 + 304_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/28605/2019_303---304_01-VBHN-VPQH.doc`, sha256 `0b97861a1f558858eb8c910092429c298e7b156248106d03c3faf6b49f27069d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -46,12 +46,12 @@ fetched_at: 2026-12-13T06:01:14.530986640+00:00
   - Điều 9. Hoạt động của cơ sở công nghiệp động viên
   - Điều 10. Tổ chức, cá nhân tham gia hoạt động công nghiệp quốc phòng
   - Điều 11. Đặt hàng quốc phòng
-- **Chương III. KẾ HOẠCH XÂY DỰNG VÀ PHÁT TRIỂN**
+- **Chương III. KẾ HOẠCH XÂY DỰNG VÀ PHÁT TRIỂN CÔNG NGHIỆP QUỐC PHÒNG**
   - Điều 12. Kế hoạch xây dựng và phát triển công nghiệp quốc phòng
   - Điều 13. Thẩm quyền phê duyệt kế hoạch xây dựng và phát triển công nghiệp quốc phòng
   - Điều 14. Xây dựng, phê duyệt và tổ chức thực hiện chương trình, dự án đầu tư về công nghiệp quốc phòng
   - Điều 15. Thanh tra, kiểm tra việc thực hiện kế hoạch, chương trình, dự án đầu tư về công nghiệp quốc phòng
-- **Chương IV. NGUỒN LỰC XÂY DỰNG VÀ PHÁT TRIỂN**
+- **Chương IV. NGUỒN LỰC XÂY DỰNG VÀ PHÁT TRIỂN CÔNG NGHIỆP QUỐC PHÒNG**
   - Điều 16. Nguồn vốn đầu tư phát triển công nghiệp quốc phòng
   - Điều 17. Nhân lực phục vụ công nghiệp quốc phòng
   - Điều 18. Nhập khẩu và dự trữ vật tư kỹ thuật cho công nghiệp quốc phòng
@@ -222,9 +222,7 @@ _01/VBHN-VPQH · Chương II_
 
 2. Bộ Quốc phòng thực hiện đặt hàng quốc phòng với tổ chức, cá nhân để sản xuất và cung ứng các sản phẩm, dịch vụ phục vụ quốc phòng, an ninh theo quyết định của Thủ tướng Chính phủ.
 
-### Chương III. KẾ HOẠCH XÂY DỰNG VÀ PHÁT TRIỂN
-
-CÔNG NGHIỆP QUỐC PHÒNG
+### Chương III. KẾ HOẠCH XÂY DỰNG VÀ PHÁT TRIỂN CÔNG NGHIỆP QUỐC PHÒNG
 
 ##### Điều 12. Kế hoạch xây dựng và phát triển công nghiệp quốc phòng
 
@@ -276,9 +274,7 @@ _01/VBHN-VPQH · Chương III_
 
 Bộ Kế hoạch và Đầu tư, Bộ Quốc phòng, Bộ Công Thương, Bộ Tài chính và bộ, ngành có liên quan trong phạm vi nhiệm vụ, quyền hạn của mình tổ chức thanh tra, kiểm tra việc thực hiện xây dựng và phát triển công nghiệp quốc phòng trong quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược, công nghiệp quốc phòng, kế hoạch, chương trình, dự án đầu tư về công nghiệp quốc phòng.
 
-### Chương IV. NGUỒN LỰC XÂY DỰNG VÀ PHÁT TRIỂN
-
-CÔNG NGHIỆP QUỐC PHÒNG
+### Chương IV. NGUỒN LỰC XÂY DỰNG VÀ PHÁT TRIỂN CÔNG NGHIỆP QUỐC PHÒNG
 
 ##### Điều 16. Nguồn vốn đầu tư phát triển công nghiệp quốc phòng
 

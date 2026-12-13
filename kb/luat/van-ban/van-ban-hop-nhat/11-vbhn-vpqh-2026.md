@@ -60,7 +60,7 @@ fetched_at: 2026-12-13T05:42:18.224288831+00:00
   - Điều 25. Bán thuốc lá
   - Điều 26. Các biện pháp phòng, chống thuốc lá nhập lậu, thuốc lá giả
   - Điều 27. Trách nhiệm phòng, chống thuốc lá nhập lậu, thuốc lá giả
-- **Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ**
+- **Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ**
   - Điều 28. (được bãi bỏ)
   - Điều 29. (được bãi bỏ)
   - Điều 30. (được bãi bỏ)
@@ -541,9 +541,7 @@ _11/VBHN-VPQH · Chương III_
 
 3. Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương có trách nhiệm bảo đảm kinh phí cho công tác phòng, chống thuốc lá nhập lậu, thuốc lá giả.
 
-### Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ
-
-PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ
+### Chương IV. CÁC ĐIỀU KIỆN BẢO ĐẢM ĐỂ PHÒNG, CHỐNG TÁC HẠI CỦA THUỐC LÁ
 
 ##### Điều 28. (được bãi bỏ)
 

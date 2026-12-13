@@ -555,10 +555,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ",
-      "noi_dung": [
-        "VÀ CUNG CẤP THÔNG TIN QUY HOẠCH"
-      ]
+      "tieu_de": "THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH"
     },
     {
       "kind": "muc",
@@ -1175,9 +1172,8 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH MỤC CÁC QUY HOẠCH",
+      "tieu_de": "DANH MỤC CÁC QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH",
       "noi_dung": [
-        "CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH",
         "| STT | TÊN QUY HOẠCH | VĂN BẢN QUY ĐỊNH |",
         "| 1a. | Quy hoạch sử dụng đất cấp tỉnh | Luật Đất đai số 31/2024/QH15 |",
         "| 1. | Quy hoạch sử dụng đất cấp huyện | Luật Đất đai số 45/2013/QH13 |",
@@ -1224,9 +1220,8 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH",
+      "tieu_de": "DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG",
       "noi_dung": [
-        "LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG",
         "| TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |",
         "| 1. | Bộ luật Hàng hải Việt Nam số 95/2015/QH13 | Khoản 2 Điều 7, khoản 12 Điều 12, Điều 44, Điều 46, khoản 1 Điều 48, Điều 81, điểm a và điểm b khoản 1 Điều 82, khoản 1 Điều 88, khoản 1 Điều 92, điểm đ khoản 1 Điều 126 |",
         "| 2. | Luật Giao thông đường thủy nội địa số 23/2004/QH11 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật Giao thông đường thủy nội địa số 48/2014/QH13 | Khoản 1 Điều 3, Điều 10, khoản 3 Điều 13, khoản 4 Điều 99, khoản 2 Điều 100 |",

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:17.037725902+00:00
 - Đăng trên: [Công báo số 1257 + 1258 ngày 29/11/2023](https://congbao.chinhphu.vn/cong-bao/1257-1258-40514.htm)
 - Bản gốc `2023_1257 + 1258_30-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1257 + 1258_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/40515/2023_1257---1258_30-VBHN-VPQH.doc`, sha256 `ab0a0437b1051d8c30914f7655235fcc53a73487a680ea0689436a135c26f3ef`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -87,11 +87,11 @@ fetched_at: 2026-12-13T05:53:17.037725902+00:00
   - Điều 41. Thủ tục giải quyết cho thường trú
   - Điều 42. Giải quyết cho thường trú đối với người không quốc tịch
   - Điều 43. Cấp đổi, cấp lại thẻ thường trú
-- **Chương VII. QUYỀN, NGHĨA VỤ CỦA NGƯỜI NƯỚC NGOÀI;**
+- **Chương VII. QUYỀN, NGHĨA VỤ CỦA NGƯỜI NƯỚC NGOÀI; QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
   - Điều 44. Quyền, nghĩa vụ của người nước ngoài
   - Điều 45. Quyền, trách nhiệm của cơ quan, tổ chức, cá nhân mời, bảo lãnh
   - Điều 45a. Trách nhiệm của cơ quan, tổ chức, cá nhân khác có liên quan
-- **Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC VỀ**
+- **Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC VỀ NHẬP CẢNH, XUẤT CẢNH, QUÁ CẢNH, CƯ TRÚ CỦA NGƯỜI NƯỚC NGOÀI TẠI VIỆT NAM**
   - Điều 46. Trách nhiệm của Chính phủ
   - Điều 47. Trách nhiệm của Bộ Công an
   - Điều 48. Trách nhiệm của Bộ Ngoại giao
@@ -928,9 +928,7 @@ d) Giấy tờ chứng minh nội dung thay đổi ghi trong thẻ thường tr�
 
 3. Trong thời hạn 20 ngày kể từ ngày nhận đủ hồ sơ, Công an tỉnh, thành phố trực thuộc Trung ương nơi người nước ngoài thường trú cấp lại thẻ.
 
-### Chương VII. QUYỀN, NGHĨA VỤ CỦA NGƯỜI NƯỚC NGOÀI;
-
-QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
+### Chương VII. QUYỀN, NGHĨA VỤ CỦA NGƯỜI NƯỚC NGOÀI; QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN
 
 ##### Điều 44. Quyền, nghĩa vụ của người nước ngoài
 
@@ -1002,11 +1000,7 @@ _30/VBHN-VPQH · Chương VII_
 
 2. Cơ quan, tổ chức, cá nhân phát hiện dấu hiệu vi phạm pháp luật về nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam phải thông báo ngay cho cơ quan Công an nơi gần nhất; trường hợp phát hiện dấu hiệu vi phạm trong khu vực biên giới phải thông báo ngay cho cơ quan Công an hoặc đồn, trạm Biên phòng nơi gần nhất.
 
-### Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC VỀ
-
-NHẬP CẢNH, XUẤT CẢNH, QUÁ CẢNH, CƯ TRÚ
-
-CỦA NGƯỜI NƯỚC NGOÀI TẠI VIỆT NAM
+### Chương VIII. TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC VỀ NHẬP CẢNH, XUẤT CẢNH, QUÁ CẢNH, CƯ TRÚ CỦA NGƯỜI NƯỚC NGOÀI TẠI VIỆT NAM
 
 ##### Điều 46. Trách nhiệm của Chính phủ
 

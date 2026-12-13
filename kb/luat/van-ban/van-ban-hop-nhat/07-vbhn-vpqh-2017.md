@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
 - Đăng trên: [Công báo số 349 + 350 ngày 07/02/2018](https://congbao.chinhphu.vn/cong-bao/349-350-25804.htm)
 - Bản gốc `2018_349 + 350_07-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_349 + 350_07-VBHN-VPQH.doc`: lưu tại `raw/congbao/25806/2018_349---350_07-VBHN-VPQH.doc`, sha256 `39dac54e794a9784c498defd2beb7adf59874ad4ac2fd2a38333eb134f137598`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -79,7 +79,7 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
   - Điều 40. Hệ thống kiểm soát nội bộ
   - Điều 41. Kiểm toán nội bộ
   - Điều 42. Kiểm toán độc lập
-- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY**
+- **Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN**
   - Điều 43. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
   - Điều 44. Ban kiểm soát và cơ cấu Ban kiểm soát
   - Điều 45. Nhiệm vụ, quyền hạn của Ban kiểm soát
@@ -104,12 +104,12 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
   - Điều 63. Nhiệm vụ, quyền hạn của Hội đồng quản trị
   - Điều 64. Quyền, nghĩa vụ của Chủ tịch Hội đồng quản trị
   - Điều 65. Quyền, nghĩa vụ của thành viên Hội đồng quản trị
-- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN**
+- **Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN**
   - Điều 66. Nhiệm vụ, quyền hạn của chủ sở hữu
   - Điều 67. Nhiệm vụ, quyền hạn của Hội đồng thành viên
   - Điều 68. Quyền, nghĩa vụ của Chủ tịch Hội đồng thành viên
   - Điều 69. Quyền, nghĩa vụ của thành viên Hội đồng thành viên
-- **Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN**
+- **Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
   - Điều 70. Thành viên góp vốn, nhiệm vụ, quyền hạn của thành viên góp vốn
   - Điều 71. Chuyển nhượng phần vốn góp, mua lại phần vốn góp
   - Điều 72. Hội đồng thành viên
@@ -173,12 +173,12 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
   - Điều 120. Cấp tín dụng của tổ chức tài chính vi mô
   - Điều 121. Mở tài khoản của tổ chức tài chính vi mô
   - Điều 122. Hoạt động khác của tổ chức tài chính vi mô
-- **Mục 7. HOẠT ĐỘNG CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Mục 7. HOẠT ĐỘNG CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI TẠI VIỆT NAM**
   - Điều 123. Nội dung hoạt động của chi nhánh ngân hàng nước ngoài
-- **Chương V. VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC TÍN DỤNG NƯỚC NGOÀI,**
+- **Chương V. VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC TÍN DỤNG NƯỚC NGOÀI, TỔ CHỨC NƯỚC NGOÀI KHÁC CÓ HOẠT ĐỘNG NGÂN HÀNG**
   - Điều 124. Thành lập văn phòng đại diện
   - Điều 125. Nội dung hoạt động của văn phòng đại diện
-- **Chương VI. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG**
+- **Chương VI. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG**
   - Điều 126. Những trường hợp không được cấp tín dụng
   - Điều 127. Hạn chế cấp tín dụng
   - Điều 128. Giới hạn cấp tín dụng
@@ -200,7 +200,7 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
   - Điều 142. Báo cáo của công ty kiểm soát
   - Điều 143. Công khai báo cáo tài chính
   - Điều 144. Chuyển lợi nhuận, chuyển tài sản ra nước ngoài
-- **Chương VIII. KIỂM SOÁT ĐẶC BIỆT, TỔ CHỨC LẠI, PHÁ SẢN, GIẢI THỂ,**
+- **Chương VIII. KIỂM SOÁT ĐẶC BIỆT, TỔ CHỨC LẠI, PHÁ SẢN, GIẢI THỂ, THANH LÝ TỔ CHỨC TÍN DỤNG**
 - **Mục 1. KIỂM SOÁT ĐẶC BIỆT**
   - Điều 145. Trường hợp đặt tổ chức tín dụng vào kiểm soát đặc biệt
   - Điều 145a. Quyết định đặt tổ chức tín dụng vào kiểm soát đặc biệt
@@ -238,7 +238,7 @@ fetched_at: 2026-12-13T06:04:15.019635251+00:00
   - Điều 152a. Xây dựng và phê duyệt phương án phá sản
   - Điều 152b. Nội dung phương án phá sản
   - Điều 152c. Tổ chức thực hiện phương án phá sản
-- **Mục 2. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ,**
+- **Mục 2. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ, PHONG TỎA VỐN, TÀI SẢN**
   - Điều 153. Tổ chức lại tổ chức tín dụng
   - Điều 154. Giải thể tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
   - Điều 155. Phá sản tổ chức tín dụng
@@ -1037,9 +1037,7 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 4. Việc kiểm toán độc lập đối với tổ chức tín dụng là hợp tác xã thực hiện theo quy định tại khoản 3 Điều 75 của Luật này.
 
-#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY
-
-CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
+#### Mục 2. QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
 ##### Điều 43. Hội đồng quản trị, Hội đồng thành viên và cơ cấu Hội đồng quản trị, Hội đồng thành viên
 
@@ -1553,9 +1551,7 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 
 7. Các quyền, nghĩa vụ khác theo quy định tại Điều lệ của tổ chức tín dụng.
 
-#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN
-
-MỘT THÀNH VIÊN
+#### Mục 4. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN
 
 ##### Điều 66. Nhiệm vụ, quyền hạn của chủ sở hữu
 
@@ -1673,9 +1669,7 @@ _07/VBHN-VPQH · Chương III > Mục 4_
 
 7. Các quyền, nghĩa vụ khác theo quy định tại Điều lệ của tổ chức tín dụng.
 
-#### Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN
-
-HAI THÀNH VIÊN TRỞ LÊN
+#### Mục 5. TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
 
 ##### Điều 70. Thành viên góp vốn, nhiệm vụ, quyền hạn của thành viên góp vốn
 
@@ -2479,9 +2473,7 @@ _07/VBHN-VPQH · Chương IV > Mục 6_
 
 4. Làm đại lý cung ứng dịch vụ bảo hiểm.
 
-#### Mục 7. HOẠT ĐỘNG CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
-
-TẠI VIỆT NAM
+#### Mục 7. HOẠT ĐỘNG CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI TẠI VIỆT NAM
 
 ##### Điều 123. Nội dung hoạt động của chi nhánh ngân hàng nước ngoài
 
@@ -2497,9 +2489,7 @@ b) Hoạt động mà ngân hàng nước ngoài không được phép thực hi
 
 3. Ngân hàng Nhà nước quy định cụ thể nội dung hoạt động trong Giấy phép cấp cho chi nhánh ngân hàng nước ngoài theo quy định của Luật này, phù hợp với quy mô, loại hình, lĩnh vực hoạt động của ngân hàng nước ngoài.
 
-### Chương V. VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC TÍN DỤNG NƯỚC NGOÀI,
-
-TỔ CHỨC NƯỚC NGOÀI KHÁC CÓ HOẠT ĐỘNG NGÂN HÀNG
+### Chương V. VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC TÍN DỤNG NƯỚC NGOÀI, TỔ CHỨC NƯỚC NGOÀI KHÁC CÓ HOẠT ĐỘNG NGÂN HÀNG
 
 ##### Điều 124. Thành lập văn phòng đại diện
 
@@ -2523,9 +2513,7 @@ Văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ ch�
 
 5. Hoạt động khác phù hợp với quy định của pháp luật Việt Nam.
 
-### Chương VI. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG
-
-CỦA TỔ CHỨC TÍN DỤNG
+### Chương VI. CÁC HẠN CHẾ ĐỂ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG
 
 ##### Điều 126. Những trường hợp không được cấp tín dụng
 
@@ -2825,9 +2813,7 @@ _07/VBHN-VPQH · Chương VII_
 
 4. Việc chuyển tiền và tài sản khác ra nước ngoài quy định tại các khoản 1, 2 và 3 Điều này được thực hiện theo quy định của pháp luật Việt Nam.
 
-### Chương VIII. KIỂM SOÁT ĐẶC BIỆT, TỔ CHỨC LẠI, PHÁ SẢN, GIẢI THỂ,
-
-THANH LÝ TỔ CHỨC TÍN DỤNG
+### Chương VIII. KIỂM SOÁT ĐẶC BIỆT, TỔ CHỨC LẠI, PHÁ SẢN, GIẢI THỂ, THANH LÝ TỔ CHỨC TÍN DỤNG
 
 #### Mục 1. KIỂM SOÁT ĐẶC BIỆT
 
@@ -3487,9 +3473,7 @@ _07/VBHN-VPQH · Chương VIII > Mục 1_
 
 3. Việc thực hiện phá sản tổ chức tín dụng được kiểm soát đặc biệt được áp dụng theo quy định của pháp luật về phá sản tổ chức tín dụng.
 
-#### Mục 2. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ,
-
-PHONG TỎA VỐN, TÀI SẢN
+#### Mục 2. TỔ CHỨC LẠI, GIẢI THỂ, PHÁ SẢN, THANH LÝ, PHONG TỎA VỐN, TÀI SẢN
 
 ##### Điều 153. Tổ chức lại tổ chức tín dụng
 

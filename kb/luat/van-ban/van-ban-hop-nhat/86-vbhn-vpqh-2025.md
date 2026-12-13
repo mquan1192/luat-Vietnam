@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:46:21.115812156+00:00
 - Đăng trên: [Công báo số 1125 + 1126 ngày 03/09/2025](https://congbao.chinhphu.vn/cong-bao/1125-1126-45909.htm)
 - Bản gốc `2025_1125 + 1126_86-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1125 + 1126_86-VBHN-VPQH.doc`: lưu tại `raw/congbao/45911/2025_1125---1126_86-VBHN-VPQH.doc`, sha256 `2d3673c65f98f64a855ea4ec6b18dccb269ce0d9b2ef32b2f4a6c636bbddb889`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -74,14 +74,14 @@ fetched_at: 2026-12-13T05:46:21.115812156+00:00
   - Điều 32. Hình thức tổ chức Đoàn công tác của Ủy ban Thường vụ Quốc hội
   - Điều 33. Thành lập, tổ chức và báo cáo kết quả hoạt động của Đoàn công tác trong nước
   - Điều 34. Thành lập, tổ chức và báo cáo kết quả hoạt động của Đoàn công tác nước ngoài
-- **Mục 5. HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN**
+- **Mục 5. HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN NHIỆM VỤ, QUYỀN HẠN CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
   - Điều 35. Giao ban định kỳ của Chủ tịch Quốc hội, các Phó Chủ tịch Quốc hội
   - Điều 36. Giao ban định kỳ của Chủ tịch Quốc hội, Phó Chủ tịch Quốc hội với Tổng Thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, Chủ tịch Hội đồng Dân tộc, Chủ nhiệm Ủy ban của Quốc hội
   - Điều 37. Chủ tịch Quốc hội, Phó Chủ tịch Quốc hội làm việc với Thường trực Hội đồng Dân tộc, Thường trực Ủy ban của Quốc hội, lãnh đạo Văn phòng Quốc hội
   - Điều 38. Chủ tịch Quốc hội, Phó Chủ tịch Quốc hội làm việc với lãnh đạo Bộ, ngành, địa phương, cơ quan, tổ chức, cá nhân
   - Điều 39. Ủy viên Ủy ban Thường vụ Quốc hội làm việc với lãnh đạo Bộ, ngành, địa phương, cơ quan, tổ chức, cá nhân
   - Điều 40. Tiếp khách trong nước, quốc tế
-- **Chương III. QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC**
+- **Chương III. QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
 - **Mục 1. TRONG LĨNH VỰC LẬP PHÁP**
   - Điều 40a. Xây dựng Định hướng lập pháp nhiệm kỳ của Quốc hội
   - Điều 41. Xem xét, thông qua chương trình lập pháp hằng năm, điều chỉnh Chương trình lập pháp hằng năm của Quốc hội
@@ -141,12 +141,12 @@ fetched_at: 2026-12-13T05:46:21.115812156+00:00
   - Điều 85. Xem xét, cho ý kiến về vấn đề liên quan đến công tác đối ngoại
   - Điều 86. Cho ý kiến về các vấn đề liên quan đến điều ước quốc tế
   - Điều 87. Cho ý kiến hoặc xem xét, quyết định các vấn đề quan trọng khác
-- **Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN**
+- **Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI**
   - Điều 88. Các chương trình công tác
   - Điều 89. Xây dựng Chương trình công tác năm, quý của Ủy ban Thường vụ Quốc hội
   - Điều 90. Xây dựng Chương trình công tác của Chủ tịch Quốc hội, Phó Chủ tịch Quốc hội, Ủy viên Ủy ban Thường vụ Quốc hội
   - Điều 91. Triển khai thực hiện và đánh giá việc thực hiện chương trình công tác
-- **Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG**
+- **Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC**
   - Điều 92. Yêu cầu đối với công tác thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
   - Điều 93. Trách nhiệm thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
   - Điều 94. Thông tin phục vụ hoạt động của đại biểu Quốc hội, Đoàn đại biểu Quốc hội
@@ -860,9 +860,7 @@ _86/VBHN-VPQH · Chương II > Mục 4_
 
 Việc thành lập, tổ chức và báo cáo kết quả hoạt động của Đoàn công tác nước ngoài thực hiện theo quy định tại Quy chế hoạt động đối ngoại của Quốc hội do Ủy ban Thường vụ Quốc hội ban hành.
 
-#### Mục 5. HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN
-
-NHIỆM VỤ, QUYỀN HẠN CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
+#### Mục 5. HOẠT ĐỘNG CỦA CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI, ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI KHI THỰC HIỆN NHIỆM VỤ, QUYỀN HẠN CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 ##### Điều 35. Giao ban định kỳ của Chủ tịch Quốc hội, các Phó Chủ tịch Quốc hội
 
@@ -930,9 +928,7 @@ Văn phòng Quốc hội tham mưu, phục vụ việc tiếp khách; ban hành 
 
 2. Hoạt động đón, tiếp khách quốc tế được thực hiện theo quy định tại Quy chế hoạt động đối ngoại của Quốc hội do Ủy ban Thường vụ Quốc hội ban hành và quy định của pháp luật về nghi lễ đối ngoại.
 
-### Chương III. QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC
-
-CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
+### Chương III. QUY TRÌNH, TRÁCH NHIỆM GIẢI QUYẾT CÔNG VIỆC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 #### Mục 1. TRONG LĨNH VỰC LẬP PHÁP
 
@@ -1948,9 +1944,7 @@ d) Tài liệu khác (nếu có).
 
 3. Ủy ban Thường vụ Quốc hội cho ý kiến để trình Quốc hội theo trình tự quy định tại Điều 23 của Quy chế này và kết luận rõ hồ sơ trình đã đủ điều kiện hoặc chưa đủ điều kiện trình Quốc hội; xem xét, quyết định theo trình tự quy định tại Điều 24 của Quy chế này.
 
-### Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN
-
-ỦY BAN THƯỜNG VỤ QUỐC HỘI
+### Chương IV. CHƯƠNG TRÌNH CÔNG TÁC CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI, CHỦ TỊCH QUỐC HỘI, PHÓ CHỦ TỊCH QUỐC HỘI VÀ ỦY VIÊN ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
 ##### Điều 88. Các chương trình công tác
 
@@ -1998,11 +1992,7 @@ _86/VBHN-VPQH · Chương IV_
 
 2. Văn phòng Quốc hội chủ trì, phối hợp với Thường trực Hội đồng Dân tộc, Thường trực Ủy ban của Quốc hội giúp Ủy ban Thường vụ Quốc hội tổng kết, đánh giá kết quả thực hiện chương trình công tác hằng quý, hằng năm.
 
-### Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG
-
-PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI
-
-VÀ CÁC VẤN ĐỀ KHÁC
+### Chương V. CÔNG TÁC THÔNG TIN, TRUYỀN THÔNG PHỤC VỤ HOẠT ĐỘNG CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ CÁC VẤN ĐỀ KHÁC
 
 ##### Điều 92. Yêu cầu đối với công tác thông tin về hoạt động của Ủy ban Thường vụ Quốc hội
 

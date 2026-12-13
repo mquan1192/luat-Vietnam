@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70857&classid=1",
+  "fetched_at": "2026-12-13T08:56:56.087022543Z",
+  "page_sha256": "4c63e91e7746b4dc80247c0cae192a64f5d6df7cbea14721f5deee233a11965c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "18/2008/QH12",
+    "Trích yếu": "Luật Năng lượng nguyên tử"
+  },
+  "files": [
+    {
+      "name": "72896_l18qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/72896_l18qh.doc",
+      "path": "raw/vanban/70857/72896_l18qh.doc",
+      "sha256": "fa3399cea0c184ce9b24d84a687183d8de7721f9a1fa984808b09d660e9534dd",
+      "bytes": 410624,
+      "content_type": "application/msword"
+    }
+  ]
+}

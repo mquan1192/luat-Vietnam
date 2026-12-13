@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29656&classid=1",
+  "fetched_at": "2026-12-13T08:58:33.679677958Z",
+  "page_sha256": "4f46ab50bf9fd40b0c684ae65f294d27acebcfcc66aae077b0615db930f9bb6d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "60/2005/QH11",
+    "Trích yếu": "Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "31574_l60qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31574_l60qh.doc",
+      "path": "raw/vanban/29656/31574_l60qh.doc",
+      "sha256": "fd313679faa856f47cdf62c23d6e4a2a054882a4b721131015341ff9dda459af",
+      "bytes": 555008,
+      "content_type": "application/msword"
+    }
+  ]
+}

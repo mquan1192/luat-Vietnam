@@ -91,7 +91,7 @@ fetched_at: 2026-12-13T05:38:56.826296742+00:00
   - Điều 52. Đấu giá không thành
   - Điều 53. Đấu giá theo thủ tục rút gọn
   - Điều 54. Lưu trữ hồ sơ
-- **Chương IV. ĐẤU GIÁ TÀI SẢN MÀ PHÁP LUẬT QUY ĐỊNH**
+- **Chương IV. ĐẤU GIÁ TÀI SẢN MÀ PHÁP LUẬT QUY ĐỊNH PHẢI ĐẤU GIÁ**
 - **Mục 1. MỘT SỐ QUY ĐỊNH CHUNG**
   - Điều 55. Trình tự, thủ tục đấu giá tài sản mà pháp luật quy định phải đấu giá
   - Điều 56. Lựa chọn tổ chức hành nghề đấu giá tài sản
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:38:56.826296742+00:00
   - Điều 66. Giá dịch vụ đấu giá, chi phí đấu giá tài sản
   - Điều 67. Chi phí dịch vụ làm thủ tục chuyển quyền sở hữu, quyền sử dụng, quản lý tài sản và dịch vụ khác liên quan đến tài sản đấu giá
   - Điều 68. Quản lý, sử dụng giá dịch vụ đấu giá, chi phí đấu giá tài sản, chi phí dịch vụ và các khoản thu khác
-- **Chương VI. XỬ LÝ VI PHẠM, HỦY KẾT QUẢ ĐẤU GIÁ TÀI SẢN,**
+- **Chương VI. XỬ LÝ VI PHẠM, HỦY KẾT QUẢ ĐẤU GIÁ TÀI SẢN, BỒI THƯỜNG THIỆT HẠI**
   - Điều 69. Xử lý vi phạm đối với đấu giá viên, tổ chức hành nghề đấu giá tài sản, Hội đồng đấu giá tài sản, tổ chức mà Nhà nước sở hữu 100% vốn điều lệ do Ngân hàng Nhà nước Việt Nam thành lập để xử lý nợ xấu của tổ chức tín dụng
   - Điều 70. Xử lý vi phạm đối với người tham gia đấu giá, người trúng đấu giá, cá nhân, tổ chức có liên quan
   - Điều 71. Xử lý vi phạm đối với người có tài sản đấu giá
@@ -1389,9 +1389,7 @@ _104/VBHN-VPQH · Chương III_
 
 2. Cá nhân, tổ chức tự nguyện lựa chọn đấu giá theo quy định tại khoản 2 Điều 4 của Luật này quyết định việc lưu trữ hồ sơ, tài liệu đấu giá theo quy định của pháp luật về lưu trữ.
 
-### Chương IV. ĐẤU GIÁ TÀI SẢN MÀ PHÁP LUẬT QUY ĐỊNH
-
-PHẢI ĐẤU GIÁ
+### Chương IV. ĐẤU GIÁ TÀI SẢN MÀ PHÁP LUẬT QUY ĐỊNH PHẢI ĐẤU GIÁ
 
 #### Mục 1. MỘT SỐ QUY ĐỊNH CHUNG
 
@@ -1659,9 +1657,7 @@ _104/VBHN-VPQH · Chương V_
 
 2. Việc quản lý, sử dụng giá dịch vụ đấu giá, chi phí đấu giá tài sản, chi phí dịch vụ và các khoản thu khác của doanh nghiệp đấu giá tài sản được thực hiện theo quy định của pháp luật.
 
-### Chương VI. XỬ LÝ VI PHẠM, HỦY KẾT QUẢ ĐẤU GIÁ TÀI SẢN,
-
-BỒI THƯỜNG THIỆT HẠI
+### Chương VI. XỬ LÝ VI PHẠM, HỦY KẾT QUẢ ĐẤU GIÁ TÀI SẢN, BỒI THƯỜNG THIỆT HẠI
 
 ##### Điều 69. Xử lý vi phạm đối với đấu giá viên, tổ chức hành nghề đấu giá tài sản, Hội đồng đấu giá tài sản, tổ chức mà Nhà nước sở hữu 100% vốn điều lệ do Ngân hàng Nhà nước Việt Nam thành lập để xử lý nợ xấu của tổ chức tín dụng
 

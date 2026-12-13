@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:56:06.821898765+00:00
 - Bản gốc `2023_357 + 358_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/38781/2023_357---358_10-VBHN-VPQH.doc`, sha256 `f47d6a3f2bd07f54b41e7c419d6b96ce9f34a5a9f15eb4b6b63908d17a40581a`
 - Bản gốc `2023_359 + 360_10-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_359 + 360_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/38781/2023_359---360_10-VBHN-VPQH.doc`, sha256 `9e3a46e5befe4c5fb883c808556a282f4acceba5eecdcbabe230883142d4022a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:56:06.821898765+00:00
   - Điều 26. Thủ tục đầu tư theo hình thức góp vốn, mua cổ phần, mua phần vốn góp
   - Điều 27. Đầu tư theo hình thức hợp đồng BCC
   - Điều 28. Nội dung hợp đồng BCC
-- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ**
+- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
   - Điều 30. Thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 31. Thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:56:06.821898765+00:00
   - Điều 34. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 35. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
   - Điều 36. Trình tự, thủ tục chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ**
   - Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 38. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư
   - Điều 39. Thẩm quyền cấp, điều chỉnh và thu hồi Giấy chứng nhận đăng ký đầu tư
@@ -100,12 +100,12 @@ fetched_at: 2026-12-13T05:56:06.821898765+00:00
   - Điều 53. Ngành, nghề cấm đầu tư ra nước ngoài
   - Điều 54. Ngành, nghề đầu tư ra nước ngoài có điều kiện
   - Điều 55. Nguồn vốn đầu tư ra nước ngoài
-- **Mục 2. THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ,**
+- **Mục 2. THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ RA NƯỚC NGOÀI**
   - Điều 56. Thẩm quyền chấp thuận chủ trương đầu tư ra nước ngoài
   - Điều 57. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư ra nước ngoài của Quốc hội
   - Điều 58. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư ra nước ngoài của Thủ tướng Chính phủ
   - Điều 59. Quyết định đầu tư ra nước ngoài
-- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC**
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI**
   - Điều 60. Điều kiện cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
   - Điều 61. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
   - Điều 62. Nội dung Giấy chứng nhận đăng ký đầu tư ra nước ngoài
@@ -748,9 +748,7 @@ g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tra
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
 
-#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ
-
-VÀ LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
 
@@ -990,9 +988,7 @@ Trong thời hạn 35 ngày kể từ ngày nhận được hồ sơ, cơ quan �
 
 6. Ủy ban nhân dân cấp tỉnh xem xét chấp thuận chủ trương đầu tư gồm các nội dung quy định tại khoản 1 Điều 3 của Luật này.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI
-
-GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
 
 ##### Điều 37. Trường hợp thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư
 
@@ -1396,9 +1392,7 @@ _10/VBHN-VPQH · Chương V > Mục 1_
 
 3. Căn cứ mục tiêu chính sách tiền tệ, chính sách quản lý ngoại hối trong từng thời kỳ, Ngân hàng Nhà nước Việt Nam quy định việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Việt Nam cho nhà đầu tư vay vốn bằng ngoại tệ theo quy định tại khoản 2 Điều này để thực hiện hoạt động đầu tư ra nước ngoài.
 
-#### Mục 2. THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ,
-
-QUYẾT ĐỊNH ĐẦU TƯ RA NƯỚC NGOÀI
+#### Mục 2. THỦ TỤC CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 56. Thẩm quyền chấp thuận chủ trương đầu tư ra nước ngoài
 
@@ -1518,9 +1512,7 @@ _10/VBHN-VPQH · Chương V > Mục 2_
 
 3. Nhà đầu tư, cơ quan quyết định việc đầu tư ra nước ngoài quy định tại khoản 1 và khoản 2 Điều này chịu trách nhiệm về quyết định của mình đối với việc đầu tư ra nước ngoài.
 
-#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC
-
-CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 60. Điều kiện cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
 

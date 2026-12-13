@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:59:57.153241985+00:00
 - Đăng trên: [Công báo số 313 + 314 ngày 28/03/2020](https://congbao.chinhphu.vn/cong-bao/313-314-30923.htm)
 - Bản gốc `2020_313 + 314_26-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2020_313 + 314_26-VBHN-VPQH.doc`: lưu tại `raw/congbao/30926/2020_313---314_26-VBHN-VPQH.doc`, sha256 `a8523e56759c1556c91ff5326bccde4ae7d56f8d2820d056d67ccb366b979302`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:59:57.153241985+00:00
   - Điều 28. Thay đổi nội dung, ký kết tiếp, tạm hoãn và chấm dứt hợp đồng làm việc
   - Điều 29. Đơn phương chấm dứt hợp đồng làm việc
   - Điều 30. Giải quyết tranh chấp về hợp đồng làm việc
-- **Mục 3. BỔ NHIỆM, THAY ĐỔI CHỨC DANH NGHỀ NGHIỆP,**
+- **Mục 3. BỔ NHIỆM, THAY ĐỔI CHỨC DANH NGHỀ NGHIỆP, THAY ĐỔI VỊ TRÍ VIỆC LÀM CỦA VIÊN CHỨC**
   - Điều 31. Bổ nhiệm, thay đổi chức danh nghề nghiệp
   - Điều 32. Thay đổi vị trí việc làm
 - **Mục 4. ĐÀO TẠO, BỒI DƯỠNG**
@@ -571,9 +571,7 @@ _26/VBHN-VPQH · Chương III > Mục 2_
 
 Tranh chấp liên quan đến việc ký kết, thực hiện hoặc chấm dứt hợp đồng làm việc được giải quyết theo quy định của pháp luật về lao động.
 
-#### Mục 3. BỔ NHIỆM, THAY ĐỔI CHỨC DANH NGHỀ NGHIỆP,
-
-THAY ĐỔI VỊ TRÍ VIỆC LÀM CỦA VIÊN CHỨC
+#### Mục 3. BỔ NHIỆM, THAY ĐỔI CHỨC DANH NGHỀ NGHIỆP, THAY ĐỔI VỊ TRÍ VIỆC LÀM CỦA VIÊN CHỨC
 
 ##### Điều 31. Bổ nhiệm, thay đổi chức danh nghề nghiệp
 

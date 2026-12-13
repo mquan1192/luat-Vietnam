@@ -414,11 +414,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "QUY HOẠCH XÂY DỰNG VÙNG HUYỆN"
-      ]
+      "tieu_de": "QUY HOẠCH XÂY DỰNG VÙNG LIÊN HUYỆN, QUY HOẠCH XÂY DỰNG VÙNG HUYỆN",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1169,12 +1166,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG,",
-        "NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ"
-      ]
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG, NHÀ THẦU TƯ VẤN VÀ NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",

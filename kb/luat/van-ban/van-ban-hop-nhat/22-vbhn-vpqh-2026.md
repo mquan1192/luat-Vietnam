@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T05:41:53.221919854+00:00
   - Điều 3. Trách nhiệm của Nhà nước
   - Điều 4. Trách nhiệm của các cơ quan Nhà nước, các cơ sở sản xuất, kinh doanh, các đơn vị vũ trang nhân dân
   - Điều 5. Trách nhiệm của các tổ chức xã hội
-- **Chương 2. VỆ SINH TRONG SINH HOẠT VÀ LAO ĐỘNG,**
+- **Chương 2. VỆ SINH TRONG SINH HOẠT VÀ LAO ĐỘNG, VỆ SINH CÔNG CỘNG, PHÒNG VÀ CHỐNG DỊCH BỆNH**
   - Điều 6. Giáo dục vệ sinh
   - Điều 7. Vệ sinh lương thực, thực phẩm, các loại nước uống và rượu
   - Điều 8. Vệ sinh nước và các nguồn nước dùng trong sinh hoạt của Nhân dân
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:41:53.221919854+00:00
   - Điều 16. Vệ sinh trong việc quàn, ướp, chôn, hoả táng, di chuyển thi hài, hài cốt
   - Điều 17. Phòng và chống các bệnh nhiễm khuẩn, bệnh dịch
   - Điều 18. Kiểm dịch
-- **Chương 3. THỂ DỤC THỂ THAO, ĐIỀU DƯỠNG**
+- **Chương 3. THỂ DỤC THỂ THAO, ĐIỀU DƯỠNG VÀ PHỤC HỒI CHỨC NĂNG**
   - Điều 19. Tổ chức hoạt động thể dục thể thao
   - Điều 20. Tổ chức nghỉ ngơi và điều dưỡng
   - Điều 21. Phục hồi chức năng.
@@ -76,10 +76,10 @@ fetched_at: 2026-12-13T05:41:53.221919854+00:00
   - Điều 38. Quản lý sản xuất, lưu thông, xuất khẩu, nhập khẩu thuốc và nguyên liệu làm thuốc
   - Điều 39. Quản lý thuốc độc, thuốc và chất dễ gây nghiện, gây hưng phấn, ức chế tâm thần
   - Điều 40. Chất lượng thuốc
-- **Chương 7. BẢO VỆ SỨC KHOẺ NGƯỜI CAO TUỔI,**
+- **Chương 7. BẢO VỆ SỨC KHOẺ NGƯỜI CAO TUỔI, THƯƠNG BINH, BỆNH BINH, NGƯỜI TÀN TẬT VÀ ĐỒNG BÀO CÁC DÂN TỘC THIỂU SỐ**
   - Điều 41. Bảo vệ sức khoẻ người cao tuổi, thương binh, bệnh binh và người tàn tật
   - Điều 42. Bảo vệ sức khoẻ đồng bào các dân tộc thiểu số
-- **Chương 8. THỰC HIỆN KẾ HOẠCH HOÁ GIA ĐÌNH**
+- **Chương 8. THỰC HIỆN KẾ HOẠCH HOÁ GIA ĐÌNH VÀ BẢO VỆ SỨC KHOẺ PHỤ NỮ, TRẺ EM**
   - Điều 43. Thực hiện kế hoạch hoá gia đình
   - Điều 44. Quyền của phụ nữ được khám bệnh, chữa bệnh phụ khoa và nạo thai, phá thai
   - Điều 45. Sử dụng lao động nữ
@@ -166,9 +166,7 @@ _22/VBHN-VPQH · Chương 1_
 
 2. Hội Chữ thập đỏ Việt Nam tuyên truyền, phổ biến những kiến thức y học thường thức cho hội viên và Nhân dân, vận động nhân dân thực hiện các biện pháp giữ gìn sức khoẻ cho bản thân và cho mọi người, hiến máu cứu người; tổ chức cứu trợ Nhân dân khi có tai nạn, thiên tai, dịch bệnh và chiến tranh xảy ra.
 
-### Chương 2. VỆ SINH TRONG SINH HOẠT VÀ LAO ĐỘNG,
-
-VỆ SINH CÔNG CỘNG, PHÒNG VÀ CHỐNG DỊCH BỆNH
+### Chương 2. VỆ SINH TRONG SINH HOẠT VÀ LAO ĐỘNG, VỆ SINH CÔNG CỘNG, PHÒNG VÀ CHỐNG DỊCH BỆNH
 
 ##### Điều 6. Giáo dục vệ sinh
 
@@ -280,9 +278,7 @@ _22/VBHN-VPQH · Chương 2_
 
 2. Động vật, thực vật, phương tiện vận chuyển, hàng hoá và bưu phẩm từ vùng có dịch chuyển ra vùng không có dịch đều phải được kiểm dịch tại các đầu mối giao thông và bưu điện.
 
-### Chương 3. THỂ DỤC THỂ THAO, ĐIỀU DƯỠNG
-
-VÀ PHỤC HỒI CHỨC NĂNG
+### Chương 3. THỂ DỤC THỂ THAO, ĐIỀU DƯỠNG VÀ PHỤC HỒI CHỨC NĂNG
 
 ##### Điều 19. Tổ chức hoạt động thể dục thể thao
 
@@ -474,11 +470,7 @@ _22/VBHN-VPQH · Chương 6_
 
 2. Nghiêm cấm việc sản xuất, lưu thông thuốc giả, thuốc không bảo đảm tiêu chuẩn chất lượng Nhà nước.
 
-### Chương 7. BẢO VỆ SỨC KHOẺ NGƯỜI CAO TUỔI,
-
-THƯƠNG BINH, BỆNH BINH, NGƯỜI TÀN TẬT
-
-VÀ ĐỒNG BÀO CÁC DÂN TỘC THIỂU SỐ
+### Chương 7. BẢO VỆ SỨC KHOẺ NGƯỜI CAO TUỔI, THƯƠNG BINH, BỆNH BINH, NGƯỜI TÀN TẬT VÀ ĐỒNG BÀO CÁC DÂN TỘC THIỂU SỐ
 
 ##### Điều 41. Bảo vệ sức khoẻ người cao tuổi, thương binh, bệnh binh và người tàn tật
 
@@ -500,9 +492,7 @@ _22/VBHN-VPQH · Chương 7_
 
 4. Ủy ban nhân dân các cấp, các ngành có liên quan và các tổ chức xã hội có trách nhiệm tuyên truyền giáo dục vệ sinh, xây dựng nếp sống văn minh, văn hoá mới cho đồng bào các dân tộc thiểu số.
 
-### Chương 8. THỰC HIỆN KẾ HOẠCH HOÁ GIA ĐÌNH
-
-VÀ BẢO VỆ SỨC KHOẺ PHỤ NỮ, TRẺ EM
+### Chương 8. THỰC HIỆN KẾ HOẠCH HOÁ GIA ĐÌNH VÀ BẢO VỆ SỨC KHOẺ PHỤ NỮ, TRẺ EM
 
 ##### Điều 43. Thực hiện kế hoạch hoá gia đình
 

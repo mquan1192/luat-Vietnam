@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92321&classid=1",
+  "fetched_at": "2026-12-13T08:56:03.590196007Z",
+  "page_sha256": "df958eda477aea9cef930701da89d169a08536ab3165ee8fa63fc48c0af1daee",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "39/2009/QH12",
+    "Trích yếu": "LUẬT NGƯỜI CAO TUỔI"
+  },
+  "files": [
+    {
+      "name": "96138_l39qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96138_l39qh.doc",
+      "path": "raw/vanban/92321/96138_l39qh.doc",
+      "sha256": "2998f519c7b2578ee81f0438ac6c01223432519b163d2035b482be156f96a2a1",
+      "bytes": 89088,
+      "content_type": "application/msword"
+    }
+  ]
+}

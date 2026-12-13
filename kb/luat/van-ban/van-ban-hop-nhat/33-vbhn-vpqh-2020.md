@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
 - Đăng trên: [Công báo số 473 + 474 ngày 26/03/2021](https://congbao.chinhphu.vn/cong-bao/473-474-33453.htm)
 - Bản gốc `2021_473 + 474_33-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2021_473 + 474_33-VBHN-VPQH.doc`: lưu tại `raw/congbao/33454/2021_473---474_33-VBHN-VPQH.doc`, sha256 `340c1bc500c115bb98d77c27e0644a71200bf8b20776f6a67608dc76dedc16cb`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,12 +43,12 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
   - Điều 7. Cơ quan quản lý nhà nước về phòng, chống HIV/AIDS
   - Điều 8. Những hành vi bị nghiêm cấm
 - **Chương II. CÁC BIỆN PHÁP XÃ HỘI TRONG PHÒNG, CHỐNG HIV/AIDS**
-- **Mục 1. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG**
+- **Mục 1. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ PHÒNG, CHỐNG HIV/AIDS**
   - Điều 9. Mục đích và yêu cầu của thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS
   - Điều 10. Nội dung thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS
   - Điều 11. Đối tượng tiếp cận thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS
   - Điều 12. Trách nhiệm thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS
-- **Mục 2. HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN**
+- **Mục 2. HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG PHÒNG, CHỐNG HIV/AIDS**
   - Điều 13. Phòng, chống HIV/AIDS tại gia đình
   - Điều 14. Phòng, chống HIV/AIDS tại nơi làm việc
   - Điều 15. Phòng, chống HIV/AIDS trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân
@@ -57,11 +57,11 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
   - Điều 18. Phòng, chống HIV/AIDS trong cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở cai nghiện ma túy, cơ sở bảo trợ xã hội, trại giam, trại tạm giam, nhà tạm giữ, cơ sở giam giữ khác
   - Điều 19. Tổ chức xã hội tham gia phòng, chống HIV/AIDS
   - Điều 20. Người nhiễm HIV, người có hành vi nguy cơ cao tham gia phòng, chống HIV/AIDS
-- **Mục 3. CÁC BIỆN PHÁP XÃ HỘI KHÁC**
+- **Mục 3. CÁC BIỆN PHÁP XÃ HỘI KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS**
   - Điều 21. Can thiệp giảm tác hại trong dự phòng lây nhiễm HIV
   - Điều 22. Tư vấn về phòng, chống HIV/AIDS
   - Điều 23. Lồng ghép nội dung phòng, chống HIV/AIDS trong chương trình phát triển kinh tế - xã hội
-- **Chương III. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ**
+- **Chương III. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ TRONG PHÒNG, CHỐNG HIV/AIDS**
 - **Mục 1. GIÁM SÁT DỊCH TỄ HỌC HIV/AIDS**
   - Điều 24. Giám sát dịch tễ học HIV/AIDS
   - Điều 25. Giám sát trọng điểm HIV/AIDS
@@ -71,7 +71,7 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
   - Điều 28. Xét nghiệm HIV bắt buộc
   - Điều 29. Xét nghiệm sàng lọc HIV, xét nghiệm khẳng định HIV dương tính
   - Điều 30. Thông báo kết quả xét nghiệm HIV dương tính và tiếp cận thông tin người nhiễm HIV
-- **Mục 3. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC**
+- **Mục 3. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS**
   - Điều 31. An toàn truyền máu
   - Điều 32. Phòng, chống lây nhiễm HIV trong cơ sở y tế
   - Điều 33. Phòng, chống lây nhiễm HIV trong cơ sở dịch vụ xã hội
@@ -85,7 +85,7 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
   - Điều 40. Bảo hiểm y tế đối với người nhiễm HIV
   - Điều 41. Chăm sóc người nhiễm HIV
   - Điều 42. (được bãi bỏ)
-- **Chương V. CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN**
+- **Chương V. CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN BIỆN PHÁP PHÒNG, CHỐNG HIV/AIDS**
   - Điều 43. Nguồn tài chính cho phòng, chống HIV/AIDS
   - Điều 44. (được bãi bỏ)
   - Điều 45. Chế độ, chính sách đối với người trực tiếp làm xét nghiệm HIV, quản lý, chăm sóc và điều trị người nhiễm HIV
@@ -280,9 +280,7 @@ _33/VBHN-VPQH · Chương I_
 
 ### Chương II. CÁC BIỆN PHÁP XÃ HỘI TRONG PHÒNG, CHỐNG HIV/AIDS
 
-#### Mục 1. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG
-
-VỀ PHÒNG, CHỐNG HIV/AIDS
+#### Mục 1. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ PHÒNG, CHỐNG HIV/AIDS
 
 ##### Điều 9. Mục đích và yêu cầu của thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS
 
@@ -372,9 +370,7 @@ _33/VBHN-VPQH · Chương II > Mục 1_
 
 7. Các cơ quan thông tin đại chúng có trách nhiệm ưu tiên về thời điểm, thời lượng phát sóng thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS trên đài phát thanh, đài truyền hình; dung lượng và vị trí đăng trên báo in, báo hình, báo điện tử theo quy định của Bộ Thông tin và Truyền thông. Việc thực hiện thông tin, giáo dục, truyền thông về phòng, chống HIV/AIDS không thu phí, trừ trường hợp thực hiện theo đặt hàng, giao nhiệm vụ có bố trí kinh phí của cơ quan nhà nước có thẩm quyền, hợp đồng với chương trình, dự án về phòng, chống HIV/AIDS hoặc do tổ chức, cá nhân trong nước, nước ngoài tài trợ.
 
-#### Mục 2. HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN
-
-TRONG PHÒNG, CHỐNG HIV/AIDS
+#### Mục 2. HUY ĐỘNG GIA ĐÌNH, CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG PHÒNG, CHỐNG HIV/AIDS
 
 ##### Điều 13. Phòng, chống HIV/AIDS tại gia đình
 
@@ -500,9 +496,7 @@ d) Hỗ trợ, chăm sóc người nhiễm HIV;
 
 e) Các hoạt động khác về phòng, chống HIV/AIDS theo quy định của pháp luật.
 
-#### Mục 3. CÁC BIỆN PHÁP XÃ HỘI KHÁC
-
-TRONG PHÒNG, CHỐNG HIV/AIDS
+#### Mục 3. CÁC BIỆN PHÁP XÃ HỘI KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS
 
 ##### Điều 21. Can thiệp giảm tác hại trong dự phòng lây nhiễm HIV
 
@@ -546,9 +540,7 @@ _33/VBHN-VPQH · Chương II > Mục 3_
 
 2. Chính phủ chỉ đạo các bộ, ngành, chính quyền địa phương lồng ghép nội dung phòng, chống HIV/AIDS trong các chương trình xóa đói, giảm nghèo, đào tạo nghề và giải quyết việc làm, chương trình phòng, chống lao, chương trình sức khỏe sinh sản, phòng, chống các nhiễm khuẩn lây truyền qua đường tình dục và các chương trình phát triển kinh tế - xã hội khác.
 
-### Chương III. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ
-
-TRONG PHÒNG, CHỐNG HIV/AIDS
+### Chương III. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ TRONG PHÒNG, CHỐNG HIV/AIDS
 
 #### Mục 1. GIÁM SÁT DỊCH TỄ HỌC HIV/AIDS
 
@@ -664,9 +656,7 @@ c) Tình trạng điều trị HIV/AIDS.
 
 7. Bộ trưởng Bộ Y tế quy định hình thức, quy trình thông báo kết quả xét nghiệm HIV dương tính và tiếp cận thông tin người nhiễm HIV quy định tại Điều này.
 
-#### Mục 3. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC
-
-TRONG PHÒNG, CHỐNG HIV/AIDS
+#### Mục 3. CÁC BIỆN PHÁP CHUYÊN MÔN KỸ THUẬT Y TẾ KHÁC TRONG PHÒNG, CHỐNG HIV/AIDS
 
 ##### Điều 31. An toàn truyền máu
 
@@ -810,9 +800,7 @@ _33/VBHN-VPQH · Chương IV_
 
 _33/VBHN-VPQH · Chương IV_
 
-### Chương V. CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN
-
-BIỆN PHÁP PHÒNG, CHỐNG HIV/AIDS
+### Chương V. CÁC ĐIỀU KIỆN BẢO ĐẢM THỰC HIỆN BIỆN PHÁP PHÒNG, CHỐNG HIV/AIDS
 
 ##### Điều 43. Nguồn tài chính cho phòng, chống HIV/AIDS
 

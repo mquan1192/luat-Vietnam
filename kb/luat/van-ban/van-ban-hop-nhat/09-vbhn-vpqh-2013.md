@@ -25,7 +25,7 @@ fetched_at: 2026-12-13T06:06:52.831548606+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-7077.htm> (tải lúc 13/12/2026 13:06 (giờ VN))
 - Đăng trên: [Công báo số 457 + 458 ngày 06/08/2013](https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm)
 - Bản gốc `2013_457 + 458-09_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7077/2013_457---458-09_VBHN-VPQH.pdf`, sha256 `42bb9026a78b5c65aa035b30efb1accb12ac068f224aae7da83ba79e016c699c`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

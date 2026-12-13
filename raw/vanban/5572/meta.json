@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5572",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5572&classid=1",
+  "fetched_at": "2026-12-13T09:02:27.617080755Z",
+  "page_sha256": "36ccf7c8774e32e455f9837b298127783e9591f74d2cd88b262807335add1dc4",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/05/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "07/1998/QH10",
+    "Trích yếu": "Luật Quốc Tịch"
+  },
+  "files": [
+    {
+      "name": "5593_l7qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5593_l7qh.rtf",
+      "path": "raw/vanban/5572/5593_l7qh.rtf",
+      "sha256": "8e747d9c8f62ea68f42b0ee3860fd4d11e7a026601bce797f51cf92979ca57ae",
+      "bytes": 386217,
+      "content_type": "text/rtf"
+    }
+  ]
+}

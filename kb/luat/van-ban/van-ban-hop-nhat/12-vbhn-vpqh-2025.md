@@ -31,7 +31,7 @@ fetched_at: 2026-12-13T05:49:47.071578724+00:00
 - Bản gốc `2025_517 + 518_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/44432/2025_517---518_12-VBHN-VPQH.doc`, sha256 `7a1de33109419bd5aa809b90da8f2862a0f2d0f2c3b8c1e1a908d80c84d2c38b`
 - Bản gốc `2025_519 + 520_12-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_519 + 520_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/44432/2025_519---520_12-VBHN-VPQH.doc`, sha256 `009ed1c0d995a7b2437cd6847bab1e5d924d978a6404e8a2c119a651d561b99c`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:49:47.071578724+00:00
   - Điều 24. Bảo đảm tranh tụng trong xét xử
   - Điều 25. Bảo đảm quyền khiếu nại, tố cáo trong tố tụng dân sự
 - **Chương III. THẨM QUYỀN CỦA TÒA ÁN**
-- **Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN**
+- **Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA TÒA ÁN**
   - Điều 26. Những tranh chấp về dân sự thuộc thẩm quyền giải quyết của Tòa án
   - Điều 27. Những yêu cầu về dân sự thuộc thẩm quyền giải quyết của Tòa án
   - Điều 28. Những tranh chấp về hôn nhân và gia đình thuộc thẩm quyền giải quyết của Tòa án
@@ -85,11 +85,11 @@ fetched_at: 2026-12-13T05:49:47.071578724+00:00
   - Điều 40. Thẩm quyền của Tòa án theo sự lựa chọn của nguyên đơn, người yêu cầu
   - Điều 41. Chuyển vụ việc dân sự cho Tòa án khác; giải quyết tranh chấp về thẩm quyền
   - Điều 42. Nhập hoặc tách vụ án
-- **Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP**
+- **Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG**
   - Điều 43. Nguyên tắc xác định thẩm quyền của Tòa án trong trường hợp chưa có điều luật để áp dụng
   - Điều 44. Trình tự, thủ tục thụ lý, giải quyết vụ việc dân sự trong trường hợp chưa có điều luật để áp dụng
   - Điều 45. Nguyên tắc giải quyết vụ việc dân sự trong trường hợp chưa có điều luật để áp dụng
-- **Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG**
+- **Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG**
   - Điều 46. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
   - Điều 47. Nhiệm vụ, quyền hạn của Chánh án Tòa án
   - Điều 48. Nhiệm vụ, quyền hạn của Thẩm phán
@@ -423,9 +423,7 @@ Cơ quan, tổ chức, cá nhân có thẩm quyền phải tiếp nhận, xem x�
 
 ### Chương III. THẨM QUYỀN CỦA TÒA ÁN
 
-#### Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN
-
-GIẢI QUYẾT CỦA TÒA ÁN
+#### Mục 1. NHỮNG VỤ VIỆC DÂN SỰ THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA TÒA ÁN
 
 ##### Điều 26. Những tranh chấp về dân sự thuộc thẩm quyền giải quyết của Tòa án
 
@@ -833,9 +831,7 @@ _12/VBHN-VPQH · Phần thứ nhất > Chương III > Mục 2_
 
 3. Khi nhập hoặc tách vụ án quy định tại khoản 1 và khoản 2 Điều này, Tòa án đã thụ lý vụ án phải ra quyết định và gửi ngay cho Viện kiểm sát cùng cấp, đương sự, cơ quan, tổ chức, cá nhân có liên quan.
 
-#### Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP
-
-CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG
+#### Mục 3. GIẢI QUYẾT VỤ VIỆC DÂN SỰ TRONG TRƯỜNG HỢP CHƯA CÓ ĐIỀU LUẬT ĐỂ ÁP DỤNG
 
 ##### Điều 43. Nguyên tắc xác định thẩm quyền của Tòa án trong trường hợp chưa có điều luật để áp dụng
 
@@ -879,9 +875,7 @@ Các nguyên tắc cơ bản của pháp luật dân sự là những nguyên t�
 
 Lẽ công bằng được xác định trên cơ sở lẽ phải được mọi người trong xã hội thừa nhận, phù hợp với nguyên tắc nhân đạo, không thiên vị và bình đẳng về quyền và nghĩa vụ của các đương sự trong vụ việc dân sự đó.
 
-### Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG
-
-VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+### Chương IV. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 46. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
 

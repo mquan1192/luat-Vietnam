@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
 - Đăng trên: [Công báo số 563 + 564 ngày 19/03/2025](https://congbao.chinhphu.vn/cong-bao/563-564-44501.htm)
 - Bản gốc `2025_563 + 564_41-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_563 + 564_41-VBHN-VPQH.doc`: lưu tại `raw/congbao/44502/2025_563---564_41-VBHN-VPQH.doc`, sha256 `fbd9bbcbd282b7d3bed76a1cd0b2ecd245995a473304da034d4c6e64b596562f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -80,7 +80,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
   - Điều 38. Yêu cầu đối với thuê tàu bay
   - Điều 39. Chấp thuận việc thuê, cho thuê tàu bay giữa tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài
   - Điều 40. Chuyển giao nghĩa vụ giữa quốc gia đăng ký quốc tịch tàu bay và quốc gia của người khai thác tàu bay
-- **Mục 6. ĐÌNH CHỈ THỰC HIỆN CHUYẾN BAY,**
+- **Mục 6. ĐÌNH CHỈ THỰC HIỆN CHUYẾN BAY, TẠM GIỮ, BẮT GIỮ TÀU BAY**
   - Điều 41. Đình chỉ thực hiện chuyến bay
   - Điều 42. Yêu cầu tàu bay hạ cánh tại cảng hàng không, sân bay
   - Điều 43. Tạm giữ tàu bay
@@ -98,11 +98,11 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
   - Điều 53. Điều phối giờ cất cánh, hạ cánh tại cảng hàng không, sân bay
   - Điều 54. Bảo vệ môi trường tại cảng hàng không, sân bay
   - Điều 55. Quy định chi tiết việc mở, đóng cảng hàng không, sân bay và quản lý hoạt động tại cảng hàng không, sân bay, khu vực lân cận cảng hàng không, sân bay
-- **Mục 2. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG**
+- **Mục 2. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG CẢNG HÀNG KHÔNG, SÂN BAY**
   - Điều 56. Quy hoạch cảng hàng không, sân bay
   - Điều 57. (được bãi bỏ)
   - Điều 58. Đầu tư xây dựng cảng hàng không, sân bay
-- **Mục 3. QUẢN LÝ NHÀ NƯỚC TẠI**
+- **Mục 3. QUẢN LÝ NHÀ NƯỚC TẠI CẢNG HÀNG KHÔNG, SÂN BAY**
   - Điều 59. Cảng vụ hàng không
   - Điều 60. Nhiệm vụ, quyền hạn của Cảng vụ hàng không
   - Điều 61. Hoạt động quản lý nhà nước tại cảng hàng không, sân bay
@@ -209,7 +209,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
   - Điều 148. Nghĩa vụ của hành khách
   - Điều 149. Vận chuyển hành lý
   - Điều 150. Thanh lý hành lý
-- **Mục 5. VẬN CHUYỂN THEO HỢP ĐỒNG**
+- **Mục 5. VẬN CHUYỂN THEO HỢP ĐỒNG VÀ VẬN CHUYỂN THỰC TẾ**
   - Điều 151. Người vận chuyển theo hợp đồng và người vận chuyển thực tế
   - Điều 152. Trách nhiệm của người vận chuyển theo hợp đồng và người vận chuyển thực tế
   - Điều 153. Người nhận khiếu nại hoặc yêu cầu
@@ -237,7 +237,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
   - Điều 172. Thẩm quyền giải quyết của Tòa án Việt Nam đối với tranh chấp trong vận chuyển hàng không quốc tế
   - Điều 173. Giải quyết tranh chấp bằng Trọng tài
   - Điều 174. Thời hiệu khởi kiện về trách nhiệm bồi thường thiệt hại của người vận chuyển
-- **Mục 2. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI**
+- **Mục 2. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI ĐỐI VỚI NGƯỜI THỨ BA Ở MẶT ĐẤT**
   - Điều 175. Quyền yêu cầu bồi thường thiệt hại
   - Điều 176. Bảo hiểm bắt buộc trách nhiệm bồi thường thiệt hại của người khai thác tàu bay
   - Điều 177. Trách nhiệm bồi thường thiệt hại
@@ -251,7 +251,7 @@ fetched_at: 2026-12-13T05:48:13.167041363+00:00
   - Điều 185. Thẩm quyền xét xử của Tòa án
   - Điều 186. Thời hiệu khởi kiện yêu cầu bồi thường thiệt hại
   - Điều 187. Áp dụng các quy định về bồi thường thiệt hại
-- **Mục 3. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI**
+- **Mục 3. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI KHI TÀU BAY VA CHẠM HOẶC GÂY CẢN TRỞ NHAU**
   - Điều 188. Trách nhiệm bồi thường thiệt hại của người khai thác khi tàu bay va chạm hoặc gây cản trở nhau
   - Điều 189. Trách nhiệm liên đới
 - **Chương VIII. AN NINH HÀNG KHÔNG**
@@ -963,9 +963,7 @@ c) Yêu cầu đối với thành viên tổ bay;
 
 d) Quy định liên quan đến lắp đặt và sử dụng thiết bị vô tuyến điện trên tàu bay.
 
-#### Mục 6. ĐÌNH CHỈ THỰC HIỆN CHUYẾN BAY,
-
-TẠM GIỮ, BẮT GIỮ TÀU BAY
+#### Mục 6. ĐÌNH CHỈ THỰC HIỆN CHUYẾN BAY, TẠM GIỮ, BẮT GIỮ TÀU BAY
 
 ##### Điều 41. Đình chỉ thực hiện chuyến bay
 
@@ -1213,9 +1211,7 @@ _41/VBHN-VPQH · Chương III > Mục 1_
 
 2. Bộ trưởng Bộ Giao thông vận tải quy định chi tiết việc lập Sổ đăng bạ cảng hàng không, sân bay; thủ tục cấp Giấy chứng nhận đăng ký cảng hàng không, sân bay; thủ tục cấp Giấy chứng nhận đăng ký cảng hàng không, sân bay đang xây dựng; tiêu chuẩn kỹ thuật cảng hàng không, sân bay, khu vực lân cận cảng hàng không, sân bay; thủ tục cấp Giấy chứng nhận khai thác cảng hàng không, sân bay và yêu cầu về bảo vệ môi trường đối với tổ chức, cá nhân hoạt động tại cảng hàng không, sân bay.
 
-#### Mục 2. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG
-
-CẢNG HÀNG KHÔNG, SÂN BAY
+#### Mục 2. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG CẢNG HÀNG KHÔNG, SÂN BAY
 
 ##### Điều 56. Quy hoạch cảng hàng không, sân bay
 
@@ -1245,9 +1241,7 @@ _41/VBHN-VPQH · Chương III > Mục 2_
 
 Bộ Xây dựng trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với cơ quan hữu quan thực hiện quản lý chất lượng xây dựng công trình dân dụng tại cảng hàng không, sân bay.
 
-#### Mục 3. QUẢN LÝ NHÀ NƯỚC TẠI
-
-CẢNG HÀNG KHÔNG, SÂN BAY
+#### Mục 3. QUẢN LÝ NHÀ NƯỚC TẠI CẢNG HÀNG KHÔNG, SÂN BAY
 
 ##### Điều 59. Cảng vụ hàng không
 
@@ -2547,9 +2541,7 @@ _41/VBHN-VPQH · Chương VI > Mục 4_
 
 2. Thủ tục thanh lý hành lý được thực hiện theo quy định tại khoản 2 và khoản 3 Điều 142 của Luật này.
 
-#### Mục 5. VẬN CHUYỂN THEO HỢP ĐỒNG
-
-VÀ VẬN CHUYỂN THỰC TẾ
+#### Mục 5. VẬN CHUYỂN THEO HỢP ĐỒNG VÀ VẬN CHUYỂN THỰC TẾ
 
 ##### Điều 151. Người vận chuyển theo hợp đồng và người vận chuyển thực tế
 
@@ -2819,9 +2811,7 @@ _41/VBHN-VPQH · Chương VII > Mục 1_
 
 Thời hiệu khởi kiện về trách nhiệm bồi thường thiệt hại của người vận chuyển đối với thiệt hại xảy ra cho hành khách, hành lý, hàng hóa là hai năm, kể từ ngày tàu bay đến địa điểm đến, ngày tàu bay phải đến địa điểm đến hoặc từ ngày việc vận chuyển bị chấm dứt, tùy thuộc vào thời điểm nào muộn nhất.
 
-#### Mục 2. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI
-
-ĐỐI VỚI NGƯỜI THỨ BA Ở MẶT ĐẤT
+#### Mục 2. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI ĐỐI VỚI NGƯỜI THỨ BA Ở MẶT ĐẤT
 
 ##### Điều 175. Quyền yêu cầu bồi thường thiệt hại
 
@@ -2927,9 +2917,7 @@ _41/VBHN-VPQH · Chương VII > Mục 2_
 
 Các quy định tại Mục này được áp dụng đối với tàu bay đang bay gây thiệt hại cho tàu, thuyền, công trình của Việt Nam ở vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam, vùng biển, vùng đất không thuộc chủ quyền, quyền chủ quyền, quyền tài phán của bất kỳ quốc gia nào.
 
-#### Mục 3. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI
-
-KHI TÀU BAY VA CHẠM HOẶC GÂY CẢN TRỞ NHAU
+#### Mục 3. TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI KHI TÀU BAY VA CHẠM HOẶC GÂY CẢN TRỞ NHAU
 
 ##### Điều 188. Trách nhiệm bồi thường thiệt hại của người khai thác khi tàu bay va chạm hoặc gây cản trở nhau
 

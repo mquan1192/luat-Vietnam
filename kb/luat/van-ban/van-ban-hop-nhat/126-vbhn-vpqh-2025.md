@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
 - Đăng trên: [Công báo số 1311 + 1312 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1311-1312-46085.htm)
 - Bản gốc `2025_1311 + 1312_126-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1311 + 1312_126-VBHN-VPQH.doc`: lưu tại `raw/congbao/46086/2025_1311---1312_126-VBHN-VPQH.doc`, sha256 `dc590ad2cc1a25189e5a5c02b6ff8e283d57cc85868257d4d2cec1c5feac78b2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
   - Điều 17. Hủy thầu
   - Điều 18. Đình chỉ cuộc thầu, không công nhận kết quả lựa chọn nhà thầu, nhà đầu tư
   - Điều 19. Tổ chuyên gia, tổ thẩm định
-- **Chương II. HÌNH THỨC, PHƯƠNG THỨC**
+- **Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ**
 - **Mục 1. HÌNH THỨC LỰA CHỌN NHÀ THẦU**
   - Điều 20. Các hình thức lựa chọn nhà thầu
   - Điều 21. Đấu thầu rộng rãi
@@ -104,13 +104,13 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
   - Điều 55. Lựa chọn nhà thầu cung cấp thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế
   - Điều 56. Ưu đãi trong mua thuốc
   - Điều 57. Cung cấp sản phẩm, dịch vụ công
-- **Chương VI. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU**
-- **Mục 1. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT**
+- **Chương VI. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU**
+- **Mục 1. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU**
   - Điều 58. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
   - Điều 59. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ tư vấn
   - Điều 60. Xét duyệt trúng thầu đối với đấu thầu cung cấp dịch vụ tư vấn
   - Điều 61. Xét duyệt trúng thầu đối với đấu thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
-- **Mục 2. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT**
+- **Mục 2. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 62. Phương pháp đánh giá hồ sơ dự thầu
   - Điều 63. Xét duyệt trúng thầu
 - **Chương VII. HỢP ĐỒNG**
@@ -143,7 +143,7 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
   - Điều 85. Trách nhiệm của Bộ, cơ quan ngang Bộ và Ủy ban nhân dân các cấp
   - Điều 86. Thanh tra, kiểm tra, giám sát hoạt động đấu thầu
   - Điều 87. Xử lý vi phạm
-- **Mục 2. XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ**
+- **Mục 2. XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ TRONG HOẠT ĐỘNG ĐẤU THẦU**
   - Điều 88. Xử lý tình huống trong hoạt động đấu thầu
   - Điều 89. Giải quyết kiến nghị trong hoạt động đấu thầu
   - Điều 90. (được bãi bỏ)
@@ -853,9 +853,7 @@ c) Đơn vị tư vấn thành lập đối với trường hợp thuê tư vấ
 
 4. Chính phủ quy định chi tiết về năng lực, kinh nghiệm của thành viên tổ chuyên gia, tổ thẩm định.
 
-### Chương II. HÌNH THỨC, PHƯƠNG THỨC
-
-LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
+### Chương II. HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
 
 #### Mục 1. HÌNH THỨC LỰA CHỌN NHÀ THẦU
 
@@ -1659,13 +1657,9 @@ _126/VBHN-VPQH · Chương V_
 
 Ngoài các hình thức lựa chọn nhà thầu quy định tại Chương II của Luật này, việc lựa chọn nhà cung cấp sản phẩm, dịch vụ công và hàng hóa, dịch vụ khác được thực hiện theo hình thức giao nhiệm vụ theo quy định của Chính phủ.
 
-### Chương VI. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU
+### Chương VI. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU
 
-VÀ XÉT DUYỆT TRÚNG THẦU
-
-#### Mục 1. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT
-
-TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU
+#### Mục 1. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU
 
 ##### Điều 58. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
 
@@ -1771,9 +1765,7 @@ e) Có giá đề nghị trúng thầu không vượt giá gói thầu được 
 
 2. Đối với nhà thầu không được lựa chọn, thông báo kết quả lựa chọn nhà thầu phải nêu lý do nhà thầu không trúng thầu.
 
-#### Mục 2. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT
-
-TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 62. Phương pháp đánh giá hồ sơ dự thầu
 
@@ -2423,9 +2415,7 @@ c) Bộ trưởng Bộ Tài chính cấm tham gia hoạt động đấu thầu t
 
 5. Chính phủ quy định chi tiết các khoản 2, 3 và 4 Điều này.
 
-#### Mục 2. XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ
-
-TRONG HOẠT ĐỘNG ĐẤU THẦU
+#### Mục 2. XỬ LÝ TÌNH HUỐNG VÀ GIẢI QUYẾT KIẾN NGHỊ TRONG HOẠT ĐỘNG ĐẤU THẦU
 
 ##### Điều 88. Xử lý tình huống trong hoạt động đấu thầu
 

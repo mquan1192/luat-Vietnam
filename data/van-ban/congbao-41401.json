@@ -787,11 +787,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "HỒ SƠ DỰ SƠ TUYỂN, HỒ SƠ DỰ THẦU"
-      ]
+      "tieu_de": "PHƯƠNG PHÁP VÀ TIÊU CHUẨN ĐÁNH GIÁ HỒ SƠ DỰ SƠ TUYỂN, HỒ SƠ DỰ THẦU",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -839,10 +836,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP;",
-      "noi_dung": [
-        "HỢP ĐỒNG DỰ ÁN PPP"
-      ]
+      "tieu_de": "THÀNH LẬP, HOẠT ĐỘNG CỦA DOANH NGHIỆP DỰ ÁN PPP; HỢP ĐỒNG DỰ ÁN PPP"
     },
     {
       "kind": "dieu",
@@ -1130,11 +1124,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ, VẬN HÀNH, KINH DOANH",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG"
-      ]
+      "tieu_de": "QUẢN LÝ, VẬN HÀNH, KINH DOANH CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1199,11 +1190,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG,",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "THANH LÝ HỢP ĐỒNG DỰ ÁN PPP"
-      ]
+      "tieu_de": "CHUYỂN GIAO CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG, THANH LÝ HỢP ĐỒNG DỰ ÁN PPP",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1330,11 +1318,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "VỐN THỰC HIỆN DỰ ÁN PPP CỦA NHÀ ĐẦU TƯ,",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "DOANH NGHIỆP DỰ ÁN PPP"
-      ]
+      "tieu_de": "VỐN THỰC HIỆN DỰ ÁN PPP CỦA NHÀ ĐẦU TƯ, DOANH NGHIỆP DỰ ÁN PPP",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",
@@ -1437,19 +1422,13 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC VÀ",
-      "noi_dung": [
-        "GIÁM SÁT HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP"
-      ]
+      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC VÀ GIÁM SÁT HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC",
-      "vi_tri": "Chương VIII",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP"
-      ]
+      "tieu_de": "KIỂM TRA, THANH TRA, KIỂM TOÁN NHÀ NƯỚC TRONG HOẠT ĐỘNG ĐẦU TƯ THEO PHƯƠNG THỨC PPP",
+      "vi_tri": "Chương VIII"
     },
     {
       "kind": "dieu",
@@ -1527,10 +1506,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN",
-      "noi_dung": [
-        "QUẢN LÝ NHÀ NƯỚC TRONG ĐẦU TƯ THEO PHƯƠNG THỨC PPP"
-      ]
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC TRONG ĐẦU TƯ THEO PHƯƠNG THỨC PPP"
     },
     {
       "kind": "dieu",

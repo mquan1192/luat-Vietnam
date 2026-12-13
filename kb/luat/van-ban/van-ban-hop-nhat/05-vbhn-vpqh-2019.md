@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:00:54.121035148+00:00
 - Đăng trên: [Công báo số 655 + 656 ngày 29/08/2019](https://congbao.chinhphu.vn/cong-bao/655-656-29457.htm)
 - Bản gốc `2019_655 + 656_05-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_655 + 656_05-VBHN-VPQH.doc`: lưu tại `raw/congbao/29461/2019_655---656_05-VBHN-VPQH.doc`, sha256 `3940cb7bc8a2788a938ed2c25c360028529f5ae135ae0bba990dd7a6a7307035`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 

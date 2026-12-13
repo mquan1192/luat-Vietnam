@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:51:23.158672969+00:00
 - Bản gốc `2024_1165 + 1166_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/42944/2024_1165---1166_12-VBHN-VPQH.doc`, sha256 `d8850f4b3ab0096fc8ba325f35cd49df46b4de52a1e2ab3291cb40b72df2d2fa`
 - Bản gốc `2024_1167 + 1168_12-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1167 + 1168_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/42944/2024_1167---1168_12-VBHN-VPQH.doc`, sha256 `c90b7a29b7eb06582f0c1a602a657bca1ea87f17c5b8d8c2ea23cdd02196636b`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -72,7 +72,7 @@ fetched_at: 2026-12-13T05:51:23.158672969+00:00
   - Điều 33. Xác định thẩm quyền trong trường hợp vừa có đơn khiếu nại, vừa có đơn khởi kiện
   - Điều 34. Chuyển vụ án cho Tòa án khác, giải quyết tranh chấp về thẩm quyền
   - Điều 35. Nhập hoặc tách vụ án hành chính
-- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG**
+- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG**
   - Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
   - Điều 37. Nhiệm vụ, quyền hạn của Chánh án Tòa án
   - Điều 38. Nhiệm vụ, quyền hạn của Thẩm phán
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T05:51:23.158672969+00:00
   - Điều 50. Những trường hợp Kiểm sát viên, Kiểm tra viên phải từ chối tiến hành tố tụng hoặc bị thay đổi
   - Điều 51. Thủ tục từ chối tiến hành tố tụng hoặc đề nghị thay đổi Kiểm sát viên, Kiểm tra viên
   - Điều 52. Quyết định việc thay đổi Kiểm sát viên, Kiểm tra viên
-- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG,**
+- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG**
   - Điều 53. Người tham gia tố tụng
   - Điều 54. Năng lực pháp luật tố tụng hành chính và năng lực hành vi tố tụng hành chính của đương sự
   - Điều 55. Quyền, nghĩa vụ của đương sự
@@ -152,7 +152,7 @@ fetched_at: 2026-12-13T05:51:23.158672969+00:00
   - Điều 108. Thủ tục niêm yết công khai
   - Điều 109. Thủ tục thông báo trên phương tiện thông tin đại chúng
   - Điều 110. Thông báo kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng
-- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG**
+- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
   - Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 112. Thẩm quyền kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 113. Trách nhiệm giải quyết đề nghị về việc kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
@@ -674,9 +674,7 @@ b) Việc nhập hai hay nhiều vụ án hành chính thành một vụ án hà
 
 3. Khi nhập hoặc tách vụ án quy định tại khoản 1 và khoản 2 Điều này, Tòa án đã thụ lý vụ án phải ra quyết định và gửi ngay cho đương sự, Viện kiểm sát cùng cấp.
 
-### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG
-
-VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
 
@@ -972,9 +970,7 @@ Trường hợp phải thay đổi Kiểm sát viên thì Hội đồng xét x�
 
 3. Trong thời hạn 03 ngày làm việc kể từ ngày hoãn phiên tòa, Viện trưởng Viện kiểm sát phải cử người khác thay thế và thông báo bằng văn bản cho Tòa án.
 
-### Chương IV. NGƯỜI THAM GIA TỐ TỤNG,
-
-QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
+### Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
 
 ##### Điều 53. Người tham gia tố tụng
 
@@ -1882,11 +1878,7 @@ _12/VBHN-VPQH · Chương VII_
 
 Trường hợp người thực hiện việc cấp, tống đạt hoặc thông báo văn bản tố tụng không phải là người tiến hành tố tụng, người của cơ quan ban hành văn bản tố tụng thì người thực hiện phải thông báo ngay bằng văn bản kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng cho Tòa án hoặc cơ quan ban hành văn bản tố tụng đó.
 
-### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG
-
-HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
+### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
 
 ##### Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
 - Đăng trên: [Công báo số 1373 + 1374 ngày 23/09/2025](https://congbao.chinhphu.vn/cong-bao/1373-1374-46196.htm)
 - Bản gốc `2025_1373 + 1374_150-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1373 + 1374_150-VBHN-VPQH.doc`: lưu tại `raw/congbao/46197/2025_1373---1374_150-VBHN-VPQH.doc`, sha256 `090e978d7be09bdbfeb6a4525862675350f826470a2b2b219aa4e0670d86103b`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -47,8 +47,8 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
   - Điều 11. Thẩm quyền quyết định miễn, giảm chi phí xem xét, thẩm định tại chỗ, chi phí giám định trong tố tụng dân sự, tố tụng hành chính
   - Điều 12. Mức giảm tiền tạm ứng chi phí xem xét, thẩm định tại chỗ, tiền tạm ứng chi phí giám định; mức giảm chi phí xem xét, thẩm định tại chỗ, chi phí giám định trong tố tụng dân sự, tố tụng hành chính
   - Điều 13. Giải quyết khiếu nại, tố cáo về chi phí tố tụng
-- **Chương II. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ**
-- **Mục 1. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ**
+- **Chương II. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH; CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ**
+- **Mục 1. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH**
   - Điều 14. Xác định chi phí xem xét, thẩm định tại chỗ
   - Điều 15. Chi phí sử dụng dịch vụ
   - Điều 16. Nghĩa vụ nộp tiền tạm ứng, nghĩa vụ chịu chi phí, việc xử lý tiền tạm ứng chi phí xem xét, thẩm định tại chỗ
@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
   - Điều 19. Chi phí sử dụng dịch vụ
   - Điều 20. Trách nhiệm chi trả chi phí xem xét tại chỗ
 - **Chương III. CHI PHÍ ĐỊNH GIÁ TÀI SẢN**
-- **Mục 1. CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ,**
+- **Mục 1. CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH**
   - Điều 21. Xác định chi phí định giá tài sản trong tố tụng dân sự, tố tụng hành chính
   - Điều 22. Chi phí thu thập, phân tích thông tin về đối tượng định giá
   - Điều 23. Chi phí vật tư tiêu hao
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
   - Điều 31. Trách nhiệm chi trả chi phí định giá tài sản
   - Điều 32. Chi phí định giá lại
 - **Chương IV. CHI PHÍ GIÁM ĐỊNH**
-- **Mục 1. CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ,**
+- **Mục 1. CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH**
   - Điều 33. Xác định chi phí giám định
   - Điều 34. Chi phí tiền lương, thù lao cho tổ chức, người thực hiện giám định
   - Điều 35. Chi phí hao mòn, khấu hao máy móc, phương tiện, thiết bị và chi phí vật tư tiêu hao
@@ -92,38 +92,38 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
   - Điều 46. Xác định chi phí cho Hội thẩm
   - Điều 47. Phụ cấp xét xử
   - Điều 48. Trách nhiệm chi trả chi phí cho Hội thẩm
-- **Chương VI. CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ,**
+- **Chương VI. CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ, BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ**
   - Điều 49. Xác định chi phí cho luật sư, trợ giúp viên pháp lý, bào chữa viên nhân dân trong trường hợp chỉ định người bào chữa
   - Điều 50. Trách nhiệm chi trả chi phí cho luật sư, trợ giúp viên pháp lý, bào chữa viên nhân dân trong trường hợp chỉ định người bào chữa
 - **Chương VII. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN**
-- **Mục 1. CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ,**
+- **Mục 1. CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH**
   - Điều 51. Xác định chi phí cho người làm chứng
   - Điều 52. Nghĩa vụ nộp tiền tạm ứng chi phí cho người làm chứng
   - Điều 53. Thủ tục nộp tiền tạm ứng chi phí cho người làm chứng
   - Điều 54. Nghĩa vụ chịu chi phí cho người làm chứng
   - Điều 55. Xử lý tiền tạm ứng chi phí cho người làm chứng
-- **Mục 2. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN**
+- **Mục 2. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN TRONG TỐ TỤNG HÌNH SỰ**
   - Điều 56. Xác định chi phí cho người làm chứng, người chứng kiến
   - Điều 57. Trách nhiệm chi trả chi phí cho người làm chứng, người chứng kiến
 - **Chương VIII. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT**
-- **Mục 1. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH**
+- **Mục 1. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH**
   - Điều 58. Xác định chi phí cho người phiên dịch
   - Điều 59. Chi phí tiền công cho người phiên dịch
   - Điều 60. Nghĩa vụ chịu chi phí cho người phiên dịch
-- **Mục 2. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT**
+- **Mục 2. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT TRONG TỐ TỤNG HÌNH SỰ**
   - Điều 61. Xác định chi phí cho người phiên dịch, người dịch thuật
   - Điều 62. Trách nhiệm chi trả chi phí cho người phiên dịch, người dịch thuật
 - **Chương IX. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI**
-- **Mục 1. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI**
+- **Mục 1. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP**
   - Điều 63. Xác định chi phí ủy thác tư pháp ra nước ngoài
   - Điều 64. Nghĩa vụ nộp tiền tạm ứng, nghĩa vụ chịu chi phí, việc xử lý tiền tạm ứng chi phí ủy thác tư pháp ra nước ngoài
 - **Mục 2. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI TRONG TỐ TỤNG HÌNH SỰ THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP**
   - Điều 65. Xác định chi phí ủy thác tư pháp ra nước ngoài
   - Điều 66. Trách nhiệm chi trả chi phí ủy thác tư pháp ra nước ngoài
-- **Mục 3. CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA**
+- **Mục 3. CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI**
   - Điều 67. Xác định chi phí tống đạt, thông báo văn bản tố tụng
   - Điều 68. Nghĩa vụ nộp tiền tạm ứng, nghĩa vụ chịu chi phí, việc xử lý tiền tạm ứng chi phí tống đạt, thông báo văn bản tố tụng
-- **Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP**
+- **Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN**
   - Điều 69. Xác định chi phí tham gia phiên tòa, phiên họp
   - Điều 70. Trách nhiệm chi trả chi phí tham gia phiên tòa, phiên họp
 - **Chương XI. KINH PHÍ CHI TRẢ CHI PHÍ TỐ TỤNG**
@@ -338,15 +338,9 @@ Chánh án Tòa án thụ lý, giải quyết vụ việc phải xem xét giải
 
 3. Tố cáo và việc giải quyết tố cáo về chi phí tố tụng được thực hiện theo quy định của pháp luật về tố cáo.
 
-### Chương II. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ
+### Chương II. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH; CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ
 
-TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH;
-
-CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ
-
-#### Mục 1. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ
-
-TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
+#### Mục 1. CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 14. Xác định chi phí xem xét, thẩm định tại chỗ
 
@@ -434,9 +428,7 @@ Cơ quan có thẩm quyền tiến hành tố tụng tiến hành việc xem xé
 
 ### Chương III. CHI PHÍ ĐỊNH GIÁ TÀI SẢN
 
-#### Mục 1. CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ,
-
-TỐ TỤNG HÀNH CHÍNH
+#### Mục 1. CHI PHÍ ĐỊNH GIÁ TÀI SẢN TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 21. Xác định chi phí định giá tài sản trong tố tụng dân sự, tố tụng hành chính
 
@@ -552,9 +544,7 @@ Việc xác định chi phí, trách nhiệm nộp tiền tạm ứng, thủ t�
 
 ### Chương IV. CHI PHÍ GIÁM ĐỊNH
 
-#### Mục 1. CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ,
-
-TỐ TỤNG HÀNH CHÍNH
+#### Mục 1. CHI PHÍ GIÁM ĐỊNH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 33. Xác định chi phí giám định
 
@@ -712,9 +702,7 @@ _150/VBHN-VPQH · Chương V_
 
 Tòa án ra quyết định đưa vụ án ra xét xử có trách nhiệm chi trả chi phí cho Hội thẩm.
 
-### Chương VI. CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ,
-
-BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ
+### Chương VI. CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ, BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ
 
 ##### Điều 49. Xác định chi phí cho luật sư, trợ giúp viên pháp lý, bào chữa viên nhân dân trong trường hợp chỉ định người bào chữa
 
@@ -744,9 +732,7 @@ _150/VBHN-VPQH · Chương VI_
 
 ### Chương VII. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN
 
-#### Mục 1. CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ,
-
-TỐ TỤNG HÀNH CHÍNH
+#### Mục 1. CHI PHÍ CHO NGƯỜI LÀM CHỨNG TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 51. Xác định chi phí cho người làm chứng
 
@@ -796,9 +782,7 @@ _150/VBHN-VPQH · Chương VII > Mục 1_
 
 Trường hợp số tiền tạm ứng chi phí đã nộp chưa đủ để chi trả chi phí cho người làm chứng thì người có nghĩa vụ nộp tiền tạm ứng chi phí phải nộp thêm phần tiền còn thiếu; nếu số tiền tạm ứng đã nộp nhiều hơn chi phí chi trả cho người làm chứng thì phần tiền chênh lệch được trả lại cho người đã nộp tiền tạm ứng. Trường hợp người đã nộp tiền tạm ứng chi phí cho người làm chứng không có nghĩa vụ phải chịu chi phí theo quy định tại Điều 54 của Pháp lệnh này thì được hoàn trả số tiền đã nộp.
 
-#### Mục 2. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN
-
-TRONG TỐ TỤNG HÌNH SỰ
+#### Mục 2. CHI PHÍ CHO NGƯỜI LÀM CHỨNG, NGƯỜI CHỨNG KIẾN TRONG TỐ TỤNG HÌNH SỰ
 
 ##### Điều 56. Xác định chi phí cho người làm chứng, người chứng kiến
 
@@ -824,9 +808,7 @@ Cơ quan có thẩm quyền tiến hành tố tụng triệu tập người làm
 
 ### Chương VIII. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT
 
-#### Mục 1. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH
-
-TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
+#### Mục 1. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 58. Xác định chi phí cho người phiên dịch
 
@@ -862,9 +844,7 @@ _150/VBHN-VPQH · Chương VIII > Mục 1_
 
 2. Nghĩa vụ chịu chi phí cho người phiên dịch trong giải quyết vụ án hành chính được thực hiện theo quy định tại các khoản 1, 3 và 4 Điều 369 của Luật Tố tụng hành chính.
 
-#### Mục 2. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT
-
-TRONG TỐ TỤNG HÌNH SỰ
+#### Mục 2. CHI PHÍ CHO NGƯỜI PHIÊN DỊCH, NGƯỜI DỊCH THUẬT TRONG TỐ TỤNG HÌNH SỰ
 
 ##### Điều 61. Xác định chi phí cho người phiên dịch, người dịch thuật
 
@@ -880,11 +860,7 @@ Cơ quan có thẩm quyền tiến hành tố tụng yêu cầu người phiên 
 
 ### Chương IX. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI
 
-#### Mục 1. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI
-
-TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
-
-THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP
+#### Mục 1. CHI PHÍ ỦY THÁC TƯ PHÁP RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THEO PHÁP LUẬT VỀ TƯƠNG TRỢ TƯ PHÁP
 
 ##### Điều 63. Xác định chi phí ủy thác tư pháp ra nước ngoài
 
@@ -944,13 +920,7 @@ _150/VBHN-VPQH · Chương IX > Mục 2_
 
 3. Trường hợp Việt Nam và nước ngoài chưa cùng là thành viên của điều ước quốc tế thì việc chi trả chi phí ủy thác tư pháp ra nước ngoài được thực hiện trên cơ sở nguyên tắc có đi có lại.
 
-#### Mục 3. CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA
-
-NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH
-
-THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI
-
-CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI
+#### Mục 3. CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI
 
 ##### Điều 67. Xác định chi phí tống đạt, thông báo văn bản tố tụng
 
@@ -984,9 +954,7 @@ _150/VBHN-VPQH · Chương IX > Mục 3_
 
 5. Tòa án nhân dân tối cao chủ trì, phối hợp với Bộ Ngoại giao quy định chi tiết thủ tục thu, nộp tiền tạm ứng, chi phí tống đạt, thông báo văn bản tố tụng thông qua Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài.
 
-### Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP
-
-GIẢI QUYẾT VỤ VIỆC, VỤ ÁN
+### Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN
 
 ##### Điều 69. Xác định chi phí tham gia phiên tòa, phiên họp
 

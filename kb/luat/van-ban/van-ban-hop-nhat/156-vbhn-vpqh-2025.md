@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
 - Đăng trên: [Công báo số 1389 + 1390 ngày 24/09/2025](https://congbao.chinhphu.vn/cong-bao/1389-1390-46219.htm)
 - Bản gốc `2025_1389 + 1390_156-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1389 + 1390_156-VBHN-VPQH.doc`: lưu tại `raw/congbao/46221/2025_1389---1390_156-VBHN-VPQH.doc`, sha256 `243c54e371a5f7acb8970aebb99a275a7cd779e310cc5648f93f90631f24b8b5`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -47,8 +47,8 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
   - Điều 6đ. Ứng dụng công nghệ trong quản lý chất lượng sản phẩm, hàng hóa
   - Điều 7. (được bãi bỏ)
   - Điều 8. Những hành vi bị nghiêm cấm
-- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
-- **Mục 1. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC,**
+- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN ĐỐI VỚI CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
+- **Mục 1. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH**
   - Điều 9. Quyền của tổ chức, cá nhân sản xuất
   - Điều 10. Nghĩa vụ của tổ chức, cá nhân sản xuất
   - Điều 11. Quyền của tổ chức, cá nhân nhập khẩu
@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
   - Điều 14. Nghĩa vụ của tổ chức, cá nhân xuất khẩu
   - Điều 15. Quyền của tổ chức, cá nhân bán hàng
   - Điều 16. Nghĩa vụ của tổ chức, cá nhân bán hàng
-- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TIÊU DÙNG, TỔ CHỨC XÃ HỘI**
+- **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TIÊU DÙNG, TỔ CHỨC XÃ HỘI THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC XÃ HỘI NGHỀ NGHIỆP**
   - Điều 17. Quyền của người tiêu dùng
   - Điều 18. Nghĩa vụ của người tiêu dùng
 - **Mục 3. (được bãi bỏ)**
@@ -65,8 +65,8 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
   - Điều 20. (được bãi bỏ)
   - Điều 21. Quyền và nghĩa vụ của tổ chức xã hội nghề nghiệp
   - Điều 22. Quyền và nghĩa vụ của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
-- **Chương III. QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA TRONG SẢN XUẤT,**
-- **Mục 1. QUY ĐỊNH CHUNG VỀ BIỆN PHÁP QUẢN LÝ**
+- **Chương III. QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA TRONG SẢN XUẤT, XUẤT KHẨU, NHẬP KHẨU, LƯU THÔNG TRÊN THỊ TRƯỜNG VÀ TRÊN NỀN TẢNG SỐ PHỤC VỤ GIAO DỊCH ĐIỆN TỬ**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ BIỆN PHÁP QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
   - Điều 23. Công bố tiêu chuẩn áp dụng, công bố hợp chuẩn, công bố hợp quy
   - Điều 23a. Chi phí thử nghiệm, chứng nhận hợp chuẩn, chứng nhận hợp quy
   - Điều 23b. Chỉ định tổ chức đánh giá sự phù hợp, thừa nhận kết quả đánh giá sự phù hợp
@@ -92,11 +92,11 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
 - **Mục 5. (được bãi bỏ)**
 - **Mục 6. (được bãi bỏ)**
 - **Chương IV. KIỂM TRA VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
-- **Chương V. GIẢI QUYẾT TRANH CHẤP, BỒI THƯỜNG THIỆT HẠI, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT**
-- **Mục 1. GIẢI QUYẾT TRANH CHẤP VỀ CHẤT LƯỢNG**
-- **Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ**
+- **Chương V. GIẢI QUYẾT TRANH CHẤP, BỒI THƯỜNG THIỆT HẠI, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
+- **Mục 1. GIẢI QUYẾT TRANH CHẤP VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
+- **Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
 - **Mục 3. (được bãi bỏ)**
-- **Mục 4. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ**
+- **Mục 4. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA**
 - **Chương VI. (được bãi bỏ)**
 - **Chương VII. ĐIỀU KHOẢN THI HÀNH**
 
@@ -362,13 +362,9 @@ _156/VBHN-VPQH · Chương I_
 
 14. Thực hiện hành vi cạnh tranh không lành mạnh liên quan đến chất lượng sản phẩm, hàng hóa gây nhầm lẫn, gây thiệt hại cho tổ chức, cá nhân khác.
 
-### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
+### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN ĐỐI VỚI CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
-ĐỐI VỚI CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
-
-#### Mục 1. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC,
-
-CÁ NHÂN SẢN XUẤT, KINH DOANH
+#### Mục 1. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, KINH DOANH
 
 ##### Điều 9. Quyền của tổ chức, cá nhân sản xuất
 
@@ -590,11 +586,7 @@ _156/VBHN-VPQH · Chương II > Mục 1_
 
 19. Thiết lập cơ chế tiếp nhận, giải quyết yêu cầu bồi thường khi sản phẩm, hàng hóa không phù hợp tiêu chuẩn, quy chuẩn kỹ thuật, mất an toàn cho người tiêu dùng, phù hợp với quy mô và điều kiện hoạt động; bảo đảm tiếp cận thuận lợi, giải quyết công bằng, kịp thời.
 
-#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TIÊU DÙNG, TỔ CHỨC XÃ HỘI
-
-THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
-
-VÀ TỔ CHỨC XÃ HỘI NGHỀ NGHIỆP
+#### Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TIÊU DÙNG, TỔ CHỨC XÃ HỘI THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC XÃ HỘI NGHỀ NGHIỆP
 
 ##### Điều 17. Quyền của người tiêu dùng
 
@@ -684,15 +676,9 @@ a) Bảo đảm tính khách quan, trung thực, minh bạch khi thực hiện c
 
 b) Chia sẻ thông tin đầy đủ, kịp thời với cơ quan quản lý nhà nước có thẩm quyền khi phát hiện dấu hiệu vi phạm hoặc rủi ro gây hại cho người tiêu dùng.
 
-### Chương III. QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA TRONG SẢN XUẤT,
+### Chương III. QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA TRONG SẢN XUẤT, XUẤT KHẨU, NHẬP KHẨU, LƯU THÔNG TRÊN THỊ TRƯỜNG VÀ TRÊN NỀN TẢNG SỐ PHỤC VỤ GIAO DỊCH ĐIỆN TỬ
 
-XUẤT KHẨU, NHẬP KHẨU, LƯU THÔNG TRÊN THỊ TRƯỜNG
-
-VÀ TRÊN NỀN TẢNG SỐ PHỤC VỤ GIAO DỊCH ĐIỆN TỬ
-
-#### Mục 1. QUY ĐỊNH CHUNG VỀ BIỆN PHÁP QUẢN LÝ
-
-CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
+#### Mục 1. QUY ĐỊNH CHUNG VỀ BIỆN PHÁP QUẢN LÝ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
 ##### Điều 23. Công bố tiêu chuẩn áp dụng, công bố hợp chuẩn, công bố hợp quy
 
@@ -1016,13 +1002,9 @@ c) Tránh trùng lặp, chồng chéo trong hoạt động kiểm tra đối v�
 
 2. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. GIẢI QUYẾT TRANH CHẤP, BỒI THƯỜNG THIỆT HẠI, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT
+### Chương V. GIẢI QUYẾT TRANH CHẤP, BỒI THƯỜNG THIỆT HẠI, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
-VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
-
-#### Mục 1. GIẢI QUYẾT TRANH CHẤP VỀ CHẤT LƯỢNG
-
-SẢN PHẨM, HÀNG HÓA
+#### Mục 1. GIẢI QUYẾT TRANH CHẤP VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
 Điều 54. Tranh chấp và hình thức giải quyết về chất lượng sản phẩm, hàng hóa
 
@@ -1080,9 +1062,7 @@ b) Tiêu chuẩn công bố áp dụng, quy chuẩn kỹ thuật tương ứng �
 
 2. Trong trường hợp kết quả thử nghiệm hoặc giám định khẳng định tổ chức, cá nhân sản xuất, kinh doanh sản phẩm, hàng hóa vi phạm quy định về chất lượng sản phẩm, hàng hóa thì tổ chức, cá nhân sản xuất, kinh doanh phải trả lại chi phí lấy mẫu và thử nghiệm hoặc giám định chất lượng sản phẩm, hàng hóa tranh chấp cho người khiếu nại, khởi kiện.
 
-#### Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ
-
-CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
+#### Mục 2. BỒI THƯỜNG THIỆT HẠI VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
 Điều 59. Nguyên tắc bồi thường thiệt hại
 
@@ -1138,9 +1118,7 @@ d) Thiệt hại phát sinh hoàn toàn do lỗi của người tiêu dùng.
 
 #### Mục 3. (được bãi bỏ)
 
-#### Mục 4. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ
-
-CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
+#### Mục 4. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA
 
 Điều 66. Xử lý vi phạm pháp luật về chất lượng sản phẩm, hàng hóa
 

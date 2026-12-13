@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:05.595718389+00:00
 - Đăng trên: [Công báo số 1101 + 1102 ngày 31/08/2025](https://congbao.chinhphu.vn/cong-bao/1101-1102-45859.htm)
 - Bản gốc `2025_1101 + 1102_65-VBHN-VPQH.doc`: lưu tại `raw/congbao/45860/2025_1101---1102_65-VBHN-VPQH.doc`, sha256 `cd6263682468574201870d2af7b171e5835a7d55e695d864f1ef94e107f5badb`
 - Bản gốc `2025_1101 + 1102_65-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:47:05.595718389+00:00
   - Điều 21. Thu thập, xử lý và sử dụng thông tin cá nhân trên môi trường mạng
   - Điều 22. Lưu trữ, cung cấp thông tin cá nhân trên môi trường mạng
   - Điều 23. Thiết lập trang thông tin điện tử
-- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN**
+- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC**
   - Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 25. Điều kiện để triển khai ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 26. Nội dung ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
@@ -90,11 +90,11 @@ fetched_at: 2026-12-13T05:47:05.595718389+00:00
   - Điều 46. Phổ cập kiến thức công nghệ thông tin
 - **Mục 3. (được bãi bỏ)**
 - **Mục 4. (được bãi bỏ)**
-- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG**
-- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG**
+- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
+- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
 - **Mục 2. ĐẦU TƯ CHO CÔNG NGHỆ THÔNG TIN**
 - **Mục 3. HỢP TÁC QUỐC TẾ VỀ CÔNG NGHỆ THÔNG TIN**
-- **Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ**
+- **Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN**
 - **Chương V. GIẢI QUYẾT TRANH CHẤP VÀ XỬ LÝ VI PHẠM**
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH**
 
@@ -522,9 +522,7 @@ d) Số điện thoại, số fax, địa chỉ thư điện tử;
 
 5. Trang thông tin điện tử được sử dụng cho hoạt động kinh tế - xã hội, đối ngoại, quốc phòng, an ninh phải thực hiện quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
-#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN
-
-TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC
+#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
 
@@ -848,13 +846,9 @@ _65/VBHN-VPQH · Chương III > Mục 2_
 
 #### Mục 4. (được bãi bỏ)
 
-### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG
+### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
-
-#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG
-
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
+#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
 Điều 54. Nguyên tắc phát triển cơ sở hạ tầng thông tin
 
@@ -980,9 +974,7 @@ Tổ chức, cá nhân Việt Nam hợp tác về công nghệ thông tin với 
 
 8. Tiếp thu công nghệ của nước ngoài chuyển giao vào Việt Nam.
 
-#### Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ
-
-NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN
+#### Mục 4. BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP VÀ HỖ TRỢ NGƯỜI SỬ DỤNG SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ THÔNG TIN
 
 Điều 67. Trách nhiệm bảo vệ quyền, lợi ích hợp pháp của người sử dụng sản phẩm, dịch vụ công nghệ thông tin
 

@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T05:40:34.227593095+00:00
   - Điều 7. Giám sát việc quản lý nợ công
   - Điều 8. Những hành vi bị nghiêm cấm trong quản lý nợ công
   - Điều 9. Xử lý vi phạm pháp luật về quản lý nợ công
-- **Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN,**
+- **Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG QUẢN LÝ NỢ CÔNG**
   - Điều 10. Nhiệm vụ, quyền hạn của Quốc hội
   - Điều 11. Nhiệm vụ, quyền hạn của Ủy ban Thường vụ Quốc hội
   - Điều 12. Nhiệm vụ, quyền hạn của Chủ tịch nước
@@ -52,12 +52,12 @@ fetched_at: 2026-12-13T05:40:34.227593095+00:00
   - Điều 18. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
   - Điều 19. Trách nhiệm của cơ quan, tổ chức, cá nhân tiếp nhận, sử dụng vốn vay hoặc được bảo lãnh vay vốn
   - Điều 20. Trách nhiệm của cơ quan, tổ chức, cá nhân trong quản lý nợ công
-- **Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG**
+- **Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG 05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM, KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM**
   - Điều 21. Chỉ tiêu an toàn nợ công
   - Điều 22. Kế hoạch vay, trả nợ công 05 năm
   - Điều 23. (được bãi bỏ)
   - Điều 24. Kế hoạch vay, trả nợ công hằng năm
-- **Chương IV. QUẢN LÝ VIỆC HUY ĐỘNG, SỬ DỤNG VỐN VAY**
+- **Chương IV. QUẢN LÝ VIỆC HUY ĐỘNG, SỬ DỤNG VỐN VAY VÀ TRẢ NỢ CỦA CHÍNH PHỦ**
   - Điều 25. Mục đích vay của Chính phủ
   - Điều 26. Hình thức vay của Chính phủ
   - Điều 27. Phát hành công cụ nợ tại thị trường vốn trong nước
@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T05:40:34.227593095+00:00
   - Điều 30. Các khoản vay trong nước khác
   - Điều 31. Sử dụng vốn vay của Chính phủ
   - Điều 32. Trả nợ của Chính phủ
-- **Chương V. QUẢN LÝ CHO VAY LẠI VỐN VAY ODA,**
+- **Chương V. QUẢN LÝ CHO VAY LẠI VỐN VAY ODA, VAY ƯU ĐÃI NƯỚC NGOÀI**
   - Điều 33. Đối tượng được vay lại, cơ quan cho vay lại
   - Điều 34. Nguyên tắc cho vay lại
   - Điều 35. Phương thức cho vay lại
@@ -94,7 +94,7 @@ fetched_at: 2026-12-13T05:40:34.227593095+00:00
   - Điều 54. Bảo đảm khả năng trả nợ công
   - Điều 55. Quản lý rủi ro đối với nợ công
   - Điều 56. Quỹ tích luỹ trả nợ
-- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO**
+- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG**
   - Điều 57. Kế toán về nợ công
   - Điều 58. Kiểm toán nợ công
   - Điều 59. Thống kê, xây dựng cơ sở dữ liệu về nợ công
@@ -286,9 +286,7 @@ _59/VBHN-VPQH · Chương I_
 
 2. Cơ quan, tổ chức, cá nhân có hành vi vi phạm pháp luật về quản lý nợ công thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-### Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN,
-
-TỔ CHỨC, CÁ NHÂN TRONG QUẢN LÝ NỢ CÔNG
+### Chương II. NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG QUẢN LÝ NỢ CÔNG
 
 ##### Điều 10. Nhiệm vụ, quyền hạn của Quốc hội
 
@@ -462,11 +460,7 @@ _59/VBHN-VPQH · Chương II_
 
 3. Cơ quan, tổ chức, cá nhân có liên quan đến quản lý nợ công có trách nhiệm giải trình, báo cáo cấp có thẩm quyền việc đề xuất, thẩm định và phê duyệt chủ trương vay; đàm phán, ký kết thỏa thuận vay và phát hành công cụ nợ; phân bổ và sử dụng vốn vay; trả nợ và thực hiện các nghiệp vụ quản lý nợ công.
 
-### Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG
-
-05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM,
-
-KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM
+### Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG 05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM, KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM
 
 ##### Điều 21. Chỉ tiêu an toàn nợ công
 
@@ -564,9 +558,7 @@ b) Tốc độ tăng dư nợ bảo lãnh Chính phủ không vượt quá tốc
 
 8. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUẢN LÝ VIỆC HUY ĐỘNG, SỬ DỤNG VỐN VAY
-
-VÀ TRẢ NỢ CỦA CHÍNH PHỦ
+### Chương IV. QUẢN LÝ VIỆC HUY ĐỘNG, SỬ DỤNG VỐN VAY VÀ TRẢ NỢ CỦA CHÍNH PHỦ
 
 ##### Điều 25. Mục đích vay của Chính phủ
 
@@ -736,9 +728,7 @@ _59/VBHN-VPQH · Chương IV_
 
 3. Bộ Tài chính và cơ quan được Bộ Tài chính ủy quyền cho vay lại có trách nhiệm thu hồi toàn bộ nợ gốc, lãi, phí và chi phí khác có liên quan của các chương trình, dự án vay lại vốn vay ODA, vay ưu đãi nước ngoài, nộp vào Quỹ tích lũy trả nợ để bảo đảm nguồn trả nợ nước ngoài.
 
-### Chương V. QUẢN LÝ CHO VAY LẠI VỐN VAY ODA,
-
-VAY ƯU ĐÃI NƯỚC NGOÀI
+### Chương V. QUẢN LÝ CHO VAY LẠI VỐN VAY ODA, VAY ƯU ĐÃI NƯỚC NGOÀI
 
 ##### Điều 33. Đối tượng được vay lại, cơ quan cho vay lại
 
@@ -1246,9 +1236,7 @@ b) Trường hợp nguồn thu bằng ngoại tệ của Quỹ tích lũy trả 
 
 9. Chính phủ quy định chi tiết về cơ chế quản lý Quỹ tích luỹ trả nợ.
 
-### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO
-
-VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG
+### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG
 
 ##### Điều 57. Kế toán về nợ công
 

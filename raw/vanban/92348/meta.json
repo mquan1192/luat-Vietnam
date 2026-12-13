@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92348",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92348&classid=1",
+  "fetched_at": "2026-12-13T08:56:01.346258424Z",
+  "page_sha256": "8f4e3e3024d4c7d7a658f201c97408fa12bc44e15992098bbb1accf0b2f92240",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "40/2009/QH12",
+    "Trích yếu": "LUẬT KHÁM BỆNH, CHỮA BỆNH"
+  },
+  "files": [
+    {
+      "name": "96165_l40qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96165_l40qh.doc",
+      "path": "raw/vanban/92348/96165_l40qh.doc",
+      "sha256": "1df7f51d450c3a97898f593fad88b17bb6d0cb23922122ca17c9db838fab0266",
+      "bytes": 244224,
+      "content_type": "application/msword"
+    }
+  ]
+}

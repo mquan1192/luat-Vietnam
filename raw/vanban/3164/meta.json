@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3164",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3164&classid=1",
+  "fetched_at": "2026-12-13T09:03:00.566336106Z",
+  "page_sha256": "14e97413d7ca36778c89c3483275b515ffc9cd04ae4142fc36a7148e1d6be908",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/04/1996",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "47/CTN",
+    "Trích yếu": "Luật Hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "3164_l47qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3164_l47qh.rtf",
+      "path": "raw/vanban/3164/3164_l47qh.rtf",
+      "sha256": "fb6a5c3142bc6ab9a881855f53853ea5b93b856c55eba3581e360ac37e20ac57",
+      "bytes": 82648,
+      "content_type": "text/rtf"
+    }
+  ]
+}

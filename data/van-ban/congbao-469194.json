@@ -271,10 +271,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ,",
-      "noi_dung": [
-        "AN TOÀN HẠT NHÂN VÀ AN NINH HẠT NHÂN"
-      ]
+      "tieu_de": "AN TOÀN BỨC XẠ, BẢO VỆ BỨC XẠ, AN TOÀN HẠT NHÂN VÀ AN NINH HẠT NHÂN"
     },
     {
       "kind": "muc",
@@ -483,11 +480,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THĂM DÒ, KHAI THÁC, CHẾ BIẾN,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ"
-      ]
+      "tieu_de": "THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -525,11 +519,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN"
-      ]
+      "tieu_de": "VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -667,11 +658,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "VÀ NHIÊN LIỆU HẠT NHÂN ĐÃ QUA SỬ DỤNG"
-      ]
+      "tieu_de": "CHẤT THẢI PHÓNG XẠ, NGUỒN PHÓNG XẠ ĐÃ QUA SỬ DỤNG VÀ NHIÊN LIỆU HẠT NHÂN ĐÃ QUA SỬ DỤNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -759,10 +747,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NHÀ MÁY ĐIỆN HẠT NHÂN,",
-      "noi_dung": [
-        "LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU"
-      ]
+      "tieu_de": "NHÀ MÁY ĐIỆN HẠT NHÂN, LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU"
     },
     {
       "kind": "muc",
@@ -1020,10 +1005,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA,",
-      "noi_dung": [
-        "KIỂM TRA VÀ XỬ LÝ VI PHẠM"
-      ]
+      "tieu_de": "THÔNG BÁO, KHAI BÁO, CẤP PHÉP, THANH TRA, KIỂM TRA VÀ XỬ LÝ VI PHẠM"
     },
     {
       "kind": "muc",
@@ -1194,10 +1176,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ",
-      "noi_dung": [
-        "BỒI THƯỜNG THIỆT HẠI BỨC XẠ, THIỆT HẠI HẠT NHÂN"
-      ]
+      "tieu_de": "ỨNG PHÓ SỰ CỐ BỨC XẠ, SỰ CỐ HẠT NHÂN VÀ BỒI THƯỜNG THIỆT HẠI BỨC XẠ, THIỆT HẠI HẠT NHÂN"
     },
     {
       "kind": "muc",

@@ -1,0 +1,28 @@
+[Unit]
+Description=Web tra cứu văn bản pháp luật (luat-web)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=luat
+WorkingDirectory=/opt/luat/repo
+# Dựng chỉ mục lần đầu khoảng 10 giây (1.047 văn bản); RAM khi chạy khoảng 60-80 MB.
+Environment=LUAT_DATA=/opt/luat/repo
+Environment=LUAT_INDEX=/opt/luat/index
+Environment=LUAT_LISTEN=127.0.0.1:8090
+Environment=LUAT_BASE=/luat
+Environment=LUAT_THREADS=2
+# Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
+#Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
+ExecStart=/opt/luat/current/luat-web
+Restart=on-failure
+RestartSec=3
+MemoryMax=256M
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/luat/index
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:02:18.263294739+00:00
 - Đăng trên: [Công báo số 111 + 112 ngày 30/01/2019](https://congbao.chinhphu.vn/cong-bao/111-112-28206.htm)
 - Bản gốc `2019_111 + 112_50-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_111 + 112_50-VBHN-VPQH.doc`: lưu tại `raw/congbao/28208/2019_111---112_50-VBHN-VPQH.doc`, sha256 `18a180e448851303f5bea3198ac42a05c482e598a331a7c41684b4baf14ba9ae`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -51,7 +51,7 @@ fetched_at: 2026-12-13T06:02:18.263294739+00:00
   - Điều 15. Quyền và trách nhiệm của tổ chức đại diện người sử dụng lao động
   - Điều 16. Chế độ báo cáo, kiểm toán
   - Điều 17. Các hành vi bị nghiêm cấm
-- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG,**
+- **Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG, NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI**
   - Điều 18. Quyền của người lao động
   - Điều 19. Trách nhiệm của người lao động
   - Điều 20. Quyền của người sử dụng lao động
@@ -166,7 +166,7 @@ fetched_at: 2026-12-13T06:02:18.263294739+00:00
   - Điều 115. Chuyển nơi hưởng lương hưu, trợ cấp bảo hiểm xã hội
   - Điều 116. Giải quyết hưởng chế độ bảo hiểm xã hội chậm so với thời hạn quy định
   - Điều 117. Hồ sơ, trình tự khám giám định mức suy giảm khả năng lao động để giải quyết chế độ bảo hiểm xã hội
-- **Chương VIII. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM**
+- **Chương VIII. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM XÃ HỘI**
   - Điều 118. Khiếu nại về bảo hiểm xã hội
   - Điều 119. Trình tự giải quyết khiếu nại về bảo hiểm xã hội
   - Điều 120. Tố cáo, giải quyết tố cáo về bảo hiểm xã hội
@@ -489,9 +489,7 @@ _50/VBHN-VPQH · Chương I_
 
 8. Báo cáo sai sự thật; cung cấp thông tin, số liệu không chính xác về bảo hiểm xã hội, bảo hiểm thất nghiệp.
 
-### Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG,
-
-NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI
+### Chương II. QUYỀN, TRÁCH NHIỆM CỦA NGƯỜI LAO ĐỘNG, NGƯỜI SỬ DỤNG LAO ĐỘNG, CƠ QUAN BẢO HIỂM XÃ HỘI
 
 ##### Điều 18. Quyền của người lao động
 
@@ -1951,9 +1949,7 @@ _50/VBHN-VPQH · Chương VII > Mục 2_
 
 2. Việc khám giám định mức suy giảm khả năng lao động phải bảo đảm chính xác, công khai, minh bạch. Hội đồng giám định y khoa chịu trách nhiệm về tính chính xác của kết quả giám định của mình theo quy định của pháp luật.
 
-### Chương VIII. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM
-
-VỀ BẢO HIỂM XÃ HỘI
+### Chương VIII. KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM VỀ BẢO HIỂM XÃ HỘI
 
 ##### Điều 118. Khiếu nại về bảo hiểm xã hội
 

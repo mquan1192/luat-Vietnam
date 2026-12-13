@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:51:31.169542275+00:00
 - Đăng trên: [Công báo số 1163 + 1164 ngày 28/10/2024](https://congbao.chinhphu.vn/cong-bao/1163-1164-42940.htm)
 - Bản gốc `2024_1163 + 1164_15-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2024_1163 + 1164_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/42941/2024_1163---1164_15-VBHN-VPQH.doc`, sha256 `3578c1b7db64061eacc1b3f27f78e0f1e23fa30f716e599ad3155c742ccbbee2`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:51:31.169542275+00:00
   - Điều 12. Đối tượng vay vốn từ Quỹ quốc gia về việc làm
   - Điều 13. Điều kiện vay vốn
   - Điều 14. Cho vay ưu đãi từ các nguồn tín dụng khác để hỗ trợ tạo việc làm
-- **Mục 2. CHÍNH SÁCH HỖ TRỢ CHUYỂN DỊCH VIỆC LÀM**
+- **Mục 2. CHÍNH SÁCH HỖ TRỢ CHUYỂN DỊCH VIỆC LÀM ĐỐI VỚI NGƯỜI LAO ĐỘNG Ở KHU VỰC NÔNG THÔN**
   - Điều 15. Hỗ trợ chuyển đổi nghề nghiệp, việc làm cho người lao động ở khu vực nông thôn
   - Điều 16. Hỗ trợ học nghề cho người lao động ở khu vực nông thôn
   - Điều 17. Hỗ trợ doanh nghiệp nhỏ và vừa, hợp tác xã, tổ hợp tác, hộ kinh doanh tạo việc làm cho người lao động ở khu vực nông thôn
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T05:51:31.169542275+00:00
   - Điều 44. Tham gia bảo hiểm thất nghiệp
   - Điều 45. Thời gian đóng bảo hiểm thất nghiệp
   - Điều 46. Hưởng trợ cấp thất nghiệp
-- **Mục 2. HỖ TRỢ ĐÀO TẠO, BỒI DƯỠNG, NÂNG CAO TRÌNH ĐỘ**
+- **Mục 2. HỖ TRỢ ĐÀO TẠO, BỒI DƯỠNG, NÂNG CAO TRÌNH ĐỘ KỸ NĂNG NGHỀ ĐỂ DUY TRÌ VIỆC LÀM CHO NGƯỜI LAO ĐỘNG**
   - Điều 47. Điều kiện, thời gian và mức hỗ trợ
   - Điều 48. Trách nhiệm đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề
 - **Mục 3. TRỢ CẤP THẤT NGHIỆP**
@@ -310,9 +310,7 @@ _15/VBHN-VPQH · Chương II > Mục 1_
 
 Căn cứ điều kiện kinh tế - xã hội trong từng thời kỳ, Nhà nước sử dụng các nguồn tín dụng khác để cho vay ưu đãi nhằm thực hiện các chính sách gián tiếp hỗ trợ tạo việc làm.
 
-#### Mục 2. CHÍNH SÁCH HỖ TRỢ CHUYỂN DỊCH VIỆC LÀM
-
-ĐỐI VỚI NGƯỜI LAO ĐỘNG Ở KHU VỰC NÔNG THÔN
+#### Mục 2. CHÍNH SÁCH HỖ TRỢ CHUYỂN DỊCH VIỆC LÀM ĐỐI VỚI NGƯỜI LAO ĐỘNG Ở KHU VỰC NÔNG THÔN
 
 ##### Điều 15. Hỗ trợ chuyển đổi nghề nghiệp, việc làm cho người lao động ở khu vực nông thôn
 
@@ -738,9 +736,7 @@ _15/VBHN-VPQH · Chương VI > Mục 1_
 
 3. Tổ chức bảo hiểm xã hội thực hiện việc chi trả trợ cấp thất nghiệp cho người lao động trong thời hạn 05 ngày, kể từ ngày nhận được quyết định hưởng trợ cấp thất nghiệp.
 
-#### Mục 2. HỖ TRỢ ĐÀO TẠO, BỒI DƯỠNG, NÂNG CAO TRÌNH ĐỘ
-
-KỸ NĂNG NGHỀ ĐỂ DUY TRÌ VIỆC LÀM CHO NGƯỜI LAO ĐỘNG
+#### Mục 2. HỖ TRỢ ĐÀO TẠO, BỒI DƯỠNG, NÂNG CAO TRÌNH ĐỘ KỸ NĂNG NGHỀ ĐỂ DUY TRÌ VIỆC LÀM CHO NGƯỜI LAO ĐỘNG
 
 ##### Điều 47. Điều kiện, thời gian và mức hỗ trợ
 

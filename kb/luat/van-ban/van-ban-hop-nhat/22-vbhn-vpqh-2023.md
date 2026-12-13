@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:53:48.041202706+00:00
 - Đăng trên: [Công báo số 1231 + 1232 ngày 28/11/2023](https://congbao.chinhphu.vn/cong-bao/1231-1232-40481.htm)
 - Bản gốc `2023_1231 + 1232_22-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2023_1231 + 1232_22-VBHN-VPQH.doc`: lưu tại `raw/congbao/40482/2023_1231---1232_22-VBHN-VPQH.doc`, sha256 `95570903661e28acb8885641ea8eeb12013cbce7751ff64591fcca52383c0bdf`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,11 +42,11 @@ fetched_at: 2026-12-13T05:53:48.041202706+00:00
   - Điều 6. Tham gia của cộng đồng dân cư, tổ chức, cá nhân có liên quan trong quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo
   - Điều 7. Tuần lễ Biển và Hải đảo Việt Nam
   - Điều 8. Những hành vi bị nghiêm cấm
-- **Chương II. CHIẾN LƯỢC KHAI THÁC, SỬ DỤNG BỀN VỮNG**
+- **Chương II. CHIẾN LƯỢC KHAI THÁC, SỬ DỤNG BỀN VỮNG TÀI NGUYÊN, BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
   - Điều 9. Nguyên tắc, căn cứ lập và kỳ chiến lược khai thác, sử dụng bền vững tài nguyên, bảo vệ môi trường biển và hải đảo
   - Điều 10. Nội dung của chiến lược khai thác, sử dụng bền vững tài nguyên, bảo vệ môi trường biển và hải đảo
   - Điều 11. Lập, thẩm định, phê duyệt và thực hiện chiến lược khai thác, sử dụng bền vững tài nguyên, bảo vệ môi trường biển và hải đảo
-- **Chương III. ĐIỀU TRA CƠ BẢN, NGHIÊN CỨU KHOA HỌC**
+- **Chương III. ĐIỀU TRA CƠ BẢN, NGHIÊN CỨU KHOA HỌC VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
 - **Mục 1**
   - Điều 12. Yêu cầu đối với hoạt động điều tra cơ bản tài nguyên, môi trường biển và hải đảo
   - Điều 13. Hoạt động điều tra cơ bản tài nguyên, môi trường biển và hải đảo
@@ -84,7 +84,7 @@ fetched_at: 2026-12-13T05:53:48.041202706+00:00
   - Điều 39. Yêu cầu quản lý tài nguyên hải đảo
   - Điều 40. Lập, quản lý hồ sơ tài nguyên hải đảo
   - Điều 41. Khai thác, sử dụng tài nguyên hải đảo
-- **Chương VI. KIỂM SOÁT Ô NHIỄM, ỨNG PHÓ SỰ CỐ**
+- **Chương VI. KIỂM SOÁT Ô NHIỄM, ỨNG PHÓ SỰ CỐ TRÀN DẦU, HÓA CHẤT ĐỘC VÀ NHẬN CHÌM Ở BIỂN**
 - **Mục 1**
   - Điều 42. Nguyên tắc kiểm soát ô nhiễm môi trường biển và hải đảo
   - Điều 43. Nội dung kiểm soát ô nhiễm môi trường biển và hải đảo
@@ -110,7 +110,7 @@ fetched_at: 2026-12-13T05:53:48.041202706+00:00
   - Điều 61. Quyền và nghĩa vụ của tổ chức, cá nhân được cấp Giấy phép nhận chìm ở biển
   - Điều 62. Kiểm soát hoạt động nhận chìm ở biển
   - Điều 63. Nhận chìm ngoài vùng biển Việt Nam gây thiệt hại tới tài nguyên, môi trường biển và hải đảo Việt Nam
-- **Chương VII. QUAN TRẮC, GIÁM SÁT TỔNG HỢP VÀ HỆ THỐNG THÔNG TIN,**
+- **Chương VII. QUAN TRẮC, GIÁM SÁT TỔNG HỢP VÀ HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
 - **Mục 1**
   - Điều 64. Yêu cầu đối với quan trắc, giám sát tổng hợp tài nguyên, môi trường biển và hải đảo
   - Điều 65. Thiết lập hệ thống quan trắc, giám sát tổng hợp tài nguyên, môi trường biển và hải đảo
@@ -120,10 +120,10 @@ fetched_at: 2026-12-13T05:53:48.041202706+00:00
   - Điều 68. Xây dựng cơ sở dữ liệu tài nguyên, môi trường biển và hải đảo
   - Điều 69. Lưu trữ, khai thác, sử dụng dữ liệu tài nguyên, môi trường biển và hải đảo
   - Điều 70. Tích hợp, trao đổi, chia sẻ dữ liệu tài nguyên, môi trường biển và hải đảo
-- **Chương VIII. HỢP TÁC QUỐC TẾ VỀ**
+- **Chương VIII. HỢP TÁC QUỐC TẾ VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
   - Điều 71. Nguyên tắc hợp tác quốc tế về tài nguyên, môi trường biển và hải đảo
   - Điều 72. Hợp tác quốc tế về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo
-- **Chương IX. TRÁCH NHIỆM QUẢN LÝ TỔNG HỢP TÀI NGUYÊN**
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
   - Điều 73. Trách nhiệm quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo của Chính phủ, bộ, cơ quan ngang bộ
   - Điều 74. Trách nhiệm quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo của Ủy ban nhân dân các cấp
   - Điều 75. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận
@@ -271,9 +271,7 @@ _22/VBHN-VPQH · Chương I_
 
 8. Lợi dụng chức vụ, quyền hạn làm trái quy định về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo.
 
-### Chương II. CHIẾN LƯỢC KHAI THÁC, SỬ DỤNG BỀN VỮNG
-
-TÀI NGUYÊN, BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương II. CHIẾN LƯỢC KHAI THÁC, SỬ DỤNG BỀN VỮNG TÀI NGUYÊN, BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 ##### Điều 9. Nguyên tắc, căn cứ lập và kỳ chiến lược khai thác, sử dụng bền vững tài nguyên, bảo vệ môi trường biển và hải đảo
 
@@ -315,9 +313,7 @@ _22/VBHN-VPQH · Chương II_
 
 3. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. ĐIỀU TRA CƠ BẢN, NGHIÊN CỨU KHOA HỌC
-
-VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương III. ĐIỀU TRA CƠ BẢN, NGHIÊN CỨU KHOA HỌC VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 #### Mục 1
 
@@ -797,9 +793,7 @@ c) Phòng, chống thiên tai, cứu hộ, cứu nạn;
 
 d) Các trường hợp khác được Thủ tướng Chính phủ chấp thuận.
 
-### Chương VI. KIỂM SOÁT Ô NHIỄM, ỨNG PHÓ SỰ CỐ
-
-TRÀN DẦU, HÓA CHẤT ĐỘC VÀ NHẬN CHÌM Ở BIỂN
+### Chương VI. KIỂM SOÁT Ô NHIỄM, ỨNG PHÓ SỰ CỐ TRÀN DẦU, HÓA CHẤT ĐỘC VÀ NHẬN CHÌM Ở BIỂN
 
 #### Mục 1
 
@@ -1175,9 +1169,7 @@ _22/VBHN-VPQH · Chương VI > Mục 3_
 
 Tổ chức, cá nhân Việt Nam hoặc tổ chức, cá nhân nước ngoài thực hiện nhận chìm ngoài vùng biển Việt Nam nhưng gây thiệt hại cho môi trường, các hệ sinh thái và kinh tế - xã hội trong vùng biển, hải đảo Việt Nam có trách nhiệm bồi thường thiệt hại, trả toàn bộ chi phí liên quan tới điều tra, khảo sát, đánh giá mức độ thiệt hại, thực hiện các giải pháp phục hồi môi trường, hệ sinh thái và các chi phí khác theo quy định của pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-### Chương VII. QUAN TRẮC, GIÁM SÁT TỔNG HỢP VÀ HỆ THỐNG THÔNG TIN,
-
-CƠ SỞ DỮ LIỆU VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương VII. QUAN TRẮC, GIÁM SÁT TỔNG HỢP VÀ HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 #### Mục 1
 
@@ -1305,9 +1297,7 @@ d) Bảo đảm việc trao đổi, cung cấp dữ liệu được thông suố
 
 đ) Bảo đảm thu thập, quản lý, cập nhật, khai thác và sử dụng hiệu quả, khả thi, tiết kiệm kinh phí, nguồn nhân lực.
 
-### Chương VIII. HỢP TÁC QUỐC TẾ VỀ
-
-TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương VIII. HỢP TÁC QUỐC TẾ VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 ##### Điều 71. Nguyên tắc hợp tác quốc tế về tài nguyên, môi trường biển và hải đảo
 
@@ -1341,9 +1331,7 @@ d) Bảo vệ tính đa dạng sinh học biển và hải đảo và duy trì n
 
 3. Bộ, ngành và Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có hoạt động hợp tác quốc tế về tài nguyên, môi trường biển và hải đảo có trách nhiệm hằng năm đánh giá tình hình hoạt động hợp tác quốc tế của cơ quan mình, gửi báo cáo về Bộ Tài nguyên và Môi trường để tổng hợp, báo cáo Thủ tướng Chính phủ.
 
-### Chương IX. TRÁCH NHIỆM QUẢN LÝ TỔNG HỢP TÀI NGUYÊN
-
-VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 ##### Điều 73. Trách nhiệm quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo của Chính phủ, bộ, cơ quan ngang bộ
 

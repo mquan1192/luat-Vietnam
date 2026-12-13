@@ -29,7 +29,7 @@ fetched_at: 2026-12-13T05:56:33.491929915+00:00
 - Bản gốc `2022_933 + 934_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/38334/2022_933---934_03-VBHN-VPQH.doc`, sha256 `b4b00c13f07645cfb1f5c006cb32fb609a3adb85e3f4585e2afa62ce81631d03`
 - Bản gốc `2022_935 + 936_03-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2022_935 + 936_03-VBHN-VPQH.doc`: lưu tại `raw/congbao/38334/2022_935---936_03-VBHN-VPQH.doc`, sha256 `6accefe60d825d14b3575e178f79a848425c5d10374db17ae31fbffb49598eeb`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T05:56:33.491929915+00:00
   - Điều 26. Thủ tục đầu tư theo hình thức góp vốn, mua cổ phần, mua phần vốn góp
   - Điều 27. Đầu tư theo hình thức hợp đồng BCC
   - Điều 28. Nội dung hợp đồng BCC
-- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ**
+- **Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ**
   - Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
   - Điều 30. Thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội
   - Điều 31. Thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ
@@ -692,9 +692,7 @@ g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tra
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
 
-#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ
-
-VÀ LỰA CHỌN NHÀ ĐẦU TƯ
+#### Mục 2. CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ VÀ LỰA CHỌN NHÀ ĐẦU TƯ
 
 ##### Điều 29. Lựa chọn nhà đầu tư thực hiện dự án đầu tư
 

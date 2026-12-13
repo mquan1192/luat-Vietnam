@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198546",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198546&classid=1",
+  "fetched_at": "2026-12-13T08:54:53.849033538Z",
+  "page_sha256": "21e952a9b9f1b413b692f1e3da5c0f93e573cb3ab5794d36f938d0cd53a7e3c0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2019",
+    "Ngày hiệu lực": "10/01/2020",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "50/2019/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ"
+  },
+  "files": [
+    {
+      "name": "50.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/50.signed.pdf",
+      "path": "raw/vanban/198546/50.signed.pdf",
+      "sha256": "be1512d81eeeb57432f070e3b7a244da655872cf4527d261b8cd7319c89676ab",
+      "bytes": 191255,
+      "content_type": "application/pdf"
+    }
+  ]
+}

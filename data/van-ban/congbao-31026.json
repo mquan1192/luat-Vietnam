@@ -160,19 +160,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC",
-      "noi_dung": [
-        "CỦA KIỂM TOÁN NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC CỦA KIỂM TOÁN NHÀ NƯỚC"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA KIỂM TOÁN NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHỨC NĂNG, NHIỆM VỤ VÀ QUYỀN HẠN CỦA KIỂM TOÁN NHÀ NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -349,10 +343,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "KIỂM TOÁN VIÊN NHÀ NƯỚC",
-      "noi_dung": [
-        "VÀ CỘNG TÁC VIÊN KIỂM TOÁN NHÀ NƯỚC"
-      ]
+      "tieu_de": "KIỂM TOÁN VIÊN NHÀ NƯỚC VÀ CỘNG TÁC VIÊN KIỂM TOÁN NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -803,11 +794,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "KẾT LUẬN, KIẾN NGHỊ KIỂM TOÁN"
-      ]
+      "tieu_de": "CÔNG KHAI KẾT QUẢ KIỂM TOÁN VÀ KẾT QUẢ THỰC HIỆN KẾT LUẬN, KIẾN NGHỊ KIỂM TOÁN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -986,10 +974,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI",
-      "noi_dung": [
-        "HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN ĐỐI VỚI HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1063,10 +1048,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC"
-      ]
+      "tieu_de": "KHIẾU NẠI, TỐ CÁO, KHỞI KIỆN VÀ XỬ LÝ VI PHẠM TRONG HOẠT ĐỘNG KIỂM TOÁN NHÀ NƯỚC"
     },
     {
       "kind": "dieu",

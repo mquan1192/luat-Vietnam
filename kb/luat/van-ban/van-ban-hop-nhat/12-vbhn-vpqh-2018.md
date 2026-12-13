@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:04.703555095+00:00
 - Đăng trên: [Công báo số 835 + 836 ngày 05/08/2018](https://congbao.chinhphu.vn/cong-bao/835-836-27015.htm)
 - Bản gốc `2018_835 + 836_12-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_835 + 836_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/27023/2018_835---836_12-VBHN-VPQH.doc`, sha256 `5b4b1e47efdf24ba8518e0b70e1c9a46bb71f5c9e8fb750aca40ce3d8ef68dfa`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T06:03:04.703555095+00:00
   - Điều 11. Kê khai, nộp phí, lệ phí
   - Điều 12. Thu, nộp, quản lý và sử dụng phí
   - Điều 13. Thu, nộp lệ phí
-- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU**
+- **Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ**
   - Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
   - Điều 15. Quyền, trách nhiệm của người nộp phí, lệ phí
   - Điều 16. Hành vi nghiêm cấm và xử lý vi phạm
@@ -207,9 +207,7 @@ _12/VBHN-VPQH · Chương III_
 
 2. Nguồn chi phí trang trải cho việc thu lệ phí do ngân sách nhà nước bố trí trong dự toán của tổ chức thu theo chế độ, định mức chi ngân sách nhà nước theo quy định của pháp luật.
 
-### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU
-
-VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
+### Chương IV. QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC THU VÀ NGƯỜI NỘP PHÍ, LỆ PHÍ
 
 ##### Điều 14. Trách nhiệm của tổ chức thu phí, lệ phí
 

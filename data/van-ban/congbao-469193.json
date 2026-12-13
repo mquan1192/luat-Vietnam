@@ -318,11 +318,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ SẢN PHẨM GIỐNG VẬT NUÔI"
-      ]
+      "tieu_de": "SẢN XUẤT, MUA BÁN GIỐNG VẬT NUÔI VÀ SẢN PHẨM GIỐNG VẬT NUÔI",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1045,10 +1042,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHĂN NUÔI ĐỘNG VẬT KHÁC",
-      "noi_dung": [
-        "VÀ ĐỐI XỬ NHÂN ĐẠO VỚI VẬT NUÔI"
-      ]
+      "tieu_de": "CHĂN NUÔI ĐỘNG VẬT KHÁC VÀ ĐỐI XỬ NHÂN ĐẠO VỚI VẬT NUÔI"
     },
     {
       "kind": "muc",

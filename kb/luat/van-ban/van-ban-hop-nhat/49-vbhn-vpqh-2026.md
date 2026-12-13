@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T05:40:57.212308181+00:00
   - Điều 9. Phân loại đường bộ theo chức năng phục vụ
   - Điều 10. Cấp kỹ thuật của đường bộ
   - Điều 11. Đặt tên, đổi tên, số hiệu đường bộ
-- **Mục 2. ĐẤT DÀNH CHO KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ,**
+- **Mục 2. ĐẤT DÀNH CHO KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ, BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ**
   - Điều 12. Quỹ đất dành cho kết cấu hạ tầng đường bộ
   - Điều 13. Đất dành cho kết cấu hạ tầng đường bộ
   - Điều 14. Phần đất để bảo vệ, bảo trì đường bộ
@@ -55,14 +55,14 @@ fetched_at: 2026-12-13T05:40:57.212308181+00:00
   - Điều 19. Xây dựng, lắp đặt công trình hạ tầng trong phạm vi bảo vệ kết cấu hạ tầng đường bộ
   - Điều 20. Xây dựng, quản lý, vận hành, khai thác, bảo trì công trình hạ tầng kỹ thuật sử dụng chung với đường bộ
   - Điều 21. Bảo vệ kết cấu hạ tầng đường bộ
-- **Mục 3. CÔNG TRÌNH PHỤ TRỢ GẮN LIỀN VỚI ĐƯỜNG BỘ;**
+- **Mục 3. CÔNG TRÌNH PHỤ TRỢ GẮN LIỀN VỚI ĐƯỜNG BỘ; PHƯƠNG TIỆN, THIẾT BỊ PHỤC VỤ QUẢN LÝ, VẬN HÀNH, KHAI THÁC ĐƯỜNG BỘ VÀ TỔ CHỨC GIAO THÔNG**
   - Điều 22. Công trình phụ trợ gắn liền với đường bộ; phương tiện, thiết bị phục vụ quản lý, vận hành, khai thác đường bộ
   - Điều 23. Lắp đặt báo hiệu đường bộ
   - Điều 24. Công trình an toàn giao thông đường bộ
   - Điều 25. Tổ chức giao thông
   - Điều 26. Tốc độ thiết kế, tốc độ khai thác và khoảng cách giữa các xe
   - Điều 27. Tải trọng và khổ giới hạn của đường bộ
-- **Mục 4. ĐẦU TƯ, XÂY DỰNG, QUẢN LÝ, VẬN HÀNH, KHAI THÁC,**
+- **Mục 4. ĐẦU TƯ, XÂY DỰNG, QUẢN LÝ, VẬN HÀNH, KHAI THÁC, BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ**
   - Điều 28. Đầu tư, xây dựng công trình thuộc kết cấu hạ tầng đường bộ
   - Điều 29. Thẩm tra, thẩm định an toàn giao thông đường bộ
   - Điều 30. Kết nối giao thông đường bộ
@@ -366,9 +366,7 @@ b) Tên, số hiệu đường bộ tham gia vào mạng lưới đường bộ 
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. ĐẤT DÀNH CHO KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ,
-
-BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ
+#### Mục 2. ĐẤT DÀNH CHO KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ, BẢO VỆ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ
 
 ##### Điều 12. Quỹ đất dành cho kết cấu hạ tầng đường bộ
 
@@ -686,11 +684,7 @@ c) Người quản lý, sử dụng đường bộ có trách nhiệm bảo vệ
 
 5. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 3. CÔNG TRÌNH PHỤ TRỢ GẮN LIỀN VỚI ĐƯỜNG BỘ;
-
-PHƯƠNG TIỆN, THIẾT BỊ PHỤC VỤ QUẢN LÝ, VẬN HÀNH,
-
-KHAI THÁC ĐƯỜNG BỘ VÀ TỔ CHỨC GIAO THÔNG
+#### Mục 3. CÔNG TRÌNH PHỤ TRỢ GẮN LIỀN VỚI ĐƯỜNG BỘ; PHƯƠNG TIỆN, THIẾT BỊ PHỤC VỤ QUẢN LÝ, VẬN HÀNH, KHAI THÁC ĐƯỜNG BỘ VÀ TỔ CHỨC GIAO THÔNG
 
 ##### Điều 22. Công trình phụ trợ gắn liền với đường bộ; phương tiện, thiết bị phục vụ quản lý, vận hành, khai thác đường bộ
 
@@ -902,9 +896,7 @@ d) Chủ đầu tư dự án đầu tư xây dựng công trình đường bộ 
 
 4. Đối với các tuyến đường đi chung với đê, tải trọng khai thác của tuyến đường không lớn hơn tải trọng cho phép của phương tiện tham gia giao thông đường bộ được phép đi trên đê.
 
-#### Mục 4. ĐẦU TƯ, XÂY DỰNG, QUẢN LÝ, VẬN HÀNH, KHAI THÁC,
-
-BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ
+#### Mục 4. ĐẦU TƯ, XÂY DỰNG, QUẢN LÝ, VẬN HÀNH, KHAI THÁC, BẢO TRÌ KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ
 
 ##### Điều 28. Đầu tư, xây dựng công trình thuộc kết cấu hạ tầng đường bộ
 

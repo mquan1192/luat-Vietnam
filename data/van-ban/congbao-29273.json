@@ -199,11 +199,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ,",
-      "noi_dung": [
-        "QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN",
-        "TRONG THI HÀNH ÁN HÌNH SỰ"
-      ]
+      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ"
     },
     {
       "kind": "dieu",
@@ -415,11 +411,8 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN"
-      ]
+      "tieu_de": "THỦ TỤC THI HÀNH ÁN PHẠT TÙ VÀ CHẾ ĐỘ QUẢN LÝ GIAM GIỮ, GIÁO DỤC PHẠM NHÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -887,11 +880,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT,",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CHĂM SÓC Y TẾ ĐỐI VỚI PHẠM NHÂN"
-      ]
+      "tieu_de": "CHẾ ĐỘ ĂN, MẶC, Ở, SINH HOẠT, CHĂM SÓC Y TẾ ĐỐI VỚI PHẠM NHÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -1441,10 +1431,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO,",
-      "noi_dung": [
-        "CẢI TẠO KHÔNG GIAM GIỮ"
-      ]
+      "tieu_de": "THI HÀNH ÁN TREO, ÁN PHẠT CẢNH CÁO, CẢI TẠO KHÔNG GIAM GIỮ"
     },
     {
       "kind": "muc",

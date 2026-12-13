@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:13.592856969+00:00
 - Đăng trên: [Công báo số 1097 + 1098 ngày 30/08/2025](https://congbao.chinhphu.vn/cong-bao/1097-1098-45854.htm)
 - Bản gốc `2025_1097 + 1098_61-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1097 + 1098_61-VBHN-VPQH.doc`: lưu tại `raw/congbao/45855/2025_1097---1098_61-VBHN-VPQH.doc`, sha256 `2b61bc9ef9990bbf6d7c4ef61fdd0804460393c62fbf2d6b70cd244b35e3ae0f`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T05:47:13.592856969+00:00
   - Điều 4. Chính sách của Nhà nước về an toàn thực phẩm
   - Điều 5. Những hành vi bị cấm
   - Điều 6. Xử lý vi phạm pháp luật về an toàn thực phẩm
-- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN**
+- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG BẢO ĐẢM AN TOÀN THỰC PHẨM**
   - Điều 7. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất thực phẩm
   - Điều 8. Quyền và nghĩa vụ của tổ chức, cá nhân kinh doanh thực phẩm
   - Điều 9. Quyền và nghĩa vụ của người tiêu dùng thực phẩm
@@ -54,44 +54,44 @@ fetched_at: 2026-12-13T05:47:13.592856969+00:00
   - Điều 16. Điều kiện bảo đảm an toàn đối với thực phẩm đã qua chiếu xạ
   - Điều 17. Điều kiện bảo đảm an toàn đối với phụ gia thực phẩm và chất hỗ trợ chế biến thực phẩm
   - Điều 18. Điều kiện bảo đảm an toàn đối với dụng cụ, vật liệu bao gói, chứa đựng thực phẩm
-- **Chương IV. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM**
-- **Mục 1. ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM**
+- **Chương IV. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM**
+- **Mục 1. ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM**
   - Điều 19. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh thực phẩm
   - Điều 20. Điều kiện bảo đảm an toàn thực phẩm trong bảo quản thực phẩm
   - Điều 21. Điều kiện bảo đảm an toàn thực phẩm trong vận chuyển thực phẩm
   - Điều 22. Điều kiện bảo đảm an toàn thực phẩm trong sản xuất, kinh doanh thực phẩm nhỏ lẻ
-- **Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM**
+- **Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM TƯƠI SỐNG**
   - Điều 23. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất thực phẩm tươi sống
   - Điều 24. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở kinh doanh thực phẩm tươi sống
-- **Mục 3. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ,**
+- **Mục 3. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ, CHẾ BIẾN THỰC PHẨM, KINH DOANH THỰC PHẨM ĐÃ QUA CHẾ BIẾN**
   - Điều 25. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sơ chế, chế biến thực phẩm
   - Điều 26. Điều kiện bảo đảm an toàn thực phẩm đối với nguyên liệu, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm, vi chất dinh dưỡng dùng để chế biến thực phẩm
   - Điều 27. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở kinh doanh thực phẩm đã qua chế biến
-- **Mục 4. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG**
+- **Mục 4. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH DỊCH VỤ ĂN UỐNG**
   - Điều 28. Điều kiện bảo đảm an toàn thực phẩm đối với nơi chế biến, kinh doanh dịch vụ ăn uống
   - Điều 29. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở chế biến, kinh doanh dịch vụ ăn uống
   - Điều 30. Điều kiện bảo đảm an toàn thực phẩm trong chế biến và bảo quản thực phẩm
-- **Mục 5. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM**
+- **Mục 5. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH THỨC ĂN ĐƯỜNG PHỐ**
   - Điều 31. Điều kiện bảo đảm an toàn thực phẩm đối với nơi bày bán thức ăn đường phố
   - Điều 32. Điều kiện bảo đảm an toàn thực phẩm đối với nguyên liệu, dụng cụ ăn uống, chứa đựng thực phẩm và người kinh doanh thức ăn đường phố
   - Điều 33. Trách nhiệm quản lý kinh doanh thức ăn đường phố
-- **Chương V. CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM**
+- **Chương V. CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM**
   - Điều 34. Đối tượng, điều kiện cấp, thu hồi Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm
   - Điều 35. Thẩm quyền cấp, thu hồi Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm
   - Điều 36. Hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm
   - Điều 37. Thời hạn hiệu lực của Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm
 - **Chương VI. NHẬP KHẨU VÀ XUẤT KHẨU THỰC PHẨM**
-- **Mục 1. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN**
+- **Mục 1. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM NHẬP KHẨU**
   - Điều 38. Điều kiện bảo đảm an toàn đối với thực phẩm nhập khẩu
   - Điều 39. Kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu
   - Điều 40. Trình tự, thủ tục và phương thức kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu
-- **Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN**
+- **Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM XUẤT KHẨU**
   - Điều 41. Điều kiện bảo đảm an toàn đối với thực phẩm xuất khẩu
   - Điều 42. Chứng nhận đối với thực phẩm xuất khẩu
 - **Chương VII. QUẢNG CÁO, GHI NHÃN THỰC PHẨM**
   - Điều 43. Quảng cáo thực phẩm
   - Điều 44. Ghi nhãn thực phẩm
-- **Chương VIII. KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ**
+- **Chương VIII. KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ ĐỐI VỚI AN TOÀN THỰC PHẨM, PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM**
 - **Mục 1. KIỂM NGHIỆM THỰC PHẨM**
   - Điều 45. Yêu cầu đối với việc kiểm nghiệm thực phẩm
   - Điều 46. Cơ sở kiểm nghiệm thực phẩm
@@ -101,20 +101,20 @@ fetched_at: 2026-12-13T05:47:13.592856969+00:00
   - Điều 49. Đối tượng phải được phân tích nguy cơ đối với an toàn thực phẩm
   - Điều 50. Hoạt động phân tích nguy cơ đối với an toàn thực phẩm
   - Điều 51. Trách nhiệm thực hiện phân tích nguy cơ đối với an toàn thực phẩm
-- **Mục 3. PHÒNG NGỪA, NGĂN CHẶN VÀ**
+- **Mục 3. PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM**
   - Điều 52. Phòng ngừa, ngăn chặn sự cố về an toàn thực phẩm
   - Điều 53. Khắc phục sự cố về an toàn thực phẩm
-- **Mục 4. TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ**
+- **Mục 4. TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ ĐỐI VỚI THỰC PHẨM KHÔNG BẢO ĐẢM AN TOÀN**
   - Điều 54. Truy xuất nguồn gốc thực phẩm đối với thực phẩm không bảo đảm an toàn
   - Điều 55. Thu hồi và xử lý đối với thực phẩm không bảo đảm an toàn
-- **Chương IX. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG**
+- **Chương IX. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ AN TOÀN THỰC PHẨM**
   - Điều 56. Mục đích, yêu cầu của thông tin, giáo dục, truyền thông về an toàn thực phẩm
   - Điều 57. Nội dung thông tin, giáo dục, truyền thông về an toàn thực phẩm
   - Điều 58. Đối tượng tiếp cận thông tin, giáo dục, truyền thông về an toàn thực phẩm
   - Điều 59. Hình thức thông tin, giáo dục, truyền thông về an toàn thực phẩm
   - Điều 60. Trách nhiệm trong thông tin, giáo dục, truyền thông về an toàn thực phẩm
 - **Chương X. QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THỰC PHẨM**
-- **Mục 1. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Mục 1. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THỰC PHẨM**
   - Điều 61. Trách nhiệm quản lý nhà nước về an toàn thực phẩm
   - Điều 62. Trách nhiệm quản lý nhà nước về an toàn thực phẩm của Bộ Y tế
   - Điều 63. Trách nhiệm của Bộ Nông nghiệp và Phát triển nông thôn
@@ -323,9 +323,7 @@ _61/VBHN-VPQH · Chương I_
 
 4. Chính phủ quy định cụ thể về hành vi, hình thức và mức xử phạt các hành vi vi phạm hành chính trong lĩnh vực an toàn thực phẩm quy định tại Điều này.
 
-### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN
-
-TRONG BẢO ĐẢM AN TOÀN THỰC PHẨM
+### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN TRONG BẢO ĐẢM AN TOÀN THỰC PHẨM
 
 ##### Điều 7. Quyền và nghĩa vụ của tổ chức, cá nhân sản xuất thực phẩm
 
@@ -537,13 +535,9 @@ _61/VBHN-VPQH · Chương III_
 
 Chính phủ quy định cụ thể việc đăng ký bản công bố hợp quy và thời hạn của bản đăng ký công bố hợp quy đối với dụng cụ, vật liệu bao gói, chứa đựng thực phẩm.
 
-### Chương IV. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM
+### Chương IV. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
 
-TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
-
-#### Mục 1. ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM
-
-TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
+#### Mục 1. ĐIỀU KIỆN CHUNG VỀ BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
 
 ##### Điều 19. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh thực phẩm
 
@@ -617,9 +611,7 @@ h) Duy trì các điều kiện bảo đảm an toàn thực phẩm và lưu gi�
 
 3. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) ban hành quy chuẩn kỹ thuật địa phương, quy định cụ thể điều kiện bảo đảm an toàn thực phẩm trong sản xuất, kinh doanh thực phẩm nhỏ lẻ đối với thực phẩm đặc thù trên địa bàn tỉnh.
 
-#### Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM
-
-TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM TƯƠI SỐNG
+#### Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM TƯƠI SỐNG
 
 ##### Điều 23. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất thực phẩm tươi sống
 
@@ -653,11 +645,7 @@ b) Bảo đảm và duy trì vệ sinh nơi kinh doanh.
 
 2. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định cụ thể điều kiện bảo đảm an toàn thực phẩm đối với cơ sở kinh doanh thực phẩm tươi sống.
 
-#### Mục 3. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ,
-
-CHẾ BIẾN THỰC PHẨM, KINH DOANH THỰC PHẨM
-
-ĐÃ QUA CHẾ BIẾN
+#### Mục 3. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG SƠ CHẾ, CHẾ BIẾN THỰC PHẨM, KINH DOANH THỰC PHẨM ĐÃ QUA CHẾ BIẾN
 
 ##### Điều 25. Điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sơ chế, chế biến thực phẩm
 
@@ -697,9 +685,7 @@ b) Rửa sạch hoặc khử trùng các dụng cụ ăn uống, chứa đựng 
 
 c) Có thông tin về xuất xứ và ngày sản xuất của thực phẩm.
 
-#### Mục 4. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG
-
-KINH DOANH DỊCH VỤ ĂN UỐNG
+#### Mục 4. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH DỊCH VỤ ĂN UỐNG
 
 ##### Điều 28. Điều kiện bảo đảm an toàn thực phẩm đối với nơi chế biến, kinh doanh dịch vụ ăn uống
 
@@ -741,9 +727,7 @@ _61/VBHN-VPQH · Chương IV > Mục 4_
 
 3. Thực phẩm bày bán phải để trong tủ kính hoặc thiết bị bảo quản hợp vệ sinh, chống được bụi, mưa, nắng và sự xâm nhập của côn trùng và động vật gây hại; được bày bán trên bàn hoặc giá cao hơn mặt đất.
 
-#### Mục 5. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM
-
-TRONG KINH DOANH THỨC ĂN ĐƯỜNG PHỐ
+#### Mục 5. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM TRONG KINH DOANH THỨC ĂN ĐƯỜNG PHỐ
 
 ##### Điều 31. Điều kiện bảo đảm an toàn thực phẩm đối với nơi bày bán thức ăn đường phố
 
@@ -777,9 +761,7 @@ _61/VBHN-VPQH · Chương IV > Mục 5_
 
 2. Ủy ban nhân dân các cấp có trách nhiệm quản lý hoạt động kinh doanh thức ăn đường phố trên địa bàn.
 
-### Chương V. CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM
-
-TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
+### Chương V. CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM TRONG SẢN XUẤT, KINH DOANH THỰC PHẨM
 
 ##### Điều 34. Đối tượng, điều kiện cấp, thu hồi Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm
 
@@ -833,9 +815,7 @@ _61/VBHN-VPQH · Chương V_
 
 ### Chương VI. NHẬP KHẨU VÀ XUẤT KHẨU THỰC PHẨM
 
-#### Mục 1. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN
-
-ĐỐI VỚI THỰC PHẨM NHẬP KHẨU
+#### Mục 1. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM NHẬP KHẨU
 
 ##### Điều 38. Điều kiện bảo đảm an toàn đối với thực phẩm nhập khẩu
 
@@ -881,9 +861,7 @@ c) Kiểm tra giảm.
 
 3. Bộ trưởng Bộ Y tế, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, Bộ trưởng Bộ Công Thương quy định cụ thể cơ quan kiểm tra nhà nước về an toàn thực phẩm, việc áp dụng phương thức kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm, dụng cụ, vật liệu bao gói, chứa đựng thực phẩm nhập khẩu thuộc lĩnh vực được phân công quản lý.
 
-#### Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN
-
-ĐỐI VỚI THỰC PHẨM XUẤT KHẨU
+#### Mục 2. ĐIỀU KIỆN BẢO ĐẢM AN TOÀN ĐỐI VỚI THỰC PHẨM XUẤT KHẨU
 
 ##### Điều 41. Điều kiện bảo đảm an toàn đối với thực phẩm xuất khẩu
 
@@ -935,11 +913,7 @@ d) Đối với một số thực phẩm biến đổi gen phải ghi cụm từ
 
 3. Căn cứ điều kiện kinh tế - xã hội trong từng thời kỳ, Chính phủ quy định cụ thể về ghi nhãn thực phẩm, thời hạn sử dụng thực phẩm; quy định cụ thể thực phẩm biến đổi gen phải ghi nhãn, mức tỷ lệ thành phần thực phẩm có gen biến đổi phải ghi nhãn.
 
-### Chương VIII. KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ
-
-ĐỐI VỚI AN TOÀN THỰC PHẨM, PHÒNG NGỪA, NGĂN CHẶN
-
-VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM
+### Chương VIII. KIỂM NGHIỆM THỰC PHẨM, PHÂN TÍCH NGUY CƠ ĐỐI VỚI AN TOÀN THỰC PHẨM, PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM
 
 #### Mục 1. KIỂM NGHIỆM THỰC PHẨM
 
@@ -1043,9 +1017,7 @@ _61/VBHN-VPQH · Chương VIII > Mục 2_
 
 Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công Thương tổ chức việc phân tích nguy cơ đối với an toàn thực phẩm thuộc lĩnh vực được phân công quản lý theo quy định tại Điều 49 và Điều 50 của Luật này.
 
-#### Mục 3. PHÒNG NGỪA, NGĂN CHẶN VÀ
-
-KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM
+#### Mục 3. PHÒNG NGỪA, NGĂN CHẶN VÀ KHẮC PHỤC SỰ CỐ VỀ AN TOÀN THỰC PHẨM
 
 ##### Điều 52. Phòng ngừa, ngăn chặn sự cố về an toàn thực phẩm
 
@@ -1101,9 +1073,7 @@ b) Chủ trì, phối hợp với các bộ, ngành có liên quan tổ chức t
 
 5. Tổ chức, cá nhân cung cấp thực phẩm mà gây ngộ độc phải chịu toàn bộ chi phí điều trị cho người bị ngộ độc và bồi thường thiệt hại theo quy định của pháp luật về dân sự.
 
-#### Mục 4. TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ
-
-ĐỐI VỚI THỰC PHẨM KHÔNG BẢO ĐẢM AN TOÀN
+#### Mục 4. TRUY XUẤT NGUỒN GỐC THỰC PHẨM, THU HỒI VÀ XỬ LÝ ĐỐI VỚI THỰC PHẨM KHÔNG BẢO ĐẢM AN TOÀN
 
 ##### Điều 54. Truy xuất nguồn gốc thực phẩm đối với thực phẩm không bảo đảm an toàn
 
@@ -1175,9 +1145,7 @@ d) Trong trường hợp thực phẩm có nguy cơ gây ảnh hưởng nghiêm 
 
 6. Bộ trưởng Bộ Y tế, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, Bộ trưởng Bộ Công Thương quy định cụ thể việc thu hồi và xử lý đối với thực phẩm không bảo đảm an toàn thuộc lĩnh vực được phân công quản lý.
 
-### Chương IX. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG
-
-VỀ AN TOÀN THỰC PHẨM
+### Chương IX. THÔNG TIN, GIÁO DỤC, TRUYỀN THÔNG VỀ AN TOÀN THỰC PHẨM
 
 ##### Điều 56. Mục đích, yêu cầu của thông tin, giáo dục, truyền thông về an toàn thực phẩm
 
@@ -1251,9 +1219,7 @@ _61/VBHN-VPQH · Chương IX_
 
 ### Chương X. QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THỰC PHẨM
 
-#### Mục 1. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ AN TOÀN THỰC PHẨM
+#### Mục 1. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ AN TOÀN THỰC PHẨM
 
 ##### Điều 61. Trách nhiệm quản lý nhà nước về an toàn thực phẩm
 

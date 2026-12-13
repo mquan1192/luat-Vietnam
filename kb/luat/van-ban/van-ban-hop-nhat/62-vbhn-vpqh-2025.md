@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:11.632785622+00:00
 - Đăng trên: [Công báo số 1097 + 1098 ngày 30/08/2025](https://congbao.chinhphu.vn/cong-bao/1097-1098-45854.htm)
 - Bản gốc `2025_1097 + 1098_62-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1097 + 1098_62-VBHN-VPQH.doc`: lưu tại `raw/congbao/45856/2025_1097---1098_62-VBHN-VPQH.doc`, sha256 `6e57d8a5e17f59991d03c860cac0b85a1a30e115dc48ba85ed6d6b7314b05f33`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T05:47:11.632785622+00:00
   - Điều 11. Các loại quy hoạch tần số vô tuyến điện; thẩm quyền phê duyệt và thực hiện quy hoạch tần số vô tuyến điện
   - Điều 11a. Trường hợp đặc biệt được sử dụng tần số vô tuyến điện ngoài quy hoạch
   - Điều 12. Thu hồi quyền sử dụng tần số vô tuyến điện để thực hiện quy hoạch
-- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN,**
+- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ**
   - Điều 13. Quản lý chất lượng phát xạ vô tuyến điện
   - Điều 14. Quản lý an toàn bức xạ vô tuyến điện
   - Điều 15. Quản lý tương thích điện từ
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:47:11.632785622+00:00
   - Điều 31. Phí sử dụng tần số vô tuyến điện, lệ phí cấp giấy phép sử dụng tần số vô tuyến điện và tiền cấp quyền sử dụng tần số vô tuyến điện
   - Điều 32. Chứng chỉ vô tuyến điện viên
   - Điều 33. Sử dụng tần số và thiết bị vô tuyến điện trong trường hợp khẩn cấp
-- **Chương V. KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN**
+- **Chương V. KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN VÀ XỬ LÝ NHIỄU CÓ HẠI**
   - Điều 34. Đối tượng chịu sự kiểm tra, kiểm soát tần số vô tuyến điện
   - Điều 35. Trách nhiệm về kiểm tra, kiểm soát tần số vô tuyến điện
   - Điều 36. Các hình thức kiểm tra
@@ -81,12 +81,12 @@ fetched_at: 2026-12-13T05:47:11.632785622+00:00
   - Điều 38. Nguyên tắc xử lý nhiễu có hại
   - Điều 39. Thủ tục xử lý nhiễu có hại
   - Điều 40. Hành lang an toàn kỹ thuật của đài vô tuyến điện
-- **Chương VI. ĐĂNG KÝ, PHỐI HỢP QUỐC TẾ**
+- **Chương VI. ĐĂNG KÝ, PHỐI HỢP QUỐC TẾ VỀ TẦN SỐ VÔ TUYẾN ĐIỆN, QUỸ ĐẠO VỆ TINH**
   - Điều 41. Các trường hợp đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh
   - Điều 42. Đăng ký, phối hợp quốc tế về tần số vô tuyến điện và quỹ đạo vệ tinh cho hệ thống vệ tinh
   - Điều 43. Đăng ký, phối hợp quốc tế về tần số vô tuyến điện cho hệ thống thông tin vô tuyến điện mặt đất
   - Điều 44. Phối hợp tần số vô tuyến điện, quỹ đạo vệ tinh trực tiếp với tổ chức sử dụng tần số vô tuyến điện, quỹ đạo vệ tinh của nước ngoài
-- **Chương VII. QUẢN LÝ VÀ SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN**
+- **Chương VII. QUẢN LÝ VÀ SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN PHỤC VỤ MỤC ĐÍCH QUỐC PHÒNG, AN NINH**
   - Điều 45. Phân bổ tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh
   - Điều 46. Quản lý, sử dụng tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh
   - Điều 47. Quản lý và sử dụng thiết bị gây nhiễu
@@ -342,9 +342,7 @@ b) Mục đích, đối tượng sử dụng tần số vô tuyến điện khô
 
 5. Tổ chức, cá nhân bị thu hồi quyền sử dụng tần số vô tuyến điện quy định tại khoản 2 Điều này được bồi thường theo quy định của pháp luật.
 
-### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN,
-
-AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ
+### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÁT XẠ VÔ TUYẾN ĐIỆN, AN TOÀN BỨC XẠ VÔ TUYẾN ĐIỆN VÀ TƯƠNG THÍCH ĐIỆN TỪ
 
 ##### Điều 13. Quản lý chất lượng phát xạ vô tuyến điện
 
@@ -816,9 +814,7 @@ _62/VBHN-VPQH · Chương IV_
 
 3. Tổ chức, cá nhân sử dụng đài vô tuyến điện nhận được thông tin, tín hiệu cấp cứu phải lắng nghe trên tần số vô tuyến điện phát gọi cấp cứu, trả lời và thực hiện ngay mọi hỗ trợ cần thiết, đồng thời thông báo cho cơ quan tìm kiếm, cứu nạn.
 
-### Chương V. KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN
-
-VÀ XỬ LÝ NHIỄU CÓ HẠI
+### Chương V. KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN VÀ XỬ LÝ NHIỄU CÓ HẠI
 
 ##### Điều 34. Đối tượng chịu sự kiểm tra, kiểm soát tần số vô tuyến điện
 
@@ -914,9 +910,7 @@ _62/VBHN-VPQH · Chương V_
 
 2. Chính phủ ban hành quy định về hành lang an toàn kỹ thuật của đài vô tuyến điện; ban hành Danh sách đài vô tuyến điện có hành lang an toàn kỹ thuật được bảo đảm kèm theo địa chỉ, địa điểm lắp đặt.
 
-### Chương VI. ĐĂNG KÝ, PHỐI HỢP QUỐC TẾ
-
-VỀ TẦN SỐ VÔ TUYẾN ĐIỆN, QUỸ ĐẠO VỆ TINH
+### Chương VI. ĐĂNG KÝ, PHỐI HỢP QUỐC TẾ VỀ TẦN SỐ VÔ TUYẾN ĐIỆN, QUỸ ĐẠO VỆ TINH
 
 ##### Điều 41. Các trường hợp đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh
 
@@ -1000,9 +994,7 @@ _62/VBHN-VPQH · Chương VI_
 
 3. Kết quả phối hợp tần số vô tuyến điện, quỹ đạo vệ tinh có hiệu lực khi được Bộ Thông tin và Truyền thông phê duyệt.
 
-### Chương VII. QUẢN LÝ VÀ SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
-
-PHỤC VỤ MỤC ĐÍCH QUỐC PHÒNG, AN NINH
+### Chương VII. QUẢN LÝ VÀ SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN PHỤC VỤ MỤC ĐÍCH QUỐC PHÒNG, AN NINH
 
 ##### Điều 45. Phân bổ tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh
 

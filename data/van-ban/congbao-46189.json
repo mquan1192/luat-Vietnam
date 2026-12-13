@@ -169,11 +169,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ",
-      "noi_dung": [
-        "VÀ BẮT GIỮ LẠI TÀU BIỂN ĐỂ BẢO ĐẢM",
-        "GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI"
-      ]
+      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ VÀ BẮT GIỮ LẠI TÀU BIỂN ĐỂ BẢO ĐẢM GIẢI QUYẾT KHIẾU NẠI HÀNG HẢI"
     },
     {
       "kind": "dieu",
@@ -423,10 +419,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP",
-      "noi_dung": [
-        "TẠM THỜI BẮT GIỮ TÀU BIỂN"
-      ]
+      "tieu_de": "THỦ TỤC ÁP DỤNG, HỦY BỎ BIỆN PHÁP KHẨN CẤP TẠM THỜI BẮT GIỮ TÀU BIỂN"
     },
     {
       "kind": "dieu",
@@ -648,10 +641,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN",
-      "noi_dung": [
-        "ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN"
-      ]
+      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THI HÀNH ÁN"
     },
     {
       "kind": "dieu",
@@ -841,10 +831,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ",
-      "noi_dung": [
-        "ĐỂ THỰC HIỆN TƯƠNG TRỢ TƯ PHÁP"
-      ]
+      "tieu_de": "THỦ TỤC BẮT GIỮ TÀU BIỂN, THẢ TÀU BIỂN ĐANG BỊ BẮT GIỮ ĐỂ THỰC HIỆN TƯƠNG TRỢ TƯ PHÁP"
     },
     {
       "kind": "muc",
@@ -897,11 +884,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỰC HIỆN ỦY THÁC TƯ PHÁP",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CỦA TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN"
-      ]
+      "tieu_de": "THỰC HIỆN ỦY THÁC TƯ PHÁP CỦA TÒA ÁN NƯỚC NGOÀI BẮT GIỮ TÀU BIỂN",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",

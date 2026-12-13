@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14757&classid=1",
+  "fetched_at": "2026-12-13T08:59:37.525657912Z",
+  "page_sha256": "8814e4954c5308fe8165fd2a33636b66694e91ab16b7c51392dee3bfdefbd733",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "34/2005/QH11",
+    "Trích yếu": "Luật Dược"
+  },
+  "files": [
+    {
+      "name": "15216_l34qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15216_l34qh.rtf",
+      "path": "raw/vanban/14757/15216_l34qh.rtf",
+      "sha256": "250a1ecacaedd9cdcb61744fe02f16e17d0179032231662bc2de57c4d7f39512",
+      "bytes": 189533,
+      "content_type": "text/rtf"
+    }
+  ]
+}

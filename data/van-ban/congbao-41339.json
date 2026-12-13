@@ -586,10 +586,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,",
-      "noi_dung": [
-        "CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
-      ]
+      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
     },
     {
       "kind": "muc",
@@ -836,11 +833,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1246,11 +1240,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN"
-      ]
+      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1337,11 +1328,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "HAI THÀNH VIÊN TRỞ LÊN"
-      ]
+      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1721,19 +1709,13 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG,",
-      "noi_dung": [
-        "CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
-      ]
+      "tieu_de": "HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY ĐỊNH CHUNG",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "VỀ HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG VỀ HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",

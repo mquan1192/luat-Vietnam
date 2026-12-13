@@ -131,10 +131,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN,",
-      "noi_dung": [
-        "VÀ TỔ CHỨC CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN, VÀ TỔ CHỨC CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
     },
     {
       "kind": "dieu",
@@ -204,11 +201,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA,",
-      "noi_dung": [
-        "THANH TRA CHUYÊN NGÀNH CỦA QUẢN LÝ THỊ TRƯỜNG VÀ",
-        "QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA"
-      ]
+      "tieu_de": "THẺ KIỂM TRA THỊ TRƯỜNG, HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA QUẢN LÝ THỊ TRƯỜNG VÀ QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA"
     },
     {
       "kind": "muc",
@@ -289,11 +282,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "HOẠT ĐỘNG KIỂM TRA, THANH TRA CHUYÊN NGÀNH CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -483,11 +473,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA"
-      ]
+      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN ĐƯỢC KIỂM TRA",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -520,10 +507,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CÁC BIỆN PHÁP NGHIỆP VỤ",
-      "noi_dung": [
-        "CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP NGHIỆP VỤ CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
     },
     {
       "kind": "dieu",
@@ -572,10 +556,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA",
-      "noi_dung": [
-        "CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "PHỐI HỢP TRONG HOẠT ĐỘNG KIỂM TRA CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
     },
     {
       "kind": "dieu",
@@ -634,10 +615,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH",
-      "noi_dung": [
-        "ĐỐI VỚI LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG VÀ CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
     },
     {
       "kind": "dieu",
@@ -674,10 +652,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI",
-      "noi_dung": [
-        "HOẠT ĐỘNG CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC ĐỐI VỚI HOẠT ĐỘNG CỦA LỰC LƯỢNG QUẢN LÝ THỊ TRƯỜNG"
     },
     {
       "kind": "dieu",

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:49.588444101+00:00
 - Đăng trên: [Công báo số 1365 + 1366 ngày 22/09/2025](https://congbao.chinhphu.vn/cong-bao/1365-1366-46178.htm)
 - Bản gốc `2025_1365 + 1366_144-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1365 + 1366_144-VBHN-VPQH.doc`: lưu tại `raw/congbao/46181/2025_1365---1366_144-VBHN-VPQH.doc`, sha256 `803ca246780ea49fe059df06594342646952c9fbbeaf88cc522f1726d27b09c0`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -53,10 +53,10 @@ fetched_at: 2026-12-13T05:43:49.588444101+00:00
   - Điều 15. Hoạt động theo dõi, giám sát nguy cơ về sự cố, thảm họa
   - Điều 16. Tuyên truyền, giáo dục về phòng thủ dân sự
   - Điều 17. Đào tạo, huấn luyện, bồi dưỡng, diễn tập phòng thủ dân sự
-- **Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
+- **Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA**
   - Điều 18. Biện pháp được áp dụng khi có nguy cơ xảy ra sự cố, thảm họa
   - Điều 19. Chuẩn bị lực lượng, trang thiết bị
-- **Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
+- **Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI XẢY RA SỰ CỐ, THẢM HỌA**
   - Điều 20. Thẩm quyền ban bố, bãi bỏ cấp độ phòng thủ dân sự
   - Điều 21. Thẩm quyền điều động, huy động lực lượng, trang thiết bị, tài sản
   - Điều 22. Biện pháp được áp dụng trong phòng thủ dân sự cấp độ 1
@@ -75,15 +75,15 @@ fetched_at: 2026-12-13T05:43:49.588444101+00:00
   - Điều 33. Chỉ huy lực lượng phòng thủ dân sự
   - Điều 34. Cơ quan chỉ đạo quốc gia, cơ quan chỉ huy phòng thủ dân sự
   - Điều 35. Lực lượng phòng thủ dân sự
-- **Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN**
+- **Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ**
   - Điều 36. Quyền và nghĩa vụ của cá nhân
   - Điều 37. Quyền và nghĩa vụ của cơ quan, tổ chức
   - Điều 38. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế
-- **Chương V. NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH**
+- **Chương V. NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG PHÒNG THỦ DÂN SỰ**
   - Điều 39. Nguồn lực cho phòng thủ dân sự
   - Điều 40. Quỹ phòng thủ dân sự
   - Điều 41. Chế độ, chính sách đối với lực lượng phòng thủ dân sự
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ PHÒNG THỦ DÂN SỰ**
   - Điều 42. Nội dung, trách nhiệm quản lý nhà nước về phòng thủ dân sự
   - Điều 43. Trách nhiệm của Bộ Quốc phòng
   - Điều 44. Trách nhiệm của Bộ Công an
@@ -396,9 +396,7 @@ a) Cơ quan quân sự các cấp tham mưu cho Ủy ban nhân dân cùng cấp 
 
 b) Các Bộ chỉ đạo cơ quan, đơn vị trực thuộc phối hợp với các địa phương trên địa bàn thực hiện diễn tập phòng thủ dân sự theo kế hoạch của địa phương.
 
-#### Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
-
-KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA
+#### Mục 2. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI CÓ NGUY CƠ XẢY RA SỰ CỐ, THẢM HỌA
 
 ##### Điều 18. Biện pháp được áp dụng khi có nguy cơ xảy ra sự cố, thảm họa
 
@@ -432,9 +430,7 @@ Công tác chuẩn bị lực lượng, trang thiết bị bao gồm:
 
 5. Tăng cường lực lượng trực, triển khai trước một bộ phận ở khu vực có nguy cơ cao xảy ra sự cố, thảm họa để sẵn sàng thực hiện nhiệm vụ.
 
-#### Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
-
-KHI XẢY RA SỰ CỐ, THẢM HỌA
+#### Mục 3. HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ KHI XẢY RA SỰ CỐ, THẢM HỌA
 
 ##### Điều 20. Thẩm quyền ban bố, bãi bỏ cấp độ phòng thủ dân sự
 
@@ -720,9 +716,7 @@ b) Lực lượng chuyên trách, kiêm nhiệm của Quân đội nhân dân, C
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN
-
-TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
+### Chương IV. QUYỀN, NGHĨA VỤ CỦA CƠ QUAN, TỔ CHỨC VÀ CÁ NHÂN TRONG HOẠT ĐỘNG PHÒNG THỦ DÂN SỰ
 
 ##### Điều 36. Quyền và nghĩa vụ của cá nhân
 
@@ -802,9 +796,7 @@ b) Hoạt động đúng mục đích đã đăng ký, tuân thủ pháp luật 
 
 3. Tổ chức, cá nhân nước ngoài, tổ chức quốc tế đang hoạt động tại Việt Nam tham gia hoạt động ứng phó, khắc phục hậu quả sự cố, thảm họa có các quyền và nghĩa vụ quy định tại Điều 36, Điều 37, khoản 1 và khoản 2 Điều này.
 
-### Chương V. NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH
-
-ĐỐI VỚI LỰC LƯỢNG PHÒNG THỦ DÂN SỰ
+### Chương V. NGUỒN LỰC CHO PHÒNG THỦ DÂN SỰ, CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI LỰC LƯỢNG PHÒNG THỦ DÂN SỰ
 
 ##### Điều 39. Nguồn lực cho phòng thủ dân sự
 
@@ -870,9 +862,7 @@ _144/VBHN-VPQH · Chương V_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-VỀ PHÒNG THỦ DÂN SỰ
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ PHÒNG THỦ DÂN SỰ
 
 ##### Điều 42. Nội dung, trách nhiệm quản lý nhà nước về phòng thủ dân sự
 

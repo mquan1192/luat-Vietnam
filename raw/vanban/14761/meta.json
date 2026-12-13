@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14761&classid=1",
+  "fetched_at": "2026-12-13T08:59:07.989289063Z",
+  "page_sha256": "19ab5bbcb113f0c792c1cd1aa833742037ee1e9e9f36a70c0f92762a730ecec5",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "47/2005/QH11",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "15220_l47qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15220_l47qh.rtf",
+      "path": "raw/vanban/14761/15220_l47qh.rtf",
+      "sha256": "5d9d911ebf5c229427713e80d52d129e8b855d5bb7fe199623bc52f1a5dddbe3",
+      "bytes": 32137,
+      "content_type": "text/rtf"
+    }
+  ]
+}

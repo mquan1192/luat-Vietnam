@@ -652,11 +652,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ"
-      ]
+      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1003,11 +1000,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC",
-      "vi_tri": "Chương V",
-      "noi_dung": [
-        "CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI"
-      ]
+      "tieu_de": "THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI",
+      "vi_tri": "Chương V"
     },
     {
       "kind": "dieu",
@@ -1356,9 +1350,8 @@
     {
       "kind": "phu_luc",
       "so": "1",
-      "tieu_de": "DANH MỤC",
+      "tieu_de": "DANH MỤC CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH",
       "noi_dung": [
-        "CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH",
         "| TT | Tên chất | Tên khoa học | Mã thông tin CAS |",
         "| 1 | Acetorphine | 3-O-acetyltetrahydro - 7 - α - (1 - hydroxyl -1 - methylbutyl) - 6, 14 - endoetheno - oripavine | 25333-77-1 |",
         "| 2 | Acetyl-alpha-methylfenanyl | N- [1 - (α - methylphenethyl) - 4 - piperidyl] acetanilide | 101860-00-8 |",
@@ -1411,9 +1404,8 @@
     {
       "kind": "phu_luc",
       "so": "2",
-      "tieu_de": "DANH MỤC",
+      "tieu_de": "DANH MỤC HÓA CHẤT, KHOÁNG VẬT",
       "noi_dung": [
-        "HÓA CHẤT, KHOÁNG VẬT",
         "| STT | Tên hóa chất | Số CAS | Mã số HS |",
         "| A | Các hóa chất độc |  |  |",
         "| 1 | Các hợp chất O-Alkyl (≤ C10, gồm cả cycloalkyl) alkyl (Me, Et, n-Pr hoặc i-Pr)-phosphonofluoridate Ví dụ: Sarin: O-Isopropylmethylphosphonofluoridate Soman: O-Pinacolyl methylphosphonofluoridate | 107-44-8 96-64-0 | 2931.00 2931.00 2931.00 |",
@@ -1444,9 +1436,8 @@
     {
       "kind": "phu_luc",
       "so": "3",
-      "tieu_de": "DANH MỤC",
+      "tieu_de": "DANH MỤC CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM",
       "noi_dung": [
-        "CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM",
         "NHÓM I: Các loài hoang dã nguy cấp, quý, hiếm nghiêm cấm khai thác,",
         "sử dụng vì mục đích đầu tư kinh doanh",
         "I A. Thực vật",
@@ -1638,9 +1629,8 @@
     {
       "kind": "phu_luc",
       "so": "4",
-      "tieu_de": "DANH MỤC",
+      "tieu_de": "DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN",
       "noi_dung": [
-        "NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN",
         "| STT | NGÀNH, NGHỀ |",
         "|  | Sản xuất con dấu |",
         "|  | Kinh doanh công cụ hỗ trợ (bao gồm cả sửa chữa) |",

@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
   - Điều 30. Thời hạn nộp hồ sơ yêu cầu bồi thường, trả tiền bảo hiểm
   - Điều 31. Thời hạn bồi thường, trả tiền bảo hiểm
   - Điều 32. Phương thức giải quyết tranh chấp
-- **Mục 2. HỢP ĐỒNG BẢO HIỂM NHÂN THỌ,**
+- **Mục 2. HỢP ĐỒNG BẢO HIỂM NHÂN THỌ, HỢP ĐỒNG BẢO HIỂM SỨC KHỎE**
   - Điều 33. Đối tượng bảo hiểm của hợp đồng bảo hiểm nhân thọ, hợp đồng bảo hiểm sức khỏe
   - Điều 34. Quyền lợi có thể được bảo hiểm của hợp đồng bảo hiểm nhân thọ, hợp đồng bảo hiểm sức khỏe
   - Điều 35. Thời gian cân nhắc tham gia bảo hiểm
@@ -76,7 +76,7 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
   - Điều 40. Các trường hợp không phải bồi thường, trả tiền bảo hiểm
   - Điều 41. Chỉ định, thay đổi người thụ hưởng
   - Điều 42. Hợp đồng bảo hiểm nhóm
-- **Mục 3. HỢP ĐỒNG BẢO HIỂM TÀI SẢN,**
+- **Mục 3. HỢP ĐỒNG BẢO HIỂM TÀI SẢN, HỢP ĐỒNG BẢO HIỂM THIỆT HẠI**
   - Điều 43. Đối tượng bảo hiểm của hợp đồng bảo hiểm tài sản, hợp đồng bảo hiểm thiệt hại
   - Điều 44. Quyền lợi có thể được bảo hiểm của hợp đồng bảo hiểm tài sản, hợp đồng bảo hiểm thiệt hại
   - Điều 45. Số tiền bảo hiểm
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
   - Điều 59. Giới hạn trách nhiệm bảo hiểm
   - Điều 60. Quyền đại diện cho người được bảo hiểm
   - Điều 61. Phương thức bồi thường
-- **Chương III. DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM,**
+- **Chương III. DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM, CHI NHÁNH NƯỚC NGOÀI TẠI VIỆT NAM**
 - **Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG**
   - Điều 62. Các hình thức tổ chức hoạt động của doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm
   - Điều 63. Nội dung hoạt động của doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm, chi nhánh nước ngoài tại Việt Nam
@@ -165,11 +165,11 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
   - Điều 118. Thông tin công khai định kỳ
   - Điều 119. Thông tin công khai thường xuyên
   - Điều 120. Thông tin công khai bất thường
-- **Mục 9. ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT,**
+- **Mục 9. ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT, PHÒNG, CHỐNG GIAN LẬN BẢO HIỂM**
   - Điều 121. Trách nhiệm trong việc đề phòng, hạn chế tổn thất và phòng, chống gian lận bảo hiểm
   - Điều 122. Đề phòng, hạn chế tổn thất
   - Điều 123. Phòng, chống gian lận bảo hiểm
-- **Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,**
+- **Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, TỔ CHỨC, CÁ NHÂN CUNG CẤP DỊCH VỤ PHỤ TRỢ BẢO HIỂM**
 - **Mục 1. ĐẠI LÝ BẢO HIỂM**
   - Điều 124. Đại lý bảo hiểm
   - Điều 125. Điều kiện hoạt động đại lý bảo hiểm
@@ -201,7 +201,7 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
   - Điều 148. Tổ chức tương hỗ cung cấp bảo hiểm vi mô
   - Điều 149. Điều kiện cấp giấy phép thành lập và hoạt động của tổ chức tương hỗ cung cấp bảo hiểm vi mô
   - Điều 150. Nguyên tắc hoạt động của tổ chức tương hỗ cung cấp bảo hiểm vi mô
-- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ**
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG KINH DOANH BẢO HIỂM**
   - Điều 151. Quản lý nhà nước về hoạt động kinh doanh bảo hiểm
   - Điều 152. Cơ chế phối hợp trong quản lý nhà nước về hoạt động kinh doanh bảo hiểm
   - Điều 153. Quyền yêu cầu cung cấp thông tin của Bộ Tài chính trong kiểm tra chuyên ngành, xử lý vi phạm hành chính về hoạt động kinh doanh bảo hiểm
@@ -798,9 +798,7 @@ _31/VBHN-VPQH · Chương II > Mục 1_
 
 Tranh chấp về hợp đồng bảo hiểm được giải quyết thông qua thương lượng giữa các bên. Trường hợp không thương lượng được thì tranh chấp được giải quyết thông qua hòa giải hoặc Trọng tài hoặc Tòa án theo thỏa thuận trong hợp đồng bảo hiểm và quy định của pháp luật.
 
-#### Mục 2. HỢP ĐỒNG BẢO HIỂM NHÂN THỌ,
-
-HỢP ĐỒNG BẢO HIỂM SỨC KHỎE
+#### Mục 2. HỢP ĐỒNG BẢO HIỂM NHÂN THỌ, HỢP ĐỒNG BẢO HIỂM SỨC KHỎE
 
 ##### Điều 33. Đối tượng bảo hiểm của hợp đồng bảo hiểm nhân thọ, hợp đồng bảo hiểm sức khỏe
 
@@ -930,9 +928,7 @@ a) Điều kiện tham gia bảo hiểm đối với người được bảo hi�
 
 b) Điều kiện, thủ tục chuyển đổi thành hợp đồng bảo hiểm cá nhân.
 
-#### Mục 3. HỢP ĐỒNG BẢO HIỂM TÀI SẢN,
-
-HỢP ĐỒNG BẢO HIỂM THIỆT HẠI
+#### Mục 3. HỢP ĐỒNG BẢO HIỂM TÀI SẢN, HỢP ĐỒNG BẢO HIỂM THIỆT HẠI
 
 ##### Điều 43. Đối tượng bảo hiểm của hợp đồng bảo hiểm tài sản, hợp đồng bảo hiểm thiệt hại
 
@@ -1106,9 +1102,7 @@ _31/VBHN-VPQH · Chương II > Mục 4_
 
 Theo yêu cầu của người được bảo hiểm, doanh nghiệp bảo hiểm, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài có thể bồi thường trực tiếp cho người được bảo hiểm hoặc cho người thứ ba bị thiệt hại.
 
-### Chương III. DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM,
-
-CHI NHÁNH NƯỚC NGOÀI TẠI VIỆT NAM
+### Chương III. DOANH NGHIỆP BẢO HIỂM, DOANH NGHIỆP TÁI BẢO HIỂM, CHI NHÁNH NƯỚC NGOÀI TẠI VIỆT NAM
 
 #### Mục 1. GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG
 
@@ -2282,9 +2276,7 @@ o) Thông tin khác theo quy định của pháp luật.
 
 2. Bộ trưởng Bộ Tài chính quy định chi tiết nội dung thông tin công khai bất thường tại điểm k và điểm l khoản 1 Điều này.
 
-#### Mục 9. ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT,
-
-PHÒNG, CHỐNG GIAN LẬN BẢO HIỂM
+#### Mục 9. ĐỀ PHÒNG, HẠN CHẾ TỔN THẤT, PHÒNG, CHỐNG GIAN LẬN BẢO HIỂM
 
 ##### Điều 121. Trách nhiệm trong việc đề phòng, hạn chế tổn thất và phòng, chống gian lận bảo hiểm
 
@@ -2324,9 +2316,7 @@ _31/VBHN-VPQH · Chương III > Mục 9_
 
 4. Cơ quan, tổ chức có liên quan phối hợp với doanh nghiệp bảo hiểm, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài, bên mua bảo hiểm, người được bảo hiểm tổ chức công tác phòng, chống gian lận bảo hiểm.
 
-### Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM,
-
-TỔ CHỨC, CÁ NHÂN CUNG CẤP DỊCH VỤ PHỤ TRỢ BẢO HIỂM
+### Chương IV. ĐẠI LÝ BẢO HIỂM, DOANH NGHIỆP MÔI GIỚI BẢO HIỂM, TỔ CHỨC, CÁ NHÂN CUNG CẤP DỊCH VỤ PHỤ TRỢ BẢO HIỂM
 
 #### Mục 1. ĐẠI LÝ BẢO HIỂM
 
@@ -2834,9 +2824,7 @@ _31/VBHN-VPQH · Chương V_
 
 5. Chính phủ quy định chi tiết về tổ chức hoạt động, quản trị rủi ro, hoạt động nghiệp vụ, công khai thông tin, chế độ tài chính, hạch toán kế toán và báo cáo tài chính của tổ chức tương hỗ cung cấp bảo hiểm vi mô.
 
-### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ
-
-HOẠT ĐỘNG KINH DOANH BẢO HIỂM
+### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG KINH DOANH BẢO HIỂM
 
 ##### Điều 151. Quản lý nhà nước về hoạt động kinh doanh bảo hiểm
 

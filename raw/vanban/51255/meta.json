@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51255",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51255&classid=1",
+  "fetched_at": "2026-12-13T08:57:30.186861501Z",
+  "page_sha256": "3699408018626d73821f49ebacdd35a6b96bd465e6ccb9d4aed244c8d9d9455c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "01/2007/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT PHÒNG, CHỐNG THAM NHŨNG"
+  },
+  "files": [
+    {
+      "name": "52934_l1qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52934_l1qh.doc",
+      "path": "raw/vanban/51255/52934_l1qh.doc",
+      "sha256": "d6773149a1862a7d6b2b055d809ad4d463c8e849d8002feca334d90f529d1e3a",
+      "bytes": 29184,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -211,12 +211,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY ĐỊNH ĐẶT TÊN, ĐỔI TÊN CẢNG BIỂN,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CẢNG DẦU KHÍ NGOÀI KHƠI, BẾN CẢNG,",
-        "CẦU CẢNG, BẾN PHAO VÀ KHU NƯỚC, VÙNG NƯỚC"
-      ]
+      "tieu_de": "QUY ĐỊNH ĐẶT TÊN, ĐỔI TÊN CẢNG BIỂN, CẢNG DẦU KHÍ NGOÀI KHƠI, BẾN CẢNG, CẦU CẢNG, BẾN PHAO VÀ KHU NƯỚC, VÙNG NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -247,11 +243,8 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÔNG BỐ MỞ, ĐÓNG CẢNG BIỂN, CẢNG DẦU KHÍ NGOÀI KHƠI,",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "BẾN CẢNG, CẦU CẢNG VÀ CÁC KHU NƯỚC, VÙNG NƯỚC"
-      ]
+      "tieu_de": "CÔNG BỐ MỞ, ĐÓNG CẢNG BIỂN, CẢNG DẦU KHÍ NGOÀI KHƠI, BẾN CẢNG, CẦU CẢNG VÀ CÁC KHU NƯỚC, VÙNG NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -422,11 +415,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUẢN LÝ, KHAI THÁC CẢNG BIỂN, LUỒNG HÀNG HẢI",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "VÀ CÁC CÔNG TRÌNH KHÁC TRONG VÙNG BIỂN VIỆT NAM"
-      ]
+      "tieu_de": "QUẢN LÝ, KHAI THÁC CẢNG BIỂN, LUỒNG HÀNG HẢI VÀ CÁC CÔNG TRÌNH KHÁC TRONG VÙNG BIỂN VIỆT NAM",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -528,11 +518,8 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUẢN LÝ KHAI THÁC KẾT CẤU HẠ TẦNG BẾN CẢNG, CẦU CẢNG",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "ĐƯỢC ĐẦU TƯ BẰNG VỐN NHÀ NƯỚC"
-      ]
+      "tieu_de": "QUẢN LÝ KHAI THÁC KẾT CẤU HẠ TẦNG BẾN CẢNG, CẦU CẢNG ĐƯỢC ĐẦU TƯ BẰNG VỐN NHÀ NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",

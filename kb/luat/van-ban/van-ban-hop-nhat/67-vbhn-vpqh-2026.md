@@ -56,8 +56,8 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
 - **Mục 2. ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 16. Tổ chức, cá nhân được bảo hộ quyền liên quan
   - Điều 17. Các đối tượng quyền liên quan được bảo hộ
-- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
-- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ**
+- **Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN**
+- **Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ**
   - Điều 18. Quyền tác giả
   - Điều 19. Quyền nhân thân
   - Điều 20. Quyền tài sản
@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 26. Giới hạn quyền tác giả
   - Điều 27. Thời hạn bảo hộ quyền tác giả
   - Điều 28. Hành vi xâm phạm quyền tác giả
-- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN**
+- **Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN**
   - Điều 29. Quyền của người biểu diễn
   - Điều 30. Quyền của nhà sản xuất bản ghi âm, ghi hình
   - Điều 31. Quyền của tổ chức phát sóng
@@ -144,8 +144,8 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
 - **Mục 7. ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI BÍ MẬT KINH DOANH**
   - Điều 84. Điều kiện chung đối với bí mật kinh doanh được bảo hộ
   - Điều 85. Đối tượng không được bảo hộ với danh nghĩa bí mật kinh doanh
-- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI**
-- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,**
+- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
+- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
   - Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
   - Điều 86a. (được bãi bỏ)
   - Điều 87. Quyền đăng ký nhãn hiệu
@@ -171,7 +171,7 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 105. (được bãi bỏ)
   - Điều 106. (được bãi bỏ)
   - Điều 107. Ủy quyền đại diện trong các thủ tục liên quan đến quyền sở hữu công nghiệp
-- **Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP**
+- **Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ**
   - Điều 108. Ngày nộp đơn và điều kiện tiếp nhận đơn đăng ký sở hữu công nghiệp
   - Điều 109. Thẩm định hình thức đơn đăng ký sở hữu công nghiệp
   - Điều 110. Công khai đơn đăng ký nhãn hiệu, công bố đơn đăng ký sở hữu công nghiệp
@@ -186,10 +186,10 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 118. Cấp văn bằng bảo hộ, đăng bạ
   - Điều 119. Thời hạn xử lý đơn đăng ký sở hữu công nghiệp
   - Điều 119a. Khiếu nại và giải quyết khiếu nại liên quan đến các thủ tục về sở hữu công nghiệp
-- **Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ**
+- **Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ**
   - Điều 120. Đơn quốc tế và xử lý đơn quốc tế
   - Điều 120a. Đề nghị quốc tế và xử lý đề nghị quốc tế về chỉ dẫn địa lý
-- **Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN**
+- **Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP**
 - **Mục 1. CHỦ SỞ HỮU VÀ NỘI DUNG QUYỀN SỞ HỮU CÔNG NGHIỆP**
   - Điều 121. Chủ sở hữu đối tượng sở hữu công nghiệp
   - Điều 122. Tác giả và quyền của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
@@ -226,7 +226,7 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 145. Căn cứ bắt buộc chuyển giao quyền sử dụng đối với sáng chế
   - Điều 146. Điều kiện hạn chế quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc
   - Điều 147. Thẩm quyền và thủ tục chuyển giao quyền sử dụng sáng chế theo quyết định bắt buộc
-- **Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO**
+- **Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP**
   - Điều 148. Hiệu lực của hợp đồng chuyển giao quyền sở hữu công nghiệp
   - Điều 149. (được bãi bỏ)
   - Điều 150. Xử lý hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp
@@ -297,7 +297,7 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 199. Biện pháp xử lý hành vi xâm phạm quyền sở hữu trí tuệ
   - Điều 200. Thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ
   - Điều 201. Giám định về sở hữu trí tuệ
-- **Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU**
+- **Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP DÂN SỰ**
   - Điều 202. Các biện pháp dân sự
   - Điều 203. Quyền và nghĩa vụ chứng minh của đương sự
   - Điều 204. Nguyên tắc xác định thiệt hại do xâm phạm quyền sở hữu trí tuệ
@@ -307,14 +307,14 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
   - Điều 208. Nghĩa vụ của người yêu cầu áp dụng biện pháp khẩn cấp tạm thời
   - Điều 209. Huỷ bỏ việc áp dụng biện pháp khẩn cấp tạm thời
   - Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời
-- **Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP**
-- **Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ**
+- **Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
+- **Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ**
   - Điều 211. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính
   - Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự
   - Điều 213. Hàng hóa giả mạo về sở hữu trí tuệ
   - Điều 214. Các hình thức xử phạt vi phạm hành chính và biện pháp khắc phục hậu quả
   - Điều 215. (được bãi bỏ)
-- **Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU**
+- **Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
   - Điều 216. Biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
   - Điều 217. Nghĩa vụ của người yêu cầu áp dụng biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
   - Điều 218. Thủ tục áp dụng biện pháp tạm dừng làm thủ tục hải quan
@@ -710,13 +710,9 @@ b) Chương trình phát sóng, tín hiệu cáp mang chương trình được m
 
 4. Cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu cáp mang chương trình được mã hóa, tín hiệu vệ tinh mang chương trình được mã hóa chỉ được bảo hộ theo quy định tại các khoản 1, 2 và 3 Điều này với điều kiện không gây phương hại đến quyền tác giả.
 
-### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
+### Chương II. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
 
-QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN
-
-#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ
-
-QUYỀN TÁC GIẢ
+#### Mục 1. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN TÁC GIẢ
 
 ##### Điều 18. Quyền tác giả
 
@@ -938,9 +934,7 @@ _67/VBHN-VPQH · Phần thứ hai > Chương II > Mục 1_
 
 8. Không thực hiện hoặc thực hiện không đầy đủ quy định để được miễn trừ trách nhiệm pháp lý của doanh nghiệp cung cấp dịch vụ trung gian quy định tại khoản 3 Điều 198b của Luật này.
 
-#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN
-
-BẢO HỘ QUYỀN LIÊN QUAN
+#### Mục 2. NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ QUYỀN LIÊN QUAN
 
 ##### Điều 29. Quyền của người biểu diễn
 
@@ -1808,15 +1802,9 @@ Các thông tin bí mật sau đây không được bảo hộ với danh nghĩa
 
 4. Thông tin bí mật khác không liên quan đến kinh doanh.
 
-### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI
+### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
-SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ,
-
-NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
-
-#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP,
-
-THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
+#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
 ##### Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
 
@@ -2164,9 +2152,7 @@ d) Ngày lập ủy quyền;
 
 4. Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn thi hành về việc ủy quyền trong thực hiện thủ tục liên quan đến quyền sở hữu công nghiệp.
 
-#### Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP
-
-VÀ CẤP VĂN BẰNG BẢO HỘ
+#### Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ
 
 ##### Điều 108. Ngày nộp đơn và điều kiện tiếp nhận đơn đăng ký sở hữu công nghiệp
 
@@ -2400,9 +2386,7 @@ _67/VBHN-VPQH · Phần thứ ba > Chương VIII > Mục 3_
 
 7. Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết về khiếu nại và giải quyết khiếu nại liên quan đến các thủ tục về sở hữu công nghiệp.
 
-#### Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
-
-VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
+#### Mục 4. ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ VÀ XỬ LÝ ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ
 
 ##### Điều 120. Đơn quốc tế và xử lý đơn quốc tế
 
@@ -2422,9 +2406,7 @@ _67/VBHN-VPQH · Phần thứ ba > Chương VIII > Mục 4_
 
 2. Việc công bố đề nghị quốc tế, xử lý ý kiến của người thứ ba, đánh giá điều kiện bảo hộ đối với chỉ dẫn địa lý trong đề nghị quốc tế được thực hiện theo các quy định tương ứng tại Luật này đối với chỉ dẫn địa lý trong đơn đăng ký chỉ dẫn địa lý được nộp theo thủ tục quy định tại Luật này.
 
-### Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN
-
-QUYỀN SỞ HỮU CÔNG NGHIỆP
+### Chương IX. CHỦ SỞ HỮU, NỘI DUNG VÀ GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP
 
 #### Mục 1. CHỦ SỞ HỮU VÀ NỘI DUNG QUYỀN SỞ HỮU CÔNG NGHIỆP
 
@@ -2928,9 +2910,7 @@ Bộ, cơ quan ngang Bộ ban hành quyết định chuyển giao quyền sử d
 
 5. Chính phủ quy định cụ thể thủ tục chuyển giao quyền sử dụng đối với sáng chế quy định tại Điều này.
 
-#### Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO
-
-QUYỀN SỞ HỮU CÔNG NGHIỆP
+#### Mục 4. ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO QUYỀN SỞ HỮU CÔNG NGHIỆP
 
 ##### Điều 148. Hiệu lực của hợp đồng chuyển giao quyền sở hữu công nghiệp
 
@@ -3820,9 +3800,7 @@ d) Chịu trách nhiệm trước pháp luật về kết luận giám định;
 
 6. Chính phủ quy định cụ thể về tổ chức và hoạt động giám định về sở hữu trí tuệ.
 
-### Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU
-
-TRÍ TUỆ BẰNG BIỆN PHÁP DÂN SỰ
+### Chương XVII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP DÂN SỰ
 
 ##### Điều 202. Các biện pháp dân sự
 
@@ -3956,15 +3934,9 @@ _67/VBHN-VPQH · Phần thứ năm > Chương XVII_
 
 Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định của Bộ luật Tố tụng dân sự.
 
-### Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP
+### Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
 
-HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU,
-
-NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
-
-#### Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ
-
-BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ
+#### Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ
 
 ##### Điều 211. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính
 
@@ -4014,9 +3986,7 @@ _67/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
 
 _67/VBHN-VPQH · Phần thứ năm > Chương XVIII > Mục 1_
 
-#### Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU
-
-LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
+#### Mục 2. KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
 
 ##### Điều 216. Biện pháp kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ
 

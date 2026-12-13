@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13660",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13660&classid=1",
+  "fetched_at": "2026-12-13T08:59:53.761805824Z",
+  "page_sha256": "465fc8eec10986a9d6dae091a5740b7d16800815ae5952605d8e0066842fd376",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "31/2004/QH11",
+    "Trích yếu": "Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Uỷ ban nhân dân"
+  },
+  "files": [
+    {
+      "name": "14059_l31qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14059_l31qh.rtf",
+      "path": "raw/vanban/13660/14059_l31qh.rtf",
+      "sha256": "6cd8309e2c33ce2c6973567070d2c048efec8a30bb700e9ed46f6b53b43c3bbb",
+      "bytes": 140918,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:43:41.406740703+00:00
 - Đăng trên: [Công báo số 1367 + 1368 ngày 22/09/2025](https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm)
 - Bản gốc `2025_1367 + 1368_148-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1367 + 1368_148-VBHN-VPQH.doc`: lưu tại `raw/congbao/46186/2025_1367---1368_148-VBHN-VPQH.doc`, sha256 `9ae65879cc7d0400f3ae5c0002bebfd52321e4ed968e3281cc9c79a41b7fcd19`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,8 +42,8 @@ fetched_at: 2026-12-13T05:43:41.406740703+00:00
   - Điều 6. Mức phạt tiền, thẩm quyền phạt tiền
   - Điều 7. Các biện pháp khắc phục hậu quả và nguyên tắc áp dụng
   - Điều 8. Biện pháp ngăn chặn, bảo đảm xử lý vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng và nguyên tắc áp dụng
-- **Chương II. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG, HÌNH THỨC XỬ PHẠT**
-- **Mục 1. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÌNH SỰ,**
+- **Chương II. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
+- **Mục 1. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÌNH SỰ, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 9. Hành vi tố giác, báo tin về tội phạm sai sự thật
   - Điều 10. Hành vi tiết lộ bí mật điều tra
   - Điều 11. Hành vi vi phạm quy định về sự có mặt theo giấy triệu tập
@@ -51,7 +51,7 @@ fetched_at: 2026-12-13T05:43:41.406740703+00:00
   - Điều 13. Hành vi cản trở hoạt động xác minh, thu thập chứng cứ
   - Điều 14. Hành vi ngăn cản việc cấp, giao, nhận, thông báo hoặc không thực hiện trách nhiệm cấp, giao, chuyển, gửi, niêm yết, thông báo văn bản tố tụng
   - Điều 15. Hành vi xúc phạm danh dự, nhân phẩm, uy tín, xâm hại sức khỏe của người có thẩm quyền tiến hành tố tụng
-- **Mục 2. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ, TỐ TỤNG**
+- **Mục 2. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH, VIỆC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH TẠI TÒA ÁN NHÂN DÂN, ĐƯA NGƯỜI NGHIỆN MA TÚY TỪ ĐỦ 12 TUỔI ĐẾN DƯỚI 18 TUỔI VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 16. Hành vi cố ý không có mặt theo giấy triệu tập của Tòa án
   - Điều 17. Hành vi cản trở đại diện của cơ quan, tổ chức hoặc cá nhân tham gia tố tụng theo yêu cầu của Tòa án
   - Điều 18. Hành vi cản trở hoạt động xác minh, thu thập chứng cứ của cơ quan, người có thẩm quyền
@@ -59,10 +59,10 @@ fetched_at: 2026-12-13T05:43:41.406740703+00:00
   - Điều 20. Hành vi can thiệp vào việc giải quyết vụ án, vụ việc
   - Điều 21. Hành vi xúc phạm, xâm hại đến sự tôn nghiêm, uy tín của Tòa án; xúc phạm danh dự, nhân phẩm, uy tín, xâm hại sức khỏe của người có thẩm quyền hoặc những người khác thực hiện nhiệm vụ theo yêu cầu của Tòa án
   - Điều 22. Hành vi đưa tin sai sự thật
-- **Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC**
+- **Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 23. Hành vi vi phạm nội quy phiên tòa, phiên họp
   - Điều 24. Hành vi khác cản trở hoạt động tố tụng
-- **Chương III. THẨM QUYỀN, THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH**
+- **Chương III. THẨM QUYỀN, THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH**
   - Điều 25. Thẩm quyền xử phạt của Tòa án nhân dân
   - Điều 25a. Thẩm quyền xử phạt của Viện kiểm sát
   - Điều 25b. Thẩm quyền xử phạt, thẩm quyền cưỡng chế của các chức danh khác
@@ -232,13 +232,9 @@ e) Khám nơi cất giấu tang vật, phương tiện vi phạm hành chính.
 
 2. Nguyên tắc áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng thực hiện theo quy định tại Điều 120 của Luật Xử lý vi phạm hành chính.
 
-### Chương II. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG, HÌNH THỨC XỬ PHẠT
+### Chương II. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
-VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
-
-#### Mục 1. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÌNH SỰ,
-
-HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+#### Mục 1. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÌNH SỰ, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 9. Hành vi tố giác, báo tin về tội phạm sai sự thật
 
@@ -358,17 +354,7 @@ Trường hợp hành vi vi phạm của luật sư đến mức phải áp dụ
 
 Tịch thu tang vật, phương tiện vi phạm hành chính đối với hành vi quy định tại các khoản 1, 2, 3 và 4 Điều này.
 
-#### Mục 2. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ, TỐ TỤNG
-
-HÀNH CHÍNH, VIỆC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP
-
-XỬ LÝ HÀNH CHÍNH TẠI TÒA ÁN NHÂN DÂN, ĐƯA NGƯỜI NGHIỆN
-
-MA TÚY TỪ ĐỦ 12 TUỔI ĐẾN DƯỚI 18 TUỔI VÀO CƠ SỞ
-
-CAI NGHIỆN BẮT BUỘC; HÌNH THỨC XỬ PHẠT VÀ
-
-BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+#### Mục 2. HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH, VIỆC XEM XÉT, QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP XỬ LÝ HÀNH CHÍNH TẠI TÒA ÁN NHÂN DÂN, ĐƯA NGƯỜI NGHIỆN MA TÚY TỪ ĐỦ 12 TUỔI ĐẾN DƯỚI 18 TUỔI VÀO CƠ SỞ CAI NGHIỆN BẮT BUỘC; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 16. Hành vi cố ý không có mặt theo giấy triệu tập của Tòa án
 
@@ -514,9 +500,7 @@ d) Buộc nộp lại số lợi bất hợp pháp có được do thực hiện
 
 7. Hành vi đăng, phát nội dung thông tin sai sự thật trên báo chí nhằm cản trở hoạt động tố tụng của Tòa án thì bị xử phạt theo quy định của pháp luật về xử phạt vi phạm hành chính trong hoạt động báo chí.
 
-#### Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC
-
-XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+#### Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 23. Hành vi vi phạm nội quy phiên tòa, phiên họp
 
@@ -604,11 +588,7 @@ b) Hủy hoại hệ thống đường truyền và thiết bị mạng, hệ th
 
 Tịch thu tang vật, phương tiện vi phạm hành chính đối với hành vi quy định tại khoản 1 Điều này.
 
-### Chương III. THẨM QUYỀN, THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH
-
-XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH
-
-XỬ PHẠT VI PHẠM HÀNH CHÍNH
+### Chương III. THẨM QUYỀN, THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH
 
 ##### Điều 25. Thẩm quyền xử phạt của Tòa án nhân dân
 

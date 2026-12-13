@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:17.570950424+00:00
 - Đăng trên: [Công báo số 829 + 830 ngày 04/08/2018](https://congbao.chinhphu.vn/cong-bao/829-830-27003.htm)
 - Bản gốc `2018_829 + 830_07-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_829 + 830_07-VBHN-VPQH.doc`: lưu tại `raw/congbao/27005/2018_829---830_07-VBHN-VPQH.doc`, sha256 `cd9afa90a3e3d463f383e3b6a5e38b521089076d06019d01ae27cd67b94eae4a`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -91,7 +91,7 @@ fetched_at: 2026-12-13T06:03:17.570950424+00:00
   - Điều 50. Sửa lỗi kỹ thuật trong văn bản công chứng
   - Điều 51. Công chứng việc sửa đổi, bổ sung, hủy bỏ hợp đồng, giao dịch
   - Điều 52. Người có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu
-- **Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH,**
+- **Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH, CÔNG CHỨNG BẢN DỊCH, NHẬN LƯU GIỮ DI CHÚC**
   - Điều 53. Phạm vi áp dụng
   - Điều 54. Công chứng hợp đồng thế chấp bất động sản
   - Điều 55. Công chứng hợp đồng ủy quyền
@@ -101,12 +101,12 @@ fetched_at: 2026-12-13T06:03:17.570950424+00:00
   - Điều 59. Công chứng văn bản từ chối nhận di sản
   - Điều 60. Nhận lưu giữ di chúc
   - Điều 61. Công chứng bản dịch
-- **Chương VI. CƠ SỞ DỮ LIỆU CÔNG CHỨNG**
+- **Chương VI. CƠ SỞ DỮ LIỆU CÔNG CHỨNG VÀ LƯU TRỮ HỒ SƠ CÔNG CHỨNG**
   - Điều 62. Cơ sở dữ liệu công chứng
   - Điều 63. Hồ sơ công chứng
   - Điều 64. Chế độ lưu trữ hồ sơ công chứng
   - Điều 65. Cấp bản sao văn bản công chứng
-- **Chương VII. PHÍ CÔNG CHỨNG, THÙ LAO CÔNG CHỨNG**
+- **Chương VII. PHÍ CÔNG CHỨNG, THÙ LAO CÔNG CHỨNG VÀ CHI PHÍ KHÁC**
   - Điều 66. Phí công chứng
   - Điều 67. Thù lao công chứng
   - Điều 68. Chi phí khác
@@ -953,9 +953,7 @@ _07/VBHN-VPQH · Chương V > Mục 1_
 
 Công chứng viên, người yêu cầu công chứng, người làm chứng, người phiên dịch, người có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu khi có căn cứ cho rằng việc công chứng có vi phạm pháp luật.
 
-#### Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH,
-
-CÔNG CHỨNG BẢN DỊCH, NHẬN LƯU GIỮ DI CHÚC
+#### Mục 2. THỦ TỤC CÔNG CHỨNG MỘT SỐ HỢP ĐỒNG, GIAO DỊCH, CÔNG CHỨNG BẢN DỊCH, NHẬN LƯU GIỮ DI CHÚC
 
 ##### Điều 53. Phạm vi áp dụng
 
@@ -1057,9 +1055,7 @@ c) Giấy tờ, văn bản được yêu cầu dịch thuộc bí mật nhà nư
 
 5. Bộ trưởng Bộ Tư pháp quy định chi tiết mẫu lời chứng của công chứng viên đối với bản dịch.
 
-### Chương VI. CƠ SỞ DỮ LIỆU CÔNG CHỨNG
-
-VÀ LƯU TRỮ HỒ SƠ CÔNG CHỨNG
+### Chương VI. CƠ SỞ DỮ LIỆU CÔNG CHỨNG VÀ LƯU TRỮ HỒ SƠ CÔNG CHỨNG
 
 ##### Điều 62. Cơ sở dữ liệu công chứng
 
@@ -1109,9 +1105,7 @@ b) Theo yêu cầu của các bên tham gia hợp đồng, giao dịch, người
 
 2. Việc cấp bản sao văn bản công chứng do tổ chức hành nghề công chứng đang lưu trữ bản chính văn bản công chứng đó thực hiện.
 
-### Chương VII. PHÍ CÔNG CHỨNG, THÙ LAO CÔNG CHỨNG
-
-VÀ CHI PHÍ KHÁC
+### Chương VII. PHÍ CÔNG CHỨNG, THÙ LAO CÔNG CHỨNG VÀ CHI PHÍ KHÁC
 
 ##### Điều 66. Phí công chứng
 

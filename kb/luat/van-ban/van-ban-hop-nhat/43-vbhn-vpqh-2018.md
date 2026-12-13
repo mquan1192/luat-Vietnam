@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:30.321028993+00:00
 - Đăng trên: [Công báo số 301 + 302 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/301-302-28597.htm)
 - Bản gốc `2019_301 + 302_43-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_301 + 302_43-VBHN-VPQH.doc`: lưu tại `raw/congbao/28599/2019_301---302_43-VBHN-VPQH.doc`, sha256 `61a266639b449869fe27cea832794e53b757b5ad3c6ce94c53281317cfd4f937`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T06:01:30.321028993+00:00
   - Điều 9. Nghĩa vụ của người tiêu dùng
   - Điều 10. Các hành vi bị cấm
   - Điều 11. Xử lý vi phạm pháp luật về bảo vệ quyền lợi người tiêu dùng
-- **Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH**
+- **Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ ĐỐI VỚI NGƯỜI TIÊU DÙNG**
   - Điều 12. Trách nhiệm của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ trong việc cung cấp thông tin về hàng hóa, dịch vụ cho người tiêu dùng
   - Điều 13. Trách nhiệm của bên thứ ba trong việc cung cấp thông tin về hàng hóa, dịch vụ cho người tiêu dùng
   - Điều 14. Hợp đồng giao kết với người tiêu dùng
@@ -61,11 +61,11 @@ fetched_at: 2026-12-13T06:01:30.321028993+00:00
   - Điều 24. Miễn trách nhiệm bồi thường thiệt hại do hàng hóa có khuyết tật gây ra
   - Điều 25. Yêu cầu cơ quan quản lý nhà nước bảo vệ quyền lợi người tiêu dùng
   - Điều 26. Giải quyết yêu cầu bảo vệ quyền lợi người tiêu dùng
-- **Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC XÃ HỘI TRONG VIỆC**
+- **Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC XÃ HỘI TRONG VIỆC THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG**
   - Điều 27. Tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
   - Điều 28. Nội dung tham gia bảo vệ quyền lợi người tiêu dùng của tổ chức xã hội
   - Điều 29. Thực hiện nhiệm vụ được cơ quan nhà nước giao
-- **Chương IV. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ**
+- **Chương IV. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ**
   - Điều 30. Phương thức giải quyết tranh chấp giữa người tiêu dùng và tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
 - **Mục 1. THƯƠNG LƯỢNG**
   - Điều 31. Thương lượng
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T06:01:30.321028993+00:00
   - Điều 44. Thông báo thông tin về vụ án dân sự về bảo vệ quyền lợi người tiêu dùng do tổ chức xã hội khởi kiện
   - Điều 45. Thông báo bản án, quyết định của Tòa án giải quyết vụ án dân sự về bảo vệ quyền lợi người tiêu dùng do tổ chức xã hội khởi kiện
   - Điều 46. Tiền bồi thường thiệt hại trong vụ án dân sự về bảo vệ quyền lợi người tiêu dùng do tổ chức xã hội khởi kiện vì lợi ích công cộng
-- **Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG**
   - Điều 47. Trách nhiệm quản lý nhà nước về bảo vệ quyền lợi người tiêu dùng
   - Điều 48. Trách nhiệm của Bộ Công Thương
   - Điều 49. Trách nhiệm của Ủy ban nhân dân các cấp
@@ -284,9 +284,7 @@ _43/VBHN-VPQH · Chương I_
 
 4. Chính phủ quy định chi tiết việc xử phạt vi phạm hành chính trong bảo vệ quyền lợi người tiêu dùng.
 
-### Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH
-
-HÀNG HÓA, DỊCH VỤ ĐỐI VỚI NGƯỜI TIÊU DÙNG
+### Chương II. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ ĐỐI VỚI NGƯỜI TIÊU DÙNG
 
 ##### Điều 12. Trách nhiệm của tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ trong việc cung cấp thông tin về hàng hóa, dịch vụ cho người tiêu dùng
 
@@ -512,9 +510,7 @@ c) Buộc tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ loại bỏ 
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC XÃ HỘI TRONG VIỆC
-
-THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
+### Chương III. TRÁCH NHIỆM CỦA TỔ CHỨC XÃ HỘI TRONG VIỆC THAM GIA BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
 
 ##### Điều 27. Tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng
 
@@ -554,9 +550,7 @@ _43/VBHN-VPQH · Chương III_
 
 2. Chính phủ quy định cụ thể nhiệm vụ cơ quan nhà nước giao cho tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng thực hiện.
 
-### Chương IV. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ
-
-TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ
+### Chương IV. GIẢI QUYẾT TRANH CHẤP GIỮA NGƯỜI TIÊU DÙNG VÀ TỔ CHỨC, CÁ NHÂN KINH DOANH HÀNG HÓA, DỊCH VỤ
 
 ##### Điều 30. Phương thức giải quyết tranh chấp giữa người tiêu dùng và tổ chức, cá nhân kinh doanh hàng hóa, dịch vụ
 
@@ -724,9 +718,7 @@ _43/VBHN-VPQH · Chương IV > Mục 4_
 
 Tiền bồi thường thiệt hại trong vụ án dân sự về bảo vệ quyền lợi người tiêu dùng do tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng khởi kiện vì lợi ích công cộng được thực hiện theo bản án, quyết định của Tòa án.
 
-### Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
+### Chương V. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ QUYỀN LỢI NGƯỜI TIÊU DÙNG
 
 ##### Điều 47. Trách nhiệm quản lý nhà nước về bảo vệ quyền lợi người tiêu dùng
 

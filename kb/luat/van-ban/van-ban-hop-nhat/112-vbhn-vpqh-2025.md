@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
 - Đăng trên: [Công báo số 1289 + 1290 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1289-1290-46041.htm)
 - Bản gốc `2025_1289 + 1290_112-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1289 + 1290_112-VBHN-VPQH.doc`: lưu tại `raw/congbao/46045/2025_1289---1290_112-VBHN-VPQH.doc`, sha256 `e82f629889f14541a93dc10d5ecb9380e12358350a5306e9662f7becf5f9a871`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -42,11 +42,11 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
   - Điều 6. Trách nhiệm phối hợp của cơ quan, tổ chức, cá nhân có liên quan trong việc giải quyết tố cáo
   - Điều 7. Chấp hành quyết định xử lý hành vi vi phạm pháp luật bị tố cáo
   - Điều 8. Các hành vi bị nghiêm cấm trong tố cáo và giải quyết tố cáo
-- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TỐ CÁO,**
+- **Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TỐ CÁO, NGƯỜI BỊ TỐ CÁO, NGƯỜI GIẢI QUYẾT TỐ CÁO**
   - Điều 9. Quyền và nghĩa vụ của người tố cáo
   - Điều 10. Quyền và nghĩa vụ của người bị tố cáo
   - Điều 11. Quyền và nghĩa vụ của người giải quyết tố cáo
-- **Chương III. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM**
+- **Chương III. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT TRONG VIỆC THỰC HIỆN NHIỆM VỤ, CÔNG VỤ**
 - **Mục 1. THẨM QUYỀN GIẢI QUYẾT TỐ CÁO**
   - Điều 12. Nguyên tắc xác định thẩm quyền
   - Điều 13. Thẩm quyền giải quyết tố cáo hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ trong cơ quan hành chính nhà nước
@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
   - Điều 19. Thẩm quyền giải quyết tố cáo hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ của người có chức danh, chức vụ trong doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ
   - Điều 20. Thẩm quyền giải quyết tố cáo hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ trong tổ chức chính trị, tổ chức chính trị - xã hội
   - Điều 21. Thẩm quyền giải quyết tố cáo hành vi vi phạm pháp luật của người được giao thực hiện nhiệm vụ, công vụ mà không phải là cán bộ, công chức, viên chức
-- **Mục 2. HÌNH THỨC TỐ CÁO, TIẾP NHẬN,**
+- **Mục 2. HÌNH THỨC TỐ CÁO, TIẾP NHẬN, XỬ LÝ BAN ĐẦU THÔNG TIN TỐ CÁO**
   - Điều 22. Hình thức tố cáo
   - Điều 23. Tiếp nhận tố cáo
   - Điều 24. Xử lý ban đầu thông tin tố cáo
@@ -79,11 +79,11 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
   - Điều 38. Giải quyết tố cáo trong trường hợp quá thời hạn quy định mà chưa được giải quyết
   - Điều 39. Hồ sơ giải quyết vụ việc tố cáo
   - Điều 40. Công khai kết luận nội dung tố cáo, quyết định xử lý hành vi vi phạm bị tố cáo
-- **Chương IV. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT**
+- **Chương IV. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT VỀ QUẢN LÝ NHÀ NƯỚC TRONG CÁC LĨNH VỰC**
   - Điều 41. Nguyên tắc xác định thẩm quyền
   - Điều 42. Trình tự, thủ tục giải quyết tố cáo
   - Điều 43. Trình tự, thủ tục giải quyết tố cáo có nội dung rõ ràng, chứng cứ cụ thể, có cơ sở để xử lý ngay
-- **Chương V. TRÁCH NHIỆM TỔ CHỨC THỰC HIỆN**
+- **Chương V. TRÁCH NHIỆM TỔ CHỨC THỰC HIỆN KẾT LUẬN NỘI DUNG TỐ CÁO**
   - Điều 44. Trách nhiệm của người giải quyết tố cáo
   - Điều 45. Trách nhiệm của người bị tố cáo
   - Điều 46. Trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan
@@ -103,7 +103,7 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
   - Điều 56. Biện pháp bảo vệ bí mật thông tin
   - Điều 57. Biện pháp bảo vệ vị trí công tác, việc làm
   - Điều 58. Biện pháp bảo vệ tính mạng, sức khỏe, tài sản, danh dự, nhân phẩm
-- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC**
+- **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT TỐ CÁO**
   - Điều 59. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết tố cáo
   - Điều 60. Trách nhiệm của Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán Nhà nước, cơ quan khác của Nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội
   - Điều 61. Trách nhiệm thông tin, báo cáo trong công tác giải quyết tố cáo
@@ -248,9 +248,7 @@ _112/VBHN-VPQH · Chương I_
 
 13. Đưa tin sai sự thật về việc tố cáo và giải quyết tố cáo.
 
-### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TỐ CÁO,
-
-NGƯỜI BỊ TỐ CÁO, NGƯỜI GIẢI QUYẾT TỐ CÁO
+### Chương II. QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI TỐ CÁO, NGƯỜI BỊ TỐ CÁO, NGƯỜI GIẢI QUYẾT TỐ CÁO
 
 ##### Điều 9. Quyền và nghĩa vụ của người tố cáo
 
@@ -348,9 +346,7 @@ e) Chịu trách nhiệm trước pháp luật về việc giải quyết tố c
 
 g) Bồi thường thiệt hại, bồi hoàn do hành vi giải quyết tố cáo trái pháp luật của mình gây ra.
 
-### Chương III. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM
-
-PHÁP LUẬT TRONG VIỆC THỰC HIỆN NHIỆM VỤ, CÔNG VỤ
+### Chương III. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT TRONG VIỆC THỰC HIỆN NHIỆM VỤ, CÔNG VỤ
 
 #### Mục 1. THẨM QUYỀN GIẢI QUYẾT TỐ CÁO
 
@@ -528,9 +524,7 @@ _112/VBHN-VPQH · Chương III > Mục 1_
 
 Người đứng đầu cơ quan, tổ chức, đơn vị quản lý trực tiếp người được giao thực hiện nhiệm vụ, công vụ mà không phải là cán bộ, công chức, viên chức có thẩm quyền giải quyết tố cáo hành vi vi phạm pháp luật của người đó trong việc thực hiện nhiệm vụ, công vụ.
 
-#### Mục 2. HÌNH THỨC TỐ CÁO, TIẾP NHẬN,
-
-XỬ LÝ BAN ĐẦU THÔNG TIN TỐ CÁO
+#### Mục 2. HÌNH THỨC TỐ CÁO, TIẾP NHẬN, XỬ LÝ BAN ĐẦU THÔNG TIN TỐ CÁO
 
 ##### Điều 22. Hình thức tố cáo
 
@@ -866,9 +860,7 @@ d) Thông báo trên phương tiện thông tin đại chúng.
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT
-
-VỀ QUẢN LÝ NHÀ NƯỚC TRONG CÁC LĨNH VỰC
+### Chương IV. GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT VỀ QUẢN LÝ NHÀ NƯỚC TRONG CÁC LĨNH VỰC
 
 ##### Điều 41. Nguyên tắc xác định thẩm quyền
 
@@ -904,9 +896,7 @@ c) Người giải quyết tố cáo ra quyết định xử lý hành vi vi ph�
 
 2. Hồ sơ giải quyết vụ việc tố cáo được lập chung cùng hồ sơ xử lý vi phạm hành chính theo quy định của pháp luật về xử lý vi phạm hành chính.
 
-### Chương V. TRÁCH NHIỆM TỔ CHỨC THỰC HIỆN
-
-KẾT LUẬN NỘI DUNG TỐ CÁO
+### Chương V. TRÁCH NHIỆM TỔ CHỨC THỰC HIỆN KẾT LUẬN NỘI DUNG TỐ CÁO
 
 ##### Điều 44. Trách nhiệm của người giải quyết tố cáo
 
@@ -1160,9 +1150,7 @@ _112/VBHN-VPQH · Chương VI > Mục 3_
 
 5. Biện pháp khác theo quy định của pháp luật.
 
-### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC
-
-TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT TỐ CÁO
+### Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT TỐ CÁO
 
 ##### Điều 59. Trách nhiệm của cơ quan quản lý nhà nước về công tác giải quyết tố cáo
 

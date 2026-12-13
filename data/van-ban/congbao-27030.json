@@ -918,12 +918,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG,",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "XỬ LÝ VI PHẠM HÀNH CHÍNH, PHỤC HỒI",
-        "VÀ TÁI HÒA NHẬP CỘNG ĐỒNG"
-      ]
+      "tieu_de": "CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỐ TỤNG, XỬ LÝ VI PHẠM HÀNH CHÍNH, PHỤC HỒI VÀ TÁI HÒA NHẬP CỘNG ĐỒNG",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1073,11 +1069,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC,",
-      "noi_dung": [
-        "GIA ĐÌNH, CÁ NHÂN TRONG VIỆC THỰC HIỆN",
-        "QUYỀN VÀ BỔN PHẬN CỦA TRẺ EM"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CƠ SỞ GIÁO DỤC, GIA ĐÌNH, CÁ NHÂN TRONG VIỆC THỰC HIỆN QUYỀN VÀ BỔN PHẬN CỦA TRẺ EM"
     },
     {
       "kind": "muc",
@@ -1300,11 +1292,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN",
-      "vi_tri": "Chương VI",
-      "noi_dung": [
-        "VÀ CƠ SỞ GIÁO DỤC"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA GIA ĐÌNH, CÁ NHÂN VÀ CƠ SỞ GIÁO DỤC",
+      "vi_tri": "Chương VI"
     },
     {
       "kind": "dieu",

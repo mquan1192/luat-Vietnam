@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
 - Đăng trên: [Công báo số 825 + 826 ngày 03/08/2018](https://congbao.chinhphu.vn/cong-bao/825-826-26992.htm)
 - Bản gốc `2018_825 + 826_04-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_825 + 826_04-VBHN-VPQH.doc`: lưu tại `raw/congbao/26995/2018_825---826_04-VBHN-VPQH.doc`, sha256 `b835b5f1a3e2b845f80a9e40b7d0c92f8dbc4c9ca6aff487613672fcc9a8fb99`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
   - Điều 7. Ngày khoa học và công nghệ Việt Nam
   - Điều 8. Các hành vi bị cấm
 - **Chương II. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ**
-- **Mục 1. THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ**
+- **Mục 1. THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 9. Hình thức và phân loại tổ chức khoa học và công nghệ
   - Điều 10. Quy hoạch mạng lưới tổ chức khoa học và công nghệ công lập
   - Điều 11. Điều kiện thành lập, đăng ký hoạt động của tổ chức khoa học và công nghệ
@@ -55,19 +55,19 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
   - Điều 16. Mục đích, nguyên tắc đánh giá, xếp hạng tổ chức khoa học và công nghệ
   - Điều 17. Đánh giá tổ chức khoa học và công nghệ phục vụ quản lý nhà nước
   - Điều 18. Tổ chức đánh giá độc lập
-- **Chương III. CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ,**
+- **Chương III. CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ, PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 19. Chức danh nghiên cứu khoa học, chức danh công nghệ
   - Điều 20. Quyền của cá nhân hoạt động khoa học và công nghệ
   - Điều 21. Nghĩa vụ của cá nhân hoạt động khoa học và công nghệ
   - Điều 22. Đào tạo nhân lực, bồi dưỡng nhân tài về khoa học và công nghệ
   - Điều 23. Ưu đãi trong việc sử dụng nhân lực, nhân tài khoa học và công nghệ
   - Điều 24. Thu hút cá nhân hoạt động khoa học và công nghệ là người Việt Nam ở nước ngoài và chuyên gia nước ngoài
-- **Chương IV. XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN**
+- **Chương IV. XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ**
 - **Mục 1. XÁC ĐỊNH NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 25. Nhiệm vụ khoa học và công nghệ
   - Điều 26. Đề xuất nhiệm vụ khoa học và công nghệ
   - Điều 27. Thẩm quyền phê duyệt, ký hợp đồng thực hiện nhiệm vụ khoa học và công nghệ
-- **Mục 2. PHƯƠNG THỨC THỰC HIỆN**
+- **Mục 2. PHƯƠNG THỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 28. Phương thức giao nhiệm vụ khoa học và công nghệ
   - Điều 29. Tuyển chọn tổ chức, cá nhân thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
   - Điều 30. Nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước được giao trực tiếp
@@ -78,22 +78,22 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
   - Điều 34. Quyền, nghĩa vụ của bên đặt hàng theo hợp đồng nghiên cứu khoa học và phát triển công nghệ
   - Điều 35. Quyền, nghĩa vụ của bên nhận đặt hàng thực hiện hợp đồng nghiên cứu khoa học và phát triển công nghệ
   - Điều 36. Giải quyết tranh chấp hợp đồng khoa học và công nghệ
-- **Mục 4. ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ**
+- **Mục 4. ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 37. Đánh giá, nghiệm thu kết quả thực hiện nhiệm vụ khoa học và công nghệ
   - Điều 38. Hội đồng khoa học và công nghệ chuyên ngành, tổ chức, chuyên gia tư vấn độc lập đánh giá, nghiệm thu kết quả thực hiện nhiệm vụ khoa học và công nghệ
   - Điều 39. Đăng ký, lưu giữ kết quả thực hiện nhiệm vụ khoa học và công nghệ
   - Điều 40. Trách nhiệm tiếp nhận và tổ chức ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ
-- **Mục 5. QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ**
+- **Mục 5. QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ**
   - Điều 41. Quyền sở hữu, quyền sử dụng kết quả nghiên cứu khoa học và phát triển công nghệ
   - Điều 42. Quyền tác giả đối với kết quả nghiên cứu khoa học và phát triển công nghệ
   - Điều 43. Phân chia lợi nhuận khi sử dụng, chuyển giao quyền sử dụng, chuyển nhượng, góp vốn bằng kết quả nghiên cứu khoa học và phát triển công nghệ sử dụng ngân sách nhà nước
-- **Chương V. ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU**
+- **Chương V. ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ, PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 44. Trách nhiệm triển khai ứng dụng kết quả nghiên cứu khoa học và phát triển công nghệ
   - Điều 45. Khuyến khích ứng dụng kết quả nghiên cứu khoa học và phát triển công nghệ
   - Điều 46. Ứng dụng khoa học và công nghệ trong dự án đầu tư, chương trình phát triển kinh tế - xã hội
   - Điều 47. Khuyến khích hoạt động sáng kiến, cải tiến kỹ thuật, hợp lý hóa sản xuất và đổi mới sáng tạo
   - Điều 48. Truyền thông, phổ biến kiến thức khoa học và công nghệ
-- **Chương VI. ĐẦU TƯ, TÀI CHÍNH**
+- **Chương VI. ĐẦU TƯ, TÀI CHÍNH PHỤC VỤ PHÁT TRIỂN KHOA HỌC VÀ CÔNG NGHỆ**
 - **Mục 1. ĐẦU TƯ CỦA NHÀ NƯỚC**
   - Điều 49. Ngân sách nhà nước cho khoa học và công nghệ
   - Điều 50. Mục đích chi ngân sách nhà nước cho khoa học và công nghệ
@@ -106,16 +106,16 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
   - Điều 56. Đầu tư của doanh nghiệp cho khoa học và công nghệ
   - Điều 57. Khuyến khích doanh nghiệp ứng dụng kết quả nghiên cứu khoa học và phát triển công nghệ
   - Điều 58. Phát triển doanh nghiệp khoa học và công nghệ
-- **Mục 3. QUỸ HỖ TRỢ, ĐẦU TƯ**
+- **Mục 3. QUỸ HỖ TRỢ, ĐẦU TƯ CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 59. Các quỹ hỗ trợ, đầu tư cho hoạt động khoa học và công nghệ
   - Điều 60. Quỹ phát triển khoa học và công nghệ quốc gia
   - Điều 61. Quỹ phát triển khoa học và công nghệ của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, tỉnh, thành phố trực thuộc Trung ương
   - Điều 62. Quỹ phát triển khoa học và công nghệ của tổ chức, cá nhân
   - Điều 63. Quỹ phát triển khoa học và công nghệ của doanh nghiệp
-- **Mục 4. ƯU ĐÃI THUẾ VÀ TÍN DỤNG**
+- **Mục 4. ƯU ĐÃI THUẾ VÀ TÍN DỤNG CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 64. Chính sách thuế đối với hoạt động khoa học và công nghệ
   - Điều 65. Chính sách tín dụng đối với hoạt động khoa học và công nghệ
-- **Chương VII. XÂY DỰNG KẾT CẤU HẠ TẦNG**
+- **Chương VII. XÂY DỰNG KẾT CẤU HẠ TẦNG VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 66. Xây dựng hạ tầng kỹ thuật phục vụ phát triển khoa học và công nghệ
   - Điều 67. Xây dựng hạ tầng phục vụ phát triển công nghệ cao
   - Điều 68. Xây dựng hạ tầng thông tin, cơ sở dữ liệu quốc gia và thống kê về khoa học và công nghệ
@@ -124,7 +124,7 @@ fetched_at: 2026-12-13T06:03:29.052646177+00:00
   - Điều 70. Nguyên tắc hội nhập quốc tế về khoa học và công nghệ
   - Điều 71. Hoạt động hội nhập quốc tế về khoa học và công nghệ
   - Điều 72. Biện pháp thúc đẩy hội nhập quốc tế về khoa học và công nghệ
-- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC**
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ KHOA HỌC VÀ CÔNG NGHỆ**
   - Điều 73. Trách nhiệm của Chính phủ
   - Điều 74. Trách nhiệm của Bộ Khoa học và Công nghệ
   - Điều 75. Trách nhiệm của bộ, cơ quan ngang bộ
@@ -274,9 +274,7 @@ _04/VBHN-VPQH · Chương I_
 
 ### Chương II. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ
 
-#### Mục 1. THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ
-
-CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ
+#### Mục 1. THÀNH LẬP, QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 9. Hình thức và phân loại tổ chức khoa học và công nghệ
 
@@ -474,9 +472,7 @@ _04/VBHN-VPQH · Chương II > Mục 2_
 
 3. Tổ chức, cá nhân thực hiện đánh giá, xếp hạng phải chịu trách nhiệm về kết quả đánh giá, xếp hạng của mình.
 
-### Chương III. CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ,
-
-PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC VÀ CÔNG NGHỆ
+### Chương III. CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ, PHÁT TRIỂN NGUỒN NHÂN LỰC KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 19. Chức danh nghiên cứu khoa học, chức danh công nghệ
 
@@ -630,9 +626,7 @@ c) Được hưởng lương chuyên gia theo quy định của Chính phủ và
 
 5. Chính phủ quy định cụ thể Điều này.
 
-### Chương IV. XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN
-
-NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
+### Chương IV. XÁC ĐỊNH, TỔ CHỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
 
 #### Mục 1. XÁC ĐỊNH NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
 
@@ -696,9 +690,7 @@ c) Tổ chức, cá nhân quy định tại điểm c khoản 1 Điều này ký
 
 3. Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương và Ủy ban nhân dân cấp tỉnh có trách nhiệm gửi báo cáo về Bộ Khoa học và Công nghệ về việc phê duyệt và ký hợp đồng thực hiện nhiệm vụ khoa học và công nghệ để tổng hợp, đưa vào cơ sở dữ liệu quốc gia về khoa học và công nghệ.
 
-#### Mục 2. PHƯƠNG THỨC THỰC HIỆN
-
-NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
+#### Mục 2. PHƯƠNG THỨC THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 28. Phương thức giao nhiệm vụ khoa học và công nghệ
 
@@ -832,9 +824,7 @@ _04/VBHN-VPQH · Chương IV > Mục 3_
 
 2. Tranh chấp hợp đồng khoa học và công nghệ được giải quyết trước hết theo nguyên tắc hòa giải, thương lượng trực tiếp giữa các bên. Trường hợp các bên không tự giải quyết được thì tranh chấp được giải quyết bằng trọng tài hoặc tòa án.
 
-#### Mục 4. ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ
-
-KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
+#### Mục 4. ĐÁNH GIÁ, NGHIỆM THU, ĐĂNG KÝ, LƯU GIỮ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 37. Đánh giá, nghiệm thu kết quả thực hiện nhiệm vụ khoa học và công nghệ
 
@@ -884,9 +874,7 @@ _04/VBHN-VPQH · Chương IV > Mục 4_
 
 3. Trường hợp kết quả thực hiện nhiệm vụ khoa học và công nghệ không sử dụng ngân sách nhà nước được tổ chức, cá nhân hiến, tặng cho Nhà nước thì cơ quan nhà nước có thẩm quyền có trách nhiệm tiếp nhận, lưu giữ và xem xét tổ chức ứng dụng.
 
-#### Mục 5. QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ
-
-NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ
+#### Mục 5. QUYỀN SỞ HỮU, QUYỀN TÁC GIẢ ĐỐI VỚI KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ
 
 ##### Điều 41. Quyền sở hữu, quyền sử dụng kết quả nghiên cứu khoa học và phát triển công nghệ
 
@@ -926,11 +914,7 @@ _04/VBHN-VPQH · Chương IV > Mục 5_
 
 Lợi nhuận thu được từ việc sử dụng, chuyển giao quyền sử dụng, chuyển nhượng, góp vốn bằng kết quả nghiên cứu khoa học và phát triển công nghệ sử dụng ngân sách nhà nước được chia cho tác giả tối thiểu 30%; phần còn lại được phân chia giữa chủ sở hữu, cơ quan chủ trì, người môi giới theo quy định của Chính phủ.
 
-### Chương V. ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU
-
-KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ,
-
-PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ
+### Chương V. ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ, PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 44. Trách nhiệm triển khai ứng dụng kết quả nghiên cứu khoa học và phát triển công nghệ
 
@@ -990,9 +974,7 @@ _04/VBHN-VPQH · Chương V_
 
 3. Kinh phí của tổ chức, doanh nghiệp, cá nhân đầu tư, tài trợ cho hoạt động truyền thông, phổ biến kiến thức khoa học và công nghệ được tính vào chi phí hợp lý.
 
-### Chương VI. ĐẦU TƯ, TÀI CHÍNH
-
-PHỤC VỤ PHÁT TRIỂN KHOA HỌC VÀ CÔNG NGHỆ
+### Chương VI. ĐẦU TƯ, TÀI CHÍNH PHỤC VỤ PHÁT TRIỂN KHOA HỌC VÀ CÔNG NGHỆ
 
 #### Mục 1. ĐẦU TƯ CỦA NHÀ NƯỚC
 
@@ -1144,9 +1126,7 @@ d) Được hưởng chính sách ưu đãi về tín dụng đầu tư của Ng
 
 4. Chính phủ quy định cụ thể Điều này.
 
-#### Mục 3. QUỸ HỖ TRỢ, ĐẦU TƯ
-
-CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
+#### Mục 3. QUỸ HỖ TRỢ, ĐẦU TƯ CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 59. Các quỹ hỗ trợ, đầu tư cho hoạt động khoa học và công nghệ
 
@@ -1206,9 +1186,7 @@ Chính phủ quy định cụ thể tỷ lệ trích thu nhập tính thuế thu
 
 3. Doanh nghiệp có quyền tự chủ, tự chịu trách nhiệm trong việc quản lý, sử dụng quỹ đúng mục đích thành lập quỹ và thông báo việc thành lập quỹ cho cơ quan quản lý nhà nước về khoa học và công nghệ địa phương nơi đặt trụ sở chính của doanh nghiệp.
 
-#### Mục 4. ƯU ĐÃI THUẾ VÀ TÍN DỤNG
-
-CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
+#### Mục 4. ƯU ĐÃI THUẾ VÀ TÍN DỤNG CHO HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 64. Chính sách thuế đối với hoạt động khoa học và công nghệ
 
@@ -1248,9 +1226,7 @@ a) Tài trợ không hoàn lại hoặc cho vay ưu đãi đối với hoạt đ
 
 b) Cho vay đối với dự án đầu tư xây dựng tiềm lực khoa học và công nghệ hoặc cho vay có thu hồi đối với dự án ứng dụng kết quả nghiên cứu khoa học và phát triển công nghệ.
 
-### Chương VII. XÂY DỰNG KẾT CẤU HẠ TẦNG
-
-VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ
+### Chương VII. XÂY DỰNG KẾT CẤU HẠ TẦNG VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 66. Xây dựng hạ tầng kỹ thuật phục vụ phát triển khoa học và công nghệ
 
@@ -1356,9 +1332,7 @@ _04/VBHN-VPQH · Chương VIII_
 
 8. Sử dụng có hiệu quả vốn vay và viện trợ của nước ngoài đầu tư cho khoa học và công nghệ.
 
-### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC
-
-VỀ KHOA HỌC VÀ CÔNG NGHỆ
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ KHOA HỌC VÀ CÔNG NGHỆ
 
 ##### Điều 73. Trách nhiệm của Chính phủ
 

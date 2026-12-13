@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:01:11.093330713+00:00
 - Đăng trên: [Công báo số 305 + 306 ngày 13/03/2019](https://congbao.chinhphu.vn/cong-bao/305-306-28607.htm)
 - Bản gốc `2019_305 + 306_02-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_305 + 306_02-VBHN-VPQH.doc`: lưu tại `raw/congbao/28610/2019_305---306_02-VBHN-VPQH.doc`, sha256 `e7fc0d450b0c85e9444f7d16482a51957e7bf9e30473765936a29e83fe4d8f08`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -43,9 +43,9 @@ fetched_at: 2026-12-13T06:01:11.093330713+00:00
   - Điều 7
   - Điều 8
 - **Chương II. ĐIỀU KIỆN, TIÊU CHUẨN VÀ CÁC CHẾ ĐỘ ƯU ĐÃI**
-- **Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG**
+- **Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TRƯỚC NGÀY 01 THÁNG 01 NĂM 1945**
   - Điều 9
-- **Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945**
+- **Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945 ĐẾN TRƯỚC TỔNG KHỞI NGHĨA 19 THÁNG TÁM NĂM 1945**
   - Điều 10
 - **Mục 3. LIỆT SĨ**
   - Điều 11
@@ -54,11 +54,11 @@ fetched_at: 2026-12-13T06:01:11.093330713+00:00
   - Điều 14
 - **Mục 4. BÀ MẸ VIỆT NAM ANH HÙNG**
   - Điều 15
-- **Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN,**
+- **Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN, ANH HÙNG LAO ĐỘNG TRONG THỜI KỲ KHÁNG CHIẾN**
   - Điều 16
   - Điều 17
   - Điều 18
-- **Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH**
+- **Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH NHƯ THƯƠNG BINH**
   - Điều 19
   - Điều 20
   - Điều 21
@@ -67,19 +67,19 @@ fetched_at: 2026-12-13T06:01:11.093330713+00:00
   - Điều 23
   - Điều 24
   - Điều 25
-- **Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM**
+- **Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM CHẤT ĐỘC HÓA HỌC**
   - Điều 26
   - Điều 27
-- **Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC**
+- **Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC HOẠT ĐỘNG KHÁNG CHIẾN BỊ ĐỊCH BẮT TÙ, ĐÀY**
   - Điều 28
   - Điều 29
-- **Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC,**
+- **Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC, BẢO VỆ TỔ QUỐC VÀ LÀM NGHĨA VỤ QUỐC TẾ**
   - Điều 30
   - Điều 31
 - **Mục 11. NGƯỜI CÓ CÔNG GIÚP ĐỠ CÁCH MẠNG**
   - Điều 32
   - Điều 33
-- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC**
+- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG**
   - Điều 34
   - Điều 34a
   - Điều 35
@@ -245,9 +245,7 @@ Nghiêm cấm các hành vi sau đây:
 
 ### Chương II. ĐIỀU KIỆN, TIÊU CHUẨN VÀ CÁC CHẾ ĐỘ ƯU ĐÃI
 
-#### Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG
-
-TRƯỚC NGÀY 01 THÁNG 01 NĂM 1945
+#### Mục 1. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TRƯỚC NGÀY 01 THÁNG 01 NĂM 1945
 
 ##### Điều 9
 
@@ -281,9 +279,7 @@ d) Cha đẻ, mẹ đẻ; vợ hoặc chồng; con từ đủ 6 tuổi đến d�
 
 5. Chính phủ quy định cụ thể điều kiện, tiêu chuẩn xác nhận người hoạt động cách mạng trước ngày 01 tháng 01 năm 1945.
 
-#### Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945
-
-ĐẾN TRƯỚC TỔNG KHỞI NGHĨA 19 THÁNG TÁM NĂM 1945
+#### Mục 2. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG TỪ NGÀY 01 THÁNG 01 NĂM 1945 ĐẾN TRƯỚC TỔNG KHỞI NGHĨA 19 THÁNG TÁM NĂM 1945
 
 ##### Điều 10
 
@@ -423,9 +419,7 @@ d) Điều dưỡng phục hồi sức khỏe hàng năm;
 
 2. Người phục vụ Bà mẹ Việt Nam anh hùng sống ở gia đình được Nhà nước mua bảo hiểm y tế.
 
-#### Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN,
-
-ANH HÙNG LAO ĐỘNG TRONG THỜI KỲ KHÁNG CHIẾN
+#### Mục 5. ANH HÙNG LỰC LƯỢNG VŨ TRANG NHÂN DÂN, ANH HÙNG LAO ĐỘNG TRONG THỜI KỲ KHÁNG CHIẾN
 
 ##### Điều 16
 
@@ -461,9 +455,7 @@ _02/VBHN-VPQH · Chương II > Mục 5_
 
 3. Con của Anh hùng Lực lượng vũ trang nhân dân, Anh hùng Lao động trong thời kỳ kháng chiến được hưởng chế độ ưu tiên, hỗ trợ quy định tại khoản 5 Điều 4 của Pháp lệnh này.
 
-#### Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH
-
-NHƯ THƯƠNG BINH
+#### Mục 6. THƯƠNG BINH, NGƯỜI HƯỞNG CHÍNH SÁCH NHƯ THƯƠNG BINH
 
 ##### Điều 19
 
@@ -597,9 +589,7 @@ b) Cha đẻ, mẹ đẻ; vợ hoặc chồng từ đủ 60 tuổi trở lên đ
 
 5. Con của bệnh binh được hưởng chế độ ưu tiên, hỗ trợ quy định tại khoản 5 Điều 4 của Pháp lệnh này.
 
-#### Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM
-
-CHẤT ĐỘC HÓA HỌC
+#### Mục 8. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN BỊ NHIỄM CHẤT ĐỘC HÓA HỌC
 
 ##### Điều 26
 
@@ -657,9 +647,7 @@ c) Con được hưởng chế độ ưu tiên, hỗ trợ quy định tại kho
 
 2. Khi con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học đang hưởng trợ cấp hàng tháng quy định tại điểm a khoản 1 Điều này chết thì người tổ chức mai táng được nhận mai táng phí.
 
-#### Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC
-
-HOẠT ĐỘNG KHÁNG CHIẾN BỊ ĐỊCH BẮT TÙ, ĐÀY
+#### Mục 9. NGƯỜI HOẠT ĐỘNG CÁCH MẠNG HOẶC HOẠT ĐỘNG KHÁNG CHIẾN BỊ ĐỊCH BẮT TÙ, ĐÀY
 
 ##### Điều 28
 
@@ -683,9 +671,7 @@ c) Bảo hiểm y tế; điều dưỡng phục hồi sức khỏe hai năm mộ
 
 3. Trường hợp người hoạt động cách mạng hoặc hoạt động kháng chiến bị địch bắt tù, đày đã chết mà chưa được hưởng chế độ ưu đãi người hoạt động cách mạng hoặc hoạt động kháng chiến bị địch bắt tù, đày thì thân nhân được hưởng trợ cấp một lần.
 
-#### Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC,
-
-BẢO VỆ TỔ QUỐC VÀ LÀM NGHĨA VỤ QUỐC TẾ
+#### Mục 10. NGƯỜI HOẠT ĐỘNG KHÁNG CHIẾN GIẢI PHÓNG DÂN TỘC, BẢO VỆ TỔ QUỐC VÀ LÀM NGHĨA VỤ QUỐC TẾ
 
 ##### Điều 30
 
@@ -735,9 +721,7 @@ _02/VBHN-VPQH · Chương II > Mục 11_
 
 5. Người đã được công nhận và hưởng các chế độ ưu đãi quy định tại Điều 9, Điều 10 hoặc Điều 30 thì không thuộc đối tượng áp dụng của Điều này.
 
-### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC
-
-VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG
+### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG
 
 ##### Điều 34
 

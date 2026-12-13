@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10440",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10440&classid=1",
+  "fetched_at": "2026-12-13T09:01:27.361711810Z",
+  "page_sha256": "86c3420b4dc8e8d0017d68b82bc602781adff57db393bca036e3eab005183160",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2001",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "30/2001/QH10",
+    "Trích yếu": "Luật Tổ chức Quốc hội"
+  },
+  "files": [
+    {
+      "name": "10654_luat30qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10654_luat30qh.rtf",
+      "path": "raw/vanban/10440/10654_luat30qh.rtf",
+      "sha256": "66d18a82a04a01f4e9159b10c3799b2f839b5b026f942600f2f648fa67678849",
+      "bytes": 333147,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -45,8 +45,8 @@ fetched_at: 2026-12-13T05:41:30.218512481+00:00
   - Điều 12. Trách nhiệm của cơ quan quản lý nhà nước về quy hoạch đô thị và nông thôn
   - Điều 13. Hợp tác quốc tế trong hoạt động quy hoạch đô thị và nông thôn
   - Điều 14. Các hành vi bị nghiêm cấm trong hoạt động quy hoạch đô thị và nông thôn
-- **Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT**
-- **Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM**
+- **Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
+- **Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 15. Căn cứ lập quy hoạch đô thị và nông thôn
   - Điều 16. Trình tự lập, thẩm định, phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 17. Trách nhiệm tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
@@ -69,19 +69,19 @@ fetched_at: 2026-12-13T05:41:30.218512481+00:00
   - Điều 31. Quy hoạch chung khu kinh tế, khu du lịch quốc gia
   - Điều 32. Quy hoạch phân khu khu chức năng
   - Điều 33. Quy hoạch chi tiết khu chức năng
-- **Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM**
+- **Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT ĐỐI VỚI THÀNH PHỐ**
   - Điều 34. Quy hoạch không gian ngầm đối với thành phố
   - Điều 35. Quy hoạch chuyên ngành hạ tầng kỹ thuật đối với thành phố
-- **Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,**
+- **Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 36. Lấy ý kiến về nhiệm vụ quy hoạch đô thị và nông thôn
   - Điều 37. Lấy ý kiến về quy hoạch đô thị và nông thôn
-- **Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,**
+- **Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 38. Cơ quan thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 39. Hội đồng thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 40. Thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 41. Thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
   - Điều 42. Hình thức, nội dung phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
-- **Chương III. RÀ SOÁT, ĐIỀU CHỈNH**
+- **Chương III. RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 43. Rà soát quy hoạch đô thị và nông thôn
   - Điều 44. Nội dung báo cáo kết quả rà soát quy hoạch đô thị và nông thôn
   - Điều 45. Điều kiện điều chỉnh quy hoạch đô thị và nông thôn
@@ -434,13 +434,9 @@ _33/VBHN-VPQH · Chương I_
 
 4. Tiếp nhận, quản lý, sử dụng nguồn kinh phí hỗ trợ hoạt động quy hoạch đô thị và nông thôn không đúng quy định tại Luật này.
 
-### Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT
+### Chương II. LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
-
-#### Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM
-
-TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 1. CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 15. Căn cứ lập quy hoạch đô thị và nông thôn
 
@@ -858,11 +854,7 @@ d) Bố trí công trình công cộng ngầm, công trình giao thông ngầm (
 
 4. Trường hợp dự án đầu tư xây dựng đã được cơ quan có thẩm quyền chấm dứt theo quy định của pháp luật có liên quan thì quy hoạch chi tiết của dự án đầu tư xây dựng hết hiệu lực.
 
-#### Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM
-
-VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT
-
-ĐỐI VỚI THÀNH PHỐ
+#### Mục 5. LẬP QUY HOẠCH KHÔNG GIAN NGẦM VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT ĐỐI VỚI THÀNH PHỐ
 
 ##### Điều 34. Quy hoạch không gian ngầm đối với thành phố
 
@@ -910,9 +902,7 @@ d) Xác định vị trí, quy mô công suất, hướng tuyến, phạm vi ph�
 
 4. Thời hạn của quy hoạch chuyên ngành hạ tầng kỹ thuật được xác định trên cơ sở quy hoạch chung thành phố.
 
-#### Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,
-
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 6. LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 36. Lấy ý kiến về nhiệm vụ quy hoạch đô thị và nông thôn
 
@@ -968,9 +958,7 @@ c) Trình tự, thủ tục lấy ý kiến cộng đồng dân cư được th�
 
 8. Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn tổng hợp, tiếp thu, giải trình và hoàn thiện hồ sơ quy hoạch trước khi trình thẩm định, trình phê duyệt. Nội dung báo cáo tiếp thu, giải trình phải được công bố công khai, minh bạch.
 
-#### Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,
-
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+#### Mục 7. THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH, QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 38. Cơ quan thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
 
@@ -1086,9 +1074,7 @@ _33/VBHN-VPQH · Chương II > Mục 7_
 
 3. Hồ sơ quy hoạch đô thị và nông thôn phải được đóng dấu xác nhận của cơ quan thẩm định.
 
-### Chương III. RÀ SOÁT, ĐIỀU CHỈNH
-
-QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+### Chương III. RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 43. Rà soát quy hoạch đô thị và nông thôn
 

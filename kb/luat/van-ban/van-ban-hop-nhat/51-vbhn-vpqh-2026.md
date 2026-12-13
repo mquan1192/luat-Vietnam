@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T05:40:51.212399427+00:00
   - Điều 79. Kinh doanh giám định di vật, cổ vật
   - Điều 80. Kinh doanh di vật, cổ vật
   - Điều 81. Kinh doanh dịch vụ bảo tàng
-- **Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG**
+- **Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA**
   - Điều 82. Nguồn tài chính để bảo vệ và phát huy giá trị di sản văn hóa
   - Điều 83. Ngân sách nhà nước chi cho hoạt động bảo vệ và phát huy giá trị di sản văn hóa
   - Điều 84. Đào tạo, tập huấn, bồi dưỡng cho nhân lực quản lý, bảo vệ và phát huy giá trị di sản văn hoá
@@ -2125,9 +2125,7 @@ b) Được cấp giấy phép hoạt động bảo tàng theo quy định tại
 
 2. Hoạt động kinh doanh dịch vụ bảo tàng phải phù hợp với nhiệm vụ của bảo tàng quy định tại Điều 68 của Luật này.
 
-### Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG
-
-BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA
+### Chương VII. ĐIỀU KIỆN BẢO ĐẢM HOẠT ĐỘNG BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA
 
 ##### Điều 82. Nguồn tài chính để bảo vệ và phát huy giá trị di sản văn hóa
 

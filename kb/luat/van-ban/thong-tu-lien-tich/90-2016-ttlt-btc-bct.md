@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:35:24.775804877+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-90-2016-ttlt-btc-bct-20719.htm> (tải lúc 13/12/2026 12:35 (giờ VN))
 - Đăng trên: [Công báo số 907 + 908 ngày 06/09/2016](https://congbao.chinhphu.vn/cong-bao/907-908-20707.htm)
 - Bản gốc `90_2016_TTLT-BTC-BCT(15227).pdf`: lưu tại `raw/congbao/20719/90_2016_TTLT-BTC-BCT-15227-.pdf`, sha256 `edbd241389eca997cd1813797f2a8e5b8cd00067175506052781497da398f900`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

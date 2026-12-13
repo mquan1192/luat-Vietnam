@@ -26,7 +26,7 @@ fetched_at: 2026-12-13T05:37:31.800069885+00:00
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-btnmt-7970.htm> (tải lúc 13/12/2026 12:37 (giờ VN))
 - Đăng trên: [Công báo số 363 + 364 ngày 20/03/2015](https://congbao.chinhphu.vn/cong-bao/363-364-7953.htm)
 - Bản gốc `2015_363 + 364-04_2015_TT-BTNMT.pdf`: lưu tại `raw/congbao/7970/2015_363---364-04_2015_TT-BTNMT.pdf`, sha256 `818112d22436a0e972a53e212aeb463e36e7e30d2535eb5bd59b0859b592d66d`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:47:37.600385875+00:00
 - Đăng trên: [Công báo số 1033 + 1034 ngày 03/08/2025](https://congbao.chinhphu.vn/cong-bao/1033-1034-45687.htm)
 - Bản gốc `2025_1033 + 1034_53-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1033 + 1034_53-VBHN-VPQH.doc`: lưu tại `raw/congbao/45697/2025_1033---1034_53-VBHN-VPQH.doc`, sha256 `4323d62f7dacdf87d311d10d85cb98ffbd2fff340cb75ca2a05977c45a1db2e0`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -74,14 +74,14 @@ fetched_at: 2026-12-13T05:47:37.600385875+00:00
 - **Mục 3. TƯỚC QUỐC TỊCH VIỆT NAM**
   - Điều 31. Căn cứ tước quốc tịch Việt Nam
   - Điều 32. Trình tự, thủ tục tước quốc tịch Việt Nam
-- **Mục 4. HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM,**
+- **Mục 4. HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM, QUYẾT ĐỊNH CHO TRỞ LẠI QUỐC TỊCH VIỆT NAM**
   - Điều 33. Căn cứ hủy bỏ Quyết định cho nhập quốc tịch Việt Nam, Quyết định cho trở lại quốc tịch Việt Nam
   - Điều 34. Trình tự, thủ tục hủy bỏ Quyết định cho nhập quốc tịch Việt Nam, Quyết định cho trở lại quốc tịch Việt Nam
-- **Chương IV. THAY ĐỔI QUỐC TỊCH**
+- **Chương IV. THAY ĐỔI QUỐC TỊCH CỦA NGƯỜI CHƯA THÀNH NIÊN VÀ CỦA CON NUÔI**
   - Điều 35. Quốc tịch của con chưa thành niên khi cha mẹ được nhập, trở lại hoặc thôi quốc tịch Việt Nam
   - Điều 36. Quốc tịch của con chưa thành niên khi cha mẹ bị tước quốc tịch Việt Nam hoặc bị hủy bỏ Quyết định cho nhập quốc tịch Việt Nam, Quyết định cho trở lại quốc tịch Việt Nam
   - Điều 37. Quốc tịch của con nuôi chưa thành niên
-- **Chương V. TRÁCH NHIỆM CỦA**
+- **Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH**
   - Điều 38. Nhiệm vụ, quyền hạn của Chủ tịch nước về quốc tịch
   - Điều 39. Trách nhiệm của Chính phủ về quốc tịch
   - Điều 40. Trách nhiệm của các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh, cơ quan đại diện Việt Nam ở nước ngoài
@@ -596,9 +596,7 @@ Chính phủ quy định cụ thể các giấy tờ trong hồ sơ kiến ngh�
 
 3. Trong thời hạn 20 ngày, kể từ ngày nhận được đề nghị của Thủ tướng Chính phủ, Chủ tịch nước xem xét, quyết định.
 
-#### Mục 4. HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM,
-
-QUYẾT ĐỊNH CHO TRỞ LẠI QUỐC TỊCH VIỆT NAM
+#### Mục 4. HỦY BỎ QUYẾT ĐỊNH CHO NHẬP QUỐC TỊCH VIỆT NAM, QUYẾT ĐỊNH CHO TRỞ LẠI QUỐC TỊCH VIỆT NAM
 
 ##### Điều 33. Căn cứ hủy bỏ Quyết định cho nhập quốc tịch Việt Nam, Quyết định cho trở lại quốc tịch Việt Nam
 
@@ -628,9 +626,7 @@ Trong thời hạn 15 ngày, kể từ ngày nhận được hồ sơ kiến ngh
 
 3. Trong thời hạn 20 ngày, kể từ ngày nhận được đề nghị của Thủ tướng Chính phủ, Chủ tịch nước xem xét, quyết định.
 
-### Chương IV. THAY ĐỔI QUỐC TỊCH
-
-CỦA NGƯỜI CHƯA THÀNH NIÊN VÀ CỦA CON NUÔI
+### Chương IV. THAY ĐỔI QUỐC TỊCH CỦA NGƯỜI CHƯA THÀNH NIÊN VÀ CỦA CON NUÔI
 
 ##### Điều 35. Quốc tịch của con chưa thành niên khi cha mẹ được nhập, trở lại hoặc thôi quốc tịch Việt Nam
 
@@ -664,9 +660,7 @@ _53/VBHN-VPQH · Chương IV_
 
 4. Sự thay đổi quốc tịch của con nuôi từ đủ 15 tuổi đến chưa đủ 18 tuổi phải được sự đồng ý bằng văn bản của người đó.
 
-### Chương V. TRÁCH NHIỆM CỦA
-
-CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH
+### Chương V. TRÁCH NHIỆM CỦA CÁC CƠ QUAN NHÀ NƯỚC VỀ QUỐC TỊCH
 
 ##### Điều 38. Nhiệm vụ, quyền hạn của Chủ tịch nước về quốc tịch
 

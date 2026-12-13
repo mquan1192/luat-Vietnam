@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206102",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206102&classid=1",
+  "fetched_at": "2026-12-13T08:55:18.505134715Z",
+  "page_sha256": "7d1979f0db4b957e52f809210d9236a9744b5ecdbaa701d328877429e9e7fd7c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "34/2018/QH14",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "34-2018-qh14..pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/34-2018-qh14..pdf",
+      "path": "raw/vanban/206102/34-2018-qh14..pdf",
+      "sha256": "7d7920d72ec7e64c61a67090fa80e3861b818b7b71c17237f20d7768516cb421",
+      "bytes": 940868,
+      "content_type": "application/pdf"
+    }
+  ]
+}

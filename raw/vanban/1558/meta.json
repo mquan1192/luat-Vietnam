@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1558",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1558&classid=1",
+  "fetched_at": "2026-12-13T09:04:08.422397234Z",
+  "page_sha256": "1a1507b3121bdffa8596678de7c3a110ffc20a49f23e9957c1c66dda4cee0266",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/1992",
+    "Người ký": "Lê Đức Anh",
+    "Số, ký hiệu": "03/L/CTN",
+    "Trích yếu": "Luật Tổ chức Viện kiểm sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "1558_l3qh.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1558_l3qh.rtf",
+      "path": "raw/vanban/1558/1558_l3qh.rtf",
+      "sha256": "f3a3c956a94a057a070b622a1da32d24db5ae892d4a694abfd57851f09837feb",
+      "bytes": 64702,
+      "content_type": "text/rtf"
+    }
+  ]
+}

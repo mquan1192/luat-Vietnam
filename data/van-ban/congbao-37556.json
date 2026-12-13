@@ -206,19 +206,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN",
-      "noi_dung": [
-        "CỦA CƠ QUAN ĐIỀU TRA CỦA CÔNG AN NHÂN DÂN"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA CÔNG AN NHÂN DÂN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA CƠ QUAN AN NINH ĐIỀU TRA"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -261,11 +255,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "CỦA CƠ QUAN CẢNH SÁT ĐIỀU TRA"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CẢNH SÁT ĐIỀU TRA",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -338,19 +329,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN",
-      "noi_dung": [
-        "CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "CƠ QUAN AN NINH ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN AN NINH ĐIỀU TRA TRONG QUÂN ĐỘI NHÂN DÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -393,11 +378,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN",
-      "vi_tri": "Chương III",
-      "noi_dung": [
-        "ĐIỀU TRA HÌNH SỰ TRONG QUÂN ĐỘI NHÂN DÂN"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA HÌNH SỰ TRONG QUÂN ĐỘI NHÂN DÂN",
+      "vi_tri": "Chương III"
     },
     {
       "kind": "dieu",
@@ -455,10 +437,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA",
-      "noi_dung": [
-        "CƠ QUAN ĐIỀU TRA CỦA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO"
-      ]
+      "tieu_de": "TỔ CHỨC BỘ MÁY, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐIỀU TRA CỦA VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO"
     },
     {
       "kind": "dieu",
@@ -630,10 +609,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP",
-      "noi_dung": [
-        "TRONG HOẠT ĐỘNG ĐIỀU TRA HÌNH SỰ"
-      ]
+      "tieu_de": "QUAN HỆ PHÂN CÔNG VÀ PHỐI HỢP TRONG HOẠT ĐỘNG ĐIỀU TRA HÌNH SỰ"
     },
     {
       "kind": "dieu",
@@ -707,10 +683,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN",
-      "noi_dung": [
-        "ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA"
-      ]
+      "tieu_de": "THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN BỘ ĐIỀU TRA"
     },
     {
       "kind": "dieu",
@@ -967,11 +940,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH",
-      "noi_dung": [
-        "VÀ ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC",
-        "TRUNG ƯƠNG TRONG CÔNG TÁC ĐIỀU TRA HÌNH SỰ"
-      ]
+      "tieu_de": "TRÁCH NHIỆM CỦA CHÍNH PHỦ, CÁC BỘ, NGÀNH VÀ ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG TRONG CÔNG TÁC ĐIỀU TRA HÌNH SỰ"
     },
     {
       "kind": "dieu",

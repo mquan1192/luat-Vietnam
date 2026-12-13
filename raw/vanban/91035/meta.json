@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91035&classid=1",
+  "fetched_at": "2026-12-13T08:56:05.800815950Z",
+  "page_sha256": "6c7e23ec2ce8587041f55720bab20bfba58aff18ffb4bbc13e9be6b8e5b0ecdb",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "38/2009/QH12",
+    "Trích yếu": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT LIÊN QUAN ĐẾN ĐẦU TƯ XÂY DỰNG CƠ BẢN"
+  },
+  "files": [
+    {
+      "name": "94517_l38qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94517_l38qh.doc",
+      "path": "raw/vanban/91035/94517_l38qh.doc",
+      "sha256": "5248239f2bb414164fce832d51213eca4f87d1a964094a45dc6ee67d10d12059",
+      "bytes": 94208,
+      "content_type": "application/msword"
+    }
+  ]
+}

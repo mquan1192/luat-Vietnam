@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T05:42:01.222694199+00:00
   - Điều 8. Hợp tác quốc tế về bảo hiểm xã hội
   - Điều 9. Các hành vi bị nghiêm cấm
 - **Chương II. QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI VÀ TỔ CHỨC THỰC HIỆN BẢO HIỂM XÃ HỘI**
-- **Mục 1. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC,**
+- **Mục 1. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI**
   - Điều 10. Quyền của người tham gia và người thụ hưởng chế độ bảo hiểm xã hội
   - Điều 11. Trách nhiệm của người tham gia và người thụ hưởng chế độ bảo hiểm xã hội
   - Điều 12. Quyền của người sử dụng lao động
@@ -60,13 +60,13 @@ fetched_at: 2026-12-13T05:42:01.222694199+00:00
   - Điều 23. Chế độ đối với người lao động không đủ điều kiện hưởng lương hưu và chưa đủ tuổi hưởng trợ cấp hưu trí xã hội
   - Điều 24. Trình tự, thủ tục thực hiện chế độ đối với người lao động không đủ điều kiện hưởng lương hưu và chưa đủ tuổi hưởng trợ cấp hưu trí xã hội
 - **Chương IV. ĐĂNG KÝ THAM GIA VÀ QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN**
-- **Mục 1. ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ**
+- **Mục 1. ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN**
   - Điều 25. Sổ bảo hiểm xã hội
   - Điều 26. Giao dịch điện tử trong lĩnh vực bảo hiểm xã hội
   - Điều 27. Hồ sơ đăng ký tham gia bảo hiểm xã hội bắt buộc và bảo hiểm xã hội tự nguyện
   - Điều 28. Đăng ký tham gia bảo hiểm xã hội và cấp sổ bảo hiểm xã hội
   - Điều 29. Điều chỉnh thông tin đăng ký kê khai tham gia bảo hiểm xã hội
-- **Mục 2. QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC**
+- **Mục 2. QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN**
   - Điều 30. Xác định đối tượng tham gia bảo hiểm xã hội bắt buộc và phát triển đối tượng tham gia bảo hiểm xã hội tự nguyện
   - Điều 31. Căn cứ đóng bảo hiểm xã hội
   - Điều 32. Tỷ lệ đóng bảo hiểm xã hội
@@ -470,9 +470,7 @@ _19/VBHN-VPQH · Chương I_
 
 ### Chương II. QUYỀN, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI VÀ TỔ CHỨC THỰC HIỆN BẢO HIỂM XÃ HỘI
 
-#### Mục 1. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC,
-
-CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI
+#### Mục 1. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO HIỂM XÃ HỘI
 
 ##### Điều 10. Quyền của người tham gia và người thụ hưởng chế độ bảo hiểm xã hội
 
@@ -798,9 +796,7 @@ b) Văn bản đề nghị hưởng trợ cấp hằng tháng.
 
 ### Chương IV. ĐĂNG KÝ THAM GIA VÀ QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN
 
-#### Mục 1. ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ
-
-BẢO HIỂM XÃ HỘI TỰ NGUYỆN
+#### Mục 1. ĐĂNG KÝ THAM GIA BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN
 
 ##### Điều 25. Sổ bảo hiểm xã hội
 
@@ -864,9 +860,7 @@ _19/VBHN-VPQH · Chương IV > Mục 1_
 
 2. Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ tờ khai và giấy tờ theo quy định, cơ quan bảo hiểm xã hội có trách nhiệm điều chỉnh thông tin tham gia bảo hiểm xã hội của người tham gia; trường hợp không thực hiện điều chỉnh thì phải trả lời bằng văn bản và nêu rõ lý do.
 
-#### Mục 2. QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC
-
-VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN
+#### Mục 2. QUẢN LÝ THU, ĐÓNG BẢO HIỂM XÃ HỘI BẮT BUỘC VÀ BẢO HIỂM XÃ HỘI TỰ NGUYỆN
 
 ##### Điều 30. Xác định đối tượng tham gia bảo hiểm xã hội bắt buộc và phát triển đối tượng tham gia bảo hiểm xã hội tự nguyện
 

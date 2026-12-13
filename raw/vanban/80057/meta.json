@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80057",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80057&classid=1",
+  "fetched_at": "2026-12-13T09:00:38.639518593Z",
+  "page_sha256": "cb70339f7dc6f8e3ebbb8767ef2127532b1d1de0d06b8a195633f7037ab1f085",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "12/2003/QH11",
+    "Trích yếu": "Luật Bầu cử đại biểu Hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "82416_l12qh.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82416_l12qh.doc",
+      "path": "raw/vanban/80057/82416_l12qh.doc",
+      "sha256": "fd79d624a414a9a7cee523a9b28613a386c6afff7b5242c5fa9a0c296203fe98",
+      "bytes": 176640,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 33. Xác định thẩm quyền trong trường hợp vừa có đơn khiếu nại, vừa có đơn khởi kiện
   - Điều 34. Chuyển vụ án cho Tòa án khác, giải quyết tranh chấp về thẩm quyền
   - Điều 35. Nhập hoặc tách vụ án hành chính
-- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG**
+- **Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG**
   - Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
   - Điều 37. Nhiệm vụ, quyền hạn của Chánh án Tòa án
   - Điều 38. Nhiệm vụ, quyền hạn của Thẩm phán
@@ -87,7 +87,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 50. Những trường hợp Kiểm sát viên, Kiểm tra viên phải từ chối tiến hành tố tụng hoặc bị thay đổi
   - Điều 51. Thủ tục từ chối tiến hành tố tụng hoặc đề nghị thay đổi Kiểm sát viên, Kiểm tra viên
   - Điều 52. Quyết định việc thay đổi Kiểm sát viên, Kiểm tra viên
-- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG,**
+- **Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG**
   - Điều 53. Người tham gia tố tụng
   - Điều 54. Năng lực pháp luật tố tụng hành chính và năng lực hành vi tố tụng hành chính của đương sự
   - Điều 55. Quyền, nghĩa vụ của đương sự
@@ -149,7 +149,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 108. Thủ tục niêm yết công khai
   - Điều 109. Thủ tục thông báo trên phương tiện thông tin đại chúng
   - Điều 110. Thông báo kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng
-- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG**
+- **Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
   - Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 112. Thẩm quyền kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
   - Điều 113. Trách nhiệm giải quyết đề nghị về việc kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
@@ -295,15 +295,15 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 242. Bản án phúc thẩm
   - Điều 243. Thủ tục phúc thẩm đối với quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị
   - Điều 244. Gửi bản án, quyết định phúc thẩm
-- **Chương XIV. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
-- **Mục 1. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
+- **Chương XIV. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN**
+- **Mục 1. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM**
   - Điều 245. Phạm vi áp dụng thủ tục rút gọn
   - Điều 246. Điều kiện áp dụng thủ tục rút gọn
   - Điều 247. Quyết định đưa vụ án ra giải quyết theo thủ tục rút gọn
   - Điều 248. Khiếu nại, kiến nghị và giải quyết khiếu nại, kiến nghị về quyết định đưa vụ án ra giải quyết theo thủ tục rút gọn
   - Điều 249. Phiên tòa theo thủ tục rút gọn
   - Điều 250. Hiệu lực của bản án, quyết định theo thủ tục rút gọn
-- **Mục 2. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
+- **Mục 2. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM**
   - Điều 251. Thời hạn kháng cáo, kháng nghị đối với bản án, quyết định theo thủ tục rút gọn
   - Điều 252. Thời hạn chuẩn bị xét xử phúc thẩm
   - Điều 253. Thủ tục phúc thẩm đối với bản án, quyết định của Tòa án cấp sơ thẩm giải quyết theo thủ tục rút gọn bị kháng cáo, kháng nghị
@@ -342,7 +342,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 284. Thời hạn kháng nghị theo thủ tục tái thẩm
   - Điều 285. Thẩm quyền của Hội đồng tái thẩm
   - Điều 286. Áp dụng các quy định của thủ tục giám đốc thẩm
-- **Chương XVII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA**
+- **Chương XVII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO**
   - Điều 287. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 288. Gửi văn bản, hồ sơ vụ án, thông báo liên quan đến thủ tục xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 289. Thời hạn mở phiên họp và thông báo mở phiên họp xem xét kiến nghị, đề nghị
@@ -354,7 +354,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 295. Viện trưởng Viện kiểm sát nhân dân tối cao tham dự phiên họp xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 296. Thẩm quyền xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
   - Điều 297. Thông báo kết quả phiên họp Hội đồng Thẩm phán Tòa án nhân dân tối cao xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
-- **Chương XVIII. THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH**
+- **Chương XVIII. THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH CÓ YẾU TỐ NƯỚC NGOÀI**
   - Điều 298. Nguyên tắc áp dụng
   - Điều 299. Quyền, nghĩa vụ tố tụng của cơ quan, tổ chức, cá nhân nước ngoài, chi nhánh, văn phòng đại diện của cơ quan, tổ chức nước ngoài, tổ chức quốc tế, cơ quan đại diện của tổ chức quốc tế tại Việt Nam
   - Điều 300. Năng lực pháp luật tố tụng hành chính và năng lực hành vi tố tụng hành chính của người nước ngoài
@@ -366,7 +366,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 306. Công nhận giấy tờ, tài liệu do cơ quan có thẩm quyền nước ngoài lập, cấp hoặc xác nhận hoặc do cá nhân cư trú ở nước ngoài gửi cho Tòa án Việt Nam qua dịch vụ bưu chính
   - Điều 307. Thời hạn kháng cáo bản án, quyết định của Tòa án xét xử vụ án hành chính có yếu tố nước ngoài
   - Điều 308. Tống đạt, thông báo văn bản tố tụng và xử lý kết quả tống đạt, thông báo văn bản tố tụng của Tòa án cấp phúc thẩm cho đương sự ở nước ngoài
-- **Chương XIX. THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH**
+- **Chương XIX. THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN VỀ VỤ ÁN HÀNH CHÍNH**
   - Điều 309. Những bản án, quyết định của Tòa án về vụ án hành chính được thi hành
   - Điều 310. Giải thích bản án, quyết định của Tòa án
   - Điều 311. Thi hành bản án, quyết định của Tòa án
@@ -374,7 +374,7 @@ fetched_at: 2026-12-13T05:42:13.231644315+00:00
   - Điều 313. Quản lý nhà nước về thi hành án hành chính
   - Điều 314. Xử lý vi phạm trong thi hành án hành chính
   - Điều 315. Kiểm sát việc thi hành bản án, quyết định của Tòa án
-- **Chương XX. XỬ LÝ CÁC HÀNH VI CẢN TRỞ**
+- **Chương XX. XỬ LÝ CÁC HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÀNH CHÍNH**
   - Điều 316. Xử lý hành vi vi phạm nội quy phiên tòa
   - Điều 317. Xử lý hành vi xúc phạm uy tín của Tòa án, danh dự, nhân phẩm, sức khoẻ của những người tiến hành tố tụng hoặc những người khác thực hiện nhiệm vụ theo yêu cầu của Tòa án
   - Điều 318. Xử lý hành vi cản trở hoạt động xác minh, thu thập chứng cứ của Tòa án
@@ -871,9 +871,7 @@ b) Việc nhập hai hay nhiều vụ án hành chính thành một vụ án hà
 
 3. Khi nhập hoặc tách vụ án quy định tại khoản 1 và khoản 2 Điều này, Tòa án đã thụ lý vụ án phải ra quyết định và gửi ngay cho đương sự, Viện kiểm sát cùng cấp.
 
-### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG
-
-VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+### Chương III. CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
 
 ##### Điều 36. Cơ quan tiến hành tố tụng, người tiến hành tố tụng
 
@@ -1167,9 +1165,7 @@ Trường hợp phải thay đổi Kiểm sát viên thì Hội đồng xét x�
 
 3. Trong thời hạn 03 ngày làm việc kể từ ngày hoãn phiên tòa, Viện trưởng Viện kiểm sát phải cử người khác thay thế và thông báo bằng văn bản cho Tòa án.
 
-### Chương IV. NGƯỜI THAM GIA TỐ TỤNG,
-
-QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
+### Chương IV. NGƯỜI THAM GIA TỐ TỤNG, QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI THAM GIA TỐ TỤNG
 
 ##### Điều 53. Người tham gia tố tụng
 
@@ -2077,11 +2073,7 @@ _13/VBHN-VPQH · Chương VII_
 
 Trường hợp người thực hiện việc cấp, tống đạt hoặc thông báo văn bản tố tụng không phải là người tiến hành tố tụng, người của cơ quan ban hành văn bản tố tụng thì người thực hiện phải thông báo ngay bằng văn bản kết quả việc cấp, tống đạt hoặc thông báo văn bản tố tụng cho Tòa án hoặc cơ quan ban hành văn bản tố tụng đó.
 
-### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG
-
-HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT
-
-TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
+### Chương VIII. PHÁT HIỆN VÀ KIẾN NGHỊ SỬA ĐỔI, BỔ SUNG HOẶC BÃI BỎ VĂN BẢN QUY PHẠM PHÁP LUẬT TRONG QUÁ TRÌNH GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
 
 ##### Điều 111. Phát hiện và kiến nghị sửa đổi, bổ sung hoặc bãi bỏ văn bản quy phạm pháp luật
 
@@ -3931,13 +3923,9 @@ _13/VBHN-VPQH · Chương XIII > Mục 3_
 
 2. Bản án phúc thẩm được Tòa án cấp phúc thẩm công bố trên Cổng thông tin điện tử của Tòa án (nếu có), trừ bản án của Tòa án có chứa thông tin quy định tại khoản 2 Điều 96 của Luật này.
 
-### Chương XIV. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
+### Chương XIV. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN
 
-THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN
-
-#### Mục 1. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
-
-THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM
+#### Mục 1. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP SƠ THẨM
 
 ##### Điều 245. Phạm vi áp dụng thủ tục rút gọn
 
@@ -4041,9 +4029,7 @@ _13/VBHN-VPQH · Chương XIV > Mục 1_
 
 2. Bản án, quyết định theo thủ tục rút gọn có thể bị kháng nghị theo thủ tục giám đốc thẩm, tái thẩm theo quy định của Luật này.
 
-#### Mục 2. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
-
-THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM
+#### Mục 2. GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH THEO THỦ TỤC RÚT GỌN TẠI TÒA ÁN CẤP PHÚC THẨM
 
 ##### Điều 251. Thời hạn kháng cáo, kháng nghị đối với bản án, quyết định theo thủ tục rút gọn
 
@@ -4491,9 +4477,7 @@ _13/VBHN-VPQH · Chương XVI_
 
 Các quy định khác về thẩm quyền, thủ tục tái thẩm được thực hiện như các quy định về thủ tục giám đốc thẩm theo quy định của Luật này.
 
-### Chương XVII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA
-
-HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
+### Chương XVII. THỦ TỤC ĐẶC BIỆT XEM XÉT LẠI QUYẾT ĐỊNH CỦA HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO
 
 ##### Điều 287. Yêu cầu, kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao
 
@@ -4621,9 +4605,7 @@ _13/VBHN-VPQH · Chương XVII_
 
 Trong thời hạn 30 ngày kể từ ngày Hội đồng Thẩm phán Tòa án nhân dân tối cao ra quyết định quy định tại khoản 1 Điều 296 của Luật này thì Tòa án nhân dân tối cao gửi quyết định cho Ủy ban Thường vụ Quốc hội, Ủy ban Pháp luật và Tư pháp của Quốc hội, Viện kiểm sát nhân dân tối cao, Tòa án đã giải quyết vụ án và các đương sự.
 
-### Chương XVIII. THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH
-
-CÓ YẾU TỐ NƯỚC NGOÀI
+### Chương XVIII. THỦ TỤC GIẢI QUYẾT VỤ ÁN HÀNH CHÍNH CÓ YẾU TỐ NƯỚC NGOÀI
 
 ##### Điều 298. Nguyên tắc áp dụng
 
@@ -4789,9 +4771,7 @@ _13/VBHN-VPQH · Chương XVIII_
 
 Tòa án cấp phúc thẩm thực hiện việc tống đạt, thông báo văn bản tố tụng và xử lý kết quả tống đạt, thông báo văn bản tố tụng cho đương sự ở nước ngoài theo quy định tại các điều 303, 304 và 305 của Luật này.
 
-### Chương XIX. THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH
-
-CỦA TÒA ÁN VỀ VỤ ÁN HÀNH CHÍNH
+### Chương XIX. THỦ TỤC THI HÀNH BẢN ÁN, QUYẾT ĐỊNH CỦA TÒA ÁN VỀ VỤ ÁN HÀNH CHÍNH
 
 ##### Điều 309. Những bản án, quyết định của Tòa án về vụ án hành chính được thi hành
 
@@ -4899,9 +4879,7 @@ Viện kiểm sát kiểm sát việc tuân theo pháp luật của đương s�
 
 Viện kiểm sát có quyền kiến nghị với cơ quan, tổ chức, cá nhân có nghĩa vụ thi hành án hành chính và cơ quan, tổ chức cấp trên trực tiếp của cơ quan, tổ chức phải chấp hành bản án, quyết định của Tòa án để có biện pháp tổ chức thi hành nghiêm chỉnh bản án, quyết định của Tòa án.
 
-### Chương XX. XỬ LÝ CÁC HÀNH VI CẢN TRỞ
-
-HOẠT ĐỘNG TỐ TỤNG HÀNH CHÍNH
+### Chương XX. XỬ LÝ CÁC HÀNH VI CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG HÀNH CHÍNH
 
 ##### Điều 316. Xử lý hành vi vi phạm nội quy phiên tòa
 

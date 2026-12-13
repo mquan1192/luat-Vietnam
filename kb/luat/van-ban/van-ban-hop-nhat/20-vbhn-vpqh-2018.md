@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:02:05.309308826+00:00
 - Đăng trên: [Công báo số 277 + 278 ngày 09/03/2019](https://congbao.chinhphu.vn/cong-bao/277-278-28552.htm)
 - Bản gốc `2019_277 + 278_20-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2019_277 + 278_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/28557/2019_277---278_20-VBHN-VPQH.doc`, sha256 `1f9ef56a89e28810db70a1da39c4565df0f9b2b70ae0dc25c557716740404901`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T06:02:05.309308826+00:00
   - Điều 27. Khu vực có khoáng sản phân tán, nhỏ lẻ
   - Điều 28. Khu vực cấm hoạt động khoáng sản, khu vực tạm thời cấm hoạt động khoáng sản
   - Điều 29. Khu vực dự trữ khoáng sản quốc gia
-- **Chương VI. BẢO VỆ MÔI TRƯỜNG, SỬ DỤNG ĐẤT, NƯỚC, HẠ TẦNG**
+- **Chương VI. BẢO VỆ MÔI TRƯỜNG, SỬ DỤNG ĐẤT, NƯỚC, HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN**
   - Điều 30. Bảo vệ môi trường trong hoạt động khoáng sản
   - Điều 31. Sử dụng đất, hạ tầng kỹ thuật trong hoạt động khoáng sản
   - Điều 32. Sử dụng nước trong hoạt động khoáng sản
@@ -90,7 +90,7 @@ fetched_at: 2026-12-13T06:02:05.309308826+00:00
   - Điều 48. Thủ tục cấp, gia hạn, trả lại Giấy phép thăm dò khoáng sản, trả lại một phần diện tích khu vực thăm dò khoáng sản
   - Điều 49. Phê duyệt trữ lượng khoáng sản
   - Điều 50. Thủ tục thẩm định, phê duyệt trữ lượng khoáng sản
-- **Chương VIII. KHAI THÁC KHOÁNG SẢN VÀ KHAI THÁC**
+- **Chương VIII. KHAI THÁC KHOÁNG SẢN VÀ KHAI THÁC TẬN THU KHOÁNG SẢN**
 - **Mục 1. KHAI THÁC KHOÁNG SẢN**
   - Điều 51. Tổ chức, cá nhân khai thác khoáng sản
   - Điều 52. Khu vực khai thác khoáng sản
@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T06:02:05.309308826+00:00
   - Điều 73. Đóng cửa mỏ khoáng sản
   - Điều 74. Lập và tổ chức thực hiện đề án đóng cửa mỏ khoáng sản
   - Điều 75. Phê duyệt, nghiệm thu kết quả thực hiện đề án đóng cửa mỏ khoáng sản và quyết định đóng cửa mỏ khoáng sản
-- **Chương IX. TÀI CHÍNH VỀ KHOÁNG SẢN VÀ ĐẤU GIÁ QUYỀN**
+- **Chương IX. TÀI CHÍNH VỀ KHOÁNG SẢN VÀ ĐẤU GIÁ QUYỀN KHAI THÁC KHOÁNG SẢN**
 - **Mục 1. TÀI CHÍNH VỀ KHOÁNG SẢN**
   - Điều 76. Nguồn thu ngân sách nhà nước từ hoạt động khoáng sản
   - Điều 77. Tiền cấp quyền khai thác khoáng sản
@@ -570,9 +570,7 @@ b) Khu vực có khoáng sản nhưng chưa đủ điều kiện để khai thá
 
 2. Bộ Tài nguyên và Môi trường chủ trì, phối hợp với bộ, cơ quan ngang bộ có liên quan khoanh định, trình Thủ tướng Chính phủ quyết định khu vực dự trữ khoáng sản quốc gia.
 
-### Chương VI. BẢO VỆ MÔI TRƯỜNG, SỬ DỤNG ĐẤT, NƯỚC, HẠ TẦNG
-
-KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN
+### Chương VI. BẢO VỆ MÔI TRƯỜNG, SỬ DỤNG ĐẤT, NƯỚC, HẠ TẦNG KỸ THUẬT TRONG HOẠT ĐỘNG KHOÁNG SẢN
 
 ##### Điều 30. Bảo vệ môi trường trong hoạt động khoáng sản
 
@@ -924,9 +922,7 @@ d) Báo cáo kết quả thăm dò khoáng sản kèm theo các phụ lục, b�
 
 3. Chính phủ quy định thủ tục thẩm định, phê duyệt trữ lượng khoáng sản.
 
-### Chương VIII. KHAI THÁC KHOÁNG SẢN VÀ KHAI THÁC
-
-TẬN THU KHOÁNG SẢN
+### Chương VIII. KHAI THÁC KHOÁNG SẢN VÀ KHAI THÁC TẬN THU KHOÁNG SẢN
 
 #### Mục 1. KHAI THÁC KHOÁNG SẢN
 
@@ -1366,9 +1362,7 @@ _20/VBHN-VPQH · Chương VIII > Mục 3_
 
 2. Bộ Tài nguyên và Môi trường quy định nội dung, thủ tục phê duyệt, nghiệm thu kết quả thực hiện đề án đóng cửa mỏ khoáng sản và quyết định đóng cửa mỏ khoáng sản.
 
-### Chương IX. TÀI CHÍNH VỀ KHOÁNG SẢN VÀ ĐẤU GIÁ QUYỀN
-
-KHAI THÁC KHOÁNG SẢN
+### Chương IX. TÀI CHÍNH VỀ KHOÁNG SẢN VÀ ĐẤU GIÁ QUYỀN KHAI THÁC KHOÁNG SẢN
 
 #### Mục 1. TÀI CHÍNH VỀ KHOÁNG SẢN
 

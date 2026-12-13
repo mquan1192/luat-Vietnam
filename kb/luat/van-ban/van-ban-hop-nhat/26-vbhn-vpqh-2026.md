@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 20. Các trường hợp bị cấm hành nghề khám bệnh, chữa bệnh
   - Điều 21. Sử dụng ngôn ngữ trong khám bệnh, chữa bệnh
   - Điều 22. Cập nhật kiến thức y khoa liên tục
-- **Mục 2. TỔ CHỨC KIỂM TRA ĐÁNH GIÁ**
+- **Mục 2. TỔ CHỨC KIỂM TRA ĐÁNH GIÁ NĂNG LỰC HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 23. Thực hành khám bệnh, chữa bệnh
   - Điều 24. Kiểm tra đánh giá năng lực hành nghề khám bệnh, chữa bệnh
   - Điều 25. Hội đồng Y khoa Quốc gia
@@ -99,10 +99,10 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 54. Điều chỉnh giấy phép hoạt động
   - Điều 55. Đình chỉ hoạt động đối với cơ sở khám bệnh, chữa bệnh
   - Điều 56. Thu hồi giấy phép hoạt động cơ sở khám bệnh, chữa bệnh
-- **Mục 2. ĐÁNH GIÁ CHẤT LƯỢNG**
+- **Mục 2. ĐÁNH GIÁ CHẤT LƯỢNG CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 57. Tiêu chuẩn chất lượng đối với cơ sở khám bệnh, chữa bệnh
   - Điều 58. Đánh giá và chứng nhận chất lượng đối với cơ sở khám bệnh, chữa bệnh
-- **Mục 3. QUYỀN VÀ TRÁCH NHIỆM**
+- **Mục 3. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 59. Quyền của cơ sở khám bệnh, chữa bệnh
   - Điều 60. Trách nhiệm của cơ sở khám bệnh, chữa bệnh
 - **Chương V. CHUYÊN MÔN KỸ THUẬT**
@@ -130,7 +130,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 82. Bắt buộc chữa bệnh
   - Điều 83. Khám sức khỏe
   - Điều 84. Giám định y khoa
-- **Chương VI. KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN**
+- **Chương VI. KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN VÀ KẾT HỢP Y HỌC CỔ TRUYỀN VỚI Y HỌC HIỆN ĐẠI**
   - Điều 85. Phát triển khám bệnh, chữa bệnh bằng y học cổ truyền
   - Điều 86. Phát triển nguồn lực phục vụ khám bệnh, chữa bệnh bằng y học cổ truyền
   - Điều 87. Kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh
@@ -138,14 +138,14 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
 - **Mục 1. KHÁM BỆNH, CHỮA BỆNH NHÂN ĐẠO, KHÁM BỆNH, CHỮA BỆNH KHÔNG VÌ MỤC ĐÍCH LỢI NHUẬN**
   - Điều 88. Hoạt động khám bệnh, chữa bệnh nhân đạo và khám bệnh, chữa bệnh không vì mục đích lợi nhuận
   - Điều 89. Ưu đãi đối với cơ sở khám bệnh, chữa bệnh nhân đạo, cơ sở khám bệnh, chữa bệnh không vì mục đích lợi nhuận
-- **Mục 2. CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN**
+- **Mục 2. CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH**
   - Điều 90. Chuyển giao kỹ thuật chuyên môn về khám bệnh, chữa bệnh
   - Điều 91. Ưu đãi đối với hoạt động chuyển giao kỹ thuật chuyên môn về khám bệnh, chữa bệnh
-- **Chương VIII. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI**
-- **Mục 1. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI**
+- **Chương VIII. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH VÀ THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH**
+- **Mục 1. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 92. Kỹ thuật mới, phương pháp mới trong khám bệnh, chữa bệnh
   - Điều 93. Điều kiện áp dụng kỹ thuật mới, phương pháp mới trong khám bệnh, chữa bệnh
-- **Mục 2. THỬ NGHIỆM LÂM SÀNG**
+- **Mục 2. THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH**
   - Điều 94. Các trường hợp thử nghiệm lâm sàng trong khám bệnh, chữa bệnh
   - Điều 95. Điều kiện của người tham gia thử nghiệm lâm sàng trong khám bệnh, chữa bệnh
   - Điều 96. Quyền và nghĩa vụ của người tham gia thử nghiệm lâm sàng
@@ -172,7 +172,7 @@ fetched_at: 2026-12-13T05:41:45.221237215+00:00
   - Điều 112. Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh
   - Điều 113. Thiết bị y tế
   - Điều 114. Bảo đảm an ninh, trật tự tại cơ sở khám bệnh, chữa bệnh
-- **Chương XI. HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC**
+- **Chương XI. HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH TRONG TRƯỜNG HỢP XẢY RA THIÊN TAI, THẢM HỌA, DỊCH BỆNH TRUYỀN NHIỄM THUỘC NHÓM A HOẶC TÌNH TRẠNG KHẨN CẤP**
   - Điều 115. Huy động, điều động người tham gia hoạt động khám bệnh, chữa bệnh trong trường hợp xảy ra thiên tai, thảm họa, dịch bệnh truyền nhiễm thuộc nhóm A hoặc tình trạng khẩn cấp
   - Điều 116. Huy động, điều động cơ sở khám bệnh, chữa bệnh tham gia hoạt động khám bệnh, chữa bệnh trong trường hợp xảy ra thiên tai, thảm họa, dịch bệnh truyền nhiễm thuộc nhóm A hoặc tình trạng khẩn cấp
   - Điều 117. Cơ chế tài chính đối với hoạt động khám bệnh, chữa bệnh trong trường hợp xảy ra thiên tai, thảm họa, dịch bệnh truyền nhiễm thuộc nhóm A hoặc tình trạng khẩn cấp
@@ -674,9 +674,7 @@ d) Tự cập nhật kiến thức y khoa và các hình thức khác.
 
 4. Bộ trưởng Bộ Y tế quy định chi tiết Điều này.
 
-#### Mục 2. TỔ CHỨC KIỂM TRA ĐÁNH GIÁ
-
-NĂNG LỰC HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. TỔ CHỨC KIỂM TRA ĐÁNH GIÁ NĂNG LỰC HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 23. Thực hành khám bệnh, chữa bệnh
 
@@ -1454,9 +1452,7 @@ k) Cơ sở khám bệnh, chữa bệnh tự đề nghị thu hồi giấy phép
 
 2. Chính phủ quy định chi tiết Điều này. Trường hợp cần thiết phải bổ sung các trường hợp thu hồi giấy phép hoạt động, Chính phủ báo cáo Ủy ban Thường vụ Quốc hội trước khi ban hành.
 
-#### Mục 2. ĐÁNH GIÁ CHẤT LƯỢNG
-
-CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. ĐÁNH GIÁ CHẤT LƯỢNG CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 57. Tiêu chuẩn chất lượng đối với cơ sở khám bệnh, chữa bệnh
 
@@ -1516,9 +1512,7 @@ d) Cơ quan, tổ chức đánh giá, chứng nhận chất lượng chịu trá
 
 7. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 3. QUYỀN VÀ TRÁCH NHIỆM
-
-CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 3. QUYỀN VÀ TRÁCH NHIỆM CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 59. Quyền của cơ sở khám bệnh, chữa bệnh
 
@@ -2056,9 +2050,7 @@ _26/VBHN-VPQH · Chương V_
 
 2. Kết luận giám định phải theo đúng nội dung mà cơ quan, tổ chức, cá nhân trưng cầu hoặc yêu cầu giám định. Cơ quan, người kết luận giám định phải chịu trách nhiệm trước pháp luật về kết luận đó.
 
-### Chương VI. KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN
-
-VÀ KẾT HỢP Y HỌC CỔ TRUYỀN VỚI Y HỌC HIỆN ĐẠI
+### Chương VI. KHÁM BỆNH, CHỮA BỆNH BẰNG Y HỌC CỔ TRUYỀN VÀ KẾT HỢP Y HỌC CỔ TRUYỀN VỚI Y HỌC HIỆN ĐẠI
 
 ##### Điều 85. Phát triển khám bệnh, chữa bệnh bằng y học cổ truyền
 
@@ -2148,9 +2140,7 @@ _26/VBHN-VPQH · Chương VII > Mục 1_
 
 2. Cơ sở khám bệnh, chữa bệnh nhân đạo, cơ sở khám bệnh, chữa bệnh không vì mục đích lợi nhuận thực hiện chế độ tài chính, kế toán, kiểm toán, thuế, định giá tài sản và công khai tài chính theo quy định của pháp luật, trong đó phần thu nhập không chia của cơ sở khám bệnh, chữa bệnh không vì mục đích lợi nhuận không phải nộp thuế.
 
-#### Mục 2. CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN
-
-VỀ KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. CHUYỂN GIAO KỸ THUẬT CHUYÊN MÔN VỀ KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 90. Chuyển giao kỹ thuật chuyên môn về khám bệnh, chữa bệnh
 
@@ -2168,15 +2158,9 @@ _26/VBHN-VPQH · Chương VII > Mục 2_
 
 Hoạt động chuyển giao kỹ thuật chuyên môn về khám bệnh, chữa bệnh được hưởng chế độ ưu đãi theo quy định của pháp luật về chuyển giao công nghệ, sở hữu trí tuệ, khoa học và công nghệ.
 
-### Chương VIII. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI
+### Chương VIII. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH VÀ THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH
 
-TRONG KHÁM BỆNH, CHỮA BỆNH VÀ THỬ NGHIỆM LÂM SÀNG
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
-
-#### Mục 1. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
+#### Mục 1. ÁP DỤNG KỸ THUẬT MỚI, PHƯƠNG PHÁP MỚI TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 92. Kỹ thuật mới, phương pháp mới trong khám bệnh, chữa bệnh
 
@@ -2212,9 +2196,7 @@ d) Trường hợp kết quả nghiệm thu đạt yêu cầu, Bộ Y tế có t
 
 3. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. THỬ NGHIỆM LÂM SÀNG
-
-TRONG KHÁM BỆNH, CHỮA BỆNH
+#### Mục 2. THỬ NGHIỆM LÂM SÀNG TRONG KHÁM BỆNH, CHỮA BỆNH
 
 ##### Điều 94. Các trường hợp thử nghiệm lâm sàng trong khám bệnh, chữa bệnh
 
@@ -2672,13 +2654,7 @@ b) Giới hạn việc ra vào khu vực bị mất an ninh, trật tự hoặc 
 
 4. Người có hành vi xâm phạm thân thể, sức khỏe, tính mạng hoặc xúc phạm danh dự, nhân phẩm của người hành nghề và người khác làm việc tại cơ sở khám bệnh, chữa bệnh thì tùy theo tính chất, mức độ vi phạm mà bị xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-### Chương XI. HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC
-
-KHÁM BỆNH, CHỮA BỆNH TRONG TRƯỜNG HỢP XẢY RA
-
-THIÊN TAI, THẢM HỌA, DỊCH BỆNH TRUYỀN NHIỄM
-
-THUỘC NHÓM A HOẶC TÌNH TRẠNG KHẨN CẤP
+### Chương XI. HUY ĐỘNG, ĐIỀU ĐỘNG NGUỒN LỰC PHỤC VỤ CÔNG TÁC KHÁM BỆNH, CHỮA BỆNH TRONG TRƯỜNG HỢP XẢY RA THIÊN TAI, THẢM HỌA, DỊCH BỆNH TRUYỀN NHIỄM THUỘC NHÓM A HOẶC TÌNH TRẠNG KHẨN CẤP
 
 ##### Điều 115. Huy động, điều động người tham gia hoạt động khám bệnh, chữa bệnh trong trường hợp xảy ra thiên tai, thảm họa, dịch bệnh truyền nhiễm thuộc nhóm A hoặc tình trạng khẩn cấp
 

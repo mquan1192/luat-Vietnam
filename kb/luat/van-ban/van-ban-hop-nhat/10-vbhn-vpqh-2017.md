@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T06:04:11.107970759+00:00
 - Đăng trên: [Công báo số 351 + 352 ngày 07/02/2018](https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm)
 - Bản gốc `2018_351 + 352_10-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2018_351 + 352_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/25810/2018_351---352_10-VBHN-VPQH.doc`, sha256 `6b57d3a1a2457c305bcb12c0c0ad4824c106e4d82dbccd02ff59b11176f10539`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T06:04:11.107970759+00:00
   - Điều 21. Thu thập, xử lý và sử dụng thông tin cá nhân trên môi trường mạng
   - Điều 22. Lưu trữ, cung cấp thông tin cá nhân trên môi trường mạng
   - Điều 23. Thiết lập trang thông tin điện tử
-- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG**
+- **Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC**
   - Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 25. Điều kiện để triển khai ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
   - Điều 26. Nội dung ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
@@ -97,8 +97,8 @@ fetched_at: 2026-12-13T06:04:11.107970759+00:00
 - **Mục 4. PHÁT TRIỂN DỊCH VỤ CÔNG NGHỆ THÔNG TIN**
   - Điều 52. Loại hình dịch vụ công nghệ thông tin
   - Điều 53. Chính sách phát triển dịch vụ công nghệ thông tin
-- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG**
-- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG**
+- **Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
+- **Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
   - Điều 54. Nguyên tắc phát triển cơ sở hạ tầng thông tin
   - Điều 55. Bảo đảm cơ sở hạ tầng thông tin phục vụ việc ứng dụng và phát triển công nghệ thông tin
   - Điều 56. Cơ sở hạ tầng thông tin phục vụ cơ quan nhà nước
@@ -546,9 +546,7 @@ d) Số điện thoại, số fax, địa chỉ thư điện tử;
 
 5. Trang thông tin điện tử được sử dụng cho hoạt động kinh tế - xã hội, đối ngoại, quốc phòng, an ninh phải thực hiện quy định của Luật này và các quy định khác của pháp luật có liên quan.
 
-#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG
-
-CỦA CƠ QUAN NHÀ NƯỚC
+#### Mục 2. ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG HOẠT ĐỘNG CỦA CƠ QUAN NHÀ NƯỚC
 
 ##### Điều 24. Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước
 
@@ -966,13 +964,9 @@ _10/VBHN-VPQH · Chương III > Mục 4_
 
 2. Chính phủ quy định cụ thể chế độ ưu đãi và các điều kiện khác cho một số loại hình dịch vụ công nghệ thông tin.
 
-### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG
+### Chương IV. BIỆN PHÁP BẢO ĐẢM ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
-
-#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG
-
-VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
+#### Mục 1. CƠ SỞ HẠ TẦNG THÔNG TIN PHỤC VỤ ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
 ##### Điều 54. Nguyên tắc phát triển cơ sở hạ tầng thông tin
 

@@ -27,7 +27,7 @@ fetched_at: 2026-12-13T05:45:10.759971902+00:00
 - Đăng trên: [Công báo số 1291 + 1292 ngày 11/09/2025](https://congbao.chinhphu.vn/cong-bao/1291-1292-46046.htm)
 - Bản gốc `2025_1291 + 1292_117-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
 - Bản gốc `2025_1291 + 1292_117-VBHN-VPQH.doc`: lưu tại `raw/congbao/46048/2025_1291---1292_117-VBHN-VPQH.doc`, sha256 `be158becb638c66dd646536b55ca2c0de2a8702b4b4d5049e6c6758ecd1c844b`
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 > Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
 
@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T05:45:10.759971902+00:00
   - Điều 9. Trách nhiệm của cơ quan báo chí
   - Điều 10. Trách nhiệm của Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và tổ chức khác
   - Điều 11. Cơ quan chuyên trách phòng, chống tội phạm về ma túy
-- **Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP**
+- **Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP LIÊN QUAN ĐẾN MA TÚY**
   - Điều 12. Các hoạt động hợp pháp liên quan đến ma túy
   - Điều 13. Kiểm soát hoạt động nghiên cứu, giám định, sản xuất chất ma túy, tiền chất
   - Điều 14. Kiểm soát hoạt động vận chuyển chất ma túy, tiền chất
@@ -289,9 +289,7 @@ b) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc B�
 
 5. Chính phủ quy định việc phối hợp của các cơ quan chuyên trách phòng, chống tội phạm về ma túy.
 
-### Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP
-
-LIÊN QUAN ĐẾN MA TÚY
+### Chương III. KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP LIÊN QUAN ĐẾN MA TÚY
 
 ##### Điều 12. Các hoạt động hợp pháp liên quan đến ma túy
 

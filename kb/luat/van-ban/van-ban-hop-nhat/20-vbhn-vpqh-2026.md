@@ -44,11 +44,11 @@ fetched_at: 2026-12-13T05:41:58.222281071+00:00
   - Điều 11. Tài chính cho phát triển công nghiệp công nghệ số
   - Điều 12. Các hành vi bị nghiêm cấm
 - **Chương II. PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ SỐ**
-- **Mục 1. HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ**
+- **Mục 1. HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ VÀ SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ**
   - Điều 13. Hoạt động công nghiệp công nghệ số
   - Điều 14. Sản phẩm, dịch vụ công nghệ số trọng điểm
   - Điều 15. Sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao
-- **Mục 2. NGHIÊN CỨU VÀ PHÁT TRIỂN**
+- **Mục 2. NGHIÊN CỨU VÀ PHÁT TRIỂN SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ**
   - Điều 16. Thúc đẩy nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số
   - Điều 17. Phát triển cơ sở nghiên cứu và phát triển công nghệ số
 - **Mục 3. NHÂN LỰC CÔNG NGHIỆP CÔNG NGHỆ SỐ**
@@ -61,10 +61,10 @@ fetched_at: 2026-12-13T05:41:58.222281071+00:00
   - Điều 23. Công nhận khu chức năng là khu công nghệ số tập trung
   - Điều 24. Ưu đãi đối với khu công nghệ số tập trung
   - Điều 25. Quản lý, vận hành, sử dụng và khai thác tài sản kết cấu hạ tầng khu công nghệ số tập trung
-- **Mục 5. DỮ LIỆU SỐ TRONG HOẠT ĐỘNG**
+- **Mục 5. DỮ LIỆU SỐ TRONG HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ**
   - Điều 26. Quản lý, thúc đẩy phát triển dữ liệu số trong hoạt động công nghiệp công nghệ số
   - Điều 27. Bảo đảm chất lượng dữ liệu số trong công nghiệp công nghệ số
-- **Mục 6. HỖ TRỢ, ƯU ĐÃI ĐẦU TƯ**
+- **Mục 6. HỖ TRỢ, ƯU ĐÃI ĐẦU TƯ CHO HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ**
   - Điều 28. Hỗ trợ, ưu đãi đầu tư đối với sản xuất sản phẩm, cung cấp dịch vụ công nghệ số
   - Điều 29. Hỗ trợ, ưu đãi dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số
 - **Mục 7. PHÁT TRIỂN THỊ TRƯỜNG CHO CÔNG NGHIỆP CÔNG NGHỆ SỐ**
@@ -280,9 +280,7 @@ _20/VBHN-VPQH · Chương I_
 
 ### Chương II. PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ SỐ
 
-#### Mục 1. HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ
-
-VÀ SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ
+#### Mục 1. HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ VÀ SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ
 
 ##### Điều 13. Hoạt động công nghiệp công nghệ số
 
@@ -322,9 +320,7 @@ _20/VBHN-VPQH · Chương II > Mục 1_
 
 Danh mục sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao; thẩm quyền, trình tự, thủ tục xem xét chấp thuận chuyển giao đối với sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao được thực hiện theo quy định của pháp luật về chuyển giao công nghệ và pháp luật khác có liên quan.
 
-#### Mục 2. NGHIÊN CỨU VÀ PHÁT TRIỂN
-
-SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ
+#### Mục 2. NGHIÊN CỨU VÀ PHÁT TRIỂN SẢN PHẨM, DỊCH VỤ CÔNG NGHỆ SỐ
 
 ##### Điều 16. Thúc đẩy nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số
 
@@ -556,9 +552,7 @@ d) Hệ thống hạ tầng kỹ thuật gồm đường giao thông, điện, n
 
 4. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 5. DỮ LIỆU SỐ TRONG HOẠT ĐỘNG
-
-CÔNG NGHIỆP CÔNG NGHỆ SỐ
+#### Mục 5. DỮ LIỆU SỐ TRONG HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ
 
 ##### Điều 26. Quản lý, thúc đẩy phát triển dữ liệu số trong hoạt động công nghiệp công nghệ số
 
@@ -578,9 +572,7 @@ _20/VBHN-VPQH · Chương II > Mục 5_
 
 3. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn việc áp dụng tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về bảo đảm chất lượng dữ liệu số trong công nghiệp công nghệ số theo quy định của pháp luật về dữ liệu.
 
-#### Mục 6. HỖ TRỢ, ƯU ĐÃI ĐẦU TƯ
-
-CHO HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ
+#### Mục 6. HỖ TRỢ, ƯU ĐÃI ĐẦU TƯ CHO HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ
 
 ##### Điều 28. Hỗ trợ, ưu đãi đầu tư đối với sản xuất sản phẩm, cung cấp dịch vụ công nghệ số
 

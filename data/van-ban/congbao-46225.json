@@ -591,10 +591,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG,",
-      "noi_dung": [
-        "CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
-      ]
+      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI"
     },
     {
       "kind": "muc",
@@ -841,11 +838,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN"
-      ]
+      "tieu_de": "QUY ĐỊNH CHUNG ĐỐI VỚI TỔ CHỨC TÍN DỤNG LÀ CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
@@ -1251,11 +1245,8 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY",
-      "vi_tri": "Chương IV",
-      "noi_dung": [
-        "TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN"
-      ]
+      "tieu_de": "TỔ CHỨC TÍN DỤNG LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN",
+      "vi_tri": "Chương IV"
     },
     {
       "kind": "dieu",
