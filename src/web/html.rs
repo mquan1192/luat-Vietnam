@@ -296,30 +296,243 @@ pub fn home(app: &App) -> String {
 pub struct ListParams<'a> {
     pub loai: &'a str,
     pub nam: &'a str,
+    /// Lọc nhanh theo tên hoặc số hiệu (không phân biệt hoa thường, dấu).
+    pub q: &'a str,
+    /// Thứ tự: "" = mới ban hành trước, "cu" = cũ trước, "ten" = theo tên.
+    pub sx: &'a str,
+    /// Kiểu hiển thị: "" = thẻ, "bang" = bảng.
+    pub kieu: &'a str,
+    /// Số văn bản mỗi trang (20, 50 hoặc 100).
+    pub per: usize,
     pub page: usize,
 }
 
+/// Bỏ dấu và hạ chữ thường để so khớp "dat dai" với "Đất đai".
+pub fn fold(s: &str) -> String {
+    use unicode_normalization::UnicodeNormalization;
+    s.nfd()
+        .filter(|c| !unicode_normalization::char::is_combining_mark(*c))
+        .flat_map(char::to_lowercase)
+        .map(|c| if c == 'đ' { 'd' } else { c })
+        .collect()
+}
+
+pub const PER_DEFAULT: usize = 50;
+
+impl ListParams<'_> {
+    /// Các tham số khác mặc định, để dựng liên kết và ô ẩn của biểu mẫu.
+    fn pairs(&self) -> Vec<(&'static str, String)> {
+        let mut v = Vec::new();
+        for (k, val) in [
+            ("q", self.q),
+            ("loai", self.loai),
+            ("nam", self.nam),
+            ("sx", self.sx),
+            ("kieu", self.kieu),
+        ] {
+            if !val.is_empty() {
+                v.push((k, val.to_string()));
+            }
+        }
+        if self.per != PER_DEFAULT {
+            v.push(("moi", self.per.to_string()));
+        }
+        v
+    }
+}
+
+/// Liên kết tới danh mục với một tham số được đổi (giá trị rỗng = bỏ tham số đó).
+fn dm_url(app: &App, pairs: &[(&'static str, String)], set: &[(&'static str, &str)]) -> String {
+    let mut out: Vec<(&str, &str)> = pairs
+        .iter()
+        .filter(|(k, _)| !set.iter().any(|(sk, _)| sk == k))
+        .map(|(k, v)| (*k, v.as_str()))
+        .collect();
+    out.extend(set.iter().filter(|(_, v)| !v.is_empty()).copied());
+    let query: Vec<String> = out.iter().map(|(k, v)| format!("{k}={}", qs(v))).collect();
+    if query.is_empty() {
+        format!("{}/danh-muc", app.base)
+    } else {
+        format!("{}/danh-muc?{}", app.base, query.join("&amp;"))
+    }
+}
+
+fn hidden(pairs: &[(&'static str, String)], skip: &[&str]) -> String {
+    let mut s = String::new();
+    for (k, v) in pairs.iter().filter(|(k, _)| !skip.contains(k)) {
+        let _ = write!(s, r#"<input type="hidden" name="{k}" value="{}">"#, esc(v));
+    }
+    s
+}
+
+fn table_row(app: &App, it: &CatItem) -> String {
+    let d = |x: &Option<chrono::NaiveDate>| {
+        x.as_ref()
+            .map(vn_date)
+            .unwrap_or_else(|| "không nêu".into())
+    };
+    let ty = if it.trich_yeu.is_empty() {
+        &it.so_ky_hieu
+    } else {
+        &it.trich_yeu
+    };
+    format!(
+        r#"<tr><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}">{ty}</a></td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
+        so = esc(&it.so_ky_hieu),
+        b = app.base,
+        id = esc(&it.id),
+        ty = esc(ty),
+        loai = esc(&it.loai),
+        bh = d(&it.ngay_ban_hanh),
+        n = if it.so_dieu == 0 {
+            "–".to_string()
+        } else {
+            it.so_dieu.to_string()
+        },
+        ng = esc(&nguon_label(it)),
+    )
+}
+
 pub fn danh_muc(app: &App, p: &ListParams) -> String {
-    const PER: usize = 50;
-    let items: Vec<&CatItem> = app
+    let per = p.per;
+    let needle = fold(p.q.trim());
+    let hit_q = |c: &CatItem| {
+        needle.is_empty()
+            || fold(&c.so_ky_hieu).contains(&needle)
+            || fold(&c.trich_yeu).contains(&needle)
+    };
+    // Lọc theo ô tìm và năm trước, để đếm được số văn bản của từng loại trong phạm vi đang xem.
+    let base: Vec<&CatItem> = app
         .catalog
         .iter()
-        .filter(|c| p.loai.is_empty() || c.loai == p.loai)
         .filter(|c| p.nam.is_empty() || c.nam() == p.nam)
+        .filter(|c| hit_q(c))
         .collect();
+    let mut items: Vec<&CatItem> = base
+        .iter()
+        .copied()
+        .filter(|c| p.loai.is_empty() || c.loai == p.loai)
+        .collect();
+    match p.sx {
+        "cu" => items.reverse(),
+        "ten" => items.sort_by_cached_key(|c| fold(&c.trich_yeu)),
+        _ => {}
+    }
+    let total = items.len();
+    let pages = total.div_ceil(per).max(1);
+    let page = p.page.min(pages - 1);
+    let pairs = p.pairs();
+    let filtered = !(p.loai.is_empty() && p.nam.is_empty() && needle.is_empty());
+
     let mut s = String::new();
     let title = if p.loai.is_empty() {
         "Danh mục văn bản".to_string()
     } else {
         p.loai.to_string()
     };
+    let _ = write!(s, "<h1>{}</h1>", esc(&title));
+    // Con số lớn: đang có bao nhiêu văn bản, trong tổng số bao nhiêu.
     let _ = write!(
         s,
-        "<h1>{}</h1><p class=\"lede num\">{} văn bản, mới ban hành trước.</p>",
-        esc(&title),
-        fmt_num(items.len())
+        r#"<p class="tally num"><b>{}</b><span>văn bản{}</span>"#,
+        fmt_num(total),
+        if filtered {
+            format!(
+                " khớp bộ lọc, trên {} văn bản trong kho",
+                fmt_num(app.catalog.len())
+            )
+        } else {
+            " trong kho".to_string()
+        }
     );
-    s.push_str(&filter_form(app, "danh-muc", "", p.loai, p.nam));
+    if let Some(t) = app.as_of.as_ref() {
+        let _ = write!(
+            s,
+            r#"<span class="asd">Tổng hợp đến {}</span>"#,
+            vn_datetime(t).split(' ').next().unwrap_or("")
+        );
+    }
+    s.push_str("</p>");
+
+    // Ô tìm trong danh mục + năm + thứ tự.
+    let _ = write!(
+        s,
+        r#"<form class="filters dm" action="{}/danh-muc" method="get">{}<label class="fq"><span class="vh">Tìm theo tên hoặc số hiệu</span>{ICON_TIM}<input type="search" name="q" value="{}" placeholder="Tìm theo tên hoặc số hiệu, vd. đất đai, 45/2013"></label>"#,
+        app.base,
+        hidden(&pairs, &["q", "nam", "sx"]),
+        esc(p.q)
+    );
+    s.push_str(r#"<select name="nam" aria-label="Năm ban hành"><option value="">Mọi năm</option>"#);
+    for y in &app.years {
+        let sel = if y == p.nam { " selected" } else { "" };
+        let _ = write!(s, r#"<option{sel}>{y}</option>"#);
+    }
+    s.push_str(r#"</select><select name="sx" aria-label="Thứ tự">"#);
+    for (v, l) in [
+        ("", "Mới ban hành trước"),
+        ("cu", "Cũ trước"),
+        ("ten", "Theo tên A–Z"),
+    ] {
+        let sel = if v == p.sx { " selected" } else { "" };
+        let _ = write!(s, r#"<option value="{v}"{sel}>{l}</option>"#);
+    }
+    s.push_str("</select><button>Lọc</button></form>");
+
+    // Loại văn bản: mỗi loại kèm số văn bản trong phạm vi đang lọc.
+    s.push_str(r#"<nav class="chips facet" aria-label="Loại văn bản">"#);
+    let cur = |on: bool| if on { r#" aria-current="true""# } else { "" };
+    let _ = write!(
+        s,
+        r#"<a class="chip" href="{}"{}>Tất cả<small>{}</small></a>"#,
+        dm_url(app, &pairs, &[("loai", "")]),
+        cur(p.loai.is_empty()),
+        fmt_num(base.len())
+    );
+    for (l, _) in &app.loai_counts {
+        let n = base.iter().filter(|c| &c.loai == l).count();
+        if n == 0 && l != p.loai {
+            continue;
+        }
+        let _ = write!(
+            s,
+            r#"<a class="chip" href="{}"{}>{}<small>{}</small></a>"#,
+            dm_url(app, &pairs, &[("loai", l)]),
+            cur(l == p.loai),
+            esc(l),
+            fmt_num(n)
+        );
+    }
+    s.push_str("</nav>");
+
+    // Bộ lọc đang bật: bấm để gỡ từng cái.
+    if filtered {
+        s.push_str(r#"<p class="active"><span>Đang lọc</span>"#);
+        for (k, label) in [
+            ("q", format!("“{}”", p.q.trim())),
+            ("loai", p.loai.to_string()),
+            ("nam", format!("Năm {}", p.nam)),
+        ] {
+            let on = match k {
+                "q" => !needle.is_empty(),
+                "loai" => !p.loai.is_empty(),
+                _ => !p.nam.is_empty(),
+            };
+            if on {
+                let _ = write!(
+                    s,
+                    r#"<a href="{}" title="Bỏ điều kiện này">{}<i aria-hidden="true">×</i></a>"#,
+                    dm_url(app, &pairs, &[(k, "")]),
+                    esc(&label)
+                );
+            }
+        }
+        let _ = write!(
+            s,
+            r#"<a class="clr" href="{}">Xóa hết bộ lọc</a></p>"#,
+            dm_url(app, &pairs, &[("q", ""), ("loai", ""), ("nam", "")])
+        );
+    }
+
     if items.is_empty() {
         s.push_str(
             concat!(
@@ -328,17 +541,54 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                     "lech",
                     r#"<path d="M12 5v15M8 20h8M5 9l14-4M5 9l-2.5 6h5zM2.5 15a2.5 2.5 0 0 0 5 0M19 5l-2.5 6h5zM16.5 11a2.5 2.5 0 0 0 5 0"/>"#
                 ),
-                "<span>Không có văn bản nào khớp bộ lọc. Hãy chọn loại hoặc năm khác.</span></p>"
+                "<span>Không có văn bản nào khớp bộ lọc. Hãy thử từ khác, hoặc chọn loại, năm khác.</span></p>"
             ),
         );
     } else {
-        s.push_str(r#"<ol class="res">"#);
-        for it in items.iter().skip(p.page * PER).take(PER) {
-            s.push_str(&item_link(app, it));
+        let from = page * per + 1;
+        let to = (from + per - 1).min(total);
+        // Thanh trạng thái: đang xem từ đâu tới đâu, kiểu hiển thị, số dòng mỗi trang.
+        let _ = write!(
+            s,
+            r#"<div class="lbar num"><p>Đang xem <b>{}–{}</b> trên <b>{}</b></p><div class="seg" role="group" aria-label="Kiểu hiển thị"><a href="{}"{}>Thẻ</a><a href="{}"{}>Bảng</a></div><div class="seg" role="group" aria-label="Số văn bản mỗi trang"><span>Mỗi trang</span>"#,
+            fmt_num(from),
+            fmt_num(to),
+            fmt_num(total),
+            dm_url(app, &pairs, &[("kieu", "")]),
+            cur(p.kieu != "bang"),
+            dm_url(app, &pairs, &[("kieu", "bang")]),
+            cur(p.kieu == "bang"),
+        );
+        for n in [20usize, 50, 100] {
+            let v = if n == PER_DEFAULT {
+                String::new()
+            } else {
+                n.to_string()
+            };
+            let _ = write!(
+                s,
+                r#"<a href="{}"{}>{n}</a>"#,
+                dm_url(app, &pairs, &[("moi", &v)]),
+                cur(n == per)
+            );
         }
-        s.push_str("</ol>");
-        let extra = format!("loai={}&nam={}", qs(p.loai), qs(p.nam));
-        s.push_str(&pager(app, "danh-muc", &extra, p.page, items.len(), PER));
+        s.push_str("</div></div>");
+        let shown = items.iter().skip(page * per).take(per);
+        if p.kieu == "bang" {
+            s.push_str(r#"<div class="tblw"><table class="tbl"><thead><tr><th>Số hiệu</th><th>Tên văn bản</th><th>Loại</th><th>Ban hành</th><th>Số điều</th><th>Nguồn</th></tr></thead><tbody>"#);
+            for it in shown {
+                s.push_str(&table_row(app, it));
+            }
+            s.push_str("</tbody></table></div>");
+        } else {
+            s.push_str(r#"<ol class="res">"#);
+            for it in shown {
+                s.push_str(&item_link(app, it));
+            }
+            s.push_str("</ol>");
+        }
+        let pp: Vec<(&str, &str)> = pairs.iter().map(|(k, v)| (*k, v.as_str())).collect();
+        s.push_str(&pager(app, "danh-muc", &pp, page, total, per));
     }
     layout(
         app,
@@ -381,26 +631,77 @@ fn filter_form(app: &App, path: &str, q: &str, loai: &str, nam: &str) -> String 
     s
 }
 
-fn pager(app: &App, path: &str, extra: &str, page: usize, total: usize, per: usize) -> String {
+/// Phân trang đánh số: trang đầu, trang cuối, hai trang kề mỗi bên, và ô nhảy tới trang khi có nhiều trang.
+fn pager(
+    app: &App,
+    path: &str,
+    pairs: &[(&str, &str)],
+    page: usize,
+    total: usize,
+    per: usize,
+) -> String {
     let pages = total.div_ceil(per);
     if pages <= 1 {
         return String::new();
     }
+    let extra: String = pairs
+        .iter()
+        .map(|(k, v)| format!("{k}={}&amp;", qs(v)))
+        .collect();
+    let href = |n: usize| format!("{}/{path}?{extra}trang={n}", app.base);
+    let cur = page + 1;
     let mut s = String::from(r#"<nav class="pager num" aria-label="Phân trang">"#);
-    if page > 0 {
+    if cur > 1 {
         let _ = write!(
             s,
-            r#"<a href="{}/{path}?{extra}&trang={}" rel="prev">Trang trước</a>"#,
-            app.base, page
+            r#"<a class="pn" href="{}" rel="prev">Trang trước</a>"#,
+            href(cur - 1)
         );
     }
-    let _ = write!(s, "<span>Trang {} / {}</span>", page + 1, pages);
-    if page + 1 < pages {
+    s.push_str("<ol>");
+    let mut last = 0;
+    for n in 1..=pages {
+        if !(n == 1 || n == pages || n.abs_diff(cur) <= 2) {
+            continue;
+        }
+        if n > last + 1 {
+            s.push_str(r#"<li class="gap" aria-hidden="true">…</li>"#);
+        }
+        if n == cur {
+            let _ = write!(
+                s,
+                r#"<li><a href="{}" aria-current="page"><span class="vh">Trang </span>{n}</a></li>"#,
+                href(n)
+            );
+        } else {
+            let _ = write!(
+                s,
+                r#"<li><a href="{}"><span class="vh">Trang </span>{n}</a></li>"#,
+                href(n)
+            );
+        }
+        last = n;
+    }
+    s.push_str("</ol>");
+    if cur < pages {
         let _ = write!(
             s,
-            r#"<a href="{}/{path}?{extra}&trang={}" rel="next">Trang sau</a>"#,
-            app.base,
-            page + 2
+            r#"<a class="pn" href="{}" rel="next">Trang sau</a>"#,
+            href(cur + 1)
+        );
+    }
+    if pages > 7 {
+        let _ = write!(
+            s,
+            r#"<form class="goto" action="{}/{path}" method="get">"#,
+            app.base
+        );
+        for (k, v) in pairs {
+            let _ = write!(s, r#"<input type="hidden" name="{k}" value="{}">"#, esc(v));
+        }
+        let _ = write!(
+            s,
+            r#"<label>Tới trang <input type="number" name="trang" min="1" max="{pages}" required inputmode="numeric" aria-label="Số trang, từ 1 đến {pages}"></label><span>/ {pages}</span><button>Đi</button></form>"#
         );
     }
     s.push_str("</nav>");
@@ -479,8 +780,8 @@ pub fn results(
             );
         }
         s.push_str("</ol>");
-        let extra = format!("q={}&loai={}&nam={}", qs(q), qs(loai), qs(nam));
-        s.push_str(&pager(app, "tim", &extra, page, r.total.min(1000), per));
+        let pp = [("q", q), ("loai", loai), ("nam", nam)];
+        s.push_str(&pager(app, "tim", &pp, page, r.total.min(1000), per));
     }
     layout(
         app,
