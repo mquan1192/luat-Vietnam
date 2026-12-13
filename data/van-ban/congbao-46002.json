@@ -1167,7 +1167,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI"
+      "noi_dung": [
+        "LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN Lí KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "dieu",

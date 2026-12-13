@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12398",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12398&classid=1",
+  "fetched_at": "2026-12-13T19:18:40.085608008Z",
+  "page_sha256": "c647e48e8a606540ab15e43c730f7cd752c9a908046ecc982a11c0eb96ff635f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "155/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị xã An Khê và huyện Đak Pơ, thành lập xã Đak Pơ thuộc huyện Đak Pơ, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "12719_nd155cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12719_nd155cp.rtf",
+      "path": "raw/vanban/12398/12719_nd155cp.rtf",
+      "sha256": "dd40a1c9a107eb31237ff06b7ad04abe05ab059186a492916f2ba3cf34fd7f0a",
+      "bytes": 12821,
+      "content_type": "text/rtf"
+    }
+  ]
+}

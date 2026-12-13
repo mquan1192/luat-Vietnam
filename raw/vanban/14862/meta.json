@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14862",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14862&classid=1",
+  "fetched_at": "2026-12-13T19:05:56.298020593Z",
+  "page_sha256": "c960f1f9343d3ac26ee38f62224b2ef58718779d7e09a30d2ce1ab99cc5c4751",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "118/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh mức lương tối thiểu chung"
+  },
+  "files": [
+    {
+      "name": "15357_nd118cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15357_nd118cp.rtf",
+      "path": "raw/vanban/14862/15357_nd118cp.rtf",
+      "sha256": "1fde8493f2d507181154d1dfaf2684859172346edb9974dfb9cad0313948414f",
+      "bytes": 34918,
+      "content_type": "text/rtf"
+    }
+  ]
+}

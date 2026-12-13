@@ -94,7 +94,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CẢI TẠO, PHỤC HỒI MÔI TRƯỜNG VÀ KÝ QUỸ CẢI TẠO, PHỤC HỒI MÔI TRƯỜNG ĐỐI VỚI HOẠT ĐỘNG KHAI THÁC KHOÁNG SẢN"
+      "tieu_de": "CẢI TẠO, PHỤC HỒI MỄI TRƯỜNG VÀ Kí QUỸ CẢI TẠO, PHỤC HỒI MỄI TRƯỜNG ĐỐI VỚI HOẠT ĐỘNG KHAI THÁC KHOÁNG SẢN"
     },
     {
       "kind": "dieu",
@@ -465,7 +465,10 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "XÁC NHẬN HỆ THỐNG QUẢN LÝ MÔI TRƯỜNG; BẢO HIỂM TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG; XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG"
+      "tieu_de": "XÁC NHẬN HỆ THỐNG QUẢN LÝ MÔI TRƯỜNG; BẢO HIỂM TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG;",
+      "noi_dung": [
+        "XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG"
+      ]
     },
     {
       "kind": "muc",
@@ -594,7 +597,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG",
+      "tieu_de": "XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG",
       "vi_tri": "Chương VI"
     },
     {
@@ -1034,7 +1037,7 @@
         "- ...",
         "ĐẠI DIỆN TỔ CHỨC",
         "(Ký tên, đóng dấu và ghi rõ họ tên)",
-        "Phụ lục V MẪU QUYẾT ĐỊNH XÁC NHẬN KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG PHÁ DỠ TÀU BIỂN ĐÃ QUA SỬ DỤNG (Ban hành kèm theo Nghị định số 19/2015/NĐ-CP ngày 14 tháng 02 năm 2015 của Chính phủ) BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG TỔNG CỤC MÔI TRƯỜNG Số:",
+        "Phụ lục V MẪU QUYẾT ĐỊNH XÁC NHẬN KẾ HOẠCH BẢO VỆ MỄI TRƯỜNG TRONG HOẠT ĐỘNG PHÁ DỠ TÀU BIỂN ĐÃ QUA SỬ DỤNG (Ban hành kốm theo Nghị định số 19/2015/NĐ-CP ngày 14 thỏng 02 năm 2015 của Chớnh phủ) BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG TỔNG CỤC MỄI TRƯỜNG Số:",
         "/QĐ-TCMT",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Hà Nội, ngày.... tháng.... năm.....",

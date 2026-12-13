@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13149&classid=1",
+  "fetched_at": "2026-12-13T19:12:26.713849454Z",
+  "page_sha256": "f1e832e1937e54da853ff2be883ca8b03521c765918a3fa437ba70920028f5d7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "147/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao"
+  },
+  "files": [
+    {
+      "name": "13528_nd147cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13528_nd147cp.rtf",
+      "path": "raw/vanban/13149/13528_nd147cp.rtf",
+      "sha256": "295fb10d4937d22ba33ad240197b2b1ff33041304e13082d3abe87dd03873dc3",
+      "bytes": 73450,
+      "content_type": "text/rtf"
+    }
+  ]
+}

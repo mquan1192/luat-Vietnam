@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2154",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2154&classid=1",
+  "fetched_at": "2026-12-13T19:35:46.248611464Z",
+  "page_sha256": "3fa0e31cf8f3d0430e91a8e80dc90adfbe3788b2410384a5a3bb6e295898de71",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "190/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật Sửa đổi, bổ sung một số điều của Luật Nghĩa vụ quân sự về chế độ, chính sách đối với quân nhân chuyên nghiệp, hạ sĩ quan và binh sĩ"
+  },
+  "files": [
+    {
+      "name": "2154_nd190cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2154_nd190cp.rtf",
+      "path": "raw/vanban/2154/2154_nd190cp.rtf",
+      "sha256": "b7dbbd4ca529a5af18ae8596b6b15c0c5fb72b0e68599e5d122ad8d644814440",
+      "bytes": 10210,
+      "content_type": "text/rtf"
+    }
+  ]
+}

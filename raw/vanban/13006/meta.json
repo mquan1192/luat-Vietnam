@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13006",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13006&classid=1",
+  "fetched_at": "2026-12-13T19:12:53.281221499Z",
+  "page_sha256": "38ccb723395d8fa0030c1a6485287f5e61fbf727a1bd449530204c0c2cf1137e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "135/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chế độ áp dụng biện pháp đưa vào cơ sở chữa bệnh, tổ chức hoạt động của cơ sở chữa bệnh theo Pháp lệnh Xử lý vi phạm hành chính và chế độ áp dụng đối với người chưa thành niên, người tự nguyện vào cơ sở chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "13383_nd135cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13383_nd135cp.rtf",
+      "path": "raw/vanban/13006/13383_nd135cp.rtf",
+      "sha256": "6bee8b40b696a91bb87c953d1fdcc022c008c6ca13385554a93a43c574c20735",
+      "bytes": 123958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

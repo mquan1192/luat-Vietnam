@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T14:41:22.801316622+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -343,7 +343,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Nguyễn Linh Ngọc
 
-CÔNG TÁC LÃNH ĐẠO, CHỈ ĐẠO, ĐIỀU HÀNH KIỂM SOÁT Ô NHIỄM MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+CỄNG TÁC LÃNH ĐẠO, CHỈ ĐẠO, ĐIỀU HÀNH KIỂM SOÁT ễ NHIỄM MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 Công tác ban hành văn bản lãnh đạo, chỉ đạo, điều hành kiểm soát ô nhiễm môi trường biển và hải đảo Xây dựng kế hoạch, nhiệm vụ kiểm soát ô nhiễm môi trường biển và hải đảo Có kế hoạch, nhiệm vụ chi tiết các nội dung kiểm soát ô nhiễm môi trường biển và hải đảo hoặc có chi tiết các nội dung kiểm soát ô nhiễm môi trường biển và hải đảo lồng ghép trong kế hoạch, nhiệm vụ của năm Không có kế hoạch, nhiệm vụ chi tiết các nội dung kiểm soát ô nhiễm môi trường biển và hải đảo hoặc không có chi tiết các nội dung kiểm soát ô nhiễm môi trường biển và hải đảo lồng ghép trong kế hoạch, nhiệm vụ của năm Lãnh đạo, chỉ đạo thực hiện kế hoạch, nhiệm vụ kiểm soát ô nhiễm môi trường biển và hải đảo theo kế hoạch, nhiệm vụ của năm Lãnh đạo, chỉ đạo thực hiện đạt từ 80% đến 100% nhiệm vụ trong kế hoạch, nhiệm vụ của năm Lãnh đạo, chỉ đạo thực hiện đạt từ 50% đến dưới 80% nhiệm vụ trong kế hoạch, nhiệm vụ của năm Lãnh đạo, chỉ đạo thực hiện đạt từ 30% đến dưới 50% nhiệm vụ trong kế hoạch, nhiệm vụ của năm Lãnh đạo, chỉ đạo thực hiện đạt dưới 30% nhiệm vụ trong kế hoạch, nhiệm vụ của năm
 
@@ -373,11 +373,11 @@ TT
 
 Điểm tối đa Điểm tự đánh giá Chỉ số Ghi chú
 
-BỘ CHỈ SỐ, NỘI DUNG, TIÊU CHÍ, TIÊU CHÍ THÀNH PHẦN ĐÁNH GIÁ KẾT QUẢ HOẠT ĐỘNG KIỂM SOÁT Ô NHIỄM MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+BỘ CHỈ SỐ, NỘI DUNG, TIẤU CHÍ, TIẤU CHÍ THÀNH PHẦN ĐÁNH GIÁ KẾT QUẢ HOẠT ĐỘNG KIỂM SOÁT ễ NHIỄM MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 (Ban hành kèm theo Thông tư số 27/2016/TT-BTNMT ngày 29 tháng 9 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường)
 
-Phụ lục 01 Đánh giá kết quả lãnh đạo, chỉ đạo, điều hành kiểm soát ô nhiễm môi trường biển và hải đảo Tổ chức đánh giá kết quả lãnh đạo, chỉ đạo, điều hành kiểm soát ô nhiễm môi trường biển và hải đảo Có thực hiện đánh giá kết quả lãnh đạo, chỉ đạo, điều hành kiểm soát ô nhiễm môi trường biển và hải đảo Không thực hiện đánh giá kết quả lãnh đạo, chỉ đạo, điều hành kiểm soát ô nhiễm môi trường biển và hải đảo Giải pháp khắc phục tồn tại, yếu kém Có các giải pháp khắc phục tồn tại, yếu kém trong lãnh đạo, chỉ đạo, điều hành về kiểm soát ô nhiễm môi trường biển và hải đảo Không có các giải pháp khắc phục tồn tại, yếu kém trong lãnh đạo, chỉ đạo, điều hành về kiểm soát ô nhiễm môi trường biển và hải đảo RÀ SOÁT, HỆ THỐNG HÓA; THEO DÕI, KIỂM TRA TÌNH HÌNH THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT VỀ KIỂM SOÁT Ô NHIỄM MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO Rà soát, hệ thống hóa văn bản quy phạm pháp luật về kiểm soát ô nhiễm môi trường biển và hải đảo Có thực hiện việc rà soát, hệ thống hóa các văn bản quy phạm pháp luật Không thực hiện rà soát, hệ thống hóa các văn bản quy phạm pháp luật Xử lý kết quả rà soát, hệ thống hóa văn bản quy phạm pháp luật về kiểm soát ô nhiễm môi trường biển và hải đảo Không xử lý do không phát hiện bất cập, chồng chéo qua rà soát, hệ thống hóa và không có kiến nghị của cơ quan, tổ chức, cá nhân
+Phụ lục 01 Đánh giỏ kết quả lónh đạo, chỉ đạo, điều hành kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Tổ chức đánh giỏ kết quả lónh đạo, chỉ đạo, điều hành kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Cú thực hiện đánh giỏ kết quả lónh đạo, chỉ đạo, điều hành kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Khụng thực hiện đánh giỏ kết quả lónh đạo, chỉ đạo, điều hành kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Giải phỏp khắc phục tồn tại, yếu kộm Cú cỏc giải phỏp khắc phục tồn tại, yếu kộm trong lónh đạo, chỉ đạo, điều hành về kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Khụng cú cỏc giải phỏp khắc phục tồn tại, yếu kộm trong lónh đạo, chỉ đạo, điều hành về kiểm soỏt ụ nhiễm mụi trường biển và hải đảo RÀ SOÁT, HỆ THỐNG HỂA; THEO DẾI, KIỂM TRA TÈNH HÈNH THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT VỀ KIỂM SOÁT ễ NHIỄM MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO Rà soỏt, hệ thống húa văn bản quy phạm phỏp luật về kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Cú thực hiện việc rà soỏt, hệ thống húa cỏc văn bản quy phạm phỏp luật Khụng thực hiện rà soỏt, hệ thống húa cỏc văn bản quy phạm phỏp luật Xử lý kết quả rà soỏt, hệ thống húa văn bản quy phạm phỏp luật về kiểm soỏt ụ nhiễm mụi trường biển và hải đảo Khụng xử lý do khụng phỏt hiện bất cập, chồng chộo qua rà soỏt, hệ thống húa và khụng cú kiến nghị của cơ quan, tổ chức, cỏ nhõn
 
 TC 1.2
 
@@ -409,7 +409,7 @@ TT
 
 Điểm tối đa Điểm tự đánh giá Chỉ số Ghi chú Đã xử lý đạt từ 80% đến 100% các phát hiện chồng chéo, bất cập qua rà soát, hệ thống hóa hoặc theo kiến nghị của cơ quan, tổ chức, cá nhân Đã xử lý đạt từ 50% đến dưới 80% các phát hiện chồng chéo, bất cập qua rà soát, hệ thống hóa hoặc theo kiến nghị của cơ quan, tổ chức, cá nhân Đã xử lý đạt dưới 50% các phát hiện chồng chéo, bất cập qua rà soát, hệ thống hóa hoặc theo kiến nghị của cơ quan, tổ chức, cá nhân Theo dõi, kiểm tra tình hình thi hành văn bản quy phạm pháp luật về kiểm soát ô nhiễm môi trường biển và hải đảo Đã thực hiện theo dõi, kiểm tra tình hình thi hành các văn bản quy phạm pháp luật về kiểm soát ô nhiễm môi trường biển và hải đảo và đã xử lý theo thẩm quyền hoặc kiến nghị cơ quan có thẩm quyền xử lý khi phát hiện các trường hợp vi phạm Không thực hiện theo dõi, kiểm tra tình hình thi hành các văn bản quy phạm pháp luật về kiểm soát ô nhiễm môi trường biển và hải đảo ĐIỀU TRA, THỐNG KÊ, PHÂN LOẠI, ĐÁNH GIÁ CÁC NGUỒN THẢI TỪ ĐẤT LIỀN, TỪ CÁC HOẠT ĐỘNG TRÊN BIỂN VÀ HẢI ĐẢO;
 
-TÌNH TRẠNG Ô NHIỄM MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+TÈNH TRẠNG ễ NHIỄM MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 Điều tra, thống kê, phân loại, đánh giá các nguồn thải từ đất liền, từ các hoạt động trên biển và hải đảo
 
@@ -579,7 +579,7 @@ ND 5
 
 TT
 
-Kiểm tra, đánh giá hoạt động hệ thống quan trắc tự động việc xả thải trên biển và hải đảo của từ 50% đến dưới 80% các đối tượng theo quy định của Luật bảo vệ môi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chính phủ quy định về quản lý chất thải và phế liệu Kiểm tra, đánh giá hoạt động hệ thống quan trắc tự động việc xả thải trên biển và hải đảo của từ 30% đến dưới 50% các đối tượng theo quy định của Luật bảo vệ môi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chính phủ quy định về quản lý chất thải và phế liệu Kiểm tra, đánh giá hoạt động hệ thống quan trắc tự động việc xả thải trên biển và hải đảo của dưới 30% các đối tượng theo quy định của Luật bảo vệ môi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chính phủ quy định về quản lý chất thải và phế liệu PHÒNG NGỪA, PHÁT HIỆN, XỬ LÝ, KHẮC PHỤC TÌNH TRẠNG Ô NHIỄM VÀ SUY THOÁI MÔI TRƯỜNG, CÁC HỆ SINH THÁI BIỂN, HẢI ĐẢO; CẢI THIỆN VÀ PHỤC HỒI MÔI TRƯỜNG, CÁC HỆ SINH THÁI BIỂN VÀ HẢI ĐẢO BỊ Ô NHIỄM VÀ SUY THOÁI Kế hoạch phòng ngừa ô nhiễm, suy thoái môi trường, các hệ sinh thái biển và hải đảo Có kế hoạch phòng ngừa ô nhiễm, suy thoái môi trường, các hệ sinh thái biển và hải đảo Không có kế hoạch phòng ngừa ô nhiễm, suy thoái môi trường, các hệ sinh thái biển và hải đảo Phát hiện, xử lý, khắc phục tình trạng ô nhiễm, suy thoái môi trường, các hệ sinh thái biển và hải đảo Phát hiện tình trạng ô nhiễm, suy thoái môi trường, các hệ sinh thái biển và hải đảo Nội dung (ND)/Tiêu chí (TC)/Tiêu chí thành phần(TCTP)
+Kiểm tra, đánh giỏ hoạt động hệ thống quan trắc tự động việc xả thải trờn biển và hải đảo của từ 50% đến dưới 80% cỏc đối tượng theo quy định của Luật bảo vệ mụi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chớnh phủ quy định về quản lý chất thải và phế liệu Kiểm tra, đánh giỏ hoạt động hệ thống quan trắc tự động việc xả thải trờn biển và hải đảo của từ 30% đến dưới 50% cỏc đối tượng theo quy định của Luật bảo vệ mụi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chớnh phủ quy định về quản lý chất thải và phế liệu Kiểm tra, đánh giỏ hoạt động hệ thống quan trắc tự động việc xả thải trờn biển và hải đảo của dưới 30% cỏc đối tượng theo quy định của Luật bảo vệ mụi trường 2014 và Nghị định số 38/2015/NĐ-CP ngày 24/4/2015 của Chớnh phủ quy định về quản lý chất thải và phế liệu PHỀNG NGỪA, PHÁT HIỆN, XỬ Lí, KHẮC PHỤC TÈNH TRẠNG ễ NHIỄM VÀ SUY THOÁI MỄI TRƯỜNG, CÁC HỆ SINH THÁI BIỂN, HẢI ĐẢO; CẢI THIỆN VÀ PHỤC HỒI MỄI TRƯỜNG, CÁC HỆ SINH THÁI BIỂN VÀ HẢI ĐẢO BỊ ễ NHIỄM VÀ SUY THOÁI Kế hoạch phũng ngừa ụ nhiễm, suy thoỏi mụi trường, cỏc hệ sinh thỏi biển và hải đảo Cú kế hoạch phũng ngừa ụ nhiễm, suy thoỏi mụi trường, cỏc hệ sinh thỏi biển và hải đảo Khụng cú kế hoạch phũng ngừa ụ nhiễm, suy thoỏi mụi trường, cỏc hệ sinh thỏi biển và hải đảo Phỏt hiện, xử lý, khắc phục tỡnh trạng ụ nhiễm, suy thoỏi mụi trường, cỏc hệ sinh thỏi biển và hải đảo Phỏt hiện tỡnh trạng ụ nhiễm, suy thoỏi mụi trường, cỏc hệ sinh thỏi biển và hải đảo Nội dung (ND)/Tiờu chớ (TC)/Tiờu chớ thành phần(TCTP)
 
 1,5
 

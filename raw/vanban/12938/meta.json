@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12938",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12938&classid=1",
+  "fetched_at": "2026-12-13T19:13:29.613335724Z",
+  "page_sha256": "dbe40fe5a2e9b3eee9957e9e3676d1c73820f532156b74b29008a9deff537e67",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "119/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về công tác quốc phòng ở các bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và các địa phương"
+  },
+  "files": [
+    {
+      "name": "13304_nd119cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13304_nd119cp.rtf",
+      "path": "raw/vanban/12938/13304_nd119cp.rtf",
+      "sha256": "9ff83873c9239bd43eba44612e24024089c734bb59a3ebde603bd4e1dc5d4612",
+      "bytes": 64342,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1350,8 +1350,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH NGẦM ĐÔ THỊ VÀ QUẢN LÝ, SỬ DỤNG CHUNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "VI PHẠM QUY ĐỊNH VỀ QUẢN Lí, SỬ DỤNG CỄNG TRÈNH NGẦM",
+        "ĐÔ THỊ VÀ QUẢN Lí, SỬ DỤNG CHUNG CỄNG TRÈNH",
+        "HẠ TẦNG KỸ THUẬT"
+      ]
     },
     {
       "kind": "dieu",

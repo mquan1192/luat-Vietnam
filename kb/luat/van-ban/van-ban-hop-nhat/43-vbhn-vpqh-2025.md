@@ -60,9 +60,9 @@ fetched_at: 2026-12-13T05:48:10.846050993+00:00
 - **Chương V. GIẤY PHÉP XÂY DỰNG**
 - **Chương VI. XÂY DỰNG CÔNG TRÌNH**
 - **Mục 1. CHUẨN BỊ XÂY DỰNG CÔNG TRÌNH**
-- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
+- **Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
 - **Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG**
-- **Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
+- **Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG**
 - **Mục 5. XÂY DỰNG CÔNG TRÌNH ĐẶC THÙ**
   - Điều 13. Xây dựng công trình khẩn cấp
 - **Chương VII. CHI PHÍ ĐẦU TƯ XÂY DỰNG VÀ HỢP ĐỒNG XÂY DỰNG**
@@ -1677,7 +1677,7 @@ d) Trong phạm vi công trường xây dựng phải có các biển báo chỉ
 
 5. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
+#### Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH
 
 Điều 111. Yêu cầu đối với thi công xây dựng công trình
 
@@ -2009,7 +2009,7 @@ c) Đối với dự án đầu tư xây dựng khu đô thị, có thể bàn g
 
 5. Đối với dự án đầu tư xây dựng khu đô thị, ngoài quy định tại các khoản 1, 2, 3 và 4 Điều này, chủ đầu tư có trách nhiệm bàn giao công trình hạ tầng kỹ thuật, hạ tầng xã hội và các công trình khác theo quy định của Chính phủ.
 
-#### Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
+#### Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG
 
 Điều 125. Bảo hành công trình xây dựng
 

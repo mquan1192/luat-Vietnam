@@ -1597,7 +1597,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUY TRÌNH ĐẤU THẦU RỘNG RÃI ĐỐI VỚI GÓI THẦU MUA SẮM HÀNG HÓA, DỊCH VỤ XÂY DỰNG, HỖN HỢP THEO PHƯƠNG THỨC HAI GIAI ĐOẠN"
+      "tieu_de": "QUY TRÈNH ĐẤU THẦU RỘNG RÃI ĐỐI VỚI GỂI THẦU MUA SẮM HÀNG HỂA, DỊCH VỤ XÂY DỰNG, HỖN HỢP THEO PHƯƠNG THỨC HAI GIAI ĐOẠN"
     },
     {
       "kind": "muc",
@@ -2112,7 +2112,10 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "XỬ LÝ TÌNH HUỐNG; XỬ LÝ VI PHẠM, GIẢI QUYẾT KIẾN NGHỊ VÀ TRANH CHẤP TRONG ĐẤU THẦU"
+      "noi_dung": [
+        "XỬ Lí TÈNH HUỐNG; XỬ Lí VI PHẠM, GIẢI QUYẾT KIẾN NGHỊ",
+        "VÀ TRANH CHẤP TRONG ĐẤU THẦU"
+      ]
     },
     {
       "kind": "dieu",

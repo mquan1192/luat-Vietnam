@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13416",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13416&classid=1",
+  "fetched_at": "2026-12-13T19:11:49.688594375Z",
+  "page_sha256": "0c25a6bacea5b7035fa1194f19d5143a5f5cf7f786d8b9a4e6e8b7a93c19df89",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "164/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về kê biên, đấu giá quyền sử dụng đất để bảo đảm thi hành án"
+  },
+  "files": [
+    {
+      "name": "13799_nd164cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13799_nd164cp.rtf",
+      "path": "raw/vanban/13416/13799_nd164cp.rtf",
+      "sha256": "bd72a3cd1386f9766db8b03da71ae8205517f820210879eaa6203b1dc6b95ed2",
+      "bytes": 138471,
+      "content_type": "text/rtf"
+    }
+  ]
+}

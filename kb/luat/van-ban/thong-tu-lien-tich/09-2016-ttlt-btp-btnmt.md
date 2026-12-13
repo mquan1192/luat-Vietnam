@@ -83,7 +83,7 @@ fetched_at: 2026-12-13T15:38:25.784723139+00:00
 
 ### Phần mở đầu
 
-BỘ TƯ PHÁP - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TƯ PHÁP - BỘ TÀI NGUYÊN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ MÔI TRƯỜNG
+BỘ TƯ PHÁP - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TƯ PHÁP - BỘ TÀI NGUYẤN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ MỄI TRƯỜNG
 
 Độc lập - Tự do - Hạnh phúc Số: 09/2016/TTLT-BTP-BTNMT Hà Nội, ngày 23 tháng 6 năm 2016
 
@@ -933,7 +933,7 @@ Quyển số_ _ _ _ Số thứ tự _ _ _ Cán bộ tiếp nhận (Ký và ghi r
 
 ...............................................................................................................................
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA) ...................................................
 
@@ -1057,7 +1057,7 @@ Cơ quan cấp:.................................................................
 
 Các bên cam đoan những thông tin được kê khai trên đơn này là trung thực, đầy đủ, phù hợp với thỏa thuận của các bên và hoàn toàn chịu trách nhiệm trước pháp luật về các thông tin đã kê khai BÊN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN THẾ CHẤP ỦY QUYỀN) (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
-BÊN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIÊN)
+BẤN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BẤN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIẤN)
 
 (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
@@ -1119,7 +1119,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ................................. ngày ......... tháng ........ năm ....
 
-ĐƠN YÊU CẦU ĐĂNG KÝ THAY ĐỔI, SỬA CHỮA SAI SÓT
+ĐƠN YẤU CẦU ĐĂNG Kí THAY ĐỔI, SỬA CHỮA SAI SỂT
 
 PHẦN GHI CỦA CÁN BỘ TIẾP NHẬN
 
@@ -1129,7 +1129,7 @@ Quyển số_ _ _ _ Số thứ tự _ __ _ _ Cán bộ tiếp nhận (Ký và gh
 
 ..............................................................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU ĐĂNG KÝ THAY ĐỔI
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU ĐĂNG Kí THAY ĐỔI
 
 1. Người yêu cầu đăng ký thay đổi:
 
@@ -1295,7 +1295,7 @@ Nhận qua đường bưu điện (ghi rõ địa chỉ) .......................
 
 Các bên cam đoan những thông tin được kê khai trên đơn này là trung thực, đầy đủ, phù hợp với thỏa thuận của các bên và hoàn toàn chịu trách nhiệm trước pháp luật về các thông tin đã kê khai BÊN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN THẾ CHẤP ỦY QUYỀN) (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
-BÊN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN NHẬN THẾ CHẤP ỦY QUYỀN/ QUẢN TÀI VIÊN)
+BẤN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BẤN NHẬN THẾ CHẤP ỦY QUYỀN/ QUẢN TÀI VIẤN)
 
 (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức) Mẫu số 02/ĐKTĐ-SCSS
 
@@ -1355,7 +1355,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ................................ , ngày ......... tháng ......... năm .....
 
-ĐƠN YÊU CẦU XÓA ĐĂNG KÝ THẾ CHẤP
+ĐƠN YẤU CẦU XỂA ĐĂNG Kí THẾ CHẤP
 
 (Ban hành kèm theo Thông tư liên tịch số 09/2016/TTLTBTP-BTNMT ngày 23 tháng 6 năm 2016 của Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi:..........................................................................................................
 
@@ -1367,7 +1367,7 @@ Quyển số_ ___ _ Số thứ tự _ _ _ _ _ Cán bộ tiếp nhận (Ký và g
 
 ...............................................................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU XÓA ĐĂNG KÝ
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU XỂA ĐĂNG Kí
 
 1. Người yêu cầu xóa Bên thế chấp Bên nhận thế chấp đăng ký thế chấp:
 
@@ -1493,7 +1493,7 @@ BÊN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN THẾ CHẤP ỦY QUYỀN)
 
 (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
-BÊN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIÊN)
+BẤN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BẤN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIẤN)
 
 (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
@@ -1541,13 +1541,13 @@ Vào Sổ tiếp nhận hồ sơ:
 
 Quyển số_ _ _ _ Số thứ tự _ _ _ _ _ ................................ , ngày ......... tháng ........... năm ......
 
-ĐƠN YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG BÁO VỀ VIỆC XỬ LÝ TÀI SẢN THẾ CHẤP
+ĐƠN YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG BÁO VỀ VIỆC XỬ Lí TÀI SẢN THẾ CHẤP
 
 Cán bộ tiếp nhận (Ký và ghi rõ họ, tên) (Ban hành kèm theo Thông tư liên tịch số 09/2016/TTLTBTP-BTNMT ngày 23 tháng 6 năm 2016 của Bộ Tư pháp và Bộ Tài nguyên và Môi trường) Kính gửi:............................................................................................................
 
 .................................................................................................................................
 
-PHẦN KÊ KHAI CỦA NGƯỜI YÊU CẦU ĐĂNG KÝ VĂN BẢN THÔNG BÁO
+PHẦN Kấ KHAI CỦA NGƯỜI YẤU CẦU ĐĂNG Kí VĂN BẢN THỄNG BÁO
 
 1. Người yêu cầu đăng ký văn bản Bên thế chấp Bên nhận thế chấp thông báo:
 
@@ -1693,7 +1693,7 @@ Nhận trực tiếp Nhận qua đường bưu điện (ghi rõ địa chỉ) ..
 
 .................................................................................
 
-Người yêu cầu đăng ký văn bản thông báo cam đoan những thông tin được kê khai trên đơn này là trung thực và hoàn toàn chịu trách nhiệm trước pháp luật về các thông tin đã kê khai NGƯỜI YÊU CẦU ĐĂNG KÝ (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức) PHẦN CHỨNG NHẬN CỦA CƠ QUAN ĐĂNG KÝ Văn phòng đăng ký đất đai:......... .....................................................................................
+Người yờu cầu đăng ký văn bản thụng bỏo cam đoan những thụng tin được kờ khai trờn đơn này là trung thực và hoàn toàn chịu trỏch nhiệm trước phỏp luật về cỏc thụng tin đã kờ khai NGƯỜI YẤU CẦU ĐĂNG Kí (Ký, ghi rừ họ tờn và đóng dấu, nếu là tổ chức) PHẦN CHỨNG NHẬN CỦA CƠ QUAN ĐĂNG Kí Văn phũng đăng ký đất đai:......... .....................................................................................
 
 ..............................................................................................................................................
 
@@ -1743,7 +1743,7 @@ Quyển số_ _ _ _ Số thứ tự _ _ _ _ _ Cán bộ tiếp nhận (Ký và g
 
 ................................................................................................
 
-PHẦN KÊ KHAI CỦA CÁC BÊN KÝ KẾT HỢP ĐỒNG THẾ CHẤP
+PHẦN Kấ KHAI CỦA CÁC BẤN Kí KẾT HỢP ĐỒNG THẾ CHẤP
 
 1. Bên thế chấp 1.1. Tên đầy đủ của tổ chức, cá nhân: (viết chữ IN HOA) ...................................................
 
@@ -1843,7 +1843,7 @@ Nhận qua bưu điện Địa chỉ nhận qua bưu điện:...................
 
 Các bên cam đoan những thông tin được kê khai trên đơn này là trung thực, đầy đủ, phù hợp với thỏa thuận của các bên và hoàn toàn chịu trách nhiệm trước pháp luật về các thông tin đã kê khai BÊN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN THẾ CHẤP ỦY QUYỀN) (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 
-BÊN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BÊN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIÊN)
+BẤN NHẬN THẾ CHẤP (HOẶC NGƯỜI ĐƯỢC BẤN NHẬN THẾ CHẤP ỦY QUYỀN/QUẢN TÀI VIẤN)
 
 (Ký, ghi rõ họ tên và đóng dấu, nếu là tổ chức)
 

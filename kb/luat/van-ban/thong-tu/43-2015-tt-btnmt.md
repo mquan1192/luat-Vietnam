@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T14:41:28.368656744+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -778,7 +778,7 @@ vấn đề kiểm kê phát thải; sử dụng cơ sở dữ liệu quốc gia
 
 Kết luận, kiến nghị Danh mục tài liệu tham khảo
 
-Phụ lục II CẤU TRÚC BÁO CÁO CHUYÊN ĐỀ VỀ MÔI TRƯỜNG QUỐC GIA VÀ BÁO CÁO CHUYÊN ĐỀ VỀ MÔI TRƯỜNG CỦA ĐỊA PHƯƠNG (Ban hành kèm theo Thông tư số 43/2015/TT-BTNMT ngày 29 tháng 9 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) Danh sách những người tham gia biên soạn Danh mục Bảng Danh mục Biểu đồ Danh mục Hình Danh mục Khung Danh mục Chữ viết tắt Lời nói đầu Trích yếu
+Phụ lục II CẤU TRÚC BÁO CÁO CHUYẤN ĐỀ VỀ MỄI TRƯỜNG QUỐC GIA VÀ BÁO CÁO CHUYẤN ĐỀ VỀ MỄI TRƯỜNG CỦA ĐỊA PHƯƠNG (Ban hành kốm theo Thụng tư số 43/2015/TT-BTNMT ngày 29 thỏng 9 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Danh sỏch những người tham gia biờn soạn Danh mục Bảng Danh mục Biểu đồ Danh mục Hỡnh Danh mục Khung Danh mục Chữ viết tắt Lời núi đầu Trớch yếu
 
 - Giới thiệu về chủ đề báo cáo.
 
@@ -1620,7 +1620,7 @@ Mẫu 1 Mẫu.. Mẫu 1 Mẫu... Mẫu 1 Mẫu...
 
 Biểu A3: Báo cáo tổng hợp kết quả quan trắc tháng trạm quan trắc không khí tự động, liên tục, cố định ĐƠN VỊ CHỦ QUẢN CẤP TRÊN ĐƠN VỊ CHỦ QUẢN
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MÔI TRƯỜNG KHÔNG KHÍ TỰ ĐỘNG, LIÊN TỤC, CỐ ĐỊNH TẠI......., THÁNG....... NĂM.......
+BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MỄI TRƯỜNG KHỄNG KHÍ TỰ ĐỘNG, LIẤN TỤC, CỐ ĐỊNH TẠI......., THÁNG....... NĂM.......
 
 Cơ quan thực hiện:....................................................
 
@@ -1766,7 +1766,7 @@ Phụ lục 1. Kết quả quan trắc trung bình 24 giờ Thông số Đơn v�
 
 30/....
 
-Thông số 1 µg/m3 Thông số 2 Thông số 3 µg/m3 µg/m3
+Thụng số 1 àg/m3 Thụng số 2 Thụng số 3 àg/m3 àg/m3
 
 ...
 
@@ -1786,7 +1786,7 @@ Phụ lục 2. Kết quả quan trắc trung bình 8 giờ lớn nhất trong ng
 
 30/....
 
-Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -1804,7 +1804,7 @@ Ghi chú:
 
 Phụ lục 3. Kết quả quan trắc trung bình 1 giờ theo các giờ trong ngày của tháng Thông số Đơn vị Giờ 0h 1h 2h ......
 
-23h Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+23h Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -1828,7 +1828,7 @@ Phụ lục 4. Kết quả quan trắc trung bình 1 giờ lớn nhất trong ng
 
 30/....
 
-Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -1866,7 +1866,7 @@ ngày AQI theo giờ 1h 2h
 
 23h Biểu A4: Báo cáo tổng hợp kết quả quan trắc năm môi trường không khí tự động, liên tục, cố định ĐƠN VỊ CHỦ QUẢN CẤP TRÊN ĐƠN VỊ CHỦ QUẢN
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MÔI TRƯỜNG KHÔNG KHÍ TỰ ĐỘNG, LIÊN TỤC, CỐ ĐỊNH TẠI......., NĂM.......
+BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MỄI TRƯỜNG KHỄNG KHÍ TỰ ĐỘNG, LIẤN TỤC, CỐ ĐỊNH TẠI......., NĂM.......
 
 Cơ quan thực hiện:..........................................................
 
@@ -2030,7 +2030,7 @@ KẾT LUẬN
 
 Phụ lục 1. Kết quả quan trắc trung bình 1 giờ theo các giờ trong ngày của năm Thông số Đơn vị Giờ 0h 1h 2h ......
 
-23h Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+23h Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -2050,7 +2050,7 @@ Phụ lục 2. Kết quả quan trắc trung bình 1 giờ lớn nhất trong ng
 
 31/12/...
 
-Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ......
 
@@ -2072,7 +2072,7 @@ Phụ lục 3. Kết quả quan trắc trung bình 24 giờ Thông số Đơn v�
 
 31/12/...
 
-Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -2082,7 +2082,7 @@ Ghi chú: Trung bình 24 giờ là trung bình số học các giá trị đo đ
 
 Phụ lục 4. Kết quả quan trắc trung bình tháng Thông số Đơn vị Tháng .....
 
-TB năm Thông số 1 µg/m3 Thông số 2 µg/m3 Thông số 3 µg/m3
+TB năm Thụng số 1 àg/m3 Thụng số 2 àg/m3 Thụng số 3 àg/m3
 
 ...
 
@@ -2092,7 +2092,7 @@ Ghi chú: Trung bình tháng: là trung bình số học các giá trị đo đ�
 
 Biểu A5: Báo cáo tổng hợp kết quả quan trắc quý môi trường nước tự động, liên tục, cố định ĐƠN VỊ CHỦ QUẢN CẤP TRÊN ĐƠN VỊ CHỦ QUẢN
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MÔI TRƯỜNG NƯỚC TỰ ĐỘNG, LIÊN TỤC, CỐ ĐỊNH TẠI......., QUÝ........ NĂM.......
+BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MỄI TRƯỜNG NƯỚC TỰ ĐỘNG, LIẤN TỤC, CỐ ĐỊNH TẠI......., QUÍ........ NĂM.......
 
 Cơ quan thực hiện:..............................................................
 
@@ -2100,7 +2100,7 @@ Cơ quan thực hiện:.........................................................
 
 ĐƠN VỊ CHỦ QUẢN CẤP TRÊN ĐƠN VỊ CHỦ QUẢN
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MÔI TRƯỜNG NƯỚC TỰ ĐỘNG, LIÊN TỤC, CỐ ĐỊNH TẠI......., QUÝ........ NĂM.......
+BÁO CÁO KẾT QUẢ QUAN TRẮC TRẠM QUAN TRẮC MỄI TRƯỜNG NƯỚC TỰ ĐỘNG, LIẤN TỤC, CỐ ĐỊNH TẠI......., QUÍ........ NĂM.......
 
 Cơ quan thực hiện:..............................................................
 

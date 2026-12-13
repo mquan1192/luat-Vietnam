@@ -1,0 +1,72 @@
+{
+  "id": "vanban-3071",
+  "so_ky_hieu": "37/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-05-29",
+  "trich_yeu": "Nghị định về tổ chức Tổng công ty Dầu mỏ và Khí đốt Việt Nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3071&classid=1",
+    "fetched_at": "2026-12-13T19:34:59.220555208Z",
+    "page_sha256": "193ea5f46ca0e245e6b2108e49cfbdc04f7f97854d31e82c9ffe9cb630052330",
+    "files": [
+      {
+        "name": "3071_nd37cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3071_nd37cp.rtf",
+        "path": "raw/vanban/3071/3071_nd37cp.rtf",
+        "sha256": "5307ebdd3e4371e5057b06fe0c0110582c693b4fde953843bd06b4e25c69cd34",
+        "bytes": 6029,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/37-cp-1995.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ: 37/CP NGÀY 29 THÁNG 5 NĂM 1995",
+        "VỀ TỔ CHỨC TỔNG CÔNG TY DẦU MỎ VÀ KHÍ ĐỐT VIỆT NAM",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật Doanh nghiệp Nhà nước ngày 20 tháng 4 năm 1995;",
+        "Theo đề nghị của Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thôi đặt Tổng công ty Dầu mỏ và Khí đốt Việt Nam trực thuộc Chính phủ.",
+      "noi_dung": [
+        "Tổng công ty Dầu mỏ và Khí đốt Việt Nam thôi thực hiện các nhiệm vụ quản lý Nhà nước về dầu khí nói tại Nghị định số 09/CP, ngày 04 tháng 02 năm 1993 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Thủ tướng Chính phủ quyết định việc tổ chức lại Tổng công ty Dầu mỏ và Khí đốt Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày ban hành. Bãi bỏ Nghị định số 09/CP ngày 04 tháng 02 năm 1993 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban Nhân dân tỉnh, thành phố trực thuộc Trung ương, Tổng Giám đốc Tổng công ty Dầu mỏ và Khí đốt Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

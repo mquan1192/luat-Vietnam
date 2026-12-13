@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12984",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12984&classid=1",
+  "fetched_at": "2026-12-13T19:12:59.864269333Z",
+  "page_sha256": "8cf49094f9c95360aef4fcbad6e6a7a8d247b9ba05f9d2b78c3e4c08890ad1fb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "132/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Động viên công nghiệp"
+  },
+  "files": [
+    {
+      "name": "13361_nd132cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13361_nd132cp.rtf",
+      "path": "raw/vanban/12984/13361_nd132cp.rtf",
+      "sha256": "0ec906256894de06fbf91a9c0d8645f6362502014bf518240deaf78a9dbc544d",
+      "bytes": 67501,
+      "content_type": "text/rtf"
+    }
+  ]
+}

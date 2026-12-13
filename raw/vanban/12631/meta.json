@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12631",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12631&classid=1",
+  "fetched_at": "2026-12-13T19:15:39.420549897Z",
+  "page_sha256": "e423ca05dfc29d5b8bae4aa394fb736704ac4f6df600e5d4526c9b48d031740a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "62/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bến Tre nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12960_nd62cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12960_nd62cp.rtf",
+      "path": "raw/vanban/12631/12960_nd62cp.rtf",
+      "sha256": "30d16407714e23d4413f758677bc4bb6382c9b43bb0e8b7b9c6f0c99e93fee10",
+      "bytes": 32532,
+      "content_type": "text/rtf"
+    }
+  ]
+}

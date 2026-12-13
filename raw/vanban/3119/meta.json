@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3119",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3119&classid=1",
+  "fetched_at": "2026-12-13T19:32:43.587079573Z",
+  "page_sha256": "c25a762844473ac6b1e0e5108a0dc1ddae3e2ac9b7e776256a7bf55df8ba8147",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/1996",
+    "Số, ký hiệu": "18/CP",
+    "Trích yếu": "Nghị định về việc ban hành danh mục hàng hóa và thuế suất, thuế nhập khẩu để thực hiện chương trình giảm thuế hàng nhập khẩu từ các nước Cộng đồng Châu Âu (EU) cho năm 1996-1997"
+  },
+  "files": [
+    {
+      "name": "3119_nd18cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3119_nd18cp.rtf",
+      "path": "raw/vanban/3119/3119_nd18cp.rtf",
+      "sha256": "e5bf42c93fb1d959d97467f9005cb83dc39f8db0a28372573f4ed93333c9fa23",
+      "bytes": 58339,
+      "content_type": "text/rtf"
+    }
+  ]
+}

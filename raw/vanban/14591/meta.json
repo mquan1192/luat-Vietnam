@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14591",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14591&classid=1",
+  "fetched_at": "2026-12-13T19:07:12.119212987Z",
+  "page_sha256": "2f2713eea35c85e9218ee81bf12d023a4efd56c4beb75f7ed70b459d84a7fc9a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "72/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, thị trấn thuộc các huyện Điện Biên và Điện Biên Đông, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "15032_nd72cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15032_nd72cp.rtf",
+      "path": "raw/vanban/14591/15032_nd72cp.rtf",
+      "sha256": "e4435f61e995b05a833b2fb5d2ef147578e359d81e51dff1744a83e7b1006b57",
+      "bytes": 11497,
+      "content_type": "text/rtf"
+    }
+  ]
+}

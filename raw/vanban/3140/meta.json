@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3140&classid=1",
+  "fetched_at": "2026-12-13T19:33:45.867241479Z",
+  "page_sha256": "41256987464a4fbd9981967086ac7eeff9f1d776e811c1ebed075566ab629a12",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "36/CP",
+    "Trích yếu": "Nghị định về việc sửa đổi, bổ sung một số điều khoản của Quy chế ban hành kèm theo Nghị định 88/CP (14/12/1995) và Nghị định 194/CP (31/12/1994) của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "3140_nd36cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3140_nd36cp.rtf",
+      "path": "raw/vanban/3140/3140_nd36cp.rtf",
+      "sha256": "0bc7056bf0386c43c6b277b67a5e797aca46cc310e790d825829bd5bcf7bbd75",
+      "bytes": 10084,
+      "content_type": "text/rtf"
+    }
+  ]
+}

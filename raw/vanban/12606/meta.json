@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12606",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12606&classid=1",
+  "fetched_at": "2026-12-13T19:16:47.746075353Z",
+  "page_sha256": "32a0a899b4527ef239398d1388f28932d92ff7d5d5a3377c9201779e4952a4b8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "33/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Giang nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12935_nd33cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12935_nd33cp.rtf",
+      "path": "raw/vanban/12606/12935_nd33cp.rtf",
+      "sha256": "90b0bf5baeffd03fa571b5ac6138e08ef7c2bb94b828d75fefb67e8ca4b836fb",
+      "bytes": 33648,
+      "content_type": "text/rtf"
+    }
+  ]
+}

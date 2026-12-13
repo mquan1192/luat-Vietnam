@@ -283,8 +283,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ĐẦU TƯ VỐN NHÀ NƯỚC ĐỂ BỔ SUNG VỐN TẠI CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN CÓ VỐN NHÀ NƯỚC",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "ĐẦU TƯ VỐN NHÀ NƯỚC ĐỂ BỔ SUNG VỐN TẠI CỄNG TY CỔ PHẦN, CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN Cể VỐN NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",
@@ -348,8 +350,10 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "ĐẦU TƯ VỐN NHÀ NƯỚC ĐỂ GÓP VỐN THÀNH LẬP CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN; GÓP VỐN, MUA CỔ PHẦN, MUA PHẦN VỐN GÓP TẠI DOANH NGHIỆP CHƯA CÓ VỐN NHÀ NƯỚC",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "ĐẦU TƯ VỐN NHÀ NƯỚC ĐỂ GỂP VỐN THÀNH LẬP CỄNG TY CỔ PHẦN, CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN; GỂP VỐN, MUA CỔ PHẦN, MUA PHẦN VỐN GỂP TẠI DOANH NGHIỆP CHƯA Cể VỐN NHÀ NƯỚC"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12137&classid=1",
+  "fetched_at": "2026-12-13T19:20:51.731219262Z",
+  "page_sha256": "fd4c5a617ff0d1c463f8b7a21b0e4419486a2b398e8912b82ec687ae5003a262",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/08/2003",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "89/2003/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Điều lệ Bảo hiểm xã hội đối với sĩ quan, quân nhân chuyên nghiệp, hạ sĩ quan, binh sĩ Quân đội nhân dân và Công an nhân dân ban hành kèm theo Nghị định số 45/CP ngày 15 tháng 7 năm 1995 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "12453_nd89cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12453_nd89cp.rtf",
+      "path": "raw/vanban/12137/12453_nd89cp.rtf",
+      "sha256": "2d89f5a96080efb1cef679b51c836bc1aede6ebe12c126973444bdde2a3f23e3",
+      "bytes": 30327,
+      "content_type": "text/rtf"
+    }
+  ]
+}

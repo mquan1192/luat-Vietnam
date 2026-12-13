@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15132",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15132&classid=1",
+  "fetched_at": "2026-12-13T19:03:56.826921082Z",
+  "page_sha256": "0e37f012aadc113f73e7a860dc61812aba63c3c1ccd4941113ada8c4c9c593e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "14/2006/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính một số xã, thị trấn thuộc huyện Na Hang, tỉnh Tuyên Quang"
+  },
+  "files": [
+    {
+      "name": "15645_nd14cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15645_nd14cp.rtf",
+      "path": "raw/vanban/15132/15645_nd14cp.rtf",
+      "sha256": "8bd81019ff45120a877943305040694b3d8d40fc85bf567e206710198bfd8166",
+      "bytes": 21396,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10478",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10478&classid=1",
+  "fetched_at": "2026-12-13T19:26:59.480794025Z",
+  "page_sha256": "c5a0b2d06f4dbb3bd27743e8cef4ac554c2a40e6662ba5731ab0aba14396be30",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "39/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập các phường thuộc thành phố Việt Trì và đổi tên huyện Sông Thao thành huyện Cẩm Khê, tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "10692_nd39cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10692_nd39cp.rtf",
+      "path": "raw/vanban/10478/10692_nd39cp.rtf",
+      "sha256": "f724b9f083208b0a956d9b494856db18eb0396c7f0c7c22d0091a4e81e8b2eb5",
+      "bytes": 8201,
+      "content_type": "text/rtf"
+    }
+  ]
+}

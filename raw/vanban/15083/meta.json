@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15083",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15083&classid=1",
+  "fetched_at": "2026-12-13T19:04:37.925907513Z",
+  "page_sha256": "b1f5838b6f5be6f09954523d6e6318b853af1992f09dd4cfc4b0a9818ef137bb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "159/2005/NĐ-CP",
+    "Trích yếu": "Nghị định phân loại đơn vị hành chính xã, phường, thị trấn"
+  },
+  "files": [
+    {
+      "name": "15596_nd159cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15596_nd159cp.rtf",
+      "path": "raw/vanban/15083/15596_nd159cp.rtf",
+      "sha256": "f696bd8246ca58304c1905a2a0ffa1756de0fd3bdba81ecbb6f1c44965acaef3",
+      "bytes": 22501,
+      "content_type": "text/rtf"
+    }
+  ]
+}

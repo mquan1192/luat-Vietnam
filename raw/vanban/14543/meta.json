@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14543",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14543&classid=1",
+  "fetched_at": "2026-12-13T19:07:39.203058031Z",
+  "page_sha256": "96c9c2b01aa4875616c3a2d6617a8c232338c98b889eaf31390a9559be6edf71",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, thị trấn thuộc các huyện Chơn Thành, Bình Long, Lộc Ninh, Bù Đăng và Bù Đốp, tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "14980_nd60cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14980_nd60cp.rtf",
+      "path": "raw/vanban/14543/14980_nd60cp.rtf",
+      "sha256": "1f37ed2b020f67c4450f53faa5caac5012270920c4ba587446ca7b8f1279ccc1",
+      "bytes": 422110,
+      "content_type": "text/rtf"
+    }
+  ]
+}

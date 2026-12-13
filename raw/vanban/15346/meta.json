@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15346",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15346&classid=1",
+  "fetched_at": "2026-12-13T19:02:25.814041259Z",
+  "page_sha256": "f3644f767b686258f1af223783fd13c9c4b100da6244e0f6cea39e8bfa821df0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "68/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "15834_nd68cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15834_nd68cp.doc",
+      "path": "raw/vanban/15346/15834_nd68cp.doc",
+      "sha256": "76e649ec4dc4b505b92dcc4874a45bfd22b58d512c3e83317fda2706543128ee",
+      "bytes": 151552,
+      "content_type": "application/msword"
+    }
+  ]
+}

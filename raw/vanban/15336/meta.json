@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15336",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15336&classid=1",
+  "fetched_at": "2026-12-13T19:02:27.998014536Z",
+  "page_sha256": "5a324eddac3131fa0bcce9c612a8e9a3bc7be082bd96d0622d91966723543345",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "67/2006/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn việc áp dụng Luật Phá sản đối với doanh nghiệp đặc biệt và tổ chức, hoạt động của Tổ quản lý, thanh lý tài sản"
+  },
+  "files": [
+    {
+      "name": "15824_nd67cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15824_nd67cp.doc",
+      "path": "raw/vanban/15336/15824_nd67cp.doc",
+      "sha256": "55f8ec473f4aeba7045be7eb61cd726a9c30fff240789be5ef0e6911403a8aee",
+      "bytes": 128512,
+      "content_type": "application/msword"
+    }
+  ]
+}

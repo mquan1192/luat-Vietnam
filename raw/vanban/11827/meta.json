@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11827",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11827&classid=1",
+  "fetched_at": "2026-12-13T19:22:19.800015625Z",
+  "page_sha256": "477cfafe03b29fead6ccad1a75f6410e6a4c7f9e749ae3d90c315eab78d45b9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "44/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật Lao động về hợp đồng lao động"
+  },
+  "files": [
+    {
+      "name": "12113_nd44cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12113_nd44cp.rtf",
+      "path": "raw/vanban/11827/12113_nd44cp.rtf",
+      "sha256": "0f49295a4bed770c2249e05ab09a753f2f8fba98217cf004ffedb6c6c27611a4",
+      "bytes": 50597,
+      "content_type": "text/rtf"
+    }
+  ]
+}

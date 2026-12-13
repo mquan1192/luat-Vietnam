@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12182",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12182&classid=1",
+  "fetched_at": "2026-12-13T19:20:31.817608189Z",
+  "page_sha256": "14baa1aaf4bc1b7b174a065eec39f9b1b8b5cb213ceb35f97500b798f31208e7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "98/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các phường Vũ Ninh, Kinh Bắc, Đại Phúc thuộc thị xã Bắc Ninh, tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "12498_nd98cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12498_nd98cp.rtf",
+      "path": "raw/vanban/12182/12498_nd98cp.rtf",
+      "sha256": "4e9de40ced8b9e414c91dd45826252f4bd908459ae8a4c68ca5f9257f50ceebe",
+      "bytes": 11207,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -95,7 +95,7 @@ fetched_at: 2026-12-13T06:06:19.402135973+00:00
   - Điều 56. Bảo vệ tài sản của khách hàng
   - Điều 57. Bảo mật
   - Điều 58. Quỹ hỗ trợ thanh toán
-- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
+- **Chương VI. CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí QUỸ ĐẦU TƯ CHỨNG KHOÁN**
   - Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
   - Điều 60. Nghiệp vụ kinh doanh của công ty chứng khoán
   - Điều 61
@@ -1320,7 +1320,7 @@ _27/VBHN-VPQH · Chương V_
 
 3. Mức đóng góp vào quỹ hỗ trợ thanh toán, phương thức hỗ trợ thanh toán, phương thức quản lý và sử dụng quỹ hỗ trợ thanh toán thực hiện theo quy chế của Trung tâm lưu ký chứng khoán.
 
-### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
+### Chương VI. CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
 ##### Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
 

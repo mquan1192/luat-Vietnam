@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15118",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15118&classid=1",
+  "fetched_at": "2026-12-13T19:04:04.364544405Z",
+  "page_sha256": "a7cda9a00ec3023e47683dcdaa118aa6778e3742d0b185feab53a84dbc65748f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "11/2006/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế hoạt động văn hoá và kinh doanh dịch vụ văn hoá công cộng"
+  },
+  "files": [
+    {
+      "name": "15631_nd11cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15631_nd11cp.rtf",
+      "path": "raw/vanban/15118/15631_nd11cp.rtf",
+      "sha256": "1a8e66f28a2799969b2901b3f8c20e52022cd8a446b23d7ea3fc5ee74b851f13",
+      "bytes": 491926,
+      "content_type": "text/rtf"
+    }
+  ]
+}

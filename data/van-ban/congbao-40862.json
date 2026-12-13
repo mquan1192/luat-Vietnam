@@ -991,8 +991,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KÊ KHAI, ĐĂNG KÝ, CẤP PHÉP VỀ TÀI NGUYÊN NƯỚC",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Kấ KHAI, ĐĂNG Kí, CẤP PHẪP VỀ TÀI NGUYẤN NƯỚC"
+      ]
     },
     {
       "kind": "dieu",

@@ -651,7 +651,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..................., ngày...... tháng...... năm 20........
 
-BIÊN BẢN THANH LÝ HỢP ĐỒNG THỰC HIỆN NHIỆM VỤ THƯỜNG XUYÊN THEO CHỨC NĂNG
+BIẤN BẢN THANH Lí HỢP ĐỒNG THỰC HIỆN NHIỆM VỤ THƯỜNG XUYẤN THEO CHỨC NĂNG
 
 Số:...................
 
@@ -995,7 +995,7 @@ Công ty… Công ty… Các Ngày Phần Tên tổ chức khoản Lợi phê v�
 
 NĂM….
 
-KẾT QUẢ THỰC HIỆN CHUYỂN TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP THÀNH CÔNG TY CỔ PHẦN
+KẾT QUẢ THỰC HIỆN CHUYỂN TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ CỄNG LẬP THÀNH CỄNG TY CỔ PHẦN
 
 Cơ quan chủ quản
 

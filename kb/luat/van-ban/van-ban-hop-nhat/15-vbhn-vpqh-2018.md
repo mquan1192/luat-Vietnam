@@ -119,7 +119,7 @@ fetched_at: 2026-12-13T06:02:57.601729105+00:00
   - Điều 74. Triển khai kế hoạch đầu tư công
   - Điều 75. Điều chỉnh kế hoạch đầu tư công
   - Điều 76. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công trung hạn và hằng năm
-- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
+- **Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
   - Điều 77. Theo dõi, kiểm tra kế hoạch đầu tư công
   - Điều 78. Đánh giá kế hoạch đầu tư công
   - Điều 79. Theo dõi, kiểm tra chương trình, dự án
@@ -1863,7 +1863,7 @@ b) Phần vốn nước ngoài trong kế hoạch đầu tư công hàng năm đ
 
 3. Đối với dự án sử dụng vốn tín dụng đầu tư phát triển của Nhà nước, các khoản vốn vay khác của ngân sách địa phương để đầu tư, thời gian giải ngân kế hoạch theo kỳ hạn vốn vay.
 
-#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
 
 ##### Điều 77. Theo dõi, kiểm tra kế hoạch đầu tư công
 

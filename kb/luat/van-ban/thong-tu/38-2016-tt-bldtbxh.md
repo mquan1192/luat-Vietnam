@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T15:15:48.571607841+00:00
   - Điều 5. Xếp lương, tiền lương của Trưởng Ban kiểm soát và thành viên
   - Điều 6. Quỹ tiền lương kế hoạch, tạm ứng quỹ tiền lương, quỹ tiền lương thực hiện, phân phối tiền lương
   - Điều 7. Loại trừ yếu tố khách quan khi xác định mức tiền lương bình quân của người lao động
-- **Mục 3. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI NGƯỜI QUẢN LÝ, THÙ LAO ĐỐI VỚI CHỦ TỊCH HỘI ĐỒNG QUẢN LÝ, THÀNH VIÊN HỘI ĐỒNG QUẢN LÝ**
+- **Mục 3. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI NGƯỜI QUẢN Lí, THÙ LAO ĐỐI VỚI CHỦ TỊCH HỘI ĐỒNG QUẢN Lí, THÀNH VIẤN HỘI ĐỒNG QUẢN Lí**
   - Điều 8. Xếp lương đối với người quản lý
   - Điều 9. Xác định quỹ tiền lương, trả lương đối với người quản lý
   - Điều 10. Thù lao đối với Chủ tịch Hội đồng quản lý, thành viên Hội đồng quản lý
@@ -151,7 +151,7 @@ b) Yếu tố khách quan làm giảm (hoặc tăng) năng suất lao động, t
 
 c) Quỹ phải đánh giá lại việc thực hiện các yếu tố khách quan ảnh hưởng đến năng suất lao động, tổng doanh thu trừ tổng chi phí trong năm thực hiện so với kế hoạch để loại trừ khi xác định quỹ tiền lương thực hiện hàng năm của người lao động.
 
-#### Mục 3. QUẢN LÝ TIỀN LƯƠNG ĐỐI VỚI NGƯỜI QUẢN LÝ, THÙ LAO ĐỐI VỚI CHỦ TỊCH HỘI ĐỒNG QUẢN LÝ, THÀNH VIÊN HỘI ĐỒNG QUẢN LÝ
+#### Mục 3. QUẢN Lí TIỀN LƯƠNG ĐỐI VỚI NGƯỜI QUẢN Lí, THÙ LAO ĐỐI VỚI CHỦ TỊCH HỘI ĐỒNG QUẢN Lí, THÀNH VIẤN HỘI ĐỒNG QUẢN Lí
 
 ##### Điều 8. Xếp lương đối với người quản lý
 

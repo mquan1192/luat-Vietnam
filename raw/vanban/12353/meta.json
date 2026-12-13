@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12353",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12353&classid=1",
+  "fetched_at": "2026-12-13T19:19:17.806604522Z",
+  "page_sha256": "fd177c17bf509293a8fd7c6790f492f7831c137651cdf9074c265a3f2532da0d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "137/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn thuộc các huyện Nam Trực, Xuân Trường, Mỹ Lộc và Giao Thuỷ, tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "12674_nd137cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12674_nd137cp.rtf",
+      "path": "raw/vanban/12353/12674_nd137cp.rtf",
+      "sha256": "65cebba61ae260972c3849c40ca3a41dc3b4fa1dacbf546bd1ba5cb8cbcfa1b5",
+      "bytes": 13192,
+      "content_type": "text/rtf"
+    }
+  ]
+}

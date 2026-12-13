@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14522",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14522&classid=1",
+  "fetched_at": "2026-12-13T19:07:40.975557578Z",
+  "page_sha256": "fd4a9229181bae7d26958430694b5f5c7f8c5e2f4001caa864f136b26f3ee5d3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về điều kiện sản xuất, kinh doanh một số ngành nghề thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "14958_nd59cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14958_nd59cp.rtf",
+      "path": "raw/vanban/14522/14958_nd59cp.rtf",
+      "sha256": "1646479c758d9da3affd29ba5aed3e95c34fde69dab32b51e3b3b7788c0d285b",
+      "bytes": 114406,
+      "content_type": "text/rtf"
+    }
+  ]
+}

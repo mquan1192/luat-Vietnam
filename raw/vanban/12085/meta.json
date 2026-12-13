@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12085",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12085&classid=1",
+  "fetched_at": "2026-12-13T19:21:09.425763143Z",
+  "page_sha256": "ef4c18c5aa582e478e94a8b11be315ec0278878e2867c25dc3659395d8fb32cd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "81/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành Bộ Luật Lao động về người lao động Việt Nam làm việc ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "12399_nd81cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12399_nd81cp.rtf",
+      "path": "raw/vanban/12085/12399_nd81cp.rtf",
+      "sha256": "aad180c746ab692dd4fa8bd90268c382f76d1543bd65d9ccb507144f5939d6a9",
+      "bytes": 68888,
+      "content_type": "text/rtf"
+    }
+  ]
+}

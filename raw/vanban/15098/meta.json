@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15098",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15098&classid=1",
+  "fetched_at": "2026-12-13T19:04:23.842669771Z",
+  "page_sha256": "83b65236c286d5ff2a16a78be656d8c09460fa6d6bb655b77f81eab53c117ee2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2006/ND-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế khu đô thị mới"
+  },
+  "files": [
+    {
+      "name": "15611_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15611_nd2cp.rtf",
+      "path": "raw/vanban/15098/15611_nd2cp.rtf",
+      "sha256": "d35ab152df5f079dd3d744954a81fd560bfac0dc0d80a139d19b8d23f7b22bda",
+      "bytes": 92982,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11530",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11530&classid=1",
+  "fetched_at": "2026-12-13T19:24:12.128604416Z",
+  "page_sha256": "4d19528a81ee22dab4d7ee794651908b6cc58d807303e89786c358246cf48393",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn Hợp Hoà, huyện Tam Dương, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "11804_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11804_nd9cp.rtf",
+      "path": "raw/vanban/11530/11804_nd9cp.rtf",
+      "sha256": "214fc2f8eb10b26a2d2f4aa104bce1c877618462b6b8f5556eb5d7a6c9817c59",
+      "bytes": 17067,
+      "content_type": "text/rtf"
+    }
+  ]
+}

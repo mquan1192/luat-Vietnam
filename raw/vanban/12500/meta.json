@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12500",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12500&classid=1",
+  "fetched_at": "2026-12-13T19:17:26.147939983Z",
+  "page_sha256": "d7b5f502c389f7f8175851d5304ca65e2ca057ea161affafc18fcc30d6f1b915",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Ninh Bình, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "12824_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12824_nd16cp.rtf",
+      "path": "raw/vanban/12500/12824_nd16cp.rtf",
+      "sha256": "7a058838373f1cfe9d7fc5ad1eb2bfc3d389afe91db854f2db80f247797d1ece",
+      "bytes": 16269,
+      "content_type": "text/rtf"
+    }
+  ]
+}

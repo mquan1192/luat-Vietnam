@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13151",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13151&classid=1",
+  "fetched_at": "2026-12-13T19:12:22.709126348Z",
+  "page_sha256": "a0e62918b9f973e6b18c6b70eec25ac8513d46940df992afdde046e57d43f508",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "149/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định việc cấp phép thăm dò, khai thác, sử dụng tài nguyên nước, xả nước thải vào nguồn nước"
+  },
+  "files": [
+    {
+      "name": "13530_nd149cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13530_nd149cp.rtf",
+      "path": "raw/vanban/13151/13530_nd149cp.rtf",
+      "sha256": "8be0babb2b5abe8ffa3dcdee34177c2a90135f4366b68dc543dbe8c336680ca0",
+      "bytes": 353931,
+      "content_type": "text/rtf"
+    }
+  ]
+}

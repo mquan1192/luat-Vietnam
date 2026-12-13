@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10305",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10305&classid=1",
+  "fetched_at": "2026-12-13T19:27:37.972299266Z",
+  "page_sha256": "32f11cf034b5997b0f31b66021c697b467515d309cf66abfe40192d40c341af7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/01/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về sáp nhập thị xã Lào Cai và thị xã Cam Đường thành thị xã Lào Cai thuộc tỉnh Lào Cai"
+  },
+  "files": [
+    {
+      "name": "10517_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10517_nd16cp.rtf",
+      "path": "raw/vanban/10305/10517_nd16cp.rtf",
+      "sha256": "8907e8290cf333caef8d70f3d92f4f9a9786ad82d1acc2ccf74bacefbfa06638",
+      "bytes": 7972,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10517_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10517_nd16cp.rtf",
+      "path": "raw/vanban/10305/10517_nd16cp.rtf",
+      "sha256": "8907e8290cf333caef8d70f3d92f4f9a9786ad82d1acc2ccf74bacefbfa06638",
+      "bytes": 7972,
+      "content_type": "text/rtf"
+    }
+  ]
+}

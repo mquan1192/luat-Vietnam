@@ -123,7 +123,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HOẠT ĐỘNG CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ"
+      "noi_dung": [
+        "HOẠT ĐỘNG CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ"
+      ]
     },
     {
       "kind": "dieu",
@@ -366,7 +368,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ PHỤC VỤ PHÁT HÀNH, KIỂM TRA HỘ CHIẾU VÀ THẺ CĂN CƯỚC CÓ GẮN CHÍP ĐIỆN TỬ"
+      "noi_dung": [
+        "CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ PHỤC VỤ PHÁT HÀNH, KIỂM TRA HỘ CHIẾU",
+        "VÀ THẺ CĂN CƯỚC CÓ GẮN CHÍP ĐIỆN TỬ"
+      ]
     },
     {
       "kind": "muc",
@@ -478,7 +483,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "SỬ DỤNG CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ, CHỨNG THƯ CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ"
+      "noi_dung": [
+        "SỬ DỤNG CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ,",
+        "CHỨNG THƯ CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ VÀ DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ"
+      ]
     },
     {
       "kind": "dieu",
@@ -713,7 +721,7 @@
         "| 08 | Mẫu số 08 | Biên bản giao, nhận thiết bị lưu khóa bí mật sau khi chứng thư chữ ký số chuyên dùng công vụ hết hạn sử dụng hoặc chứng thư chữ ký số chuyên dùng công vụ bị thu hồi |",
         "| 09 | Mẫu số 09 | Biên bản xác nhận thất lạc thiết bị lưu khóa bí mật |",
         "Mẫu số 01",
-        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị cấp chứng thư chữ ký số chuyên dùng công vụ cho cá nhân (1) | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin người tiếp nhận chứng thư chữ ký số chuyên dùng công vụ (thiết bị lưu khóa bí mật):",
@@ -733,7 +741,7 @@
         "(4) Nếu Thuê bao muốn đăng ký sử dụng SIM PKI thì điền thông tin nhà mạng viễn thông (Viettel, Vinaphone, Mobifone); Thuê bao muốn chuyển số đang sử dụng sang SIM PKI thì ghi thêm ký hiệu \"cs\" (Ví dụ: Viettel/cs). Nếu không đăng ký sử dụng thì bỏ trống.",
         "(5) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 02",
-        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị cấp chứng thư chữ ký số chuyên dùng công vụ cho cơ quan, tổ chức | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin người tiếp nhận thiết bị lưu khóa bí mật:",
@@ -751,7 +759,7 @@
         "(2) Địa chỉ thư điện tử của cơ quan, tổ chức sử dụng chứng thư chữ ký số chuyên dùng công vụ được cấp bởi cơ quan nhà nước (không sử dụng các địa chỉ thư điện tử gmail, yahoo, hotmail...).",
         "(3) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 03",
-        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị cấp chứng thư chữ ký số chuyên dùng công vụ cho thiết bị, dịch vụ, phần mềm | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin người tiếp nhận chứng thư chữ ký số (thiết bị lưu khóa bí mật):",
@@ -772,7 +780,7 @@
         "(5) Đối với chứng thư chữ ký số chuyên dùng công vụ Web Server.",
         "(6) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 04",
-        "| <CƠ QUAN CHỦ QUẢN> < CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> < CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị gia hạn, thay đổi nội dung thông tin chứng thư chữ ký số chuyên dùng công vụ | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin người tiếp nhận chứng thư chữ ký số chuyên dùng công vụ:",
@@ -789,10 +797,10 @@
         "Ghi chú:",
         "(1) Địa chỉ thư điện tử công vụ thuê bao đã đăng ký trong đề nghị cấp chứng thư chữ ký số chuyên dùng công vụ.",
         "(2) và (3) sử dụng khi đăng ký thay đổi nội dung thông tin chứng thư chữ ký số chuyên dùng công vụ.",
-        "(4) Nếu đăng ký gia hạn chứng thư chữ ký số chuyên dùng công vụ đánh dấu “×” vào ô vuông “” trống tại cột (5); nếu đăng ký thay đổi nội dung thông tin chứng thư chữ ký số chuyên dùng công vụ đánh dấu “×” vào ô vuông “” trống tại cột (6); nếu đăng ký cả gia hạn và thay đổi nội dung thông tin chứng thư chữ ký số chuyên dùng công vụ thì đánh dấu “×” vào ô vuông “” trống tại cột (5) và (6).",
+        "(4) Nếu đăng ký gia hạn chứng thư chữ ký số chuyờn dựng cụng vụ đánh dấu “ì” vào ụ vuụng “” trống tại cột (5); nếu đăng ký thay đổi nội dung thụng tin chứng thư chữ ký số chuyờn dựng cụng vụ đánh dấu “ì” vào ụ vuụng “” trống tại cột (6); nếu đăng ký cả gia hạn và thay đổi nội dung thụng tin chứng thư chữ ký số chuyờn dựng cụng vụ thỡ đánh dấu “ì” vào ụ vuụng “” trống tại cột (5) và (6).",
         "(7) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 05",
-        "| <CƠ QUAN CHỦ QUẢN> < CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> < CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị thu hồi chứng thư chữ ký số chuyên dùng công vụ | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin đầu mối phối hợp thu hồi thiết bị lưu khóa bí mật:",
@@ -811,7 +819,7 @@
         "(4) Địa chỉ thư điện tử của thuê bao đã đăng ký trong đề nghị cấp chứng thư chữ ký số chuyên dùng công vụ.",
         "(5) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 06",
-        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v đề nghị khôi phục thiết bị lưu khóa bí mật | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "1. Thông tin về người phối hợp thực hiện khôi phục thiết bị lưu khóa bí mật:",
@@ -829,7 +837,7 @@
         "Ghi chú:",
         "(1) Đối với Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao là người đứng đầu các Tổ chức cơ yếu trực thuộc.",
         "Mẫu số 07",
-        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| <CƠ QUAN CHỦ QUẢN> <CƠ QUAN, TỔ CHỨC QUẢN LÝ TRỰC TIẾP> | CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM Độc lọ̃p - Tự do - Hạnh phúc |",
         "| <Số, ký hiệu> V/v bàn giao Thiết bị lưu khóa bí mật | <Địa danh>, ngày … tháng … năm … |",
         "Kính gửi: Cục Chứng thực số và Bảo mật thông tin, Ban Cơ yếu Chính phủ.",
         "Danh sách thuê bao nhận Thiết bị lưu khóa bí mật:",
@@ -843,7 +851,7 @@
         "Mẫu số 08",
         "|  | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc <Địa danh>, ngày … tháng … năm … |",
         "BIÊN BẢN GIAO/NHẬN THIẾT BỊ LƯU KHÓA BÍ MẬT SAU KHI",
-        "CHỨNG THƯ CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ HẾT HẠN SỬ DỤNG HOẶC CHỨNG THƯ CHỮ KÝ SỐ CHUYÊN DÙNG CÔNG VỤ BỊ THU HỒI",
+        "CHỨNG THƯ CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ HẾT HẠN SỬ DỤNG HOẶC CHỨNG THƯ CHỮ Kí SỐ CHUYẤN DÙNG CỄNG VỤ BỊ THU HỒI",
         "1. Bên giao",
         "- Ông/Bà:",
         "- Chức vụ:",

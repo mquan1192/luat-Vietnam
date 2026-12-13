@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10921",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10921&classid=1",
+  "fetched_at": "2026-12-13T19:25:58.034703770Z",
+  "page_sha256": "ffdfe32bc3484752e54cd801e1f940ad17e14dda42c695d7c1d8a24b7e901b10",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "71/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh tình trạng khẩn cấp trong trường hợp có thảm hoạ lớn, dịch bệnh nguy hiểm"
+  },
+  "files": [
+    {
+      "name": "11176_nd71cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11176_nd71cp.rtf",
+      "path": "raw/vanban/10921/11176_nd71cp.rtf",
+      "sha256": "dfe45d6b6d52535a053eafa981a1d873d0b2d897c31187fc3c40c6e2bfb60a7a",
+      "bytes": 75552,
+      "content_type": "text/rtf"
+    }
+  ]
+}

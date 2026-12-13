@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12302&classid=1",
+  "fetched_at": "2026-12-13T19:19:41.133006326Z",
+  "page_sha256": "4feee248069fb6d8c8087ca89b15c092365cec8d28eda46c0043cf6d91fa6bdb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "122/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập Quỹ phát triển khoa học và công nghệ quốc gia"
+  },
+  "files": [
+    {
+      "name": "12622_nd122cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12622_nd122cp.rtf",
+      "path": "raw/vanban/12302/12622_nd122cp.rtf",
+      "sha256": "643c68d0fe8ecbc01bf474d5f316a2304efa9438cb1e44b6f0fb84abdb47467a",
+      "bytes": 38165,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14388",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14388&classid=1",
+  "fetched_at": "2026-12-13T19:08:54.274084058Z",
+  "page_sha256": "87e5a7c2badbcd912f0022e6e1f1c7a4c9fe45aef18c55acba164af63eba6079",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "26/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về Hội đồng định giá tài sản trong tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "14805_nd26cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14805_nd26cp.rtf",
+      "path": "raw/vanban/14388/14805_nd26cp.rtf",
+      "sha256": "917426c82730f81df9eca58dcae10484096669e09203a7f8b05c638f450dbe08",
+      "bytes": 50425,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14334",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14334&classid=1",
+  "fetched_at": "2026-12-13T19:09:38.612576609Z",
+  "page_sha256": "f2557cfd7ea3988f10795789147df7fa3c805d41cf374b86117ac5d04923280c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về quy hoạch xây dựng"
+  },
+  "files": [
+    {
+      "name": "14746_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14746_nd8cp.rtf",
+      "path": "raw/vanban/14334/14746_nd8cp.rtf",
+      "sha256": "7781bfa90cc5e17c8358c627ff6eaeadab783de0e8caa8810cdb1f0a049695ab",
+      "bytes": 246791,
+      "content_type": "text/rtf"
+    }
+  ]
+}

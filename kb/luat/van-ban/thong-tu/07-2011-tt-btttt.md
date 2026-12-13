@@ -38,12 +38,12 @@ fetched_at: 2026-12-13T14:32:01.175980658+00:00
   - Điều 3. Giải thích từ ngữ
   - Điều 4. Thẩm quyền cấp giấy phép
   - Điều 5. Hiệu lực của giấy phép
-- **Chương II. CẤP GIẤY PHÉP HOẠT ĐỘNG PHÁT THANH, GIẤY PHÉP HOẠT ĐỘNG TRUYỀN HÌNH**
+- **Chương II. CẤP GIẤY PHẪP HOẠT ĐỘNG PHÁT THANH, GIẤY PHẪP HOẠT ĐỘNG TRUYỀN HÈNH**
   - Điều 6. Điều kiện cấp Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình
   - Điều 7. Hồ sơ, thủ tục cấp Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình
   - Điều 8. Sửa đổi, bổ sung nội dung Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình
   - Điều 9. Cấp lại Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình
-- **Chương III. CẤP GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ**
+- **Chương III. CẤP GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ**
   - Điều 10. Cấp Giấy phép sản xuất kênh chương trình quảng bá
   - Điều 11. Sửa đổi, bổ sung nội dung Giấy phép sản xuất kênh chương trình quảng bá
   - Điều 12. Cấp lại Giấy phép sản xuất kênh chương trình quảng bá
@@ -56,7 +56,7 @@ fetched_at: 2026-12-13T14:32:01.175980658+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG _________
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG _________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -124,7 +124,7 @@ _07/2011/TT-BTTTT · Chương I_
 
 4. Sau chín mươi (90) ngày kể từ ngày Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình, Giấy phép sản xuất kênh chương trình quảng bá có hiệu lực, tổ chức được cấp phép không hoạt động theo nội dung quy định trong giấy phép thì giấy phép được cấp không còn giá trị.
 
-### Chương II. CẤP GIẤY PHÉP HOẠT ĐỘNG PHÁT THANH, GIẤY PHÉP HOẠT ĐỘNG TRUYỀN HÌNH
+### Chương II. CẤP GIẤY PHẪP HOẠT ĐỘNG PHÁT THANH, GIẤY PHẪP HOẠT ĐỘNG TRUYỀN HÈNH
 
 ##### Điều 6. Điều kiện cấp Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình
 
@@ -254,7 +254,7 @@ Hồ sơ lập thành một (01) bộ là bản chính nộp trực tiếp hoặ
 
 Trong thời hạn ba mươi (30) ngày làm việc, kể từ ngày nhận được đủ hồ sơ theo quy định, Bộ Thông tin và Truyền thông có trách nhiệm xét cấp lại Giấy phép hoạt động phát thanh, Giấy phép hoạt động truyền hình (Mẫu số 1). Trường hợp không cấp lại giấy phép, Bộ Thông tin và Truyền thông trả lời và nêu rõ lý do.
 
-### Chương III. CẤP GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ
+### Chương III. CẤP GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ
 
 ##### Điều 10. Cấp Giấy phép sản xuất kênh chương trình quảng bá
 
@@ -562,7 +562,7 @@ I. QUÁ TRÌNH ĐÀO TẠO
 
 ...........................................................................................................................................................
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 (Ghi rõ từng thời kỳ làm việc ở đâu) ...........................................................................................................................................................
 
@@ -602,9 +602,9 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 TT Họ và tên Chức Nam/nữ** vụ Người đứng đầu cơ quan chủ quản (Ký tên, đóng dấu) Điện thoại Trình độ liên lạc Trình chuyên Năm Trình độ lý Đảng viên/ Biên chế/ môn vào độ Năm luận Đoàn viên Hợp báo chí/ Phòng ngành ngoại sinh Di *** ****** đồng khác**** chính làm báo chí ngữ động Hình thức trị***** việc đào tạo
 
-DANH SÁCH DỰ KIẾN CÁN BỘ LÃNH ĐẠO TỔ CHỨC HOẠT ĐỘNG PHÁT THANH TRUYỀN HÌNH, PHỤ TRÁCH CÁC PHÒNG BAN NGHIỆP VỤ PHÓNG VIÊN, BIÊN TẬP VIÊN
+DANH SÁCH DỰ KIẾN CÁN BỘ LÃNH ĐẠO TỔ CHỨC HOẠT ĐỘNG PHÁT THANH TRUYỀN HÈNH, PHỤ TRÁCH CÁC PHỀNG BAN NGHIỆP VỤ PHỂNG VIẤN, BIẤN TẬP VIẤN
 
-TÊN CƠ QUAN CHỦ QUẢN TÊN TỔ CHỨC HOẠT ĐỘNG PHÁT THANH, TRUYỀN HÌNH
+TẤN CƠ QUAN CHỦ QUẢN TẤN TỔ CHỨC HOẠT ĐỘNG PHÁT THANH, TRUYỀN HÈNH
 
 Mẫu số 3 Chú thích:
 
@@ -612,13 +612,13 @@ Mẫu số 3 Chú thích:
 
 Dưới đại học (DĐH) (lưu ý: ghi rõ chuyên ngành đào tạo và hình thức đào tạo: chính quy (CQ); tại chức (TC); khác (K) ***** Trình độ lý luận chính trị: Cao cấp (CC); cử nhân (CN); trung cấp (T/C);
 
-sơ cấp (SC) ****** Đảng viên (ĐA); Đoàn viên (ĐO) Mẫu số 4 TÊN CƠ QUAN CHỦ QUẢN TÊN TỔ CHỨC HOẠT ĐỘNG PHÁT THANH, TRUYỀN HÌNH ____________
+sơ cấp (SC) ****** Đảng viờn (ĐA); Đoàn viờn (ĐO) Mẫu số 4 TẤN CƠ QUAN CHỦ QUẢN TẤN TỔ CHỨC HOẠT ĐỘNG PHÁT THANH, TRUYỀN HÈNH ____________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ________________________ ....., ngày.... tháng......năm...
 
-ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ
+ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ
 
 Kính gửi: Bộ Thông tin và Truyền thông
 
@@ -720,7 +720,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc _______________________ Số:............./GP-BTTTT Hà Nội, ngày..... tháng..... năm 20..
 
-GIẤY PHÉP HOẠT ĐỘNG PHÁT THANH/TRUYỀN HÌNH BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+GIẤY PHẪP HOẠT ĐỘNG PHÁT THANH/TRUYỀN HÈNH BỘ TRƯỞNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 Căn cứ Luật Báo chí ngày 28 tháng 12 năm 1989; Luật Sửa đổi, bổ sung một số điều của Luật Báo chí ngày 12 tháng 6 năm 1999;
 
@@ -846,7 +846,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ________________________ Số:….../GP-BTTTT Hà Nội, ngày…. tháng…. năm 20....
 
-GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ BỘ TRƯỞNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 Căn cứ Luật Báo chí ngày 28 tháng 12 năm 1989; Luật Sửa đổi, bổ sung một số điều của Luật Báo chí ngày 12 tháng 6 năm 1999;
 
@@ -860,7 +860,7 @@ Căn cứ hồ sơ đề nghị cấp giấy phép sản xuất kênh chương t
 
 Theo đề nghị của Cục trưởng Cục Quản lý phát thanh, truyền hình và thông tin điện tử, QUYẾT ĐỊNH:
 
-CẤP GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ THEO NHỮNG QUY ĐỊNH SAU:
+CẤP GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ THEO NHỮNG QUY ĐỊNH SAU:
 
 1........ (Tên tổ chức hoạt động phát thanh, truyền hình)
 
@@ -1052,7 +1052,7 @@ Căn cứ hồ sơ đề nghị cấp phép sửa đổi, bổ sung Giấy phép
 
 Theo đề nghị của Cục trưởng Cục Quản lý phát thanh, truyền hình và thông tin điện tử, QUYẾT ĐỊNH:
 
-SỬA ĐỔI, BỔ SUNG GIẤY PHÉP SẢN XUẤT KÊNH CHƯƠNG TRÌNH QUẢNG BÁ THEO NHỮNG QUY ĐỊNH SAU:
+SỬA ĐỔI, BỔ SUNG GIẤY PHẪP SẢN XUẤT KẤNH CHƯƠNG TRÈNH QUẢNG BÁ THEO NHỮNG QUY ĐỊNH SAU:
 
 1. (Tên tổ chức hoạt động phát thanh/truyền hình)
 
@@ -1106,7 +1106,7 @@ Nơi nhận:
 
 BỘ TRƯỞNG
 
-(Ký tên và đóng dấu) Mẫu số 9 BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỤC QL PHÁT THANH, TRUYỀN HÌNH VÀ THÔNG TIN ĐIỆN TỬ ________
+(Ký tờn và đóng dấu) Mẫu số 9 BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỤC QL PHÁT THANH, TRUYỀN HÈNH VÀ THỄNG TIN ĐIỆN TỬ ________
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1114,7 +1114,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Số:…./GP-PTTH&TTĐT
 
-GIẤY PHÉP SẢN XUẤT CHƯƠNG TRÌNH ĐẶC BIỆT CỤC TRƯỞNG CỤC QUẢN LÝ PHÁT THANH, TRUYỀN HÌNH VÀ THÔNG TIN ĐIỆN TỬ
+GIẤY PHẪP SẢN XUẤT CHƯƠNG TRÈNH ĐẶC BIỆT CỤC TRƯỞNG CỤC QUẢN Lí PHÁT THANH, TRUYỀN HÈNH VÀ THỄNG TIN ĐIỆN TỬ
 
 Căn cứ Luật Báo chí ngày 28 tháng 12 năm 1989; Luật Sửa đổi, bổ sung một số điều của Luật Báo chí ngày 12 tháng 6 năm 1999;
 

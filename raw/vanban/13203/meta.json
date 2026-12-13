@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13203",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13203&classid=1",
+  "fetched_at": "2026-12-13T19:12:02.159757888Z",
+  "page_sha256": "3fb57ed2fd5265e7ef53ab613e6d5954d45ad62d627efa448ded1f95f19e350b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "158/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập Ban Thi đua - Khen thưởng Trung ương"
+  },
+  "files": [
+    {
+      "name": "13583_nd158cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13583_nd158cp.rtf",
+      "path": "raw/vanban/13203/13583_nd158cp.rtf",
+      "sha256": "04cc1b593566af9d63ec45e6c7a10a2ed7a4554a45304ff6080d8ef0ede5d5e5",
+      "bytes": 19018,
+      "content_type": "text/rtf"
+    }
+  ]
+}

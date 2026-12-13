@@ -1,0 +1,55 @@
+{
+  "id": "vanban-3043",
+  "so_ky_hieu": "35/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-05-27",
+  "trich_yeu": "Nghị định đặt Cục Dự trữ Quốc gia trực thuộc Chính phủ",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3043&classid=1",
+    "fetched_at": "2026-12-13T19:35:01.400961009Z",
+    "page_sha256": "e0369242477317c95fd2801541bbe64121a82011077f07d289171d2613ae12ae",
+    "files": [
+      {
+        "name": "3043_nd35cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3043_nd35cp.rtf",
+        "path": "raw/vanban/3043/3043_nd35cp.rtf",
+        "sha256": "41ef9cebd68655688edba0dbb2dac381bd225b1d4aa195818eab15d4cbb421b1",
+        "bytes": 5354,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/35-cp-1995.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ: 35/CP NGÀY 27 THÁNG 5 NĂM 1995",
+        "VỀ ĐẶT CỤC DỰ TRỮ QUỐC GIA TRỰC THUỘC CHÍNH PHỦ",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30/9/1992;",
+        "Căn cứ Nghị quyết của Chính phủ trong cuộc họp Chính phủ ngày 16/5/1995,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay đặt Cục Dự trữ Quốc gia trực thuộc Chính phủ."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày ban hành. Bãi bỏ các Quy định trước đây trái với Nghị định này.",
+        "Bộ Trưởng, Chủ nhiệm Văn phòng Chính phủ, Cục trưởng Cục Dự trữ Quốc gia, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban Nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

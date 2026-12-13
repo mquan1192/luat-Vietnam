@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T15:03:07.955080090+00:00
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
   - Điều 3. Mục tiêu, nguyên tắc thi đua, khen thưởng
-- **Chương II. DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG, NGUYÊN TẮC VÀ PHƯƠNG PHÁP BÌNH XÉT**
+- **Chương II. DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG, NGUYẤN TẮC VÀ PHƯƠNG PHÁP BÈNH XẪT**
 - **Mục 1. PHONG TRÀO THI ĐUA, DANH HIỆU THI ĐUA**
   - Điều 4. Hình thức, nội dung tổ chức phong trào thi đua
   - Điều 5. Tổ chức, hoạt động khối thi đua
@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T15:03:07.955080090+00:00
   - Điều 9. Các loại hình khen thưởng
   - Điều 10. Hình thức khen thưởng
   - Điều 11. Tiêu chuẩn khen thưởng
-- **Mục 3. NGUYÊN TẮC, PHƯƠNG PHÁP BÌNH XÉT**
+- **Mục 3. NGUYẤN TẮC, PHƯƠNG PHÁP BÈNH XẪT**
   - Điều 12. Nguyên tắc bình xét
   - Điều 13. Phương pháp bình xét
 - **Chương III. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG, THỦ TỤC HỒ SƠ VÀ QUY TRÌNH ĐỀ NGHỊ KHEN THƯỞNG**
@@ -72,10 +72,10 @@ fetched_at: 2026-12-13T15:03:07.955080090+00:00
 - **Chương VII. ĐIỀU KHOẢN THI HÀNH**
   - Điều 29. Tổ chức thực hiện và hiệu lực thi hành
 - **Chương I. QUY ĐỊNH CHUNG**
-- **Chương II. DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG, NGUYÊN TẮC VÀ PHƯƠNG PHÁP BÌNH XÉT**
+- **Chương II. DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG, NGUYẤN TẮC VÀ PHƯƠNG PHÁP BÈNH XẪT**
 - **Mục 1. PHONG TRÀO THI ĐUA, DANH HIỆU THI ĐUA**
 - **Mục 2. HÌNH THỨC, TIÊU CHUẨN KHEN THƯỞNG**
-- **Mục 3. NGUYÊN TẮC, PHƯƠNG PHÁP BÌNH XÉT**
+- **Mục 3. NGUYẤN TẮC, PHƯƠNG PHÁP BÈNH XẪT**
 - **Chương III. THẨM QUYỀN QUYẾT ĐỊNH, TRAO TẶNG, THỦ TỤC HỒ SƠ VÀ QUY TRÌNH ĐỀ NGHỊ KHEN THƯỞNG**
 - **Chương IV. HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG, HỘI ĐỒNG SÁNG KIẾN**
 - **Chương V. QUỸ THI ĐUA, KHEN THƯỞNG**
@@ -137,7 +137,7 @@ _08/2015/TT-BKHĐT · Chương I_
 
 2. Nguyên tắc thi đua, khen thưởng thực hiện theo quy định tại Điều 1 Thông tư số 07/2014/TT-BNV ngày 29/8/2014 của Bộ Nội vụ hướng dẫn thi hành một số điều của Nghị định số 42/2010/NĐ-CP ngày 15/4/2010 của Chính phủ quy định chi tiết thi hành một số điều của Luật thi đua, khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng, Nghị định số 39/2012/NĐ-CP ngày 27/4/2012 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 42/2010/NĐ-CP ngày 15/4/2010 của Chính phủ và Nghị định số 65/2014/NĐ-CP ngày 01/7/2014 của Chính phủ quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng năm 2013 (sau đây viết tắt là Thông tư số 07/2014/TT-BNV).
 
-### Chương II. DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG, NGUYÊN TẮC VÀ PHƯƠNG PHÁP BÌNH XÉT
+### Chương II. DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG, NGUYẤN TẮC VÀ PHƯƠNG PHÁP BÈNH XẪT
 
 #### Mục 1. PHONG TRÀO THI ĐUA, DANH HIỆU THI ĐUA
 
@@ -287,7 +287,7 @@ b) Kỷ niệm chương “Vì sự nghiệp Thống kê Việt Nam” thực hi
 
 4. Giấy khen của thủ trưởng các đơn vị phân cấp thuộc Bộ thực hiện theo quy định tại khoản 42 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thi đua, khen thưởng năm 2013.
 
-#### Mục 3. NGUYÊN TẮC, PHƯƠNG PHÁP BÌNH XÉT
+#### Mục 3. NGUYẤN TẮC, PHƯƠNG PHÁP BÈNH XẪT
 
 ##### Điều 12. Nguyên tắc bình xét
 
@@ -581,7 +581,7 @@ Bùi Quang Vinh Mục lục Nội dung tiêu đề
 
 Điều 3. Mục tiêu, nguyên tắc thi đua, khen thưởng
 
-### Chương II. DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG, NGUYÊN TẮC VÀ PHƯƠNG PHÁP BÌNH XÉT
+### Chương II. DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG, NGUYẤN TẮC VÀ PHƯƠNG PHÁP BÈNH XẪT
 
 #### Mục 1. PHONG TRÀO THI ĐUA, DANH HIỆU THI ĐUA
 
@@ -603,7 +603,7 @@ Bùi Quang Vinh Mục lục Nội dung tiêu đề
 
 Điều 11. Tiêu chuẩn khen thưởng
 
-#### Mục 3. NGUYÊN TẮC, PHƯƠNG PHÁP BÌNH XÉT
+#### Mục 3. NGUYẤN TẮC, PHƯƠNG PHÁP BÈNH XẪT
 
 Điều 12. Nguyên tắc bình xét
 

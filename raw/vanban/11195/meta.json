@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11195",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11195&classid=1",
+  "fetched_at": "2026-12-13T19:25:14.003981742Z",
+  "page_sha256": "f657c3785207e3e7698a9061f562d8dfb30e0f098d314644a10b133acb36506b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "92/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Luật Di sản văn hoá"
+  },
+  "files": [
+    {
+      "name": "11459_nd92cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11459_nd92cp.rtf",
+      "path": "raw/vanban/11195/11459_nd92cp.rtf",
+      "sha256": "9e9e0dea1b4a23b830a68c3497cc9bed38f0608d486d9dc6959b4fa709861d56",
+      "bytes": 122859,
+      "content_type": "text/rtf"
+    }
+  ]
+}

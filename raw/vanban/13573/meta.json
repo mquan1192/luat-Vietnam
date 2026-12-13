@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13573",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13573&classid=1",
+  "fetched_at": "2026-12-13T19:10:47.254296444Z",
+  "page_sha256": "98a2919f003f9c60e01b16612ececc50bc81e3b800070953c4663dc9e74fcf1f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "197/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về bồi thường thiệt hại và tái định cư khi Nhà nước thu hồi đất"
+  },
+  "files": [
+    {
+      "name": "13961_nd197cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13961_nd197cp.rtf",
+      "path": "raw/vanban/13573/13961_nd197cp.rtf",
+      "sha256": "9b3e45ad139a4e420a232911a0eabec9163b2d7ba89cce57566379d54882f1b5",
+      "bytes": 159679,
+      "content_type": "text/rtf"
+    }
+  ]
+}

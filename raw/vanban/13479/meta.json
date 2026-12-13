@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13479",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13479&classid=1",
+  "fetched_at": "2026-12-13T19:11:24.493364637Z",
+  "page_sha256": "34e7e0da37bfd2f0856fd0f81827937bc6187eb6e1e23ccbb40143442f1b6ff1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "176/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị xã Lai Châu và thành lập thị trấn thuộc các huyện Tam Đường, Phong Thổ, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "13864_nd176cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13864_nd176cp.rtf",
+      "path": "raw/vanban/13479/13864_nd176cp.rtf",
+      "sha256": "8dbd3c66a79b4b51252f09c93a637fcd80c800e56a8f8e543f9a49d32aee7299",
+      "bytes": 15839,
+      "content_type": "text/rtf"
+    }
+  ]
+}

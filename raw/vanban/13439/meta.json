@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13439",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13439&classid=1",
+  "fetched_at": "2026-12-13T19:11:42.401044778Z",
+  "page_sha256": "712eabfd96155f05dd10f9418421f1520bb275f927e0669e9e0d2b451bbabb79",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "168/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 07/2000/NĐ-CP ngày 09 tháng 3 năm 2000 của Chính phủ về chính sách cứu trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "13822_nd168cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13822_nd168cp.rtf",
+      "path": "raw/vanban/13439/13822_nd168cp.rtf",
+      "sha256": "8e7e282319345b829b3f758a13dbc0cbf518cd1da78b27b94a0833e5625ccec8",
+      "bytes": 21030,
+      "content_type": "text/rtf"
+    }
+  ]
+}

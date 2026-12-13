@@ -103,7 +103,7 @@ fetched_at: 2026-12-13T06:07:03.585703210+00:00
   - Điều 58. An toàn trong sử dụng điện cho sinh hoạt, dịch vụ
   - Điều 59. Sử dụng điện làm phương tiện bảo vệ trực tiếp
   - Điều 59a. Xử lý sự cố điện79
-- **Chương VIII. ĐIỆN PHỤC VỤ NÔNG THÔN, MIỀN NÚI, BIÊN GIỚI80, HẢI ĐẢO**
+- **Chương VIII. ĐIỆN PHỤC VỤ NỄNG THỄN, MIỀN NÚI, BIẤN GIỚI80, HẢI ĐẢO**
   - Điều 60. Chính sách phát triển điện nông thôn, miền núi, biên giới81, hải đảo
   - Điều 61. Đầu tư phát triển điện ở nông thôn, miền núi, biên giới85, hải đảo
   - Điều 62. Giá bán điện ở nông thôn, miền núi, biên giới, hải đảo88
@@ -1466,7 +1466,7 @@ Cụm từ “Bộ Công nghiệp” được thay bằng cụm từ “Bộ Cô
 
 Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 24/2012/QH13 sửa đổi, bổ sung một số điều của Luật Điện lực, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-### Chương VIII. ĐIỆN PHỤC VỤ NÔNG THÔN, MIỀN NÚI, BIÊN GIỚI80, HẢI ĐẢO
+### Chương VIII. ĐIỆN PHỤC VỤ NỄNG THỄN, MIỀN NÚI, BIẤN GIỚI80, HẢI ĐẢO
 
 ##### Điều 60. Chính sách phát triển điện nông thôn, miền núi, biên giới81, hải đảo
 

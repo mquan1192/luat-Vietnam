@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13152",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13152&classid=1",
+  "fetched_at": "2026-12-13T19:12:20.116465053Z",
+  "page_sha256": "ba97526938dd2829433725d3c46bc6888d48fc13ad64d8b4ab5f45a5153ed689",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "150/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
+  },
+  "files": [
+    {
+      "name": "13531_nd150cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13531_nd150cp.rtf",
+      "path": "raw/vanban/13152/13531_nd150cp.rtf",
+      "sha256": "a573a0e84d6a102f9c2a281a0da9ddb31ab1a98a4a0d96242c07e9e741eef969",
+      "bytes": 85579,
+      "content_type": "text/rtf"
+    }
+  ]
+}

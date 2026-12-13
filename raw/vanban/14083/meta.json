@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14083",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14083&classid=1",
+  "fetched_at": "2026-12-13T19:36:52.137606802Z",
+  "page_sha256": "ab1e97f4364ee3f5fc2e4120d4fe956feb378b53653296a772695bfe832f8adf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/1993",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "93/CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành Pháp lệnh Thú y"
+  },
+  "files": [
+    {
+      "name": "14488_nd93cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14488_nd93cp.rtf",
+      "path": "raw/vanban/14083/14488_nd93cp.rtf",
+      "sha256": "aabc18dd15b605d820559ccc0c0e5f16f85bdc49a1d8a4757f4bf39c1fe5ed66",
+      "bytes": 224129,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14593",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14593&classid=1",
+  "fetched_at": "2026-12-13T19:07:16.560004874Z",
+  "page_sha256": "1e3a6aec7da75a7a4b50e66890a2b68104003f628e53cbc10f1d8202dfeac11d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "70/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính thành lập xã, đổi tên xã thuộc các huyện Đắk R'Lấp, Đắk Song, Đắk Mil và Krông Nô, tỉnh Đắk Nông"
+  },
+  "files": [
+    {
+      "name": "15034_nd70cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15034_nd70cp.rtf",
+      "path": "raw/vanban/14593/15034_nd70cp.rtf",
+      "sha256": "1b0440ae45134530ddcb6c8cfb2a12a22edd35e042a9eeb0c8fe99617cd685eb",
+      "bytes": 22784,
+      "content_type": "text/rtf"
+    }
+  ]
+}

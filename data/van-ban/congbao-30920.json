@@ -189,7 +189,10 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ"
+      "noi_dung": [
+        "ĐĂNG Kí NGHĨA VỤ QUÂN SỰ VÀ QUẢN Lí CỄNG DÂN",
+        "TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ"
+      ]
     },
     {
       "kind": "dieu",

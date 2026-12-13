@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12644",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12644&classid=1",
+  "fetched_at": "2026-12-13T19:15:43.859080455Z",
+  "page_sha256": "18b46d503fdcd6314c344c6e0426dced6fec8681d5e9d229750a3f5bcd3c8cca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12973_nd60cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12973_nd60cp.rtf",
+      "path": "raw/vanban/12644/12973_nd60cp.rtf",
+      "sha256": "da55f8d5b19c99395a02b610e097704aa4d4c00af280c8d157bbf501a171bb38",
+      "bytes": 29410,
+      "content_type": "text/rtf"
+    }
+  ]
+}

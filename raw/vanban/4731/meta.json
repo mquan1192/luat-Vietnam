@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "4731",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=4731&classid=1",
+  "fetched_at": "2026-12-13T19:30:55.978545754Z",
+  "page_sha256": "f7338364d0e818fea0c424628ec77966aeb2e2530e1533634fd2a2950c2a0245",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/05/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/1999/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về khuyến mại, quảng cáo thương mại và hội chợ, triển lãm thương mại."
+  },
+  "files": [
+    {
+      "name": "4737_nd32cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/4737_nd32cp.rtf",
+      "path": "raw/vanban/4731/4737_nd32cp.rtf",
+      "sha256": "f020d3880ad682793e703d6dbded9f10f5f9fb4b8e4f8ac10050608eb7f214bb",
+      "bytes": 45257,
+      "content_type": "text/rtf"
+    }
+  ]
+}

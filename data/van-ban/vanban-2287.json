@@ -1,0 +1,75 @@
+{
+  "id": "vanban-2287",
+  "so_ky_hieu": "179/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-11-02",
+  "trich_yeu": "Nghị định sửa đổi, bổ sung Quy chế Đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam ban hành kèm theo Nghị định số 82-CP ngày 2-8-1994",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2287&classid=1",
+    "fetched_at": "2026-12-13T19:36:04.518914664Z",
+    "page_sha256": "ea8d0a8dd453d4420d0fcbed96d083f2c9c73f1b697386ae19ea32019ace986d",
+    "files": [
+      {
+        "name": "2287_nd179cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2287_nd179cp.rtf",
+        "path": "raw/vanban/2287/2287_nd179cp.rtf",
+        "sha256": "d79e0b9c9114b09fff5106bfd908deb184bcc017ea11b73a7049510505a8f197",
+        "bytes": 7845,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/179-cp-1994.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 179-CP NGÀY 2-11-1994",
+        "SỬA ĐỔI, BỔ SUNG QUY CHẾ ĐẶT VÀ HOẠT ĐỘNG CỦA VĂN PHÒNG",
+        "ĐẠI DIỆN TỔ CHỨC KINH TẾ NƯỚC NGOÀI TẠI VIỆT NAM",
+        "BAN HÀNH KÈM THEO NGHỊ ĐỊNH SỐ 82-CP NGÀY 2-8-1994",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Pháp lệnh Ngân hàng Nhà nước ngày 23 tháng 5 năm 1990;",
+        "Theo đề nghị của Thống đốc Ngân hàng Nhà nước,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều 4 Quy chế Đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam ban hành kèm theo Nghị định số 82-CP ngày 2-8-1994 của Chính phủ, được sửa đổi, bổ sung như sau:",
+        "Bộ Thương mại chịu trách nhiệm xét cấp, gia hạn, bổ sung, thu hồi hoặc huỷ bỏ giấy phép cho tổ chức kinh tế nước ngoài (trừ tổ chức tín dụng và ngân hàng) đặt Văn phòng đại diện tại Việt Nam.",
+        "Ngân hàng Nhà nước chịu trách nhiệm xét cấp, gia hạn, bổ sung, thu hồi hoặc huỷ bỏ giấy phép cho các tổ chức tín dụng và ngân hàng đặt Văn phòng đại diện tại Việt Nam; chịu trách nhiệm quản lý hành chính Nhà nước đối với mọi hoạt động của các Văn phòng này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Căn cứ Quy chế Đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam ban hành kèm theo Nghị định số 82-CP ngày 2-8-1994 của Chính phủ, Ngân hàng Nhà nước phối hợp với Bộ Thương mại hướng dẫm thực hiện Quy chế kèm theo Nghị định số 82-CP và những điểm sửa đổi, bổ sung tại Nghị định này để áp dụng đối với các Văn phòng đại diện của tổ chức tín dụng và Ngân hàng nước ngoài tại Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký. Những quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Thống đốc Ngân hàng Nhà nước, Bộ trưởng Bộ Thương mại, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14426",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14426&classid=1",
+  "fetched_at": "2026-12-13T19:08:33.570360308Z",
+  "page_sha256": "a1403b9d6f0cfa6d72a49ffc2ff16e088fbdb20045211afa6abe054c0e2cdf37",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/2005/NĐ-CP",
+    "Trích yếu": "Nghị định xử lý kỷ luật cán bộ, công chức"
+  },
+  "files": [
+    {
+      "name": "14851_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14851_nd35cp.rtf",
+      "path": "raw/vanban/14426/14851_nd35cp.rtf",
+      "sha256": "67b200a1967bab0d1e5b526d9514038a2635b0c67e3c4ec1107f7b1ecf4f4f36",
+      "bytes": 61461,
+      "content_type": "text/rtf"
+    }
+  ]
+}

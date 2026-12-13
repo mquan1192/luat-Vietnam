@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15242",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15242&classid=1",
+  "fetched_at": "2026-12-13T19:02:57.149535506Z",
+  "page_sha256": "e3fac92b9304d2861c3f6c97222422e304f3fbef5c80702c575e5b1a14a0dd94",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "51/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ"
+  },
+  "files": [
+    {
+      "name": "15755_nd51cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15755_nd51cp.rtf",
+      "path": "raw/vanban/15242/15755_nd51cp.rtf",
+      "sha256": "076413762bac2364387cb85d21ddabf85192d9f8135a117e6350b442480c95a9",
+      "bytes": 307200,
+      "content_type": "text/rtf"
+    }
+  ]
+}

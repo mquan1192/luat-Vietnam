@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11361",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11361&classid=1",
+  "fetched_at": "2026-12-13T19:24:36.600714744Z",
+  "page_sha256": "64f372d5e865cde6e8ef3d6f6060dbe3abd3d840ae9140506b7570a88dcc39b8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "111/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Thể dục thể thao"
+  },
+  "files": [
+    {
+      "name": "11629_nd111cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11629_nd111cp.rtf",
+      "path": "raw/vanban/11361/11629_nd111cp.rtf",
+      "sha256": "d8d421888682fc1ed19d138ac08e6c81636abfd644025e0ca9b5630ae5abab01",
+      "bytes": 70085,
+      "content_type": "text/rtf"
+    }
+  ]
+}

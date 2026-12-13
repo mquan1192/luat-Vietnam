@@ -1,0 +1,78 @@
+{
+  "id": "vanban-9028",
+  "so_ky_hieu": "22/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-05-28",
+  "trich_yeu": "Nghị định về việc sáp nhập xã Thạch Thượng và thị trấn Cày để thành lập thị trấn Thạch Hà thuộc huyện Thạch Hà, tỉnh Hà Tĩnh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9028&classid=1",
+    "fetched_at": "2026-12-13T19:30:16.540582292Z",
+    "page_sha256": "d9405c7af89e3a8365658e9a66408fccdc7227a4ac89bbfa75778ec6ddb988fd",
+    "files": [
+      {
+        "name": "9166_nd22cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9166_nd22cp.rtf",
+        "path": "raw/vanban/9028/9166_nd22cp.rtf",
+        "sha256": "7aec4c231daae7be1da08bc722c50935b8e109446b6898932ceaf40b4c59a80d",
+        "bytes": 10119,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/22-2001-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| Số : 22 /2001/ |  | ---------------------------------------------------------------------------- | PL. |",
+        "|  |  | Hà Nội, ngày 28 tháng 5 năm 2001 |",
+        "Về việc sáp nhập xã Thạch Thượng và thị trấn Cày, để thành lập thị trấn Thạch Hà thuộc huyện Thạch Hà, tỉnh Hà Tĩnh",
+        "-----------",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Hà Tĩnh và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Sáp nhập toàn bộ diện tích tự nhiên và dân số của xã Thạch Thượng và thị trấn Cày để thành lập thị trấn Thạch Hà thuộc huyện Thạch Hà, tỉnh Hà Tĩnh.",
+        "Sau khi sáp nhập, thị trấn Thạch Hà có 767 ha diện tích tự nhiên và 8.658 nhân khẩu.",
+        "Địa giới hành chính thị trấn Thạch Hà : Đông giáp xã Thạch Trung (thị xã Hà Tĩnh), xã Hộ Độ và xã Thạch Hạ; Tây giáp xã Thạch Thanh, Thạch Lưu và Thạch Vĩnh; Nam giáp xã Thạch Đài và xã Thạch Trung, Thạch Linh (thị xã Hà Tĩnh); Bắc giáp xã Thạch Long."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Hà Tĩnh, Bộ trưởng, Trưởng ban, Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- UBND tỉnh Hà Tĩnh,",
+        "- Ban Tổ chức Trung ương,",
+        "- Ban Tổ chức - Cán bộ Chính phủ,",
+        "- Các Bộ : Công an, Quốc phòng,",
+        "- Các Tổng cục : Thống kê, Địa chính,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "CÁC VỤ : ĐP1, TCCB, TH,",
+        "- Lưu : NC (5b), VT. Phan Văn Khải - đã ký"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

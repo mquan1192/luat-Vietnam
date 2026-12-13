@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14429",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14429&classid=1",
+  "fetched_at": "2026-12-13T19:08:27.084175888Z",
+  "page_sha256": "7a29b2a35bb0b4a8d0b2b7e8d8f065ed30ccc90bf14858507e23806ef5059d74",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "38/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định một số biện pháp bảo đảm trật tự công cộng"
+  },
+  "files": [
+    {
+      "name": "14854_nd38cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14854_nd38cp.rtf",
+      "path": "raw/vanban/14429/14854_nd38cp.rtf",
+      "sha256": "a894f91f00b657baf8966aae008498e37434e5c2b643d62376365ff383968537",
+      "bytes": 40812,
+      "content_type": "text/rtf"
+    }
+  ]
+}

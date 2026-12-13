@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11336",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11336&classid=1",
+  "fetched_at": "2026-12-13T19:24:43.240960043Z",
+  "page_sha256": "757e8d281278d5f0771a293ac8210e301f87b389954de3924ab932cb4773d3c2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2002",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "108/2002/NĐ-CP",
+    "Trích yếu": "Nghị định bãi bỏ quy định khấu trừ thuế giá trị gia tăng đầu vào theo tỷ lệ (%) đối với một số hàng hoá, dịch vụ"
+  },
+  "files": [
+    {
+      "name": "11604_nd108cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11604_nd108cp.rtf",
+      "path": "raw/vanban/11336/11604_nd108cp.rtf",
+      "sha256": "5db1d3ef41092a5cd1beedd2617a05efa1bb07d552058c4c98d56ac474c79eb2",
+      "bytes": 19468,
+      "content_type": "text/rtf"
+    }
+  ]
+}

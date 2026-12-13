@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15114",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15114&classid=1",
+  "fetched_at": "2026-12-13T19:04:08.343971755Z",
+  "page_sha256": "91269f0de27433a5d423378e8ed9e43fe1d5ecbcf7a40bf449103987f990bb57",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về phòng cháy và chữa cháy rừng"
+  },
+  "files": [
+    {
+      "name": "15627_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15627_nd9cp.rtf",
+      "path": "raw/vanban/15114/15627_nd9cp.rtf",
+      "sha256": "9bda4814812558ec92a71412963c213e6f901dbac9e7e114c442fed239e8d768",
+      "bytes": 163742,
+      "content_type": "text/rtf"
+    }
+  ]
+}

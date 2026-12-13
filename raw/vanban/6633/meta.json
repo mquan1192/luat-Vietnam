@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6633",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6633&classid=1",
+  "fetched_at": "2026-12-13T19:41:49.770328875Z",
+  "page_sha256": "f29c8c9223b3431c6be1e45fd4c47d65bdd287b1e1f32f1238bf81bac1dcb8ae",
+  "attrs": {
+    "Cơ quan ban hành": "Hội đồng Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/07/1981",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "293/CP",
+    "Trích yếu": "Nghị định về việc thi hành Pháp lệnh ngày 14/11/1979 về bảo vệ, chăm sóc và giáo dục trẻ em"
+  },
+  "files": [
+    {
+      "name": "6656_nd293hdcp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/6656_nd293hdcp.rtf",
+      "path": "raw/vanban/6633/6656_nd293hdcp.rtf",
+      "sha256": "2e6092af0a489675289924ef9735897f2cc7fa6dab57efe11f37c1fe5c46e6e6",
+      "bytes": 27771,
+      "content_type": "text/rtf"
+    }
+  ]
+}

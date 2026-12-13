@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14835",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14835&classid=1",
+  "fetched_at": "2026-12-13T19:06:19.644677084Z",
+  "page_sha256": "9829e5935d2cd266eca3c4f455ed58697b8b7cc27c6f8c41202458b40523e40e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "107/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "15327_nd107cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15327_nd107cp.rtf",
+      "path": "raw/vanban/14835/15327_nd107cp.rtf",
+      "sha256": "b117a8bc7846221c93cef1a7170e753c8f584147afefd86fdbbad0eb997b3103",
+      "bytes": 114743,
+      "content_type": "text/rtf"
+    }
+  ]
+}

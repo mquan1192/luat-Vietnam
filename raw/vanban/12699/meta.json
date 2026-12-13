@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12699",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12699&classid=1",
+  "fetched_at": "2026-12-13T19:15:19.602749309Z",
+  "page_sha256": "89bee3c69605e585d2625fc835f19cfe779ea8d47084d01df72745a6b1e773f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "76/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Hà Tĩnh nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13028_nd76cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13028_nd76cp.rtf",
+      "path": "raw/vanban/12699/13028_nd76cp.rtf",
+      "sha256": "f86778d98b154e459fecd76e58f289fb50dd9eff1fc02cd056aff0776f100aa8",
+      "bytes": 17693,
+      "content_type": "text/rtf"
+    }
+  ]
+}

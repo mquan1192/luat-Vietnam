@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T15:24:40.190622682+00:00
   - Điều 9. Trách nhiệm của Giám đốc Sở Giao thông vận tải
   - Điều 10. Trách nhiệm của cấp Trưởng bộ phận tham mưu
   - Điều 11. Trách nhiệm của Đội trưởng thuộc Thanh tra Sở
-- **Mục 2. TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN THANH TRA, THANH TRA VIÊN, CÔNG CHỨC THANH TRA, NHÂN VIÊN VÀ CỘNG TÁC VIÊN THANH TRA**
+- **Mục 2. TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN THANH TRA, THANH TRA VIẤN, CỄNG CHỨC THANH TRA, NHÂN VIẤN VÀ CỘNG TÁC VIẤN THANH TRA**
   - Điều 12. Trách nhiệm của Trưởng đoàn thanh tra
   - Điều 13. Trách nhiệm của thanh tra viên, công chức thanh tra
   - Điều 14. Trách nhiệm của viên chức
@@ -387,7 +387,7 @@ _67/2013/TT-BGTVT · Chương II > Mục 1_
 
 8. Thực hiện trách nhiệm khác theo quy định của pháp luật.
 
-#### Mục 2. TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN THANH TRA, THANH TRA VIÊN, CÔNG CHỨC THANH TRA, NHÂN VIÊN VÀ CỘNG TÁC VIÊN THANH TRA
+#### Mục 2. TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN THANH TRA, THANH TRA VIẤN, CỄNG CHỨC THANH TRA, NHÂN VIẤN VÀ CỘNG TÁC VIẤN THANH TRA
 
 ##### Điều 12. Trách nhiệm của Trưởng đoàn thanh tra
 

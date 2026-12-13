@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9775&classid=1",
+  "fetched_at": "2026-12-13T19:29:10.196890071Z",
+  "page_sha256": "7a8c56643e5230ce8f1cff88dfa11f5db4c20b3b459b98184d203bc2cea7a805",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "72/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về phân loại đô thị và cấp quản lý đô thị"
+  },
+  "files": [
+    {
+      "name": "9937_nd72cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9937_nd72cp.rtf",
+      "path": "raw/vanban/9775/9937_nd72cp.rtf",
+      "sha256": "84417284779e1ee84cab0e12ffe5e3ff9124415b5a70f51518769d95f54b63ad",
+      "bytes": 28675,
+      "content_type": "text/rtf"
+    }
+  ]
+}

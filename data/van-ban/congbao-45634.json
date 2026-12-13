@@ -207,8 +207,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐIỀU KIỆN, HỒ SƠ, THỦ TỤC, THẨM QUYỀN CHO PHÉP CƠ SỞ KHÁM BỆNH, CHỮA BỆNH ĐƯỢC THỰC HIỆN KỸ THUẬT THỤ TINH TRONG ỐNG NGHIỆM",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "ĐIỀU KIẬ́N, Hễ̀ SƠ, THỦ TỤC, THẨM QUYẤ̀N CHO PHÉP",
+        "CƠ SỞ KHÁM BỆNH, CHỮA BỆNH ĐƯỢC THỰC HIỆN",
+        "KỸ THUẬT THỤ TINH TRONG ỐNG NGHIỆM"
+      ]
     },
     {
       "kind": "dieu",

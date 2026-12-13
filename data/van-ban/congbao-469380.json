@@ -629,7 +629,10 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "NGHỀ, CÔNG VIỆC YÊU CẦU PHẢI CÓ CHỨNG CHỈ KỸ NĂNG NGHỀ QUỐC GIA"
+      "noi_dung": [
+        "NGHỀ, CỄNG VIỆC YẤU CẦU PHẢI Cể CHỨNG CHỈ",
+        "KỸ NĂNG NGHỀ QUỐC GIA"
+      ]
     },
     {
       "kind": "dieu",

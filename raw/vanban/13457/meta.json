@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13457",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13457&classid=1",
+  "fetched_at": "2026-12-13T19:11:29.146551781Z",
+  "page_sha256": "8c12485609e2eabe8dd4a530133d178a447bb29bf05efa0cd495b181b8dfc810",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "174/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập huyện đảo Cồn Cổ thuộc tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "13840_nd174cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13840_nd174cp.rtf",
+      "path": "raw/vanban/13457/13840_nd174cp.rtf",
+      "sha256": "1f02672037a5fe2b63d405b0ff69451580763df6c4e5641a181b2aefbc7680ca",
+      "bytes": 10808,
+      "content_type": "text/rtf"
+    }
+  ]
+}

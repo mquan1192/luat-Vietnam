@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14857&classid=1",
+  "fetched_at": "2026-12-13T19:06:05.111920101Z",
+  "page_sha256": "cba1f6205e6f57e8d22f988c91c94c36c208ca2933be8a89c28d8c0fd50d80cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "113/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã thuộc các huyện Đàm Dơi, Trần Văn Thời, Thới Bình và Năm Căn, tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "15351_nd113cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15351_nd113cp.rtf",
+      "path": "raw/vanban/14857/15351_nd113cp.rtf",
+      "sha256": "47609a1b2f98228ec988f9055fd83a76e9998b24084fe9cb95294476438c786e",
+      "bytes": 16169,
+      "content_type": "text/rtf"
+    }
+  ]
+}

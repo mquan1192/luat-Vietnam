@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3157",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3157&classid=1",
+  "fetched_at": "2026-12-13T19:33:41.315093873Z",
+  "page_sha256": "74ce4ae572d459c28ed2b85535a313f081f1a9b104d59acc1b3decfef7601b36",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "49/CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự"
+  },
+  "files": [
+    {
+      "name": "3157_nd49cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3157_nd49cp.rtf",
+      "path": "raw/vanban/3157/3157_nd49cp.rtf",
+      "sha256": "804301919c0dba2388961b03dba016d4b42973b0355faff9a27388b1c3b4f1e2",
+      "bytes": 91414,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3238",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3238&classid=1",
+  "fetched_at": "2026-12-13T19:33:18.877958051Z",
+  "page_sha256": "7c693ed1ff80d8c92382bc00f8109dc8cb3763dd8c8d5f2351f2f2061ea1d8f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "75/CP",
+    "Trích yếu": "Nghị định về việc thành lập Uỷ ban chứng khoán Nhà nước"
+  },
+  "files": [
+    {
+      "name": "3238_nd75cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3238_nd75cp.rtf",
+      "path": "raw/vanban/3238/3238_nd75cp.rtf",
+      "sha256": "236c9c516007b51b0cce4d076c9ac349f9cb3d3344867f1608889d725fa6551c",
+      "bytes": 11433,
+      "content_type": "text/rtf"
+    }
+  ]
+}

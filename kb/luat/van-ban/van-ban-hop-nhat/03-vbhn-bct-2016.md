@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T15:20:19.611846923+00:00
   - Điều 11. Hồ sơ đề nghị cấp Giấy phép kinh doanh bán buôn sản phẩm rượu
   - Điều 12. Hồ sơ đề nghị cấp Giấy phép kinh doanh bán lẻ sản phẩm rượu
   - Điều 13. Lập và lưu giữ Giấy phép kinh doanh sản phẩm rượu
-- **Chương IV. CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHÉP SẢN XUẤT RƯỢU, GIẤY PHÉP SẢN XUẤT RƯỢU THỦ CÔNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG KÝ SẢN XUẤT RƯỢU THỦ CÔNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP CÓ GIẤY PHÉP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHÉP KINH DOANH SẢN PHẨM RƯỢU**
+- **Chương IV. CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHẪP SẢN XUẤT RƯỢU, GIẤY PHẪP SẢN XUẤT RƯỢU THỦ CỄNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG Kí SẢN XUẤT RƯỢU THỦ CỄNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP Cể GIẤY PHẪP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHẪP KINH DOANH SẢN PHẨM RƯỢU**
   - Điều 14. Cấp sửa đổi, bổ sung Giấy phép sản xuất rượu công nghiệp, Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh, Giấy xác nhận đăng ký sản xuất rượu thủ công để bán cho các doanh nghiệp có Giấy phép sản xuất rượu để chế biến lại, Giấy phép kinh doanh phân phối, bán buôn, bán lẻ sản phẩm rượu
   - Điều 15. Cấp lại Giấy phép sản xuất rượu công nghiệp, Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh, Giấy xác nhận đăng ký sản xuất rượu thủ công để bán cho các doanh nghiệp có Giấy phép sản xuất rượu để chế biến lại, Giấy phép kinh doanh phân phối, bán buôn, bán lẻ sản phẩm rượu
 - **Chương V. CHẾ ĐỘ BÁO CÁO**
@@ -313,7 +313,7 @@ b) Giấy phép kinh doanh bán lẻ sản phẩm rượu được làm thành n
 
 gửi mỗi tổ chức, cá nhân sản xuất rượu hoặc doanh nghiệp bán buôn sản phẩm rượu khác có tên trong giấy phép (bán sản phẩm cho thương nhân) 01 (một) bản.
 
-### Chương IV. CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHÉP SẢN XUẤT RƯỢU, GIẤY PHÉP SẢN XUẤT RƯỢU THỦ CÔNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG KÝ SẢN XUẤT RƯỢU THỦ CÔNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP CÓ GIẤY PHÉP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHÉP KINH DOANH SẢN PHẨM RƯỢU
+### Chương IV. CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHẪP SẢN XUẤT RƯỢU, GIẤY PHẪP SẢN XUẤT RƯỢU THỦ CỄNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG Kí SẢN XUẤT RƯỢU THỦ CỄNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP Cể GIẤY PHẪP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHẪP KINH DOANH SẢN PHẨM RƯỢU
 
 ##### Điều 14. Cấp sửa đổi, bổ sung Giấy phép sản xuất rượu công nghiệp, Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh, Giấy xác nhận đăng ký sản xuất rượu thủ công để bán cho các doanh nghiệp có Giấy phép sản xuất rượu để chế biến lại, Giấy phép kinh doanh phân phối, bán buôn, bán lẻ sản phẩm rượu
 

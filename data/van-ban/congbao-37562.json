@@ -2892,8 +2892,11 @@
     {
       "kind": "chuong",
       "so": "XII",
-      "tieu_de": "LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI, NGUYÊN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI CÓ QUYỀN LỢI, NGHĨA VỤ LIÊN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG",
-      "vi_tri": "Phần thứ hai"
+      "tieu_de": "LẤY LỜI KHAI NGƯỜI LÀM CHỨNG, NGƯỜI BỊ HẠI,",
+      "vi_tri": "Phần thứ hai",
+      "noi_dung": [
+        "NGUYẤN ĐƠN DÂN SỰ, BỊ ĐƠN DÂN SỰ, NGƯỜI Cể QUYỀN LỢI, NGHĨA VỤ LIẤN QUAN ĐẾN VỤ ÁN, ĐỐI CHẤT VÀ NHẬN DẠNG"
+      ]
     },
     {
       "kind": "dieu",

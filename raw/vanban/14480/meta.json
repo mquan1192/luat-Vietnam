@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14480",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14480&classid=1",
+  "fetched_at": "2026-12-13T19:08:10.022578603Z",
+  "page_sha256": "7eca1ab778806e1e1506606752298722eb915743a1bbe78d1c0580c24864ab95",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "47/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực giống vật nuôi"
+  },
+  "files": [
+    {
+      "name": "14908_nd47cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14908_nd47cp.rtf",
+      "path": "raw/vanban/14480/14908_nd47cp.rtf",
+      "sha256": "cd7f538e7f6c019b78aaa1f3cb104632a7dee553d6fd0d80da5f29a56c9634a6",
+      "bytes": 63577,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -252,7 +252,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG GIAO CHO DOANH NGHIỆP KINH DOANH, KHAI THÁC CẢNG THEO HÌNH THỨC KHÔNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG GIAO CHO DOANH NGHIỆP KINH DOANH, KHAI THÁC CẢNG THEO HÈNH THỨC KHỄNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
+      ]
     },
     {
       "kind": "muc",
@@ -640,8 +642,10 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG ĐỂ THAM GIA DỰ ÁN ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ VÀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG ĐỂ THAM GIA DỰ ÁN ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CỄNG TƯ VÀ QUẢN Lí, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CỄNG TƯ"
+      ]
     },
     {
       "kind": "dieu",

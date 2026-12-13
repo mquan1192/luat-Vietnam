@@ -205,7 +205,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG VIỆC QUẢN LÝ VÀ BẢO VỆ CÔNG TRÌNH HÀNG HẢI"
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG",
+      "noi_dung": [
+        "VIỆC QUẢN Lí VÀ BẢO VỆ CỄNG TRÈNH HÀNG HẢI"
+      ]
     },
     {
       "kind": "dieu",

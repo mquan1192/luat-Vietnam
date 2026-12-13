@@ -63,7 +63,7 @@ fetched_at: 2026-12-13T14:42:59.591077028+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -473,7 +473,7 @@ Kiến nghị cơ quan quản lý nhà nước cho phép cơ sở...............
 
 (Ký, ghi rõ họ tên và đóng dấu)
 
-Phụ lục 4 BÁO CÁO VỀ BẢO VỆ MÔI TRƯỜNG KHI ĐIỀU CHỈNH QUY MÔ, QUY HOẠCH, HOẠT ĐỘNG TRONG KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO (Ban hành kèm theo Thông tư số 35/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) Thông tin chung:
+Phụ lục 4 BÁO CÁO VỀ BẢO VỆ MỄI TRƯỜNG KHI ĐIỀU CHỈNH QUY Mễ, QUY HOẠCH, HOẠT ĐỘNG TRONG KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO (Ban hành kốm theo Thụng tư số 35/2015/TT-BTNMT ngày 30 thỏng 6 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Thụng tin chung:
 
 - Tên chủ đầu tư khu công nghiệp, khu chế xuất, khu công nghệ cao:.................
 
@@ -505,11 +505,11 @@ Phụ lục 4 BÁO CÁO VỀ BẢO VỆ MÔI TRƯỜNG KHI ĐIỀU CHỈNH QUY M
 
 4. Kết luận, kiến nghị, cam kết ĐẠI DIỆN CHỦ ĐẦU TƯ (Ký, ghi rõ họ tên và đóng dấu)
 
-Phụ lục 5 BÁO CÁO CÔNG TÁC BẢO VỆ MÔI TRƯỜNG KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO (Ban hành kèm theo Thông tư số 35/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) ỦY BAN NHÂN DÂN TỈNH...
+Phụ lục 5 BÁO CÁO CỄNG TÁC BẢO VỆ MỄI TRƯỜNG KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO (Ban hành kốm theo Thụng tư số 35/2015/TT-BTNMT ngày 30 thỏng 6 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) ỦY BAN NHÂN DÂN TỈNH...
 
-TÊN BAN QUẢN LÝ CÁC KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO
+TẤN BAN QUẢN Lí CÁC KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO
 
-BÁO CÁO CÔNG TÁC BẢO VỆ MÔI TRƯỜNG KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO
+BÁO CÁO CỄNG TÁC BẢO VỆ MỄI TRƯỜNG KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO
 
 Tháng....., năm.....
 
@@ -529,7 +529,7 @@ E-mail:
 
 - Tình hình hoạt động tại các khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao (căn cứ số liệu tại Bảng 5a, 5b).
 
-II. HIỆN TRẠNG MÔI TRƯỜNG TẠI CÁC KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO
+II. HIỆN TRẠNG MỄI TRƯỜNG TẠI CÁC KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO
 
 1. Đánh giá hiện trạng môi trường không khí, tiếng ồn tại các khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao và so sánh với các quy chuẩn kỹ thuật môi trường. Đánh giá diễn biến so với (những) năm trước, biểu thị bằng biểu đồ so sánh.
 
@@ -545,7 +545,7 @@ II. HIỆN TRẠNG MÔI TRƯỜNG TẠI CÁC KHU KINH TẾ, KHU CÔNG NGHIỆP, 
 
 (Lưu ý: việc đánh giá hiện trạng môi trường tại các khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao phải căn cứ vào báo cáo kết quả quan trắc và công tác bảo vệ môi trường quy định tại Khoản 4 Điều 15 Thông tư này).
 
-III. HOẠT ĐỘNG BẢO VỆ MÔI TRƯỜNG TẠI CÁC KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO
+III. HOẠT ĐỘNG BẢO VỆ MỄI TRƯỜNG TẠI CÁC KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO
 
 1. Việc xây dựng và thực hiện quy chế phối hợp bảo vệ môi trường khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao trên địa bàn; phổ biến và hướng dẫn việc thực hiện pháp luật bảo vệ môi trường; tình hình hoạt động của bộ phận chuyên trách về bảo vệ môi trường.
 
@@ -589,9 +589,9 @@ TT
 
 Khí thải Nước thải Tổng Loại hình lượng Biện pháp Tổng lượng Tên cơ sản xuất chất thải Biện xử lý nước Lượng nước thải TT KCN/KCX/KCNC sở hoạt chính/quy rắn phát Đấu nối vào thải khác khí thải pháp phát sinh động mô công sinh HTXLNTTT (tự xử lý, phát sinh xử lý (m3/ngày suất (tấn/ đêm) chuyển giao) năm) KCN A Cơ sở 1 Cơ sở 2 … KCN B Cơ sở 1 Cơ sở 2 … KCN C Cơ sở 1 Cơ sở 2 … … Bảng 5c. Danh sách cơ sở hoạt động trong các khu công nghiệp, khu chế xuất, khu công nghệ cao trên địa bàn
 
-Phụ lục 6 BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CÔNG TÁC BẢO VỆ MÔI TRƯỜNG KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO (Ban hành kèm theo Thông tư số 35/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) TÊN BAN QUẢN LÝ CÁC KHU KINH TẾ, KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO Tên chủ đầu tư xây dựng và kinh doanh hạ tầng
+Phụ lục 6 BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CỄNG TÁC BẢO VỆ MỄI TRƯỜNG KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO (Ban hành kốm theo Thụng tư số 35/2015/TT-BTNMT ngày 30 thỏng 6 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) TẤN BAN QUẢN Lí CÁC KHU KINH TẾ, KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO Tờn chủ đầu tư xõy dựng và kinh doanh hạ tầng
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CÔNG TÁC BẢO VỆ MÔI TRƯỜNG KHU CÔNG NGHIỆP, KHU CHẾ XUẤT, KHU CÔNG NGHỆ CAO
+BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CỄNG TÁC BẢO VỆ MỄI TRƯỜNG KHU CỄNG NGHIỆP, KHU CHẾ XUẤT, KHU CỄNG NGHỆ CAO
 
 CƠ QUAN CHỦ TRÌ
 
@@ -649,7 +649,7 @@ III. CÔNG TÁC BẢO VỆ MÔI TRƯỜNG
 
 4. Tổng lượng chất thải rắn thông thường/nguy hại phát sinh và được xử lý.
 
-IV. CÔNG TÁC PHÒNG NGỪA, ỨNG PHÓ VÀ KHẮC PHỤC SỰ CỐ MÔI TRƯỜNG
+IV. CỄNG TÁC PHỀNG NGỪA, ỨNG PHỂ VÀ KHẮC PHỤC SỰ CỐ MỄI TRƯỜNG
 
 1. Việc xây dựng kế hoạch phòng ngừa, ứng phó và khắc phục sự cố môi trường
 

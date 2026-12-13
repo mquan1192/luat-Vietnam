@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12033",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12033&classid=1",
+  "fetched_at": "2026-12-13T19:21:13.850602517Z",
+  "page_sha256": "87719413c015478c5372d3c2489c793d083d76300a93f7f00d41ac2fec51e079",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "79/2003/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế thực hiện dân chủ ở xã"
+  },
+  "files": [
+    {
+      "name": "12345_nd79cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12345_nd79cp.rtf",
+      "path": "raw/vanban/12033/12345_nd79cp.rtf",
+      "sha256": "6e04389d0010e81452c6fe507f0297d18bf47904e28458dd66c52b7b3e07bb4a",
+      "bytes": 50828,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T14:59:37.904099076+00:00
   - Điều 3. Các trường hợp được miễn giấy phép nhập khẩu
   - Điều 4. Hiệu lực của giấy phép nhập khẩu
   - Điều 5. Lệ phí cấp, cấp lại giấy phép nhập khẩu
-- **Chương II. THỦ TỤC CẤP GIẤY PHÉP NHẬP KHẨU ĐỐI VỚI THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN**
+- **Chương II. THỦ TỤC CẤP GIẤY PHẪP NHẬP KHẨU ĐỐI VỚI THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN**
   - Điều 6. Điều kiện nhập khẩu
   - Điều 7. Cơ quan cấp giấy phép nhập khẩu
   - Điều 8. Thủ tục cấp giấy phép nhập khẩu
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T14:59:37.904099076+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -120,7 +120,7 @@ _18/2014/TT-BTTTT · Chương I_
 
 Người nhập khẩu có nghĩa vụ nộp lệ phí cấp hoặc cấp lại giấy phép nhập khẩu theo quy định của pháp luật hiện hành.
 
-### Chương II. THỦ TỤC CẤP GIẤY PHÉP NHẬP KHẨU ĐỐI VỚI THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN
+### Chương II. THỦ TỤC CẤP GIẤY PHẪP NHẬP KHẨU ĐỐI VỚI THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN
 
 ##### Điều 6. Điều kiện nhập khẩu
 
@@ -224,7 +224,7 @@ BỘ TRƯỞNG
 
 Nguyễn Bắc Son
 
-Phụ lục I DANH MỤC THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN PHẢI CÓ GIẤY PHÉP NHẬP KHẨU (Ban hành kèm theo Thông tư số 18/2014/TT-BTTTT ngày 26/11/2014 của Bộ Thông tin và Truyền thông) Mã hàng Mô tả hàng hóa
+Phụ lục I DANH MỤC THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN PHẢI Cể GIẤY PHẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư số 18/2014/TT-BTTTT ngày 26/11/2014 của Bộ Thụng tin và Truyền thụng) Mó hàng Mụ tả hàng húa
 
 1. Thiết bị phát, thu - phát sóng vô tuyến điện có băng tần số nằm trong khoảng từ 9 KHz đến 400 GHz và có công suất từ 60mW trở lên 1.1. Thiết bị phát, thu - phát sóng vô tuyến điện dùng trong các nghiệp vụ thông tin vô tuyến điện cố định hoặc di động mặt đất
 
@@ -306,7 +306,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ...., ngày.... tháng.... năm 201...
 
-ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN
+ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN
 
 Kính gửi: Cục Viễn thông
 
@@ -358,7 +358,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ...., ngày.... tháng.... năm 201...
 
-ĐƠN ĐỀ NGHỊ CẤP LẠI GIẤY PHÉP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN
+ĐƠN ĐỀ NGHỊ CẤP LẠI GIẤY PHẪP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN
 
 Kính gửi: Cục Viễn thông
 
@@ -380,7 +380,7 @@ NGƯỜI NHẬP KHẨU
 
 (Ký, ghi rõ họ tên, đóng dấu)
 
-Phụ lục III MẪU GIẤY PHÉP NHẬP KHẨU (Ban hành kèm theo Thông tư số 18/2014/TT-BTTTT ngày 26/11/2014 của Bộ Thông tin và Truyền thông) BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỤC VIỄN THÔNG Số:
+Phụ lục III MẪU GIẤY PHẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư số 18/2014/TT-BTTTT ngày 26/11/2014 của Bộ Thụng tin và Truyền thụng) BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỤC VIỄN THỄNG Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -390,7 +390,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Hà Nội, ngày..... tháng..... năm 201...
 
-GIẤY PHÉP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SÓNG VÔ TUYẾN ĐIỆN
+GIẤY PHẪP NHẬP KHẨU THIẾT BỊ PHÁT, THU - PHÁT SỂNG Vễ TUYẾN ĐIỆN
 
 (Có giá trị đến hết ngày.../.../201...)
 

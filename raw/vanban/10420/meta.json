@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10420",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10420&classid=1",
+  "fetched_at": "2026-12-13T19:27:23.683668327Z",
+  "page_sha256": "b3f833d3a386126f66ea2323666db3e676c1f645eeb026e6c085d705b3835a3e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2002/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ về việc điều chỉnh địa giới hành chính phường Vĩnh Hải để thành lập phường Vĩnh Hoà, thành phố Nha Trang, tỉnh Khánh Hoà"
+  },
+  "files": [
+    {
+      "name": "10634_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10634_nd22cp.rtf",
+      "path": "raw/vanban/10420/10634_nd22cp.rtf",
+      "sha256": "ee63523507a2d8ba04b7e07a0c1bf73d4d108f5a2466e162831da5f48ff456eb",
+      "bytes": 8960,
+      "content_type": "text/rtf"
+    }
+  ]
+}

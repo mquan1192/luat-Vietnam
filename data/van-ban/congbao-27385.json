@@ -560,8 +560,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "ĐẠI LÝ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "ĐẠI Lí DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CỄNG CỘNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -595,8 +597,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG CỦA TỔ CHỨC CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG CỦA CƠ QUAN, TỔ CHỨC",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "CẤP GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG CỦA TỔ CHỨC CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CHUYẤN DÙNG",
+        "CỦA CƠ QUAN, TỔ CHỨC"
+      ]
     },
     {
       "kind": "dieu",
@@ -1383,7 +1388,7 @@
         "Mẫu số 02",
         "| (Tên doanh nghiệp) Số:......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ THAY ĐỔI NỘI DUNG",
-        "GIẤY PHÉP CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG",
+        "GIẤY PHẪP CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ Kí SỐ CỄNG CỘNG",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Căn cứ Luật Giao dịch điện tử ngày 29 tháng 11 năm 2005;",
         "Căn cứ Nghị định số.../2018/NĐ-CP ngày... tháng... năm 2018 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
@@ -1449,7 +1454,7 @@
         "CỦA DOANH NGHIỆP",
         "(Ký, ghi rõ họ tên, chức danh và đóng dấu)",
         "Mẫu số 05",
-        "| BỘ THÔNG TIN VÀ TRUYỀN THÔNG Số: /GP-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
+        "| Bệ̃ THỄNG TIN VÀ TRUYẤ̀N THỄNG Số: /GP-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
         "GIẤY PHÉP",
         "CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG",
         "(Có giá trị đến hết ngày.../.../....)",
@@ -1507,7 +1512,7 @@
         "Mẫu số 07",
         "| (Tên cơ quan, tổ chức) Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ THAY ĐỔI NỘI DUNG",
-        "GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG CỦA TỔ CHỨC CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG",
+        "GIẤY CHỨNG NHẬN ĐĂNG Kí HOẠT ĐỘNG CỦA Tễ̉ CHỨC CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ Sễ́ CHUYẤN DÙNG",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Căn cứ Luật Giao dịch điện tử ngày 29 tháng 11 năm 2005;",
         "Căn cứ Nghị định số... ngày... tháng... năm 2018 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
@@ -1545,7 +1550,7 @@
         "(Cơ quan, tổ chức) cam kết chịu trách nhiệm về tính chính xác của các thông tin cung cấp nêu trên cùng các tài liệu kèm theo và cam kết tuân thủ các quy định của pháp luật về chữ ký số, dịch vụ chứng thực chữ ký số và pháp luật có liên quan./.",
         "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA CƠ QUAN, TỔ CHỨC (Ký, ghi rõ họ tên, chức danh và đóng dấu) |",
         "Mẫu số 09",
-        "| BỘ THÔNG TIN VÀ TRUYỀN THÔNG Số: /GCN-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
+        "| Bệ̃ THỄNG TIN VÀ TRUYẤ̀N THỄNG Số: /GCN-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
         "GIẤY CHỨNG NHẬN ĐĂNG KÝ HOẠT ĐỘNG",
         "CỦA TỔ CHỨC CUNG CẤP DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CHUYÊN DÙNG",
         "(Có giá trị đến hết ngày.../.../....)",
@@ -1565,7 +1570,7 @@
         "Mẫu số 10",
         "| (Tên cơ quan, tổ chức) Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN",
-        "ĐỦ ĐIỀU KIỆN ĐẢM BẢO AN TOÀN CHO CHỮ KÝ SỐ CHUYÊN DÙNG",
+        "ĐỦ ĐIỀU KIẬ́N ĐẢM BẢO AN TOÀN CHO CHỮ Kí Sễ́ CHUYẤN DÙNG",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Căn cứ Luật giao dịch điện tử ngày 29 tháng 11 năm 2005;",
         "Căn cứ Nghị định số.../2018/NĐ-CP ngày... tháng... năm 2018 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
@@ -1591,7 +1596,7 @@
         "Mẫu số 11",
         "| (Tên cơ quan, tổ chức) Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ THAY ĐỔI NỘI DUNG GIẤY CHỨNG NHẬN",
-        "ĐỦ ĐIỀU KIỆN ĐẢM BẢO AN TOÀN CHO CHỮ KÝ SỐ CHUYÊN DÙNG",
+        "ĐỦ ĐIỀU KIẬ́N ĐẢM BẢO AN TOÀN CHO CHỮ Kí Sễ́ CHUYẤN DÙNG",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Căn cứ Luật giao dịch điện tử ngày 29 tháng 11 năm 2005;",
         "Căn cứ Nghị định số.../2018/NĐ-CP ngày tháng năm 2018 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
@@ -1609,8 +1614,8 @@
         "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA CƠ QUAN, TỔ CHỨC (Ký, ghi rõ họ tên, chức danh và đóng dấu) |",
         "Mẫu số 12",
         "| (Tên cơ quan, tổ chức) Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
-        "ĐƠN ĐỀ NGHỊ CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN",
-        "ĐẢM BẢO AN TOÀN CHO CHỮ KÝ SỐ CHUYÊN DÙNG",
+        "ĐƠN ĐỀ NGHỊ CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIẬ́N",
+        "ĐẢM BẢO AN TOÀN CHO CHỮ Kí Sễ́ CHUYẤN DÙNG",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Căn cứ Luật giao dịch điện tử ngày 29 tháng 11 năm 2005;",
         "Căn cứ Nghị định số.../2018/NĐ-CP ngày tháng năm 2018 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
@@ -1628,7 +1633,7 @@
         "(Tên tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng) cam kết chịu trách nhiệm về tính chính xác của các thông tin cung cấp nêu trên cùng các tài liệu kèm theo và cam kết tuân thủ các quy định của pháp luật về chữ ký số, dịch vụ chứng thực chữ ký số và pháp luật có liên quan./.",
         "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA CƠ QUAN, TỔ CHỨC (Ký, ghi rõ họ tên, chức danh và đóng dấu) |",
         "Mẫu số 13",
-        "| BỘ THÔNG TIN VÀ TRUYỀN THÔNG Số: /GCN-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
+        "| Bệ̃ THỄNG TIN VÀ TRUYẤ̀N THỄNG Số: /GCN-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
         "GIẤY CHỨNG NHẬN",
         "ĐỦ ĐIỀU KIỆN ĐẢM BẢO AN TOÀN CHO CHỮ KÝ SỐ CHUYÊN DÙNG",
         "(Có giá trị đến hết ngày.../.../....)",
@@ -1678,7 +1683,7 @@
         "(Tên tổ chức/cá nhân) cam kết chịu trách nhiệm về tính chính xác của thông tin cung cấp nêu trên cùng các tài liệu kèm theo và cam kết tuân thủ các quy định của pháp luật về chữ ký số, dịch vụ chứng thực chữ ký số và pháp luật có liên quan./.",
         "|  | (CÁ NHÂN/NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC) (Ký, ghi rõ họ tên, chức danh và đóng dấu đối với tổ chức) |",
         "Mẫu số 15",
-        "| BỘ THÔNG TIN VÀ TRUYỀN THÔNG Số: /GP-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
+        "| Bệ̃ THỄNG TIN VÀ TRUYẤ̀N THỄNG Số: /GP-BTTTT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày... tháng... năm... |",
         "GIẤY PHÉP",
         "SỬ DỤNG CHỨNG THƯ SỐ NƯỚC NGOÀI TẠI VIỆT NAM",
         "(Có giá trị đến hết ngày.../.../....)",

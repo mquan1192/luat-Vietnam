@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8913",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8913&classid=1",
+  "fetched_at": "2026-12-13T19:30:27.480929879Z",
+  "page_sha256": "61366f3d26fc38bda0d91b563006e23b5990be78614a43d18c74014c988116d0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về ban hành Quy chế Quản lý và sử dụng nguồn hỗ trợ phát triển chính thức"
+  },
+  "files": [
+    {
+      "name": "9048_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9048_nd17cp.rtf",
+      "path": "raw/vanban/8913/9048_nd17cp.rtf",
+      "sha256": "4d6fbf3722c42758fb647a5c74d460b42e9e676ca873ba941bb6786e29b0d289",
+      "bytes": 138717,
+      "content_type": "text/rtf"
+    }
+  ]
+}

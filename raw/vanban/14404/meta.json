@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14404",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14404&classid=1",
+  "fetched_at": "2026-12-13T19:08:50.032104144Z",
+  "page_sha256": "ae24af6849ae31d216517c90571c53e4df6babe3bf941936269f7ccd96af4551",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "14821_nd28cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14821_nd28cp.rtf",
+      "path": "raw/vanban/14404/14821_nd28cp.rtf",
+      "sha256": "c17437c22e93a6627d6074506e142b4f771e513cdd2ce7479e71550daadff55b",
+      "bytes": 281256,
+      "content_type": "text/rtf"
+    }
+  ]
+}

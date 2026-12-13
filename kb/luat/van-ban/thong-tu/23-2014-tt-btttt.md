@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T14:50:37.810625759+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -899,7 +899,7 @@ Ghi rõ tên nhà xuất bản dự kiến thành lập.
 
 Ghi rõ tên cơ quan, tổ chức đề nghị cấp phép thành lập nhà xuất bản.
 
-Mẫu số 04 - Phụ lục I (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN (NẾU CÓ)... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN, TỔ CHỨC ĐỀ NGHỊ....
+Mẫu số 04 - Phụ lục I (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CƠ QUAN CHỦ QUẢN (NẾU Cể)... CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN, TỔ CHỨC ĐỀ NGHỊ....
 
 Độc lập - Tự do - Hạnh phúc Số:......../...... (nếu có) ......, ngày........ tháng........ năm........
 
@@ -1577,7 +1577,7 @@ NGƯỜI ĐỨNG ĐẦU CƠ QUAN/TỔ CHỨC
 
 Mẫu số 15 - Phụ lục I (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông)
 
-TÊN CƠ QUAN CHỦ QUẢN.....(1) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM (2) TÊN CƠ QUAN CẤP GIẤY PHÉP....
+TẤN CƠ QUAN CHỦ QUẢN.....(1) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM (2) TẤN CƠ QUAN CẤP GIẤY PHẪP....
 
 Độc lập - Tự do - Hạnh phúc Số:......../GP-(3) ......, ngày...... tháng....... năm......
 
@@ -1833,7 +1833,7 @@ Chúng tôi cam kết và chịu trách nhiệm trước pháp luật về việ
 
 NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
-(Ký, ghi rõ họ tên và đóng dấu) Mẫu số 04 - Phụ lục II (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN(1) TÊN CƠ QUAN CẤP GIẤY PHÉP (2)
+(Ký, ghi rừ họ tờn và đóng dấu) Mẫu số 04 - Phụ lục II (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CƠ QUAN CHỦ QUẢN(1) TẤN CƠ QUAN CẤP GIẤY PHẪP (2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1939,7 +1939,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (2) Liệt kê hồ sơ kèm theo đơn quy định tại Khoản 3 Điều 34 Luật Xuất bản.
 
-Mẫu số 06 - Phụ lục II (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN (1) TÊN CƠ QUAN CẤP GIẤY PHÉP (2)
+Mẫu số 06 - Phụ lục II (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CƠ QUAN CHỦ QUẢN (1) TẤN CƠ QUAN CẤP GIẤY PHẪP (2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2021,7 +2021,7 @@ TÊN CƠ SỞ CHẾ BẢN, IN VÀ GIA CÔNG SAU IN:……………
 
 (Dùng cho cơ sở chế bản, in và gia công sau in)
 
-GHI CHÉP, QUẢN LÝ ẤN PHẨM NHẬN CHẾ BẢN, IN VÀ GIA CÔNG SAU IN
+GHI CHẪP, QUẢN Lí ẤN PHẨM NHẬN CHẾ BẢN, IN VÀ GIA CỄNG SAU IN
 
 SỔ
 
@@ -2163,7 +2163,7 @@ Giấy phép này có hiệu lực kể từ ngày ký./.
 
 CỤC TRƯỞNG
 
-(Ký tên, ghi rõ họ và tên, đóng dấu) Mẫu số 04 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN (NẾU CÓ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ SỞ NHẬP KHẨU Độc lập - Tự do - Hạnh phúc Số:........./........ (nếu có) ......, ngày....... tháng....... năm.........
+(Ký tờn, ghi rừ họ và tờn, đóng dấu) Mẫu số 04 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CƠ QUAN CHỦ QUẢN (NẾU Cể) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ SỞ NHẬP KHẨU Độc lập - Tự do - Hạnh phỳc Số:........./........ (nếu cú) ......, ngày....... thỏng....... năm.........
 
 ĐƠN ĐĂNG KÝ
 
@@ -2227,9 +2227,9 @@ DANH MỤC XUẤT BẢN PHẨM NHẬP KHẨU ĐỂ KINH DOANH
 
 (Kèm theo Đơn đăng ký nhập khẩu xuất bản phẩm để kinh doanh số:............./........ ngày......... tháng......... năm.........) I- PHẦN GHI CỦA CƠ SỞ NHẬP KHẨU
 
-TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ SỞ NHẬP KHẨU XUẤT BẢN PHẨM
+TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ SỞ NHẬP KHẨU XUẤT BẢN PHẨM
 
-Mẫu số 05 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) Mẫu số 06 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CỤC XUẤT BẢN, IN VÀ PHÁT HÀNH Độc lập - Tự do - Hạnh phúc Số: .........../............
+Mẫu số 05 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) Mẫu số 06 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM CỤC XUẤT BẢN, IN VÀ PHÁT HÀNH Độc lập - Tự do - Hạnh phỳc Số: .........../............
 
 Hà Nội, ngày.......... tháng.......... năm..........
 
@@ -2279,7 +2279,7 @@ Nơi nhận:
 
 CỤC TRƯỞNG
 
-(Ký tên, ghi rõ họ và tên, đóng dấu) Mẫu số 07 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN TC/CÁ NHÂN ĐỀ NGHỊ
+(Ký tờn, ghi rừ họ và tờn, đóng dấu) Mẫu số 07 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN TC/CÁ NHÂN ĐỀ NGHỊ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2359,7 +2359,7 @@ DANH MỤC XUẤT BẢN PHẨM NHẬP KHẨU KHÔNG KINH DOANH
 
 (Kèm theo Đơn đề nghị cấp giấy phép nhập khẩu xuất bản phẩm không kinh doanh, ngày......... tháng......... năm.........)
 
-TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN TỔ CHỨC/CÁ NHÂN ĐỀ NGHỊ...
+TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN TỔ CHỨC/CÁ NHÂN ĐỀ NGHỊ...
 
 Mẫu số 08 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) Mẫu số 09 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN ...
 
@@ -2409,7 +2409,7 @@ CỤC TRƯỞNG/GIÁM ĐỐC
 
 (Ký tên, ghi rõ họ và tên, đóng dấu) Chú thích:
 
-(1) Chữ viết tắt tên cơ quan có thẩm quyền cấp phép Mẫu số 10 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN (NẾU CÓ)... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC, CÁ NHÂN ĐỀ NGHỊ...
+(1) Chữ viết tắt tờn cơ quan cú thẩm quyền cấp phộp Mẫu số 10 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN (NẾU Cể)... CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC, CÁ NHÂN ĐỀ NGHỊ...
 
 Độc lập - Tự do - Hạnh phúc Số:....../...... (nếu có) ......, ngày......... tháng......... năm...........
 
@@ -2527,7 +2527,7 @@ Chú thích:
 
 Mẫu số 13 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông)
 
-TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ SỞ ĐỀ NGHỊ
+TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ SỞ ĐỀ NGHỊ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2701,7 +2701,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (2) Mẫu quyết định này áp dụng đối với cơ sở hoạt động kinh doanh nhập khẩu xuất bản phẩm.
 
-Mẫu số 16 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ SỞ NHẬP KHẨU, PHÁT HÀNH
+Mẫu số 16 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ SỞ NHẬP KHẨU, PHÁT HÀNH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2785,7 +2785,7 @@ TÊN CQ, TC CHỦ QUẢN (NẾU CÓ)...
 
 TÊN CƠ SỞ NHẬP KHẨU XUẤT BẢN PHẨM...
 
-Mẫu số 17 - Phụ lục III (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) Mẫu số 01 - Phụ lục IV (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+Mẫu số 17 - Phụ lục III (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) Mẫu số 01 - Phụ lục IV (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -2835,7 +2835,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 Mẫu số 02 - Phụ lục IV (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông)
 
-TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CQ, TC ĐỀ NGHỊ CẤP PHÉP
+TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CQ, TC ĐỀ NGHỊ CẤP PHẪP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3041,7 +3041,7 @@ của Bộ Thông tin và Truyền thông) Ngày, tháng, năm Nội dung điề
 
 ............................................
 
-Mẫu số 01 - Phụ lục V (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ QUAN, ĐƠN VỊ/CÁ NHÂN
+Mẫu số 01 - Phụ lục V (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ QUAN, ĐƠN VỊ/CÁ NHÂN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3069,7 +3069,7 @@ NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
 (Ký, ghi rõ họ tên, đóng dấu) Mẫu số 02 - Phụ lục V (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông)
 
-TÊN CQ, TC CHỦ QUẢN (NẾU CÓ) TÊN CƠ QUAN, ĐƠN VỊ/CÁ NHÂN
+TẤN CQ, TC CHỦ QUẢN (NẾU Cể) TẤN CƠ QUAN, ĐƠN VỊ/CÁ NHÂN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3119,7 +3119,7 @@ Hoạt động xuất bản/phát hành xuất bản phẩm điện tử
 
 NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
 
-(Ký tên, ghi rõ họ và tên, đóng dấu) Mẫu số 03 - Phụ lục V (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CỤC XUẤT BẢN, IN VÀ PHÁT HÀNH Độc lập - Tự do - Hạnh phúc Số: ..... /XN-CXBIPH Hà Nội, ngày......... tháng......... năm........
+(Ký tờn, ghi rừ họ và tờn, đóng dấu) Mẫu số 03 - Phụ lục V (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) BỘ THỄNG TIN VÀ TRUYỀN THỄNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM CỤC XUẤT BẢN, IN VÀ PHÁT HÀNH Độc lập - Tự do - Hạnh phỳc Số: ..... /XN-CXBIPH Hà Nội, ngày......... thỏng......... năm........
 
 GIẤY XÁC NHẬN
 
@@ -3329,7 +3329,7 @@ Tên viết tắt của đơn vị báo cáo.
 
 Mẫu số 03 - Phụ lục VI (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông)
 
-TÊN CƠ QUAN CHỦ QUẢN (NẾU CÓ)... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN ĐƠN VỊ BÁO CÁO...
+TẤN CƠ QUAN CHỦ QUẢN (NẾU Cể)... CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN ĐƠN VỊ BÁO CÁO...
 
 Độc lập - Tự do - Hạnh phúc /BC- (1) Số:
 
@@ -3565,7 +3565,7 @@ NGƯỜI ĐỨNG ĐẦU CƠ SỞ PHÁT HÀNH
 
 (5) Cơ sở phát hành xuất bản phẩm có nhiều chi nhánh, địa điểm kinh doanh, phải tổng hợp số liệu, kết quả để báo cáo.
 
-Mẫu số 06 - Phụ lục VI (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CƠ QUAN CHỦ QUẢN (NẾU CÓ) TÊN ĐƠN VỊ BÁO CÁO..............................
+Mẫu số 06 - Phụ lục VI (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CƠ QUAN CHỦ QUẢN (NẾU Cể) TẤN ĐƠN VỊ BÁO CÁO..............................
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3665,7 +3665,7 @@ Triệu đồng Người Điểm .........., ngày......... tháng......... năm
 
 NGƯỜI ĐỨNG ĐẦU CƠ SỞ PHÁT HÀNH
 
-(Ký tên và đóng dấu) Mẫu số 07 - Phụ lục VI (Ban hành kèm theo Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông) TÊN CQ, TC CHỦ QUẢN TÊN VĂN PHÒNG ĐẠI DIỆN
+(Ký tờn và đóng dấu) Mẫu số 07 - Phụ lục VI (Ban hành kốm theo Thụng tư số 23/2014/TT-BTTTT ngày 29 thỏng 12 năm 2014 của Bộ trưởng Bộ Thụng tin và Truyền thụng) TẤN CQ, TC CHỦ QUẢN TẤN VĂN PHỀNG ĐẠI DIỆN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -3741,7 +3741,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 BÁO CÁO
 
-Công tác quản lý nhà nước về hoạt động xuất bản(1) Từ ngày..... tháng...... đến..... tháng.... năm…. (2) I. TÌNH HÌNH HOẠT ĐỘNG TRONG CÁC LĨNH VỰC XUẤT BẢN, PHÁT HÀNH XUẤT BẢN PHẨM(3) Tổng hợp, đánh giá tình hình chung về hoạt động sản xuất, kinh doanh, đầu tư, nguồn nhân lực... và việc chấp hành các quy định của pháp luật của các đơn vị trên địa bàn II. TÌNH HÌNH THỰC HIỆN CÔNG TÁC QUẢN LÝ NHÀ NƯỚC TRONG CÁC LĨNH VỰC XUẤT BẢN, PHÁT HÀNH XUẤT BẢN PHẨM
+Cụng tỏc quản lý nhà nước về hoạt động xuất bản(1) Từ ngày..... thỏng...... đến..... thỏng.... năm…. (2) I. TÈNH HÈNH HOẠT ĐỘNG TRONG CÁC LĨNH VỰC XUẤT BẢN, PHÁT HÀNH XUẤT BẢN PHẨM(3) Tổng hợp, đánh giỏ tỡnh hỡnh chung về hoạt động sản xuất, kinh doanh, đầu tư, nguồn nhõn lực... và việc chấp hành cỏc quy định của phỏp luật của cỏc đơn vị trờn địa bàn II. TÈNH HÈNH THỰC HIỆN CỄNG TÁC QUẢN Lí NHÀ NƯỚC TRONG CÁC LĨNH VỰC XUẤT BẢN, PHÁT HÀNH XUẤT BẢN PHẨM
 
 1. Công tác xây dựng văn bản quy phạm pháp luật
 

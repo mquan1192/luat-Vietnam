@@ -73,7 +73,7 @@ BỘ TRƯỞNG
 
 Cao Đức Phát
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

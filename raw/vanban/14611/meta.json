@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14611",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14611&classid=1",
+  "fetched_at": "2026-12-13T19:06:56.737124349Z",
+  "page_sha256": "111de5e55303de0d88931485a599429516fa1c0334c155921cab51297831bca9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "79/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về điều kiện đăng ký và hoạt động của đại lý làm thủ tục hải quan"
+  },
+  "files": [
+    {
+      "name": "15052_nd79cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15052_nd79cp.rtf",
+      "path": "raw/vanban/14611/15052_nd79cp.rtf",
+      "sha256": "1d503602eafda1a5509de63367562680fbf21a2297720c2443650ac7d7ee8a38",
+      "bytes": 33905,
+      "content_type": "text/rtf"
+    }
+  ]
+}

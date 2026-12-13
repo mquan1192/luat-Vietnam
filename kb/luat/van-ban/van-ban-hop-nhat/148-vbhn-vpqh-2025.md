@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:43:41.406740703+00:00
   - Điều 20. Hành vi can thiệp vào việc giải quyết vụ án, vụ việc
   - Điều 21. Hành vi xúc phạm, xâm hại đến sự tôn nghiêm, uy tín của Tòa án; xúc phạm danh dự, nhân phẩm, uy tín, xâm hại sức khỏe của người có thẩm quyền hoặc những người khác thực hiện nhiệm vụ theo yêu cầu của Tòa án
   - Điều 22. Hành vi đưa tin sai sự thật
-- **Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
+- **Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIẤN TỀA, PHIẤN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
   - Điều 23. Hành vi vi phạm nội quy phiên tòa, phiên họp
   - Điều 24. Hành vi khác cản trở hoạt động tố tụng
 - **Chương III. THẨM QUYỀN, THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH**
@@ -500,7 +500,7 @@ d) Buộc nộp lại số lợi bất hợp pháp có được do thực hiện
 
 7. Hành vi đăng, phát nội dung thông tin sai sự thật trên báo chí nhằm cản trở hoạt động tố tụng của Tòa án thì bị xử phạt theo quy định của pháp luật về xử phạt vi phạm hành chính trong hoạt động báo chí.
 
-#### Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIÊN TÒA, PHIÊN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+#### Mục 3. HÀNH VI VI PHẠM NỘI QUY PHIẤN TỀA, PHIẤN HỌP; HÀNH VI KHÁC CẢN TRỞ HOẠT ĐỘNG TỐ TỤNG; HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
 
 ##### Điều 23. Hành vi vi phạm nội quy phiên tòa, phiên họp
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15700",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15700&classid=1",
+  "fetched_at": "2026-12-13T19:01:59.628389625Z",
+  "page_sha256": "fdfb8e15d04c651dfb5e2e7fd7e95fbfe29381df0aa56886dcb722f50ca7c9bc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "89/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về nhãn hàng hoá"
+  },
+  "files": [
+    {
+      "name": "16199_nd89cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16199_nd89cp.doc",
+      "path": "raw/vanban/15700/16199_nd89cp.doc",
+      "sha256": "b429ca3a9bce7ce037b0d1ebd173598e1d06e7f84b42d38265b9aa011e6721f1",
+      "bytes": 386048,
+      "content_type": "application/msword"
+    }
+  ]
+}

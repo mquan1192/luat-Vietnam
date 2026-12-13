@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2325",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2325&classid=1",
+  "fetched_at": "2026-12-13T19:36:08.967962915Z",
+  "page_sha256": "b89b375e03e170e3123f47a9a19fbacd74fc8d83f94a10a3533a604616bfc627",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "177/CP",
+    "Trích yếu": "Nghị định về việc ban hành Điều lệ Quản lý đầu tư và xây dựng"
+  },
+  "files": [
+    {
+      "name": "2325_nd177cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2325_nd177cp.rtf",
+      "path": "raw/vanban/2325/2325_nd177cp.rtf",
+      "sha256": "d7ed01610187272c7ca8c5bf12f75c93c7e6518beace2ec50603539bd19904e8",
+      "bytes": 117948,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13669",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13669&classid=1",
+  "fetched_at": "2026-12-13T19:10:00.756490208Z",
+  "page_sha256": "233b18daa5002206908be5575a1b037d6d0111d0b890cc9d7b5b8ac6a3c6e9fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "212/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập phường, xã thuộc thành phố Vũng Tàu và huyện Châu Đức, tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "14068_nd212cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14068_nd212cp.rtf",
+      "path": "raw/vanban/13669/14068_nd212cp.rtf",
+      "sha256": "cf6f50985160043bdda0bddc6c490265ee6d16c6efa193236bf7fc325360f9c6",
+      "bytes": 13339,
+      "content_type": "text/rtf"
+    }
+  ]
+}

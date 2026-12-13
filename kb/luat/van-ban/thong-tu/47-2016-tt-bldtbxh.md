@@ -70,8 +70,8 @@ fetched_at: 2026-12-13T14:39:59.780312950+00:00
 - **Mục 2. HOẠT ĐỘNG HỢP TÁC QUỐC TẾ**
   - Điều 32. Nhiệm vụ và quyền hạn của trường trung cấp trong hoạt động hợp tác quốc tế
   - Điều 33. Quản lý hoạt động hợp tác quốc tế
-- **Chương IV. GIÁO VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG TRUNG CẤP**
-- **Mục 1. GIÁO VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG**
+- **Chương IV. GIÁO VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG TRUNG CẤP**
+- **Mục 1. GIÁO VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG**
   - Điều 34. Giáo viên trong trường trung cấp
   - Điều 35. Nhiệm vụ và quyền hạn của giáo viên
   - Điều 36. Nhiệm vụ và quyền của cán bộ quản lý, viên chức, người lao động
@@ -966,9 +966,9 @@ _47/2016/TT-BLĐTBXH · Chương III > Mục 2_
 
 4. Phối hợp với các cơ quan hữu quan bảo đảm an ninh, trật tự, an toàn xã hội trong các hoạt động hợp tác quốc tế.
 
-### Chương IV. GIÁO VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG TRUNG CẤP
+### Chương IV. GIÁO VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG TRUNG CẤP
 
-#### Mục 1. GIÁO VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG
+#### Mục 1. GIÁO VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG
 
 ##### Điều 34. Giáo viên trong trường trung cấp
 

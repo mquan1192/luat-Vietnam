@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5671",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5671&classid=1",
+  "fetched_at": "2026-12-13T19:31:09.432897209Z",
+  "page_sha256": "7d683f40c6aecb0f8fd2120d6bf70022378bfed679d3f2033cb795362463c32a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/1998",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "68/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Thuế tài nguyên (sửa đổi)"
+  },
+  "files": [
+    {
+      "name": "5694_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5694_nd68cp.rtf",
+      "path": "raw/vanban/5671/5694_nd68cp.rtf",
+      "sha256": "f74c55b9f44b3e8b01b9d45410310cb6e169eafb8a1f2a6ccf8cce77421785fe",
+      "bytes": 59098,
+      "content_type": "text/rtf"
+    }
+  ]
+}

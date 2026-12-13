@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9027",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9027&classid=1",
+  "fetched_at": "2026-12-13T19:30:18.536665474Z",
+  "page_sha256": "480a48579510edc0f1adbab903ca0212fed044aeecb5af5dabaf652615cea770",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2001/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành pháp lệnh nhập cảnh, xuất cảnh, cư trú của người nước ngoại tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "9165_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9165_nd21cp.rtf",
+      "path": "raw/vanban/9027/9165_nd21cp.rtf",
+      "sha256": "cba3345920293a87d169b520cc8fea71c308c873566158a8079156a3816b2155",
+      "bytes": 57635,
+      "content_type": "text/rtf"
+    }
+  ]
+}

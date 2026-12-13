@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14417",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14417&classid=1",
+  "fetched_at": "2026-12-13T19:08:45.223990201Z",
+  "page_sha256": "c304447f0985b43f369f1da9304ffbc745cdba7fd515e5d2eba1cb8b86ca5437",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/2005/NĐ-CP",
+    "Trích yếu": "Nghị định xử phạt vi phạm hành chính trong hoạt động đo đạc và bản đồ"
+  },
+  "files": [
+    {
+      "name": "14842_nd30cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14842_nd30cp.rtf",
+      "path": "raw/vanban/14417/14842_nd30cp.rtf",
+      "sha256": "5b595ae97937dc911ab160bdc2ee82de9da59ba3e5e2cc3b6fa56b2330aee266",
+      "bytes": 108716,
+      "content_type": "text/rtf"
+    }
+  ]
+}

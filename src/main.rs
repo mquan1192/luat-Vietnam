@@ -49,9 +49,12 @@ enum Cmd {
     },
     /// Thu thập từ Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), bỏ qua số hiệu đã có, rồi dựng lại KB.
     Vanban {
-        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc.
+        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc, chinh-phu, hoi-dong-chinh-phu, thu-tuong.
         #[arg(long, default_value = "quoc-hoi")]
         co_quan: String,
+        /// Loại văn bản: luat, nghi-dinh, nghi-quyet, quyet-dinh, chi-thi.
+        #[arg(long, default_value = "luat")]
+        loai: String,
         #[arg(long, default_value_t = 1992)]
         tu_nam: i32,
         /// Mặc định: năm hiện tại.
@@ -207,6 +210,7 @@ fn main() -> Result<()> {
         }
         Cmd::Vanban {
             co_quan,
+            loai,
             tu_nam,
             den_nam,
             tat_ca,
@@ -236,6 +240,11 @@ fn main() -> Result<()> {
                 tu_nam,
                 den_nam: den_nam.unwrap_or_else(|| chrono::Utc::now().year()),
                 tat_ca,
+                loai: luat::vanban::LOAI
+                    .iter()
+                    .find(|(k, _)| *k == loai.trim())
+                    .map(|(k, _)| *k)
+                    .ok_or_else(|| anyhow::anyhow!("không biết loại '{loai}'"))?,
                 limit,
             };
             let st = luat::vanban::crawl(&mut f, &store, &mut manifest, &o)?;

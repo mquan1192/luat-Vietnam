@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11468",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11468&classid=1",
+  "fetched_at": "2026-12-13T19:24:16.618189614Z",
+  "page_sha256": "05b9007687e51677b2faf4b67f3c6b26914d21ea6f5331b45463ad2eca724148",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "06/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về việc phân loại hàng hoá xuất khẩu, nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "11742_nd6cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11742_nd6cp.rtf",
+      "path": "raw/vanban/11468/11742_nd6cp.rtf",
+      "sha256": "4bbdae683c827c3ef0e04531964152386a2c1d282f9a74793da5d10ebda4cdab",
+      "bytes": 29280,
+      "content_type": "text/rtf"
+    }
+  ]
+}

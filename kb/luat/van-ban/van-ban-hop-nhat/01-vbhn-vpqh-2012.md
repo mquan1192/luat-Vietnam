@@ -78,7 +78,7 @@ fetched_at: 2026-12-13T06:07:15.408984517+00:00
 - **Mục 11. NGƯỜI CÓ CÔNG GIÚP ĐỠ CÁCH MẠNG**
   - Điều 32
   - Điều 33
-- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG**
+- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI Cể CỄNG VỚI CÁCH MẠNG**
   - Điều 34
   - Điều 35
   - Điều 36
@@ -781,7 +781,7 @@ _01/VBHN-VPQH · Chương II > Mục 11_
 
 Điều 10 hoặc Điều 30 thì không thuộc đối tượng áp dụng của Điều này.
 
-### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG
+### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI Cể CỄNG VỚI CÁCH MẠNG
 
 ##### Điều 34
 

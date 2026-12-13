@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14149&classid=1",
+  "fetched_at": "2026-12-13T19:25:00.740779559Z",
+  "page_sha256": "b9317927ccb437b97ed1d4e566b948450113ca0b51cc831190daf3973d168fd5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "100/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam"
+  },
+  "files": [
+    {
+      "name": "14556_nd100cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14556_nd100cp.rtf",
+      "path": "raw/vanban/14149/14556_nd100cp.rtf",
+      "sha256": "3306d585b8819c838cb8d64fb2ea4959ecfb5b1fe7d1450ff94de9a04efc9fbb",
+      "bytes": 36424,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T15:36:21.112846543+00:00
   - Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
   - Điều 2. Giải thích từ ngữ
   - Điều 3. Nguyên tắc, nguồn kinh phí đảm bảo chi trả các chế độ phụ cấp cho người lao động
-- **Chương II. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ VÀ NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT**
+- **Chương II. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ VÀ NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CỄNG NGHIỆP QUỐC PHỀNG NỀNG CỐT**
   - Điều 4. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt
   - Điều 5. Chế độ phụ cấp thu hút đối với người lao động có trình độ đại học trở lên, công nhân kỹ thuật đầu ngành
   - Điều 6. Chế độ phụ cấp trách nhiệm công việc đối với người đảm nhận công việc đòi hỏi trách nhiệm cao
@@ -48,7 +48,7 @@ fetched_at: 2026-12-13T15:36:21.112846543+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHÒNG - BỘ NỘI VỤ - BỘ TÀI CHÍNH BỘ QUỐC PHÒNG - BỘ NỘI VỤ - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI CHÍNH
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHỀNG - BỘ NỘI VỤ - BỘ TÀI CHÍNH BỘ QUỐC PHỀNG - BỘ NỘI VỤ - CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI CHÍNH
 
 Độc lập - Tự do - Hạnh phúc Số: 222/2013/TTLT-BQP-BNV-BTC Hà Nội, ngày 23 tháng 12 năm 2013
 
@@ -112,7 +112,7 @@ b) Đối với cơ sở công nghiệp quốc phòng nòng cốt là doanh nghi
 
 4. Kinh phí chi trả phụ cấp trách nhiệm đối với người lao động đảm nhận công việc đòi hỏi trách nhiệm cao được tính vào kinh phí đề tài nghiên cứu chế thử, chi phí tiếp nhận chuyển giao công nghệ, chi phí sản xuất sản phẩm vũ khí, khí tài chuyên dùng phục vụ quốc phòng, an ninh do cấp có thẩm quyền của Bộ Quốc phòng phê duyệt.
 
-### Chương II. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ VÀ NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT
+### Chương II. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ VÀ NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CỄNG NGHIỆP QUỐC PHỀNG NỀNG CỐT
 
 ##### Điều 4. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt
 

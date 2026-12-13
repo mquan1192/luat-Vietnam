@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15045",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15045&classid=1",
+  "fetched_at": "2026-12-13T19:04:54.990089669Z",
+  "page_sha256": "bf4667de40d32585602ea4f6e9b3c068d3e94c7e9c74c457242c4c8e96b92d26",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "149/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật Thuế xuất khẩu, Thuế nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "15556_nd149cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15556_nd149cp.rtf",
+      "path": "raw/vanban/15045/15556_nd149cp.rtf",
+      "sha256": "aafb483e3cb5ddbd975770a4e9b24b975f1063a96ed396db1a365d100e28ea56",
+      "bytes": 424346,
+      "content_type": "text/rtf"
+    }
+  ]
+}

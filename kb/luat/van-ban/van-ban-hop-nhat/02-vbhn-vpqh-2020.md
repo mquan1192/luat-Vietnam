@@ -168,7 +168,7 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
   - Điều 108. Chuẩn bị mặt bằng xây dựng
   - Điều 109. Yêu cầu đối với công trường xây dựng
   - Điều 110. Vật liệu xây dựng
-- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
+- **Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
   - Điều 111. Yêu cầu đối với thi công xây dựng công trình
   - Điều 112. Quyền và nghĩa vụ của chủ đầu tư trong việc thi công xây dựng công trình
   - Điều 113. Quyền và nghĩa vụ của nhà thầu thi công xây dựng
@@ -184,7 +184,7 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
   - Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
   - Điều 123. Nghiệm thu công trình xây dựng
   - Điều 124. Bàn giao công trình xây dựng
-- **Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
+- **Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG**
   - Điều 125. Bảo hành công trình xây dựng
   - Điều 126. Bảo trì công trình xây dựng
   - Điều 127. Dừng khai thác sử dụng công trình xây dựng
@@ -2537,7 +2537,7 @@ _02/VBHN-VPQH · Chương VI > Mục 1_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
+#### Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH
 
 ##### Điều 111. Yêu cầu đối với thi công xây dựng công trình
 
@@ -2897,7 +2897,7 @@ c) Đối với dự án đầu tư xây dựng khu đô thị, có thể bàn g
 
 5. Đối với dự án đầu tư xây dựng khu đô thị, ngoài quy định tại các khoản 1, 2, 3 và 4 Điều này, chủ đầu tư có trách nhiệm bàn giao công trình hạ tầng kỹ thuật, hạ tầng xã hội và các công trình khác theo quy định của Chính phủ.
 
-#### Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
+#### Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG
 
 ##### Điều 125. Bảo hành công trình xây dựng
 

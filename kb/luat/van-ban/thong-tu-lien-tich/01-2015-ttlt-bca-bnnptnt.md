@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T14:49:20.356831659+00:00
   - Điều 18. Đối tượng được trang bị thiết bị chuyên dùng
   - Điều 19. Đối tượng được giao sử dụng thiết bị chuyên dùng
   - Điều 20. Tiêu chuẩn của người được giao thiết bị chuyên dùng
-- **Chương IV. TRÁCH NHIỆM TRONG QUẢN LÝ, SỬ DỤNG VŨ KHÍ QUÂN DỤNG, CÔNG CỤ HỖ TRỢ VÀ THIẾT BỊ CHUYÊN DÙNG CỦA LỰC LƯỢNG KIỂM NGƯ**
+- **Chương IV. TRÁCH NHIỆM TRONG QUẢN Lí, SỬ DỤNG VŨ KHÍ QUÂN DỤNG, CỄNG CỤ HỖ TRỢ VÀ THIẾT BỊ CHUYẤN DÙNG CỦA LỰC LƯỢNG KIỂM NGƯ**
   - Điều 21. Trách nhiệm của Bộ Nông nghiệp và Phát triển nông thôn
   - Điều 22. Trách nhiệm của Bộ Công an
   - Điều 23. Trách nhiệm của người đứng đầu cơ quan, đơn vị Kiểm ngư
@@ -68,7 +68,7 @@ fetched_at: 2026-12-13T14:49:20.356831659+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ CÔNG AN - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ CÔNG AN - BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ CỄNG AN - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ CỄNG AN - BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
 
 Độc lập - Tự do - Hạnh phúc Số: 01/2015/TTLT-BCA-BNNPTNT Hà Nội, ngày 13 tháng 01 năm 2015
 
@@ -314,7 +314,7 @@ _01/2015/TTLT-BCA-BNNPTNT · Chương III_
 
 3. Người được giao sử dụng thiết bị chuyên dùng phải được tập huấn về tính năng, tác dụng, kỹ năng sử dụng thiết bị chuyên dùng.
 
-### Chương IV. TRÁCH NHIỆM TRONG QUẢN LÝ, SỬ DỤNG VŨ KHÍ QUÂN DỤNG, CÔNG CỤ HỖ TRỢ VÀ THIẾT BỊ CHUYÊN DÙNG CỦA LỰC LƯỢNG KIỂM NGƯ
+### Chương IV. TRÁCH NHIỆM TRONG QUẢN Lí, SỬ DỤNG VŨ KHÍ QUÂN DỤNG, CỄNG CỤ HỖ TRỢ VÀ THIẾT BỊ CHUYẤN DÙNG CỦA LỰC LƯỢNG KIỂM NGƯ
 
 ##### Điều 21. Trách nhiệm của Bộ Nông nghiệp và Phát triển nông thôn
 
@@ -390,6 +390,6 @@ Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các tổ
 
 BỘ TRƯỞNG BỘ CÔNG AN
 
-BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ TRƯỞNG BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Đại tướng Trần Đại Quang Cao Đức Phát

@@ -332,7 +332,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG 05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM, KẾ HOẠCH VAY, TRẢ NỢ CÔNG HÀNG NĂM"
+      "noi_dung": [
+        "CHỈ TIẤU AN TOÀN NỢ CỄNG, KẾ HOẠCH VAY, TRẢ NỢ CỄNG 05 NĂM, CHƯƠNG TRÈNH QUẢN Lí NỢ CỄNG 03 NĂM, KẾ HOẠCH VAY,",
+        "TRẢ NỢ CÔNG HÀNG NĂM"
+      ]
     },
     {
       "kind": "dieu",
@@ -959,7 +962,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG"
+      "tieu_de": "KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG"
     },
     {
       "kind": "dieu",

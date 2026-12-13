@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3126",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3126&classid=1",
+  "fetched_at": "2026-12-13T19:32:52.729893226Z",
+  "page_sha256": "d255676e5cbcb6ca013ad873cf69859b86b25f2838bab241681ffebde560571b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về những quy định riêng đối với lao động nữ"
+  },
+  "files": [
+    {
+      "name": "3126_nd23cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3126_nd23cp.rtf",
+      "path": "raw/vanban/3126/3126_nd23cp.rtf",
+      "sha256": "3ade9ac5a671bb7ac0d3690365bbe5d3a3d7205865cb13d15c8c141e5cd4d8ab",
+      "bytes": 20882,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T05:34:47.210993295+00:00
   - Điều 21. Yêu cầu Tòa án cho sao chụp bản sao đơn khởi kiện, đơn yêu cầu và tài liệu, chứng cứ trong trường hợp trả lại đơn khởi kiện, đơn yêu cầu
   - Điều 22. Yêu cầu Tòa án xác minh, thu thập chứng cứ
   - Điều 23. Yêu cầu sửa đổi, bổ sung biên bản phiên tòa, phiên họp
-- **Chương IV. VIỆN KIỂM SÁT THAM GIA PHIÊN TÒA, PHIÊN HỌP**
+- **Chương IV. VIỆN KIỂM SÁT THAM GIA PHIẤN TỀA, PHIẤN HỌP**
   - Điều 24. Thông báo Kiểm sát viên tham gia phiên tòa, phiên họp
   - Điều 25. Thông báo thay đổi Kiểm sát viên tham gia phiên tòa, phiên họp
   - Điều 26. Viện kiểm sát tham gia phiên họp xem xét, giải quyết khiếu nại, kiến nghị về việc trả lại đơn khởi kiện, đơn yêu cầu
@@ -383,7 +383,7 @@ _02/2016/TTLT-VKSNDTC-TANDTC · Chương III_
 
 Sau khi kết thúc phiên tòa, phiên họp, Kiểm sát viên có quyền xem biên bản phiên tòa, phiên họp, yêu cầu ghi những sửa đổi, bổ sung vào biên bản. Yêu cầu của Kiểm sát viên được thực hiện ngay và Kiểm sát viên ký xác nhận những nội dung sửa đổi, bổ sung theo quy định tại khoản 4 Điều 236 BLTTDS.
 
-### Chương IV. VIỆN KIỂM SÁT THAM GIA PHIÊN TÒA, PHIÊN HỌP
+### Chương IV. VIỆN KIỂM SÁT THAM GIA PHIẤN TỀA, PHIẤN HỌP
 
 ##### Điều 24. Thông báo Kiểm sát viên tham gia phiên tòa, phiên họp
 

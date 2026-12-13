@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10448",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10448&classid=1",
+  "fetched_at": "2026-12-13T19:27:10.583233735Z",
+  "page_sha256": "ec09e494d3b6bf09137656393a1069e83b1e0770c38a1272a16a34fee7ecbf2b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "33/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Pháp lệnh Bảo vệ bí mật nhà nước"
+  },
+  "files": [
+    {
+      "name": "10662_nd33cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10662_nd33cp.rtf",
+      "path": "raw/vanban/10448/10662_nd33cp.rtf",
+      "sha256": "b5b4507ed713e5e80b9788f8f5dbed343b4ee567d4ee3299067c2c5a97ae3bc3",
+      "bytes": 46451,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -267,8 +267,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỒ SƠ QUẢN LÝ, KẾ TOÁN, NGUYÊN TẮC QUẢN LÝ, TÍNH HAO MÒN, TRÍCH KHẤU HAO TÀI SẢN KẾT CẤU HẠ TẦNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "HỒ SƠ QUẢN Lí, KẾ TOÁN, NGUYẤN TẮC QUẢN Lí,",
+        "TÍNH HAO MÒN, TRÍCH KHẤU HAO TÀI SẢN KẾT CẤU HẠ TẦNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -354,8 +357,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO TRÌ CÔNG TRÌNH THUỘC TÀI SẢN KẾT CẤU HẠ TẦNG VÀ QUẢN LÝ, VẬN HÀNH TÀI SẢN TRONG THỜI GIAN NÂNG CẤP, CẢI TẠO, MỞ RỘNG",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "BẢO TRÈ CỄNG TRÈNH THUỘC TÀI SẢN KẾT CẤU HẠ TẦNG VÀ QUẢN Lí, VẬN HÀNH TÀI SẢN TRONG THỜI GIAN NÂNG CẤP, CẢI TẠO, MỞ RỘNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -1336,8 +1341,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG GIAO CHO DOANH NGHIỆP QUẢN LÝ THEO HÌNH THỨC KHÔNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG GIAO CHO DOANH NGHIỆP QUẢN Lí THEO HÈNH THỨC KHỄNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
+      ]
     },
     {
       "kind": "dieu",

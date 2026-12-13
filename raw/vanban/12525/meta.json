@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12525",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12525&classid=1",
+  "fetched_at": "2026-12-13T19:17:00.658929501Z",
+  "page_sha256": "93fe51c655a89c196160f0af253d4523a9d820b6331aa3623b7921457c0465b7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học và Công nghệ Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12849_nd27cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12849_nd27cp.rtf",
+      "path": "raw/vanban/12525/12849_nd27cp.rtf",
+      "sha256": "da268dc1e4c17e5548733320720267f57e48d7eb4145305e06d53bc415b31b4f",
+      "bytes": 18086,
+      "content_type": "text/rtf"
+    }
+  ]
+}

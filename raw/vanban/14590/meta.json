@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14590",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14590&classid=1",
+  "fetched_at": "2026-12-13T19:07:10.030136003Z",
+  "page_sha256": "c4ca6f2382bdd2c50af36080380a6af949192f7542f0a016c61c33cdd515af87",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "73/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về đào tạo cán bộ cho Quân đội nhân dân Việt Nam tại các trường ngoài quân đội"
+  },
+  "files": [
+    {
+      "name": "15031_nd73cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15031_nd73cp.rtf",
+      "path": "raw/vanban/14590/15031_nd73cp.rtf",
+      "sha256": "dac5f7647a3638be1363ad04875d6a3f1b7b4c42843d808afb5ee2a865f558c7",
+      "bytes": 25779,
+      "content_type": "text/rtf"
+    }
+  ]
+}

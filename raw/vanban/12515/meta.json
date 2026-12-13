@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12515",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12515&classid=1",
+  "fetched_at": "2026-12-13T19:17:23.091496913Z",
+  "page_sha256": "b0cd65065071173b1bca303dc6031b400ca2841dafaee6fc46de5c8acf9fa6dc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường thuộc thành phố Nam Định, tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "12839_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12839_nd17cp.rtf",
+      "path": "raw/vanban/12515/12839_nd17cp.rtf",
+      "sha256": "74e65999c28ef7fbdbd5b7a1c47632b7cca9d630ecc8a9708da1db29a8a5e2ab",
+      "bytes": 20593,
+      "content_type": "text/rtf"
+    }
+  ]
+}

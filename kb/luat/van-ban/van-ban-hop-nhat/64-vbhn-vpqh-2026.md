@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T05:40:23.207121539+00:00
   - Điều 23. Quan trắc phóng xạ môi trường
   - Điều 24. Yêu cầu về bảo đảm an toàn bức xạ trong y tế
   - Điều 25. Trách nhiệm của tổ chức, cá nhân trong việc bảo đảm an toàn bức xạ, bảo vệ bức xạ, bảo đảm an ninh nguồn phóng xạ, vật liệu hạt nhân
-- **Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ**
+- **Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN,**
   - Điều 26. Yêu cầu đối với hoạt động thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
   - Điều 27. Trách nhiệm bảo vệ môi trường của tổ chức, cá nhân thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
 - **Mục 3. VẬN CHUYỂN, VẬN CHUYỂN QUÁ CẢNH, NHẬP KHẨU VÀ XUẤT KHẨU VẬT LIỆU PHÓNG XẠ, THIẾT BỊ HẠT NHÂN**
@@ -676,7 +676,9 @@ d) Thực hiện biện pháp khắc phục sự cố bức xạ, sự cố hạ
 
 4. Chính phủ quy định trách nhiệm của Bộ, cơ quan ngang Bộ hướng dẫn về an toàn bức xạ, bảo vệ bức xạ, an ninh các nguồn phóng xạ, vật liệu hạt nhân.
 
-#### Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN, ĐÓNG CỬA MỎ KHOÁNG SẢN CÓ TÍNH PHÓNG XẠ
+#### Mục 2. THĂM DÒ, KHAI THÁC, CHẾ BIẾN,
+
+ĐÓNG CỬA MỎ KHOÁNG SẢN Cể TÍNH PHỂNG XẠ
 
 ##### Điều 26. Yêu cầu đối với hoạt động thăm dò, khai thác, chế biến, đóng cửa mỏ khoáng sản có tính phóng xạ
 

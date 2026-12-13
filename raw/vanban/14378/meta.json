@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14378",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14378&classid=1",
+  "fetched_at": "2026-12-13T19:09:07.410825945Z",
+  "page_sha256": "5c6595a524cce463ccc90ee846bd1186060478eaea3e6d5ce87f1e4be3d2630d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "20/2005/NĐ-CP",
+    "Trích yếu": "Nghị định bổ sung danh mục dự án vay vốn tín dụng đầu tư phát triển của Nhà nước theo Nghị định số 106/2004/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "14795_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14795_nd20cp.rtf",
+      "path": "raw/vanban/14378/14795_nd20cp.rtf",
+      "sha256": "ea065781deb49a3614c859700c60ea12fd800933b1b6133722338aad2fa5d59a",
+      "bytes": 9654,
+      "content_type": "text/rtf"
+    }
+  ]
+}

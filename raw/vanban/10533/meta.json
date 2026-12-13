@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10533",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10533&classid=1",
+  "fetched_at": "2026-12-13T19:26:37.478341260Z",
+  "page_sha256": "c63533d7d385ef69c79196a1891fda16788a7cc5eca80209593270c201611f9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "51/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Luật Báo chí, Luật sửa đổi, bổ sung một số điều của Luật Báo chí"
+  },
+  "files": [
+    {
+      "name": "10747_nd51cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10747_nd51cp.rtf",
+      "path": "raw/vanban/10533/10747_nd51cp.rtf",
+      "sha256": "eeaeb2f9222dfb230338a9017e3daa2b4e7962470447a90500ea988844f0ae56",
+      "bytes": 65915,
+      "content_type": "text/rtf"
+    }
+  ]
+}

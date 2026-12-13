@@ -358,7 +358,7 @@
         "Trong đó:",
         "T1: Số dư lũy kế tiền đóng góp tài chính cho các sản phẩm (trừ bao bì thuốc bảo vệ thực vật thành phẩm) quy định tại Phụ lục II ban hành kèm theo Nghị định này của nhà sản xuất, nhập khẩu vào Quỹ Bảo vệ môi trường Việt Nam;",
         "H1i: Tỷ lệ phân bổ kinh phí hỗ trợ hoạt động xử lý chất thải rắn sinh hoạt cho địa phương thứ i, được xác định theo công thức sau:",
-        "H1i%=(0,5 ×DiD+0,5 ×KiK) ×100%",
+        "H1i%=(0,5 ìDiD+0,5 ìKiK) ì100%",
         "Trong đó:",
         "Di: Quy mô dân số của địa phương thứ i (cập nhật theo số liệu được công bố mới nhất);",
         "D: Tổng dân số của toàn bộ các địa phương có đề nghị hỗ trợ kinh phí;",
@@ -369,7 +369,7 @@
         "Trong đó:",
         "T2: Số dư lũy kế tiền đóng góp tài chính cho bao bì thuốc bảo vệ thực vật của nhà sản xuất, nhập khẩu vào Quỹ Bảo vệ môi trường Việt Nam;",
         "H2i: Tỷ lệ phân bổ kinh phí hỗ trợ hoạt động xử lý bao bì thuốc bảo vệ thực vật cho địa phương thứ i, được xác định theo công thức sau:",
-        "H2i%=(0,5 ×SiS+0,5 ×KiK) ×100%",
+        "H2i%=(0,5 ìSiS+0,5 ìKiK) ì100%",
         "Trong đó:",
         "Si: Diện tích đất trồng cây hằng năm của địa phương thứ i (cập nhật theo số liệu được công bố mới nhất);",
         "S: Tổng diện tích đất trồng cây hằng năm của các địa phương đề nghị hỗ trợ kinh phí;",
@@ -522,8 +522,8 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH MỤC SẢN PHẨM, BAO BÌ VÀ MỨC ĐÓNG GÓP HỖ TRỢ HOẠT ĐỘNG XỬ LÝ CHẤT THẢI",
       "noi_dung": [
+        "DANH MỤC SẢN PHẨM, BAO Bè VÀ MỨC ĐÓNG GỂP HỖ TRỢ HOẠT ĐỘNG XỬ Lí CHẤT THẢI",
         "(Kèm theo Nghị định số 110/2026/NĐ-CP",
         "ngày 01 tháng 4 năm 2026 của Chính phủ)",
         "| TT | Loại sản phẩm, bao bì | Định dạng | Dung tích/ kích thước | Mức đóng góp hỗ trợ xử lý chất thải |",

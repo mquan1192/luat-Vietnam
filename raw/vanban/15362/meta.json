@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15362",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15362&classid=1",
+  "fetched_at": "2026-12-13T19:02:16.767687912Z",
+  "page_sha256": "0cab7c35bef32240b0488a1f7827edfe319183ddb0107a8089a3cd590b704926",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "72/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết Luật Thương mại về Văn phòng đại diện, Chi nhánh của thương nhân nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15850_nd72cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15850_nd72cp.doc",
+      "path": "raw/vanban/15362/15850_nd72cp.doc",
+      "sha256": "384bc17306d07f90bab4007002c6fd1615c39db120b8d459e91ac0fa61e3371e",
+      "bytes": 189952,
+      "content_type": "application/msword"
+    }
+  ]
+}

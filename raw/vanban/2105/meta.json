@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2105",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2105&classid=1",
+  "fetched_at": "2026-12-13T19:36:22.227309544Z",
+  "page_sha256": "c9959ad07e2fac1d569bad389c272dd388819986b1d64c5a142281dcd15756da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "118/CP",
+    "Trích yếu": "Nghị định về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2105_nd118cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2105_nd118cp.rtf",
+      "path": "raw/vanban/2105/2105_nd118cp.rtf",
+      "sha256": "a64a86654d81a16144b8ca17dd6b0e028673a857fa8510c2329fd510536e84b4",
+      "bytes": 17709,
+      "content_type": "text/rtf"
+    }
+  ]
+}

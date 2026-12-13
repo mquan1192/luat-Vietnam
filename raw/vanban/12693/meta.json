@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12693",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12693&classid=1",
+  "fetched_at": "2026-12-13T19:14:41.005958711Z",
+  "page_sha256": "17dc717f271b3c67c02b01bb73dfcb3fc6d93d24dd745257387967a0a8e7fe9b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "87/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Cao Bằng nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13022_nd87cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13022_nd87cp.rtf",
+      "path": "raw/vanban/12693/13022_nd87cp.rtf",
+      "sha256": "1ee1e8fdd020dee14fc3de1e111cf0066e0487b22b8644aa90dbe99697a68958",
+      "bytes": 18852,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14609",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14609&classid=1",
+  "fetched_at": "2026-12-13T19:07:01.402174887Z",
+  "page_sha256": "95fed3cf9911a3775982409fe74c6ef798e7d5457cea564181ee0df03390fc83",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "77/2005/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Mẫu hướng dẫn xây dựng Điều lệ hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "15050_nd77cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15050_nd77cp.rtf",
+      "path": "raw/vanban/14609/15050_nd77cp.rtf",
+      "sha256": "319e7d761575995023456e4c38cd814f38a7215d39dd4f6fbebcc77bfc5b0e04",
+      "bytes": 83966,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -402,7 +402,7 @@ Chức vụ trong từng tổ chức đoàn thể:..............................
 
 19. Là đại biểu Hội đồng nhân dân (nếu có).................... nhiệm kỳ..........................
 
-TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 | Thời gian | Làm công việc, giữ chức vụ, cấp bậc gì? tại cơ quan, tổ chức, đơn vị nào? ở đâu? |
 |---|---|
@@ -1468,7 +1468,7 @@ Phó Trưởng Đoàn đại biểu Quốc hội khóa...
 | I. TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI |
 | 1 | Ông (Bà)......... |  |  |  |
 | 2 | Ông (Bà)......... |  |  |  |
-| II. PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CHUYÊN TRÁCH (HOẶC PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI PHỤ TRÁCH ĐOÀN) |
+| II. PHỂ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CHUYẤN TRÁCH (HOẶC PHỂ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI PHỤ TRÁCH ĐOÀN) |
 | 1 | Ông (Bà)......... |  |  |  |
 | 2 | Ông (Bà)......... |  |  |  |
 | III. PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI KIÊM NHIỆM (nếu có) |

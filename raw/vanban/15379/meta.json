@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15379",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15379&classid=1",
+  "fetched_at": "2026-12-13T19:02:10.163074246Z",
+  "page_sha256": "3861dcaef244726f38a26859ada567aa7265924ede65e18508dc8a46044a5103",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "78/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về đầu tư trực tiếp ra nước ngoài"
+  },
+  "files": [
+    {
+      "name": "15867_nd78cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15867_nd78cp.doc",
+      "path": "raw/vanban/15379/15867_nd78cp.doc",
+      "sha256": "fe4391648e864f8f20b49c36d2021946c582ddfccfa64c8c99f7e3df55409a5d",
+      "bytes": 189440,
+      "content_type": "application/msword"
+    }
+  ]
+}

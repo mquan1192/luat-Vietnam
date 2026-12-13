@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13515",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13515&classid=1",
+  "fetched_at": "2026-12-13T19:11:15.699878083Z",
+  "page_sha256": "b7054404071e16323b4ead3e6f54018a051947f33e8ea2fcff8f4d7fd1080783",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "180/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập mới, tổ chức lại và giải thể công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "13901_nd180cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13901_nd180cp.rtf",
+      "path": "raw/vanban/13515/13901_nd180cp.rtf",
+      "sha256": "47d8fa08062023e84a0eb6faf9fc5c43077f8598f841228fb4e5ce7e5df1db29",
+      "bytes": 84892,
+      "content_type": "text/rtf"
+    }
+  ]
+}

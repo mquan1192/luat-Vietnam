@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15159",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15159&classid=1",
+  "fetched_at": "2026-12-13T19:03:48.282908520Z",
+  "page_sha256": "095a51bd291ae09569e63722ae8cc2eb58595746adef6490f97a5915b132c22b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/02/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "20/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết Luật Thương mại về kinh doanh dịch vụ giám định thương mại"
+  },
+  "files": [
+    {
+      "name": "15672_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15672_nd20cp.rtf",
+      "path": "raw/vanban/15159/15672_nd20cp.rtf",
+      "sha256": "58a3681b65ca3ae52de4ec695a69817f8ef856050c589b391b1a0f788c50fa9d",
+      "bytes": 45606,
+      "content_type": "text/rtf"
+    }
+  ]
+}

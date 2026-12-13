@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12612",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12612&classid=1",
+  "fetched_at": "2026-12-13T19:16:35.779479685Z",
+  "page_sha256": "b84ce1e67591afcfdb189d4ec1557c5b79ea8ac0257dd60888b8b9e43f01e614",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "38/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Ninh Bình nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12941_nd38cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12941_nd38cp.rtf",
+      "path": "raw/vanban/12612/12941_nd38cp.rtf",
+      "sha256": "7506483ae4281fdf722752ffbbd2550c765f22e18b6bf091bf962a01b9ec6815",
+      "bytes": 30280,
+      "content_type": "text/rtf"
+    }
+  ]
+}

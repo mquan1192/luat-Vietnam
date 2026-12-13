@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T15:06:39.566496036+00:00
   - Điều 8. Hệ thống báo hiệu, thiết bị tại đường ngang
   - Điều 9. Phối hợp kiểm tra, lập kế hoạch sửa chữa đường ngang
   - Điều 10. Trách nhiệm của tổ chức, cá nhân liên quan trong quản lý, khai thác, sử dụng đường ngang
-- **Chương II. YÊU CẦU ĐỐI VỚI CÔNG TRÌNH ĐƯỜNG NGANG**
+- **Chương II. YẤU CẦU ĐỐI VỚI CỄNG TRÈNH ĐƯỜNG NGANG**
   - Điều 11. Điều kiện xây dựng đường ngang
   - Điều 12. Hành lang an toàn giao thông tại khu vực đường ngang
   - Điều 13. Vị trí đặt đường ngang
@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T15:06:39.566496036+00:00
   - Điều 37. Người dẫn dắt súc vật qua đường ngang
   - Điều 38. Người điều khiển tàu qua đường ngang
   - Điều 39. Dừng, đỗ tàu trong phạm vi đường ngang
-- **Chương V. QUẢN LÝ, BẢO TRÌ, PHÒNG VỆ ĐƯỜNG NGANG**
+- **Chương V. QUẢN Lí, BẢO TRÈ, PHỀNG VỆ ĐƯỜNG NGANG**
   - Điều 40. Phạm vi quản lý
   - Điều 41. Quy định về an toàn giao thông khi sửa chữa đường ngang
   - Điều 42. Phương tiện, thiết bị và người gác đường ngang
@@ -284,7 +284,7 @@ a) Duy trì đầy đủ các báo hiệu, tín hiệu trên đoạn đường b
 
 b) Phối hợp với doanh nghiệp quản lý, kinh doanh kết cấu hạ tầng đường sắt hoặc chủ quản lý, sử dụng đường sắt chuyên dùng, chính quyền địa phương dỡ bỏ đường ngang không có giấy phép xây dựng, giải tỏa hành lang an toàn giao thông tại khu vực đường ngang, bổ sung báo hiệu, tín hiệu phù hợp, kịp thời, đảm bảo trật tự an toàn giao thông.
 
-### Chương II. YÊU CẦU ĐỐI VỚI CÔNG TRÌNH ĐƯỜNG NGANG
+### Chương II. YẤU CẦU ĐỐI VỚI CỄNG TRÈNH ĐƯỜNG NGANG
 
 ##### Điều 11. Điều kiện xây dựng đường ngang
 
@@ -680,7 +680,7 @@ _62/2015/TT-BGTVT · Chương IV_
 
 2. Khi phải đỗ tàu trên đường ngang thì thời gian đỗ không được vượt quá 3 phút trên đường ngang cấp I, cấp II, không được vượt quá 5 phút trên đường ngang cấp III; trừ đường ngang có quy định riêng của Bộ Giao thông vận tải.
 
-### Chương V. QUẢN LÝ, BẢO TRÌ, PHÒNG VỆ ĐƯỜNG NGANG
+### Chương V. QUẢN Lí, BẢO TRÈ, PHỀNG VỆ ĐƯỜNG NGANG
 
 ##### Điều 40. Phạm vi quản lý
 
@@ -996,7 +996,7 @@ Bảng hệ số quy đổi từ xe các loại ra xe con Địa hình Xe đạp
 
 Phụ lục 2 (Kèm theo Thông tư số 62/2015/TT-BGTVT ngày 04 tháng 11 năm 2015 của Bộ trưởng Bộ Giao thông vận tải) Tầm nhìn ngang của ô tô kể từ giữa chỗ giao nhau Đối với đường ngang không có người gác, phải đảm bảo tầm nhìn để người lái xe ô tô quan sát thấy tàu. Cụ thể là phải bảo đảm phạm vi không có chướng ngại vật cản trở tầm nhìn như ở Hình 1 và Bảng 1 sau:
 
-Bảng 1. Khoảng cách dỡ bỏ chướng ngại dọc theo đường sắt kể từ giữa chỗ giao nhau Tốc độ chạy tầu cao nhất (có thể) của đoạn đường sắt trên có nút giao (km/h) Khoảng cách dọc theo đường sắt (m) Hình 1. Sơ đồ phạm vi không có chướng ngại vật để bảo đảm tầm nhìn giữa đường ô tô và đường sắt §−êng « t« Lµn xe Tia nh×n t− ®−êng « t« Kho¶ng c¸ch däc theo ®−êng s¾t §−êng s¾t V¹ch "D−ng xe" vµ biÓn b¸o "D−ng l¹i" Ph¹m vi ph¶i d¬ bá c¸c ch−íng ng¹i vËt Kho¶ng c¸ch däc theo ®−êng «t« t−¬ng ®−¬ng víi s¬ ®å tÇm nh×n S1 theo b¶ng 2 nh−ng kh«ng ®−îc nhá h¬n 50 m (*) (*) Khi địa hình thực tế bị hạn chế thì có thể bố trí trên đường ô tô cách mép ray ngoài cùng 5 m vạch "dừng xe" và đặt biển báo "dừng lại" theo quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ. Khoảng cách tia nhìn dọc theo đường ô tô phải đảm bảo 5 m và dọc theo đường sắt đảm bảo theo Bảng 1.
+Bảng 1. Khoảng cỏch dỡ bỏ chướng ngại dọc theo đường sắt kể từ giữa chỗ giao nhau Tốc độ chạy tầu cao nhất (cú thể) của đoạn đường sắt trờn cú nỳt giao (km/h) Khoảng cỏch dọc theo đường sắt (m) Hỡnh 1. Sơ đồ phạm vi khụng cú chướng ngại vật để bảo đảm tầm nhỡn giữa đường ụ tụ và đường sắt Đ−ờng ô tô Làn xe Tia nhìn t− đ−ờng ô tô Khoảng cách dọc theo đ−ờng sắt Đ−ờng sắt Vạch "D−ng xe" và biển báo "D−ng lại" Phạm vi phải dơ bỏ các ch−ớng ngại vật Khoảng cách dọc theo đ−ờng ôtô t−ơng đ−ơng với sơ đồ tầm nhìn S1 theo bảng 2 nh−ng không đ−ợc nhỏ hơn 50 m (*) (*) Khi địa hỡnh thực tế bị hạn chế thỡ cú thể bố trớ trờn đường ụ tụ cỏch mộp ray ngoài cựng 5 m vạch "dừng xe" và đặt biển bỏo "dừng lại" theo quy chuẩn kỹ thuật quốc gia về bỏo hiệu đường bộ. Khoảng cỏch tia nhỡn dọc theo đường ụ tụ phải đảm bảo 5 m và dọc theo đường sắt đảm bảo theo Bảng 1.
 
 Bảng 2. Tầm nhìn tối thiểu khi chạy xe trên đường Cấp thiết kế của đường
 
@@ -1018,7 +1018,7 @@ Tầm nhìn được tính từ mắt người lái xe có chiều cao 1 m bên 
 
 Phụ lục 3 (Kèm theo Thông tư số 62/2015/TT-BGTVT ngày 04 tháng 11 năm 2015 của Bộ trưởng Bộ Giao thông vận tải) Sơ đồ đường ngang A. Tổ chức phòng vệ theo hình thức có người gác (thể hiện 1 phía của đường ngang):
 
-500 m ÷ 800 m 100 m ÷ 500 m 100 m ÷ 500 m >=6 m
+500 m ữ 800 m 100 m ữ 500 m 100 m ữ 500 m >=6 m
 
 (1)
 
@@ -1034,7 +1034,7 @@ Phụ lục 3 (Kèm theo Thông tư số 62/2015/TT-BGTVT ngày 04 tháng 11 nă
 
 (7) (3)
 
-6 m (b×nh th−êng) >= 2 m (kho kh¨n) 3,5 m ÷ 10 m 2,5 m
+6 m (bình th−ờng) >= 2 m (kho khăn) 3,5 m ữ 10 m 2,5 m
 
 (2)
 
@@ -1188,7 +1188,7 @@ Phụ lục 5 (Kèm theo Thông tư số 62/2015/TT-BGTVT ngày 04 tháng 11 nă
 
 1. Tại đường ngang có người gác:
 
-BiÓ ns è2 a, b §Ìn ®á Dõng L¹i Ghi chú:
+Biể ns ố2 a, b Đèn đỏ Dừng Lại Ghi chỳ:
 
 1. Móng bêtông.
 

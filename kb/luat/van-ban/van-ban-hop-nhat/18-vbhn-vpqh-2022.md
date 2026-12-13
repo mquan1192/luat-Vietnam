@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T05:55:42.630045815+00:00
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH**
   - Điều 14. (được bãi bỏ)
   - Điều 15. Hiệu lực thi hành
-- **Phụ lục. TIÊU CHUẨN CỦA CÁC TIÊU CHÍ PHÂN LOẠI ĐÔ THỊ VÀ PHƯƠNG PHÁP TÍNH ĐIỂM; CÁC TIÊU CHUẨN VỀ TRÌNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ÁP DỤNG ĐỐI VỚI KHU VỰC DỰ KIẾN THÀNH LẬP PHƯỜNG, QUẬN; PHƯƠNG PHÁP THU THẬP, TÍNH TOÁN SỐ LIỆU**
+- **Phụ lục. TIẤU CHUẨN CỦA CÁC TIẤU CHÍ PHÂN LOẠI ĐÔ THỊ VÀ PHƯƠNG PHÁP TÍNH ĐIỂM; CÁC TIẤU CHUẨN VỀ TRÈNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ÁP DỤNG ĐỐI VỚI KHU VỰC DỰ KIẾN THÀNH LẬP PHƯỜNG, QUẬN; PHƯƠNG PHÁP THU THẬP, TÍNH TOÁN SỐ LIỆU**
 
 ## Toàn văn
 
@@ -431,11 +431,11 @@ Nghị quyết này có hiệu lực thi hành từ ngày ký./.
 |---|---|
 |  | CHỦ NHIỆM Bùi Văn Cường |
 
-### Phụ lục. TIÊU CHUẨN CỦA CÁC TIÊU CHÍ PHÂN LOẠI ĐÔ THỊ VÀ PHƯƠNG PHÁP TÍNH ĐIỂM; CÁC TIÊU CHUẨN VỀ TRÌNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ÁP DỤNG ĐỐI VỚI KHU VỰC DỰ KIẾN THÀNH LẬP PHƯỜNG, QUẬN; PHƯƠNG PHÁP THU THẬP, TÍNH TOÁN SỐ LIỆU
+### Phụ lục. TIẤU CHUẨN CỦA CÁC TIẤU CHÍ PHÂN LOẠI ĐÔ THỊ VÀ PHƯƠNG PHÁP TÍNH ĐIỂM; CÁC TIẤU CHUẨN VỀ TRÈNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ÁP DỤNG ĐỐI VỚI KHU VỰC DỰ KIẾN THÀNH LẬP PHƯỜNG, QUẬN; PHƯƠNG PHÁP THU THẬP, TÍNH TOÁN SỐ LIỆU
 
 (Ban hành kèm theo Nghị quyết số 1210/2016/UBTVQH13 ngày 25 tháng 5 năm 2016)
 
-PHỤ LỤC 1. QUY ĐỊNH ĐÁNH GIÁ ĐIỂM CỦA CÁC TIÊU CHUẨN CỦA TIÊU CHÍ PHÂN LOẠI ĐÔ THỊ
+PHỤ LỤC 1. QUY ĐỊNH ĐÁNH GIÁ ĐIỂM CỦA CÁC TIẤU CHUẨN CỦA TIẤU CHÍ PHÂN LOẠI ĐÔ THỊ
 
 I. Tiêu chí 1. Vị trí, chức năng, vai trò, cơ cấu và trình độ phát triển kinh tế - xã hội (tối thiểu là 13,5 điểm, tối đa là 18 điểm)
 
@@ -660,7 +660,7 @@ Bảng 5B. Nhóm tiêu chuẩn trình độ phát triển cơ sở hạ tầng v
 |  |  |  | 90 | 80 | 70 | 60 | 50 | 0,75 |
 | * Đối với đô thị không có khu vực ngoại thành, ngoại thị thì điểm của nhóm tiêu chuẩn trình độ phát triển cơ sở hạ tầng và kiến trúc, cảnh quan khu vực ngoại thành, ngoại thị được tính điểm tối đa là 10 điểm. ** Trường hợp khu vực ngoại thành, ngoại thị có làng nghề truyền thống được cơ quan có thẩm quyền công nhận, lưu giữ nét đẹp văn hóa truyền thống, phong tục tập quán, lối sống hay công nghệ sản xuất và sản phẩm đặc sắc của một vùng trong một giai đoạn lịch sử nhất định thì được cộng 0,5 điểm nhưng bảo đảm tổng số điểm của nhóm tiêu chuẩn trình độ phát triển cơ sở hạ tầng và kiến trúc, cảnh quan khu vực ngoại thành, ngoại thị không vượt quá 10 điểm. |
 
-PHỤ LỤC 2. CÁC TIÊU CHUẨN TRÌNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ĐÔ THỊ
+PHỤ LỤC 2. CÁC TIẤU CHUẨN TRÈNH ĐỘ PHÁT TRIỂN CƠ SỞ HẠ TẦNG ĐÔ THỊ
 
 ÁP DỤNG ĐỐI VỚI KHU VỰC DỰ KIẾN THÀNH LẬP PHƯỜNG, QUẬN
 
@@ -722,7 +722,7 @@ Bảng 2B. Các tiêu chuẩn trình độ phát triển cơ sở hạ tầng đ
 
 PHỤ LỤC 3. PHƯƠNG PHÁP THU THẬP, TÍNH TOÁN
 
-CÁC TIÊU CHUẨN CỦA TIÊU CHÍ PHÂN LOẠI ĐÔ THỊ
+CÁC TIẤU CHUẨN CỦA TIẤU CHÍ PHÂN LOẠI ĐÔ THỊ
 
 I. Tiêu chí 1. Vị trí, chức năng, vai trò, cơ cấu và trình độ phát triển kinh tế - xã hội
 

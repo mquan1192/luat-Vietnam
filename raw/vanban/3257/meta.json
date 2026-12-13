@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3257",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3257&classid=1",
+  "fetched_at": "2026-12-13T19:32:17.056372189Z",
+  "page_sha256": "ee0ead2a377ccad532a5c4772667c20644469610423aaeed169f651330b26804",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/09/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "52/CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh mức thuế môn bài"
+  },
+  "files": [
+    {
+      "name": "3257_nd52cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3257_nd52cp.rtf",
+      "path": "raw/vanban/3257/3257_nd52cp.rtf",
+      "sha256": "4c532e226adf3d012dafccc2478c6769959cd9311cec0ae5bd18cea827ebbc22",
+      "bytes": 6038,
+      "content_type": "text/rtf"
+    }
+  ]
+}

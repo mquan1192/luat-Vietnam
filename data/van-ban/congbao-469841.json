@@ -764,8 +764,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ NHÂN VIÊN HÀNG KHÔNG",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "QUẢN Lí NHÂN VIẤN HÀNG KHỄNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -1956,7 +1958,7 @@
         "nghiệp vụ nhân viên hàng không lĩnh vực bảo đảm hoạt động bay; tàu bay và khai thác tàu bay",
         "(Kèm theo Giấy chứng nhận Cơ sở đủ điều kiện đào tạo, huấn luyện",
         "nghiệp vụ nhân viên hàng không số……….)",
-        "PHẦN A/Section A – THÔNG TIN CƠ SỞ ĐÀO TẠO, HUẤN LUYỆN NGHIỆP VỤ NHÂN VIÊN HÀNG KHÔNG ĐƯỢC PHÊ CHUẨN/Approved Training Organization Information",
+        "PHẦN A/Section A – THỄNG TIN CƠ SỞ ĐÀO TẠO, HUẤN LUYỆN NGHIỆP VỤ NHÂN VIẤN HÀNG KHỄNG ĐƯỢC PHẤ CHUẨN/Approved Training Organization Information",
         "1. Tên chính thức và số hiệu. /Official Name & Number. Phạm vi đào tạo, huấn luyện cấp cho ATO được phê chuẩn dưới đây. Phạm vi đào tạo, huấn luyện này nêu chi tiết các phê chuẩn đã được cấp cho ATO. Cục Hàng không Việt Nam (Cục HKVN) không cấp bất kỳ phê chuẩn nào khác ngoài những phê chuẩn được liệt kê trong các mục của phạm vi đào tạo, huấn luyện này/ These training specifications are issued to the holder of the Approved Training Organization Certificate listed below. This training specifications detail the authorisations that have been issued to this ATO holder. No authorisations other than those listed within the sections of these training specifications have been issued by the CAAV..",
         "| Số hiệu tổ chức/Organization Number | Tên tổ chức/Organization Name |",
         "2. Tên thương mại khác/Other Business Names. Các tên thương mại mà ATO này được phép sử dụng trong quá trình thực hiện huấn luyện được phê chuẩn được liệt kê dưới đây. Không được sử dụng bất kỳ tên nào khác trong quảng cáo hoặc trong quá trình thực hiện hoạt động huấn luyện được phê chuẩn này/The business names that this ATO holder is authorized to use during the conduct of approved training are listed below. No other names may be used in advertisement or during the conduct of this approved training.",
@@ -2025,7 +2027,7 @@
         "| 1 ☐ QUỐC TẾ INTERNATIONAL OPERATIONS | 2 ☐ QUỐC NỘI DOMESTIC OPERATIONS | 3 ☐ KHU VỰC HẠN CHẾ VIETNAM AREA LIMITATION |",
         "| H. GIỚI HẠN/HẠN CHẾ CỤ THỂ ĐỀ XUẤT ÁP DỤNG THEO NỘI DUNG MIỄN TRỪ NÀY: SPECIFIC LIMITATION/ RESTRICTION PROPOSED UNDER THIS EXEMPTION: |",
         "| I. MÔ TẢ CHI TIẾT ĐÁNH GIÁ RỦI RO VÀ BIỆN PHÁP GIẢM THIỂU DO NGƯỜI KHAI THÁC ĐỀ XUẤT NHẰM BẢO ĐẢM MỨC ĐỘ AN TOÀN TƯƠNG ĐƯƠNG: DETAILED DESCRIPTION OF OPERATOR’S PROPOSED RISK ASSESMENT/ MITIGATION TO MEET EQUIVALENT LEVEL OF SAFETY: |",
-        "| K. TUYÊN BỐ TRÌNH BÀY CĂN CỨ VÀ CƠ SỞ ĐỀ NGHỊ ÁP DỤNG BIỆN PHÁP GIẢM THIỂU HOẶC MIỄN TRỪ ĐỐI VỚI YÊU CẦU PHÁP LÝ LIÊN QUAN: STATEMENT OUTLINING THE BASIS FOR REQUESTING MITIGATION OR EXEMPTION FOR THE REGULATORY REQUIREMENT: |",
+        "| K. TUYẤN BỐ TRÈNH BÀY CĂN CỨ VÀ CƠ SỞ ĐỀ NGHỊ ÁP DỤNG BIỆN PHÁP GIẢM THIỂU HOẶC MIỄN TRỪ ĐỐI VỚI YẤU CẦU PHÁP Lí LIẤN QUAN: STATEMENT OUTLINING THE BASIS FOR REQUESTING MITIGATION OR EXEMPTION FOR THE REGULATORY REQUIREMENT: |",
         "| L. DANH MỤC TÀI LIỆU, PHỤ LỤC ĐÍNH KÈM / DETAILED LIST OF ALL SUPPORTING & ATTACHMENTS SUBMITTED WITH THIS APPLICATION: |",
         "| M. LOẠI HÌNH XỬ LÝ HỒ SƠ ĐỀ NGHỊ / THE TYPE OF PROCESSING REQUESTED: |  |",
         "| 1 ☐ THÔNG THƯỜNG / NORMAL | 2 ☐ KHẨN CẤP / EMERGENCY IN THE PUBLIC INTEREST |  |",

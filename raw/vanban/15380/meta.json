@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15380",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15380&classid=1",
+  "fetched_at": "2026-12-13T19:02:08.185049506Z",
+  "page_sha256": "b51c6cefe691e8f221a26a2519a1b256bde4230b004d627d1c6b7109a000d80e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "80/NĐ-CP",
+    "Trích yếu": "Nghị định về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "15868_nd80cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15868_nd80cp.doc",
+      "path": "raw/vanban/15380/15868_nd80cp.doc",
+      "sha256": "2ac559e2127e8677ae442f0785f09fe00e9795c8312bb7f9110fe6f5a274463d",
+      "bytes": 294400,
+      "content_type": "application/msword"
+    }
+  ]
+}

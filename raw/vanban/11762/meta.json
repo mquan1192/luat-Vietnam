@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11762&classid=1",
+  "fetched_at": "2026-12-13T19:22:31.392270014Z",
+  "page_sha256": "d5365f65432b6ac23ce83f4f988f5cd50bddd7eb17134d007189f971fb68e07a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập xã thuộc các huyện Minh Hoá và Tuyên Hoá, tỉnh Quảng Bình"
+  },
+  "files": [
+    {
+      "name": "12047_nd40cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12047_nd40cp.rtf",
+      "path": "raw/vanban/11762/12047_nd40cp.rtf",
+      "sha256": "320bb6f458b5cd21830dec9ec77393da9c990b6957cefba65eac5a9503f823b7",
+      "bytes": 11156,
+      "content_type": "text/rtf"
+    }
+  ]
+}

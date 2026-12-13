@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3225",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3225&classid=1",
+  "fetched_at": "2026-12-13T19:33:30.081150541Z",
+  "page_sha256": "fa48e5281e705849a5119091358c1bf3002e0d7a36556720e1ace57cd31acaaa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "63/CP",
+    "Trích yếu": "Nghị định quy định chi tiết về sở hữu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "3225_nd63cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3225_nd63cp.rtf",
+      "path": "raw/vanban/3225/3225_nd63cp.rtf",
+      "sha256": "abdeb2a6f8e6f1a1b15e41f7901bf935ffef7579c71b42c6689bbbe3ff2840ef",
+      "bytes": 176958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2327",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2327&classid=1",
+  "fetched_at": "2026-12-13T19:35:59.810138102Z",
+  "page_sha256": "c9eaf71b2cba76ff02aea7383fe9e1885ead60119455ce12713aa909461cdd4e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "182/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Nghị quyết số 216-NQ/UBTVQH9 ngày 30-8-1994 của UBTVQH về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số ngành nghề trong biểu thuế doanh thu"
+  },
+  "files": [
+    {
+      "name": "2327_nd182cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2327_nd182cp.rtf",
+      "path": "raw/vanban/2327/2327_nd182cp.rtf",
+      "sha256": "f3e5c472b8dc6bcb77de233bf7b8fdd35c29e5f4a0585642f843c06acfdc6350",
+      "bytes": 13871,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10461",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10461&classid=1",
+  "fetched_at": "2026-12-13T19:27:21.486789782Z",
+  "page_sha256": "28c5ca0c1c94b1614bcb60d79419ec1e255412565124633b0cc7141e99541489",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về điều chỉnh địa giới hành chính để thành lập phường, xã thuộc thị xã Tam Kỳ, các huyện Trà My, Hiệp Đức, Phước Sơn, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "10675_nd27cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10675_nd27cp.rtf",
+      "path": "raw/vanban/10461/10675_nd27cp.rtf",
+      "sha256": "7813e862a61e02e75fa5be0c8c0ae123992b9ca0090a545d16e9d0ce18865789",
+      "bytes": 13463,
+      "content_type": "text/rtf"
+    }
+  ]
+}

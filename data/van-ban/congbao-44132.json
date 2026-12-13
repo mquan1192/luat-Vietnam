@@ -994,8 +994,13 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "HỒ SƠ QUẢN LÝ, KẾ TOÁN, QUẢN LÝ, BẢO TRÌ VÀ QUẢN LÝ, SỬ DỤNG, KHAI THÁC TÀI SẢN TRONG THỜI GIAN NÂNG CẤP, CẢI TẠO, MỞ RỘNG TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT ĐÔ THỊ",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "HỒ SƠ QUẢN Lí, KẾ TOÁN, QUẢN Lí, BẢO TRÈ VÀ QUẢN Lí,",
+        "SỬ DỤNG, KHAI THÁC TÀI SẢN TRONG THỜI GIAN",
+        "NÂNG CẤP, CẢI TẠO, MỞ RỘNG TÀI SẢN",
+        "KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT ĐÔ THỊ"
+      ]
     },
     {
       "kind": "dieu",
@@ -1633,7 +1638,7 @@
         "3. Đề xuất, kiến nghị (nếu có)............................................................................",
         "| NGƯỜI LẬP BIỂU (Ký, ghi rõ họ tên) | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP QUẢN LÝ TÀI SẢN ĐƯỜNG SẮT (Ký, ghi rõ họ tên, đóng dấu) |",
         "Mẫu số 02A",
-        "| BỘ GTVT/UBND TỈNH, THÀNH PHỐ... TÊN DOANH NGHIỆP QUẢN LÝ TÀI SẢN ĐƯỜNG SẮT QUỐC GIA/ĐÔ THỊ Số:..../.......-ĐATT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày... tháng.... năm..... |",
+        "| BỘ GTVT/UBND TỈNH, THÀNH PHỐ... TẤN DOANH NGHIỆP QUẢN Lí TÀI SẢN ĐƯỜNG SẮT QUỐC GIA/ĐÔ THỊ Số:..../.......-ĐATT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày... tháng.... năm..... |",
         "ĐỀ ÁN KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT",
         "(Phương thức: Doanh nghiệp quản lý tài sản đường sắt trực tiếp tổ chức",
         "khai thác tài sản kết cấu hạ tầng đường sắt)",
@@ -1658,7 +1663,7 @@
         "....................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................",
         "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP QUẢN LÝ TÀI SẢN ĐƯỜNG SẮT (Ký, ghi rõ họ tên, đóng dấu) |",
         "Mẫu số 02B",
-        "| BỘ GTVT/UBND TỈNH, THÀNH PHỐ... TÊN DOANH NGHIỆP QUẢN LÝ TÀI SẢN ĐƯỜNG SẮT QUỐC GIA/ĐÔ THỊ Số:..../.......-ĐACT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày... tháng.... năm..... |",
+        "| BỘ GTVT/UBND TỈNH, THÀNH PHỐ... TẤN DOANH NGHIỆP QUẢN Lí TÀI SẢN ĐƯỜNG SẮT QUỐC GIA/ĐÔ THỊ Số:..../.......-ĐACT | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........, ngày... tháng.... năm..... |",
         "ĐỀ ÁN KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT",
         "(Phương thức: Cho thuê quyền khai thác tài sản kết cấu hạ tầng đường sắt)",
         "I. SỰ CẦN THIẾT THỰC HIỆN ĐỀ ÁN",

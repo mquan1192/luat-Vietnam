@@ -544,7 +544,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH"
+      "noi_dung": [
+        "THẨM ĐỊNH, QUYẤ́T ĐỊNH HOẶC PHẤ DUYỆT, CỄNG Bễ́",
+        "VÀ CUNG CẤP THÔNG TIN QUY HOẠCH"
+      ]
     },
     {
       "kind": "muc",
@@ -678,8 +681,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "CỄNG Bễ́ VÀ CUNG CẤP THỄNG TIN QUY HOẠCH"
+      ]
     },
     {
       "kind": "dieu",
@@ -1188,8 +1193,9 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG",
+      "tieu_de": "DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH",
       "noi_dung": [
+        "LIẤN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, Bễ̉ SUNG",
         "| TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |",
         "|  | Bộ luật Hàng hải Việt Nam số 95/2015/QH13 | Khoản 2 Điều 7, khoản 12 Điều 12, Điều 44, Điều 46, khoản 1 Điều 48, Điều 81, điểm a và điểm b khoản 1 Điều 82, khoản 1 Điều 88, khoản 1 Điều 92, điểm đ khoản 1 Điều 126 |",
         "|  | Luật Giao thông đường thủy nội địa số 23/2004/ QH11 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật Giao thông đường thủy nội địa số 48/2014/QH13 | Khoản 1 Điều 3, Điều 10, khoản 3 Điều 13, khoản 4 Điều 99, khoản 2 Điều 100 |",

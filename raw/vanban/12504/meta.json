@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12504",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12504&classid=1",
+  "fetched_at": "2026-12-13T19:17:30.546122079Z",
+  "page_sha256": "a4c689049ede5769b0b2066eba5b87e917d6f8216232c7045b6188d799bfc036",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "14/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường Thịnh Đán và đổi tên xã Thịnh Đán thành xã Quyết Thắng thuộc thành phố Thái Nguyên, tỉnh Thái Nguyên"
+  },
+  "files": [
+    {
+      "name": "12828_nd14cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12828_nd14cp.rtf",
+      "path": "raw/vanban/12504/12828_nd14cp.rtf",
+      "sha256": "7921b2d24a112ee2fafae83684498160c46e5b759437d695799a0687c5da2266",
+      "bytes": 9873,
+      "content_type": "text/rtf"
+    }
+  ]
+}

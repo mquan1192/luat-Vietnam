@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3171",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3171&classid=1",
+  "fetched_at": "2026-12-13T19:33:50.319960648Z",
+  "page_sha256": "6c9681d153179e13364078ff080122f3ff180fc6af32d9b0e666c76a50ef8360",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Phòng, chống lụt bão"
+  },
+  "files": [
+    {
+      "name": "3171_nd32cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3171_nd32cp.rtf",
+      "path": "raw/vanban/3171/3171_nd32cp.rtf",
+      "sha256": "43dd79987fde8c0b2266cf719751082028fed946e17a230cea93fbd9c57673df",
+      "bytes": 60140,
+      "content_type": "text/rtf"
+    }
+  ]
+}

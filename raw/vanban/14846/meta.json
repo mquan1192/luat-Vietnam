@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14846",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14846&classid=1",
+  "fetched_at": "2026-12-13T19:06:07.334967960Z",
+  "page_sha256": "08ce6cb333fb5b89d835a78f9a7f3c5abb92fdd282bb487482a87a26d095f182",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "112/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Quảng Ngãi thuộc tỉnh Quảng Ngãi"
+  },
+  "files": [
+    {
+      "name": "15338_nd112cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15338_nd112cp.rtf",
+      "path": "raw/vanban/14846/15338_nd112cp.rtf",
+      "sha256": "80d371a74144695d3620c7d7fbb9b229f033362fd529e8d38d766a647bc1840f",
+      "bytes": 15187,
+      "content_type": "text/rtf"
+    }
+  ]
+}

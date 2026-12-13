@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3241",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3241&classid=1",
+  "fetched_at": "2026-12-13T19:33:05.821154217Z",
+  "page_sha256": "71162a4b4ffe936d19f5418ef26ac2863567b55585f25cdd5b41fa9dd500d0e0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "84/CP",
+    "Trích yếu": "Nghị định quy định chi tiết việc thi hành Luật dầu khí"
+  },
+  "files": [
+    {
+      "name": "3241_nd84cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3241_nd84cp.rtf",
+      "path": "raw/vanban/3241/3241_nd84cp.rtf",
+      "sha256": "c24ec8d44b4a59ce6d803b718deb4407829986fb7385d7d397535b425dcafb11",
+      "bytes": 80807,
+      "content_type": "text/rtf"
+    }
+  ]
+}

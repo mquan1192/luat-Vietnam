@@ -621,7 +621,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "MỐI QUAN HỆ CÔNG TÁC CỦA TỔNG CÔNG TRÌNH SƯ, KIẾN TRÚC SƯ TRƯỞNG"
+      "tieu_de": "MỐI QUAN HỆ CỄNG TÁC CỦA TỔNG CỄNG TRÈNH SƯ, KIẾN TRÚC SƯ TRƯỞNG"
     },
     {
       "kind": "dieu",
@@ -655,7 +655,10 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ, QUY CHẾ QUẢN LÝ TỔNG CÔNG TRÌNH SƯ, KIẾN TRÚC SƯ TRƯỞNG"
+      "tieu_de": "ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN NHIỆM VỤ, QUY CHẾ",
+      "noi_dung": [
+        "QUẢN Lí TỔNG CỄNG TRÈNH SƯ, KIẾN TRÚC SƯ TRƯỞNG"
+      ]
     },
     {
       "kind": "dieu",

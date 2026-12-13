@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9784",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9784&classid=1",
+  "fetched_at": "2026-12-13T19:29:08.001545808Z",
+  "page_sha256": "34c393a0543243dc9ad37f9434c239443bcdb86b55c3e8feba2ba7a5bcff8dcc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "73/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về hoạt động và tổ chức lực lượng bảo vệ cơ quan, doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "9946_nd73cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9946_nd73cp.rtf",
+      "path": "raw/vanban/9784/9946_nd73cp.rtf",
+      "sha256": "e1806f81f6431e53b14643b725d9db8c4b9643451147d67ce72ec0c29d227027",
+      "bytes": 28650,
+      "content_type": "text/rtf"
+    }
+  ]
+}

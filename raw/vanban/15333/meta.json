@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15333",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15333&classid=1",
+  "fetched_at": "2026-12-13T19:02:32.435092361Z",
+  "page_sha256": "fd4321ce336b9715c5803923d1af4daf208b57d81a6bea7a1bc262f260e059e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "63/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động thanh tra Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "15821_nd63cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15821_nd63cp.doc",
+      "path": "raw/vanban/15333/15821_nd63cp.doc",
+      "sha256": "bbfeef4f756f2dcb123aebeeb6f3c2872d36d2d81f9bd5b5569d8d3a10cbf505",
+      "bytes": 153088,
+      "content_type": "application/msword"
+    }
+  ]
+}

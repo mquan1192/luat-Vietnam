@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14379",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14379&classid=1",
+  "fetched_at": "2026-12-13T19:09:05.227685058Z",
+  "page_sha256": "f387ef42203ed4426e98ac70601ebb093da46a87c344bdc74e2ecdcd5a0777ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Luật Giao thông đường thuỷ nội địa"
+  },
+  "files": [
+    {
+      "name": "14796_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14796_nd21cp.rtf",
+      "path": "raw/vanban/14379/14796_nd21cp.rtf",
+      "sha256": "bbbd76a8af8d4f20ae67e9e0e9a3fb32dd68c6abed59161d677e45e7962958a9",
+      "bytes": 68773,
+      "content_type": "text/rtf"
+    }
+  ]
+}

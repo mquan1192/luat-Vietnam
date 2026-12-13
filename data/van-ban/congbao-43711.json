@@ -210,7 +210,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẦU CỬ, SỬ DỤNG, QUẢN LÝ CÁN BỘ LÀM VIỆC TẠI PHƯỜNG, XÃ VÀ TUYỂN DỤNG, SỬ DỤNG, QUẢN LÝ CÔNG CHỨC LÀM VIỆC TẠI ỦY BAN NHÂN DÂN QUẬN, ỦY BAN NHÂN DÂN PHƯỜNG, XÃ"
+      "noi_dung": [
+        "BẦU CỬ, SỬ DỤNG, QUẢN Lí CÁN BỘ LÀM VIỆC TẠI PHƯỜNG, XÃ VÀ TUYỂN DỤNG, SỬ DỤNG, QUẢN Lí CỄNG CHỨC LÀM VIỆC TẠI ỦY BAN NHÂN DÂN QUẬN, ỦY BAN NHÂN DÂN PHƯỜNG, XÃ"
+      ]
     },
     {
       "kind": "dieu",

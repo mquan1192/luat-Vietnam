@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15236",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15236&classid=1",
+  "fetched_at": "2026-12-13T19:03:07.702263766Z",
+  "page_sha256": "8b69a5cffebfa00960601778d921c128e6f2294413c745d3996dbe093d5c1337",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "46/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về xử lý hàng hóa do người vận chuyển lưu giữ tại cảng biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15749_nd46cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15749_nd46cp.rtf",
+      "path": "raw/vanban/15236/15749_nd46cp.rtf",
+      "sha256": "2034b2c6ddc0e4d683cb3f8504dbc5f455da5bc340a86785a888dea1697637c0",
+      "bytes": 55808,
+      "content_type": "text/rtf"
+    }
+  ]
+}

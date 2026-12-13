@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9614",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9614&classid=1",
+  "fetched_at": "2026-12-13T19:29:36.604325508Z",
+  "page_sha256": "1db1d8cba7b215a2277c08220dcca38c31db12c46352c4264c3e633a4b61b7c4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về điều kiện kinh doanh vận tải biển"
+  },
+  "files": [
+    {
+      "name": "9775_nd57cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9775_nd57cp.rtf",
+      "path": "raw/vanban/9614/9775_nd57cp.rtf",
+      "sha256": "da9a0467a0a83e71550f2e20259fb91cf55ca6863ea0e5fcfcc2a0805fb9d562",
+      "bytes": 22325,
+      "content_type": "text/rtf"
+    }
+  ]
+}

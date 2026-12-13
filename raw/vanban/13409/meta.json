@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13409",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13409&classid=1",
+  "fetched_at": "2026-12-13T19:11:55.711787179Z",
+  "page_sha256": "eb5efa2251eeb7aed7e054fb780a23bd5cd1ba6110b3562049e0bcae7e285d79",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "161/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "13792_nd161cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13792_nd161cp.rtf",
+      "path": "raw/vanban/13409/13792_nd161cp.rtf",
+      "sha256": "0ef5387c31b88a3248c3cffc2c0c022dc34f3ac27d2790987f4c562399e79276",
+      "bytes": 87364,
+      "content_type": "text/rtf"
+    }
+  ]
+}

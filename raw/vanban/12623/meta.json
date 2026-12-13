@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12623",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12623&classid=1",
+  "fetched_at": "2026-12-13T19:16:20.376586527Z",
+  "page_sha256": "a4f2d9494749d1f0117380c4c651ae876111e8f45cffcc1cfd302330baaab3b0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "45/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Trà Vinh nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12952_nd45cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12952_nd45cp.rtf",
+      "path": "raw/vanban/12623/12952_nd45cp.rtf",
+      "sha256": "31b345cb944c409e4b16cf2bda69c7fccde314378d28f7544a9e2555bfec0f4a",
+      "bytes": 14417,
+      "content_type": "text/rtf"
+    }
+  ]
+}

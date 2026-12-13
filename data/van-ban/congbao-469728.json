@@ -409,8 +409,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHÀO BÁN TRÁI PHIẾU CỦA CÔNG TY ĐẠI CHÚNG, CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN",
-      "vi_tri": "Chương II"
+      "tieu_de": "CHÀO BÁN TRÁI PHIẾU CỦA CÔNG TY ĐẠI CHÚNG,",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí",
+        "QUỸ ĐẦU TƯ CHỨNG KHOÁN"
+      ]
     },
     {
       "kind": "dieu",

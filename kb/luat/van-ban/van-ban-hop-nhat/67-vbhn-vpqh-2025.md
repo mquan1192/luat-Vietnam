@@ -83,7 +83,7 @@ fetched_at: 2026-12-13T05:46:57.597083878+00:00
   - Điều 44. Chi nhánh, văn phòng đại diện và địa điểm kinh doanh của doanh nghiệp
   - Điều 45. Đăng ký hoạt động chi nhánh, văn phòng đại diện của doanh nghiệp; thông báo địa điểm kinh doanh
 - **Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN**
-- **Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
+- **Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN**
   - Điều 46. Công ty trách nhiệm hữu hạn hai thành viên trở lên
   - Điều 47. Góp vốn thành lập công ty và cấp giấy chứng nhận phần vốn góp
   - Điều 48. Sổ đăng ký thành viên
@@ -1150,7 +1150,7 @@ b) Bản sao quyết định thành lập và bản sao biên bản họp về v
 
 ### Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
-#### Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
+#### Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN
 
 ##### Điều 46. Công ty trách nhiệm hữu hạn hai thành viên trở lên
 

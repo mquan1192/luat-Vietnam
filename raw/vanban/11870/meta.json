@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11870",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11870&classid=1",
+  "fetched_at": "2026-12-13T19:24:23.548422777Z",
+  "page_sha256": "90dca0835c905d5c21febe435491bbf4e05b7577a3425884c3443656a165968c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về phát triển và quản lý chợ"
+  },
+  "files": [
+    {
+      "name": "12156_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12156_nd2cp.rtf",
+      "path": "raw/vanban/11870/12156_nd2cp.rtf",
+      "sha256": "1efef86b6ee3b7868b93d08387b05a124e60e1a32bf261055c2b47cc64f7115c",
+      "bytes": 127807,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T15:33:10.720975817+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ NÔNG NGHIỆP
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ NỄNG NGHIỆP
 
 Độc lập - Tự do - Hạnh phúc VÀ PHÁT TRIỂN NÔNG THÔN Số: 20/2016/TT-BNNPTNT Hà Nội, ngày 27 tháng 6 năm 2016
 
@@ -353,7 +353,7 @@ Các mặt tiếp giáp.........................................................
 
 4. Tài nguyên rừng (nếu có): Loại rừng ........................................................................;
 
-II. TÌNH HÌNH QUẢN LÝ SỬ DỤNG RỪNG
+II. TÈNH HÈNH QUẢN Lí SỬ DỤNG RỪNG
 
 1. Diện tích đất chưa có rừng:..................................
 
@@ -527,7 +527,7 @@ GIÁM ĐỐC
 
 3. Mục đích để quản lý, bảo vệ, sản xuất kinh doanh lâm nghiệp, dịch vụ du lich, nghiên cứu khoa học..
 
-Phụ lục 06: Đề nghị cấp giấy chứng nhận trại nuôi động vật rừng thông thường vì mục đích thương mại (Ban hành kèm theo Thông tư số 20/2016/TT-BNNPTNT ngày 27 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN TRẠI NUÔI ĐỘNG VẬT RỪNG THÔNG THƯỜNG VÌ MỤC ĐÍCH THƯƠNG MẠI Kính gửi:.......................................
+Phụ lục 06: Đề nghị cấp giấy chứng nhận trại nuụi động vật rừng thụng thường vỡ mục đích thương mại (Ban hành kốm theo Thụng tư số 20/2016/TT-BNNPTNT ngày 27 thỏng 6 năm 2016 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN TRẠI NUỄI ĐỘNG VẬT RỪNG THỄNG THƯỜNG Vè MỤC ĐÍCH THƯƠNG MẠI Kớnh gửi:.......................................
 
 1. Tên và địa chỉ tổ chức, cá nhân đề nghị:
 
@@ -565,7 +565,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ........., ngày....... tháng...... năm.......
 
-GIẤY CHỨNG NHẬN TRẠI NUÔI ĐỘNG VẬT RỪNG THÔNG THƯỜNG VÌ MỤC ĐÍCH THƯƠNG MẠI
+GIẤY CHỨNG NHẬN TRẠI NUỄI ĐỘNG VẬT RỪNG THỄNG THƯỜNG Vè MỤC ĐÍCH THƯƠNG MẠI
 
 1. Thông tin về tổ chức được cấp giấy chứng nhận
 

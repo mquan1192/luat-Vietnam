@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11371",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11371&classid=1",
+  "fetched_at": "2026-12-13T19:24:38.779674658Z",
+  "page_sha256": "a091ea41d28be9b5576a411c0ad0b1b0f61c74a503cecb76f6023a1d781b3a29",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "110/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/CP ngày 20 tháng 01 năm 1995 của Chính phủ quy định chi tiết một số điều của Bộ luật Lao động về an toàn lao động, vệ sinh lao động"
+  },
+  "files": [
+    {
+      "name": "11640_nd110cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11640_nd110cp.rtf",
+      "path": "raw/vanban/11371/11640_nd110cp.rtf",
+      "sha256": "5692f37dea57795e12af5434eaa637fecd8d5e4ecd2a9e7e7abd1fc65be2c10b",
+      "bytes": 59495,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T15:23:13.784104142+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ KẾ HOẠCH VÀ ĐẦU TƯ - BỘ TÀI CHÍNH BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ KẾ HOẠCH VÀ ĐẦU TƯ - BỘ TÀI CHÍNH BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -283,7 +283,7 @@ KT. BỘ TRƯỞNG BỘ KẾ HOẠCH VÀ ĐẦU TƯ THỨ TRƯỞNG
 
 KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG
 
-KT. BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN THỨ TRƯỞNG
+KT. BỘ TRƯỞNG BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN THỨ TRƯỞNG
 
 Nguyễn Văn Hiếu Vũ Thị Mai Vũ Văn Tám
 

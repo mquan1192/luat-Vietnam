@@ -58,7 +58,7 @@ fetched_at: 2026-12-13T15:19:41.183143975+00:00
   - Điều 20. Nội dung thông tin về ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ
   - Điều 21. Hình thức và cách thức cung cấp thông tin về ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ
   - Điều 22. Báo cáo tổng hợp ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ
-- **Chương V. CÔNG BỐ THÔNG TIN VỀ NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ**
+- **Chương V. CỄNG BỐ THỄNG TIN VỀ NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ**
   - Điều 23. Công bố thông tin về nhiệm vụ khoa học và công nghệ đang tiến hành sử dụng ngân sách nhà nước
   - Điều 24. Công bố thông tin về kết quả thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
   - Điều 25. Công bố thông tin về ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
@@ -488,7 +488,7 @@ _14/2014/TT-BKHCN · Chương IV_
 
 2. Trên cơ sở các báo cáo tổng hợp về ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước của bộ, ngành và địa phương, Cục Thông tin khoa học và công nghệ quốc gia có trách nhiệm xử lý, tổng hợp và báo cáo Bộ trưởng Bộ Khoa học và Công nghệ về ứng dụng kết quả thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước trong phạm vi cả nước.
 
-### Chương V. CÔNG BỐ THÔNG TIN VỀ NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
+### Chương V. CỄNG BỐ THỄNG TIN VỀ NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ
 
 ##### Điều 23. Công bố thông tin về nhiệm vụ khoa học và công nghệ đang tiến hành sử dụng ngân sách nhà nước
 
@@ -722,7 +722,7 @@ Ghi mã số và tên lĩnh vực được quy định trong Bảng phân loại
 
 Mẫu 2 14/2014/TT-BKHCN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày….. tháng… năm…… (Nếu nhiệm vụ có mang nội dung bí mật nhà nước, đóng dấu xác định độ mật của nhiệm vụ tại đây)
 
-PHIẾU THÔNG TIN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ ĐANG TIẾN HÀNH KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+PHIẾU THỄNG TIN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ ĐANG TIẾN HÀNH KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 Tên nhiệm vụ:
 
@@ -868,7 +868,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ............, ngày….. tháng… năm…… (Nếu nhiệm vụ có mang nội dung bí mật nhà nước, đóng dấu xác định độ mật của nhiệm vụ tại đây)
 
-PHIẾU CẬP NHẬT THÔNG TIN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ ĐANG TIẾN HÀNH KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+PHIẾU CẬP NHẬT THỄNG TIN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ ĐANG TIẾN HÀNH KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 Tên nhiệm vụ:
 
@@ -1040,7 +1040,7 @@ Ghi tên cơ quan ban hành quyết định thành lập Hội đồng đánh gi
 
 Mẫu 6 14/2014/TT-BKHCN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày….. tháng… năm…… (Nếu nhiệm vụ có mang nội dung bí mật nhà nước, đóng dấu xác định độ mật của nhiệm vụ tại đây)
 
-PHIẾU ĐĂNG KÝ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+PHIẾU ĐĂNG Kí KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 1. Tên nhiệm vụ(1):
 
@@ -1130,7 +1130,7 @@ Ghi tên đầy đủ của tổ chức chủ trì nhiệm vụ khoa học và c
 
 Mẫu 7 14/2014/TT-BKHCN
 
-CƠ QUAN CHỦ QUẢN CỦA TỔ CHỨC MUA KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ(1) TỔ CHỨC MUA KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ(2)
+CƠ QUAN CHỦ QUẢN CỦA TỔ CHỨC MUA KẾT QUẢ NGHIẤN CỨU KHOA HỌC VÀ PHÁT TRIỂN CỄNG NGHỆ(1) TỔ CHỨC MUA KẾT QUẢ NGHIẤN CỨU KHOA HỌC VÀ PHÁT TRIỂN CỄNG NGHỆ(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1138,7 +1138,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 (Nếu kết quả nghiên cứu khoa học và phát triển công nghệ có mang nội dung bí mật nhà nước, đóng dấu xác định độ mật của nhiệm vụ tại đây)
 
-PHIẾU ĐĂNG KÝ THÔNG TIN KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ ĐƯỢC MUA BẰNG NGÂN SÁCH NHÀ NƯỚC
+PHIẾU ĐĂNG Kí THỄNG TIN KẾT QUẢ NGHIẤN CỨU KHOA HỌC VÀ PHÁT TRIỂN CỄNG NGHỆ ĐƯỢC MUA BẰNG NGÂN SÁCH NHÀ NƯỚC
 
 1. Tên kết quả nghiên cứu khoa học và phát triển công nghệ:
 
@@ -1272,13 +1272,13 @@ Ghi tên đầy đủ của tổ chức chủ trì nhiệm vụ khoa học và c
 
 Mẫu 9 14/2014/TT-BKHCN
 
-TÊN CƠ QUAN CHỦ QUẢN CƠ QUAN ĐĂNG KÝ(1) TÊN CƠ QUAN ĐĂNG KÝ(2)
+TẤN CƠ QUAN CHỦ QUẢN CƠ QUAN ĐĂNG Kí(1) TẤN CƠ QUAN ĐĂNG Kí(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc …........., ngày….. tháng …. Năm……..
 
-GIẤY BIÊN NHẬN HỒ SƠ ĐĂNG KÝ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ
+GIẤY BIẤN NHẬN HỒ SƠ ĐĂNG Kí KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ
 
 1. Tên nhiệm vụ:…………………………………………………………………………… ……………………………………………………………………………………………...
 
@@ -1340,7 +1340,7 @@ NGƯỜI NHẬN HỒ SƠ
 
 (Ký và ghi rõ họ tên) Mẫu 10 14/2014/TT-BKHCN
 
-TÊN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG KÝ(1) TÊN CƠ QUAN ĐĂNG KÝ(2)
+TẤN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG Kí(1) TẤN CƠ QUAN ĐĂNG Kí(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1396,13 +1396,13 @@ Ghi tên đầy đủ của cơ quan đăng ký kết quả thực hiện nhiệ
 
 Chức danh của thủ trưởng cơ quan nhà nước quản lý về khoa học và công nghệ có thẩm quyền.
 
-Mẫu 11 14/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG KÝ(1) TÊN CƠ QUAN ĐĂNG KÝ(2)
+Mẫu 11 14/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG Kí(1) TẤN CƠ QUAN ĐĂNG Kí(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-GIẤY CHỨNG NHẬN ĐĂNG KÝ KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ KHÔNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+GIẤY CHỨNG NHẬN ĐĂNG Kí KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ KHỄNG SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 Số đăng ký:................................
 
@@ -1448,7 +1448,7 @@ Chức danh của thủ trưởng cơ quan nhà nước quản lý về khoa h�
 
 Mẫu 12 14/2014/TT-BKHCN
 
-TÊN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG KÝ(1) TÊN TỔ CHỨC BÁO CÁO KẾT QUẢ ỨNG DỤNG NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ(2)
+TẤN CƠ QUAN CHỦ QUẢN CỦA CƠ QUAN ĐĂNG Kí(1) TẤN TỔ CHỨC BÁO CÁO KẾT QUẢ ỨNG DỤNG NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ(2)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1458,7 +1458,7 @@ Báo cáo lần thứ:
 
 Năm báo cáo:
 
-PHIẾU THÔNG TIN VỀ ỨNG DỤNG KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ I. PHẦN THÔNG TIN CHUNG
+PHIẾU THỄNG TIN VỀ ỨNG DỤNG KẾT QUẢ THỰC HIỆN NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ I. PHẦN THỄNG TIN CHUNG
 
 (Áp dụng cho tất cả loại hình nhiệm vụ khoa học và công nghệ) 1.1. Tên nhiệm vụ: ................................................................................................................
 

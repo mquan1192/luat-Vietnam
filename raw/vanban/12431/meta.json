@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12431",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12431&classid=1",
+  "fetched_at": "2026-12-13T19:18:28.995744240Z",
+  "page_sha256": "833fccb715af28e46e900ae208a0d624f26d729b139b791ad3aa6c752af91eea",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "160/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý hoạt động hàng hải tại cảng biển và khu vực hàng hải của Việt Nam"
+  },
+  "files": [
+    {
+      "name": "12752_nd160cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12752_nd160cp.rtf",
+      "path": "raw/vanban/12431/12752_nd160cp.rtf",
+      "sha256": "e85bd5a7f1af92624e62261e28da2c7b105b71e3150e2e29ee64b28af8c99bfa",
+      "bytes": 273154,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13012",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13012&classid=1",
+  "fetched_at": "2026-12-13T19:12:51.052635545Z",
+  "page_sha256": "86a53404f3d2e76690938335e23bb1000733452a47c222445be5f9b3dbde6435",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "136/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "13389_nd136cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13389_nd136cp.rtf",
+      "path": "raw/vanban/13012/13389_nd136cp.rtf",
+      "sha256": "b76efa9f6d70d8f5380f0d20609d13f6a95153748cbd048e3fb38bb60eb45e52",
+      "bytes": 39958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

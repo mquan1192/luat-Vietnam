@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9738",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9738&classid=1",
+  "fetched_at": "2026-12-13T19:29:27.822088853Z",
+  "page_sha256": "2d7bf4958939f08da6cce7a2c8010f39e23953b9b2e46e0cfc36c05a272b9978",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/09/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "64/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về hoạt động thanh toán qua các tổ chức cung ứng dịch vụ thanh toán"
+  },
+  "files": [
+    {
+      "name": "9900_nd64cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9900_nd64cp.rtf",
+      "path": "raw/vanban/9738/9900_nd64cp.rtf",
+      "sha256": "90d6262e15285823b27d97b529803dde7762648443afc6c084ce98440d8f06b5",
+      "bytes": 52624,
+      "content_type": "text/rtf"
+    }
+  ]
+}

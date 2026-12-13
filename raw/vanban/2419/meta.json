@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2419",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2419&classid=1",
+  "fetched_at": "2026-12-13T19:39:25.145708296Z",
+  "page_sha256": "07a5f5ea7e5431b626f503bcb7c896f682c52254c026961ca3f048bf587f3708",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/1957",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "301/TTg",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Luật số 103/SL-L005 ngày 20/5/1957 bảo đảm quyền tự do thân thể và quyền bất khả xâm phạm đối với nhà ở, đồ vật, thư tín của nhân dân"
+  },
+  "files": [
+    {
+      "name": "2419_nd301cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2419_nd301cp.rtf",
+      "path": "raw/vanban/2419/2419_nd301cp.rtf",
+      "sha256": "23ec6406dc031cb8d250d88d2392f7e0657b064ef36877e943e569d72f43b860",
+      "bytes": 34063,
+      "content_type": "text/rtf"
+    }
+  ]
+}

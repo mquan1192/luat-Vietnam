@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15315&classid=1",
+  "fetched_at": "2026-12-13T19:02:38.876665589Z",
+  "page_sha256": "98ec66e42edfe813df9d90925a708bdec70acd8cd30bfdf2dc2b5d7ab7a9696e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/NĐ-CP",
+    "Trích yếu": "Nghị định Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường thuộc thị xã Tân An, tỉnh Long An"
+  },
+  "files": [
+    {
+      "name": "15803_nd60cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15803_nd60cp.doc",
+      "path": "raw/vanban/15315/15803_nd60cp.doc",
+      "sha256": "12c2a7526f87a146ab591e3c482413e69c294886b95b744a804686bf3efe8eae",
+      "bytes": 56832,
+      "content_type": "application/msword"
+    }
+  ]
+}

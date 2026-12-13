@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2245",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2245&classid=1",
+  "fetched_at": "2026-12-13T19:35:48.493592661Z",
+  "page_sha256": "42f7f6a5d60fd0677390d8166a6bbd01df9b1666ab80174e0115d42737ff4100",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "189/CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành Luật Phá sản doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "2245_nd189cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2245_nd189cp.rtf",
+      "path": "raw/vanban/2245/2245_nd189cp.rtf",
+      "sha256": "300843287f333b3f50df114c7b624e4e9cc2489f1fdc9c4e46d10baeabb69852",
+      "bytes": 67293,
+      "content_type": "text/rtf"
+    }
+  ]
+}

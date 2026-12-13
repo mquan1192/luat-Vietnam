@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2291",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2291&classid=1",
+  "fetched_at": "2026-12-13T19:36:03.167649322Z",
+  "page_sha256": "fe1d18d3ab744c476a619711a281fdbb343099648b3cf3e8febeb5ab2329ee82",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "181/CP",
+    "Trích yếu": "Nghị định về Chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Ban Tổ chức - Cán bộ Chính phủ"
+  },
+  "files": [
+    {
+      "name": "2291_nd181cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2291_nd181cp.rtf",
+      "path": "raw/vanban/2291/2291_nd181cp.rtf",
+      "sha256": "439d76bedc546ca557d7915d19e5fa25a37d0c544e8c7520f73308cb1a702e41",
+      "bytes": 16812,
+      "content_type": "text/rtf"
+    }
+  ]
+}

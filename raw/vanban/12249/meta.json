@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12249",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12249&classid=1",
+  "fetched_at": "2026-12-13T19:20:03.194701603Z",
+  "page_sha256": "a37b84b3d81d61af4d0c10e65b3ef48c0987b73f655ee94eecc2cb29116ae3ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "111/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc thành phố Hạ Long và thị xã Móng Cái, tỉnh Quảng Ninh"
+  },
+  "files": [
+    {
+      "name": "12569_nd111cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12569_nd111cp.rtf",
+      "path": "raw/vanban/12249/12569_nd111cp.rtf",
+      "sha256": "bd6f25f1198ea568714f9bf2de955578f9a3c6bb1adba5eaad680f1144babbad",
+      "bytes": 11050,
+      "content_type": "text/rtf"
+    }
+  ]
+}

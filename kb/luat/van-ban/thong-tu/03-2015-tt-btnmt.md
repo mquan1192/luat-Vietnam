@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:37:32.983646516+00:00
   - Điều 6. Yêu cầu về đánh giá tài nguyên cấp 221
   - Điều 7. Yêu cầu về đánh giá tài nguyên cấp 222
   - Điều 8. Yêu cầu về đánh giá đối với tài nguyên cấp 333
-- **Chương III. PHÂN CHIA NHÓM MỎ VÀ YÊU CẦU VỀ KỸ THUẬT THĂM DÒ**
+- **Chương III. PHÂN CHIA NHỂM MỎ VÀ YẤU CẦU VỀ KỸ THUẬT THĂM Dề**
   - Điều 9. Phân chia nhóm mỏ thăm dò
   - Điều 10. Yêu cầu chung về công tác thăm dò
   - Điều 11. Yêu cầu về cơ sở địa hình và công tác trắc địa
@@ -204,7 +204,7 @@ d) Các yếu tố tự nhiên quyết định điều kiện khai thác mỏ ch
 
 Chưa xác định việc khai thác và chế biến quặng vàng từ nguồn tài nguyên này có hiệu quả kinh tế hay có tiềm năng hiệu quả kinh tế tại thời điểm đánh giá.
 
-### Chương III. PHÂN CHIA NHÓM MỎ VÀ YÊU CẦU VỀ KỸ THUẬT THĂM DÒ
+### Chương III. PHÂN CHIA NHỂM MỎ VÀ YẤU CẦU VỀ KỸ THUẬT THĂM Dề
 
 ##### Điều 9. Phân chia nhóm mỏ thăm dò
 
@@ -484,7 +484,7 @@ Khoan
 
 60 ÷ 80
 
-40 ÷ 60 120 ÷ 160 60 ÷ 80
+40 ữ 60 120 ữ 160 60 ữ 80
 
 Hào, giếng
 

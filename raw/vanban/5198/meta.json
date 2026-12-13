@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5198",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5198&classid=1",
+  "fetched_at": "2026-12-13T19:31:16.080002870Z",
+  "page_sha256": "92c8548ec1fb43638b419a30fb936674526687c5a521f4f1b37f6dac1573ef4b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật khuyến khích đầu tư trong nước (sửa đổi)"
+  },
+  "files": [
+    {
+      "name": "5217_nd7cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5217_nd7cp.rtf",
+      "path": "raw/vanban/5198/5217_nd7cp.rtf",
+      "sha256": "645dba4fef4debf30a05d5fa4359cb5c36a5738dd8128ee946da8964d6cea6e6",
+      "bytes": 103641,
+      "content_type": "text/rtf"
+    }
+  ]
+}

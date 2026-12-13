@@ -82,7 +82,7 @@ fetched_at: 2026-12-13T06:06:20.400260323+00:00
   - Điều 43. Những trường hợp thu hồi đất mà không bồi thường
   - Điều 44. Thẩm quyền thu hồi đất
   - Điều 45. Trưng dụng đất có thời hạn
-- **Mục 5. ĐĂNG KÝ QUYỀN SỬ DỤNG ĐẤT, LẬP VÀ QUẢN LÝ HỒ SƠ ĐỊA CHÍNH, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT9, THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI**
+- **Mục 5. ĐĂNG Kí QUYỀN SỬ DỤNG ĐẤT, LẬP VÀ QUẢN Lí HỒ SƠ ĐỊA CHÍNH, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT9, THỐNG Kấ, KIỂM Kấ ĐẤT ĐAI**
   - Điều 46. Đăng ký quyền sử dụng đất
   - Điều 47. Lập và quản lý hồ sơ địa chính
   - Điều 48. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất13
@@ -1090,7 +1090,7 @@ Hết thời hạn trưng dụng đất hoặc đã thực hiện xong mục đ�
 
 2. Chính phủ quy định cụ thể về việc trưng dụng đất.
 
-#### Mục 5. ĐĂNG KÝ QUYỀN SỬ DỤNG ĐẤT, LẬP VÀ QUẢN LÝ HỒ SƠ ĐỊA CHÍNH, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT9, THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI
+#### Mục 5. ĐĂNG Kí QUYỀN SỬ DỤNG ĐẤT, LẬP VÀ QUẢN Lí HỒ SƠ ĐỊA CHÍNH, CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT9, THỐNG Kấ, KIỂM Kấ ĐẤT ĐAI
 
 ##### Điều 46. Đăng ký quyền sử dụng đất
 

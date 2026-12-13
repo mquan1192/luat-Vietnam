@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22&classid=1",
+  "fetched_at": "2026-12-13T19:36:39.756507240Z",
+  "page_sha256": "e1e03b12f207b1cac2b44ba36d1ae0956ccc5989659ca89df6bb2122ae144c75",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "90/CP",
+    "Trích yếu": "Nghị định ban hành Quy định về việc đền bù thiệt hại khi Nhà nước thu hồi đất để sử dụng vào mục đích quốc phòng, an ninh, lợi ích quốc gia, lợi ích công cộng"
+  },
+  "files": [
+    {
+      "name": "22_nd90cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/22_nd90cp.rtf",
+      "path": "raw/vanban/22/22_nd90cp.rtf",
+      "sha256": "ddf0665ed809b0e7012ead5febc95733717ca6bda9d451b5cba5fa59ca834913",
+      "bytes": 30681,
+      "content_type": "text/rtf"
+    }
+  ]
+}

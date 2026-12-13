@@ -1,0 +1,447 @@
+{
+  "id": "vanban-13105",
+  "so_ky_hieu": "146/2004/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2004-07-19",
+  "trich_yeu": "Nghị định quy định thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13105&classid=1",
+    "fetched_at": "2026-12-13T19:12:28.935569403Z",
+    "page_sha256": "abbbb90636acc3f0f013370dfb04a02dfa577d561d90a4ac9288f2903aece5ae",
+    "files": [
+      {
+        "name": "13483_nd146cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13483_nd146cp.rtf",
+        "path": "raw/vanban/13105/13483_nd146cp.rtf",
+        "sha256": "b3e40b0a46e146afddd0a4f48f277a4b28b3de8e2112927bf72f97b2077362a9",
+        "bytes": 68864,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/146-2004-nd-cp.md",
+  "so_dieu": 26,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 146/2004/NĐ-CP |  | ________________________________________________________________ | TH.310b |",
+        "|  |  | Hà Nội, ngày 19 tháng 7 năm 2004 |",
+        "Nghị định của chính phủ",
+        "Quy định thủ tục, thẩm quyền quyết định",
+        "đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm",
+        "đối với người sau cai nghiện ma tuý",
+        "____",
+        "chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Phòng, chống ma tuý ngày 09 tháng 12 năm 2000;",
+        "Căn cứ Nghị quyết số 16/2003/QH11 ngày 17 tháng 6 năm 2003 của Quốc hội về việc thí điểm tổ chức quản lý, dạy nghề và giải quyết việc làm cho người sau cai nghiện tại thành phố Hồ Chí Minh và một số tỉnh, thành phố trực thuộc Trung ương;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Những quy định chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này quy định thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý (dưới đây gọi chung là đưa vào cơ sở dạy nghề và giải quyết việc làm) tại thành phố Hồ Chí Minh và một số tỉnh, thành phố trực thuộc Trung ương được Thủ tướng Chính phủ phê duyệt Đề án thí điểm tổ chức quản lý, dạy nghề và giải quyết việc làm cho người sau cai nghiện ma tuý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Người đã kết thúc thời gian cai nghiện tập trung tại cơ sở cai nghiện bắt buộc theo quy định tại Điều 28 của Luật Phòng, chống ma tuý, đủ 18 tuổi mà tự nguyện vào cơ sở dạy nghề và giải quyết việc làm (sau đây gọi tắt là người tự nguyện).",
+        "2. Người đã kết thúc thời gian cai nghiện ma tuý tập trung tại cơ sở cai nghiện bắt buộc theo quy định tại Điều 28 của Luật Phòng, chống ma tuý tuy không tự nguyện vào cơ sở dạy nghề và giải quyết việc làm nhưng có khả năng tái nghiện cao nếu được đưa trở lại cộng đồng (sau đây gọi chung là người không tự nguyện nhưng có khả năng tái nghiện cao)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Thẩm quyền quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là cấp tỉnh) quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người không tự nguyện nhưng có khả năng tái nghiện cao.",
+        "2. Giám đốc Sở Lao động - Thương binh và Xã hội quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người tự nguyện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Thời gian áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Thời gian áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người sau cai nghiện từ một đến hai năm, trường hợp cần thiết có thể kéo dài nhưng không quá ba năm.",
+        "2. Chủ tịch ủy ban nhân dân cấp tỉnh, Giám đốc Sở Lao động - Thương binh và Xã hội căn cứ vào yêu cầu về tổ chức quản lý, dạy nghề, tạo việc làm, mức độ khả năng, nguy cơ tái nghiện và đơn đề nghị của người sau cai nghiện để quyết định thời gian áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Người có khả năng tái nghiện cao là người thuộc một trong các trường hợp sau:",
+        "a) Đã được cai nghiện bắt buộc tại Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội từ lần thứ hai trở lên;",
+        "b) Trong thời gian cai nghiện có hành vi vi phạm nội quy của Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội, bị thi hành kỷ luật từ hai lần trở lên với hình thức từ cảnh cáo trở lên;",
+        "c) Không có cam kết của gia đình, cơ quan, đơn vị, doanh nghiệp, nhà trường về đảm bảo việc làm hoặc tiếp tục học tập khi trở về cộng đồng.",
+        "2. Cơ sở quản lý, dạy nghề và giải quyết việc làm cho người sau cai nghiện (sau đây gọi chung là cơ sở dạy nghề và giải quyết việc làm): là đơn vị do ủy ban nhân dân cấp tỉnh thành lập, công nhận hoặc được giao nhiệm vụ, có chức năng tiếp nhận người sau cai nghiện để tổ chức quản lý, dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Nguyên tắc áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Việc đưa vào cơ sở dạy nghề và giải quyết việc làm được thực hiện theo thủ tục, thẩm quyền quy định tại Nghị định này.",
+        "2. Nghiêm cấm mọi hành vi xâm phạm thân thể, sức khoẻ, danh dự, nhân phẩm của người được đưa vào cơ sở dạy nghề và giải quyết việc làm cho người sau cai nghiện ma tuý."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "Thủ tục đưa người vào cơ sở dạy nghề",
+        "và giải quyết việc làm"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Đăng ký vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Chậm nhất là bốn mươi lăm ngày trước khi kết thúc thời gian cai nghiện tập trung, Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội tổ chức cho người đang cai nghiện đăng ký tự nguyện vào cơ sở dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Lập hồ sơ đề nghị đưa người tự nguyện vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Trong thời hạn mười ngày, kể từ ngày tổ chức đăng ký, Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội lập hồ sơ của người tự nguyện vào cơ sở dạy nghề và giải quyết việc làm.",
+        "2. Hồ sơ của người tự nguyện vào cơ sở dạy nghề và giải quyết việc làm gồm:",
+        "a) Đơn tự nguyện vào cơ sở dạy nghề và giải quyết việc làm;",
+        "b) Sơ yếu lý lịch có dán ảnh 4 x 6 cm;",
+        "c) Hồ sơ theo dõi quá trình cai nghiện tập trung tại Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội;",
+        "d) Giấy khám sức khoẻ do Trung tâm y tế cấp huyện cấp;",
+        "đ) Các tài liệu khác liên quan đến nhân thân của người tự nguyện (nếu có)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người tự nguyện",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Chậm nhất mười lăm ngày trước khi người cai nghiện ma tuý kết thúc thời gian cai nghiện, Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có trách nhiệm chuyển hồ sơ của người tự nguyện đăng ký cho Giám đốc Sở Lao động - Thương binh và Xã hội.",
+        "2. Trong thời gian mười ngày, kể từ ngày nhận được hồ sơ, Giám đốc Sở Lao động - Thương binh và Xã hội có trách nhiệm xem xét, quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm theo biểu mẫu số 1 (kèm theo Nghị định này).",
+        "3. Quyết định được gửi cho người được đưa vào cơ sở dạy nghề và giải quyết việc làm, gia đình của người đó, Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội nơi đang quản lý người cai nghiện và ủy ban nhân dân xã, phường, thị trấn (sau đây gọi chung là cấp xã) nơi người đó cư trú."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Xác minh khả năng tái nghiện cao đối với người không tự nguyện",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có trách nhiệm xác minh khả năng tái nghiện cao đối với người không tự nguyện đăng ký vào cơ sở dạy nghề và giải quyết việc làm.",
+        "2. Trong trường hợp cần thiết, Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có thể đề nghị ủy ban nhân dân cấp xã và các cơ quan, tổ chức có liên quan cung cấp thông tin nhằm xác minh khả năng tái nghiện cao của người đã được cai nghiện ma tuý nếu được đưa trở lại cộng đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Lập hồ sơ đề nghị đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người không tự nguyện nhưng có khả năng tái nghiện cao",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Hồ sơ đề nghị đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người không tự nguyện nhưng có khả năng tái nghiện cao gồm:",
+        "a) Sơ yếu lý lịch có dán ảnh 4 x 6 cm;",
+        "b) Hồ sơ theo dõi quá trình cai nghiện tập trung tại Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội;",
+        "c) Giấy khám sức khoẻ do Trung tâm y tế cấp huyện cấp;",
+        "d) Văn bản cung cấp thông tin xác minh khả năng tái nghiện cao của ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức có liên quan (nếu có);",
+        "đ) Văn bản đề nghị đưa vào cơ sở dạy nghề và giải quyết việc làm của Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội;",
+        "e) Các tài liệu khác liên quan đến nhân thân của người cai nghiện (nếu có).",
+        "2. Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có trách nhiệm hoàn thiện hồ sơ và chuyển cho Hội đồng tư vấn chậm nhất là hai mươi ngày trước khi người đó kết thúc thời gian cai nghiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Hội đồng tư vấn về việc đưa người không tự nguyện nhưng có khả năng tái nghiện cao vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Chủ tịch ủy ban nhân dân cấp tỉnh thành lập Hội đồng tư vấn về việc đưa người không tự nguyện nhưng có khả năng tái nghiện cao vào cơ sở dạy nghề và giải quyết việc làm (sau đây gọi tắt là Hội đồng tư vấn).",
+        "2. Hội đồng tư vấn có trách nhiệm giúp Chủ tịch ủy ban nhân dân cấp tỉnh trong việc xét duyệt hồ sơ đề nghị đưa vào cơ sở dạy nghề và giải quyết việc làm đối với người không tự nguyện nhưng có khả năng tái nghiện cao.",
+        "3. Thành phần Hội đồng tư vấn gồm:",
+        "a) Giám đốc Sở Lao động - Thương binh và Xã hội là Thường trực Hội đồng;",
+        "b) Giám đốc Sở Y tế, Sở Tư pháp, Công an tỉnh, thành phố và đại diện ủy ban Mặt trận Tổ quốc tỉnh, thành phố là thành viên Hội đồng.",
+        "4. Thường trực Hội đồng tư vấn có trách nhiệm tổ chức, chủ trì phiên họp và làm văn bản trình Chủ tịch ủy ban nhân dân cấp tỉnh.",
+        "5. Trong thời hạn mười ngày, kể từ ngày nhận được hồ sơ đề nghị của Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội, Thường trực Hội đồng tư vấn gửi hồ sơ đến các thành viên của Hội đồng tư vấn và triệu tập họp Hội đồng tư vấn.",
+        "6. Hội đồng tư vấn làm việc theo chế độ tập thể, xem xét và biểu quyết từng trường hợp cụ thể, kết luận theo đa số. Các ý kiến khác nhau phải được ghi trong biên bản cuộc họp kèm theo văn bản trình Chủ tịch ủy ban nhân dân cấp tỉnh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Quyết định đưa người không tự nguyện nhưng có khả năng tái nghiện cao vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "ư",
+        "1. Trong thời hạn năm ngày, kể từ ngày nhận được văn bản đề nghị của Hội đồng tư vấn, Chủ tịch ủy ban nhân dân cấp tỉnh xem xét, quyết định đưa người không tự nguyện nhưng có khả năng tái nghiện cao vào cơ sở dạy nghề và giải quyết việc làm theo biểu mẫu số 2 (kèm theo Nghị định này).",
+        "2. Quyết định được gửi cho người được đưa vào cơ sở dạy nghề và giải quyết việc làm, gia đình của người đó, Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội nơi đang quản lý người cai nghiện, Sở Lao động - Thương binh và Xã hội và ủy ban nhân dân cấp xã nơi người đó cư trú."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Hiệu lực và thời hiệu thi hành của quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm có hiệu lực thi hành kể từ ngày ký.",
+        "2. Thời hiệu thi hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm là sáu tháng, kể từ ngày quyết định có hiệu lực thi hành. Trong trường hợp người được đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm cố tình trốn tránh việc thi hành hoặc được tạm hoãn thi hành quyết định thì thời hiệu nêu trên được tính lại kể từ thời điểm hành vi trốn tránh chấm dứt hoặc từ thời điểm hết hạn hoãn thi hành quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Thi hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Trong thời hạn ba ngày, kể từ ngày quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm có hiệu lực thi hành, Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội làm thủ tục giao người sau cai nghiện cho người đứng đầu cơ sở dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Thủ tục giao, nhận người sau cai nghiện ma tuý vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Khi tiếp nhận người sau cai nghiện ma tuý, cơ sở dạy nghề và giải quyết việc làm phải kiểm tra hồ sơ và lập biên bản giao, nhận.",
+        "2. Hồ sơ giao người sau cai nghiện ma tuý vào cơ sở dạy nghề và giải quyết việc làm gồm:",
+        "a) Quyết định của Chủ tịch ủy ban nhân dân cấp tỉnh hoặc Quyết định của Giám đốc Sở Lao động - Thương binh và Xã hội đưa vào cơ sở dạy nghề và giải quyết việc làm;",
+        "b) Hồ sơ đề nghị đưa người sau cai nghiện ma tuý vào cơ sở dạy nghề và giải quyết việc làm quy định tại Điều 8 và khoản 1 Điều 11 của Nghị định này.",
+        "3. Khi giao, nhận người và hồ sơ phải lập biên bản giao, nhận giữa hai bên. Biên bản giao, nhận được lập thành ba bản, mỗi bên giữ một bản, một bản gửi Sở Lao động - Thương binh và Xã hội.",
+        "4. Trường hợp cơ sở cai nghiện có cơ sở dạy nghề và giải quyết việc làm quy định tại khoản 2 Điều 5 Nghị định này thì Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội chuyển hồ sơ và đưa người sau cai nghiện sang quản lý theo Quy chế quản lý của cơ sở dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Hoãn hoặc miễn chấp hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Người được đưa vào cơ sở dạy nghề và giải quyết việc làm được hoãn thi hành quyết định trong các trường hợp sau đây:",
+        "a) Đang ốm nặng có chứng nhận của bệnh viện hoặc Trung tâm y tế từ cấp huyện trở lên (người đang ở trong tình trạng bị bệnh nặng đến mức không còn khả năng lao động, học tập và sinh hoạt bình thường hoặc đang trong tình trạng nguy hiểm đến tính mạng và theo chỉ định của y sĩ hoặc bác sĩ phải điều trị trong một thời gian nhất định mới có thể bình phục trở lại);",
+        "b) Gia đình đang có khó khăn đặc biệt được Chủ tịch ủy ban nhân dân cấp xã nơi người đó cư trú xác nhận (gia đình bị thiên tai, hoả hoạn lớn hoặc có thân nhân bị ốm nặng, bị mắc bệnh hiểm nghèo mà ngoài người đó ra không còn ai khác để lao động duy trì cuộc sống gia đình, khắc phục hậu quả thiên tai, hoả hoạn hoặc chăm sóc người bệnh).",
+        "Khi điều kiện hoãn thi hành không còn thì quyết định tiếp tục được thi hành.",
+        "2. Người được đưa vào cơ sở dạy nghề và giải quyết việc làm được miễn chấp hành quyết định trong các trường hợp sau đây:",
+        "a) Đang mắc bệnh hiểm nghèo (theo quy định của Bộ Y tế) có chứng nhận của bệnh viện từ cấp huyện trở lên; bị nhiễm HIV chuyển sang giai đoạn AIDS;",
+        "b) Phụ nữ đang có thai có chứng nhận của bệnh viện hoặc Trung tâm y tế từ cấp huyện trở lên.",
+        "3. Người phải chấp hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm phải có đơn đề nghị xem xét việc hoãn, miễn chấp hành biện pháp quản lý sau cai nghiện. Đơn đề nghị gửi Chủ tịch ủy ban nhân dân cấp tỉnh đối với người không tự nguyện nhưng có khả năng tái nghiện cao, gửi Giám đốc Sở Lao động - Thương binh và Xã hội đối với người tự nguyện.",
+        "Trong thời hạn ba ngày kể từ ngày nhận đơn, Chủ tịch ủy ban nhân dân cấp tỉnh hoặc Giám đốc Sở Lao động - Thương binh và Xã hội phải xem xét quyết định việc hoãn, miễn chấp hành biện pháp quản lý sau cai nghiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Truy tìm và bắt giữ người đã có quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm bỏ trốn",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Trường hợp người đã có quyết định bỏ trốn trước khi bàn giao vào cơ sở dạy nghề và giải quyết việc làm thì Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có trách nhiệm lập biên bản, thông báo cho công an cấp huyện nơi Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội đóng trụ sở, Trưởng cơ quan Công an cấp huyện ra quyết định truy tìm và tổ chức đưa người bỏ trốn vào cơ sở quản lý, dạy nghề và giải quyết việc làm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Giải quyết trường hợp người đã có quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm bị thương, bị chết trước khi bàn giao vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Trường hợp người đã có quyết định vào cơ sở dạy nghề và giải quyết việc làm bị thương trước khi bàn giao vào cơ sở dạy nghề và giải quyết việc làm thì Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội phải tổ chức cứu chữa kịp thời và làm các thủ tục cần thiết để giải quyết chế độ theo quy định tại Nghị định số 135/2004/NĐ-CP ngày 10 tháng 6 năm 2004 của Chính phủ quy định chế độ áp dụng biện pháp đưa vào cơ sở chữa bệnh, tổ chức hoạt động của cơ sở chữa bệnh theo Pháp lệnh Xử lý vi phạm hành chính và chế độ áp dụng đối với người chưa thành niên, người tự nguyện vào cơ sở chữa bệnh.",
+        "2. Trường hợp người đã có quyết định vào cơ sở dạy nghề và giải quyết việc làm bị chết trước khi bàn giao vào cơ sở dạy nghề và giải quyết việc làm thì Giám đốc Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội phải báo cho cơ quan điều tra, Viện Kiểm sát nhân dân, cơ quan y tế nơi cơ sở cai nghiện đóng trụ sở để lập biên bản xác nhận, có người làm chứng và có thể trưng cầu giám định pháp y để xác định nguyên nhân chết, đồng thời thông báo cho thân nhân người chết biết để mai táng.",
+        "3. Trong trường hợp người chết không có thân nhân hoặc thân nhân không đến kịp trong vòng 24 giờ thì Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội có trách nhiệm tổ chức mai táng. Chi phí giám định pháp y, chi phí mai táng và các chi phí khác thanh toán theo quy định tại Nghị định số 135/2004/NĐ-CP ngày 10 tháng 6 năm 2004 của Chính phủ quy định chế độ áp dụng biện pháp đưa vào cơ sở chữa bệnh, tổ chức hoạt động của cơ sở chữa bệnh theo Pháp lệnh Xử lý vi phạm hành chính và chế độ áp dụng đối với người chưa thành niên, người tự nguyện vào cơ sở chữa bệnh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Hết hạn chấp hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Trong thời gian mười ngày trước khi người sau cai nghiện hết thời hạn chấp hành quyết định, người đứng đầu cơ sở dạy nghề và giải quyết việc làm thông báo cho người đó biết.",
+        "2. Khi hết hạn chấp hành quyết định, người đứng đầu cơ sở dạy nghề và giải quyết việc làm cấp Giấy chứng nhận đã chấp hành xong biện pháp quản lý sau cai nghiện cho người đó và gửi bản sao Giấy chứng nhận đến Chủ tịch ủy ban nhân dân cấp tỉnh, Giám đốc Sở Lao động - Thương binh và Xã hội, ủy ban nhân dân cấp xã nơi người đó cư trú và gia đình người đó để tiếp tục quản lý, giáo dục."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "Trách nhiệm của các cơ quan nhà nước",
+        "trong việc tổ chức thực hiện biện pháp đưa vào",
+        "cơ sở quản lý dạy nghề và giải quyết việc làm"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Trách nhiệm của Bộ Lao động - Thương binh và Xã hội",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Bộ Lao động - Thương binh và Xã hội có trách nhiệm:",
+        "1. Chỉ đạo, hướng dẫn việc áp dụng biện pháp đưa vào cơ sở dạy nghề và giải quyết việc làm; định kỳ báo cáo Chính phủ về tình hình thực hiện biện pháp quản lý, dạy nghề và giải quyết việc làm của các tỉnh, thành phố.",
+        "2. Kiểm tra, thanh tra việc thực hiện các quy định về thủ tục và thẩm quyền quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm cho người sau cai nghiện ma tuý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Trách nhiệm của Bộ Công an",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Bộ Công an có trách nhiệm hướng dẫn, chỉ đạo công an cấp tỉnh và công an nơi cơ sở cai nghiện trú đóng trong việc thu thập, thẩm định hồ sơ, hỗ trợ bảo vệ và truy tìm người đang chấp hành quyết định đưa vào cơ sở dạy nghề và giải quyết việc làm bỏ trốn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Trách nhiệm của Bộ Tư pháp",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Bộ Tư pháp có trách nhiệm phối hợp với các Bộ, ngành có liên quan trong việc nghiên cứu, sửa đổi, bổ sung các quy định của pháp luật hướng dẫn thực hiện biện pháp quản lý, dạy nghề, tạo việc làm cho người sau cai nghiện ma tuý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Trách nhiệm của ủy ban nhân dân cấp tỉnh",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "ủy ban nhân dân cấp tỉnh có trách nhiệm:",
+        "1. Thực hiện việc quản lý, dạy nghề và giải quyết việc làm cho người sau cai nghiện ma tuý theo đề án đã được Thủ tướng Chính phủ phê duyệt. Hàng năm tổ chức sơ kết, đánh giá tình hình thực hiện đề án, báo cáo Chính phủ.",
+        "2. Xây dựng các quy chế để tổ chức thực hiện, tổ chức quản lý, dạy nghề và giải quyết việc làm cho người sau cai nghiện ma tuý theo đề án đã được Thủ tướng Chính phủ phê duyệt."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Hướng dẫn thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Bộ Lao động - Thương binh và Xã hội, Bộ Công an, Bộ Tài chính, Bộ Tư pháp và các Bộ, ngành liên quan trong phạm vi chức năng, nhiệm vụ và quyền hạn của mình có trách nhiệm phối hợp hướng dẫn, kiểm tra việc thực hiện Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Tm. Chính phủ",
+        "thủ tướng",
+        "Nơi nhận : Phan Văn Khải - Đã ký",
+        "- Ban Bí thư Trung ương Đảng,",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ,",
+        "- Các Bộ, cơ quan ngang Bộ,",
+        "cơ quan thuộc Chính phủ,",
+        "- Hội đồng Dân tộc và các ủy ban của Quốc hội,",
+        "- HĐND, UBND các tỉnh, thành phố",
+        "trực thuộc Trung ương,",
+        "- Văn phòng Quốc hội,",
+        "- Văn phòng Chủ tịch nước,",
+        "- Văn phòng Trung ương và các Ban của Đảng,",
+        "- Viện Kiểm sát nhân dân tối cao,",
+        "- Toà án nhân dân tối cao,",
+        "- Cơ quan Trung ương của các đoàn thể,",
+        "- Học viện Hành chính quốc gia,",
+        "- Công báo,",
+        "- VPCP: BTCN, TBNC, CÁC PCN, BNC,",
+        "Người phát ngôn của Thủ tướng Chính phủ,",
+        "các Vụ, Cục, các đơn vị trực thuộc,",
+        "- LƯU: VX (5B), VT.",
+        "Mẫu số 1",
+        "| UBND tỉnh, thành phố sở LĐTBXH .......................... _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc ________________________________________________________________ |",
+        "| SỐ : /QĐ-SLĐTBXH |  | Hà Nội, ngày....... tháng ....... năm ....... | TH. |",
+        "Quyết định",
+        "của giám đốc sở lao động - thương binh và xã hội",
+        "Về việc đưa người sau cai nghiện ma tuý vào cơ sở quản lý,",
+        "dạy nghề và giải quyết việc làm",
+        "_____",
+        "giám đốc sở lao động - thương binh và xã hội...................................",
+        "Căn cứ Nghị định số /2004/NĐ-CP ngày tháng 6 năm 2004 của Chính phủ quy định trình tự, thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý;",
+        "Xét đề nghị của Giám đốc cơ sở cai nghiện..............................................................;",
+        "Xét đơn tự nguyện vào cơ sở quản lý, dạy nghề và giải quyết việc làm của Ông (bà) : ......................................................................................................................,",
+        "Quyết định :",
+        "Điều 1. Đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với Ông (bà) : ...................................................................................................................................................",
+        "Ngày, tháng, năm sinh : .....................................................................................................",
+        "Nghề nghiệp : ..............................................................................................................................",
+        "Thường trú tại : ...........................................................................................................................",
+        "Điều 2. Trong thời hạn 03 ngày, kể từ ngày nhận được Quyết định này, cơ sở cai nghiện ..........................................................................tổ chức đưa người có tên tại Điều 1 đến cơ sở ..........................................................................................................................",
+        "Điều 3. Thời hạn đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm là................tháng kể từ ngày.........tháng........năm........... đến hết ngày........... tháng......... năm..........",
+        "Điều 4. Các Ông Chánh Văn phòng Sở Lao động - Thương binh và Xã hội....................................................., Giám đốc cơ sở cai nghiện............................................., Giám đốc cơ sở...................................................và người có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này ./.",
+        "Giám đốc",
+        "sở Lao động - Thương binh và Xã hội",
+        "(Ký tên, đóng dấu)",
+        "Nơi nhận :",
+        "- Như Điều 4,",
+        "- .....",
+        "- .....",
+        "- Lưu: ... (2b), VT.",
+        "Mẫu số 2",
+        "| UBND tỉnh, thành phố ................................................................. _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc ________________________________________________________________ |",
+        "| SỐ : /QĐ-UB |  | Hà Nội, ngày ..... tháng ...... năm ....... | TH. |",
+        "Quyết định của chủ tịch ủy ban nhân dân..............................",
+        "Về việc đưa người sau cai nghiện ma tuý vào cơ sở quản lý,",
+        "dạy nghề và giải quyết việc làm",
+        "_____",
+        "chủ tịch ủy ban nhân dân..............................................",
+        "Căn cứ Luật Tổ chức Hội đồng nhân dân và ủy ban nhân dân ngày 21 tháng 6 năm 1994;",
+        "Căn cứ Nghị định số /2004/NĐ-CP ngày tháng 6 năm 2004 của Chính phủ quy định trình tự, thủ tục, thẩm quyền quyết định đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với người sau cai nghiện ma tuý;",
+        "Xét đề nghị của Giám đốc cơ sở cai nghiện..............................................................;",
+        "Xét đề nghị của Hội đồng tư vấn tại Biên bản phiên họp ngày......... tháng......... năm.......... về việc xét đưa người sau cai nghiện ma tuý vào cơ sở quản lý, dạy nghề và giải quyết việc làm,",
+        "Quyết định :",
+        "Điều 1. Đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm đối với Ông (bà) : ...................................................................................................................................................",
+        "Ngày, tháng, năm sinh : .....................................................................................................",
+        "Nghề nghiệp : ..............................................................................................................................",
+        "Thường trú tại : ...........................................................................................................................",
+        "Điều 2. Trong thời hạn 03 ngày, kể từ ngày nhận được Quyết định này, cơ sở cai nghiện ..........................................................................tổ chức đưa người có tên tại Điều 1 đến cơ sở ..........................................................................................................................",
+        "Điều 3. Thời hạn đưa vào cơ sở quản lý, dạy nghề và giải quyết việc làm là................tháng kể từ ngày.........tháng........năm........... đến hết ngày........... tháng......... năm..........",
+        "Điều 4. Các Ông Chánh Văn phòng Hội đồng nhân dân và ủy ban nhân dân, Trưởng Công an, Giám đốc Sở Lao động - Thương binh và Xã hội....................................................., Giám đốc cơ sở cai nghiện............................................., Giám đốc cơ sở...................................................và người có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này ./.",
+        "Chủ tịch ủy ban nhân dân.............................",
+        "(Ký tên, đóng dấu)",
+        "Nơi nhận :",
+        "- Như Điều 4,",
+        "- .........",
+        "- .........",
+        "- Lưu: ..... (2b), VT."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

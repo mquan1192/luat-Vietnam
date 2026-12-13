@@ -106,7 +106,7 @@ fetched_at: 2026-12-13T06:07:07.407726508+00:00
   - Điều 60
   - Điều 61
   - Điều 62
-- **Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIÊN HOẶC LỆNH ĐỘNG VIÊN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIÊN**
+- **Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIẤN HOẶC LỆNH ĐỘNG VIẤN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIẤN**
   - Điều 63. Từ “người” được thay bằng từ “công dân” theo quy định tại khoản 2 Điều 2 của
   - Điều 64
   - Điều 65
@@ -1006,7 +1006,7 @@ _11/VBHN-VPQH · Chương VIII_
 
 Tòa án nhân dân, Viện kiểm sát nhân dân, cơ quan Công an và các cơ quan hữu quan khác, trong phạm vi chức năng của mình, có trách nhiệm phối hợp với cơ quan quân sự cùng cấp trong việc thực hiện các quy định về quản lý công dân81 sẵn sàng nhập ngũ và quân nhân dự bị.
 
-### Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIÊN HOẶC LỆNH ĐỘNG VIÊN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIÊN
+### Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIẤN HOẶC LỆNH ĐỘNG VIẤN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIẤN
 
 ##### Điều 63. Từ “người” được thay bằng từ “công dân” theo quy định tại khoản 2 Điều 2 của
 

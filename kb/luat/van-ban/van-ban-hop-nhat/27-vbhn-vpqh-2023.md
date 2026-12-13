@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:53:42.553584423+00:00
   - Điều 36. Ứng dụng công nghệ thông tin trong lĩnh vực văn hóa - thông tin
   - Điều 37. Ứng dụng công nghệ thông tin trong quốc phòng, an ninh và một số lĩnh vực khác
 - **Chương III. PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
-- **Mục 1. NGHIÊN CỨU - PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN**
+- **Mục 1. NGHIẤN CỨU - PHÁT TRIỂN CỄNG NGHỆ THỄNG TIN**
   - Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin
   - Điều 39. Cơ sở vật chất, kỹ thuật phục vụ cho hoạt động nghiên cứu - phát triển công nghệ thông tin
   - Điều 40. Nghiên cứu - phát triển công nghệ, sản phẩm công nghệ thông tin
@@ -88,7 +88,7 @@ fetched_at: 2026-12-13T05:53:42.553584423+00:00
   - Điều 44. Sử dụng nhân lực công nghệ thông tin
   - Điều 45. Người Việt Nam làm việc tại nước ngoài
   - Điều 46. Phổ cập kiến thức công nghệ thông tin
-- **Mục 3. PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN**
+- **Mục 3. PHÁT TRIỂN CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN**
   - Điều 47. Loại hình công nghiệp công nghệ thông tin
   - Điều 48. Chính sách phát triển công nghiệp công nghệ thông tin
   - Điều 49. Phát triển thị trường công nghiệp công nghệ thông tin
@@ -770,7 +770,7 @@ Hoạt động ứng dụng công nghệ thông tin phục vụ quốc phòng, a
 
 ### Chương III. PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
 
-#### Mục 1. NGHIÊN CỨU - PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN
+#### Mục 1. NGHIẤN CỨU - PHÁT TRIỂN CỄNG NGHỆ THỄNG TIN
 
 ##### Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin
 
@@ -868,7 +868,7 @@ _27/VBHN-VPQH · Chương III > Mục 2_
 
 4. Nhà nước có chính sách hỗ trợ việc học tập, phổ cập kiến thức công nghệ thông tin đối với người tàn tật, người nghèo, người dân tộc thiểu số và các đối tượng ưu tiên khác phù hợp với yêu cầu phát triển trong từng thời kỳ theo quy định của Chính phủ.
 
-#### Mục 3. PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN
+#### Mục 3. PHÁT TRIỂN CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN
 
 ##### Điều 47. Loại hình công nghiệp công nghệ thông tin
 

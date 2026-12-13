@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3130",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3130&classid=1",
+  "fetched_at": "2026-12-13T19:32:56.805941611Z",
+  "page_sha256": "e6cc60dc9feeb4d19313c8dfbfea167697a6a03254b83740dc2d89d8c51c5f63",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "04/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ tổ chức và hoạt động của Tổng công ty Hàng không Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3130_nd4cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3130_nd4cp.rtf",
+      "path": "raw/vanban/3130/3130_nd4cp.rtf",
+      "sha256": "a91e84130b4018a71b871c724349e677444be5c1635bed138290b43507b75add",
+      "bytes": 122256,
+      "content_type": "text/rtf"
+    }
+  ]
+}

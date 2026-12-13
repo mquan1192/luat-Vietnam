@@ -59,7 +59,7 @@ fetched_at: 2026-12-13T15:03:19.380235456+00:00
   - Điều 22. Bằng khen của Bộ trưởng theo lĩnh vực
   - Điều 23. Tiêu chuẩn Giấy khen của thủ trưởng các đơn vị
   - Điều 24. Kỷ niệm chương “Vì sự nghiệp Lao động - Thương binh và Xã hội”
-- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÌNH KHEN, HỒ SƠ, QUY TRÌNH XÉT KHEN THƯỞNG VÀ LỄ TRAO TẶNG**
+- **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÈNH KHEN, HỒ SƠ, QUY TRÈNH XẪT KHEN THƯỞNG VÀ LỄ TRAO TẶNG**
   - Điều 25. Thẩm quyền quyết định tặng danh hiệu thi đua và hình thức khen thưởng
   - Điều 26. Tuyến trình khen thưởng
   - Điều 27. Hồ sơ đề nghị khen thưởng
@@ -562,7 +562,7 @@ a) Có từ 5 năm liên tục (hoặc ít nhất một nhiệm kỳ công tác 
 
 b) Những cá nhân có thành tích xuất sắc, đột xuất.
 
-### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÌNH KHEN, HỒ SƠ, QUY TRÌNH XÉT KHEN THƯỞNG VÀ LỄ TRAO TẶNG
+### Chương IV. THẨM QUYỀN QUYẾT ĐỊNH, TUYẾN TRÈNH KHEN, HỒ SƠ, QUY TRÈNH XẪT KHEN THƯỞNG VÀ LỄ TRAO TẶNG
 
 ##### Điều 25. Thẩm quyền quyết định tặng danh hiệu thi đua và hình thức khen thưởng
 
@@ -1064,7 +1064,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Tỉnh (thành phố), ngày..... tháng..... năm.....
 
-BẢN TÓM TẮT QUÁ TRÌNH CÔNG TÁC VÀ THÀNH TÍCH ĐỀ NGHỊ XÉT TẶNG KỶ NIỆM CHƯƠNG
+BẢN TỂM TẮT QUÁ TRÈNH CỄNG TÁC VÀ THÀNH TÍCH ĐỀ NGHỊ XẪT TẶNG KỶ NIỆM CHƯƠNG
 
 “VÌ SỰ NGHIỆP LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI” I. SƠ LƯỢC LÝ LỊCH
 
@@ -1080,7 +1080,7 @@ Ngày bắt đầu công tác (theo quyết định hoặc hợp đồng):......
 
 Số năm công tác trong ngành:.....................................................................................
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Thời gian (Từ năm.... đến... năm) Chức vụ - Đơn vị công tác
 
@@ -1092,7 +1092,7 @@ III. CÁC HÌNH THỨC ĐÃ ĐƯỢC KHEN THƯỞNG
 
 IV. KỶ LUẬT
 
-Xác nhận của thủ trưởng đơn vị quản lý trực tiếp (Ghi rõ họ tên, đóng dấu) Người khai ký tên (Ghi rõ họ tên) vi Mẫu số 05: Tóm tắt thành tích đề nghị xét tặng Bằng khen, Kỷ niệm chương “Vì sự nghiệp Lao động - Thương binh và Xã hội” cho cá nhân là người nước ngoài BẢN TÓM TẮT QUÁ TRÌNH CÔNG TÁC ĐỀ NGHỊ KHEN THƯỞNG................ (1).................
+Xỏc nhận của thủ trưởng đơn vị quản lý trực tiếp (Ghi rừ họ tờn, đóng dấu) Người khai ký tờn (Ghi rừ họ tờn) vi Mẫu số 05: Túm tắt thành tớch đề nghị xột tặng Bằng khen, Kỷ niệm chương “Vỡ sự nghiệp Lao động - Thương binh và Xó hội” cho cỏ nhõn là người nước ngoài BẢN TỂM TẮT QUÁ TRÈNH CỄNG TÁC ĐỀ NGHỊ KHEN THƯỞNG................ (1).................
 
 I. Thông tin cá nhân Họ tên (chữ in hoa):..............................................................................................
 
@@ -1434,7 +1434,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 BẢNG TỰ CHẤM ĐIỂM THI ĐUA ĐỐI VỚI CÁ NHÂN NĂM 2........
 
-Kết quả đánh giá STT Nội dung đánh giá A. NHÓM CÁC TIÊU CHUẨN CHUNG (Tối đa 70 điểm) Thực hiện các nhiệm vụ được giao (Kết quả công tác; Tinh thần phối hợp công tác; Tinh thần và thái độ phục vụ nhân dân; thực hiện công tác cải cách thủ tục hành chính; tiến độ và chất lượng công việc) Hoàn thành nhiệm vụ được giao (Hoàn thành trên 90% nhiệm vụ chuyên môn được giao, đảm bảo đúng thời hạn, chất lượng công việc tốt) Hoàn thành tốt nhiệm vụ được giao (Hoàn thành 100% nhiệm vụ chuyên môn được giao, đảm bảo đúng thời hạn, chất lượng công việc tốt) Hoàn thành xuất sắc nhiệm vụ được giao (Hoàn thành 100% nhiệm vụ chuyên môn và các công việc phát sinh được giao, đảm bảo hoàn thành trước thời hạn thời hạn quy định, chất lượng công việc đạt mức độ xuất sắc, có tinh thần phối hợp công tác với đồng nghiệp) Bỏ sót hoặc không hoàn thành nhiệm vụ được phân công Từ chối nhiệm vụ được giao mà không có lý do chính đáng Giải quyết chậm công việc được giao mà lỗi là do nguyên nhân chủ quan hoặc kết quả công việc không đạt chất lượng Không thực hiện tốt việc phối hợp khi được giao nhiệm vụ có liên quan đến 1 hay 1 nhóm cá nhân khác trong đơn vị, các đơn vị liên quan Chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước Đảm bảo trên 90% số ngày làm việc trong năm Có phẩm chất đạo đức tốt; đoàn kết; trung thực; gương mẫu chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước, quy chế làm việc của cơ quan và đơn vị Phối hợp tốt với đồng nghiệp trong đơn vị và các đơn vị có liên quan trong giải quyết công việc Tích cực tham gia các phong trào thi đua do đơn vị hoặc cơ quan cấp trên phát động hoặc kêu gọi hưởng ứng Vi phạm chủ trương, chính sách của Đảng, pháp luật của Nhà nước; Luật Phòng, chống tham nhũng, Luật thực hành tiết kiệm, chống lãng phí ... bị người có thẩm quyền phê bình Vi phạm kỷ cương, kỷ luật của Ngành; nội quy, quy chế của cơ quan đơn vị Bỏ họp không có lý do Tự ý nghỉ làm việc không có lý do Vi phạm giờ làm việc, công lao động không có lý do Điểm Điểm Điểm Đánh tối bị tự giá của đa trừ chấm HĐ xx Kết quả đánh giá STT Nội dung đánh giá Điểm Điểm Điểm Đánh tối bị tự giá của đa trừ chấm HĐ Đạo đức, tác phong, tinh thần học tập nâng cao trình độ Có phẩm chất đạo đức tốt, yêu ngành, yêu nghề, tâm huyết 5 với công việc, có đạo đức công vụ, công chức Có tinh thần cầu toàn thường xuyên học hỏi kinh nghiệm từ 2 các lớp người đi trước Có tác phong làm việc năng động, linh hoạt, khả năng thích 3 ứng nhanh với công việc mới, với môi trường làm việc mới Vi phạm quy định về văn minh công sở bị nhắc nhở Có thái độ làm việc chưa tốt, có hành vi cố ý gây phiền hà, sách nhiễu trong giải quyết công vụ bị phản ảnh (được xác minh đúng) Tinh thần hợp tác, giúp đỡ đồng nghiệp chưa tốt (có khả năng nhưng từ chối giúp đỡ, hỗ trợ) Có hành vi gây mất đoàn kết nội bộ (thông tin sai lệch, chia rẽ cá nhân, bè phái, viết đơn thư tố cáo sai sự thật...) Không tham gia các lớp học, tập huấn do cơ quan, đơn vị hoặc cấp trên tổ chức mà không có lý do chính đáng Uống rượu, bia hoặc say rượu, bia trong giờ làm việc Không chủ động tự học tập, nghiên cứu nâng cao trình độ chuyên môn, nghiệp vụ Có sáng kiến, giải pháp công tác, đề tài nghiên cứu hoặc 5 áp dụng công nghệ mới để tăng năng suất lao động, hiệu quả công tác B. NHÓM CÁC TIÊU CHUẨN MANG TÍNH ĐẶC THÙ (Tối đa 30 điểm) Đối với cá nhân làm công tác quản lý nhà nước Tham gia, đề xuất xây dựng và cụ thể hóa các cơ chế, chính 10 sách và pháp luật Tham gia, đề xuất các giải pháp lớn liên quan đến các nhiệm vụ 10 Ngành: + Chủ động đề xuất hoặc chủ trì thực hiện
+Kết quả đánh giỏ STT Nội dung đánh giỏ A. NHỂM CÁC TIẤU CHUẨN CHUNG (Tối đa 70 điểm) Thực hiện cỏc nhiệm vụ được giao (Kết quả cụng tỏc; Tinh thần phối hợp cụng tỏc; Tinh thần và thỏi độ phục vụ nhõn dõn; thực hiện cụng tỏc cải cỏch thủ tục hành chớnh; tiến độ và chất lượng cụng việc) Hoàn thành nhiệm vụ được giao (Hoàn thành trờn 90% nhiệm vụ chuyờn mụn được giao, đảm bảo đúng thời hạn, chất lượng cụng việc tốt) Hoàn thành tốt nhiệm vụ được giao (Hoàn thành 100% nhiệm vụ chuyờn mụn được giao, đảm bảo đúng thời hạn, chất lượng cụng việc tốt) Hoàn thành xuất sắc nhiệm vụ được giao (Hoàn thành 100% nhiệm vụ chuyờn mụn và cỏc cụng việc phỏt sinh được giao, đảm bảo hoàn thành trước thời hạn thời hạn quy định, chất lượng cụng việc đạt mức độ xuất sắc, cú tinh thần phối hợp cụng tỏc với đồng nghiệp) Bỏ sút hoặc khụng hoàn thành nhiệm vụ được phõn cụng Từ chối nhiệm vụ được giao mà khụng cú lý do chớnh đáng Giải quyết chậm cụng việc được giao mà lỗi là do nguyờn nhõn chủ quan hoặc kết quả cụng việc khụng đạt chất lượng Khụng thực hiện tốt việc phối hợp khi được giao nhiệm vụ cú liờn quan đến 1 hay 1 nhúm cỏ nhõn khỏc trong đơn vị, cỏc đơn vị liờn quan Chấp hành chủ trương, chớnh sỏch của Đảng, phỏp luật của Nhà nước Đảm bảo trờn 90% số ngày làm việc trong năm Cú phẩm chất đạo đức tốt; đoàn kết; trung thực; gương mẫu chấp hành chủ trương, chớnh sỏch của Đảng, phỏp luật của Nhà nước, quy chế làm việc của cơ quan và đơn vị Phối hợp tốt với đồng nghiệp trong đơn vị và cỏc đơn vị cú liờn quan trong giải quyết cụng việc Tớch cực tham gia cỏc phong trào thi đua do đơn vị hoặc cơ quan cấp trờn phỏt động hoặc kờu gọi hưởng ứng Vi phạm chủ trương, chớnh sỏch của Đảng, phỏp luật của Nhà nước; Luật Phũng, chống tham nhũng, Luật thực hành tiết kiệm, chống lóng phớ ... bị người cú thẩm quyền phờ bỡnh Vi phạm kỷ cương, kỷ luật của Ngành; nội quy, quy chế của cơ quan đơn vị Bỏ họp khụng cú lý do Tự ý nghỉ làm việc khụng cú lý do Vi phạm giờ làm việc, cụng lao động khụng cú lý do Điểm Điểm Điểm Đánh tối bị tự giỏ của đa trừ chấm HĐ xx Kết quả đánh giỏ STT Nội dung đánh giỏ Điểm Điểm Điểm Đánh tối bị tự giỏ của đa trừ chấm HĐ Đạo đức, tỏc phong, tinh thần học tập nõng cao trỡnh độ Cú phẩm chất đạo đức tốt, yờu ngành, yờu nghề, tõm huyết 5 với cụng việc, cú đạo đức cụng vụ, cụng chức Cú tinh thần cầu toàn thường xuyờn học hỏi kinh nghiệm từ 2 cỏc lớp người đi trước Cú tỏc phong làm việc năng động, linh hoạt, khả năng thớch 3 ứng nhanh với cụng việc mới, với mụi trường làm việc mới Vi phạm quy định về văn minh cụng sở bị nhắc nhở Cú thỏi độ làm việc chưa tốt, cú hành vi cố ý gõy phiền hà, sỏch nhiễu trong giải quyết cụng vụ bị phản ảnh (được xỏc minh đúng) Tinh thần hợp tỏc, giỳp đỡ đồng nghiệp chưa tốt (cú khả năng nhưng từ chối giỳp đỡ, hỗ trợ) Cú hành vi gõy mất đoàn kết nội bộ (thụng tin sai lệch, chia rẽ cỏ nhõn, bố phỏi, viết đơn thư tố cỏo sai sự thật...) Khụng tham gia cỏc lớp học, tập huấn do cơ quan, đơn vị hoặc cấp trờn tổ chức mà khụng cú lý do chớnh đáng Uống rượu, bia hoặc say rượu, bia trong giờ làm việc Khụng chủ động tự học tập, nghiờn cứu nõng cao trỡnh độ chuyờn mụn, nghiệp vụ Cú sỏng kiến, giải phỏp cụng tỏc, đề tài nghiờn cứu hoặc 5 ỏp dụng cụng nghệ mới để tăng năng suất lao động, hiệu quả cụng tỏc B. NHỂM CÁC TIẤU CHUẨN MANG TÍNH ĐẶC THÙ (Tối đa 30 điểm) Đối với cỏ nhõn làm cụng tỏc quản lý nhà nước Tham gia, đề xuất xõy dựng và cụ thể húa cỏc cơ chế, chớnh 10 sỏch và phỏp luật Tham gia, đề xuất cỏc giải phỏp lớn liờn quan đến cỏc nhiệm vụ 10 Ngành: + Chủ động đề xuất hoặc chủ trỡ thực hiện
 
 + Chỉ là thành viên tham gia Nắm vững đường lối, chính sách của Đảng, Nhà nước, các văn 10 bản quy phạm pháp luật và quy chế làm việc của cơ quan Đối với cá nhân làm công tác sự nghiệp Có đề xuất, kiến nghị hợp lý bổ sung cho các cơ chế, chính 6 sách và pháp luật Có các bài báo, công trình khoa học được đăng trên các tạp 6 chí trong nước, quốc tế Có sản phẩm nghiên cứu được áp dụng vào quản lý, sản xuất 6 và đời sống đem lại hiệu quả kinh tế, xã hội Có những bài báo có chất lượng, phản ánh kịp thời các kết 6 quả hoạt động của toàn ngành Tham gia soạn giáo trình, tham gia giảng dạy các lớp tập 6 huấn về nghiệp vụ Ngành LĐ-TBXH xxi Kết quả đánh giá
 

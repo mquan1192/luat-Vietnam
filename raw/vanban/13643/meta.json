@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13643&classid=1",
+  "fetched_at": "2026-12-13T19:10:05.077245189Z",
+  "page_sha256": "58e73daf41d123843c6696affc9b72729a2566e96d9fe4507d8f7f40273c0794",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "210/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về chế độ trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "14031_nd210cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14031_nd210cp.rtf",
+      "path": "raw/vanban/13643/14031_nd210cp.rtf",
+      "sha256": "d7277810aee3ffc4418d24fe430413e634e09720a0aaf1df1636eff611df716d",
+      "bytes": 94965,
+      "content_type": "text/rtf"
+    }
+  ]
+}

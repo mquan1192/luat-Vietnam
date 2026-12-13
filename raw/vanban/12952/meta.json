@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12952",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12952&classid=1",
+  "fetched_at": "2026-12-13T19:13:25.254521224Z",
+  "page_sha256": "716ee89b1a7c5a6843d406b7ee3511eddd43499153d371c95eb3e71595e9ef45",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "121/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "13329_nd121cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13329_nd121cp.rtf",
+      "path": "raw/vanban/12952/13329_nd121cp.rtf",
+      "sha256": "8879ec3d3f354b11210935c5459deaa2062aaa764fe19487a645e0250c36691d",
+      "bytes": 89495,
+      "content_type": "text/rtf"
+    }
+  ]
+}

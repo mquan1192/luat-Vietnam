@@ -123,7 +123,7 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
 - **Mục 3. CHI PHÍ TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG RA NƯỚC NGOÀI TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH THÔNG QUA CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI**
   - Điều 67. Xác định chi phí tống đạt, thông báo văn bản tố tụng
   - Điều 68. Nghĩa vụ nộp tiền tạm ứng, nghĩa vụ chịu chi phí, việc xử lý tiền tạm ứng chi phí tống đạt, thông báo văn bản tố tụng
-- **Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN**
+- **Chương X. CHI PHÍ THAM GIA PHIẤN TỀA, PHIẤN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN**
   - Điều 69. Xác định chi phí tham gia phiên tòa, phiên họp
   - Điều 70. Trách nhiệm chi trả chi phí tham gia phiên tòa, phiên họp
 - **Chương XI. KINH PHÍ CHI TRẢ CHI PHÍ TỐ TỤNG**
@@ -954,7 +954,7 @@ _150/VBHN-VPQH · Chương IX > Mục 3_
 
 5. Tòa án nhân dân tối cao chủ trì, phối hợp với Bộ Ngoại giao quy định chi tiết thủ tục thu, nộp tiền tạm ứng, chi phí tống đạt, thông báo văn bản tố tụng thông qua Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài.
 
-### Chương X. CHI PHÍ THAM GIA PHIÊN TÒA, PHIÊN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN
+### Chương X. CHI PHÍ THAM GIA PHIẤN TỀA, PHIẤN HỌP GIẢI QUYẾT VỤ VIỆC, VỤ ÁN
 
 ##### Điều 69. Xác định chi phí tham gia phiên tòa, phiên họp
 

@@ -57,9 +57,9 @@ fetched_at: 2026-12-13T13:45:51.565510377+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ Y TẾ - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ CÔNG THƯƠNG BỘ Y TẾ - BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ Y TẾ - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN - BỘ CỄNG THƯƠNG BỘ Y TẾ - BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
-Độc lập - Tự do - Hạnh phúc VÀ PHÁT TRIỂN NÔNG THÔN BỘ CÔNG THƯƠNG Số: 13/2014/TTLT-BYTBNNPTNT-BCT Hà Nội, ngày 09 tháng 4 năm 2014
+Độc lập - Tự do - Hạnh phỳc VÀ PHÁT TRIỂN NỄNG THỄN BỘ CỄNG THƯƠNG Số: 13/2014/TTLT-BYTBNNPTNT-BCT Hà Nội, ngày 09 thỏng 4 năm 2014
 
 THÔNG TƯ LIÊN TỊCH
 
@@ -281,7 +281,7 @@ Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, tổ ch�
 
 KT. BỘ TRƯỞNG BỘ CÔNG THƯƠNG THỨ TRƯỞNG
 
-KT. BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN THỨ TRƯỞNG
+KT. BỘ TRƯỞNG BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN THỨ TRƯỞNG
 
 KT. BỘ TRƯỞNG BỘ Y TẾ THỨ TRƯỞNG
 
@@ -295,7 +295,7 @@ HÀNG HÓA THUỘC THẨM QUYỀN QUẢN LÝ CỦA BỘ Y TẾ
 
 Phụ lục 2 DANH MỤC CÁC SẢN PHẨM/NHÓM SẢN PHẨM THỰC PHẨM;
 
-HÀNG HÓA THUỘC THẨM QUYỀN QUẢN LÝ CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+HÀNG HỂA THUỘC THẨM QUYỀN QUẢN Lí CỦA BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 (Ban hành kèm theo Thông tư liên tịch số 13/2014/TTLT-BYT-BNNPTNT-BCT ngày 09 tháng 4 năm 2014 của Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công Thương) TT Tên sản phẩm/nhóm sản phẩm
 
@@ -337,7 +337,7 @@ Tên sản phẩm/nhóm sản phẩm XVII Nông sản thực phẩm khác Các l
 
 Phụ lục 3 DANH MỤC CÁC SẢN PHẨM/NHÓM SẢN PHẨM THỰC PHẨM;
 
-HÀNG HÓA THUỘC THẨM QUYỀN QUẢN LÝ CỦA BỘ CÔNG THƯƠNG
+HÀNG HỂA THUỘC THẨM QUYỀN QUẢN Lí CỦA BỘ CỄNG THƯƠNG
 
 (Ban hành kèm theo Thông tư liên tịch số 13/2014/TTLT-BYT-BNNPTNT-BCT ngày 09 tháng 4 năm 2014 của Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công Thương) TT Tên sản phẩm/nhóm sản phẩm Ghi chú
 

@@ -433,9 +433,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CẤP GIẤY PHÉP HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH ĐỐI VỚI CHỨC DANH CHUYÊN MÔN LÀ BÁC SỸ, Y SỸ, ĐIỀU DƯỠNG, HỘ SINH, KỸ THUẬT Y, DINH DƯỠNG LÂM SÀNG, CẤP CỨU VIÊN NGOẠI VIỆN, TÂM LÝ LÂM SÀNG",
+      "tieu_de": "CẤP GIẤY PHÉP HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH",
       "vi_tri": "Chương II",
       "noi_dung": [
+        "ĐỐI VỚI CHỨC DANH CHUYẤN MỄN LÀ BÁC SỸ, Y SỸ, ĐIỀU DƯỠNG, HỘ SINH, KỸ THUẬT Y, DINH DƯỠNG LÂM SÀNG, CẤP CỨU VIẤN NGOẠI VIỆN, TÂM Lí LÂM SÀNG",
         "Tiểu mục 1",
         "CẤP MỚI GIẤY PHÉP HÀNH NGHỀ KHÁM BỆNH, CHỮA BỆNH",
         "ĐỐI VỚI CHỨC DANH CHUYÊN MÔN LÀ BÁC SỸ, Y SỸ,",
@@ -2979,7 +2980,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HƯỚNG DẪN THỰC HIỆN CÁC QUY ĐỊNH VỀ LỘ TRÌNH THỰC HIỆN; QUY ĐỊNH CHUYỂN TIẾP LIÊN QUAN ĐẾN GIẤY PHÉP HÀNH NGHỀ VÀ GIẤY PHÉP HOẠT ĐỘNG"
+      "tieu_de": "HƯỚNG DẪN THỰC HIỆN CÁC QUY ĐỊNH VỀ LỘ TRÌNH THỰC HIỆN; QUY ĐỊNH CHUYỂN TIẾP LIẤN QUAN ĐẾN GIẤY PHẪP HÀNH NGHỀ VÀ GIẤY PHẪP HOẠT ĐỘNG"
     },
     {
       "kind": "muc",
@@ -3191,7 +3192,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HƯỚNG DẪN THỰC HIỆN CÁC QUY ĐỊNH VỀ LỘ TRÌNH THỰC HIỆN; QUY ĐỊNH CHUYỂN TIẾP LIÊN QUAN ĐẾN GIẤY PHÉP HÀNH NGHỀ VÀ GIẤY PHÉP HOẠT ĐỘNG"
+      "tieu_de": "HƯỚNG DẪN THỰC HIỆN CÁC QUY ĐỊNH VỀ LỘ TRÌNH THỰC HIỆN; QUY ĐỊNH CHUYỂN TIẾP LIẤN QUAN ĐẾN GIẤY PHẪP HÀNH NGHỀ VÀ GIẤY PHẪP HOẠT ĐỘNG"
     },
     {
       "kind": "dieu",

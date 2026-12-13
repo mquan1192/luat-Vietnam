@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10082",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10082&classid=1",
+  "fetched_at": "2026-12-13T19:28:48.187618381Z",
+  "page_sha256": "8e9a08630b3365d263aa2c7e01476529e0504a4321c9c9e750bb169591f6224a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "97/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập phường Nghĩa Chánh và phường QuảngPhú thuộc thị xã Quảng Ngãi, tỉnh Quảng Ngãi"
+  },
+  "files": [
+    {
+      "name": "10294_nd97cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10294_nd97cp.rtf",
+      "path": "raw/vanban/10082/10294_nd97cp.rtf",
+      "sha256": "04392bd8bb9d75706fa0eb17652f7b7d1f1b96920577c3761ae4242aaefc2797",
+      "bytes": 10204,
+      "content_type": "text/rtf"
+    }
+  ]
+}

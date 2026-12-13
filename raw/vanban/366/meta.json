@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "366",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=366&classid=1",
+  "fetched_at": "2026-12-13T19:37:13.876248600Z",
+  "page_sha256": "8c7e8949fbc0ccfc31c62b4d51a78e721df91c39a6b01b6134bd9c3186b9ab8e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/01/1988",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "08/HĐBT",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế xuất khẩu, Thuế nhập khẩu hàng mậu dịch"
+  },
+  "files": [
+    {
+      "name": "366_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/366_nd8cp.rtf",
+      "path": "raw/vanban/366/366_nd8cp.rtf",
+      "sha256": "8f06ebbf74d247880eaa66ea4834cb165d43095f7d7e8694a48ee3dc059f18ac",
+      "bytes": 29530,
+      "content_type": "text/rtf"
+    }
+  ]
+}

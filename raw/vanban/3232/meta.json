@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3232",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3232&classid=1",
+  "fetched_at": "2026-12-13T19:33:28.100569447Z",
+  "page_sha256": "6a6cc452af4cb2c6e3fd267e2e19fc3c390ff3bb5e67dceccc3bf0d184017407",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "64/CP",
+    "Trích yếu": "Nghị định về việc thành lập các phường mới thuộc thị xã Hải Dương, tỉnh Hải Hưng"
+  },
+  "files": [
+    {
+      "name": "3232_nd64cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3232_nd64cp.rtf",
+      "path": "raw/vanban/3232/3232_nd64cp.rtf",
+      "sha256": "4e12748716d89df483901a5130e8ff9f26a25d90589cacf8807855a241647668",
+      "bytes": 8816,
+      "content_type": "text/rtf"
+    }
+  ]
+}

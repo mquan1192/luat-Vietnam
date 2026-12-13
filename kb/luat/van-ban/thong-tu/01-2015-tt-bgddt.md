@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T14:04:21.163223241+00:00
   - Điều 25. Hiệu trưởng trường cao đẳng tư thục
   - Điều 26. Phó hiệu trưởng trường cao đẳng tư thục
   - Điều 27. Các đơn vị trong trường cao đẳng tư thục
-- **Mục 4. TỔ CHỨC VÀ QUẢN LÝ CỦA TRƯỜNG CAO ĐẲNG TƯ THỤC HOẠT ĐỘNG KHÔNG VÌ LỢI NHUẬN**
+- **Mục 4. TỔ CHỨC VÀ QUẢN Lí CỦA TRƯỜNG CAO ĐẲNG TƯ THỤC HOẠT ĐỘNG KHỄNG Vè LỢI NHUẬN**
   - Điều 28. Trường cao đẳng tư thục hoạt động không vì lợi nhuận
   - Điều 29. Hội đồng quản trị của trường cao đẳng tư thục hoạt động không vì lợi nhuận
   - Điều 30. Thủ tục thành lập và công nhận hội đồng quản trị; hoạt động của
@@ -848,7 +848,7 @@ _01/2015/TT-BGDĐT · Chương II > Mục 3_
 
 Quy định về các đơn vị trong trường cao đẳng tư thục được áp dụng tương tự như quy định đối với trường cao đẳng công lập nêu tại các Điều 13, 14, 15, 16, 17, 18 và 19 của Điều lệ này. Riêng độ tuổi giữ chức vụ trưởng khoa, phó trưởng khoa, trưởng phòng, phó trưởng phòng, trưởng bộ môn, phó trưởng bộ môn của trường cao đẳng tư thục không được quá 75 đối với nam và 70 đối với nữ.
 
-#### Mục 4. TỔ CHỨC VÀ QUẢN LÝ CỦA TRƯỜNG CAO ĐẲNG TƯ THỤC HOẠT ĐỘNG KHÔNG VÌ LỢI NHUẬN
+#### Mục 4. TỔ CHỨC VÀ QUẢN Lí CỦA TRƯỜNG CAO ĐẲNG TƯ THỤC HOẠT ĐỘNG KHỄNG Vè LỢI NHUẬN
 
 ##### Điều 28. Trường cao đẳng tư thục hoạt động không vì lợi nhuận
 

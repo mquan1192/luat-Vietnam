@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11002&classid=1",
+  "fetched_at": "2026-12-13T19:25:51.396659484Z",
+  "page_sha256": "1ac63ce882faf05afd87499b7daa596747d931c39a5cd3a373c05a2cc97370b1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/08/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "75/2002/ND-CP",
+    "Trích yếu": "Nghị định về điều chỉnh mức thuế môn bài"
+  },
+  "files": [
+    {
+      "name": "11257_nd75cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11257_nd75cp.rtf",
+      "path": "raw/vanban/11002/11257_nd75cp.rtf",
+      "sha256": "a32d0039f0837eb56b575c8bd9b51889e801bad19e9e59aa2506957c4f384241",
+      "bytes": 8483,
+      "content_type": "text/rtf"
+    }
+  ]
+}

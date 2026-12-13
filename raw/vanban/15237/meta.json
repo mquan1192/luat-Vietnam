@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15237",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15237&classid=1",
+  "fetched_at": "2026-12-13T19:03:05.518179625Z",
+  "page_sha256": "b0762de25e2f00db180a634b2bcacceb86d7b550adaa178b8a52ec413f986444",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "47/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Ea Súp, Ea H'Leo, KRông Búk và Cư M'Ga, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "15750_nd47cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15750_nd47cp.rtf",
+      "path": "raw/vanban/15237/15750_nd47cp.rtf",
+      "sha256": "ade6de48fd1478b3a3209ff759bf0830aa60633a5030914d4d85dbbfe08ff1b3",
+      "bytes": 34304,
+      "content_type": "text/rtf"
+    }
+  ]
+}

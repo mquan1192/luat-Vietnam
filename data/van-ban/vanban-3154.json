@@ -1,0 +1,67 @@
+{
+  "id": "vanban-3154",
+  "so_ky_hieu": "44/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-08-03",
+  "trich_yeu": "Nghị định bổ sung Điều 1 của Nghị định số 89/CP ngày 17/8/94 của Chính phủ về việc thu tiền sử dụng đất và lệ phí địa chính",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3154&classid=1",
+    "fetched_at": "2026-12-13T19:32:31.276528345Z",
+    "page_sha256": "4cdfcafc1768874565c9bdd67a75afe519532b0b8510792339eaedb4b7bafc72",
+    "files": [
+      {
+        "name": "3154_nd44cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3154_nd44cp.rtf",
+        "path": "raw/vanban/3154/3154_nd44cp.rtf",
+        "sha256": "7dac28d98ae0e98fbb0e185efca765a5bacbff51b4afc09ef17e5f6520fde92c",
+        "bytes": 7485,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/44-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 44/CP NGÀY 03 THÁNG 8 NĂM 1996 VỀ VIỆC BỔ SUNG ĐIỀU 1 CỦA NGHỊ ĐỊNH 89/CP NGÀY 17 THÁNG 8 NĂM 1994 CỦA CHÍNH PHỦ VỀ VIỆC THU TIỀN SỬ DỤNG ĐẤT VÀ LỆ PHÍ ĐỊA CHÍNH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật Đất đai ngày 14 tháng 7 năm 1993;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính và Tổng cục trưởng Tổng cục Địa chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Điều 1 của Nghị định số 89/CP ngày 17 tháng 8 năm 1994 của Chính phủ về việc thu tiền sử dụng đất và lệ phí địa chính được bổ sung khoản 3 và khoản 4 như sau:",
+        "3. Trường hợp Nhà nước thu hồi đất của các tổ chức, hộ gia đình, cá nhân đang sử dụng để giao cho các tổ chức sử dụng thì việc thu tiền sử dụng đất của các tổ chức được Nhà nước giao đất được quy định như sau:",
+        "Nếu tổ chức được Nhà nước giao đất phải đền bù tiền thiệt hại về đất cho các tổ chức, hộ gia đình, cá nhân có đất bị thu hồi thì tiền sử dụng đất nộp vào Ngân sách Nhà nước được trừ đi số tiền đền bù trên nhưng mức trừ tối đa không vượt quá 60% tiền sử dụng đất phải nộp.",
+        "Mức trừ cụ thể do Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương quy định hoặc quyết định từng trường hợp căn cứ vào nguồn gốc đất và mức đền bù thực tế theo quy định cho người có đất bị thu hồi.",
+        "Giá tính tiền sử dụng đất theo bảng giá đất của địa phương quy định theo khung giá đất của Chính phủ.",
+        "Bộ Tài chính và Tổng cục Địa chính hướng dẫn các địa phương thực hiện.",
+        "4. Trong trường hợp thu tiền sử dụng đất theo phương thức đấu giá đất thì tiền đấu giá đất nộp vào Ngân sách Nhà nước được trừ đi số tiền dùng để san lấp, cải tạo mặt bằng, xây dựng cơ sở hạ tầng có nguồn gốc không phải từ Ngân sách Nhà nước, nhưng tiền thu từ đấu giá đất phải nộp vào Ngân sách Nhà nước không được thấp hơn giá đất theo bảng giá đất của địa phương quy định theo khung giá đất của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Nghị định này có hiệu lực từ ngày ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12279",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12279&classid=1",
+  "fetched_at": "2026-12-13T19:19:58.773658528Z",
+  "page_sha256": "e4ed18db4d22de5010838e7a92bab73be7dbef9c06bdba4b875e3ec1b3d44b91",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "114/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về cán bộ, công chức xã, phường, thị trấn"
+  },
+  "files": [
+    {
+      "name": "12599_nd114cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12599_nd114cp.rtf",
+      "path": "raw/vanban/12279/12599_nd114cp.rtf",
+      "sha256": "485fce12828b9c8bc4559314374200ef41ae806e9ae2515e35f083ea7c2bfc6c",
+      "bytes": 62071,
+      "content_type": "text/rtf"
+    }
+  ]
+}

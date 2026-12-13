@@ -103,7 +103,7 @@ fetched_at: 2026-12-13T05:52:44.881554429+00:00
   - Điều 61. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước
   - Điều 62. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách địa phương
   - Điều 63. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách địa phương
-- **Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
+- **Chương IV. THỰC HIỆN VÀ THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
 - **Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 64. Tổ chức điều hành kế hoạch đầu tư công
   - Điều 65. Chấp hành kế hoạch đầu tư công
@@ -1525,7 +1525,7 @@ _41/VBHN-VPQH · Chương III > Mục 2_
 
 4. Trước ngày 31 tháng 12 hằng năm, Ủy ban nhân dân các cấp giao kế hoạch đầu tư công năm sau cho các đơn vị thực hiện.
 
-### Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+### Chương IV. THỰC HIỆN VÀ THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
 
 #### Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
 

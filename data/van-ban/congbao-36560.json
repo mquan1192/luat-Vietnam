@@ -645,7 +645,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CÁC BIỆN PHÁP THÚC ĐẨY HOẠT ĐỘNG VỀ GIẢM NHẸ PHÁT THẢI KHÍ NHÀ KÍNH VÀ BẢO VỆ TẦNG Ô-DÔN"
+      "noi_dung": [
+        "CÁC BIẬ́N PHÁP THÚC ĐẨY HOẠT ĐỘNG Vấ̀ GIẢM NHẸ",
+        "PHÁT THẢI KHÍ NHÀ KÍNH VÀ BẢO VẬ́ TẦNG Ễ-DỄN"
+      ]
     },
     {
       "kind": "dieu",
@@ -846,7 +849,7 @@
         "V. Kết luận và kiến nghị",
         "|  | THỦ TRƯỞNG CƠ QUAN |",
         "Mẫu số 03",
-        "| BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "BÁO CÁO",
         "Phục vụ kiểm kê khí nhà kính cấp quốc gia của",
         "Bộ Nông nghiệp và Phát triển nông thôn năm...",
@@ -1193,7 +1196,7 @@
         "|  | ......., ngày....... tháng..... năm.... TM. CƠ QUAN/TỔ CHỨC (Ký tên, ghi rõ họ tên và đóng dấu) |",
         "Mẫu số 04",
         "| TÊN CƠ QUAN/TỔ CHỨC | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "THÔNG TIN VỀ ĐĂNG KÝ CHƯƠNG TRÌNH, DỰ ÁN",
+        "THỄNG TIN Vấ̀ ĐĂNG KÝ CHƯƠNG TRÈNH, DỰ ÁN",
         "TRAO ĐỔI, BÙ TRỪ TÍN CHỈ CÁC-BON",
         "Kính gửi: - Bộ Tài nguyên và Môi trường (qua Cục Biến đổi khí hậu);",
         "- Sở Tài nguyên và Môi trường.",
@@ -1211,7 +1214,7 @@
         "|  | ......., ngày....... tháng..... năm.... TM. CƠ QUAN/TỔ CHỨC (Ký tên, ghi rõ họ tên và đóng dấu) |",
         "Mẫu số 05",
         "| TÊN CƠ QUAN/TỔ CHỨC | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "THÔNG TIN VỀ TÌNH HÌNH THỰC HIỆN CHƯƠNG TRÌNH, DỰ ÁN",
+        "THỄNG TIN Vấ̀ TÈNH HÈNH THỰC HIỆN CHƯƠNG TRÈNH, DỰ ÁN",
         "TRAO ĐỔI, BÙ TRỪ TÍN CHỈ CÁC-BON",
         "Kính gửi: - Bộ Tài nguyên và Môi trường (qua Cục Biến đổi khí hậu);",
         "- Sở Tài nguyên và Môi trường.",
@@ -1238,8 +1241,8 @@
     {
       "kind": "phu_luc",
       "so": "VI",
-      "tieu_de": "MẪU VĂN BẢN VỀ QUẢN LÝ BẢO VỆ TẦNG Ô-DÔN",
       "noi_dung": [
+        "MẪU VĂN BẢN VỀ QUẢN Lí BẢO VỆ TẦNG Ễ-DỄN",
         "(Kèm theo Nghị định số 06/2022/NĐ-CP",
         "ngày 07 tháng 01 năm 2022 của Chính phủ)",
         "| Mẫu số 01 | Mẫu đơn đăng ký sử dụng các chất được kiểm soát |",

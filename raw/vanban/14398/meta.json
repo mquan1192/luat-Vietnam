@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14398",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14398&classid=1",
+  "fetched_at": "2026-12-13T19:08:52.030225595Z",
+  "page_sha256": "09577c77e72564ded43842989eaeee99ed46f9476764a93fe62526c6d63c41e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "14815_nd27cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14815_nd27cp.rtf",
+      "path": "raw/vanban/14398/14815_nd27cp.rtf",
+      "sha256": "36d6986437207cc597b009bbc8a5a6b7b0e8cd1b03f6bff4f3478ce09c101447",
+      "bytes": 43577,
+      "content_type": "text/rtf"
+    }
+  ]
+}

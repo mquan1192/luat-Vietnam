@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2114",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2114&classid=1",
+  "fetched_at": "2026-12-13T19:36:17.769622659Z",
+  "page_sha256": "ea0bbe1af2e467278eb27163b6f296d323f7e5cc69a6b0045404195b2c2adc18",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/09/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "120/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế tạm thời về việc phát hành trái phiếu, cổ phiếu, cổ phiếu doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "2114_nd120cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2114_nd120cp.rtf",
+      "path": "raw/vanban/2114/2114_nd120cp.rtf",
+      "sha256": "78eec1b66d8a201affa2fe00d72bedfe6e0f6dc6c54468b5cbe399bf9cd08292",
+      "bytes": 34698,
+      "content_type": "text/rtf"
+    }
+  ]
+}

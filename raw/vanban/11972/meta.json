@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11972",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11972&classid=1",
+  "fetched_at": "2026-12-13T19:21:31.350451276Z",
+  "page_sha256": "6072c1b276bc58bbad70fa37d1af01ea2d5871276a63fb78f5f7c75efb404426",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "68/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn Hương Sơn thuộc huyện Phú Bình, tỉnh Thái Nguyên"
+  },
+  "files": [
+    {
+      "name": "12283_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12283_nd68cp.rtf",
+      "path": "raw/vanban/11972/12283_nd68cp.rtf",
+      "sha256": "3f0ed9d3cc3e81e4ee8e8af4d28eefa1be249b9ef6d070142488c12b4e7d97e2",
+      "bytes": 9261,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12653",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12653&classid=1",
+  "fetched_at": "2026-12-13T19:14:14.231903926Z",
+  "page_sha256": "497dc765b97af24b3c0ed8c55e06ed2ca873f33e56f8dd4b1552f0a4876cf25f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "99/2004/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Danh mục hàng hoá và thuế suất thuế nhập khẩu của Việt Nam cho các năm 2004-2008 để thực hiện Chương trình thu hoạch sớm của Hiệp định Khung về hợp tác kinh tế toàn diện ASEAN - Trung Quốc"
+  },
+  "files": [
+    {
+      "name": "12982_nd99cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12982_nd99cp.rtf",
+      "path": "raw/vanban/12653/12982_nd99cp.rtf",
+      "sha256": "c31fc3988d162f34a3bcb487d5e45c2a92786e908b6566ddb0aee62642f152c6",
+      "bytes": 9891,
+      "content_type": "text/rtf"
+    }
+  ]
+}

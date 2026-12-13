@@ -782,7 +782,7 @@ Phụ lục VII (Ban hành kèm theo Thông tư số 19/2014/TT-BLĐTBXH ngày 1
 
 Ủy ban nhân dân..................
 
-BÁO CÁO TÌNH HÌNH LAO ĐỘNG GIÚP VIỆC GIA ĐÌNH
+BÁO CÁO TÈNH HÈNH LAO ĐỘNG GIÚP VIỆC GIA ĐÌNH
 
 Tính đến ngày.......(1).......
 

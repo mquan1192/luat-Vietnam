@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13005",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13005&classid=1",
+  "fetched_at": "2026-12-13T19:12:57.627631965Z",
+  "page_sha256": "725de0eb100c50fb76a6dc95d0a2e777fe8c4ca3e5040d752beca83ed37f4e35",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "133/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, biên chế của Văn phòng Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "13382_nd133cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13382_nd133cp.rtf",
+      "path": "raw/vanban/13005/13382_nd133cp.rtf",
+      "sha256": "3715ec730d40b06034bcd610957095224da2e7047ed2847d740b789412ff6d30",
+      "bytes": 20064,
+      "content_type": "text/rtf"
+    }
+  ]
+}

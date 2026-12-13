@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14858",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14858&classid=1",
+  "fetched_at": "2026-12-13T19:06:02.935948783Z",
+  "page_sha256": "df3acb75a0add0a5e913937ef19360ae863b4cfdb8a6d77ab63e81a5f2577629",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "114/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị xã La Gi, tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "15352_nd114cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15352_nd114cp.rtf",
+      "path": "raw/vanban/14858/15352_nd114cp.rtf",
+      "sha256": "980025d15382b7d4700c3a23759dcfd7369f014984694b73adff64353557481d",
+      "bytes": 14757,
+      "content_type": "text/rtf"
+    }
+  ]
+}

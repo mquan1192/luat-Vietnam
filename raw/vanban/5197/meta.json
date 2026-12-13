@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5197",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5197&classid=1",
+  "fetched_at": "2026-12-13T19:31:18.240334546Z",
+  "page_sha256": "8941f2b81140dfe4edf41eab11e43aa83170015ab621d05a301b79f35d1f1811",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/01/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bộ đội biên phòng"
+  },
+  "files": [
+    {
+      "name": "5216_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5216_nd2cp.rtf",
+      "path": "raw/vanban/5197/5216_nd2cp.rtf",
+      "sha256": "58d0bf16e1c3d59b5b8a0fbb6b8a5227e329506de8dfe4df7da1e0689216a05a",
+      "bytes": 27794,
+      "content_type": "text/rtf"
+    }
+  ]
+}

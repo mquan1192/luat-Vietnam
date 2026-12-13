@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12174",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12174&classid=1",
+  "fetched_at": "2026-12-13T19:20:45.066575166Z",
+  "page_sha256": "19f8c8894551996a72344da25fb03c4bbaed0a4c8844537e6eb954b6e03f2c18",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "92/2003/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung khoản 3 Điều 41, Nghị định số 15/2003/NĐ-CP ngày 19 tháng 02 năm 2003 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "12490_nd92cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12490_nd92cp.rtf",
+      "path": "raw/vanban/12174/12490_nd92cp.rtf",
+      "sha256": "a9b921095e16588e7cfd43b1b1ac24a86182405576c17e1770abb4e469804df6",
+      "bytes": 12376,
+      "content_type": "text/rtf"
+    }
+  ]
+}

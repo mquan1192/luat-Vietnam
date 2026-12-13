@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12640",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12640&classid=1",
+  "fetched_at": "2026-12-13T19:16:13.504326103Z",
+  "page_sha256": "083b64c28045b9900a15b0008d33ab53840ae7f3e936ce0b81b336b971de84eb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "48/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lai Châu nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12969_nd48cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12969_nd48cp.rtf",
+      "path": "raw/vanban/12640/12969_nd48cp.rtf",
+      "sha256": "e77cf30fca95be6f6ca379bff6e4c52298bf7812bf2c4b973587106ad894b011",
+      "bytes": 28402,
+      "content_type": "text/rtf"
+    }
+  ]
+}

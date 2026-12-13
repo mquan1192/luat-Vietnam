@@ -104,7 +104,7 @@ fetched_at: 2026-12-13T05:54:31.151680170+00:00
   - Điều 58. An toàn trong sử dụng điện cho sinh hoạt, dịch vụ
   - Điều 59. Sử dụng điện làm phương tiện bảo vệ trực tiếp
   - Điều 59a. Xử lý sự cố điện
-- **Chương VIII. ĐIỆN PHỤC VỤ NÔNG THÔN, MIỀN NÚI, BIÊN GIỚI, HẢI ĐẢO**
+- **Chương VIII. ĐIỆN PHỤC VỤ NỄNG THỄN, MIỀN NÚI, BIẤN GIỚI, HẢI ĐẢO**
   - Điều 60. Chính sách phát triển điện nông thôn, miền núi, biên giới, hải đảo
   - Điều 61. Đầu tư phát triển điện ở nông thôn, miền núi, biên giới, hải đảo
   - Điều 62. Giá bán điện ở nông thôn, miền núi, biên giới, hải đảo
@@ -1267,7 +1267,7 @@ _10/VBHN-VPQH · Chương VII_
 
 2. Trường hợp xảy ra sự cố điện nghiêm trọng đến mức thảm họa lớn thì việc ban bố tình trạng khẩn cấp và áp dụng các biện pháp ứng phó phải thực hiện theo quy định của pháp luật về tình trạng khẩn cấp.
 
-### Chương VIII. ĐIỆN PHỤC VỤ NÔNG THÔN, MIỀN NÚI, BIÊN GIỚI, HẢI ĐẢO
+### Chương VIII. ĐIỆN PHỤC VỤ NỄNG THỄN, MIỀN NÚI, BIẤN GIỚI, HẢI ĐẢO
 
 ##### Điều 60. Chính sách phát triển điện nông thôn, miền núi, biên giới, hải đảo
 

@@ -262,7 +262,7 @@ III/ Thành phố thuộc tỉnh, quận, huyện, thị xã (cấp huyện).
 
 Ghi chú: Các chức danh lãnh đạo ngoài quy định ở bảng phụ cấp chức vụ này thuộc Hội đồng nhân dân, Tòa án nhân dân và Viện kiểm sát nhân dân cấp huyện hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của các chức danh lãnh đạo tương ứng thuộc phòng của cấp huyện do Chính phủ quy định.
 
-BẢNG LƯƠNG CHUYÊN MÔN, NGHIỆP VỤ NGÀNH TÒA ÁN, NGÀNH KIỂM SÁT
+BẢNG LƯƠNG CHUYẤN MỄN, NGHIỆP VỤ NGÀNH TỀA ÁN, NGÀNH KIỂM SÁT
 
 (Ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30/9/2004 của Ủy ban Thường vụ Quốc hội)
 

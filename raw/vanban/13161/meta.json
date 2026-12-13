@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13161",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13161&classid=1",
+  "fetched_at": "2026-12-13T19:12:17.909369635Z",
+  "page_sha256": "015ef3311ea08dfca724c35fbad0dd9c4917ab54fcf47a5791db9f686007e20b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "151/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi thuế suất nhập khẩu một số mặt hàng thuộc Danh mục hàng hoá và thuế suất của Việt Nam thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2003-2006 đã ban hành kèm theo Nghị định số 78/2003/NĐ-CP ngày 01 tháng 7 năm 2003 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "13540_nd151cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13540_nd151cp.rtf",
+      "path": "raw/vanban/13161/13540_nd151cp.rtf",
+      "sha256": "3fbd072958cfa5b8a14560bebe994804faf7b5f9e22885682f4ade0c50c33b7d",
+      "bytes": 64149,
+      "content_type": "text/rtf"
+    }
+  ]
+}

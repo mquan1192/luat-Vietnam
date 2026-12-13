@@ -768,7 +768,9 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "CÔNG TÁC THÔNG TIN, BÁO CÁO VÀ XỬ LÝ CÁC TRƯỜNG HỢP KHÔNG THỰC HIỆN ĐÚNG QUY ĐỊNH"
+      "noi_dung": [
+        "CỄNG TÁC THỄNG TIN, BÁO CÁO VÀ XỬ Lí CÁC TRƯỜNG HỢP KHỄNG THỰC HIỆN ĐÚNG QUY ĐỊNH"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12651",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12651&classid=1",
+  "fetched_at": "2026-12-13T19:14:16.452899623Z",
+  "page_sha256": "cf394e7de2604430a729682926df420b323fa8ecbd46dad5b1dcb5fc12a4988f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "98/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thanh Hoá nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12980_nd98cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12980_nd98cp.rtf",
+      "path": "raw/vanban/12651/12980_nd98cp.rtf",
+      "sha256": "feceef0c4aebcc0ac41ad26adb8a0c193f69b6943f7df26e84777e9f62a451fc",
+      "bytes": 19567,
+      "content_type": "text/rtf"
+    }
+  ]
+}

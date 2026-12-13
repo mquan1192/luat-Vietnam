@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11570",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11570&classid=1",
+  "fetched_at": "2026-12-13T19:23:54.512298330Z",
+  "page_sha256": "2c5ac1eab9e5a5fe23e0337ab9700bb95b0d26fef6ec998605eb93829eaa3af8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "18/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "11852_nd18cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11852_nd18cp.rtf",
+      "path": "raw/vanban/11570/11852_nd18cp.rtf",
+      "sha256": "4f5c1c1b6f8d4b15a84f76d4d5c23c783b3d56a72ee042cc48edf67d7d53664b",
+      "bytes": 25764,
+      "content_type": "text/rtf"
+    }
+  ]
+}

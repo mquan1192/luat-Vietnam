@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3236",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3236&classid=1",
+  "fetched_at": "2026-12-13T19:33:14.517210466Z",
+  "page_sha256": "c7808ecc6e4704131c8ab27f6c7c79a4527957234668d67e7addaf1dae881688",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "77/CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "3236_nd77cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3236_nd77cp.rtf",
+      "path": "raw/vanban/3236/3236_nd77cp.rtf",
+      "sha256": "be88a485aa9ceca818151e3a08094d502a6e9435887bf313f24547ef0a75c135",
+      "bytes": 62950,
+      "content_type": "text/rtf"
+    }
+  ]
+}

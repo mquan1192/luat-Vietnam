@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15035&classid=1",
+  "fetched_at": "2026-12-13T19:04:58.974611837Z",
+  "page_sha256": "754b2ac45b59c42005fbbfcccb6a82b3b2de05f4ce0c99f25a4b19acfbc357e0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "147/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "15546_nd147cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15546_nd147cp.rtf",
+      "path": "raw/vanban/15035/15546_nd147cp.rtf",
+      "sha256": "ff8e6bd5bf99476f841f6ec9445f296dc29c64c55032e3a674c68e62d44dcbb3",
+      "bytes": 128186,
+      "content_type": "text/rtf"
+    }
+  ]
+}

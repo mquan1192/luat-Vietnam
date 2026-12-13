@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12331",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12331&classid=1",
+  "fetched_at": "2026-12-13T19:19:31.250174293Z",
+  "page_sha256": "142e6783f8c68bcbbc578bac8203d59ab7d570eda9d9931086be34004ead39d6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "130/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các quận Bình Tân, Tân Phú và các phường trực thuộc; điều chỉnh địa giới hành chính phường thuộc quận Tân Bình; thành lập xã, thị trấn thuộc các huyện Bình Chánh, Cần Giờ và Hóc Môn, thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "12651_nd130cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12651_nd130cp.rtf",
+      "path": "raw/vanban/12331/12651_nd130cp.rtf",
+      "sha256": "c693ea4cffb4141b3f39ccf70583ec4d32d5a7e297d3d6dfb14cb5e669e3ee9d",
+      "bytes": 28046,
+      "content_type": "text/rtf"
+    }
+  ]
+}

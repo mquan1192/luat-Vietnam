@@ -759,13 +759,17 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH"
+      "noi_dung": [
+        "CỄNG Bễ́, CUNG CẤP THỄNG TIN VÀ THỰC HIỆN QUY HOẠCH"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÔNG BỐ, CUNG CẤP THÔNG TIN QUY HOẠCH",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "CỄNG Bễ́, CUNG CẤP THỄNG TIN QUY HOẠCH"
+      ]
     },
     {
       "kind": "dieu",

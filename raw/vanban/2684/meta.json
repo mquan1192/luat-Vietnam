@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2684",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2684&classid=1",
+  "fetched_at": "2026-12-13T19:34:38.879650607Z",
+  "page_sha256": "ab9e45954cf9c50ff90edfe25062822bf319de08ca7c558163998321650c7d9f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/08/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/CP",
+    "Trích yếu": "Nghị định về cơ cấu tổ chức của Tổng cục Du lịch"
+  },
+  "files": [
+    {
+      "name": "2684_nd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2684_nd53cp.rtf",
+      "path": "raw/vanban/2684/2684_nd53cp.rtf",
+      "sha256": "8ebb3fd7cf510716d2dccb872407be0bac113d4c44cd817bccd8496723a2375a",
+      "bytes": 7122,
+      "content_type": "text/rtf"
+    }
+  ]
+}

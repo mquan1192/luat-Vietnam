@@ -310,8 +310,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RA THỊ TRƯỜNG QUỐC TẾ, CHÀO BÁN CHỨNG KHOÁN TẠI NƯỚC NGOÀI VÀ PHÁT HÀNH CHỨNG KHOÁN MỚI LÀM CƠ SỞ CHÀO BÁN CHỨNG CHỈ LƯU KÝ CHỨNG KHOÁN TẠI NƯỚC NGOÀI HOẶC HỖ TRỢ PHÁT HÀNH CHỨNG CHỈ LƯU KÝ CHỨNG KHOÁN TẠI NƯỚC NGOÀI TRÊN CƠ SỞ CỔ PHIẾU ĐÃ PHÁT HÀNH TẠI VIỆT NAM",
-      "vi_tri": "Chương II"
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RA THỊ TRƯỜNG QUỐC TẾ, CHÀO BÁN CHỨNG KHOÁN TẠI NƯỚC NGOÀI VÀ PHÁT HÀNH CHỨNG KHOÁN MỚI LÀM",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "CƠ SỞ CHÀO BÁN CHỨNG CHỈ LƯU Kí CHỨNG KHOÁN TẠI NƯỚC NGOÀI HOẶC HỖ TRỢ PHÁT HÀNH CHỨNG CHỈ LƯU Kí CHỨNG KHOÁN TẠI NƯỚC NGOÀI TRẤN CƠ SỞ CỔ PHIẾU",
+        "ĐÃ PHÁT HÀNH TẠI VIỆT NAM"
+      ]
     },
     {
       "kind": "dieu",

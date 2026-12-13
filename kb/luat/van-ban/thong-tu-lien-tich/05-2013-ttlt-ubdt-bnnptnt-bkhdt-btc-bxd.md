@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T15:18:29.175401436+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT ỦY BAN DÂN TỘC - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH - BỘ XÂY DỰNG ỦY BAN DÂN TỘC - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH - BỘ XÂY DỰNG
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT ỦY BAN DÂN TỘC - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN - BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH - BỘ XÂY DỰNG ỦY BAN DÂN TỘC - BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ KẾ HOẠCH VÀ ĐẦU TƯ BỘ TÀI CHÍNH - BỘ XÂY DỰNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -397,7 +397,7 @@ _05/2013/TTLT-UBDT-BNNPTNT-BKHĐT-BTC-BXD · Chương III_
 
 2. Trong quá trình thực hiện có những vấn đề vướng mắc hoặc có nội dung mới phát sinh, các cơ quan, tổ chức, cá nhân liên quan có trách nhiệm phản ánh với liên Bộ: Ủy ban Dân tộc, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Bộ Xây dựng để xem xét hướng dẫn hoặc sửa đổi, bổ sung cho phù hợp./.
 
-KT. BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN THỨ TRƯỞNG
+KT. BỘ TRƯỞNG BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN THỨ TRƯỞNG
 
 KT. BỘ TRƯỞNG, CHỦ NHIỆM ỦY BAN DÂN TỘC THỨ TRƯỞNG, PHÓ CHỦ NHIỆM
 

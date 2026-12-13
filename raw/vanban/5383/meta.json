@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5383",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5383&classid=1",
+  "fetched_at": "2026-12-13T19:31:20.515897493Z",
+  "page_sha256": "5b37822891728101c7d3090ce9985fe25b131f9ce57c5ab106b7e343961dec8a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1998",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "94/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật sửa đổi, bổ sung một số Điều của Luật thuế xuất khẩu, thuế nhập khẩu số 04/1998/QH10 ngày 20/5/1998"
+  },
+  "files": [
+    {
+      "name": "5402_nd94cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5402_nd94cp.rtf",
+      "path": "raw/vanban/5383/5402_nd94cp.rtf",
+      "sha256": "9ce1653f174427b731e31c758d44ded68efb5376e2bd1371b3cd4f2efcae01d1",
+      "bytes": 24649,
+      "content_type": "text/rtf"
+    }
+  ]
+}

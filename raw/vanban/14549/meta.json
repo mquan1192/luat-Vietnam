@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14549",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14549&classid=1",
+  "fetched_at": "2026-12-13T19:07:25.467600896Z",
+  "page_sha256": "5229a4ff2b68396cba200254e2e68b250270de6449441773d0da25e74551d5a2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về đảo bảo an toàn cho người và tàu cá hoạt động thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "14986_nd66cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14986_nd66cp.rtf",
+      "path": "raw/vanban/14549/14986_nd66cp.rtf",
+      "sha256": "4125499bd210e2a95422e5a3b229a512ea1b580f81c8cfcf7dc973c7616e32da",
+      "bytes": 47911,
+      "content_type": "text/rtf"
+    }
+  ]
+}

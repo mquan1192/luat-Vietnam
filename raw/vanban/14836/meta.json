@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14836&classid=1",
+  "fetched_at": "2026-12-13T19:06:16.119601718Z",
+  "page_sha256": "7fb41849198af94306e9608cce7136c3e178db0501db4f4e990e6518b58c7f2c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "108/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 51/CP ngày 10 tháng 5 năm 1997 của Chính phủ về đăng ký và quản lý hộ khẩu"
+  },
+  "files": [
+    {
+      "name": "15328_nd108cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15328_nd108cp.rtf",
+      "path": "raw/vanban/14836/15328_nd108cp.rtf",
+      "sha256": "ae2260267435ada25ccb4d7fd07b8cfcb1f51075908461c7dadbcade8c0ce8a3",
+      "bytes": 21973,
+      "content_type": "text/rtf"
+    }
+  ]
+}

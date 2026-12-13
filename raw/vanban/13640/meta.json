@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13640",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13640&classid=1",
+  "fetched_at": "2026-12-13T19:10:11.663695757Z",
+  "page_sha256": "5e8b276e5dc36ed6df79069d57a5e896d9e553a25aa77d2b94c97628cd8b10ad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "207/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chế độ tiền lương, tiền thưởng và chế độ phụ cấp trách nhiệm đối với các thành viên Hội đồng quản trị, Tổng giám đốc, Giám đốc công ty Nhà nước"
+  },
+  "files": [
+    {
+      "name": "14028_nd207cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14028_nd207cp.rtf",
+      "path": "raw/vanban/13640/14028_nd207cp.rtf",
+      "sha256": "b2ffe89c535e9c65daa5506e126865e6b12a9df7719b36a39e2dfb8544b85ab1",
+      "bytes": 36341,
+      "content_type": "text/rtf"
+    }
+  ]
+}

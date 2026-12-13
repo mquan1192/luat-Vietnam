@@ -70,8 +70,8 @@ fetched_at: 2026-12-13T14:04:08.993782781+00:00
 - **Mục 2. HOẠT ĐỘNG HỢP TÁC QUỐC TẾ**
   - Điều 32. Nhiệm vụ và quyền hạn của trường cao đẳng trong hoạt động hợp tác quốc tế
   - Điều 33. Quản lý hoạt động hợp tác quốc tế
-- **Chương IV. GIẢNG VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG CAO ĐẲNG**
-- **Mục 1. GIẢNG VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG**
+- **Chương IV. GIẢNG VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG CAO ĐẲNG**
+- **Mục 1. GIẢNG VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG**
   - Điều 34. Giảng viên trong trường cao đẳng
   - Điều 35. Nhiệm vụ và quyền hạn của giảng viên
   - Điều 36. Nhiệm vụ và quyền của cán bộ quản lý, viên chức, người lao động
@@ -982,9 +982,9 @@ _46/2016/TT-BLĐTBXH · Chương III > Mục 2_
 
 4. Phối hợp với các cơ quan hữu quan bảo đảm an ninh, trật tự, an toàn xã hội trong các hoạt động hợp tác quốc tế.
 
-### Chương IV. GIẢNG VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG CAO ĐẲNG
+### Chương IV. GIẢNG VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG VÀ NGƯỜI HỌC TRONG TRƯỜNG CAO ĐẲNG
 
-#### Mục 1. GIẢNG VIÊN, CÁN BỘ QUẢN LÝ, VIÊN CHỨC, NGƯỜI LAO ĐỘNG
+#### Mục 1. GIẢNG VIẤN, CÁN BỘ QUẢN Lí, VIẤN CHỨC, NGƯỜI LAO ĐỘNG
 
 ##### Điều 34. Giảng viên trong trường cao đẳng
 

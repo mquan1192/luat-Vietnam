@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T14:37:06.264871590+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH - BỘ TÀI CHÍNH BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI CHÍNH - BỘ GIÁO DỤC
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH - BỘ TÀI CHÍNH BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH - CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ TÀI CHÍNH - BỘ GIÁO DỤC
 
 Độc lập - Tự do - Hạnh phúc VÀ ĐÀO TẠO - BỘ LAO ĐỘNG THƯƠNG BINH VÀ XÃ HỘI Hà Nội, ngày 11 tháng 12 năm 2015 Số: 11/2015/TTLT-BVHTTDL-BTCBGDĐT-BLĐTBXH
 

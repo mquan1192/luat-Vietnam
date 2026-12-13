@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11079",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11079&classid=1",
+  "fetched_at": "2026-12-13T19:25:45.158506944Z",
+  "page_sha256": "0ed9cce8128c9a9d11a82fa58876f76129c7ec04273aebe10d45a5a0cb4e1570",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "78/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về tín dụng đối với người nghèo và các đối tượng chính sách khác"
+  },
+  "files": [
+    {
+      "name": "11342_nd78cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11342_nd78cp.rtf",
+      "path": "raw/vanban/11079/11342_nd78cp.rtf",
+      "sha256": "5414430ee71b3f5400e1047cb792453ce49ba93c43591841b2c7c19a5edc3201",
+      "bytes": 223113,
+      "content_type": "text/rtf"
+    }
+  ]
+}

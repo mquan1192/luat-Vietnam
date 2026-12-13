@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11738",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11738&classid=1",
+  "fetched_at": "2026-12-13T19:22:37.538246096Z",
+  "page_sha256": "c1c39ef4433c9a712b76686d2cea63cf2975dddbbc74974cf42cdf94af98d503",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "37/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định xử phạt vi phạm hành chính về đăng ký kinh doanh"
+  },
+  "files": [
+    {
+      "name": "12023_nd37cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12023_nd37cp.rtf",
+      "path": "raw/vanban/11738/12023_nd37cp.rtf",
+      "sha256": "66bf1fc9d773ca9772b18211d213f8b92411578a4d956a9b94e9d973943d5180",
+      "bytes": 60063,
+      "content_type": "text/rtf"
+    }
+  ]
+}

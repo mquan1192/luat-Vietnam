@@ -1925,8 +1925,11 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ",
-      "vi_tri": "Chương V"
+      "tieu_de": "THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "TIẤU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN Kấ BIẤN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÈNH SỰ"
+      ]
     },
     {
       "kind": "dieu",

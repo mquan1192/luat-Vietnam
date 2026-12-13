@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10348",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10348&classid=1",
+  "fetched_at": "2026-12-13T19:27:30.980395775Z",
+  "page_sha256": "3cf9b765dc8240a63a3c1b3c0a32ad4ad73dbbecaadcb64c1a5b3298fb3ca9e4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/02/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "20/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về ký kết và thực hiện thoả thuận quốc tế của các tỉnh, thành phố trực thuộc Trung ương, các tổ chức chính trị - xã hội, tổ chức xã hội và tổ chức xã hội - nghề nghiệp của nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "10560_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10560_nd20cp.rtf",
+      "path": "raw/vanban/10348/10560_nd20cp.rtf",
+      "sha256": "405a60271f82b4bbb625289f7221356956526064899663e10fe1c08f24122793",
+      "bytes": 766802,
+      "content_type": "text/rtf"
+    }
+  ]
+}

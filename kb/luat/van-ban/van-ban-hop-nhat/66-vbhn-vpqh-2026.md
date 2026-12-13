@@ -102,7 +102,7 @@ fetched_at: 2026-12-13T05:40:19.206065994+00:00
   - Điều 60. Lập hóa đơn và thanh toán tiền sử dụng dịch vụ viễn thông
   - Điều 61. Quản lý thẻ trả trước dịch vụ viễn thông di động và tài khoản SIM di động
   - Điều 62. Hoàn trả tiền sử dụng dịch vụ viễn thông và bồi thường thiệt hại
-- **Chương VIII. CÔNG TRÌNH VIỄN THÔNG**
+- **Chương VIII. CỄNG TRÈNH VIỄN THỄNG**
   - Điều 63. Phương hướng phát triển hạ tầng kỹ thuật viễn thông thụ động trong quy hoạch tỉnh
   - Điều 64. Đất sử dụng cho công trình viễn thông
   - Điều 65. Thiết kế, xây dựng, lắp đặt công trình viễn thông
@@ -1485,7 +1485,7 @@ _66/VBHN-VPQH · Chương VII_
 
 3. Trong việc cung cấp, sử dụng dịch vụ viễn thông, các bên giao kết hợp đồng cung cấp và sử dụng dịch vụ viễn thông có trách nhiệm bồi thường thiệt hại vật chất trực tiếp do lỗi của mình gây ra cho phía bên kia, trừ trường hợp bất khả kháng.
 
-### Chương VIII. CÔNG TRÌNH VIỄN THÔNG
+### Chương VIII. CỄNG TRÈNH VIỄN THỄNG
 
 ##### Điều 63. Phương hướng phát triển hạ tầng kỹ thuật viễn thông thụ động trong quy hoạch tỉnh
 

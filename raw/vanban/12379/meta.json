@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12379",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12379&classid=1",
+  "fetched_at": "2026-12-13T19:19:08.991105093Z",
+  "page_sha256": "fd207dbc8fdec154ec7286437b6dd969f7941c4b22d2c45a2941fa989814daf9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "142/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng"
+  },
+  "files": [
+    {
+      "name": "12700_nd142cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12700_nd142cp.rtf",
+      "path": "raw/vanban/12379/12700_nd142cp.rtf",
+      "sha256": "73665946e3dc5baf8263a4e15034d4b80a90f7303dcac4a6482c2323523aaa22",
+      "bytes": 118543,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "source": "vanban",
+  "id": "14832",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14832&classid=1",
+  "fetched_at": "2026-12-13T19:06:44.090169269Z",
+  "page_sha256": "191f6c588d0d33bce27c92f1379c9876e404b0ce6120b96b58e0000deb1bfe05",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "100/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về thực hiện Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá huỷ vũ khí hoá học"
+  },
+  "files": [
+    {
+      "name": "15315_nd100cp01.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15315_nd100cp01.rtf",
+      "path": "raw/vanban/14832/15315_nd100cp01.rtf",
+      "sha256": "c7ee112bedbeb6712f2499a144b0dc18a985c24373277ff81dc259687f6b842a",
+      "bytes": 177409,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15316_nd100cp02.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15316_nd100cp02.rtf",
+      "path": "raw/vanban/14832/15316_nd100cp02.rtf",
+      "sha256": "7b1fabbc121e2ed8cbe9d0238aa300de49a809acb0ca5caf4817b7e026663bc5",
+      "bytes": 47381,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15317_nd100cp03.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15317_nd100cp03.rtf",
+      "path": "raw/vanban/14832/15317_nd100cp03.rtf",
+      "sha256": "dd73882d44ed7b1617878c906d15d7a6266d2bf90665032fea039765e544f2ec",
+      "bytes": 73699,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15318_nd100cp04.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15318_nd100cp04.rtf",
+      "path": "raw/vanban/14832/15318_nd100cp04.rtf",
+      "sha256": "e4268bdfcdae89adff17421c174d0d912cf5beadf7b32af9ed740ecc012450e8",
+      "bytes": 63379,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15319_nd100cp05.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15319_nd100cp05.rtf",
+      "path": "raw/vanban/14832/15319_nd100cp05.rtf",
+      "sha256": "67e4be1036f7654f99a4ea3e76ae2a71ece8c195ac5791904a914b0b0b1913bf",
+      "bytes": 68939,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15320_nd100cp06.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15320_nd100cp06.rtf",
+      "path": "raw/vanban/14832/15320_nd100cp06.rtf",
+      "sha256": "b7d4017ee68db9b4223fd974a879c97ade07a0641c42365f5a6b21c6d9624449",
+      "bytes": 153971,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15321_nd100cp07.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15321_nd100cp07.rtf",
+      "path": "raw/vanban/14832/15321_nd100cp07.rtf",
+      "sha256": "1c5b4d24994775cf919c9b885a220527fe94adc73bcca32acb3ebbc3b12977b1",
+      "bytes": 104527,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15322_nd100cp08.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15322_nd100cp08.rtf",
+      "path": "raw/vanban/14832/15322_nd100cp08.rtf",
+      "sha256": "130b15c4ce018dc65f5601dbae29deeb718b48cb99a22d72ae3efcc4bebf2818",
+      "bytes": 100981,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15323_nd100cp09.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15323_nd100cp09.rtf",
+      "path": "raw/vanban/14832/15323_nd100cp09.rtf",
+      "sha256": "63ed7880ef74402159c315515d80bd33c0b86cf885d362ea115adcf76230255b",
+      "bytes": 54232,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "15324_nd100cp10.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15324_nd100cp10.rtf",
+      "path": "raw/vanban/14832/15324_nd100cp10.rtf",
+      "sha256": "425661f179398cf0597e72c4b8cdde40d1accde190c5826b3c6b0856a663addf",
+      "bytes": 36709,
+      "content_type": "text/rtf"
+    }
+  ]
+}

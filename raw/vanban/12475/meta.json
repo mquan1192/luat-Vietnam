@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12475&classid=1",
+  "fetched_at": "2026-12-13T19:18:11.110087699Z",
+  "page_sha256": "42a0d1c88cd1cf916116b866475b52a599227946978ffc6f973d97f856ff4ddb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "168/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về nguồn tài chính và quản lý, sử dụng nguồn tài chính cho quản lý, bảo trì đường bộ"
+  },
+  "files": [
+    {
+      "name": "12797_nd168cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12797_nd168cp.rtf",
+      "path": "raw/vanban/12475/12797_nd168cp.rtf",
+      "sha256": "b0685dc3fdd0bf12d4b48b82646bf1f9298bafb97b5bf6c1851836fe9380a67c",
+      "bytes": 18159,
+      "content_type": "text/rtf"
+    }
+  ]
+}

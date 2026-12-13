@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2717",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2717&classid=1",
+  "fetched_at": "2026-12-13T19:34:50.040628724Z",
+  "page_sha256": "8dea35967c67cbf9372037f523518e65b260f6607a410694a22c1fe3ed74af20",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/07/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "45/CP",
+    "Trích yếu": "Nghị định về việc ban hành Điều lệ Bảo hiểm xã hội đối với sĩ quan, quân nhân chuyên nghiệp, hạ sĩ quan, binh sĩ Quân đội nhân dân và Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "2717_nd45cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2717_nd45cp.rtf",
+      "path": "raw/vanban/2717/2717_nd45cp.rtf",
+      "sha256": "69e76b9822f05e5ea5dfccae54e6be47e1c9b6d62c78cf0b11da318f3bed68c1",
+      "bytes": 61156,
+      "content_type": "text/rtf"
+    }
+  ]
+}

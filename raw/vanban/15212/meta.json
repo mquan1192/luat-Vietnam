@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15212",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15212&classid=1",
+  "fetched_at": "2026-12-13T19:03:18.784890127Z",
+  "page_sha256": "cdc38e229a45069b8655bafeabbe952f508089631e60eda1c4b40240891b7e6d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc thành lập thị trấn Nhồi thuộc huyện Đông Sơn, tỉnh Thanh Hoá"
+  },
+  "files": [
+    {
+      "name": "15725_nd40cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15725_nd40cp.rtf",
+      "path": "raw/vanban/15212/15725_nd40cp.rtf",
+      "sha256": "56c4b60edffb4ddec5bb4ebe6660d650f9ae3248dccf260d926a34e3defc9e4b",
+      "bytes": 38400,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T06:02:07.310966279+00:00
   - Điều 5. Chính sách của Nhà nước về bảo vệ môi trường
   - Điều 6. Những hoạt động bảo vệ môi trường được khuyến khích
   - Điều 7. Những hành vi bị nghiêm cấm
-- **Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG**
+- **Chương II. QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG**
 - **Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG**
   - Điều 8. Căn cứ lập và thời kỳ quy hoạch bảo vệ môi trường
   - Điều 9. Quy hoạch bảo vệ môi trường và nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T06:02:07.310966279+00:00
   - Điều 32. Trách nhiệm tổ chức thực hiện việc xác nhận kế hoạch bảo vệ môi trường
   - Điều 33. Trách nhiệm của chủ dự án, chủ cơ sở sản xuất, kinh doanh, dịch vụ sau khi kế hoạch bảo vệ môi trường được xác nhận
   - Điều 34. Trách nhiệm của cơ quan xác nhận kế hoạch bảo vệ môi trường
-- **Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN**
+- **Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYẤN THIẤN NHIẤN**
   - Điều 35. Bảo vệ môi trường trong điều tra, đánh giá, lập quy hoạch sử dụng tài nguyên thiên nhiên và đa dạng sinh học
   - Điều 36. Bảo vệ và phát triển bền vững tài nguyên rừng
   - Điều 37. Bảo vệ môi trường trong điều tra cơ bản, thăm dò, khai thác, sử dụng tài nguyên thiên nhiên
@@ -158,10 +158,10 @@ fetched_at: 2026-12-13T06:02:07.310966279+00:00
 - **Mục 5. QUẢN LÝ VÀ KIỂM SOÁT BỤI, KHÍ THẢI, TIẾNG ỒN, ĐỘ RUNG, ÁNH SÁNG, BỨC XẠ**
   - Điều 102. Quản lý và kiểm soát bụi, khí thải
   - Điều 103. Quản lý và kiểm soát tiếng ồn, độ rung, ánh sáng, bức xạ
-- **Chương X. XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG**
-- **Mục 1. XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG**
+- **Chương X**
+- **Mục 1**
   - Điều 104. Xử lý cơ sở gây ô nhiễm môi trường nghiêm trọng
-- **Mục 2. XỬ LÝ, PHỤC HỒI MÔI TRƯỜNG KHU VỰC BỊ Ô NHIỄM**
+- **Mục 2**
   - Điều 105. Quy định chung về khắc phục ô nhiễm môi trường và phân loại khu vực ô nhiễm
   - Điều 106. Khắc phục ô nhiễm và phục hồi môi trường
   - Điều 107. Trách nhiệm trong khắc phục ô nhiễm và phục hồi môi trường
@@ -189,13 +189,13 @@ fetched_at: 2026-12-13T06:02:07.310966279+00:00
   - Điều 125. Trách nhiệm quan trắc môi trường
   - Điều 126. Điều kiện hoạt động quan trắc môi trường
   - Điều 127. Quản lý số liệu quan trắc môi trường
-- **Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG, THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG**
+- **Chương XIII. THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,**
 - **Mục 1. THÔNG TIN MÔI TRƯỜNG**
   - Điều 128. Thông tin môi trường
   - Điều 129. Thu thập và quản lý thông tin môi trường
   - Điều 130. Công bố, cung cấp thông tin môi trường
   - Điều 131. Công khai thông tin môi trường
-- **Mục 2. CHỈ THỊ MÔI TRƯỜNG VÀ THỐNG KÊ MÔI TRƯỜNG**
+- **Mục 2**
   - Điều 132. Chỉ thị môi trường
   - Điều 133. Thống kê môi trường
 - **Mục 3. BÁO CÁO MÔI TRƯỜNG**
@@ -455,7 +455,7 @@ _19/VBHN-VPQH · Chương I_
 
 16. Lợi dụng chức vụ, quyền hạn, vượt quá quyền hạn hoặc thiếu trách nhiệm của người có thẩm quyền để làm trái quy định về quản lý môi trường.
 
-### Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
+### Chương II. QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
 
 #### Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG
 
@@ -803,7 +803,7 @@ _19/VBHN-VPQH · Chương II > Mục 4_
 
 3. Phối hợp với chủ đầu tư dự án, chủ cơ sở sản xuất, kinh doanh, dịch vụ và cơ quan, tổ chức, cá nhân có liên quan xử lý sự cố môi trường xảy ra trong quá trình thực hiện dự án, phương án sản xuất, kinh doanh, dịch vụ.
 
-### Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN
+### Chương III. BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYẤN THIẤN NHIẤN
 
 ##### Điều 35. Bảo vệ môi trường trong điều tra, đánh giá, lập quy hoạch sử dụng tài nguyên thiên nhiên và đa dạng sinh học
 
@@ -1817,9 +1817,13 @@ _19/VBHN-VPQH · Chương IX > Mục 5_
 
 4. Cấm sản xuất, nhập khẩu, vận chuyển, kinh doanh và sử dụng pháo nổ. Việc sản xuất, nhập khẩu, vận chuyển, kinh doanh và sử dụng pháo hoa theo quyết định của Thủ tướng Chính phủ.
 
-### Chương X. XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG
+### Chương X
 
-#### Mục 1. XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG
+XỬ Lí ễ NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MỄI TRƯỜNG
+
+#### Mục 1
+
+XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG
 
 ##### Điều 104. Xử lý cơ sở gây ô nhiễm môi trường nghiêm trọng
 
@@ -1851,7 +1855,9 @@ d) Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ và Ủy ban nhân d
 
 5. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. XỬ LÝ, PHỤC HỒI MÔI TRƯỜNG KHU VỰC BỊ Ô NHIỄM
+#### Mục 2
+
+XỬ Lí, PHỤC HỒI MỄI TRƯỜNG KHU VỰC BỊ ễ NHIỄM
 
 ##### Điều 105. Quy định chung về khắc phục ô nhiễm môi trường và phân loại khu vực ô nhiễm
 
@@ -2231,7 +2237,9 @@ _19/VBHN-VPQH · Chương XII_
 
 3. Khu công nghiệp, khu chế xuất, khu công nghệ cao, cụm công nghiệp, cơ sở sản xuất, kinh doanh, dịch vụ quản lý số liệu quan trắc môi trường và công bố kết quả quan trắc môi trường theo quy định của pháp luật.
 
-### Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG, THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
+### Chương XIII. THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,
+
+THỐNG Kấ MỄI TRƯỜNG VÀ BÁO CÁO MỄI TRƯỜNG
 
 #### Mục 1. THÔNG TIN MÔI TRƯỜNG
 
@@ -2287,7 +2295,9 @@ Các thông tin quy định tại khoản này mà thuộc danh mục bí mật 
 
 3. Cơ quan công khai thông tin môi trường chịu trách nhiệm trước pháp luật về tính chính xác của thông tin.
 
-#### Mục 2. CHỈ THỊ MÔI TRƯỜNG VÀ THỐNG KÊ MÔI TRƯỜNG
+#### Mục 2
+
+CHỈ THỊ MỄI TRƯỜNG VÀ THỐNG Kấ MỄI TRƯỜNG
 
 ##### Điều 132. Chỉ thị môi trường
 

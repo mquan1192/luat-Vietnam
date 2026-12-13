@@ -40,7 +40,7 @@ fetched_at: 2026-12-13T15:17:08.768630310+00:00
   - Điều 4. Chế độ đối với người được điều động, huy động trực tiếp chữa cháy và phục vụ chữa cháy bị chết
   - Điều 5. Xét hưởng chính sách thương binh hoặc như thương binh
   - Điều 6. Xét công nhận là liệt sỹ
-- **Chương III. CHẾ ĐỘ ĐỐI VỚI CÁN BỘ, ĐỘI VIÊN ĐỘI DÂN PHÒNG, ĐỘI PHÒNG CHÁY VÀ CHỮA CHÁY CƠ SỞ, CHUYÊN NGÀNH KHI THAM GIA HUẤN LUYỆN, BỒI DƯỠNG NGHIỆP VỤ PHÒNG CHÁY VÀ CHỮA CHÁY**
+- **Chương III. CHẾ ĐỘ ĐỐI VỚI CÁN BỘ, ĐỘI VIẤN ĐỘI DÂN PHỀNG, ĐỘI PHỀNG CHÁY VÀ CHỮA CHÁY CƠ SỞ, CHUYẤN NGÀNH KHI THAM GIA HUẤN LUYỆN, BỒI DƯỠNG NGHIỆP VỤ PHỀNG CHÁY VÀ CHỮA CHÁY**
   - Điều 7. Trợ cấp trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy và chữa cháy
   - Điều 8. Tiền lương, tiền bồi dưỡng trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy và chữa cháy
   - Điều 9. Chế độ đối với cán bộ, đội viên đội dân phòng, đội phòng cháy và chữa cháy cơ sở, chuyên ngành bị tai nạn trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy và chữa cháy
@@ -155,7 +155,7 @@ _52/2015/TTLT-BLĐTBXH-BCA-BTC · Chương II_
 
 Hồ sơ, thủ tục đề nghị xét công nhận là liệt sỹ được thực hiện theo quy định của pháp luật về ưu đãi người có công với cách mạng.
 
-### Chương III. CHẾ ĐỘ ĐỐI VỚI CÁN BỘ, ĐỘI VIÊN ĐỘI DÂN PHÒNG, ĐỘI PHÒNG CHÁY VÀ CHỮA CHÁY CƠ SỞ, CHUYÊN NGÀNH KHI THAM GIA HUẤN LUYỆN, BỒI DƯỠNG NGHIỆP VỤ PHÒNG CHÁY VÀ CHỮA CHÁY
+### Chương III. CHẾ ĐỘ ĐỐI VỚI CÁN BỘ, ĐỘI VIẤN ĐỘI DÂN PHỀNG, ĐỘI PHỀNG CHÁY VÀ CHỮA CHÁY CƠ SỞ, CHUYẤN NGÀNH KHI THAM GIA HUẤN LUYỆN, BỒI DƯỠNG NGHIỆP VỤ PHỀNG CHÁY VÀ CHỮA CHÁY
 
 ##### Điều 7. Trợ cấp trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy và chữa cháy
 

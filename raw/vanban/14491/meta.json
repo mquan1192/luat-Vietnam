@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14491",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14491&classid=1",
+  "fetched_at": "2026-12-13T19:07:54.248699770Z",
+  "page_sha256": "d9362df8da81fc217f7e2900131d43f053282df0cbe73c61b7d32fe7cdb942dc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2002/QĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khiếu nại, tố cáo và Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo"
+  },
+  "files": [
+    {
+      "name": "14920_qd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14920_qd53cp.rtf",
+      "path": "raw/vanban/14491/14920_qd53cp.rtf",
+      "sha256": "d800f32c2389191aad4ed3caf612bc7667c957295821f736d9a18c01ae4e7f08",
+      "bytes": 134060,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -36,7 +36,7 @@ fetched_at: 2026-12-13T05:36:01.597363492+00:00
   - Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
   - Điều 2. Các loại báo cáo về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo
   - Điều 3. Yêu cầu của báo cáo
-- **Chương II. NỘI DUNG, THỂ THỨC, THỜI ĐIỂM BÁO CÁO VỀ QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
+- **Chương II. NỘI DUNG, THỂ THỨC, THỜI ĐIỂM BÁO CÁO VỀ QUẢN Lí TỔNG HỢP TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO**
   - Điều 4. Nội dung báo cáo của bộ, ngành
   - Điều 5. Nội dung báo cáo của Ủy ban nhân dân cấp tỉnh
   - Điều 6. Nội dung báo cáo của Bộ Tài nguyên và Môi trường
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T05:36:01.597363492+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số: 10/2016/TT-BTNMT Hà Nội, ngày 16 tháng 5 năm 2016
 
@@ -100,7 +100,7 @@ _10/2016/TT-BTNMT · Chương I_
 
 4. Nội dung báo cáo phải phản ánh được thực trạng của công tác quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo, kết quả triển khai thực hiện, những khó khăn vướng mắc, nguyên nhân, đề xuất, kiến nghị các giải pháp khắc phục.
 
-### Chương II. NỘI DUNG, THỂ THỨC, THỜI ĐIỂM BÁO CÁO VỀ QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+### Chương II. NỘI DUNG, THỂ THỨC, THỜI ĐIỂM BÁO CÁO VỀ QUẢN Lí TỔNG HỢP TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 ##### Điều 4. Nội dung báo cáo của bộ, ngành
 
@@ -226,7 +226,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Nguyễn Linh Ngọc
 
-Phụ lục MẪU CÁC VĂN BẢN BÁO CÁO VỀ QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO (Ban hành kèm theo Thông tư số 10/2016/TT-BTNMT ngày 16 tháng 5 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Mẫu số Tên mẫu Mẫu số 01 Báo cáo tình hình quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ, ngành, Ủy ban nhân dân cấp tỉnh) Mẫu số 02 Báo cáo về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ Tài nguyên và Môi trường trình Chính phủ) Mẫu số 03 Tình hình quản lý, thực hiện các dự án, đề án, nhiệm vụ điều tra cơ bản, nghiên cứu khoa học về tài nguyên, môi trường biển và hải đảo Mẫu số 04 Tình hình quản lý hoạt động khai thác, sử dụng tài nguyên biển và hải đảo Mẫu số 05 Tình hình thực hiện chương trình quản lý tổng hợp tài nguyên vùng bờ Mẫu số 06 Tình hình lập và quản lý hồ sơ tài nguyên hải đảo Mẫu số 01 (CƠ QUAN BÁO CÁO)
+Phụ lục MẪU CÁC VĂN BẢN BÁO CÁO VỀ QUẢN Lí TỔNG HỢP TÀI NGUYẤN VÀ BẢO VỆ MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO (Ban hành kốm theo Thụng tư số 10/2016/TT-BTNMT ngày 16 thỏng 5 năm 2016 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Mẫu số Tờn mẫu Mẫu số 01 Bỏo cỏo tỡnh hỡnh quản lý tổng hợp tài nguyờn và bảo vệ mụi trường biển và hải đảo (Áp dụng đối với bỏo cỏo của Bộ, ngành, Ủy ban nhõn dõn cấp tỉnh) Mẫu số 02 Bỏo cỏo về quản lý tổng hợp tài nguyờn và bảo vệ mụi trường biển và hải đảo (Áp dụng đối với bỏo cỏo của Bộ Tài nguyờn và Mụi trường trỡnh Chớnh phủ) Mẫu số 03 Tỡnh hỡnh quản lý, thực hiện cỏc dự ỏn, đề ỏn, nhiệm vụ điều tra cơ bản, nghiờn cứu khoa học về tài nguyờn, mụi trường biển và hải đảo Mẫu số 04 Tỡnh hỡnh quản lý hoạt động khai thỏc, sử dụng tài nguyờn biển và hải đảo Mẫu số 05 Tỡnh hỡnh thực hiện chương trỡnh quản lý tổng hợp tài nguyờn vựng bờ Mẫu số 06 Tỡnh hỡnh lập và quản lý hồ sơ tài nguyờn hải đảo Mẫu số 01 (CƠ QUAN BÁO CÁO)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -308,7 +308,7 @@ Nơi nhận:
 
 THỦ TRƯỞNG CƠ QUAN BÁO CÁO
 
-(Ký tên, đóng dấu) Mẫu số 02 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:... /...
+(Ký tờn, đóng dấu) Mẫu số 02 BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Số:... /...
 
 Hà Nội, ngày.... tháng... năm....
 
@@ -376,7 +376,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Địa danh, ngày… tháng… năm…
 
-TÌNH HÌNH QUẢN LÝ, THỰC HIỆN CÁC DỰ ÁN, ĐỀ ÁN, NHIỆM VỤ ĐIỀU TRA CƠ BẢN, NGHIÊN CỨU KHOA HỌC VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO I TT
+TÈNH HÈNH QUẢN Lí, THỰC HIỆN CÁC DỰ ÁN, ĐỀ ÁN, NHIỆM VỤ ĐIỀU TRA CƠ BẢN, NGHIẤN CỨU KHOA HỌC VỀ TÀI NGUYẤN, MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO I TT
 
 ĐIỀU TRA CƠ BẢN TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
@@ -384,7 +384,7 @@ TÌNH HÌNH QUẢN LÝ, THỰC HIỆN CÁC DỰ ÁN, ĐỀ ÁN, NHIỆM VỤ ĐI
 
 ….
 
-NGHIÊN CỨU KHOA HỌC VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO
+NGHIẤN CỨU KHOA HỌC VỀ TÀI NGUYẤN, MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO
 
 Nội dung Kinh phí thực Kết quả thực Địa bàn Đối tượng TT nghiên hiện trong năm nghiên hiện trong nghiên cứu[1] [2] cứu báo cáo cứu năm báo cáo … II [1] Đối tượng điều tra, nghiên cứu khoa học gồm các lĩnh vực: đất đai trên vùng đất ven biển và hải đảo; nước mặt và nước ngầm trên vùng đất ven biển và hải đảo; địa chất khoáng sản biển; đo đạc bản đồ biển; đa dạng sinh học biển; môi trường biển; khí tượng thủy văn biển; công trình biển và ven biển; hàng hải; du lịch biển và hải đảo… [2] Địa bàn điều tra, nghiên cứu khoa học: nêu rõ tọa độ, địa danh khu vực, diện tích khu vực điều tra, nghiên cứu khoa học.
 
@@ -394,7 +394,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Địa danh, ngày… tháng… năm…
 
-TÌNH HÌNH QUẢN LÝ HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN BIỂN VÀ HẢI ĐẢO
+TÈNH HÈNH QUẢN Lí HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG TÀI NGUYẤN BIỂN VÀ HẢI ĐẢO
 
 Loại tài nguyên khai TT thác, sử dụng [1] Địa bàn triển khai [2] Tổng giá trị đạt Sản lượng Chỉ tiêu hoàn được từ khai thác, khai thác, thành so với sử dụng sử dụng kế hoạch (%) (triệu đồng) [3]
 
@@ -424,7 +424,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Địa danh, ngày… tháng… năm…
 
-TÌNH HÌNH THỰC HIỆN CHƯƠNG TRÌNH QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÙNG BỜ
+TÈNH HÈNH THỰC HIỆN CHƯƠNG TRÈNH QUẢN Lí TỔNG HỢP TÀI NGUYẤN VÙNG BỜ
 
 I. Thông tin chung về chương trình quản lý tổng hợp tài nguyên vùng bờ trong phạm vi quản lý của tỉnh, thành phố trực thuộc Trung ương có biển (QLTHVB) 1.1. Tên:
 
@@ -500,7 +500,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Địa danh, ngày… tháng… năm…
 
-TÌNH HÌNH LẬP VÀ QUẢN LÝ HỒ SƠ TÀI NGUYÊN HẢI ĐẢO
+TÈNH HÈNH LẬP VÀ QUẢN Lí HỒ SƠ TÀI NGUYẤN HẢI ĐẢO
 
 Năm................
 

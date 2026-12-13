@@ -35,7 +35,7 @@
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "| CHÍNH PHỦ ________ Số: 292/2026/NĐ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ___________________________________ Hà Nội, ngày 22 tháng 7 năm 2026 |",
+        "| CHÍNH PHỦ ưưưưưưưưưưưưưưưưưưư________ Số: 292/2026/NĐ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ___________________________________ Hà Nội, ngày 22 tháng 7 năm 2026 |",
         "NGHỊ ĐỊNH",
         "Quy định chi tiết một số điều và biện pháp để tổ chức,",
         "hướng dẫn thi hành Luật Quản lý ngoại thương",
@@ -528,7 +528,9 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "GIA CÔNG HÀNG HÓA CÓ YẾU TỐ NƯỚC NGOÀI"
+      "noi_dung": [
+        "GIA CỄNG HÀNG HỂA Cể YẾU TỐ NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "muc",
@@ -1795,7 +1797,7 @@
         "10. Thời hạn hiệu lực của hợp đồng.",
         "[Thương nhân] xin chịu trách nhiệm trước pháp luật về nội dung các giấy tờ, tài liệu trong hồ sơ gửi kèm theo Đơn này và cam kết thực hiện theo đúng các quy định của pháp luật về quản lý ngoại thương và pháp luật có liên quan./.",
         "|  | Người đại diện theo pháp luật của thương nhân (Ký tên, ghi rõ họ tên, chức danh và đóng dấu) |",
-        "Mẫu số 09A: MẪU GIẤY PHÉP GIA CÔNG HÀNG HÓA",
+        "Mẫu số 09A: MẪU GIẤY PHẪP GIA CỄNG HÀNG HỂA",
         "| CƠ QUAN CẤP PHÉP _________ Số:… | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ ...., ngày .... tháng .... năm ..... |",
         "Kính gửi: [Thương nhân]",
         "(Địa chỉ: …)",
@@ -1888,7 +1890,7 @@
         "| TÊN THƯƠNG NHÂN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ______________________________________ |",
         "| Số: …… | ..., ngày … tháng … năm … |",
         "BÁO CÁO",
-        "TÌNH HÌNH THỰC HIỆN XUẤT KHẨU/NHẬP KHẨU HÀNG HÓA THUỘC DIỆN CẤM XUẤT KHẨU/CẤM NHẬP KHẨU/TẠM NGỪNG XUẤT KHẨU/TẠM NGỪNG NHẬP KHẨU",
+        "TÈNH HÈNH THỰC HIỆN XUẤT KHẨU/NHẬP KHẨU HÀNG HỂA THUỘC DIỆN CẤM XUẤT KHẨU/CẤM NHẬP KHẨU/TẠM NGỪNG XUẤT KHẨU/TẠM NGỪNG NHẬP KHẨU",
         "Kính gửi: [Cơ quan cấp phép]",
         "[Thương nhân] xin báo cáo tình hình thực hiện Giấy phép xuất khẩu/nhập khẩu hàng hóa thuộc diện cấm xuất khẩu/cấm nhập khẩu/tạm ngừng xuất khẩu/tạm ngừng nhập khẩu số.. ngày … do [Cơ quan cấp phép] cấp, có hiệu lực đến ngày … như sau:",
         "| Danh mục được cấp phép | Báo cáo tình hình nhập khẩu/xuất khẩu, sử dụng và xử lý hàng hóa đã sử dụng xong |",
@@ -1901,7 +1903,7 @@
         "| TÊN THƯƠNG NHÂN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ________________________________________ |",
         "| Số: …… | ..., ngày … tháng … năm … |",
         "BÁO CÁO",
-        "TÌNH HÌNH THỰC HIỆN GIẤY PHÉP KINH DOANH TẠM NHẬP, TÁI XUẤT, CHUYỂN KHẨU",
+        "TÈNH HÈNH THỰC HIỆN GIẤY PHẪP KINH DOANH TẠM NHẬP, TÁI XUẤT, CHUYỂN KHẨU",
         "Kính gửi: [Cơ quan cấp phép]",
         "[Thương nhân] xin báo cáo tình hình thực hiện Giấy phép kinh doanh tạm nhập, tái xuất/ Giấy phép kinh doanh chuyển khẩu như sau:",
         "| Tên hàng | Mã số HS | Giấy phép đã được cấp (Số … ) | Hàng đã tạm nhập/ đã đưa vào cảng Việt Nam | Hàng đã tái xuất/ đã đưa ra khỏi Việt Nam | Hàng hóa hiện đang tồn tại cảng, cửa khẩu (nếu có) |",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15252",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15252&classid=1",
+  "fetched_at": "2026-12-13T19:02:54.705929571Z",
+  "page_sha256": "b08ade897b6973d4123d72ee6fc1aa023de7e51f039db4e529d303b0e6df2c65",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về chính sách khuyến khích phát triển các cơ sở cung ứng dịch vụ ngoài công lập"
+  },
+  "files": [
+    {
+      "name": "15765_nd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15765_nd53cp.rtf",
+      "path": "raw/vanban/15252/15765_nd53cp.rtf",
+      "sha256": "ba8aabff71cd3d08ad0337fe8e3c8e1a133a3c69818026893ce03e9b7b614148",
+      "bytes": 121856,
+      "content_type": "text/rtf"
+    }
+  ]
+}

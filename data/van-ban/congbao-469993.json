@@ -352,7 +352,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC THI TUYỂN, XÉT TUYỂN VIÊN CHỨC",
+      "tieu_de": "TRÈNH TỰ, THỦ TỤC THI TUYỂN, XẪT TUYỂN VIẤN CHỨC",
       "vi_tri": "Chương II"
     },
     {
@@ -591,8 +591,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BỔ NHIỆM, BỔ NHIỆM LẠI, KÉO DÀI THỜI GIAN CÔNG TÁC ĐẾN TUỔI NGHỈ HƯU ĐỐI VỚI VIÊN CHỨC QUẢN LÝ",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "BỔ NHIỆM, BỔ NHIỆM LẠI, KẪO DÀI THỜI GIAN CỄNG TÁC ĐẾN TUỔI NGHỈ HƯU ĐỐI VỚI VIẤN CHỨC QUẢN Lí"
+      ]
     },
     {
       "kind": "dieu",
@@ -863,8 +865,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHO THÔI GIỮ CHỨC VỤ, TỪ CHỨC, MIỄN NHIỆM ĐỐI VỚI VIÊN CHỨC QUẢN LÝ VÀ TẠM ĐÌNH CHỈ CÔNG TÁC ĐỐI VỚI VIÊN CHỨC",
-      "vi_tri": "Chương III"
+      "tieu_de": "CHO THÔI GIỮ CHỨC VỤ, TỪ CHỨC, MIỄN NHIỆM ĐỐI VỚI",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "VIẤN CHỨC QUẢN Lí VÀ TẠM ĐÌNH CHỈ CỄNG TÁC",
+        "ĐỐI VỚI VIÊN CHỨC"
+      ]
     },
     {
       "kind": "dieu",
@@ -1361,7 +1367,7 @@
         "| Trình độ chuyên môn: …………………………………………………………. |",
         "II. VĂN BẰNG, CHỨNG CHỈ THEO YÊU CẦU CỦA VỊ TRÍ VIỆC LÀM TUYỂN DỤNG",
         "| Tên cơ sở đào tạo | Thời điểm cấp văn bằng, chứng chỉ | Trình độ | Số hiệu văn bằng, chứng chỉ | Chuyên ngành đào tạo (ghi theo bảng điểm) | Ngành đào tạo | Hình thức đào tạo | Xếp loại |",
-        "III. THÔNG TIN VỀ QUÁ TRÌNH CÔNG TÁC (nếu có)",
+        "III. THỄNG TIN VỀ QUÁ TRÈNH CỄNG TÁC (nếu cú)",
         "| Từ ngày, tháng, năm đến ngày, tháng, năm | Cơ quan, tổ chức, đơn vị công tác |",
         "IV. THÔNG TIN ĐĂNG KÝ DỰ TUYỂN",
         "| 1. Thuộc đối tượng ưu tiên: Có ☐ Không ☐ Đối tượng ưu tiên: …………………………………………………………….. Điểm ưu tiên: điểm |",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9399",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9399&classid=1",
+  "fetched_at": "2026-12-13T19:30:00.904583405Z",
+  "page_sha256": "1672afd97eb7aff5d99d9bedc882f1d8303096a27c670694ca37635982657386",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "34/2001/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành Quy chế đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí"
+  },
+  "files": [
+    {
+      "name": "9551_nd34cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9551_nd34cp.rtf",
+      "path": "raw/vanban/9399/9551_nd34cp.rtf",
+      "sha256": "2824c8248bc7e5cad6f24073cc29ef4eeb7818fa565ee51dc202bb2ef395ea3f",
+      "bytes": 42678,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13193",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13193&classid=1",
+  "fetched_at": "2026-12-13T19:12:04.622672635Z",
+  "page_sha256": "853556bfe475e2db0d33cc60aa0ef30c34b41a38e1e0acc870c05813ddf47227",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "157/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về bưu chính"
+  },
+  "files": [
+    {
+      "name": "13573_nd157cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13573_nd157cp.rtf",
+      "path": "raw/vanban/13193/13573_nd157cp.rtf",
+      "sha256": "d86aed4d34a7f3b6c5e489d74a0e7c13e42b1f8bee536cd380c6b230942f9cc5",
+      "bytes": 249956,
+      "content_type": "text/rtf"
+    }
+  ]
+}

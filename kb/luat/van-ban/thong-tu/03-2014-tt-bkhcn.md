@@ -38,19 +38,19 @@ fetched_at: 2026-12-13T15:22:37.716269294+00:00
   - Điều 3. Ngôn ngữ sử dụng và cách thức nộp hồ sơ
   - Điều 4. Quy định về xem xét hồ sơ
   - Điều 5. Đăng ký hoạt động tại Việt Nam của tổ chức khoa học và công nghệ, văn phòng đại diện, chi nhánh của tổ chức khoa học và công nghệ
-- **Chương II. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP, NGOÀI CÔNG LẬP VÀ CÓ VỐN NƯỚC NGOÀI**
+- **Chương II. TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ CỄNG LẬP, NGOÀI CỄNG LẬP VÀ Cể VỐN NƯỚC NGOÀI**
   - Điều 6. Điều kiện thành lập và hồ sơ đăng ký hoạt động khoa học và công nghệ lần đầu
   - Điều 7. Hồ sơ đề nghị thay đổi, bổ sung, cấp lại Giấy chứng nhận
-- **Chương III. VĂN PHÒNG ĐẠI DIỆN, CHI NHÁNH TẠI VIỆT NAM CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP, NGOÀI CÔNG LẬP VÀ CÓ VỐN NƯỚC NGOÀI**
+- **Chương III. VĂN PHỀNG ĐẠI DIỆN, CHI NHÁNH TẠI VIỆT NAM CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ CỄNG LẬP, NGOÀI CỄNG LẬP VÀ Cể VỐN NƯỚC NGOÀI**
   - Điều 8. Điều kiện thành lập và hồ sơ đăng ký hoạt động của văn phòng đại diện, chi nhánh
   - Điều 9. Đình chỉ, hủy bỏ hiệu lực Giấy chứng nhận hoạt động
 - **Chương IV. VĂN PHÒNG ĐẠI DIỆN, CHI NHÁNH TẠI VIỆT NAM CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ NƯỚC NGOÀI**
   - Điều 10. Hồ sơ đề nghị cấp Giấy phép thành lập văn phòng đại diện, chi nhánh tại Việt Nam của tổ chức khoa học và công nghệ nước ngoài
   - Điều 11. Đình chỉ, hủy bỏ hiệu lực Giấy phép
-- **Chương V. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ TRỰC THUỘC, VĂN PHÒNG ĐẠI DIỆN, CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ VIỆT NAM Ở NƯỚC NGOÀI**
+- **Chương V. TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ TRỰC THUỘC, VĂN PHỀNG ĐẠI DIỆN, CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ VIỆT NAM Ở NƯỚC NGOÀI**
   - Điều 12. Thành lập tổ chức khoa học và công nghệ trực thuộc ở nước ngoài
   - Điều 13. Tổ chức khoa học và công nghệ Việt Nam thành lập văn phòng đại diện, chi nhánh ở nước ngoài
-- **Chương VI. BÁO CÁO TÌNH HÌNH HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ**
+- **Chương VI. BÁO CÁO TÈNH HÈNH HOẠT ĐỘNG KHOA HỌC VÀ CỄNG NGHỆ**
   - Điều 14. Mẫu báo cáo tình hình hoạt động
   - Điều 15. Chế độ báo cáo, trách nhiệm lập và nộp báo cáo tình hình hoạt động
 - **Chương VII. TRÁCH NHIỆM CỦA CƠ QUAN CẤP GIẤY CHỨNG NHẬN, GIẤY PHÉP, CƠ QUAN CHỦ QUẢN VÀ CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ**
@@ -160,7 +160,7 @@ c) Giấy chứng nhận do Sở Khoa học và Công nghệ cấp cho tổ ch�
 
 d) Giấy chứng nhận hoạt động văn phòng đại diện, chi nhánh (sau đây viết tắt là Giấy chứng nhận hoạt động) do Sở Khoa học và Công nghệ cấp cho văn phòng đại diện, chi nhánh của tổ chức khoa học và công nghệ công lập, ngoài công lập và có vốn nước ngoài theo Mẫu 4 tại Phụ lục ban hành kèm theo Thông tư này.
 
-### Chương II. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP, NGOÀI CÔNG LẬP VÀ CÓ VỐN NƯỚC NGOÀI
+### Chương II. TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ CỄNG LẬP, NGOÀI CỄNG LẬP VÀ Cể VỐN NƯỚC NGOÀI
 
 ##### Điều 6. Điều kiện thành lập và hồ sơ đăng ký hoạt động khoa học và công nghệ lần đầu
 
@@ -394,7 +394,7 @@ b) Trường hợp Giấy chứng nhận bị rách, nát, tổ chức khoa họ
 
 - Giấy chứng nhận đã được cấp.
 
-### Chương III. VĂN PHÒNG ĐẠI DIỆN, CHI NHÁNH TẠI VIỆT NAM CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP, NGOÀI CÔNG LẬP VÀ CÓ VỐN NƯỚC NGOÀI
+### Chương III. VĂN PHỀNG ĐẠI DIỆN, CHI NHÁNH TẠI VIỆT NAM CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ CỄNG LẬP, NGOÀI CỄNG LẬP VÀ Cể VỐN NƯỚC NGOÀI
 
 ##### Điều 8. Điều kiện thành lập và hồ sơ đăng ký hoạt động của văn phòng đại diện, chi nhánh
 
@@ -572,7 +572,7 @@ d) Theo quyết định chấm dứt hoạt động văn phòng đại diện, c
 
 3. Bộ Khoa học và Công nghệ ra quyết định đình chỉ, hủy bỏ hiệu lực Giấy phép đã cấp cho văn phòng đại diện, chi nhánh trong các trường hợp quy định tại Khoản 1 và Khoản 2 Điều này và thông báo cho các cơ quan, tổ chức liên quan.
 
-### Chương V. TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ TRỰC THUỘC, VĂN PHÒNG ĐẠI DIỆN, CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ VIỆT NAM Ở NƯỚC NGOÀI
+### Chương V. TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ TRỰC THUỘC, VĂN PHỀNG ĐẠI DIỆN, CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ VIỆT NAM Ở NƯỚC NGOÀI
 
 ##### Điều 12. Thành lập tổ chức khoa học và công nghệ trực thuộc ở nước ngoài
 
@@ -590,7 +590,7 @@ _03/2014/TT-BKHCN · Chương V_
 
 Đơn đề nghị thành lập theo Mẫu 17 tại Phụ lục ban hành kèm theo Thông tư này.
 
-### Chương VI. BÁO CÁO TÌNH HÌNH HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
+### Chương VI. BÁO CÁO TÈNH HÈNH HOẠT ĐỘNG KHOA HỌC VÀ CỄNG NGHỆ
 
 ##### Điều 14. Mẫu báo cáo tình hình hoạt động
 
@@ -1022,7 +1022,7 @@ Lĩnh vực hoạt động của văn phòng đại diện/chi nhánh:
 
 SỐ ĐĂNG KÝ:
 
-TÊN CƠ QUAN CHỦ QUẢN (nếu có) TÊN TỔ CHỨC KH&CN Mẫu 5 03/2014/TT-BKHCN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ...., ngày tháng năm
+TẤN CƠ QUAN CHỦ QUẢN (nếu cú) TẤN TỔ CHỨC KH&CN Mẫu 5 03/2014/TT-BKHCN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ...., ngày thỏng năm
 
 ĐƠN ĐĂNG KÝ HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ
 
@@ -1100,7 +1100,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
 
-ĐỀ NGHỊ CHO PHÉP THÀNH LẬP TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÓ VỐN NƯỚC NGOÀI
+ĐỀ NGHỊ CHO PHẪP THÀNH LẬP TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ Cể VỐN NƯỚC NGOÀI
 
 Kính gửi: Bộ Khoa học và Công nghệ .............(ghi tên đại diện cơ quan, tổ chức, cá nhân thành lập) đề nghị Bộ Khoa học và Công nghệ cho phép thành lập tổ chức khoa học và công nghệ có vốn nước ngoài với các nội dung sau:
 
@@ -1500,7 +1500,7 @@ NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
 Đối với tổ chức khoa học và công nghệ ngoài công lập và có vốn nước ngoài: kê khai số vốn bằng tiền bảo đảm đủ kinh phí hoạt động thường xuyên (bao gồm tiền lương, tiền công và tiền chi hoạt động bộ máy...) của tổ chức ít nhất trong 01 năm.
 
-Mẫu 13 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) TÊN TỔ CHỨC KH&CN/ VĂN PHÒNG ĐẠI DIỆN/CHI NHÁNH
+Mẫu 13 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) TẤN TỔ CHỨC KH&CN/ VĂN PHỀNG ĐẠI DIỆN/CHI NHÁNH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1552,7 +1552,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
 
-ĐƠN ĐĂNG KÝ HOẠT ĐỘNG VĂN PHÒNG ĐẠI DIỆN/CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ
+ĐƠN ĐĂNG Kí HOẠT ĐỘNG VĂN PHỀNG ĐẠI DIỆN/CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ
 
 Kính gửi: Sở Khoa học và Công nghệ tỉnh/tp …
 
@@ -1642,9 +1642,9 @@ Cam kết
 
 NGƯỜI ĐẠI DIỆN TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 15 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 15 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
-ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP THÀNH LẬP VĂN PHÒNG ĐẠI DIỆN/CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ NƯỚC NGOÀI TẠI VIỆT NAM
+ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP THÀNH LẬP VĂN PHỀNG ĐẠI DIỆN/CHI NHÁNH CỦA TỔ CHỨC KHOA HỌC VÀ CỄNG NGHỆ NƯỚC NGOÀI TẠI VIỆT NAM
 
 Kính gửi: Bộ Khoa học và Công nghệ
 
@@ -1744,7 +1744,7 @@ Cam kết
 
 ĐẠI DIỆN CÓ THẨM QUYỀN CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ NƯỚC NGOÀI
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 16 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 16 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 ĐƠN ĐỀ NGHỊ THÀNH LẬP TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ TRỰC THUỘC Ở NƯỚC NGOÀI
 
@@ -1778,7 +1778,7 @@ Cam kết
 
 NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 17 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 17 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 ĐƠN ĐỀ NGHỊ THÀNH LẬP VĂN PHÒNG ĐẠI DIỆN/CHI NHÁNH Ở NƯỚC NGOÀI CỦA TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ
 
@@ -1812,7 +1812,7 @@ Cam kết
 
 NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 18 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 18 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 BÁO CÁO
 
@@ -1896,7 +1896,7 @@ Các hoạt động khác của đơn vị trong năm:
 
 NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 19 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 19 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 BÁO CÁO
 
@@ -1972,7 +1972,7 @@ Các hoạt động khác của đơn vị trong năm:
 
 NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 20 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 20 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 BÁO CÁO
 
@@ -2054,7 +2054,7 @@ Các hoạt động khác của đơn vị trong năm:
 
 NGƯỜI ĐẠI DIỆN CỦA TỔ CHỨC
 
-(Ký, ghi rõ họ, tên và đóng dấu) Đối tác ký HĐ Mẫu 21 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Đối tỏc ký HĐ Mẫu 21 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 BÁO CÁO
 
@@ -2104,7 +2104,7 @@ b) Tình hình thay đổi nhân sự trong năm (báo cáo chi tiết về):
 
 NGƯỜI ĐỨNG ĐẦU VĂN PHÒNG ĐẠI DIỆN/CHI NHÁNH
 
-(Ký, ghi rõ họ, tên và đóng dấu) Mẫu 22 03/2014/TT-BKHCN TÊN CƠ QUAN CHỦ QUẢN (nếu có) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phúc ......, ngày tháng năm
+(Ký, ghi rừ họ, tờn và đóng dấu) Mẫu 22 03/2014/TT-BKHCN TẤN CƠ QUAN CHỦ QUẢN (nếu cú) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN TỔ CHỨC KH&CN Độc lập - Tự do - Hạnh phỳc ......, ngày thỏng năm
 
 BÁO CÁO
 

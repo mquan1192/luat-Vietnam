@@ -451,7 +451,7 @@ III
 
 IV
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 Thị trấn Thịnh Long, huyện Hải Hậu Xã Thụy Tân, huyện Thái Thụy 120 lượt/800 CV 120 lượt/400 CV 100 lượt/1.000 CV 120 lượt/600 CV Vịnh Tùng Vụng, thị trấn Cát Bà, huyện Cát Hải Huyện Bạch Long Vĩ 250 lượt/2.000 CV 120 lượt/800 CV 130 lượt/1.000 CV Xã Lập Lễ, huyện Thủy Nguyên Thị trấn Cô Tô, huyện Cô Tô Thị trấn Cái Rồng, huyện Vân Đồn
 
@@ -521,7 +521,7 @@ X
 
 XI
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 V
 
@@ -595,7 +595,7 @@ XVI
 
 XVII
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 XII
 
@@ -633,7 +633,7 @@ LƯỢNG THỦY SẢN QUA CẢNG
 
 GHI CHÚ
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 Cảng cá gò Ông Sầm Cảng cá Cát Lở
 
@@ -705,7 +705,7 @@ Cảng cá sông Đốc
 
 CÀ MAU
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 50 lượt/1.000 CV 40 lượt/600 CV Phường Ngọc Hải, quận Đồ Sơn Huyện Bạch Long Vĩ Phường Máy Chai, quận Ngô Quyền
 
@@ -797,7 +797,7 @@ VIII
 
 TỈNH NAM ĐỊNH
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 IV
 
@@ -857,7 +857,7 @@ XI
 
 XII
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 STT
 
@@ -913,7 +913,7 @@ Xã Tam Quan Bắc, huyện Hoài Nhơn Xã Nhơn Châu, thành phố Quy Nhơn 
 
 Cảng cá Cẩm Thanh
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 STT
 
@@ -967,7 +967,7 @@ Thị trấn Trường Sa, huyện Trường Sa Xã Sinh Tồn, huyện Trườn
 
 TỈNH PHÚ YÊN
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 XV
 
@@ -1023,7 +1023,7 @@ Cảng cá Đông Hải
 
 TỈNH NINH THUẬN
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 XVII
 
@@ -1085,7 +1085,7 @@ Cảng cá Ba Tri Phường 5 - 6, thành phố Vũng Tàu Cảng INCOMAP Phư�
 
 ĐỊA ĐIỂM XÂY DỰNG
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 STT
 
@@ -1131,7 +1131,7 @@ GHI CHÚ
 
 Cảng cá Thạnh Phú
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 Cảng cá Động Cao
 
@@ -1193,7 +1193,7 @@ GHI CHÚ
 
 Cảng cá Ba Hòn Cảng cá Xẻo Nhào Cảng cá Lình Huỳnh Cảng cá Hòn Ngang Cảng cá Gành Dầu Cảng cá Bãi Chướng
 
-TỈNH, THÀNH PHỐ/ TÊN CÔNG TRÌNH
+TỈNH, THÀNH PHỐ/ TẤN CỄNG TRÈNH
 
 STT
 

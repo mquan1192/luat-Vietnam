@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T14:59:35.707486071+00:00
 - **Chương II. DANH MỤC CẤM NHẬP KHẨU**
   - Điều 3. Nguyên tắc xây dựng và quy định áp dụng Danh mục cấm nhập khẩu
   - Điều 4. Trường hợp nhập khẩu sản phẩm thuộc Danh mục cấm nhập khẩu để nghiên cứu khoa học
-- **Chương III. HOẠT ĐỘNG GIA CÔNG TÁI CHẾ, SỬA CHỮA CÁC SẢN PHẨM CÔNG NGHỆ THÔNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI**
+- **Chương III. HOẠT ĐỘNG GIA CỄNG TÁI CHẾ, SỬA CHỮA CÁC SẢN PHẨM CỄNG NGHỆ THỄNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI**
   - Điều 5. Điều kiện thực hiện hoạt động gia công tái chế, sửa chữa các sản phẩm công nghệ thông tin đã qua sử dụng thuộc Danh mục cấm nhập khẩu cho thương nhân nước ngoài
   - Điều 6. Hồ sơ, thủ tục đề nghị thực hiện hoạt động gia công
   - Điều 7. Quy định về thủ tục hải quan và chế độ báo cáo
@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T14:59:35.707486071+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -142,7 +142,7 @@ Hồ sơ gồm:
 
 b) Trong thời hạn 07 (bảy) ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, đúng quy định, Bộ Thông tin và Truyền thông có văn bản trả lời cho phép nhập khẩu. Trường hợp không đồng ý, Bộ Thông tin và Truyền thông có văn bản trả lời và nêu rõ lý do.
 
-### Chương III. HOẠT ĐỘNG GIA CÔNG TÁI CHẾ, SỬA CHỮA CÁC SẢN PHẨM CÔNG NGHỆ THÔNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI
+### Chương III. HOẠT ĐỘNG GIA CỄNG TÁI CHẾ, SỬA CHỮA CÁC SẢN PHẨM CỄNG NGHỆ THỄNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI
 
 ##### Điều 5. Điều kiện thực hiện hoạt động gia công tái chế, sửa chữa các sản phẩm công nghệ thông tin đã qua sử dụng thuộc Danh mục cấm nhập khẩu cho thương nhân nước ngoài
 
@@ -752,7 +752,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Số:..............
 
-ĐƠN ĐỀ NGHỊ NHẬP KHẨU CÁC SẢN PHẨM CÔNG NGHỆ THÔNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU ĐỂ NGHIÊN CỨU KHOA HỌC
+ĐƠN ĐỀ NGHỊ NHẬP KHẨU CÁC SẢN PHẨM CỄNG NGHỆ THỄNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU ĐỂ NGHIẤN CỨU KHOA HỌC
 
 Kính gửi: Bộ Thông tin và Truyền thông I. Khai báo thông tin đối với cá nhân:
 
@@ -790,7 +790,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Số:..............
 
-ĐƠN ĐỀ NGHỊ THỰC HIỆN HOẠT ĐỘNG GIA CÔNG TÁI CHẾ, SỬA CHỮA SẢN PHẨM CÔNG NGHỆ THÔNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI
+ĐƠN ĐỀ NGHỊ THỰC HIỆN HOẠT ĐỘNG GIA CỄNG TÁI CHẾ, SỬA CHỮA SẢN PHẨM CỄNG NGHỆ THỄNG TIN ĐÃ QUA SỬ DỤNG THUỘC DANH MỤC CẤM NHẬP KHẨU CHO THƯƠNG NHÂN NƯỚC NGOÀI
 
 Kính gửi: Bộ Thông tin và Truyền thông
 
@@ -838,7 +838,7 @@ BÁO CÁO NHẬP KHẨU THEO TỜ KHAI HẢI QUAN
 
 Trị giá Trị giá
 
-PHỤ LỤC SỐ 03 MẪU BÁO CÁO SỐ LƯỢNG NHẬP KHẨU, XUẤT KHẨU SẢN PHẨM CÔNG NGHỆ THÔNG TIN ĐÃ QUA SỬ DỤNG NHẬP KHẨU ĐỂ THỰC HIỆN HOẠT ĐỘNG GIA CÔNG TÁI CHẾ, SỬA CHỮA CHO THƯƠNG NHÂN NƯỚC NGOÀI
+PHỤ LỤC SỐ 03 MẪU BÁO CÁO SỐ LƯỢNG NHẬP KHẨU, XUẤT KHẨU SẢN PHẨM CỄNG NGHỆ THỄNG TIN ĐÃ QUA SỬ DỤNG NHẬP KHẨU ĐỂ THỰC HIỆN HOẠT ĐỘNG GIA CỄNG TÁI CHẾ, SỬA CHỮA CHO THƯƠNG NHÂN NƯỚC NGOÀI
 
 (Ban hành kèm theo Thông tư số 31/2015/TT-BTTTT ngày 29/10/2015 của Bộ trưởng Bộ Thông tin và Truyền thông) Tên doanh nghiệp:
 

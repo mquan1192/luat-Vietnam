@@ -762,7 +762,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc .........., ngày...... tháng...... năm 201.....
 
-PHIẾU NHẬN XÉT KẾT QUẢ THỰC HIỆN NHIỆM VỤ NGHIÊN CỨU ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ CẤP QUỐC GIA
+PHIẾU NHẬN XẪT KẾT QUẢ THỰC HIỆN NHIỆM VỤ NGHIẤN CỨU ỨNG DỤNG VÀ PHÁT TRIỂN CỄNG NGHỆ CẤP QUỐC GIA
 
 Ủy viên phản biện:
 
@@ -1108,7 +1108,7 @@ a) Đề nghị Hội đồng khoa học kiến nghị Bộ Khoa học và Công
 
 b) Đề nghị Hội đồng khoa học đề xuất (địa chỉ) cơ quan tiếp nhận và sử dụng kết quả nghiên cứu của nhiệm vụ:
 
-(Nêu cụ thể nội dung kết quả nghiên cứu, tên sản phẩm sẽ chuyển giao đến những cơ quan, địa chỉ áp dụng cụ thể) CHUYÊN GIA NHẬN XÉT (Họ, tên và chữ ký) Mẫu 5 11/2014/TT-BKHCN BỘ CHỦ TRÌ NHIỆM VỤ TỔ CHUYÊN GIA
+(Nờu cụ thể nội dung kết quả nghiờn cứu, tờn sản phẩm sẽ chuyển giao đến những cơ quan, địa chỉ ỏp dụng cụ thể) CHUYẤN GIA NHẬN XẪT (Họ, tờn và chữ ký) Mẫu 5 11/2014/TT-BKHCN BỘ CHỦ TRÈ NHIỆM VỤ TỔ CHUYẤN GIA
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

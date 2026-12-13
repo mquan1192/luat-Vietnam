@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11592",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11592&classid=1",
+  "fetched_at": "2026-12-13T19:23:56.694517881Z",
+  "page_sha256": "8ff376c7100471be2f07f8efc4a618e844b44dd416137125ec1cf43991e798b8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các huyện Chơn Thành, Bù Đốp thuộc tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "11875_nd17cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11875_nd17cp.rtf",
+      "path": "raw/vanban/11592/11875_nd17cp.rtf",
+      "sha256": "65ae5a80b71977fddd6d8fdf651ab0b90750a068dffa820664cc7d3966baa6a3",
+      "bytes": 9437,
+      "content_type": "text/rtf"
+    }
+  ]
+}

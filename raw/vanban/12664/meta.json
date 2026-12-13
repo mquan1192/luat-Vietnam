@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12664",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12664&classid=1",
+  "fetched_at": "2026-12-13T19:15:05.765763104Z",
+  "page_sha256": "a7fc0ef6cbfbb9280717fc3daa1eca83e874f4da76d1cb075bdcfe3c527f562d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "67/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Yên Bái nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12993_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12993_nd67cp.rtf",
+      "path": "raw/vanban/12664/12993_nd67cp.rtf",
+      "sha256": "6e5f029b3281e57792d1f8385dc637717747ce5c9e900a327273b028b53a818e",
+      "bytes": 14676,
+      "content_type": "text/rtf"
+    }
+  ]
+}

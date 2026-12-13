@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15170",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15170&classid=1",
+  "fetched_at": "2026-12-13T19:03:39.229125926Z",
+  "page_sha256": "0ec6955239bb1d286b4744fd7f46f1b8f72fcdf9b021ec609297edff71c0e84c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "24/2006/NĐ-CP24",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh Phí và Lệ phí"
+  },
+  "files": [
+    {
+      "name": "15683_nd24cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15683_nd24cp.rtf",
+      "path": "raw/vanban/15170/15683_nd24cp.rtf",
+      "sha256": "2e74c5b2b4adbea38c261c434bd6a00501dad5021a1902644c4273107bf0b2c0",
+      "bytes": 284699,
+      "content_type": "text/rtf"
+    }
+  ]
+}

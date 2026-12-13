@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13124",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13124&classid=1",
+  "fetched_at": "2026-12-13T19:17:39.658788726Z",
+  "page_sha256": "62e7566d7350978becefb8f26256250ba022cf99e0376aae42ef6751bb9b951c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2004/NĐ-CP",
+    "Trích yếu": "Nghị định mở rộng thị xã và thành lập phường thuộc thị xã Hà Tĩnh, giải thể thị trấn nông trường và thành lập xã thuộc các huyện Thạch Hà, Hương Khê, Hương Sơn và Kỳ Anh, tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "13502_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13502_nd9cp.rtf",
+      "path": "raw/vanban/13124/13502_nd9cp.rtf",
+      "sha256": "6e8ea4169d71af1ce68661e7a7a27e1c39863e9d5df64cd669dcaa3617d379fe",
+      "bytes": 22549,
+      "content_type": "text/rtf"
+    }
+  ]
+}

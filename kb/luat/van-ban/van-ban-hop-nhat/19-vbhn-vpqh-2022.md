@@ -34,7 +34,7 @@ fetched_at: 2026-12-13T05:55:40.089571716+00:00
 ## Mục lục
 
 - **Chương I. TIÊU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH**
-- **Mục 1. TIÊU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH NÔNG THÔN**
+- **Mục 1. TIẤU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH NỄNG THỄN**
   - Điều 1. Tiêu chuẩn của tỉnh
   - Điều 2. Tiêu chuẩn của huyện
   - Điều 3. Tiêu chuẩn của xã
@@ -113,7 +113,7 @@ QUYẾT NGHỊ:
 
 ### Chương I. TIÊU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH
 
-#### Mục 1. TIÊU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH NÔNG THÔN
+#### Mục 1. TIẤU CHUẨN CỦA ĐƠN VỊ HÀNH CHÍNH NỄNG THỄN
 
 ##### Điều 1. Tiêu chuẩn của tỉnh
 

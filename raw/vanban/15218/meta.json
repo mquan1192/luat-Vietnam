@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15218&classid=1",
+  "fetched_at": "2026-12-13T19:03:14.730404097Z",
+  "page_sha256": "a7f89305f65643a00aa87d2c2a77c69eaad690b3cfde8ed2b01854c42d71481b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "43/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính đối với đơn vị sự nghiệp công lập"
+  },
+  "files": [
+    {
+      "name": "15731_nd43cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15731_nd43cp.rtf",
+      "path": "raw/vanban/15218/15731_nd43cp.rtf",
+      "sha256": "9148d162d7273a40575a38be7d8aaf8ac4c003a58d9d69f95743a47ea87dd0a1",
+      "bytes": 289792,
+      "content_type": "text/rtf"
+    }
+  ]
+}

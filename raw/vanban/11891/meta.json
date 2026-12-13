@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11891",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11891&classid=1",
+  "fetched_at": "2026-12-13T19:21:55.598229328Z",
+  "page_sha256": "8f54f6b2a4f64846ff532ca973ba58ced22fc0d24409d59a383db6a526be0b40",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập huyện Pác Nặm thuộc tỉnh Bắc Kạn"
+  },
+  "files": [
+    {
+      "name": "12184_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12184_nd56cp.rtf",
+      "path": "raw/vanban/11891/12184_nd56cp.rtf",
+      "sha256": "385e4523b70425ed1adb32d309f43de19f922b648b9edcac9b16d22de2af2b22",
+      "bytes": 8619,
+      "content_type": "text/rtf"
+    }
+  ]
+}

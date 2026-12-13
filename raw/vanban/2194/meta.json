@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2194",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2194&classid=1",
+  "fetched_at": "2026-12-13T19:35:37.468636911Z",
+  "page_sha256": "78726a8f8d0e9d8375a31c9ad1878d62a03c50eeb2720f3fe37bb0db37305652",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "194/CP",
+    "Trích yếu": "Nghị định về hoạt động quảng cáo trên lãnh thổ Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2194_nd194cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2194_nd194cp.rtf",
+      "path": "raw/vanban/2194/2194_nd194cp.rtf",
+      "sha256": "8c55be9061ff0780bc8c870b01650debb61c41f3fdf16f49ccd2c785686cb4c9",
+      "bytes": 31924,
+      "content_type": "text/rtf"
+    }
+  ]
+}

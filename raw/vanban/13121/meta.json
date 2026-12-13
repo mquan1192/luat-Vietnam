@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13121",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13121&classid=1",
+  "fetched_at": "2026-12-13T19:17:47.331270819Z",
+  "page_sha256": "e4f4cc9fc8e3d855f39a487f0ce03d6d9ff2d169f3f6b7d58f3e4b5b15dc524b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "06/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính một số xã thuộc huyện Châu Thành và Châu Thành A trực thuộc tỉnh Hậu Giang"
+  },
+  "files": [
+    {
+      "name": "13499_nd6cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13499_nd6cp.rtf",
+      "path": "raw/vanban/13121/13499_nd6cp.rtf",
+      "sha256": "6d7fd98a3e81be514de68232c409b27499feb33dfa7513f3da732e5b33e512c5",
+      "bytes": 32931,
+      "content_type": "text/rtf"
+    }
+  ]
+}

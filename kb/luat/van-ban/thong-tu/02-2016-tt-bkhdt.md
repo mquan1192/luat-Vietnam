@@ -562,7 +562,7 @@ A. KHÁI QUÁT VỀ DỰ ÁN
 
 Trình bày thông tin khái quát về dự án, bao gồm: tên dự án; cơ quan nhà nước có thẩm quyền ký kết hợp đồng với nhà đầu tư; đơn vị chuẩn bị dự án hoặc nhà đầu tư đề xuất dự án; địa điểm, quy mô, công suất dự án, diện tích sử dụng đất; yêu cầu về kỹ thuật; tổng vốn đầu tư; vốn đầu tư của Nhà nước tham gia thực hiện dự án (nếu có); loại hợp đồng dự án; phương án tài chính sơ bộ; thời gian hợp đồng dự án; ưu đãi và bảo đảm đầu tư; các nội dung liên quan khác.
 
-B. TỔNG HỢP Ý KIẾN CỦA CÁC CƠ QUAN, ĐƠN VỊ CÓ LIÊN QUAN
+B. TỔNG HỢP í KIẾN CỦA CÁC CƠ QUAN, ĐƠN VỊ Cể LIẤN QUAN
 
 Đơn vị thẩm định tổng hợp ý kiến của các cơ quan, đơn vị có liên quan theo quy định tại khoản 3 Điều 4 Thông tư này.
 
@@ -928,7 +928,7 @@ Trình bày thông tin khái quát về tên dự án; cơ quan nhà nước có
 
 phương án tài chính; thời gian hợp đồng dự án; ưu đãi và bảo đảm đầu tư; các nội dung liên quan khác.
 
-B. TỔNG HỢP Ý KIẾN CỦA CÁC CƠ QUAN, ĐƠN VỊ CÓ LIÊN QUAN
+B. TỔNG HỢP í KIẾN CỦA CÁC CƠ QUAN, ĐƠN VỊ Cể LIẤN QUAN
 
 Đơn vị thẩm định tổng hợp ý kiến của các cơ quan, đơn vị có liên quan theo quy định tại khoản 3 Điều 6 Thông tư này.
 

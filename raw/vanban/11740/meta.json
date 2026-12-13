@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11740&classid=1",
+  "fetched_at": "2026-12-13T19:22:57.968544047Z",
+  "page_sha256": "262faf899891cdde1b8d27e86c383eccb0f95c9dd73ef02615c67e4e5d9d34e0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn vàcơ cấu tổ chức của Bộ Lao động - Thương binh và xã hội"
+  },
+  "files": [
+    {
+      "name": "12025_nd29cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12025_nd29cp.rtf",
+      "path": "raw/vanban/11740/12025_nd29cp.rtf",
+      "sha256": "c312d3a5563b67c72246f40a9a76bb01616fa3466a3325f67a7aa2530cc123dd",
+      "bytes": 39441,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14479",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14479&classid=1",
+  "fetched_at": "2026-12-13T19:08:11.553371539Z",
+  "page_sha256": "a45b897711958383f88b1543119cabb80c684d3becc3a282d5648aaa6266bd79",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "46/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Xây dựng"
+  },
+  "files": [
+    {
+      "name": "14907_nd46cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14907_nd46cp.rtf",
+      "path": "raw/vanban/14479/14907_nd46cp.rtf",
+      "sha256": "4f3652d391d5332578cf041e2dfb423b347c4a5d559da98b2b069b93adbc087a",
+      "bytes": 48018,
+      "content_type": "text/rtf"
+    }
+  ]
+}

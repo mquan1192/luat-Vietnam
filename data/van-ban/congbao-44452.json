@@ -1374,7 +1374,10 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN"
+      "noi_dung": [
+        "CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí",
+        "QUỸ ĐẦU TƯ CHỨNG KHOÁN"
+      ]
     },
     {
       "kind": "muc",

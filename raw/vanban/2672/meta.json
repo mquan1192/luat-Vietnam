@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2672",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2672&classid=1",
+  "fetched_at": "2026-12-13T19:34:45.376805549Z",
+  "page_sha256": "6dbfea55bb903709792b6d8d0f7ab8ba94c2d083614380a55dca4aac6acb34ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "46/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ Tổ chức và hoạt động của Tổng công ty Lương thực miền Bắc"
+  },
+  "files": [
+    {
+      "name": "2672_nd46cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2672_nd46cp.rtf",
+      "path": "raw/vanban/2672/2672_nd46cp.rtf",
+      "sha256": "753f53eba7a937fff7027b61feaf75f847c0eaeed2d8be90ed3240129b4fe11e",
+      "bytes": 117566,
+      "content_type": "text/rtf"
+    }
+  ]
+}

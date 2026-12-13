@@ -89,7 +89,7 @@ fetched_at: 2026-12-13T05:39:36.242287121+00:00
   - Điều 49. Sử dụng nguồn nước cho các mục đích khác
   - Điều 50. Đập, hồ chứa và việc khai thác, sử dụng nước liên quan đến đập, hồ chứa
   - Điều 51. Quan trắc, giám sát khai thác tài nguyên nước
-- **Mục 3. KÊ KHAI, ĐĂNG KÝ, CẤP PHÉP VỀ TÀI NGUYÊN NƯỚC**
+- **Mục 3**
   - Điều 52. Quy định chung về việc kê khai, đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước
   - Điều 53. Kê khai, đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước
   - Điều 54. (được bãi bỏ)
@@ -1335,7 +1335,9 @@ c) Bộ Nông nghiệp và Môi trường, Ủy ban nhân dân cấp tỉnh giá
 
 3. Chính phủ quy định đối tượng, quy mô, chế độ, thông số, chỉ tiêu quan trắc, giám sát khai thác tài nguyên nước, chất lượng nước và lộ trình thực hiện.
 
-#### Mục 3. KÊ KHAI, ĐĂNG KÝ, CẤP PHÉP VỀ TÀI NGUYÊN NƯỚC
+#### Mục 3
+
+Kấ KHAI, ĐĂNG Kí, CẤP PHẪP VỀ TÀI NGUYẤN NƯỚC
 
 ##### Điều 52. Quy định chung về việc kê khai, đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước
 

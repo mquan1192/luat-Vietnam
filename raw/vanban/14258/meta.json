@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14258",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14258&classid=1",
+  "fetched_at": "2026-12-13T19:23:15.377539293Z",
+  "page_sha256": "00011768adbe026239f3bb7d42f490ea8034097d0b07daf1c385c3f9e24a9b65",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "14668_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14668_nd21cp.rtf",
+      "path": "raw/vanban/14258/14668_nd21cp.rtf",
+      "sha256": "0e7e8b93f9ec4a7d8efdfa526b8af1f9e4917af9a80e2bf0578707d22e47e40a",
+      "bytes": 31207,
+      "content_type": "text/rtf"
+    }
+  ]
+}

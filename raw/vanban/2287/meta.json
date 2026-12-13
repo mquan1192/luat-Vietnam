@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2287",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2287&classid=1",
+  "fetched_at": "2026-12-13T19:36:04.518914664Z",
+  "page_sha256": "ea8d0a8dd453d4420d0fcbed96d083f2c9c73f1b697386ae19ea32019ace986d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "179/CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Quy chế Đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam ban hành kèm theo Nghị định số 82-CP ngày 2-8-1994"
+  },
+  "files": [
+    {
+      "name": "2287_nd179cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2287_nd179cp.rtf",
+      "path": "raw/vanban/2287/2287_nd179cp.rtf",
+      "sha256": "d79e0b9c9114b09fff5106bfd908deb184bcc017ea11b73a7049510505a8f197",
+      "bytes": 7845,
+      "content_type": "text/rtf"
+    }
+  ]
+}

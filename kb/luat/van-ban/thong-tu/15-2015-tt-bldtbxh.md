@@ -266,7 +266,7 @@ TT
 
 Chuyên trách/ Tiền lương không Kế Thực Kế chuyên hoạch hiện hoạch trách năm năm năm (2)
 
-BÁO CÁO TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG BÌNH QUÂN (1) NĂM TRƯỚC VÀ KẾ HOẠCH NĂM..….. CỦA VIÊN CHỨC QUẢN LÝ
+BÁO CÁO TIỀN LƯƠNG, THÙ LAO, TIỀN THƯỞNG BÈNH QUÂN (1) NĂM TRƯỚC VÀ KẾ HOẠCH NĂM..….. CỦA VIẤN CHỨC QUẢN Lí
 
 (Ban hành kèm theo Thông tư số 15/2015/TT-BLĐTBXH ngày 30 tháng 3 năm 2015 của Bộ Lao động - Thương binh và Xã hội) Tên Chủ sở hữu/đại diện chủ sở hữu................................................
 

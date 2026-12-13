@@ -1,0 +1,66 @@
+{
+  "id": "vanban-3224",
+  "so_ky_hieu": "62/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-01-01",
+  "trich_yeu": "Nghị định về việc sửa đổi điểm 9 và điểm 10, Điều 4 Nghị định 96/CP ngày 27/12/1995",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3224&classid=1",
+    "fetched_at": "2026-12-13T19:33:32.108536400Z",
+    "page_sha256": "c3e92211c7945a68aad603a50f49f681766eb52816a0eff417e41a688d146b04",
+    "files": [
+      {
+        "name": "3224_nd62cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3224_nd62cp.rtf",
+        "path": "raw/vanban/3224/3224_nd62cp.rtf",
+        "sha256": "b9a76c41c1f59d56fab99c8a79fa357e42b249d5747962da95127cd9737e3194",
+        "bytes": 5874,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/62-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Chính phủ số 62/CP ngày 23 tháng 10 năm 1996 về việc sửa đổi điểm 9 và điểm 10, Điều 4 Nghị định 96/CP",
+        "ngày 27 tháng 12 năm 1995",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 96/CP ngày 27 tháng 12 năm 1995 quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "Nghị định:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Điểm 9 và điểm 10, Điều 4 của Nghị định số 96/CP ngày 27 tháng 12 năm 1995 của Chính phủ quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu được sửa lại như sau:",
+        "\"9. Hoạt động dịch vụ trục vớt cứu hộ (khảo sát, trục vớt, lai dắt vào bờ), lai dắt tầu biển áp dụng thuế suất 2%. 10. Hoạt động hoa tiêu áp dụng thuế suất 30%\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Nghị định này có hiệu lực thi hành từ ngày ký.",
+      "noi_dung": [
+        "Các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

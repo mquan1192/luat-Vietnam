@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2561",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2561&classid=1",
+  "fetched_at": "2026-12-13T19:42:28.556264824Z",
+  "page_sha256": "43bb93add4bb7704dadc9953c0b6fe035208a517be36c648699c946a934c8af6",
+  "attrs": {
+    "Cơ quan ban hành": "Hội đồng Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/1964",
+    "Người ký": "Phạm Hùng",
+    "Số, ký hiệu": "150/CP",
+    "Trích yếu": "Nghị định về việc cấp giấy chứng minh"
+  },
+  "files": [
+    {
+      "name": "2561_nd150hdcp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2561_nd150hdcp.rtf",
+      "path": "raw/vanban/2561/2561_nd150hdcp.rtf",
+      "sha256": "44a5b904585b731a5c4bec675dbe24bd749f6ee2d2b607c36103030616e44451",
+      "bytes": 10407,
+      "content_type": "text/rtf"
+    }
+  ]
+}

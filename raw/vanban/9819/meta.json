@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9819",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9819&classid=1",
+  "fetched_at": "2026-12-13T19:29:05.797549024Z",
+  "page_sha256": "f8ed24716b4cf09bf5495e84cc39f913143e13baac746fb1d2b30a7c60c81fa5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "76/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về hoạt động sản xuất và kinh doanh thuốc lá"
+  },
+  "files": [
+    {
+      "name": "9997_nd76cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9997_nd76cp.rtf",
+      "path": "raw/vanban/9819/9997_nd76cp.rtf",
+      "sha256": "68aa9d1749d664b68f38f43940c1d1c6a69771830e3d35087561d2b9c938c3b9",
+      "bytes": 73212,
+      "content_type": "text/rtf"
+    }
+  ]
+}

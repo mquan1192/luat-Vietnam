@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11588",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11588&classid=1",
+  "fetched_at": "2026-12-13T19:24:03.330416185Z",
+  "page_sha256": "ece13408c833955725038a64de945275e074c03aa4da7d4ab45e099e48d91532",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "14/2003/NĐ-CP",
+    "Trích yếu": "Nghị định chi tiết thi hành một số điều của Luật Giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "11871_nd14cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11871_nd14cp.rtf",
+      "path": "raw/vanban/11588/11871_nd14cp.rtf",
+      "sha256": "d22e3ad20dad09d3f8c02fdeb3177ad639310ef69378894adf2a64db2f34c17a",
+      "bytes": 51913,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15352",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15352&classid=1",
+  "fetched_at": "2026-12-13T19:02:23.648457109Z",
+  "page_sha256": "7cf5457b9b487a46f0a6f9c08e0d0a72ab46d6219132740da0791f2830f5779b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "69/NĐ-CP",
+    "Trích yếu": "Nghị định Sửa đổi, bổ sung một số điều của Nghị định số 68/2002/NĐ-CP ngày 10 tháng 7 năm 2002 của Chính phủ quy định chi tiết thi hành một số điều của Luật Hôn nhân và gia đình về quan hệ hôn nhân và gia đình có yếu tố nước ngoài"
+  },
+  "files": [
+    {
+      "name": "15840_nd69cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15840_nd69cp.doc",
+      "path": "raw/vanban/15352/15840_nd69cp.doc",
+      "sha256": "7e8c5dff6d6d00c4c925ace95bd5a0be5fc5cba16e4ce22859bc8674b2a1c949",
+      "bytes": 101888,
+      "content_type": "application/msword"
+    }
+  ]
+}

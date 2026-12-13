@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3120",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3120&classid=1",
+  "fetched_at": "2026-12-13T19:32:40.106510804Z",
+  "page_sha256": "91a5dd72079a17a1c5de96c9eb574692060a4cfed91198e614c2c9ee0afca280",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/1996",
+    "Số, ký hiệu": "19/CP",
+    "Trích yếu": "Nghị định ban hành quy chế giáo dục tại xã, phường, thị trấn đối với những người vi phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "3120_nd19cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3120_nd19cp.rtf",
+      "path": "raw/vanban/3120/3120_nd19cp.rtf",
+      "sha256": "16dbb45fd060953a3d46fdf626b4fa062a089b34b47062078e8e4ace8090bb75",
+      "bytes": 32951,
+      "content_type": "text/rtf"
+    }
+  ]
+}

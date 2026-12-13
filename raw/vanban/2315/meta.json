@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2315&classid=1",
+  "fetched_at": "2026-12-13T19:36:06.764675851Z",
+  "page_sha256": "5e1c89d77a6170a8b24b97fdae23a0adabfffee52b9a598aa62bc0c6abb23024",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/10/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "178/CP",
+    "Trích yếu": "Nghị định về Nhiệm vụ, Quyền hạn và Tổ chức bộ máy Bộ Tài Chính"
+  },
+  "files": [
+    {
+      "name": "2315_nd178cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2315_nd178cp.rtf",
+      "path": "raw/vanban/2315/2315_nd178cp.rtf",
+      "sha256": "8acb81d637dc3604d1bc2eaef31f4f6b2444e3dbbd598c67c9c20a76b842ac81",
+      "bytes": 16130,
+      "content_type": "text/rtf"
+    }
+  ]
+}

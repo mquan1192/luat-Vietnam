@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14948",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14948&classid=1",
+  "fetched_at": "2026-12-13T19:05:32.180984870Z",
+  "page_sha256": "26b750e4a9c8ee41b5d870c250e795627d7bc5d9d04e96729377d76b5253b90c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "133/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 về kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "15449_nd133cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15449_nd133cp.rtf",
+      "path": "raw/vanban/14948/15449_nd133cp.rtf",
+      "sha256": "5db0ba5a44d04eba934591c12b411ca2917d525058a6a373b0176092552f87f2",
+      "bytes": 50401,
+      "content_type": "text/rtf"
+    }
+  ]
+}

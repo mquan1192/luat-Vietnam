@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14643&classid=1",
+  "fetched_at": "2026-12-13T19:06:52.386500342Z",
+  "page_sha256": "313a737f24039da882bf89fb90d1ad4e1ecd5d05a21a3c46e39ba8fcbe2d8eda",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "81/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Tài chính"
+  },
+  "files": [
+    {
+      "name": "15086_nd81cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15086_nd81cp.rtf",
+      "path": "raw/vanban/14643/15086_nd81cp.rtf",
+      "sha256": "7da6122266636d1777f09285fa84c4d30f6f7af891e06a3eb2842a3654569206",
+      "bytes": 45419,
+      "content_type": "text/rtf"
+    }
+  ]
+}

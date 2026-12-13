@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 5175,
+  "so_van_ban": 6060,
   "so_loi": 0,
-  "so_canh_bao": 130,
+  "so_canh_bao": 165,
   "van_de": [
     {
       "id": "congbao-13095",
@@ -100,6 +100,30 @@
       "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
     },
     {
+      "id": "vanban-10387",
+      "so_ky_hieu": "21/2002/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-13649",
+      "so_ky_hieu": "205/2004/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/205-2004-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-13651",
+      "so_ky_hieu": "204/2004/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/204-2004-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
       "id": "congbao-19602",
       "so_ky_hieu": "03/VBHN-VPQH",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2016.md",
@@ -180,6 +204,30 @@
       "chi_tiet": "điều đầu tiên là Điều 4"
     },
     {
+      "id": "vanban-11744",
+      "so_ky_hieu": "30/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/30-2003-nd-cp.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-12674",
+      "so_ky_hieu": "100/2004/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/100-2004-nd-cp.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-15698",
+      "so_ky_hieu": "88/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/88-nd-cp-2006.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
       "id": "vanban-198549",
       "so_ky_hieu": "53/2019/QH14",
       "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
@@ -199,6 +247,30 @@
       "id": "vanban-202608",
       "so_ky_hieu": "67/2020/QH14",
       "kb_path": "kb/luat/van-ban/luat/67-2020-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-3135",
+      "so_ky_hieu": "10/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/10-cp-1996.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 7"
+    },
+    {
+      "id": "vanban-6875",
+      "so_ky_hieu": "55/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/55-cp-1996.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-8771",
+      "so_ky_hieu": "12/2001/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/12-2001-nd-cp.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 2"
@@ -604,6 +676,14 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
+      "id": "vanban-1114",
+      "so_ky_hieu": "532/TTg",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/532-ttg-1955.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
       "id": "congbao-1032",
       "so_ky_hieu": "16/VBHN-VPQH",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-vpqh-2013.md",
@@ -836,6 +916,86 @@
       "chi_tiet": "thiếu Điều 5"
     },
     {
+      "id": "vanban-10533",
+      "so_ky_hieu": "51/2002/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/51-2002-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 23"
+    },
+    {
+      "id": "vanban-10589",
+      "so_ky_hieu": "56/2002/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/56-2002-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 17"
+    },
+    {
+      "id": "vanban-11892",
+      "so_ky_hieu": "58/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/58-2003-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 19"
+    },
+    {
+      "id": "vanban-12008",
+      "so_ky_hieu": "70/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/70-2003-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3"
+    },
+    {
+      "id": "vanban-12268",
+      "so_ky_hieu": "117/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/117-2003-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 34"
+    },
+    {
+      "id": "vanban-12281",
+      "so_ky_hieu": "118/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/118-2003-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3"
+    },
+    {
+      "id": "vanban-12362",
+      "so_ky_hieu": "135/2003/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/135-2003-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 2"
+    },
+    {
+      "id": "vanban-14083",
+      "so_ky_hieu": "93/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/93-cp-1993.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 18"
+    },
+    {
+      "id": "vanban-14834",
+      "so_ky_hieu": "106/2005/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/106-2005-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 12"
+    },
+    {
+      "id": "vanban-14925",
+      "so_ky_hieu": "128/2005/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/128-2005-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 8"
+    },
+    {
       "id": "vanban-171264",
       "so_ky_hieu": ".",
       "kb_path": "kb/luat/van-ban/hien-phap/-2013.md",
@@ -884,12 +1044,100 @@
       "chi_tiet": "thiếu Điều 11"
     },
     {
+      "id": "vanban-2428",
+      "so_ky_hieu": "519/TTg",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/519-ttg-1957.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 15"
+    },
+    {
+      "id": "vanban-2478",
+      "so_ky_hieu": "151/TTg",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/151-ttg-1959.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 2"
+    },
+    {
+      "id": "vanban-2485",
+      "so_ky_hieu": "389/TTg",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/389-ttg-1959.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 10"
+    },
+    {
+      "id": "vanban-2672",
+      "so_ky_hieu": "46/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/46-cp-1995.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 39"
+    },
+    {
+      "id": "vanban-2691",
+      "so_ky_hieu": "42/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/42-cp-1995.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 34"
+    },
+    {
       "id": "vanban-30036",
       "so_ky_hieu": "77/2006/QH11",
       "kb_path": "kb/luat/van-ban/luat/77-2006-qh11.md",
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 18"
+    },
+    {
+      "id": "vanban-3018",
+      "so_ky_hieu": "28/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/28-cp-1995.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 46"
+    },
+    {
+      "id": "vanban-3129",
+      "so_ky_hieu": "03/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/03-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 21"
+    },
+    {
+      "id": "vanban-3131",
+      "so_ky_hieu": "09/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/09-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 14"
+    },
+    {
+      "id": "vanban-3136",
+      "so_ky_hieu": "20/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/20-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 27"
+    },
+    {
+      "id": "vanban-3143",
+      "so_ky_hieu": "27/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/27-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 19"
+    },
+    {
+      "id": "vanban-3258",
+      "so_ky_hieu": "56/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/56-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 7"
     },
     {
       "id": "vanban-3327",
@@ -916,6 +1164,30 @@
       "chi_tiet": "thiếu Điều 48"
     },
     {
+      "id": "vanban-6666",
+      "so_ky_hieu": "12/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/12-cp-1997.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 20"
+    },
+    {
+      "id": "vanban-6875",
+      "so_ky_hieu": "55/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/55-cp-1996.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3"
+    },
+    {
+      "id": "vanban-6889",
+      "so_ky_hieu": "51/CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/51-cp-1997.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 17"
+    },
+    {
       "id": "vanban-7231",
       "so_ky_hieu": "16/1999/QH10",
       "kb_path": "kb/luat/van-ban/luat/16-1999-qh10.md",
@@ -930,6 +1202,14 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 36"
+    },
+    {
+      "id": "vanban-9738",
+      "so_ky_hieu": "64/2001/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/64-2001-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 17"
     },
     {
       "id": "vanban-1671",

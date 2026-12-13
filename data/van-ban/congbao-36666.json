@@ -460,7 +460,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN",
+      "tieu_de": "BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN",
       "vi_tri": "Chương II"
     },
     {
@@ -573,12 +573,14 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHÂN VÙNG MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG, ĐĂNG KÝ MÔI TRƯỜNG"
+      "noi_dung": [
+        "PHÂN VÙNG MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG, GIẤY PHẪP MỄI TRƯỜNG, ĐĂNG Kí MỄI TRƯỜNG"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHÂN VÙNG MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG",
+      "tieu_de": "PHÂN VÙNG MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG",
       "vi_tri": "Chương III"
     },
     {
@@ -712,8 +714,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "GIẤY PHÉP MÔI TRƯỜNG, ĐĂNG KÝ MÔI TRƯỜNG",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "GIẤY PHẪP MỄI TRƯỜNG, ĐĂNG Kí MỄI TRƯỜNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -909,7 +913,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ, ĐÔ THỊ, NÔNG THÔN VÀ MỘT SỐ LĨNH VỰC"
+      "tieu_de": "BẢO VỆ MỄI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ, ĐÔ THỊ, NỄNG THỄN VÀ MỘT SỐ LĨNH VỰC"
     },
     {
       "kind": "muc",
@@ -1058,8 +1062,13 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG QUẢN LÝ CHẤT Ô NHIỄM KHÓ PHÂN HỦY VÀ NGUYÊN LIỆU, NHIÊN LIỆU, VẬT LIỆU, SẢN PHẨM, HÀNG HÓA, THIẾT BỊ CÓ CHỨA CHẤT Ô NHIỄM KHÓ PHÂN HỦY",
-      "vi_tri": "Chương IV"
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG QUẢN LÝ",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "CHẤT ễ NHIỄM KHỂ PHÂN HỦY VÀ NGUYẤN LIỆU,",
+        "NHIÊN LIỆU, VẬT LIỆU, SẢN PHẨM, HÀNG HÓA,",
+        "THIẾT BỊ Cể CHỨA CHẤT ễ NHIỄM KHỂ PHÂN HỦY"
+      ]
     },
     {
       "kind": "dieu",
@@ -1598,8 +1607,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUẢN LÝ CHẤT THẢI RẮN CÔNG NGHIỆP THÔNG THƯỜNG",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "QUẢN Lí CHẤT THẢI RẮN CỄNG NGHIỆP THỄNG THƯỜNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -1737,8 +1748,11 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUẢN LÝ NƯỚC THẢI, BỤI, KHÍ THẢI ĐẶC THÙ; KÝ QUỸ BẢO VỆ MÔI TRƯỜNG ĐỐI VỚI CHÔN LẤP CHẤT THẢI",
-      "vi_tri": "Chương V"
+      "tieu_de": "QUẢN LÝ NƯỚC THẢI, BỤI, KHÍ THẢI ĐẶC THÙ;",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Kí QUỸ BẢO VỆ MỄI TRƯỜNG ĐỐI VỚI CHỄN LẤP CHẤT THẢI"
+      ]
     },
     {
       "kind": "dieu",
@@ -1987,8 +2001,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CUNG CẤP, QUẢN LÝ THÔNG TIN VÀ QUẢN LÝ, GIÁM SÁT THỰC HIỆN TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN SẢN XUẤT, NHẬP KHẨU",
-      "vi_tri": "Chương VI"
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "CUNG CẤP, QUẢN Lí THỄNG TIN VÀ QUẢN Lí,",
+        "GIÁM SÁT THỰC HIỆN TRÁCH NHIỆM CỦA TỔ CHỨC,",
+        "CÁ NHÂN SẢN XUẤT, NHẬP KHẨU"
+      ]
     },
     {
       "kind": "dieu",
@@ -2473,12 +2491,12 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG; BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG; BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
       "vi_tri": "Chương IX"
     },
     {
@@ -3848,8 +3866,9 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "DANH MỤC CHIẾN LƯỢC PHÁT TRIỂN NGÀNH, LĨNH VỰC QUY MÔ QUỐC GIA, CẤP VÙNG, QUY HOẠCH NGÀNH QUỐC GIA VÀ QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT, CHUYÊN NGÀNH PHẢI THỰC HIỆN ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC",
+      "tieu_de": "DANH MỤC CHIẾN LƯỢC PHÁT TRIỂN NGÀNH, LĨNH VỰC QUY MÔ QUỐC GIA, CẤP VÙNG, QUY HOẠCH NGÀNH QUỐC GIA",
       "noi_dung": [
+        "VÀ QUY HOẠCH Cể TÍNH CHẤT KỸ THUẬT, CHUYẤN NGÀNH PHẢI THỰC HIỆN ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "______________",
@@ -3890,8 +3909,8 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH MỤC LOẠI HÌNH SẢN XUẤT, KINH DOANH, DỊCH VỤ CÓ NGUY CƠ GÂY Ô NHIỄM MÔI TRƯỜNG",
       "noi_dung": [
+        "DANH MỤC LOẠI HÈNH SẢN XUẤT, KINH DOANH, DỊCH VỤ Cể NGUY CƠ GÂY ễ NHIỄM MỄI TRƯỜNG",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| TT | Loại hình sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường | Công suất |",
         "|  |  | Lớn | Trung bình | Nhỏ |",
@@ -3930,8 +3949,9 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC DỰ ÁN ĐẦU TƯ NHÓM I CÓ NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MÔI TRƯỜNG Ở MỨC ĐỘ CAO QUY ĐỊNH TẠI KHOẢN 3 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG",
       "noi_dung": [
+        "DANH MỤC DỰ ÁN ĐẦU TƯ NHỂM I Cể NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MỄI TRƯỜNG Ở MỨC ĐỘ CAO QUY ĐỊNH TẠI",
+        "KHOẢN 3 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| STT | Dự án đầu tư | Quy mô, công suất/mức độ nhạy cảm môi trường/ thẩm quyền cấp phép khai thác tài nguyên thiên nhiên |",
@@ -3961,8 +3981,9 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHÓM II CÓ NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MÔI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 28 LUẬT BẢO VỆ MÔI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI PHỤ LỤC III BAN HÀNH KÈM THEO NGHỊ ĐỊNH NÀY",
       "noi_dung": [
+        "DANH MỤC CÁC DỰ ÁN ĐẦU TƯ NHỂM II Cể NGUY CƠ TÁC ĐỘNG XẤU ĐẾN MỄI TRƯỜNG QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 28",
+        "LUẬT BẢO VỆ MÔI TRƯỜNG, TRỪ DỰ ÁN QUY ĐỊNH TẠI PHỤ LỤC III BAN HÀNH KÈM THEO NGHỊ ĐỊNH NÀY",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| STT | Dự án đầu tư | Quy mô, công suất/mức độ nhạy cảm môi trường/thẩm quyền cấp phép khai thác tài nguyên thiên nhiên |",
@@ -4008,8 +4029,8 @@
     {
       "kind": "phu_luc",
       "so": "VI",
-      "tieu_de": "MẪU VĂN BẢN GỬI LẤY Ý KIẾN THAM VẤN TRONG QUÁ TRÌNH THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG",
       "noi_dung": [
+        "MẪU VĂN BẢN GỬI LẤY í KIẾN THAM VẤN TRONG QUÁ TRÈNH THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| (1) | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
@@ -4045,8 +4066,9 @@
     {
       "kind": "phu_luc",
       "so": "VIII",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ ĐÃ CÓ QUYẾT ĐỊNH PHÊ DUYỆT KẾT QUẢ THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG TRƯỚC KHI ĐI VÀO VẬN HÀNH THỬ NGHIỆM",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG",
       "noi_dung": [
+        "CỦA DỰ ÁN ĐẦU TƯ ĐÃ Cể QUYẾT ĐỊNH PHẤ DUYỆT KẾT QUẢ THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG TRƯỚC KHI ĐI VÀO VẬN HÀNH THỬ NGHIỆM",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "1. Mẫu trang bìa và phụ bìa báo cáo.",
@@ -4293,7 +4315,7 @@
     {
       "kind": "phu_luc",
       "so": "IX",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ NHÓM II KHÔNG THUỘC ĐỐI TƯỢNG PHẢI THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHẪP MỄI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ NHỂM II KHỄNG THUỘC ĐỐI TƯỢNG PHẢI THỰC HIỆN ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG",
       "noi_dung": [
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
@@ -4552,8 +4574,9 @@
     {
       "kind": "phu_luc",
       "so": "X",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG CỦA CƠ SỞ, KHU SẢN XUẤT, KINH DOANH, DỊCH VỤ TẬP TRUNG, CỤM CÔNG NGHIỆP ĐANG HOẠT ĐỘNG CÓ TIÊU CHÍ VỀ MÔI TRƯỜNG TƯƠNG ĐƯƠNG VỚI DỰ ÁN NHÓM I HOẶC NHÓM II",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG CỦA CƠ SỞ, KHU SẢN XUẤT, KINH DOANH,",
       "noi_dung": [
+        "DỊCH VỤ TẬP TRUNG, CỤM CỄNG NGHIỆP ĐANG HOẠT ĐỘNG Cể TIẤU CHÍ VỀ MỄI TRƯỜNG TƯƠNG ĐƯƠNG VỚI DỰ ÁN NHỂM I HOẶC NHỂM II",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "1. Mẫu trang bìa và phụ bìa báo cáo.",
@@ -4930,8 +4953,10 @@
     {
       "kind": "phu_luc",
       "so": "XII",
-      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP MÔI TRƯỜNG CỦA CƠ SỞ ĐANG HOẠT ĐỘNG CÓ TIÊU CHÍ VỀ MÔI TRƯỜNG TƯƠNG ĐƯƠNG VỚI DỰ ÁN NHÓM III",
+      "tieu_de": "MẪU BÁO CÁO ĐỀ XUẤT CẤP, CẤP LẠI GIẤY PHÉP",
       "noi_dung": [
+        "MỄI TRƯỜNG CỦA CƠ SỞ ĐANG HOẠT ĐỘNG Cể TIẤU CHÍ",
+        "VỀ MÔI TRƯỜNG TƯƠNG ĐƯƠNG VỚI DỰ ÁN NHÓM III",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "1. Mẫu trang bìa và phụ bìa báo cáo.",
@@ -5145,8 +5170,10 @@
     {
       "kind": "phu_luc",
       "so": "XV",
-      "tieu_de": "MẪU BÁO CÁO KẾT QUẢ VẬN HÀNH THỬ NGHIỆM CÔNG TRÌNH XỬ LÝ CHẤT THẢI CỦA DỰ ÁN QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 46 LUẬT BẢO VỆ MÔI TRƯỜNG",
+      "tieu_de": "MẪU BÁO CÁO KẾT QUẢ VẬN HÀNH THỬ NGHIỆM",
       "noi_dung": [
+        "CỄNG TRÈNH XỬ Lí CHẤT THẢI CỦA DỰ ÁN QUY ĐỊNH",
+        "TẠI KHOẢN 4 ĐIỀU 46 LUẬT BẢO VỆ MÔI TRƯỜNG",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| (1) __________ Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Địa danh, ngày... tháng... năm... |",
@@ -5293,7 +5320,7 @@
       "noi_dung": [
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
-        "| (TÊN TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ) BÁO CÁO ĐĂNG KÝ MIỄN TRỪ CHẤT POP TÊN TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ (*) (Người đại diện có thẩm quyền ký, ghi họ tên, đóng dấu) Tháng... năm... |",
+        "| (TẤN TỔ CHỨC, CÁ NHÂN ĐĂNG Kí) BÁO CÁO ĐĂNG Kí MIỄN TRỪ CHẤT POP TẤN TỔ CHỨC, CÁ NHÂN ĐĂNG Kí (*) (Người đại diện cú thẩm quyền ký, ghi họ tờn, đóng dấu) Thỏng... năm... |",
         "Ghi chú: (*) Chỉ thể hiện ở trang phụ bìa.",
         "BÁO CÁO ĐĂNG KÝ MIỄN TRỪ CHẤT POP",
         "I. Mô tả tóm tắt việc hình thành cơ sở.",
@@ -5364,8 +5391,8 @@
     {
       "kind": "phu_luc",
       "so": "XXI",
-      "tieu_de": "MẪU BẢN CAM KẾT TÁI XUẤT HOẶC XỬ LÝ PHẾ LIỆU NHẬP KHẨU KHÔNG ĐÁP ỨNG YÊU CẦU VỀ BẢO VỆ MÔI TRƯỜNG",
       "noi_dung": [
+        "MẪU BẢN CAM KẾT TÁI XUẤT HOẶC XỬ Lí PHẾ LIỆU NHẬP KHẨU KHỄNG ĐÁP ỨNG YẤU CẦU VỀ BẢO VỆ MỄI TRƯỜNG",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP",
         "ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| (1) ____________ Số:..... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Địa danh, ngày... tháng... năm...... |",
@@ -5458,8 +5485,8 @@
     {
       "kind": "phu_luc",
       "so": "XXIII",
-      "tieu_de": "DANH MỤC SẢN PHẨM, BAO BÌ VÀ MỨC ĐÓNG GÓP HỖ TRỢ XỬ LÝ CHẤT THẢI",
       "noi_dung": [
+        "DANH MỤC SẢN PHẨM, BAO Bè VÀ MỨC ĐÓNG GỂP HỖ TRỢ XỬ Lí CHẤT THẢI",
         "(Kèm theo Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ)",
         "| TT (1) | Loại sản phẩm, bao bì (2) | Định dạng (3) | Dung tích/kích thước (4) | Mức đóng góp hỗ trợ xử lý chất thải (5) |",
         "| 1 | Bao bì thuốc bảo vệ thực vật | Chai, hộp nhựa | Nhỏ hơn 500 ml | 50 đồng/cái |",

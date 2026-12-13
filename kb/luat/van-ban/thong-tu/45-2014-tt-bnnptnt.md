@@ -50,7 +50,7 @@ fetched_at: 2026-12-13T15:23:36.606081800+00:00
   - Điều 9. Tần suất kiểm tra
   - Điều 10. Yêu cầu đối với Trưởng đoàn, kiểm tra viên và người lấy mẫu
   - Điều 11. Phí và lệ phí
-- **Chương II. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NÔNG NGHIỆP VÀ NÔNG LÂM THỦY SẢN; CHỨNG NHẬN CƠ SỞ SẢN XUẤT, KINH DOANH NÔNG LÂM THỦY SẢN ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM**
+- **Chương II. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NỄNG NGHIỆP VÀ NỄNG LÂM THỦY SẢN; CHỨNG NHẬN CƠ SỞ SẢN XUẤT, KINH DOANH NỄNG LÂM THỦY SẢN ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM**
 - **Mục 1. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NÔNG NGHIỆP VÀ NÔNG LÂM THỦY SẢN**
   - Điều 12. Thống kê, lập danh sách các cơ sở sản xuất, kinh doanh
   - Điều 13. Thông báo kế hoạch kiểm tra
@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T15:23:36.606081800+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -277,7 +277,7 @@ _45/2014/TT-BNNPTNT · Chương I_
 
 2. Đối với hoạt động kiểm tra chưa có quy định của Bộ Tài chính về việc thu phí có liên quan, Cơ quan kiểm tra lập kế hoạch, dự trù kinh phí từ nguồn ngân sách hàng năm, trình cấp có thẩm quyền phê duyệt và tổ chức triển khai thực hiện sau khi được phê duyệt.
 
-### Chương II. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NÔNG NGHIỆP VÀ NÔNG LÂM THỦY SẢN; CHỨNG NHẬN CƠ SỞ SẢN XUẤT, KINH DOANH NÔNG LÂM THỦY SẢN ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM
+### Chương II. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NỄNG NGHIỆP VÀ NỄNG LÂM THỦY SẢN; CHỨNG NHẬN CƠ SỞ SẢN XUẤT, KINH DOANH NỄNG LÂM THỦY SẢN ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM
 
 #### Mục 1. KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NÔNG NGHIỆP VÀ NÔNG LÂM THỦY SẢN
 
@@ -591,13 +591,13 @@ BỘ TRƯỞNG
 
 Cao Đức Phát
 
-Phụ lục I THỐNG KÊ, LẬP DANH SÁCH CÁC CƠ SỞ SẢN XUẤT KINH DOANH VẬT TƯ NÔNG NGHIỆP, NƯỚC SINH HOẠT NÔNG THÔN VÀ THỰC PHẨM NÔNG LÂM THỦY SẢN (Ban hành kèm theo Thông tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
+Phụ lục I THỐNG Kấ, LẬP DANH SÁCH CÁC CƠ SỞ SẢN XUẤT KINH DOANH VẬT TƯ NỄNG NGHIỆP, NƯỚC SINH HOẠT NỄNG THỄN VÀ THỰC PHẨM NỄNG LÂM THỦY SẢN (Ban hành kốm theo Thụng tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn)
 
 TT
 
 Mã số (nếu có) Tên cơ sở Địa chỉ Nhóm sản phẩm sản xuất, kinh doanh Ghi chú
 
-Phụ lục II DANH MỤC MẪU BIÊN BẢN KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NÔNG NGHIỆP VÀ NƯỚC SINH HOẠT NÔNG THÔN (Ban hành kèm theo Thông tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
+Phụ lục II DANH MỤC MẪU BIẤN BẢN KIỂM TRA CƠ SỞ SẢN XUẤT, KINH DOANH VẬT TƯ NỄNG NGHIỆP VÀ NƯỚC SINH HOẠT NỄNG THỄN (Ban hành kốm theo Thụng tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn)
 
 TT
 
@@ -605,7 +605,7 @@ Loại hình cơ sở 1 Cơ sở sản xuất thức ăn thủy sản Cơ sở s
 
 Phụ lục III DANH MỤC MẪU BIÊN BẢN KIỂM TRA, PHÂN LOẠI CƠ SỞ SẢN XUẤT, KINH DOANH THỰC PHẨM NÔNG LÂM THỦY SẢN (Ban hành kèm theo Thông tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) TT A B C D Loại hình cơ sở Sản phẩm thủy sản Tàu cá Cơ sở nuôi trồng thủy sản thâm canh, bán thâm canh Cảng cá Chợ cá Cơ sở thu mua thủy sản Cơ sở sơ chế, chế biến thủy sản đăng ký hộ kinh doanh (cơ sở sơ chế, chế biến thủy sản nhỏ lẻ) Cơ sở sản xuất nước mắm, sản phẩm dạng mắm đăng ký hộ kinh doanh (cơ sở sản xuất nước mắm, sản phẩm dạng mắm nhỏ lẻ) Cơ sở sản xuất thủy sản khô đăng ký hộ kinh doanh (cơ sở sản xuất thủy sản khô nhỏ lẻ) Cơ sở sơ chế, chế biến thủy sản đăng ký doanh nghiệp (cơ sở sơ chế, chế biến thủy sản quy mô doanh nghiệp) Cơ sở sản xuất nước mắm, sản phẩm dạng mắm đăng ký doanh nghiệp (cơ sở sản xuất nước mắm, sản phẩm dạng mắm quy mô doanh nghiệp) Cơ sở sản xuất thủy sản hàng khô đăng ký doanh nghiệp (cơ sở sản xuất thủy sản hàng khô quy mô doanh nghiệp) Cơ sở sản xuất đồ hộp thủy sản Sản phẩm nông sản có nguồn gốc động vật (trừ thủy sản) Trại chăn nuôi gia cầm Trại chăn nuôi lợn Trang trại chăn nuôi bò sữa Cơ sở giết mổ gia cầm Cơ sở giết mổ gia súc Sản phẩm nông sản có nguồn gốc thực vật Cơ sở sản xuất rau, quả, chè Cơ sở sơ chế rau, quả Cơ sở chế biến rau quả Cơ sở chế biến chè Cơ sở chế biến điều Cơ sở chế biến cà phê nhân Cơ sở chế biến cà phê rang, cà phê rang xay (cà phê bột), cà phê hòa tan Cơ sở sản xuất nước đá phục vụ sản xuất và bảo quản nông thủy sản thực phẩm Ký hiệu BB 2.0 BB 2.1 BB 2.2 BB 2.3 BB 2.4 BB 2.5 BB 2.6 BB 2.7 BB 2.8 BB 2.9 BB 2.10 BB 2.11 BB 2.12 BB 2.13 BB 2.14 BB 2.15 BB 2.16 BB 2.17 BB 2.18 BB 2.19 BB 2.20 BB 2.21 BB 2.22 BB 2.23 BB 2.24
 
-Phụ lục IV DANH MỤC MẪU BIÊN BẢN KIỂM TRA, PHÂN LOẠI ĐỐI VỚI CƠ SỞ SẢN XUẤT, KINH DOANH THỰC PHẨM NÔNG LÂM THỦY SẢN CHƯA NÊU TẠI PHỤ LỤC III (Ban hành kèm theo Thông tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
+Phụ lục IV DANH MỤC MẪU BIẤN BẢN KIỂM TRA, PHÂN LOẠI ĐỐI VỚI CƠ SỞ SẢN XUẤT, KINH DOANH THỰC PHẨM NỄNG LÂM THỦY SẢN CHƯA NẤU TẠI PHỤ LỤC III (Ban hành kốm theo Thụng tư số 45/2014/TT-BNNPTNT ngày 03/12/2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn)
 
 TT
 
@@ -871,7 +871,7 @@ Tỷ lệ % số chỉ tiêu không đạt trên số chỉ ...% % tiêu đánh 
 
 ...%
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -1405,7 +1405,7 @@ Chỉ tiêu kiểm tra Kết quả kiểm tra Diễn giải các lỗi, hành đ
 
 ...
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO .........................................................................................................................................
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO .........................................................................................................................................
 
 .........................................................................................................................................
 
@@ -1801,7 +1801,7 @@ Nội dung cần đánh giá Chấp hành các yêu cầu liên quan đến ki�
 
 ...
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 ........................................................................................................................................
 
@@ -2151,7 +2151,7 @@ Tỷ lệ % số chỉ tiêu không đạt trên ...% ...% ...% số chỉ tiêu
 
 BB 1.4
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -2625,7 +2625,7 @@ Chỉ tiêu đánh giá Bảo quản nguyên liệu Bảo quản nguyên liệu 
 
 [] []
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu)
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu)
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; tình trạng bao gói, bảo quản mẫu...)
 
@@ -3009,7 +3009,7 @@ Chỉ tiêu đánh giá Quản lý kinh doanh đảm bảo chất lượng và A
 
 [] [] [] [] []
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu)
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu)
 
 1. Thông tin về mẫu lấy (loại mẫu, số lượng mẫu, tình trạng bao gói, bảo quản mẫu...).
 
@@ -3205,7 +3205,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ............., ngày........ tháng....... năm.........
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO CHẤT LƯỢNG CƠ SỞ SẢN XUẤT THUỐC THÚ Y, HÓA CHẤT, CHẾ PHẨM SINH HỌC, VI SINH VẬT DÙNG TRONG THÚ Y, THÚ Y THỦY SẢN I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO CHẤT LƯỢNG CƠ SỞ SẢN XUẤT THUỐC THÚ Y, HỂA CHẤT, CHẾ PHẨM SINH HỌC, VI SINH VẬT DÙNG TRONG THÚ Y, THÚ Y THỦY SẢN I. THỄNG TIN CHUNG
 
 1. Tên cơ sở:....................................................................................................................
 
@@ -3611,7 +3611,7 @@ Lưu mẫu và kiểm tra mẫu theo quy định
 
 [ ]
 
-BB 1.7 III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+BB 1.7 III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -4127,7 +4127,7 @@ BB 1.7
 
 • Không lưu mẫu và kiểm tra mẫu lưu đánh giá lỗi nặng.
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   (TÊN CƠ QUAN KIỂM TRA)
 
@@ -4135,7 +4135,7 @@ BB 1.8 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc .........., ngày.... tháng.... năm.......
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO CHẤT LƯỢNG CƠ SỞ KINH DOANH THUỐC THÚ Y, HÓA CHẤT, CHẾ PHẨM SINH HỌC, VI SINH VẬT DÙNG TRONG THÚ Ý, THÚ Y THỦY SẢN I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO CHẤT LƯỢNG CƠ SỞ KINH DOANH THUỐC THÚ Y, HỂA CHẤT, CHẾ PHẨM SINH HỌC, VI SINH VẬT DÙNG TRONG THÚ í, THÚ Y THỦY SẢN I. THỄNG TIN CHUNG
 
 1. Tên cơ sở:...................................................................................................................
 
@@ -4369,7 +4369,7 @@ Sắp xếp theo điều kiện bảo quản ghi trên nhãn
 
 []
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -4699,7 +4699,7 @@ Nội dung cần đánh giá Kết quả kiểm tra Diễn giải đánh giá c�
 
 []
 
-Vườn ươm phục vụ sản xuất giống Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
+Vườn ươm phục vụ sản xuất giống Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu):
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; bảo quản mẫu...),
 
@@ -4913,7 +4913,7 @@ Ghi chú: Đánh dấu “X” vào ô đã được xác định
 
 BB 1.10
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -5151,7 +5151,7 @@ Nội dung cần đánh giá Ghi nhãn hàng hóa cây giống Công bố tiêu 
 
 [] []
 
-Ghi chú: Đánh dấu “X” vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+Ghi chỳ: Đánh dấu “X” vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -5509,7 +5509,7 @@ Chất lượng phân bón
 
 [] []
 
-Tổng số lỗi Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+Tổng số lỗi Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -5943,7 +5943,7 @@ Tổng số lỗi Ghi chú: Chỉ đánh dấu X vào ô đã được xác đ�
 
 BB 1.13
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -6391,7 +6391,7 @@ Ghi chú: Chỉ đánh dấu X vào ô đã được xác định
 
 []
 
-BB 1.14 III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+BB 1.14 III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -6859,7 +6859,7 @@ Kết quả kiểm tra Diễn giải các lỗi và hành động khắc phục
 
 Tổng số:
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -7513,7 +7513,7 @@ Nhà vệ sinh cho cán bộ và công nhân viên
 
 []
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 ........................................................................................................................................
 
@@ -7883,7 +7883,7 @@ Chất lượng hạt giống
 
 Tổng số lỗi Ghi chú: Đánh dấu “X” vào ô đã được xác định
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO .........................................................................................................................................
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO .........................................................................................................................................
 
 .........................................................................................................................................
 
@@ -8169,7 +8169,7 @@ Ghi chú: Chỉ đánh dấu X hoặc 9vào ô đã được xác định
 
 BB.1.18
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -8555,7 +8555,7 @@ d. Khu vực vệ sinh được bố trí cách ly với các khu vực xử lý
 
 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -9239,7 +9239,7 @@ Không được để thủy sản khô nhiễm bẩn và dính dầu mỡ;
 
 f) Yêu cầu về hồ sơ ghi chép: Tàu cá phải ghi nhật ký khai thác và hồ sơ theo dõi xử lý, chế biến trên tàu, bảo đảm dễ dàng trong việc truy xuất nguồn gốc và đánh giá chất lượng thủy sản.
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   BB 2.1 (Tên cơ quan kiểm tra)
 
@@ -9521,7 +9521,7 @@ Ghi nhật ký trong quá trình nuôi [] [] [] Lưu giữ nhật ký tại cơ 
 
 ...%
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO .........................................................................................................................................
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO .........................................................................................................................................
 
 .........................................................................................................................................
 
@@ -10233,7 +10233,7 @@ a. Kiểm tra sức khỏe công nhân đúng tần suất quy QCVN 02-12: đị
 
 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -11293,7 +11293,7 @@ Kết quả đánh giá Diễn Mức đánh giá Tổng hợp giải sai mức �
 
 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -12243,7 +12243,7 @@ Chỉ tiêu
 
 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -12817,7 +12817,7 @@ BB 2.5 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN ĐĂNG KÝ HỘ KINH DOANH (CƠ SỞ SƠ CHẾ, CHẾ BIẾN NHỎ LẺ) I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN ĐĂNG Kí HỘ KINH DOANH (CƠ SỞ SƠ CHẾ, CHẾ BIẾN NHỎ LẺ) I. THỄNG TIN CHUNG
 
 1. Tên cơ sở: ...................................................................................................................
 
@@ -13067,7 +13067,7 @@ Kết quả đánh giá Diễn giải Nhóm Điều Mức đánh giá Tổng sai
 
 đúng quy định và hiệu quả 2.3.7.5 c. Giám sát các thông số [] [] 2.3.11.1 CCP (nếu có) đúng cách d. Có hồ sơ giám sát và [] [] quản lý xuất xứ đầy đủ và phù hợp Tổng số nhóm chỉ tiêu được đánh giá: /11 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -13733,7 +13733,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC MẮM, SẢN PHẨM DẠNG MẮM ĐĂNG KÝ HỘ KINH DOANH (CƠ SỞ SẢN XUẤT NƯỚC MẮM, SẢN PHẨM DẠNG MẮM NHỎ LẺ) I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC MẮM, SẢN PHẨM DẠNG MẮM ĐĂNG Kí HỘ KINH DOANH (CƠ SỞ SẢN XUẤT NƯỚC MẮM, SẢN PHẨM DẠNG MẮM NHỎ LẺ) I. THỄNG TIN CHUNG
 
 1. Tên cơ sở:....................................................................................................................
 
@@ -13967,7 +13967,7 @@ Kết quả đánh giá Diễn giải Mức đánh giá Tổng sai hợp lỗi m
 
 Xếp loại:
 
-BB 2.6 III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+BB 2.6 III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -14525,7 +14525,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT THỦY SẢN KHÔ ĐĂNG KÝ HỘ KINH DOANH (CƠ SỞ SẢN XUẤT THỦY SẢN KHÔ NHỎ LẺ) I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT THỦY SẢN KHỄ ĐĂNG Kí HỘ KINH DOANH (CƠ SỞ SẢN XUẤT THỦY SẢN KHỄ NHỎ LẺ) I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:...................................................................................................................
 
@@ -14839,7 +14839,7 @@ Xếp loại:
 
 /9
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -14865,7 +14865,7 @@ TRƯỞNG ĐOÀN KIỂM TRA
 
 (Ký tên)
 
-BB 2.7 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT THỦY SẢN KHÔ ĐĂNG KÝ HỘ KINH DOANH (CƠ SỞ SẢN XUẤT THỦY SẢN KHÔ NHỎ LẺ)
+BB 2.7 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT THỦY SẢN KHỄ ĐĂNG Kí HỘ KINH DOANH (CƠ SỞ SẢN XUẤT THỦY SẢN KHỄ NHỎ LẺ)
 
 I. HƯỚNG DẪN XẾP LOẠI
 
@@ -15475,7 +15475,7 @@ Xem xét, kiểm tra trên thực tế và phỏng vấn (khi cần thiết) đ�
 
 - Có biện pháp ngăn chặn tiêu diệt động vật gây hại.
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   BB 2.8 (TÊN CƠ QUAN KIỂM TRA) .....................................................
 
@@ -15485,7 +15485,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN ĐĂNG KÝ DOANH NGHIỆP (CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN QUY MÔ DOANH NGHIỆP) I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN ĐĂNG Kí DOANH NGHIỆP (CƠ SỞ SƠ CHẾ, CHẾ BIẾN THỦY SẢN QUY Mễ DOANH NGHIỆP) I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:....................................................................................................................
 
@@ -15775,7 +15775,7 @@ Xếp loại:
 
 Tổng số nhóm chỉ tiêu được đánh giá: /20 nhóm chỉ tiêu
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -16571,7 +16571,7 @@ BB 2.9 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ...............................................................
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC MẮM VÀ SẢN PHẨM DẠNG MẮM ĐĂNG KÝ DOANH NGHIỆP (CƠ SỞ SẢN XUẤT NƯỚC MẮM VÀ SẢN PHẨM DẠNG MẮM QUY MÔ DOANH NGHIỆP) I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC MẮM VÀ SẢN PHẨM DẠNG MẮM ĐĂNG Kí DOANH NGHIỆP (CƠ SỞ SẢN XUẤT NƯỚC MẮM VÀ SẢN PHẨM DẠNG MẮM QUY Mễ DOANH NGHIỆP) I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:....................................................................................................................
 
@@ -16755,7 +16755,7 @@ Xếp loại:
 
 BB 2.9
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -17573,7 +17573,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ CHẾ BIẾN THỦY SẢN KHÔ ĐĂNG KÝ DOANH NGHIỆP (CƠ SỞ CHẾ BIẾN THỦY SẢN KHÔ QUY MÔ DOANH NGHIỆP) I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ CHẾ BIẾN THỦY SẢN KHỄ ĐĂNG Kí DOANH NGHIỆP (CƠ SỞ CHẾ BIẾN THỦY SẢN KHỄ QUY Mễ DOANH NGHIỆP) I. THỄNG TIN CHUNG
 
 1. Tên cơ sở:....................................................................................................................
 
@@ -18083,7 +18083,7 @@ Xếp loại:
 
 BB 2.10
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -18109,7 +18109,7 @@ TRƯỞNG ĐOÀN KIỂM TRA
 
 (Ký tên)
 
-BB 2.10 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ CHẾ BIẾN THỦY SẢN KHÔ ĐĂNG KÝ DOANH NGHIỆP (CƠ SỞ CHẾ BIẾN THỦY SẢN KHÔ QUY MÔ DOANH NGHIỆP)
+BB 2.10 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ CHẾ BIẾN THỦY SẢN KHỄ ĐĂNG Kí DOANH NGHIỆP (CƠ SỞ CHẾ BIẾN THỦY SẢN KHỄ QUY Mễ DOANH NGHIỆP)
 
 I. HƯỚNG DẪN XẾP LOẠI
 
@@ -19069,7 +19069,7 @@ Lưu trữ hồ sơ dễ truy cập (được sắp xếp theo chủ đề, trì
 
 Thời gian lưu trữ hồ sơ theo đúng quy định (2 năm).
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   BB 2.11 (TÊN CƠ QUAN KIỂM TRA) .....................................................
 
@@ -19579,7 +19579,7 @@ Xếp loại:
 
 /30
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -21373,7 +21373,7 @@ Có thực hiện việc xử lý chất thải rắn hay không?
 
 [ ]
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu)
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu)
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; tình trạng bao gói, bảo quản mẫu...),
 
@@ -22341,7 +22341,7 @@ Tổng hợp Kết quả đánh giá Diễn giải sai lỗi và Không đạt (
 
 [ ]
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu)
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu)
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; tình trạng bao gói, bảo quản mẫu...),
 
@@ -23125,7 +23125,7 @@ Kết quả kiểm tra đánh giá Diễn giải sai lỗi và thời Chưa đ�
 
 [ ] [ ]
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu)
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu)
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; tình trạng bao gói, bảo quản mẫu...),
 
@@ -23903,7 +23903,7 @@ Tổng số Kết quả đánh giá Diễn giải Không đạt sai lỗi và th
 
 [ ]
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -24613,7 +24613,7 @@ BB 2.15
 
 • Cơ sở giết mổ không ghi chép các khiếu nại của khách hàng, không có quy trình thu hồi sản phẩm, đánh giá (Mi)
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   Tên cơ quan kiểm tra
 
@@ -24985,7 +24985,7 @@ Tổng số
 
 []
 
-BB 2.16 III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+BB 2.16 III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -25813,7 +25813,7 @@ Ghi chú: Chỉ đánh dấu X vào ô đã được xác định
 
 BB 2.17
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -26265,7 +26265,7 @@ G. Kết quả thử nghiệm mẫu (nếu có) Mẫu do đoàn kiểm tra lấy
 
 []
 
-Ghi chú: Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
+Ghi chỳ: Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO IV. LẤY MẪU (nếu cú) VÀ CHỈ ĐỊNH CHỈ TIẤU PHÂN TÍCH (kốm theo Biờn bản lấy mẫu):
 
 1. Thông tin về mẫu lấy (loại mẫu; số lượng mẫu; tình trạng bao gói, bảo quản mẫu...),
 
@@ -26851,7 +26851,7 @@ giá…../47 chỉ tiêu
 
 ……
 
-Ghi chú: - Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+Ghi chỳ: - Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -27437,7 +27437,7 @@ Tỷ lệ % số chỉ tiêu không đạt trên số chỉ tiêu đánh giá th
 
 ...%
 
-Ghi chú: - Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+Ghi chỳ: - Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -28077,7 +28077,7 @@ Ghi chú: - Chỉ đánh dấu X vào ô đã được xác định
 
 BB 2.21
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 ........................................................................................................................................
 
@@ -28483,7 +28483,7 @@ Chỉ tiêu đánh giá Chất lượng sản phẩm Tổng số chỉ tiêu đ�
 
 ......%
 
-Ghi chú: - Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO ........................................................................................................................................
+Ghi chỳ: - Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO ........................................................................................................................................
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -28647,7 +28647,7 @@ III. PHÂN LOẠI
 
 + Loại C: Không đáp ứng các tiêu chuẩn của Loại A và B.
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Thông tư số 45/2014/TT-BNNPTNT ngày 03 tháng 12 năm 2014 quy định việc kiểm tra cơ sở sản xuất, kinh doanh vật tư nông nghiệp và kiểm tra, chứng nhận cơ sở sản xuất, kinh doanh nông lâm thủy sản đủ điều kiện an toàn thực phẩm   BB 2.23 (Tên cơ quan kiểm tra)
 
@@ -28831,7 +28831,7 @@ Số chỉ tiêu theo từng mức đánh giá Tỷ lệ lỗi trên số chỉ 
 
 .....
 
-Ghi chú: - Chỉ đánh dấu X vào ô đã được xác định III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+Ghi chỳ: - Chỉ đánh dấu X vào ụ đã được xỏc định III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 ........................................................................................................................................
 
@@ -29073,7 +29073,7 @@ BB 2.24 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ....................................................
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC ĐÁ PHỤC VỤ SẢN XUẤT VÀ BẢO QUẢN NÔNG THỦY SẢN THỰC PHẨM I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT NƯỚC ĐÁ PHỤC VỤ SẢN XUẤT VÀ BẢO QUẢN NỄNG THỦY SẢN THỰC PHẨM I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:...................................................................................................................
 
@@ -29275,7 +29275,7 @@ Lưu trữ các hồ sơ sản xuất và giám sát theo quy định) Tổng s�
 
 Kết quả đánh giá Diễn Mức đánh giá Tổng giải hợp sai lỗi Nghiêm mức và thời Đạt Nhẹ Nặng trọng đánh hạn (Ac) (Mi) (Ma) (Se) giá của khắc NCT phục (4) (5) (6) (7) (8) Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -29799,7 +29799,7 @@ BB 3.1 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT BAN ĐẦU SẢN PHẨM CÓ NGUỒN GỐC ĐỘNG VẬT (BAO GỒM CẢ THỦY SẢN) I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT BAN ĐẦU SẢN PHẨM Cể NGUỒN GỐC ĐỘNG VẬT (BAO GỒM CẢ THỦY SẢN) I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:
 
@@ -29909,7 +29909,7 @@ Xếp loại:
 
 * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -30367,7 +30367,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT BAN ĐẦU SẢN PHẨM CÓ NGUỒN GỐC THỰC VẬT I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT BAN ĐẦU SẢN PHẨM Cể NGUỒN GỐC THỰC VẬT I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:
 
@@ -30573,7 +30573,7 @@ Xếp loại:
 
 nhóm chỉ tiêu Nhóm Điều khoản chỉ tham chiếu tiêu * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -31055,7 +31055,7 @@ BB 3.3 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ THU GOM, SƠ CHẾ, GIẾT MỔ, CHẾ BIẾN NÔNG LÂM THỦY SẢN I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ THU GOM, SƠ CHẾ, GIẾT MỔ, CHẾ BIẾN NỄNG LÂM THỦY SẢN I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:
 
@@ -31243,7 +31243,7 @@ xuất nguồn gốc sản phẩm...) Tổng số nhóm chỉ tiêu được đ�
 
 chỉ tiêu Nhóm Điều khoản chỉ tham chiếu tiêu * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -31735,7 +31735,7 @@ BB 3.4 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CHỢ ĐẦU MỐI, ĐẤU GIÁ NÔNG LÂM THỦY SẢN I. THÔNG TIN CHUNG:
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CHỢ ĐẦU MỐI, ĐẤU GIÁ NỄNG LÂM THỦY SẢN I. THỄNG TIN CHUNG:
 
 1. Tên cơ sở:
 
@@ -31895,7 +31895,7 @@ Tổng số nhóm chỉ tiêu được đánh giá:
 
 * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -32497,7 +32497,7 @@ Xếp loại:
 
 nhóm chỉ tiêu Nhóm Điều khoản chỉ tham chiếu tiêu * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -32943,7 +32943,7 @@ BB 3.6 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO ATTP KHO LẠNH BẢO QUẢN SẢN PHẨM NÔNG LÂM THỦY SẢN I. THÔNG TIN CHUNG
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN ĐẢM BẢO ATTP KHO LẠNH BẢO QUẢN SẢN PHẨM NỄNG LÂM THỦY SẢN I. THỄNG TIN CHUNG
 
 1. Tên cơ sở:...................................................................................................................
 
@@ -33173,7 +33173,7 @@ nhóm chỉ tiêu Diễn giải Tổng sai lỗi hợp và Nghiêm mức thời 
 
 Xếp loại:
 
-III. CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 ........................................................................................................................................
 
@@ -33823,7 +33823,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT, KINH DOANH DỤNG CỤ, VẬT LIỆU BAO GÓI CHỨA ĐỰNG SẢN PHẨM THỰC PHẨM NÔNG LÂM THỦY SẢN
+BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT, KINH DOANH DỤNG CỤ, VẬT LIỆU BAO GỂI CHỨA ĐỰNG SẢN PHẨM THỰC PHẨM NỄNG LÂM THỦY SẢN
 
 (gắn liền cơ sở sản xuất, kinh doanh thực phẩm nông lâm thủy sản) I. THÔNG TIN CHUNG
 
@@ -33941,7 +33941,7 @@ Xếp loại:
 
 * Ngoài các quy định trong Luật An toàn thực phẩm cần tham chiếu quy định trong quy chuẩn kỹ thuật tương ứng đối với sản phẩm cụ thể để kiểm tra, đánh giá.
 
-III. NHÓM CHỈ TIÊU KHÔNG ĐÁNH GIÁ VÀ LÝ DO:
+III. NHỂM CHỈ TIẤU KHỄNG ĐÁNH GIÁ VÀ Lí DO:
 
 IV. LẤY MẪU (nếu có) VÀ CHỈ ĐỊNH CHỈ TIÊU PHÂN TÍCH (kèm theo Biên bản lấy mẫu):
 
@@ -33967,7 +33967,7 @@ TRƯỞNG ĐOÀN KIỂM TRA
 
 (Ký tên)
 
-BB 3.7 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI VÀ HOÀN THIỆN BIÊN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT, KINH DOANH DỤNG CỤ, VẬT LIỆU BAO GÓI CHỨA ĐỰNG SẢN PHẨM THỰC PHẨM NÔNG LÂM THỦY SẢN
+BB 3.7 HƯỚNG DẪN KIỂM TRA, XẾP LOẠI VÀ HOÀN THIỆN BIẤN BẢN KIỂM TRA ĐIỀU KIỆN BẢO ĐẢM AN TOÀN THỰC PHẨM CƠ SỞ SẢN XUẤT, KINH DOANH DỤNG CỤ, VẬT LIỆU BAO GỂI CHỨA ĐỰNG SẢN PHẨM THỰC PHẨM NỄNG LÂM THỦY SẢN
 
 (gắn liền cơ sở sản xuất, kinh doanh thực phẩm nông lâm thủy sản) I. PHẠM VI ÁP DỤNG Tài liệu này hướng dẫn kiểm tra, đánh giá xếp loại điều kiện bảo đảm ATTP đối với các cơ sở sản xuất, kinh doanh dụng cụ, vật liệu bao gói chứa đựng sản phẩm thực phẩm nông lâm thủy sản (gắn liền cơ sở sản xuất, kinh doanh thực phẩm nông lâm thủy sản).
 

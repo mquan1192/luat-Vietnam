@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3234",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3234&classid=1",
+  "fetched_at": "2026-12-13T19:31:59.472526891Z",
+  "page_sha256": "5651c2c71c160f8ff7e0ba47fb49d001065c074d7164f6b23a253c44ca6a8050",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "80/CP",
+    "Trích yếu": "Nghị định quy định tổ chức và hoạt động của Thanh tra chuyên ngành giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "3234_nd80cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3234_nd80cp.rtf",
+      "path": "raw/vanban/3234/3234_nd80cp.rtf",
+      "sha256": "45e5e0a7c3a6e0ded03d71c10548a4f8ccb60a9bedcf3e6159afef63b4771672",
+      "bytes": 16375,
+      "content_type": "text/rtf"
+    }
+  ]
+}

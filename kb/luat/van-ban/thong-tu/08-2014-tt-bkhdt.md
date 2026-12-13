@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T14:57:24.936045717+00:00
   - Điều 9. Quy định chi tiết nội dung thanh tra chuyên ngành trong lĩnh vực doanh nghiệp và đăng ký kinh doanh
   - Điều 10. Quy định chi tiết nội dung thanh tra chuyên ngành trong lĩnh vực hợp tác xã, liên hiệp hợp tác xã
   - Điều 11. Đề cương yêu cầu đối tượng thanh tra báo cáo
-- **Chương III. CHẾ ĐỘ THÔNG TIN, BÁO CÁO CÔNG TÁC THANH TRA CHUYÊN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ**
+- **Chương III. CHẾ ĐỘ THỄNG TIN, BÁO CÁO CỄNG TÁC THANH TRA CHUYẤN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ**
   - Điều 12. Quy định về việc gửi kết luận thanh tra chuyên ngành Kế hoạch và Đầu tư
   - Điều 13. Quy định về báo cáo thanh tra chuyên ngành kế hoạch và đầu tư
   - Điều 14. Quy định về báo cáo công tác thanh tra, giải quyết khiếu nại, tố cáo, phòng, chống tham nhũng
@@ -323,7 +323,7 @@ _08/2014/TT-BKHĐT · Chương II_
 
 Đề cương yêu cầu đối tượng thanh tra báo cáo thực hiện theo Phụ lục số I ban hành kèm theo Thông tư này.
 
-### Chương III. CHẾ ĐỘ THÔNG TIN, BÁO CÁO CÔNG TÁC THANH TRA CHUYÊN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ
+### Chương III. CHẾ ĐỘ THỄNG TIN, BÁO CÁO CỄNG TÁC THANH TRA CHUYẤN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ
 
 ##### Điều 12. Quy định về việc gửi kết luận thanh tra chuyên ngành Kế hoạch và Đầu tư
 
@@ -417,7 +417,7 @@ Phụ lục II: Đề cương báo cáo công tác thanh tra chuyên ngành tron
 
 Khái quát tình hình chung của đơn vị có ảnh hưởng trực tiếp đến công tác thanh tra; tóm tắt chương trình, kế hoạch thanh tra đã được phê duyệt.
 
-I. TÌNH HÌNH VÀ KẾT QUẢ THỰC HIỆN CÔNG TÁC THANH TRA CHUYÊN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ
+I. TÈNH HÈNH VÀ KẾT QUẢ THỰC HIỆN CỄNG TÁC THANH TRA CHUYẤN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ
 
 1. Tình hình triển khai các cuộc thanh tra chuyên ngành:
 

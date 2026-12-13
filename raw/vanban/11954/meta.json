@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11954",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11954&classid=1",
+  "fetched_at": "2026-12-13T19:21:37.992508457Z",
+  "page_sha256": "724b0a605f615698156e30123d013cccea79163351bbdbe5e4227792c4a6ba8c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "65/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức, hoạt động tư vấn pháp luật"
+  },
+  "files": [
+    {
+      "name": "12248_nd65cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12248_nd65cp.rtf",
+      "path": "raw/vanban/11954/12248_nd65cp.rtf",
+      "sha256": "03383777a34531fe79ba106fe7464c7fa37d1b2baf7d2c1c8b9b4172121e4cd0",
+      "bytes": 85651,
+      "content_type": "text/rtf"
+    }
+  ]
+}

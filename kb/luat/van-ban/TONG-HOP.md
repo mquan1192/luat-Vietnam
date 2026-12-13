@@ -7,18 +7,20 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 13/12/2026 12:23 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
 
 - Văn bản ban hành gần nhất trong kho: 30/11/2026
-- Văn bản ban hành sớm nhất trong kho: 04/01/1992
-- Tổng số văn bản: 5.175
-- Tổng số điều đã tách: 174.760
-- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 62
+- Văn bản ban hành sớm nhất trong kho: 01/01/1955
+- Tổng số văn bản: 6.060
+- Tổng số điều đã tách: 190.615
+- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 66
 
 ## Trạng thái theo nguồn và loại
 
 | Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |
 |---|---|---|---|---|
 | congbao | Luật | 13/12/2026 12:23 (giờ VN) | 13/12/2026 12:23 (giờ VN) | 574 |
-| congbao | Nghị định | 13/12/2026 21:06 (giờ VN) | 13/12/2026 21:06 (giờ VN) | 2759 |
+| congbao | Nghị định | 13/12/2026 21:06 (giờ VN) | 13/12/2026 21:06 (giờ VN) | 3642 |
 | congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 13/12/2026 13:25 (giờ VN) | 13/12/2026 13:25 (giờ VN) | 612 |
+| vanban | Chính phủ | 14/12/2026 01:59 (giờ VN) | 14/12/2026 01:59 (giờ VN) | 0 |
+| vanban | Hội đồng Chính phủ | 14/12/2026 02:40 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
 | vanban | Quốc hội | 13/12/2026 18:33 (giờ VN) | 13/12/2026 18:33 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu

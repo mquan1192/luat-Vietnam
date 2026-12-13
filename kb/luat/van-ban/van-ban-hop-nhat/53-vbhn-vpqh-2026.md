@@ -75,7 +75,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 35. Sử dụng đất, khu vực biển, hạ tầng kỹ thuật trong hoạt động khoáng sản
   - Điều 36. Sử dụng nước, xả thải vào nguồn nước trong hoạt động khoáng sản
 - **Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN, CHẾ BIẾN KHOÁNG SẢN**
-- **Mục 1. THĂM DÒ KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III**
+- **Mục 1**
   - Điều 37. Tổ chức, cá nhân thăm dò khoáng sản
   - Điều 38. Điều kiện của tổ chức kinh doanh dịch vụ thăm dò khoáng sản
   - Điều 39. Lựa chọn tổ chức, cá nhân thăm dò khoáng sản ở khu vực không đấu giá quyền khai thác khoáng sản
@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 50. Công nhận kết quả thăm dò khoáng sản
   - Điều 51. Thẩm quyền công nhận kết quả thăm dò khoáng sản
   - Điều 52. Thu hồi, chấm dứt hiệu lực giấy phép thăm dò khoáng sản
-- **Mục 2. KHAI THÁC KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III**
+- **Mục 2. KHAI THÁC KHOÁNG SẢN NHỂM I, NHỂM II, NHỂM III**
   - Điều 53. Điều kiện đối với tổ chức, cá nhân được cấp giấy phép khai thác khoáng sản
   - Điều 54. Khu vực khai thác khoáng sản, diện tích khu vực thực hiện dự án đầu tư khai thác khoáng sản
   - Điều 55. Nguyên tắc cấp giấy phép khai thác khoáng sản
@@ -137,7 +137,7 @@ fetched_at: 2026-12-13T05:40:46.211502474+00:00
   - Điều 85b. Quy hoạch khoáng sản, chiến lược quốc gia về đất hiếm
   - Điều 85c. Dự trữ, bảo vệ khoáng sản đất hiếm
   - Điều 85d. Thăm dò, khai thác khoáng sản đất hiếm
-- **Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN**
+- **Chương VIII**
   - Điều 86. Nguyên tắc hoạt động thăm dò, khai thác, thu hồi cát, sỏi lòng sông, lòng hồ và khu vực biển
   - Điều 87. Nguyên tắc cấp giấy phép thăm dò, khai thác cát, sỏi lòng sông, lòng hồ, khu vực biển
   - Điều 88. Quyền và nghĩa vụ của tổ chức, cá nhân khai thác, cát, sỏi lòng sông, lòng hồ, khu vực biển
@@ -988,7 +988,9 @@ _53/VBHN-VPQH · Chương V > Mục 3_
 
 ### Chương VI. HOẠT ĐỘNG KHOÁNG SẢN, THU HỒI KHOÁNG SẢN, CHẾ BIẾN KHOÁNG SẢN
 
-#### Mục 1. THĂM DÒ KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III
+#### Mục 1
+
+THĂM Dề KHOÁNG SẢN NHỂM I, NHỂM II, NHỂM III
 
 ##### Điều 37. Tổ chức, cá nhân thăm dò khoáng sản
 
@@ -1318,7 +1320,7 @@ e) Theo bản án, quyết định của Tòa án, phán quyết trọng tài.
 
 5. Chính phủ quy định chi tiết khoản 4 Điều này; quy định hồ sơ, trình tự, thủ tục thu hồi giấy phép thăm dò khoáng sản.
 
-#### Mục 2. KHAI THÁC KHOÁNG SẢN NHÓM I, NHÓM II, NHÓM III
+#### Mục 2. KHAI THÁC KHOÁNG SẢN NHỂM I, NHỂM II, NHỂM III
 
 ##### Điều 53. Điều kiện đối với tổ chức, cá nhân được cấp giấy phép khai thác khoáng sản
 
@@ -2232,7 +2234,11 @@ _53/VBHN-VPQH · Chương VII > Mục 2_
 
 4. Chính phủ quy định chi tiết Điều này.
 
-### Chương VIII. QUẢN LÝ CÁT, SỎI LÒNG SÔNG, LÒNG HỒ VÀ KHU VỰC BIỂN
+### Chương VIII
+
+QUẢN Lí CÁT, SỎI LỀNG SỄNG, LỀNG HỒ
+
+VÀ KHU VỰC BIỂN
 
 ##### Điều 86. Nguyên tắc hoạt động thăm dò, khai thác, thu hồi cát, sỏi lòng sông, lòng hồ và khu vực biển
 

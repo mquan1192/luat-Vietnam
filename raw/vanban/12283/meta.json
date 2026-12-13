@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12283",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12283&classid=1",
+  "fetched_at": "2026-12-13T19:19:47.724485642Z",
+  "page_sha256": "22ba8bc990ef8bb667f228c19244e16d46bbecd8dab653f07f49ac9c5c57f2c8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "119/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập, thị trấn thuộc các huyện Chợ Mới, Tri Tôn, Tịnh Biên và Phú Tân, tỉnh An Giang"
+  },
+  "files": [
+    {
+      "name": "12603_nd119cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12603_nd119cp.rtf",
+      "path": "raw/vanban/12283/12603_nd119cp.rtf",
+      "sha256": "54c2b4c583b32471feadbdea95da0fc658e71ac0513798ba7cd8cb65db7b4789",
+      "bytes": 12641,
+      "content_type": "text/rtf"
+    }
+  ]
+}

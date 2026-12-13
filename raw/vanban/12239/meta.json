@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12239",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12239&classid=1",
+  "fetched_at": "2026-12-13T19:20:07.594570118Z",
+  "page_sha256": "d7db5303cb20cac7df9d2ec208cc1e20a0390257645c287e7ec7c2db217442c3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "109/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về bảo tồn và phát triển bền vững các vùng đất ngập nước"
+  },
+  "files": [
+    {
+      "name": "12559_nd109cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12559_nd109cp.rtf",
+      "path": "raw/vanban/12239/12559_nd109cp.rtf",
+      "sha256": "7009fd0b076f6a75c5fa8fcacfe213a057b6bdc20333709229aea26ddc70ce9d",
+      "bytes": 66228,
+      "content_type": "text/rtf"
+    }
+  ]
+}

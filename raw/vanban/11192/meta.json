@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11192",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11192&classid=1",
+  "fetched_at": "2026-12-13T19:25:16.139376855Z",
+  "page_sha256": "4768ab4324085bd0133a02160d822d196bf36a97a5e04355c6141d52c8ff48e3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "91/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "11456_nd91cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11456_nd91cp.rtf",
+      "path": "raw/vanban/11192/11456_nd91cp.rtf",
+      "sha256": "0856af833d62a6b392f13c51c313c20b0d5dacefcb5a0fbf06a4e4dee78a9526",
+      "bytes": 27976,
+      "content_type": "text/rtf"
+    }
+  ]
+}

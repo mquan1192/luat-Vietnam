@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14995",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14995&classid=1",
+  "fetched_at": "2026-12-13T19:05:05.604999330Z",
+  "page_sha256": "ce18a1ae99d101a260de756943576c667686636fa8d87e21b6e63fa56a2b8c67",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "144/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về công tác phối hợp giữa các cơ quan hành chính nhà nước trong xây dựng và kiểm tra việc thực hiện chính sách, chiến lược, quy hoạch, kế hoạch"
+  },
+  "files": [
+    {
+      "name": "15498_nd144cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15498_nd144cp.rtf",
+      "path": "raw/vanban/14995/15498_nd144cp.rtf",
+      "sha256": "f299734d6e7494cdda4c0cdc341af1eb37f94ecdbcf1a3facbb7876e186a4822",
+      "bytes": 100416,
+      "content_type": "text/rtf"
+    }
+  ]
+}

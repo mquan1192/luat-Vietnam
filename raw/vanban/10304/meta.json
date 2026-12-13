@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10304",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10304&classid=1",
+  "fetched_at": "2026-12-13T19:27:44.304003318Z",
+  "page_sha256": "d0d58bb16a4f1f55f3d2e4f0d3c8e29723da0712aa6846591a6a45794f7e3ab8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/01/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính thị xã Tuy Hoà để thành lập huyện Phú Hoà và thị xã Tuy Hoà, tỉnh Phú Yên"
+  },
+  "files": [
+    {
+      "name": "10516_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10516_nd15cp.rtf",
+      "path": "raw/vanban/10304/10516_nd15cp.rtf",
+      "sha256": "593fdde78cc978aa922ea002e6b59217668e61fbc81be3d7b23fcf9fbd53eeb4",
+      "bytes": 10871,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10516_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10516_nd15cp.rtf",
+      "path": "raw/vanban/10304/10516_nd15cp.rtf",
+      "sha256": "593fdde78cc978aa922ea002e6b59217668e61fbc81be3d7b23fcf9fbd53eeb4",
+      "bytes": 10871,
+      "content_type": "text/rtf"
+    }
+  ]
+}

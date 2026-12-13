@@ -71,7 +71,7 @@ fetched_at: 2026-12-13T06:06:54.405915936+00:00
   - Điều 36. Con dấu của doanh nghiệp
   - Điều 37. Văn phòng đại diện, chi nhánh và địa điểm kinh doanh của doanh nghiệp
 - **Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN**
-- **Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
+- **Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN**
   - Điều 38. Công ty trách nhiệm hữu hạn hai thành viên trở lên
   - Điều 39. Thực hiện góp vốn và cấp giấy chứng nhận phần vốn góp
   - Điều 40. Sổ đăng ký thành viên
@@ -882,7 +882,7 @@ _06/VBHN-VPQH · Chương II_
 
 ### Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
-#### Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
+#### Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN
 
 ##### Điều 38. Công ty trách nhiệm hữu hạn hai thành viên trở lên
 

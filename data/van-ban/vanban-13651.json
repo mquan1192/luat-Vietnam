@@ -1,0 +1,53 @@
+{
+  "id": "vanban-13651",
+  "so_ky_hieu": "204/2004/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2004-12-14",
+  "trich_yeu": "Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13651&classid=1",
+    "fetched_at": "2026-12-13T19:10:30.709769949Z",
+    "page_sha256": "ae8ff3865a67f0c9b2dc67d3c0514cc525fcfd6bc036276e0c956ff316a0f7aa",
+    "files": [
+      {
+        "name": "14047_nd204cp01.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14047_nd204cp01.rtf",
+        "path": "raw/vanban/13651/14047_nd204cp01.rtf",
+        "sha256": "b1b4d1bec365c1289b6a89e2932627e4b3b99011fd0500945d2640a99b98e37c",
+        "bytes": 205824,
+        "content_type": "text/rtf"
+      },
+      {
+        "name": "14048_nd204cp02.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14048_nd204cp02.rtf",
+        "path": "raw/vanban/13651/14048_nd204cp02.rtf",
+        "sha256": "be5e264836ef86e910ef16274065c04a65861612fd6668061bd0fcf5821f03c2",
+        "bytes": 107788,
+        "content_type": "text/rtf"
+      },
+      {
+        "name": "14049_nd204cp03.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14049_nd204cp03.rtf",
+        "path": "raw/vanban/13651/14049_nd204cp03.rtf",
+        "sha256": "63acfd9c1739e2f7ec9b122ea0e926392ecdca330e2877a27085057ce29c0d91",
+        "bytes": 117181,
+        "content_type": "text/rtf"
+      },
+      {
+        "name": "14050_nd204cp04.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14050_nd204cp04.rtf",
+        "path": "raw/vanban/13651/14050_nd204cp04.rtf",
+        "sha256": "5c0552d2d829cad4b99e4b478ad3a661c719f25102975deaf8832086f651e4cf",
+        "bytes": 92564,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/204-2004-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

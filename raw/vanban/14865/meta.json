@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14865",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14865&classid=1",
+  "fetched_at": "2026-12-13T19:05:58.554654525Z",
+  "page_sha256": "de6809c9b85e401db5e3db240ae84b2d5636a3ce01f7e6b4da3a5ef9246c48ee",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "117/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "15360_nd117cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15360_nd117cp.rtf",
+      "path": "raw/vanban/14865/15360_nd117cp.rtf",
+      "sha256": "f79ed21dfa094ff096060976787d519b74951f938526b5df57eeedc9fd11f9cb",
+      "bytes": 34794,
+      "content_type": "text/rtf"
+    }
+  ]
+}

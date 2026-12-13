@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10788",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10788&classid=1",
+  "fetched_at": "2026-12-13T19:26:06.808128875Z",
+  "page_sha256": "ac544cfbf9fff7ef796e46889c5814c99fa4c41a7ff29740801731b3b764226d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/2002/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về định mức hành lý của người xuất cảnh, nhập cảnh và quà biếu, tặng nhập khẩu được miễn thuế"
+  },
+  "files": [
+    {
+      "name": "11008_nd66cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11008_nd66cp.rtf",
+      "path": "raw/vanban/10788/11008_nd66cp.rtf",
+      "sha256": "c38f1002ac93064250cba71012105fcd6423de96d3fce568eeaf0088ba4c3ae0",
+      "bytes": 34975,
+      "content_type": "text/rtf"
+    }
+  ]
+}

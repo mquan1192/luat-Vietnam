@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12014",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12014&classid=1",
+  "fetched_at": "2026-12-13T19:21:20.421385899Z",
+  "page_sha256": "bc55628e56a9c8910f65ea5422f27a9d5d5e8c800fc1fc310d32be8e85bc3c0c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "75/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Bưu chính, Viễn thông và Công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "12326_nd75cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12326_nd75cp.rtf",
+      "path": "raw/vanban/12014/12326_nd75cp.rtf",
+      "sha256": "236debd5b6807ac854fc10aa40fd6c202d716faafa7e838d15ee04227d8d6c1f",
+      "bytes": 27953,
+      "content_type": "text/rtf"
+    }
+  ]
+}

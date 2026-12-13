@@ -225,7 +225,11 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM CỦA BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN TRONG CÔNG TÁC BẢO VỆ VẬN CHUYỂN HÀNG ĐẶC BIỆT"
+      "tieu_de": "TRÁCH NHIỆM CỦA BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ CƠ QUAN,",
+      "noi_dung": [
+        "TỔ CHỨC, CÁ NHÂN Cể LIẤN QUAN TRONG CỄNG TÁC",
+        "BẢO VỆ VẬN CHUYỂN HÀNG ĐẶC BIỆT"
+      ]
     },
     {
       "kind": "dieu",

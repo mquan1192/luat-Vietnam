@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12935&classid=1",
+  "fetched_at": "2026-12-13T19:13:31.919234472Z",
+  "page_sha256": "61d9c091200f622397d846fa295f4b1ccd48c084e477806c24602e8a17f7a21c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "118/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 54/1000/NĐ-CP ngày 08 tháng 7 năm 1999 của Chính phủ về bảo vệ an toàn lưới điện cao áp"
+  },
+  "files": [
+    {
+      "name": "13301_nd118cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13301_nd118cp.rtf",
+      "path": "raw/vanban/12935/13301_nd118cp.rtf",
+      "sha256": "13acd49f8368d517626ff0d859cac45f289f9e5db7070b47491c436e56868d48",
+      "bytes": 35770,
+      "content_type": "text/rtf"
+    }
+  ]
+}

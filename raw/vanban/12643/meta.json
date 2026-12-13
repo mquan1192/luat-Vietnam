@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12643&classid=1",
+  "fetched_at": "2026-12-13T19:15:58.816517672Z",
+  "page_sha256": "3b2abb44bbc5bbb01073586893911581d6b8f477369d3ff6ff2cf65f4673b22d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lâm Đồng nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12972_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12972_nd54cp.rtf",
+      "path": "raw/vanban/12643/12972_nd54cp.rtf",
+      "sha256": "02968a7e000346e21c2b8cd075081996ec128ce7eadf52c431e9cdcb90932d89",
+      "bytes": 35511,
+      "content_type": "text/rtf"
+    }
+  ]
+}

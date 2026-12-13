@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13034",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13034&classid=1",
+  "fetched_at": "2026-12-13T19:12:39.911948138Z",
+  "page_sha256": "f5b76f27918bea40e2a0eb4bd649b73041f65c2abcf74d5d52b6913dd8ad1df0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "141/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thể dục, thể thao"
+  },
+  "files": [
+    {
+      "name": "13411_nd141cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13411_nd141cp.rtf",
+      "path": "raw/vanban/13034/13411_nd141cp.rtf",
+      "sha256": "c2950ad83a6b7d55d0d5330e6d455567d4ce4d89beac7448f911e8873f993331",
+      "bytes": 63682,
+      "content_type": "text/rtf"
+    }
+  ]
+}

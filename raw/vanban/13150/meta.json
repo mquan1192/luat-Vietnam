@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13150",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13150&classid=1",
+  "fetched_at": "2026-12-13T19:12:24.468129921Z",
+  "page_sha256": "f8294b6ba0a19363c6e9b2c8389bf0b487ebfe6ab55b6f8f2733a99eb360eb79",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "148/2004/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung khoản 1 Điều 7 Nghị định số 158/2003/NĐ-CP ngày 10 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành Luật Thuế giá trị gia tăng và Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "13529_nd148cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13529_nd148cp.rtf",
+      "path": "raw/vanban/13150/13529_nd148cp.rtf",
+      "sha256": "73b4821fe9677efa290beb6a4256f40665e42c63e79813b5f686b8b75d552ffa",
+      "bytes": 19284,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12780",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12780&classid=1",
+  "fetched_at": "2026-12-13T19:13:53.997407191Z",
+  "page_sha256": "b516c4e962b01a8b177008a9d713b7387bcaa535a734dc968394344a1f741bd0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "108/2004/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn kê khai tài sản đối với những người ứng cử đại biểu Hội đồng nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "13114_nd108cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13114_nd108cp.rtf",
+      "path": "raw/vanban/12780/13114_nd108cp.rtf",
+      "sha256": "5c7de8502ada86a1852750f81bf2bb94a0057db7260e2914a644d69a99f7454d",
+      "bytes": 10474,
+      "content_type": "text/rtf"
+    }
+  ]
+}

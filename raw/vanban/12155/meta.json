@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12155&classid=1",
+  "fetched_at": "2026-12-13T19:20:49.658264147Z",
+  "page_sha256": "9d8052b5ea42ffa6fbd2d68a3ded014f023028be63e0371ebfb128a5993e7fe9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "90/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Uỷ ban Chứng khoán Nhà nước"
+  },
+  "files": [
+    {
+      "name": "12471_nd90cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12471_nd90cp.rtf",
+      "path": "raw/vanban/12155/12471_nd90cp.rtf",
+      "sha256": "5fb79fac1d09e51879c80e80c582395989caaa3bbc43e6ff3072d624854654ac",
+      "bytes": 18541,
+      "content_type": "text/rtf"
+    }
+  ]
+}

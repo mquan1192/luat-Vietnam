@@ -1950,7 +1950,7 @@ Mục 1
 
 THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;
 
-TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN,
+TIẤU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN Kấ BIẤN,
 
 TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
 

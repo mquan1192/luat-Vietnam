@@ -41,7 +41,7 @@ fetched_at: 2026-12-13T15:30:43.394279502+00:00
   - Điều 4. Cơ sở vật chất
   - Điều 5. Giáo viên, báo cáo viên, huấn luyện viên
   - Điều 6. Giáo trình, tài liệu
-- **Chương III. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP PHÉP, XÁC NHẬN ĐĂNG KÝ, ĐÌNH CHỈ, THU HỒI GIẤY PHÉP HOẠT ĐỘNG GIÁO DỤC KỸ NĂNG SỐNG VÀ HOẠT ĐỘNG GIÁO DỤC NGOÀI GIỜ CHÍNH KHÓA**
+- **Chương III. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP PHẪP, XÁC NHẬN ĐĂNG Kí, ĐÌNH CHỈ, THU HỒI GIẤY PHẪP HOẠT ĐỘNG GIÁO DỤC KỸ NĂNG SỐNG VÀ HOẠT ĐỘNG GIÁO DỤC NGOÀI GIỜ CHÍNH KHỂA**
   - Điều 7. Thẩm quyền, hồ sơ, trình tự, thủ tục cấp phép hoạt động
   - Điều 8. Thẩm quyền, hồ sơ, trình tự, thủ tục xác nhận đăng ký hoạt động
   - Điều 9. Đình chỉ hoạt động
@@ -165,7 +165,7 @@ Có đủ giáo trình, tài liệu do Bộ Giáo dục và Đào tạo ban hàn
 
 Nếu giáo trình, tài liệu tự lựa chọn hoặc tự xây dựng thì phải được cơ quan có thẩm quyền cấp phép hoạt động hoặc cơ quan xác nhận đăng ký hoạt động theo quy định tại Điều 7, Điều 8 của Quy định này chấp thuận; đảm bảo yêu cầu, có nội dung phù hợp với thuần phong mỹ tục Việt Nam, không trái với các quy định của pháp luật.
 
-### Chương III. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP PHÉP, XÁC NHẬN ĐĂNG KÝ, ĐÌNH CHỈ, THU HỒI GIẤY PHÉP HOẠT ĐỘNG GIÁO DỤC KỸ NĂNG SỐNG VÀ HOẠT ĐỘNG GIÁO DỤC NGOÀI GIỜ CHÍNH KHÓA
+### Chương III. THẨM QUYỀN, HỒ SƠ, THỦ TỤC CẤP PHẪP, XÁC NHẬN ĐĂNG Kí, ĐÌNH CHỈ, THU HỒI GIẤY PHẪP HOẠT ĐỘNG GIÁO DỤC KỸ NĂNG SỐNG VÀ HOẠT ĐỘNG GIÁO DỤC NGOÀI GIỜ CHÍNH KHỂA
 
 ##### Điều 7. Thẩm quyền, hồ sơ, trình tự, thủ tục cấp phép hoạt động
 

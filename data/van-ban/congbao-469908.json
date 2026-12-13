@@ -359,8 +359,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ THỨC ĂN THỦY SẢN, SẢN PHẨM XỬ LÝ MÔI TRƯỜNG NUÔI TRỒNG THỦY SẢN",
-      "vi_tri": "Chương II"
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ THỨC ĂN THỦY SẢN, SẢN PHẨM",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "XỬ Lí MỄI TRƯỜNG NUỄI TRỒNG THỦY SẢN"
+      ]
     },
     {
       "kind": "dieu",

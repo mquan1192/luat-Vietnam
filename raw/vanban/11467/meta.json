@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11467",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11467&classid=1",
+  "fetched_at": "2026-12-13T19:24:18.762164673Z",
+  "page_sha256": "a0f21c7209445915fa1e7ae614fdee091094e9643aa069362fe74b4cd7b99c17",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/01/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về hợp tác quốc tế trong lĩnh vực phòng, chống ma tuý"
+  },
+  "files": [
+    {
+      "name": "11741_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11741_nd5cp.rtf",
+      "path": "raw/vanban/11467/11741_nd5cp.rtf",
+      "sha256": "6882cf21b28706a1b3e271c40fdd5c231cca8edc434c8064d528099f529d6222",
+      "bytes": 46001,
+      "content_type": "text/rtf"
+    }
+  ]
+}

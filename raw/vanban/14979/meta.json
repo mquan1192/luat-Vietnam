@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14979",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14979&classid=1",
+  "fetched_at": "2026-12-13T19:05:21.195725223Z",
+  "page_sha256": "ae30b22b7d653b569fc18c62e188b8834adda2b457ab48db64abc3e641393b0b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "138/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra văn hoá - thông tin"
+  },
+  "files": [
+    {
+      "name": "15481_nd138cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15481_nd138cp.rtf",
+      "path": "raw/vanban/14979/15481_nd138cp.rtf",
+      "sha256": "dd8c6436fe4759f0e8e546bfddba4a6c25946931e20de572d6d4c767aeb863aa",
+      "bytes": 50935,
+      "content_type": "text/rtf"
+    }
+  ]
+}

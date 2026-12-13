@@ -1,0 +1,192 @@
+{
+  "id": "vanban-2485",
+  "so_ky_hieu": "389/TTg",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1959-01-01",
+  "trich_yeu": "Nghị định Quy định việc cấp hộ chiếu",
+  "nguoi_ky": "Phạm Văn Đồng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2485&classid=1",
+    "fetched_at": "2026-12-13T19:38:28.669868917Z",
+    "page_sha256": "63139ab1bbc176df15e82e03e4d0ec45b35588de9b6c9f8c96a7447022ea9d60",
+    "files": [
+      {
+        "name": "2485_nd389cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2485_nd389cp.rtf",
+        "path": "raw/vanban/2485/2485_nd389cp.rtf",
+        "sha256": "7c2af91e3799f87f99becfb94b14994fef9d39bebe3838b6f9054f64330621db",
+        "bytes": 12311,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/389-ttg-1959.md",
+  "so_dieu": 14,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Thủ tướng Chính phủ Số 389/TTg ngày 27 tháng 10 năm 1959 Quy định việc cấp hộ chiếu",
+        "Thủ tướng Chính phủ",
+        "Theo đề nghị của các ông Bộ trưởng Bộ Ngoại giao và Bộ Công an;",
+        "Nghị định"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "noi_dung": [
+        "Điều khoản chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Công dân nước Việt Nam dân chủ cộng hoà đi ra nước ngoài phải mang theo hộ chiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Hộ chiếu có ba loại:",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "- Hộ chiếu ngoại giao;",
+        "- Hộ chiếu công vụ;",
+        "- Hộ chiếu phổ thông;",
+        "Ngoài ra có những giấy tờ được coi có giá trị như hộ chiếu do Bộ Ngoại giao và Bộ Công an quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Hộ chiếu ngoại giao và hộ chiếu công vụ chỉ cấp riêng cho từng người.",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Hộ chiếu phổ thông có thể cấp riêng cho từng người hoặc cấp cho tập thể nhiều người đi thành đoàn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Hộ chiếu chỉ cấp cho công dân nước Việt Nam dân chủ cộng hoà từ 18 tuổi chẵn trở lên.",
+        "Những trẻ em dưới 12 tuổi chẵn cùng đi với cha mẹ hoặc người đỡ đầu sẽ được ghi chung vào hộ chiếu của cha hoặc mẹ hoặc của người đỡ đầu.",
+        "Những người từ 12 đến 18 tuổi sẽ được cấp một loại giấy coi như hộ chiếu."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "Cơ quan cấp hộ chiếu"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Bộ Ngoại giao cấp hộ chiếu ngoại giao, hộ chiếu công vụ và hộ chiếu phổ thông cho những người đi việc công.",
+        "Bộ Công an cấp hộ chiếu phổ thông cho những người đi việc tư, Bộ Công an có thể uỷ quyền này cho Sở hoặc Ty Công an trong những trường hợp xét cần thiết.",
+        "Đối với công dân Việt Nam ở nước ngoài, các cơ quan đại diện ngoại giao của nước Việt Nam dân chủ cộng hoà cấp.",
+        "- Hộ chiếu phổ thông",
+        "- Hộ chiếu ngoại giao và hộ chiếu công vụ theo uỷ nhiệm của Bộ Ngoại giao."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "Hiệu lực của hộ chiếu"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Hộ chiếu riêng cho từng người có thể cấp cho một thời hạn nhiều nhất là 3 năm và có thể được gia hạn một hay nhiều lần. Kể cả những lần gia hạn, thời hạn của hộ chiếu không được quá 5 năm kể từ ngày cấp hộ chiếu.",
+        "Hộ chiếu tập thể có thể cấp trong một thời hạn nhiều nhất là 18 tháng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Hộ chiếu chỉ có giá trị để đi đến những nước có ghi trong hộ chiếu.",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Mỗi khi xét cần, cơ quan cấp hộ chiếu có thể tuyên bố hộ chiếu hết giá trị và ra lệnh thu hồi hộ chiếu. Lệnh thu hồi hộ chiếu phải được thi hành ngay.",
+        "Trong trường hợp khẩn cấp, cơ quan đại diện ngoại giao hoặc cơ quan lãnh sự của nước Việt Nam dân chủ cộng hoà ở nước ngoài có thể tạm giữ hộ chiếu lại và đề nghị cơ quan cấp hộ chiếu huỷ bỏ hộ chiếu ấy."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
+        "Nhiệm vụ người được cấp hộ chiếu"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Người được cấp hộ chiếu phổ thông phải nộp một số tiền làm thủ tục phí. Thủ tục phí và cách thức thu thủ tục phí do Bộ Ngoại giao, Bộ Công an và Bộ Tài chính ấn định.",
+        "Điêu 10: Ngưòi có hộ chiếu phải mang hộ chiếu theo mình, không được cho mượn hoặc nhờ người khác giữ hộ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Khi ra đến nước ngoài, người mang hộ chiếu phải báo cho cơ quan đại diện ngoại giao hoặc cơ quan lãnh sự của nước Việt Nam dân chủ cộng hoà ở nước đó biết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Khi ở nước ngoài về, trong thời hạn 7 ngày người mang hộ chiếu phải nộp lại cho cơ quan đã cấp hộ chiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Khi đánh mất hộ chiếu, người đương sự phải khai báo theo thể lệ do Bộ Ngoại giao và Bộ Công an quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Người nào dùng hoặc làm hộ chiếu giả mạo, tự ý đổi những điều ghi trong hộ chiếu, cho mượn hộ chiếu, sử dụng hộ chiếu của người khác sẽ bị truy tố trước pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Các ông Bộ trưởng Bộ Ngoại giao, Bộ Công an và Bộ Tài chính chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "vanban-2373",
+  "so_ky_hieu": "982/TTg",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1956-01-01",
+  "trich_yeu": "Nghị định Thành lập cục cảnh sát nhân dân thuộc Bộ Công an",
+  "nguoi_ky": "Phan Kế Toại",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2373&classid=1",
+    "fetched_at": "2026-12-13T19:39:38.329946528Z",
+    "page_sha256": "4b58d8780e50378db14ceeb0e410df16ba93e1c96435666939bc6ddcfe8c1d6b",
+    "files": [
+      {
+        "name": "2373_nd982cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2373_nd982cp.rtf",
+        "path": "raw/vanban/2373/2373_nd982cp.rtf",
+        "sha256": "6387342345a9cdfbafb83dac61c914a975da5adb2938d838ffa1de8816594401",
+        "bytes": 6944,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/982-ttg-1956.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Thủ tướng Chính phủ Số 982/TTG, ngày 28-7-1956",
+        "Thành lập Cục Cảnh sát nhân dân thuộc Bộ Công an",
+        "Thủ tướng Chính phủ",
+        "Xét nhu cầu công tác;",
+        "Theo đề nghị của Ông Bộ trưởng Bộ Công an.",
+        "Nghị định"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập Cục Cảnh sát nhân dân thuộc Bộ Công an để thống nhất việc xây dựng, quản lý, huấn luyện, giáo dục các loại cảnh sát nhân dân trong toàn quốc về nghiệp vụ, chính trị, quân sự, văn hoá.",
+        "Cảnh sát nhân dân gồm có cảnh sát hành chính (hộ tịch, giao thông, cứu hoả), cảnh sát kinh tế, cảnh sát vũ trang.",
+        "Tổ chức cụ thể của ngành cảnh sát nhân dân trong toàn quốc do Ông Bộ trưởng Bộ Công an quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Việc canh gác các trại giam và trại lao cải hiện do bộ đội cảnh vệ phụ trách, nay giao cho cảnh sát nhân dân phụ trách."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Cảnh sát nhân dân là lực lượng vũ trang và nửa vũ trang thuộc biên chế ngành Công an.",
+        "Cảnh sát viên được hưởng lương và phụ cấp như công chức và được cấp phát quần áo, vũ khí và những thứ trang bị khác theo tiêu chuẩn và kiểu mẫu thống nhất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Chi tiết thi hành nghị định này do các Ông Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Nội vụ và Bộ trưởng Bộ Tài chính quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Các Ông Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Nội vụ và Bộ trưởng Bộ Tài chính chịu trách nhiệm thi hành nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6731",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6731&classid=1",
+  "fetched_at": "2026-12-13T19:33:12.263864465Z",
+  "page_sha256": "9d7ff4de350599822e197fc1a3cb31f6cb25f39e6cad71dcf8c878814527dc00",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "78/CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ và kiểm dịch thực vật"
+  },
+  "files": [
+    {
+      "name": "6755_nd78cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/6755_nd78cp.rtf",
+      "path": "raw/vanban/6731/6755_nd78cp.rtf",
+      "sha256": "68d2f1d5c730e43e0c9a1fd112c0035a3f8b9d892a10d14b213fc482a5a81ced",
+      "bytes": 47509,
+      "content_type": "text/rtf"
+    }
+  ]
+}

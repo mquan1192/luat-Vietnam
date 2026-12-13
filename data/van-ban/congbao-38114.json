@@ -388,8 +388,12 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHƯƠNG TRÌNH, GIÁO TRÌNH ĐÀO TẠO; CHƯƠNG TRÌNH BỒI DƯỠNG NGHIỆP VỤ SƯ PHẠM GIÁO DỤC NGHỀ NGHIỆP, CHƯƠNG TRÌNH BỒI DƯỠNG TIÊU CHUẨN CHỨC DANH NGHỀ NGHIỆP VIÊN CHỨC CHUYÊN NGÀNH GIÁO DỤC NGHỀ NGHIỆP; QUY MÔ LỚP HỌC; LIÊN THÔNG, LIÊN KẾT ĐÀO TẠO",
-      "vi_tri": "Chương II"
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHƯƠNG TRÌNH, GIÁO TRÌNH ĐÀO TẠO; CHƯƠNG TRÌNH BỒI DƯỠNG NGHIỆP VỤ SƯ PHẠM",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "GIÁO DỤC NGHỀ NGHIỆP, CHƯƠNG TRÈNH BỒI DƯỠNG TIẤU CHUẨN CHỨC DANH NGHỀ NGHIỆP VIẤN CHỨC CHUYẤN NGÀNH GIÁO DỤC NGHỀ NGHIỆP; QUY Mễ LỚP HỌC;",
+        "LIẤN THỄNG, LIẤN KẾT ĐÀO TẠO"
+      ]
     },
     {
       "kind": "dieu",

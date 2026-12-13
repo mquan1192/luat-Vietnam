@@ -73,7 +73,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CƠ SỞ ĐÀO TẠO NGHỀ CÔNG CHỨNG; HỒ SƠ, TRÌNH TỰ THỦ TỤC BỔ NHIỆM, BỔ NHIỆM LẠI, MIỄN NHIỆM CÔNG CHỨNG VIÊN"
+      "noi_dung": [
+        "CƠ SỞ ĐÀO TẠO NGHẤ̀ CỄNG CHỨNG; Hễ̀ SƠ, TRÌNH TỰ THỦ TỤC Bễ̉ NHIẬ́M, Bễ̉ NHIẬ́M LẠI, MIẤ̃N NHIẬ́M CỄNG CHỨNG VIẤN"
+      ]
     },
     {
       "kind": "dieu",
@@ -729,7 +731,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THỦ TỤC CÔNG CHỨNG, CƠ SỞ DỮ LIỆU CÔNG CHỨNG, LƯU TRỮ HỒ SƠ CÔNG CHỨNG"
+      "tieu_de": "THỦ TỤC CỄNG CHỨNG, CƠ SỞ DỮ LIẬ́U CỄNG CHỨNG, LƯU TRỮ HỒ SƠ CÔNG CHỨNG"
     },
     {
       "kind": "muc",

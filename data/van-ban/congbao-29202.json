@@ -94,7 +94,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NỘI DUNG, ĐIỀU KIỆN TIẾP NHẬN YÊU CẦU GIẢI TRÌNH, TRƯỜNG HỢP TỪ CHỐI YÊU CẦU GIẢI TRÌNH, NỘI DUNG KHÔNG THUỘC PHẠM VI GIẢI TRÌNH VÀ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU TRONG VIỆC THỰC HIỆN TRÁCH NHIỆM GIẢI TRÌNH",
+      "tieu_de": "NỘI DUNG, ĐIỀU KIỆN TIẾP NHẬN YÊU CẦU GIẢI TRÌNH, TRƯỜNG HỢP TỪ CHỐI YẤU CẦU GIẢI TRÈNH, NỘI DUNG KHỄNG THUỘC PHẠM VI GIẢI TRÈNH VÀ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU TRONG VIỆC THỰC HIỆN TRÁCH NHIỆM GIẢI TRÈNH",
       "vi_tri": "Chương II"
     },
     {
@@ -388,8 +388,12 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THỜI HẠN NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN KHÔNG ĐƯỢC THÀNH LẬP, GIỮ CHỨC DANH, CHỨC VỤ QUẢN LÝ, ĐIỀU HÀNH DOANH NGHIỆP TƯ NHÂN, CÔNG TY TRÁCH NHIỆM HỮU HẠN, CÔNG TY CỔ PHẦN, CÔNG TY HỢP DANH, HỢP TÁC XÃ SAU KHI THÔI GIỮ CHỨC VỤ",
-      "vi_tri": "Chương IV"
+      "tieu_de": "THỜI HẠN NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN KHÔNG ĐƯỢC",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "THÀNH LẬP, GIỮ CHỨC DANH, CHỨC VỤ QUẢN Lí, ĐIỀU HÀNH DOANH NGHIỆP TƯ NHÂN, CỄNG TY TRÁCH NHIỆM HỮU HẠN, CỄNG TY CỔ PHẦN, CỄNG TY HỢP DANH, HỢP TÁC XÃ",
+        "SAU KHI THÔI GIỮ CHỨC VỤ"
+      ]
     },
     {
       "kind": "dieu",
@@ -698,7 +702,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CĂN CỨ TẠM ĐÌNH CHỈ CÔNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC; QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI RA QUYẾT ĐỊNH, NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN BỊ TẠM ĐÌNH CHỈ, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC",
+      "tieu_de": "CĂN CỨ TẠM ĐÌNH CHỈ CỄNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CỄNG TÁC KHÁC; QUYỀN VÀ NGHĨA VỤ CỦA NGƯỜI RA QUYẾT ĐỊNH, NGƯỜI CÓ CHỨC VỤ, QUYỀN HẠN BỊ TẠM ĐÌNH CHỈ, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC",
       "vi_tri": "Chương VI"
     },
     {
@@ -757,7 +761,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TRÌNH TỰ, THỦ TỤC, THỜI HẠN TẠM ĐÌNH CHỈ CÔNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC; HỦY BỎ VÀ CÔNG KHAI QUYẾT ĐỊNH HỦY BỎ VIỆC TẠM ĐÌNH CHỈ CÔNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC",
+      "tieu_de": "TRÈNH TỰ, THỦ TỤC, THỜI HẠN TẠM ĐÌNH CHỈ CỄNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC; HỦY BỎ VÀ CÔNG KHAI QUYẾT ĐỊNH HỦY BỎ VIỆC TẠM ĐÌNH CHỈ CÔNG TÁC, TẠM THỜI CHUYỂN VỊ TRÍ CÔNG TÁC KHÁC",
       "vi_tri": "Chương VI"
     },
     {
@@ -1140,7 +1144,10 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "XỬ LÝ TRÁCH NHIỆM NGƯỜI ĐỨNG ĐẦU, CẤP PHÓ CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ KHI ĐỂ XẢY RA THAM NHŨNG VÀ XỬ LÝ VI PHẠM ĐỐI VỚI HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG"
+      "noi_dung": [
+        "XỬ Lí TRÁCH NHIỆM NGƯỜI ĐỨNG ĐẦU, CẤP PHỂ CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ KHI ĐỂ XẢY RA THAM NHŨNG VÀ XỬ Lí VI PHẠM ĐỐI VỚI HÀNH VI KHÁC VI",
+        "PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG"
+      ]
     },
     {
       "kind": "muc",
@@ -1424,7 +1431,7 @@
         "6. Xử lý hồ sơ giao đất, cho thuê đất, thu hồi đất, chuyển mục đích sử dụng đất, đăng ký quyền sử dụng đất, quyền sở hữu, sử dụng tài sản gắn liền với đất.",
         "7. Bán, cho thuê tài sản gắn liền với đất; giao hạn mức đất; quản lý việc áp dụng đền bù, xác định người sử dụng đất thuộc đối tượng bồi thường, được hỗ trợ; mức bồi thường, hỗ trợ trong giải phóng mặt bằng.",
         "8. Xử lý vi phạm về môi trường.",
-        "X. NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+        "X. NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN",
         "1. Cấp giấy cho thuê đất, giao đất; quản lý động vật thuộc danh mục quý hiếm.",
         "2. Kiểm dịch động vật.",
         "3. Kiểm lâm.",

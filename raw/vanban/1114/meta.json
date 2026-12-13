@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1114",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1114&classid=1",
+  "fetched_at": "2026-12-13T19:39:42.686395725Z",
+  "page_sha256": "23fc8c4ea886c26bb537c7952197b34d11bc037bc2e312f5af711ddb7c638d55",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1955",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "532/TTg",
+    "Trích yếu": "Nghị định về việc thành lập Vụ quản lý nhân công"
+  },
+  "files": [
+    {
+      "name": "1114_nd532cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1114_nd532cp.rtf",
+      "path": "raw/vanban/1114/1114_nd532cp.rtf",
+      "sha256": "d2381fb29db1ec0f8154396f9dddb00cbb26448277fe0527cedbf92b8f5b1825",
+      "bytes": 7108,
+      "content_type": "text/rtf"
+    }
+  ]
+}

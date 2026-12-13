@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3832",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3832&classid=1",
+  "fetched_at": "2026-12-13T19:31:44.691219111Z",
+  "page_sha256": "891cb32afa250278d9f8b2e6d7b6732708c2e7fa115232bde00edd00d8beebbb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "24/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Khai thác và Bảo vệ công trình khí tượng thủy văn"
+  },
+  "files": [
+    {
+      "name": "3832_nd24cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3832_nd24cp.rtf",
+      "path": "raw/vanban/3832/3832_nd24cp.rtf",
+      "sha256": "61a6a6f1013fe3c55823398caf87261008de7e95e5da28abefe1cf138f0a3f9c",
+      "bytes": 74838,
+      "content_type": "text/rtf"
+    }
+  ]
+}

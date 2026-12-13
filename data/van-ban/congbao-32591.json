@@ -919,8 +919,11 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "BỔ NHIỆM LẠI, KÉO DÀI THỜI GIAN GIỮ CHỨC VỤ LÃNH ĐẠO, QUẢN LÝ",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Bễ̉ NHIẬ́M LẠI, KẪO DÀI THỜI GIAN GIỮ CHỨC VỤ",
+        "LÃNH ĐẠO, QUẢN LÝ"
+      ]
     },
     {
       "kind": "dieu",
@@ -1466,7 +1469,7 @@
         "| Mối quan hệ | Họ và tên | Ngày, tháng, năm sinh | Quê quán, nghề nghiệp, chức danh, chức vụ, cơ quan, tổ chức công tác, học tập, nơi ở (trong, ngoài nước); thành viên các tổ chức chính trị - xã hội....) |",
         "III. THÔNG TIN VỀ QUÁ TRÌNH ĐÀO TẠO",
         "| Ngày, tháng, năm cấp văn bằng, chứng chỉ | Tên trường, cơ sở đào tạo cấp | Trình độ văn bằng, chứng chỉ | Số hiệu của văn bằng, chứng chỉ | Chuyên ngành đào tạo (ghi theo bảng điểm) | Ngành đào tạo | Hình thức đào tạo | xếp loại bằng, chứng chỉ |",
-        "IV. THÔNG TIN VỀ QUÁ TRÌNH CÔNG TÁC (nếu có)",
+        "IV. THỄNG TIN VỀ QUÁ TRÈNH CỄNG TÁC (nếu cú)",
         "| Từ ngày, tháng, năm đến ngày, tháng, năm | Cơ quan, tổ chức công tác |",
         "V. MIỄN THI NGOẠI NGỮ, TIN HỌC",
         "(Thí sinh thuộc diện miễn thi ngoại ngữ, tin học cần ghi rõ lý do miễn thi ở mục này)",
@@ -1490,8 +1493,8 @@
         "(3) Người viết phiếu tích dấu X vào ô tương ứng ô Nam, Nữ.",
         "Mẫu số 02",
         "Tên Bộ, ngành, địa phương",
-        "SỐ LƯỢNG, CƠ CẤU NGẠCH CÔNG CHỨC CHUYÊN NGÀNH HIỆN CÓ,",
-        "SỐ LƯỢNG CÔNG CHỨC ỨNG VỚI NGẠCH DỰ THI CÒN THIẾU THEO YÊU CẦU CỦA VỊ TRÍ VIỆC LÀM VÀ ĐỀ XUẤT CHỈ TIÊU NÂNG NGẠCH CÔNG CHỨC NĂM .....",
+        "SỐ LƯỢNG, CƠ CẤU NGẠCH CỄNG CHỨC CHUYẤN NGÀNH HIỆN Cể,",
+        "SỐ LƯỢNG CỄNG CHỨC ỨNG VỚI NGẠCH DỰ THI CỀN THIẾU THEO YẤU CẦU CỦA VỊ TRÍ VIỆC LÀM VÀ ĐỀ XUẤT CHỈ TIẤU NÂNG NGẠCH CỄNG CHỨC NĂM .....",
         "| TT | Cơ quan, tổ chức, đơn vị | Số lượng hiện có | Nhu cầu bố trí theo vị trí việc làm | Đăng ký chỉ tiêu nâng ngạch |",
         "|  |  | Tổng số | Chuyên viên cao cấp hoặc tương đương | Chuyên viên chính hoặc tương đương | Chuyên viên hoặc tương đương | Cán sự hoặc tương đương | Nhân viên hoặc tương đương | Chuyên viên cao cấp hoặc tương đương | Chuyên viên chính hoặc tương đương | Chuyên viên hoặc tương đương | Cán sự hoặc tương đương | Nhân viên hoặc tương đương | Chuyên viên cao cấp hoặc tương đương | Chuyên viên chính hoặc tương đương | Chuyên viên hoặc tương đương |",
         "|  |  |  |  |  |  |  |  |  |  |  |  |  | Số thiếu theo vị trí việc làm | Chỉ tiêu đăng hý | Số thiếu theo vị trí việc làm | Chỉ tiêu đăng ký | Số thiếu theo vị trí việc làm | Chỉ tiêu đăng ký |",
@@ -1502,7 +1505,7 @@
         "- Cột (14), cột (15) và cột (16): Số liệu tại các cột này được xác định trên cơ sở số nhu cầu bố trí theo vị trí việc làm trừ số lượng hiện có.",
         "Mẫu số 03",
         "Tên Bộ, ngành, địa phương:.....",
-        "DANH SÁCH CÔNG CHỨC CÓ ĐỦ TIÊU CHUẨN, ĐIỀU KIỆN ĐƯỢC CỬ DỰ THI NÂNG NGẠCH",
+        "DANH SÁCH CỄNG CHỨC Cể ĐỦ TIẤU CHUẨN, ĐIỀU KIỆN ĐƯỢC CỬ DỰ THI NÂNG NGẠCH",
         "TỪ NGẠCH.... LÊN NGẠCH.... NĂM....",
         "| TT | Họ và tên | Ngày tháng năm sinh | Chức vụ hoặc chức danh công tác | Cơ quan đơn vị đang làm việc | Thời gian giữ ngạch (kể cả ngạch tương đương) | Mức lương hiện hưởng | Văn bằng, chứng chỉ theo yêu cầu của ngạch dự thi | Có đề án, công trình | Được miễn thi | Ngoại ngữ đăng ký thi | Ghi chú |",
         "|  |  | Nam | Nữ |  |  |  | Mã số ngạch hiện giữ | Hệ số lương | Trình độ chuyên môn | Trình độ lý luận chính trị | Trình độ QLNN | Trình độ tin học | Trình độ ngoại ngữ |  | Tin học | Ngoại ngữ |  |  |",

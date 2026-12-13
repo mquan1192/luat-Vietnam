@@ -523,7 +523,9 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TỔ CHỨC QUẢN LÝ CÁC CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA"
+      "noi_dung": [
+        "TỔ CHỨC QUẢN Lí CÁC CHƯƠNG TRÈNH MỤC TIẤU QUỐC GIA"
+      ]
     },
     {
       "kind": "dieu",

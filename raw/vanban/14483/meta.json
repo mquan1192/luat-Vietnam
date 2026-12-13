@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14483",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14483&classid=1",
+  "fetched_at": "2026-12-13T19:08:02.962503862Z",
+  "page_sha256": "4c93669875c021a4770044c4acdeb3d2df081c44ac61f91eac08440d2a28f269",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về cơ quan quản lý thi hành án dân sự, cơ quan thi hành án dân sự và cán bộ, công chức làm công tác thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "14911_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14911_nd50cp.rtf",
+      "path": "raw/vanban/14483/14911_nd50cp.rtf",
+      "sha256": "9241a0c2488e599bf7e8e7146d091c20a0693253b6d753b3f28a87e736096acc",
+      "bytes": 103073,
+      "content_type": "text/rtf"
+    }
+  ]
+}

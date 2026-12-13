@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9615",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9615&classid=1",
+  "fetched_at": "2026-12-13T19:29:34.399030182Z",
+  "page_sha256": "cf4c1fdd38e1a46d4380f9feabc66eda3ec50fb6ee616a3fd6939fa4c3bf948d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý và sử dụng con dấu"
+  },
+  "files": [
+    {
+      "name": "9776_nd58cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9776_nd58cp.rtf",
+      "path": "raw/vanban/9615/9776_nd58cp.rtf",
+      "sha256": "9000734ca69f2e10d644f8079a09097d61faa6db3f243c0db7ba5738233e39b7",
+      "bytes": 34038,
+      "content_type": "text/rtf"
+    }
+  ]
+}

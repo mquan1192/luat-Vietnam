@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2340",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2340&classid=1",
+  "fetched_at": "2026-12-13T19:36:44.157249869Z",
+  "page_sha256": "997a8d5ae118d0eb8b69b26f58491af2de7bc8241e3b8ecf6fa699bf0f5cd9dd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "183/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh về Cơ quan Đại diện nước Cộng hoà xã hội chủ nghĩa Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "2340_nd183cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2340_nd183cp.rtf",
+      "path": "raw/vanban/2340/2340_nd183cp.rtf",
+      "sha256": "9b6cb1647871350bd5b88ffa20a94d98c6ff7bc9b53310fd5f8dc33c69b8270f",
+      "bytes": 48196,
+      "content_type": "text/rtf"
+    }
+  ]
+}

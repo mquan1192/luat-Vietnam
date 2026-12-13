@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2481",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2481&classid=1",
+  "fetched_at": "2026-12-13T19:38:35.342416197Z",
+  "page_sha256": "38b49e0311c0b02b43fb222b1ea1bdcea97acf15c21e8c529d3b932bc84e3cec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "286/TTg",
+    "Trích yếu": "Nghị định Quy định việc người nước ngoài đăng ký khi đến Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2481_nd286cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2481_nd286cp.rtf",
+      "path": "raw/vanban/2481/2481_nd286cp.rtf",
+      "sha256": "648ffad479a702d9ae6198799c94c30a0e1104ece4912e43ad32037282d1c082",
+      "bytes": 7769,
+      "content_type": "text/rtf"
+    }
+  ]
+}

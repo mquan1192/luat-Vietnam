@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2664",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2664&classid=1",
+  "fetched_at": "2026-12-13T19:34:32.142401700Z",
+  "page_sha256": "c76daafb9e76d1b94fcee4bd842f3a484e061f16733b923b29ed471a0346c2ec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/10/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "65/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế quản lý các hoạt động trong lĩnh vực đá quý"
+  },
+  "files": [
+    {
+      "name": "2664_nd65cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2664_nd65cp.rtf",
+      "path": "raw/vanban/2664/2664_nd65cp.rtf",
+      "sha256": "9b28300b8cd7254d119657c0275a796660083cc0fe7ac6074c29ba86f3a1dd3f",
+      "bytes": 32285,
+      "content_type": "text/rtf"
+    }
+  ]
+}

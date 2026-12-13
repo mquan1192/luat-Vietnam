@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14926",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14926&classid=1",
+  "fetched_at": "2026-12-13T19:05:41.492448225Z",
+  "page_sha256": "3ca49ca31f9b3b9b54d262807d2221c1e16d761360dfa528ec8e16d4055b400b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "129/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thú y"
+  },
+  "files": [
+    {
+      "name": "15426_nd129cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15426_nd129cp.rtf",
+      "path": "raw/vanban/14926/15426_nd129cp.rtf",
+      "sha256": "a93281f9eaa60ed840560027d56f7b5a02c65533bb93e94f0fabf872ab7d4dcd",
+      "bytes": 417892,
+      "content_type": "text/rtf"
+    }
+  ]
+}

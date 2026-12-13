@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10439",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10439&classid=1",
+  "fetched_at": "2026-12-13T19:27:14.861425455Z",
+  "page_sha256": "331586b3c7ebdc7f733ce4542efdc6888f5e121ecf9d5c93fb9f79b86ceafb76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định và hướng dẫn thi hành một số điều của Pháp lệnh người cao tuổi"
+  },
+  "files": [
+    {
+      "name": "10653_nd30cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10653_nd30cp.rtf",
+      "path": "raw/vanban/10439/10653_nd30cp.rtf",
+      "sha256": "6ce0f809457ac71951540a96f36eb9e9e49c7600880d0b6cb5c8edd070a39c8e",
+      "bytes": 21632,
+      "content_type": "text/rtf"
+    }
+  ]
+}

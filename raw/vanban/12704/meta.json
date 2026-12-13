@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12704",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12704&classid=1",
+  "fetched_at": "2026-12-13T19:15:16.763962417Z",
+  "page_sha256": "5c4d6ba56476b196fe80867828fddeaf7fa4a8ec3504cb21931871a2a5fb4838",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "77/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Sóc Trăng nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13033_nd77cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13033_nd77cp.rtf",
+      "path": "raw/vanban/12704/13033_nd77cp.rtf",
+      "sha256": "202f5b8ded1609bf56e01b0d86045ba5f654cfa2775e5f336b7c885c6abedee6",
+      "bytes": 14587,
+      "content_type": "text/rtf"
+    }
+  ]
+}

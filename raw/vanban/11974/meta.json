@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11974",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11974&classid=1",
+  "fetched_at": "2026-12-13T19:21:29.205493398Z",
+  "page_sha256": "d99f23c01b342cfe5eb326239fbc3b3c0d5422a03af436d0acbec43e5b8de92a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "69/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành Pháp lệnh số 01/2002/PL-UBTVQH ngày 04 tháng 10 năm 2002 sửa đổi Điều 22, Điều 23 của Pháp lệnh Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng"
+  },
+  "files": [
+    {
+      "name": "12285_nd69cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12285_nd69cp.rtf",
+      "path": "raw/vanban/11974/12285_nd69cp.rtf",
+      "sha256": "b359066bf7fec7b1f99a711a38c27bd75eef0d17723ab24317768e7ac0a968bc",
+      "bytes": 25308,
+      "content_type": "text/rtf"
+    }
+  ]
+}

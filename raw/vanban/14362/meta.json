@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14362",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14362&classid=1",
+  "fetched_at": "2026-12-13T19:09:18.974141757Z",
+  "page_sha256": "67b746a88a3b927262e563aa8af12e37525b6e45c048d99e7b1bd1b0be498ee9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Tân Hiệp, Kiên Lương, Hòn Đất và Châu Thành, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "14776_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14776_nd15cp.rtf",
+      "path": "raw/vanban/14362/14776_nd15cp.rtf",
+      "sha256": "082544a70014c56c79198c13bd3ccb7b0087908581bf620db8e174f2b76e6a9c",
+      "bytes": 16664,
+      "content_type": "text/rtf"
+    }
+  ]
+}

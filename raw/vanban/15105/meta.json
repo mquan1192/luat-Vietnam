@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15105",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15105&classid=1",
+  "fetched_at": "2026-12-13T19:04:12.514690639Z",
+  "page_sha256": "3226155a6ea3a0ea5839bb0fc3ddf7aa934e558a536fbabd87eb2a13e92c077f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về chế độ tài chính của Ngân hàng Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15618_nd7cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15618_nd7cp.rtf",
+      "path": "raw/vanban/15105/15618_nd7cp.rtf",
+      "sha256": "a95a6aa282a74d47452dfe8638537ed636ebdd4b258dbd1d9566fb8728a19b4d",
+      "bytes": 36647,
+      "content_type": "text/rtf"
+    }
+  ]
+}

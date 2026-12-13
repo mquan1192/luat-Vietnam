@@ -189,7 +189,10 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CÔNG BỐ TIÊU CHUẨN ÁP DỤNG, GHI NHÃN, LÔ GÔ, TRUY XUẤT NGUỒN GỐC SẢN PHẨM HỮU CƠ"
+      "noi_dung": [
+        "CỄNG BỐ TIẤU CHUẨN ÁP DỤNG, GHI NHÃN, Lễ Gễ,",
+        "TRUY XUẤT NGUỒN GỐC SẢN PHẨM HỮU CƠ"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12005",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12005&classid=1",
+  "fetched_at": "2026-12-13T19:21:18.257266189Z",
+  "page_sha256": "8be50481615bf1ae08cb49c02dca0735cd68c4bc9d039edb12da938378f0b694",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "76/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định và hướng dẫn cụ thể việc áp dụng biện pháp đưa vào cơ sở giáo dục"
+  },
+  "files": [
+    {
+      "name": "12317_nd76cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12317_nd76cp.rtf",
+      "path": "raw/vanban/12005/12317_nd76cp.rtf",
+      "sha256": "616bc76701ea8d9b0f16ad145915e5e892512f81283a138536915107902ff2b2",
+      "bytes": 95564,
+      "content_type": "text/rtf"
+    }
+  ]
+}

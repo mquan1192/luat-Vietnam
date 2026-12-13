@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12430",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12430&classid=1",
+  "fetched_at": "2026-12-13T19:18:24.559993227Z",
+  "page_sha256": "5276b275cec2e70791fbf957e5dfac12f481ee9dacc1bce2c91fdb50da486742",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "162/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Ban hành Quy chế thu thập, quản lý, khai thác sử dụng dữ liệu, thông tin về tài nguyên nước"
+  },
+  "files": [
+    {
+      "name": "12751_nd162cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12751_nd162cp.rtf",
+      "path": "raw/vanban/12430/12751_nd162cp.rtf",
+      "sha256": "1cad1842dadf2fca8b9b64f4be6004efd6107109dfbdf4ee3f963451a2c42693",
+      "bytes": 151449,
+      "content_type": "text/rtf"
+    }
+  ]
+}

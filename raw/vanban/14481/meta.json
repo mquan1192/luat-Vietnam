@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14481",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14481&classid=1",
+  "fetched_at": "2026-12-13T19:08:07.153673741Z",
+  "page_sha256": "3f41ad46b4a87216e8a16cdc8f4c68b2c19feab876f902e022c40f2ac876deb3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "48/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về giảm thuế suất thuế nhập khẩu một số mặt hàng để thực hiện thoả thuận giữa Việt Nam và Thái Lan liên quan đến việc Việt Nam hoãn thực hiện Hiệp định CEPT của các nước ASEAN đối với một số mặt hàng phụ tùng, linh kiện xe máy và xe ô tô tải nhẹ nguyên chiếc"
+  },
+  "files": [
+    {
+      "name": "14909_nd48cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14909_nd48cp.rtf",
+      "path": "raw/vanban/14481/14909_nd48cp.rtf",
+      "sha256": "cc1f0284e7e3ea8d001bdb787c7bde3b08fed3e0dcbcc7d95e0c64d955d755cc",
+      "bytes": 62445,
+      "content_type": "text/rtf"
+    }
+  ]
+}

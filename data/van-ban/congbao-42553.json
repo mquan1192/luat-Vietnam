@@ -1623,8 +1623,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "THẨM TRA VIÊN TÒA ÁN, THƯ KÝ TÒA ÁN",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "THẨM TRA VIẤN TỀA ÁN, THƯ Kí TỀA ÁN"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15134",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15134&classid=1",
+  "fetched_at": "2026-12-13T19:03:59.290145313Z",
+  "page_sha256": "a64c6d7136313a704e66087dd70dfbf15c839adfccd09176134e66ad0fe9f6c7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "16/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về việc khôi phục danh dự, đền bù, trợ cấp cho cơ quan, tổ chức, cá nhân bị thiệt hại do tham gia bảo vệ an ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "15647_nd16cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15647_nd16cp.rtf",
+      "path": "raw/vanban/15134/15647_nd16cp.rtf",
+      "sha256": "0886635ec12e2f8110d30fb26f0f23fa0df5b04d6a1874401caa6f4d29026e00",
+      "bytes": 66584,
+      "content_type": "text/rtf"
+    }
+  ]
+}

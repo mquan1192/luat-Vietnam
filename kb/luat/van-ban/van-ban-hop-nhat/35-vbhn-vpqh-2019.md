@@ -77,7 +77,7 @@ fetched_at: 2026-12-13T05:59:41.690932710+00:00
   - Điều 36. Hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch đối với người khuyết tật
   - Điều 37. Tổ chức hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật
   - Điều 38. Trách nhiệm của cơ sở văn hóa, thể dục, thể thao, giải trí và du lịch
-- **Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG**
+- **Chương VII. NHÀ CHUNG CƯ, CỄNG TRÈNH CỄNG CỘNG, GIAO THỄNG, CỄNG NGHỆ THỄNG TIN VÀ TRUYỀN THỄNG**
   - Điều 39. Nhà chung cư và công trình công cộng
   - Điều 40. Lộ trình cải tạo nhà chung cư, công trình công cộng
   - Điều 41. Tham gia giao thông của người khuyết tật
@@ -673,7 +673,7 @@ _35/VBHN-VPQH · Chương VI_
 
 3. Dụng cụ, trang thiết bị phục vụ cho hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật phải bảo đảm an toàn, thuận tiện và phù hợp với đặc điểm của người khuyết tật.
 
-### Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG
+### Chương VII. NHÀ CHUNG CƯ, CỄNG TRÈNH CỄNG CỘNG, GIAO THỄNG, CỄNG NGHỆ THỄNG TIN VÀ TRUYỀN THỄNG
 
 ##### Điều 39. Nhà chung cư và công trình công cộng
 

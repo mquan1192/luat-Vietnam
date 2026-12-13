@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11188",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11188&classid=1",
+  "fetched_at": "2026-12-13T19:25:20.856794675Z",
+  "page_sha256": "6144a75ba72e5851d63585c6c540fc6788e0faec220d2bc6f2768cf9611493e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/11/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "89/2002/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về việc in, phát hành, sử dụng, quản lý hoá đơn"
+  },
+  "files": [
+    {
+      "name": "11452_nd89cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11452_nd89cp.rtf",
+      "path": "raw/vanban/11188/11452_nd89cp.rtf",
+      "sha256": "9d6a043073a86ce0096a577d9bf6da98b1a3864239911b188856acb50687bed1",
+      "bytes": 229804,
+      "content_type": "text/rtf"
+    }
+  ]
+}

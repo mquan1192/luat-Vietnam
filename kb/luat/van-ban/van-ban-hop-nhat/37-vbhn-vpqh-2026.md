@@ -81,13 +81,13 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
   - Điều 42a. Chế độ báo cáo thống kê cấp tỉnh, cấp xã
   - Điều 43. Thẩm định chế độ báo cáo thống kê cấp bộ, ngành
   - Điều 44. Quyền và nghĩa vụ của cơ quan, tổ chức thực hiện chế độ báo cáo thống kê
-- **Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC**
+- **Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,**
   - Điều 45. Phân tích và dự báo thống kê
   - Điều 46. Trách nhiệm của bộ, ngành đối với các chỉ tiêu thống kê thuộc hệ thống chỉ tiêu thống kê quốc gia
   - Điều 47. Thẩm định số liệu thống kê của bộ, ngành trong hệ thống chỉ tiêu thống kê quốc gia
   - Điều 48. Công bố thông tin thống kê nhà nước
   - Điều 49. Phổ biến thông tin thống kê nhà nước
-- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC**
+- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,**
   - Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
   - Điều 51. Phát triển, ứng dụng công nghệ thông tin và chuyển đổi số
   - Điều 51a. Cơ sở dữ liệu thống kê quốc gia
@@ -108,7 +108,7 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
   - Điều 64. Hoạt động thống kê tại đơn vị hành chính cấp xã
   - Điều 65. Hoạt động thống kê tại cơ quan nhà nước, đơn vị sự nghiệp công lập
   - Điều 66. Người làm công tác thống kê
-- **Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC**
+- **Chương VIII**
   - Điều 67. Phạm vi của hoạt động thống kê ngoài thống kê nhà nước
   - Điều 68. Yêu cầu đối với hoạt động thống kê ngoài thống kê nhà nước
   - Điều 69. Giá trị của thông tin thống kê ngoài thống kê nhà nước
@@ -928,7 +928,9 @@ d) Chịu sự kiểm tra về nghiệp vụ của cơ quan nhận báo cáo;
 
 đ) (được bãi bỏ)
 
-### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC
+### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,
+
+CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC
 
 ##### Điều 45. Phân tích và dự báo thống kê
 
@@ -1014,7 +1016,9 @@ d) Xuất bản ấn phẩm, các hình thức lưu giữ thông tin điện t�
 
 5. Chính phủ quy định chi tiết về việc phổ biến thông tin thống kê nhà nước.
 
-### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
+### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,
+
+CỄNG NGHỆ THỄNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG Kấ NHÀ NƯỚC
 
 ##### Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
 
@@ -1258,7 +1262,11 @@ b) Có trình độ chuyên môn, nghiệp vụ thống kê.
 
 4. Người làm công tác thống kê phải tuân thủ các quy định của pháp luật về thống kê, thực hiện và chịu trách nhiệm về công việc được phân công.
 
-### Chương VIII. HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC
+### Chương VIII
+
+HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ
+
+NGOÀI THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 67. Phạm vi của hoạt động thống kê ngoài thống kê nhà nước
 

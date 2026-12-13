@@ -1,0 +1,58 @@
+{
+  "id": "vanban-1571",
+  "so_ky_hieu": "05/CPb",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-01-01",
+  "trich_yeu": "Nghị định về việc thay chức danh người đứng đầu Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1571&classid=1",
+    "fetched_at": "2026-12-13T19:37:00.642687665Z",
+    "page_sha256": "9b80bb912a5804431f26c5a05ced92f6685d8ea494b8e0465fcc6784cc9d5ffa",
+    "files": [
+      {
+        "name": "1571_nd5cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1571_nd5cp.rtf",
+        "path": "raw/vanban/1571/1571_nd5cp.rtf",
+        "sha256": "fe8a5f91762fb575a321236554ce18d1d092861dd5aaf643b6a28aaf8cefa177",
+        "bytes": 5802,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/05-cpb-1992.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Nghị định",
+        "của Chính phủ số 05/CPb ngày 26 tháng 10 năm 1992",
+        "Về việc thay chức danh người đứng đầu Uỷ ban",
+        "Bảo vệ và chăm sóc trẻ em Việt Nam",
+        "Chính phủ",
+        "- Căn cứ Luật tổ chức Chính phủ ngày 30-9-1992;",
+        "- Xét yêu cầu phân công lại cán bộ,",
+        "Nghị định"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thay chức danh Chủ tịch Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam quy định trong Nghị định số 362/HĐBT ngày 6-11-1991 của Hội đồng Bộ trưởng (nay là Chính phủ) bằng chức danh Chủ nhiệm Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam.",
+        "Chủ nhiệm Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam do Thủ tướng Chính phủ bổ nhiệm và miễn nhiệm (thay cho quy định tại Nghị định số 362/HĐBT ngày 6-11-1991 của Hội đồng Bộ trưởng là Phó Chủ tịch Hội đồng Bộ trưởng kiêm nhiệm)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Uỷ ban Bảo vệ và chăm sóc trẻ em Việt Nam, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, và các Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

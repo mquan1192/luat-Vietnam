@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T15:37:31.782348084+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -168,7 +168,7 @@ Mã HS Tên phế liệu 00 Phế liệu mica 90 Phế liệu sáp parafin Mô t
 
 - Nhập khẩu để tái sử dụng làm nguyên liệu sản xuất các sản phẩm Số TT
 
-Phụ lục II DANH MỤC PHẾ LIỆU THU ĐƯỢC TRONG QUÁ TRÌNH SẢN XUẤT CỦA DOANH NGHIỆP CHẾ XUẤT, DOANH NGHIỆP TRONG KHU PHI THUẾ QUAN ĐƯỢC PHÉP NHẬP KHẨU VÀO NỘI ĐỊA ĐỂ LÀM NGUYÊN LIỆU SẢN XUẤT (Ban hành kèm theo Thông tư số 01/2013/TT-BTNMT ngày 28 tháng 01 năm 2013 của Bộ trưởng Bộ Tài nguyên và Môi trường) Số TT Mã HS Tên phế liệu
+Phụ lục II DANH MỤC PHẾ LIỆU THU ĐƯỢC TRONG QUÁ TRÈNH SẢN XUẤT CỦA DOANH NGHIỆP CHẾ XUẤT, DOANH NGHIỆP TRONG KHU PHI THUẾ QUAN ĐƯỢC PHẪP NHẬP KHẨU VÀO NỘI ĐỊA ĐỂ LÀM NGUYẤN LIỆU SẢN XUẤT (Ban hành kốm theo Thụng tư số 01/2013/TT-BTNMT ngày 28 thỏng 01 năm 2013 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Số TT Mó HS Tờn phế liệu
 
 - Mảnh vỡ ở dạng đĩa, tấm mỏng hoặc dạng cục chứa không dưới 99% nguyên tố silic (Si).
 

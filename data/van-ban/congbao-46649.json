@@ -300,8 +300,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KÊ BIÊN TÀI SẢN CÓ GIÁ TRỊ TƯƠNG ỨNG VỚI SỐ TIỀN PHẠT ĐỂ BÁN ĐẤU GIÁ",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Kấ BIẤN TÀI SẢN Cể GIÁ TRỊ",
+        "TƯƠNG ỨNG VỚI SỐ TIỀN PHẠT ĐỂ BÁN ĐẤU GIÁ"
+      ]
     },
     {
       "kind": "dieu",

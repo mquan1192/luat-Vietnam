@@ -1147,8 +1147,10 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "CHẾ ĐỘ QUẢN Lí, SỬ DỤNG TÀI SẢN CỄNG TẠI CÁC Tễ̉ CHỨC"
+      ]
     },
     {
       "kind": "dieu",

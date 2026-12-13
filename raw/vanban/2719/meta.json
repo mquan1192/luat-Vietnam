@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2719",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2719&classid=1",
+  "fetched_at": "2026-12-13T19:35:19.294177720Z",
+  "page_sha256": "008e59646e01dfb8a68afeb0b27128b9490a08c2134454362e4b1494c518f056",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "67/CP",
+    "Trích yếu": "Nghị định phê chuẩn Điều lệ về tổ chức và hoạt động của Tổng công ty Thuốc lá Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2719_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2719_nd67cp.rtf",
+      "path": "raw/vanban/2719/2719_nd67cp.rtf",
+      "sha256": "8805ed23847e52ea99272c63d8727f6ed745f8a862ccfc5bce5fb97680ea63cb",
+      "bytes": 111347,
+      "content_type": "text/rtf"
+    }
+  ]
+}

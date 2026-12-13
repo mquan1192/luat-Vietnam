@@ -193,8 +193,13 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TIÊU CHUẨN GIÁO VIÊN DẠY LÁI XE Ô TÔ; THỦ TỤC CẤP, CẤP LẠI VÀ THU HỒI GIẤY CHỨNG NHẬN GIÁO VIÊN DẠY THỰC HÀNH LÁI XE, GIẤY PHÉP XE TẬP LÁI, GIẤY PHÉP ĐÀO TẠO LÁI XE Ô TÔ, GIẢI THỂ CƠ SỞ ĐÀO TẠO",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "TIẤU CHUẨN GIÁO VIẤN DẠY LÁI XE ễ Tễ; THỦ TỤC CẤP,",
+        "CẤP LẠI VÀ THU HỒI GIẤY CHỨNG NHẬN GIÁO VIÊN DẠY",
+        "THỰC HÀNH LÁI XE, GIẤY PHÉP XE TẬP LÁI, GIẤY PHÉP",
+        "ĐÀO TẠO LÁI XE Ô TÔ, GIẢI THỂ CƠ SỞ ĐÀO TẠO"
+      ]
     },
     {
       "kind": "dieu",
@@ -822,7 +827,7 @@
         "- Phương pháp sư phạm, phương pháp hướng dẫn thực hành lái xe: Thi viết (thời gian 90 phút).",
         "- Nội dung lý thuyết (trắc nghiệm trên máy tính).",
         "- Nội dung thực hành lái xe trong hình tại Trung tâm sát hạch lái xe; học viên thực hiện theo hạng giấy phép lái xe tập huấn.",
-        "B. CHƯƠNG TRÌNH TẬP HUẤN VỀ NGHIỆP VỤ GIÁO VIÊN DẠY THỰC HÀNH LÁI XE Ô TÔ",
+        "B. CHƯƠNG TRÈNH TẬP HUẤN VỀ NGHIỆP VỤ GIÁO VIẤN DẠY THỰC HÀNH LÁI XE ễ Tễ",
         "I. Mục đích, yêu cầu",
         "1. Mục đích",
         "Chương trình tập huấn về nghiệp vụ giáo viên dạy thực hành lái xe ô tô nhằm trang bị cho giáo viên hiểu biết về hệ thống văn bản quy phạm pháp luật, trang bị kiến thức cơ bản về phương pháp sư phạm, phương pháp hướng dẫn thực hành lái xe, phương pháp bảo hiểm tay lái trong dạy thực hành lái xe.",
@@ -1094,8 +1099,8 @@
     {
       "kind": "phu_luc",
       "so": "XI",
-      "tieu_de": "MẪU GIẤY PHÉP ĐÀO TẠO LÁI XE Ô TÔ",
       "noi_dung": [
+        "MẪU GIẤY PHẪP ĐÀO TẠO LÁI XE ễ Tễ",
         "(Kèm theo Nghị định số 160/2024/NĐ-CP",
         "ngày 18 tháng 12 năm 2024 của Chính phủ)",
         "BIỂU MẪU GIẤY PHÉP ĐÀO TẠO LÁI XE",
@@ -1104,12 +1109,12 @@
         "Mẫu số 01. Giấy phép đào tạo lái xe",
         "| CƠ QUAN CÓ THẨM QUYỀN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "| Số: ...../….. | ....., ngày..... tháng..... năm ..... |",
-        "| GIẤY PHÉP ĐÀO TẠO LÁI XE Ô TÔ Căn cứ Luật Trật tự, an toàn giao thông đường bộ ngày 27 tháng 6 năm 2024; Căn cứ Nghị định số 160/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ quy định về hoạt động đào tạo và sát hạch lái xe; Xét đề nghị của Đoàn kiểm tra được thành lập tại Quyết định số................. ngày..... tháng..... năm..... của cơ quan có thẩm quyền về việc..............................; Theo đề nghị của ............................................................................................... CƠ QUAN CÓ THẨM QUYỀN 1. Cấp giấy phép đào tạo lái xe ô tô cho:........................................................... 2. Địa chỉ:........................................................................................................... Điện thoại.......................................... Fax:......................................................... 3. Cơ quan quản lý trực tiếp:.............................................................................. 4. Được phép đào tạo: - Hạng:............................................................................................................... - Lưu lượng:…................................................................................................... 5. Địa điểm đào tạo: - Đào tạo lý thuyết: - Đào tạo thực hành lái xe trong hình: - Đào tạo lái xe trên đường giao thông: Cơ sở đào tạo lái xe phải xuất trình Giấy phép này với cơ quan có thẩm quyền khi có yêu cầu. |",
+        "| GIẤY PHẪP ĐÀO TẠO LÁI XE ễ Tễ Căn cứ Luật Trật tự, an toàn giao thụng đường bộ ngày 27 thỏng 6 năm 2024; Căn cứ Nghị định số 160/2024/NĐ-CP ngày 18 thỏng 12 năm 2024 của Chớnh phủ quy định về hoạt động đào tạo và sỏt hạch lỏi xe; Xột đề nghị của Đoàn kiểm tra được thành lập tại Quyết định số................. ngày..... thỏng..... năm..... của cơ quan cú thẩm quyền về việc..............................; Theo đề nghị của ............................................................................................... CƠ QUAN Cể THẨM QUYỀN 1. Cấp giấy phộp đào tạo lỏi xe ụ tụ cho:........................................................... 2. Địa chỉ:........................................................................................................... Điện thoại.......................................... Fax:......................................................... 3. Cơ quan quản lý trực tiếp:.............................................................................. 4. Được phộp đào tạo: - Hạng:............................................................................................................... - Lưu lượng:…................................................................................................... 5. Địa điểm đào tạo: - Đào tạo lý thuyết: - Đào tạo thực hành lỏi xe trong hỡnh: - Đào tạo lỏi xe trờn đường giao thụng: Cơ sở đào tạo lỏi xe phải xuất trỡnh Giấy phộp này với cơ quan cú thẩm quyền khi cú yờu cầu. |",
         "|  | THỦ TRƯỞNG CƠ QUAN CÓ THẨM QUYỀN (Ký tên, đóng dấu) |",
         "Mẫu số 02. Giấy phép đào tạo lái xe điện tử",
         "| CƠ QUAN CÓ THẨM QUYỀN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "| Số: ……/…… | ...., ngày..... tháng..... năm..... |",
-        "| GIẤY PHÉP ĐÀO TẠO LÁI XE Ô TÔ Mã số: ......./....... Căn cứ Luật Trật tự, an toàn giao thông đường bộ ngày 27 tháng 6 năm 2024; Căn cứ Nghị định số 160/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ quy định về hoạt động đào tạo và sát hạch lái xe; Xét đề nghị của Đoàn kiểm tra được thành lập tại Quyết định số.................... ngày..... tháng..... năm..... của cơ quan có thẩm quyền về việc ..................................; Theo đề nghị của…............................................................................................. CƠ QUAN CÓ THẨM QUYỀN 1. Cấp giấy phép đào tạo lái xe ô tô cho:........................................................... 2. Địa chỉ:........................................................................................................... Điện thoại........................................ Fax:........................................................... 3. Cơ quan quản lý trực tiếp:.............................................................................. 4. Được phép đào tạo: - Hạng:............................................................................................................... - Lưu lượng:....................................................................................................... 5. Địa điểm đào tạo: - Đào tạo lý thuyết: - Đào tạo thực hành lái xe trong hình: - Đào tạo lái xe trên đường giao thông: Cơ sở đào tạo lái xe phải xuất trình Giấy phép này với cơ quan có thẩm quyền khi có yêu cầu. |",
+        "| GIẤY PHẪP ĐÀO TẠO LÁI XE ễ Tễ Mó số: ......./....... Căn cứ Luật Trật tự, an toàn giao thụng đường bộ ngày 27 thỏng 6 năm 2024; Căn cứ Nghị định số 160/2024/NĐ-CP ngày 18 thỏng 12 năm 2024 của Chớnh phủ quy định về hoạt động đào tạo và sỏt hạch lỏi xe; Xột đề nghị của Đoàn kiểm tra được thành lập tại Quyết định số.................... ngày..... thỏng..... năm..... của cơ quan cú thẩm quyền về việc ..................................; Theo đề nghị của…............................................................................................. CƠ QUAN Cể THẨM QUYỀN 1. Cấp giấy phộp đào tạo lỏi xe ụ tụ cho:........................................................... 2. Địa chỉ:........................................................................................................... Điện thoại........................................ Fax:........................................................... 3. Cơ quan quản lý trực tiếp:.............................................................................. 4. Được phộp đào tạo: - Hạng:............................................................................................................... - Lưu lượng:....................................................................................................... 5. Địa điểm đào tạo: - Đào tạo lý thuyết: - Đào tạo thực hành lỏi xe trong hỡnh: - Đào tạo lỏi xe trờn đường giao thụng: Cơ sở đào tạo lỏi xe phải xuất trỡnh Giấy phộp này với cơ quan cú thẩm quyền khi cú yờu cầu. |",
         "|  | THỦ TRƯỞNG CƠ QUAN CÓ THẨM QUYỀN (Ký tên, đóng dấu) |",
         "| QR QR |  |"
       ]
@@ -1174,14 +1179,14 @@
     {
       "kind": "phu_luc",
       "so": "XIII",
-      "tieu_de": "BIÊN BẢN KIỂM TRA XÉT CẤP GIẤY PHÉP ĐÀO TẠO LÁI XE",
+      "tieu_de": "BIẤN BẢN KIỂM TRA XẪT CẤP GIẤY PHẪP ĐÀO TẠO LÁI XE",
       "noi_dung": [
         "(Kèm theo Nghị định số 160/2024/NĐ-CP",
         "ngày 18 tháng 12 năm 2024 của Chính phủ)",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "BIÊN BẢN KIỂM TRA",
-        "XÉT CẤP GIẤY PHÉP ĐÀO TẠO LÁI XE Ô TÔ",
+        "XẪT CẤP GIẤY PHẪP ĐÀO TẠO LÁI XE ễ Tễ",
         "Ngày..... tháng...... năm....., Đoàn kiểm tra xét cấp giấy phép đào tạo lái xe được thành lập tại Quyết định số:......... ngày..... tháng...... năm.... của cơ quan có thẩm quyền......................, đã tiến hành kiểm tra theo tiêu chuẩn kỹ thuật, nghiệp vụ chuyên môn của cơ sở đào tạo lái xe:.....................................................................",
         "Thành phần Đoàn gồm có:",
         "| 1. Ông (Bà).................. | Lãnh đạo cơ quan có thẩm quyền - Trưởng đoàn. |",

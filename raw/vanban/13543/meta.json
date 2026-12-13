@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13543",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13543&classid=1",
+  "fetched_at": "2026-12-13T19:11:02.663127795Z",
+  "page_sha256": "e5d899743e30d48c2abbd391951cbe3f45f73b5e993d77249cd156e188ec7c60",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "186/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "13929_nd186cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13929_nd186cp.rtf",
+      "path": "raw/vanban/13543/13929_nd186cp.rtf",
+      "sha256": "e090807b2d9cf0429ecb3290f52cb09d0f097a28c79831ab5355a6754e7f2a79",
+      "bytes": 171534,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -206,7 +206,7 @@ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG
 
 Nguyễn Thiện Nhân
 
-DANH SÁCH CÁC TỈNH TÂY NGUYÊN VÀ CÁC HUYỆN MIỀN NÚI THUỘC CÁC TỈNH GIÁP TÂY NGUYÊN GỌI TẮT LÀ VÙNG TÂY NGUYÊN
+DANH SÁCH CÁC TỈNH TÂY NGUYẤN VÀ CÁC HUYỆN MIỀN NÚI THUỘC CÁC TỈNH GIÁP TÂY NGUYẤN GỌI TẮT LÀ VÙNG TÂY NGUYẤN
 
 (Ban hành kèm theo Quyết định số 1951/QĐ-TTg ngày 02 tháng 11 năm 2011 của Thủ tướng Chính phủ) A. Các tỉnh Tây Nguyên, gồm: Kon Tum, Gia Lai, Đắk Lắk, Đắk Nông và Lâm Đồng.
 

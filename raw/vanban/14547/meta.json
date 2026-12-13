@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14547",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14547&classid=1",
+  "fetched_at": "2026-12-13T19:07:32.119099146Z",
+  "page_sha256": "db098fc99bc2397225f6ea9189417cf361a889f2f882ab3263267be616da503e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "63/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Ban hành Điều lệ Bảo hiểm Y tế"
+  },
+  "files": [
+    {
+      "name": "14984_nd63cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14984_nd63cp.rtf",
+      "path": "raw/vanban/14547/14984_nd63cp.rtf",
+      "sha256": "71dce8800b0663af019003f2b5fadb0e6c7feefe77a09e011786ff4f5ddf61f7",
+      "bytes": 84463,
+      "content_type": "text/rtf"
+    }
+  ]
+}

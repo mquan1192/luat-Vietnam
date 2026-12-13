@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12667",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12667&classid=1",
+  "fetched_at": "2026-12-13T19:14:34.188602650Z",
+  "page_sha256": "f97435103f9dc11db5d9b9a4aa19d74dc5d08c54f7d0f08ff18ce4f25d297ab3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "90/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lào Cai nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12996_nd90cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12996_nd90cp.rtf",
+      "path": "raw/vanban/12667/12996_nd90cp.rtf",
+      "sha256": "b27672099edb8f42117b9f39d65eabbfc2d73599a187d5b124f6da0f8b17889e",
+      "bytes": 17313,
+      "content_type": "text/rtf"
+    }
+  ]
+}

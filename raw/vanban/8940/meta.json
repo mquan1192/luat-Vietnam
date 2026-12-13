@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8940",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8940&classid=1",
+  "fetched_at": "2026-12-13T19:30:22.963436858Z",
+  "page_sha256": "449285aaae8d850bddcb3a110da6d165882a2e8001e0c3f5ce882af588ddacfe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "19/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ"
+  },
+  "files": [
+    {
+      "name": "9076_nd19cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9076_nd19cp.rtf",
+      "path": "raw/vanban/8940/9076_nd19cp.rtf",
+      "sha256": "c56cec398a977677de0c514d880aa8f30801db6c5bf64df45b653480e692c479",
+      "bytes": 112462,
+      "content_type": "text/rtf"
+    }
+  ]
+}

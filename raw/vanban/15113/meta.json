@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15113",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15113&classid=1",
+  "fetched_at": "2026-12-13T19:04:10.504592880Z",
+  "page_sha256": "0174e178e32b715519f0dc5e5502dfe30c05e4f66a8883c055095bc8b3888485",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/2006/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết một số điều của Pháp lệnh Phòng, chống lụt, bão đã được sửa đổi, bổ sung ngày 24 tháng 8 năm 2000"
+  },
+  "files": [
+    {
+      "name": "15626_nd8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15626_nd8cp.rtf",
+      "path": "raw/vanban/15113/15626_nd8cp.rtf",
+      "sha256": "beafc0fe38252b87ca2f1db96f2eb305e9609875aeab86ca21fe15b9dac6619a",
+      "bytes": 136680,
+      "content_type": "text/rtf"
+    }
+  ]
+}

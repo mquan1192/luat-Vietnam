@@ -20,6 +20,18 @@ pub const CO_QUAN: &[(&str, &str, &str)] = &[
     ("quoc-hoi", "1", "Quốc hội"),
     ("ubtvqh", "163", "Ủy ban Thường vụ Quốc hội"),
     ("chu-tich-nuoc", "169", "Chủ tịch nước"),
+    ("chinh-phu", "2", "Chính phủ"),
+    ("hoi-dong-chinh-phu", "168", "Hội đồng Chính phủ"),
+    ("thu-tuong", "3", "Thủ tướng Chính phủ"),
+];
+
+/// Loại văn bản lọc theo đầu trích yếu: (khóa dòng lệnh, các tiền tố viết thường).
+pub const LOAI: &[(&str, &[&str])] = &[
+    ("luat", &["luật", "bộ luật", "hiến pháp"]),
+    ("nghi-dinh", &["nghị định"]),
+    ("nghi-quyet", &["nghị quyết"]),
+    ("quyet-dinh", &["quyết định"]),
+    ("chi-thi", &["chỉ thị"]),
 ];
 
 #[derive(Debug, Clone, PartialEq)]
@@ -158,8 +170,10 @@ pub struct VanbanOpts {
     pub co_quan: Vec<&'static str>,
     pub tu_nam: i32,
     pub den_nam: i32,
-    /// Lấy mọi văn bản (cả nghị quyết...); mặc định chỉ Hiến pháp, Bộ luật, Luật.
+    /// Lấy mọi văn bản, bỏ qua `loai`.
     pub tat_ca: bool,
+    /// Khóa trong `LOAI` (mặc định "luat").
+    pub loai: &'static str,
     pub limit: Option<usize>,
 }
 
@@ -169,11 +183,16 @@ pub struct Stats {
     pub errors: Vec<String>,
 }
 
-fn la_luat(trich_yeu: &str) -> bool {
+fn la_loai(loai: &str, trich_yeu: &str) -> bool {
     let t = trich_yeu.trim_start().to_lowercase();
-    ["luật", "bộ luật", "hiến pháp"]
-        .iter()
-        .any(|p| t.starts_with(p))
+    LOAI.iter()
+        .find(|(k, _)| *k == loai)
+        .is_some_and(|(_, ps)| ps.iter().any(|p| t.starts_with(p)))
+}
+
+#[cfg(test)]
+fn la_luat(trich_yeu: &str) -> bool {
+    la_loai("luat", trich_yeu)
 }
 
 fn search_form(
@@ -365,7 +384,7 @@ pub fn crawl(
             };
             eprintln!("{ten} {year}: {} văn bản trong danh sách", rows.len());
             for row in rows {
-                if !o.tat_ca && !la_luat(&row.trich_yeu) {
+                if !o.tat_ca && !la_loai(o.loai, &row.trich_yeu) {
                     continue;
                 }
                 let so = crate::thieu::norm(&row.so);
@@ -397,7 +416,11 @@ pub fn crawl(
             .sources
             .entry(SOURCE.into())
             .or_default()
-            .entry((*key).to_string())
+            .entry(if o.loai == "luat" || o.tat_ca {
+                (*key).to_string()
+            } else {
+                format!("{key}#{}", o.loai)
+            })
             .or_insert_with(|| LoaiState {
                 ten: ten.to_string(),
                 ..Default::default()
@@ -445,6 +468,8 @@ mod tests {
         assert_eq!(rows[0].docid, "206103");
         assert!(la_luat(&rows[0].trich_yeu));
         assert!(la_luat("Bộ Luật Lao động"));
+        assert!(la_loai("nghi-dinh", "Nghị định quy định chi tiết"));
+        assert!(!la_loai("nghi-dinh", "Luật Đất đai"));
         assert_eq!(rows[0].files.len(), 1);
         assert!(has_page(LIST_HTML, 2));
         assert!(!has_page(LIST_HTML, 3));

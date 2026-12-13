@@ -56,7 +56,7 @@ fetched_at: 2026-12-13T05:40:59.219828259+00:00
   - Điều 20. Hình thức phổ biến kiến thức quốc phòng và an ninh
   - Điều 21. Phổ biến kiến thức quốc phòng và an ninh cho người dân ở khu vực biên giới, hải đảo, miền núi, vùng sâu, vùng xa
   - Điều 22. Phổ biến kiến thức quốc phòng và an ninh trong doanh nghiệp, đơn vị sự nghiệp
-- **Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH**
+- **Chương V. GIÁO VIẤN, GIẢNG VIẤN, BÁO CÁO VIẤN, TUYẤN TRUYỀN VIẤN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH**
   - Điều 23. Giáo viên, giảng viên
   - Điều 24. Đào tạo, bồi dưỡng, tập huấn, tuyển dụng giáo viên, giảng viên
   - Điều 25. Trách nhiệm và quyền lợi của giáo viên, giảng viên
@@ -356,7 +356,7 @@ _48/VBHN-VPQH · Chương IV_
 
 3. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan quân sự, công an, Hội đồng phổ biến, giáo dục pháp luật cùng cấp phối hợp tổ chức phổ biến kiến thức quốc phòng và an ninh cho đối tượng quy định tại khoản 1 Điều này.
 
-### Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
+### Chương V. GIÁO VIẤN, GIẢNG VIẤN, BÁO CÁO VIẤN, TUYẤN TRUYỀN VIẤN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH
 
 ##### Điều 23. Giáo viên, giảng viên
 

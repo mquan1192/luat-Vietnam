@@ -66,7 +66,7 @@ fetched_at: 2026-12-13T15:16:08.608003324+00:00
 
 ### Phần mở đầu
 
-BỘ CÔNG AN - BỘ QUỐC PHÒNG - BỘ Y TẾ TÒA ÁN NHÂN DÂN TỐI CAO VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO BỘ CÔNG AN - BỘ QUỐC PHÒNG - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BỘ CỄNG AN - BỘ QUỐC PHỀNG - BỘ Y TẾ TỀA ÁN NHÂN DÂN TỐI CAO VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO BỘ CỄNG AN - BỘ QUỐC PHỀNG - CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 BỘ Y TẾ - TÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO Số: 05/2013/TTLT-BCA-BQPBYT-TANDTC-VKSNDTC Hà Nội, ngày 06 tháng 6 năm 2013
 

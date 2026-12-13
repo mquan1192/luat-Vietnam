@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2296",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2296&classid=1",
+  "fetched_at": "2026-12-13T19:36:13.382990512Z",
+  "page_sha256": "ce17e4e38d448273fbf9f4afccac9f0178a14d8d30211784950fa5865281dc31",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/10/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "175/CP",
+    "Trích yếu": "Nghị định về hướng dẫn thi hành Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "2296_nd175cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2296_nd175cp.rtf",
+      "path": "raw/vanban/2296/2296_nd175cp.rtf",
+      "sha256": "054de79bcd1800b1e0fddba9ef825611f431bb4a02eb4be02e2750d61e131d99",
+      "bytes": 58863,
+      "content_type": "text/rtf"
+    }
+  ]
+}

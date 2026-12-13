@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11741",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11741&classid=1",
+  "fetched_at": "2026-12-13T19:22:42.002161839Z",
+  "page_sha256": "1b44b722bc512ea67933d3dcb70004dd5bb98098f4cd2fe3712bf61d8dca5755",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Luật Phòng cháy và chữa cháy"
+  },
+  "files": [
+    {
+      "name": "12026_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12026_nd35cp.rtf",
+      "path": "raw/vanban/11741/12026_nd35cp.rtf",
+      "sha256": "a65198ce8f46b9149b4b4bb0e856d699b21ea6f79a61dca29df0d5b8dd0c6fa3",
+      "bytes": 187614,
+      "content_type": "text/rtf"
+    }
+  ]
+}

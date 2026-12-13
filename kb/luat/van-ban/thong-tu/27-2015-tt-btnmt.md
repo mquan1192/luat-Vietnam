@@ -47,7 +47,7 @@ fetched_at: 2026-12-13T15:30:54.365378248+00:00
   - Điều 9. Phê duyệt báo cáo đánh giá tác động môi trường
   - Điều 10. Trách nhiệm của chủ dự án sau khi báo cáo đánh giá tác động môi trường được phê duyệt
   - Điều 11. Ủy quyền cho Ban quản lý các khu công nghiệp thẩm định, phê duyệt báo cáo đánh giá tác động môi trường
-- **Chương IV. KIỂM TRA, XÁC NHẬN CÁC CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH CỦA DỰ ÁN**
+- **Chương IV. KIỂM TRA, XÁC NHẬN CÁC CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH CỦA DỰ ÁN**
   - Điều 12. Báo cáo kết quả thực hiện các công trình bảo vệ môi trường phục vụ giai đoạn vận hành dự án
   - Điều 13. Kiểm tra các công trình bảo vệ môi trường phục vụ giai đoạn vận hành dự án
   - Điều 14. Nguyên tắc làm việc của đoàn kiểm tra
@@ -79,16 +79,16 @@ fetched_at: 2026-12-13T15:30:54.365378248+00:00
   - Điều 37. Tổ chức thực hiện
   - Điều 38. Điều khoản thi hành
 - **Chương 1. TÓM TẮT NỘI DUNG CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH 1.1. Tên của CQK Nêu đầy đủ, chính xác tên của CQK.**
-- **Chương 2. PHẠM VI ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC VÀ ĐIỀU KIỆN MÔI TRƯỜNG TỰ NHIÊN VÀ KINH TẾ - XÃ HỘI 2.1. Phạm vi không gian và thời gian của đánh giá môi trường chiến lược 2.1.1. Phạm vi không gian Nêu rõ phạm vi không gian thực hiện ĐMC (phạm vi không gian thực hiện ĐMC là những vùng lãnh thổ có khả năng chịu tác động (tiêu cực, tích cực) bởi việc thực hiện CQK).**
+- **Chương 2. PHẠM VI ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC VÀ ĐIỀU KIỆN MỄI TRƯỜNG TỰ NHIẤN VÀ KINH TẾ - XÃ HỘI 2.1. Phạm vi khụng gian và thời gian của đánh giỏ mụi trường chiến lược 2.1.1. Phạm vi khụng gian Nờu rừ phạm vi khụng gian thực hiện ĐMC (phạm vi khụng gian thực hiện ĐMC là những vựng lónh thổ cú khả năng chịu tỏc động (tiờu cực, tớch cực) bởi việc thực hiện CQK).**
 - **Chương 3. ĐÁNH GIÁ TÁC ĐỘNG CỦA CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH ĐẾN MÔI TRƯỜNG 3.1. Các quan điểm, mục tiêu về bảo vệ môi trường được lựa chọn**
 - **Chương 4. THAM VẤN TRONG QUÁ TRÌNH THỰC HIỆN ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC 4.1. Thực hiện tham vấn**
-- **Chương 5. GIẢI PHÁP DUY TRÌ XU HƯỚNG TÍCH CỰC, PHÒNG NGỪA, GIẢM THIỂU XU HƯỚNG TIÊU CỰC CỦA CÁC VẤN ĐỀ MÔI TRƯỜNG CHÍNH TRONG QUÁ TRÌNH THỰC HIỆN CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH 5.1. Các nội dung của CQK đã được điều chỉnh trên cơ sở kết quả của đánh giá môi trường chiến lược 5.1.1. Các đề xuất, kiến nghị từ kết quả của ĐMC Nêu đầy đủ các đề xuất, kiến nghị dưới góc độ môi trường từ quá trình ĐMC để điều chỉnh các nội dung của CQK.**
-- **Chương 6. CHƯƠNG TRÌNH QUẢN LÝ, GIÁM SÁT MÔI TRƯỜNG 6.1. Quản lý môi trường Trình bày các nội dung về quản lý môi trường trong quá trình triển khai thực hiện quy hoạch, kế hoạch.**
+- **Chương 5. GIẢI PHÁP DUY TRÈ XU HƯỚNG TÍCH CỰC, PHỀNG NGỪA, GIẢM THIỂU XU HƯỚNG TIẤU CỰC CỦA CÁC VẤN ĐỀ MỄI TRƯỜNG CHÍNH TRONG QUÁ TRÈNH THỰC HIỆN CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH 5.1. Cỏc nội dung của CQK đã được điều chỉnh trờn cơ sở kết quả của đánh giỏ mụi trường chiến lược 5.1.1. Cỏc đề xuất, kiến nghị từ kết quả của ĐMC Nờu đầy đủ cỏc đề xuất, kiến nghị dưới gúc độ mụi trường từ quỏ trỡnh ĐMC để điều chỉnh cỏc nội dung của CQK.**
+- **Chương 6. CHƯƠNG TRÈNH QUẢN Lí, GIÁM SÁT MỄI TRƯỜNG 6.1. Quản lý mụi trường Trỡnh bày cỏc nội dung về quản lý mụi trường trong quỏ trỡnh triển khai thực hiện quy hoạch, kế hoạch.**
 - **Chương 1. MÔ TẢ TÓM TẮT DỰ ÁN 1.1. Tên dự án Nêu chính xác tên gọi của dự án (theo báo cáo đầu tư, báo cáo nghiên cứu khả thi hoặc tài liệu tương đương của dự án).**
 - **Chương 2. ĐIỀU KIỆN MÔI TRƯỜNG TỰ NHIÊN VÀ KINH TẾ - XÃ HỘI KHU VỰC THỰC HIỆN DỰ ÁN 2.1. Điều kiện môi trường tự nhiên 2.1.1. Điều kiện về địa lý, địa chất Đề cập và mô tả những đối tượng, hiện tượng, quá trình có thể bị tác động bởi dự án (đối với dự án có làm thay đổi các yếu tố địa lý, cảnh quan; dự án khai thác khoáng sản và dự án liên quan đến các công trình ngầm thì phải mô tả một cách chi tiết).**
 - **Chương 3. ĐÁNH GIÁ, DỰ BÁO TÁC ĐỘNG MÔI TRƯỜNG CỦA DỰ ÁN Nguyên tắc chung: Việc đánh giá, dự báo tác động của dự án đến môi trường tự nhiên, kinh tế xã hội và cộng đồng dân cư được thực hiện theo các giai đoạn chuẩn bị, xây dựng, vận hành và giai đoạn khác (tháo dỡ, đóng cửa, cải tạo phục hồi môi trường và các hoạt động khác có khả năng gây tác động đến môi trường) của dự án (nếu có) và phải được cụ thể hóa cho từng nguồn gây tác động, đến từng đối tượng bị tác động. Mỗi tác động đều phải được đánh giá cụ thể, chi tiết về mức độ, về quy mô không gian và thời gian (đánh giá định lượng, định tính, chi tiết và cụ thể cho dự án đó bằng các phương pháp tính toán hoặc mô hình hóa (trong các trường hợp có thể sử dụng mô hình) để xác định các tác động).**
-- **Chương 4. BIỆN PHÁP PHÒNG NGỪA, GIẢM THIỂU TÁC ĐỘNG TIÊU CỰC VÀ PHÒNG NGỪA, ỨNG PHÓ RỦI RO, SỰ CỐ CỦA DỰ ÁN 4.1. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án 4.1.1. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn chuẩn bị 4.1.2. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn thi công xây dựng 4.1.3. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn vận hành 4.1.4. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn khác (nếu có) 4.2. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án 4.2.1. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn chuẩn bị 4.2.2. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn thi công xây dựng 4.2.3. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn vận hành 4.2.4. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn khác (nếu có) Trên cơ sở kết quả đánh giá, dự báo các tác động đến môi trường và sức khỏe cộng đồng do các rủi ro, sự cố của dự án gây ra cần đề xuất các biện pháp quản lý, phòng ngừa, ứng phó trong trường hợp xảy ra các sự cố, rủi ro theo từng giai đoạn của dự án (chuẩn bị, thi công xây dựng, vận hành và giai đoạn khác (nếu có)).**
-- **Chương 5. CHƯƠNG TRÌNH QUẢN LÝ VÀ GIÁM SÁT MÔI TRƯỜNG 5.1. Chương trình quản lý môi trường Chương trình quản lý môi trường được thiết lập trên cơ sở tổng hợp kết quả của các Chương 1, 3, 4 dưới dạng bảng như sau:**
+- **Chương 4. BIỆN PHÁP PHỀNG NGỪA, GIẢM THIỂU TÁC ĐỘNG TIẤU CỰC VÀ PHỀNG NGỪA, ỨNG PHỂ RỦI RO, SỰ CỐ CỦA DỰ ÁN 4.1. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn 4.1.1. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn chuẩn bị 4.1.2. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn thi cụng xõy dựng 4.1.3. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn vận hành 4.1.4. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn khỏc (nếu cú) 4.2. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn 4.2.1. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn chuẩn bị 4.2.2. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn thi cụng xõy dựng 4.2.3. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn vận hành 4.2.4. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn khỏc (nếu cú) Trờn cơ sở kết quả đánh giỏ, dự bỏo cỏc tỏc động đến mụi trường và sức khỏe cộng đồng do cỏc rủi ro, sự cố của dự ỏn gõy ra cần đề xuất cỏc biện phỏp quản lý, phũng ngừa, ứng phú trong trường hợp xảy ra cỏc sự cố, rủi ro theo từng giai đoạn của dự ỏn (chuẩn bị, thi cụng xõy dựng, vận hành và giai đoạn khỏc (nếu cú)).**
+- **Chương 5. CHƯƠNG TRÈNH QUẢN Lí VÀ GIÁM SÁT MỄI TRƯỜNG 5.1. Chương trỡnh quản lý mụi trường Chương trỡnh quản lý mụi trường được thiết lập trờn cơ sở tổng hợp kết quả của cỏc Chương 1, 3, 4 dưới dạng bảng như sau:**
 - **Chương 6. THAM VẤN CỘNG ĐỒNG 6.1. Tóm tắt về quá trình tổ chức thực hiện tham vấn cộng đồng Nêu tóm tắt quá trình tổ chức tham vấn ý kiến bằng văn bản của Ủy ban nhân dân cấp xã, tổ chức chịu tác động trực tiếp bởi dự án và quá trình tổ chức tham vấn cộng đồng dân cư chịu tác động trực tiếp bởi dự án dưới hình thức họp cộng đồng dân cư như sau:**
 - **Phụ lục**
 - **Phụ lục**
@@ -97,7 +97,7 @@ fetched_at: 2026-12-13T15:30:54.365378248+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -291,7 +291,7 @@ Phụ lục 2.14 Thông tư này.
 
 Tài nguyên và Môi trường theo quy định của pháp luật.
 
-### Chương IV. KIỂM TRA, XÁC NHẬN CÁC CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH CỦA DỰ ÁN
+### Chương IV. KIỂM TRA, XÁC NHẬN CÁC CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH CỦA DỰ ÁN
 
 ##### Điều 12. Báo cáo kết quả thực hiện các công trình bảo vệ môi trường phục vụ giai đoạn vận hành dự án
 
@@ -837,7 +837,7 @@ tên gọi, địa chỉ, số điện thoại, fax, E-mail.
 
 - Phương án tổ chức thực hiện CQK.
 
-### Chương 2. PHẠM VI ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC VÀ ĐIỀU KIỆN MÔI TRƯỜNG TỰ NHIÊN VÀ KINH TẾ - XÃ HỘI 2.1. Phạm vi không gian và thời gian của đánh giá môi trường chiến lược 2.1.1. Phạm vi không gian Nêu rõ phạm vi không gian thực hiện ĐMC (phạm vi không gian thực hiện ĐMC là những vùng lãnh thổ có khả năng chịu tác động (tiêu cực, tích cực) bởi việc thực hiện CQK).
+### Chương 2. PHẠM VI ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC VÀ ĐIỀU KIỆN MỄI TRƯỜNG TỰ NHIẤN VÀ KINH TẾ - XÃ HỘI 2.1. Phạm vi khụng gian và thời gian của đánh giỏ mụi trường chiến lược 2.1.1. Phạm vi khụng gian Nờu rừ phạm vi khụng gian thực hiện ĐMC (phạm vi khụng gian thực hiện ĐMC là những vựng lónh thổ cú khả năng chịu tỏc động (tiờu cực, tớch cực) bởi việc thực hiện CQK).
 
 2.1.2. Phạm vi thời gian Thể hiện rõ khoảng thời gian được xem xét, dự báo, đánh giá tác động của CQK trong quá trình ĐMC.
 
@@ -961,7 +961,7 @@ Lưu ý: Việc tham vấn được thực hiện nhiều lần trong quá trìn
 
 - Làm rõ các nội dung, ý kiến đã được tiếp thu, không tiếp thu và nêu rõ lý do.
 
-### Chương 5. GIẢI PHÁP DUY TRÌ XU HƯỚNG TÍCH CỰC, PHÒNG NGỪA, GIẢM THIỂU XU HƯỚNG TIÊU CỰC CỦA CÁC VẤN ĐỀ MÔI TRƯỜNG CHÍNH TRONG QUÁ TRÌNH THỰC HIỆN CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH 5.1. Các nội dung của CQK đã được điều chỉnh trên cơ sở kết quả của đánh giá môi trường chiến lược 5.1.1. Các đề xuất, kiến nghị từ kết quả của ĐMC Nêu đầy đủ các đề xuất, kiến nghị dưới góc độ môi trường từ quá trình ĐMC để điều chỉnh các nội dung của CQK.
+### Chương 5. GIẢI PHÁP DUY TRÈ XU HƯỚNG TÍCH CỰC, PHỀNG NGỪA, GIẢM THIỂU XU HƯỚNG TIẤU CỰC CỦA CÁC VẤN ĐỀ MỄI TRƯỜNG CHÍNH TRONG QUÁ TRÈNH THỰC HIỆN CHIẾN LƯỢC, QUY HOẠCH, KẾ HOẠCH 5.1. Cỏc nội dung của CQK đã được điều chỉnh trờn cơ sở kết quả của đánh giỏ mụi trường chiến lược 5.1.1. Cỏc đề xuất, kiến nghị từ kết quả của ĐMC Nờu đầy đủ cỏc đề xuất, kiến nghị dưới gúc độ mụi trường từ quỏ trỡnh ĐMC để điều chỉnh cỏc nội dung của CQK.
 
 5.1.2. Các nội dung của CQK đã được điều chỉnh Trình bày các nội dung CQK đã được điều chỉnh của cơ quan được giao nhiệm vụ xây dựng CQK trên cơ sở các đề xuất, kiến nghị từ quá trình ĐMC bao gồm:
 
@@ -995,7 +995,7 @@ Lưu ý: Việc tham vấn được thực hiện nhiều lần trong quá trìn
 
 5.4. Các giải pháp khác (nếu có)
 
-### Chương 6. CHƯƠNG TRÌNH QUẢN LÝ, GIÁM SÁT MÔI TRƯỜNG 6.1. Quản lý môi trường Trình bày các nội dung về quản lý môi trường trong quá trình triển khai thực hiện quy hoạch, kế hoạch.
+### Chương 6. CHƯƠNG TRÈNH QUẢN Lí, GIÁM SÁT MỄI TRƯỜNG 6.1. Quản lý mụi trường Trỡnh bày cỏc nội dung về quản lý mụi trường trong quỏ trỡnh triển khai thực hiện quy hoạch, kế hoạch.
 
 6.2. Giám sát môi trường Chương trình giám sát môi trường gồm các nội dung:
 
@@ -1361,7 +1361,7 @@ số liệu, dữ liệu tự tạo lập chưa có đủ độ chính xác, tin
 
 Lưu ý: Việc đánh giá, dự báo các tác động không liên quan đến chất thải (như tiếng ồn, độ rung, xói mòn, trượt, sụt, lở, lún đất; xói lở bờ sông, bờ suối, bờ hồ, bờ biển; bồi lắng lòng sông, lòng suối, lòng hồ, đáy biển; thay đổi mực nước mặt, nước ngầm; xâm nhập mặn; xâm nhập phèn; mất rừng, thảm thực vậy, suy thoái các thành phần môi trường vật lý; mất, suy giảm đa dạng sinh học, v.v...) phải làm rõ được quy mô, mức độ của các tác động gắn với yếu tố thời gian và đối tượng chịu tác động.
 
-### Chương 4. BIỆN PHÁP PHÒNG NGỪA, GIẢM THIỂU TÁC ĐỘNG TIÊU CỰC VÀ PHÒNG NGỪA, ỨNG PHÓ RỦI RO, SỰ CỐ CỦA DỰ ÁN 4.1. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án 4.1.1. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn chuẩn bị 4.1.2. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn thi công xây dựng 4.1.3. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn vận hành 4.1.4. Biện pháp phòng ngừa, giảm thiểu các tác động tiêu cực của dự án trong giai đoạn khác (nếu có) 4.2. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án 4.2.1. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn chuẩn bị 4.2.2. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn thi công xây dựng 4.2.3. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn vận hành 4.2.4. Biện pháp quản lý, phòng ngừa và ứng phó rủi ro, sự cố của dự án trong giai đoạn khác (nếu có) Trên cơ sở kết quả đánh giá, dự báo các tác động đến môi trường và sức khỏe cộng đồng do các rủi ro, sự cố của dự án gây ra cần đề xuất các biện pháp quản lý, phòng ngừa, ứng phó trong trường hợp xảy ra các sự cố, rủi ro theo từng giai đoạn của dự án (chuẩn bị, thi công xây dựng, vận hành và giai đoạn khác (nếu có)).
+### Chương 4. BIỆN PHÁP PHỀNG NGỪA, GIẢM THIỂU TÁC ĐỘNG TIẤU CỰC VÀ PHỀNG NGỪA, ỨNG PHỂ RỦI RO, SỰ CỐ CỦA DỰ ÁN 4.1. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn 4.1.1. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn chuẩn bị 4.1.2. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn thi cụng xõy dựng 4.1.3. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn vận hành 4.1.4. Biện phỏp phũng ngừa, giảm thiểu cỏc tỏc động tiờu cực của dự ỏn trong giai đoạn khỏc (nếu cú) 4.2. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn 4.2.1. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn chuẩn bị 4.2.2. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn thi cụng xõy dựng 4.2.3. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn vận hành 4.2.4. Biện phỏp quản lý, phũng ngừa và ứng phú rủi ro, sự cố của dự ỏn trong giai đoạn khỏc (nếu cú) Trờn cơ sở kết quả đánh giỏ, dự bỏo cỏc tỏc động đến mụi trường và sức khỏe cộng đồng do cỏc rủi ro, sự cố của dự ỏn gõy ra cần đề xuất cỏc biện phỏp quản lý, phũng ngừa, ứng phú trong trường hợp xảy ra cỏc sự cố, rủi ro theo từng giai đoạn của dự ỏn (chuẩn bị, thi cụng xõy dựng, vận hành và giai đoạn khỏc (nếu cú)).
 
 4.3. Phương án tổ chức thực hiện các công trình, biện pháp bảo vệ môi trường
 
@@ -1383,7 +1383,7 @@ Yêu cầu:
 
 - Đối với dự án cải tạo, mở rộng, nâng cấp, nâng công suất nội dung của các Điểm 4.1.3 và 4.2.3 Phụ lục này cần nêu rõ kết quả của việc áp dụng các biện pháp phòng ngừa, giảm thiểu tác động tiêu cực, phòng ngừa và ứng phó sự cố môi trường của cơ sở đang hoạt động và phân tích các nguyên nhân của các kết quả đó; hiện trạng các công trình, biện pháp bảo vệ môi trường hiện có của cơ sở đang hoạt động và mối liên hệ của các công trình, biện pháp này với hệ thống công trình, biện pháp bảo vệ môi trường của dự án.
 
-### Chương 5. CHƯƠNG TRÌNH QUẢN LÝ VÀ GIÁM SÁT MÔI TRƯỜNG 5.1. Chương trình quản lý môi trường Chương trình quản lý môi trường được thiết lập trên cơ sở tổng hợp kết quả của các Chương 1, 3, 4 dưới dạng bảng như sau:
+### Chương 5. CHƯƠNG TRÈNH QUẢN Lí VÀ GIÁM SÁT MỄI TRƯỜNG 5.1. Chương trỡnh quản lý mụi trường Chương trỡnh quản lý mụi trường được thiết lập trờn cơ sở tổng hợp kết quả của cỏc Chương 1, 3, 4 dưới dạng bảng như sau:
 
 Các giai đoạn của dự án Chuẩn bị Xây dựng Vận hành Giai đoạn khác của dự án (nếu có) Các công Kinh phí Thời Các Các tác trình, thực hiện các gian Trách Trách hoạt động biện pháp công trình, thực nhiệm tổ nhiệm động bảo vệ biện pháp hiện và môi chức giám của dự môi bảo vệ môi hoàn thực hiện sát trường án trường thành trường 5.2. Chương trình giám sát môi trường Chương trình giám sát môi trường phải được đặt ra cho suốt quá trình thực hiện dự án, được thiết kế theo các giai đoạn chuẩn bị, thi công xây dựng, vận hành và giai đoạn khác của dự án (nếu có), trong đó bao gồm các nội dung giám sát chất thải và giám sát các vấn đề môi trường khác, cụ thể như sau:
 
@@ -1765,7 +1765,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 (Địa danh), ngày... tháng... năm...
 
-Kính gửi: (2) KẾ HOẠCH VẬN HÀNH THỬ NGHIỆM CÁC CÔNG TRÌNH XỬ LÝ CHẤT THẢI của dự án (3) (hoặc của hạng mục/phân kỳ đầu tư của dự án (3))
+Kớnh gửi: (2) KẾ HOẠCH VẬN HÀNH THỬ NGHIỆM CÁC CỄNG TRÈNH XỬ Lí CHẤT THẢI của dự ỏn (3) (hoặc của hạng mục/phân kỳ đầu tư của dự ỏn (3))
 
 1. Địa điểm thực hiện dự án:...
 
@@ -1965,7 +1965,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Kính gửi: (2)
 
-BÁO CÁO KẾT QUẢ THỰC HIỆN CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH
+BÁO CÁO KẾT QUẢ THỰC HIỆN CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH
 
 của Dự án (3)
 
@@ -2129,7 +2129,7 @@ Nơi nhận:
 
 (5) Tên cơ quan phê duyệt báo cáo đánh giá tác động môi trường của dự án; (6) Chủ dự án; (7) Thủ trưởng cơ quan chủ trì thực hiện việc kiểm tra.
 
-Phụ lục 3.4 Mẫu bản nhận xét, đánh giá việc thực hiện công trình bảo vệ môi trường của thành viên đoàn kiểm tra (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN NHẬN XÉT, ĐÁNH GIÁ VIỆC THỰC HIỆN CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG của dự án... (hoặc của hạng mục/phân kỳ đầu tư của dự án...)
+Phụ lục 3.4 Mẫu bản nhận xột, đánh giỏ việc thực hiện cụng trỡnh bảo vệ mụi trường của thành viờn đoàn kiểm tra (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN NHẬN XẪT, ĐÁNH GIÁ VIỆC THỰC HIỆN CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG của dự ỏn... (hoặc của hạng mục/phân kỳ đầu tư của dự ỏn...)
 
 1. Họ và tên người nhận xét, đánh giá:...
 
@@ -2149,7 +2149,7 @@ NGƯỜI VIẾT NHẬN XÉT, ĐÁNH GIÁ
 
 (Ký, ghi họ tên)
 
-Phụ lục 3.5 Mẫu biên bản kiểm tra việc thực hiện công trình bảo vệ môi trường phục vụ giai đoạn vận hành của dự án (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN KIỂM TRA VIỆC THỰC HIỆN CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH của dự án (1) (hoặc của hạng mục/phân kỳ đầu tư của dự án (1)) Đoàn kiểm tra được thành lập theo Quyết định số... ngày... tháng... năm... của (2) đã tiến hành kiểm tra việc thực hiện công trình bảo vệ môi trường phục vụ giai đoạn vận hành của dự án (1) (hoặc của hạng mục/phân kỳ đầu tư của Dự án):
+Phụ lục 3.5 Mẫu biờn bản kiểm tra việc thực hiện cụng trỡnh bảo vệ mụi trường phục vụ giai đoạn vận hành của dự ỏn (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN KIỂM TRA VIỆC THỰC HIỆN CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG PHỤC VỤ GIAI ĐOẠN VẬN HÀNH của dự ỏn (1) (hoặc của hạng mục/phân kỳ đầu tư của dự ỏn (1)) Đoàn kiểm tra được thành lập theo Quyết định số... ngày... thỏng... năm... của (2) đã tiến hành kiểm tra việc thực hiện cụng trỡnh bảo vệ mụi trường phục vụ giai đoạn vận hành của dự ỏn (1) (hoặc của hạng mục/phân kỳ đầu tư của Dự ỏn):
 
 - Thời gian kiểm tra: từ.... giờ.... ngày.... tháng.... năm.... đến.... giờ.... ngày....
 
@@ -2201,7 +2201,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 (Địa danh), ngày... tháng... năm...
 
-GIẤY XÁC NHẬN HOÀN THÀNH CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG
+GIẤY XÁC NHẬN HOÀN THÀNH CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG
 
 của Dự án (2) (3) xác nhận:
 
@@ -2391,7 +2391,7 @@ Nơi nhận:
 
 (*) Tên đầy đủ của văn bản ủy quyền thẩm định và phê duyệt báo cáo đánh giá tác động môi trường.
 
-Phụ lục 4.2 Mẫu bản nhận xét về báo cáo đánh giá môi trường chiến lược, báo cáo đánh giá tác động môi trường dành cho thành viên hội đồng không phải ủy viên phản biện (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN NHẬN XÉT BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC (BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG) CỦA ỦY VIÊN HỘI ĐỒNG
+Phụ lục 4.2 Mẫu bản nhận xột về bỏo cỏo đánh giỏ mụi trường chiến lược, bỏo cỏo đánh giỏ tỏc động mụi trường dành cho thành viờn hội đồng khụng phải ủy viờn phản biện (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN NHẬN XẪT BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC (BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG) CỦA ỦY VIẤN HỘI ĐỒNG
 
 1. Họ và tên người nhận xét:
 
@@ -2449,7 +2449,7 @@ NGƯỜI VIẾT PHIẾU THẨM ĐỊNH
 
 (Ký, ghi họ tên) Ghi chú: (1) Tên cơ quan thường trực thẩm định.
 
-Phụ lục 4.4 Mẫu bản nhận xét báo cáo đánh giá môi trường chiến lược của ủy viên phản biện (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN NHẬN XÉT BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC CỦA ỦY VIÊN PHẢN BIỆN
+Phụ lục 4.4 Mẫu bản nhận xột bỏo cỏo đánh giỏ mụi trường chiến lược của ủy viờn phản biện (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN NHẬN XẪT BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC CỦA ỦY VIẤN PHẢN BIỆN
 
 1. Họ và tên người nhận xét:
 
@@ -2479,7 +2479,7 @@ không thông qua.
 
 (Ký, ghi họ tên)
 
-Phụ lục 4.5 Mẫu bản nhận xét báo cáo đánh giá tác động môi trường của ủy viên phản biện (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN NHẬN XÉT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG CỦA ỦY VIÊN PHẢN BIỆN
+Phụ lục 4.5 Mẫu bản nhận xột bỏo cỏo đánh giỏ tỏc động mụi trường của ủy viờn phản biện (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN NHẬN XẪT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG CỦA ỦY VIẤN PHẢN BIỆN
 
 1. Họ và tên người nhận xét:
 
@@ -2507,7 +2507,7 @@ không thông qua.
 
 (Ký, ghi họ tên)
 
-Phụ lục 4.6 Mẫu biên bản họp thẩm định của hội đồng thẩm định (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN PHIÊN HỌP CHÍNH THỨC HỘI ĐỒNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC (HỘI ĐỒNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG) Tên chiến lược, quy hoạch, kế hoạch (hoặc tên dự án):
+Phụ lục 4.6 Mẫu biờn bản họp thẩm định của hội đồng thẩm định (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BIẤN BẢN PHIẤN HỌP CHÍNH THỨC HỘI ĐỒNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC (HỘI ĐỒNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG) Tờn chiến lược, quy hoạch, kế hoạch (hoặc tờn dự ỏn):
 
 Quyết định thành lập hội đồng thẩm định số... ngày... tháng... năm... của...
 
@@ -2981,7 +2981,7 @@ Nơi nhận:
 
 Phụ lục 6.2 Mẫu bảng tổng hợp công tác đăng ký, xác nhận đăng ký kế hoạch bảo vệ môi trường (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường)
 
-BẢNG TỔNG HỢP CÔNG TÁC ĐĂNG KÝ, XÁC NHẬN ĐĂNG KÝ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
+BẢNG TỔNG HỢP CỄNG TÁC ĐĂNG Kí, XÁC NHẬN ĐĂNG Kí KẾ HOẠCH BẢO VỆ MỄI TRƯỜNG
 
 năm...
 
@@ -3057,7 +3057,7 @@ Nơi nhận:
 
 (Ký, ghi họ tên, chức danh, đóng dấu) Ghi chú: (1) Ủy ban nhân dân cấp tỉnh; (2) Đại diện có thẩm quyền của (1).
 
-Phụ lục 6.4 Mẫu bảng tổng hợp hoạt động thẩm định báo cáo đánh giá môi trường chiến lược; thẩm định, phê duyệt báo cáo đánh giá tác động môi trường; kiểm tra, xác nhận hoàn thành công trình bảo vệ môi trường; đăng ký và xác nhận đăng ký kế hoạch bảo vệ môi trường của Ủy ban nhân dân cấp tỉnh (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) BẢNG TỔNG HỢP HOẠT ĐỘNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC; THẨM ĐỊNH, PHÊ DUYỆT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG; KIỂM TRA, XÁC NHẬN HOÀN THÀNH CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG; ĐĂNG KÝ VÀ XÁC NHẬN ĐĂNG KÝ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG năm... (*) (kèm theo Văn bản số... ngày... tháng... năm... của... )
+Phụ lục 6.4 Mẫu bảng tổng hợp hoạt động thẩm định bỏo cỏo đánh giỏ mụi trường chiến lược; thẩm định, phờ duyệt bỏo cỏo đánh giỏ tỏc động mụi trường; kiểm tra, xỏc nhận hoàn thành cụng trỡnh bảo vệ mụi trường; đăng ký và xỏc nhận đăng ký kế hoạch bảo vệ mụi trường của Ủy ban nhõn dõn cấp tỉnh (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) BẢNG TỔNG HỢP HOẠT ĐỘNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC; THẨM ĐỊNH, PHẤ DUYỆT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG; KIỂM TRA, XÁC NHẬN HOÀN THÀNH CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG; ĐĂNG Kí VÀ XÁC NHẬN ĐĂNG Kí KẾ HOẠCH BẢO VỆ MỄI TRƯỜNG năm... (*) (kốm theo Văn bản số... ngày... thỏng... năm... của... )
 
 - Tên cơ quan báo cáo:...
 
@@ -3149,7 +3149,7 @@ Nơi nhận:
 
 Phụ lục 6.6 Mẫu bảng tổng hợp hoạt động thẩm định báo cáo đánh giá môi trường chiến lược; thẩm định, phê duyệt báo cáo đánh giá tác động môi trường;
 
-kiểm tra, xác nhận hoàn thành công trình bảo vệ môi trường của Bộ, cơ quan ngang bộ (Ban hành kèm theo Thông tư số 27/2015/TT-BTNMT ngày 29 tháng 5 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường) BẢNG TỔNG HỢP HOẠT ĐỘNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC; THẨM ĐỊNH, PHÊ DUYỆT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG; KIỂM TRA, XÁC NHẬN HOÀN THÀNH CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG năm... (*) (kèm theo Văn bản số... ngày... tháng... năm... của...)
+kiểm tra, xỏc nhận hoàn thành cụng trỡnh bảo vệ mụi trường của Bộ, cơ quan ngang bộ (Ban hành kốm theo Thụng tư số 27/2015/TT-BTNMT ngày 29 thỏng 5 năm 2015 của Bộ trưởng Bộ Tài nguyờn và Mụi trường về đánh giỏ mụi trường chiến lược, đánh giỏ tỏc động mụi trường và kế hoạch bảo vệ mụi trường) BẢNG TỔNG HỢP HOẠT ĐỘNG THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC; THẨM ĐỊNH, PHẤ DUYỆT BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG; KIỂM TRA, XÁC NHẬN HOÀN THÀNH CỄNG TRÈNH BẢO VỆ MỄI TRƯỜNG năm... (*) (kốm theo Văn bản số... ngày... thỏng... năm... của...)
 
 - Tên cơ quan báo cáo:
 

@@ -49,7 +49,7 @@ fetched_at: 2026-12-13T15:30:23.186834829+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -267,7 +267,7 @@ c) Định kỳ vào tháng 12 hàng năm báo cáo Ủy ban nhân dân cấp hu
 
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
-Nguyễn Mạnh Hiển Mẫu số 01 (Ban hành kèm theo Thông tư số 09/2013/TT-BTNMT ngày 28 tháng 5 năm 2013 của Bộ Tài nguyên và Môi trường) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ TIẾP TỤC ĐƯỢC GIAO ĐẤT NÔNG NGHIỆP CHO HỘ GIA ĐÌNH, CÁ NHÂN TRỰC TIẾP SẢN XUẤT NÔNG NGHIỆP Kính gửi: Ủy ban nhân dân xã (phường, thị trấn).......................................
+Nguyễn Mạnh Hiển Mẫu số 01 (Ban hành kốm theo Thụng tư số 09/2013/TT-BTNMT ngày 28 thỏng 5 năm 2013 của Bộ Tài nguyờn và Mụi trường) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ TIẾP TỤC ĐƯỢC GIAO ĐẤT NỄNG NGHIỆP CHO HỘ GIA ĐÌNH, CÁ NHÂN TRỰC TIẾP SẢN XUẤT NỄNG NGHIỆP Kớnh gửi: Ủy ban nhõn dõn xó (phường, thị trấn).......................................
 
 Ủy ban nhân dân huyện (quận, thị xã, thành phố thuộc tỉnh).....
 

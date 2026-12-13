@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2428",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2428&classid=1",
+  "fetched_at": "2026-12-13T19:39:29.504262488Z",
+  "page_sha256": "4b943be4e9251909720a660afa7f0ecce7c75456e0cdf9ffb42084f679819a66",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1957",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "519/TTg",
+    "Trích yếu": "Nghị định Quy định thể lệ về bảo tồn cổ tích"
+  },
+  "files": [
+    {
+      "name": "2428_nd519cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2428_nd519cp.rtf",
+      "path": "raw/vanban/2428/2428_nd519cp.rtf",
+      "sha256": "d4db4808dfe8d3b42f4e9ab2ba0ac3528c46715896dbbac6e7aedb78f52a33d5",
+      "bytes": 35924,
+      "content_type": "text/rtf"
+    }
+  ]
+}

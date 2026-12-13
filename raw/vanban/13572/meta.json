@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13572",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13572&classid=1",
+  "fetched_at": "2026-12-13T19:10:49.319084595Z",
+  "page_sha256": "a358467895ab01842b9e64445bb77cf1473ff6c9a9a90cbb3a9b33243d14958a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "196/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "13960_nd196cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13960_nd196cp.rtf",
+      "path": "raw/vanban/13572/13960_nd196cp.rtf",
+      "sha256": "e193f0a4623d5602e513064934a566e1cc06bb4e756bb1825a3d5baea004dc2e",
+      "bytes": 97852,
+      "content_type": "text/rtf"
+    }
+  ]
+}

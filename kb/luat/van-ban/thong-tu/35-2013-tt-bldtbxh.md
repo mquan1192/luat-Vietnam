@@ -660,7 +660,7 @@ II. QUAN HỆ GIA ĐÌNH
 
 ...............................................................................................................................
 
-III. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+III. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Làm công việc, giữ chức vụ, cấp bậc gì? tại cơ Từ tháng........... năm............
 
@@ -728,7 +728,7 @@ Kính gửi: Sở Lao động - Thương binh và Xã hội2................
 
 BÁO CÁO
 
-Tình hình thực hiện công tác hỗ trợ nạn nhân bị mua bán của cơ sở hỗ trợ nạn nhân I. TÌNH HÌNH, KẾT QUẢ THỰC HIỆN CÔNG TÁC HỖ TRỢ NẠN NHÂN
+Tỡnh hỡnh thực hiện cụng tỏc hỗ trợ nạn nhõn bị mua bỏn của cơ sở hỗ trợ nạn nhõn I. TÈNH HÈNH, KẾT QUẢ THỰC HIỆN CỄNG TÁC HỖ TRỢ NẠN NHÂN
 
 1. Thực trạng
 
@@ -1074,11 +1074,11 @@ Giống như mục 2;
 
 Địa chỉ cụ thể của cơ sở hỗ trợ nạn nhân.
 
-Phụ lục 11 PHƯƠNG ÁN GIẢI QUYẾT ĐỐI VỚI NẠN NHÂN, NGƯỜI LAO ĐỘNG, NGƯỜI CÓ QUYỀN, NGHĨA VỤ VÀ LỢI ÍCH LIÊN QUAN CỦA CƠ SỞ NẠN NHÂN KHI CHẤM DỨT HOẠT ĐỘNG (Ban hành kèm theo Thông tư số 35/2013/TT-BLĐTBXH ngày 30 tháng 12 năm 2013 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......1....., ngày...... tháng...... năm 20.....
+Phụ lục 11 PHƯƠNG ÁN GIẢI QUYẾT ĐỐI VỚI NẠN NHÂN, NGƯỜI LAO ĐỘNG, NGƯỜI Cể QUYỀN, NGHĨA VỤ VÀ LỢI ÍCH LIẤN QUAN CỦA CƠ SỞ NẠN NHÂN KHI CHẤM DỨT HOẠT ĐỘNG (Ban hành kốm theo Thụng tư số 35/2013/TT-BLĐTBXH ngày 30 thỏng 12 năm 2013 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ......1....., ngày...... thỏng...... năm 20.....
 
 PHƯƠNG ÁN
 
-Giải quyết đối với nạn nhân, người lao động, người có quyền, nghĩa vụ và lợi ích liên quan của cơ sở nạn nhân khi chấm dứt hoạt động I. TÓM TẮT TÌNH HÌNH
+Giải quyết đối với nạn nhõn, người lao động, người cú quyền, nghĩa vụ và lợi ớch liờn quan của cơ sở nạn nhõn khi chấm dứt hoạt động I. TỂM TẮT TÈNH HÈNH
 
 1. Thông tin chung về cơ sở hỗ trợ nạn nhân
 

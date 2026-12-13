@@ -80,7 +80,7 @@ fetched_at: 2026-12-13T14:42:55.176626708+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -606,9 +606,9 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Võ Tuấn Nhân
 
-Phụ lục 1 BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CÔNG TÁC BẢO VỆ MÔI TRƯỜNG CỤM CÔNG NGHIỆP (Ban hành kèm theo Thông tư số 31/2016/TT-BTNMT ngày 14 tháng 10 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Tên chủ đầu tư xây dựng và kinh doanh hạ tầng
+Phụ lục 1 BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CỄNG TÁC BẢO VỆ MỄI TRƯỜNG CỤM CỄNG NGHIỆP (Ban hành kốm theo Thụng tư số 31/2016/TT-BTNMT ngày 14 thỏng 10 năm 2016 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Tờn chủ đầu tư xõy dựng và kinh doanh hạ tầng
 
-BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CÔNG TÁC BẢO VỆ MÔI TRƯỜNG CỤM CÔNG NGHIỆP
+BÁO CÁO KẾT QUẢ QUAN TRẮC VÀ CỄNG TÁC BẢO VỆ MỄI TRƯỜNG CỤM CỄNG NGHIỆP
 
 CƠ QUAN CHỦ TRÌ
 
@@ -666,7 +666,7 @@ III. CÔNG TÁC BẢO VỆ MÔI TRƯỜNG
 
 4. Tổng lượng chất thải rắn thông thường/nguy hại phát sinh và được xử lý.
 
-IV. CÔNG TÁC PHÒNG NGỪA, ỨNG PHÓ VÀ KHẮC PHỤC SỰ CỐ MÔI TRƯỜNG
+IV. CỄNG TÁC PHỀNG NGỪA, ỨNG PHỂ VÀ KHẮC PHỤC SỰ CỐ MỄI TRƯỜNG
 
 1. Việc xây dựng kế hoạch phòng ngừa, ứng phó và khắc phục sự cố môi trường.
 
@@ -870,7 +870,7 @@ giải quyết được các vấn đề về môi trường và kinh tế - xã
 
 - Cam kết theo dõi và thực hiện đúng các quy định về xử phạt các cơ sở sản xuất trong làng nghề nếu để xảy ra các sự cố.
 
-Phụ lục 3 TIÊU CHÍ ĐÁNH GIÁ, PHÂN LOẠI LÀNG NGHỀ THEO MỨC ĐỘ Ô NHIỄM MÔI TRƯỜNG (Ban hành kèm theo Thông tư số 31/2016/TT-BTNMT ngày 14 tháng 10 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Việc đánh giá, phân loại mức độ ô nhiễm môi trường đối với từng làng nghề được thực hiện theo các bước sau:
+Phụ lục 3 TIẤU CHÍ ĐÁNH GIÁ, PHÂN LOẠI LÀNG NGHỀ THEO MỨC ĐỘ ễ NHIỄM MỄI TRƯỜNG (Ban hành kốm theo Thụng tư số 31/2016/TT-BTNMT ngày 14 thỏng 10 năm 2016 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Việc đánh giỏ, phõn loại mức độ ụ nhiễm mụi trường đối với từng làng nghề được thực hiện theo cỏc bước sau:
 
 Bước 1: Xác định loại hình sản xuất đặc thù của làng nghề (các loại hình cụ thể tại Bảng 2.1).
 
@@ -934,7 +934,7 @@ A > 2,0
 
 Ô nhiễm môi trường nghiêm trọng
 
-Phụ lục 4 DANH MỤC NGÀNH NGHỀ KHÔNG ĐƯỢC KHUYẾN KHÍCH PHÁT TRIỂN TẠI LÀNG NGHỀ CÓ NGUY CƠ GÂY Ô NHIỄM MÔI TRƯỜNG CAO (Ban hành kèm theo Thông tư số 31/2016/TT-BTNMT ngày 14 tháng 10 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Nhóm I Là các cơ sở thuộc nhóm ngành nghề có công đoạn sản xuất có nguy cơ gây ô nhiễm môi trường sau:
+Phụ lục 4 DANH MỤC NGÀNH NGHỀ KHỄNG ĐƯỢC KHUYẾN KHÍCH PHÁT TRIỂN TẠI LÀNG NGHỀ Cể NGUY CƠ GÂY ễ NHIỄM MỄI TRƯỜNG CAO (Ban hành kốm theo Thụng tư số 31/2016/TT-BTNMT ngày 14 thỏng 10 năm 2016 của Bộ trưởng Bộ Tài nguyờn và Mụi trường) Nhúm I Là cỏc cơ sở thuộc nhúm ngành nghề cú cụng đoạn sản xuất cú nguy cơ gõy ụ nhiễm mụi trường sau:
 
 - Hầm than củi: công đoạn đốt củi và hầm trong lò.
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15064",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15064&classid=1",
+  "fetched_at": "2026-12-13T19:04:42.500691871Z",
+  "page_sha256": "e379a9d3b0bfbce3cd2ced5c405be5159ebdac8fc05e28a1af55a12d4da601a3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "156/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung các Nghị định quy định chi tiết thi hành Luật Thuế tiêu thụ đặc biệt và Luật thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "15576_nd156cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15576_nd156cp.rtf",
+      "path": "raw/vanban/15064/15576_nd156cp.rtf",
+      "sha256": "66b85902cf843fd0723e9a63ea98111ecf8ff76ded2af43ac7de74ff56d35fe0",
+      "bytes": 40005,
+      "content_type": "text/rtf"
+    }
+  ]
+}

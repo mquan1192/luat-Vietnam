@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13440",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13440&classid=1",
+  "fetched_at": "2026-12-13T19:11:37.999296275Z",
+  "page_sha256": "e5fd88f556eaf9f716345a9dc5b7dcfffac91ec58e36fd74d6e30ecee836e45e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "170/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về sắp xếp, đổi mới và phát triển nông trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "13823_nd170cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13823_nd170cp.rtf",
+      "path": "raw/vanban/13440/13823_nd170cp.rtf",
+      "sha256": "337dbdbcdb111a7c47361533c35f6e2c204b2c781a064c633f13367dbcaff544",
+      "bytes": 51838,
+      "content_type": "text/rtf"
+    }
+  ]
+}

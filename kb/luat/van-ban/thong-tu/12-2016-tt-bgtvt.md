@@ -602,7 +602,7 @@ Kho bạc nhà nước hoặc Ngân hàng thương mại đã ghi ở (13a).
 
 Ghi họ tên, chức vụ, đơn vị người thi hành Quyết định; cơ quan, tổ chức có liên quan.
 
-Mẫu 03 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phúc Số:.../QĐ-HTHQĐPT ...2, ngày... tháng... năm...
+Mẫu 03 TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phỳc Số:.../QĐ-HTHQĐPT ...2, ngày... thỏng... năm...
 
 QUYẾT ĐỊNH
 
@@ -658,7 +658,7 @@ Ghi họ tên, chức vụ, đơn vị người thi hành Quyết định; cơ q
 
 Ghi rõ họ tên của cá nhân vi phạm được hoãn chấp hành.
 
-Mẫu 04 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phúc Số:.../QĐ-.........2 ...3, ngày... tháng... năm...
+Mẫu 04 TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phỳc Số:.../QĐ-.........2 ...3, ngày... thỏng... năm...
 
 QUYẾTĐỊNH
 
@@ -818,7 +818,7 @@ Ghi rõ lý do không ra quyết định xử phạt (theo các trường hợp 
 
 Ghi họ tên, cấp bậc, chức vụ người tổ chức thực hiện Quyết định; cơ quan, tổ chức có liên quan.
 
-Mẫu 06 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phúc ...2, ngày... tháng... năm...
+Mẫu 06 TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN RA QUYẾT ĐỊNH1 Độc lập - Tự do - Hạnh phỳc ...2, ngày... thỏng... năm...
 
 Số:.../QĐ-TGTVPTGPCC
 
@@ -892,7 +892,7 @@ Ghi rõ lý do tạm giữ theo quy định tại Khoản 1 Điều 125 Luật X
 
 Ghi họ tên, chức vụ, đơn vị người tổ chức thực hiện việc tạm giữ.
 
-Mẫu 07 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN LẬP BIÊN BẢN1 Độc lập - Tự do - Hạnh phúc Số:.../BB-VPHC ...2, ngày... tháng... năm...
+Mẫu 07 TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN LẬP BIẤN BẢN1 Độc lập - Tự do - Hạnh phỳc Số:.../BB-VPHC ...2, ngày... thỏng... năm...
 
 BIÊN BẢN VI PHẠM HÀNH CHÍNH
 
@@ -1000,7 +1000,7 @@ Nếu cá nhân vi phạm là người chưa thành niên, gửi cho cha mẹ ho
 
 Họ tên, chức vụ, đơn vị của người có thẩm quyền xử phạt vi phạm hành chính.
 
-Mẫu 08 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN LẬP BIÊN BẢN1 Độc lập - Tự do - Hạnh phúc Số:.../BB-VVKNQĐ ...2, ngày... tháng... năm...
+Mẫu 08 TẤN CƠ QUAN CHỦ QUẢN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN LẬP BIẤN BẢN1 Độc lập - Tự do - Hạnh phỳc Số:.../BB-VVKNQĐ ...2, ngày... thỏng... năm...
 
 BIÊN BẢN
 
@@ -1046,7 +1046,7 @@ Nếu người chứng kiến cũng là người của chính quyền địa ph�
 
 Ghi rõ tên xã, phường, thị trấn nơi cá nhân vi phạm cư trú/tổ chức vi phạm có trụ sở.
 
-Mẫu 09 TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN LẬP BIÊN BẢN1 Số:.../BB-TGTVPT
+Mẫu 09 TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN LẬP BIẤN BẢN1 Số:.../BB-TGTVPT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

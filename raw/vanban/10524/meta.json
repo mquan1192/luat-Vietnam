@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10524",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10524&classid=1",
+  "fetched_at": "2026-12-13T19:26:41.883170117Z",
+  "page_sha256": "5c2cf09dac6f6ba0315e007f40575b7c25a4a2235f8592d569bb5acbe7e10f43",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "49/2002/NĐ-ND",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 103/1999/NĐ-CP ngày 10 tháng 9 năm 1999 của Chính phủ về giao, bán, khoán kinh doanh, cho thuê doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "10738_nd49cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10738_nd49cp.rtf",
+      "path": "raw/vanban/10524/10738_nd49cp.rtf",
+      "sha256": "716874f353c3489e9029331daf4328b7971bc65dd22053c26e5a0d46b57d85b3",
+      "bytes": 41252,
+      "content_type": "text/rtf"
+    }
+  ]
+}

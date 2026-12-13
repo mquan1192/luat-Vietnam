@@ -67,7 +67,7 @@ fetched_at: 2026-12-13T05:51:15.969661685+00:00
   - Điều 25. Thời giờ làm việc trong điều kiện có yếu tố nguy hiểm, yếu tố có hại
   - Điều 26. Điều dưỡng phục hồi sức khỏe
   - Điều 27. Quản lý sức khỏe người lao động
-- **Mục 4. QUẢN LÝ MÁY, THIẾT BỊ, VẬT TƯ, CHẤT CÓ YÊU CẦU NGHIÊM NGẶT VỀ AN TOÀN, VỆ SINH LAO ĐỘNG**
+- **Mục 4**
   - Điều 28. Máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động
   - Điều 29. Lập phương án bảo đảm an toàn, vệ sinh lao động khi xây dựng mới, mở rộng hoặc cải tạo công trình, cơ sở để sản xuất, sử dụng, bảo quản, lưu giữ máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động
   - Điều 30. Sử dụng máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động
@@ -631,7 +631,11 @@ _14/VBHN-VPQH · Chương II > Mục 3_
 
 2. Người sử dụng lao động có trách nhiệm lập và quản lý hồ sơ sức khỏe của người lao động, hồ sơ sức khỏe của người bị bệnh nghề nghiệp; thông báo kết quả khám sức khỏe, khám phát hiện bệnh nghề nghiệp để người lao động biết; hằng năm, báo cáo về việc quản lý sức khỏe người lao động thuộc trách nhiệm quản lý cho cơ quan quản lý nhà nước về y tế có thẩm quyền.
 
-#### Mục 4. QUẢN LÝ MÁY, THIẾT BỊ, VẬT TƯ, CHẤT CÓ YÊU CẦU NGHIÊM NGẶT VỀ AN TOÀN, VỆ SINH LAO ĐỘNG
+#### Mục 4
+
+QUẢN Lí MÁY, THIẾT BỊ, VẬT TƯ, CHẤT Cể YẤU CẦU
+
+NGHIÊM NGẶT VỀ AN TOÀN, VỆ SINH LAO ĐỘNG
 
 ##### Điều 28. Máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động
 

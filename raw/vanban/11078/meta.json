@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11078",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11078&classid=1",
+  "fetched_at": "2026-12-13T19:25:47.028887142Z",
+  "page_sha256": "a238c3a2a24a0d1976ced6859f529662721ef03eaac81a8f3a670a43501d97a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "77/2002/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Cao Bằng, tỉnh Cao Bằng"
+  },
+  "files": [
+    {
+      "name": "11341_nd77cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11341_nd77cp.rtf",
+      "path": "raw/vanban/11078/11341_nd77cp.rtf",
+      "sha256": "ae3ff4b93b4bb859298767a5595491f89f9384ee6df038d1f40faf9f5aadb7b1",
+      "bytes": 10710,
+      "content_type": "text/rtf"
+    }
+  ]
+}

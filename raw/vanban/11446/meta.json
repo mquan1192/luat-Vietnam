@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11446",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11446&classid=1",
+  "fetched_at": "2026-12-13T19:24:21.107152990Z",
+  "page_sha256": "84c4f3fb6cdee01fdc6ee2b4d7c0bff21f9ec5925f7df8c9ff2f06d212dc7afc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "04/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về khen thưởng đối với cá nhân, gia đình, cơ quan, tổ chức có thành tích trong phòng, chống ma tuý"
+  },
+  "files": [
+    {
+      "name": "11717_nd4cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11717_nd4cp.rtf",
+      "path": "raw/vanban/11446/11717_nd4cp.rtf",
+      "sha256": "bdcc61487e97089a9e58ff78f88653894c04e56e125c088deddd7014a5cb7ac6",
+      "bytes": 27743,
+      "content_type": "text/rtf"
+    }
+  ]
+}

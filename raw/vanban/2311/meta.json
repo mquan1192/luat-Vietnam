@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2311",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2311&classid=1",
+  "fetched_at": "2026-12-13T19:36:15.568752543Z",
+  "page_sha256": "25fadd1b511d39a95d5063505d0dc9f0d6551d504e62fd2f2cfa4732cabf6332",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "174/CP",
+    "Trích yếu": "Nghị định về quy định cơ cấu thành viên Uỷ ban Nhân dân và số Phó Chủ tịch Uỷ ban nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "2311_nd174cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2311_nd174cp.rtf",
+      "path": "raw/vanban/2311/2311_nd174cp.rtf",
+      "sha256": "1da18ded29e96d9b4c9f80e139abf59c8c039cdfac456e18e969d444f6a8d6ad",
+      "bytes": 15826,
+      "content_type": "text/rtf"
+    }
+  ]
+}

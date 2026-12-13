@@ -127,8 +127,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỂ THỨC BAY CHẶN, BAY KÈM, BAY ÉP TÀU BAY VI PHẠM VÙNG TRỜI VIỆT NAM HẠ CÁNH TẠI CẢNG HÀNG KHÔNG, SÂN BAY VÀ SỬ DỤNG THÔNG TIN, KÝ, TÍN HIỆU",
-      "vi_tri": "Chương II"
+      "tieu_de": "THỂ THỨC BAY CHẶN, BAY KÈM, BAY ÉP TÀU BAY",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "VI PHẠM VÙNG TRỜI VIỆT NAM HẠ CÁNH TẠI CẢNG HÀNG KHỄNG, SÂN BAY VÀ SỬ DỤNG THỄNG TIN, Kí, TÍN HIỆU"
+      ]
     },
     {
       "kind": "dieu",
@@ -340,8 +343,10 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "THÔNG TIN, KÝ TÍN HIỆU SỬ DỤNG TRONG TRƯỜNG HỢP BAY CHẶN, BAY KÈM, BAY ÉP TÀU BAY VI PHẠM VÙNG TRỜI VIỆT NAM HẠ CÁNH TẠI CẢNG HÀNG KHÔNG, SÂN BAY",
       "noi_dung": [
+        "THỄNG TIN, Kí TÍN HIỆU SỬ DỤNG TRONG TRƯỜNG HỢP BAY CHẶN, BAY KẨM,",
+        "BAY ÉP TÀU BAY VI PHẠM VÙNG TRỜI VIỆT NAM HẠ CÁNH",
+        "TẠI CẢNG HÀNG KHÔNG, SÂN BAY",
         "(Kèm theo Nghị định số 139/2024/NĐ-CP ngày 24 tháng 10 năm 2024 của Chính phủ)",
         "1. Tín hiệu do tàu bay bay chặn, bay kèm, bay ép phát ra và tàu bay bị bay chặn, bay kèm, bay ép đáp lại",
         "| Loại | Tín hiệu của tàu bay bay chặn, bay kèm, bay ép | Ý nghĩa | Đáp lại của tàu bay bị bay chặn, bay kèm, bay ép | Ý nghĩa |",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12516",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12516&classid=1",
+  "fetched_at": "2026-12-13T19:17:18.749105238Z",
+  "page_sha256": "51912e76282926e41b6de03082b2566a337420274e57f14cd87c7c4ef0039266",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "19/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Luật Bẳuc đại biểu Hội đồng nhân dân năm 2003"
+  },
+  "files": [
+    {
+      "name": "12840_nd19cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12840_nd19cp.rtf",
+      "path": "raw/vanban/12516/12840_nd19cp.rtf",
+      "sha256": "aa54b5f12c6d16c25fccfec490cb2d7d0a9fff363487a89a2a19f59c0dead59c",
+      "bytes": 61541,
+      "content_type": "text/rtf"
+    }
+  ]
+}

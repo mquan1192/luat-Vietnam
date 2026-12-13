@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "8983",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=8983&classid=1",
+  "fetched_at": "2026-12-13T19:30:20.687201080Z",
+  "page_sha256": "24cdd10c8735d35a3737ea34d313437b3d8ab661f470f1859be9ae2fabbbbf02",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/05/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "20/2001/NĐ-CP",
+    "Trích yếu": "Nghị định quy định tiêu chuẩn, thủ tục bổ nhiệm và miễn nhiệm các chức danh giáo sư và phó giáo sư"
+  },
+  "files": [
+    {
+      "name": "9119_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9119_nd20cp.rtf",
+      "path": "raw/vanban/8983/9119_nd20cp.rtf",
+      "sha256": "e7cc0f8bbda85b4dcdfa8d36db3f670e07a60193aabb3bae6b543498ec8b25de",
+      "bytes": 40843,
+      "content_type": "text/rtf"
+    }
+  ]
+}

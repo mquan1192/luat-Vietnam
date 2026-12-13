@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12686",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12686&classid=1",
+  "fetched_at": "2026-12-13T19:14:31.971902099Z",
+  "page_sha256": "25fb54eaf3fc3d9a0320a60b25de72ce7b2b4f52bea97a21d62550c09fccf6d5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "91/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bắc Ninh nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13015_nd91cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13015_nd91cp.rtf",
+      "path": "raw/vanban/12686/13015_nd91cp.rtf",
+      "sha256": "13a6807888e63fc0a4eed26d91cddd1c38066f6d9836c7129949c79788dca1c7",
+      "bytes": 16632,
+      "content_type": "text/rtf"
+    }
+  ]
+}

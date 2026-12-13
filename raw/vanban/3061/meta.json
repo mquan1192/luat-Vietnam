@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3061",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3061&classid=1",
+  "fetched_at": "2026-12-13T19:34:29.945030531Z",
+  "page_sha256": "451b91d9b95715cf7a44e4217fba2fab5f362662eb5a7504aadea52aadc0ce0e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "71/CP",
+    "Trích yếu": "Nghị định về việc thành lập thị trấn huyện lỵ huyện Xuyên Mộc, xã Lộc An thuộc Huyện Long Đất, tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "3061_nd71cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3061_nd71cp.rtf",
+      "path": "raw/vanban/3061/3061_nd71cp.rtf",
+      "sha256": "f3be4fc23bb7414d90217919ac5729f71116c42b10a16267b0060f5ae9fd813b",
+      "bytes": 7490,
+      "content_type": "text/rtf"
+    }
+  ]
+}

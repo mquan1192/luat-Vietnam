@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12178",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12178&classid=1",
+  "fetched_at": "2026-12-13T19:20:38.471040852Z",
+  "page_sha256": "8862b98e56945dcfb553291feb88eda4bea9b9802b74412901cc753d70187229",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "95/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, phường thuộc các huyện Sông Hinh, Phú Hoà và thị xã Tuy Hoà, tỉnh Phú Yên"
+  },
+  "files": [
+    {
+      "name": "12494_nd95cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12494_nd95cp.rtf",
+      "path": "raw/vanban/12178/12494_nd95cp.rtf",
+      "sha256": "e51c63c4bb3a69411fa5b530d15a2a4c2dafb0b9f2ab5bc0d490c587f722709c",
+      "bytes": 9474,
+      "content_type": "text/rtf"
+    }
+  ]
+}

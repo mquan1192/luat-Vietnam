@@ -1269,7 +1269,7 @@ NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản l
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.”
 
-Phụ lục 119 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ BỘ GIAO THÔNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
+Phụ lục 119 (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
 
 /GCT-TCĐBVN
 
@@ -1387,7 +1387,7 @@ Ghi chú:
 
 (2): Tên cơ quan cấp trên trực tiếp của cơ sở đào tạo (nếu có).
 
-Phụ lục 422 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Kính gửi: Tổng cục Đường bộ Việt Nam Tôi là:........................................................ Quốc tịch:....................................;
+Phụ lục 422 (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;
 
 Ảnh màu Sinh ngày:............. tháng......... năm........;
 

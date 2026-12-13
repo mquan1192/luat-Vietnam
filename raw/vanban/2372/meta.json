@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2372",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2372&classid=1",
+  "fetched_at": "2026-12-13T19:39:36.105021370Z",
+  "page_sha256": "8592c15f8738b288091c119c0319dcc8f6a6888f91ffdc2b5539addc1c45ff7c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/05/1956",
+    "Người ký": "Phan Kế Toại",
+    "Số, ký hiệu": "764/TTg",
+    "Trích yếu": "Nghị định Ban hành bản Điều lệ đăng ký hộ tịch"
+  },
+  "files": [
+    {
+      "name": "2372_nd764cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2372_nd764cp.rtf",
+      "path": "raw/vanban/2372/2372_nd764cp.rtf",
+      "sha256": "a55424b3e5133ddfc9dab473fb8279fac7d06f457db5eb914cedcc57921c6683",
+      "bytes": 26427,
+      "content_type": "text/rtf"
+    }
+  ]
+}

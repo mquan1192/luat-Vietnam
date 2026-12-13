@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2794",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2794&classid=1",
+  "fetched_at": "2026-12-13T19:35:17.259102086Z",
+  "page_sha256": "988ce0599e71668c921beb449ffad9693af4c594dae45e47be6e64d40113db50",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "96/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu"
+  },
+  "files": [
+    {
+      "name": "2794_nd96cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2794_nd96cp.rtf",
+      "path": "raw/vanban/2794/2794_nd96cp.rtf",
+      "sha256": "b5124361bc0b736cfca4dffae45f8d731f1c71b50636c6a2f90114ec6ad36d3a",
+      "bytes": 92993,
+      "content_type": "text/rtf"
+    }
+  ]
+}

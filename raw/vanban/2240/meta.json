@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2240",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2240&classid=1",
+  "fetched_at": "2026-12-13T19:35:55.083748065Z",
+  "page_sha256": "5f8ba22a6d9161bd8c6a9384e6ef9d5c066335eb8dbddaa42f6bc187eee76caa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/12/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "186/CP",
+    "Trích yếu": "Nghị định về việc thu lệ phí giao thông qua giá xăng dầu"
+  },
+  "files": [
+    {
+      "name": "2240_nd186cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2240_nd186cp.rtf",
+      "path": "raw/vanban/2240/2240_nd186cp.rtf",
+      "sha256": "7cddf1db6e5842d53dc888b8a8cabedb9fb14353359c88f35a2cc6e10f2df4ea",
+      "bytes": 9324,
+      "content_type": "text/rtf"
+    }
+  ]
+}

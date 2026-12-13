@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11685",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11685&classid=1",
+  "fetched_at": "2026-12-13T19:23:02.299059464Z",
+  "page_sha256": "9c69eec4887321cb07a0da90d6eaa6aed0e7c7dd7e201ee9ba7382461e0e8642",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các xã Mã Đà, Hiếu Liêm thuộc huyện Vĩnh Cửu, tỉnh Đồng Nai"
+  },
+  "files": [
+    {
+      "name": "11969_nd25cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11969_nd25cp.rtf",
+      "path": "raw/vanban/11685/11969_nd25cp.rtf",
+      "sha256": "00aa4848db1059f82589fc6c36b8b761835b0508ab878ab6a75da307cf4d14a8",
+      "bytes": 10466,
+      "content_type": "text/rtf"
+    }
+  ]
+}

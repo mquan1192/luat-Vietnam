@@ -2241,8 +2241,10 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "VI PHẠM KHÁC CÓ LIÊN QUAN ĐẾN GIAO THÔNG ĐƯỜNG SẮT",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "VI PHẠM KHÁC Cể LIẤN QUAN ĐẾN GIAO THỄNG ĐƯỜNG SẮT"
+      ]
     },
     {
       "kind": "dieu",

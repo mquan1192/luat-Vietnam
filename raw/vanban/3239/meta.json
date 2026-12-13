@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3239",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3239&classid=1",
+  "fetched_at": "2026-12-13T19:33:01.358278389Z",
+  "page_sha256": "d220d2e5b11fb10decf4cceb8338611ff8a941a287d5770fd63186827275b547",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "87/CP",
+    "Trích yếu": "Nghị định quy định chi tiết việc phân cấp, quản lý, lập, chấp hành và quyết toán ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "3239_nd87cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3239_nd87cp.rtf",
+      "path": "raw/vanban/3239/3239_nd87cp.rtf",
+      "sha256": "87e6acdaa95596b2ea57756589c8bcbd2c4c3dd14af88942932df5de121c6cde",
+      "bytes": 151906,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13637",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13637&classid=1",
+  "fetched_at": "2026-12-13T19:10:36.266631305Z",
+  "page_sha256": "9bce5d5af567ae4bb312145bf07028a12749f84a9373591ad40730cb3d3b6b1b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "202/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và hoạt động ngân hàng"
+  },
+  "files": [
+    {
+      "name": "14025_nd202cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14025_nd202cp.rtf",
+      "path": "raw/vanban/13637/14025_nd202cp.rtf",
+      "sha256": "de1f19f7d3f2d3bd2b3a0ba8f6d45516c786d2f2dd1760f7550b623c3b8a2cfa",
+      "bytes": 163061,
+      "content_type": "text/rtf"
+    }
+  ]
+}

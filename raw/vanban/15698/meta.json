@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15698",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15698&classid=1",
+  "fetched_at": "2026-12-13T19:02:01.847521008Z",
+  "page_sha256": "466aa5bf4ffab9240d1c2a3fbfb231cf11cc0d74298fcd02d9239fb629571e8a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "88/NĐ-CP",
+    "Trích yếu": "Nghị định về đăng ký kinh doanh"
+  },
+  "files": [
+    {
+      "name": "16654_nd88cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16654_nd88cp.doc",
+      "path": "raw/vanban/15698/16654_nd88cp.doc",
+      "sha256": "1746129e578990b301d81505e96215f9f401f3b746a7eb8c18f8e34210b5f99e",
+      "bytes": 525824,
+      "content_type": "application/msword"
+    }
+  ]
+}

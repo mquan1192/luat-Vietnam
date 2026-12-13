@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11367",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11367&classid=1",
+  "fetched_at": "2026-12-13T19:24:34.360858277Z",
+  "page_sha256": "456d3ecede75b7458ba8ae57c0b31f298035e4f42bd4540175e7596519d9143c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "112/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập xã thuộc các huyện Lâm Hà, Đạ Huoai, Đạ Tẻh, Cát Tiên, tỉnh Lâm Đồng"
+  },
+  "files": [
+    {
+      "name": "11636_nd112cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11636_nd112cp.rtf",
+      "path": "raw/vanban/11367/11636_nd112cp.rtf",
+      "sha256": "105c8d55eb785b15a64e422b2861733f34ea6e73ee8e74cdd21557f5196bd0fd",
+      "bytes": 12287,
+      "content_type": "text/rtf"
+    }
+  ]
+}

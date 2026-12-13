@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2425",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2425&classid=1",
+  "fetched_at": "2026-12-13T19:39:31.720356169Z",
+  "page_sha256": "a69ae8bf8cfc6e7e4c2ece3e9f74dcb8028a6c46db4b29d54ec16bdd5fb9141b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1957",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "338/TTg",
+    "Trích yếu": "Nghị định ban hành Điều lệ tạm thời về huy động và sử dụng dân công trong thời kỳ kiến thiết hoà bình"
+  },
+  "files": [
+    {
+      "name": "2425_nd338cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2425_nd338cp.rtf",
+      "path": "raw/vanban/2425/2425_nd338cp.rtf",
+      "sha256": "c9ec2389463fcc8b7664a16ca553e19c3d2a0b3de8f72f9924d6b05c5bc90ae9",
+      "bytes": 41469,
+      "content_type": "text/rtf"
+    }
+  ]
+}

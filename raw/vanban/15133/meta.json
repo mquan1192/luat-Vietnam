@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15133",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15133&classid=1",
+  "fetched_at": "2026-12-13T19:03:54.601804407Z",
+  "page_sha256": "bf5895e850cf6267f229aed6a6acb91350594bb8ab3f6dae808dbee9951fc628",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2006/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Bắc Ninh thuộc tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "15646_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15646_nd15cp.rtf",
+      "path": "raw/vanban/15133/15646_nd15cp.rtf",
+      "sha256": "cbfb4440a377a59cef89b8069e6922642cecf4c84994a08025243be2ab7a9628",
+      "bytes": 12471,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3224",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3224&classid=1",
+  "fetched_at": "2026-12-13T19:33:32.108536400Z",
+  "page_sha256": "c3e92211c7945a68aad603a50f49f681766eb52816a0eff417e41a688d146b04",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "62/CP",
+    "Trích yếu": "Nghị định về việc sửa đổi điểm 9 và điểm 10, Điều 4 Nghị định 96/CP ngày 27/12/1995"
+  },
+  "files": [
+    {
+      "name": "3224_nd62cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3224_nd62cp.rtf",
+      "path": "raw/vanban/3224/3224_nd62cp.rtf",
+      "sha256": "b9a76c41c1f59d56fab99c8a79fa357e42b249d5747962da95127cd9737e3194",
+      "bytes": 5874,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14315&classid=1",
+  "fetched_at": "2026-12-13T19:09:43.092037684Z",
+  "page_sha256": "8215e35433507d72f40590868775150926a5e881450e3516cf53f7dde7a5077f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "04/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định và hướng dẫn thi hành một số điều của Bộ Luật Lao động về khiếu nại, tố cáo về lao động"
+  },
+  "files": [
+    {
+      "name": "14726_nd4cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14726_nd4cp.rtf",
+      "path": "raw/vanban/14315/14726_nd4cp.rtf",
+      "sha256": "e6ed8a32116a0d2202156e02361ae4179b3de99d945f18f14857bc1acb96092e",
+      "bytes": 72484,
+      "content_type": "text/rtf"
+    }
+  ]
+}

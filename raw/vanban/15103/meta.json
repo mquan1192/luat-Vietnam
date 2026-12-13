@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15103&classid=1",
+  "fetched_at": "2026-12-13T19:04:17.192521006Z",
+  "page_sha256": "c3aead1e23764ef619dde537ca0898a39b73b46cf27ab87da02fd358015cffa5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/2006/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Hội đồng cạnh tranh"
+  },
+  "files": [
+    {
+      "name": "15616_nd5cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15616_nd5cp.rtf",
+      "path": "raw/vanban/15103/15616_nd5cp.rtf",
+      "sha256": "374ab57a24d10ae146ed254d840b1c87b023d026c6592e9574ead870e65dc666",
+      "bytes": 15652,
+      "content_type": "text/rtf"
+    }
+  ]
+}

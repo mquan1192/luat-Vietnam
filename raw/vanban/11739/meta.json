@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11739",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11739&classid=1",
+  "fetched_at": "2026-12-13T19:22:52.782375829Z",
+  "page_sha256": "a36519728fa9c7431b0b64fc41f4acf298ff8733bc3571460c7b3457d2591f39",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính thành lập xã thuộc huyện Thạnh Trị, tỉnh Sóc Trăng"
+  },
+  "files": [
+    {
+      "name": "12024_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12024_nd31cp.rtf",
+      "path": "raw/vanban/11739/12024_nd31cp.rtf",
+      "sha256": "ee3597a92d02a3ad2deb33d2e373f15a3580d0dfc40c28fbf4512794ecb2a13f",
+      "bytes": 10176,
+      "content_type": "text/rtf"
+    }
+  ]
+}

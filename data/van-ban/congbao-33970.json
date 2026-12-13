@@ -79,7 +79,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN LÝ, TUYÊN TRUYỀN, TƯ VẤN, XÉT NGHIỆM, CHĂM SÓC, ĐIỀU TRỊ CHO NGƯỜI NHIỄM HIV VÀ DỰ PHÒNG LÂY NHIỄM HIV TRONG CƠ SỞ QUẢN LÝ"
+      "noi_dung": [
+        "QUẢN Lí, TUYẤN TRUYỀN, TƯ VẤN, XẪT NGHIỆM, CHĂM SỂC, ĐIỀU TRỊ CHO NGƯỜI NHIỄM HIV VÀ DỰ PHỀNG LÂY NHIỄM HIV TRONG CƠ SỞ QUẢN Lí"
+      ]
     },
     {
       "kind": "dieu",
@@ -217,7 +219,11 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NGUỒN NGÂN SÁCH NHÀ NƯỚC VÀ PHƯƠNG THỨC CHI TRẢ ĐỐI VỚI CHI PHÍ XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI KHÔNG CÓ THẺ BẢO HIỂM Y TẾ VÀ PHẦN CHI PHÍ XÉT NGHIỆM HIV QUỸ BẢO HIỂM Y TẾ KHÔNG CHI TRẢ ĐỐI VỚI PHỤ NỮ MANG THAI CÓ THẺ BẢO HIỂM Y TẾ"
+      "tieu_de": "NGUỒN NGÂN SÁCH NHÀ NƯỚC VÀ PHƯƠNG THỨC CHI TRẢ",
+      "noi_dung": [
+        "ĐỐI VỚI CHI PHÍ XẪT NGHIỆM HIV CHO PHỤ NỮ MANG THAI KHỄNG Cể THẺ BẢO HIỂM Y TẾ VÀ PHẦN CHI PHÍ XẪT NGHIỆM HIV QUỸ BẢO HIỂM Y TẾ KHỄNG CHI TRẢ ĐỐI VỚI PHỤ NỮ",
+        "MANG THAI CÓ THẺ BẢO HIỂM Y TẾ"
+      ]
     },
     {
       "kind": "dieu",

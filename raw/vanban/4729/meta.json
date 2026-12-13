@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "4729",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=4729&classid=1",
+  "fetched_at": "2026-12-13T19:31:00.645960674Z",
+  "page_sha256": "0451a109565785f89bb1f4ef14699b4677f904fb4ae2e8ebbbdec2484aca7c9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/1999",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "27/1999/NĐ-CP",
+    "Trích yếu": "Nghị định của Chính phủ sửa đổi, bổ sung Quy chế quản lý tài chính và hạch toán kinh doanh đối với doanh nghiệp nhà nước ban hành kèm theo Nghị định số 59/CP ngày 03 tháng 10 năm 1996 của Chính phủ."
+  },
+  "files": [
+    {
+      "name": "4735_nd27cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/4735_nd27cp.rtf",
+      "path": "raw/vanban/4729/4735_nd27cp.rtf",
+      "sha256": "bd648bd7ec00ae12d623d9215d465e2cdf2f5902e5da556e3991ae863b082195",
+      "bytes": 41465,
+      "content_type": "text/rtf"
+    }
+  ]
+}

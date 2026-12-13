@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14506",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14506&classid=1",
+  "fetched_at": "2026-12-13T19:07:47.533508771Z",
+  "page_sha256": "7f0b44b0afdbac86444cad2533f6aaf966aca656f4169f306493ee490cb86dca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về khuyến nông, khuyến ngư"
+  },
+  "files": [
+    {
+      "name": "14935_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14935_nd56cp.rtf",
+      "path": "raw/vanban/14506/14935_nd56cp.rtf",
+      "sha256": "aa3040262275abed0ef4c3c2b236aafaf13a78357670b20ecc610bd8b126f7dd",
+      "bytes": 88662,
+      "content_type": "text/rtf"
+    }
+  ]
+}

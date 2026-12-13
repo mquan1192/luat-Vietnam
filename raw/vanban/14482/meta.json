@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14482",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14482&classid=1",
+  "fetched_at": "2026-12-13T19:08:05.142826138Z",
+  "page_sha256": "65ece9a21b2b8996ebec29601268a4c40bba2eabba689bfa9fdfee6f352f71e5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "49/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực giáo dục"
+  },
+  "files": [
+    {
+      "name": "14910_nd49cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14910_nd49cp.rtf",
+      "path": "raw/vanban/14482/14910_nd49cp.rtf",
+      "sha256": "05cb5cfc9180e2ea0839319e71cfe882572f1242b8dfedf8f22aa54734589d07",
+      "bytes": 140531,
+      "content_type": "text/rtf"
+    }
+  ]
+}

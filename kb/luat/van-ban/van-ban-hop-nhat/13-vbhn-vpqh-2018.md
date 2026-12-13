@@ -172,7 +172,7 @@ fetched_at: 2026-12-13T06:03:02.699143035+00:00
   - Điều 120. Cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định
   - Điều 121. Cưỡng chế buộc nhận người lao động trở lại làm việc
 - **Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ**
-- **Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ**
+- **Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;**
   - Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
   - Điều 123. Thủ tục tiếp nhận vật chứng, tài sản tạm giữ
   - Điều 124. Xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, sung quỹ nhà nước
@@ -2262,7 +2262,11 @@ Trường hợp người lao động không chấp nhận công việc được 
 
 ### Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ
 
-#### Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC; TIÊU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN KÊ BIÊN, TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
+#### Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;
+
+TIẤU HỦY TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN Kấ BIẤN,
+
+TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
 
 ##### Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
 

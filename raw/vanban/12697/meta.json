@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12697",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12697&classid=1",
+  "fetched_at": "2026-12-13T19:15:21.748123443Z",
+  "page_sha256": "949c604965c412d65bc8a527e70445c1a81fb9c6e243f0340f4dffad4422b63d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "75/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Nam Định nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13026_nd75cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13026_nd75cp.rtf",
+      "path": "raw/vanban/12697/13026_nd75cp.rtf",
+      "sha256": "c68dce4122cc956a9eb47a78ea8afd5edebc4d218a6b187d0ba1d43e00e5e6de",
+      "bytes": 17625,
+      "content_type": "text/rtf"
+    }
+  ]
+}

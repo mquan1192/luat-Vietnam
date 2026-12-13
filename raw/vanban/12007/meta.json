@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12007",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12007&classid=1",
+  "fetched_at": "2026-12-13T19:21:16.023943839Z",
+  "page_sha256": "ec2a0d394ca242ff244b3c6e1fe3da6c0af1073138df80096a631d4945d1d562",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "77/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "12319_nd77cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12319_nd77cp.rtf",
+      "path": "raw/vanban/12007/12319_nd77cp.rtf",
+      "sha256": "eb06d28fd68f2d5be0e7ffc225307a60cf70442f43a5f2008460065e24cb651c",
+      "bytes": 46640,
+      "content_type": "text/rtf"
+    }
+  ]
+}

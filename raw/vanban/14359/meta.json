@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14359",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14359&classid=1",
+  "fetched_at": "2026-12-13T19:09:29.665050143Z",
+  "page_sha256": "8b0d5837476e809712fb945a2ec7c6f63ffe0dc178c2dfbd634f2b39a4554e9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Cơ yếu Chính phủ"
+  },
+  "files": [
+    {
+      "name": "14773_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14773_nd12cp.rtf",
+      "path": "raw/vanban/14359/14773_nd12cp.rtf",
+      "sha256": "dd2fe1e48d6f744eaaa86be9fb52af6547a4a10ff49a5b47ee2b375164dd5a3f",
+      "bytes": 38063,
+      "content_type": "text/rtf"
+    }
+  ]
+}

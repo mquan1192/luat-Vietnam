@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "6666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=6666&classid=1",
+  "fetched_at": "2026-12-13T19:31:47.125582092Z",
+  "page_sha256": "aed7ed64538a1bf03b08d9761d3b539112cc787408d5e521de7e93fbcdd7a245",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "12/CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật đầu tư nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "6690_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/6690_nd12cp.rtf",
+      "path": "raw/vanban/6666/6690_nd12cp.rtf",
+      "sha256": "4fffe0fe91501ced46664a19ef98092aaef2567ce4030070e2bbfe3d8fc47515",
+      "bytes": 150399,
+      "content_type": "text/rtf"
+    }
+  ]
+}

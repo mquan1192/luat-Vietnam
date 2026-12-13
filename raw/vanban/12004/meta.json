@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12004",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12004&classid=1",
+  "fetched_at": "2026-12-13T19:21:22.626231201Z",
+  "page_sha256": "126898219daef6fa5024cd289279d1c8911698d673cb201ec6f10490c5065fa2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "74/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực điện lực"
+  },
+  "files": [
+    {
+      "name": "12316_nd74cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12316_nd74cp.rtf",
+      "path": "raw/vanban/12004/12316_nd74cp.rtf",
+      "sha256": "f4d128bffc09fb1decfcac9630b4af0e2826a431dc1ba141c19bdce6647d98ca",
+      "bytes": 95553,
+      "content_type": "text/rtf"
+    }
+  ]
+}

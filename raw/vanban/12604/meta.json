@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12604",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12604&classid=1",
+  "fetched_at": "2026-12-13T19:17:56.166722828Z",
+  "page_sha256": "94a6b0a7c8b306cc4cd99a12217e5803f6813d2d9e383a673dc30723401f57b1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính huyện Mường Lay và thị xã Lai Châu, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "12933_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12933_nd2cp.rtf",
+      "path": "raw/vanban/12604/12933_nd2cp.rtf",
+      "sha256": "a84a10477b546d4c04556f7d87233699aacc90a4df65d920a5966c890e1fca22",
+      "bytes": 16194,
+      "content_type": "text/rtf"
+    }
+  ]
+}

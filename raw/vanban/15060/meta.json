@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15060",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15060&classid=1",
+  "fetched_at": "2026-12-13T19:04:52.384708195Z",
+  "page_sha256": "a6aeb1ed60e2c81180bf1ce49277118324d4d1e721e6e64e58c7e855ea43b750",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "152/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử lý vi phạm hành chính trong lĩnh vực giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "15572_nd152cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15572_nd152cp.rtf",
+      "path": "raw/vanban/15060/15572_nd152cp.rtf",
+      "sha256": "12ed409583185304b85cd27a56e555a0fd667be304bd86b9a878e498eb24663e",
+      "bytes": 202929,
+      "content_type": "text/rtf"
+    }
+  ]
+}

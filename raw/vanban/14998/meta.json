@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14998",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14998&classid=1",
+  "fetched_at": "2026-12-13T19:05:08.151176827Z",
+  "page_sha256": "503b088818f7ad00c7970a6e6ae3079b6cb90997cba19fa0d8346637414760a3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "143/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập xã, thị trấn thuộc huyện Vĩnh Thạnh, mở rộng thị trấn Phú Phong thuộc huyện Tây Sơn và mở rộng thành phố Quy Nhơn, tỉnh Bình Định"
+  },
+  "files": [
+    {
+      "name": "15502_nd143cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15502_nd143cp.rtf",
+      "path": "raw/vanban/14998/15502_nd143cp.rtf",
+      "sha256": "c09aacb8f88bd95d5ec5ee49cfb797819c38471bdb22915b60244bf531cf10b1",
+      "bytes": 421656,
+      "content_type": "text/rtf"
+    }
+  ]
+}

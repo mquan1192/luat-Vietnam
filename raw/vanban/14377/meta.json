@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14377",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14377&classid=1",
+  "fetched_at": "2026-12-13T19:09:09.681118789Z",
+  "page_sha256": "93549f6a8364632ab254c1db28e9268b0f3fc6225ee412cf1a2d389b3d57876f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "19/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định điều kiện, thủ tục thành lập và hoạt động của tổ chức giới thiệu việc làm"
+  },
+  "files": [
+    {
+      "name": "14794_nd19cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14794_nd19cp.rtf",
+      "path": "raw/vanban/14377/14794_nd19cp.rtf",
+      "sha256": "11f3ea24087f3de7aaf13e025ec848476363a4093fd0628840a1c442e5b1b42c",
+      "bytes": 59480,
+      "content_type": "text/rtf"
+    }
+  ]
+}

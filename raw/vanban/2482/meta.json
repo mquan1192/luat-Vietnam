@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2482",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2482&classid=1",
+  "fetched_at": "2026-12-13T19:38:22.083779493Z",
+  "page_sha256": "7805346a59f63db967f4f084e61ab9f880f78bf612482e669db965f622277d37",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/09/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "331/TTg",
+    "Trích yếu": "Nghị định Quy định hệ thống cấp bậc hàm Công an nhân dân vũ trang và công an hiệu, cấp hiệu, phù hiệu của Công an nhân dân vũ trang"
+  },
+  "files": [
+    {
+      "name": "2482_nd331cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2482_nd331cp.rtf",
+      "path": "raw/vanban/2482/2482_nd331cp.rtf",
+      "sha256": "2578dd00e0745b47b3606ad42a74bddd820f78acb7d707491884c76ce27a4d5d",
+      "bytes": 17944,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12642",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12642&classid=1",
+  "fetched_at": "2026-12-13T19:15:56.595158269Z",
+  "page_sha256": "853cf3ed7e80718bfcd6da352083f9942ad881184955169ae088589f7e022484",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "55/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Gia Lai nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12971_nd55cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12971_nd55cp.rtf",
+      "path": "raw/vanban/12642/12971_nd55cp.rtf",
+      "sha256": "5f6346dfdfc0e160fe5f9bf6d4caf6d11c6a625adc0a4d381af5ead0fe43c703",
+      "bytes": 40396,
+      "content_type": "text/rtf"
+    }
+  ]
+}

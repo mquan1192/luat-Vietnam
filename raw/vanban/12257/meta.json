@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12257",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12257&classid=1",
+  "fetched_at": "2026-12-13T19:20:00.983343509Z",
+  "page_sha256": "66fc80a98c5b2a571930869317424d494292d7efe31c6013d452d4407033457b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "112/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn thuộc các huyện Cẩm Xuyên và Vũ Quang, đổi tên xã Vũ Quang thành Hương Quang thuộc huyện Vũ Quang, tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "12577_nd112cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12577_nd112cp.rtf",
+      "path": "raw/vanban/12257/12577_nd112cp.rtf",
+      "sha256": "eeee6861a395881a5f025df06e12ccea3d69889e3fd8aaaf8ac4dcb6b1abf54e",
+      "bytes": 11474,
+      "content_type": "text/rtf"
+    }
+  ]
+}

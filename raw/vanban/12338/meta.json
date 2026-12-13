@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12338",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12338&classid=1",
+  "fetched_at": "2026-12-13T19:19:26.883799452Z",
+  "page_sha256": "8fda41e227b8db7ae1e91d9d2cb299c060f06a85d51980f962df89e4d344adc1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "132/2003/ND-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập các quận Long Biên, Hoàng Mai, thành lập các phương trực thuộc quận Long Biên, quận Hoàng Mai, thành phố Hà Nội"
+  },
+  "files": [
+    {
+      "name": "12659_nd132cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12659_nd132cp.rtf",
+      "path": "raw/vanban/12338/12659_nd132cp.rtf",
+      "sha256": "6a805273d7f337b33683b8340aef78efc17c3b78142236d2cf040df811e27dfe",
+      "bytes": 27477,
+      "content_type": "text/rtf"
+    }
+  ]
+}

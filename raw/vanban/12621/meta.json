@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12621",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12621&classid=1",
+  "fetched_at": "2026-12-13T19:16:29.223014293Z",
+  "page_sha256": "be784995f348424004f9bd8802d5e12d71f442aaf30e4d0232ce0ec13ffc3dfd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lạng Sơn nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "12950_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12950_nd41cp.rtf",
+      "path": "raw/vanban/12621/12950_nd41cp.rtf",
+      "sha256": "9f999189d8ce07ce62384035e365b9035203054c4a0c35cb851966fc945e336e",
+      "bytes": 18616,
+      "content_type": "text/rtf"
+    }
+  ]
+}

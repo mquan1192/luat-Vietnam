@@ -35,7 +35,7 @@ fetched_at: 2026-12-13T14:26:36.368304547+00:00
 - **Chương I. QUY ĐỊNH CHUNG**
   - Điều 1. Phạm vi điều chỉnh
   - Điều 2. Đối tượng áp dụng
-- **Chương II. NỘI DUNG TIÊU CHÍ HUYỆN ĐẠT CHUẨN NÔNG THÔN MỚI**
+- **Chương II. NỘI DUNG TIẤU CHÍ HUYỆN ĐẠT CHUẨN NỄNG THỄN MỚI**
   - Điều 3. Tiêu chí Quy hoạch
   - Điều 4. Tiêu chí Giao thông
   - Điều 5. Tiêu chí Thủy lợi
@@ -55,7 +55,7 @@ fetched_at: 2026-12-13T14:26:36.368304547+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ NÔNG NGHIỆP
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ NỄNG NGHIỆP
 
 Độc lập - Tự do - Hạnh phúc VÀ PHÁT TRIỂN NÔNG THÔN Số: 35/2016/TT-BNNPTNT Hà Nội, ngày 26 tháng 12 năm 2016
 
@@ -83,7 +83,7 @@ _35/2016/TT-BNNPTNT · Chương I_
 
 Thông tư này áp dụng đối với các huyện trong phạm vi cả nước; các cơ quan, đơn vị, tổ chức, cá nhân có liên quan tham gia thực hiện Chương trình mục tiêu quốc gia xây dựng nông thôn mới giai đoạn 2016 - 2020.
 
-### Chương II. NỘI DUNG TIÊU CHÍ HUYỆN ĐẠT CHUẨN NÔNG THÔN MỚI
+### Chương II. NỘI DUNG TIẤU CHÍ HUYỆN ĐẠT CHUẨN NỄNG THỄN MỚI
 
 ##### Điều 3. Tiêu chí Quy hoạch
 

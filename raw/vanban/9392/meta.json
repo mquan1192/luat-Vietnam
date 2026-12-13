@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9392",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9392&classid=1",
+  "fetched_at": "2026-12-13T19:30:05.385211905Z",
+  "page_sha256": "19b1eabd69dbe9ffd1e7cfee6117ca32c0b7b534d5c68efaf42a84571951c8db",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/2001/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn chi tiết thi hành Pháp lệnh Thương phiếu"
+  },
+  "files": [
+    {
+      "name": "9543_nd32cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9543_nd32cp.rtf",
+      "path": "raw/vanban/9392/9543_nd32cp.rtf",
+      "sha256": "625f0aa2b79a046d1ca2992fdbd97bb094675412a8c0b6d3061593ee6b5c6ea5",
+      "bytes": 46531,
+      "content_type": "text/rtf"
+    }
+  ]
+}

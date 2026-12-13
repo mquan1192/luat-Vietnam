@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2117",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2117&classid=1",
+  "fetched_at": "2026-12-13T19:36:28.762989653Z",
+  "page_sha256": "6daa367cf176c5ac6e329d594c48d9718134bcf617d1efeb3c4b62855545427a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "115/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế Hoạt động của Trường dạy nghề của nước ngoài tại Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "2117_nd115cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2117_nd115cp.rtf",
+      "path": "raw/vanban/2117/2117_nd115cp.rtf",
+      "sha256": "c59a9e8a5011d48db6dcec7ca32479c079cc8666ce227e9ef5ae5e6c9947d105",
+      "bytes": 16082,
+      "content_type": "text/rtf"
+    }
+  ]
+}

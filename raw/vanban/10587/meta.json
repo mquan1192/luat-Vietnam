@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10587",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10587&classid=1",
+  "fetched_at": "2026-12-13T19:26:24.443640500Z",
+  "page_sha256": "c3ce25a3bf32ce4da7ac4f34c0899266aec3f48f69168ba4d780b7e3b6be2a4d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "55/2002/NĐCP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc thị xã Bạc Liêu và huyện Vĩnh Lợi, tỉnh Bạc Liêu"
+  },
+  "files": [
+    {
+      "name": "10802_nd55cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10802_nd55cp.rtf",
+      "path": "raw/vanban/10587/10802_nd55cp.rtf",
+      "sha256": "3e2f3953a1701b4ecb6fb1c6d4fa3be82052f35316b0a81529c02dbcee2f609b",
+      "bytes": 8803,
+      "content_type": "text/rtf"
+    }
+  ]
+}

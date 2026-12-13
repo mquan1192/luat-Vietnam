@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3237",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3237&classid=1",
+  "fetched_at": "2026-12-13T19:33:16.653820657Z",
+  "page_sha256": "5077d3490b98a0f6b0382ed13e6cdd8e73160f5321d0e320ec7e7cebf67481e7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "76/CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành một số quy định về quyền tác giả trong Bộ luật dân sự"
+  },
+  "files": [
+    {
+      "name": "3237_nd76cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3237_nd76cp.rtf",
+      "path": "raw/vanban/3237/3237_nd76cp.rtf",
+      "sha256": "ab476bb6328b04f39df0b5e0aa46a9a45eaf571a3d5ad0483a9df8aa9c60d795",
+      "bytes": 53159,
+      "content_type": "text/rtf"
+    }
+  ]
+}

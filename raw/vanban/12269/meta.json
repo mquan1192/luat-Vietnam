@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12269",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12269&classid=1",
+  "fetched_at": "2026-12-13T19:19:54.515640932Z",
+  "page_sha256": "196690545fa28ba0abae8715d781c3d5d0df27f902e3c501acfbe1befa28b82a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "116/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các đơn vị sự nghiệp của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "12589_nd116cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12589_nd116cp.rtf",
+      "path": "raw/vanban/12269/12589_nd116cp.rtf",
+      "sha256": "9585bb4f7387ffde0e9426aafba0cc491c3071b803c9ec05476d8aa63b2ac2b9",
+      "bytes": 303612,
+      "content_type": "text/rtf"
+    }
+  ]
+}

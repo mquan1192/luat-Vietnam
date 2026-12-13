@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12300",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12300&classid=1",
+  "fetched_at": "2026-12-13T19:19:39.153404366Z",
+  "page_sha256": "a7f7afda07f6f1288090d2cd82e088b87502c0fc19a324419760e2f9fb0b5106",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "123/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về tiêu chuẩn vật chất hậu cần đối với quân nhân tại ngũ"
+  },
+  "files": [
+    {
+      "name": "12620_nd123cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12620_nd123cp.rtf",
+      "path": "raw/vanban/12300/12620_nd123cp.rtf",
+      "sha256": "3d58c87fac852c589e5a6151f17fca828b18a52676776dc5131438c72771350d",
+      "bytes": 309256,
+      "content_type": "text/rtf"
+    }
+  ]
+}

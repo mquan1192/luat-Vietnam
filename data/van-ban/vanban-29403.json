@@ -471,7 +471,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO TỒN VÀ SỬ DỤNG HỢP LÝ TÀI NGUYÊN THIÊN NHIÊN"
+      "noi_dung": [
+        "BẢO TỒN VÀ SỬ DỤNG HỢP Lí TÀI NGUYẤN THIẤN NHIẤN"
+      ]
     },
     {
       "kind": "dieu",
@@ -1416,12 +1418,15 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG, KHẮC PHỤC Ô NHIỄM VÀ PHỤC HỒI MÔI TRƯỜNG"
+      "noi_dung": [
+        "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG, KHẮC PHỤC ễ NHIỄM",
+        "VÀ PHỤC HỒI MÔI TRƯỜNG"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
       "vi_tri": "Chương IX"
     },
     {

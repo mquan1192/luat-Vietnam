@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3136",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3136&classid=1",
+  "fetched_at": "2026-12-13T19:33:59.768423689Z",
+  "page_sha256": "5e61e1839fb032847012b60acbc2c90242d112da3d8a082094c445204573e2b5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "20/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế về cơ sở chữa bệnh theo Pháp lệnh xử lý vi phạm hành chính ngày 6-7-1995"
+  },
+  "files": [
+    {
+      "name": "3136_nd20cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3136_nd20cp.rtf",
+      "path": "raw/vanban/3136/3136_nd20cp.rtf",
+      "sha256": "c096c3b05d87d5986be8443c831c1c7f95d6388db56d78d7d943d33894dd0741",
+      "bytes": 49516,
+      "content_type": "text/rtf"
+    }
+  ]
+}

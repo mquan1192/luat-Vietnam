@@ -245,7 +245,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "VẬN ĐỘNG, QUYÊN GÓP, TIẾP NHẬN, QUẢN LÝ, SỬ DỤNG NGUỒN LỰC CHO HOẠT ĐỘNG CHỮ THẬP ĐỎ"
+      "noi_dung": [
+        "VẬN ĐỘNG, QUYẤN GỂP, TIẾP NHẬN, QUẢN Lí, SỬ DỤNG NGUỒN LỰC CHO HOẠT ĐỘNG CHỮ THẬP ĐỎ"
+      ]
     },
     {
       "kind": "dieu",

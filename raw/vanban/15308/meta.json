@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15308",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15308&classid=1",
+  "fetched_at": "2026-12-13T19:02:43.286857141Z",
+  "page_sha256": "ccfe57ed408a7a456efa3331414b828aa6119e7e7c172f72ed47ada880cc4f9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/NĐ-CP",
+    "Trích yếu": "Nghị định Về việc điều chỉnh địa giới hành chính một số xã, phường, huyện; thành lập xã; mở rộng thị trấn thuộc các huyện: Yên Hưng, Tiên Yên, Đầm Hà, Hải Hà, thị xã Uông Bí và thành phố Hạ Long, tỉnh Quảng Ninh"
+  },
+  "files": [
+    {
+      "name": "15796_nd58cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15796_nd58cp.doc",
+      "path": "raw/vanban/15308/15796_nd58cp.doc",
+      "sha256": "9cca6a85b56de90e9a230d95388946cb1dbc8379281d7998d1f5b76713cfda1c",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "5318",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=5318&classid=1",
+  "fetched_at": "2026-12-13T19:31:22.772683845Z",
+  "page_sha256": "d4464680f9fda85cfe3dcd1a86195f002e7845be371a69a10ff084aac0307f56",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/1998/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật Thương mại về hoạt động xuất khẩu, nhập khẩu, gia công và đại lý mua bán hàng hoá với nước ngoài"
+  },
+  "files": [
+    {
+      "name": "5337_nd57cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5337_nd57cp.rtf",
+      "path": "raw/vanban/5318/5337_nd57cp.rtf",
+      "sha256": "6203d6ecc5cd79feb4a711998fbc027bff9e4cdc086de30807baf3c916af7903",
+      "bytes": 48275,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15363",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15363&classid=1",
+  "fetched_at": "2026-12-13T19:02:19.821336207Z",
+  "page_sha256": "9987250dded20dc919f6d5b31b1539f280865399b99ba66ac7e4c7819e2d5d7e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/07/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "71/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý cảng biển và luồng hàng hải"
+  },
+  "files": [
+    {
+      "name": "15851_nd71cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15851_nd71cp.doc",
+      "path": "raw/vanban/15363/15851_nd71cp.doc",
+      "sha256": "28f0ebc2fcdaeae3aaf60d2ee0858dfdd88cd00a3812014e93a726971f9703a6",
+      "bytes": 771072,
+      "content_type": "application/msword"
+    }
+  ]
+}

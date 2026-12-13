@@ -403,7 +403,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN",
+      "tieu_de": "BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN",
       "vi_tri": "Chương II"
     },
     {
@@ -486,7 +486,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG"
+      "tieu_de": "ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG, GIẤY PHẪP MỄI TRƯỜNG"
     },
     {
       "kind": "muc",
@@ -973,7 +973,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NÔNG THÔN; TRONG MỘT SỐ LĨNH VỰC"
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ; ĐÔ THỊ VÀ NỄNG THỄN; TRONG MỘT SỐ LĨNH VỰC"
     },
     {
       "kind": "muc",
@@ -1171,7 +1171,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN",
+      "tieu_de": "BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN",
       "vi_tri": "Chương V"
     },
     {
@@ -1627,8 +1627,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUẢN LÝ CHẤT THẢI RẮN CÔNG NGHIỆP THÔNG THƯỜNG",
-      "vi_tri": "Chương VI"
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "QUẢN Lí CHẤT THẢI RẮN CỄNG NGHIỆP THỄNG THƯỜNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -2408,12 +2410,12 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
+      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
       "vi_tri": "Chương X"
     },
     {

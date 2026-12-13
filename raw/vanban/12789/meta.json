@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12789",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12789&classid=1",
+  "fetched_at": "2026-12-13T19:13:38.475878261Z",
+  "page_sha256": "cc851275cab6d827af46fbe6d16f056fb88acb066ff88fa84c60b33255db958d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "115/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số đại biểu Hội đồng nhân dân tỉnh được bầu ở đơn vị bầu cử số 01 và số lượng đại biểu Hội đồng nhân dân tỉnh Cao Bằng nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13124_nd115cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13124_nd115cp.rtf",
+      "path": "raw/vanban/12789/13124_nd115cp.rtf",
+      "sha256": "00963c10472b2703dd15e431626001ff9e837e47f46a9145be976f21afd4215a",
+      "bytes": 9816,
+      "content_type": "text/rtf"
+    }
+  ]
+}

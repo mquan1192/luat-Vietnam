@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10589",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10589&classid=1",
+  "fetched_at": "2026-12-13T19:26:22.269811166Z",
+  "page_sha256": "ead5fc34ef989dfeda5e79e930a6b6c806aa9ee02496ef4b09910b7eae831ec7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "56/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức cai nghiện ma tuý tại gia đình và cộng đồng"
+  },
+  "files": [
+    {
+      "name": "10804_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10804_nd56cp.rtf",
+      "path": "raw/vanban/10589/10804_nd56cp.rtf",
+      "sha256": "311e9ea64324da5e7994a31ae4057dc4b4bcb444fd5b4b8bda23f25e250f57df",
+      "bytes": 44917,
+      "content_type": "text/rtf"
+    }
+  ]
+}

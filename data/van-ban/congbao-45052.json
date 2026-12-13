@@ -1172,7 +1172,9 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "QUẢN LÝ HỢP ĐỒNG, QUẢN LÝ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG, QUYỀN VÀ NGHĨA VỤ CÁC BÊN THAM GIA DỰ ÁN"
+      "noi_dung": [
+        "QUẢN Lí HỢP ĐỒNG, QUẢN Lí NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG, QUYỀN VÀ NGHĨA VỤ CÁC BẤN THAM GIA DỰ ÁN"
+      ]
     },
     {
       "kind": "muc",
@@ -1206,8 +1208,11 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN LÝ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG, KIỆN TOÀN MÔ HÌNH TỔ CHỨC BAN QUẢN LÝ DỰ ÁN CHUYÊN NGÀNH",
-      "vi_tri": "Chương VI"
+      "tieu_de": "QUẢN LÝ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG, KIỆN TOÀN",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Mễ HÈNH TỔ CHỨC BAN QUẢN Lí DỰ ÁN CHUYẤN NGÀNH"
+      ]
     },
     {
       "kind": "dieu",

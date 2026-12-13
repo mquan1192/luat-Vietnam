@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14844",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14844&classid=1",
+  "fetched_at": "2026-12-13T19:06:11.727694378Z",
+  "page_sha256": "653335d14ca424f4c007d538b7630e5898720b3fc988f6846936a63e50b083bf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "110/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quản lý hoạt động bán hàng đa cấp"
+  },
+  "files": [
+    {
+      "name": "15336_nd110cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15336_nd110cp.rtf",
+      "path": "raw/vanban/14844/15336_nd110cp.rtf",
+      "sha256": "ccddbf398171dd1aa15d491764fae76db20556aa8910f4c8b57b3c78cc074d72",
+      "bytes": 50507,
+      "content_type": "text/rtf"
+    }
+  ]
+}

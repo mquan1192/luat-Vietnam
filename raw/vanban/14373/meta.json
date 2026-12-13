@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14373",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14373&classid=1",
+  "fetched_at": "2026-12-13T19:09:12.019737195Z",
+  "page_sha256": "218d4d5f3af7d1c160c77c7239381c4b0bdc08655ffcb942182f30a2fe09d924",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "18/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định việc thành lập, tổ chức và hoạt động của tổ chức bảo hiểm tương hỗ"
+  },
+  "files": [
+    {
+      "name": "14790_nd18cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14790_nd18cp.rtf",
+      "path": "raw/vanban/14373/14790_nd18cp.rtf",
+      "sha256": "55e8dedfa97db67562a65c3b4a05beb74aedfaa4bf414dcb7c199b7db2eb86b1",
+      "bytes": 211186,
+      "content_type": "text/rtf"
+    }
+  ]
+}

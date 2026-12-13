@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14894",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14894&classid=1",
+  "fetched_at": "2026-12-13T19:05:52.315671493Z",
+  "page_sha256": "56ebb65efc08936a2fd5d7fef9f8e5b61983154c98a68564283d04ca552e6e68",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "120/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử lý vi phạm pháp luật trong lĩnh vực cạnh tranh"
+  },
+  "files": [
+    {
+      "name": "15390_nd120cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15390_nd120cp.rtf",
+      "path": "raw/vanban/14894/15390_nd120cp.rtf",
+      "sha256": "a0442ca6069a5256c00f72c34e8d331bd879a5a4059712da11e24a684184d527",
+      "bytes": 307490,
+      "content_type": "text/rtf"
+    }
+  ]
+}

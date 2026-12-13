@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15085",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15085&classid=1",
+  "fetched_at": "2026-12-13T19:04:33.678119231Z",
+  "page_sha256": "0a2e39d47e256cbc69b491025a9b9f552e5c1396558b9024ba5ead9e6a32315b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "161/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ban bành văn bản quy phạm pháp luật và Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "15598_nd161cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15598_nd161cp.rtf",
+      "path": "raw/vanban/15085/15598_nd161cp.rtf",
+      "sha256": "f81d0c7c26a5bd5eacbb6457e78994d13cbbd7e7f9761e0ed493573d59e98510",
+      "bytes": 116029,
+      "content_type": "text/rtf"
+    }
+  ]
+}

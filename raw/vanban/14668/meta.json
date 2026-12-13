@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14668",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14668&classid=1",
+  "fetched_at": "2026-12-13T19:09:21.346957909Z",
+  "page_sha256": "2b3607a02ce683087732bbb07b75eca460b951bcde6c9fc28456bc35879491bb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "14/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thống kê"
+  },
+  "files": [
+    {
+      "name": "15116_nd14cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15116_nd14cp.rtf",
+      "path": "raw/vanban/14668/15116_nd14cp.rtf",
+      "sha256": "57faada26202076c74365728cb2d19cbf4cd5d039b65d747254678362cac0254",
+      "bytes": 158112,
+      "content_type": "text/rtf"
+    }
+  ]
+}

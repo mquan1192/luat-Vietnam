@@ -53,7 +53,7 @@ fetched_at: 2026-12-13T15:26:53.530448256+00:00
   - Điều 17. Cơ quan đăng ký và trách nhiệm của cơ quan đăng ký
   - Điều 18. Thời hạn hiệu lực của các loại Giấy chứng nhận, Giấy phép
   - Điều 19. Thời gian lưu trữ hồ sơ
-- **Chương III. SẢN XUẤT, GIA CÔNG, SANG CHAI, ĐÓNG GÓI THUỐC BẢO VỆ THỰC VẬT**
+- **Chương III. SẢN XUẤT, GIA CỄNG, SANG CHAI, ĐÓNG GỂI THUỐC BẢO VỆ THỰC VẬT**
   - Điều 20. Nguyên tắc chung
   - Điều 21. Đăng ký sản xuất, gia công, sang chai đóng gói thuốc bảo vệ thực vật
   - Điều 22. Trách nhiệm của tổ chức, cá nhân sản xuất, gia công, sang chai và đóng gói thuốc bảo vệ thực vật
@@ -113,7 +113,7 @@ fetched_at: 2026-12-13T15:26:53.530448256+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -575,7 +575,7 @@ _03/2013/TT-BNNPTNT · Chương II_
 
 2. Khi hết thời gian lưu trữ, hồ sơ được tiêu hủy theo quy định hiện hành.
 
-### Chương III. SẢN XUẤT, GIA CÔNG, SANG CHAI, ĐÓNG GÓI THUỐC BẢO VỆ THỰC VẬT
+### Chương III. SẢN XUẤT, GIA CỄNG, SANG CHAI, ĐÓNG GỂI THUỐC BẢO VỆ THỰC VẬT
 
 ##### Điều 20. Nguyên tắc chung
 
@@ -1341,7 +1341,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Bùi Bá Bổng
 
-Phụ lục I MẪU ĐƠN ĐĂNG KÝ CẤP GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM ĐỘC LẬP - TỰ DO - HẠNH PHÚC THE SOCIALIST REPUBLIC OF VIETNAM INDEPENDENCE - FREEDOM - HAPPINESS ĐƠN ĐĂNG KÝ CẤP GIẤY PHÉP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE FIELD TRIAL PERMIT Kính gửi: Cục Bảo vệ thực vật To: Plant Protection Department TÊN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ:….................................................
+Phụ lục I MẪU ĐƠN ĐĂNG Kí CẤP GIẤY PHẪP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM ĐỘC LẬP - TỰ DO - HẠNH PHÚC THE SOCIALIST REPUBLIC OF VIETNAM INDEPENDENCE - FREEDOM - HAPPINESS ĐƠN ĐĂNG Kí CẤP GIẤY PHẪP KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE FIELD TRIAL PERMIT Kớnh gửi: Cục Bảo vệ thực vật To: Plant Protection Department TẤN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG Kí:….................................................
 
 Name and address of applicant ĐỊA CHỈ LIÊN LẠC TẠI VIỆT NAM:………………………………………………...
 
@@ -1375,7 +1375,7 @@ I declare that all the information contained in this application and accompanyin
 
 Ký tên/Signature
 
-Phụ lục II MẪU ĐƠN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM ĐỘC LẬP - TỰ DO - HẠNH PHÚC THE SOCIALIST REPUBLIC OF VIETNAM INDEPENDENCE - FREEDOM - HAPPINESS ĐƠN ĐĂNG KÝ THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE REGISTRATION Kính gửi: Cục Bảo vệ thực vật To: Plant Protection Department TÊN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG KÝ:….................................................
+Phụ lục II MẪU ĐƠN ĐĂNG Kí THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM ĐỘC LẬP - TỰ DO - HẠNH PHÚC THE SOCIALIST REPUBLIC OF VIETNAM INDEPENDENCE - FREEDOM - HAPPINESS ĐƠN ĐĂNG Kí THUỐC BẢO VỆ THỰC VẬT APPLICATION FOR PESTICIDE REGISTRATION Kớnh gửi: Cục Bảo vệ thực vật To: Plant Protection Department TẤN, ĐỊA CHỈ TỔ CHỨC, CÁ NHÂN ĐĂNG Kí:….................................................
 
 Name and address of applicant ĐỊA CHỈ LIÊN LẠC TẠI VIỆT NAM:………………………………………………..
 
@@ -1411,7 +1411,7 @@ I declare that all the information contained in this application and accompanyin
 
 Ký tên/Signature
 
-Phụ lục III MẪU ĐƠN ĐỀ NGHỊ THAY ĐỔI TÊN THƯƠNG PHẨM/ NHÀ SẢN XUẤT/CHUYỂN NHƯỢNG TÊN THƯƠNG PHẨM/CẤP LẠI (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ THAY ĐỔI TÊN THƯƠNG PHẨM/NHÀ SẢN XUẤT/ CHUYỂN NHƯỢNG TÊN THƯƠNG PHẨM/CẤP LẠI Kính gửi: Cục Bảo vệ thực vật Tên tổ chức, cá nhân đăng ký: .. ...............................................................................
+Phụ lục III MẪU ĐƠN ĐỀ NGHỊ THAY ĐỔI TẤN THƯƠNG PHẨM/ NHÀ SẢN XUẤT/CHUYỂN NHƯỢNG TẤN THƯƠNG PHẨM/CẤP LẠI (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ THAY ĐỔI TẤN THƯƠNG PHẨM/NHÀ SẢN XUẤT/ CHUYỂN NHƯỢNG TẤN THƯƠNG PHẨM/CẤP LẠI Kớnh gửi: Cục Bảo vệ thực vật Tờn tổ chức, cỏ nhõn đăng ký: .. ...............................................................................
 
 Địa chỉ: .....................................................................................................................
 
@@ -1621,7 +1621,7 @@ Kiện hàng: 100mm x 100mm Container: 250mm x 250mm Phương tiện: 500mm x 50
 
 2. Báo hiệu nguy hiểm
 
-Phụ lục VII MẪU GIẤY PHÉP NHẬP KHẨU THUỐC VÀ NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT
+Phụ lục VII MẪU GIẤY PHẪP NHẬP KHẨU THUỐC VÀ NGUYẤN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1653,7 +1653,7 @@ CỤC TRƯỞNG
 
 (2) Không áp dụng nội dung này đối với thuốc bảo vệ thực vật trong Danh mục hạn chế sử dụng ở Việt Nam.
 
-Phụ lục VIII MẪU GIẤY PHÉP NHẬP KHẨU METHYL BROMIDE (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CỤC BẢO VỆ THỰC VẬT Số:
+Phụ lục VIII MẪU GIẤY PHẪP NHẬP KHẨU METHYL BROMIDE (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CỤC BẢO VỆ THỰC VẬT Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1697,7 +1697,7 @@ CỤC TRƯỞNG
 
 (Ký tên, đóng dấu)
 
-Phụ lục IX MẪU BÁO CÁO TÌNH HÌNH HOẠT ĐỘNG XÔNG HƠI KHỬ TRÙNG VÀ BUÔN BÁN METHYL BROMIDE (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Đơn vị khử trùng:..............................
+Phụ lục IX MẪU BÁO CÁO TÈNH HÈNH HOẠT ĐỘNG XỄNG HƠI KHỬ TRÙNG VÀ BUỄN BÁN METHYL BROMIDE (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) Đơn vị khử trựng:..............................
 
 Kính gửi: Cục Bảo vệ thực vật I. Tổng quát tình hình nhập khẩu/sử dụng methyl bromide MB tồn đầu (kg) MB được cấp phép NK Số GP
 
@@ -1717,7 +1717,7 @@ QPS(3)
 
 NonQPS(1) Tổng Tổng Tổng Tổng Tổng NonQPS(2) Tổng MB sử dụng non-QPS (non-QPS 1+2) Tổng Xử lý đất trồng trọt
 
-Phụ lục X MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN THUỐC, NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+Phụ lục X MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP VẬN CHUYỂN THUỐC, NGUYẤN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc
 
 ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP VẬN CHUYỂN THUỐC, NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT
 
@@ -1739,7 +1739,7 @@ Tôi cam kết phương tiện vận chuyển này đảm bảo an toàn để t
 
 Người làm đơn (Ký tên, đóng dấu)
 
-Phụ lục XI MẪU GIẤY PHÉP VẬN CHUYỂN THUỐC, NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) SỞ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN Độc lập - Tự do - Hạnh phúc CHI CỤC BẢO VỆ THỰC VẬT….
+Phụ lục XI MẪU GIẤY PHẪP VẬN CHUYỂN THUỐC, NGUYẤN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) SỞ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN Độc lập - Tự do - Hạnh phỳc CHI CỤC BẢO VỆ THỰC VẬT….
 
 GIẤY PHÉP VẬN CHUYỂN THUỐC, NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT
 
@@ -1771,7 +1771,7 @@ CHI CỤC TRƯỞNG
 
 Ngày...... tháng...... năm....
 
-Phụ lục XII MẪU GIẤY CHỨNG NHẬN HUẤN LUYỆN VỀ AN TOÀN LAO ĐỘNG TRONG VẬN CHUYỂN, BẢO QUẢN THUỐC, NGUYÊN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) SỞ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN CHI CỤC BẢO VỆ THỰC VẬT….
+Phụ lục XII MẪU GIẤY CHỨNG NHẬN HUẤN LUYỆN VỀ AN TOÀN LAO ĐỘNG TRONG VẬN CHUYỂN, BẢO QUẢN THUỐC, NGUYẤN LIỆU THUỐC BẢO VỆ THỰC VẬT (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN CHI CỤC BẢO VỆ THỰC VẬT….
 
 hoặc TÊN CƠ SỞ ĐÀO TẠO
 
@@ -2075,7 +2075,7 @@ XÁC NHẬN CỦA CƠ QUAN TIẾN HÀNH KHẢO NGHIỆM
 
 NGƯỜI THỰC HIỆN
 
-Phụ lục XIX CÁC HÓA CHẤT ÁP DỤNG THỦ TỤC THỎA THUẬN THÔNG BÁO TRƯỚC PHỤ LỤC 3 - CÔNG ƯỚC ROTTERDAM (Ban hành kèm theo Thông tư số 03/2013/TT-BNNPTNT ngày 11 tháng 01 năm 2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) (http://www.pic.int và http://www.ppd.gov.vn/) Hóa chất 2,4,5-T và các muối, este tương ứng Số CAS tương ứng Dạng
+Phụ lục XIX CÁC HỂA CHẤT ÁP DỤNG THỦ TỤC THỎA THUẬN THỄNG BÁO TRƯỚC PHỤ LỤC 3 - CỄNG ƯỚC ROTTERDAM (Ban hành kốm theo Thụng tư số 03/2013/TT-BNNPTNT ngày 11 thỏng 01 năm 2013 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) (http://www.pic.int và http://www.ppd.gov.vn/) Húa chất 2,4,5-T và cỏc muối, este tương ứng Số CAS tương ứng Dạng
 
 93-76-5*
 

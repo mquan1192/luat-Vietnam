@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12236",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12236&classid=1",
+  "fetched_at": "2026-12-13T19:20:14.216250579Z",
+  "page_sha256": "ccb5975358a11bc853b3cc736b307378986820d7f00ee5de9ee4489e355e9a67",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "106/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực phí, lệ phí"
+  },
+  "files": [
+    {
+      "name": "12556_nd106cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12556_nd106cp.rtf",
+      "path": "raw/vanban/12236/12556_nd106cp.rtf",
+      "sha256": "4c26f51bed86da787db92e5930b8fee60a4c5dcadf8209adde093b5328981000",
+      "bytes": 53076,
+      "content_type": "text/rtf"
+    }
+  ]
+}

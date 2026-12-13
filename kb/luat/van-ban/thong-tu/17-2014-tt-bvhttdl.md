@@ -506,7 +506,7 @@ BỘ TRƯỞNG
 
 Hoàng Tuấn Anh
 
-Phụ lục I MẪU QUYẾT ĐỊNH CÔNG BỐ THỦ TỤC HÀNH CHÍNH (Ban hành theo Thông tư số 17/2014/TT-BVHTTDL ngày 04 tháng 12 năm 2014 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:
+Phụ lục I MẪU QUYẾT ĐỊNH CỄNG BỐ THỦ TỤC HÀNH CHÍNH (Ban hành theo Thụng tư số 17/2014/TT-BVHTTDL ngày 04 thỏng 12 năm 2014 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Số:
 
 /QĐ-BVHTTDL
 
@@ -830,7 +830,7 @@ Lưu ý:
 
 Trường hợp thủ tục hành chính đã được đăng tải trên Cơ sở dữ liệu quốc gia về thủ tục hành chính, Quyết định công bố phải ghi rõ số hồ sơ của hồ sơ TTHC, văn bản quy phạm pháp luật có quy định việc hủy bỏ hoặc bãi bỏ thủ tục hành chính./.
 
-Phụ lục II MẪU TỜ TRÌNH BAN HÀNH QUYẾT ĐỊNH CÔNG BỐ (Ban hành theo Thông tư số 17/2014/TT-BVHTTDL ngày 04 tháng 12 năm 2014 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TỔNG CỤC/CỤC/VỤ/VĂN PHÒNG Hà Nội, ngày tháng năm 20...
+Phụ lục II MẪU TỜ TRÈNH BAN HÀNH QUYẾT ĐỊNH CỄNG BỐ (Ban hành theo Thụng tư số 17/2014/TT-BVHTTDL ngày 04 thỏng 12 năm 2014 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TỔNG CỤC/CỤC/VỤ/VĂN PHỀNG Hà Nội, ngày thỏng năm 20...
 
 PHIẾU TRÌNH GIẢI QUYẾT CÔNG VIỆC
 

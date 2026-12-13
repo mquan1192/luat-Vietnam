@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12230",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12230&classid=1",
+  "fetched_at": "2026-12-13T19:20:19.346419178Z",
+  "page_sha256": "61a82a7eaa1fa77501e7c71510a5751d80fcff5f46d363f3c18eeba1d4580ece",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "104/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Dân số"
+  },
+  "files": [
+    {
+      "name": "12550_nd104cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12550_nd104cp.rtf",
+      "path": "raw/vanban/12230/12550_nd104cp.rtf",
+      "sha256": "c3ec6dee267b50d5f2c3f60357cb5ab9bf34cc24537b11086dfd554ae0445743",
+      "bytes": 61914,
+      "content_type": "text/rtf"
+    }
+  ]
+}

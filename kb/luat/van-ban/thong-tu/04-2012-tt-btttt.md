@@ -38,7 +38,7 @@ fetched_at: 2026-12-13T13:57:10.513314984+00:00
   - Điều 3. Giải thích từ ngữ
   - Điều 4. Nguyên tắc đăng ký, lưu giữ và sử dụng thông tin thuê bao
   - Điều 5. Các hành vi bị nghiêm cấm trong hoạt động đăng ký, lưu giữ và sử dụng thông tin thuê bao di động trả trước
-- **Chương II. ĐĂNG KÝ, LƯU GIỮ VÀ SỬ DỤNG THÔNG TIN THUÊ BAO DI ĐỘNG TRẢ TRƯỚC**
+- **Chương II. ĐĂNG Kí, LƯU GIỮ VÀ SỬ DỤNG THỄNG TIN THUẤ BAO DI ĐỘNG TRẢ TRƯỚC**
   - Điều 6. Đối tượng đăng ký
   - Điều 7. Thủ tục đăng ký thông tin thuê bao
   - Điều 8. Điểm đăng ký thông tin thuê bao
@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T13:57:10.513314984+00:00
   - Điều 10. Lưu giữ thông tin thuê bao
   - Điều 11. Sử dụng thông tin thuê bao
   - Điều 12. Kiểm tra thông tin thuê bao
-- **Chương III. TRÁCH NHIỆM THỰC HIỆN ĐĂNG KÝ VÀ QUẢN LÝ THUÊ BAO DI ĐỘNG TRẢ TRƯỚC**
+- **Chương III. TRÁCH NHIỆM THỰC HIỆN ĐĂNG Kí VÀ QUẢN Lí THUẤ BAO DI ĐỘNG TRẢ TRƯỚC**
   - Điều 13. Trách nhiệm của cơ quan quản lý nhà nước
   - Điều 14. Trách nhiệm của doanh nghiệp cung cấp dịch vụ di động
   - Điều 15. Trách nhiệm của chủ điểm đăng ký thông tin thuê bao
@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T13:57:10.513314984+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -172,7 +172,7 @@ _04/2012/TT-BTTTT · Chương I_
 
 6. Mua bán, lưu thông, sử dụng SIM đa năng để đăng ký thông tin thuê bao, thiết bị có chức năng kích hoạt SIM thuê bao không cần phải bẻ SIM.
 
-### Chương II. ĐĂNG KÝ, LƯU GIỮ VÀ SỬ DỤNG THÔNG TIN THUÊ BAO DI ĐỘNG TRẢ TRƯỚC
+### Chương II. ĐĂNG Kí, LƯU GIỮ VÀ SỬ DỤNG THỄNG TIN THUẤ BAO DI ĐỘNG TRẢ TRƯỚC
 
 ##### Điều 6. Đối tượng đăng ký
 
@@ -328,7 +328,7 @@ _04/2012/TT-BTTTT · Chương II_
 
 ngày sinh; số chứng minh nhân dân; nơi cấp.
 
-### Chương III. TRÁCH NHIỆM THỰC HIỆN ĐĂNG KÝ VÀ QUẢN LÝ THUÊ BAO DI ĐỘNG TRẢ TRƯỚC
+### Chương III. TRÁCH NHIỆM THỰC HIỆN ĐĂNG Kí VÀ QUẢN Lí THUẤ BAO DI ĐỘNG TRẢ TRƯỚC
 
 ##### Điều 13. Trách nhiệm của cơ quan quản lý nhà nước
 

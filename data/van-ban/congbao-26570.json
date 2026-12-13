@@ -266,8 +266,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THÔNG BÁO, ĐĂNG KÝ, CÔNG BỐ, BÁO CÁO KẾT QUẢ, CHẤM DỨT THỰC HIỆN KHUYẾN MẠI",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "THỄNG BÁO, ĐĂNG Kí, CỄNG BỐ, BÁO CÁO KẾT QUẢ,",
+        "CHẤM DỨT THỰC HIỆN KHUYẾN MẠI"
+      ]
     },
     {
       "kind": "dieu",

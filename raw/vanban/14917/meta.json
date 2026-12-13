@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14917&classid=1",
+  "fetched_at": "2026-12-13T19:05:45.313622500Z",
+  "page_sha256": "b14b2802777841ff07065621d193fbfab01544e044d1d24599ea7f92f12e1553",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "124/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về biên lai thu tiền phạt và quản lý, sử dụng tiền nộp phạt vi phạm hành chính"
+  },
+  "files": [
+    {
+      "name": "15416_nd124cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15416_nd124cp.rtf",
+      "path": "raw/vanban/14917/15416_nd124cp.rtf",
+      "sha256": "3617a330176f6095092c12f17dbade9642d678a7f1203fb9d64aff7e90c4ea16",
+      "bytes": 32404,
+      "content_type": "text/rtf"
+    }
+  ]
+}

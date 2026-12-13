@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15183",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15183&classid=1",
+  "fetched_at": "2026-12-13T19:03:36.796198750Z",
+  "page_sha256": "4a011fb7ecee1882d6d308ffb5bc80653aa2074c7b2bb6e6d8e30dccc3d57462",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "26/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra quốc phòng"
+  },
+  "files": [
+    {
+      "name": "15696_nd26cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15696_nd26cp.rtf",
+      "path": "raw/vanban/15183/15696_nd26cp.rtf",
+      "sha256": "270c2a0db2a93a8449803d1904eed3da33fe73084fdb6869a17befb29d89d3f8",
+      "bytes": 122880,
+      "content_type": "text/rtf"
+    }
+  ]
+}

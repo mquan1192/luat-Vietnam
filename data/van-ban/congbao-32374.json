@@ -358,13 +358,18 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI"
+      "noi_dung": [
+        "QUẢN Lí, KHAI THÁC CỄNG TRÈNH THỦY LỢI VÀ",
+        "VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "QUẢN Lí, KHAI THÁC CỄNG TRÈNH THỦY LỢI"
+      ]
     },
     {
       "kind": "dieu",

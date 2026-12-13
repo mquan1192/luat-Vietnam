@@ -99,7 +99,7 @@ fetched_at: 2026-12-13T05:42:34.229630259+00:00
   - Điều 60. Trình tự lập, phê duyệt, giao kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước
   - Điều 61. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho từng chương trình, nhiệm vụ, dự án trong kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước
   - Điều 62. Lập, thẩm định, phê duyệt, giao kế hoạch vốn trung hạn và hằng năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
-- **Chương IV. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI**
+- **Chương IV**
   - Điều 63. (được bãi bỏ)
   - Điều 64. Chủ trương đầu tư chương trình, dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
   - Điều 65. Quyết định đầu tư chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
@@ -112,7 +112,7 @@ fetched_at: 2026-12-13T05:42:34.229630259+00:00
   - Điều 70. Triển khai kế hoạch đầu tư công
   - Điều 71. Điều chỉnh kế hoạch đầu tư công
   - Điều 72. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm
-- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
+- **Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
   - Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
   - Điều 74. Đánh giá kế hoạch đầu tư công
   - Điều 75. Theo dõi, kiểm tra chương trình, dự án
@@ -1602,7 +1602,9 @@ _03/VBHN-VPQH · Chương III_
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương IV. LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
+### Chương IV
+
+LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN Lí KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
 
 ##### Điều 63. (được bãi bỏ)
 
@@ -1844,7 +1846,7 @@ Người đứng đầu Bộ, cơ quan trung ương, Hội đồng nhân dân c�
 
 4. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp quyết định việc kéo dài thời gian thực hiện và giải ngân đối với vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do Bộ, cơ quan trung ương, Ủy ban nhân dân cấp mình quản lý, trừ các đơn vị sự nghiệp công lập quy định tại khoản 3 Điều này.
 
-#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+#### Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
 
 ##### Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
 

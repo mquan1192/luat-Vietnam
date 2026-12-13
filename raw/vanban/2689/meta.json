@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2689",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2689&classid=1",
+  "fetched_at": "2026-12-13T19:34:56.921687719Z",
+  "page_sha256": "dea00e0394baf4024d25bd995c57ffc75eb695ea04b51820d36fb0bdaceaccad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/07/1995",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "41/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về kỷ luật lao động và trách nhiệm vật chất"
+  },
+  "files": [
+    {
+      "name": "2689_nd41cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2689_nd41cp.rtf",
+      "path": "raw/vanban/2689/2689_nd41cp.rtf",
+      "sha256": "8e87ed30809b1bfae4eb002cf0c3124135795f745d93a01645f88d9ae0c5635c",
+      "bytes": 28100,
+      "content_type": "text/rtf"
+    }
+  ]
+}

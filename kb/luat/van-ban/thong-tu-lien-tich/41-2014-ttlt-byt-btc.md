@@ -850,7 +850,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BẢNG TỔNG HỢP ĐỐI TƯỢNG VÀ KINH PHÍ ĐÓNG BẢO HIỂM Y TẾ CHO NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG VÀ NGƯỜI THUỘC DIỆN HƯỞNG TRỢ CẤP BẢO TRỢ XÃ HỘI HÀNG THÁNG
+BẢNG TỔNG HỢP ĐỐI TƯỢNG VÀ KINH PHÍ ĐÓNG BẢO HIỂM Y TẾ CHO NGƯỜI Cể CỄNG VỚI CÁCH MẠNG VÀ NGƯỜI THUỘC DIỆN HƯỞNG TRỢ CẤP BẢO TRỢ XÃ HỘI HÀNG THÁNG
 
 Năm 20...
 

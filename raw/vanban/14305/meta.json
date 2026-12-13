@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14305",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14305&classid=1",
+  "fetched_at": "2026-12-13T19:09:49.442898464Z",
+  "page_sha256": "274b1cf1c8b597eac8c238eb0ec15925dda59b2e159d88164136e534988adaa0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "01/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập phường, xã thuộc thị xã Tam Kỳ; điều chỉnh địa giới hành chính thị xã Tam Kỳ để thành lập huyện Phú Ninh, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "14716_nd1cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14716_nd1cp.rtf",
+      "path": "raw/vanban/14305/14716_nd1cp.rtf",
+      "sha256": "76539f8f7e10ca5add087bb6630ee19c63ac8dfa38a9b0bb48b8b66b5350d12d",
+      "bytes": 13025,
+      "content_type": "text/rtf"
+    }
+  ]
+}

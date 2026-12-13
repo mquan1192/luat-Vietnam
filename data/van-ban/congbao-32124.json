@@ -577,8 +577,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "THẨM QUYỀN, TRÌNH TỰ XỬ LÝ KỶ LUẬT ĐỐI VỚI VIÊN CHỨC",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "THẨM QUYỀN, TRÈNH TỰ XỬ Lí KỶ LUẬT ĐỐI VỚI VIẤN CHỨC"
+      ]
     },
     {
       "kind": "dieu",
@@ -727,7 +729,9 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUY ĐỊNH KHÁC CÓ LIÊN QUAN ĐẾN XỬ LÝ KỶ LUẬT"
+      "noi_dung": [
+        "QUY ĐỊNH KHÁC Cể LIẤN QUAN ĐẾN XỬ Lí KỶ LUẬT"
+      ]
     },
     {
       "kind": "dieu",

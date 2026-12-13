@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12822",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12822&classid=1",
+  "fetched_at": "2026-12-13T19:13:58.419696214Z",
+  "page_sha256": "63bc29001d04d50d097d75e69f46e68ae1f6fae97de78ff9eb12739415835858",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "106/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về tín dụng đầu tư phát triển của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "13157_nd106cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13157_nd106cp.rtf",
+      "path": "raw/vanban/12822/13157_nd106cp.rtf",
+      "sha256": "2f6ab98b398c1334deb3a2168aa8cfdf98589fb6501c16f5b2965b31c2224394",
+      "bytes": 112958,
+      "content_type": "text/rtf"
+    }
+  ]
+}

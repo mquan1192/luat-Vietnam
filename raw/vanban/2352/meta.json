@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2352",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2352&classid=1",
+  "fetched_at": "2026-12-13T19:36:41.924731384Z",
+  "page_sha256": "4f154dd402d1f8f97ee0daa13eb2eb576e0a95b68dc69a598100ba8c7ea0521d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/05/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "39/CP",
+    "Trích yếu": "Nghị định về hệ thống tổ chức và nhiệm vụ, quyền hạn của Kiểm lâm"
+  },
+  "files": [
+    {
+      "name": "2352_nd39cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2352_nd39cp.rtf",
+      "path": "raw/vanban/2352/2352_nd39cp.rtf",
+      "sha256": "caec42f08965acce19e21c8b8189f2151d0bd0a45842f1111086515b4a7b9e5c",
+      "bytes": 32639,
+      "content_type": "text/rtf"
+    }
+  ]
+}

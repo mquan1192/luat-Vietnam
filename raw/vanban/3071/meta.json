@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3071",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3071&classid=1",
+  "fetched_at": "2026-12-13T19:34:59.220555208Z",
+  "page_sha256": "193ea5f46ca0e245e6b2108e49cfbdc04f7f97854d31e82c9ffe9cb630052330",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "37/CP",
+    "Trích yếu": "Nghị định về tổ chức Tổng công ty Dầu mỏ và Khí đốt Việt Nam"
+  },
+  "files": [
+    {
+      "name": "3071_nd37cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3071_nd37cp.rtf",
+      "path": "raw/vanban/3071/3071_nd37cp.rtf",
+      "sha256": "5307ebdd3e4371e5057b06fe0c0110582c693b4fde953843bd06b4e25c69cd34",
+      "bytes": 6029,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3837&classid=1",
+  "fetched_at": "2026-12-13T19:31:33.696933502Z",
+  "page_sha256": "bd28276d7b7983052ac9e91fa1d2612e308c5115d931038c1d265f5f8adb8b5e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/1997",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "114/1997/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi Nghị định số 57/CP ngày 28/8/1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức"
+  },
+  "files": [
+    {
+      "name": "3837_nd114cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3837_nd114cp.rtf",
+      "path": "raw/vanban/3837/3837_nd114cp.rtf",
+      "sha256": "154b2ec985863bd315cd23ebe50663d1ad7f014fdef24ee90a8a9d8944145aa4",
+      "bytes": 10187,
+      "content_type": "text/rtf"
+    }
+  ]
+}

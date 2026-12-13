@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10722",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10722&classid=1",
+  "fetched_at": "2026-12-13T19:26:09.033877321Z",
+  "page_sha256": "37dae63a9674e0602473a66d1f9846dfbafdc6385b9f7e1d4e3150ea92798fed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "62/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 67/1999/NĐ-CP ngày 07 tháng 8 năm 1999 quy định chi tiết và hướng dẫn thi hành Luật Khiếu nại, tố cáo"
+  },
+  "files": [
+    {
+      "name": "10941_nd62cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10941_nd62cp.rtf",
+      "path": "raw/vanban/10722/10941_nd62cp.rtf",
+      "sha256": "2ea5c052a727ce444c0b5e6802e1aba766bb98ca1f0dd484cfc2041ba2d6ca98",
+      "bytes": 34198,
+      "content_type": "text/rtf"
+    }
+  ]
+}

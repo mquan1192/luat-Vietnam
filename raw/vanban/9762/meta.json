@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9762&classid=1",
+  "fetched_at": "2026-12-13T19:29:26.056717684Z",
+  "page_sha256": "40965b85bb2063a1144972c80805ba5318f4e307f5b4d852e93e6a2351816019",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/09/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "65/2001/NĐ-CP",
+    "Trích yếu": "Nghị định ban hành hệ thống đơn vị đo lường hợp pháp của nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "9924_nd65cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9924_nd65cp.rtf",
+      "path": "raw/vanban/9762/9924_nd65cp.rtf",
+      "sha256": "e2699205520afb46615a9c9c96292d4884b62898cdef49d3a86f01bd86b03490",
+      "bytes": 241101,
+      "content_type": "text/rtf"
+    }
+  ]
+}

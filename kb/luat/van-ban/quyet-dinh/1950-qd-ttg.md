@@ -81,7 +81,7 @@ II. QUAN ĐIỂM CHỈ ĐẠO
 
 - Bảo đảm quyền và lợi ích hợp pháp của công dân, tổ chức, đồng thời ngăn chặn và phòng ngừa vi phạm từ phía các cơ quan nhà nước, công chức nhà nước trong thi hành pháp luật về xử lý vi phạm hành chính.
 
-III. XÂY DỰNG TỔ CHỨC BỘ MÁY, BIÊN CHẾ THỰC HIỆN QUẢN LÝ CÔNG TÁC THI HÀNH PHÁP LUẬT VỀ XỬ LÝ VI PHẠM HÀNH CHÍNH
+III. XÂY DỰNG TỔ CHỨC BỘ MÁY, BIẤN CHẾ THỰC HIỆN QUẢN Lí CỄNG TÁC THI HÀNH PHÁP LUẬT VỀ XỬ Lí VI PHẠM HÀNH CHÍNH
 
 1. Thành lập Cục Quản lý xử lý vi phạm hành chính thuộc Bộ Tư pháp Theo Điều 17 Luật xử lý vi phạm hành chính và Nghị định số 81/2013/NĐ-CP, Bộ Tư pháp chịu trách nhiệm trước Chính phủ thực hiện quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính. Trong phạm vi nhiệm vụ, quyền hạn của mình, các Bộ, ngành có trách nhiệm thực hiện hoặc phối hợp với Bộ Tư pháp thực hiện nhiệm vụ quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính.
 

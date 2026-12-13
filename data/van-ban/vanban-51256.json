@@ -255,8 +255,11 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TƯ VẤN, GÓP Ý, PHÊ BÌNH TRONG CỘNG ĐỒNG DÂN CƯ VỀ PHÒNG NGỪA BẠO LỰC GIA ĐÌNH",
-      "vi_tri": "Chương II"
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "TƯ VẤN, GỂP í, PHẤ BÈNH TRONG CỘNG ĐỒNG DÂN CƯ",
+        "VỀ PHÒNG NGỪA BẠO LỰC GIA ĐÌNH"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13585",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13585&classid=1",
+  "fetched_at": "2026-12-13T19:10:42.935201632Z",
+  "page_sha256": "bc0a25fed40fc006d4f74b989e569c1d2a0dc7406d585f5fe514918fc7c51134",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "199/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Ban hành Quy chế quản lý tài chính của công ty nhà nước và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác"
+  },
+  "files": [
+    {
+      "name": "13973_nd199cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13973_nd199cp.rtf",
+      "path": "raw/vanban/13585/13973_nd199cp.rtf",
+      "sha256": "0c7abf204c88eb6ba26c6d2aad01afa9336bb195b5e5dc1e2c9d6c888f2b14ab",
+      "bytes": 210751,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11538",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11538&classid=1",
+  "fetched_at": "2026-12-13T19:24:07.727875870Z",
+  "page_sha256": "a1ac7ef6a6c19916d056777a589058059e15fbfccd7cde763243294fbfef87a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2003/ND-CP",
+    "Trích yếu": "Nghị định về sinh con theo phương pháp khoa học"
+  },
+  "files": [
+    {
+      "name": "11813_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11813_nd12cp.rtf",
+      "path": "raw/vanban/11538/11813_nd12cp.rtf",
+      "sha256": "709e2016d697d1e1496ba4c88d28911d10bbd91b4b0758eabf4df8d136a0ec30",
+      "bytes": 36050,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -564,8 +564,10 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "TRƯỜNG TRUNG HỌC CƠ SỞ, TRƯỜNG TRUNG HỌC PHỔ THÔNG VÀ TRƯỜNG PHỔ THÔNG CÓ NHIỀU CẤP HỌC",
-      "vi_tri": "Chương III"
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "TRƯỜNG TRUNG HỌC CƠ SỞ, TRƯỜNG TRUNG HỌC PHỔ THỄNG VÀ TRƯỜNG PHỔ THỄNG Cể NHIỀU CẤP HỌC"
+      ]
     },
     {
       "kind": "dieu",

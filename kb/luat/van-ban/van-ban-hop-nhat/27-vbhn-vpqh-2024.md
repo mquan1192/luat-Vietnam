@@ -227,7 +227,7 @@ fetched_at: 2026-12-13T05:50:53.006757440+00:00
   - Điều 153. Quản lý, bàn giao kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
   - Điều 154. Cưỡng chế bàn giao kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
   - Điều 155. Sử dụng kinh phí bảo trì của nhà chung cư có nhiều chủ sở hữu
-- **Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ**
+- **Mục 5**
   - Điều 156. Công trình hạ tầng kỹ thuật khu vực có nhà chung cư phải bàn giao và thời điểm bàn giao
   - Điều 157. Bàn giao, tiếp nhận và quản lý công trình hạ tầng kỹ thuật khu vực có nhà chung cư
   - Điều 158. Quản lý, khai thác, sử dụng công trình hạ tầng kỹ thuật khu vực có nhà chung cư sau khi bàn giao
@@ -3429,7 +3429,11 @@ b) Đối với phần kinh phí bảo trì của khu kinh doanh dịch vụ th�
 
 6. Đối với nhà chung cư không bắt buộc thành lập Ban quản trị nhà chung cư theo quy định của Luật này thì chủ sở hữu, người sử dụng nhà chung cư thống nhất cử người đại diện quản lý tài khoản kinh phí bảo trì, việc sử dụng kinh phí bảo trì.
 
-#### Mục 5. QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
+#### Mục 5
+
+QUẢN Lí, SỬ DỤNG CỄNG TRÈNH HẠ TẦNG
+
+KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
 
 ##### Điều 156. Công trình hạ tầng kỹ thuật khu vực có nhà chung cư phải bàn giao và thời điểm bàn giao
 

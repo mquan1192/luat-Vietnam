@@ -1,0 +1,86 @@
+{
+  "id": "vanban-13126",
+  "so_ky_hieu": "12/2004/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2004-01-08",
+  "trich_yeu": "Nghị định sáp nhập thị trấn Tế Tiêu và xã Đại Nghĩa để thành lập thị trấn Đại Nghĩa thuộc huyện Mỹ Đức, tỉnh Hà Tây",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13126&classid=1",
+    "fetched_at": "2026-12-13T19:17:35.250576884Z",
+    "page_sha256": "55569f96fc2b161691e1c5d885908a8166e2b96422f5dcc840615a0be7dd32ac",
+    "files": [
+      {
+        "name": "13504_nd12cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13504_nd12cp.rtf",
+        "path": "raw/vanban/13126/13504_nd12cp.rtf",
+        "sha256": "0ddb516cce9ec141adff56b8ca66836cc30c32210f88e64db2ae67d03bf24a17",
+        "bytes": 14927,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/12-2004-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |  |",
+        "| SỐ : 12/2004/NĐ-CP |  | ________________________________________________________________ | Hà40 |",
+        "|  |  | Hà Nội, ngày 08 tháng 01 năm 2004 |  |",
+        "nghị định của chính phủ",
+        "Về việc sáp nhập thị trấn Tế Tiêu và xã Đại Nghĩa",
+        "để thành lập thị trấn Đại Nghĩa thuộc huyện Mỹ Đức, tỉnh Hà Tây",
+        "ưưưưưưưưưưưưưưư___________",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch ủy ban nhân dân tỉnh Hà Tây,",
+        "nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thị trấn Đại Nghĩa thuộc huyện Mỹ Đức trên cơ sở sáp nhập toàn bộ diện tích tự nhiện và dân số của thị trấn Tế Tiêu và xã Đại Nghĩa.",
+        "Thị trấn Đại Nghĩa có 496,62 ha diện tích tự nhiên và 6.913 nhân khẩu.",
+        "Địa giới hành chính thị trấn Đại Nghĩa : Đông giáp huyện ứng Hoà; Tây giáp các xã An Tiến, Hợp Thanh; Nam giáp xã Đại Hưng; Bắc giáp xã Phù Lưu Tế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Hà Tây, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Tm. chính phủ",
+        "Thủ tướng",
+        "Phan Văn Khải - Đã ký",
+        "Nơi nhân :",
+        "-Thủ tướng, các Phó Thủ tướng Chính phủ,",
+        "- HĐND, UBND tỉnh Hà Tây,",
+        "- Hội đồng Dân tộc của Quốc hội,",
+        "- ủy ban Pháp luật của Quốc hội,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Công an, Quốc phòng, Nội vụ,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Văn thư và Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "CÁC VỤ : ĐP, TCCB, TH,",
+        "- Lưu : NC (5b), Văn thư."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

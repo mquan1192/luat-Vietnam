@@ -1,0 +1,83 @@
+{
+  "id": "vanban-15194",
+  "so_ky_hieu": "33/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-03-31",
+  "trich_yeu": "Nghị định về bãi bỏ Nghị định số 19/1998/NĐ-CP ngày 26 tháng 3 năm 1998 của Chính phủ về việc thành lập xã Giao Hưng thuộc huyện Giao Thuỷ, tỉnh Nam Định",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15194&classid=1",
+    "fetched_at": "2026-12-13T19:03:25.541070266Z",
+    "page_sha256": "905ea5f2c5e67ae89afe51769b1c588d313163d5241d2cf76a732a178a62382a",
+    "files": [
+      {
+        "name": "15707_nd33cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15707_nd33cp.rtf",
+        "path": "raw/vanban/15194/15707_nd33cp.rtf",
+        "sha256": "95b407d36c6a091e80a4545d1dedb0bb265e00e157953fdf501cf719e8af3cae",
+        "bytes": 33280,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/33-2006-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ _______ |  | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số : 33/2006/NĐ-CP |  | ______________________________________ |",
+        "|  |  | Hà Nội, ngày 31 tháng 3 năm 2006 |",
+        "NGHỊ ĐỊNH",
+        "Bãi bỏ Nghị định số 19/1998/NĐ-CP",
+        "ngày 26 tháng 3 năm 1998 của Chính phủ về việc thành lập",
+        "xã Giao Hưng thuộc huyện Giao Thuỷ, tỉnh Nam Định",
+        "__________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001,",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Ủy ban nhân dân tỉnh Nam Định;",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bãi bỏ Nghị định số 19/1998/NĐ-CP ngày 26 tháng 3 năm 1998 của Chính phủ về việc thành lập xã Giao Hưng thuộc huyện Giao Thuỷ, tỉnh Nam Định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Ủy ban nhân dân tỉnh Nam Định và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Phan Văn Khải. Đã ký",
+        "Nơi nhận:",
+        "- Thủ tướng, các PTT Chính phủ;",
+        "- Hội đồng Dân tộc của Quốc hội;",
+        "- Ủy ban Pháp luật của Quốc hội;",
+        "- Ban Tổ chức Trung ương;",
+        "- Các Bộ: Nội vụ, Công an, Quốc phòng,",
+        "Tài nguyên và Môi trường,",
+        "Tài chính, Kế hoạch và Đầu tư;",
+        "- HĐND, UBND tỉnh Nam Định;",
+        "- Tổng cục Thống kê;",
+        "- Cục Văn thư và Lưu trữ Nhà nước;",
+        "- VPCP: BTCN, các PCN, Website CP,",
+        "các Vụ: ĐP, TCCB, TH, Công báo;",
+        "- Lưu: Văn thư, NC (5b). Trang"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

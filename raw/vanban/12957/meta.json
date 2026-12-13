@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12957",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12957&classid=1",
+  "fetched_at": "2026-12-13T19:13:15.460386045Z",
+  "page_sha256": "8b9563c32e24ca8f6f712f773f983069fcdfcabcd57b3116df3787b5a18d7760",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "125/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về sửa đổi, bổ sung một số điều của Nghị định số 03/2000/NĐ-CP ngày 03 tháng 02 năm 2000 hướng dẫn thi hành một số điều của Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "13334_nd125cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13334_nd125cp.rtf",
+      "path": "raw/vanban/12957/13334_nd125cp.rtf",
+      "sha256": "d6ca3657070c7f838bc010ddc7e16472f2f9dc5e21d4268a5e351dd71067bc1b",
+      "bytes": 41265,
+      "content_type": "text/rtf"
+    }
+  ]
+}

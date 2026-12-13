@@ -44,17 +44,17 @@ fetched_at: 2026-12-13T05:40:04.204370760+00:00
   - Điều 10. Quy hoạch bảo tồn đa dạng sinh học
   - Điều 11. (được bãi bỏ)
 - **Mục 2. (được bãi bỏ)**
-- **Chương III. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG HỆ SINH THÁI TỰ NHIÊN**
+- **Chương III**
 - **Mục 1. KHU BẢO TỒN**
-- **Mục 2. PHÁT TRIỂN BỀN VỮNG CÁC HỆ SINH THÁI TỰ NHIÊN**
-- **Chương IV. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT**
+- **Mục 2**
+- **Chương IV. BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC LOÀI SINH VẬT**
 - **Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI NGUY CẤP, QUÝ, HIẾM ĐƯỢC ƯU TIÊN BẢO VỆ**
 - **Mục 2. PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT**
 - **Mục 3. KIỂM SOÁT LOÀI NGOẠI LAI XÂM HẠI**
-- **Chương V. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN**
-- **Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN**
-- **Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN**
-- **Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC**
+- **Chương V. BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG TÀI NGUYẤN DI TRUYẤ̀N**
+- **Mục 1**
+- **Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN;**
+- **Mục 3**
 - **Chương VI. HỢP TÁC QUỐC TẾ VỀ ĐA DẠNG SINH HỌC**
 - **Chương VII. CƠ CHẾ, NGUỒN LỰC BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG ĐA DẠNG SINH HỌC**
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH**
@@ -249,7 +249,9 @@ _73/VBHN-VPQH · Chương II_
 
 #### Mục 2. (được bãi bỏ)
 
-### Chương III. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG HỆ SINH THÁI TỰ NHIÊN
+### Chương III
+
+BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG Hậ́ SINH THÁI TỰ NHIẤN
 
 #### Mục 1. KHU BẢO TỒN
 
@@ -509,7 +511,9 @@ c) Yêu cầu đặt ra đối với bảo tồn đa dạng sinh học trong khu
 
 d) Hiện trạng sử dụng đất trong khu bảo tồn.
 
-#### Mục 2. PHÁT TRIỂN BỀN VỮNG CÁC HỆ SINH THÁI TỰ NHIÊN
+#### Mục 2
+
+PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC Hậ́ SINH THÁI TỰ NHIẤN
 
 Điều 34. Điều tra, đánh giá và xác lập chế độ phát triển bền vững các hệ sinh thái tự nhiên
 
@@ -535,7 +539,7 @@ d) Hiện trạng sử dụng đất trong khu bảo tồn.
 
 2. Ủy ban nhân dân cấp tỉnh điều tra, thống kê, đánh giá hiện trạng đa dạng sinh học và xác lập chế độ phát triển bền vững hệ sinh thái tự nhiên trên vùng núi đá vôi và vùng đất chưa sử dụng không thuộc hệ sinh thái rừng.
 
-### Chương IV. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG CÁC LOÀI SINH VẬT
+### Chương IV. BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG CÁC LOÀI SINH VẬT
 
 #### Mục 1. BẢO VỆ LOÀI THUỘC DANH MỤC LOÀI NGUY CẤP, QUÝ, HIẾM ĐƯỢC ƯU TIÊN BẢO VỆ
 
@@ -735,9 +739,13 @@ Việc trao đổi, xuất khẩu, nhập khẩu, mua, bán, tặng cho, lưu gi
 
 3. Các cơ quan thông tin đại chúng có trách nhiệm đưa tin, tuyên truyền về loài ngoại lai xâm hại và biện pháp kiểm soát, cô lập, diệt trừ loài ngoại lai xâm hại.
 
-### Chương V. BẢO TỒN VÀ PHÁT TRIỂN BỀN VỮNG TÀI NGUYÊN DI TRUYỀN
+### Chương V. BẢO TỄ̀N VÀ PHÁT TRIẤ̉N BẤ̀N VỮNG TÀI NGUYẤN DI TRUYẤ̀N
 
-#### Mục 1. QUẢN LÝ, TIẾP CẬN NGUỒN GEN VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN
+#### Mục 1
+
+QUẢN Lí, TIẤ́P CẬN NGUỄ̀N GEN
+
+VÀ CHIA SẺ LỢI ÍCH TỪ NGUỒN GEN
 
 Điều 55. Quản lý nguồn gen
 
@@ -831,7 +839,9 @@ c) Tổ chức, cá nhân được cấp giấy phép tiếp cận nguồn gen v
 
 3. Chính phủ quy định cụ thể việc quản lý, chia sẻ lợi ích thu được từ việc tiếp cận nguồn gen.
 
-#### Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN; BẢN QUYỀN TRI THỨC TRUYỀN THỐNG VỀ NGUỒN GEN
+#### Mục 2. LƯU GIỮ, BẢO QUẢN MẪU VẬT DI TRUYỀN; ĐÁNH GIÁ NGUỒN GEN; QUẢN LÝ THÔNG TIN VỀ NGUỒN GEN;
+
+BẢN QUYẤ̀N TRI THỨC TRUYẤ̀N THỄ́NG Vấ̀ NGUỄ̀N GEN
 
 Điều 62. Lưu giữ và bảo quản mẫu vật di truyền
 
@@ -857,7 +867,13 @@ Bộ Nông nghiệp và Môi trường thống nhất quản lý cơ sở dữ l
 
 2. Bộ Khoa học và Công nghệ chủ trì phối hợp với bộ, cơ quan ngang bộ có liên quan hướng dẫn thủ tục đăng ký bản quyền tri thức truyền thống về nguồn gen.
 
-#### Mục 3. QUẢN LÝ RỦI RO DO SINH VẬT BIẾN ĐỔI GEN, MẪU VẬT DI TRUYỀN CỦA SINH VẬT BIẾN ĐỔI GEN GÂY RA ĐỐI VỚI ĐA DẠNG SINH HỌC
+#### Mục 3
+
+QUẢN Lí RỦI RO DO SINH VẬT BIẤ́N ĐỔI GEN,
+
+MẪU VẬT DI TRUYẤ̀N CỦA SINH VẬT BIẤ́N ĐỔI GEN GÂY RA
+
+ĐỐI VỚI ĐA DẠNG SINH HỌC
 
 Điều 65. Quản lý sinh vật biến đổi gen, mẫu vật di truyền của sinh vật biến đổi gen và sinh vật chỉnh sửa gen
 

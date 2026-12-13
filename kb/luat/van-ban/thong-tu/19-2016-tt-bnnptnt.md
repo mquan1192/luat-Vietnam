@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T14:41:43.952882132+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
 
 Độc lập - Tự do - Hạnh phúc Số: 19/2016/TT-BNNPTNT Hà Nội, ngày 27 tháng 6 năm 2016
 
@@ -98,7 +98,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Lê Quốc Doanh
 
-Phụ lục I MẪU ĐĂNG KÝ CHUYỂN ĐỔI CÂY TRỒNG TRÊN ĐẤT CHUYÊN TRỒNG LÚA (Ban hành kèm theo Thông tư số 19/2016/TT-BNNPTNT ngày 27 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày tháng năm ĐĂNG KÝ CHUYỂN ĐỔI CƠ CẤU CÂY TRỒNG TRÊN ĐẤT CHUYÊN TRỒNG LÚA Kính gửi: Ủy ban nhân dân xã, phường, thị trấn.........
+Phụ lục I MẪU ĐĂNG Kí CHUYỂN ĐỔI CÂY TRỒNG TRẤN ĐẤT CHUYẤN TRỒNG LÚA (Ban hành kốm theo Thụng tư số 19/2016/TT-BNNPTNT ngày 27 thỏng 6 năm 2016 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc .........., ngày thỏng năm ĐĂNG Kí CHUYỂN ĐỔI CƠ CẤU CÂY TRỒNG TRẤN ĐẤT CHUYẤN TRỒNG LÚA Kớnh gửi: Ủy ban nhõn dõn xó, phường, thị trấn.........
 
 1. Tên người đại diện của tổ chức, cá nhân, hộ gia đình:
 
@@ -126,7 +126,7 @@ Nơi cấp......................................................................
 
 UBND cấp xã tiếp nhận (Ký, họ tên và đóng dấu) Người đại diện tổ chức/hộ gia đình/cá nhân (Ký, họ tên và đóng dấu, nếu có)
 
-Phụ lục II MẪU THÔNG BÁO KHÔNG TIẾP NHẬN ĐĂNG KÝ CHUYỂN ĐỔI CÂY TRỒNG TRÊN ĐẤT CHUYÊN TRỒNG LÚA NƯỚC (Ban hành kèm theo Thông tư số 19/2016/TT-BNNPTNT ngày 27 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) ỦY BAN NHÂN DÂN (cấp xã)
+Phụ lục II MẪU THỄNG BÁO KHỄNG TIẾP NHẬN ĐĂNG Kí CHUYỂN ĐỔI CÂY TRỒNG TRẤN ĐẤT CHUYẤN TRỒNG LÚA NƯỚC (Ban hành kốm theo Thụng tư số 19/2016/TT-BNNPTNT ngày 27 thỏng 6 năm 2016 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) ỦY BAN NHÂN DÂN (cấp xó)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

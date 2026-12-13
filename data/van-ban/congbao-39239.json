@@ -105,7 +105,9 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC QUẢN LÝ VÀ HOẠT ĐỘNG CỦA DOANH NGHIỆP TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH VÀ DOANH NGHIỆP KẾT HỢP KINH TẾ VỚI QUỐC PHÒNG, AN NINH"
+      "noi_dung": [
+        "TỔ CHỨC QUẢN Lí VÀ HOẠT ĐỘNG CỦA DOANH NGHIỆP TRỰC TIẾP PHỤC VỤ QUỐC PHỀNG, AN NINH VÀ DOANH NGHIỆP KẾT HỢP KINH TẾ VỚI QUỐC PHỀNG, AN NINH"
+      ]
     },
     {
       "kind": "dieu",
@@ -174,7 +176,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CÔNG NHẬN, CÔNG NHẬN LẠI VÀ QUẢN LÝ, GIÁM SÁT DOANH NGHIỆP TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH VÀ DOANH NGHIỆP KẾT HỢP KINH TẾ VỚI QUỐC PHÒNG, AN NINH"
+      "noi_dung": [
+        "CỄNG NHẬN, CỄNG NHẬN LẠI VÀ QUẢN Lí, GIÁM SÁT DOANH NGHIỆP TRỰC TIẾP PHỤC VỤ QUỐC PHỀNG, AN NINH VÀ DOANH NGHIỆP KẾT HỢP KINH TẾ VỚI QUỐC PHỀNG, AN NINH"
+      ]
     },
     {
       "kind": "dieu",

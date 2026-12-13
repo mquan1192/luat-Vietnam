@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11952",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11952&classid=1",
+  "fetched_at": "2026-12-13T19:21:42.400194472Z",
+  "page_sha256": "6fb63de5c4e6df2ef4eb932cecdfe4e58d2a4568060fba7fdc0f13cbd06570ea",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "63/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hoá - Thông tin"
+  },
+  "files": [
+    {
+      "name": "12246_nd63cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12246_nd63cp.rtf",
+      "path": "raw/vanban/11952/12246_nd63cp.rtf",
+      "sha256": "393d0def2dc433a50348df3b67f13b8e24d70832f4061d53fc8237551db20274",
+      "bytes": 47340,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3258",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3258&classid=1",
+  "fetched_at": "2026-12-13T19:32:12.665438250Z",
+  "page_sha256": "948c9292917f20d77265ab6e6cbe2f5d96f53109ad7d761f1522651776e129b7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "56/CP",
+    "Trích yếu": "Nghị định về doanh nghiệp Nhà nước hoạt động công ích"
+  },
+  "files": [
+    {
+      "name": "3258_nd56cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3258_nd56cp.rtf",
+      "path": "raw/vanban/3258/3258_nd56cp.rtf",
+      "sha256": "bf74f14ea16931da35d69769cb0f939337e9855b80e11ee2673bb5c9a7fa3000",
+      "bytes": 16556,
+      "content_type": "text/rtf"
+    }
+  ]
+}

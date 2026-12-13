@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10567",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10567&classid=1",
+  "fetched_at": "2026-12-13T19:26:29.973795078Z",
+  "page_sha256": "c3e2973485221f6104b1dbf02de504cc7ecf6acfe15981fcafbd2444a11ad365",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2002/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung mã số, tên gọi và thuế suất của một số mặt hàng thuộc Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2002 ban hành kèm theo Nghị định số 21/2002/NĐ-CP ngày 28 tháng 02 năm 2002"
+  },
+  "files": [
+    {
+      "name": "10781_nd53cp01.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10781_nd53cp01.rtf",
+      "path": "raw/vanban/10567/10781_nd53cp01.rtf",
+      "sha256": "2ab771b112cad4fa84aee9bf3b5f62317cb3519bc599d15ce73169e146cbf50f",
+      "bytes": 10067,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10782_nd53cp02.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10782_nd53cp02.rtf",
+      "path": "raw/vanban/10567/10782_nd53cp02.rtf",
+      "sha256": "776918bbd16d052eb17f5ca243384b4752179f74442ad7b6a579e220695e4915",
+      "bytes": 40288,
+      "content_type": "text/rtf"
+    }
+  ]
+}

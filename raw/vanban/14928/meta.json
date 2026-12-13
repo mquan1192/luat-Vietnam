@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14928",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14928&classid=1",
+  "fetched_at": "2026-12-13T19:05:36.492615497Z",
+  "page_sha256": "5d2bf2d59dd616f1f56a2b3b1fc1e87f89fdfc6964c530b827cc0c596afd7b18",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "131/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 63/1998/NĐ-CP ngày 17 tháng 8 năm 1998 của Chính phủ về quản lý ngoại hối"
+  },
+  "files": [
+    {
+      "name": "15428_nd131cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15428_nd131cp.rtf",
+      "path": "raw/vanban/14928/15428_nd131cp.rtf",
+      "sha256": "d6d1eeb2d32ec2dea5ee4622da46f42debb8da3bdb3394538c2ee821c3f2808f",
+      "bytes": 13242,
+      "content_type": "text/rtf"
+    }
+  ]
+}

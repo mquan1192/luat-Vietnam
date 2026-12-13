@@ -365,9 +365,9 @@ fn prepare(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
     }));
     let fix = |s: &str| {
         let s = if tcvn {
-            crate::tcvn3::convert(s)
+            crate::tcvn3::convert_tokens(s)
         } else {
-            s.replace('\u{ad}', "")
+            crate::tcvn3::convert_mixed(s).replace('\u{ad}', "")
         };
         let s = nfc(&s.replace('\u{d0}', "Đ").replace('\u{f0}', "đ"));
         // Dòng nối lọt vào giữa đoạn hoặc ô bảng (bản PDF): bỏ riêng cụm đó.

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14843",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14843&classid=1",
+  "fetched_at": "2026-12-13T19:06:13.912342204Z",
+  "page_sha256": "4fa11f6f2d8feb6ea829b7d4243d76dc03140081862ff85fb84637d987ba0d56",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "109/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 89/1999/NĐ-CP ngày 01 tháng 9 năm 1999 của Chính phủ về bảo hiểm tiền gửi"
+  },
+  "files": [
+    {
+      "name": "15335_nd109cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15335_nd109cp.rtf",
+      "path": "raw/vanban/14843/15335_nd109cp.rtf",
+      "sha256": "feec3574a6adfc050af6da831b0f7a8bf3bf089e5447d77f1f9f29848383d8a5",
+      "bytes": 26373,
+      "content_type": "text/rtf"
+    }
+  ]
+}

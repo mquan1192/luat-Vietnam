@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13128",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13128&classid=1",
+  "fetched_at": "2026-12-13T19:13:34.085607019Z",
+  "page_sha256": "18139ef008e887f5b2206496247dfcc41b2a3449777d93dcdba2807f301013e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "117/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Thái Bình thuộc tỉnh Thái Bình"
+  },
+  "files": [
+    {
+      "name": "13506_nd117cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13506_nd117cp.rtf",
+      "path": "raw/vanban/13128/13506_nd117cp.rtf",
+      "sha256": "99249b2c8c7637c855a5ca4be3efd783980d41eaca8e20d1ac1b14b39602710b",
+      "bytes": 16129,
+      "content_type": "text/rtf"
+    }
+  ]
+}

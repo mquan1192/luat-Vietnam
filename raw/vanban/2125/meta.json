@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2125",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2125&classid=1",
+  "fetched_at": "2026-12-13T19:36:26.607343144Z",
+  "page_sha256": "0a0bda0adc2cd1b91a80021b68a3e555717c8e9851fc5d911a8f555642b34c72",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "116/CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Trọng tài kinh tế"
+  },
+  "files": [
+    {
+      "name": "2125_nd116cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2125_nd116cp.rtf",
+      "path": "raw/vanban/2125/2125_nd116cp.rtf",
+      "sha256": "84ea894dc999f8acd40aab8b8a51616470e7a5002e2c328e11663ab4c189dd14",
+      "bytes": 32708,
+      "content_type": "text/rtf"
+    }
+  ]
+}

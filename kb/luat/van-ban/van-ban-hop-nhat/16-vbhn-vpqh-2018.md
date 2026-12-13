@@ -70,7 +70,7 @@ fetched_at: 2026-12-13T06:02:14.184504492+00:00
   - Điều 30. Mua sắm, trang bị, quản lý, sử dụng phương tiện, thiết bị làm việc
   - Điều 31. Mua sắm, trang bị, quản lý, sử dụng phương tiện thông tin, liên lạc
   - Điều 32. Hành vi gây lãng phí trong mua sắm, trang bị, quản lý, sử dụng phương tiện đi lại, phương tiện, thiết bị làm việc và phương tiện thông tin, liên lạc
-- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG**
+- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CỄNG VỤ VÀ CỄNG TRÈNH PHÚC LỢI CỄNG CỘNG**
   - Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
   - Điều 34. Lập, thẩm định, phê duyệt dự án đầu tư
   - Điều 35. Khảo sát, thiết kế xây dựng công trình
@@ -690,7 +690,7 @@ _16/VBHN-VPQH · Chương II > Mục 3_
 
 6. Không xây dựng biện pháp để thực hiện mục tiêu, chỉ tiêu tiết kiệm và yêu cầu chống lãng phí trong cơ quan, tổ chức.
 
-#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG
+#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CỄNG VỤ VÀ CỄNG TRÈNH PHÚC LỢI CỄNG CỘNG
 
 ##### Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
 

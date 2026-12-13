@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2483",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2483&classid=1",
+  "fetched_at": "2026-12-13T19:38:33.122888654Z",
+  "page_sha256": "6baa4359f08e93b1d646ecdd71398df397579002248b8ba6118e7ca9eb0c882f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "344/TTg",
+    "Trích yếu": "Nghị định Quy định thể lệ sử dụng, lắp đặt, dự trữ, vận chuyển, buôn bán, sửa chữa máy vô tuyến điện thu thanh, thu hình và khuếch đại phóng thanh"
+  },
+  "files": [
+    {
+      "name": "2483_nd344cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2483_nd344cp.rtf",
+      "path": "raw/vanban/2483/2483_nd344cp.rtf",
+      "sha256": "28dc47a8a911c34f61fe096aa53d47a1d42e32ce5f598749985d6fb1f2c5236c",
+      "bytes": 8644,
+      "content_type": "text/rtf"
+    }
+  ]
+}

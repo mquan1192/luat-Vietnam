@@ -123,6 +123,34 @@ pub fn convert_if_marked(s: &str) -> String {
     }
 }
 
+/// Đoạn lẻ gõ TCVN3 trong văn bản Unicode (hay gặp ở bản .rtf cũ: tiêu đề "§iÒu 13. KiÓm ®Þnh"):
+/// chuyển khi có từ 3 ký tự chỉ TCVN3 mới có và không có chữ Việt Unicode.
+pub fn convert_mixed(s: &str) -> String {
+    if s.chars().filter(|&c| is_marker(c)).count() < 3 {
+        return s.to_string();
+    }
+    convert_tokens(s)
+}
+
+/// Chuyển đoạn trong văn bản đã xác định là TCVN3: đoạn lẫn chữ Unicode thì chuyển từng từ.
+pub fn convert_tokens(s: &str) -> String {
+    if !has_unicode_vi(s) {
+        return convert(s);
+    }
+    // Một đoạn có cả chữ TCVN3 lẫn Unicode (mỗi đoạn chạy một phông): chuyển từng từ không có chữ
+    // Việt Unicode.
+    s.split(' ')
+        .map(|w| {
+            if has_unicode_vi(w) {
+                w.to_string()
+            } else {
+                convert(w)
+            }
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
+}
+
 /// Chuyển một đoạn (bỏ qua đoạn đã là Unicode).
 pub fn convert(s: &str) -> String {
     if has_unicode_vi(s) || !s.chars().any(|c| map(c).is_some()) {
@@ -167,5 +195,14 @@ mod tests {
         assert_eq!(convert_if_marked("\u{a7}i\u{d2}u %2. "), "Điều %2. ");
         assert_eq!(convert_if_marked("Điều %1."), "Điều %1.");
         assert_eq!(convert_if_marked("%1."), "%1.");
+        assert_eq!(
+            convert_mixed("\u{a7}i\u{d2}u 13. Ki\u{d3}m \u{ae}\u{de}nh"),
+            "Điều 13. Kiểm định"
+        );
+        assert_eq!(convert_mixed("Sản phẩm® ©"), "Sản phẩm® ©");
+        assert_eq!(
+            convert_mixed("\u{a7}i\u{d2}u 13. Ki\u{d3}m \u{ae}\u{de}nh thiết bị"),
+            "Điều 13. Kiểm định thiết bị"
+        );
     }
 }

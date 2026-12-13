@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15310",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15310&classid=1",
+  "fetched_at": "2026-12-13T19:02:41.509129491Z",
+  "page_sha256": "7906cb652bb171e77990bb6e3ef1f62025db9d04a6fffa10f9a870577691c3c3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết Luật Thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện"
+  },
+  "files": [
+    {
+      "name": "15798_nd59cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15798_nd59cp.doc",
+      "path": "raw/vanban/15310/15798_nd59cp.doc",
+      "sha256": "cc585da985ac35d1fd6fbf2e4ecd5df65084b83d20c141bff8d9bc45749b849b",
+      "bytes": 340480,
+      "content_type": "application/msword"
+    }
+  ]
+}

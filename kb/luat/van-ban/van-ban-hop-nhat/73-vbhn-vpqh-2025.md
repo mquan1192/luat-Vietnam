@@ -65,7 +65,7 @@ fetched_at: 2026-12-13T05:46:47.592250215+00:00
   - Điều 24. Nguyên tắc hoạt động kiểm định, hiệu chuẩn, thử nghiệm
   - Điều 25. Điều kiện hoạt động của tổ chức kiểm định, hiệu chuẩn, thử nghiệm
   - Điều 26. Chi phí kiểm định, hiệu chuẩn, thử nghiệm
-- **Chương V. PHÉP ĐO, LƯỢNG CỦA HÀNG ĐÓNG GÓI SẴN**
+- **Chương V. PHẪP ĐO, LƯỢNG CỦA HÀNG ĐÓNG GỂI SẴN**
 - **Mục 1. PHÉP ĐO**
   - Điều 27. Các loại phép đo
   - Điều 28. Yêu cầu cơ bản đối với phép đo
@@ -559,7 +559,7 @@ d) Chi phí vận chuyển.
 
 3. Chi phí kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường phải được xây dựng, niêm yết công khai và theo quy định của pháp luật về giá.
 
-### Chương V. PHÉP ĐO, LƯỢNG CỦA HÀNG ĐÓNG GÓI SẴN
+### Chương V. PHẪP ĐO, LƯỢNG CỦA HÀNG ĐÓNG GỂI SẴN
 
 #### Mục 1. PHÉP ĐO
 

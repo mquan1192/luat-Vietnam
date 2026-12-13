@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13480",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13480&classid=1",
+  "fetched_at": "2026-12-13T19:11:22.309624656Z",
+  "page_sha256": "04eeed39ce380bbc2d8a921dafa6b05b9a9955992892d38b901c16dea049482e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "177/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Luật Hợp tác xã năm 2003"
+  },
+  "files": [
+    {
+      "name": "13865_nd177cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13865_nd177cp.rtf",
+      "path": "raw/vanban/13480/13865_nd177cp.rtf",
+      "sha256": "08199ea9515eed151ac0e3560ceb79611cdfad09a3d1da725a90fb565106468c",
+      "bytes": 124056,
+      "content_type": "text/rtf"
+    }
+  ]
+}

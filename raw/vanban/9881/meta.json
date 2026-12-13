@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9881",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9881&classid=1",
+  "fetched_at": "2026-12-13T19:29:03.674183462Z",
+  "page_sha256": "ac0de85975ae87aed1584a052a31bd3a4783c26e871b17085111be2f065401f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "82/2001/NĐ-CP",
+    "Trích yếu": "Nghị định Về nghi lễ Nhà nước và đón tiếp khách nước ngoài"
+  },
+  "files": [
+    {
+      "name": "10060_nd82cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10060_nd82cp.rtf",
+      "path": "raw/vanban/9881/10060_nd82cp.rtf",
+      "sha256": "cf660c3224a8dd75353d3ff32f5587ca9bdf357d1d657f226ab427d5ec14b9e4",
+      "bytes": 106445,
+      "content_type": "text/rtf"
+    }
+  ]
+}

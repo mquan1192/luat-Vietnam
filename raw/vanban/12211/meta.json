@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12211",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12211&classid=1",
+  "fetched_at": "2026-12-13T19:20:23.213693461Z",
+  "page_sha256": "498f2ecc5342b1ac0a9dacef30caa7e364e09d9363fdc56ed587145ae589910f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "102/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về sử dụng năng lượng tiết kiệm và hiệu quả"
+  },
+  "files": [
+    {
+      "name": "12530_nd102cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12530_nd102cp.rtf",
+      "path": "raw/vanban/12211/12530_nd102cp.rtf",
+      "sha256": "cbab930ea57595f897a003542bafdb00a3c22b55ae1b55be98374b1a77ccb58d",
+      "bytes": 150097,
+      "content_type": "text/rtf"
+    }
+  ]
+}

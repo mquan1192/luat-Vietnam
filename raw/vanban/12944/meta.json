@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12944",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12944&classid=1",
+  "fetched_at": "2026-12-13T19:13:13.308847333Z",
+  "page_sha256": "20b4b0a3beb021b10429c8e4079989f798e387e4b266bf5d5b6b510d261c37b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "126/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong hoạt động xây dựng, quản lý công trình hạ tầng đô thị và quản lý sử dụng nhà"
+  },
+  "files": [
+    {
+      "name": "13310_nd126cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13310_nd126cp.rtf",
+      "path": "raw/vanban/12944/13310_nd126cp.rtf",
+      "sha256": "8d7e580f3bc51f9b231e26a384e3028b8b778b4d7ad207ba979107c1184ea871",
+      "bytes": 120997,
+      "content_type": "text/rtf"
+    }
+  ]
+}

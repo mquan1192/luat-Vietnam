@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10434",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10434&classid=1",
+  "fetched_at": "2026-12-13T19:27:17.084710548Z",
+  "page_sha256": "6da88c4181eae97cc23e9d17cda6271b61144a23ee61e79b95266518f6f3b4d2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh địa giới hành chính để thành lập phường Núi Sam, thị xã Châu Đốc, thị trấn Phú Hoà và đổi tên xã Phú Hoà thành xã Phú Thuận, huyện Thoại Sơn, tỉnh An Giang"
+  },
+  "files": [
+    {
+      "name": "10648_nd29cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10648_nd29cp.rtf",
+      "path": "raw/vanban/10434/10648_nd29cp.rtf",
+      "sha256": "ba18b86879e58c388e99f73cbf0f01f4be11aabfde6edd438f36e75adc51188d",
+      "bytes": 8861,
+      "content_type": "text/rtf"
+    }
+  ]
+}

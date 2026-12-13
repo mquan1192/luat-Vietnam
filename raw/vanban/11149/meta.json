@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11149&classid=1",
+  "fetched_at": "2026-12-13T19:25:29.438569375Z",
+  "page_sha256": "c5fa36bab094a504678f437abcc7f8fa6ef4a9c991525adfe7a904987f75c703",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/10/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "85/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về sửa đổi, bổ sung Nghị định số 178/1999/NĐ-CP ngày 29 tháng 12 năm 1999 về bảo đảm tiền vay của các tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "11413_nd85cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11413_nd85cp.rtf",
+      "path": "raw/vanban/11149/11413_nd85cp.rtf",
+      "sha256": "4418c46388b0cf7dc1d6fd49ea1ab6943cc4a75024b62b10a9a7bf089d90f062",
+      "bytes": 32321,
+      "content_type": "text/rtf"
+    }
+  ]
+}

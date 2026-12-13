@@ -204,7 +204,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG"
+      "tieu_de": "QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
@@ -559,7 +559,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN"
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG TRONG KHAI THÁC, SỬ DỤNG TÀI NGUYẤN THIẤN NHIẤN"
     },
     {
       "kind": "dieu",
@@ -1553,13 +1553,17 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG"
+      "noi_dung": [
+        "XỬ Lí ễ NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MỄI TRƯỜNG"
+      ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG",
-      "vi_tri": "Chương X"
+      "vi_tri": "Chương X",
+      "noi_dung": [
+        "XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -1585,8 +1589,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ LÝ, PHỤC HỒI MÔI TRƯỜNG KHU VỰC BỊ Ô NHIỄM",
-      "vi_tri": "Chương X"
+      "vi_tri": "Chương X",
+      "noi_dung": [
+        "XỬ Lí, PHỤC HỒI MỄI TRƯỜNG KHU VỰC BỊ ễ NHIỄM"
+      ]
     },
     {
       "kind": "dieu",
@@ -1937,7 +1943,10 @@
     {
       "kind": "chuong",
       "so": "XIII",
-      "tieu_de": "THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG, THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG"
+      "tieu_de": "THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,",
+      "noi_dung": [
+        "THỐNG Kấ MỄI TRƯỜNG VÀ BÁO CÁO MỄI TRƯỜNG"
+      ]
     },
     {
       "kind": "muc",
@@ -1998,8 +2007,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHỈ THỊ MÔI TRƯỜNG VÀ THỐNG KÊ MÔI TRƯỜNG",
-      "vi_tri": "Chương XIII"
+      "vi_tri": "Chương XIII",
+      "noi_dung": [
+        "CHỈ THỊ MỄI TRƯỜNG VÀ THỐNG Kấ MỄI TRƯỜNG"
+      ]
     },
     {
       "kind": "dieu",

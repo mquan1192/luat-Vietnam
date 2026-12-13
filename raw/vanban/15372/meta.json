@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15372",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15372&classid=1",
+  "fetched_at": "2026-12-13T19:02:12.436524928Z",
+  "page_sha256": "3c4c2fc57c75684227b9e54fd0553b2b6b3201902182d52be5690f1d91b3a347",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "77/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Y tế"
+  },
+  "files": [
+    {
+      "name": "15860_nd77cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/08/15860_nd77cp.doc",
+      "path": "raw/vanban/15372/15860_nd77cp.doc",
+      "sha256": "56af966d5b3ef8827654113642fcbaa591da116b9a054d0b4e5d52118482abf7",
+      "bytes": 182784,
+      "content_type": "application/msword"
+    }
+  ]
+}

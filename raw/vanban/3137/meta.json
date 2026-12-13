@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3137&classid=1",
+  "fetched_at": "2026-12-13T19:33:57.338832582Z",
+  "page_sha256": "4de6e5eb8d4a8009f648c241b3bc12b5b660a2b247f477028989e50a4de062c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/CP",
+    "Trích yếu": "Nghị định ban hành Quy chế Đại lý mua bán hàng hoá"
+  },
+  "files": [
+    {
+      "name": "3137_nd25cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3137_nd25cp.rtf",
+      "path": "raw/vanban/3137/3137_nd25cp.rtf",
+      "sha256": "0c389ea95e4de54d920a3e5183ed55016e89149f4a56f359efacd3fecc25360e",
+      "bytes": 29133,
+      "content_type": "text/rtf"
+    }
+  ]
+}

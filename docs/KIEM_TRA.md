@@ -2,18 +2,18 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 5.175 văn bản: **0 lỗi**, 130 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 6.060 văn bản: **0 lỗi**, 165 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 41 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 13 |
+| Số điều nhảy cóc | Cảnh báo | 66 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 19 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 13 |
-| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 50 |
-| Chưa có toàn văn | Cảnh báo | 12 |
+| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 51 |
+| Chưa có toàn văn | Cảnh báo | 15 |
 
 ## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
 
@@ -50,18 +50,43 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [208/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/208-2026-nd-cp.md) (congbao-469770): thiếu Điều 12–13, thiếu Điều 44
 - [56/2010/QH12](../kb/luat/van-ban/luat/56-2010-qh12.md) (congbao-53): thiếu Điều 53
 - [66/2013/QĐ-TTg](../kb/luat/van-ban/quyet-dinh/66-2013-qd-ttg.md) (congbao-9531): thiếu Điều 5
+- [51/2002/NĐ-CP](../kb/luat/van-ban/nghi-dinh/51-2002-nd-cp.md) (vanban-10533): thiếu Điều 23
+- [56/2002/NĐ-CP](../kb/luat/van-ban/nghi-dinh/56-2002-nd-cp.md) (vanban-10589): thiếu Điều 17
+- [58/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/58-2003-nd-cp.md) (vanban-11892): thiếu Điều 19
+- [70/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/70-2003-nd-cp.md) (vanban-12008): thiếu Điều 3
+- [117/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/117-2003-nd-cp.md) (vanban-12268): thiếu Điều 34
+- [118/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/118-2003-nd-cp.md) (vanban-12281): thiếu Điều 3
+- [135/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/135-2003-nd-cp.md) (vanban-12362): thiếu Điều 2
+- [93/CP](../kb/luat/van-ban/nghi-dinh/93-cp-1993.md) (vanban-14083): thiếu Điều 18
+- [106/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/106-2005-nd-cp.md) (vanban-14834): thiếu Điều 12
+- [128/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/128-2005-nd-cp.md) (vanban-14925): thiếu Điều 8
 - [.](../kb/luat/van-ban/hien-phap/-2013.md) (vanban-171264): thiếu Điều 3–4
 - [45/2019/QH14](../kb/luat/van-ban/luat/45-2019-qh14.md) (vanban-198540): thiếu Điều 49
 - [54/2019/QH14](../kb/luat/van-ban/luat/54-2019-qh14.md) (vanban-198541): thiếu Điều 3–4, thiếu Điều 25, thiếu Điều 36, thiếu Điều 89, thiếu Điều 101, thiếu Điều 114
 - [53/2019/QH14](../kb/luat/van-ban/luat/53-2019-qh14.md) (vanban-198549): thiếu Điều 7–8, thiếu Điều 10–11, thiếu Điều 27, thiếu Điều 39
 - [48/2019/QH14](../kb/luat/van-ban/luat/48-2019-qh14.md) (vanban-198550): thiếu Điều 43
 - [35/2018/QH14](../kb/luat/van-ban/luat/35-2018-qh14.md) (vanban-206103): thiếu Điều 11
+- [519/TTg](../kb/luat/van-ban/nghi-dinh/519-ttg-1957.md) (vanban-2428): thiếu Điều 15
+- [151/TTg](../kb/luat/van-ban/nghi-dinh/151-ttg-1959.md) (vanban-2478): thiếu Điều 2
+- [389/TTg](../kb/luat/van-ban/nghi-dinh/389-ttg-1959.md) (vanban-2485): thiếu Điều 10
+- [46/CP](../kb/luat/van-ban/nghi-dinh/46-cp-1995.md) (vanban-2672): thiếu Điều 39
+- [42/CP](../kb/luat/van-ban/nghi-dinh/42-cp-1995.md) (vanban-2691): thiếu Điều 34
 - [77/2006/QH11](../kb/luat/van-ban/luat/77-2006-qh11.md) (vanban-30036): thiếu Điều 18
+- [28/CP](../kb/luat/van-ban/nghi-dinh/28-cp-1995.md) (vanban-3018): thiếu Điều 46
+- [03/CP](../kb/luat/van-ban/nghi-dinh/03-cp-1996.md) (vanban-3129): thiếu Điều 21
+- [09/CP](../kb/luat/van-ban/nghi-dinh/09-cp-1996.md) (vanban-3131): thiếu Điều 14
+- [20/CP](../kb/luat/van-ban/nghi-dinh/20-cp-1996.md) (vanban-3136): thiếu Điều 27
+- [27/CP](../kb/luat/van-ban/nghi-dinh/27-cp-1996.md) (vanban-3143): thiếu Điều 19
+- [56/CP](../kb/luat/van-ban/nghi-dinh/56-cp-1996.md) (vanban-3258): thiếu Điều 7
 - [07/1997/QHX](../kb/luat/van-ban/luat/07-1997-qhx.md) (vanban-3327): thiếu Điều 10, thiếu Điều 106
 - [07/1997/QH](../kb/luat/van-ban/luat/07-1997-qh.md) (vanban-3342): thiếu Điều 106
 - [08/1998/QH](../kb/luat/van-ban/luat/08-1998-qh.md) (vanban-5604): thiếu Điều 48
+- [12/CP](../kb/luat/van-ban/nghi-dinh/12-cp-1997.md) (vanban-6666): thiếu Điều 20
+- [55/CP](../kb/luat/van-ban/nghi-dinh/55-cp-1996.md) (vanban-6875): thiếu Điều 3
+- [51/CP](../kb/luat/van-ban/nghi-dinh/51-cp-1997.md) (vanban-6889): thiếu Điều 17
 - [16/1999/QH10](../kb/luat/van-ban/luat/16-1999-qh10.md) (vanban-7231): thiếu Điều 15, thiếu Điều 47
 - [40/2009/QH12](../kb/luat/van-ban/luat/40-2009-qh12.md) (vanban-92348): thiếu Điều 36
+- [64/2001/NĐ-CP](../kb/luat/van-ban/nghi-dinh/64-2001-nd-cp.md) (vanban-9738): thiếu Điều 17
 
 ## Không bắt đầu từ Điều 1
 
@@ -75,9 +100,15 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [186/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/186-2025-nd-cp.md) (congbao-45548): điều đầu tiên là Điều 18
 - [325/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/325-2025-nd-cp.md) (congbao-46867): điều đầu tiên là Điều 2
 - [1605/TTg-KGVX](../kb/luat/van-ban/khac/1605-ttg-kgvx-2013.md) (congbao-8680): điều đầu tiên là Điều 4
+- [30/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/30-2003-nd-cp.md) (vanban-11744): điều đầu tiên là Điều 2
+- [100/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/100-2004-nd-cp.md) (vanban-12674): điều đầu tiên là Điều 2
+- [88/NĐ-CP](../kb/luat/van-ban/nghi-dinh/88-nd-cp-2006.md) (vanban-15698): điều đầu tiên là Điều 2
 - [53/2019/QH14](../kb/luat/van-ban/luat/53-2019-qh14.md) (vanban-198549): điều đầu tiên là Điều 3
 - [48/2019/QH14](../kb/luat/van-ban/luat/48-2019-qh14.md) (vanban-198550): điều đầu tiên là Điều 2
 - [67/2020/QH14](../kb/luat/van-ban/luat/67-2020-qh14.md) (vanban-202608): điều đầu tiên là Điều 2
+- [10/CP](../kb/luat/van-ban/nghi-dinh/10-cp-1996.md) (vanban-3135): điều đầu tiên là Điều 7
+- [55/CP](../kb/luat/van-ban/nghi-dinh/55-cp-1996.md) (vanban-6875): điều đầu tiên là Điều 2
+- [12/2001/NĐ-CP](../kb/luat/van-ban/nghi-dinh/12-2001-nd-cp.md) (vanban-8771): điều đầu tiên là Điều 2
 
 ## Không thấy câu kết "... thông qua"
 
@@ -147,6 +178,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [06/CT-TTg](../kb/luat/van-ban/chi-thi/06-ct-ttg-2014.md) (congbao-8062): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [51/2012/NĐ-CP](../kb/luat/van-ban/nghi-dinh/51-2012-nd-cp.md) (congbao-8174): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [09/CT-TTg](../kb/luat/van-ban/chi-thi/09-ct-ttg-2014.md) (congbao-9547): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [532/TTg](../kb/luat/van-ban/nghi-dinh/532-ttg-1955.md) (vanban-1114): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 
 ## Chưa có toàn văn
 
@@ -162,3 +194,6 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [63/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/63-2026-nd-cp.md) (congbao-469037): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
 - [262/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/262-2026-nd-cp.md) (congbao-469923): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
 - [85/2011/TT-BNNPTNT](../kb/luat/van-ban/thong-tu/85-2011-tt-bnnptnt.md) (congbao-6820): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [21/2002/NĐ-CP](../kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md) (vanban-10387): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [205/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/205-2004-nd-cp.md) (vanban-13649): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [204/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/204-2004-nd-cp.md) (vanban-13651): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).

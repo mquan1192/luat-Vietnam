@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9425",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9425&classid=1",
+  "fetched_at": "2026-12-13T19:29:56.467208468Z",
+  "page_sha256": "54baa66c6f8706c4a6b5afa756f321b97b580a83053ff6469670934400c0906d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "37/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập xã, thị trấn thuộc các huyện Châu Thành và Châu Thành A, tỉnh Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "9580_nd37cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9580_nd37cp.rtf",
+      "path": "raw/vanban/9425/9580_nd37cp.rtf",
+      "sha256": "cd86394a0ba8185a334674eb0b0e5ea3f24ffc9e0145385162b5126cdc753d47",
+      "bytes": 15968,
+      "content_type": "text/rtf"
+    }
+  ]
+}

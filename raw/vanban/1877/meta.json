@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "1877",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=1877&classid=1",
+  "fetched_at": "2026-12-13T19:36:49.637420446Z",
+  "page_sha256": "823c37b778bff7ac5a9a3a11ee6d44aa5360997031b5e890558f9a0b5020975f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "102/CP",
+    "Trích yếu": "Nghị định về việc thành lập thành phố Hạ Long thuộc tỉnh Quảng Ninh"
+  },
+  "files": [
+    {
+      "name": "1877_nd102cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/1877_nd102cp.rtf",
+      "path": "raw/vanban/1877/1877_nd102cp.rtf",
+      "sha256": "f7f7e442a2ac550b5699d2580c6cc44d5d0b19d8bcd5f4ca32c70be665ac08ab",
+      "bytes": 5397,
+      "content_type": "text/rtf"
+    }
+  ]
+}

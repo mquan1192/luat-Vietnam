@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12740&classid=1",
+  "fetched_at": "2026-12-13T19:14:03.001371418Z",
+  "page_sha256": "70835bb919e2823f28f79d523cf8e5d11bfe973f40449e1a717ddc5781be6e2c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/03/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "104/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về Công báo nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "13072_nd104cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13072_nd104cp.rtf",
+      "path": "raw/vanban/12740/13072_nd104cp.rtf",
+      "sha256": "235f87a56d4ee60be2aec2d295b94a9c5ccdaddeb99360e9f9298b87e0f325e1",
+      "bytes": 51864,
+      "content_type": "text/rtf"
+    }
+  ]
+}

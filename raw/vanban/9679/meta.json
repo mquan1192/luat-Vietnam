@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9679",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9679&classid=1",
+  "fetched_at": "2026-12-13T19:29:30.113457928Z",
+  "page_sha256": "0f148adc234aad3fe5e80dd30a5c1bd298129c3e3c1db4fef22d1cf911fb7c6a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/09/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về sửa đổi Điều 3 Quy chế Trại giam (Ban hành kèm theo Nghị định số 60/CP ngày 16 tháng 9 năm 1993)"
+  },
+  "files": [
+    {
+      "name": "9841_nd60cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9841_nd60cp.rtf",
+      "path": "raw/vanban/9679/9841_nd60cp.rtf",
+      "sha256": "6d9ab17c63187c4e88c07eeb117d5431592ff9c9bb69bf81a3333479f0597e4c",
+      "bytes": 8848,
+      "content_type": "text/rtf"
+    }
+  ]
+}

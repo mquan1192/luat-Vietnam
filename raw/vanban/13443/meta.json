@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13443",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13443&classid=1",
+  "fetched_at": "2026-12-13T19:11:40.185096690Z",
+  "page_sha256": "f90fe0646642c148e578d0553a78768dc671ba74b4ea5db990e2575230a353c2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "169/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định về xử phạt vi phạm hành chính trong lĩnh vực giá"
+  },
+  "files": [
+    {
+      "name": "13826_nd169cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13826_nd169cp.rtf",
+      "path": "raw/vanban/13443/13826_nd169cp.rtf",
+      "sha256": "d7efac8d0bd3e547cadd8711eb87eb7d7aa402510b3f33fd8e2e38fb638307d0",
+      "bytes": 78517,
+      "content_type": "text/rtf"
+    }
+  ]
+}

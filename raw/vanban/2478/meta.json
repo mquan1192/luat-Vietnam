@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2478",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2478&classid=1",
+  "fetched_at": "2026-12-13T19:39:13.885026708Z",
+  "page_sha256": "36800323e4a0ae6cd521250a2202a9d62cb3a76e8717b3de1a185bbc3082837d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Hùng",
+    "Số, ký hiệu": "151/TTg",
+    "Trích yếu": "Nghị định quy định tạm thời về trưng dụng ruộng đất"
+  },
+  "files": [
+    {
+      "name": "2478_nd151cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2478_nd151cp.rtf",
+      "path": "raw/vanban/2478/2478_nd151cp.rtf",
+      "sha256": "4f4472b6277f5cc1c13a01da4ed77e15ad06876518a1bfac2082de5d86c634dd",
+      "bytes": 20122,
+      "content_type": "text/rtf"
+    }
+  ]
+}

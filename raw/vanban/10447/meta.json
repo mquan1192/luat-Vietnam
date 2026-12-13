@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10447",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10447&classid=1",
+  "fetched_at": "2026-12-13T19:27:12.690867185Z",
+  "page_sha256": "6898b9a2200babd2985e0cd67221d24cfcd909213dc928954174040cef9e1d06",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/2002/NĐ-CP",
+    "Trích yếu": "Nghị định việc áp dụng Luật Hôn nhân và Gia đình đối với các dân tộc thiểu số"
+  },
+  "files": [
+    {
+      "name": "10661_nd32cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10661_nd32cp.rtf",
+      "path": "raw/vanban/10447/10661_nd32cp.rtf",
+      "sha256": "da812c73d3e2236c709d798a725b3573f9c7afd5ece395404888fc65c3c95a10",
+      "bytes": 78733,
+      "content_type": "text/rtf"
+    }
+  ]
+}

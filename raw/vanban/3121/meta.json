@@ -1,0 +1,25 @@
+{
+  "source": "vanban",
+  "id": "3121",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3121&classid=1",
+  "fetched_at": "2026-12-13T19:32:50.176705020Z",
+  "page_sha256": "4f9bb9042a2d284b8bc0cc1e4791e47c1e19d909e423158beac93b579fa2db23",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/01/1996",
+    "Số, ký hiệu": "01/CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thương mại."
+  },
+  "files": [
+    {
+      "name": "3121_nd1cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3121_nd1cp.rtf",
+      "path": "raw/vanban/3121/3121_nd1cp.rtf",
+      "sha256": "ce29a77417d520ca60fcbec06fc303292eb12c1d4744c37e343cad6584a4285d",
+      "bytes": 53687,
+      "content_type": "text/rtf"
+    }
+  ]
+}

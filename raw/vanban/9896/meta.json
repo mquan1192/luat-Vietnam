@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9896",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9896&classid=1",
+  "fetched_at": "2026-12-13T19:28:57.006568009Z",
+  "page_sha256": "f91975d139dc806b7734103288358c8d58205eff4b99f0c4e6deb949064da208",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "85/CP",
+    "Trích yếu": "Nghị định về thành lập xã Lâm Thuỷ thuộc huyện Lệ Thuỷ, tỉnh Quảng Bình"
+  },
+  "files": [
+    {
+      "name": "10077_nd85cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10077_nd85cp.rtf",
+      "path": "raw/vanban/9896/10077_nd85cp.rtf",
+      "sha256": "abb5f09a4b0e83c97495734ea0c37afbb0e848a070d9ef79541ea7a49761389e",
+      "bytes": 9992,
+      "content_type": "text/rtf"
+    }
+  ]
+}

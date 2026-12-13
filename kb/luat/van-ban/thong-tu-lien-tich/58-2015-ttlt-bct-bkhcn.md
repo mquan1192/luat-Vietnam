@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T15:13:55.139961250+00:00
 
 ### Phần mở đầu
 
-BỘ CÔNG THƯƠNG - BỘ KHOA HỌC VÀ CÔNG NGHỆ BỘ CÔNG THƯƠNG BỘ KHOA HỌC VÀ CÔNG NGHỆ
+BỘ CỄNG THƯƠNG - BỘ KHOA HỌC VÀ CỄNG NGHỆ BỘ CỄNG THƯƠNG BỘ KHOA HỌC VÀ CỄNG NGHỆ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -532,7 +532,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Cao Quốc Hưng Trần Việt Thanh
 
-Phụ lục I DANH MỤC CÁC SẢN PHẨM THÉP KHÔNG THUỘC PHẠM VI ĐIỀU CHỈNH CỦA THÔNG TƯ LIÊN TỊCH (NHẬP KHẨU PHỤC VỤ CHẾ TẠO TRONG NƯỚC) (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) Mã hàng Mô tả hàng hóa 7208 Các sản phẩm sắt hoặc thép không hợp kim được cán phẳng, có chiều rộng từ 600 mm trở lên, được cán nóng, chưa phủ, mạ hoặc tráng 7208.10.00 - Dạng cuộn, chưa được gia công quá mức cán nóng, có hình dập nổi 7208.25.00 - - Chiều dày từ 4,75 mm trở lên 7208.26.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7208.36.00 - - Chiều dày trên 10 mm 7208.37.00 - - Chiều dày từ 4,75 mm đến 10 mm 7208.38.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7208.51.00 - - Chiều dày trên 10 mm 7208.52.00 - - Chiều dày từ 4,75 mm đến 10 mm 7208.53.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7209 Các sản phẩm sắt hoặc thép không hợp kim được cán phẳng, có chiều rộng từ 600 mm trở lên, cán nguội (ép nguội), chưa dát phủ, mạ hoặc tráng 7209.17.00 - - Có chiều dày từ 0,5 mm đến 1 mm
+Phụ lục I DANH MỤC CÁC SẢN PHẨM THẪP KHỄNG THUỘC PHẠM VI ĐIỀU CHỈNH CỦA THỄNG TƯ LIẤN TỊCH (NHẬP KHẨU PHỤC VỤ CHẾ TẠO TRONG NƯỚC) (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) Mó hàng Mụ tả hàng húa 7208 Cỏc sản phẩm sắt hoặc thộp khụng hợp kim được cỏn phẳng, cú chiều rộng từ 600 mm trở lờn, được cỏn núng, chưa phủ, mạ hoặc trỏng 7208.10.00 - Dạng cuộn, chưa được gia cụng quỏ mức cỏn núng, cú hỡnh dập nổi 7208.25.00 - - Chiều dày từ 4,75 mm trở lờn 7208.26.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7208.36.00 - - Chiều dày trờn 10 mm 7208.37.00 - - Chiều dày từ 4,75 mm đến 10 mm 7208.38.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7208.51.00 - - Chiều dày trờn 10 mm 7208.52.00 - - Chiều dày từ 4,75 mm đến 10 mm 7208.53.00 - - Chiều dày từ 3 mm đến dưới 4,75 mm 7209 Cỏc sản phẩm sắt hoặc thộp khụng hợp kim được cỏn phẳng, cú chiều rộng từ 600 mm trở lờn, cỏn nguội (ộp nguội), chưa dỏt phủ, mạ hoặc trỏng 7209.17.00 - - Cú chiều dày từ 0,5 mm đến 1 mm
 
 - - - Tấm thép đen (tôn đen) cán để tráng thiếc (Tin - mill 7209.18.10 blackplate - TMBP)
 
@@ -582,7 +582,7 @@ Phụ lục I DANH MỤC CÁC SẢN PHẨM THÉP KHÔNG THUỘC PHẠM VI ĐIỀ
 
 - - Bằng thép gió
 
-Phụ lục II DANH MỤC CÁC SẢN PHẨM THÉP PHẢI KIỂM TRA CHẤT LƯỢNG THEO TIÊU CHUẨN CƠ SỞ, TIÊU CHUẨN QUỐC GIA (TCVN), TIÊU CHUẨN KHU VỰC, TIÊU CHUẨN CỦA CÁC NƯỚC VÀ TIÊU CHUẨN QUỐC TẾ (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) Mã hàng 7206.10.10 7206.10.90 7206.90.00 7207.11.00 7207.12.10 7207.12.90 7207.19.00 7207.20.10 7207.20.21 7207.20.29 7207.20.91 7207.20.92 7207.20.99
+Phụ lục II DANH MỤC CÁC SẢN PHẨM THẪP PHẢI KIỂM TRA CHẤT LƯỢNG THEO TIẤU CHUẨN CƠ SỞ, TIẤU CHUẨN QUỐC GIA (TCVN), TIẤU CHUẨN KHU VỰC, TIẤU CHUẨN CỦA CÁC NƯỚC VÀ TIẤU CHUẨN QUỐC TẾ (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) Mó hàng 7206.10.10 7206.10.90 7206.90.00 7207.11.00 7207.12.10 7207.12.90 7207.19.00 7207.20.10 7207.20.21 7207.20.29 7207.20.91 7207.20.92 7207.20.99
 
 7208.27.10 7208.27.90 7208.39.00 7208.40.00 7208.54.00 7208.90.00
 
@@ -816,7 +816,7 @@ Mã hàng Mô tả hàng hóa 7227 Các dạng thanh và que, của thép hợp 
 
 - - Chưa được gia công quá mức cán nóng, kéo nóng hoặc ép đùn 7228.70.10 qua khuôn 7228.70.90 - - Loại khác 7229 Dây thép hợp kim khác 7229.90.90 - - Loại khác Các loại ống, ống dẫn và thanh hình có mặt cắt rỗng khác, 7306 bằng sắt hoặc thép (ví dụ, nối mở, hàn, tán đinh hoặc ghép bằng cách tương tự) 7306.50.90 - - Loại khác
 
-Phụ lục III DANH MỤC CÁC SẢN PHẨM THÉP PHẢI KIỂM TRA CHẤT LƯỢNG THEO TIÊU CHUẨN QUỐC GIA (TCVN) CỦA VIỆT NAM, TIÊU CHUẨN QUỐC GIA CỦA NƯỚC XUẤT KHẨU (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ)
+Phụ lục III DANH MỤC CÁC SẢN PHẨM THẪP PHẢI KIỂM TRA CHẤT LƯỢNG THEO TIẤU CHUẨN QUỐC GIA (TCVN) CỦA VIỆT NAM, TIẤU CHUẨN QUỐC GIA CỦA NƯỚC XUẤT KHẨU (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ)
 
 1. Danh mục các sản phẩm thép phải kiểm tra chất lượng Mã hàng Mô tả hàng hóa 7207 Sắt hoặc thép không hợp kim ở dạng bán thành phẩm
 
@@ -842,7 +842,7 @@ Thép hợp kim khác được cán phẳng, có chiều rộng từ 600 mm tr�
 
 2. Danh mục các sản phẩm thép phải kê khai nhập khẩu, xác nhận nhu cầu nhập khẩu thép Các sản phẩm thép có mã HS: 7224.10.00; 7224.90.00.
 
-Phụ lục IV MẪU BẢN KÊ KHAI THÉP NHẬP KHẨU (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) TÊN TỔ CHỨC CÁ NHÂN
+Phụ lục IV MẪU BẢN Kấ KHAI THẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) TẤN TỔ CHỨC CÁ NHÂN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -902,7 +902,7 @@ Chủng loại thép Đã đăng ký tại Bộ Công Thương Hà Nội, Ngày.
 
 (Ghi rõ chức danh, ký tên và đóng dấu)
 
-Phụ lục V MẪU ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG THÉP NHẬP KHẨU (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ........., ngày.......... tháng....... năm.....
+Phụ lục V MẪU ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG THẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ........., ngày.......... thỏng....... năm.....
 
 ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG THÉP NHẬP KHẨU
 
@@ -946,7 +946,7 @@ Ngày..... tháng...... năm 20......
 
 (Họ tên, chữ ký, đóng dấu)
 
-Phụ lục VI MẪU PHIẾU TIẾP NHẬN HỒ SƠ ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG THÉP NHẬP KHẨU (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN KIỂM TRA Số:...../.....
+Phụ lục VI MẪU PHIẾU TIẾP NHẬN HỒ SƠ ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG THẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN KIỂM TRA Số:...../.....
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -972,7 +972,7 @@ NGƯỜI KIỂM TRA
 
 “Kết luận” kiểm tra hồ sơ.
 
-Phụ lục VII MẪU THÔNG BÁO KẾT QUẢ KIỂM TRA CHẤT LƯỢNG THÉP NHẬP KHẨU (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN KIỂM TRA Số: /TB-
+Phụ lục VII MẪU THỄNG BÁO KẾT QUẢ KIỂM TRA CHẤT LƯỢNG THẪP NHẬP KHẨU (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN KIỂM TRA Số: /TB-
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1028,7 +1028,7 @@ TÊN CƠ QUAN KIỂM TRA
 
 (Ký tên và đóng dấu)
 
-Phụ lục VIII MẪU ĐỀ NGHỊ ÁP DỤNG HÌNH THỨC KIỂM TRA GIẢM ĐỐI VỚI THÉP NHẬP KHẨU THEO LÔ HÀNG HÓA (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN, ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ ÁP DỤNG HÌNH THỨC KIỂM TRA GIẢM ĐỐI VỚI THÉP NHẬP KHẨU THEO LÔ HÀNG HÓA Kính gửi: Bộ Công Thương Tên tổ chức, cá nhân:............................................................................................
+Phụ lục VIII MẪU ĐỀ NGHỊ ÁP DỤNG HÈNH THỨC KIỂM TRA GIẢM ĐỐI VỚI THẪP NHẬP KHẨU THEO Lễ HÀNG HỂA (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN, ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ ÁP DỤNG HÈNH THỨC KIỂM TRA GIẢM ĐỐI VỚI THẪP NHẬP KHẨU THEO Lễ HÀNG HỂA Kớnh gửi: Bộ Cụng Thương Tờn tổ chức, cỏ nhõn:............................................................................................
 
 Địa chỉ:..................................................................................................................
 
@@ -1090,7 +1090,7 @@ Nơi nhận:
 
 (Ký tên và đóng dấu)
 
-Phụ lục X MẪU THÔNG BÁO CHẤP THUẬN KIỂM TRA CHẤT LƯỢNG THÉP NHẬP KHẨU THEO HÌNH THỨC KIỂM TRA GIẢM (Ban hành kèm theo Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ Công Thương và Bộ Khoa học và Công nghệ) BỘ CÔNG THƯƠNG Số:
+Phụ lục X MẪU THỄNG BÁO CHẤP THUẬN KIỂM TRA CHẤT LƯỢNG THẪP NHẬP KHẨU THEO HÈNH THỨC KIỂM TRA GIẢM (Ban hành kốm theo Thụng tư liờn tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 thỏng 12 năm 2015 của Bộ Cụng Thương và Bộ Khoa học và Cụng nghệ) BỘ CỄNG THƯƠNG Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

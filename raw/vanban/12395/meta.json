@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12395",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12395&classid=1",
+  "fetched_at": "2026-12-13T19:18:33.221684928Z",
+  "page_sha256": "4d5f976850210327145b68aab4402d74991d84edfd948f9198681f03b66e568f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "158/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành Luật thuế giá trị gia tăng và Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "12716_nd158cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12716_nd158cp.rtf",
+      "path": "raw/vanban/12395/12716_nd158cp.rtf",
+      "sha256": "e4fac09b3e573a70361170a2715f76727e88462493af945cd27fd0865f543af5",
+      "bytes": 106407,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T15:29:33.552759203+00:00
 
 ### Phần mở đầu
 
-BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -178,7 +178,7 @@ Tần số Kênh trung tâm (MHz) Tần số Kênh trung tâm (MHz) Tần số K
 
 106,2 106,3 106,4 106,5 106,6 106,7 106,8 106,9 107,1 107,2 107,3 107,4 107,5 107,6 107,7 107,8 107,9
 
-Phụ lục II BẢNG PHÂN BỔ KÊNH TẦN SỐ ĐỂ PHÁT SÓNG PHÁT THANH FM CÁC CHƯƠNG TRÌNH THUỘC ĐÀI TIẾNG NÓI VIỆT NAM (Ban hành kèm theo Thông tư số 04/2013/TT-BTTTT ngày 23/01/2013 của Bộ trưởng Bộ Thông tin và Truyền thông) Tên tỉnh, STT thành phố (1)
+Phụ lục II BẢNG PHÂN BỔ KẤNH TẦN SỐ ĐỂ PHÁT SỂNG PHÁT THANH FM CÁC CHƯƠNG TRÈNH THUỘC ĐÀI TIẾNG NỂI VIỆT NAM (Ban hành kốm theo Thụng tư số 04/2013/TT-BTTTT ngày 23/01/2013 của Bộ trưởng Bộ Thụng tin và Truyền thụng) Tờn tỉnh, STT thành phố (1)
 
 (2)
 
@@ -338,7 +338,7 @@ Ghi chú
 
 - VOVGT: Phát thanh giao thông.
 
-Phụ lục III BẢNG PHÂN BỔ KÊNH TẦN SỐ ĐỂ PHÁT SÓNG PHÁT THANH FM CHƯƠNG TRÌNH THUỘC ĐÀI PHÁT THANH, ĐÀI PHÁT THANH TRUYỀN HÌNH TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG (Ban hành kèm theo Thông tư số 04/2013/TT-BTTTT ngày 23/01/2013 của Bộ trưởng Bộ Thông tin và Truyền thông) STT Tên tỉnh, thành phố (địa bàn đặt Đài phát sóng) Tần số (MHz) Công suất phát sóng tham chiếu (kW)
+Phụ lục III BẢNG PHÂN BỔ KẤNH TẦN SỐ ĐỂ PHÁT SỂNG PHÁT THANH FM CHƯƠNG TRÈNH THUỘC ĐÀI PHÁT THANH, ĐÀI PHÁT THANH TRUYỀN HÈNH TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG (Ban hành kốm theo Thụng tư số 04/2013/TT-BTTTT ngày 23/01/2013 của Bộ trưởng Bộ Thụng tin và Truyền thụng) STT Tờn tỉnh, thành phố (địa bàn đặt Đài phỏt súng) Tần số (MHz) Cụng suất phỏt súng tham chiếu (kW)
 
 (1)
 

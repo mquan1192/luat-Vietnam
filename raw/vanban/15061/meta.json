@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15061",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15061&classid=1",
+  "fetched_at": "2026-12-13T19:04:49.289811065Z",
+  "page_sha256": "7a8c57cb272c7fbad491566f7fe6f8265314ab7eac079891cb60c18eb2a8a332",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "153/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "15573_nd153cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15573_nd153cp.rtf",
+      "path": "raw/vanban/15061/15573_nd153cp.rtf",
+      "sha256": "d48f8ccf1a1e06b3828a09780e84104fb943b454f7a909ca590bb4a7d28c808a",
+      "bytes": 120063,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -231,7 +231,7 @@ KT. BỘ TRƯỞNG KT. BỘ TRƯỞNG BỘ LAO ĐỘNG BỘ GIÁO DỤC VÀ ĐÀ
 
 Nguyễn Thị Nghĩa Huỳnh Văn Tí
 
-Phụ lục I (Ban hành kèm theo Thông tư liên tịch số 12/2016/TTLT-BLĐTBXH-BGDĐT-BTC ngày 16 tháng 6 năm 2016 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Giáo dục và Đào tạo và Bộ trưởng Bộ Tài chính) DANH MỤC VĂN BẢN QUY ĐỊNH VÙNG CÓ ĐIỀU KIỆN KINH TẾ XÃ HỘI ĐẶC BIỆT KHÓ KHĂN, VÙNG DÂN TỘC THIỂU SỐ, BIÊN GIỚI, HẢI ĐẢO
+Phụ lục I (Ban hành kốm theo Thụng tư liờn tịch số 12/2016/TTLT-BLĐTBXH-BGDĐT-BTC ngày 16 thỏng 6 năm 2016 của Bộ trưởng Bộ Lao động - Thương binh và Xó hội, Bộ trưởng Bộ Giỏo dục và Đào tạo và Bộ trưởng Bộ Tài chớnh) DANH MỤC VĂN BẢN QUY ĐỊNH VÙNG Cể ĐIỀU KIỆN KINH TẾ XÃ HỘI ĐẶC BIỆT KHỂ KHĂN, VÙNG DÂN TỘC THIỂU SỐ, BIẤN GIỚI, HẢI ĐẢO
 
 1. Các xã thuộc huyện nghèo theo Nghị quyết số 30a/2008/NQ-CP ngày 27 tháng 12 năm 2008 của Chính phủ về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo và Quyết định số 1791/QĐ-TTg ngày 01/10/2013 của Thủ tướng Chính phủ về việc bổ sung huyện Nậm Nhùn tỉnh Lai Châu; huyện Nầm Pồ, tỉnh Điện Biên vào danh mục các huyện nghèo được hưởng các cơ chế, chính sách hỗ trợ theo Nghị quyết số 30a/2008/NQ-CP ngày 27/12/2008 của Chính phủ về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 62 huyện nghèo.
 

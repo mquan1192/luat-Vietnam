@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T14:59:07.818957288+00:00
   - Điều 10. Cấp nước sạch và vệ sinh nông thôn
   - Điều 11. Nâng cao năng lực xây dựng nông thôn mới
   - Điều 12. Truyền thông về xây dựng nông thôn mới
-- **Chương III. THEO DÕI, ĐÁNH GIÁ, GIÁM SÁT THỰC HIỆN CHƯƠNG TRÌNH XÂY DỰNG NÔNG THÔN MỚI**
+- **Chương III. THEO DẾI, ĐÁNH GIÁ, GIÁM SÁT THỰC HIỆN CHƯƠNG TRÈNH XÂY DỰNG NỄNG THỄN MỚI**
   - Điều 13. Theo dõi thực hiện Chương trình xây dựng nông thôn mới
 - **Chương V. Quy chế quản lý, điều hành thực hiện các chương trình mục tiêu quốc gia, ban hành kèm theo Quyết định số 41/2016/QĐ-TTg ngày 10/10/2016 của Thủ tướng Chính phủ. Báo cáo kết quả phân bổ kế hoạch vốn ngân sách Trung ương thực hiện Chương trình xây dựng nông thôn mới hàng năm theo Mẫu số 01 Phụ lục II kèm theo Thông tư này;**
   - Điều 14. Kiểm tra thực hiện Chương trình xây dựng nông thôn mới
@@ -54,16 +54,16 @@ fetched_at: 2026-12-13T14:59:07.818957288+00:00
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH**
   - Điều 16. Hiệu lực thi hành
 - **Chương 11. 3 Chương trình được bồi trình dưỡng kiến thức XDNTM III CÁC CHỈ SỐ THEO DÕI NGUỒN LỰC**
-- **Phần nhất. ĐÁNH GIÁ TÌNH HÌNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÌNH I. TÌNH HÌNH TRIỂN KHAI**
+- **Phần nhất. ĐÁNH GIÁ TÈNH HÈNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÈNH I. TÈNH HÈNH TRIỂN KHAI**
 - **Phần hai. PHƯƠNG HƯỚNG, NHIỆM VỤ 6 THÁNG CUỐI NĂM.../NĂM... I. MỤC TIÊU**
-- **Phần nhất. ĐÁNH GIÁ TÌNH HÌNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÌNH I. TÌNH HÌNH TRIỂN KHAI**
+- **Phần nhất. ĐÁNH GIÁ TÈNH HÈNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÈNH I. TÈNH HÈNH TRIỂN KHAI**
 - **Phần hai. PHƯƠNG HƯỚNG, NHIỆM VỤ 6 THÁNG CUỐI NĂM.../NĂM... I. MỤC TIÊU**
 
 ## Toàn văn
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
 
 Độc lập - Tự do - Hạnh phúc Số: 05/2017/TT-BNNPTNT Hà Nội, ngày 01 tháng 3 năm 2017
 
@@ -275,7 +275,7 @@ tài liệu nghiệp vụ, kỷ yếu, phim tài liệu, phóng sự, tờ rơi,
 
 e) Nâng cao năng lực cán bộ thực hiện xây dựng nông thôn mới các cấp về công tác truyền thông, tuyên truyền trong xây dựng nông thôn mới Phát triển hệ thống đào tạo từ xa qua Cổng thông tin điện tử của Chương trình xây dựng nông thôn mới.
 
-### Chương III. THEO DÕI, ĐÁNH GIÁ, GIÁM SÁT THỰC HIỆN CHƯƠNG TRÌNH XÂY DỰNG NÔNG THÔN MỚI
+### Chương III. THEO DẾI, ĐÁNH GIÁ, GIÁM SÁT THỰC HIỆN CHƯƠNG TRÈNH XÂY DỰNG NỄNG THỄN MỚI
 
 ##### Điều 13. Theo dõi thực hiện Chương trình xây dựng nông thôn mới
 
@@ -433,7 +433,7 @@ Tỷ lệ số xã đạt tiêu chuẩn nông thôn mới Cả nước/Tỉnh/Hu
 
 Hàng năm Dữ Mục liệu tiêu Đơn vị TT Chỉ số gốc đến tính (cuối 2016 2017 2018 2019 2020 2015) I CÁC CHỈ SỐ KẾT QUẢ CHÍNH CỦA CHƯƠNG TRÌNH Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Báo cáo Ủy ban Nhân dân cấp 6 tháng theo dõi, đánh giá huyện Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Cấp Trung ương Trách nhiệm theo dõi, báo cáo Cấp tỉnh Công cụ thu thập thông tin Cấp huyện Tần suất báo cáo
 
-Phụ lục I BỘ CHỈ SỐ THEO DÕI THỰC HIỆN CHƯƠNG TRÌNH MTQG XÂY DỰNG NÔNG THÔN MỚI GIAI ĐOẠN 2016 - 2020 (Ban hành kèm theo Thông tư số 05/2017/TT-BNNPTNT ngày 01/3/2017 của Bộ Nông nghiệp và Phát triển nông thôn) Xã dưới 5 tiêu chí Bộ Nông nghiệp và PTNT Ủy ban Nhân dân cấp tỉnh Báo cáo Ủy ban Nhân 6 tháng theo dõi, dân cấp đánh giá huyện xã Bộ Nông nghiệp và PTNT Ủy ban Nhân dân cấp tỉnh Bộ Nông nghiệp và PTNT Báo cáo 6 tháng theo dõi, đánh giá Báo cáo Ủy ban Nhân 6 tháng theo dõi, dân cấp đánh giá huyện Bộ Nông nghiệp và PTNT Báo cáo 6 tháng theo dõi, đánh giá Các xã nghèo, đặc biệt khó tiêu chí khăn Bộ Nông nghiệp và PTNT Báo cáo 6 tháng theo dõi, đánh giá
+Phụ lục I BỘ CHỈ SỐ THEO DẾI THỰC HIỆN CHƯƠNG TRÈNH MTQG XÂY DỰNG NỄNG THỄN MỚI GIAI ĐOẠN 2016 - 2020 (Ban hành kốm theo Thụng tư số 05/2017/TT-BNNPTNT ngày 01/3/2017 của Bộ Nụng nghiệp và Phỏt triển nụng thụn) Xó dưới 5 tiờu chớ Bộ Nụng nghiệp và PTNT Ủy ban Nhõn dõn cấp tỉnh Bỏo cỏo Ủy ban Nhõn 6 thỏng theo dừi, dõn cấp đánh giỏ huyện xó Bộ Nụng nghiệp và PTNT Ủy ban Nhõn dõn cấp tỉnh Bộ Nụng nghiệp và PTNT Bỏo cỏo 6 thỏng theo dừi, đánh giỏ Bỏo cỏo Ủy ban Nhõn 6 thỏng theo dừi, dõn cấp đánh giỏ huyện Bộ Nụng nghiệp và PTNT Bỏo cỏo 6 thỏng theo dừi, đánh giỏ Cỏc xó nghốo, đặc biệt khú tiờu chớ khăn Bộ Nụng nghiệp và PTNT Bỏo cỏo 6 thỏng theo dừi, đánh giỏ
 
 3.9
 
@@ -1007,7 +1007,7 @@ Hệ số Hệ số Tổng số nợ đọng
 
 2.2.3. Tỷ lệ vốn phân bổ 2.2 cho các xã Vốn sự 2.2.4. Tỷ lệ vốn bố trí cho nghiệp công tác duy tu, bảo dưỡng các công trình trên địa bàn xã 2.2.1. Tỷ lệ vốn bố trí cho cấp tỉnh, huyện để thực Phân bổ vốn 2.2 hiện các nội dung của ngân Vốn Chương trình sách sự 2.2.2. Tỷ lệ vốn bố trí để Trung nghiệp triển khai các hoạt động ương của cơ quan chỉ đạo Chương trình các cấp 2.1.3. Hệ số phân bổ xã đạt Trái từ 15 tiêu chí trở lên phiếu Chính phủ 2.1.4. Xã còn lại Chỉ số Hàng năm Dữ Mục liệu tiêu Đơn vị gốc đến tính (cuối 2016 2017 2018 2019 2020 2015) Công cụ thu thập thông tin Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp tỉnh Cấp tỉnh Ủy ban Nhân dân cấp tỉnh Ủy ban Nhân dân cấp huyện Ủy ban Nhân dân cấp huyện Ủy ban Nhân dân cấp huyện Ủy ban Nhân dân cấp huyện Cấp huyện Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Bộ Nông nghiệp và PTNT Cấp Trung ương Trách nhiệm theo dõi, báo cáo Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Báo cáo 6 tháng theo dõi, đánh giá Tần suất báo cáo
 
-Phụ lục II MẪU BÁO CÁO THEO DÕI THỰC HIỆN CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA XÂY DỰNG NÔNG THÔN MỚI (Kèm theo Thông tư số 05/2017/TT-BNNPTNT ngày 01/3/2017 của Bộ Nông nghiệp và Phát triển nông thôn) Mẫu số 01. Báo cáo kết quả phân bổ kế hoạch vốn ngân sách Trung ương thực hiện Chương trình TÊN CƠ QUAN BÁO CÁO Số:
+Phụ lục II MẪU BÁO CÁO THEO DẾI THỰC HIỆN CHƯƠNG TRÈNH MỤC TIẤU QUỐC GIA XÂY DỰNG NỄNG THỄN MỚI (Kốm theo Thụng tư số 05/2017/TT-BNNPTNT ngày 01/3/2017 của Bộ Nụng nghiệp và Phỏt triển nụng thụn) Mẫu số 01. Bỏo cỏo kết quả phõn bổ kế hoạch vốn ngõn sỏch Trung ương thực hiện Chương trỡnh TẤN CƠ QUAN BÁO CÁO Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1159,7 +1159,7 @@ BÁO CÁO
 
 Kết quả thực hiện Chương trình MTQG xây dựng nông thôn mới 6 tháng... năm/năm...
 
-### Phần nhất. ĐÁNH GIÁ TÌNH HÌNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÌNH I. TÌNH HÌNH TRIỂN KHAI
+### Phần nhất. ĐÁNH GIÁ TÈNH HÈNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÈNH I. TÈNH HÈNH TRIỂN KHAI
 
 1. Công tác tuyên truyền, vận động
 
@@ -1399,7 +1399,7 @@ TT
 
 Loại Số, ngày, tháng ban hành văn bản Trích yếu Mục tiêu Nội dung chủ yếu của cơ chế chính sách Ghi chú
 
-CÁC CƠ CHẾ, CHÍNH SÁCH DO ĐỊA PHƯƠNG BAN HÀNH ĐỂ THỰC HIỆN CHƯƠNG TRÌNH MTQG XÂY DỰNG NÔNG THÔN MỚI GIAI ĐOẠN 2016 - 2020
+CÁC CƠ CHẾ, CHÍNH SÁCH DO ĐỊA PHƯƠNG BAN HÀNH ĐỂ THỰC HIỆN CHƯƠNG TRÈNH MTQG XÂY DỰNG NỄNG THỄN MỚI GIAI ĐOẠN 2016 - 2020
 
 Phụ biểu số 04 (Kèm theo Mẫu số 03) Phụ biểu số 05 (Kèm theo Mẫu số 03) TỔNG HỢP KẾT QUẢ HUY ĐỘNG NGUỒN LỰC THỰC HIỆN CHƯƠNG TRÌNH 6 THÁNG NĂM.../NĂM… ĐVT: Triệu đồng STT Nội dung chỉ tiêu Kết quả Kế hoạch Kế hoạch huy động 6 tháng cuối năm… 6 tháng năm…/năm...
 
@@ -1429,7 +1429,7 @@ Phụ biểu số 07 (Kèm theo Mẫu số 03) Nội dung đầu tư Phát tri�
 
 TT
 
-Vốn đầu tư trực tiếp Kế hoạch 6 tháng cuối năm…/năm… Tổng số Tổng Ghi Ngân sách Lồng Tín Doanh Dân Tổng Ngân sách Lồng Tín Doanh Dân chú Tổng Trung ương Trung ương NSĐP ghép dụng nghiệp góp số NSĐP ghép dụng nghiệp góp số số TPCP ĐTPT SN TPCP ĐTPT SN Vốn đầu tư trực tiếp Kết quả huy động và thực hiện 6 tháng năm…/năm… Phụ biểu số 08 (Kèm theo Mẫu số 03) KẾT QUẢ THỰC HIỆN BỘ TIÊU CHÍ QUỐC GIA VỀ XÃ NÔNG THÔN MỚI
+Vốn đầu tư trực tiếp Kế hoạch 6 thỏng cuối năm…/năm… Tổng số Tổng Ghi Ngõn sỏch Lồng Tớn Doanh Dõn Tổng Ngõn sỏch Lồng Tớn Doanh Dõn chỳ Tổng Trung ương Trung ương NSĐP ghộp dụng nghiệp gúp số NSĐP ghộp dụng nghiệp gúp số số TPCP ĐTPT SN TPCP ĐTPT SN Vốn đầu tư trực tiếp Kết quả huy động và thực hiện 6 thỏng năm…/năm… Phụ biểu số 08 (Kốm theo Mẫu số 03) KẾT QUẢ THỰC HIỆN BỘ TIẤU CHÍ QUỐC GIA VỀ XÃ NỄNG THỄN MỚI
 
 TT
 
@@ -1451,7 +1451,7 @@ BÁO CÁO
 
 Kết quả thực hiện Chương trình MTQG xây dựng nông thôn mới 6 tháng... năm/năm...
 
-### Phần nhất. ĐÁNH GIÁ TÌNH HÌNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÌNH I. TÌNH HÌNH TRIỂN KHAI
+### Phần nhất. ĐÁNH GIÁ TÈNH HÈNH TRIỂN KHAI, KẾT QUẢ THỰC HIỆN CHƯƠNG TRÈNH I. TÈNH HÈNH TRIỂN KHAI
 
 1. Công tác tuyên truyền, vận động
 
@@ -1697,7 +1697,7 @@ Phụ biểu số 11 (Kèm theo Mẫu số 04) Phát triển sản xuất theo c
 
 TT
 
-số Lồng Tín Doanh Dân Tổng số Tổng NSĐP ghép dụng nghiệp góp Vốn đầu tư trực tiếp Ngân sách Trung ương số TPCP ĐTPT SN Tổng số Tổng Kết quả huy động và thực hiện 6 tháng năm…/năm… Lồng Tín Doanh Dân Ngân sách Trung ương NSĐP ghép dụng nghiệp góp TPCP ĐTPT SN Vốn đầu tư trực tiếp Kế hoạch 6 tháng cuối năm…/năm… Ghi chú Phụ biểu số 12 (Kèm theo Mẫu số 04) KẾT QUẢ THỰC HIỆN BỘ TIÊU CHÍ QUỐC GIA NÔNG THÔN MỚI
+số Lồng Tớn Doanh Dõn Tổng số Tổng NSĐP ghộp dụng nghiệp gúp Vốn đầu tư trực tiếp Ngõn sỏch Trung ương số TPCP ĐTPT SN Tổng số Tổng Kết quả huy động và thực hiện 6 thỏng năm…/năm… Lồng Tớn Doanh Dõn Ngõn sỏch Trung ương NSĐP ghộp dụng nghiệp gúp TPCP ĐTPT SN Vốn đầu tư trực tiếp Kế hoạch 6 thỏng cuối năm…/năm… Ghi chỳ Phụ biểu số 12 (Kốm theo Mẫu số 04) KẾT QUẢ THỰC HIỆN BỘ TIẤU CHÍ QUỐC GIA NỄNG THỄN MỚI
 
 STT
 

@@ -361,7 +361,7 @@ BỘ TRƯỞNG
 
 Phạm Vũ Luận
 
-Phụ lục I TỜ TRÌNH ĐĂNG KÝ MỞ NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC, TRÌNH ĐỘ CAO ĐẲNG (Kèm theo Thông tư số 08/2011/TT-BGDĐT ngày 17 tháng 02 năm 2011 của Bộ trưởng Bộ Giáo dục và Đào tạo) BỘ, NGÀNH (Cơ quan chủ quản nếu có) TÊN CƠ SỞ ĐÀO TẠO:
+Phụ lục I TỜ TRÈNH ĐĂNG Kí MỞ NGÀNH ĐÀO TẠO TRÈNH ĐỘ ĐẠI HỌC, TRÈNH ĐỘ CAO ĐẲNG (Kốm theo Thụng tư số 08/2011/TT-BGDĐT ngày 17 thỏng 02 năm 2011 của Bộ trưởng Bộ Giỏo dục và Đào tạo) BỘ, NGÀNH (Cơ quan chủ quản nếu cú) TẤN CƠ SỞ ĐÀO TẠO:
 
 Số:
 
@@ -429,7 +429,7 @@ THỦ TRƯỞNG CƠ SỞ ĐÀO TẠO
 
 (Ký tên, đóng dấu)
 
-Phụ lục II MẪU ĐỀ ÁN ĐĂNG KÝ MỞ NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC, TRÌNH ĐỘ CAO ĐẲNG (Kèm theo Thông tư số 08/2011/TT-BGDĐT ngày 17 tháng 02 năm 2011 của Bộ trưởng Bộ Giáo dục và Đào tạo) ĐỀ ÁN ĐĂNG KÝ MỞ NGÀNH ĐÀO TẠO
+Phụ lục II MẪU ĐỀ ÁN ĐĂNG Kí MỞ NGÀNH ĐÀO TẠO TRÈNH ĐỘ ĐẠI HỌC, TRÈNH ĐỘ CAO ĐẲNG (Kốm theo Thụng tư số 08/2011/TT-BGDĐT ngày 17 thỏng 02 năm 2011 của Bộ trưởng Bộ Giỏo dục và Đào tạo) ĐỀ ÁN ĐĂNG Kí MỞ NGÀNH ĐÀO TẠO
 
 - Tên ngành đào tạo:
 
@@ -701,7 +701,7 @@ Mức độ sử dụng:
 
 Mức độ sử dụng:
 
-III. QUÁ TRÌNH CÔNG TÁC CHUYÊN MÔN
+III. QUÁ TRÈNH CỄNG TÁC CHUYẤN MỄN
 
 Thời gian Nơi công tác Công việc đảm nhiệm
 
@@ -721,7 +721,7 @@ Tên công trình Xác nhận của cơ quan Năm công bố Tên tạp chí ...
 
 Người khai ký tên (Ghi rõ chức danh, học vị)
 
-Phụ lục VI BIÊN BẢN KIỂM TRA THỰC TẾ CÁC ĐIỀU KIỆN VỀ ĐỘI NGŨ GIẢNG VIÊN, TRANG THIẾT BỊ, THƯ VIỆN (Kèm theo Thông tư số 08/2011/TT-BGDĐT ngày 17 tháng 02 năm 2011 của Bộ trưởng Bộ Giáo dục và Đào tạo) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ BIÊN BẢN KIỂM TRA THỰC TẾ CÁC ĐIỀU KIỆN VỀ ĐỘI NGŨ GIẢNG VIÊN, TRANG THIẾT BỊ, THƯ VIỆN Hôm nay, vào lúc... ngày.... tháng..... năm..., tại trường..........., Đoàn công tác của Sở Giáo dục và Đào tạo tỉnh:......... đã kiểm tra thực tế các điều kiện về đội ngũ giảng viên, trang thiết bị, thư viện phục vụ đào tạo của ngành..... trong hồ sơ đăng ký mở ngành đào tạo trình độ đại học/trình độ cao đẳng của trường:........., cụ thể như sau:
+Phụ lục VI BIẤN BẢN KIỂM TRA THỰC TẾ CÁC ĐIỀU KIỆN VỀ ĐỘI NGŨ GIẢNG VIẤN, TRANG THIẾT BỊ, THƯ VIỆN (Kốm theo Thụng tư số 08/2011/TT-BGDĐT ngày 17 thỏng 02 năm 2011 của Bộ trưởng Bộ Giỏo dục và Đào tạo) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ BIẤN BẢN KIỂM TRA THỰC TẾ CÁC ĐIỀU KIỆN VỀ ĐỘI NGŨ GIẢNG VIẤN, TRANG THIẾT BỊ, THƯ VIỆN Hụm nay, vào lỳc... ngày.... thỏng..... năm..., tại trường..........., Đoàn cụng tỏc của Sở Giỏo dục và Đào tạo tỉnh:......... đã kiểm tra thực tế cỏc điều kiện về đội ngũ giảng viờn, trang thiết bị, thư viện phục vụ đào tạo của ngành..... trong hồ sơ đăng ký mở ngành đào tạo trỡnh độ đại học/trình độ cao đẳng của trường:........., cụ thể như sau:
 
 I. Thành phần làm việc A. Đoàn công tác của sở giáo dục và đào tạo:
 
@@ -847,7 +847,7 @@ Biên bản phải được toàn thể Hội đồng thông qua, có chữ ký 
 
 Biên bản thẩm định được lập thành 04 bản. Cơ sở đào tạo nơi thành lập hội đồng thẩm định lưu 01 bản, gửi cơ sở đào tạo đề nghị thẩm định 03 bản (lưu 01 bản và 02 bản kèm theo hồ sơ đăng ký mở ngành đào tạo).
 
-3. Mẫu biên bản thẩm định chương trình đào tạo CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ BIÊN BẢN THẨM ĐỊNH CHƯƠNG TRÌNH ĐÀO TẠO Hôm nay, vào lúc... ngày.... tháng..... năm 20......., tại........... Hội đồng thẩm định Chương trình đào tạo trình độ........ ngành.......... của trường............ đã họp, cụ thể như sau:
+3. Mẫu biờn bản thẩm định chương trỡnh đào tạo CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ BIẤN BẢN THẨM ĐỊNH CHƯƠNG TRÈNH ĐÀO TẠO Hụm nay, vào lỳc... ngày.... thỏng..... năm 20......., tại........... Hội đồng thẩm định Chương trỡnh đào tạo trỡnh độ........ ngành.......... của trường............ đã họp, cụ thể như sau:
 
 I. Thành phần Hội đồng thẩm định 1.
 
@@ -913,7 +913,7 @@ Nội dung thẩm định Thời lượng của chương trình đào tạo Nộ
 
 Thành viên Hội đồng thẩm định (Ký tên)
 
-Phụ lục VIII CÔNG VĂN ĐỀ NGHỊ ĐƯỢC PHÉP TỰ THẨM ĐỊNH CHƯƠNG TRÌNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC, TRÌNH ĐỘ CAO ĐẲNG (Kèm theo Thông tư số 08/2011/TT-BGDĐT ngày 17 tháng 02 năm 2011 của Bộ trưởng Bộ Giáo dục và Đào tạo) BỘ, NGÀNH (Cơ quan chủ quản nếu có) TÊN CƠ SỞ ĐÀO TẠO:
+Phụ lục VIII CỄNG VĂN ĐỀ NGHỊ ĐƯỢC PHẪP TỰ THẨM ĐỊNH CHƯƠNG TRÈNH ĐÀO TẠO TRÈNH ĐỘ ĐẠI HỌC, TRÈNH ĐỘ CAO ĐẲNG (Kốm theo Thụng tư số 08/2011/TT-BGDĐT ngày 17 thỏng 02 năm 2011 của Bộ trưởng Bộ Giỏo dục và Đào tạo) BỘ, NGÀNH (Cơ quan chủ quản nếu cú) TẤN CƠ SỞ ĐÀO TẠO:
 
 Số:
 

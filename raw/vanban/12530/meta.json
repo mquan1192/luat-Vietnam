@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12530",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12530&classid=1",
+  "fetched_at": "2026-12-13T19:17:53.962779550Z",
+  "page_sha256": "64473244222ec50f3bffa1e4711a7a7bc784442ac01e30da9a130f8e57fed58b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "03/2004/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính huyện Krông Nô và huyện Cư Jút, tỉnh Đắk Nông"
+  },
+  "files": [
+    {
+      "name": "12854_nd3cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12854_nd3cp.rtf",
+      "path": "raw/vanban/12530/12854_nd3cp.rtf",
+      "sha256": "86fd97653b58784b3e0808397387619be4696910af05d20413c290e2c5b92325",
+      "bytes": 11003,
+      "content_type": "text/rtf"
+    }
+  ]
+}

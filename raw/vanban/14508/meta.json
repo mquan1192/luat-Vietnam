@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14508",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14508&classid=1",
+  "fetched_at": "2026-12-13T19:07:45.851434126Z",
+  "page_sha256": "64a5f753f6e45b946e22954017bf12ecfa1edb6f5904e178470f41dafa94f92d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "57/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng"
+  },
+  "files": [
+    {
+      "name": "14937_nd57cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14937_nd57cp.rtf",
+      "path": "raw/vanban/14508/14937_nd57cp.rtf",
+      "sha256": "933589d417879e2e2ba3079abe5c46b71dff1908b0db89e25f4c0e29ffe0e0d8",
+      "bytes": 85448,
+      "content_type": "text/rtf"
+    }
+  ]
+}

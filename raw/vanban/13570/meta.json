@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13570",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13570&classid=1",
+  "fetched_at": "2026-12-13T19:10:53.727792801Z",
+  "page_sha256": "a86119ea74d3d4e59614afa39f12a8630b54ba364142ae10244422c6f1ce544c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "194/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập các phường thuộc thị xã Cao Lãnh, Sa Đéc và mở rộng thị trấn Hồng Ngự, huyện Hồng Ngự, tỉnh Đồng Tháp"
+  },
+  "files": [
+    {
+      "name": "13958_nd194cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13958_nd194cp.rtf",
+      "path": "raw/vanban/13570/13958_nd194cp.rtf",
+      "sha256": "8d618bd2903636ad78a14d8dafb347310ad6979fe1bb71ef445cfedeb22c31ca",
+      "bytes": 12563,
+      "content_type": "text/rtf"
+    }
+  ]
+}

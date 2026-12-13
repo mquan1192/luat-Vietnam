@@ -57,7 +57,7 @@ fetched_at: 2026-12-13T15:13:57.370476943+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -645,7 +645,7 @@ TCVN 3974:2007
 
 Phụ lục VI MẪU KẾT QUẢ THỬ NGHIỆM MẪU MUỐI NHẬP KHẨU (Ban hành kèm theo Thông tư số 34/2014/TT-BNNPTNT ngày 31 tháng 10 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Lô gô của Tổ chức thử nghiệm chất lượng
 
-TÊN CƠ QUAN CHỦ QUẢN CỦA TỔ CHỨC THỬ NGHIỆM TÊN TIẾNG ANH TÊN TỔ CHỨC THỬ NGHIỆM CHẤT LƯỢNG TÊN TIẾNG ANH
+TẤN CƠ QUAN CHỦ QUẢN CỦA TỔ CHỨC THỬ NGHIỆM TẤN TIẾNG ANH TẤN TỔ CHỨC THỬ NGHIỆM CHẤT LƯỢNG TẤN TIẾNG ANH
 
 Địa chỉ:
 

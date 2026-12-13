@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T13:51:49.610903177+00:00
   - Điều 8. Hướng dẫn thực hiện điều kiện kinh doanh phân bón hữu cơ và phân bón khác
   - Điều 9. Giấy tờ, tài liệu để xuất khẩu phân bón hữu cơ và phân bón khác
   - Điều 10. Giấy tờ, tài liệu để nhập khẩu phân bón hữu cơ và phân bón khác
-- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC**
+- **Chương III. QUẢN Lí CHẤT LƯỢNG PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC**
   - Điều 11. Công bố hợp quy phân bón hữu cơ và phân bón khác
   - Điều 12. Công bố tiêu chuẩn áp dụng phân bón hữu cơ và phân bón khác
   - Điều 13. Lấy mẫu phân bón, kiểm nghiệm phân bón hữu cơ và phân bón khác
@@ -69,7 +69,7 @@ fetched_at: 2026-12-13T13:51:49.610903177+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
 
 Độc lập - Tự do - Hạnh phúc Số: 41/2014/TT-BNNPTNT Hà Nội, ngày 13 tháng 11 năm 2014
 
@@ -287,7 +287,7 @@ b) Bản sao chứng thực hoặc bản sao mang theo bản chính để đối
 
 2. Trường hợp nhập khẩu để nghiên cứu, khảo nghiệm, làm hàng mẫu, nguyên liệu để sản xuất phân bón hữu cơ, phân bón khác và các trường hợp khác thực hiện theo quy định tại Nghị định số 187/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ Quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hóa quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài.
 
-### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
+### Chương III. QUẢN Lí CHẤT LƯỢNG PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
 ##### Điều 11. Công bố hợp quy phân bón hữu cơ và phân bón khác
 
@@ -529,7 +529,7 @@ KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Lê Quốc Doanh
 
-Phụ lục I MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP/CẤP LẠI/ĐIỀU CHỈNH GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC Kính gửi: Cục Trồng trọt
+Phụ lục I MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP/CẤP LẠI/ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC Kớnh gửi: Cục Trồng trọt
 
 1. Tên cơ sở sản xuất:
 
@@ -625,13 +625,13 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Kết quả huấn luyện Người lập danh sách (Ký tên) Ghi chú
 
-Phụ lục III MẪU GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
+Phụ lục III MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn)
 
-BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
 
 Độc lập - Tự do - Hạnh phúc CỤC TRỒNG TRỌT
 
-GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
+GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
 (License for organic and other fertilizer production) Mã số Giấy phép (license code):...........
 
@@ -689,9 +689,9 @@ tháng..... năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển
 
 CỤC TRƯỞNG (Director) Ký tên (Signed), đóng dấu (sealed)
 
-Phụ lục IV CÁCH GHI MÃ SỐ GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)
+Phụ lục IV CÁCH GHI MÃ SỐ GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn)
 
-CÁCH GHI MÃ SỐ GIẤY PHÉP SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
+CÁCH GHI MÃ SỐ GIẤY PHẪP SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
 Mã số Giấp phép sản xuất phân bón do cơ quan cấp phép ghi, được quy định như sau:
 
@@ -705,7 +705,7 @@ tháng 02 năm 2014).
 
 Ví dụ: 08010214 là mã số của một cơ sở sản xuất phân bón tại Thành phố Hồ Chí Minh, thứ tự thứ nhất, được cấp tháng 02 năm 2014.
 
-Phụ lục V MẪU BÁO CÁO KẾT QUẢ KIỂM TRA, THANH TRA, XỬ LÝ VI PHẠM VỀ PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) UBND TỈNH........
+Phụ lục V MẪU BÁO CÁO KẾT QUẢ KIỂM TRA, THANH TRA, XỬ Lí VI PHẠM VỀ PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) UBND TỈNH........
 
 SỞ NÔNG NGHIỆP VÀ PTNT
 
@@ -713,7 +713,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số:......./BC-SNN ..........., ngày... tháng... năm...
 
-BÁO CÁO KẾT QUẢ KIỂM TRA, THANH TRA, XỬ LÝ VI PHẠM VỀ PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
+BÁO CÁO KẾT QUẢ KIỂM TRA, THANH TRA, XỬ Lí VI PHẠM VỀ PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
 1. Số lần/thời điểm tiến hành/hình thức kiểm tra, thanh tra:
 
@@ -849,7 +849,7 @@ Nơi sản xuất/ nhập khẩu Thời gian sản xuất/nhập khẩu
 
 Người đại diện theo pháp luật của cơ sở sản xuất, nhập khẩu phân bón (Ký, ghi họ tên và đóng dấu)
 
-Phụ lục VII HƯỚNG DẪN VỀ ĐIỀU KIỆN SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) HƯỚNG DẪN VỀ ĐIỀU KIỆN SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC I. Địa điểm sản xuất Địa điểm sản xuất phải phù hợp với quy hoạch xây dựng được cấp có thẩm quyền phê duyệt hoặc phải được Ủy ban nhân dân cấp tỉnh chấp thuận bằng văn bản đối với các dự án nhóm A hoặc có ý kiến chấp thuận bằng văn bản của cơ quan có thẩm quyền phê duyệt về quy hoạch đối với các dự án nhóm B, C theo quy định tại Nghị định số 12/2009/NĐ-CP ngày 12/02/2009 về quản lý dự án đầu tư xây dựng công trình.
+Phụ lục VII HƯỚNG DẪN VỀ ĐIỀU KIỆN SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) HƯỚNG DẪN VỀ ĐIỀU KIỆN SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC I. Địa điểm sản xuất Địa điểm sản xuất phải phự hợp với quy hoạch xõy dựng được cấp cú thẩm quyền phờ duyệt hoặc phải được Ủy ban nhõn dõn cấp tỉnh chấp thuận bằng văn bản đối với cỏc dự ỏn nhúm A hoặc cú ý kiến chấp thuận bằng văn bản của cơ quan cú thẩm quyền phờ duyệt về quy hoạch đối với cỏc dự ỏn nhúm B, C theo quy định tại Nghị định số 12/2009/NĐ-CP ngày 12/02/2009 về quản lý dự ỏn đầu tư xõy dựng cụng trỡnh.
 
 II. Công suất sản xuất Công suất sản xuất phân bón phải phù hợp với dây chuyền, máy móc, thiết bị và quy trình công nghệ sản xuất.
 
@@ -903,7 +903,7 @@ IX. Phòng kiểm nghiệm
 
 2. Trường hợp có phòng kiểm nghiệm để tự kiểm nghiệm, các máy móc, thiết bị đo lường kiểm nghiệm phải có giấy kiểm định hiệu chuẩn định kỳ theo quy định.
 
-Phụ lục VIII QUY ĐỊNH CHỈ TIÊU CHẤT LƯỢNG CHÍNH VÀ YẾU TỐ HẠN CHẾ TRONG PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) QUY ĐỊNH CHỈ TIÊU CHẤT LƯỢNG CHÍNH VÀ YẾU TỐ HẠN CHẾ TRONG PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC I. ĐỐI VỚI PHÂN BÓN RỄ
+Phụ lục VIII QUY ĐỊNH CHỈ TIẤU CHẤT LƯỢNG CHÍNH VÀ YẾU TỐ HẠN CHẾ TRONG PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) QUY ĐỊNH CHỈ TIẤU CHẤT LƯỢNG CHÍNH VÀ YẾU TỐ HẠN CHẾ TRONG PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC I. ĐỐI VỚI PHÂN BỂN RỄ
 
 1. Chỉ tiêu chất lượng chính 1.1. Phân bón hữu cơ Chỉ tiêu chất lượng chính HC N Tỷ lệ C/N
 
@@ -1245,7 +1245,7 @@ V. Hồ sơ khảo nghiệm phân bón Thành phần hồ sơ khảo nghiệm ph
 
 4. Nhật ký khảo nghiệm phân bón ghi chép chi tiết quá trình khảo nghiệm; số liệu gốc của các khảo nghiệm.
 
-Phụ lục X DUNG SAI ĐƯỢC CHẤP NHẬN GIỮA KẾT QUẢ PHÂN TÍCH SO VỚI CÔNG BỐ ÁP DỤNG (Ban hành kèm theo Thông tư số 41/2014/TT-BNNPTNT ngày 13 tháng 11 năm 2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) DUNG SAI ĐƯỢC CHẤP NHẬN GIỮA KẾT QUẢ PHÂN TÍCH SO VỚI CÔNG BỐ ÁP DỤNG ĐỐI VỚI PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
+Phụ lục X DUNG SAI ĐƯỢC CHẤP NHẬN GIỮA KẾT QUẢ PHÂN TÍCH SO VỚI CỄNG BỐ ÁP DỤNG (Ban hành kốm theo Thụng tư số 41/2014/TT-BNNPTNT ngày 13 thỏng 11 năm 2014 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) DUNG SAI ĐƯỢC CHẤP NHẬN GIỮA KẾT QUẢ PHÂN TÍCH SO VỚI CỄNG BỐ ÁP DỤNG ĐỐI VỚI PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
 STT
 

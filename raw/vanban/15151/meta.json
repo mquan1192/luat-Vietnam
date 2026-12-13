@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15151",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15151&classid=1",
+  "fetched_at": "2026-12-13T19:03:50.201553428Z",
+  "page_sha256": "a3264169c72978dfa8dc3610c362943949365b55fe21011f8b7fa7ba48af27fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/02/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "18/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về xử lý tài sản chìm đắm ở biển"
+  },
+  "files": [
+    {
+      "name": "15664_nd18cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15664_nd18cp.rtf",
+      "path": "raw/vanban/15151/15664_nd18cp.rtf",
+      "sha256": "367c5df0e182590810acd7f4845dfa81abc6875dc2d4cb5ce83995a52d1968a6",
+      "bytes": 52768,
+      "content_type": "text/rtf"
+    }
+  ]
+}

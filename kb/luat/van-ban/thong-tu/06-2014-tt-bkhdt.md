@@ -39,10 +39,10 @@ fetched_at: 2026-12-13T14:57:27.144223509+00:00
   - Điều 3. Nhiệm vụ, quyền hạn của Cục Thống kê
   - Điều 4. Nhiệm vụ, quyền hạn của Cục trưởng Cục Thống kê
   - Điều 5. Nhiệm vụ, quyền hạn của bộ phận tham mưu công tác thanh tra chuyên ngành thống kê
-- **Chương III. KẾ HOẠCH THANH TRA CỦA CỤC THỐNG KÊ; CHẾ ĐỘ THÔNG TIN, BÁO CÁO CÔNG TÁC THANH TRA CHUYÊN NGÀNH THỐNG KÊ**
+- **Chương III. KẾ HOẠCH THANH TRA CỦA CỤC THỐNG KÊ;**
   - Điều 6. Xây dựng và phê duyệt kế hoạch thanh tra hàng năm của Cục
   - Điều 7. Chế độ thông tin, báo cáo công tác thanh tra chuyên ngành thống kê
-- **Chương IV. TIÊU CHUẨN, TRANG PHỤC, THẺ CÔNG CHỨC THANH TRA CHUYÊN NGÀNH THỐNG KÊ**
+- **Chương IV. TIẤU CHUẨN, TRANG PHỤC, THẺ CỄNG CHỨC THANH TRA CHUYẤN NGÀNH THỐNG Kấ**
   - Điều 8. Tiêu chuẩn của người được giao thực hiện nhiệm vụ thanh tra chuyên ngành thống kê
   - Điều 9. Trang phục của công chức thanh tra chuyên ngành thống kê
   - Điều 10. Phù hiệu, biển hiệu, thẻ công chức thanh tra chuyên ngành thống kê
@@ -156,7 +156,9 @@ _06/2014/TT-BKHĐT · Chương II_
 
 7. Thực hiện các nhiệm vụ khác do Thủ trưởng cơ quan quản lý trực tiếp giao theo quy định của pháp luật.
 
-### Chương III. KẾ HOẠCH THANH TRA CỦA CỤC THỐNG KÊ; CHẾ ĐỘ THÔNG TIN, BÁO CÁO CÔNG TÁC THANH TRA CHUYÊN NGÀNH THỐNG KÊ
+### Chương III. KẾ HOẠCH THANH TRA CỦA CỤC THỐNG KÊ;
+
+CHẾ ĐỘ THỄNG TIN, BÁO CÁO CỄNG TÁC THANH TRA CHUYẤN NGÀNH THỐNG Kấ
 
 ##### Điều 6. Xây dựng và phê duyệt kế hoạch thanh tra hàng năm của Cục
 
@@ -208,7 +210,7 @@ Báo cáo năm: Thời kỳ lấy số liệu từ ngày 10 tháng 12 năm trư�
 
 e) Thời kỳ lấy số liệu và thời hạn gửi báo cáo đột xuất thực hiện theo yêu cầu của Bộ trưởng Bộ Kế hoạch và Đầu tư, Chánh Thanh tra Bộ Kế hoạch và Đầu tư, Tổng cục trưởng Tổng cục Thống kê.
 
-### Chương IV. TIÊU CHUẨN, TRANG PHỤC, THẺ CÔNG CHỨC THANH TRA CHUYÊN NGÀNH THỐNG KÊ
+### Chương IV. TIẤU CHUẨN, TRANG PHỤC, THẺ CỄNG CHỨC THANH TRA CHUYẤN NGÀNH THỐNG Kấ
 
 ##### Điều 8. Tiêu chuẩn của người được giao thực hiện nhiệm vụ thanh tra chuyên ngành thống kê
 
@@ -320,7 +322,7 @@ BỘ TRƯỞNG
 
 Bùi Quang Vinh
 
-Phụ lục 1 ĐỀ CƯƠNG, BIỂU MẪU BÁO CÁO ĐỊNH KỲ THANH TRA CHUYÊN NGÀNH THỐNG KÊ (Ban hành kèm theo Thông tư số 06/2014/TT-BKHĐT ngày 14 tháng 10 năm 2014 của Bộ trưởng Bộ Kế hoạch và Đầu tư) TỔNG CỤC THỐNG KÊ (TÊN ĐƠN VỊ BÁO CÁO)
+Phụ lục 1 ĐỀ CƯƠNG, BIỂU MẪU BÁO CÁO ĐỊNH KỲ THANH TRA CHUYẤN NGÀNH THỐNG Kấ (Ban hành kốm theo Thụng tư số 06/2014/TT-BKHĐT ngày 14 thỏng 10 năm 2014 của Bộ trưởng Bộ Kế hoạch và Đầu tư) TỔNG CỤC THỐNG Kấ (TẤN ĐƠN VỊ BÁO CÁO)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -364,7 +366,7 @@ b) Kết quả thanh tra:
 
 tổng số người tham gia.
 
-II. KẾT QUẢ CÔNG TÁC TIẾP CÔNG DÂN, XỬ LÝ ĐƠN THƯ, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO
+II. KẾT QUẢ CỄNG TÁC TIẾP CỄNG DÂN, XỬ Lí ĐƠN THƯ, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO
 
 1. Công tác tiếp công dân
 

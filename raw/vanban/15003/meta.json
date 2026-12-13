@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15003",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15003&classid=1",
+  "fetched_at": "2026-12-13T19:05:01.309889965Z",
+  "page_sha256": "3edfdca956dd50716b55ba5e7832486ea13a0d99184d25d0ac7284a543bd2128",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "146/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về chế độ tài chính đối với các tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "15507_nd146cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15507_nd146cp.rtf",
+      "path": "raw/vanban/15003/15507_nd146cp.rtf",
+      "sha256": "ed46ed4a58c91585b571d8921adcb0d163909ba19e3b393ff7bdf2f22a54367e",
+      "bytes": 97828,
+      "content_type": "text/rtf"
+    }
+  ]
+}

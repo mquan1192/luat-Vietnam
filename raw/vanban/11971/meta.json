@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11971",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11971&classid=1",
+  "fetched_at": "2026-12-13T19:21:33.586822308Z",
+  "page_sha256": "d93b5d2f881cf99a52cc4d94a480f112806468a5868d74dabfb5f3e9be673d9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "67/2003/NĐ-CP",
+    "Trích yếu": "Nghị định về phí bảo vệ môi trường đối với nước thải"
+  },
+  "files": [
+    {
+      "name": "12282_nd67cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12282_nd67cp.rtf",
+      "path": "raw/vanban/11971/12282_nd67cp.rtf",
+      "sha256": "f4657515af89db9c06804543613eb2087d68643249e58ae30b92f843f8aedd4e",
+      "bytes": 32443,
+      "content_type": "text/rtf"
+    }
+  ]
+}

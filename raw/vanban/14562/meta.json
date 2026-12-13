@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14562",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14562&classid=1",
+  "fetched_at": "2026-12-13T19:07:18.940466006Z",
+  "page_sha256": "7448d90b9072198fb3851b6bafa2ef02bb53bd5c25112ac9aec3c0fe7787892c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "69/2005/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 48/2001/NĐ-CP ngày 13 tháng 8 năm 2001 của Chính phủ về tổ chức và hoạt động của Quỹ tín dụng nhân dân"
+  },
+  "files": [
+    {
+      "name": "15002_nd69cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15002_nd69cp.rtf",
+      "path": "raw/vanban/14562/15002_nd69cp.rtf",
+      "sha256": "4340408ade23c3eebbda442afa5b1261bd7cae468cb6246d9ac6ff7a2316ff43",
+      "bytes": 89537,
+      "content_type": "text/rtf"
+    }
+  ]
+}

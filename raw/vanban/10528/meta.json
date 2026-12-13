@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10528",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10528&classid=1",
+  "fetched_at": "2026-12-13T19:26:39.720386462Z",
+  "page_sha256": "42215b14811229a0880ca5259e011561afbffcf7a6e06aa0c53b608e62321b46",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/2002/NĐ-CP",
+    "Trích yếu": "Nghị định xử phạt vi phạm hành chính trong lĩnh vực du lịch"
+  },
+  "files": [
+    {
+      "name": "10742_nd50cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10742_nd50cp.rtf",
+      "path": "raw/vanban/10528/10742_nd50cp.rtf",
+      "sha256": "d72bbeed10bfafc0c62f778597ba2809856e5cd2b415f8859302ce48119c6ef2",
+      "bytes": 55980,
+      "content_type": "text/rtf"
+    }
+  ]
+}

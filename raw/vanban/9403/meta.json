@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9403",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9403&classid=1",
+  "fetched_at": "2026-12-13T19:30:03.130547967Z",
+  "page_sha256": "6af300e1e9836b7108afcf2d9ffdf291cfa304b44e9e5904a7d7e56410969565",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/07/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "33/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về giấy chứng minh An ninh nhân dân và Giấy chứng nhận Cảnh sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "9555_nd33cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9555_nd33cp.rtf",
+      "path": "raw/vanban/9403/9555_nd33cp.rtf",
+      "sha256": "46be4bed784363c6e78b5ec4474cf5d2f07189ee993d2998aebf0b1a0d9afd42",
+      "bytes": 44337,
+      "content_type": "text/rtf"
+    }
+  ]
+}

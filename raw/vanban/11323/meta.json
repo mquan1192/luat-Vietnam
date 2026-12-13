@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11323",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11323&classid=1",
+  "fetched_at": "2026-12-13T19:24:51.980511299Z",
+  "page_sha256": "8d20649a226efe3a101c11937b7409ca26ad95d27a6eef98e83c03fb39a71384",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "104/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về chia tách huyện Ayun Pa thành hai huyện Ia Pa và Ayun Pa, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "11588_nd104cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11588_nd104cp.rtf",
+      "path": "raw/vanban/11323/11588_nd104cp.rtf",
+      "sha256": "aa8c99d32dcf937573f1ebad03c4f5195478b8351ed3998d7a34001e200893c3",
+      "bytes": 9966,
+      "content_type": "text/rtf"
+    }
+  ]
+}

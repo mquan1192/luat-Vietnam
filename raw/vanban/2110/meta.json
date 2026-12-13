@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2110",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2110&classid=1",
+  "fetched_at": "2026-12-13T19:36:33.238970933Z",
+  "page_sha256": "7227194cd0c682e330cd2e05f3a70ae2f7f279f3cd5d8928bc7c8960816d96ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "113/CP",
+    "Trích yếu": "Nghị định về việc thành lập thị xã Cửa Lò thuộc tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "2110_nd113cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2110_nd113cp.rtf",
+      "path": "raw/vanban/2110/2110_nd113cp.rtf",
+      "sha256": "efbc5ea50aa4084036bb6fdd301c9647ec8bc2c73679c314519e398f69380381",
+      "bytes": 10018,
+      "content_type": "text/rtf"
+    }
+  ]
+}

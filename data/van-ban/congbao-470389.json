@@ -171,7 +171,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN; KIẾN TRÚC",
+      "tieu_de": "QUY HOẠCH ĐÔ THỊ VÀ NỄNG THỄN; KIẾN TRÚC",
       "vi_tri": "Chương II"
     },
     {
@@ -957,7 +957,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢN LÝ CÔNG TRÌNH HẠ TẦNG KỸ THUẬT"
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC",
+      "noi_dung": [
+        "QUẢN Lí CỄNG TRÈNH HẠ TẦNG KỸ THUẬT"
+      ]
     },
     {
       "kind": "dieu",

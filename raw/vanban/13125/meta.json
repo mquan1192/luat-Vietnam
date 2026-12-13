@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13125",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13125&classid=1",
+  "fetched_at": "2026-12-13T19:17:37.438196519Z",
+  "page_sha256": "7f4e46529c26bcf8e5a8cf4ea03c56f4b0a6789d2a993ad2d6252b1d11eb7c25",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "11/2004/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập xã, phường, thị trấn thuộc các huyện Hòn Đất, An Biên, Tân Hiệp và thị xã Rạch Giá, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "13503_nd11cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13503_nd11cp.rtf",
+      "path": "raw/vanban/13125/13503_nd11cp.rtf",
+      "sha256": "e8ed557fa8580b5267a2e8fad97379c901bdacfe7d29604def0635211a0061d7",
+      "bytes": 21960,
+      "content_type": "text/rtf"
+    }
+  ]
+}

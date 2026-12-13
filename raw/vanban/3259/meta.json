@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3259&classid=1",
+  "fetched_at": "2026-12-13T19:33:36.879609834Z",
+  "page_sha256": "fbbf54d039d8fd29d4a96eab97f0ef988c1456f213116ace0f9bc5ed0bf02e5a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/CP",
+    "Trích yếu": "Nghị định về việc điều chỉnh mức thu lệ phí giao thông"
+  },
+  "files": [
+    {
+      "name": "3259_nd54cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3259_nd54cp.rtf",
+      "path": "raw/vanban/3259/3259_nd54cp.rtf",
+      "sha256": "db6f1de033625616f553ff59441c79b7f0640b04714dd34e511973c53c10a56a",
+      "bytes": 5406,
+      "content_type": "text/rtf"
+    }
+  ]
+}

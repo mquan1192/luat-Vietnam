@@ -403,7 +403,7 @@ fetched_at: 2026-12-13T06:07:00.408809872+00:00
   - Điều 321. Quyết định tuyên bố một người mất năng lực hành vi dân sự hoặc bị hạn chế năng lực hành vi dân sự
   - Điều 322. Đơn yêu cầu hủy bỏ quyết định tuyên bố một người mất năng lực hành vi dân sự hoặc bị hạn chế năng lực hành vi dân sự
   - Điều 323. Chuẩn bị xét đơn yêu cầu và quyết định của Tòa án
-- **Chương XXII. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ**
+- **Chương XXII. THỦ TỤC GIẢI QUYẾT YẤU CẦU THỄNG BÁO TÈM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ**
   - Điều 324. Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú
   - Điều 325. Chuẩn bị xét đơn yêu cầu
   - Điều 326. Quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú
@@ -438,7 +438,7 @@ fetched_at: 2026-12-13T06:07:00.408809872+00:00
   - Điều 347. Thông báo kết quả xét đơn yêu cầu
   - Điều 348. Bảo đảm quyền chuyển tiền, tài sản thi hành bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của Trọng tài nước ngoài
   - Điều 349. Lệ phí công nhận và cho thi hành bản án, quyết định dân sự của
-- **Chương XXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
+- **Chương XXVII. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI**
   - Điều 350. Đơn yêu cầu công nhận và cho thi hành
   - Điều 351. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
   - Điều 352. Chuyển hồ sơ cho Tòa án
@@ -449,12 +449,12 @@ fetched_at: 2026-12-13T06:07:00.408809872+00:00
   - Điều 357. Gửi quyết định của Tòa án
   - Điều 358. Kháng cáo, kháng nghị
   - Điều 359. Xét kháng cáo, kháng nghị
-- **Chương XXVIII. THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM**
+- **Chương XXVIII. THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI KHỄNG Cể YẤU CẦU THI HÀNH TẠI VIỆT NAM**
   - Điều 360. Thời hạn gửi đơn yêu cầu không công nhận
   - Điều 361. Đơn yêu cầu không công nhận
   - Điều 362. Xét đơn yêu cầu không công nhận
   - Điều 363. Gửi quyết định của Tòa án và việc kháng cáo, kháng nghị
-- **Chương XXIX. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI**
+- **Chương XXIX. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI**
   - Điều 364. Đơn yêu cầu công nhận và cho thi hành tại Việt Nam quyết định của Trọng tài nước ngoài
   - Điều 365. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
   - Điều 366. Chuyển hồ sơ cho Tòa án
@@ -4705,7 +4705,7 @@ _02/VBHN-VPQH · Phần thứ năm > Chương XXI_
 
 3. Trong trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định hủy bỏ quyết định tuyên bố mất năng lực hành vi dân sự hoặc bị hạn chế năng lực hành vi dân sự.
 
-### Chương XXII. THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ
+### Chương XXII. THỦ TỤC GIẢI QUYẾT YẤU CẦU THỄNG BÁO TÈM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ
 
 ##### Điều 324. Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú
 
@@ -5015,7 +5015,7 @@ _02/VBHN-VPQH · Phần thứ sáu > Chương XXVI_
 
 Tòa án nước ngoài, quyết định của Trọng tài nước ngoài Người gửi đơn yêu cầu Tòa án Việt Nam công nhận và cho thi hành tại Việt Nam bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của Trọng tài nước ngoài phải nộp một khoản lệ phí theo quy định của pháp luật Việt Nam.
 
-### Chương XXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
+### Chương XXVII. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI
 
 ##### Điều 350. Đơn yêu cầu công nhận và cho thi hành
 
@@ -5147,7 +5147,7 @@ Phiên họp xét lại quyết định bị kháng cáo, kháng nghị được
 
 Quyết định của Tòa án nhân dân tối cao là quyết định cuối cùng và có hiệu lực thi hành.
 
-### Chương XXVIII. THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM
+### Chương XXVIII. THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI KHỄNG Cể YẤU CẦU THI HÀNH TẠI VIỆT NAM
 
 ##### Điều 360. Thời hạn gửi đơn yêu cầu không công nhận
 
@@ -5195,7 +5195,7 @@ _02/VBHN-VPQH · Phần thứ sáu > Chương XXVIII_
 
 Việc gửi quyết định của Tòa án; việc kháng cáo, kháng nghị và xét kháng cáo, kháng nghị được thực hiện theo quy định tại các điều 357, 358 và 359 của Bộ luật này.
 
-### Chương XXIX. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI
+### Chương XXIX. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI
 
 ##### Điều 364. Đơn yêu cầu công nhận và cho thi hành tại Việt Nam quyết định của Trọng tài nước ngoài
 

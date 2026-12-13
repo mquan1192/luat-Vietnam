@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3144",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3144&classid=1",
+  "fetched_at": "2026-12-13T19:32:35.654293808Z",
+  "page_sha256": "190de436462bb84c7480aaef2f5dcc9ea9db98fab7f43708d89102d42c8597b6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/05/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "29/CP",
+    "Trích yếu": "Nghị định về chế độ nghỉ hưu do sắp xếp tổ chức và nhân sự"
+  },
+  "files": [
+    {
+      "name": "3144_nd29cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3144_nd29cp.rtf",
+      "path": "raw/vanban/3144/3144_nd29cp.rtf",
+      "sha256": "aa3fc87dfa17eb9f20926d998352fa4d94def1d121ec6c2b8fdf70d8d459ce9e",
+      "bytes": 6914,
+      "content_type": "text/rtf"
+    }
+  ]
+}

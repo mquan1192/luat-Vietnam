@@ -61,6 +61,7 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ```bash
 ./target/release/luat vanban                 # luật của Quốc hội 1992 đến nay, bỏ qua số hiệu đã có
 ./target/release/luat vanban --co-quan ubtvqh --tat-ca   # thêm pháp lệnh, nghị quyết của UBTVQH
+./target/release/luat vanban --co-quan chinh-phu --loai nghi-dinh   # Nghị định cũ của Chính phủ (cả hoi-dong-chinh-phu)
 ./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
 ```
 

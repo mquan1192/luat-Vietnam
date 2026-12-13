@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14312",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14312&classid=1",
+  "fetched_at": "2026-12-13T19:09:45.433064354Z",
+  "page_sha256": "29859811c3d21276507fedb3a8ea545a5fa0cfe7ca720469f45701f74713f273",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "03/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Tuy hoà thuộc tỉnh Phú Yên; điều chỉnh địa giới hành chính để mở rộng thành phố Tuy Hoà và thành lập phường Phú Lâm thuộc thành phố Tuy Hoà"
+  },
+  "files": [
+    {
+      "name": "14723_nd3cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14723_nd3cp.rtf",
+      "path": "raw/vanban/14312/14723_nd3cp.rtf",
+      "sha256": "7c1c874af4e1959b7c9f35f894c7f22c06d5bf38cce2fefe4f68a3a9cade415e",
+      "bytes": 417756,
+      "content_type": "text/rtf"
+    }
+  ]
+}

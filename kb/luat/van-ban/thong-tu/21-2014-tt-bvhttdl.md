@@ -1399,7 +1399,7 @@ Nam, nữ:
 
 - Năm nghỉ hưu (hoặc từ trần):
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác4.
 
@@ -1591,7 +1591,7 @@ Chữ thường, màu đen Cơ quan có thẩm quyền khen thưởng tự quy �
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
-Độc lập - Tự do - Hạnh phúc BỘ TRƯỞNG BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CÔNG NHẬN DANH HIỆU TẬP THỂ LAO ĐỘNG TIÊN TIẾN Tên đơn vị Đã hoàn thành xuất sắc nhiệm vụ công tác năm.......
+Độc lập - Tự do - Hạnh phỳc BỘ TRƯỞNG BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH CỄNG NHẬN DANH HIỆU TẬP THỂ LAO ĐỘNG TIẤN TIẾN Tờn đơn vị Đã hoàn thành xuất sắc nhiệm vụ cụng tỏc năm.......
 
 Quyết định số:... ngày.../.../20...
 

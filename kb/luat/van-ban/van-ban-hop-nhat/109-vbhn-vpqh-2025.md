@@ -195,7 +195,7 @@ fetched_at: 2026-12-13T05:45:21.034050329+00:00
   - Điều 146. Quyết định đưa vụ án ra xét xử
   - Điều 147. Gửi hồ sơ cho Viện kiểm sát
 - **Chương XI. PHIÊN TÒA SƠ THẨM**
-- **Mục 1. YÊU CẦU CHUNG VỀ PHIÊN TÒA SƠ THẨM**
+- **Mục 1. YẤU CẦU CHUNG VỀ PHIẤN TỀA SƠ THẨM**
   - Điều 148. Yêu cầu chung đối với phiên tòa sơ thẩm
   - Điều 149. Thời hạn mở phiên tòa
   - Điều 150. Địa điểm tổ chức phiên tòa
@@ -2705,7 +2705,7 @@ Tòa án phải gửi hồ sơ vụ án cùng với việc gửi quyết định
 
 ### Chương XI. PHIÊN TÒA SƠ THẨM
 
-#### Mục 1. YÊU CẦU CHUNG VỀ PHIÊN TÒA SƠ THẨM
+#### Mục 1. YẤU CẦU CHUNG VỀ PHIẤN TỀA SƠ THẨM
 
 ##### Điều 148. Yêu cầu chung đối với phiên tòa sơ thẩm
 

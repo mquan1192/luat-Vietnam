@@ -1,0 +1,83 @@
+{
+  "id": "vanban-11226",
+  "so_ky_hieu": "97/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-11-22",
+  "trich_yeu": "Nghị định về việc thành lập các xã thuộc huyện Ninh Phước tỉnh Ninh Thuận.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11226&classid=1",
+    "fetched_at": "2026-12-13T19:25:05.121956773Z",
+    "page_sha256": "b9c6de097e5f8a6a74f101d3cc2218ca1224d6134d0946beaf7868dbdc8c3557",
+    "files": [
+      {
+        "name": "11490_nd97cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11490_nd97cp.rtf",
+        "path": "raw/vanban/11226/11490_nd97cp.rtf",
+        "sha256": "31a667f31568365c8f4da3351bf634839be3d06f39e38af9e9ad038816c4584a",
+        "bytes": 7226,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/97-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ _______ |  | Cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| SỐ : 97/2002/NĐ-CP |  | ___________________________________________________ | B. |",
+        "|  |  | Hà Nội, ngày 22 tháng 11 năm 2002 |",
+        "nghị định của chính phủ",
+        "Về việc thành lập xã Phước Vinh thuộc huyện Ninh Phước,",
+        "tỉnh Ninh Thuận",
+        "_____",
+        "Chính phủ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Ninh Thuận và Bộ trưởng Bộ Nội vụ,",
+        "Nghị định :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính xã Phước Sơn để thành lập xã Phước Vinh thuộc huyện Ninh Phước, tỉnh Ninh Thuận như sau :",
+        "Thành lập xã Phước Vinh trên cơ sở 4.557,06 ha diện tích tự nhiên và 9.569 nhân khẩu của xã Phước Sơn.",
+        "Địa giới hành chính xã Phước Vinh : Đông giáp xã Phước Sơn; Tây và Nam giáp xã Phước Thái; Bắc giáp huyện Ninh Sơn.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Phước Vinh, xã Phước Sơn còn lại 1.459,48 ha diện tích tự nhiên và 13.776 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Ninh Thuận, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "tm. chính phủ",
+        "thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Ninh Thuận,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Nội vụ, Công an, Quốc phòng,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN,",
+        "CÁC VỤ : ĐP2, TCCB, TH,",
+        "- Lưu : NC (5), VT. Phan Văn Khải - đã ký"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

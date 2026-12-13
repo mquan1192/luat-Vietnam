@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14387",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14387&classid=1",
+  "fetched_at": "2026-12-13T19:08:56.496524817Z",
+  "page_sha256": "2ebc73850ed69af690f985ad50be6f43d71522365a53585c615b7861c846df8d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính và đổi tên thị xã Lai Châu thành thị xã Mường Lay; đổi tên huyện Mường Lay và thị trấn Mường Lay thành huyện Mường chà và thị trấn Mường trà, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "14804_nd25cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14804_nd25cp.rtf",
+      "path": "raw/vanban/14387/14804_nd25cp.rtf",
+      "sha256": "2b3e1b5b6d8b4dcaa9ec930f03684727475142d7fc5307bd8bac58d971b8b5ef",
+      "bytes": 14117,
+      "content_type": "text/rtf"
+    }
+  ]
+}

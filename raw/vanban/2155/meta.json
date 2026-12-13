@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2155&classid=1",
+  "fetched_at": "2026-12-13T19:35:30.877584263Z",
+  "page_sha256": "7f32ace2620ed0a553809449dfccb92e8112020f7775aaa0d29f35802b8899ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "197/CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về tiền lương"
+  },
+  "files": [
+    {
+      "name": "2155_nd197cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2155_nd197cp.rtf",
+      "path": "raw/vanban/2155/2155_nd197cp.rtf",
+      "sha256": "c19d77c0f51e016df348d4260f076bf45b66fc77bf0f983a9d8edc77fa3e4816",
+      "bytes": 29379,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14523",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14523&classid=1",
+  "fetched_at": "2026-12-13T19:07:36.354142297Z",
+  "page_sha256": "664c58149205d80ce9f6972861f7f396030412bab19dc9b4f94ca790aba661f3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "61/2005/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn thuộc các huyện Quỳnh Phụ, Hưng Hà và chia xã Bình Lăng thuộc huyện Hưng Hà, tỉnh Thái Bình"
+  },
+  "files": [
+    {
+      "name": "14959_nd61cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14959_nd61cp.rtf",
+      "path": "raw/vanban/14523/14959_nd61cp.rtf",
+      "sha256": "8f41f477491ab3873702b9ef5a717e4aa13f381370ee59d92e0ca6a92536191f",
+      "bytes": 9671,
+      "content_type": "text/rtf"
+    }
+  ]
+}

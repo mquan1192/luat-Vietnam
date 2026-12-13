@@ -73,7 +73,7 @@ fetched_at: 2026-12-13T05:54:11.006426524+00:00
   - Điều 33. Sử dụng hóa chất cho thí nghiệm, nghiên cứu khoa học
   - Điều 34. Cất giữ, bảo quản hóa chất nguy hiểm trong sử dụng
   - Điều 35. Xử lý hóa chất bị thải bỏ trong sử dụng
-- **Chương VI. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT**
+- **Chương VI. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT**
   - Điều 36. Phòng ngừa sự cố hóa chất
   - Điều 37. Trang thiết bị, lực lượng ứng phó sự cố hóa chất
   - Điều 38. Danh mục hóa chất nguy hiểm phải xây dựng Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
@@ -81,7 +81,7 @@ fetched_at: 2026-12-13T05:54:11.006426524+00:00
   - Điều 40. Hồ sơ, trình tự thủ tục phê duyệt Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
   - Điều 41. Thẩm quyền phê duyệt Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
   - Điều 42. Trách nhiệm phối hợp phòng ngừa, ứng phó sự cố hóa chất
-- **Chương VII. KHAI BÁO, ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN HÓA CHẤT**
+- **Chương VII**
   - Điều 43. Khai báo hóa chất
   - Điều 44. Đăng ký hóa chất mới
   - Điều 45. Tổ chức đánh giá hóa chất mới
@@ -646,7 +646,7 @@ _19/VBHN-VPQH · Chương V_
 
 3. Hóa chất được sử dụng cho mục đích tiêu dùng trong hộ gia đình, cá nhân phải được thải bỏ theo khuyến nghị của nhà sản xuất, quy định pháp luật về bảo vệ môi trường, bảo đảm an toàn cho người và môi trường.
 
-### Chương VI. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT
+### Chương VI. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT
 
 ##### Điều 36. Phòng ngừa sự cố hóa chất
 
@@ -742,7 +742,9 @@ d) Bộ quản lý ngành, lĩnh vực và Bộ Công Thương có trách nhiệ
 
 e) Chủ tịch Ủy ban nhân dân cấp tỉnh nơi xảy ra sự cố phải thông báo ngay cho Ban chỉ đạo Phòng thủ dân sự quốc gia và các cơ quan hữu quan để phối hợp xử lý theo quy định của pháp luật.
 
-### Chương VII. KHAI BÁO, ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN HÓA CHẤT
+### Chương VII
+
+KHAI BÁO, ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN HỂA CHẤT
 
 ##### Điều 43. Khai báo hóa chất
 

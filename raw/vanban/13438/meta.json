@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13438",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13438&classid=1",
+  "fetched_at": "2026-12-13T19:11:44.616523276Z",
+  "page_sha256": "375a2d9ce70399ee5a770d86e2f6c0a0132546e94251a925a42bda7588c81944",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "166/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định trách nhiệm quản lý nhà nước về giáo dục"
+  },
+  "files": [
+    {
+      "name": "13821_nd166cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13821_nd166cp.rtf",
+      "path": "raw/vanban/13438/13821_nd166cp.rtf",
+      "sha256": "b51a0b92529ebaa623125478b2d91ceffd715ec3296a3b00d7fc00bcc29736bd",
+      "bytes": 42376,
+      "content_type": "text/rtf"
+    }
+  ]
+}

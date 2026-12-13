@@ -465,4 +465,4 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 SỔ QUẢN LÝ NỘI QUY LAO ĐỘNG NĂM 20.....
 
-CƠ QUAN CẤP TRÊN (nếu có) TÊN CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ LAO ĐỘNG Mẫu số 02
+CƠ QUAN CẤP TRẤN (nếu cú) TẤN CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ LAO ĐỘNG Mẫu số 02

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2126",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2126&classid=1",
+  "fetched_at": "2026-12-13T19:36:19.947682765Z",
+  "page_sha256": "8e6f751fe8ea3ec8c37bc362c1e7a50fd83b962cf7e79ab3e87595b6a603c70f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "119/CP",
+    "Trích yếu": "Nghị định ban hành Quy định về việc quản lý, sử dụng hồ sơ địa giới, bản đồ địa giới và mốc địa giới hành chính các cấp"
+  },
+  "files": [
+    {
+      "name": "2126_nd119cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2126_nd119cp.rtf",
+      "path": "raw/vanban/2126/2126_nd119cp.rtf",
+      "sha256": "ab761c64a39d6837697ed97c77eafb78f50c8288ca047e89920b0417671ab913",
+      "bytes": 23830,
+      "content_type": "text/rtf"
+    }
+  ]
+}

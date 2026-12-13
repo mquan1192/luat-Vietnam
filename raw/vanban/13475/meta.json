@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13475&classid=1",
+  "fetched_at": "2026-12-13T19:11:46.812370092Z",
+  "page_sha256": "bc3b82552190a618e897b3d02e2e2af6c1a48158dad8addf4aaee605e9b6140d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "165/2004/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành một số điều của Luật Giáo dục về quản lý hợp tác quốc tế trong lĩnh vực giáo dục"
+  },
+  "files": [
+    {
+      "name": "13860_nd165cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13860_nd165cp.rtf",
+      "path": "raw/vanban/13475/13860_nd165cp.rtf",
+      "sha256": "1b4fd6d0534a0cbec9caf6349f8a8ed66fa11dc2a4fc8315494c4cea7b219f57",
+      "bytes": 37051,
+      "content_type": "text/rtf"
+    }
+  ]
+}

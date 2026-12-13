@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12234",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12234&classid=1",
+  "fetched_at": "2026-12-13T19:20:11.955219213Z",
+  "page_sha256": "63e72f3e0ecff712d49f291e0dae2555f14ac915998c4618ad5379829d9022e1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "107/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính mở rộng thị xã Hà Đông, thành lập phường thuộc thị xã Hà Đông và mở rộng thị trấn Vân Đình huyện ứng Hoà, tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "12554_nd107cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12554_nd107cp.rtf",
+      "path": "raw/vanban/12234/12554_nd107cp.rtf",
+      "sha256": "7adf89da14a62047ff487f08d282d93b130c313c2d6b7f13dd70597a2942d5cc",
+      "bytes": 16160,
+      "content_type": "text/rtf"
+    }
+  ]
+}

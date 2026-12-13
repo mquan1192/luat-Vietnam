@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12680",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12680&classid=1",
+  "fetched_at": "2026-12-13T19:14:25.429280406Z",
+  "page_sha256": "94ea6fa361d9a0008ffa3b349bc86dbbc6afa1c0f51ebcacc4540769f0f90c8f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "94/2004/NĐ-CP",
+    "Trích yếu": "Nghị định phê chuẩn số lượng, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Thái Nguyên nhiệm kỳ 2004-2009"
+  },
+  "files": [
+    {
+      "name": "13009_nd94cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13009_nd94cp.rtf",
+      "path": "raw/vanban/12680/13009_nd94cp.rtf",
+      "sha256": "b4acfd4a8a8139ed3d2e171fa9435c70b4ad59ba8f3c451027e70d7aea6ed71b",
+      "bytes": 15548,
+      "content_type": "text/rtf"
+    }
+  ]
+}

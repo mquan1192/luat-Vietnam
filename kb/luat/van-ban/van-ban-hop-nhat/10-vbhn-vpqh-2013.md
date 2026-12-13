@@ -92,7 +92,7 @@ fetched_at: 2026-12-13T06:06:50.405013787+00:00
   - Điều 52
   - Điều 53
 - **Chương V. QUẢN LÝ NHÀ NƯỚC VỀ DI SẢN VĂN HÓA**
-- **Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ DI SẢN VĂN HÓA**
+- **Mục 1. NỘI DUNG QUẢN Lí NHÀ NƯỚC VÀ CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ DI SẢN VĂN HỂA**
   - Điều 54
   - Điều 55
   - Điều 56
@@ -966,7 +966,7 @@ Khi cần thiết, cơ quan nhà nước có thẩm quyền về văn hóa, th�
 
 ### Chương V. QUẢN LÝ NHÀ NƯỚC VỀ DI SẢN VĂN HÓA
 
-#### Mục 1. NỘI DUNG QUẢN LÝ NHÀ NƯỚC VÀ CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ DI SẢN VĂN HÓA
+#### Mục 1. NỘI DUNG QUẢN Lí NHÀ NƯỚC VÀ CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ DI SẢN VĂN HỂA
 
 ##### Điều 54
 

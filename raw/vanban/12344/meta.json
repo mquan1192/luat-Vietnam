@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12344",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12344&classid=1",
+  "fetched_at": "2026-12-13T19:19:29.065452506Z",
+  "page_sha256": "60fa1e503041aa0eb290d15a167bd0ae25b582d732e0be915175815c9f2ab5e3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "131/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thị trấn thuộc các huyện Mường Lát, Quan Sơn và Hoằng Hoá, tỉnh Thanh Hoá"
+  },
+  "files": [
+    {
+      "name": "12665_nd131cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12665_nd131cp.rtf",
+      "path": "raw/vanban/12344/12665_nd131cp.rtf",
+      "sha256": "b83248f577dec9d370d173dab666a324600d37ede034adba6b33b0b239257dc2",
+      "bytes": 12304,
+      "content_type": "text/rtf"
+    }
+  ]
+}

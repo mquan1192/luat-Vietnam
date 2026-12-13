@@ -39,7 +39,7 @@ fetched_at: 2026-12-13T14:49:15.917985449+00:00
   - Điều 4. Lĩnh vực, nội dung đào tạo, bồi dưỡng
   - Điều 5. Cơ sở đào tạo, bồi dưỡng
   - Điều 6. Kế hoạch đào tạo, bồi dưỡng
-- **Chương II. ĐIỀU KIỆN, TIÊU CHÍ, QUY TRÌNH TUYỂN CHỌN CÁ NHÂN ĐI ĐÀO TẠO, BỒI DƯỠNG CHUYÊN GIA, NHÓM NGHIÊN CỨU VÀ SAU TIẾN SỸ**
+- **Chương II. ĐIỀU KIỆN, TIẤU CHÍ, QUY TRÈNH TUYỂN CHỌN CÁ NHÂN ĐI ĐÀO TẠO, BỒI DƯỠNG CHUYẤN GIA, NHỂM NGHIẤN CỨU VÀ SAU TIẾN SỸ**
   - Điều 7. Điều kiện dự tuyển đào tạo, bồi dưỡng chuyên gia
   - Điều 8. Điều kiện dự tuyển đào tạo, bồi dưỡng theo nhóm
   - Điều 9. Điều kiện dự tuyển bồi dưỡng sau tiến sỹ
@@ -64,7 +64,7 @@ fetched_at: 2026-12-13T14:49:15.917985449+00:00
   - Điều 25. Quản lý cá nhân được cử đi đào tạo, bồi dưỡng
   - Điều 26. Quản lý kinh phí của Đề án 2395
   - Điều 27. Quản lý rủi ro
-- **Chương VI. TRÁCH NHIỆM CỦA BỘ KHOA HỌC VÀ CÔNG NGHỆ, CÁC BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ TỔ CHỨC CÓ LIÊN QUAN**
+- **Chương VI. TRÁCH NHIỆM CỦA BỘ KHOA HỌC VÀ CỄNG NGHỆ, CÁC BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ TỔ CHỨC Cể LIẤN QUAN**
   - Điều 28. Bộ Khoa học và Công nghệ
   - Điều 29. Các Bộ, ngành, Ủy ban nhân dân cấp tỉnh
   - Điều 30. Các tổ chức có liên quan
@@ -156,7 +156,7 @@ Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân d�
 
 3. Bộ Khoa học và Công nghệ căn cứ định hướng, chiến lược, kế hoạch phát triển khoa học và công nghệ, quy hoạch phát triển nhân lực khoa học và công nghệ trong từng thời kỳ; đề xuất của các cơ quan, tổ chức quy định tại khoản 1, khoản 2 Điều này và khả năng đáp ứng của nguồn kinh phí sự nghiệp khoa học và công nghệ, tổng hợp, xây dựng, ban hành kế hoạch đào tạo, bồi dưỡng nhân lực khoa học và công nghệ của Đề án 2395 trước ngày 20 tháng 6 hàng năm để dự toán kinh phí thực hiện cho năm tiếp theo. Kế hoạch đào tạo, bồi dưỡng nhân lực khoa học và công nghệ được đăng tải công khai trên cổng thông tin điện tử của Bộ Khoa học và Công nghệ tại địa chỉ: www.most.gov.vn.
 
-### Chương II. ĐIỀU KIỆN, TIÊU CHÍ, QUY TRÌNH TUYỂN CHỌN CÁ NHÂN ĐI ĐÀO TẠO, BỒI DƯỠNG CHUYÊN GIA, NHÓM NGHIÊN CỨU VÀ SAU TIẾN SỸ
+### Chương II. ĐIỀU KIỆN, TIẤU CHÍ, QUY TRÈNH TUYỂN CHỌN CÁ NHÂN ĐI ĐÀO TẠO, BỒI DƯỠNG CHUYẤN GIA, NHỂM NGHIẤN CỨU VÀ SAU TIẾN SỸ
 
 ##### Điều 7. Điều kiện dự tuyển đào tạo, bồi dưỡng chuyên gia
 
@@ -516,7 +516,7 @@ _13/2016/TT-BKHCN · Chương V_
 
 Trong thời gian đào tạo, bồi dưỡng ở nước ngoài theo Đề án 2395, nếu người được cử đi đào tạo, bồi dưỡng bị ốm đau, tai nạn hoặc các trường hợp bất khả kháng khác, Bộ Khoa học và Công nghệ sẽ phối hợp với các cơ quan liên quan để giải quyết.
 
-### Chương VI. TRÁCH NHIỆM CỦA BỘ KHOA HỌC VÀ CÔNG NGHỆ, CÁC BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ TỔ CHỨC CÓ LIÊN QUAN
+### Chương VI. TRÁCH NHIỆM CỦA BỘ KHOA HỌC VÀ CỄNG NGHỆ, CÁC BỘ, NGÀNH, ĐỊA PHƯƠNG VÀ TỔ CHỨC Cể LIẤN QUAN
 
 ##### Điều 28. Bộ Khoa học và Công nghệ
 
@@ -660,7 +660,7 @@ B1.3-ĐKNNC 13/2016/TT-BKHCN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ..., ngày... tháng ... năm...
 
-PHIẾU ĐĂNG KÝ TUYỂN CHỌN ĐI ĐÀO TẠO, BỒI DƯỠNG NHÓM NGHIÊN CỨU THEO ĐỀ ÁN 2395
+PHIẾU ĐĂNG Kí TUYỂN CHỌN ĐI ĐÀO TẠO, BỒI DƯỠNG NHỂM NGHIẤN CỨU THEO ĐỀ ÁN 2395
 
 1. Tên Nhóm nghiên cứu:................................................................................................
 

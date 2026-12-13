@@ -43,7 +43,7 @@ fetched_at: 2026-12-13T15:31:22.005040437+00:00
 
 ### Phần mở đầu
 
-BỘ TÀI CHÍNH - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG BỘ TÀI CHÍNH - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+BỘ TÀI CHÍNH - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG BỘ TÀI CHÍNH - BỘ TÀI NGUYẤN VÀ MỄI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

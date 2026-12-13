@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14306",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14306&classid=1",
+  "fetched_at": "2026-12-13T19:09:47.247098829Z",
+  "page_sha256": "8aefde115cc7cbf81bc0b442b220909e22dc1f6ff6c0e447fb7ea54816e9e886",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2005/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính, thành lập phường thộc các quận Ba Đình, Cầu Giấy và thành lập thị trấn Trâu Quỳ, huyện Gia Lâm, thành phố Hà Nội"
+  },
+  "files": [
+    {
+      "name": "14717_nd2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14717_nd2cp.rtf",
+      "path": "raw/vanban/14306/14717_nd2cp.rtf",
+      "sha256": "be7badf6c0677df941fb88fc1851449432021d6bfc463f7ca016eca60f8b4525",
+      "bytes": 12336,
+      "content_type": "text/rtf"
+    }
+  ]
+}

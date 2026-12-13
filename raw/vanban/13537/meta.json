@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13537&classid=1",
+  "fetched_at": "2026-12-13T19:11:11.377464327Z",
+  "page_sha256": "736652abbe154823396d5291152af24a6c933a5dca4bff99919f59666cf35425",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/10/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "182/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực đất đai"
+  },
+  "files": [
+    {
+      "name": "13923_nd182cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13923_nd182cp.rtf",
+      "path": "raw/vanban/13537/13923_nd182cp.rtf",
+      "sha256": "9b54c9743b9ab0a70ce2019af7f89b20efb56a4451f89d3c8449a64274588f1a",
+      "bytes": 103249,
+      "content_type": "text/rtf"
+    }
+  ]
+}

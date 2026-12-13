@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12163",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12163&classid=1",
+  "fetched_at": "2026-12-13T19:20:42.883015036Z",
+  "page_sha256": "4876dccceb53f1c0e0f48c002d743d53b2392626698f802d417e4ccdec0c6d64",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "93/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Kiểm toán Nhà nước"
+  },
+  "files": [
+    {
+      "name": "12479_nd93cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12479_nd93cp.rtf",
+      "path": "raw/vanban/12163/12479_nd93cp.rtf",
+      "sha256": "5184f65bf7225ef4f2a8048a4cb5aa39b760ba4499c84786c1b9566988bffa34",
+      "bytes": 27193,
+      "content_type": "text/rtf"
+    }
+  ]
+}

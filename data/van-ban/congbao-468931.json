@@ -219,7 +219,10 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP"
+      "tieu_de": "CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ",
+      "noi_dung": [
+        "THỄNG TIN Lí LỊCH TƯ PHÁP VÀ LẬP Lí LỊCH TƯ PHÁP"
+      ]
     },
     {
       "kind": "muc",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14594",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14594&classid=1",
+  "fetched_at": "2026-12-13T19:07:07.760043393Z",
+  "page_sha256": "d633b3a54be5075602353e44024fe2e7038d7561b565a8726d241eb79115ef15",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/06/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "74/2005/NĐ-CP",
+    "Trích yếu": "Nghị định về phòng, chống rửa tiền"
+  },
+  "files": [
+    {
+      "name": "15035_nd74cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15035_nd74cp.rtf",
+      "path": "raw/vanban/14594/15035_nd74cp.rtf",
+      "sha256": "ca77bd513948aca78455d32b226f941ffc4b1712c46fc94967aac41992694417",
+      "bytes": 71927,
+      "content_type": "text/rtf"
+    }
+  ]
+}

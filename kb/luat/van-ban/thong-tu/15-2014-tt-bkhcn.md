@@ -514,7 +514,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc ....., ngày... tháng... năm.....
 
-BÁO CÁO KHẢ NĂNG ỨNG DỤNG HOẶC THƯƠNG MẠI HÓA KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
+BÁO CÁO KHẢ NĂNG ỨNG DỤNG HOẶC THƯƠNG MẠI HỂA KẾT QUẢ NGHIẤN CỨU KHOA HỌC VÀ PHÁT TRIỂN CỄNG NGHỆ SỬ DỤNG NGÂN SÁCH NHÀ NƯỚC
 
 Kính gửi: ....................................................... 7 (Thông qua .....................................)8 I. TỔ CHỨC ĐỀ NGHỊ GIAO QUYỀN
 

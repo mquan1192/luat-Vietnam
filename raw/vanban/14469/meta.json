@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14469",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14469&classid=1",
+  "fetched_at": "2026-12-13T19:08:15.985481734Z",
+  "page_sha256": "c8e742420190c1de3ce4528e6837ed32b184cbed4229cd41d221d0518a8a985b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/04/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "43/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định việc đưa người nghiện ma tuý, người bán dâm không có nơi cư trú nhất định vào lưu trú tạm thời tại cơ sở chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "14897_nd43cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14897_nd43cp.rtf",
+      "path": "raw/vanban/14469/14897_nd43cp.rtf",
+      "sha256": "99930d7290129f08e60a2690aaec3615bb4b7dca1f43c6902eb0def26437052a",
+      "bytes": 75782,
+      "content_type": "text/rtf"
+    }
+  ]
+}

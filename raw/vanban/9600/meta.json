@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9600",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9600&classid=1",
+  "fetched_at": "2026-12-13T19:29:45.915012498Z",
+  "page_sha256": "886bde667776cbedbb7bf67fb8b0b92ce6e9c3aff132909a4d20033cfd3e2c30",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/08/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2001/NĐ-CP",
+    "Trích yếu": "Nghị định hướng dẫn thi hành các hình phạt cấm cư trú và quản chế"
+  },
+  "files": [
+    {
+      "name": "9761_nd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9761_nd53cp.rtf",
+      "path": "raw/vanban/9600/9761_nd53cp.rtf",
+      "sha256": "ccfa971b35224620e806c7ab9cd7dfe3f8580324b9f4eec9a20837abee74fb1b",
+      "bytes": 42260,
+      "content_type": "text/rtf"
+    }
+  ]
+}

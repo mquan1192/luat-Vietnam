@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12519",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12519&classid=1",
+  "fetched_at": "2026-12-13T19:17:28.347636032Z",
+  "page_sha256": "c09b9d984fa1af681cdfa9200f4b5414037640be6d9e26cb0fbbb842b7f5acac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/2004/NĐ-CP",
+    "Trích yếu": "Nghị định giải thể thị trấn nông trường để thành lập xã, thị trấn thuộc các huyện Ngọc Lặc, Thạch Thành, Cẩm Thuỷ, Như Xuân, Nông Cống, tỉnh Thanh Hoá"
+  },
+  "files": [
+    {
+      "name": "12843_nd15cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12843_nd15cp.rtf",
+      "path": "raw/vanban/12519/12843_nd15cp.rtf",
+      "sha256": "85485ed4f1149b03ce2386fa89d34299d762b415cd116bf393cbb6250c038911",
+      "bytes": 39561,
+      "content_type": "text/rtf"
+    }
+  ]
+}

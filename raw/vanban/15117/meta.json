@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15117",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15117&classid=1",
+  "fetched_at": "2026-12-13T19:04:06.054446746Z",
+  "page_sha256": "f323f78e2e2f13d75fb51b04e72faca4d7b34d2c33d81a4fa1e7249c94bfb9bf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "10/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra công tác dân tộc"
+  },
+  "files": [
+    {
+      "name": "15630_nd10cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15630_nd10cp.rtf",
+      "path": "raw/vanban/15117/15630_nd10cp.rtf",
+      "sha256": "e1bbdcbe203b8e766bafe1935aa0b9756cc0b50f56d8b947bb0961ce0d79738e",
+      "bytes": 168983,
+      "content_type": "text/rtf"
+    }
+  ]
+}

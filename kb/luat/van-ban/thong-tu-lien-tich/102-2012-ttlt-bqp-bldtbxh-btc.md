@@ -45,7 +45,7 @@ fetched_at: 2026-12-13T15:24:53.386723811+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHÒNG - BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI - BỘ TÀI CHÍNH BỘ QUỐC PHÒNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ LAO ĐỘNG - THƯƠNG BINH
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ QUỐC PHỀNG - BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI - BỘ TÀI CHÍNH BỘ QUỐC PHỀNG CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ LAO ĐỘNG - THƯƠNG BINH
 
 Độc lập - Tự do - Hạnh phúc VÀ XÃ HỘI - BỘ TÀI CHÍNH Hà Nội, ngày 19 tháng 10 năm 2012 Số: 102/2012/TTLT-BQPBLĐTBXH-BTC
 

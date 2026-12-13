@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15162",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15162&classid=1",
+  "fetched_at": "2026-12-13T19:03:45.754542073Z",
+  "page_sha256": "a5cfdd88fb9eeafe9ecae62b95bafbf57476d26979ad5a315dc902475e160ec9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về việc kinh doanh và sử dụng các sản phẩm dinh dưỡng cho trẻ nhỏ"
+  },
+  "files": [
+    {
+      "name": "15675_nd21cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15675_nd21cp.rtf",
+      "path": "raw/vanban/15162/15675_nd21cp.rtf",
+      "sha256": "dfeea75581f72b1d0d0dc9861c95d9a24108a64706969c1371eae1a237770f47",
+      "bytes": 79714,
+      "content_type": "text/rtf"
+    }
+  ]
+}

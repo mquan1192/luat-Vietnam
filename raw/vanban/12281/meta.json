@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12281",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12281&classid=1",
+  "fetched_at": "2026-12-13T19:19:49.918921675Z",
+  "page_sha256": "3b57b44c9d52cd816390502794e18eead3aa2109a123ebe90370bf545d963cc0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/10/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "118/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "12601_nd118cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12601_nd118cp.rtf",
+      "path": "raw/vanban/12281/12601_nd118cp.rtf",
+      "sha256": "7ab5f0ded75ef30ecb9aa442a3fc05003b97a71a678ddf91acb26a0944dbef3a",
+      "bytes": 61762,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11686",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11686&classid=1",
+  "fetched_at": "2026-12-13T19:23:04.534395224Z",
+  "page_sha256": "c852ca58d06b16b84ee156d0e5e08d5de51544155f5c0e80be3cdb45cd35dc6f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/03/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "24/2003/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định chi tiết thi hành Pháp lệnh Quảng cáo"
+  },
+  "files": [
+    {
+      "name": "11970_nd24cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/11970_nd24cp.rtf",
+      "path": "raw/vanban/11686/11970_nd24cp.rtf",
+      "sha256": "c064df1a3334e4bf46e86ad0d5321e95497b562a0d1421c169c6ce80af7fda8a",
+      "bytes": 80971,
+      "content_type": "text/rtf"
+    }
+  ]
+}

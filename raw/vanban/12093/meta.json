@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12093",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12093&classid=1",
+  "fetched_at": "2026-12-13T19:21:03.022023389Z",
+  "page_sha256": "69e6e87157080c5c078c65137e6e00a9294b7714869ac09cc8b38d723914a236",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "84/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Tuy Phong, Bắc Bình và Hàm Thuận Bắc, tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "12407_nd84cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12407_nd84cp.rtf",
+      "path": "raw/vanban/12093/12407_nd84cp.rtf",
+      "sha256": "70a549dba4a6f65963f60d4c1c5abb1b2624a3cea268b4082c5defbf5567fffc",
+      "bytes": 11997,
+      "content_type": "text/rtf"
+    }
+  ]
+}

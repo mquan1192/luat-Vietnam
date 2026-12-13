@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12207",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12207&classid=1",
+  "fetched_at": "2026-12-13T19:20:27.475657246Z",
+  "page_sha256": "6de194e473422545af36c33789340a7b4447d4964ecd540ffa85a0842dbb32ca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "100/2003/NĐ-CP",
+    "Trích yếu": "Nghị định điều chỉnh địa giới hành chính và thành lập xã thuộc các huyện Ea H'Leo, Krông Năng, Krông ân, Krông Nô và Đắk R'Lấp, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "12526_nd100cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12526_nd100cp.rtf",
+      "path": "raw/vanban/12207/12526_nd100cp.rtf",
+      "sha256": "cf47d8e902e6b74962f311a4deb620d0808a0c73077088f405d4b667de3e64f4",
+      "bytes": 13347,
+      "content_type": "text/rtf"
+    }
+  ]
+}

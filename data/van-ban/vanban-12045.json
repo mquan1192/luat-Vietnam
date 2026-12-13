@@ -1,0 +1,85 @@
+{
+  "id": "vanban-12045",
+  "so_ky_hieu": "80/2003/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2003-07-10",
+  "trich_yeu": "Nghị định điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr và thành lập xã Ya Tăng thuộc huyện Sa Thầy, tỉnh Kon Tum",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12045&classid=1",
+    "fetched_at": "2026-12-13T19:21:11.560350532Z",
+    "page_sha256": "e07c83573434c566a6576c0725864b3f5b75b76c74fa5666d508277e94d4d0d0",
+    "files": [
+      {
+        "name": "12358_nd80cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12358_nd80cp.rtf",
+        "path": "raw/vanban/12045/12358_nd80cp.rtf",
+        "sha256": "0e9ae88d6122febb380af4fef08c277158b748bc80479f5ea320c4ace2241ada",
+        "bytes": 24073,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/80-2003-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| chính phủ --------- |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
+        "| Số : 80/2003/ |  | ---------------------------------------------------------------------------- | P |",
+        "|  |  | Hà Nội, ngày 10 tháng 7 năm 2003 |",
+        "Về việc điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr",
+        "và thành lập xã Ya Tăng thuộc huyện Sa Thầy, tỉnh Kon Tum",
+        "--------",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch ủy ban nhân dân tỉnh Kon Tum,"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr và thành lập xã Ya Tăng thuộc huyện Sa Thầy, tỉnh Kon Tum như sau :",
+        "- Điều chỉnh 1.146 ha diện tích tự nhiên và 659 nhân khẩu của xã Ya Xiêr về xã Ya Ly quản lý.",
+        "- Thành lập xã Ya Tăng trên cơ sở 18.213 ha diện tích tự nhiên và 3.162 nhân khẩu của xã Ya Ly.",
+        "Địa giới hành chính xã Ya Tăng : Đông giáp xã Ya Ly; Tây giáp xã Mô Rai; Nam giáp tỉnh Gia Lai; Bắc giáp xã Ya Xiêr.",
+        "Sau khi điều chỉnh địa giới hành chính các xã Ya Ly, Ya Xiêr và thành lập xã Ya Tăng :",
+        "- Xã Ya Ly còn lại 3.823 ha diện tích tự nhiên và 2.074 nhân khẩu.",
+        "- Xã Ya Xiêr còn lại 4.704 ha diện tích tự nhiên và 2.910 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Kon Tum, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "TM. Chính phủ",
+        "Thủ tướng",
+        "Nơi nhận :",
+        "- HĐND, UBND tỉnh Kon Tum,",
+        "- Hội đồng Dân tộc của Quốc hội,",
+        "- ủy ban Pháp luật của Quốc hội,",
+        "- Ban Tổ chức Trung ương,",
+        "- Các Bộ : Công an, Quốc phòng, Nội vụ,",
+        "Tài nguyên và Môi trường,",
+        "- Tổng cục Thống kê,",
+        "- Cục Lưu trữ Nhà nước,",
+        "- Công báo,",
+        "- VPCP : BTCN, CÁC PCN, CÁC VỤ : ĐP, TCCB, TH,",
+        "- Lưu : NC (5), Văn thư.",
+        "Phan Văn Khải đã ký"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+}

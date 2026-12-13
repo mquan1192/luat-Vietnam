@@ -269,12 +269,12 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG"
+      "tieu_de": "NHIẬ́M VỤ, QUYẤ̀N HẠN CỦA CHÍNH QUYẤ̀N ĐỊA PHƯƠNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP TỈNH",
+      "tieu_de": "NHIẬ́M VỤ, QUYẤ̀N HẠN CỦA CHÍNH QUYẤ̀N ĐỊA PHƯƠNG CẤP TỈNH",
       "vi_tri": "Chương IV"
     },
     {
@@ -366,7 +366,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP HUYỆN",
+      "tieu_de": "NHIẬ́M VỤ, QUYẤ̀N HẠN CỦA CHÍNH QUYẤ̀N ĐỊA PHƯƠNG CẤP HUYỆN",
       "vi_tri": "Chương IV"
     },
     {
@@ -455,7 +455,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG CẤP XÃ",
+      "tieu_de": "NHIẬ́M VỤ, QUYẤ̀N HẠN CỦA CHÍNH QUYẤ̀N ĐỊA PHƯƠNG CẤP XÃ",
       "vi_tri": "Chương IV"
     },
     {
@@ -539,7 +539,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CHÍNH QUYỀN ĐỊA PHƯƠNG Ở HẢI ĐẢO VÀ ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT",
+      "tieu_de": "NHIẬ́M VỤ, QUYẤ̀N HẠN CỦA CHÍNH QUYẤ̀N ĐỊA PHƯƠNG Ở HẢI ĐẢO VÀ ĐƠN VỊ HÀNH CHÍNH - KINH TẾ ĐẶC BIỆT",
       "vi_tri": "Chương IV"
     },
     {
@@ -571,8 +571,10 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TỔ CHỨC VÀ HOẠT ĐỘNG CỦA HỘI ĐỒNG NHÂN DÂN",
-      "vi_tri": "Chương V"
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Tễ̉ CHỨC VÀ HOẠT ĐỘNG CỦA HỆ̃I ĐỒNG NHÂN DÂN"
+      ]
     },
     {
       "kind": "dieu",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12617",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12617&classid=1",
+  "fetched_at": "2026-12-13T19:16:31.565384560Z",
+  "page_sha256": "1096e8d6064569b4fd7965aeeaf20b9ea821327360d51bc2dc8702edf4910467",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thống kê"
+  },
+  "files": [
+    {
+      "name": "12946_nd40cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12946_nd40cp.rtf",
+      "path": "raw/vanban/12617/12946_nd40cp.rtf",
+      "sha256": "b1d180313415cb820a6432ae4605794cef32430e402941aa97efd0eb031a336a",
+      "bytes": 128412,
+      "content_type": "text/rtf"
+    }
+  ]
+}

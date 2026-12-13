@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14345",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14345&classid=1",
+  "fetched_at": "2026-12-13T19:09:36.416044165Z",
+  "page_sha256": "6a9c0b7655d29df8e567e7a23a5bd815deb4b52b35d3c42f61d9c31dcb1915d7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/01/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2005/NĐ-CP",
+    "Trích yếu": "Nghị định Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thuỷ nội địa"
+  },
+  "files": [
+    {
+      "name": "14758_nd9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/14758_nd9cp.rtf",
+      "path": "raw/vanban/14345/14758_nd9cp.rtf",
+      "sha256": "e9f23dc30f41e12d78058158ddc4edee999ec7c860bef097e1f04b521bd74146",
+      "bytes": 175099,
+      "content_type": "text/rtf"
+    }
+  ]
+}

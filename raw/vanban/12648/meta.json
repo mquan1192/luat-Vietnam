@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12648",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12648&classid=1",
+  "fetched_at": "2026-12-13T19:16:01.190910311Z",
+  "page_sha256": "22c8cac5a847a5770ddefed12d3939d4c05bd63cf86994ca2b78f4a432031469",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về kiện toàn tổ chức bộ máy làm công tác dân tộc thuộc Uỷ ban nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "12977_nd53cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12977_nd53cp.rtf",
+      "path": "raw/vanban/12648/12977_nd53cp.rtf",
+      "sha256": "29b89f3e7aca0999ec0ed8c2b9740096653c8980a67cdf65fa4d281ec6632f0f",
+      "bytes": 16529,
+      "content_type": "text/rtf"
+    }
+  ]
+}

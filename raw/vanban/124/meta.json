@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "124",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=124&classid=1",
+  "fetched_at": "2026-12-13T19:35:58.384843492Z",
+  "page_sha256": "dccc71b7ec967c31b37198269896736879c74e6a4fc7546b1ee2161f5b8460d4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "184/CP",
+    "Trích yếu": "Nghị định quy định về thủ tục kết hôn, nhận con ngoài giá thú, nuôi con nuôi, nhận đỡ đầu giữa công dân Việt Nam và người nước ngoài"
+  },
+  "files": [
+    {
+      "name": "124_nd184cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/124_nd184cp.rtf",
+      "path": "raw/vanban/124/124_nd184cp.rtf",
+      "sha256": "9e39ccc73d82b36c678a34fe56799b983b238fa711ce27f628295b3115a65bee",
+      "bytes": 62733,
+      "content_type": "text/rtf"
+    }
+  ]
+}

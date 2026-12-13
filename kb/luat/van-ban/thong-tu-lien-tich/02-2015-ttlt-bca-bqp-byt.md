@@ -56,7 +56,7 @@ fetched_at: 2026-12-13T15:20:12.997385008+00:00
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ CÔNG AN - BỘ QUỐC PHÒNG - BỘ Y TẾ BỘ CÔNG AN BỘ QUỐC PHÒNG - BỘ Y TẾ
+PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT BỘ CỄNG AN - BỘ QUỐC PHỀNG - BỘ Y TẾ BỘ CỄNG AN BỘ QUỐC PHỀNG - BỘ Y TẾ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "10479",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10479&classid=1",
+  "fetched_at": "2026-12-13T19:26:57.300617673Z",
+  "page_sha256": "a9ac25b0d5240032b25eba4aaeba276957d7106fa8d424b0ae7d0505daad0be2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về thành lập xã thuộc các huyện Quỳnh Lưu, Thanh Chương và Nghi Lộc, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "10693_nd40cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10693_nd40cp.rtf",
+      "path": "raw/vanban/10479/10693_nd40cp.rtf",
+      "sha256": "4c360dbfd0cec403bef5575e634bb5c6383385354d91a974f030f55f8dfcbe0b",
+      "bytes": 9124,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12501",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12501&classid=1",
+  "fetched_at": "2026-12-13T19:17:11.705897693Z",
+  "page_sha256": "82516ba73c755a77baa23ef9b2d27f987b8a83b790d9b3c216e9411cf1662af8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về kiện toàn tổ chức bộ máy làm công tác tôn giáo thuộc UBND các cấp"
+  },
+  "files": [
+    {
+      "name": "12825_nd22cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12825_nd22cp.rtf",
+      "path": "raw/vanban/12501/12825_nd22cp.rtf",
+      "sha256": "97a168158663872a1babd972f1b3c367805a8a42598996275ce479e572e58b86",
+      "bytes": 17348,
+      "content_type": "text/rtf"
+    }
+  ]
+}

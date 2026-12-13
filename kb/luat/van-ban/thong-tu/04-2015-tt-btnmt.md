@@ -42,7 +42,7 @@ fetched_at: 2026-12-13T05:37:31.800069885+00:00
   - Điều 6. Yêu cầu về đánh giá tài nguyên cấp 221
   - Điều 7. Yêu cầu đánh giá tài nguyên cấp 222
   - Điều 8. Yêu cầu đánh giá tài nguyên cấp 333
-- **Chương III. PHÂN CHIA NHÓM MỎ VÀ YÊU CẦU VỀ THĂM DÒ**
+- **Chương III. PHÂN CHIA NHỂM MỎ VÀ YẤU CẦU VỀ THĂM Dề**
   - Điều 9. Phân chia nhóm mỏ thăm dò
   - Điều 10. Yêu cầu chung về công tác thăm dò
   - Điều 11. Yêu cầu về cơ sở địa hình và công tác trắc địa
@@ -204,7 +204,7 @@ e) Ranh giới tài nguyên cấp 333 được nối theo ranh giới cấu tạ
 
 Chưa xác định được việc khai thác và chế biến quặng chì - kẽm từ nguồn tài nguyên này có hiệu quả kinh tế hay có tiềm năng hiệu quả kinh tế tại thời điểm đánh giá.
 
-### Chương III. PHÂN CHIA NHÓM MỎ VÀ YÊU CẦU VỀ THĂM DÒ
+### Chương III. PHÂN CHIA NHỂM MỎ VÀ YẤU CẦU VỀ THĂM Dề
 
 ##### Điều 9. Phân chia nhóm mỏ thăm dò
 

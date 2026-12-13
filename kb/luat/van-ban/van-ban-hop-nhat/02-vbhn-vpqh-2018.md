@@ -1043,7 +1043,7 @@ e) Lưu mẫu thực phẩm.
 
 _02/VBHN-VPQH · Chương VIII > Mục 3_
 
-1. Tổ chức, cá nhân phát hiện sự cố về an toàn thực phẩm xảy ra trong nước hoặc nước ngoài nhưng có ảnh hưởng tới Việt Nam phải khai báo với cơ sở y tế, Ủy ban nhân dân địa phương nơi gần nhất hoặc Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công thương để có biện pháp khắc phục kịp thời.
+1. Tổ chức, cỏ nhõn phỏt hiện sự cố về an toàn thực phẩm xảy ra trong nước hoặc nước ngoài nhưng cú ảnh hưởng tới Việt Nam phải khai bỏo với cơ sở y tế, Ủy ban nhõn dõn địa phương nơi gần nhất hoặc Bộ Y tế, Bộ Nụng nghiệp và Phỏt triển nụng thụn, Bộ Cụng thương để cú biện phỏp khắc phục kịp thời.
 
 2. Các biện pháp khắc phục sự cố về an toàn thực phẩm bao gồm:
 
@@ -1105,7 +1105,7 @@ d) Thực phẩm bị hư hỏng trong quá trình bảo quản, vận chuyển,
 
 đ) Thực phẩm có chất cấm sử dụng hoặc xuất hiện tác nhân gây ô nhiễm vượt mức giới hạn quy định;
 
-e) Thực phẩm nhập khẩu bị cơ quan có thẩm quyền nước xuất khẩu, nước khác hoặc tổ chức quốc tế thông báo có chứa tác nhân gây ô nhiễm gây hại đến sức khỏe, tính mạng con người.
+e) Thực phẩm nhập khẩu bị cơ quan cú thẩm quyền nước xuất khẩu, nước khỏc hoặc tổ chức quốc tế thụng bỏo cú chứa tác nhõn gõy ụ nhiễm gõy hại đến sức khỏe, tớnh mạng con người.
 
 2. Thực phẩm không bảo đảm an toàn bị thu hồi theo các hình thức sau đây:
 

@@ -421,7 +421,9 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG MA TUÝ"
+      "noi_dung": [
+        "QUẢN Lí NHÀ NƯỚC VỀ PHỀNG, CHỐNG MA TUÍ"
+      ]
     },
     {
       "kind": "dieu",

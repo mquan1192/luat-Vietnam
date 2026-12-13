@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12705",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12705&classid=1",
+  "fetched_at": "2026-12-13T19:14:05.267640217Z",
+  "page_sha256": "fc779efa7db90432d88c022669aa23f9b1d1c03880246b7159058db234ce81c0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "103/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về tổ chức và hoạt động của Thanh tra Điện lực"
+  },
+  "files": [
+    {
+      "name": "13034_nd103cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13034_nd103cp.rtf",
+      "path": "raw/vanban/12705/13034_nd103cp.rtf",
+      "sha256": "80871f618eaa87bb8adb9460450b5fc5fcde137c4612f5f4c0595ce96c05eb49",
+      "bytes": 37905,
+      "content_type": "text/rtf"
+    }
+  ]
+}

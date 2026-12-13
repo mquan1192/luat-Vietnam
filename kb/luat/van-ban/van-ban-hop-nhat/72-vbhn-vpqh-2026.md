@@ -107,7 +107,7 @@ fetched_at: 2026-12-13T05:40:06.204383359+00:00
   - Điều 66. Nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân
   - Điều 67. (được bãi bỏ)
   - Điều 68. (được bãi bỏ)
-- **Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC**
+- **Mục 2**
   - Điều 69. (được bãi bỏ)
   - Điều 70. (được bãi bỏ)
   - Điều 71. (được bãi bỏ)
@@ -1090,7 +1090,11 @@ _72/VBHN-VPQH · Chương IV > Mục 1_
 
 _72/VBHN-VPQH · Chương IV > Mục 1_
 
-#### Mục 2. VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
+#### Mục 2
+
+VỊ TRÍ, VAI TRỀ, TIẤU CHUẨN CỦA CÁN BỘ QUẢN Lí,
+
+NHÂN SỰ HỖ TRỢ GIÁO DỤC VÀ NHÂN SỰ KHÁC
 
 Điều 66a. Cán bộ quản lý giáo dục và cán bộ quản lý cơ sở giáo dục
 

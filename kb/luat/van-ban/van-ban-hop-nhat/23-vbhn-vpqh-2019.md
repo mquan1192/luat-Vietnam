@@ -44,7 +44,7 @@ fetched_at: 2026-12-13T06:00:05.418383378+00:00
   - Điều 8. Chức vụ, cấp bậc quân hàm của hạ sĩ quan, binh sĩ
   - Điều 9. Quyền và nghĩa vụ của hạ sĩ quan, binh sĩ
   - Điều 10. Các hành vi bị nghiêm cấm
-- **Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ**
+- **Chương II**
   - Điều 11. Nguyên tắc đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự
   - Điều 12. Đối tượng đăng ký nghĩa vụ quân sự
   - Điều 13. Đối tượng không được đăng ký nghĩa vụ quân sự
@@ -284,7 +284,11 @@ _23/VBHN-VPQH · Chương I_
 
 6. Xâm phạm thân thể, sức khỏe; xúc phạm danh dự, nhân phẩm của hạ sĩ quan, binh sĩ.
 
-### Chương II. ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
+### Chương II
+
+ĐĂNG Kí NGHĨA VỤ QUÂN SỰ VÀ QUẢN Lí CỄNG DÂN
+
+TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
 
 ##### Điều 11. Nguyên tắc đăng ký nghĩa vụ quân sự và quản lý công dân trong độ tuổi thực hiện nghĩa vụ quân sự
 

@@ -52,7 +52,7 @@ fetched_at: 2026-12-13T15:03:10.591237809+00:00
 - **Chương IV. THẨM QUYỀN QUYẾT ĐỊNH VÀ TRAO TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG**
   - Điều 15. Thẩm quyền quyết định
   - Điều 16. Tổ chức trao tặng
-- **Chương V. TUYẾN TRÌNH VÀ THỦ TỤC XÉT TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG**
+- **Chương V. TUYẾN TRÈNH VÀ THỦ TỤC XẪT TẶNG DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG**
   - Điều 17. Tuyến trình khen thưởng
   - Điều 18. Thủ tục trình khen thưởng
   - Điều 19. Hồ sơ đề nghị các danh hiệu
@@ -460,7 +460,7 @@ _22/2015/TT-BGTVT · Chương IV_
 
 3. Đối với các tập thể, cá nhân thuộc Khối Cơ quan Bộ đạt các danh hiệu thi đua, hình thức khen thưởng cấp Nhà nước, cấp Bộ thì Văn phòng Bộ có trách nhiệm chủ trì, phối hợp với Vụ Tổ chức cán bộ tổ chức trao tặng.
 
-### Chương V. TUYẾN TRÌNH VÀ THỦ TỤC XÉT TẶNG DANH HIỆU THI ĐUA, HÌNH THỨC KHEN THƯỞNG
+### Chương V. TUYẾN TRÈNH VÀ THỦ TỤC XẪT TẶNG DANH HIỆU THI ĐUA, HÈNH THỨC KHEN THƯỞNG
 
 ##### Điều 17. Tuyến trình khen thưởng
 
@@ -1084,7 +1084,7 @@ Bí danh2: Nam, nữ:
 
 - Năm nghỉ hưu (hoặc từ trần):
 
-II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC
+II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC
 
 Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác4.
 

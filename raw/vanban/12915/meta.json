@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12915",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12915&classid=1",
+  "fetched_at": "2026-12-13T19:13:27.423112815Z",
+  "page_sha256": "9f0f2ac03ad2286f9b8b3bf9ff8a1755421e4bceb9f3c9379256acf8c7baad70",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "120/2004/NĐ-CP",
+    "Trích yếu": "Nghị định về quản lý giá thuốc phòng, chữa bệnh cho người"
+  },
+  "files": [
+    {
+      "name": "13265_nd120cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13265_nd120cp.rtf",
+      "path": "raw/vanban/12915/13265_nd120cp.rtf",
+      "sha256": "7dffead8e6004ff7edf6c56fe5b0df1ae3d42dfa61d505d8a34ca62009292247",
+      "bytes": 49048,
+      "content_type": "text/rtf"
+    }
+  ]
+}

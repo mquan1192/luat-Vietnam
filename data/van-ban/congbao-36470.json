@@ -1416,7 +1416,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HỒ SƠ, THỦ TỤC GIẢI QUYẾT VÀ THỰC HIỆN CHẾ ĐỘ ƯU ĐÃI NGƯỜI CÓ CÔNG, THÂN NHÂN NGƯỜI CÓ CÔNG"
+      "noi_dung": [
+        "HỒ SƠ, THỦ TỤC GIẢI QUYẾT VÀ THỰC HIỆN CHẾ ĐỘ ƯU ĐÃI NGƯỜI Cể CỄNG, THÂN NHÂN NGƯỜI Cể CỄNG"
+      ]
     },
     {
       "kind": "muc",
@@ -1794,7 +1796,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HỒ SƠ, THỦ TỤC GIẢI QUYẾT VÀ THỰC HIỆN CHẾ ĐỘ ƯU ĐÃI NGƯỜI CÓ CÔNG, THÂN NHÂN NGƯỜI CÓ CÔNG"
+      "noi_dung": [
+        "HỒ SƠ, THỦ TỤC GIẢI QUYẾT VÀ THỰC HIỆN CHẾ ĐỘ ƯU ĐÃI NGƯỜI Cể CỄNG, THÂN NHÂN NGƯỜI Cể CỄNG"
+      ]
     },
     {
       "kind": "muc",
@@ -2181,8 +2185,10 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUẢN LÝ HỒ SƠ NGƯỜI CÓ CÔNG",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "QUẢN Lí HỒ SƠ NGƯỜI Cể CỄNG"
+      ]
     },
     {
       "kind": "dieu",
@@ -2311,8 +2317,11 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CƠ SỞ NUÔI DƯỠNG, ĐIỀU DƯỠNG NGƯỜI CÓ CÔNG VÀ BỘ PHẬN QUẢN LÝ NGHĨA TRANG LIỆT SĨ",
-      "vi_tri": "Chương IV"
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "CƠ SỞ NUỄI DƯỠNG, ĐIỀU DƯỠNG NGƯỜI Cể CỄNG",
+        "VÀ BỘ PHẬN QUẢN LÝ NGHĨA TRANG LIỆT SĨ"
+      ]
     },
     {
       "kind": "dieu",
@@ -2378,7 +2387,10 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TÌM KIẾM, QUY TẬP HÀI CỐT LIỆT SĨ, XÁC ĐỊNH DANH TÍNH HÀI CỐT LIỆT SĨ CÒN THIẾU THÔNG TIN, QUẢN LÝ CÔNG TRÌNH GHI CÔNG LIỆT SĨ, MỘ LIỆT SĨ"
+      "tieu_de": "TÌM KIẾM, QUY TẬP HÀI CỐT LIỆT SĨ, XÁC ĐỊNH DANH TÍNH HÀI CỐT LIỆT SĨ CÒN THIẾU THÔNG TIN,",
+      "noi_dung": [
+        "QUẢN Lí CỄNG TRÈNH GHI CỄNG LIỆT SĨ, MỘ LIỆT SĨ"
+      ]
     },
     {
       "kind": "muc",
@@ -2620,7 +2632,7 @@
         "b) Đội công tác làm nhiệm vụ hạ huyệt.",
         "c) Trong khi tiến hành Lễ hạ huyệt, cử nhạc “Hồn tử sĩ\".",
         "Mục 3",
-        "QUẢN LÝ CÔNG TRÌNH GHI CÔNG LIỆT SĨ, MỘ LIỆT SĨ",
+        "QUẢN Lí CỄNG TRÈNH GHI CỄNG LIỆT SĨ, MỘ LIỆT SĨ",
         "Điều 151. Nguyên tắc",
         "1. Nghĩa trang liệt sĩ là nơi an táng thi hài, hài cốt liệt sĩ, được xây dựng trang nghiêm thể hiện lòng tôn kính đối với các liệt sĩ, phù hợp với quy hoạch của từng địa phương.",
         "2. Đài tưởng niệm liệt sĩ được xây dựng ở trung tâm chính trị, văn hóa của tỉnh, thành phố trực thuộc Trung ương; trung tâm của huyện, thị xã, thành phố thuộc tỉnh không có nghĩa trang liệt sĩ hoặc nơi có chiến tích lịch sử tiêu biểu.",
@@ -3063,7 +3075,7 @@
         "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
         "TRONG QUÁ TRÌNH CÔNG NHẬN, THỰC HIỆN CHẾ ĐỘ",
         "ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG, THÂN NHÂN",
-        "NGƯỜI CÓ CÔNG VÀ NGƯỜI CÓ LIÊN QUAN",
+        "NGƯỜI Cể CỄNG VÀ NGƯỜI Cể LIẤN QUAN",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "| Mẫu số 01 | Bản khai để công nhận và giải quyết chế độ người hoạt động cách mạng trước ngày 01 tháng 01 năm 1945 |",
@@ -3323,7 +3335,7 @@
         "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
         "TRONG QUÁ TRÌNH CÔNG NHẬN, THỰC HIỆN CHẾ ĐỘ",
         "ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG, THÂN NHÂN",
-        "NGƯỜI CÓ CÔNG VÀ NGƯỜI CÓ LIÊN QUAN",
+        "NGƯỜI Cể CỄNG VÀ NGƯỜI Cể LIẤN QUAN",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "Mẫu số 07",
@@ -4171,7 +4183,7 @@
         "Mối quan hệ với liệt sĩ:",
         "Đề nghị Quý cơ quan tạo điều kiện cho ông (bà):",
         "Giấy này có giá trị đến hết ngày",
-        "| ..., ngày... tháng... năm... UBND cấp xã xác nhận Đã có........... người đến thăm viếng mộ liệt sĩ, gồm: - Ông (bà)..................................... - Ông (bà)...................................... - Ông (bà)...................................... (Ký, đóng dấu) Họ và tên | THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Chữ ký, dấu/chữ ký số của cơ quan, tổ chức) Họ và tên |",
+        "| ..., ngày... thỏng... năm... UBND cấp xó xỏc nhận Đã cú........... người đến thăm viếng mộ liệt sĩ, gồm: - ễng (bà)..................................... - ễng (bà)...................................... - ễng (bà)...................................... (Ký, đóng dấu) Họ và tờn | THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Chữ ký, dấu/chữ ký số của cơ quan, tổ chức) Họ và tên |",
         "Mẫu số 43",
         "| .................. TÊN CƠ QUAN, ĐƠN VỊ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "| Số:...../GGT-.... | ..., ngày... tháng... năm... |",
@@ -4861,7 +4873,7 @@
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |",
         "Đối với trường hợp Sở Lao động - Thương binh và Xã hội lập danh sách, ký xác nhận như sau:",
         "..., ngày.... tháng.... năm....",
-        "| TRƯỞNG PHÒNG NGƯỜI CÓ CÔNG (Ký, ghi rõ họ và tên) | TRƯỞNG PHÒNG TÀI CHÍNH (Ký, ghi rõ họ và tên) | GIÁM ĐỐC (Ký, ghi rõ họ tên, đóng dấu) |",
+        "| TRƯỞNG PHỀNG NGƯỜI Cể CỄNG (Ký, ghi rừ họ và tờn) | TRƯỞNG PHÒNG TÀI CHÍNH (Ký, ghi rõ họ và tên) | GIÁM ĐỐC (Ký, ghi rõ họ tên, đóng dấu) |",
         "Đối với trường hợp Phòng Lao động - Thương binh và Xã hội lập danh sách, ký xác nhận như sau:",
         "| Người lập biểu (Ký, ghi rõ họ và tên) | ..., ngày.... tháng.... năm.... TRƯỞNG PHÒNG LĐTBXH (Ký, ghi rõ họ và tên, đóng dấu) |",
         "Đối với trường hợp cơ quan, đơn vị thuộc quân đội, công an lập danh sách, ký xác nhận như sau:",
@@ -5089,7 +5101,7 @@
         "Mẫu số 79",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
-        "BIÊN BẢN HỌP XÁC NHẬN NGƯỜI CÓ CÔNG",
+        "BIẤN BẢN HỌP XÁC NHẬN NGƯỜI Cể CỄNG",
         "Đề nghị công nhận................",
         "Hôm nay, ngày...... tháng.......... năm......, tại.............",
         "Hội đồng/Ban chỉ đạo xác nhận người có công............................. tổ chức cuộc họp đề nghị công nhận người có công.",
@@ -5283,12 +5295,12 @@
         "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
         "TRONG QUÁ TRÌNH CÔNG NHẬN, THỰC HIỆN CHẾ ĐỘ",
         "ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG, THÂN NHÂN",
-        "NGƯỜI CÓ CÔNG VÀ NGƯỜI CÓ LIÊN QUAN",
+        "NGƯỜI Cể CỄNG VÀ NGƯỜI Cể LIẤN QUAN",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "Mẫu số 88",
         "(Trang 1)",
-        "| LƯU Ý 1. Không cho người khác mượn sổ theo dõi cấp phương tiện trợ giúp, dụng cụ chỉnh hình, phương tiện, thiết bị phục hồi chức năng (gọi tắt là Sổ theo dõi). 2. Sổ theo dõi ghi theo số quản lý của Phòng LĐTBXH hoặc Trung tâm nuôi dưỡng, điều dưỡng thương binh hoặc cơ quan, đơn vị của quân đội, công an. 3. Khi đến hạn cấp lại phương tiện trợ giúp, dụng cụ chỉnh hình, phương tiện, thiết bị phục hồi chức năng cần mang theo: - Sổ theo dõi. - Giấy chứng nhận người có công (nếu chưa được cấp GCN thì có căn cước công dân) 4. Cần giữ gìn sổ sạch sẽ, không để nhàu nát. Trường hợp bị thất lạc Sổ theo dõi phải báo ngay cho Phòng LĐTBXH hoặc Trung tâm nuôi dưỡng, điều dưỡng thương binh nơi đang cư trú hoặc cơ quan, đơn vị trực tiếp quản lý. 5. Khi sử dụng hết sổ hoặc thay đổi chỗ ở liên hệ với Phòng LĐTBXH hoặc cơ quan, đơn vị trực tiếp quản lý để đổi sổ mới. (Mặt trong) |  | .......... ......... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc SỔ THEO DÕI CẤP PHƯƠNG TIỆN TRỢ GIÚP, DỤNG CỤ CHỈNH HÌNH, PHƯƠNG TIỆN, THIẾT BỊ PHỤC HỒI CHỨC NĂNG Họ và tên:....................................................................... Số hồ sơ:......................................................................... Nơi đăng ký thường trú/cơ quan, đơn vị công tác:.................................................................................. Số đăng ký:............................ (Số đăng ký là số hồ sơ/CSSK - Sổ bìa cứng, kích cỡ theo mẫu này) (Mặt ngoài) |",
+        "| LƯU Ý 1. Không cho người khác mượn sổ theo dõi cấp phương tiện trợ giúp, dụng cụ chỉnh hình, phương tiện, thiết bị phục hồi chức năng (gọi tắt là Sổ theo dõi). 2. Sổ theo dõi ghi theo số quản lý của Phòng LĐTBXH hoặc Trung tâm nuôi dưỡng, điều dưỡng thương binh hoặc cơ quan, đơn vị của quân đội, công an. 3. Khi đến hạn cấp lại phương tiện trợ giúp, dụng cụ chỉnh hình, phương tiện, thiết bị phục hồi chức năng cần mang theo: - Sổ theo dõi. - Giấy chứng nhận người có công (nếu chưa được cấp GCN thì có căn cước công dân) 4. Cần giữ gìn sổ sạch sẽ, không để nhàu nát. Trường hợp bị thất lạc Sổ theo dõi phải báo ngay cho Phòng LĐTBXH hoặc Trung tâm nuôi dưỡng, điều dưỡng thương binh nơi đang cư trú hoặc cơ quan, đơn vị trực tiếp quản lý. 5. Khi sử dụng hết sổ hoặc thay đổi chỗ ở liên hệ với Phòng LĐTBXH hoặc cơ quan, đơn vị trực tiếp quản lý để đổi sổ mới. (Mặt trong) |  | .......... ......... CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc SỔ THEO DẾI CẤP PHƯƠNG TIỆN TRỢ GIÚP, DỤNG CỤ CHỈNH HÈNH, PHƯƠNG TIỆN, THIẾT BỊ PHỤC HỒI CHỨC NĂNG Họ và tờn:....................................................................... Số hồ sơ:......................................................................... Nơi đăng ký thường trú/cơ quan, đơn vị cụng tỏc:.................................................................................. Số đăng ký:............................ (Số đăng ký là số hồ sơ/CSSK - Sổ bỡa cứng, kớch cỡ theo mẫu này) (Mặt ngoài) |",
         "(Trang 2)",
         "| Ảnh 3x4 (đóng dấu nổi của Sở Họ và tên:............................................ Ngày, tháng, năm sinh:....................... Nơi đăng ký thường trú:..................... Thuộc diện người có công:................. Tỷ lệ tổn thương cơ thể:..................... Tình trạng thương tật/bệnh tật:........... Loại trang cấp, niên hạn sử dụng Phương tiện trợ giúp, DCCH, phương tiện, thiết bị PHCN được cấp Niên hạn Thời gian cấp kỳ liền kề ....., ngày.... tháng.... năm... THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Ký, ghi rõ họ tên, đóng dấu) |  | TT Phương tiện trợ giúp, DCCH, phương tiện, thiết bị PHCN Số tiền Ngày cấp Người cấp ký Xác nhận của cơ quan y tế về làm dụng cụ chỉnh hình, phục hồi chức năng Ký, đóng dấu Thời gian Từ ngày...... tháng... năm..... đến ngày.... tháng... năm.... Nội dung cần xác nhận Dụng cụ chỉnh hình đã làm Ngày, tháng, năm nhận: |",
         "(Trang 3)",
@@ -5344,7 +5356,7 @@
         "Mẫu số 92",
         "| .................. TÊN CƠ QUAN, ĐƠN VỊ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "|  | ..., ngày... tháng... năm... |",
-        "PHIẾU THEO DÕI SAO HỒ SƠ NGƯỜI CÓ CÔNG",
+        "PHIẾU THEO DẾI SAO HỒ SƠ NGƯỜI Cể CỄNG",
         "Số hồ sơ:.............",
         "I. Thông tin nơi đề nghị sao hồ sơ",
         "Tên cá nhân hoặc cơ quan, tổ chức:",
@@ -6011,7 +6023,7 @@
         "2. Hội chứng Edwards và hội chứng Patau (Tam bội thể 18) (Edwards syndrome and Patau syndrome)",
         "G. Tật song thai dính nhau: Sinh đôi dính nhau (conjoined twins).",
         "Phụ lục VI",
-        "KÝ HIỆU HỒ SƠ NGƯỜI CÓ CÔNG",
+        "Kí HIỆU HỒ SƠ NGƯỜI Cể CỄNG",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "1. Ký hiệu hồ sơ các đối tượng",
@@ -6161,7 +6173,7 @@
         "Tôi xin trân trọng cảm ơn./.",
         "| ...., ngày... tháng... năm... Xác nhận của UBND cấp xã QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Chữ ký, dấu) Họ và tên | .... ngày... tháng... năm... Người khai (Ký, ghi rõ họ và tên) |",
         "Mẫu số 02",
-        "DANH SÁCH HỘ GIA ĐÌNH CÓ CÔNG ĐƯỢC HỖ TRỢ VỀ NHÀ Ở",
+        "DANH SÁCH Hệ̃ GIA ĐÌNH CÓ CỄNG ĐƯỢC Hễ̃ TRỢ Vấ̀ NHÀ Ở",
         "NĂM................ CỦA XÃ (PHƯỜNG, THỊ TRẤN).................",
         "| TT | Họ tên chủ hộ gia đình | Tên người có công với cách mạng trong hộ gia đình và mối quan hệ với chủ hộ | Địa chỉ nhà ở được hỗ trợ | Thuộc diện xây mới nhà ở | Thuộc diện sửa chữa nhà ở |",
         "| (1) | (2) | (3) | (4) | (5) | (6) | (7) |",
@@ -6174,7 +6186,7 @@
         "3. Tổng số tiền hỗ trợ để sửa chữa nhà ở (bằng chữ.....................................................)",
         "|  | T/M. UBND XÃ (PHƯỜNG, THỊ TRẤN)............ CHỦ TỊCH (Ký, đóng dấu) |",
         "Mẫu số 03",
-        "TỔNG HỢP DANH SÁCH HỘ GIA ĐÌNH CÓ CÔNG ĐƯỢC HỖ TRỢ",
+        "TỄ̉NG HỢP DANH SÁCH Hệ̃ GIA ĐÌNH CÓ CỄNG ĐƯỢC Hễ̃ TRỢ",
         "VỀ NHÀ Ở NĂM............... CỦA HUYỆN (QUẬN, THỊ XÃ....):............",
         "| TT | Tên phường, xã, thị trấn và tên người có công được hỗ trợ | Địa chỉ nhà ở được hỗ trợ | Thuộc diện xây dựng mới nhà ở | Thuộc diện sửa chữa nhà ở |",
         "| (1) | (2) | (3) | (4) | (5) |",

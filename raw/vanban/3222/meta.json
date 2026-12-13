@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3222",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3222&classid=1",
+  "fetched_at": "2026-12-13T19:32:08.313907265Z",
+  "page_sha256": "faf21e19c87b6c7d8a70b1e08fd63018bdb50ca791299027da54dfbb3d806f4c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/11/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "68/CP",
+    "Trích yếu": "Nghị định quy định chi tiết việc thi hành Luật khoáng sản"
+  },
+  "files": [
+    {
+      "name": "3222_nd68cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3222_nd68cp.rtf",
+      "path": "raw/vanban/3222/3222_nd68cp.rtf",
+      "sha256": "865d341450c518873cdb9ae3081ed5141d9b611d1be96eeea2ec379c102c3f80",
+      "bytes": 112596,
+      "content_type": "text/rtf"
+    }
+  ]
+}

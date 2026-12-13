@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "11951",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=11951&classid=1",
+  "fetched_at": "2026-12-13T19:21:40.171090986Z",
+  "page_sha256": "f23a7a74f6f4e9cbdb2fae0eb6b5b1b1f879424ddbcdb05d55f5407ac7853829",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "64/2003/NĐ-CP",
+    "Trích yếu": "Nghị định sửa đổi, bổ sung Nghị định số 174/1999/NĐ-CP ngày 09 tháng 12 năm 1999 của Chính phủ về quản lý hoạt động kinh doanh vàng"
+  },
+  "files": [
+    {
+      "name": "12245_nd64cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12245_nd64cp.rtf",
+      "path": "raw/vanban/11951/12245_nd64cp.rtf",
+      "sha256": "5a04832034c41010c345da16dea89ec4763730bc51f453764bb410d1592c73d5",
+      "bytes": 22287,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -46,7 +46,7 @@ fetched_at: 2026-12-13T15:21:05.425936388+00:00
 
 ### Phần mở đầu
 
-BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -230,7 +230,7 @@ QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (8)
 
 (9) Chữ viết tắt tên đơn vị soạn thảo và số lượng bản lưu (nếu cần).
 
-Phụ lục II QUYẾT ĐỊNH CÔNG BỐ ĐÓNG CẢNG CÁ (Ban hành kèm theo Thông tư số 52/2013/TT-BNNPTNT ngày 11 tháng 12 năm 2013 của Bộ Nông nghiệp và Phát triển nông thôn) TÊN CƠ QUAN, TỔ CHỨC (1)
+Phụ lục II QUYẾT ĐỊNH CỄNG BỐ ĐÓNG CẢNG CÁ (Ban hành kốm theo Thụng tư số 52/2013/TT-BNNPTNT ngày 11 thỏng 12 năm 2013 của Bộ Nụng nghiệp và Phỏt triển nụng thụn) TẤN CƠ QUAN, TỔ CHỨC (1)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -378,11 +378,11 @@ Tên, loại khu neo TT đậu tránh trú bão Cỡ, loại Sức chứa Vị t
 
 Số:............../BC-SNN
 
-ỦY BAN NHÂN DÂN TỈNH SỞ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
+ỦY BAN NHÂN DÂN TỈNH SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 Phụ lục V BÁO CÁO DANH SÁCH CÁC KHU NEO ĐẬU TRÁNH TRÚ BÃO (Ban hành kèm theo Thông tư số 52/2013/TT-BNNPTNT ngày 11 tháng 12 năm 2013 của Bộ Nông nghiệp và Phát triển nông thôn) Điện Thuyền Số thoại Công Nghề viên đăng liên suất trên tàu ký lạc Thời gian cập cảng Thời gian rời cảng Hàng hóa xuống tàu Ghi Xăng Nước Nước chú Cá Mực Khác dầu đá ngọt Hàng hóa lên cảng
 
-Phụ lục VI SỔ NHẬT KÝ TÀU THUYỀN CẬP CẢNG VÀ HÀNG HÓA THÔNG QUA CẢNG (Ban hành kèm theo Thông tư số 52/2013/TT-BNNPTNT ngày 11 tháng 12 năm 2013 của Bộ Nông nghiệp và Phát triển nông thôn) Họ tên Năm STT chủ tàu
+Phụ lục VI SỔ NHẬT Kí TÀU THUYỀN CẬP CẢNG VÀ HÀNG HỂA THỄNG QUA CẢNG (Ban hành kốm theo Thụng tư số 52/2013/TT-BNNPTNT ngày 11 thỏng 12 năm 2013 của Bộ Nụng nghiệp và Phỏt triển nụng thụn) Họ tờn Năm STT chủ tàu
 
 NGÀY THÁNG
 

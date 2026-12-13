@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12162",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12162&classid=1",
+  "fetched_at": "2026-12-13T19:20:47.283141763Z",
+  "page_sha256": "15f49df2d9d425aeb73100f3b46c3fa89074c3ca9f8daa0a5534c58bc71758b7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "91/2003/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Tôn giáo Chính phủ"
+  },
+  "files": [
+    {
+      "name": "12478_nd91cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12478_nd91cp.rtf",
+      "path": "raw/vanban/12162/12478_nd91cp.rtf",
+      "sha256": "b310d8fb5b3477e237d9ff281342647fa37ab9ed50cea8cffe37413190b21b2a",
+      "bytes": 19017,
+      "content_type": "text/rtf"
+    }
+  ]
+}

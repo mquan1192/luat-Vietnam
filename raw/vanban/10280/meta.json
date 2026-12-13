@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "10280",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=10280&classid=1",
+  "fetched_at": "2026-12-13T19:27:56.794516559Z",
+  "page_sha256": "eba260d5e5af5b33f0b364eb8b645af36eb9cc711ae66905d6a34438ad08dae9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2002/NĐ-CP",
+    "Trích yếu": "Nghị định về hoạt động đo đạc và bản đồ"
+  },
+  "files": [
+    {
+      "name": "10492_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10492_nd12cp.rtf",
+      "path": "raw/vanban/10280/10492_nd12cp.rtf",
+      "sha256": "94c6c57793b0bcbb033ad5038c8384d93a88a15bb240505723ecf5237ca6fdf1",
+      "bytes": 310845,
+      "content_type": "text/rtf"
+    },
+    {
+      "name": "10492_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/10492_nd12cp.rtf",
+      "path": "raw/vanban/10280/10492_nd12cp.rtf",
+      "sha256": "94c6c57793b0bcbb033ad5038c8384d93a88a15bb240505723ecf5237ca6fdf1",
+      "bytes": 310845,
+      "content_type": "text/rtf"
+    }
+  ]
+}

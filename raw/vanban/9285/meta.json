@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "9285",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=9285&classid=1",
+  "fetched_at": "2026-12-13T19:30:07.663930518Z",
+  "page_sha256": "7de1c0dcbc6be635cc219d50d25aa15206ba9df9fea9ffbdb7e06874a15ba712",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2001/NĐ-CP",
+    "Trích yếu": "Nghị định về xử phạt vi phạm hành chính trong lĩnh vực văn hoá - thông tin"
+  },
+  "files": [
+    {
+      "name": "9429_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/9429_nd31cp.rtf",
+      "path": "raw/vanban/9285/9429_nd31cp.rtf",
+      "sha256": "dd5072348bbad751f12fd3d58a88efc18018407f776a8a73abfeb86028fc1f35",
+      "bytes": 215069,
+      "content_type": "text/rtf"
+    }
+  ]
+}

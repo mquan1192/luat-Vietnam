@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "13321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=13321&classid=1",
+  "fetched_at": "2026-12-13T19:11:58.063956693Z",
+  "page_sha256": "5cdbd8d637d99275dd7db6663fbe2cc4bad0c3b742198ecac13bb55a625739d9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "160/21004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về viễn thông"
+  },
+  "files": [
+    {
+      "name": "13701_nd160cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/13701_nd160cp.rtf",
+      "path": "raw/vanban/13321/13701_nd160cp.rtf",
+      "sha256": "3c80de5c8429482f73e46f016fba0c3e3a39a9cdde6f51d151f09588d3ff40ce",
+      "bytes": 317313,
+      "content_type": "text/rtf"
+    }
+  ]
+}

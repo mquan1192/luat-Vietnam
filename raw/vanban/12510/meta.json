@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12510",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12510&classid=1",
+  "fetched_at": "2026-12-13T19:17:07.334513473Z",
+  "page_sha256": "3a292e9ff9ec192433fd90d3ead1fb802b13d270b9836cfc06242f293e72e02d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "24/2004/NĐ-CP",
+    "Trích yếu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về tần số vô tuyến điện"
+  },
+  "files": [
+    {
+      "name": "12834_nd24cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12834_nd24cp.rtf",
+      "path": "raw/vanban/12510/12834_nd24cp.rtf",
+      "sha256": "a003ae7720a62604274867b8941ec0e5bc0943ecc87d9d1a33fdff6abb11b49d",
+      "bytes": 84237,
+      "content_type": "text/rtf"
+    }
+  ]
+}

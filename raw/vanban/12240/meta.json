@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "12240",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=12240&classid=1",
+  "fetched_at": "2026-12-13T19:20:05.459032931Z",
+  "page_sha256": "f81d5cbfa8a1f8d1273d6dc1cafec1aa002835054ace23c423e03ee7632b897f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/09/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "110/2003/NĐ-CP",
+    "Trích yếu": "Nghị định thành lập thành phố Điện Biên Phủ, điều chỉnh địa giới hành chính để mở rộng và thành lập các phường thuộc thành phố Điện Biên Phủ, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "12560_nd110cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/12560_nd110cp.rtf",
+      "path": "raw/vanban/12240/12560_nd110cp.rtf",
+      "sha256": "6e4bac3927bf8952748b7729270263610b1d4bd7c302da6ad7896e80e81c90da",
+      "bytes": 14934,
+      "content_type": "text/rtf"
+    }
+  ]
+}

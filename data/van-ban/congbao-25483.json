@@ -84,7 +84,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "SỬ DỤNG KINH SÁCH, BÀY TỎ NIỀM TIN TÍN NGƯỠNG, TÔN GIÁO; THAY ĐỔI NGƯỜI ĐẠI DIỆN, ĐỊA ĐIỂM SINH HOẠT TÔN GIÁO TẬP TRUNG; THAY ĐỔI TÊN, TRỤ SỞ CỦA TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC"
+      "tieu_de": "SỬ DỤNG KINH SÁCH, BÀY TỎ NIỀM TIN TÍN NGƯỠNG, TÔN GIÁO; THAY ĐỔI NGƯỜI ĐẠI DIỆN, ĐỊA ĐIỂM SINH HOẠT TỄN GIÁO TẬP TRUNG; THAY ĐỔI TẤN, TRỤ SỞ CỦA TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC"
     },
     {
       "kind": "dieu",
@@ -168,7 +168,12 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CẤP ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC, CƠ SỞ ĐÀO TẠO TÔN GIÁO; CÔNG TRÌNH TÍN NGƯỠNG, CÔNG TRÌNH TÔN GIÁO, CÔNG TRÌNH PHỤ TRỢ"
+      "tieu_de": "CẤP ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; GIẢI THỂ",
+      "noi_dung": [
+        "Tễ̉ CHỨC TỄN GIÁO, Tễ̉ CHỨC TỄN GIÁO TRỰC THUỆ̃C,",
+        "CƠ SỞ ĐÀO TẠO TỄN GIÁO; CỄNG TRÈNH TÍN NGƯỠNG,",
+        "CỄNG TRÈNH TỄN GIÁO, CỄNG TRÈNH PHỤ TRỢ"
+      ]
     },
     {
       "kind": "dieu",
@@ -340,7 +345,10 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "HOẠT ĐỘNG QUYÊN GÓP; TIẾP NHẬN VÀ QUẢN LÝ CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI"
+      "noi_dung": [
+        "HOẠT ĐỘNG QUYẤN GỂP; TIẾP NHẬN VÀ QUẢN Lí",
+        "CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI"
+      ]
     },
     {
       "kind": "dieu",
@@ -1293,7 +1301,7 @@
         "...(1)..., ngày...... tháng...... năm......",
         "ĐỀ NGHỊ",
         "Giải thể cơ sở đào tạo tôn giáo theo quyết định của tổ chức tôn giáo",
-        "",
+        "ưưưư",
         "Kính gửi:..........(2)..........",
         "Tên tổ chức tôn giáo (chữ in hoa):",
         "Tên giao dịch quốc tế (nếu có):",

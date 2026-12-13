@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "14980",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=14980&classid=1",
+  "fetched_at": "2026-12-13T19:05:14.174760298Z",
+  "page_sha256": "d901f1ebb0b609099244346ec4d8d4fe0730a1d77990a8b4ac48a0ce9be77753",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "140/2005/NĐ-CP",
+    "Trích yếu": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khai thác và bảo vệ công trình thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "15482_nd140cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15482_nd140cp.rtf",
+      "path": "raw/vanban/14980/15482_nd140cp.rtf",
+      "sha256": "d9845f13e82c45a1aff656e982ad11bb86adacd6efc86a456e0b0de7186dace1",
+      "bytes": 66100,
+      "content_type": "text/rtf"
+    }
+  ]
+}

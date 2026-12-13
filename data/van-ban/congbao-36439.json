@@ -1240,7 +1240,11 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUY ĐỊNH VỀ TẠM GIỮ PHƯƠNG TIỆN, GIẤY TỜ, CÁCH XÁC ĐỊNH TRỌNG TẢI, CÔNG SUẤT PHƯƠNG TIỆN KHÔNG ĐĂNG KÝ, ĐĂNG KIỂM, CHẾ ĐỘ THÔNG TIN TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH"
+      "tieu_de": "QUY ĐỊNH VỀ TẠM GIỮ PHƯƠNG TIỆN, GIẤY TỜ, CÁCH XÁC ĐỊNH TRỌNG TẢI, CÔNG SUẤT PHƯƠNG TIỆN",
+      "noi_dung": [
+        "KHỄNG ĐĂNG Kí, ĐĂNG KIỂM, CHẾ ĐỘ THỄNG TIN",
+        "TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH"
+      ]
     },
     {
       "kind": "dieu",

@@ -37,29 +37,29 @@ fetched_at: 2026-12-13T15:23:09.367546792+00:00
   - Điều 2. Giải thích từ ngữ, chữ viết tắt
   - Điều 3. Thủ tục cấp Giấy phép dịch vụ cung cấp xăng dầu hàng không
 - **Chương II. CÁC YÊU CẦU KỸ THUẬT**
-- **Mục 1. YÊU CẦU KỸ THUẬT ĐỐI VỚI NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 1. YẤU CẦU KỸ THUẬT ĐỐI VỚI NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 4. Tiêu chuẩn kỹ thuật của nhiên liệu hàng không
   - Điều 5. Thử nghiệm mẫu nhiên liệu hàng không
   - Điều 6. Lấy mẫu kiểm tra chất lượng nhiên liệu hàng không
   - Điều 7. Yêu cầu thử nghiệm mẫu
   - Điều 8. Phụ gia
-- **Mục 2. YÊU CẦU KỸ THUẬT KHO NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 2. YẤU CẦU KỸ THUẬT KHO NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 9. Thiết kế, xây dựng, cải tạo kho nhiên liệu hàng không
   - Điều 10. Bể chứa, bể xả đáy và các thiết bị an toàn
   - Điều 11. Hệ thống công nghệ kho nhiên liệu hàng không
   - Điều 12. Thiết bị lọc nhiên liệu
-- **Mục 3. YÊU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN VẬN CHUYỂN NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 3. YẤU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN VẬN CHUYỂN NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 13. Xe ô tô xi téc vận chuyển nhiên liệu bằng đường bộ
   - Điều 14. Tàu, xà lan vận chuyển nhiên liệu bằng đường biển, đường thủy nội địa
 - **Mục 9. 3 đối với phương tiện vận chuyển nhiên liệu hàng không.**
   - Điều 15. Phương tiện vận chuyển nhiên liệu bằng đường sắt
   - Điều 16. Đường ống vận chuyển nhiên liệu hàng không
-- **Mục 4. YÊU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN TRA NẠP NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 4. YẤU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN TRA NẠP NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 17. Yêu cầu chung đối với phương tiện tra nạp nhiên liệu hàng không
   - Điều 18. Xe tra nạp nhiên liệu
   - Điều 19. Xe truyền tiếp nhiên liệu
 - **Chương III. CÁC YÊU CẦU KIỂM SOÁT CHẤT LƯỢNG NHIÊN LIỆU TRONG VẬN HÀNH**
-- **Mục 1. YÊU CẦU KHI TIẾP NHẬN NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 1. YẤU CẦU KHI TIẾP NHẬN NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 20. Quy định chung khi tiếp nhận nhiên liệu hàng không
   - Điều 21. Tiếp nhận nhiên liệu hàng không nhập khẩu vào kho đầu nguồn
   - Điều 22. Tiếp nhận nhiên liệu hàng không vận chuyển nội địa bằng đường biển, đường thủy nội địa
@@ -67,10 +67,10 @@ fetched_at: 2026-12-13T15:23:09.367546792+00:00
   - Điều 24. Tiếp nhận nhiên liệu hàng không vận chuyển bằng xe ô tô xi téc vào kho sân bay
   - Điều 25. Tiếp nhận nhiên liệu hàng không từ xi téc đường sắt
   - Điều 26. Kiểm soát chất lượng nhiên liệu sau khi tiếp nhận
-- **Mục 2. YÊU CẦU BẢO QUẢN NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 2. YẤU CẦU BẢO QUẢN NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 27. Kiểm tra định kỳ trong bảo quản nhiên liệu hàng không
   - Điều 28. Kiểm tra, vệ sinh bể chứa
-- **Mục 3. YÊU CẦU TRONG QUÁ TRÌNH CẤP PHÁT VÀ VẬN CHUYỂN NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 3. YẤU CẦU TRONG QUÁ TRÈNH CẤP PHÁT VÀ VẬN CHUYỂN NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 29. Quy định chung đối với nhiên liệu hàng không trong cấp phát và vận chuyển
   - Điều 30. Cấp phát nhiên liệu hàng không vào tàu dầu, xà lan
   - Điều 31. Cấp phát nhiên liệu hàng không cho xi téc ô tô, xi téc đường sắt
@@ -100,12 +100,12 @@ fetched_at: 2026-12-13T15:23:09.367546792+00:00
   - Điều 51. Tra nạp nhiên liệu khi tàu bay bị can thiệp bất hợp pháp
   - Điều 52. Cảnh báo bom trên tàu bay đã được nạp nhiên liệu
   - Điều 53. Hút nhiên liệu từ thùng chứa nhiên liệu tàu bay
-- **Chương V. CÁC YÊU CẦU VỀ HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH, XỬ LÝ SỰ CỐ TRONG KHO NHIÊN LIỆU HÀNG KHÔNG**
+- **Chương V. CÁC YẤU CẦU VỀ HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH, XỬ Lí SỰ CỐ TRONG KHO NHIẤN LIỆU HÀNG KHỄNG**
 - **Mục 1. HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH KHO NHIÊN LIỆU HÀNG KHÔNG**
   - Điều 54. Huấn luyện, đào tạo
   - Điều 55. Các yêu cầu về an toàn
   - Điều 56. An ninh
-- **Mục 2. XỬ LÝ SỰ CỐ CÁC TRƯỜNG HỢP KHẨN CẤP TRONG KHO NHIÊN LIỆU HÀNG KHÔNG**
+- **Mục 2. XỬ Lí SỰ CỐ CÁC TRƯỜNG HỢP KHẨN CẤP TRONG KHO NHIẤN LIỆU HÀNG KHỄNG**
   - Điều 57. Các trường hợp khẩn cấp
   - Điều 58. Báo cáo và điều tra về tai nạn sự cố, sự cố tránh được, rủi ro và chậm trễ
   - Điều 59. Bảo vệ môi trường
@@ -337,7 +337,7 @@ Trong thời hạn 07 ngày làm việc, kể từ ngày nhận đủ hồ sơ t
 
 ### Chương II. CÁC YÊU CẦU KỸ THUẬT
 
-#### Mục 1. YÊU CẦU KỸ THUẬT ĐỐI VỚI NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 1. YẤU CẦU KỸ THUẬT ĐỐI VỚI NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 4. Tiêu chuẩn kỹ thuật của nhiên liệu hàng không
 
@@ -469,7 +469,7 @@ d) Tại kho sân bay, phải chọn các giải pháp phù hợp như: trộn c
 
 e) Phải ghi rõ trên Chứng nhận kiểm tra lại chất lượng lô hàng hoặc trên phiếu xuất hàng hàm lượng phụ gia đã pha bổ sung.
 
-#### Mục 2. YÊU CẦU KỸ THUẬT KHO NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 2. YẤU CẦU KỸ THUẬT KHO NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 9. Thiết kế, xây dựng, cải tạo kho nhiên liệu hàng không
 
@@ -597,7 +597,7 @@ c) Đối với kho sân bay địa phương hiện đang sử dụng một lọ
 
 5. Trong trường hợp bắt buộc phải nhập, xuất nhiên liệu Jet A-1 không có phụ gia chống tĩnh điện thì phải điều chỉnh lưu lượng bơm tiếp nhận, cấp phát sao cho thời gian di chuyển nhiên liệu từ bộ lọc đến điểm tiếp nhận, cấp phát tối thiểu 30 giây hoặc phải giảm 50% lưu lượng bơm.
 
-#### Mục 3. YÊU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN VẬN CHUYỂN NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 3. YẤU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN VẬN CHUYỂN NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 13. Xe ô tô xi téc vận chuyển nhiên liệu bằng đường bộ
 
@@ -661,7 +661,7 @@ c) Xăng động cơ (không có phụ gia tẩy rửa khi vận chuyển trong 
 
 4. Đơn vị quản lý hệ thống ống dẫn phải có văn bản hướng dẫn vận hành, bảo dưỡng hệ thống và phải có các biện pháp phòng cháy chữa cháy.
 
-#### Mục 4. YÊU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN TRA NẠP NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 4. YẤU CẦU KỸ THUẬT ĐỐI VỚI PHƯƠNG TIỆN TRA NẠP NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 17. Yêu cầu chung đối với phương tiện tra nạp nhiên liệu hàng không
 
@@ -797,7 +797,7 @@ _38/2014/TT-BGTVT · Chương II > Mục 4_
 
 ### Chương III. CÁC YÊU CẦU KIỂM SOÁT CHẤT LƯỢNG NHIÊN LIỆU TRONG VẬN HÀNH
 
-#### Mục 1. YÊU CẦU KHI TIẾP NHẬN NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 1. YẤU CẦU KHI TIẾP NHẬN NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 20. Quy định chung khi tiếp nhận nhiên liệu hàng không
 
@@ -1003,7 +1003,7 @@ _38/2014/TT-BGTVT · Chương III > Mục 1_
 
 4. Trong trường hợp khác, thời gian ổn định tối thiểu trước khi xuất nhiên liệu ra đối với nhiên liệu phản lực là 03 giờ/1m mét chiều cao của nhiên liệu hoặc 24 giờ tùy theo yếu tố nào đến trước; đối với xăng tàu bay là 45 phút/1 mét chiều cao của nhiên liệu.
 
-#### Mục 2. YÊU CẦU BẢO QUẢN NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 2. YẤU CẦU BẢO QUẢN NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 27. Kiểm tra định kỳ trong bảo quản nhiên liệu hàng không
 
@@ -1051,7 +1051,7 @@ b) Kiểm tra bên trong và làm vệ sinh bể: 3 năm đến 5 năm.
 
 5. Kiểm tra và vệ sinh bể dự định tái sử dụng nhiên liệu hàng không: hàng quý, bể phải được kiểm tra về độ sạch và tình trạng lớp phủ. Vệ sinh và sửa chữa lớp tráng phủ bên trong bể phải được thực hiện khi bể bẩn và lớp tráng phủ bị bong vỡ.
 
-#### Mục 3. YÊU CẦU TRONG QUÁ TRÌNH CẤP PHÁT VÀ VẬN CHUYỂN NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 3. YẤU CẦU TRONG QUÁ TRÈNH CẤP PHÁT VÀ VẬN CHUYỂN NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 29. Quy định chung đối với nhiên liệu hàng không trong cấp phát và vận chuyển
 
@@ -1595,7 +1595,7 @@ _38/2014/TT-BGTVT · Chương IV > Mục 2_
 
 3. Việc hút nhiên liệu từ tàu bay phải đảm bảo an toàn; chất lượng nhiên liệu phải được kiểm soát theo hướng dẫn của tài liệu JIG.
 
-### Chương V. CÁC YÊU CẦU VỀ HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH, XỬ LÝ SỰ CỐ TRONG KHO NHIÊN LIỆU HÀNG KHÔNG
+### Chương V. CÁC YẤU CẦU VỀ HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH, XỬ Lí SỰ CỐ TRONG KHO NHIẤN LIỆU HÀNG KHỄNG
 
 #### Mục 1. HUẤN LUYỆN, ĐÀO TẠO, AN TOÀN, AN NINH KHO NHIÊN LIỆU HÀNG KHÔNG
 
@@ -1687,7 +1687,7 @@ _38/2014/TT-BGTVT · Chương V > Mục 1_
 
 4. Quy chế an ninh của doanh nghiệp cung ứng và tra nạp nhiên liệu hàng không phải được Cục Hàng không phê duyệt theo quy định tại Thông tư số 30/2012/ TT-BGTVT ngày 01/8/2012 của Bộ trưởng Bộ Giao thông vận tải quy định chi tiết về Chương trình an ninh hàng không dân dụng Việt Nam và kiểm soát chất lượng an ninh hàng không dân dụng.
 
-#### Mục 2. XỬ LÝ SỰ CỐ CÁC TRƯỜNG HỢP KHẨN CẤP TRONG KHO NHIÊN LIỆU HÀNG KHÔNG
+#### Mục 2. XỬ Lí SỰ CỐ CÁC TRƯỜNG HỢP KHẨN CẤP TRONG KHO NHIẤN LIỆU HÀNG KHỄNG
 
 ##### Điều 57. Các trường hợp khẩn cấp
 
@@ -1855,7 +1855,7 @@ GIÁM ĐỐC
 
 (Ký tên, đóng dấu)
 
-Phụ lục II CÁC VĂN BẢN QUY PHẠM PHÁP LUẬT, CÁC TIÊU CHUẨN, TÀI LIỆU ĐƯỢC ÁP DỤNG KÈM THEO THÔNG TƯ (Ban hành kèm theo Thông tư số 38/2014/TT-BGTVT ngày 05 tháng 9 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) Số TT Nội dung An toàn cháy của các công 01 trình dầu mỏ và các sản phẩm dầu mỏ - Yêu cầu chung Tiêu chuẩn áp dụng TCVN 5684, phiên bản hiện hành Thông tư số 53/2012/TTGTVT, ngày 25/12/2012 02 Bảo vệ môi trường Các chỉ tiêu chất lượng nhiên 03 liệu phản lực tuốc bin hàng không Jet A-1 Các chỉ tiêu chất lượng xăng tàu bay 05 Ống cao su (ống mềm)
+Phụ lục II CÁC VĂN BẢN QUY PHẠM PHÁP LUẬT, CÁC TIẤU CHUẨN, TÀI LIỆU ĐƯỢC ÁP DỤNG KẨM THEO THỄNG TƯ (Ban hành kốm theo Thụng tư số 38/2014/TT-BGTVT ngày 05 thỏng 9 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) Số TT Nội dung An toàn chỏy của cỏc cụng 01 trỡnh dầu mỏ và cỏc sản phẩm dầu mỏ - Yờu cầu chung Tiờu chuẩn ỏp dụng TCVN 5684, phiờn bản hiện hành Thụng tư số 53/2012/TTGTVT, ngày 25/12/2012 02 Bảo vệ mụi trường Cỏc chỉ tiờu chất lượng nhiờn 03 liệu phản lực tuốc bin hàng khụng Jet A-1 Cỏc chỉ tiờu chất lượng xăng tàu bay 05 Ống cao su (ống mềm)
 
 TCVN 6426,
 
@@ -2071,7 +2071,7 @@ X X X X X X
 
 1 năm X 3 năm 2 năm* 1 năm * Chu kỳ kiểm tra có thể kéo dài đến quá 3 năm nếu được Lãnh đạo đơn vị chủ quản cho phép
 
-Phụ lục V QUY TRÌNH RỬA BỂ CHỨA NHIÊN LIỆU HÀNG KHÔNG (Ban hành kèm theo Thông tư số 38/2014/TT-BGTVT ngày 05 tháng 9 năm 2014 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục V QUY TRÈNH RỬA BỂ CHỨA NHIẤN LIỆU HÀNG KHỄNG (Ban hành kốm theo Thụng tư số 38/2014/TT-BGTVT ngày 05 thỏng 9 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải)
 
 1. Giải phóng nhiên liệu tồn trong bể
 
@@ -2121,7 +2121,7 @@ b) Lấy mẫu nhiên liệu để kiểm tra chất lượng theo quy định k
 
 c) Thay đổi mã màu, tên chủng loại sản phẩm.
 
-Phụ lục VI QUY TRÌNH LÀM SẠCH XI TÉC Ô TÔ, XI TÉC ĐƯỜNG SẮT (Ban hành kèm theo Thông tư số 38/2014/TT-BGTVT ngày 05 tháng 9 năm 2014 của Bộ trưởng Bộ Giao thông vận tải) Khi thay đổi chủng loại nhiên liệu vận chuyển, phải làm sạch phương tiện theo quy trình A, B hoặc C quy định dưới đây với sự giám sát của cán bộ kỹ thuật.
+Phụ lục VI QUY TRÈNH LÀM SẠCH XI TẪC ễ Tễ, XI TẪC ĐƯỜNG SẮT (Ban hành kốm theo Thụng tư số 38/2014/TT-BGTVT ngày 05 thỏng 9 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải) Khi thay đổi chủng loại nhiờn liệu vận chuyển, phải làm sạch phương tiện theo quy trỡnh A, B hoặc C quy định dưới đây với sự giỏm sỏt của cỏn bộ kỹ thuật.
 
 Loại sản phẩm sẽ vận chuyển Jet fuel Avgas Avgas B B A Motor gasoline (Có chì hoặc không chì)/Jet-B/ JP-4 Kerosine/JP-8/TC1 A B Jet A/A-1 B Loại sản phẩm đã vận chuyển Dầu đốt hoặc điêzen, bao gồm điêzen có hàm lượng lưu huỳnh siêu thấp và điêzen sinh học có C C chứa 15% thành phần sinh học* Dầu đen, các loại hóa chất, các loại dầu bôi trơn Xem tư vấn chuyên ngành và dầu thực vật và FAME lớn hơn 15 % * Cần lưu ý: dầu Điesen/Dầu đốt không được khai báo là nhiên liệu “sinh học” vẫn có thể chứa hàm lượng FAME lên đến một mức độ xác định theo tiêu chuẩn kỹ thuật được áp dụng tại địa phương (ví dụ đối với tiêu chuẩn EN 590 là 7%).
 
@@ -2171,7 +2171,7 @@ c) Làm sạch bằng hơi nước có thể được coi là tương đương v
 
 d) Không được sử dụng hóa chất và các chất tẩy rửa để vệ sinh xi téc, khoang hàng.
 
-Phụ lục VII QUY TRÌNH LÀM SẠCH TÀU, XÀ LAN VẬN CHUYỂN NHIÊN LIỆU HÀNG KHÔNG BẰNG ĐƯỜNG BIỂN, ĐƯỜNG THỦY NỘI ĐỊA (Ban hành kèm theo Thông tư số 38/2014/TT-BGTVT ngày 05 tháng 9 năm 2014 của Bộ trưởng Bộ Giao thông vận tải)
+Phụ lục VII QUY TRÈNH LÀM SẠCH TÀU, XÀ LAN VẬN CHUYỂN NHIẤN LIỆU HÀNG KHỄNG BẰNG ĐƯỜNG BIỂN, ĐƯỜNG THỦY NỘI ĐỊA (Ban hành kốm theo Thụng tư số 38/2014/TT-BGTVT ngày 05 thỏng 9 năm 2014 của Bộ trưởng Bộ Giao thụng vận tải)
 
 1. Nếu chuyến trước liền kề chở nhiên liệu hàng không thì chủ phương tiện vẫn phải kiểm tra và làm sạch theo Quy trình A - Phụ lục VI ban hành kèm theo Thông tư này.
 

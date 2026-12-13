@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15238",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15238&classid=1",
+  "fetched_at": "2026-12-13T19:03:03.339682249Z",
+  "page_sha256": "bd6d9da0af7133a7cbe5a5a01b97114484b4102ca8863231c829f419ca43a444",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "48/2006/NĐ-CP",
+    "Trích yếu": "Nghị định về Học viện Chính trị quốc gia Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "15751_nd48cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15751_nd48cp.rtf",
+      "path": "raw/vanban/15238/15751_nd48cp.rtf",
+      "sha256": "24e41e6d13c4303b091cd7a9f7feec54f162489cc71eb7b034b221940e15bb64",
+      "bytes": 49664,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "3043",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=3043&classid=1",
+  "fetched_at": "2026-12-13T19:35:01.400961009Z",
+  "page_sha256": "e0369242477317c95fd2801541bbe64121a82011077f07d289171d2613ae12ae",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/05/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "35/CP",
+    "Trích yếu": "Nghị định đặt Cục Dự trữ Quốc gia trực thuộc Chính phủ"
+  },
+  "files": [
+    {
+      "name": "3043_nd35cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/3043_nd35cp.rtf",
+      "path": "raw/vanban/3043/3043_nd35cp.rtf",
+      "sha256": "41ef9cebd68655688edba0dbb2dac381bd225b1d4aa195818eab15d4cbb421b1",
+      "bytes": 5354,
+      "content_type": "text/rtf"
+    }
+  ]
+}

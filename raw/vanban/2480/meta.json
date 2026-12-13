@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "2480",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=2480&classid=1",
+  "fetched_at": "2026-12-13T19:38:37.550114418Z",
+  "page_sha256": "b73295c5ee8d0db1f49f3420be3d4daf56f09f71ed61f269689bc6e73273c343",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/1959",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "266/TTg",
+    "Trích yếu": "Nghị định Đổi tên Ban thi hành Hiệp định đình chiến trung ương là Ban thi hành Hiệp nghị Giơnevơ và quy định nhiệm vụ, tổ chức của Ban thi hành Hiệp định Giơnevơ"
+  },
+  "files": [
+    {
+      "name": "2480_nd266cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2480_nd266cp.rtf",
+      "path": "raw/vanban/2480/2480_nd266cp.rtf",
+      "sha256": "aff0bb54c4974bd2cfb32fe9edc0567f19823803d4ee787b1c6df6129ea2297a",
+      "bytes": 9806,
+      "content_type": "text/rtf"
+    }
+  ]
+}
