@@ -103,6 +103,7 @@ cargo build --release
   --goc-base https://goc.example.com                                    # chạy sau reverse proxy, link bản gốc về R2
 ```
 
+- Danh mục (`/danh-muc`): hiện rõ số văn bản đang có và số khớp bộ lọc; tìm theo tên hoặc số hiệu (có dấu, không dấu), lọc theo loại (kèm số đếm) và năm, sắp xếp, xem dạng thẻ hoặc bảng, 20 / 50 / 100 văn bản mỗi trang; phân trang đánh số và ô nhảy tới trang. Mọi lựa chọn nằm trên URL nên gửi liên kết cho người khác được.
 - Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
 - Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
 - Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>`, `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.

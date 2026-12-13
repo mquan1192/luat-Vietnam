@@ -136,6 +136,15 @@ struct ListQ {
     loai: String,
     #[serde(default)]
     nam: String,
+    /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
+    #[serde(default)]
+    sx: String,
+    /// Kiểu hiển thị danh mục: "" thẻ, "bang".
+    #[serde(default)]
+    kieu: String,
+    /// Số văn bản mỗi trang của danh mục.
+    #[serde(default)]
+    moi: Option<usize>,
     #[serde(default)]
     trang: Option<usize>,
 }
@@ -153,6 +162,14 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
         &html::ListParams {
             loai: &q.loai,
             nam: &q.nam,
+            q: &q.q,
+            sx: &q.sx,
+            kieu: &q.kieu,
+            per: match q.moi {
+                Some(20) => 20,
+                Some(100) => 100,
+                _ => html::PER_DEFAULT,
+            },
             page,
         },
     ))

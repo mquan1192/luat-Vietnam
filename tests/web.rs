@@ -90,6 +90,30 @@ fn search_and_render() {
         .search
         .search("thời hạn sử dụng đất", None, None, 0, 10)
         .unwrap();
+    // Danh mục: tìm không dấu theo tên, đếm rõ số văn bản, bảng và bộ lọc gỡ được.
+    let dm = |q: &str, kieu: &str| {
+        html::danh_muc(
+            &app,
+            &html::ListParams {
+                loai: "",
+                nam: "",
+                q,
+                sx: "",
+                kieu,
+                per: html::PER_DEFAULT,
+                page: 9,
+            },
+        )
+    };
+    let page = dm("dat dai", "bang");
+    assert!(page.contains(r#"<p class="tally num"><b>1</b>"#));
+    assert!(page.contains("Đang xem <b>1–1</b> trên <b>1</b>"));
+    assert!(page.contains(r#"<table class="tbl">"#) && page.contains("31/2024/QH15"));
+    assert!(page.contains("Xóa hết bộ lọc"));
+    assert!(dm("31/2024", "").contains(r#"<ol class="res">"#));
+    assert!(dm("khong co", "").contains("Không có văn bản nào khớp"));
+    assert_eq!(html::fold("Đất ĐAI"), "dat dai");
+
     let page = html::results(&app, "thời hạn sử dụng đất", "", "", 0, &r, 10);
     assert!(page.contains("<b>Nguồn</b> congbao.chinhphu.vn"));
     assert!(page.contains(r#"Điều<b class="num">2</b>"#));
