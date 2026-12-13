@@ -12,7 +12,7 @@ use axum::routing::get;
 use axum::Router;
 use chrono::{DateTime, NaiveDate, Utc};
 use serde::Deserialize;
-use std::collections::{BTreeMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::PathBuf;
 use std::sync::Arc;
 
@@ -27,6 +27,12 @@ pub struct CatItem {
     pub ngay_hieu_luc: Option<NaiveDate>,
     pub trich_yeu: String,
     pub so_dieu: usize,
+    /// URL trang nguồn của văn bản.
+    #[serde(default)]
+    pub nguon: String,
+    /// Tên nguồn (vd. "Công báo", "vanban.chinhphu.vn"). Danh mục cũ chưa có trường này.
+    #[serde(default)]
+    pub nguon_ten: Option<String>,
 }
 
 impl CatItem {
@@ -51,6 +57,8 @@ pub struct App {
     pub as_of: Option<DateTime<Utc>>,
     pub catalog: Vec<CatItem>,
     pub ids: HashSet<String>,
+    /// Vị trí của mỗi văn bản trong `catalog`, để gắn nguồn vào từng kết quả tìm.
+    pub by_id: HashMap<String, usize>,
     pub loai_counts: Vec<(String, usize)>,
     pub years: Vec<String>,
     pub search: search::Search,
@@ -104,6 +112,12 @@ impl App {
             goc_base: cfg.goc_base,
             as_of,
             ids: id_list.into_iter().collect(),
+            by_id: cat
+                .van_ban
+                .iter()
+                .enumerate()
+                .map(|(i, c)| (c.id.clone(), i))
+                .collect(),
             catalog: cat.van_ban,
             loai_counts,
             years,
@@ -206,15 +220,65 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
+pub(crate) const STYLE_CSS: &str = include_str!("style.css");
+pub(crate) const APP_JS: &str = include_str!("app.js");
+
+macro_rules! fonts {
+    ($($name:literal),* $(,)?) => {
+        /// Font tự lưu (giấy phép OFL), nhúng vào file chạy để không gọi máy chủ ngoài.
+        const FONTS: &[(&str, &[u8])] = &[$(($name, include_bytes!(concat!("fonts/", $name)))),*];
+    };
+}
+fonts!(
+    "be-vietnam-pro-vietnamese-400-normal.woff2",
+    "be-vietnam-pro-latin-400-normal.woff2",
+    "be-vietnam-pro-vietnamese-500-normal.woff2",
+    "be-vietnam-pro-latin-500-normal.woff2",
+    "be-vietnam-pro-vietnamese-600-normal.woff2",
+    "be-vietnam-pro-latin-600-normal.woff2",
+    "be-vietnam-pro-vietnamese-700-normal.woff2",
+    "be-vietnam-pro-latin-700-normal.woff2",
+    "source-serif-4-vietnamese-wght-normal.woff2",
+    "source-serif-4-latin-wght-normal.woff2",
+);
+
+// CSS và JS mang mã phiên bản trên URL (xem html::asset_v) nên trình duyệt được giữ lâu.
+const CACHE_LONG: &str = "public, max-age=31536000, immutable";
+
 async fn style() -> Response {
     (
         [
             (header::CONTENT_TYPE, "text/css; charset=utf-8"),
-            (header::CACHE_CONTROL, "public, max-age=86400"),
+            (header::CACHE_CONTROL, CACHE_LONG),
         ],
-        include_str!("style.css"),
+        STYLE_CSS,
     )
         .into_response()
+}
+
+async fn app_js() -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, "text/javascript; charset=utf-8"),
+            (header::CACHE_CONTROL, CACHE_LONG),
+        ],
+        APP_JS,
+    )
+        .into_response()
+}
+
+async fn font(AxPath(name): AxPath<String>) -> Response {
+    match FONTS.iter().find(|(n, _)| *n == name) {
+        Some((_, bytes)) => (
+            [
+                (header::CONTENT_TYPE, "font/woff2"),
+                (header::CACHE_CONTROL, CACHE_LONG),
+            ],
+            *bytes,
+        )
+            .into_response(),
+        None => StatusCode::NOT_FOUND.into_response(),
+    }
 }
 
 async fn healthz() -> &'static str {
@@ -233,13 +297,18 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tong-hop", get(tong_hop))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
+        .route("/static/app.js", get(app_js))
+        .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
         .fallback(not_found)
         .with_state(app.clone());
     let r = if app.base.is_empty() {
         inner
     } else {
-        Router::new().nest(&app.base, inner)
+        // nest() không khớp "/luat/" (có gạch cuối) nên thêm riêng: liên kết về trang chủ dùng dạng này.
+        Router::new()
+            .route(&format!("{}/", app.base), get(home).with_state(app.clone()))
+            .nest(&app.base, inner)
     };
     r.layer(tower_http::compression::CompressionLayer::new())
 }

@@ -96,7 +96,9 @@ cargo build --release
 - Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
 - Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
 - Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>`, `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.
-- Không dùng JavaScript; HTML dựng ở máy chủ, nén gzip; giao diện sáng / tối theo máy, in được.
+- HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
+- Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
+- Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 256 MB). Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
 
 ## Tra cứu KB

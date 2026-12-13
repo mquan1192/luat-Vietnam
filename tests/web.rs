@@ -65,7 +65,34 @@ fn search_and_render() {
     assert!(page.contains(r#"id="dieu-2""#));
     assert!(page.contains("https://goc.example.com/raw/congbao/1/a.docx"));
     assert!(page.contains("&lt;b&gt;"), "nội dung phải được thoát HTML");
-    assert!(page.contains(r#"href="/luat/static/style.css""#));
+    assert!(page.contains(r#"href="/luat/static/style.css?v="#));
+    // Phiếu nguồn ghi tên nguồn theo dữ liệu, không ghi cứng "Công báo".
+    assert!(page.contains(r#"target="_blank">Công báo</a>"#));
+    assert!(
+        page.contains(r#"class="stamp""#),
+        "trích thẳng từ bản gốc có SHA-256: có ấn"
+    );
+
+    // Nguồn khác (nhập tay), nội dung OCR: hiện đúng tên nguồn, cảnh báo nổi bật, không đóng ấn.
+    let mut ocr = d.clone();
+    ocr.nguon.ten = "thuvienphapluat.vn (nhập tay)".into();
+    ocr.nguon.url = String::new();
+    ocr.ghi_chu =
+        Some("Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR, có thể sai.".into());
+    let page = html::van_ban(&app, &ocr);
+    assert!(page.contains("thuvienphapluat.vn (nhập tay)"));
+    assert!(page.contains(r#"class="warn ocr""#));
+    assert!(!page.contains(r#"class="stamp""#));
+    assert!(!page.contains("Mở trang nguồn"));
+
+    // Mỗi kết quả tìm mang theo dòng nguồn.
+    let r = app
+        .search
+        .search("thời hạn sử dụng đất", None, None, 0, 10)
+        .unwrap();
+    let page = html::results(&app, "thời hạn sử dụng đất", "", "", 0, &r, 10);
+    assert!(page.contains("<b>Nguồn</b> congbao.chinhphu.vn"));
+    assert!(page.contains(r#"Điều<b class="num">2</b>"#));
 
     // Mở lại: dùng chỉ mục cũ (không dựng lại) vẫn tìm được.
     drop(app);
