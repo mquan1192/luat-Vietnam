@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37552",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-37552.htm",
+  "fetched_at": "2026-12-13T05:57:04.797866179Z",
+  "page_sha256": "5790f3e1d2923091c91504110e63ff64b24e4cd092ba2f451f50ec4caea02db1",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "06/08/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật khiếu nại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-37549.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2022-07-22",
+  "files": [
+    {
+      "name": "2022_611 + 612_03-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTQLzi-UP9iXVP-9Ck64rez-2H8iTvva3aA4fUmCcfbhZGTjXsryhR_tQt8EMS97HLv9VFe2-qOyPgUXoQlFYig~~&file_name=2022_611+%2b+612_03-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_611 + 612_03-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTQLzi-UP9iXVP-9Ck64re5n8VHrwrhiUTft8TSnjSMfRGtIIgytGU1hCdytTHZCilEfxxV8eQR8aAdSJ5g4jOQ~~&file_name=2022_611+%2b+612_03-VBHN-VPQH.doc",
+      "path": "raw/congbao/37552/2022_611---612_03-VBHN-VPQH.doc",
+      "sha256": "9fbac179ea539c0042e387c418bfd1d8e096706ec854891b27138caec51b6e40",
+      "bytes": 718336,
+      "content_type": "application/msword"
+    }
+  ]
+}

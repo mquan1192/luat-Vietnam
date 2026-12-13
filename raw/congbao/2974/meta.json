@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2974",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-2974.htm",
+  "fetched_at": "2026-12-13T06:05:47.373167473Z",
+  "page_sha256": "546a4dfec1a04ccd921761e59cc977251f5011fa931c4010503d3a44f50fd43e",
+  "attrs": {
+    "Công báo": "25 + 26",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-2970.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_25 + 26-07_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIU1nmzpXPqxHKp3xj4TpKY1rsFcdlgm5HbBGbxKANcxbnectVYK3dy1J0ZjGTGIX&file_name=2015_25+%2b+26-07_VBHN-VPQH.pdf",
+      "path": "raw/congbao/2974/2015_25---26-07_VBHN-VPQH.pdf",
+      "sha256": "da4358f0fad11a4032fa3a168a548d1a631ca666e1d8b2cf4d8f70b2bf1a13ce",
+      "bytes": 689939,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

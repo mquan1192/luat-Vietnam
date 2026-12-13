@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3462",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-59-2010-qd-ttg-3462.htm",
+  "fetched_at": "2026-12-13T05:34:59.545377412Z",
+  "page_sha256": "17bf17ebbd841cb3b591aeaf628c406fb81e8b4f139e2626c6914711ddd7cbdc",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/09/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "59/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2010-10-14",
+  "files": [
+    {
+      "name": "2010_589 + 590-59_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTfGu3G7tEi8kiZ56iT3I5YZO4k9429P9JY7BW67v-wZ2Gmw_LrdpfHrhhzgPprzE&file_name=2010_589+%2b+590-59_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3462/2010_589---590-59_2010_QĐ-TTg.pdf",
+      "sha256": "4dbf0a1d5d9f42dc3f503efe959642d481a4945972e14d3c45c3364fd90d9d2e",
+      "bytes": 340500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

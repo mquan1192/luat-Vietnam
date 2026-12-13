@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470448",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-13-2026-qh16-470448.htm",
+  "fetched_at": "2026-12-13T05:24:22.276838913Z",
+  "page_sha256": "55ff466cf8526e98bd90c7e296f9f71ff3f2bc8dc5ae4d0657eb96d29d344bc5",
+  "attrs": {
+    "Công báo": "518",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/08/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "13/2026/QH16",
+    "Trích yếu": "Luật Phòng, chống phổ biến vũ khí hủy diệt hàng loạt"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/518-47469.htm",
+  "cong_bao_title": "Công báo số 518 ngày 2026-09-21",
+  "files": [
+    {
+      "name": "2026_518_13/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrFNVnJ5_rdOq6fOa4ZOR3P1Z9oqsQFkWCPwneROwnoPaWndpznM2q8_yIYkVqH7ti4mriuIH0xBHmsZe2L-xWw~~&file_name=2026_518_13%2f2026%2fQH16.docx",
+      "path": "raw/congbao/470448/2026_518_13-2026-QH16.docx",
+      "sha256": "156a5a8661493244d09885af985113ce1e25ef465b19cb7c2db59c4fe3c00016",
+      "bytes": 97182,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_518_13/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrFNVnJ5_rdOq6fOa4ZOR3Dr3pPbefH95PNECAC4dZ7WXny7fhL6Xn7p9wtTwVrj-1Jp6EzLfcKlU0Fqoadetpw~~&file_name=2026_518_13%2f2026%2fQH16.pdf"
+    }
+  ]
+}

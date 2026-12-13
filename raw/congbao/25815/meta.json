@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25815",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-25815.htm",
+  "fetched_at": "2026-12-13T06:03:59.777544101Z",
+  "page_sha256": "41e02ab17052e89355aa4a232f0d1aeaa22e06220a5a185405c32a39caa243d6",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-25812.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_353 + 354_12-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUd6B9fYFPBI4T4ZBY5MIcntCW3A1L_AsGaN7m5PybN9TxhLV3fZSJ-axIWltV_rcxvn-Z11abMdbDBH_H7vbVA~~&file_name=2018_353+%2b+354_12-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_353 + 354_12-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUd6B9fYFPBI4T4ZBY5MIcq_rpRW-B02HrZ2RTVYB-q8OBN53jU4Rp4aMsVJV942JgvO9WsD__yR2QXWd1u6tgw~~&file_name=2018_353+%2b+354_12-VBHN-VPQH.doc",
+      "path": "raw/congbao/25815/2018_353---354_12-VBHN-VPQH.doc",
+      "sha256": "71d83e5cca4e055ce402f1306104c0f049b64d5b573427d43a95a4bf91e9dba4",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

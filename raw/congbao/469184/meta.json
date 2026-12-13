@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469184",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-54-vbhn-vpqh-469184.htm",
+  "fetched_at": "2026-12-13T05:40:44.210990889Z",
+  "page_sha256": "9f4156a2dadba32a22004405104dbd82a3f838022bfa16cad5ff3e9869098e22",
+  "attrs": {
+    "Công báo": "192",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "54/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hải quan"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/192-47108.htm",
+  "cong_bao_title": "Công báo số 192 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_192_54/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9APKS0WnSNHdXHAPaOhN45y7Nj_hDIHi9N9_tJ-wIDUzFCULmktkveJ3xIRcAG4ip7w~~&file_name=2026_192_54%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469184/2026_192_54-VBHN-VPQH.docx",
+      "sha256": "3f255692c04edf8d75a5106fcf5f8cc31d81b1b90780b35232db114ba1df0a68",
+      "bytes": 130460,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_192_54/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9AJ3KbNd9b2qqQK5AoOxRVogN5aZhgGdMsrTGFmznuOY4otrzm-mkE3k8CjbJjt7d3w~~&file_name=2026_192_54%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

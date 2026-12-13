@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3964",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2010-qh12-3964.htm",
+  "fetched_at": "2026-12-13T05:37:37.840660570Z",
+  "page_sha256": "44dc84b8e7b7e48e1412cb0da869cf8fa9d7055840adefcab58996396d7892f5",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "15/11/2010",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "57/2010/QH12",
+    "Trích yếu": "Luật Thuế bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-8864.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2011-04-01",
+  "files": [
+    {
+      "name": "2011_165 + 166-57_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO41Au5j3fe6_UGynlnfHy8vUjHsxoDoIRmF-UyJ9im6j8qWsqeoCQjE3FhqqDopy&file_name=2011_165+%2b+166-57_2010_QH12.pdf",
+      "path": "raw/congbao/3964/2011_165---166-57_2010_QH12.pdf",
+      "sha256": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56",
+      "bytes": 318137,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

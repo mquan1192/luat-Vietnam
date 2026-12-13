@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45589",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-93-2025-qh15-45589.htm",
+  "fetched_at": "2026-12-13T05:26:37.579203206Z",
+  "page_sha256": "2b460f1605c23d12c26b75fa4848039ecc61378363555784f95591e731b06e5e",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "93/2025/QH15",
+    "Trích yếu": "luật Khoa học, công nghệ và đổi mới sáng tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-45585.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2025-07-25",
+  "files": [
+    {
+      "name": "2025_973 + 974_93-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKnate5cCgmAn53H_OqkY_6IdK7TnxwA2B4wek14ld-GPmL7iQGC4d8BmFe39QGdJrpoF78sbE2YzxlO9P9QoQ~~&file_name=2025_973+%2b+974_93-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_973 + 974_93-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKnate5cCgmAn53H_OqkY4R3VCmbd8yaT2-XhvYyWRSejrsUvsF56eX9zZ6YigPmjmic964qDG4sdIyMAJSYeA~~&file_name=2025_973+%2b+974_93-2025-QH15.doc",
+      "path": "raw/congbao/45589/2025_973---974_93-2025-QH15.doc",
+      "sha256": "902698d0233eb477cf11102407efcddad591cd1fff453a8d196429537a4339cf",
+      "bytes": 926208,
+      "content_type": "application/msword"
+    }
+  ]
+}

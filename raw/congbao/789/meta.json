@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2010-qh12-789.htm",
+  "fetched_at": "2026-12-13T05:35:34.786672474Z",
+  "page_sha256": "f8abf96ccaa5c358ab1be44fc1107e73438f1c038f0b4bda6a4ae0634b7dabf2",
+  "attrs": {
+    "Công báo": "566 + 567",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2010",
+    "Ngày hiệu lực": "01/08/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "49/2010/QH12",
+    "Trích yếu": "về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/566-567-3001.htm",
+  "cong_bao_title": "Công báo số 566 + 567 ngày 2010-09-27",
+  "files": [
+    {
+      "name": "2010_566 + 567-49_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6L0bNF7fBfOv1giG954umtxUpkcMy1Cv6CT2LbC14HsdbviVaHKSOJinEc6z2hL9&file_name=2010_566+%2b+567-49_2010_QH12.pdf",
+      "path": "raw/congbao/789/2010_566---567-49_2010_QH12.pdf",
+      "sha256": "f7929583a8ce523d598dc30396906dba44f2077032677e76ca319bb7207b2d10",
+      "bytes": 313620,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46173",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-138-vbhn-vpqh-46173.htm",
+  "fetched_at": "2026-12-13T05:43:58.594696757Z",
+  "page_sha256": "201e3dc4b7dcf616a16c3d6f9bcf1c51f31683cac2a02c8a57c943554d0c6741",
+  "attrs": {
+    "Công báo": "1361 + 1362",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN CHÍ DŨNG - Lê Quang Tùng",
+    "Số, ký hiệu": "138/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống mua bán người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1361-1362-46171.htm",
+  "cong_bao_title": "Công báo số 1361 + 1362 ngày 2025-09-21",
+  "files": [
+    {
+      "name": "2025_1361 + 1362_138-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfez21oHtpGACiXXnrruo2iijfB5PaqdSXxGp37KVYYYECy2zhj3gIPvE6EXQq9X_b-ZrONiva-ojapBI2BI8kw~~&file_name=2025_1361+%2b+1362_138-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1361 + 1362_138-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfez21oHtpGACiXXnrruo2nQ8SoEflZrpm-6IRxIGHYIPyzRP2mJ3eHX5bPVk3hCEIby1LBExRaaQLyyLRH-KrQ~~&file_name=2025_1361+%2b+1362_138-VBHN-VPQH.doc",
+      "path": "raw/congbao/46173/2025_1361---1362_138-VBHN-VPQH.doc",
+      "sha256": "697e38cb063af1786c9fe12146ebebeb47757cafea66feb253879c87dea21b61",
+      "bytes": 740352,
+      "content_type": "application/msword"
+    }
+  ]
+}

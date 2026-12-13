@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18896",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-18896.htm",
+  "fetched_at": "2026-12-13T06:05:12.366993812Z",
+  "page_sha256": "77c36efcc99058ece559755185c44b5012d9820bea75ca6a6ca6ec1bd0870982",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "10/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-18892.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2016-02-02",
+  "files": [
+    {
+      "name": "10_VBHN-VPQH(13488).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Ndh8PcbDZ7WhRac0lj0wVzVGtpUW5TcFf1lmYrvhKA_Q5YDabG4xuRaqkWDxG64&file_name=10_VBHN-VPQH(13488).pdf",
+      "path": "raw/congbao/18896/10_VBHN-VPQH-13488-.pdf",
+      "sha256": "83e8ef2746d4b49a6f77df3748055bbb786d9ce985224dec9597c9f72ff157f8",
+      "bytes": 868916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

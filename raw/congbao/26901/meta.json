@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26901",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-27-2018-qh14-26901.htm",
+  "fetched_at": "2026-12-13T05:32:21.356126178Z",
+  "page_sha256": "11ddd693b62c33af892a897995975beab520a74c4b9c5e8f26d35f350c99a532",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/06/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "27/2018/QH14",
+    "Trích yếu": "luật Đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-26897.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2018-07-15",
+  "files": [
+    {
+      "name": "2018_777 + 778_27-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4Ttr1vY43HdqpZXrq-KDFR2ZzR1pMpBozMr-Nkxd8rkQGU-jvfjOqEX-1AuivyMZp2RlQWlBJsywKu4Uwv0siw~~&file_name=2018_777+%2b+778_27-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_777 + 778_27-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4Ttr1vY43HdqpZXrq-KDFdvsPjZxmrKFc1edJshWtrlBp6Vp-TAzdnZmjarVBrOIaJv1M8TaQLfJbP-ybTHE_A~~&file_name=2018_777+%2b+778_27-2018-QH14.doc",
+      "path": "raw/congbao/26901/2018_777---778_27-2018-QH14.doc",
+      "sha256": "c3b3aa9d86d78afbf8fe1ba2777fc6f8aa098e7a2562d3c572918d6bcf1338ef",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+use anyhow::{bail, Result};
+use clap::{Parser, Subcommand};
+use luat::{build, congbao, http::Fetcher, store::Store};
+use std::path::PathBuf;
+use std::time::Duration;
+
+#[derive(Parser)]
+#[command(
+    name = "luat",
+    version,
+    about = "Thu thập văn bản pháp luật từ nguồn chính thống và dựng KB tra cứu"
+)]
+struct Cli {
+    /// Thư mục gốc của repo dữ liệu (chứa raw/, data/, kb/).
+    #[arg(long, global = true, default_value = ".")]
+    root: PathBuf,
+    #[command(subcommand)]
+    cmd: Cmd,
+}
+
+#[derive(Subcommand)]
+enum Cmd {
+    /// Thu thập văn bản mới từ Công báo (congbao.chinhphu.vn), rồi dựng lại KB.
+    Crawl {
+        /// Loại văn bản, cách nhau dấu phẩy (vd. luat,nghi-dinh,van-ban-hop-nhat) hoặc "all".
+        #[arg(long, default_value = "luat")]
+        loai: String,
+        /// Chỉ đọc tối đa N trang danh sách mỗi loại.
+        #[arg(long)]
+        max_pages: Option<u32>,
+        /// Dừng sau N văn bản mới (để chạy thử).
+        #[arg(long)]
+        limit: Option<usize>,
+        /// Đi hết danh sách, không dừng sớm khi gặp văn bản đã có.
+        #[arg(long)]
+        full: bool,
+        /// Tải cả bản PDF (mặc định chỉ lưu .docx, PDF ghi URL để tiết kiệm dung lượng repo).
+        #[arg(long)]
+        pdf: bool,
+        /// Khoảng cách tối thiểu giữa hai yêu cầu, mili giây (không đặt dưới 1000).
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+        /// Chỉ lấy văn bản có đường dẫn chứa chuỗi này (vd. vbhn-vpqh = luật, pháp lệnh hợp nhất).
+        #[arg(long)]
+        chi_gom: Option<String>,
+        /// Không dựng lại KB sau khi thu thập.
+        #[arg(long)]
+        no_build: bool,
+    },
+    /// Dựng data/ và kb/ từ raw/ (không cần mạng).
+    Build,
+    /// Chuyển các bản gốc .doc (Word 97) sang .docx bằng LibreOffice để trích được toàn văn.
+    ChuyenDoc,
+    /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
+    BoSungPdf {
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
+    /// In danh sách loại văn bản hỗ trợ.
+    Loai,
+    /// In văn bản trích từ một file .docx (kiểm tra bộ tách điều).
+    Docx { file: PathBuf },
+}
+
+fn main() -> Result<()> {
+    let cli = Cli::parse();
+    let store = Store::new(&cli.root);
+    match cli.cmd {
+        Cmd::Crawl {
+            loai,
+            max_pages,
+            limit,
+            full,
+            pdf,
+            delay_ms,
+            chi_gom,
+            no_build,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let loai: Vec<&'static str> = if loai == "all" {
+                congbao::LOAI.iter().map(|(s, _)| *s).collect()
+            } else {
+                loai.split(',')
+                    .map(|k| congbao::loai_slug(k.trim()))
+                    .collect::<Result<_>>()?
+            };
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let mut manifest = store.load_manifest()?;
+            let opts = congbao::CrawlOpts {
+                loai,
+                max_pages,
+                full,
+                with_pdf: pdf,
+                limit,
+                url_filter: chi_gom,
+            };
+            let st = congbao::crawl(&mut f, &store, &mut manifest, &opts)?;
+            eprintln!(
+                "Thu thập xong: {} văn bản mới, {} đã có, {} lỗi, {} yêu cầu HTTP.",
+                st.new_docs,
+                st.skipped,
+                st.errors.len(),
+                f.requests
+            );
+            for e in &st.errors {
+                eprintln!("  lỗi: {e}");
+            }
+            if !no_build {
+                // Bản .doc cần LibreOffice; máy không có thì bỏ qua, trang KB sẽ ghi chú.
+                if let Err(e) = build::convert_docs(&store) {
+                    eprintln!("Bỏ qua chuyển .doc: {e:#}");
+                }
+                run_build(&store)?;
+            }
+            if !st.errors.is_empty() {
+                std::process::exit(2);
+            }
+        }
+        Cmd::Build => run_build(&store)?,
+        Cmd::BoSungPdf { delay_ms } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let n = congbao::backfill_pdf(&mut f, &store)?;
+            eprintln!("Đã tải {n} PDF.");
+            run_build(&store)?;
+        }
+        Cmd::ChuyenDoc => {
+            let n = build::convert_docs(&store)?;
+            eprintln!("Đã chuyển {n} file .doc.");
+            run_build(&store)?;
+        }
+        Cmd::Loai => {
+            for (slug, ten) in congbao::LOAI {
+                println!("{:<22} {ten}", slug.rsplit_once('-').unwrap().0);
+            }
+        }
+        Cmd::Docx { file } => {
+            let bytes = std::fs::read(&file)?;
+            let blocks = luat::docx::extract_blocks(&bytes)?;
+            for n in luat::structure::split(&blocks) {
+                println!(
+                    "## {}  [{}] ({} dòng)",
+                    n.heading(),
+                    n.vi_tri,
+                    n.noi_dung.len()
+                );
+            }
+        }
+    }
+    Ok(())
+}
+
+fn run_build(store: &Store) -> Result<()> {
+    let s = build::build(store)?;
+    eprintln!(
+        "Đã dựng KB: {} văn bản, {} điều, {} văn bản chưa có toàn văn.",
+        build::fmt_num(s.docs),
+        build::fmt_num(s.dieu),
+        s.no_text
+    );
+    Ok(())
+}

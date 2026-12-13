@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18431",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-97-2015-qh13-18431.htm",
+  "fetched_at": "2026-12-13T05:34:32.243214570Z",
+  "page_sha256": "473856b9757ead14238f7e7b8d0e31477288dd2fabc496372537f21afe44e4d7",
+  "attrs": {
+    "Công báo": "1261+1262",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "25/11/2015",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "97/2015/QH13",
+    "Trích yếu": "Luật phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12611262-18423.htm",
+  "cong_bao_title": "Công báo số 1261+1262 ngày 2015-12-30",
+  "files": [
+    {
+      "name": "97_2015_QH13(13050).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRouDmvMRO-kCkYEx04Vhd1JJZfwQ09gFtoE07d1xWGCgbbQTWP868VHKiTWi7S0Bu&file_name=97_2015_QH13(13050).pdf",
+      "path": "raw/congbao/18431/97_2015_QH13-13050-.pdf",
+      "sha256": "370076673296d99991665b07e8846b8a705557d4caf3fcd2e41e181056076a72",
+      "bytes": 590211,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

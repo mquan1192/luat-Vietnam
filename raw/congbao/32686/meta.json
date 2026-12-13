@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32686",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-70-2020-qh14-32686.htm",
+  "fetched_at": "2026-12-13T05:31:14.101108727Z",
+  "page_sha256": "10adca86e3d8c99117bf90ce4047cc65124078187e3d308fe390a57bf2df7c9a",
+  "attrs": {
+    "Công báo": "1179 + 1180",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "70/2020/QH14",
+    "Trích yếu": "luật Thỏa thuận quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1179-1180-32680.htm",
+  "cong_bao_title": "Công báo số 1179 + 1180 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1179 + 1180_70-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWtE1B_VM88O5n2UqakQyL8VM6lQtRWwTH93OxdtiifuYnm884i-BpgXd0Rn25lG9p_vbFwnNMKloA18JqMiVNQ~~&file_name=2020_1179+%2b+1180_70-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1179 + 1180_70-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWtE1B_VM88O5n2UqakQyL4dgeTxNr4ADwXlA3nGWdoEQXtHl0-Bf4WhQ4k98w4nz-ex1_1J9zL8g4MmU1bleRA~~&file_name=2020_1179+%2b+1180_70-2020-QH14.doc",
+      "path": "raw/congbao/32686/2020_1179---1180_70-2020-QH14.doc",
+      "sha256": "593b68d1c9a6496ffef55b947a3006d2774058bd7143187b69b96f036e451ec2",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

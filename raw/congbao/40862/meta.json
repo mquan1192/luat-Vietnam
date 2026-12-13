@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40862",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2023-qh15-40862.htm",
+  "fetched_at": "2026-12-13T05:29:51.111357812Z",
+  "page_sha256": "8cfecc6220e3afac671068d5f211e633bba1fc1b5392774d59bc31235d35b35f",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/11/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "28/2023/QH15",
+    "Trích yếu": "luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-40860.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2024-01-08",
+  "files": [
+    {
+      "name": "2024_41 + 42_28-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDB1CV46NrH_VxgBPi8OzW3q4d-W9txqg2sreIdAqyLaf3Ovp-OnR9clZw9LggDIe&file_name=2024_41+%2b+42_28-2023-QH15.pdf"
+    },
+    {
+      "name": "2024_41 + 42_28-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDB1CV46NrH_VxgBPi8OzW7WAKxBH6jhQtXRRdVtCke7OakoafRfid2rTHs9tYOGD&file_name=2024_41+%2b+42_28-2023-QH15.doc",
+      "path": "raw/congbao/40862/2024_41---42_28-2023-QH15.doc",
+      "sha256": "8eea6f98130e998645b692cc7c119b43573fe231c67dff12c7672dd575ed55e3",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

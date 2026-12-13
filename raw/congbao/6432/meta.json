@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6432",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2013-qh13-6432.htm",
+  "fetched_at": "2026-12-13T05:36:17.596821718Z",
+  "page_sha256": "6e53e334c054038c3b1ca57d68a748c913240a30b88b415b8feede299cf6fbee",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "49/2013/QH13",
+    "Trích yếu": "Nghị quyết kéo dài thời hạn sử dụng đất trồng cây hàng năm, đất nuôi trồng thủy sản đất làm muối của hộ gia đình, cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-6426.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_409 + 410-49_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRowF5fO6DqzisKau-tMk7GNgTmb2vZW6n4tdZ_ZLvXk_wp5bTJ6grYT80qkbZsIFy&file_name=2013_409+%2b+410-49_2013_QH13.pdf",
+      "path": "raw/congbao/6432/2013_409---410-49_2013_QH13.pdf",
+      "sha256": "0951c1e7d663771303aed8ce980fd4d2efed590fc9824a572d5c4b9d4a4128ca",
+      "bytes": 318281,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32404",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-32404.htm",
+  "fetched_at": "2026-12-13T05:58:16.204217164Z",
+  "page_sha256": "6719dbf1c3c95b37e08d55ab8ba5c44e873c3fb47446cb64c229d040751282cf",
+  "attrs": {
+    "Công báo": "1069 + 1070",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1069-1070-32400.htm",
+  "cong_bao_title": "Công báo số 1069 + 1070 ngày 2020-11-13",
+  "files": [
+    {
+      "name": "2020_1069 + 1070_17-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mZJtmDZ1UpUbNx-3wG-eoIJvJkKRmMO9ZTNT6SIT6LPoHdMf1DmSIJdVvY5qzjzucL8S234-8X6Bxy1qKFp_g~~&file_name=2020_1069+%2b+1070_17-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1069 + 1070_17-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mZJtmDZ1UpUbNx-3wG-ejJsCFOLx_ajEEtUUnILi_FnVWvP9xVXZ7L221iQEGjX-cZTHkxewMKMaaZKHJD-mw~~&file_name=2020_1069+%2b+1070_17-VBHN-VPQH.doc",
+      "path": "raw/congbao/32404/2020_1069---1070_17-VBHN-VPQH.doc",
+      "sha256": "96e1fb0c94ad0cbe92e589e25354ec41d1395745bf02bae26b1794f0aa600c74",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40473",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-40473.htm",
+  "fetched_at": "2026-12-13T05:54:07.043866879Z",
+  "page_sha256": "7a4c93efc0f6448890d4f87e58e3503cf0c2ef6e6883445b9e5287a47a51a558",
+  "attrs": {
+    "Công báo": "1225 + 1226",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "34/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về thí điểm tổ chức mô hình chính quyền đô thị và một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1225-1226-40471.htm",
+  "cong_bao_title": "Công báo số 1225 + 1226 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1225 + 1226_34-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAlbQ3i8SChDQ8DeZpIJ-MyJZfWDFrE-S7NAV6fcRCoKm2gXuSW6kMmgWFkfMwmQC16BJHf1VoXSZ6lwyjvzGkg~~&file_name=2023_1225+%2b+1226_34-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1225 + 1226_34-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAlbQ3i8SChDQ8DeZpIJ-M4fhQwkDkmP4WJOYT5qwIHO0ueCQcmPBM9gU1FAkjiAGRQl98aiEbeItT87DN6Cofg~~&file_name=2023_1225+%2b+1226_34-VBHN-VPQH.doc",
+      "path": "raw/congbao/40473/2023_1225---1226_34-VBHN-VPQH.doc",
+      "sha256": "f293a580266c8ffc61d47fba10082d63b936d8643a6055c834486af1b38353eb",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29517",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-29517.htm",
+  "fetched_at": "2026-12-13T06:00:43.969756525Z",
+  "page_sha256": "93f7a274c62cbf3aa7734d997bb25bf28d4bcb9e8ee172a47f8b1cd5f8db7424",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/07/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-29516.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2019-09-01",
+  "files": [
+    {
+      "name": "2019_687 + 688_11-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXGN5yKI2Us1yid8va3FFm75J25pVXEIWsyOA4B-Dcg6UeusF0n8qehgC0SULMBDM5sNJ8Ltpdo3uW-QXNf4X_w~~&file_name=2019_687+%2b+688_11-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_687 + 688_11-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXGN5yKI2Us1yid8va3FFm_X8CNGv_45ugdMfUd14NJ2rRbRfZuf6Kp2mZvasemETyl2TwJPBfcDQHSuaN69C5w~~&file_name=2019_687+%2b+688_11-VBHN-VPQH.doc",
+      "path": "raw/congbao/29517/2019_687---688_11-VBHN-VPQH.doc",
+      "sha256": "4002c662badba6b58dbd1320be51ca92a94c2da654cf2bbbf746bce5447b42e6",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

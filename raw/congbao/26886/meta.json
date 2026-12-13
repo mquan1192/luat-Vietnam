@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26886",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-22-2018-qh14-26886.htm",
+  "fetched_at": "2026-12-13T05:32:38.237536297Z",
+  "page_sha256": "f4dadb3d018bf1e29965850bb6b8ba45e5f0aafc4bd91c88fbbb8112cedd07e9",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "08/06/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "22/2018/QH14",
+    "Trích yếu": "luật Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-26884.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2018-07-12",
+  "files": [
+    {
+      "name": "2018_773 + 774_22-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL3_ayVemieoAI9X78jiuFzX9dEfOT511kUnDpT_FtTwoCWMoCk6mk2ySBao522AtWm-q7SFFIzvLZEafOUqq0g~~&file_name=2018_773+%2b+774_22-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_773 + 774_22-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL3_ayVemieoAI9X78jiuF1ytoHCtgem2QJw7p5g0VAFLA40LAn2TrWQZyLAoLAnJr0p74veBsjQYzRBCivbeFw~~&file_name=2018_773+%2b+774_22-2018-QH14.doc",
+      "path": "raw/congbao/26886/2018_773---774_22-2018-QH14.doc",
+      "sha256": "07beb6b102e19a84c86e992118980d7d985bf286ae85e406ca349692e086a158",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

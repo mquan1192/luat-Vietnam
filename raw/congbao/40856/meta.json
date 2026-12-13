@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40856",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-27-2023-qh15-40856.htm",
+  "fetched_at": "2026-12-13T05:29:53.112361948Z",
+  "page_sha256": "a83e811a14a7da02b3362c93ae75d434d1f6970ffacefc04dfc65392fa283f84",
+  "attrs": {
+    "Công báo": "37 + 38 , 39 + 40",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/11/2023",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "27/2023/QH15",
+    "Trích yếu": "luật Nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-40854.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2024-01-08",
+  "files": [
+    {
+      "name": "2024_37 + 38_27-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyPWs4VrYAQOljKVAZe4_Ec_-CL5eb5umngmrjh0YCteSkYLA5dLAThNP7iV8h09V&file_name=2024_37+%2b+38_27-2023-QH15.pdf"
+    },
+    {
+      "name": "2024_37 + 38_27-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyPWs4VrYAQOljKVAZe4_EasdqPiwQ6_nYbmJBBo6RCwQvjH4nw3LIAh0cM3fIHMT&file_name=2024_37+%2b+38_27-2023-QH15.doc",
+      "path": "raw/congbao/40856/2024_37---38_27-2023-QH15.doc",
+      "sha256": "94e8883fdff9ef1edf44c98d5aae8c6ceac45a46de1111f4052c6cc204f3c548",
+      "bytes": 1474560,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_39 + 40_27-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyPWs4VrYAQOljKVAZe4_EUnmPppIj4rIhtAsQOZFgFbzYtE5z2acwNuAHCmn9n3R&file_name=2024_39+%2b+40_27-2023-QH15.pdf"
+    },
+    {
+      "name": "2024_39 + 40_27-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyPWs4VrYAQOljKVAZe4_EZP5FTnjPsZhWpn45kz_vnxKPdSU9Ek5-TQQiszMuQ2W&file_name=2024_39+%2b+40_27-2023-QH15.doc",
+      "path": "raw/congbao/40856/2024_39---40_27-2023-QH15.doc",
+      "sha256": "fde46033e621a8c66d5b718d26c2e6c504c58bf6204d42852aa0e65597de0419",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    }
+  ]
+}

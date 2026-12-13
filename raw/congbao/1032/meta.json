@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1032",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-1032.htm",
+  "fetched_at": "2026-12-13T06:06:34.400890467Z",
+  "page_sha256": "27aa0a31330db5980cba0fcdc8283a130e2b95654a7aa35afe5a7b29fda37849",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật thi đua, khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-1030.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_31 + 32-16_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpuPJQB9qgVHYP2M4r3Yfli4JBj4qmK0fPyDtDJP_yWB_NI6sBUosifGCFtNN7xGt&file_name=2014_31+%2b+32-16_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1032/2014_31---32-16_VBHN-VPQH.pdf",
+      "sha256": "19dd052fe132765fb6b84c6cfbcde03f482afa410d95402b41bb6de38ea0fb36",
+      "bytes": 596075,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

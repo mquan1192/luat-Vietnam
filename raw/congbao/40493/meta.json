@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40493",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-40493.htm",
+  "fetched_at": "2026-12-13T05:53:33.034836181Z",
+  "page_sha256": "029e69418a7d886bb39efe36d84831d91462cd21c68a7bcd3746915e45f9106a",
+  "attrs": {
+    "Công báo": "1241 + 1242",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1241-1242-40492.htm",
+  "cong_bao_title": "Công báo số 1241 + 1242 ngày 2023-11-28",
+  "files": [
+    {
+      "name": "2023_1241 + 1242_28-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZgjbgaxpniFhyyiWebTvZeRLNBX7iLUZJGsNhOX0Gcojh-DS6aYAJOcPHilYpVvwCetYDrVnENmLJ131MIjwg~~&file_name=2023_1241+%2b+1242_28-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1241 + 1242_28-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSioEOXcWcJ-9HQDUP5b8b0xI4_yOIIjEhu--WCvmA3_6Q5Fh0Eegp5S0tbPY3u6e_TaCh9POr9u6_BwCyOopaw~~&file_name=2023_1241+%2b+1242_28-VBHN-VPQH.doc",
+      "path": "raw/congbao/40493/2023_1241---1242_28-VBHN-VPQH.doc",
+      "sha256": "f28aa5709ac60ec64d96879d1c363f7f570f91040cab114667cf0a86b9f90c8b",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

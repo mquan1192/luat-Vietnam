@@ -1,0 +1,356 @@
+---
+id: congbao-2973
+so_ky_hieu: "06/VBHN-VPQH"
+loai: "Văn bản hợp nhất"
+co_quan: "VĂN PHÒNG QUỐC HỘI"
+ngay_ban_hanh: 2014-12-11
+nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-2973.htm
+fetched_at: 2026-12-13T06:05:48.508713314+00:00
+---
+
+# Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật thuế tiêu thụ đặc biệt.
+
+| Thuộc tính | Giá trị |
+|---|---|
+| Loại văn bản | Văn bản hợp nhất |
+| Số, ký hiệu | 06/VBHN-VPQH |
+| Cơ quan ban hành | VĂN PHÒNG QUỐC HỘI |
+| Ngày ban hành | 11/12/2014 |
+| Ngày hiệu lực | không nêu |
+| Người ký | NGUYỄN HẠNH PHÚC |
+| Trích yếu | hợp nhất Luật thuế tiêu thụ đặc biệt. |
+
+## Nguồn
+
+- Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-2973.htm> (tải lúc 13/12/2026 13:05 (giờ VN))
+- Đăng trên: [Công báo số 25 + 26 ngày 07/01/2015](https://congbao.chinhphu.vn/cong-bao/25-26-2970.htm)
+- Bản gốc `2015_25 + 26-06_VBHN-VPQH.pdf`: lưu tại `raw/congbao/2973/2015_25---26-06_VBHN-VPQH.pdf`, sha256 `59de5a70d5dfb09b55ad820b82bc6bdc15cbf5508742b4eb8ff7e47e410ef2ef`
+- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+
+## Mục lục
+
+- **Chương I. NHỮNG QUY ĐỊNH CHUNG**
+  - Điều 1. Phạm vi điều chỉnh
+  - Điều 2. Đối tượng chịu thuế
+  - Điều 3. Đối tượng không chịu thuế
+  - Điều 4. Người nộp thuế
+- **Chương II. CĂN CỨ TÍNH THUẾ**
+  - Điều 5. Căn cứ tính thuế
+  - Điều 6. Giá tính thuế4
+  - Điều 7. Thuế suất6
+- **Chương III. HOÀN THUẾ, KHẤU TRỪ THUẾ, GIẢM THUẾ**
+  - Điều 8. Hoàn thuế, khấu trừ thuế
+  - Điều 9. Giảm thuế
+- **Chương IV. ĐIỀU KHOẢN THI HÀNH7**
+  - Điều 10. Hiệu lực thi hành
+  - Điều 11. Hướng dẫn thi hành
+
+## Toàn văn
+
+### Phần mở đầu
+
+Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 08:58:46 +07:00 CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT
+
+Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 ngày 14 tháng 11 năm 2008 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 4 năm 2009, được sửa đổi, bổ sung bởi:
+
+1. Luật số 70/2014/QH13 ngày 26 tháng 11 năm 2014 của Quốc hội sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016;
+
+2. Luật số 71/2014/QH13 ngày 26 tháng 11 năm 2014 của Quốc hội sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
+
+Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
+
+Quốc hội ban hành Luật thuế tiêu thụ đặc biệt1.
+
+### Chương I. NHỮNG QUY ĐỊNH CHUNG
+
+##### Điều 1. Phạm vi điều chỉnh
+
+_06/VBHN-VPQH · Chương I_
+
+Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt có căn cứ ban hành như sau:
+
+“Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12.” Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế có căn cứ ban hành như sau:
+
+“Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015 Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ tính thuế, hoàn thuế, khấu trừ thuế và giảm thuế tiêu thụ đặc biệt.
+
+##### Điều 2. Đối tượng chịu thuế
+
+_06/VBHN-VPQH · Chương I_
+
+1. Hàng hóa:
+
+a) Thuốc lá điếu, xì gà và chế phẩm khác từ cây thuốc lá dùng để hút, hít, nhai, ngửi, ngậm;
+
+b) Rượu;
+
+c) Bia;
+
+d) Xe ô tô dưới 24 chỗ, kể cả xe ô tô vừa chở người, vừa chở hàng loại có từ hai hàng ghế trở lên, có thiết kế vách ngăn cố định giữa khoang chở người và khoang chở hàng;
+
+đ) Xe mô tô hai bánh, xe mô tô ba bánh có dung tích xi lanh trên 125cm3;
+
+e) Tàu bay, du thuyền;
+
+g)2 Xăng các loại;
+
+h) Điều hoà nhiệt độ công suất từ 90.000 BTU trở xuống;
+
+i) Bài lá;
+
+k) Vàng mã, hàng mã.
+
+2. Dịch vụ:
+
+a) Kinh doanh vũ trường;
+
+b) Kinh doanh mát-xa (massage), ka-ra-ô-kê (karaoke);
+
+c) Kinh doanh ca-si-nô (casino); trò chơi điện tử có thưởng bao gồm trò chơi bằng máy giắc-pót (jackpot), máy sờ-lot (slot) và các loại máy tương tự;
+
+d) Kinh doanh đặt cược;
+
+đ) Kinh doanh gôn (golf) bao gồm bán thẻ hội viên, vé chơi gôn;
+
+e) Kinh doanh xổ số.
+
+##### Điều 3. Đối tượng không chịu thuế
+
+_06/VBHN-VPQH · Chương I_
+
+Hàng hóa quy định tại khoản 1 Điều 2 của Luật này không thuộc diện chịu thuế tiêu thụ đặc biệt trong các trường hợp sau:
+
+1. Hàng hóa do cơ sở sản xuất, gia công trực tiếp xuất khẩu hoặc bán, ủy thác cho cơ sở kinh doanh khác để xuất khẩu.
+
+Điểm này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
+
+CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+2. Hàng hóa nhập khẩu bao gồm:
+
+a) Hàng viện trợ nhân đạo, viện trợ không hoàn lại; quà tặng cho cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, đơn vị vũ trang nhân dân, quà biếu, quà tặng cho cá nhân tại Việt Nam theo mức quy định của Chính phủ;
+
+b) Hàng hóa vận chuyển quá cảnh hoặc mượn đường qua cửa khẩu, biên giới Việt Nam, hàng hóa chuyển khẩu theo quy định của Chính phủ;
+
+c) Hàng tạm nhập khẩu, tái xuất khẩu và tạm xuất khẩu, tái nhập khẩu không phải nộp thuế nhập khẩu, thuế xuất khẩu trong thời hạn theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu;
+
+d) Đồ dùng của tổ chức, cá nhân nước ngoài theo tiêu chuẩn miễn trừ ngoại giao; hàng mang theo người trong tiêu chuẩn hành lý miễn thuế; hàng nhập khẩu để bán miễn thuế theo quy định của pháp luật;
+
+3.3 Tàu bay, du thuyền sử dụng cho mục đích kinh doanh vận chuyển hàng hóa, hành khách, khách du lịch và tàu bay sử dụng cho mục đích an ninh, quốc phòng.
+
+4. Xe ô tô cứu thương; xe ô tô chở phạm nhân; xe ô tô tang lễ; xe ô tô thiết kế vừa có chỗ ngồi, vừa có chỗ đứng chở được từ 24 người trở lên; xe ô tô chạy trong khu vui chơi, giải trí, thể thao không đăng ký lưu hành và không tham gia giao thông.
+
+5. Hàng hóa nhập khẩu từ nước ngoài vào khu phi thuế quan, hàng hóa từ nội địa bán vào khu phi thuế quan và chỉ sử dụng trong khu phi thuế quan, hàng hóa được mua bán giữa các khu phi thuế quan với nhau, trừ xe ô tô chở người dưới 24 chỗ.
+
+##### Điều 4. Người nộp thuế
+
+_06/VBHN-VPQH · Chương I_
+
+Người nộp thuế tiêu thụ đặc biệt là tổ chức, cá nhân sản xuất, nhập khẩu hàng hóa và kinh doanh dịch vụ thuộc đối tượng chịu thuế tiêu thụ đặc biệt.
+
+Trường hợp tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu mua hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt của cơ sở sản xuất để xuất khẩu nhưng không xuất khẩu mà tiêu thụ trong nước thì tổ chức, cá nhân có hoạt động kinh doanh xuất khẩu là người nộp thuế tiêu thụ đặc biệt.
+
+Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
+
+CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+### Chương II. CĂN CỨ TÍNH THUẾ
+
+##### Điều 5. Căn cứ tính thuế
+
+_06/VBHN-VPQH · Chương II_
+
+Căn cứ tính thuế tiêu thụ đặc biệt là giá tính thuế của hàng hóa, dịch vụ chịu thuế và thuế suất. Số thuế tiêu thụ đặc biệt phải nộp bằng giá tính thuế tiêu thụ đặc biệt nhân với thuế suất thuế tiêu thụ đặc biệt.
+
+##### Điều 6. Giá tính thuế4
+
+_06/VBHN-VPQH · Chương II_
+
+Giá tính thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ là giá bán ra, giá cung ứng dịch vụ chưa có thuế tiêu thụ đặc biệt, chưa có thuế bảo vệ môi trường và chưa có thuế giá trị gia tăng được quy định như sau:5
+
+1. Đối với hàng hóa sản xuất trong nước là giá do cơ sở sản xuất bán ra.
+
+2. Đối với hàng hóa nhập khẩu là giá tính thuế nhập khẩu cộng với thuế nhập khẩu. Trường hợp hàng hóa nhập khẩu được miễn, giảm thuế nhập khẩu thì giá tính thuế không bao gồm số thuế nhập khẩu được miễn, giảm.
+
+3. Đối với hàng hóa gia công là giá tính thuế của hàng hóa bán ra của cơ sở giao gia công hoặc giá bán của sản phẩm cùng loại hoặc tương đương tại cùng thời điểm bán hàng.
+
+4. Đối với hàng hóa bán theo phương thức trả góp, trả chậm là giá bán theo phương thức bán trả tiền một lần của hàng hóa đó không bao gồm khoản lãi trả góp, lãi trả chậm.
+
+5. Đối với dịch vụ là giá cung ứng dịch vụ của cơ sở kinh doanh. Giá cung ứng dịch vụ đối với một số trường hợp được quy định như sau:
+
+a) Đối với kinh doanh gôn là giá bán thẻ hội viên, giá bán vé chơi gôn bao gồm cả tiền phí chơi gôn và tiền ký quỹ (nếu có);
+
+b) Đối với kinh doanh ca-si-nô, trò chơi điện tử có thưởng, kinh doanh đặt cược là doanh thu từ hoạt động này trừ số tiền đã trả thưởng cho khách;
+
+c) Đối với kinh doanh vũ trường, mát-xa, ka-ra-ô-kê là doanh thu của các hoạt động kinh doanh trong vũ trường, cơ sở kinh doanh mát-xa, ka-ra-ô-kê;
+
+Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại Điều này theo quy định tại điểm d khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
+
+Đoạn này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
+
+CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+6. Đối với hàng hóa, dịch vụ dùng để trao đổi hoặc tiêu dùng nội bộ, biếu, tặng cho là giá tính thuế tiêu thụ đặc biệt của hàng hóa, dịch vụ cùng loại hoặc tương đương tại thời điểm phát sinh các hoạt động này.
+
+Giá tính thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm, được thu (nếu có) mà cơ sở kinh doanh được hưởng.
+
+Giá tính thuế được tính bằng Đồng Việt Nam. Trường hợp người nộp thuế có doanh thu bằng ngoại tệ thì phải quy đổi ngoại tệ ra Đồng Việt Nam theo tỷ giá giao dịch bình quân trên thị trường ngoại tệ liên ngân hàng do Ngân hàng nhà nước Việt Nam công bố tại thời điểm phát sinh doanh thu để xác định giá tính thuế.
+
+Chính phủ quy định cụ thể Điều này.
+
+##### Điều 7. Thuế suất6
+
+_06/VBHN-VPQH · Chương II_
+
+Thuế suất thuế tiêu thụ đặc biệt đối với hàng hóa, dịch vụ được quy định theo Biểu thuế tiêu thụ đặc biệt sau đây:
+
+BIỂU THUẾ TIÊU THỤ ĐẶC BIỆT STT
+
+Hàng hóa, dịch vụ
+
+I
+
+Hàng hóa Thuốc lá điếu, xì gà và các chế phẩm khác từ cây thuốc lá Thuế suất (%) Từ ngày 01 tháng 01 năm 2016 đến hết ngày 31 tháng 12 năm 2018 Từ ngày 01 tháng 01 năm 2019 Rượu
+
+a) Rượu từ 20 độ trở lên Từ ngày 01 tháng 01 năm 2016 đến hết ngày 31 tháng 12 năm 2016 Từ ngày 01 tháng 01 năm 2017 đến hết ngày 31 tháng 12 năm 2017 Từ ngày 01 tháng 01 năm 2018 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016.
+
+CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+STT
+
+Hàng hóa, dịch vụ Thuế suất (%)
+
+b) Rượu dưới 20 độ Từ ngày 01 tháng 01 năm 2016 đến hết ngày 31 tháng 12 năm 2017 Từ ngày 01 tháng 01 năm 2018 Bia Từ ngày 01 tháng 01 năm 2016 đến hết ngày 31 tháng 12 năm 2016 Từ ngày 01 tháng 01 năm 2017 đến hết ngày 31 tháng 12 năm 2017 Từ ngày 01 tháng 01 năm 2018 Xe ô tô dưới 24 chỗ
+
+a) Xe ô tô chở người từ 9 chỗ trở xuống, trừ loại quy định tại điểm 4đ, 4e và 4g của Biểu thuế quy định tại Điều này Loại có dung tích xi lanh từ 2.000 cm3 trở xuống Loại có dung tích xi lanh trên 2.000 cm3 đến 3.000 cm3 Loại có dung tích xi lanh trên 3.000 cm3
+
+b) Xe ô tô chở người từ 10 đến dưới 16 chỗ, trừ loại quy định tại điểm 4đ, 4e và 4g của Biểu thuế quy định tại Điều này
+
+c) Xe ô tô chở người từ 16 đến dưới 24 chỗ, trừ loại quy định tại điểm 4đ, 4e và 4g của Biểu thuế quy định tại Điều này
+
+d) Xe ô tô vừa chở người, vừa chở hàng, trừ loại quy định tại điểm 4đ, 4e và 4g của Biểu thuế quy định tại Điều này Bằng 70% mức thuế suất
+
+đ) Xe ô tô chạy bằng xăng kết hợp năng lượng điện, năng lượng sinh học, trong đó tỷ trọng xăng sử dụng không quá áp dụng cho xe cùng loại 70% số năng lượng sử dụng.
+
+quy định tại điểm 4a, 4b, CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+STT
+
+Hàng hóa, dịch vụ
+
+e) Xe ô tô chạy bằng năng lượng sinh học Thuế suất (%) 4c và 4d của Biểu thuế quy định tại Điều này Bằng 50% mức thuế suất áp dụng cho xe cùng loại quy định tại điểm 4a, 4b, 4c và 4d của Biểu thuế quy định tại Điều này
+
+g) Xe ô tô chạy bằng điện Loại chở người từ 9 chỗ trở xuống Loại chở người từ 10 đến dưới 16 chỗ Loại chở người từ 16 đến dưới 24 chỗ Loại thiết kế vừa chở người, vừa chở hàng Xe mô tô hai bánh, xe mô tô ba bánh có dung tích xi lanh trên 125 cm3 Tàu bay Du thuyền Xăng các loại
+
+a) Xăng
+
+b) Xăng E5
+
+c) Xăng E10 Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống Bài lá Vàng mã, hàng mã CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+STT
+
+Hàng hóa, dịch vụ Thuế suất (%)
+
+II
+
+Dịch vụ Kinh doanh vũ trường Kinh doanh mát-xa, ka-ra-ô-kê Kinh doanh ca-si-nô, trò chơi điện tử có thưởng Kinh doanh đặt cược Kinh doanh gôn Kinh doanh xổ số
+
+### Chương III. HOÀN THUẾ, KHẤU TRỪ THUẾ, GIẢM THUẾ
+
+##### Điều 8. Hoàn thuế, khấu trừ thuế
+
+_06/VBHN-VPQH · Chương III_
+
+1. Người nộp thuế tiêu thụ đặc biệt được hoàn thuế đã nộp trong các trường hợp sau:
+
+a) Hàng tạm nhập khẩu, tái xuất khẩu;
+
+b) Hàng hóa là nguyên liệu nhập khẩu để sản xuất, gia công hàng xuất khẩu;
+
+c) Quyết toán thuế khi sáp nhập, hợp nhất, chia, tách, giải thể, phá sản, chuyển đổi sở hữu, chuyển đổi doanh nghiệp, chấm dứt hoạt động có số thuế nộp thừa;
+
+d) Có quyết định hoàn thuế của cơ quan có thẩm quyền theo quy định của pháp luật và trường hợp hoàn thuế tiêu thụ đặc biệt theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+Việc hoàn thuế tiêu thụ đặc biệt theo quy định tại điểm a và điểm b khoản này chỉ thực hiện đối với hàng hóa thực tế xuất khẩu.
+
+2. Người nộp thuế sản xuất hàng hóa thuộc đối tượng chịu thuế tiêu thụ đặc biệt bằng nguyên liệu đã nộp thuế tiêu thụ đặc biệt nếu có chứng từ hợp pháp thì được khấu trừ số thuế đã nộp đối với nguyên liệu khi xác định số thuế tiêu thụ đặc biệt phải nộp ở khâu sản xuất.
+
+Chính phủ quy định cụ thể Điều này.
+
+CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+##### Điều 9. Giảm thuế
+
+_06/VBHN-VPQH · Chương III_
+
+Người nộp thuế sản xuất hàng hóa thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, tai nạn bất ngờ được giảm thuế.
+
+Mức giảm thuế được xác định trên cơ sở tổn thất thực tế do thiên tai, tai nạn bất ngờ gây ra nhưng không quá 30% số thuế phải nộp của năm xảy ra thiệt hại và không vượt quá giá trị tài sản bị thiệt hại sau khi được bồi thường (nếu có).
+
+### Chương IV. ĐIỀU KHOẢN THI HÀNH7
+
+##### Điều 10. Hiệu lực thi hành
+
+_06/VBHN-VPQH · Chương IV_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 4 năm 2009; các quy định đối với mặt hàng rượu và bia có hiệu lực thi hành từ ngày 01 tháng 01 năm 2010.
+
+Điều 2 của Luật số 70/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt, có hiệu lực kể từ ngày 01 tháng 01 năm 2016 quy định như sau:
+
+“Điều 2 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2016.”
+
+Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015 quy định như sau:
+
+“Điều 6
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015.
+
+2. Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại:
+
+a) Điều 8 và khoản 3 Điều 9 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13;
+
+b) Khoản 1 Điều 6 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13;
+
+c) Khoản 3 Điều 7 của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13;
+
+d) Điều 6 của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12;
+
+đ) Khoản 3 Điều 9 và Điều 14 của Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11;
+
+e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
+
+3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13.
+
+4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
+
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 25 + 26/Ngày 07-01-2015
+
+2. Bãi bỏ các quy định tại Luật thuế tiêu thụ đặc biệt số 05/1998/QH10; Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt số 08/2003/QH11;
+
+Điều 1 của Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt và
+
+Luật thuế giá trị gia tăng số 57/2005/QH11, trừ các quy định đối với mặt hàng rượu và bia tiếp tục có hiệu lực thi hành đến hết ngày 31 tháng 12 năm 2009.
+
+##### Điều 11. Hướng dẫn thi hành
+
+_06/VBHN-VPQH · Chương IV_
+
+Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật này; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
+
+VĂN PHÒNG QUỐC HỘI
+
+XÁC THỰC VĂN BẢN HỢP NHẤT
+
+Số: 06/VBHN-VPQH Hà Nội, ngày 11 tháng 12 năm 2014 CHỦ NHIỆM Nguyễn Hạnh Phúc

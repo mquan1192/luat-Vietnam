@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40450",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-40450.htm",
+  "fetched_at": "2026-12-13T05:54:37.466408937Z",
+  "page_sha256": "1eacca0e66188f2c29050ac1f7cde38737474fc81c8d6dd97d615acd47806061",
+  "attrs": {
+    "Công báo": "1213 + 1214",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1213-1214-40447.htm",
+  "cong_bao_title": "Công báo số 1213 + 1214 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1213 + 1214_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuSxkkXHID-Scp9iSxQxQLzySS32YzwZdlv-Sn1PbksfH9BdgnvFPdnyGiqjlCyn3zXnNmLlbru1h6W6NG4P0Ag~~&file_name=2023_1213+%2b+1214_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1213 + 1214_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuSxkkXHID-Scp9iSxQxQL70nmFMtaxDYO3JBBFjb3iwMAY4NAuuBFmwh3lz4H3Z502BXQplG8BUb7dfi6OoHZg~~&file_name=2023_1213+%2b+1214_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/40450/2023_1213---1214_06-VBHN-VPQH.doc",
+      "sha256": "4a678938f548ec64471e53b16e5b8b5957977cfcc00e3e669c91f778abae4165",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

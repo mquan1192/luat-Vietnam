@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "38299",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-12-2022-qh15-38299.htm",
+  "fetched_at": "2026-12-13T05:30:30.543142978Z",
+  "page_sha256": "79a049885a76bb172b2442d26adb4ba08b4f2cd3ea0f44e0fa029d1371534c62",
+  "attrs": {
+    "Công báo": "907 + 908 , 909 + 910",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/11/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "12/2022/QH15",
+    "Trích yếu": "luật Dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-38296.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2022-12-15",
+  "files": [
+    {
+      "name": "2022_907 + 908_12-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAkOt4FdGdOqHqxKerD1WaqoGs5RNpAjUhB1KGozCPI0UsvIF3XbLy0cIyTy4N0HmGpj_dBIyQGRfSb9FAHrJQ~~&file_name=2022_907+%2b+908_12-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_907 + 908_12-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAkOt4FdGdOqHqxKerD1We-9lRaB_00BJKvkC6oi-g95g4OwEpQEuKHN8EHc_naR62dY4JYMFzv0Asxt0DKIZQ~~&file_name=2022_907+%2b+908_12-2022-QH15.doc",
+      "path": "raw/congbao/38299/2022_907---908_12-2022-QH15.doc",
+      "sha256": "0ad1549439a6009007eae0ec04e86754e404e1f8a3ff44f4c6a994599ae9b706",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_909 + 910_12-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAkOt4FdGdOqHqxKerD1Wa0Hyui8W5iCFfiphl5eO8Yi_90WhTs5Ai3Qb-5ovRB_dz5SW8vwl9KdyQ3ilgiFpg~~&file_name=2022_909+%2b+910_12-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_909 + 910_12-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAkOt4FdGdOqHqxKerD1WRrKrgqhFagta1vUy6Xe5MrBBSRBvaNlFQ3PFDA54V4xKXWeTcywiGl6vwJpIhNZog~~&file_name=2022_909+%2b+910_12-2022-QH15.doc",
+      "path": "raw/congbao/38299/2022_909---910_12-2022-QH15.doc",
+      "sha256": "bb90551efa07837b1a5e7c790cc2199c08aa5834f7dd28cccd2b94db35e44ab7",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

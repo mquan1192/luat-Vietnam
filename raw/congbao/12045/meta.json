@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12045",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-12045.htm",
+  "fetched_at": "2026-12-13T06:05:59.411223649Z",
+  "page_sha256": "5f1480a2c4f9925714fee13384ac427dfa3bda3e2871716b5e29d41baaaedc81",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/07/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-12043.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2014-08-01",
+  "files": [
+    {
+      "name": "2014_727 + 728-04_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDD1TEX9DMVIy6ZZ9nloflCPF_n0H4FS0g2YGkw6KogFI9eBVFB425GoplIlwgxK_&file_name=2014_727+%2b+728-04_VBHN-VPQH.pdf",
+      "path": "raw/congbao/12045/2014_727---728-04_VBHN-VPQH.pdf",
+      "sha256": "6db0ba500fd128a5e19f8f88e9ccb49c3608936179bf4ff54e53541eeaf0ee0a",
+      "bytes": 1119916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

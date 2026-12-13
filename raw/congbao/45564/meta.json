@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45564",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-73-2025-qh15-45564.htm",
+  "fetched_at": "2026-12-13T05:27:35.852817986Z",
+  "page_sha256": "9dddd260ff3c6a0655063582e0cc01fbde00297980f999764c7741052cddc1a2",
+  "attrs": {
+    "Công báo": "967 + 968",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "73/2025/QH15",
+    "Trích yếu": "luật Nhà giáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/967-968-45558.htm",
+  "cong_bao_title": "Công báo số 967 + 968 ngày 2025-07-24",
+  "files": [
+    {
+      "name": "2025_967 + 968_73-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRohSPeFoE3DPLfUxVq-2MVOe_lCbk_rO1jhOGz0m80BTnF0_5tkex0SX_C1ttu5HvisCVFhajytS5fK3pi6MoBQ~~&file_name=2025_967+%2b+968_73-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_967 + 968_73-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRohSPeFoE3DPLfUxVq-2MVNEKfLM9MOKRl3lsuVp0Sn-WxclAl3GZoRW4jgJEahAYai-MZQ449aIrSXi0eBda7A~~&file_name=2025_967+%2b+968_73-2025-QH15.doc",
+      "path": "raw/congbao/45564/2025_967---968_73-2025-QH15.doc",
+      "sha256": "10066fbb1e23fb45ca32f48f9ce5e952b29813ddb49000983a126b449bbb2b4f",
+      "bytes": 577024,
+      "content_type": "application/msword"
+    }
+  ]
+}

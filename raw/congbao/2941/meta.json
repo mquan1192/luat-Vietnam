@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2941",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-2941.htm",
+  "fetched_at": "2026-12-13T06:05:49.522619856Z",
+  "page_sha256": "0c553c8f7513263095ce15eeeafd4dd6ab0ff7d82dd0a0e4d8c59627c2740e81",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-2933.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2015-01-06",
+  "files": [
+    {
+      "name": "2015_23 + 24-08_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMAehb5LWNF7QHN0rqyqiWxCHEAGGSvkmU0YUxuMQv92KXY-934-x80ilJJp_XG9D&file_name=2015_23+%2b+24-08_VBHN-VPQH.pdf",
+      "path": "raw/congbao/2941/2015_23---24-08_VBHN-VPQH.pdf",
+      "sha256": "fb92f88d227b090c43a5314bfa8dc48c11f861afee33edf6df4e7201ddc35aee",
+      "bytes": 938505,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42941",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-15-vbhn-vpqh-42941.htm",
+  "fetched_at": "2026-12-13T05:51:31.169542275Z",
+  "page_sha256": "0ff824eaf23da8af885610d561a20c4d3c8abc95f4f9f74698a271c2975af7d6",
+  "attrs": {
+    "Công báo": "1163 + 1164",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "15/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1163-1164-42940.htm",
+  "cong_bao_title": "Công báo số 1163 + 1164 ngày 2024-10-28",
+  "files": [
+    {
+      "name": "2024_1163 + 1164_15-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROtyfUuD-_Lq4wHJK2lL8qvMGyGCEY_fgLX8g9GftYtGSlRGVVxFxjj08hFCWzfgoYMPxG1RUOd0NFD94_IebXQ~~&file_name=2024_1163+%2b+1164_15-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1163 + 1164_15-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROtyfUuD-_Lq4wHJK2lL8qvZ8PkFd08ZqkyrDZjV5zGClMIkjm1D4CDMCIUpzay95ffNYTo-UgoxH27xVC4T29A~~&file_name=2024_1163+%2b+1164_15-VBHN-VPQH.doc",
+      "path": "raw/congbao/42941/2024_1163---1164_15-VBHN-VPQH.doc",
+      "sha256": "3578c1b7db64061eacc1b3f27f78e0f1e23fa30f716e599ad3155c742ccbbee2",
+      "bytes": 245760,
+      "content_type": "application/msword"
+    }
+  ]
+}

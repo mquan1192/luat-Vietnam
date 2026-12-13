@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42949",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-42949.htm",
+  "fetched_at": "2026-12-13T05:51:15.969661685Z",
+  "page_sha256": "5cfc5e1e047128923e32b1e0a72e38b7c1d9c74fa9f3e92748d6c1d02512a548",
+  "attrs": {
+    "Công báo": "1169 + 1170 , 1171 + 1172",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật An toàn, vệ sinh lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1169-1170-42947.htm",
+  "cong_bao_title": "Công báo số 1169 + 1170 ngày 2024-10-29",
+  "files": [
+    {
+      "name": "2024_1169 + 1170_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WYV2HWniR7t14pYnf71OH8Dv_lKEYzZEmm-QYxMEDNGxC9nqDwCqsoaU_Rth17Tbbt_l-fKdJpOxvvUXuVXXg~~&file_name=2024_1169+%2b+1170_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/42949/2024_1169---1170_14-VBHN-VPQH.doc",
+      "sha256": "0263a538aa83f7e2af230c9a61a62fa02b5320866588d4833e8c5fe4ad389351",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1169 + 1170_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WYV2HWniR7t14pYnf71OFO8tB9K-IrAjEkDGt2DE5YMV4E8nMnP7Uwrsnv7MTkD5ORzkvJo76lVH7W2AqA8dA~~&file_name=2024_1169+%2b+1170_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1171 + 1172_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WYV2HWniR7t14pYnf71ODaZVRFcgZAnmGwbBLaUd_KWhkystLp0WS8j_AVkVvT05vlWtWtpU0J6s771m0WvMg~~&file_name=2024_1171+%2b+1172_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1171 + 1172_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WYV2HWniR7t14pYnf71OMtaC_Vj4r9ukxcpf9ADhvZs2_nLdzcrihX8SyOl7YSUVnDICE1LUGuK-nMjg2M9Aw~~&file_name=2024_1171+%2b+1172_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/42949/2024_1171---1172_14-VBHN-VPQH.doc",
+      "sha256": "7e2a80a0d4945ddc4e293dba0569c12df6933cb13cadcef93e5e4ce315c5cf48",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

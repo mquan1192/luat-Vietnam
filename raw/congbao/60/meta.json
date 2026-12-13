@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "60",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-46-2010-qh12-60.htm",
+  "fetched_at": "2026-12-13T05:37:49.801025318Z",
+  "page_sha256": "67347ad04b24eedcc61565f12cab62857749b27ed57fe702f1f352e0d6f6b88f",
+  "attrs": {
+    "Công báo": "564 + 565",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "46/2010/QH12",
+    "Trích yếu": "Luật Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/564-565-2989.htm",
+  "cong_bao_title": "Công báo số 564 + 565 ngày 2010-09-25",
+  "files": [
+    {
+      "name": "2010_564 + 565-46_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRym9UcBcISJjrQTxPTxSdiAdBwpBObvjjO9uqoVVZCwZCklvdu82iA1XtMaVuLCJy&file_name=2010_564+%2b+565-46_2010_QH12.pdf",
+      "path": "raw/congbao/60/2010_564---565-46_2010_QH12.pdf",
+      "sha256": "9d2c09bafb43d2a3e46beea4b48056cb16d8f23c28d9addb695fd8bca80513a7",
+      "bytes": 343003,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41398",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-47-vbhn-vpqh-41398.htm",
+  "fetched_at": "2026-12-13T05:52:50.840870322Z",
+  "page_sha256": "fdfd64351ee2e7e4c066567d5da23b4b0c5ca31c8d0684bacfc6daa02ee616cc",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "47/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-41396.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2024-03-10",
+  "files": [
+    {
+      "name": "2024_395 + 396_47-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHZIuRqTcXydVhLxL3FuMxnfKnS7-gPDatLYlJW2anISEk_QxvQ_p_dfoG4mlASE6M3BwljSG9hO5-cR_QFimfQ~~&file_name=2024_395+%2b+396_47-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_395 + 396_47-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHZIuRqTcXydVhLxL3FuMxjV0zRjHolqrx7ni7y44nhXhL-YwzuA5RHjEWH85Yv_a_8pak6NDkGXgdafZ0bYdHQ~~&file_name=2024_395+%2b+396_47-VBHN-VPQH.doc",
+      "path": "raw/congbao/41398/2024_395---396_47-VBHN-VPQH.doc",
+      "sha256": "3dfc04422eae24e20e940e9c12a43a1d645ec05c1dd03ed96d862989cdf9a1ad",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

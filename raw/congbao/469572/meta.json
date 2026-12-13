@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469572",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-107-vbhn-vpqh-469572.htm",
+  "fetched_at": "2026-12-13T05:38:48.827023170Z",
+  "page_sha256": "d42594326d1aad9270e4cff0bdb7f35796a273dc16cf462fa96cc67aae455a83",
+  "attrs": {
+    "Công báo": "297",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "19/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "107/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xuất cảnh, nhập cảnh của công dân Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-47216.htm",
+  "cong_bao_title": "Công báo số 297 ngày 2026-05-31",
+  "files": [
+    {
+      "name": "2026_297_107/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWs4UrPJbWPnFHNuuRQPcgZIAtEGkuHIXYZn4z4JqoPvvMt_ybR71IlvEZwaLABe2QNQ~~&file_name=2026_297_107%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469572/2026_297_107-VBHN-VPQH.docx",
+      "sha256": "1a997104c07208bc0cde70fe1287a792bc64e3efe86169ba0049ac281fa731e3",
+      "bytes": 99845,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_297_107/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWs3khnssdin6oFuQcIZHgyUMtwDu4wJ8L7m6yXFfJvrximzI8yV7BGtveE07NszFkng~~&file_name=2026_297_107%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

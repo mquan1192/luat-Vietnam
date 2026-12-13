@@ -1,0 +1,68 @@
+{
+  "mode": "solo",
+  "language": "vi",
+  "approver": "user",
+  "kb_root": "kb",
+  "projects_root": "projects",
+  "qkb_command": "python -E -s -B .qkb/engine/scripts/qkb.py",
+  "work_folder": ".qkb/work",
+  "requests_folder": ".qkb/work/requests",
+  "locks_folder": ".qkb/work/locks",
+  "staging_folder": ".qkb/work/staging",
+  "request_prefixes": [
+    "REQ-"
+  ],
+  "version_file": "kb/VERSION",
+  "changelog_file": "kb/CHANGELOG.md",
+  "policy_file": "",
+  "glossary_files": [],
+  "languages": {
+    "kb_content": "vi"
+  },
+  "project_scopes": {
+    "luat/van-ban": [
+      "kb/luat/van-ban/",
+      "kb/luat/shared/"
+    ]
+  },
+  "default_scope": "luat/van-ban",
+  "search": {
+    "read_paths": [
+      "kb/"
+    ],
+    "never_read": [
+      "projects/",
+      ".qkb/work/",
+      "raw/",
+      "data/",
+      "target/"
+    ]
+  },
+  "issue_id_patterns": [
+    "OPEN-\\d+",
+    "OP-\\d+"
+  ],
+  "source_labels": true,
+  "ask_first": [
+    "policy finding",
+    "conflict or reversed user decision",
+    "deletion or loosened rule",
+    "permissions or settings",
+    "unclear source",
+    "very large change"
+  ],
+  "hooks": {
+    "mode": "on",
+    "route": true,
+    "route_keywords": [
+      "luật",
+      "nghị định",
+      "thông tư",
+      "pháp lệnh",
+      "văn bản hợp nhất",
+      "công báo"
+    ],
+    "route_id_patterns": [],
+    "guard": false
+  }
+}

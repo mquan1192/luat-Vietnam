@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15507",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2014-qh13-15507.htm",
+  "fetched_at": "2026-12-13T05:35:57.594882869Z",
+  "page_sha256": "a5a64f75ea55d6f25150a92badbe0376582dd8e1145c7c4559666172398de1ab",
+  "attrs": {
+    "Công báo": "1163+1164",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "57/2014/QH13",
+    "Trích yếu": "Luật tổ chức Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11631164-15505.htm",
+  "cong_bao_title": "Công báo số 1163+1164 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1163+1164-57_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV4_E_wSS3e7R0El7SWFpo7pgVqNWUiOj2aEP8nVqn1Kt505CPHIuAJHQXJJJUCeDt0sD9vChvfvXzOvT87KRVA~~&file_name=2014_1163%2b1164-57_2014_QH13.pdf",
+      "path": "raw/congbao/15507/2014_1163-1164-57_2014_QH13.pdf",
+      "sha256": "7b01aa971c355d8f5285f476152de759273c5dfbb958c37ec0ced66003a468e1",
+      "bytes": 580514,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

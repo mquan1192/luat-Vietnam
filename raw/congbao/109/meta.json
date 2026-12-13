@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "109",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-08-2012-qh13-109.htm",
+  "fetched_at": "2026-12-13T05:34:37.218976948Z",
+  "page_sha256": "816902fa79c6c37f4939b009e339cfe77fe3ba694d86f73b530ea5ac23e0352b",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "08/2012/QH13",
+    "Trích yếu": "giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-16441.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2012-08-04",
+  "files": [
+    {
+      "name": "2012_473 + 474-08_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgjUvAGDfR_o-OnkNYPyGT46XKd5u34OyJUWLaN2JRkGRtahSh6fzi0_SmBpJdnxZ&file_name=2012_473+%2b+474-08_2012_QH13.pdf",
+      "path": "raw/congbao/109/2012_473---474-08_2012_QH13.pdf",
+      "sha256": "85ea5a040d383e5d7b44fa2e6c641b1b12f3466c8ac60d74f07a58e3f411065f",
+      "bytes": 444073,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

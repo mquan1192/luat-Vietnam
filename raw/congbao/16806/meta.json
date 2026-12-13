@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16806",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-16806.htm",
+  "fetched_at": "2026-12-13T06:07:13.533870240Z",
+  "page_sha256": "484b1b39f55f938e0ab8d360fbc5265e6965fb81eda3433571ab68823ec8150f",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bầu cử đại biểu Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-16805.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2012-09-27",
+  "files": [
+    {
+      "name": "2012_605 + 606-03_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvID0W7QH1rRhYenYBk9fkGoRK2JvKYlKj0LTFRI8M5LytiF3ndHTHg1TKDNL1OmI&file_name=2012_605+%2b+606-03_VBHN-VPQH.pdf",
+      "path": "raw/congbao/16806/2012_605---606-03_VBHN-VPQH.pdf",
+      "sha256": "803bf262433c93f9eb787d2dc24e97fe13d87fb8a1ed67feccdfd2a50644219a",
+      "bytes": 440603,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

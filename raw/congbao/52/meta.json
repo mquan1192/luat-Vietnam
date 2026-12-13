@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "52",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-58-2010-qh12-52.htm",
+  "fetched_at": "2026-12-13T05:37:36.840860041Z",
+  "page_sha256": "a7f879a4d8b516a9c09e6b1c0e7dfa96e2b2f00715b7215e8bc256d71ed7991d",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "15/11/2010",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "58/2010/QH12",
+    "Trích yếu": "Luật viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-8864.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2011-04-01",
+  "files": [
+    {
+      "name": "2011_165 + 166-58_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Ntm_UqWkAI31iNepsRvqMnJShe_NI9Nt7cH8pGmclNgXXxA8LFxJTyMWhAk1yUw&file_name=2011_165+%2b+166-58_2010_QH12.pdf",
+      "path": "raw/congbao/52/2011_165---166-58_2010_QH12.pdf",
+      "sha256": "a390a8e90a9c5e776e4f857b2eaa3960c40f4f3997df263025a0dea05a6cd4a7",
+      "bytes": 380429,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

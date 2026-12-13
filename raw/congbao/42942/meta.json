@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42942",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-42942.htm",
+  "fetched_at": "2026-12-13T05:51:29.209872062Z",
+  "page_sha256": "2d9bc9010b946226ee2b58e78ab49ad0a2ca54fe3d5858d832c659a0a4308437",
+  "attrs": {
+    "Công báo": "1163 + 1164",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Người cao tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1163-1164-42940.htm",
+  "cong_bao_title": "Công báo số 1163 + 1164 ngày 2024-10-28",
+  "files": [
+    {
+      "name": "2024_1163 + 1164_16-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02nq11HHs7Mt6wfaFOkVaiyIS9VI1FswkDkyJDeyAIPv5X9Ep67_JGlbDZlXxfiCJAji9SH22YNXpbcgWQRxdQ~~&file_name=2024_1163+%2b+1164_16-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1163 + 1164_16-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02nq11HHs7Mt6wfaFOkVaogmrS8qnopfJxsl1to-FI-KoNYDBz5yE_vYpEeWLXuIgqRKLsedFSOlin7Y3jOLAA~~&file_name=2024_1163+%2b+1164_16-VBHN-VPQH.doc",
+      "path": "raw/congbao/42942/2024_1163---1164_16-VBHN-VPQH.doc",
+      "sha256": "10f98fd3836cbadbee22b89bbf92abe280e92de1e0cf2185bc742194f385c5eb",
+      "bytes": 163840,
+      "content_type": "application/msword"
+    }
+  ]
+}

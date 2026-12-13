@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469201",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-71-vbhn-vpqh-469201.htm",
+  "fetched_at": "2026-12-13T05:40:08.243167680Z",
+  "page_sha256": "eb4f25cc2596fa14e3562fb5baa0733bf1ee963d6c5a8505faa1158f9edd0464",
+  "attrs": {
+    "Công báo": "199",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "71/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xuất cảnh, nhập cảnh của công dân Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-47115.htm",
+  "cong_bao_title": "Công báo số 199 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_199_71/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuNiLOM982rLRKwU0-BeAUtHv1Lf0QMNtmujjvcn_dmI2JLOfnHAFHIzX4p_XF0avXg~~&file_name=2026_199_71%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469201/2026_199_71-VBHN-VPQH.docx",
+      "sha256": "a361f6daad18a0921efd8b473ecab1d685448d9017f838437972df5e6ce26ffe",
+      "bytes": 167164,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_199_71/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuP5J2N4SO0Cjxdoms7xRnTMvyRhSVVyqeJfPmEG3zbpQ8q8Dz8fJ_H7MEy41nx8D0Q~~&file_name=2026_199_71%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

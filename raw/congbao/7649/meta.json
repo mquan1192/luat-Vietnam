@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "7649",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-51-2014-qh13-7649.htm",
+  "fetched_at": "2026-12-13T05:36:03.633335865Z",
+  "page_sha256": "2d36408e8c348369a8769092a1aaae35558e62c87f05fa4fc484f94ba60f4518",
+  "attrs": {
+    "Công báo": "683 + 684 , 685 + 686",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "51/2014/QH13",
+    "Trích yếu": "Luật phá sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-11702.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2014-07-17",
+  "files": [
+    {
+      "name": "2014_683 + 684-51_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUnScCtq8-IsZfAnL2PhCPW2fgtD_hFUtBasfGS8nJ0XJc5sOcXiyHw3sZjL_6lei&file_name=2014_683+%2b+684-51_2014_QH13.pdf",
+      "path": "raw/congbao/7649/2014_683---684-51_2014_QH13.pdf",
+      "sha256": "5d40232a2b6cd01b66c82fb5c060b2ed481a4f88e07e6efd57c7275f52527dae",
+      "bytes": 741447,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_685 + 686-51_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2TbPZAsQZvOIyDD7R2ws858yQMqOriz6MHyk2Y1fVxbclqa9XygBOrL-gg57iAVQ&file_name=2014_685+%2b+686-51_2014_QH13.pdf"
+    }
+  ]
+}

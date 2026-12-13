@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37510",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-08-2022-qh15-37510.htm",
+  "fetched_at": "2026-12-13T05:30:44.326229482Z",
+  "page_sha256": "ff0c3d59b0f3fb5c8353e357d2c2efdb4783d7ffc1d5d8c5519bd560f5453d5f",
+  "attrs": {
+    "Công báo": "575 + 576 , 577 + 578",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "08/2022/QH15",
+    "Trích yếu": "luật Kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-37508.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2022-07-17",
+  "files": [
+    {
+      "name": "2022_575 + 576_08-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuZNmP5xRJX1SmVYWbx2sTK-JpzX2wEKZMXAv61U4KrDCRSkBIVWiOGChlP0ADkRvXtAm50E-7VupQiUwfyu4Q~~&file_name=2022_575+%2b+576_08-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_575 + 576_08-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuZNmP5xRJX1SmVYWbx2seyF6ExMtGKNaoePIRoeRIJeBblKkXE2AbvFyn944aytXIJ4aqA7xg1PCAziTxuB2w~~&file_name=2022_575+%2b+576_08-2022-QH15.doc",
+      "path": "raw/congbao/37510/2022_575---576_08-2022-QH15.doc",
+      "sha256": "06313b733ceb72e2d08eb51bf44c82b47337baafe736f6a2e112cb57a612b36c",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_577 + 578_08-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuZNmP5xRJX1SmVYWbx2sYH7CfBrrERUfkz1oEISaPhg_OV6niVTgBRW2hnKCutMToRG1w9lv-JCK4rzb4gaHA~~&file_name=2022_577+%2b+578_08-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_577 + 578_08-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtuZNmP5xRJX1SmVYWbx2sd5NnuGJnLTpXpzI8-AgoG5s1Ox7qDJON2S9KprjqXMA8QCFtGfZ9gA8iMZ4NfRYSQ~~&file_name=2022_577+%2b+578_08-2022-QH15.doc",
+      "path": "raw/congbao/37510/2022_577---578_08-2022-QH15.doc",
+      "sha256": "5578f2f6d92734dab85f9b2c2d8dd3d258f6ebf7bf550158e077145b51ec5fd7",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

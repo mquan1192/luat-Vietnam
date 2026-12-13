@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46185",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-146-vbhn-vpqh-46185.htm",
+  "fetched_at": "2026-12-13T05:43:43.555947208Z",
+  "page_sha256": "3ad175a53dd7c080bbcd370323d110d1eb4df06937e73c36ba96d3e7cd4921c1",
+  "attrs": {
+    "Công báo": "1367 + 1368",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Sinh Nhật Tân - Lê Quang Tùng",
+    "Số, ký hiệu": "146/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Thủ tục bắt giữ tàu bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm",
+  "cong_bao_title": "Công báo số 1367 + 1368 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1367 + 1368_146-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX2c3wD7Df-abfdLvvAJKrVa5MyhzmLKFBPHANaxkDWBL6m0GZ3PMxDGCsaFIOU68X5cioS-Wmf6BXVgKpjqxzQ~~&file_name=2025_1367+%2b+1368_146-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1367 + 1368_146-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX2c3wD7Df-abfdLvvAJKrXtJPZ5X_JDOUUmkGeFxdXip0PDFMJ90x8atcsIkgpWVY0K1yU1lZRPuvL9ikm2llQ~~&file_name=2025_1367+%2b+1368_146-VBHN-VPQH.doc",
+      "path": "raw/congbao/46185/2025_1367---1368_146-VBHN-VPQH.doc",
+      "sha256": "3e5bf373ac4c34fdae7b19b91bedf95d004a5fa43de5398bc75fb94c516c1dff",
+      "bytes": 604672,
+      "content_type": "application/msword"
+    }
+  ]
+}

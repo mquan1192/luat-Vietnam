@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38331",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-38331.htm",
+  "fetched_at": "2026-12-13T05:56:39.489230319Z",
+  "page_sha256": "f5a8a5d6f84f215477d0a3167338b4d9d2ad271102e250c3aa743fcbecfbe98f",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế tiêu thụ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-38330.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2022-12-21",
+  "files": [
+    {
+      "name": "2022_931 + 932_08-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3zmp6v-GVBruGXFLqTr1kmBdI4S3Hpd-s-S2SrEdE0ZkAEK3jBDQFDhnA1SA-ijhDS0K0fGxOav-Q_2gAiRcfA~~&file_name=2022_931+%2b+932_08-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_931 + 932_08-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3zmp6v-GVBruGXFLqTr1ko6ibDRF-o8V2dWluVdyJtkNvFXyydmcsZfAvr76wluMGxcObxDIyHtBJeKe0NEUjQ~~&file_name=2022_931+%2b+932_08-VBHN-VPQH.doc",
+      "path": "raw/congbao/38331/2022_931---932_08-VBHN-VPQH.doc",
+      "sha256": "a001000d0bf51bc139ddd956a82c3eae6d23c6804fd6e7e61dd5cc308b9215ee",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

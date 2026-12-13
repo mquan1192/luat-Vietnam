@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5041",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-40-2013-qh13-5041.htm",
+  "fetched_at": "2026-12-13T05:36:23.606322621Z",
+  "page_sha256": "9d22c9b2c9454d07b0b543bff1cb3346b9a026ba17524d08c4116359b4f8a4b0",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "22/11/2013",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "40/2013/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của luật phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-11025.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1005+1006-40_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9m_pd0IcTQOo1uSsoWRDRbdZEOt6DNZgGX_QqyK3ZvsaxI0XqUsJ-4dFKJXIqHo&file_name=2013_1005%2b1006-40_2013_QH13.pdf",
+      "path": "raw/congbao/5041/2013_1005-1006-40_2013_QH13.pdf",
+      "sha256": "121917fc96ea47e006305b72e943f12b3a68c95b904d40dbca0f81f4139ead70",
+      "bytes": 345254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

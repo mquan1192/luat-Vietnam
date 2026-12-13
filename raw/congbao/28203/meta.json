@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28203",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-45-vbhn-vpqh-28203.htm",
+  "fetched_at": "2026-12-13T06:02:22.263881139Z",
+  "page_sha256": "88e41f3e8c9b321172d65d2a0982014acec6eb671759ddef2c56b1a472c182d2",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "45/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống bệnh truyền nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-28199.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_109 + 110_45-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHfrIlh_8yu4dmZ2SqKVJWxPXfIBDslom9ZcmxWYhvE6ONHLlJIomOnCxQyK0Ennk2IR3OTNJdA4EM1RBtRuf4w~~&file_name=2019_109+%2b+110_45-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_109 + 110_45-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHfrIlh_8yu4dmZ2SqKVJW-mYWJ55T8NjUGXrs8VthosGA2exVC5JRBbfiFXwRZLyRxY7mIXBUdnedS9r9wg-nw~~&file_name=2019_109+%2b+110_45-VBHN-VPQH.doc",
+      "path": "raw/congbao/28203/2019_109---110_45-VBHN-VPQH.doc",
+      "sha256": "498e6e80c10dab9106bd0aa7b89e91578bcde2f5005669d837d44262e1ac0291",
+      "bytes": 3522560,
+      "content_type": "application/msword"
+    }
+  ]
+}

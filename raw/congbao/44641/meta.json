@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44641",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-51-vbhn-vpqh-44641.htm",
+  "fetched_at": "2026-12-13T05:47:46.755761095Z",
+  "page_sha256": "92e230af4d407e6678b0f101fc8bd2e33f7d7c26ff1d4a88887fd70385cef266",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/03/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "51/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-44638.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2025-04-07",
+  "files": [
+    {
+      "name": "2025_623 + 624_51-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdEveloSDZzyYOswvigNwftvXS_eHh8sE3JXCxDfdfv1PteqbjZjmXA93R4JD_vGFhwLltlaLrvSru0O2gNdzng~~&file_name=2025_623+%2b+624_51-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_623 + 624_51-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdEveloSDZzyYOswvigNwfo9xjVlVxK3TW_KcEglOwpKg6YetKUjSDJOCXILf9w4X4DQnpnCO7pGkrCb7u6NThA~~&file_name=2025_623+%2b+624_51-VBHN-VPQH.doc",
+      "path": "raw/congbao/44641/2025_623---624_51-VBHN-VPQH.doc",
+      "sha256": "891359cd72ab1386363876445a79ce05fa67370e8364fdfc44eb912fcbd95795",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

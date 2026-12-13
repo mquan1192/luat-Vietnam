@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25839",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-25839.htm",
+  "fetched_at": "2026-12-13T06:03:49.151681928Z",
+  "page_sha256": "1a35d3c7d5cf52dc984049a5354331d47b1941e032c84125ee82a9c62d855c5c",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-25836.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2018-02-08",
+  "files": [
+    {
+      "name": "2018_363 + 364_17-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRae_SpK7PsnDpDVqUbAZvuuop7MZFkMoXL1L1qdiFQdK9DQg3uWTBW3ClcSPrjH41ZvTe9CKZe6I9PcQcvcC1aQ~~&file_name=2018_363+%2b+364_17-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_363 + 364_17-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRae_SpK7PsnDpDVqUbAZvumKwCah8is2h45AX5_uXySX0WBPJPWNzzEmg5fL27GwE3eeFSRhhxy4tvZtWqXnH7w~~&file_name=2018_363+%2b+364_17-VBHN-VPQH.doc",
+      "path": "raw/congbao/25839/2018_363---364_17-VBHN-VPQH.doc",
+      "sha256": "5ca125feddd0025df2223452d4a6e033869959da7f8496deb95bd74c781db6e8",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

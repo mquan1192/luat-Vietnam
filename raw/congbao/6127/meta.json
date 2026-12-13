@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6127",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm",
+  "fetched_at": "2026-12-13T05:36:04.595521522Z",
+  "page_sha256": "5f2146f66e3849c827eebb5ebd298ebd67e38df0cf113d87035b72c28f3af146",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "52/2014/QH13",
+    "Trích yếu": "Luật hôn nhân và gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-11691.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2014-07-16",
+  "files": [
+    {
+      "name": "2014_681 + 682-52_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3OkgmrnbMGzRip1ourwpg3g_jWZ9pKz-_hesCW6Rq9EqMtbpZXiwzincgrtBgonu&file_name=2014_681+%2b+682-52_2014_QH13.pdf",
+      "path": "raw/congbao/6127/2014_681---682-52_2014_QH13.pdf",
+      "sha256": "4b878d5f7f9fe2df14ece0eb5476029b763e6c966cca79c6c39b0078498354f9",
+      "bytes": 621405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

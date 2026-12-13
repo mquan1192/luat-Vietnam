@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469208",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-78-vbhn-vpqh-469208.htm",
+  "fetched_at": "2026-12-13T05:39:53.201886155Z",
+  "page_sha256": "0c3978560ca1861c662501d97b0d5440273f56e99ffbefe6fe098f8a15e1dff2",
+  "attrs": {
+    "Công báo": "203",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "78/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-47119.htm",
+  "cong_bao_title": "Công báo số 203 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_203_78/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuBgyEc6RPtJHEC9Y1VpELBhx1_f85r9WmopPoorvLBL0-84WATt33TWXQp0zCQL-3w~~&file_name=2026_203_78%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469208/2026_203_78-VBHN-VPQH.docx",
+      "sha256": "72e193d7d53de0fa03616f55c5f0626f29c00acdcd9a91810f2d32e9114c7423",
+      "bytes": 145441,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_203_78/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuKSyVreH9p8q2aT_6023hohaU01CRh365mi4wYLMtmf0k1lQqCCC4s4CDb-V3lO5Qg~~&file_name=2026_203_78%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

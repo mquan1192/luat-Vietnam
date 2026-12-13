@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42555",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm",
+  "fetched_at": "2026-12-13T05:29:38.990475578Z",
+  "page_sha256": "408526063a7b5f768a91fd99f503eff69e8b5e6d06f63926ab7ce42cfafb098e",
+  "attrs": {
+    "Công báo": "977 + 978 , 979 + 980",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/06/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "36/2024/QH15",
+    "Trích yếu": "luật Trật tự, an toàn giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-42551.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2024-08-24",
+  "files": [
+    {
+      "name": "2024_977 + 978_36-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqEEZj10DnAgmEzVotcjKthlQgUaXUzwIIrgwe4Iv3TG3kdGGWXLJaUUEDGW4p1MV6LC29uftgiqKneiAm7oKeQ~~&file_name=2024_977+%2b+978_36-2024-QH15.doc",
+      "path": "raw/congbao/42555/2024_977---978_36-2024-QH15.doc",
+      "sha256": "f18b2a6f5928711caf24d8524016fdb98511b6565ef2255c4dd8bdeaaa840b88",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_977 + 978_36-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqEEZj10DnAgmEzVotcjKtvVjXWGNdhQzj3djgbypsBV-buBwqNfMJTrVbNT73dkmO4d6rdPpBkA5KrXF5kVG2Q~~&file_name=2024_977+%2b+978_36-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_979 + 980_36-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqEEZj10DnAgmEzVotcjKtqDhcfaTqW5HBq6Iv1jrURtDveLPgkLHDkeYRWs9cqf5Y4m7Ke1vCn8w4iT6hBHkLw~~&file_name=2024_979+%2b+980_36-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_979 + 980_36-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqEEZj10DnAgmEzVotcjKtrLiHFUCou8sddv0HzNDCm_N3Kgyub8cXvLtbvO04M-jTsGabVpFuQEUZ0jguoK3eg~~&file_name=2024_979+%2b+980_36-2024-QH15.doc",
+      "path": "raw/congbao/42555/2024_979---980_36-2024-QH15.doc",
+      "sha256": "974dc25f6f46c34a60d14c878ab38a77fa731f8efc83cfa277e7b8d0cbf61cbe",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

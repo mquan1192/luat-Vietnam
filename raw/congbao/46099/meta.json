@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46099",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-128-vbhn-vpqh-46099.htm",
+  "fetched_at": "2026-12-13T05:44:38.395917894Z",
+  "page_sha256": "fea2ccdcbe28beb9573b0e7e47c00d636043c0ecf255ea35bd75a7b07fd6e54b",
+  "attrs": {
+    "Công báo": "1315 + 1316",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "28/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Quốc Hưng - Lê Quang Tùng",
+    "Số, ký hiệu": "128/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết ban hành Nội quy kỳ họp Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1315-1316-46098.htm",
+  "cong_bao_title": "Công báo số 1315 + 1316 ngày 2025-09-12",
+  "files": [
+    {
+      "name": "2025_1315 + 1316_128-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUqWDx15m6pyiS0aHigJrY3pijIEoDL6s9X2EM9rxsRktFUSeFDAP9Qlkr5wWVjJNpNQLu6X2u3qgV2p15AfoAQ~~&file_name=2025_1315+%2b+1316_128-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1315 + 1316_128-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUqWDx15m6pyiS0aHigJrY8NgNjTPz76dorzN2TS3_7mX0lt1YDFYfghkOHFd5kfcHefsfoCTseRi70EgmSptvg~~&file_name=2025_1315+%2b+1316_128-VBHN-VPQH.doc",
+      "path": "raw/congbao/46099/2025_1315---1316_128-VBHN-VPQH.doc",
+      "sha256": "143956ba87654207a56a62cf8fa77404d51082ef2f80280f0e6da7ac02e12b6f",
+      "bytes": 903168,
+      "content_type": "application/msword"
+    }
+  ]
+}

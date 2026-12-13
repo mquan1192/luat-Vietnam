@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2987",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-vpqh-2987.htm",
+  "fetched_at": "2026-12-13T06:05:43.515778211Z",
+  "page_sha256": "b59f7addc735d5da11a2e1d5ca8102db99beb323055460d0cfb2b1db904b6e24",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "13/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-2979.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_29 + 30-13_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZSgu7xMSH7yYL_8nISc6M9vHAKgqgTZVb7g7FX2jonrijQHF8Ts9jROyNH-XpIZ1&file_name=2015_29+%2b+30-13_VBHN-VPQH.pdf",
+      "path": "raw/congbao/2987/2015_29---30-13_VBHN-VPQH.pdf",
+      "sha256": "4e17860cccb7648cb105a8fbb952df4f1c1bb9e57089290359dea94d2a29c4d9",
+      "bytes": 421281,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8237",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-73-2014-qh13-8237.htm",
+  "fetched_at": "2026-12-13T05:34:21.744955511Z",
+  "page_sha256": "4ae08182fc66de5fa23f25ab9df5f862fa09d3608075d77dd0b5fa68ce2d62f5",
+  "attrs": {
+    "Công báo": "1177+1178",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "73/2014/QH13",
+    "Trích yếu": "Luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11771178-15638.htm",
+  "cong_bao_title": "Công báo số 1177+1178 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1177+1178-73_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrHZgwn691bDs3TsWaHIG_8_YekGdolvT9-ovDvnww_X6N6lFlJUJoJ5cSElZfJcR&file_name=2014_1177%2b1178-73_2014_QH13.pdf",
+      "path": "raw/congbao/8237/2014_1177-1178-73_2014_QH13.pdf",
+      "sha256": "27bf0a7985c29ec1746396cc16ee792043cc8863648eeb1d6231777202f4b3f0",
+      "bytes": 924262,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

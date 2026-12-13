@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33463",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-33463.htm",
+  "fetched_at": "2026-12-13T05:57:27.966026870Z",
+  "page_sha256": "f9a982062855a718c8693214269c9ef64441f8f3e3249427a038580b49a67259",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "34/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-33460.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2021-03-28",
+  "files": [
+    {
+      "name": "2021_479 + 480_34-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaFFbjlYdW0XXiMmaXyfOBjpJPkS6Dp3n_SLh19FVYZmESEi4olsIJN_c9XJRwttI_dswwniyrF4-SGRyRpxPOA~~&file_name=2021_479+%2b+480_34-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_479 + 480_34-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaFFbjlYdW0XXiMmaXyfOBhlhefBcT3Kqeal5QKxFKeYkUlFh9_Jsj0ZWbs-7Gw_BQuNL5PZ7drsB4DDfwtyCig~~&file_name=2021_479+%2b+480_34-VBHN-VPQH.doc",
+      "path": "raw/congbao/33463/2021_479---480_34-VBHN-VPQH.doc",
+      "sha256": "f0399bc58f46f5a178e95ab09c37dc957bef30e010205b57108395430bf8974a",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

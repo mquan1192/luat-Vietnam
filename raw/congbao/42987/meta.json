@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42987",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-42987.htm",
+  "fetched_at": "2026-12-13T05:50:31.590040788Z",
+  "page_sha256": "a1d48768764a803a4dd4c1d63368e5b617c030ee8351e06b1c0a56310c149174",
+  "attrs": {
+    "Công báo": "1195 + 1196",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kinh doanh bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1195-1196-42986.htm",
+  "cong_bao_title": "Công báo số 1195 + 1196 ngày 2024-10-31",
+  "files": [
+    {
+      "name": "2024_1195 + 1196_28-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitztgRBr7r0fEsabIvt3XvEW34tMvqGHvWM3wUfzwIwBgo8npCzydsfxwNSDPZcsSWAuYM6obsBCtRpG3a9RuQ~~&file_name=2024_1195+%2b+1196_28-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1195 + 1196_28-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitztgRBr7r0fEsabIvt3XhKPQtc4YtLYqnEPMlq3rFxqgJCzlXW58RSJGPcesznJLCB_ObvsRP-wgyVWUa7lAA~~&file_name=2024_1195+%2b+1196_28-VBHN-VPQH.doc",
+      "path": "raw/congbao/42987/2024_1195---1196_28-VBHN-VPQH.doc",
+      "sha256": "91b612af113c2bc39591e839fdf90de1f1b6ec0c41d7046650b078993c611287",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469188",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-58-vbhn-vpqh-469188.htm",
+  "fetched_at": "2026-12-13T05:40:36.209930702Z",
+  "page_sha256": "f0834bbae6228e21d0130b77755e5ee6d10483ecf65e864c0da5549c9127a196",
+  "attrs": {
+    "Công báo": "194",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "58/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/194-47110.htm",
+  "cong_bao_title": "Công báo số 194 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_194_58/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9ADSH-zL70L9caIRLF1RnhImQVHOur0oZpgO1pK3X1cE_MC1Oo5alB651DmyBjRGOEw~~&file_name=2026_194_58%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469188/2026_194_58-VBHN-VPQH.docx",
+      "sha256": "0e55fddb8937fab2776d103fe7d90abf544e9adaff516aa3e989d1deb1d49c44",
+      "bytes": 96987,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_194_58/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9ADF8CSqcamQpoz62mvpFOk2FZyf1WYx893gi7EbHVv2Uka_nfwxTUYSWOvLqqGLjKw~~&file_name=2026_194_58%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

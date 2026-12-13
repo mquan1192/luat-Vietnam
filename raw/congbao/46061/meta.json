@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46061",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-119-vbhn-vpqh-46061.htm",
+  "fetched_at": "2026-12-13T05:44:56.767016302Z",
+  "page_sha256": "23792e4e6c49e1b8e2592ce699ef0aad7d6f6144ee6459a19267393181a6f6df",
+  "attrs": {
+    "Công báo": "1303 + 1304",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Văn Cường - Lê Quang Tùng",
+    "Số, ký hiệu": "119/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phá sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1303-1304-46060.htm",
+  "cong_bao_title": "Công báo số 1303 + 1304 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1303 + 1304_119-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYkXlXtMEmHLFRqSdPaHe4fxWC9IaT4aByOaoqPrVErqp2fI_HXknXlx_beFA36JqYBIvB5oduk7j5NA4JaJC6Q~~&file_name=2025_1303+%2b+1304_119-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1303 + 1304_119-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYkXlXtMEmHLFRqSdPaHe4eG-LXNs9GgT8vAUInai6HA_pt39lYjD7fesqeP1lRox2Eutaz4D28JnQnL3uISu0A~~&file_name=2025_1303+%2b+1304_119-VBHN-VPQH.doc",
+      "path": "raw/congbao/46061/2025_1303---1304_119-VBHN-VPQH.doc",
+      "sha256": "09b9ddf58399d85628a636ce5ff57b73178db5c4aa32b295876bb12a18eb90c4",
+      "bytes": 508416,
+      "content_type": "application/msword"
+    }
+  ]
+}

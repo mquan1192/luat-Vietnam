@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469534",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-07-2026-qh16-469534.htm",
+  "fetched_at": "2026-12-13T05:24:33.610545771Z",
+  "page_sha256": "65c7e49b5e16e2d2e8644ef75f9d9e685b85975a2e9ee206d2f95343be0c4ccd",
+  "attrs": {
+    "Công báo": "286",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/04/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "07/2026/QH16",
+    "Trích yếu": "Luật Tín ngưỡng, tôn giáo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/286-47205.htm",
+  "cong_bao_title": "Công báo số 286 ngày 2026-05-27",
+  "files": [
+    {
+      "name": "2026_286_07/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHrDeggv8ecu2g23wsbYpL9OL3siJ_sueM6VHYFQJrN4efIjvL6B4jQiZ0cyH5HKJY8Y7TKT_xO53eak2Dn0Ssw~~&file_name=2026_286_07%2f2026%2fQH16.docx",
+      "path": "raw/congbao/469534/2026_286_07-2026-QH16.docx",
+      "sha256": "5f5ba1ec9d6a007c8313bb1bc0168cedc0beed7c05d2ba591c8f1d723b221edf",
+      "bytes": 100922,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_286_07/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHrDeggv8ecu2g23wsbYpLwgznYC3BfZOJvqjxauvk4sjysGpbbUIPNr2zQfH39AKGafr0ekvTHidZf6xrBLQUQ~~&file_name=2026_286_07%2f2026%2fQH16.pdf"
+    }
+  ]
+}

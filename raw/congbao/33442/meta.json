@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33442",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-33442.htm",
+  "fetched_at": "2026-12-13T05:57:46.948177458Z",
+  "page_sha256": "767869bfcc8f1f75af64985684d7f3b027efd9c074e8d0c4b4ee4df4b5758579",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "26/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Biên giới quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-33440.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2021-03-25",
+  "files": [
+    {
+      "name": "2021_469 + 470_26-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGOCgLS2Qckga02t9TKRzhlOxODm_emKwAAJ6IdtYAgS0sNChPBE-YXKCaLrMneBYJ84A_oYTABHDP-FATlH7qg~~&file_name=2021_469+%2b+470_26-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_469 + 470_26-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGOCgLS2Qckga02t9TKRzhgGca4hKxNSxZqgXNhxQBEzMU-J-622QZAO6EiTRXnqjjLoNVJSoO-8nhvFipveHCQ~~&file_name=2021_469+%2b+470_26-VBHN-VPQH.doc",
+      "path": "raw/congbao/33442/2021_469---470_26-VBHN-VPQH.doc",
+      "sha256": "40272dee27f26b9b23e8eb4d3e3c9f24366c6bee4acf18e9d37f2533540a59e9",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

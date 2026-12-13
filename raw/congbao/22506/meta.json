@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22506",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-btc-22506.htm",
+  "fetched_at": "2026-12-13T05:35:39.574627681Z",
+  "page_sha256": "636d8a9c614e48a403473b7776a502c1b10ba731c4ce78f1bbdb14ee0a217b5e",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/03/2017",
+    "Ngày hiệu lực": "20/04/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "20/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Khoản 2 Điều 8 Thông tư số 195/2015/TT-BTC ngày 24/11/2015 của Bộ Tài chính (đã được sửa đổi, bổ sung theo Thông tư số 130/2016/TT-BTC ngày 12/8/2016 của Bộ Tài chính)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-22503.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2017-03-28",
+  "files": [
+    {
+      "name": "20_2017_TT-BTC(17021).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAlkB6pURg_42F3rGubFQL34n08fJtygmbqDaYZvd2dYycaumC2Tmm0ExAmG5MX3a&file_name=20_2017_TT-BTC(17021).pdf",
+      "path": "raw/congbao/22506/20_2017_TT-BTC-17021-.pdf",
+      "sha256": "ee26f61fa028ae5aa207ed8f4dbc7eb5c9cbcc1107ea3db508b0ed9783196d42",
+      "bytes": 307519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28568",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-28568.htm",
+  "fetched_at": "2026-12-13T06:01:58.310435242Z",
+  "page_sha256": "3c0a9816686df3dc616d664e3463fb4d4bb40b421d8afcc03ca979277ac7c704",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "23/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-28566.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2019-03-10",
+  "files": [
+    {
+      "name": "2019_285 + 286_23-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp6H7OsGlGwN4co1gqoJtTW1my3XAAUJHOm6iBROAxZmnDpY1UyYp1sjxgYfXO78Ymck1WeNl_PBLV-eBNpYyHQ~~&file_name=2019_285+%2b+286_23-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_285 + 286_23-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp6H7OsGlGwN4co1gqoJtTVQka3aXLwCZ4FfYJoiC7nv-pzJUjakZpz6d8yh0ap5WGzq_FdH8w5HXDNE9if7KKQ~~&file_name=2019_285+%2b+286_23-VBHN-VPQH.doc",
+      "path": "raw/congbao/28568/2019_285---286_23-VBHN-VPQH.doc",
+      "sha256": "6009839b13c4f48d9c8eb8d058cf275dc9ce97beb9577cc110907302876ce893",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

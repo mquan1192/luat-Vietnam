@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32460",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-32460.htm",
+  "fetched_at": "2026-12-13T05:57:53.983602518Z",
+  "page_sha256": "f81134e434d9c4936e787af2c20966eb7d4c558a35029084e0d563d3b57c2541",
+  "attrs": {
+    "Công báo": "1097 + 1098",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "24/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tổ chức Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1097-1098-32458.htm",
+  "cong_bao_title": "Công báo số 1097 + 1098 ngày 2020-11-22",
+  "files": [
+    {
+      "name": "2020_1097 + 1098_24-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCtPYv-aQxbY4R9ttkzC33IdMZ40XyNalvampfhcrpG7nqUO-HP_Nr_XafJ6ZQvf5Mn2Bm1tf20EcYetoLw_8tg~~&file_name=2020_1097+%2b+1098_24-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1097 + 1098_24-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCtPYv-aQxbY4R9ttkzC33Ij0ln2kmUJ0eYADrKQmvejRkC-F2i4BqImEH1-i-qsLEcmH304ElZOtDBsO1hKAJg~~&file_name=2020_1097+%2b+1098_24-VBHN-VPQH.doc",
+      "path": "raw/congbao/32460/2020_1097---1098_24-VBHN-VPQH.doc",
+      "sha256": "0f209c92d6a5e6d76a4ee5754e85f77f7b1595c725cf91a24d867fe9efb5a5a6",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

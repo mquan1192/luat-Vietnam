@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28565",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-28565.htm",
+  "fetched_at": "2026-12-13T06:02:00.217416445Z",
+  "page_sha256": "f485cff8033c7cbebd92ba404138bbb283725b5270f3474a96338b247f744e29",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "22/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-28562.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2019-03-10",
+  "files": [
+    {
+      "name": "2019_283 + 284_22-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa8SXNa5fciJLV8igcwH_p_9Yzz_qWDetJxCN05dzFZpHUWU9M8CVnxdA7967RojT3WrAzn__ZI-dDc1bThLahw~~&file_name=2019_283+%2b+284_22-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_283 + 284_22-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa8SXNa5fciJLV8igcwH_p6w0qcumnPijdBz-P-cpo2-9SKkbCrfas4jXPtthDQdMDQGUu3AdAXA1Spzk2RTmeQ~~&file_name=2019_283+%2b+284_22-VBHN-VPQH.doc",
+      "path": "raw/congbao/28565/2019_283---284_22-VBHN-VPQH.doc",
+      "sha256": "a597e8ad4527ebe796e425a34fd91a20f816df5c540727ac33ebc3b99f330676",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

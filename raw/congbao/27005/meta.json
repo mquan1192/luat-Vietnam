@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27005",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-27005.htm",
+  "fetched_at": "2026-12-13T06:03:17.570950424Z",
+  "page_sha256": "74ed93bacb75034d32e1285faf02cede6efe76dd239c10d370a8af0c519085d8",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-27003.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2018-08-04",
+  "files": [
+    {
+      "name": "2018_829 + 830_07-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAwO73qSHb82uFCw55dJE_cXNNd35Gh6j-RR5rmSKiAsq6PADFXWSUUHrtGoZ_FDawebR1NVf_aFTC0Sj49rWg~~&file_name=2018_829+%2b+830_07-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_829 + 830_07-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAwO73qSHb82uFCw55dJEyEBJVsLgdeySXOLoE-kLuTzgJOdzNTYr_T0uugcqGuCkhdoiuZt0x9P16SPQHXxyA~~&file_name=2018_829+%2b+830_07-VBHN-VPQH.doc",
+      "path": "raw/congbao/27005/2018_829---830_07-VBHN-VPQH.doc",
+      "sha256": "cd9afa90a3e3d463f383e3b6a5e38b521089076d06019d01ae27cd67b94eae4a",
+      "bytes": 745984,
+      "content_type": "application/msword"
+    }
+  ]
+}

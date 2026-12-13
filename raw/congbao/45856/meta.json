@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45856",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-62-vbhn-vpqh-45856.htm",
+  "fetched_at": "2026-12-13T05:47:11.632785622Z",
+  "page_sha256": "e40ba5942e279ea4e0cbb2e2aab9af39572051760638dc78697bb77186371b4d",
+  "attrs": {
+    "Công báo": "1097 + 1098",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "62/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1097-1098-45854.htm",
+  "cong_bao_title": "Công báo số 1097 + 1098 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1097 + 1098_62-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzK4JRdKZL2uJfdC3VeADxameW4vrD2ruDm_ebS-HeGKZXeTK3VO5ApNOrT78YAypOz3mN9JRuas-gFZ03slNSw~~&file_name=2025_1097+%2b+1098_62-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1097 + 1098_62-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzK4JRdKZL2uJfdC3VeADxSlIcyihTwEIkotvhUiBd0fOW9YMKWf-BjT0WLEYyt_dfdKFtZGrl5ulkHrwlUizlg~~&file_name=2025_1097+%2b+1098_62-VBHN-VPQH.doc",
+      "path": "raw/congbao/45856/2025_1097---1098_62-VBHN-VPQH.doc",
+      "sha256": "6e57d8a5e17f59991d03c860cac0b85a1a30e115dc48ba85ed6d6b7314b05f33",
+      "bytes": 782848,
+      "content_type": "application/msword"
+    }
+  ]
+}

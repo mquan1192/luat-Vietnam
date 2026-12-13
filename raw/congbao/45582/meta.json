@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45582",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-95-2025-qh15-45582.htm",
+  "fetched_at": "2026-12-13T05:26:41.581941097Z",
+  "page_sha256": "8ccdd8c4df046c03a2bc62e61f831180044052ff645d6893e84675e2cc0685dd",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "95/2025/QH15",
+    "Trích yếu": "luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-45574.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2025-07-24",
+  "files": [
+    {
+      "name": "2025_971 + 972_95-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR71xOaa7MEYi-1EDOgc2JBfh6yrCTJTvaMOhJ2VpfItkNH_6cUD01b2pNl3DhH_lFGAClYxOLRVRYkBmEnYrqcg~~&file_name=2025_971+%2b+972_95-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_971 + 972_95-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR71xOaa7MEYi-1EDOgc2JBUyz0Hgv8dYTgG2ufQQ8_F4QJ_WTKcd5ApzVVHMI4nC-ijH7dlwl1LNoSCzAlVqFnQ~~&file_name=2025_971+%2b+972_95-2025-QH15.doc",
+      "path": "raw/congbao/45582/2025_971---972_95-2025-QH15.doc",
+      "sha256": "22ee7487da0e0425cab3003e5111f8c189eba61ea0ad0bc91dcaec211e828c56",
+      "bytes": 697344,
+      "content_type": "application/msword"
+    }
+  ]
+}

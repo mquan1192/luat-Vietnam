@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21842",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-21842.htm",
+  "fetched_at": "2026-12-13T06:04:52.124864397Z",
+  "page_sha256": "021df63d7b750a4b38d9bc5dc0e804d23fe19277585b5807a58472a4cdbe6f85",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/12/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về miễn thuế sử dụng đất nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-21841.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2017-01-13",
+  "files": [
+    {
+      "name": "04_VBHN-VPQH(16323).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL8WAIXbrj17et6a0WElw6GOJ5eY8uEVR-WsIUiWoAW9Q4KHE_c_GCQFJrY9aSHpb&file_name=04_VBHN-VPQH(16323).pdf",
+      "path": "raw/congbao/21842/04_VBHN-VPQH-16323-.pdf",
+      "sha256": "7624e32ec0c60756364035d91cf06c6459eb28034d7b4445ab5b028fa2a7e3e0",
+      "bytes": 317234,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

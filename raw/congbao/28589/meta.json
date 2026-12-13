@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28589",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-vpqh-28589.htm",
+  "fetched_at": "2026-12-13T06:01:38.330279866Z",
+  "page_sha256": "ca69bb09a63b61199454214737bec3e357ee231ad069bb9e66a34c63e5a2e311",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "39/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-28587.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2019-03-12",
+  "files": [
+    {
+      "name": "2019_295 + 296_39-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR378gi2auGPtTXZCsQjNSmj-7w3sZEYv-fQSi7wOzbIHAPgdcUw9oFEvkTah_XMyaw1CA82p56q0QS_vy0-IxkQ~~&file_name=2019_295+%2b+296_39-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_295 + 296_39-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR378gi2auGPtTXZCsQjNSmsFXyBiPdNpjFbZM4OEQr77hNIGnayZ1HYGrfZ1OkG1UyV7CUcuf9aKUw0GZp6rSpA~~&file_name=2019_295+%2b+296_39-VBHN-VPQH.doc",
+      "path": "raw/congbao/28589/2019_295---296_39-VBHN-VPQH.doc",
+      "sha256": "a0dab352e5f5c0d9f3ccf313adb07428afc4b8a40b7a49a23affb6b4b975d3a8",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

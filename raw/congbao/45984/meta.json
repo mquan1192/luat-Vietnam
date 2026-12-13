@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45984",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-90-vbhn-vpqh-45984.htm",
+  "fetched_at": "2026-12-13T05:46:08.119383565Z",
+  "page_sha256": "c91939da2ff82f36cb5824f5d25e5e862c63e0f9d4cefa5ca5f2311eb09d9b90",
+  "attrs": {
+    "Công báo": "1247 + 1248",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Quốc Hưng - Lê Quang Tùng",
+    "Số, ký hiệu": "90/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công đoàn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1247-1248-45981.htm",
+  "cong_bao_title": "Công báo số 1247 + 1248 ngày 2025-09-06",
+  "files": [
+    {
+      "name": "2025_1247 + 1248_90-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRySu1lAN8kEFG_Bq6BSAthkJHkI0T17jmL-RZ4Otz3lyG8axb9LWxz8rPSg-xswit_NfnzDu-2fcu3n61XdT9tA~~&file_name=2025_1247+%2b+1248_90-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1247 + 1248_90-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRySu1lAN8kEFG_Bq6BSAthjCWGUTHp4S-som6Xre5e4YPO3tl7hKQN65-War8D4t4k4L9VexD-qTlCVofLaik8A~~&file_name=2025_1247+%2b+1248_90-VBHN-VPQH.doc",
+      "path": "raw/congbao/45984/2025_1247---1248_90-VBHN-VPQH.doc",
+      "sha256": "3b53e064e5d00085847d5187a08f678a2b2cbea7601e86b5c82e561bc6be5b04",
+      "bytes": 611328,
+      "content_type": "application/msword"
+    }
+  ]
+}

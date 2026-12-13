@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46177",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-139-vbhn-vpqh-46177.htm",
+  "fetched_at": "2026-12-13T05:43:55.552777502Z",
+  "page_sha256": "04463b7ba648d6a18c8defb3df685aa45e8f7d0d4fa951c3a86392b23d848af3",
+  "attrs": {
+    "Công báo": "1363 + 1364",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Xuân Sang - Lê Quang Tùng",
+    "Số, ký hiệu": "139/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1363-1364-46174.htm",
+  "cong_bao_title": "Công báo số 1363 + 1364 ngày 2025-09-21",
+  "files": [
+    {
+      "name": "2025_1363 + 1364_139-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpIMof7GUQqUyzIkGfc0ghU6EpEum-WP2B8qUFFUm9JyRa5Jla-LDDLPEp6i4GdZtl9MUwM4mvMVTP2UDPz1t8A~~&file_name=2025_1363+%2b+1364_139-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1363 + 1364_139-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpIMof7GUQqUyzIkGfc0ghbOUXunzqSTFqEPy-hH1mEQD7zJfX5BYwBl1yino6kppLhkIDgWr6L-SxptPPgJWUw~~&file_name=2025_1363+%2b+1364_139-VBHN-VPQH.doc",
+      "path": "raw/congbao/46177/2025_1363---1364_139-VBHN-VPQH.doc",
+      "sha256": "b6ca4ec755f273814d175a95a0c4b15dc200df35aaa76340e6714a6546e42e3e",
+      "bytes": 686592,
+      "content_type": "application/msword"
+    }
+  ]
+}

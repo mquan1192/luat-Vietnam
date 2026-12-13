@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45881",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-77-vbhn-vpqh-45881.htm",
+  "fetched_at": "2026-12-13T05:46:42.501597380Z",
+  "page_sha256": "1500f2ede4b611cebf3f3f29530846a9ebc66f2678154160d839fed777eafeb9",
+  "attrs": {
+    "Công báo": "1113 + 1114",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "77/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Sử dụng năng lượng tiết kiệm và hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1113-1114-45877.htm",
+  "cong_bao_title": "Công báo số 1113 + 1114 ngày 2025-08-31",
+  "files": [
+    {
+      "name": "2025_1113 + 1114_77-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPifC-y_x5xFfTG8nLS0V29AdzEpWJ7a6wcKYEnEeRcUgrFgXADlcGU1tmda09h55D75TxRKYT80EffTElTN4sA~~&file_name=2025_1113+%2b+1114_77-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1113 + 1114_77-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWJYcVyoltCvfpGmGVzIMY5k-Fgi59CuQMjym_SY2Vct56uD3rO3p8JJq1iHIQr9he8i2xUBFzOkzNDX-Hd3VQQ~~&file_name=2025_1113+%2b+1114_77-VBHN-VPQH.doc",
+      "path": "raw/congbao/45881/2025_1113---1114_77-VBHN-VPQH.doc",
+      "sha256": "4b38c51ab87ab41ede61b8912abd1cd6fd8db2db8af33971171a7c940c0a75f6",
+      "bytes": 726016,
+      "content_type": "application/msword"
+    }
+  ]
+}

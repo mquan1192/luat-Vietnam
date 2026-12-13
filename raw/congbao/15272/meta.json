@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15272",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-81-2015-qh13-15272.htm",
+  "fetched_at": "2026-12-13T05:35:07.503315364Z",
+  "page_sha256": "5a78b699f3295a44af93e838f7945a67b1cb3c4c257d2598009acab0af80e166",
+  "attrs": {
+    "Công báo": "865 + 866",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/06/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "81/2015/QH13",
+    "Trích yếu": "Luật Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-15268.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2015-07-27",
+  "files": [
+    {
+      "name": "2015_865 + 866-81_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs1hSTRcI5Bb07lekKYfa1EHNqvk3Hos0YNAPTNqbqUNykyyy8SUBtHxYVZX2SosD&file_name=2015_865+%2b+866-81_2015_QH13.pdf",
+      "path": "raw/congbao/15272/2015_865---866-81_2015_QH13.pdf",
+      "sha256": "e92b0837bcef5c70fbb7799afbc5b8ae54722d699377c6d567e83c5727c07df5",
+      "bytes": 464074,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

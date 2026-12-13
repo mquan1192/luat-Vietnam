@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25838",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-25838.htm",
+  "fetched_at": "2026-12-13T06:03:50.509940190Z",
+  "page_sha256": "15241bdde7b1fcb50737211012a49dbfab0f91b928d2d1dc8af51be86461fd9c",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-25836.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2018-02-08",
+  "files": [
+    {
+      "name": "2018_363 + 364_16-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqjA84XF2UVkFVTMP3zLt4ADVbr2vVoDfxY7q7oKShs8-JmEhdhGO_LH_xJsdvOXW5CxdD8ouSl4zBkFZC-7ApA~~&file_name=2018_363+%2b+364_16-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_363 + 364_16-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqjA84XF2UVkFVTMP3zLt4PG3WYziCzixJAE0o_GvnPVc68CkvldhO1AD6Pe8-kp_iNZVM6h95adMUo26bOrqag~~&file_name=2018_363+%2b+364_16-VBHN-VPQH.doc",
+      "path": "raw/congbao/25838/2018_363---364_16-VBHN-VPQH.doc",
+      "sha256": "2b6955751acf73d26bd2422783486bd7e6b1dd9eb937ac2778e9f6e13060a29b",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

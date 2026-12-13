@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "24662",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-24662.htm",
+  "fetched_at": "2026-12-13T06:04:30.418276936Z",
+  "page_sha256": "c4c00c7046b1c04c1ee662aa11eb50e7531468d30cdd6d75f2370ea115372e80",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/07/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-24664.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2014-08-01",
+  "files": [
+    {
+      "name": "2014_725 + 726_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdpHlcAzMGsAibJOcuQCMmWVdnST2FrnI1s_2CCR0ZrI-q4fGZ98XjsPdLkjFDjJ02wwuDOZZFTi8ZjRLRqrahQ~~&file_name=2014_725+%2b+726_02-VBHN-VPQH.pdf",
+      "path": "raw/congbao/24662/2014_725---726_02-VBHN-VPQH.pdf",
+      "sha256": "a285377d1f2bff49b575c0a51eb36933043abc205d59ce0fab30bc4ce9e0bd4f",
+      "bytes": 1327771,
+      "content_type": "application/pdf"
+    }
+  ]
+}

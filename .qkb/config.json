@@ -1,0 +1,28 @@
+{
+  "project_name": "luat-Vietnam",
+  "knowledge_paths": [
+    "kb"
+  ],
+  "source_paths": [
+    "projects"
+  ],
+  "project_roots": [
+    "kb",
+    "projects"
+  ],
+  "history_paths": [
+    "**/CHANGELOG.md"
+  ],
+  "issue_id_patterns": [
+    "OPEN-\\d+",
+    "OP-\\d+"
+  ],
+  "languages": {
+    "kb_content": "vi"
+  },
+  "usage_log": {
+    "path": "",
+    "query_text": false,
+    "miss_score": 0
+  }
+}

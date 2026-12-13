@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44493",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-44493.htm",
+  "fetched_at": "2026-12-13T05:48:25.542113471Z",
+  "page_sha256": "036c98b4b913d87f2a63950561d83758708e03871c8d5db36649b53150044b8d",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "44/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-44492.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_557 + 558_44-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReqQt5MowAc-YMp_zgyyamcyb3JKDnuSQ6GOj7M9Jn4xRyxG3NijrUEduRaAspkvB9OVzVvydXKW7mR7RETKUhQ~~&file_name=2025_557+%2b+558_44-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_557 + 558_44-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReqQt5MowAc-YMp_zgyyamRbATbpdaIr2PQxbaToox928GC3vI3EkN0Ib2ORW47TkNGfiUdd6EWPiLfRirMGCkg~~&file_name=2025_557+%2b+558_44-VBHN-VPQH.doc",
+      "path": "raw/congbao/44493/2025_557---558_44-VBHN-VPQH.doc",
+      "sha256": "7f59de5a0ae0e02224f910d56362178aa9d256f36452ea6850d128a6d45b63c7",
+      "bytes": 393216,
+      "content_type": "application/msword"
+    }
+  ]
+}

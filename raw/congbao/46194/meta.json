@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46194",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-151-vbhn-vpqh-46194.htm",
+  "fetched_at": "2026-12-13T05:43:32.410767731Z",
+  "page_sha256": "69898041753e2d927fe2d2918de3545b83044170a42e4d12e89737e31ad7122c",
+  "attrs": {
+    "Công báo": "1371 + 1372",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Sinh Nhật Tân - Lê Quang Tùng",
+    "Số, ký hiệu": "151/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1371-1372-46192.htm",
+  "cong_bao_title": "Công báo số 1371 + 1372 ngày 2025-09-23",
+  "files": [
+    {
+      "name": "2025_1371 + 1372_151-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkgkxd8WprxbZe5cAXmRl1FwF7yrdSs7gBM_FXbuvVgr2RaIClMTZqUQ9RjKNlYYPiSVe2PGvpyW0qe-mlZuuw~~&file_name=2025_1371+%2b+1372_151-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1371 + 1372_151-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkgkxd8WprxbZe5cAXmRl65y5Q7ZBu8NS4umIbLqkgja8vjyqvTTitsFVBiwyrB17DU5YwgErUbdVsdFYF4Crw~~&file_name=2025_1371+%2b+1372_151-VBHN-VPQH.doc",
+      "path": "raw/congbao/46194/2025_1371---1372_151-VBHN-VPQH.doc",
+      "sha256": "4159cae0b1d497a0f15993e38447e9caa044a37fcc92bb7d4af4ffdca09f45e7",
+      "bytes": 801280,
+      "content_type": "application/msword"
+    }
+  ]
+}

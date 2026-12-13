@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45562",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-74-2025-qh15-45562.htm",
+  "fetched_at": "2026-12-13T05:27:43.070090106Z",
+  "page_sha256": "76b6a1b41bbdabc8b3c6f54dcb0412e366d50992c11752f254f3f2d6e89f0c9e",
+  "attrs": {
+    "Công báo": "967 + 968",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "74/2025/QH15",
+    "Trích yếu": "luật Việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/967-968-45558.htm",
+  "cong_bao_title": "Công báo số 967 + 968 ngày 2025-07-24",
+  "files": [
+    {
+      "name": "2025_967 + 968_74-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFRkwQMv8zfILwYUas_TA-ISNau_pf9cP5Ja7I7tVbI2Ct_Xpot4enFBRE2c-6mpNUnt1jIPCjj59tRW-gQt2Hg~~&file_name=2025_967+%2b+968_74-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_967 + 968_74-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFRkwQMv8zfILwYUas_TA-DuJqyjmqqV5wUvsjh4JQd5Tjm3d1mz0L2pu3G3yc8BwS9HpAor6MAkEN3_3jPAoEQ~~&file_name=2025_967+%2b+968_74-2025-QH15.doc",
+      "path": "raw/congbao/45562/2025_967---968_74-2025-QH15.doc",
+      "sha256": "2e39d4d98218b9821d73d999a946f5c2ce8a462675a6cf4cb17dc6e7796b0208",
+      "bytes": 608256,
+      "content_type": "application/msword"
+    }
+  ]
+}

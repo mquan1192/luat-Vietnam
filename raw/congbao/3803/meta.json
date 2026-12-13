@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3803",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-07-2012-qh13-3803.htm",
+  "fetched_at": "2026-12-13T05:37:12.745889970Z",
+  "page_sha256": "83a02ebc9477b5ecc6cd55a62d116555e37cce16d51c5ab59677f937e8a5ce89",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "07/2012/QH13",
+    "Trích yếu": "phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-16441.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2012-08-04",
+  "files": [
+    {
+      "name": "2012_473 + 474-07_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHYRZVJTZnOIRpzorOL1W3y00rGlDIoa6fC0BuH_0i5NvUfec14NXk088AGIKTNBa&file_name=2012_473+%2b+474-07_2012_QH13.pdf",
+      "path": "raw/congbao/3803/2012_473---474-07_2012_QH13.pdf",
+      "sha256": "d691ca3d575f097d4a2fd6428e802787415e903f11fd4b121ca1f065fb166409",
+      "bytes": 347356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

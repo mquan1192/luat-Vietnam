@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37551",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-37551.htm",
+  "fetched_at": "2026-12-13T05:57:07.242754280Z",
+  "page_sha256": "494af5467b3403a21c5623184e9afa2036ce85b0ea13c839d07272bebc53a6da",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "06/08/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết quy định về lập, thẩm tra, quyết định kế hoạch tài chính 05 năm quốc gia, kế hoạch đầu tư công trung hạn 05 năm quốc gia, kế hoạch tài chính - ngân sách nhà nước 03 năm quốc gia, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và phê chuẩn quyết toán ngân sách nhà nước hằng năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-37549.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2022-07-22",
+  "files": [
+    {
+      "name": "2022_611 + 612_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROXtY6I4z5-luue8EbGQo1_TtcRq9RohyaGGd05GmVPFXRvESwkXwRgfEuU1zB9D8-OSNnfhEXsB_hoMja3laJQ~~&file_name=2022_611+%2b+612_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_611 + 612_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROXtY6I4z5-luue8EbGQo11xvpO866Jbqgz_vtVT2aymLIMQ8nrDj2mo8hr81XkdiHKOuxixj5lfrHL5f_JMXuA~~&file_name=2022_611+%2b+612_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/37551/2022_611---612_02-VBHN-VPQH.doc",
+      "sha256": "f40519037726d615219bf03e11e43d2694b2a300d4e94e27186f33f04015bfbc",
+      "bytes": 806400,
+      "content_type": "application/msword"
+    }
+  ]
+}

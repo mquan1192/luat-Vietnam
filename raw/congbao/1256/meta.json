@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1256",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-1256.htm",
+  "fetched_at": "2026-12-13T06:06:25.400856945Z",
+  "page_sha256": "5ba37a815a3d4f3c5d7029588c2967fa992bf3f54eb19f5c094fce5f811154f3",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "24/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật xây dựng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-1250.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_41 + 42-24_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3iG_H7UEKgVAXhZL9i7Q04UTb_MxXT3Eq2ZRxUOm8_hQ208q-uwd6Fdcs3wnKj-X&file_name=2014_41+%2b+42-24_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1256/2014_41---42-24_VBHN-VPQH.pdf",
+      "sha256": "ccafb6aa6b3c75ef83f271a1acc8407ce7b63ca0d32490502711ef173a9a1a3c",
+      "bytes": 735493,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32392",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-32392.htm",
+  "fetched_at": "2026-12-13T05:58:27.199697984Z",
+  "page_sha256": "b1ac99f7aa9eb960e97cb18e7256f31688e59a943b2e7d5f4dbdc61ecb4920a4",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-32389.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1063 + 1064_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBr-UOEoMDGQfGFtp_nJUulsxyV69sYLZAAyzksR5kPUA6KWMoMSdPt9slyil6qVvn_aYS_B9XdUoY-npbJsu4w~~&file_name=2020_1063+%2b+1064_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1063 + 1064_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBr-UOEoMDGQfGFtp_nJUutrMA4KsuQEojkVP5BtO5VnASXpPnObUu2MwHnfzZYHagGhtS4PeuaaGEvQwXxqZdQ~~&file_name=2020_1063+%2b+1064_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/32392/2020_1063---1064_14-VBHN-VPQH.doc",
+      "sha256": "f201b76459d64cfbdc90a5fc5d8d5bbffe17615d717dc6a9199524203a74de43",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468935",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-468935.htm",
+  "fetched_at": "2026-12-13T05:42:28.227401223Z",
+  "page_sha256": "8d8d760fbaa87f433612c7b578dd38f21120e0ab4b47adbbc3d315a7e994f2db",
+  "attrs": {
+    "Công báo": "118",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Cư trú"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/118-47017.htm",
+  "cong_bao_title": "Công báo số 118 ngày 2026-02-20",
+  "files": [
+    {
+      "name": "2026_118_06/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrM-YmpwXnkxWzNdjfkMkE_EHTnO6BpV5ByOqDti5fj6bNBHfqFd8JlcgIdDP8ELD&file_name=2026_118_06%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468935/2026_118_06-VBHN-VPQH.docx",
+      "sha256": "70b8a8f3e3818b0cf9bf5b9764dce298471b5bbb00f7db21c174a5045b164fe1",
+      "bytes": 69740,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_118_06/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5XmTqbZDiEW4QhEyhFIwoI08TH3wSBQrjhRtK_7FKSO_tW-FL_sus3NFdQy8bwsIbAJJHF8coebvM4OqMs4nAA~~&file_name=2026_118_06%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

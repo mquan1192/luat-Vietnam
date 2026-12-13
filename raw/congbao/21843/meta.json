@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21843",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-21843.htm",
+  "fetched_at": "2026-12-13T06:04:51.258489868Z",
+  "page_sha256": "e62c959d72e8bff29f05a257c3fb17d5857e6759a855621a440d1ec78c5b1e4d",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/12/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-21841.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2017-01-13",
+  "files": [
+    {
+      "name": "05_VBHN-VPQH(16324).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiZrIt0hlONLXj2KTzwPgW2WUr9ckKgYVFvg83xKfUD-9-fqRtplGu3_XNg9GJZQm&file_name=05_VBHN-VPQH(16324).pdf",
+      "path": "raw/congbao/21843/05_VBHN-VPQH-16324-.pdf",
+      "sha256": "96df8b3770f366860527b283af6f21acb471da932a264cf8489b997b0d7e10e3",
+      "bytes": 1180357,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

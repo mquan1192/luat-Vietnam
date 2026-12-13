@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3045",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-46-2014-qh13-3045.htm",
+  "fetched_at": "2026-12-13T05:34:35.208824663Z",
+  "page_sha256": "a3eeca0cdb0de9f53ecda35fff4ff2c710b95e51d34fbca98acec4f01b7bf2cb",
+  "attrs": {
+    "Công báo": "677 + 678",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "13/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "46/2014/QH13",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/677-678-11624.htm",
+  "cong_bao_title": "Công báo số 677 + 678 ngày 2014-07-15",
+  "files": [
+    {
+      "name": "2014_677 + 678-46_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAfeLPtCwRda_3QnoIsEzv6Y9iAPC1fzS6EGXGQhvo88Lyv5QdfXxgZt-aDSC2mXC&file_name=2014_677+%2b+678-46_2014_QH13.pdf",
+      "path": "raw/congbao/3045/2014_677---678-46_2014_QH13.pdf",
+      "sha256": "bc5f942f92a0891b0090576fd8119ae8f11288cf4950d7075635e9f1d9a9e7e0",
+      "bytes": 530994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

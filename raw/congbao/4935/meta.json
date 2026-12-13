@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4935",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-59-2010-qh12-4935.htm",
+  "fetched_at": "2026-12-13T05:37:29.797111040Z",
+  "page_sha256": "f61b3204a96c984eb893915e77ee0a94af1f1de5660537228e109d837fc3157a",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/11/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "59/2010/QH12",
+    "Trích yếu": "Luật Bảo vệ quyền lợi người tiêu dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-8864.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2011-04-01",
+  "files": [
+    {
+      "name": "2011_165 + 166-59_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZWXNJH4H6RnJxeDNy8EWj6KgywpaJggygHw5cuFrx1KVoXsiQkYOamcYgcucsb2x&file_name=2011_165+%2b+166-59_2010_QH12.pdf",
+      "path": "raw/congbao/4935/2011_165---166-59_2010_QH12.pdf",
+      "sha256": "75a7cf2206f21e3f0e4e8c6c78a294c401d8e574386acbcae88340ce6008624c",
+      "bytes": 350959,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

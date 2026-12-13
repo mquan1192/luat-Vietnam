@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6961",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-6961.htm",
+  "fetched_at": "2026-12-13T06:06:58.550172402Z",
+  "page_sha256": "67ae340dc724622ca5b11bbdf87111b424fba8006a5bc60512e891c0970ea90e",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-6960.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2013-07-29",
+  "files": [
+    {
+      "name": "2013_441 + 442-03_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-rIOL66JBkVpjPlPaKSihWArOIK82t3CRPMQ1_T5umsQqLxjyTnen8pzZPJmPaqO&file_name=2013_441+%2b+442-03_VBHN-VPQH.pdf",
+      "path": "raw/congbao/6961/2013_441---442-03_VBHN-VPQH.pdf",
+      "sha256": "e518022cad992a9c353d37508e4e873fa3bcb5201d065958bc21835646be4cbe",
+      "bytes": 484407,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

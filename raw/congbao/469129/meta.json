@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469129",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-469129.htm",
+  "fetched_at": "2026-12-13T05:41:08.217076026Z",
+  "page_sha256": "7a0a5e72b27ce2ba1becf266a5fe41ea678e7028346572c1ae1a245f75cf25fc",
+  "attrs": {
+    "Công báo": "174",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "44/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đất đai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/174-47090.htm",
+  "cong_bao_title": "Công báo số 174 ngày 2026-04-01",
+  "files": [
+    {
+      "name": "2026_174_44/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2OclhAbBLgloehksi0ZobYjapwp3S1H1T6xnUGlXSBFgrIxqo1O3MFsYBomK7aK--kgo1fsq_zqdXOrUqgH3zg~~&file_name=2026_174_44%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469129/2026_174_44-VBHN-VPQH.docx",
+      "sha256": "499a41f513721479d998bf8b8f39a7cca96498822ebf470ec63676ff56b047c7",
+      "bytes": 335017,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_174_44/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2OclhAbBLgloehksi0Zobe4XVD-kAXfM35sn2r42-T6-XbFO6f2BNyV83Nl3b84hP2LX1T0ym8r0Ic2Y4yYT7Q~~&file_name=2026_174_44%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

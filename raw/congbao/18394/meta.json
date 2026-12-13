@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18394",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-89-2015-qh13-18394.htm",
+  "fetched_at": "2026-12-13T05:34:50.508746861Z",
+  "page_sha256": "2f9d0738fcf4bcc50b9fa5ac83c5325d35c71a63b42d8ec111bfedc35fd1964f",
+  "attrs": {
+    "Công báo": "1241+1242",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "89/2015/QH13",
+    "Trích yếu": "Luật thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12411242-18388.htm",
+  "cong_bao_title": "Công báo số 1241+1242 ngày 2015-12-28",
+  "files": [
+    {
+      "name": "89_2015_QH13(13012).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi2onJ0Ac9V5wVedtidzy3EWE-QljpqnNyxzb_XPKVZkxzA9JAxOXOv_HTKEj9MRc&file_name=89_2015_QH13(13012).pdf",
+      "path": "raw/congbao/18394/89_2015_QH13-13012-.pdf",
+      "sha256": "1be5165bbe7c5499247edb15113662c861193c10a59861cbf4ac4f727d38403b",
+      "bytes": 539704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

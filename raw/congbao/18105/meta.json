@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18105",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-28-ct-ttg-18105.htm",
+  "fetched_at": "2026-12-13T05:35:10.684899364Z",
+  "page_sha256": "abd5365d7205ec49b30ff59fb801f96bde6f7df7dd192304435252b1514c1114",
+  "attrs": {
+    "Công báo": "1155+1156",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/11/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/CT-TTg",
+    "Trích yếu": "về việc triển khai thi hành Luật ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-18095.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2015-11-29",
+  "files": [
+    {
+      "name": "28_CT-TTg(12709).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1t04ENLzz7Q6T8p9T5YYOgD01PR8GNks7S_FGopyeu8vIG88NgziFzwJ529_Sj_2&file_name=28_CT-TTg(12709).pdf",
+      "path": "raw/congbao/18105/28_CT-TTg-12709-.pdf",
+      "sha256": "4b50680805497627b1ae75829cc1a03dc23c09aa9777fb485efd983a0753d0d9",
+      "bytes": 652122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

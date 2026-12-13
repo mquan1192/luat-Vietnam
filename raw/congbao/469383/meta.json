@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469383",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-99-vbhn-vpqh-469383.htm",
+  "fetched_at": "2026-12-13T05:39:08.196806334Z",
+  "page_sha256": "6a71496f6ca0a415390bebac2f4eb153ddc25bada0a83734775c4187905efe73",
+  "attrs": {
+    "Công báo": "253",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/04/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "99/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên, môi trường biển và hải đảo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-47171.htm",
+  "cong_bao_title": "Công báo số 253 ngày 2026-04-27",
+  "files": [
+    {
+      "name": "2026_253_99/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvuXB-iCS0WLv_9Y94aT1svTmOgThp5lfj8ZBXQg4FPjOs9ZhpVO6NN_RwC2bZPZvOfxSNwUcwgSNU9NjIIcd1A~~&file_name=2026_253_99%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469383/2026_253_99-VBHN-VPQH.docx",
+      "sha256": "f6628ce66715a3956ee7c2debf89a67ea4a317197b0aeaa2e3e0a998c7e34fb9",
+      "bytes": 119776,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_253_99/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvuXB-iCS0WLv_9Y94aT1soljxyDMS4Ogs2RGl_QuP14TiEwdItzWcX0n31-ybaP_pDqfuSb1kWBT5e2fYEdx8A~~&file_name=2026_253_99%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

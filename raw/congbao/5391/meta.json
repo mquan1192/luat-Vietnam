@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5391",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-45-2013-qh13-5391.htm",
+  "fetched_at": "2026-12-13T05:36:15.599087301Z",
+  "page_sha256": "dc192afc7e9c72b030002920860f677c1d88a22347e5f150ae72289bc92ae6d3",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "29/11/2013",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "45/2013/QH13",
+    "Trích yếu": "Luật Đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-10989.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2013-12-31",
+  "files": [
+    {
+      "name": "2013_1011+1012-45_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVL-T_RxBriG__98pRgmmCvoogFIYypC3nAO50wPmg1OjoH5fHa_FiJtv88fKv38i&file_name=2013_1011%2b1012-45_2013_QH13.pdf",
+      "path": "raw/congbao/5391/2013_1011-1012-45_2013_QH13.pdf",
+      "sha256": "e026bb4bd23f8736b484d7afa8bc55489dae61151ad263817c9da25530afd3c3",
+      "bytes": 1295590,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

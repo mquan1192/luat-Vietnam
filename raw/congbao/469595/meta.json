@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469595",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-112-vbhn-vpqh-469595.htm",
+  "fetched_at": "2026-12-13T05:38:38.823507699Z",
+  "page_sha256": "301fc0a405eec780a7c7bb0b1dcc0c7eacc402e51e73c0e422799273ff796f37",
+  "attrs": {
+    "Công báo": "302",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "112/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế Thu nhập cá nhân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/302-47221.htm",
+  "cong_bao_title": "Công báo số 302 ngày 2026-06-02",
+  "files": [
+    {
+      "name": "2026_302_112/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3VcaTCpxQE56a42VexEVy_nAdvwWnKstuGivIu5vq6SJumynG7H_QQ36XAfd4HCZt8nQ~~&file_name=2026_302_112%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469595/2026_302_112-VBHN-VPQH.docx",
+      "sha256": "f29d71b593fce45a8a93cd5ffb384a3fb9ff3a9c1bad624392df0831c4ec80da",
+      "bytes": 94472,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_302_112/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3VcWe4IcBTDTm-ezEbKqCvHrVdpGXmhL0SS4mqLGdaYndbWY3PHrFAShDe7jB3lkn-OQ~~&file_name=2026_302_112%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

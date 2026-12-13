@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29466",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-29466.htm",
+  "fetched_at": "2026-12-13T06:00:52.018261872Z",
+  "page_sha256": "ebafac354b35a5550852cb38aa90e23096a47197e90148372a8a503d36f58304",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-29465.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2019-08-29",
+  "files": [
+    {
+      "name": "2019_659 + 660_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSO4KG5xdYF7v3pJotkXpFJdjqRC9N5CgxUOfYtB3sDZPsRq_BZcIvRANIJGtzU52_N_HOP6hHz5r0cf8OBbbRw~~&file_name=2019_659+%2b+660_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_659 + 660_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSO4KG5xdYF7v3pJotkXpFAXdxwvZSUZ24xK8Rr33FL8ORpaYROF_wJXrVpbsLyX0w3YlP8yUh-R9q1EsGdNeWw~~&file_name=2019_659+%2b+660_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/29466/2019_659---660_06-VBHN-VPQH.doc",
+      "sha256": "8b3123d4322a7e22f58fe484a804efd96e659dfbb07f12befea53512a3026795",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

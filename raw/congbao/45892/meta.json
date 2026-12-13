@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45892",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-78-vbhn-vpqh-45892.htm",
+  "fetched_at": "2026-12-13T05:46:40.490038510Z",
+  "page_sha256": "91dec38791af473c2c839803e5133504f2dc11683c919ae9b92f22f49f3f902f",
+  "attrs": {
+    "Công báo": "1117 + 1118",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "78/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Biên phòng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-45887.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2025-09-01",
+  "files": [
+    {
+      "name": "2025_1117 + 1118_78-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG0GkIaj8zyLE9VsQeaEMBnKSvosdnVusN9Punf5_PaLIKrqR0HlvcNdp3K3AuRcImtHfxlWaQKSUrFo4GuB5kg~~&file_name=2025_1117+%2b+1118_78-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1117 + 1118_78-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG0GkIaj8zyLE9VsQeaEMBrCSrDgeEIYrRKDMtILP9y-yUdt2VTxrEqzRpwlKfbSsUFQ5Rxlb33-gi8AtF6Cpug~~&file_name=2025_1117+%2b+1118_78-VBHN-VPQH.doc",
+      "path": "raw/congbao/45892/2025_1117---1118_78-VBHN-VPQH.doc",
+      "sha256": "3592a05f33e571b42f24800af849d21e17b3ce91134cc27b388a8a4de7b65c62",
+      "bytes": 181248,
+      "content_type": "application/msword"
+    }
+  ]
+}

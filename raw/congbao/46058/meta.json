@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46058",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-118-vbhn-vpqh-46058.htm",
+  "fetched_at": "2026-12-13T05:45:00.802668641Z",
+  "page_sha256": "6d8867f712e23a4576e70d303c583c0e10d8404bc2ab4d7ea4b4b8283c3581c4",
+  "attrs": {
+    "Công báo": "1299 + 1300",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Vũ Mạnh Hà - Lê Quang Tùng",
+    "Số, ký hiệu": "118/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1299-1300-46056.htm",
+  "cong_bao_title": "Công báo số 1299 + 1300 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1299 + 1300_118-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvf7h5s0FH0AO20tEHNyO0Cv-i3j8fht1BCvI7PZdDPwAgPnn3IMddPE0yKLWF9eMaKWGRiaIKUf1QJCoR6jNcQ~~&file_name=2025_1299+%2b+1300_118-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1299 + 1300_118-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvf7h5s0FH0AO20tEHNyO0H-JrQZAPwOR9clOYHsuFJ1GIMuTKEpa-Wy-Hvc0Ik-FtSZr1kcmyA4dJyDoe-ax9w~~&file_name=2025_1299+%2b+1300_118-VBHN-VPQH.doc",
+      "path": "raw/congbao/46058/2025_1299---1300_118-VBHN-VPQH.doc",
+      "sha256": "ea5b19101cdcd743525190df5e422fa30872e5ade30cc5c0f04f76c290c984af",
+      "bytes": 827392,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32398",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-15-vbhn-vpqh-32398.htm",
+  "fetched_at": "2026-12-13T05:58:20.238538684Z",
+  "page_sha256": "1a76c9cafcdeb8239c9e8c002d63f8544b00a5fcfa04cb8bb660ea96908b83dc",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "15/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Điện ảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-32397.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2020-11-13",
+  "files": [
+    {
+      "name": "2020_1067 + 1068_15-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8k11gQIPIED6qFWYFoR7_z950uorekN_uDP94ItCHCLVn4JvYYMd5wDwQvQT01QANsJWbEZneWouYdyk8WI5yA~~&file_name=2020_1067+%2b+1068_15-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1067 + 1068_15-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8k11gQIPIED6qFWYFoR7__BFk1fVcUxCV1eBg8bXERy-vpb2KHz_F4ruuTIIcWMEmzt7pbJvHxdK765Nlb0OFw~~&file_name=2020_1067+%2b+1068_15-VBHN-VPQH.doc",
+      "path": "raw/congbao/32398/2020_1067---1068_15-VBHN-VPQH.doc",
+      "sha256": "ce4136de2351db0795ba60bcced6a8540acc96fe74386a2c196dabf4a3cc351a",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

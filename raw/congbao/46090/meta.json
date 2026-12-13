@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46090",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-124-vbhn-vpqh-46090.htm",
+  "fetched_at": "2026-12-13T05:44:41.722327206Z",
+  "page_sha256": "f18f67f661c891da5e82284592c6f188d30674f1681cb8132c74c07b0d197567",
+  "attrs": {
+    "Công báo": "1307 + 1308",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "124/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1307-1308-46087.htm",
+  "cong_bao_title": "Công báo số 1307 + 1308 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1307 + 1308_124-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl7614mrvfWrUQvSBR9jNaqKl9BEouhb-KR3Y06TDIMIXbaVc7a5O1mzUc9XjeGuUwxruvi6w9lShN3nxpvATag~~&file_name=2025_1307+%2b+1308_124-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1307 + 1308_124-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl7614mrvfWrUQvSBR9jNat4t1ET8FPApyfIuQViIbItfqqn5fMx9mOntR1J739KSJSqfDqS9m-JU325TT6P49w~~&file_name=2025_1307+%2b+1308_124-VBHN-VPQH.doc",
+      "path": "raw/congbao/46090/2025_1307---1308_124-VBHN-VPQH.doc",
+      "sha256": "2f95dc1dca3e06abb4fe9418d6fb24ef7eb7c94eb9d65538062dd9cad7fc0b10",
+      "bytes": 731136,
+      "content_type": "application/msword"
+    }
+  ]
+}

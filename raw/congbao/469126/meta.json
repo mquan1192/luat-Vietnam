@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469126",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-41-vbhn-vpqh-469126.htm",
+  "fetched_at": "2026-12-13T05:41:12.219817320Z",
+  "page_sha256": "ff352f90d983de0dca2197f252499f8577f7ff55c46763ba10c6a6ceb005a707",
+  "attrs": {
+    "Công báo": "172",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "41/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kế toán"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/172-47087.htm",
+  "cong_bao_title": "Công báo số 172 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_172_41/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JkeLP2nUaJMI-2RBuD2vidrmVwSNtlv-iqGqh-1giSBbQH54hfoFvkzqgIAY3l9kOw~~&file_name=2026_172_41%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469126/2026_172_41-VBHN-VPQH.docx",
+      "sha256": "7fed5f5d0ffb648a3af8482a3364f89e93793d59a57b501c5d04791571948288",
+      "bytes": 103272,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_172_41/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JhiYGHtT-TA1BuZTvQ3n4jytpA7F26q7p07SxzV4dXnr0u4VXpzWdzdqggRzhk1uuw~~&file_name=2026_172_41%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

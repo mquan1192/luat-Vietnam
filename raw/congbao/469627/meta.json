@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469627",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-115-vbhn-vpqh-469627.htm",
+  "fetched_at": "2026-12-13T05:38:30.843158759Z",
+  "page_sha256": "010c83577a3b4743dfa1b501c2d8982a0f598c33fca2fc203ed2f373d40555f7",
+  "attrs": {
+    "Công báo": "313",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "115/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thi đua, khen thưởng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/313-47232.htm",
+  "cong_bao_title": "Công báo số 313 ngày 2026-06-07",
+  "files": [
+    {
+      "name": "2026_313_115/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwE0e12fBo_Ezgj6cGvumK-dwURlgnANlzKkvORz2D74op4T7wx1wx7MJ00o57IpwByrWHzgpw0Q7e_FxbUFopjA~~&file_name=2026_313_115%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469627/2026_313_115-VBHN-VPQH.docx",
+      "sha256": "b57fc4270e207cd1f701af8ef9d40924adde7574d9e653fd4c9c14e47d581739",
+      "bytes": 136813,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_313_115/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwE0e12fBo_Ezgj6cGvumK-bbdWBn1puzGiPTJGu73KFPqgNaMU1_VGW2VbbstmZxNGqUqESdT1oBZkbpi-au5gA~~&file_name=2026_313_115%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

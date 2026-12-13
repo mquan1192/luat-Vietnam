@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24642",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-24642.htm",
+  "fetched_at": "2026-12-13T06:04:30.866730257Z",
+  "page_sha256": "0f8f7c8da22f1a084707034919205ce2a459d69703c8d1a79ce3f3993742272e",
+  "attrs": {
+    "Công báo": "695 + 696",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/07/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/695-696-24637.htm",
+  "cong_bao_title": "Công báo số 695 + 696 ngày 2017-09-21",
+  "files": [
+    {
+      "name": "2017_695 + 696_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYk0Y2SqxlSm8OAvfpqGZJyR7vmzgdERThD9QNKsG_ARwcHHqE_3B_liAhFtK-zSAY3Yb-sgVZWqcLvPoH5p7Og~~&file_name=2017_695+%2b+696_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2017_695 + 696_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYk0Y2SqxlSm8OAvfpqGZJ3HuXCLG-jwmTjir1btRv8MHez6a6BtGejVNcORgp8CAwh2ZyuRnM5oMQyWzbWx3GQ~~&file_name=2017_695+%2b+696_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/24642/2017_695---696_06-VBHN-VPQH.doc",
+      "sha256": "9c7e0de30688ff2b9a465240f3f3eef032f903e9c29e0795f4339ad9b6ce5dd3",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

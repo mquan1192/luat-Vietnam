@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46084",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-125-vbhn-vpqh-46084.htm",
+  "fetched_at": "2026-12-13T05:44:46.758163543Z",
+  "page_sha256": "fa811aa81000a8779f02b500873f802be0e4907ef8b34af01b10e7c35050446d",
+  "attrs": {
+    "Công báo": "1309 + 1310",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "125/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ Luật Lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1309-1310-46083.htm",
+  "cong_bao_title": "Công báo số 1309 + 1310 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1309 + 1310_125-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKThr8wqcWyoXFJipKh4AxJcVu3UaBoErOKwCX87uoodGZe9zSL9WUXu7MUI9r8ImvHHlhRLtkfjhN9FKHmYJSA~~&file_name=2025_1309+%2b+1310_125-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1309 + 1310_125-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKThr8wqcWyoXFJipKh4AxJTvo8M7nfr43xy-pBdQgc_YCLpqXCD6E77_Z0knJuGAAwbv-FE2iRNnRTNPGqopKQ~~&file_name=2025_1309+%2b+1310_125-VBHN-VPQH.doc",
+      "path": "raw/congbao/46084/2025_1309---1310_125-VBHN-VPQH.doc",
+      "sha256": "9cfba3fafaf066c7b99050133fbc8839d0ffee27ce57f77712c811c7564791d6",
+      "bytes": 967680,
+      "content_type": "application/msword"
+    }
+  ]
+}

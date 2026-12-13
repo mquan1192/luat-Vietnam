@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42908",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-42908.htm",
+  "fetched_at": "2026-12-13T05:52:09.373148791Z",
+  "page_sha256": "784d6c52c3f14770c5f9c8eae539873e5665241f82c38d1e0183ad637831992b",
+  "attrs": {
+    "Công báo": "1141 + 1142",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/09/2024",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "01/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1141-1142-42907.htm",
+  "cong_bao_title": "Công báo số 1141 + 1142 ngày 2024-10-25",
+  "files": [
+    {
+      "name": "2024_1141 + 1142_01-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmFNvMCE6AZHOeMocEF1Cu-DGtqFmXdy7BT1-g1lP0lQVybtWp-uJvVkzJ6mlzvCi4rGT3hho_esZV2IlYtk6gw~~&file_name=2024_1141+%2b+1142_01-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_1141 + 1142_01-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmFNvMCE6AZHOeMocEF1CuyVOiGfH6W1B8LzP-VFV0xdMVwc_wDmKgJf83jicLwPw_3QYEneRGQ_PTuvvHtLYKw~~&file_name=2024_1141+%2b+1142_01-VBHN-VPQH.doc",
+      "path": "raw/congbao/42908/2024_1141---1142_01-VBHN-VPQH.doc",
+      "sha256": "7276438bbe85b08b4ae18d5ee416e4c8f68848171db73c35e162ab73673ce760",
+      "bytes": 968704,
+      "content_type": "application/msword"
+    }
+  ]
+}

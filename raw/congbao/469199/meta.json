@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469199",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-69-vbhn-vpqh-469199.htm",
+  "fetched_at": "2026-12-13T05:40:13.205393829Z",
+  "page_sha256": "24e10df6db663e3d86ef860b6c690009bab587a9edc4566d43ee6562cda38098",
+  "attrs": {
+    "Công báo": "198",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "24/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "69/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ và kiểm dịch thực vật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/198-47114.htm",
+  "cong_bao_title": "Công báo số 198 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_198_69/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwD6FXySo8pZRuA8ugFdgFxI6dLMXfKWpZlT0mhU2Ix83337UV7x4dn39LTghnhmTyjCLa90AZbY-QJFYm9ZeE1g~~&file_name=2026_198_69%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469199/2026_198_69-VBHN-VPQH.docx",
+      "sha256": "5348e1faaee06807465b5041d0f37d8db69953c95db940aff0490fa859ab9e61",
+      "bytes": 104683,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_198_69/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwD6FXySo8pZRuA8ugFdgFxPsuQuTDTFXBFa7hqY6T1HLk_TodZvrJvZz9f1bftAyzjZWmc8KrjOt_sdqs2FeKbw~~&file_name=2026_198_69%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15261",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-79-2015-qh13-15261.htm",
+  "fetched_at": "2026-12-13T05:35:17.575992066Z",
+  "page_sha256": "80ca63b381358a5b752fa0d41943c23a77ca61e332f007c8a7a8c1a86421dbcf",
+  "attrs": {
+    "Công báo": "861 + 862",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "79/2015/QH13",
+    "Trích yếu": "Luật thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/861-862-15257.htm",
+  "cong_bao_title": "Công báo số 861 + 862 ngày 2015-07-25",
+  "files": [
+    {
+      "name": "2015_861 + 862-79_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4rLBEwRJbxSOFEJrrE3M5TLJIhbk4xSMgHFhzUILZEA-YO7vtbpQ0BOyxvp6p49k&file_name=2015_861+%2b+862-79_2015_QH13.pdf",
+      "path": "raw/congbao/15261/2015_861---862-79_2015_QH13.pdf",
+      "sha256": "7f624ea79ee1d82a211d669b82982ffeb097ffbe063a1090f86b6e096de72299",
+      "bytes": 1151133,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468971",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm",
+  "fetched_at": "2026-12-13T05:42:03.222958177Z",
+  "page_sha256": "5aa1c61fad20f74d2ec44c12a8c0b94530fbf03d2f042ce4a6a3c33ed0fa10d6",
+  "attrs": {
+    "Công báo": "131",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật Lao động"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-47030.htm",
+  "cong_bao_title": "Công báo số 131 ngày 2026-02-28",
+  "files": [
+    {
+      "name": "2026_131_18/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwI587zRY2fhTIuaFHAnYbn08oE1fkRHBV4_tf7ynojZlbEzatsYbZNa-M0UFEcitaPM4nvXnT5Z9CIOGlTzsb3w~~&file_name=2026_131_18%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468971/2026_131_18-VBHN-VPQH.docx",
+      "sha256": "1386441b1f513defdd55186d7e65b8432dcac87c2e0d78676de25facb9c5e6ff",
+      "bytes": 169018,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_131_18/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwI587zRY2fhTIuaFHAnYbnzHmwmBUWI8ZZeTO8XFW1XvAuroplEE24-K0yPrnNucqm59z6zV7E3eKQ9El9MtpLg~~&file_name=2026_131_18%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

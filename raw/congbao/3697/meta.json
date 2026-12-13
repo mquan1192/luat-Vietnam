@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3697",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-47-2014-qh13-3697.htm",
+  "fetched_at": "2026-12-13T05:36:11.635616745Z",
+  "page_sha256": "73a8ed2a81b0712ceeec8e92e6cce6fc23fc7911c458622a53d652aa5530870b",
+  "attrs": {
+    "Công báo": "677 + 678",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "47/2014/QH13",
+    "Trích yếu": "nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/677-678-11624.htm",
+  "cong_bao_title": "Công báo số 677 + 678 ngày 2014-07-15",
+  "files": [
+    {
+      "name": "2014_677 + 678-47_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU55tTf5gbpI82_6kZVRuPkR_FnEIT18yA3S4wCUY8ZWHxcHvDTqW-ZyR2iGqjamA&file_name=2014_677+%2b+678-47_2014_QH13.pdf",
+      "path": "raw/congbao/3697/2014_677---678-47_2014_QH13.pdf",
+      "sha256": "3f6956b5f103b69c47de031fbdbba9c0147a1b420ac1d6fabae891c4862c1af3",
+      "bytes": 588076,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

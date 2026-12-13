@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6326",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-06-2012-qh13-6326.htm",
+  "fetched_at": "2026-12-13T05:36:38.730865302Z",
+  "page_sha256": "833341a429bb8807ebe5fcb192d3bab05f6d578ed408c9eede5856651650e047",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "06/2012/QH13",
+    "Trích yếu": "bảo hiểm tiền gửi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-16441.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2012-08-04",
+  "files": [
+    {
+      "name": "2012_473 + 474-06_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdIDpLNmvZgi_jgTHvw6irQfOIBvcGU0F1azVKjKOejet9M_tHyLPOp6Wp9EarYOh&file_name=2012_473+%2b+474-06_2012_QH13.pdf",
+      "path": "raw/congbao/6326/2012_473---474-06_2012_QH13.pdf",
+      "sha256": "2722a55eaa0083ba248804588d65440deed7bc842ca15d14c9a3c073778699d3",
+      "bytes": 287873,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

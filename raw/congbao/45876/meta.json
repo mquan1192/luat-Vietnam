@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45876",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-75-vbhn-vpqh-45876.htm",
+  "fetched_at": "2026-12-13T05:46:44.486398427Z",
+  "page_sha256": "56c8355d3c85777c8ab8ea7c56cec020e3dba018f305a24673c836a20d4444bc",
+  "attrs": {
+    "Công báo": "1111 + 1112",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "75/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1111-1112-45872.htm",
+  "cong_bao_title": "Công báo số 1111 + 1112 ngày 2025-08-31",
+  "files": [
+    {
+      "name": "2025_1111 + 1112_75-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-BVc8w4KyU0RZYTpqaMKG9-q3VLCiLCWkphweapws9BAKOFYp6TeyGmWaVM72M3hkJuENBRLYMbA7o29tF6zxw~~&file_name=2025_1111+%2b+1112_75-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1111 + 1112_75-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-BVc8w4KyU0RZYTpqaMKG32KHK1YOsDCrSzeNZ8yZUqJBjhkeATz084nzUr6C55UMW9wPEcdVNws7nSfuIjqfQ~~&file_name=2025_1111+%2b+1112_75-VBHN-VPQH.doc",
+      "path": "raw/congbao/45876/2025_1111---1112_75-VBHN-VPQH.doc",
+      "sha256": "b1e2026b52b84322995fda1970b7ef5ae4a57d80d0953a18ca2d621cc3e04dea",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

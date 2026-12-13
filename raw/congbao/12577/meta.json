@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12577",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-nq-cp-12577.htm",
+  "fetched_at": "2026-12-13T05:36:36.887959672Z",
+  "page_sha256": "2dfb04afc36d8309b143cd48e3007107d49e5b35c6020c4e27eb4797f473e4d1",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/08/2014",
+    "Ngày hiệu lực": "25/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "63/NQ-CP",
+    "Trích yếu": "về một số giải pháp về thuế tháo gỡ khó khăn, vướng mắc, đẩy mạnh sự phát triển của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-12573.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2014-09-05",
+  "files": [
+    {
+      "name": "2014_801 + 802-63_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4PxnRktuVlm_ySTgcopc_zp8ip00izNHqeDkPz4ss6p59muRW5iqfnH6uvjiPwja&file_name=2014_801+%2b+802-63_NQ-CP.pdf",
+      "path": "raw/congbao/12577/2014_801---802-63_NQ-CP.pdf",
+      "sha256": "0ed3eb11f19b9fdbc9f48dff6765fb94c7060f62deb06075656f5536ea8613f7",
+      "bytes": 354152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

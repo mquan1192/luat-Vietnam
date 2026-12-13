@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12068",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-12068.htm",
+  "fetched_at": "2026-12-13T06:05:56.501730767Z",
+  "page_sha256": "f16605ce93394cb78c74ba84cacadabff051cdcd13f6c20a8ae410e78e35b08c",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/07/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật quốc tịch Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-12066.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_729 + 730-05_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsQ8WQJCVuPesw147_tZ43QSEiFRRpIqjdPBnRn__SKMYvFYtE8gRGkAwJqNWb0EL&file_name=2014_729+%2b+730-05_VBHN-VPQH.pdf",
+      "path": "raw/congbao/12068/2014_729---730-05_VBHN-VPQH.pdf",
+      "sha256": "a9cd7b09dbb31743a8464d46f3bba5139c0fd97b8fe94d884cc6cebe113ae4b5",
+      "bytes": 814194,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

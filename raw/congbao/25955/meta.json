@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25955",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-25955.htm",
+  "fetched_at": "2026-12-13T06:03:45.117521486Z",
+  "page_sha256": "074c8543909fc7d509012248869d76d81c2d24a3f77126f13f8771615e17b5ef",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "09/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-25953.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2018-03-02",
+  "files": [
+    {
+      "name": "2018_417 + 418_09-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5zDtvVrOAQs_UMss8dgs3FEj7gmM820h4DRqvN4ZydN9uJ0GD8JbHE6gfDtrLXPTQEuvubq8sid-7U759iscQ~~&file_name=2018_417+%2b+418_09-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_417 + 418_09-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5zDtvVrOAQs_UMss8dgswwmnWWoudT_GkXlrSmIVWfMQtDlXWLo7VEvnoQIn-nzFUQYM7_UCH4SKKL6rCwjCQ~~&file_name=2018_417+%2b+418_09-VBHN-VPQH.doc",
+      "path": "raw/congbao/25955/2018_417---418_09-VBHN-VPQH.doc",
+      "sha256": "aac13e894764c8130c2417978d4e76acf44307e267767f82efc5c5c16282bd78",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469265",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-90-vbhn-vpqh-469265.htm",
+  "fetched_at": "2026-12-13T05:39:28.200639026Z",
+  "page_sha256": "26da4b1bd7ee5dbbd45549a2d6f7ae3c45526956be7cb4631c107c30ec032db0",
+  "attrs": {
+    "Công báo": "222",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "30/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "90/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xử lý vi phạm hành chính"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/222-47140.htm",
+  "cong_bao_title": "Công báo số 222 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_222_90/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4VBTGUOQYC6kBUqq9tiNdHF1oz9leN9-nbkI-wFijhbPDpOAcNbXXhCowDRMJGha6Q~~&file_name=2026_222_90%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469265/2026_222_90-VBHN-VPQH.docx",
+      "sha256": "c3332b71d1df6576423fcb2178f76f58d75046529d702c6af498d3acae38c74f",
+      "bytes": 156519,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_222_90/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4YHbF9uXz_fLfqeDo1f1fwHjONLuompsl9oGbiKLoBo54o1dVP4lNKLVl6vVhcD4sg~~&file_name=2026_222_90%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

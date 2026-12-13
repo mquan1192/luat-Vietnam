@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3040",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-3040.htm",
+  "fetched_at": "2026-12-13T06:05:35.371995527Z",
+  "page_sha256": "e6f8e7e0169dc8c59c459fb4a220479e06c36a43818f8225020afb7e395fd9ba",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "20/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật sĩ quan Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-3031.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_33 + 34-20_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRreDKQhTIYCm2LZK3HYeQrBzLcrBiJBtULD_Gp3aKTDqH2v_4vmE0JgDUxbsslm1E&file_name=2015_33+%2b+34-20_VBHN-VPQH.pdf",
+      "path": "raw/congbao/3040/2015_33---34-20_VBHN-VPQH.pdf",
+      "sha256": "0e71cfc66a605b751d36f3e224727d7801ac90be277e42e36157cb9ad7012ce8",
+      "bytes": 846584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

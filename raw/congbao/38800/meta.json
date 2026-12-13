@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38800",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-38800.htm",
+  "fetched_at": "2026-12-13T05:55:51.487473089Z",
+  "page_sha256": "ea42afc6e759ce375135207fe691c1cb8b771e8a680017c660fa7ef1bed7148d",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-38799.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2023-02-13",
+  "files": [
+    {
+      "name": "2023_367 + 368_14-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTPPt-jXkyCg5fD3xovPwtnr8r-GjpyEJ0r7qDd-1tTrkw0EWh3Orw-mgUhSBzIgW0vUWqOdK7t_Mb9Gy0W2J6Q~~&file_name=2023_367+%2b+368_14-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_367 + 368_14-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTPPt-jXkyCg5fD3xovPwti-m3wwj6psk7PYFx-GjqX1hhKETUR-H0syj-INEIrzLtRw7UzsKWclh2kyQMxT2FQ~~&file_name=2023_367+%2b+368_14-VBHN-VPQH.doc",
+      "path": "raw/congbao/38800/2023_367---368_14-VBHN-VPQH.doc",
+      "sha256": "6f2dcbd58e3ac69b5fe6577241e31eff0521d3116b10e6ff4584facf846893b2",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

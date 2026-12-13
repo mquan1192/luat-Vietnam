@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37504",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-07-2022-qh15-37504.htm",
+  "fetched_at": "2026-12-13T05:30:50.205876419Z",
+  "page_sha256": "67595d6f8aeafa4b643351e9e5cd524eaf5e054c9b3aa8ed5338a481bc368cd3",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "07/2022/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-37502.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2022-07-16",
+  "files": [
+    {
+      "name": "2022_573 + 574_07-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR0gWZVnBjS56qHVdKcqTpcQU6O5hqeUROB1LJUrAS39LPUqMyj_vB31myKlUR5OQxm-Toy2KRqBM3v4pEo3u-w~~&file_name=2022_573+%2b+574_07-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_573 + 574_07-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR0gWZVnBjS56qHVdKcqTpV_tRndxsKnqPeIAXj89NX07ruisZNZBbC5D5NgsSi5lhFWmDH_hamPPHY6MQhoolw~~&file_name=2022_573+%2b+574_07-2022-QH15.doc",
+      "path": "raw/congbao/37504/2022_573---574_07-2022-QH15.doc",
+      "sha256": "36f7fe3f978b9678bd41f6245fb1e715dc444a8276e933d57f027caa51495ab4",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

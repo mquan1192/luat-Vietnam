@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "41339",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-32-2024-qh15-41339.htm",
+  "fetched_at": "2026-12-13T05:29:15.247638594Z",
+  "page_sha256": "9861eddb1928abeb7b732f75d8249350f678532f6e19f61f2108d0acc5bf098e",
+  "attrs": {
+    "Công báo": "369 + 370 , 371 + 372",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "01/07/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "32/2024/QH15",
+    "Trích yếu": "luật Các tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-41337.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2024-03-02",
+  "files": [
+    {
+      "name": "2024_369 + 370_32-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtICl0HLB9eVKMAY6fmJWgqx_mVk6GtJQPdKRpEosdaz1i4_EP-UpHcl9mUHlxvQmvouMpKh7pHtvOKgs2CrIjQ~~&file_name=2024_369+%2b+370_32-2024-QH15.doc",
+      "path": "raw/congbao/41339/2024_369---370_32-2024-QH15.doc",
+      "sha256": "f830cc3b7dc85850e7fa50e7858cba796f42859f14703a5800cbda724cdebfc7",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_369 + 370_32-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtICl0HLB9eVKMAY6fmJWglZdAFE53pzPMjSRr4mauvsglWSoLhCVrPIzjkJjN0XK9iE1E9GPhRevvB12NY7-lg~~&file_name=2024_369+%2b+370_32-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_371 + 372_32-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_hq1hOoPpjWGUJKewKc2jtPOPu2Ks7ajeFoz3NAmdcVMQYCoVjm-3sPYJHrS1GpKYj-JBbwrX7dTu3g_SI2-gQ~~&file_name=2024_371+%2b+372_32-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_371 + 372_32-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_hq1hOoPpjWGUJKewKc2jnmom99D0aquX0vamahBOqcBqxCw76rGQGNLBOmfBEc6NZMBJCtN0cSRKkfFBXrvug~~&file_name=2024_371+%2b+372_32-2024-QH15.doc",
+      "path": "raw/congbao/41339/2024_371---372_32-2024-QH15.doc",
+      "sha256": "831eba34cf207ed2402e3e477dcb30362db656ac26e8c860d8c1f2e85039d801",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

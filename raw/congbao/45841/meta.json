@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45841",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-57-vbhn-vpqh-45841.htm",
+  "fetched_at": "2026-12-13T05:47:32.593984484Z",
+  "page_sha256": "d89bbe893a65900914a1fd0a669adb36a6aa90fac3f0377d5d837dff8b818876",
+  "attrs": {
+    "Công báo": "1089 + 1090",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "57/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1089-1090-45837.htm",
+  "cong_bao_title": "Công báo số 1089 + 1090 ngày 2025-08-29",
+  "files": [
+    {
+      "name": "2025_1089 + 1090_57-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS0SZS9ZU5kiBrVCe42XaXK1v7YC51kHcCC0Or_X2s1wdmd_P5rRJTplCVj8HkOgdGax4K1dFORltXosPHAJO4Q~~&file_name=2025_1089+%2b+1090_57-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1089 + 1090_57-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS0SZS9ZU5kiBrVCe42XaXLZ1o-2t3nhpYkHcrwBxu2qdkK6oXLktmf3z6dNGohw1yriWohcllOq9QH7x5dkb-A~~&file_name=2025_1089+%2b+1090_57-VBHN-VPQH.doc",
+      "path": "raw/congbao/45841/2025_1089---1090_57-VBHN-VPQH.doc",
+      "sha256": "cacb782543b7b26fcc4868bbe7d7ac3ea835267f1066235255a7ea4556a8dc05",
+      "bytes": 619520,
+      "content_type": "application/msword"
+    }
+  ]
+}

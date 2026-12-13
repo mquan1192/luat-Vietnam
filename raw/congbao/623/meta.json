@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "623",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-62-2010-qh12-623.htm",
+  "fetched_at": "2026-12-13T05:37:28.798389693Z",
+  "page_sha256": "b2390486e7f1ea60e14002ec67aa5721f9b005f255fe986667a4bef948dc1b4d",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/11/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "62/2010/QH12",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-8874.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2011-04-02",
+  "files": [
+    {
+      "name": "2011_167 + 168-62_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHxXLW_nbrWVe1hiEfsXEaJd0cuuq8sCkdfNuWZUBrvPIkndxaLvfYYKn_pag_uUj&file_name=2011_167+%2b+168-62_2010_QH12.pdf",
+      "path": "raw/congbao/623/2011_167---168-62_2010_QH12.pdf",
+      "sha256": "ea5bfe7bf8c7f5917235a1b48ff4aae676524c5ecf71aa79582f555b262ce8ca",
+      "bytes": 314444,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

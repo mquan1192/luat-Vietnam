@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28604",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-28604.htm",
+  "fetched_at": "2026-12-13T06:01:18.385597545Z",
+  "page_sha256": "dfcea1ee46dbd27f3901fed7cc0bc735c980cb9fa7d5d24f453d6f80fa300439",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "52/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-28602.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_303 + 304_52-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS-pSzMPBhkfAtqbStWYwJwiLrrNNKOoQEovikfmOQbuAeURq9xPaRl2ryxrImGliF_GVU9boudOaYLGaZZP-qA~~&file_name=2019_303+%2b+304_52-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_303 + 304_52-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS-pSzMPBhkfAtqbStWYwJ11YU6QStQ7eKlBPQVHy-a0cfwRLg3NvVFg_ck3BHa61vEqPWON64SdUDfb0cVdtXQ~~&file_name=2019_303+%2b+304_52-VBHN-VPQH.doc",
+      "path": "raw/congbao/28604/2019_303---304_52-VBHN-VPQH.doc",
+      "sha256": "716c44d6181e8ccf2c282fd8179302fff7953515d1f58e9203832a4c839575c7",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

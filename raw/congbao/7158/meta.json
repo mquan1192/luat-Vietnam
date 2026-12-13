@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7158",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-vpqh-7158.htm",
+  "fetched_at": "2026-12-13T06:06:47.404818186Z",
+  "page_sha256": "ff3244a92bcff33f9b7574a22dd210983837cc0557897354031ed15cb553670f",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "13/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật phòng, chống ma túy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-7151.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2013-08-08",
+  "files": [
+    {
+      "name": "2013_465 + 466-13_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJkSPX7rFmMnndF2sPITt2K6JrTFvU8ZDntbmKAamIo9SjpcCXdVcuYaXmV6MZJsX&file_name=2013_465+%2b+466-13_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7158/2013_465---466-13_VBHN-VPQH.pdf",
+      "sha256": "b9575b9afcac224474dfda71f0440f110495be4f3044c07d82b06f96d2bbc355",
+      "bytes": 489252,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

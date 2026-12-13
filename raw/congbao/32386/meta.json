@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32386",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-32386.htm",
+  "fetched_at": "2026-12-13T05:58:34.220162652Z",
+  "page_sha256": "d47c258b84fd7c9e2acbd864bbb5d858470bcf0cc94e0a73d94a1598f94e15c9",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "12/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kinh doanh bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-32385.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1061 + 1062_12-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkcswqT4L8cfExtPm1Gc9KhW0MsjIrpqubkunAxKLZZWQ4bL0o09t83WCzqqKY2F1JDnqnrFEQCWUuIa7X_xm9w~~&file_name=2020_1061+%2b+1062_12-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1061 + 1062_12-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkcswqT4L8cfExtPm1Gc9Km6ZCXMfXbnCFAfegihmC0MTJbwVSkSn0JBgc5Ul7ZvQNOR4_D4DmdBVNsLAO0YASw~~&file_name=2020_1061+%2b+1062_12-VBHN-VPQH.doc",
+      "path": "raw/congbao/32386/2020_1061---1062_12-VBHN-VPQH.doc",
+      "sha256": "4c7b36ee1a9f1418d3060841f64cc2f022b70929a304cc89967b52f9f1609d65",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

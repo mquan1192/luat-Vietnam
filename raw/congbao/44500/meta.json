@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44500",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-42-vbhn-vpqh-44500.htm",
+  "fetched_at": "2026-12-13T05:48:16.421043822Z",
+  "page_sha256": "206ad1aaf2610272baff13d0ac9378f41a5db33c04c7215e8565c885409a268d",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "42/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giao dịch điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-44499.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_561 + 562_42-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBFd4Kxt7NepO9msQXvgE5LPI-WEb4VzNhzzY5sKvySlW4iCkKW4rFsbY9Zu63S1ITd2bGmAuU3OMTf8YgKJMQ~~&file_name=2025_561+%2b+562_42-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_561 + 562_42-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBFd4Kxt7NepO9msQXvgEzKimBXfXVWAy-zlLWbI36M_VJTZPOLg8BFoXk_rEQV68ZO2WbViufpvKlxQVilaYg~~&file_name=2025_561+%2b+562_42-VBHN-VPQH.doc",
+      "path": "raw/congbao/44500/2025_561---562_42-VBHN-VPQH.doc",
+      "sha256": "43c1ff7b17b4758856e0da91734d6e7a183affacf489b6ede5ef6e2f5fc4cd4e",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

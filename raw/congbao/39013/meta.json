@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39013",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-39013.htm",
+  "fetched_at": "2026-12-13T05:55:20.612721540Z",
+  "page_sha256": "97f2818dbda0671515ef1fe94d955d7f34d18737d4556ed1eaee203cfa140772",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/12/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "22/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế thu nhập doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-39012.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2023-03-06",
+  "files": [
+    {
+      "name": "2023_575 + 576_22-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGMQlBjZjsacEMyGLPNIZSbQzXOmAg57uqA8Pon-PLGXIZr-Co75yoPS4m-Mrl3ykZKm2egj1vJQSBQArTyZ4pA~~&file_name=2023_575+%2b+576_22-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_575 + 576_22-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGMQlBjZjsacEMyGLPNIZSQJ3vsOmqPUfealAzAu1Qb5QH4819gTgelG9JQfq9LPb_9MhDTRQlDCRZEUWe2LRVw~~&file_name=2023_575+%2b+576_22-VBHN-VPQH.doc",
+      "path": "raw/congbao/39013/2023_575---576_22-VBHN-VPQH.doc",
+      "sha256": "37d3199abdeeb09d92fb0a5e4698980e3e792fa94d080f63f31166e827b0f11d",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

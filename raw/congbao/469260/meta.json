@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469260",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-85-vbhn-vpqh-469260.htm",
+  "fetched_at": "2026-12-13T05:39:39.200127723Z",
+  "page_sha256": "591a3259302e4f4771bfe50bc0f6407c2c917a820d5459ea163e4ce4d558d167",
+  "attrs": {
+    "Công báo": "220",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "85/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống thiên tai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/220-47138.htm",
+  "cong_bao_title": "Công báo số 220 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_220_85/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4YRZoAZy1kGzWOZi7lwjsARmRxiuio56JNBIN6fGcTi0ivKSMGKfhFxOJnIfRVEYJA~~&file_name=2026_220_85%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469260/2026_220_85-VBHN-VPQH.docx",
+      "sha256": "41f17e08d8f429c3f9d940752fbd3184b88af5071a1132a7cce5279e0014af7d",
+      "bytes": 114066,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_220_85/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4Rwnd8eBwn-c5374-dT5uk9tIaX3NaSGfUoPfQoExueFrAulEFBCZX8tGkoUNBJ-zA~~&file_name=2026_220_85%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

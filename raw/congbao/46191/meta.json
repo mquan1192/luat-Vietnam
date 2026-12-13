@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46191",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-152-vbhn-vpqh-46191.htm",
+  "fetched_at": "2026-12-13T05:43:28.452858451Z",
+  "page_sha256": "426599e3588a7f0abb246780ccee918e02d91503a7abfe5fcc3adfb2a940c5a5",
+  "attrs": {
+    "Công báo": "1369 + 1370",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HOÀNG HIỆP - Lê Quang Tùng",
+    "Số, ký hiệu": "152/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Dân số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1369-1370-46187.htm",
+  "cong_bao_title": "Công báo số 1369 + 1370 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1369 + 1370_152-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtdREtgBnN9A1_LoUEQC_DdyU0deZ0Z8An8KJXdkOpJS4aj5TeIzVIS32dO0uFoMy8ZW4s5riCO2mlGMEplrwQg~~&file_name=2025_1369+%2b+1370_152-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1369 + 1370_152-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtdREtgBnN9A1_LoUEQC_DbPsV1p-53TXYU2R8quvXoFQRioRMxLt-f65C6qtzIT-_60YmoWzBboRodWu86AkYQ~~&file_name=2025_1369+%2b+1370_152-VBHN-VPQH.doc",
+      "path": "raw/congbao/46191/2025_1369---1370_152-VBHN-VPQH.doc",
+      "sha256": "7f2b1410f900dbe5009d7a3670ea744cda68956ecf95ca29e14cf83150966c63",
+      "bytes": 636416,
+      "content_type": "application/msword"
+    }
+  ]
+}

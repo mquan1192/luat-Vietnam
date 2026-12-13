@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-200-2016-tt-btc-21701.htm",
+  "fetched_at": "2026-12-13T05:35:44.575807470Z",
+  "page_sha256": "9550a7eb3b4bfe74d23f2afee44253a48b2efc989a0bb094f9f60c6b42b1d9b6",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "200/2016/TT-BTC",
+    "Trích yếu": "quy định việc lập, quản lý, sử dụng và quyết toán kinh phí bảo đảm hoạt động của cơ quan thi hành án dân sự, kinh phí cưỡng chế thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-21692.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2017-01-04",
+  "files": [
+    {
+      "name": "200_2016_TT-BTC(16198).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtsfiApnkpoqq4GKQMhh8ahFl1dBMh49A2d6AbzJXpQUyfaOils9_8Zk2BBKzMDk3&file_name=200_2016_TT-BTC(16198).pdf",
+      "path": "raw/congbao/21701/200_2016_TT-BTC-16198-.pdf",
+      "sha256": "0817e06dc58b84a4a996fddb0d62d53feb97793018b2281a6eb5d322e7914298",
+      "bytes": 399666,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

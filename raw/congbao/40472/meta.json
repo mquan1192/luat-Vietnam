@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40472",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-40472.htm",
+  "fetched_at": "2026-12-13T05:54:09.006869478Z",
+  "page_sha256": "9e6ff6f8bb89a040c911ed1da8d32d9d5602308c62826139bb8433b48a4e9de7",
+  "attrs": {
+    "Công báo": "1225 + 1226",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "33/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1225-1226-40471.htm",
+  "cong_bao_title": "Công báo số 1225 + 1226 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1225 + 1226_33-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRHP5a-mDPD-Dxjm-1jimGqm0bTu0zfAUVcbYa5DEKBYXSXxJ6AjA2OHAKfPB_Ro2n7vcf1Lun-mM_734JoORVw~~&file_name=2023_1225+%2b+1226_33-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1225 + 1226_33-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRHP5a-mDPD-Dxjm-1jimGmu6_03QSkxJ6MhaJZKb50AnjnFa-vZjW1ZLB_ApmlXuiFPwizq2O1G66JySwSFXtQ~~&file_name=2023_1225+%2b+1226_33-VBHN-VPQH.doc",
+      "path": "raw/congbao/40472/2023_1225---1226_33-VBHN-VPQH.doc",
+      "sha256": "39e5bb127b58480dc7fb4c98d0b444faa684c1703974644e26c56e2f920c0e0a",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

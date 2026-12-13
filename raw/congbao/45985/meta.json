@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45985",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-91-vbhn-vpqh-45985.htm",
+  "fetched_at": "2026-12-13T05:46:15.115334831Z",
+  "page_sha256": "5363b2cf97640a6334181c64a513451e86c8f3c7b9c346586773a3da6db3d1d6",
+  "attrs": {
+    "Công báo": "1247 + 1248",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Quốc Hưng - Lê Quang Tùng",
+    "Số, ký hiệu": "91/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý nợ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1247-1248-45981.htm",
+  "cong_bao_title": "Công báo số 1247 + 1248 ngày 2025-09-06",
+  "files": [
+    {
+      "name": "2025_1247 + 1248_91-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_h_vf-PNJFhm9FNidbFb5YYr0nkPFEiqhNxQgi-RNExAka0ELKfLtMuMJDbn10K9ePGnXegvVlwKemUgRMEZA~~&file_name=2025_1247+%2b+1248_91-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1247 + 1248_91-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_h_vf-PNJFhm9FNidbFb9HqNjRjWslaoYyUl3Ywdm47vtFd6DinSMQnVX6yik71c2yrirfyj4NhH79tVtW2ZQ~~&file_name=2025_1247+%2b+1248_91-VBHN-VPQH.doc",
+      "path": "raw/congbao/45985/2025_1247---1248_91-VBHN-VPQH.doc",
+      "sha256": "1173e998ba3c34330312296910fe682bc88fa15465013335348de36e184f123f",
+      "bytes": 648192,
+      "content_type": "application/msword"
+    }
+  ]
+}

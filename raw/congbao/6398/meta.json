@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6398",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-35-2013-qh13-6398.htm",
+  "fetched_at": "2026-12-13T05:36:29.687749837Z",
+  "page_sha256": "99ed67dd620236a331b075f905479330c9813cb3b34653db580cf27b5874d9cc",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "35/2013/QH13",
+    "Trích yếu": "Luật hòa giải ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-6392.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_407 + 408-35_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAX41kPfktLd7AR_8L6vf1jpgzgTR1HeT7U7aXrN5SA1yEOQAn2QG5l2pHmnwh6I7&file_name=2013_407+%2b+408-35_2013_QH13.pdf",
+      "path": "raw/congbao/6398/2013_407---408-35_2013_QH13.pdf",
+      "sha256": "3415d39344a4313b1babdbbb5ab0efd6275d6edb7e2374afa2b6c3420bad848e",
+      "bytes": 408771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

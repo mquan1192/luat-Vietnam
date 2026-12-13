@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46193",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-149-vbhn-vpqh-46193.htm",
+  "fetched_at": "2026-12-13T05:43:34.411308080Z",
+  "page_sha256": "aaa42718a59b5952b50cc9853fa79d69e27861a143bd66bcebf73d24c05c03ab",
+  "attrs": {
+    "Công báo": "1371 + 1372",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Nguyễn Sinh Nhật Tân - Lê Quang Tùng",
+    "Số, ký hiệu": "149/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1371-1372-46192.htm",
+  "cong_bao_title": "Công báo số 1371 + 1372 ngày 2025-09-23",
+  "files": [
+    {
+      "name": "2025_1371 + 1372_149-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRweCVzJoElM8cuc0-Ko0ZQqFXLrhFbn7JHDV3EMnQ6xp7vS0W06EAjoB2H5d1MaqxPOzw81SF9W7_HznjaIFGbQ~~&file_name=2025_1371+%2b+1372_149-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1371 + 1372_149-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRweCVzJoElM8cuc0-Ko0ZQvXOH3lK01DBUKPzoX-rJQPgHS0Uu1do6ty_t49qu8_SdCIFnNH4udbbFsG9PKozkg~~&file_name=2025_1371+%2b+1372_149-VBHN-VPQH.doc",
+      "path": "raw/congbao/46193/2025_1371---1372_149-VBHN-VPQH.doc",
+      "sha256": "a750d0ddcf8b0628ded9be25e28b90269699043036dc1658f6c73076079277f9",
+      "bytes": 761344,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "44483",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-35-vbhn-vpqh-44483.htm",
+  "fetched_at": "2026-12-13T05:48:37.678579113Z",
+  "page_sha256": "771b2ef2d8dbabb0f673e1f2cd3fe4bb1f84b8697928e23b06bda38c42e858db",
+  "attrs": {
+    "Công báo": "551 + 552 , 553 + 554",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "35/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tổ chức chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-44479.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_551 + 552_35-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUiNo9d7RJw2BkWSTx4Baj9_vQcCHASbjE5PrGZ6iGRr6zYU73sQUQIN1BgmnyOOfYBsXssc3g3hLUlmDsxiYYQ~~&file_name=2025_551+%2b+552_35-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_551 + 552_35-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUiNo9d7RJw2BkWSTx4Baj-gQhrAQZUjI2Wluexu2PNdOXwktlAC4w-39NLXsdpxQiuTy8mOfweLnhsRcS-biQg~~&file_name=2025_551+%2b+552_35-VBHN-VPQH.doc",
+      "path": "raw/congbao/44483/2025_551---552_35-VBHN-VPQH.doc",
+      "sha256": "3db8bef52f24fba9810c3778c353eee45947cc7f4c9c7f8c98d31ac48d228b58",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_553 + 554_35-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUiNo9d7RJw2BkWSTx4Baj2SnbOZ_yIcWXUb1_xpo___S-3FMhnTO80zRshMvtnJIfKgYPNriBkcmwGGw0BQFRw~~&file_name=2025_553+%2b+554_35-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_553 + 554_35-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUiNo9d7RJw2BkWSTx4Baj6UE3juZNqNXghwcl3uVPlaYY6PESXtgGbdv1tRvWnLWJgGYdA_1Etbr-p9E1ZnA4g~~&file_name=2025_553+%2b+554_35-VBHN-VPQH.doc",
+      "path": "raw/congbao/44483/2025_553---554_35-VBHN-VPQH.doc",
+      "sha256": "edf644f1974e47c67dfdd6a0b32b48ef76239820530e74346436ed6a603421b4",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40485",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-40485.htm",
+  "fetched_at": "2026-12-13T05:53:42.553584423Z",
+  "page_sha256": "c89a3c94c67562c4119648ac0120a28708a7e46a56e102552eae0e6c9da17d55",
+  "attrs": {
+    "Công báo": "1233 + 1234",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "27/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1233-1234-40484.htm",
+  "cong_bao_title": "Công báo số 1233 + 1234 ngày 2023-11-28",
+  "files": [
+    {
+      "name": "2023_1233 + 1234_27-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbQU3w3Ks8mCnJLS49J_GP5d7-YHOJZBMHwpi2mlItkBQH6YNOKSBzzv53rLW1ABhchfU8EPyxt6VrOUzDUZNKQ~~&file_name=2023_1233+%2b+1234_27-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1233 + 1234_27-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbQU3w3Ks8mCnJLS49J_GP7qERa-zQjY0KddBOnI68FH4-f0oKwXsz_DXt6qjYPBImVJvb2r51kkTeIKquFZTQw~~&file_name=2023_1233+%2b+1234_27-VBHN-VPQH.doc",
+      "path": "raw/congbao/40485/2023_1233---1234_27-VBHN-VPQH.doc",
+      "sha256": "c345633823be9f2eaaa451e73b5c0f61fea8b53999a7c23fab2c42d375064be0",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

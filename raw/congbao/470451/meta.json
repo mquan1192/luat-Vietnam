@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470451",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-16-2026-qh16-470451.htm",
+  "fetched_at": "2026-12-13T05:24:08.600405332Z",
+  "page_sha256": "f145e9d5d34cbb4d6243c3ff3cfba3804d3ae73e89745c3b1143b2d62c0f6b33",
+  "attrs": {
+    "Công báo": "520",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "16/2026/QH16",
+    "Trích yếu": "Luật Hòa giải ở cơ sở"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/520-47471.htm",
+  "cong_bao_title": "Công báo số 520 ngày 2026-09-22",
+  "files": [
+    {
+      "name": "2026_520_16/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9D7XBrvinoSU-Xt3az_nfLIILYZMj_Yrp-XCxDw-Q3e2WiTVqkU6bOjQ4bmmYbIgwqUk1K2OxETaN1PHC-ErRg~~&file_name=2026_520_16%2f2026%2fQH16.docx",
+      "path": "raw/congbao/470451/2026_520_16-2026-QH16.docx",
+      "sha256": "346c7abae92018c265b25e319272387aabaf8e53243c291a3393d5793f9639e0",
+      "bytes": 81895,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_520_16/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9D7XBrvinoSU-Xt3az_nfGKPeGgqYuLTKkmFZSjOmk0SIaHjdMVjal1Yei7W0NbZ9Mj4ND20J5nbbm8on_EZ7A~~&file_name=2026_520_16%2f2026%2fQH16.pdf"
+    }
+  ]
+}

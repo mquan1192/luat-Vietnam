@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46086",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-126-vbhn-vpqh-46086.htm",
+  "fetched_at": "2026-12-13T05:44:44.757505286Z",
+  "page_sha256": "1e132cb005106b714d8404e59de3e12254719b3a9cf70a9525f9001301b99f11",
+  "attrs": {
+    "Công báo": "1311 + 1312",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Vũ Mạnh Hà - Lê Quang Tùng",
+    "Số, ký hiệu": "126/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1311-1312-46085.htm",
+  "cong_bao_title": "Công báo số 1311 + 1312 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1311 + 1312_126-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR42x79qXiIO35R_IbonWiQOBTl60yuRpXN-CW9hcjK4oGr3zcfYwQkZHTKc4bv1JnuQMUexAbqTRf5VruoL8Ahg~~&file_name=2025_1311+%2b+1312_126-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1311 + 1312_126-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR42x79qXiIO35R_IbonWiQCNbbOb1Qk6AIihATgFO-Ds_Gx-KE86a8HsfzpVTQ4X-o-j1Z1qKr2GzGv8XPHWtUQ~~&file_name=2025_1311+%2b+1312_126-VBHN-VPQH.doc",
+      "path": "raw/congbao/46086/2025_1311---1312_126-VBHN-VPQH.doc",
+      "sha256": "dc590ad2cc1a25189e5a5c02b6ff8e283d57cc85868257d4d2cec1c5feac78b2",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

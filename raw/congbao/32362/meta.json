@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32362",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-32362.htm",
+  "fetched_at": "2026-12-13T05:58:59.737879520Z",
+  "page_sha256": "fde2e2d0fbc62eeb9199e7ae85bdb559f420ec4d68e843b6ce0950b87e1f2746",
+  "attrs": {
+    "Công báo": "1043 + 1044 , 1045 + 1046",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-32360.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2020-11-10",
+  "files": [
+    {
+      "name": "2020_1043 + 1044_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qIRD01ln5VqKfoMHEtLaa5tCkdn0mH874_xgJHTPAdn2yAUAH3BUDGacdb6FKltL7Th2PIgcNbSUwYzraGpXA~~&file_name=2020_1043+%2b+1044_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1043 + 1044_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qIRD01ln5VqKfoMHEtLaQ12obrAyqC9STSaoZg_RHX8dRDGr74HT55RaExWawEGHuIm1r3qOtDYrJ6aXwfxfw~~&file_name=2020_1043+%2b+1044_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/32362/2020_1043---1044_02-VBHN-VPQH.doc",
+      "sha256": "1a136b6dd00bbc67da13bda80cfb17d463c9ad993707cae0614b0cfa8f4ad0b1",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1045 + 1046_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qIRD01ln5VqKfoMHEtLaWBBgVTAUKnEwATebRC4SdxLctSxJQBAIIb50NRvHg9zIvul0JGLfqxebREIU4wD3w~~&file_name=2020_1045+%2b+1046_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1045 + 1046_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_qIRD01ln5VqKfoMHEtLaVMVN50R9QfmL0lrNAOLTlB5ba4ZFR8khfgucjQ0PaEfIwjLxkl9JnCTB7a9PAlx0w~~&file_name=2020_1045+%2b+1046_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/32362/2020_1045---1046_02-VBHN-VPQH.doc",
+      "sha256": "ba6f518a91f099b6d424d4926ffdbc8dcf3ab520a4e4dd7ba5149cb178689c03",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29273",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-41-2019-qh14-29273.htm",
+  "fetched_at": "2026-12-13T05:31:54.220280421Z",
+  "page_sha256": "9b64b7bf1f311ae30c9b9082b83f5e46ee2637e09015614507fd79a3eacca269",
+  "attrs": {
+    "Công báo": "575 + 576 , 577 + 578",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "41/2019/QH14",
+    "Trích yếu": "luật Thi hành án hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-29271.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2019-07-21",
+  "files": [
+    {
+      "name": "2019_575 + 576_41-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf9C5cqSgcAb1660WKNWGmOTWL7DfgOXRlLjrtaHFCm0twWM9GIvMutIXTlUVXIepi4B4VArXuVbB7EOLnYx9Fg~~&file_name=2019_575+%2b+576_41-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_575 + 576_41-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf9C5cqSgcAb1660WKNWGmBrEXYM2WPqVTGeRWbCYDGFYIhDG5uoJTmeZlJ3vC-I6dUnq04a9kk7zPCm7BhjHYQ~~&file_name=2019_575+%2b+576_41-2019-QH14.doc",
+      "path": "raw/congbao/29273/2019_575---576_41-2019-QH14.doc",
+      "sha256": "cf9b4610b52b6362742ba3a9ef95ad887324784b6c19b24badac20eed9a6a853",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_577 + 578_41-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf9C5cqSgcAb1660WKNWGmLueppmq1zA4cK5DovamXbuscSUpD6qryKPuOXW2gWN0D67LXa1bPhJu1I2maJgAQA~~&file_name=2019_577+%2b+578_41-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_577 + 578_41-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf9C5cqSgcAb1660WKNWGmIu5XsGhvLE4A6JGkhOXsBy2reU2r1Sau1J0JRnvIg3_CJcaNLq8hhDLZl2raNNWJg~~&file_name=2019_577+%2b+578_41-2019-QH14.doc",
+      "path": "raw/congbao/29273/2019_577---578_41-2019-QH14.doc",
+      "sha256": "ad75bf50c5999a7be57f4529c6525168f156eb81d0bbdccc243b9af167ced28d",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

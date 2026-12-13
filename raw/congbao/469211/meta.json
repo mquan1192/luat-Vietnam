@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469211",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-81-vbhn-vpqh-469211.htm",
+  "fetched_at": "2026-12-13T05:39:47.200333623Z",
+  "page_sha256": "27bee1afeb6632f7cdda6b1d11b28c4ec571bb6de995780c1a5a023e6bed7635",
+  "attrs": {
+    "Công báo": "203",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "81/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư theo phương thức đối tác công tư"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-47119.htm",
+  "cong_bao_title": "Công báo số 203 ngày 2026-04-10",
+  "files": [
+    {
+      "name": "2026_203_81/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuMkln1V-TJAzbQdUo8wacuOVFCXqBX06X_yTfp1efQ69UFbRY8ty9lBJLGyK3Nvqpw~~&file_name=2026_203_81%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469211/2026_203_81-VBHN-VPQH.docx",
+      "sha256": "a9b1e5bbd8c5f93afb04a93d47517dff2ae3a3b8ad3bf4b2eacece0ad73d5130",
+      "bytes": 138414,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_203_81/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuNdieqrdQI6-w4vONsaGuCep3WX4ADzsxNiESqN7AW3FCHcybYcEsIIWkOXsRY2rHzj40H3OoUObz6Mfkh7QYg~~&file_name=2026_203_81%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

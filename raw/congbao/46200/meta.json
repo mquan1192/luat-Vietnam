@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46200",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-153-vbhn-vpqh-46200.htm",
+  "fetched_at": "2026-12-13T05:43:21.905684610Z",
+  "page_sha256": "17c5bb75c2bede4d0b7280a87e2720ee33e145486c7cd9d5139eb1845d79d689",
+  "attrs": {
+    "Công báo": "1375 + 1376",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Minh Chính - Lê Quang Tùng",
+    "Số, ký hiệu": "153/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1375-1376-46199.htm",
+  "cong_bao_title": "Công báo số 1375 + 1376 ngày 2025-09-23",
+  "files": [
+    {
+      "name": "2025_1375 + 1376_153-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlU9jpkm6n_wTtKITffmdjySs6GFeBrY14eIOhir17bUz3NdHH4NwTJfcwukop_cuP81QGsgma01KHf8GMRWoEw~~&file_name=2025_1375+%2b+1376_153-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1375 + 1376_153-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlU9jpkm6n_wTtKITffmdj2mcyjhNmr-JkZmgeTdHlG118n17qHXcNQrdEsIbSgvPDxUIu_FdhaWi_RUY1Mgi8A~~&file_name=2025_1375+%2b+1376_153-VBHN-VPQH.doc",
+      "path": "raw/congbao/46200/2025_1375---1376_153-VBHN-VPQH.doc",
+      "sha256": "ad6ae0b542a4455a7b7d92da3b779fcedc4485f0a3886c1317a99cde5addaab2",
+      "bytes": 987136,
+      "content_type": "application/msword"
+    }
+  ]
+}

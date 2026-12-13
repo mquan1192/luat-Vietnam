@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39014",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-39014.htm",
+  "fetched_at": "2026-12-13T05:55:17.674803817Z",
+  "page_sha256": "718d65e3acbc96d39910d802e96148ca4dec6c759fb4faddd2450eb2578a865c",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/12/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "23/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế tài nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-39012.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2023-03-06",
+  "files": [
+    {
+      "name": "2023_575 + 576_23-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQiL6_tuS1ixyjto3YTe48wLSlFotElC9zuzakstS4fx6JQgrxdKOvJHN016XtYoQDr5Z-flZ5AJLcgqkOPasg~~&file_name=2023_575+%2b+576_23-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_575 + 576_23-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQiL6_tuS1ixyjto3YTe4yK-piIqARy6I6YaVpU1zH8-_SnE62eZ7_8ZlxSchOiO80dvCs3EXBcAje1cNKjn4A~~&file_name=2023_575+%2b+576_23-VBHN-VPQH.doc",
+      "path": "raw/congbao/39014/2023_575---576_23-VBHN-VPQH.doc",
+      "sha256": "0d9eff816d5d163e62e0e306e695c26df287b60bce972b01a617bcb18b8bfce3",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

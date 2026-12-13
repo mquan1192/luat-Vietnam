@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8109",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2014-tt-btc-8109.htm",
+  "fetched_at": "2026-12-13T05:36:53.744556542Z",
+  "page_sha256": "2ac861e4dfa642a9cb2ac16814cff0fdc14240e1a3e64e995152b1c84236bdde",
+  "attrs": {
+    "Công báo": "407 + 408 , 409 + 410 , 411 + 412",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "22/2014/TT-BTC",
+    "Trích yếu": "quy định thủ tục hải quan điện tử đối với hàng hóa xuất khẩu, nhập khẩu thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-8101.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2014-04-01",
+  "files": [
+    {
+      "name": "2014_407 + 408-22_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnQr6ZIOz4g96AwMOVTpse_67ZpGhu-5NTOCCasm1MIO81J0hU9fNXGRENp6OwnQt&file_name=2014_407+%2b+408-22_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8109/2014_407---408-22_2014_TT-BTC.pdf",
+      "sha256": "5c9455cb53604f966c7e3f878985be42988dea653e2958c83683daec149d19c3",
+      "bytes": 1162185,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_409 + 410-22_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxykD_gtUEdiKoTBA199HI8lQN9izQYyY1yRTRCxA25mlYN91_sut_-jNPMyoejjY&file_name=2014_409+%2b+410-22_2014_TT-BTC.pdf"
+    },
+    {
+      "name": "2014_411 + 412-22_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI6XeG0yCp_hb3HDw3afcI-3l14bVtkSyXMaV9fHCDwwgcPVwj93JAPBj_H8n5Qzd&file_name=2014_411+%2b+412-22_2014_TT-BTC.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469266",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-91-vbhn-vpqh-469266.htm",
+  "fetched_at": "2026-12-13T05:39:26.199378686Z",
+  "page_sha256": "25d1ef6acddee8baf7b0f7b74236c6b589e0e1b82199df27f794176c03d345ac",
+  "attrs": {
+    "Công báo": "223",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "30/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "91/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thủy sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-47141.htm",
+  "cong_bao_title": "Công báo số 223 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_223_91/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYQTqsCZ3tXnIIMNEe1up_gyl3LcdfgvbMKCLwIHCTXJ4v8dU0sSL0jXn1MCuLW3bWQ~~&file_name=2026_223_91%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469266/2026_223_91-VBHN-VPQH.docx",
+      "sha256": "03f2ed1e8e98d01d6a7432e49b0989ed0d0238589fa0654eab150c465646ac17",
+      "bytes": 142548,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_223_91/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfXwZZ7ZVGIeoRRzScS4AYUrYX2eTfIUNi1k3oAOiAxNLkyShzkOXIEiHUn1b1vCbv6dtVV64n4NIMMRSx3tJuA~~&file_name=2026_223_91%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

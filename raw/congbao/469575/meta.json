@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469575",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-110-vbhn-vpqh-469575.htm",
+  "fetched_at": "2026-12-13T05:38:42.824136905Z",
+  "page_sha256": "4f34b2e5d5d82e8021a2330525d5b5fd40045344870025a806dc7e4d4fa9388f",
+  "attrs": {
+    "Công báo": "298",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "19/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "110/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống mua bán người"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/298-47217.htm",
+  "cong_bao_title": "Công báo số 298 ngày 2026-06-01",
+  "files": [
+    {
+      "name": "2026_298_110/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2jYmRdWjfFcaqZ8eWxE3uuGMlShqLKi5Gtgqurr0Z_zXMjTg6RQrM95sa-YPH93QU1tma6A7RnFMym9zDDFmfQ~~&file_name=2026_298_110%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469575/2026_298_110-VBHN-VPQH.docx",
+      "sha256": "21b5b76ed555ce1fcbd794621db7ec4d6965e464f411c8f55d42946ac662dcf2",
+      "bytes": 90287,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_298_110/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2jYmRdWjfFcaqZ8eWxE3ui9QgdTefvK7xR0vJheaZVsQSq2VxZodOiGgwKG-WJr9zyyijTO7ZB60cluy8JLPEw~~&file_name=2026_298_110%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

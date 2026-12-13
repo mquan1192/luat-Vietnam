@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45821",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-54-vbhn-vpqh-45821.htm",
+  "fetched_at": "2026-12-13T05:47:34.611902607Z",
+  "page_sha256": "ed28504e9865804743f8befb52562bba7b385ef9af9c4dd2f44f5c6ff2f73e03",
+  "attrs": {
+    "Công báo": "1083 + 1084",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "54/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1083-1084-45817.htm",
+  "cong_bao_title": "Công báo số 1083 + 1084 ngày 2025-08-23",
+  "files": [
+    {
+      "name": "2025_1083 + 1084_54-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4TbtDZNY5nzc2xjV6iIAaWJflnSyuwVzndeep17odBhdMz5QxvF_UepSQtGdJPPUZM_GXKkP_KpiQBAZYNnIaQ~~&file_name=2025_1083+%2b+1084_54-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1083 + 1084_54-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4TbtDZNY5nzc2xjV6iIAaRdn-OK4CdA2eJS8NQaKBso3tYR-OLSQVdCDKxOjeYxY1djAv3g3dVyl-qquBZZ3Zw~~&file_name=2025_1083+%2b+1084_54-VBHN-VPQH.doc",
+      "path": "raw/congbao/45821/2025_1083---1084_54-VBHN-VPQH.doc",
+      "sha256": "cad046b2333e29f317a25d89dbf60a5236baaa0e595326681fd90c3a214cf75a",
+      "bytes": 768000,
+      "content_type": "application/msword"
+    }
+  ]
+}

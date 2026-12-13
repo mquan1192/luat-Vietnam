@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37556",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-37556.htm",
+  "fetched_at": "2026-12-13T05:56:52.482655636Z",
+  "page_sha256": "eebe16743335c7a3dd43be7cdea37125a9515ccddc4edea50e3894d56ddcf7d7",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "03/12/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tổ chức cơ quan điều tra hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-37553.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2022-07-22",
+  "files": [
+    {
+      "name": "2022_613 + 614_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIKWy7uqQMbSPAijx9HyP44kFyfbxqzNdrCqErAr6O941vFrXQbAF24wU783K_h5RpVtxMx92d2HnhH-KOeeH8Q~~&file_name=2022_613+%2b+614_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_613 + 614_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIKWy7uqQMbSPAijx9HyP45l04DLS01RKtwFoJjFrhjYB6Z2qfrI4v6n31mYjlz4n6aMS__H-rd3L7vpHWzomoA~~&file_name=2022_613+%2b+614_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/37556/2022_613---614_06-VBHN-VPQH.doc",
+      "sha256": "596f592fce52a9ff8907a24f830a0dcace0311f14a348e669682567105873317",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

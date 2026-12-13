@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3088",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-53-2010-qh12-3088.htm",
+  "fetched_at": "2026-12-13T05:37:43.800048142Z",
+  "page_sha256": "e288781a17414cd89a707c8a8d4a23cca80718fc027f539f6a131249a7f601bc",
+  "attrs": {
+    "Công báo": "570 + 571",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "53/2010/QH12",
+    "Trích yếu": "Luật Thi hành án hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/570-571-3084.htm",
+  "cong_bao_title": "Công báo số 570 + 571 ngày 2010-09-29",
+  "files": [
+    {
+      "name": "2010_570 + 571-53_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTx8TJ8Xx77fKgWuQc2BdqEL5ZGcCjP989rKVUus57WA4LdJ4taQXQBSu4JWe4dd8&file_name=2010_570+%2b+571-53_2010_QH12.pdf",
+      "path": "raw/congbao/3088/2010_570---571-53_2010_QH12.pdf",
+      "sha256": "63af289cafa51c428e43039e70854dfb0b2139853c303b71cded199f9b01d21c",
+      "bytes": 1997169,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

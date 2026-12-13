@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44421",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-44421.htm",
+  "fetched_at": "2026-12-13T05:49:28.889441343Z",
+  "page_sha256": "0c7a2bc098944e2c3e4f066a8c5d50f9630733a0a38f75e0c01def83dd2f4654",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "19/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-44419.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_505 + 506_19-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtV0poT_l9oPPmikF61WDRTIZ5Ry_WWCR-fjAp6PMnSCkN2WaDVR7Qq3LN-ExK5VobvNInyMxk6TzCf67mwvyFw~~&file_name=2025_505+%2b+506_19-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_505 + 506_19-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtV0poT_l9oPPmikF61WDRfj-_CdZInF33NG6WeydgRwqTg-S3mlNJWTtNEaEINwTHJozEhUr3mOmPnnHCXzHLA~~&file_name=2025_505+%2b+506_19-VBHN-VPQH.doc",
+      "path": "raw/congbao/44421/2025_505---506_19-VBHN-VPQH.doc",
+      "sha256": "4330413184947082425017f25ceb004fef49fc97437241491d5537f36447c0d5",
+      "bytes": 1068032,
+      "content_type": "application/msword"
+    }
+  ]
+}

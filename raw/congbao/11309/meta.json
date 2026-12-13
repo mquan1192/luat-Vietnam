@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11309",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2011-tt-btc-11309.htm",
+  "fetched_at": "2026-12-13T05:37:39.803832988Z",
+  "page_sha256": "ae28ee67c1ef054cbe838b7a90e5e5f6244c0d9d09dd728ac86db514284f1edc",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2011",
+    "Ngày hiệu lực": "31/07/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "83/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-11303.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2011-07-06",
+  "files": [
+    {
+      "name": "2011_395 + 396-83_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXP2YcqikU9YiH2tvOPLeiNfel0qRhBq0BWxVs7Yn_U14UPf3t_et0fkz-Zt0ABLo&file_name=2011_395+%2b+396-83_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11309/2011_395---396-83_2011_TT-BTC.pdf",
+      "sha256": "9913bf367ebba3a7dbd4ede640dcded4916c911e3e9717968fc629d72119bc2d",
+      "bytes": 589664,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

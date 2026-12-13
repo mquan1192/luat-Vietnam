@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40866",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-30-2023-qh15-40866.htm",
+  "fetched_at": "2026-12-13T05:29:49.110894881Z",
+  "page_sha256": "19404e163d2e1a0626b311461be5a786b76ddfd00bf7cc2dbb2ed5b7c98b6d52",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "28/11/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "30/2023/QH15",
+    "Trích yếu": "luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-40864.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2024-01-08",
+  "files": [
+    {
+      "name": "2024_43 + 44_30-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi3Yw2qGHwZdvm16Opc0Maif21WqZaEiQGk3zGFTW8p7R5u6Y-l-aJTCMCpzfJGFY&file_name=2024_43+%2b+44_30-2023-QH15.pdf"
+    },
+    {
+      "name": "2024_43 + 44_30-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi3Yw2qGHwZdvm16Opc0MartfpQtN5NktLSgW6d8vQjg7Br6mbuJCKiJUE98KYjOw&file_name=2024_43+%2b+44_30-2023-QH15.doc",
+      "path": "raw/congbao/40866/2024_43---44_30-2023-QH15.doc",
+      "sha256": "f22b7641536f27f0ffdd7e4cdcce220dc83218db8dc6e10a3a51fc8b300a9550",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

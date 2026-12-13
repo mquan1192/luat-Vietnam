@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470450",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2026-qh16-470450.htm",
+  "fetched_at": "2026-12-13T05:24:12.596992875Z",
+  "page_sha256": "81d4c258cd6faba304ad6cd235726ef350043c361cba7672d67e4d0dea24c2f7",
+  "attrs": {
+    "Công báo": "518",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/08/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "15/2026/QH16",
+    "Trích yếu": "Luật Sửa đổi, bổ sung một số điều của Luật Trách nhiệm bồi thường của Nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/518-47469.htm",
+  "cong_bao_title": "Công báo số 518 ngày 2026-09-21",
+  "files": [
+    {
+      "name": "2026_518_15/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrFNVnJ5_rdOq6fOa4ZOR3OQpW9NpSEOZ4qMRacZB-oozycyoqoAK6-rHxU6JoHDqbQofRocGMsw_XKz_uNfpvw~~&file_name=2026_518_15%2f2026%2fQH16.docx",
+      "path": "raw/congbao/470450/2026_518_15-2026-QH16.docx",
+      "sha256": "33ec69fb471c9b97171e1767c71db8f1593cc0226086e324cf0815c6d83b4297",
+      "bytes": 87611,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_518_15/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrFNVnJ5_rdOq6fOa4ZOR3P5FMmA952Y5OzG2CGwz_JxmqPGmBnAd36niXgMbQJ-dKpWp_fF5jPC1Z9g7UECm9Q~~&file_name=2026_518_15%2f2026%2fQH16.pdf"
+    }
+  ]
+}

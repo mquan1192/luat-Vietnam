@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12067",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-12067.htm",
+  "fetched_at": "2026-12-13T06:05:57.497899742Z",
+  "page_sha256": "896b4065fb4b9a7d107e5b3b9904be0e6a93bca86fe687d967466fd8b7025d9e",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/07/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-12066.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_729 + 730-03_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTJX1xPel00e0SOleKKYbg5qDVK5TNVDP9OokYqkmNR3hUTMFFII_3t8wkUXPsx7Z&file_name=2014_729+%2b+730-03_VBHN-VPQH.pdf",
+      "path": "raw/congbao/12067/2014_729---730-03_VBHN-VPQH.pdf",
+      "sha256": "62744e32c1a7fff7f9b818a26e1619fd9d74fde16c00538806e99f8b2bd3e7e7",
+      "bytes": 816783,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

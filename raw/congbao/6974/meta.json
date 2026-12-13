@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6974",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-79-2013-nd-cp-6974.htm",
+  "fetched_at": "2026-12-13T05:37:07.751901789Z",
+  "page_sha256": "faf235f0b96aeb4a33e43b94f0b4264ee675f8ae51a99c0e327af5271a6c7f3c",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "19/07/2013",
+    "Ngày hiệu lực": "05/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/2013/NĐ-CP",
+    "Trích yếu": "quy định về xử phạt vi phạm hành chính trong lĩnh vực thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-6964.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2013-07-31",
+  "files": [
+    {
+      "name": "2013_443+ 444-79_2013_NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoQMg5vjwFZHu8M_KxM3C_CMRXVeOsiO4eL3XCEOfKhkds6GuOwTBll3SbWJ7Efbz&file_name=2013_443%2b+444-79_2013_N%c4%90-CP.pdf",
+      "path": "raw/congbao/6974/2013_443--444-79_2013_NĐ-CP.pdf",
+      "sha256": "bf40214ac96e8cc943df4cc201d7c5efa889d2182311a3e4f0a230f0da3c7821",
+      "bytes": 363862,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

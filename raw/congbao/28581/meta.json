@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28581",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-28581.htm",
+  "fetched_at": "2026-12-13T06:01:46.185345247Z",
+  "page_sha256": "ad8507aa3679af86d8ebda4c9c6d47c4762ac821d29f4687b81ab44344c4c421",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "31/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tiêu chuẩn và quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-28578.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2019-03-11",
+  "files": [
+    {
+      "name": "2019_291 + 292_31-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgx7mVsUsN2jRxGOgJkrr96xUlxnl_EfbdgnzcYt-AFZpeYlq_S9xJngcb3gyWj31OmcjRF3bY7H_wM_k86_OlQ~~&file_name=2019_291+%2b+292_31-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_291 + 292_31-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgx7mVsUsN2jRxGOgJkrr97jEoU2SIeS1_B_zZ-MWpQtMXCXxfdmt0xw_jTRFO9Uq-GzRZe4mihf8qZIwZBWDSA~~&file_name=2019_291+%2b+292_31-VBHN-VPQH.doc",
+      "path": "raw/congbao/28581/2019_291---292_31-VBHN-VPQH.doc",
+      "sha256": "182ceca0744d64a747755aac932153d7a865f82fdb36b833b60b8dfdad248ca7",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

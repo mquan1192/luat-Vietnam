@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2397",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-03-2011-qh13-2397.htm",
+  "fetched_at": "2026-12-13T05:37:22.793118947Z",
+  "page_sha256": "c7a24069f6e19423f815bbbc01938ef21a4adb76c6518106fe6787de207bf489",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "03/2011/QH13",
+    "Trích yếu": "Luật Tố cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-14545.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2012-02-21",
+  "files": [
+    {
+      "name": "2012_165 + 166-03_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD-cyB_jIMU9v1nAmWRpYWHpxFc2H-XwwdB0YUSt8Z2s-_6weX5VhSQ6AZgc-sHo0&file_name=2012_165+%2b+166-03_2011_QH13.pdf",
+      "path": "raw/congbao/2397/2012_165---166-03_2011_QH13.pdf",
+      "sha256": "0dbedd422349fa75f482f9d115d4f21209df52892435702a150a77c3a1fd51fc",
+      "bytes": 354766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

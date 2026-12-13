@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44456",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-44456.htm",
+  "fetched_at": "2026-12-13T05:49:17.637419346Z",
+  "page_sha256": "1bcbff149f4aa644380705b96f46f78ad4e3da674a3e6b732ca9bc4699bfd7e9",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "20/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-44454.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_535 + 536_20-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUD9qCBjhdvLmknlIo8--GdvJHdY0-i5aopEq2W7AQr50s04dI91WQ7X2LeYPB_m37N1yXEkAauyJpi2pLQmm_w~~&file_name=2025_535+%2b+536_20-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_535 + 536_20-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUD9qCBjhdvLmknlIo8--GWK9EoDvqj9ys4rjMqF1Uilz0vQu1o02BNzFUCdi0vT6KbssfS7euTBTMU3i-M5VsQ~~&file_name=2025_535+%2b+536_20-VBHN-VPQH.doc",
+      "path": "raw/congbao/44456/2025_535---536_20-VBHN-VPQH.doc",
+      "sha256": "43d398e498ced06998499edfa0210c78456392fd4ae56f95757f21d49dbcf34d",
+      "bytes": 734720,
+      "content_type": "application/msword"
+    }
+  ]
+}

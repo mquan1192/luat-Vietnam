@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468953",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-468953.htm",
+  "fetched_at": "2026-12-13T05:42:22.225228020Z",
+  "page_sha256": "fd4aed3fe3eb35e596e9b1e79564cd94ed6981c5c6d801f1572a47893fa6c3e6",
+  "attrs": {
+    "Công báo": "121",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "09/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Căn cước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-47020.htm",
+  "cong_bao_title": "Công báo số 121 ngày 2026-02-25",
+  "files": [
+    {
+      "name": "2026_121_09/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwsUqyDOpvMqKCSRGP_kDPsgMj4R6D-pKV2Hi4oAet7mmFqmmPrTT1ARFxafxMTsBF&file_name=2026_121_09%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468953/2026_121_09-VBHN-VPQH.docx",
+      "sha256": "ad5501c484ccbbc798ad0f58d9311b2f22aed8d09fc8b762d553fbc3de9c2045",
+      "bytes": 83222,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_121_09/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwmiLz6HA7GlGz_1cN8wNTTdUVlsppnLbBsnpHze95LCwY36sqi1OEhq_P4576_5Ko&file_name=2026_121_09%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

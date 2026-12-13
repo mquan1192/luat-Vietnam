@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24250",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-08-2017-qh14-24250.htm",
+  "fetched_at": "2026-12-13T05:33:45.882797586Z",
+  "page_sha256": "c05f4cfe99fbb208c206a74a3a8ab017bf914fe4fedfdd4af7961c09403828a0",
+  "attrs": {
+    "Công báo": "517 + 518",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "08/2017/QH14",
+    "Trích yếu": "luật Thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/517-518-24248.htm",
+  "cong_bao_title": "Công báo số 517 + 518 ngày 2017-07-26",
+  "files": [
+    {
+      "name": "2017_517 + 518_08-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnLJ66oy7c-FcCqYmQNcJlUoGsHg8e9NcsLPI-BewCFaUatUUIzNYmAz2XuDLfOP5hami7QLSWNHNDYXs98wE3g~~&file_name=2017_517+%2b+518_08-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_517 + 518_08-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnLJ66oy7c-FcCqYmQNcJlVtkZ5brnN3hiBqLB7s2LCPNAjrcuKJqcLF9PI-I2-ggn6cKH1g_3GOwjI32c8c-mg~~&file_name=2017_517+%2b+518_08-2017-QH14.doc",
+      "path": "raw/congbao/24250/2017_517---518_08-2017-QH14.doc",
+      "sha256": "58c6ffef5621cf4afc15e6af0ce9c2188b931d10b9a1a1e63e84a94a760a6d35",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

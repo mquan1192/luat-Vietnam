@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46059",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-121-vbhn-vpqh-46059.htm",
+  "fetched_at": "2026-12-13T05:44:58.759975503Z",
+  "page_sha256": "184dafec8852b3557cbdc59acbef3959cd30150d41e6a0d0701eff133e7e5047",
+  "attrs": {
+    "Công báo": "1299 + 1300",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "121/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Hôn nhân và gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1299-1300-46056.htm",
+  "cong_bao_title": "Công báo số 1299 + 1300 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1299 + 1300_121-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROULUaRoHpxqn17Mys35F3TDGlrKS9xqMr5qqKGESTyo2Q5tqSsvBaBeQa489imXncghnjEluuLenduR11jn5zA~~&file_name=2025_1299+%2b+1300_121-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1299 + 1300_121-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROULUaRoHpxqn17Mys35F3e2ZkfYExx2NgeI92Ag2KokDfuG8xomUrox0Bw4AK7OYtXLZf1UKWV1NDS88G7gOQg~~&file_name=2025_1299+%2b+1300_121-VBHN-VPQH.doc",
+      "path": "raw/congbao/46059/2025_1299---1300_121-VBHN-VPQH.doc",
+      "sha256": "137c89bb45936cfdb05e91292c8fbb0f1ac44b23a81b0f66e2d1a7c52f90654a",
+      "bytes": 823296,
+      "content_type": "application/msword"
+    }
+  ]
+}

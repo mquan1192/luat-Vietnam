@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1875",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-09-2012-qh13-1875.htm",
+  "fetched_at": "2026-12-13T05:37:16.762052737Z",
+  "page_sha256": "512641a70956fbf943dd07f5e0cd5b039094254b5339127fadcb9f086384be85",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "18/06/2012",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "09/2012/QH13",
+    "Trích yếu": "Luật phòng, chống tác hại của thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-16441.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2012-08-04",
+  "files": [
+    {
+      "name": "2012_473 + 474-09_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvrKiPgt5AdhCFVKKYy8taw7nS1wuhTkQ7-c2E-5r9thjdD1dnF-a7f5Qzt0cORgB&file_name=2012_473+%2b+474-09_2012_QH13.pdf",
+      "path": "raw/congbao/1875/2012_473---474-09_2012_QH13.pdf",
+      "sha256": "03024c852d852e38e4ff711bfc0e76c5887378ddac31a18fc7f3c17b78785a33",
+      "bytes": 308521,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

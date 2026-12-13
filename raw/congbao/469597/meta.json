@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469597",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-114-vbhn-vpqh-469597.htm",
+  "fetched_at": "2026-12-13T05:38:34.826771297Z",
+  "page_sha256": "5f7e51cb7bf58e5b12fac80d77356f35cb2d8195a2efbb2119400bfbc7acee07",
+  "attrs": {
+    "Công báo": "305",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "114/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thuế Giá trị gia tăng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-47224.htm",
+  "cong_bao_title": "Công báo số 305 ngày 2026-06-03",
+  "files": [
+    {
+      "name": "2026_305_114/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwt-Ptuv2GD8FwHBmg_hkJuM2w7qIf3DfWKpfjucv686NF6yEvRUTn9LxarYNx5tIvjA5ONItAMiOxqm90M9sBqw~~&file_name=2026_305_114%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469597/2026_305_114-VBHN-VPQH.docx",
+      "sha256": "9a0993acc8c40876654287bdc12dc0791168d473b222ee9d26b953966bf28e0a",
+      "bytes": 83759,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_305_114/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwt-Ptuv2GD8FwHBmg_hkJuAiVIetP59IznnHVT8W2qpVB6T21O85d-hoq8gf9W26YgnQh6BwjfkIa9YXTioUPKQ~~&file_name=2026_305_114%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

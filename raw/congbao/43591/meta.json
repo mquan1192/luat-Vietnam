@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43591",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-54-2024-qh15-43591.htm",
+  "fetched_at": "2026-12-13T05:28:36.205697201Z",
+  "page_sha256": "ea7c6723efafab67b37a7c8f3afaf1babe21f97554b0c5a8090eec334751d730",
+  "attrs": {
+    "Công báo": "1533 + 1534 , 1535 + 1536",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "29/11/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "54/2024/QH15",
+    "Trích yếu": "luật Địa chất và khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1533-1534-43587.htm",
+  "cong_bao_title": "Công báo số 1533 + 1534 ngày 2024-12-30",
+  "files": [
+    {
+      "name": "2024_1533 + 1534_54-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjAEcMuOKsnAtgRIOUFh_Whq9S3PM2_oeCmppd6sjZSPnJrqgcc_kAl5WSlmE9D-yu4sQj80j7eSFKiGhaTvNsw~~&file_name=2024_1533+%2b+1534_54-2024-QH15.doc",
+      "path": "raw/congbao/43591/2024_1533---1534_54-2024-QH15.doc",
+      "sha256": "30c54b84c2b5a44ca600c79000436db0e1e1cfdf3f8558fb0c10e0b1c335297a",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1533 + 1534_54-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjAEcMuOKsnAtgRIOUFh_Wt91RlvuFazmPeqBMz_ZUShejqgYB5yCA20BZo5EvF0N64mk7EY_PDczS9G1TtMBvg~~&file_name=2024_1533+%2b+1534_54-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1535 + 1536_54-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjAEcMuOKsnAtgRIOUFh_WqEiGXKdMiFdzULXe09ELUrPrhIfnYmMjLXl1qmxTJ0-yziYxNRtabFJ10_yPKq_Dg~~&file_name=2024_1535+%2b+1536_54-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1535 + 1536_54-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjAEcMuOKsnAtgRIOUFh_WoL0dVyd4ExgFpD9m9zHUbuxit7atMRm9s87w2O1CwCDxYrCDENZf3iQ48R4QasbFg~~&file_name=2024_1535+%2b+1536_54-2024-QH15.doc",
+      "path": "raw/congbao/43591/2024_1535---1536_54-2024-QH15.doc",
+      "sha256": "181a3295f101a079e7a5a34bb843f42befe7b347ee633d94531bebe877eb79d1",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

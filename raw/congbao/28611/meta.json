@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28611",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-28611.htm",
+  "fetched_at": "2026-12-13T06:01:06.978410430Z",
+  "page_sha256": "62dfa63c39af3668efe5e8e3e2b956976eb8fe6acb59f90ae615752b87d41b3a",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/01/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "03/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-28607.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_305 + 306_03-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRObRZpYsO_Bh2TaazSOwGUmbzwoXXckgpNOBwPOWmB7Dmd2RQD3Faa3f4nAgpYbkUQ6wWD-VD1soBXnG_bSGaNQ~~&file_name=2019_305+%2b+306_03-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_305 + 306_03-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRObRZpYsO_Bh2TaazSOwGUoZ-sUbLRWE8aoAKk_G7Ry3MlnCw2J8yFmpMHmoDQA-tfYeq3xohNVOcD6CLI-2mdg~~&file_name=2019_305+%2b+306_03-VBHN-VPQH.doc",
+      "path": "raw/congbao/28611/2019_305---306_03-VBHN-VPQH.doc",
+      "sha256": "8597b63448315462deb7318a8e1a161763610c3220bd9fce3484be784dd7599a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

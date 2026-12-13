@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2014-tt-btp-9190.htm",
+  "fetched_at": "2026-12-13T05:36:55.743374028Z",
+  "page_sha256": "1a9d892e968ddd67ed5580f60677eab4f085fa7fa623cb83579113ba4a75844c",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "21/05/2014",
+    "Người ký": "HOÀNG THẾ LIÊN",
+    "Số, ký hiệu": "10/2014/TT-BTP",
+    "Trích yếu": "quy định nghĩa vụ tham gia bồi dưỡng về chuyên môn, nghiệp vụ của luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-9188.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2014-04-24",
+  "files": [
+    {
+      "name": "2014_457 + 458-10_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmZ4Gg_o5N6TGZJCxZg-1iasjm9rwNPVCgNIzp7B6LCZbT2PljrsvTr3EK_D8RbQO&file_name=2014_457+%2b+458-10_2014_TT-BTP.pdf",
+      "path": "raw/congbao/9190/2014_457---458-10_2014_TT-BTP.pdf",
+      "sha256": "a96807e94b8ed19e7a61e90c293219a8b1223578e88d375b84b699749bb5db11",
+      "bytes": 392478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28582",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-28582.htm",
+  "fetched_at": "2026-12-13T06:01:44.225701390Z",
+  "page_sha256": "12fdaf73f39543d12bb7a1313dd609f7164cbde8681d5f90a03b4cc4ade19053",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "34/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-28578.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2019-03-11",
+  "files": [
+    {
+      "name": "2019_291 + 292_34-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0ZM_GAHbv_nuPiVTOtyn4J81DpO5ooJafIYvYAZfysD7immEQbehh1ylbTDZFbGFBoaGCBaAxQk9vhUUSE64wg~~&file_name=2019_291+%2b+292_34-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_291 + 292_34-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0ZM_GAHbv_nuPiVTOtyn4BS3kvI7fYEH9HvdWtlUxAq3UXqgBOPsc8a0nIeChW5p4hlNR9C0vPSC4GLCm4hAhw~~&file_name=2019_291+%2b+292_34-VBHN-VPQH.doc",
+      "path": "raw/congbao/28582/2019_291---292_34-VBHN-VPQH.doc",
+      "sha256": "680604bb97710a6daf910daf2014b4a94d692bc9b968569606a935f2fc0ebad4",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

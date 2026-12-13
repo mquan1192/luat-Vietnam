@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28610",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-28610.htm",
+  "fetched_at": "2026-12-13T06:01:11.093330713Z",
+  "page_sha256": "e4ce47f2b796281d72445257f2cfbc6ade6b3cab0f2b13fdca8efea633684163",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "04/01/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-28607.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_305 + 306_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7NkTqNzfEAk1YX5K1k8oiyFr5XK4HpREbtmJMx90rfKVbY1oV5zYJbmYz-ybgtqaHEs0RsT7cKWSGLdLfc94DQ~~&file_name=2019_305+%2b+306_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_305 + 306_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7NkTqNzfEAk1YX5K1k8oi4IhnoV74Qh37lytRUuuSv9gCGJA68HbFfplmq9dJYqnlFsaKZ5-7ICWYJv6bxbfKQ~~&file_name=2019_305+%2b+306_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/28610/2019_305---306_02-VBHN-VPQH.doc",
+      "sha256": "e7fc0d450b0c85e9444f7d16482a51957e7bf9e30473765936a29e83fe4d8f08",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

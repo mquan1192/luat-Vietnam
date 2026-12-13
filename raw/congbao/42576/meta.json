@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42576",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-41-2024-qh15-42576.htm",
+  "fetched_at": "2026-12-13T05:29:25.953879291Z",
+  "page_sha256": "ae79684e99892c0fd8181dfc6089149b9aac5e35924d958533383be9e6782875",
+  "attrs": {
+    "Công báo": "987 + 988",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "29/06/2024",
+    "Ngày hiệu lực": "29/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "41/2024/QH15",
+    "Trích yếu": "luật Bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/987-988-42574.htm",
+  "cong_bao_title": "Công báo số 987 + 988 ngày 2024-08-25",
+  "files": [
+    {
+      "name": "2024_987 + 988_41-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8sHLTzOm0qH5bjU20pglDYtH21DHW3aRtoHexCArjrQlGndCiUkNTxZJvVrSqkkB5Yl2vckP2gIjlp_442Tbg~~&file_name=2024_987+%2b+988_41-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_987 + 988_41-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8sHLTzOm0qH5bjU20pglJQtNqNXoBHzndKU_vCvAa0y4BLEsTneOyqwWQjRA4zj-S04CCdyEjl2PEN7jT8fMg~~&file_name=2024_987+%2b+988_41-2024-QH15.doc",
+      "path": "raw/congbao/42576/2024_987---988_41-2024-QH15.doc",
+      "sha256": "8988a66d04638141cfb1270cb2e7b7f8fd85b8097424b953145e07649d5d3dd4",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

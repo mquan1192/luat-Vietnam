@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27010",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-27010.htm",
+  "fetched_at": "2026-12-13T06:03:13.720368450Z",
+  "page_sha256": "1e902e6299e7d572aa7e09b0b7400dddcd6e8acb6d2062fd3e9675a6b81a143f",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-27007.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2018-08-04",
+  "files": [
+    {
+      "name": "2018_831 + 832_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Xa_HTfK_umsdnkLiJx4wkCuWEhuC8HzB_w3I4pg7dxX67SIio-bS-fnpMIYuDuzJTkIqo_abmVFJOPfNxODtA~~&file_name=2018_831+%2b+832_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_831 + 832_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Xa_HTfK_umsdnkLiJx4wl84_v4jXQz9wxAQDhDVEquNXOACpGA1b4B7GmpK9HPpfanM4qiYpED5AW6og4RSlg~~&file_name=2018_831+%2b+832_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/27010/2018_831---832_06-VBHN-VPQH.doc",
+      "sha256": "105bd253d0d48dbff6cc122f71c6ec6e0ff7d2c5ed22dc0af942ca52ec571e8c",
+      "bytes": 1406976,
+      "content_type": "application/msword"
+    }
+  ]
+}

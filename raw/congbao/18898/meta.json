@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18898",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-18898.htm",
+  "fetched_at": "2026-12-13T06:05:11.510349370Z",
+  "page_sha256": "e483a525f7fbb9fad8688c5987200250525bb8bb7120b8e1679f6fe77fcf2a17",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-18897.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2016-02-02",
+  "files": [
+    {
+      "name": "08_VBHN-VPQH(13491).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRToxgaMnt0srpD8BVsLvwbCugW_sjgI4VF9lmwlVXcLofClea1RK0_hffaS3FU9Cw&file_name=08_VBHN-VPQH(13491).pdf",
+      "path": "raw/congbao/18898/08_VBHN-VPQH-13491-.pdf",
+      "sha256": "9f68476fa02abb0958a224c03257fe0fad20f7dfa81ae3a72d91bd1cd315e321",
+      "bytes": 590136,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

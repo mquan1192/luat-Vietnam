@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45578",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm",
+  "fetched_at": "2026-12-13T05:26:56.106292990Z",
+  "page_sha256": "80b77ee741570b5227a6d9136d86ce37a75b5c7c91af4c7492383a7b39f154f1",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "91/2025/QH15",
+    "Trích yếu": "luật Bảo vệ dữ liệu cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-45574.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2025-07-24",
+  "files": [
+    {
+      "name": "2025_971 + 972_91-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuioCIaybEOpxNX3PKTjscdOOOXbDZTFoNhQ7JEUgP3Khc8zqLrOVj8VDzwO39Dsy5AZiNfcNR47y1EbY1uJxIw~~&file_name=2025_971+%2b+972_91-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_971 + 972_91-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuioCIaybEOpxNX3PKTjscdQc9USyBoMhXG1BESSuX7sM6VRevT6Y4E2ExQEPabBCHTXOqhvhBuGBSr2eY0Ck1g~~&file_name=2025_971+%2b+972_91-2025-QH15.doc",
+      "path": "raw/congbao/45578/2025_971---972_91-2025-QH15.doc",
+      "sha256": "0228aef1d7bb8d5ccbd8aff34a80afc988fc3b5f2ee82cbd334b28d3be6413ba",
+      "bytes": 578048,
+      "content_type": "application/msword"
+    }
+  ]
+}

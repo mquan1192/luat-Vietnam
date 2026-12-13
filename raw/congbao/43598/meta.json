@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43598",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-59-2024-qh15-43598.htm",
+  "fetched_at": "2026-12-13T05:28:26.820240611Z",
+  "page_sha256": "57e25297edcca8424ab739b890f29a4bd30f40185f3f227cedc287d7f2b11284",
+  "attrs": {
+    "Công báo": "1537 + 1538 , 1539 + 1540",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "30/11/2024",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "59/2024/QH15",
+    "Trích yếu": "luật Tư pháp người chưa thành niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1537-1538-43596.htm",
+  "cong_bao_title": "Công báo số 1537 + 1538 ngày 2024-12-30",
+  "files": [
+    {
+      "name": "2024_1537 + 1538_59-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6UmakKtEAG0L4sL1L7dr2B8ixnLryGfHFPHvJx50UYc_qz3ju4nkGc7p0xZqYv0At9OmHSUfoK_ZXyMPPxK1w~~&file_name=2024_1537+%2b+1538_59-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1537 + 1538_59-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6UmakKtEAG0L4sL1L7dr8ZtiUGnA58HY8zfJMvW5VBCEFPNMeoryFiIPnz6M_wk__UWPPO9rNH24i_47xAk8g~~&file_name=2024_1537+%2b+1538_59-2024-QH15.doc",
+      "path": "raw/congbao/43598/2024_1537---1538_59-2024-QH15.doc",
+      "sha256": "bae43c6784472a756d5b8b2e94742d9b2087e75f94985ba2a850838fdb8882fe",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1539 + 1540_59-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6UmakKtEAG0L4sL1L7dr_T0AK69fYCvcD2DEFzwxYS_FPh-Vb5eEiVCX01cF95kau6mtEEZojW4J7DOY7unWw~~&file_name=2024_1539+%2b+1540_59-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1539 + 1540_59-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6UmakKtEAG0L4sL1L7dr_Sdw-UyDDcC46wboF-C8EUHxpbaZQ2vGmMCJyzfYIBlmycZN6t4cGPqUq3q8az78w~~&file_name=2024_1539+%2b+1540_59-2024-QH15.doc",
+      "path": "raw/congbao/43598/2024_1539---1540_59-2024-QH15.doc",
+      "sha256": "971182b7bf8bc20241f8da7ef4f688c6a57f9719af6ac5682fa0b46231b8b635",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4894",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-55-2014-qh13-4894.htm",
+  "fetched_at": "2026-12-13T05:36:00.595646937Z",
+  "page_sha256": "aa8be8c016f2c4c3740e9e129ec18b7313df9a8bc2a717a507693501157289da",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "55/2014/QH13",
+    "Trích yếu": "Luật bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-11702.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2014-07-17",
+  "files": [
+    {
+      "name": "2014_683 + 684-55_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV02sFMMvYefIYZKIfFS5uYSD5_UyKoXNG_lqUtugHRs0lyZIDf0OWzNMvvWuoco4&file_name=2014_683+%2b+684-55_2014_QH13.pdf",
+      "path": "raw/congbao/4894/2014_683---684-55_2014_QH13.pdf",
+      "sha256": "de0a3df4f80e47921da0b1417ec082abad853523b905d6f60b07f90d85a8085a",
+      "bytes": 766818,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

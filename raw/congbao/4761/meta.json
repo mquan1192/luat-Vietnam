@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4761",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2013-qh13-4761.htm",
+  "fetched_at": "2026-12-13T05:36:44.740964961Z",
+  "page_sha256": "83a30ee2c1922316a61a7853cf3b24b79ae96bfa0b9f1d227829ecdd40853a0a",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "12/06/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "28/2013/QH13",
+    "Trích yếu": "Luật phòng, chống khủng bố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-6352.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_403 + 404-28_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiKf54MISPk9IxsrLstWIcsXwKlIqBQJKzlTGcWglZLcOepx_YnUe8ZhmQ-4vEVhL&file_name=2013_403+%2b+404-28_2013_QH13.pdf",
+      "path": "raw/congbao/4761/2013_403---404-28_2013_QH13.pdf",
+      "sha256": "413a96e6ed445428170a086c5ecfa87f5c8b81af1d14a259127c5cf6bb570dfb",
+      "bytes": 442678,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

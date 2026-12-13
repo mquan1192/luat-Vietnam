@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33468",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-37-vbhn-vpqh-33468.htm",
+  "fetched_at": "2026-12-13T05:57:26.602772491Z",
+  "page_sha256": "d7b1f76818bfa5900967754f4482bc4ebb8b2e12884187dabe2d83d3b1f1ed3c",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "37/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-33464.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2021-03-29",
+  "files": [
+    {
+      "name": "2021_481 + 482_37-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe_Sv9FKxPYljumgr3Or6Eau0DLdFLSn3UBQhgt8xv3I-sGCn7EUXahDvwmUm1I7TupZTAsrjFxxp4b9-jRbUew~~&file_name=2021_481+%2b+482_37-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_481 + 482_37-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe_Sv9FKxPYljumgr3Or6EWFLPYH9o_nmY7RL7Muhy4kMENpdIRHYotTTok4M8MBeQQszlO8ocURsONqOXMCV9A~~&file_name=2021_481+%2b+482_37-VBHN-VPQH.doc",
+      "path": "raw/congbao/33468/2021_481---482_37-VBHN-VPQH.doc",
+      "sha256": "6058b4c19f472cd81938b7c6dde1f316599ae28dbc2706ad7f3a6fb7bbfe12a3",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32373",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-32373.htm",
+  "fetched_at": "2026-12-13T05:58:45.714218654Z",
+  "page_sha256": "1c92163e17e693c08c162ccbf41bfc764ab33bf025d5da23088b7ee221920d70",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Ngân sách Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-32370.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2020-11-11",
+  "files": [
+    {
+      "name": "2020_1051 + 1052_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkzyMhQ8hYma5_ZejK_0AxTpLI1mWch2VBdttMtpEe5LQBejCAYFcxlbrrlSFDB8bfky6-0B592Xws87gfmZRJA~~&file_name=2020_1051+%2b+1052_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1051 + 1052_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkzyMhQ8hYma5_ZejK_0AxfDCRwOR3Cc3pzVQSkfebVZ-XsAUXbcWxvRWcOC9FafpdaTFP5K87I-B_BVmejHDuw~~&file_name=2020_1051+%2b+1052_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/32373/2020_1051---1052_06-VBHN-VPQH.doc",
+      "sha256": "1e6abdae7177708acf805449cdd42102233721b41d8a36fa5a04815d8dae11a6",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

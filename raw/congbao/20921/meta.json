@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20921",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-134-2016-tt-btc-20921.htm",
+  "fetched_at": "2026-12-13T05:35:42.616114069Z",
+  "page_sha256": "4df39e84d55ffe520c2566ef51b64c94fa9563348701c9b6e924a924fec49438",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "134/2016/TT-BTC",
+    "Trích yếu": "ban hành Quy chế quản lý tài chính của Công ty trách nhiệm hữu hạn Mua bán nợ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-20915.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "134_2016_TT-BTC(15433).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV-98-V1CCHf7MEZRSxGfaTEc6F9GNJEHDOhV8CgrV-CA-9i4_xgcE3GWE341ojtf&file_name=134_2016_TT-BTC(15433).pdf",
+      "path": "raw/congbao/20921/134_2016_TT-BTC-15433-.pdf",
+      "sha256": "936acdb003f0d034840ad66816c9b37ca37d26e4e8d76fe47687debe0caef8b0",
+      "bytes": 531229,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

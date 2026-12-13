@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-260-2016-tt-btc-21568.htm",
+  "fetched_at": "2026-12-13T05:34:33.467766859Z",
+  "page_sha256": "ab1e77998f812272d937b288c30e3e9dc6cc1de043209a69b42fe2c6e729e809",
+  "attrs": {
+    "Công báo": "1243+1244",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "260/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định nội dung văn hóa phẩm xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12431244-21558.htm",
+  "cong_bao_title": "Công báo số 1243+1244 ngày 2016-12-21",
+  "files": [
+    {
+      "name": "260_2016_TT-BTC(16069).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUTRZyC1qemGXDDCYj0WKwkZWHoKGyMrDpFoIcuj2M6_LbXVl4c9nR_4ILI3326TM&file_name=260_2016_TT-BTC(16069).pdf",
+      "path": "raw/congbao/21568/260_2016_TT-BTC-16069-.pdf",
+      "sha256": "09867a3de9377fc423bde1f846e3006b0cff1363c632a6a342850549704e058f",
+      "bytes": 281093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

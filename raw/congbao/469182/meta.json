@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469182",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-469182.htm",
+  "fetched_at": "2026-12-13T05:40:49.211489323Z",
+  "page_sha256": "827c1bef5bbe9212f504ba56638aaa2b87063a716f0f8604e5abbfd11b2e7c5b",
+  "attrs": {
+    "Công báo": "191",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "52/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Bộ luật Hàng hải Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/191-47107.htm",
+  "cong_bao_title": "Công báo số 191 ngày 2026-04-09",
+  "files": [
+    {
+      "name": "2026_191_52/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9ALyvjSOkkY5QDwTcA9G9tS-GIiKqyNXKBgoU6aKshpU76McFcXdiG85acAoXsXrovg~~&file_name=2026_191_52%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469182/2026_191_52-VBHN-VPQH.docx",
+      "sha256": "e553a0623bdddb291dc154064130cfd8cca852a3191eb7765eb8dc0828df999d",
+      "bytes": 199109,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_191_52/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwemh0V2lR8fBm1MinmqX9APrHggHxv4uu9xoA1uPfOd7puYhCEWLogXSI7Tzyfm4PIbR24Elw0QCsnBqV0EToxQ~~&file_name=2026_191_52%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

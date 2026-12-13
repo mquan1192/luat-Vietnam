@@ -1,0 +1,2086 @@
+---
+id: congbao-38891
+so_ky_hieu: "20/VBHN-VPQH"
+loai: "Văn bản hợp nhất"
+co_quan: "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI"
+ngay_ban_hanh: 2022-12-29
+ngay_hieu_luc: 1900-01-01
+nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-38891.htm
+fetched_at: 2026-12-13T05:55:34.758114113+00:00
+---
+
+# Văn bản hợp nhất số 20/VBHN-VPQH: hợp nhất Luật Xử lý vi phạm hành chính.
+
+| Thuộc tính | Giá trị |
+|---|---|
+| Loại văn bản | Văn bản hợp nhất |
+| Số, ký hiệu | 20/VBHN-VPQH |
+| Cơ quan ban hành | VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI |
+| Ngày ban hành | 29/12/2022 |
+| Ngày hiệu lực | 01/01/1900 |
+| Người ký | Bùi Văn Cường |
+| Trích yếu | hợp nhất Luật Xử lý vi phạm hành chính. |
+
+## Nguồn
+
+- Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-38891.htm> (tải lúc 13/12/2026 12:55 (giờ VN))
+- Đăng trên: [Công báo số 485 + 486 ngày 19/02/2023](https://congbao.chinhphu.vn/cong-bao/485-486-38886.htm)
+- Bản gốc `2023_485 + 486_20-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2023_485 + 486_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/38891/2023_485---486_20-VBHN-VPQH.doc`, sha256 `607c65ef9730737cdcc82cb87dbbe3fdfe28c4f9d98a5ce928dd7a166eb68b8b`
+- Bản gốc `2023_487 + 488_20-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2023_487 + 488_20-VBHN-VPQH.doc`: lưu tại `raw/congbao/38891/2023_487---488_20-VBHN-VPQH.doc`, sha256 `14a1c1c86635402623f64dc5ce2b87f6fcd0911730514421dcfad0dfbe210ca3`
+- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+
+## Mục lục
+
+- **Phần nhất. NHỮNG QUY ĐỊNH CHUNG**
+  - Điều 1. Phạm vi điều chỉnh
+  - Điều 2. Giải thích từ ngữ
+  - Điều 3. Nguyên tắc xử lý vi phạm hành chính
+  - Điều 4. Thẩm quyền quy định về xử phạt vi phạm hành chính và chế độ áp dụng các biện pháp xử lý hành chính
+  - Điều 5. Đối tượng bị xử lý vi phạm hành chính
+  - Điều 6. Thời hiệu xử lý vi phạm hành chính
+  - Điều 7. Thời hạn được coi là chưa bị xử lý vi phạm hành chính
+  - Điều 8. Cách tính thời gian, thời hạn, thời hiệu trong xử lý vi phạm hành chính
+  - Điều 9. Tình tiết giảm nhẹ
+  - Điều 10. Tình tiết tăng nặng
+  - Điều 11. Những trường hợp không xử phạt vi phạm hành chính
+  - Điều 12. Những hành vi bị nghiêm cấm
+  - Điều 13. Bồi thường thiệt hại
+  - Điều 14. Trách nhiệm đấu tranh phòng, chống vi phạm hành chính
+  - Điều 15. Khiếu nại, tố cáo và khởi kiện trong xử lý vi phạm hành chính
+  - Điều 16. Trách nhiệm của người có thẩm quyền xử lý vi phạm hành chính
+  - Điều 17. Trách nhiệm quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính
+  - Điều 18. Trách nhiệm của thủ trưởng cơ quan, đơn vị trong công tác xử lý vi phạm hành chính
+  - Điều 19. Giám sát công tác xử lý vi phạm hành chính
+  - Điều 20. Áp dụng Luật xử lý vi phạm hành chính đối với hành vi vi phạm hành chính ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam
+- **Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH**
+- **Chương I. CÁC HÌNH THỨC XỬ PHẠT**
+- **Mục 1. CÁC HÌNH THỨC XỬ PHẠT**
+  - Điều 21. Các hình thức xử phạt và nguyên tắc áp dụng
+  - Điều 22. Cảnh cáo
+  - Điều 23. Phạt tiền
+  - Điều 24. Mức phạt tiền tối đa trong các lĩnh vực
+  - Điều 25. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn
+  - Điều 26. Tịch thu tang vật, phương tiện vi phạm hành chính
+  - Điều 27. Trục xuất
+- **Mục 2. CÁC BIỆN PHÁP KHẮC PHỤC HẬU QUẢ**
+  - Điều 28. Các biện pháp khắc phục hậu quả và nguyên tắc áp dụng
+  - Điều 29. Buộc khôi phục lại tình trạng ban đầu
+  - Điều 30. Buộc phá dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép
+  - Điều 31. Buộc khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh
+  - Điều 32. Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất hàng hóa, vật phẩm, phương tiện
+  - Điều 33. Buộc tiêu hủy hàng hóa, vật phẩm gây hại cho sức khỏe con người, vật nuôi, cây trồng và môi trường, văn hóa phẩm có nội dung độc hại
+  - Điều 34. Buộc cải chính thông tin sai sự thật hoặc gây nhầm lẫn
+  - Điều 35. Buộc loại bỏ yếu tố vi phạm trên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm
+  - Điều 36. Buộc thu hồi sản phẩm, hàng hóa không bảo đảm chất lượng
+  - Điều 37. Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật
+- **Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH**
+  - Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
+  - Điều 39. Thẩm quyền của Công an nhân dân
+  - Điều 40. Thẩm quyền của Bộ đội biên phòng
+  - Điều 41. Thẩm quyền của Cảnh sát biển
+  - Điều 42. Thẩm quyền của Hải quan
+  - Điều 43. Thẩm quyền của Kiểm lâm
+  - Điều 43a. Thẩm quyền của Kiểm ngư
+  - Điều 44. Thẩm quyền của cơ quan Thuế
+  - Điều 45. Thẩm quyền của Quản lý thị trường
+  - Điều 45a. Thẩm quyền của Ủy ban Cạnh tranh Quốc gia
+  - Điều 46. Thẩm quyền của Thanh tra
+  - Điều 47. Thẩm quyền của Cảng vụ hàng hải, Cảng vụ hàng không, Cảng vụ đường thủy nội địa
+  - Điều 48. Thẩm quyền của Tòa án nhân dân
+  - Điều 48a. Thẩm quyền của Kiểm toán nhà nước
+  - Điều 49. Thẩm quyền của cơ quan thi hành án dân sự
+  - Điều 50. (được bãi bỏ)
+  - Điều 51. Thẩm quyền của cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài
+  - Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả
+  - Điều 53. Thay đổi tên gọi, nhiệm vụ, quyền hạn của chức danh có thẩm quyền xử phạt vi phạm hành chính
+  - Điều 54. Giao quyền xử phạt
+- **Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT**
+- **Mục 1. THỦ TỤC XỬ PHẠT**
+  - Điều 55. Buộc chấm dứt hành vi vi phạm hành chính
+  - Điều 56. Xử phạt vi phạm hành chính không lập biên bản
+  - Điều 57. Xử phạt vi phạm hành chính có lập biên bản, hồ sơ xử phạt vi phạm hành chính
+  - Điều 58. Lập biên bản vi phạm hành chính
+  - Điều 59. Xác minh tình tiết của vụ việc vi phạm hành chính
+  - Điều 60. Xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt
+  - Điều 61. Giải trình
+  - Điều 62. Chuyển hồ sơ vụ vi phạm có dấu hiệu tội phạm để truy cứu trách nhiệm hình sự
+  - Điều 63. Chuyển hồ sơ vụ vi phạm để xử phạt hành chính
+  - Điều 64. Phát hiện vi phạm hành chính bằng phương tiện, thiết bị kỹ thuật nghiệp vụ
+  - Điều 65. Những trường hợp không ra quyết định xử phạt vi phạm hành chính
+  - Điều 66. Thời hạn ra quyết định xử phạt vi phạm hành chính
+  - Điều 67. Ra quyết định xử phạt vi phạm hành chính
+  - Điều 68. Nội dung quyết định xử phạt vi phạm hành chính
+- **Mục 2. THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH**
+  - Điều 69. Thi hành quyết định xử phạt không lập biên bản
+  - Điều 70. Gửi quyết định xử phạt vi phạm hành chính để thi hành
+  - Điều 71. Chuyển quyết định xử phạt để tổ chức thi hành
+  - Điều 72. Công bố công khai trên các phương tiện thông tin đại chúng việc xử phạt đối với cá nhân, tổ chức vi phạm hành chính
+  - Điều 73. Thi hành quyết định xử phạt vi phạm hành chính
+  - Điều 74. Thời hiệu thi hành quyết định xử phạt vi phạm hành chính
+  - Điều 75. Thi hành quyết định xử phạt vi phạm hành chính trong trường hợp người bị xử phạt chết, mất tích, tổ chức bị xử phạt giải thể, phá sản
+  - Điều 76. Hoãn thi hành quyết định phạt tiền
+  - Điều 77. Giảm, miễn tiền phạt
+  - Điều 78. Thủ tục nộp tiền phạt
+  - Điều 79. Nộp tiền phạt nhiều lần
+  - Điều 80. Thủ tục tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn
+  - Điều 81. Thủ tục tịch thu tang vật, phương tiện vi phạm hành chính
+  - Điều 82. (được bãi bỏ)
+  - Điều 83. Quản lý tiền thu từ xử phạt vi phạm hành chính, chứng từ thu, nộp tiền phạt
+  - Điều 84. Thủ tục trục xuất
+  - Điều 85. Thi hành biện pháp khắc phục hậu quả
+- **Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH**
+  - Điều 86. Cưỡng chế thi hành quyết định xử phạt vi phạm hành chính
+  - Điều 87. Thẩm quyền quyết định cưỡng chế
+  - Điều 88. Thi hành quyết định cưỡng chế
+
+## Toàn văn
+
+### Phần mở đầu
+
+VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+LUẬT
+
+XỬ LÝ VI PHẠM HÀNH CHÍNH
+
+Luật Xử lý vi phạm hành chính số 15/2012/QH13 ngày 20 tháng 6 năm 2012 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2013, được sửa đổi, bổ sung bởi:
+
+1. Luật Hải quan số 54/2014/QH13 ngày 23 tháng 6 năm 2014 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2015;
+
+2. Luật Thủy sản số 18/2017/QH14 ngày 21 tháng 11 năm 2017 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2019;
+
+3. Luật số 67/2020/QH14 ngày 13 tháng 11 năm 2020 của Quốc hội sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính, có hiệu lực kể từ ngày 01 tháng 01 năm 2022;
+
+4. Luật số 09/2022/QH15 ngày 09 tháng 11 năm 2022 của Quốc hội sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện, có hiệu lực kể từ ngày 01 tháng 7 năm 2023;
+
+5. Luật Thanh tra số 11/2022/QH15 ngày 14 tháng 11 năm 2022 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2023.
+
+Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
+
+Quốc hội ban hành Luật xử lý vi phạm hành chính.
+
+### Phần nhất. NHỮNG QUY ĐỊNH CHUNG
+
+##### Điều 1. Phạm vi điều chỉnh
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Luật này quy định về xử phạt vi phạm hành chính và các biện pháp xử lý hành chính.
+
+##### Điều 2. Giải thích từ ngữ
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+
+1. Vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính.
+
+2. Xử phạt vi phạm hành chính là việc người có thẩm quyền xử phạt áp dụng hình thức xử phạt, biện pháp khắc phục hậu quả đối với cá nhân, tổ chức thực hiện hành vi vi phạm hành chính theo quy định của pháp luật về xử phạt vi phạm hành chính.
+
+3. Biện pháp xử lý hành chính là biện pháp được áp dụng đối với cá nhân vi phạm pháp luật về an ninh, trật tự, an toàn xã hội mà không phải là tội phạm, bao gồm biện pháp giáo dục tại xã, phường, thị trấn; đưa vào trường giáo dưỡng; đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc.
+
+4. Biện pháp thay thế xử lý vi phạm hành chính là biện pháp mang tính giáo dục được áp dụng để thay thế cho hình thức xử phạt vi phạm hành chính hoặc biện pháp xử lý hành chính đối với người chưa thành niên vi phạm hành chính, bao gồm biện pháp nhắc nhở, biện pháp giáo dục dựa vào cộng đồng và biện pháp quản lý tại gia đình.
+
+5. Tái phạm là việc cá nhân, tổ chức đã bị ra quyết định xử phạt vi phạm hành chính nhưng chưa hết thời hạn được coi là chưa bị xử phạt vi phạm hành chính mà lại thực hiện hành vi vi phạm hành chính đã bị xử phạt; cá nhân đã bị ra quyết định áp dụng biện pháp xử lý hành chính nhưng chưa hết thời hạn được coi là chưa bị áp dụng biện pháp xử lý hành chính mà lại thực hiện hành vi thuộc đối tượng bị áp dụng biện pháp xử lý hành chính đó.
+
+6. Vi phạm hành chính nhiều lần là trường hợp cá nhân, tổ chức thực hiện hành vi vi phạm hành chính mà trước đó đã thực hiện hành vi vi phạm hành chính này nhưng chưa bị xử lý và chưa hết thời hiệu xử lý.
+
+7. Vi phạm hành chính có tổ chức là trường hợp cá nhân, tổ chức câu kết với cá nhân, tổ chức khác để cùng thực hiện hành vi vi phạm hành chính.
+
+8. Giấy phép, chứng chỉ hành nghề là giấy tờ do cơ quan nhà nước, người có thẩm quyền cấp cho cá nhân, tổ chức theo quy định của pháp luật để cá nhân, tổ chức đó kinh doanh, hoạt động, hành nghề hoặc sử dụng công cụ, phương tiện. Giấy phép, chứng chỉ hành nghề không bao gồm giấy chứng nhận đăng ký kinh doanh, chứng chỉ gắn với nhân thân người được cấp không có mục đích cho phép hành nghề.
+
+9. Chỗ ở là nhà ở, phương tiện hoặc nhà khác mà công dân sử dụng để cư trú. Chỗ ở thuộc quyền sở hữu của công dân hoặc được cơ quan, tổ chức, cá nhân cho thuê, cho mượn, cho ở nhờ theo quy định của pháp luật.
+
+10. Tổ chức là cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội nghề nghiệp, tổ chức xã hội, tổ chức xã hội nghề nghiệp, tổ chức kinh tế, đơn vị vũ trang nhân dân và tổ chức khác được thành lập theo quy định của pháp luật.
+
+11. Tình thế cấp thiết là tình thế của cá nhân, tổ chức vì muốn tránh một nguy cơ đang thực tế đe dọa lợi ích của Nhà nước, của tổ chức, quyền, lợi ích chính đáng của mình hoặc của người khác mà không còn cách nào khác là phải gây một thiệt hại nhỏ hơn thiệt hại cần ngăn ngừa.
+
+12. Phòng vệ chính đáng là hành vi của cá nhân vì bảo vệ lợi ích của Nhà nước, của tổ chức, bảo vệ quyền, lợi ích chính đáng của mình hoặc của người khác mà chống trả lại một cách cần thiết người đang có hành vi xâm phạm quyền, lợi ích nói trên.
+
+13. Sự kiện bất ngờ là sự kiện mà cá nhân, tổ chức không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi nguy hại cho xã hội do mình gây ra.
+
+14. Sự kiện bất khả kháng là sự kiện xảy ra một cách khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép.
+
+15. Người không có năng lực trách nhiệm hành chính là người thực hiện hành vi vi phạm hành chính trong khi đang mắc bệnh tâm thần hoặc một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình.
+
+16. Người nghiện ma túy là người sử dụng chất ma túy, thuốc gây nghiện, thuốc hướng thần và bị lệ thuộc vào các chất này.
+
+17. Người đại diện hợp pháp bao gồm cha mẹ hoặc người giám hộ, luật sư, trợ giúp viên pháp lý.
+
+##### Điều 3. Nguyên tắc xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Nguyên tắc xử phạt vi phạm hành chính bao gồm:
+
+a) Mọi vi phạm hành chính phải được phát hiện, ngăn chặn kịp thời và phải bị xử lý nghiêm minh, mọi hậu quả do vi phạm hành chính gây ra phải được khắc phục theo đúng quy định của pháp luật;
+
+b) Việc xử phạt vi phạm hành chính được tiến hành nhanh chóng, công khai, khách quan, đúng thẩm quyền, bảo đảm công bằng, đúng quy định của pháp luật;
+
+c) Việc xử phạt vi phạm hành chính phải căn cứ vào tính chất, mức độ, hậu quả vi phạm, đối tượng vi phạm và tình tiết giảm nhẹ, tình tiết tăng nặng;
+
+d) Chỉ xử phạt vi phạm hành chính khi có hành vi vi phạm hành chính do pháp luật quy định.
+
+Một hành vi vi phạm hành chính chỉ bị xử phạt một lần.
+
+Nhiều người cùng thực hiện một hành vi vi phạm hành chính thì mỗi người vi phạm đều bị xử phạt về hành vi vi phạm hành chính đó.
+
+Một người thực hiện nhiều hành vi vi phạm hành chính hoặc vi phạm hành chính nhiều lần thì bị xử phạt về từng hành vi vi phạm, trừ trường hợp hành vi vi phạm hành chính nhiều lần được Chính phủ quy định là tình tiết tăng nặng;
+
+đ) Người có thẩm quyền xử phạt có trách nhiệm chứng minh vi phạm hành chính. Cá nhân, tổ chức bị xử phạt có quyền tự mình hoặc thông qua người đại diện hợp pháp chứng minh mình không vi phạm hành chính;
+
+e) Đối với cùng một hành vi vi phạm hành chính thì mức phạt tiền đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân.
+
+2. Nguyên tắc áp dụng các biện pháp xử lý hành chính bao gồm:
+
+a) Cá nhân chỉ bị áp dụng biện pháp xử lý hành chính nếu thuộc một trong các đối tượng quy định tại các điều 90, 92, 94 và 96 của Luật này;
+
+b) Việc áp dụng các biện pháp xử lý hành chính phải được tiến hành theo quy định tại điểm b khoản 1 Điều này;
+
+c) Việc quyết định thời hạn áp dụng biện pháp xử lý hành chính phải căn cứ vào tính chất, mức độ, hậu quả vi phạm, nhân thân người vi phạm và tình tiết giảm nhẹ, tình tiết tăng nặng;
+
+d) Người có thẩm quyền áp dụng biện pháp xử lý hành chính có trách nhiệm chứng minh vi phạm hành chính. Cá nhân bị áp dụng biện pháp xử lý hành chính có quyền tự mình hoặc thông qua người đại diện hợp pháp chứng minh mình không vi phạm hành chính.
+
+##### Điều 4. Thẩm quyền quy định về xử phạt vi phạm hành chính và chế độ áp dụng các biện pháp xử lý hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Căn cứ quy định của Luật này, Chính phủ quy định các nội dung sau đây:
+
+a) Hành vi vi phạm hành chính; hành vi vi phạm hành chính đã kết thúc và hành vi vi phạm hành chính đang thực hiện; hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính; đối tượng bị xử phạt; thẩm quyền xử phạt, mức phạt tiền cụ thể theo từng chức danh và thẩm quyền lập biên bản đối với vi phạm hành chính; việc thi hành các hình thức xử phạt vi phạm hành chính, các biện pháp khắc phục hậu quả trong từng lĩnh vực quản lý nhà nước;
+
+b) Chế độ áp dụng các biện pháp xử lý hành chính.
+
+2. Biểu mẫu sử dụng trong xử lý vi phạm hành chính được thực hiện theo quy định của Chính phủ.
+
+3. Căn cứ quy định của Luật này, Ủy ban thường vụ Quốc hội quy định về xử phạt vi phạm hành chính trong hoạt động kiểm toán nhà nước và đối với hành vi cản trở hoạt động tố tụng.
+
+##### Điều 5. Đối tượng bị xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Các đối tượng bị xử phạt vi phạm hành chính bao gồm:
+
+a) Người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính.
+
+Người thuộc lực lượng Quân đội nhân dân, Công an nhân dân vi phạm hành chính thì bị xử lý như đối với công dân khác; trường hợp cần áp dụng hình thức phạt tước quyền sử dụng giấy phép, chứng chỉ hành nghề hoặc đình chỉ hoạt động có thời hạn liên quan đến quốc phòng, an ninh thì người xử phạt đề nghị cơ quan, đơn vị Quân đội nhân dân, Công an nhân dân có thẩm quyền xử lý;
+
+b) Tổ chức bị xử phạt vi phạm hành chính về mọi vi phạm hành chính do mình gây ra;
+
+c) Cá nhân, tổ chức nước ngoài vi phạm hành chính trong phạm vi lãnh thổ, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam; trên tàu bay mang quốc tịch Việt Nam, tàu biển mang cờ quốc tịch Việt Nam thì bị xử phạt vi phạm hành chính theo quy định của pháp luật Việt Nam, trừ trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác.
+
+2. Đối tượng bị áp dụng biện pháp xử lý hành chính là cá nhân được quy định tại các điều 90, 92, 94 và 96 của Luật này.
+
+Các biện pháp xử lý hành chính không áp dụng đối với người nước ngoài.
+
+##### Điều 6. Thời hiệu xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Thời hiệu xử phạt vi phạm hành chính được quy định như sau:
+
+a) Thời hiệu xử phạt vi phạm hành chính là 01 năm, trừ các trường hợp sau đây:
+
+Vi phạm hành chính về kế toán; hóa đơn; phí, lệ phí; kinh doanh bảo hiểm; quản lý giá; chứng khoán; sở hữu trí tuệ; xây dựng; thủy sản; lâm nghiệp; điều tra, quy hoạch, thăm dò, khai thác, sử dụng nguồn tài nguyên nước; hoạt động dầu khí và hoạt động khoáng sản khác; bảo vệ môi trường; năng lượng nguyên tử; quản lý, phát triển nhà và công sở; đất đai; đê điều; báo chí; xuất bản; sản xuất, xuất khẩu, nhập khẩu, kinh doanh hàng hóa; sản xuất, buôn bán hàng cấm, hàng giả; quản lý lao động ngoài nước thì thời hiệu xử phạt vi phạm hành chính là 02 năm.
+
+Vi phạm hành chính về thuế thì thời hiệu xử phạt vi phạm hành chính theo quy định của pháp luật về quản lý thuế;
+
+b) Thời điểm để tính thời hiệu xử phạt vi phạm hành chính quy định tại điểm a khoản 1 Điều này được quy định như sau:
+
+Đối với vi phạm hành chính đã kết thúc thì thời hiệu được tính từ thời điểm chấm dứt hành vi vi phạm.
+
+Đối với vi phạm hành chính đang được thực hiện thì thời hiệu được tính từ thời điểm phát hiện hành vi vi phạm;
+
+c) Trường hợp xử phạt vi phạm hành chính đối với cá nhân, tổ chức do cơ quan tiến hành tố tụng chuyển đến thì thời hiệu được áp dụng theo quy định tại điểm a và điểm b khoản này. Thời gian cơ quan tiến hành tố tụng thụ lý, xem xét được tính vào thời hiệu xử phạt vi phạm hành chính.
+
+d) Trong thời hạn được quy định tại điểm a và điểm b khoản này mà cá nhân, tổ chức cố tình trốn tránh, cản trở việc xử phạt thì thời hiệu xử phạt vi phạm hành chính được tính lại kể từ thời điểm chấm dứt hành vi trốn tránh, cản trở việc xử phạt.
+
+2. Thời hiệu áp dụng biện pháp xử lý hành chính được quy định như sau:
+
+a) Thời hiệu áp dụng biện pháp giáo dục tại xã, phường, thị trấn là 01 năm, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 1 Điều 90; 06 tháng, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 2 Điều 90; 06 tháng, kể từ ngày cá nhân thực hiện lần cuối một trong các hành vi vi phạm quy định tại các khoản 3, 4 và 6 Điều 90; 03 tháng, kể từ ngày cá nhân thực hiện lần cuối hành vi vi phạm quy định tại khoản 5 Điều 90 của Luật này;
+
+b) Thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng là 01 năm, kể từ ngày cá nhân thực hiện hành vi vi phạm quy định tại khoản 1 và khoản 2 Điều 92; 06 tháng, kể từ ngày cá nhân thực hiện một trong các hành vi vi phạm quy định tại khoản 3 và khoản 4 Điều 92 của Luật này;
+
+c) Thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc là 01 năm, kể từ ngày cá nhân thực hiện lần cuối một trong các hành vi vi phạm quy định tại khoản 1 Điều 94 của Luật này;
+
+d) Thời hiệu áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc là 03 tháng, kể từ ngày cá nhân thực hiện lần cuối hành vi vi phạm quy định tại khoản 1 Điều 96 của Luật này;
+
+đ) Trong thời hạn được quy định tại các điểm a, b, c và d khoản này mà cá nhân cố tình trốn tránh, cản trở việc áp dụng biện pháp xử lý hành chính thì thời hiệu được tính lại kể từ thời điểm chấm dứt hành vi trốn tránh, cản trở việc áp dụng biện pháp xử lý hành chính.
+
+##### Điều 7. Thời hạn được coi là chưa bị xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Cá nhân, tổ chức bị xử phạt vi phạm hành chính, nếu trong thời hạn 06 tháng, kể từ ngày chấp hành xong quyết định xử phạt cảnh cáo hoặc 01 năm, kể từ ngày chấp hành xong quyết định xử phạt hành chính khác hoặc từ ngày hết thời hiệu thi hành quyết định xử phạt vi phạm hành chính mà không tái phạm thì được coi là chưa bị xử phạt vi phạm hành chính.
+
+2. Cá nhân bị áp dụng biện pháp xử lý hành chính, nếu trong thời hạn 02 năm, kể từ ngày chấp hành xong quyết định áp dụng biện pháp xử lý hành chính hoặc 01 năm kể từ ngày hết thời hiệu thi hành quyết định áp dụng biện pháp xử lý hành chính mà không tái phạm thì được coi là chưa bị áp dụng biện pháp xử lý hành chính.
+
+##### Điều 8. Cách tính thời gian, thời hạn, thời hiệu trong xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Cách tính thời hạn, thời hiệu trong xử lý vi phạm hành chính được áp dụng theo quy định của Bộ luật dân sự, trừ trường hợp trong Luật này có quy định cụ thể thời gian theo ngày làm việc.
+
+2. Thời gian ban đêm được tính từ 22 giờ ngày hôm trước đến 06 giờ ngày hôm sau.
+
+##### Điều 9. Tình tiết giảm nhẹ
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Những tình tiết sau đây là tình tiết giảm nhẹ:
+
+1. Người vi phạm hành chính đã có hành vi ngăn chặn, làm giảm bớt hậu quả của vi phạm hoặc tự nguyện khắc phục hậu quả, bồi thường thiệt hại;
+
+2. Người vi phạm hành chính đã tự nguyện khai báo, thành thật hối lỗi; tích cực giúp đỡ cơ quan chức năng phát hiện vi phạm hành chính, xử lý vi phạm hành chính;
+
+3. Vi phạm hành chính trong tình trạng bị kích động về tinh thần do hành vi trái pháp luật của người khác gây ra; vượt quá giới hạn phòng vệ chính đáng; vượt quá yêu cầu của tình thế cấp thiết;
+
+4. Vi phạm hành chính do bị ép buộc hoặc bị lệ thuộc về vật chất hoặc tinh thần;
+
+5. Người vi phạm hành chính là phụ nữ mang thai, người già yếu, người có bệnh hoặc khuyết tật làm hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+
+6. Vi phạm hành chính vì hoàn cảnh đặc biệt khó khăn mà không do mình gây ra;
+
+7. Vi phạm hành chính do trình độ lạc hậu;
+
+8. Những tình tiết giảm nhẹ khác do Chính phủ quy định.
+
+##### Điều 10. Tình tiết tăng nặng
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Những tình tiết sau đây là tình tiết tăng nặng:
+
+a) Vi phạm hành chính có tổ chức;
+
+b) Vi phạm hành chính nhiều lần; tái phạm;
+
+c) Xúi giục, lôi kéo, sử dụng người chưa thành niên vi phạm; ép buộc người bị lệ thuộc vào mình về vật chất, tinh thần thực hiện hành vi vi phạm hành chính;
+
+d) Sử dụng người biết rõ là đang bị tâm thần hoặc bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi để vi phạm hành chính;
+
+đ) Lăng mạ, phỉ báng người đang thi hành công vụ; vi phạm hành chính có tính chất côn đồ;
+
+e) Lợi dụng chức vụ, quyền hạn để vi phạm hành chính;
+
+g) Lợi dụng hoàn cảnh chiến tranh, thiên tai, thảm họa, dịch bệnh hoặc những khó khăn đặc biệt khác của xã hội để vi phạm hành chính;
+
+h) Vi phạm trong thời gian đang chấp hành hình phạt của bản án hình sự hoặc đang chấp hành quyết định áp dụng biện pháp xử lý vi phạm hành chính;
+
+i) Tiếp tục thực hiện hành vi vi phạm hành chính mặc dù người có thẩm quyền đã yêu cầu chấm dứt hành vi đó;
+
+k) Sau khi vi phạm đã có hành vi trốn tránh, che giấu vi phạm hành chính;
+
+l) Vi phạm hành chính có quy mô lớn, số lượng hoặc trị giá hàng hóa lớn;
+
+m) Vi phạm hành chính đối với nhiều người, trẻ em, người già, người khuyết tật, phụ nữ mang thai.
+
+2. Tình tiết quy định tại khoản 1 Điều này đã được quy định là hành vi vi phạm hành chính thì không được coi là tình tiết tăng nặng.
+
+##### Điều 11. Những trường hợp không xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Không xử phạt vi phạm hành chính đối với các trường hợp sau đây:
+
+1. Thực hiện hành vi vi phạm hành chính trong tình thế cấp thiết;
+
+2. Thực hiện hành vi vi phạm hành chính do phòng vệ chính đáng;
+
+3. Thực hiện hành vi vi phạm hành chính do sự kiện bất ngờ;
+
+4. Thực hiện hành vi vi phạm hành chính do sự kiện bất khả kháng;
+
+5. Người thực hiện hành vi vi phạm hành chính không có năng lực trách nhiệm hành chính; người thực hiện hành vi vi phạm hành chính chưa đủ tuổi bị xử phạt vi phạm hành chính theo quy định tại điểm a khoản 1 Điều 5 của Luật này.
+
+##### Điều 12. Những hành vi bị nghiêm cấm
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Giữ lại vụ vi phạm có dấu hiệu tội phạm để xử lý vi phạm hành chính.
+
+2. Lợi dụng chức vụ, quyền hạn để sách nhiễu, đòi, nhận tiền, tài sản của người vi phạm; dung túng, bao che, hạn chế quyền của người vi phạm hành chính khi xử phạt vi phạm hành chính hoặc áp dụng biện pháp xử lý hành chính.
+
+3. Ban hành trái thẩm quyền văn bản quy định về hành vi vi phạm hành chính, thẩm quyền, hình thức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính trong lĩnh vực quản lý nhà nước và biện pháp xử lý hành chính.
+
+4. Không xử phạt vi phạm hành chính, không áp dụng biện pháp khắc phục hậu quả hoặc không áp dụng biện pháp xử lý hành chính.
+
+5. Xử phạt vi phạm hành chính, áp dụng biện pháp khắc phục hậu quả hoặc áp dụng các biện pháp xử lý hành chính không kịp thời, không nghiêm minh, không đúng thẩm quyền, thủ tục, đối tượng quy định tại Luật này.
+
+6. Xác định hành vi vi phạm hành chính không đúng; áp dụng hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả không đúng, không đầy đủ đối với hành vi vi phạm hành chính.
+
+7. Can thiệp trái pháp luật vào việc xử lý vi phạm hành chính.
+
+8. Kéo dài thời hạn áp dụng biện pháp xử lý hành chính.
+
+8a. Không theo dõi, đôn đốc, kiểm tra, tổ chức cưỡng chế thi hành quyết định xử phạt, biện pháp khắc phục hậu quả.
+
+9. Sử dụng tiền thu được từ tiền nộp phạt vi phạm hành chính, tiền nộp do chậm thi hành quyết định xử phạt tiền, tiền bán, thanh lý tang vật, phương tiện vi phạm hành chính bị tịch thu và các khoản tiền khác thu được từ xử phạt vi phạm hành chính trái quy định của pháp luật về ngân sách nhà nước.
+
+10. Giả mạo, làm sai lệch hồ sơ xử phạt vi phạm hành chính, hồ sơ áp dụng biện pháp xử lý hành chính.
+
+11. Xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm của người bị xử phạt vi phạm hành chính, người bị áp dụng biện pháp xử lý hành chính, người bị áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính, người bị áp dụng các biện pháp cưỡng chế thi hành quyết định xử lý vi phạm hành chính.
+
+12. Chống đối, trốn tránh, trì hoãn hoặc cản trở chấp hành quyết định xử phạt vi phạm hành chính, quyết định áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính, quyết định cưỡng chế thi hành quyết định xử phạt vi phạm hành chính, quyết định áp dụng biện pháp xử lý hành chính.
+
+##### Điều 13. Bồi thường thiệt hại
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Người vi phạm hành chính nếu gây ra thiệt hại thì phải bồi thường. Việc bồi thường thiệt hại được thực hiện theo quy định của pháp luật về dân sự.
+
+2. Người có thẩm quyền xử lý vi phạm hành chính, cơ quan, tổ chức, cá nhân có liên quan trong việc xử lý vi phạm hành chính gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+
+##### Điều 14. Trách nhiệm đấu tranh phòng, chống vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Cá nhân, tổ chức phải nghiêm chỉnh chấp hành quy định của pháp luật về xử lý vi phạm hành chính. Các tổ chức có nhiệm vụ giáo dục thành viên thuộc tổ chức mình về ý thức bảo vệ và tuân theo pháp luật, quy tắc của cuộc sống xã hội, kịp thời có biện pháp loại trừ nguyên nhân, điều kiện gây ra vi phạm hành chính trong tổ chức mình.
+
+2. Khi phát hiện vi phạm hành chính, người có thẩm quyền xử lý vi phạm hành chính có trách nhiệm xử lý vi phạm theo quy định của pháp luật.
+
+3. Cá nhân, tổ chức có trách nhiệm phát hiện, tố cáo và đấu tranh phòng, chống vi phạm hành chính.
+
+##### Điều 15. Khiếu nại, tố cáo và khởi kiện trong xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Cá nhân, tổ chức bị xử lý vi phạm hành chính có quyền khiếu nại, khởi kiện đối với quyết định xử lý vi phạm hành chính theo quy định của pháp luật.
+
+2. Cá nhân có quyền tố cáo đối với hành vi vi phạm pháp luật trong việc xử lý vi phạm hành chính theo quy định của pháp luật.
+
+3. Trong quá trình giải quyết khiếu nại, khởi kiện nếu xét thấy việc thi hành quyết định xử lý vi phạm hành chính bị khiếu nại, khởi kiện sẽ gây hậu quả khó khắc phục thì người giải quyết khiếu nại, khởi kiện phải ra quyết định tạm đình chỉ việc thi hành quyết định đó theo quy định của pháp luật.
+
+##### Điều 16. Trách nhiệm của người có thẩm quyền xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Trong quá trình xử lý vi phạm hành chính, người có thẩm quyền xử lý vi phạm hành chính phải tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+2. Người có thẩm quyền xử lý vi phạm hành chính mà sách nhiễu, đòi, nhận tiền, tài sản khác của người vi phạm, dung túng, bao che, không xử lý hoặc xử lý không kịp thời, không đúng tính chất, mức độ vi phạm, không đúng thẩm quyền hoặc vi phạm quy định khác tại Điều 12 của Luật này và quy định khác của pháp luật thì tuỳ theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự.
+
+##### Điều 17. Trách nhiệm quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Chính phủ thống nhất quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính trong phạm vi cả nước.
+
+2. Bộ Tư pháp chịu trách nhiệm trước Chính phủ thực hiện quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính, có nhiệm vụ, quyền hạn sau đây:
+
+a) Chủ trì hoặc phối hợp trong việc đề xuất, xây dựng và trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy phạm pháp luật về xử lý vi phạm hành chính;
+
+b) Theo dõi chung và báo cáo công tác thi hành pháp luật về xử lý vi phạm hành chính; thống kê, xây dựng, quản lý cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính;
+
+c) Chủ trì, phối hợp hướng dẫn, tập huấn, bồi dưỡng nghiệp vụ trong việc thực hiện pháp luật về xử lý vi phạm hành chính;
+
+d) Kiểm tra, phối hợp với các bộ, ngành hữu quan tiến hành thanh tra việc thi hành pháp luật về xử lý vi phạm hành chính;
+
+đ) Quy định chế độ báo cáo, biểu mẫu thống kê số liệu trong xử lý vi phạm hành chính.
+
+3. Trong phạm vi nhiệm vụ, quyền hạn của mình, các bộ, ngành có trách nhiệm thực hiện hoặc phối hợp với Bộ Tư pháp thực hiện nhiệm vụ quy định tại khoản 2 Điều này; kịp thời cung cấp thông tin cho Bộ Tư pháp về xử lý vi phạm hành chính để xây dựng cơ sở dữ liệu quốc gia; định kỳ hằng năm báo cáo Bộ Tư pháp về công tác xử lý vi phạm hành chính trong phạm vi quản lý của cơ quan mình.
+
+4. Trong phạm vi nhiệm vụ, quyền hạn của mình, Tòa án nhân dân tối cao, Kiểm toán nhà nước thực hiện quy định tại khoản 2 Điều này và định kỳ hằng năm gửi báo cáo đến Bộ Tư pháp về công tác xử lý vi phạm hành chính trong phạm vi quản lý của cơ quan mình; chỉ đạo Tòa án nhân dân các cấp, cơ quan thuộc Kiểm toán nhà nước thực hiện việc báo cáo, cung cấp thông tin về xử lý vi phạm hành chính.
+
+5. Trong phạm vi nhiệm vụ, quyền hạn của mình, Ủy ban nhân dân các cấp quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính tại địa phương, có trách nhiệm sau đây:
+
+a) Chỉ đạo việc tổ chức thực hiện văn bản quy phạm pháp luật về xử lý vi phạm hành chính; tổ chức phổ biến, giáo dục pháp luật về xử lý vi phạm hành chính;
+
+b) Kiểm tra, thanh tra, xử lý vi phạm và giải quyết theo thẩm quyền khiếu nại, tố cáo trong việc thực hiện pháp luật về xử lý vi phạm hành chính;
+
+c) Kịp thời cung cấp thông tin cho Bộ Tư pháp về xử lý vi phạm hành chính để xây dựng cơ sở dữ liệu quốc gia; định kỳ hằng năm báo cáo Bộ Tư pháp về công tác xử lý vi phạm hành chính trên địa bàn.
+
+6. Cơ quan của người có thẩm quyền xử phạt vi phạm hành chính, Tòa án nhân dân có thẩm quyền quyết định áp dụng biện pháp xử lý hành chính, cơ quan thi hành quyết định xử phạt, thi hành quyết định cưỡng chế thi hành quyết định xử phạt, cơ quan thi hành quyết định áp dụng biện pháp xử lý hành chính có trách nhiệm cung cấp, cập nhật thông tin, kết quả xử lý vi phạm hành chính thuộc thẩm quyền, phạm vi quản lý đến Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính.
+
+7. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 18. Trách nhiệm của thủ trưởng cơ quan, đơn vị trong công tác xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+1. Trong phạm vi nhiệm vụ, quyền hạn của mình, thủ trưởng cơ quan, đơn vị có thẩm quyền xử lý vi phạm hành chính có trách nhiệm sau đây:
+
+a) Thường xuyên kiểm tra, thanh tra và kịp thời xử lý đối với vi phạm của người có thẩm quyền xử lý vi phạm hành chính thuộc phạm vi quản lý của mình; giải quyết khiếu nại, tố cáo trong xử lý vi phạm hành chính theo quy định của pháp luật;
+
+b) Không được can thiệp trái pháp luật vào việc xử lý vi phạm hành chính và phải chịu trách nhiệm liên đới về hành vi vi phạm của người có thẩm quyền xử lý vi phạm hành chính thuộc quyền quản lý trực tiếp của mình theo quy định của pháp luật;
+
+c) Không được để xảy ra hành vi tham nhũng của người có thẩm quyền xử lý vi phạm hành chính do mình quản lý, phụ trách;
+
+d) Trách nhiệm khác theo quy định của pháp luật.
+
+2. Trong phạm vi nhiệm vụ, quyền hạn của mình, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chánh án Tòa án nhân dân tối cao, Tổng Kiểm toán nhà nước, Chủ tịch Ủy ban nhân dân các cấp có trách nhiệm sau đây:
+
+a) Thường xuyên chỉ đạo, kiểm tra việc xử lý vi phạm hành chính của người có thẩm quyền xử lý vi phạm hành chính thuộc phạm vi quản lý của mình;
+
+b) Xử lý kỷ luật đối với người có sai phạm trong xử lý vi phạm hành chính thuộc phạm vi quản lý của mình;
+
+c) Giải quyết kịp thời khiếu nại, tố cáo về xử lý vi phạm hành chính trong ngành, lĩnh vực do mình phụ trách theo quy định của pháp luật;
+
+d) Trách nhiệm khác theo quy định của pháp luật.
+
+3. Trong phạm vi nhiệm vụ, quyền hạn của mình, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các cấp, thủ trưởng cơ quan, đơn vị của người có thẩm quyền xử lý vi phạm hành chính có trách nhiệm phát hiện quyết định về xử lý vi phạm hành chính do mình hoặc cấp dưới ban hành có sai sót và kịp thời đính chính, sửa đổi, bổ sung hoặc hủy bỏ, ban hành quyết định mới theo thẩm quyền.
+
+Chính phủ quy định chi tiết khoản này.
+
+##### Điều 19. Giám sát công tác xử lý vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Quốc hội, các cơ quan của Quốc hội, Hội đồng nhân dân các cấp, đại biểu Quốc hội, đại biểu Hội đồng nhân dân, Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và mọi công dân giám sát hoạt động của cơ quan, người có thẩm quyền xử lý vi phạm hành chính; khi phát hiện hành vi trái pháp luật của cơ quan, người có thẩm quyền xử lý vi phạm hành chính thì có quyền yêu cầu, kiến nghị với cơ quan, người có thẩm quyền xem xét, giải quyết, xử lý theo quy định của pháp luật.
+
+Cơ quan, người có thẩm quyền xử lý vi phạm hành chính phải xem xét, giải quyết và trả lời yêu cầu, kiến nghị đó theo quy định của pháp luật.
+
+##### Điều 20. Áp dụng Luật xử lý vi phạm hành chính đối với hành vi vi phạm hành chính ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam
+
+_20/VBHN-VPQH · Phần thứ nhất_
+
+Công dân, tổ chức Việt Nam vi phạm pháp luật hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam ngoài lãnh thổ Việt Nam có thể bị xử phạt vi phạm hành chính theo quy định của Luật này.
+
+### Phần hai. XỬ PHẠT VI PHẠM HÀNH CHÍNH
+
+### Chương I. CÁC HÌNH THỨC XỬ PHẠT
+
+VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+
+#### Mục 1. CÁC HÌNH THỨC XỬ PHẠT
+
+##### Điều 21. Các hình thức xử phạt và nguyên tắc áp dụng
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+1. Các hình thức xử phạt vi phạm hành chính bao gồm:
+
+a) Cảnh cáo;
+
+b) Phạt tiền;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật vi phạm hành chính, phương tiện được sử dụng để vi phạm hành chính (sau đây gọi chung là tang vật, phương tiện vi phạm hành chính);
+
+đ) Trục xuất.
+
+2. Hình thức xử phạt quy định tại điểm a và điểm b khoản 1 Điều này chỉ được quy định và áp dụng là hình thức xử phạt chính.
+
+Hình thức xử phạt quy định tại các điểm c, d và đ khoản 1 Điều này có thể được quy định là hình thức xử phạt bổ sung hoặc hình thức xử phạt chính.
+
+3. Mỗi vi phạm hành chính được quy định một hình thức xử phạt chính, có thể quy định một hoặc nhiều hình thức xử phạt bổ sung kèm theo.
+
+Hình thức xử phạt bổ sung được áp dụng kèm theo hình thức xử phạt chính, trừ trường hợp quy định tại khoản 2 Điều 65 của Luật này.
+
+##### Điều 22. Cảnh cáo
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+Cảnh cáo được áp dụng đối với cá nhân, tổ chức vi phạm hành chính không nghiêm trọng, có tình tiết giảm nhẹ và theo quy định thì bị áp dụng hình thức xử phạt cảnh cáo hoặc đối với mọi hành vi vi phạm hành chính do người chưa thành niên từ đủ 14 tuổi đến dưới 16 tuổi thực hiện. Cảnh cáo được quyết định bằng văn bản.
+
+##### Điều 23. Phạt tiền
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+1. Mức phạt tiền trong xử phạt vi phạm hành chính từ 50.000 đồng đến 1.000.000.000 đồng đối với cá nhân, từ 100.000 đồng đến 2.000.000.000 đồng đối với tổ chức, trừ trường hợp quy định tại khoản 3 Điều 24 của Luật này.
+
+Đối với khu vực nội thành của thành phố trực thuộc trung ương thì mức phạt tiền có thể cao hơn, nhưng tối đa không quá 02 lần mức phạt chung áp dụng đối với cùng hành vi vi phạm trong các lĩnh vực giao thông đường bộ; bảo vệ môi trường; an ninh trật tự, an toàn xã hội.
+
+2. Chính phủ quy định khung tiền phạt hoặc mức tiền phạt đối với hành vi vi phạm hành chính cụ thể theo một trong các phương thức sau đây, nhưng khung tiền phạt cao nhất không vượt quá mức tiền phạt tối đa quy định tại Điều 24 của Luật này:
+
+a) Xác định số tiền phạt tối thiểu, tối đa;
+
+b) Xác định số lần, tỷ lệ phần trăm của giá trị, số lượng hàng hóa, tang vật vi phạm, đối tượng bị vi phạm hoặc doanh thu, số lợi thu được từ vi phạm hành chính.
+
+3. Căn cứ vào hành vi, khung tiền phạt hoặc mức tiền phạt được quy định tại nghị định của Chính phủ và yêu cầu quản lý kinh tế - xã hội đặc thù của địa phương, Hội đồng nhân dân thành phố trực thuộc Trung ương có quyền quyết định khung tiền phạt hoặc mức tiền phạt cụ thể đối với hành vi vi phạm trong các lĩnh vực quy định tại khoản 1 Điều này nhưng không vượt quá mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này.
+
+4. Mức tiền phạt cụ thể đối với một hành vi vi phạm hành chính là mức trung bình của khung tiền phạt được quy định đối với hành vi đó; nếu có tình tiết giảm nhẹ thì mức tiền phạt có thể giảm xuống nhưng không được thấp hơn mức tối thiểu của khung tiền phạt; nếu có tình tiết tăng nặng thì mức tiền phạt có thể tăng lên nhưng không được vượt quá mức tối đa của khung tiền phạt.
+
+Chính phủ quy định chi tiết khoản này.
+
+##### Điều 24. Mức phạt tiền tối đa trong các lĩnh vực
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+1. Mức phạt tiền tối đa trong các lĩnh vực quản lý nhà nước đối với cá nhân được quy định như sau:
+
+a) Phạt tiền đến 30.000.000 đồng: hôn nhân và gia đình; bình đẳng giới; bạo lực gia đình; lưu trữ; tín ngưỡng, tôn giáo; thi đua, khen thưởng; hành chính tư pháp; dân số; vệ sinh môi trường; thống kê; đối ngoại;
+
+b) Phạt tiền đến 40.000.000 đồng: an ninh trật tự, an toàn xã hội; cản trở hoạt động tố tụng; thi hành án dân sự; phá sản doanh nghiệp, hợp tác xã; giao dịch điện tử; bưu chính;
+
+c) Phạt tiền đến 50.000.000 đồng: phòng cháy, chữa cháy; cứu nạn, cứu hộ; bổ trợ tư pháp; y tế dự phòng; phòng, chống HIV/AIDS; văn hóa; thể thao; du lịch; quản lý khoa học, công nghệ; chuyển giao công nghệ; bảo vệ, chăm sóc trẻ em; bảo trợ, cứu trợ xã hội; phòng, chống thiên tai; bảo vệ và kiểm dịch thực vật; quản lý và bảo tồn nguồn gen (trừ nguồn gen giống vật nuôi); trồng trọt (trừ phân bón); thú y; kế toán; kiểm toán độc lập; phí, lệ phí; quản lý tài sản công; hóa đơn; dự trữ quốc gia; hóa chất; khí tượng thủy văn; đo đạc và bản đồ; đăng ký doanh nghiệp; kiểm toán nhà nước;
+
+d) Phạt tiền đến 75.000.000 đồng: cơ yếu; quản lý và bảo vệ biên giới quốc gia; quốc phòng, an ninh quốc gia; lao động; giáo dục; giáo dục nghề nghiệp; giao thông đường bộ; giao thông đường sắt; giao thông đường thủy nội địa; bảo hiểm y tế; bảo hiểm xã hội; bảo hiểm thất nghiệp; phòng, chống tệ nạn xã hội;
+
+đ) Phạt tiền đến 100.000.000 đồng: đê điều; khám bệnh, chữa bệnh; mỹ phẩm; dược, trang thiết bị y tế; chăn nuôi; phân bón; quảng cáo; đặt cược và trò chơi có thưởng; quản lý lao động ngoài nước; giao thông hàng hải; hoạt động hàng không dân dụng; quản lý và bảo vệ công trình giao thông; công nghệ thông tin; viễn thông; tần số vô tuyến điện; an ninh mạng; an toàn thông tin mạng; xuất bản; in; thương mại; hải quan, thủ tục thuế; kinh doanh xổ số; kinh doanh bảo hiểm; thực hành tiết kiệm, chống lãng phí; quản lý vật liệu nổ; điện lực;
+
+e) Phạt tiền đến 150.000.000 đồng: quản lý giá; khai thác, sản xuất, kinh doanh vật liệu xây dựng; quản lý công trình hạ tầng kỹ thuật; quản lý, phát triển nhà và công sở; đấu thầu; đầu tư;
+
+g) Phạt tiền đến 200.000.000 đồng: sản xuất, buôn bán hàng cấm, hàng giả; bảo vệ quyền lợi người tiêu dùng;
+
+h) Phạt tiền đến 250.000.000 đồng: điều tra, quy hoạch, thăm dò, khai thác, sử dụng nguồn tài nguyên nước; thủy lợi; sở hữu trí tuệ; báo chí;
+
+i) Phạt tiền đến 500.000.000 đồng: xây dựng; lâm nghiệp; đất đai; kinh doanh bất động sản;
+
+k) Phạt tiền đến 1.000.000.000 đồng: quản lý các vùng biển, đảo và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam; quản lý hạt nhân và chất phóng xạ, năng lượng nguyên tử; tiền tệ, kim loại quý, đá quý, ngân hàng, tín dụng; hoạt động dầu khí và hoạt động khoáng sản khác; bảo vệ môi trường; thủy sản.
+
+2. Mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước quy định tại khoản 1 Điều này đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân.
+
+3. Mức phạt tiền tối đa trong các lĩnh vực thuế; đo lường; an toàn thực phẩm; chất lượng sản phẩm, hàng hóa; chứng khoán; cạnh tranh theo quy định tại các luật tương ứng.
+
+4. Mức phạt tiền tối đa đối với lĩnh vực mới chưa được quy định tại khoản 1 Điều này do Chính phủ quy định sau khi được sự đồng ý của Ủy ban thường vụ Quốc hội.
+
+##### Điều 25. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+1. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn là hình thức xử phạt được áp dụng đối với cá nhân, tổ chức vi phạm nghiêm trọng các hoạt động được ghi trong giấy phép, chứng chỉ hành nghề. Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề, cá nhân, tổ chức không được tiến hành các hoạt động ghi trong giấy phép, chứng chỉ hành nghề.
+
+2. Đình chỉ hoạt động có thời hạn là hình thức xử phạt được áp dụng đối với cá nhân, tổ chức vi phạm hành chính trong các trường hợp sau:
+
+a) Đình chỉ một phần hoạt động gây hậu quả nghiêm trọng hoặc có khả năng thực tế gây hậu quả nghiêm trọng đối với tính mạng, sức khỏe con người, môi trường của cơ sở sản xuất, kinh doanh, dịch vụ mà theo quy định của pháp luật phải có giấy phép;
+
+b) Đình chỉ một phần hoặc toàn bộ hoạt động sản xuất, kinh doanh, dịch vụ hoặc hoạt động khác mà theo quy định của pháp luật không phải có giấy phép và hoạt động đó gây hậu quả nghiêm trọng hoặc có khả năng thực tế gây hậu quả nghiêm trọng đối với tính mạng, sức khỏe con người, môi trường và trật tự, an toàn xã hội.
+
+3. Thời hạn tước quyền sử dụng giấy phép, chứng chỉ hành nghề, đình chỉ hoạt động quy định tại khoản 1 và khoản 2 Điều này từ 01 tháng đến 24 tháng, kể từ ngày quyết định xử phạt có hiệu lực thi hành. Người có thẩm quyền xử phạt giữ giấy phép, chứng chỉ hành nghề trong thời hạn tước quyền sử dụng giấy phép, chứng chỉ hành nghề.
+
+Thời hạn tước quyền sử dụng giấy phép, chứng chỉ hành nghề, đình chỉ hoạt động cụ thể đối với một hành vi vi phạm hành chính là mức trung bình của khung thời gian tước, đình chỉ được quy định đối với hành vi đó; nếu có tình tiết giảm nhẹ thì thời hạn tước, đình chỉ có thể giảm xuống nhưng không được thấp hơn mức tối thiểu của khung thời gian tước, đình chỉ; nếu có tình tiết tăng nặng thì thời hạn tước, đình chỉ có thể tăng lên nhưng không được vượt quá mức tối đa của khung thời gian tước, đình chỉ.
+
+Chính phủ quy định chi tiết khoản này.
+
+##### Điều 26. Tịch thu tang vật, phương tiện vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+Tịch thu tang vật, phương tiện vi phạm hành chính là việc sung vào ngân sách nhà nước vật, tiền, hàng hóa, phương tiện có liên quan trực tiếp đến vi phạm hành chính, được áp dụng đối với vi phạm hành chính nghiêm trọng do lỗi cố ý của cá nhân, tổ chức.
+
+##### Điều 27. Trục xuất
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 1_
+
+1. Trục xuất là hình thức xử phạt buộc người nước ngoài có hành vi vi phạm hành chính tại Việt Nam phải rời khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+
+2. Chính phủ quy định chi tiết việc áp dụng hình thức xử phạt trục xuất.
+
+#### Mục 2. CÁC BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+
+##### Điều 28. Các biện pháp khắc phục hậu quả và nguyên tắc áp dụng
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+1. Các biện pháp khắc phục hậu quả bao gồm:
+
+a) Buộc khôi phục lại tình trạng ban đầu;
+
+b) Buộc phá dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép;
+
+c) Buộc thực hiện biện pháp khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh;
+
+d) Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất hàng hóa, vật phẩm, phương tiện;
+
+đ) Buộc tiêu hủy hàng hóa, vật phẩm gây hại cho sức khỏe con người, vật nuôi, cây trồng và môi trường, văn hóa phẩm có nội dung độc hại;
+
+e) Buộc cải chính thông tin sai sự thật hoặc gây nhầm lẫn;
+
+g) Buộc loại bỏ yếu tố vi phạm trên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm;
+
+h) Buộc thu hồi sản phẩm, hàng hóa không bảo đảm chất lượng;
+
+i) Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật;
+
+k) Các biện pháp khắc phục hậu quả khác do Chính phủ quy định.
+
+2. Nguyên tắc áp dụng biện pháp khắc phục hậu quả:
+
+a) Đối với mỗi vi phạm hành chính, ngoài việc bị áp dụng hình thức xử phạt, cá nhân, tổ chức vi phạm hành chính có thể bị áp dụng một hoặc nhiều biện pháp khắc phục hậu quả quy định tại khoản 1 Điều này;
+
+b) Biện pháp khắc phục hậu quả được áp dụng độc lập trong trường hợp quy định tại khoản 2 Điều 65 của Luật này.
+
+##### Điều 29. Buộc khôi phục lại tình trạng ban đầu
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính của mình gây ra; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 30. Buộc phá dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải phá dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 31. Buộc khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải thực hiện biện pháp để khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 32. Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất hàng hóa, vật phẩm, phương tiện
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất hàng hóa, vật phẩm, phương tiện được đưa vào lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam, nhập khẩu trái với quy định của pháp luật hoặc được tạm nhập, tái xuất nhưng không tái xuất theo đúng quy định của pháp luật.
+
+Biện pháp khắc phục hậu quả này cũng được áp dụng đối với hàng hóa nhập khẩu, quá cảnh xâm phạm quyền sở hữu trí tuệ, hàng hóa giả mạo quyền sở hữu trí tuệ, phương tiện, nguyên liệu, vật liệu nhập khẩu được sử dụng chủ yếu để sản xuất, kinh doanh hàng hóa giả mạo về sở hữu trí tuệ sau khi đã loại bỏ yếu tố vi phạm; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 33. Buộc tiêu hủy hàng hóa, vật phẩm gây hại cho sức khỏe con người, vật nuôi, cây trồng và môi trường, văn hóa phẩm có nội dung độc hại
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải tiêu hủy hàng hóa, vật phẩm gây hại cho sức khoẻ con người, vật nuôi, cây trồng và môi trường, văn hóa phẩm có nội dung độc hại hoặc tang vật khác thuộc đối tượng bị tiêu hủy theo quy định của pháp luật; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 34. Buộc cải chính thông tin sai sự thật hoặc gây nhầm lẫn
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm hành chính phải cải chính thông tin sai sự thật hoặc gây nhầm lẫn đã được công bố, đưa tin trên chính phương tiện thông tin đại chúng, trang thông tin điện tử đã công bố, đưa tin; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 35. Buộc loại bỏ yếu tố vi phạm trên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức sản xuất, kinh doanh hàng hóa hoặc sử dụng phương tiện kinh doanh, vật phẩm chứa yếu tố vi phạm trên hàng hóa, bao bì hàng hóa, phương tiện kinh doanh, vật phẩm thì phải loại bỏ các yếu tố vi phạm đó; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 36. Buộc thu hồi sản phẩm, hàng hóa không bảo đảm chất lượng
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức sản xuất, kinh doanh sản phẩm, hàng hóa không bảo đảm chất lượng đã đăng ký hoặc công bố và hàng hóa khác không bảo đảm chất lượng, điều kiện lưu thông thì phải thu hồi các sản phẩm, hàng hóa vi phạm đang lưu thông trên thị trường; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+##### Điều 37. Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính hoặc buộc nộp lại số tiền bằng trị giá tang vật, phương tiện vi phạm hành chính đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật
+
+_20/VBHN-VPQH · Phần thứ hai > Chương I > Mục 2_
+
+Cá nhân, tổ chức vi phạm phải nộp lại số lợi bất hợp pháp là tiền, tài sản, giấy tờ và vật có giá có được từ vi phạm hành chính mà cá nhân, tổ chức đó đã thực hiện để sung vào ngân sách nhà nước hoặc hoàn trả cho đối tượng bị chiếm đoạt; phải nộp lại số tiền bằng với giá trị tang vật, phương tiện vi phạm hành chính nếu tang vật, phương tiện đó đã bị tiêu thụ, tẩu tán, tiêu hủy trái quy định của pháp luật; nếu cá nhân, tổ chức vi phạm hành chính không tự nguyện thực hiện thì bị cưỡng chế thực hiện.
+
+### Chương II. THẨM QUYỀN XỬ PHẠT VI PHẠM HÀNH CHÍNH
+
+VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ
+
+##### Điều 38. Thẩm quyền của Chủ tịch Ủy ban nhân dân
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Chủ tịch Ủy ban nhân dân cấp xã có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 5.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c và đ khoản 1 Điều 28 của Luật này.
+
+2. Chủ tịch Ủy ban nhân dân cấp huyện có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 100.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c, đ, e, h, i và k khoản 1 Điều 28 của Luật này.
+
+3. Chủ tịch Ủy ban nhân dân cấp tỉnh có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+##### Điều 39. Thẩm quyền của Công an nhân dân
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 1% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 500.000 đồng.
+
+2. Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội, Trưởng trạm, Đội trưởng của người được quy định tại khoản 1 Điều này có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 3% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 1.500.000 đồng.
+
+3. Trưởng Công an cấp xã, Trưởng đồn Công an, Trưởng trạm Công an cửa khẩu, khu chế xuất, Trưởng Công an cửa khẩu Cảng hàng không quốc tế, Tiểu đoàn trưởng Tiểu đoàn Cảnh sát cơ động, Thủy đội trưởng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 5% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 2.500.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và đ khoản 1 Điều 28 của Luật này.
+
+4. Trưởng Công an cấp huyện; Trưởng phòng nghiệp vụ thuộc Cục An ninh chính trị nội bộ; Trưởng phòng nghiệp vụ thuộc Cục Cảnh sát quản lý hành chính về trật tự xã hội; Trưởng phòng nghiệp vụ thuộc Cục Cảnh sát giao thông; Trưởng phòng nghiệp vụ thuộc Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; Trưởng phòng nghiệp vụ thuộc Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao; Trưởng phòng nghiệp vụ thuộc Cục Quản lý xuất nhập cảnh; Trưởng phòng Công an cấp tỉnh gồm: Trưởng phòng An ninh chính trị nội bộ, Trưởng phòng Cảnh sát quản lý hành chính về trật tự xã hội, Trưởng phòng Cảnh sát điều tra tội phạm về trật tự xã hội, Trưởng phòng Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu, Trưởng phòng Cảnh sát điều tra tội phạm về ma túy, Trưởng phòng Cảnh sát giao thông, Trưởng phòng Cảnh sát giao thông đường bộ - đường sắt, Trưởng phòng Cảnh sát giao thông đường bộ, Trưởng phòng Cảnh sát đường thủy, Trưởng phòng Cảnh sát cơ động, Trưởng phòng Cảnh sát bảo vệ, Trưởng phòng Cảnh sát thi hành án hình sự và hỗ trợ tư pháp, Trưởng phòng Cảnh sát phòng, chống tội phạm về môi trường, Trưởng phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Trưởng phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Trưởng phòng Quản lý xuất nhập cảnh, Trưởng phòng An ninh kinh tế, Trưởng phòng An ninh đối ngoại, Trung đoàn trưởng Trung đoàn Cảnh sát cơ động, Thủy đoàn trưởng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 20% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 25.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, đ và k khoản 1 Điều 28 của Luật này.
+
+5. Giám đốc Công an cấp tỉnh có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 100.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Giám đốc Công an cấp tỉnh quyết định áp dụng hình thức xử phạt trục xuất;
+
+e) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+6. Cục trưởng Cục An ninh chính trị nội bộ, Cục trưởng Cục An ninh kinh tế, Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu, Cục trưởng Cục Cảnh sát điều tra tội phạm về ma túy, Cục trưởng Cục Cảnh sát giao thông, Cục trưởng Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Cục trưởng Cục Cảnh sát phòng, chống tội phạm về môi trường, Cục trưởng Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Cục trưởng Cục An ninh nội địa, Cục trưởng Cục Cảnh sát quản lý tạm giữ, tạm giam và thi hành án hình sự tại cộng đồng, Tư lệnh Cảnh sát cơ động có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+7. Cục trưởng Cục Quản lý xuất nhập cảnh có thẩm quyền xử phạt theo quy định tại khoản 6 Điều này và có quyền quyết định áp dụng hình thức xử phạt trục xuất.
+
+##### Điều 40. Thẩm quyền của Bộ đội biên phòng
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Chiến sĩ Bộ đội biên phòng đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 1% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 500.000 đồng.
+
+2. Trạm trưởng, Đội trưởng của người được quy định tại khoản 1 Điều này có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 5% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 2.500.000 đồng.
+
+2a. Đội trưởng Đội đặc nhiệm phòng chống ma túy và tội phạm thuộc Đoàn đặc nhiệm phòng chống ma túy và tội phạm có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 10.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và đ khoản 1 Điều 28 của Luật này.
+
+3. Đồn trưởng Đồn biên phòng, Hải đội trưởng Hải đội biên phòng, Chỉ huy trưởng Ban chỉ huy Biên phòng Cửa khẩu cảng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 20% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ và k khoản 1 Điều 28 của Luật này.
+
+3a. Đoàn trưởng Đoàn đặc nhiệm phòng chống ma túy và tội phạm thuộc Cục Phòng chống ma túy và tội phạm thuộc Bộ Tư lệnh Bộ đội biên phòng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 100.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ, i và k khoản 1 Điều 28 của Luật này.
+
+4. Chỉ huy trưởng Bộ đội biên phòng cấp tỉnh; Hải đoàn trưởng Hải đoàn biên phòng, Cục trưởng Cục Phòng chống ma túy và tội phạm thuộc Bộ Tư lệnh Bộ đội biên phòng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 41. Thẩm quyền của Cảnh sát biển
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Cảnh sát viên Cảnh sát biển đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 2% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 1.500.000 đồng.
+
+2. Tổ trưởng Tổ nghiệp vụ Cảnh sát biển có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 5% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 5.000.000 đồng.
+
+3. Đội trưởng Đội nghiệp vụ Cảnh sát biển, Trạm trưởng Trạm Cảnh sát biển có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 10.000.000 đồng;
+
+c) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và đ khoản 1 Điều 28 của Luật này.
+
+4. Hải đội trưởng Hải đội Cảnh sát biển có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 20% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ và k khoản 1 Điều 28 của Luật này.
+
+5. Hải đoàn trưởng Hải đoàn Cảnh sát biển; Đoàn trưởng Đoàn trinh sát, Đoàn trưởng Đoàn đặc nhiệm phòng chống tội phạm ma túy thuộc Bộ Tư lệnh Cảnh sát biển Việt Nam có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 30% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 50.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ và k khoản 1 Điều 28 của Luật này.
+
+6. Tư lệnh Vùng Cảnh sát biển, Cục trưởng Cục Nghiệp vụ và Pháp luật thuộc Bộ Tư lệnh Cảnh sát biển Việt Nam có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 100.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ và k khoản 1 Điều 28 của Luật này.
+
+7. Tư lệnh Cảnh sát biển Việt Nam có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c, d, đ và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 42. Thẩm quyền của Hải quan
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+Thẩm quyền xử phạt của Hải quan đối với hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu; trốn thuế; vi phạm của ngân hàng thương mại trong việc không thực hiện trách nhiệm trích chuyển tiền từ tài khoản của người nộp thuế vào tài khoản của ngân sách nhà nước đối với số tiền thuế nợ phải nộp của người nộp thuế theo yêu cầu của cơ quan quản lý thuế được thực hiện theo quy định của Luật Quản lý thuế. Đối với hành vi vi phạm hành chính khác, thẩm quyền xử phạt của Hải quan được quy định như sau:
+
+1. Công chức Hải quan đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 500.000 đồng;
+
+2. Đội trưởng, Tổ trưởng thuộc Chi cục Hải quan; Tổ trưởng thuộc Đội Kiểm soát thuộc Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương; Đội trưởng thuộc Chi cục Kiểm tra sau thông quan có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 5.000.000 đồng;
+
+3. Chi cục trưởng Chi cục Hải quan; Chi cục trưởng Chi cục Kiểm tra sau thông quan, Đội trưởng Đội kiểm soát thuộc Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương; Đội trưởng Đội Điều tra hình sự, Đội trưởng Đội kiểm soát chống buôn lậu, Hải đội trưởng Hải đội kiểm soát trên biển và Đội trưởng Đội kiểm soát chống buôn lậu hàng giả và bảo vệ quyền sở hữu trí tuệ thuộc Cục Điều tra chống buôn lậu; Chi cục trưởng Chi cục Kiểm tra sau thông quan thuộc Cục Kiểm tra sau thông quan có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g, i và k khoản 1 Điều 28 của Luật này;
+
+4. Cục trưởng Cục Điều tra chống buôn lậu, Cục trưởng Cục Kiểm tra sau thông quan thuộc Tổng cục Hải quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc trung ương có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g, i và k khoản 1 Điều 28 của Luật này;
+
+5. Tổng cục trưởng Tổng cục Hải quan có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 43. Thẩm quyền của Kiểm lâm
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Kiểm lâm viên đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 500.000 đồng.
+
+2. Trạm trưởng Trạm Kiểm lâm có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này.
+
+3. Hạt trưởng Hạt Kiểm lâm, Đội trưởng Đội Kiểm lâm cơ động và phòng cháy, chữa cháy rừng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+4. Chi cục trưởng Chi cục Kiểm lâm; Chi cục trưởng Chi cục Kiểm lâm vùng, Đội trưởng Đội Kiểm lâm đặc nhiệm thuộc Cục Kiểm lâm có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+5. Cục trưởng Cục Kiểm lâm có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực lâm nghiệp quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 43a. Thẩm quyền của Kiểm ngư
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Kiểm ngư viên đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 2.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này.
+
+2. Trạm trưởng Trạm Kiểm ngư thuộc Chi cục Kiểm ngư vùng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b và i khoản 1 Điều 28 của Luật này.
+
+3. Chi cục trưởng Chi cục Kiểm ngư vùng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 100.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, d, i và k khoản 1 Điều 28 của Luật này.
+
+4. Cục trưởng Cục Kiểm ngư có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, d, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 44. Thẩm quyền của cơ quan Thuế
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+Thẩm quyền xử phạt của cơ quan Thuế đối với hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu; trốn thuế; vi phạm của ngân hàng thương mại trong việc không thực hiện trách nhiệm trích chuyển tiền từ tài khoản của người nộp thuế vào tài khoản của ngân sách nhà nước đối với số tiền thuế nợ phải nộp của người nộp thuế theo yêu cầu của cơ quan quản lý thuế được thực hiện theo quy định của Luật Quản lý thuế. Đối với hành vi vi phạm hành chính khác, thẩm quyền xử phạt của cơ quan Thuế được quy định như sau:
+
+1. Công chức Thuế đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 500.000 đồng.
+
+2. Đội trưởng Đội Thuế có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 2.500.000 đồng.
+
+3. Chi cục trưởng Chi cục Thuế có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+4. Cục trưởng Cục Thuế có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 70.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+5. Tổng cục trưởng Tổng cục Thuế có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực thuế quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 45. Thẩm quyền của Quản lý thị trường
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Kiểm soát viên thị trường đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 500.000 đồng.
+
+2. Đội trưởng Đội Quản lý thị trường, Trưởng phòng Nghiệp vụ thuộc Cục Nghiệp vụ quản lý thị trường có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 25.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, đ, e, g, h, i và k khoản 1 Điều 28 của Luật này.
+
+3. Cục trưởng Cục Quản lý thị trường cấp tỉnh, Cục trưởng Cục Nghiệp vụ quản lý thị trường thuộc Tổng cục Quản lý thị trường có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ, e, g, h, i và k khoản 1 Điều 28 của Luật này.
+
+4. Tổng cục trưởng Tổng cục Quản lý thị trường có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c, d, đ, e, g, h, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 45a. Thẩm quyền của Ủy ban Cạnh tranh Quốc gia
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+Việc thực hiện thẩm quyền xử phạt của Ủy ban Cạnh tranh Quốc gia đối với hành vi thỏa thuận hạn chế cạnh tranh, lạm dụng vị trí thống lĩnh thị trường, lạm dụng vị trí độc quyền, tập trung kinh tế, cạnh tranh không lành mạnh được thực hiện theo quy định của Luật Cạnh tranh. Đối với hành vi vi phạm hành chính khác, Chủ tịch Ủy ban Cạnh tranh Quốc gia có quyền:
+
+1. Phạt cảnh cáo;
+
+2. Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+3. Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+4. Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+5. Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 46. Thẩm quyền của Thanh tra
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Thanh tra viên, người được giao thực hiện nhiệm vụ thanh tra chuyên ngành đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 1% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 500.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và đ khoản 1 Điều 28 của Luật này.
+
+2. Chánh Thanh tra sở; Chánh Thanh tra Cục Hàng không Việt Nam; Chánh Thanh tra Cục Hàng hải Việt Nam; Chánh Thanh tra Cục An toàn bức xạ và hạt nhân; Chánh Thanh tra Ủy ban Chứng khoán Nhà nước; Chánh Thanh tra Tổng cục, Cục khác thuộc Bộ và tương đương; Chánh Thanh tra quốc phòng quân khu; Chánh Thanh tra Cơ yếu thuộc Ban Cơ yếu Chính phủ; Chi cục trưởng Chi cục Thú y vùng, Chi cục trưởng Chi cục Kiểm dịch động vật vùng thuộc Cục Thú y; Chi cục trưởng Chi cục Kiểm dịch thực vật vùng thuộc Cục Bảo vệ thực vật; Chi cục trưởng Chi cục Quản lý chất lượng nông lâm sản và thủy sản Trung Bộ, Chi cục trưởng Chi cục Quản lý chất lượng nông lâm sản và thủy sản Nam Bộ thuộc Cục Quản lý chất lượng nông lâm sản và thủy sản; Chi cục trưởng Chi cục An toàn vệ sinh thực phẩm, Chi cục trưởng Chi cục Dân số - Kế hoạch hóa gia đình thuộc Sở Y tế; Chi cục trưởng Chi cục về trồng trọt và bảo vệ thực vật, chăn nuôi, thú y, thủy sản, quản lý chất lượng nông lâm và thủy sản, thủy lợi, đê điều, phòng, chống thiên tai, lâm nghiệp, phát triển nông thôn thuộc Sở Nông nghiệp và Phát triển nông thôn; Chi cục trưởng Chi cục Tiêu chuẩn Đo lường Chất lượng thuộc Sở Khoa học và Công nghệ; Chi cục trưởng Chi cục Quản lý chất lượng sản phẩm, hàng hóa miền Trung, Chi cục trưởng Chi cục Quản lý chất lượng sản phẩm, hàng hóa miền Nam thuộc Cục Quản lý chất lượng sản phẩm, hàng hóa; Giám đốc Trung tâm Tần số vô tuyến điện khu vực, Giám đốc Bảo hiểm xã hội cấp tỉnh; các chức danh tương đương của cơ quan được giao thực hiện chức năng thanh tra chuyên ngành được Chính phủ quy định thẩm quyền xử phạt có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 50.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+3. Chánh Thanh tra cơ quan thuộc Chính phủ, Chánh Thanh tra tỉnh, Cục trưởng Cục Thống kê, Cục trưởng Cục Thống kê, Giám đốc Kho bạc Nhà nước cấp tỉnh, Cục trưởng Cục Quản lý chất lượng sản phẩm, hàng hóa thuộc Tổng cục Tiêu chuẩn Đo lường Chất lượng; các chức danh tương đương của cơ quan được giao thực hiện chức năng thanh tra chuyên ngành được Chính phủ quy định thẩm quyền xử phạt có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 70% mức tiền phạt tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này nhưng không quá 250.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+4. Chánh Thanh tra bộ, cơ quan ngang bộ, Tổng cục trưởng Tổng cục Đường bộ Việt Nam, Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng, Tổng cục trưởng Tổng cục Giáo dục nghề nghiệp, Tổng cục trưởng Tổng cục Thủy lợi, Tổng cục trưởng Tổng cục Lâm nghiệp, Tổng cục trưởng Tổng cục Thủy sản, Tổng cục trưởng Tổng cục Địa chất và Khoáng sản Việt Nam, Tổng cục trưởng Tổng cục Môi trường, Tổng cục trưởng Tổng cục Quản lý đất đai, Tổng cục trưởng Tổng cục Dân số - Kế hoạch hóa gia đình, Tổng giám đốc Kho bạc Nhà nước, Chủ tịch Ủy ban Chứng khoán Nhà nước, Trưởng ban Ban Cơ yếu Chính phủ, Trưởng ban Ban Tôn giáo Chính phủ, Cục trưởng Cục Hóa chất, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Cục trưởng Cục Điều tiết điện lực, Cục trưởng Cục Xúc tiến thương mại, Cục trưởng Cục Thương mại điện tử và Kinh tế số, Cục trưởng Cục Đường sắt Việt Nam, Cục trưởng Cục Đường thủy nội địa Việt Nam, Cục trưởng Cục Hàng hải Việt Nam, Cục trưởng Cục Hàng không Việt Nam, Cục trưởng Cục An toàn bức xạ và hạt nhân, Cục trưởng Cục Thú y, Cục trưởng Cục Bảo vệ thực vật, Cục trưởng Cục Trồng trọt, Cục trưởng Cục Chăn nuôi, Cục trưởng Cục Quản lý chất lượng nông lâm sản và thủy sản, Cục trưởng Cục Kinh tế hợp tác và phát triển nông thôn, Cục trưởng Cục Quản lý, giám sát bảo hiểm, Cục trưởng Cục Tần số vô tuyến điện, Cục trưởng Cục Viễn thông, Cục trưởng Cục Phát thanh, truyền hình và thông tin điện tử, Cục trưởng Cục Báo chí, Cục trưởng Cục Xuất bản, In và Phát hành, Cục trưởng Cục Quản lý dược, Cục trưởng Cục Quản lý khám, chữa bệnh, Cục trưởng Cục Quản lý môi trường y tế, Cục trưởng Cục Y tế dự phòng, Cục trưởng Cục An toàn thực phẩm, Cục trưởng Cục Bổ trợ tư pháp, Cục trưởng Cục Hộ tịch, quốc tịch, chứng thực, Cục trưởng Cục Quản lý lao động ngoài nước, Cục trưởng Cục An toàn lao động, Tổng giám đốc Bảo hiểm xã hội Việt Nam; các chức danh tương đương của cơ quan được giao thực hiện chức năng thanh tra chuyên ngành được Chính phủ quy định thẩm quyền xử phạt có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+5. Trưởng đoàn thanh tra chuyên ngành cấp bộ, Trưởng đoàn thanh tra chuyên ngành do Tổng giám đốc Bảo hiểm xã hội Việt Nam thành lập có thẩm quyền xử phạt theo quy định tại khoản 3 Điều này.
+
+Trưởng đoàn thanh tra chuyên ngành cấp sở, trưởng đoàn thanh tra chuyên ngành của cơ quan được giao thực hiện chức năng thanh tra chuyên ngành có thẩm quyền xử phạt theo quy định tại khoản 2 Điều này.
+
+##### Điều 47. Thẩm quyền của Cảng vụ hàng hải, Cảng vụ hàng không, Cảng vụ đường thủy nội địa
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Trưởng đại diện Cảng vụ hàng hải, Trưởng đại diện Cảng vụ hàng không, Trưởng đại diện Cảng vụ đường thủy nội địa có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 10.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này.
+
+2. Giám đốc Cảng vụ hàng hải, Giám đốc Cảng vụ hàng không, Giám đốc Cảng vụ đường thủy nội địa có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 50.000.000 đồng;
+
+c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;
+
+d) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, b, c, đ, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 48. Thẩm quyền của Tòa án nhân dân
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Thẩm phán chủ tọa phiên tòa có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 1.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này.
+
+2. Thẩm phán được phân công giải quyết vụ việc phá sản có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 5.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+3. Chánh án Tòa án nhân dân cấp huyện, Chánh tòa chuyên trách Tòa án nhân dân cấp tỉnh, Chánh án Tòa án quân sự khu vực có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 7.500.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này.
+
+4. Chánh án Tòa án nhân dân cấp tỉnh, Chánh án Tòa án quân sự quân khu và tương đương, Chánh tòa chuyên trách Tòa án nhân dân cấp cao có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 48a. Thẩm quyền của Kiểm toán nhà nước
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Trưởng Đoàn kiểm toán có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 30.000.000 đồng;
+
+c) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+2. Kiểm toán trưởng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+c) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+##### Điều 49. Thẩm quyền của cơ quan thi hành án dân sự
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Chấp hành viên thi hành án dân sự đang thi hành công vụ có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 500.000 đồng.
+
+2. Chi Cục trưởng Chi cục Thi hành án dân sự có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 2.500.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 02 lần mức tiền phạt được quy định tại điểm b khoản này;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+3. (được bãi bỏ)
+
+4. Cục trưởng Cục Thi hành án dân sự, Trưởng phòng Phòng Thi hành án cấp quân khu có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến 20.000.000 đồng;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+5. Tổng cục trưởng Tổng cục Thi hành án dân sự, Cục trưởng Cục Thi hành án Bộ Quốc phòng có quyền:
+
+a) Phạt cảnh cáo;
+
+b) Phạt tiền đến mức tối đa đối với lĩnh vực thi hành án dân sự quy định tại Điều 24 của Luật này;
+
+c) Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 50. (được bãi bỏ)
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+##### Điều 51. Thẩm quyền của cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+Người đứng đầu cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài có quyền:
+
+1. Phạt cảnh cáo;
+
+2. Phạt tiền đến mức tối đa đối với lĩnh vực tương ứng quy định tại Điều 24 của Luật này;
+
+3. Tịch thu tang vật, phương tiện vi phạm hành chính;
+
+4. Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, i và k khoản 1 Điều 28 của Luật này.
+
+##### Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Thẩm quyền xử phạt vi phạm hành chính của những người được quy định tại các điều từ 38 đến 51 của Luật này là thẩm quyền áp dụng đối với một hành vi vi phạm hành chính của cá nhân; trong trường hợp phạt tiền, thẩm quyền xử phạt tổ chức gấp 02 lần thẩm quyền xử phạt cá nhân và được xác định theo tỉ lệ phần trăm quy định tại Luật này đối với chức danh đó.
+
+Trong trường hợp phạt tiền đối với vi phạm hành chính trong khu vực nội thành thuộc các lĩnh vực quy định tại đoạn 2 khoản 1 Điều 23 của Luật này, thì các chức danh có thẩm quyền phạt tiền đối với các hành vi vi phạm hành chính do Chính phủ quy định cũng có thẩm quyền xử phạt tương ứng với mức tiền phạt cao hơn đối với các hành vi vi phạm hành chính do Hội đồng nhân dân thành phố trực thuộc trung ương quy định áp dụng trong nội thành.
+
+2. Thẩm quyền phạt tiền quy định tại khoản 1 Điều này được xác định căn cứ vào mức tối đa của khung tiền phạt quy định đối với từng hành vi vi phạm cụ thể.
+
+3. Chủ tịch Ủy ban nhân dân các cấp có thẩm quyền xử phạt vi phạm hành chính trong các lĩnh vực quản lý nhà nước ở địa phương.
+
+Người có thẩm quyền xử phạt vi phạm hành chính quy định tại các điều từ 39 đến 51 của Luật này có thẩm quyền xử phạt vi phạm hành chính thuộc lĩnh vực, ngành mình quản lý.
+
+Trong trường hợp vi phạm hành chính thuộc thẩm quyền xử phạt của nhiều người, thì việc xử phạt vi phạm hành chính do người thụ lý đầu tiên thực hiện.
+
+4. Trường hợp vụ việc vi phạm hành chính có nhiều hành vi vi phạm thì thẩm quyền xử phạt vi phạm hành chính được xác định theo nguyên tắc sau đây:
+
+a) Nếu hình thức, mức xử phạt, trị giá tang vật, phương tiện vi phạm hành chính bị tịch thu, biện pháp khắc phục hậu quả được quy định đối với từng hành vi đều thuộc thẩm quyền của người xử phạt vi phạm hành chính thì thẩm quyền xử phạt vẫn thuộc người đó;
+
+b) Nếu hình thức, mức xử phạt, trị giá tang vật, phương tiện vi phạm hành chính bị tịch thu, biện pháp khắc phục hậu quả được quy định đối với một trong các hành vi vượt quá thẩm quyền của người xử phạt vi phạm hành chính thì người đó phải chuyển vụ vi phạm đến cấp có thẩm quyền xử phạt;
+
+c) Nếu hành vi thuộc thẩm quyền xử phạt vi phạm hành chính của nhiều người thuộc các ngành khác nhau, thì thẩm quyền xử phạt thuộc Chủ tịch Ủy ban nhân dân cấp có thẩm quyền xử phạt nơi xảy ra vi phạm.
+
+##### Điều 53. Thay đổi tên gọi, nhiệm vụ, quyền hạn của chức danh có thẩm quyền xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Trường hợp chức danh có thẩm quyền xử phạt vi phạm hành chính quy định tại Luật này có sự thay đổi về tên gọi nhưng không có sự thay đổi về nhiệm vụ, quyền hạn thì thẩm quyền xử phạt của chức danh đó được giữ nguyên.
+
+2. Trường hợp chức danh có thẩm quyền xử phạt vi phạm hành chính có sự thay đổi về nhiệm vụ, quyền hạn thì thẩm quyền xử phạt của chức danh đó do Chính phủ quy định sau khi được sự đồng ý của Ủy ban thường vụ Quốc hội.
+
+##### Điều 54. Giao quyền xử phạt
+
+_20/VBHN-VPQH · Phần thứ hai > Chương II_
+
+1. Người có thẩm quyền xử phạt vi phạm hành chính quy định tại Điều 38; các khoản 2, 3, 4, 5, 6 và 7 Điều 39; các khoản 2, 2a, 3, 3a và 4 Điều 40; các khoản 3, 4, 5, 6 và 7 Điều 41; các khoản 2, 3, 4 và 5 Điều 42; các khoản 2, 3, 4 và 5 Điều 43; các khoản 2, 3 và 4 Điều 43a; các khoản 2, 3, 4 và 5 Điều 44; các khoản 2, 3 và 4 Điều 45; Điều 45a; các khoản 2, 3 và 4 Điều 46; Điều 47; khoản 3 và khoản 4 Điều 48; khoản 2 Điều 48a; các khoản 2, 4 và 5 Điều 49; Điều 51 của Luật này có thể giao cho cấp phó thực hiện thẩm quyền xử phạt vi phạm hành chính.
+
+2. Việc giao quyền xử phạt vi phạm hành chính được thực hiện thường xuyên hoặc theo vụ việc, đồng thời với việc giao quyền áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính quy định tại các khoản 2, 3, 4, 5, 6 và 7 Điều 119 của Luật này. Việc giao quyền phải được thể hiện bằng quyết định, trong đó xác định rõ phạm vi, nội dung, thời hạn giao quyền.
+
+3. Cấp phó được giao quyền xử phạt vi phạm hành chính phải chịu trách nhiệm trước cấp trưởng và trước pháp luật về việc thực hiện quyền được giao. Người được giao quyền không được giao quyền cho người khác.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+### Chương III. THỦ TỤC XỬ PHẠT, THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
+
+VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH XỬ PHẠT
+
+#### Mục 1. THỦ TỤC XỬ PHẠT
+
+##### Điều 55. Buộc chấm dứt hành vi vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+Buộc chấm dứt hành vi vi phạm hành chính được người có thẩm quyền đang thi hành công vụ áp dụng đối với hành vi vi phạm hành chính đang diễn ra nhằm chấm dứt ngay hành vi vi phạm. Buộc chấm dứt hành vi vi phạm hành chính được thực hiện bằng lời nói, còi, hiệu lệnh, văn bản hoặc hình thức khác theo quy định của pháp luật.
+
+##### Điều 56. Xử phạt vi phạm hành chính không lập biên bản
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Xử phạt vi phạm hành chính không lập biên bản được áp dụng trong trường hợp xử phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức và người có thẩm quyền xử phạt phải ra quyết định xử phạt vi phạm hành chính tại chỗ.
+
+Trường hợp vi phạm hành chính được phát hiện nhờ sử dụng phương tiện, thiết bị kỹ thuật, nghiệp vụ thì phải lập biên bản.
+
+2. Quyết định xử phạt vi phạm hành chính tại chỗ phải ghi rõ ngày, tháng, năm ra quyết định; họ, tên, địa chỉ của cá nhân vi phạm hoặc tên, địa chỉ của tổ chức vi phạm; hành vi vi phạm; địa điểm xảy ra vi phạm; chứng cứ và tình tiết liên quan đến việc giải quyết vi phạm; họ, tên, chức vụ của người ra quyết định xử phạt; điều, khoản của văn bản pháp luật được áp dụng. Trường hợp phạt tiền thì trong quyết định phải ghi rõ mức tiền phạt.
+
+##### Điều 57. Xử phạt vi phạm hành chính có lập biên bản, hồ sơ xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Xử phạt vi phạm hành chính có lập biên bản được áp dụng đối với hành vi vi phạm hành chính của cá nhân, tổ chức vi phạm hành chính không thuộc trường hợp quy định tại đoạn 1 khoản 1 Điều 56 của Luật này.
+
+2. Việc xử phạt vi phạm hành chính có lập biên bản phải được người có thẩm quyền xử phạt lập thành hồ sơ xử phạt vi phạm hành chính. Hồ sơ bao gồm biên bản vi phạm hành chính, quyết định xử phạt hành chính, các tài liệu, giấy tờ có liên quan và phải được đánh bút lục.
+
+Hồ sơ phải được lưu trữ theo quy định của pháp luật về lưu trữ.
+
+##### Điều 58. Lập biên bản vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Khi phát hiện hành vi vi phạm hành chính thuộc lĩnh vực quản lý của mình, người có thẩm quyền đang thi hành công vụ phải kịp thời lập biên bản vi phạm hành chính, trừ trường hợp xử phạt không lập biên bản quy định tại khoản 1 Điều 56 của Luật này.
+
+Vi phạm hành chính xảy ra trên tàu bay, tàu biển, tàu hỏa thì người chỉ huy tàu bay, thuyền trưởng, trưởng tàu có trách nhiệm tổ chức lập biên bản và chuyển ngay cho người có thẩm quyền xử phạt vi phạm hành chính khi tàu bay, tàu biển, tàu hỏa về đến sân bay, bến cảng, nhà ga.
+
+2. Biên bản vi phạm hành chính phải được lập tại nơi xảy ra hành vi vi phạm hành chính. Trường hợp biên bản vi phạm hành chính được lập tại trụ sở cơ quan của người có thẩm quyền lập biên bản hoặc địa điểm khác thì phải ghi rõ lý do vào biên bản.
+
+3. Biên bản vi phạm hành chính có nội dung chủ yếu sau đây:
+
+a) Thời gian, địa điểm lập biên bản;
+
+b) Thông tin về người lập biên bản, cá nhân, tổ chức vi phạm và cơ quan, tổ chức, cá nhân có liên quan;
+
+c) Thời gian, địa điểm xảy ra vi phạm; mô tả vụ việc, hành vi vi phạm;
+
+d) Lời khai của người vi phạm hoặc đại diện tổ chức vi phạm, người chứng kiến, người bị thiệt hại hoặc đại diện tổ chức bị thiệt hại;
+
+đ) Biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính;
+
+e) Quyền và thời hạn giải trình.
+
+4. Biên bản vi phạm hành chính phải được lập thành ít nhất 02 bản, phải được người lập biên bản và người vi phạm hoặc đại diện tổ chức vi phạm ký, trừ trường hợp biên bản được lập theo quy định tại khoản 7 Điều này.
+
+Trường hợp người vi phạm, đại diện tổ chức vi phạm không ký vào biên bản thì biên bản phải có chữ ký của đại diện chính quyền cấp xã nơi xảy ra vi phạm hoặc của ít nhất 01 người chứng kiến xác nhận việc cá nhân, tổ chức vi phạm không ký vào biên bản; trường hợp không có chữ ký của đại diện chính quyền cấp xã hoặc của người chứng kiến thì phải ghi rõ lý do vào biên bản.
+
+5. Biên bản vi phạm hành chính lập xong phải được giao cho cá nhân, tổ chức vi phạm hành chính 01 bản; trường hợp vi phạm hành chính không thuộc thẩm quyền xử phạt của người lập biên bản thì biên bản và các tài liệu khác phải được chuyển cho người có thẩm quyền xử phạt trong thời hạn 24 giờ kể từ khi lập biên bản, trừ trường hợp biên bản vi phạm hành chính được lập trên tàu bay, tàu biển, tàu hỏa.
+
+6. Trường hợp biên bản vi phạm hành chính có sai sót hoặc không thể hiện đầy đủ, chính xác các nội dung quy định tại khoản 3 và khoản 4 Điều này thì phải tiến hành xác minh tình tiết của vụ việc vi phạm hành chính theo quy định tại Điều 59 của Luật này để làm căn cứ ra quyết định xử phạt. Việc xác minh tình tiết của vụ việc vi phạm hành chính được lập thành biên bản xác minh. Biên bản xác minh là tài liệu gắn liền với biên bản vi phạm hành chính và được lưu trong hồ sơ xử phạt.
+
+7. Biên bản vi phạm hành chính có thể được lập, gửi bằng phương thức điện tử đối với trường hợp cơ quan của người có thẩm quyền xử phạt, cá nhân, tổ chức vi phạm đáp ứng điều kiện về cơ sở hạ tầng, kỹ thuật, thông tin.
+
+8. Biên bản vi phạm hành chính phải được lập đúng nội dung, hình thức, thủ tục theo quy định của Luật này và là căn cứ ra quyết định xử phạt vi phạm hành chính, trừ trường hợp xử phạt vi phạm hành chính không lập biên bản quy định tại khoản 1 Điều 56, khoản 2 Điều 63 của Luật này và trường hợp Luật Quản lý thuế có quy định khác.
+
+9. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 59. Xác minh tình tiết của vụ việc vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Khi xem xét ra quyết định xử phạt vi phạm hành chính, trong trường hợp cần thiết người có thẩm quyền xử phạt có trách nhiệm xác minh các tình tiết sau đây:
+
+a) Có hay không có vi phạm hành chính;
+
+b) Cá nhân, tổ chức thực hiện hành vi vi phạm hành chính, lỗi, nhân thân của cá nhân vi phạm hành chính;
+
+c) Tình tiết tăng nặng, giảm nhẹ;
+
+d) Tính chất, mức độ thiệt hại do vi phạm hành chính gây ra;
+
+đ) Trường hợp không ra quyết định xử phạt vi phạm hành chính theo quy định tại khoản 1 Điều 65 của Luật này;
+
+e) Tình tiết khác có ý nghĩa đối với việc xem xét, quyết định xử phạt.
+
+Trong quá trình xem xét, ra quyết định xử phạt, người có thẩm quyền xử phạt có thể trưng cầu giám định. Việc trưng cầu giám định được thực hiện theo quy định của pháp luật về giám định.
+
+2. Việc xác minh tình tiết của vụ việc vi phạm hành chính phải được thể hiện bằng văn bản.
+
+##### Điều 60. Xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Trong trường hợp cần xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt, người có thẩm quyền đang giải quyết vụ việc phải xác định giá trị tang vật, phương tiện và phải chịu trách nhiệm về việc xác định đó.
+
+2. Tùy theo loại tang vật, phương tiện cụ thể, việc xác định giá trị dựa trên một trong các căn cứ theo thứ tự ưu tiên sau đây:
+
+a) Giá niêm yết hoặc giá ghi trên hợp đồng hoặc hóa đơn mua bán hoặc tờ khai nhập khẩu;
+
+b) Giá theo thông báo của cơ quan tài chính địa phương; trường hợp không có thông báo giá thì theo giá thị trường của địa phương tại thời điểm xảy ra vi phạm hành chính;
+
+c) Giá thành của tang vật, phương tiện nếu là hàng hóa chưa xuất bán;
+
+d) Đối với tang vật, phương tiện là hàng giả thì giá của tang vật, phương tiện đó là giá thị trường của hàng hóa thật hoặc hàng hóa có cùng tính năng, kỹ thuật, công dụng tại thời điểm nơi phát hiện vi phạm hành chính.
+
+3. Trường hợp không thể áp dụng được căn cứ quy định tại khoản 2 Điều này để xác định giá trị tang vật, phương tiện vi phạm hành chính làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt thì người có thẩm quyền đang giải quyết vụ việc có thể ra quyết định tạm giữ tang vật, phương tiện vi phạm và thành lập Hội đồng định giá. Hội đồng định giá gồm có người ra quyết định tạm giữ tang vật, phương tiện vi phạm hành chính là Chủ tịch Hội đồng, đại diện cơ quan tài chính cùng cấp và đại diện cơ quan chuyên môn có liên quan là thành viên.
+
+Thời hạn tạm giữ tang vật, phương tiện để xác định giá trị không quá 48 giờ, kể từ thời điểm ra quyết định tạm giữ, trong trường hợp thật cần thiết thì thời hạn có thể kéo dài thêm nhưng tối đa không quá 48 giờ. Mọi chi phí liên quan đến việc tạm giữ, định giá và thiệt hại do việc tạm giữ gây ra do cơ quan của người có thẩm quyền ra quyết định tạm giữ chi trả. Thủ tục, biên bản tạm giữ được thực hiện theo quy định tại Điều 125 của Luật này.
+
+4. Căn cứ để xác định giá trị và các tài liệu liên quan đến việc xác định giá trị tang vật, phương tiện vi phạm hành chính phải thể hiện trong hồ sơ xử phạt vi phạm hành chính.
+
+##### Điều 61. Giải trình
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Đối với hành vi vi phạm hành chính mà pháp luật có quy định hình thức xử phạt tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn hoặc quy định mức tối đa của khung tiền phạt đối với hành vi đó từ 15.000.000 đồng trở lên đối với cá nhân, từ 30.000.000 đồng trở lên đối với tổ chức thì cá nhân, tổ chức vi phạm có quyền giải trình trực tiếp hoặc bằng văn bản với người có thẩm quyền xử phạt vi phạm hành chính. Người có thẩm quyền xử phạt có trách nhiệm xem xét ý kiến giải trình của cá nhân, tổ chức vi phạm hành chính để ra quyết định xử phạt, trừ trường hợp cá nhân, tổ chức không yêu cầu giải trình.
+
+2. Đối với trường hợp giải trình bằng văn bản, cá nhân, tổ chức vi phạm hành chính phải gửi văn bản giải trình cho người có thẩm quyền xử phạt vi phạm hành chính trong thời hạn 05 ngày làm việc, kể từ ngày lập biên bản vi phạm hành chính.
+
+Trường hợp vụ việc có nhiều tình tiết phức tạp thì người có thẩm quyền xử phạt có thể gia hạn nhưng không quá 05 ngày làm việc theo đề nghị của cá nhân, tổ chức vi phạm. Việc gia hạn của người có thẩm quyền xử phạt phải bằng văn bản.
+
+Cá nhân, tổ chức vi phạm hành chính tự mình hoặc ủy quyền cho người đại diện hợp pháp của mình thực hiện việc giải trình bằng văn bản.
+
+3. Đối với trường hợp giải trình trực tiếp, cá nhân, tổ chức vi phạm hành chính phải gửi văn bản yêu cầu được giải trình trực tiếp đến người có thẩm quyền xử phạt vi phạm hành chính trong thời hạn 02 ngày làm việc, kể từ ngày lập biên bản vi phạm hành chính.
+
+Người có thẩm quyền xử phạt phải thông báo bằng văn bản cho người vi phạm về thời gian và địa điểm tổ chức phiên giải trình trực tiếp trong thời hạn 05 ngày làm việc, kể từ ngày nhận được yêu cầu của người vi phạm.
+
+Người có thẩm quyền xử phạt tổ chức phiên giải trình trực tiếp và có trách nhiệm nêu căn cứ pháp lý, tình tiết, chứng cứ liên quan đến hành vi vi phạm hành chính, hình thức xử phạt, biện pháp khắc phục hậu quả dự kiến áp dụng đối với hành vi vi phạm. Cá nhân, tổ chức vi phạm hành chính, người đại diện hợp pháp của họ có quyền tham gia phiên giải trình và đưa ra ý kiến, chứng cứ để bảo vệ quyền, lợi ích hợp pháp của mình.
+
+Việc giải trình trực tiếp được lập thành biên bản và phải có chữ ký của các bên liên quan; trường hợp biên bản gồm nhiều trang thì các bên phải ký vào từng trang biên bản. Biên bản phải được lưu trong hồ sơ xử phạt vi phạm hành chính và giao cho cá nhân, tổ chức vi phạm hoặc người đại diện hợp pháp của họ 01 bản.
+
+4. Trường hợp cá nhân, tổ chức vi phạm hành chính không yêu cầu giải trình nhưng trước khi hết thời hạn quy định tại khoản 2 hoặc khoản 3 Điều này lại có yêu cầu giải trình thì người có thẩm quyền xử phạt vi phạm hành chính có trách nhiệm xem xét ý kiến giải trình của cá nhân, tổ chức vi phạm.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 62. Chuyển hồ sơ vụ vi phạm có dấu hiệu tội phạm để truy cứu trách nhiệm hình sự
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Khi xem xét vụ vi phạm để quyết định xử phạt vi phạm hành chính, nếu xét thấy hành vi vi phạm có dấu hiệu tội phạm, thì người có thẩm quyền xử phạt phải chuyển ngay hồ sơ vụ vi phạm cho cơ quan có thẩm quyền tiến hành tố tụng hình sự.
+
+2. Trong quá trình thi hành quyết định xử phạt vi phạm hành chính, nếu hành vi vi phạm được phát hiện có dấu hiệu tội phạm mà chưa hết thời hiệu truy cứu trách nhiệm hình sự thì người đã ra quyết định xử phạt vi phạm hành chính phải ra quyết định tạm đình chỉ thi hành quyết định đó và trong thời hạn 03 ngày, kể từ ngày tạm đình chỉ phải chuyển hồ sơ vụ vi phạm cho cơ quan có thẩm quyền tiến hành tố tụng hình sự; trường hợp đã thi hành xong quyết định xử phạt thì người đã ra quyết định xử phạt vi phạm hành chính phải chuyển hồ sơ vụ vi phạm cho cơ quan có thẩm quyền tiến hành tố tụng hình sự.
+
+3. Cơ quan có thẩm quyền tiến hành tố tụng hình sự có trách nhiệm xem xét, kết luận vụ việc và trả lời kết quả giải quyết bằng văn bản cho người có thẩm quyền đã chuyển hồ sơ trong thời hạn theo quy định của pháp luật tố tụng hình sự; trường hợp không khởi tố vụ án hình sự thì trong thời hạn 03 ngày, kể từ ngày có quyết định không khởi tố vụ án hình sự, cơ quan có thẩm quyền tiến hành tố tụng phải trả hồ sơ vụ việc cho người có thẩm quyền xử phạt đã chuyển hồ sơ đến.
+
+Trường hợp quy định tại khoản 2 Điều này, nếu cơ quan có thẩm quyền tiến hành tố tụng hình sự có quyết định khởi tố vụ án thì người có thẩm quyền xử phạt vi phạm hành chính phải hủy bỏ quyết định xử phạt vi phạm hành chính và chuyển toàn bộ tang vật, phương tiện vi phạm hành chính và tài liệu về việc thi hành quyết định xử phạt cho cơ quan có thẩm quyền tiến hành tố tụng hình sự.
+
+4. Việc chuyển hồ sơ vụ vi phạm có dấu hiệu tội phạm để truy cứu trách nhiệm hình sự phải được thông báo bằng văn bản cho cá nhân, tổ chức vi phạm.
+
+##### Điều 63. Chuyển hồ sơ vụ vi phạm để xử phạt hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Đối với vụ việc do cơ quan có thẩm quyền tiến hành tố tụng hình sự thụ lý, giải quyết, nhưng sau đó lại có một trong các quyết định không khởi tố vụ án hình sự, quyết định hủy bỏ quyết định khởi tố vụ án hình sự, quyết định đình chỉ điều tra, quyết định đình chỉ vụ án, quyết định đình chỉ vụ án đối với bị can, miễn trách nhiệm hình sự theo bản án nếu hành vi có dấu hiệu vi phạm hành chính thì cơ quan có thẩm quyền tiến hành tố tụng hình sự phải chuyển quyết định nêu trên kèm theo hồ sơ, tang vật, phương tiện của vụ vi phạm (nếu có) và văn bản đề nghị xử phạt vi phạm hành chính đến người có thẩm quyền xử phạt vi phạm hành chính trong thời hạn 03 ngày làm việc, kể từ ngày quyết định có hiệu lực.
+
+2. Việc xử phạt vi phạm hành chính được căn cứ vào hồ sơ vụ vi phạm do cơ quan quy định tại khoản 1 Điều này chuyển đến. Trường hợp cần thiết phải xác minh thêm tình tiết để có căn cứ ra quyết định xử phạt, người có thẩm quyền xử phạt có thể lập biên bản xác minh tình tiết của vụ việc vi phạm hành chính theo quy định tại Điều 59 của Luật này.
+
+3. Thời hạn ra quyết định xử phạt vi phạm hành chính là 30 ngày, kể từ ngày nhận được các quyết định quy định tại khoản 1 Điều này kèm theo hồ sơ vụ vi phạm. Trong trường hợp cần xác minh thêm quy định tại khoản 2 Điều này thì thời hạn tối đa không quá 45 ngày.
+
+##### Điều 64. Phát hiện vi phạm hành chính bằng phương tiện, thiết bị kỹ thuật nghiệp vụ
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Cơ quan, người có thẩm quyền xử phạt vi phạm hành chính, cá nhân, tổ chức được giao quản lý phương tiện, thiết bị kỹ thuật nghiệp vụ được sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ để phát hiện vi phạm hành chính về trật tự, an toàn giao thông, bảo vệ môi trường, phòng cháy, chữa cháy, cứu nạn, cứu hộ, phòng, chống ma túy, phòng, chống tác hại của rượu, bia, tần số vô tuyến điện và lĩnh vực khác do Chính phủ quy định sau khi được sự đồng ý của Ủy ban thường vụ Quốc hội.
+
+2. Việc quản lý, sử dụng và quy định danh mục phương tiện, thiết bị kỹ thuật nghiệp vụ phải bảo đảm các yêu cầu, điều kiện sau đây:
+
+a) Tôn trọng quyền tự do, danh dự, nhân phẩm, bí mật đời tư của công dân, các quyền và lợi ích hợp pháp khác của cá nhân và tổ chức;
+
+b) Tuân thủ đúng quy trình, quy tắc về sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ;
+
+c) Kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ phải được ghi nhận bằng văn bản và chỉ được sử dụng trong xử phạt vi phạm hành chính;
+
+d) Phương tiện, thiết bị kỹ thuật nghiệp vụ phải bảo đảm đúng tiêu chuẩn, quy chuẩn kỹ thuật và đã được kiểm định, hiệu chuẩn, thử nghiệm theo quy định của pháp luật; tiêu chuẩn, quy chuẩn kỹ thuật phải được duy trì trong suốt quá trình sử dụng và giữa hai kỳ kiểm định, hiệu chuẩn, thử nghiệm.
+
+3. Việc sử dụng, bảo quản kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ phải bảo đảm các yêu cầu, điều kiện sau đây:
+
+a) Kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ là bản ảnh, hình ảnh, phiếu in, chỉ số đo, dữ liệu lưu trong bộ nhớ của phương tiện, thiết bị kỹ thuật nghiệp vụ theo quy định của Luật này;
+
+b) Kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ chỉ được sử dụng để xử phạt vi phạm hành chính khi bảo đảm các yêu cầu, điều kiện quy định tại khoản 2 Điều này;
+
+c) Khi có kết quả thu được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ, người có thẩm quyền xử phạt vi phạm hành chính phải nhanh chóng xác định tổ chức, cá nhân vi phạm hành chính và thông báo bằng văn bản đến tổ chức, cá nhân vi phạm.
+
+Trường hợp xác định được tổ chức, cá nhân vi phạm, người có thẩm quyền phải tiến hành lập biên bản vi phạm hành chính theo quy định tại Điều 58 của Luật này và kết quả thu được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ được lưu theo biên bản vi phạm hành chính;
+
+d) Kết quả thu được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ phải được bảo quản chặt chẽ, lưu vào hồ sơ xử phạt vi phạm hành chính.
+
+4. Cơ quan nhà nước có thẩm quyền sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ và các biện pháp nghiệp vụ khác nhằm xác định thông tin, dữ liệu được thu thập từ phương tiện, thiết bị kỹ thuật do cá nhân, tổ chức cung cấp để phát hiện vi phạm hành chính.
+
+5. Chính phủ quy định việc quản lý, sử dụng, đối tượng được trang bị phương tiện, thiết bị kỹ thuật nghiệp vụ, danh mục phương tiện, thiết bị kỹ thuật nghiệp vụ được sử dụng để phát hiện vi phạm hành chính và việc sử dụng, bảo quản kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ; quy trình thu thập, sử dụng dữ liệu thu được từ phương tiện, thiết bị kỹ thuật do cá nhân, tổ chức cung cấp.
+
+##### Điều 65. Những trường hợp không ra quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Không ra quyết định xử phạt vi phạm hành chính trong những trường hợp sau đây:
+
+a) Trường hợp quy định tại Điều 11 của Luật này;
+
+b) Không xác định được đối tượng vi phạm hành chính;
+
+c) Hết thời hiệu xử phạt vi phạm hành chính quy định tại Điều 6 hoặc hết thời hạn ra quyết định xử phạt quy định tại khoản 3 Điều 63 hoặc khoản 1 Điều 66 của Luật này;
+
+d) Cá nhân vi phạm hành chính chết, mất tích, tổ chức vi phạm hành chính đã giải thể, phá sản trong thời gian xem xét ra quyết định xử phạt;
+
+đ) Chuyển hồ sơ vụ vi phạm có dấu hiệu tội phạm theo quy định tại Điều 62 của Luật này.
+
+2. Đối với trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này, người có thẩm quyền không ra quyết định xử phạt vi phạm hành chính nhưng vẫn phải ra quyết định tịch thu tang vật, phương tiện vi phạm hành chính nếu tang vật, phương tiện vi phạm hành chính thuộc loại cấm tàng trữ, cấm lưu hành hoặc tang vật, phương tiện mà pháp luật có quy định hình thức xử phạt tịch thu và áp dụng biện pháp khắc phục hậu quả được quy định đối với hành vi vi phạm hành chính đó.
+
+Quyết định phải ghi rõ lý do không ra quyết định xử phạt vi phạm hành chính; tang vật, phương tiện vi phạm hành chính bị tịch thu; biện pháp khắc phục hậu quả được áp dụng, trách nhiệm và thời hạn thực hiện.
+
+Việc tịch thu tang vật, phương tiện vi phạm hành chính, áp dụng biện pháp khắc phục hậu quả quy định tại khoản này không bị coi là đã bị xử phạt vi phạm hành chính.
+
+##### Điều 66. Thời hạn ra quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Thời hạn ra quyết định xử phạt vi phạm hành chính được quy định như sau:
+
+a) Đối với vụ việc không thuộc trường hợp quy định tại điểm b và điểm c khoản này, thời hạn ra quyết định xử phạt là 07 ngày làm việc, kể từ ngày lập biên bản vi phạm hành chính; vụ việc thuộc trường hợp phải chuyển hồ sơ đến người có thẩm quyền xử phạt thì thời hạn ra quyết định xử phạt là 10 ngày làm việc, kể từ ngày lập biên bản vi phạm hành chính, trừ trường hợp quy định tại khoản 3 Điều 63 của Luật này;
+
+b) Đối với vụ việc mà cá nhân, tổ chức có yêu cầu giải trình hoặc phải xác minh các tình tiết có liên quan quy định tại Điều 59 của Luật này thì thời hạn ra quyết định xử phạt là 01 tháng, kể từ ngày lập biên bản vi phạm hành chính;
+
+c) Đối với vụ việc thuộc trường hợp quy định tại điểm b khoản này mà đặc biệt nghiêm trọng, có nhiều tình tiết phức tạp, cần có thêm thời gian để xác minh, thu thập chứng cứ thì thời hạn ra quyết định xử phạt là 02 tháng, kể từ ngày lập biên bản vi phạm hành chính.
+
+2. Người có thẩm quyền xử phạt vi phạm hành chính, cá nhân, tổ chức liên quan nếu có lỗi trong việc để quá thời hạn mà không ra quyết định xử phạt thì bị xử lý theo quy định của pháp luật.
+
+##### Điều 67. Ra quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Trường hợp một cá nhân, tổ chức thực hiện nhiều hành vi vi phạm hành chính mà bị xử phạt trong cùng một lần thì chỉ ra 01 quyết định xử phạt, trong đó quyết định hình thức, mức xử phạt đối với từng hành vi vi phạm hành chính.
+
+2. Trường hợp nhiều cá nhân, tổ chức cùng thực hiện một hành vi vi phạm hành chính thì có thể ra 01 hoặc nhiều quyết định xử phạt để quyết định hình thức, mức xử phạt đối với từng cá nhân, tổ chức.
+
+3. Trường hợp nhiều cá nhân, tổ chức thực hiện nhiều hành vi vi phạm hành chính khác nhau trong cùng một vụ vi phạm thì có thể ra 01 hoặc nhiều quyết định xử phạt để quyết định hình thức, mức xử phạt đối với từng hành vi vi phạm của từng cá nhân, tổ chức.
+
+4. Quyết định xử phạt có hiệu lực kể từ ngày ký, trừ trường hợp trong quyết định quy định ngày có hiệu lực khác.
+
+##### Điều 68. Nội dung quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 1_
+
+1. Quyết định xử phạt vi phạm hành chính phải bao gồm các nội dung chính sau đây:
+
+a) Địa danh, ngày, tháng, năm ra quyết định;
+
+b) Căn cứ pháp lý để ban hành quyết định;
+
+c) Biên bản vi phạm hành chính, kết quả xác minh, văn bản giải trình của cá nhân, tổ chức vi phạm hoặc biên bản họp giải trình và tài liệu khác (nếu có);
+
+d) Họ, tên, chức vụ của người ra quyết định;
+
+đ) Họ, tên, địa chỉ, nghề nghiệp của người vi phạm hoặc tên, địa chỉ và họ tên, chức vụ của người đại diện theo pháp luật của tổ chức vi phạm;
+
+e) Hành vi vi phạm hành chính; tình tiết giảm nhẹ, tình tiết tăng nặng;
+
+g) Điều, khoản của văn bản pháp luật được áp dụng;
+
+h) Hình thức xử phạt chính; hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả (nếu có);
+
+i) Quyền khiếu nại, khởi kiện đối với quyết định xử phạt vi phạm hành chính;
+
+k) Hiệu lực của quyết định, thời hạn và nơi thi hành quyết định xử phạt vi phạm hành chính, nơi nộp tiền phạt;
+
+l) Họ tên, chữ ký của người ra quyết định xử phạt vi phạm hành chính;
+
+m) Trách nhiệm thi hành quyết định xử phạt vi phạm hành chính và việc cưỡng chế trong trường hợp cá nhân, tổ chức bị xử phạt vi phạm hành chính không tự nguyện chấp hành.
+
+2. Thời hạn thi hành quyết định là 10 ngày, kể từ ngày nhận quyết định xử phạt; trường hợp quyết định xử phạt có ghi thời hạn thi hành nhiều hơn 10 ngày thì thực hiện theo thời hạn đó.
+
+3. Trường hợp ban hành một quyết định xử phạt vi phạm hành chính chung đối với nhiều cá nhân, tổ chức cùng thực hiện một hành vi vi phạm hoặc nhiều cá nhân, tổ chức thực hiện nhiều hành vi vi phạm hành chính khác nhau trong cùng một vụ vi phạm thì nội dung hành vi vi phạm, hình thức, mức xử phạt đối với từng cá nhân, tổ chức phải xác định cụ thể, rõ ràng.
+
+#### Mục 2. THI HÀNH QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH
+
+##### Điều 69. Thi hành quyết định xử phạt không lập biên bản
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Quyết định xử phạt vi phạm hành chính không lập biên bản phải được giao cho cá nhân, tổ chức bị xử phạt 01 bản. Trường hợp người chưa thành niên bị xử phạt cảnh cáo thì quyết định xử phạt còn được gửi cho cha mẹ hoặc người giám hộ của người đó.
+
+2. Cá nhân, tổ chức vi phạm nộp tiền phạt tại chỗ cho người có thẩm quyền xử phạt. Người thu tiền phạt có trách nhiệm giao chứng từ thu tiền phạt cho cá nhân, tổ chức nộp tiền phạt và phải nộp tiền phạt trực tiếp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước trong thời hạn 02 ngày làm việc, kể từ ngày thu tiền phạt.
+
+Trường hợp cá nhân, tổ chức vi phạm không có khả năng nộp tiền phạt tại chỗ thì nộp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước ghi trong quyết định xử phạt trong thời hạn quy định tại khoản 1 Điều 78 của Luật này.
+
+##### Điều 70. Gửi quyết định xử phạt vi phạm hành chính để thi hành
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+Trong thời hạn 02 ngày làm việc, kể từ ngày ra quyết định xử phạt vi phạm hành chính có lập biên bản, người có thẩm quyền đã ra quyết định xử phạt phải gửi cho cá nhân, tổ chức bị xử phạt, cơ quan thu tiền phạt và cơ quan liên quan khác (nếu có) để thi hành.
+
+Quyết định xử phạt vi phạm hành chính được giao trực tiếp hoặc gửi qua bưu điện bằng hình thức bảo đảm và thông báo cho cá nhân, tổ chức bị xử phạt biết.
+
+Đối với trường hợp quyết định được giao trực tiếp mà cá nhân, tổ chức vi phạm cố tình không nhận quyết định thì người có thẩm quyền lập biên bản về việc không nhận quyết định có xác nhận của chính quyền địa phương và được coi là quyết định đã được giao.
+
+Đối với trường hợp gửi qua bưu điện bằng hình thức bảo đảm, nếu sau thời hạn 10 ngày, kể từ ngày quyết định xử phạt đã được gửi qua đường bưu điện đến lần thứ ba mà bị trả lại do cá nhân, tổ chức vi phạm cố tình không nhận; quyết định xử phạt đã được niêm yết tại nơi cư trú của cá nhân, trụ sở của tổ chức bị xử phạt hoặc có căn cứ cho rằng người vi phạm trốn tránh không nhận quyết định xử phạt thì được coi là quyết định đã được giao.
+
+##### Điều 71. Chuyển quyết định xử phạt để tổ chức thi hành
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Trong trường hợp cá nhân, tổ chức thực hiện vi phạm hành chính ở địa bàn cấp tỉnh này nhưng cư trú, đóng trụ sở ở địa bàn cấp tỉnh khác và không có điều kiện chấp hành quyết định xử phạt tại nơi bị xử phạt thì quyết định xử phạt được chuyển đến cơ quan cùng cấp nơi cá nhân cư trú, tổ chức đóng trụ sở để tổ chức thi hành; nếu nơi cá nhân cư trú, tổ chức đóng trụ sở không có cơ quan cùng cấp thì quyết định xử phạt được chuyển đến Ủy ban nhân dân cấp huyện để tổ chức thi hành.
+
+2. Trong trường hợp vi phạm hành chính xảy ra ở địa bàn cấp huyện này nhưng cá nhân cư trú, tổ chức đóng trụ sở ở địa bàn cấp huyện khác mà việc đi lại gặp khó khăn và cá nhân, tổ chức vi phạm không có điều kiện chấp hành quyết định xử phạt tại nơi bị xử phạt thì quyết định xử phạt được chuyển đến cơ quan cùng cấp nơi cá nhân cư trú, tổ chức đóng trụ sở để tổ chức thi hành; nếu nơi cá nhân cư trú, tổ chức đóng trụ sở không có cơ quan cùng cấp thì quyết định xử phạt được chuyển đến Ủy ban nhân dân cấp huyện để thi hành.
+
+3. Cơ quan của người đã ra quyết định xử phạt vi phạm hành chính đối với các trường hợp quy định tại khoản 1 và khoản 2 Điều này có trách nhiệm chuyển toàn bộ bản gốc hồ sơ, giấy tờ liên quan đến cơ quan tiếp nhận quyết định xử phạt để thi hành theo quy định của Luật này. Tang vật, phương tiện vi phạm hành chính bị tạm giữ, tịch thu (nếu có) được chuyển đến cơ quan tiếp nhận quyết định xử phạt để thi hành, trừ trường hợp tang vật là động vật, thực vật sống, hàng hóa, vật phẩm dễ bị hư hỏng, khó bảo quản theo quy định của pháp luật và một số loại tài sản khác do Chính phủ quy định.
+
+Cá nhân, tổ chức vi phạm phải trả chi phí chuyển hồ sơ, tang vật, phương tiện vi phạm hành chính.
+
+##### Điều 72. Công bố công khai trên các phương tiện thông tin đại chúng việc xử phạt đối với cá nhân, tổ chức vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Trường hợp vi phạm hành chính về an toàn thực phẩm; chất lượng sản phẩm, hàng hóa; dược; khám bệnh, chữa bệnh; lao động; xây dựng; bảo hiểm xã hội; bảo hiểm y tế; bảo vệ môi trường; thuế; chứng khoán; sở hữu trí tuệ; đo lường; sản xuất, buôn bán hàng giả mà gây hậu quả lớn hoặc gây ảnh hưởng xấu về dư luận xã hội thì cơ quan của người có thẩm quyền xử phạt vi phạm hành chính có trách nhiệm công bố công khai về việc xử phạt.
+
+2. Nội dung công bố công khai bao gồm cá nhân, tổ chức vi phạm hành chính, hành vi vi phạm, hình thức xử phạt và biện pháp khắc phục hậu quả.
+
+3. Việc công bố công khai được thực hiện trên trang thông tin điện tử hoặc báo của cơ quan quản lý cấp bộ, cấp sở hoặc của Ủy ban nhân dân cấp tỉnh nơi xảy ra vi phạm hành chính.
+
+##### Điều 73. Thi hành quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Cá nhân, tổ chức bị xử phạt vi phạm hành chính phải chấp hành quyết định xử phạt trong thời hạn 10 ngày, kể từ ngày nhận quyết định xử phạt vi phạm hành chính; trường hợp quyết định xử phạt vi phạm hành chính có ghi thời hạn thi hành nhiều hơn 10 ngày thì thực hiện theo thời hạn đó.
+
+Trường hợp cá nhân, tổ chức bị xử phạt khiếu nại, khởi kiện đối với quyết định xử phạt vi phạm hành chính thì vẫn phải chấp hành quyết định xử phạt, trừ trường hợp quy định tại khoản 3 Điều 15 của Luật này. Việc khiếu nại, khởi kiện được giải quyết theo quy định của pháp luật.
+
+2. Người có thẩm quyền xử phạt đã ra quyết định xử phạt có trách nhiệm theo dõi, kiểm tra việc chấp hành quyết định xử phạt của cá nhân, tổ chức bị xử phạt và thông báo kết quả thi hành xong quyết định cho cơ quan quản lý cơ sở dữ liệu về xử lý vi phạm hành chính của Bộ Tư pháp, cơ quan tư pháp địa phương.
+
+##### Điều 74. Thời hiệu thi hành quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Thời hiệu thi hành quyết định xử phạt vi phạm hành chính là 01 năm, kể từ ngày ra quyết định, quá thời hạn này thì không thi hành quyết định đó nữa, trừ trường hợp quyết định xử phạt có áp dụng hình thức xử phạt tịch thu tang vật, phương tiện vi phạm hành chính, biện pháp khắc phục hậu quả thì vẫn phải tịch thu tang vật, phương tiện, áp dụng biện pháp khắc phục hậu quả.
+
+2. Trong trường hợp cá nhân, tổ chức bị xử phạt cố tình trốn tránh, trì hoãn thì thời hiệu nói trên được tính kể từ thời điểm chấm dứt hành vi trốn tránh, trì hoãn.
+
+##### Điều 75. Thi hành quyết định xử phạt vi phạm hành chính trong trường hợp người bị xử phạt chết, mất tích, tổ chức bị xử phạt giải thể, phá sản
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+Trường hợp người bị xử phạt chết, mất tích, tổ chức bị xử phạt giải thể, phá sản thì không thi hành quyết định phạt tiền nhưng vẫn thi hành hình thức xử phạt tịch thu tang vật, phương tiện vi phạm hành chính và biện pháp khắc phục hậu quả được ghi trong quyết định.
+
+Chính phủ quy định chi tiết Điều này.
+
+##### Điều 76. Hoãn thi hành quyết định phạt tiền
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Việc hoãn thi hành quyết định phạt tiền được áp dụng khi có đủ các điều kiện sau đây:
+
+a) Cá nhân bị phạt tiền từ 2.000.000 đồng trở lên, tổ chức bị phạt tiền từ 100.000.000 đồng trở lên;
+
+b) Cá nhân đang gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn; tổ chức đang gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh.
+
+Trường hợp cá nhân gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn thì phải có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc; trường hợp cá nhân gặp khó khăn về kinh tế do mắc bệnh hiểm nghèo, tai nạn thì phải có thêm xác nhận của cơ sở khám bệnh, chữa bệnh tuyến huyện trở lên.
+
+Trường hợp tổ chức đang gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh thì phải có xác nhận của Ủy ban nhân dân cấp xã, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, cơ quan Thuế quản lý trực tiếp hoặc cơ quan cấp trên trực tiếp.
+
+2. Cá nhân, tổ chức phải có đơn đề nghị hoãn chấp hành quyết định xử phạt vi phạm hành chính kèm theo văn bản xác nhận của cơ quan, tổ chức có thẩm quyền theo quy định tại khoản 1 Điều này gửi người đã ra quyết định xử phạt trong thời hạn quy định tại khoản 2 Điều 68 của Luật này. Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được đơn, người đã ra quyết định xử phạt xem xét, quyết định hoãn thi hành quyết định xử phạt đó.
+
+Thời hạn hoãn thi hành quyết định xử phạt không quá 03 tháng, kể từ ngày có quyết định hoãn.
+
+3. Cá nhân, tổ chức được hoãn chấp hành quyết định xử phạt được nhận lại giấy tờ, tang vật, phương tiện vi phạm hành chính đang bị tạm giữ theo quy định tại khoản 6 Điều 125 của Luật này.
+
+##### Điều 77. Giảm, miễn tiền phạt
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Việc giảm một phần tiền phạt ghi trong quyết định xử phạt đối với cá nhân, tổ chức đã được hoãn thi hành quyết định phạt tiền theo quy định tại Điều 76 của Luật này được quy định như sau:
+
+a) Cá nhân tiếp tục gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc;
+
+b) Tổ chức tiếp tục gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh và có xác nhận của Ủy ban nhân dân cấp xã, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, cơ quan Thuế quản lý trực tiếp hoặc cơ quan cấp trên trực tiếp.
+
+2. Cá nhân được miễn phần tiền phạt còn lại ghi trong quyết định xử phạt do không có khả năng thi hành quyết định nếu thuộc một trong các trường hợp sau đây:
+
+a) Đã được giảm một phần tiền phạt theo quy định tại khoản 1 Điều này mà tiếp tục gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc;
+
+b) Đã nộp tiền phạt lần thứ nhất hoặc lần thứ hai trong trường hợp được nộp tiền phạt nhiều lần theo quy định tại Điều 79 của Luật này nhưng gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc; trường hợp gặp khó khăn đột xuất về kinh tế do mắc bệnh hiểm nghèo, tai nạn phải có thêm xác nhận của cơ sở khám bệnh, chữa bệnh tuyến huyện trở lên.
+
+3. Tổ chức được miễn phần tiền phạt còn lại ghi trong quyết định xử phạt khi đáp ứng đủ điều kiện sau đây:
+
+a) Đã được giảm một phần tiền phạt theo quy định tại khoản 1 Điều này hoặc đã nộp tiền phạt lần thứ nhất hoặc lần thứ hai trong trường hợp được nộp tiền phạt nhiều lần theo quy định tại Điều 79 của Luật này;
+
+b) Đã thi hành xong hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả được ghi trong quyết định xử phạt;
+
+c) Tiếp tục gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh và có xác nhận của Ủy ban nhân dân cấp xã, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, cơ quan Thuế quản lý trực tiếp hoặc cơ quan cấp trên trực tiếp.
+
+4. Cá nhân không có khả năng thi hành quyết định được miễn toàn bộ tiền phạt ghi trong quyết định xử phạt nếu thuộc một trong các trường hợp sau đây:
+
+a) Đã được hoãn thi hành quyết định phạt tiền theo quy định tại Điều 76 của Luật này mà tiếp tục gặp khó khăn về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc;
+
+b) Bị phạt tiền từ 2.000.000 đồng trở lên, đang gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, mắc bệnh hiểm nghèo, tai nạn và có xác nhận của Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc; trường hợp gặp khó khăn đột xuất về kinh tế do mắc bệnh hiểm nghèo, tai nạn phải có thêm xác nhận của cơ sở khám bệnh, chữa bệnh tuyến huyện trở lên.
+
+5. Tổ chức được miễn toàn bộ tiền phạt ghi trong quyết định xử phạt khi đáp ứng đủ điều kiện sau đây:
+
+a) Đã được hoãn thi hành quyết định phạt tiền theo quy định tại Điều 76 của Luật này;
+
+b) Đã thi hành xong hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả được ghi trong quyết định xử phạt;
+
+c) Tiếp tục gặp khó khăn đặc biệt hoặc đột xuất về kinh tế do thiên tai, thảm họa, hỏa hoạn, dịch bệnh và có xác nhận của Ủy ban nhân dân cấp xã, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, cơ quan Thuế quản lý trực tiếp hoặc cơ quan cấp trên trực tiếp.
+
+6. Cá nhân, tổ chức phải có đơn đề nghị giảm, miễn tiền phạt kèm theo xác nhận của cơ quan, tổ chức có thẩm quyền theo quy định tại các khoản 1, 2, 3, 4 và 5 Điều này gửi người đã ra quyết định xử phạt. Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được đơn, người đã ra quyết định xử phạt xem xét, quyết định việc giảm, miễn và thông báo cho người có đơn đề nghị giảm, miễn biết; nếu không đồng ý với việc giảm, miễn thì phải nêu rõ lý do.
+
+7. Cá nhân, tổ chức được giảm, miễn tiền phạt được nhận lại giấy tờ, tang vật, phương tiện đang bị tạm giữ theo quy định tại khoản 6 Điều 125 của Luật này.
+
+##### Điều 78. Thủ tục nộp tiền phạt
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Trong thời hạn thi hành quyết định xử phạt theo quy định tại khoản 2 Điều 68 hoặc khoản 2 Điều 79 của Luật này, cá nhân, tổ chức bị xử phạt phải nộp tiền phạt tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước được ghi trong quyết định xử phạt, trừ trường hợp đã nộp tiền phạt theo quy định tại khoản 2 Điều này. Nếu quá thời hạn nêu trên sẽ bị cưỡng chế thi hành quyết định xử phạt và cứ mỗi ngày chậm nộp tiền phạt thì cá nhân, tổ chức vi phạm phải nộp thêm 0,05% tính trên tổng số tiền phạt chưa nộp.
+
+2. Tại vùng sâu, vùng xa, biên giới, miền núi mà việc đi lại gặp khó khăn thì cá nhân, tổ chức bị xử phạt có thể nộp tiền phạt cho người có thẩm quyền xử phạt. Người có thẩm quyền xử phạt có trách nhiệm thu tiền phạt tại chỗ và nộp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước trong thời hạn không quá 07 ngày, kể từ ngày thu tiền phạt.
+
+Trường hợp xử phạt trên biển hoặc ngoài giờ hành chính, người có thẩm quyền xử phạt được thu tiền phạt trực tiếp và phải nộp tại Kho bạc Nhà nước hoặc nộp vào tài khoản của Kho bạc Nhà nước trong thời hạn 02 ngày làm việc, kể từ ngày vào đến bờ hoặc ngày thu tiền phạt.
+
+3. Cá nhân, tổ chức vi phạm hành chính bị phạt tiền phải nộp tiền phạt một lần, trừ trường hợp quy định tại Điều 79 của Luật này.
+
+Mọi trường hợp thu tiền phạt, người thu tiền phạt có trách nhiệm giao chứng từ thu tiền phạt cho cá nhân, tổ chức nộp tiền phạt.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 79. Nộp tiền phạt nhiều lần
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Việc nộp tiền phạt nhiều lần được áp dụng khi có đủ các điều kiện sau đây:
+
+a) Bị phạt tiền từ 15.000.000 đồng trở lên đối với cá nhân và từ 150.000.000 đồng trở lên đối với tổ chức;
+
+b) Đang gặp khó khăn đặc biệt về kinh tế và có đơn đề nghị nộp tiền phạt nhiều lần. Đơn đề nghị của cá nhân phải được Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc cơ quan, tổ chức nơi người đó học tập, làm việc xác nhận hoàn cảnh khó khăn đặc biệt về kinh tế. Đơn đề nghị của tổ chức phải được Ủy ban nhân dân cấp xã, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, cơ quan Thuế quản lý trực tiếp hoặc cơ quan cấp trên trực tiếp xác nhận hoàn cảnh khó khăn đặc biệt về kinh tế.
+
+2. Thời hạn nộp tiền phạt nhiều lần không quá 06 tháng, kể từ ngày quyết định xử phạt có hiệu lực; số lần nộp tiền phạt tối đa không quá 03 lần.
+
+Mức nộp phạt lần thứ nhất tối thiểu là 40% tổng số tiền phạt.
+
+3. Người đã ra quyết định phạt tiền có quyền quyết định việc nộp tiền phạt nhiều lần. Quyết định về việc nộp tiền phạt nhiều lần phải bằng văn bản.
+
+##### Điều 80. Thủ tục tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Trường hợp tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn được ghi trong quyết định xử phạt, người có thẩm quyền xử phạt thu giữ, bảo quản giấy phép, chứng chỉ hành nghề và thông báo ngay cho cơ quan đã cấp giấy phép, chứng chỉ hành nghề đó biết. Khi hết thời hạn tước quyền sử dụng giấy phép, chứng chỉ hành nghề ghi trong quyết định xử phạt, người có thẩm quyền xử phạt giao lại giấy phép, chứng chỉ hành nghề cho cá nhân, tổ chức đã bị tước giấy phép, chứng chỉ hành nghề đó.
+
+2. Trường hợp đình chỉ hoạt động có thời hạn, cá nhân, tổ chức vi phạm phải đình chỉ ngay một phần hoặc toàn bộ hoạt động sản xuất, kinh doanh, dịch vụ hoặc các hoạt động khác được ghi trong quyết định xử phạt.
+
+3. Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề hoặc đình chỉ hoạt động có thời hạn, cơ sở sản xuất, kinh doanh, dịch vụ không được tiến hành các hoạt động ghi trong quyết định xử phạt.
+
+4. Đối với các trường hợp quy định tại khoản 1 và khoản 2 Điều này, nếu cơ sở sản xuất, kinh doanh, dịch vụ có khả năng thực tế gây hậu quả tới tính mạng, sức khỏe con người, môi trường thì người có thẩm quyền phải thông báo bằng văn bản việc tước giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn cho các cơ quan có liên quan.
+
+5. Trường hợp phát hiện giấy phép, chứng chỉ hành nghề được cấp không đúng thẩm quyền hoặc có nội dung trái pháp luật thì người có thẩm quyền xử phạt phải tạm giữ và ra quyết định thu hồi ngay theo thẩm quyền; trường hợp không thuộc thẩm quyền thu hồi thì tạm giữ và trong thời hạn 02 ngày làm việc, kể từ ngày phát hiện, phải chuyển giấy phép, chứng chỉ hành nghề đó cho cơ quan, người có thẩm quyền đã cấp để xử lý theo quy định của pháp luật và thông báo cho cá nhân, tổ chức vi phạm biết.
+
+##### Điều 81. Thủ tục tịch thu tang vật, phương tiện vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Khi tịch thu tang vật, phương tiện vi phạm hành chính theo quy định tại Điều 26 của Luật này, người có thẩm quyền xử phạt phải lập biên bản. Trong biên bản phải ghi rõ tên, số lượng, chủng loại, số đăng ký (nếu có), tình trạng, chất lượng của vật, tiền, hàng hóa, phương tiện vi phạm hành chính bị tịch thu và phải có chữ ký của người tiến hành tịch thu, người bị xử phạt hoặc đại diện tổ chức bị xử phạt và người chứng kiến; trường hợp người bị xử phạt hoặc đại diện tổ chức bị xử phạt vắng mặt thì phải có hai người chứng kiến. Đối với tang vật, phương tiện vi phạm hành chính cần được niêm phong thì phải niêm phong ngay trước mặt người bị xử phạt, đại diện tổ chức bị xử phạt hoặc người chứng kiến. Việc niêm phong phải được ghi nhận vào biên bản.
+
+Đối với tang vật, phương tiện vi phạm hành chính đang bị tạm giữ, người có thẩm quyền xử phạt thấy tình trạng tang vật, phương tiện có thay đổi so với thời điểm ra quyết định tạm giữ thì phải lập biên bản về những thay đổi này; biên bản phải có chữ ký của người lập biên bản, người có trách nhiệm tạm giữ và người chứng kiến.
+
+2. Tang vật, phương tiện vi phạm hành chính bị tịch thu phải được quản lý và bảo quản theo quy định của Chính phủ.
+
+3. Tang vật, phương tiện vi phạm hành chính đã có quyết định tịch thu được xử lý theo quy định của pháp luật về quản lý, sử dụng tài sản công.
+
+##### Điều 82. (được bãi bỏ)
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+##### Điều 83. Quản lý tiền thu từ xử phạt vi phạm hành chính, chứng từ thu, nộp tiền phạt
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Tiền thu từ xử phạt vi phạm hành chính gồm tiền nộp phạt vi phạm hành chính; tiền nộp do chậm thi hành quyết định xử phạt tiền; tiền bán, thanh lý tang vật, phương tiện vi phạm hành chính bị tịch thu và các khoản tiền khác.
+
+2. Tiền thu từ xử phạt vi phạm hành chính phải nộp toàn bộ vào ngân sách nhà nước và được quản lý, sử dụng theo đúng quy định của pháp luật về ngân sách nhà nước.
+
+Chứng từ thu, nộp tiền phạt được quản lý theo quy định của Chính phủ.
+
+##### Điều 84. Thủ tục trục xuất
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Quyết định trục xuất phải được thông báo trước khi thi hành cho Bộ Ngoại giao, cơ quan đại diện ngoại giao, cơ quan lãnh sự của nước mà người bị trục xuất là công dân hoặc nước mà người đó cư trú trước khi đến Việt Nam.
+
+2. Cơ quan Công an có thẩm quyền có trách nhiệm tổ chức thi hành quyết định trục xuất, áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính quy định tại Chương I Phần thứ tư của Luật này.
+
+##### Điều 85. Thi hành biện pháp khắc phục hậu quả
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 2_
+
+1. Thời hạn thi hành biện pháp khắc phục hậu quả được thực hiện theo quyết định xử phạt vi phạm hành chính hoặc trong quyết định áp dụng biện pháp khắc phục hậu quả theo quy định tại điểm b khoản 2 Điều 28 của Luật này.
+
+2. Cá nhân, tổ chức vi phạm hành chính có trách nhiệm thực hiện biện pháp khắc phục hậu quả được ghi trong quyết định theo quy định của pháp luật và phải chịu mọi chi phí cho việc thực hiện biện pháp khắc phục hậu quả đó.
+
+3. Người có thẩm quyền ra quyết định có trách nhiệm theo dõi, đôn đốc và kiểm tra việc thi hành biện pháp khắc phục hậu quả do cá nhân, tổ chức thực hiện.
+
+4. Trường hợp không xác định được đối tượng vi phạm hành chính theo quy định tại khoản 2 Điều 65 của Luật này hoặc cá nhân chết, mất tích hoặc tổ chức bị giải thể, phá sản mà không có tổ chức nào tiếp nhận chuyển giao quyền và nghĩa vụ theo quy định tại Điều 75 của Luật này thì cơ quan nơi người có thẩm quyền xử phạt đang thụ lý hồ sơ vụ vi phạm hành chính phải tổ chức thực hiện các biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+Chi phí cho việc tổ chức thi hành biện pháp khắc phục hậu quả do cơ quan của người có thẩm quyền xử phạt ra quyết định thực hiện được lấy từ nguồn ngân sách dự phòng cấp cho cơ quan đó.
+
+5. Trong trường hợp khẩn cấp, cần khắc phục ngay hậu quả để kịp thời bảo vệ môi trường, bảo đảm giao thông thì cơ quan nơi người có thẩm quyền xử phạt đang thụ lý hồ sơ vụ vi phạm hành chính tổ chức thi hành biện pháp khắc phục hậu quả. Cá nhân, tổ chức vi phạm hành chính phải hoàn trả kinh phí cho cơ quan đã thực hiện biện pháp khắc phục hậu quả, nếu không hoàn trả thì bị cưỡng chế thực hiện.
+
+#### Mục 3. CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH
+
+XỬ PHẠT VI PHẠM HÀNH CHÍNH
+
+##### Điều 86. Cưỡng chế thi hành quyết định xử phạt vi phạm hành chính
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 3_
+
+1. Cưỡng chế thi hành quyết định xử phạt được áp dụng trong các trường hợp sau đây:
+
+a) Cá nhân, tổ chức bị xử phạt vi phạm hành chính không tự nguyện chấp hành quyết định xử phạt theo quy định tại Điều 73 của Luật này;
+
+b) Cá nhân, tổ chức vi phạm hành chính không tự nguyện hoàn trả kinh phí cho cơ quan đã thực hiện biện pháp khắc phục hậu quả theo quy định tại khoản 5 Điều 85 của Luật này.
+
+2. Các biện pháp cưỡng chế bao gồm:
+
+a) Khấu trừ một phần lương hoặc một phần thu nhập, khấu trừ tiền từ tài khoản của cá nhân, tổ chức vi phạm;
+
+b) Kê biên tài sản có giá trị tương ứng với số tiền phạt để bán đấu giá;
+
+c) Thu tiền, tài sản khác của đối tượng bị cưỡng chế thi hành quyết định xử phạt vi phạm hành chính do cá nhân, tổ chức khác đang giữ trong trường hợp cá nhân, tổ chức sau khi vi phạm cố tình tẩu tán tài sản.
+
+d) Buộc thực hiện biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật này.
+
+3. Chính phủ quy định cụ thể về cưỡng chế thi hành quyết định xử phạt vi phạm hành chính.
+
+##### Điều 87. Thẩm quyền quyết định cưỡng chế
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 3_
+
+1. Những người sau đây có thẩm quyền ra quyết định cưỡng chế:
+
+a) Chủ tịch Ủy ban nhân dân các cấp;
+
+b) Trưởng đồn Công an, Trưởng Công an cấp huyện, Giám đốc Công an cấp tỉnh, Cục trưởng Cục An ninh kinh tế, Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về trật tự xã hội, Cục trưởng Cục Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu, Cục trưởng Cục Cảnh sát điều tra tội phạm về ma túy, Cục trưởng Cục Cảnh sát giao thông, Cục trưởng Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Cục trưởng Cục Cảnh sát phòng, chống tội phạm về môi trường, Cục trưởng Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Cục trưởng Cục An ninh nội địa, Cục trưởng Cục Cảnh sát quản lý tạm giữ, tạm giam và thi hành án hình sự tại cộng đồng, Tư lệnh Cảnh sát cơ động;
+
+c) Đồn trưởng Đồn biên phòng, Chỉ huy trưởng Ban chỉ huy Biên phòng Cửa khẩu cảng, Chỉ huy trưởng Bộ đội biên phòng cấp tỉnh, Hải đoàn trưởng Hải đoàn biên phòng; Đoàn trưởng Đoàn đặc nhiệm phòng chống ma túy và tội phạm, Cục trưởng Cục Phòng chống ma túy và tội phạm; Tư lệnh Vùng Cảnh sát biển, Tư lệnh Cảnh sát biển Việt Nam;
+
+d) Chi cục trưởng Chi cục Hải quan; Chi cục trưởng Chi cục Kiểm tra sau thông quan, Đội trưởng Đội kiểm soát thuộc Cục Hải quan tỉnh, liên tỉnh, thành phố trực Thuộc trung ương; Đội trưởng Đội Điều tra hình sự, Đội trưởng Đội kiểm soát chống buôn lậu, Hải đội trưởng Hải đội kiểm soát trên biển và Đội trưởng Đội kiểm soát chống buôn lậu hàng giả và bảo vệ quyền sở hữu trí tuệ thuộc Cục Điều tra chống buôn lậu; Chi cục trưởng Chi cục Kiểm tra sau thông quan thuộc Cục Kiểm tra sau thông quan; Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc trung ương; Cục trưởng Cục Kiểm tra sau thông quan; Cục trưởng Cục Điều tra chống buôn lậu, Tổng cục trưởng Tổng cục Hải quan;
+
+đ) Hạt trưởng Hạt Kiểm lâm, Chi cục trưởng Chi cục Kiểm lâm, Chi cục trưởng Chi cục Kiểm lâm vùng, Cục trưởng Cục Kiểm lâm;
+
+e) Chi cục trưởng Chi cục Kiểm ngư vùng, Cục trưởng Cục Kiểm ngư;
+
+g) Chi cục trưởng Chi cục Thuế, Cục trưởng Cục Thuế, Tổng cục trưởng Tổng cục Thuế;
+
+h) Cục trưởng Cục Quản lý thị trường cấp tỉnh, Cục trưởng Cục Nghiệp vụ quản lý thị trường thuộc Tổng cục Quản lý thị trường, Tổng cục trưởng Tổng cục Quản lý thị trường;
+
+i) Chủ tịch Ủy ban Cạnh tranh quốc gia;
+
+k) Các chức danh quy định tại các khoản 2, 3 và 4 Điều 46 của Luật này;
+
+l) Giám đốc Cảng vụ hàng hải, Giám đốc Cảng vụ hàng không, Giám đốc Cảng vụ đường thủy nội địa;
+
+m) Chánh án Tòa án nhân dân cấp huyện, Chánh án Tòa án nhân dân cấp tỉnh, Chánh án Tòa án quân sự khu vực, Chánh án Tòa án quân sự quân khu và tương đương, Chánh tòa chuyên trách Tòa án nhân dân cấp cao; Chi cục trưởng Chi cục Thi hành án dân sự, Cục trưởng Cục Thi hành án dân sự, Trưởng phòng Phòng Thi hành án cấp quân khu, Tổng cục trưởng Tổng cục Thi hành án dân sự, Cục trưởng Cục Thi hành án Bộ Quốc phòng;
+
+n) Kiểm toán trưởng;
+
+o) Người đứng đầu cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của Việt Nam ở nước ngoài.
+
+2. Người có thẩm quyền cưỡng chế quy định tại khoản 1 Điều này có thể giao quyền cho cấp phó. Việc giao quyền được thể hiện bằng quyết định, trong đó xác định rõ phạm vi, nội dung, thời hạn giao quyền. Cấp phó được giao quyền phải chịu trách nhiệm trước cấp trưởng và trước pháp luật về việc thực hiện quyền được giao. Người được giao quyền không được giao quyền cho người khác.
+
+3. Người có thẩm quyền thuộc cơ quan tiếp nhận quyết định xử phạt để tổ chức thi hành quy định tại Điều 71 của Luật này ra quyết định cưỡng chế hoặc báo cáo cấp trên của mình ra quyết định cưỡng chế thi hành quyết định xử phạt vi phạm hành chính.
+
+##### Điều 88. Thi hành quyết định cưỡng chế
+
+_20/VBHN-VPQH · Phần thứ hai > Chương III > Mục 3_
+
+1. Trong thời hạn 02 ngày làm việc, kể từ ngày ra quyết định cưỡng chế thi hành quyết định xử phạt vi phạm hành chính, người ra quyết định phải gửi quyết định cho cá nhân, tổ chức bị cưỡng chế, cơ quan, tổ chức thực hiện việc cưỡng chế và cá nhân, tổ chức có liên quan.
+
+Người ra quyết định cưỡng chế tổ chức thực hiện việc cưỡng chế thi hành quyết định xử phạt của mình và của cấp dưới.
+
+Việc gửi quyết định cưỡng chế cho các cá nhân, tổ chức liên quan được thực hiện theo quy định tại Điều 70 của Luật này.
+
+Quyết định cưỡng chế phải được thi hành ngay khi cá nhân, tổ chức bị cưỡng chế nhận được quyết định cưỡng chế.
+
+2. Cá nhân, tổ chức nhận được quyết định cưỡng chế phải nghiêm chỉnh chấp hành quyết định cưỡng chế và phải chịu mọi chi phí về việc tổ chức thực hiện các biện pháp cưỡng chế.
+
+2a. Thời hiệu thi hành quyết định cưỡng chế được tính kể từ ngày ra quyết định cưỡng chế cho đến thời điểm chấm dứt hiệu lực thi hành của quyết định xử phạt vi phạm hành chính quy định tại khoản 1 Điều 74 của Luật này; quá thời hạn này thì không thi hành quyết định cưỡng chế đó, trừ trường hợp quyết định xử phạt có áp dụng hình thức xử phạt tịch thu tang vật, phương tiện vi phạm hành chính, áp dụng biện pháp khắc phục hậu quả thì vẫn phải cưỡng chế tịch thu tang vật, phương tiện, áp dụng biện pháp khắc phục hậu quả đó.
+
+3. Trách nhiệm của cơ quan, tổ chức trong việc phối hợp thi hành quyết định cưỡng chế:
+
+a) Cá nhân, tổ chức liên quan có nghĩa vụ phối hợp với người có thẩm quyền ra quyết định cưỡng chế triển khai các biện pháp nhằm thực hiện các quyết định cưỡng chế;
+
+b) Lực lượng Cảnh sát nhân dân có trách nhiệm bảo đảm trật tự, an toàn trong quá trình thi hành quyết định cưỡng chế của Chủ tịch Ủy ban nhân dân cùng cấp hoặc quyết định cưỡng chế của các cơ quan nhà nước khác khi được yêu cầu;
+
+c) Tổ chức tín dụng, Kho bạc Nhà nước, chi nhánh ngân hàng nước ngoài nơi cá nhân, tổ chức bị cưỡng chế thi hành mở tài khoản có trách nhiệm cung cấp thông tin về điều kiện thi hành quyết định xử phạt vi phạm hành chính của cá nhân, tổ chức bị cưỡng chế trong thời hạn 02 ngày làm việc, kể từ khi nhận được yêu cầu bằng văn bản của người có thẩm quyền cưỡng chế; tiến hành phong tỏa số tiền trong tài khoản tương đương với số tiền mà cá nhân, tổ chức bị cưỡng chế phải nộp hoặc phong tỏa toàn bộ số tiền trong tài khoản trong trường hợp số dư trong tài khoản tiền gửi ít hơn số tiền mà cá nhân, tổ chức bị cưỡng chế phải nộp; thực hiện việc trích chuyển số tiền phải nộp theo yêu cầu của người có thẩm quyền ra quyết định cưỡng chế. Trong thời hạn 05 ngày làm việc trước khi trích chuyển, tổ chức tín dụng, Kho bạc Nhà nước, chi nhánh ngân hàng nước ngoài có trách nhiệm thông báo cho cá nhân, tổ chức bị cưỡng chế biết việc trích chuyển; việc trích chuyển không cần sự đồng ý của cá nhân, tổ chức bị cưỡng chế.
+
+Chính phủ quy định chi tiết điểm này.
+
+(Xem tiếp Công báo số 487 + 488)
+
+(Xem tiếp Công báo số 487 + 488)

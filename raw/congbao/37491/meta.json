@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37491",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-04-2022-qh15-37491.htm",
+  "fetched_at": "2026-12-13T05:30:57.375389013Z",
+  "page_sha256": "afca430020d662db7cd5b76ed110fcc2d7ac543e4f00f372a0af0029ada950ee",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "14/06/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "04/2022/QH15",
+    "Trích yếu": "luật Cảnh sát cơ động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-37489.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2022-07-14",
+  "files": [
+    {
+      "name": "2022_569 + 570_04-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaAwuFmZQ8baJOlp0xYt2g0YMPWtsEaqyLWL6G7dclcZCRdAOvd9VEImk3r332W90b5KVM8AGPmcFU2QzVEF8ZA~~&file_name=2022_569+%2b+570_04-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_569 + 570_04-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaAwuFmZQ8baJOlp0xYt2gw2kdSea-aP5wEk9k3CtuxxzKZHAk-dPXi1lsYuVuYYeavjWsvsdQmkEdrsfYFJsTQ~~&file_name=2022_569+%2b+570_04-2022-QH15.doc",
+      "path": "raw/congbao/37491/2022_569---570_04-2022-QH15.doc",
+      "sha256": "6bca49978ef1b09c0963996c6ba6521ad1b24fa6e033035110a0ff95a1e584cb",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44490",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-36-vbhn-vpqh-44490.htm",
+  "fetched_at": "2026-12-13T05:48:32.315317947Z",
+  "page_sha256": "9814e563489ccfababb85a91efc3d8b4d3f986484d8984feffeea12d9b048d2b",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "36/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-44487.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_555 + 556_36-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROsm7GUEF1RZP7lg6PVEhNR80sgNNd43O5uz13bNvYB2TWCPnugQsSEcOdhHmCRzZvHTdFZOS7lJkKwLiPMb5-A~~&file_name=2025_555+%2b+556_36-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_555 + 556_36-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROsm7GUEF1RZP7lg6PVEhNRY4aNFl2pEWby1sanA-aG7OfHkqCWCweoCWNX7tWwQ6-6l_7wNsOv5PPkmxXuuBsg~~&file_name=2025_555+%2b+556_36-VBHN-VPQH.doc",
+      "path": "raw/congbao/44490/2025_555---556_36-VBHN-VPQH.doc",
+      "sha256": "c02e3c0a5fe8d94e905e6f5c03a53be9d9a008041c8b3bc25e97208b4a5d5013",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

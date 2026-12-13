@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3699",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-43-2013-qh13-3699.htm",
+  "fetched_at": "2026-12-13T05:33:58.746232556Z",
+  "page_sha256": "0c4eab326cb9d8969383c905ae05e0e31b90a7bbf8d4e43ddced7874d1a95425",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "26/11/2013",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "43/2013/QH13",
+    "Trích yếu": "Luật đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-11005.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1007 + 1008-43_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqltilFX15t8MjobLetl_yOKz3o3Q2yEBLRU1HJ0rTF4oIxBdkEyxResjtROMIbH9&file_name=2013_1007+%2b+1008-43_2013_QH13.pdf",
+      "path": "raw/congbao/3699/2013_1007---1008-43_2013_QH13.pdf",
+      "sha256": "3044911b3fcc231b38e9853677d632347b0028e0fe524f362415401064500d90",
+      "bytes": 711223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

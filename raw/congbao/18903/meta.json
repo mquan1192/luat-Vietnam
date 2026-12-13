@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18903",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-18903.htm",
+  "fetched_at": "2026-12-13T06:05:09.493541567Z",
+  "page_sha256": "a09826129e84b9ddfc4f50bd33bc71851b5c2ba440d7e1f60c072a4b1635cd29",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-18902.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2016-02-03",
+  "files": [
+    {
+      "name": "11_VBHN-VPQH(13497).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4ganakeZMkdibGjxnuPrf9zgeqQoh4JGhXeyPU7VaIk9JSfoS4pAE58oscZ9UNNF&file_name=11_VBHN-VPQH(13497).pdf",
+      "path": "raw/congbao/18903/11_VBHN-VPQH-13497-.pdf",
+      "sha256": "6ec9f3a113e4ed25d69aac15a21baadb4a8fe42c2bb0adb188b810c8ca031748",
+      "bytes": 879772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

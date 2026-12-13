@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46048",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-117-vbhn-vpqh-46048.htm",
+  "fetched_at": "2026-12-13T05:45:10.759971902Z",
+  "page_sha256": "93c74ad38313b692cf3e3e537f96ffba962b52dea9777d469c6ec2351bae960d",
+  "attrs": {
+    "Công báo": "1291 + 1292",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "117/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống ma túy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1291-1292-46046.htm",
+  "cong_bao_title": "Công báo số 1291 + 1292 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1291 + 1292_117-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV69z2fVk0hY5tYz5CN7quDEa_LFo2fCVspxWd3gtd-4e_IwGFMb6YvSF9zjz00X4-kkZImxN8Bg2hLuXFl7OKQ~~&file_name=2025_1291+%2b+1292_117-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1291 + 1292_117-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV69z2fVk0hY5tYz5CN7quDNBXjxjmNKzBHzDyYp0Z_oSYpncj3eq-j94Nwk9lq_dqzAHmGYlHv9KgXVLpEW9mQ~~&file_name=2025_1291+%2b+1292_117-VBHN-VPQH.doc",
+      "path": "raw/congbao/46048/2025_1291---1292_117-VBHN-VPQH.doc",
+      "sha256": "be158becb638c66dd646536b55ca2c0de2a8702b4b4d5049e6c6758ecd1c844b",
+      "bytes": 720384,
+      "content_type": "application/msword"
+    }
+  ]
+}

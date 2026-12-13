@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44621",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-47-vbhn-vpqh-44621.htm",
+  "fetched_at": "2026-12-13T05:47:56.697333168Z",
+  "page_sha256": "8361f675111aa795e98a8cd96eb5cf7888d7d6a681b10c0a08fd3bfc7629a6ef",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/03/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "47/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-44616.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2025-04-01",
+  "files": [
+    {
+      "name": "2025_611 + 612_47-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxzEzojoBlZnpS9Akt11xnDKE4Rc06_0WABT6mh66m33NL7p2Ug85y0eXCFyWIGtkJg0dk26ZPfol5S2Z_V4QA~~&file_name=2025_611+%2b+612_47-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_611 + 612_47-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxzEzojoBlZnpS9Akt11xsug5bO4dao8kIpkf-TS0NDNRwdTOPCd6K7EaEWFvUY-D1LuVXCx5yVwMQDk3vppRQ~~&file_name=2025_611+%2b+612_47-VBHN-VPQH.doc",
+      "path": "raw/congbao/44621/2025_611---612_47-VBHN-VPQH.doc",
+      "sha256": "5fdcec9f6455491d4c058b8875255590503c88ea2fe025a48a8c9d5daba4ccb4",
+      "bytes": 245760,
+      "content_type": "application/msword"
+    }
+  ]
+}

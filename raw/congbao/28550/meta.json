@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28550",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-28550.htm",
+  "fetched_at": "2026-12-13T06:02:07.310966279Z",
+  "page_sha256": "03d21374a4d566854847369d7815526cc1216c206b5925e35b3ba4441e59ce13",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "19/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-28548.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2019-03-08",
+  "files": [
+    {
+      "name": "2019_275 + 276_19-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxQemcZoJgvxPdEj4BKU6WZLlrJgMwC1wTCRJA6iFlhNb0vb8C5t0Bp0jvrOsthCCpbA3d2SBw3gPaNigJBUYww~~&file_name=2019_275+%2b+276_19-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_275 + 276_19-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxQemcZoJgvxPdEj4BKU6WdaGx7fTC6QhV4-g5Nr0yMAm4PvBibKzVRZElS_fI7qtFNCmTGQegakcfNK5z336dA~~&file_name=2019_275+%2b+276_19-VBHN-VPQH.doc",
+      "path": "raw/congbao/28550/2019_275---276_19-VBHN-VPQH.doc",
+      "sha256": "b5a8b9e8b2893ec1a1aa7199f05e9a47a47b7d8c6967044de18d90466aea6f40",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

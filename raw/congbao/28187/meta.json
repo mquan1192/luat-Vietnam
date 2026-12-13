@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28187",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-28187.htm",
+  "fetched_at": "2026-12-13T06:02:39.754615492Z",
+  "page_sha256": "4c3117e2e37191d7c74ab3903103824cd5951909e7e25204ff8641a737a37952",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "33/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tài nguyên, môi trường biển và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-28182.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_103 + 104_33-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd-xpHi4wvniwC9VliZn6Mtj7H_FO8wWRUEz8Fy8-OP18jc067w7_zGE7QgCqqU2VrKBhWTE1A-M78vE3Ck0s5A~~&file_name=2019_103+%2b+104_33-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_103 + 104_33-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd-xpHi4wvniwC9VliZn6MnQA2lsSjGATgdUQJvBWE8VSNxDHCk-pqO3-_xfnYXhKaHWEYxAft6JuvTQ2GLL2Yg~~&file_name=2019_103+%2b+104_33-VBHN-VPQH.doc",
+      "path": "raw/congbao/28187/2019_103---104_33-VBHN-VPQH.doc",
+      "sha256": "f847b7ec842d6bd4d4dfaeab5d8978bfb48023b5d4aa49b883a563cb0183ec7c",
+      "bytes": 10895360,
+      "content_type": "application/msword"
+    }
+  ]
+}

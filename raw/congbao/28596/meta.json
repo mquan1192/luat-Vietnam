@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28596",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-51-vbhn-vpqh-28596.htm",
+  "fetched_at": "2026-12-13T06:01:32.233790186Z",
+  "page_sha256": "64b7a088c9e3f24dc6127fa4f797ec6dccca4d28ba3a19692af2c222a2cb4fca",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "51/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-28594.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2019-03-12",
+  "files": [
+    {
+      "name": "2019_299 + 300_51-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsrTfDC59DqH4bRyWpNVm-4Udhjs223u9sh_gG0tU6VuZBuJjr75S2aPeQ68ZWp3Rpd4b5PxgiS3yVNHbD0bOA~~&file_name=2019_299+%2b+300_51-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_299 + 300_51-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsrTfDC59DqH4bRyWpNVm1c5-OQSVGxcZBOXsM_Xw-1TxHxD2NKqb3lO5AROr-aTKwwZBTLSvHSmJ9WatBxOeg~~&file_name=2019_299+%2b+300_51-VBHN-VPQH.doc",
+      "path": "raw/congbao/28596/2019_299---300_51-VBHN-VPQH.doc",
+      "sha256": "716f09c2a00a018fa22d9f6c6b59998d11668c068ae3fe27408c7f88796b5d2d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

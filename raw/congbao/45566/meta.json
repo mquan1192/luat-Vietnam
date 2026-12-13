@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45566",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-75-2025-qh15-45566.htm",
+  "fetched_at": "2026-12-13T05:27:32.710857156Z",
+  "page_sha256": "341ac05f0a3fb51c4726c655c610c74ba10d5324631eeb6e1aa225c63b13ed94",
+  "attrs": {
+    "Công báo": "967 + 968",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "75/2025/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/967-968-45558.htm",
+  "cong_bao_title": "Công báo số 967 + 968 ngày 2025-07-24",
+  "files": [
+    {
+      "name": "2025_967 + 968_75-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4X-U1VJn28UV6wPkr8Ab4jvNiPRdu-IRIMxOkOF3xxZNkhactRqq24IMGXb6QzhpiGqkB-0TmCFzMVhrzAW4bg~~&file_name=2025_967+%2b+968_75-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_967 + 968_75-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4X-U1VJn28UV6wPkr8Ab4hHn04FYoGBuG8iqlmqxnfVJ-pyCcGvAdlGQhA1L18uY43MOwc8V5oLAij00b0QfOw~~&file_name=2025_967+%2b+968_75-2025-QH15.doc",
+      "path": "raw/congbao/45566/2025_967---968_75-2025-QH15.doc",
+      "sha256": "375d6e197e00f7149a860116443546880a6d3e6b65d67e95705e92f703632838",
+      "bytes": 544256,
+      "content_type": "application/msword"
+    }
+  ]
+}

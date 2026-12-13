@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38349",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-38349.htm",
+  "fetched_at": "2026-12-13T05:56:24.124655647Z",
+  "page_sha256": "f3daa226a95fd27f654b64230910ac8286cf381f5c2ab2ffa96f574aae362e1b",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "06/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-38346.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2022-12-23",
+  "files": [
+    {
+      "name": "2022_943 + 944_06-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBouJ_gDb_2DsqQc-BzuhllptYrBWF8YwUcY-TjYrmg48L5fyYc00q99-ZFpHUujkPHRkaeQieDw2q80xdYdNnw~~&file_name=2022_943+%2b+944_06-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2022_943 + 944_06-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBouJ_gDb_2DsqQc-Bzuhlj5uTw0ueiqdCMirg8E0zgBKV-ZIhvcDmd4WyRzXPT1mKKLSLGTjrShw9q-KypJ0lA~~&file_name=2022_943+%2b+944_06-VBHN-VPQH.doc",
+      "path": "raw/congbao/38349/2022_943---944_06-VBHN-VPQH.doc",
+      "sha256": "a189fd909d8bb03fac0c62f6617ac145af53a4436d5e8bd3a5a2332cc4b20cab",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

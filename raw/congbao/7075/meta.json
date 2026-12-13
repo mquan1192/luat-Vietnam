@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7075",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-7075.htm",
+  "fetched_at": "2026-12-13T06:06:55.410795254Z",
+  "page_sha256": "b4ea73d14bf69835b66c19a30f2abf6dafc54c734dbaf78aa17099bc686e8f5a",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "11/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "07/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2013-08-06",
+  "files": [
+    {
+      "name": "2013_457 + 458-07_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa78Rn8-KSCT1-joCgT0LUIFcyJ8aA9fFvS-ag8GCzxMuLZWdEx16UPkoa3H7FmFq&file_name=2013_457+%2b+458-07_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7075/2013_457---458-07_VBHN-VPQH.pdf",
+      "sha256": "a44319273fe9ce9abbe23815711e1c08cabe245bfdc8714fc7a08152364fdeb5",
+      "bytes": 481768,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

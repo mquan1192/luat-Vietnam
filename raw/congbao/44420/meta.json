@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44420",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-44420.htm",
+  "fetched_at": "2026-12-13T05:49:30.887832218Z",
+  "page_sha256": "7c487475f5738e6e1104089c1124faac327e95ed15d8e78a67e30b7159e99b0b",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "17/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Kiểm toán độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-44419.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_505 + 506_17-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3X4329x8-QPS9SM-L382ivAxTZYHANgRlB8hHcq5LF-D6NZP5xkK6St001xhg-wttdyYxHbiR_e0pNoNrN7b8w~~&file_name=2025_505+%2b+506_17-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_505 + 506_17-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3X4329x8-QPS9SM-L382irto6p8T4jXqPx0m9WFkybmYZXXQr-vBkl5t6MddmBYDo68ux6ujQCERSBWNMucIKA~~&file_name=2025_505+%2b+506_17-VBHN-VPQH.doc",
+      "path": "raw/congbao/44420/2025_505---506_17-VBHN-VPQH.doc",
+      "sha256": "24b5534a828d1be3a189f548d793d7537c5b73d9f341d3e81aaa7fadcb1256cc",
+      "bytes": 631296,
+      "content_type": "application/msword"
+    }
+  ]
+}

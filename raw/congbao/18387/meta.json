@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18387",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-87-2015-qh13-18387.htm",
+  "fetched_at": "2026-12-13T05:34:52.505570550Z",
+  "page_sha256": "3609e9d244ccd71c06f44520689adc082c7c08713d1434e7a3d1ad0d1cbdc2fd",
+  "attrs": {
+    "Công báo": "1239+1240",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "87/2015/QH13",
+    "Trích yếu": "Luật hoạt động giám sát của Quốc hội và Hội đồng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12391240-18383.htm",
+  "cong_bao_title": "Công báo số 1239+1240 ngày 2015-12-28",
+  "files": [
+    {
+      "name": "87_2015_QH13(13000).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPWI13VBRwvXaVMGgZJDjFkawGAy6_54dxHOW2cKyh3siMZ3WHP1nXrlqkGn6LmUD&file_name=87_2015_QH13(13000).pdf",
+      "path": "raw/congbao/18387/87_2015_QH13-13000-.pdf",
+      "sha256": "d3b32f0eb10f80ee647c949980eab7c987a75a3a71ce107b533cfa847938243d",
+      "bytes": 1094158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28157",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-28157.htm",
+  "fetched_at": "2026-12-13T06:02:47.391716731Z",
+  "page_sha256": "cf8f9b429d3c6327d2a2e012a33587a52afdb8404e9c2b33c63453cb89737375",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "26/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-28153.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_99 + 100_26-VBHN-VPQH..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7I0pMrY0vVlwrusLnpcnXK8-ll_Ofj-ijHcnNuMPF_qkw7nuRtSoUC0q17zt4eBY&file_name=2019_99+%2b+100_26-VBHN-VPQH..pdf"
+    },
+    {
+      "name": "2019_99 + 100_26-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7I0pMrY0vVlwrusLnpcnXPVJ0mueMprYKz4tAI3MJIClegUb_bn1yMBIzvSUEX8sRYaPqBRN9rDonCItjEpPLw~~&file_name=2019_99+%2b+100_26-VBHN-VPQH.doc",
+      "path": "raw/congbao/28157/2019_99---100_26-VBHN-VPQH.doc",
+      "sha256": "baafc0040292e2b6dc471e23a1731c819a693278e485436402f1390e4ed5ffa8",
+      "bytes": 4702208,
+      "content_type": "application/msword"
+    }
+  ]
+}

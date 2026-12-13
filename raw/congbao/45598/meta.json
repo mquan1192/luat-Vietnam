@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45598",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-94-2025-qh15-45598.htm",
+  "fetched_at": "2026-12-13T05:26:35.558230355Z",
+  "page_sha256": "4eaeaaae9b50cdaa3e87df1b66d823c14c2333451688066107f391c0ff287ca0",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "94/2025/QH15",
+    "Trích yếu": "luật Năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-45594.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2025-07-25",
+  "files": [
+    {
+      "name": "2025_975 + 976_94-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd8nht64n1m8qav3dr_3nMqiunrzsBrU2QR_PUFzGXhnB6sDFGXnku8-FTFg0JC51MWOu0nhGUe2QUVItezIOhQ~~&file_name=2025_975+%2b+976_94-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_975 + 976_94-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd8nht64n1m8qav3dr_3nMjhlaSuUukozEkXs8wwvlvR-5Rc22G1C6qrSZ7GVi6w8qPMI0GnjzVCerggfFFkcGA~~&file_name=2025_975+%2b+976_94-2025-QH15.doc",
+      "path": "raw/congbao/45598/2025_975---976_94-2025-QH15.doc",
+      "sha256": "9f85b01bcbda301bc71810790de9184cea365fef03b7c27e60b643028e0efb87",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

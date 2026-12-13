@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15270",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-76-2015-qh13-15270.htm",
+  "fetched_at": "2026-12-13T05:35:12.613648489Z",
+  "page_sha256": "15e90980942220e77ca53024f5ce025edff2eec6b7b3a94cad4089f2a48098f9",
+  "attrs": {
+    "Công báo": "865 + 866",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "76/2015/QH13",
+    "Trích yếu": "Luật tổ chức Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-15268.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2015-07-27",
+  "files": [
+    {
+      "name": "2015_865 + 866-76_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd3hGPAy0rzRDRc7NbpVGje6z8TsGNX_4vph8iERpAPAhskTddY3lRBcyURzcM7IW&file_name=2015_865+%2b+866-76_2015_QH13.pdf",
+      "path": "raw/congbao/15270/2015_865---866-76_2015_QH13.pdf",
+      "sha256": "7fe08f08062a695546832e6a4977ac62a61169b0fd1e84ac3db75c9a30c64d73",
+      "bytes": 434695,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

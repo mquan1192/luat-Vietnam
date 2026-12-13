@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469123",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-38-vbhn-vpqh-469123.htm",
+  "fetched_at": "2026-12-13T05:41:19.215179098Z",
+  "page_sha256": "1e7952c1f191a3206a5779d931a8d35d08ee2944a6d0d84e3d4ce49ab0026d04",
+  "attrs": {
+    "Công báo": "171",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "13/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "38/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Sử dụng năng lượng tiết kiệm và hiệu quả"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-47086.htm",
+  "cong_bao_title": "Công báo số 171 ngày 2026-03-31",
+  "files": [
+    {
+      "name": "2026_171_38/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JoUZTKpiLU0DtC3SGh-viyGj2xq5ejsYykWbjTd_-Qx6P_Zbiluo9JTqiCDEfHzOUA~~&file_name=2026_171_38%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469123/2026_171_38-VBHN-VPQH.docx",
+      "sha256": "122add51cdbd7a4fdf7bddd7eb9efad58bfc75622a2a6a685d5a5382ea11c671",
+      "bytes": 85306,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_171_38/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4NS4_tKlFGsnMkqwVK6JvuRDNp0CrZ4pi6htK_GbWcS7WobBJSY4dl_sV5R0_k5CmryEFWxyUDZKjrPqtPsUQ~~&file_name=2026_171_38%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15529",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-15529.htm",
+  "fetched_at": "2026-12-13T06:05:24.512761220Z",
+  "page_sha256": "e2907ea1cf26ef56c43273e4a725b061135f3a02b32498261031914ca85c52ec",
+  "attrs": {
+    "Công báo": "887 + 888",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/07/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "01/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/887-888-15526.htm",
+  "cong_bao_title": "Công báo số 887 + 888 ngày 2015-08-04",
+  "files": [
+    {
+      "name": "2015_887 + 888-01_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZaQj2t0twvILdBvw6x2ABkdsk4v97kPUFIZJUPG62udYHLhXqlVlfgKfQ5a4JPi2&file_name=2015_887+%2b+888-01_VBHN-VPQH.pdf",
+      "path": "raw/congbao/15529/2015_887---888-01_VBHN-VPQH.pdf",
+      "sha256": "003c5bb511381ff00e98f378af70b203af51e5fbdd3f05c7c1c986c3b0dae1e5",
+      "bytes": 902016,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

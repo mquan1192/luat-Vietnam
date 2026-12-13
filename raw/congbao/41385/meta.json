@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41385",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-vpqh-41385.htm",
+  "fetched_at": "2026-12-13T05:53:01.015768531Z",
+  "page_sha256": "95a6c07d1c15d3aa8d4d82d76920934d2ac7155763e6a416eefa10200cf4308f",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "39/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-41383.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2024-03-09",
+  "files": [
+    {
+      "name": "2024_389 + 390_39-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRscJlxEEZDL2pakSj2PRa14JLeegQ6ya5RNgm1a5LE5StVkd5mLWsC33L4IdFUnGJL7Yc4npeUeEcCY1Bzv8KfA~~&file_name=2024_389+%2b+390_39-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2024_389 + 390_39-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRscJlxEEZDL2pakSj2PRa1-ceGgx9q4gDiTh8TM5zejTuLK7AhwqrDBmi3oJ2IsPPmfarroQyC7GaGaj4lCyexg~~&file_name=2024_389+%2b+390_39-VBHN-VPQH.doc",
+      "path": "raw/congbao/41385/2024_389---390_39-VBHN-VPQH.doc",
+      "sha256": "628e6a4fc76fb25c95341d691f8dc805058808d57301bd50de5c3608d978ea27",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

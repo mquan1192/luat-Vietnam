@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44416",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-44416.htm",
+  "fetched_at": "2026-12-13T05:49:33.023445924Z",
+  "page_sha256": "3612254218edcf5488dca222f7158173218a74ac4aa319a05c362006fff32770",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "30/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-44415.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_501 + 502_30-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxmpkU8sm1-Eurw31p-wWhFBQR2-sZ432UrMoTFDQQkHy29rYIn-tkkrOCp_6cJ8iMPUms9wedVkFi2U3MIXlxg~~&file_name=2025_501+%2b+502_30-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_501 + 502_30-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxmpkU8sm1-Eurw31p-wWhETVKkCHnT1i0Tmp0n7B6K44R-50-pqqW9WWju3kheIaQeapZWk0XuTKiozbTbhpVw~~&file_name=2025_501+%2b+502_30-VBHN-VPQH.doc",
+      "path": "raw/congbao/44416/2025_501---502_30-VBHN-VPQH.doc",
+      "sha256": "ba2f1498dc8b2c5ad8df9778322ce9442dbfd54e32644c20ede40581a8b63a0a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

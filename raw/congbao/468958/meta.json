@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468958",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-468958.htm",
+  "fetched_at": "2026-12-13T05:42:11.224025391Z",
+  "page_sha256": "ec559eefa6b85ead189fb510a7cf16fdb04dba7e859148652c38ae921c35bfac",
+  "attrs": {
+    "Công báo": "127",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "06/02/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "14/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tổ chức Viện kiểm sát nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-47026.htm",
+  "cong_bao_title": "Công báo số 127 ngày 2026-02-27",
+  "files": [
+    {
+      "name": "2026_127_14/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw6yYm7y1jg-brVNYhvpbQckic09ptlZn9NiVqRViO7pDpFoKL-_ULJc89z3jYoW8Z&file_name=2026_127_14%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/468958/2026_127_14-VBHN-VPQH.docx",
+      "sha256": "d0c2409712307e6c54d079dd4409223797212b3b7db14dde3568c6088e7de8f5",
+      "bytes": 90672,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_127_14/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwb79gxyRszebP5yjKXaTE7z-_6k6m-Tv7hpy_xuqKXMjaeeYsAa0A7jCXjABx83mG&file_name=2026_127_14%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

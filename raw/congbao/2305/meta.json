@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2305",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-13-2012-qh13-2305.htm",
+  "fetched_at": "2026-12-13T05:37:09.786579996Z",
+  "page_sha256": "05aeaa2f88516cfb397ada1e74cfcd68db5711ebea638ae10fa6146568d965e4",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "13/2012/QH13",
+    "Trích yếu": "Giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-16448.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_477 + 478-13_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsjdtHN5PXpuR--hBxWVLxw-3coDqroHxyYrBlnDEt89YHHQ4TB0bFbSoPhy4qC0m&file_name=2012_477+%2b+478-13_2012_QH13.pdf",
+      "path": "raw/congbao/2305/2012_477---478-13_2012_QH13.pdf",
+      "sha256": "0af249e777cf30bfdce3d2a567d1d13b9c2aba4fefd762466f511fdbcfb03083",
+      "bytes": 354886,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

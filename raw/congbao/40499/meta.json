@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40499",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-vpqh-40499.htm",
+  "fetched_at": "2026-12-13T05:53:24.468257168Z",
+  "page_sha256": "a076ef75a0a866a8ab5468d89c83780c39cbb0ba64235f176c07de463db7c1a5",
+  "attrs": {
+    "Công báo": "1245 + 1246",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "29/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Xuất cảnh, nhập cảnh của công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1245-1246-40498.htm",
+  "cong_bao_title": "Công báo số 1245 + 1246 ngày 2023-11-29",
+  "files": [
+    {
+      "name": "2023_1245 + 1246_29-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtx8EVgFF0S1Uw0vQG2a2UrLlKxTkUu2H4yDvlKVL7_jjy6S1BsxwqtPE-dhEBh0rLMJsrLFzXHWgEY9_tVCQcQ~~&file_name=2023_1245+%2b+1246_29-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1245 + 1246_29-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtx8EVgFF0S1Uw0vQG2a2UgoH9tihjn_06ZI0mKU76SCZA_ImDfoEaAAfCiyHegqpWKN--sHPi-wgtMmN03nZ4w~~&file_name=2023_1245+%2b+1246_29-VBHN-VPQH.doc",
+      "path": "raw/congbao/40499/2023_1245---1246_29-VBHN-VPQH.doc",
+      "sha256": "9b815fe016ec9b36ad9d343717d22d60465a722bd686100722ea9efb355b22dd",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

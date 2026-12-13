@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46006",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-97-vbhn-vpqh-46006.htm",
+  "fetched_at": "2026-12-13T05:45:57.118923801Z",
+  "page_sha256": "35b94273498065a3f63193b8f173d12d88df395470a6938fa8acef31eb644028",
+  "attrs": {
+    "Công báo": "1257 + 1258",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "22/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "97/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quản lý, sử dụng tài sản công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1257-1258-46003.htm",
+  "cong_bao_title": "Công báo số 1257 + 1258 ngày 2025-09-09",
+  "files": [
+    {
+      "name": "2025_1257 + 1258_97-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDebYmFE7BdG4IjVxjhxPmZvGtz5XLdVUGb5YXy8-GOGITR9ZQd2jKIccPoguGB397lDUvxyrlCbcPZbxnyrHwA~~&file_name=2025_1257+%2b+1258_97-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1257 + 1258_97-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDebYmFE7BdG4IjVxjhxPmWV0WGJi3n7eq9kU9DwgsKSC1sXKluOreVORayxtcKeUs_IQUdrgeV9Yy6eaEUNEoQ~~&file_name=2025_1257+%2b+1258_97-VBHN-VPQH.doc",
+      "path": "raw/congbao/46006/2025_1257---1258_97-VBHN-VPQH.doc",
+      "sha256": "40cf1f788146546612538364423d42b896ea4ae6dde32f880a3ada7418c14ffc",
+      "bytes": 599040,
+      "content_type": "application/msword"
+    }
+  ]
+}

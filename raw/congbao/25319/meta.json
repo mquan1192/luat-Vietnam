@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25319",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-18-2017-qh14-25319.htm",
+  "fetched_at": "2026-12-13T05:32:45.867949356Z",
+  "page_sha256": "1ac4c46334f098fa87bf9f9707a8e4cc0594d1c939b0bb426df346e891cc8457",
+  "attrs": {
+    "Công báo": "1059 + 1060",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/11/2017",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "18/2017/QH14",
+    "Trích yếu": "Thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1059-1060-25315.htm",
+  "cong_bao_title": "Công báo số 1059 + 1060 ngày 2017-12-28",
+  "files": [
+    {
+      "name": "2017_1059 + 1060_18-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1B71pHufXGR0_uPK97M5puT85QTqcWpsSBHq3Wd2BUvwGcbNWXNFID8U4OQjdOOw7-aIFz_ddisp9mk2aImoWg~~&file_name=2017_1059+%2b+1060_18-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_1059 + 1060_18-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1B71pHufXGR0_uPK97M5prWFbCwOGn26jJyv7y0ThQFiJSRtUvsTWX6Qb2eshfSb_iEvvplpNS1ze7Pqvh7qbA~~&file_name=2017_1059+%2b+1060_18-2017-QH14.doc",
+      "path": "raw/congbao/25319/2017_1059---1060_18-2017-QH14.doc",
+      "sha256": "f72e64dcfc398a10b6479938e99243003fbcefddae252423802d4411b47f27bd",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

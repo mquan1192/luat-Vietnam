@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21973",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-302-2016-tt-btc-21973.htm",
+  "fetched_at": "2026-12-13T05:34:07.745440564Z",
+  "page_sha256": "a45cfec9f659a292d32d5347a8d2a682c06ceaf231cf5e75e834fe1ce0db1e94",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "302/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về lệ phí môn bài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-21964.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2017-01-20",
+  "files": [
+    {
+      "name": "302_2016_TT-BTC(16502).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDAh3S5NBnK-rTIBldHTnjVbAuMH6YmisJFScO6_fa7KuWaUttq__B7UAxV1qRFKd&file_name=302_2016_TT-BTC(16502).pdf",
+      "path": "raw/congbao/21973/302_2016_TT-BTC-16502-.pdf",
+      "sha256": "e81bc2fe224a005afcdae602a0f0c2711fca9271c55f481fbf0e70d22f608e85",
+      "bytes": 322719,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

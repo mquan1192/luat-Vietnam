@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "638",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-27-2012-qh13-638.htm",
+  "fetched_at": "2026-12-13T05:36:45.741069064Z",
+  "page_sha256": "fe82578b299e7f36a952d317f59607be4548a6a6163a5db7e0ae75f6ceeabbad",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "23/11/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "27/2012/QH13",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của luật phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-17491.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2012-12-25",
+  "files": [
+    {
+      "name": "2012_767 + 768-27_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp55sGhbpRvFnHW17MA32XL7EXL3ZLUM8kdPIknf9oSb7klF0Ov6PMd9gkgZThAfk&file_name=2012_767+%2b+768-27_2012_QH13.pdf",
+      "path": "raw/congbao/638/2012_767---768-27_2012_QH13.pdf",
+      "sha256": "c290ac0071b678d4e0840cd93bdf1900a3100740de00825b2a38b47bf840c27f",
+      "bytes": 269415,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

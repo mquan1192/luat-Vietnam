@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44468",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-44468.htm",
+  "fetched_at": "2026-12-13T05:48:49.707278454Z",
+  "page_sha256": "6dbe58ece091cc13276ef95a56c9ba6fd8f287b1d83d6ebf59d467c0048dd9c7",
+  "attrs": {
+    "Công báo": "541 + 542",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "31/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Sĩ quan quận đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-44466.htm",
+  "cong_bao_title": "Công báo số 541 + 542 ngày 2025-03-18",
+  "files": [
+    {
+      "name": "2025_541 + 542_31-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU79Lq5Y9RbG3qvcfnEX8BkbThDtSyHv0DEgp3QH9OJ0VDhI_yvrT4y0L_11kOFM6ZmooRZWTNl5zUYZHOqhamg~~&file_name=2025_541+%2b+542_31-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_541 + 542_31-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU79Lq5Y9RbG3qvcfnEX8Bs1Rb-FOH8Q39T_KzwDOyo_D7-tIKhLFPocqmbBWZAl-vVeizwGi8BipUzclzIqUPg~~&file_name=2025_541+%2b+542_31-VBHN-VPQH.doc",
+      "path": "raw/congbao/44468/2025_541---542_31-VBHN-VPQH.doc",
+      "sha256": "943bd273dd6f37d09133f74bb1d557b5701ceeaffea7b7a08eb99bccf5040c49",
+      "bytes": 376832,
+      "content_type": "application/msword"
+    }
+  ]
+}

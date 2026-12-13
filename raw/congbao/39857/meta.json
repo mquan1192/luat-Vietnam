@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39857",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-23-2023-qh15-39857.htm",
+  "fetched_at": "2026-12-13T05:30:02.114522689Z",
+  "page_sha256": "906d7e3b5fddb0d862b1d91d884329aa46098eac43471192ce5d82366fe7f428",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/06/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "23/2023/QH15",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh của công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-39853.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2023-07-31",
+  "files": [
+    {
+      "name": "2023_869 + 870_23-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx1KuaB1v_2flm46jxJUDg54jBbV1tC0vDzRbbO-Zuuw4YPibNwNu0vmrnfj1cDCIvzoVNon9bYtwGr5zhqWm_A~~&file_name=2023_869+%2b+870_23-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_869 + 870_23-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx1KuaB1v_2flm46jxJUDg4OnlXyvYBn1nW3_vW4nA_h4X5gDePpPEO3I_W8b7Duq4Jb8SGqhMwOT7-YLAXhpvg~~&file_name=2023_869+%2b+870_23-2023-QH15.doc",
+      "path": "raw/congbao/39857/2023_869---870_23-2023-QH15.doc",
+      "sha256": "12b1431d4d0e65d1a8a3affab57a163b9985b73aa3781f0e16078f75885efa41",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

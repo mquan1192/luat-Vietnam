@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24636",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-24636.htm",
+  "fetched_at": "2026-12-13T06:04:37.871068598Z",
+  "page_sha256": "f0afda21a50c092e2a6e8e4601281dac67cc66cbf6f065698f8c918200ed0da6",
+  "attrs": {
+    "Công báo": "693 + 694",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "28/06/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "04/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/693-694-24631.htm",
+  "cong_bao_title": "Công báo số 693 + 694 ngày 2017-09-20",
+  "files": [
+    {
+      "name": "2017_693 + 694_04-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAmqj1n6Kc4d3WcQ56GHJIXfR_ZrezDJfX3jQSG1OfstX3MdURIG0GGxd5PZ60fhKqEnt0GSOm2tFhM8nq4BbA~~&file_name=2017_693+%2b+694_04-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2017_693 + 694_04-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAmqj1n6Kc4d3WcQ56GHJHiYmRg3UgN2q_KALSEUDZp-U0N65tBInwqGIVqAQ7POSJZfJZyhyt6ImJTF3hmqng~~&file_name=2017_693+%2b+694_04-VBHN-VPQH.doc",
+      "path": "raw/congbao/24636/2017_693---694_04-VBHN-VPQH.doc",
+      "sha256": "06f5b2ca26054f3d4b4d8e825d74017d2b1138708226c2327d39a8ea4ebbc03e",
+      "bytes": 1425408,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44584",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm",
+  "fetched_at": "2026-12-13T05:28:15.987239010Z",
+  "page_sha256": "cbef3ef3cd2aed3585cffea555d59f233ef32bc6c4e6bfdf75aeca9b146d6e7e",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/02/2025",
+    "Ngày hiệu lực": "19/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "64/2025/QH15",
+    "Trích yếu": "ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-44582.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2025-03-26",
+  "files": [
+    {
+      "name": "2025_603 + 604_64-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLdVmlzCj4VYpMQ5X2nPqMLLDF77gh9PYVevNOMRTALUOwYfXtNxXyHqsUegtM06IG_-d5OnNe72bsx350Kqm9w~~&file_name=2025_603+%2b+604_64-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_603 + 604_64-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLdVmlzCj4VYpMQ5X2nPqMAMim96hh2SWi17sqI95SMrY-ejzXuYBscHcnusCvuuXVR2b2qNd-OXIiImZWcUbtQ~~&file_name=2025_603+%2b+604_64-2025-QH15.doc",
+      "path": "raw/congbao/44584/2025_603---604_64-2025-QH15.doc",
+      "sha256": "ae04cc50bf77779f1242f77edc21d5ce04ae58ba7048409c4d68adae8f987c3b",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

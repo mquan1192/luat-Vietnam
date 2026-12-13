@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13108",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-25-2012-qh13-13108.htm",
+  "fetched_at": "2026-12-13T05:36:48.793800237Z",
+  "page_sha256": "512877fa175d497d471231b549bdd82e3c7aefd6f772480caa0dd5d944382312",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/11/2012",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "25/2012/QH13",
+    "Trích yếu": "Luật Thủ đô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-17491.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2012-12-25",
+  "files": [
+    {
+      "name": "2012_767 + 768-25_2012_Qh13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR36NnnECmsRtJWfKRi02EMtCpU0wwk063UObHpTthNBTRjKzPUYVHOE9OPItPpgOL&file_name=2012_767+%2b+768-25_2012_Qh13.pdf",
+      "path": "raw/congbao/13108/2012_767---768-25_2012_Qh13.pdf",
+      "sha256": "ad43a2c74613f27ec40a987e31cd244b019786bb36d75354c7c8aecd3dd63367",
+      "bytes": 289193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

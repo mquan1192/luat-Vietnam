@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15264",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-78-2015-qh13-15264.htm",
+  "fetched_at": "2026-12-13T05:35:16.571980448Z",
+  "page_sha256": "9809bf4663a01f4415bfcf00dbf124b8d9ad15e8b7944e77ae1368351fc1449e",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "19/06/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "78/2015/QH13",
+    "Trích yếu": "Luật nghĩa vụ quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-15262.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2015-07-26",
+  "files": [
+    {
+      "name": "2015_863 + 864-78_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnhO_ei_gjvMKHONPJTdP1KyDZr24KDkWh82hoOCOSy_09HDXMeVW148XgwqcmpC4&file_name=2015_863+%2b+864-78_2015_QH13.pdf",
+      "path": "raw/congbao/15264/2015_863---864-78_2015_QH13.pdf",
+      "sha256": "cf8bcaa53dfe467f690ad4eb3407012f56521b6f2086b518daadd477cef64d6a",
+      "bytes": 434360,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

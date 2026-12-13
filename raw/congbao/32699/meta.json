@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32699",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-69-2020-qh14-32699.htm",
+  "fetched_at": "2026-12-13T05:31:06.288625054Z",
+  "page_sha256": "a1bab9938a28352542faca2ebf5444456fde9d0c68d4b43669e80f46b804ffb2",
+  "attrs": {
+    "Công báo": "1183 + 1184",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "69/2020/QH14",
+    "Trích yếu": "luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1183-1184-32697.htm",
+  "cong_bao_title": "Công báo số 1183 + 1184 ngày 2020-12-24",
+  "files": [
+    {
+      "name": "2020_1183 + 1184_69-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv4HjnvJJs35naIrDcZIFuD_3Te1GnCVDvmT3KjtqzGvfQ_iODUoW2X4IKVvXO0-_gUsfjBYdJrZtls7aQyAKZw~~&file_name=2020_1183+%2b+1184_69-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1183 + 1184_69-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv4HjnvJJs35naIrDcZIFuNv9cXcaevp7MsreJWHO2Kjv2UfJvNAjZ51Te4Uykg7kMJLgEZTGpouUwUVJY-BuWg~~&file_name=2020_1183+%2b+1184_69-2020-QH14.doc",
+      "path": "raw/congbao/32699/2020_1183---1184_69-2020-QH14.doc",
+      "sha256": "d4cbe23d98f1c25b2021d0b447de3323976bfb50cfe1388e69cb59920db0b733",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

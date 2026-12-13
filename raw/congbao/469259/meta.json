@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469259",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-84-vbhn-vpqh-469259.htm",
+  "fetched_at": "2026-12-13T05:39:41.207460216Z",
+  "page_sha256": "d45ca60c0f4b7d1c7106904c07e7455ff27067d1938e9421f7061b989e741b67",
+  "attrs": {
+    "Công báo": "220",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "84/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/220-47138.htm",
+  "cong_bao_title": "Công báo số 220 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_220_84/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4Xnl_U3yJfyUcOYF8EIP-YZNy-cvTXV3XI0y2cRTWHZD5ZKDMyauKHcjKk8pBt7-UA~~&file_name=2026_220_84%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469259/2026_220_84-VBHN-VPQH.docx",
+      "sha256": "572aad845b265f7cf1e323f8ab913b27f951b1f7fbcf0f4085f86688550ba74f",
+      "bytes": 87848,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_220_84/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4arCsP4MdgBSxFsFIPc61a_xqmrp1HminlPKXljb2z4qdGFp16U2BHhbDvvW7DmLRQ~~&file_name=2026_220_84%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

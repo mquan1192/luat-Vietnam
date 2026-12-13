@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469133",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-48-vbhn-vpqh-469133.htm",
+  "fetched_at": "2026-12-13T05:40:59.219828259Z",
+  "page_sha256": "3d08148c3fb34862bd2b3232c8d9f9a3936a4c30e4d3de1e7030826c32f06982",
+  "attrs": {
+    "Công báo": "173",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "17/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "48/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Giáo dục quốc phòng và an ninh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-47089.htm",
+  "cong_bao_title": "Công báo số 173 ngày 2026-04-01",
+  "files": [
+    {
+      "name": "2026_173_48/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwiREPyUfFh9TFP2_XVv6qEm8N8qnLZgFAreqeqgTw5va5pPgvzCDCyZH5RFHoxmYKkjT9SQ6hAWHi4BcSEATJmg~~&file_name=2026_173_48%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469133/2026_173_48-VBHN-VPQH.docx",
+      "sha256": "df09de059db558aad05b4bc360486f0907f427d49e8f087cea5d4211bbd5dbf2",
+      "bytes": 81520,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_173_48/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwiREPyUfFh9TFP2_XVv6qEi8bMJCXw7hmphIaDHT-F4L7xSLY9iRzJTvwzqCD_w4giVlGuKfB6z8SqOLVX0Edag~~&file_name=2026_173_48%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

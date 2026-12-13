@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469258",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-83-vbhn-vpqh-469258.htm",
+  "fetched_at": "2026-12-13T05:39:43.200780386Z",
+  "page_sha256": "cb17dc66422833db225df1cf916f724eeaa43f47ad5627c7c82022a319a52289",
+  "attrs": {
+    "Công báo": "219",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "83/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-47137.htm",
+  "cong_bao_title": "Công báo số 219 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_219_83/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4fII8x6cqAggHnxRGhbYjC_TWOm35TR9VxUYvue2MLASXj2goZ5luvdV28WMrkVIDg~~&file_name=2026_219_83%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469258/2026_219_83-VBHN-VPQH.docx",
+      "sha256": "efebff64cd9c5ff039d8cbc41ff1e1be5391af88c8303ab594ea0f5bc9b9c13b",
+      "bytes": 113371,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_219_83/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4d2lRWZFDXnlZcbC67OP9KDNcDEqmXuqFcKaLRFpEmpCAhDFS_vtuS0cAG3MwHuPLQ~~&file_name=2026_219_83%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

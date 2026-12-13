@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469264",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-89-vbhn-vpqh-469264.htm",
+  "fetched_at": "2026-12-13T05:39:30.198615301Z",
+  "page_sha256": "35fc709058ce99d8ed7647ded766ba7d451140c002c2c4dcbf6ec1e56ff1c1f8",
+  "attrs": {
+    "Công báo": "222",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "89/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Ngân sách nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/222-47140.htm",
+  "cong_bao_title": "Công báo số 222 ngày 2026-04-16",
+  "files": [
+    {
+      "name": "2026_222_89/VBHN-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4dlyaXRIzr1kawHxhb5eb9HpSUoCfZF7mZJgpdX6BAwQv5gg2ALck231kfl-czcu6g~~&file_name=2026_222_89%2fVBHN-VPQH.docx",
+      "path": "raw/congbao/469264/2026_222_89-VBHN-VPQH.docx",
+      "sha256": "deff1349941a29cf7a1593d932597a6102987a037ffac0a5320a1d021266c9be",
+      "bytes": 115494,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_222_89/VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4PMeOm-uQX4pZvad47kI4e8wzR9Vgwq62T8Z48MyzhqPVChHBFntOtKKccnpUYeOp5r0C1HSBTj72AoncVYRQQ~~&file_name=2026_222_89%2fVBHN-VPQH.pdf"
+    }
+  ]
+}

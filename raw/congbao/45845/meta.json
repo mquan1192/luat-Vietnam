@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45845",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-56-vbhn-vpqh-45845.htm",
+  "fetched_at": "2026-12-13T05:47:27.597513748Z",
+  "page_sha256": "5048a03f1391893f91b689b54147eb132df22758245b4eabfdde6264aed9db65",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "56/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Tiêu chuẩn và quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-45842.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2025-08-29",
+  "files": [
+    {
+      "name": "2025_1091 + 1092_56-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgkKGEuLUw6bZ-PXlmV9mUYTCVudxKi_N5iimElpvIIwklk5NR4EXEl0sDdoqusYTO1ZA8ySb_OmRzOf7i496tg~~&file_name=2025_1091+%2b+1092_56-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1091 + 1092_56-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgkKGEuLUw6bZ-PXlmV9mUV64OE-BoUBT_pchQX91DjLi9btTphUg-_5u4bFXYlta7BhSTlGYeeVK5aywVofTwg~~&file_name=2025_1091+%2b+1092_56-VBHN-VPQH.doc",
+      "path": "raw/congbao/45845/2025_1091---1092_56-VBHN-VPQH.doc",
+      "sha256": "4b21c4fdf37a3236d1c3b2758c3fe2c9ae5cb734fad478b89905605b8fc9e0fd",
+      "bytes": 808960,
+      "content_type": "application/msword"
+    }
+  ]
+}

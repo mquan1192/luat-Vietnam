@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1033",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-1033.htm",
+  "fetched_at": "2026-12-13T06:06:32.572142869Z",
+  "page_sha256": "253c9ffb38906431e2886da6b2d272f2e18394d25210dc6b23aa9be2d1f61fd3",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "18/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-1030.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_31 + 32-18_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB35YtijlBTfVuX8l3eMbi68WQZmPkMTr4K-i8i7pqDKa_sMrtVh5X6T4iYS-J9ZH&file_name=2014_31+%2b+32-18_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1033/2014_31---32-18_VBHN-VPQH.pdf",
+      "sha256": "0c07e6365e5ae9212dd70629cc60f5a747d63ef9ecc038d6c3c11f216d924753",
+      "bytes": 480992,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

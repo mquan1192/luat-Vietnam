@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33444",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-33444.htm",
+  "fetched_at": "2026-12-13T05:57:44.946867370Z",
+  "page_sha256": "eb65a3ad4f14066c95302c7086d6af86fb16a0b446eb9db71a9f5edbf75426fb",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-33440.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2021-03-25",
+  "files": [
+    {
+      "name": "2021_469 + 470_28-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGJa7e5Ws7nnjw2K0UcvbHDKmZ4fTsFLePfgZL31kCw4FzMhj1WAZXB_6A89HTTLBSLc_JJ9gcqBIugAJZeeAMQ~~&file_name=2021_469+%2b+470_28-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2021_469 + 470_28-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGJa7e5Ws7nnjw2K0UcvbHMLEWISCePhTBK1nccR9d0WCw72zY8QKeDd_m6YO-7Mp7w71-U5Dy73bPy-sgg7dWA~~&file_name=2021_469+%2b+470_28-VBHN-VPQH.doc",
+      "path": "raw/congbao/33444/2021_469---470_28-VBHN-VPQH.doc",
+      "sha256": "d771d1d6e4bb0c29a52ab688c74a3536a8215fc2a1f33bc69a50978f7894c7e1",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

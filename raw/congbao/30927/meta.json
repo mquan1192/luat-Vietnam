@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30927",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-vpqh-30927.htm",
+  "fetched_at": "2026-12-13T05:59:55.288104403Z",
+  "page_sha256": "c32416e7cc8bfff601da288c6032702c964eed34a97be3bf0b600a376b8b6a0f",
+  "attrs": {
+    "Công báo": "313 + 314",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "32/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/313-314-30923.htm",
+  "cong_bao_title": "Công báo số 313 + 314 ngày 2020-03-28",
+  "files": [
+    {
+      "name": "2020_313 + 314_32-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrLvWuR4wnAR40JtRvnBjPumu-THVAmHpOpzpbXY2wC-0R7iRed_3h8SfjmyFki6yoN4vTaWa9psieUT52ilUPQ~~&file_name=2020_313+%2b+314_32-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_313 + 314_32-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrLvWuR4wnAR40JtRvnBjPkjCdjDrFgEemUk4B1AsltGbh2PZzfWOvKkBstzw_n-UagY71vshgL4r4HApRDdN-Q~~&file_name=2020_313+%2b+314_32-VBHN-VPQH.doc",
+      "path": "raw/congbao/30927/2020_313---314_32-VBHN-VPQH.doc",
+      "sha256": "f61b6d310281e7c1c85dc0e156fa64ab5637c0bfbebe122f653c32875f255e09",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

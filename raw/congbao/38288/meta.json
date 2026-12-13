@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38288",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-09-2022-qh15-38288.htm",
+  "fetched_at": "2026-12-13T05:30:42.327900349Z",
+  "page_sha256": "fa8e6a53f72ff4419a3ce075125c876cc9c524c5d593a7deb36d8cc951191148",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "09/11/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "09/2022/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-38286.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2022-12-14",
+  "files": [
+    {
+      "name": "2022_905 + 906_09-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-lnZHdIl8uLpJU2Yrokq57dyE4liQ0HxziLeytS6d9Mwp0-pJkuBztKAgQBd6pZqomEv534JSGTHhR_dWrTPA~~&file_name=2022_905+%2b+906_09-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_905 + 906_09-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-lnZHdIl8uLpJU2Yrokq-Y3HndVigbmY_j7rtgxNNTxZ16SAhZsITQuIPk0PoRNnW5ookNOVUtYU1NywrQQew~~&file_name=2022_905+%2b+906_09-2022-QH15.doc",
+      "path": "raw/congbao/38288/2022_905---906_09-2022-QH15.doc",
+      "sha256": "2d3d7bbaef29a0c766a707d2872d6162317aa05a8fae91b6da781d02fbd044a2",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

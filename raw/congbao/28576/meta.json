@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28576",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-28576.htm",
+  "fetched_at": "2026-12-13T06:01:53.315769442Z",
+  "page_sha256": "efa30a3f4cd18b85d3da4de901d2af5a401edefb8bb9ad7ab176fc87759779b7",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "27/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-28571.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2019-03-11",
+  "files": [
+    {
+      "name": "2019_289 + 290_27-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6oJfRo1D0wLclVMs6fypwuFFzMtQ-6R3XOfw02micq8o34RAhZYPQ3Oqmy1J3FGzkkkdzQsz4jwrvoVYgYgNCw~~&file_name=2019_289+%2b+290_27-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2019_289 + 290_27-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6oJfRo1D0wLclVMs6fypwmkRHGWs57rfvxJ35cZoenUazZkgd7qa0TYISC7NgEI9rdV5ObpWPx9xEy11Q4GaMw~~&file_name=2019_289+%2b+290_27-VBHN-VPQH.doc",
+      "path": "raw/congbao/28576/2019_289---290_27-VBHN-VPQH.doc",
+      "sha256": "d59cbf687f0d8e18a6590551d055c98c50fc5edbc28f9822720b0c95c0a21540",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

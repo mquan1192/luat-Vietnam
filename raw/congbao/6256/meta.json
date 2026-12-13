@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6256",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-74-2014-qh13-6256.htm",
+  "fetched_at": "2026-12-13T05:34:36.253115760Z",
+  "page_sha256": "014b94b3f65a375dfc84a0f5db3d2b8d8e0bd6d39a8bf1e27a1a7cdcbfc766f2",
+  "attrs": {
+    "Công báo": "1179+1180",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "27/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "74/2014/QH13",
+    "Trích yếu": "Luật giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11791180-15718.htm",
+  "cong_bao_title": "Công báo số 1179+1180 ngày 2014-12-31",
+  "files": [
+    {
+      "name": "2014_1179+1180-74_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlGl7lY9FQE5bsF18keSHC4sEQgFZeSSCwyc4EnlEF8Ak-fFg7lsfFHHICvUnKA4m&file_name=2014_1179%2b1180-74_2014_QH13.pdf",
+      "path": "raw/congbao/6256/2014_1179-1180-74_2014_QH13.pdf",
+      "sha256": "4da3c3da61d0f71d3dc7b9c8b6f97c8f93463aa4e20003c6eed8e891dcc71fe5",
+      "bytes": 687887,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

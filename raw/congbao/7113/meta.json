@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7113",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-7113.htm",
+  "fetched_at": "2026-12-13T06:06:49.544419666Z",
+  "page_sha256": "2e5ce0a5332a26518c67f6cd00077f2d2a5b62951eb96c548575a19626e1b003",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "11/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-7109.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2013-08-08",
+  "files": [
+    {
+      "name": "2013_463 + 464-11_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWU6-J0BDD2_39QTRTPGnLQ2JlSEhLKWkxWhkC1qtS_jQ8Ciz95z0QVKlaM3MlI1C&file_name=2013_463+%2b+464-11_VBHN-VPQH.pdf",
+      "path": "raw/congbao/7113/2013_463---464-11_VBHN-VPQH.pdf",
+      "sha256": "c0c156902d063cbe0ad08fe0ed92596ade5ea5ee2c6c2f1169c62c46fefa79fb",
+      "bytes": 600552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

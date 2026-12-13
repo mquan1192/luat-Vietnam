@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12678",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-62-2014-qh13-12678.htm",
+  "fetched_at": "2026-12-13T05:35:49.574566927Z",
+  "page_sha256": "d98291c9b90d7f8b181a6e6ca1c900d0c9faf2f90265645e6a5a589279ea2503",
+  "attrs": {
+    "Công báo": "1167+1168",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "62/2014/QH13",
+    "Trích yếu": "Luật tổ chức Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11671168-15520.htm",
+  "cong_bao_title": "Công báo số 1167+1168 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1167+1168-62_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfeTfUJpcIrMIiq-VLFSmkgs8U6wMlxtWl7FYTuv8g1jlfh4-5AjlIBdRI2xVl6QjxMWdX-z3LG5TFO8_XqYuIg~~&file_name=2014_1167%2b1168-62_2014_QH13.pdf",
+      "path": "raw/congbao/12678/2014_1167-1168-62_2014_QH13.pdf",
+      "sha256": "b5f3e59fc49e28045efe29a65e72ce16f55d5110fe44495bba611a3068a9d8cd",
+      "bytes": 534899,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

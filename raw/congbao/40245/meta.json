@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40245",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-40245.htm",
+  "fetched_at": "2026-12-13T05:55:00.616290134Z",
+  "page_sha256": "a6a415e6ea2ae16c4f9103c386e8b95f80e4cde25fd056b7cc917f3a177352d5",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "30/01/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-40243.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2023-10-27",
+  "files": [
+    {
+      "name": "2023_1073 + 1074_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRXZdc-QGbKkqE-OjmNTzdlT8GD820LZZQNY4SO3YTAgW-GpcORPq2-ga05uKrsnJOI4c0gzLBcgaV7WsRMuKYQ~~&file_name=2023_1073+%2b+1074_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1073 + 1074_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRXZdc-QGbKkqE-OjmNTzdm7v-CuvYt9Qz4PIiqHJYyymYHc-72mQd7RdSF7sn_RhC4C7Cg3W1WTELtLqmN7mNg~~&file_name=2023_1073+%2b+1074_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/40245/2023_1073---1074_02-VBHN-VPQH.doc",
+      "sha256": "e083cd29fb1d2d4ab51ea6d7b52d99ce0072763bfc7ad4082313a5c2c026d6cc",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

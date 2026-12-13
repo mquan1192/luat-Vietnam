@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40480",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-40480.htm",
+  "fetched_at": "2026-12-13T05:53:49.391699093Z",
+  "page_sha256": "85d0fa8cb7e363022808f7e79f52517f88f14f112899ddfac42ea00217d9aa19",
+  "attrs": {
+    "Công báo": "1229 + 1230",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Bùi Văn Cường",
+    "Số, ký hiệu": "21/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1229-1230-40479.htm",
+  "cong_bao_title": "Công báo số 1229 + 1230 ngày 2023-11-28",
+  "files": [
+    {
+      "name": "2023_1229 + 1230_21-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwTkmRtFkdGY9MBwoJ04qKyvZRIHM4wH8SaE8nhSDRTMNsL8ESvfEA9XHuRD_6ca8Ti230dmN00V1Eu_NuqdzYg~~&file_name=2023_1229+%2b+1230_21-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2023_1229 + 1230_21-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwTkmRtFkdGY9MBwoJ04qK_PVv8NsAIrDprLq-nsDhE54TKeV1Aflo7vUcrYBJmsPyW7wm2qs5BMbZ5-gIU1TdQ~~&file_name=2023_1229+%2b+1230_21-VBHN-VPQH.doc",
+      "path": "raw/congbao/40480/2023_1229---1230_21-VBHN-VPQH.doc",
+      "sha256": "0f6b32d902b0ddb2ac5a92d7413a09c8fd8b3557159389795cb6bf4b7e2ea815",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

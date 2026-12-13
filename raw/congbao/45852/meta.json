@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45852",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-60-vbhn-vpqh-45852.htm",
+  "fetched_at": "2026-12-13T05:47:17.594138985Z",
+  "page_sha256": "b155ea5d8f135c4072ef85ede7ebcd5c28fcb590c6b06a07891263d3df12e6aa",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "60/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Trọng tài thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-45850.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2025-08-30",
+  "files": [
+    {
+      "name": "2025_1095 + 1096_60-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReVG2PZC8bKPmQLOcNxYOHv1G_XOGbuwfmnGOWVFx-IoROGRiNqft9ShZ0p0DVgNzB2cBpIA67dXsLsOwmsUnfg~~&file_name=2025_1095+%2b+1096_60-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1095 + 1096_60-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReVG2PZC8bKPmQLOcNxYOHl6M0xzpIWnV3ppBkXrhHBV1UQe0pTatGvGvvZyu2OeReIAnexVCRKm1Kr_DcD0PWA~~&file_name=2025_1095+%2b+1096_60-VBHN-VPQH.doc",
+      "path": "raw/congbao/45852/2025_1095---1096_60-VBHN-VPQH.doc",
+      "sha256": "8e0063a99d9d3a4791ada285f73091e0dcde34724a0bba9d7b64a09c018a5442",
+      "bytes": 767488,
+      "content_type": "application/msword"
+    }
+  ]
+}

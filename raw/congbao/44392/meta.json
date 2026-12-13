@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44392",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-44392.htm",
+  "fetched_at": "2026-12-13T05:50:18.595368789Z",
+  "page_sha256": "c6a3721cd36defd858afcc94b5c84558233c52c68babb47e2605a3c1f629204d",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "05/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-44391.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_495 + 496_05-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkJB5RH4V8sUhz0ZaoE6lZfanqueMzXSzYdu66od3lph90JCh3MceSWQKFoGX_KqiTYRX0vebnpqOw8aOeW1ZWw~~&file_name=2025_495+%2b+496_05-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_495 + 496_05-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkJB5RH4V8sUhz0ZaoE6lZRyakWu7vSuimFlj_kaA5kPCtdd2b3LeL6DQOsOTM5ucDmKMzhCFq1jgll8kN-t4dA~~&file_name=2025_495+%2b+496_05-VBHN-VPQH.doc",
+      "path": "raw/congbao/44392/2025_495---496_05-VBHN-VPQH.doc",
+      "sha256": "c3ee3a9ae2d3051140f0b944dda283cb06177efc8d78a65281039afb79438d57",
+      "bytes": 344064,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32399",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-32399.htm",
+  "fetched_at": "2026-12-13T05:58:18.240760890Z",
+  "page_sha256": "7791649940bab7c38fb8b5411865f152d405461afa94fb203d63304bc7d8c965",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "16/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-32397.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2020-11-13",
+  "files": [
+    {
+      "name": "2020_1067 + 1068_16-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-trxZ4Ef0O_xSjRBOAp_vDOvs0vCQdpP75yLF3fCFV53NewjKaH9DT1jO7JVUFnGCehwdO_BHLPeuDhymoiY1w~~&file_name=2020_1067+%2b+1068_16-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1067 + 1068_16-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-trxZ4Ef0O_xSjRBOAp_vOdW20bLY0HzMcyHisRV9HJ9B9waNgTZLK0MJU-R1AQn5y4oxzuDCa0N_fzpdMDxMg~~&file_name=2020_1067+%2b+1068_16-VBHN-VPQH.doc",
+      "path": "raw/congbao/32399/2020_1067---1068_16-VBHN-VPQH.doc",
+      "sha256": "e664949515cf846a656ca510b12622b6f88998c03a54d0db0631f1c5374f31f1",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

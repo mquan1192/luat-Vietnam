@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44376",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-44376.htm",
+  "fetched_at": "2026-12-13T05:50:20.616508316Z",
+  "page_sha256": "eafd717ab4917ab5b16df5d4ebce67c02d3f1cfd9375d7a85f4bf836e2072c60",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/02/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Quang Tùng",
+    "Số, ký hiệu": "02/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-44373.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2025-03-15",
+  "files": [
+    {
+      "name": "2025_477 + 478_02-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdRfkvAhNReENAbV6qQIrDi14g9BbDx2904ywWKr3zMhwniuJ-9hhgrOHwyjPLmZk_6_4i3tmq6wk_j7P8tB-5Q~~&file_name=2025_477+%2b+478_02-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_477 + 478_02-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdRfkvAhNReENAbV6qQIrDt4wbrQwSE-lWSsD_BISOtTYGB8k63gHX21RwX7Vb1A97UM-OUO3raSOAfc_RHQq-A~~&file_name=2025_477+%2b+478_02-VBHN-VPQH.doc",
+      "path": "raw/congbao/44376/2025_477---478_02-VBHN-VPQH.doc",
+      "sha256": "c674c9434270b3f11c8fadab3a420e80dc132bb37b5eb327f95dd0e8ea5f733b",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

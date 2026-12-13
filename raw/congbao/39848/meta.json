@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39848",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-20-2023-qh15-39848.htm",
+  "fetched_at": "2026-12-13T05:30:07.110183535Z",
+  "page_sha256": "0e7827e4944a0748ab9660bd8e47863aed72c138801bfa838eb76ce6505017a5",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "22/06/2023",
+    "Ngày hiệu lực": "22/06/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "20/2023/QH15",
+    "Trích yếu": "luật Giao dịch điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-39846.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2023-07-30",
+  "files": [
+    {
+      "name": "2023_867 + 868_20-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9G_9LHQdS0NkKuC6YA8mGgqvwopW-ex77rYxGI7Io8z4Rz4RgW0L3Acqlo15yhHWPso7zuqHvjEgk9b1r80bAg~~&file_name=2023_867+%2b+868_20-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_867 + 868_20-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9G_9LHQdS0NkKuC6YA8mGgxStFwhUyyuqMa1k3fBwZ8GguCW_xgq0LXzp2E1Dqb36YworQYMJZLRrA5L6pLviA~~&file_name=2023_867+%2b+868_20-2023-QH15.doc",
+      "path": "raw/congbao/39848/2023_867---868_20-2023-QH15.doc",
+      "sha256": "e829790cbc1cb82a63737c7227f42211ab8a5fb7926e7cfbaece798cb543d01d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

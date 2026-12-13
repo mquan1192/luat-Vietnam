@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25809",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-25809.htm",
+  "fetched_at": "2026-12-13T06:04:12.979204337Z",
+  "page_sha256": "e6668e150bea93f064ab5f351be71f9f3648a8339d164ff318634da1720641b1",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "08/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_351 + 352_08-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwJ303JdgQ6mviLhBkiFbvLyDET334V5ivILonwT_1dBqSWBRfcGfVQavO94gh6_Z7dzcUgxsukISF6B8g_o_7A~~&file_name=2018_351+%2b+352_08-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2018_351 + 352_08-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwJ303JdgQ6mviLhBkiFbvEneoo9O_r9daG6CCfs_amWqfmOmVQzI0KofsCIeHADWW0-JB037dxaw9C8620eMhA~~&file_name=2018_351+%2b+352_08-VBHN-VPQH.doc",
+      "path": "raw/congbao/25809/2018_351---352_08-VBHN-VPQH.doc",
+      "sha256": "843e2a832b2b48be93c04e912aa3cd73117b57e6279a86b2c00a8fa5d048eb31",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

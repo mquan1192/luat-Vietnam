@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1290",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-1290.htm",
+  "fetched_at": "2026-12-13T06:06:23.401115289Z",
+  "page_sha256": "6c369471294aaa8d5cd6400487efafb063959b660816c544c55ab9c0dc93bfa0",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "28/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Kiểm sát viên Viện kiểm sát nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-1282.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_43 + 44-28_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgE4xuimxgHa_Cfly7Qc2yiSfO3V8rSqg60huUv1Vo0bvNs5u13-3uFazz3q3xRmI&file_name=2014_43+%2b+44-28_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1290/2014_43---44-28_VBHN-VPQH.pdf",
+      "sha256": "4c0ab5c66b456b8d4bb9e54bc1d9ee05d898bffc7d357a6302ce5def26395428",
+      "bytes": 387851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46050",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-113-vbhn-vpqh-46050.htm",
+  "fetched_at": "2026-12-13T05:45:08.760321315Z",
+  "page_sha256": "824e9809c4f31d8997426caf186aff77d9840fff85afcdf5d09f2c8fccb6f786",
+  "attrs": {
+    "Công báo": "1293 + 1294",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "27/08/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Lê Đức - Lê Quang Tùng",
+    "Số, ký hiệu": "113/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật Thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1293-1294-46049.htm",
+  "cong_bao_title": "Công báo số 1293 + 1294 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1293 + 1294_113-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQaPAVl7-L-yr7TFr502LDL4VQFQWHc45lRViaGh7Uc_0hMC5g9ksxPH9auVqXEMQ3aV0ipkJ7JfIoZD8vlCoA~~&file_name=2025_1293+%2b+1294_113-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1293 + 1294_113-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQaPAVl7-L-yr7TFr502LLllb5iX0fKGeKkxk_-Yq98OY6M7MwhdBeJvCojy3Z5t47hdQ2xd4-fSngcyJlZoFA~~&file_name=2025_1293+%2b+1294_113-VBHN-VPQH.doc",
+      "path": "raw/congbao/46050/2025_1293---1294_113-VBHN-VPQH.doc",
+      "sha256": "f922ca8be23a25af0eca8310bce60f7e0c3dd34cf39d9a163932145528874e15",
+      "bytes": 1025536,
+      "content_type": "application/msword"
+    }
+  ]
+}

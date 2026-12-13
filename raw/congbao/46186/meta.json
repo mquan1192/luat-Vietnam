@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46186",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-148-vbhn-vpqh-46186.htm",
+  "fetched_at": "2026-12-13T05:43:41.406740703Z",
+  "page_sha256": "a637fbe6fb28b1e93d29ac738086f6a3b0f1656884e4c3b70d09b6da3252a0f5",
+  "attrs": {
+    "Công báo": "1367 + 1368",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "HỒ ĐỨC PHỚC - Lê Quang Tùng",
+    "Số, ký hiệu": "148/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1367-1368-46182.htm",
+  "cong_bao_title": "Công báo số 1367 + 1368 ngày 2025-09-22",
+  "files": [
+    {
+      "name": "2025_1367 + 1368_148-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG0DTQDVYfn1BtCceNPvB-3pw7ZuLAmnak2oflV-j_rbyoTgA2gTk8rT0A1zA4DmShkw-pIrcMFr8gAgngcJrgQ~~&file_name=2025_1367+%2b+1368_148-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2025_1367 + 1368_148-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG0DTQDVYfn1BtCceNPvB-7JYgJaAOXOoB7SXJvLfZqNAav7OBnxrG6IedMCT787-_NF5aA4N4HoxjH44Zqq3aQ~~&file_name=2025_1367+%2b+1368_148-VBHN-VPQH.doc",
+      "path": "raw/congbao/46186/2025_1367---1368_148-VBHN-VPQH.doc",
+      "sha256": "9ae65879cc7d0400f3ae5c0002bebfd52321e4ed968e3281cc9c79a41b7fcd19",
+      "bytes": 654848,
+      "content_type": "application/msword"
+    }
+  ]
+}

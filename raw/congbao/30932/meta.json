@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30932",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-30932.htm",
+  "fetched_at": "2026-12-13T05:59:53.284525969Z",
+  "page_sha256": "93ffd824735ad7f3f21c7fa88a8d15120fc187b9021e345f7e5d7df5f8b5acbb",
+  "attrs": {
+    "Công báo": "315 + 316",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "27/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/315-316-30928.htm",
+  "cong_bao_title": "Công báo số 315 + 316 ngày 2020-03-28",
+  "files": [
+    {
+      "name": "2020_315 + 316_27-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzLLCEVfo0dQaWfLBJQTqwvN-hDCnMtiKU4jRyTgbgrKvOvsdGacHQ8S2rVNELnZ1Vlbk9WrlhMljL4gWljZmUQ~~&file_name=2020_315+%2b+316_27-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_315 + 316_27-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzLLCEVfo0dQaWfLBJQTqwgrRfX8J_zlVt3CbCIthXeEWbhauueQNZTse8KAVNWTeIYH0G2yAde2BO3ZZXJbrZQ~~&file_name=2020_315+%2b+316_27-VBHN-VPQH.doc",
+      "path": "raw/congbao/30932/2020_315---316_27-VBHN-VPQH.doc",
+      "sha256": "07192b014e011bce8a222f55816d8be5a76ec2d1302c18ad2a69e19d6a2bcf36",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

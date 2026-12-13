@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "1209",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-1209.htm",
+  "fetched_at": "2026-12-13T06:06:31.402116851Z",
+  "page_sha256": "7688e34b26ecaf85b99375e037467a9be628d48cd5dbd846171258b9a9e5534a",
+  "attrs": {
+    "Công báo": "33 + 34 , 35 + 36",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "19/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Luật sở hữu trí tuệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-1200.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2014-01-07",
+  "files": [
+    {
+      "name": "2014_33 + 34-19_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7cW5a4voKewVwo1kR4fciku_r4Nd4R6Zsoqup0-gdPfTKeXodgDmmYRRoBKbSlke&file_name=2014_33+%2b+34-19_VBHN-VPQH.pdf",
+      "path": "raw/congbao/1209/2014_33---34-19_VBHN-VPQH.pdf",
+      "sha256": "9875d59daf874befe01d5b2609220a4f660ea8553aed928a067a3b3193e51e05",
+      "bytes": 523630,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_35 + 36-19_VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6O09jjhio3fjaDPI5S4i0QnGJcnd75YmEV5sINouJnW8inzCF8alK95OXPaNzmVf&file_name=2014_35+%2b+36-19_VBHN-VPQH.pdf"
+    }
+  ]
+}

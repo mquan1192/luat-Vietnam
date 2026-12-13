@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1495",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-18-2012-qh13-1495.htm",
+  "fetched_at": "2026-12-13T05:37:05.744746808Z",
+  "page_sha256": "e58033f9cb285c6f849616d179a4588d3c63af5a3ab69fda53845b21b6ffbf9e",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/06/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "18/2012/QH13",
+    "Trích yếu": "luật Biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-16462.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2012-08-06",
+  "files": [
+    {
+      "name": "2012_481 + 482-18_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRek70swGZBOtd1q3MGDS6k8sYW1XvTGOU35IDDFdHyQJkuzI3ztWU1HHmNXRID3C7&file_name=2012_481+%2b+482-18_2012_QH13.pdf",
+      "path": "raw/congbao/1495/2012_481---482-18_2012_QH13.pdf",
+      "sha256": "d106f59c53de350c600f769a855da5bded6e9e98a4be10ea5965dda69dc8b054",
+      "bytes": 347460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

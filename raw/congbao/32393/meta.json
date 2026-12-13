@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32393",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-32393.htm",
+  "fetched_at": "2026-12-13T05:58:25.201317151Z",
+  "page_sha256": "9bd845a4bc5374268e1b68b2cdd556c6733c6bf07406db85a9bc64611af65957",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HẠNH PHÚC",
+    "Số, ký hiệu": "25/VBHN-VPQH",
+    "Trích yếu": "hợp nhất Nghị quyết về miễn thuế sử dụng đất nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-32389.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1063 + 1064_25-VBHN-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROpYX_FBsQXJkoqhFseeEB0iV5Xf2Pp85Zef4BF79mTw10JquS4x1HVr552uWQdVdFyJZfv6mkHDkKFqCUzui9Q~~&file_name=2020_1063+%2b+1064_25-VBHN-VPQH.pdf"
+    },
+    {
+      "name": "2020_1063 + 1064_25-VBHN-VPQH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROpYX_FBsQXJkoqhFseeEB5vrtcgR08eEKlh1wfKzUuV5s8R-ctvG4mY2Hw5sbYzB1WQE9K-kNSAACfUJlrAbAA~~&file_name=2020_1063+%2b+1064_25-VBHN-VPQH.doc",
+      "path": "raw/congbao/32393/2020_1063---1064_25-VBHN-VPQH.doc",
+      "sha256": "26a993ae04548ab3f2da0a5dd2d5151838647dfe361f84c18f86b73d9867470b",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}
